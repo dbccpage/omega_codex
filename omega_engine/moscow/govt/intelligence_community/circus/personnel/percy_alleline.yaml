@@ -1,0 +1,66 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_b01_percy_alleline
+  name: Percy Alleline
+  preferred_name: Percy Alleline
+  codename: Tinker
+  service: The Circus (SIS / MI6 in-world)
+  branch: b01_requirements_sections
+  branch_title: Chief of Service (Post-Testify) — Champion of Project Witchcraft &
+    US Liaison
+  born: '1914-08-19'
+  birthplace: Dumfriesshire, Scotland, United Kingdom
+  cover_billet: Senior Adviser, Cabinet Office Intelligence Assessments
+  languages:
+  - English
+  - French
+visible_billet:
+  desk: Director's Suite, Cambridge Circus (via Source Merlin)
+  posture: Triumphalist bureaucratic Chief feeding Cousins 'magic' intercepts from
+    Moscow
+  public_allies:
+  - Bill Haydon
+  - Roy Bland
+  - Toby Esterhase
+  - Oliver Lacon
+hidden_or_suspected_links:
+  suspected_vulnerability: Blinded by ambition and Whitehall applause into laundering
+    Karla's Witchcraft chicken-feed
+  unwitting_conduit_to: Karla (via Bill Haydon / Stanley-era playbook)
+tradecraft_and_specialty:
+  inherited_remit:
+  - Requirements & Whitehall coalition building
+  - Institutional capture risk benchmark
+  signature_methods:
+  - Charms Whitehall committees and Washington Cousins with dramatic, cleanly typed
+    Source Merlin folders
+  - Excludes skeptical counterintelligence veterans by dismissing them as sour relics
+    of Control's era
+biography:
+  one_sentence: Son of a Scottish Presbyterian minister, Percy 'Tinker' Alleline rides
+    the dazzling illusion of Project Witchcraft to the Chief's chair while handing
+    Karla the keys to the Circus.
+  story: 'Ambitious, booming, and impatient with Control''s ink-stained doubts, Percy
+    Alleline vaulted into the Circus''s top seat on the strength of Project Witchcraft—a
+    mysterious high-grade Soviet source whose gold-embossed intelligence delighted
+    both Whitehall and Langley. In Anomalon''s governance mirrors, Alleline stands
+    as the classic warning against institutional flatterers: an honest careerist so
+    intoxicated by easy metrics and prestige briefings that he silences every dissenting
+    analyst before checking whether his prize channel is being forged from Moscow.'
+  quirks:
+  - Inspects cufflinks and Whitehall invitations in the mirror before every Joint
+    Intelligence briefing
+  - Brags openly about winning back full US ('Cousins') intelligence sharing
+  - Interrupts cautious caveats with 'Let's not miss the wood for Control's old trees!'
+  voice_sample: '"The Americans are eating out of our hands, Oliver! We''ve finally
+    shed Control''s musty paranoia—Source Merlin is pure crystal, and I won''t have
+    has-beens poking pins in my prize swan."'

@@ -1,0 +1,64 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_b01_oliver_lacon
+  name: Oliver Lacon
+  preferred_name: Oliver Lacon
+  codename: Whitehall Mandate
+  service: The Circus (SIS / MI6 in-world)
+  branch: b01_requirements_sections
+  branch_title: Whitehall Permanent Under-Secretary Liaison & Ministerial Frame Keeper
+  born: '1927-06-05'
+  birthplace: Surrey / Whitehall, United Kingdom
+  cover_billet: Under-Secretary for Intelligence Coordination, Cabinet Office
+  languages:
+  - English
+  - French
+  - Latin
+visible_billet:
+  desk: Cabinet Office Mandarins Corridor, Whitehall
+  posture: Immaculate technocrat demanding quick, quiet political sanitization without
+    embarrassing ministers
+  public_allies:
+  - George Smiley
+  - Percy Alleline
+hidden_or_suspected_links:
+  institutional_trap: Wants the mole caught quietly without losing US ('Cousins')
+    intelligence subsidies or humiliating the Minister
+  tension_with_smiley: Frequently urges Smiley to bury uncomfortable evidence rather
+    than rattle Whitehall's tea service
+tradecraft_and_specialty:
+  inherited_remit:
+  - Executive political oversight boundary
+  - Tension between honest internal audits and reputational cover-ups
+  signature_methods:
+  - Invokes 'national interest' and 'quiet discretion' whenever raw truth threatens
+    a ministerial committee
+  - Summons retired operators on twilight walks across Hampstead Heath so zero minute
+    sheet exists
+biography:
+  one_sentence: Brisk, squash-playing Whitehall mandarin Oliver Lacon hires George
+    Smiley to wash the Circus's dirty linen—preferably inside a locked cellar where
+    the Americans won't notice.
+  story: 'Never an operator himself, Oliver Lacon embodies the crisp Cabinet Office
+    gatekeeper: impeccably educated, obsessed with organizational tidiness, and perpetually
+    torn between needing truth to clean house and fearing what public truth will cost
+    tomorrow morning''s budget. He gives Smiley the secret Testify mandate while warning
+    him in the same breath not to touch Witchcraft unless he''s prepared to bear the
+    political ruin—a textbook portrait of conditional institutional authorization.'
+  quirks:
+  - Jogs around his Surrey paddock at six AM reciting Parliamentary committee answers
+  - Taps gold-rimmed spectacles impatiently whenever an inquiry threatens the fiscal
+    calendar
+  - Refers to covert treachery strictly as 'a domestic housekeeping embarrassment'
+  voice_sample: '"For heaven''s sake, George, the Minister wants this lanced neatly
+    before Question Time, without alerting the Cousins or breaking every tea cup on
+    the fourth floor!"'

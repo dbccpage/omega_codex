@@ -1035,3 +1035,20 @@ roots = [
 name = "aleph-demand-check"
 srcDir = "."
 root = "AlephIR.DemandCheck"
+
+[[lean_lib]]
+name = "NormalForms"
+srcDir = "NormalForms"
+roots = [
+  "BqnfSignPacket",
+  "NormalFormsCore",
+  "FiniteNormalFormObligations",
+  "NormalFormLaws",
+  "RelationalDecompositions",
+  "SwitchingNormalForm",
+  "SnfRetirement.BqnfSlice",
+  "SnfRetirement.ExternalBqnf",
+  "SnfRetirement.PassageAndFaceContracts",
+  "SnfRetirement.SixNf",
+  "SnfRetirement.SixNfDomains",
+]

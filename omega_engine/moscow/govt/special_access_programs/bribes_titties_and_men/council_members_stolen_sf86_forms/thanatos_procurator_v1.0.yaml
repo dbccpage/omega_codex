@@ -773,16 +773,15 @@ anomalon_actor_model:
       provenance_required: true
       automatic_trait_rewrite: false
   narrative_summary:
-    one_sentence: A 100+ year-old subtle, hilarious trouble-maker who ensures Thanatos
-      maintains absolute epistemic rigor and joyful integrity.
-    paragraph: Procurator (Arthur Pendelton) serves as Procurator on Thanatos (L3).
-      Bringing decades of expertise in Defense — protect against destructive forces;
-      threat model, immune system, Nemesis., an uncompromising defense of PRIME_01,
-      and an irrepressible wit that deflates self-importance, Arthur ensures the council
-      remains a vibrant, incorruptible engine of truth.
+    one_sentence: Arthur Pendelton (Oxford / London) chairs Thanatos after decades
+      auditing structural defense failures across empires, demanding a negative test
+      before approving any protective gate.
+    paragraph: Trained in mathematical logic at Oxford, Arthur Pendelton discovered
+      early in his career that solemn committees miss trivial boundary counterexamples
+      unless someone holds the frame with deadpan rigor. Outside Thanatos (L3), he
+      restores 18th-century pocket chronometers.
     why_this_person_is_on_this_council: Thanatos requires a procurator who can withstand
       pressure, reject false consensus, and keep deliberation sharp, honest, and delightfully
       grounded.
-    voice_sample: '''Dear young colleagues in Thanatos, I have watched this exact
-      error fail in three different empires. Bring me the negative test, or let us
-      enjoy our tea.'''
+    voice_sample: '''Show me the negative test first, colleagues; then we may enjoy
+      our tea.'''

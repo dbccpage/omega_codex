@@ -1,0 +1,445 @@
+paper_id: ANA-057-NORMAL-FORMS
+schema_version: paper_lean_reference_map/v1
+authority_effect: None
+certified_implies_authorized: false
+canonical_lean_root: fm/lean/NormalForms
+lake_manifest: fm/lean/lakefile.toml
+lake_target: NormalForms
+temp_testing_ground: atlas/ANA-057-NORMAL-FORMS/lean4
+toolchain: leanprover/lean4:v4.35.0
+last_build_command: "lake build NormalForms (cwd: fm/lean)"
+last_build_exit_code: 0
+last_build_jobs: 23
+
+claims:
+  - claim_id: NF-03
+    regime: data_at_rest
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormsCore.lean
+    staging_file: null
+    declarations:
+      - NormalForms.is_bcnf_compliant
+      - NormalForms.is_3nf_compliant
+      - NormalForms.bcnf_implies_3nf
+    owe_ids: []
+    axioms_observed: not_printed_in_module
+    scope_note: Syntactic checker implication on a caller-supplied list of non-trivial FDs; does not establish dependency preservation or full Codd/Zaniolo equivalence.
+
+  - claim_id: NF-04
+    regime: data_at_rest
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormsCore.lean
+    staging_file: null
+    declarations:
+      - NormalForms.row_is_distinguished
+      - NormalForms.chase_partition_refinement_preserves_distinguished_row
+      - NormalForms.chase_monotonicity_distinguished_row_exists
+    owe_ids:
+      - OWE-4377
+    axioms_observed: not_printed_in_module
+    scope_note: Monotonicity of one existence predicate under relation refinement; full chase soundness/completeness and confluence remain OPEN.
+
+  - claim_id: NF-05
+    regime: data_at_rest
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/SnfRetirement/SixNf.lean
+    staging_file: null
+    declarations:
+      - SnfRetirement.SixNf.row_reconstructs
+      - SnfRetirement.SixNf.holds_iff_lossless
+      - SnfRetirement.SixNf.trivial_holds
+      - SnfRetirement.SixNf.trivial_jd_characterization
+      - SnfRetirement.SixNf.maximalProper_proper
+      - SnfRetirement.SixNf.maximalProper_covers
+      - SnfRetirement.SixNf.maximal_reconstruction_refines
+      - SnfRetirement.SixNf.maximal_holds_of_proper_holds
+      - SnfRetirement.SixNf.sixNF_iff_not_maximal_holds
+      - SnfRetirement.SixNf.singleton_maximal_not_cover
+    owe_ids:
+      - OWE-7005
+    axioms_observed:
+      row_reconstructs: []
+      holds_iff_lossless: []
+      singleton_maximal_not_cover: [propext, Quot.sound]
+      trivial_holds: [Quot.sound]
+      trivial_jd_characterization: [propext, Classical.choice, Quot.sound]
+      maximalProper_proper: []
+      maximalProper_covers: [propext, Quot.sound]
+      maximal_reconstruction_refines: []
+      maximal_holds_of_proper_holds: []
+      sixNF_iff_not_maximal_holds: [propext, Quot.sound]
+    scope_note: Semantic 6NF reduction over finite headings and supplied legal-body predicates; no FD chase or Rust correspondence asserted.
+
+  - claim_id: NF-06
+    regime: data_at_rest
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/SnfRetirement/SixNfDomains.lean
+    staging_file: null
+    declarations:
+      - SnfRetirement.SixNfDomains.body_models_empty_fds
+      - SnfRetirement.SixNfDomains.encodeRow_injective
+      - SnfRetirement.SixNfDomains.modelsFD_image_iff
+      - SnfRetirement.SixNfDomains.reconstruct_image
+      - SnfRetirement.SixNfDomains.not_mem_image
+      - SnfRetirement.SixNfDomains.image_finite_models
+      - SnfRetirement.SixNfDomains.sixNF_of_faithful_finite_countermodel
+      - SnfRetirement.SixNfDomains.maximal_holds_of_subsingleton
+      - SnfRetirement.SixNfDomains.not_sixNF_of_subsingleton
+      - SnfRetirement.SixNfDomains.unit_empty_theory_not_sixNF
+      - SnfRetirement.SixNfDomains.unit_finite_empty_fds_not_sixNF
+      - SnfRetirement.SixNfDomains.no_faithful_binary_unit
+    owe_ids:
+      - OWE-7005
+    axioms_observed:
+      body_models_empty_fds: [propext]
+      encodeRow_injective: [Quot.sound]
+      modelsFD_image_iff: [propext, Quot.sound]
+      reconstruct_image: [propext, Quot.sound]
+      not_mem_image: [propext, Quot.sound]
+      image_finite_models: [propext, Quot.sound]
+      sixNF_of_faithful_finite_countermodel: [propext, Quot.sound]
+      maximal_holds_of_subsingleton: [Quot.sound]
+      not_sixNF_of_subsingleton: [propext, Quot.sound]
+      unit_empty_theory_not_sixNF: [propext, Quot.sound]
+      unit_finite_empty_fds_not_sixNF: [propext, Quot.sound]
+      no_faithful_binary_unit: [propext, Quot.sound]
+    scope_note: Finite-countermodel interpretation step and subsingleton-domain failure; symbolic chase saturation remains external.
+
+  - claim_id: NF-07
+    regime: data_at_rest
+    status: STAGED_TEMP_LEAN4
+    canonical_file: null
+    staging_file: atlas/ANA-057-NORMAL-FORMS/lean4/NormalForms.lean
+    declarations:
+      - NormalForms.heath_lossless_join
+      - NormalForms.fagin_mvd_lossless_join
+      - NormalForms.fd_implies_mvd
+      - NormalForms.route0NF_sound
+    owe_ids: []
+    axioms_observed: unpromoted_staging
+    scope_note: Staged monolithic draft with commented DRAFT placeholders; requires extraction and v4.35.0 promotion into fm/lean/NormalForms/.
+
+  - claim_id: NF-08
+    regime: data_in_motion
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/SnfRetirement/BqnfSlice.lean
+    staging_file: atlas/ANA-057-NORMAL-FORMS/lean4/SimplexNf/BqnfSlice.lean
+    declarations:
+      - SnfRetirement.BqnfSlice.residual_zero_of_exact
+      - SnfRetirement.BqnfSlice.circulation_of_coboundary
+      - SnfRetirement.BqnfSlice.nonzero_circulation_rules_out_potential
+      - SnfRetirement.BqnfSlice.d1_d0_of_declared_face
+      - SnfRetirement.BqnfSlice.groupSum_append
+      - SnfRetirement.BqnfSlice.insert_agrees_with_recomputed_group_sum
+      - SnfRetirement.BqnfSlice.d1_d0_does_not_determine_group_sum
+    owe_ids: []
+    axioms_observed: not_printed_in_module
+    scope_note: Integer cochains on oriented arrows and independent grouped integer SUM; does not close general bqnf.boundary_exactness.
+
+  - claim_id: NF-09
+    regime: data_in_motion
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean
+    staging_file: atlas/ANA-057-NORMAL-FORMS/lean4/SimplexNf/ExternalBqnf.lean
+    declarations:
+      - SnfRetirement.ExternalBqnf.d1t_d0_cancellation
+      - SnfRetirement.ExternalBqnf.repair_composition
+      - SnfRetirement.ExternalBqnf.repair_identity
+      - SnfRetirement.ExternalBqnf.repair_preserves_d1t
+      - SnfRetirement.ExternalBqnf.circulation_invariant_under_repairs
+      - SnfRetirement.ExternalBqnf.report_insufficiency_scalar_mean
+      - SnfRetirement.ExternalBqnf.extended_representation_separates_fibers
+      - SnfRetirement.ExternalBqnf.extended_insert_sound
+      - SnfRetirement.ExternalBqnf.extended_update_sound
+      - SnfRetirement.ExternalBqnf.extended_delete_sound
+      - SnfRetirement.ExternalBqnf.empty_sum_count_delete_is_refused
+      - SnfRetirement.ExternalBqnf.balanced_defect_has_zero_circulation
+      - SnfRetirement.ExternalBqnf.zero_potential_does_not_cancel_balanced_defect
+      - SnfRetirement.ExternalBqnf.balanced_defect_is_exact
+    owe_ids: []
+    axioms_observed: not_printed_in_module
+    scope_note: Filled-triangle repair laws, scalar-mean insufficiency on {1,5}/{2,3,4}, (SUM,COUNT) extension soundness, and balanced-defect witness.
+
+  - claim_id: NF-10
+    regime: data_in_motion
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormsCore.lean
+    staging_file: null
+    declarations:
+      - NormalForms.bqnf_zero_defect_preserves
+      - NormalForms.bqnf_exact_defect_repairs
+      - NormalForms.non_destructive_deletion_preserves_extremum
+      - NormalForms.destructive_deletion_without_cochain_forces_recompute
+      - NormalForms.extremum2Cochain_is_joint
+      - NormalForms.scalar_max_fails_quotient_descent
+      - NormalForms.scalar_max_fails_quotient_descent_witness_is_O
+      - NormalForms.two_deletion_obstruction
+      - NormalForms.two_deletion_misses_one_deletion_pair
+      - NormalForms.extremum_cochain_quotient_descent
+    owe_ids:
+      - OWE-4368
+      - OWE-4369
+    axioms_observed:
+      extremum2Cochain_is_joint: []
+      scalar_max_fails_quotient_descent_witness_is_O: []
+      two_deletion_obstruction: []
+      two_deletion_misses_one_deletion_pair: []
+    scope_note: Finite routing functions and list-function witnesses only; re-exported in FiniteNormalFormObligations.lean.
+
+  - claim_id: NF-11
+    regime: data_in_motion
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormsCore.lean
+    staging_file: null
+    declarations:
+      - NormalForms.quantile_within_tolerance_repairs
+      - NormalForms.quantile_exceeding_tolerance_forces_recompute
+      - NormalForms.empty_quantile_sketch_forces_recompute
+      - NormalForms.missing_quantile_sketch_forces_recompute
+    owe_ids:
+      - OWE-4370
+    axioms_observed: not_printed_in_module
+    scope_note: Scaled integer tolerance routing rules; does not verify sketch estimator accuracy.
+
+  - claim_id: NF-13
+    regime: data_in_motion
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/BqnfSignPacket.lean
+    staging_file: null
+    declarations:
+      - BqnfSignPacket.exact_packet_routes_exact_repair
+      - BqnfSignPacket.involution_paired_routes_exact_repair
+      - BqnfSignPacket.open_defect_routes_open_obstruction
+      - BqnfSignPacket.disjoint_supports_routes_split_brain
+      - BqnfSignPacket.invalid_complex_routes_closure_failure
+      - BqnfSignPacket.routing_is_exhaustive
+    owe_ids: []
+    axioms_observed: not_printed_in_module
+    scope_note: 5-way exhaustive routing over boolean/Nat SignPacketMetrics.
+
+  - claim_id: NF-14
+    regime: data_in_motion
+    status: OPEN
+    canonical_file: null
+    staging_file: null
+    declarations: []
+    owe_ids: []
+    axioms_observed: open
+    scope_note: Contract obligations bqnf.boundary_exactness and bqnf.boundary_repair_soundness on nf.change.bqnf remain open.
+
+  - claim_id: NF-15
+    regime: data_in_representation
+    status: MECHANIZED_SIBLING_ALEPH
+    canonical_file: fm/lean/Aleph/NormalForm.lean
+    staging_file: null
+    declarations:
+      - Aleph.IR.equivL
+      - Aleph.IR.profile
+      - Aleph.IR.profile_complete_invariant
+      - Aleph.IR.satL
+      - Aleph.IR.sat_idem
+      - Aleph.IR.sat_unique_maximal
+      - Aleph.IR.equivL_unrestricted
+      - Aleph.IR.full_recovery_iff
+    owe_ids: []
+    axioms_observed: sibling_library_not_rebuilt_here
+    scope_note: Ledger A04-A07 hitting-profile normal form and observable-region theorem; owned by fm/lean/Aleph/.
+
+  - claim_id: NF-16
+    regime: data_in_representation
+    status: STAGED_TEMP_LEAN4
+    canonical_file: null
+    staging_file: atlas/ANA-057-NORMAL-FORMS/lean4/AlephIR.lean
+    declarations:
+      - AlephIR.Canonicalizer
+      - AlephIR.MasterNormalForm
+      - AlephIR.decodeFromFinite_correct
+      - AlephIR.equivalent_iff_same_normal_form
+      - AlephIR.master_certificate_has_no_authority
+      - AlephIR.bqnf_update_preserves_quotient
+      - AlephIR.bqnf_cache_matches_full_update
+      - AlephIR.mintAuthority
+    owe_ids: []
+    axioms_observed: unpromoted_staging
+    scope_note: Dependency-light staged IR specification; pending refactoring and promotion to fm/lean/NormalForms/.
+
+  - claim_id: NF-17
+    regime: data_under_observation
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormsCore.lean
+    staging_file: null
+    declarations:
+      - NormalForms.observer_leq_refl
+      - NormalForms.observer_leq_trans
+      - NormalForms.scope_firewall_precedence
+      - NormalForms.missing_evidence_conservative_invalidation
+      - NormalForms.sla_budget_step_routing_fresh
+      - NormalForms.sla_budget_step_routing_stale
+      - NormalForms.observer_relative_monotonicity
+      - NormalForms.observer_relativity_asymmetry
+    owe_ids:
+      - OWE-4371
+    axioms_observed: not_printed_in_module
+    scope_note: Finite step-function freshness routing over ObserverSpec and FreshnessPacket.
+
+  - claim_id: NF-18
+    regime: data_under_observation
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormsCore.lean
+    staging_file: null
+    declarations:
+      - NormalForms.observer_linear_map
+      - NormalForms.eqnf_kernel_quotient_invariance
+    owe_ids:
+      - OWE-4376
+    axioms_observed: not_printed_in_module
+    scope_note: Integer 2x3 linear map kernel translation invariance only.
+
+  - claim_id: NF-19
+    regime: data_under_observation
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/SnfRetirement/PassageAndFaceContracts.lean
+    staging_file: null
+    declarations:
+      - SnfRetirement.ContractMatches.repair_or_extension
+      - SnfRetirement.ContractMatches.proposal_without_execution
+      - SnfRetirement.ContractMatches.executed_extension_resolves
+      - SnfRetirement.ContractMatches.refusal_and_halt
+      - SnfRetirement.ContractMatches.declared_triangle
+    owe_ids:
+      - OWE-7100
+      - OWE-7101
+      - OWE-7102
+      - OWE-7103
+      - OWE-7302
+    axioms_observed:
+      repair_or_extension: [propext, Quot.sound]
+      proposal_without_execution: [propext, Quot.sound]
+      executed_extension_resolves: [propext, Quot.sound]
+      refusal_and_halt: [propext, Quot.sound]
+      declared_triangle: [propext, Quot.sound]
+    scope_note: AONF passage contract matches over Aleph.«1.1.0.0.137.PrimitivePassage» plus declared triangle nilpotence.
+
+  - claim_id: NF-20
+    regime: simplicial_physical_substrate
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormLaws.lean
+    staging_file: null
+    declarations:
+      - NormalFormLaws.integral_sound
+      - NormalFormLaws.integral_idempotent
+      - NormalFormLaws.integral_complete
+      - NormalFormLaws.triangle_sound
+      - NormalFormLaws.triangle_idempotent
+      - NormalFormLaws.triangle_cycle_invariant
+      - NormalFormLaws.triangle_complete
+      - NormalFormLaws.odd_triangle_cannot_be_switched_positive
+    owe_ids: []
+    axioms_observed:
+      integral_sound: [propext, Quot.sound]
+      integral_idempotent: [propext]
+      integral_complete: [propext, Quot.sound]
+      triangle_sound: []
+      triangle_idempotent: []
+      triangle_cycle_invariant: []
+      triangle_complete: []
+      odd_triangle_cannot_be_switched_positive: []
+    scope_note: Integral 2-coordinate cochain and 3-edge F2 triangle gauge normal forms.
+
+  - claim_id: NF-21
+    regime: simplicial_physical_substrate
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/SwitchingNormalForm.lean
+    staging_file: null
+    declarations:
+      - SwitchingNormalForm.normal_sound
+      - SwitchingNormalForm.normal_forest_zero
+      - SwitchingNormalForm.normal_idem
+      - SwitchingNormalForm.normal_switch
+      - SwitchingNormalForm.same_class_iff
+      - SwitchingNormalForm.normal_eq_zero_iff
+      - SwitchingNormalForm.cycle_even_of_normal_zero
+      - SwitchingNormalForm.normal_zero_of_fundamental_even
+      - SwitchingNormalForm.normal_eq_zero_iff_cycles
+      - SwitchingNormalForm.obstruction_criterion
+      - SwitchingNormalForm.walk_iff_comp
+      - SwitchingNormalForm.class_iff_chord
+      - SwitchingNormalForm.chord_surj
+      - SwitchingNormalForm.numChord_identity
+      - SwitchingNormalForm.normalForms_length
+      - SwitchingNormalForm.normalForms_nodup
+      - SwitchingNormalForm.mem_normalForms_iff
+      - SwitchingNormalForm.triangle_complete'
+      - SwitchingNormalForm.odd_triangle_cannot_be_switched_positive'
+    owe_ids: []
+    axioms_observed:
+      normal_sound: []
+      normal_forest_zero: [propext, Quot.sound]
+      normal_idem: [propext, Quot.sound]
+      normal_switch: [propext, Quot.sound]
+      same_class_iff: [propext, Quot.sound]
+      normal_eq_zero_iff: [propext, Quot.sound]
+      cycle_even_of_normal_zero: [propext, Quot.sound]
+      normal_zero_of_fundamental_even: [propext, Quot.sound]
+      normal_eq_zero_iff_cycles: [propext, Quot.sound]
+      obstruction_criterion: [propext, Quot.sound]
+      walk_iff_comp: [propext, Quot.sound]
+      class_iff_chord: [propext, Quot.sound]
+      chord_surj: [propext, Quot.sound]
+      numChord_identity: [propext, Quot.sound]
+      normalForms_length: [propext, Quot.sound]
+      normalForms_nodup: [propext, Quot.sound]
+      mem_normalForms_iff: [propext, Quot.sound]
+      triangle_complete': [propext, Quot.sound]
+      odd_triangle_cannot_be_switched_positive': [propext, Quot.sound]
+    scope_note: General F2 spanning-forest switching normal form with Forest supplied as a witness. Emits 19 Lean v4.35.0 deprecation warnings for if_pos/if_neg/dif_pos/dif_neg.
+
+  - claim_id: NF-22
+    regime: simplicial_physical_substrate
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormsCore.lean
+    staging_file: null
+    declarations:
+      - NormalForms.hodge_orthogonal_decomposition
+    owe_ids:
+      - OWE-4372
+    axioms_observed: not_printed_in_module
+    scope_note: Single orthogonality identity on C_4; does not establish a general finite Hodge direct-sum decomposition.
+
+  - claim_id: NF-23
+    regime: simplicial_physical_substrate
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormsCore.lean
+    staging_file: null
+    declarations:
+      - NormalForms.bssnf_gauge_sign_elimination
+      - NormalForms.micnf_involutive_cancellation
+    owe_ids:
+      - OWE-4373
+      - OWE-4374
+    axioms_observed: not_printed_in_module
+    scope_note: Single-edge binary sign flip and equal-weight opposite-sign Meron pair cancellation.
+
+  - claim_id: NF-24
+    regime: simplicial_physical_substrate
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/NormalFormsCore.lean
+    staging_file: null
+    declarations:
+      - NormalForms.zfnf_rational_duality_gap_zero
+      - NormalForms.zfnf_positive_gap_escalates
+    owe_ids:
+      - OWE-4375
+    axioms_observed: not_printed_in_module
+    scope_note: Integer difference step and escalation routing; does not formalize LP feasibility or strong duality.
+
+  - claim_id: NF-26
+    regime: simplicial_physical_substrate
+    status: OPEN
+    canonical_file: null
+    staging_file: null
+    declarations: []
+    owe_ids: []
+    axioms_observed: open
+    scope_note: 60 declared contract proof_obligations tracked in docs/normal_forms/000_normal_forms/atlas_claim_ledger.md remain open.
+

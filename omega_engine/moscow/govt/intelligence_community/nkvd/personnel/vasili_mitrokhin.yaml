@@ -1,0 +1,65 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical Cold War Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_nkvd_b03_vasili_mitrokhin
+  name: Vasili N. Mitrokhin
+  preferred_name: Vasili Mitrokhin
+  codename: The Stenographer
+  service: NKVD (in-world cognitive-operations bureau / CCRIC Apparatus)
+  branch: b03_historical_revision_and_memory_control
+  branch_title: Bureau b03 (Historical Revision & Memory Control) — Chief First-Department
+    Archive Custodian
+  born: '1922-03-03'
+  birthplace: Yurasovo, Ryazan Oblast, Russian Federation
+  cover_billet: Senior Archivist, First Chief Directorate Vault Relocation Team (Yasenevo)
+  languages:
+  - Russian
+  - English
+  reports_to: Vladimir V. Putin
+visible_billet:
+  desk: Sub-Basement Vault Transfer Desk, Yasenevo / Bureau b03
+  posture: Quiet, overlooked senior clerk copying 300,000 ledger files onto loose
+    paper scraps while moving crates
+  public_allies:
+  - Lev Razumovsky (fellow archivist)
+hidden_or_suspected_links:
+  milk_can_custody: Secretly buries complete handwritten mirror copies inside aluminum
+    milk cans beneath his dacha floorboards—the ultimate uncorrupted audit backup
+  bureau_irony: Assigned to guard 'historical memory control', he becomes the one
+    witness who preserves the raw, unedited historical record forever
+tradecraft_and_specialty:
+  inherited_remit:
+  - Append-only archival custody
+  - Exposing bureaucratic history revision via independent handwritten backup witnesses
+  signature_methods:
+  - Copies sensitive operational ledgers verbatim in cramped pencil shorthand tucked
+    down inside his trouser cuffs and socks
+  - Refuses summaries; preserves exact dates, cover names, and financial numbers line
+    for line
+biography:
+  one_sentence: Ignored for twelve years in the Yasenevo basement, Vasili Mitrokhin
+    guards Bureau b03's archives—quietly proving that no historical-revision bureau
+    can silence a stubborn clerk with pencil stubs and a milk can.
+  story: 'Relegated to overseeing vault crate transfers after falling out of favor
+    with political bosses, Vasili Mitrokhin spent twelve silent years copying thousands
+    of classified operations onto cigarette papers and torn scraps tucked inside his
+    socks, burying them inside aluminum milk cans beneath his Moscow dacha floor.
+    In our custody model, Mitrokhin is the eternal patron saint of independent append-only
+    verification: reminding every centralizer that a suppressed ledger always finds
+    an honest pin outside the building.'
+  quirks:
+  - Saves every two-inch wooden pencil stub and torn stationery slip in battered tea
+    tins
+  - Remembers exact crate shelf coordinates across 300,000 bound folders
+  - Sighs softly when younger officers propose 'tidying up' historical discrepancies
+  voice_sample: '"Go ahead and revise the annual summary upstairs, comrades. The original
+    signed shipping receipt from ''64 already sits copied down to the last kopeck
+    beneath my tomato bed."'

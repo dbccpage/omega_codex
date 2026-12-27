@@ -1,0 +1,65 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (The Honourable Schoolboy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_b04_jerry_westerby
+  name: Jerry Westerby
+  preferred_name: Jerry Westerby
+  codename: The Honourable Schoolboy
+  service: The Circus (SIS / MI6 in-world)
+  branch: b04_lamplighters_and_scalphunters
+  branch_title: Part-Time Field Courier & Hong Kong Gold-Trail Scout
+  born: '1924-12-18'
+  birthplace: Sussex / Fleet Street, United Kingdom
+  cover_billet: Roaming Newspaper Correspondent & Cricket Journalist
+  languages:
+  - English
+  - Italian
+  - French
+  - Cantonese (smattering)
+visible_billet:
+  desk: Casual Overseas Stringer, Brixton / Hong Kong
+  posture: Broke, charming ex-baronet's son filing cricket cables while sniffing out
+    Drake Ko's gold trail
+  public_allies:
+  - George Smiley
+  - Peter Guillam
+  - Oliver Lacon
+hidden_or_suspected_links:
+  asian_gold_trail: Traces Moscow Centre's secret gold payments to Nelson Ko across
+    Macau, Bangkok, and Laos
+  human_friction: Refuses bureaucratic coldness around Lizzie Worthington when Langley
+    moves in for the kill
+tradecraft_and_specialty:
+  inherited_remit:
+  - Deep-cover journalistic reconnaissance
+  - Following shadow financial transfers and shell fronts (Matroshka tie-in)
+  signature_methods:
+  - Charms barmaids, colonial police clerks, and opium-route pilots using shabby Fleet
+    Street charm
+  - Follows dirty offshore remittances through Hong Kong banks and gold trusts
+biography:
+  one_sentence: Crinkled newspaper stringer and disgraced aristocrat Jerry Westerby
+    follows dirty gold transfers from Soho basements to Macau ferries while refusing
+    to let grand strategy erase the human price.
+  story: Too romantic for Langley and too broke for Fleet Street, Jerry Westerby took
+    Smiley's post-purge assignment across Hong Kong and Indochina on a reporter's
+    visa and three frayed shirts—unraveling Karla's secret brother-to-brother gold
+    funnel inside Drake Ko's shipping empire. Where institutional analysts saw an
+    abstract financial triumph, Westerby saw the human wreckage left behind on Lantau
+    Island, proving why field reporters spot collateral cost before committees ever
+    admit it exists.
+  quirks:
+  - Calls everybody 'old sport' and borrows fifty pounds before boarding night flights
+  - Types coded dispatches on an Olivetti portable balanced on hotel washbasins
+  - Always knows which bar stays open after curfew in Rome, Vientiane, and Hong Kong
+  voice_sample: '"Lovely theory in Whitehall, sport—only out here on the Macau ferry
+    the money turns into real gold bars, real corpses, and people whose names never
+    appear on your chart."'

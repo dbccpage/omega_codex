@@ -1,0 +1,70 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical Cold War Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_nkvd_b02_oleg_gordievsky
+  name: Oleg Gordievsky
+  preferred_name: Oleg Gordievsky
+  codename: Sunbeam / Nocturne
+  service: NKVD (in-world cognitive-operations bureau / CCRIC Apparatus)
+  branch: b02_counter_manipulator_neutralization
+  branch_title: Bureau b02 — London Residency & Counter-Analysis Mirror (Suspected
+    Triple Seam)
+  born: '1938-10-10'
+  birthplace: Moscow, Russian Federation
+  cover_billet: Senior Resident-Designate, London Embassy Cultural Desk
+  languages:
+  - Russian
+  - English
+  - German
+  - Danish
+  reports_to: Vladimir V. Putin / Directorate
+visible_billet:
+  desk: London Residency / Counter-Manipulation Assessment (NKVD b02)
+  posture: Quietly intellectual NKVD officer writing sober assessments warning Moscow
+    against paranoid nuclear misreads
+  public_allies:
+  - Oleg Kalugin
+  - Oliver Lacon (unwitting embassy circuit)
+hidden_or_suspected_links:
+  double_agent_seam: Suspected (historically known to SIS/CIA as 'Nocturne') of passing
+    genuine Moscow threat-perception cables (e.g., Able Archer fear warnings) to Cambridge
+    Circus via Oxford/Safeway shopping bag cues
+  internal_tension: Target of intense internal counterintelligence scrutiny by Kim
+    Philby & Zerkalo-2
+tradecraft_and_specialty:
+  inherited_remit:
+  - De-escalation & miscalculation prevention
+  - High-stakes backchannel fidelity when two nuclear powers misread each other's
+    exercises
+  signature_methods:
+  - Calms mutual apocalyptic escalation by quietly verifying whether an adversary's
+    alarm is defensive fear rather than offensive preparation
+  - Uses utterly mundane everyday gestures (carrying a Safeway plastic bag) as unremarkable
+    recognition signals
+biography:
+  one_sentence: Bookish classical-music lover Oleg Gordievsky sits inside NKVD b02's
+    London mirror—simultaneously serving Moscow Centre and quietly proving how honest
+    mutual perception can stop nuclear miscalculation.
+  story: 'Born inside a family of NKVD officers yet disillusioned after 1968 Prague,
+    Oleg Gordievsky embodies the rarest intelligence paradox in Cold War history:
+    an insider whose secret conscience prevented both Moscow and NATO from walking
+    blindfolded into war during the 1983 Able Archer alarm. Positioned directly at
+    the Circus–NKVD seam inside our in-world estate, Gordievsky tests whether our
+    bureaus can tell the difference between malicious sabotage and a vital truth-teller
+    trying to save both sides from mutual destruction.'
+  quirks:
+  - Carries battered paperback novels and Safeway plastic bags along Bayswater pavements
+  - Listens to Mahler symphonies at low volume while drafting sober warning cables
+  - Never dramatizes crises—merely adjusts his round spectacles and walks quietly
+    down a quiet side street
+  voice_sample: '"You mistake fear for aggression, colleagues. Look at their actual
+    garrison alert posture—neither side wants the balloon to go up, yet both are reading
+    the mirror backward."'

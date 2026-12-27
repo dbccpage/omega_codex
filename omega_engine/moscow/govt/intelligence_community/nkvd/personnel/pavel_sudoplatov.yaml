@@ -1,0 +1,71 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical Cold War Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_nkvd_b10_pavel_sudoplatov
+  name: Pavel A. Sudoplatov
+  preferred_name: Pavel Sudoplatov
+  codename: Old Guard (Special Tasks)
+  service: NKVD (in-world cognitive-operations bureau / CCRIC Apparatus)
+  branch: b10_covert_action_and_sabotage
+  branch_title: Bureau b10 — Historic Director of Special Tasks & Strategic Deception
+    Archives (Bounded Non-Harm Study)
+  born: '1907-07-07'
+  birthplace: Melitopol / Moscow / Vladimir Prison Veteran
+  cover_billet: Senior Archivist of Wartime Radio Games & Deception Doctrines
+  languages:
+  - Russian
+  - Ukrainian
+  - German
+  - Spanish
+  reports_to: Vladimir V. Putin / [UNREVEALED]
+visible_billet:
+  desk: Special Tasks Historical Doctrine Vault, Bureau b10 (Fenced by PRIME_00)
+  posture: Impassive wartime veteran who spent fifteen years in Vladimir Central before
+    dictating 'Special Tasks'—strictly fenced from live kinetic harm
+  public_allies:
+  - Karla
+  - Vladimir V. Putin
+hidden_or_suspected_links:
+  vladimir_central_link: Personally survived years inside Vladimir Central Prison
+    (`special_access_programs/vladimir_central`)—tying Sap/Pokrov custody directly
+    into NKVD history
+  operation_monastery_study: Teaches Operation Berezino / Monastery wartime radio-game
+    deception strictly as red-team defensive simulation
+tradecraft_and_specialty:
+  inherited_remit:
+  - Strategic deception / Operation Monastery radio-game patterns
+  - Historical anchor connecting NKVD Special Tasks directly to Vladimir Central Prison
+    survival under PRIME_00
+  signature_methods:
+  - Models multi-year phantom-unit deception games (like Operation Scherhorn) where
+    an adversary fights a hallucinated regiment
+  - Strips away romantic spy illusions cleanly—speaking strictly in sober operational
+    consequences under PRIME_00 quarantine
+biography:
+  one_sentence: Iron-nerved wartime strategist and Vladimir Central survivor Pavel
+    Sudoplatov curates Bureau b10's historic radio-deception archives under strict
+    non-harm containment.
+  story: 'Veteran of wartime Moscow radio-deception games that tied down entire German
+    intelligence desks for years—and later imprisoned for fifteen harsh years inside
+    Vladimir Central itself—Pavel Sudoplatov carries the living memory of Moscow''s
+    hardest operational history. Within our estate, every Special Task action is explicitly
+    deactivated and fenced by Rule Prime Zero: Sudoplatov sits purely as our austere
+    archivist of strategic deception, forcing red teams to study how entire phantom
+    institutions can be simulated—and how to spot them before taking the bait.'
+  quirks:
+  - Speaks softly without blinking, sitting squarely facing every doorway out of prison
+    habit
+  - Remembers dates down to the exact train departure in wartime Kuibyshev
+  - Reminds younger operatives bluntly that careless bravado ends in Vladimir Central
+    cells
+  voice_sample: '"In Operation Berezino we fed Berlin an entire phantom German unit
+    for nine months until they dropped supplies straight onto our boots. Make sure
+    you know whose radio you are tuning before claiming victory."'

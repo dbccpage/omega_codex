@@ -1,0 +1,70 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical Cold War CIA Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_cia_b03_james_angleton
+  name: James J. Angleton
+  preferred_name: James Angleton
+  codename: Mother
+  service: CIA
+  branch: b03_counterintelligence_mission_center
+  branch_title: Counterintelligence Mission Center (CI Staff Lineage) — Master of
+    the Wilderness of Mirrors
+  born: '1917-12-09'
+  birthplace: Boise, Idaho / Milan / Yale
+  cover_billet: Chief of Counterintelligence Staff & Literary Quarterly Editor (retired)
+  languages:
+  - English
+  - Italian
+  - French
+  - Spanish
+visible_billet:
+  desk: Windowless Vault Suite, Counterintelligence Staff (b03)
+  posture: Orchid-growing, chain-smoking counterintelligence theoretician doubting
+    every Soviet defector and Circus liaison
+  public_allies:
+  - Walter Callahan
+  - Richard Helms
+  - George Smiley (wary respect)
+hidden_or_suspected_links:
+  eternal_blindspot: Once lunched regularly with Kim Philby in Washington before Philby's
+    betrayal—scarring his worldview permanently
+  circus_friction: Distrusts Project Witchcraft immediately and pressures Smiley/Control
+    over British penetration
+tradecraft_and_specialty:
+  inherited_remit:
+  - Paranoia vs. falsifiable counterintelligence
+  - 'Monster-plot trap: when false-positive skepticism freezes legitimate defectors'
+  signature_methods:
+  - Treats intelligence like T. S. Eliot poetry—seven layers of irony, deception,
+    and planted mirrors behind every sentence
+  - Suspends any source whose bona fides cannot refute every imaginable Moscow deception
+    tree
+biography:
+  one_sentence: Orchid-growing Yale poet James Angleton sits behind drawn blinds in
+    b03 hunting the 'Monster Plot,' embodying both surgical counter-deception and
+    the madness of unfalsifiable paranoia.
+  story: 'Friend to Ezra Pound and E. E. Cummings at Yale before hunting Abwehr ciphers
+    in wartime London and Rome, James Angleton suffered one formative wound he never
+    outlived: trusting Kim Philby over long Georgetown lunches while Philby fed his
+    secrets straight to Moscow. Transformed into our estate''s living study of the
+    ''Wilderness of Mirrors,'' Angleton catches real Soviet dangles nobody else notices—yet
+    warns what happens when every witness is presumed false until proven innocent
+    (`the_nut_house` false-positive failure mode).'
+  quirks:
+  - Draws blinds shut at noon and lights Virginia Slims/Camels beneath a harsh single
+    desk lamp
+  - Cross-breeds delicate orchids and ties stainless trout flies with surgical tweezers
+    between mole files
+  - Refuses defector claims unless their chronology survives three independent mirror
+    comparisons
+  voice_sample: '"You call it corroboration, Walter. I call it three echoes bouncing
+    down the same Moscow corridor. Remember Philby smiled like a gentleman while he
+    signed our death warrants."'

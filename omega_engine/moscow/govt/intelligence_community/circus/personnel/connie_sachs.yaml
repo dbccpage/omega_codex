@@ -1,0 +1,67 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_d04_connie_sachs
+  name: Connie Sachs
+  preferred_name: Connie Sachs
+  codename: Mother Russia
+  service: The Circus (SIS / MI6 in-world)
+  branch: d04_counter_intelligence_sections
+  branch_title: Head of Moscow Research & Biographical Memory Archive (Oxford Retreat)
+  born: '1912-01-27'
+  birthplace: Oxford, England, United Kingdom
+  cover_billet: Senior Research Fellow in Russian Emigre Prosopography, Oxford
+  languages:
+  - English
+  - Russian
+  - Polish
+  - German
+  - French
+visible_billet:
+  desk: Retired Moscow Directorate Research Chair (Purged by Alleline)
+  posture: Arthritic, chain-smoking Oxford scholar exiled after discovering Polyakov's
+    true cover
+  public_allies:
+  - George Smiley
+  - Control
+hidden_or_suspected_links:
+  key_memory_fragment: Remembers 'poor darling Alexei Polyakov' switching Soviet London
+    cultural cover to run Karla's goldmine
+  purge_victim: Sacked by Alleline precisely because her Soviet memory endangered
+    Witchcraft
+tradecraft_and_specialty:
+  inherited_remit:
+  - Institutional memory, Soviet personnel prosopography, and pattern recollection
+    against historical revision
+  signature_methods:
+  - Carries forty years of NKVD/KGB cadet rosters, mistresses, train dates, and Moscow
+    Conservatory scandals in total recall
+  - Spots fabricated defector legends in seconds simply from a cadet's promotion timing
+    or Odessa dialect
+biography:
+  one_sentence: Exiled to a damp Oxford cottage full of dogs and gin bottles, Connie
+    Sachs holds the Circus's entire human memory of Moscow Centre inside her arthritic
+    head.
+  story: She knew every KGB Centre cadet class from the thirties forward—their mothers'
+    maiden names, their jealousies, and which cultural attaché actually ran special
+    tasks under diplomatic cover. When Connie spotted Alexei Polyakov's cover switching
+    at the Soviet Embassy just as Source Merlin began raining gold into Alleline's
+    lap, Alleline kicked her out with a thin pension. One evening on her Oxford sofa
+    with Smiley and a thermos of gin was all it took for her memory to snap the Witchcraft
+    puzzle open.
+  quirks:
+  - Calls every promising young analyst 'my lovely boy' while pouring double gins
+    into chipped teacups
+  - Surrounds herself with wet spaniels and yellowed White Russian photograph albums
+  - Weeps unabashedly for 'poor lost boys' who betrayed a cleaner world she remembers
+  voice_sample: '"Poor darling Alexei Polyakov—cultural attaché my left foot, George!
+    Wait till I show you his 1958 Karla cadet snapshot, if Alleline hasn''t burned
+    the bloody cupboard."'

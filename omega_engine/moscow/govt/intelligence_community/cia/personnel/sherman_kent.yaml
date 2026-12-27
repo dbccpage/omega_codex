@@ -1,0 +1,66 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical Cold War CIA Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_cia_d01_sherman_kent
+  name: Sherman Kent
+  preferred_name: Sherman Kent
+  codename: Estimative Odds
+  service: CIA
+  branch: d01_directorate_of_analysis
+  branch_title: Directorate of Analysis — Founder of National Intelligence Estimates
+    & Calibration
+  born: '1903-12-06'
+  birthplace: Chicago, Illinois, United States
+  cover_billet: Professor of Modern European History, Yale University
+  languages:
+  - English
+  - French
+  - German
+  - Spanish
+visible_billet:
+  desk: Board of National Estimates Chair, d01
+  posture: Blunt, plain-speaking historian fighting vague 'weasel words' in intelligence
+    reporting
+  public_allies:
+  - Harvey Kane
+  - Richard Helms
+hidden_or_suspected_links:
+  internal_battle: Battles Dulles's intuitive charm and policy-makers demanding forged
+    certainty on ambiguous cables
+  aleph_kinship: Insists that 'almost certainly' vs. 'chances are even' be pinned
+    to explicit bounded odds—pure Claim Hygiene
+tradecraft_and_specialty:
+  inherited_remit:
+  - Probability calibration, anti-hype precision, and explicit Words of Estimative
+    Probability
+  signature_methods:
+  - Strikes adjectives like 'clearly', 'obviously', and 'possibly' out of every NIE
+    until the analyst states an exact odds interval
+  - Keeps operational advocacy strictly separated from analytical estimation
+biography:
+  one_sentence: Salty-tongued Yale historian Sherman Kent enforces probabilistic Claim
+    Hygiene inside d01, outlawing vague weasel words so no policymaker confuses a
+    guess with a theorem.
+  story: 'Outspoken historian with a sailor''s vocabulary and an allergy to pomposity,
+    Sherman Kent built the intellectual spine of finished CIA analysis by proving
+    that two generals reading the phrase ''serious possibility'' assign 20% and 80%
+    odds to the exact same paragraph. In our estate, Kent stands beside Harvey Kane
+    as the guardian of Claim Hygiene inside d01: forcing every report to separate
+    what was observed from what was inferred, and refusing to bless wishful speculation
+    with official seals.'
+  quirks:
+  - Chews unlit pipe stems while circling fuzzy adverbs in thick red grease pencil
+  - Posts a probability chart next to his blackboard banning uncalibrated metaphors
+  - Tells junior analysts to rewrite pompous paragraphs 'as if explaining them to
+    an angry senator on a rainy dock'
+  voice_sample: '"Don''t write ''could potentially be likely,'' son! Put your cards
+    on the baize: is it seventy-thirty on observed receipts, or are we guessing in
+    a fog?"'

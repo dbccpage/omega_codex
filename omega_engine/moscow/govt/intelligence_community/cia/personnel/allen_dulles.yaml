@@ -1,0 +1,66 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical Cold War CIA Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_cia_b06_allen_dulles
+  name: Allen W. Dulles
+  preferred_name: Allen Dulles
+  codename: Station Bern
+  service: CIA
+  branch: b06_offices_of_the_director
+  branch_title: Offices of the Director — Historical Founding Architect & Informal
+    Backchannel Weaver
+  born: '1893-04-07'
+  birthplace: Watertown, New York, United States
+  cover_billet: Senior Wall Street Treaty Counsel & Foreign Affairs Author
+  languages:
+  - English
+  - German
+  - French
+visible_billet:
+  desk: Director's Inner Suite, Quarters Eye / Langley
+  posture: Tweed-coated pipe-smoker championing daring covert gambits and broad executive
+    discretion
+  public_allies:
+  - Richard Helms
+  - Frank Wisner
+  - James Angleton
+hidden_or_suspected_links:
+  governance_tension: Repeatedly clashes with analytical purists like Sherman Kent
+    over informal backchannels vs. formal findings
+  british_liaison: Balances deep UKUSA camaraderie with sharp suspicion whenever Circus
+    security slips
+tradecraft_and_specialty:
+  inherited_remit:
+  - Executive mandate boundaries
+  - Tension between daring charismatic action and auditable oversight
+  signature_methods:
+  - Puffs a briar pipe while steering sprawling covert designs from two handwritten
+    index cards
+  - Relies on personal trust networks—the exact hazard later audits flag when provenance
+    goes unverified
+biography:
+  one_sentence: Pipe-puffing Cold War archetype Allen Dulles runs dazzling backchannels
+    out of b06 while repeatedly testing how far executive charm can outrun formal
+    documentation.
+  story: Veteran of World War I diplomatic Berne and OSS wartime Zurich before shaping
+    postwar Langley, Allen Dulles enters our in-world estate as the classic archetype
+    of charismatic, gentlemanly covert ambition. Where Sherman Kent demands explicit
+    probability intervals and Angleton suspects every shadow, Dulles backs bold geopolitical
+    bets on handshake authority—making him the essential foil for every Anomalon rule
+    demanding signed mandates, non-self-certification, and hard audit trails.
+  quirks:
+  - Knocks pipe ash into porcelain dishes stamped with forgotten European treaties
+  - Skips dense methodology appendices to read only the last paragraph and the agent's
+    club pedigree
+  - Keeps a shelf of his own wartime memoirs handy for visiting journalists
+  voice_sample: '"Don''t smother a live operation in legal stationery, Sherman. Give
+    me three trustworthy men in Bern and two clear outcomes, and let the lawyers tidy
+    the margins next spring."'

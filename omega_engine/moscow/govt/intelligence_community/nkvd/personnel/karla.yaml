@@ -1,0 +1,68 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy — Moscow Centre Foil)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_nkvd_02_karla
+  name: Karla
+  preferred_name: Karla
+  codename: Karla (The Sandman / Thirteenth Directorate)
+  service: NKVD (in-world cognitive-operations bureau / CCRIC Apparatus)
+  branch: 02_directorate_circus
+  branch_title: Head of Directorate 02 (Circus Study Unit & Deep Mole Operations)
+    — Smiley's Silent Shadow
+  born: '1914-01-01'
+  birthplace: Unknown (Spanish Civil War / Soviet Siberia Underground)
+  cover_billet: Unlisted Archivist, Thirteenth Directorate, Moscow Centre
+  languages:
+  - Russian
+  - Spanish
+  - German
+  - English
+  reports_to: Vladimir V. Putin (Deputy Chair) / [UNREVEALED]
+visible_billet:
+  desk: Directorate 02 ('The Circus') — Deep Penetration & Counter-Deception Unit
+  posture: Fanatical, silent chain-smoker of American Chesterfields who runs 'Gerald'
+    inside London
+  public_allies:
+  - Bill Haydon (London asset)
+  - Kim Philby
+  - Vladimir V. Putin
+hidden_or_suspected_links:
+  mortal_weakness: 'Only known human vulnerability: his daughter Alexandra in Switzerland—and
+    the engraved Dunhill lighter George Smiley never claimed back in Delhi'
+  strategic_op: Runs Source Merlin / Operation Witchcraft solely to capture Whitehall
+    while blinding Langley
+tradecraft_and_specialty:
+  inherited_remit:
+  - Deep penetration handler
+  - Silent ideological tenacity matched directly opposite George Smiley
+  signature_methods:
+  - Says nothing during entire interrogations, letting an adversary exhaust themselves
+    talking into silence
+  - Sacrifices expendable peripheral defectors to preserve one priceless mole at the
+    summit of Cambridge Circus
+biography:
+  one_sentence: Silent, grey-haired fanatic and Chesterfield smoker Karla commands
+    Moscow Centre's Circus Directorate opposite George Smiley—treating decades of
+    silence as a scalpel.
+  story: Born in the ideological furnaces of the 1930s and hardened by wartime illegals
+    networks, Karla once sat across a muggy Delhi interrogation cell while a tired
+    British officer named George Smiley offered him sanctuary—and took nothing back
+    except Smiley's inscribed Dunhill lighter. From behind Moscow Centre's frosted
+    glass, Karla built Witchcraft and handled 'Gerald' (Bill Haydon) inside Cambridge
+    Circus—losing only at the Glienicke Bridge when his one unguarded human tenderness
+    fractured his silence.
+  quirks:
+  - Chain-smokes American Chesterfield cigarettes clipped in a silver holder
+  - Carries an engraved Dunhill lighter bearing an English woman's initials he refuses
+    to throw away
+  - Communicates approval exclusively with a quarter-inch nod
+  voice_sample: '"... (lights another Chesterfield with Smiley''s lighter and watches
+    the smoke curl toward the ceiling without uttering a syllable) ..."'

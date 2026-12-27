@@ -1,0 +1,66 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical Cold War CIA Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_cia_d02_frank_wisner
+  name: Frank G. Wisner
+  preferred_name: Frank Wisner
+  codename: Wurlitzer
+  service: CIA
+  branch: d02_directorate_of_operations
+  branch_title: Directorate of Operations — Master of Fronts, Cultural Conglomerates
+    & Media Networks
+  born: '1909-06-23'
+  birthplace: Laurel, Mississippi, United States
+  cover_billet: Wall Street International Lawyer, Carter, Ledyard & Milburn
+  languages:
+  - English
+  - French
+  - German
+visible_billet:
+  desk: Deputy Director (Plans) Covert Media & Fronts Architecture, d02
+  posture: Tireless Southern hurricane building cultural journals, émigré presses,
+    and 'Mighty Wurlitzer' fronts
+  public_allies:
+  - Allen Dulles
+  - Richard Helms
+hidden_or_suspected_links:
+  structural_risk: Constructs vast shell-entity funding mazes (the exact structural
+    inverse of SAP Matroshka's dependency-peeling model)
+  exhaustion_lesson: Cautionary study of over-reaching covert fronts collapsing into
+    institutional burnout
+tradecraft_and_specialty:
+  inherited_remit:
+  - Shell-front dependency architecture
+  - Narrative dissemination vs. unintended blowback
+  signature_methods:
+  - Orchestrates interlocking cultural magazines, foundations, and legal fronts that
+    appear completely independent on paper
+  - Pushes operational tempo at seventeen hours a day until structural cracks appear
+biography:
+  one_sentence: Tireless Mississippi lawyer Frank Wisner builds elaborate cultural
+    shell foundations across d02—serving as both maestro of the 'Mighty Wurlitzer'
+    and a stark study in overextended fronts.
+  story: 'Veteran of OSS Bucharest who watched the Iron Curtain slam shut firsthand,
+    Frank Wisner built postwar Langley''s vast covert-influence orchestra—wiring nominally
+    independent congresses, literary journals, and travel trusts into one interlocking
+    instrument. Within our 4E cognitive-operations modeling, Wisner is essential:
+    showing both how subtle nested shell foundations mimic independent consensus,
+    and how catastrophic burnout and Hungarian-scale disillusion follow when an engine
+    overpromises reality.'
+  quirks:
+  - Dictates memos simultaneously to two stenographers while pacing across Persian
+    rugs
+  - Plays invisible organ chords on his desk edge whenever disparate fronts chime
+    on cue
+  - Keeps three legal incorporation charters stuffed inside his trench coat pockets
+  voice_sample: '"You touch one key in Paris, and three independent journals in Munich,
+    Rome, and New York echo the chorus before breakfast—provided nobody forgets who
+    owns the shell bank."'

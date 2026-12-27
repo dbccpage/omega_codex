@@ -1,0 +1,72 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_d01_control
+  name: Control
+  preferred_name: Control
+  codename: Control
+  service: The Circus (SIS / MI6 in-world)
+  branch: d01_chief_of_service
+  branch_title: Chief of Service ('C') — Former Master of Testify & The Five-Suspect
+    Ledger
+  born: '1906-03-11'
+  birthplace: London, United Kingdom
+  cover_billet: Retired Senior Civil Servant, Foreign & Commonwealth Office
+  languages:
+  - English
+  - German
+  - French
+  - Russian
+visible_billet:
+  desk: Top Floor Corner Office, Cambridge Circus
+  posture: Quiet architect of compartmentalized networks who refuses Source Merlin
+    on instinct
+  public_allies:
+  - George Smiley
+  - Peter Guillam
+  - Oliver Lacon
+hidden_or_suspected_links:
+  suspected_mole_pool:
+  - Tinker (Alleline)
+  - Tailor (Haydon)
+  - Soldier (Bland)
+  - Poor Man (Esterhase)
+  - Beggarman (Smiley)
+  blind_spot: Underestimated how thoroughly Karla turned Operation Testify against
+    him
+tradecraft_and_specialty:
+  inherited_remit:
+  - Executive compartmentalization
+  - Source-vetting refusal when provenance smells too sweet
+  signature_methods:
+  - Tests suspect divisions by withholding critical operational context from all five
+    heirs simultaneously
+  - Spends sleepless midnight hours sketching five-column nursery-rhyme ledgers until
+    his heart gives out
+biography:
+  one_sentence: Gout-ridden and softly spoken, Control distrusts every convenient
+    triumph—especially Source Merlin—to his dying breath in a narrow Cambridge Circus
+    attic.
+  story: An Oxford don turned lifelong spymaster, Control ran the Circus from a dim
+    top-floor office lined with dusty bluebound files and tepid mugs of Nescafe. Convinced
+    that Moscow Centre had planted a deep penetration agent right at the Circus's
+    oak table, he staked his last physical strength on Operation Testify in Czechoslovakia—a
+    fatal gambit conceived in isolation and betrayed before Jim Prideaux even crossed
+    the border. Yet the five-suspect chessboard he left behind gave George Smiley
+    the only map capable of dismantling Witchcraft.
+  quirks:
+  - Stirs cold Nescafe with a fountain pen nib while pretending not to listen
+  - Refers to senior Whitehall politicians strictly as 'the flat-earthers'
+  - Writes suspect rosters only on loose card slips he locks inside a battered Gladstone
+    bag
+  voice_sample: '"Five suspects, George—Tinker, Tailor, Soldier, Poor Man, Beggarman.
+    The Witchcraft stuff is too good to be true, and when something in Moscow looks
+    this generous, somebody at my table is pouring the tea."'

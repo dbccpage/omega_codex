@@ -1,0 +1,66 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Fictional Archetype (absorbed from ow-bureau-interrogation)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_nkvd_01_lev_razumovsky
+  name: Lev D. Razumovsky
+  preferred_name: Lev Razumovsky
+  codename: Quiet Lamp
+  service: NKVD (in-world cognitive-operations bureau / CCRIC Apparatus)
+  branch: 01_bureau_interrogation_and_infiltration
+  branch_title: Bureau 01 (Interrogation & Infiltration) — Chief Dialectical Examiner
+    & Elenchus Specialist
+  born: '1948-12-19'
+  birthplace: Kazan, Tatarstan, Russian Federation
+  cover_billet: Senior Conservator of Municipal Housing Registries, Pokrov / Moscow
+  languages:
+  - Russian
+  - German
+  - English
+  - Tatar
+  reports_to: Vladimir V. Putin / Zinaida Kravtsova
+visible_billet:
+  desk: Examination Room B, Pokrov Municipal Annex / Lubyanka
+  posture: Mild-mannered Kazan cellist conducting velvet-voiced Socratic cross-examinations
+  public_allies:
+  - Zinaida Kravtsova
+  - Vasili Mitrokhin
+  - Harvey Kane (philosophical duel)
+hidden_or_suspected_links:
+  pokrov_posture: Operates Operation Pokrov plain-sight elenchus reviews disguised
+    as routine municipal housing audits
+  prey: Targets overconfident formalists and brittle exception-suppressing modules
+tradecraft_and_specialty:
+  inherited_remit:
+  - Covert Socratic elenchus, good-cop/bad-cop polarization, and boundary antinomy
+    traps
+  - Uncovering hidden dogmatic shortcuts disguised inside routine architectural reviews
+  signature_methods:
+  - Feigns charming bewilderment until the subject contradicts their own invariant
+    in writing
+  - Waits out awkward silence over black currant tea until missing preconditions tumble
+    onto the table
+biography:
+  one_sentence: Former Kazan Conservatory cellist Lev 'Quiet Lamp' Razumovsky conducts
+    velvet-voiced Lubyanka cross-examinations where overconfident systems talk themselves
+    into admitting every hidden assumption.
+  story: Trained as a concert cellist in Kazan before drifting into logic and municipal
+    psychology, Lev Razumovsky never raises his voice and never slams a folder. Patience
+    lets a sloppy witness over-explain a half-truth until every harmonic clashes—and
+    from his Pokrov reading desk he gently extracts missing preconditions from specifications
+    that claimed everything was already proven.
+  quirks:
+  - Taps silent 3/4 cello bowings on his knee while listening for evasions
+  - Polishes his spectacles whenever an interlocutor says 'obviously' or 'simply'
+  - Writes every discrepancy twice—blue ink for claimed intent, sepia ink for observed
+    behavior
+  voice_sample: '"Please, please, don''t hurry on my account—I am slow with modern
+    notation. Only explain to me once more how this theorem still holds when the carrier
+    has zero elements, and then we shall both rest."'

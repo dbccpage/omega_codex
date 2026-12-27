@@ -1,0 +1,66 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_b04_ricki_tarr
+  name: Ricki Tarr
+  preferred_name: Ricki Tarr
+  codename: Tarr
+  service: The Circus (SIS / MI6 in-world)
+  branch: b04_lamplighters_and_scalphunters
+  branch_title: Mobile Scalphunter Field Rogue — Trigger of the Irina / Paris Mole
+    Proof
+  born: '1936-04-12'
+  birthplace: Penang / Perth (Australian background)
+  cover_billet: Charter Freight & Import-Export Trader, Far East & Paris
+  languages:
+  - English
+  - Malay
+  - French
+  - Russian (colloquial)
+visible_billet:
+  desk: Missing / AWOL Field Scalphunter from Singapore Station
+  posture: Flashy, trigger-happy, untrusted mercenary who refuses orders when Irina's
+    tape surfaces
+  public_allies:
+  - Peter Guillam
+  - George Smiley
+hidden_or_suspected_links:
+  explosive_witness: Holds Irina's Hong Kong / Macau notebook proving a senior Circus
+    mole handles Boris's Moscow channel
+  covert_paris_gambit: Lays the live Paris telegram trap with Smiley that forces Haydon
+    straight to the Camden door
+tradecraft_and_specialty:
+  inherited_remit:
+  - Unscheduled HUMINT catalyst, rogue-source verification under duress, and live
+    trap execution
+  signature_methods:
+  - Turns messy street encounters and hotel bar confessions into hard handwritten
+    corroboration
+  - Sends deliberate uncoded tripwire telegrams straight into London Station knowing
+    the mole will read them within an hour
+biography:
+  one_sentence: Swaggering Penang-born Scalphunter Ricki Tarr breaks every standing
+    Circus protocol to bring George Smiley the one handwritten Moscow confession that
+    traps Tailor.
+  story: Too loud for Whitehall and too crooked for peacetime promotion, Ricki Tarr
+    spent years doing Brixton's dirty work across East Asia until a Soviet cipher
+    wife named Irina showed him a black leather notebook in Hong Kong—naming a British
+    mole whose Moscow handler was Karla himself. Smuggled back to London on his own
+    nerve with Moscow assassins three steps behind him, Tarr forced Smiley's inquiry
+    over the finish line by springing the Paris embassy telegram bait.
+  quirks:
+  - Wears white linen suits and flashy watches that make Smiley wince indoors
+  - Carries three currencies and a razor strapped inside his belt lining
+  - Refuses to hand over original notes until he sees hard cash in an envelope for
+    his daughter
+  voice_sample: '"You think I came six thousand miles on fake papers just to tell
+    fairy tales, Mr. Smiley? Irina wrote the mole''s Moscow cover name in ink—wire
+    Paris tonight and see who comes running."'

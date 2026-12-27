@@ -1,0 +1,19 @@
+# The Circus (`circus/personnel/`) — Wave 1 le Carré Cast
+
+**AuthorityEffect:** None (`fictional: true`, `in_world_role_only: true`, `standby`).
+
+| Name | Codename | Branch | File | Summary |
+| :--- | :--- | :--- | :--- | :--- |
+| **Control** | `Control` | `d01_chief_of_service` | [`control.yaml`](control.yaml) | Gout-ridden and softly spoken, Control distrusts every convenient triumph—especially Source Merlin—to his dying breath in a narrow Cambridge Circus attic. |
+| **Percy Alleline** | `Tinker` | `b01_requirements_sections` | [`percy_alleline.yaml`](percy_alleline.yaml) | Son of a Scottish Presbyterian minister, Percy 'Tinker' Alleline rides the dazzling illusion of Project Witchcraft to the Chief's chair while handing Karla the keys to the Circus. |
+| **Bill Haydon** | `Tailor` | `d02_production_controllerates` | [`bill_haydon.yaml`](bill_haydon.yaml) | Effortlessly charming watercolorist and Head of London Station Bill 'Tailor' Haydon embodies the golden insider whose personal brilliance hides Karla's deepest knife inside the Circus. |
+| **Roy Bland** | `Soldier` | `d02_production_controllerates` | [`roy_bland.yaml`](roy_bland.yaml) | Brash former Oxford scholarship boy Roy 'Soldier' Bland works the Polish and Czech underground lines with cynical efficiency—long enough to become suspect number three. |
+| **George Smiley** | `Beggarman` | `d04_counter_intelligence_sections` | [`george_smiley.yaml`](george_smiley.yaml) | Short, bespectacled Oxford Germanist George 'Beggarman' Smiley reconstructs vanished registry ledgers in his Bywater Street study to expose single-source deceits disguised as consensus. |
+| **Toby Esterhase** | `Poor Man` | `b04_lamplighters_and_scalphunters` | [`toby_esterhase.yaml`](toby_esterhase.yaml) | Vienna-schooled gallery proprietor and Lamplighters chief Toby 'Poor Man' Esterhase runs every safehouse, tap, and silent tail around the Circus with silk cuffs and zero trace. |
+| **Peter Guillam** | `Scalphunter Chief` | `b04_lamplighters_and_scalphunters` | [`peter_guillam.yaml`](peter_guillam.yaml) | Younger, hawk-featured Scalphunters chief Peter Guillam smuggles locked Registry books past Alleline's guards so George Smiley has raw timber to hunt the mole. |
+| **Connie Sachs** | `Mother Russia` | `d04_counter_intelligence_sections` | [`connie_sachs.yaml`](connie_sachs.yaml) | Exiled to a damp Oxford cottage full of dogs and gin bottles, Connie Sachs holds the Circus's entire human memory of Moscow Centre inside her arthritic head. |
+| **Ricki Tarr** | `Tarr` | `b04_lamplighters_and_scalphunters` | [`ricki_tarr.yaml`](ricki_tarr.yaml) | Swaggering Penang-born Scalphunter Ricki Tarr breaks every standing Circus protocol to bring George Smiley the one handwritten Moscow confession that traps Tailor. |
+| **Jim Prideaux** | `Ellis` | `b03_training_establishment` | [`jim_prideaux.yaml`](jim_prideaux.yaml) | Hard-faced Sarratt legend Jim Prideaux survives two bullets in a Bohemian forest—only to discover in his Devon caravan that his oldest friend sold him out. |
+| **Jerry Westerby** | `The Honourable Schoolboy` | `b04_lamplighters_and_scalphunters` | [`jerry_westerby.yaml`](jerry_westerby.yaml) | Crinkled newspaper stringer and disgraced aristocrat Jerry Westerby follows dirty gold transfers from Soho basements to Macau ferries while refusing to let grand strategy erase the human price. |
+| **Oliver Lacon** | `Whitehall Mandate` | `b01_requirements_sections` | [`oliver_lacon.yaml`](oliver_lacon.yaml) | Brisk, squash-playing Whitehall mandarin Oliver Lacon hires George Smiley to wash the Circus's dirty linen—preferably inside a locked cellar where the Americans won't notice. |
+| **Retired Inspector Mendel** | `Mitcham Cutout` | `b02_allied_liaison` | [`inspector_mendel.yaml`](inspector_mendel.yaml) | Retired Special Branch detective Inspector Mendel tends suburban hives in Mitcham while serving as the one unbribable pair of eyes outside Cambridge Circus. |
