@@ -12,6 +12,7 @@
 - `MECHANIZED_CANONICAL`: Elaborated with zero `sorry`, zero `admit`, zero custom `axiom`, and zero `native_decide` in `fm/lean/NormalForms/`.
 - `MECHANIZED_SIBLING_ALEPH`: Elaborated in sibling canonical module `fm/lean/Aleph/NormalForm.lean` (cross-referenced, not duplicated).
 - `STAGED_TEMP_LEAN4`: Present in `atlas/ANA-057-NORMAL-FORMS/lean4/` only; has not cleared promotion to `fm/lean/NormalForms/`.
+- `TESTED_RUST_ONLY`: Finite checker or invariant implemented and tested in `src/normal_forms/`; the general Lean proof remains open.
 - `TESTED_RUST`: Implemented in existing Rust code under `code/rust/`; consolidation into `src/normal_forms/` is pending.
 - `OPEN`: Contract obligation or theorem statement not yet discharged in canonical Lean.
 - `SCOPE_FENCE`: Explicit boundary rule constraining interpretation of all rows.
@@ -34,7 +35,7 @@
 | `NF-05` | Data at Rest | `MECHANIZED_CANONICAL` | Semantic 6NF (no proper covering lossless decomposition of at least two parts) holds iff every lossless covering JD is trivial, and for heading size ≥ 2 iff the maximal-proper projection family is not lossless (`OWE-7005`). Uses `Classical.choice` in `trivial_jd_characterization`. Heading-coverage refusal tested in `src/normal_forms/`. | `fm/lean/NormalForms/SnfRetirement/SixNf.lean`; `src/normal_forms/src/relational/six_nf.rs` |
 | `NF-06` | Data at Rest | `MECHANIZED_CANONICAL` | A faithful finite-column countermodel establishes 6NF on `finiteFDModels fds`, whereas singleton (`Subsingleton`) column domains fail 6NF for any `legal` predicate at heading size ≥ 2 (`OWE-7005`). Subsingleton boundary tested in `src/normal_forms/`. | `fm/lean/NormalForms/SnfRetirement/SixNfDomains.lean`; `src/normal_forms/src/relational/six_nf.rs` |
 | `NF-07` | Data at Rest | `MECHANIZED_CANONICAL` | Constructive 0NF parse-soundness (`route0NF_sound`), decidable FD soundness (`satisfiesFDB_sound`), `fd_implies_mvd`, Heath (1971) FD binary lossless join (`heath_lossless_join`), and Fagin (1977) MVD binary lossless join (`fagin_mvd_lossless_join`), all with zero axioms (`import Init`). Lossy-join rejection and splits tested in `src/normal_forms/`. | `fm/lean/NormalForms/RelationalDecompositions.lean`; `src/normal_forms/src/relational/decomposition.rs` |
-| `NF-27` | Data at Rest | `OPEN` | Remaining unpromoted classical relational obligations: Codd↔Zaniolo 3NF equivalence, EKNF/ETNF/5NF inclusions, DKNF fragment characterization, and NF2 nest/unnest isomorphism. | `lean4/NormalForms.lean` (staged draft placeholders) |
+| `NF-27` | Data at Rest | `OPEN` | Remaining unpromoted classical relational obligations: Codd↔Zaniolo 3NF equivalence, EKNF/ETNF/5NF inclusions, DKNF fragment characterization, and NF2 nest/unnest isomorphism. Finite Rust checkers for ETNF/RFNF/SKNF/DKNF, NF2 nest/unnest, GYO, temporal 6NF, and Tsou-Fischer decomposition are implemented under `NF-31`; the general Lean theorems remain open. | `lean4/NormalForms.lean` (staged draft placeholders) |
 
 ### Regime 2 — Data in Motion (BQNF & Change)
 
@@ -46,14 +47,14 @@
 | `NF-11` | Data in Motion | `MECHANIZED_CANONICAL` | Bounded quantile-sketch deletion routing returns `Repair` iff a non-empty sketch stays within scaled tolerance, and `Recompute` when missing, empty, or exceeding tolerance (`OWE-4370`). | `fm/lean/NormalForms/NormalFormsCore.lean`; `FiniteNormalFormObligations.lean` |
 | `NF-12` | Data in Motion | `TESTED_RUST` | Finite directed-multigraph exactness checker returns either a vertex potential verified edge-by-edge or a closed walk with nonzero signed circulation using checked `i64` arithmetic (overflow refuses). Consolidated with typed `ExactnessError` in `src/normal_forms/`. | `src/normal_forms/src/cochain/exactness.rs` (legacy: `code/rust/checks/checks_g03/{bqnf_exactness,bqnf_slice}.rs`) |
 | `NF-13` | Data in Motion | `MECHANIZED_CANONICAL` | 5-way exhaustive routing on `SignPacketMetrics` (`ExactRepair`, `ClosedResidual`, `OpenSignObstruction`, `SplitBrainRefusal`, `ClosureFailure`). | `fm/lean/NormalForms/BqnfSignPacket.lean` |
-| `NF-14` | Data in Motion | `OPEN` | General contract obligations `bqnf.boundary_exactness` (section 6.1) and `bqnf.boundary_repair_soundness` (section 6.2) of `nf.change.bqnf` remain open beyond the finite integer slices above. | `docs/normal_forms/atlas_claim_ledger.md` |
+| `NF-14` | Data in Motion | `OPEN` | General contract obligations `bqnf.boundary_exactness` (section 6.1) and `bqnf.boundary_repair_soundness` (section 6.2) of `nf.change.bqnf` remain open beyond the finite integer slices above. The finite CDC slice is now implemented and tested in Rust: a non-insert CDC event with a missing before-image and corrupt CDC payloads refuse fail-closed (`NF-30`). | `docs/normal_forms/atlas_claim_ledger.md` |
 
 ### Regime 3 — Data in Representation (Canonicalizers & AlephIR)
 
 | ID | Regime | Status | Statement | Canonical Owner / Reference |
 | --- | --- | --- | --- | --- |
 | `NF-15` | Representation | `MECHANIZED_SIBLING_ALEPH` | Restricted-context observational equivalence (`equivL`), complete hitting-profile invariant (`profile`), unique maximal saturated representative (`satL`), and unrestricted observable-region recovery (`A04`–`A07`). Cross-referenced without copying; finite mirror tested in `src/normal_forms/`. | `fm/lean/Aleph/NormalForm.lean`; `src/normal_forms/src/domain/hitting_profile.rs` |
-| `NF-16` | Representation | `STAGED_TEMP_LEAN4` | Draft constructive `Canonicalizer`, `MasterNormalForm`, finite kernel-refinement decoder (`decodeFromFinite_correct`), BQNF update congruence, and certificate/authority separation (`mintAuthority`) reside in temporary staging. | `lean4/AlephIR.lean` (pending promotion) |
+| `NF-16` | Representation | `MECHANIZED_CANONICAL` | Constructive `Canonicalizer`, `MasterNormalForm`, finite kernel-refinement decoder (`decodeFromFinite_correct`), BQNF update congruence, and certificate/authority separation (`mintAuthority`), promoted from staging into the canonical home with `import Init` only and `#print axioms` recorded for every public theorem. The staging file remains in `lean4/` as the promotion source. | `fm/lean/NormalForms/AlephIR.lean` (promoted from `lean4/AlephIR.lean`) |
 
 ### Regime 4 — Data Under Observation (Epistemic, AONF & EQNF)
 
@@ -74,3 +75,17 @@
 | `NF-24` | Substrate | `MECHANIZED_CANONICAL` | ZFNF integer arithmetic step (`dualObj - primalObj = 0 → primalObj = dualObj`) and positive-gap escalation routing (`OWE-4375`). Full LP feasibility/duality optimality stays `OPEN`. | `fm/lean/NormalForms/NormalFormsCore.lean`; `FiniteNormalFormObligations.lean` |
 | `NF-25` | Substrate | `TESTED_RUST` | `smplx.nf.contract.v0` envelope deserialization, strict `AuthorityEffect::None` fence, closed 16-member terminal enum, `CATEGORY_CONFUSION` demarcation, and live 112-ID corpus audit (11 true NFs, 101 extended forms, known duplicate `nf.physics.bqnf_fsign`) verified in `src/normal_forms/`. | `src/normal_forms/src/contracts/mod.rs` (legacy: `code/rust/core/contracts/normal_forms.rs`, `code/rust/checks/normal_forms/`) |
 | `NF-26` | Substrate | `OPEN` | Remaining declared corpus proof obligations across the 112 distinct contract IDs (60 `proof_obligations` rows logged in `docs/normal_forms/atlas_claim_ledger.md` and `dag/derivations/10_snf_retirement/`). Sealed SHA-256 `LossLedger` custody and tamper refusal implemented in `src/normal_forms/src/composition/`. | `docs/normal_forms/atlas_claim_ledger.md`; `src/normal_forms/src/composition/ledger.rs` |
+
+### Regime 6 — Ported Subsystems (v0.5.0)
+
+| ID | Regime | Status | Statement | Canonical Owner / Reference |
+| --- | --- | --- | --- | --- |
+| `NF-28` | Substrate | `TESTED_RUST_ONLY` | Typed ROP carriers (`Ok`, `Err`, structured `Refusal` with canonical terminal, defect code, and evidence boundary) with non-escalating conversion; finite authority law mechanized. | `src/normal_forms/src/rop/mod.rs`; `fm/lean/NormalForms/FinitePipelineLaws.lean` |
+| `NF-29` | Substrate | `TESTED_RUST_ONLY` | Golden schemas, contract parser, v0/v1 validators, v0-to-v1 migration, catalog/inventory, schema totality, SQL rendering, and domain index ports. | `src/normal_forms/src/contracts/{golden,parser}.rs` |
+| `NF-30` | Data in Motion | `TESTED_RUST_ONLY` | BQNF repair, validator, F-sign, fixture ports, deterministic CDC replay, sales cochain, and S(n) dispatch ports. | `src/normal_forms/src/cochain/repair.rs` |
+| `NF-31` | Data at Rest | `TESTED_RUST_ONLY` | Relational extension checkers: MVD chase step, ETNF/RFNF/SKNF/DKNF, NF2 nest/unnest with non-PNF counterexample, GYO acyclicity, temporal 6NF intervals, Tsou-Fischer BCNF tree. | `src/normal_forms/src/relational/extensions.rs` |
+| `NF-32` | Observation | `TESTED_RUST_ONLY` | Domain form ports: ASRF guard, quantum weight normalization, reconciliation diff, finite topology check, tower-form levels; ASRF finite laws mechanized. | `src/normal_forms/src/domain/forms.rs`; `fm/lean/NormalForms/FinitePipelineLaws.lean` |
+| `NF-33` | Representation | `TESTED_RUST_ONLY` | Tower grammar, parser, and golden corpus port with parse/render round trip. | `src/normal_forms/src/tower/mod.rs` |
+| `NF-34` | Representation | `MECHANIZED_CANONICAL` | NF-IR kernel evaluation, scalar lowering, subsumption lattice with dead-check elimination, and wiring joins; decoder soundness mechanized in `AlephIR` (see `NF-16`). | `src/normal_forms/src/ir/mod.rs`; `fm/lean/NormalForms/AlephIR.lean` |
+| `NF-35` | Data in Motion | `TESTED_RUST_ONLY` | Multi-hop composition: relational projection/rejoin hop, transport hop with sealed loss ledger, watermark monotonicity, and the four worked examples (observer freshness, paid revenue, reconciliation, unverified certificate). | `src/normal_forms/src/composition/multi_hop.rs` |
+| `NF-36` | Observation | `TESTED_RUST_ONLY` | AI/RAG/MCP pipeline: WDNF candidate cut, OBNF projection collision, CODA_MUR projection with exact token conservation and sealed loss ledger, ASRF guard, and observer freshness gate, returning typed receipts with `AuthorityEffect::None`; token conservation and protected-determinant refusal mechanized in finite form. | `src/normal_forms/src/ai/mod.rs`; `fm/lean/NormalForms/FinitePipelineLaws.lean` |

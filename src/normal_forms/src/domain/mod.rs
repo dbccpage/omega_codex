@@ -4,7 +4,7 @@
 //! AuthorityEffect: None.
 
 pub mod epistemic_quotient;
+pub mod forms;
 pub mod freshness;
 pub mod hitting_profile;
 pub mod passage;
-

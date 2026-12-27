@@ -52,3 +52,21 @@ Pending module to migrate: `ir/`.
 | `code/rust/checks/normal_forms/` | `domain/`, `contracts/`, `cochain/`, `composition/`, `ir/`, 29 tests | Pending migration of `relational/`, `domain/`, `composition/`, `ir/` |
 | `atlas/ANA-000-ALEPH/code/rust/src/smith_normal_form.rs` | Integer Smith normal form | Pending |
 | `atlas/ANA-005-SMPLX/000_simplex_autop/code/auto_p/compiler/sql_normal_form.rs` | Single-profile AutoP BCNF SQLite compiler | Pending |
+
+## Ported subsystems (v0.5.0, `NF-28`–`NF-36`)
+
+All of `atlas/ANA-057-NORMAL-FORMS/code/` is ported into this crate; the
+per-file accounting is `source_port_coverage` in
+`atlas/ANA-057-NORMAL-FORMS/paper_rust_reference_map.yaml`.
+
+| Module | Port |
+| --- | --- |
+| `rop/` | Typed Ok/Err/Refusal result carriers (`NF-28`) |
+| `contracts/{golden,parser}.rs` | Golden schemas, parser, v0/v1, migration, catalog, totality, SQL (`NF-29`) |
+| `cochain/repair.rs` | BQNF repair/validator/F-sign, CDC replay, sales cochain, S(n) dispatch (`NF-30`) |
+| `relational/extensions.rs` | MVD, ETNF/RFNF/SKNF/DKNF, NF2, GYO, temporal 6NF, Tsou-Fischer (`NF-31`) |
+| `domain/forms.rs` | ASRF, quantum, reconciliation, topology, tower forms (`NF-32`) |
+| `tower/` | Tower grammar, parser, golden corpus (`NF-33`) |
+| `ir/` | NF-IR kernel, lowering, subsumption, wiring, finite decoder (`NF-34`, `NF-16`) |
+| `composition/multi_hop.rs` | Multi-hop composition and four worked examples (`NF-35`) |
+| `ai/` | RAG/MCP pipeline: WDNF/OBNF, CODA_MUR/TBNF, ASRF, freshness (`NF-36`) |

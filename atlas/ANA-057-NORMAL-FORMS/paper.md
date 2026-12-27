@@ -1,7 +1,7 @@
 ---
 paper_id: ANA-057-NORMAL-FORMS
 title: "Normal Forms Across Five Regimes: Classical Relational Decompositions, Boundary Quotients, Switching Laws, and Contract Demarcation"
-version: v0.4.0
+version: v0.5.0
 authority_effect: None
 certified_implies_authorized: false
 canonical_lean_root: fm/lean/NormalForms
@@ -20,7 +20,7 @@ change_log: paper_change_log.md
 
 ## Abstract
 
-This paper consolidates the Omega Codex normal-forms program (`ANA-057-NORMAL-FORMS`) into one claim-indexed specification tying canonical Lean 4 modules ([`fm/lean/NormalForms/`](../../fm/lean/NormalForms/README.md)) and an offline Rust checker crate ([`src/normal_forms/`](../../src/normal_forms/README.md)) to a 112-contract catalog (`smplx.nf.contract.v0`). The record keeps 11 classical relational true normal forms strictly separated from 101 extended, operational, cochain, epistemic, and physics form contracts, and documents every countermodel, unresolved discrepancy, and open proof obligation alongside the claims that are currently mechanized or tested (`NF-01`–`NF-27`).
+This paper consolidates the Omega Codex normal-forms program (`ANA-057-NORMAL-FORMS`) into one claim-indexed specification tying canonical Lean 4 modules ([`fm/lean/NormalForms/`](../../fm/lean/NormalForms/README.md)) and an offline Rust checker crate ([`src/normal_forms/`](../../src/normal_forms/README.md)) to a 112-contract catalog (`smplx.nf.contract.v0`). The record keeps 11 classical relational true normal forms strictly separated from 101 extended, operational, cochain, epistemic, and physics form contracts, and documents every countermodel, unresolved discrepancy, and open proof obligation alongside the claims that are currently mechanized or tested (`NF-01`–`NF-36`).
 
 ## 1. Scope Fences and Demarcation (`NF-01`, `NF-02`)
 
@@ -46,12 +46,12 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 - **`NF-11` (Quantile Sketch Tolerance Routing):** `NormalFormsCore` (`OWE-4370`) routes scaled integer quantile sketches to `Repair` iff non-empty and within tolerance, and to `Recompute` otherwise. This checks routing rules only, not estimator accuracy.
 - **`NF-12` (Multigraph Exactness Checker):** `src/normal_forms/src/cochain/exactness.rs` (consolidating `code/rust/checks/checks_g03/bqnf_exactness.rs` with typed `ExactnessError`) returns either a verified vertex potential or a closed walk with nonzero signed circulation using checked `i64` arithmetic. Tested across the 5 shared fixtures plus parallel edges, nonzero self-loops, invalid endpoints, and `i64::MIN` reversal overflow refusal.
 - **`NF-13` (Sign-Packet Exhaustive Routing):** `BqnfSignPacket` and `src/normal_forms/src/cochain/sign_packet.rs` implement 5-way exhaustive routing (`ExactRepair`, `ClosedResidual`, `OpenSignObstruction`, `SplitBrainRefusal`, `ClosureFailure`).
-- **`NF-14` (`OPEN` — General BQNF Contract Obligations):** Contract obligations `bqnf.boundary_exactness` (section 6.1) and `bqnf.boundary_repair_soundness` (section 6.2) of `nf.change.bqnf` remain open beyond the finite integer slices above. Note: an older developer skill described BQNF as "BigQuery Normal Form"; the contract specification is Boundary-Quotient Normal Form.
+- **`NF-14` (`OPEN` — General BQNF Contract Obligations):** Contract obligations `bqnf.boundary_exactness` (section 6.1) and `bqnf.boundary_repair_soundness` (section 6.2) of `nf.change.bqnf` remain open beyond the finite integer slices above. Note: an older developer skill described BQNF as "BigQuery Normal Form"; the contract specification is Boundary-Quotient Normal Form. The finite CDC slice of this claim is implemented and tested in Rust under `NF-30` (missing before-image and corrupt payload refusal); the general obligations remain open.
 
 ## 4. Regime 3 — Data in Representation: Canonicalizers and IR (`NF-15`, `NF-16`)
 
 - **`NF-15` (Hitting-Profile Normal Form):** Sibling canonical module `fm/lean/Aleph/NormalForm.lean` (`A04`–`A07`) formalizes restricted-context observational equivalence (`equivL`), the complete hitting-profile invariant (`profile_complete_invariant`), the unique maximal saturated representative (`satL`, `sat_idem`, `sat_unique_maximal`), and the unrestricted observable-region recovery criterion (`full_recovery_iff`). Cross-referenced without copying.
-- **`NF-16` (`STAGED_TEMP_LEAN4` — AlephIR):** `atlas/ANA-057-NORMAL-FORMS/lean4/AlephIR.lean` holds staged definitions for constructive `Canonicalizer`, `MasterNormalForm`, finite kernel-refinement decoder (`decodeFromFinite_correct`), BQNF update congruence, and certificate/authority separation (`mintAuthority`), awaiting promotion to `fm/lean/NormalForms/`.
+- **`NF-16` (`MECHANIZED_CANONICAL` — AlephIR):** Promoted to `fm/lean/NormalForms/AlephIR.lean` with `import Init` only and `#print axioms` recorded for every public theorem: constructive `Canonicalizer`, `MasterNormalForm`, finite kernel-refinement decoder (`decodeFromFinite_correct`), BQNF update congruence, and certificate/authority separation (`mintAuthority`). The staging file remains in `lean4/` as the promotion source.
 
 ## 5. Regime 4 — Data Under Observation: Epistemic, AONF, and EQNF (`NF-17`–`NF-19`)
 
@@ -69,13 +69,25 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 - **`NF-25` (Contract Envelope and Corpus Audit):** `src/normal_forms/src/contracts/mod.rs` consolidates `smplx.nf.contract.v0` validation, closed 16-member `CanonicalTerminal`, `BoundaryRecord`, and live auditing across the 112 distinct corpus IDs (11 true NFs, 101 extended forms, 0 `AuthorityEscalation` or `CategoryConfusion` violations).
 - **`NF-26` (`OPEN` — Corpus Proof Obligations):** 60 declared contract `proof_obligations` tracked in `docs/normal_forms/atlas_claim_ledger.md` and `dag/derivations/10_snf_retirement/` remain open. Contract-level `verification_status: executable` declarations do not discharge atlas proof rows.
 
+## 6b. Regime 6 — Ported Subsystems (`NF-28`–`NF-36`)
+
+- **`NF-28` (ROP):** Typed result/refusal carriers in `src/normal_forms/src/rop/`.
+- **`NF-29` (Contracts):** Golden schemas, parser, v0/v1 validators, migration, catalog, totality, and SQL ports in `src/normal_forms/src/contracts/`.
+- **`NF-30` (Cochain repair):** BQNF repair/validator/F-sign/CDC replay/sales/S(n) ports in `src/normal_forms/src/cochain/repair.rs`.
+- **`NF-31` (Relational extensions):** MVD, ETNF/RFNF/SKNF/DKNF, NF2, GYO, temporal 6NF, and Tsou-Fischer checkers in `src/normal_forms/src/relational/extensions.rs`.
+- **`NF-32` (Domain forms):** ASRF, quantum, reconciliation, topology, and tower-form ports in `src/normal_forms/src/domain/forms.rs`.
+- **`NF-33` (Tower):** Grammar, parser, and golden corpus in `src/normal_forms/src/tower/`.
+- **`NF-34` (NF-IR):** Kernel, lowering, subsumption, and wiring in `src/normal_forms/src/ir/` (decoder mechanized under `NF-16`).
+- **`NF-35` (Multi-hop):** Composition hops, watermarks, sealed ledger verification, and four worked examples in `src/normal_forms/src/composition/multi_hop.rs`.
+- **`NF-36` (AI/RAG/MCP):** The pipeline in `src/normal_forms/src/ai/` with exact token conservation and fail-closed protected-determinant refusal.
+
 ## 7. Known Discrepancies and Open Items
 
 1. **`BQNF` wording conflict:** An older developer skill calls BQNF "BigQuery Normal Form"; `nf.change.bqnf` specifies Boundary-Quotient Normal Form.
 2. **Short-name collision (`LCNF`):** Both `nf.physics.lorentzian_cdt` and `nf.relativistic.lightcone` abbreviate as `LCNF`. Always reference full IDs.
 3. **Duplicate contract file:** `nf.physics.bqnf_fsign` is stored in both `bqnf/bqnf_fsign_contract.json` and `nf.physics.bqnf_fsign.json`.
 4. **Resolved `docs/normal_forms/gen/` collisions:** The three colliding contract pairs (`aonf`, `rpnf`, `provenance`) were resolved losslessly: the newer `# Draft declaration` copies hold the canonical `nf.*` filenames, and the three older copies are preserved under `reading_notes__nf.*` (zero `normal_forms__` filenames remain).
-5. **Unpromoted Lean staging:** `atlas/ANA-057-NORMAL-FORMS/lean4/{AlephIR,NormalForms}.lean` remain non-canonical temporary staging (`NF-16`, `NF-27`).
+5. **Unpromoted Lean staging:** `atlas/ANA-057-NORMAL-FORMS/lean4/NormalForms.lean` remains non-canonical temporary staging (`NF-27`); `AlephIR.lean` was promoted under `NF-16` and its staging copy is retained as the promotion source.
 6. **Lean `v4.35.0` deprecation hints:** `SwitchingNormalForm.lean` emits 19 deprecation hints (`if_pos`/`if_neg`/`dif_pos`/`dif_neg`) and `SnfRetirement/ExternalBqnf.lean` emits 1 warning; `RelationalDecompositions.lean` emits 0 warnings.
 
 ## 8. Reproducibility Receipts
@@ -83,23 +95,25 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 ```powershell
 # Canonical Lean 4 (cwd: fm/lean, toolchain: leanprover/lean4:v4.35.0)
 lake build NormalForms
-# Observed: exit 0, 24/24 jobs completed; 0 sorry/admit/custom axiom/native_decide.
+# Observed: exit 0, 27/27 jobs completed; 0 sorry/admit/custom axiom/native_decide in the canonical modules added or promoted in v0.5.0.
 # RelationalDecompositions.lean: 0 warnings, 0 axioms on all 7 printed theorems.
 
-# Canonical Rust crate (cwd: repo root, rustc 1.99.0, cargo 1.99.0, clippy 0.1.99)
-cargo test --manifest-path src/normal_forms/Cargo.toml --offline
-cargo test --manifest-path src/normal_forms/Cargo.toml --offline --release
-cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets -- -D warnings
-# Observed: 27 tests across 5 integration suites (contracts_tests: 8,
-# cochain_bqnf_tests: 4, cochain_switching_hodge_tests: 5,
-# domain_composition_tests: 5, relational_tests: 5).
+# Canonical Rust crate (cwd: repo root, rustc 1.90.0 via cargo +1.90.0, offline)
+cargo +1.90.0 test --manifest-path src/normal_forms/Cargo.toml --offline
+cargo +1.90.0 test --manifest-path src/normal_forms/Cargo.toml --offline --release
+cargo +1.90.0 clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets -- -D warnings
+# Observed: 49 tests across 9 integration suites (ai_multi_hop_tests: 4,
+# cochain_bqnf_tests: 4, cochain_relational_ext_tests: 6,
+# cochain_switching_hodge_tests: 5, contracts_tests: 8,
+# domain_composition_tests: 5, domain_tower_ir_tests: 6,
+# relational_tests: 5, rop_contracts_tests: 6), debug and release; clippy clean.
 # Static scan of src/normal_forms/src/: 0 .unwrap(, 0 .expect(, 0 f32, 0 f64.
 ```
 
 ## 9. Claim Hygiene Quadrant
 
-1. **What this paper supports:** Exact bindings between `NF-01`–`NF-27`, the 11 canonical Lean modules in `fm/lean/NormalForms/` (`lake build NormalForms`, 24/24 jobs, exit `0`, zero axioms on all 7 `RelationalDecompositions` theorems), and the offline `src/normal_forms/` Rust crate (`contracts/`, `cochain/`, `relational/`, `domain/`, `composition/`, 27 falsifying tests including pure-`std` FIPS 180-4 SHA-256 NIST vectors and `LossLedger` tamper refusal).
-2. **What this paper does not support:** It does not discharge `NF-14`, `NF-26`, or `NF-27`, does not formalize full chase soundness/completeness, general Hodge direct-sum decomposition, or LP duality optimality, does not migrate `ir/` out of `code/rust/checks/normal_forms/`, and grants no operational authority (`AuthorityEffect: None`, `certified_implies_authorized: false`).
+1. **What this paper supports:** Exact bindings between `NF-01`–`NF-36`, the 14 canonical Lean modules in `fm/lean/NormalForms/` (`lake build NormalForms`, 27/27 jobs, exit `0`, zero axioms on all 7 `RelationalDecompositions` theorems), and the offline `src/normal_forms/` Rust crate (`rop/`, `contracts/`, `cochain/`, `relational/`, `domain/`, `tower/`, `ir/`, `composition/`, `ai/`, 49 falsifying tests including pure-`std` FIPS 180-4 SHA-256 NIST vectors and `LossLedger` tamper refusal).
+2. **What this paper does not support:** It does not discharge the general obligations in `NF-14`, `NF-26`, or `NF-27`, does not formalize full chase soundness/completeness, general Hodge direct-sum decomposition, or LP duality optimality, and grants no operational authority (`AuthorityEffect: None`, `certified_implies_authorized: false`). The `ir/` migration and the `AlephIR` promotion named as next tests in v0.4.0 are done (`NF-16`, `NF-34`).
 3. **Narrowest defensible claim:** The canonical Lean modules elaborate under `leanprover/lean4:v4.35.0` with no active `sorry` or custom axioms, and `src/normal_forms/` checks the declared `contracts/`, `cochain/`, `relational/`, `domain/`, and `composition/` finite invariants using checked integer/rational arithmetic, full-fixpoint chase (`early_exit = false`), and SHA-256 `LossLedger` tamper checks.
-4. **Next test needed:** Migrate `ir/` (kernel, lowering, subsumption, wiring, and finite kernel-refinement decoder for `NF-16`) into `src/normal_forms/`, or promote `AlephIR.lean` (`NF-16`) from `lean4/` staging into `fm/lean/NormalForms/`.
+4. **Next test needed:** Discharge one general obligation from the coverage register — for example the Codd/Zaniolo 3NF equivalence under `NF-27` or `bqnf.boundary_exactness` under `NF-14` — in canonical Lean, or extend the finite Rust checkers toward the staged `-- DRAFT` theorems in `lean4/NormalForms.lean` sections 2 and 5–18, which remain `OPEN`.
 
