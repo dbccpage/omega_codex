@@ -1029,6 +1029,7 @@ roots = [
   "AlephIR.KernelCongruence",
   "AlephIR.ReconstructIR",
   "AlephIR.SubstDemand",
+  "AlephIR.WdpReasoning",
 ]
 
 [[lean_exe]]
@@ -1052,3 +1053,14 @@ roots = [
   "SnfRetirement.SixNf",
   "SnfRetirement.SixNfDomains",
 ]
+
+# EPIC000 A1: WDP and Aleph executable-reasoning sources for AlephIR.WdpReasoning.
+[[lean_lib]]
+name = "WdpExecutableReasoning"
+srcDir = "Math"
+roots = ["WitnessedDifference.WitnessedReasoning", "WitnessedDifference.ExecutableReasoning"]
+
+[[lean_lib]]
+name = "AlephExecutableReasoning"
+srcDir = "."
+roots = ["Aleph.«1.1.3.0.1.ExecutableReasoning»"]
