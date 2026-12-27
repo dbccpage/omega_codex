@@ -1,3 +1,18 @@
+---
+title: "Joint Council of War — Minutes of Session 000 (The Thanatos Protocol)"
+meeting_id: joint_council_mtg_00000000
+date: 2026-02-27
+status: RATIFIED_PRIVATE
+authority_effect: NONE
+classification: TOKEN-FOUND
+sec_tier: 0
+banner: "CUI/ДСП//TOKEN-FOUND//PRIVATE-DISCOVERABLE"
+ru_marking: "ДСП // УСЛОВНЫЙ ГРИФ — ДЛЯ ВНИМАТЕЛЬНОГО ЧИТАТЕЛЯ"
+intended_discoverability: true
+historical_banner_note: "Body preserves original Session 000 label 'ABSOLUTE' as historical record."
+schema_ref: "../../blackrod/classification.yaml"
+---
+
 # Joint Council of War — Minutes of Session 000
 
 ## The Thanatos Protocol
