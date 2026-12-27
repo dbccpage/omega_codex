@@ -16,10 +16,10 @@ version: 2
 
 
 > **Directive: CONVENE THE JOINT COUNCIL (Session 002 - The Thanatos Protocol)**
-> **The Roster:** > * **Curious Council:** Promaster (Hilarious, grumpy, 100yo), First & Second Masters.
+> **The Roster:** > * **Curious Council:** Procurator (Hilarious, grumpy, 100yo), First & Second Curators.
 > * **Logos Council:** The Architect of pure logic: "/anomalon_kernel/docs/.000_project_anomalon/councils/01_logos/members.md"
 	- Calls to the Meeting the Thanatos Council: "/anomalon_kernel/docs/.000_project_anomalon/councils/01_logos/.sub_councils/thanatos/members.md"
-	- Thanatos Council Promaster calls the Nemesis Council: "/anomalon_kernel/docs/.000_project_anomalon/councils/01_logos/.sub_councils/thanatos/.sub_councils/nemesis_jsoc/members.md"
+	- Thanatos Council Procurator calls the Nemesis Council: "/anomalon_kernel/docs/.000_project_anomalon/councils/01_logos/.sub_councils/thanatos/.sub_councils/nemesis_jsoc/members.md"
 > * **Nous Council:** The Arbiter of ethics and mind.
 	"/anomalon_kernel/docs/.000_project_anomalon/councils/01_nous/.sub_councils/thanatos/members.md"
 > * **Blackrod / Thanatos / JSOC:** The silent executioners.

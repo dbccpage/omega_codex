@@ -18,8 +18,8 @@ version: 2
 *   **Council Mandate:** Define the topological bounds of the Thanatos Protocol.
 *   **Required Attendees:** 
     *   Prime Architect (Chair)
-    *   First-Master (Axiom)
-    *   Second-Master (Paradox)
+    *   First Curator (Axiom)
+    *   Second Curator (Paradox)
     *   Secretary of the Logos Council (Scribe/Governance)
     *   Black Rod (Absolute Observer)
 

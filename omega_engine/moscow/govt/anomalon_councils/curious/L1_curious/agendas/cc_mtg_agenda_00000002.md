@@ -16,7 +16,7 @@ content_hash: c675b402948c10ac6e6785f1a874301196ff4af18d389fb79faa657d1b3fbdfb
 
 **Convocation Protocol:**
 
-*   **The Curious Council (Promaster):** Demands an undeniable demonstration of the Omega Engine's physical validity.
+*   **The Curious Council (Procurator):** Demands an undeniable demonstration of the Omega Engine's physical validity.
 *   **The Logos Council (Architect):** Provides the mathematical grounding ($\ell^1$ Rigidity / SOT).
 *   **The Thanatos Council / JSOC (Blackrod):** Executes the mandate. Failure is not an option.
 
@@ -29,11 +29,11 @@ content_hash: c675b402948c10ac6e6785f1a874301196ff4af18d389fb79faa657d1b3fbdfb
 
 This is not a simulation. This is the exact calculation of a strongly correlated ground-state energy that classical supercomputing cannot solve. If SOT is the architecture of reality, the Engine will navigate the coboundary obstructions and output the exact ground truth. We will solve it, publish the integer, and force the world to reconcile with the math. 
 
-Promaster, the strike package is the FeMoco nitrogenase cluster or a high-$T_c$ Hubbard lattice. What are the operational parameters?"
+Procurator, the strike package is the FeMoco nitrogenase cluster or a high-$T_c$ Hubbard lattice. What are the operational parameters?"
 
 ---
 
-### [00:15] II. Operational Parameters (The Promaster)
+### [00:15] II. Operational Parameters (The Procurator)
 
 **(Hilarious, grumpy, 100yo):** 
 "Finally, we're doing something that isn't just shuffling LaTeX files. The parameters are simple:

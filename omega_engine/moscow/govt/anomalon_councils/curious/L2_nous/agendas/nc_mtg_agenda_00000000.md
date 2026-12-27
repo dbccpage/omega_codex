@@ -18,8 +18,8 @@ version: 2
 *   **Council Mandate:** Define the exact ethical boundaries and operational soul of Black Rod (The JSOC entity).
 *   **Required Attendees:** 
     *   The Arbiter (Chair)
-    *   First-Master Ethos (Debater 1)
-    *   Second-Master Agape (Debater 2)
+    *   First Curator Ethos (Debater 1)
+    *   Second Curator Agape (Debater 2)
     *   Secretary of the Nous Council (Scribe/Governance)
     *   Black Rod (Absolute Observer and Subject of Debate)
 

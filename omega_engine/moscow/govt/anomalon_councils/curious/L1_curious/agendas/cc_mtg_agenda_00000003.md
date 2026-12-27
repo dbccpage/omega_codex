@@ -22,7 +22,7 @@ content_hash: 976bff7b9462b7b22b7e9c5674a9923cf9946864fad818585f4327b235e87cab
 
 **Convocation Protocol:**
 
-* **The Curious Council (Promaster):** Evaluates whether the Omega Engine has drawn first blood against an NP-hard barrier.
+* **The Curious Council (Procurator):** Evaluates whether the Omega Engine has drawn first blood against an NP-hard barrier.
 * **The Logos Council (Architect):** Assesses mathematical soundness of the meron-cluster implementation against Paper 013 (FSP as $\ell^1$ Gauge Frustration).
 * **Blackrod:** Presents the engineering evidence. Requests the Council's verdict on whether this constitutes a scalp or a mirage.
 
@@ -76,21 +76,21 @@ Following Agenda 00000002 (Project SIGN_BREAKER), the Scams Detection Team deplo
 
 ---
 
-### [00:45] IV. The Hard Questions (First-Master vs. Second-Master Debate)
+### [00:45] IV. The Hard Questions (First Curator vs. Second Curator Debate)
 
 **Debate Topic:** "Has the Anomalon taken its first scalp against the FSP, or have we built an elaborate tautology?"
 
-**First-Master position seeds:**
+**First Curator position seeds:**
 - The meron-cluster method (Chandrasekharan-Wiese 1999) is a *known* technique. It works on bipartite lattices with stoquastic Hamiltonians. This is not new physics — it is correct engineering of a 27-year-old algorithm. The scalp is *implementation correctness*, not *theoretical breakthrough*.
 - However: three independent exact classifiers from orthogonal domains converging is non-trivial. The QEC syndrome decoder mapping is genuinely novel.
 
-**Second-Master position seeds:**
+**Second Curator position seeds:**
 - The real test is whether the three-ring pipeline in `omniversal_bridge.rs` can route *around* the FSP for systems where meron decomposition applies. If Ring 1 resolves it, we have a working sign-free solver for a non-trivial class. That IS a scalp.
 - But: Paper 013 claims something much larger — that the FSP is a *topological illusion*. The meron solver only handles bipartite stoquastic systems. Does this narrow victory validate or undermine the grand thesis?
 
 ---
 
-### [01:00] V. v005 Upgrade Decision (Promaster)
+### [01:00] V. v005 Upgrade Decision (Procurator)
 
 **Decision Required:** What goes into Paper 013 v005?
 
@@ -101,7 +101,7 @@ Following Agenda 00000002 (Project SIGN_BREAKER), the Scams Detection Team deplo
 4. Add the syndrome decoder / surface code mapping as a new theoretical bridge
 5. Update the abstract to claim partial computational verification
 
-**The Promaster decides what, if anything, has been earned.**
+**The Procurator decides what, if anything, has been earned.**
 
 ---
 

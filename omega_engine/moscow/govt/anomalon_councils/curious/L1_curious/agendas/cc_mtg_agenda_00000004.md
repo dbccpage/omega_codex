@@ -20,7 +20,7 @@ version: 1
 > **Counterpart Session:** Thanatos Protocol v000 (Session 000, 2026-02-27)
 >
 > **The Roster:**
-> * **Curious Council:** Promaster (Chair) + First & Second Masters + Secretary
+> * **Curious Council:** Procurator (Chair) + First & Second Curators + Secretary
 >   "omega_core/.codex/governance/L1_curious/cc_members.md"
 > * **Logos Council:** The Prime Architect + Axiom, Paradox, Secretary
 >   "omega_core/.codex/governance/L2_logos/members.md"
