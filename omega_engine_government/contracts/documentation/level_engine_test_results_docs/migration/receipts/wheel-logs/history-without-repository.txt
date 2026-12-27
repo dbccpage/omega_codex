@@ -1,1 +1,0 @@
-REFUSED: HISTORICAL_BYTES_UNAVAILABLE: a repository is required for Git history

@@ -1,0 +1,74 @@
+# =============================================================================
+# OMEGA ENGINE CANONICAL SYSTEM CONTRACT
+# Schema Version: omega.contract.v2
+# AuthorityEffect: None
+# =============================================================================
+# COMPILE-TIME ENFORCED by omega_symbol_game_runtime/build.rs via the shared engine at
+# omega_engine/crates_rs/contract_shapes_build.rs. Adding, removing or renaming
+# a field without amending this contract is a COMPILE ERROR.
+# =============================================================================
+
+schema_version: omega.contract.v2
+contract_id: "urn:omega:packet:symbol_game:code_change_rules_request_v1:v1.0.0"
+title: "Code Change Rules Request v1"
+kind: "packet_contract"
+layer: "40_packets"
+role: "PacketSpecification"
+status: active
+council_owner: "L3_logos_techne"
+
+descriptor:
+  authority_effect: None
+  evidence_ceiling: LocalReplay
+  runtime_enforcement: true
+  clean_architecture_layer: domain
+  refusals:
+    may_emit: ["FW-UNKNOWN-FIELD"]
+
+doctrine:
+  summary: >-
+    The bound facts of one code_change candidate evaluation.
+  invariants:
+    - "The shape declared here is the shape of CodeChangeRulesRequestV1 in omega_symbol_game_runtime/src/aggregate_rules/code_change.rs, enforced at compile time by an exhaustive destructure."
+    - "The type declares deny_unknown_fields; the generated serde test checks that an undeclared field is refused."
+  non_roles:
+    - "authority_source"
+    - "promotion_granter"
+  required_negative_capabilities:
+    - no_self_certification
+    - no_implicit_authority_upgrade
+
+structure:
+  language: rust
+  rust_crate: omega_symbol_game_runtime
+  rust_module: aggregate_rules::code_change
+  rust_type: "CodeChangeRulesRequestV1"
+  form: struct
+  serde:
+    deny_unknown_fields: true
+    field_attributes_checked: true
+  fields:
+    - name: packet_id
+      rust_type: "String"
+    - name: candidate_id
+      rust_type: "String"
+    - name: owned_paths
+      rust_type: "Vec<String>"
+    - name: protected_paths
+      rust_type: "Vec<String>"
+    - name: candidate_budget
+      rust_type: "i64"
+    - name: operation_budget
+      rust_type: "i64"
+    - name: required_gates
+      rust_type: "Vec<String>"
+    - name: touched_paths
+      rust_type: "Vec<String>"
+    - name: patch_bytes_present
+      rust_type: "bool"
+    - name: prior_candidate_count
+      rust_type: "i64"
+    - name: operation_count
+      rust_type: "i64"
+    - name: gate_receipts
+      rust_type: "Vec<CodeChangeGateReceiptInputV1>"

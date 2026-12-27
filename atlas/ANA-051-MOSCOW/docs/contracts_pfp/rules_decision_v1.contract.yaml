@@ -1,0 +1,60 @@
+# =============================================================================
+# OMEGA ENGINE CANONICAL SYSTEM CONTRACT
+# Schema Version: omega.contract.v2
+# AuthorityEffect: None
+# =============================================================================
+# COMPILE-TIME ENFORCED by omega_symbol_game_runtime/build.rs via the shared engine at
+# omega_engine/crates_rs/contract_shapes_build.rs. Adding, removing or renaming
+# a field without amending this contract is a COMPILE ERROR.
+# =============================================================================
+
+schema_version: omega.contract.v2
+contract_id: "urn:omega:packet:symbol_game:rules_decision_v1:v1.0.0"
+title: "Rules Decision v1"
+kind: "packet_contract"
+layer: "40_packets"
+role: "PacketSpecification"
+status: active
+council_owner: "L3_logos_techne"
+
+descriptor:
+  authority_effect: None
+  evidence_ceiling: LocalReplay
+  runtime_enforcement: true
+  clean_architecture_layer: domain
+  refusals:
+    may_emit: []
+
+doctrine:
+  summary: >-
+    The decided part of one evaluated attempt: refusals, open obstructions, attempt disposition and terminal status.
+  invariants:
+    - "The shape declared here is the shape of RulesDecisionV1 in omega_symbol_game_runtime/src/aggregate_rules.rs, enforced at compile time by an exhaustive destructure."
+    - "The type derives Serialize only: it is written, never read, so deny_unknown_fields does not apply and no undeclared-field test is generated."
+  non_roles:
+    - "authority_source"
+    - "promotion_granter"
+  required_negative_capabilities:
+    - no_self_certification
+    - no_implicit_authority_upgrade
+
+structure:
+  language: rust
+  rust_crate: omega_symbol_game_runtime
+  rust_module: aggregate_rules
+  rust_type: "RulesDecisionV1"
+  form: struct
+  serde:
+    deny_unknown_fields: false
+    field_attributes_checked: true
+  fields:
+    - name: refusals
+      rust_type: "Vec<String>"
+    - name: open_obstruction_ids
+      rust_type: "Vec<String>"
+    - name: attempt_disposition
+      rust_type: "String"
+    - name: attempt_refusal_codes
+      rust_type: "Vec<String>"
+    - name: terminal_status
+      rust_type: "String"
