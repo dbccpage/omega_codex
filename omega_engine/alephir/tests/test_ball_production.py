@@ -7,14 +7,7 @@ import unittest
 from pathlib import Path
 
 from aleph_ir.entrypoints.ball import ProductionInputError, demo_workload, run_ball
-from aleph_ir.infrastructure.production import (
-    is_demo_record,
-    pack_records,
-    pages_cover_exhaustive,
-    receipt_problem,
-    unpack_records,
-    verify_archive,
-)
+from aleph_ir.infrastructure.production_archive import is_demo_record, pack_records, pages_cover_exhaustive, receipt_problem, unpack_records, verify_archive
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -50,7 +43,7 @@ class ProductionTests(unittest.TestCase):
     def test_missing_input_exits_2(self):
         with tempfile.TemporaryDirectory() as tmp:
             proc = subprocess.run(
-                [sys.executable, "ballc.py", "run", "--out", tmp],
+                [sys.executable, "-m", "aleph_ir.entrypoints.ball", "run", "--out", tmp],
                 cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 2, proc.stdout + proc.stderr)
         self.assertIn("missing-real-input", proc.stdout)
@@ -71,13 +64,13 @@ class ProductionTests(unittest.TestCase):
             }) + "\n", encoding="utf-8")
             out = Path(tmp) / "out"
             empty_run = subprocess.run(
-                [sys.executable, "ballc.py", "run", "--out", str(out),
+                [sys.executable, "-m", "aleph_ir.entrypoints.ball", "run", "--out", str(out),
                  "--jsonl", str(empty)],
                 cwd=ROOT, capture_output=True, text=True)
             self.assertEqual(empty_run.returncode, 2, empty_run.stdout)
             self.assertIn("empty-export", empty_run.stdout)
             demo_run = subprocess.run(
-                [sys.executable, "ballc.py", "run", "--out", str(out),
+                [sys.executable, "-m", "aleph_ir.entrypoints.ball", "run", "--out", str(out),
                  "--jsonl", str(demo_path)],
                 cwd=ROOT, capture_output=True, text=True)
             self.assertEqual(demo_run.returncode, 2, demo_run.stdout)
@@ -85,7 +78,7 @@ class ProductionTests(unittest.TestCase):
 
     def test_digest_only_is_refused(self):
         proc = subprocess.run(
-            [sys.executable, "ballc.py", "verify", "--digest-only",
+            [sys.executable, "-m", "aleph_ir.entrypoints.ball", "verify", "--digest-only",
              "--archive", "x", "--reference", "y"],
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 2)

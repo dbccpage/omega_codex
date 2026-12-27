@@ -1,65 +1,6 @@
-"""Separate cost fields for a candidate consolidation.
+"""Declared-cost compression accounting (domain). Layer: domain, pure. Owns compression_account: declared (not measured) cost accounting for demand-relative compression. A declared ratio is not a verified compression ratio.
 
-Costs are the declared per-unit prices below (``encoding_cost_basis``
-is ``declared-not-measured``): they are a declared accounting
-convention, not a measurement.  A missing proof body does not become
-a proof-cost of zero, a measured zero stays distinct from
-missing/unmeasured (``None``), and a smaller statement tree is not
-proof compression.
-
-Replay authority (``AuthorityEffect: None``).  Four things are
-distinguished and never conflated:
-
-1. *Payload integrity* -- a certificate ``digest`` equal to the
-   SHA-256 of its ``payload`` proves only that those bytes hash to
-   that digest.  It proves nothing about replay or the relation.
-2. *Historical checker result* -- ``AssertedReplayBinding`` (alias
-   ``ReplayBinding``) is a caller-asserted claim that a replay once
-   happened, in some environment, under some toolchain, with some
-   result.  Every field is caller-supplied, so however complete and
-   consistent the claim, it is diagnostics only: it can be refused
-   by name (stale, mismatched, forbidden axioms, conflicting claims,
-   ...) but can never authorize ``verified-relation`` or a ratio.
-3. *Current-environment applicability* -- whether a historical
-   result applies to the environment in force now.  Caller-supplied
-   ``expected_*`` values cannot establish this: comparing one caller
-   string against another caller string is not independent evidence.
-   This module therefore accepts no ``expected_*`` parameters and
-   assesses no current-environment applicability.  A manifest digest
-   or toolchain on a certificate that disagrees with the asserted
-   binding is still refused as a mismatch between the two claims.
-4. *Verified relation* -- unreachable in this tree, unconditionally.
-   There is no checker-validated evidence type, no seal, and no
-   minting path to delete-or-dormant: that machinery was removed
-   rather than left executable behind a private name.  The sole
-   producer seam, ``checker_validate_replay``, always refuses with
-   ``CheckerValidationUnavailable`` because no checker here replays
-   certificate payloads (``verify.verify_pairs`` checks declaration
-   pairs, does not replay payloads, and its ``env_digest`` is a
-   partial replay fingerprint prohibited as a provenance binding).
-   A future real checker must introduce its own evidence type minted
-   from the checker side -- replaying the exact payload bytes for
-   the claimed relation, recording a full-environment manifest
-   digest, toolchain, and checker identity/version from the checker,
-   auditing axioms, and minting only on a passed result.  Until
-   then ``verified_mathematical_consolidation`` is always ``None``
-   and the consolidation ratio is always withheld.
-
-Malformed-input taxonomy: shape errors in account arguments
-(non-string ``relation``, a non-iterable or string evidence
-container, non-iterable tree collections, negative/boolean/float
-costs) raise ``ValueError``.  Defects in certificate or evidence
-content refuse by status (``bogus-certificate``,
-``invalid-digest``, ``malformed-replay-evidence``,
-``conflicting-replay-evidence``, ...) with the ratio withheld.
-Evidence selection is order-independent: all applicable asserted
-records (payload digest and relation both matching, dict-addressed
-records only under their own digest key) are considered, hard
-defects refuse by a fixed precedence, and disagreeing claims about
-the same payload and relation refuse as conflicting rather than
-letting the first record win.  ``replay_evidence_class`` is derived
-only from evidence applicable to a certificate payload and the
-account relation; unrelated evidence leaves it ``"none"``.
+AuthorityEffect: None.
 """
 from __future__ import annotations
 

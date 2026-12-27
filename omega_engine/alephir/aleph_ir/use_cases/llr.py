@@ -8,12 +8,13 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Sequence
 
-from llr import reference_sweep as _oracle
+from ..domain import llr_oracle as _oracle
 
 from ..domain import obstruction
 from ..domain.rop import DomainError, Err, Ok, Result
 
-LLR_DIR = Path(__file__).resolve().parents[2] / "llr"
+ORACLE_MODULE = Path(_oracle.__file__).resolve()
+LLR_DIR = ORACLE_MODULE.parent
 
 CANONICAL_LEAN_OWNERS: dict[str, str] = {
     "finite_report_ir": "fm/lean/Aleph/0.8.1.0.0.FiniteReportIR.lean",
@@ -102,7 +103,7 @@ def check_append_obstruction(
 ) -> dict[str, Any]:
     """Check whether appending `suffix` separates two sequences merged by last-literal report.
 
-    Reuses `llr.reference_sweep.canonical` and `aleph_ir.obstruction.find_obstructions`.
+    Reuses `aleph_ir.domain.llr_oracle.canonical` and `aleph_ir.domain.obstruction.find_obstructions`.
     """
     rep_x = tuple(_oracle.canonical(list(xs))[0])
     rep_y = tuple(_oracle.canonical(list(ys))[0])

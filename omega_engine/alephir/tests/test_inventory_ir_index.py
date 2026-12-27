@@ -2,10 +2,11 @@ import hashlib, io, json, os, sqlite3, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from aleph_ir.domain.ir import (DeclRecord, Interner, exact_key, type_key, skeleton_key,
                          read_jsonl, write_jsonl)
-from aleph_ir.infrastructure.inventory import (IMPORT_PARSER_VERSION, Inventory,
-                               canon_module, git_blob_digest, module_of,
-                               parse_import_facts, parse_imports)
-from aleph_ir.infrastructure import index as idx
+from aleph_ir.domain.module_identity import IMPORT_PARSER_VERSION, canon_module, git_blob_digest, module_of, parse_import_facts, parse_imports
+from aleph_ir.infrastructure.inventory_store import Inventory
+from aleph_ir.infrastructure import index_builds as _ixb
+from aleph_ir.infrastructure import index_evidence as _ixe
+from aleph_ir.infrastructure import index_schema as _ixs
 
 def _dep_fp(source_digest, children):
     """Independent preimage of dep-fp/v1. Not the production function."""
@@ -497,50 +498,50 @@ class TestModuleIdentity(unittest.TestCase):
 class TestIndex(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
-        self.conn = idx.connect(os.path.join(self.tmp, "idx.db")); idx.init_db(self.conn)
+        self.conn = _ixs.connect(os.path.join(self.tmp, "idx.db")); _ixs.init_db(self.conn)
 
     def tearDown(self): self.conn.close()
 
     def test_ingest_dedup_multi_owner(self):
         r = rec()
-        s = idx.ingest_records(self.conn, [r, r], owner="aleph")
+        s = _ixb.ingest_records(self.conn, [r, r], owner="aleph")
         self.assertEqual((s["inserted"], s["deduped"]), (1, 1))
-        idx.ingest_records(self.conn, [r], owner="math")  # same class, 2nd owner kept
-        rows = idx.query_declarations(self.conn, type_key_=type_key(r))
+        _ixb.ingest_records(self.conn, [r], owner="math")  # same class, 2nd owner kept
+        rows = _ixb.query_declarations(self.conn, type_key_=type_key(r))
         self.assertEqual(sorted(x["owner"] for x in rows), ["aleph", "math"])
 
     def test_bounded_keyset_pagination(self):
-        idx.ingest_records(self.conn, [rec(name=f"A.f{i}") for i in range(10)])
-        page1 = idx.query_declarations(self.conn, limit=4)
-        page2 = idx.query_declarations(self.conn, limit=4, after_id=page1[-1]["id"])
+        _ixb.ingest_records(self.conn, [rec(name=f"A.f{i}") for i in range(10)])
+        page1 = _ixb.query_declarations(self.conn, limit=4)
+        page2 = _ixb.query_declarations(self.conn, limit=4, after_id=page1[-1]["id"])
         self.assertEqual(len(page1), 4); self.assertEqual(len(page2), 4)
         self.assertTrue(all(x["id"] > page1[-1]["id"] for x in page2))
         with self.assertRaises(ValueError):
-            idx.query_declarations(self.conn, limit=0)
+            _ixb.query_declarations(self.conn, limit=0)
 
     def test_invalidation_keeps_evidence(self):
-        idx.ingest_records(self.conn, [rec()])
-        self.assertEqual(idx.invalidate_module(self.conn, "A"), 1)
-        self.assertEqual(idx.query_declarations(self.conn), [])
-        self.assertEqual(len(idx.query_declarations(self.conn, include_stale=True)), 1)
+        _ixb.ingest_records(self.conn, [rec()])
+        self.assertEqual(_ixb.invalidate_module(self.conn, "A"), 1)
+        self.assertEqual(_ixb.query_declarations(self.conn), [])
+        self.assertEqual(len(_ixb.query_declarations(self.conn, include_stale=True)), 1)
 
     def test_crash_safety_rollback(self):
-        idx.ingest_records(self.conn, [rec(name="A.ok")])
+        _ixb.ingest_records(self.conn, [rec(name="A.ok")])
         # Simulate kill mid-transaction: begin, insert, rollback.
         self.conn.execute("BEGIN")
         self.conn.execute("INSERT INTO declaration(module,name,owner) VALUES('A','A.partial','')")
         self.conn.rollback()
-        names = [x["name"] for x in idx.query_declarations(self.conn)]
+        names = [x["name"] for x in _ixb.query_declarations(self.conn)]
         self.assertEqual(names, ["A.ok"])
         mode = self.conn.execute("PRAGMA journal_mode").fetchone()[0]
         self.assertEqual(mode.lower(), "wal")
 
     def test_edges_laws_counterexamples(self):
-        idx.ingest_records(self.conn, [rec(name="A.f"), rec(name="B.g", module="B")])
-        a, b = [x["id"] for x in idx.query_declarations(self.conn)]
-        idx.add_law_candidate(self.conn, a, "classifier", {"shape": "iff"}, owner="aleph")
-        idx.add_checked_edge(self.conn, a, b, "equal", "pair1", "env", [], owner="aleph")
-        idx.add_counterexample(self.conn, a, b, {"x": "empty"}, "finite", owner="math")
+        _ixb.ingest_records(self.conn, [rec(name="A.f"), rec(name="B.g", module="B")])
+        a, b = [x["id"] for x in _ixb.query_declarations(self.conn)]
+        _ixe.add_law_candidate(self.conn, a, "classifier", {"shape": "iff"}, owner="aleph")
+        _ixe.add_checked_edge(self.conn, a, b, "equal", "pair1", "env", [], owner="aleph")
+        _ixe.add_counterexample(self.conn, a, b, {"x": "empty"}, "finite", owner="math")
         for t in ("law_candidate", "checked_edge", "counterexample", "expr_node"):
             self.assertGreaterEqual(
                 self.conn.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0], 1)

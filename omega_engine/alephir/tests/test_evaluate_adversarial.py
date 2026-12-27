@@ -34,10 +34,10 @@ LEAN_FIXTURES = REPO_ROOT / "fm" / "lean" / "AlephIR" / "Fixtures"
 sys.path.insert(0, str(ROOT))
 
 from aleph_ir.domain import schemas
-from aleph_ir.domain.evaluate import (  # noqa: E402
-    Decl, Edge, evaluate, law_roles, method_lean_replay, name_similarity,
-    synthetic_corpus,
-)
+from aleph_ir.domain.evaluate_records import Decl, Edge  # noqa: E402
+from aleph_ir.domain.evaluate_scoring import evaluate
+from aleph_ir.domain.evaluate_methods import law_roles, method_lean_replay, name_similarity
+from aleph_ir.domain.evaluate_synthetic import synthetic_corpus
 
 SHIPPED_EXPORT_IR = REPO_ROOT / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 

@@ -12,11 +12,13 @@ import subprocess
 import tempfile
 
 from ..infrastructure import engine_client
-from ..infrastructure.corpus_pipeline import (
+from ..infrastructure.corpus_oleans import _sha256_file
+from ..infrastructure.corpus_shards import (
     _artifact_hash, _canonical_json, _digest, _ensure_export_receipts, _environment,
-    _export_member_count, _module_pairs, _sha256_file,
+    _export_member_count, _module_pairs,
 )
-from ..infrastructure.verify import _peel_pi, _tree_const, _tree_spine, validate_name
+from ..infrastructure.verify_elaborated import _peel_pi, _tree_const, _tree_spine
+from ..infrastructure.verify_names import validate_name
 
 CHECKER = Path(__file__).resolve().parents[4] / "fm" / "lean" / "AlephIR" / "ReconstructIR.lean"
 # Keep replay code and receipt identity fixed for the lifetime of a campaign.

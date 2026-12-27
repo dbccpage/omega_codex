@@ -6,10 +6,11 @@ import subprocess
 from itertools import permutations
 from pathlib import Path
 
-from ..infrastructure.corpus_pipeline import _canonical_json as encode
-from ..infrastructure.corpus_pipeline import _digest, _sha256_file
+from ..infrastructure.corpus_shards import _canonical_json as encode
+from ..infrastructure.corpus_oleans import _sha256_file
+from ..infrastructure.corpus_shards import _digest
 from ..domain.generalize import anti_unify
-from ..infrastructure.verify import _peel_pi
+from ..infrastructure.verify_elaborated import _peel_pi
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS worker_condition(
@@ -126,7 +127,8 @@ def certify(left, right, compiler, path):
 def certify_identity(db, lhs, rhs, receipt, path):
     """Transport identical monomorphic types through the current imported closure."""
     from ..infrastructure.reconstruction import CHECKER_SOURCE
-    from ..infrastructure.verify import _module_relpath, validate_name
+    from ..infrastructure.verify_env import _module_relpath
+    from ..infrastructure.verify_names import validate_name
 
     rows = db.execute(
         """SELECT d.name,d.module,d.record_json,d.universe_count,j.result

@@ -14,7 +14,8 @@ import tracemalloc
 from pathlib import Path
 
 from ..domain.compression import compression_account, node_count
-from ..domain.detect import bucket_pairs, record
+from ..domain.detect_pairs import bucket_pairs
+from ..domain.detect_records import record
 from ..use_cases.experiments import experiment_reports
 from ..domain.generalize import anti_unify, substitute
 
@@ -431,17 +432,17 @@ def main(argv=None):
     inventory_parser.add_argument("--out", required=True)
     args = parser.parse_args(argv)
     if args.command in ("run", "resume"):
-        from ..infrastructure.production import run_command
+        from ..infrastructure.production_run import run_command
         code, payload = run_command(args)
         _print(payload)
         return code
     if args.command == "verify":
-        from ..infrastructure.production import verify_command
+        from ..infrastructure.production_run import verify_command
         code, payload = verify_command(args)
         _print(payload)
         return code
     if args.command == "unpack":
-        from ..infrastructure.production import unpack_command
+        from ..infrastructure.production_run import unpack_command
         code, payload = unpack_command(args)
         _print(payload)
         return code

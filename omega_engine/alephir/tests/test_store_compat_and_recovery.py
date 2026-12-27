@@ -26,6 +26,9 @@ from pathlib import Path
 
 from aleph_ir.domain import ir
 from aleph_ir.infrastructure import engine_client, index
+from aleph_ir.infrastructure import index_builds as _ixb
+from aleph_ir.infrastructure import index_schema as _ixs
+from aleph_ir.infrastructure import index_expr as _ixx
 
 
 def _make_row(module: str, name: str, kind: str = "def", n: int = 0) -> dict:
@@ -69,13 +72,13 @@ class TestStoreCompatAndRecovery(unittest.TestCase):
         db = self.root / "py_first.sqlite"
         r1 = _make_row("Aleph.Py", "Aleph.Py.one", n=1)
         r2 = _make_row("Aleph.Py", "Aleph.Py.two", n=2)
-        conn = index.connect(str(db))
-        index.init_db(conn)
-        mb_id = index.upsert_module_build(
+        conn = _ixs.connect(str(db))
+        _ixs.init_db(conn)
+        mb_id = _ixb.upsert_module_build(
             conn, "Aleph.Py", source_sha256="", package="aleph",
             checked_toolchain="4.33.0",
         )
-        index.ingest_records(conn, [_to_decl(r1), _to_decl(r2)], module_build_id=mb_id)
+        _ixb.ingest_records(conn, [_to_decl(r1), _to_decl(r2)], module_build_id=mb_id)
         conn.close()
 
         # Rust reads Python-created DB
@@ -106,8 +109,8 @@ class TestStoreCompatAndRecovery(unittest.TestCase):
         self.assertEqual(ing.payload["corpus_contract_version"], "export-ir-v1")
 
         # Both engines observe the union
-        conn = index.connect(str(db))
-        py_hits = index.query_declarations(conn, limit=20)
+        conn = _ixs.connect(str(db))
+        py_hits = _ixb.query_declarations(conn, limit=20)
         self.assertEqual(
             {d["name"] for d in py_hits},
             {"Aleph.Py.one", "Aleph.Py.two", "Aleph.Rs.three"},
@@ -129,14 +132,14 @@ class TestStoreCompatAndRecovery(unittest.TestCase):
         self.assertEqual(ing.outcome, "accepted")
 
         # Python reads & resolves expression DAG from Rust-created DB
-        conn = index.connect(str(db))
-        hits = index.query_declarations(conn, module="Aleph.M1", limit=10)
+        conn = _ixs.connect(str(db))
+        hits = _ixb.query_declarations(conn, module="Aleph.M1", limit=10)
         self.assertEqual(len(hits), 1)
         row_roots = conn.execute(
             "SELECT type_root, body_root FROM declaration WHERE name='Aleph.M1.a'"
         ).fetchone()
-        self.assertEqual(index.resolve_expr(conn, row_roots[0]), r1["type_tree"])
-        self.assertEqual(index.resolve_expr(conn, row_roots[1]), r1["body_tree"])
+        self.assertEqual(_ixx.resolve_expr(conn, row_roots[0]), r1["type_tree"])
+        self.assertEqual(_ixx.resolve_expr(conn, row_roots[1]), r1["body_tree"])
 
         # Verify distinct version columns exist in corpus_snapshot
         snap = conn.execute(
@@ -146,8 +149,8 @@ class TestStoreCompatAndRecovery(unittest.TestCase):
 
         # Python appends r3 and invalidates Aleph.M1
         r3 = _make_row("Aleph.M3", "Aleph.M3.c", n=30)
-        index.ingest_records(conn, [_to_decl(r3)])
-        stale_count = index.invalidate_module(conn, "Aleph.M1")
+        _ixb.ingest_records(conn, [_to_decl(r3)])
+        stale_count = _ixb.invalidate_module(conn, "Aleph.M1")
         self.assertEqual(stale_count, 1)
         conn.close()
 

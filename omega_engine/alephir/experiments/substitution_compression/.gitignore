@@ -1,0 +1,3 @@
+# Regenerable experiment payloads — never commit (see REGENERABLE_OUTPUTS.md)
+results/reference_*.jsonl
+results/archive_*.json

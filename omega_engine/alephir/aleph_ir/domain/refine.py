@@ -1,34 +1,6 @@
-"""Finite partition refinement (MUSE-IR-001 slice 4; spec section 3 step 6).
+"""Coarsest stable partition refinement (domain). Layer: domain, pure. Owns refine_partition and distinguishing words over finite systems. The canonical refinement owner; the distinctions quotient solver is a JSON-system adapter over the same algorithm family.
 
-AuthorityEffect: None.  On a fixed finite carrier ``X`` closed under a finite
-family of *total* transitions, start from the partition induced by the
-protected readouts and repeatedly split blocks by the current classes of
-successors until stable.
-
-Guarantees, all checked before returning:
-
-- The result refines the initial (readout) partition: protected readouts are
-  constant on every final block.
-- The result is stable: for every block and transition, all successors lie
-  in a single block -- a decoder/operation on classes is well defined.
-- It is the *coarsest* stable refinement of the initial partition: any
-  stable refinement must refine each successive iterate (induction on
-  passes: if it refines the current partition and is stable, elements it
-  merges have successors it merges, hence successors in one current class,
-  so it refines the next split), and the result is itself stable.
-- Each strict pass adds at least one class and there are at most ``|X|``
-  classes, so strict passes number at most ``|X| - b0`` where ``b0`` is the
-  initial block count.  Asserted, with both counts recorded.
-- Every split records a distinguishing operation sequence: a shortest word
-  (BFS over element pairs) of transitions after which the two sides land in
-  different *initial* blocks, i.e. a protected readout separates the
-  successors.  Applying the word is the reproducible witness.
-
-Missing transitions require an explicit policy (spec step 6): the default
-``missing_policy="reject"`` refuses partial transitions; ``"self_loop"``
-fills a missing image (absent key or ``None``) with the element itself and
-records how many images were filled.  An image outside the carrier is
-ill-typed under every policy and always rejected.
+AuthorityEffect: None.
 """
 from __future__ import annotations
 

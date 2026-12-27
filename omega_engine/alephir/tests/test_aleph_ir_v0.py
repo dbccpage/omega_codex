@@ -12,7 +12,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from aleph_ir.domain import detect, ir, obstruction, refine, schemas
+from aleph_ir.domain import detect_records as detect, ir, obstruction, refine, schemas
 from aleph_ir.infrastructure import engine_client, lean_demand_checker, pg_dag_bridge
 from aleph_ir.use_cases import llr, omega_compress
 

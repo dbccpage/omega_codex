@@ -6,7 +6,9 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from aleph_ir.infrastructure import converge, corpus_pipeline, engine_client, reconstruction
+from aleph_ir.infrastructure import converge, engine_client, reconstruction
+from aleph_ir.infrastructure import corpus_oleans as _cpo
+from aleph_ir.infrastructure import corpus_shards as _cps
 
 
 class TestReconstructionReview(unittest.TestCase):
@@ -19,8 +21,8 @@ class TestReconstructionReview(unittest.TestCase):
         self.olean = self.root / "M.olean"
         self.source.write_text("-- replay input\n")
         self.olean.write_bytes(b"fixture artifact")
-        self.source_hash = corpus_pipeline._sha256_file(self.source)
-        self.artifact = corpus_pipeline._artifact_hash(self.olean)
+        self.source_hash = _cpo._sha256_file(self.source)
+        self.artifact = _cps._artifact_hash(self.olean)
         self.environment = "a" * 64
         self.policy = "b" * 64
         self.spec = {"source_root": str(self.root), "artifact_root": str(self.root),
@@ -46,7 +48,7 @@ class TestReconstructionReview(unittest.TestCase):
                                         compiler="fixture", package=self.spec["package"])
         self.assertEqual(response.outcome, "accepted")
         with sqlite3.connect(self.db) as db:
-            corpus_pipeline._ensure_export_receipts(db)
+            _cps._ensure_export_receipts(db)
             db.execute("""INSERT INTO corpus_module_export_receipt VALUES (?,?,?,?,?,?,
                            'INGESTED',?) ON CONFLICT DO UPDATE SET receipt_json=excluded.receipt_json""",
                        (self.environment, self.spec["package"], "M", source, self.artifact, policy,
@@ -94,9 +96,9 @@ class TestReconstructionReview(unittest.TestCase):
         root = self.root / "missing-build"
         spec = dict(self.spec, artifact_root=str(root), lean_path=[str(root)],
                     lean_bin=__file__, toolchain="leanprover/lean4:v4.33.0", snapshot="fixture")
-        with patch.object(corpus_pipeline.subprocess, "check_output",
+        with patch.object(_cps.subprocess, "check_output",
                           side_effect=["Lean (version 4.33.0, fixture)", str(self.root)]):
-            environment, info = corpus_pipeline._environment(spec)
+            environment, info = _cps._environment(spec)
         build = dict(self.build, environment_sha256=environment)
         with patch.object(reconstruction, "_environment", return_value=(environment, info)):
             result = reconstruction.reconstruct_shard(self.db, spec, build, self.root)

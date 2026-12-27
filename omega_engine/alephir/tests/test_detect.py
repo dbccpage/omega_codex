@@ -7,11 +7,15 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from aleph_ir.domain import detect as D
+from aleph_ir.domain import detect_alias_subterms as DALIAS
+from aleph_ir.domain import detect_laws as DLAW
+from aleph_ir.domain import detect_pairs as DPAIR
+from aleph_ir.domain import detect_records as DREC
+from aleph_ir.infrastructure import corpus_files as CF
 
-C = D.const
+C = DREC.const
 V = lambda i: ["v", i]  # noqa: E731
-APP = D.app
+APP = DREC.app
 PI = lambda dom, body, kind=0: ["pi", kind, dom, body]  # noqa: E731
 EQ = lambda a, b, ty=None: APP(C("Eq"), ty or C("X"), a, b)  # noqa: E731
 IFF = lambda a, b: APP(C("Iff"), a, b)  # noqa: E731
@@ -26,15 +30,15 @@ def _pilot_evidence(name: str) -> Path:
 
 
 def thm(name, ty, universe=0, file="out/Aleph/F.lean"):
-    return D.record(file, name, "theorem", universe, ty, None)
+    return DREC.record(file, name, "theorem", universe, ty, None)
 
 
 def dfn(name, ty, body, group=None, file="out/Aleph/F.lean", universe=0):
-    return D.record(file, name, "def", universe, ty, body, group=group)
+    return DREC.record(file, name, "def", universe, ty, body, group=group)
 
 
 def laws_of(records):
-    return D.detect_laws(records)
+    return DLAW.detect_laws(records)
 
 
 def only(records, law):
@@ -244,20 +248,20 @@ class TestRepresentativeAndJoins(unittest.TestCase):
     def test_classifier_decoder_different_operations_never_combine(self):
         clf = only([classifier_thm(op="A.N")], "classification")[0]
         dec = only([decoder_thm(op="A.M")], "reconstruction")[0]
-        self.assertFalse(D.can_join(clf, dec))
-        with self.assertRaises(D.IncompatibleJoin):
-            D.combine_hits(clf, dec)
-        profiles = D.joined_profiles([clf, dec])
+        self.assertFalse(DLAW.can_join(clf, dec))
+        with self.assertRaises(DREC.IncompatibleJoin):
+            DLAW.combine_hits(clf, dec)
+        profiles = DLAW.joined_profiles([clf, dec])
         self.assertEqual(len(profiles), 2)
         self.assertEqual({p["operation"] for p in profiles}, {"A.N", "A.M"})
 
     def test_classifier_decoder_same_operation_combines(self):
         clf = only([classifier_thm(op="A.N")], "classification")[0]
         dec = only([decoder_thm(op="A.N")], "reconstruction")[0]
-        self.assertTrue(D.can_join(clf, dec))
-        profile = D.combine_hits(clf, dec)
+        self.assertTrue(DLAW.can_join(clf, dec))
+        profile = DLAW.combine_hits(clf, dec)
         self.assertEqual(profile["laws"], ["classification", "reconstruction"])
-        self.assertEqual(len(D.joined_profiles([clf, dec])), 1)
+        self.assertEqual(len(DLAW.joined_profiles([clf, dec])), 1)
 
     def test_parameter_substitution_mismatch_refused(self):
         # classifier for N p, decoder for N q (different parameter vars):
@@ -273,9 +277,9 @@ class TestRepresentativeAndJoins(unittest.TestCase):
         clf = only([clf_t], "classification")[0]
         dec = only([dec_t], "reconstruction")[0]
         self.assertEqual(clf.subject_operation, dec.subject_operation)
-        self.assertFalse(D.can_join(clf, dec))
-        with self.assertRaises(D.IncompatibleJoin):
-            D.combine_hits(clf, dec)
+        self.assertFalse(DLAW.can_join(clf, dec))
+        with self.assertRaises(DREC.IncompatibleJoin):
+            DLAW.combine_hits(clf, dec)
 
 
 class TestBucketing(unittest.TestCase):
@@ -289,10 +293,10 @@ class TestBucketing(unittest.TestCase):
             dfn("Aleph.h", self.TY, ["lam", 0, X, APP(C("A.k"), V(0))],
                 file="out/Aleph/F.lean"),
         ]
-        cross = D.bucket_pairs(recs, mode="cross")
+        cross = DPAIR.bucket_pairs(recs, mode="cross")
         self.assertEqual({(p.left.name, p.right.name) for p in cross["pairs"]},
                          {("Aleph.f", "Math.g"), ("Aleph.h", "Math.g")})
-        within = D.bucket_pairs(recs, mode="within")
+        within = DPAIR.bucket_pairs(recs, mode="within")
         self.assertEqual({(p.left.name, p.right.name)
                           for p in within["pairs"]},
                          {("Aleph.f", "Aleph.h")})
@@ -308,11 +312,11 @@ class TestBucketing(unittest.TestCase):
         ]
         # Constant hash: every record lands in one hash bucket; full-key
         # partition must still separate the different type.
-        result = D.bucket_pairs(recs, mode="cross",
+        result = DPAIR.bucket_pairs(recs, mode="cross",
                                 hash_fn=lambda k: "collision")
         self.assertEqual({(p.left.name, p.right.name)
                           for p in result["pairs"]}, {("A.f", "B.h")})
-        groups = D.exact_matches(recs, hash_fn=lambda k: "collision")
+        groups = DPAIR.exact_matches(recs, hash_fn=lambda k: "collision")
         self.assertEqual(len(groups), 1)
         self.assertEqual([r.name for r in groups[0]["records"]],
                          ["A.f", "B.h"])
@@ -328,7 +332,7 @@ class TestBucketing(unittest.TestCase):
             dfn("Math.gamma", self.TY, ["lam", 0, X, V(0)],
                 file="out/Math/G.lean"),
         ]
-        pairs = D.bucket_pairs(recs, mode="cross")["pairs"]
+        pairs = DPAIR.bucket_pairs(recs, mode="cross")["pairs"]
         self.assertEqual(pairs[0].right.name, "Math.alpha")  # same body
         self.assertTrue(pairs[0].same_body)
         self.assertEqual(pairs[1].right.name, "Math.beta")   # shared rare
@@ -340,7 +344,7 @@ class TestBucketing(unittest.TestCase):
                     file="out/Aleph/F.lean") for i in range(4)]
         recs += [dfn(f"Math.g{i}", self.TY, ["lam", 0, X, APP(C(f"B.k{i}"), V(0))],
                      file="out/Math/G.lean") for i in range(4)]
-        result = D.bucket_pairs(recs, mode="cross", max_pairs_per_bucket=3)
+        result = DPAIR.bucket_pairs(recs, mode="cross", max_pairs_per_bucket=3)
         self.assertTrue(result["incomplete"])
         self.assertEqual(result["total_pairs"], 16)
         self.assertEqual(result["emitted_pairs"], 3)
@@ -351,7 +355,7 @@ class TestBucketing(unittest.TestCase):
         self.assertEqual((stats.total_pairs, stats.emitted_pairs,
                           stats.omitted_pairs), (16, 3, 13))
         # deterministic: same input, same emitted prefix
-        again = D.bucket_pairs(recs, mode="cross", max_pairs_per_bucket=3)
+        again = DPAIR.bucket_pairs(recs, mode="cross", max_pairs_per_bucket=3)
         self.assertEqual([(p.left.name, p.right.name) for p in result["pairs"]],
                          [(p.left.name, p.right.name) for p in again["pairs"]])
 
@@ -361,33 +365,33 @@ class TestBucketing(unittest.TestCase):
             dfn("B.g", self.TY, self.BODY, group="g2"),
             thm("B.t", self.TY),
         ]
-        self.assertEqual(D.bucket_pairs(recs, mode="all")["pairs"], [])
+        self.assertEqual(DPAIR.bucket_pairs(recs, mode="all")["pairs"], [])
 
     def test_pilot_row_input(self):
         rows = [["out/Aleph/F.lean", "A.f", "def", 0, self.TY, self.BODY],
                 ["out/Math/G.lean", "B.g", "def", 0, self.TY, self.BODY]]
-        recs = D.load_records([json.dumps(r) for r in rows])
-        result = D.bucket_pairs(recs, mode="cross")
+        recs = DREC.load_records([json.dumps(r) for r in rows])
+        result = DPAIR.bucket_pairs(recs, mode="cross")
         self.assertEqual(len(result["pairs"]), 1)
         self.assertTrue(result["pairs"][0].same_body)
 
 
 class TestAliasExpansion(unittest.TestCase):
     def test_one_level_no_chaining_original_retained(self):
-        wl = D.AliasWhitelist({"A.alias": "A.mid", "A.mid": "A.final"})
+        wl = DALIAS.AliasWhitelist({"A.alias": "A.mid", "A.mid": "A.final"})
         tree = APP(C("A.alias"), V(0))
-        out = D.expand_aliases(tree, wl)
-        self.assertEqual(D.head_name(out.expanded), "A.mid")  # not A.final
+        out = DALIAS.expand_aliases(tree, wl)
+        self.assertEqual(DREC.head_name(out.expanded), "A.mid")  # not A.final
         self.assertEqual(out.original, tree)
         self.assertEqual(tree, APP(C("A.alias"), V(0)))  # unmutated
         self.assertEqual(out.count, 1)
         self.assertFalse(out.truncated)
 
     def test_bounded_count_truncates(self):
-        wl = D.AliasWhitelist({"A.alias": "A.real"}, max_expansions=2)
+        wl = DALIAS.AliasWhitelist({"A.alias": "A.real"}, max_expansions=2)
         tree = APP(C("A.f"), APP(C("A.alias"), V(0)),
                    APP(C("A.alias"), APP(C("A.alias"), V(0))))
-        out = D.expand_aliases(tree, wl)
+        out = DALIAS.expand_aliases(tree, wl)
         self.assertEqual(out.count, 2)
         self.assertTrue(out.truncated)
 
@@ -396,12 +400,12 @@ class TestAliasExpansion(unittest.TestCase):
             p = Path(td) / "aliases.json"
             p.write_text(json.dumps(
                 {"aliases": {"A.alias": "A.real"}, "max_expansions": 5}))
-            wl = D.load_alias_whitelist(p)
+            wl = CF.load_alias_whitelist(p)
             self.assertEqual(wl.mapping, {"A.alias": "A.real"})
             self.assertEqual(wl.max_expansions, 5)
             p2 = Path(td) / "aliases.txt"
             p2.write_text("# comment\nA.alias -> A.real\nB.x\tB.y\n")
-            wl2 = D.load_alias_whitelist(p2)
+            wl2 = CF.load_alias_whitelist(p2)
             self.assertEqual(wl2.mapping, {"A.alias": "A.real", "B.x": "B.y"})
 
     def test_alias_bucket_matching(self):
@@ -412,10 +416,10 @@ class TestAliasExpansion(unittest.TestCase):
             dfn("Math.g", ty, ["lam", 0, X, APP(C("A.real"), V(0))],
                 file="out/Math/G.lean"),
         ]
-        plain = D.bucket_pairs(recs, mode="cross")["pairs"][0]
+        plain = DPAIR.bucket_pairs(recs, mode="cross")["pairs"][0]
         self.assertFalse(plain.same_body)
-        wl = D.AliasWhitelist({"A.alias": "A.real"})
-        aliased = D.bucket_pairs(recs, mode="cross", aliases=wl)["pairs"][0]
+        wl = DALIAS.AliasWhitelist({"A.alias": "A.real"})
+        aliased = DPAIR.bucket_pairs(recs, mode="cross", aliases=wl)["pairs"][0]
         self.assertFalse(aliased.same_body)  # exact claim unchanged
         self.assertTrue(aliased.same_body_after_alias)
         self.assertEqual(aliased.alias_expansions, 1)
@@ -430,7 +434,7 @@ class TestSubtermMatching(unittest.TestCase):
                 ["lam", 0, C("Y"), APP(C("B.wrap"), shared, V(0))]),
             dfn("C.h", PI(X, C("Y")), ["lam", 0, X, V(0)]),
         ]
-        result = D.subterm_candidate_pairs(recs, max_df=2)
+        result = DALIAS.subterm_candidate_pairs(recs, max_df=2)
         self.assertEqual(result["total_pairs"], 1)
         pair = result["pairs"][0]
         self.assertEqual({pair.left.name, pair.right.name}, {"A.f", "B.g"})
@@ -443,7 +447,7 @@ class TestSubtermMatching(unittest.TestCase):
         recs = [dfn(f"A.f{i}", PI(X, X),
                     ["lam", 0, X, APP(C("A.wrap"), shared, V(0))])
                 for i in range(6)]
-        result = D.subterm_candidate_pairs(recs, max_df=4)
+        result = DALIAS.subterm_candidate_pairs(recs, max_df=4)
         self.assertEqual(result["total_pairs"], 0)  # df 6 > max, same type
 
 
@@ -464,7 +468,7 @@ class TestPilotReference(unittest.TestCase):
                                   "readout_invariance": 7,
                                   "idempotence": 1, "binary_transport": 1})
         # every pilot role is a law this detector can emit
-        self.assertTrue(set(counts) <= set(D.PILOT_ROLE.values()))
+        self.assertTrue(set(counts) <= set(DREC.PILOT_ROLE.values()))
 
     def test_supplied_results_tsv_pairs(self):
         path = _pilot_evidence("results.tsv")

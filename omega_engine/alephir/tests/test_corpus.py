@@ -4,8 +4,10 @@ import tempfile
 import unittest
 
 from aleph_ir.domain import ir
-from aleph_ir.infrastructure import corpus, index
-from aleph_ir.infrastructure.inventory import LeanInventory
+from aleph_ir.infrastructure import corpus
+from aleph_ir.infrastructure.inventory_lean import LeanInventory
+from aleph_ir.infrastructure import index_builds as _ixb
+from aleph_ir.infrastructure import index_schema as _ixs
 
 
 def constant(name):
@@ -17,9 +19,9 @@ class CorpusTest(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name)
-        self.conn = index.connect(":memory:")
+        self.conn = _ixs.connect(":memory:")
         self.addCleanup(self.conn.close)
-        index.init_db(self.conn)
+        _ixs.init_db(self.conn)
 
     def test_reversible_aliases(self):
         a, b = constant("A"), constant("B")
@@ -62,11 +64,11 @@ class CorpusTest(unittest.TestCase):
             tree = constant(name * 30)
             records.append(ir.DeclRecord(name, str(len(records)), "def",
                                          type_tree=["@", tree, tree]))
-        index.ingest_records(self.conn, records)
+        _ixb.ingest_records(self.conn, records)
         report = corpus.mine(self.conn)
         self.assertEqual(report["distinct_types"], 2)
         self.assertEqual(report["candidates"][0]["types"], 2)
-        index.invalidate_module(self.conn, "one")
+        _ixb.invalidate_module(self.conn, "one")
         self.assertEqual(corpus.mine(self.conn)["candidates"], [])
 
     def test_lean_only(self):

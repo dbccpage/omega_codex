@@ -2,7 +2,10 @@
 import os, random, sqlite3, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from aleph_ir.domain.ir import DeclRecord, Interner
-from aleph_ir.infrastructure import index as idx
+from aleph_ir.infrastructure import index_builds as _ixb
+from aleph_ir.infrastructure import index_evidence as _ixe
+from aleph_ir.infrastructure import index_schema as _ixs
+from aleph_ir.infrastructure import index_expr as _ixx
 
 T1 = ["@", ["c", [None, "f"], []], ["nat", 1]]
 T2 = ["@", ["c", [None, "g"], []], ["nat", 2]]
@@ -17,14 +20,14 @@ class SliceACase(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
         self.db = os.path.join(self.tmp, "idx.db")
-        self.conn = idx.connect(self.db); idx.init_db(self.conn)
+        self.conn = _ixs.connect(self.db); _ixs.init_db(self.conn)
 
     def tearDown(self):
         self.conn.close()
 
     def reopen(self):
         self.conn.close()
-        self.conn = idx.connect(self.db); idx.init_db(self.conn)
+        self.conn = _ixs.connect(self.db); _ixs.init_db(self.conn)
 
 class TestP0DagIdentity(SliceACase):
     def test_node_key_is_content_not_local_id(self):
@@ -44,28 +47,28 @@ class TestP0DagIdentity(SliceACase):
                 self.tearDown(); self.setUp()
                 roots = {}
                 for t in order:  # each persist uses a fresh Interner
-                    roots[id(t)] = idx.persist_expr(self.conn, t)
+                    roots[id(t)] = _ixx.persist_expr(self.conn, t)
                 self.assertEqual(len(set(roots.values())), len(order))
                 self.reopen()
                 for t in order:
-                    self.assertEqual(idx.resolve_expr(self.conn, roots[id(t)]), t)
+                    self.assertEqual(_ixx.resolve_expr(self.conn, roots[id(t)]), t)
 
     def test_ingested_declarations_do_not_alias(self):
-        idx.ingest_records(self.conn, [rec("A.t1", ty=T1), rec("A.t2", ty=T2),
+        _ixb.ingest_records(self.conn, [rec("A.t1", ty=T1), rec("A.t2", ty=T2),
                                        rec("A.t3", ty=T3)])
         self.reopen()
         roots = dict(self.conn.execute(
             "SELECT name, type_root FROM declaration").fetchall())
         self.assertEqual(len(set(roots.values())), 3)
-        self.assertEqual(idx.resolve_expr(self.conn, roots["A.t1"]), T1)
-        self.assertEqual(idx.resolve_expr(self.conn, roots["A.t2"]), T2)
-        self.assertEqual(idx.resolve_expr(self.conn, roots["A.t3"]), T3)
+        self.assertEqual(_ixx.resolve_expr(self.conn, roots["A.t1"]), T1)
+        self.assertEqual(_ixx.resolve_expr(self.conn, roots["A.t2"]), T2)
+        self.assertEqual(_ixx.resolve_expr(self.conn, roots["A.t3"]), T3)
 
     def test_persist_is_immutable(self):
-        idx.persist_expr(self.conn, T1)
+        _ixx.persist_expr(self.conn, T1)
         before = self.conn.execute(
             "SELECT * FROM expr_node ORDER BY id").fetchall()
-        idx.persist_expr(self.conn, T2); idx.persist_expr(self.conn, T3)
+        _ixx.persist_expr(self.conn, T2); _ixx.persist_expr(self.conn, T3)
         after = self.conn.execute(
             "SELECT * FROM expr_node WHERE id<=? ORDER BY id",
             (len(before),)).fetchall()
@@ -79,14 +82,14 @@ class TestP0DagIdentity(SliceACase):
                 "child_ids_json,child_keys_json,child_pos_json)"
                 " VALUES(?,?,?,?,?,?)",
                 (key, "nat", '["999"]', "[]", "[]", "[]"))
-        with self.assertRaises(idx.NodeKeyCollision):
-            idx.persist_expr(self.conn, ["nat", 1])
+        with self.assertRaises(_ixs.NodeKeyCollision):
+            _ixx.persist_expr(self.conn, ["nat", 1])
         row = self.conn.execute(
             "SELECT scalars_json FROM expr_node WHERE node_key=?",
             (key,)).fetchone()
         self.assertEqual(row[0], '["999"]')  # untouched
-        with self.assertRaises(idx.NodeKeyCollision):
-            idx.resolve_expr(self.conn, 1)
+        with self.assertRaises(_ixs.NodeKeyCollision):
+            _ixx.resolve_expr(self.conn, 1)
 
     def test_resolve_persist_invariant_generated_trees(self):
         rng = random.Random(20261213)
@@ -122,16 +125,16 @@ class TestP0DagIdentity(SliceACase):
             return ["proj", name(), rng.randrange(3), tree(d + 1)]
 
         trees = [tree() for _ in range(300)]
-        roots = [idx.persist_expr(self.conn, t) for t in trees]
+        roots = [_ixx.persist_expr(self.conn, t) for t in trees]
         # Re-persisting (fresh interners) must hit the same roots.
-        self.assertEqual([idx.persist_expr(self.conn, t) for t in trees], roots)
+        self.assertEqual([_ixx.persist_expr(self.conn, t) for t in trees], roots)
         self.reopen()
         for t, root in zip(trees, roots):
-            self.assertEqual(idx.resolve_expr(self.conn, root), t)
+            self.assertEqual(_ixx.resolve_expr(self.conn, root), t)
 
 class TestP1IndexIdentity(SliceACase):
     def test_schema_version_bumped_and_v1_refused(self):
-        self.assertEqual(idx.SCHEMA_VERSION, 4)  # Audit-qualified evidence identity
+        self.assertEqual(_ixs.SCHEMA_VERSION, 4)  # Audit-qualified evidence identity
         self.assertEqual(
             self.conn.execute("PRAGMA user_version").fetchone()[0], 4)
         old = sqlite3.connect(os.path.join(self.tmp, "old.db"))
@@ -140,56 +143,56 @@ class TestP1IndexIdentity(SliceACase):
                     " child_ids_json TEXT)")
         old.commit()
         with self.assertRaises(RuntimeError):
-            idx.init_db(old)
+            _ixs.init_db(old)
         old.close()
 
     def test_module_build_identity_closure_and_package(self):
         base = dict(module="M", source_sha256="s", checked_toolchain="tc")
-        a = idx.upsert_module_build(self.conn, package="p1",
+        a = _ixb.upsert_module_build(self.conn, package="p1",
                                     import_closure_digest="d1", **base)
-        b = idx.upsert_module_build(self.conn, package="p1",
+        b = _ixb.upsert_module_build(self.conn, package="p1",
                                     import_closure_digest="d2", **base)
-        c = idx.upsert_module_build(self.conn, package="p2",
+        c = _ixb.upsert_module_build(self.conn, package="p2",
                                     import_closure_digest="d1", **base)
         self.assertEqual(len({a, b, c}), 3)  # closure and package qualify
-        self.assertEqual(idx.upsert_module_build(
+        self.assertEqual(_ixb.upsert_module_build(
             self.conn, package="p1", import_closure_digest="d1", **base), a)
         # None normalizes to "" instead of escaping uniqueness via NULL.
-        d = idx.upsert_module_build(self.conn, "N", package=None,
+        d = _ixb.upsert_module_build(self.conn, "N", package=None,
                                     import_closure_digest=None)
-        self.assertEqual(idx.upsert_module_build(self.conn, "N"), d)
+        self.assertEqual(_ixb.upsert_module_build(self.conn, "N"), d)
 
     def test_declaration_qualified_by_build(self):
-        b1 = idx.upsert_module_build(self.conn, "A", source_sha256="s1")
-        b2 = idx.upsert_module_build(self.conn, "A", source_sha256="s2")
+        b1 = _ixb.upsert_module_build(self.conn, "A", source_sha256="s1")
+        b2 = _ixb.upsert_module_build(self.conn, "A", source_sha256="s2")
         r = rec()
-        s = idx.ingest_records(self.conn, [r], module_build_id=b1)
+        s = _ixb.ingest_records(self.conn, [r], module_build_id=b1)
         self.assertEqual(s["inserted"], 1)
-        s = idx.ingest_records(self.conn, [r], module_build_id=b2)
+        s = _ixb.ingest_records(self.conn, [r], module_build_id=b2)
         self.assertEqual(s["inserted"], 1)  # same decl, other build: distinct
-        s = idx.ingest_records(self.conn, [r], module_build_id=b1)
+        s = _ixb.ingest_records(self.conn, [r], module_build_id=b1)
         self.assertEqual(s["deduped"], 1)   # same build: dedup
-        s = idx.ingest_records(self.conn, [r])  # no build: distinct again
+        s = _ixb.ingest_records(self.conn, [r])  # no build: distinct again
         self.assertEqual(s["inserted"], 1)
-        s = idx.ingest_records(self.conn, [r])
+        s = _ixb.ingest_records(self.conn, [r])
         self.assertEqual(s["deduped"], 1)   # NULL build still dedups
-        rows = idx.query_declarations(self.conn)
+        rows = _ixb.query_declarations(self.conn)
         self.assertEqual(sorted(x["module_build_id"] or 0 for x in rows),
                          sorted([0, b1, b2]))
 
     def _two_decls(self):
-        idx.ingest_records(self.conn, [rec("A.f"), rec("B.g", module="B")])
-        return [x["id"] for x in idx.query_declarations(self.conn)]
+        _ixb.ingest_records(self.conn, [rec("A.f"), rec("B.g", module="B")])
+        return [x["id"] for x in _ixb.query_declarations(self.conn)]
 
     def test_law_candidate_per_instance(self):
         a, _ = self._two_decls()
-        x = idx.add_law_candidate(self.conn, a, "classifier",
+        x = _ixe.add_law_candidate(self.conn, a, "classifier",
                                   {"shape": "iff", "n": 1}, owner="aleph")
-        y = idx.add_law_candidate(self.conn, a, "classifier",
+        y = _ixe.add_law_candidate(self.conn, a, "classifier",
                                   {"shape": "iff", "n": 2}, owner="aleph")
         self.assertNotEqual(x, y)  # distinct instances coexist
         # Same instance, dict key order permuted: dedups to same row.
-        self.assertEqual(idx.add_law_candidate(
+        self.assertEqual(_ixe.add_law_candidate(
             self.conn, a, "classifier", {"n": 1, "shape": "iff"},
             owner="aleph"), x)
         self.assertEqual(self.conn.execute(
@@ -197,39 +200,39 @@ class TestP1IndexIdentity(SliceACase):
 
     def test_checked_edge_theorem_and_environment(self):
         a, b = self._two_decls()
-        x = idx.add_checked_edge(self.conn, a, b, "equal", "thm1", "env1",
+        x = _ixe.add_checked_edge(self.conn, a, b, "equal", "thm1", "env1",
                                  [], owner="aleph")
-        y = idx.add_checked_edge(self.conn, a, b, "equal", "thm2", "env1",
+        y = _ixe.add_checked_edge(self.conn, a, b, "equal", "thm2", "env1",
                                  [], owner="aleph")
-        z = idx.add_checked_edge(self.conn, a, b, "equal", "thm1", "env2",
+        z = _ixe.add_checked_edge(self.conn, a, b, "equal", "thm1", "env2",
                                  [], owner="aleph")
         # IR003: theorem name is an attribute, not identity: thm1/thm2
         # with identical (absent) proposition dedup; env change distinct.
         self.assertEqual(x, y)
         self.assertEqual(len({x, y, z}), 2)
-        self.assertEqual(idx.add_checked_edge(
+        self.assertEqual(_ixe.add_checked_edge(
             self.conn, a, b, "equal", "thm1", "env1", [], owner="aleph"), x)
         self.assertEqual(self.conn.execute(
             "SELECT COUNT(*) FROM checked_edge").fetchone()[0], 2)
 
     def test_counterexample_witness_and_scope(self):
         a, b = self._two_decls()
-        x = idx.add_counterexample(self.conn, a, b, {"x": 1, "y": 2},
+        x = _ixe.add_counterexample(self.conn, a, b, {"x": 1, "y": 2},
                                    "finite", owner="math")
-        y = idx.add_counterexample(self.conn, a, b, {"x": 9},
+        y = _ixe.add_counterexample(self.conn, a, b, {"x": 9},
                                    "finite", owner="math")
-        z = idx.add_counterexample(self.conn, a, b, {"x": 1, "y": 2},
+        z = _ixe.add_counterexample(self.conn, a, b, {"x": 1, "y": 2},
                                    "bounded-3", owner="math")
         self.assertEqual(len({x, y, z}), 3)
-        self.assertEqual(idx.add_counterexample(
+        self.assertEqual(_ixe.add_counterexample(
             self.conn, a, b, {"y": 2, "x": 1}, "finite", owner="math"), x)
         self.assertEqual(self.conn.execute(
             "SELECT COUNT(*) FROM counterexample").fetchone()[0], 3)
 
     def _derived(self, a, b):
-        law = idx.add_law_candidate(self.conn, a, "classifier", {"n": 1})
-        edge = idx.add_checked_edge(self.conn, a, b, "equal", "t", "env")
-        cex = idx.add_counterexample(self.conn, b, a, {"x": 1}, "finite")
+        law = _ixe.add_law_candidate(self.conn, a, "classifier", {"n": 1})
+        edge = _ixe.add_checked_edge(self.conn, a, b, "equal", "t", "env")
+        cex = _ixe.add_counterexample(self.conn, b, a, {"x": 1}, "finite")
         return law, edge, cex
 
     def _stale_flags(self):
@@ -238,50 +241,50 @@ class TestP1IndexIdentity(SliceACase):
                 for t in ("law_candidate", "checked_edge", "counterexample")}
 
     def test_invalidation_propagates_to_derived(self):
-        build = idx.upsert_module_build(self.conn, "A", source_sha256="s")
-        idx.ingest_records(self.conn, [rec("A.f")], module_build_id=build)
-        idx.ingest_records(self.conn, [rec("B.g", module="B"),
+        build = _ixb.upsert_module_build(self.conn, "A", source_sha256="s")
+        _ixb.ingest_records(self.conn, [rec("A.f")], module_build_id=build)
+        _ixb.ingest_records(self.conn, [rec("B.g", module="B"),
                                        rec("C.h", module="C")])
-        a, b, c = [x["id"] for x in idx.query_declarations(self.conn)]
+        a, b, c = [x["id"] for x in _ixb.query_declarations(self.conn)]
         self._derived(a, b)          # law on A, edge A->B, cex B->A
         self._derived(c, c)          # unrelated, must stay active
-        self.assertEqual(idx.invalidate_module(self.conn, "A"), 1)
+        self.assertEqual(_ixb.invalidate_module(self.conn, "A"), 1)
         flags = self._stale_flags()
         for table, vals in flags.items():
             self.assertEqual(vals, [1, 0], table)
 
     def test_invalidate_build_propagates_to_derived(self):
-        build = idx.upsert_module_build(self.conn, "D", source_sha256="s")
-        idx.ingest_records(self.conn, [rec("D.f", module="D")],
+        build = _ixb.upsert_module_build(self.conn, "D", source_sha256="s")
+        _ixb.ingest_records(self.conn, [rec("D.f", module="D")],
                            module_build_id=build)
-        idx.ingest_records(self.conn, [rec("E.g", module="E")])
-        d, e = [x["id"] for x in idx.query_declarations(self.conn)]
+        _ixb.ingest_records(self.conn, [rec("E.g", module="E")])
+        d, e = [x["id"] for x in _ixb.query_declarations(self.conn)]
         self._derived(d, e)
-        self.assertEqual(idx.invalidate_build(self.conn, build), 1)
+        self.assertEqual(_ixb.invalidate_build(self.conn, build), 1)
         for vals in self._stale_flags().values():
             self.assertEqual(vals, [1])
         self.assertEqual([x["name"] for x in
-                          idx.query_declarations(self.conn)], ["E.g"])
+                          _ixb.query_declarations(self.conn)], ["E.g"])
 
     def test_reingest_identical_after_stale_active_replacement(self):
-        build = idx.upsert_module_build(self.conn, "A", source_sha256="s")
+        build = _ixb.upsert_module_build(self.conn, "A", source_sha256="s")
         r = rec()
-        idx.ingest_records(self.conn, [r], module_build_id=build)
-        old_id = idx.query_declarations(self.conn)[0]["id"]
-        idx.invalidate_module(self.conn, "A")
-        self.assertEqual(idx.query_declarations(self.conn), [])
+        _ixb.ingest_records(self.conn, [r], module_build_id=build)
+        old_id = _ixb.query_declarations(self.conn)[0]["id"]
+        _ixb.invalidate_module(self.conn, "A")
+        self.assertEqual(_ixb.query_declarations(self.conn), [])
         # Default evidence_version (1), same build: must insert active row.
-        s = idx.ingest_records(self.conn, [r], module_build_id=build)
+        s = _ixb.ingest_records(self.conn, [r], module_build_id=build)
         self.assertEqual((s["inserted"], s["deduped"]), (1, 0))
-        active = idx.query_declarations(self.conn)
+        active = _ixb.query_declarations(self.conn)
         self.assertEqual(len(active), 1)
         self.assertNotEqual(active[0]["id"], old_id)
         self.assertEqual(active[0]["evidence_version"], 1)
         self.assertEqual(active[0]["stale"], 0)
-        all_rows = idx.query_declarations(self.conn, include_stale=True)
+        all_rows = _ixb.query_declarations(self.conn, include_stale=True)
         self.assertEqual(len(all_rows), 2)  # stale evidence retained
         # And the active replacement dedups normally thereafter.
-        s = idx.ingest_records(self.conn, [r], module_build_id=build)
+        s = _ixb.ingest_records(self.conn, [r], module_build_id=build)
         self.assertEqual(s["deduped"], 1)
 
 if __name__ == "__main__":

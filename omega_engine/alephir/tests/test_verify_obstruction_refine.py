@@ -24,8 +24,9 @@ from aleph_ir.domain.obstruction import (  # noqa: E402
 from aleph_ir.domain.refine import (  # noqa: E402
     distinguishing_word, is_stable, llr_append_refinement, refine_endomorphisms,
     refine_partition, refines, require_split)
-from aleph_ir.infrastructure.verify import (  # noqa: E402
-    CandidatePair, CheckSpec, LeanEnv, validate_name, verify_pairs)
+from aleph_ir.infrastructure.verify_common import CandidatePair, CheckSpec, LeanEnv  # noqa: E402
+from aleph_ir.infrastructure.verify_names import validate_name
+from aleph_ir.infrastructure.verify_replay import verify_pairs
 
 SYNTHETIC = """
 namespace Synth

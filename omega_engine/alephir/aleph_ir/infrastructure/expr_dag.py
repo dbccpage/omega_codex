@@ -14,7 +14,7 @@ import tempfile
 
 from ..infrastructure.corpus import wire
 from ..domain.export_receipt import parse_export_receipts
-from ..infrastructure.inventory import module_of
+from ..domain.module_identity import module_of
 from ..domain.ir import CHILD_POS
 from ..infrastructure.expr_dag_codec import pack, unpack
 

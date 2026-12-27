@@ -8,12 +8,10 @@ import argparse
 import json
 from pathlib import Path
 
-from ..domain.detect import (
-    CONFIDENCE,
-    detect_all,
-    load_alias_whitelist,
-    load_records,
-)
+from ..domain.detect_laws import detect_all
+from ..domain.detect_records import CONFIDENCE
+from ..infrastructure.corpus_files import load_alias_whitelist
+from ..infrastructure.corpus_files import load_records_from_file as load_records
 
 
 def main(argv=None) -> int:

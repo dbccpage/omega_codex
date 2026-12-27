@@ -12,7 +12,7 @@ SEARCH_PATHS = (
     "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
     "fm/lean/Math/AlgebraicTopology/FiniteCochain.lean",
     "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
-    "omega_engine/alephir/bridge/finite_lift_obstruction.py",
+    "omega_engine/alephir/aleph_ir/domain/cochain_obstruction.py",
     "fm/lean/Aleph/0.4.4.0.143.WeightProfile.lean",
     "atlas/papers/000_anomalon_cosmos/ANA-666-ONE/paper.md",
     "atlas/papers/000_anomalon_cosmos/ANA-668-ALEPH/paper.md",
@@ -132,7 +132,7 @@ def experiment_a(repo_root):
 
 def experiment_b():
     """Integer cochain report. This is not Lean transport."""
-    from bridge.finite_lift_obstruction import cochain_report
+    from ..domain.cochain_obstruction import cochain_report
 
     def _row(edges):
         report = cochain_report(tuple(edges))

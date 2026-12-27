@@ -8,7 +8,8 @@ import sqlite3
 import subprocess
 import tempfile
 
-from ..infrastructure.inventory import module_of, root_id_of
+from ..domain.module_identity import module_of
+from ..infrastructure.inventory_store import root_id_of
 from ..infrastructure.expr_dag import Archive, ingest, sha
 
 
