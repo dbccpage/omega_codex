@@ -30,4 +30,4 @@ This directory organizes the six exploratory and formal domain carrier packages 
 The scripted domain narratives are teaching examples. They are not transcripts
 of the frozen Genesis derivation, independent model evaluations, or proofs of
 continuum impossibility. Predicate names and supplied Boolean values establish
-no bridge theorem; see the [publication review](../publication_review.md).
+no bridge theorem; see the publication review (`../publication_review.md`, historical path, not in current tree).

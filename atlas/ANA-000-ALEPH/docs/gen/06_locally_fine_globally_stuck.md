@@ -35,7 +35,7 @@ The pattern has a name in this project: **local green, global red**. Every small
 | Three windows on corners 0, 1, 2 (two of them "equal", one "different"), each satisfiable and each agreeing on its shared corner, but no assignment of the three satisfies all. This is the odd-ring parity twist | PROVED: `three_window_frustrated_parity_obstruction`; also `twisted_triangle_pairwise_solvable_no_global` | `fm/lean/LocalCompatibility.lean`; `fm/lean/Math/Algebra/LocalGlobalObstruction.lean` |
 | The untwisted triangle glues, uniquely | PROVED: `untwisted_triangle_glues_uniquely` | `fm/lean/Math/Algebra/LocalGlobalObstruction.lean` (DER-15) |
 | For a list of labels around a ring of any length n, a colouring with the right differences exists exactly when the xor (parity) of the labels is false | PROVED: `cycle_parity_iff`, `cycle_gauge_iff_xor` | `fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean` (DER-155) |
-| An all-odd triangle has no gauge; a 4-cycle has a one-bit tag (two colours) | PROVED: `odd_triangle_no_gauge`; `c4_one_bit` | DER-155; `lean4/Computation/TagColouring.lean` (DER-192) |
+| An all-odd triangle has no gauge; a 4-cycle has a one-bit tag (two colours) | PROVED: `odd_triangle_no_gauge`; `c4_one_bit` | DER-155; `lean4/Computation/TagColouring.lean` (DER-192) *(historical path, retired/not in current tree)* |
 | A single odd closed walk rules out every gauge, and if every closed walk is even a gauge exists (under the named admission RootPaths) | PROVED: `odd_closed_walk_no_gauge`, `gauge_iff_even_closed` | DER-155 |
 | The height field "all three steps up 1" on the triangle is not the difference field of any heights | PROVED: `oq02_vortex_not_in_im_d0` | `fm/lean/Math/Algebra/LocalGlobalObstruction.lean` |
 | Relabelling by a height field changes the loop leftover not at all | PROVED: `d1SignedCycInt_residual_invariant`; `cochain_curvature_gauge_invariant` | `fm/lean/Math/Algebra/LocalGlobalObstruction.lean`; `fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean` |
@@ -65,7 +65,7 @@ DER-195's task, class and cost: minimise the sum of absolute residuals of three 
 
 Draw a square with one diagonal. Mark each edge 0 or 1. Start with all five bits 0, then flip just one outer edge. Add the three numbers on each triangle and circle the odd total. Now cover the diagonal bit. Before uncovering it, decide which one permitted edge to flip to make both triangle totals even. Would you choose the same edge if the hidden bit were 1?
 
-The square with a supplied mask of editable edges is [DER-342](../../../../atlas/atlas_claim_ledger.md#der-342). In [DER-338](../../../../atlas/atlas_claim_ledger.md#der-338), both completions can be repaired, but they need different edits. A report must distinguish the two completions to support a minimum repair for each. If you can pay to read the chord or either full triangle parity, the least worst-case read cost over deterministic trees is the cheapest of those three reads [DER-339](../../../../atlas/atlas_claim_ledger.md#der-339).
+The square with a supplied mask of editable edges is DER-342 (`../../../../atlas/atlas_claim_ledger.md#der-342`, historical path, not in current tree). In DER-338 (`../../../../atlas/atlas_claim_ledger.md#der-338`, historical path, not in current tree), both completions can be repaired, but they need different edits. A report must distinguish the two completions to support a minimum repair for each. If you can pay to read the chord or either full triangle parity, the least worst-case read cost over deterministic trees is the cheapest of those three reads DER-339 (`../../../../atlas/atlas_claim_ledger.md#der-339`, historical path, not in current tree).
 
 ## Words used here
 
@@ -80,14 +80,14 @@ The square with a supplied mask of editable edges is [DER-342](../../../../atlas
 
 ## Where this lives
 
-- [fm/lean/Math/Algebra/LocalGlobalObstruction.lean](../../../../lean4/LocalGlobalObstruction.lean)
-- [fm/lean/LocalCompatibility.lean](../../../../lean4/WitnessedDifference/LocalCompatibility.lean)
-- [fm/lean/Math/WitnessedDifference/Obstruction.lean](../../../../lean4/WitnessedDifference/Obstruction.lean)
-- [fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean](../../../../lean4/WitnessedDifference/SignedGraphBalance.lean)
-- [fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean](../../../../lean4/WitnessedDifference/ToleranceHolonomyBound.lean)
-- [fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean](../../../../lean4/WitnessedDifference/RelativeHolonomyBridge.lean)
-- [fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean](../../../../lean4/WitnessedDifference/DiscreteGaussBonnet.lean)
+- `fm/lean/Math/Algebra/LocalGlobalObstruction.lean` (historical path, retired/not in current tree)
+- `fm/lean/LocalCompatibility.lean` (historical path, retired/not in current tree)
+- `fm/lean/Math/WitnessedDifference/Obstruction.lean` (historical path, retired/not in current tree)
+- `fm/lean/Math/WitnessedDifference/SignedGraphBalance.lean` (historical path, retired/not in current tree)
+- `fm/lean/Math/WitnessedDifference/ToleranceHolonomyBound.lean` (historical path, retired/not in current tree)
+- `fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean` (historical path, retired/not in current tree)
+- `fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean` (historical path, retired/not in current tree)
 - [docs/wdp_relative_holonomy_bridge.md](../../../../dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md)
 - [docs/wdp_relative_phase_witness.md](../../../../dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md)
-- [Archived Local Green, Global Red papers](../../../../atlas/archive/005_local_green_global_red_lggr/README.md)
+- Archived Local Green, Global Red papers (`../../../../atlas/archive/005_local_green_global_red_lggr/README.md`, historical path, not in current tree)
 - [dag/derivation_dag.json](../../../../dag/derivation_dag.json) (DER-15, DER-121, DER-155, DER-192, DER-195)

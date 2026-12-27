@@ -17,4 +17,4 @@ The former `cov_physics_*` physical-recovery entries are withdrawn as physical
 certificates. This includes GR-002/arXiv recovery, semiclassical Einstein convergence,
 CDT dimensional reduction, sign-problem suppression, doubling resolution, instanton
 tunnelling, and supersymmetric WDW claims. Historical snapshots remain in Git.
-See [the cleanup record](../../physics_claim_cleanup.md) for per-file reasons and validation.
+See [the cleanup record](../../../docs/physics_claim_cleanup.md) for per-file reasons and validation.

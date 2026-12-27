@@ -16,7 +16,7 @@ from distributed_bisimulation_bridge import DistributedBisimulationBridge
 
 
 def test_lean4_distributed_sharding_core_compilation():
-    """Validates that lean4/distributed_sharding_core.lean elaborates cleanly with 0 errors."""
+    """Validates that lean4/distributed_sharding_core.lean elaborates cleanly with 0 errors. (historical path, retired/not in current tree)"""
     bridge = DistributedBisimulationBridge()
     assert bridge.verify_lean_compilation() is True
 

@@ -304,6 +304,41 @@ claims:
       - src/normal_forms/tests/contracts_tests.rs::authority_escalation_and_category_confusion_are_refused
       - src/normal_forms/tests/contracts_tests.rs::live_corpus_audit_matches_112_ids_and_11_true_nfs
 
+  - claim_id: NF-43
+    existing_rust_files:
+      - src/normal_forms/src/relational/schema.rs
+    target_src_module: src/normal_forms/src/relational/schema.rs
+    implemented_tests:
+      - src/normal_forms/tests/relational_tests.rs::nf1_nf2_nf3_bcnf_eknf_4nf_5nf_negative_controls
+    lean_only_note: "v0.8.0 Lean discharge in fm/lean/NormalForms/ClassicalRelationalClosure.lean; the Rust crate is unchanged by this claim and the listed test is the nearest existing finite checker coverage."
+  - claim_id: NF-44
+    existing_rust_files:
+      - src/normal_forms/src/cochain/bqnf_slice.rs
+    target_src_module: src/normal_forms/src/cochain/bqnf_slice.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_bqnf_tests.rs::bqnf_slice_exactness_nilpotence_and_overflow_refusal
+    lean_only_note: "v0.8.0 Lean discharge in fm/lean/NormalForms/BqnfSpanningForestExactness.lean; the Rust crate is unchanged by this claim and the listed test is the nearest existing finite checker coverage."
+  - claim_id: NF-45
+    existing_rust_files:
+      - src/normal_forms/src/cochain/hodge_zfnf.rs
+    target_src_module: src/normal_forms/src/cochain/hodge_zfnf.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::c4_orthogonality_and_exact_rat_domain_consistency
+    lean_only_note: "v0.8.0 Lean discharge in fm/lean/NormalForms/SimplicialBoundaryHomology.lean; the Rust crate is unchanged by this claim and the listed test is the nearest existing finite checker coverage."
+  - claim_id: NF-46
+    existing_rust_files:
+      - src/normal_forms/src/contracts/mod.rs
+    target_src_module: src/normal_forms/src/contracts/mod.rs
+    implemented_tests:
+      - src/normal_forms/tests/contracts_tests.rs::crate_constants_enforce_no_authority
+    lean_only_note: "v0.8.0 Lean discharge in fm/lean/NormalForms/AlephObligationBridges.lean; the Rust crate is unchanged by this claim and the listed test is the nearest existing finite checker coverage."
+  - claim_id: NF-47
+    existing_rust_files:
+      - src/normal_forms/src/domain/forms.rs
+    target_src_module: src/normal_forms/src/domain/forms.rs
+    implemented_tests:
+      - src/normal_forms/tests/domain_tower_ir_tests.rs::quantum_reconciliation_topology_and_tower_forms
+    lean_only_note: "v0.8.0 Lean discharge in fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean; the Rust crate is unchanged by this claim and the listed test is the nearest existing finite checker coverage."
   - claim_id: NF-28
     target_src_module: src/normal_forms/src/rop/mod.rs
     implemented_tests:

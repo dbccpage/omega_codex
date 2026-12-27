@@ -51,15 +51,15 @@ flattens to one picture.
 
 | Plain statement | Status | Where |
 |---|---|---|
-| Flattening twice equals flattening once (on a two-switch toy: one switch is "the picture", one is "the leftover") | PROVED, theorem `retract_idempotent` | `lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean` |
+| Flattening twice equals flattening once (on a two-switch toy: one switch is "the picture", one is "the leftover") | PROVED, theorem `retract_idempotent` | `lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean` *(historical path, retired/not in current tree)* |
 | A motion can write the leftover and leave the flattened picture unchanged | PROVED, theorem `leftover_with_still_picture` | same file |
 | Seeing a leftover does not by itself entitle you to act: a toy engine has a positive leftover and still does not authorize | PROVED, theorem `residual_does_not_entail_authorization` | same file |
-| In the paper's finite setting, the error of a differentiable approximate density trajectory is bounded by the time integral of its actual dynamical defect, times the observable's operator norm (plus an initial mismatch term) | ARGUED in the paper's classical derivation (claim PO033-C1) | [Archived paper](../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md) and its claim ledger |
-| A Lean analogue: if the Hölder inequality and contractive propagation are assumed, a summed-residual certificate bounds the observable error. `certificate_honesty`, `certified_tolerance_satisfaction` | PROVED (as a conditional statement over an abstract carrier with natural-number norms) | `lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean`, `.../CAQD/ErrorBound.lean` |
+| In the paper's finite setting, the error of a differentiable approximate density trajectory is bounded by the time integral of its actual dynamical defect, times the observable's operator norm (plus an initial mismatch term) | ARGUED in the paper's classical derivation (claim PO033-C1) | Archived paper (`../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md`, historical path, not in current tree) and its claim ledger |
+| A Lean analogue: if the Hölder inequality and contractive propagation are assumed, a summed-residual certificate bounds the observable error. `certificate_honesty`, `certified_tolerance_satisfaction` | PROVED (as a conditional statement over an abstract carrier with natural-number norms) | `lean4/ProjectionObstruction/CAQD/LocalDecomposition.lean`, `.../CAQD/ErrorBound.lean` *(historical path, retired/not in current tree)* |
 | The numerical program that plans with residuals is only a heuristic | ADMITTED: its status in the paper is `HEURISTIC_UNCERTIFIED` | the paper README in the same folder |
 | A certified numerical trajectory (validated integration, quadrature control, floating-point enclosures) | OWED, listed under "Outstanding work" in the claim ledger (no OWE id verified) | claim ledger of the same paper |
 
-For the current Codex entry, open [TFQ-0606](../../../../atlas/atlas_claim_ledger.md#tfq-0606). Its registered Lean declarations concern zero norms. The paper and the separate Lean analogues in the table have their own scope.
+For the current Codex entry, open TFQ-0606 (`../../../../atlas/atlas_claim_ledger.md#tfq-0606`, historical path, not in current tree). Its registered Lean declarations concern zero norms. The paper and the separate Lean analogues in the table have their own scope.
 
 The paper's own sentence for the planning idea is: the bound uses the actual defect of the
 trajectory, "multiplied by the observable operator norm". That is: the larger the part of the
@@ -108,19 +108,19 @@ The sibling repository `theory_of_finite_quantum_mechanics` (TFQM, branch `origi
 only) has more material on this topic. Each item below has the status NOT YET IN THE
 REPOSITORY. Paths are TFQM paths, not links.
 
-- **Exact check of the 24 g^2 chain.** `code/rust/src/wdp/po000_24g2.md` (with `po000_24g2.rs`
+- **Exact check of the 24 g^2 chain.** `code/rust/src/wdp/po000_24g2.md` (historical path, retired/not in current tree) (with `po000_24g2.rs`
   and `po000_exact.rs`). Exact checks of the short-time bound on seven small instances,
   including two exact counterexamples to wrong variants of the statement, and a note that
   24 is not shown to be sharp.
-- **Projection transfer certificate.** `code/rust/src/functional/projection_transfer.rs`. A
+- **Projection transfer certificate.** `code/rust/src/functional/projection_transfer.rs` (historical path, retired/not in current tree). A
   checked statement that if flattening does not stretch distances too much, the leftover of
   one state bounds the leftover of a nearby state, and it refuses when that premise fails.
-- **Projection leakage diagnostic.** `code/rust/src/functional/projection_leakage.rs`. Exact
+- **Projection leakage diagnostic.** `code/rust/src/functional/projection_leakage.rs` (historical path, retired/not in current tree). Exact
   rational code that measures how much a generator pushes a state out of a declared flattening.
-- **Escape residual, as Lean candidate.** `lean4/ProjectionEscapeResidual.lean`. A two-valued
+- **Escape residual, as Lean candidate.** `lean4/ProjectionEscapeResidual.lean` (historical path, retired/not in current tree). A two-valued
   example where the motion's image and its flattened image differ, with a stated warning that
   this is a candidate and not proved.
-- **Fiber as primitive difference, as Lean candidate.** `lean4/ProjectionFiberPrimitiveDifference.lean`.
+- **Fiber as primitive difference, as Lean candidate.** `lean4/ProjectionFiberPrimitiveDifference.lean` (historical path, retired/not in current tree).
   Two things count as "same" exactly when they flatten to the same picture; change the
   flattening and the classes change.
 - **Rust replication receipt.** `vendor/engine/engine_wire_primitives/receipts/alpha_projection_obstruction.txt`.
@@ -128,7 +128,7 @@ REPOSITORY. Paths are TFQM paths, not links.
 - **Outside review check.** `evidence/reviews/projection_obstruction_outside_review_2026-11-05/review.md`.
   Replays 18 checks of the v6.9.20 paper and an outside reviewer's claims, with a verdict on
   what the paper does and does not support.
-- **Finite-family short-time certificate.** `code/rust/src/functional/finite_family_bound.rs`.
+- **Finite-family short-time certificate.** `code/rust/src/functional/finite_family_bound.rs` (historical path, retired/not in current tree).
   Extends the two-site short-time bound to a whole family of edges with a stated time window.
 
 A search did not find in TFQM `origin/main` the folder `atlas/papers/projection_obstruction/` or a
@@ -141,8 +141,8 @@ branch.
 - [Lean root for the topic](../../../../fm/lean/Math/ProjectionObstruction.lean)
 - [Adaptive dynamics: Lean error bound](../../../../fm/lean/Math/ProjectionObstruction/CAQD/ErrorBound.lean)
 - [Adaptive dynamics: certificate honesty](../../../../fm/lean/Math/ProjectionObstruction/CAQD/LocalDecomposition.lean)
-- [Adaptive dynamics paper](../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md)
-- [Its claim ledger](../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/paper_claim_ledger.md)
-- [Main projection obstruction paper README](../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/README.md)
+- Adaptive dynamics paper (`../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md`, historical path, not in current tree)
+- Its claim ledger (`../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/paper_claim_ledger.md`, historical path, not in current tree)
+- Main projection obstruction paper README (`../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/README.md`, historical path, not in current tree)
 - [Derivation graph](../../../../dag/derivation_dag.json) (nodes TFQ-0600 and TFQ-0606)
-- [Status words](start_here__how_we_know__status_words.md)
+- [Status words](how_we_know__status_words.md)

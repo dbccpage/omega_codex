@@ -947,7 +947,7 @@ mod tests {
 
     #[test]
     fn parse_git_tree_records_filters_lean_blobs_without_spawning_git() {
-        let raw = b"100644 blob aaa\tfm/lean/Aleph/Foo.lean\0100644 blob bbb\tREADME.md\0";
+        let raw = b"100644 blob aaa\tfm/lean/Aleph/Foo.lean\x00100644 blob bbb\tREADME.md\x00";
         let (manifest, summary) = parse_git_tree_records("deadbeef", raw).unwrap();
         assert_eq!(summary.revision, "deadbeef");
         assert_eq!(summary.sources, 1);

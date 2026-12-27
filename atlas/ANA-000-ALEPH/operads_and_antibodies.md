@@ -58,6 +58,8 @@ Each antibody consolidates recurring failure mechanisms across the six historica
 | `FAB-16` | **Duplicate math disguised by names** | Maintaining competing owners for identical definitions (`O`, `Factors`, `Joint`, `Kernel`) | `AlephCore.FoundationalEquivalences.{one_O_iff_aleph_O, one_factors_iff_aleph_factors, one_joint_eq_aleph_joint, fiberConstant_iff_authAdequate, dynamics_future_iff_thetaFam}` | `A20` (normalized to `A2`), `AB20`, `AD20`, `AB003`, `AB039`, `AB040` |
 | `FAB-17` | **Foundational regression** | Repeatedly replacing a rejected starting term with another unexamined starting term (shifting the square without withdrawing it) | *Procedural / audit control* (no single finite Lean theorem) | `AC-AB10` |
 
+> **Canonical Lean locations (`fm/lean/Aleph/Core/`, migrated 2026-12-27):** `AlephCore.Fence`, `AlephCore.FoundationalEquivalences` (`0.2.FoundationalEquivalences.lean`), `One.TwoRulesObstructionAlgebra` (`0.3`–`0.4`), `AlephCore.LiftForgetAndOperadBoundaries` (`0.5`–`0.7`), and `AlephCore.HostCommitmentsAndBoundary` (`0.8`–`0.9`).
+
 > Note on crosswalk completeness: Individual archive IDs (`AB001`–`AB040` inherited, `AB041`–`AB060` new in `mergedjson.json`; `A1`–`A30` in `UAWD`; `AB01`–`AB36` in `anhypostatic_calculus`) are grouped above by shared mathematical failure mechanism so the catalog stays bounded at 17 distinct mechanisms rather than repeating prose variants. Specific unmapped narrative/formatting hints (`AB054` YAML indentation) are mechanical lint checks, not foundational mathematical antibodies.
 
 ### Anhypostatic Rounds 1–4 Crosswalk (`AC-AB01`..`AC-AB10` → `FAB-01`..`FAB-17`)

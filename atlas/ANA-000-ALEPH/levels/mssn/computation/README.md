@@ -2,7 +2,7 @@
 
 **Directory:** coda_all_universe/1_the_tower/4_computation/  
 **Status:** Exploratory extension, not the verified core.  
-**Lean re-run:** 2026-09-25, Lean 4.34.1, exit 0 on `lean4/computation_core.lean`.  
+**Lean re-run:** 2026-09-25, Lean 4.34.1, exit 0 on `lean4/computation_core.lean` (historical path, retired/not in current tree).  
 Compilation checks the declarations in those files. It does not validate this domain.
 **AuthorityEffect:** None  
 **Primary Formal Reference:** sealed-derivation-v1 (3100c4e)  
@@ -14,8 +14,8 @@ Compilation checks the declarations in those files. It does not validate this do
 | Artifact | Type | Description |
 | :--- | :--- | :--- |
 | [genesis_domain_computation.md](genesis_domain_computation.md) | Master Scenario | Colloquium of Three (Professor, John von Neumann, Lean 4 Expert), 16-step evolution ladder, recovery & gap analysis |
-| [lean4/computation_core.lean](lean4/computation_core.lean) | Formal Lean 4 Core | Base setting, distinctness theorem, cotransitivity, and typed gap obstruction |
-| [code/domain_computation_kernel.py](code/domain_computation_kernel.py) | Python Kernel | Standalone discrete state transition engine and gap detector |
+| `lean4/computation_core.lean` (historical path, retired/not in current tree) | Formal Lean 4 Core | Base setting, distinctness theorem, cotransitivity, and typed gap obstruction |
+| `code/domain_computation_kernel.py` (historical path, retired/not in current tree) | Python Kernel | Standalone discrete state transition engine and gap detector |
 | [tests/test_computation.py](tests/test_computation.py) | Pytest Suite | Named pytest module. The 2026-09-25 run is the verification summary, not a domain validation. |
 | [claim_ledger.md](claim_ledger.md) | Epistemic Ledger | Two-operation coverage table with explicit scope fences |
 | [hypothesis_ledger.md](hypothesis_ledger.md) | Hypothesis Ledger | Formal domain hypotheses, testing methods, and invalidation criteria |

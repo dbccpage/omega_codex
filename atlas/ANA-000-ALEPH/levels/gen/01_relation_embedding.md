@@ -27,15 +27,15 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 01: a second relation, derivations 8 and 9](../_images/genesis_ongoing_01_relation_embedding.svg)
+![Level 01: a second relation, derivations 8 and 9](../../images/gen/genesis_ongoing_01_relation_embedding.svg)
 
 The drawing `genesis_ongoing_01_relation_embedding.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
-Derivation 8, [`paper/eighth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md), starts from `arb` once and adds a second relation `s`. Derivation 9, [`paper/ninth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md), uses two relations and an empty beginning.
+Derivation 8, `paper/eighth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree), starts from `arb` once and adds a second relation `s`. Derivation 9, `paper/ninth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree), uses two relations and an empty beginning.
 
-`lean4/Ninth/State.lean` has `theorem proj_ofR9_false (m : NSt) : m.ofR.proj false = m := rfl`. The equality is definitional. The same file has `theorem swap9_swap (s : NDSt) : s.swap.swap = s`.
+`lean4/Ninth/State.lean` (historical path, retired/not in current tree) has `theorem proj_ofR9_false (m : NSt) : m.ofR.proj false = m := rfl`. The equality is definitional. The same file has `theorem swap9_swap (s : NDSt) : s.swap.swap = s`.
 
 The review row for the ninth derivation is in `meta/review/derivation_review.md`. It records two routes, through the seventh and the eighth, and says projected steps may stutter.
 
@@ -49,9 +49,9 @@ The working notes for derivations 8 and 9 detail the semantic shift of adding re
 
 ## Files
 
-- [`paper/eighth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/ninth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/eighth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/ninth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/Ninth/State.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/Eighth/State.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `paper/eighth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/ninth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/eighth/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/ninth/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/Ninth/State.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/Eighth/State.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

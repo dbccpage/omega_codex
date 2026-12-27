@@ -36,6 +36,6 @@ On two Boolean cards, draw just false → true. In a second drawing, add the rev
 | `D2_S2_collapse_equiv` | One-way and reciprocal Boolean arrows have the same collision verdict for every supplied labeling map. |
 | `apart_complement_equivalence`, `isolated_edge_boundary`, `nontransitive_complement` | The positive laws and the three-point obstruction are proved separately. |
 
-[Maintained Lean](../../../../lean4/OmegaCodexEschaton/PrimitiveWitness.lean) · [Frozen signatures](../../../../lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean) · [Native audit](primitives__omega_codex_eschaton__verification__primitive_witness.json) · [Comparison audit](primitives__omega_codex_eschaton__verification__primitive_witness_compat.json)
+Maintained Lean (`../../../../lean4/OmegaCodexEschaton/PrimitiveWitness.lean`, historical path, not in current tree) · Frozen signatures (`../../../../lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean`, historical path, not in current tree) · Native audit (`primitives__omega_codex_eschaton__verification__primitive_witness.json`, historical path, not in current tree) · Comparison audit (`primitives__omega_codex_eschaton__verification__primitive_witness_compat.json`, historical path, not in current tree)
 
 **Teach-back.** Which extra term rules out the one-card drawing? Which extra law fails when C is isolated? What did you have to put on the table before either argument could start?

@@ -1,0 +1,1081 @@
+paper_id: ANA-000-ALEPH
+schema_version: paper_rust_reference_map/v1
+authority_effect: None
+certified_implies_authorized: false
+target_rust_roots:
+  - src/aleph
+  - src/alephir
+  - src/normal_forms
+crate_manifests:
+  - src/aleph/Cargo.toml
+  - src/alephir/Cargo.toml
+  - src/normal_forms/Cargo.toml
+toolchain: "rustc 1.99.0 (b940084d7 2026-09-28)"
+last_test_commands:
+  aleph: "cargo test --manifest-path src/aleph/Cargo.toml --offline"
+  alephir: "cargo test --manifest-path src/alephir/Cargo.toml --offline"
+  normal_forms_snf: "cargo test --manifest-path src/normal_forms/Cargo.toml --offline --test cochain_switching_hodge_tests"
+last_clippy_commands:
+  aleph: "cargo clippy --manifest-path src/aleph/Cargo.toml --offline --all-targets -- -D warnings"
+  alephir: "cargo clippy --manifest-path src/alephir/Cargo.toml --offline --all-targets -- -D warnings"
+last_test_counts: "aleph: 108 passed (5 lean_rust_differential, 6 ported_4simplex_gauge_gravity, 18 ported_chapter_controls, 4 ported_exact_linear_algebra, 4 ported_finite_algebra, 8 ported_finite_models, 9 ported_genesis_and_sheaf_controls, 5 ported_grammar_tests, 9 ported_observation_construction, 8 ported_obstruction_detector, 8 ported_quantum_state_transfer, 4 ported_signed_pairing_regressions, 5 ported_sn_kernel, 10 ported_stage_024, 5 wire_error_tests), 0 failed; alephir: 58 passed (48 lib, 2 distinctions_parity, 3 m1_cli_contract, 5 r2_generalize_detect_compress), 0 failed; normal_forms_snf: 5 passed, 0 failed"
+legacy_rust_sources:
+  - "atlas/ANA-000-ALEPH/code/rust (historical source, retired 2026-12-27)"
+  - "atlas/ANA-000-ALEPH/code/rust/src/smith_normal_form.rs (historical source, retired 2026-12-27; canonical SNF in src/normal_forms/src/cochain/hodge_zfnf.rs)"
+  - "atlas/ANA-000-ALEPH/code/aleph_finite_models.py (historical source, retired 2026-12-27; consolidated into src/aleph/src/finite_models.rs)"
+  - "atlas/ANA-000-ALEPH/code/observation_construction.py (historical source, retired 2026-12-27; consolidated into src/aleph/src/observation_construction.rs)"
+  - "atlas/ANA-000-ALEPH/code/aleph_ir_distinctions_check.py (historical source, retired 2026-12-27; consolidated into src/alephir/tests/distinctions_parity.rs)"
+
+claims:
+  - claim_id: CORE-SAY-01
+    existing_rust_files:
+      - src/aleph/src/mark.rs
+      - src/aleph/src/finite_models.rs
+    target_src_module: src/aleph/src/mark.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::unit_core_invariants
+      - src/aleph/tests/ported_finite_models.rs::test_encoding_exposure_matches_finite_floor
+    scope_note: "Finite host saying/mark carrier checks only; does not emit outside authorization."
+
+  - claim_id: CORE-ENC-02
+    existing_rust_files:
+      - src/aleph/src/finite_models.rs
+    target_src_module: src/aleph/src/finite_models.rs
+    implemented_tests:
+      - src/aleph/tests/ported_finite_models.rs::test_encoding_exposure_matches_finite_floor
+      - src/aleph/tests/ported_finite_models.rs::test_word_length_collision_keeps_the_demand_separate
+    scope_note: "Checks the twelve-reading finite exposure table and minimum length 2 boundary (consolidated from historical atlas/ANA-000-ALEPH/code/aleph_finite_models.py, retired 2026-12-27)."
+
+  - claim_id: CORE-FLD-03
+    existing_rust_files:
+      - src/aleph/src/mark.rs
+      - src/aleph/src/finite_models.rs
+    target_src_module: src/aleph/src/mark.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::lean_and_rust_binaries_match_fixture_corpus
+      - src/aleph/tests/ported_finite_models.rs::test_encoding_exposure_matches_finite_floor
+    scope_note: "Finite Unit/fieldless carrier roundtrip in executable fixtures."
+
+  - claim_id: CORE-NUM-04
+    existing_rust_files:
+      - src/aleph/src/finite_models.rs
+    target_src_module: src/aleph/src/finite_models.rs
+    implemented_tests:
+      - src/aleph/tests/ported_finite_models.rs::test_encoding_exposure_matches_finite_floor
+    scope_note: "Distinguishes constant zero and constant one reports on finite carriers."
+
+  - claim_id: CORE-IRR-05
+    existing_rust_files:
+      - src/aleph/src/relation.rs
+      - src/aleph/src/finite_models.rs
+    target_src_module: src/aleph/src/relation.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::unit_core_invariants
+      - src/aleph/tests/ported_finite_models.rs::test_cosmos_witnesses_preserve_report_and_demand_distinctions
+    scope_note: "Checks irreflexive relation emptiness of diagonal witnesses on finite carriers."
+
+  - claim_id: CORE-EMP-06
+    existing_rust_files:
+      - src/aleph/src/mark.rs
+      - src/aleph/src/finite_models.rs
+    target_src_module: src/aleph/src/mark.rs
+    implemented_tests:
+      - src/aleph/tests/ported_finite_models.rs::test_encoding_exposure_matches_finite_floor
+    scope_note: "Checks non-emptiness of finite mark presentation against empty carrier."
+
+  - claim_id: CORE-NXT-07
+    existing_rust_files:
+      - src/aleph/src/finite_models.rs
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/finite_models.rs
+    implemented_tests:
+      - src/aleph/tests/ported_finite_models.rs::test_woland_history_distinguishes_last_event_from_any_withdrawal
+      - src/aleph/tests/ported_chapter_controls.rs::test_decision_memory_real_census_and_sensitivity
+    scope_note: "Finite continuation/withdrawal history sensitivity checks."
+
+  - claim_id: CORE-MRK-08
+    existing_rust_files:
+      - src/aleph/src/mark.rs
+      - src/aleph/src/finite_models.rs
+    target_src_module: src/aleph/src/mark.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::lean_and_rust_binaries_match_fixture_corpus
+    scope_note: "Local Unit presentation token uniqueness and non-emptiness witness."
+
+  - claim_id: CORE-GRM-09
+    existing_rust_files:
+      - src/aleph/src/finite_models.rs
+      - src/aleph/src/grammar_codec.rs
+    target_src_module: src/aleph/src/finite_models.rs
+    implemented_tests:
+      - src/aleph/tests/ported_finite_models.rs::test_encoding_exposure_matches_finite_floor
+      - src/aleph/tests/ported_grammar_tests.rs::test_genesis_ebnf_file_parses_and_checks_tokens
+    scope_note: "Distinguishes two-word grammar reading from numeral reading in finite table."
+
+  - claim_id: ALEPH-C01
+    existing_rust_files:
+      - src/aleph/src/lib.rs
+      - src/alephir/src/lib.rs
+      - src/normal_forms/src/lib.rs
+    target_src_module: src/aleph/src/lib.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::unit_core_invariants
+      - src/alephir/tests/m1_cli_contract.rs::cli_preserves_engine_envelope_and_exit_codes
+    scope_note: "Structural boundary across crate roots src/aleph, src/alephir, and src/normal_forms."
+
+  - claim_id: ALEPH-C02
+    existing_rust_files:
+      - src/aleph/src/mark.rs
+      - src/aleph/src/finite_models.rs
+      - src/aleph/src/wire.rs
+    target_src_module: src/aleph/src/mark.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::lean_and_rust_binaries_match_fixture_corpus
+      - src/aleph/tests/ported_finite_models.rs::test_encoding_exposure_matches_finite_floor
+    scope_note: "Differential Lean/Rust verification against fm/lean/.lake/build/bin/aleph-lean-check."
+
+  - claim_id: ALEPH-C03
+    existing_rust_files:
+      - src/aleph/src/obstruction.rs
+      - src/aleph/src/relation.rs
+      - src/aleph/src/dual.rs
+      - src/alephir/src/domain/compress.rs
+    target_src_module: src/aleph/src/obstruction.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::lean_and_rust_match_seeded_random_cases
+      - src/aleph/tests/lean_rust_differential.rs::lean_and_rust_match_large_carrier_fuzz
+      - src/alephir/tests/r2_generalize_detect_compress.rs::compress_cli_raw_envelope_and_strict_budget_exit_codes
+    scope_note: "Checks finite O(report, demand) pairs and differential refusal of decoders on colliding fibers."
+
+  - claim_id: ALEPH-C04
+    existing_rust_files:
+      - src/aleph/src/refinement.rs
+      - src/aleph/src/chapter_controls.rs
+      - src/alephir/src/domain/compress.rs
+    target_src_module: src/aleph/src/refinement.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::unit_core_invariants
+      - src/aleph/tests/ported_chapter_controls.rs::test_finite_fiber_factorization_and_collision
+    scope_note: "Separates realized-fiber decoding from off-image total decoding on finite tables."
+
+  - claim_id: ALEPH-C05
+    existing_rust_files:
+      - src/aleph/src/refinement.rs
+      - src/aleph/src/stage024.rs
+    target_src_module: src/aleph/src/refinement.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::lean_and_rust_binaries_match_fixture_corpus
+      - src/aleph/tests/ported_stage_024.rs::test_valid_stage_024_pullback_receipt
+    scope_note: "Checks Joint coordinate retention and monic pullback separation."
+
+  - claim_id: ALEPH-C06
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/sn_kernel.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_monodromy_chromaticity_and_cochain_exactness
+      - src/aleph/tests/ported_sn_kernel.rs::test_wir_chromaticity_and_mirror_checks
+    scope_note: "Finite graph coloring and report-width tag bounds on K=2 / K=3 conflict examples."
+
+  - claim_id: ALEPH-C07
+    existing_rust_files:
+      - src/aleph/src/stage024.rs
+      - src/aleph/src/sheaf_hott_regge_controls.rs
+    target_src_module: src/aleph/src/stage024.rs
+    implemented_tests:
+      - src/aleph/tests/ported_stage_024.rs::test_valid_stage_024_pullback_receipt
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_sheaf_theory_sh_01_through_25
+    scope_note: "Image restriction and local-to-global gluing checks on finite complexes; not a general sheaf theorem."
+
+  - claim_id: ALEPH-C08
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_horizon_separation_and_one_copy_disturbance_sensitivity
+    scope_note: "Checks horizon separation depth d <= T vs T+1 on finite trajectories."
+
+  - claim_id: ALEPH-C09
+    existing_rust_files:
+      - src/aleph/src/cochain_obstruction.rs
+      - src/normal_forms/src/cochain/hodge_zfnf.rs
+    target_src_module: src/normal_forms/src/cochain/hodge_zfnf.rs
+    implemented_tests:
+      - src/aleph/tests/ported_obstruction_detector.rs::test_layer_2_circulation_flux_and_potential_obstruction
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::integral_cochain_gauge_laws_and_overflow_refusal
+    scope_note: "SNF and integral cochain exactness/period owned canonically by src/normal_forms/src/cochain/hodge_zfnf.rs; no SNF copy in src/aleph (historical atlas/ANA-000-ALEPH/code/rust/src/smith_normal_form.rs retired 2026-12-27)."
+
+  - claim_id: ALEPH-C10
+    existing_rust_files:
+      - src/normal_forms/src/cochain/hodge_zfnf.rs
+    target_src_module: src/normal_forms/src/cochain/hodge_zfnf.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::bssnf_and_micnf_exact_cancellation_and_refusals
+    scope_note: "Normal-form O witness owned by src/normal_forms."
+
+  - claim_id: ALEPH-C13
+    existing_rust_files:
+      - src/aleph/src/cochain_obstruction.rs
+      - src/aleph/src/chapter_controls.rs
+      - src/normal_forms/src/cochain/hodge_zfnf.rs
+    target_src_module: src/aleph/src/cochain_obstruction.rs
+    implemented_tests:
+      - src/aleph/tests/ported_obstruction_detector.rs::test_layer_2_circulation_flux_and_potential_obstruction
+      - src/aleph/tests/ported_chapter_controls.rs::test_monodromy_chromaticity_and_cochain_exactness
+    scope_note: "Finite 3-cycle twisted 1-cochain circulation check; SNF torsion delegated to src/normal_forms."
+
+  - claim_id: ALEPH-C14
+    existing_rust_files:
+      - src/aleph/src/observation_construction.rs
+    target_src_module: src/aleph/src/observation_construction.rs
+    implemented_tests:
+      - src/aleph/tests/ported_observation_construction.rs::test_u_and_v_share_both_readouts
+      - src/aleph/tests/ported_observation_construction.rs::test_unit_is_constructible_from_u_and_not_from_v
+      - src/aleph/tests/ported_observation_construction.rs::test_v_stays_on_one_parity
+      - src/aleph/tests/ported_observation_construction.rs::test_product_builds_a_test_the_readings_do_not_recover
+      - src/aleph/tests/ported_observation_construction.rs::test_hidden_bit_changes_counts_and_preserves_the_kernel
+      - src/aleph/tests/ported_observation_construction.rs::test_round5_receipt
+    scope_note: "Exact capped subsemiring closure on N_0^3 with canonical RREF check (55, 125, 35 counts and 9-triple certificate; consolidated from historical atlas/ANA-000-ALEPH/code/observation_construction.py, retired 2026-12-27)."
+
+  - claim_id: AIR-C01
+    existing_rust_files:
+      - src/alephir/src/domain/component_boundary.rs
+    target_src_module: src/alephir/src/domain/component_boundary.rs
+    implemented_tests:
+      - src/alephir/src/domain/component_boundary.rs::tests::five_paths_have_four_displays_and_five_stable_classes
+      - src/alephir/src/domain/component_boundary.rs::tests::quoted_component_is_the_only_display_collision_and_parent_splits_it
+    scope_note: "Five-state module-path flatten collision split by parent readout; no general Lean search-path resolver claimed."
+
+  - claim_id: AIR-C02
+    existing_rust_files:
+      - src/alephir/src/domain/compress.rs
+    target_src_module: src/alephir/src/domain/compress.rs
+    implemented_tests:
+      - src/alephir/src/domain/compress.rs::tests::compress_accepts_preserved_demand_and_repairs_obstructed_with_residual
+      - src/alephir/tests/distinctions_parity.rs::compress_under_demand_respects_probe_and_transition_obstructions
+    scope_note: "Finite total deterministic transition quotient and splitting bound check."
+
+  - claim_id: AIR-C03
+    existing_rust_files:
+      - src/alephir/src/lib.rs
+      - src/alephir/src/outcome.rs
+      - src/alephir/src/bin/aleph_ir.rs
+    target_src_module: src/alephir/src/bin/aleph_ir.rs
+    implemented_tests:
+      - src/alephir/tests/m1_cli_contract.rs::cli_preserves_engine_envelope_and_exit_codes
+      - src/alephir/tests/r2_generalize_detect_compress.rs::r2_cli_exit_codes_unresolved_envelope_and_errors
+    scope_note: "Production Rust aleph-ir CLI envelope, exit-code separation, and JSONL ingestion."
+
+  - claim_id: AIR-C07
+    existing_rust_files:
+      - src/alephir/src/domain/inventory.rs
+      - src/alephir/src/application/inventory_ops.rs
+    target_src_module: src/alephir/src/domain/inventory.rs
+    implemented_tests:
+      - src/alephir/tests/m1_cli_contract.rs::cli_inventory_emits_raw_un_enveloped_json
+      - src/alephir/src/domain/inventory.rs::tests::acyclic_graph_completes_and_counts_once
+    scope_note: "Import parsing and dependency-closure fingerprint certificates on test inputs."
+
+  - claim_id: AIR-C08
+    existing_rust_files:
+      - src/alephir/src/domain/inventory.rs
+    target_src_module: src/alephir/src/domain/inventory.rs
+    implemented_tests:
+      - src/alephir/src/domain/inventory.rs::tests::tarjan_scc_pure_condensation_and_self_loop_detection
+      - src/alephir/src/domain/inventory.rs::tests::fingerprint_preimage_is_versioned_and_sorted
+    scope_note: "SCC condensation and deterministic closure ranking checks."
+
+  - claim_id: AIR-C10
+    existing_rust_files:
+      - src/alephir/src/domain/compress.rs
+      - src/alephir/tests/distinctions_parity.rs
+    target_src_module: src/alephir/src/domain/compress.rs
+    implemented_tests:
+      - src/alephir/tests/distinctions_parity.rs::exhaustive_marked_partition_matches_nerode_over_113540_systems
+    scope_note: "Exhaustive check over 113,540 small finite transition systems matching marked stable partition and Nerode equivalence (consolidated from historical atlas/ANA-000-ALEPH/code/aleph_ir_distinctions_check.py, retired 2026-12-27)."
+
+  - claim_id: AIR-C11
+    existing_rust_files:
+      - src/alephir/src/domain/compress.rs
+      - src/alephir/tests/distinctions_parity.rs
+    target_src_module: src/alephir/src/domain/compress.rs
+    implemented_tests:
+      - src/alephir/tests/distinctions_parity.rs::exhaustive_marked_partition_matches_nerode_over_113540_systems
+      - src/alephir/tests/distinctions_parity.rs::compress_under_demand_respects_probe_and_transition_obstructions
+    scope_note: "Refinement pass count <= |X| - b0 verified across all 113,540 finite systems."
+
+  - claim_id: SG-AIR-03
+    existing_rust_files:
+      - src/aleph/src/grammar_codec.rs
+    target_src_module: src/aleph/src/grammar_codec.rs
+    implemented_tests:
+      - src/aleph/tests/ported_grammar_tests.rs::test_mssn_conformance_cases_roundtrip
+      - src/aleph/tests/ported_grammar_tests.rs::test_pre_genesis_grammar_and_validation
+    scope_note: "Bounded grammar parsing and AST conformance checks over MSS-N and pre-Genesis suites."
+
+  - claim_id: T03
+    existing_rust_files:
+      - src/alephir/src/domain/component_boundary.rs
+    target_src_module: src/alephir/src/domain/component_boundary.rs
+    implemented_tests:
+      - src/alephir/src/domain/component_boundary.rs::tests::five_paths_have_four_displays_and_five_stable_classes
+    scope_note: "Five component-path fixture only."
+
+  - claim_id: DA-01
+    existing_rust_files:
+      - src/alephir/src/domain/compress.rs
+      - src/aleph/src/refinement.rs
+    target_src_module: src/alephir/src/domain/compress.rs
+    implemented_tests:
+      - src/alephir/tests/distinctions_parity.rs::exhaustive_marked_partition_matches_nerode_over_113540_systems
+      - src/alephir/tests/r2_generalize_detect_compress.rs::compress_cli_raw_envelope_and_strict_budget_exit_codes
+    scope_note: "Finite-family joint refinement and greatest stable kernel check on total deterministic tables."
+
+  - claim_id: DA-02
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/alephir/src/domain/compress.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_regression_controls_countdown_maximal_reachability_and_budget
+    scope_note: "Countdown shortest separating word control at horizon d = m - 1."
+
+  - claim_id: DA-04
+    existing_rust_files:
+      - src/aleph/src/observation_construction.rs
+      - src/aleph/src/exact_rational.rs
+    target_src_module: src/aleph/src/observation_construction.rs
+    implemented_tests:
+      - src/aleph/tests/ported_observation_construction.rs::test_degenerate_empty_and_zero_rref
+      - src/aleph/tests/ported_exact_linear_algebra.rs::test_exact_rational_and_bigint_invariants
+    scope_note: "Exact rational RREF implementation with empty/zero degenerate checks; keeps verification distinct from algorithm."
+
+  - claim_id: DA-05
+    existing_rust_files:
+      - src/aleph/src/observation_construction.rs
+    target_src_module: src/aleph/src/observation_construction.rs
+    implemented_tests:
+      - src/aleph/tests/ported_observation_construction.rs::test_degenerate_empty_width_membership
+    scope_note: "Saturation clipping at zero/top caps in bounded subsemiring search."
+
+  - claim_id: DA-06
+    existing_rust_files:
+      - src/aleph/src/genesis_controls.rs
+    target_src_module: src/aleph/src/genesis_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_categories_6_through_19_and_boundaries
+    scope_note: "Finite separation and independence models for apartness axioms."
+
+  - claim_id: DA-07
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_regression_controls_countdown_maximal_reachability_and_budget
+    scope_note: "Maximal separating equivalences without a greatest upper bound on 3-element control."
+
+  - claim_id: DA-08
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_regression_controls_countdown_maximal_reachability_and_budget
+    scope_note: "Unrestricted reachability collapse vs refusal-guarded persistence on finite graphs."
+
+  - claim_id: DA-09
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/fence.rs
+      - src/aleph/src/auth.rs
+    target_src_module: src/aleph/src/fence.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_regression_controls_countdown_maximal_reachability_and_budget
+      - src/aleph/tests/wire_error_tests.rs::domain_functions_return_structured_aleph_errors
+    scope_note: "Zero budget pending vs exhaustion separation and explicit refusal fence (receipt never grants authority)."
+
+  - claim_id: ANA000-GND-01
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/fence.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_angle_bracket_four_states_separate
+    scope_note: "Exact `<>` frame reception vs malformed input refusal."
+
+  - claim_id: ANA000-GND-02
+    existing_rust_files:
+      - src/aleph/src/genesis_controls.rs
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/genesis_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_primitive_difference_and_ptd_rel
+      - src/aleph/tests/ported_chapter_controls.rs::test_angle_bracket_four_states_separate
+    scope_note: "Finite PtdRel/Irrefl obstruction and literal-mark underdetermination controls."
+
+  - claim_id: ANA000-GND-03
+    existing_rust_files:
+      - src/aleph/src/genesis_controls.rs
+    target_src_module: src/aleph/src/genesis_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_seed_and_regime_determinism_and_errors
+    scope_note: "Conditional finite regime construction; OWE-05 remains open."
+
+  - claim_id: ANA000-GND-04
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_angle_bracket_four_states_separate
+    scope_note: "Running pair sharing literal mark report while differing in license/model status."
+
+  - claim_id: ANA001-FR
+    existing_rust_files:
+      - src/aleph/src/sn_kernel.rs
+    target_src_module: src/aleph/src/sn_kernel.rs
+    implemented_tests:
+      - src/aleph/tests/ported_sn_kernel.rs::test_core_stages_s0_through_s6
+    scope_note: "First-admission stage transition control on finite S0..S6 carriers."
+
+  - claim_id: ANA001-FRM
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/sn_kernel.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_capacity_pigeonhole_and_frugal_backlog
+      - src/aleph/tests/ported_sn_kernel.rs::test_core_stages_s0_through_s6
+    scope_note: "Capacity and LawfulLift finite controls."
+
+  - claim_id: ANA001-CNT
+    existing_rust_files:
+      - src/aleph/src/sn_kernel.rs
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/sn_kernel.rs
+    implemented_tests:
+      - src/aleph/tests/ported_sn_kernel.rs::test_core_stages_s0_through_s6
+    scope_note: "Repertoire counting and unary width controls."
+
+  - claim_id: ANA001-INT
+    existing_rust_files:
+      - src/aleph/src/exact_rational.rs
+      - src/aleph/src/sn_kernel.rs
+    target_src_module: src/aleph/src/exact_rational.rs
+    implemented_tests:
+      - src/aleph/tests/ported_exact_linear_algebra.rs::test_exact_rational_and_bigint_invariants
+    scope_note: "Exact arbitrary-precision integer/rational arithmetic without external bigint crates."
+
+  - claim_id: ANA001-GI
+    existing_rust_files:
+      - src/aleph/src/exact_linear_algebra/gaussian_rational.rs
+    target_src_module: src/aleph/src/exact_linear_algebra/gaussian_rational.rs
+    implemented_tests:
+      - src/aleph/tests/ported_exact_linear_algebra.rs::test_pillar_3_gaussian_rational_and_bianchi_closure
+      - src/aleph/tests/ported_quantum_state_transfer.rs::test_exact_gaussian_rational_arithmetic
+    scope_note: "Exact Z[i] and Q(i) scalar arithmetic over ExactRational."
+
+  - claim_id: ANA001-GR
+    existing_rust_files:
+      - src/aleph/src/exact_linear_algebra/gaussian_rational.rs
+      - src/aleph/src/exact_linear_algebra/quadratic_extension.rs
+    target_src_module: src/aleph/src/exact_linear_algebra/gaussian_rational.rs
+    implemented_tests:
+      - src/aleph/tests/ported_exact_linear_algebra.rs::test_pillar_2_quadratic_extension_and_f_matrix_involution
+      - src/aleph/tests/ported_exact_linear_algebra.rs::test_pillar_3_gaussian_rational_and_bianchi_closure
+    scope_note: "Exact Q(i) and quadratic extension Q(sqrt(d)) arithmetic with checked division-by-zero."
+
+  - claim_id: ANA001-TP
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_capacity_pigeonhole_and_frugal_backlog
+    scope_note: "Pigeonhole and subset-schedule backlog bounds on finite controls."
+
+  - claim_id: ANA001-CB
+    existing_rust_files:
+      - src/aleph/src/genesis_controls.rs
+    target_src_module: src/aleph/src/genesis_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_categories_6_through_19_and_boundaries
+    scope_note: "Permutation/automorphism swap-invariance control on finite carriers."
+
+  - claim_id: ANA001-RB
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/obstruction.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_finite_fiber_factorization_and_collision
+    scope_note: "Shadow collision obstruction and coarsening refusal check."
+
+  - claim_id: ANA001-DEF-01a
+    existing_rust_files:
+      - src/aleph/src/sn_kernel.rs
+    target_src_module: src/aleph/src/sn_kernel.rs
+    implemented_tests:
+      - src/aleph/tests/ported_sn_kernel.rs::test_core_stages_s0_through_s6
+    scope_note: "Comparison/sameness receipts and Kleene3 fuel check."
+
+  - claim_id: ANA001-DEF-01b
+    existing_rust_files:
+      - src/aleph/src/sn_kernel.rs
+      - src/aleph/src/obstruction.rs
+    target_src_module: src/aleph/src/sn_kernel.rs
+    implemented_tests:
+      - src/aleph/tests/ported_sn_kernel.rs::test_wir_chromaticity_and_mirror_checks
+    scope_note: "WIR and report obstruction check on finite presentations."
+
+  - claim_id: ANA001-DEF-01c
+    existing_rust_files:
+      - src/aleph/src/sn_kernel.rs
+    target_src_module: src/aleph/src/sn_kernel.rs
+    implemented_tests:
+      - src/aleph/tests/ported_sn_kernel.rs::test_applications_and_verification_machinery
+    scope_note: "S(n) packet/AST codecs (sn-wire-v1, sn-wire-v2) and mirror checks."
+
+  - claim_id: ANA001-DEF-01d
+    existing_rust_files:
+      - src/aleph/src/sn_kernel.rs
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/sn_kernel.rs
+    implemented_tests:
+      - src/aleph/tests/ported_sn_kernel.rs::test_realizations_and_rgb_firewall
+    scope_note: "Zero-glyph-cost vs rule-admissibility separation on finite realizations."
+
+  - claim_id: ANA001-DEF-01e
+    existing_rust_files:
+      - src/aleph/src/sn_kernel.rs
+    target_src_module: src/aleph/src/sn_kernel.rs
+    implemented_tests:
+      - src/aleph/tests/ported_sn_kernel.rs::test_sn_codec_wire_profiles_and_conformance
+    scope_note: "Conformance parity against sn_conformance_cases.json."
+
+  - claim_id: ANA001-DEF-01f
+    existing_rust_files:
+      - src/aleph/src/genesis_controls.rs
+    target_src_module: src/aleph/src/genesis_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_supply_erasure_identities
+    scope_note: "Supply-erasure and replay invariance across 20 seeded finite histories."
+
+  - claim_id: ANA001-DEF-01g
+    existing_rust_files:
+      - src/aleph/src/finite_models.rs
+      - src/aleph/src/sn_kernel.rs
+    target_src_module: src/aleph/src/finite_models.rs
+    implemented_tests:
+      - src/aleph/tests/ported_finite_models.rs::test_woland_history_distinguishes_last_event_from_any_withdrawal
+    scope_note: "Prohibition, withdrawal, and readmission accounting controls."
+
+  - claim_id: ANA002-GRAM
+    existing_rust_files:
+      - src/aleph/src/grammar_codec.rs
+      - src/aleph/src/stage024.rs
+    target_src_module: src/aleph/src/grammar_codec.rs
+    implemented_tests:
+      - src/aleph/tests/ported_grammar_tests.rs::test_detailed_mssn_ast_profiles_roundtrip
+      - src/aleph/tests/ported_grammar_tests.rs::test_retraction_codec_gamma38_gamma100
+      - src/aleph/tests/ported_grammar_tests.rs::test_mssn_conformance_cases_roundtrip
+      - src/aleph/tests/ported_stage_024.rs::test_boundary_packet_round_trip_parse_and_verify
+    scope_note: "22 MSS-N AST profiles, Gamma_38 <-> Gamma_100 codec, and stage-024 boundary packets."
+
+  - claim_id: ANA002-CIRC
+    existing_rust_files:
+      - src/aleph/src/cochain_obstruction.rs
+      - src/normal_forms/src/cochain/hodge_zfnf.rs
+    target_src_module: src/aleph/src/cochain_obstruction.rs
+    implemented_tests:
+      - src/aleph/tests/ported_obstruction_detector.rs::test_four_gate_factorization_identity
+      - src/aleph/tests/ported_obstruction_detector.rs::test_layer_2_circulation_flux_and_potential_obstruction
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::c4_orthogonality_and_exact_rat_domain_consistency
+    scope_note: "Four-gate obstP factorization and 1-cochain circulation obstruction; SNF/Hodge torsion owned by src/normal_forms."
+
+  - claim_id: ANA002-HOR
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/alephir/src/domain/compress.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_horizon_separation_and_one_copy_disturbance_sensitivity
+    scope_note: "Finite-depth adaptive strategy horizon separation."
+
+  - claim_id: ANA002-ENDO
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_endogenous_self_improvement_and_mirror_transversality
+    scope_note: "Endogenous calibration unlock vs invariant structural limit and mirror transverse channel."
+
+  - claim_id: GCA-C1-01
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_angle_bracket_four_states_separate
+    scope_note: "Angle-bracket four-state separation (missing, empty_word, literal_mark, pair)."
+
+  - claim_id: GCA-C1-02
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/genesis_controls.rs
+    target_src_module: src/aleph/src/genesis_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_primitive_difference_and_ptd_rel
+    scope_note: "Local difference kernel (X, D, Z) finite setting controls."
+
+  - claim_id: GCA-C1-03
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_non_transitive_quotients_blocked_and_mutation_restores
+      - src/aleph/tests/ported_chapter_controls.rs::test_grok_l6_map_invalidation_exact_six_of_twenty_seven
+    scope_note: "0/27 quotient maps for non-transitive G3/nearCm and 6/27 Q12 bijection control."
+
+  - claim_id: GCA-C1-04
+    existing_rust_files:
+      - src/aleph/src/genesis_controls.rs
+    target_src_module: src/aleph/src/genesis_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_primitive_difference_and_ptd_rel
+    scope_note: "Irreflexive difference vs self-difference consistency on finite carriers."
+
+  - claim_id: GCA-C1-05
+    existing_rust_files:
+      - src/aleph/src/genesis_controls.rs
+      - src/aleph/src/sheaf_hott_regge_controls.rs
+    target_src_module: src/aleph/src/genesis_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_primitive_difference_and_ptd_rel
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_hott_01_through_05
+    scope_note: "Pointed D2 rigidity vs S2 swap automorphism and finite univalence fixture."
+
+  - claim_id: GCA-C1-06
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_decision_memory_real_census_and_sensitivity
+    scope_note: "Census over atlas/ANA-000-ALEPH/docs/gen/decision_memory (16 entries, 4 writes, 36 unordered pairs)."
+
+  - claim_id: GCA-C2-01
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/refinement.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_finite_fiber_factorization_and_collision
+    scope_note: "Finite fiber factorization and collision witness."
+
+  - claim_id: GCA-C2-02
+    existing_rust_files:
+      - src/aleph/src/sheaf_hott_regge_controls.rs
+      - src/aleph/src/cochain_obstruction.rs
+    target_src_module: src/aleph/src/sheaf_hott_regge_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_passage_refusal_simplicial_and_regge_cat5
+      - src/aleph/tests/ported_obstruction_detector.rs::test_layer_1_topological_chasm_0d
+    scope_note: "Simplicial boundary cancellation d^2 = 0 and 0-boundary cycle check."
+
+  - claim_id: GCA-C2-03
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_u1_r2l_minimality_and_mutation_controls
+    scope_note: "Zero length-1 R2L items valid; order mutation rejects newInst before newForm."
+
+  - claim_id: GCA-C2-04
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_u1_r2l_minimality_and_mutation_controls
+    scope_note: "mu2 unary (2,1) markedAlpha/markedOmega solutions and uniform-rule erasure."
+
+  - claim_id: GCA-C2-05
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_u1_r2l_minimality_and_mutation_controls
+    scope_note: "Symmetric (0,1)/(1,0) exchange witness at cost (3,2)."
+
+  - claim_id: GCA-C2-06
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_bypass_contact_defeats_and_single_bit_sensitivity
+    scope_note: "Single-bit bypass/contact defeat sensitivity on ContactHistory."
+
+  - claim_id: GCA-C3-01
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_sense_three_way_separation_and_table_b_refutations
+    scope_note: "Off-image unconstrained extension count (4 extensions on 1->3 Bool) and refusal token non-recovery."
+
+  - claim_id: GCA-C3-02
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_sense_three_way_separation_and_table_b_refutations
+    scope_note: "Finite alphabet pigeonhole and cardinality checks."
+
+  - claim_id: GCA-C3-03
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_sense_three_way_separation_and_table_b_refutations
+    scope_note: "MSS-2 != S(2) cardinality check and inert import box isolation."
+
+  - claim_id: GCA-C3-04
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_sense_three_way_separation_and_table_b_refutations
+    scope_note: "Zero-cost surjectivity blocks oracle sum cheating in finite LawfulLift controls."
+
+  - claim_id: GCA-C3-05
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_capacity_pigeonhole_and_frugal_backlog
+    scope_note: "Disjointness of eliminate / minimalLift / stuck branches in EvolutionStep."
+
+  - claim_id: GCA-C3-06
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_capacity_pigeonhole_and_frugal_backlog
+    scope_note: "Cantor/pigeonhole capacity bound and 2^n - 1 frugal backlog delta."
+
+  - claim_id: GCA-C4-01
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_horizon_separation_and_one_copy_disturbance_sensitivity
+    scope_note: "SameReportTree depth-(t+1) equivalence with open-loop trajectory."
+
+  - claim_id: GCA-C4-02
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_horizon_separation_and_one_copy_disturbance_sensitivity
+    scope_note: "Strict horizon separation over T = 0..4."
+
+  - claim_id: GCA-C4-03
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_horizon_separation_and_one_copy_disturbance_sensitivity
+    scope_note: "One-copy complementary bit recovery obstruction at depth >= 1."
+
+  - claim_id: GCA-C4-04
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_horizon_separation_and_one_copy_disturbance_sensitivity
+    scope_note: "0/128 XOR recovery at depth 2 under disturbance erasure."
+
+  - claim_id: GCA-C4-05
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_endogenous_self_improvement_and_mirror_transversality
+    scope_note: "Ambient instrument build unlocks targetA while targetB stays invariant-collapsed."
+
+  - claim_id: GCA-C4-06
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_endogenous_self_improvement_and_mirror_transversality
+    scope_note: "Mirror pooling collapses handedness while transverse asymRep resolves MirrorState."
+
+  - claim_id: GCA-C5-01
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/stage024.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_monodromy_chromaticity_and_cochain_exactness
+    scope_note: "Local pairwise edges vs global 2-coloring and PartialMatching coherence."
+
+  - claim_id: GCA-C5-02
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_monodromy_chromaticity_and_cochain_exactness
+    scope_note: "0/8 2-tag maps valid vs 3-tag chromatic separation on ViewConflict triangle."
+
+  - claim_id: GCA-C5-03
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_monodromy_chromaticity_and_cochain_exactness
+    scope_note: "Joint adequacy vs per-observer obstruction and triple +1 mod 3 monodromy collapse."
+
+  - claim_id: GCA-C5-04
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_monodromy_chromaticity_and_cochain_exactness
+    scope_note: "0 twisted vs 2 flat sections across BundleTerms cover refinement."
+
+  - claim_id: GCA-C5-05
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_monodromy_chromaticity_and_cochain_exactness
+    scope_note: "Even-parity 1-cochains on C_3 vs unconstrained open-path 1-cochain integration."
+
+  - claim_id: GCA-C5-06
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/cochain_obstruction.rs
+      - src/normal_forms/src/cochain/hodge_zfnf.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_monodromy_chromaticity_and_cochain_exactness
+      - src/aleph/tests/ported_obstruction_detector.rs::test_layer_2_circulation_flux_and_potential_obstruction
+    scope_note: "Integer coboundary vanishing vs (2,2,2) non-coboundary and CH11 rational min_l1 = 6 check."
+
+  - claim_id: GCA-C6-01
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_signed_bell_negative_mass_and_five_14_5_separation
+    scope_note: "Exact rational CHSH +-2 deterministic tuple bound [-2W, +2W]."
+
+  - claim_id: GCA-C6-02
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/genesis_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_signed_bell_negative_mass_and_five_14_5_separation
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_categories_6_through_19_and_boundaries
+    scope_note: "PR box local consistency vs no nonnegative global hidden-variable distribution."
+
+  - claim_id: GCA-C6-03
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_signed_bell_negative_mass_and_five_14_5_separation
+    scope_note: "Signed weight Jordan decomposition v = v_+ - v_- over ExactRational."
+
+  - claim_id: GCA-C6-04
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_signed_bell_negative_mass_and_five_14_5_separation
+    scope_note: "Negative mass lower bound W <= 2*N (N/W >= 1/2) on signed CHSH tables."
+
+  - claim_id: GCA-C6-05
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_signed_bell_negative_mass_and_five_14_5_separation
+    scope_note: "codexSignedPR realization with W = 16 and N = 8 attaining 2*N = W."
+
+  - claim_id: GCA-C6-06
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_signed_bell_negative_mass_and_five_14_5_separation
+    scope_note: "Pairwise distinction of five tuples sharing CHSH score 14/5; Hilbert/Tsirelson attainment stays open."
+
+  - claim_id: GCA-C7-01
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+      - src/aleph/src/auth.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_auth_incompleteness_exact_agent_grid_and_replay_defeat
+    scope_note: "Closed two-sided terminalization vs self-receipt collapse on finite contracts; OWE-4264 stays open."
+
+  - claim_id: GCA-C7-02
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_auth_incompleteness_exact_agent_grid_and_replay_defeat
+    scope_note: "Exact (3, true, 2, 1) agent grid win boundary and 0/16 replay defeat."
+
+  - claim_id: GCA-C7-03
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_open_terms_exhaustion_threshold_and_capability_triad
+    scope_note: "Persistent StepInvariant inability across agreeing finite depths."
+
+  - claim_id: GCA-C7-04
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_open_terms_exhaustion_threshold_and_capability_triad
+    scope_note: "Exhaustion certification threshold D = 3 vs D = 4."
+
+  - claim_id: GCA-C7-05
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_open_terms_exhaustion_threshold_and_capability_triad
+    scope_note: "Know / Accomplish / Certify triad separation on finite triadSys."
+
+  - claim_id: GCA-C7-06
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_open_terms_exhaustion_threshold_and_capability_triad
+    scope_note: "Action-coupled bit zero-solution count (0) vs inert witness."
+
+  - claim_id: GCA-C8-01
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555
+    scope_note: "Monotonicity and factored report preservation on finite Moore machines."
+
+  - claim_id: GCA-C8-02
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555
+    scope_note: "Four-step authority refusal chain preservation (receipt -> proc -> perm -> appeal)."
+
+  - claim_id: GCA-C8-03
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555
+    scope_note: "Exact GEN-WDP-73 arena count check (29,771)."
+
+  - claim_id: GCA-C8-04
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555
+    scope_note: "Exact rational thickened-affine dyadic covering bound L <= N*(2*eps) and boundary abstention."
+
+  - claim_id: GCA-C8-05
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555
+    scope_note: "Antisymmetric excess coboundary check and TFQ-0570 constant-true validator firewall."
+
+  - claim_id: GCA-C8-06
+    existing_rust_files:
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/chapter_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_chapter_controls.rs::test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555
+    scope_note: "Explicitly preserves all 13 typed open frontier obligations as OPEN."
+
+  - claim_id: RN-001
+    existing_rust_files:
+      - src/aleph/src/obstruction.rs
+    target_src_module: src/aleph/src/obstruction.rs
+    implemented_tests:
+      - src/aleph/tests/lean_rust_differential.rs::lean_and_rust_match_seeded_random_cases
+    scope_note: "O(pi, d) obstruction witness check."
+
+  - claim_id: RN-004b
+    existing_rust_files:
+      - src/alephir/src/domain/compress.rs
+    target_src_module: src/alephir/src/domain/compress.rs
+    implemented_tests:
+      - src/alephir/tests/distinctions_parity.rs::exhaustive_marked_partition_matches_nerode_over_113540_systems
+    scope_note: "Finite total operation congruence quotient."
+
+  - claim_id: RN-005
+    existing_rust_files:
+      - src/alephir/src/domain/compress.rs
+    target_src_module: src/alephir/src/domain/compress.rs
+    implemented_tests:
+      - src/alephir/tests/distinctions_parity.rs::compress_under_demand_respects_probe_and_transition_obstructions
+    scope_note: "Demand union intersection of kernels over fixed finite context."
+
+  - claim_id: BAOL-15
+    existing_rust_files:
+      - src/aleph/src/genesis_controls.rs
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/genesis_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_categories_6_through_19_and_boundaries
+      - src/aleph/tests/ported_chapter_controls.rs::test_signed_bell_negative_mass_and_five_14_5_separation
+    scope_note: "PR box vs classical LHV CHSH bound separation; does not assert quantum Hilbert realization."
+
+  - claim_id: CODE-RUST-EXACT-LINALG
+    existing_rust_files:
+      - src/aleph/src/exact_rational.rs
+      - src/aleph/src/exact_linear_algebra/mod.rs
+      - src/aleph/src/exact_linear_algebra/scalars.rs
+      - src/aleph/src/exact_linear_algebra/quadratic_extension.rs
+      - src/aleph/src/exact_linear_algebra/gaussian_rational.rs
+      - src/aleph/src/exact_linear_algebra/regge_exact/mod.rs
+      - src/aleph/src/exact_linear_algebra/regge_exact/bivector.rs
+      - src/aleph/src/exact_linear_algebra/regge_exact/cayley_menger.rs
+      - src/aleph/src/exact_linear_algebra/regge_exact/gaussian.rs
+      - src/aleph/src/exact_linear_algebra/regge_exact/so4.rs
+      - src/aleph/src/finite_algebra.rs
+      - src/aleph/src/quantum_state_transfer.rs
+      - src/aleph/src/simplicial_gauge_gravity.rs
+    target_src_module: src/aleph/src/exact_linear_algebra/mod.rs
+    implemented_tests:
+      - src/aleph/tests/ported_exact_linear_algebra.rs::test_exact_rational_and_bigint_invariants
+      - src/aleph/tests/ported_exact_linear_algebra.rs::test_pillar_2_quadratic_extension_and_f_matrix_involution
+      - src/aleph/tests/ported_exact_linear_algebra.rs::test_pillar_3_gaussian_rational_and_bianchi_closure
+      - src/aleph/tests/ported_exact_linear_algebra.rs::test_regge_so4_and_cayley_menger_volume_reality
+      - src/aleph/tests/ported_finite_algebra.rs::test_bqnf_involution_sign_pairing_cancellation
+      - src/aleph/tests/ported_4simplex_gauge_gravity.rs::test_curved_non_abelian_su2_bianchi_identity_closes
+      - src/aleph/tests/ported_quantum_state_transfer.rs::test_teleportation_exact_fidelity_all_branches
+      - src/aleph/tests/ported_signed_pairing_regressions.rs::cancelling_pair_has_zero_average_sign
+    scope_note: "Pure-Rust ExactRational/BigRational, Regge 4-simplex Bianchi/Cayley-Menger, Bareiss/Jacobi, and QST controls ported without external bigint crates; SNF/torsion excluded and mapped to src/normal_forms/src/cochain/hodge_zfnf.rs."
+
+  - claim_id: CODE-GEN-SHEAF-HOTT-REGGE
+    existing_rust_files:
+      - src/aleph/src/genesis_controls.rs
+      - src/aleph/src/sheaf_hott_regge_controls.rs
+      - src/aleph/src/chapter_controls.rs
+    target_src_module: src/aleph/src/sheaf_hott_regge_controls.rs
+    implemented_tests:
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_sheaf_theory_sh_01_through_25
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_hott_01_through_05
+      - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_quantum_regge_rq_01_through_10
+      - src/aleph/tests/ported_chapter_controls.rs::test_physics_claim_regressions_controls
+    scope_note: "Finite poset sheaf controls (SH-01..25), HoTT finite carrier univalence/groupoid controls (HoTT-01..05), and finite Regge-Cech controls (RQ-01..10)."

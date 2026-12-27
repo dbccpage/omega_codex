@@ -1048,9 +1048,13 @@ roots = [
   "RelationalDecompositions",
   "ClassicalThreeNf",
   "ClassicalHigherSpectrum",
+  "ClassicalRelationalClosure",
   "BqnfReturnRouting",
+  "BqnfSpanningForestExactness",
+  "SimplicialBoundaryHomology",
   "CochainHodgeAndFsp",
   "DerivationAndRuntimeContracts",
+  "RuntimeSecurityAndMotionLaws",
   "SwitchingNormalForm",
   "SnfRetirement.BqnfSlice",
   "SnfRetirement.ExternalBqnf",
@@ -1060,6 +1064,7 @@ roots = [
   "AlephIR",
   "FinitePipelineLaws",
   "CoverageRegister",
+  "AlephObligationBridges",
 ]
 
 # EPIC000 A1: WDP and Aleph executable-reasoning sources for AlephIR.WdpReasoning.
@@ -1072,3 +1077,54 @@ roots = ["WitnessedDifference.WitnessedReasoning", "WitnessedDifference.Executab
 name = "AlephExecutableReasoning"
 srcDir = "."
 roots = ["Aleph.«1.1.3.0.1.ExecutableReasoning»"]
+
+[[lean_lib]]
+name = "AlephCore"
+srcDir = "."
+roots = [
+  "Aleph.Core",
+  "Aleph.Core.«0.1.PreGenesisBridge»",
+  "Aleph.Core.«0.2.FoundationalEquivalences»",
+  "Aleph.Core.«0.3.TwoRulesObstructionAlgebra»",
+  "Aleph.Core.«0.4.RepairMinimality»",
+  "Aleph.Core.«0.5.LiftForgetUnderdetermination»",
+  "Aleph.Core.«0.6.CutLawsAndResiduals»",
+  "Aleph.Core.«0.7.OperadAndLocalBounds»",
+  "Aleph.Core.«0.8.ExecutableObstructionSearch»",
+  "Aleph.Core.«0.9.HostBoundaryControls»",
+  "Aleph.Core.«0.10.AlignmentObstruction»",
+  "Aleph.Core.«1.0.Core»",
+  "Aleph.Core.«1.1.Aleph»",
+  "Aleph.Core.«1.2.AlephIR»",
+  "Aleph.Core.«1.3.ComponentBoundary»",
+  "Aleph.Core.«1.4.Consolidation»",
+  "Aleph.Core.«1.5.FaithfulNormalization»",
+  "Aleph.Core.«1.6.DemandRelativeElimination»",
+  "Aleph.Core.«1.7.ListedRecon»",
+  "Aleph.Core.«1.8.CapacityGenerator»",
+  "Aleph.Core.«1.9.ErasureLedger»",
+  "Aleph.Core.«2.0.LocalCuts»",
+  "Aleph.Core.«2.1.ContextualBounds»",
+  "Aleph.Core.«2.2.Transport»",
+  "Aleph.Core.«2.3.DefectCoupling»",
+  "Aleph.Core.«3.0.RepairBoundaries»",
+  "Aleph.Core.«3.1.NormalFormCountermodels»",
+  "Aleph.Core.«3.2.RegressionControls»",
+  "Aleph.Core.«4.0.ConstructiveSynthesis»",
+  "Aleph.Core.«5.4.SnSyntaxDescent»",
+  "Aleph.Core.«5.5.CarrierAndMirror»",
+  "Aleph.Core.«6.0.MssnAlgebraAndQuantum»",
+  "Aleph.Core.«6.1.MssnTopologyAndSyntax»",
+  "Aleph.Core.«7.0.GenesisGroundAndFibers»",
+  "Aleph.Core.«7.1.GenesisCapacityAndHorizon»",
+  "Aleph.Core.«7.2.GenesisGluingAndBell»",
+  "Aleph.Core.«7.3.GenesisAuthAndWdp»",
+  "Aleph.Core.«7.4.GenesisPrimitives»",
+  "Aleph.Core.«8.1.CodaPrimitiveAxiomatics»",
+  "Aleph.Core.HistoricalMinusOne",
+]
+
+[[lean_exe]]
+name = "aleph-lean-check"
+srcDir = "."
+root = "Aleph.Core.AlephCheckMain"

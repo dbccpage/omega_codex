@@ -157,7 +157,7 @@ equivalence unestablished.
 ## Aleph IR V0 Pipeline Update (2026-12-19, base `9d7f1dc59d`, Lean `4.33.0`, Rust `1.99.0`, Python `3.12.10`)
 
 - **Native Lean executable component (`CHECKED`):** Added `omega_engine/alephir/lean/{lean-toolchain,lakefile.toml,DemandCheck.lean}` and compiled native `aleph-demand-check.exe` (`4/4` jobs, `4.5s`, pure Lean `4.33.0` core + `Lean.Data.Json`, zero Mathlib, zero `sorry`). Proved `checkPairForDemand_none_iff` (`[propext]`), `checkPairForDemand_some_sound` (`[propext]`), `jointReport_preserves_report` (no axioms), and `jointReport_preserves_demand` (no axioms). Verified differentially against Python `obstruction.py` across 6 finite cases + 3 malformed/out-of-bounds refusals.
-- **Canonical Lean consolidation (`CHECKED`):** Consolidated `FiniteLiftObstruction` into [`fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean`](../fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean) (exit `0`, `[propext, Quot.sound]` only; compatibility copy retained in `lean/FiniteLiftObstruction.lean`).
+- **Canonical Lean consolidation (`CHECKED`):** Consolidated `FiniteLiftObstruction` into [`fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean`](../../../fm/lean/Aleph/0.8.1.0.10.FiniteLiftObstruction.lean) (exit `0`, `[propext, Quot.sound]` only; compatibility copy retained in `lean/FiniteLiftObstruction.lean`).
 - **Detector performance optimization (`CHECKED`):** Replaced quadratic `_normalized_subterms` re-traversal in `aleph_ir/detect.py` with single-pass bottom-up `_normalized_subterms_fast` + cached head `type_key` lookups + optional `max_pair_budget`. On C00 (`58` decls): `subterm_index` **`2,189.9 → 694.9 ms` (`3.15×` faster)**, peak RAM **`6.31 → 1.46 MB` (`4.32×` lower)**, `subterm_candidate_pairs` **`388.1 → 71.8 ms` (`5.41×` faster)** with exact key/pair parity (`1,237` keys, `54` pairs). On C01 (`660` decls): `5.06 s` / `11.05 MB` / `9,907` keys / `946` pairs / `13` law hits. `test_detect` + `test_aleph_ir_005`: **`79/79 OK`**.
 - **Typed LLR, operational Omega compression, & PG/DAG staging (`CHECKED`):**
   - Extended `aleph_ir/llr.py` with `CANONICAL_LEAN_OWNERS` (`0.8.1.0.{0..8}`), typed `OccurrenceSelection` (`select`, `compose`, `restrict_normalized`, bounds/bool refusal), and `check_append_obstruction`.
@@ -175,7 +175,7 @@ equivalence unestablished.
 
 ## Dual-Vertical Execution Summary (2026-12-19, base `507f8c641d`)
 
-Full experimental report: [reconstruction_experiment_001.md](../research/reconstruction_experiment_001.md).
+Full experimental report: `reconstruction_experiment_001.md` (historical path, retired/not in current tree).
 
 - **Engine & exporter (`CHECKED`):** `lean/ExportIR.lean` merges `.olean.private` shards on Lean `v4.36.0` and supports `--max-body-nodes`. `src/alephir/src/expr.rs` adds `peel_pi`, `conclusion_head`, `coercion_depth`, `stripped_type_key`, and `coercion_stripped_key` (with `collect_app_spine`, `remap_bvar`, `is_coercion_leaf`, and dual-operator slots). `src/alephir/src/store.rs` adds `decl_dep` and `decl_structural_sig` tables (keeping `PRAGMA user_version = 4`), `analyze_families`, and `query_deps`, exposed via CLI (`analyze-families`, `deps`) and `aleph_ir/engine_client.py`. `cargo test --offline` → `19/19`; `test_rust_engine_parity` + `test_store_compat_and_recovery` → `8/8`; `test_dual_vertical_v1` → `3/3`.
 - **Vertical A bounded corpora (`CHECKED`):**
@@ -195,7 +195,7 @@ Full experimental report: [reconstruction_experiment_001.md](../research/reconst
 
 ## PR 1581 worker follow-up
 
-Base a2752f87bfc1dbec3a0f5c3dba8a2cc61a15292e includes PR 1575. The [operator guide](declaration_audit.md#offline-worker) covers the two durable stages. The [experiment](../research/reconstruction_experiment_001.md#autonomous-replay-controls) records the external replay terms. Use separate databases for Lean versions.
+Base a2752f87bfc1dbec3a0f5c3dba8a2cc61a15292e includes PR 1575. The [operator guide](declaration_audit.md#offline-worker) covers the two durable stages. The experiment (`../research/reconstruction_experiment_001.md#autonomous-replay-controls`, historical path, not in current tree) records the external replay terms. Use separate databases for Lean versions.
 
 CHECKED at 3e7c57335865d1b72deafb99655f7fe282b598b3 with Lean 4.33.0 on the eleven Aleph 0.0.0 modules plus 0.2.1.0.0.Collision. All twelve completed indexing and replay. There were 898 declarations, 287 theorem bodies, 2,429 condition identities, five checked axiom-free identity transports, 37 checked reconstructions and 251 residual theorems. The unchanged restart ran no jobs in 0.235 s. This sample predates the Lean 4.35 migration on main.
 

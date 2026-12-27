@@ -24,9 +24,9 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 07: D9 and N5](../_images/genesis_ongoing_07_graph_reachability_closure.svg)
+![Level 07: D9 and N5](../../images/gen/genesis_ongoing_07_graph_reachability_closure.svg)
 
 The drawing `genesis_ongoing_07_graph_reachability_closure.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
@@ -38,6 +38,6 @@ Both rows are in `paper/claim_ledger.md`. The exploration inside the declared bo
 
 ## Files
 
-- [`paper/claim_ledger.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/H3V7N5QF/Paths.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `paper/claim_ledger.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/H3V7N5QF/Paths.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

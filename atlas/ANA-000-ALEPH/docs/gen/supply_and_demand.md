@@ -32,4 +32,4 @@ With this resubmission policy, starting from a pending or reopened ticket of bud
 
 **Teach-back.** Which event first changes the empty sheet? Which one first distinguishes 1 from 0? In the ticket experiment, point to the input that would have to appear before the first transition could occur.
 
-[Maintained proof text](../../../../lean4/OmegaCodexEschaton/SupplyAndDemand.lean) · [Compiler audit](primitives__omega_codex_eschaton__verification__supply_and_demand.json). The repository copies under `atlas/eschaton/sources/` are no longer in the tree. This proof file is not a Lake target.
+Maintained proof text (`../../../../lean4/OmegaCodexEschaton/SupplyAndDemand.lean`, historical path, not in current tree) · Compiler audit (`primitives__omega_codex_eschaton__verification__supply_and_demand.json`, historical path, not in current tree). The repository copies under `atlas/eschaton/sources/` are no longer in the tree. This proof file is not a Lake target.

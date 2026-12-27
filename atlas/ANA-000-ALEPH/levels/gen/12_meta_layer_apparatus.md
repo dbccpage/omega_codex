@@ -23,9 +23,9 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 12: the OEWAS gates in `ci/`](../_images/genesis_ongoing_12_meta_layer_apparatus.svg)
+![Level 12: the OEWAS gates in `ci/`](../../images/gen/genesis_ongoing_12_meta_layer_apparatus.svg)
 
 The drawing `genesis_ongoing_12_meta_layer_apparatus.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
@@ -37,5 +37,5 @@ The file says each gate is shown by a bite: it fails on the defect, names it, an
 
 ## Files
 
-- [`ci/OEWAS_GATES.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`tests/test_oewas_gates.py`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `ci/OEWAS_GATES.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `tests/test_oewas_gates.py` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

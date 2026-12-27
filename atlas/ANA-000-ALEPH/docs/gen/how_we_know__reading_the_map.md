@@ -10,11 +10,11 @@ The toy stops matching in one place. A real family tree records who was born fro
 
 ## Play with it
 
-1. Open the [Atlas index](../../../../atlas/atlas.md#dag-index) and follow DER-01 to the ledger. Find its statement, Lean source, and receipt.
-2. Open [OWE-01](../../../../atlas/atlas_claim_ledger.md#owe-01). Find what the project supplies from outside: the Lean host.
-3. Open [IMG-01](../../../../atlas/atlas_claim_ledger.md#img-01). Find what the project plans to build.
-4. Compare [DER-12](../../../../atlas/atlas_claim_ledger.md#der-12) with DER-01. What does the conditional result still need? Follow its `requires_admission` edges in the [DAG JSON](../../../../dag/derivation_dag.json).
-5. Open the [DER-01 receipt](../../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json). Find the source fingerprint, toolchain, declarations, and allowed axioms.
+1. Open the Atlas index (`../../../../atlas/atlas.md#dag-index`, historical path, not in current tree) and follow DER-01 to the ledger. Find its statement, Lean source, and receipt.
+2. Open OWE-01 (`../../../../atlas/atlas_claim_ledger.md#owe-01`, historical path, not in current tree). Find what the project supplies from outside: the Lean host.
+3. Open IMG-01 (`../../../../atlas/atlas_claim_ledger.md#img-01`, historical path, not in current tree). Find what the project plans to build.
+4. Compare DER-12 (`../../../../atlas/atlas_claim_ledger.md#der-12`, historical path, not in current tree) with DER-01. What does the conditional result still need? Follow its `requires_admission` edges in the [DAG JSON](../../../../dag/derivation_dag.json).
+5. Open the DER-01 receipt (`../../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json`, historical path, not in current tree). Find the source fingerprint, toolchain, declarations, and allowed axioms.
 
 ## What you just noticed
 
@@ -32,12 +32,12 @@ A **mutation test** makes a deliberate change, such as dropping an assumption wh
 
 At this Atlas revision, the DAG has 527 nodes: 439 DERIVED, 78 OWED and 10 IMAGINED. The 78 owed entries include 67 open proof obligations. The graph records 1,662 edges, including 650 edges for required admissions. The Lean inventory lists 323 modules and 9,427 theorems.
 
-The [claim ledger](../../../../atlas/atlas_claim_ledger.md) maps each node to its recorded evidence. Lean checks statements under their stated assumptions. Rust checks can compute finite instances, compare a mirror against an independent baseline, or verify an evidence file. Check which job the linked Rust source performs.
+The claim ledger (`../../../../atlas/atlas_claim_ledger.md`, historical path, not in current tree) maps each node to its recorded evidence. Lean checks statements under their stated assumptions. Rust checks can compute finite instances, compare a mirror against an independent baseline, or verify an evidence file. Check which job the linked Rust source performs.
 
 From the repository root, reproduce the structural checks with these commands.
 
 ```text
-cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml (historical path, retired/not in current tree) -p checks_g03 --bin validate_derivation_dag
 cargo run --offline --locked --manifest-path tools/atlas_receipts/Cargo.toml -- --root . --check
 ```
 
@@ -81,8 +81,8 @@ Pick any `DERIVED_CONDITIONALLY` node and follow its `requires_admission` edge t
 - [Test gap catalog](../../../../dag/test_gap_catalog.md)
 - [Tripartite correspondence audit](../../../../dag/tripartite_correspondence_audit.md)
 - [CONTRIBUTING.md](../../../../CONTRIBUTING.md) and [AGENTS.md](../../../../AGENTS.md)
-- [Lean receipt checker](../../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs)
-- [Example receipt](../../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json)
-- [Import-closure receipt](../../../../dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json)
-- [Graph validator](../../../../code/rust/checks/checks_g03/bin/validate_derivation_dag.rs)
-- [Example mutation test](../../../../code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs)
+- Lean receipt checker (`../../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs`, historical path, not in current tree)
+- Example receipt (`../../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json`, historical path, not in current tree)
+- Import-closure receipt (`../../../../dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json`, historical path, not in current tree)
+- Graph validator (`../../../../code/rust/checks/checks_g03/bin/validate_derivation_dag.rs`, historical path, not in current tree)
+- Example mutation test (`../../../../code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs`, historical path, not in current tree)

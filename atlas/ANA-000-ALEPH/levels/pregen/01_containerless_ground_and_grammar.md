@@ -3,13 +3,13 @@
 <!-- markdownlint-configure-file { "MD013": false } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Condensed audio discussions [`01`](../docs/pre_genesis_sources_and_listed_history.md#52-track-01--structure-from-an-external-obstruction), [`02`](../docs/pre_genesis_sources_and_listed_history.md#53-track-02--self-assembly-against-a-metatheoretic-cost-account), [`03`](../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost), and [`04`](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address); [`../grammar/pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis.ebnf); [`../grammar/pre_genesis_conformance_cases.json`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis_conformance_cases.json); [`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
+**Sources Integrated:** Condensed audio discussions `01` (`../docs/pre_genesis_sources_and_listed_history.md#52-track-01--structure-from-an-external-obstruction`, historical path, not in current tree), `02` (`../docs/pre_genesis_sources_and_listed_history.md#53-track-02--self-assembly-against-a-metatheoretic-cost-account`, historical path, not in current tree), `03` (`../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost`, historical path, not in current tree), and `04` (`../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address`, historical path, not in current tree); `../grammar/pre_genesis.ebnf` (historical path, retired/not in current tree); `../grammar/pre_genesis_conformance_cases.json` (historical path, retired/not in current tree); `../grammar/README.md` (`../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md`, historical path, not in current tree); [`../lean4/PreGenesisOwe05Bridge.lean`](../../../../fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean).
 
 ---
 
 ## 1. Starting from Bare `<>`: Why "Empty" Is Deceptive
 
-The Pre-Genesis regime begins at a single opaque initial inscription, `<>` (raw byte frame `markBytes := [0x3C, 0x3E]` in [`PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean)). In ordinary reading, `<>` looks like an empty diamond, a pair of angle brackets waiting to hold content, or a comparison operator. All three habits import containers that are not present in the object language.
+The Pre-Genesis regime begins at a single opaque initial inscription, `<>` (raw byte frame `markBytes := [0x3C, 0x3E]` in [`PreGenesisOwe05Bridge.lean`](../../../../fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean)). In ordinary reading, `<>` looks like an empty diamond, a pair of angle brackets waiting to hold content, or a comparison operator. All three habits import containers that are not present in the object language.
 
 Across Audio Transcripts 01, 03, and 04, the starting regime is characterized by stripping away every ambient background:
 
@@ -18,7 +18,7 @@ Across Audio Transcripts 01, 03, and 04, the starting regime is characterized by
 - **Metatheory vs. object language:** The outside caller—the human reader, Python harness, or Lean 4 host (the **metatheory**)—sees the glyphs `<` and `>`, counts tokens, and knows whether `<a>` differs from `<ab>`. The **object language** (the internal operational regime) holds nothing unless an explicit rule or `Terms` package supplies it (Transcript 04).
 - **No endogenous demand generator:** Left to itself, the system has zero internal motivation to grow, separate items, or generate a next step (Transcript 01; Transcript 02). Any demand to distinguish two inscriptions arrives from the outside caller.
 
-In Lean 4, [`PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean) separates byte recognition from carrier existence at this exact boundary: `receive` returns `some .mark` iff `frame = [0x3C, 0x3E]` (`receive_exact`), while `inscription_underdetermines_floor` and `bytes_underdetermine_occurrence` check that raw `"<>"` bytes alone do not separate a two-point `Bool` carrier from a one-point `Unit` carrier or supply an irreflexive occurrence (`beginningBill`).
+In Lean 4, [`PreGenesisOwe05Bridge.lean`](../../../../fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean) separates byte recognition from carrier existence at this exact boundary: `receive` returns `some .mark` iff `frame = [0x3C, 0x3E]` (`receive_exact`), while `inscription_underdetermines_floor` and `bytes_underdetermine_occurrence` check that raw `"<>"` bytes alone do not separate a two-point `Bool` carrier from a one-point `Unit` carrier or supply an irreflexive occurrence (`beginningBill`).
 
 ---
 
@@ -26,7 +26,7 @@ In Lean 4, [`PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean) s
 
 ### 2.1 Challenge 0: Complete Inertia (`genesis_underivable`)
 
-In the `19L57G1` derivation formalization ([`Inertia.lean`](../../../../../fm/lean/AnomalonCosmos/Genesis/19L57G1/Inertia.lean) and [`Kernel.lean`](../../../../../fm/lean/AnomalonCosmos/Genesis/19L57G1/Kernel.lean)), the initial `genesis` regime is `⟨0, [], [], [], []⟩`: zero data, zero judgment forms, zero instances, zero uniform rules, and zero pair-separation requirements.
+In the `19L57G1` derivation formalization (`Inertia.lean` (historical path, retired/not in current tree) and `Kernel.lean` (historical path, retired/not in current tree)), the initial `genesis` regime is `⟨0, [], [], [], []⟩`: zero data, zero judgment forms, zero instances, zero uniform rules, and zero pair-separation requirements.
 
 - **`genesis_underivable`:** Lean 4 checks that for every judgment instance `i`, `¬ derivable genesis i` holds.
 - **`underivable_of_empty`:** Whenever `r.insts = []` and `r.rules = []`, nothing is derivable in `r`; no successor state is generated internally, and the only transitions in the model are indexed by external events (`stepE`).
@@ -36,7 +36,7 @@ In the `19L57G1` derivation formalization ([`Inertia.lean`](../../../../../fm/le
 
 In Challenge 1, the external caller supplies a fresh inscription—for instance `<a>` (with a payload glyph inside the brackets) and subsequently `<ab>`. Externally, the caller sees a new glyph and sees cardinality increase from one token to two, or compares `"<a>"` against `"<ab>"` (Transcript 01; Transcript 03; Transcript 04). Internally, nothing changes:
 
-1. **`supply_no_op`:** In [`Inertia.lean`](../../../../../fm/lean/AnomalonCosmos/Genesis/19L57G1/Inertia.lean) (`stepE r (.supply t) = some r`), supplying a raw token leaves the internal regime unchanged. As Transcript 03 puts it, **supply is not difference**—handing someone a book in an unfamiliar script adds a physical object to their hands without giving them an apparatus to parse its symbols.
+1. **`supply_no_op`:** In `Inertia.lean` (historical path, retired/not in current tree) (`stepE r (.supply t) = some r`), supplying a raw token leaves the internal regime unchanged. As Transcript 03 puts it, **supply is not difference**—handing someone a book in an unfamiliar script adds a physical object to their hands without giving them an apparatus to parse its symbols.
 2. **Observational collapse (`collapsed_of_no_insts`):** When `r.insts = []`, derivability in any well-formed context `c` depends at most on the form index, so `collapsed r d d'` holds for every pair `d, d'`. Thus `<a>` and `<ab>` are **observationally collapsed**: internally indistinguishable blobs (Transcript 01).
 3. **Entry without expressive increase (`admission_without_expressive_increase`):** Starting from `R2L := ⟨2, [], [], [], [(0, 1)]⟩` (the two-datum, zero-instance Challenge 3 regime carrying pair-separation requirement `(0, 1)` in `Kernel.lean`), even recording a fresh datum changes the regime's datum count (`s ≠ R2L`) while leaving the previously supplied pair collapsed (`collapsed s 0 1`) whenever no separating instances exist (`Inertia.lean`, lines 85–88).
 
@@ -53,9 +53,9 @@ Transcript 04 poses a sharpest containerless question: if the object language ha
 
 ## 4. The `pre_genesis.ebnf` Notation
 
-[`../grammar/pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis.ebnf) is **later host notation** for the inscriptions and lists of inscriptions that appeared in the Pre-Genesis LLM trial transcripts ([`../docs/pre_genesis_primary_sources.md`](../docs/pre_genesis_primary_sources.md)). It was **not** a grammar tested by the original model trials, and parsing a string under it supplies no carrier, transition, or observation predicate.
+`../grammar/pre_genesis.ebnf` (historical path, retired/not in current tree) is **later host notation** for the inscriptions and lists of inscriptions that appeared in the Pre-Genesis LLM trial transcripts (`../docs/pre_genesis_primary_sources.md` (historical path, retired/not in current tree)). It was **not** a grammar tested by the original model trials, and parsing a string under it supplies no carrier, transition, or observation predicate.
 
-It conforms strictly to the EBNF subset of [`check_grammars.py`](../../ANA-003-GEN/code/grammar/check_grammars.py):
+It conforms strictly to the EBNF subset of `check_grammars.py` (historical path, retired/not in current tree):
 
 - Operators and delimiters: `=`, `;`, `,`, `|`, `{ }`, `[ ]`, `( )`, `(* *)` comments, and double-quoted terminals.
 - Lowercase rule names throughout.
@@ -67,7 +67,7 @@ The inscription alphabet is four symbols:
 
 $$\Sigma_{\text{pre}} = \{ <, >, a, b \}$$
 
-consisting of two boundary delimiters (`<`, `>`) and two opaque payload glyphs (`a`, `b`). In the recorded LLM trial transcripts, `<b>` never occurs, and `b` occurs only inside `<ab>` ([`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md)). The regime list notation additionally uses braces and commas: `{`, `}`, `,`.
+consisting of two boundary delimiters (`<`, `>`) and two opaque payload glyphs (`a`, `b`). In the recorded LLM trial transcripts, `<b>` never occurs, and `b` occurs only inside `<ab>` (`../grammar/README.md` (`../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md`, historical path, not in current tree)). The regime list notation additionally uses braces and commas: `{`, `}`, `,`.
 
 ### 4.2 All Six Productions
 
@@ -93,7 +93,7 @@ payload_glyph = "a" | "b" ;
 
 ### 4.3 Four States Kept Apart
 
-Both [`pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis.ebnf) and [`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md) keep the same four syntactic states apart. The non-string ground carrier is not one of them. Parsing does not produce it. `Unit`, `Empty`, byte recognition, relational witnessing, and Boolean report completeness, as separated in [`../paper.md`](../paper.md), are not these four states.
+Both `pre_genesis.ebnf` (historical path, retired/not in current tree) and `../grammar/README.md` (`../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md`, historical path, not in current tree) keep the same four syntactic states apart. The non-string ground carrier is not one of them. Parsing does not produce it. `Unit`, `Empty`, byte recognition, relational witnessing, and Boolean report completeness, as separated in [`../paper.md`](../../paper.md), are not these four states.
 
 | State | Status in `pre_genesis.ebnf` | Why the Separation Matters |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ Both [`pre_genesis.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis.ebnf) 
 
 ### 4.5 All 30 Conformance Cases (`PG_001`–`PG_030`)
 
-Every case in [`../grammar/pre_genesis_conformance_cases.json`](../../ANA-051-PFP-SYMGAME/rewriting/pre_genesis_conformance_cases.json) is replayed by [`../code/check_pre_genesis.py`](../code/check_pre_genesis.py) and tested by [`../code/test/test_pre_genesis_grammar.py`](../code/test/test_pre_genesis_grammar.py):
+Every case in `../grammar/pre_genesis_conformance_cases.json` (historical path, retired/not in current tree) is replayed by `../code/check_pre_genesis.py` (historical path, retired/not in current tree) and tested by `../code/test/test_pre_genesis_grammar.py` (historical path, retired/not in current tree):
 
 | Case IDs | Start | Inputs | Expected | Rule Demonstrated |
 | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ Every case in [`../grammar/pre_genesis_conformance_cases.json`](../../ANA-051-PF
 
 ### 4.6 Boundary with `genesis.ebnf` and `sn.ebnf`
 
-The Pre-Genesis grammar contains **no event productions**. The `Sigma36` alphabet extensions, the directed cut `<a->b>`, and event productions beginning with `supply("<>")` enter only in [`genesis.ebnf`](../../ANA-003-GEN/docs/primitives__grammar__genesis.ebnf) and [`sn.ebnf`](../../ANA-051-PFP-SYMGAME/rewriting/sn.ebnf). Wire-level rewriting strategies over $\Sigma_{\text{pre}}$ (`PG1`–`PG8`) are a host protocol, documented in [`../rewriting/rewriting_strategies_pregen_wire.md`](../../ANA-051-PFP-SYMGAME/rewriting/rewriting_strategies_pregen_wire.md). They are not endogenous laws, and nested certificate packets are not words of this grammar.
+The Pre-Genesis grammar contains **no event productions**. The `Sigma36` alphabet extensions, the directed cut `<a->b>`, and event productions beginning with `supply("<>")` enter only in `genesis.ebnf` (`../../ANA-003-GEN/docs/primitives__grammar__genesis.ebnf`, historical path, not in current tree) and `sn.ebnf` (historical path, retired/not in current tree). Wire-level rewriting strategies over $\Sigma_{\text{pre}}$ (`PG1`–`PG8`) are a host protocol, documented in `../rewriting/rewriting_strategies_pregen_wire.md` (historical path, retired/not in current tree). They are not endogenous laws, and nested certificate packets are not words of this grammar.
 
 ### 4.7 List-semantics and certificate controls (`PG_031`–`PG_040`)
 

@@ -23,6 +23,10 @@ pub enum AlephError {
     ArithmeticOverflow(String),
     SerializationFailed(String),
     InternalInvariant(String),
+    DomainDefect {
+        code: String,
+        detail: String,
+    },
 }
 
 impl fmt::Display for AlephError {
@@ -48,6 +52,9 @@ impl fmt::Display for AlephError {
             AlephError::SerializationFailed(msg) => write!(f, "serialization failed: {msg}"),
             AlephError::InternalInvariant(msg) => {
                 write!(f, "internal invariant violation: {msg}")
+            }
+            AlephError::DomainDefect { code, detail } => {
+                write!(f, "{code}: {detail}")
             }
         }
     }

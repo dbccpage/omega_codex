@@ -16,7 +16,7 @@ from byzantine_consensus_evaluator import ByzantineConsensusEvaluator
 
 
 def test_lean4_byzantine_consensus_core_compilation():
-    """Validates that lean4/byzantine_consensus_core.lean elaborates cleanly with 0 errors."""
+    """Validates that lean4/byzantine_consensus_core.lean elaborates cleanly with 0 errors. (historical path, retired/not in current tree)"""
     bridge = ByzantineBisimulationBridge()
     assert bridge.verify_lean_compilation() is True
 

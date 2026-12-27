@@ -18,7 +18,7 @@ fn lean_binary_path() -> PathBuf {
         "aleph-lean-check"
     };
     manifest_dir
-        .join("../../atlas/ANA-000-ALEPH/lean4/.lake/build/bin")
+        .join("../../fm/lean/.lake/build/bin")
         .join(exe_name)
 }
 

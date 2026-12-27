@@ -64,8 +64,8 @@ The "minimum" of step 6, stated as the Lean file states it: the **task** is to m
 - **Re-collapse**: an added move that makes an earlier-separated pair look alike again.
 
 ## Where this lives
-- [docs/zero_equivalence.md](../../../../dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md)
-- [fm/lean/Studies/ZeroEquivalence.lean](../../../../lean4/ZeroEquivalence.lean)
-- [Rust zero-equivalence models](../../../../code/rust/checks/checks_g10/zero_equivalence_models.rs) (independent finite check of the four cases)
-- [fm/lean/Studies/MinimalSeparation.lean](../../../../lean4/MinimalSeparation.lean)
+- `docs/zero_equivalence.md` (historical path, retired/not in current tree)
+- `fm/lean/Studies/ZeroEquivalence.lean` (historical path, retired/not in current tree)
+- Rust zero-equivalence models (`../../../../code/rust/checks/checks_g10/zero_equivalence_models.rs`, historical path, not in current tree) (independent finite check of the four cases)
+- `fm/lean/Studies/MinimalSeparation.lean` (historical path, retired/not in current tree)
 - [dag/derivation_dag.json](../../../../dag/derivation_dag.json) (DER-05 to DER-08, DER-24)

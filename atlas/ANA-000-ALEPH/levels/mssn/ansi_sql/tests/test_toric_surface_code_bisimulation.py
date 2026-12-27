@@ -27,7 +27,7 @@ from toric_surface_code_evaluator import ToricSurfaceCodeEvaluator
 
 
 def test_lean4_toric_surface_code_core_compilation():
-    """Validates that lean4/toric_surface_code_core.lean compiles with zero errors or warnings."""
+    """Validates that lean4/toric_surface_code_core.lean compiles with zero errors or warnings. (historical path, retired/not in current tree)"""
     lean_file = Path(__file__).resolve().parent.parent / "lean4" / "toric_surface_code_core.lean"
     assert lean_file.exists(), f"Lean file not found: {lean_file}"
     res = subprocess.run(["lean", str(lean_file)], capture_output=True, text=True)

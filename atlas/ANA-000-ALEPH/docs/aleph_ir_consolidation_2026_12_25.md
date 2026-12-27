@@ -64,7 +64,7 @@ file appears exactly once in the table below.)
   Lean owner already canonical: `fm/lean/AlephIR/MarkedPartition.lean`
   (recompiled standalone, Lean 4.35.0, axioms subset of
   {propext, Quot.sound}). New Python exact check:
-  `code/aleph_ir_distinctions_check.py`, 113,540 systems exhaustive.
+  `code/aleph_ir_distinctions_check.py` (historical path, retired/not in current tree), 113,540 systems exhaustive.
   Ledger row AIR-C10.
 - AIR-X02 (paper.md): refinement strict-pass bound |X| - b0, asserted
   across the same exhaustive run. Ledger row AIR-C11.
@@ -77,7 +77,7 @@ file appears exactly once in the table below.)
 | Check | Result |
 |---|---|
 | `lean fm/lean/AlephIR/MarkedPartition.lean` (Lean 4.35.0, standalone) | exit 0; `#print axioms` for 7 theorems subset of {propext, Quot.sound}; no sorry/admit/axiom in source |
-| `python3 code/aleph_ir_distinctions_check.py` | 113,540 systems, all assertions passed |
+| `python3 code/aleph_ir_distinctions_check.py` | 113,540 systems, all assertions passed *(historical path, retired/not in current tree)* |
 | `tests.test_verify_obstruction_refine` | 36 tests OK (138.8s) |
 | `tests.test_aleph_ir_005` | 45 tests OK |
 | core batch: llr combined/integration, finite_lift_obstruction, lift_forget, one, distinction_contract, component_boundary | 34 tests OK |
@@ -92,17 +92,11 @@ corpus-scale inventory. CI is not claimed.
 
 ## Residual queue (precise)
 
-- Q1: move the 93 retained `.py` files to
-  `atlas/ANA-000-ALEPH/code/aleph_ir/` (package, `llr/`,
-  `distinctions/`, `bridge/`, `tests/`, `ballc.py`), rewire internal
-  path references from `omega_engine/alephir` to the new home,
-  re-run the full test suite + CP2/CP3/CP4 replays at the new paths,
-  then delete `omega_engine/alephir/` (which will then be
-  empty). Folder deletion is authorized by Jeremy's commission once
-  consolidation completes; it does not complete in this pass.
+- Q1 (historical 2026-12-25 proposal, superseded 2026-12-27): proposed moving the 93 retained `.py` files to
+  `atlas/ANA-000-ALEPH/code/aleph_ir/` (historical proposed path, retired 2026-12-27; `omega_engine/alephir/` remains the active Python package and production Rust ports live in `src/alephir/`).
 - Q2: strict pilot regression against the moved evidence TSVs now at
   `docs/aleph_ir_source/pilot/evidence/`.
-- Q3: aggregate `lake build AlephIR aleph-demand-check` receipt.
+- Q3 (discharged 2026-12-27): `lake --dir fm/lean build AlephCore aleph-lean-check AlephIR` exits `0` (`122` jobs).
 - Note: retained Python modules reference evidence/receipt paths
   inside the old folder; the DOC-MOVE in this pass changes those
   paths, so Q1's rewiring must update data-path references to

@@ -140,7 +140,7 @@ and coverage among the theorem rows examined. A minimum basis of all mathematics
 
 The machine receipt records the exact ordered module lists, build scopes,
 source digests, artifact digests, proof policies and reconstruction results.
-Use the [campaign receipt](../receipts/convergence_v1.json) to prepare one
+Use the campaign receipt (`../receipts/convergence_v1.json`, historical path, not in current tree) to prepare one
 shard spec and build receipt for each run. Lean 4.34.1 needs the release's
 compiler metadata, including the `.ir.sig` files.
 
@@ -174,8 +174,9 @@ cargo test --locked --offline --manifest-path src/alephir/Cargo.toml
 python3 -m unittest -v omega_engine/alephir/tests/test_dual_vertical_v1.py \
   omega_engine/alephir/tests/test_store_compat_and_recovery.py \
   omega_engine/alephir/tests/test_reconstruction_review.py
-lake --dir atlas/ANA-000-ALEPH/lean4 build \
-  'AlephCore.«8.0.WitnessedDifference»' 'AlephCore.«8.1.CodaPrimitiveAxiomatics»'
+# Historical command (atlas/ANA-000-ALEPH/lean4 retired 2026-12-27; canonical target: fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean):
+# lake --dir atlas/ANA-000-ALEPH/lean4 build 'AlephCore.«8.0.WitnessedDifference»' 'AlephCore.«8.1.CodaPrimitiveAxiomatics»'  # historical path, retired 2026-12-27
+lake --dir fm/lean build AlephCore aleph-lean-check AlephIR
 ```
 
 The earlier v4.36.0 Mathlib receipts report 275 modules requested on the
@@ -227,7 +228,7 @@ reconstruction orchestrator. Candidate search parameters and unresolved
 cases are recorded separately. These measurements cover the proof
 representation and its support. The proof corpus and formalization
 sources are retained.
-[Full campaign receipt](../receipts/convergence_v1.json)
+Full campaign receipt (`../receipts/convergence_v1.json`, historical path, not in current tree)
 
 | V1 requirement | Observed status |
 | --- | --- |

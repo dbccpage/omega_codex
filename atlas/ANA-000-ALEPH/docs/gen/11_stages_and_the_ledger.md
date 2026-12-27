@@ -28,11 +28,11 @@ Take two sheets of paper and a pencil. Head the first sheet "Open now" and the s
 
 | Symbol | What it is | Where it is used |
 |---|---|---|
-| S(n) | A stage label in the Genesis story, n = 0 to 6 in this folder. | [folder 2](../../../002_sn/curriculum.md) |
+| S(n) | A stage label in the Genesis story, n = 0 to 6 in this folder. | folder 2 (`../../../002_sn/curriculum.md`, historical path, not in current tree) |
 | S_n | The symmetric group: all rearrangements of n things. Standard mathematics. This folder is not about it. | not taught in this wiki; see the note under "What this does not say" |
-| S2 | The symmetric relation on two positions: each is different from the other, with no side marked. | [Two things, no names](start_here__toys__02_two_things_no_names.md) |
-| D2 | The directed relation on two positions: one arrow from the first to the second. Page 3 draws it as the one-arrow card and cites it by the theorem name `d2_initial`. | [What is primitive](start_here__toys__03_what_is_primitive.md) |
-| MSS-n | Row n of the imported atlas of small symbol systems. | [Smallest alphabets](start_here__toys__11b_smallest_alphabets.md) |
+| S2 | The symmetric relation on two positions: each is different from the other, with no side marked. | [Two things, no names](02_two_things_no_names.md) |
+| D2 | The directed relation on two positions: one arrow from the first to the second. Page 3 draws it as the one-arrow card and cites it by the theorem name `d2_initial`. | [What is primitive](03_what_is_primitive.md) |
+| MSS-n | Row n of the imported atlas of small symbol systems. | [Smallest alphabets](11b_smallest_alphabets.md) |
 
 The folder is called `2_symmetric_group_presentations` on disk. That name is a mistake and does not describe its contents. The folder's own curriculum keeps the symbols apart in one line: S(n) is a Genesis stage label, S_n is the symmetric group, MSS-n is an atlas entry.
 
@@ -42,19 +42,19 @@ The folder is a reference import. Its statements are source text and were not re
 
 | Statement | Status | Where it lives |
 | --- | --- | --- |
-| S(n) is a stage label; the labels S(0) to S(6) are "a bookkeeping choice". | ARGUED (the folder's own wording) | [curriculum.md](../../../002_sn/curriculum.md) |
-| Two design rules: stage n+1 may contain only structure forced by an unresolved obstruction at stage n, and a realization of a stage has no authority to extend it. The folder says no checker enforces them. | ARGUED (design rules, stated as such) | [curriculum.md](../../../002_sn/curriculum.md), lesson 1 |
-| Each stage keeps an open set W_n with size s_n and a growing history H_n; at stage 4, s_4 = 0 while the history has five receipts. | ARGUED (the folder's bookkeeping) | [curriculum.md](../../../002_sn/curriculum.md), lesson 3 |
-| The row (0,1,1,1,0,1,1) is one prescribed challenge history, "not a theorem". | ARGUED (the folder's own limit) | [curriculum.md](../../../002_sn/curriculum.md), lesson 3 |
-| If a relation never relates a thing to itself and it relates a to b, then a and b are different. | PROVED, `irrefl_witness_ne` | [fm/lean/PrimitiveDifference.lean](../../../../lean4/PrimitiveDifference.lean) |
-| The directed two-point object is initial among pointed relations. | PROVED, `d2_initial` (DER-102). The folder cites the same fact from the source repository under the name `D2_initial_pointed`. | [fm/lean/PointedInitiality.lean](../../../../lean4/WitnessedDifference/PointedInitiality.lean) |
-| The folder's Lean and Python files check syntax, codec round trips and table facts, not the S(0) to S(6) ladder. | ARGUED (the folder's scope note; not rebuilt here) | [curriculum.md](../../../002_sn/curriculum.md) |
+| S(n) is a stage label; the labels S(0) to S(6) are "a bookkeeping choice". | ARGUED (the folder's own wording) | `curriculum.md` (historical path, retired/not in current tree) |
+| Two design rules: stage n+1 may contain only structure forced by an unresolved obstruction at stage n, and a realization of a stage has no authority to extend it. The folder says no checker enforces them. | ARGUED (design rules, stated as such) | `curriculum.md` (historical path, retired/not in current tree), lesson 1 |
+| Each stage keeps an open set W_n with size s_n and a growing history H_n; at stage 4, s_4 = 0 while the history has five receipts. | ARGUED (the folder's bookkeeping) | `curriculum.md` (historical path, retired/not in current tree), lesson 3 |
+| The row (0,1,1,1,0,1,1) is one prescribed challenge history, "not a theorem". | ARGUED (the folder's own limit) | `curriculum.md` (historical path, retired/not in current tree), lesson 3 |
+| If a relation never relates a thing to itself and it relates a to b, then a and b are different. | PROVED, `irrefl_witness_ne` | `fm/lean/PrimitiveDifference.lean` (historical path, retired/not in current tree) |
+| The directed two-point object is initial among pointed relations. | PROVED, `d2_initial` (DER-102). The folder cites the same fact from the source repository under the name `D2_initial_pointed`. | `fm/lean/PointedInitiality.lean` (historical path, retired/not in current tree) |
+| The folder's Lean and Python files check syntax, codec round trips and table facts, not the S(0) to S(6) ladder. | ARGUED (the folder's scope note; not rebuilt here) | `curriculum.md` (historical path, retired/not in current tree) |
 
 ## What this does not say
 
 - It does not say the stages S(0) to S(6) are derived or forced. The folder calls the labels a bookkeeping choice and the row of counts one prescribed history.
-- It does not say anything about the symmetric group. The repository has no development of the symmetric group as such: its order, the parity of a rearrangement and the braid rule were not found. It does have single statements that mention rearrangements, for example `perm_of_count` and `plain_perm_iff` in `fm/lean/WitnessedDifference/PairExcessCost.lean` and `counting_symmetries_are_signed_permutations`, cited on [page 7b](start_here__toys__07b_way_of_seeing.md). The page this one replaced, `11_shuffling_cards.md`, taught rearrangements with a card toy and was removed in PR #56.
-- The 22 level files are an imported reference. Their old status labels and commands are source text and none was re-run here, which is the limit stated in [education/README.md](../README.md).
+- It does not say anything about the symmetric group. The repository has no development of the symmetric group as such: its order, the parity of a rearrangement and the braid rule were not found. It does have single statements that mention rearrangements, for example `perm_of_count` and `plain_perm_iff` in `fm/lean/WitnessedDifference/PairExcessCost.lean` and `counting_symmetries_are_signed_permutations`, cited on [page 7b](07b_way_of_seeing.md). The page this one replaced, `11_shuffling_cards.md`, taught rearrangements with a card toy and was removed in PR #56.
+- The 22 level files are an imported reference. Their old status labels and commands are source text and none was re-run here, which is the limit stated in `education/README.md` (historical path, retired/not in current tree).
 - The two design rules are rules for what arguments are allowed. They are not checked by any program.
 - A count of receipts is not a measure of progress. The folder makes this point in its last lesson: two repairs that do the same thing count once.
 
@@ -76,53 +76,53 @@ The folder is a reference import. Its statements are source text and were not re
 
 ## Guided tour of the folder "S(n)" (22 level files)
 
-Read these as a library, not as results of this project. The folder says its first seven (S(0) to S(6)) follow Genesis; the rest (E07 to E21) are finite examples. The "plain sentence" column is a summary of the file's title or opening text. For depth, start with the [folder README](../../../002_sn/README.md), the [curriculum](../../../002_sn/curriculum.md) and the [lesson index](../../../002_sn/levels/README.md).
+Read these as a library, not as results of this project. The folder says its first seven (S(0) to S(6)) follow Genesis; the rest (E07 to E21) are finite examples. The "plain sentence" column is a summary of the file's title or opening text. For depth, start with the folder README (`../../../002_sn/README.md`, historical path, not in current tree), the curriculum (`../../../002_sn/curriculum.md`, historical path, not in current tree) and the lesson index (`../../../002_sn/levels/README.md`, historical path, not in current tree).
 
 ### Start here
 
 | Level | Plain sentence | File |
 | --- | --- | --- |
-| S(0) | The starting mark `<>` is supplied; nothing has been admitted yet. | [level_00_ground.md](../../../002_sn/levels/level_00_ground.md) |
-| S(1) | Supplying a mark and admitting it as data are different events. | [level_01_symbol_genesis.md](../../../002_sn/levels/level_01_symbol_genesis.md) |
-| S(2) | Kept marks can look the same to an observer (a collapse). | [level_02_relational_pairings.md](../../../002_sn/levels/level_02_relational_pairings.md) |
-| S(3) | Telling two marks apart costs something, and the folder counts that cost. | [level_03_abstract_simplices.md](../../../002_sn/levels/level_03_abstract_simplices.md) |
+| S(0) | The starting mark `<>` is supplied; nothing has been admitted yet. | `level_00_ground.md` (historical path, retired/not in current tree) |
+| S(1) | Supplying a mark and admitting it as data are different events. | `level_01_symbol_genesis.md` (historical path, retired/not in current tree) |
+| S(2) | Kept marks can look the same to an observer (a collapse). | `level_02_relational_pairings.md` (historical path, retired/not in current tree) |
+| S(3) | Telling two marks apart costs something, and the folder counts that cost. | `level_03_abstract_simplices.md` (historical path, retired/not in current tree) |
 
 ### Middle
 
 | Level | Plain sentence | File |
 | --- | --- | --- |
-| S(4) | Following a stated rule can clear all current demands while the history stays. | [level_04_simplex_graph_expansions.md](../../../002_sn/levels/level_04_simplex_graph_expansions.md) |
-| S(5) | Going further needs a recorded request for what to do next. | [level_05_regge_metric_simplices.md](../../../002_sn/levels/level_05_regge_metric_simplices.md) |
-| S(6) | A bigger system can hold the smaller one and send old items back, refusing new ones. | [level_06_tower_extension_retraction.md](../../../002_sn/levels/level_06_tower_extension_retraction.md) |
-| E07 | Finite symbolic dynamics (from the title only). | [level_07_transfer_operators_orbits.md](../../../002_sn/levels/level_07_transfer_operators_orbits.md) |
-| E08 | Cochain optimisation and adjunctions (from the title only). | [level_08_monadic_adjunction_cochains.md](../../../002_sn/levels/level_08_monadic_adjunction_cochains.md) |
-| E09 | A formal reversal of arrows (from the title only). | [level_09_dagger_monads_reversal.md](../../../002_sn/levels/level_09_dagger_monads_reversal.md) |
-| E10 | The fewest extra labels that tell three look-alike marks apart: three values, or two yes-no coordinates. | [level_10_spectral_epistemic_quarantine.md](../../../002_sn/levels/level_10_spectral_epistemic_quarantine.md) |
-| E11 | Two diverging rewrites, and the price of joining them again. | [level_11_polygraph_confluence_peaks.md](../../../002_sn/levels/level_11_polygraph_confluence_peaks.md) |
-| E12 | On a triangle, each step has a local value but the loop as a whole cannot. | [level_12_observer_stack_dda.md](../../../002_sn/levels/level_12_observer_stack_dda.md) |
+| S(4) | Following a stated rule can clear all current demands while the history stays. | `level_04_simplex_graph_expansions.md` (historical path, retired/not in current tree) |
+| S(5) | Going further needs a recorded request for what to do next. | `level_05_regge_metric_simplices.md` (historical path, retired/not in current tree) |
+| S(6) | A bigger system can hold the smaller one and send old items back, refusing new ones. | `level_06_tower_extension_retraction.md` (historical path, retired/not in current tree) |
+| E07 | Finite symbolic dynamics (from the title only). | `level_07_transfer_operators_orbits.md` (historical path, retired/not in current tree) |
+| E08 | Cochain optimisation and adjunctions (from the title only). | `level_08_monadic_adjunction_cochains.md` (historical path, retired/not in current tree) |
+| E09 | A formal reversal of arrows (from the title only). | `level_09_dagger_monads_reversal.md` (historical path, retired/not in current tree) |
+| E10 | The fewest extra labels that tell three look-alike marks apart: three values, or two yes-no coordinates. | `level_10_spectral_epistemic_quarantine.md` (historical path, retired/not in current tree) |
+| E11 | Two diverging rewrites, and the price of joining them again. | `level_11_polygraph_confluence_peaks.md` (historical path, retired/not in current tree) |
+| E12 | On a triangle, each step has a local value but the loop as a whole cannot. | `level_12_observer_stack_dda.md` (historical path, retired/not in current tree) |
 
 ### Advanced
 
 | Level | Plain sentence | File |
 | --- | --- | --- |
-| E13 | Telling a loop, a finished run and a stop for lack of budget apart. | [level_13_alternation_cycle_detection.md](../../../002_sn/levels/level_13_alternation_cycle_detection.md) |
-| E14 | A witness for each input need not be one witness for all inputs. | [level_14_bounded_quantifier_grammar.md](../../../002_sn/levels/level_14_bounded_quantifier_grammar.md) |
-| E15 | Proof scope and permission to change something are kept separate. | [level_15_rbg_authority_separation.md](../../../002_sn/levels/level_15_rbg_authority_separation.md) |
-| E16 | Chaining several extensions and their partial inverses keeps old items recoverable. | [level_16_filtered_ind_objects.md](../../../002_sn/levels/level_16_filtered_ind_objects.md) |
-| E17 | Exact round trips need different codes for different kinds of item. | [level_17_per_lift_dialects.md](../../../002_sn/levels/level_17_per_lift_dialects.md) |
-| E18 | One obstruction on a triangle, measured two ways, gives two different best repairs. | [level_18_discrete_hodge_decomposition.md](../../../002_sn/levels/level_18_discrete_hodge_decomposition.md) |
-| E19 | Allowing fractions can erase an obstruction without giving a whole-number repair. | [level_19_zeta_spectral_shadow.md](../../../002_sn/levels/level_19_zeta_spectral_shadow.md) |
-| E20 | A hidden difference is recovered by adding exactly one measurement. | [level_20_autopoietic_reflection.md](../../../002_sn/levels/level_20_autopoietic_reflection.md) |
-| E21 | Independent repairs remove a hole; repeating the same repair does not. | [level_21_discrete_4d_regge_curvature.md](../../../002_sn/levels/level_21_discrete_4d_regge_curvature.md) |
+| E13 | Telling a loop, a finished run and a stop for lack of budget apart. | `level_13_alternation_cycle_detection.md` (historical path, retired/not in current tree) |
+| E14 | A witness for each input need not be one witness for all inputs. | `level_14_bounded_quantifier_grammar.md` (historical path, retired/not in current tree) |
+| E15 | Proof scope and permission to change something are kept separate. | `level_15_rbg_authority_separation.md` (historical path, retired/not in current tree) |
+| E16 | Chaining several extensions and their partial inverses keeps old items recoverable. | `level_16_filtered_ind_objects.md` (historical path, retired/not in current tree) |
+| E17 | Exact round trips need different codes for different kinds of item. | `level_17_per_lift_dialects.md` (historical path, retired/not in current tree) |
+| E18 | One obstruction on a triangle, measured two ways, gives two different best repairs. | `level_18_discrete_hodge_decomposition.md` (historical path, retired/not in current tree) |
+| E19 | Allowing fractions can erase an obstruction without giving a whole-number repair. | `level_19_zeta_spectral_shadow.md` (historical path, retired/not in current tree) |
+| E20 | A hidden difference is recovered by adding exactly one measurement. | `level_20_autopoietic_reflection.md` (historical path, retired/not in current tree) |
+| E21 | Independent repairs remove a hole; repeating the same repair does not. | `level_21_discrete_4d_regge_curvature.md` (historical path, retired/not in current tree) |
 
 Level file names (for example "regge" or "zeta") are old subject names kept so links keep working. The index says the names do not state proof status, and nothing in the files read for this page makes a Regge or zeta claim.
 
 ## Where this lives
 
-- [education/README.md](../README.md) (the import limits)
-- [S(n) folder README](../../../002_sn/README.md)
-- [S(n) curriculum](../../../002_sn/curriculum.md)
-- [S(n) lesson index](../../../002_sn/levels/README.md)
-- [S(n) source correspondence](../../../002_sn/source_correspondence.md)
-- [S(n) grammar guide](../../../002_sn/grammar/sn_guide.md)
+- `education/README.md` (historical path, retired/not in current tree) (the import limits)
+- S(n) folder README (`../../../002_sn/README.md`, historical path, not in current tree)
+- S(n) curriculum (`../../../002_sn/curriculum.md`, historical path, not in current tree)
+- S(n) lesson index (`../../../002_sn/levels/README.md`, historical path, not in current tree)
+- S(n) source correspondence (`../../../002_sn/source_correspondence.md`, historical path, not in current tree)
+- S(n) grammar guide (`../../../002_sn/grammar/sn_guide.md`, historical path, not in current tree)
 - [Review: recovery target for S(n) and MSS-N](../../../../dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md)

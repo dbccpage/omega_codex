@@ -25,9 +25,9 @@ last_verified: 2026-10-11
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 19: H1 cancellation, installed as derivation 22](../_images/genesis_ongoing_19_round_r1_cancellation.svg)
+![Level 19: H1 cancellation, installed as derivation 22](../../images/gen/genesis_ongoing_19_round_r1_cancellation.svg)
 
 The drawing `genesis_ongoing_19_round_r1_cancellation.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
@@ -52,8 +52,8 @@ The score directory is `meta/climbing/h1_cancellation/`. The packet's grading la
 
 ## Files
 
-- [`meta/climbing/h1_cancellation/packet.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/twentysecond/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`prompt/twentysecond/seed_prompt.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/twentysecond/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `meta/climbing/h1_cancellation/packet.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/twentysecond/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `prompt/twentysecond/seed_prompt.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/twentysecond/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
 

@@ -22,9 +22,9 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 10: N5, the base expressive ceiling](../_images/genesis_ongoing_10_five_structural_ceilings.svg)
+![Level 10: N5, the base expressive ceiling](../../images/gen/genesis_ongoing_10_five_structural_ceilings.svg)
 
 The drawing `genesis_ongoing_10_five_structural_ceilings.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
@@ -36,4 +36,4 @@ The declared exploration bound is chosen row C8: at most 5 terms in the FREE rea
 
 ## Files
 
-- [`paper/claim_ledger.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `paper/claim_ledger.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

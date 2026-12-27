@@ -1,7 +1,7 @@
 # Aleph IR Product Roadmap
 
 AuthorityEffect: None. Revision baseline: `b6cd3b49c135dfc4da343b6476aa842c502682f7`.
-Companion historical docs preserved: [aleph_ir_004_architectural_review.md](aleph_ir_004_architectural_review.md), [aleph_ir_004_implementation_roadmap.md](aleph_ir_004_implementation_roadmap.md), [aleph_ir_004_compression_experiments.md](aleph_ir_004_compression_experiments.md), [implementation_status.md](implementation_status.md), [claim_ledger.md](claim_ledger.md), [one.md](one.md).
+Companion historical docs preserved: `aleph_ir_004_architectural_review.md` (historical path, retired/not in current tree), `aleph_ir_004_implementation_roadmap.md` (historical path, retired/not in current tree), [aleph_ir_004_compression_experiments.md](aleph_ir_004_compression_experiments.md), [implementation_status.md](implementation_status.md), [claim_ledger.md](claim_ledger.md), `one.md` (historical path, retired/not in current tree).
 
 Status labels: `PROVED` (Lean-verified with receipt), `CHECKED` (executed finite or implementation test), `ASSUMED` (explicitly stated terms), `CONJECTURE` (unestablished claim), `NOT_RUN` (required execution not performed), `REFUTED` (concrete counterexample supplied).
 
@@ -29,7 +29,7 @@ Review challenge to Draft 0.1:
 
 ### M00 — Reproducible Baseline (`CHECKED` with recorded blockers)
 
-- **Inputs:** `omega_engine/alephir/`, `src/alephir/`, `atlas/ANA-000-ALEPH/lean4/AlephCore/`, `fm/lean/Aleph/` (1,102 `.lean` files, 802 `.olean` files under `v4.33.0`), `fm/lean/Math/` (200,833 `.lean` files under `v4.34.1`).
+- **Inputs:** `omega_engine/alephir/`, `src/alephir/`, `fm/lean/Aleph/Core/` (migrated from historical `atlas/ANA-000-ALEPH/lean4/AlephCore/`, retired 2026-12-27), `fm/lean/Aleph/` (1,102 `.lean` files, 802 `.olean` files under `v4.33.0`), `fm/lean/Math/` (200,833 `.lean` files under `v4.34.1`).
 - **Outputs:** Executed test inventory, 58-declaration `Aleph.«0.0.0.0.3.Obstruction»` JSONL baseline, `benchmarks.jsonl` rows, defect list.
 - **Mathematical obligations:** Reuse existing `AlephCore/Core.lean`, `AlephCore/AlephIR.lean`, `ComponentBoundary.lean`; no new axioms or `sorry`.
 - **Implementation owners:** Existing Python (`omega_engine/alephir/aleph_ir/`), Rust (`src/alephir`), Lean (`AlephCore/`, `fm/lean/Aleph/`).
@@ -161,7 +161,7 @@ Review challenge to Draft 0.1:
   - Windows `Init` resolution bug diagnosed & fixed in `aleph_ir/verify.py:compute_env_digest` (elan shim fallback to `lean --print-libdir`): `TestEnvPartialFingerprint` `5/5 OK`.
   - `verify.py` now emits `[toolchain-matched]` on `4.33.0` instead of unconditional `[toolchain-upgraded]`.
   - R09 fixed: 3 compiler identity tests (`test_evaluate_adversarial.py`, `test_verify_obstruction_refine.py`, `test_schemas_e2e.py`) now compare reported identity to actual `lean --version` output.
-  - R10 diagnosed (not modified): `code/rust/checks/normal_forms` `7/8`; `naming_rule.json` hash mismatch stems from commit `1e7e55c620` editing `summary` (`normal_forms/` → `omega_engine_normal_forms/`) without updating `MANIFEST.json` (plus Windows CRLF checkout). Parent commit `1e7e55c620^` LF bytes hash exactly to `9aaef8ed...`.
+  - R10 diagnosed (not modified): `code/rust/checks/normal_forms` (historical path, retired/not in current tree) `7/8`; `naming_rule.json` hash mismatch stems from commit `1e7e55c620` editing `summary` (`normal_forms/` → `omega_engine_normal_forms/`) without updating `MANIFEST.json` (plus Windows CRLF checkout). Parent commit `1e7e55c620^` LF bytes hash exactly to `9aaef8ed...`.
   - Remaining M00 blockers: 5 missing external pilot baseline artifacts (`$ALEPH_BASELINE_RUN`), full Python suite not re-run sequentially, `normal_forms` stale manifest hash, fresh `AlephCore/` `lake build` + axiom audit (`One.olean` present; 0 `sorry`/`admit`/`axiom` declarations in source grep).
 - **M01 (Domain/Outcome Contracts & Witness Replay) — `AMBER` (hardened & replayed):**
   - `ObstructionWitness` binds `input_digest`, `representation_version`, `observation_contract`, `demand`, `obstruction_class`, `left_node_key`, `right_node_key`.
@@ -229,7 +229,7 @@ Completed in V0:
 
 ## Dual-Vertical Convergence Update (2026-12-19, base `507f8c641d`)
 
-Completed slices (details in [reconstruction_experiment_001.md](../research/reconstruction_experiment_001.md)):
+Completed slices (details in `reconstruction_experiment_001.md` (historical path, retired/not in current tree)):
 
 - **Vertical A (Ingestion, dependencies, & structural signatures — `CHECKED`):**
   - `.olean.private` merge + `--max-body-nodes` in `lean/ExportIR.lean` verified on `v4.36.0` (`M01-Mathlib`: `16,962` decls, `12,750` `theorem`, `0` misclassified `axiom`s) and `v4.33.0` (`C01-proofs`: `737` theorem bodies, `5/5` round-trips).

@@ -2,13 +2,14 @@
 //!
 //! AuthorityEffect: None.
 
+use crate::outcome::EngineError;
 use serde::Deserialize;
 use serde_json::Value;
 use std::io::BufRead;
 
 /// Parse JSON while enforcing an explicit bracket/brace nesting depth bound
 /// prior to deserialization.
-pub fn parse_json_bounded(s: &str, max_depth: usize) -> Result<Value, String> {
+pub fn parse_json_bounded(s: &str, max_depth: usize) -> Result<Value, EngineError> {
     let mut depth: usize = 0;
     let mut in_str = false;
     let mut esc = false;
@@ -28,7 +29,10 @@ pub fn parse_json_bounded(s: &str, max_depth: usize) -> Result<Value, String> {
             b'[' | b'{' => {
                 depth += 1;
                 if depth > max_depth {
-                    return Err(format!("JSON nesting depth exceeded limit {max_depth}"));
+                    return Err(EngineError::new(
+                        "malformed-json",
+                        format!("JSON nesting depth exceeded limit {max_depth}"),
+                    ));
                 }
             }
             b']' | b'}' => depth = depth.saturating_sub(1),
@@ -37,8 +41,10 @@ pub fn parse_json_bounded(s: &str, max_depth: usize) -> Result<Value, String> {
     }
     let mut de = serde_json::Deserializer::from_str(s);
     de.disable_recursion_limit();
-    let val = Value::deserialize(&mut de).map_err(|e| e.to_string())?;
-    de.end().map_err(|e| e.to_string())?;
+    let val = Value::deserialize(&mut de)
+        .map_err(|e| EngineError::new("malformed-json", e.to_string()))?;
+    de.end()
+        .map_err(|e| EngineError::new("malformed-json", e.to_string()))?;
     Ok(val)
 }
 
@@ -97,3 +103,4 @@ pub fn read_bounded_line<R: BufRead>(
         }
     }
 }
+

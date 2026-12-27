@@ -23,9 +23,9 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 14: the declared bound and D12](../_images/genesis_ongoing_14_bounded_search_horizon.svg)
+![Level 14: the declared bound and D12](../../images/gen/genesis_ongoing_14_bounded_search_horizon.svg)
 
 The drawing `genesis_ongoing_14_bounded_search_horizon.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
@@ -37,5 +37,5 @@ Open row O4 leaves results beyond the declared bound as listed only by the expor
 
 ## Files
 
-- [`paper/claim_ledger.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`evidence/summary.json`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `paper/claim_ledger.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `evidence/summary.json` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

@@ -56,7 +56,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine/alephir` in small sequ
 | `test_evaluate_adversarial` | 14 passed, 1 FAILED (8.130s) | `test_toolchain_mismatch_fixture` expects `"4.35.0"`, got `"4.33.0"` |
 | Batch 9: `test_ir003_contract`, `test_schemas_e2e` | 32 passed, 1 FAILED, 1 skipped (16.546s) | `test_end_to_end` expects `"4.35.0"`, got `"4.33.0"` |
 | `test_rust_engine_parity` (new) | 4 OK (0.077s) | Cross-language parity + outcomes + errors |
-| `code/rust/checks/normal_forms` | `NOT_RUN` | Outside M00 edit scope; `dag/derivations/10_snf_retirement/contracts_json` verified present |
+| `code/rust/checks/normal_forms` | `NOT_RUN` | Outside M00 edit scope; `dag/derivations/10_snf_retirement/contracts_json` verified present *(historical path, retired/not in current tree)* |
 | `One` Lake build / replay | `NOT_RUN` | Precompiled `One.olean`, `AlephCore/{Core,Aleph,AlephIR}.olean` present; `Future`/`DifferentialAudit` not rebuilt |
 
 ## Iteration 003 Verification Results (2026-12-18, base `b6045bea8b`, Lean `4.33.0`, Python `3.12.10`, Rust `1.99.0`)
@@ -67,7 +67,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine/alephir` in small sequ
 | Rust release build (`aleph-ir.exe` w/ bundled SQLite) | `CARGO_HOME=$HOME/.cargo cargo build --offline --release --manifest-path src/alephir/Cargo.toml` | exit `0` (18.81s) | `CHECKED` |
 | Pilot regression pack (LF `.gitattributes`) | `py -3.12 omega_engine/alephir/tests/run_regression.py` | `pass=16 fail=0 skip=5` (exit `0`) | `CHECKED` |
 | Windows `Init` resolution (`lean --print-libdir` fix) | `PYTHONPATH=omega_engine/alephir py -3.12 -m unittest tests.test_remediation_slice_b.TestEnvPartialFingerprint -v` | `5 passed, 0 failed` (7.089s) | `CHECKED` |
-| Rust `normal_forms` checker (R10 diagnosis) | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | `7 passed, 1 failed` (`naming_rule.json` stale manifest from `1e7e55c620` + CRLF) | `REFUTED` / known stale manifest |
+| Rust `normal_forms` checker (R10 diagnosis) | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | `7 passed, 1 failed` (`naming_rule.json` stale manifest from `1e7e55c620` + CRLF) | `REFUTED` / known stale manifest *(historical path, retired/not in current tree)* |
 | C00 witness replay + tamper rejection | `aleph-ir verify-witness --input c00.jsonl --witness c00_witness.json` | Valid exit `0` (`structural-fiber-collision-only`); bad contract exit `11` | `CHECKED` (independent replay) |
 | C00 differential parity + restart idempotence | `store.rs` vs `ir.py` / `index.py` (58 decls, 2,072 nodes) | `EXACT_MATCH` (interrupted at 20 + resumed == uninterrupted) | `CHECKED` |
 | C01 differential parity + restart idempotence | `store.rs` vs `ir.py` / `index.py` (10 modules, 660 decls, 16,189 nodes) | `EXACT_MATCH` (interrupted at 200 + resumed == uninterrupted) | `CHECKED` |
@@ -81,8 +81,8 @@ Note: On Windows, run Python tests with `cwd=omega_engine/alephir` in small sequ
 | --- | --- | --- | --- |
 | Rust `aleph-ir` unit tests (R12 + `parse_json_bounded`) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/alephir/Cargo.toml` | `15 passed, 0 failed` (0 warnings) | `CHECKED` |
 | R13/R15 compat & crash recovery | `PYTHONPATH=omega_engine/alephir py -3.12 -m unittest tests.test_store_compat_and_recovery -v` | `4 passed, 0 failed` (0 warnings) | `CHECKED` |
-| R14 `normal_forms` checker | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | exit `0` (`contracts_catalog` `8/8`) | `CHECKED` |
-| Fresh `AlephCore/` Lean build & axiom audit | `lake build AlephCore` (`ANA-000-ALEPH/lean4`) | `16/16` built, exit `0`, `380` `#print axioms`, `0` `sorryAx`/`ofReduceBool`/`trustCompiler` | `PROVED` (on host `4.33.0`) |
+| R14 `normal_forms` checker | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | exit `0` (`contracts_catalog` `8/8`) | `CHECKED` *(historical path, retired/not in current tree)* |
+| Fresh `AlephCore/` Lean build & axiom audit | `lake build AlephCore` (`ANA-000-ALEPH/lean4`, historical path, retired 2026-12-27; canonical target: `lake --dir fm/lean build AlephCore aleph-lean-check AlephIR`) | `16/16` built, exit `0`, `380` `#print axioms`, `0` `sorryAx`/`ofReduceBool`/`trustCompiler` | `PROVED` (on host `4.33.0`, historical; live `v4.35.0` target in `fm/lean`) |
 | `test_evaluate_adversarial` | `PYTHONPATH=omega_engine/alephir py -3.12 -m unittest tests.test_evaluate_adversarial -v` | `15 passed, 0 failed` | `CHECKED` |
 | `test_schemas_e2e` | `PYTHONPATH=omega_engine/alephir py -3.12 -m unittest tests.test_schemas_e2e -v` | `12 passed, 0 failed, 1 skipped` | `CHECKED` |
 | `test_verify_obstruction_refine` | `PYTHONPATH=omega_engine/alephir py -3.12 -m unittest tests.test_verify_obstruction_refine -v` | `36 passed, 0 failed` | `CHECKED` |

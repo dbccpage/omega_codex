@@ -33,7 +33,7 @@ A result holds only on its stated **terms**. No forbidden promotional claims are
 
 ## 2. The 20 Seven-Field Reconstruction Records (`R01`–`R20`)
 
-All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean`](../../fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean) and [`fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean`](../../fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean) (Lean `4.33.0`, zero `sorry`, zero custom axioms).
+All Lean theorems below live flat in `fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean` (historical path, retired/not in current tree) and [`fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean`](../../../fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean) (Lean `4.33.0`, zero `sorry`, zero custom axioms).
 
 ### R01 — Equality and Distinction
 - **Original mathematical construction:** `Eq`/`Ne`, `Aleph.Relation.Witnessed`, `Aleph.MinusOne.Coherent` separation.
@@ -224,7 +224,7 @@ Grounded in live disk census (`1,108` `.lean` files under `fm/lean/Aleph/`: `807
 | Category / Namespace | Observed Count | Earliest Justified Flat Address | Action Recommended for Authorized Cleanup PR |
 |---|---:|---|---|
 | Stale pre-rename `Aleph` orphan `.olean`s (`Aleph/ANA001/*` `30`, `Aleph/Discovery/*` `29`, `Aleph/ANA002/*` `10`, `Aleph/SN/*` `10`, `Aleph/ANA000/*` `5`, `Aleph/ANA006/*` `5`, `Aleph/CogOps/*` `5`, `Aleph/Ladder/*` `4`, `Aleph/Learner/*` `4`, `Aleph/Memory/*` `3`, `000_000_Mark`..`000_040_Refinement` `5`, others `31`) | **`141` `.olean`s** | Already replaced by flat numeric `Aleph/*.lean` | Delete stale build artifacts in `.lake/build/lib/lean/Aleph/` (no source impact) |
-| Stale pre-rename `AlephCore/` orphan `.olean`s (`AlephCore/Core`, `AlephCore/Aleph`, `AlephCore/AlephIR`, `AlephCore/Future`, etc.) | **`17` `.olean`s** | Replaced by numbered `AlephCore/0.0.*`–`7.5.*` | Delete stale build artifacts in `ANA-000-ALEPH/lean4/.lake/build/lib/lean/AlephCore/` |
+| Stale pre-rename `AlephCore/` orphan `.olean`s (`AlephCore/Core`, `AlephCore/Aleph`, `AlephCore/AlephIR`, `AlephCore/Future`, etc.) | **`17` `.olean`s** | Replaced by numbered `AlephCore/0.0.*`–`7.5.*` | Delete stale build artifacts in `ANA-000-ALEPH/lean4/.lake/build/lib/lean/AlephCore/` (historical path, retired 2026-12-27; canonical target: `fm/lean/Aleph/Core/`) |
 | `PREGEN` (`AlephExternal/1.0.0.0.20.PregenesisLiftChecklist.lean`, `1.0.0.0.21.PregenesisPresentationLift.lean`) | `2` files | `0.0.0.0.0` (`MinusOne`/`PreMark`/`Mark`) | Audit & absorb surviving unique checks flat, then retire subfolder files |
 | `SN` (`0.4.4.0.123–125.Sn*.lean`, `AlephExternal/1.0.0.0.27.SnCarrierPfp.lean`) | `4` files | `0.4.4.0.*` | Consolidate into single flat `Sn` owner after diff check |
 | `GEN` (`0.4.2.0.0`, `0.4.4.0.58`, `1.0.0.0.7–9`, etc.) | `20` files | `0.0.0.0.0`–`0.4.*` | Map unique theorems to `MinusOne`/`Obstruction`/`Refinement`; retire duplicates |

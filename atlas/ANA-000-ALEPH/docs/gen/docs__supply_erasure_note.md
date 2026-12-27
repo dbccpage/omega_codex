@@ -25,7 +25,7 @@ are not idempotent (`stepE_admitDatum_not_idem`, `stepE_admitForm_not_idem`, by 
 
 ## Definitions
 
-Copied byte for byte from 19L57G1 `lean4/Derivation/Basic.lean` into namespace `GenesisCopy`
+Copied byte for byte from 19L57G1 `lean4/Derivation/Basic.lean` (historical path, retired/not in current tree) into namespace `GenesisCopy`
 of `primitives/lean4/SupplyErasure.lean`: `Inst` line 21, `insertNew` 25 to 26, `Regime` 53 to 59,
 `Event` 134 to 141, `stepE` 145 to 162, `replayE` 166 to 167. The prompt's line numbers were
 off by one or two against the pinned file; the diff receipt below checks these.
@@ -71,12 +71,12 @@ RESIDUAL
 
 ## Scope and prior art
 
-The theorem is about the Lean `replayE`; the Python `replay` in 19L57G1 `code/derivation/model.py`
+The theorem is about the Lean `replayE`; the Python `replay` in 19L57G1 `code/derivation/model.py` (historical path, retired/not in current tree)
 is not covered. `primitives/code/tests/test_supply_erasure.py` checks the identity, the
 supply-only case and interleaving on this repository's Python copy (`seed_and_regime.py`) over
 20 seeded histories of 40 events: evidence for those histories only.
 
-Re-run at `f1d56c01`: `grep -rn "filter\|erase" lean4/Derivation/*.lean` finds `Erasure.lean`
+Re-run at `f1d56c01`: `grep -rn "filter\|erase" lean4/Derivation/*.lean` (historical path, retired/not in current tree) finds `Erasure.lean`
 (`erase_step`, `erase_replay`: a token-erasure simulation `TRegime` to `Regime`, a different
 statement that leans on supply being inert), `Bridge.lean` `order_erased_at_object_level`, and
 prose; no filter identity, no ledger row. `genesis_primitives/primitives/lean4/` has an unrelated

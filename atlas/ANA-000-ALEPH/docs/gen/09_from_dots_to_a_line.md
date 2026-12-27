@@ -19,7 +19,7 @@ Some things you computed stop changing once the ring is fine enough. In the arro
 ## What the project actually establishes
 | Statement | Status | Where |
 |---|---|---|
-| On a ring of N ticks every character is a pairing, and characters tell points apart (one factor, and two factors) | PROVED | `FiniteToContinuum.FiniteCyclicDuality`, `lean4/FiniteToContinuum/FiniteCyclicDuality.lean` |
+| On a ring of N ticks every character is a pairing, and characters tell points apart (one factor, and two factors) | PROVED | `FiniteToContinuum.FiniteCyclicDuality`, `lean4/FiniteToContinuum/FiniteCyclicDuality.lean` *(historical path, retired/not in current tree)* |
 | A character sum is zero unless the character is trivial (needs no zero divisors) | PROVED | `FiniteToContinuum.CharacterOrthogonality` |
 | Countermodel: in the group ring Z[C2] the sum `1 + g` is not zero, so the premise is needed | COUNTERMODEL | same file |
 | Given a primitive N-th root, the normalized sum is `[k = 0]` at every level with 2^n above the frequency; the unnormalized sum for k = 0 grows | PROVED | `dyadic_normalized_stabilization`, `dyadic_stabilization`, `DyadicCharacterStabilization.lean` |
@@ -65,4 +65,4 @@ Redo the arrow game on a ring with 6 ticks (not a power of 2) and with frequency
 - [Dyadic threads](../../../../fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean)
 - [Cochain symmetry](../../../../fm/lean/Math/FiniteToContinuum/CochainSymmetry.lean)
 - [Enclosure algebra](../../../../fm/lean/Math/FiniteToContinuum/EnclosureAlgebra.lean)
-- [Kept Haar statement (Mathlib)](../../../../../experiments/ana_000_to_continuum/circle_haar.lean)
+- Kept Haar statement (Mathlib) (`../../../../../experiments/ana_000_to_continuum/circle_haar.lean`, historical path, not in current tree)

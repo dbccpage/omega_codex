@@ -5,7 +5,7 @@
 //! `display` joins component text with `.` and forgets quoting.
 //! `parent` drops the last component and fixes the empty path.
 //! The five-path witness is the finite check in
-//! `atlas/ANA-000-ALEPH/lean4/ComponentBoundary.lean`.
+//! `fm/lean/Aleph/Core/1.3.ComponentBoundary.lean`.
 
 #[derive(Clone, PartialEq, Eq, Debug)]
 pub enum Component {
@@ -164,3 +164,4 @@ mod tests {
         assert_eq!(empty.parent(), *empty);
     }
 }
+

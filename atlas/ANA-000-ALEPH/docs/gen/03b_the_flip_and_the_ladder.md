@@ -27,16 +27,16 @@ The switch matches the mathematics in "twice is back". It does not match in one 
 
 ## What the project actually establishes
 
-Part one, the flip. The involution trial and its Lean file are kept as a research record in [research/involution_primitive](../../../../dag/derivations/01_pregenesis/involution_primitive/README.md). They are not a registered node.
+Part one, the flip. The involution trial and its Lean file are kept as a research record in research/involution_primitive (`../../../../dag/derivations/01_pregenesis/involution_primitive/README.md`, historical path, not in current tree). They are not a registered node.
 
 | Statement | Status | Where |
 |---|---|---|
-| The involution is derived, not primitive. It is the symmetry of the witnessed difference, and the law alone admits the do-nothing flip | PROVED in the research trial file (26 theorems; the axiom report for all of them shows `propext` and `Quot.sound` only), verdict in prose ARGUED | [FINDINGS.md](../../../../dag/derivations/01_pregenesis/involution_primitive/FINDINGS.md), research record |
-| A flip needs a carrier and two distinct relata before it can move anything; going the other way, two different dots plus decidable equality give a flip that leaves every other dot alone. Decidable equality is enough for this; it is not shown to be needed | PROVED (trial file, `wir_gives_invol`) | [InvolutionPrimitiveTrial.lean](../../../../fm/lean/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean), research record |
+| The involution is derived, not primitive. It is the symmetry of the witnessed difference, and the law alone admits the do-nothing flip | PROVED in the research trial file (26 theorems; the axiom report for all of them shows `propext` and `Quot.sound` only), verdict in prose ARGUED | `FINDINGS.md` (historical path, retired/not in current tree), research record |
+| A flip needs a carrier and two distinct relata before it can move anything; going the other way, two different dots plus decidable equality give a flip that leaves every other dot alone. Decidable equality is enough for this; it is not shown to be needed | PROVED (trial file, `wir_gives_invol`) | `InvolutionPrimitiveTrial.lean` (historical path, retired/not in current tree), research record |
 | The oriented two-point card is initial, the symmetric one is not, and the swap preserves the symmetric relation but is not a pointed morphism | PROVED, `d2_initial`, `s2_not_initial`, `swap_not_hom_s2` (DER-102) | `fm/lean/PointedInitiality.lean` |
-| Most of the trial's mathematics was already in the older Genesis files; only the framing and the double-cover link were new | ARGUED in the audit | [EXISTING_WORK_AUDIT.md](../../../../dag/derivations/01_pregenesis/involution_primitive/EXISTING_WORK_AUDIT.md), research record |
-| In the later primitive verdict the flip comes back as derived: its relation is symmetric, never one-way | PROVED (`half_symm`, `half_never_oneway`) in the research check file | [WirPrimitiveChecks.lean](../../../../fm/lean/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean), research record |
-| Which sign (boson-like or fermion-like) a flip carries is not chosen by its laws | PROVED that the laws allow both, `character_laws_do_not_force_nontrivial` (DER-330); picking the sign is ADMITTED (needs a supplied nontriviality) | `fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean`, taught on [page 4](start_here__toys__04_the_sign_character.md) |
+| Most of the trial's mathematics was already in the older Genesis files; only the framing and the double-cover link were new | ARGUED in the audit | `EXISTING_WORK_AUDIT.md` (historical path, retired/not in current tree), research record |
+| In the later primitive verdict the flip comes back as derived: its relation is symmetric, never one-way | PROVED (`half_symm`, `half_never_oneway`) in the research check file | `WirPrimitiveChecks.lean` (historical path, retired/not in current tree), research record |
+| Which sign (boson-like or fermion-like) a flip carries is not chosen by its laws | PROVED that the laws allow both, `character_laws_do_not_force_nontrivial` (DER-330); picking the sign is ADMITTED (needs a supplied nontriviality) | `fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean`, taught on [page 4](04_the_sign_character.md) |
 
 Part two, the ladder. This one is in the repository (DER-86). The module `fm/lean/Studies/OccurrenceLadder.lean` has 91 declarations, 54 of them theorems, with axioms within `propext` and `Quot.sound` (the doc's own count). The ladder has five steps:
 
@@ -80,9 +80,9 @@ Take a card with two dots and two arrows, left to right and right to left. Flip 
 
 ## Where this lives
 
-- [Occurrence ladder document](../../../../dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md)
-- [Occurrence ladder Lean module](../../../../lean4/OccurrenceLadder.lean)
-- [Pointed initiality](../../../../lean4/WitnessedDifference/PointedInitiality.lean)
+- Occurrence ladder document (`../../../../dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md`, historical path, not in current tree)
+- Occurrence ladder Lean module (`../../../../lean4/OccurrenceLadder.lean`, historical path, not in current tree)
+- Pointed initiality (`../../../../lean4/WitnessedDifference/PointedInitiality.lean`, historical path, not in current tree)
 - [Derivation graph, DER-86 and DER-102](../../../../dag/derivation_dag.json)
-- [Previous page, what is primitive](start_here__toys__03_what_is_primitive.md)
-- [The involution findings, the existing-work audit and the primitive verdict](../../../../dag/derivations/01_pregenesis/involution_primitive/README.md), a research record, not registered nodes
+- [Previous page, what is primitive](03_what_is_primitive.md)
+- The involution findings, the existing-work audit and the primitive verdict (`../../../../dag/derivations/01_pregenesis/involution_primitive/README.md`, historical path, not in current tree), a research record, not registered nodes

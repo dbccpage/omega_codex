@@ -25,13 +25,13 @@ last_verified: 2026-10-11
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 09: `swap9_swap`](../_images/genesis_ongoing_09_involution_swap.svg)
+![Level 09: `swap9_swap`](../../images/gen/genesis_ongoing_09_involution_swap.svg)
 
 The drawing `genesis_ongoing_09_involution_swap.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
-`lean4/Ninth/State.lean` states `theorem swap9_swap (s : NDSt) : s.swap.swap = s`. Applying the ninth swap twice returns the state.
+`lean4/Ninth/State.lean` (historical path, retired/not in current tree) states `theorem swap9_swap (s : NDSt) : s.swap.swap = s`. Applying the ninth swap twice returns the state.
 
 The ninth manuscript is `paper/ninth/paper.md`. The review row says the swap evidence was checked together with the count evidence.
 
@@ -46,8 +46,8 @@ The ninth manuscript is `paper/ninth/paper.md`. The review row says the swap evi
 
 ## Files
 
-- [`paper/ninth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/Ninth/State.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`meta/review/derivation_review.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/ninth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `paper/ninth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/Ninth/State.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `meta/review/derivation_review.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/ninth/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
 

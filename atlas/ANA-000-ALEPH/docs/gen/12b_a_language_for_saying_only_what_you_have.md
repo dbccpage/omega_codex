@@ -27,11 +27,11 @@ The four modules named in the historical specification now live under `lean4/Tfq
 
 | Your move | What Lean establishes | Source |
 | --- | --- | --- |
-| Supply 0 in an empty regime. | The regime stays as it was. A diagonal cut is refused. | [Supply and the self-cut rule](../../../../lean4/Tfqm/AdmitCore.lean#L81-L93) |
-| Register 0 and 1. Then enter the ordered cut 0 to 1. | The two registered data alone leave the cut absent. The explicit third step reaches a regime in which `apart 0 1` holds. | [Two data](../../../../lean4/Tfqm/AdmitCore.lean#L179) · [Example derivation](../../../../lean4/Tfqm/AdmitCore.lean#L236-L244) |
-| Write down an import. | `write_import_iff` preserves the core judgments. The records for S(n), MSS-N and the rules carry their own open conservativity terms. | [Import rules and records](../../../../lean4/Tfqm/AdmitImport.lean#L35-L85) |
+| Supply 0 in an empty regime. | The regime stays as it was. A diagonal cut is refused. | Supply and the self-cut rule (`../../../../lean4/Tfqm/AdmitCore.lean#L81-L93`, historical path, not in current tree) |
+| Register 0 and 1. Then enter the ordered cut 0 to 1. | The two registered data alone leave the cut absent. The explicit third step reaches a regime in which `apart 0 1` holds. | Two data (`../../../../lean4/Tfqm/AdmitCore.lean#L179`, historical path, not in current tree) · Example derivation (`../../../../lean4/Tfqm/AdmitCore.lean#L236-L244`, historical path, not in current tree) |
+| Write down an import. | `write_import_iff` preserves the core judgments. The records for S(n), MSS-N and the rules carry their own open conservativity terms. | Import rules and records (`../../../../lean4/Tfqm/AdmitImport.lean#L35-L85`, historical path, not in current tree) |
 
-The [specification](language_spec.md) gives the design. The [reflection](../../../../lean4/Tfqm/AdmitReflect.lean) and [interpretation](../../../../lean4/Tfqm/AdmitInterpret.lean) modules show how far two translations take it. Anyone using the card reading needs the entries and the rule for reading them. The book alone says nothing about who performed a stroke.
+The [specification](language_spec.md) gives the design. The reflection (`../../../../lean4/Tfqm/AdmitReflect.lean`, historical path, not in current tree) and interpretation (`../../../../lean4/Tfqm/AdmitInterpret.lean`, historical path, not in current tree) modules show how far two translations take it. Anyone using the card reading needs the entries and the rule for reading them. The book alone says nothing about who performed a stroke.
 
 ## What this does not say
 
@@ -59,7 +59,7 @@ Add a card type for forms: a name plus how many numbers it wants. Write one with
 ## Where this lives
 
 - [spec.md](language_spec.md), folder 7, written in this repository.
-- Foundations, folder 6, also written in this repository: [this_repo.md](foundations__this_repo.md), [genesis_19L57G1.md](foundations__genesis_19L57G1.md), [genesis_ongoing.md](foundations__genesis_ongoing.md). They sort claims into proved in Lean, computed, prose only and imported.
-- The [Genesis ladder](start_here__toys__12_the_genesis_ladder.md) page.
-- The [education README](../README.md) for the limits: folders 4 and 5 are a reference import; 6 and 7 are not.
+- Foundations, folder 6, also written in this repository: this_repo.md (`foundations__this_repo.md`, historical path, not in current tree), genesis_19L57G1.md (`foundations__genesis_19L57G1.md`, historical path, not in current tree), genesis_ongoing.md (`foundations__genesis_ongoing.md`, historical path, not in current tree). They sort claims into proved in Lean, computed, prose only and imported.
+- The [Genesis ladder](12_the_genesis_ladder.md) page.
+- The education README (`../README.md`, historical path, not in current tree) for the limits: folders 4 and 5 are a reference import; 6 and 7 are not.
 - The [mark to Cosmos route plan](../../../../dag/derivations/06_wdp/route/2026-11-06-mark-to-cosmos-plan.md), which calls folder 7 a comparison model.

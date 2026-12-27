@@ -3,7 +3,7 @@
 **AuthorityEffect:** None.
 **Toolchain verified:** `leanprover/lean4:v4.35.0` (zero `sorry`, zero `admit`, zero new custom axioms, zero circular imports).
 
-This document reconstructs the smallest defensible acyclic dependency graph for the consolidated foundational mathematics across `fm/lean/Aleph`, `fm/lean/AlephIR`, `fm/lean/Math/WitnessedDifference`, and `atlas/ANA-000-ALEPH/lean4/AlephCore/`.
+This document reconstructs the smallest defensible acyclic dependency graph for the consolidated foundational mathematics across `fm/lean/Aleph`, `fm/lean/Aleph/Core` (migrated from historical `atlas/ANA-000-ALEPH/lean4/AlephCore/`, retired 2026-12-27), `fm/lean/AlephIR`, and `fm/lean/Math/WitnessedDifference`.
 
 ---
 
@@ -49,7 +49,7 @@ flowchart TD
     ALEPH["Aleph (Capacity, Erasure, Algebra, Chains, LiftSchedules)"]
     AIR["AlephIR (IR1-IR4, SymbolGame refusal, IrLedgerCore)"]
     NF["Normal Forms (FaithfulNormalization, RR-7/8/9)"]
-    EXEC["Executable Computation (findObstructionList, RawTerm, aleph-demand-check, code/rust/wdp)"]
+    EXEC["Executable Computation (findObstructionList, RawTerm, aleph-demand-check, aleph-lean-check, src/aleph, src/alephir)"]
     ANHYP["Anhypostatic Frontier (Rounds 1-6 complete; OPEN: AC-0..AC-3 non-linear, AC-2 conditional only, co-arising target D not yet expressible)"]
     WDPDOWN["Retained WDP Mathlib Companions (ANA-004-WDP)"]
 
@@ -84,13 +84,14 @@ flowchart TD
 
 - **Shared library `fm/lean/Aleph` + `fm/lean/AlephIR`:** Zero circular imports. Duplicate `AlephIR.FiniteLiftObstruction` and `AlephIR.MarkedPartition` removed; canonical owners are `fm/lean/Aleph/0.8.1.0.10.FiniteLiftObstruction.lean` and `fm/lean/Aleph/0.8.1.0.9.MarkedPartition.lean`.
 - **Migrated WDP zero-Mathlib modules (`fm/lean/Math/WitnessedDifference/`):** `FiniteStateEffectReadout` → `Aleph.«1.1.0.0.28.FiniteHermitianization»`, `FiniteProcessComposition` → `FiniteStateEffectReadout`, `WdpParser` → `WdpSyntax`. All 8 modules build cleanly with zero `sorry` and zero Mathlib imports.
-- **Consolidated `atlas/ANA-000-ALEPH/lean4/AlephCore/`:**
-  - `AlephCore.«000_FoundationalEquivalences»` → `AlephCore.«1.0.Core»`, `AlephCore.«1.1.Aleph»`, `Aleph.«0.0.0.0.3.Obstruction»`, `Aleph.«0.0.0.0.4.Refinement»`, `Aleph.«0.0.0.0.5.AuthIncompleteness»`, `Aleph.«0.0.2.1.1.ZeroEquivalence»`, `AlephIR.KernelCongruence`
-  - `AlephCore.«010_TwoRulesObstructionAlgebra»` → `Init` only
-  - `AlephCore.«020_LiftForgetAndOperadBoundaries»` → `Init` only
-  - `AlephCore.«030_HostCommitmentsAndBoundary»` → `AlephCore.«1.0.Core»`
-  - `AlephCore.«7.1.GenesisCapacityAndHorizon»` → rewired directly to `Aleph.«0.1.5.5.0.LiftSchedules»` (no shim)
-  - `AlephCore` builds all 106 jobs cleanly on `leanprover/lean4:v4.35.0` with exit code `0`.
+- **Consolidated `fm/lean/Aleph/Core/` (migrated from historical `atlas/ANA-000-ALEPH/lean4/AlephCore/`, retired 2026-12-27):**
+  - `Aleph.Core.«0.2.FoundationalEquivalences»` → `Aleph.Core.«1.0.Core»`, `Aleph.Core.«1.1.Aleph»`, `Aleph.«0.0.0.0.3.Obstruction»`, `Aleph.«0.0.0.0.4.Refinement»`, `Aleph.«0.0.0.0.5.AuthIncompleteness»`, `Aleph.«0.0.2.1.1.ZeroEquivalence»`, `AlephIR.KernelCongruence`
+  - `Aleph.Core.«0.3.TwoRulesObstructionAlgebra»`, `0.4.RepairMinimality`, `0.5.LiftForgetUnderdetermination`, `0.6.CutLawsAndResiduals`, `0.7.OperadAndLocalBounds` → `Init` only
+  - `Aleph.Core.«0.8.ExecutableObstructionSearch»` → `Aleph.Core.«1.0.Core»`
+  - `Aleph.Core.«0.9.HostBoundaryControls»` → `Init` only
+  - `Aleph.Core.«0.10.AlignmentObstruction»` → `Aleph.Core.«1.0.Core»`, `Aleph.Core.«1.1.Aleph»`
+  - `Aleph.Core.«7.1.GenesisCapacityAndHorizon»` → `Aleph.«0.1.5.5.0.LiftSchedules»` (no shim)
+  - `AlephCore`, `aleph-lean-check`, and `AlephIR` build cleanly in `fm/lean` on `leanprover/lean4:v4.35.0` (`122` jobs, exit code `0`).
 
 ## 4. Claim Hygiene Summary
 
