@@ -93,7 +93,7 @@ SOFTWARE_DEV_RETINUE_MAP: dict[str, RetinueRoleMappingV1] = {
         software_dev_role="Chaos Monkey & 9-Dot Surprise Solver",
         mapped_skills=(
             "techne-code-search-solver-developer",
-            "techne-code-normal-forms-developer",
+            "techne-code-normal-forms-manager",
         ),
         description="Repairs primus stoves; injects lateral reframing when stuck.",
     ),

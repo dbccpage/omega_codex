@@ -24,9 +24,9 @@ families: [education, relational-algebra, normal-forms, panepistimion, theory]
 The `panep-relational-algebra-theory` skill provides formal mathematical grounding for relational database theory, dependency systems, and normalization within the Omega Engine and MSS-N tower. It coordinates with:
 
 - `panep-cs-prof`: Formal grammars, automata, query complexity, and query equivalence.
-- `techne-code-normal-forms-developer`: Implementation of relational evaluators, dependency engines, and decomposition algorithms.
-- `techne-code-normal-forms-tester`: Falsification fixtures, near-miss instance generation, and anomaly detection.
-- `techne-code-normal-forms-reviewer`: Contract schema audit, quadrilateral verification, and claim hygiene.
+- `techne-code-normal-forms-manager` (role: developer): Implementation of relational evaluators, dependency engines, and decomposition algorithms.
+- `techne-code-normal-forms-manager` (role: tester): Falsification fixtures, near-miss instance generation, and anomaly detection.
+- `techne-code-normal-forms-manager` (role: reviewer): Contract schema audit, quadrilateral verification, and claim hygiene.
 - `glossa-public-math-dialect-firewall`: Classical terminology preservation; rejection of idiosyncratic jargon for standard database concepts.
 
 ---
