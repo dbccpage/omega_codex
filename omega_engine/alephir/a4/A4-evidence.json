@@ -1,0 +1,247 @@
+{
+  "a3_gate": {
+    "base": "fe96de3bbd865d64431e8ad3a8d29ec6a3d49825",
+    "command": "(cd omega_engine/alephir && python -m aleph_ir.entrypoints.wdp_reasoning --negative-control)",
+    "declarations_indexed": 503,
+    "ingest": {
+      "declarations_inserted": 503,
+      "deps_inserted": 8228,
+      "snapshot_digest": "sha256:6cb461115ccc776c0e7ca7e62d352f8d53de3862a2f14881dddfa98ab7e63814"
+    },
+    "negative_control": {
+      "edge_deleted": "AlephIR.WdpReasoning.proof_sound -> WitnessedReasoning.Executable.checkProof",
+      "failure": "0 missing signatures and 1 missing or mismatched dependency sets across 503 active declarations; run `aleph-ir backfill` first",
+      "rows_deleted": 2,
+      "verification_failed_as_required": true
+    },
+    "ok": true,
+    "per_module": {
+      "Aleph.\u00ab1.1.3.0.0.WitnessedReasoning\u00bb": {
+        "exported": 73,
+        "inserted": 73
+      },
+      "Aleph.\u00ab1.1.3.0.1.ExecutableReasoning\u00bb": {
+        "exported": 158,
+        "inserted": 158
+      },
+      "AlephIR.WdpReasoning": {
+        "exported": 41,
+        "inserted": 41
+      },
+      "WitnessedDifference.ExecutableReasoning": {
+        "exported": 158,
+        "inserted": 158
+      },
+      "WitnessedDifference.WitnessedReasoning": {
+        "exported": 73,
+        "inserted": 73
+      }
+    },
+    "receipts": 5,
+    "steps": [
+      {
+        "command": "/home/hatch/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lake build @Eschaton/AlephIR",
+        "exit_code": 0,
+        "step": "lake_build"
+      },
+      {
+        "command": "/home/hatch/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lake env lean /home/hatch/workspace/epic000_a4/repo/omega_engine/alephir/tests/WdpReasoningChecks.lean",
+        "exit_code": 0,
+        "step": "a1_controls"
+      },
+      {
+        "command": "/home/hatch/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --run /home/hatch/workspace/epic000_a4/repo/fm/lean/AlephIR/ExportIR.lean --pairs --include-proofs WitnessedDifference.WitnessedReasoning /home/hatch/workspace/epic000_a4/repo/fm/lean/.lake/build/lib/lean/WitnessedDifference/WitnessedReasoning.olean WitnessedDifference.ExecutableReasoning /home/hatch/workspace/epic000_a4/repo/fm/lean/.lake/build/lib/lean/WitnessedDifference/ExecutableReasoning.olean Aleph.\u00ab1.1.3.0.0.WitnessedReasoning\u00bb /home/hatch/workspace/epic000_a4/repo/fm/lean/.lake/build/lib/lean/Aleph/1.1.3.0.0.WitnessedReasoning.olean Aleph.\u00ab1.1.3.0.1.ExecutableReasoning\u00bb /home/hatch/workspace/epic000_a4/repo/fm/lean/.lake/build/lib/lean/Aleph/1.1.3.0.1.ExecutableReasoning.olean AlephIR.WdpReasoning /home/hatch/workspace/epic000_a4/repo/fm/lean/.lake/build/lib/lean/AlephIR/WdpReasoning.olean",
+        "exit_code": 0,
+        "step": "export"
+      }
+    ],
+    "wall_seconds": 102.5
+  },
+  "a3_path": {
+    "bridge_queries": {
+      "AlephIR.WdpReasoning.countermodel_agrees": [
+        "WitnessedDifference.ExecutableReasoning.checkCountermodel",
+        "WitnessedReasoning.Executable.checkCountermodel"
+      ],
+      "AlephIR.WdpReasoning.countermodel_sound": [
+        "WitnessedDifference.ExecutableReasoning.checkCountermodel_sound",
+        "WitnessedDifference.WitnessedReasoning.Derivable",
+        "WitnessedReasoning.Executable.checkCountermodel"
+      ],
+      "AlephIR.WdpReasoning.derivable_iff": [
+        "WitnessedDifference.WitnessedReasoning.Derivable",
+        "WitnessedReasoning.Derivable"
+      ],
+      "AlephIR.WdpReasoning.proof_agrees": [
+        "WitnessedDifference.ExecutableReasoning.checkProof",
+        "WitnessedReasoning.Executable.checkProof"
+      ],
+      "AlephIR.WdpReasoning.proof_sound": [
+        "WitnessedDifference.ExecutableReasoning.checkProof_sound",
+        "WitnessedDifference.WitnessedReasoning.Derivable",
+        "WitnessedReasoning.Executable.checkProof"
+      ]
+    },
+    "case_queries": {
+      "AlephIR.A4Cases.caseA_derivable": [
+        "AlephIR.WdpReasoning.proof_sound"
+      ],
+      "AlephIR.A4Cases.caseB_not_derivable": [
+        "AlephIR.WdpReasoning.countermodel_sound"
+      ]
+    },
+    "declarations_indexed": 533,
+    "evidence_kind": "name matches and dependency edges are retrieval evidence only; Lean checked the theorems",
+    "ingest": {
+      "declarations_inserted": 533,
+      "deps_inserted": 8809,
+      "snapshot_digest": "sha256:60e6a26f0ddd67aa5ce51b68ce794369311be8d8d9edfca2f1d1443f40d257af"
+    },
+    "per_module": {
+      "Aleph.\u00ab1.1.3.0.0.WitnessedReasoning\u00bb": {
+        "exported": 73,
+        "inserted": 73
+      },
+      "Aleph.\u00ab1.1.3.0.1.ExecutableReasoning\u00bb": {
+        "exported": 158,
+        "inserted": 158
+      },
+      "AlephIR.A4Cases": {
+        "exported": 30,
+        "inserted": 30
+      },
+      "AlephIR.WdpReasoning": {
+        "exported": 41,
+        "inserted": 41
+      },
+      "WitnessedDifference.ExecutableReasoning": {
+        "exported": 158,
+        "inserted": 158
+      },
+      "WitnessedDifference.WitnessedReasoning": {
+        "exported": 73,
+        "inserted": 73
+      }
+    },
+    "receipts": 6
+  },
+  "arms": {
+    "aleph": {
+      "A": {
+        "checks_in_file": 5,
+        "exit_code": 0,
+        "manual_steps": 0,
+        "outcome": "accepted proof",
+        "peak_child_rss_kb": 506312,
+        "wall_seconds": 3.944
+      },
+      "B": {
+        "checks_in_file": 5,
+        "exit_code": 0,
+        "manual_steps": 0,
+        "outcome": "accepted countermodel",
+        "peak_child_rss_kb": 512528,
+        "wall_seconds": 3.689
+      }
+    },
+    "wdp": {
+      "A": {
+        "checks_in_file": 4,
+        "exit_code": 0,
+        "manual_steps": 0,
+        "outcome": "accepted proof",
+        "peak_child_rss_kb": 514220,
+        "wall_seconds": 3.071
+      },
+      "B": {
+        "checks_in_file": 4,
+        "exit_code": 0,
+        "manual_steps": 0,
+        "outcome": "accepted countermodel",
+        "peak_child_rss_kb": 516984,
+        "wall_seconds": 2.884
+      }
+    }
+  },
+  "authority_effect": "None",
+  "base_note": "see FREEZE.md for the pinned base",
+  "case_checks_file": {
+    "axiom_audit": [
+      "'AlephIR.WdpReasoning.derivable_iff' depends on axioms: [propext, Quot.sound]",
+      "'AlephIR.WdpReasoning.proof_sound' depends on axioms: [propext, Quot.sound]",
+      "'AlephIR.WdpReasoning.countermodel_sound' depends on axioms: [propext, Quot.sound]",
+      "'AlephIR.WdpReasoning.proof_agrees' depends on axioms: [propext, Quot.sound]",
+      "'AlephIR.WdpReasoning.countermodel_agrees' depends on axioms: [propext, Quot.sound]",
+      "'AlephIR.A4Cases.caseA_derivable' depends on axioms: [propext, Quot.sound]",
+      "'AlephIR.A4Cases.caseB_not_derivable' depends on axioms: [propext, Quot.sound]",
+      "'AlephIR.A4Cases.caseA_wdp_proof_accepted' depends on axioms: [propext, Quot.sound]",
+      "'AlephIR.A4Cases.caseB_wdp_countermodel_accepted' depends on axioms: [propext]"
+    ],
+    "exit_code": 0,
+    "peak_child_rss_kb": 523612,
+    "wall_seconds": 4.101
+  },
+  "generation": {
+    "answers": {
+      "A": "yes",
+      "B": "no"
+    },
+    "cross_check": "own exhaustive enumeration of all 32768 subsets per case agrees with forward chaining (labelled recomputation, not the reviewer's reference)",
+    "edge_counts": {
+      "A": 26,
+      "B": 25
+    },
+    "least_closures": {
+      "A": [
+        1,
+        6,
+        12,
+        2,
+        7,
+        11,
+        14,
+        4,
+        8,
+        10,
+        5,
+        9,
+        0,
+        3,
+        13
+      ],
+      "B": [
+        1,
+        6,
+        12,
+        2,
+        7,
+        11,
+        14,
+        4,
+        8,
+        10
+      ]
+    },
+    "manual_steps": [],
+    "peak_memory_bytes_tracemalloc": 43036,
+    "rule_counts": {
+      "A": 69,
+      "B": 64
+    },
+    "wall_seconds": 1.271
+  },
+  "input_sha256": "9de57b2dc5f5c6de17f3c0d37d59466276f90b96aa70b91f28902b0a10e8168c",
+  "lake_build": {
+    "exit_code": 0,
+    "peak_child_rss_kb": 105120,
+    "wall_seconds": 0.33
+  },
+  "negative_control": {
+    "edge_deleted": "AlephIR.A4Cases.caseA_derivable -> AlephIR.WdpReasoning.proof_sound",
+    "failure": "0 missing signatures and 1 missing or mismatched dependency sets across 533 active declarations; run `aleph-ir backfill` first",
+    "rows_deleted": 1,
+    "verification_failed_as_required": true
+  },
+  "ok": true,
+  "schema": "aleph_ir.a4_evidence/v1"
+}
