@@ -1640,7 +1640,14 @@ end PrimitiveDifference
 
 namespace LiftForgetAndCohomology
 
-open MinusOne _root_.MinusOneToTOE.One
+open MinusOne AlephCore
+-- Repair 2026-12-26: this line previously opened `_root_.MinusOneToTOE.One`, a
+-- namespace that does not exist in this repository (the historical source,
+-- `../Historical/MinusOneToToe.lean`, opens the corresponding external One
+-- library the same way and is not a build target). The names this section
+-- actually uses from outside its own namespace are `Idx3` (from `MinusOne`)
+-- and `Factors` (from this file's `AlephCore` section), so the open now names
+-- exactly those two in-file owners. See `../CLAIMS_AUDIT.md` item CA-07.
 
 /-! ### 5.1 Free Lift–Forget Word Algebra (`AlephCore.Dual.Words`) -/
 

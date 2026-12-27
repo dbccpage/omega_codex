@@ -9,18 +9,25 @@ import AlephIR.KernelCongruence
 set_option autoImplicit false
 
 /-!
-# AlephCore.FoundationalEquivalences — Machine-Checked Deduplication & Separation Proofs
+# AlephCore.FoundationalEquivalences — Definitional-Equivalence Bridges & Separation Proofs
 
 AuthorityEffect: None.
 Terms (host, priced): imports `AlephCore.«1.0.Core»`, `AlephCore.«1.1.Aleph»`, canonical
 `fm/lean/Aleph` owners, and `fm/lean/AlephIR/KernelCongruence`. Zero `sorry`,
 zero `admit`, zero custom axioms, zero Mathlib.
 
-This module proves the Pass-2 mathematical deduplication links across
-`One`, `Aleph`, `AuthorizationIncompleteness`, `ZeroEquivalence`,
-`AlephIR.KernelCongruence`, and `ReportDecoder`, together with finite
-separation controls showing where apparent duplicates diverge without extra
-terms.
+This module proves definitional-equivalence bridges across `One` (`AlephCore.Kernel`),
+`Aleph`, `AuthorizationIncompleteness`, `ZeroEquivalence`, `AlephIR.KernelCongruence`,
+and the report-decoder fiber law, together with finite separation controls showing
+where apparent duplicates diverge without extra terms. It does NOT deduplicate the
+underlying definitions: `AlephCore.Kernel.O` (`1.0.Core`) and `Aleph.Obstruction.O`
+(`fm/lean/Aleph`) remain two separately-defined owners with identical bodies, linked
+here by `Iff.rfl` bridges. (Header corrected 2026-12-26: the original title claimed
+"Machine-Checked Deduplication"; see `../CLAIMS_AUDIT.md`.)
+
+Renamed 2026-12-26 from `AlephCore.«000_FoundationalEquivalences»` to
+`AlephCore.«0.2.FoundationalEquivalences»` (dotted-address scheme); content unchanged
+apart from this header. See `../RENAME_LEDGER.md`.
 -/
 
 namespace AlephCore.FoundationalEquivalences
