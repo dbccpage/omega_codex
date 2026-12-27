@@ -7,7 +7,7 @@ This crate is the canonical home for Normal Forms Rust implementation code and t
 ## Related Canonical Homes
 
 - **Canonical Lean 4:** [`fm/lean/NormalForms/`](../../fm/lean/NormalForms/README.md) (`lake build NormalForms`, `leanprover/lean4:v4.35.0`)
-- **Temporary Lean 4 staging:** [`atlas/ANA-057-NORMAL-FORMS/lean4/`](../../atlas/ANA-057-NORMAL-FORMS/lean4/README.md)
+- **Flat YAML contract estate:** [`atlas/ANA-057-NORMAL-FORMS/normal_forms/`](../../atlas/ANA-057-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 52 flat files)
 - **Claim ledger & maps:** [`paper_claim_ledger.md`](../../atlas/ANA-057-NORMAL-FORMS/paper_claim_ledger.md), [`paper_lean_reference_map.yaml`](../../atlas/ANA-057-NORMAL-FORMS/paper_lean_reference_map.yaml), [`paper_rust_reference_map.yaml`](../../atlas/ANA-057-NORMAL-FORMS/paper_rust_reference_map.yaml)
 
 ## Implemented Slices (`contracts/` + `cochain/` + `relational/` + `domain/` + `composition/`)

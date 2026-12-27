@@ -263,6 +263,47 @@ claims:
       - src/normal_forms/tests/relational_tests.rs::student_course_instructor_3nf_true_bcnf_false
       - src/normal_forms/tests/relational_tests.rs::nf1_nf2_nf3_bcnf_eknf_4nf_5nf_negative_controls
 
+  - claim_id: NF-38
+    existing_rust_files:
+      - src/normal_forms/src/relational/extensions.rs
+    target_src_module: src/normal_forms/src/relational/extensions.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_relational_ext_tests.rs::relational_extension_checkers_and_counterexamples
+      - src/normal_forms/tests/cochain_relational_ext_tests.rs::nf2_nest_unnest_roundtrip_and_non_pnf_counterexample
+
+  - claim_id: NF-39
+    existing_rust_files:
+      - src/normal_forms/src/cochain/hodge_zfnf.rs
+      - src/normal_forms/src/cochain/switching.rs
+    target_src_module: src/normal_forms/src/cochain/hodge_zfnf.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::c4_orthogonality_and_exact_rat_domain_consistency
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::bssnf_and_micnf_exact_cancellation_and_refusals
+
+  - claim_id: NF-40
+    existing_rust_files:
+      - src/normal_forms/src/contracts/mod.rs
+    target_src_module: src/normal_forms/src/contracts/mod.rs
+    implemented_tests:
+      - src/normal_forms/tests/contracts_tests.rs::crate_constants_enforce_no_authority
+      - src/normal_forms/tests/contracts_tests.rs::authority_escalation_and_category_confusion_are_refused
+
+  - claim_id: NF-41
+    existing_rust_files:
+      - src/normal_forms/src/cochain/bqnf_slice.rs
+    target_src_module: src/normal_forms/src/cochain/bqnf_slice.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_bqnf_tests.rs::bqnf_slice_exactness_nilpotence_and_overflow_refusal
+      - src/normal_forms/tests/cochain_bqnf_tests.rs::group_sum_and_scalar_mean_insufficiency_and_balanced_defect
+
+  - claim_id: NF-42
+    existing_rust_files:
+      - src/normal_forms/src/contracts/mod.rs
+    target_src_module: src/normal_forms/src/contracts/mod.rs
+    implemented_tests:
+      - src/normal_forms/tests/contracts_tests.rs::authority_escalation_and_category_confusion_are_refused
+      - src/normal_forms/tests/contracts_tests.rs::live_corpus_audit_matches_112_ids_and_11_true_nfs
+
   - claim_id: NF-28
     target_src_module: src/normal_forms/src/rop/mod.rs
     implemented_tests:
