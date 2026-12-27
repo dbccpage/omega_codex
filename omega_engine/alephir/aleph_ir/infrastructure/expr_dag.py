@@ -13,7 +13,7 @@ import subprocess
 import tempfile
 
 from ..infrastructure.corpus import wire
-from ..domain.export_receipt import parse_export_receipts
+from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA, parse_export_receipts
 from ..domain.module_identity import module_of
 from ..domain.ir import CHILD_POS
 from ..infrastructure.expr_dag_codec import pack, unpack
@@ -250,7 +250,7 @@ def consume(archive, group, stream, receipts, compiler, proofs):
         with db:
             db.execute("BEGIN IMMEDIATE")
             for (module, path, digest), receipt in zip(group, receipts, strict=True):
-                expected = dict(schema="aleph_ir.domain.export_receipt/v1", module_identity=module,
+                expected = dict(schema=EXPORT_RECEIPT_SCHEMA, module_identity=module,
                                 requested_artifact=str(path), compiler_identity=compiler,
                                 module_identity_complete=True, process_outcome="emitted",
                                 truncation=False, filtering_policy="skip-internal-and-private",

@@ -5,6 +5,7 @@ import sqlite3
 import tempfile
 import unittest
 
+from aleph_ir.domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA
 from aleph_ir.infrastructure.expr_dag import Archive, batches, consume, ingest, sha
 from aleph_ir.infrastructure.expr_dag_codec import pack, unpack
 from aleph_ir.infrastructure.expr_dag_build import candidates
@@ -84,7 +85,7 @@ class ExprDagTests(unittest.TestCase):
             f = root / "M.olean"
             f.write_bytes(b"test")
             group = [("M", f, sha(f))]
-            r = dict(schema="aleph_ir.domain.export_receipt/v1", module_identity="M",
+            r = dict(schema=EXPORT_RECEIPT_SCHEMA, module_identity="M",
                      requested_artifact=str(f), compiler_identity="4", records_emitted=1,
                      module_identity_complete=True, process_outcome="emitted",
                      truncation=False, filtering_policy="skip-internal-and-private",
