@@ -1,4 +1,4 @@
-import Imported.CoordinateWiseAdditivity.Gs003CoordinateL1
+import CoordinateWiseAdditivity.Gs003CoordinateL1
 import Mathlib.GroupTheory.GroupAction.Basic
 import Mathlib.Algebra.Group.Subgroup.Defs
 

@@ -817,7 +817,6 @@ roots = [
   "WitnessedDifference.FiberMinimaxAcceptor",
   "WitnessedDifference.PathAction",
   "WitnessedDifference.PathSum",
-  "Imported.CoordinateWiseAdditivity.PrimitiveDifference",
   "WitnessedDifference.PointingFloor",
   "WitnessedDifference.LocatedCellPrices",
   "WitnessedDifference.PointingExtraction",
@@ -847,7 +846,7 @@ roots = [
 
 [[lean_lib]]
 name = "AnomalonCosmosMathWDCore"
-srcDir = "Math/Imported/WitnessedDifference"
+srcDir = "Aleph/Discovery/WitnessedDifference"
 roots = ["WitnessedDifference.Core"]
 
 [[lean_lib]]
@@ -905,7 +904,15 @@ roots = ["ProjectionObstruction.DualWitness.DiscreteLinearSystem", "ProjectionOb
 
 [[lean_lib]]
 name = "LpCochains"
-srcDir = "Math/Imported/L1ObstructionFramework"
+srcDir = "Aleph/Discovery/L1ObstructionFramework"
+roots = ["LpCochains", "LpGeneralCertificate"]
+
+# CoordinateWiseAdditivity modules moved from Math/Imported to Aleph/Discovery
+# (module names drop the retired `Imported.` prefix; importers rewired, no shims).
+[[lean_lib]]
+name = "DiscoveryCoordinateWiseAdditivity"
+srcDir = "Aleph/Discovery"
+roots = ["CoordinateWiseAdditivity.PrimitiveDifference", "CoordinateWiseAdditivity.Gs003CoordinateL1"]
 
 # Replay the four boundary laws in their shared original Lean 4.33 source edition.
 

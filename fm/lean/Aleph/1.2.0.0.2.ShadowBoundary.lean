@@ -1,4 +1,4 @@
-import Imported.CoordinateWiseAdditivity.PrimitiveDifference
+import CoordinateWiseAdditivity.PrimitiveDifference
 
 /-!
 # Aleph.«1.2.0.0.2.ShadowBoundary»
