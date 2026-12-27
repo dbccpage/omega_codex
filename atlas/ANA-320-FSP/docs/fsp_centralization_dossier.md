@@ -175,26 +175,25 @@ quantitative conjecture (P2-8, refuted by its own source).
 | (3) Historical / archived / superseded | 4+ | `0_omega_engine_archive/`; `.lean-condense/`; ANA-300 historical docs copies; metaphor thimble solvers |
 | (4) Incidental mentions | the large remainder | `experiments/.intelligence` compost + narratives (~150 files in the stale manifest), ANA-005 autop textbook duplicates (`meron_cluster.atp`, `l169_fsp_variance.atp` × many copies), ANA-006 native-gateway logs, bibliography/non-claim lists |
 
-## 4. Phase 4 integration — applied and staged
+## 4. Phase 4 integration — applied
 
 **Applied in this pass's PR:** this dossier; `paper_change_log.md` entry;
 `README.md` dossier link + corrected `src/review/magic_gap.rs` pointer.
 
-**Staged as exact append blocks (in the PR body), not yet applied to the
-files:** the `paper.md` addendum (26 December 2026) — §A magic-gap ΔM (exact
-[[4,2,2]] claim block with five-field header; JW table as supplied numerical
-study; corrected fence P2-10; open targets), §B Kagome-centred frustration
-scan (bounded numerical addendum, labels removed, P1-2 fence attached),
-§C corrected code pointers and broken-reference register — and the
-`paper_claim_ledger.md` rows `FSP-MAGIC-GAP-422`, `FSP-MAGIC-GAP-JW-STUDY`,
+**Applied in a follow-up local pass (26 December 2026):** the `paper.md`
+addendum (26 December 2026) — §A magic-gap ΔM (exact [[4,2,2]] claim block
+with five-field header; JW table as supplied numerical study; corrected
+fence P2-10; open targets), §B Kagome-centred frustration scan (bounded
+numerical addendum, labels removed, P1-2 fence attached), §C corrected code
+pointers and broken-reference register — and the `paper_claim_ledger.md`
+rows `FSP-MAGIC-GAP-422`, `FSP-MAGIC-GAP-JW-STUDY`,
 `FSP-FRUSTRATION-SCAN-STUDY`, `FSP-MAGIC-GAP-OPEN` (honest evidence classes,
 explicit non-claims; numerical studies ledgered as numerical studies, never
-as proof). Reason: `paper.md` (373 KB) and the ledger (52 KB) can only be
-updated through the connector as full-content rewrites, which could not be
-done at byte fidelity from this environment, and local processing of the
-fresh clone was halted by an execution-risk flag. The append blocks are
-purely additive (append at end of file) and are ready for one local
-application pass.
+as proof) were appended at end of file, purely additively. They had been
+staged as exact append blocks with the centralization PR because
+`paper.md` (373 KB) and the ledger (52 KB) could only be updated through
+the connector as full-content rewrites, which could not be done at byte
+fidelity from that environment.
 
 ## 5. Verification status of this pass
 

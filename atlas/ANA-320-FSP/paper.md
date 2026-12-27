@@ -4045,3 +4045,129 @@ In accordance with strict claim hygiene:
 5. R. Blankenbecler, D. J. Scalapino, and R. L. Sugar, *Monte Carlo calculations of coupling of electrons to the order parameter of a two-dimensional system*, Phys. Rev. D 24, 2278-2286 (1981).
 6. M. Suzuki, *Fractal decomposition of exponential operators with applications to many-body theories and Monte Carlo simulations*, Phys. Lett. A 146, 319-323 (1990).
 7. J. H. Carroll and the Omega Engine Retinue, *Primitive Difference, Fermionic Hamiltonians, and Certified Sign-Problem Boundaries*, Volume I of the FSP Monograph Series (2026).
+---
+
+## Addendum (26 December 2026): Magic-Gap Encodings and a Kagome-Centred Frustration Scan
+
+**AuthorityEffect:** None.
+
+This addendum integrates the genuinely absent, defensible material from
+`experiments/.anomalon_problem_sets/ANA000000003-The-Sign-Problem/PAPERS/paper1_z2_classification.md`
+and `paper2_magic_gap_encodings.md`, at the evidence ceilings stated per item.
+Full audit and disposition map: `docs/fsp_centralization_dossier.md`.
+Numerical values from those papers are **supplied and unchecked** unless an
+item states otherwise: the Python code the papers cite does not exist in this
+repository (see §C), and no run of the surviving Rust engine was made for this
+addendum.
+
+### A. Stabilizer-entropy magic gap ΔM
+
+Framework (Supplied): Cepollaro et al., arXiv:2512.23013, define the magic gap
+ΔM = M_extrinsic − M_intrinsic of a subspace under a fermion-to-qubit
+encoding, with M the stabilizer entropy (linear form
+M(ψ) = 1 − (1/dⁿ)Σ|⟨ψ|D_a|ψ⟩|⁴ as implemented in the engine cited in §C).
+Attribution of the average-SE formulas to that paper's Theorem 1 is Supplied.
+
+**Statement** For the [[4,2,2]] benchmark, the Haar-average stabilizer-entropy
+gap is ΔM = 0 with the qubit intrinsic average and ΔM = −2/35 with the qudit
+(d = 4, even) intrinsic average.
+
+**Holds On (Terms)** Haar averages only, from the average-SE formulas
+E[M]_qubit(n) = 1 − n/(n+3) evaluated at n = 4 and n = 2, and
+E[M]_qudit(d) = 1 − 3(d+2)/((d+1)(d+3)) at d = 4: 1 − 4/7 = 3/7 = 15/35;
+1 − 18/35 = 17/35; gap 15/35 − 17/35 = −2/35. Exact rational arithmetic,
+recomputed 2026-12-26.
+
+**Discharges / Extends** Adds the first encodings/magic item to this package;
+extends no existing claim row.
+
+**Counterexamples / Excluded Scope** This is a statement about Haar averages
+of stabilizer entropy, not about any specific state, any Hamiltonian, or any
+sign problem. It does not show that an encoding with ΔM < 0 removes or reduces
+any sign problem (INV-PHYS-FENCE). The f64 tests in the engine (§C) are not
+the evidence for this row; the rational identity is.
+
+**Lean / Rust / Receipt Pointers** No Lean. Engine (f64, not workspace-built,
+tests read not run): `src/review/magic_gap.rs` (`avg_se_multiqubit`,
+`avg_se_qudit`, `test_theoretical_gap_422_qubit_is_zero`). Ledger:
+`FSP-MAGIC-GAP-422`.
+
+Numerical study (supplied, float-MC, unchecked). Jordan–Wigner half-filling,
+ΔM reported by Paper 2: 2 fermions (subspace/total 2/4): ΔM = 0.000;
+4 fermions (6/16): ΔM = −0.008 ± 0.07 at 30 samples — the value is inside its
+own error bar and supports no sign label; 6 fermions (20/64): ΔM = +0.014,
+**no error bar stated in the source**. Dimension ratios are exact
+combinatorics (C(2,1) = 2, C(4,2) = 6, C(6,3) = 20; recomputed). Paper 2 also
+reports its MC reproduces both [[4,2,2]] values within error bars (supplied).
+Ledger: `FSP-MAGIC-GAP-JW-STUDY`. Non-claim: this table is not evidence for or
+against any sign-problem statement.
+
+Corrected fence (prose, from Paper 2 §3, agreeing with Part I): frustration
+is a property of a lattice presentation; ΔM is a property of an encoding;
+neither quantitatively bounds the other. Paper 2's original quantitative
+conjecture (frustration lower-bounds ΔM) is refuted by Paper 2 itself and is
+not restated here as a claim. Paper 2's corrected qualitative conjecture —
+"frustration > 0 implies no encoding eliminates the sign problem" — is **not**
+adopted: as stated it conflicts with the presentation doctrine of Part I and
+with CLAIM-HUBBARD-007 (attractive triangle, sign-free in its auxiliary
+presentation). It is recorded as an open target contingent on re-posing with
+exact terms (Hamiltonian family, encoding family, estimator).
+
+Open targets (ledger `FSP-MAGIC-GAP-OPEN`): 500+ MC samples for convergence;
+a Bravyi–Kitaev comparison (not implemented in the engine); 8–12 fermion
+scaling (the engine's bridge silently switches from MC to the analytic
+average-SE approximation for n > 6 — any future scaling numbers must state
+which branch produced them); re-posing and then proof of a qualitative bound;
+Lefschetz-thimble interaction with ΔM; a phase transition in ΔM; an encoding
+with ΔM < 0 on a frustrated lattice; ΔM under Rényi-2 vs linear stabilizer
+entropy.
+
+### B. Frustration scan of random signed worldline graphs (numerical study)
+
+For the specific random signed worldline graphs generated by
+`src/review/magic_gap.rs` (vertical edges +1, hop edges −1, LCG seed), Paper 1
+reports the fraction of fundamental cycles with holonomy −1 as: square 4×4,
+honeycomb 3×3, square-octagon 3×3 — 0 at all reported p_hop; triangular 4×4 —
+≈ 0.40 at all reported p_hop; Kagome 3×3 — 0.28–0.46. Kagome finite-size
+scaling (p_hop = 0.5): L = 2..6 → 0.457, 0.455, 0.396, 0.385, 0.376. Kagome
+dilution: as p_hop rises the frustrated fraction falls 0.46 → 0.28 while the
+absolute frustrated count rises 81 → 102. Seed stability at p_hop = 0.9:
+10 seeds, fraction 0.282–0.324, std ≈ 1.3%. All values supplied, unchecked,
+f64 outputs of the cited engine; the scan scripts the paper cites do not
+exist in this repository (§C). Ledger: `FSP-FRUSTRATION-SCAN-STUDY`.
+
+Fence (binding): these are frustration fractions of one sign assignment on
+random graphs. They are **not** statements about bipartiteness, about the
+Hubbard model, or about sign-problem hardness. Paper 1's binary classifier
+([σ] = 0 ↔ bipartite ↔ sign-free) is refuted in both directions —
+CLAIM-HUBBARD-003 (bipartite site graph, obstructed configuration graph) and
+CLAIM-HUBBARD-007 (non-bipartite, sign-free presentation) — and is barred by
+FSP-MASTER-DICHOTOMY-REFUTED; it is not restated here. The gaugeability kernel
+of Paper 1 is already in this package in stronger form
+(`SignedGraphGauge.lean`). Open targets: Kagome scaling at L = 10+; comparison
+with published QMC results on these lattices; the conjecture that the Kagome
+fraction approaches the triangle-to-plaquette ratio ≈ 1/4 (at L = 6 the
+supplied value is still 0.376; no fit or bound is given).
+
+### C. Corrected code pointers and broken references
+
+- The frustration/ΔM engine cited by both papers as
+  `omega_core/src/engines/magic_gap.rs` is at **`src/review/magic_gap.rs`**
+  (header status "Goo", Tier 0, PyO3, not a workspace-built crate). It
+  contains the lattice builders, `qubit_se`/`qudit_se`, `embed_jw_half`,
+  `mc_magic_gap_jw`, `compute_sign_magic_bridge`, and the [[4,2,2]] functions.
+  Bravyi–Kitaev is not implemented in it.
+- `src/review/lefschetz_thimble.rs` is a genuine Picard–Lefschetz f64
+  implementation (status "Coal", not standalone: it imports
+  `crate::ascent::lambdas::l009::complex`). Source-read, unchecked: its
+  `HubbardAction::gradient` builds its matrix with +β·K where `eval` uses
+  −β·K. No number from that file is used in this addendum, and none should be
+  until the inconsistency is resolved.
+- Broken references (0 files in this repository under these names):
+  `z2_sheaf_cohomology.py`, `lattice_geometry_scan.py`, `kagome_deep_dive.py`,
+  `magic_gap.py`, `sign_magic_diagnostic.py`. Both source papers' Python
+  provenance is therefore absent in-repo; only the Rust engine survives.
+
+References added: Hangleiter et al. (2017), as cited by Paper 1;
+Leone, Oliviero & Hamma, PRL 128, 050402 (2022); Howard & Campbell,
+PRL 118, 090501 (2017); Cepollaro et al., arXiv:2512.23013.
