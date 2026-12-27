@@ -1,0 +1,142 @@
+# Omega Engine — Forge Team Members
+# ============================================================================
+# Canonical roster mapping novel characters to forge roles.
+# This is the SINGLE SOURCE OF TRUTH for team identity.
+#
+# Novel characters come from "The Master and Margarita" by Mikhail Bulgakov.
+# Forge roles come from the Omega Engine's Brownian search topology.
+# Rust roles run natively in anomalon_core.
+# ============================================================================
+
+# --- The Forge Ensemble (Brownian Search Topology) ---
+# These are the three primary LLM agents in the search phase.
+
+forge_ensemble:
+
+  begemot:
+    novel_name: Behemoth
+    novel_role: "The Giant Cat — chaos, noise, generation"
+    forge_role: Generator
+    description: >
+      Generates candidate solutions via high-entropy Brownian search.
+      Produces noise that the Koroviev attacks and the Woland guards.
+    substrate: Python (LLM orchestration)
+    module: application.services.behemoth
+    class: BehemothEngine
+
+  koroviev:
+    novel_name: Azazello
+    novel_role: "The Assassin — adversarial, red team"
+    forge_role: Adversary
+    description: >
+      Attacks the Begemot's output. Finds cracks, edge cases, and
+      failure modes. If the Koroviev can break it, it's not Diamond.
+    substrate: Python (LLM orchestration)
+    module: application.services.azazello
+    class: AzazelloEngine
+
+  woland:
+    novel_name: Hella
+    novel_role: "The Witch — validation, guard"
+    forge_role: Guard
+    description: >
+      Validates and guards. Checks output against invariants.
+      If the Woland passes it, the output survives to the next stage.
+    substrate: Python (LLM orchestration)
+    module: application.services.hella
+    class: HellaEngine
+
+# --- Rust-Native Roles ---
+# These run in anomalon_core (Rust). They are not LLM agents.
+
+rust_roles:
+
+  abadonna:
+    novel_name: Abadonna
+    forge_role: Crystallizer
+    description: >
+      Manages the engine's Blueprint (hiram.rs). Incorporates proven
+      theorems and promotes recurring failure patterns (3+ occurrences)
+      to formal proof obligations.
+    substrate: Rust
+    module: omega_core.engines.hiram
+
+  saoirse:
+    novel_name: null
+    forge_role: Intern
+    description: >
+      Closes the feedback loop (intern.rs). Saoirse does not think;
+      she carries messages. Extracts compiler/sieve errors and formats
+      them as FeedbackMemo for the next round of search.
+      Also runs Lean4 lake build for early proof verification.
+    substrate: Rust
+    module: omega_core.engines.intern
+
+# --- Orchestration Roles ---
+
+orchestration:
+
+  woland:
+    novel_name: Woland
+    novel_role: "The Devil — the orchestrator, the judge"
+    forge_role: Orchestrator
+    description: >
+      Orchestrates the entire retinue/forge. Decides when to stop
+      searching, renders verdicts (Diamond/Coal/Goo), controls the
+      energy budget.
+    substrate: Python
+    module: application.services.orchestrator
+    class: WolandOrchestrator
+
+  koroviev:
+    novel_name: Koroviev
+    novel_role: "The Checkered Man — translation, formatting"
+    forge_role: Translator
+    description: >
+      Translates between representations. Handles prompt formatting,
+      security context translation, and output normalization.
+    substrate: Python
+    module: infrastructure.security.koroviev_translator
+    class: KorovievTranslator
+
+  cartographer:
+    novel_name: null
+    forge_role: Cartographer
+    description: >
+      Maps the problem space. Provides categorical classification
+      and domain routing through the Lambda Tower.
+    substrate: Python
+    module: application.services.categorical_router
+    class: CategoricalClassifier
+
+  master:
+    novel_name: null
+    forge_role: Master
+    description: >
+      Curates prompts and outputs. Available in both Python and Rust.
+      The Rust Master (anomalon_core.Master) is preferred when available.
+    substrate: Python + Rust
+    python_module: omega_py.prompt_bridge
+    rust_module: anomalon_core.Master
+
+  bezdomny:
+    novel_name: Bezdomny
+    forge_role: Bezdomny
+    description: >
+      Mines the Compost Pile — the graveyard of failed LLM outputs.
+      Searches for signs of hallucination, extracts useful fragments,
+      and feeds verified patterns back into the Rosetta loop.
+    substrate: Python
+    module: scripts.lambda_bezdomny  # mine compost → generate antibodies
+
+  margarita:
+    novel_name: Margarita
+    novel_role: "The Beloved — context, flight, overview"
+    forge_role: Context Flyover
+    description: >
+      Provides high-altitude context scanning. Margarita flies over
+      the problem space to detect macro-level patterns invisible
+      to agents working at ground level.
+    substrate: Python
+    module: infrastructure.security.margarita_context_flyover
+    class: MargaritaFlyover
