@@ -1,11 +1,11 @@
 import hashlib, io, json, os, sqlite3, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from aleph_ir.ir import (DeclRecord, Interner, exact_key, type_key, skeleton_key,
+from aleph_ir.domain.ir import (DeclRecord, Interner, exact_key, type_key, skeleton_key,
                          read_jsonl, write_jsonl)
-from aleph_ir.inventory import (IMPORT_PARSER_VERSION, Inventory,
+from aleph_ir.infrastructure.inventory import (IMPORT_PARSER_VERSION, Inventory,
                                canon_module, git_blob_digest, module_of,
                                parse_import_facts, parse_imports)
-from aleph_ir import index as idx
+from aleph_ir.infrastructure import index as idx
 
 def _dep_fp(source_digest, children):
     """Independent preimage of dep-fp/v1. Not the production function."""

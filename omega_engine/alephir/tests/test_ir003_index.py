@@ -11,10 +11,10 @@ Reproduces, then pins, five index/evaluate defects:
 """
 import json, os, sqlite3, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from aleph_ir.ir import DeclRecord
-from aleph_ir import index as idx
-from aleph_ir import schemas
-from aleph_ir.evaluate import (Edge, Decl, evaluate, evidence_status,
+from aleph_ir.domain.ir import DeclRecord
+from aleph_ir.infrastructure import index as idx
+from aleph_ir.domain import schemas
+from aleph_ir.domain.evaluate import (Edge, Decl, evaluate, evidence_status,
                                method_lean_replay, method_recorded_evidence,
                                METHODS)
 

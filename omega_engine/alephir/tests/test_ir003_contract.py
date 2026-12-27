@@ -35,7 +35,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from aleph_ir.verify import (  # noqa: E402
+from aleph_ir.infrastructure.verify import (  # noqa: E402
     CandidatePair, CheckSpec, LeanEnv, classify_elaborated_contract,
     classify_statement_contract, verify_pairs)
 

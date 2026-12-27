@@ -1,8 +1,8 @@
 """MUSE-IR-002 slice A acceptance: P0 DAG identity, P1 index identity."""
 import os, random, sqlite3, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from aleph_ir.ir import DeclRecord, Interner
-from aleph_ir import index as idx
+from aleph_ir.domain.ir import DeclRecord, Interner
+from aleph_ir.infrastructure import index as idx
 
 T1 = ["@", ["c", [None, "f"], []], ["nat", 1]]
 T2 = ["@", ["c", [None, "g"], []], ["nat", 2]]

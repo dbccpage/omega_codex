@@ -36,8 +36,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
 
-from aleph_ir import schemas  # noqa: E402
-from aleph_ir.evaluate import evaluate, load_edges, load_ir  # noqa: E402
+from aleph_ir.domain import schemas
+from aleph_ir.domain.evaluate import evaluate, load_edges, load_ir  # noqa: E402
 
 PINNED_LEAN = Path.home() / ".elan/toolchains/leanprover--lean4---v4.35.0/bin/lean"
 EXPORT_IR = ROOT.parent / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
@@ -219,11 +219,11 @@ class TestEndToEnd(unittest.TestCase):
             shutil.rmtree(cls.tmp, ignore_errors=True)
 
     def test_end_to_end(self):
-        from aleph_ir.detect import bucket_pairs, load_records
-        from aleph_ir.index import (add_checked_edge, connect, ingest_records,
+        from aleph_ir.domain.detect import bucket_pairs, load_records
+        from aleph_ir.infrastructure.index import (add_checked_edge, connect, ingest_records,
                                     init_db)
-        from aleph_ir.ir import read_jsonl
-        from aleph_ir.verify import LeanEnv, verify_pairs
+        from aleph_ir.domain.ir import read_jsonl
+        from aleph_ir.infrastructure.verify import LeanEnv, verify_pairs
 
         # --- evaluator loads ExportIR output directly -------------------
         decls = load_ir(self.decl_jsonl)

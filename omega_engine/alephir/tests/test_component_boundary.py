@@ -3,7 +3,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from aleph_ir.component_boundary import (
+from aleph_ir.domain.component_boundary import (
     display,
     display_class_count,
     parent,

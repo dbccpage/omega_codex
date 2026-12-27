@@ -15,14 +15,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from aleph_ir import compression as compression_module  # noqa: E402
-from aleph_ir.compression import (  # noqa: E402
+from aleph_ir.domain import compression as compression_module
+from aleph_ir.domain.compression import (  # noqa: E402
     FULL_ENVIRONMENT_KIND, AssertedReplayBinding,
     CheckerValidationUnavailable, ReplayBinding,
     _exact_ratio, checker_validate_replay, compression_account)
-from aleph_ir.evaluate import law_roles  # noqa: E402
-from aleph_ir.generalize import anti_unify, substitute  # noqa: E402
-from aleph_ir.inventory import parse_import_facts  # noqa: E402
+from aleph_ir.domain.evaluate import law_roles  # noqa: E402
+from aleph_ir.domain.generalize import anti_unify, substitute  # noqa: E402
+from aleph_ir.infrastructure.inventory import parse_import_facts  # noqa: E402
 
 
 def _const(name):

@@ -18,13 +18,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from aleph_ir.obstruction import (  # noqa: E402
+from aleph_ir.domain.obstruction import (  # noqa: E402
     exhaustive_function_check, find_obstructions, llr_append_example,
     partition_word)
-from aleph_ir.refine import (  # noqa: E402
+from aleph_ir.domain.refine import (  # noqa: E402
     distinguishing_word, is_stable, llr_append_refinement, refine_endomorphisms,
     refine_partition, refines, require_split)
-from aleph_ir.verify import (  # noqa: E402
+from aleph_ir.infrastructure.verify import (  # noqa: E402
     CandidatePair, CheckSpec, LeanEnv, validate_name, verify_pairs)
 
 SYNTHETIC = """
@@ -562,7 +562,7 @@ class TestEndomorphismRefinement(unittest.TestCase):
             require_split(erased, "a", "b")
 
     def test_append_seven_eight_quantifiers_stay_separate(self):
-        from aleph_ir.obstruction import partition_word
+        from aleph_ir.domain.obstruction import partition_word
         self.assertEqual(partition_word((7,)), partition_word((8,)))
         self.assertNotEqual(partition_word((7, 7)), partition_word((8, 7)))
         pre = [(7,), (8,)]

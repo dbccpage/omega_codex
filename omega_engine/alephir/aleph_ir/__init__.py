@@ -1,10 +1,12 @@
-"""aleph_ir: typed declaration IR and normal-form detector.
+"""Aleph IR Python controller package (4-layer Clean Architecture).
 
-Implementation of Astra's Aleph_IR_NF.md (MUSE-IR-001). AuthorityEffect: None.
-Modules: schemas, ir, inventory, index, detect, verify, obstruction,
-refine, evaluate, llr, component_boundary, distinction_contract,
-lift_forget.
+AuthorityEffect: None.
+
+Canonical layers (zero re-export shims):
+- `aleph_ir.domain` — pure mathematical & DDD core (zero I/O, CLI, or infra)
+- `aleph_ir.use_cases` — thin application orchestration (depends only on domain)
+- `aleph_ir.infrastructure` — SQLite, subprocess, Lean, and Rust IPC adapters
+- `aleph_ir.entrypoints` — CLI entrypoints and composition roots
 """
-__all__ = ["schemas", "ir", "inventory", "index", "detect", "verify",
-           "obstruction", "refine", "evaluate", "llr", "component_boundary",
-           "distinction_contract", "lift_forget"]
+
+__all__: list[str] = []

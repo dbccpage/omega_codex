@@ -3,7 +3,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from aleph_ir.lift_forget import (
+from aleph_ir.domain.lift_forget import (
     FINITELY_CHECKED,
     GOVERNING_SENTENCE,
     carrier_demand,
@@ -12,7 +12,7 @@ from aleph_ir.lift_forget import (
     lift_decision,
     seek_lift_witness,
 )
-from aleph_ir.refine import block_index, refines
+from aleph_ir.domain.refine import block_index, refines
 
 CLAIM_WORDS = {
     "PROVED",

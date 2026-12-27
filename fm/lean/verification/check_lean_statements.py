@@ -87,29 +87,39 @@ def root_for(path: Path, roots: list[Path]) -> Path:
         candidates.append(root)
     if not candidates:
         return path.parent
+    fm_lean = (REPO / "fm" / "lean").resolve()
+    if fm_lean in candidates:
+        for pkg in (fm_lean / "Aleph", fm_lean / "AlephIR"):
+            try:
+                path.relative_to(pkg)
+                return fm_lean
+            except ValueError:
+                continue
     return max(candidates, key=lambda item: len(item.as_posix()))
 
 
 def compile_order(targets: list[Path], roots: list[Path]) -> list[tuple[Path, Path]]:
-    visiting: set[Path] = set()
-    seen: set[Path] = set()
+    visiting: set[tuple[Path, Path]] = set()
+    seen: set[tuple[Path, Path]] = set()
     order: list[tuple[Path, Path]] = []
 
     def walk(path: Path, root: Path) -> None:
         path = path.resolve()
-        if path in seen:
+        root = root.resolve()
+        key = (path, root)
+        if key in seen:
             return
-        if path in visiting:
+        if key in visiting:
             raise SystemExit(f"import cycle at {path}")
-        visiting.add(path)
+        visiting.add(key)
         for name in imports_of(path):
             located = locate(name, roots)
             if located is None:
                 continue
             walk(located[1], located[0])
-        visiting.remove(path)
-        seen.add(path)
-        order.append((path, root))
+        visiting.remove(key)
+        seen.add(key)
+        order.append(key)
 
     for target in targets:
         walk(target, root_for(target, roots))
@@ -286,6 +296,15 @@ def self_test() -> None:
         raise SystemExit(f"resolved lean is not a file: {binary}")
     if not version_matches(live, version_text(binary)):
         raise SystemExit(f"resolved lean does not match {live}")
+    expected_root = (REPO / "fm" / "lean").resolve()
+    actual_root = root_for(
+        REPO / "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
+        search_roots(),
+    )
+    if actual_root != expected_root:
+        raise SystemExit(
+            f"root_for nested Aleph target returned {actual_root}, expected {expected_root}"
+        )
 
 
 def main() -> None:

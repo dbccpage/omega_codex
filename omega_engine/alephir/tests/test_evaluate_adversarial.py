@@ -33,8 +33,8 @@ FIXTURES = HERE / "fixtures"
 LEAN_FIXTURES = REPO_ROOT / "fm" / "lean" / "AlephIR" / "Fixtures"
 sys.path.insert(0, str(ROOT))
 
-from aleph_ir import schemas  # noqa: E402
-from aleph_ir.evaluate import (  # noqa: E402
+from aleph_ir.domain import schemas
+from aleph_ir.domain.evaluate import (  # noqa: E402
     Decl, Edge, evaluate, law_roles, method_lean_replay, name_similarity,
     synthetic_corpus,
 )

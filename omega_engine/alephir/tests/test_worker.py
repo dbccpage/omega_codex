@@ -9,8 +9,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from aleph_ir import conditions as c
-from aleph_ir import worker as w
+from aleph_ir.infrastructure import conditions as c
+from aleph_ir.infrastructure import worker as w
 
 NAT = ["c", [None, "Nat"], []]
 BOOL = ["c", [None, "Bool"], []]
@@ -149,7 +149,7 @@ class ContinuousTest(unittest.TestCase):
             cmd = [
                 sys.executable,
                 "-m",
-                "aleph_ir.worker",
+                "aleph_ir.infrastructure.worker",
                 "run",
                 "--root",
                 tmp,
@@ -227,8 +227,8 @@ class ContinuousTest(unittest.TestCase):
 )
 class ReleaseTest(unittest.TestCase):
     def test_exchange_transfer(self):
-        from aleph_ir.corpus_pipeline import ingest_shard, record_build
-        from aleph_ir.reconstruction import reconstruct_shard
+        from aleph_ir.infrastructure.corpus_pipeline import ingest_shard, record_build
+        from aleph_ir.infrastructure.reconstruction import reconstruct_shard
 
         prefix = Path(subprocess.check_output(["lean", "--print-prefix"], text=True).strip())
         modules = [

@@ -12,21 +12,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from aleph_ir import (
-    detect,
-    engine_client,
-    ir,
-    llr,
-    obstruction,
-    omega_compress,
-    pg_dag_bridge,
-    refine,
-    schemas,
-)
+from aleph_ir.domain import detect, ir, obstruction, refine, schemas
+from aleph_ir.infrastructure import engine_client, lean_demand_checker, pg_dag_bridge
+from aleph_ir.use_cases import llr, omega_compress
 
 
 def _lean_bin() -> Path:
-    exe = omega_compress.default_native_lean_binary()
+    exe = lean_demand_checker.default_native_lean_binary()
     if exe is None:
         raise unittest.SkipTest("native aleph-demand-check binary not built")
     return exe
@@ -110,7 +102,7 @@ class TestNativeLeanDemandCheck(unittest.TestCase):
                 py_outcome = "obstructed" if py_obs.obstructed else "accepted"
                 self.assertEqual(py_outcome, expected)
 
-                lean_res = omega_compress.run_native_demand_check(
+                lean_res = lean_demand_checker.run_native_demand_check(
                     carrier, rep, dems, trans, binary=_lean_bin()
                 )
                 self.assertEqual(lean_res["schema"], "aleph_ir.demand_check/v1")
@@ -167,7 +159,7 @@ class TestTypedLLRAndOmegaCompression(unittest.TestCase):
             carrier,
             {0: "A", 1: "B", 2: "A", 3: "A"},
             demands,
-            native_lean_bin=_lean_bin(),
+            demand_checker=lean_demand_checker.SubprocessLeanDemandChecker(binary=_lean_bin()),
         )
         self.assertEqual(r_ok.outcome, "ACCEPTED")
         self.assertEqual(r_ok.native_lean_cross_check["outcome"], "accepted")
@@ -178,7 +170,7 @@ class TestTypedLLRAndOmegaCompression(unittest.TestCase):
             carrier,
             {0: "A", 1: "A", 2: "B", 3: "B"},
             demands,
-            native_lean_bin=_lean_bin(),
+            demand_checker=lean_demand_checker.SubprocessLeanDemandChecker(binary=_lean_bin()),
         )
         self.assertEqual(r_rep.outcome, "REPAIRED_WITH_RESIDUAL")
         self.assertEqual(r_rep.native_lean_cross_check["outcome"], "obstructed")

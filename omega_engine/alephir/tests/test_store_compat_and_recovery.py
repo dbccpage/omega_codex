@@ -24,7 +24,8 @@ import time
 import unittest
 from pathlib import Path
 
-from aleph_ir import engine_client, index, ir
+from aleph_ir.domain import ir
+from aleph_ir.infrastructure import engine_client, index
 
 
 def _make_row(module: str, name: str, kind: str = "def", n: int = 0) -> dict:

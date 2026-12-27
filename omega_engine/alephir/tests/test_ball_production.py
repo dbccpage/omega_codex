@@ -6,8 +6,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from aleph_ir.ball import ProductionInputError, demo_workload, run_ball
-from aleph_ir.production import (
+from aleph_ir.entrypoints.ball import ProductionInputError, demo_workload, run_ball
+from aleph_ir.infrastructure.production import (
     is_demo_record,
     pack_records,
     pages_cover_exhaustive,

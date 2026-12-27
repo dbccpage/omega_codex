@@ -28,7 +28,7 @@ import unittest
 from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from aleph_ir.inventory import Inventory  # noqa: E402
+from aleph_ir.infrastructure.inventory import Inventory  # noqa: E402
 
 PATHS = ("A.lean", "C.lean", "Sub/B.lean")
 

@@ -8,8 +8,8 @@ import time
 import unittest
 from pathlib import Path
 
-from aleph_ir.index import connect
-from aleph_ir.production import (
+from aleph_ir.infrastructure.index import connect
+from aleph_ir.infrastructure.production import (
     ProductionRefusal,
     _finish_sharded,
     _hash_file,
@@ -173,7 +173,7 @@ class ProductionDefectTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
             path = out / "run_state.json"
-            path.write_text('{"schema": "aleph_ir.ball.run/v1", "modules":',
+            path.write_text('{"schema": "aleph_ir.entrypoints.ball.run/v1", "modules":',
                             encoding="utf-8")
             self.assertFalse(checkpoint_resume_valid(path))
             with self.assertRaises(ProductionRefusal) as caught:

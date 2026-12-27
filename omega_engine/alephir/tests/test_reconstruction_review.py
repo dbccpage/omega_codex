@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from aleph_ir import converge, corpus_pipeline, engine_client, reconstruction
+from aleph_ir.infrastructure import converge, corpus_pipeline, engine_client, reconstruction
 
 
 class TestReconstructionReview(unittest.TestCase):

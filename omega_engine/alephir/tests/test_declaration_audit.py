@@ -5,8 +5,8 @@ import tempfile
 from types import SimpleNamespace
 import unittest
 
-from aleph_ir.declaration_audit import PACKAGE, SCHEMA, audit, audit_groups, discover
-from aleph_ir.declaration_search import audited_names, search_receipt
+from aleph_ir.infrastructure.declaration_audit import PACKAGE, SCHEMA, audit, audit_groups, discover
+from aleph_ir.use_cases.declaration_search import audited_names, search_receipt
 
 
 class DeclarationAuditTest(unittest.TestCase):

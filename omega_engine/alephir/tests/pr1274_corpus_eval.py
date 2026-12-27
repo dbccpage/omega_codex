@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE))
-from aleph_ir.verify import CandidatePair, CheckSpec, LeanEnv, verify_pairs
+from aleph_ir.infrastructure.verify import CandidatePair, CheckSpec, LeanEnv, verify_pairs
 
 LEAN = os.path.expanduser(
     "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean")

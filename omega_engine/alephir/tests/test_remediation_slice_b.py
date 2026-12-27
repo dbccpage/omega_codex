@@ -22,7 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from aleph_ir.verify import (  # noqa: E402
+from aleph_ir.infrastructure.verify import (  # noqa: E402
     CandidatePair, CheckSpec, LeanEnv, _module_relpath,
     classify_statement_contract, compute_env_digest, verify_pairs)
 

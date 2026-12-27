@@ -22,8 +22,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from aleph_ir.component_boundary import Component, witness_paths  # noqa: E402
-from aleph_ir.transport_ir import (  # noqa: E402
+from aleph_ir.domain.component_boundary import Component, witness_paths  # noqa: E402
+from aleph_ir.domain.transport_ir import (  # noqa: E402
     MAX_CANONICAL_INT_BITS,
     MISSING,
     CheckedObstructionRecord,

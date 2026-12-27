@@ -30,11 +30,11 @@ PKG = HERE.parents[1]  # omega_engine/alephir/
 REPO = HERE.parents[3]
 sys.path.insert(0, str(PKG))
 
-from aleph_ir.inventory import (  # noqa: E402
+from aleph_ir.infrastructure.inventory import (  # noqa: E402
     canon_module, dependency_fingerprint, module_of, parse_imports)
-from aleph_ir.production import (  # noqa: E402
+from aleph_ir.infrastructure.production import (  # noqa: E402
     canon_record, load_jsonl, receipt_problem)
-from aleph_ir.export_receipt import parse_export_receipts  # noqa: E402
+from aleph_ir.domain.export_receipt import parse_export_receipts  # noqa: E402
 
 FM_LEAN = REPO / "fm" / "lean"
 EXPORTER = FM_LEAN / "AlephIR" / "ExportIR.lean"

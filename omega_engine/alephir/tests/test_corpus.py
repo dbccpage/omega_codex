@@ -3,8 +3,9 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from aleph_ir import corpus, index, ir
-from aleph_ir.inventory import LeanInventory
+from aleph_ir.domain import ir
+from aleph_ir.infrastructure import corpus, index
+from aleph_ir.infrastructure.inventory import LeanInventory
 
 
 def constant(name):
@@ -35,7 +36,7 @@ class CorpusTest(unittest.TestCase):
         path = self.root / "A.jsonl"
         record = ir.DeclRecord("A", "x", "def", type_tree=constant("N"), source_file="A.olean")
         path.write_text(json.dumps(record.to_json()))
-        receipt = dict(kind="export_receipt", schema="aleph_ir.export_receipt/v1",
+        receipt = dict(kind="export_receipt", schema="aleph_ir.domain.export_receipt/v1",
                        requested_artifact="A.olean", module_identity="A",
                        module_identity_complete=True, compiler_identity="4.33.0",
                        truncation=False, process_outcome="emitted", records_emitted=2)
