@@ -339,6 +339,13 @@ claims:
     implemented_tests:
       - src/normal_forms/tests/domain_tower_ir_tests.rs::quantum_reconciliation_topology_and_tower_forms
     lean_only_note: "v0.8.0 Lean discharge in fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean; the Rust crate is unchanged by this claim and the listed test is the nearest existing finite checker coverage."
+  - claim_id: NF-48
+    existing_rust_files:
+      - src/normal_forms/src/contracts/mod.rs
+    target_src_module: src/normal_forms/src/contracts/mod.rs
+    implemented_tests:
+      - src/normal_forms/tests/contracts_tests.rs::crate_constants_enforce_no_authority
+    lean_only_note: "v0.8.2 Lean statement in fm/lean/NormalForms/BoxedLawsStatement.lean (the two boxed laws of TFQ-0510 stated as propositions over declared parameters, with a model, one violation of each law, and independence; the laws are stated, not proved, and obl.narnf.boxed_law_two stays open); the Rust crate is unchanged by this claim and the listed test is the nearest existing finite checker coverage (the Rust gate evaluate_two_boxed_laws_gate is a supplied-flag metadata checker and is not claimed as an enforcement)."
   - claim_id: NF-28
     target_src_module: src/normal_forms/src/rop/mod.rs
     implemented_tests:
