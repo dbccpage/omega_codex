@@ -1065,6 +1065,7 @@ roots = [
   "FinitePipelineLaws",
   "CoverageRegister",
   "AlephObligationBridges",
+  "BoxedLawsStatement",
 ]
 
 # EPIC000 A1: WDP and Aleph executable-reasoning sources for AlephIR.WdpReasoning.
