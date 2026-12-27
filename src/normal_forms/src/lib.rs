@@ -11,9 +11,11 @@
 
 pub mod cochain;
 pub mod contracts;
+pub mod relational;
 
 /// Constant authority effect carried by this crate.
 pub const AUTHORITY_EFFECT: contracts::AuthorityEffect = contracts::AuthorityEffect::None;
 
 /// Certification never implies authorization.
 pub const CERTIFIED_IMPLIES_AUTHORIZED: bool = false;
+

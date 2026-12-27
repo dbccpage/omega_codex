@@ -3,6 +3,12 @@ schema_version: paper_rust_reference_map/v1
 authority_effect: None
 certified_implies_authorized: false
 target_rust_root: src/normal_forms
+crate_manifest: src/normal_forms/Cargo.toml
+toolchain: "rustc 1.99.0 (b940084d7 2026-09-28)"
+last_test_debug_command: "cargo test --manifest-path src/normal_forms/Cargo.toml --offline"
+last_test_release_command: "cargo test --manifest-path src/normal_forms/Cargo.toml --offline --release"
+last_clippy_command: "cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets -- -D warnings"
+last_test_counts: "22 passed (4 cochain_bqnf_tests, 5 cochain_switching_hodge_tests, 8 contracts_tests, 5 relational_tests); 0 failed"
 legacy_rust_sources:
   - code/rust/checks/normal_forms
   - code/rust/checks/checks_g03
@@ -13,115 +19,125 @@ legacy_rust_sources:
 claims:
   - claim_id: NF-01
     existing_rust_files:
+      - src/normal_forms/src/lib.rs
+      - src/normal_forms/src/contracts/mod.rs
       - code/rust/core/contracts/normal_forms.rs
-    target_src_module: src/normal_forms/contracts/
-    planned_tests:
-      - authority_effect_none_refuses_promotion
+    target_src_module: src/normal_forms/src/contracts/mod.rs
+    implemented_tests:
+      - src/normal_forms/tests/contracts_tests.rs::crate_constants_enforce_no_authority
+      - src/normal_forms/tests/contracts_tests.rs::authority_effect_strict_deserialization_refuses_escalation
+      - src/normal_forms/tests/contracts_tests.rs::authority_escalation_and_category_confusion_are_refused
 
   - claim_id: NF-02
     existing_rust_files:
+      - src/normal_forms/src/contracts/mod.rs
       - code/rust/checks/normal_forms/domain/nf_domain_index.rs
-      - code/rust/checks/normal_forms/contracts/catalog.rs
-    target_src_module: src/normal_forms/contracts/
-    planned_tests:
-      - true_nf_vs_extended_form_demarcation_11_vs_101
+    target_src_module: src/normal_forms/src/contracts/mod.rs
+    implemented_tests:
+      - src/normal_forms/tests/contracts_tests.rs::authority_escalation_and_category_confusion_are_refused
+      - src/normal_forms/tests/contracts_tests.rs::live_corpus_audit_matches_112_ids_and_11_true_nfs
 
   - claim_id: NF-03
     existing_rust_files:
+      - src/normal_forms/src/relational/schema.rs
       - code/rust/checks/normal_forms/domain/relational.rs
       - code/rust/checks/normal_forms/domain/relational_advanced.rs
-    target_src_module: src/normal_forms/relational/
-    planned_tests:
-      - bcnf_implies_3nf_on_fd_lists
-      - student_course_instructor_3nf_not_bcnf
+    target_src_module: src/normal_forms/src/relational/schema.rs
+    implemented_tests:
+      - src/normal_forms/tests/relational_tests.rs::student_course_instructor_3nf_true_bcnf_false
+      - src/normal_forms/tests/relational_tests.rs::nf1_nf2_nf3_bcnf_eknf_4nf_5nf_negative_controls
 
   - claim_id: NF-04
     existing_rust_files:
+      - src/normal_forms/src/relational/chase.rs
       - code/rust/checks/normal_forms/domain/relational_advanced.rs
-    target_src_module: src/normal_forms/relational/chase.rs
-    planned_tests:
-      - chase_confluence_under_permuted_fds_and_jds
+    target_src_module: src/normal_forms/src/relational/chase.rs
+    implemented_tests:
+      - src/normal_forms/tests/relational_tests.rs::minimal_cover_and_chase_confluence_with_early_exit_false
 
   - claim_id: NF-05
     existing_rust_files:
+      - src/normal_forms/src/relational/six_nf.rs
       - code/rust/checks/normal_forms/domain/relational.rs
-    target_src_module: src/normal_forms/relational/six_nf.rs
-    planned_tests:
-      - six_nf_rejects_missing_heading_coverage
-      - six_nf_maximal_proper_projection_witness
+    target_src_module: src/normal_forms/src/relational/six_nf.rs
+    implemented_tests:
+      - src/normal_forms/tests/relational_tests.rs::six_nf_heading_mismatch_maximal_proper_and_subsingleton_boundary
 
   - claim_id: NF-06
-    existing_rust_files: []
-    target_src_module: src/normal_forms/relational/six_nf.rs
-    planned_tests:
-      - subsingleton_domain_not_six_nf
+    existing_rust_files:
+      - src/normal_forms/src/relational/six_nf.rs
+    target_src_module: src/normal_forms/src/relational/six_nf.rs
+    implemented_tests:
+      - src/normal_forms/tests/relational_tests.rs::six_nf_heading_mismatch_maximal_proper_and_subsingleton_boundary
 
   - claim_id: NF-07
     existing_rust_files:
+      - src/normal_forms/src/relational/decomposition.rs
       - code/rust/checks/normal_forms/domain/relational_extensions.rs
       - atlas/ANA-005-SMPLX/000_simplex_autop/code/auto_p/compiler/sql_normal_form.rs
-    target_src_module: src/normal_forms/relational/decomposition.rs
-    planned_tests:
-      - heath_lossless_split_and_lossy_join_rejection
-      - fagin_mvd_split_4nf_witness
+    target_src_module: src/normal_forms/src/relational/decomposition.rs
+    implemented_tests:
+      - src/normal_forms/tests/relational_tests.rs::lossy_join_rejected_and_heath_fagin_splits_reconstruct_losslessly
+      - src/normal_forms/tests/relational_tests.rs::student_course_instructor_3nf_true_bcnf_false
 
   - claim_id: NF-08
     existing_rust_files:
+      - src/normal_forms/src/cochain/bqnf_slice.rs
       - code/rust/checks/checks_g03/bqnf_slice.rs
-    target_src_module: src/normal_forms/cochain/bqnf_slice.rs
-    planned_tests:
-      - bqnf_coboundary_residual_zero_and_cycle_obstruction
-      - bqnf_declared_face_mismatch_refuses
+    target_src_module: src/normal_forms/src/cochain/bqnf_slice.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_bqnf_tests.rs::bqnf_slice_exactness_nilpotence_and_overflow_refusal
 
   - claim_id: NF-09
     existing_rust_files:
+      - src/normal_forms/src/cochain/bqnf_slice.rs
       - code/rust/checks/checks_g03/bqnf_slice.rs
-      - code/rust/checks/normal_forms/cochain/bqnf_repair.rs
-    target_src_module: src/normal_forms/cochain/bqnf_repair.rs
-    planned_tests:
-      - scalar_mean_insufficiency_and_sum_count_extension
-      - balanced_defect_nonzero_potential_witness
+    target_src_module: src/normal_forms/src/cochain/bqnf_slice.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_bqnf_tests.rs::group_sum_and_scalar_mean_insufficiency_and_balanced_defect
 
   - claim_id: NF-10
     existing_rust_files:
+      - src/normal_forms/src/cochain/bqnf_extrema.rs
       - code/rust/checks/normal_forms/cochain/bqnf_extrema.rs
-      - code/rust/checks/normal_forms/cochain/bqnf_validator.rs
-    target_src_module: src/normal_forms/cochain/bqnf_extrema.rs
-    planned_tests:
-      - scalar_max_deletion_obstruction_and_2cochain_witness
+    target_src_module: src/normal_forms/src/cochain/bqnf_extrema.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_bqnf_tests.rs::extrema_cochain_quantile_and_sign_packet_routing
 
   - claim_id: NF-11
     existing_rust_files:
+      - src/normal_forms/src/cochain/bqnf_extrema.rs
       - code/rust/checks/normal_forms/tests/cochain_quantile_boundaries.rs
-    target_src_module: src/normal_forms/cochain/quantile_sketch.rs
-    planned_tests:
-      - quantile_tolerance_boundary_and_empty_recompute
+    target_src_module: src/normal_forms/src/cochain/bqnf_extrema.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_bqnf_tests.rs::extrema_cochain_quantile_and_sign_packet_routing
 
   - claim_id: NF-12
     existing_rust_files:
+      - src/normal_forms/src/cochain/exactness.rs
       - code/rust/checks/checks_g03/bqnf_exactness.rs
-    target_src_module: src/normal_forms/cochain/exactness.rs
-    planned_tests:
-      - multigraph_potential_and_nonzero_cycle_witness
-      - checked_i64_overflow_refuses
+    target_src_module: src/normal_forms/src/cochain/exactness.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_bqnf_tests.rs::multigraph_exactness_covers_five_fixtures_parallel_loops_and_overflow
 
   - claim_id: NF-13
     existing_rust_files:
+      - src/normal_forms/src/cochain/sign_packet.rs
       - code/rust/checks/normal_forms/cochain/bqnf_fsign.rs
-    target_src_module: src/normal_forms/cochain/sign_packet.rs
-    planned_tests:
-      - sign_packet_five_way_exhaustive_routing
+    target_src_module: src/normal_forms/src/cochain/sign_packet.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_bqnf_tests.rs::extrema_cochain_quantile_and_sign_packet_routing
 
   - claim_id: NF-14
     existing_rust_files:
       - code/rust/checks/normal_forms/cochain/sales_cochain.rs
-    target_src_module: src/normal_forms/cochain/
+    target_src_module: src/normal_forms/src/cochain/
     planned_tests:
       - bqnf_cdc_watermark_missing_before_image_refuses
 
   - claim_id: NF-15
     existing_rust_files: []
-    target_src_module: src/normal_forms/domain/hitting_profile.rs
+    target_src_module: src/normal_forms/src/domain/hitting_profile.rs
     planned_tests:
       - hitting_profile_saturation_idempotence
 
@@ -131,81 +147,96 @@ claims:
       - code/rust/checks/normal_forms/ir/lowering.rs
       - code/rust/checks/normal_forms/ir/subsumption.rs
       - code/rust/checks/normal_forms/ir/wiring.rs
-    target_src_module: src/normal_forms/ir/
+    target_src_module: src/normal_forms/src/ir/
     planned_tests:
       - finite_kernel_refinement_decoder_roundtrip
 
   - claim_id: NF-17
     existing_rust_files:
       - code/rust/checks/normal_forms/cochain/sn_forms.rs
-    target_src_module: src/normal_forms/domain/freshness.rs
+    target_src_module: src/normal_forms/src/domain/freshness.rs
     planned_tests:
       - freshness_scope_firewall_and_missing_lag_invalidation
 
   - claim_id: NF-18
     existing_rust_files:
       - code/rust/checks/normal_forms/domain/reconciliation.rs
-    target_src_module: src/normal_forms/domain/epistemic_quotient.rs
+    target_src_module: src/normal_forms/src/domain/epistemic_quotient.rs
     planned_tests:
       - eqnf_linear_kernel_perturbation_invariance
 
   - claim_id: NF-19
     existing_rust_files:
       - code/rust/checks/normal_forms/cochain/sn_dispatch.rs
-    target_src_module: src/normal_forms/domain/passage.rs
+    target_src_module: src/normal_forms/src/domain/passage.rs
     planned_tests:
       - unlicensed_extension_proposal_does_not_execute
 
   - claim_id: NF-20
-    existing_rust_files: []
-    target_src_module: src/normal_forms/cochain/triangle_gauge.rs
-    planned_tests:
-      - odd_triangle_switching_obstruction
+    existing_rust_files:
+      - src/normal_forms/src/cochain/switching.rs
+    target_src_module: src/normal_forms/src/cochain/switching.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::integral_cochain_gauge_laws_and_overflow_refusal
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::triangle_signs_exhaustive_soundness_idempotence_and_completeness
 
   - claim_id: NF-21
-    existing_rust_files: []
-    target_src_module: src/normal_forms/cochain/switching.rs
-    planned_tests:
-      - forest_switching_t1_to_t5_and_chord_count
+    existing_rust_files:
+      - src/normal_forms/src/cochain/switching.rs
+    target_src_module: src/normal_forms/src/cochain/switching.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::spanning_forest_switching_t1_to_t5_and_invalid_forest_refusals
 
   - claim_id: NF-22
     existing_rust_files:
+      - src/normal_forms/src/cochain/hodge_zfnf.rs
       - code/rust/checks/normal_forms/domain/topology.rs
       - atlas/ANA-000-ALEPH/code/rust/src/smith_normal_form.rs
-    target_src_module: src/normal_forms/cochain/hodge.rs
-    planned_tests:
-      - c4_coboundary_harmonic_orthogonality
-      - smith_normal_form_integer_exactness
+    target_src_module: src/normal_forms/src/cochain/hodge_zfnf.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::c4_orthogonality_and_exact_rat_domain_consistency
 
   - claim_id: NF-23
     existing_rust_files:
+      - src/normal_forms/src/cochain/switching.rs
       - code/rust/checks/normal_forms/domain/quantum_forms.rs
-    target_src_module: src/normal_forms/cochain/sign_switching.rs
-    planned_tests:
-      - bssnf_edge_elimination_and_micnf_pair_cancellation
+    target_src_module: src/normal_forms/src/cochain/switching.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::bssnf_and_micnf_exact_cancellation_and_refusals
 
   - claim_id: NF-24
     existing_rust_files:
+      - src/normal_forms/src/cochain/hodge_zfnf.rs
       - code/rust/checks/normal_forms/domain/scalar.rs
-    target_src_module: src/normal_forms/domain/rational.rs
-    planned_tests:
-      - zfnf_exact_rational_no_float_and_positive_gap_escalates
+    target_src_module: src/normal_forms/src/cochain/hodge_zfnf.rs
+    implemented_tests:
+      - src/normal_forms/tests/cochain_switching_hodge_tests.rs::c4_orthogonality_and_exact_rat_domain_consistency
 
   - claim_id: NF-25
     existing_rust_files:
+      - src/normal_forms/src/contracts/mod.rs
       - code/rust/core/contracts/normal_forms.rs
       - code/rust/checks/normal_forms/contracts/validate_v0.rs
       - code/rust/checks/normal_forms/contracts/validate_v1.rs
       - code/rust/checks/normal_forms/contracts/schema_totality.rs
-    target_src_module: src/normal_forms/contracts/
-    planned_tests:
-      - quadrilateral_contract_schema_validation
-      - yaml_json_roundtrip_and_authority_effect_none
+    target_src_module: src/normal_forms/src/contracts/mod.rs
+    implemented_tests:
+      - src/normal_forms/tests/contracts_tests.rs::all_16_canonical_terminals_roundtrip_and_unknown_refused
+      - src/normal_forms/tests/contracts_tests.rs::stem_parser_accepts_three_part_nf_and_rejects_malformed
+      - src/normal_forms/tests/contracts_tests.rs::wire_format_roundtrip_matches_legacy_contract_aliases
+      - src/normal_forms/tests/contracts_tests.rs::boundary_record_enforces_capacity_and_non_empty_invariants
+      - src/normal_forms/tests/contracts_tests.rs::live_corpus_audit_matches_112_ids_and_11_true_nfs
 
   - claim_id: NF-26
     existing_rust_files:
       - code/rust/checks/normal_forms/composition/ledger.rs
-    target_src_module: src/normal_forms/composition/
+    target_src_module: src/normal_forms/src/composition/
     planned_tests:
       - loss_ledger_digest_tampering_refuses
 
+  - claim_id: NF-27
+    existing_rust_files:
+      - src/normal_forms/src/relational/schema.rs
+    target_src_module: src/normal_forms/src/relational/
+    implemented_tests:
+      - src/normal_forms/tests/relational_tests.rs::nf1_nf2_nf3_bcnf_eknf_4nf_5nf_negative_controls

@@ -531,6 +531,13 @@ fn collect_json_files(dir: &Path, out: &mut Vec<PathBuf>) -> Result<(), Contract
             }
             collect_json_files(&path, out)?;
         } else if path.extension().and_then(|s| s.to_str()) == Some("json") {
+            let fname = name.to_str().unwrap_or_default();
+            if matches!(
+                fname,
+                "index.json" | "MANIFEST.json" | "nf_domain_index.json" | "packaged_demo_catalog.json"
+            ) {
+                continue;
+            }
             out.push(path);
         }
     }
