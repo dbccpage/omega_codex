@@ -24,6 +24,6 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Implementation or open obligation:** An unbounded result needs an additional argument beyond increasing the tested bound.
 
-See the [current Genesis account](primitives__genesis.md), [all-source crosswalk](primitives__source_crosswalk.md), [selected families](primitives__primitives__README.md) and [source-adapter history](primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension).
+See the current Genesis account (`primitives__genesis.md`, historical path, not in current tree), all-source crosswalk (`primitives__source_crosswalk.md`, historical path, not in current tree), selected families (`primitives__primitives__README.md`, historical path, not in current tree) and source-adapter history (`primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension`, historical path, not in current tree).
 
-![Bounded search outcomes](primitives___images__genesis_14_search_exhaustion_gate.svg)
+![Bounded search outcomes](../../images/gen/genesis_14_search_exhaustion_gate.svg)

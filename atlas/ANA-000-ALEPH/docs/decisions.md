@@ -8,10 +8,10 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 - **Evidence:** On the 58-declaration `Aleph.«0.0.0.0.3.Obstruction»` export, median full subprocess round-trip is **30.940 ms** vs **20.229 ms** internal Rust (~10.7 ms spawn + JSON IPC overhead) and **455.871 ms** combined Python (`14.7x` end-to-end speedup). Zero C-ABI coupling across Python `3.14.2` vs documented `3.12`. Crash/OOM isolation comes free.
 - **Revisit trigger:** M09 profiling showing subprocess spawn/framing overhead exceeds 10% of wall time on batched C03/C04 workloads.
 
-## D002 — Extend `src/alephir`; keep `code/rust/checks/normal_forms` separate
+## D002 — Extend `src/alephir`; keep `code/rust/checks/normal_forms` (historical path, retired/not in current tree) separate
 
 - **Decision:** Grow `src/alephir` (`aleph-ir`) as the single Aleph IR computational engine. Do not create a parallel crate.
-- **Context:** `code/rust/checks/normal_forms` is a separate Rust port of the `simplex-normal-forms` (`smplx.nf.contract.v0`) contract checker reading `dag/derivations/10_snf_retirement/contracts_json/` (present on disk). It validates YAML/JSON normal-form contracts, cochain/BQNF rules, and `NFKernelSpec` — not Lean `ExportIR` expression DAGs.
+- **Context:** `code/rust/checks/normal_forms` (historical path, retired/not in current tree) is a separate Rust port of the `simplex-normal-forms` (`smplx.nf.contract.v0`) contract checker reading `dag/derivations/10_snf_retirement/contracts_json/` (present on disk). It validates YAML/JSON normal-form contracts, cochain/BQNF rules, and `NFKernelSpec` — not Lean `ExportIR` expression DAGs.
 - **Follow-up:** Keep a thin contract bridge (as proposed in `aleph_ir_004_implementation_roadmap.md` Slice 5) rather than merging the two crates prematurely.
 
 ## D003 — Separate `MathematicalOutcome<T>` from `EngineError`
@@ -42,7 +42,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 ## D006 — Lean toolchain drift (`4.33.0` vs `4.34.1` vs `4.35.0`)
 
 - **Observation:**
-  - Root `lean-toolchain`, `fm/lean/lean-toolchain`, `ANA-000-ALEPH/lean4/lean-toolchain`, and `production.py:TOOLCHAIN` pin **`4.33.0`**.
+  - Root `lean-toolchain`, `fm/lean/lean-toolchain`, `ANA-000-ALEPH/lean4/lean-toolchain` (historical path, retired 2026-12-27; canonical target: `fm/lean/lean-toolchain`), and `production.py:TOOLCHAIN` pin **`4.33.0`** (updated to `v4.35.0` in `fm/lean/lean-toolchain`).
   - `fm/lean/Math/lean-toolchain` pins **`4.34.1`**.
   - `verify.py` (`DEFAULT_LEAN` POSIX path, `TOOLCHAIN_LABEL = "toolchain-upgraded"`), `ExportIR.lean` header comment, `evaluate.py:DEFAULT_TOOLCHAIN`, `reproduction_manifest.json`, and 3 tests (`test_evaluate_adversarial.py:281`, `test_verify_obstruction_refine.py:86`, `test_schemas_e2e.py:323`) hardcode **`4.35.0`**.
 - **Defect:** `verify.py` appends `[toolchain-upgraded]` even when running Lean `4.33.0`!
@@ -56,7 +56,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 ## D008 — Receipt digest mismatch & stale paths & duplicate Lean owner
 
 - **Receipt mismatch:** `ExportIR.lean` emits `artifact_digest` using `fnv-1a-64` (`artifact_digest_alg: "fnv-1a-64"`), whereas `aleph_ir/export_receipt.py` computes `sha256` with no algorithm field. Must standardize (prefer `sha256` on Rust ingest or explicit tagged digest) before M02.
-- **Stale paths:** `ComponentBoundary.lean` is at `atlas/ANA-000-ALEPH/lean4/ComponentBoundary.lean` (not `ANA-667-ALEPH-IR` as cited in `component_boundary.py:8`, `README.md:161`, and previously `src/alephir/src/lib.rs:8`). Repo-root `normal_forms/` no longer exists; YAML contracts now appear under `ANA-001-SN/normal_forms/` and `ANA-004-WDP/normal_forms/` while Rust reads `dag/derivations/10_snf_retirement/contracts_json/`.
+- **Stale paths (historical 2026-12-25 note; retired 2026-12-27):** `ComponentBoundary.lean` was at `atlas/ANA-000-ALEPH/lean4/ComponentBoundary.lean` (historical path, retired 2026-12-27; canonical target: `fm/lean/Aleph/Core/1.3.ComponentBoundary.lean`, as cited in `src/alephir/src/domain/component_boundary.rs`). Repo-root `normal_forms/` no longer exists; YAML contracts now appear under `ANA-001-SN/normal_forms/` and `ANA-004-WDP/normal_forms/` while Rust reads `dag/derivations/10_snf_retirement/contracts_json/`.
 - **Duplicate Lean owner:** `AlephCore/DifferentialAudit/FutureKernel.lean` (2,190 lines) remains present even though `AlephCore/Future.lean` (2,774 lines) states the staging file is deleted once landed. Do not delete without Jeremy's explicit instruction.
 
 ## D009 — Open decisions requiring Jeremy & ChatGPT approval

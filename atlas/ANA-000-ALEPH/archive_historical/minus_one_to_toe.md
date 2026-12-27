@@ -1,3 +1,5 @@
+> **Historical Archive Notice (`AuthorityEffect: None`, preserved verbatim as historical source):** This document is an archived pre-consolidation Lean 4 draft (`dbccpage/omega_codex 62ffb7738c6aba56a12df6ef33000fb9eb080625`). Viable non-duplicate modules were consolidated into `fm/lean/Aleph/Core/4.0.ConstructiveSynthesis.lean` and `fm/lean/Aleph/Core/HistoricalMinusOne.lean`; lines 2234–5544 of the historical `MinusOneToToe.lean` staging file (retired 2026-12-27) are recorded `HISTORICAL_UNCOMPILABLE` on Lean `v4.35.0`.
+
 ```lean
 import Init
 

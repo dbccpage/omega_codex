@@ -33,7 +33,7 @@ Source repositories. Facts from the Library file `repo_catalog_README_START_HERE
 | PFP | `proposal_fidelity_protocol_pfp`, pin 8050c66; about 2% is mathematics | Same waves as LGGR |
 | CW | cognitive warfare, actors, institutions and the limits of superintelligence, pin 15df75f | Same waves as LGGR |
 | PFP-Rust | the Rust part of PFP | Reviewed, not integrated |
-| TFQM | `theory_of_finite_quantum_mechanics`, `dag/` and `code/` only, pin 127b151 | Reviewed, not integrated |
+| TFQM | `theory_of_finite_quantum_mechanics`, `dag/` and `code/` only, pin 127b151 | Reviewed, not integrated *(historical path, retired/not in current tree)* |
 
 Timeline. Dates and PR numbers are from `git log` and the reports; ranges are as each report states them.
 
@@ -110,5 +110,5 @@ Pick one row of the wave 3 slice table. Find its module and its DER node in `dag
 - [Computation wave report](../../../../dag/derivations/integration/computation_2026-11-11/REPORT.md)
 - [Finite to continuum report](../../../../dag/derivations/08_finite_to_continuum/integration_2026-11-11/REPORT.md)
 - [Source relevance audit status](../../../../dag/derivations/integration/source_relevance_audit_2026_11_09/REVIEW_STATUS_2026_11_10.md)
-- [DER-20 migration record](../../../../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md)
+- DER-20 migration record (`../../../../dag/derivations/01_pregenesis/der_20_seed_audit/migration.md`, historical path, not in current tree)
 - In the project Library, not yet in the repository: `repo_catalog_README_START_HERE.md`, `integration_tfqm_pfprust_PLAN.md`, `TFQM_intake_report.md`, `three_action_principles_README.md`

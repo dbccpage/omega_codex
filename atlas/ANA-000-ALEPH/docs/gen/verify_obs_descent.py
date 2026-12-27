@@ -42,8 +42,8 @@ INTERPRETER_MODULES = ("InterpreterBoundary", "LocalStrategy", "G1Class")
 BOUNDARY_MODULES = ("LadderGeneral", "BoundaryCancellation", "RenamingStructure", "WeightProfile")
 WINDOW_MODULES = ("Quot", "Pigeonhole", "CapacityBound", "ObserverInventory")
 SUPPLY_DEPENDENCIES = {
-    "EschatonFrozenMention": ("Derivation.Mention", "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"),
-    "EschatonFrozenTraceAlgebra": ("Derivation.TraceAlgebra", "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"),
+    "EschatonFrozenMention": ("Derivation.Mention", "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"),  # historical 19L57G1 snapshot path
+    "EschatonFrozenTraceAlgebra": ("Derivation.TraceAlgebra", "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"),  # historical 19L57G1 snapshot path
 }
 NATIVE_SOURCES = {
     "fm/lean/OmegaCodexEschaton/Observation.lean",
@@ -181,7 +181,7 @@ if __name__ == "__main__":
                         if lib in tuple("EschatonFrozen" + m for m in WINDOW_MODULES + BOUNDARY_MODULES + INTERPRETER_MODULES) + (
                                    "EschatonFrozenSeparationCapacity", "EschatonFrozenNoOutsideFidelity",
                                    "EschatonFrozenFidelityGenerator", "EschatonFrozenMinimalityF", "EschatonFrozenHorizon"):
-                            source_dir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+                            source_dir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"  # historical 19L57G1 snapshot path
                         if lib in SUPPLY_DEPENDENCIES:
                             source_dir = SUPPLY_DEPENDENCIES[lib][1]
                         expected.append({"name": lib, "srcDir": source_dir, "roots": [root]})

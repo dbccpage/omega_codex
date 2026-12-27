@@ -29,17 +29,17 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 00: the base seed, two terms and `arb`](../_images/genesis_ongoing_00_primordial_seed.svg)
+![Level 00: the base seed, two terms and `arb`](../../images/gen/genesis_ongoing_00_primordial_seed.svg)
 
 The drawing `genesis_ongoing_00_primordial_seed.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
-The base manuscript is derivation 1, [`paper/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md). The seed gives terms written with letters, an assertion `xry`, `arb` asserted, no `xrx`, and four changes: identify two terms, remove an assertion, add a term, add an assertion.
+The base manuscript is derivation 1, `paper/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree). The seed gives terms written with letters, an assertion `xry`, `arb` asserted, no `xrx`, and four changes: identify two terms, remove an assertion, add a term, add an assertion.
 
-`code/xry/state.py` builds what is given with `given(bra, sameness)`. Terms are `a` written 0 and `b` written 1. `arb` is asserted. `bra` is asserted only when the caller passes `bra=True`. `GIVEN_TERMS` is 2 and `GIVEN_ASSERTIONS` is 1.
+`code/xry/state.py` (historical path, retired/not in current tree) builds what is given with `given(bra, sameness)`. Terms are `a` written 0 and `b` written 1. `arb` is asserted. `bra` is asserted only when the caller passes `bra=True`. `GIVEN_TERMS` is 2 and `GIVEN_ASSERTIONS` is 1.
 
-Lean `given_distinct` and `two_states_on_given_terms` are in `lean4/H3V7N5QF/Basic.lean`. Claim ledger rows D1 and D2 record that `a` and `b` are two terms, and that on those terms exactly two legal states contain `arb`.
+Lean `given_distinct` and `two_states_on_given_terms` are in `lean4/H3V7N5QF/Basic.lean` (historical path, retired/not in current tree). Claim ledger rows D1 and D2 record that `a` and `b` are two terms, and that on those terms exactly two legal states contain `arb`.
 
 N1 and N2 record that `bra` is neither derived nor refuted. N5 records that a statement about the asserting which holds in one finite legal state and fails in another does not follow.
 
@@ -55,11 +55,11 @@ The working research notes record the textual decisions and mathematical propert
 
 ## Files
 
-- [`paper/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/claim_ledger.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/notes.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/identification_only.py`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`code/xry/state.py`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/H3V7N5QF/Basic.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`prompt/seed_prompt.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `paper/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/claim_ledger.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/notes.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/identification_only.py` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `code/xry/state.py` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/H3V7N5QF/Basic.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `prompt/seed_prompt.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

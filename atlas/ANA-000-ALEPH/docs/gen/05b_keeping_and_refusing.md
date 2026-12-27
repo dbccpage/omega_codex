@@ -63,11 +63,11 @@ The pricing statements, with task, class and measure. Fixed problem: the task is
 - **Adaptive tree**: a plan that picks each next look from the last result.
 
 ## Where this lives
-- [fm/lean/RetentionAndRefusal.lean](../../../../lean4/RetentionAndRefusal.lean)
-- [fm/lean/Studies/AdmissionReplay.lean](../../../../lean4/AdmissionReplay.lean)
-- [fm/lean/Studies/AdmissionAcyclicity.lean](../../../../lean4/AdmissionAcyclicity.lean)
+- `fm/lean/RetentionAndRefusal.lean` (historical path, retired/not in current tree)
+- `fm/lean/Studies/AdmissionReplay.lean` (historical path, retired/not in current tree)
+- `fm/lean/Studies/AdmissionAcyclicity.lean` (historical path, retired/not in current tree)
 - [dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md](../../../../dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md)
 - [dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md](../../../../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md)
-- [fm/lean/Math/InformationTheory/PricedObservation.lean](../../../../lean4/PricedObservation.lean)
-- [fm/lean/Studies/InternalMetatheory.lean](../../../../lean4/InternalMetatheory.lean) (strict-measure no-return; guard regressions)
+- `fm/lean/Math/InformationTheory/PricedObservation.lean` (historical path, retired/not in current tree)
+- `fm/lean/Studies/InternalMetatheory.lean` (historical path, retired/not in current tree) (strict-measure no-return; guard regressions)
 - [dag/derivation_dag.json](../../../../dag/derivation_dag.json) (DER-09 to DER-12, DER-33, DER-93, OWE-12)

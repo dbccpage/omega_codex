@@ -13,6 +13,7 @@
 //! Usage: aleph-ir-subst-verify --archive A.json --reference R.jsonl
 //! Prints one JSON report object on stdout; exit 0 iff `ok`.
 
+use aleph_ir::outcome::EngineError;
 use serde_json::{Map, Value};
 use std::collections::BTreeMap;
 use std::env;
@@ -79,12 +80,12 @@ fn hole_order(template: &Value, order: &mut Vec<String>) {
 
 /// Substitute at child positions (and the root); metadata positions
 /// are copied verbatim even when hole-shaped.
-fn substitute(node: &Value, theta: &BTreeMap<String, Value>) -> Result<Value, String> {
+fn substitute(node: &Value, theta: &BTreeMap<String, Value>) -> Result<Value, EngineError> {
     if let Some(name) = is_hole(node) {
         return theta
             .get(name)
             .cloned()
-            .ok_or_else(|| format!("unknown hole {name}"));
+            .ok_or_else(|| EngineError::new("unknown-hole", format!("unknown hole {name}")));
     }
     let arr = match node.as_array() {
         Some(a) if !a.is_empty() => a,
@@ -114,27 +115,42 @@ fn decode_tree(
     encoded: &Value,
     rules: &[Value],
     budget: &mut u64,
-) -> Result<Value, String> {
-    let obj = encoded.as_object().ok_or("tree encoding shape")?;
-    if obj.len() == 1 && obj.contains_key("l") {
-        let tree = &obj["l"];
-        let cost = node_count(tree);
-        if cost > *budget {
-            return Err("expansion-budget".to_string());
+) -> Result<Value, EngineError> {
+    let obj = encoded
+        .as_object()
+        .ok_or_else(|| EngineError::new("tree encoding shape", ""))?;
+    if obj.len() == 1 {
+        if let Some(tree) = obj.get("l") {
+            let cost = node_count(tree);
+            if cost > *budget {
+                return Err(EngineError::new("expansion-budget", ""));
+            }
+            *budget -= cost;
+            return Ok(tree.clone());
         }
-        *budget -= cost;
-        return Ok(tree.clone());
     }
-    if obj.len() != 2 || !obj.contains_key("r") || !obj.contains_key("res") {
-        return Err("tree encoding shape".to_string());
+    if obj.len() != 2 {
+        return Err(EngineError::new("tree encoding shape", ""));
     }
-    let index = obj["r"].as_u64().ok_or("missing-rule")? as usize;
-    let template = rules.get(index).ok_or("missing-rule")?;
-    let residuals = obj["res"].as_array().ok_or("residual-count")?;
+    let Some(r_val) = obj.get("r") else {
+        return Err(EngineError::new("tree encoding shape", ""));
+    };
+    let Some(res_val) = obj.get("res") else {
+        return Err(EngineError::new("tree encoding shape", ""));
+    };
+    let index = r_val
+        .as_u64()
+        .ok_or_else(|| EngineError::new("missing-rule", ""))? as usize;
+    let template = rules
+        .get(index)
+        .ok_or_else(|| EngineError::new("missing-rule", ""))?;
+    let residuals = res_val
+        .as_array()
+        .ok_or_else(|| EngineError::new("residual-count", ""))?;
     let mut order = Vec::new();
     hole_order(template, &mut order);
     if residuals.len() != order.len() {
-        return Err("residual-count".to_string());
+        return Err(EngineError::new("residual-count", ""));
     }
     let theta: BTreeMap<String, Value> = order
         .into_iter()
@@ -143,46 +159,52 @@ fn decode_tree(
     let tree = substitute(template, &theta)?;
     let cost = node_count(&tree);
     if cost > *budget {
-        return Err("expansion-budget".to_string());
+        return Err(EngineError::new("expansion-budget", ""));
     }
     *budget -= cost;
     Ok(tree)
 }
 
-fn decode_records(archive: &Value) -> Result<Vec<Value>, String> {
-    let obj = archive.as_object().ok_or("archive shape")?;
+fn decode_records(archive: &Value) -> Result<Vec<Value>, EngineError> {
+    let obj = archive
+        .as_object()
+        .ok_or_else(|| EngineError::new("archive shape", ""))?;
     if obj.get("encoding").and_then(Value::as_str) != Some("subst") {
-        return Err("unknown encoding".to_string());
+        return Err(EngineError::new("unknown encoding", ""));
     }
     if obj.get("schema").and_then(Value::as_str) != Some("aleph_ir.subst-exp/v1") {
-        return Err("schema".to_string());
+        return Err(EngineError::new("schema", ""));
     }
     let rules = obj
         .get("rules")
         .and_then(Value::as_array)
-        .ok_or("archive shape")?;
+        .ok_or_else(|| EngineError::new("archive shape", ""))?;
     let declarations = obj
         .get("declarations")
         .and_then(Value::as_array)
-        .ok_or("archive shape")?;
+        .ok_or_else(|| EngineError::new("archive shape", ""))?;
     let declared = obj
         .get("declaration_count")
         .and_then(Value::as_u64)
-        .ok_or("count-mismatch")?;
+        .ok_or_else(|| EngineError::new("count-mismatch", ""))?;
     if declared as usize != declarations.len() {
-        return Err("count-mismatch".to_string());
+        return Err(EngineError::new("count-mismatch", ""));
     }
     let mut budget = NODE_BUDGET;
     let mut rows = Vec::with_capacity(declarations.len());
     for decl in declarations {
-        let decl = decl.as_object().ok_or("archive shape")?;
+        let decl = decl
+            .as_object()
+            .ok_or_else(|| EngineError::new("archive shape", ""))?;
         let mut row = Map::new();
         for (key, value) in decl {
             if key != "type" && key != "body" {
                 row.insert(key.clone(), value.clone());
             }
         }
-        let type_enc = decl.get("type").ok_or("archive shape")?;
+        let type_enc = decl
+            .get("type")
+            .ok_or_else(|| EngineError::new("archive shape", ""))?;
         row.insert(
             "type_tree".to_string(),
             decode_tree(type_enc, rules, &mut budget)?,
@@ -197,7 +219,7 @@ fn decode_records(archive: &Value) -> Result<Vec<Value>, String> {
                     decode_tree(body_enc, rules, &mut budget)?,
                 );
             }
-            None => return Err("archive shape".to_string()),
+            None => return Err(EngineError::new("archive shape", "")),
         }
         rows.push(Value::Object(row));
     }
@@ -264,7 +286,7 @@ fn run() -> (Value, bool) {
     }
     let decoded = match decode_records(&archive) {
         Ok(rows) => rows,
-        Err(code) => return fail(&code),
+        Err(err) => return fail(&err.code),
     };
     let mut mismatches = Vec::new();
     let mut field_mismatches: BTreeMap<String, u64> = BTreeMap::new();

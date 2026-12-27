@@ -10,13 +10,13 @@ There are 18 labels numbered 0 through 17. Each numbered context in the table as
 | 3 | 1, 5, 10, 14 | 8 | 6, 12, 15, 17 |
 | 4 | 2, 4, 10, 13 | | |
 
-Contexts 0 through 7 each contain one mark. Context 8 contains two (15 and 17). Could moving the marks fix it? Nine rows would need nine marks counted with repetitions. Every label appears twice, so every assignment gives an **even** total. This rules out a shared solution. Lean proves the stronger result allowing arbitrary natural-number weights on labels with each row sum one. Both this theorem and the eight-row control use `propext`. The coordinates, the table, and the rule that every occurrence of a label shares one value are terms you supplied. [Cabello proof](../../../../lean4/WitnessedDifference/CabelloParity.lean) · [Receipt](../../../../dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json)
+Contexts 0 through 7 each contain one mark. Context 8 contains two (15 and 17). Could moving the marks fix it? Nine rows would need nine marks counted with repetitions. Every label appears twice, so every assignment gives an **even** total. This rules out a shared solution. Lean proves the stronger result allowing arbitrary natural-number weights on labels with each row sum one. Both this theorem and the eight-row control use `propext`. The coordinates, the table, and the rule that every occurrence of a label shares one value are terms you supplied. Cabello proof (`../../../../lean4/WitnessedDifference/CabelloParity.lean`, historical path, not in current tree) · [Receipt](../../../../dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json)
 
 ### Two paths and three paths
 
 Give a path an integer amplitude a and read its weight as a². For two paths of amplitude 1, the individual weights sum to 2 while the combined weight is 4. Now use three paths of amplitude 1. Remove every pair contribution and restore each singleton. The residual is **9 − 4 − 4 − 4 + 1 + 1 + 1 = 0**.
 
-Lean proves the corresponding identity for every integer-valued form B additive in both arguments, with weight B(a,a). The two-path difference consists of the two cross terms. The three-path residual vanishes. The choice of a quadratic valuation is supplied. Another reading, a³, gives residual 6 on the same three unit amplitudes. Both general quadratic identities use `propext` and `Quot.sound`. [Interference proof](../../../../lean4/WitnessedDifference/Interference.lean) · [Receipt](../../../../dag/derivations/06_wdp/evidence/lean_receipts/wdp_interference_verification.json)
+Lean proves the corresponding identity for every integer-valued form B additive in both arguments, with weight B(a,a). The two-path difference consists of the two cross terms. The three-path residual vanishes. The choice of a quadratic valuation is supplied. Another reading, a³, gives residual 6 on the same three unit amplitudes. Both general quadratic identities use `propext` and `Quot.sound`. Interference proof (`../../../../lean4/WitnessedDifference/Interference.lean`, historical path, not in current tree) · [Receipt](../../../../dag/derivations/06_wdp/evidence/lean_receipts/wdp_interference_verification.json)
 
 ### What each archived fixture adds
 
@@ -33,7 +33,7 @@ Lean proves the corresponding identity for every integer-valued form B additive 
 | `p209d_nonclassical_horizons` | The fixture’s branch count is 1,024 at ten stages. A lower bound for all classical algorithms remains a different obligation. |
 | `qm_bridge` | The archive compares reversal-invariant readouts and separate versus shared choices in a parity example. Its readout and constraints are declared. |
 
-The source register gives a line anchor and pinned blob for every Lean file in these projects. The native finite-trace obstruction uses `propext` and `Quot.sound`. [Source register](primitives__omega_codex_eschaton__research_readings__s6_4.json) · [Finite trace proof](../../../../lean4/WitnessedDifference/FiniteCommutatorTrace.lean) · [Trace receipt](../../../../dag/derivations/integration/evidence/lean_receipts/wdp_finite_commutator_trace_verification.json)
+The source register gives a line anchor and pinned blob for every Lean file in these projects. The native finite-trace obstruction uses `propext` and `Quot.sound`. Source register (`primitives__omega_codex_eschaton__research_readings__s6_4.json`, historical path, not in current tree) · Finite trace proof (`../../../../lean4/WitnessedDifference/FiniteCommutatorTrace.lean`, historical path, not in current tree) · [Trace receipt](../../../../dag/derivations/integration/evidence/lean_receipts/wdp_finite_commutator_trace_verification.json)
 
 ```mermaid
 flowchart LR

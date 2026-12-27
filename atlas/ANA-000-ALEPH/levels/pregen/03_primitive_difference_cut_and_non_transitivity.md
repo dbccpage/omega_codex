@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false, "MD033": { "allowed_elements": ["details", "summary"] } } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Condensed audio discussions [`03`](../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost) and [`04`](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address); teaching exercises `07_swap_the_names.md`, `08_three_castles.md`, and `09_cross_off_a_box.md`; [`../../../../../fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean`](../../../../../fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean); [`../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean`](../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
+**Sources Integrated:** Condensed audio discussions `03` (`../docs/pre_genesis_sources_and_listed_history.md#54-track-03--irreflexivity-the-effectual-outside-and-choice-cost`, historical path, not in current tree) and `04` (`../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address`, historical path, not in current tree); teaching exercises `07_swap_the_names.md`, `08_three_castles.md`, and `09_cross_off_a_box.md`; `../../../../../fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean` (historical path, retired/not in current tree); `../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean` (historical path, retired/not in current tree); [`../lean4/PreGenesisOwe05Bridge.lean`](../../../../fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean).
 
 ---
 
@@ -11,15 +11,15 @@
 
 Once bare `<>` and bare `supply` produce zero internal separations ([Chapter 01](01_containerless_ground_and_grammar.md)), the `19L57G1` (`ream`) derivation investigates the weakest formal structure capable of witnessing two distinct endpoints inside the object language.
 
-In Audio Transcripts 03 (`lines 122–126`) and 04 (`line 176`), nine candidate readings for "primitive difference" are described as tested across a 72-cell matrix of Lean 4 checks and countermodels. In [`fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean`](../../../../../fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean) the candidate glossary (lines 26–34) indexes six core strata (`A1`, `A1i`, `A2`, `A3`, `A4`, `A5`). That file also contains `selfdiff_consistent`, `symm_selfdiff_consistent`, `meta_diff_without_assertion`, `no_witness_on_subsingleton`, and the `D2`/`S2` classifications named below. Its header says it restates `fm/lean/AnomalonCosmos/Genesis/PrimDiff.lean`, and that `fm/lean/AnomalonCosmos/Genesis/19L57G1/PrimDiff.lean` stated the same signatures for the declarations the two sources share:
+In Audio Transcripts 03 (`lines 122–126`) and 04 (`line 176`), nine candidate readings for "primitive difference" are described as tested across a 72-cell matrix of Lean 4 checks and countermodels. In `fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean` (historical path, retired/not in current tree) the candidate glossary (lines 26–34) indexes six core strata (`A1`, `A1i`, `A2`, `A3`, `A4`, `A5`). That file also contains `selfdiff_consistent`, `symm_selfdiff_consistent`, `meta_diff_without_assertion`, `no_witness_on_subsingleton`, and the `D2`/`S2` classifications named below. Its header says it restates `fm/lean/AnomalonCosmos/Genesis/PrimDiff.lean`, and that `fm/lean/AnomalonCosmos/Genesis/19L57G1/PrimDiff.lean` stated the same signatures for the declarations the two sources share:
 
 ### 1.1 Bare Witnessed Pair (`W` / `A1`) and Collapse Collisions
 
 Candidate `W` / `A1` asserts a binary relation pair ("`a` is related to `b`") with no protective law attached:
 
-- **`selfdiff_consistent` (verified in [`PrimDiff.lean`](../../../../../fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean)):** On the one-point carrier `Unit`, the relation `fun _ _ => True` satisfies `r () ()`. A bare assertion of difference is consistent with metatheoretic identity: the single point can carry both labels `a` and `b` and stand in self-difference.
+- **`selfdiff_consistent` (verified in `PrimDiff.lean` (`../../../../../fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean`, historical path, not in current tree)):** On the one-point carrier `Unit`, the relation `fun _ _ => True` satisfies `r () ()`. A bare assertion of difference is consistent with metatheoretic identity: the single point can carry both labels `a` and `b` and stand in self-difference.
 - **`symm_selfdiff_consistent` (verified in `PrimDiff.lean`):** Adding symmetry (`∀ x y, r x y → r y x`) does not prevent self-difference on `Unit`. Among `{no rule, symmetry, irreflexivity}`, only irreflexivity entails metatheoretic inequality (`irrefl_witness_ne`).
-- **Transcript-reported label `unit_bare`:** The condensed record of track 04 ([§5.5](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address)) refers to this one-point bare-assertion countermodel by the name `unit_bare`. That label is **transcript-reported** rather than a verified Lean theorem name in `PrimDiff.lean` (where the checked theorem is `selfdiff_consistent`).
+- **Transcript-reported label `unit_bare`:** The condensed record of track 04 (§5.5 (`../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address`, historical path, not in current tree)) refers to this one-point bare-assertion countermodel by the name `unit_bare`. That label is **transcript-reported** rather than a verified Lean theorem name in `PrimDiff.lean` (where the checked theorem is `selfdiff_consistent`).
 - **Logical-overwrite collapse collisions:** Transcript 04 illustrates how a pushforward map `c` tries to merge `a` and `b` onto a single output state. Rejecting the 3D "funnel" image as a spatial cheat, Transcript 04 frames a **collapse collision** as two conflicting assignments writing to the same target state: under bare `A1`, merging `a` and `b` succeeds without error, erasing the distinction.
 
 ### 1.2 Metatheoretic Inequality (`A3`) Without Internal Witness
@@ -27,14 +27,14 @@ Candidate `W` / `A1` asserts a binary relation pair ("`a` is related to `b`") wi
 Candidate `A3` places the distinction in the metatheory (`a ≠ b`, or non-factorization through `Unit`, checked by `factors_through_point_iff` in `PrimDiff.lean`):
 
 - **`meta_diff_without_assertion` (verified in `PrimDiff.lean`):** On `Bool`, the empty relation `fun _ _ => False` satisfies `false ≠ true` while `¬ r false true`. A difference known to the external reader (`a ≠ b`) is not automatically present inside the object language's relation.
-- **Transcript-reported label `bool_empty`:** The condensed record of track 04 ([§5.5](../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address)) calls this countermodel `bool_empty`. That label is **transcript-reported** rather than a verified Lean theorem name in `PrimDiff.lean` (where the checked theorem is `meta_diff_without_assertion`).
+- **Transcript-reported label `bool_empty`:** The condensed record of track 04 (§5.5 (`../docs/pre_genesis_sources_and_listed_history.md#55-track-04--containerless-difference-observation-and-boundary-address`, historical path, not in current tree)) calls this countermodel `bool_empty`. That label is **transcript-reported** rather than a verified Lean theorem name in `PrimDiff.lean` (where the checked theorem is `meta_diff_without_assertion`).
 
 ### 1.3 Pointed Witnessed Irreflexive Relation (`PDA` / `A1i`)
 
 To block collapse onto a single point, the system couples a witnessed pair with **irreflexivity** (`Irrefl r := ∀ x, ¬ r x x`):
 
 - **`no_witness_on_subsingleton` (verified in `PrimDiff.lean`):** If `Irrefl r` holds and `α` is a `Subsingleton` (at most one point), then `∀ a b : α, ¬ r a b`. A pointed witnessed irreflexive relation (`PDA`) cannot live on a one-point carrier; it requires at least two distinct elements (`irrefl_witness_ne`).
-- **Connection to [`PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean):** Given explicit caller `Terms` (`frame = markBytes`, `receiptScope = reportScope`, carrier `X`, total readout `report : X → Bool`, and `UniqueFibers report`), `inducedRel report` satisfies `Irrefl` (`inducedRel_irrefl`), giving a `beginningBill` model isomorphic in `PtdRel` to `oneOcc` and `d2` (`licensed_models_beginning_and_iso_oneOcc`). `dropping_unique_fibers_collapses_relation` is the constant-false report on `Bool`: it fails `UniqueFibers`, and `inducedRel` holds of no pair on that report. It does not say that every failure of `UniqueFibers` empties `inducedRel`. Raw `"<>"` bytes alone cannot inhabit `beginningBill` on `Unit` (`bytes_underdetermine_occurrence`). `OWE-05` stays `OPEN`. Closing it requires an explicitly licensed interpretation from the received inscription to the occurrence structure that preserves the required distinctions. A host-constructed `(X, report, UniqueFibers report)` does not discharge that obligation.
+- **Connection to [`PreGenesisOwe05Bridge.lean`](../../../../fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean):** Given explicit caller `Terms` (`frame = markBytes`, `receiptScope = reportScope`, carrier `X`, total readout `report : X → Bool`, and `UniqueFibers report`), `inducedRel report` satisfies `Irrefl` (`inducedRel_irrefl`), giving a `beginningBill` model isomorphic in `PtdRel` to `oneOcc` and `d2` (`licensed_models_beginning_and_iso_oneOcc`). `dropping_unique_fibers_collapses_relation` is the constant-false report on `Bool`: it fails `UniqueFibers`, and `inducedRel` holds of no pair on that report. It does not say that every failure of `UniqueFibers` empties `inducedRel`. Raw `"<>"` bytes alone cannot inhabit `beginningBill` on `Unit` (`bytes_underdetermine_occurrence`). `OWE-05` stays `OPEN`. Closing it requires an explicitly licensed interpretation from the received inscription to the occurrence structure that preserves the required distinctions. A host-constructed `(X, report, UniqueFibers report)` does not discharge that obligation.
 
 | Candidate / Structure | Rule Included | One-Point Carrier (`Unit`)? | Object-Language Witness? | Verified Lean Check (`PrimDiff.lean` / `PreGenesisOwe05Bridge.lean`) |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Once two distinct points (`false`, `true`) exist under `Irrefl`, `PrimDiff.lean`
 
 - **Collapse blindness to orientation:** At the collapse-collision level (`D2_S2_collapse_equiv` and `orientation_data_invisible_to_collapse` in `PrimDiff.lean`), `D2`, `D2rev`, and `S2` behave identically—a mapping colliding endpoints breaks them in the same way, leaving orientation invisible to collapse alone (Transcript 04).
 - **Observer anchoring breaks `S2` (`symmetric_no_equivariant_classifier`):** In `S2`, swapping `false` and `true` (`Bool.not`) is an automorphism (`swap_is_S2_automorphism`). In `PrimDiff.lean`, `symmetric_no_equivariant_classifier` checks that any classifier `f : Bool → Bool` invariant under the swap (`∀ x, f (Bool.not x) = f x`) must be constant (`f false = f true`). Anchoring an observer means selecting a perspective ("standing at one end to observe the other"), which breaks the `S2` swap symmetry into an oriented distinction (Transcript 04).
-- **Conceptual quarantine (Transcript 04):** Transcript 04 notes that the derivation prompt kept the generator under a strict blind quarantine—forbidding imports of named physics or topology frameworks during derivation and placing post-hoc structural comparisons in separate bridge notes (Transcript 04 cites a `bridge_provenance.md` note; in this cosmos archive, crosswalk provenance lives in [`../../ANA-003-GEN/docs/provenance_crosswalk.md`](../../ANA-003-GEN/docs/provenance_crosswalk.md)). Note that Transcript 04's informal remark suggesting that physics is "inevitable" is a spoken host commentary; the Lean modules check only finite relational theorems on declared `Terms`.
+- **Conceptual quarantine (Transcript 04):** Transcript 04 notes that the derivation prompt kept the generator under a strict blind quarantine—forbidding imports of named physics or topology frameworks during derivation and placing post-hoc structural comparisons in separate bridge notes (Transcript 04 cites a `bridge_provenance.md` note; in this cosmos archive, crosswalk provenance lives in `../../ANA-003-GEN/docs/provenance_crosswalk.md` (historical path, retired/not in current tree)). Note that Transcript 04's informal remark suggesting that physics is "inevitable" is a spoken host commentary; the Lean modules check only finite relational theorems on declared `Terms`.
 
 ### 2.2 Nested Boundaries, Addresses, and Unformulable Exterior
 
@@ -98,7 +98,7 @@ Both messages read A, A. The crease is still on your paper. Your partner’s cop
 
 The paper supplies two places you can point to. Unpointed writes `<>` for the distinction, with neither side first. The exercise gives no way to infer an order of events, who felt something, or whether any particular encounter occurred from that sign alone. If someone says only “I am,” which two experiences, if any, have they offered to compare?
 
-- **Lean 4 & paper references:** [`PrimitiveDifference.lean`](../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean) (`S2`, `counterpart`, `swap_preserves_relation`, `no_invariant_unary_separator`, `binary_difference_swap_invariant`) · [`ANA-003-GEN/paper.md`](../../ANA-003-GEN/paper.md) · [`../paper.md`](../paper.md)
+- **Lean 4 & paper references:** `PrimitiveDifference.lean` (`../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean`, historical path, not in current tree) (`S2`, `counterpart`, `swap_preserves_relation`, `no_invariant_unary_separator`, `binary_difference_swap_invariant`) · [`ANA-003-GEN/paper.md`](../../paper.md) · [`../paper.md`](../../paper.md)
 
 ---
 
@@ -132,7 +132,7 @@ Write the measured width on the sticker. The two 11 cm castles receive the same 
 
 </details>
 
-- **Related references:** [`ANA-003-GEN/paper.md`](../../ANA-003-GEN/paper.md) · [`ANA-000-PREGEN/paper_claim_ledger.md`](../paper_claim_ledger.md) (`ANA000-G3` queued band)
+- **Related references:** [`ANA-003-GEN/paper.md`](../../paper.md) · `ANA-000-PREGEN/paper_claim_ledger.md` (historical path, retired/not in current tree) (`ANA000-G3` queued band)
 
 ---
 
@@ -174,7 +174,7 @@ Only the third. The first supplies no reading. The second establishes a blank in
 
 </details>
 
-- **Related references:** [`ANA-003-GEN/paper.md`](../../ANA-003-GEN/paper.md) · [`../grammar/README.md`](../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md) (separating absent input, empty word, `<>`, and `{}`)
+- **Related references:** [`ANA-003-GEN/paper.md`](../../paper.md) · `../grammar/README.md` (`../../ANA-051-PFP-SYMGAME/rewriting/ANA-000-PREGEN_README.md`, historical path, not in current tree) (separating absent input, empty word, `<>`, and `{}`)
 
 ---
 

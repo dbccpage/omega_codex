@@ -27,13 +27,13 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 06: `Step2.toStep3`](../_images/genesis_ongoing_06_stage_embeddings.svg)
+![Level 06: `Step2.toStep3`](../../images/gen/genesis_ongoing_06_stage_embeddings.svg)
 
 The drawing `genesis_ongoing_06_stage_embeddings.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
-Derivation 2 keeps three kinds of change. Derivation 3 keeps two. `lean4/Third/Step.lean` states `theorem Step2.toStep3`: a `Step2` between states is a `Step3`. `Step2.toStep` sends that step on into a `Step` of the base.
+Derivation 2 keeps three kinds of change. Derivation 3 keeps two. `lean4/Third/Step.lean` (historical path, retired/not in current tree) states `theorem Step2.toStep3`: a `Step2` between states is a `Step3`. `Step2.toStep` sends that step on into a `Step` of the base.
 
 The review row for the third derivation calls `Step2.toStep3` an exact size increase on the checked finite sequences, and it says the map is a restriction.
 
@@ -48,9 +48,9 @@ The working notes trace the progression through the contraction family:
 
 ## Files
 
-- [`paper/second/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/third/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/second/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/third/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/Third/Step.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`meta/review/derivation_review.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `paper/second/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/third/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/second/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/third/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/Third/Step.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `meta/review/derivation_review.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

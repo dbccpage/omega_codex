@@ -12,7 +12,7 @@ If it did, then every power of two would divide 3m−1. The only integer divisib
 | A specified source X and a map from each x to a thread | You can ask whether any x accounts for a given thread. Onto-ness is an additional proposition. |
 | Ways to generate histories or compare nearby states | You can ask whether a thread is actually reachable, whether the readings converge, and in which topology. |
 
-The archived `coherent_process_limits` distinguishes compatible prefixes from the orbits of a particular finite controller. The `endogenous_continuum` project supplies an interval move graph, contraction rules and dual bounds for allowed paths. A finite check at every level, a compatible thread, a point in a specified carrier and a realized run each answer a different question. [Archive registers](primitives__omega_codex_eschaton__research_readings__s6_4.json)
+The archived `coherent_process_limits` distinguishes compatible prefixes from the orbits of a particular finite controller. The `endogenous_continuum` project supplies an interval move graph, contraction rules and dual bounds for allowed paths. A finite check at every level, a compatible thread, a point in a specified carrier and a realized run each answer a different question. Archive registers (`primitives__omega_codex_eschaton__research_readings__s6_4.json`, historical path, not in current tree)
 
 ### What Penrose’s crossover proposal supplies
 

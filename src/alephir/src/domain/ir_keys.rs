@@ -304,3 +304,4 @@ pub struct DeclarationDetail {
     pub record_json: String,
     pub verified_round_trip: bool,
 }
+

@@ -11,4 +11,4 @@ withdrawn. The transition engine is an illustrative state machine with supplied
 structures; it does not derive cosmological dynamics from primitive difference.
 
 The Lean core proves witnessed irreflexive endpoints distinct. It supplies no
-cosmological recovery theorem. See [the cleanup record](../../physics_claim_cleanup.md).
+cosmological recovery theorem. See [the cleanup record](../../../docs/physics_claim_cleanup.md).

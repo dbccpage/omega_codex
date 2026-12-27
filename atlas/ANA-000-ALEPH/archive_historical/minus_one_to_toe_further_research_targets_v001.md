@@ -1,5 +1,7 @@
 #Next Research Targets
 
+> **Historical Archive Notice (`AuthorityEffect: None`):** Archived pre-consolidation research targets (`dbccpage/omega_codex 62ffb7738c6aba56a12df6ef33000fb9eb080625`). Canonical Lean 4 modules now reside in `fm/lean/Aleph/Core/` (`atlas/ANA-000-ALEPH/{lean4,code}/` retired 2026-12-27).
+
 Ordered strictly by mathematical dependency and foundational value (maximum five):
 
 ## Target 1: 
@@ -4084,8 +4086,8 @@ end Target5QuantumBoundary
 
 Anchor all claims to the locally compiled Lean `4.33.0` (`import Init` only) baseline:
 
-* `atlas/ANA-000-ALEPH/lean4/AlephCore/0.0.MinusAlephCore.lean` — `exit 0`, zero errors, zero warnings, `15/15` `#print axioms` checks reporting `does not depend on any axioms`.
-* `atlas/ANA-000-ALEPH/lean4/AlephCore/4.0.ConstructiveSynthesis.lean` — `exit 0`, zero errors, zero warnings, `35/35` `#print axioms` checks reporting `does not depend on any axioms`.
+* `atlas/ANA-000-ALEPH/lean4/AlephCore/0.0.MinusAlephCore.lean` (historical path, retired 2026-12-27; canonical target: `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`) — `exit 0`, zero errors, zero warnings, `15/15` `#print axioms` checks reporting `does not depend on any axioms`.
+* `atlas/ANA-000-ALEPH/lean4/AlephCore/4.0.ConstructiveSynthesis.lean` (historical path, retired 2026-12-27; canonical target: `fm/lean/Aleph/Core/4.0.ConstructiveSynthesis.lean`) — `exit 0`, zero errors, zero warnings, `35/35` `#print axioms` checks reporting `does not depend on any axioms`.
 
 Carry forward these four standing audit rulings (do not re-litigate or silently violate them):
 

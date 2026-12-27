@@ -5,8 +5,8 @@ Can they be joined into one history?** Your Lean files teach how to test that
 move. Sometimes they supply a way to join the reports. Sometimes they give a
 specific difference that any such join would erase.
 
-[Try the examples](primitives__cosmology_try_it.html) · [Follow the dependency DAG](primitives__cosmology__dag.md) ·
-[Find the Lean sources](primitives__cosmology_source_review.md)
+[Try the examples](cosmology_try_it.html) · [Follow the dependency DAG](cosmology__dag.md) ·
+[Find the Lean sources](cosmology_source_review.md)
 
 Work through the three examples until you can give a counterexample to a claim
 of faithful reconstruction, predict when a loop of local translations glues, and
@@ -194,7 +194,7 @@ answers, or a demonstrated failure in the proposed transport or evidence. The
 Lean examples give the form of that challenge. The cosmological instance is
 still open. [Crossover and conserved mass][mp]
 
-Try the [scale slider](primitives__cosmology_try_it.html#scale-title) . Changing the factor from one
+Try the [scale slider](cosmology_try_it.html#scale-title) . Changing the factor from one
 to two leaves the null reading at zero and changes the clock displacement’s
 squared interval from one to four. The Lean result makes the dependence
 explicit. Within the class of rational binary quadratic forms, the two null
@@ -229,8 +229,8 @@ research tree also supplies the stopping points: idle histories, symmetry
 without a selector, an endpoint without its route, local transports without
 faithful global descent, and exact finite models with extra clock and
 calibration terms. These are the tests for a cosmology written without a
-narrator outside it. [Dependency DAG and open questions](primitives__cosmology__dag.md) ·
-[Source review and file index](primitives__cosmology_source_review.md)
+narrator outside it. [Dependency DAG and open questions](cosmology__dag.md) ·
+[Source review and file index](cosmology_source_review.md)
 
 [chat]: https://chatgpt.com/share/6b0936c9-afcc-83e8-9e88-55fe8b63ae0c
 [prim]: https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/PrimDiff.lean#L38-L86

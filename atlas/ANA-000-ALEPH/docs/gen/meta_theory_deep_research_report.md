@@ -16,7 +16,7 @@ reference.
 Claims attributed to 19L57G1 below cite repository paths at `b368f28c`.
 Citation tokens of the form `cite…` are carried over from the first
 edition's literature retrieval and were not re-verified for this edition.
-No file under `prompt/`, `paper/`, `code/derivation/`, `lean4/Derivation/`
+No file under `prompt/`, `paper/`, `code/derivation/` (historical path, retired/not in current tree), `lean4/Derivation/`
 or `artifacts/` is copied here.
 
 ## Executive summary
@@ -35,8 +35,8 @@ requirements. It defines observational identity behaviourally, through
 contexts and derivability. It enumerates minimal responses to failed
 separability, quotients them by an explicitly implemented isomorphism
 relation, and records the resulting branch structure with deterministic
-computational and Lean evidence (`code/derivation/model.py`,
-`code/derivation/observe.py`, `README.md`).
+computational and Lean evidence (`code/derivation/model.py` (historical path, retired/not in current tree),
+`code/derivation/observe.py` (historical path, retired/not in current tree), `README.md`).
 
 The central sealed result is still a **non-uniqueness/stopping result**, not
 an emergence-of-everything result.
@@ -241,7 +241,7 @@ corresponding operationally to:
 - uniformly derivable forms;
 - persistent pair-separation requirements.
 
-`code/derivation/model.py` explicitly classifies this as **metatheory
+`code/derivation/model.py` (historical path, retired/not in current tree) explicitly classifies this as **metatheory
 apparatus**. Presentation-token identity is visible to the metatheory but is
 not automatically exposed to the object language.
 
@@ -316,7 +316,7 @@ d_1\sim_R d_2
 \]
 
 Internal separability means that these profiles differ, and a separating
-context is an explicit witness to the difference (`code/derivation/observe.py`).
+context is an explicit witness to the difference (`code/derivation/observe.py` (historical path, retired/not in current tree)).
 
 This is conceptually close to observational equivalence in semantics,
 automata-theoretic distinguishability, and quotienting by a kernel relation.
@@ -324,7 +324,7 @@ It is intentionally narrower, though: the observation language is whatever
 contexts and derivability the current regime happens to possess, so a rich
 external difference can remain invisible internally.
 
-The sealed observer-descent development (`lean4/Derivation/ObsDescent.lean`)
+The sealed observer-descent development (`lean4/Derivation/ObsDescent.lean` (historical path, retired/not in current tree))
 advances this idea. The observational quotient identifies exactly the
 zero-related pairs. A view descends to the quotient exactly when it is
 constant on the corresponding classes, and the descent is then unique.
@@ -368,14 +368,14 @@ and
 with lexicographic comparison. The default search bound is two items and
 arity at most two. Pruning is justified by four lemmas (rule removal, datum
 irrelevance, form irrelevance, and mention), and a full bounded enumeration
-serves as a cross-check (`code/derivation/candidates.py`).
+serves as a cross-check (`code/derivation/candidates.py` (historical path, retired/not in current tree)).
 
 This is philosophically significant because **minimality is always minimality
 relative to a declared grammar and cost preorder**. Genesis recognizes this
 rather than quietly turning one encoding cost into metaphysics.
 
 The implemented isomorphism quotient has a similarly explicit contract
-(`code/derivation/iso.py`).
+(`code/derivation/iso.py` (historical path, retired/not in current tree)).
 
 - Two regimes are isomorphic when bijections on datum indices and form
   indices preserve arities, instances, uniform rules and separation
@@ -388,7 +388,7 @@ The branch engine carries both surviving readings of the seed text rather
 than arbitrarily choosing one. It also states that the pair-separation
 closure policy and the fresh-token continuation policy are **declared
 metatheory**, not internally derived demand generators
-(`code/derivation/engine.py`).
+(`code/derivation/engine.py` (historical path, retired/not in current tree)).
 
 The sealed paper's §11 records the resulting tagged terminal clauses:
 
@@ -441,7 +441,7 @@ flowchart LR
 
 The primitive-difference formalization carefully distinguishes an arbitrary
 witnessed relation from an irreflexive witnessed relation. In Lean,
-`irrefl_witness_ne` (`lean4/Derivation/PrimDiff.lean`) proves that if \(R\)
+`irrefl_witness_ne` (`lean4/Derivation/PrimDiff.lean` (historical path, retired/not in current tree)) proves that if \(R\)
 is irreflexive and \(R(a,b)\), then \(a\ne b\). The associated paper
 (`paper/primitive_difference.md`) records two countermodels:
 
@@ -1590,9 +1590,9 @@ everything above them changes.
 
 1. **Assumption discipline.** Presentation, admission, internal derivability,
    external requirement and policy are distinct events, not rhetorical
-   synonyms (`code/derivation/model.py`).
+   synonyms (`code/derivation/model.py` (historical path, retired/not in current tree)).
 2. **Observability is representation-relative,** not magical access to
-   host-language identity (`code/derivation/observe.py`). Post-pin, the
+   host-language identity (`code/derivation/observe.py` (historical path, retired/not in current tree)). Post-pin, the
    repository proves that observation is a function of the core, and that
    preserving it is what makes a translation faithful.
 3. **Non-uniqueness is taken seriously.** Multiple minimal constructions
@@ -1601,7 +1601,7 @@ everything above them changes.
    exist, none is unique, and none is initial.
 4. **Structural equivalence is distinguished from presentation naming**
    through an explicit isomorphism quotient, rather than by asserting that
-   labels do not matter (`code/derivation/iso.py`).
+   labels do not matter (`code/derivation/iso.py` (historical path, retired/not in current tree)).
 5. **Evidence scope is explicit.** Local tests, Lean reports, hashes and
    ledgers are receipts for particular claims, not blanket epistemic
    authority. Post-pin:

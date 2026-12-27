@@ -24,6 +24,6 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Implementation or open obligation:** Check applicability of every guard before transporting the two-arm menu to an application.
 
-See the [current Genesis account](primitives__genesis.md), [all-source crosswalk](primitives__source_crosswalk.md), [selected families](primitives__primitives__README.md) and [source-adapter history](primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension).
+See the current Genesis account (`primitives__genesis.md`, historical path, not in current tree), all-source crosswalk (`primitives__source_crosswalk.md`, historical path, not in current tree), selected families (`primitives__primitives__README.md`, historical path, not in current tree) and source-adapter history (`primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension`, historical path, not in current tree).
 
-![Active obstruction routing](primitives___images__genesis_13_primitive_passage_routing.svg)
+![Active obstruction routing](../../images/gen/genesis_13_primitive_passage_routing.svg)

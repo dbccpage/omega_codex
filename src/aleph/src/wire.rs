@@ -2,7 +2,7 @@
 
 use crate::{
     auth, dual, error::AlephError, fence, finite_models, minus_one, obstruction, refinement,
-    relation,
+    relation, stage024,
 };
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
@@ -86,6 +86,11 @@ struct FiniteModelsPayload {
     removed_index: Option<usize>,
     history: Option<Vec<finite_models::HistoryEvent>>,
     target: Option<String>,
+}
+
+#[derive(Debug, Deserialize)]
+struct Stage024Payload {
+    packet: String,
 }
 
 pub fn encode_result<T: Serialize>(res: Result<T, AlephError>) -> Result<Value, AlephError> {
@@ -184,6 +189,12 @@ pub fn handle_request(req: &RequestEnvelope) -> ResponseEnvelope {
                         p.target.as_deref(),
                     )
                 }),
+        ),
+        "stage024" => encode_result(
+            serde_json::from_value::<Stage024Payload>(req.payload.clone())
+                .map_err(|e| AlephError::MalformedInput(e.to_string()))
+                .and_then(|p| stage024::Stage024Candidate::parse_boundary_packet(&p.packet))
+                .and_then(|cand| cand.verify()),
         ),
         other => Err(AlephError::MalformedInput(format!("unknown op: {other}"))),
     };

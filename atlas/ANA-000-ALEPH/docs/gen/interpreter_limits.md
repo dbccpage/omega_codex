@@ -32,4 +32,4 @@ Lean constructs both total extensions and proves they differ on the extra code. 
 
 There is already a pregenesis diagonal result in `InternalMetatheory`. Its finite-list witness uses a common test at genesis. The archived interpreter proof here uses one indexed world per listed code. Both give a behaviour a supplied finite evaluator family misses. Neither construction requires a physical observer outside a universe.
 
-[Lean bridge](../../../../lean4/OmegaCodexEschaton/InterpreterLimits.lean) · [Compiler receipt](primitives__omega_codex_eschaton__verification__interpreter_limits.json) · [Previous lesson](primitives__omega_codex_eschaton__boundary_weights.md)
+Lean bridge (`../../../../lean4/OmegaCodexEschaton/InterpreterLimits.lean`, historical path, not in current tree) · Compiler receipt (`primitives__omega_codex_eschaton__verification__interpreter_limits.json`, historical path, not in current tree) · Previous lesson (`primitives__omega_codex_eschaton__boundary_weights.md`, historical path, not in current tree)

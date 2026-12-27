@@ -24,9 +24,9 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 11: a writing that can collide terms](../_images/genesis_ongoing_11_positioned_confluence.svg)
+![Level 11: a writing that can collide terms](../../images/gen/genesis_ongoing_11_positioned_confluence.svg)
 
 The drawing `genesis_ongoing_11_positioned_confluence.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
@@ -45,6 +45,6 @@ The working notes for the eleventh derivation (`research/eleventh/reading_the_se
 
 ## Files
 
-- [`paper/eleventh/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/eleventh/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`meta/review/derivation_review.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `paper/eleventh/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/eleventh/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `meta/review/derivation_review.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

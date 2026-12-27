@@ -24,4 +24,4 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Implementation or open obligation:** Event selection (NB-15) and X310/G012 read-back (NB-17) retain their separate open obligations.
 
-See the [current Genesis account](primitives__genesis.md), [all-source crosswalk](primitives__source_crosswalk.md), [selected families](primitives__primitives__README.md) and [source-adapter history](primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension).
+See the current Genesis account (`primitives__genesis.md`, historical path, not in current tree), all-source crosswalk (`primitives__source_crosswalk.md`, historical path, not in current tree), selected families (`primitives__primitives__README.md`, historical path, not in current tree) and source-adapter history (`primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension`, historical path, not in current tree).

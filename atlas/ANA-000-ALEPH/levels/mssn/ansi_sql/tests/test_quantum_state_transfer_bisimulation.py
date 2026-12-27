@@ -27,7 +27,7 @@ from quantum_state_transfer_evaluator import QuantumStateTransferEvaluator
 
 
 def test_lean4_quantum_state_transfer_core_compilation():
-    """Validates that lean4/quantum_state_transfer_core.lean compiles with zero errors or warnings."""
+    """Validates that lean4/quantum_state_transfer_core.lean compiles with zero errors or warnings. (historical path, retired/not in current tree)"""
     lean_file = (
         Path(__file__).resolve().parent.parent / "lean4" / "quantum_state_transfer_core.lean"
     )

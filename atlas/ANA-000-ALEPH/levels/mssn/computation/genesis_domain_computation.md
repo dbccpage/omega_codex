@@ -32,7 +32,7 @@ surjectivity onto a database model is supplied by that name.
 
 ## Proof and model boundaries
 
-The [Lean core](lean4/computation_core.lean) proves the elementary implication
+The Lean core (`lean4/computation_core.lean`, historical path, not in current tree) proves the elementary implication
 
 \[
 (\forall x,\neg r(x,x))\;\land\;r(a,b)\quad\Longrightarrow\quad a\ne b.
@@ -59,7 +59,7 @@ or from setting `gap_detected`.
 
 The [tests](tests/) exercise the actual local methods. Run individual test files
 in separate processes where domain packages reuse top-level module names.
-The [publication review](../../publication_review.md) records which checks were
+The publication review (`../../publication_review.md`, historical path, not in current tree) records which checks were
 run for the current corrections. A model bridge should map explicit source
 states and transitions, then prove preservation of its chosen operations and
 questions. These finite examples are useful inputs to that work.

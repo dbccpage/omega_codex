@@ -3,7 +3,7 @@
 **Domain Key:** `llms`  
 **AuthorityEffect:** `None`  
 
-Statuses below refer to the stated models, not to the frozen Genesis source or a Python/Lean equivalence. See the [publication review](../../publication_review.md) for current executions.
+Statuses below refer to the stated models, not to the frozen Genesis source or a Python/Lean equivalence. See the publication review (`../../publication_review.md`, historical path, not in current tree) for current executions.
 
 | hypothesis_id | statement | verification_method | invalidation_criterion | status |
 | --- | --- | --- | --- | :---: |

@@ -25,13 +25,13 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 13: `Reach5.cycles`](../_images/genesis_ongoing_13_cycle_classification.svg)
+![Level 13: `Reach5.cycles`](../../images/gen/genesis_ongoing_13_cycle_classification.svg)
 
 The drawing `genesis_ongoing_13_cycle_classification.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
-`lean4/Fifth/Reach.lean` states `theorem Reach5.cycles`: a well-formed nonempty counted state reaches itself in `2 * k` steps for every natural `k`. `cycle2` is the length-2 case.
+`lean4/Fifth/Reach.lean` (historical path, retired/not in current tree) states `theorem Reach5.cycles`: a well-formed nonempty counted state reaches itself in `2 * k` steps for every natural `k`. `cycle2` is the length-2 case.
 
 The same shape is stated again for later carriers: `Reach6.cycles`, `Reach7.cycles`, `Reach8.cycles`, `Reach9.cycles`, and `Reach16.cycles`.
 
@@ -39,7 +39,7 @@ The same shape is stated again for later carriers: `Reach6.cycles`, `Reach7.cycl
 
 ## Files
 
-- [`lean4/Fifth/Reach.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/Ninth/Reach.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/Sixteenth/Reach.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/fifth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `lean4/Fifth/Reach.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/Ninth/Reach.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/Sixteenth/Reach.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/fifth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

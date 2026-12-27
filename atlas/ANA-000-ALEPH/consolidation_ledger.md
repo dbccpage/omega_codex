@@ -1,5 +1,7 @@
 # ANA-666 consolidation ledger
 
+> **2026-12-27 update:** `atlas/ANA-000-ALEPH/lean4/` and `atlas/ANA-000-ALEPH/code/` were consolidated into `fm/lean/Aleph/Core/`, `src/aleph/`, `src/alephir/`, and `src/normal_forms/src/cochain/hodge_zfnf.rs` and retired from disk (see [migration_ledger.md](migration_ledger.md), [paper_rust_reference_map.yaml](paper_rust_reference_map.yaml), and [paper_lean_reference_map.yaml](paper_lean_reference_map.yaml)). Historical pre-consolidation counts below remain pinned to base `cde7b1a7` (`lean4/One` historical path, retired 2026-12-27).
+
 > **2026-12-25 update:** The foundational consolidation across `atlas/ANA-000-ALEPH`, `experiments/006_below_above_outside_lean`, `atlas/ANA-004-WDP`, and `fm/lean/` is recorded in [migration_ledger.md](migration_ledger.md), [foundational_dag.md](foundational_dag.md), [operads_and_antibodies.md](operads_and_antibodies.md), and `paper_claim_ledger.md` Part XII (verified on `leanprover/lean4:v4.35.0`). Historical pre-consolidation counts below remain pinned to their original base `cde7b1a7`.
 
 AuthorityEffect: None. Base: main `cde7b1a7a2d2a323ce7885288ad163cc3b827cd7`.
@@ -19,9 +21,9 @@ recoverable from the Lean estate, so disposition alone does not earn
 deletion.
 
 Headline finding, stated plainly: the historical mathematics mostly does
-**not** already exist in `lean4/One`. Of 243 grouped rows only 2 are MERGED
+**not** already exist in `lean4/One` (historical path, retired 2026-12-27; canonical target: `fm/lean/Aleph/Core/`). Of 243 grouped rows only 2 are MERGED
 (forced separation, replay necessity — both are the kernel obstruction
-`AlephCore.Kernel.O`/`Factors`). The estate is three disconnected components:
+`AlephCore.Kernel.O`/`Factors`). Historical note at base `cde7b1a7`: the estate was three disconnected components:
 the main component `AlephCore.lean` imports, and three `Init`-only islands
 (`0.0.MinusOne`, `1.6.DemandRelativeElimination`,
 `4.0.ConstructiveSynthesis`) imported by nothing. MinusOne has two island
@@ -39,7 +41,7 @@ work, ledgered OPEN/INDEPENDENT below, not silently dropped.
 
 | Measure | Before | After |
 |---|---:|---:|
-| Lean files in `lean4/One` (+ `AlephCore.lean`) | 17 | 17 |
+| Lean files in `lean4/One` (historical path, retired 2026-12-27; canonical target: `fm/lean/Aleph/Core/`) (+ `AlephCore.lean`) | 17 | 17 |
 | Lean lines | 16,458 | 16,586 |
 | Definitions (def/structure/inductive/abbrev) | 917 | 923 |
 | Theorems | 976 | 985 |

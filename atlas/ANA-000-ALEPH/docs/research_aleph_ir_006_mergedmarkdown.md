@@ -51,7 +51,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -175,7 +175,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -569,7 +569,7 @@ Labels follow the prompt strictly: PROVED only where I give the proof; CHECKED/M
 - "What cannot be recovered from an elaborated expression alone" (binder names, notation, package ownership, intended equivalence, protected $q$, intended generality, provenance): **CONJECTURED** in its general form, **PROVED** only for the formal core (any $q$ distinguished within an $N$-fiber is unrecoverable from $N$ alone, D.4). The itemized list follows from the packet's description of `DeclRecord` (binder names erased from trees, kept in binder lists; package empty without lakefile) but was not independently verified here.
 - Research references in D.2: **UNRESOLVED** — all marked unverified; bibliographic details are from memory and must be checked before citation in any downstream document.
 
-**Non-claims.** I do not claim to have run any code, re-measured any corpus figure, re-proved any Lean file in `fm/lean/Aleph/`, re-executed the Rust checkers under `code/rust/checks/normal_forms/`, or verified any contract in `omega_engine_normal_forms/`. I do not claim Representation B is superior overall, that any law compression exists in the 45,527 declarations, or that the six views should become six systems — the packet states they are research distinctions, not an authorized split, and this response respects that.
+**Non-claims.** I do not claim to have run any code, re-measured any corpus figure, re-proved any Lean file in `fm/lean/Aleph/`, re-executed the Rust checkers under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree), or verified any contract in `omega_engine_normal_forms/`. I do not claim Representation B is superior overall, that any law compression exists in the 45,527 declarations, or that the six views should become six systems — the packet states they are research distinctions, not an authorized split, and this response respects that.
 
 ## D.1 Executive conclusion
 
@@ -1917,7 +1917,7 @@ Anti-unification yields `λa b. f □ □` (or `λa b. f X Y` with fresh variabl
 | 1 | **Add `refine_from_obstruction` to `obstruction.py`** that takes an `ObstructionWitness` and returns a modified `BallNormalForm` schema (new DAG node types, new fields). Wire it into `production.py` after `detect.py` emits candidates. | **repair existing implementation** |
 | 2 | **Extend `DeclRecord` in `ir.py`** with a `carrier_tag` field (from Lean's type tree) so `q₂ = carrier_type` is computable without re-elaborating. | **repair existing implementation** |
 | 3 | **Implement oriented anti-unification in `generalize.py`** that preserves argument order (e.g., ordered holes `□₁, □₂` instead of unnamed `□`). This directly addresses the orientation-erasure counterexample. | **prototype an alternative** |
-| 4 | **Wire IRNF/BQNF contract evaluators** from `code/rust/checks/normal_forms/` into `production.py`'s `verification_report` so `mathematical_equivalence` checks *contract satisfaction*, not just byte equality. | **continue existing implementation** (the Rust code exists; just needs integration) |
+| 4 | **Wire IRNF/BQNF contract evaluators** from `code/rust/checks/normal_forms/` into `production.py`'s `verification_report` so `mathematical_equivalence` checks *contract satisfaction*, not just byte equality. | **continue existing implementation** (the Rust code exists; just needs integration) *(historical path, retired/not in current tree)* |
 | 5 | **Classify each declaration's decoder kind** (total / realized-image / quotient / conditional) as a field in `DeclRecord`. Use the Lean statements (`Factors`, `Descends`, `quotientStep`) as the ground truth. | **investigate a mathematical obstruction** (requires Lean-side extraction) |
 | 6 | **Defer corpus-scale claims** (190,773 Math files) until the 4-module refinement loop succeeds and is measured. | **defer pending evidence** |
 | 7 | **Reject the conflation of Claim 1 and Claim 2** in any documentation or code comments. The packet's three-claim separation is correct; the pipeline should enforce it (e.g., separate `proof_compression` vs `theorem_compression` modes). | **reject** |
@@ -2495,7 +2495,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -2619,7 +2619,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -2730,7 +2730,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -2854,7 +2854,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -2965,7 +2965,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -3089,7 +3089,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -3215,7 +3215,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -3339,7 +3339,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -3450,7 +3450,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -3574,7 +3574,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -3685,7 +3685,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -3809,7 +3809,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -3946,7 +3946,7 @@ Why it matters here: these are external starting points only. The packet’s own
 
 **Would duplicate an existing function (do not write):**
 - A second `itertools.combinations` bucket loop in `detect.py` would duplicate `bucket_pairs` and violate the review’s cap-vs-enumeration distinction.
-- A second Python IR under `src/aleph/ir/` would duplicate the existing Rust check crate at `code/rust/checks/normal_forms/`.
+- A second Python IR under `src/aleph/ir/` would duplicate the existing Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree).
 - Treating `dependency_fingerprint` agreement as completeness would duplicate the existing `closure_status` field and the packet’s warning that digest agreement is not reconstruction.
 - Making `verify --digest-only` imply `full_verification` would duplicate the documented distinction in `verification_report`.
 
@@ -4036,7 +4036,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -4160,7 +4160,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -4269,7 +4269,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -4393,7 +4393,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -4502,7 +4502,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -4626,7 +4626,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -5094,7 +5094,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -5218,7 +5218,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -5331,7 +5331,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -5455,7 +5455,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -5568,7 +5568,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -5692,7 +5692,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -5818,7 +5818,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -5942,7 +5942,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -6051,7 +6051,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -6175,7 +6175,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -6284,7 +6284,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -6408,7 +6408,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -6517,7 +6517,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -6641,7 +6641,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -6750,7 +6750,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -6874,7 +6874,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -6996,7 +6996,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -7120,7 +7120,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -7229,7 +7229,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -7353,7 +7353,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -7462,7 +7462,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -7586,7 +7586,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -7695,7 +7695,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -7819,7 +7819,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -8502,7 +8502,7 @@ The models had no literature access. Every external title below is unverified. T
 - | Title | Authors | Year | DOI / arXiv | Relevance |
 - | Partition refinement and obstruction witnesses in algebraic specification | (unverified) | — | — | The packet's "obstruction IR" view mirrors the idea that a protected question `q` distinguishes `x,y` even when a normal form `N` equates them. This is a known pattern in abstract interpretation and CEGAR. |
 - | Proof compression via anti-unification and sharing | (unverified) | — | — | The packet's "Generative IR" view (`P_i = G[σ_i]`) corresponds to proof compression by extracting a shared generator `G` and substitutions `σ_i`. The 49.85% reduction on 172 declarations is a measurement of this. |
-- | Equality saturation and e-graphs for Lean | (unverified) | — | — | Listed as an external starting point. The packet does not adopt it; the Rust checkers under `code/rust/checks/normal_forms/` are a separate validation path. |
+- | Equality saturation and e-graphs for Lean | (unverified) | — | — | Listed as an external starting point. The packet does not adopt it; the Rust checkers under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree) are a separate validation path. |
 - Every reference above is marked **unverified** because I did not open them in this call.
 
 ## adversarial/responses/W2_r5_retrieval__nvidia_nemotron-3-ultra-550b-a55b_free.md
@@ -8749,7 +8749,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -8873,7 +8873,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -9111,7 +9111,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -9235,7 +9235,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -9451,7 +9451,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -9575,7 +9575,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -9808,7 +9808,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -9932,7 +9932,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -10065,7 +10065,7 @@ The PROVED label assigned by `nvidia_nemotron-3-ultra-550b-a55b_free.md` to the 
 |-------|---------|------|-------------|-----------|
 | Partition refinement and obstruction witnesses in algebraic specification | (unverified) | — | — | The packet's "obstruction IR" view mirrors the idea that a protected question `q` distinguishes `x,y` even when a normal form `N` equates them. This is a known pattern in abstract interpretation and CEGAR. |
 | Proof compression via anti-unification and sharing | (unverified) | — | — | The packet's "Generative IR" view (`P_i = G[σ_i]`) corresponds to proof compression by extracting a shared generator `G` and substitutions `σ_i`. The 49.85% reduction on 172 declarations is a measurement of this. |
-| Equality saturation and e-graphs for Lean | (unverified) | — | — | Listed as an external starting point. The packet does not adopt it; the Rust checkers under `code/rust/checks/normal_forms/` are a separate validation path. |
+| Equality saturation and e-graphs for Lean | (unverified) | — | — | Listed as an external starting point. The packet does not adopt it; the Rust checkers under `code/rust/checks/normal_forms/` are a separate validation path. *(historical path, retired/not in current tree)* |
 
 Every reference above is marked **unverified** because I did not open them in this call.
 
@@ -10166,7 +10166,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -10290,7 +10290,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 
@@ -10550,7 +10550,7 @@ The directory name `normal_forms/` is not present at this revision. The catalogu
 
 ## What already exists
 
-Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/`. The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
+Aleph IR is a Python pipeline under `fm/aleph_ir/aleph_ir/` plus Lean sources under `fm/lean/Aleph/` and a Rust check crate at `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The pipeline modules in this tree include `inventory.py`, `index.py`, `ir.py`, `detect.py`, `generalize.py` (anti-unification), `obstruction.py`, `lift_forget.py`, `refine.py`, `verify.py`, `compression.py`, `export_receipt.py`, `ball.py`, and `production.py`.
 
 Module identity is structured. `canon_module` (`inventory.py`) displays components so that `A.«B.C»` and `A.B.C` stay distinct. `dependency_fingerprint` is `H(dep-fp/v1, source digest, sorted child fingerprints)`. It is an invalidation fingerprint. Completeness is `closure_status`, not a bit inside the digest.
 
@@ -10674,7 +10674,7 @@ Conjectural, and not established by the measurements above:
 
 `WeightProfile.lean` states `SameProfile` by cross-multiplication. The compression note says that file does not state a gcd-1 primitive representative and is not an IRNF instance. A name match is not contract satisfaction.
 
-Rust checkers live under `code/rust/checks/normal_forms/`. The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
+Rust checkers live under `code/rust/checks/normal_forms/` (historical path, retired/not in current tree). The architectural review records that `BqnfValidator::evaluate` returns `Unsupported` for MAX and MIN aggregates. That sentence is the review's reading. This packet does not re-execute the Rust crate.
 
 ## Known counterexamples already written down
 

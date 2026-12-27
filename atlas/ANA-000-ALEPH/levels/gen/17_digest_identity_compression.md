@@ -24,6 +24,6 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Implementation or open obligation:** Bind digest checks to independently verified content; no identity theorem follows solely from a hash.
 
-See the [current Genesis account](primitives__genesis.md), [all-source crosswalk](primitives__source_crosswalk.md), [selected families](primitives__primitives__README.md) and [source-adapter history](primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension).
+See the current Genesis account (`primitives__genesis.md`, historical path, not in current tree), all-source crosswalk (`primitives__source_crosswalk.md`, historical path, not in current tree), selected families (`primitives__primitives__README.md`, historical path, not in current tree) and source-adapter history (`primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension`, historical path, not in current tree).
 
-![Bytes, digests and retained history](primitives___images__genesis_17_digest_identity_compression.svg)
+![Bytes, digests and retained history](../../images/gen/genesis_17_digest_identity_compression.svg)

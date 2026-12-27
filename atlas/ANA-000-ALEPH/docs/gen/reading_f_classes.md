@@ -33,11 +33,11 @@ flowchart TD
     D --> G["One class at price (2,1)"]
 ```
 
-To run this as a primitive cosmos you would still have to supply the request, the available repairs and an enacted response. The little DAG follows the consequences once those terms obtain. [Lean proof text](../../../../lean4/OmegaCodexEschaton/ReadingFClasses.lean) · [Compiler evidence](primitives__omega_codex_eschaton__verification__reading_f_classes.json) · [The earlier price lesson](primitives__omega_codex_eschaton__response_prices.md) · [OWE-6191](../../../../dag/derivations/integration/owe_6191_reading_f_catalog.md). The archived representatives under `atlas/eschaton/sources/` are no longer in the tree, and this proof file is not a Lake target.
+To run this as a primitive cosmos you would still have to supply the request, the available repairs and an enacted response. The little DAG follows the consequences once those terms obtain. Lean proof text (`../../../../lean4/OmegaCodexEschaton/ReadingFClasses.lean`, historical path, not in current tree) · Compiler evidence (`primitives__omega_codex_eschaton__verification__reading_f_classes.json`, historical path, not in current tree) · The earlier price lesson (`primitives__omega_codex_eschaton__response_prices.md`, historical path, not in current tree) · [OWE-6191](../../../../dag/derivations/integration/owe_6191_reading_f_catalog.md). The archived representatives under `atlas/eschaton/sources/` are no longer in the tree, and this proof file is not a Lake target.
 
 ## The eighteen research directories
 
-The links in the first column open the pinned projects. The file register gives each Lean file’s Git blob, role and a line to inspect. Its exact-copy entries use the Omega revision immediately before S6.1. [File register](primitives__omega_codex_eschaton__research_readings__s6_1.json)
+The links in the first column open the pinned projects. The file register gives each Lean file’s Git blob, role and a line to inspect. Its exact-copy entries use the Omega revision immediately before S6.1. File register (`primitives__omega_codex_eschaton__research_readings__s6_1.json`, historical path, not in current tree)
 
 | Project | What follows | What the comparison needs or leaves open | DAG |
 |---|---|---|---|

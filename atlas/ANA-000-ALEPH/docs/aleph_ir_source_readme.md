@@ -1,11 +1,11 @@
 # aleph_ir — typed declaration IR and normal-form detector
 
-Start with [One ingestion and reversible rewriting](one.md) for the Math
+Start with One ingestion and reversible rewriting (`one.md`, historical path, not in current tree) for the Math
 inventory, bounded source builds, Mathlib artifacts and lossless grammar.
 
 Implementation of Astra's `Aleph_IR_NF.md` design (MUSE-IR-001).
 AuthorityEffect: None. The former `fm/aleph_llr/` harness now lives in
-[`llr/`](llr/README.md). Aleph IR is the shared project home; the last-literal
+`llr/` (`llr/README.md`, historical path, not in current tree). Aleph IR is the shared project home; the last-literal
 report checker remains the owner for the ordered data it certifies.
 
 Index a declaration by the operations and laws it supports. Preserve its
@@ -107,7 +107,7 @@ Python 3.12, standard library only.
 ## Run
 
 For the optional LeanGraph, Mathlib duplicate-declaration and LeanExplore
-workflow, see [Declaration audit and discovery](docs/declaration_audit.md).
+workflow, see [Declaration audit and discovery](declaration_audit.md).
 
 ```sh
 cd omega_engine/alephir
@@ -185,7 +185,7 @@ metadata stays digest-covered.
 
 ## Related research experiment
 
-[ONE / Aleph / two rules](../../experiments/one_and_aleph/RESEARCH_CONTRACT.md) uses the existing obstruction/refinement and component-boundary lanes to compare observation, constructive repair, and extension admission. Its finite scoped-comparison candidates are not a replacement IR schema or a verified implementation feature. Production Rust and the current verification contracts are unchanged.
+ONE / Aleph / two rules (`../../experiments/one_and_aleph/RESEARCH_CONTRACT.md`, historical path, not in current tree) uses the existing obstruction/refinement and component-boundary lanes to compare observation, constructive repair, and extension admission. Its finite scoped-comparison candidates are not a replacement IR schema or a verified implementation feature. Production Rust and the current verification contracts are unchanged.
 
 ## Corpus intake and reversible constant patterns
 
@@ -227,7 +227,7 @@ The miner works on active distinct elaborated types. It numbers constant
 names in first-use order, preserving repeated-name relationships, arguments,
 de Bruijn indices, binder kinds, literals, projections and universe data.
 The ordered name table is the residual under the
-[loss ledger](../../omega_engine_normal_forms/loss_ledgers.md) convention.
+loss ledger (`../../omega_engine_normal_forms/loss_ledgers.md`, historical path, not in current tree) convention.
 Every accepted type round-trips before scoring. Inspect the two example IDs
 to see which names differ. Candidate groups grant no equivalence or proof
 reuse. Unsupported trees contribute to the refusal count.

@@ -7,7 +7,7 @@
 //! `omega_engine/alephir/aleph_ir/ir.py` (`node_content_key`) and the
 //! six-constructor partial projection in
 //! `omega_engine/alephir/aleph_ir/expr_dag.py` (`observe`), specified by
-//! `atlas/ANA-000-ALEPH/lean4/AlephCore/1.2.AlephIR.lean`.
+//! `fm/lean/Aleph/Core/1.2.AlephIR.lean`.
 //!
 //! Hashes are indexes only; structural agreement is checked on the stored
 //! node tuple before deduplicating. A key collision with differing structure
@@ -1060,3 +1060,4 @@ mod tests {
         assert_eq!(coercion_depth(&tree), 2);
     }
 }
+

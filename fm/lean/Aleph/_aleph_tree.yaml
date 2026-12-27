@@ -21,8 +21,8 @@ counts:
   address_files: 826
   address_nodes: 809
   shared_addresses: 16
-  non_address_lean_modules: 351
-  total_files: 1203
+  non_address_lean_modules: 386
+  total_files: 1237
   sciences_annex_lean_files: 62
   sciences_external_lean_files: 102
 tree:
@@ -5616,10 +5616,56 @@ non_address_lean_modules:
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Relativity/GaugeCosmologyWorldlineObstructions.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Relativity/GaugeGravityMeasurementObstructions.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Relativity/GaugeGroupGravityChecks.lean
+  - fm/lean/Aleph/AlephPhysics.lean
   - fm/lean/Aleph/AxiomAudit.lean
   - fm/lean/Aleph/ContextualCongruence.lean
   - fm/lean/Aleph/Contraction.lean
+  - fm/lean/Aleph/Core.lean
+  - fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean
+  - fm/lean/Aleph/Core/0.10.AlignmentObstruction.lean
+  - fm/lean/Aleph/Core/0.2.FoundationalEquivalences.lean
+  - fm/lean/Aleph/Core/0.3.TwoRulesObstructionAlgebra.lean
+  - fm/lean/Aleph/Core/0.4.RepairMinimality.lean
+  - fm/lean/Aleph/Core/0.5.LiftForgetUnderdetermination.lean
+  - fm/lean/Aleph/Core/0.6.CutLawsAndResiduals.lean
+  - fm/lean/Aleph/Core/0.7.OperadAndLocalBounds.lean
+  - fm/lean/Aleph/Core/0.8.ExecutableObstructionSearch.lean
+  - fm/lean/Aleph/Core/0.9.HostBoundaryControls.lean
+  - fm/lean/Aleph/Core/1.0.Core.lean
+  - fm/lean/Aleph/Core/1.1.Aleph.lean
+  - fm/lean/Aleph/Core/1.2.AlephIR.lean
+  - fm/lean/Aleph/Core/1.3.ComponentBoundary.lean
+  - fm/lean/Aleph/Core/1.4.Consolidation.lean
+  - fm/lean/Aleph/Core/1.5.FaithfulNormalization.lean
+  - fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean
+  - fm/lean/Aleph/Core/1.7.ListedRecon.lean
+  - fm/lean/Aleph/Core/1.8.CapacityGenerator.lean
+  - fm/lean/Aleph/Core/1.9.ErasureLedger.lean
+  - fm/lean/Aleph/Core/2.0.LocalCuts.lean
+  - fm/lean/Aleph/Core/2.1.ContextualBounds.lean
+  - fm/lean/Aleph/Core/2.2.Transport.lean
+  - fm/lean/Aleph/Core/2.3.DefectCoupling.lean
+  - fm/lean/Aleph/Core/3.0.RepairBoundaries.lean
+  - fm/lean/Aleph/Core/3.1.NormalFormCountermodels.lean
+  - fm/lean/Aleph/Core/3.2.RegressionControls.lean
+  - fm/lean/Aleph/Core/4.0.ConstructiveSynthesis.lean
+  - fm/lean/Aleph/Core/5.4.SnSyntaxDescent.lean
+  - fm/lean/Aleph/Core/5.5.CarrierAndMirror.lean
+  - fm/lean/Aleph/Core/6.0.MssnAlgebraAndQuantum.lean
+  - fm/lean/Aleph/Core/6.1.MssnTopologyAndSyntax.lean
+  - fm/lean/Aleph/Core/7.0.GenesisGroundAndFibers.lean
+  - fm/lean/Aleph/Core/7.1.GenesisCapacityAndHorizon.lean
+  - fm/lean/Aleph/Core/7.2.GenesisGluingAndBell.lean
+  - fm/lean/Aleph/Core/7.3.GenesisAuthAndWdp.lean
+  - fm/lean/Aleph/Core/7.4.GenesisPrimitives.lean
+  - fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean
+  - fm/lean/Aleph/Core/AlephCheckMain.lean
+  - fm/lean/Aleph/Core/HistoricalMinusOne.lean
   - fm/lean/Aleph/Counterexamples.lean
+  - fm/lean/Aleph/Discovery/CoordinateWiseAdditivity/Gs003CoordinateL1.lean
+  - fm/lean/Aleph/Discovery/CoordinateWiseAdditivity/PrimitiveDifference.lean
+  - fm/lean/Aleph/Discovery/L1ObstructionFramework/LpCochains.lean
+  - fm/lean/Aleph/Discovery/L1ObstructionFramework/LpGeneralCertificate.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction/AlephBridge.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction/CAQD/AxiomAudit.lean
@@ -5665,6 +5711,8 @@ non_address_lean_modules:
   - fm/lean/Aleph/Discovery/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction/Presheaf/SheafContextuality.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction/Presheaf/StrictCompletion.lean
+  - fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/Core.lean
+  - fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/WdpBatch5.lean
   - fm/lean/Aleph/Education/AlephWords.lean
   - fm/lean/Aleph/ExtremalQuotient.lean
   - fm/lean/Aleph/FiniteControlDescent.lean
@@ -5681,7 +5729,6 @@ non_address_lean_modules:
   - fm/lean/Aleph/OmegaCodex/Presentation.lean
   - fm/lean/Aleph/OmegaCodex/ReadoutDescent.lean
   - fm/lean/Aleph/OmegaCodex/Recovery.lean
-  - fm/lean/Aleph/AlephPhysics.lean
   - fm/lean/Aleph/PhysicsAscent.lean
   - fm/lean/Aleph/PortGluing.lean
   - fm/lean/Aleph/Sciences.lean
@@ -5754,18 +5801,6 @@ non_address_lean_modules:
   - fm/lean/Aleph/UniqueMarkQuery.lean
   - fm/lean/Aleph/UnorderedPairs.lean
   - fm/lean/Aleph/WitnessRelation.lean
-  - fm/lean/Aleph/Woland/AdditiveRepair.lean
-  - fm/lean/Aleph/Woland/DirectedSystem.lean
-  - fm/lean/Aleph/Woland/GradedFactorization.lean
-  - fm/lean/Aleph/Woland/Operads.lean
-  - fm/lean/Aleph/Woland/Operads/AxiomAudit.lean
-  - fm/lean/Aleph/Woland/Operads/Colours.lean
-  - fm/lean/Aleph/Woland/Operads/Planar.lean
-  - fm/lean/Aleph/Woland/Operads/Polarized.lean
-  - fm/lean/Aleph/Woland/Operads/Subcolours.lean
-  - fm/lean/Aleph/Woland/Operads/WolandSwarm.lean
-  - fm/lean/Aleph/Woland/ProjectionCertificate.lean
-  - fm/lean/Aleph/Woland/RetinueRun.lean
 sciences_trees:
   annex:
     root: fm/lean/Aleph/Sciences
@@ -5989,15 +6024,15 @@ sciences_trees:
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornPairingBoundary.lean
         class: UNCHECKED
         direct_mathlib_import: false
-      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean
-        class: MATHLIB_BOUND
-        direct_mathlib_import: true
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CarrierTests.lean
         class: UNCHECKED
         direct_mathlib_import: false
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CausalPriceList.lean
         class: UNCHECKED
         direct_mathlib_import: false
+      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean
+        class: MATHLIB_BOUND
+        direct_mathlib_import: true
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ClassicalActionCounterexamples.lean
         class: UNCHECKED
         direct_mathlib_import: false
@@ -6139,15 +6174,6 @@ sciences_trees:
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumShadow.lean
         class: UNCHECKED
         direct_mathlib_import: false
-      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean
-        class: UNCHECKED
-        direct_mathlib_import: false
-      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean
-        class: UNCHECKED
-        direct_mathlib_import: false
-      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean
-        class: UNCHECKED
-        direct_mathlib_import: false
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkAll.lean
         class: UNCHECKED
         direct_mathlib_import: false
@@ -6164,6 +6190,15 @@ sciences_trees:
         class: UNCHECKED
         direct_mathlib_import: false
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonFinish.lean
+        class: UNCHECKED
+        direct_mathlib_import: false
+      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean
+        class: UNCHECKED
+        direct_mathlib_import: false
+      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean
+        class: UNCHECKED
+        direct_mathlib_import: false
+      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean
         class: UNCHECKED
         direct_mathlib_import: false
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/IntervalMeasurementEvidence.lean
@@ -7095,6 +7130,8 @@ file_inventory:
   - fm/lean/Aleph/1.2.0.0.9.PrimitiveCats.lean
   - fm/lean/Aleph/1.2.0.1.0.LooseFileAxioms.lean
   - fm/lean/Aleph/1.9.0.0.0.AbsorbedInit.lean
+  - fm/lean/Aleph/_aleph_tree.json
+  - fm/lean/Aleph/_aleph_tree.yaml
   - fm/lean/Aleph/AlephExternal/0.4.4.0.106.Reach.lean
   - fm/lean/Aleph/AlephExternal/0.4.4.0.111.Rename.lean
   - fm/lean/Aleph/AlephExternal/0.4.4.0.12.Carry.lean
@@ -7204,9 +7241,9 @@ file_inventory:
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornHermitianCarrier.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornHermitianTraceRepresentation.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornPairingBoundary.lean
-  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CarrierTests.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CausalPriceList.lean
+  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ClassicalActionCounterexamples.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ColorTwinCoverage.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ConfK5TorsionReadings.lean
@@ -7254,15 +7291,15 @@ file_inventory:
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonBornCompletion.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumShadow.lean
-  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean
-  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean
-  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkAll.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkCircle.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleason.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonExtras.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonExtrasDropOne.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonFinish.lean
+  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean
+  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean
+  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/IntervalMeasurementEvidence.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/JordanQubit/CatalogueApplications.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/JordanQubit/CatalogueGeometry.lean
@@ -7298,11 +7335,59 @@ file_inventory:
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Relativity/GaugeGroupGravityChecks.lean
   - fm/lean/Aleph/AlephExternalCensus/CENSUS.md
   - fm/lean/Aleph/AlephExternalCensus/census.py
+  - fm/lean/Aleph/AlephPhysics.lean
   - fm/lean/Aleph/AxiomAudit.lean
   - fm/lean/Aleph/B1_B3_HYGIENE_CENSUS.md
+  - fm/lean/Aleph/build_aleph_tree.py
+  - fm/lean/Aleph/check_import_boundary.py
   - fm/lean/Aleph/ContextualCongruence.lean
   - fm/lean/Aleph/Contraction.lean
+  - fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean
+  - fm/lean/Aleph/Core/0.10.AlignmentObstruction.lean
+  - fm/lean/Aleph/Core/0.2.FoundationalEquivalences.lean
+  - fm/lean/Aleph/Core/0.3.TwoRulesObstructionAlgebra.lean
+  - fm/lean/Aleph/Core/0.4.RepairMinimality.lean
+  - fm/lean/Aleph/Core/0.5.LiftForgetUnderdetermination.lean
+  - fm/lean/Aleph/Core/0.6.CutLawsAndResiduals.lean
+  - fm/lean/Aleph/Core/0.7.OperadAndLocalBounds.lean
+  - fm/lean/Aleph/Core/0.8.ExecutableObstructionSearch.lean
+  - fm/lean/Aleph/Core/0.9.HostBoundaryControls.lean
+  - fm/lean/Aleph/Core/1.0.Core.lean
+  - fm/lean/Aleph/Core/1.1.Aleph.lean
+  - fm/lean/Aleph/Core/1.2.AlephIR.lean
+  - fm/lean/Aleph/Core/1.3.ComponentBoundary.lean
+  - fm/lean/Aleph/Core/1.4.Consolidation.lean
+  - fm/lean/Aleph/Core/1.5.FaithfulNormalization.lean
+  - fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean
+  - fm/lean/Aleph/Core/1.7.ListedRecon.lean
+  - fm/lean/Aleph/Core/1.8.CapacityGenerator.lean
+  - fm/lean/Aleph/Core/1.9.ErasureLedger.lean
+  - fm/lean/Aleph/Core/2.0.LocalCuts.lean
+  - fm/lean/Aleph/Core/2.1.ContextualBounds.lean
+  - fm/lean/Aleph/Core/2.2.Transport.lean
+  - fm/lean/Aleph/Core/2.3.DefectCoupling.lean
+  - fm/lean/Aleph/Core/3.0.RepairBoundaries.lean
+  - fm/lean/Aleph/Core/3.1.NormalFormCountermodels.lean
+  - fm/lean/Aleph/Core/3.2.RegressionControls.lean
+  - fm/lean/Aleph/Core/4.0.ConstructiveSynthesis.lean
+  - fm/lean/Aleph/Core/5.4.SnSyntaxDescent.lean
+  - fm/lean/Aleph/Core/5.5.CarrierAndMirror.lean
+  - fm/lean/Aleph/Core/6.0.MssnAlgebraAndQuantum.lean
+  - fm/lean/Aleph/Core/6.1.MssnTopologyAndSyntax.lean
+  - fm/lean/Aleph/Core/7.0.GenesisGroundAndFibers.lean
+  - fm/lean/Aleph/Core/7.1.GenesisCapacityAndHorizon.lean
+  - fm/lean/Aleph/Core/7.2.GenesisGluingAndBell.lean
+  - fm/lean/Aleph/Core/7.3.GenesisAuthAndWdp.lean
+  - fm/lean/Aleph/Core/7.4.GenesisPrimitives.lean
+  - fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean
+  - fm/lean/Aleph/Core/AlephCheckMain.lean
+  - fm/lean/Aleph/Core/HistoricalMinusOne.lean
+  - fm/lean/Aleph/Core.lean
   - fm/lean/Aleph/Counterexamples.lean
+  - fm/lean/Aleph/Discovery/CoordinateWiseAdditivity/Gs003CoordinateL1.lean
+  - fm/lean/Aleph/Discovery/CoordinateWiseAdditivity/PrimitiveDifference.lean
+  - fm/lean/Aleph/Discovery/L1ObstructionFramework/LpCochains.lean
+  - fm/lean/Aleph/Discovery/L1ObstructionFramework/LpGeneralCertificate.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction/AlephBridge.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction/CAQD/AxiomAudit.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction/CAQD/Core.lean
@@ -7350,8 +7435,10 @@ file_inventory:
   - fm/lean/Aleph/Discovery/ProjectionObstruction/Presheaf/SheafContextuality.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction/Presheaf/StrictCompletion.lean
   - fm/lean/Aleph/Discovery/ProjectionObstruction.lean
-  - fm/lean/Aleph/Education/AlephWords.lean
+  - fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/Core.lean
+  - fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/WdpBatch5.lean
   - fm/lean/Aleph/Education/aleph_dag.json
+  - fm/lean/Aleph/Education/AlephWords.lean
   - fm/lean/Aleph/Education/build_aleph_dag.py
   - fm/lean/Aleph/Education/validate_taxonomy.py
   - fm/lean/Aleph/ExtremalQuotient.lean
@@ -7360,9 +7447,9 @@ file_inventory:
   - fm/lean/Aleph/HadamardGate.lean
   - fm/lean/Aleph/HamiltonJacobi.lean
   - fm/lean/Aleph/IDEA_DEDUPLICATION.md
-  - fm/lean/Aleph/IRSource.lean
   - fm/lean/Aleph/IrLedgerCore.lean
   - fm/lean/Aleph/IrLedgerCounterexamples.lean
+  - fm/lean/Aleph/IRSource.lean
   - fm/lean/Aleph/LGGRPrimitiveDifference.lean
   - fm/lean/Aleph/LiftReceipt.lean
   - fm/lean/Aleph/NormalForm.lean
@@ -7370,7 +7457,6 @@ file_inventory:
   - fm/lean/Aleph/OmegaCodex/Presentation.lean
   - fm/lean/Aleph/OmegaCodex/ReadoutDescent.lean
   - fm/lean/Aleph/OmegaCodex/Recovery.lean
-  - fm/lean/Aleph/AlephPhysics.lean
   - fm/lean/Aleph/PhysicsAscent.lean
   - fm/lean/Aleph/PortGluing.lean
   - fm/lean/Aleph/README.md
@@ -7452,20 +7538,3 @@ file_inventory:
   - fm/lean/Aleph/UniqueMarkQuery.lean
   - fm/lean/Aleph/UnorderedPairs.lean
   - fm/lean/Aleph/WitnessRelation.lean
-  - fm/lean/Aleph/Woland/AdditiveRepair.lean
-  - fm/lean/Aleph/Woland/DirectedSystem.lean
-  - fm/lean/Aleph/Woland/GradedFactorization.lean
-  - fm/lean/Aleph/Woland/Operads/AxiomAudit.lean
-  - fm/lean/Aleph/Woland/Operads/Colours.lean
-  - fm/lean/Aleph/Woland/Operads/Planar.lean
-  - fm/lean/Aleph/Woland/Operads/Polarized.lean
-  - fm/lean/Aleph/Woland/Operads/Subcolours.lean
-  - fm/lean/Aleph/Woland/Operads/WolandSwarm.lean
-  - fm/lean/Aleph/Woland/Operads.lean
-  - fm/lean/Aleph/Woland/ProjectionCertificate.lean
-  - fm/lean/Aleph/Woland/README.md
-  - fm/lean/Aleph/Woland/RetinueRun.lean
-  - fm/lean/Aleph/_aleph_tree.json
-  - fm/lean/Aleph/_aleph_tree.yaml
-  - fm/lean/Aleph/build_aleph_tree.py
-  - fm/lean/Aleph/check_import_boundary.py
