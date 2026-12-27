@@ -1,5 +1,0 @@
-{"aggregate_id": 1, "aggregate_name": "Form", "pali_term": "Rupa", "sanskrit_term": null, "ordinal": 1, "description": "Physical body and material phenomena", "examples": null, "h_weight": 0.6, "f_weight": 0.5, "s_weight": 0.5}
-{"aggregate_id": 2, "aggregate_name": "Feeling", "pali_term": "Vedana", "sanskrit_term": null, "ordinal": 2, "description": "Pleasant, unpleasant, or neutral sensations", "examples": null, "h_weight": 0.7, "f_weight": 0.6, "s_weight": 0.5}
-{"aggregate_id": 3, "aggregate_name": "Perception", "pali_term": "Sanna", "sanskrit_term": null, "ordinal": 3, "description": "Recognition and categorization", "examples": null, "h_weight": 0.7, "f_weight": 0.5, "s_weight": 0.5}
-{"aggregate_id": 4, "aggregate_name": "Mental Formations", "pali_term": "Sankhara", "sanskrit_term": null, "ordinal": 4, "description": "Volition, emotions, thoughts", "examples": null, "h_weight": 0.7, "f_weight": 0.6, "s_weight": 0.5}
-{"aggregate_id": 5, "aggregate_name": "Consciousness", "pali_term": "Vinnana", "sanskrit_term": null, "ordinal": 5, "description": "Awareness of objects", "examples": null, "h_weight": 0.6, "f_weight": 0.5, "s_weight": 0.6}

@@ -1,7 +1,0 @@
-{"indicator_type_id": 1, "indicator_type_code": "domain", "indicator_type_name": "Domain"}
-{"indicator_type_id": 2, "indicator_type_code": "ip", "indicator_type_name": "IP Address"}
-{"indicator_type_id": 3, "indicator_type_code": "hash", "indicator_type_name": "File Hash"}
-{"indicator_type_id": 4, "indicator_type_code": "email", "indicator_type_name": "Email"}
-{"indicator_type_id": 5, "indicator_type_code": "url", "indicator_type_name": "URL"}
-{"indicator_type_id": 6, "indicator_type_code": "pattern", "indicator_type_name": "Pattern"}
-{"indicator_type_id": 7, "indicator_type_code": "asn", "indicator_type_name": "ASN"}

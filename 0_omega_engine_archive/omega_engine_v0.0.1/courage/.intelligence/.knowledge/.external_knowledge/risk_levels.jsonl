@@ -1,5 +1,0 @@
-{"risk_level_id": 1, "risk_level_code": "critical", "risk_level_name": "Critical", "severity_order": 1, "description": "Immediate threat requiring urgent action"}
-{"risk_level_id": 2, "risk_level_code": "high", "risk_level_name": "High", "severity_order": 2, "description": "Significant threat requiring prompt attention"}
-{"risk_level_id": 3, "risk_level_code": "medium", "risk_level_name": "Medium", "severity_order": 3, "description": "Moderate threat requiring monitoring"}
-{"risk_level_id": 4, "risk_level_code": "low", "risk_level_name": "Low", "severity_order": 4, "description": "Minor threat with limited impact"}
-{"risk_level_id": 5, "risk_level_code": "informational", "risk_level_name": "Informational", "severity_order": 5, "description": "No direct threat, context only"}
