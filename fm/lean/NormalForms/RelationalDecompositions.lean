@@ -430,3 +430,4 @@ theorem fagin_mvd_lossless_join {Attr Val : Type} [DecidableEq Attr]
 #print axioms fagin_mvd_lossless_join
 
 end NormalForms.RelationalDecompositions
+

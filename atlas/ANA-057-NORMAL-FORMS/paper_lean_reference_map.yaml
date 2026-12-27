@@ -9,7 +9,7 @@ temp_testing_ground: atlas/ANA-057-NORMAL-FORMS/lean4
 toolchain: leanprover/lean4:v4.35.0
 last_build_command: "lake build NormalForms (cwd: fm/lean)"
 last_build_exit_code: 0
-last_build_jobs: 23
+last_build_jobs: 24
 
 claims:
   - claim_id: NF-03
@@ -107,17 +107,37 @@ claims:
 
   - claim_id: NF-07
     regime: data_at_rest
-    status: STAGED_TEMP_LEAN4
-    canonical_file: null
+    status: MECHANIZED_CANONICAL
+    canonical_file: fm/lean/NormalForms/RelationalDecompositions.lean
     staging_file: atlas/ANA-057-NORMAL-FORMS/lean4/NormalForms.lean
     declarations:
-      - NormalForms.heath_lossless_join
-      - NormalForms.fagin_mvd_lossless_join
-      - NormalForms.fd_implies_mvd
-      - NormalForms.route0NF_sound
+      - NormalForms.RelationalDecompositions.route0NF_sound
+      - NormalForms.RelationalDecompositions.agreeOnB_eq_true_iff
+      - NormalForms.RelationalDecompositions.satisfiesFDB_sound
+      - NormalForms.RelationalDecompositions.fd_set_invariant
+      - NormalForms.RelationalDecompositions.fd_implies_mvd
+      - NormalForms.RelationalDecompositions.heath_lossless_join
+      - NormalForms.RelationalDecompositions.fagin_mvd_lossless_join
     owe_ids: []
-    axioms_observed: unpromoted_staging
-    scope_note: Staged monolithic draft with commented DRAFT placeholders; requires extraction and v4.35.0 promotion into fm/lean/NormalForms/.
+    axioms_observed:
+      route0NF_sound: []
+      agreeOnB_eq_true_iff: []
+      satisfiesFDB_sound: []
+      fd_set_invariant: []
+      fd_implies_mvd: []
+      heath_lossless_join: []
+      fagin_mvd_lossless_join: []
+    scope_note: Promoted from staged NormalForms.lean Sections 1, 3, and 4; core Init only with zero axioms across all 7 printed theorems.
+
+  - claim_id: NF-27
+    regime: data_at_rest
+    status: OPEN
+    canonical_file: null
+    staging_file: atlas/ANA-057-NORMAL-FORMS/lean4/NormalForms.lean
+    declarations: []
+    owe_ids: []
+    axioms_observed: open
+    scope_note: Remaining unpromoted classical obligations (Codd-Zaniolo 3NF, EKNF/ETNF/5NF inclusions, DKNF fragment characterization, NF2 nest/unnest isomorphism).
 
   - claim_id: NF-08
     regime: data_in_motion
@@ -441,5 +461,5 @@ claims:
     declarations: []
     owe_ids: []
     axioms_observed: open
-    scope_note: 60 declared contract proof_obligations tracked in docs/normal_forms/000_normal_forms/atlas_claim_ledger.md remain open.
+    scope_note: 60 declared contract proof_obligations tracked in docs/normal_forms/atlas_claim_ledger.md remain open.
 
