@@ -1050,6 +1050,8 @@ roots = [
   "ClassicalHigherSpectrum",
   "ClassicalRelationalClosure",
   "BqnfReturnRouting",
+  "BqnfSpanningForestExactness",
+  "SimplicialBoundaryHomology",
   "CochainHodgeAndFsp",
   "DerivationAndRuntimeContracts",
   "SwitchingNormalForm",
