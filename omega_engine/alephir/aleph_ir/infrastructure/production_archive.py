@@ -18,7 +18,7 @@ import zlib
 from pathlib import Path
 
 from ..domain.detect_pairs import bucket_pairs
-from ..domain.export_receipt import parse_export_receipts
+from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA
 from ..domain.generalize import anti_unify
 from ..infrastructure.index_builds import ingest_records, upsert_module_build
 from ..infrastructure.index_schema import connect, init_db
@@ -328,11 +328,14 @@ def receipt_problem(receipt, toolchain=TOOLCHAIN):
     identity = str(receipt.get("compiler_identity") or "")
     if not identity.startswith(toolchain):
         return "wrong-toolchain"
-    if receipt.get("truncation") is True:
+    if receipt.get("truncation") is not False:
         return "truncated-export"
+    if receipt.get("schema") != EXPORT_RECEIPT_SCHEMA:
+        return "wrong-schema"
     if receipt.get("process_outcome") != "emitted":
         return "export-not-emitted"
-    if receipt.get("records_emitted") in (0, None):
+    emitted = receipt.get("records_emitted")
+    if type(emitted) is not int or emitted <= 0:
         return "empty-export"
     return None
 

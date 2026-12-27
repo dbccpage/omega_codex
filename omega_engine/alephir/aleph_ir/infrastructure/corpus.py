@@ -9,7 +9,7 @@ from ..domain import ir
 
 from ..infrastructure import index_builds as _index_builds
 from ..infrastructure import index_schema as _index_schema
-from ..domain.export_receipt import parse_export_receipts
+from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA, parse_export_receipts
 
 
 def wire(value):
@@ -81,7 +81,7 @@ def ingest(conn, directory, package, compiler):
         module = receipt.get("module_identity")
         if (not module or receipt.get("module_identity_complete") is not True
                 or receipt.get("compiler_identity") != compiler
-                or receipt.get("schema") != "aleph_ir.domain.export_receipt/v1"
+                or receipt.get("schema") != EXPORT_RECEIPT_SCHEMA
                 or receipt.get("process_outcome") != "emitted"
                 or receipt.get("truncation") is not False):
             raise ValueError(f"{path}: incomplete or incompatible export")

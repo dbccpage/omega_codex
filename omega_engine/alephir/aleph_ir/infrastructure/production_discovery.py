@@ -216,7 +216,9 @@ def _export(module_root, export_lean, module, olean, jsonl_path, log_path, env, 
     jsonl_path.write_text(text if text.endswith("\n") or not text else text + "\n",
                           encoding="utf-8", newline="\n")
     receipts = parse_export_receipts(err.decode("utf-8", "replace"))
-    receipt = receipts[-1] if receipts else None
+    if len(receipts) > 1:
+        return text, None, f"duplicate-export-receipt: {len(receipts)}"
+    receipt = receipts[0] if receipts else None
     return text, receipt, ""
 
 

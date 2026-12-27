@@ -17,6 +17,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Sequence
 
+from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA
 from ..infrastructure import engine_client
 from ..infrastructure.inventory_store import Inventory
 
@@ -266,7 +267,7 @@ def export_oleans_batched(
                     rec = json.loads(line)
                 except ValueError:
                     continue
-                if isinstance(rec, dict) and rec.get("schema") == "aleph_ir.domain.export_receipt/v1":
+                if isinstance(rec, dict) and rec.get("schema") == EXPORT_RECEIPT_SCHEMA:
                     batch_recs.append(rec)
         return seen, omitted, batch_recs, rc, stderr_tail, batch_rss, batch_dropped, timed_out
 
