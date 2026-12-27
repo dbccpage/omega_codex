@@ -203,11 +203,12 @@ OWNERS = {
 }
 
 
-def _check_edges(nodes: list[str], required: set[str], compiler: str) -> None:
+def _check_edges(nodes: list[str], required: set[str], compiler: str,
+                 owners: dict[str, str] = OWNERS) -> None:
     for name in sorted(required):
         matches = [n for n in nodes
                    if n.rsplit("::", 1)[-1].rsplit("#", 1)[0] == name]
-        expected = f"decl:{PACKAGE}@{compiler}::{OWNERS[name]}::{name}#"
+        expected = f"decl:{PACKAGE}@{compiler}::{owners[name]}::{name}#"
         if (len(matches) != 1 or not matches[0].startswith(expected)
                 or not matches[0][len(expected):].isdigit()):
             raise DependencyError(f"missing, ambiguous or misbound dependency: {name}")

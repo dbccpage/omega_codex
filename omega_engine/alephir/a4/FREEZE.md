@@ -194,3 +194,28 @@ encoding, the budget, or the commands:
 2. `run_a4.py` preserves a pre-existing `a3_gate` section when it
    rewrites `A4-evidence.json`, so the Step 1 gate summary recorded
    at the base stays attached to the evidence file.
+
+## Review replay after the freeze
+
+The original evidence above remains historical. Run the following from
+the repository root after building the Rust binary. The replay writes
+fresh evidence without copying an old A3 gate into a new run.
+
+```sh
+(cd omega_engine/alephir && python a4/run_a4.py --evidence /tmp/A4-replay.json)
+```
+
+The runner generates four files named `arm_{wdp,aleph}_case{A,B}.lean`.
+Use a fresh `--work-dir` to retain them. Each elaborates identical generated
+data. Bare WDP imports only its own executable checker. The integrated
+arm imports the bridge. Neither imports compiled answers. The original
+timings used a common import of the full case module and are not directly
+comparable with these timings.
+
+Checker timings include Lean startup, data elaboration and mutations.
+The shared six-module export, ingestion and queries have a separate wall
+time and are run once for both cases. Checker budgets use elapsed time
+and peak child RSS, with memory scored after execution. Generation uses
+elapsed time and peak Python allocations. These are not aggregate memory
+measurements of the whole pipeline. The audit now requires all five
+bridge results and all six case results, allowing only propext and Quot.sound.

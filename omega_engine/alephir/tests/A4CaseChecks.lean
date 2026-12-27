@@ -66,3 +66,5 @@ end A4CaseChecks
 #print axioms AlephIR.A4Cases.caseB_not_derivable
 #print axioms AlephIR.A4Cases.caseA_wdp_proof_accepted
 #print axioms AlephIR.A4Cases.caseB_wdp_countermodel_accepted
+#print axioms AlephIR.A4Cases.caseA_aleph_proof_accepted
+#print axioms AlephIR.A4Cases.caseB_aleph_countermodel_accepted

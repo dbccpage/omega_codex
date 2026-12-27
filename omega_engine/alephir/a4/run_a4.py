@@ -29,7 +29,7 @@ What this run does, in the frozen order (see ``FREEZE.md``):
    the case-edge verification to refuse the copy.
 7. Runs ``tests/A4CaseChecks.lean`` (headline verdicts + axiom audit).
 
-Writes ``A4-evidence.json`` beside this file and prints a JSON
+Writes ``A4-replay.json`` beside this file and prints a JSON
 summary; exit code is nonzero on any failure. Name matches and
 dependency edges in the index are RETRIEVAL evidence only: Lean
 checked the theorems. AuthorityEffect: None.
@@ -39,7 +39,6 @@ from __future__ import annotations
 import argparse
 import json
 import os
-import resource
 import shutil
 import sqlite3
 import subprocess
@@ -114,14 +113,23 @@ ARM_CASES = {
 }
 
 _MEASURE_WRAPPER = r"""
-import json, resource, subprocess, sys, time
+import json, os, resource, signal, subprocess, sys, time
 cmd = json.loads(sys.argv[1])
 started = time.perf_counter()
-proc = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                        start_new_session=True, text=True)
+try:
+    stdout, stderr = proc.communicate(timeout=900)
+except subprocess.TimeoutExpired:
+    os.killpg(proc.pid, signal.SIGKILL)
+    stdout, stderr = proc.communicate()
+    proc.returncode = 124
 wall = time.perf_counter() - started
 peak_kb = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
-sys.stdout.write(proc.stdout)
-sys.stderr.write(proc.stderr)
+if sys.platform == "darwin":
+    peak_kb //= 1024
+sys.stdout.write(stdout)
+sys.stderr.write(stderr + "\n")
 print(json.dumps({"exit_code": proc.returncode, "wall_seconds": round(wall, 3),
                   "peak_child_rss_kb": peak_kb}), file=sys.stderr)
 sys.exit(0)
@@ -137,26 +145,49 @@ def measure(cmd: list[str], cwd: Path, env_extra: dict | None = None) -> dict:
         [sys.executable, "-c", _MEASURE_WRAPPER, json.dumps(cmd)],
         cwd=cwd, env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
         text=True)
-    stats = {}
-    stderr = proc.stderr
-    for line in reversed(stderr.strip().splitlines()):
-        try:
-            stats = json.loads(line)
-            stderr = stderr[: stderr.rfind(line)].strip()
-            break
-        except (ValueError, json.JSONDecodeError):
-            continue
-    return {"exit_code": stats.get("exit_code", proc.returncode),
-            "wall_seconds": stats.get("wall_seconds"),
-            "peak_child_rss_kb": stats.get("peak_child_rss_kb"),
+    stderr, _, last = proc.stderr.rstrip().rpartition("\n")
+    if proc.returncode:
+        raise a3.PipelineError(f"measurement failed: {proc.stderr[-500:]}")
+    stats = json.loads(last)
+    return {"exit_code": stats["exit_code"],
+            "wall_seconds": stats["wall_seconds"],
+            "peak_child_rss_kb": stats["peak_child_rss_kb"],
             "stdout": proc.stdout, "stderr": stderr}
 
 
-def arm_file(lines: list[str]) -> str:
-    body = "\n\n".join(lines)
-    return ("import AlephIR.A4Cases\n\n"
-            "open AlephIR.WdpReasoning\nopen AlephIR.A4Cases\n\n"
-            f"{body}\n")
+def arm_file(arm: str, lines: list[str], certs: dict) -> str:
+    # Both arms elaborate the same data without importing compiled answers.
+    header = ("import WitnessedDifference.ExecutableReasoning\n"
+              f"abbrev WTheory := {WDP}.FiniteTheory\n"
+              f"abbrev WProof := {WDP}.ProofCertificate\n"
+              f"abbrev WModel := {WDP}.ModelCertificate"
+              if arm == "wdp" else
+              "import AlephIR.WdpReasoning\nopen AlephIR.WdpReasoning")
+    return "\n".join([header, *generate_a4.case_definitions(certs), *lines, ""])
+
+
+def score(m: dict, accepted: str) -> str:
+    if (m["exit_code"] == 124 or m["wall_seconds"] > 900
+            or m["peak_child_rss_kb"] > 4 * 1024**2):
+        return "timeout"
+    return "refusal" if m["exit_code"] else "accepted " + accepted
+
+
+def validate_audit(lines: list[str]) -> None:
+    expected = set(a3.REQUIRED_EDGES) | set(CASE_DECLS)
+    seen = set()
+    for line in lines:
+        name, sep, axioms = line.partition(" depends on axioms: [")
+        if sep and axioms.endswith("]"):
+            if not set(axioms[:-1].split(", ")) <= {"propext", "Quot.sound"}:
+                raise a3.PipelineError(f"unexpected axiom: {line}")
+        elif line.endswith(" does not depend on any axioms"):
+            name = line.removesuffix(" does not depend on any axioms")
+        else:
+            raise a3.PipelineError(f"invalid axiom report: {line}")
+        seen.add(name.strip("'"))
+    if seen != expected or len(lines) != len(expected):
+        raise a3.PipelineError("incomplete or duplicate axiom audit")
 
 
 def check_case_edges(bin_path: Path, db_path: Path, compiler: str) -> dict:
@@ -183,19 +214,8 @@ def check_case_edges(bin_path: Path, db_path: Path, compiler: str) -> dict:
                                     "--name", theorem, "--depth", "1"])
         if not deps.get("index_coverage_complete"):
             raise a3.DependencyError(f"{theorem}: index coverage incomplete")
-        # Edge targets are full declaration names here (unlike the A3
-        # bridge edges, whose targets live in other modules under short
-        # names); match on the node identity suffix directly.
-        for target in sorted(required):
-            matches = [n for n in deps.get("nodes", [])
-                       if n.rsplit("::", 1)[-1].rsplit("#", 1)[0] == target]
-            expected_prefix = f"decl:{a3.PACKAGE}@{compiler}::"
-            if (len(matches) != 1
-                    or not matches[0].startswith(expected_prefix)
-                    or target not in matches[0]):
-                raise a3.DependencyError(
-                    f"missing, ambiguous or misbound case dependency: "
-                    f"{theorem} -> {target}")
+        a3._check_edges(deps.get("nodes", []), required, compiler,
+                        {name: "AlephIR.WdpReasoning" for name in required})
         retrieved[theorem] = sorted(required)
     return retrieved
 
@@ -220,7 +240,7 @@ def negative_control(bin_path: Path, db_path: Path, compiler: str,
         raise a3.PipelineError("negative control: no edge was deleted")
     try:
         check_case_edges(bin_path, broken, compiler)
-    except (a3.PipelineError, a3.DependencyError) as exc:
+    except a3.DependencyError as exc:
         return {"edge_deleted": "AlephIR.A4Cases.caseA_derivable -> "
                 "AlephIR.WdpReasoning.proof_sound",
                 "rows_deleted": deleted,
@@ -235,7 +255,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="run_a4")
     parser.add_argument("--work-dir", type=Path, default=None)
     parser.add_argument("--evidence", type=Path,
-                        default=HERE / "A4-evidence.json")
+                        default=HERE / "A4-replay.json")
     args = parser.parse_args(argv)
 
     root = a3.repo_root()
@@ -243,13 +263,6 @@ def main(argv: list[str] | None = None) -> int:
     ev: dict = {"schema": "aleph_ir.a4_evidence/v1",
                 "authority_effect": "None",
                 "base_note": "see FREEZE.md for the pinned base"}
-    if args.evidence.exists():
-        try:
-            prior = json.loads(args.evidence.read_text())
-            if "a3_gate" in prior:
-                ev["a3_gate"] = prior["a3_gate"]
-        except (ValueError, OSError):
-            pass
     try:
         bindir = a3.lean_bindir()
         lean = str(bindir / "lean")
@@ -297,6 +310,8 @@ def main(argv: list[str] | None = None) -> int:
                                "chaining (labelled recomputation, not "
                                "the reviewer's reference)",
             }
+            if gen_wall > 300 or gen_peak > 4 * 1024**3:
+                raise a3.PipelineError("generation timeout")
             # 2. Build (includes the compiled case results).
             m = measure([lake, "build", "@Eschaton/AlephIR"], fm_lean,
                         path_extra)
@@ -314,16 +329,16 @@ def main(argv: list[str] | None = None) -> int:
                     raise a3.PipelineError(f"missing built olean for {module}")
                 pairs.append((module, olean))
             # 3. Arms 1 and 2, per case: checker files.
+            failures = []
             ev["arms"] = {}
             for arm in ("wdp", "aleph"):
                 ev["arms"][arm] = {}
                 for case in ("A", "B"):
                     path = work / f"arm_{arm}_case{case}.lean"
-                    path.write_text(arm_file(ARM_CASES[case][arm]))
+                    path.write_text(arm_file(arm, ARM_CASES[case][arm], certs))
                     m = measure([lake, "env", "lean", str(path)], fm_lean,
                                 path_extra)
-                    outcome = ("accepted " + ARM_CASES[case]["accepted"]
-                               if m["exit_code"] == 0 else "refusal")
+                    outcome = score(m, ARM_CASES[case]["accepted"])
                     ev["arms"][arm][case] = {
                         "outcome": outcome,
                         "exit_code": m["exit_code"],
@@ -332,11 +347,13 @@ def main(argv: list[str] | None = None) -> int:
                         "manual_steps": 0,
                         "checks_in_file": len(ARM_CASES[case][arm]),
                     }
-                    if m["exit_code"] != 0:
-                        raise a3.PipelineError(
-                            f"arm {arm} case {case} failed: "
-                            f"{m['stderr'][-1500:]}")
+                    if outcome in {"timeout", "refusal"}:
+                        failures.append(f"{arm} {case}: {outcome} "
+                                        + (m["stdout"] + m["stderr"])[-500:])
+            if failures:
+                raise a3.PipelineError("\n".join(failures))
             # 4. A3 path: proof-bearing export, fresh ingestion, queries.
+            indexing_started = time.perf_counter()
             records_path = work / "records.jsonl"
             stderr_path = work / "export.stderr"
             cmd = [lean, "--run", str(fm_lean / "AlephIR" / "ExportIR.lean"),
@@ -432,10 +449,12 @@ def main(argv: list[str] | None = None) -> int:
                                  "retrieval evidence only; Lean checked "
                                  "the theorems",
             }
+            ev["a3_path"]["shared_wall_seconds"] = round(
+                time.perf_counter() - indexing_started, 3)
             ev["negative_control"] = negative_control(
                 bin_path, db_path, compiler, work)
             # 5. Compiled checks file + axiom audit.
-            checks = root_checks = (root / "omega_engine" / "alephir"
+            checks = (root / "omega_engine" / "alephir"
                                     / "tests" / "A4CaseChecks.lean")
             m = measure([lake, "env", "lean", str(checks)], fm_lean,
                         path_extra)
@@ -450,6 +469,7 @@ def main(argv: list[str] | None = None) -> int:
             if m["exit_code"] != 0:
                 raise a3.PipelineError(
                     f"A4CaseChecks.lean failed: {m['stderr'][-1500:]}")
+            validate_audit(ev["case_checks_file"]["axiom_audit"])
             ev["ok"] = True
     except (a3.PipelineError, OSError, ValueError, KeyError, TypeError,
             sqlite3.Error) as exc:

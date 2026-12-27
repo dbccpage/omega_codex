@@ -18,7 +18,9 @@ from __future__ import annotations
 import hashlib
 import json
 import os
-import shutil
+import sqlite3
+import tempfile
+from unittest.mock import patch
 import subprocess
 import sys
 import unittest
@@ -30,6 +32,7 @@ REPO = ROOT.parents[1]
 sys.path.insert(0, str(A4))
 
 import generate_a4  # noqa: E402
+import run_a4  # noqa: E402
 
 
 class TestFrozenInput(unittest.TestCase):
@@ -124,12 +127,71 @@ class TestRegenerationIdentity(unittest.TestCase):
         self.assertEqual(committed, generate_a4.render_lean(fresh))
 
 
+class TestReplay(unittest.TestCase):
+    def test_arm_isolation(self):
+        certs = generate_a4.generate(generate_a4.load_input())
+        for arm in ("wdp", "aleph"):
+            source = run_a4.arm_file(arm, run_a4.ARM_CASES["A"][arm], certs)
+            self.assertNotIn("import AlephIR.A4Cases", source)
+            if arm == "wdp":
+                self.assertNotIn("AlephIR", source)
+
+    def test_budget(self):
+        m = dict(exit_code=0, wall_seconds=900, peak_child_rss_kb=4194304)
+        self.assertEqual(run_a4.score(m, "proof"), "accepted proof")
+        for change in (dict(exit_code=124), dict(wall_seconds=901),
+                       dict(peak_child_rss_kb=4194305)):
+            self.assertEqual(run_a4.score(m | change, "proof"), "timeout")
+        self.assertEqual(run_a4.score(m | dict(exit_code=1), "proof"), "refusal")
+
+    def test_axiom_audit(self):
+        lines = [f"'{name}' depends on axioms: [propext]"
+                 for name in [*run_a4.a3.REQUIRED_EDGES, *run_a4.CASE_DECLS]]
+        run_a4.validate_audit(lines)
+        for bad in ([], lines[:-1], lines + lines[:1],
+                    [lines[0].replace("propext", "sorryAx"), *lines[1:]]):
+            with self.assertRaises(run_a4.a3.PipelineError):
+                run_a4.validate_audit(bad)
+
+    def test_wrong_bridge_owner(self):
+        def engine(_, args):
+            name = args[args.index("--name") + 1]
+            if args[0] == "query":
+                return [dict(name=name, package=run_a4.a3.PACKAGE,
+                             module="AlephIR.A4Cases", kind="theorem",
+                             checked_toolchain="4.35.0")]
+            target, = run_a4.CASE_EDGES[name]
+            node = f"decl:{run_a4.a3.PACKAGE}@4.35.0::Wrong::{target}#1"
+            return dict(index_coverage_complete=True, nodes=[node])
+        with patch.object(run_a4.a3, "engine", engine):
+            with self.assertRaises(run_a4.a3.DependencyError):
+                run_a4.check_case_edges(Path("bin"), Path("db"), "4.35.0")
+
+    def test_engine_failure_cannot_pass_negative_control(self):
+        with tempfile.TemporaryDirectory() as directory:
+            db = Path(directory) / "index.sqlite"
+            conn = sqlite3.connect(db)
+            conn.executescript("""
+                CREATE TABLE declaration(id, name);
+                CREATE TABLE decl_dep(decl_id, target_name);
+                INSERT INTO declaration VALUES(1, 'AlephIR.A4Cases.caseA_derivable');
+                INSERT INTO decl_dep VALUES(1, 'AlephIR.WdpReasoning.proof_sound');
+            """)
+            conn.close()
+            err = run_a4.a3.PipelineError("engine unavailable")
+            with patch.object(run_a4, "check_case_edges", side_effect=err):
+                with self.assertRaisesRegex(run_a4.a3.PipelineError, "unavailable"):
+                    run_a4.negative_control(Path("bin"), db, "4.35.0", db.parent)
+
+
 class TestLeanChecksWhenBuilt(unittest.TestCase):
     def test_a4_case_checks_file(self):
         olean = (REPO / "fm" / "lean" / ".lake" / "build" / "lib" / "lean"
                  / "AlephIR" / "A4Cases.olean")
-        lean_home = (Path.home() / ".elan" / "toolchains"
-                     / "leanprover--lean4---v4.35.0" / "bin")
+        try:
+            lean_home = run_a4.a3.lean_bindir()
+        except run_a4.a3.PipelineError:
+            self.skipTest("Lean unavailable")
         if not olean.exists() or not (lean_home / "lake").exists():
             self.skipTest("A4Cases not built or Lean 4.35.0 unavailable")
         env = dict(os.environ)
