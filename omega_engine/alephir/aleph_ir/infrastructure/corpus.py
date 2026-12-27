@@ -115,6 +115,20 @@ def ingest(conn, directory, package, compiler):
 
 
 def checked_records(stream, receipt, digest):
+    # EPIC000 A3 follow-up (a): enforce the receipt's proof_body_policy
+    # against the records themselves.  The policy must be present, must
+    # agree with the receipt's extracted-proof flags, and must match the
+    # theorem bodies actually carried: with proofs "omitted" no theorem
+    # record may carry a body; with proofs "included" every theorem
+    # record must carry one (ExportIR's own behaviour on both settings).
+    policy = receipt.get("proof_body_policy")
+    if policy not in ("included", "omitted"):
+        raise ValueError("export receipt has no usable proof_body_policy")
+    if receipt.get("theorem_body_is_extracted_proof") is not (policy == "included"):
+        raise ValueError("proof_body_policy disagrees with "
+                         "theorem_body_is_extracted_proof")
+    if receipt.get("omitted_theorem_body_is_extracted_proof") is not False:
+        raise ValueError("omitted theorem body claimed as extracted proof")
     actual = hashlib.sha256()
     count = 0
     for line in stream:
@@ -123,6 +137,13 @@ def checked_records(stream, receipt, digest):
         if (record.module != receipt["module_identity"] or not record.type_tree
                 or record.source_file != receipt["requested_artifact"]):
             raise ValueError("record and receipt disagree")
+        if record.kind == "theorem":
+            if policy == "omitted" and record.body_tree is not None:
+                raise ValueError("theorem body present under "
+                                 "proof_body_policy=omitted")
+            if policy == "included" and record.body_tree is None:
+                raise ValueError("theorem body missing under "
+                                 "proof_body_policy=included")
         count += 1
         yield record
     if count != receipt["records_emitted"] or actual.hexdigest() != digest:

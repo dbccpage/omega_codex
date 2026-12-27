@@ -270,6 +270,11 @@ for module, path in pairs:
                "module_identity_complete": True,
                "records_emitted": 2 if mode == "count_mismatch" else 1,
                "process_outcome": "emitted",
+               # EPIC000 A3 (a): the proof-body wire fields ExportIR
+               # always emits (this fake run requests no proofs).
+               "proof_body_policy": "omitted",
+               "theorem_body_is_extracted_proof": False,
+               "omitted_theorem_body_is_extracted_proof": False,
                "truncation": mode == "truncated"}
     line = json.dumps(receipt) + "\\n"
     sys.stderr.write(line * 2 if mode == "duplicate" else line)

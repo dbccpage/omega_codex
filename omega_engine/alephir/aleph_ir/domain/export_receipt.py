@@ -50,7 +50,14 @@ def build_export_receipt(*, requested_artifact, artifact_bytes,
 
 
 def parse_export_receipts(stderr_text):
-    """JSON lines on stderr whose kind is ``export_receipt``."""
+    """JSON lines on stderr whose kind is ``export_receipt``.
+
+    Non-JSON stderr noise is skipped.  A line that carries the
+    export-receipt marker but does not parse as JSON is a truncated or
+    malformed receipt: it must fail explicitly here, never be silently
+    dropped (a dropped receipt otherwise surfaces downstream only as a
+    misleading zero count).  EPIC000 A3 follow-up (b).
+    """
     found = []
     for line in stderr_text.splitlines():
         text = line.strip()
@@ -59,6 +66,10 @@ def parse_export_receipts(stderr_text):
         try:
             obj = json.loads(text)
         except json.JSONDecodeError:
+            if text.startswith("{") and "export_receipt" in text:
+                raise ValueError(
+                    "truncated or malformed export receipt line in stderr"
+                ) from None
             continue
         if isinstance(obj, dict) and obj.get("kind") == "export_receipt":
             found.append(obj)
