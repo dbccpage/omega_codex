@@ -31,7 +31,7 @@ Pipeline, all under one pin (the checkout this file lives in):
 Exit code is nonzero on any failure; a JSON summary is printed either
 way.  ``--negative-control`` additionally copies the fresh database,
 deletes one required dependency edge from the copy, and requires the
-verification to fail on the copy (the run then exits nonzero itself,
+verification to fail on the copy (the run succeeds only if the control detects the deletion,
 reporting the control's outcome in the summary).
 
 AuthorityEffect: None.
@@ -96,6 +96,10 @@ class PipelineError(Exception):
     """A pipeline step failed; the run must exit nonzero."""
 
 
+class DependencyError(PipelineError):
+    """A missing or misbound dependency, including an incomplete index."""
+
+
 def repo_root() -> Path:
     # .../omega_engine/alephir/aleph_ir/entrypoints/wdp_reasoning.py
     return Path(__file__).resolve().parents[4]
@@ -153,6 +157,10 @@ def engine(bin_path: Path, args: list[str]) -> dict:
     except OSError as exc:
         raise PipelineError(f"cannot run aleph-ir: {exc}") from exc
     if proc.returncode != 0:
+        if args[0] == "deps" and proc.returncode == 11 and proc.stdout:
+            payload = json.loads(proc.stdout).get("payload", {})
+            if payload.get("code") == "incomplete-index-coverage":
+                raise DependencyError(payload["detail"])
         raise PipelineError(
             f"aleph-ir {' '.join(args[:1])} refused (exit {proc.returncode}): "
             f"{proc.stdout.strip()[-500:]}")
@@ -163,12 +171,46 @@ def engine(bin_path: Path, args: list[str]) -> dict:
     return envelope["payload"]
 
 
-def _dep_names(nodes: list[str]) -> set[str]:
-    names = set()
-    for node in nodes:
-        # decl:<package>@<compiler>::<module>::<name>#<id>
-        names.add(node.rsplit("::", 1)[-1].rsplit("#", 1)[0])
-    return names
+def _artifact_digest(path: Path) -> str:
+    """Match ExportIR.lean's FNV-1a-64 checksum of the compiled file."""
+    value = 0xcbf29ce484222325
+    for byte in path.read_bytes():
+        value = ((value ^ byte) * 0x100000001b3) & 0xffffffffffffffff
+    return f"{value:016x}"
+
+
+def _check_artifact(receipt: dict, path: Path, version: str) -> None:
+    if (receipt.get("requested_artifact") != str(path)
+            or receipt.get("artifact_digest_alg") != "fnv-1a-64"
+            or receipt.get("artifact_digest") != _artifact_digest(path)
+            or receipt.get("compiler_identity") != version
+            or receipt.get("filtering_policy") != "skip-internal-and-private"
+            or receipt.get("omitted_theorem_body_is_extracted_proof") is not False
+            or type(receipt.get("records_emitted")) is not int):
+        raise PipelineError(f"receipt does not match pinned artifact {path}")
+
+
+# Expected owners of the direct dependencies, independent of the index.
+OWNERS = {
+    WDP_DERIVABLE: MODULES[0][0],
+    "WitnessedReasoning.Derivable": MODULES[2][0],
+    WDP_CHECK_PROOF: MODULES[1][0],
+    WDP_CHECK_MODEL: MODULES[1][0],
+    WDP_CHECK_PROOF + "_sound": MODULES[1][0],
+    WDP_CHECK_MODEL + "_sound": MODULES[1][0],
+    ALEPH_CHECK_PROOF: MODULES[3][0],
+    ALEPH_CHECK_MODEL: MODULES[3][0],
+}
+
+
+def _check_edges(nodes: list[str], required: set[str], compiler: str) -> None:
+    for name in sorted(required):
+        matches = [n for n in nodes
+                   if n.rsplit("::", 1)[-1].rsplit("#", 1)[0] == name]
+        expected = f"decl:{PACKAGE}@{compiler}::{OWNERS[name]}::{name}#"
+        if (len(matches) != 1 or not matches[0].startswith(expected)
+                or not matches[0][len(expected):].isdigit()):
+            raise DependencyError(f"missing, ambiguous or misbound dependency: {name}")
 
 
 def verify_index(bin_path: Path, db_path: Path, compiler: str) -> dict:
@@ -184,6 +226,10 @@ def verify_index(bin_path: Path, db_path: Path, compiler: str) -> dict:
             raise PipelineError(
                 f"query for {theorem}: expected exactly one declaration, "
                 f"got {len(exact)}")
+        if (exact[0].get("module") != "AlephIR.WdpReasoning"
+                or exact[0].get("package") != PACKAGE
+                or exact[0].get("kind") != "theorem"):
+            raise PipelineError(f"wrong declaration identity for {theorem}")
         if exact[0].get("checked_toolchain") != compiler:
             raise PipelineError(
                 f"{theorem}: checked_toolchain "
@@ -193,12 +239,8 @@ def verify_index(bin_path: Path, db_path: Path, compiler: str) -> dict:
                                  "--name", theorem, "--depth", "1"])
         if not deps.get("index_coverage_complete"):
             raise PipelineError(f"{theorem}: index coverage incomplete")
-        found = _dep_names(deps.get("nodes", []))
-        missing = sorted(required - found)
-        if missing:
-            raise PipelineError(
-                f"{theorem}: required dependency edges absent: {missing}")
-        retrieved[theorem] = sorted(required & found)
+        _check_edges(deps.get("nodes", []), required, compiler)
+        retrieved[theorem] = sorted(required)
     return retrieved
 
 
@@ -224,7 +266,7 @@ def negative_control(bin_path: Path, db_path: Path, compiler: str,
         raise PipelineError("negative control: no edge was deleted")
     try:
         verify_index(bin_path, broken, compiler)
-    except PipelineError as exc:
+    except DependencyError as exc:
         return {"edge_deleted": "AlephIR.WdpReasoning.proof_sound -> "
                 + ALEPH_CHECK_PROOF, "rows_deleted": deleted,
                 "verification_failed_as_required": True,
@@ -246,13 +288,13 @@ def main(argv: list[str] | None = None) -> int:
 
     root = repo_root()
     fm_lean = root / "fm" / "lean"
-    bindir = lean_bindir()
-    lean = str(bindir / "lean")
-    lake = str(bindir / "lake")
-    path_extra = {"PATH": f"{bindir}:{os.environ.get('PATH', '')}"}
     summary: dict = {"schema": "aleph_ir.wdp_reasoning/v1",
                      "authority_effect": "None"}
     try:
+        bindir = lean_bindir()
+        lean = str(bindir / "lean")
+        lake = str(bindir / "lake")
+        path_extra = {"PATH": f"{bindir}{os.pathsep}{os.environ.get('PATH', '')}"}
         bin_path = aleph_ir_binary(root)
         if args.work_dir:
             args.work_dir.mkdir(parents=True, exist_ok=True)
@@ -308,7 +350,8 @@ def main(argv: list[str] | None = None) -> int:
                 raise PipelineError(
                     f"expected {len(pairs)} receipts, got {len(receipts)}")
             per_module: dict[str, dict] = {}
-            compiler = None
+            compiler = (fm_lean / "lean-toolchain").read_text().strip().split(":v")[-1]
+            requested = dict(pairs)
             for receipt in receipts:
                 module = receipt.get("module_identity")
                 if receipt.get("schema") != EXPORT_RECEIPT_SCHEMA:
@@ -322,10 +365,9 @@ def main(argv: list[str] | None = None) -> int:
                         is not True:
                     raise PipelineError(
                         f"{module}: proof-body policy not honoured")
-                if compiler is None:
-                    compiler = receipt.get("compiler_identity")
-                elif receipt.get("compiler_identity") != compiler:
-                    raise PipelineError("receipts disagree on compiler")
+                if module not in requested or module in per_module:
+                    raise PipelineError(f"unexpected or duplicate module: {module}")
+                _check_artifact(receipt, requested[module], compiler)
                 per_module[module] = {
                     "exported": receipt.get("records_emitted"),
                     "inserted": None}
@@ -335,8 +377,14 @@ def main(argv: list[str] | None = None) -> int:
             with open(records_path) as fh:
                 for line in fh:
                     if line.strip():
-                        counts[json.loads(line)["module"]] = \
-                            counts.get(json.loads(line)["module"], 0) + 1
+                        record = json.loads(line)
+                        module = record["module"]
+                        if (module not in requested
+                                or record.get("source_file") != str(requested[module])
+                                or (record.get("kind") == "theorem"
+                                    and not record.get("body_tree"))):
+                            raise PipelineError(f"invalid source or missing proof: {module}")
+                        counts[module] = counts.get(module, 0) + 1
             for module, entry in per_module.items():
                 if counts.get(module) != entry["exported"]:
                     raise PipelineError(
@@ -384,7 +432,7 @@ def main(argv: list[str] | None = None) -> int:
                 summary["negative_control"] = negative_control(
                     bin_path, db_path, compiler, work)
             summary["ok"] = True
-    except PipelineError as exc:
+    except (PipelineError, OSError, ValueError, KeyError, TypeError, sqlite3.Error) as exc:
         summary["ok"] = False
         summary["error"] = str(exc)
         print(json.dumps(summary, indent=2, sort_keys=True))

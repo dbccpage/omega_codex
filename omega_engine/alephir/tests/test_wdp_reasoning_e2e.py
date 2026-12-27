@@ -7,7 +7,7 @@ Fast controls (no Lean/Rust needed):
   ``proof_body_policy`` against the theorem bodies actually carried;
 * the entrypoint's index verification requires every ``REQUIRED_EDGES``
   entry, exactly one declaration per theorem, and the receipt's
-  compiler — exercised against a stub ``aleph-ir`` executable.
+  compiler — exercised against a stub engine.
 
 Slow control (skipped when the Lean toolchain or the built Rust binary
 is unavailable): the full single-command replay, including the
@@ -20,6 +20,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 from aleph_ir.domain import ir
@@ -118,62 +119,47 @@ class TestProofBodyPolicyEnforcement(unittest.TestCase):
                             theorem_body_is_extracted_proof=False)
 
 
-STUB = """#!/usr/bin/env python3
-import json, sys
-args = sys.argv[1:]
-name = args[args.index("--name") + 1] if "--name" in args else ""
-DROP = "__DROP__"
-if args[0] == "query":
-    payload = [{"name": name, "checked_toolchain": "4.35.0"}]
-else:
-    edges = {
-      "AlephIR.WdpReasoning.derivable_iff":
-        ["WitnessedDifference.WitnessedReasoning.Derivable", "WitnessedReasoning.Derivable"],
-      "AlephIR.WdpReasoning.proof_sound":
-        ["WitnessedDifference.WitnessedReasoning.Derivable", "WitnessedReasoning.Executable.checkProof",
-         "WitnessedDifference.ExecutableReasoning.checkProof_sound"],
-      "AlephIR.WdpReasoning.countermodel_sound":
-        ["WitnessedDifference.WitnessedReasoning.Derivable", "WitnessedReasoning.Executable.checkCountermodel",
-         "WitnessedDifference.ExecutableReasoning.checkCountermodel_sound"],
-      "AlephIR.WdpReasoning.proof_agrees":
-        ["WitnessedDifference.ExecutableReasoning.checkProof", "WitnessedReasoning.Executable.checkProof"],
-      "AlephIR.WdpReasoning.countermodel_agrees":
-        ["WitnessedDifference.ExecutableReasoning.checkCountermodel", "WitnessedReasoning.Executable.checkCountermodel"],
-    }[name]
-    nodes = ["decl:p@4.35.0::M::" + e + "#1" for e in edges if e != DROP]
-    payload = {"index_coverage_complete": True, "nodes": nodes}
-print(json.dumps({"outcome": "accepted", "payload": payload}))
-"""
-
-
 class TestVerifyIndex(unittest.TestCase):
-    """The verification half of the entrypoint, against a stub binary."""
-
-    def make_stub(self, drop=""):
-        tmp = tempfile.TemporaryDirectory()
-        self.addCleanup(tmp.cleanup)
-        stub = Path(tmp.name) / "aleph-ir"
-        stub.write_text(STUB.replace("__DROP__", drop))
-        stub.chmod(0o755)
-        return stub
+    def engine(self, _, args):
+        name = args[args.index("--name") + 1]
+        if args[0] == "query":
+            return [{"name": name, "checked_toolchain": "4.35.0",
+                     "kind": "theorem", "package": "fm-lean",
+                     "module": "AlephIR.WdpReasoning"}]
+        nodes = [f"decl:fm-lean@4.35.0::{wdp.OWNERS[n]}::{n}#1"
+                 for n in wdp.REQUIRED_EDGES[name]]
+        return {"index_coverage_complete": True, "nodes": nodes}
 
     def test_all_required_edges_present_passes(self):
-        retrieved = wdp.verify_index(self.make_stub(), Path("unused.sqlite"),
-                                     "4.35.0")
-        self.assertEqual(set(retrieved), set(wdp.REQUIRED_EDGES))
-        for theorem in ("AlephIR.WdpReasoning.proof_agrees",
-                        "AlephIR.WdpReasoning.countermodel_agrees"):
-            self.assertEqual(len(retrieved[theorem]), 2)
+        with patch.object(wdp, "engine", self.engine):
+            result = wdp.verify_index(Path("unused"), Path("unused"), "4.35.0")
+        self.assertEqual(result, {k: sorted(v) for k, v in wdp.REQUIRED_EDGES.items()})
 
-    def test_missing_edge_fails(self):
-        stub = self.make_stub(drop="WitnessedReasoning.Executable.checkProof")
-        with self.assertRaises(wdp.PipelineError):
-            wdp.verify_index(stub, Path("unused.sqlite"), "4.35.0")
+    def test_bad_dependency_identities_fail(self):
+        name = wdp.ALEPH_CHECK_PROOF
+        good = f"decl:fm-lean@4.35.0::{wdp.OWNERS[name]}::{name}#7"
+        for nodes in ([], [good, good[:-1] + "8"], [good.replace("4.35", "4.34")],
+                      [good.replace(wdp.OWNERS[name], "Wrong")],
+                      [good.replace("fm-lean", "other")], [good[:-1]]):
+            with self.subTest(nodes=nodes), self.assertRaises(wdp.PipelineError):
+                wdp._check_edges(nodes, {name}, "4.35.0")
 
-    def test_dep_names_parse_node_strings(self):
-        self.assertEqual(
-            wdp._dep_names(["decl:p@4.35.0::Mod::Some.Name#7"]),
-            {"Some.Name"})
+    def test_receipt_bound_to_bytes_path_and_pin(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "A.olean"
+            path.write_bytes(b"hello")
+            receipt = dict(RECEIPT, requested_artifact=str(path),
+                           artifact_digest_alg="fnv-1a-64",
+                           artifact_digest="a430d84680aabd0b")
+            wdp._check_artifact(receipt, path, "4.35.0")
+            for change in ({"compiler_identity": "4.34.0"},
+                           {"requested_artifact": "old.olean"},
+                           {"records_emitted": True}):
+                with self.subTest(change=change), self.assertRaises(wdp.PipelineError):
+                    wdp._check_artifact(receipt | change, path, "4.35.0")
+            path.write_bytes(b"changed")
+            with self.assertRaises(wdp.PipelineError):
+                wdp._check_artifact(receipt, path, "4.35.0")
 
 
 def _e2e_available():
