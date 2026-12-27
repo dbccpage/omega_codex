@@ -12,17 +12,20 @@ exporter script), and production_archive.receipt_problem.
 """
 import io
 import json
-from pathlib import Path
+import os
 import sqlite3
 import stat
 import sys
 import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from aleph_ir.domain import ir
 from aleph_ir.domain.export_receipt import SCHEMA, build_export_receipt, parse_export_receipts
 from aleph_ir.infrastructure import corpus
 from aleph_ir.infrastructure import index_schema as _ixs
+from aleph_ir.infrastructure import production_discovery
 from aleph_ir.infrastructure.corpus_export import export_oleans_batched
 from aleph_ir.infrastructure.corpus_oleans import OleanPair
 from aleph_ir.infrastructure.expr_dag import Archive, consume, sha
@@ -213,6 +216,31 @@ class TestProductionReceiptProblem(unittest.TestCase):
 
     def test_truncated_receipt_refused(self):
         self.assertEqual(receipt_problem(self.valid(truncation=True)), "truncated-export")
+        self.assertEqual(receipt_problem(self.valid(truncation=None)), "truncated-export")
+
+    def test_invalid_record_count_refused(self):
+        self.assertEqual(receipt_problem(self.valid(records_emitted=0)), "empty-export")
+        self.assertEqual(receipt_problem(self.valid(records_emitted=-1)), "empty-export")
+        self.assertEqual(receipt_problem(self.valid(records_emitted=False)), "empty-export")
+
+
+class TestProductionDiscoveryDuplicateReceipt(unittest.TestCase):
+    """production_discovery._export must refuse duplicate receipts."""
+
+    def test_duplicate_receipts_refused(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        receipt = json.dumps(lean_receipt(module_identity="M", requested_artifact="M.olean"))
+        err = (receipt + "\n" + receipt + "\n").encode("utf-8")
+        out = (json.dumps({"module": "M", "name": "x", "type_tree": ["sort", ["0"]]}) + "\n").encode("utf-8")
+        with mock.patch.object(production_discovery, "_run", return_value=(0, out, err)):
+            text, got_receipt, error = production_discovery._export(
+                root, root / "ExportIR.lean", "M", root / "M.olean",
+                root / "out.jsonl", root / "export.log", {}, False)
+        self.assertIsNotNone(text)
+        self.assertIsNone(got_receipt)
+        self.assertEqual(error, "duplicate-export-receipt: 2")
 
 
 FAKE_EXPORTER = """\
@@ -231,12 +259,20 @@ mode = __MODE__
 for module, path in pairs:
     record = {"module": module, "name": "x", "source_file": path, "body_tree": None}
     sys.stdout.write(json.dumps(record) + "\\n")
-    if mode != "none":
-        receipt = {"schema": __SCHEMA__, "kind": "export_receipt",
-                   "requested_artifact": path, "module_identity": module,
-                   "module_identity_complete": True, "records_emitted": 1,
-                   "process_outcome": "emitted", "truncation": False}
-        sys.stderr.write(json.dumps(receipt) + "\\n")
+    if mode == "none":
+        continue
+    if mode == "malformed":
+        sys.stderr.write('{"kind":"export_receipt","schema":"aleph_ir.export_receipt/v1",\\n')
+        continue
+    receipt = {"schema": __SCHEMA__, "kind": "export_receipt",
+               "requested_artifact": path,
+               "module_identity": "WrongMod" if mode == "wrong_module" else module,
+               "module_identity_complete": True,
+               "records_emitted": 2 if mode == "count_mismatch" else 1,
+               "process_outcome": "emitted",
+               "truncation": mode == "truncated"}
+    line = json.dumps(receipt) + "\\n"
+    sys.stderr.write(line * 2 if mode == "duplicate" else line)
 """
 
 
@@ -249,30 +285,69 @@ class TestCorpusExportBatchControls(unittest.TestCase):
         root = Path(tmp.name)
         script = root / "fake_lean.py"
         script.write_text(FAKE_EXPORTER.replace("__MODE__", repr(mode))
-                        .replace("__SCHEMA__", repr(schema)))
-        script.chmod(script.stat().st_mode | stat.S_IEXEC)
+                          .replace("__SCHEMA__", repr(schema)), encoding="utf-8")
+        if os.name == "nt":
+            wrapper = root / "fake_lean.cmd"
+            wrapper.write_text(f'@echo off\r\n"{sys.executable}" "{script}" %*\r\n', encoding="utf-8")
+            lean_bin = str(wrapper)
+        else:
+            script.chmod(script.stat().st_mode | stat.S_IEXEC)
+            lean_bin = str(script)
         olean = root / "M.olean"
         olean.write_bytes(b"test")
         pair = OleanPair(module="M", olean_path=olean, source_path=root / "M.lean")
         return export_oleans_batched([pair], root / "out.jsonl",
                                      toolchain="leanprover/lean4:v4.35.0",
-                                     lean_bin=str(script))
+                                     lean_bin=lean_bin)
 
     def test_wire_schema_receipt_counted_and_complete(self):
         result = self.run_export("one", WIRE_SCHEMA)
+        self.assertEqual(result["failed_batches"], [])
         self.assertEqual(result["receipts_seen"], 1)
         self.assertEqual(result["records_emitted"], 1)
         self.assertTrue(result["export_complete"])
 
     def test_wrong_schema_receipt_not_counted(self):
         result = self.run_export("one", OLD_SCHEMA)
+        self.assertEqual(result["failed_batches"], [])
         self.assertEqual(result["receipts_seen"], 0)
         self.assertEqual(result["modules_missing_receipt"], 1)
         self.assertFalse(result["export_complete"])
 
     def test_missing_receipt_not_complete(self):
         result = self.run_export("none", WIRE_SCHEMA)
+        self.assertEqual(result["failed_batches"], [])
         self.assertEqual(result["receipts_seen"], 0)
+        self.assertFalse(result["export_complete"])
+
+    def test_duplicate_receipt_not_complete(self):
+        result = self.run_export("duplicate", WIRE_SCHEMA)
+        self.assertEqual(result["failed_batches"], [])
+        self.assertEqual(result["receipts_seen"], 2)
+        self.assertFalse(result["export_complete"])
+
+    def test_wrong_module_receipt_not_complete(self):
+        result = self.run_export("wrong_module", WIRE_SCHEMA)
+        self.assertEqual(result["failed_batches"], [])
+        self.assertEqual(result["modules_missing_receipt"], 1)
+        self.assertFalse(result["export_complete"])
+
+    def test_count_mismatch_receipt_not_complete(self):
+        result = self.run_export("count_mismatch", WIRE_SCHEMA)
+        self.assertEqual(result["failed_batches"], [])
+        self.assertFalse(result["export_complete"])
+
+    def test_truncated_receipt_not_complete(self):
+        result = self.run_export("truncated", WIRE_SCHEMA)
+        self.assertEqual(result["failed_batches"], [])
+        self.assertEqual(result["truncated_modules"], 1)
+        self.assertFalse(result["export_complete"])
+
+    def test_malformed_receipt_not_complete(self):
+        result = self.run_export("malformed", WIRE_SCHEMA)
+        self.assertEqual(result["failed_batches"], [])
+        self.assertEqual(result["receipts_seen"], 0)
+        self.assertEqual(result["modules_missing_receipt"], 1)
         self.assertFalse(result["export_complete"])
 
 
