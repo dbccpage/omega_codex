@@ -23,7 +23,7 @@ fn run_reader<R: BufRead, W: Write>(reader: R, mut out: W) -> io::Result<()> {
                         "id": "",
                         "op": "",
                         "ok": false,
-                        "result": { "error": err },
+                        "result": { "error": err.to_string() },
                         "authority_effect": "none"
                     })
                 )?;

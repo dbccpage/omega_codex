@@ -1,5 +1,6 @@
 //! Mirrors `AuthorizationIncompleteness` (`fm/lean/Aleph/0.0.0.0.5.AuthIncompleteness.lean`).
 
+use crate::error::AlephError;
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -14,9 +15,13 @@ pub fn check_auth(
     report: &[i64],
     valid: &[bool],
     authorize_map: Option<&[[i64; 2]]>,
-) -> Result<AuthVerdict, String> {
+) -> Result<AuthVerdict, AlephError> {
     if report.len() != valid.len() {
-        return Err(format!("length mismatch: report={} != valid={}", report.len(), valid.len()));
+        return Err(AlephError::DimensionMismatch {
+            expected: report.len(),
+            actual: valid.len(),
+            context: "auth::check_auth (report vs valid)".to_string(),
+        });
     }
     let n = report.len();
     let mut first_split: Option<[usize; 2]> = None;

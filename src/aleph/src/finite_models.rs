@@ -1,5 +1,6 @@
 //! Mirrors the finite controls from `atlas/ANA-000-ALEPH/code/aleph_finite_models.py`.
 
+use crate::error::AlephError;
 use serde::{Deserialize, Serialize};
 
 pub fn near(left: u64, right: u64) -> bool {
@@ -76,21 +77,33 @@ pub fn check_controls(
     removed_index: Option<usize>,
     history: Option<&[HistoryEvent]>,
     target: Option<&str>,
-) -> Result<FiniteModelsVerdict, String> {
+) -> Result<FiniteModelsVerdict, AlephError> {
     let (near_ab, separated_ab) = match (left, right) {
         (Some(l), Some(r)) => (Some(near(l, r)), Some(separated(l, r))),
         (None, None) => (None, None),
-        _ => return Err("both left and right must be provided or omitted".to_string()),
+        _ => {
+            return Err(AlephError::MalformedInput(
+                "both left and right must be provided or omitted".to_string(),
+            ))
+        }
     };
     let mem_report = match (mem_values, removed_index) {
         (Some(vals), Some(idx)) => Some(memory_report(vals, idx)),
         (None, None) => None,
-        _ => return Err("both mem_values and removed_index must be provided or omitted".to_string()),
+        _ => {
+            return Err(AlephError::MalformedInput(
+                "both mem_values and removed_index must be provided or omitted".to_string(),
+            ))
+        }
     };
     let (avail, avail_no_readmit) = match (history, target) {
         (Some(h), Some(t)) => (Some(available(h, t)), Some(available_after_any_withdrawal(h, t))),
         (None, None) => (None, None),
-        _ => return Err("both history and target must be provided or omitted".to_string()),
+        _ => {
+            return Err(AlephError::MalformedInput(
+                "both history and target must be provided or omitted".to_string(),
+            ))
+        }
     };
     Ok(FiniteModelsVerdict {
         near_ab,

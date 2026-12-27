@@ -1,1530 +1,1298 @@
 ---
-doc: oe_010_dda_trace_calculus.md
+doc: paper.md
 status: published_living_document
 authority_effect: None
-document_class: CHAPTER_STEM_PAPER
-paper_id: "oe_010_dda_trace_calculus"
-series: "008_engine_runtime / oe_010_dda_trace_calculus"
-series_position: "OE-010"
-date: "2026-07-28"
-version: "v0.1.0"
-extraction_source: "008_omega_engine_master.md lines 15594-16804"
+document_class: MONOGRAPH
+paper_id: "ANA-080-DDC"
+paper_key: "finite_obstruction_calculus/021_discrete_deformation_calculus"
+source_id: "SRC-FOC-021"
+legacy_ids:
+  - "oe_010_dda_trace_calculus"
+  - "OE-010"
+series: "finite_obstruction_calculus / 021_discrete_deformation_calculus"
+date: "2026-10-03"
+version: "1.0.3"
+extraction_source: "008_omega_engine_master.md lines 15594-16804 (v0.1.0); consolidated into DDC v1.0.3"
 ---
 
-# Discrete Deformation Algebra: Finite Trace Algebra for Obstruction Handling
+<div align="center">
 
-**Series:** `008_engine_runtime` / `oe_010_dda_trace_calculus`
-**Series position:** OE-010 (Part IV — Trace calculus & runtime) — see [`_tables_of_contents.md`](_tables_of_contents.md)
-**Subsystem:** 8-letter operational alphabet; step receipts; eight candidate runtime laws; cochain window; ZX adapter; novelty and risk analysis
-**Date:** 2026-07-28
-**Version:** v0.1.0 (extraction from master archive)
-**Document class:** Chapter / stem paper
-**AuthorityEffect:** `None`
+# Discrete Deformation Calculus
 
-> **Extraction provenance.** Body moved byte-faithfully from
-> [`008_omega_engine_master.md`](008_omega_engine_master.md) lines **15594-16804**
-> (master state: 21,966 lines, 2026-07-28). Only this header was authored.
-> CANONICAL of duplicate D3. Master Chapter 3 §15 (3334-4561) and Chapter 8 (11749-11815) are superseded; Chapter 8 was already an absorption note. Binds `omega_dda_emitter.rs`, `_demos/runtime/dda.py`, `_demos/runtime/dda_demos.py`.
+A Finite Trace Calculus for Obstruction Handling
 
-> **Evidence-status fence.** Extraction changes no claim status. Every claim remains bound by
-> the evidence axis and ledger that owns it. `AuthorityEffect: None` holds unconditionally.
-> Master synthesis of first-principles derivation lives in [`010_dda_trace_calculus/008_dda_first_principles_dialogue_synthesis.md`](010_dda_trace_calculus/008_dda_first_principles_dialogue_synthesis.md).
+**Author:** Jeremy H. Carroll **Version:** 1.0.3
+**Date:** 2026-10-03
 
----
+Text: CC BY 4.0 · Code: PolyForm Noncommercial 1.0.0
 
-Why a researcher should care
----
+</div>
 
-Discrete Deformation Algebra (DDA) provides a finite, discrete exterior calculus over $C^1(K; \mathbb{Z})$ cochains that decomposes runtime transitions into discrete Helmholtz-Hodge components. It distinguishes gauge updates ($\Delta_E \in \mathrm{Im}(d^0)$) from face-defect-reducing co-exact boundary closures ($\Delta_C \in \mathrm{Im}(\delta^1)$) and harmonic residuals ($\Delta_H \in \mathcal{H}^1(K)$). `[INTERPRETIVE]` (`OE010-01`)
+> **Lineage and consolidation note.** This manuscript consolidates
+> `discrete_deformation_calculus.md` (v1.0.3, 2026-10-03) as the canonical
+> successor to the v0.1.0 extraction `oe_010_dda_trace_calculus.md`
+> (`008_omega_engine_master.md` lines 15594–16804, 2026-07-28; canonical of
+> duplicate D3). `AuthorityEffect: None`.
 
-Omega Engine Primitives (priced absent by pointer)
----
+## Abstract
 
-Binds Carrier, ZeroRel, Observer, Witness, Residual, Quotient, CompletionLaw, and AuthorityEffect to [`002_coda_reentry_cn_ascent.md`](002_coda_reentry_cn_ascent.md) §1. `[SCOPE FENCE]` (`OE010-02`)
+The Discrete Deformation Calculus (DDC) records what a finite computation did
+to a declared obstruction. Each step emits one letter from
+$\mathcal{A}_{\mathrm{DDC}} = \{E, R, C, I, \Lambda, D, M, T\}$: exact repair,
+residual projection, context exposure, integration, licensed lift, descent,
+typed refusal and terminalization. A step carries a receipt, and a tape is the
+hash-chained sequence of receipts. Diagnostics come from CODA-FOC: $\Phi_1$ is
+the weighted $\ell^1$ distance of a residual to the image of $d_0$, and
+$\Gamma_2 = \lVert d_1 x \rVert_1$ is its face-closure defect.
 
-Falsifiability
----
+This version states the letter laws as a finite-control transition system over unbounded data and proves its
+tape results in Lean 4 without Mathlib. Every proved or computed claim is
+bound to a Lean declaration, a Python test or a written proof shipped in this
+package; the rest are typed as open problems or positioning. The main results are these. Only a
+descent with a loss ledger or a licensed lift can lower $\Phi_1$ or $\Gamma_2$.
+Consequently an open obstruction ($\Gamma_2 > 0$) never reaches a terminal
+without such a priced move. The tape C·R·E·D·I·T is lawful exactly when each
+of its six steps satisfies its law. A lawful one starts from
+$\Phi_1 = \Gamma_2 = 0$, and without a loss ledger at D it is not lawful.
+Every step the paper admits satisfies the deposited historical comparison
+laws on the same abstract state; no deployed-runtime equivalence is claimed. A lawful tape is replay
+evidence; it is never authority.
 
-DDA_0 is refuted if:
-
-1. An admitted DDA transition event fails to record required fields: `before_state`, `after_state`, `operation`, `structure_delta`, `invariant_ledger`, `residual`, `receipt`, or `AuthorityEffect: None`. (`OE010-03`)
-2. Pre-admission intake refusals (`REFUSED_UNTYPED`, `REFUSED_UNGROUNDED_LOCUS`, `ADAPTER_INADEQUATE`) are improperly injected into `DdaTrace` rather than stored in `IntakeTrace` (`enters_dda_trace: false`).
-3. An unpriced continuous manifold or non-zero authority effect ($\text{AuthorityEffect} \neq \text{None}$) is smuggled. (`OE010-04`)
-4. A cochain law deformation $d^i \mapsto d^i + \mu^i$ is executed with a non-zero Maurer-Cartan obstruction $O(\mu) \neq 0$. (`OE010-05`)
-
-Obligations: (`PL-OE010-1`, `PL-OE010-2`, `PL-OE010-3`)
-
----
-
-Chapter 18: Discrete Deformation Algebra (DDA) — Operational Trace Calculus
-
-<!-- SOURCE_CLOSURE 2026-07-26 -->
-> **Absorbed into Master Monograph Chapter 18.**
-> **AuthorityEffect: None.** No status upgrade.
-
-Discrete Deformation Algebra (DDA): Finite Trace Algebra for Obstruction Handling and Research Attack Plan
-==========================================================================================================
-
-**Series:** Omega Runtime Specification / DDA Specification  
-**Status:** FUSED_DRAFT / ACCEPTED_CORE_IDEA / CANDIDATE_TRACE_ALGEBRA  
-**Source date carried from inputs:** 2026-07-26  
-**AuthorityEffect:** `None`  
-**Primary destination:** `008_engine_runtime` master monograph, DDA chapter + DDA technical spec  
-**Source fusion:** `dda_notes(3).md` + pasted SciSpace/Gemini research notes  
-
----
-
-Source-fusion note
----
-
-This document fuses two source streams:
-
-1. **DDA technical notes.** These supply the canonical DDA definition, cochain-window convention, 8-letter operational alphabet, step-receipt schema, diagnostic/runtime crosswalk, candidate laws, minimal finite demos, nonclaims, and candidate appendices.
-2. **SciSpace/Gemini research notes.** These supply the higher-mathematics survey agenda, prior-art map, novelty-pressure statement, and risk/attack posture around DDA as a possible original mathematical object.
-
-The fused result keeps DDA as a **finite runtime trace calculus** and treats all broad prior-art and novelty claims as **research-map material**, not as verified literature conclusions. No external citation in the pasted research notes is upgraded here. No claim is promoted to authority.
-
----
-
-0. Nonclaim box
-
----
+## 0. Scope and nonclaims
 
 ```text
-DDA does not prove that reality is discrete.
-DDA does not prove that the universe is a cochain complex.
-DDA does not prove quantum mechanics, continuum physics, consciousness, semantic truth,
+DDC does not prove that reality is discrete or that the universe is a cochain complex.
+DDC does not prove quantum mechanics, continuum physics, consciousness, semantic truth,
 autonomous self-modification, or global topology.
 
-DDA is not authority.
-A DDA tape is replay evidence.
-A DDA receipt is bounded verification data.
-AuthorityEffect remains None.
+DDC is not authority. A DDC tape is replay evidence; a receipt is bounded verification
+data; a terminal is a routing terminal. No authorization is conferred.
 
-The claim "all problems are obstruction problems" is a programme thesis.
-At v0.1 it is not a theorem.
-The claim "the universe is not very creative" is motivation/philosophy,
-not runtime mathematics.
-
-DDA v0.1 constructs a typed alphabet, trace discipline, receipt shape,
-finite demos, and no-authority firewall.
-The algebraic laws of composition, equivalence, normal form, lift minimality,
-and detector adequacy remain open obligations.
+"All problems are obstruction problems" is a programme thesis, not a theorem.
+"The universe is not very creative" is motivation, not runtime mathematics.
 ```
 
----
+Every diagnostic in this paper is taken on a declared finite carrier with a
+declared detector. Claims about trace equivalence, normal forms, detector
+adequacy in general, and lift minimality remain open (§13).
 
-1. Abstract and canonical definition
+## Part I — The calculus
 
----
+## 1. Definition
 
-**Discrete Deformation Algebra (DDA)** is a finite, typed operational trace calculus for declared obstruction regimes. Given a finite carrier, declared cochain or boundary maps, protected diagnostics, and a terminal policy, DDA records each state-changing or state-refusing step by the role it plays in the obstruction lifecycle:
+**Definition 1.1** (OE010-09). A *DDC regime* is a finite carrier, declared
+coboundary maps $d_0, d_1$ with $d_1 d_0 = 0$, a detector that measures
+$\Phi_1$ and $\Gamma_2$, and a terminal policy. A *step* is a letter from
+$\mathcal{A}_{\mathrm{DDC}}$, the state after it, and the witnesses it carries.
+A *tape* is a finite sequence of steps; it is *lawful* when every step
+satisfies its letter's step law (§7) and the control laws (§10).
+
+Carrier, ZeroRel, Observer, Witness, Residual, Quotient, CompletionLaw and
+AuthorityEffect are used in their CODA sense; this paper relies only on the
+ones it defines in this section and in §3 (OE010-02).
+
+The letters classify the role a step played in the life of an obstruction:
 
 ```text
-context exposure
-exact repair
-residual projection
-integration
-licensed lift
-descent
-typed refusal
-terminalization
+context exposure · exact repair · residual projection · integration
+licensed lift · descent · typed refusal · terminalization
 ```
 
-The resulting 8-letter tape
+## 2. Core invariant
 
-\[
-\mathcal A_{\mathrm{DDA}}=\{E,R,C,I,\Lambda,D,M,T\}
-\]
+DDC does not only classify obstruction states. It classifies what each
+computation did to an obstruction:
 
-is replay evidence for how a finite obstruction was exposed, repaired, carried, refused, or converted into licensed structure. It is not authority.
+$$\boxed{\text{DDC is a typed calculus of what a computation did to an obstruction.}}$$
 
-DDA relates to finite cochain diagnostics, classical deformation theory, operational semantics, rewriting, proof-carrying traces, provenance systems, and higher-categorical process formalisms. It does not claim continuum physics, quantum mechanics, global topology, autonomous self-modification, or semantic truth.
+A status system says *pass*, *fail* or *unknown*. DDC asks which finite
+operation occurred: did it expose a carrier, repair a defect, project a
+residual, integrate a receipt, license a lift, descend with loss, refuse, or
+terminalize? This lets error handling be compared across domains without
+claiming that the domains share an ontology.
 
-At v0.1, DDA constructs:
+## 3. Cochain window and diagnostics
 
-```text
-typed alphabet
-defect trichotomy
-receipt discipline
-no-authority firewall
-minimal demos
-research-neighbor map
-```
+When a cochain regime is declared, every execution window is
 
-It does **not** yet construct:
-
-```text
-full algebraic composition laws
-trace equivalence / normal form
-complete detector adequacy
-lift minimality theorem
-universal obstruction completeness theorem
-```
-
----
-
-2. Core invariant and operational scope
-
----
-
-DDA does not merely classify obstruction states. DDA classifies the **role played by each computation in the life of an obstruction**:
-
-\[
-\boxed{\text{DDA is a typed algebra of what a computation did to an obstruction.}}
-\]
-
-This is the central thesis to carry into the Omega Engine runtime monograph.
-
-A conventional status system says:
-
-```text
-pass / fail / unknown
-```
-
-DDA instead asks:
-
-```text
-What finite operation occurred?
-Did it expose a carrier?
-Did it repair a defect?
-Did it project a residual?
-Did it integrate a receipt?
-Did it license a lift?
-Did it descend with loss?
-Did it refuse?
-Did it terminalize?
-```
-
-This lets the runtime compare error-handling patterns across domains without claiming the domains share a universal ontology.
-
----
-
-3. Cochain window convention
-
----
-
-All DDA execution windows use upper-index cochain notation when the cochain regime is declared:
-
-\[
-C^0 \xrightarrow{d_0} C^1 \xrightarrow{d_1} C^2,
-\qquad d_1\circ d_0=0.
-\]
+$$C^0 \xrightarrow{d_0} C^1 \xrightarrow{d_1} C^2, \qquad d_1 \circ d_0 = 0.$$
 
 | Object | Runtime reading |
-|---|---|
-| \(C^0\) | discrete 0-cochains: vertex variables, phase variables, local potentials, repair parameters |
-| \(C^1\) | discrete 1-cochains: edge/wire defect fields, claim gaps, local residuals |
-| \(C^2\) | discrete 2-cochains: face/loop closure defects, curvature/holonomy witnesses |
+|--|------|
+| $C^0$ | vertex variables, potentials, repair parameters |
+| $C^1$ | edge defects, claim gaps, local residuals |
+| $C^2$ | face and loop closure defects |
 
-This convention is adapter-conditional. A prompt, claim, code patch, paper section, or agent trace does **not** automatically have \(C^\bullet,d_0,d_1,Q^1,\Phi_1,\Gamma_2\). Those objects are present only when the carrier, comparison map, ZeroRel, repair image, observer, and cochain laws have been declared or constructed.
+The convention is adapter-conditional: a prompt, a patch or an agent trace does
+not have $C^\bullet$, $d_0$, $d_1$, $\Phi_1$ or $\Gamma_2$ until a carrier, a
+comparison map, a repair image and a detector have been declared.
 
----
+**Definition 3.1** (FOC diagnostics). For a residual $x \in C^1$ with positive
+edge weights $w$,
+$\Phi_1(x) = \min_{\varphi} \sum_e w_e \lvert x_e - (d_0\varphi)_e \rvert$ and
+$\Gamma_2(x) = \lVert d_1 x \rVert_1$. The class of $x$ is *ActiveClosureFailure*
+when $\Gamma_2 > 0$, otherwise *ExactRepair* when $\Phi_1 = 0$, otherwise
+*ClosedResidual*. A positive $\Gamma_2$ dominates (witness dominance).
 
-4. The 8-letter operational alphabet
+**Proposition 3.2** (DDC-TAPE-11). On a finite graph, $\Phi_1$ is attained
+at a potential determined by a spanning forest whose edges are all tight.
+Enumerating spanning forests therefore computes $\Phi_1$ exactly.
 
----
+*Proof.* Fix one vertex potential to zero in each connected component.
+Positive weights bound each edge difference on an objective sublevel set;
+paths in a spanning forest then bound every remaining potential. Apply
+compactness to the real extension; a minimum is attained. The objective is
+piecewise linear on finitely many polyhedral regions. The minimizing face in
+one such region is nonempty and bounded, so it contains a vertex of that
+region. At such a vertex, independent
+tight constraints $x_e = \varphi_v - \varphi_u$ fix $\varphi$. Independent
+incidence rows form a forest, and fixing $\varphi$ needs one spanning each
+component. A minimizing vertex determined by a spanning forest has rational
+coordinates, so the optimum is also attained over the rationals. $\square$
 
-Every state transition or structural modification in a DDA-governed system emits exactly one typed letter.
+`cochain.phi1` implements the enumeration and refuses as `BUDGET_UNKNOWN` above a
+declared subset budget; `test_cochain.py::test_phi1_is_gauge_invariant_and_matches_brute_force_on_small_grids`
+checks it against an integer search. `cochain.phi1_certificate` also returns a
+dual witness: a flow $y$ with $d_0^{\top} y = 0$ and $\lvert y_e \rvert \le w_e$
+whose value $\langle y, x \rangle$ equals the primal objective. Dual vertices
+set $y_e = \pm w_e$ off a spanning forest and solve the forest edges by
+conservation, so the same enumeration finds them, and strong duality is
+checked rather than assumed
+(`test_cochain.py::test_phi1_certificates_close_the_duality_gap_exactly`).
+Every $\Phi_1$ in the demos is measured through this certificate.
+
+A fixed forest representative need not minimize this objective. For the
+complete graph on $a<b<c<d$, orient all six edges increasingly and put $-1$
+on each. The forest rooted at $a$ leaves the three other edges at $-1$, so
+the recorded residual norm is 3, while $\Phi_1=2$. Both representatives have
+the same quotient class. Chapter 2 distinguishes these quantities.
+
+**Theorem 3.3** (OE010-01, DDC-TAPE-10). Over $\mathbb{Q}$ with the standard
+inner product, $C^1 = \operatorname{im} d_0 \oplus \operatorname{im} d_1^{\top}
+\oplus \mathcal{H}^1$ with $\mathcal{H}^1 = \ker d_1 \cap \ker d_0^{\top}$.
+Write $x = x_E + x_C + x_H$. Then $\Gamma_2(x) > 0$ exactly when $x_C \neq 0$,
+and $\Phi_1(x) = 0$ exactly when $x_C = 0$ and $x_H = 0$.
+
+*Proof.* Set $U=\operatorname{im}d_0$ and $V=\operatorname{im}d_1^{\top}$.
+The chain law gives $U\perp V$, and
+$(U\oplus V)^\perp=\ker d_0^{\top}\cap\ker d_1=\mathcal H^1$.
+Finite-dimensional positive definiteness gives the unique orthogonal direct
+sum $C^1=U\oplus V\oplus\mathcal H^1$. The defining linear systems have
+rational coefficients, so their unique projected vectors are rational.
+Now $d_1$ kills $x_E$ because $d_1 d_0 = 0$ and kills $x_H$ by definition.
+On $\operatorname{im} d_1^{\top}$ it is injective: $d_1 d_1^{\top}\psi = 0$
+implies $\lVert d_1^{\top}\psi \rVert^2 = \langle \psi, d_1 d_1^{\top}\psi
+\rangle = 0$. So $d_1 x = d_1 x_C$ vanishes only when $x_C = 0$. $\Phi_1(x) = 0$
+means $x \in \operatorname{im} d_0$, which by the direct sum means
+$x_C = x_H = 0$. $\square$
+
+The subscripts name Hodge components, not letters. The letter E acts on the
+exact component; the co-exact component is what $\Gamma_2$ sees; the harmonic
+component is the closed residual. `cochain.hodge_split` computes the split
+exactly and `test_cochain.py::test_hodge_split_is_orthogonal_and_matches_the_classes`
+checks the theorem on four complexes.
+
+## 4. The alphabet
+
+Every state transition or structural modification in a DDC regime emits
+exactly one letter.
 
 | Letter | Name | Runtime meaning | Must not claim |
-|---|---|---|---|
-| `E` | Exact Repair | eliminates local boundary tension under declared repair rules | semantic truth, global correctness, authority |
-| `R` | Residual Projection | carries forward an unrepaired residual into explicit boundary tracking | resolution |
-| `C` | Context Exposure | declares or splits the carrier/window/boundary | repair or authority |
-| `I` | Integration | appends a verified state transition to the execution ledger | promotion |
-| `Λ` | Structural Lift | extends carrier capacity/dimension under LCE licensing | arbitrary growth or automatic MSS/CEC promotion |
-| `D` | Descent | refines/re-indexes/projection-lowers with a declared loss ledger | lossless transport unless witnessed |
-| `M` | Typed Refusal / Mutation Block | rejects invalid, un-witnessed, unsafe, or out-of-budget operation requests | failure of the product |
-| `T` | Terminalization | closes an execution trace under a routing terminal | authority terminal |
-
-Shortest slogan:
+|---|----|--------|--------|
+| `E` | Exact repair | removes a defect that lies in $\operatorname{im} d_0$ | semantic truth, global correctness, authority |
+| `R` | Residual projection | records the residual class; keeps $\Phi_1$ and $\Gamma_2$ | resolution |
+| `C` | Context exposure | declares or splits the carrier, window or boundary | repair or authority |
+| `I` | Integration | appends a receipt to the hash-chained tape | promotion |
+| `Λ` | Structural lift | extends the carrier under a licence | arbitrary growth or automatic promotion |
+| `D` | Descent | re-indexes or coarsens with a declared loss ledger | lossless transport unless witnessed |
+| `M` | Typed refusal | refuses an invalid, unwitnessed or out-of-budget request | failure of the product |
+| `T` | Terminalization | closes the tape on a routing terminal | authority |
 
 ```text
-DDA records how obstruction was handled, not whether the world is true.
+DDC records how an obstruction was handled, not whether the world is true.
 ```
 
----
+## 5. Step receipts
 
-5. Minimal step receipt schema
+Every admitted abstract step produces a deterministic record of the supplied
+states, carrier labels and witness flags, linked to the previous record.
+These flags are hypotheses about evidence presence; they do not authenticate
+a receipt, a loss ledger, a licence or detector adequacy. Direct construction
+of `State` likewise does not certify its diagnostics.
 
----
-
-Every emitted DDA letter must produce a machine-verifiable step receipt bound to `AuthorityEffect: None`.
+`measure` computes exact diagnostics. Passing a carrier map to `run_tape`
+recomputes the initial and successor diagnostics, checks that R changes the
+cochain by a coboundary, and binds topology and positive weights into the
+tape genesis digest. Without that map, replay checks only the abstract laws.
+The Lean theorems concern those laws, not an authenticated runtime. The record is:
 
 ```json
 {
-  "step_id": "DDA_STEP_001",
-  "letter": "E",
-  "input_state_hash": "a1b2c3d4e5f6...",
-  "output_state_hash": "f6e5d4c3b2a1...",
-  "carrier_hash": "112233445566...",
-  "diagnostic_before": "ActiveClosureFailure",
-  "diagnostic_after": "ExactClass",
-  "required_witness": "WIT_EXACT_REPAIR_001",
-  "witness_hash": "998877665544...",
-  "refusal_reason": null,
+  "step_index": 2,
+  "before_digest": "sha256 of the canonical before-state",
+  "after_digest": "sha256 of the canonical after-state",
+  "carrier_before": "two_triangles",
+  "carrier_after": "two_triangles",
+  "class_before": "ExactRepair",
+  "class_after": "ExactRepair",
+  "phi_before": "0", "phi_after": "0",
+  "gamma_before": "0", "gamma_after": "0",
+  "witness": {
+    "receipt": false,
+    "loss_ledger": false,
+    "lift_licence": false,
+    "reason": null
+  },
+  "control_after": "Open",
+  "routing_terminal": null,
   "authority_effect": "None"
 }
 ```
 
-Minimum additional fields for production hardening:
+The integration tape chains receipts as
+$h_{t+1} = \mathrm{SHA256}(t : h_t : \alpha : \mathrm{json}(r_t))$ with canonical
+JSON (sorted keys, exact rationals as strings, floats refused). Production
+receipts add a trace identifier, detector and terminalizer versions, protected
+distinctions, and references to loss ledgers and lift requests. No receipt
+stores raw user text by default. Tamper evidence assumes the collision
+resistance of SHA-256 and an independently retained head and length (DDC-I-02).
+Unanchored replay checks internal consistency only; a rewritten or truncated
+history can remain internally consistent.
 
-```text
-trace_id
-step_index
-letter_version
-input_state_domain
-output_state_domain
-detector_id
-detector_version
-terminalizer_policy_hash
-protected_distinctions
-loss_ledger_ref
-lce_request_ref
-receipt_schema_version
-created_by_host
-```
+## 6. Diagnostic and runtime crosswalk
 
-No receipt should persist raw user text by default. Use payload hashes and ephemeral payload references unless a governed evidence-retention policy explicitly permits storage.
+| DDC term | Runtime term | Diagnostic meaning | Routing |
+|----|---|----|------|
+| closure defect | $\Gamma_2$ | $d_1 x \neq 0$ | `Repair` or `Refusal`; never `CheckPassed` |
+| irreducible residual | $\Phi_1$ | quotient mass, $\Phi_1 > 0$ | `RequiresLift` or residual terminal |
+| exact class | `ExactRepair` | $\Phi_1 = 0$, $\Gamma_2 = 0$ | `CheckPassed` within the declared scope |
+| open defect | `ActiveClosureFailure` | $\Gamma_2 > 0$ | `Repair` or `Refusal` |
+| stabilized survivor | `ClosedResidual` | $\Phi_1 > 0$, $\Gamma_2 = 0$ | residual terminal or `RequiresLift` |
 
----
-
-6. Diagnostic and runtime crosswalk
-
----
-
-| DDA paper term | Runtime spine term | Diagnostic / algebraic meaning | Runtime terminal action |
-|---|---|---|---|
-| \(\Gamma\) | \(\Gamma_2\) | local closure/boundary defect, \(d_1\omega\neq0\) | route to `E`, `R`, or `M` |
-| \(\Phi\) | \(\Phi_1\) | irreducible residual / topological survivor, \(\Phi_1>0\) | route to `ExactRepair`, `ClosedResidual`, or `RequiresLift` |
-| Closed state | `ExactClass` | zero visible defect, \(\Phi_1=0,\Gamma_2=0\) | `CheckPassed` only within declared scope |
-| Open defect | `ActiveClosureFailure` | active boundary closure failure, \(\Gamma_2>0\) | `Repair` or `Refusal` |
-| Stabilized survivor | `ClosedResidual` | irreducible quotient mass with closed boundary, \(\Phi_1>0,\Gamma_2=0\) | `RequiresLift` / LCE request |
-
-Important axis split:
+The four axes stay separate:
 
 ```text
 DiagnosticClass ≠ RoutingTerminal ≠ ExtensionStatus ≠ AuthorityStatus.
 ```
 
-DDA letters are not terminal statuses. They are typed operation roles in the trace.
+Letters are not terminals. `CheckPassed` on the routing axis is not a licence:
+this package adopts `F_term: REFUSED` as its explicit unlicensed-terminal
+policy. This is a policy definition, not an application of an external theorem.
 
----
+## 7. The laws
 
-7. Eight candidate runtime laws
+The eight candidate laws of the first draft are now step and control laws of
+a finite-control transition system (Definition 10.1). The comparison
+columns below refer exclusively to the deposited `engineLaw` and
+`engine_violations` specifications, retained from repository commit
+`e4a1214bb3e47570b0f74ecc9117c98f27a26b5e`. Their names are historical.
+No theorem here establishes parity with a deployed Rust implementation;
+claims about later runtime changes require a separate pinned conformance check.
 
----
+1. **Trace typing** (OE010-03). Every letter carries its input class, output
+   class, required witness and refusal condition, and every lawful step
+   satisfies its letter's step law (`Ddc.well_typed_step`).
+2. **Terminal absorption** (OE010-10). After `T` no letter is admitted, so `T`
+   is the last letter of a lawful tape (`Ddc.lawful_T_is_last`).
+3. **Refusal absorption unless lifted** (DDC-TAPE-01). After `M` only `C`
+   (changed scope), `Λ` (licensed lift) or `T` may follow.
+4. **Lift trigger.** `Λ` needs a licence and a trigger: the state before it is
+   a `ClosedResidual` or its detector is inadequate. A trigger is not a licence.
+5. **Integration requires a receipt.** `I` without a receipt is refused.
+6. **Descent requires a loss ledger.** `D` without a loss ledger is refused.
+7. **Exact repair discharges.** `E` needs an exact class before it, leaves the
+   carrier unchanged, and leaves $\Phi_1 = \Gamma_2 = 0$ and a zero defect after
+   it. A gauge repair cannot cross classes (Chapter 1), so `E` is never a
+   disguised class change.
+8. **Context exposure is not repair.** `C` changes the carrier and never lowers
+   $\Phi_1$ or $\Gamma_2$. Hiding an obstruction by re-scoping has to be priced
+   as `D` or `Λ`.
 
-> **Law-status fence.** At v0.1 these are proposed candidate runtime laws for finite tests. They become proved algebraic laws only after composition, equivalence, normal form, and replay preservation are formally defined.
+The step laws, compared with the deposited historical specification:
 
-1. **Trace Typing.** Every DDA letter carries `input_class`, `output_class`, `required_witness`, `refusal_condition`, and `AuthorityEffect: None`.
-2. **Terminal Absorption.** After `T`, no further DDA operation may modify the active trace except archival wrapping.
-3. **Refusal Absorption Unless Lifted.** `M` blocks the requested operation. Retrying requires new evidence, changed scope, or Licensed Context Extension.
-4. **Lift Trigger Law.** `Λ` may be proposed only from `ClosedResidual` / `StabilizedSurvivor` or `DetectorInadequate` / `RequiresLift`, never from arbitrary convenience.
-5. **Integration Requires Receipt.** `I` requires a deterministic, machine-verifiable step receipt. Without a valid receipt, `I` routes to `M`.
-6. **Descent Requires Loss Ledger.** `D` requires an explicit audited loss ledger. Forgetful descent without a ledger routes to `M`.
-7. **Exact Repair Monotonicity.** `E` must not increase protected \(\Gamma_2/\Phi_1\) coordinates under declared detector scope. If it does, the move routes to `M` or `RequiresLift`.
-8. **Context Exposure Is Not Repair.** `C` reveals a carrier or boundary. It does not by itself reduce obstruction or license authority.
+| Letter | Step law | Deposited comparison | Additional paper law |
+|--|------|------|------|
+| `E` | same carrier; after $\Phi_1 = \Gamma_2 = 0$ | yes (`ExactRepairLeftResidual`) | before class exact; zero defect after; adequate detector |
+| `R` | same carrier; $\Phi_1$ unchanged | yes (`ResidualProjectionChangedMass`) | $\Gamma_2$ unchanged; adequate detector |
+| `C` | carrier changes | yes (`CarrierUnchangedUnderRestructure`) | $\Phi_1$ and $\Gamma_2$ do not fall (Law 8) |
+| `I` | state unchanged | yes (`InertOpMutatedState`) | receipt present (Law 5) |
+| `Λ` | carrier changes | yes | licence and trigger (Law 4) |
+| `D` | carrier changes | yes | loss ledger (Law 6) |
+| `M` | state unchanged | yes | reason from the closed vocabulary |
+| `T` | state unchanged; $\Gamma_2 = 0$ | yes (`TerminalizedOpenResidual`) | adequate detector |
 
-First formalization target:
+**Theorem 7.1** (DDC-TAPE-03). Every step admitted by the paper laws satisfies
+the deposited comparison laws, represented on the abstract state (`engineLaw` in
+Lean, `engine_violations` in Python). The comparison is defined by the local source bytes; the theorem
+does not execute Rust or assert correspondence with its current version. Lean:
+`Ddc.paper_refines_engine`; Python:
+`test_automaton.py::test_paper_laws_refine_the_engine_laws_on_every_step`.
 
-```text
-DdaLetter : Type
-DdaStepReceipt : Type
-well_typed_step : DdaStepReceipt → Prop
-terminal_absorbing : trace_ends_T → no_active_mutation_after_T
-authority_effect_none : ∀ step, step.authority_effect = None
-```
+## 8. Five minimal demos
 
----
+Each demo is measured on a declared complex and replayed through the laws by
+`code/ddc/demos.py`. Unlawful variants are kept as falsifiers.
+`test_fsm_and_demos.py::test_every_demo_reaches_its_stated_verdict` pins every
+verdict below.
 
-8. Five minimal finite demos
+**Demo 1 — boundary cancellation** (two triangles sharing an edge). An exact
+defect is registered, repaired and sealed: `C·R·E·T`, routing `CheckPassed`.
+A defect with circulation around one face ($\Gamma_2 = 1$) ends in a typed
+refusal: `C·R·M`. Its falsifier `C·R·E·T` is refused at `E`, because the class
+before `E` is not exact.
 
----
+**Demo 2 — local green, global red** (a filled triangle with value 1 on every
+edge). Each edge is locally consistent, yet $d_1 x = 3$, so $\Gamma_2 = 3$ and
+$\Phi_1 = 3$. The lawful tape is `C·R·M`. Appending `T` is refused
+(`TerminalizedOpenResidual`): a refusal does not license a seal.
 
-These are the first demos to preserve in the master runtime demo.
+**Demo 3 — stabilized survivor** (a hollow square with a unit defect on one
+edge; $\Phi_1 = 1$, $\Gamma_2 = 0$). `C·R·T` seals on the residual terminal. A
+licensed lift that adds capacity away from the cycle, `C·R·Λ·T`, re-measures
+$\Phi_1 = 1$: the survivor persists, as Chapter 5 proves it must. Without a
+licence the record is `C·R·M·T` with `REFUSED_REQUIRES_LIFT`. Two falsifiers:
+a lift without a licence is refused, and a lift that attaches a face bounding
+the cycle turns the survivor into $\Gamma_2 = 1$, after which `T` is refused.
 
-### Demo 1 — Boundary cancellation
+**Demo 4 — detector collapse** (a constant detector reports zero on the
+survivor). The lawful tape is `C·M` with `REFUSED_DETECTOR_INADEQUATE`; `C·M·T`
+is refused (`BlindDetector`), because a collapsing detector is how false green
+enters. A licensed detector lift, `C·Λ·T`, re-measures $\Phi_1 = 1$ and seals
+honestly on the residual terminal.
 
-Two-triangle carrier where unequal adjacent weights leave a residual shared edge.
+**Demo 5 — descent with loss** (a path of four edges carrying
+$(1, 2, \tfrac{3}{2}, \tfrac{1}{4})$, coarsened to two edges). With a loss ledger
+the tape `D·I·T` books loss $\tfrac{7}{4}$ and seals. Without one, `D` is
+refused (`MissingLossLedger`), and the lawful record is `M·T` with
+`REFUSED_MISSING_LOSS_LEDGER`.
 
-Possible tapes:
+## 9. Runtime context and verification ceiling
 
-```text
-C → R → E → T
-C → R → M → T
-```
+The Rust crate `omega_discrete_deformation_calculus` is related runtime
+context. Names in `docs/claim_code_map.yaml` are informational pointers, not
+self-contained evidence of current engine conformance. This deposit proves
+refinement only of its own historical comparison specification. It supplies
+no authenticated licence evaluator and no test of the deployed Rust system.
 
-### Demo 2 — Local-green / global-red triangle
+## Part II — The eight letters
 
-A \(\mathbb Z_2\) or \(\mathbb R\) triangle where every edge is locally valid but global closure fails:
+| Chapter | Letter | Central result | Claim IDs |
+|---|---|------------|-----------|
+| [1](#chapter-1) | `E` | gauge repair discharges an exact defect and cannot cross classes | `DDC-E-01`–`05` |
+| [2](#chapter-2) | `R` | projection keeps the class, with one coordinate per independent cycle | `DDC-R-01`–`06` |
+| [3](#chapter-3) | `C` | exposure changes the carrier and never lowers the diagnostics | `DDC-C-01`–`06` |
+| [4](#chapter-4) | `I` | the receipt tape only grows and every letter enters the chain | `DDC-I-01`–`04` |
+| [5](#chapter-5) | `Λ` | a lift preserves norms; an extending lift cannot exactify a non-exact residual | `DDC-L-01`–`04`, `DDC-TAPE-09` |
+| [6](#chapter-6) | `D` | a descent is lossless exactly when the dropped tail is zero | `DDC-D-01`–`04` |
+| [7](#chapter-7) | `M` | a refusal leaves the state unchanged and names a reason | `DDC-M-01`–`04` |
+| [8](#chapter-8) | `T` | the abstract seal needs $\Gamma_2 = 0$ and adequate detection; continuation policy is a separate guard | `DDC-T-01`–`06` |
 
-\[
-d_1(\omega)\neq0.
-\]
 
-Tape:
+## Chapter 1 — Letter E: exact repair {#chapter-1}
 
-```text
-C → R → M → T
-```
+E removes a defect that lies in the image of $d_0$. It is the *exact* part of
+the Hodge split, not the co-exact part; the first draft of this chapter had
+the two reversed.
 
-or, if exact same-level repair exists:
+### 1.1 Definition
 
-```text
-C → R → E → T
-```
+Let $K = (V, E, F)$ be a finite oriented 2-complex with
 
-### Demo 3 — Stabilized survivor
+$$(d_0 \varphi)(u \to v) = \varphi(v) - \varphi(u), \qquad
+(d_1 x)(f) = \sum_{e \in \partial f} [f : e]\, x(e),$$
 
-A closed non-exact cycle:
+where $[f : e] \in \{-1, 1\}$ is the orientation of $e$ in the boundary of $f$.
+A defect $x \in C^1(K; \mathbb{Q})$ is *exact-repairable* when
+$x \in \operatorname{im} d_0$, equivalently $\Phi_1(x) = 0$.
 
-\[
-\Phi_1>0,\qquad \Gamma_2=0.
-\]
+**Proposition 1.1** (DDC-E-01). An exact defect has a potential $\varphi$
+with $d_0 \varphi = x$, unique up to adding one constant on each connected
+component. `ExactRepairSolver` finds it by breadth-first integration from one
+gauge vertex per component.
 
-Tape:
+*Proof.* Two potentials of the same defect differ by $\psi$ with
+$d_0 \psi = 0$, that is, $\psi$ is constant along every edge and hence on every
+component. $\square$
 
-```text
-C → R → Λ → T
-```
+The repair is $x \mapsto x - d_0 \varphi = 0$.
 
-but only when LCE conditions are supplied. Otherwise:
+### 1.2 Step law
 
-```text
-C → R → M → T
-reason: RequiresLift
-```
+E keeps the carrier, starts from an exact class, and leaves
+$\Phi_1 = \Gamma_2 = 0$ and a zero defect with an adequate detector. The
+historical comparison model's `verify_step` checks the carrier and the exact class after the step
+(`ExactRepairLeftResidual`); the class before the step, the zero defect and
+the detector are checked only by this package (residual R-DDC-02).
 
-### Demo 4 — Detector collapse
+### 1.3 Receipt
 
-Degenerate detector or acyclic carrier where \(\Phi_1\) collapses prematurely.
+`ExactRepairReceipt` records `success`, `input_norm`, `residual_norm`,
+`gauge_vertex`, `potential`, the repaired defect (`repaired`, all zeros on
+success), `error` and `authority_effect = "None"`.
 
-Tape:
+### 1.4 Results
 
-```text
-C → M → T
-reason: DetectorInadequate
-```
+**Theorem 1.2** (DDC-E-02). If $d_0 \varphi = x$ then $x - d_0 \varphi = 0$.
+Lean: `Ddc.E_gauge_repair_discharges`.
 
-This is essential for GTLA: a collapsing detector is how false green enters.
+**Theorem 1.3** (DDC-E-03). A gauge move $x \mapsto x - d_0 \varphi$ changes
+neither $d_1 x$ nor whether $x$ is exact. Consequently no gauge repair can
+cross a class: a defect that is closed but not exact, or open, stays so.
+Lean: `Ddc.E_gauge_preserves_closure`, `Ddc.E_gauge_preserves_exactness`,
+over an abstract complex with additive $d_0, d_1$ and $d_1 d_0 = 0$.
 
-### Demo 5 — Scale descent with loss
+**Theorem 1.4** (DDC-E-04). A defect with non-zero circulation around any
+cycle of the declared 1-skeleton is not in $\operatorname{im} d_0$, and E
+refuses it with `REFUSED_NON_ZERO_CURL`. The name is kept for wire
+compatibility; its meaning is exactly "not in $\operatorname{im} d_0$". Lean
+example: `Ddc.E_triangle_open_not_exact` (every edge of a filled triangle
+carries 1). Tests: `test_exact_repair.py::test_exact_repair_refusal_non_zero_curl`,
+`test_letter_modules.py::test_exact_repair_refuses_any_cycle_with_circulation`.
 
-Projection of richer carrier to poorer carrier.
+**Theorem 1.5** (DDC-E-05). Exact repair is idempotent: repairing the
+repaired (zero) defect again changes nothing. Lean: `Ddc.E_repair_idempotent`.
 
-Tape with proper ledger:
+The orthogonality of the exact part to the harmonic part is Theorem 3.3 of the
+spine.
 
-```text
-D → I
-```
+### 1.5 Falsifiers
 
-Tape without proper ledger:
+- Demo 1 applies `E` to an open defect; the step is refused because the class
+  before `E` is not exact (`ExactRepairFromNonExactClass`).
+- A class-crossing edit (an open state rewritten to zero) passes the historical comparison model
+  but not the paper (`test_automaton.py::test_engine_checks_less_than_the_paper`).
 
-```text
-D → M → T
-reason: MissingLossLedger
-```
-
----
-
-9. Runtime-monograph insertion
-
----
-
-DDA should be a core chapter in the Omega Engine runtime monograph, not a detached appendix.
-
-Recommended chapter:
-
-```text
-Chapter 6 — Discrete Deformation Algebra:
-Typed Trace Algebra for Obstruction Elimination and Structure Construction
-```
-
-Suggested sections:
-
-```text
-6.1 Why status labels are not enough
-6.2 Finite execution windows
-6.3 Φ₁ / Γ₂ diagnostic split
-6.4 DDA state trichotomy
-6.5 The 8-letter operation alphabet
-6.6 Letter tapes and step receipts
-6.7 DDA as Algorithm Prime 000 work product
-6.8 No-authority firewall
-6.9 Algebraic laws still open
-6.10 Minimal demos and falsifiers
-6.11 Prior-art pressure and novelty boundary
-6.12 DDA research attack plan
-```
-
----
-
-10. Higher-mathematics research agenda from the SciSpace prompt
-
----
-
-The literature prompt supplies five research modules plus a synthesis module. For DDA, they should be recast as a directed research attack rather than a validation request.
-
-### Module A — Higher category theory and operadic control
-
-Question:
-
-```text
-What higher-categorical structures can model finite operational control loops
-without unpriced coherence or infinite regress?
-```
-
-Search targets:
-
-```text
-∞-operads
-enriched bicategories
-internal categories
-operads for systems engineering
-double categories
-string diagrams
-process theories
-```
-
-DDA relevance:
-
-```text
-May supply composition laws for DDA letter tapes.
-Must not be imported as proof that DDA is an operad.
-```
-
-### Module B — Homological algebra and sparse \(L^1\) cochains
-
-Question:
+### 1.6 Nonclaims
 
 ```text
-What finite machinery computes Q¹ = C¹ / im(d₀) under weighted ℓ¹ norms,
-and how stable are quotient obstructions under perturbation?
+E does not claim semantic truth or the correctness of external code or models.
+E is a local algebraic gauge adjustment on a declared carrier.
+No authorization is conferred.
 ```
 
-Search targets:
+## Chapter 2 — Letter R: residual projection {#chapter-2}
+
+Not every defect can or should be removed. R records what remains, keeping
+its class, so that an unrepaired residual is never silently discarded or
+averaged away.
+
+### 2.1 Definition
+
+Over $\mathbb{Q}$ with the standard inner product the 1-cochains split as
+$C^1 = \operatorname{im} d_0 \oplus \operatorname{im} d_1^{\top} \oplus
+\mathcal{H}^1$ (spine, Theorem 3.3).
+
+**Proposition 2.1** (DDC-R-01). Every defect splits uniquely into exact,
+co-exact and harmonic parts. The first draft named only two parts, which is
+correct only when there are no faces. Evidence: spine Theorem 3.3,
+`cochain.hodge_split`, `test_cochain.py::test_hodge_split_is_orthogonal_and_matches_the_classes`.
+
+R's canonical representative subtracts the coboundary of the potential that
+matches the defect on a spanning forest. What remains is supported on the
+edges outside the forest: one value per independent cycle.
+
+**Proposition 2.2** (DDC-R-06). The register has $b_1 = |E| - |V| + c$
+coordinates for a graph with $c$ components. They are the circulations of the
+defect around the fundamental cycles, and all of them vanish exactly when the
+defect is exact. The first draft handled a single cycle only.
+`GraphResidualProjector` covers any finite graph, and `ResidualProjector`
+keeps the single-cycle case. Tests:
+`test_letter_modules.py::test_graph_projector_keeps_one_coordinate_per_independent_cycle`,
+`test_cochain.py::test_a_hollow_cycle_carries_a_closed_residual`.
+
+### 2.2 Step law
+
+R keeps the carrier, $\Phi_1$ and $\Gamma_2$, with an adequate detector. The
+historical comparison model checks the carrier and $\Phi_1$ (`ResidualProjectionChangedMass`); the
+$\Gamma_2$ clause is paper-only (residual R-DDC-03).
+
+### 2.3 Receipt
+
+`ResidualProjectionReceipt` records the raw, exact and residual norms, both
+components, the status (`RESIDUAL_RETAINED` or `EXACT_TENSION_ONLY`), the
+cycle coordinates and `authority_effect = "None"`.
+
+These norms are unweighted $\ell^1$ norms of the recorded vectors, rather
+than certificates of $\Phi_1$. A fixed forest representative may have norm
+strictly greater than the quotient minimum. For example, on the increasingly
+oriented complete graph with vertices $a<b<c<d$ and value $-1$ on all six
+edges, the forest rooted at $a$ retains $(-1,-1,-1)$ on $bc,bd,cd$. Its norm
+is 3; the potential $(0,-1,-1,-2)$ attains objective 2 and a dual witness
+certifies $\Phi_1=2$. Test:
+`test_publication_regressions.py::test_forest_register_norm_is_not_the_quotient_minimum`.
+R preserves the quotient distance because its difference is exact, regardless
+of whether its representative attains the minimum.
+
+`evaluate_xi_tie_break` compares a secondary exact score only after equal
+primary diagnostics. It checks the supplied diagnostic values and makes no
+claim to authenticate or remeasure the candidates.
+
+### 2.4 Results
+
+**Theorem 2.3** (DDC-R-02). The canonical R move is a gauge move, so it keeps
+$\Gamma_2$ and exactness; a lawful R step keeps the class. Lean:
+`Ddc.R_gauge_move_is_lawful`, `Ddc.R_keeps_diagnostics`, `Ddc.R_keeps_class`.
+
+**Proposition 2.4** (DDC-R-03). The defect is conserved edge by edge: the
+exact component plus the residual component equals the raw defect. Test:
+`test_letter_modules.py::test_projection_conserves_the_defect`.
+
+**Proposition 2.5** (DDC-R-04). Projecting the representative again returns
+it unchanged. Test:
+`test_letter_modules.py::test_graph_projector_keeps_one_coordinate_per_independent_cycle`.
+
+**Proposition 2.6** (DDC-R-05). Terminalizing an unchanged non-exact state never yields
+`CheckPassed`. A closed residual is sealed only on the residual terminal, and
+an open one not at all (spine, Theorem 11.7). Test:
+`test_automaton.py::test_run_tape_stops_at_the_first_unlawful_step_and_chains_receipts`.
+
+### 2.5 Falsifiers
+
+- An R step that lowers $\Gamma_2$ is refused (`ResidualProjectionChangedClosure`).
+- An R step that moves $\Phi_1$ is refused by the paper and the historical comparison model
+  (`ResidualProjectionChangedMass`).
+
+The abstract step law compares diagnostics only. Equal norms do not identify
+quotient classes: on a hollow triangle, (1,0,0) and (−1,0,0) have equal
+diagnostics but different circulation. `GraphResidualProjector` subtracts an
+actual coboundary; `run_tape(..., carriers=...)` checks that stronger condition.
+A booked descent can subsequently change a non-exact state into an exact one.
+
+### 2.6 Nonclaims
 
 ```text
-weighted null-space property
-sparse recovery
-Chambolle-Pock / primal-dual algorithms
-discrete exterior calculus
-cellular sheaves
-persistent cohomology
-chain homotopy
+R does not resolve the defect and does not claim that a retained residual will vanish.
+R binds unresolved residual mass into the tape. No authorization is conferred.
 ```
 
-DDA relevance:
+## Chapter 3 — Letter C: context exposure {#chapter-3}
+
+Evaluations are local. C restricts the ambient carrier to a window and
+exposes every edge that straddles it, so that external dependencies become
+declared boundary conditions instead of hidden entanglement.
+
+### 3.1 Definition
+
+For a finite graph $K = (V, E)$ and a window $V_W \subseteq V$, the internal
+edges are those with both ends in $V_W$. The boundary interface
+$\partial_E W$ is the set of edges with exactly one end in $V_W$. C maps a
+cochain $c$ to $(c|_W, c|_{\partial_E W})$.
+
+### 3.2 Step law
+
+C changes the carrier and never lowers $\Phi_1$ or $\Gamma_2$ (Law 8). The
+historical comparison model checks the carrier change (`CarrierUnchangedUnderRestructure`); the
+monotonicity clause is paper-only (residual R-DDC-04). Hiding an obstruction
+by choosing a smaller window is scope laundering; it has to be priced as a
+descent with a loss ledger or a licensed lift.
+
+### 3.3 Receipt
+
+`ContextExposureReceipt` records the window, the internal and boundary edges,
+both restricted cochains, the status `CONTEXT_EXPOSED` and
+`authority_effect = "None"`.
+
+### 3.4 Results
+
+**Proposition 3.1** (DDC-C-01). The internal edges, the boundary edges and
+the remaining edges partition $E$. Test:
+`test_context_exposure.py::test_context_window_disjoint_partition`.
+
+**Proposition 3.2** (DDC-C-02). An edit supported on the internal edges
+leaves the boundary cochain unchanged. Test:
+`test_letter_modules.py::test_exposure_is_read_only_and_internal_edits_keep_the_boundary`.
+
+**Proposition 3.3** (DDC-C-03). Two exposures that agree on every shared edge
+glue to a unique cochain on the union of their exposed edges; `glue` refuses
+when a shared edge disagrees. Test:
+`test_letter_modules.py::test_context_exposure_glues_agreeing_windows_uniquely`.
+
+**Proposition 3.4** (DDC-C-04). Exposure is read-only: it returns
+restrictions and never alters the ambient cochain. Test as for DDC-C-02.
+
+**Theorem 3.5** (DDC-C-05). The boundary of an intersection of windows lies
+in the union of their boundaries. Lean: `Ddc.C_boundary_of_intersection`;
+test: `test_letter_modules.py::test_boundary_of_an_intersection_lies_in_the_union_of_boundaries`.
+
+**Theorem 3.6** (DDC-C-06). A lawful C step changes the carrier and never
+lowers $\Phi_1$ or $\Gamma_2$. Lean: `Ddc.C_is_not_repair`,
+`Ddc.C_changes_carrier`.
+
+### 3.5 Falsifiers
+
+- A C step that lowers $\Gamma_2$ is refused (`ContextExposureLoweredObstruction`).
+- A C step that leaves the carrier unchanged is refused by paper and historical comparison model.
+
+### 3.6 Nonclaims
 
 ```text
-Supplies finite diagnostic engines for Φ₁ and Γ₂.
-Does not automatically justify universal cochain semantics.
+C does not claim that a window is complete or that unexposed values are trivial.
+C is not repair. No authorization is conferred.
 ```
 
-### Module C — Sheaf obstruction and local/global failure
+## Chapter 4 — Letter I: integration {#chapter-4}
 
-Question:
+No progress counts until it is committed. I appends a receipt to an
+append-only, hash-chained tape and changes nothing else.
+
+### 4.1 Definition
+
+The tape at step $t$ is $T_t = [r_0, \dots, r_{t-1}]$. With
+$h_0 = \mathrm{SHA256}(\text{genesis root})$, the receipt for letter
+$\alpha \in \{E, R, C, I, \Lambda, D, M, T\}$ is chained as
+
+$$h_{t+1} = \mathrm{SHA256}\big(t : h_t : \alpha : \mathrm{json}(r_t)\big).$$
+
+Every letter enters the chain, I included; the first draft's letter set left
+I out. The index, the previous head (64 hex digits) and the letter cannot
+contain the separator, so the preimage parses uniquely. Payloads are
+canonical JSON with exact rationals written as strings, and floats are refused.
+
+### 4.2 Step law
+
+I leaves the state unchanged and carries a receipt (Law 5). The historical comparison model checks
+the unchanged state (`InertOpMutatedState`); the receipt clause is paper-only
+(residual R-DDC-05).
+
+### 4.3 Receipt
+
+`TapeEntry` records `index`, `prev_hash`, `letter`, the canonical `payload` and
+`current_hash`.
+
+### 4.4 Results
+
+**Theorem 4.1** (DDC-I-01). The tape only grows: a tape is a prefix of every
+later tape, and the receipts of a replay are a prefix of the receipts of any
+extension of it. Lean: `Ddc.I_commit_prefix`, `Ddc.I_receipts_prefix`.
+
+**Proposition 4.2** (DDC-I-02). A broken hash or predecessor link is
+located by `first_broken_index`. Replacing a final entry and rehashing it,
+rewriting a suffix, or truncating the tape can leave a consistent chain.
+`verify_integrity(checkpoint)` compares with an independently retained
+genesis hash, head hash and length; under SHA-256 collision resistance it
+detects these changes. A checkpoint obtained from the suspect tape supplies
+no authentication. A final checkpoint detects a mismatch but does not locate
+the original first alteration. Tests:
+`test_review_regressions.py::test_tape_checkpoint_detects_rehashed_replacement_and_truncation`.
+
+**Proposition 4.3** (DDC-I-03). Replaying the same steps from the same state
+reproduces every state and the same head hash. Tests:
+`test_automaton.py::test_replay_is_deterministic`, and the pinned heads in
+`test_fsm_and_demos.py`.
+
+**Proposition 4.4** (DDC-I-04). A step that fails its law is not committed:
+replay stops before recording it. Lean: `Ddc.I_needs_receipt`; test:
+`test_automaton.py::test_run_tape_stops_at_the_first_unlawful_step_and_chains_receipts`.
+
+### 4.5 Falsifiers
+
+- An I step without a receipt is refused (`MissingReceipt`).
+- An I step that alters the state is refused by paper and historical comparison model.
+
+### 4.6 Nonclaims
 
 ```text
-Which sheaf or Čech frameworks distinguish local consistency from global coherence?
+I does not claim semantic authority or that committed steps are optimal.
+I provides deterministic commitment; historical integrity needs a trusted checkpoint.
+No authorization is conferred.
 ```
 
-Search targets:
+## Chapter 5 — Letter Λ: structural lift {#chapter-5}
+
+When an obstruction cannot be handled on the current carrier, ad hoc
+expansion would launder authority. Λ is licensed carrier expansion: it needs a
+licence, and it needs a trigger that makes a lift the right move. A trigger is
+not a licence.
+
+### 5.1 Definition
+
+The lift pads with zeros: $\iota : \mathbb{Q}^n \hookrightarrow
+\mathbb{Q}^{n+k}$, $\iota(x)_i = x_i$ for $i \le n$ and $0$ otherwise.
+
+### 5.2 Step law
+
+Λ changes the carrier, carries a licence, and starts from a `ClosedResidual`
+or from an inadequate detector (Law 4). The historical comparison model checks the carrier change;
+the licence and the trigger are paper-only (residual R-DDC-05). The first
+draft did not state the trigger.
+
+### 5.3 Receipt
+
+`LiftReceipt` records the initial and extended dimensions, the licence, the
+lifted vector, the trigger, `success`, `error` (`REFUSED_UNLICENSED_LIFT`,
+`REFUSED_LIFT_TRIGGER` or `INVALID_NEGATIVE_EXPANSION`) and
+`authority_effect = "None"`.
+
+The auxiliary `FiniteLambdaLedger` stores exact nonnegative diagnostic rows
+and checks endpoint matching, adjacency, non-final `is_descent` flags and the
+final `is_valid` flag. Both flags must be actual booleans; the row sequence is
+snapshotted. They remain assumptions, rather than checked preservation or
+licence certificates. This consistency gate does not execute the external
+Rust `require_descent_step` or `require_valid` methods and establishes no
+current contract conformance. It also does not impose a resolved final
+endpoint on a nonempty ledger; that condition needs a separate policy.
+
+### 5.4 Results
+
+**Theorem 5.1** (DDC-L-01). Zero-padding preserves the $\ell^1$ norm, and
+every inner product among old vectors. Lean: `Ddc.L_pad_preserves_l1`; test:
+`test_letter_modules.py::test_lift_trigger_law_and_norm_preservation`.
+
+**Proposition 5.2** (DDC-L-02). A lawful Λ carries a licence and a trigger.
+Lean: `Ddc.L_needs_licence_and_trigger`.
+
+**Proposition 5.3** (DDC-L-03). The new coordinates are orthogonal to the
+image of $\iota$, since their supports are disjoint.
+
+**Proposition 5.4** (DDC-L-04). An unlicensed or untriggered lift fails
+closed and returns the original vector. Tests:
+`test_structural_lift.py::test_unlicensed_lift_refusal`,
+`test_letter_modules.py::test_lift_trigger_law_and_norm_preservation`.
+
+**Theorem 5.5** (DDC-TAPE-09). Let
+$K_0$ sit in $K_1$ with restriction maps that commute with $d_0$, and let
+$x'$ on $K_1$ restrict to $x$ on $K_0$. If $x'$ is exact on $K_1$, then $x$
+is exact on $K_0$. So a non-exact residual stays non-exact under every lift
+that extends it. Lean: `Ddc.L_cannot_exactify`.
+
+*Proof.* If $x' = d_0 \varphi$ then
+$x = \rho_1(d_0 \varphi) = d_0(\rho_0 \varphi)$. $\square$
+
+Demo 3 shows both halves. A lift that adds capacity away from the cycle keeps
+$\Phi_1 = 1$, and the survivor is sealed on the residual terminal. A lift that
+attaches a face bounding the cycle turns the survivor into an open defect
+($\Gamma_2 = 1$) that `T` may not seal.
+
+### 5.5 Falsifiers
+
+- A lift without a licence is refused (`UnlicensedLift`).
+- A lift from an exact or an open, adequately detected state is refused
+  (`LiftWithoutTrigger`).
+
+### 5.6 Nonclaims
 
 ```text
-Abramsky-Brandenburger contextuality
-cellular sheaf cohomology
-constraint satisfaction / CSP
-local-to-global obstruction
-Massey products / higher obstructions
+Λ does not grant unbounded or continuous expansion and does not resolve a survivor.
+Λ requires an explicit discrete licence. No authorization is conferred.
 ```
 
-DDA relevance:
+## Chapter 6 — Letter D: descent {#chapter-6}
+
+Moving to a coarser carrier discards distinctions. D does not claim that the
+coarse state is faithful; it books exactly what was lost.
+
+### 6.1 Definition
+
+With $\pi : \mathbb{Q}^{n+k} \to \mathbb{Q}^n$ keeping the first $n$
+coordinates and $\iota$ the zero-padding inclusion, the loss vector is
+$x - \iota(\pi(x))$ (the dropped tail) and the loss scalar is its $\ell^1$ norm
+$L(x) = \sum_{i > n} \lvert x_i \rvert$.
+
+### 6.2 Step law
+
+D changes the carrier and carries a loss ledger (Law 6). The historical comparison model checks the
+carrier change; the ledger clause is paper-only (residual R-DDC-05). D is one
+of the two letters that may lower $\Phi_1$ or $\Gamma_2$ (spine,
+Theorem 11.6), which is why its loss must be booked.
+
+### 6.3 Receipt
+
+`DescentReceipt` records the source and target dimensions, the coarse vector,
+the loss vector, the loss scalar, `is_lossless`, the status (`LOSSLESS_DESCENT`
+or `DESCENT_WITH_LOSS`) and `authority_effect = "None"`. `ledger_entry` is the
+ledger a D step carries.
+
+### 6.4 Results
+
+**Proposition 6.1** (DDC-D-01). The loss is non-negative (a sum of absolute
+values; in Lean a natural number).
+
+**Theorem 6.2** (DDC-D-02). The descent is lossless exactly when every
+dropped coordinate is zero, that is, when $x \in \iota(\mathbb{Q}^n)$. Lean:
+`Ddc.D_lossless_iff`, `Ddc.l1_eq_zero_iff`.
+
+**Theorem 6.3** (DDC-D-03). Projecting twice is projecting once. Lean:
+`Ddc.D_projection_idempotent`.
+
+**Proposition 6.4** (DDC-D-04). A non-zero loss can never produce a
+`LOSSLESS_DESCENT` receipt, and a lawful D carries its ledger. Lean:
+`Ddc.D_needs_ledger`; tests: `test_descent.py::test_descent_with_positive_loss`,
+`test_letter_modules.py::test_descent_books_its_ledger`.
+
+### 6.5 Falsifiers
+
+- Demo 5 without a ledger: `D` is refused (`MissingLossLedger`), and the
+  lawful record is `M·T` with `REFUSED_MISSING_LOSS_LEDGER`.
+- CREDIT without a ledger at D is not lawful (spine, Theorem 11.8).
+
+### 6.6 Nonclaims
 
 ```text
-Supplies candidate detectors for PairwiseGreen_TripleRed and LGGR.
-Requires explicit site/cover/restriction maps before any Čech claim is admitted.
+D does not claim lossless projection unless the loss is zero.
+D does not permit unrecorded loss of distinctions. No authorization is conferred.
 ```
 
-### Module D — Verified code rewrites and compiler verification
+## Chapter 7 — Letter M: typed refusal {#chapter-7}
 
-Question:
+The ability to refuse is co-equal with the ability to deform. M is a lawful
+refusal outcome: it leaves the state unchanged, names its reason and moves
+control to `Refused`. It does not seal the tape; a later C, Λ or T still needs
+its own law and control check.
 
-```text
-How can AST rewrites and compiler passes be represented as boundary-preserving
-or receipt-preserving operations?
-```
+### 7.1 Definition
 
-Search targets:
+A request is a letter, a locus, an alleged witness and a cost. Grounding is
+checked at intake, before admission; witness and budget are checked on the
+tape as M.
 
-```text
-CompCert
-CakeML
-Alive / LLVM translation validation
-abstract interpretation
-Galois connections
-verified IR rewrites
-equality saturation
-```
+### 7.2 Step law
 
-DDA relevance:
+M leaves the state unchanged and carries a reason from the closed vocabulary
+below. The historical comparison model checks the unchanged state (`InertOpMutatedState`). It
+carries its reason as a free string
+(`dda_alphabet::StepOutcome::RefusedToExecute`), so this vocabulary is owned by
+the paper (residual R-DDC-05). After M, only `C`, `Λ` or `T` may follow
+(spine, Theorem 11.3).
 
-```text
-Supplies concrete software examples where DDA letters can record repair,
-descent, refusal, and terminalization.
-```
+### 7.3 The refusal vocabulary
 
-### Module E — Finite-shadow continuum discipline
+Intake refusals are recorded before admission and never enter the tape
+(`enters_ddc_trace` is false):
 
-Question:
-
-```text
-How can continuum/infinite objects be admitted only through finite shadows,
-completion receipts, cofinal systems, or oracle-bounded interfaces?
-```
-
-Search targets:
-
-```text
-pro-categories
-shape theory
-formal topology/locales
-domain theory
-computable analysis / Type-2 Effectivity
-certified numerical analysis
-finite element / Galerkin methods
-```
-
-DDA relevance:
-
-```text
-Supplies CODA-CS/QCODA boundary: continuum claims route to finite shadows
-or OracleNeeded / ContinuumDebt.
-```
-
-### Module F — DDA prior-art and negative-results search
-
-Question:
-
-```text
-Has anyone built a typed algebra of obstruction-handling operations whose letters
-classify what a computation did to an obstruction?
-```
-
-Search targets:
-
-```text
-rewriting logic / Maude
-trace monoids
-operational semantics
-event structures
-process calculi
-provenance semirings
-effect systems
-proof-carrying code
-proof nets
-coalgebra
-Wolfram hypergraph rewriting
-Constructor Theory
-Ontic Structural Realism
-```
-
-DDA relevance:
-
-```text
-This module tests the novelty claim and identifies the strongest objections.
-```
-
-For every result, require classification:
-
-```text
-Established theorem under finite hypotheses
-Plausible formalization target
-Analogy only
-Likely category error
-Unsupported / no literature found
-```
-
-Also require:
-
-```text
-exact theorem or construction
-finite hypotheses
-missing adapter data
-smallest finite demo
-likely counterexample
-destination: runtime v0 / QMCODA notebook / CODA-CS notebook / rejected pile
-```
-
----
-
-11. Prior-art map and gap analysis
-
----
-
-The pasted research notes identify five closest intellectual traditions. In this fused paper they are retained as **research-map claims**, not verified literature conclusions.
-
-### 11.1 Constructor Theory
-
-**Overlap.** Physics stated in terms of possible and impossible transformations is philosophically close to obstruction-as-primitive.
-
-**Gap.**
-
-```text
-No DDA-style operation ledger.
-No cochain quotient formalism.
-No proof-assistant-recorded trace algebra.
-No Rust/YAML governance layer.
-```
-
-**Classification.**
-
-```text
-Philosophical analogy with structural similarity.
-Potential formalization target.
-Not runtime v0 spine.
-```
-
-### 11.2 Rewriting Logic and Maude
-
-**Overlap.** This is the strongest computational neighbor. Rewriting logic represents systems by rewrite rules \(t\to t'\) modulo equations and supports formal specification/model checking.
-
-**Gap.**
-
-```text
-Rewriting records state transitions, not the DDA role each transition plays
-in an obstruction lifecycle.
-No Φ₁/Γ₂ diagnostic split by default.
-No GTLA authority firewall.
-No DDA receipt discipline.
-No built-in cochain quotient semantics.
-```
-
-**Classification.**
-
-```text
-Strong mechanistic neighbor.
-Likely primary objection: "DDA is just a typed governance-layered Maude."
-Must answer directly.
-```
-
-### 11.3 Structural Realism
-
-**Overlap.** The idea that structures/relations, not substance-like objects, are fundamental resonates with the Omega programme’s representation-first stance.
-
-**Gap.**
-
-```text
-Mostly philosophical.
-No finite trace algebra.
-No machine-checked receipts.
-No obstruction quotient.
-No runtime governance.
-```
-
-**Classification.**
-
-```text
-Philosophical alignment.
-Not mathematical support by itself.
-```
-
-### 11.4 Wolfram-style hypergraph rewriting
-
-**Overlap.** Treats the universe as rule-based graph/hypergraph rewriting; close to “the universe is not creative” as a computational motif.
-
-**Gap.**
-
-```text
-No DDA letter typing.
-No GTLA authority firewall.
-No cohomological residual account.
-No proof-assistant/governance contract discipline at DDA’s level.
-Physical-universe claim is empirical/ontological, not runtime verification.
-```
-
-**Classification.**
-
-```text
-Ontological/computational analogy.
-QMCODA/CODA-CS notebook, not runtime v0.
-```
-
-### 11.5 Coalgebra theory
-
-**Overlap.** Coalgebras describe behavior/observation and final semantics; obstruction to behavioral equivalence resembles mismatch under observation.
-
-**Gap.**
-
-```text
-No homological/cochain obstruction calculus by default.
-No DDA letters.
-No GTLA firewall.
-No YAML/Rust operational governance.
-```
-
-**Classification.**
-
-```text
-Technical formalization target for behavior and trace semantics.
-Promising but not DDA itself.
-```
-
----
-
-12. Additional adjacent fields
-
----
-
-| Field | Why it matters | DDA destination |
-|---|---|---|
-| Trace monoids | algebra of partially commutative action traces | candidate law source |
-| Abstract rewriting systems | normal forms, confluence, termination | candidate law source |
-| Operational semantics | small-step/big-step execution meaning | runtime v0 neighbor |
-| Effect systems | typed effect tracking for computations | typed-letter discipline |
-| Provenance semirings | provenance algebra for data transformations | receipt algebra |
-| Event structures | concurrency and causality of events | multi-agent trace semantics |
-| Double categories | vertical/horizontal transport squares | QMCODA transport notebook |
-| String diagrams | graphical composition laws | QMCODA adapter notebook |
-| Cellular sheaves | local/global data and obstruction | LGGR detector source |
-| Chain homotopy | equivalence of cochain-level transformations | DDA trace equivalence target |
-| Discrete Morse theory | cancellations and reductions on cell complexes | exact repair/lift analogy |
-| CEGAR / abstract interpretation | abstraction, counterexample-guided refinement | detector adequacy / false green |
-| Equality saturation | quotient search and extraction | rewrite/repair engine neighbor |
-| Proof-carrying code | certificate attached to artifact | DDA receipt discipline |
-
----
-
-13. Defensible novelty statement
-
----
-
-Unsafe:
-
-```text
-DDA is the first theory of everything.
-DDA proves every process is obstruction elimination.
-DDA proves representation is all that exists.
-```
-
-Safer:
-
-```text
-DDA is an attempt to formalize a finite operation ledger in which every
-structure-creating, obstruction-exposing, obstruction-eliminating,
-obstruction-carrying, or obstruction-refusing event is recorded as a typed
-operation with replayable receipts and AuthorityEffect None.
-```
-
-Strongest defensible novelty-pressure statement:
-
-```text
-The potentially distinctive contribution of DDA is the integration of:
-(1) finite cochain obstruction diagnostics,
-(2) typed operational letters classifying what a step did to an obstruction,
-(3) replayable step receipts,
-(4) proof-assistant and runtime implementation targets,
-(5) machine-readable contract/governance boundaries,
-and (6) a non-authority firewall that prevents successful representation from
-becoming trusted action.
-```
-
-This should be stated as a **programme claim** until the prior-art review is complete.
-
----
-
-14. Sharp difference from Maude / rewriting logic
-
----
-
-This is the most important attack to preempt.
-
-Possible critique:
-
-```text
-DDA is just rewriting logic with extra labels and governance.
-```
-
-Answer:
-
-```text
-DDA does not merely rewrite t → t'. It types the role of the rewrite relative
-to a declared obstruction regime. A step is not just a transition; it is E, R,
-C, I, Λ, D, M, or T according to what it did to Φ₁, Γ₂, the carrier, the
-receipt ledger, the loss ledger, or the terminal route.
-```
-
-Required formal differentiators:
-
-| Differentiator | Needed object |
+| Code | Meaning |
 |---|---|
-| obstruction-relative typing | formal typing rule for each DDA letter |
-| diagnostic effect | before/after relation on \(\Phi_1,\Gamma_2\) or declared diagnostic class |
-| receipt binding | hash/proof object carried by each step |
-| no-authority invariant | theorem or runtime assertion: every step has `AuthorityEffect.None` |
-| lift license | LCE gate before `Λ` |
-| descent loss | loss ledger before `D` |
-| refusal as valid operation | `M` is constructive terminal routing, not system crash |
-| terminal absorption | `T` absorbs active mutation |
+| `REFUSED_UNTYPED` | the request or its defect is not typed on the declared carrier |
+| `REFUSED_UNGROUNDED_LOCUS` | the locus is not in the declared carrier |
+| `ADAPTER_INADEQUATE` | the adapter cannot represent the request |
 
-If these are formalized, DDA is not “just rewriting”; it is obstruction-indexed rewriting with typed receipts and authority separation.
+In-trace reasons carried by M:
 
----
-
-15. Hard risks and how to fence them
-
----
-
-### Risk 1 — Universality becomes tautology
-
-Claim:
-
-```text
-All problems are obstruction problems.
-```
-
-can become trivial if every mismatch is called an obstruction.
-
-Fence:
-
-```text
-A DDA obstruction must have a declared carrier, protected distinction,
-detector, witness/refusal rule, and terminalizer.
-```
-
-A nontrivial DDA theory must also say what **cannot** be represented or when DDA must return `NoRule` / `DetectorInadequate` / `OracleNeeded`.
-
-### Risk 2 — “Universe is not creative” needs a negative result
-
-This is not runtime mathematics yet.
-
-Fence:
-
-```text
-DDA tests whether many domains reuse the same finite obstruction-handling
-letters. It does not prove that no genuinely new structure exists.
-```
-
-### Risk 3 — Algebra name overclaims
-
-At v0.1 DDA has a typed alphabet and trace calculus. It does not yet have full algebraic laws.
-
-Fence:
-
-```text
-DDA is called an algebra by programme intent.
-At v0.1 the constructed object is a typed operational trace calculus.
-```
-
-### Risk 4 — Cauchy/continuum smuggling
-
-Continuum limits, Hilbert spaces, probability, and physical dynamics are not DDA operations.
-
-Fence:
-
-```text
-Continuum objects require finite-shadow, completion, cofinality, error-bound,
-or oracle-bounded interfaces. Otherwise route to OracleNeeded / ContinuumDebt.
-```
-
-### Risk 5 — Authority laundering
-
-A green DDA trace may be misread as action authorization.
-
-Fence:
-
-```text
-DDA receipt = replay evidence.
-Routing terminal = diagnostic terminal.
-Authority requires separate CODA-FDA/GTLA descent and IsAuth guard.
-```
-
-### Risk 6 — Detector inadequacy
-
-A degenerate detector can make every profile exact.
-
-Fence:
-
-```text
-Every authority-sensitive use requires DetectorAdequacy:
-protected distinctions, positive/negative calibrations, collapse tests,
-blind spots, terminalizer policy hash, and replay fixtures.
-```
-
----
-
-16. What DDA must prove or implement next
-
----
-
-### 16.1 Formal law layer
-
-Build a law table:
-
-```text
-letter
-input diagnostic class
-output diagnostic class
-required witness
-allowed terminal
-forbidden promotion
-```
-
-### 16.2 Trace equivalence
-
-Define when two DDA tapes are equivalent:
-
-```text
-same terminal?
-same protected diagnostic effect?
-same receipts?
-same loss ledger?
-same authority effect?
-same carrier endpoint?
-```
-
-### 16.3 Normal forms
-
-Ask whether finite tapes reduce to normal forms such as:
-
-```text
-C · R · E · I · T
-C · R · M · T
-C · R · Λ · I · T
-D · I · T
-```
-
-Do not assume a universal normal form.
-
-### 16.4 Composition
-
-Define partial composition of tapes:
-
-```text
-τ₁ ; τ₂ is defined iff τ₁ output boundary matches τ₂ input boundary
-and τ₁ has not terminalized, unless τ₂ is archival wrapping.
-```
-
-### 16.5 Non-authority invariant
-
-Every step and every composed tape must satisfy:
-
-```text
-authority_effect = None
-```
-
-until an external authority route is invoked outside DDA.
-
-### 16.6 Detector collapse tests
-
-Minimal tests:
-
-```text
-constant detector
-empty carrier
-acyclic carrier collapse
-shape-only verifier
-all-green terminalizer
-all-open terminalizer
-```
-
-### 16.7 Prior-art rebuttal tests
-
-For Maude / rewriting logic:
-
-```text
-Can DDA express role-typed obstruction lifecycle steps that ordinary rewrite traces do not classify?
-```
-
-For coalgebra:
-
-```text
-Can DDA relate behavior traces to finite obstruction classes rather than only bisimulation?
-```
-
-For Constructor Theory:
-
-```text
-Can DDA distinguish impossible transformation from unknown/no-rule/unsupported transformation?
-```
-
-For Wolfram:
-
-```text
-Can DDA produce finite receipts and typed refusals where hypergraph rewriting only produces evolution?
-```
-
----
-
-17. DDA research attack packet
-
----
-
-Send this to SciSpace/Gemini next:
-
-```text
-Research target: Discrete Deformation Algebra (DDA).
-
-DDA is our internal candidate name for a finite typed operational trace calculus.
-Its alphabet is {E,R,C,I,Λ,D,M,T}. Each letter records what a computation did
-to an obstruction: context exposure, exact repair, residual projection,
-integration, licensed lift, descent with loss, typed refusal, terminalization.
-
-Question:
-Has any existing mathematical theory defined an operation alphabet whose symbols
-classify the role a finite computation played in the lifecycle of an obstruction,
-rather than merely recording that a transition occurred?
-
-Compare DDA against:
-
-* rewriting logic / Maude
-* trace monoids
-* operational semantics
-* effect systems
-* proof-carrying code
-* provenance semirings
-* event structures
-* double categories
-* string diagrams
-* cellular sheaves
-* chain homotopy
-* deformation complexes
-* discrete Morse theory
-* process calculi
-* higher rewriting
-* coalgebra
-* Constructor Theory
-* Wolfram hypergraph rewriting
-* Ontic Structural Realism
-
-For each comparison, classify:
-
-1. established theorem under finite hypotheses
-2. plausible formalization target
-3. analogy only
-4. likely category error
-5. unsupported / no literature found
-
-For each, return:
-
-* exact theorem or construction
-* finite hypotheses required
-* missing adapter data
-* smallest finite demo
-* likely counterexample
-* destination: runtime v0 / QMCODA notebook / CODA-CS notebook / rejected pile
-
-Special attack:
-If DDA is merely rewriting logic with labels, explain exactly why.
-If not, identify the minimal formal object that separates DDA from rewriting logic.
-```
-
----
-
-18. Appendix Q1 — Candidate adapter: ZX-to-cochain
-
----
-
-> **Candidate-adapter fence.** This section specifies a candidate QMCODA adapter mapping planar ZX string diagrams to discrete cochains. It is not part of the core DDA v0.1 runtime specification.
-
-The ZX-to-cochain adapter maps a planar ZX diagram, modeled as an open colored hypergraph, to a finite discrete cochain complex
-
-\[
-C^0 \xrightarrow{d_0} C^1 \xrightarrow{d_1} C^2.
-\]
-
-### Q1.1 Carrier
-
-Let \(\mathcal D\) be a finite ZX diagram. Define graph carrier \(P=(V,E)\):
-
-| Carrier item | ZX reading |
+| Code | Raised when |
 |---|---|
-| vertices \(V\) | spiders with type \(Z\) / \(X\) and phase \(\theta_v\) |
-| edges \(E\) | oriented wires with phase discrepancy \(\omega_e\) |
-| 2-cells | closed plaquettes / loops in the planar diagram |
+| `REFUSED_INVALID_WITNESS` | the witness is missing or does not verify |
+| `REFUSED_BUDGET_EXHAUSTED` | the cost exceeds the remaining budget |
+| `REFUSED_NON_ZERO_CURL` | E was requested for a defect not in $\operatorname{im} d_0$ |
+| `REFUSED_UNLICENSED_LIFT` | Λ was requested without a licence |
+| `REFUSED_LIFT_TRIGGER` | Λ was requested without a Law 4 trigger |
+| `REFUSED_MISSING_LOSS_LEDGER` | D was requested without a loss ledger |
+| `REFUSED_MISSING_RECEIPT` | I was requested without a receipt |
+| `REFUSED_REQUIRES_LIFT` | a closed survivor needs a lift that is not licensed |
+| `REFUSED_DETECTOR_INADEQUATE` | the detector cannot certify the diagnostics |
+| `REFUSED_OPEN_OBSTRUCTION` | an open obstruction ($\Gamma_2 > 0$) cannot be sealed |
 
-### Q1.2 Color-relative coboundary
+The first draft used both `MissingLossLedger` and SCREAMING_CASE codes, and
+listed the ungrounded locus both as an intake refusal and as an M reason. It
+is an intake refusal.
 
-Candidate rule:
+### 7.4 Results
 
-\[
-(d_0\theta)_{u\to v}=\theta_v-\theta_u-H_{u,v}
-\]
+**Theorem 7.1** (DDC-M-01). A lawful M leaves the state unchanged and names a
+reason, and it moves the control to `Refused`. Lean: `Ddc.M_preserves_state`,
+`Ddc.M_refuses`.
 
-where
+**Proposition 7.2** (DDC-M-02). An ungrounded locus is refused at intake and
+never enters the tape. Test:
+`test_letter_modules.py::test_ungrounded_locus_is_an_intake_refusal_that_never_enters_the_tape`.
 
-\[
-H_{u,v} =
-\begin{cases}
-0 & \text{if }\mathrm{Type}(u)=\mathrm{Type}(v),\\
-\frac{\pi}{2} & \text{if }\mathrm{Type}(u)\neq\mathrm{Type}(v).
-\end{cases}
-\]
+**Proposition 7.3** (DDC-M-03). A missing or invalid witness yields
+`REFUSED_INVALID_WITNESS`. Test: `test_typed_refusal.py::test_refusal_invalid_witness`.
 
-The candidate \(d_1\) sums edge discrepancies along each oriented 2-cell boundary:
+**Proposition 7.4** (DDC-M-04). A cost above the remaining budget yields
+`REFUSED_BUDGET_EXHAUSTED`. Test: `test_typed_refusal.py::test_refusal_budget_exhausted`.
 
-\[
-(d_1\omega)_f=\sum_{e\in\partial f}\operatorname{sign}(e)\omega_e.
-\]
+### 7.5 Falsifiers
 
-Open obligation:
+- An M step without a reason, or with a reason outside the vocabulary, is
+  refused (`MissingRefusalReason`).
+- An M step that alters the state is refused by paper and historical comparison model.
 
-```text
-Prove or refuse d₁∘d₀=0 under the declared H field.
-Do not assert it as core DDA law.
-```
-
-### Q1.3 Spider fusion as candidate exact repair
-
-Spider fusion
-
-\[
-Z(\alpha)\circ Z(\beta)\Rightarrow Z(\alpha+\beta)
-\]
-
-is interpreted as local graph contraction plus exact coboundary reduction if a local \(0\)-cochain \(\theta\) satisfies:
-
-\[
-\theta_v-\theta_u=\omega_e.
-\]
-
-Candidate DDA tape:
+### 7.6 Nonclaims
 
 ```text
-C → R → E → I → T
+M is not a system failure. It is a typed, lawful refusal that preserves state.
+No authorization is conferred.
 ```
 
-Status:
-
-```text
-QMCODA adapter target.
-Not runtime v0 core.
-Not physical quantum authority.
-```
-
----
-
-19. Appendix O — Observer gauges and dual witness scaling
-
----
-
-> **Advanced-observer fence.** This section records observer-class gauge scaling and dual witness concentration. It is not part of the core DDA v0.1 runtime specification.
-
-### O.1 The \(2\) vs \(\sqrt2\) observer-class separation
-
-For a 2D edge defect
-
-\[
-\omega=(1,1)
-\]
-
-localized on one edge \(e_0\) of a closed 6-node cycle graph:
-
-1. **Coordinate-separable observer \(J_{1,1}\).**
-
-\[
-\Phi_{1,1}=\|(1,1)\|_1=2.
-\]
-
-2. **\(SO(2)\)-invariant vector observer \(J_{2,1}\).**
-
-\[
-\Phi_{2,1}=\|(1,1)\|_2=\sqrt2.
-\]
-
-Ratio:
-
-\[
-\frac{\Phi_{1,1}}{\Phi_{2,1}}=\sqrt2.
-\]
-
-Status:
-
-```text
-observer-gauge note.
-Not DDA core.
-Requires declared observer and norm.
-```
-
-### O.2 Dual witness concentration
-
-Under finite duality:
-
-```text
-separable ℓ¹ gauge:
-  dual witness bounded in ℓ∞,
-  concentrates as sparse boundary indicator.
-
-SO(2)-invariant mixed gauge:
-  dual witness bounded edgewise in ℓ²,
-  rotates/scales with vector direction.
-```
-
-Open obligation:
-
-```text
-Formalize the finite dual certificate and state exactly which Fenchel-Rockafellar
-hypotheses are used. Do not turn this into continuum/Hilbert authority.
-```
-
----
-
-20. Final position
-
----
-
-DDA is now best understood as:
-
-```text
-a finite typed trace calculus for obstruction-handling operations.
-```
-
-Its strongest immediate product value is:
-
-```text
-it records not merely that a system passed or failed,
-but what kind of finite operation was performed on the obstruction.
-```
-
-Its strongest research value is:
-
-```text
-it may be a substrate-independent operation ledger connecting cochain
-obstruction, rewriting, proof-carrying traces, provenance, and authority
-firewalls under one finite executable discipline.
-```
-
-Its strongest warning is:
-
-```text
-do not sell the universe yet.
-First prove the trace laws, detector adequacy, and separation from rewriting logic.
-```
-
-**Runtime conclusion:**
-
-```text
-DDA tape = replay evidence
-DDA receipt = bounded verification data
-DDA terminal = routing terminal
-DDA authority = None
-```
-
----
-
-21. Real-World Execution Trajectories & Coalgebraic Partition Refinement Findings
-
----
-
-### 21.1 Real-World Homological Cochain Trajectory Recorder (`OE010-06`)
-
-DDA is not an abstract static notation; it is the discrete deformation trajectory of resolving a real-world primitive difference through a homological cochain complex ($C^0 \to C^1 \to C^2 \dots$).
-
-1. **Homological Cochain Mapping:**
-   * **Cochains ($C^k$):** $C^0$ (raw primitive differences/states), $C^1$ (transitions/edges), $C^2$ (faces/boundary closures).
-   * **Coboundary Operator ($d^k$):** Enforces square-zero boundary condition ($d^k \circ d^{k-1} = 0$).
-   * **Up-Functor ($F_{\text{up}}$):** Lifts concrete tool and human actions into abstract cochain classes ($F_{\text{up}}(\text{Action}) \in C^k$).
-   * **Forgetful Functor ($U_{\text{forget}}$):** Projects abstract cochains into human-readable evidence receipts ($U_{\text{forget}}(C^k) \to \text{Witness Evidence}$).
-   * **Preserved Invariants:** Every transition explicitly bounds a preserved invariant (e.g. _Quotient Homology Class_, _4-Host Parity_, _Law 1 AuthorityEffect None_).
-
-2. **Bound Implementation:**
-   * Python Engine: [`omega_engine_py/omega_discrete_deformation_algebra/trajectory_recorder.py`](../../../omega_engine_py/omega_discrete_deformation_algebra/trajectory_recorder.py)
-   * Realized Trajectory: [`ort_master_session_20260730_trajectory.md`](../../product_planning_office/sprints/dda_trajectories/ort_master_session_20260730_trajectory.md) (`C · R · I · E · D · T`).
-
-### 21.2 Projection-Context Congruence & Coalgebraic Signature Refinement (`OE010-07`)
-
-1. **Coalgebraic Formulation (Birkmann et al., 2022, arXiv:2204.06248v1):**
-   * State transitions are modeled as $F$-coalgebras $(S, c)$ for set functors $F: \mathbf{Set} \to \mathbf{Set}$.
-   * Partition refinement computes signatures $\mathbf{sig}_\pi = F\pi \circ c: S \to F\mathbb{N}$. Two states $s, t \in S$ lie in the same block of $\pi_{\text{new}}$ iff $\mathbf{sig}_\pi(s) = \mathbf{sig}_\pi(t)$.
-
-2. **Returning Projection Witness Extraction:**
-   * When representation $p: X \to Y$ identifies $x, y$ ($p(x) = p(y)$), but context continuation $c \in C_{\text{gen}}$ separates them ($p(c \cdot x) \neq p(c \cdot y)$), the engine extracts a certified `ReturningProjectionWitness`:
-     $$\text{Witness}(x, y, w) = \Big(x, y, w \in C_{\text{gen}}^*, \text{Obs}(w \cdot x), \text{Obs}(w \cdot y)\Big)$$
-   * Computes exact quotient $X / \text{Core}_C(\ker o)$ and proves Theorem Obligation 8 (No-Genesis Boundary $\text{Core}_C(\top) = \top$).
-
-3. **Bound Implementation & Proposal:**
-   * Python Engine: [`omega_engine_py/omega_representation/projection_context_congruence.py`](../../../omega_engine_py/omega_representation/projection_context_congruence.py)
-   * Unit Test Suite: [`omega_engine_py/omega_representation/tests/test_projection_context_congruence.py`](../../../omega_engine_py/omega_representation/tests/test_projection_context_congruence.py)
-   * Architectural Proposal: [`coalgebraic_partition_refinement_rust_bridge_proposal.md`](../../product_planning_office/sprints/proposals/coalgebraic_partition_refinement_rust_bridge_proposal.md) (`PROP-COALG-PART-REFINE-001`).
-
-### 21.3 Newton/Leibniz Calculus Integration DDA Demonstration (`OE010-08`)
-
-Re-creates continuous integration of $f(x) = x$ on $[0, 10]$ through discrete deformation algebra:
-
-```text
-C → R → E → I → T
-```
-
-1. **Step 1 `C` ($C^0, d^0$):** Primitive difference declared (uncalculated area under $f(x)=x$ on $[0, 10]$).
-2. **Step 2 `R` ($C^1, d^1$):** Interval discretized into $N=10$ steps ($dx=1.0$), yielding Left Riemann Sum = $45.0$ (defect $= 5.0$).
-3. **Step 3 `E` ($C^2, d^2$):** Fundamental Theorem of Calculus exact primitive lift applied ($F(x) = \frac{1}{2} x^2 \implies \int_0^{10} x \, dx = \frac{1}{2}(10)^2 - 0 = 50.0$ exact).
-4. **Step 4 `I` ($C^2, d^2$):** Partition refinement $\text{Core}_C(\ker o)$ executed, verifying invariant quotient class $Q_o$.
-5. **Step 5 `T` ($T_{\text{absorbed}}, d_{\text{terminal}}$):** Terminalization and emission of cryptographic receipt hash (`b70f8a7c21918507...`, Residual Energy $= 0.00$).
-
-* Bound Implementation: [`omega_engine_py/omega_representation/demo_calculus_dda.py`](../../../omega_engine_py/omega_representation/demo_calculus_dda.py)
-* Generated Trajectory Log: [`newton_leibniz_calculus_integration_f_x_trajectory.md`](../../product_planning_office/sprints/dda_trajectories/newton_leibniz_calculus_integration_f_x_trajectory.md)
-
----
-
-22. Colored Operads for Meta-Skills & Explicit Spectral Sequence on a Minimal Complex (`OE010-14`, `OE010-15`)
-
----
-
-**AuthorityEffect: None. Finite carriers only.**
-
-### 22.1 Spectral sequence on a minimal complex (skill extraction) (`OE010-14`)
-
-**Minimal complex.**  
-Start with the smallest non-trivial residual situation:
-
-- Vertices: $\{a,b\}$
-- Edges: a single residual edge $e$ (or, for a cycle, three edges forming a triangle). We take the single-edge case for maximal clarity, then note the triangle variant.
-- Primitive difference: a 1-cochain $\omega$ supported on $e$ with $\Phi(\omega)=\|\omega\|_1>0$ (non-exact under the declared ZeroRel / $d_0$).
-
-**Growth-stage filtration (skill-extraction filtration)**
-
-$$
-F_0 = C^\bullet(K_0) \qquad\text{(1-skeleton only)}
-$$
-
-$$
-F_1 = C^\bullet(K_1) \qquad\text{after licensed attachment of a 2-simplex $\sigma$ that bounds $e$}
-$$
-
-(Higher stages exist if more parallel residuals or higher cells are attached.)
-
-**First page $E_1^{p,q}$**  
-
-- $E_1^{0,1} = H^1(F_0 / F_{-1}) = H^1(K_0) = \mathbb{R}\cdot [\omega]$ (the un-boundary-bounded residual class).
-- $E_1^{1,0} = H^0(F_1 / F_0) = \mathbb{R}\cdot [\sigma^*]$ (the dual generator of the attached 2-simplex).
-
-**The differential $d_1\colon E_1^{0,1} \to E_1^{1,0}$**  
-
-$$
-d_1([\omega]) = [\partial \sigma^* \restriction_e] = \text{coboundary defect of attaching } \sigma \text{ to } e.
-$$
-
-- If $d_1([\omega]) \neq 0$: the attachment fails to bound $\omega$; the residual class survives to $E_2$.
-- If $d_1([\omega]) = 0$: the attachment bounds $\omega$; the residual class is exact-repaired ($E$-letter) and disappears from $E_2$.
-
-**Permanent $E_\infty$ cycles emit Skill Objects**
-
-- A non-zero element in $E_\infty^{0,1}$ is a residual class that cannot be eliminated by any licensed attachment in the available complex filtration.
-- **Skill Extraction Map:**
-
-$$
-\mathcal{S}\colon E_\infty^{p,q} \longrightarrow \mathbf{SkillObjects}
-$$
-
-$$
-\mathcal{S}([\omega]_\infty) = \text{Skill certificate carrying } (\text{carrier}=K_1, \text{residual class}=[\omega], \text{portability rank}=1, \text{receipt hash}).
-$$
-
-This makes "skill creation" mathematically canonical: a skill is an $E_\infty$-cycle in the growth-filtration spectral sequence of the problem carrier, bound to a replayable receipt under `AuthorityEffect: None`.
-
----
-
-### 22.2 Multi-stage triangle mesh spectral sequence ($d_1, d_2, d_3$) (`OE010-14`)
-
-For a 3-triangle mesh $K = \sigma_1 \cup \sigma_2 \cup \sigma_3$ attached sequentially:
-
-$$
-F_0 \subset F_1 \subset F_2 \subset F_3
-$$
-
-1. **Page 1 ($d_1$):** Local face-bounding test on $\sigma_1$. If $d_1([\omega]) = 0$, exact repair achieved.
-2. **Page 2 ($d_2$):** Two-simplex obstruction test across boundary $\partial(\sigma_1 \cup \sigma_2)$.
-3. **Page 3 ($d_3$):** Global 2-cycle boundary obstruction $d_3([\omega])$. If $d_3([\omega]) = 0$, exact repair complete. If $d_3([\omega]) \neq 0$, the permanent obstruction $[\omega]_\infty \in E_\infty^{0,1}$ emits a certified multi-stage Skill Object.
-
----
-
-### 22.3 Colored operad composition for residual skills (`OE010-15`)
-
-Let $\mathcal{C}$ be the set of **colors** $(r, f, p)$ recording residual degree $r$, problem-family label $f$, and portability rank $p$.
-
-A **colored operad** $\mathcal{T}$ consists of residual-preserving operations:
-
-$$
-\gamma \in \mathcal{T}(c_1, \dots, c_n; d)
-$$
-
-taking input skills of colors $c_1, \dots, c_n$ and producing a composite skill of color $d$.
-
-**Substitution rule & Loss-ledger accumulation:**  
-For $\gamma \in \mathcal{T}(c_1, \dots, c_n; d)$ and $\delta_i \in \mathcal{T}(\dots; c_i)$:
-
-$$
-L_{\gamma \circ (\delta_1, \dots, \delta_n)} = L_\gamma \;\cup\; \bigcup_{i=1}^n \gamma_*^{(i)}(L_{\delta_i})
-$$
-
-where $\gamma_*^{(i)}$ is the residual push-forward along the $i$-th input slot.
-
-**Authority Ceiling:** `AuthorityEffect: None`. Operad composition combines verified skill operations without minting un-networked authority or bypassing residual loss ledgers.
-
----
-
-### 22.4 Bound python engine & verification (`OE010-14`, `OE010-15`)
-
-- **Bound Code:** [`code/minimal_complex_spectral_sequence.py`](code/minimal_complex_spectral_sequence.py)
-- **Unit Tests:** [`code/test_dda_trace_calculus.py`](code/test_dda_trace_calculus.py) (`test_minimal_complex_spectral_sequence`, `test_multi_stage_spectral_sequence`, `test_colored_operad_skill_composition`).
-
----
-
-23. DDA Letter Tape Generation — Residual-Driven, Skill-Producing, AuthorityEffect: None (`OE010-16`, `OE010-17`)
-
----
-
-**AuthorityEffect: None. Finite diagnostic state control.**
-
-### 23.1 Diagnostic state & letter generation FSM (`OE010-16`)
-
-A DDA tape is generated by a finite state machine driven by a finite diagnostic package:
-
-$$
-S = (\Phi_1, \Gamma_2, \text{class}, \text{detector\_adequate}, \text{debt\_ledger}, \text{CanContinue}_n)
-$$
-
-where $\text{class} \in \{\text{ExactClass}, \text{ActiveClosureFailure}, \text{ClosedResidual}, \text{DetectorInadequate}\}$.
-
-| Diagnostic State | Next Admissible Letter | State Transition |
+## Chapter 8 — Letter T: terminalization {#chapter-8}
+
+A recursive evaluation needs a halting law that prevents infinite expansion
+and self-certification. T closes a tape on a routing terminal when the
+declared terminal policy allows it, subject to the sealing conditions below.
+
+### 8.1 Definition
+
+`CanContinue_n` is the conjunction of the nine conjuncts named by the historical comparison model
+(`omega_discrete_deformation_calculus::oeprmalg2::CONTINUATION_CONJUNCTS`):
+
+1. an outstanding obligation exists;
+2. a higher obligation witness exceeds it;
+3. the next carrier is declared;
+4. the adapter is sound (its loss ledger is booked);
+5. the detector is adequate;
+6. any lift is minimal and licensed;
+7. the old skeleton is preserved;
+8. budget is available;
+9. no GTLA continuation refusal was issued.
+
+The first draft's three-condition form (positive budget, unresolved residual,
+strict progress) is a weakening. It is conjuncts 8 and 1, plus the progress
+guard of spine Theorem 11.6.
+
+### 8.2 Step law
+
+T leaves the state unchanged, requires $\Gamma_2 = 0$, and requires an
+adequate detector. The historical comparison model checks the unchanged state and $\Gamma_2 = 0$
+(`TerminalizedOpenResidual`); the detector clause is paper-only (residual
+R-DDC-05). After T nothing is admitted.
+
+### 8.3 Verdicts
+
+The abstract Lean T law does not include `CanContinue_n`; its theorem
+concerns only the conjunction itself. `TerminalizationEvaluator.evaluate`
+accepts optional `continuation_facts`. After the open/blind-state guards, if all nine hold it returns
+`CAN_CONTINUE`; if one fails, an open or blind state still cannot seal, and
+a closed positive residual receives `HALTED_CONTINUATION_POLICY`. These
+booleans are supplied assumptions, not independently verified facts.
+
+Without `continuation_facts`, the separate residual/budget/lookback policy
+returns one of the following. Its simple-policy tests do not establish
+the nine-fact policy for a deployed system:
+
+| Verdict | When | Routing |
 |---|---|---|
-| `ExactClass` ($\Phi_1=0$) | **T** (Terminalize) | Emit Terminal Receipt, state $\to$ Absorbed |
-| `ActiveClosureFailure` ($\Phi_1>0$, adequate) | **E** (Exact Repair) or **D** (Descent) | Apply primitive lift or descent map |
-| `ClosedResidual` ($\Gamma_2>0$, adequate) | **I** (Invariant Quotient) or **$\Lambda$** (Lift) | Form quotient $Q_o$ or lift detector |
-| `DetectorInadequate` (flag = False) | **M** (Constructive Refusal) | Emit debt ledger entry, halt tape |
+| `SEAL_REFUSED_OPEN_OBSTRUCTION` | $\Gamma_2 > 0$ | not terminal; the tape ends in M |
+| `SEAL_REFUSED_DETECTOR_INADEQUATE` | blind detector | not terminal; the tape ends in M |
+| `LOCAL_GREEN_FOR_SCOPE` | zero residual | `CheckPassed` inside the declared scope |
+| `HALTED_OUT_OF_BUDGET` | closed residual, budget spent | residual terminal |
+| `HALTED_STAGNANT_PROGRESS` | no progress over the lookback window | residual terminal |
 
----
+Every receipt records `authority_terminal = "F_term:REFUSED"`. A local green
+licenses nothing: refusal on the authorization axis is an explicit package
+policy, not an inferred external theorem. The first draft emitted a terminal verdict for an out-of-budget
+open obstruction; that verdict now routes to M (`REFUSED_OPEN_OBSTRUCTION`).
 
-### 23.2 Canonical driver patterns (`OE010-16`, `OE010-17`)
+### 8.4 Results
 
-1. **Autopoietic Driver (`C·R·E·I·T`):**  
-   `C` (Declare) $\to$ `R` (Measure $\Phi_1>0$) $\to$ `E` (Exact Repair $\Phi_1 \to 0$) $\to$ `I` (Verify $Q_o$) $\to$ `T` (Emit Terminal Receipt).
-2. **Refusal Driver (`C·R·M·T`):**  
-   `C` $\to$ `R` (Detector Inadequate) $\to$ `M` (Constructive Refusal with Debt Ledger) $\to$ `T` (Halt).
-3. **Self-Examination Driver (`C·R·$\Lambda$·I·T`):**  
-   `C` $\to$ `R` ($\Gamma_2>0$) $\to$ `$\Lambda$` (Lift Observer/Detector) $\to$ `I` (Re-measure Invariant Quotient) $\to$ `T`.
-4. **Allo-poietic Driver (`D·I·T`):**  
-   `D` (Descent with Loss Ledger $L_D$) $\to$ `I` (Verify Target Invariant) $\to$ `T`.
+**Proposition 8.1** (DDC-T-01). If every charged step costs at least
+$\varepsilon > 0$ from an initial budget $B_0$, at most
+$\lfloor B_0 / \varepsilon \rfloor$ charged steps occur. This is a conditional
+theorem with a one-line proof: the budget is non-negative and falls by
+$\varepsilon$ per step.
 
----
+**Proposition 8.2** (DDC-T-02). Under the simple policy, a zero residual with $\Gamma_2 = 0$ and an
+adequate detector yields `LOCAL_GREEN_FOR_SCOPE` and records the unlicensed
+authority terminal.
+Tests: `test_terminalization.py::test_terminal_local_green`,
+`test_letter_modules.py::test_terminal_evaluator_refuses_to_seal_open_or_blind_states`.
 
-### 23.3 Residual-progress guard & loss-ledger mandatory attachment (`OE010-17`)
+**Proposition 8.3** (DDC-T-03). A non-decreasing residual over the lookback
+window halts with `HALTED_STAGNANT_PROGRESS`. Test:
+`test_terminalization.py::test_terminal_stagnant_progress`.
 
-Every state transition $S_k \xrightarrow{\alpha} S_{k+1}$ is gated by the **Residual-Progress Guard**:
+**Theorem 8.4** (DDC-T-04). T seals: the control becomes `Terminalized` and
+admits nothing. Lean: `Ddc.T_seals`, `Ddc.terminal_absorbing`.
 
-$$
-\Delta \Phi = \Phi_1(S_{k+1}) - \Phi_1(S_k)
-$$
+**Theorem 8.5** (DDC-T-05). A lawful T leaves the state unchanged, has
+$\Gamma_2 = 0$ and an adequate detector, and lands on the exact or the closed
+class. Lean: `Ddc.T_never_seals_open`, `Ddc.T_routing`.
 
-- If $\Delta \Phi \le 0$: Admitted (residual measure non-increasing).
-- If $\Delta \Phi > 0$ or structure dropped: **Mandatory Loss Ledger Attachment** $L_\alpha$. Absence of $L_\alpha$ routes the generator immediately to **M** (`MissingLossLedger`).
+**Theorem 8.6** (DDC-T-06). `CanContinue_n` holds exactly when all nine
+conjuncts hold, and each conjunct is a strict boolean, never an integer. Lean:
+`Ddc.canContinue_iff`; test:
+`test_letter_modules.py::test_can_continue_is_the_conjunction_of_the_nine_named_conjuncts`.
 
----
+### 8.5 Falsifiers
 
-### 23.4 Bound python implementation & verification (`OE010-16`, `OE010-17`)
+- Demo 2 appends `T` to an open refusal: refused (`TerminalizedOpenResidual`).
+- Demo 4 appends `T` under a blind detector: refused (`BlindDetector`).
 
-- **Bound Code:** [`code/dda_tape_generator.py`](code/dda_tape_generator.py)
-- **Unit Tests:** [`code/test_dda_trace_calculus.py`](code/test_dda_trace_calculus.py) (`test_dda_tape_generator_fsm_autopoietic`, `test_dda_tape_generator_refusal`, `test_dda_tape_generator_self_examination`, `test_dda_tape_generator_allopoietic`).
+### 8.6 Nonclaims
 
+T does not mint global authority and never emits an unscoped green verdict.
+A terminal receipt records a conditional terminal-policy decision. No
+authorization is conferred.
+
+## Part III — Tapes
+
+## 10. The tape automaton
+
+**Definition 10.1.** A tape runs from a control state `Open`, `Refused` or
+`Terminalized` and an abstract data state. A step is admitted when the control
+admits its letter and the letter's step law holds. `T` moves the control to
+`Terminalized`, `M` to `Refused`, and `C` or `Λ` after a refusal back to
+`Open`. `Terminalized` admits nothing; `Refused` admits only `C`, `Λ` and `T`.
+Replay stops at the first unlawful step, which is not recorded. The Python
+automaton is `code/ddc/automaton.py`; the Lean one is `Ddc.run` in
+`lean4/Ddc/Law.lean`. They state the same laws. The Lean model represents supplied
+$\Phi_1, \Gamma_2$ by $\mathbb{N}$ values; the laws use only equality, order and zero
+tests, which the non-negative rationals of the Python model share.
+
+## 11. Tape theorems
+
+Every theorem below is proved in `lean4/` with no axiom outside
+{`propext`, `Quot.sound`} (`lean4/axiom_report.txt`) and checked on examples
+in `code/tests/`.
+
+**Theorem 11.1** (OE010-03, composition). If replay of $t_1$ succeeds,
+replaying $t_1 t_2$ equals replaying $t_2$ from that successful endpoint.
+If $t_1$ fails, the concatenated replay fails as well. The empty tape is the identity
+(`Ddc.run_append`, `Ddc.lawful_append`, `Ddc.lawful_nil`). Lawful tapes
+therefore form the morphisms of a category whose objects are control-state
+pairs.
+
+**Theorem 11.2** (OE010-10, terminal absorption). No step is admitted after
+`T` (`Ddc.terminal_absorbing`, `Ddc.lawful_T_is_last`).
+
+**Theorem 11.3** (DDC-TAPE-01, refusal absorption). After `M` only `C`, `Λ` or
+`T` is admitted (`Ddc.refusal_absorbing`).
+
+**Theorem 11.4** (DDC-TAPE-02, well-typed steps). Every step of a lawful tape
+satisfies its letter's step law at the state it was taken from
+(`Ddc.well_typed_step`).
+
+**Theorem 11.5** (OE010-04, no authority). Every receipt a replay emits
+carries `AuthorityEffect.none`, although the type has a second value
+(`Ddc.authority_effect_none`); the receipt tape only grows
+(`Ddc.receipts_prefix`).
+
+**Theorem 11.6** (OE010-17, no free decrease). If a lawful step lowers
+$\Phi_1$ or $\Gamma_2$, its letter is `D` or `Λ` (`Ddc.no_free_decrease`).
+
+*Proof sketch.* `E` starts from $\Phi_1 = \Gamma_2 = 0$; `R` keeps both; `C`
+cannot lower either; `I`, `M` and `T` leave the state unchanged. $\square$
+
+**Theorem 11.7** (DDC-TAPE-04, open obstructions need a priced move). From a
+state with $\Gamma_2 > 0$ and a non-terminal control, a lawful tape with no `D`
+and no `Λ` keeps $\Gamma_2 > 0$ and never terminalizes
+(`Ddc.open_needs_priced_move`). This is witness dominance at the level of
+tapes: an open obstruction reaches a seal only through a booked loss or a
+licensed lift. `test_automaton.py::test_open_obstruction_is_never_sealed_without_a_priced_move`
+checks it by exhaustive reachability on a 32-state abstraction.
+
+**Theorem 11.8** (CREDIT). The mnemonic "CREDIT" names the tape
+C·R·E·D·I·T; it is only a mnemonic.
+
+- (DDC-TAPE-05) CREDIT is lawful iff each of its six steps satisfies its law
+  (`Ddc.credit_lawful_iff`).
+- (DDC-TAPE-06) A lawful CREDIT starts from $\Phi_1 = \Gamma_2 = 0$
+  (`Ddc.credit_starts_exact`): `E` needs an exact class, `R` keeps the
+  diagnostics and `C` cannot lower them, so the residual was exact before `C`.
+- (DDC-TAPE-07) Without a loss ledger at `D` it is not lawful
+  (`Ddc.credit_needs_ledger`).
+- (DDC-TAPE-08) It is realizable (`Ddc.credit_realizable`; Python:
+  `demos.credit`, an exact defect on a hollow triangle repaired and then
+  booked down to one edge).
+
+CREDIT is therefore the exact-repair tape with a booked descent. It is not a
+route for dissolving an obstruction.
+
+**Theorem 11.9** (OE010-16, driver soundness). The §12 driver never proposes
+`T` on an open or blind state, proposes `E` only on an exact class, and
+proposes `Λ` only with a Law 4 trigger (`Ddc.driver_never_seals_open`,
+`Ddc.driver_repairs_only_exact`, `Ddc.driver_lift_trigger`).
+
+## 12. The §23 driver
+
+The first draft generated tapes with a state machine whose table swapped two
+classes: it tagged `ActiveClosureFailure` with $\Phi_1 > 0$ and
+`ClosedResidual` with $\Gamma_2 > 0$. The corrected driver (OE010-16) proposes:
+
+| Class of the current state | Letters the driver may propose |
+|------|------|
+| `ExactRepair` ($\Phi_1 = 0$, $\Gamma_2 = 0$) | `E` then `T`; `I` |
+| `ClosedResidual` ($\Phi_1 > 0$, $\Gamma_2 = 0$) | `R`, `Λ` (Law 4), `T` to the residual terminal; `I` |
+| `ActiveClosureFailure` ($\Gamma_2 > 0$) | `R`, `C`, `D`, `M`; `I`; never `T` |
+| detector inadequate | `Λ`, `M`, `C`; `I` |
+
+The four drivers of the first draft read as follows under the laws.
+`C·R·E·I·T` (autopoietic) is lawful on an exact defect. `C·R·M·T` (refusal) is
+lawful when the refused state has $\Gamma_2 = 0$; on an open state the lawful
+record is `C·R·M`. `C·R·Λ·I·T` (self-examination) is lawful from a closed
+survivor with a licence when the lifted state has $\Gamma_2 = 0$. `D·I·T`
+(allopoietic) is lawful with a loss ledger when the target has $\Gamma_2 = 0$.
+The residual-progress guard of the first draft is Theorem 11.6.
+
+## 13. Open laws
+
+These remain open. Bounded checks are recorded as computed fixtures, never as
+proofs.
+
+- **Trace equivalence** (DDC-OPEN-01). When do two tapes denote the same
+  handling: same terminal, same diagnostic effect, same receipts, same loss
+  ledger, same carrier endpoint? No equivalence is defined here.
+- **Normal forms** (DDC-OPEN-02). Whether finite tapes reduce to forms such as
+  `C·R·E·I·T`, `C·R·M·T`, `C·R·Λ·I·T` and `D·I·T`. No universal normal form is
+  assumed.
+- **Detector adequacy in general.** Demo 4 covers the constant detector; the
+  empty carrier, acyclic collapse, shape-only verifiers and all-green or
+  all-open terminalizers remain future fixtures, not results.
+- **Separation from rewriting logic**, **lift minimality** and **universal
+  obstruction completeness** are research questions (Part IV).
+
+Composition (Theorem 11.1) and the non-authority invariant (Theorem 11.5),
+open in the first draft, are now proved.
+
+## 14. Deformations of the window
+
+**Proposition 14.1** (OE010-05). A deformation
+$d_i \mapsto d_i + \mu_i$ keeps the window a complex iff
+$(d_1 + \mu_1)(d_0 + \mu_0) = 0$, i.e. iff
+$d_1 \mu_0 + \mu_1 d_0 + \mu_1 \mu_0 = 0$ (the Maurer–Cartan condition).
+
+*Proof.* Expand and use $d_1 d_0 = 0$. $\square$
+
+`cochain.deformation_obstruction` computes the left-hand side exactly;
+`test_cochain.py::test_maurer_cartan_obstruction_detects_unlawful_deformations`
+shows a zero deformation passing and a single-entry bump failing.
+
+## Part IV — Positioning
+
+Part IV maps the research neighbourhood. Its statements are positioning, not
+verified literature conclusions; no external citation is upgraded to a result.
+
+## 15. Research agenda
+
+Six modules steer further work, each recast as a directed attack rather than
+a validation request.
+
+| Module | Question | Relevance to DDC |
+|---|------|------|
+| A. Higher categories and operads | Which structures model finite control loops without unpriced coherence? | may supply composition laws for tapes; not proof that DDC is an operad |
+| B. Sparse $\ell^1$ cochains | How stable are quotient obstructions under perturbation? | diagnostic engines for $\Phi_1$ and $\Gamma_2$ |
+| C. Sheaf obstruction | Which Čech or cellular frameworks separate local consistency from global coherence? | detectors for local-green, global-red failures, once covers are declared |
+| D. Verified rewriting | How can compiler passes be receipt-preserving operations? | concrete software examples for `E`, `D`, `M`, `T` |
+| E. Finite shadows of continua | How can infinite objects be admitted only through finite shadows or oracles? | continuum claims route to `OracleNeeded` |
+| F. Prior art and negative results | Has anyone typed the role a computation plays in an obstruction's life? | tests the novelty statement |
+
+Every result from these modules is to be classified as an established
+finite-hypothesis theorem, a plausible formalization target, an analogy, a
+likely category error, or unsupported; with the exact construction, the
+missing adapter data, the smallest demo and the likely counterexample.
+
+## 16. Prior art and the rewriting-logic objection
+
+Five traditions are closest (DDC-POS-01).
+
+- **Rewriting logic and Maude** is the strongest computational neighbour: it
+  specifies systems by labelled, potentially conditional rules $t \to t'$
+  modulo equations. Such a specification can include obstruction diagnostics,
+  witness conditions and receipt fields. DDC supplies one declared combination
+  of these choices; this paper proves no separation in expressive power.
+- **Constructor Theory** states physics through possible and impossible
+  transformations; it is a philosophical analogy with no operation ledger or
+  cochain quotient.
+- **Structural realism** aligns with the representation-first stance but is
+  not mathematical support by itself.
+- **Hypergraph rewriting** treats evolution as rule application; its physical
+  claim is empirical, not runtime verification.
+- **Coalgebra** gives behaviour and observation semantics, a promising target
+  for trace semantics, without a cochain obstruction calculus.
+
+Adjacent fields supply candidate law sources: trace monoids and abstract
+rewriting (normal forms, confluence), operational semantics and effect
+systems (typed letters), provenance semirings and proof-carrying code
+(receipts), event structures (concurrency), double categories and string
+diagrams (transport), cellular sheaves and chain homotopy (trace
+equivalence), discrete Morse theory (cancellation), CEGAR and abstract
+interpretation (detector adequacy), and equality saturation (repair search).
+
+The sharpest objection is "DDC is rewriting logic with labels". The concrete
+contribution evaluated here is the selected policy: obstruction diagnostics
+(§3), typed step guards (§7), chained records (§5), declared licence and ledger
+conditions (Laws 4 and 6), refusal control (Theorem 11.3), and terminal
+absorption (Theorem 11.2). Theorem 11.5 proves that emitted receipt fields say
+`none`; authorization remains outside the model. These choices do not prove
+that rewriting logic cannot express DDC. A formal translation and a prior-art
+review of the combination remain open.
+
+## 17. Novelty statement
+
+Unsafe: "DDC is a theory of everything", "every process is obstruction
+elimination", "representation is all that exists".
+
+Defensible programme claim (DDC-POS-02): DDC formalizes a finite operation
+ledger in which every structure-creating, obstruction-exposing,
+obstruction-eliminating, obstruction-carrying or obstruction-refusing event is
+a typed step with a replayable record that confers no authorization. What may be
+distinctive is the combination of six parts:
+
+1. finite cochain diagnostics;
+2. typed letters recording what a step did to an obstruction;
+3. replayable receipts;
+4. proof-assistant and runtime counterparts;
+5. machine-readable governance boundaries;
+6. a firewall that stops successful representation becoming trusted action.
+
+This stays a programme claim until the prior-art review of Module F is
+complete.
+
+## 18. Risks and fences
+
+| Risk | Fence |
+|---|--------|
+| Universality becomes tautology | an obstruction needs a declared carrier, protected distinction, detector, witness or refusal rule, and terminalizer; DDC must say when it returns `NoRule`, `DetectorInadequate` or `OracleNeeded` |
+| "The universe is not creative" needs a negative result | DDC tests whether domains reuse the same letters; it does not prove that no new structure exists |
+| The word "algebra" overclaims | the constructed object is a typed trace calculus with proved tape laws; equivalence and normal forms stay open |
+| Continuum smuggling | continuum objects need finite shadows, completion receipts or oracle interfaces, else `OracleNeeded` |
+| Authority laundering | receipts record conditional decisions; authorization is outside this model. Theorem 11.5 establishes only the constant receipt field |
+| Detector inadequacy | a blind detector cannot seal (`BlindDetector`); authority-sensitive uses need a declared adequacy record |
+
+## 19. Prior-art questions
+
+The standing question for literature search: *has any theory defined an
+operation alphabet whose symbols classify the role a finite computation played
+in an obstruction's life, rather than recording that a transition occurred?*
+Compare against rewriting logic, trace monoids, operational semantics, effect
+systems, proof-carrying code, provenance semirings, event structures, double
+categories, string diagrams, cellular sheaves, chain homotopy, deformation
+complexes, discrete Morse theory, process calculi, higher rewriting,
+coalgebra, Constructor Theory, hypergraph rewriting and ontic structural
+realism. For each, classify and return the construction, the finite
+hypotheses, the missing adapter data, the smallest demo and the likely
+counterexample. If DDC is rewriting logic with labels, say exactly why; if
+not, name the minimal formal object that separates them.
+
+## 20. Final position
+
+DDC is a finite typed trace calculus for obstruction-handling operations. Its
+product value is that it records what kind of finite operation was performed
+on an obstruction, not only whether a system passed. Its research value is a
+possible substrate-independent operation ledger linking cochain obstruction,
+rewriting, proof-carrying traces, provenance and authority firewalls. The
+warning stands: do not sell the universe; prove trace equivalence, detector
+adequacy and the separation from rewriting logic first.
+
+```text
+DDC tape = replay evidence · DDC receipt = bounded verification data
+DDC terminal = routing terminal · DDC authority = None
+```
+
+## 21. Residuals
+
+| ID | Residual | Route |
+|--|--------|-----|
+| R-DDC-01 | This version's new mathematics: the tape automaton and Part III | discharged here |
+| R-DDC-02 | The historical comparison model's `E` law admits class-crossing edits; the paper requires an exact class before `E` | historical comparison gap; resolved in governance contracts; Rust parity separate |
+| R-DDC-03 | The historical comparison model's `R` law does not fix $\Gamma_2$ | historical comparison gap; resolved in governance contracts; Rust parity separate |
+| R-DDC-04 | The historical comparison model does not enforce Law 8 (no scope laundering by `C`) | historical comparison gap; resolved in governance contracts; Rust parity separate |
+| R-DDC-05 | The historical comparison model does not check Laws 3–6, the refusal vocabulary or detector adequacy at step level | historical comparison gap; resolved in governance contracts; Rust parity separate |
+| R-DDC-06 | $\Phi_1$ needed a dual witness, not only a primal potential | discharged here: `cochain.phi1_certificate` |
+| R-DDC-07 | Proposition 3.2 and Theorem 3.3 have written proofs only; mechanizing them needs linear algebra beyond core Lean | Lean: a later version |
+
+## Appendices
+
+See [`docs/appendices.md`](docs/appendices.md) for the fenced v1.0.3 versions
+of the legacy v0.1.0 appendices and worked extensions (former §§18–19 and §§21–22):
+
+| Appendix | Topic | Claim IDs |
+|---|---|---|
+| [A](docs/appendices.md#a-candidate-adapter-zx-diagrams-to-cochains) | Candidate ZX-to-cochain adapter (not core DDC) | `DDC-OPEN-03` |
+| [B](docs/appendices.md#b-observer-gauges-and-dual-witnesses) | Observer gauges and dual witnesses (leaves $\mathbb{Q}$ at $\sqrt{2}$) | `DDC-OPEN-04` |
+| [C](docs/appendices.md#c-worked-trajectories) | Worked trajectories: trajectory recording, projection-context congruence, Newton–Leibniz exact $\mathbb{Q}$ tape | `OE010-06`, `OE010-07`, `OE010-08` |
+| [D](docs/appendices.md#d-spectral-sequences-skills-and-operads) | Spectral sequences, skill objects, meta-skills, and coloured operads (programme definitions, open) | `OE010-11`–`OE010-15` |
+
+## References
+
+See [`docs/references.md`](docs/references.md). Companion records:
+[`paper_claim_ledger.md`](paper_claim_ledger.md) and
+[`paper_change_log.md`](paper_change_log.md).

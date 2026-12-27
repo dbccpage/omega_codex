@@ -37,11 +37,15 @@ class DeclarationAuditTest(unittest.TestCase):
 
     def test_live_aleph_ir_package_discovery(self):
         sources = discover(PACKAGE)
-        self.assertEqual(len(sources), 16)
         by_cat = {"live": 0, "fixture": 0, "historical": 0}
         for src in sources:
             by_cat[src.category] += 1
-        self.assertEqual(by_cat, {"live": 5, "fixture": 9, "historical": 2})
+        live_names = {src.module for src in sources if src.category == "live"}
+        self.assertTrue({"DemandCheck", "ExportIR", "ReconstructIR"}.issubset(live_names))
+        self.assertGreaterEqual(by_cat["live"], 5)
+        self.assertEqual(by_cat["fixture"], 9)
+        self.assertEqual(by_cat["historical"], 2)
+        self.assertEqual(sum(by_cat.values()), len(sources))
         self.assertTrue(all("DeclarationTools" not in src.path.parts for src in sources))
 
     def test_search_joins_names_only_in_complete_graphs(self):

@@ -35,11 +35,83 @@ pub struct ObstructionWitness {
     pub detail: String,
 }
 
+/// Named refusal categories for invalid contracts, empty inputs, and bounded-algorithm refusals.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Serialize, Deserialize)]
+#[serde(rename_all = "kebab-case")]
+pub enum RefusalKind {
+    InvalidReuseContract,
+    EmptyComponent,
+    GeneralizationRefused,
+    DetectionRefused,
+    CompressionRefused,
+    UnboundedCarrier,
+}
+
+impl RefusalKind {
+    pub const fn code(self) -> &'static str {
+        match self {
+            Self::InvalidReuseContract => "invalid-reuse-contract",
+            Self::EmptyComponent => "empty-component",
+            Self::GeneralizationRefused => "generalization-refused",
+            Self::DetectionRefused => "detection-refused",
+            Self::CompressionRefused => "compression-refused",
+            Self::UnboundedCarrier => "unbounded-carrier",
+        }
+    }
+}
+
 /// Stable refusal reason for invalid inputs, violated invariants, or unsafe requests.
 #[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
 pub struct RefusalReason {
     pub code: String,
     pub detail: String,
+}
+
+impl RefusalReason {
+    pub fn new(code: impl Into<String>, detail: impl Into<String>) -> Self {
+        Self {
+            code: code.into(),
+            detail: detail.into(),
+        }
+    }
+
+    pub fn from_kind(kind: RefusalKind, detail: impl Into<String>) -> Self {
+        Self::new(kind.code(), detail)
+    }
+
+    pub fn invalid_reuse_contract(detail: impl Into<String>) -> Self {
+        Self::from_kind(RefusalKind::InvalidReuseContract, detail)
+    }
+
+    pub fn empty_component(detail: impl Into<String>) -> Self {
+        Self::from_kind(RefusalKind::EmptyComponent, detail)
+    }
+
+    pub fn generalization_refused(code: impl Into<String>, detail: impl Into<String>) -> Self {
+        Self::new(code, detail)
+    }
+
+    pub fn detection_refused(code: impl Into<String>, detail: impl Into<String>) -> Self {
+        Self::new(code, detail)
+    }
+
+    pub fn compression_refused(code: impl Into<String>, detail: impl Into<String>) -> Self {
+        Self::new(code, detail)
+    }
+
+    pub fn unbounded_carrier(detail: impl Into<String>) -> Self {
+        Self::from_kind(RefusalKind::UnboundedCarrier, detail)
+    }
+}
+
+impl fmt::Display for RefusalReason {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        if self.detail.is_empty() {
+            f.write_str(&self.code)
+        } else {
+            write!(f, "{}: {}", self.code, self.detail)
+        }
+    }
 }
 
 /// Explicit unresolved status (never conflated with impossibility or inequivalence).
