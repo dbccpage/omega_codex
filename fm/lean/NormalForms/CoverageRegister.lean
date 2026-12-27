@@ -48,7 +48,7 @@ def register : List CoverageEntry := [
   ⟨"src/normal_forms/src/cochain/sign_packet.rs", "src/normal_forms/src/cochain/sign_packet.rs", .mechanizedCanonical, "BqnfSignPacket"⟩,
   ⟨"src/normal_forms/src/cochain/switching.rs", "src/normal_forms/src/cochain/switching.rs", .mechanizedCanonical, "SwitchingNormalForm T1-T5"⟩,
   ⟨"src/normal_forms/src/cochain/repair.rs", "src/normal_forms/src/cochain/repair.rs", .testedRustOnly, "BQNF repair/validator/F-sign/CDC replay/S(n) dispatch"⟩,
-  ⟨"src/normal_forms/src/relational/schema.rs", "src/normal_forms/src/relational/schema.rs", .mechanizedCanonical, "NormalFormsCore bcnf_implies_3nf finite checker counterpart"⟩,
+  ⟨"src/normal_forms/src/relational/schema.rs", "src/normal_forms/src/relational/schema.rs", .mechanizedCanonical, "NormalFormsCore bcnf_implies_3nf finite checker counterpart; Codd/Zaniolo 3NF and EKNF subsumption in ClassicalThreeNf (NF-37)"⟩,
   ⟨"src/normal_forms/src/relational/chase.rs", "src/normal_forms/src/relational/chase.rs", .testedRustOnly, "full-fixpoint chase; general chase soundness OPEN (NF-04)"⟩,
   ⟨"src/normal_forms/src/relational/decomposition.rs", "src/normal_forms/src/relational/decomposition.rs", .mechanizedCanonical, "RelationalDecompositions Heath/Fagin"⟩,
   ⟨"src/normal_forms/src/relational/six_nf.rs", "src/normal_forms/src/relational/six_nf.rs", .mechanizedCanonical, "SnfRetirement.SixNf / SixNfDomains"⟩,
@@ -62,7 +62,13 @@ def register : List CoverageEntry := [
   ⟨"src/normal_forms/src/composition/ledger.rs", "src/normal_forms/src/composition/ledger.rs", .testedRustOnly, "sealed LossLedger; finite seal laws in FinitePipelineLaws"⟩,
   ⟨"src/normal_forms/src/composition/multi_hop.rs", "src/normal_forms/src/composition/multi_hop.rs", .testedRustOnly, "multi-hop composition and worked examples"⟩,
   ⟨"src/normal_forms/src/tower/mod.rs", "src/normal_forms/src/tower/mod.rs", .testedRustOnly, "tower grammar/parser/golden corpus"⟩,
-  ⟨"src/normal_forms/src/ir/mod.rs", "src/normal_forms/src/ir/mod.rs", .testedRustOnly, "bounded NF-IR slice; AlephIR.decodeFromFinite_correct owns NF-16 and FinitePipelineLaws owns reach_trans and join_*"⟩,
+  ⟨"src/normal_forms/src/ir/mod.rs", "src/normal_forms/src/ir/mod.rs", .testedRustOnly, "full 7-file modular NF-IR module root; AlephIR.decodeFromFinite_correct owns NF-16 and FinitePipelineLaws owns reach_trans and join_*"⟩,
+  ⟨"src/normal_forms/src/ir/value.rs", "src/normal_forms/src/ir/value.rs", .testedRustOnly, "exact Python-compatible JSON value equality and rendering (zero floats)"⟩,
+  ⟨"src/normal_forms/src/ir/prng.rs", "src/normal_forms/src/ir/prng.rs", .testedRustOnly, "pure-integer SeededMt19937 PRNG matching CPython random.Random(int)"⟩,
+  ⟨"src/normal_forms/src/ir/kernel.rs", "src/normal_forms/src/ir/kernel.rs", .testedRustOnly, "WDP/OBNF witness micro-kernel, FD/CODA_MUR lowering, and decode_from_finite (NF-16, NF-34)"⟩,
+  ⟨"src/normal_forms/src/ir/subsumption.rs", "src/normal_forms/src/ir/subsumption.rs", .testedRustOnly, "13-arrow subsumption poset, law checker, and dead-check elimination (NF-34)"⟩,
+  ⟨"src/normal_forms/src/ir/wiring.rs", "src/normal_forms/src/ir/wiring.rs", .testedRustOnly, "7-level terminal severity semilattice, DAG evaluation, and Merkle loss-chain verification (NF-34)"⟩,
+  ⟨"src/normal_forms/src/ir/lowering.rs", "src/normal_forms/src/ir/lowering.rs", .testedRustOnly, "lowered guard, SQLite trigger DDL, seeded counterexample synthesis, and strict scalar lowering (NF-34)"⟩,
   ⟨"src/normal_forms/src/ai/mod.rs", "src/normal_forms/src/ai/mod.rs", .testedRustOnly, "RAG/MCP pipeline; token conservation and ASRF laws in FinitePipelineLaws"⟩,
   ⟨"nf.ai.ascnf", "docs/normal_forms/root_normal_forms_index.yaml", .open, "contract cataloged from root_normal_forms_index.yaml; no canonical Lean theorem and no Rust checker claimed"⟩,
   ⟨"nf.bridge.wir_relvar", "docs/normal_forms/root_normal_forms_index.yaml", .open, "contract cataloged from root_normal_forms_index.yaml; no canonical Lean theorem and no Rust checker claimed"⟩,
@@ -74,13 +80,13 @@ def register : List CoverageEntry := [
   ⟨"nf.classical.0nf", "docs/normal_forms/root_normal_forms_index.yaml", .mechanizedCanonical, "RelationalDecompositions.route0NF_sound (NF-07); core Init, zero axioms"⟩,
   ⟨"nf.classical.1nf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker in src/normal_forms/src/relational/schema.rs; general obligation obl.1nf.* stays open"⟩,
   ⟨"nf.classical.2nf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker in src/normal_forms/src/relational/schema.rs; general obligation obl.2nf.* stays open"⟩,
-  ⟨"nf.classical.3nf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker in src/normal_forms/src/relational/schema.rs; Codd/Zaniolo equivalence obl.3nf.* stays open (NF-27)"⟩,
+  ⟨"nf.classical.3nf", "docs/normal_forms/root_normal_forms_index.yaml", .mechanizedCanonical, "ClassicalThreeNf codd_iff_zaniolo_3nf / codd_literal_iff_zaniolo_3nf_semantic / sci_is_3nf_codd / sci_not_bcnf (NF-37)"⟩,
   ⟨"nf.classical.4nf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker in src/normal_forms/src/relational/schema.rs (Fagin MVD split in RelationalDecompositions); obl.4nf.* stays open"⟩,
   ⟨"nf.classical.5nf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker in src/normal_forms/src/relational/schema.rs; obl.5nf.* stays open (NF-27)"⟩,
   ⟨"nf.classical.6nf", "docs/normal_forms/root_normal_forms_index.yaml", .mechanizedCanonical, "SnfRetirement.SixNf / SixNfDomains (NF-05, NF-06, OWE-7005)"⟩,
   ⟨"nf.classical.bcnf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker in src/normal_forms/src/relational/schema.rs; syntactic checker implication bcnf_implies_3nf in NormalFormsCore; obl.bcnf.* stays open"⟩,
   ⟨"nf.classical.dknf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "syntactic constraint-kind screen in src/normal_forms/src/relational/extensions.rs; general obligation obl.dknf.* stays open (NF-27)"⟩,
-  ⟨"nf.classical.eknf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker in src/normal_forms/src/relational/schema.rs; obl.eknf.* stays open (NF-27)"⟩,
+  ⟨"nf.classical.eknf", "docs/normal_forms/root_normal_forms_index.yaml", .mechanizedCanonical, "ClassicalThreeNf bcnf_implies_eknf / eknf_implies_3nf via constructive FD minimization (NF-37)"⟩,
   ⟨"nf.classical.etnf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker in src/normal_forms/src/relational/extensions.rs; obl.etnf.* stays open (NF-27)"⟩,
   ⟨"nf.classical.nf2", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "PNF nest/unnest round-trip in src/normal_forms/src/relational/extensions.rs; obl.nf2.* stays open (NF-27)"⟩,
   ⟨"nf.classical.rfnf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker in src/normal_forms/src/relational/extensions.rs; general Lean theorem stays open"⟩,
@@ -88,7 +94,7 @@ def register : List CoverageEntry := [
   ⟨"nf.cochain.dhnf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker or receipt in src/normal_forms; general Lean proof remains open"⟩,
   ⟨"nf.coda.eqnf", "docs/normal_forms/root_normal_forms_index.yaml", .mechanizedCanonical, "scoped 2x3 integer kernel invariance slice in NormalFormsCore (OWE-4376, NF-18); general obl.eqnf.claim_hygiene_invariant stays open"⟩,
   ⟨"nf.coda.gbqnf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker or receipt in src/normal_forms; general Lean proof remains open"⟩,
-  ⟨"nf.coda.mur_transport", "docs/normal_forms/root_normal_forms_index.yaml", .open, "contract cataloged from root_normal_forms_index.yaml; no canonical Lean theorem and no Rust checker claimed"⟩,
+  ⟨"nf.coda.mur_transport", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust transport checker with sealed LossLedger in src/normal_forms/src/ir/kernel.rs and src/normal_forms/src/ai/mod.rs; general Lean proof remains open"⟩,
   ⟨"nf.coda.tsnf", "docs/normal_forms/root_normal_forms_index.yaml", .testedRustOnly, "finite Rust checker or receipt in src/normal_forms; general Lean proof remains open"⟩,
   ⟨"nf.cohomology.acnf", "docs/normal_forms/root_normal_forms_index.yaml", .open, "contract cataloged from root_normal_forms_index.yaml; no canonical Lean theorem and no Rust checker claimed"⟩,
   ⟨"nf.compilation.cpnf", "docs/normal_forms/root_normal_forms_index.yaml", .open, "contract cataloged from root_normal_forms_index.yaml; no canonical Lean theorem and no Rust checker claimed"⟩,
@@ -189,13 +195,13 @@ def register : List CoverageEntry := [
   ⟨"bqnf.obligation.boundary_repair_soundness", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
   ⟨"obl.1nf.set_semantics_and_domain_admissibility", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
   ⟨"obl.2nf.partial_dependency_elimination", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
-  ⟨"obl.3nf.zaniolo_membership", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
+  ⟨"obl.3nf.zaniolo_membership", "docs/normal_forms/atlas_claim_ledger.md", .mechanizedCanonical, "discharged in fm/lean/NormalForms/ClassicalThreeNf.lean (codd_iff_zaniolo_3nf, codd_literal_iff_zaniolo_3nf, codd_literal_iff_zaniolo_3nf_semantic, NF-37)"⟩,
   ⟨"obl.4nf.fagin_multivalued_dependency_theorem", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
   ⟨"obl.5nf.fagin_project_join_theorem", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
   ⟨"obl.6nf.trivial_jd_characterization", "docs/normal_forms/atlas_claim_ledger.md", .mechanizedCanonical, "mechanized in fm/lean/NormalForms/SnfRetirement (SixNf / PassageAndFaceContracts)"⟩,
   ⟨"obl.bcnf.functional_dependency_superkey_condition", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
   ⟨"obl.dknf.fagin_ultimate_normal_form", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
-  ⟨"obl.eknf.subsumption_of_3nf", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
+  ⟨"obl.eknf.subsumption_of_3nf", "docs/normal_forms/atlas_claim_ledger.md", .mechanizedCanonical, "discharged in fm/lean/NormalForms/ClassicalThreeNf.lean (bcnf_implies_eknf, eknf_implies_3nf, bcnf_implies_3nf_schema, NF-37)"⟩,
   ⟨"obl.etnf.between_4nf_and_5nf", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
   ⟨"obl.nf2.nest_unnest_algebraic_isomorphism", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
   ⟨"obl.gbqnf.stokes_nilpotence_identity", "docs/normal_forms/atlas_claim_ledger.md", .open, "open obligation as recorded in atlas_claim_ledger.md; no canonical Lean proof claimed"⟩,
@@ -254,9 +260,9 @@ def register : List CoverageEntry := [
 ]
 
 set_option maxRecDepth 8192 in
-/-- Register size, generated from the current tree: 32 Rust
+/-- Register size, generated from the current tree: 38 Rust
 modules + 121 index contracts + 62 obligation rows. -/
-theorem register_length : register.length = 215 := rfl
+theorem register_length : register.length = 221 := rfl
 
 #print axioms register_length
 

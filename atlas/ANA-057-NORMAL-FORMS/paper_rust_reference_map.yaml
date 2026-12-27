@@ -8,7 +8,7 @@ toolchain: "rustc 1.99.0 (b940084d7 2026-09-28)"
 last_test_debug_command: "cargo test --manifest-path src/normal_forms/Cargo.toml --offline"
 last_test_release_command: "cargo test --manifest-path src/normal_forms/Cargo.toml --offline --release"
 last_clippy_command: "cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets -- -D warnings"
-last_test_counts: "48 passed (4 ai_multi_hop_tests, 4 cochain_bqnf_tests, 6 cochain_relational_ext_tests, 5 cochain_switching_hodge_tests, 8 contracts_tests, 5 domain_composition_tests, 5 domain_tower_ir_tests, 5 relational_tests, 6 rop_contracts_tests); 0 failed; debug and release"
+last_test_counts: "60 passed (4 ai_multi_hop_tests, 4 cochain_bqnf_tests, 6 cochain_relational_ext_tests, 5 cochain_switching_hodge_tests, 8 contracts_tests, 5 domain_composition_tests, 5 domain_tower_ir_tests, 4 ir_kernel_tests, 3 ir_lowering_tests, 2 ir_subsumption_tests, 3 ir_wiring_tests, 5 relational_tests, 6 rop_contracts_tests); 0 failed; debug and release"
 legacy_rust_sources:
   - code/rust/checks/normal_forms
   - code/rust/checks/checks_g03
@@ -145,14 +145,20 @@ claims:
 
   - claim_id: NF-16
     existing_rust_files:
+      - src/normal_forms/src/ir/kernel.rs
+      - src/normal_forms/src/ir/lowering.rs
+      - src/normal_forms/src/ir/subsumption.rs
+      - src/normal_forms/src/ir/wiring.rs
       - code/rust/checks/normal_forms/ir/kernel.rs
       - code/rust/checks/normal_forms/ir/lowering.rs
       - code/rust/checks/normal_forms/ir/subsumption.rs
       - code/rust/checks/normal_forms/ir/wiring.rs
-    target_src_module: src/normal_forms/src/ir/mod.rs
+    target_src_module: src/normal_forms/src/ir/kernel.rs
     implemented_tests:
       - src/normal_forms/tests/domain_tower_ir_tests.rs::ir_kernel_witnesses_and_scalar_lowering
       - src/normal_forms/tests/domain_tower_ir_tests.rs::subsumption_lattice_dce_and_commutative_wiring_join
+      - src/normal_forms/tests/ir_kernel_tests.rs::decode_from_finite_value_helpers_and_seeded_prng_bounds
+      - src/normal_forms/tests/ir_lowering_tests.rs::lowered_guard_and_scalar_lowering_enforce_fail_closed_terms
 
   - claim_id: NF-17
     existing_rust_files:
@@ -249,6 +255,14 @@ claims:
     implemented_tests:
       - src/normal_forms/tests/relational_tests.rs::nf1_nf2_nf3_bcnf_eknf_4nf_5nf_negative_controls
 
+  - claim_id: NF-37
+    existing_rust_files:
+      - src/normal_forms/src/relational/schema.rs
+    target_src_module: src/normal_forms/src/relational/schema.rs
+    implemented_tests:
+      - src/normal_forms/tests/relational_tests.rs::student_course_instructor_3nf_true_bcnf_false
+      - src/normal_forms/tests/relational_tests.rs::nf1_nf2_nf3_bcnf_eknf_4nf_5nf_negative_controls
+
   - claim_id: NF-28
     target_src_module: src/normal_forms/src/rop/mod.rs
     implemented_tests:
@@ -286,10 +300,30 @@ claims:
       - src/normal_forms/tests/domain_tower_ir_tests.rs::tower_parser_golden_corpus_and_render_roundtrip
 
   - claim_id: NF-34
+    existing_rust_files:
+      - src/normal_forms/src/ir/value.rs
+      - src/normal_forms/src/ir/prng.rs
+      - src/normal_forms/src/ir/kernel.rs
+      - src/normal_forms/src/ir/subsumption.rs
+      - src/normal_forms/src/ir/wiring.rs
+      - src/normal_forms/src/ir/lowering.rs
+      - src/normal_forms/src/ir/mod.rs
     target_src_module: src/normal_forms/src/ir/mod.rs
     implemented_tests:
       - src/normal_forms/tests/domain_tower_ir_tests.rs::ir_kernel_witnesses_and_scalar_lowering
       - src/normal_forms/tests/domain_tower_ir_tests.rs::subsumption_lattice_dce_and_commutative_wiring_join
+      - src/normal_forms/tests/ir_kernel_tests.rs::level00_support_floor_irreflexivity_and_ghost_distinction_refusals
+      - src/normal_forms/tests/ir_kernel_tests.rs::functional_dependency_lowering_and_witness_extraction
+      - src/normal_forms/tests/ir_kernel_tests.rs::coda_mur_transport_seals_loss_ledger_and_rejects_protected_drop_or_collision
+      - src/normal_forms/tests/ir_kernel_tests.rs::decode_from_finite_value_helpers_and_seeded_prng_bounds
+      - src/normal_forms/tests/ir_subsumption_tests.rs::canonical_thirteen_arrows_satisfy_poset_laws_and_reject_cycles
+      - src/normal_forms/tests/ir_subsumption_tests.rs::dce_elides_subsumed_passes_and_blocks_unsound_elision
+      - src/normal_forms/tests/ir_wiring_tests.rs::seven_level_semilattice_laws_and_unknown_fail_closed
+      - src/normal_forms/tests/ir_wiring_tests.rs::seq_par_merkle_loss_chain_and_tamper_detection
+      - src/normal_forms/tests/ir_wiring_tests.rs::guard_pass_separates_certification_from_authorization
+      - src/normal_forms/tests/ir_lowering_tests.rs::sanitize_ident_and_sqlite_trigger_lowering_refuse_unsafe_identifiers
+      - src/normal_forms/tests/ir_lowering_tests.rs::synthesized_counterexamples_all_fail_with_expected_terminal_and_valid_passes
+      - src/normal_forms/tests/ir_lowering_tests.rs::lowered_guard_and_scalar_lowering_enforce_fail_closed_terms
 
   - claim_id: NF-35
     target_src_module: src/normal_forms/src/composition/multi_hop.rs
@@ -407,17 +441,17 @@ source_port_coverage:
     target: "src/normal_forms/src/contracts/parser.rs"
     port_grade: "BOUNDED_FINITE_SLICE"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/normal_forms/ir_kernel.py"
-    target: "src/normal_forms/src/ir/mod.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/src/ir/kernel.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/normal_forms/ir_lowering.py"
-    target: "src/normal_forms/src/ir/mod.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/src/ir/lowering.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/normal_forms/ir_subsumption.py"
-    target: "src/normal_forms/src/ir/mod.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/src/ir/subsumption.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/normal_forms/ir_wiring.py"
-    target: "src/normal_forms/src/ir/mod.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/src/ir/wiring.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/normal_forms/migrate_contract.py"
     target: "src/normal_forms/src/contracts/parser.rs"
     port_grade: "BOUNDED_FINITE_SLICE"
@@ -509,20 +543,20 @@ source_port_coverage:
     target: "src/normal_forms/tests/rop_contracts_tests.rs"
     port_grade: "BOUNDED_FINITE_SLICE"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/tests/test_ir_kernel.py"
-    target: "src/normal_forms/tests/domain_tower_ir_tests.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/tests/ir_kernel_tests.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/tests/test_ir_lowering.py"
-    target: "src/normal_forms/tests/domain_tower_ir_tests.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/tests/ir_lowering_tests.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/tests/test_ir_subsumption.py"
-    target: "src/normal_forms/tests/domain_tower_ir_tests.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/tests/ir_subsumption_tests.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/tests/test_ir_wiring.py"
-    target: "src/normal_forms/tests/domain_tower_ir_tests.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/tests/ir_wiring_tests.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/tests/test_lowering_scalar_semantics.py"
-    target: "src/normal_forms/tests/domain_tower_ir_tests.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/tests/ir_lowering_tests.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-057-NORMAL-FORMS/code/python/tests/test_multi_hop_composition.py"
     target: "src/normal_forms/tests/ai_multi_hop_tests.rs"
     port_grade: "BOUNDED_FINITE_SLICE"

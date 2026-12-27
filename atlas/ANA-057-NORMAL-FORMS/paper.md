@@ -1,7 +1,7 @@
 ---
 paper_id: ANA-057-NORMAL-FORMS
 title: "Normal Forms Across Five Regimes: Classical Relational Decompositions, Boundary Quotients, Switching Laws, and Contract Demarcation"
-version: v0.5.0
+version: v0.6.0
 authority_effect: None
 certified_implies_authorized: false
 canonical_lean_root: fm/lean/NormalForms
@@ -20,7 +20,7 @@ change_log: paper_change_log.md
 
 ## Abstract
 
-This paper consolidates the Omega Codex normal-forms program (`ANA-057-NORMAL-FORMS`) into one claim-indexed specification tying canonical Lean 4 modules ([`fm/lean/NormalForms/`](../../fm/lean/NormalForms/README.md)) and an offline Rust checker crate ([`src/normal_forms/`](../../src/normal_forms/README.md)) to a 112-contract catalog (`smplx.nf.contract.v0`). The record keeps 11 classical relational true normal forms strictly separated from 101 extended, operational, cochain, epistemic, and physics form contracts, and documents every countermodel, unresolved discrepancy, and open proof obligation alongside the claims that are currently mechanized or tested (`NF-01`–`NF-36`).
+This paper consolidates the Omega Codex normal-forms program (`ANA-057-NORMAL-FORMS`) into one claim-indexed specification tying canonical Lean 4 modules ([`fm/lean/NormalForms/`](../../fm/lean/NormalForms/README.md)) and an offline Rust checker crate ([`src/normal_forms/`](../../src/normal_forms/README.md)) to a 112-contract catalog (`smplx.nf.contract.v0`). The record keeps 11 classical relational true normal forms strictly separated from 101 extended, operational, cochain, epistemic, and physics form contracts, and documents every countermodel, unresolved discrepancy, and open proof obligation alongside the claims that are currently mechanized or tested (`NF-01`–`NF-37`).
 
 ## 1. Scope Fences and Demarcation (`NF-01`, `NF-02`)
 
@@ -29,14 +29,15 @@ This paper consolidates the Omega Codex normal-forms program (`ANA-057-NORMAL-FO
 
 The 112 distinct contract IDs come from 113 contract documents under `dag/derivations/10_snf_retirement/contracts_json/` (excluding `_golden_nfs/` and 4 index manifests), with `nf.physics.bqnf_fsign` duplicated in two paths. Short names collide across the corpus — notably `LCNF` for both `nf.physics.lorentzian_cdt` and `nf.relativistic.lightcone` — so every claim and tool keys by full `nf.<domain>.<form>` ID.
 
-## 2. Regime 1 — Data at Rest: Classical Relational Normal Forms (`NF-03`–`NF-07`, `NF-27`)
+## 2. Regime 1 — Data at Rest: Classical Relational Normal Forms (`NF-03`–`NF-07`, `NF-27`, `NF-37`)
 
 - **`NF-03` (BCNF Implies 3NF Checker):** `NormalForms.bcnf_implies_3nf` in `fm/lean/NormalForms/NormalFormsCore.lean` checks that any caller-supplied list of non-trivial functional dependencies (FDs) passing `is_bcnf_compliant` also passes Zaniolo's `is_3nf_compliant`. The separation witness `R(Student, Course, Instructor)` with `{Student, Course} -> Instructor` and `Instructor -> Course` is tested in `src/normal_forms/tests/relational_tests.rs::student_course_instructor_3nf_true_bcnf_false`: 3NF holds because `Course` is prime, BCNF fails because `Instructor` is not a superkey, Bernstein 3NF synthesis is lossless and dependency-preserving, and the binary Heath split on `Instructor -> Course` is lossless but drops `{Student, Course} -> Instructor`.
 - **`NF-04` (Chase Monotonicity and Full-Fixpoint Confluence):** `NormalForms.chase_partition_refinement_preserves_distinguished_row` and `chase_monotonicity_distinguished_row_exists` (`OWE-4377`) record monotonicity of distinguished-row existence under relation refinement. In Rust (`src/normal_forms/src/relational/chase.rs`), `ChaseOptions::full()` sets `early_exit: false` (per `RULE_NORMAL_FORMS_CHASE_001`). Exhausting `max_iterations` emits `ChaseStatus::BudgetUnknown` (`is_implied = None`) rather than a false non-implication. `minimal_cover_and_chase_confluence_with_early_exit_false` checks identical canonical cell partitions across all 6 permutations of a 3-FD set. Full Lean soundness and completeness of the chase algorithm remain open.
 - **`NF-05` (Semantic 6NF Reduction):** `SnfRetirement.SixNf.trivial_jd_characterization` (`OWE-7005`) shows that semantic 6NF holds iff every lossless covering join dependency (JD) is trivial (using `Classical.choice` in that equivalence). For heading size at least 2, `sixNF_iff_not_maximal_holds` reduces 6NF to failure of the single maximal-proper projection family `{ H \ {a} : a ∈ H }`; `singleton_maximal_not_cover` records why heading size ≥ 2 is required. In Rust (`src/normal_forms/src/relational/six_nf.rs`), `check_6nf` refuses JDs whose heading differs from `schema.attributes` (`RelationalError::HeadingMismatch`).
 - **`NF-06` (Finite-Countermodel Faithfulness and Subsingleton Failure):** `SnfRetirement.SixNfDomains.sixNF_of_faithful_finite_countermodel` interprets a faithful symbolic countermodel into `finiteFDModels fds`. Conversely, `not_sixNF_of_subsingleton` and `unit_finite_empty_fds_not_sixNF` show that singleton column domains force maximal-proper JD losslessness even with zero FDs. `src/normal_forms/tests/relational_tests.rs::six_nf_heading_mismatch_maximal_proper_and_subsingleton_boundary` checks both the 1-element violation and the 2-element passing control.
 - **`NF-07` (0NF Parse-Soundness, Heath 1971, and Fagin 1977):** Promoted from temporary staging into canonical `fm/lean/NormalForms/RelationalDecompositions.lean` (`import Init`, zero axioms across all 7 printed theorems): `route0NF_sound`, `agreeOnB_eq_true_iff`, `satisfiesFDB_sound`, `fd_set_invariant`, `fd_implies_mvd`, `heath_lossless_join` (binary split `[X ++ Y, X ++ Z]` under `X -> Y`), and `fagin_mvd_lossless_join` (binary split `[X ++ Y, X ++ (H \ (X ++ Y))]` iff `X ↠ Y`). Rust counterparts live in `src/normal_forms/src/relational/decomposition.rs` and reject lossy splits with a spurious-tuple witness.
-- **`NF-27` (`OPEN` — Remaining Classical Obligations):** Codd↔Zaniolo 3NF equivalence, EKNF/ETNF/5NF inclusions, DKNF fragment characterization, and NF2 nest/unnest isomorphism remain unpromoted in `lean4/NormalForms.lean` (draft placeholders).
+- **`NF-27` (`OPEN` — Remaining Classical Obligations):** ETNF/5NF inclusions, DKNF fragment characterization, and NF2 nest/unnest isomorphism remain unpromoted in `lean4/NormalForms.lean` (draft placeholders).
+- **`NF-37` (`MECHANIZED_CANONICAL` — Codd/Zaniolo 3NF & EKNF Subsumption):** Canonical `fm/lean/NormalForms/ClassicalThreeNf.lean` (importing `RelationalDecompositions` only; zero `sorry`, zero `Classical.choice`, `#print axioms` on all 29 public theorems) discharges `obl.3nf.zaniolo_membership` (`twoNF_implies_1nf`, `threeNF_implies_2nf`, `codd_iff_zaniolo_3nf`, `codd_literal_iff_zaniolo_3nf`, `codd_literal_iff_zaniolo_3nf_semantic`), discharges `obl.eknf.subsumption_of_3nf` (`prune`, `prune_subset`, `prune_entails`, `prune_minimal_aux`, `minimize_fd_exists`, `bcnf_implies_eknf`, `eknf_implies_3nf`, `bcnf_implies_3nf_schema`), and establishes the concrete `R(Student, Course, Instructor)` strict 3NF-not-BCNF separation witness (`sci_is1nf`, `sci_is_3nf_zaniolo`, `sci_is_3nf_codd`, `sci_not_bcnf`).
 
 ## 3. Regime 2 — Data in Motion: Boundary-Quotient Normal Form (`NF-08`–`NF-14`)
 
@@ -69,7 +70,7 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 - **`NF-25` (Contract Envelope and Corpus Audit):** `src/normal_forms/src/contracts/mod.rs` consolidates `smplx.nf.contract.v0` validation, closed 16-member `CanonicalTerminal`, `BoundaryRecord`, and live auditing across the 112 distinct corpus IDs (11 true NFs, 101 extended forms, 0 `AuthorityEscalation` or `CategoryConfusion` violations).
 - **`NF-26` (`OPEN` — Corpus Proof Obligations):** 60 declared contract `proof_obligations` tracked in `docs/normal_forms/atlas_claim_ledger.md` and `dag/derivations/10_snf_retirement/` remain open. Contract-level `verification_status: executable` declarations do not discharge atlas proof rows.
 
-## 6b. Regime 6 — Added Subsystems & Bounded Finite Slices (`NF-28`–`NF-36`)
+## 6b. Regime 6 — Added Subsystems & Full NF-IR Port (`NF-28`–`NF-36`)
 
 - **`NF-28` (ROP — `FULL_PORT`):** Typed `RopResult` and structured `Refusal` carriers (`RefusalBuildError`) in `src/normal_forms/src/rop/`.
 - **`NF-29` (Contracts — `BOUNDED_FINITE_SLICE`):** Live-corpus-aligned golden field checks, definitions, parser, v0/v1 validators, migration, catalog, totality, fail-closed `contract_paths_in`, and allowlisted SQL rendering in `src/normal_forms/src/contracts/`.
@@ -77,7 +78,7 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 - **`NF-31` (Relational extensions — `BOUNDED_FINITE_SLICE`):** MVD triviality/superkey, ETNF/SKNF JD screens, RFNF, syntactic DKNF screen, PNF nest/unnest round-trip, GYO, temporal 6NF, and local-superkey Tsou-Fischer tree in `src/normal_forms/src/relational/extensions.rs`.
 - **`NF-32` (Domain checks — `BOUNDED_FINITE_SLICE`):** ASRF guard, integer weight normalization, ledger key diff, finite topology closure, and checked level-index monotonicity in `src/normal_forms/src/domain/forms.rs`.
 - **`NF-33` (Tower — `BOUNDED_FINITE_SLICE`):** Bounded level-sequence parser (`form@count < ...`) and golden corpus in `src/normal_forms/src/tower/` (full MSS-N Grammar-000 pending).
-- **`NF-34` (NF-IR — `BOUNDED_FINITE_SLICE`):** Finite kernel witnesses, decoder, scalar lowering, subsumption reachability/DCE, and commutative 7-level wiring semilattice in `src/normal_forms/src/ir/` (canonical decoder owned by `NF-16`; full modular `ir/` migration follows in Phase 2).
+- **`NF-34` (NF-IR — `FULL_PORT`):** Full 7-file modular NF-IR subsystem in `src/normal_forms/src/ir/` (`value.rs`, `prng.rs`, `kernel.rs`, `subsumption.rs`, `wiring.rs`, `lowering.rs`, `mod.rs`): WDP/OBNF witness micro-kernel, FD/`CODA_MUR` lowering with sealed `LossLedger`, `decode_from_finite`, 13-arrow subsumption poset and dead-check elimination, commutative 7-level terminal severity semilattice, pure-`std` SHA-256 Merkle loss-chain custody, independent verifier guard, SQLite trigger DDL, seeded counterexample fixture synthesis, and strict scalar lowering (`tests/ir_{kernel,subsumption,wiring,lowering}_tests.rs`; canonical decoder owned by `NF-16`).
 - **`NF-35` (Multi-hop — `BOUNDED_FINITE_SLICE`):** Lossless key-based project-and-rejoin, transport hop, monotone watermarks, sealed ledger verification, paid revenue, and typed evidence-only certificate binding status in `src/normal_forms/src/composition/multi_hop.rs`.
 - **`NF-36` (AI/RAG/MCP — `BOUNDED_FINITE_SLICE`):** Structured WDNF Level 00 cut, structured OBNF collision, CODA_MUR token conservation and protected-determinant drop/collision/eviction checks, ASRF guard, and observer freshness gate in `src/normal_forms/src/ai/`.
 
@@ -87,7 +88,7 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 2. **Short-name collision (`LCNF`):** Both `nf.physics.lorentzian_cdt` and `nf.relativistic.lightcone` abbreviate as `LCNF`. Always reference full IDs.
 3. **Duplicate contract file:** `nf.physics.bqnf_fsign` is stored in both `bqnf/bqnf_fsign_contract.json` and `nf.physics.bqnf_fsign.json`.
 4. **Resolved `docs/normal_forms/gen/` collisions:** The three colliding contract pairs (`aonf`, `rpnf`, `provenance`) were resolved losslessly: the newer `# Draft declaration` copies hold the canonical `nf.*` filenames, and the three older copies are preserved under `reading_notes__nf.*` (zero `normal_forms__` filenames remain).
-5. **Unpromoted Lean staging:** `atlas/ANA-057-NORMAL-FORMS/lean4/NormalForms.lean` remains non-canonical temporary staging (`NF-27`); `AlephIR.lean` was promoted under `NF-16` and its staging copy is retained as the promotion source.
+5. **Unpromoted Lean staging:** `atlas/ANA-057-NORMAL-FORMS/lean4/NormalForms.lean` remains non-canonical temporary staging for remaining unpromoted sections (`NF-27`); Sections 1/3/4 (`NF-07`), Section 5 Codd/Zaniolo 3NF & EKNF (`NF-37`), and `AlephIR.lean` (`NF-16`) are promoted into `fm/lean/NormalForms/` with staging copies retained solely as historical provenance.
 6. **Lean `v4.35.0` deprecation hints:** `SwitchingNormalForm.lean` emits 19 deprecation hints (`if_pos`/`if_neg`/`dif_pos`/`dif_neg`) and `SnfRetirement/ExternalBqnf.lean` emits 1 warning; `RelationalDecompositions.lean` emits 0 warnings.
 
 ## 8. Reproducibility Receipts
@@ -95,25 +96,28 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 ```powershell
 # Canonical Lean 4 (cwd: fm/lean, toolchain: leanprover/lean4:v4.35.0)
 lake build NormalForms
-# Observed: exit 0, 27/27 jobs completed; 0 sorry/admit/custom axiom/native_decide in the canonical modules added or promoted in v0.5.0.
+# Observed: exit 0, 28/28 jobs completed; 0 sorry/admit/custom axiom/native_decide in the canonical modules added or promoted in v0.5.0–v0.6.0.
 # RelationalDecompositions.lean: 0 warnings, 0 axioms on all 7 printed theorems.
+# ClassicalThreeNf.lean: 0 warnings, 0 Classical.choice across all 29 printed theorems.
 
 # Canonical Rust crate (cwd: repo root, rustc 1.99.0, offline)
 cargo test --manifest-path src/normal_forms/Cargo.toml --offline
 cargo test --manifest-path src/normal_forms/Cargo.toml --offline --release
 cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets -- -D warnings
-# Observed: 48 tests across 9 integration suites (ai_multi_hop_tests: 4,
+# Observed: 60 tests across 13 integration suites (ai_multi_hop_tests: 4,
 # cochain_bqnf_tests: 4, cochain_relational_ext_tests: 6,
 # cochain_switching_hodge_tests: 5, contracts_tests: 8,
 # domain_composition_tests: 5, domain_tower_ir_tests: 5,
-# relational_tests: 5, rop_contracts_tests: 6), debug and release; clippy clean (0 warnings).
+# ir_kernel_tests: 4, ir_lowering_tests: 3, ir_subsumption_tests: 2,
+# ir_wiring_tests: 3, relational_tests: 5, rop_contracts_tests: 6),
+# debug and release; clippy clean (0 warnings).
 # Static scan of src/normal_forms/src/: 0 .unwrap(, 0 .expect(, 0 f32, 0 f64, unsafe only in #![forbid(unsafe_code)].
 ```
 
 ## 9. Claim Hygiene Quadrant
 
-1. **What this paper supports:** Exact bindings between `NF-01`–`NF-36`, the 14 canonical Lean modules in `fm/lean/NormalForms/` (`lake build NormalForms`, 27/27 jobs, exit `0`, zero axioms on all 7 `RelationalDecompositions` theorems, `#print axioms` on all 17 `AlephIR` public theorems and all 22 `FinitePipelineLaws` public theorems with zero `Classical.choice`), and the offline `src/normal_forms/` Rust crate (`48` falsifying tests across 9 suites, pure-`std` FIPS 180-4 SHA-256 NIST vectors, `LossLedger` tamper refusal, explicit `port_grade` accounting for all 81 `code/` files).
-2. **What this paper does not support:** It does not establish full 1-to-1 behavioral parity for modules graded `BOUNDED_FINITE_SLICE`, does not discharge the general obligations in `NF-14`, `NF-26`, or `NF-27`, does not formalize full chase soundness/completeness, general Hodge direct-sum decomposition, or LP duality optimality, and grants no operational authority (`AuthorityEffect: None`, `certified_implies_authorized: false`).
-3. **Narrowest defensible claim:** The canonical Lean modules elaborate under `leanprover/lean4:v4.35.0` with no active `sorry` or custom axioms (`AlephIR`, `FinitePipelineLaws`, and `CoverageRegister` are warning-free with zero `Classical.choice`), and `src/normal_forms/` checks the declared finite invariants using checked integer/rational arithmetic, full-fixpoint chase (`early_exit = false`), and SHA-256 `LossLedger` tamper checks.
-4. **Next test needed:** Complete the full modular `ir/` migration into `src/normal_forms/src/ir/` and discharge Codd/Zaniolo 3NF equivalence (`obl.3nf.zaniolo_membership`) and EKNF subsumption (`obl.eknf.subsumption_of_3nf`) in canonical Lean (`Phase 2`).
+1. **What this paper supports:** Exact bindings between `NF-01`–`NF-37`, the 15 canonical Lean modules in `fm/lean/NormalForms/` (`lake build NormalForms`, 28/28 jobs, exit `0`, zero axioms on all 7 `RelationalDecompositions` and all 29 `ClassicalThreeNf` public theorems, `#print axioms` on all 17 `AlephIR` and all 22 `FinitePipelineLaws` public theorems with zero `Classical.choice`, discharging `obl.3nf.zaniolo_membership` and `obl.eknf.subsumption_of_3nf`), and the offline `src/normal_forms/` Rust crate (`60` falsifying tests across 13 suites including the full 7-file modular `ir/` subsystem, pure-`std` FIPS 180-4 SHA-256 NIST vectors, `LossLedger` tamper refusal, `CoverageRegister` accounting over `221` entries: `29` `MECHANIZED_CANONICAL`, `1` `MECHANIZED_SIBLING_ALEPH`, `57` `TESTED_RUST_ONLY`, `134` `OPEN`, and explicit `port_grade` accounting for all 81 `code/` files).
+2. **What this paper does not support:** It does not establish full 1-to-1 behavioral parity for modules graded `BOUNDED_FINITE_SLICE`, does not discharge the general obligations remaining in `NF-14`, `NF-26`, or `NF-27` (ETNF/5NF inclusions, DKNF fragment, NF2 nest/unnest), does not formalize full chase soundness/completeness, general Hodge direct-sum decomposition, or LP duality optimality, and grants no operational authority (`AuthorityEffect: None`, `certified_implies_authorized: false`).
+3. **Narrowest defensible claim:** The canonical Lean modules elaborate under `leanprover/lean4:v4.35.0` with no active `sorry` or custom axioms (`AlephIR`, `FinitePipelineLaws`, `ClassicalThreeNf`, and `CoverageRegister` are warning-free with zero `Classical.choice`), and `src/normal_forms/` checks the declared finite invariants including the 7-file NF-IR pipeline using checked integer/rational arithmetic, full-fixpoint chase (`early_exit = false`), and SHA-256 `LossLedger` tamper checks.
+4. **Next test needed:** Discharge the next open classical or BQNF obligation (`ETNF`/`5NF` inclusions or `bqnf.boundary_exactness`) in canonical Lean and extend `FULL_PORT` parity coverage to the remaining `BOUNDED_FINITE_SLICE` modules (`contracts/{golden,parser}`, `cochain/repair`, `relational/extensions`, `tower/`).
 

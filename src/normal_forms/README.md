@@ -43,7 +43,7 @@ cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets
 
 ## Pending Slices & Legacy Sources (Not Deleted Yet)
 
-`src/ir/` currently holds a bounded finite slice (full modular `ir/` migration follows in Phase 2).
+The full 7-file modular `src/ir/` subsystem is now ported (`v0.6.0`). Legacy sources remain read-only on disk pending explicit retirement.
 
 | Legacy Location | Contents | Status |
 | --- | --- | --- |
@@ -65,6 +65,6 @@ All 81 files under `atlas/ANA-057-NORMAL-FORMS/code/` are accounted for with exp
 | `relational/extensions.rs` | `BOUNDED_FINITE_SLICE` — MVD trivial/superkey, ETNF/SKNF JD screens, RFNF, syntactic DKNF, PNF nest/unnest, GYO, temporal 6NF, local-superkey Tsou-Fischer (`NF-31`) |
 | `domain/forms.rs` | `BOUNDED_FINITE_SLICE` — ASRF guard, integer weight normalization, ledger diff, finite topology closure, checked level indices (`NF-32`) |
 | `tower/` | `BOUNDED_FINITE_SLICE` — Bounded level-sequence grammar, parser, golden corpus (`NF-33`) |
-| `ir/` | `BOUNDED_FINITE_SLICE` — Finite decoder, scalar lowering, subsumption reachability/DCE, commutative 7-level wiring join (`NF-34`, `NF-16`) |
+| `ir/` | `FULL_PORT` (`v0.6.0`) — 7-file modular NF-IR (`value.rs`, `prng.rs`, `kernel.rs`, `subsumption.rs`, `wiring.rs`, `lowering.rs`, `mod.rs`): Python-compatible JSON equality (zero floats), pure-integer `SeededMt19937`, WDP/OBNF witness micro-kernel + `decode_from_finite`, 13-arrow subsumption poset & DCE, 7-level terminal severity semilattice + pure-`std` SHA-256 Merkle loss-chain custody + independent verifier guard, SQLite trigger DDL, seeded counterexample fixture synthesis, and strict scalar lowering (`tests/ir_{kernel,subsumption,wiring,lowering}_tests.rs`, `NF-16`, `NF-34`) |
 | `composition/multi_hop.rs` | `BOUNDED_FINITE_SLICE` — Lossless key-based project-and-rejoin, transport hop, monotone watermarks, paid revenue, evidence-only certificate status (`NF-35`) |
 | `ai/` | `BOUNDED_FINITE_SLICE` — Structured WDNF cut, structured OBNF collision, CODA_MUR token conservation & protected-determinant checks, ASRF, freshness (`NF-36`) |
