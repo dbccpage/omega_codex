@@ -1,6 +1,6 @@
 /-! Exact integer repair laws for Woland. W-RUN does not execute these laws. -/
 set_option autoImplicit false
-namespace Aleph.Woland
+namespace OmegaEngine.Moscow.Woland
 
 universe u
 variable {α : Type u}
@@ -55,4 +55,4 @@ theorem aggregate_replaceFirst_eq_delta [DecidableEq α]
 theorem integer_delta_large_control :
     (2 ^ 53 : Int) + 1 - 2 ^ 53 = 1 := by decide
 
-end Aleph.Woland
+end OmegaEngine.Moscow.Woland

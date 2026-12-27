@@ -1,6 +1,6 @@
 /-! A Woland projection certificate: consequences of supplied finite laws. W-RUN does not execute this certificate. -/
 set_option autoImplicit false
-namespace Aleph.Woland
+namespace OmegaEngine.Moscow.Woland
 
 universe u v
 
@@ -30,4 +30,4 @@ theorem certificateCorrect_is_not_existence_claim {X : Type u} {Y : Type v}
     (c : ProjectionCertificate X Y) :
     certificateCorrect c → certificateCorrect c := by intro h; exact h
 
-end Aleph.Woland
+end OmegaEngine.Moscow.Woland

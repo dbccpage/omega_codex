@@ -2,7 +2,7 @@ import Aleph.«0.0.0.0.3.Obstruction»
 /-! Honest depth-indexed factorization certificates. W-RUN does not execute this certificate. -/
 
 set_option autoImplicit false
-namespace Aleph.Woland
+namespace OmegaEngine.Moscow.Woland
 
 universe u v w
 
@@ -26,4 +26,4 @@ theorem depthCert_blocks_factors {X : Type u} {R : Type v} {Q : Type w}
 theorem depthReport_depth_add (π : DepthReport X R) :
     (DepthReport.mk π.report (π.depth + 1)).depth = π.depth + 1 := rfl
 
-end Aleph.Woland
+end OmegaEngine.Moscow.Woland

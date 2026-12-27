@@ -2,7 +2,7 @@ import Aleph.«0.0.0.0.3.Obstruction»
 /-! Finite directed obstruction sections. Compatibility is always explicit. W-RUN does not execute this section. -/
 
 set_option autoImplicit false
-namespace Aleph.Woland
+namespace OmegaEngine.Moscow.Woland
 
 universe u v w
 
@@ -48,4 +48,4 @@ theorem section_nontrivial_of_witness {R : Type v} {Q : Type w}
     (hp : σ.pair i = some p) : NontrivialSection σ :=
   ⟨i, p, hp, σ.isObstruction i p hp⟩
 
-end Aleph.Woland
+end OmegaEngine.Moscow.Woland

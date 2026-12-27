@@ -854,6 +854,11 @@ name = "OmegaEngineMoscowOperads"
 srcDir = "."
 roots = ["OmegaEngine.Moscow.Operads"]
 
+[[lean_lib]]
+name = "OmegaEngineMoscowWoland"
+srcDir = "."
+roots = ["OmegaEngine.Moscow.Woland"]
+
 
 
 # Lake builds an imported module only from a library whose srcDir owns that file.

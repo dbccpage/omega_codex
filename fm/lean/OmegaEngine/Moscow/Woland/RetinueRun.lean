@@ -8,7 +8,7 @@ whole-string equality. It does not decode a general UTF-8 prefix.
 -/
 set_option autoImplicit false
 
-namespace Aleph.Woland
+namespace OmegaEngine.Moscow.Woland
 
 def runnerVersion : String := "v1.3"
 
@@ -106,4 +106,4 @@ theorem held_out_pair_matches_the_two_names :
 
 theorem wRun_allows_no_archive : wRunAllowedArchive = [] := rfl
 
-end Aleph.Woland
+end OmegaEngine.Moscow.Woland
