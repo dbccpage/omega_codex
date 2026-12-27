@@ -554,7 +554,10 @@ in `docs/normal_forms/sn/README.md` (lines 55, 78-79) and in the
 contract `nf.epistemic.nar_nf`'s formal statement: a derivation step is
 in the form when every generative source in its provenance list is
 endogenous; a step whose provenance list contains an external
-generative source is not in the form. -/
+generative source is not in the form. A Lean statement of both boxed
+laws is supplied in `BoxedLawsStatement.lean` (`NF-48`); the laws
+remain design rules there, stated as propositions, not proved, and
+this obligation remains open. -/
 
 /-- Provenance tag for a generative source, per the contract's
 validation criteria (generating authorities in the provenance graph
