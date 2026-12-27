@@ -1046,6 +1046,7 @@ roots = [
   "FiniteNormalFormObligations",
   "NormalFormLaws",
   "RelationalDecompositions",
+  "ClassicalThreeNf",
   "SwitchingNormalForm",
   "SnfRetirement.BqnfSlice",
   "SnfRetirement.ExternalBqnf",
