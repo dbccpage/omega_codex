@@ -10,18 +10,18 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from aleph_ir.compression import (DECLARED_ENCODING_COSTS, compression_account,
+from aleph_ir.domain.compression import (DECLARED_ENCODING_COSTS, compression_account,
                                  node_count)
-from aleph_ir.detect import bucket_pairs, eligible_pair_count, record as dfn_record
-from aleph_ir.experiments import fixture_report, same_profile_holds
-from aleph_ir.export_receipt import build_export_receipt, parse_export_receipts
-from aleph_ir.generalize import (RELATION_KINDS, anti_unify,
+from aleph_ir.domain.detect import bucket_pairs, eligible_pair_count, record as dfn_record
+from aleph_ir.use_cases.experiments import fixture_report, same_profile_holds
+from aleph_ir.domain.export_receipt import build_export_receipt, parse_export_receipts
+from aleph_ir.domain.generalize import (RELATION_KINDS, anti_unify,
                                  relation_is_unconditional_symmetric,
                                  substitute, supplied_generator_control)
-from aleph_ir.inventory import (DEPENDENCY_FINGERPRINT_VERSION, FingerprintNode,
+from aleph_ir.infrastructure.inventory import (DEPENDENCY_FINGERPRINT_VERSION, FingerprintNode,
                                 Inventory, decide_artifact_reuse,
                                 fingerprint_dependencies)
-from aleph_ir.verify import (CandidatePair, CleanRecompileFailure, LeanEnv,
+from aleph_ir.infrastructure.verify import (CandidatePair, CleanRecompileFailure, LeanEnv,
                              VerifyResult, historical_315_replay, verify_pairs)
 
 
@@ -517,7 +517,7 @@ class TestGeneralize(unittest.TestCase):
         discovered = anti_unify(left, right)
         template = discovered["template"]
         thetas = discovered["substitutions"]
-        with mock.patch("aleph_ir.generalize.anti_unify",
+        with mock.patch("aleph_ir.domain.generalize.anti_unify",
                         side_effect=AssertionError("discovered")):
             accepted = supplied_generator_control(template, thetas, [left, right])
         self.assertEqual(accepted["status"], "accepted")
@@ -615,7 +615,7 @@ class TestExportReceipt(unittest.TestCase):
         self.assertFalse(receipt["records_omitted_known"])
         self.assertFalse(receipt["theorem_body_is_extracted_proof"])
         self.assertFalse(receipt["omitted_theorem_body_is_extracted_proof"])
-        self.assertEqual(receipt["schema"], "aleph_ir.export_receipt/v1")
+        self.assertEqual(receipt["schema"], "aleph_ir.domain.export_receipt/v1")
 
         named = build_export_receipt(
             requested_artifact="A.olean", artifact_bytes=payload,
@@ -682,7 +682,7 @@ class TestVerificationBatches(unittest.TestCase):
             pairs = [CandidatePair("A.a", "A.other"),
                      CandidatePair("A.bad", "A.other"),
                      CandidatePair("A.c", "A.other")]
-            with mock.patch("aleph_ir.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(pairs, env=self._env(root), recovery_budget=8)
             classes = [row["class"] for row in got.rows]
             self.assertEqual(classes, [
@@ -724,7 +724,7 @@ class TestVerificationBatches(unittest.TestCase):
 
             pairs = [CandidatePair("A.a", "A.other"),
                      CandidatePair("A.b", "A.other")]
-            with mock.patch("aleph_ir.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(pairs, env=self._env(root), recovery_budget=1)
             self.assertEqual(calls["n"], 1)
             self.assertFalse(any(row["edge_promoted"] for row in got.rows))
@@ -738,7 +738,7 @@ class TestVerificationBatches(unittest.TestCase):
             def fake(pairs, env=None, out_path=None):
                 raise AssertionError("replayed")
 
-            with mock.patch("aleph_ir.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(
                     [CandidatePair("A.a", "A.other")],
                     env=self._env(Path(tmp)), recovery_budget=0)
@@ -762,7 +762,7 @@ class TestVerificationBatches(unittest.TestCase):
                     "Lean error outside generated check lines "
                     "(broken imports/preamble?)")
 
-            with mock.patch("aleph_ir.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
                 with self.assertRaises(RuntimeError) as caught:
                     verify_pairs([CandidatePair("A.a", "A.other"),
                                   CandidatePair("A.b", "A.other")],
@@ -787,7 +787,7 @@ class TestVerificationBatches(unittest.TestCase):
                            "inequivalence": False, "note": "n"}],
                     toolchain="t", env_digest="e", workdir=str(env.workdir))
 
-            with mock.patch("aleph_ir.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
                 verify_pairs([CandidatePair("A.a", "A.other")],
                              env=self._env(root))
             self.assertEqual(seen, [root])
@@ -809,7 +809,7 @@ class TestVerificationBatches(unittest.TestCase):
 
             pairs = [CandidatePair("A.a", "A.other"),
                      CandidatePair("A.b", "A.other")]
-            with mock.patch("aleph_ir.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
                 verify_pairs(pairs, env=self._env(root), batch_size=1)
             self.assertEqual(len(seen), 2)
             self.assertNotEqual(seen[0], seen[1])
@@ -863,7 +863,7 @@ class TestFalsification(unittest.TestCase):
     def test_identity_substitute_is_not_a_reconstruction(self):
         left = _app(_const("mul"), _const("a"))
         right = _app(_const("mul"), _const("b"))
-        with mock.patch("aleph_ir.generalize.substitute",
+        with mock.patch("aleph_ir.domain.generalize.substitute",
                         side_effect=lambda template, theta: template):
             got = anti_unify(left, right)
         self.assertEqual(got["refusal"], "reconstruction-failed")
@@ -929,7 +929,7 @@ class TestFalsification(unittest.TestCase):
                     "clean recompile of survivors failed; no "
                     "positive evidence recorded: x")
 
-            with mock.patch("aleph_ir.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(
                     [CandidatePair("A.a", "A.b"), CandidatePair("A.c", "A.d")],
                     env=LeanEnv(workdir=tmp), recovery_budget=1)
@@ -1112,7 +1112,7 @@ class TestRepairs(unittest.TestCase):
             def fake(pairs, env=None, out_path=None):
                 raise subprocess.TimeoutExpired(cmd="lean", timeout=1)
 
-            with mock.patch("aleph_ir.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(
                     [CandidatePair("A.a", "A.other")],
                     env=LeanEnv(workdir=tmp), recovery_budget=2)
@@ -1125,7 +1125,7 @@ class TestRepairs(unittest.TestCase):
 
 class TestBall(unittest.TestCase):
     def test_rehashed_forgery_and_missing_receipt(self):
-        from aleph_ir.ball import demo_workload, run_ball, verify_ball, digest_of
+        from aleph_ir.entrypoints.ball import demo_workload, run_ball, verify_ball, digest_of
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
             run_ball(out, workload=demo_workload())
@@ -1144,7 +1144,7 @@ class TestBall(unittest.TestCase):
             self.assertIn("invalid-receipt", verify_ball(out)["reasons"])
 
     def test_run_verify_restart_and_tamper(self):
-        from aleph_ir.ball import demo_workload, run_ball, verify_ball
+        from aleph_ir.entrypoints.ball import demo_workload, run_ball, verify_ball
         root = Path(__file__).resolve().parents[3]
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)

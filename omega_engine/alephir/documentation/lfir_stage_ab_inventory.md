@@ -37,8 +37,8 @@ AuthorityEffect: None. Toolchain: Lean `leanprover/lean4:v4.35.0` (both
   (COGOPS/Moscow plan) do not overlap any path in this PR. No merge-order
   constraint.
 - This PR touches exactly: `fm/lean/lakefile.toml` (repair),
-  `omega_engine_one_aleph_ir/LFIR_STAGE_AB_INVENTORY.md` (this file),
-  `omega_engine_one_aleph_ir/LFIR_RF_MAPPING.md`. No root files.
+  `omega_engine/alephir/documentation/lfir_stage_ab_inventory.md` (this file; moved from `omega_engine_one_aleph_ir/LFIR_STAGE_AB_INVENTORY.md`),
+  `omega_engine/alephir/documentation/lfir_rf_mapping.md` (moved from `omega_engine_one_aleph_ir/LFIR_RF_MAPPING.md`). No root files.
 
 ## Repository totals at the pin (recomputed, `git ls-tree -r`)
 

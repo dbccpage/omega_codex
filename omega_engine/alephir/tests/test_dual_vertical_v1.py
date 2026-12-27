@@ -25,7 +25,8 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from aleph_ir import corpus_pipeline, engine_client, index, ir
+from aleph_ir.domain import ir
+from aleph_ir.infrastructure import corpus_pipeline, engine_client, index
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 EXPORT_IR = Path(__file__).resolve().parents[3] / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
@@ -630,7 +631,7 @@ class TestDualVerticalV1(unittest.TestCase):
                 def wait(self, timeout=None):
                     return self.returncode
 
-            with mock.patch("aleph_ir.corpus_pipeline.subprocess.Popen", _FakeProc):
+            with mock.patch("aleph_ir.infrastructure.corpus_pipeline.subprocess.Popen", _FakeProc):
                 summary = corpus_pipeline.export_oleans_batched(
                     [pair], out_jsonl, toolchain="leanprover/lean4:v4.36.0", chunk_size=1
                 )

@@ -6,7 +6,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from aleph_ir.obstruction import partition_word, llr_append_example
+from aleph_ir.domain.obstruction import partition_word, llr_append_example
 from llr.reference_sweep import canonical, decode, canonical_scan
 from llr.differential_check import ROOT, HERE
 

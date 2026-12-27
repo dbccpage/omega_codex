@@ -16,12 +16,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from aleph_ir import detect  # noqa: E402
-from aleph_ir.evaluate import (Decl, Edge, decl_role_witnesses,  # noqa: E402
+from aleph_ir.domain import detect
+from aleph_ir.domain.evaluate import (Decl, Edge, decl_role_witnesses,  # noqa: E402
                                decl_roles, evaluate, law_roles,
                                law_witnesses, markdown_table,
                                method_normalized_tree, synthetic_corpus)
-from aleph_ir.inventory import (IMPORT_PARSER_VERSION, Inventory,  # noqa: E402
+from aleph_ir.infrastructure.inventory import (IMPORT_PARSER_VERSION, Inventory,  # noqa: E402
                                parse_import_facts)
 
 
@@ -365,7 +365,7 @@ class TestEvaluateWitnesses(unittest.TestCase):
         self.assertGreater(recorded["promoted_recorded_only"], 0)
         # Complete evidence, full-manifest env match, replayed:
         # counts as current replay, not recorded-only.
-        from aleph_ir.schemas import FULL_ENVIRONMENT_KIND
+        from aleph_ir.domain.schemas import FULL_ENVIRONMENT_KIND
         edge = Edge("A.SigEq", "B.SigEq", "RFL", "4.35.0",
                     proposition="p", contract="c", proof_artifact="a",
                     environment="env1",
@@ -397,7 +397,7 @@ class TestEvaluateWitnesses(unittest.TestCase):
         self.assertGreater(recorded["promoted_recorded_only"], 0)
         # Complete evidence, full-manifest env match, replayed:
         # counts as current replay, not recorded-only.
-        from aleph_ir.schemas import FULL_ENVIRONMENT_KIND
+        from aleph_ir.domain.schemas import FULL_ENVIRONMENT_KIND
         edge = Edge("A.SigEq", "B.SigEq", "RFL", "4.35.0",
                     proposition="p", contract="c", proof_artifact="a",
                     environment="env1",

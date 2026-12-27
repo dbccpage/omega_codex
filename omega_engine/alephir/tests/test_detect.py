@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from aleph_ir import detect as D  # noqa: E402
+from aleph_ir.domain import detect as D
 
 C = D.const
 V = lambda i: ["v", i]  # noqa: E731

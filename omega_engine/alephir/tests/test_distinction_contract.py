@@ -3,7 +3,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from aleph_ir.distinction_contract import (
+from aleph_ir.domain.distinction_contract import (
     AdmissionLog,
     constant_observation_classes,
     constant_pair,

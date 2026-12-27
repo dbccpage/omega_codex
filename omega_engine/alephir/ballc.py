@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from aleph_ir.ball import main
+from aleph_ir.entrypoints.ball import main
 
 if __name__ == "__main__":
     raise SystemExit(main())

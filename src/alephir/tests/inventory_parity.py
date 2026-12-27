@@ -26,26 +26,26 @@ HERE = Path(__file__).resolve()
 REPO = HERE.parents[3]  # src/alephir/tests -> repo root
 sys.path.insert(0, str(REPO / "omega_engine" / "alephir"))
 
-from aleph_ir import inventory as inv  # noqa: E402
+from aleph_ir.infrastructure import inventory as inv
 
 # converge.py imports corpus_pipeline/reconstruction at module load;
 # reconstruction reads fm/lean/AlephIR/ReconstructIR.lean eagerly, which
 # a sparse checkout may not carry. inventory_tree calls neither, so
 # stub exactly those two names when the real import is unavailable.
 try:
-    from aleph_ir.converge import inventory_tree  # noqa: E402
+    from aleph_ir.infrastructure.converge import inventory_tree  # noqa: E402
 except (ImportError, FileNotFoundError):
     import types
 
-    for _name, _attrs in (("aleph_ir.corpus_pipeline",
+    for _name, _attrs in (("aleph_ir.infrastructure.corpus_pipeline",
                            ("ingest_shard", "record_build")),
-                          ("aleph_ir.reconstruction",
+                          ("aleph_ir.infrastructure.reconstruction",
                            ("reconstruct_shard",))):
         _stub = types.ModuleType(_name)
         for _attr in _attrs:
             setattr(_stub, _attr, None)
         sys.modules[_name] = _stub
-    from aleph_ir.converge import inventory_tree  # noqa: E402
+    from aleph_ir.infrastructure.converge import inventory_tree  # noqa: E402
 
 FAILURES = []
 CHECKS = 0

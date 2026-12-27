@@ -15,8 +15,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from aleph_ir import generalize  # noqa: E402
-from aleph_ir.generalize import (anti_unify, substitute,  # noqa: E402
+from aleph_ir.domain import generalize
+from aleph_ir.domain.generalize import (anti_unify, substitute,  # noqa: E402
                                  supplied_generator_control)
 
 

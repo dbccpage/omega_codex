@@ -9,7 +9,7 @@ reproduce every edge. AuthorityEffect: None.
 
 from __future__ import annotations
 
-from aleph_ir.lift_forget import fiber_of_report, lift_decision
+from aleph_ir.domain.lift_forget import fiber_of_report, lift_decision
 from llr.reference_sweep import canonical, decode, property_results
 
 

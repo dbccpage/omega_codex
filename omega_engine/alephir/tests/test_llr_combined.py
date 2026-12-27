@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from aleph_ir import llr
+from aleph_ir.use_cases import llr
 from llr import compiler_audit, reference_sweep
 from llr.differential_check import CHECKER, ROOT, driver_source
 from llr.import_audit import ENTRY, audit_root
