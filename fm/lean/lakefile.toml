@@ -8,6 +8,7 @@ roots = [
   "Aleph.«1.2.0.0.4.AttestationControls»",
   "Aleph.«1.2.0.0.7.BinaryCoordinates»",
   "Aleph.«1.2.0.0.72.Checkpoint»",
+  "Aleph.«1.2.0.0.73.FirstContactVerdict»",
   "Aleph.«0.4.4.0.17.Compression»",
   "Aleph.«1.2.0.0.13.CorrectionCensus»",
   "Aleph.«1.2.0.0.14.CorrectionOrigins»",
