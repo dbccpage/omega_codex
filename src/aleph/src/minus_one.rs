@@ -1,5 +1,6 @@
 //! Mirrors `Aleph.MinusOne` (`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`).
 
+use crate::error::AlephError;
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
@@ -87,14 +88,14 @@ impl UnionFind {
 pub fn check_confrontation(
     verdicts: &[Polarity],
     glue: &[(Port, Port)],
-) -> Result<MinusOneVerdict, String> {
+) -> Result<MinusOneVerdict, AlephError> {
     let n = verdicts.len();
     for &(p, q) in glue {
         if p.tok >= n || q.tok >= n {
-            return Err(format!(
-                "port token out of bounds: ({}, {}) for num_toks={n}",
-                p.tok, q.tok
-            ));
+            return Err(AlephError::OutOfRange {
+                field: "glue.tok".to_string(),
+                detail: format!("port token out of bounds: ({}, {}) for num_toks={n}", p.tok, q.tok),
+            });
         }
     }
     let total_ports = 2 * n;

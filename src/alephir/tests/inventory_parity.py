@@ -26,7 +26,7 @@ HERE = Path(__file__).resolve()
 REPO = HERE.parents[3]  # src/alephir/tests -> repo root
 sys.path.insert(0, str(REPO / "omega_engine" / "alephir"))
 
-from aleph_ir.infrastructure import inventory as inv
+from aleph_ir.domain import module_identity as inv
 
 # converge.py imports corpus_pipeline/reconstruction at module load;
 # reconstruction reads fm/lean/AlephIR/ReconstructIR.lean eagerly, which
@@ -37,7 +37,7 @@ try:
 except (ImportError, FileNotFoundError):
     import types
 
-    for _name, _attrs in (("aleph_ir.infrastructure.corpus_pipeline",
+    for _name, _attrs in (("aleph_ir.infrastructure.corpus_shards",
                            ("ingest_shard", "record_build")),
                           ("aleph_ir.infrastructure.reconstruction",
                            ("reconstruct_shard",))):

@@ -9,7 +9,7 @@ Run the commands from the package directory or the extracted release directory.
    Measure the hollow square: Φ₁ = 1 and Γ₂ = 0. Double its defect; Φ₁ becomes 2.
 2. Open [Trying to break the laws](../jupyter_notebooks/02_falsify_the_laws.ipynb).
    Remove a receipt or descent ledger and inspect the exact refusal.
-3. Read the [monograph](../discrete_deformation_calculus.md) and [references](references.md)
+3. Read the [monograph](../paper.md) and [references](references.md)
    for cochain definitions, exact diagnostics, and literature references.
 
 The notebooks test quotient-class confusion and rehashed-history attacks,

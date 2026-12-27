@@ -1,7 +1,8 @@
 //! Canonical JSONL wire protocol shared between `aleph-check` (Rust) and `aleph-lean-check` (Lean 4).
 
 use crate::{
-    auth, dual, fence, finite_models, minus_one, obstruction, refinement, relation,
+    auth, dual, error::AlephError, fence, finite_models, minus_one, obstruction, refinement,
+    relation,
 };
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
@@ -87,10 +88,40 @@ struct FiniteModelsPayload {
     target: Option<String>,
 }
 
+pub fn encode_result<T: Serialize>(res: Result<T, AlephError>) -> Result<Value, AlephError> {
+    let val = res?;
+    serde_json::to_value(val).map_err(|e| AlephError::SerializationFailed(e.to_string()))
+}
+
+pub fn envelope_from_outcome(
+    id: impl Into<String>,
+    op: impl Into<String>,
+    outcome: Result<Value, AlephError>,
+) -> ResponseEnvelope {
+    let id = id.into();
+    let op = op.into();
+    match outcome {
+        Ok(result) => ResponseEnvelope {
+            id,
+            op,
+            ok: true,
+            result,
+            authority_effect: fence::AuthorityEffect::None,
+        },
+        Err(err) => ResponseEnvelope {
+            id,
+            op,
+            ok: false,
+            result: json!({ "error": err.to_string() }),
+            authority_effect: fence::AuthorityEffect::None,
+        },
+    }
+}
+
 pub fn handle_request(req: &RequestEnvelope) -> ResponseEnvelope {
-    let outcome: Result<Value, String> = match req.op.as_str() {
+    let outcome: Result<Value, AlephError> = match req.op.as_str() {
         "fence_exposed" => serde_json::from_value::<FencePayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
+            .map_err(|e| AlephError::MalformedInput(e.to_string()))
             .map(|p| {
                 let tags = fence::exposed(p.encoding);
                 json!({
@@ -100,77 +131,71 @@ pub fn handle_request(req: &RequestEnvelope) -> ResponseEnvelope {
                     "meets_min": tags.len() >= fence::MIN_EXPOSURE
                 })
             }),
-        "minus_one_check" => serde_json::from_value::<MinusOnePayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
-            .and_then(|p| minus_one::check_confrontation(&p.verdicts, &p.glue))
-            .map(|v| serde_json::to_value(v).unwrap_or(Value::Null)),
-        "relation_wir" => serde_json::from_value::<RelationPayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
-            .and_then(|p| relation::check_wir(&p.rel, p.left, p.right))
-            .map(|v| serde_json::to_value(v).unwrap_or(Value::Null)),
-        "obstruction_check" => serde_json::from_value::<ObstructionPayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
-            .and_then(|p| obstruction::check_obstruction(&p.pi, &p.need))
-            .map(|v| serde_json::to_value(v).unwrap_or(Value::Null)),
+        "minus_one_check" => encode_result(
+            serde_json::from_value::<MinusOnePayload>(req.payload.clone())
+                .map_err(|e| AlephError::MalformedInput(e.to_string()))
+                .and_then(|p| minus_one::check_confrontation(&p.verdicts, &p.glue)),
+        ),
+        "relation_wir" => encode_result(
+            serde_json::from_value::<RelationPayload>(req.payload.clone())
+                .map_err(|e| AlephError::MalformedInput(e.to_string()))
+                .and_then(|p| relation::check_wir(&p.rel, p.left, p.right)),
+        ),
+        "obstruction_check" => encode_result(
+            serde_json::from_value::<ObstructionPayload>(req.payload.clone())
+                .map_err(|e| AlephError::MalformedInput(e.to_string()))
+                .and_then(|p| obstruction::check_obstruction(&p.pi, &p.need)),
+        ),
         "fin_decode" => serde_json::from_value::<FinDecodePayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
+            .map_err(|e| AlephError::MalformedInput(e.to_string()))
             .and_then(|p| obstruction::fin_decode(&p.c, &p.d, p.y))
             .map(|b| json!({ "decoded": b })),
-        "refinement_joint" => serde_json::from_value::<RefinementPayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
-            .and_then(|p| refinement::check_joint(&p.pi, &p.need))
-            .map(|v| serde_json::to_value(v).unwrap_or(Value::Null)),
-        "auth_check" => serde_json::from_value::<AuthPayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
-            .and_then(|p| auth::check_auth(&p.report, &p.valid, p.authorize_map.as_deref()))
-            .map(|v| serde_json::to_value(v).unwrap_or(Value::Null)),
+        "refinement_joint" => encode_result(
+            serde_json::from_value::<RefinementPayload>(req.payload.clone())
+                .map_err(|e| AlephError::MalformedInput(e.to_string()))
+                .and_then(|p| refinement::check_joint(&p.pi, &p.need)),
+        ),
+        "auth_check" => encode_result(
+            serde_json::from_value::<AuthPayload>(req.payload.clone())
+                .map_err(|e| AlephError::MalformedInput(e.to_string()))
+                .and_then(|p| auth::check_auth(&p.report, &p.valid, p.authorize_map.as_deref())),
+        ),
         "words_norm" => serde_json::from_value::<WordsNormPayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
+            .map_err(|e| AlephError::MalformedInput(e.to_string()))
             .map(|p| {
                 let (up, down) = dual::words_norm(&p.ops);
                 json!({ "up": up, "down": down })
             }),
-        "cycle_certify_gluing" => serde_json::from_value::<CyclePayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
-            .map(|p| serde_json::to_value(dual::check_cycle(p.g, p.f)).unwrap_or(Value::Null)),
-        "finite_models_control" => serde_json::from_value::<FiniteModelsPayload>(req.payload.clone())
-            .map_err(|e| e.to_string())
-            .and_then(|p| {
-                finite_models::check_controls(
-                    p.left,
-                    p.right,
-                    p.mem_values.as_deref(),
-                    p.removed_index,
-                    p.history.as_deref(),
-                    p.target.as_deref(),
-                )
-            })
-            .map(|v| serde_json::to_value(v).unwrap_or(Value::Null)),
-        other => Err(format!("unknown op: {other}")),
+        "cycle_certify_gluing" => encode_result(
+            serde_json::from_value::<CyclePayload>(req.payload.clone())
+                .map_err(|e| AlephError::MalformedInput(e.to_string()))
+                .map(|p| dual::check_cycle(p.g, p.f)),
+        ),
+        "finite_models_control" => encode_result(
+            serde_json::from_value::<FiniteModelsPayload>(req.payload.clone())
+                .map_err(|e| AlephError::MalformedInput(e.to_string()))
+                .and_then(|p| {
+                    finite_models::check_controls(
+                        p.left,
+                        p.right,
+                        p.mem_values.as_deref(),
+                        p.removed_index,
+                        p.history.as_deref(),
+                        p.target.as_deref(),
+                    )
+                }),
+        ),
+        other => Err(AlephError::MalformedInput(format!("unknown op: {other}"))),
     };
 
-    match outcome {
-        Ok(result) => ResponseEnvelope {
-            id: req.id.clone(),
-            op: req.op.clone(),
-            ok: true,
-            result,
-            authority_effect: fence::AuthorityEffect::None,
-        },
-        Err(msg) => ResponseEnvelope {
-            id: req.id.clone(),
-            op: req.op.clone(),
-            ok: false,
-            result: json!({ "error": msg }),
-            authority_effect: fence::AuthorityEffect::None,
-        },
-    }
+    envelope_from_outcome(req.id.clone(), req.op.clone(), outcome)
 }
 
-pub fn handle_jsonl_line(line: &str) -> Result<String, String> {
-    let req: RequestEnvelope =
-        serde_json::from_str(line).map_err(|e| format!("invalid request JSON: {e}"))?;
+pub fn handle_jsonl_line(line: &str) -> Result<String, AlephError> {
+    let req: RequestEnvelope = serde_json::from_str(line)
+        .map_err(|e| AlephError::MalformedInput(format!("invalid request JSON: {e}")))?;
     let resp = handle_request(&req);
-    serde_json::to_string(&resp).map_err(|e| format!("serialization error: {e}"))
+    serde_json::to_string(&resp)
+        .map_err(|e| AlephError::SerializationFailed(format!("serialization error: {e}")))
 }
 

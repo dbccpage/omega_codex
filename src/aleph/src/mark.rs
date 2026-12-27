@@ -15,7 +15,8 @@ pub enum EmptyCarrier {}
 /// A natural reader `r : Read (Fin n)` satisfies Yoneda representation:
 /// `r(a) == a[slot]` for a unique `slot < n`.
 pub fn find_yoneda_slot(n: usize, table: &[bool]) -> Option<usize> {
-    if n == 0 || table.len() != (1usize << n) {
+    let expected_len = u32::try_from(n).ok().and_then(|bits| 1usize.checked_shl(bits))?;
+    if n == 0 || table.len() != expected_len {
         return None;
     }
     'slot: for s in 0..n {

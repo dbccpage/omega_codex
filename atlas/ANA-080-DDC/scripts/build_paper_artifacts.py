@@ -1,6 +1,7 @@
 """Build discrete_deformation_calculus.tex and .pdf from the Markdown sources.
 
-The spine, the eight chapters and the appendices are assembled in that order.
+The spine (with the eight Part II letter chapters inlined), the appendices,
+and the references are assembled in that order.
 The spine's own title heading is dropped (the assembler prints a centered title block) and
 its headings are promoted one level so that spine sections, chapters and
 appendices share one top level. pandoc writes the LaTeX; pdflatex runs twice
@@ -38,7 +39,7 @@ def tool_versions() -> dict[str, str]:
 
 
 def spine_body() -> str:
-    text = (PACKAGE / f"{STEM}.md").read_text(encoding="utf-8")
+    text = (PACKAGE / "paper.md").read_text(encoding="utf-8")
     text = re.sub(r"\A---\n.*?\n---\n", "", text, count=1, flags=re.S)
     text = re.sub(r'\A<div align="center">.*?</div>\s*', "", text, count=1, flags=re.S)
     return re.sub(r"^#(#+) ", r"\1 ", text, flags=re.M)
@@ -58,25 +59,14 @@ def assemble() -> str:
         "",
         spine_body(),
     ]
-    for chapter in sorted((PACKAGE / "chapters").glob("*.md")):
-        chapter_text = chapter.read_text(encoding="utf-8")
-        chapter_text = re.sub(r"^\*\*Part of:\*\*[^\n]*\n+", "", chapter_text, flags=re.M)
-        parts += ["", chapter_text]
     if (PACKAGE / "docs/appendices.md").is_file():
         parts += ["", "\\newpage", "", (PACKAGE / "docs/appendices.md").read_text(encoding="utf-8")]
     parts += ["", "\\newpage", "", (PACKAGE / "docs/references.md").read_text(encoding="utf-8")]
     assembled = "\n".join(parts)
     # Convert relative file links to internal PDF anchors so they work inside the unified PDF
-    assembled = re.sub(r"\]\(chapters/01_e_exact_repair\.md\)", "](#chapter-1)", assembled)
-    assembled = re.sub(r"\]\(chapters/02_r_residual_projection\.md\)", "](#chapter-2)", assembled)
-    assembled = re.sub(r"\]\(chapters/03_c_context_exposure\.md\)", "](#chapter-3)", assembled)
-    assembled = re.sub(r"\]\(chapters/04_i_integration\.md\)", "](#chapter-4)", assembled)
-    assembled = re.sub(r"\]\(chapters/05_lambda_structural_lift\.md\)", "](#chapter-5)", assembled)
-    assembled = re.sub(r"\]\(chapters/06_d_descent\.md\)", "](#chapter-6)", assembled)
-    assembled = re.sub(r"\]\(chapters/07_m_typed_refusal\.md\)", "](#chapter-7)", assembled)
-    assembled = re.sub(r"\]\(chapters/08_t_terminalization\.md\)", "](#chapter-8)", assembled)
+    assembled = re.sub(r"\]\(docs/appendices\.md(?:#[^)]*)?\)", "](#appendices)", assembled)
     assembled = re.sub(r"\]\(docs/references\.md\)", "](#references-and-their-role)", assembled)
-    assembled = re.sub(r"\]\(\.\./discrete_deformation_calculus\.md\)", "](#discrete-deformation-calculus)", assembled)
+    assembled = re.sub(r"\]\(\.\./paper\.md\)", "](#discrete-deformation-calculus)", assembled)
     return assembled
 
 

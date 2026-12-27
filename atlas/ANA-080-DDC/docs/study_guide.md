@@ -1,6 +1,6 @@
 # Study guide — Discrete Deformation Calculus v1.0.3
 
-Read the [manuscript](../discrete_deformation_calculus.md), then use this guide
+Read the [manuscript](../paper.md), then use this guide
 to compute examples and challenge their interpretation.
 
 ## Learning route

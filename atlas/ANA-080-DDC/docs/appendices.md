@@ -1,6 +1,6 @@
 # Appendices — Discrete Deformation Calculus v1.0.3 {#appendices}
 
-**Part of:** [Discrete Deformation Calculus v1.0.3](../discrete_deformation_calculus.md)
+**Part of:** [Discrete Deformation Calculus v1.0.3](../paper.md)
 
 The appendices hold candidate adapters, observer notes and worked
 trajectories. Nothing here is part of the core calculus unless its ledger row

@@ -6,6 +6,7 @@
 
 pub mod auth;
 pub mod dual;
+pub mod error;
 pub mod fence;
 pub mod finite_models;
 pub mod mark;
@@ -14,4 +15,6 @@ pub mod obstruction;
 pub mod refinement;
 pub mod relation;
 pub mod wire;
+
+pub use error::AlephError;
 

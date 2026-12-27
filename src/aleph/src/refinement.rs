@@ -1,5 +1,6 @@
 //! Mirrors `Aleph.Refinement` (`0.0.0.0.4.Refinement.lean`) and `AlephCore.Kernel.Joint`.
 
+use crate::error::AlephError;
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -26,9 +27,13 @@ pub fn refines_pairs(p: &[[i64; 2]], q: &[i64]) -> bool {
     true
 }
 
-pub fn check_joint(pi: &[i64], need: &[i64]) -> Result<RefinementVerdict, String> {
+pub fn check_joint(pi: &[i64], need: &[i64]) -> Result<RefinementVerdict, AlephError> {
     if pi.len() != need.len() {
-        return Err(format!("length mismatch: pi={} != need={}", pi.len(), need.len()));
+        return Err(AlephError::DimensionMismatch {
+            expected: pi.len(),
+            actual: need.len(),
+            context: "refinement::check_joint (pi vs need)".to_string(),
+        });
     }
     let n = pi.len();
     let joint_pairs: Vec<[i64; 2]> = pi
