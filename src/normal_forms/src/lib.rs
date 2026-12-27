@@ -10,7 +10,9 @@
 #![forbid(unsafe_code)]
 
 pub mod cochain;
+pub mod composition;
 pub mod contracts;
+pub mod domain;
 pub mod relational;
 
 /// Constant authority effect carried by this crate.

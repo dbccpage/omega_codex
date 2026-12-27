@@ -2,6 +2,12 @@
 
 **AuthorityEffect:** None. `certified_implies_authorized: false`.
 
+## v0.4.0 — 2026-12-26
+
+- Losslessly resolved the 3 colliding YAML pairs in `docs/normal_forms/gen/` (`aonf`, `rpnf`, `provenance`): newer `# Draft declaration` copies hold the canonical `nf.*` names; older copies are preserved under `reading_notes__nf.*` (zero `normal_forms__` filenames remain; zero files deleted).
+- Migrated `domain/` (`freshness.rs`, `epistemic_quotient.rs`, `passage.rs`, `hitting_profile.rs`) and `composition/` (pure-`std` FIPS 180-4 `sha256.rs`, sealed `LossLedger` `ledger.rs` with tamper/truncation/authority refusal) into [`src/normal_forms/`](../../src/normal_forms/README.md) with 5 falsifying integration tests in `tests/domain_composition_tests.rs`.
+- Updated `paper.md`, `paper_claim_ledger.md`, `paper_rust_reference_map.yaml`, and `src/normal_forms/README.md`.
+
 ## v0.3.0 — 2026-12-26
 
 - Migrated `relational/` (`schema.rs`, `chase.rs`, `decomposition.rs`, `six_nf.rs`) into [`src/normal_forms/`](../../src/normal_forms/README.md) with 5 falsifying integration tests in `tests/relational_tests.rs` (`3NF=true / BCNF=false`, 1NF–5NF negative controls, lossy-join rejection + Heath/Fagin splits, minimal cover + 6-permutation chase confluence with `early_exit = false` + `BudgetUnknown`, and 6NF heading-mismatch / maximal-proper / subsingleton-domain boundary).

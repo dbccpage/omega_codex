@@ -10,7 +10,7 @@ This crate is the canonical home for Normal Forms Rust implementation code and t
 - **Temporary Lean 4 staging:** [`atlas/ANA-057-NORMAL-FORMS/lean4/`](../../atlas/ANA-057-NORMAL-FORMS/lean4/README.md)
 - **Claim ledger & maps:** [`paper_claim_ledger.md`](../../atlas/ANA-057-NORMAL-FORMS/paper_claim_ledger.md), [`paper_lean_reference_map.yaml`](../../atlas/ANA-057-NORMAL-FORMS/paper_lean_reference_map.yaml), [`paper_rust_reference_map.yaml`](../../atlas/ANA-057-NORMAL-FORMS/paper_rust_reference_map.yaml)
 
-## Implemented Slices (`contracts/` + `cochain/` + `relational/`)
+## Implemented Slices (`contracts/` + `cochain/` + `relational/` + `domain/` + `composition/`)
 
 - `src/lib.rs` — `#![forbid(unsafe_code)]`, `AUTHORITY_EFFECT = AuthorityEffect::None`, `CERTIFIED_IMPLIES_AUTHORIZED = false`.
 - `src/contracts/mod.rs` — strict `AuthorityEffect::None` deserialization, closed 16-member `CanonicalTerminal`, `CLASSICAL_TRUE_NF_IDS` (11 IDs), `ContractStem`, `NormalFormContract` (wire aliases + corpus JSON with `definition.quadrilateral` fallback), `validate_contract` (`CATEGORY_CONFUSION` and authority escalation checks), `audit_contracts_json_dir`, and `BoundaryRecord`.
@@ -24,6 +24,12 @@ This crate is the canonical home for Normal Forms Rust implementation code and t
 - `src/relational/chase.rs` — FD chase with `ChaseOptions::full()` (`early_exit = false`), `ChaseStatus::BudgetUnknown` on exhaustion, and symbol-invariant `tableau_cell_partition`.
 - `src/relational/decomposition.rs` — `heath_binary_split`, `fagin_binary_split`, `project_functional_dependencies`, `is_lossless_decomposition` (including 1-component identity handling), `is_dependency_preserving`, and `synthesize_3nf_bernstein`.
 - `src/relational/six_nf.rs` — `maximal_proper_components` and `check_6nf` with heading-mismatch refusal and subsingleton-domain failure boundary.
+- `src/domain/freshness.rs` — observer-relative freshness preorder (`observer_leq`), scope-firewall precedence, missing-lag `ConservativeInvalidate`, and SLA step routing (`NF-17`).
+- `src/domain/epistemic_quotient.rs` — checked `i128` 2×3 linear measurement map and kernel check (`NF-18`).
+- `src/domain/passage.rs` — 9-store `PState`, 11-event `PEvent`, four obstruction gates, `repair_family`, `extension_proposals`, guarded `step`, and `replay_p` (`NF-19`).
+- `src/domain/hitting_profile.rs` — finite `profile`, `equiv_l`, and maximal saturated representative `sat_l` (`NF-15`).
+- `src/composition/sha256.rs` — pure-`std` FIPS 180-4 SHA-256 (`zero unsafe`, zero extra dependencies).
+- `src/composition/ledger.rs` — canonical sorted-key compact JSON encoding, `build_sealed_loss_ledger`, and `verify_loss_ledger_integrity` rejecting unsealed ledgers, authority escalation, tail truncation (`RecordCountMismatch`), and digest tampering (`DigestTampered`) (`NF-26`).
 
 Library code under `src/` contains zero `.unwrap()`, zero `.expect()`, zero `f32`, and zero `f64`.
 
@@ -37,7 +43,7 @@ cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets
 
 ## Pending Slices & Legacy Sources (Not Deleted Yet)
 
-Pending modules to migrate after `contracts/` + `cochain/` + `relational/`: `domain/`, `composition/`, `ir/`.
+Pending module to migrate: `ir/`.
 
 | Legacy Location | Contents | Status |
 | --- | --- | --- |

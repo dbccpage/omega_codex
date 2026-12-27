@@ -1,7 +1,7 @@
 ---
 paper_id: ANA-057-NORMAL-FORMS
 title: "Normal Forms Across Five Regimes: Classical Relational Decompositions, Boundary Quotients, Switching Laws, and Contract Demarcation"
-version: v0.3.0
+version: v0.4.0
 authority_effect: None
 certified_implies_authorized: false
 canonical_lean_root: fm/lean/NormalForms
@@ -74,7 +74,7 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 1. **`BQNF` wording conflict:** An older developer skill calls BQNF "BigQuery Normal Form"; `nf.change.bqnf` specifies Boundary-Quotient Normal Form.
 2. **Short-name collision (`LCNF`):** Both `nf.physics.lorentzian_cdt` and `nf.relativistic.lightcone` abbreviate as `LCNF`. Always reference full IDs.
 3. **Duplicate contract file:** `nf.physics.bqnf_fsign` is stored in both `bqnf/bqnf_fsign_contract.json` and `nf.physics.bqnf_fsign.json`.
-4. **Colliding `docs/normal_forms/gen/` drafts:** Three `gen/` contract pairs (`aonf`, `rpnf`, `provenance`) retain both older `reading_notes` copies and newer `# Draft declaration` copies pending author choice.
+4. **Resolved `docs/normal_forms/gen/` collisions:** The three colliding contract pairs (`aonf`, `rpnf`, `provenance`) were resolved losslessly: the newer `# Draft declaration` copies hold the canonical `nf.*` filenames, and the three older copies are preserved under `reading_notes__nf.*` (zero `normal_forms__` filenames remain).
 5. **Unpromoted Lean staging:** `atlas/ANA-057-NORMAL-FORMS/lean4/{AlephIR,NormalForms}.lean` remain non-canonical temporary staging (`NF-16`, `NF-27`).
 6. **Lean `v4.35.0` deprecation hints:** `SwitchingNormalForm.lean` emits 19 deprecation hints (`if_pos`/`if_neg`/`dif_pos`/`dif_neg`) and `SnfRetirement/ExternalBqnf.lean` emits 1 warning; `RelationalDecompositions.lean` emits 0 warnings.
 
@@ -90,15 +90,16 @@ lake build NormalForms
 cargo test --manifest-path src/normal_forms/Cargo.toml --offline
 cargo test --manifest-path src/normal_forms/Cargo.toml --offline --release
 cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets -- -D warnings
-# Observed: 22 tests across 4 integration suites (contracts_tests: 8,
-# cochain_bqnf_tests: 4, cochain_switching_hodge_tests: 5, relational_tests: 5).
+# Observed: 27 tests across 5 integration suites (contracts_tests: 8,
+# cochain_bqnf_tests: 4, cochain_switching_hodge_tests: 5,
+# domain_composition_tests: 5, relational_tests: 5).
 # Static scan of src/normal_forms/src/: 0 .unwrap(, 0 .expect(, 0 f32, 0 f64.
 ```
 
 ## 9. Claim Hygiene Quadrant
 
-1. **What this paper supports:** Exact bindings between `NF-01`–`NF-27`, the 11 canonical Lean modules in `fm/lean/NormalForms/` (`lake build NormalForms`, 24/24 jobs, exit `0`, zero axioms on all 7 `RelationalDecompositions` theorems), and the offline `src/normal_forms/` Rust crate (`contracts/`, `cochain/`, `relational/`, 22 falsifying tests).
-2. **What this paper does not support:** It does not discharge `NF-14`, `NF-26`, or `NF-27`, does not formalize full chase soundness/completeness, general Hodge direct-sum decomposition, or LP duality optimality, does not migrate `domain/`, `composition/`, or `ir/` out of `code/rust/checks/normal_forms/`, and grants no operational authority (`AuthorityEffect: None`, `certified_implies_authorized: false`).
-3. **Narrowest defensible claim:** The canonical Lean modules elaborate under `leanprover/lean4:v4.35.0` with no active `sorry` or custom axioms, and `src/normal_forms/` checks the declared `contracts/`, `cochain/`, and `relational/` finite invariants using checked integer/rational arithmetic and full-fixpoint chase (`early_exit = false`).
-4. **Next test needed:** Migrate `domain/` (freshness, epistemic quotient, AONF passage) and `composition/` (`LossLedger` SHA-256 tamper refusal) into `src/normal_forms/`, or promote `AlephIR.lean` (`NF-16`) from `lean4/` staging into `fm/lean/NormalForms/`.
+1. **What this paper supports:** Exact bindings between `NF-01`–`NF-27`, the 11 canonical Lean modules in `fm/lean/NormalForms/` (`lake build NormalForms`, 24/24 jobs, exit `0`, zero axioms on all 7 `RelationalDecompositions` theorems), and the offline `src/normal_forms/` Rust crate (`contracts/`, `cochain/`, `relational/`, `domain/`, `composition/`, 27 falsifying tests including pure-`std` FIPS 180-4 SHA-256 NIST vectors and `LossLedger` tamper refusal).
+2. **What this paper does not support:** It does not discharge `NF-14`, `NF-26`, or `NF-27`, does not formalize full chase soundness/completeness, general Hodge direct-sum decomposition, or LP duality optimality, does not migrate `ir/` out of `code/rust/checks/normal_forms/`, and grants no operational authority (`AuthorityEffect: None`, `certified_implies_authorized: false`).
+3. **Narrowest defensible claim:** The canonical Lean modules elaborate under `leanprover/lean4:v4.35.0` with no active `sorry` or custom axioms, and `src/normal_forms/` checks the declared `contracts/`, `cochain/`, `relational/`, `domain/`, and `composition/` finite invariants using checked integer/rational arithmetic, full-fixpoint chase (`early_exit = false`), and SHA-256 `LossLedger` tamper checks.
+4. **Next test needed:** Migrate `ir/` (kernel, lowering, subsumption, wiring, and finite kernel-refinement decoder for `NF-16`) into `src/normal_forms/`, or promote `AlephIR.lean` (`NF-16`) from `lean4/` staging into `fm/lean/NormalForms/`.
 

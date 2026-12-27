@@ -8,7 +8,7 @@ toolchain: "rustc 1.99.0 (b940084d7 2026-09-28)"
 last_test_debug_command: "cargo test --manifest-path src/normal_forms/Cargo.toml --offline"
 last_test_release_command: "cargo test --manifest-path src/normal_forms/Cargo.toml --offline --release"
 last_clippy_command: "cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets -- -D warnings"
-last_test_counts: "22 passed (4 cochain_bqnf_tests, 5 cochain_switching_hodge_tests, 8 contracts_tests, 5 relational_tests); 0 failed"
+last_test_counts: "27 passed (4 cochain_bqnf_tests, 5 cochain_switching_hodge_tests, 8 contracts_tests, 5 domain_composition_tests, 5 relational_tests); 0 failed"
 legacy_rust_sources:
   - code/rust/checks/normal_forms
   - code/rust/checks/checks_g03
@@ -136,10 +136,11 @@ claims:
       - bqnf_cdc_watermark_missing_before_image_refuses
 
   - claim_id: NF-15
-    existing_rust_files: []
+    existing_rust_files:
+      - src/normal_forms/src/domain/hitting_profile.rs
     target_src_module: src/normal_forms/src/domain/hitting_profile.rs
-    planned_tests:
-      - hitting_profile_saturation_idempotence
+    implemented_tests:
+      - src/normal_forms/tests/domain_composition_tests.rs::hitting_profile_saturation_idempotence_and_maximality
 
   - claim_id: NF-16
     existing_rust_files:
@@ -153,24 +154,27 @@ claims:
 
   - claim_id: NF-17
     existing_rust_files:
+      - src/normal_forms/src/domain/freshness.rs
       - code/rust/checks/normal_forms/cochain/sn_forms.rs
     target_src_module: src/normal_forms/src/domain/freshness.rs
-    planned_tests:
-      - freshness_scope_firewall_and_missing_lag_invalidation
+    implemented_tests:
+      - src/normal_forms/tests/domain_composition_tests.rs::freshness_scope_firewall_monotonicity_and_asymmetry
 
   - claim_id: NF-18
     existing_rust_files:
+      - src/normal_forms/src/domain/epistemic_quotient.rs
       - code/rust/checks/normal_forms/domain/reconciliation.rs
     target_src_module: src/normal_forms/src/domain/epistemic_quotient.rs
-    planned_tests:
-      - eqnf_linear_kernel_perturbation_invariance
+    implemented_tests:
+      - src/normal_forms/tests/domain_composition_tests.rs::eqnf_linear_kernel_perturbation_invariance_and_overflow
 
   - claim_id: NF-19
     existing_rust_files:
+      - src/normal_forms/src/domain/passage.rs
       - code/rust/checks/normal_forms/cochain/sn_dispatch.rs
     target_src_module: src/normal_forms/src/domain/passage.rs
-    planned_tests:
-      - unlicensed_extension_proposal_does_not_execute
+    implemented_tests:
+      - src/normal_forms/tests/domain_composition_tests.rs::aonf_passage_gates_unlicensed_proposal_and_refusal_inertness
 
   - claim_id: NF-20
     existing_rust_files:
@@ -229,10 +233,12 @@ claims:
 
   - claim_id: NF-26
     existing_rust_files:
+      - src/normal_forms/src/composition/sha256.rs
+      - src/normal_forms/src/composition/ledger.rs
       - code/rust/checks/normal_forms/composition/ledger.rs
-    target_src_module: src/normal_forms/src/composition/
-    planned_tests:
-      - loss_ledger_digest_tampering_refuses
+    target_src_module: src/normal_forms/src/composition/ledger.rs
+    implemented_tests:
+      - src/normal_forms/tests/domain_composition_tests.rs::sha256_nist_vectors_and_loss_ledger_tamper_refusal
 
   - claim_id: NF-27
     existing_rust_files:
