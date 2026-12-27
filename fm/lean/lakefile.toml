@@ -1031,6 +1031,7 @@ roots = [
   "AlephIR.ReconstructIR",
   "AlephIR.SubstDemand",
   "AlephIR.WdpReasoning",
+  "AlephIR.A4Cases",
 ]
 
 [[lean_exe]]
