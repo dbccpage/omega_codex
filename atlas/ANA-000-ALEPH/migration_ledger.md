@@ -114,3 +114,31 @@ Exact counts reconciled against `git ls-files atlas/ANA-004-WDP` (on branch `con
 2. **What it does not support:** Compilation of `Historical/MinusOneToToe.lean` lines `2234–5544`, which fail on Lean `v4.35.0` due to missing `_root_.Historical.MinusOneToTOE.One` and `FiberConstant`.
 3. **Narrowest defensible claim:** After Gate 1 verification (`lake --dir fm/lean build AlephCore aleph-lean-check AlephIR`, `src/aleph` 108/108, `src/alephir` 58/58, `src/normal_forms` 5/5), all viable assets from `atlas/ANA-000-ALEPH/{lean4,code}/` build in canonical roots and both reference maps resolve their live targets.
 4. **Next test needed:** Run the R4 adversarial counterclaim audit over `paper_claim_ledger.md`, `src/aleph`, `src/alephir`, `fm/lean/Aleph`, and `fm/lean/AlephIR`.
+
+---
+
+## 5. `atlas/ANA-004-WDP/` final consolidation (2026-12-27; 128 files, byte-identical)
+
+Continues §4. The files retained at the §4 head (`RETAINED_MATHLIB_DOWNSTREAM`)
+were first joined by the standalone WD2 package (Phase 1, PR #1749 merged:
+11 files moved byte-identical from `experiments/wd2_standalone/` — whose tree
+at the pinned commit `7b4c95f8` is blob-identical to `main` at the move base —
+into the Quadrant 3 home ANA-004's own structure specifies,
+`docs/03_deletion_and_archive/source_archive/wd2_standalone/`, plus one new
+evidence-edition `README.md` there). Jeremy's own commit `8faf768637`
+("consol-atlas-10", 2026-12-27) then flattened the ANA-004 tree on `main`
+(86 byte-identical renames collapsing the `docs/` quadrant folders into
+`docs/` and `lean4/WitnessedDifference/` into `lean4/`; two README/index
+files deleted deliberately in that commit — they are not Phase 2 moves and
+are not resurrected). The resulting 128-file flattened tree was moved
+byte-identical, its flattened internal structure preserved, to
+`atlas/ANA-000-ALEPH/archive_historical/ANA-004-WDP/`. `atlas/ANA-004-WDP/`
+is retired as a folder; canonical Lean ownership in `fm/lean/` is unchanged
+(Part X, PR #1584), and no claim ID was renumbered (`GEN-WDP-01`…`GEN-WDP-75`,
+`WD2-L1`, `WD2-T1`…`WD2-T6`, and the moved ledger's own register).
+Disposition for all 128 files: `TRANSFERRED_ARCHIVE`. Full per-file
+accounting, checks, and fences (dated Mathlib `lean4/` edition not built in
+this pass; reference scripts' base state recorded, not repaired; 340
+depth-escaping relative links in 61 files not repaired, prefix mapping
+recorded) are in
+`docs/ana004_wdp_consolidation_2026_12_27.md`.

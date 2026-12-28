@@ -11,6 +11,7 @@
 - **Rust reference map:** [paper_rust_reference_map.yaml](paper_rust_reference_map.yaml)
 - **Lean reference map:** [paper_lean_reference_map.yaml](paper_lean_reference_map.yaml)
 - **Source-to-destination migration ledger:** [migration_ledger.md](migration_ledger.md)
+- **ANA-004-WDP archive (final consolidation, 2026-12-27):** [archive_historical/ANA-004-WDP/](archive_historical/ANA-004-WDP/) — the retained WDP downstream tree (monograph, flattened `docs/` tree, dated Mathlib `lean4/` edition, scripts, and the WD2 standalone evidence edition), moved byte-identical from `atlas/ANA-004-WDP/`; accounting in [docs/ana004_wdp_consolidation_2026_12_27.md](docs/ana004_wdp_consolidation_2026_12_27.md) and [migration_ledger.md](migration_ledger.md) §5.
 - **Consolidated operations & antibodies:** [operads_and_antibodies.md](operads_and_antibodies.md)
 - **Change log:** [paper_change_log.md](paper_change_log.md)
 - **Canonical Lean modules ([fm/lean/Aleph/Core/](../../fm/lean/Aleph/Core.lean)):**

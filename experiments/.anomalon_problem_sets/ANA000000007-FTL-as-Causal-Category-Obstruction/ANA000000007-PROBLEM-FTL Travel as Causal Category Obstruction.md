@@ -60,16 +60,28 @@ produces an extended directed graph G = (C.events, C.relations ∪ F).
 Minkowski spacetime with ≥ 3 events, adding any **bidirectional** FTL link
 {(a,b), (b,a)} between spacelike-separated events creates a directed cycle.
 
-### Layer 3: The Homological Obstruction
+> **Audit note (2026-12-27)**: this "key theorem" is a tautology — the pair
+> {(a,b), (b,a)} is itself a directed 2-cycle in any binary relation, with no
+> Minkowski, poset, n ≥ 3, or spacelike input. The substantive question is
+> the unidirectional one: a single spacelike link is always safe, and CTCs
+> first appear at two links (Tolman antitelephone). See the SOLUTION audit
+> update and `ANA000000007-LEAN-FTL-CausalObstruction.lean`.
 
-The directed graph G has a **cycle** iff H₁(G) ≠ 0 when we view G as a
-1-dimensional simplicial complex (events = 0-simplices, edges = 1-simplices).
+### Layer 3: The Homological Obstruction — CORRECTED (2026-12-27)
 
-More precisely: compute the first homology of the undirected underlying graph
-of the transitive closure. A nonzero H₁ detects a topological loop, and if
-that loop is **consistently directed**, it's a closed timelike curve.
+~~The directed graph G has a **cycle** iff H₁(G) ≠ 0 when we view G as a
+1-dimensional simplicial complex.~~ **False in both directions** (Lean
+counterexamples in `ANA000000007-LEAN-FTL-CausalObstruction.lean`): the
+acyclic 4-event Minkowski diamond has β₁ = 1 (signed 1-cycles may reverse
+causal arrows), and the 2-event bidirectional CTC has simplicial β₁ = 0
+(both directed edges collapse to one undirected 1-simplex). β₁ also does not
+count CTCs: a safe link can raise β₁ with zero CTCs.
 
-The obstruction to FTL is **cohomological**: it lives in H¹(G, Z).
+The obstruction to FTL is **directed**, not cohomological: it is the
+positive 1-cycle cone Z₁⁺(G) = {z ∈ ℕ^E : ∂₁z = 0} (equivalently, the
+SCC/skeletal defect of the extended preorder). By the proved 4-way
+equivalence, Z₁⁺(C ∪ F) = {0} ⟺ a global strict time function exists for
+C ∪ F ⟺ C ∪ F is acyclic.
 
 ### Layer 4: The Alcubierre Classification
 
@@ -90,20 +102,35 @@ Not all FTL proposals are equal:
   the H₁ computation for detecting cycles
 - **Lambda-052 (topos.py)**: SubobjectClassifier Ω classifies "safe" vs "unsafe"
   FTL links via the characteristic function χ: F → Ω
+  > **Audit note (2026-12-27)**: no such pointwise classifier can exist.
+  > Safety is a property of the whole link set F, not of individual links:
+  > each Tolman link is safe alone and unsafe together (Lean:
+  > `safety_not_pointwise_classifier`). Safe sets form a downward-closed
+  > independence complex over the spacelike pairs.
 
 ## Falsifiable Predictions
 
 1. **No bidirectional FTL**: For any Minkowski sprinkling with n ≥ 3,
-   adding (a,b) and (b,a) for spacelike a,b always creates H₁ ≠ 0.
+   adding (a,b) and (b,a) for spacelike a,b always creates a directed cycle.
+   *(Audit: true but a tautology — the pair is the cycle; the H₁ ≠ 0 form of
+   this prediction was false, see Layer 3.)*
 
 2. **Some unidirectional FTL is safe**: There exist causal sets where a single
-   unidirectional FTL link (a→b) preserves acyclicity (H₁ = 0).
+   unidirectional FTL link (a→b) preserves acyclicity.
+   *(Audit: strengthened — **every** single spacelike link is safe in every
+   poset; Lean `single_spacelike_link_100pct_safe`.)*
 
 3. **Density threshold**: As the fraction of spacelike pairs with FTL links
    increases, the probability of CTC creation goes to 1.
+   *(Audit: false as stated — foliation-oriented links reach density 1.0
+   with zero CTCs. Survives only with an independent-random-orientation
+   hypothesis, which must be stated.)*
 
-4. **The chronology protection invariant**: The number of CTCs created by
-   an FTL proposal equals the first Betti number β₁ of the extended graph.
+4. **The chronology protection invariant**: ~~The number of CTCs created by
+   an FTL proposal equals the first Betti number β₁ of the extended graph.~~
+   *(Audit: refuted both directions. Replacement invariant: the positive
+   1-cycle cone Z₁⁺ and the skeletal defect |V| − |SCC(C ∪ F)|, which vanish
+   exactly for safe proposals.)*
 
 5. **Energy obstruction**: Alcubierre-type deformations require negative energy
    proportional to the "warp factor" (ratio of effective speed to c).
