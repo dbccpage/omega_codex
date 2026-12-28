@@ -3829,3 +3829,46 @@ header of the source file states that this layer mirrors the Lean
 module `fm/lean/Studies/GenesisCompTM.lean`; that relationship is
 recorded as **unchecked** in this pass (no Lean elaboration was run)
 and no equivalence with the Lean module is claimed.
+
+---
+## ANA-004-WDP final consolidation (2026-12-27)
+
+`AuthorityEffect: None.` This section records custody only; it changes
+no claim status in this paper or in any ledger.
+
+Part X above (PR #1584) absorbed the WDP mathematical programme into
+the canonical `fm/lean` owners and preserved its manuscript and claim
+IDs (`GEN-WDP-01`…`GEN-WDP-75`, `WD2-L1`, `WD2-T1`…`WD2-T6`) in place.
+The retained downstream tree of `atlas/ANA-004-WDP/` (the v2.4.5
+monograph, the unique written proofs in its `docs/` tree, the
+dated Mathlib-backed `lean4/` companion edition, and the reference
+`scripts/`) has now been consolidated into this atlas entry:
+
+1. The standalone WD2 package moved byte-identical from
+   `experiments/wd2_standalone/` into the Quadrant 3 home ANA-004's
+   own structure specifies
+   (`docs/03_deletion_and_archive/source_archive/wd2_standalone/`),
+   with one new evidence-edition README (Phase 1, PR #1749, merged).
+   Its Lean edition is a declaration-level subset of the canonical owner
+   `fm/lean/Aleph/1.1.0.0.198.FiniteDistinction.lean` (census in the
+   accounting record below); ownership does not move.
+2. Jeremy's `consol-atlas-10` commit (`8faf768637`, 2026-12-27)
+   flattened the ANA-004 tree on `main` (quadrant folders collapsed
+   into `docs/`, `lean4/WitnessedDifference/` into `lean4/`, two
+   README/index files deleted deliberately). That restructuring is
+   preserved as-is; the old quadrant structure is not resurrected.
+3. The whole resulting ANA-004 tree (128 files) then moved
+   byte-identical, its flattened internal structure preserved, to
+   `archive_historical/ANA-004-WDP/` in this folder.
+   `atlas/ANA-004-WDP/` no longer exists, and no forwarding stub is
+   left in its place.
+
+Full per-file accounting (blob-verified, 0 mismatches), the checks run,
+and the fences — the dated Mathlib edition was not built in this pass,
+the reference scripts' non-running base state is recorded rather than
+repaired, and relative links written for the old folder depth are
+recorded with their mechanical prefix mapping — are in
+`docs/ana004_wdp_consolidation_2026_12_27.md` and
+`migration_ledger.md` §5. Part X's path references to
+`atlas/ANA-004-WDP/…` stand as the record of their revision; for
+current custody location this section supersedes them.

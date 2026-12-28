@@ -845,3 +845,19 @@ baseline recorded for other ANA-000 crates in Part XIII).
 | `GTM-02` | Bounded reachability: `decide_reach` returns `Reachable`/`Unreachable`/`BoundExceeded` inside a declared word-length bound, refuses an out-of-bound start, and `config_space_size` agrees with enumeration on checked cases. | `HOST_CHECKED` | tests `bounded_decider_is_exact_on_a_closed_system`, `bounded_decider_reports_bound_exceeded`, `start_outside_bound_is_refused`, `config_space_size_matches_enumeration`, `right_runner_is_refused_by_every_bounded_decider` | `BoundExceeded` is not `Unreachable`; unbounded semi-Thue reachability is not decided. |
 | `GTM-03` | TM0 encoding: machines in TM0 form encode to semi-Thue systems and decode back; the one-step simulation check passes on every small configuration enumerated in the fixtures and on the `incrementer` and `busy_beaver_2` examples. | `HOST_CHECKED` | tests `step_simulation_holds_on_every_small_configuration`, `rule_count_is_per_transition_shape`, `incrementer_matches_machine_for_all_small_inputs`, `busy_beaver_2_matches_machine`, `halted_word_is_irreducible_and_unique_decoding`, `encode_decode_roundtrip_with_padding` | Per-instance check on enumerated configurations only; no physical Church–Turing thesis; blank supply is explicit word growth at the ends. |
 | `GTM-04` | Genesis mirror layer: `step_e`/`replay_e` replay the first separation history on the checked fixtures; one-hole context count formula and `plug1` splits hold on checked cases; the binary coding round-trips and is injective on checked inputs. | `HOST_CHECKED` | tests `first_separation_replays_and_admission_is_uncapped`, `separated_alphabets_and_collapse`, `context_count_formula_and_one_hole_splits`, `binary_coding_roundtrips_and_is_injective` | The stated mirror relationship to Lean `fm/lean/Studies/GenesisCompTM.lean` is recorded as a relationship with verification status unchecked (no Lean elaboration run in this pass); no equivalence is claimed. |
+
+---
+## ANA-004-WDP final consolidation correspondence (2026-12-27)
+
+Custody correspondence only — no row of this ledger and no row of the
+moved ANA-004 ledger changes status. The ANA-004-WDP claim families
+already corresponded in Part X above (`GEN-WDP-01`…`GEN-WDP-75`,
+`WD2-L1`, `WD2-T1`…`WD2-T6`) keep those IDs unrenumbered. The moved
+ledger itself (`WDP-CH*` / `CH*` register; it self-describes a
+canonical 154-row register, and a mechanical count of its ID-led table
+rows gives 316 across the canonical and reproduction tables) is now
+held at
+`archive_historical/ANA-004-WDP/paper_claim_ledger.md`, byte-identical
+to its last `atlas/ANA-004-WDP/` revision. Full accounting:
+`docs/ana004_wdp_consolidation_2026_12_27.md`; migration record:
+`migration_ledger.md` §5. `AuthorityEffect: None.`

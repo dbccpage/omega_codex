@@ -1,5 +1,16 @@
 # ANA-666 consolidation ledger
 
+> **2026-12-27 (ANA-004 final consolidation):** the retained
+> downstream tree of `atlas/ANA-004-WDP/` as it stood on `main` after
+> Jeremy's `consol-atlas-10` flattening (116 files) plus the standalone
+> WD2 package moved in by Phase 1, PR #1749 (11 files + 1 new README)
+> — 128 files in total — was moved byte-identical into
+> `archive_historical/ANA-004-WDP/` in this atlas entry, and
+> `atlas/ANA-004-WDP/` was retired as a folder. See
+> [migration_ledger.md](migration_ledger.md) §5 and
+> [docs/ana004_wdp_consolidation_2026_12_27.md](docs/ana004_wdp_consolidation_2026_12_27.md).
+
+
 > **2026-12-27 update:** `atlas/ANA-000-ALEPH/lean4/` and `atlas/ANA-000-ALEPH/code/` were consolidated into `fm/lean/Aleph/Core/`, `src/aleph/`, `src/alephir/`, and `src/normal_forms/src/cochain/hodge_zfnf.rs` and retired from disk (see [migration_ledger.md](migration_ledger.md), [paper_rust_reference_map.yaml](paper_rust_reference_map.yaml), and [paper_lean_reference_map.yaml](paper_lean_reference_map.yaml)). Historical pre-consolidation counts below remain pinned to base `cde7b1a7` (`lean4/One` historical path, retired 2026-12-27).
 
 > **2026-12-25 update:** The foundational consolidation across `atlas/ANA-000-ALEPH`, `experiments/006_below_above_outside_lean`, `atlas/ANA-004-WDP`, and `fm/lean/` is recorded in [migration_ledger.md](migration_ledger.md), [foundational_dag.md](foundational_dag.md), [operads_and_antibodies.md](operads_and_antibodies.md), and `paper_claim_ledger.md` Part XII (verified on `leanprover/lean4:v4.35.0`). Historical pre-consolidation counts below remain pinned to their original base `cde7b1a7`.
