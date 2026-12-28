@@ -43,12 +43,8 @@ Every state \((0,t)\) produces the report \(0\), regardless of \(t\). Sending
 that report through a majority vote or a complicated ranking model does not
 reveal the missing coordinate: the downstream rule still receives \(0\).
 
-![A hidden direction and its visible adjoint response](figures/figure_1_kernel_and_adjoint.png)
-
-The blue axis in Figure 1 is \(\ker Q\). A vector on that axis is hidden. A
-vector with a horizontal component is visible, and \(Q^{\mathsf T}Qx\) points
-in the visible subspace. This two-dimensional diagram is the whole argument
-in miniature.
+Here \(Q^{\mathsf T}Q(x_1,x_2)=(x_1,0)\). The vertical axis is exactly
+the kernel. Every nonzero horizontal component produces a visible response.
 
 ## 2. Observation-only decisions
 
@@ -216,11 +212,11 @@ off-diagonal product is \(+1\) for half the signs and \(-1\) for half. Hence
 \(\mathbb E[\delta\delta^{\mathsf T}]=I\), which establishes the identity.
 \(\square\)
 
-![Finite sign-probe error](figures/figure_2_sign_probe_error.png)
-
-Figure 2 shows a two-dimensional ordering of the four signs. Intermediate
-prefixes need not be accurate; the full average is exact up to floating-point
-roundoff. A random finite subset is an estimator with sampling error. No
+For the row \(Q=(1,-1)\) and input \(x=(1,0)\), the Gram response is
+\((1,-1)\). The two equal-sign probes contribute zero, while each opposite-sign
+probe contributes \((2,-2)\). The average over all four is exact. Repeating
+an equal-sign probe would return zero forever. Uniform random sampling
+gives an unbiased estimate with possible sampling error. No
 optimization-rate or live-model claim follows from this finite identity. The
 construction is related to simultaneous perturbation methods [2].
 
