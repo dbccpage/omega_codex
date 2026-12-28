@@ -71,7 +71,6 @@ members = [
     "sciences/machine_learning",
     "tests/e2e_campaign",
     "sciences/physics/quantum_physics/chromodynamics",
-    "omega_engine/moscow/operads",
 ]
 default-members = [
     "math/algebraic_fields",
