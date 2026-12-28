@@ -1,5 +1,5 @@
-import OmegaCodex.Bridge
-import OmegaCodex.ReadoutDescent
+import Aleph.«1.2.0.0.67.StagingBridge»
+import Aleph.«0.4.4.0.99.PresentationRelativity»
 
 /-! Integer readouts use the existing OmegaCodex owners. The lookup price uses a supplied grid size and cost. -/
 set_option autoImplicit false

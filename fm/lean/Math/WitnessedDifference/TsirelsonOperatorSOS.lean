@@ -1,5 +1,5 @@
 import WitnessedDifference.ComponentQuantum
-import OmegaCodex.Bridge
+import Aleph.«1.2.0.0.67.StagingBridge»
 
 /-!
 # Tsirelson's bound by an operator sum of hermitian squares

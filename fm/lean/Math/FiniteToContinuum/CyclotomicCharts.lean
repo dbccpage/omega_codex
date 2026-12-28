@@ -1,5 +1,5 @@
 import Init.Grind
-import OmegaCodex.Presentation
+import Aleph.«0.4.4.0.97.PresentationDescent»
 import Aleph.«1.1.0.0.28.FiniteHermitianization»
 import WitnessedDifference.UniversalImageDescent
 import WitnessedDifference.FaithfulRepresentation

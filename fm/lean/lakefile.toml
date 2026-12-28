@@ -834,15 +834,15 @@ roots = [
   "WitnessedDifference.WitnessedIdentityGroupoid",
 ]
 
-# OmegaCodex modules moved from Math/OmegaCodex to Aleph/OmegaCodex (module names unchanged).
+# The OmegaCodex declarations are owned by their numbered Aleph modules.
 [[lean_lib]]
 name = "AlephOmegaCodex"
-srcDir = "Aleph"
+srcDir = "."
 roots = [
-  "OmegaCodex.Bridge",
-  "OmegaCodex.Presentation",
-  "OmegaCodex.ReadoutDescent",
-  "OmegaCodex.Recovery",
+  "Aleph.«1.2.0.0.67.StagingBridge»",
+  "Aleph.«0.4.4.0.97.PresentationDescent»",
+  "Aleph.«0.4.4.0.99.PresentationRelativity»",
+  "Aleph.«1.2.0.0.68.StagingRecovery»",
 ]
 
 [[lean_lib]]
