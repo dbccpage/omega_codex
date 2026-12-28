@@ -3758,3 +3758,74 @@ In the 2026-12-25 consolidation: the 73 non-Python files of `omega_engine/alephi
 
 - **Production Rust `src/alephir/`:** Resolved `F1`–`F4` (`domain/`, `application/`, `infrastructure/`, `sqlite_ffi.rs`, `tree_scanner.rs`, zero-panic `Result` propagation), ported `generalize`, `detect`, and `compress` CLI subcommands (`r2_generalize_detect_compress`), and ported the exhaustive 113,540-system marked-partition check (`src/alephir/tests/distinctions_parity.rs`, replacing historical `code/aleph_ir_distinctions_check.py`), passing `58/58` tests under `cargo test --offline`.
 - **Canonical Lean `fm/lean/AlephIR/` + `fm/lean/Aleph/Core/`:** `MarkedPartition` is canonically owned by `fm/lean/Aleph/0.8.1.0.9.MarkedPartition.lean`, `AlephCore` + `AlephIR` + `aleph-lean-check` build cleanly via `lake --dir fm/lean build AlephCore aleph-lean-check AlephIR` (`122` jobs, exit `0`), and `atlas/ANA-000-ALEPH/{lean4,code}/` were retired from disk.
+
+---
+
+## Genesis TM absorption (2026-12-27)
+
+The Rust crate `tfqm_genesis_tm` (formerly `code/rust/genesis_tm`, deleted
+in this pass on Jeremy's explicit instruction) is absorbed here as
+`code/rust/genesis_tm/` under this atlas entry. Full file- and
+declaration-level accounting is in
+`docs/genesis_tm_absorption_ledger.md`. AuthorityEffect: None. The four
+claims below are bounded to finite, explicit inputs and to the crate's
+own executed tests; the corresponding claim-ledger rows are `GTM-01` to
+`GTM-04` in Part XIV of `paper_claim_ledger.md`.
+
+### GTM-01. Exact semi-Thue engine
+
+`Srs` rewrites a factor of an explicit word: a rule `lhs -> rhs` applies
+at each occurrence of `lhs` (an empty `lhs` inserts at every position),
+and `successors` enumerates the one-step rewrites. A letter map
+(`map_marks`) commutes with steps. Checked by the tests
+`srs_rewrites_a_factor_in_context`,
+`empty_lhs_inserts_at_every_position`, and
+`letter_map_commutes_with_steps`. This establishes nothing about
+confluence or termination of arbitrary systems.
+
+### GTM-02. Bounded reachability decider
+
+`decide_reach` answers `Reachable`, `Unreachable`, or `BoundExceeded`
+for reachability inside a declared word-length bound, refusing a start
+word already outside the bound; `config_space_size` counts the bounded
+configuration space and agrees with enumeration on the checked cases.
+Checked by `bounded_decider_is_exact_on_a_closed_system`,
+`bounded_decider_reports_bound_exceeded`, `start_outside_bound_is_refused`,
+`config_space_size_matches_enumeration`, and
+`right_runner_is_refused_by_every_bounded_decider`. `BoundExceeded` is
+not `Unreachable`: nothing here decides unbounded semi-Thue
+reachability, which is undecidable in general.
+
+### GTM-03. TM0 encoding and step simulation
+
+Machines in `Turing.TM0` form (one move or one write per transition) are
+encoded as semi-Thue systems (`Marks`, `encode`, `rules_of`), decoded
+back (`decode`), and the one-step simulation is checked per
+configuration by `check_step_simulation` / `run_both`. Checked on every
+small configuration in the test fixtures and on the `incrementer` and
+`busy_beaver_2` example machines
+(`step_simulation_holds_on_every_small_configuration`,
+`rule_count_is_per_transition_shape`,
+`incrementer_matches_machine_for_all_small_inputs`,
+`busy_beaver_2_matches_machine`,
+`halted_word_is_irreducible_and_unique_decoding`,
+`encode_decode_roundtrip_with_padding`). The simulation claim is the
+per-instance check the code performs, on the configurations actually
+enumerated; no physical Church–Turing thesis is claimed, and the blank
+supply is the explicit growth of the word at its ends.
+
+### GTM-04. Genesis regime/event mirror, one-hole contexts, binary coding
+
+`Regime` / `Event` with `step_e` and `replay_e` mirror the Genesis
+event layer: the first separation history replays, and the crate's
+uncapped-terms test checks the recorded behaviour
+(`first_separation_replays_and_admission_is_uncapped`,
+`separated_alphabets_and_collapse`). One-hole contexts are counted by
+the stated formula and split words as `plug1` requires
+(`context_count_formula_and_one_hole_splits`). The binary coding
+(`encode_binary` / `decode_binary`) round-trips and is injective on the
+checked inputs (`binary_coding_roundtrips_and_is_injective`). The
+header of the source file states that this layer mirrors the Lean
+module `fm/lean/Studies/GenesisCompTM.lean`; that relationship is
+recorded as **unchecked** in this pass (no Lean elaboration was run)
+and no equivalence with the Lean module is claimed.

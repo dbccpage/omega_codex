@@ -13,7 +13,11 @@
 //! the blank supply is the explicit growth of the word at the right and left ends.
 //!
 //! This file has no dependencies beyond `std`, so it serves as
-//! the root of the standalone crate `tfqm_genesis_tm` in `code/rust/src/genesis_tm`.
+//! the root of the standalone crate `tfqm_genesis_tm`, absorbed into
+//! ANA-000-ALEPH at `atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs`
+//! (moved 2026-12-27 from `code/rust/genesis_tm/genesis_tm.rs`, blob
+//! `4bd48b9e96b1952b3b6686763f647e2e9507693b`; see
+//! `docs/genesis_tm_absorption_ledger.md` in this atlas folder).
 
 use std::collections::{BTreeMap, BTreeSet, VecDeque};
 

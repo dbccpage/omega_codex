@@ -821,3 +821,27 @@ footprint empty or ⊆ `{propext, Quot.sound}`, no `sorryAx`, no
 - **Rust & Python consolidation (`src/aleph`, `src/alephir`, `src/normal_forms`):** `src/alephir` (`F1`–`F4` clean layers + `generalize`/`detect`/`compress` + `distinctions_parity`), `src/aleph` (`A1`–`A2` `AlephError`/wire + `exact_rational`, `stage024`, `exact_linear_algebra`, `cochain_obstruction`, `finite_algebra`, `quantum_state_transfer`, `simplicial_gauge_gravity`, `chapter_controls`, `grammar_codec`, `observation_construction`, `sn_kernel`, `genesis_controls`, `sheaf_hott_regge_controls`, `finite_models`), and `src/normal_forms/src/cochain/hodge_zfnf.rs` (canonical SNF owner, retiring historical `code/rust/src/smith_normal_form.rs`).
 - **Retired non-mathematical scripts:** `code/gen/demos__demo_01..04.py` (`4` pedagogical demos), `code/gen/omega_codex_eschaton__{audit_coverage,generate_handout}.py` + `code/gen/tests/test_audit_coverage.py`, and `code/{verify_atlas_bindings,verify_chunk0_custody,verify_lean4_atlas}.py` + `code/tests/test_atlas_bindings.py` retired cleanly (recoverable from Git history).
 - **Adversarial counterclaim gate:** Completed and audited in [counterclaim_audit.md](counterclaim_audit.md) covering all `240` unique ledger/reference-map claim IDs plus `47` module/artifact-level Rust and Lean claims (`287` total adversarial counterclaim records; `0` unresolved; `0` forbidden hype words). Regression probe suites added at `src/alephir/tests/r4_adversarial_probes.rs` (`4` passed) and `src/aleph/tests/r4_adversarial_probes.rs` (`2` passed).
+
+---
+
+## Part XIV — Genesis TM absorption (2026-12-27)
+
+**AuthorityEffect:** None (`certified_implies_authorized: false`).
+**Source:** crate `tfqm_genesis_tm`, formerly `code/rust/genesis_tm`
+(blob `4bd48b9e96b1952b3b6686763f647e2e9507693b` at base `18131e87`),
+absorbed byte-identically (one doc-header edit) into
+`code/rust/genesis_tm/` under this atlas entry and the source tree
+deleted on Jeremy's explicit instruction, whether or not consolidation
+succeeded; full accounting in
+`docs/genesis_tm_absorption_ledger.md`. Status `HOST_CHECKED` here
+means the named Rust tests passed under the commands recorded in that
+ledger (destination crate 18/18, replay consumer 18/18 + census 1/1;
+`cargo 1.85.0` / `rustc 1.85.0`, this machine — not the `rustc 1.99.0`
+baseline recorded for other ANA-000 crates in Part XIII).
+
+| Claim ID | Statement | Status | Evidence | Unresolved / does not establish |
+| --- | --- | --- | --- | --- |
+| `GTM-01` | Exact semi-Thue engine: `Srs` one-step rewriting of explicit words (empty `lhs` inserts at every position); a letter map commutes with steps. | `HOST_CHECKED` | `code/rust/genesis_tm/genesis_tm.rs` tests `srs_rewrites_a_factor_in_context`, `empty_lhs_inserts_at_every_position`, `letter_map_commutes_with_steps` | Nothing about confluence or termination of arbitrary systems. |
+| `GTM-02` | Bounded reachability: `decide_reach` returns `Reachable`/`Unreachable`/`BoundExceeded` inside a declared word-length bound, refuses an out-of-bound start, and `config_space_size` agrees with enumeration on checked cases. | `HOST_CHECKED` | tests `bounded_decider_is_exact_on_a_closed_system`, `bounded_decider_reports_bound_exceeded`, `start_outside_bound_is_refused`, `config_space_size_matches_enumeration`, `right_runner_is_refused_by_every_bounded_decider` | `BoundExceeded` is not `Unreachable`; unbounded semi-Thue reachability is not decided. |
+| `GTM-03` | TM0 encoding: machines in TM0 form encode to semi-Thue systems and decode back; the one-step simulation check passes on every small configuration enumerated in the fixtures and on the `incrementer` and `busy_beaver_2` examples. | `HOST_CHECKED` | tests `step_simulation_holds_on_every_small_configuration`, `rule_count_is_per_transition_shape`, `incrementer_matches_machine_for_all_small_inputs`, `busy_beaver_2_matches_machine`, `halted_word_is_irreducible_and_unique_decoding`, `encode_decode_roundtrip_with_padding` | Per-instance check on enumerated configurations only; no physical Church–Turing thesis; blank supply is explicit word growth at the ends. |
+| `GTM-04` | Genesis mirror layer: `step_e`/`replay_e` replay the first separation history on the checked fixtures; one-hole context count formula and `plug1` splits hold on checked cases; the binary coding round-trips and is injective on checked inputs. | `HOST_CHECKED` | tests `first_separation_replays_and_admission_is_uncapped`, `separated_alphabets_and_collapse`, `context_count_formula_and_one_hole_splits`, `binary_coding_roundtrips_and_is_injective` | The stated mirror relationship to Lean `fm/lean/Studies/GenesisCompTM.lean` is recorded as a relationship with verification status unchecked (no Lean elaboration run in this pass); no equivalence is claimed. |

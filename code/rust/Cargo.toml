@@ -19,7 +19,6 @@ members = [
     "sciences/physics/relativity/null_cone_replay",
     "math/algebraic_fields",
     "math/sheaf_theory",
-    "genesis_tm",
     "sciences/physics/quantum_physics/verification/gleason_checks",
     "sciences/physics/quantum_physics/foundations/chsh_norm_admission",
     "lggr/evaluation",

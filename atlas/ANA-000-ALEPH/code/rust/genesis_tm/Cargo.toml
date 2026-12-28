@@ -12,5 +12,11 @@ path = "genesis_tm.rs"
 [dependencies]
 
 # Contract governance hook (build.rs); see governance/README.md.
+# Path adjusted 2026-12-27 for the ANA-000-ALEPH home: this crate is no longer
+# a member of the code/rust workspace; the build-dependency reaches the
+# governance crate at its canonical code/rust home by cross-tree relative
+# path. See docs/genesis_tm_absorption_ledger.md in atlas/ANA-000-ALEPH.
 [build-dependencies]
-governance = { path = "../governance" }
+governance = { path = "../../../../../code/rust/governance" }
+
+[workspace]
