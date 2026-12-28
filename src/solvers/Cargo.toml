@@ -14,21 +14,21 @@ path = "lib.rs"
 doctest = false
 
 [dependencies]
-engine_category_theory = { path = "../math/category_theory" }
-engine_policy = { path = "../core/policy" }
+engine_category_theory = { path = "../../code/rust/math/category_theory" }
+engine_policy = { path = "../../code/rust/core/policy" }
 
-engine_types = { path = "../core/types" }
-linear_algebra = { path = "../math/linear_algebra" }
-engine_homology = { path = "../math/homology" }
-engine_functional = { path = "../functional" }
-engine_kernel = { path = "../core/kernel" }
-engine_combinatorics = { path = "../math/combinatorics" }
-engine_holonomy = { path = "../math/holonomy" }
-engine_number_theory = { path = "../math/number_theory" }
-engine_homotopy_type_theory = { path = "../math/homotopy_type_theory" }
+engine_types = { path = "../../code/rust/core/types" }
+linear_algebra = { path = "../../code/rust/math/linear_algebra" }
+engine_homology = { path = "../../code/rust/math/homology" }
+engine_functional = { path = "../../code/rust/functional" }
+engine_kernel = { path = "../../code/rust/core/kernel" }
+engine_combinatorics = { path = "../../code/rust/math/combinatorics" }
+engine_holonomy = { path = "../../code/rust/math/holonomy" }
+engine_number_theory = { path = "../../code/rust/math/number_theory" }
+engine_homotopy_type_theory = { path = "../../code/rust/math/homotopy_type_theory" }
 # hodge_global_evaluator implements lggr_evaluation::v2::GlobalEvaluatorReplay in the lib
 # target. lggr_evaluation must never depend on engine_solvers (that WOULD cycle).
-lggr_evaluation = { path = "../lggr/evaluation" }
+lggr_evaluation = { path = "../../code/rust/lggr/evaluation" }
 nalgebra = "0.33"
 num-bigint = "0.4"
 num-rational = "0.4"
@@ -45,7 +45,7 @@ rand_distr = "=0.6.0"
 hex = "0.4"
 
 [dev-dependencies]
-engine_replay = { path = "../core/replay" }
+engine_replay = { path = "../../code/rust/core/replay" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 

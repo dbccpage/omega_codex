@@ -20,7 +20,7 @@ thiserror = "2"
 
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
-governance = { path = "../../../../governance" }
+governance = { path = "../../../../code/rust/governance" }
 
 [[test]]
 name = "fsp_euler_paths"

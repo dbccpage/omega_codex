@@ -133,8 +133,8 @@ engine_contracts = { path = "../../core/contracts", optional = true }
 engine_homotopy_type_theory = { path = "../homotopy_type_theory", optional = true }
 engine_pipelines = { path = "../../runtime/pipelines", optional = true }
 engine_state = { path = "../../runtime/state", optional = true }
-engine_quantum_physics = { path = "../../sciences/physics/quantum_physics", optional = true }
-engine_solvers = { path = "../../solvers", optional = true }
+engine_quantum_physics = { path = "../../../../src/physics/quantum_physics", optional = true }
+engine_solvers = { path = "../../../../src/solvers", optional = true }
 engine_certifiers = { path = "../../core/certifiers", optional = true }
 engine_symbol_host_runtime = { path = "../../runtime/symbol_host_runtime", optional = true }
 pyo3 = { version = "0.29", optional = true }

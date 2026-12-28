@@ -30,7 +30,7 @@ num-integer = "0.1"
 [dev-dependencies]
 engine_number_theory = { path = "../../math/number_theory" }
 linear_algebra = { path = "../../math/linear_algebra" }
-omega_general_relativity = { path = "../../sciences/physics/relativity/general_relativity" }
+omega_general_relativity = { path = "../../../../src/physics/relativity/general_relativity" }
 
 [[bin]]
 name = "check_probe_acquisition_census"

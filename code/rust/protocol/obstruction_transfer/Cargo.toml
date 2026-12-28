@@ -10,7 +10,7 @@ description = "Exact obstruction-class transfer test: replay a solved case's str
 # only the Phi1 verifier, the exact Phi1 solver and the DDC alphabet.
 [dependencies]
 core_functional = { package = "engine_functional", path = "../../functional" }
-core_solvers = { package = "engine_solvers", path = "../../solvers" }
+core_solvers = { package = "engine_solvers", path = "../../../../src/solvers" }
 core_operad_canon = { package = "omega_operad_canon", path = "../operad_canon" }
 num-bigint = "0.4"
 num-rational = "0.4"

@@ -14,23 +14,23 @@ doctest = false
 
 [dependencies]
 omega_general_relativity = { path = "../relativity/general_relativity" }
-engine_policy = { path = "../../../core/policy" }
-engine_certifiers = { path = "../../../core/certifiers" }
-engine_holonomy = { path = "../../../math/holonomy" }
-linear_algebra = { path = "../../../math/linear_algebra" }
-engine_homology = { path = "../../../math/homology" }
-engine_functional = { path = "../../../functional" }
-engine_solvers = { path = "../../../solvers" }
-engine_number_theory = { path = "../../../math/number_theory" }
-engine_finite_probability = { path = "../../../math/finite_probability" }
-engine_fusion_categories = { path = "../../../math/fusion_categories" }
-engine_kernel = { path = "../../../core/kernel" }
-engine_combinatorics = { path = "../../../math/combinatorics" }
-engine_category_theory = { path = "../../../math/category_theory" }
-engine_lie_theory = { path = "../../../math/lie_theory" }
+engine_policy = { path = "../../../code/rust/core/policy" }
+engine_certifiers = { path = "../../../code/rust/core/certifiers" }
+engine_holonomy = { path = "../../../code/rust/math/holonomy" }
+linear_algebra = { path = "../../../code/rust/math/linear_algebra" }
+engine_homology = { path = "../../../code/rust/math/homology" }
+engine_functional = { path = "../../../code/rust/functional" }
+engine_solvers = { path = "../../solvers" }
+engine_number_theory = { path = "../../../code/rust/math/number_theory" }
+engine_finite_probability = { path = "../../../code/rust/math/finite_probability" }
+engine_fusion_categories = { path = "../../../code/rust/math/fusion_categories" }
+engine_kernel = { path = "../../../code/rust/core/kernel" }
+engine_combinatorics = { path = "../../../code/rust/math/combinatorics" }
+engine_category_theory = { path = "../../../code/rust/math/category_theory" }
+engine_lie_theory = { path = "../../../code/rust/math/lie_theory" }
 engine_majorana = { path = "majorana" }
-algebraic_fields = { path = "../../../math/algebraic_fields" }
-constants = { path = "../../../core/constants" }
+algebraic_fields = { path = "../../../code/rust/math/algebraic_fields" }
+constants = { path = "../../../code/rust/core/constants" }
 num-rational = { version = "0.4", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
@@ -42,7 +42,7 @@ thiserror = "2"
 serde_json = { version = "1.0", features = ["arbitrary_precision", "raw_value"] }
 
 [build-dependencies]
-governance = { path = "../../../governance" }
+governance = { path = "../../../code/rust/governance" }
 
 [dev-dependencies]
 tempfile = "3"

@@ -21,7 +21,7 @@ engine_operad_theory = { path = "../../math/operad_theory" }
 engine_prompt_evolution = { package = "omega_prompt_civilization", path = "../../protocol/prompt_civilization" }
 engine_wdp = { path = "../../wdp" }
 engine_functional = { path = "../../functional" }
-engine_quantum_physics = { path = "../../sciences/physics/quantum_physics" }
+engine_quantum_physics = { path = "../../../../src/physics/quantum_physics" }
 engine_homology = { path = "../../math/homology" }
 engine_holonomy = { path = "../../math/holonomy" }
 engine_runtime = { path = "../runtime" }
