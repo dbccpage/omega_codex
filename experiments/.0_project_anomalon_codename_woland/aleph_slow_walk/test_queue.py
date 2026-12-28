@@ -2,7 +2,7 @@ import tempfile, shutil, subprocess, json, sys
 from pathlib import Path
 with tempfile.TemporaryDirectory(dir='.') as tmp:
     d=Path(tmp)
-    for p in ['review.py','prompt.md']:shutil.copy(p,d)
+    for p in ['review.py','prompt.md','GOALS.md','openrouter_review.py']:shutil.copy(p,d)
     shutil.copytree('sample',d/'sample')
     def run(action,*args,ok=True):
         r=subprocess.run([sys.executable,'review.py',action,'--sample',*args],cwd=d,capture_output=True,text=True)
@@ -13,7 +13,9 @@ with tempfile.TemporaryDirectory(dir='.') as tmp:
         card=json.loads(s.split('matching this template\n')[1].split('Source follows')[0])
         for k in ['role','supplied','conclusion','limit','test','build_evidence']:card[k]='test'
         card['claims']=[{k:1 if k=='line' else 'test' for k in card['claims'][0]}]
-        card['gaps']=[]
+        card.update(goals=['ROOT'],contribution='test contribution',
+                    transfer=dict(law='none',target='none',law_status='unknown',
+                                  target_status='unknown',witness='none'),gaps=[])
         (d/'test.json').write_text(json.dumps(card))
         run('record','--card','test.json')
     assert json.loads(run('status'))['current_cards']==4
