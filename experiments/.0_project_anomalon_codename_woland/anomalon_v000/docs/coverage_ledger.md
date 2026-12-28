@@ -90,3 +90,4 @@ Existing repository owners under `fm/lean/Aleph/` were verified on disk and cros
 | `GAP-06` | Bounded treewidth-`k` compositional gluing and cohomology obstruction detection beyond acyclic `OverlapTree` (`F503`) and 3-cycle witness (`CM29`). | `OPEN_GAP` |
 | `GAP-07` | Full formalization of `CM28` / any corpus items beyond the sampled `F305`–`F507` subset in `foundations.md` (33k lines) and `foundations_file_2.md` (14k lines). | `OPEN_GAP` |
 | `GAP-08` | Empirical validation of `CM27` sparse-wire LLM channel parameters `(L_E, T_E, p_acc(E))` on real model workloads (lean theorem checks exact rational arithmetic only). | `OPEN_GAP` |
+

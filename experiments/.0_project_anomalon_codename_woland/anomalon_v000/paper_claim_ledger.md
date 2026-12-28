@@ -100,3 +100,4 @@ Abbreviations for exact `#print axioms` sets:
 | `ANM-040` | Rust parity | `anomalon_v000/code/` (not created) | `DEFERRED_RUST` | Skipped per user directive (`skip rust code for now`). |
 | `ANM-041` | `CM33`(b)–(d) | External crates / scripts outside `anomalon_v000/` | `OPEN_EXTERNAL` | See `GAP-05` in `docs/coverage_ledger.md`. |
 | `ANM-042` | Upstream Aleph | `fm/lean/Aleph/{0.0.0.0.3,0.0.0.0.4,0.2.3.1.5,0.8.6.1.0,0.8.6.0.2,0.3.6.1.0}.*.lean` | `EXTERNAL_OWNER_ALEPH` | Cross-referenced rather than duplicated. |
+

@@ -170,3 +170,4 @@ Full verbatim command transcripts and axiom lines appear in [docs/verification_r
 6. **Bounded treewidth-`k` gluing (`GAP-06`):** Generalize acyclic `OverlapTree` gluing (`F503`) to tree decompositions of width `k` with explicit cycle-obstruction witnesses generalizing `CM29`.
 7. **Unformalized corpus tail (`GAP-07`):** Audit and formalize remaining items outside the sampled `F305`–`F507` subset of `foundations.md` and `foundations_file_2.md`.
 8. **Empirical channel measurement (`GAP-08`):** Measure real `(L_E, T_E, p_acc(E))` values against the exact arithmetic threshold in `CM27`.
+

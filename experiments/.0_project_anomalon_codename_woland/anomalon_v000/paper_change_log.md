@@ -29,3 +29,4 @@
 - **Verification completed:** `lake build` exits `0` (12 jobs, zero warnings); `AxiomAudit.lean` exits `0` across `141` declarations (`35` zero-axiom, `25` `[propext]`, `49` `[propext, Quot.sound]`, `32` `[propext, Classical.choice, Quot.sound]`, `0` `sorryAx`, `0` custom axioms). See `docs/verification_receipts.md`.
 - **Deferred:** Companion offline Rust verification crate (`code/`) skipped per user directive (`skip rust code for now`).
 - **Docs added:** `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`, `docs/coverage_ledger.md`, `docs/verification_receipts.md`.
+
