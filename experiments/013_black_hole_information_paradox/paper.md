@@ -1,12 +1,4 @@
----
-problem_id: ANA000000008
-title: "SOLUTION -- Black Hole Information Paradox as Sheaf Descent Failure"
-lambda_target: Lambda-066
-module: anomalon_kernel/domain/invariants/catkit/black_hole_info.py
-test: tests/test_black_hole_info.py
----
-
-# Solution: Information Paradox = H^1 of Quantum Presheaf over Horizon
+# Information Paradox = H^1 of Quantum Presheaf over Horizon
 
 > **Status after the 2026-12-27 forensic audit: NOT A SOLUTION.**
 > This file originally claimed a theorem — "`H¹(C, Q)` measures the
