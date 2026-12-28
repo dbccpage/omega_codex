@@ -10,6 +10,7 @@ crate_manifests:
   - src/aleph/Cargo.toml
   - src/alephir/Cargo.toml
   - src/normal_forms/Cargo.toml
+  - atlas/ANA-000-ALEPH/code/rust/genesis_tm/Cargo.toml
 toolchain: "rustc 1.99.0 (b940084d7 2026-09-28)"
 last_test_commands:
   aleph: "cargo test --manifest-path src/aleph/Cargo.toml --offline"
@@ -1079,3 +1080,49 @@ claims:
       - src/aleph/tests/ported_genesis_and_sheaf_controls.rs::test_quantum_regge_rq_01_through_10
       - src/aleph/tests/ported_chapter_controls.rs::test_physics_claim_regressions_controls
     scope_note: "Finite poset sheaf controls (SH-01..25), HoTT finite carrier univalence/groupoid controls (HoTT-01..05), and finite Regge-Cech controls (RQ-01..10)."
+
+  - claim_id: GTM-01
+    existing_rust_files:
+      - atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs
+    target_src_module: atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs
+    implemented_tests:
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::srs_rewrites_a_factor_in_context"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::empty_lhs_inserts_at_every_position"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::letter_map_commutes_with_steps"
+    scope_note: "Exact semi-Thue one-step rewriting on explicit finite words only; no confluence or termination claim. Absorbed 2026-12-27 from code/rust/genesis_tm (deleted); see docs/genesis_tm_absorption_ledger.md."
+
+  - claim_id: GTM-02
+    existing_rust_files:
+      - atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs
+    target_src_module: atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs
+    implemented_tests:
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::bounded_decider_is_exact_on_a_closed_system"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::bounded_decider_reports_bound_exceeded"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::start_outside_bound_is_refused"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::config_space_size_matches_enumeration"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::right_runner_is_refused_by_every_bounded_decider"
+    scope_note: "Reachability decided only inside a declared word-length bound; BoundExceeded is not Unreachable."
+
+  - claim_id: GTM-03
+    existing_rust_files:
+      - atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs
+    target_src_module: atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs
+    implemented_tests:
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::step_simulation_holds_on_every_small_configuration"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::rule_count_is_per_transition_shape"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::incrementer_matches_machine_for_all_small_inputs"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::busy_beaver_2_matches_machine"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::halted_word_is_irreducible_and_unique_decoding"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::encode_decode_roundtrip_with_padding"
+    scope_note: "TM0-to-semi-Thue encoding with per-instance step-simulation check on enumerated configurations; no physical Church-Turing thesis claimed."
+
+  - claim_id: GTM-04
+    existing_rust_files:
+      - atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs
+    target_src_module: atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs
+    implemented_tests:
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::first_separation_replays_and_admission_is_uncapped"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::separated_alphabets_and_collapse"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::context_count_formula_and_one_hole_splits"
+      - "atlas/ANA-000-ALEPH/code/rust/genesis_tm/genesis_tm.rs::tests::binary_coding_roundtrips_and_is_injective"
+    scope_note: "Genesis regime/event mirror, one-hole contexts, binary coding on checked fixtures. Stated mirror relationship to fm/lean/Studies/GenesisCompTM.lean is recorded as unchecked; no Lean equivalence claimed."

@@ -1,0 +1,22 @@
+[package]
+name = "tfqm_genesis_tm"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Exact semi-Thue engine, bounded reachability decider and TM0 rewriting encoding for the Genesis computation chain"
+
+[lib]
+name = "tfqm_genesis_tm"
+path = "genesis_tm.rs"
+
+[dependencies]
+
+# Contract governance hook (build.rs); see governance/README.md.
+# Path adjusted 2026-12-27 for the ANA-000-ALEPH home: this crate is no longer
+# a member of the code/rust workspace; the build-dependency reaches the
+# governance crate at its canonical code/rust home by cross-tree relative
+# path. See docs/genesis_tm_absorption_ledger.md in atlas/ANA-000-ALEPH.
+[build-dependencies]
+governance = { path = "../../../../../code/rust/governance" }
+
+[workspace]

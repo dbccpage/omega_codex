@@ -2408,13 +2408,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "tfqm_genesis_tm"
-version = "0.1.0"
-dependencies = [
- "governance",
-]
-
-[[package]]
 name = "tfqm_gleason_checks"
 version = "0.1.0"
 dependencies = [
