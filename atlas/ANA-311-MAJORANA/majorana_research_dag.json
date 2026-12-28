@@ -3,7 +3,7 @@
   "authority_effect": "None",
   "program": "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana",
   "target_question": "What formal finite-carrier obstructions are already mechanized for Majorana GF(2) / Fock / Ising models, and what open physical-device Terms (M-R6) decide whether MS Majorana topological qubits fail or succeed at hardware scale?",
-  "parent_dag": "atlas/papers/006_quantum_mechanics_and_gravity/qc_limits_and_classical_solvers_dag.json",
+  "parent_dag": "atlas/ANA-302-QM-COMPUTATION/dag/qc_limits_and_classical_solvers_dag.json",
   "nodes": [
     {
       "id": "MAJ-01",
@@ -246,7 +246,7 @@
       ],
       "evidence_paths": [
         "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/paper.md",
-        "atlas/papers/006_quantum_mechanics_and_gravity/qc_limits_hypothesis_register.md"
+        "atlas/qc_limits_and_classical_solvers_dag.md"
       ]
     }
   ]

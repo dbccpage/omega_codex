@@ -10,7 +10,7 @@ authority_effect: "None"
 **AuthorityEffect:** None.  
 **Status:** Partial derivation (`v0.0.0.2`), 14 December 2026.
 
-This note records checks that were run. It does not close an open node of [qc_limits_and_classical_solvers_dag.json](../qc_limits_and_classical_solvers_dag.json). A finite check is a finite check. `evaluate_nodes` assigns each status from the value it just computed. No status below is a `P` versus `NP` theorem, a device certification, or a value of \(\mathrm{MUB}(6)\).
+This note records checks that were run. It does not close an open node of [qc_limits_and_classical_solvers_dag.json](dag/qc_limits_and_classical_solvers_dag.json). A finite check is a finite check. `evaluate_nodes` assigns each status from the value it just computed. No status below is a `P` versus `NP` theorem, a device certification, or a value of \(\mathrm{MUB}(6)\).
 
 The exposure predicate, the length-2 Pfaffian products, and the 8-edge enumeration are imported from [finite_readout.py](../005_majorana/code/python/omega_engine_majorana/engines/finite_readout.py). The H2 integers match `H2Account` in `QcLimitsSchedules.lean` and `qc_limits_schedule.rs`. This file recomputes them. It does not replace those owners. `QC-ROOT-02`, `QC-H3A-02`, and `QC-H3B-01` were not run.
 
