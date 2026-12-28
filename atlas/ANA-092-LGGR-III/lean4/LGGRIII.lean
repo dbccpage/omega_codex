@@ -1,10 +1,3 @@
-/-!
-Lean companion to Local Green, Global Red III.
-
-This file covers the paper's finite integer statements. The real exponential
-kernel theorem remains a prose theorem with explicit hypotheses.
--/
-
 namespace LGGR3
 
 def defect (e1 e2 eg : Int) : Int :=
