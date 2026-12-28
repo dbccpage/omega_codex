@@ -643,5 +643,27 @@ theorem certified_does_not_authorize (s : ReceiptStatus)
 #print axioms unverified_fails_closed
 #print axioms receipt_gate_never_authorizes
 #print axioms certified_does_not_authorize
+#print axioms SpanningForest.induction
+#print axioms other_of_src
+#print axioms other_of_not_src
+#print axioms SpanningForest.comp_other
+#print axioms rootAux_fuel
+#print axioms root_of_none
+#print axioms root_step
+#print axioms root_isRoot
+#print axioms comp_root
+#print axioms root_eq_of_comp
+#print axioms root_edge
+#print axioms stepVal_of_src
+#print axioms stepVal_of_not_src
+#print axioms potAux_fuel
+#print axioms treePot_root
+#print axioms treePot_step
+#print axioms treePot_parent_edge
+#print axioms fundCirc_eq_residual
+#print axioms fundCirc_of_forest_edge
+#print axioms fundCirc_zero_of_chords
+#print axioms stepVal_of_coboundary
+#print axioms treePot_coboundary
 
 end NormalForms.BqnfSpanningForestExactness

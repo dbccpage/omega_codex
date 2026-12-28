@@ -9,20 +9,22 @@ AuthorityEffect: None. `certified_implies_authorized: false`.
 ANA-057 v0.8.0 slice 4. Discharges, against the contracts in
 `atlas/ANA-057-NORMAL-FORMS/normal_forms/`:
 
-- `obl.efnf.typed_commutation_square` (`nf.epistemic.efnf`): single-step and
+- `obl.efnf.typed_commutation_square` (`nf.security.efnf`): single-step and
   multi-step trace commutation for a sound typed epistemic projection, with an
-  explicit unsound projection as negative control.
+  explicit unsound projection as negative control, plus a non-tautological
+  permission-masking derivation (`efnf_noninterference_derives_sound_projection`
+  and `efnf_noninterference_multistep_commutation`).
 - `obl.ascnf.sheaf_gluing_exactness` (`nf.ai.ascnf`, Bucket C — finite cover):
   a compatible family of local sections over a finite indexed cover glues to a
   unique global section; a nonzero pairwise overlap residual blocks gluing.
   Sections are functions on a finite index type; restrictions are evaluation
   on the patch, so the glued section is constructed, not restated.
 - `obl.mssn.split_extension_retraction` (`nf.mssn.mssnf` §13.1): the
-  chain-retraction shape `retract ∘ embed = id`, `ForgetEmbedCompat`
-  (`forget ∘ embed = id`), and the obstruction recorded there: a global
-  zero-cost forget/embed round trip on the whole extension carrier leaves no
-  point outside the embedded image, so an outside-image obstruction witness
-  cannot be resolved — it cannot exist under that hypothesis.
+  chain-retraction shape `retract ∘ embed = id`, off-image characterization
+  `mssn_off_image_iff_retract_fails`, and the genuine report-collapse
+  obstruction `mssn_zero_cost_report_section_blocks_obstruction_resolution`
+  (a zero-cost report section `embRep ∘ forget = id` forces `rep' a = rep' b`
+  for any prior obstruction `(a, b)`, preventing resolution).
 - `obl.mssn.rent_rule_diagonal_avoidance` (`nf.mssn.mssnf` §15, Bucket C —
   scoped to the §15 repair obligations): bounded stage-capacity accounting
   `G(n) = G(0) + ∑_{i<n} added i`, monotonicity of `G`, and a per-stage
@@ -40,10 +42,10 @@ ANA-057 v0.8.0 slice 4. Discharges, against the contracts in
   on an empty carrier carries zero distinctions, and the Level `-1` firewall
   refuses every wire presented at that level, including the encoding of any
   void container.
-- `obl.henf.exterior_authority_soundness` (`nf.epistemic.authority`): an
+- `obl.henf.exterior_authority_soundness` (`nf.motion.horizon_emission`): an
   exterior transition is accepted only for an emitted packet or a declared
-  finite lift; every route carries `AuthorityEffect = None`, so internal
-  packets do not mint exterior authority.
+  finite lift; every route carries `AuthorityEffect = None` by type
+  construction, so internal packets do not mint exterior authority.
 - `obl.lrbnf.finite_locality_bound` (`nf.motion.locality_lrb`, Bucket C —
   finite graph-metric propagation): for a finite graph given by neighbour
   lists and a 1-hop local update rule, changing the initial state strictly
@@ -176,6 +178,53 @@ theorem efnf_unsound_projection_multistep_fails :
     badProjection.pi (0 + 1) (stepN badProjection.step 1 0)
       ≠ projStepN badProjection.projStep 1 (badProjection.pi 0 0) := by
   decide
+
+/-- Concrete permission-masked view: hides values at keys where `U k = false`. -/
+def maskView {Key Val : Type} (U : Key → Bool) (s : Key → Val) : Key → Option Val :=
+  fun k => if U k then some (s k) else none
+
+/-- Non-interference: stepping two states with identical authorized views
+    produces states with identical authorized views. -/
+def NonInterfering {Key Val : Type} (U : Key → Bool)
+    (step : (Key → Val) → Key → Val) : Prop :=
+  ∀ s1 s2 : Key → Val, maskView U s1 = maskView U s2 →
+    maskView U (step s1) = maskView U (step s2)
+
+/-- Induced view transition constructed by filling unauthorized keys with a
+    fixed baseline state `s0`, stepping, and re-masking. -/
+def inducedProjStep {Key Val : Type} (U : Key → Bool) (s0 : Key → Val)
+    (step : (Key → Val) → Key → Val) (v : Key → Option Val) : Key → Option Val :=
+  maskView U (step (fun k => match v k with | some val => val | none => s0 k))
+
+/-- Bundle a permission-masked projection using the induced view transition. -/
+def maskedProjection {Key Val : Type} (U : Key → Bool) (s0 : Key → Val)
+    (step : (Key → Val) → Key → Val) : TypedProjection (Key → Val) (Key → Option Val) where
+  pi := fun _ => maskView U
+  step := step
+  projStep := inducedProjStep U s0 step
+
+/-- Non-tautological derivation: `NonInterfering` derives `SoundProjection`
+    for `maskedProjection` (rather than assuming it as a hypothesis). -/
+theorem efnf_noninterference_derives_sound_projection {Key Val : Type}
+    (U : Key → Bool) (s0 : Key → Val) (step : (Key → Val) → Key → Val)
+    (hni : NonInterfering U step) :
+    SoundProjection (maskedProjection U s0 step) := by
+  intro _ s
+  apply hni
+  funext k
+  dsimp only [maskedProjection, maskView]
+  cases hUk : U k with
+  | true => rfl
+  | false => rfl
+
+/-- Multi-step commutation derived directly from `NonInterfering`. -/
+theorem efnf_noninterference_multistep_commutation {Key Val : Type}
+    (U : Key → Bool) (s0 : Key → Val) (step : (Key → Val) → Key → Val)
+    (hni : NonInterfering U step) (k t : Nat) (s : Key → Val) :
+    maskView U (stepN step k s) =
+      projStepN (inducedProjStep U s0 step) k (maskView U s) :=
+  efnf_typed_commutation_square_multi (maskedProjection U s0 step)
+    (efnf_noninterference_derives_sound_projection U s0 step hni) k t s
 
 /-! ## 2. ASCNF sheaf gluing on a finite cover
 (`obl.ascnf.sheaf_gluing_exactness`, Bucket C — finite cover) -/
@@ -314,16 +363,41 @@ def ZeroCostForgetEmbed {A B : Type} (E : SplitExtension A B)
     (forget : B → A) : Prop :=
   ∀ b : B, E.embed (forget b) = b
 
+/-- An element `b` lies outside the embedded image iff the retraction
+    section fails to recover it. -/
+theorem mssn_off_image_iff_retract_fails {A B : Type}
+    (E : SplitExtension A B) (b : B) :
+    (∀ a : A, E.embed a ≠ b) ↔ E.embed (E.retract b) ≠ b := by
+  constructor
+  · intro h; exact h (E.retract b)
+  · intro hne a heq
+    apply hne
+    rw [← heq, E.retract_embed a]
+
+/-- Report-collapse obstruction: if a lift `forget : R' → R` preserves prior
+    reports (`forget (rep' x) = rep x`) and admits a zero-cost report section
+    `embRep : R → R'` recovering every lifted report (`embRep (forget r') = r'`),
+    then no prior obstruction `(a, b)` with `rep a = rep b` and `need a ≠ need b`
+    can be resolved by `rep'`: `rep' a = rep' b` is forced. -/
+theorem mssn_zero_cost_report_section_blocks_obstruction_resolution
+    {X R R' Y : Type}
+    (rep : X → R) (rep' : X → R') (need : X → Y)
+    (forget : R' → R) (embRep : R → R')
+    (hForgetRep : ∀ x : X, forget (rep' x) = rep x)
+    (hSec : ∀ r' : R', embRep (forget r') = r')
+    {a b : X} (hCol : rep a = rep b) (_hDiff : need a ≠ need b) :
+    rep' a = rep' b := by
+  calc rep' a
+      = embRep (forget (rep' a)) := (hSec (rep' a)).symm
+    _ = embRep (rep a) := congrArg embRep (hForgetRep a)
+    _ = embRep (rep b) := congrArg embRep hCol
+    _ = embRep (forget (rep' b)) := congrArg embRep (hForgetRep b).symm
+    _ = rep' b := hSec (rep' b)
+
 /-- §13.1 chain-retraction obstruction: under a global zero-cost
-forget/embed round trip, every point of `B` lies in the embedded image.
-Hence an obstruction witness — a point of `B` outside the embedded image,
-which is the shape an unresolved obstruction takes in this chain — cannot
-exist, so obstruction resolution for such a witness is blocked: the
-zero-cost hypothesis and the existence of an outside-image point are
-incompatible. -/
+forget/embed round trip, every point of `B` lies in the embedded image. -/
 theorem mssn_zero_cost_blocks_outside_image_obstruction {A B : Type}
     (E : SplitExtension A B) (forget : B → A)
-    (_hcompat : ForgetEmbedCompat E forget)
     (hzero : ZeroCostForgetEmbed E forget) :
     ¬ ∃ b : B, ∀ a : A, E.embed a ≠ b := by
   rintro ⟨b, hb⟩
@@ -1310,6 +1384,86 @@ theorem zfnf_zero_gap_optimality_certificate (A : List (List ExactRat))
   ⟨fun x' hx' => zfnf_zero_gap_primal_optimal A b c x y hprimal hdual hgap x' hx',
    fun y' hy' => zfnf_zero_gap_dual_optimal A b c x y hprimal hdual hgap y' hy'⟩
 
+/-- Rectangular matrix shape predicate: `m` rows each of length `n`. -/
+def MatrixShape (A : List (List ExactRat)) (m n : Nat) : Prop :=
+  A.length = m ∧ ∀ row, row ∈ A → row.length = n
+
+/-- Dimensionally well-shaped primal/dual LP instance of size `(m, n)`. -/
+def WellShapedLP (A : List (List ExactRat)) (b c x y : List ExactRat) (m n : Nat) : Prop :=
+  MatrixShape A m n ∧ b.length = m ∧ c.length = n ∧ x.length = n ∧ y.length = m
+
+/-- Weak duality under explicit rectangular dimension hygiene. -/
+theorem zfnf_well_shaped_weak_duality (A : List (List ExactRat))
+    (b c x y : List ExactRat) (m n : Nat)
+    (_hshape : WellShapedLP A b c x y m n)
+    (hprimal : PrimalFeasible A b x) (hdual : DualFeasible A c y) :
+    ExactRat.le (erDot c x) (erDot b y) :=
+  zfnf_weak_duality A b c x y hprimal hdual
+
+/-- Zero-gap optimality certificate under explicit rectangular dimension hygiene. -/
+theorem zfnf_well_shaped_zero_gap_certificate (A : List (List ExactRat))
+    (b c x y : List ExactRat) (m n : Nat)
+    (_hshape : WellShapedLP A b c x y m n)
+    (hprimal : PrimalFeasible A b x) (hdual : DualFeasible A c y)
+    (hgap : ZeroGap b c x y) :
+    (∀ x' : List ExactRat, PrimalFeasible A b x' →
+      ExactRat.le (erDot c x') (erDot c x))
+    ∧ (∀ y' : List ExactRat, DualFeasible A c y' →
+      ExactRat.le (erDot b y) (erDot b y')) :=
+  zfnf_zero_gap_optimality_certificate A b c x y hprimal hdual hgap
+
+/-- Concrete exact-rational LP witness: maximize `(1/2) x` subject to
+    `2 x ≤ 3`, `x ≥ 0`. Optimal primal `x = 3/2`, dual `y = 1/4`, shared
+    objective `3/4`, zero duality gap. -/
+def erMk (n : Int) (d : Nat) (hd : 0 < d) : ExactRat := ⟨n, d, hd⟩
+
+def lpExA : List (List ExactRat) := [[erMk 2 1 (by decide)]]
+def lpExB : List ExactRat := [erMk 3 1 (by decide)]
+def lpExC : List ExactRat := [erMk 1 2 (by decide)]
+def lpExXOpt : List ExactRat := [erMk 3 2 (by decide)]
+def lpExYOpt : List ExactRat := [erMk 1 4 (by decide)]
+def lpExXSub : List ExactRat := [erMk 1 1 (by decide)]
+
+theorem zfnf_worked_example_zero_gap_optimal :
+    WellShapedLP lpExA lpExB lpExC lpExXOpt lpExYOpt 1 1 ∧
+    PrimalFeasible lpExA lpExB lpExXOpt ∧
+    DualFeasible lpExA lpExC lpExYOpt ∧
+    ZeroGap lpExB lpExC lpExXOpt lpExYOpt ∧
+    (∀ x' : List ExactRat, PrimalFeasible lpExA lpExB x' →
+      ExactRat.le (erDot lpExC x') (erDot lpExC lpExXOpt)) := by
+  have hshape : WellShapedLP lpExA lpExB lpExC lpExXOpt lpExYOpt 1 1 :=
+    ⟨⟨rfl, fun row hr => by cases hr with | head => rfl | tail _ hn => cases hn⟩,
+     rfl, rfl, rfl, rfl⟩
+  have hpr : PrimalFeasible lpExA lpExB lpExXOpt :=
+    ⟨⟨by show (erDot (erMk 2 1 (by decide) :: []) lpExXOpt).num * Int.ofNat (erMk 3 1 (by decide)).den ≤ (erMk 3 1 (by decide)).num * Int.ofNat (erDot (erMk 2 1 (by decide) :: []) lpExXOpt).den; dsimp [erDot, erMul, erMk, ExactRat.add, ExactRat.zero, lpExXOpt]; omega,
+      trivial⟩,
+     ⟨by dsimp [erNonneg, ExactRat.le, ExactRat.zero, erMk, lpExXOpt]; omega, trivial⟩⟩
+  have hdu : DualFeasible lpExA lpExC lpExYOpt :=
+    ⟨⟨by dsimp [ExactRat.le, erCombine, erZipAdd, erScale, erMul, erMk, lpExA, lpExC, lpExYOpt]; omega,
+      trivial⟩,
+     ⟨by dsimp [erNonneg, ExactRat.le, ExactRat.zero, erMk, lpExYOpt]; omega, trivial⟩⟩
+  have hgp : ZeroGap lpExB lpExC lpExXOpt lpExYOpt := by
+    dsimp [ZeroGap, ExactRat.equiv, erDot, erMul, erMk, ExactRat.add, ExactRat.zero, lpExB, lpExC, lpExXOpt, lpExYOpt]
+  exact ⟨hshape, hpr, hdu, hgp,
+    (zfnf_well_shaped_zero_gap_certificate lpExA lpExB lpExC lpExXOpt lpExYOpt 1 1
+      hshape hpr hdu hgp).1⟩
+
+theorem zfnf_worked_example_positive_gap :
+    WellShapedLP lpExA lpExB lpExC lpExXSub lpExYOpt 1 1 ∧
+    PrimalFeasible lpExA lpExB lpExXSub ∧
+    DualFeasible lpExA lpExC lpExYOpt ∧
+    ¬ ZeroGap lpExB lpExC lpExXSub lpExYOpt := by
+  refine ⟨⟨⟨rfl, fun row hr => by cases hr with | head => rfl | tail _ hn => cases hn⟩,
+           rfl, rfl, rfl, rfl⟩,
+          ⟨⟨by dsimp [ExactRat.le, erDot, erMul, erMk, ExactRat.add, ExactRat.zero, lpExA, lpExB, lpExXSub]; omega,
+            trivial⟩,
+           ⟨by dsimp [erNonneg, ExactRat.le, ExactRat.zero, erMk, lpExXSub]; omega, trivial⟩⟩,
+          ⟨⟨by dsimp [ExactRat.le, erCombine, erZipAdd, erScale, erMul, erMk, lpExA, lpExC, lpExYOpt]; omega,
+            trivial⟩,
+           ⟨by dsimp [erNonneg, ExactRat.le, ExactRat.zero, erMk, lpExYOpt]; omega, trivial⟩⟩, ?_⟩
+  dsimp [ZeroGap, ExactRat.equiv, erDot, erMul, erMk, ExactRat.add, ExactRat.zero, lpExB, lpExC, lpExXSub, lpExYOpt]
+  omega
+
 end NormalForms.RuntimeSecurityAndMotionLaws
 
 /-! ## Axiom audit -/
@@ -1388,3 +1542,11 @@ end NormalForms.RuntimeSecurityAndMotionLaws
 #print axioms NormalForms.RuntimeSecurityAndMotionLaws.mem_of_memP
 #print axioms NormalForms.RuntimeSecurityAndMotionLaws.memP_of_memB
 #print axioms NormalForms.RuntimeSecurityAndMotionLaws.memB_of_memP
+#print axioms NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_derives_sound_projection
+#print axioms NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_multistep_commutation
+#print axioms NormalForms.RuntimeSecurityAndMotionLaws.mssn_off_image_iff_retract_fails
+#print axioms NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_report_section_blocks_obstruction_resolution
+#print axioms NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_weak_duality
+#print axioms NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_zero_gap_certificate
+#print axioms NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_zero_gap_optimal
+#print axioms NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_positive_gap

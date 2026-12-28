@@ -428,5 +428,15 @@ theorem euler_poincare_two_simplex :
 #print axioms tsnf_boundary_squared_eval_zero
 #print axioms euler_poincare
 #print axioms euler_poincare_two_simplex
+#print axioms evalChain_append
+#print axioms evalChain_map_scale
+#print axioms evalChain_map_cons
+#print axioms evalChain_map_negCons
+#print axioms evalChain_chainBoundary_cons
+#print axioms evalChain_chainBoundary_map_negCons
+#print axioms altSum_congr
+#print axioms altSum_add
+#print axioms altSum_sub
+#print axioms altSum_bShift
 
 end NormalForms.SimplicialBoundaryHomology
