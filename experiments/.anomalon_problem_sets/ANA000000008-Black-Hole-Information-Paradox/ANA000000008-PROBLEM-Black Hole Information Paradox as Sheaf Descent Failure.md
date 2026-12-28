@@ -21,99 +21,187 @@ references:
 
 # The Problem: Black Hole Information Paradox as Sheaf Descent Failure
 
-## Prime Directive for Anomalon
+> **Repair note (2026-12-27).** This problem statement was corrected
+> in place after a forensic audit found a type error at its central
+> object and several false equivalences (see
+> `ANA000000008-REPAIR-NOTE-2026-12-27.md` for the full audit,
+> per-claim verdicts, and the claim-status table). The original Prime
+> Directive claimed `H^1(C, Q)` *is* the information deficit and that
+> unitarity is *equivalent* to `H^1 = 0`. Both claims are false as
+> stated and have been replaced below. **This is not yet a solution
+> to ANA000000008; it is a promising analogy with a type error at the
+> central object, now repaired into a well-typed research problem.**
+> The local-to-global obstruction intuition survives; the
+> identifications do not.
 
-> Model a black hole spacetime as a causal set C with a horizon partition
-> into exterior E and interior I. Assign a quantum presheaf Q over C.
-> The information paradox is the failure of Q to satisfy the descent
-> (gluing) condition across the horizon. H^1(C, Q) is the information
-> deficit. Unitarity is equivalent to H^1 = 0.
+## Prime Directive for Anomalon (corrected)
+
+> Model a black hole spacetime as a causal set `C` with an adjoined
+> future boundary `∂⁺C` and a horizon **cut** `H = ∂J⁻(∂⁺C)`.
+> Put a sheaf of local observable algebras on a declared site over
+> `C`, and define entropy from states on those algebras — separately
+> from any cohomology. The open question is whether, **for a
+> specified holographic code, cover, and coefficient sheaf**, failure
+> of complementary recovery corresponds to a nonzero Čech class in
+> `H¹(𝒰, ℱ) = ker δ¹ / im δ⁰`. That correspondence is a
+> **conjecture**, not a definition and not a theorem.
 
 ### The Core Question
 
-Given a causal set C partitioned by a horizon into exterior E and
-interior I, with quantum presheaf Q: Caus(C)^op -> Hilb:
+Given a causal set `C`, a horizon cut `H` (Layer 1), an
+observable-algebra sheaf `𝒜` (Layer 2), and an abelian coefficient
+sheaf `ℱ` on a declared cover `𝒰`:
 
-1. **When does H^1(C, Q) > 0?** (= information paradox = descent failure)
-2. **How does H^1 evolve during evaporation?** (= Page curve)
-3. **Under what conditions is H^1 = 0 restored?** (= unitarity = resolution)
+1. **When is `H¹(𝒰, ℱ) ≠ 0`?** (a gluing obstruction for `ℱ` —
+   not, by itself, an information deficit)
+2. **How does the radiation entropy `S_rad(t)` evolve during
+   evaporation?** (= the Page curve — an entropy statement, defined
+   in Layer 4, not a cohomology statement)
+3. **Under what model-specific conditions, if any, does a nonzero
+   `H¹` class obstruct recovery of the global state from local
+   data?** (= the cohomology–information conjecture)
 
 ## Layers
 
 ### Layer 1: Black Hole as Causal Set
 
-A black hole spacetime is a causal set (C, <=) with distinguished regions:
+A black hole spacetime is a causal set `(C, ≤)` with adjoined future
+boundary nodes `∂⁺C`. Define
 
-- **Exterior E**: Events outside the horizon, causally connected to
-  future infinity (i+). An observer at infinity can receive signals from E.
-- **Interior I**: Events inside the horizon. No future-directed causal
-  curve reaches i+. Once inside, all futures hit the singularity.
-- **Horizon H**: The boundary. Events on H are the last surface from
-  which outgoing light rays barely escape.
-- **Singularity S**: The future boundary of I. All interior causal
-  chains terminate here.
+- `J⁻(∂⁺C) = {x ∈ C : ∃ y ∈ ∂⁺C, x ≤ y}` — events that can signal
+  future infinity.
+- **Horizon `H = ∂J⁻(∂⁺C)`**: a boundary/cut, **not** an arbitrary
+  subset of events. A finite causal set without an adjoined `∂⁺C`
+  (or an externally declared cut) has no intrinsic event horizon.
+- **Exterior `E = J⁻(∂⁺C) ∖ H`**.
+- **Interior `I = C ∖ J⁻(∂⁺C)`**.
+- **Singularity `S`**: the future boundary of `I`, if the model
+  declares one.
 
-Key structural constraint: causal links go E -> I (infalling matter)
-but NEVER I -> E (nothing escapes). The horizon is a one-way membrane.
+Key structural constraint: there is no directed causal chain from
+`I` to `E`. (The original blanket statement "late exterior events
+are spacelike-separated from interior events" is **deleted**:
+infalling exterior events can be causally before interior events;
+the correct condition is the local one — no causal chain `I → E`.)
 
-### Layer 2: Quantum Presheaf over Black Hole
+Evaporation is a **time-indexed family `(C_t, H_t)`** (or one causal
+set with a time function and a prescribed cut `H_t`). Events do not
+move from interior to exterior; the original text's picture of
+events shifting regions is **deleted**.
 
-Q: Caus(C)^op -> Hilb assigns a finite-dimensional Hilbert space Q(x)
-to each event x, with restriction maps (partial traces) for causal links.
+### Layer 2: Observable Sheaf over the Black Hole (corrected)
 
-- Exterior events: states accessible to distant observer
-- Interior events: states behind the horizon
-- Horizon events: entangled across the boundary
+The original `Q: Caus(C)^op -> Hilb` is **ill-typed for the use
+made of it**: a poset is not a site, `Hilb` is not an abelian
+category, and a partial trace is not a map between Hilbert spaces.
+Replace it by:
 
-The information content at event x is the von Neumann entropy:
-S(rho_x) = -Tr(rho_x log rho_x)
+- A sheaf of local observable algebras
+  `𝒜 : Open(C)^op -> Alg`, restriction maps being algebra
+  homomorphisms for `U ⊆ V`. In finite dimension,
+  `𝒜(U) = End(H_U)`.
+- A global state is a positive normalized functional on `𝒜(C)`,
+  in finite dimension a density operator `ρ` on `H_C`. The local
+  state is `ρ_U = Tr_{U^c} ρ`, defined **only after** a tensor
+  factorization `H_C = H_U ⊗ H_{U^c}` has been declared. Partial
+  traces act on density operators / operator spaces, never on
+  Hilbert-space vectors.
+- Cohomology is taken only for an **abelian coefficient sheaf**
+  `ℱ` (e.g. a sheaf of complex vector spaces) on a **declared
+  cover** `𝒰`, with
+  `H¹(𝒰, ℱ) = ker δ¹ / im δ⁰`. `dim H¹` is an integer counting
+  gluing obstructions for `ℱ`. It is not an entropy.
 
-### Layer 3: Descent Failure = Information Paradox
+The information content at a region `U` is the von Neumann entropy
+of the local state:
 
-A sheaf satisfies **descent**: local sections that agree on overlaps
-glue uniquely to a global section. For the quantum presheaf:
+S(ρ_U) = -Tr(ρ_U log ρ_U)
 
-- Local sections on E describe the exterior quantum state
-- Local sections on I describe the interior quantum state
-- Descent requires: knowing the state on E and I separately, plus
-  the restriction maps, uniquely determines the global state on C
+defined separately from, and not identified with, `dim H¹`.
 
-**Hawking's result (1975)**: The radiation emitted by the black hole
-is thermal. A thermal state on E is maximally mixed -- it carries
-no information about what fell in. The restriction map from C to E
-loses information. H^1(C, Q) != 0.
+### Layer 3: Descent, Entanglement, and What the Paradox Is
 
-**The paradox**: If a pure state |psi> falls into the BH, the exterior
-radiation is mixed (entropy > 0), violating unitarity (pure -> mixed).
-This is a **descent failure**: the global pure state cannot be recovered
-from the local sections on E and I because the horizon severs the
-gluing conditions.
+A sheaf satisfies **descent for observables**: local operators that
+agree on overlaps glue. States do **not** satisfy descent from
+their marginals, and this failure is ordinary entanglement, not a
+black-hole-specific obstruction:
 
-### Layer 4: Page Curve as Cohomological Evolution
+- **Bell non-identification (proved, finite-checked).**
+  `|Φ⁺⟩` and `|Φ⁻⟩` have identical marginals `ρ_E = ρ_I = I/2`
+  and are different global states. So "local sections on `E` and
+  `I` plus restriction maps uniquely determine the global state"
+  (original Layer 3) is **false**, with no horizon anywhere.
+- Descent is therefore formulated for local observables; a global
+  state is a functional on the global algebra, and non-uniqueness
+  of extensions/purifications is expected.
 
-Don Page (1993) showed that if black hole evaporation IS unitary,
-the entanglement entropy of the radiation must follow a specific curve:
+**Hawking's result (1975), corrected**: the radiation is
+approximately **thermal**, mode by mode with greybody factors.
+Thermal does **not** mean maximally mixed: for a qubit with
+`H = ωσ_z`, `ρ_β = diag(e^{-βω}, e^{βω}) / (2 cosh βω)`, which
+equals `I/2` only at `β = 0`. (Original text: "a thermal state on
+E is maximally mixed" — **deleted as false**.)
 
-- **Before Page time t_P**: S_rad increases (radiation is thermal,
-  H^1 grows, information trapped behind horizon)
-- **At Page time**: S_rad = S_BH / 2 (half Bekenstein-Hawking entropy,
-  H^1 peaks, maximum information deficit)
-- **After Page time**: S_rad decreases (radiation begins encoding
-  interior information, H^1 decreases, descent partially restored)
-- **At complete evaporation**: S_rad = 0 (all information in radiation,
-  H^1 = 0, unitarity restored)
+**The paradox, corrected**: a pure global state evolving unitarily
+routinely has mixed *reduced* states (Bell state under the identity
+evolution: global pure, each marginal `I/2`). "Pure → mixed
+violates unitarity" (original text) is **deleted as false**.
+Unitarity is a property of the *global* evolution. The paradox is
+whether the final global state of radiation + remnant is pure and
+whether the initial state is recoverable from the radiation — not
+whether some subsystem is mixed.
 
-In our formalism: I(t) = H^1(C_t, Q_t) IS the Page curve.
+### Layer 4: Page Curve as Entanglement Entropy (corrected)
 
-### Layer 5: Discriminator Tests
+Don Page (1993) showed that if black hole evaporation is unitary,
+the entanglement entropy of the radiation follows a specific curve:
 
-1. **Eternal BH** (no evaporation): H^1 > 0 forever. Information
-   paradox is permanent. Descent never restored.
-2. **Evaporating BH** (Hawking radiation): H^1 follows Page curve.
-   Descent restored at complete evaporation. Unitarity preserved.
-3. **No-horizon spacetime** (flat/deSitter): H^1 = 0 trivially.
-   No paradox because no horizon.
-4. **Remnant scenario**: H^1 -> small constant > 0. Some information
-   permanently trapped in a Planck-scale remnant.
-5. **Firewall scenario** (AMPS): H^1 has a discontinuity at horizon.
-   The smooth descent failure is replaced by a sharp tear.
+- **Before Page time `t_P`**: `S_rad` increases.
+- **At Page time**: `S_rad` reaches its **maximum**. For a pure
+  total bipartition the fine-grained entropies obey
+  `S_rad(t) = S_BH(t)` at **all** times, where `S_BH(t)` is the
+  remaining black hole's fine-grained entropy. The original
+  "`S_rad = S_BH / 2` at Page time" is **deleted**: "half" is an
+  approximate statement about the maximum relative to the
+  **initial** Bekenstein–Hawking entropy `S_BH(0)`, not a
+  definition, and it conflated `S_BH(t)` with `S_BH(0)`.
+- **After Page time**: `S_rad` decreases.
+- **At complete evaporation** (if unitary and no remnant):
+  `S_rad = 0` for the total radiation state.
+
+The original identity "`I(t) = H¹(C_t, Q_t)` IS the Page curve" is
+**deleted**. The Page curve is an entanglement statement about pure
+bipartite states under unitary evolution — a Page-like
+rise-then-fall curve occurs in a pure 3-qubit GHZ state with no
+horizon (finite-checked, Check E in the Python toy checks). Any
+relation between `dim H¹` for a specified sheaf/cover and
+`S_rad(t)` is the Layer-3 **conjecture**, to be proved per model.
+
+### Layer 5: Discriminator Tests (demoted to hypotheses)
+
+The original table asserted an "expected `H¹`" per scenario. Those
+entries are **not theorems**: `H¹` depends on the site, cover, and
+sheaf, and a zero or flabby sheaf has vanishing higher cohomology
+regardless of any horizon. The scenarios survive only as distinct
+**model hypotheses**, each requiring its own specified
+`(C_t, H_t, 𝒜, ℱ, 𝒰)` before anything can be computed:
+
+1. **Eternal BH** (no evaporation): a hypothesis about a permanent
+   cut. No forced value of `H¹` (original: "`H¹ > 0` forever" —
+   deleted; the same causal set with a zero/flabby sheaf gives
+   `H¹ = 0`).
+2. **Evaporating BH**: `S_rad` follows the Page curve if evolution
+   is unitary. No identity between the Page curve and `H¹`.
+3. **No-horizon spacetime**: **not** "`H¹ = 0` trivially" (original
+   deleted). Counterexample: flat `T²`, no event horizon, constant
+   sheaf `ℂ`, `H¹(T², ℂ) ≅ ℂ² ≠ 0`. Vanishing requires a specified
+   sheaf/topology (e.g. constant sheaf on a contractible patch).
+4. **Remnant scenario**: a hypothesis that evaporation stops at a
+   Planck-scale remnant. No forced "small constant `H¹ > 0`"
+   (original deleted); a remnant can sit in a pure global state
+   entangled with the radiation.
+5. **Firewall scenario** (AMPS): a physical hypothesis about
+   high-energy quanta at the horizon. Nothing forces a
+   discontinuity (or "sharp tear"/"large spike") in any `H¹`
+   (original deleted); the same sheaf can be carried across the
+   layer.
