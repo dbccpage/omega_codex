@@ -7,12 +7,17 @@ import AnomalonV000.CertifiedLearning
 import AnomalonV000.OperadsAndAntibodies
 import AnomalonV000.StructuralRecognition
 import AnomalonV000.CompositionalGeneration
+import AnomalonV000.TreewidthGluing
+import AnomalonV000.InfiniteFixedPoints
+import AnomalonV000.BeliefSynthesis
+import AnomalonV000.SequentialTreg
+import AnomalonV000.CorpusTailAndChannel
 
 /-!
-# AnomalonV000 Axiom Audit
+# AnomalonV000 Axiom Audit (v0.2.0)
 
 Reports `#print axioms` for every principal theorem, executable correctness theorem,
-and finite countermodel across all nine modules of `AnomalonV000`.
+and finite countermodel across all fourteen modules of `AnomalonV000`.
 Expected: every declaration depends only on a subset of `{propext, Classical.choice, Quot.sound}`
 (or no axioms at all). Zero `sorryAx`, zero custom axioms.
 -/
@@ -175,3 +180,68 @@ Expected: every declaration depends only on a subset of `{propext, Classical.cho
 #print axioms AnomalonV000.CompositionalGeneration.f506_revision_can_shrink_coverage
 #print axioms AnomalonV000.CompositionalGeneration.succ_only_bound
 #print axioms AnomalonV000.CompositionalGeneration.cm32_succ_vs_double
+
+-- AnomalonV000.TreewidthGluing (GAP-06: bounded treewidth-k gluing)
+#print axioms AnomalonV000.TreewidthGluing.mem_subtreeVarList_iff
+#print axioms AnomalonV000.TreewidthGluing.arcConsistent_glueTD_valid
+#print axioms AnomalonV000.TreewidthGluing.edge_constraints_satisfied_of_allBagsValid
+#print axioms AnomalonV000.TreewidthGluing.c4_treewidth2_glues_valid
+#print axioms AnomalonV000.TreewidthGluing.k3_treewidth2_detects_unsat
+#print axioms AnomalonV000.TreewidthGluing.rip_violation_breaks_gluing
+
+-- AnomalonV000.InfiniteFixedPoints (GAP-02: Knaster–Tarski, Kleene, grounded inf)
+#print axioms AnomalonV000.InfiniteFixedPoints.lfpSet_is_fixed
+#print axioms AnomalonV000.InfiniteFixedPoints.lfpSet_least
+#print axioms AnomalonV000.InfiniteFixedPoints.lfpSet_mono_op
+#print axioms AnomalonV000.InfiniteFixedPoints.gfpSet_is_fixed
+#print axioms AnomalonV000.InfiniteFixedPoints.gfpSet_greatest
+#print axioms AnomalonV000.InfiniteFixedPoints.kleene_lfp_eq
+#print axioms AnomalonV000.InfiniteFixedPoints.finite_iter_never_stabilizes_nat
+#print axioms AnomalonV000.InfiniteFixedPoints.omega_iter_misses_transfinite_lfp
+#print axioms AnomalonV000.InfiniteFixedPoints.justStepInf_scottContinuous
+#print axioms AnomalonV000.InfiniteFixedPoints.groundedClosureInf_eq_lfp
+#print axioms AnomalonV000.InfiniteFixedPoints.groundedClosureInf_mono
+#print axioms AnomalonV000.InfiniteFixedPoints.groundedClosureInf_circular_excluded
+
+-- AnomalonV000.BeliefSynthesis (GAP-03: partial-observation belief-space synthesis)
+#print axioms AnomalonV000.BeliefSynthesis.decode_encode
+#print axioms AnomalonV000.BeliefSynthesis.encode_decode
+#print axioms AnomalonV000.BeliefSynthesis.beliefCpre_mono
+#print axioms AnomalonV000.BeliefSynthesis.beliefWinSure_iff_strategy
+#print axioms AnomalonV000.BeliefSynthesis.belief_winning_step_has_action
+#print axioms AnomalonV000.BeliefSynthesis.f358_blind_belief_loses
+#print axioms AnomalonV000.BeliefSynthesis.f358_probe_then_act_beats_memoryless
+
+-- AnomalonV000.SequentialTreg (GAP-04: sequential Treg & Alpha-Wealth bounds)
+#print axioms AnomalonV000.SequentialTreg.treg_protected_never_downgraded
+#print axioms AnomalonV000.SequentialTreg.treg_frozen_after_downgrade
+#print axioms AnomalonV000.SequentialTreg.treg_downgrade_monotone
+#print axioms AnomalonV000.SequentialTreg.treg_replay_dedup_invariant
+#print axioms AnomalonV000.SequentialTreg.treg_fp_le_total
+#print axioms AnomalonV000.SequentialTreg.treg_active_fdp_le_tau
+#print axioms AnomalonV000.SequentialTreg.overshoot_arith
+#print axioms AnomalonV000.SequentialTreg.treg_stopping_overshoot_bound
+#print axioms AnomalonV000.SequentialTreg.awStep_conservation
+#print axioms AnomalonV000.SequentialTreg.alpha_wealth_nonneg
+#print axioms AnomalonV000.SequentialTreg.alpha_wealth_fp_bound
+
+-- AnomalonV000.CorpusTailAndChannel (GAP-07 & GAP-08)
+#print axioms AnomalonV000.CorpusTailAndChannel.cm13_adaptive_beats_nonadaptive
+#print axioms AnomalonV000.CorpusTailAndChannel.f472_exponential_adaptive_separation
+#print axioms AnomalonV000.CorpusTailAndChannel.certificate_dominates_byzantine_majority
+#print axioms AnomalonV000.CorpusTailAndChannel.cm17_majority_fails_certificate_succeeds
+#print axioms AnomalonV000.CorpusTailAndChannel.cm16_scalar_score_collision
+#print axioms AnomalonV000.CorpusTailAndChannel.cm19_1_triangle_curl_no_global_potential
+#print axioms AnomalonV000.CorpusTailAndChannel.cm19_2_local_sound_misses_global
+#print axioms AnomalonV000.CorpusTailAndChannel.cm19_3_false_shared_premise
+#print axioms AnomalonV000.CorpusTailAndChannel.cm19_4_interface_mismatch
+#print axioms AnomalonV000.CorpusTailAndChannel.cm19_5_greedy_set_cover_suboptimal
+#print axioms AnomalonV000.CorpusTailAndChannel.cm19_6_fault_tolerant_needs_redundant_gate
+#print axioms AnomalonV000.CorpusTailAndChannel.cm02_nonmonotone_oscillates
+#print axioms AnomalonV000.CorpusTailAndChannel.cm11_simultaneous_redundant_removal_fails
+#print axioms AnomalonV000.CorpusTailAndChannel.cm15_unfair_schedule_stalls_and_incomplete
+#print axioms AnomalonV000.CorpusTailAndChannel.cm18_incomparable_minimal_extensions
+#print axioms AnomalonV000.CorpusTailAndChannel.cm20_nonunique_min_transcripts
+#print axioms AnomalonV000.CorpusTailAndChannel.f506_lawvere_omega_tower_misses_diagonal
+#print axioms AnomalonV000.CorpusTailAndChannel.cm27_parametric_breakeven_iff
+#print axioms AnomalonV000.CorpusTailAndChannel.cm27_stored_pilot_ratios
