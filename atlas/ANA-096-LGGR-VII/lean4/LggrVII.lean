@@ -1,22 +1,3 @@
-/-!
-# Local Green, Global Red VII: Positive-Extension Projection Residuals, Observer-Fiber Minimax Floors, and Witnessed Composition
-
-AuthorityEffect: None.
-
-Formalization of the core mathematical claims of LGGR Volume VII in Lean 4.35.0:
-1. Report-fiber decoder vs. collision dichotomy, deterministic postprocessing invariance,
-   verdict ceiling on colliding pairs, and Boolean evaluator defect partition.
-2. Signed step-history telescoping, local-step vs. cumulative-endpoint separation,
-   every-prefix vs. endpoint scope separation, and unsigned-report collision.
-3. Exact integer-scaled L1 primal/dual triangle repair optimality, filled vs. unfilled
-   cochain closure distinction, exactness of budget-drift differences, and repair reflection
-   under left-inverse chain retractions.
-4. Two-point observer-fiber scalar minimax lower bound and midpoint attainment,
-   constructive integer-scaled contextual-fraction vs. signed-extension negative-mass
-   packing identity, and exact separation/order-reversal certificate for the three-party
-   no-signalling behavior p_* against Q_{5/8}.
--/
-
 namespace LggrVII
 
 /-! ## Section 1: Report-Fiber Sufficiency, Postprocessing Invariance, and Verdict Ceiling -/

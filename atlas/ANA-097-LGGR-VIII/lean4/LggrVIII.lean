@@ -1,26 +1,3 @@
-/-!
-# Local Green, Global Red VIII: Online Streaming Discovery, Prefix Admissibility, and Runtime Gluing
-
-AuthorityEffect: None.
-
-Formalization of the core mathematical claims of LGGR Volume VIII in Lean 4.35.0:
-1. Online Report-Fiber Monotonicity, Postprocessing Invariance, and Verdict Ceilings:
-   - `collision_monotonicity` (Claim C-01)
-   - `postprocessing_preserves_streaming_collision` (Claim C-02)
-   - `streaming_verdict_ceiling` (Claim C-03)
-   - `streaming_evalDefect_partition` (Claim C-04)
-2. Streaming Signed Drift Telescoping, Prefix vs Endpoint Admissibility, and Monotonic Early Stopping:
-   - `streaming_chain_telescoping` (Claim C-05)
-   - `online_prefix_strictly_stronger_than_endpoint` (Claim C-06)
-   - `prefix_violation_monotonicity` (Claim C-07)
-   - `streaming_unsigned_report_collision` (Claim C-08)
-3. Streaming 1-Cochain Exactness, Incremental Cycle Closure Obstruction, and Runtime Gluing Certification:
-   - `open_chain_exactness` (Claim C-09)
-   - `incremental_cycle_closure_obstruction` (Claim C-10)
-   - `boundary_sufficient_gluing_certifies_lggg` (Claim C-11)
-   - `boundary_insufficiency_forces_defect` (Claim C-12)
--/
-
 namespace LggrVIII
 
 /-! ## Section 1: Streaming Report-Fiber Collisions, Postprocessing Invariance, and Defect Partition -/
