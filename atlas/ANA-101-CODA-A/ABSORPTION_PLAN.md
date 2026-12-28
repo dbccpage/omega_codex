@@ -38,14 +38,14 @@ Write r(x) = x − Cx for an additive endomorphism C, and π for the relevant qu
 
 **A-T6.** Use `quotient_class_eq_iff` and the difference form of `ImageRel`. Apply `quotientDescend` to the additive residual, then prove the right inverse and kernel law on representatives. Merely choosing a representative would leave the right inverse unchecked.
 
-**A-T7.** The [source quotient](lean4/A.lean#L232-L264) uses `Quot` on R(x − y). Its `Submodule` stores closure under zero, addition and negation. Present R by the inclusion i of its subtype into V, with a scoped group instance if needed. Prove both directions of `ImageRel i x y ↔ R (x − y)` and show f kills i. Apply the generic unary factor and uniqueness lemmas to this setoid with W in an independent universe. An arbitrary image presentation alone leaves the subgroup translation unproved. The Lean source quantifies over **all functions** competing with g. Scalar linearity remains a prose argument with rational matrix checks.
+**A-T7.** The [source quotient](lean4/A.lean#L232-L264) uses `Quot` on R(x − y). Its `Submodule` stores closure under zero, addition and negation. Present R by the inclusion i of its subtype into V, with a scoped group instance if needed. Use `ImageQuotient i` as V/R and `quotientProjection i` as π. Prove `π x = π y ↔ R (x − y)` via `quotient_class_eq_iff` and `ImageRel i x y ↔ R (x − y)`. For factorization, derive f(x) = f(y) from f(x − y) = 0 using `AddHom.map_sub`. Apply the generic unary factor and uniqueness lemmas to this setoid with W in an independent universe. An arbitrary image presentation alone leaves the subgroup translation unproved. The Lean source quantifies over **all functions** competing with g. Scalar linearity remains a prose argument with rational matrix checks.
 
 ## Evidence that stays with the companion
 
 | ID | Status and boundary |
 |---|---|
 | A-T8 | Retired commitment, **NOT A THEOREM**. Preserve the historical entry only. |
-| A-T9 | **PROSE PROOF / FINITE CHECKS**. In finite rational coordinate spaces with ℓ¹ cost, C² = C and im C = im d₀, the minimum of ‖x − d₀f‖₁ over all rational repairs f is positive iff r(x) ≠ 0. Replacing x by x − d₀f preserves both quantities. A-T6 supplies the class representative. See [§5.1](paper.md#L268-L308) and the [retention tests](code/tests/test_a_t9_retention.py). |
+| A-T9 | **PROSE PROOF / FINITE CHECKS**. In finite rational coordinate spaces with ℓ¹ cost, C² = C and im C = im d₀, the minimum of ‖x − d₀f‖₁ over all rational repairs f is positive iff r(x) ≠ 0. Replacing x by x − d₀f preserves the residual vector and the minimum distance. A-T6 supplies the class representative. See [§5.1](paper.md#L268-L308) and the [retention tests](code/tests/test_a_t9_retention.py). |
 | A-S1 | **INTERPRETIVE SCOPE FENCE**. [`CodaA.residual_not_auth`](lean4/D01D02Records.lean) separates local constructors. Residual data supply neither a decision nor provenance. |
 | COMP-01 | **PYTHON-TESTED INSTANCE**. [Exact rational procedures](code/coda_a_core.py) stay in ANA-101. |
 | COMP-02 | **PYTHON-TESTED INSTANCE**. The finite cochain classifier, complex checks and exact quotient solver stay with that code. |
