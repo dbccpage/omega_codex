@@ -47,17 +47,15 @@ lake target; until someone does that, this file is the honest form:
 one place, plainly labelled, no pretending to be a library.
 -/
 
-import Aleph.«0.0.2.5.6.Yardstick»
+import Aleph.«0.0.2.5.4.Yardstick»
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 import Aleph.«0.0.2.5.1.ApartFirst»
 import Aleph.«1.1.0.0.199.QuantumFork»
 import Aleph.«1.2.0.0.54.LocalDifference»
-import Aleph.«0.0.2.5.4.Reflective»
-import Aleph.«0.0.2.5.7.Rebuild»
-import Aleph.«0.0.2.5.2.ApartnessFibres»
+import Aleph.«0.0.2.5.3.Reflective»
+import Aleph.«0.0.2.5.5.Rebuild»
 import Contextuality.ContextualModels
 import Aleph.«1.1.0.0.200.HalfExchangeExtension»
-import Aleph.«0.0.2.5.8.OrientationPrice»
 
 /-! ## Yardstick — Aleph.«0.0.2.5.6.Yardstick»
     Namespace: `UnnamedStructure.C1.Mutants` -/

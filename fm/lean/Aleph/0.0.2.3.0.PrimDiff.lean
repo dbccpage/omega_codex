@@ -1,3 +1,5 @@
+import Aleph.«0.0.0.0.1.Relation»
+
 /-!
 # Aleph.«0.0.2.3.0.PrimDiff»
 
@@ -20,8 +22,11 @@ exist.  Self-contained: nothing here imports or assumes the regime model
 of the earlier development.
 
 Metatheory used (declared): types, functions, one binary relation symbol
-per structure, propositional logic, and finite case analysis.  No
-quotient machinery, no context spaces, no state.
+per structure, propositional logic, finite case analysis, plus `funext` and
+`propext` for the relation-equality classification theorems
+(`bool_irrefl_witness_classification`, `bool_irrefl_nonempty_classification`,
+`sym_D2rev_eq_S2`). Pointwise `↔` variants (`*_iff`) avoid both axioms.
+No quotient machinery, no context spaces, no state.
 
 Candidate glossary (paper: `paper/primitive_difference.md`):
 
@@ -36,9 +41,8 @@ Candidate glossary (paper: `paper/primitive_difference.md`):
 
 namespace PrimDiff
 
-/-- Irreflexivity: the weakest object-level fidelity commitment studied
-here. -/
-def Irrefl {α : Type} (r : α → α → Prop) : Prop := ∀ x, ¬ r x x
+/-- Irreflexivity (alias of `Aleph.Relation.Irrefl`). -/
+abbrev Irrefl {α : Type} (r : α → α → Prop) : Prop := Aleph.Relation.Irrefl r
 
 /-- Symmetrization of a relation. -/
 def Sym {α : Type} (r : α → α → Prop) : α → α → Prop :=
@@ -99,8 +103,8 @@ theorem no_witness_on_subsingleton {α : Type} [Subsingleton α]
     {r : α → α → Prop} (hi : Irrefl r) (a b : α) : ¬ r a b :=
   fun h => irrefl_witness_ne hi h (Subsingleton.elim a b)
 
-/-- The oriented two-element difference: one edge, one orientation. -/
-def D2 : Bool → Bool → Prop := fun x y => x = false ∧ y = true
+/-- The oriented two-element difference (alias of `Aleph.Relation.directed`). -/
+abbrev D2 : Bool → Bool → Prop := Aleph.Relation.directed
 
 /-- The reversed orientation. -/
 def D2rev : Bool → Bool → Prop := fun x y => x = true ∧ y = false
@@ -109,7 +113,7 @@ def D2rev : Bool → Bool → Prop := fun x y => x = true ∧ y = false
 def S2 : Bool → Bool → Prop := Sym D2
 
 instance (x y : Bool) : Decidable (D2 x y) := by
-  unfold D2; infer_instance
+  unfold D2 Aleph.Relation.directed; infer_instance
 
 instance (x y : Bool) : Decidable (D2rev x y) := by
   unfold D2rev; infer_instance
@@ -173,12 +177,10 @@ theorem witnessed_irrefl_on_every_larger_carrier (n : Nat) :
 
 /-! ## Collapse: pushforward, clash, and the fidelity dichotomy -/
 
-/-- Pushforward of a relation along a map (the collapsed structure's
-relation).  This is a construction on relations and functions only — no
-quotient machinery. -/
-def Push {α β : Type} (r : α → α → Prop) (c : α → β) :
+/-- Pushforward of a relation along a map (alias of `Aleph.Relation.Push`). -/
+abbrev Push {α β : Type} (r : α → α → Prop) (c : α → β) :
     β → β → Prop :=
-  fun x y => ∃ u v, r u v ∧ c u = x ∧ c v = y
+  Aleph.Relation.Push r c
 
 /-- A *collapse collision*: some asserted edge has both endpoints
 identified by the map.  Stated positively (an existence), in the same
@@ -276,29 +278,39 @@ theorem orientation_data_invisible_to_collapse :
     · intro _
       exact ⟨false, true, by decide, rfl⟩
 
-/-- Classification of the two-element witnessed irreflexive relations:
-with a decidable relation on `Bool` that is irreflexive and asserts the
-designated pair, the relation is exactly `D2` or exactly `S2`. -/
-theorem bool_irrefl_witness_classification (r : Bool → Bool → Prop)
+/-- Pointwise `↔` classification of two-element witnessed irreflexive relations
+(avoids `funext` and `propext`). -/
+theorem bool_irrefl_witness_classification_iff (r : Bool → Bool → Prop)
     [inst : ∀ x y, Decidable (r x y)] (hi : Irrefl r)
-    (hw : r false true) : r = D2 ∨ r = S2 := by
+    (hw : r false true) :
+    (∀ x y, r x y ↔ D2 x y) ∨ (∀ x y, r x y ↔ S2 x y) := by
   by_cases hrev : r true false
   · right
-    funext x y
-    apply propext
+    intro x y
     cases x <;> cases y
     · exact ⟨fun h => absurd h (hi false), fun h => absurd h (by decide)⟩
     · exact ⟨fun _ => Or.inl (by decide), fun _ => hw⟩
     · exact ⟨fun _ => Or.inr (by decide), fun _ => hrev⟩
     · exact ⟨fun h => absurd h (hi true), fun h => absurd h (by decide)⟩
   · left
-    funext x y
-    apply propext
+    intro x y
     cases x <;> cases y
     · exact ⟨fun h => absurd h (hi false), fun h => absurd h (by decide)⟩
     · exact ⟨fun _ => by decide, fun _ => hw⟩
     · exact ⟨fun h => absurd h hrev, fun h => absurd h (by decide)⟩
     · exact ⟨fun h => absurd h (hi true), fun h => absurd h (by decide)⟩
+
+/-- Classification of the two-element witnessed irreflexive relations:
+with a decidable relation on `Bool` that is irreflexive and asserts the
+designated pair, the relation is exactly `D2` or exactly `S2`.
+(Uses `funext` and `propext`; see `bool_irrefl_witness_classification_iff` for
+the axiom-free pointwise form.) -/
+theorem bool_irrefl_witness_classification (r : Bool → Bool → Prop)
+    [inst : ∀ x y, Decidable (r x y)] (hi : Irrefl r)
+    (hw : r false true) : r = D2 ∨ r = S2 := by
+  rcases bool_irrefl_witness_classification_iff r hi hw with h | h
+  · left; funext x y; exact propext (h x y)
+  · right; funext x y; exact propext (h x y)
 
 /-- The two minimum realizations are not pointed-isomorphic: no
 point-preserving map carries the oriented edge onto the symmetric pair. -/
@@ -325,29 +337,39 @@ theorem D2_S2_collapse_equiv {β : Type} (c : Bool → β) :
 
 /-! ## Classifiers under the endpoint swap -/
 
-/-- With trivial action on the Boolean output, invariance under exchanging
-the two inputs forces the classifier to agree at both inputs. For an output
-that also swaps, the identity is equivariant and separates the inputs
-(`OmegaCodex.PrimitiveDifference.nontrivial_output_action`). -/
-theorem symmetric_no_equivariant_classifier :
+/-- With trivial action on the Boolean output, *invariance* under exchanging
+the two inputs forces the classifier to agree at both inputs. (Correct name
+for `symmetric_no_equivariant_classifier`; for an output that also swaps, the
+identity is equivariant and separates the inputs.) -/
+theorem symmetric_no_invariant_classifier :
     ∀ f : Bool → Bool, (∀ x, f (Bool.not x) = f x) → f false = f true := by
   intro f h
   have := h false
   simpa using this.symm
 
+/-- Compatibility alias for `symmetric_no_invariant_classifier` (tests
+invariance, not equivariance). -/
+abbrev symmetric_no_equivariant_classifier := symmetric_no_invariant_classifier
+
 /-- The swap really is an automorphism of the symmetric structure. -/
 theorem swap_is_S2_automorphism :
     ∀ x y, S2 x y ↔ S2 (Bool.not x) (Bool.not y) := by decide
 
-/-- The oriented two-element difference is rigid: any endomap preserving
-and reflecting the oriented edge fixes both endpoints. -/
-theorem oriented_rigid (f : Bool → Bool)
-    (hiff : ∀ x y, D2 x y ↔ D2 (f x) (f y)) : ∀ x, f x = x := by
-  have h := (hiff false true).mp (by decide)
+/-- Oriented rigidity using preservation only (reflection `←` is not needed). -/
+theorem oriented_rigid_of_preserves (f : Bool → Bool)
+    (hp : ∀ x y, D2 x y → D2 (f x) (f y)) : ∀ x, f x = x := by
+  have h := hp false true (by decide)
   intro x
   cases x with
   | false => exact h.1
   | true => exact h.2
+
+/-- The oriented two-element difference is rigid: any endomap preserving
+and reflecting the oriented edge fixes both endpoints (delegates to
+`oriented_rigid_of_preserves`). -/
+theorem oriented_rigid (f : Bool → Bool)
+    (hiff : ∀ x y, D2 x y ↔ D2 (f x) (f y)) : ∀ x, f x = x :=
+  oriented_rigid_of_preserves f (fun x y h => (hiff x y).mp h)
 
 /-- The oriented structure carries a separating classifier compatible with
 the oriented edge in both directions. The identity supplies the example. -/
@@ -385,11 +407,15 @@ theorem swap_twice_restores_D2rev :
 /-- `S2` is definitionally the symmetrization of `D2`. -/
 theorem sym_D2_eq_S2 : S2 = Sym D2 := rfl
 
-/-- The reverse orientation has the same symmetrization. -/
+/-- Pointwise `↔` version of `sym_D2rev_eq_S2` (avoids `funext` and `propext`). -/
+theorem sym_D2rev_iff_S2 : ∀ x y, Sym D2rev x y ↔ S2 x y := by
+  intro x y
+  cases x <;> cases y <;> simp [Sym, D2rev, S2, D2, Aleph.Relation.directed]
+
+/-- The reverse orientation has the same symmetrization (uses `funext`/`propext`). -/
 theorem sym_D2rev_eq_S2 : Sym D2rev = S2 := by
   funext x y
-  apply propext
-  cases x <;> cases y <;> simp [Sym, D2rev, S2, D2]
+  exact propext (sym_D2rev_iff_S2 x y)
 
 /-- The same involution is an automorphism of `S2` and not of `D2`. -/
 theorem swap_auto_of_S2_not_of_D2 :
@@ -401,26 +427,22 @@ theorem swap_auto_of_S2_not_of_D2 :
     have hx := (h false true).mp (by decide)
     exact absurd hx (by decide)
 
-/-- Unpointed census: every inhabited irreflexive relation on the
-two-element carrier is `D2`, `D2rev`, or `S2`.  The pointed census
-`bool_irrefl_witness_classification` excludes `D2rev` by fixing the
-designated pair. -/
-theorem bool_irrefl_nonempty_classification (r : Bool → Bool → Prop)
+/-- Pointwise `↔` unpointed census (avoids `funext` and `propext`). -/
+theorem bool_irrefl_nonempty_classification_iff (r : Bool → Bool → Prop)
     [inst : ∀ x y, Decidable (r x y)] (hi : Irrefl r)
-    (hne : ∃ x y, r x y) : r = D2 ∨ r = D2rev ∨ r = S2 := by
+    (hne : ∃ x y, r x y) :
+    (∀ x y, r x y ↔ D2 x y) ∨ (∀ x y, r x y ↔ D2rev x y) ∨ (∀ x y, r x y ↔ S2 x y) := by
   by_cases hft : r false true
   · by_cases htf : r true false
     · right; right
-      funext x y
-      apply propext
+      intro x y
       cases x <;> cases y
       · exact ⟨fun h => absurd h (hi false), fun h => absurd h (by decide)⟩
       · exact ⟨fun _ => Or.inl (by decide), fun _ => hft⟩
       · exact ⟨fun _ => Or.inr (by decide), fun _ => htf⟩
       · exact ⟨fun h => absurd h (hi true), fun h => absurd h (by decide)⟩
     · left
-      funext x y
-      apply propext
+      intro x y
       cases x <;> cases y
       · exact ⟨fun h => absurd h (hi false), fun h => absurd h (by decide)⟩
       · exact ⟨fun _ => by decide, fun _ => hft⟩
@@ -434,13 +456,23 @@ theorem bool_irrefl_nonempty_classification (r : Bool → Bool → Prop)
       · exact hr
       · exact absurd hr (hi true)
     right; left
-    funext x y
-    apply propext
+    intro x y
     cases x <;> cases y
     · exact ⟨fun h => absurd h (hi false), fun h => absurd h (by decide)⟩
     · exact ⟨fun h => absurd h hft, fun h => absurd h (by decide)⟩
     · exact ⟨fun _ => by decide, fun _ => htf⟩
     · exact ⟨fun h => absurd h (hi true), fun h => absurd h (by decide)⟩
+
+/-- Unpointed census: every inhabited irreflexive relation on the
+two-element carrier is `D2`, `D2rev`, or `S2`. (Uses `funext` and `propext`;
+see `bool_irrefl_nonempty_classification_iff` for the axiom-free form.) -/
+theorem bool_irrefl_nonempty_classification (r : Bool → Bool → Prop)
+    [inst : ∀ x y, Decidable (r x y)] (hi : Irrefl r)
+    (hne : ∃ x y, r x y) : r = D2 ∨ r = D2rev ∨ r = S2 := by
+  rcases bool_irrefl_nonempty_classification_iff r hi hne with h | h | h
+  · left; funext x y; exact propext (h x y)
+  · right; left; funext x y; exact propext (h x y)
+  · right; right; funext x y; exact propext (h x y)
 
 /-! ## A2: witnessed non-identification and multiplicity -/
 
@@ -559,5 +591,19 @@ down. -/
 theorem merger_erases {α : Type} {F : (α → α) → Prop} {v : α}
     (hF : F (fun _ => v)) (a b : α) : ¬ Irred F a b :=
   fun h => h _ (Clos.base hF) rfl
+
+#print axioms irrefl_witness_ne
+#print axioms D2_initial_pointed
+#print axioms bool_irrefl_witness_classification_iff
+#print axioms bool_irrefl_witness_classification
+#print axioms bool_irrefl_nonempty_classification_iff
+#print axioms bool_irrefl_nonempty_classification
+#print axioms sym_D2rev_iff_S2
+#print axioms sym_D2rev_eq_S2
+#print axioms symmetric_no_invariant_classifier
+#print axioms oriented_rigid_of_preserves
+#print axioms oriented_rigid
+#print axioms irred_empty_iff_ne
+#print axioms merger_erases
 
 end PrimDiff

@@ -1,3 +1,5 @@
+import Aleph.«0.0.0.0.1.Relation»
+
 /-!
 # Aleph.«0.0.2.3.2.DiffInterface»
 
@@ -43,33 +45,19 @@ variable {X X' R V : Type}
 `δ : X → X → R` with `Zero : R → Prop`.  The equivalence laws are
 *fields*: an observer is admitted only together with its proofs. -/
 
-structure DiffObs (X R : Type) where
-  delta : X → X → R
-  Zero : R → Prop
-  zero_refl : ∀ x, Zero (delta x x)
-  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)
-  zero_trans : ∀ {x y z},
-    Zero (delta x y) → Zero (delta y z) → Zero (delta x z)
+/-- Canonical difference observer (alias of `Aleph.Relation.DiffObs`). -/
+abbrev DiffObs (X R : Type) := Aleph.Relation.DiffObs X R
 
-/-- `ZeroRel x y` iff the observer's difference value is zero. -/
-def ZeroRel (O : DiffObs X R) (x y : X) : Prop := O.Zero (O.delta x y)
+/-- `ZeroRel x y` iff the observer's difference value is zero (alias of `Aleph.Relation.ZeroRel`). -/
+abbrev ZeroRel (O : DiffObs X R) (x y : X) : Prop := Aleph.Relation.ZeroRel O x y
 
 /-- The equivalence proof — established *before* any quotient below. -/
 theorem zeroRel_equivalence (O : DiffObs X R) :
     Equivalence (ZeroRel O) :=
-  ⟨fun x => O.zero_refl x, fun h => O.zero_symm h,
-   fun h1 h2 => O.zero_trans h1 h2⟩
+  Aleph.Relation.zeroRel_equivalence O
 
-/-- Kernel observers: the difference value of a view `v : X → V` is
-the ordered pair of views, zero exactly on view-equality.  The
-equivalence laws come for free — every concrete observer below is a
-kernel observer. -/
-def kernelObs (view : X → V) : DiffObs X (V × V) where
-  delta x y := (view x, view y)
-  Zero p := p.1 = p.2
-  zero_refl _ := rfl
-  zero_symm h := h.symm
-  zero_trans h1 h2 := h1.trans h2
+/-- Kernel observers (alias of `Aleph.Relation.kernelObs`). -/
+abbrev kernelObs (view : X → V) : DiffObs X (V × V) := Aleph.Relation.kernelObs view
 
 theorem kernel_zeroRel (view : X → V) (x y : X) :
     ZeroRel (kernelObs view) x y ↔ view x = view y := Iff.rfl
@@ -172,6 +160,17 @@ theorem bare_reflection_certifies_active_obstruction
   ⟨B.fresh_from_live_image _ B.parent_live,
    B.pair_retained, B.pair_zero, B.pair_guarded⟩
 
+/-- Preservation fields of `BareReflection` carry every old live active
+obstruction forward to the new stage. -/
+theorem bare_reflection_embeds_old_obstructions
+    {S : Stage X R} {S' : Stage X' R} (B : BareReflection S S')
+    {x y : X} (hx : S.live x) (hy : S.live y)
+    (hobs : ActiveObstruction S x y) :
+    ActiveObstruction S' (B.embed x) (B.embed y) :=
+  ⟨B.retained_embed x y hobs.1,
+   (B.zero_preserved x y hx hy).mp hobs.2.1,
+   B.guarded_embed x y hobs.2.2⟩
+
 /-! ## Observer refinement -/
 
 /-- `O₂` refines `O₁`: strictly fewer identifications are permitted —
@@ -237,6 +236,12 @@ theorem closure_kills_demanded {S : Stage X R} {G : StageMaps S}
     (C : ClosureStep S G) (x y : X) (hD : C.D x y) :
     ¬ ActiveObstruction C.apply x y :=
   fun ⟨_, hz, _⟩ => C.discharges x y hD (C.demand_offdiag x y hD) hz
+
+/-- Map saturation propagates discharge across the entire declared `StageMaps` orbit. -/
+theorem closure_discharges_orbit {S : Stage X R} {G : StageMaps S}
+    (C : ClosureStep S G) {g : X → X} (hg : g ∈ G.maps) {x y : X} (hD : C.D x y) :
+    ¬ ActiveObstruction C.apply (g x) (g y) :=
+  closure_kills_demanded C (g x) (g y) (C.map_saturated.2 g hg x y hD)
 
 /-- Closure creates no new active obstruction: activity after a step
 pulls back to activity before it.  Together with discharge, this is an
@@ -600,14 +605,41 @@ theorem tower_demand_characterized (n x y : Nat) :
 theorem tower_demand_bound (n : Nat) : (towerDemandList n).length = 2 :=
   rfl
 
-/-- The concrete driver: close if no active pair remains, else one
-same-carrier re-synchronization.  (This family never needs an
-extension — its result type has room at every horizon; the family that
-has no closed view in its declared grammar is below.) -/
+/-- The concrete driver: close if no active pair remains, else jump directly
+to the closed full horizon `(st.1, st.1 - 1)`. Note: `towerNext` does not
+invoke `towerClosure` step-by-step; it closes in at most one step
+(`tower_closes_in_one_step`). `towerClosure n` is connected at `(n + 2, n)` by
+`towerNext_step_sound`. -/
 def towerNext (st : Nat × Nat) :
     Option ((Nat × Nat) ⊕ ExtensionProposal Nat (Nat × Nat)) :=
   if activePairs st.1 st.2 = [] then none
   else some (.inl (st.1, st.1 - 1))
+
+theorem towerNext_step_sound (n : Nat) :
+    towerNext (n + 2, n) = some (.inl (n + 2, n + 1)) ∧
+      (towerClosure n).apply = mkStage (n + 2) (n + 1) := by
+  refine ⟨?_, rfl⟩
+  unfold towerNext
+  have hne : activePairs (n + 2) n ≠ [] := by
+    intro h
+    have hp := preclose_measure_pos n
+    simp [measureC, h] at hp
+  simp [hne]
+
+theorem tower_closes_in_one_step (s h : Nat) :
+    drive towerNext 2 (s, h) = .closed (s, h) ∨
+      drive towerNext 2 (s, h) = .closed (s, s - 1) := by
+  cases hap : activePairs s h with
+  | nil =>
+    left
+    simp [drive, towerNext, hap]
+  | cons a l =>
+    have hc : activePairs s (s - 1) = [] := by
+      have hm := closed_measure_zero s
+      unfold measureC at hm
+      exact List.eq_nil_of_length_eq_zero hm
+    right
+    simp [drive, towerNext, hap, hc]
 
 theorem towerNext_decrease (st st' : Nat × Nat)
     (h : towerNext st = some (.inl st')) :
@@ -665,7 +697,7 @@ theorem bool_grammar_obstruction (view : Nat → Bool) :
   · exact ⟨1, 2, by omega,
       ⟨by omega, by omega⟩, h, by omega, by omega, by omega⟩
 
-/-- No Boolean view in the declared grammar closes the family. -/
+/-- Compatibility alias for `bool_grammar_obstruction`. -/
 theorem no_bool_view_is_closed (view : Nat → Bool) :
     ∃ x y, x ≠ y ∧ ActiveObstruction (bStage view) x y :=
   bool_grammar_obstruction view
@@ -764,11 +796,37 @@ def repetitionStage : Stage Nat (Unit × Unit) where
   guarded := fun _ _ => False
   obs := kernelObs tokenOf
 
+/-- Guarded-vs-unguarded blindness separation: when `ZeroRel S.obs x y` holds
+on a distinct retained pair, enabling `guarded` turns it into an active
+obstruction while disabling `guarded` suppresses `ActiveObstruction` without
+making the observer less blind. (The five `cm_*` theorems below all use
+`guarded := False`, so their `¬ ActiveObstruction` conjunct follows directly
+from `no_guard_no_obstruction`; `cm_hash` and `cm_repetition` share the same
+constant `Unit` observer.) -/
+theorem observer_blind_despite_guard (S : Stage X R) (x y : X)
+    (hret : S.retained x y) (hzero : ZeroRel S.obs x y) :
+    ActiveObstruction { S with guarded := fun a b => a = x ∧ b = y } x y ∧
+      ¬ ActiveObstruction { S with guarded := fun _ _ => False } x y :=
+  ⟨⟨hret, hzero, rfl, rfl⟩, no_guard_no_obstruction _ (fun _ _ h => h) x y⟩
+
 theorem cm_repetition :
     tokenOf 0 = tokenOf 1 ∧ ((0 : Nat) ≠ 1) ∧
       ZeroRel repetitionStage.obs 0 1 ∧
       ¬ ActiveObstruction repetitionStage 0 1 :=
   ⟨rfl, by decide, rfl,
    no_guard_no_obstruction _ (fun _ _ h => h) 0 1⟩
+
+#print axioms zeroRel_equivalence
+#print axioms obsQuotient_eq_of_zero
+#print axioms bare_reflection_certifies_active_obstruction
+#print axioms bare_reflection_embeds_old_obstructions
+#print axioms closure_discharges_orbit
+#print axioms tower_step_composes
+#print axioms tower_successor_step
+#print axioms towerNext_step_sound
+#print axioms tower_closes_in_one_step
+#print axioms tower_fuel_terminates
+#print axioms bool_grammar_obstruction
+#print axioms observer_blind_despite_guard
 
 end DiffInterface

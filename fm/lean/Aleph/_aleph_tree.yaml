@@ -18,11 +18,11 @@ rung_by_second_component:
   '8': R7
   '9': R7
 counts:
-  address_files: 827
-  address_nodes: 810
+  address_files: 826
+  address_nodes: 809
   shared_addresses: 16
   non_address_lean_modules: 382
-  total_files: 1234
+  total_files: 1233
   sciences_annex_lean_files: 62
   sciences_external_lean_files: 102
 tree:
@@ -72,26 +72,26 @@ tree:
                     address: '0.0.0.0.5'
                     rung: R0
                     files:
-                      - stem: AuthIncompleteness
-                        file: fm/lean/Aleph/0.0.0.0.5.AuthIncompleteness.lean
+                      - stem: TeachingInterface
+                        file: fm/lean/Aleph/0.0.0.0.5.TeachingInterface.lean
                   '6':
                     address: '0.0.0.0.6'
                     rung: R0
                     files:
-                      - stem: TeachingInterface
-                        file: fm/lean/Aleph/0.0.0.0.6.TeachingInterface.lean
+                      - stem: CriterionRetention
+                        file: fm/lean/Aleph/0.0.0.0.6.CriterionRetention.lean
                   '7':
                     address: '0.0.0.0.7'
                     rung: R0
                     files:
-                      - stem: CriterionRetention
-                        file: fm/lean/Aleph/0.0.0.0.7.CriterionRetention.lean
+                      - stem: ClassicalCriterionInfimum
+                        file: fm/lean/Aleph/0.0.0.0.7.ClassicalCriterionInfimum.lean
                   '8':
                     address: '0.0.0.0.8'
                     rung: R0
                     files:
-                      - stem: GenerativeReconstruction
-                        file: fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean
+                      - stem: MagmoidalLawvere
+                        file: fm/lean/Aleph/0.0.0.0.8.MagmoidalLawvere.lean
           '1':
             children:
               '0':
@@ -118,14 +118,6 @@ tree:
                     files:
                       - stem: Apartness
                         file: fm/lean/Aleph/0.0.1.2.0.Apartness.lean
-              '3':
-                children:
-                  '0':
-                    address: '0.0.1.3.0'
-                    rung: R0
-                    files:
-                      - stem: CarrierCut
-                        file: fm/lean/Aleph/0.0.1.3.0.CarrierCut.lean
           '2':
             children:
               '0':
@@ -168,12 +160,6 @@ tree:
                     files:
                       - stem: PositiveApartness
                         file: fm/lean/Aleph/0.0.2.1.3.PositiveApartness.lean
-                  '4':
-                    address: '0.0.2.1.4'
-                    rung: R0
-                    files:
-                      - stem: RelationLabels
-                        file: fm/lean/Aleph/0.0.2.1.4.RelationLabels.lean
               '2':
                 children:
                   '0':
@@ -246,44 +232,26 @@ tree:
                     address: '0.0.2.5.2'
                     rung: R0
                     files:
-                      - stem: ApartnessFibres
-                        file: fm/lean/Aleph/0.0.2.5.2.ApartnessFibres.lean
+                      - stem: Presentations
+                        file: fm/lean/Aleph/0.0.2.5.2.Presentations.lean
                   '3':
                     address: '0.0.2.5.3'
                     rung: R0
                     files:
-                      - stem: Presentations
-                        file: fm/lean/Aleph/0.0.2.5.3.Presentations.lean
+                      - stem: Reflective
+                        file: fm/lean/Aleph/0.0.2.5.3.Reflective.lean
                   '4':
                     address: '0.0.2.5.4'
                     rung: R0
                     files:
-                      - stem: Reflective
-                        file: fm/lean/Aleph/0.0.2.5.4.Reflective.lean
+                      - stem: Yardstick
+                        file: fm/lean/Aleph/0.0.2.5.4.Yardstick.lean
                   '5':
                     address: '0.0.2.5.5'
                     rung: R0
                     files:
-                      - stem: ReflectionBridges
-                        file: fm/lean/Aleph/0.0.2.5.5.ReflectionBridges.lean
-                  '6':
-                    address: '0.0.2.5.6'
-                    rung: R0
-                    files:
-                      - stem: Yardstick
-                        file: fm/lean/Aleph/0.0.2.5.6.Yardstick.lean
-                  '7':
-                    address: '0.0.2.5.7'
-                    rung: R0
-                    files:
                       - stem: Rebuild
-                        file: fm/lean/Aleph/0.0.2.5.7.Rebuild.lean
-                  '8':
-                    address: '0.0.2.5.8'
-                    rung: R0
-                    files:
-                      - stem: OrientationPrice
-                        file: fm/lean/Aleph/0.0.2.5.8.OrientationPrice.lean
+                        file: fm/lean/Aleph/0.0.2.5.5.Rebuild.lean
       '1':
         children:
           '0':
@@ -364,14 +332,6 @@ tree:
                     files:
                       - stem: GrammarMinimum
                         file: fm/lean/Aleph/0.1.3.1.0.GrammarMinimum.lean
-              '2':
-                children:
-                  '0':
-                    address: '0.1.3.2.0'
-                    rung: R1
-                    files:
-                      - stem: ContextualRepair
-                        file: fm/lean/Aleph/0.1.3.2.0.ContextualRepair.lean
               '3':
                 children:
                   '0':
@@ -1100,6 +1060,12 @@ tree:
                     files:
                       - stem: RosterPreparation
                         file: fm/lean/Aleph/0.2.5.0.14.RosterPreparation.lean
+                  '15':
+                    address: '0.2.5.0.15'
+                    rung: R4
+                    files:
+                      - stem: ContextualRepair
+                        file: fm/lean/Aleph/0.2.5.0.15.ContextualRepair.lean
       '3':
         children:
           '0':
@@ -1728,6 +1694,12 @@ tree:
                     files:
                       - stem: CoveringHigherSynthesis
                         file: fm/lean/Aleph/0.4.1.13.11.CoveringHigherSynthesis.lean
+                  '12':
+                    address: '0.4.1.13.12'
+                    rung: R5
+                    files:
+                      - stem: CoupledEdgeKernels
+                        file: fm/lean/Aleph/0.4.1.13.12.CoupledEdgeKernels.lean
               '14':
                 children:
                   '0':
@@ -3448,6 +3420,18 @@ tree:
                     files:
                       - stem: AnaPaperAdapters
                         file: fm/lean/Aleph/0.9.1.0.0.AnaPaperAdapters.lean
+                  '1':
+                    address: '0.9.1.0.1'
+                    rung: R7
+                    files:
+                      - stem: AuthIncompleteness
+                        file: fm/lean/Aleph/0.9.1.0.1.AuthIncompleteness.lean
+                  '2':
+                    address: '0.9.1.0.2'
+                    rung: R7
+                    files:
+                      - stem: GenerativeReconstruction
+                        file: fm/lean/Aleph/0.9.1.0.2.GenerativeReconstruction.lean
   '1':
     children:
       '0':
@@ -5400,6 +5384,12 @@ tree:
                     files:
                       - stem: FirstContactVerdict
                         file: fm/lean/Aleph/1.2.0.0.73.FirstContactVerdict.lean
+                  '74':
+                    address: '1.2.0.0.74'
+                    rung: R4
+                    files:
+                      - stem: EncounterVocabulary
+                        file: fm/lean/Aleph/1.2.0.0.74.EncounterVocabulary.lean
               '1':
                 children:
                   '0':
@@ -6026,15 +6016,15 @@ sciences_trees:
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornPairingBoundary.lean
         class: UNCHECKED
         direct_mathlib_import: false
-      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean
-        class: MATHLIB_BOUND
-        direct_mathlib_import: true
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CarrierTests.lean
         class: UNCHECKED
         direct_mathlib_import: false
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CausalPriceList.lean
         class: UNCHECKED
         direct_mathlib_import: false
+      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean
+        class: MATHLIB_BOUND
+        direct_mathlib_import: true
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ClassicalActionCounterexamples.lean
         class: UNCHECKED
         direct_mathlib_import: false
@@ -6176,15 +6166,6 @@ sciences_trees:
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumShadow.lean
         class: UNCHECKED
         direct_mathlib_import: false
-      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean
-        class: UNCHECKED
-        direct_mathlib_import: false
-      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean
-        class: UNCHECKED
-        direct_mathlib_import: false
-      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean
-        class: UNCHECKED
-        direct_mathlib_import: false
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkAll.lean
         class: UNCHECKED
         direct_mathlib_import: false
@@ -6201,6 +6182,15 @@ sciences_trees:
         class: UNCHECKED
         direct_mathlib_import: false
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonFinish.lean
+        class: UNCHECKED
+        direct_mathlib_import: false
+      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean
+        class: UNCHECKED
+        direct_mathlib_import: false
+      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean
+        class: UNCHECKED
+        direct_mathlib_import: false
+      - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean
         class: UNCHECKED
         direct_mathlib_import: false
       - file: fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/IntervalMeasurementEvidence.lean
@@ -6310,21 +6300,19 @@ file_inventory:
   - fm/lean/Aleph/0.0.0.0.2.Reports.lean
   - fm/lean/Aleph/0.0.0.0.3.Obstruction.lean
   - fm/lean/Aleph/0.0.0.0.4.Refinement.lean
-  - fm/lean/Aleph/0.0.0.0.5.AuthIncompleteness.lean
-  - fm/lean/Aleph/0.0.0.0.6.TeachingInterface.lean
-  - fm/lean/Aleph/0.0.0.0.7.CriterionRetention.lean
-  - fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean
+  - fm/lean/Aleph/0.0.0.0.5.TeachingInterface.lean
+  - fm/lean/Aleph/0.0.0.0.6.CriterionRetention.lean
+  - fm/lean/Aleph/0.0.0.0.7.ClassicalCriterionInfimum.lean
+  - fm/lean/Aleph/0.0.0.0.8.MagmoidalLawvere.lean
   - fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean
   - fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean
   - fm/lean/Aleph/0.0.1.2.0.Apartness.lean
-  - fm/lean/Aleph/0.0.1.3.0.CarrierCut.lean
   - fm/lean/Aleph/0.0.2.0.0.PointedInitiality.lean
   - fm/lean/Aleph/0.0.2.0.1.OccurrenceSupport.lean
   - fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean
   - fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean
   - fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean
   - fm/lean/Aleph/0.0.2.1.3.PositiveApartness.lean
-  - fm/lean/Aleph/0.0.2.1.4.RelationLabels.lean
   - fm/lean/Aleph/0.0.2.2.0.DifferenceVocabulary.lean
   - fm/lean/Aleph/0.0.2.2.1.PrimitiveVocabulary.lean
   - fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean
@@ -6335,13 +6323,10 @@ file_inventory:
   - fm/lean/Aleph/0.0.2.4.1.UnaryDescent.lean
   - fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean
   - fm/lean/Aleph/0.0.2.5.1.ApartFirst.lean
-  - fm/lean/Aleph/0.0.2.5.2.ApartnessFibres.lean
-  - fm/lean/Aleph/0.0.2.5.3.Presentations.lean
-  - fm/lean/Aleph/0.0.2.5.4.Reflective.lean
-  - fm/lean/Aleph/0.0.2.5.5.ReflectionBridges.lean
-  - fm/lean/Aleph/0.0.2.5.6.Yardstick.lean
-  - fm/lean/Aleph/0.0.2.5.7.Rebuild.lean
-  - fm/lean/Aleph/0.0.2.5.8.OrientationPrice.lean
+  - fm/lean/Aleph/0.0.2.5.2.Presentations.lean
+  - fm/lean/Aleph/0.0.2.5.3.Reflective.lean
+  - fm/lean/Aleph/0.0.2.5.4.Yardstick.lean
+  - fm/lean/Aleph/0.0.2.5.5.Rebuild.lean
   - fm/lean/Aleph/0.1.0.0.0.ExtensionLabels.lean
   - fm/lean/Aleph/0.1.1.0.0.GeneratedCounting.lean
   - fm/lean/Aleph/0.1.1.0.1.PairQuotient.lean
@@ -6351,7 +6336,6 @@ file_inventory:
   - fm/lean/Aleph/0.1.2.0.0.TwoPointIndexObstruction.lean
   - fm/lean/Aleph/0.1.3.0.0.ExtensionMinimum.lean
   - fm/lean/Aleph/0.1.3.1.0.GrammarMinimum.lean
-  - fm/lean/Aleph/0.1.3.2.0.ContextualRepair.lean
   - fm/lean/Aleph/0.1.3.3.0.InstrumentCosts.lean
   - fm/lean/Aleph/0.1.3.4.0.MinimumTransfer.lean
   - fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean
@@ -6447,6 +6431,7 @@ file_inventory:
   - fm/lean/Aleph/0.2.5.0.12.PassageReadings.lean
   - fm/lean/Aleph/0.2.5.0.13.ReciprocalHandoff.lean
   - fm/lean/Aleph/0.2.5.0.14.RosterPreparation.lean
+  - fm/lean/Aleph/0.2.5.0.15.ContextualRepair.lean
   - fm/lean/Aleph/0.2.5.0.2.ContactHandoff.lean
   - fm/lean/Aleph/0.2.5.0.3.ContextProgram.lean
   - fm/lean/Aleph/0.2.5.0.4.ContextReadings.lean
@@ -6522,6 +6507,7 @@ file_inventory:
   - fm/lean/Aleph/0.4.1.13.1.HigherCellOnset.lean
   - fm/lean/Aleph/0.4.1.13.10.CochainBoundary.lean
   - fm/lean/Aleph/0.4.1.13.11.CoveringHigherSynthesis.lean
+  - fm/lean/Aleph/0.4.1.13.12.CoupledEdgeKernels.lean
   - fm/lean/Aleph/0.4.1.13.2.CertifiedHolonomy.lean
   - fm/lean/Aleph/0.4.1.13.3.Gluing.lean
   - fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean
@@ -6801,6 +6787,8 @@ file_inventory:
   - fm/lean/Aleph/0.8.6.1.1.ChannelsFrontier.lean
   - fm/lean/Aleph/0.9.0.0.0.AxiomReport.lean
   - fm/lean/Aleph/0.9.1.0.0.AnaPaperAdapters.lean
+  - fm/lean/Aleph/0.9.1.0.1.AuthIncompleteness.lean
+  - fm/lean/Aleph/0.9.1.0.2.GenerativeReconstruction.lean
   - fm/lean/Aleph/1.0.0.0.0.AdmitCore.lean
   - fm/lean/Aleph/1.0.0.0.1.AdmitImport.lean
   - fm/lean/Aleph/1.0.0.0.17.InertDiamond.lean
@@ -7127,12 +7115,15 @@ file_inventory:
   - fm/lean/Aleph/1.2.0.0.71.TypedPacketShadow.lean
   - fm/lean/Aleph/1.2.0.0.72.Checkpoint.lean
   - fm/lean/Aleph/1.2.0.0.73.FirstContactVerdict.lean
+  - fm/lean/Aleph/1.2.0.0.74.EncounterVocabulary.lean
   - fm/lean/Aleph/1.2.0.0.8.BinaryLawDistinction.lean
   - fm/lean/Aleph/1.2.0.0.8.ObsDescent.lean
   - fm/lean/Aleph/1.2.0.0.9.BinaryVariation.lean
   - fm/lean/Aleph/1.2.0.0.9.PrimitiveCats.lean
   - fm/lean/Aleph/1.2.0.1.0.LooseFileAxioms.lean
   - fm/lean/Aleph/1.9.0.0.0.AbsorbedInit.lean
+  - fm/lean/Aleph/_aleph_tree.json
+  - fm/lean/Aleph/_aleph_tree.yaml
   - fm/lean/Aleph/AlephExternal/0.4.4.0.106.Reach.lean
   - fm/lean/Aleph/AlephExternal/0.4.4.0.111.Rename.lean
   - fm/lean/Aleph/AlephExternal/0.4.4.0.12.Carry.lean
@@ -7242,9 +7233,9 @@ file_inventory:
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornHermitianCarrier.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornHermitianTraceRepresentation.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornPairingBoundary.lean
-  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CarrierTests.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CausalPriceList.lean
+  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ClassicalActionCounterexamples.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ColorTwinCoverage.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ConfK5TorsionReadings.lean
@@ -7292,15 +7283,15 @@ file_inventory:
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonBornCompletion.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumShadow.lean
-  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean
-  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean
-  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkAll.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkCircle.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleason.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonExtras.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonExtrasDropOne.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonFinish.lean
+  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean
+  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean
+  - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/IntervalMeasurementEvidence.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/JordanQubit/CatalogueApplications.lean
   - fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/JordanQubit/CatalogueGeometry.lean
@@ -7339,6 +7330,8 @@ file_inventory:
   - fm/lean/Aleph/AlephPhysics.lean
   - fm/lean/Aleph/AxiomAudit.lean
   - fm/lean/Aleph/B1_B3_HYGIENE_CENSUS.md
+  - fm/lean/Aleph/build_aleph_tree.py
+  - fm/lean/Aleph/check_import_boundary.py
   - fm/lean/Aleph/ContextualCongruence.lean
   - fm/lean/Aleph/Contraction.lean
   - fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean
@@ -7436,8 +7429,8 @@ file_inventory:
   - fm/lean/Aleph/Discovery/ProjectionObstruction.lean
   - fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/Core.lean
   - fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/WdpBatch5.lean
-  - fm/lean/Aleph/Education/AlephWords.lean
   - fm/lean/Aleph/Education/aleph_dag.json
+  - fm/lean/Aleph/Education/AlephWords.lean
   - fm/lean/Aleph/Education/build_aleph_dag.py
   - fm/lean/Aleph/Education/validate_taxonomy.py
   - fm/lean/Aleph/ExtremalQuotient.lean
@@ -7446,9 +7439,9 @@ file_inventory:
   - fm/lean/Aleph/HadamardGate.lean
   - fm/lean/Aleph/HamiltonJacobi.lean
   - fm/lean/Aleph/IDEA_DEDUPLICATION.md
-  - fm/lean/Aleph/IRSource.lean
   - fm/lean/Aleph/IrLedgerCore.lean
   - fm/lean/Aleph/IrLedgerCounterexamples.lean
+  - fm/lean/Aleph/IRSource.lean
   - fm/lean/Aleph/LGGRPrimitiveDifference.lean
   - fm/lean/Aleph/LiftReceipt.lean
   - fm/lean/Aleph/NormalForm.lean
@@ -7533,7 +7526,3 @@ file_inventory:
   - fm/lean/Aleph/UniqueMarkQuery.lean
   - fm/lean/Aleph/UnorderedPairs.lean
   - fm/lean/Aleph/WitnessRelation.lean
-  - fm/lean/Aleph/_aleph_tree.json
-  - fm/lean/Aleph/_aleph_tree.yaml
-  - fm/lean/Aleph/build_aleph_tree.py
-  - fm/lean/Aleph/check_import_boundary.py

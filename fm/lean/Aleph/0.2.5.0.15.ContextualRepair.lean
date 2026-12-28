@@ -5,6 +5,11 @@ import Aleph.«0.2.5.0.4.ContextReadings»
 /-!
 # A contextual repair of one requested pair
 
+AuthorityEffect: None.
+
+Relocated from `0.1.3.2.0.ContextualRepair.lean` (R1) to `0.2.5.0.15` (R4)
+because it depends on `0.2.5.0.4.ContextReadings` (R4).
+
 The two Boolean cases are embedded as two supplied registrations. Their
 demand keeps the case. Their initial report consists of the computed columns
 for all well-formed contexts on the source regime. Execution uses the
@@ -43,7 +48,7 @@ theorem executed_pair_repair {r : Regime} (i j : Fin r.data) (δ : List Item)
       ∃ c, separatingContext s (i.castLE kept) (j.castLE kept) = some c ∧
         wfCtx s c ∧ ¬ (derivable s (plug c i.val) ↔ derivable s (plug c j.val)) := by
   obtain ⟨s, applied, separated, preserved⟩ := valid
-  have kept := applyDelta_data_mono applied
+  have kept := applyDelta_data_le applied
   let i' := i.castLE kept
   let j' := j.castLE kept
   have success := (separatingContext_spec s i' j').mpr separated
@@ -61,8 +66,10 @@ theorem unary_replays :
     applyDelta R2F deltaU1 = some U0F ∧
     separatingContext U0F ⟨1, by decide⟩ ⟨2, by decide⟩ = some ⟨0, [none]⟩ := by decide
 
+#print axioms pairIndex_injective
 #print axioms obstruction_iff_collapsed
 #print axioms executed_pair_repair
 #print axioms unary_replays
 
 end Aleph.ContextualRepair
+

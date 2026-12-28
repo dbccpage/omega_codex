@@ -46,26 +46,32 @@ theorem joint_eq_iff {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (n
   ⟨fun h => ⟨congrArg Prod.fst h, congrArg Prod.snd h⟩,
    fun h => Prod.ext h.1 h.2⟩
 
-/-- A report that keeps both separates every pair `Joint` separates.
-Boundary: this is the separation consequence of leastness. No
-report-kernel preorder or universal-property interface is defined in
-this file, so `joint_least` alone does not package "least" as an
-order-theoretic statement. -/
-theorem joint_least {X : Type u} {R : Type v} {Q : Type w} {R' : Type z} (pi : Report X R) (need : Demand X Q)
-    (refined : X → R') (p : R' → R) (hp : ∀ a, p (refined a) = pi a)
-    (d : R' → Q) (hd : ∀ a, d (refined a) = need a) {a b : X}
-    (hne : Joint pi need a ≠ Joint pi need b) : refined a ≠ refined b := by
-  intro heq
-  apply hne
-  exact (joint_eq_iff pi need a b).mpr
-    ⟨(hp a).symm.trans ((congrArg p heq).trans (hp b)),
-     (hd a).symm.trans ((congrArg d heq).trans (hd b))⟩
+/-- Universal factoring property of `Joint pi need`: any report through which
+both `pi` and `need` factor also factors `Joint pi need`. This establishes
+kernel-universality (product universal property); it does not claim minimality
+of codomain cardinality. -/
+theorem joint_universal {X : Type u} {R : Type v} {Q : Type w} {R' : Type z}
+    (pi : Report X R) (need : Demand X Q) (refined : Report X R')
+    (hpi : Factors refined pi) (hneed : Factors refined need) :
+    Factors refined (Joint pi need) :=
+  let ⟨p, hp⟩ := hpi
+  let ⟨d, hd⟩ := hneed
+  ⟨fun r => (p r, d r), fun a => Prod.ext (hp a) (hd a)⟩
 
 /-- An adequate report preserves every distinction the demand requires. -/
 theorem adequate_preserves {X : Type u} {R : Type v} {Q : Type w} (rho : Report X R) (need : Demand X Q)
     (d : R → Q) (hd : ∀ a, d (rho a) = need a) {a b : X}
     (hne : need a ≠ need b) : rho a ≠ rho b :=
   fun heq => hne ((hd a).symm.trans ((congrArg d heq).trans (hd b)))
+
+/-- Separation corollary of `joint_universal`: any report through which both
+`pi` and `need` factor separates every pair `Joint pi need` separates. -/
+theorem joint_least {X : Type u} {R : Type v} {Q : Type w} {R' : Type z} (pi : Report X R) (need : Demand X Q)
+    (refined : X → R') (p : R' → R) (hp : ∀ a, p (refined a) = pi a)
+    (d : R' → Q) (hd : ∀ a, d (refined a) = need a) {a b : X}
+    (hne : Joint pi need a ≠ Joint pi need b) : refined a ≠ refined b :=
+  let ⟨j, hj⟩ := joint_universal pi need refined ⟨p, hp⟩ ⟨d, hd⟩
+  adequate_preserves refined (Joint pi need) j hj hne
 
 /-- Joint report of the one-valued occasion report and the case-keeping demand. -/
 def rho : Occasion → Aleph.Mark.Presentation × Occasion := Joint pi keepCase
@@ -81,10 +87,11 @@ def sameToken : Demand Occasion Aleph.Mark.Presentation := fun _ => Aleph.Mark.t
 
 /-- Under that constant demand, the one-valued report supplies the answer. -/
 theorem constant_need_factors : Factors pi sameToken :=
-  ⟨fun _ => Aleph.Mark.token, fun _ => rfl⟩
+  Aleph.Report.constant_demand_decodes pi Aleph.Mark.token
 
 #print axioms joint_adequate
 #print axioms joint_eq_iff
+#print axioms joint_universal
 #print axioms joint_least
 #print axioms adequate_preserves
 #print axioms paired_separates

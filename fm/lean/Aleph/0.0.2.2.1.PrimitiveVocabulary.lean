@@ -1,14 +1,18 @@
 import Aleph.«0.0.1.2.0.Apartness»
 import Aleph.«0.0.2.2.0.DifferenceVocabulary»
 import Aleph.«0.0.2.4.0.RelationFoundations»
-import Aleph.«0.2.5.0.5.EncounterAlignment»
-import Aleph.«1.2.0.0.22.EncounterPerformance»
 
 /-!
 # Difference and what the parties can establish from it
 
+AuthorityEffect: None.
+
 The inputs, result type, and zero predicate are supplied. The declarations below
 let us ask questions at a supplied pair. They do not produce that pair.
+
+Note: `Witness` and `Togetherness` (which depended on R4 `EncounterAlignment`
+and Root-1 `EncounterPerformance`) have been moved to
+`Aleph.«1.2.0.0.74.EncounterVocabulary»` so this R0 file has no upward imports.
 -/
 
 set_option autoImplicit false
@@ -71,25 +75,6 @@ theorem alternatives_change_verdict :
   · exact ⟨⟨false, rfl⟩, fun _ allowed => allowed.symm⟩
   · exact ⟨true, rfl, fun same => Bool.noConfusion same⟩
 
-/-- One party's warrant that it made this attestation here and that its claim holds.
-The party supplies its own view and what counts as its attestation of this particular claim. -/
-def Witness {H : Type u} {V : Type v} (view : H → V) (attestedHere claim : H → Prop)
-    (here : H) : Prop :=
-  EncounterPerformance.WarrantsAt view (fun k => attestedHere k ∧ claim k) here
-
-theorem witness_iff {H : Type u} {V : Type v} (view : H → V)
-    (attestedHere claim : H → Prop) (here : H) :
-    Witness view attestedHere claim here ↔
-      ∀ k, view k = view here → attestedHere k ∧ claim k :=
-  EncounterPerformance.warrantsAt_iff _ _ _
-
-/-- The same affirmative transcript can come from either one-sided replay. -/
-theorem transcript_cannot_witness_both :
-    ¬ Witness EncounterPerformance.Replay.transcript
-      (fun k => EncounterPerformance.Replay.leftHere k = true)
-      (fun k => EncounterPerformance.Replay.rightHere k = true) .live :=
-  EncounterPerformance.Replay.transcript_cannot_warrant
-
 /-- Laws of a supplied positive separation relation, as in frozen Apartness.IsApart. -/
 structure Apartness {A : Type} (apart : A → A → Prop) : Prop where
   irrefl : Eschaton.Irrefl apart
@@ -102,15 +87,11 @@ theorem apartness_iff_isApart {A : Type} (r : A → A → Prop) :
   ⟨fun h => ⟨h.irrefl, fun _ _ => h.symm, h.cotrans⟩,
    fun h => ⟨h.irrefl, fun {x y} => h.symm x y, h.cotrans⟩⟩
 
-/-- Under these three laws the negation of apartness is an equivalence. -/
+/-- Under these three laws the negation of apartness is an equivalence
+(delegates to `Aleph.Apartness.IsApart.not_apart_equivalence`). -/
 theorem not_apart_equivalence {A : Type} {apart : A → A → Prop} (laws : Apartness apart) :
-    Equivalence (fun x y => ¬ apart x y) := by
-  constructor
-  · exact laws.irrefl
-  · intro x y h reverse
-    exact h (laws.symm reverse)
-  · intro x y z hxy hyz hxz
-    exact (laws.cotrans x z hxz y).elim hxy hyz
+    Equivalence (fun x y => ¬ apart x y) :=
+  Aleph.Apartness.IsApart.not_apart_equivalence ((apartness_iff_isApart apart).mp laws)
 
 /-- The three laws alone permit zero separated pairs on any carrier. -/
 theorem inactive_apartness (A : Type) :
@@ -121,19 +102,6 @@ theorem inactive_apartness (A : Type) :
 /-- The symmetric three-point example in Eschaton fails the third law. -/
 theorem bystander_blocks_apartness : ¬ Apartness Eschaton.edge3Sym :=
   fun laws => Eschaton.edge3Sym_not_cotrans laws.cotrans
-
-/-- Each party's matching terms relate its own local entry to the other's entry. -/
-def Togetherness {L : Type u} {M : Type v} (fromLeft : L → M → Prop)
-    (fromRight : M → L → Prop) (l : L) (r : M) : Prop :=
-  fromLeft l r ∧ fromRight r l
-
-/-- Both matching rules accept two different right entries for one left entry. -/
-theorem togetherness_can_leave_encounter_ambiguous :
-    let pairing := Togetherness (fun (_ : Unit) (_ : Bool) => True) (fun _ _ => True)
-    pairing () false ∧ pairing () true ∧ ¬ Eschaton.Encounter.RecognizedAt pairing () false := by
-  refine ⟨⟨True.intro, True.intro⟩, ⟨True.intro, True.intro⟩, ?_⟩
-  intro unique
-  exact Bool.noConfusion (unique.2.1 true ⟨True.intro, True.intro⟩)
 
 /-- The four names in Jeremy's father's “4 Sides of a Circle”. -/
 inductive Side where
@@ -167,5 +135,18 @@ theorem tied_comparisons_have_no_side {Site : Type u} (rim level : Site → Orde
   | outside => exact Ordering.noConfusion (onRim.symm.trans reading)
   | upside => exact Ordering.noConfusion (onLevel.symm.trans reading)
   | downside => exact Ordering.noConfusion (onLevel.symm.trans reading)
+
+#print axioms sameness_equivalence_of_observer
+#print axioms empty_range_yields_neither
+#print axioms singleton_nonzero_self
+#print axioms fixed_input_zero_can_separate_alternatives
+#print axioms distinct_results_can_count_as_nothing
+#print axioms alternatives_change_verdict
+#print axioms apartness_iff_isApart
+#print axioms not_apart_equivalence
+#print axioms inactive_apartness
+#print axioms bystander_blocks_apartness
+#print axioms inside_and_upside_can_coincide
+#print axioms tied_comparisons_have_no_side
 
 end OmegaCodex.Cosmos.PrimitiveVocabulary

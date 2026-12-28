@@ -1,8 +1,9 @@
 import Aleph.«0.0.1.1.0.BooleanDifference»
-import Aleph.«0.2.1.0.0.Collision»
 
 /-!
 # Symmetric primitive difference
+
+AuthorityEffect: None.
 
 A self-contained investigation using Lean core only.  No Regime, observer,
 time, or physical interpretation is assumed.  Bool is a two-position
@@ -11,6 +12,9 @@ presentation; its names are not structurally preferred.
 The generic law characterizes universal soundness.  The finite binary
 classifier and counterpart are additional explicit constructions.  A refusal
 register is an added transition specification, not a consequence of S2.
+
+Note: the previous R0 → R4 upward import of `Aleph.«0.2.1.0.0.Collision»` has
+been removed; `Push` aliases `Aleph.Relation.Push`.
 -/
 namespace OmegaCodex.PrimitiveDifference
 
@@ -68,7 +72,7 @@ theorem S2_irrefl : Irrefl S2 := Aleph.BooleanDifference.S2_irrefl
 def counterpart : Bool → Bool := Aleph.BooleanDifference.counterpart
 
 /-- The counterpart computes by Boolean negation. -/
-theorem counterpart_eq_not : counterpart = Bool.not := counterpart.eq_1
+theorem counterpart_eq_not : counterpart = Bool.not := rfl
 
 theorem counterpart_involution (x : Bool) :
     counterpart (counterpart x) = x := Aleph.BooleanDifference.counterpart_involution x
@@ -87,15 +91,21 @@ theorem swap_preserves_relation (x y : Bool) :
     S2 (counterpart x) (counterpart y) ↔ S2 x y := by
   cases x <;> cases y <;> decide
 
-/-- The counterpart commutes with every relation-preserving-and-reflecting
-endomap. Thus the operation does not select a preferred participant. -/
-theorem counterpart_equivariant (f : Bool → Bool)
-    (hf : ∀ x y, S2 x y ↔ S2 (f x) (f y)) (x : Bool) :
+/-- The counterpart commutes with every relation-preserving endomap
+(reflection `←` is not needed). -/
+theorem counterpart_equivariant_of_preserves (f : Bool → Bool)
+    (hf : ∀ x y, S2 x y → S2 (f x) (f y)) (x : Bool) :
     counterpart (f x) = f (counterpart x) := by
   have hx : S2 x (counterpart x) :=
     (counterpart_characterization x (counterpart x)).mpr rfl
   exact ((counterpart_characterization (f x) (f (counterpart x))).mp
-    ((hf x (counterpart x)).mp hx)).symm
+    (hf x (counterpart x) hx)).symm
+
+/-- Compatibility form assuming `↔`; delegates to `counterpart_equivariant_of_preserves`. -/
+theorem counterpart_equivariant (f : Bool → Bool)
+    (hf : ∀ x y, S2 x y ↔ S2 (f x) (f y)) (x : Bool) :
+    counterpart (f x) = f (counterpart x) :=
+  counterpart_equivariant_of_preserves f (fun a b hab => (hf a b).mp hab) x
 
 theorem no_swap_fixed_participant : ¬ ∃ x, counterpart x = x := by
   intro ⟨x, hx⟩
@@ -131,7 +141,7 @@ theorem nontrivial_output_action :
   exact ⟨fun _ => rfl, by decide⟩
 
 abbrev Push {α : Type u} {β : Type v} (r : α → α → Prop) (c : α → β) (x y : β) : Prop :=
-  Aleph.Push r c x y
+  Aleph.Relation.Push r c x y
 
 /-- Structural obstruction under preservation of irreflexivity. The input
 witness alone creates a target loop if its endpoints are identified. -/
@@ -166,6 +176,7 @@ theorem reject_invariant_under_output_swap (c : Bool → Bool) :
 structure Register where
   flag : Bool
 
+/-- Stateless register update: ignores `_previous` and records `reject c`. -/
 def recordRefusal (c : Bool → Bool) (_previous : Register) : Register :=
   ⟨reject c⟩
 
@@ -188,5 +199,16 @@ theorem static_relation_does_not_force_refusal (s : Register) :
     Irrefl S2 ∧ S2 false true ∧
     (recordNoRefusal (fun _ => false) s).flag = false :=
   ⟨S2_irrefl, by decide, rfl⟩
+
+#print axioms irrefl_iff_soundness
+#print axioms universal_soundness_iff_entails_irrefl
+#print axioms counterpart_eq_not
+#print axioms counterpart_unique
+#print axioms counterpart_equivariant_of_preserves
+#print axioms counterpart_equivariant
+#print axioms identified_witness_violates_irrefl
+#print axioms reject_invariant_under_input_swap
+#print axioms reject_invariant_under_output_swap
+#print axioms static_relation_does_not_force_refusal
 
 end OmegaCodex.PrimitiveDifference

@@ -1,5 +1,6 @@
 import Aleph.«0.0.0.0.0.Mark»
 import Aleph.«0.1.1.1.0.TallyArithmetic»
+import Aleph.«0.1.1.0.1.PairQuotient»
 
 /-!
 # The signed-difference rung over the host
@@ -42,6 +43,40 @@ def add (d e : Diff) : Diff :=
 /-- A host count carried into the signed rung. -/
 def ofNat (n : Nat) : Diff :=
   ⟨n, 0⟩
+
+/-- Additive inverse on retained pairs (swaps positive and negative slots). -/
+def opp (d : Diff) : Diff :=
+  ⟨d.neg, d.pos⟩
+
+/-- `Diff.same` is exactly `PairQuotient.pairRel natAddCCM`. -/
+theorem same_iff_pairRel (d e : Diff) :
+    same d e ↔
+      Aleph.Arithmetic.PairQuotient.pairRel
+        Aleph.Arithmetic.PairQuotient.natAddCCM (d.pos, d.neg) (e.pos, e.neg) := by
+  change d.pos + e.neg = e.pos + d.neg ↔ d.pos + e.neg = d.neg + e.pos
+  rw [Nat.add_comm e.pos d.neg]
+
+/-- `Diff.same` is an equivalence relation. -/
+theorem same_equivalence : Equivalence same where
+  refl _ := rfl
+  symm h := h.symm
+  trans {a b c} hab hbc := by
+    unfold same at hab hbc ⊢
+    omega
+
+/-- Pairwise addition respects `Diff.same`. -/
+theorem add_respects_same {d₁ d₂ e₁ e₂ : Diff}
+    (hd : same d₁ d₂) (he : same e₁ e₂) :
+    same (add d₁ e₁) (add d₂ e₂) := by
+  change d₁.pos + d₂.neg = d₂.pos + d₁.neg at hd
+  change e₁.pos + e₂.neg = e₂.pos + e₁.neg at he
+  change (d₁.pos + e₁.pos) + (d₂.neg + e₂.neg) = (d₂.pos + e₂.pos) + (d₁.neg + e₁.neg)
+  omega
+
+/-- General additive inverse law: every signed difference plus its negation matches zero. -/
+theorem add_opp_same_zero (d : Diff) : same (add d d.opp) (ofNat 0) := by
+  change (d.pos + d.neg) + 0 = 0 + (d.neg + d.pos)
+  omega
 
 end Diff
 
@@ -162,5 +197,21 @@ theorem ofTally_right_cancel {a b c : Aleph.Arithmetic.Tally}
   have hnat : a.toNat = b.toNat := by omega
   have hof := congrArg Aleph.Arithmetic.Tally.ofNat hnat
   simpa only [Aleph.Arithmetic.Tally.ofNat_toNat] using hof
+
+#print axioms Diff.same_iff_pairRel
+#print axioms Diff.same_equivalence
+#print axioms Diff.add_respects_same
+#print axioms Diff.add_opp_same_zero
+#print axioms nat_no_pred_of_zero
+#print axioms nat_sub_merges
+#print axioms nat_sub_not_right_cancel
+#print axioms int_sub_add_cancel
+#print axioms int_sub_right_cancel
+#print axioms toInt_ofNat
+#print axioms toInt_add
+#print axioms same_iff_toInt
+#print axioms subtraction_obstruction_removed
+#print axioms tally_subtraction_obstruction_removed
+#print axioms ofTally_right_cancel
 
 end Aleph.Arithmetic.Signed

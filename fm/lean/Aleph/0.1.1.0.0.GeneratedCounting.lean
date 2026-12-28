@@ -2,6 +2,8 @@
 # Generated counting
 
 This file defines the generated tally `Tally` and addition on it, with no use of `Nat`.
+Associativity, cancellation, and multiplication laws live in
+`Aleph.«0.1.5.1.0.GeneratedTallyLaws»` (same namespace `Aleph.GeneratedCounting`).
 
 AuthorityEffect: None.
 
@@ -54,5 +56,14 @@ theorem tAdd_comm (a b : Tally) : tAdd a b = tAdd b a := by
 
 theorem tAdd_one_right (a : Tally) : tAdd a tOne = Tally.extend a := by
   rw [tOne, tAdd_extend_right, tAdd_empty_right]
+
+#print axioms tally_sep
+#print axioms tally_inj
+#print axioms tAdd_empty_right
+#print axioms tAdd_extend_right
+#print axioms tAdd_empty_left
+#print axioms tAdd_extend_left
+#print axioms tAdd_comm
+#print axioms tAdd_one_right
 
 end Aleph.GeneratedCounting

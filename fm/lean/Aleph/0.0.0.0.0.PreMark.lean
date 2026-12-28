@@ -4,7 +4,10 @@
 AuthorityEffect: None.
 
 A local input shape S may be empty. A uniform way to read a value of
-every result type from an S-indexed input already selects a position.
+every result type from an S-indexed input already selects a position
+(by evaluation at `id : S → S`; `possible` does not spend `Natural r` in
+its forward direction). Uniformity (`Natural`) is spent in `representation`
+and `noAnonymousChoice` to force agreement across all result types `X`.
 This uses host Type, functions, identity and equality. It does not generate S.
 The logical order is PreMark → Mark within one stable reading address.
 
@@ -29,10 +32,18 @@ def atSlot {S : Type} (s : S) : Read S := fun _ a => a s
 theorem atSlot_natural {S : Type} (s : S) : Natural (atSlot s) :=
   fun _ _ _ _ => rfl
 
+/-- Distinct slots determine distinct readers (tested at `id : S → S`). -/
+theorem atSlot_injective {S : Type} {s₁ s₂ : S}
+    (h : ∀ (X : Type) (a : S → X), atSlot s₁ X a = atSlot s₂ X a) : s₁ = s₂ :=
+  h S id
+
 theorem representation {S : Type} (r : Read S) (h : Natural r)
     (X : Type) (a : S → X) : r X a = a (r S id) :=
   h S X a id
 
+/-- Note: the forward direction uses only evaluation at `id : S → S`;
+`Natural r` is not consumed there. Uniformity is used in `representation`
+and `noAnonymousChoice`. -/
 theorem possible (S : Type) : (∃ r : Read S, Natural r) ↔ Nonempty S := by
   constructor
   · rintro ⟨r, _⟩
@@ -48,6 +59,7 @@ theorem noAnonymousChoice (r : Read Bool) (h : Natural r) :
 
 theorem no_empty_reader (r : Read Empty) : False := nomatch (r Empty id)
 
+#print axioms atSlot_injective
 #print axioms no_empty_reader
 #print axioms representation
 #print axioms possible

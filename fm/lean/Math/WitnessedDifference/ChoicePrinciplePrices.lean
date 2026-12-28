@@ -1,4 +1,4 @@
-import Aleph.«0.0.2.5.8.OrientationPrice»
+import Aleph.«0.0.2.5.5.Rebuild»
 
 /-!
 # ChoicePrinciplePrices: choice, decidability, and logic prices on U0 and Z/2-models (DER-14102)

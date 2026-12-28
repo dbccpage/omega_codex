@@ -95,8 +95,8 @@ def Sym {α : Type} (r : α → α → Prop) : α → α → Prop :=
 theorem cotrans_on_bool {r : Bool → Bool → Prop} (hi : Irrefl r) : Cotrans r :=
   PrimitiveCore.cotrans_auto_on_two r hi
 
-/-- One directed edge on `{0,1,2}`, with `2` unused. -/
-def edge3 : Fin 3 → Fin 3 → Prop := fun x y => x = 0 ∧ y = 1
+/-- One directed edge on `{0,1,2}`, with `2` unused (alias of `PrimitiveCore.triR`). -/
+abbrev edge3 : Fin 3 → Fin 3 → Prop := PrimitiveCore.triR
 
 theorem edge3_irrefl : Irrefl edge3 := by
   intro x hx
@@ -110,8 +110,8 @@ theorem edge3_not_cotrans : ¬ Cotrans edge3 := by
   | inl hl => exact absurd hl.2 (by decide)
   | inr hr => exact absurd hr.1 (by decide)
 
-/-- The same edge and its reverse. The third point is still unresolved. -/
-def edge3Sym : Fin 3 → Fin 3 → Prop := Sym edge3
+/-- The same edge and its reverse (alias of `PrimitiveCore.triSymR`). -/
+abbrev edge3Sym : Fin 3 → Fin 3 → Prop := PrimitiveCore.triSymR
 
 theorem edge3Sym_irrefl : Irrefl edge3Sym := by
   intro x hx
@@ -168,9 +168,8 @@ theorem mem_insertNew {α : Type} [DecidableEq α] {l : List α} {a x : α} :
   Derivation.mem_insertNew
 
 theorem insertNew_idempotent {α : Type} [DecidableEq α] (l : List α) (a : α) :
-    insertNew (insertNew l a) a = insertNew l a := by
-  have hmem : a ∈ insertNew l a := (mem_insertNew).mpr (Or.inr rfl)
-  exact insertNew_of_mem hmem
+    insertNew (insertNew l a) a = insertNew l a :=
+  Derivation.insertNew_idempotent l a
 
 /-! ## From DiffInterface
 
@@ -178,27 +177,18 @@ theorem insertNew_idempotent {α : Type} [DecidableEq α] (l : List α) (a : α)
 observer. The historical file then forms a quotient. This slice stops
 before that quotient. -/
 
-structure DiffObs (X R : Type) where
-  delta : X → X → R
-  Zero : R → Prop
-  zero_refl : ∀ x, Zero (delta x x)
-  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)
-  zero_trans : ∀ {x y z},
-    Zero (delta x y) → Zero (delta y z) → Zero (delta x z)
+/-- Canonical difference observer (alias of `DiffInterface.DiffObs`). -/
+abbrev DiffObs (X R : Type) := DiffInterface.DiffObs X R
 
-private def archivedObserver {X R : Type} (O : DiffObs X R) : DiffInterface.DiffObs X R :=
-  ⟨O.delta, O.Zero, O.zero_refl, O.zero_symm, O.zero_trans⟩
-
-def ZeroRel {X R : Type} (O : DiffObs X R) (x y : X) : Prop :=
-  DiffInterface.ZeroRel (archivedObserver O) x y
+abbrev ZeroRel {X R : Type} (O : DiffObs X R) (x y : X) : Prop :=
+  DiffInterface.ZeroRel O x y
 
 theorem zeroRel_equivalence {X R : Type} (O : DiffObs X R) :
     Equivalence (ZeroRel O) :=
-  DiffInterface.zeroRel_equivalence (archivedObserver O)
+  DiffInterface.zeroRel_equivalence O
 
-def kernelObs {X V : Type} (view : X → V) : DiffObs X (V × V) :=
-  let O := DiffInterface.kernelObs view
-  ⟨O.delta, O.Zero, O.zero_refl, O.zero_symm, O.zero_trans⟩
+abbrev kernelObs {X V : Type} (view : X → V) : DiffObs X (V × V) :=
+  DiffInterface.kernelObs view
 
 theorem kernel_zeroRel {X V : Type} (view : X → V) (x y : X) :
     ZeroRel (kernelObs view) x y ↔ view x = view y :=
@@ -230,5 +220,12 @@ theorem kernel_separation_cotrans {X V : Type} [DecidableEq V] (view : X → V)
       exact Or.inl fun hz => hl ((kernel_zeroRel view p b).mp hz)
   | inr hr =>
       exact Or.inr fun hz => hr ((kernel_zeroRel view b q).mp hz)
+
+#print axioms edge3_not_cotrans
+#print axioms edge3Sym_not_cotrans
+#print axioms bystander_unresolved
+#print axioms insertNew_idempotent
+#print axioms zeroRel_equivalence
+#print axioms kernel_separation_cotrans
 
 end Eschaton

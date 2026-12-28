@@ -1,12 +1,17 @@
 /-!
 # Attained cost of a structural extension
 
+AuthorityEffect: None.
+
 A task specifies what an operation can produce, the obligations its result
 preserves, and the demand it discharges. Prices and their order are additional
 data. A certificate carries one actual operation and result and compares its
 price with every feasible competitor. Infeasibility and an unattained infimum
-each require their own evidence. A task can be posed before any of these
-facts is known.
+each require their own evidence (`infeasible_not_attained`,
+`infimumOnly_not_attained`, `infimumOnly_satisfiable`). A task can be posed
+before any of these facts is known.
+
+Terms: the supplied `Task`, `CostOrder`, and `price` function.
 -/
 
 namespace Aleph.ExtensionMinimum
@@ -89,5 +94,57 @@ theorem attained_iff (task : Task Operation Result) (order : CostOrder Cost)
     exact ⟨⟨c.operation, ⟨c.result, c.applied, c.preserved, c.discharged⟩, c.paid⟩, c.lower⟩
   · rintro ⟨⟨op, ⟨out, applied, preserved, discharged⟩, paid⟩, lower⟩
     exact ⟨⟨op, out, applied, preserved, discharged, paid, lower⟩⟩
+
+/-- An infeasible task admits no `Attained` certificate at any cost. -/
+theorem infeasible_not_attained {task : Task Operation Result} {order : CostOrder Cost}
+    {price : Operation → Cost} (hinf : task.Infeasible) (v : Cost) :
+    ¬ Nonempty (Attained task order price v) := by
+  rintro ⟨c⟩
+  exact hinf c.operation ⟨c.result, c.applied, c.preserved, c.discharged⟩
+
+/-- An unattained infimum admits no `Attained` certificate at that value. -/
+theorem infimumOnly_not_attained {task : Task Operation Result} {order : CostOrder Cost}
+    {price : Operation → Cost} {v : Cost}
+    (h : InfimumOnly task order price v) :
+    ¬ Nonempty (Attained task order price v) := by
+  rintro ⟨c⟩
+  refine h.2.2 ⟨c.operation, ⟨c.result, c.applied, c.preserved, c.discharged⟩, ?_, ?_⟩
+  · rw [c.paid]; exact order.refl v
+  · rw [c.paid]; exact order.refl v
+
+/-- Concrete witness that `InfimumOnly` is non-vacuous: on `Option Nat`
+ordered with `none` strictly below every `some n` and `some m ≤ some n ↔ n ≤ m`,
+the feasible set `{some n}` has infimum `none` which no feasible operation attains. -/
+theorem infimumOnly_satisfiable :
+    ∃ (task : Task Nat Nat) (order : CostOrder (Option Nat))
+      (price : Nat → Option Nat) (v : Option Nat),
+      InfimumOnly task order price v := by
+  let order : CostOrder (Option Nat) :=
+    { le := fun a b => match a, b with
+        | none, _ => True
+        | some _, none => False
+        | some m, some n => n ≤ m
+      refl := fun a => by cases a <;> simp
+      trans := by
+        intro a b c hab hbc
+        cases a <;> cases b <;> cases c <;> simp_all
+        exact Nat.le_trans hbc hab }
+  let task : Task Nat Nat := ⟨fun n r => r = n, fun _ => True, fun _ => True⟩
+  refine ⟨task, order, some, none, ⟨0, 0, rfl, trivial, trivial⟩, ?_, ?_⟩
+  · refine ⟨fun _ _ => trivial, fun w hw => ?_⟩
+    cases w with
+    | none => trivial
+    | some k =>
+      have hk : k + 1 ≤ k := hw (k + 1) ⟨k + 1, rfl, trivial, trivial⟩
+      exact absurd hk (Nat.not_succ_le_self k)
+  · rintro ⟨op, _, hle, _⟩
+    exact hle
+
+#print axioms lexCost
+#print axioms Attained.isInfimum
+#print axioms attained_iff
+#print axioms infeasible_not_attained
+#print axioms infimumOnly_not_attained
+#print axioms infimumOnly_satisfiable
 
 end Aleph.ExtensionMinimum

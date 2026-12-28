@@ -77,9 +77,9 @@ def NeedApart (need : H → A) (x y : H) : Prop := need x ≠ need y
 theorem needApart_irrefl (need : H → A) : Irrefl (NeedApart need) :=
   fun _ h => h rfl
 
-/-- The image of a relation along a map: two points are related when some related pair maps to them. -/
-def Push {H : Type u} {R : Type v} (r : H → H → Prop) (f : H → R) (u v : R) : Prop :=
-  ∃ a b, r a b ∧ f a = u ∧ f b = v
+/-- The image of a relation along a map (alias of `Aleph.Relation.Push`). -/
+abbrev Push {H : Type u} {R : Type v} (r : H → H → Prop) (f : H → R) (u v : R) : Prop :=
+  Aleph.Relation.Push r f u v
 
 /-- Need-apartness pushed along the report stays irreflexive exactly when the report has no collision. -/
 theorem push_irrefl_iff_no_collision (report : H → R) (need : H → A) :

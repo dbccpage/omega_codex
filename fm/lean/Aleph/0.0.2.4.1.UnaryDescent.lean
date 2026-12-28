@@ -1,4 +1,5 @@
 import Aleph.«0.0.2.3.2.DiffInterface»
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-!
 # Aleph.«0.0.2.4.1.UnaryDescent»
@@ -6,19 +7,9 @@ import Aleph.«0.0.2.3.2.DiffInterface»
 AuthorityEffect: None.
 
 Restates `fm/lean/AnomalonCosmos/U1/UnaryDescent.lean`.
-Each declaration keeps that source statement and that source name.
-Terms are the hypotheses of each declaration.
-This module does not support an inference the source does not prove.
-One example in the source stays one example.
-The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
--/
-
-/-!
-# A readout on the observer quotient
-
-These are the two definitions and two theorems used by the U1 context
-readings and the fixed Boolean reader. Their published names remain in
-the `ObsDescent` namespace.
+Delegates `descend_exists_iff` and `descend_unique` to the canonical
+universe-polymorphic theorems in `Aleph.«0.0.2.1.1.ZeroEquivalence»`.
+Axioms used: `funext` (`descend_unique`) and `Quot.sound` (`descend_exists_iff`).
 -/
 
 namespace ObsDescent
@@ -37,28 +28,23 @@ def descend (O : DiffObs X R) (f : X → Y)
     (hf : ClassConstant O f) : ObsQuotient O → Y :=
   Quotient.lift f hf
 
-/-- **Existence iff compatibility**: a view factors through the
-quotient exactly when it is constant on zero-classes. -/
+/-- **Existence iff compatibility** (delegates to `ZeroEquivalence.unary_descends_iff`). -/
 theorem descend_exists_iff (O : DiffObs X R) (f : X → Y) :
     (∃ F : ObsQuotient O → Y, ∀ x, F (ObsQuotient.mk O x) = f x) ↔
-      ClassConstant O f := by
-  constructor
-  · intro h x y hxy
-    obtain ⟨F, hF⟩ := h
-    calc f x = F (ObsQuotient.mk O x) := (hF x).symm
-      _ = F (ObsQuotient.mk O y) := by
-            rw [obsQuotient_eq_of_zero O hxy]
-      _ = f y := hF y
-  · intro hf
-    exact ⟨descend O f hf, fun _ => rfl⟩
+      ClassConstant O f :=
+  OmegaCodex.ZeroEquivalence.unary_descends_iff (obsSetoid O) f
 
-/-- **Global uniqueness**: two factorizations agreeing on classes are
-equal on the whole quotient, because the projection is epi. -/
+/-- **Global uniqueness** (delegates to `ZeroEquivalence.unaryFactor_unique`). -/
 theorem descend_unique (O : DiffObs X R) (f : X → Y)
     (F G : ObsQuotient O → Y)
     (hF : ∀ x, F (ObsQuotient.mk O x) = f x)
     (hG : ∀ x, G (ObsQuotient.mk O x) = f x) : F = G :=
-  funext fun q =>
-    Quotient.inductionOn q fun x => (hF x).trans (hG x).symm
+  let hconst : OmegaCodex.ZeroEquivalence.UnaryCongruent (obsSetoid O) f :=
+    (descend_exists_iff O f).mp ⟨F, hF⟩
+  (OmegaCodex.ZeroEquivalence.unaryFactor_unique (obsSetoid O) f hconst F hF).trans
+    (OmegaCodex.ZeroEquivalence.unaryFactor_unique (obsSetoid O) f hconst G hG).symm
+
+#print axioms descend_exists_iff
+#print axioms descend_unique
 
 end ObsDescent
