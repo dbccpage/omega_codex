@@ -1,12 +1,16 @@
-# Prompt for the next AI in the chain — CODA pass II (ANA-105–109) and repair of CODA pass I
+# Prompt for the next AI — return to CODA, ANA-100 through ANA-110
 
-You are the next AI in a chain that is walking the omega_codex repository (github.com/dbccpage/omega_codex) component family by component family, accumulating what is actually known and what is still owed into one foundation document. The human directing this, Jeremy Carroll, states the purpose as: **know what I know (KWIK) and know what I owe (KWIO).** Read this whole prompt before touching anything.
+Jeremy Carroll is walking `github.com/dbccpage/omega_codex` family by family to **know what I know (KWIK) and know what I owe (KWIO)**. The foundation asks how a system can learn from a failure which distinctions the demand forced and which its presentation imposed. Two passes have brought CODA into that document. Your job now is to test and tighten the source papers themselves. Read this prompt in full before editing.
 
 ## The documents
 
-- **Foundation document (the accumulation point):** `experiments/.0_project_anomalon_codename_woland/the_anomalon_project_foundation_question.md`. It poses the project's fundamental question — how a system learns, from its own failures, which distinctions a demand forces and which its present way of asking has imposed — and accumulates, family by family, what the estate's papers establish about it and what remains open. Its appendix already contains a COGOPS table (rows C0–C8) and, from the pass before yours, a CODA table (rows D0–D4).
-- **Change register of the previous pass:** `experiments/.0_project_anomalon_codename_woland/CHANGE_REGISTER.md` (CODA pass I). Every change that pass made is listed with a REASON FOR and a list of REASONS AGAINST / COUNTEREXAMPLES. Changes whose AGAINST side won were withheld and appear only in the register (W-1…W-4).
-- **This prompt:** `experiments/.0_project_anomalon_codename_woland/NEXT_AI_PROMPT.md`. You will replace it with your own version for the AI after you (see Task 3).
+All three working documents live in `experiments/.0_project_anomalon_codename_woland/`.
+
+- `the_anomalon_project_foundation_question.md` is the accumulation point. Its appendix has COGOPS C0–C8 and CODA D0–D9. D0–D9 correspond to ANA-100–109 in order. ANA-110 has a targeted citation on raw closure, no D10 and no full review yet.
+- `CHANGE_REGISTER.md` contains both passes. Read both, including the exact replay blocks and pass-II decisions II-1–II-14. Append a third section. Preserve both earlier sections.
+- `NEXT_AI_PROMPT.md` is this handoff. Replace it after finishing the return audit.
+
+Pass II checked PR #1785 at `4ff2c8c5ef9343ca5ea2f6500b9482a901cc1abb`. Its atlas and Aleph trees matched the foundation links at `771b2ebc224ea4cc260999410208d853e473ddef`. Resolve the current working revision and paths before relying on old receipts. Follow the repository's `AGENTS.md`. The source paths below are relative to the repository root.
 
 ## Standing rules (do not negotiate these)
 
@@ -19,62 +23,59 @@ You are the next AI in a chain that is walking the omega_codex repository (githu
 7. **Names are the author's.** Do not normalize names, acronym expansions, or titles in source material, even when sources disagree with each other (CODA's own papers disagree: ANA-101/104 print "Authorization," ANA-100's CODA-19 fixes "Authority"). Record discrepancies; never silently repair them.
 8. **AuthorityEffect: None.** Nothing you write grants authority, certifies a deployment, or promotes a `DECLARED_POLICY` to a result.
 
-## Task 1 — Repair or concede the previous pass's counterexamples
+## Task 1 — Resolve or carry forward every contested change
 
-Read the pass-I change register in full. For **every** REASONS AGAINST entry under C-1…C-6 and every near-miss under W-4, produce a disposition in your own register, one of:
+Read the register before accepting a row. Account for every pass-II REASONS AGAINST item under II-1–II-14, including the two separate decisions under II-10, all inherited STILL OPEN items, and any new counterexample you find. Give each a locator and exactly one disposition.
 
-- **REPAIRED — by evidence:** you found the missing evidence in the repo (name the file, declaration, build or test, and how you checked it — a fresh `lake build` at the package's pinned toolchain and a `#print axioms` rerun outrank a stored `axiom_report.txt`, which outranks a ledger's say-so);
-- **REPAIRED — by narrowing:** you edited the foundation-document change so the counterexample no longer applies (quote the before/after text; narrowing that empties the change of content is a concession, not a repair — say so);
-- **CONCEDED — reverted:** the counterexample stands; remove or rewrite the pass-I change in the foundation document and record what was removed;
-- **STILL OPEN:** you could neither repair nor bring yourself to concede; state exactly what evidence would settle it and why you could not obtain it.
+- **REPAIRED — by evidence** requires the file, declaration or test, hypotheses, revision, toolchain and actual outcome. Fresh relevant build and axiom replay outrank stored output, which outranks a ledger alone.
+- **REPAIRED — by narrowing** requires verbatim before/after quotations showing what survives. An empty claim is a concession.
+- **CONCEDED — reverted** requires naming the text withdrawn or rewritten and the surviving counterexample.
+- **STILL OPEN** requires the precise missing evidence, why you could not obtain it and what check would settle it.
 
-The pass-I AGAINST entries most needing your attention (the full list is in the register; these are the ones its author flagged as unrepaired):
+Start with these debts.
 
-- **C-1(2):** No CODA result was independently re-verified in pass I — no build, no test run. ANA-102's ledger records a predecessor implementation that *assumed its conclusions as structure fields* behind an empty axiom report. Rebuild at least the ANA-100 and ANA-103 Lean roots at their pinned toolchains, rerun their axiom audits, and run the ANA-101 A-T9 retention tests (`code/tests/test_a_t9_retention.py`) and the ANA-103 bridge tests. Report what actually passes; downgrade any foundation-document sentence whose evidence fails.
-- **C-2(1)/(2) and W-3:** Verify the six-senses obstruction table against its owners: open ANA-107 (FDA), ANA-108 (FOC), ANA-110 and confirm or correct the Γ₂ rows; census `fm/lean/Aleph` for `Obstruction.O` and `O_symm` and confirm the ownership claim the foundation document now repeats.
-- **C-3(1)/(3)/(4):** The ε-decoder sentence imports a pseudometric the foundation contract never supplies, bounds decoders rather than memory updates, and does not convert answer-distance into the document's cost currencies. Either find, in the estate, the missing links (a supplied metric on answers in the Omega/SymbolGame setting; an update-compounding version of the bound) or narrow/concede.
-- **C-4(2)/(3)/(4):** Open ANA-103's `lean4/Algebra.lean` and `axiom_report.txt` and confirm `exact_on_image`'s axiom posture yourself; determine whether the witnessed `ImagePoint` construction yields a factor *function* with the same universal property as ANA-100's subtype factor or only a checked lookup; and read Aleph's third construction (`Aleph.Discovery.FiberWidth.factors_iff_recoverable_and_nonempty_of_nonempty_report`, `fm/lean/Aleph/0.2.1.3.1.FiberWidth.lean`) — recompiling it if you cite its price — so the foundation document's pricing paragraph accounts for all three constructions.
-- **C-5(3):** CODA-09's general sampling claim is prose on its analytic half. Either find a mechanized form in the estate or make sure no foundation-document sentence leans on more than the one replayed polynomial instance (samples at 0, 5, 10; integrals 50 vs 4201/84).
-- **C-6(1)/(3):** A-T9 has no single Lean declaration and its representative-vs-minimum gap is exhibited for one sheared projection in ℓ¹. State the dependence (which projections/norms exhibit the gap, which do not — e.g. orthogonal projections in ℓ²) from evidence, or narrow the foundation row's gloss.
-- **W-4(2):** Open `Aleph.Refinement.Joint` and confirm that the proved statement matches ANA-100's prose claim that the joint report is "the least refinement that keeps both," in the class the foundation document's leastness condition requires.
-- **W-1:** The "anomalon" definition stays withheld unless the CODA return pass (see Roadmap) settles the term across ANA-100/101/105–110. Do not un-withhold it in your pass.
-- **W-2:** The authority policies stay out of the handover section unless you find *enforcement* evidence (an implementation that checks them, not a model that states them). Distinguish the three seven-guard records (FDA g₁–g₇; the finite CODA firewall; Aleph `SevenGuards`) by name wherever guards are mentioned.
+1. **II-1/2, C-1(1,5), C-5(4).** Each checked ANA-102–109 main Markdown file differed from its deposited manifest. The 2026-12-15 alignment edits did not refresh the historical releases. Check source and release identities separately. Reconcile current claims with ANA-100's seventeen-source inventory and with Q/CS/CS-Q version dependencies. Keep the frozen evidence intact. Record current source checks separately.
+2. **II-2.** ANA-100's `code/tests/test_coda_core.py::test_evidence_without_grant_and_actual_legacy_counterexample` failed because `source_manifest.json` is absent. The expected `docs/source_archive/coda_discipline_core.py.txt` is missing too. Recover authentic provenance or narrow the archived replay claim. The local `code/coda_discipline_core.py` counts arrow keys while mapping e and g to the same point span. The test cited by CODA-12 checks keys and costs. Test represented values with exact data. Compare ANA-109's regular-action examples without closing CODA-17 by example.
+3. **II-3/10/11.** Reproduce both exact blocks in the register. On x = 1 with d₀ zero, d₁ identity and unit weights, ANA-110 §1.3 uses raw Γ₂ = 1. ANA-108 with a₂ identity gets repaired Γ₂ = 0 by u = −1. ANA-109 `functor_foc_sharp` has no a₂ argument and computes raw closure when d₁ is present, despite the monograph's “cheapest next-stage leftover” wording. Review the absent-d₁ default too. Check ANA-100 §2.0 for weight and notation compression. Distinguish a diagnostic from a refusal and a finite-list replay from global stabilization.
+4. **II-4/5/6/7/12.** Keep the pseudometric, error units, single-readout scope and real halving explicit. Supply a real bridge before claiming update error composition. Check `ImagePoint` versus subtype selection, uniqueness versus existence, and `total_factor_of_inhabited` selecting on realized points and defaulting elsewhere. Test Q-T4 when midpoint equals x. A-T9 needs the projection, equal image and finite rational ℓ¹ terms. `joint_least` requires total readers for both coordinates. Keep the small control examples.
+5. **II-8/9.** OR's GTOR-21 leaves H3′′ open even after unique pair gluing. Compare target binding and one supporting arrow in Lean against the Python default. For MUR, preserve demand inequality separately from report equality. Audit `noThirdAuthoritySource`, Boolean loss versus rational charges and the law fields of `LossAlgebra`. Neither a verified square nor repeated charges certify a new target decision or accumulated error.
+6. **II-10/11/13/14 and W-4(3,4).** Compare FDA-D3 `derive_guards`, the historical finite CODA application firewall and Aleph `SevenGuards` by field. The historical ref `0e1e7d5f16887317a93c42622b91b47add54e2ef` in ANA-109 was unavailable in this repository. Locate its real owner before citing it as executed. Also check the different live Python and Rust `SevenHaltGuards` listed in II-14. Investigate GTLA-06's external-seal wording against `ProblemInstance` and the declared model token. Resolve “Authorization” in 101/104/105/106 versus CODA-19 and the numbered ninth GTLA row under eight-layer captions without silently changing the author's names. Distinguish GTLA's six cited jobs, eight research components and runtime order. Preserve the withdrawn categorical no-map claim as a withdrawal. Trace the historical `anomalon_exists` axiom in ANA-100 §10.2 to its own evidence. Keep W-1 and W-2 withheld unless the respective cross-paper definition and real enforcement questions are settled.
 
-## Task 2 — Repeat the operation for CODA papers 105–109
+## Task 2 — Audit CODA at the source
 
-Read each of the following **in full** — paper, claim ledger, change log — and sample the `lean4/` and `code/` substance (open the files the ledgers cite; do not trust a listing):
+Read each current paper, ledger and change log in full. At the pass-II pin the package directories under `atlas/` were as follows.
 
-- `atlas/ANA-105-CODA-OR` (Omniversal Re-Presentation)
-- `atlas/ANA-106-CODA-MUR` (Meta-Unifying Re-Presentation)
-- `atlas/ANA-107-CODA-FDA` (Finite Descent Authority)
-- `atlas/ANA-108-CODA-FOC` (Finite Obstruction Calculus)
-- `atlas/ANA-109-CODA-GTLA` (the GTLA monograph — note it has no `paper.md`; its main document is a monograph file. Find it and read it.)
+| Directory | Particular check |
+|---|---|
+| `ANA-100-CODA` | Reconcile CODA-01–26, proof map, ownership, historical sources and countermodels. |
+| `ANA-101-CODA-A` | Check the additive versus linear results, A-T8 retirement and A-T9. |
+| `ANA-102-CODA-Q` | Rebuild the Mathlib wrappers and check that the current theorems derive their conclusions. The predecessor stored them as fields. |
+| `ANA-103-CODA-CS-Q` | Check realized versus total factors, the indiscrete pseudometric counterexample, abstract scale and Boolean versus real examples. |
+| `ANA-104-CODA-CS` | Separate refinement, observation equality and terminalizer policy. |
+| `ANA-105-CODA-OR` | Check OR-T1–T10, version headers, target agreement and the H3′′ boundary. |
+| `ANA-106-CODA-MUR` | Check both square formulations, no-terminal countermodel, loss types and assumed laws. |
+| `ANA-107-CODA-FDA` | Check optional packet absence, the impossible empty-packet-type premise, operational versus regime standing and the two soundness hypotheses. |
+| `ANA-108-CODA-FOC` | Check the abstract partition, supplied P1–P4, separator versus optimal bounded dual and the finite registry. |
+| `ANA-109-CODA-GTLA` | Read `coda_gtla_monograph.md` instead of `paper.md`. Separate local record theorems, vendored A, cited jobs, Python routines and policy. |
+| `ANA-110-CODA-PRIM-AXIOMATICS` | First full read. Check the gauge assumptions, raw closure, every claimed formal path and finite replay. The pinned directory has no `lean4/` despite ledger links. Locate or mark missing evidence. |
 
-Then update the foundation document exactly as pass I did: extend the CODA appendix table with rows D5–D9 in the established format ("what bears on this foundation and where it stops"), add body text only where a result prices, bounds or blocks something the body already discusses, and write a full change register for your pass (append to `CHANGE_REGISTER.md` under a new pass heading — do not overwrite pass I's register; the registers accumulate like the document does).
+Review for correctness, terseness and proof tightness in Lean and Rust/Python. Open the actual cited files, inspect theorem statements and bodies for supplied conclusions and test the strongest counterexamples. Fix demonstrated errors **in the papers**. Log each correction in the affected package's own `paper_change_log.md`, align claim ledgers and repair the relevant proof or executable checks where the evidence warrants it. Preserve historical artifacts. No authority, publication or deployment follows. Respect canonical ownership and do not duplicate a proof just to fill a path.
 
-Expect, and check for, at least these pressure points (verify each against the papers; do not take this list's word for any of them):
+Pass II rebuilt ANA-100 on 4.33.0 and ANA-101, 103–107 and 109 on 4.34.0-rc1. Their eight named censuses matched the stored lists. Only `TerminalCompleteness.lean` and `L20AKernel.lean` were run for 108 after stopping the Mathlib download. ANA-102 was not rebuilt. Aleph's `FiberWidth` and `Refinement` targets were rebuilt on 4.35.0. The register gives exact commands and Python subsets. Reuse only receipts matching the actual revision inputs, toolchain and flags. Recheck changed declarations and audit both outstanding Mathlib packages. Run only one heavy build at a time. Do not let zero axiom dependencies conceal assumed fields.
 
-- ANA-100's CODA-07 covers MUR transport with one commuting-square proposition and explicitly denies norm preservation and authority transfer; ANA-106 is where the transport theory actually lives. If pass I's D0 row now understates or misstates MUR, that is a *correction* to the foundation document and needs full register treatment.
-- ANA-108 owns the linear-residual sense of "obstruction" and the repaired-closure Γ₂ that pass I could not vouch for (W-3). Your pass is where the six-senses table is earned or corrected.
-- ANA-107 (FDA) is where the seven guards g₁–g₇ are defined (`coda_fda_core.derive_guards` per ANA-100). Establish whether FDA's guards, the finite CODA application's firewall, and Aleph's `SevenGuards` are three records or fewer — by reading them, not by counting to seven.
-- ANA-109 is the authority architecture (GTLA) that ANA-100's Definition 8.1 calls "an editorial and research organization, not a theorem." Test the monograph against that fence.
-- ANA-105 (OR) owns the gluing obstruction; both bridge papers (ANA-103, ANA-104) left "authorized glue of overlapping shadows (H3′′)" unproved. Establish OR's actual posture on it — proved, fenced, or open — and what its Lean actually mechanizes.
-- Watch for the same failure ANA-102's ledger confessed (conclusions assumed as structure fields) in any package whose axiom report is empty or whose declarations you cannot find.
+Bring demonstrated corrections back to D0–D9 and assess a D10 for ANA-110. Give every proposed addition or correction a REASON FOR, strong REASONS AGAINST and an explicit adopted or withheld decision. Restrict body additions to results that bound, price or block an existing claim. State exactly what changed, what was checked and what remains owed.
 
-## Task 3 — Write the prompt for the AI after you
+## Task 3 — Leave a complete handoff for the LGGR pass
 
-Replace this file with a complete, self-contained prompt for your successor, in this same format: the documents, the standing rules (carry them forward verbatim in substance), a Task 1 repairing *your* unrepaired counterexamples with the same disposition discipline, a Task 2 naming the next family per the roadmap below, and a Task 3 instructing them to write the prompt after theirs. Your successor must be able to work from your prompt alone, without having seen this one — include every fact about the state of the exercise they need (which rows exist, which changes are contested, which evidence is stale).
+Replace this prompt with a self-contained successor covering the three documents, standing rules, current pins and rows, contested decisions and verification limits. Its first task must resolve your counterexamples with the four dispositions. Its second must read the LGGR family in full, inspect implementations, update the foundation with bounded rows, and append a register with FOR/AGAINST and withheld changes. Its third must leave the next handoff.
 
-## Roadmap (the chain must not lose this)
+## Roadmap and finish condition
 
-1. **CODA pass I** — ANA-100…104 → foundation rows D0–D4. *(Done; register in CHANGE_REGISTER.md.)*
-2. **CODA pass II** — ANA-105…109 → rows D5–D9, plus repair of pass I. *(Your pass.)*
-3. **Return to the CODA papers themselves** — ANA-100…110 (including ANA-110, unread by either pass so far): audit each paper for correctness, terseness, and proof tightness in Lean and Rust/Python; fix what is wrong *in the papers* (with their own change-log entries), not only in the foundation document. Known starting debts: the "Authorization"/"Authority" header inconsistency (ANA-101, ANA-104 vs CODA-19); ANA-101's nine-row "eight layers" table; the three seven-guard records; ANA-100's Γ₂ notation compression in §2.0; stale deposit checksums after the 2026-12-15 alignment edits; the `anomalon_exists` axiom recorded in the historical source ledgers (ANA-100 §10.2) whose current disposition is "historical or open until individually re-established."
-4. **LGGR pass** — repeat the whole operation (read in full, update the foundation document, register with FOR/AGAINST, withhold where AGAINST wins) for the LGGR papers, `atlas/ANA-090`…`ANA-098`. Note before starting: ANA-098's spine links point at `../ANA-005-LGGR/`, which no longer exists at atlas top level — establish the LGGR folders' current names and internal numbering from the repo, not from citations.
-5. **Continue family by family** through the remaining atlas (the `atlas/llms.txt` index, where present, gives the census) until the foundation document carries the whole estate's KWIK/KWIO — then the exercise's final phase is Jeremy's review of the accumulated document.
+1. CODA pass I covered ANA-100–104, D0–D4. Pass II covered 105–109, D5–D9, and reviewed pass I.
+2. This return pass covers ANA-100–110 at the source. Do not skip ANA-110.
+3. Next comes LGGR. At the pass-II pin, `atlas/ANA-090-LGGR-I` through `ANA-098-LGGR-IX` exist. Recheck names and internal numbering. ANA-098's older spine points at `../ANA-005-LGGR/`, absent at atlas top level.
+4. Continue through the remaining atlas family by family, checking `atlas/llms.txt` where present, then leave the accumulated document to Jeremy for review.
 
-## KWIK / KWIO — the point of the exercise
-
-The foundation document is succeeding exactly to the extent that a reader can answer, from it alone: *what can we now reconstruct, under a change we have never seen, because of something we once got wrong* — and what, precisely, we still owe before we can claim more. Every row you add should make one of those two lists sharper. If a change makes neither list sharper, withhold it and say why.
+A reader should be able to tell, from the foundation alone, what can now be reconstructed under an unseen change because of a previous failure, and what evidence is still owed. Withhold additions that sharpen neither answer.
 
 **AuthorityEffect: None.**

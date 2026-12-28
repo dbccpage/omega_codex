@@ -172,3 +172,197 @@ Discipline of this register: every change made to the document appears below wit
 - Changes withheld: **4** (W-1, W-2, W-3, W-4 — W-4 being the null correction, recorded as a finding).
 - Counterexamples / reasons against raised: **25** across the adopted changes (C-1: 5, C-2: 3, C-3: 4, C-4: 4, C-5: 4, C-6: 4, plus the narrowing note in C-2) and **8** across the withheld items (W-1: 3, W-2: 3, W-3: 2, W-4: 4 near-misses examined) — **33** total entries, of which the unrepaired ones are enumerated in NEXT_AI_PROMPT.md.
 - Document size: 54,671 B → the staged revision adds the CODA subsection (≈5.9 KB) and two body sentences; no existing text was deleted or rewritten.
+
+---
+
+## CODA pass II — ANA-105 through ANA-109 and review of pass I
+
+**Revision checked** `4ff2c8c5ef9343ca5ea2f6500b9482a901cc1abb` on PR #1785. The `atlas` and `fm/lean` trees match the foundation links at `771b2ebc224ea4cc260999410208d853e473ddef`. The foundation document is the only accumulation point. No paper, deposited artifact, implementation or ownership assignment changed. **AuthorityEffect: None.**
+
+Read the five complete manuscripts (including ANA-109's `coda_gtla_monograph.md`), their `paper_claim_ledger.md` and `paper_change_log.md`, and the cited implementations for the claims below. ANA-110 was opened for its terminology, §1.3 and ledger E1–E6 only. The review of earlier CODA work is targeted. The local atlas packet query could not reach PostgreSQL. The source references here come directly from the pinned Git trees.
+
+### Evidence from this pass
+
+Ledger labels in D0–D9 are quotations from each package. The following checks are independent of those labels. For each complete build, from the package's `lean4/` directory, ran `lean --version`, `lake build`, then `lake env lean Census.lean`. Compared the named axiom lines with `axiom_report.txt` ignoring ordering and whitespace. All eight matched. ANA-100's separate `lake env lean AxiomAudit.lean` also passed. A count covers the listed declarations only. The tests below used Python 3.12 and `python -m pytest -q` with the indicated paths relative to each package's `code/tests/` (ANA-100 run from `code/`, the others from the package root).
+
+| Package | Fresh Lean result | Fresh Python result |
+|---|---|---|
+| ANA-100 | 4.33.0, 20. Both image factor specification and equivalence use `Classical.choice`, uniqueness uses `Quot.sound`, 17 have no dependencies. | `test_coda_core.py` had 51 passes and one failure in `test_evidence_without_grant_and_actual_legacy_counterexample`. See II-2. |
+| ANA-101 | 4.34.0-rc1, 73. `Coda.A.quotient_universal` uses `Quot.sound`. No single A-T9 declaration. | `test_a_t9_retention.py` 3 passed, including 40 seeded compatible cases and the unrelated projection regression. |
+| ANA-102 | 4.34.0-rc1, source and ledger only. | No run. |
+| ANA-103 | 4.34.0-rc1, 80. 75 without dependencies. See II-4 and II-5. | Entire `code/tests` 103 passed. |
+| ANA-104 | 4.34.0-rc1, 35. Of CS-T1–T5 only `family_observation` uses an axiom, `Quot.sound`. | No run. |
+| ANA-105 | 4.34.0-rc1, 25. OR-T1–T3 and the empty-support implication have no dependencies. | `test_coda_or.py` 15 passed. |
+| ANA-106 | 4.34.0-rc1, 43. Composition, pasting, collision transport, concrete no-terminal example and Boolean sum laws have no dependencies. | `test_coda_mur.py` 36 and `test_mur_finite_contract.py` 10 passed. |
+| ANA-107 | 4.34.0-rc1, 16. T5/T6 use `propext`. T2, C1, T7 and T8 have no dependencies. | `test_coda_fda.py` 18 and `test_fda_pipeline_integration.py` 41 passed. |
+| ANA-108 | 4.34.0-rc1. Stopped the optional full build during the Mathlib clone. Ran `lean TerminalCompleteness.lean` and `lean L20AKernel.lean` directly. All 7 and 5 respective axiom queries reported none. | `test_finite_obstruction.py` 18 and `test_foc_conformance.py` 8 passed. |
+| ANA-109 | 4.34.0-rc1, 21. T1–T5 have no dependencies, the T6–T10 evaluator and disjointness results use `propext`. | `test_coda_gtla.py` 35 and `test_review_regressions.py` 55 passed. |
+
+In `fm/lean`, Lean 4.35.0, ran `lake build 'Aleph.«0.2.1.3.1.FiberWidth»' 'Aleph.«0.0.0.0.4.Refinement»'`. All 16 jobs completed, with deprecation warnings. This included `FiberDescent` and the obstruction owner. The axiom outputs below are from this run. Rechecking an owner does not imply that a bridge to CODA was compiled.
+
+### Pass-I dispositions
+
+The individual numbers control. The pass-I counts paragraph adds a narrowing note to the 24 numbered objections under C-1…C-6 and discusses W-4 separately. All 24 and the four W-4 near-misses are addressed here. W-1–W-3 are reconsidered below. Exact before/after quotations for narrowing follow the decisions.
+
+| Item | Disposition | Why, or what would settle it |
+|---|---|---|
+| C-1(1) | STILL OPEN | Compared each main Markdown file against its entry in `MANIFEST.sha256` for ANA-102–109. All eight differ. A fresh source build cannot repair deposit identity. Need versioned reconciliations for the aligned sources, including missing provenance for 100/101. Preserve historical deposits. |
+| C-1(2) | REPAIRED — by evidence | The absence of any replay is repaired by the table above. The CODA-12 historical check failed and D0 now says so. II-2 and II-10 retain the independent gaps. |
+| C-1(3) | REPAIRED — by evidence | CODA-19 and ANA-100 §2.0 distinguish witnessed relation, leftover and diagnostic. D1 specifies the image, D8 the two quotient spaces, D9 the program branch. Nothing identifies a Lift–Forget round trip with a linear quotient. |
+| C-1(4) | REPAIRED — by evidence | Compared both Git revisions and resolved each paper and ledger at the full base SHA. Renumbering a later branch leaves those tree entries intact. Long-term availability still depends on the host retaining the objects. |
+| C-1(5) | STILL OPEN | Read ANA-101's claim map and sampled ANA-100's contracts and normal forms. That does not recover the seventeen historical sources. Need the source inventory, exact transcripts and claim-by-claim checks. Neither the manifest nor the archived CD-12 file exists in this tree. |
+| C-2(1) | REPAIRED — by evidence | See II-3 and II-10. ANA-110's notation and §1.3 explicitly use raw closure. ANA-108 §6 allows a second repair. FDA-C1 and GTLA-T9 are about outcomes. |
+| C-2(2) | REPAIRED — by evidence | Censused `O` and `O_symm` under `fm/lean/Aleph`. In `0.0.0.0.3.Obstruction.lean` lines 48–49 and 157–159, arbitrary types X, R, Q give `pi a = pi b ∧ need a ≠ need b`. Symmetry has no axiom dependencies. The separate `AlephCore.Kernel` namespace does not change the cited name. |
+| C-2(3) | REPAIRED — by evidence | D8 and D9 now present an actual ambiguity within the appendix. One scalar example yields two outcomes. It earns the warning even for a reader who follows no links. |
+| C-3(1) | REPAIRED — by narrowing | II-4 requires the task to supply the answer pseudometric. `atlas/ANA-004-SYMBOLGAME/lean/SymbolGame.lean` lines 12395–12414 supply only nonnegativity in `QMetric` and a Boolean example. The interface lacks symmetry and a triangle law. |
+| C-3(2) | REPAIRED — by evidence | Rechecked `Coda.CSQ.approximate_collision_bound`, `metric_zero_error_implies_equality` and `pseudometric_zero_error_does_not_imply_equality` on 4.34.0-rc1. All three report no axiom dependencies. |
+| C-3(3) | REPAIRED — by narrowing | II-4 restricts the estimate to a single readout. MUR adds recorded charges. CSQ-T3 takes a supplied monotone scale. Neither gives an update recurrence. |
+| C-3(4) | REPAIRED — by narrowing | II-4 names answer-distance units and leaves conversions owed. A rescaling of distance changes ε without changing the number of probes. |
+| C-4(1) | REPAIRED — by evidence | Opened `SymbolGame.lean` lines 235–259. `unique_realized_decoder_iff` selects by `Classical.choose`. `decode_with_section_correct` takes a section and its right-inverse law. Left the review's sentence intact. |
+| C-4(2) | REPAIRED — by evidence | ANA-103 `lean4/Algebra.lean` lines 32–78 gives an actual function, agreement on injected points, invariance under equal values and function uniqueness. This is the corresponding recovery property on a different carrier. No witness selector on the bare subtype follows. |
+| C-4(3) | REPAIRED — by evidence | Both stored and fresh axiom reports agree for ANA-100 and 103. See II-5 for the distinction between existence, uniqueness and totalization. |
+| C-4(4) | REPAIRED — by evidence | Rebuilt `Aleph.Discovery.FiberWidth.factors_iff_recoverable_and_nonempty_of_nonempty_report`. Its exact right side is `Recoverable p q ∧ (Nonempty R → Nonempty Q)`, with `propext`, `Classical.choice`, `Quot.sound` for the equivalence. |
+| C-5(1) | REPAIRED — by evidence | ANA-102 `lean4/Algebra.lean` directly imports Mathlib completion, rational instances and real square roots. This dependency is needed to interpret D2's ledger. |
+| C-5(2) | REPAIRED — by narrowing | II-6 replaces the broad claim about finite shadows with the actual analytic scope. Q-T4 bounds error and does not require strict inequality between the value and midpoint. |
+| C-5(3) | REPAIRED — by evidence | `test_sample_collision_has_exact_positive_area_difference` passed. `code/coda_core.py::sample_collision` squares u(u−1/2)(u−1) with u=x/10 and integrates coefficients using `Fraction`. Equal values at 0,5,10, difference 1/84. Only that example is used. |
+| C-5(4) | STILL OPEN | The common Git pin fixes the versions read together. It does not establish release compatibility. Need a matched version map for Q 3.1.1, CS 1.2 and CS-Q 3.0.1 with verified artifacts and cross-package interfaces. No such check was made by the standalone builds. |
+| C-6(1) | REPAIRED — by narrowing | II-7 keeps the A-T9 ledger class and stated rational terms. The three tests do not turn the result into a Lean theorem. |
+| C-6(2) | REPAIRED — by narrowing | II-7 confines the example and the closing sentence to projection representatives under ℓ¹. No implication for arbitrary stored records. |
+| C-6(3) | REPAIRED — by evidence | Independently checked both projections with `is_projection`, `residual` and `LinearRepairProblem.quotient_l1_distance`. Details in II-7. The random test alone does not check the quoted shear. |
+| C-6(4) | REPAIRED — by evidence | D0's matching primal and dual certify an optimum. D1 varies the projection while holding the optimization problem fixed. The second test distinguishes the two claims. |
+| W-4(1) | REPAIRED — by evidence | The three constructions in C-4 and the separate Symbol Game proof can coexist. ANA-103's total proof does contradict the pass-I account of where choice is used. Corrected in II-5. |
+| W-4(2) | REPAIRED — by evidence | `0.0.0.0.4.Refinement.lean` lines 33–62, `joint_adequate`, `joint_eq_iff`, `joint_least`, all without axiom dependencies. See II-12 for the precise class. |
+| W-4(3) | STILL OPEN | The headers of 101, 104, 105 and 106 all print “Authorization”. CODA-19 fixes “Authority”. The return pass needs a logged source resolution preserving the historical forms. This pass has no remit to change paper headers. |
+| W-4(4) | STILL OPEN | 101, 104–106 and the GTLA monograph still number GTLA as row nine under eight-layer language. 107 and 108 explicitly call the table runtime order. Need the return pass to reconcile the table captions with ANA-100 Definition 8.1. |
+
+### Decisions on the foundation text
+
+**II-1 — ADOPTED, attribution and replay note, D4.** **REASON FOR** — Five papers have become ten. The previous account of unrun checks would misdescribe this addition. D4 now separates ANA-104's citation from the fresh Aleph dependency build. **REASONS AGAINST** — A successful census may miss declarations and cannot expose every circular premise. The source pin differs from the review pin. No current build updates an old archive. Keep the pins and partial runs explicit. The review of D2 is source-only.
+
+**II-2 — ADOPTED, D0 scope and failed replay.** **REASON FOR** — `Boundaries.lean::transport_factor` consumes a square and a target factor, while CODA-08 is the Boolean triangle. Neither is a tie theorem. The 20 checks span the package. CODA-09 has the one replay described above. The CD-12 test failure requires a downgrade. **REASONS AGAINST** — Missing inputs do not refute the counterexample. In the current `code/coda_discipline_core.py` lines 263–331, e and g have the same endpoints, one middle point and identical legs (0,). The checker counts distinct dictionary keys. The current `test_coda_discipline.py::test_cd12_faithful_groupoid_embedding_and_two_level_cost` checks that count and costs, with no call to the archived audit. `audit_legacy_embedding.py` first needs `source_manifest.json` and then `docs/source_archive/coda_discipline_core.py.txt`. Both are absent. Retain the ledger's `FINITE_COMPUTATION` attribution, source inspection and Lean `constant_map_not_injective` separately. GTLA's finite regular action does not settle CODA-17.
+
+**II-3 — ADOPTED, qualified owners and closure example.** **REASON FOR** — C-2 and W-3 now have direct corroboration from the owners. **REASONS AGAINST** — Copying ANA-100 §2.0 would erase the weights and could turn exhaustion into a fixed global predicate. ANA-110's notation is unweighted on C². A general exact sequence connecting the kernels remains a proposal in ANA-108. Keep the six senses in prose and compute a single separating example. W-3's verbatim table stays **WITHHELD**.
+
+**II-4 — ADOPTED, decoder bound and D3.** **REASON FOR** — The checked conclusion is ε + ε using symmetry, triangle, monotonic addition and transitivity. Division by two belongs to the real-valued reading. **REASONS AGAINST** — An indiscrete pseudometric hides every difference. A decoder need not attain the lower bound. The estimate does not cover set-valued successes, update stability or cost conversion. Keep only the supplied-distance example. The closing phrase “an exact price” is withdrawn because a lower bound alone gives no optimal construction.
+
+**II-5 — ADOPTED, choice paragraph and D3 extension.** **REASON FOR** — ANA-100 `Foundations.lean` selects a witness from an existential. ANA-103 `exact_on_image` uses `fun pt => q pt.witness` without axiom dependencies. Its `image_factor_unique` uses `Quot.sound`. Lines 218–228 of `Algebra.lean` use `Classical.choose hz` on a realized label and `default` off the image, the reverse of the implication in the old gloss. The proof takes `[Inhabited Y]` and uses `propext`, `Classical.choice`, `Quot.sound`. **REASONS AGAINST** — A witness may already contain the answer. Existence of this function does not yield a procedure to recover a witness. Aleph states a logical condition on existence, without assigning a computational cost or showing choice indispensable. Do not transfer these dependencies to every decoder.
+
+**II-6 — ADOPTED, D2 and closing scope.** **REASON FOR** — Q-T1–T3 concern completion and extension. Q-T4/T5 use real inequalities and bisection. At lo = 0, x = 1, hi = 2 the midpoint equals x, contradicting “never”. **REASONS AGAINST** — The old language may mean that an enclosure does not identify the value. That valid point survives the correction. An independent analytic replay and the compatibility check in C-5(4) remain outside the evidence.
+
+**II-7 — ADOPTED, D1 and closing scope.** **REASON FOR** — In rational coordinates take d₀ = (1,0)ᵀ, x = (0,1) and C(a,b) = (a+kb,0). At k = 2 and 0 the residuals are (−2,1) and (0,1), respectively. Both problems minimize |t|+1 at t = 0. **REASONS AGAINST** — The second projection attains the minimum. Dropping image equality permits C = I and d₀ = 0, with zero residual at x = 1 but distance 1. No claim about other norms, all optimizers or persistent registration survives those controls.
+
+**II-8 — ADOPTED, D5.** **REASON FOR** — ANA-105 `Algebra.lean` constructs a triple and checks uniqueness by its projections. `gluing_requires_overlap` and `incompatible_countermodel` supply necessity and the Boolean failure. **REASONS AGAINST** — Three constraints x=y, y=z, z≠x can each have solutions with no common assignment. That is a different problem from joining two supplied pairs. `D01D02Records.lean::HasAuthority` includes target binding, a supporting arrow and local flags. `L02SupportSieve.lean` exposes the old target mismatch. `code/coda_or_core.py::evaluate_comparison_authority` normally requires *all* sources to support, stricter than one. OR-T8 defines the assumption as False. None of this discharges GTOR-21 or establishes impossibility. Keep authorized cover gluing open.
+
+**II-9 — ADOPTED, D6 and the two-case replay in the body.** **REASON FOR** — `Algebra.lean::collision_transports` transports equality. `T01CertificatePasting.lean` composes squares. With a change of question, check whether the target demand still separates the pair (ANA-106 §3 prose). A constant target demand loses that inequality even with the identity state map. **REASONS AGAINST** — No failure of the new, weaker task follows. Global injectivity of an answer translation would suffice but is unnecessary. `L02TerminalNonBypass.lean` has a commuting Bool-to-Unit example with no terminal. In `T03T04T05LossNoCreation.lean`, `lossy_no_creation` projects `noThirdAuthoritySource`. `T04LossAlgebra.lean` takes associativity as a field, whereas `loss_sum_assoc` checks the Boolean instance. `code/coda_mur_core.py` adds rational masses, checks a finite carrier and cannot identify a repeated charge with newly lost information. Withhold an additive error law.
+
+**II-10 — ADOPTED, D7 and D8, separate sources.**
+
+- **D7 REASON FOR** — `GtfdaAuthorityCore.lean` indexes `Authority` by a packet and path. A missing supplied packet is `none`. `FDA.lean::standing_sound` requires two soundness hypotheses. Its unit countermodel makes verification and the recorded grant true while truth is false. **REASONS AGAINST** — A packet with empty carrier exists, so `uniform_non_creation` has an impossible premise. The Lean record does not enforce finite enumeration or derive its propositions from Python. `coda_fda_core.py` accepts attestations. The separate `coda_fda_pipeline.py` checks bound candidates, stage snapshots and two runs. Agreement cannot exclude a transient change or validate the verifier's meaning. No automatic embedding of operational into regime standing was found.
+- **D8 REASON FOR** — ANA-108 §2 and `code/foc_core/diagnosis.py::diagnose` price both repair images. A feasible annihilator alone can miss a direction. At A = e₁, x = e₃, z = e₂ it pairs to zero but the distance is 1. Require equal feasible primal and dual objectives. **REASONS AGAINST** — `TerminalCompleteness.lean` case-splits on image membership and `d1 x = z2`. A repaired reading requires instantiating the latter in the second quotient. `L20AKernel.lean::FOCSep` supplies positive definiteness twice, kernel identification and preservation of zero (P1–P4). `FOC.lean::separator_exists` gives nonzero pairing, without a coordinate box or an optimal objective. Real compactness does not certify rational attainment. A replay showing no improvement rules it out only on that list. The full Mathlib build, a mechanized numerical LP theorem and the general raw-to-repaired bridge remain separate debts.
+
+**II-11 — ADOPTED, D9.** **REASON FOR** — `T02MasterNormalForm.lean` reads supplied flags and natural distances. `T03AuthorityFirewall.lean::observation_collision_distinct_authority` exhibits equal distance pairs with opposite `IsAuth` outcomes. This instantiates the pattern of `Aleph.Obstruction.O` on the indicated report and demand by inspection. The Python implementation also exposes a concrete limit on the monograph's claim about the second distance. **REASONS AGAINST** — The Lean theorem never computes the distances or authenticates a licence. Python's `ProblemInstance` can construct an unauthenticated token from a Boolean. The GTLA-06 ledger language about a verified external seal needs review against §5.1. `T01SpanPullback.lean` gets subadditivity by defining the cost as the sum. The copy of `A.lean` is vendored. None of these supplies a composition theorem for the architecture or a second owner for the companion results.
+
+**Exact replay for II-3, II-10 and II-11.** Run each block with the named package's `code/` on the import path, in separate interpreters. These are observations of the pinned implementations. ANA-110's raw value follows directly from its definition. The absent a₂ field is the reason the second evaluator cannot express the same repair terms.
+
+```python
+# ANA-108
+from sympy import Matrix
+from finite_obstruction import FiniteObstructionPacket, diagnose
+p = FiniteObstructionPacket.create(d0=Matrix.zeros(1, 0), d1=[[1]],
+                                   a2=[[1]], w1=[1], w2=[1])
+r = diagnose(p, [1])
+assert (r.phi1.value, r.gamma2.value) == (1, 0)
+assert r.gamma2.repair == Matrix([-1])
+assert r.phi1.duality_gap == r.gamma2.duality_gap == 0
+assert r.diagnostic.value == "CoherentResidual"
+```
+
+```python
+# ANA-109
+from sympy import Matrix, Rational
+from coda_gtla_core import ProblemInstance, execute_master_normal_form, TerminalKind
+p = ProblemInstance("example", "data", ("c",), (0,), (0,), {0: 0},
+                    {"U": (Rational(0),)}, {("U", "U"): True},
+                    Matrix.zeros(1, 0), Matrix([[1]]), Matrix([1]))
+t = execute_master_normal_form(p).terminal_outcome
+assert (t.phi1_distance, t.gamma2_distance) == (1, 1)
+assert t.kind == TerminalKind.REFUSED
+```
+
+**II-12 — ADOPTED, least joint report in the appendix.** **REASON FOR** — With total readers for both coordinates, `joint_least` supplies exactly the pairwise implication in the foundation test. **REASONS AGAINST** — A constant demand needs no distinction even when the old report distinguishes every case. Requiring both readers changes that comparison. The theorem gives neither a least program nor an efficient way to obtain the answer. Keep it out of the general learning contract.
+
+**II-13 — WITHHELD, promote a global definition of “anomalon” (W-1).** **REASON FOR** — A single term would simplify the project introduction. **REASONS AGAINST** — ANA-101's classified closed leftover, the unrepresented cases in ANA-100's inventory and the `closedResidual` constructor carrying an identifier and distance in ANA-109 have different domains. The raw/repaired example defeats identification by notation. Preserve the attributed local uses pending the return pass.
+
+**II-14 — WITHHELD, impose CODA-21–26 on the Retinue (W-2).** **REASON FOR** — There are executable checks for refusal and separate roles. **REASONS AGAINST** — No reviewed path implements the six policies for this handover. Each record below answers a different question.
+
+| Source inspected | Checks in source order or by the source's own identifiers |
+|---|---|
+| ANA-107 FDA-D3, `code/coda_fda_core.py::derive_guards` | g₁ accepted, g₂ deterministic, g₃ zero residual mass, g₄ skeleton preserving, g₅ exhaustive, g₆ no pending lift, g₇ no refusal. When a valid packet is supplied g₅ checks candidate identifiers. |
+| Historical finite CODA application firewall as described in ANA-107 `README.md` line 68 and ANA-100 `normal_forms/coda_nine_layer_stack_and_descent_foundations.md` §4 | Role separation, exact arithmetic, dual witness validation, cocycle consistency, authority gap, non-terminal budget, verification limits. These are textual specifications. The implementation at the historical ref cited in ANA-109 could not be fetched in this repository. |
+| `fm/lean/Aleph/0.8.6.0.3.AuthorityFirewall.lean::SevenGuards` | `replayHash`, `matchingReplay`, `terminalizer`, `exhaustive`, `zeroDefect`, `descentWitness`, `fresh`. No FDA adapter is established. |
+
+There are at least three distinct specifications. Even a similarly named implementation need not be the historical app. In `omega_engine_applications/omega_codex_apps/codex_papers/domain/coda/halt_guards.py`, `SevenHaltGuards.evaluate` checks carrier, evidence size, dual flag, loss-ledger flag, licensed lift, budget and role split. Its CLI example supplies the flags. In `code/rust/wdp/coda/q/coda_stack.rs`, `SevenHaltGuards::verify` checks carrier, witness ID, lift licence, trace, budget and role inequality. Its seventh comment precedes `Ok(())`. These were read, not run. Do not cite either as evidence for the historical application or the FDA derivation. Resolving the historical source and the competing runtime names remains open.
+
+### Exact wording of the narrowings
+
+**II-4, C-3(1,3,4)**
+
+Before
+
+> One form of that accounting is exact. If a decoder that reads only the report stays within ε of the answer everywhere, two cases sharing a report have answers at most 2ε apart, so any colliding pair forces ε to be at least half its answer distance. At zero error the bound gives distance zero, which is equality only where the answer space separates points at distance zero. [D3]
+
+After
+
+> For a single readout, suppose the task supplies a pseudometric on answers. If one report-only decoder stays within ε of the answer everywhere, two cases sharing a report have answers at most ε + ε apart. With real distances, half their distance is a lower bound on the uniform error. At zero error we can infer equality only if distance zero separates answers. This prices one decoder in answer-distance units. We still owe a rule for propagating error through updates and any conversion to reads, questions or budget. [D3]
+
+**II-5, C-4**
+
+Before
+
+> The price depends on the construction. CODA's bridge paper builds the factor on the realized image from explicit witnesses and pays no choice; choice enters there only when a factor must also assign answers to labels no case realizes, and then only from a nonempty target. CODA's unified paper, using a subtype image, pays `Classical.choice` for the factor itself. [D0, D3]
+
+After
+
+> The price depends on what the decoder receives. The subtype used in the unified CODA paper records that a witness exists. Its decoder uses `Classical.choice` to select one. Give the decoder a point with the witness attached and it can simply read the query there. Fibre constancy makes that answer independent of the witness. This second construction supplies no way to obtain a witness from a bare label. [D0, D3]
+>
+> What if the decoder must answer even on unused labels? For report type R and answer type Q, Aleph's `FiberWidth` gives the exact additional condition beyond recovery on realized reports. If R has an element, Q must have one too. With no cases, one label and no possible answers, fibre constancy holds and a total decoder is impossible. The Aleph equivalence uses `propext`, `Classical.choice` and `Quot.sound` (Lean 4.35.0, [rechecked](https://github.com/dbccpage/omega_codex/blob/771b2ebc224ea4cc260999410208d853e473ddef/fm/lean/Aleph/0.2.1.3.1.FiberWidth.lean)).
+
+**II-5, D3**
+
+Before
+
+> a total factor on unused labels needs a section or, from an inhabited target, choice (CSQ-T5).
+
+After
+
+> the function on `ImagePoint` respects equal profile values. Its uniqueness uses `Quot.sound`. The total construction (CSQ-T5, `VERIFIED`) uses choice for realized labels and a supplied default elsewhere.
+
+**II-6, D2**
+
+Before
+
+> a returned midpoint is never the enclosed number.
+
+After
+
+> The midpoint can equal the enclosed number, but the half-width bound alone does not establish equality.
+
+**II-6, C-5(2)**
+
+Before
+
+> they bound what finite shadows can decide and derive nothing from the witnessed-difference starting point.
+
+After
+
+> they give completion and enclosure results under supplied analytic assumptions. A finite sample collision is a separate argument (D0).
+
+**II-7, C-6(1,2)**
+
+Before
+
+> ties them only under `im C = im d₀`, and its retained regression has a representative of norm 3 where the quotient distance is 1, so the canonical leftover is not the cheapest repair.
+
+After
+
+> concerns finite rational coordinates with the ℓ¹ norm. For C² = C and `im C = im d₀`, positive distance is equivalent to x − Cx being nonzero. Subtracting d₀f preserves both. At x = (0,1), C(a,b) = (a+2b,0) gives norm 3 against distance 1. With C(a,b) = (a,0) the norm is 1 for the same repair image. Pass II checked both examples.
