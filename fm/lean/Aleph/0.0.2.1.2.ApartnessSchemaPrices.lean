@@ -3,6 +3,8 @@ import Aleph.«0.0.2.1.1.ZeroEquivalence»
 /-!
 # ApartnessSchemaPrices: logical prices of observer-apartness schemas
 
+AuthorityEffect: None.
+
 Source: 19L57G1 @217130a, `lean4/Derivation/ContactBridge.lean`
 (`cotrans_schema_iff_wlem`, `stability_schema_iff_dne`,
 `located_schema_implies_wlem`), `lean4/Derivation/PrimitiveCore.lean`
@@ -35,15 +37,15 @@ the unrestricted quantification, not the law.  The law itself is not
 vacuous: an oriented one-edge relation on three points is not
 cotransitive (`oriented_not_cotrans`, explicit witness `t2`).
 
-OPEN (recorded here and in the DAG node, not as a theorem): the
-converse of `located_schema_implies_wlem`, i.e. whether the weak law
-yields locatedness of every observer apartness.  It would need a
-function-comprehension principle beyond the weak law.  No finite
-countermodel can settle it: every decidable relation is located
-(`located_of_decidable`), and every finite fixture here is decidable.
-For the same reason the four legacy `Bl` cells (A, Bs, Bc, F into Bl)
-must not be read as refuted or as independence results; they stay
-OPEN.
+OPEN (observer schema only — reconciled with `PrimitiveCore`):
+- Whether `WLEM → ∀ X R (O : DiffObs X R), Located (obsApart O)` holds without
+  a function-comprehension/choice principle remains open here; no finite
+  decidable fixture separates locatedness from the other laws.
+- By contrast, the four `Setting` cells `(A, Bs, Bc, F → Bl)` in
+  `Aleph.«0.0.2.3.1.PrimitiveCore»` are NOT open: they are refuted choice-free
+  at full `LEM` (`em_of_uniform_{a,bs,bc,f}_bl`) and proved classically
+  (`imp_*_bl_classical`). Do not conflate the `WLEM` observer question with
+  the `Setting`-level `Bl` cells.
 
 Admissions: none.  No hypothesis of any theorem is an admitted
 principle; `WLEM` and `DNE` are definitions that appear only inside the
@@ -54,20 +56,12 @@ middle; allowed axioms {propext}.
 
 namespace WitnessedDifference.ApartnessSchemaPrices
 
-/-- An observer: a difference readout `delta` into values `R` with a
-zero predicate whose zero relation carries the three equivalence
-laws. -/
-structure DiffObs (X R : Type) where
-  delta : X → X → R
-  Zero : R → Prop
-  zero_refl : ∀ x, Zero (delta x x)
-  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)
-  zero_trans : ∀ {x y z},
-    Zero (delta x y) → Zero (delta y z) → Zero (delta x z)
+/-- Canonical difference observer (alias of `Aleph.Relation.DiffObs`). -/
+abbrev DiffObs (X R : Type) := Aleph.Relation.DiffObs X R
 
-/-- The observer's zero relation. -/
-def ZeroRel {X R : Type} (O : DiffObs X R) (x y : X) : Prop :=
-  O.Zero (O.delta x y)
+/-- The observer's zero relation (alias of `Aleph.Relation.ZeroRel`). -/
+abbrev ZeroRel {X R : Type} (O : DiffObs X R) (x y : X) : Prop :=
+  Aleph.Relation.ZeroRel O x y
 
 /-- Observer apartness: the difference value is not zero. -/
 def obsApart {X R : Type} (O : DiffObs X R) (x y : X) : Prop :=
@@ -202,12 +196,12 @@ def boolObs : DiffObs Bool (Bool × Bool) where
 
 /-- The fixture's apartness is cotransitive, decided by `decide`. -/
 theorem boolObs_cotrans : Cotrans (obsApart boolObs) := by
-  unfold Cotrans obsApart ZeroRel boolObs
+  unfold Cotrans obsApart ZeroRel Aleph.Relation.ZeroRel boolObs
   decide
 
 /-- The fixture's apartness is located, decided by `decide`. -/
 theorem boolObs_located : Located (obsApart boolObs) :=
-  ⟨fun x y => x != y, by unfold obsApart ZeroRel boolObs; decide⟩
+  ⟨fun x y => x != y, by unfold obsApart ZeroRel Aleph.Relation.ZeroRel boolObs; decide⟩
 
 /-- Cotransitivity is not vacuous: the oriented single edge
 `t0 → t1` fails it at `t2` (explicit witness; each disjunct dies by
@@ -242,5 +236,14 @@ theorem DiffObs.to_ofKernel {X R : Type} (K : OmegaCodex.ZeroEquivalence.Kernel 
 
 theorem obsApart_iff_nonzero {X R : Type} (O : DiffObs X R) (x y : X) :
     obsApart O x y ↔ OmegaCodex.ZeroEquivalence.Nonzero O.toKernel x y := Iff.rfl
+
+#print axioms cotrans_schema_iff_wlem
+#print axioms stability_schema_iff_dne
+#print axioms located_schema_implies_wlem
+#print axioms located_of_decidable
+#print axioms obsApart_cotrans_of_decidable
+#print axioms boolObs_cotrans
+#print axioms boolObs_located
+#print axioms oriented_not_cotrans
 
 end WitnessedDifference.ApartnessSchemaPrices

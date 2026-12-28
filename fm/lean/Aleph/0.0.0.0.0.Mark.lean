@@ -37,12 +37,13 @@ theorem nothing_required (P : Presentation → Prop) (h : Presentation) : P h :=
 theorem no_witness (r : Presentation → Presentation → Prop) : ¬ ∃ a b, r a b :=
   fun ⟨a, _, _⟩ => nomatch a
 
-/-- The empty carrier cannot receive a report from the singleton. -/
-theorem no_report_in_empty_expr : ¬ ∃ (_rep : Unit → Empty), True := by
-  rintro ⟨rep, _⟩
+/-- The empty carrier cannot receive a function from the singleton. -/
+theorem no_report_in_empty_expr : ¬ Nonempty (Unit → Empty) := by
+  rintro ⟨rep⟩
   exact nomatch (rep ())
 
-/-- No element belongs to the empty list of empty-carrier values. -/
+/-- No element belongs to the empty carrier (vacuous regardless of `[]`;
+the list membership premise is unused). -/
 theorem empty_list_holds_no_report : ¬ ∃ r : Empty, r ∈ ([] : List Empty) := by
   intro ⟨r, _⟩
   exact nomatch r

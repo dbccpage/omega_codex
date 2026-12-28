@@ -1,5 +1,16 @@
 import Aleph.«0.0.2.5.0.UnnamedStructure»
+import Aleph.«0.0.1.2.0.Apartness»
 import WitnessedDifference.TwonessSupply
+
+/-!
+# Apartness-first presentation and non-tight fibres
+
+AuthorityEffect: None.
+
+Absorbs `0.0.2.5.2.ApartnessFibres.lean` (same namespace `Unnamed.ApartFirst`).
+External root note: `WitnessedDifference.TwonessSupply` lives at
+`fm/lean/Math/WitnessedDifference/TwonessSupply.lean`.
+-/
 
 namespace Unnamed.ApartFirst
 
@@ -21,9 +32,8 @@ structure Pair (X : Type) extends Signature X where
   oneOrbit : ∃ a, ∀ x, Same toSignature x a ∨ Same toSignature x (swap a)
 
 theorem same_equivalence {X : Type} (S : Signature X) (co : Cotrans S.apart) :
-    Equivalence (Same S) := by
-  refine ⟨S.irrefl, fun h h' => h (S.symm _ _ h'), fun hxy hyz hxz => ?_⟩
-  exact (co _ _ hxz _).elim hxy hyz
+    Equivalence (Same S) :=
+  Aleph.Apartness.IsApart.not_apart_equivalence ⟨S.irrefl, S.symm, co⟩
 
 theorem same_can_fail_transitivity :
     ∃ S : Signature (Bool × Bool), ¬ (∀ x y z, Same S x y → Same S y z → Same S x z) := by
@@ -64,13 +74,7 @@ cotransitivity and tightness. Case analysis here produces propositions. -/
 theorem single_orbit_apart (p : Unnamed.Unpointed) :
     Cotrans (Unpointed.apartSignature p).apart ∧
     ∃ P : Pair p.H, P.toSignature = Unpointed.apartSignature p ∧ Tight P := by
-  have cover (x z : p.H) : z = x ∨ z = p.ends.swap x := by
-    obtain ⟨a, ha⟩ := p.ends.oneOrbit
-    rcases ha x with ex | ex
-    · rw [ex]
-      exact ha z
-    · rw [ex, p.ends.invol]
-      exact (ha z).symm
+  have cover (x z : p.H) : z = x ∨ z = p.ends.swap x := Ends.coverAt p.ends x z
   have tight (x y : p.H) (h : Same (Unpointed.apartSignature p) x y) : x = y :=
     (cover x y).elim Eq.symm (fun e => False.elim (h e))
   refine ⟨?_, ?_⟩
@@ -105,6 +109,8 @@ structure Catalog (M : Type u) where
 def ForcedOn {M : Type u} (C : Catalog M) (bill fact : M → Prop) : Prop :=
   ∀ i : C.Index, bill (C.object i) → fact (C.object i)
 
+/-- Single-object catalog witness: trivially stronger than unrestricted
+forcing whenever a property holds of `oneOcc` but not all models. -/
 def oneOccCatalog : Catalog Aleph.PointedRelations.PtdRel :=
   ⟨Unit, fun _ => oneOcc⟩
 
@@ -133,6 +139,37 @@ theorem distinction_at_type_level :
   intro x
   exact x.property.imp (fun h => Subtype.ext h) (fun h => Subtype.ext h)
 
+/-- Two sameness classes of two points each. The second coordinate
+distinguishes points in the host and is invisible to apartness.
+(Merged from `0.0.2.5.2.ApartnessFibres.lean`.) -/
+def nonTightPair : Pair (Bool × Bool) where
+  apart x y := x.1 ≠ y.1
+  irrefl _ different := different rfl
+  symm _ _ := Ne.symm
+  swap x := (!x.1, x.2)
+  returnSame := by rintro ⟨a, _⟩ h; cases a <;> exact h rfl
+  apartSwap := by rintro ⟨a, _⟩; change a ≠ !a; exact (WitnessedDifference.PointingFloor.not_ne_self a).symm
+  oneOrbit := by
+    refine ⟨(false, false), ?_⟩
+    rintro ⟨a, _⟩
+    cases a
+    · exact Or.inl (fun h => h rfl)
+    · exact Or.inr (fun h => h rfl)
+
+theorem cotransitive_pair_can_fail_tightness :
+    Cotrans nonTightPair.apart ∧ ¬ Tight nonTightPair := by
+  constructor
+  · intro x y h z
+    change x.1 ≠ y.1 at h
+    change x.1 ≠ z.1 ∨ z.1 ≠ y.1
+    if e : x.1 = z.1 then
+      exact Or.inr (fun f => h (e.trans f))
+    else
+      exact Or.inl e
+  · intro tight
+    have e := tight (false, false) (false, true) (fun h => h rfl)
+    exact Bool.noConfusion (congrArg Prod.snd e)
+
 end Unnamed.ApartFirst
 
 #print axioms Unnamed.ApartFirst.same_equivalence
@@ -143,3 +180,4 @@ end Unnamed.ApartFirst
 #print axioms Unnamed.ApartFirst.restricted_forcing_can_be_stronger
 #print axioms Unnamed.ApartFirst.relative_unique_map_class
 #print axioms Unnamed.ApartFirst.distinction_at_type_level
+#print axioms Unnamed.ApartFirst.cotransitive_pair_can_fail_tightness

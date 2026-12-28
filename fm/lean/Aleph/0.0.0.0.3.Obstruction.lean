@@ -127,7 +127,11 @@ theorem demand_descends_to_realized_fibers {X : Type u} {R : Type v} {Q : Type w
   · intro a
     rfl
 
-/-- A demand decodes from the realized-report quotient iff it is constant on report fibers. -/
+/-- A demand decodes from the realized-report quotient iff it is constant on report fibers.
+Note: this theorem uses `Quot.sound` and produces a map from `RealizedReportFiber pi`,
+not from the full codomain `R` (`Factors pi need`). See `factors_of_fiber_constant_of_section`
+and `factors_of_fiber_constant_of_decidable_image` for the extra hypotheses required to
+extend to `Factors pi need` (and `empty_source_no_factors` for why they cannot be dropped). -/
 theorem realized_fiber_decode_iff {X : Type u} {R : Type v} {Q : Type w}
     (pi : Report X R) (need : Demand X Q) :
     (∃ decode : RealizedReportFiber pi → Q,
@@ -141,6 +145,37 @@ theorem realized_fiber_decode_iff {X : Type u} {R : Type v} {Q : Type w}
         congrArg decode (Quotient.sound hab)
       _ = need b := hd b
   · exact demand_descends_to_realized_fibers pi need
+
+/-- Constructive bridge from `¬ O` to fiber-constancy requires `DecidableEq Q`. -/
+theorem fiber_constant_of_no_O_decidable {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq Q] (pi : Report X R) (need : Demand X Q)
+    (hno : ∀ a b, ¬ O pi need a b) : ∀ a b, pi a = pi b → need a = need b := by
+  intro a b hab
+  by_cases hq : need a = need b
+  · exact hq
+  · exact False.elim (hno a b ⟨hab, hq⟩)
+
+/-- Extension from fiber-constancy to `Factors` when `pi` has a supplied section `R → X`. -/
+theorem factors_of_fiber_constant_of_section {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q)
+    (sec : R → X) (hsec : ∀ r, pi (sec r) = r)
+    (hconst : ∀ a b, pi a = pi b → need a = need b) :
+    Factors pi need :=
+  ⟨fun r => need (sec r), fun a => hconst (sec (pi a)) a (hsec (pi a))⟩
+
+/-- Extension from fiber-constancy to `Factors` given a default answer `q0 : Q`
+and a constructive preimage selector on the realized image of `pi`. -/
+theorem factors_of_fiber_constant_of_decidable_image {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) (q0 : Q)
+    (choose : (r : R) → Option { x : X // pi x = r })
+    (hcomplete : ∀ a, ∃ x, choose (pi a) = some x)
+    (hconst : ∀ a b, pi a = pi b → need a = need b) :
+    Factors pi need := by
+  refine ⟨fun r => match choose r with | some x => need x.val | none => q0, fun a => ?_⟩
+  obtain ⟨x, hx⟩ := hcomplete a
+  dsimp only
+  rw [hx]
+  exact hconst x.val a x.property
 
 /-- A witnessed `O` rules out a decoder for that report and demand. -/
 theorem O_blocks_factors {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q)
@@ -255,8 +290,10 @@ The decoder in a `Factors` witness is handed to
 theorem empty_source_no_factors :
     ¬ Factors emptyReport emptyAnswer :=
   fun ⟨d, _⟩ =>
-    Aleph.EmptyCarrier.no_report_in_empty_expr ⟨d, True.intro⟩
+    Aleph.EmptyCarrier.no_report_in_empty_expr ⟨d⟩
 
+#print axioms O_iff_equality_criterion
+#print axioms criterionO_blocks_factors
 #print axioms O_blocks_factors
 #print axioms relWitness_irrefl
 #print axioms relWitness_symm
@@ -276,11 +313,14 @@ theorem empty_source_no_factors :
 #print axioms empty_source_no_factors
 #print axioms demand_descends_to_realized_fibers
 #print axioms realized_fiber_decode_iff
+#print axioms fiber_constant_of_no_O_decidable
+#print axioms factors_of_fiber_constant_of_section
+#print axioms factors_of_fiber_constant_of_decidable_image
 
 
 /-- Bridge: MinusOne's kernel obstruction and the functional obstruction
-are the same predicate (definitionally). -/
-theorem kernelO_iff_obstructionO {X R Q : Type}
+are the same predicate (definitionally, across arbitrary universes). -/
+theorem kernelO_iff_obstructionO {X : Type u} {R : Type v} {Q : Type w}
     (q : X → R) (need : X → Q) (a b : X) :
     Aleph.MinusOne.KernelO q need a b ↔ O q need a b :=
   Iff.rfl

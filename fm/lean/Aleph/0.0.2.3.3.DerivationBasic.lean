@@ -63,6 +63,11 @@ theorem mem_insertNew {α : Type} [DecidableEq α] {l : List α} {a x : α} :
   · rw [insertNew_of_not_mem h]
     simp [List.mem_append]
 
+/-- Deduplicating insertion is idempotent (rescued from `RelationFoundations`). -/
+theorem insertNew_idempotent {α : Type} [DecidableEq α] (l : List α) (a : α) :
+    insertNew (insertNew l a) a = insertNew l a :=
+  insertNew_of_mem (mem_insertNew.mpr (Or.inr rfl))
+
 structure Regime where
   data  : Nat
   forms : List Nat
@@ -329,83 +334,122 @@ theorem replayE_preserves_wf {h : List Event} {base r : Regime}
           rw [hstep] at hrep
           exact ih (stepE_preserves_wf hwf hstep) hrep
 
-/-- Applying a single candidate item preserves regime well-formedness. -/
-theorem applyItem_preserves_wf {r r' : Regime} {it : Item}
-    (hwf : r.wf) (happ : applyItem r it = some r') : r'.wf := by
-  obtain ⟨hinst, hrule, hreq, hform⟩ := hwf
-  cases it with
-  | newDatum =>
-      cases happ
-      refine ⟨?_, hrule, ?_, hform⟩
-      · intro p hp
-        obtain ⟨hf, hl, ha⟩ := hinst p hp
-        exact ⟨hf, hl, fun a ha' => Nat.lt_succ_of_lt (ha a ha')⟩
-      · intro q hq
-        obtain ⟨h1, h2⟩ := hreq q hq
-        exact ⟨h1, Nat.lt_succ_of_lt h2⟩
-  | newForm a =>
-      simp only [applyItem] at happ
-      split at happ
-      · rename_i ha
-        cases happ
-        refine ⟨?_, ?_, hreq, ?_⟩
-        · intro p hp
-          obtain ⟨hf, hl, hd⟩ := hinst p hp
-          refine ⟨?_, ?_, hd⟩
-          · show p.1 < (r.forms ++ [a]).length
-            rw [List.length_append, List.length_singleton]
-            exact Nat.lt_succ_of_lt hf
-          · rw [hl, getD_append_left r.forms [a] 0 p.1 hf]
-        · intro f hf
-          show f < (r.forms ++ [a]).length
-          rw [List.length_append, List.length_singleton]
-          exact Nat.lt_succ_of_lt (hrule f hf)
-        · intro x hx
-          rcases List.mem_append.mp hx with hx | hx
-          · exact hform x hx
-          · cases List.mem_singleton.mp hx
-            exact ha
-      · cases happ
-  | newInst f args =>
-      simp only [applyItem] at happ
-      split at happ
-      · rename_i hok
-        cases happ
-        refine ⟨?_, hrule, hreq, hform⟩
-        intro p hp
-        rcases mem_insertNew.mp hp with hp | hp
-        · exact hinst p hp
-        · subst hp
-          exact hok
-      · cases happ
-  | newRuleAll f =>
-      simp only [applyItem] at happ
-      split at happ
-      · rename_i hf
-        cases happ
-        refine ⟨hinst, ?_, hreq, hform⟩
-        intro g hg
-        rcases mem_insertNew.mp hg with hg | hg
-        · exact hrule g hg
-        · subst hg
-          exact hf
-      · cases happ
+/-- Applying a single candidate item embeds into `stepE`. -/
+def Item.toEvent : Item → Event
+  | .newDatum => .admitDatum
+  | .newForm a => .admitForm a
+  | .newInst f args => .admitInst f args
+  | .newRuleAll f => .admitRuleAll f
 
-/-- Applying a candidate delta preserves regime well-formedness. -/
-theorem applyDelta_preserves_wf {δ : List Item} {r r' : Regime}
-    (hwf : r.wf) (happ : applyDelta r δ = some r') : r'.wf := by
+theorem applyItem_eq_stepE (r : Regime) (it : Item) :
+    applyItem r it = stepE r it.toEvent := by
+  cases it <;> rfl
+
+theorem applyDelta_eq_replayE (r : Regime) (δ : List Item) :
+    applyDelta r δ = replayE (δ.map Item.toEvent) r := by
   induction δ generalizing r with
-  | nil =>
-      cases happ
-      exact hwf
+  | nil => rfl
   | cons it rest ih =>
-      simp only [applyDelta, List.foldlM_cons] at happ
-      cases hit : applyItem r it with
-      | none =>
-          rw [hit] at happ
-          cases happ
-      | some mid =>
-          rw [hit] at happ
-          exact ih (applyItem_preserves_wf hwf hit) happ
+    simp only [applyDelta, replayE, List.map_cons, List.foldlM_cons, ← applyItem_eq_stepE]
+    cases h : applyItem r it with
+    | none => rfl
+    | some mid => exact ih mid
+
+/-- Applying a single candidate item preserves regime well-formedness
+(delegates to `stepE_preserves_wf`). -/
+theorem applyItem_preserves_wf {r r' : Regime} {it : Item}
+    (hwf : r.wf) (happ : applyItem r it = some r') : r'.wf :=
+  stepE_preserves_wf hwf ((applyItem_eq_stepE r it).symm.trans happ)
+
+/-- Applying a candidate delta preserves regime well-formedness
+(delegates to `replayE_preserves_wf`). -/
+theorem applyDelta_preserves_wf {δ : List Item} {r r' : Regime}
+    (hwf : r.wf) (happ : applyDelta r δ = some r') : r'.wf :=
+  replayE_preserves_wf hwf ((applyDelta_eq_replayE r δ).symm.trans happ)
+
+/-- Datum count is monotone non-decreasing across `applyDelta`. -/
+theorem applyItem_data_le {r s : Regime} {it : Item} (h : applyItem r it = some s) :
+    r.data ≤ s.data := by
+  cases it with
+  | newDatum => cases h; exact Nat.le_succ r.data
+  | newForm a =>
+    simp only [applyItem] at h
+    split at h
+    · cases h; exact Nat.le_refl _
+    · cases h
+  | newInst f args =>
+    simp only [applyItem] at h
+    split at h
+    · cases h; exact Nat.le_refl _
+    · cases h
+  | newRuleAll f =>
+    simp only [applyItem] at h
+    split at h
+    · cases h; exact Nat.le_refl _
+    · cases h
+
+theorem applyDelta_data_le {r s : Regime} {δ : List Item}
+    (h : applyDelta r δ = some s) : r.data ≤ s.data := by
+  induction δ generalizing r with
+  | nil => cases h; exact Nat.le_refl _
+  | cons it rest ih =>
+    simp only [applyDelta, List.foldlM_cons] at h
+    cases hit : applyItem r it with
+    | none => rw [hit] at h; cases h
+    | some mid =>
+      rw [hit] at h
+      exact Nat.le_trans (applyItem_data_le hit) (ih h)
+
+/-- With no admitted instances, every pair of data is collapsed (pure
+`DerivationBasic` form used by `GrammarMinimum` without importing R5 `Inertia`). -/
+theorem collapsed_of_empty_insts (r : Regime) (hi : r.insts = []) (d d' : Nat) :
+    collapsed r d d' := by
+  intro c _
+  constructor <;> intro h <;> cases h with
+  | inl hm => rw [hi] at hm; cases hm
+  | inr hr => exact Or.inr hr
+
+/-- Appending instances that mention neither `d` nor `d'` preserves collapse
+(pure `DerivationBasic` mention lemma used by `GrammarMinimum` without importing R5 `Mention`). -/
+theorem collapsed_append_irrelevant (r : Regime) (extra : List Inst) (d d' : Nat)
+    (hd : ∀ p ∈ extra, d ∉ p.2) (hd' : ∀ p ∈ extra, d' ∉ p.2) :
+    collapsed { r with insts := r.insts ++ extra } d d' ↔ collapsed r d d' := by
+  have plug_mem (c : Ctx) (hc : none ∈ c.slots) (x : Nat)
+      (hx : ∀ p ∈ extra, x ∉ p.2) :
+      plug c x ∈ r.insts ++ extra ↔ plug c x ∈ r.insts := by
+    have hm : x ∈ (plug c x).2 := List.mem_map.mpr ⟨none, hc, rfl⟩
+    constructor
+    · intro h
+      rcases List.mem_append.mp h with h1 | h2
+      · exact h1
+      · exact False.elim (hx (plug c x) h2 hm)
+    · exact fun h => List.mem_append.mpr (Or.inl h)
+  have deriv_iff (c : Ctx) (hc : none ∈ c.slots) (x : Nat)
+      (hx : ∀ p ∈ extra, x ∉ p.2) :
+      derivable { r with insts := r.insts ++ extra } (plug c x) ↔
+        derivable r (plug c x) := by
+    unfold derivable
+    exact or_congr_left (plug_mem c hc x hx)
+  have wf_iff (c : Ctx) :
+      wfCtx { r with insts := r.insts ++ extra } c ↔ wfCtx r c := Iff.rfl
+  constructor
+  · intro h c hwf
+    have hc := h c ((wf_iff c).mpr hwf)
+    exact (deriv_iff c hwf.2.2.1 d hd).symm.trans (hc.trans (deriv_iff c hwf.2.2.1 d' hd'))
+  · intro h c hwf
+    have hwf' := (wf_iff c).mp hwf
+    exact (deriv_iff c hwf'.2.2.1 d hd).trans ((h c hwf').trans (deriv_iff c hwf'.2.2.1 d' hd').symm)
+
+#print axioms insertNew_idempotent
+#print axioms separable_not_collapsed
+#print axioms stepE_preserves_wf
+#print axioms replayE_preserves_wf
+#print axioms applyItem_eq_stepE
+#print axioms applyDelta_eq_replayE
+#print axioms applyItem_preserves_wf
+#print axioms applyDelta_preserves_wf
+#print axioms applyDelta_data_le
+#print axioms collapsed_of_empty_insts
+#print axioms collapsed_append_irrelevant
 
 end Derivation

@@ -1,19 +1,34 @@
 import Aleph.«0.0.2.0.1.OccurrenceSupport»
 import WitnessedDifference.PointingExtraction
 
-/-! The unnamed structure as one orbit of a free involution. The coverage proof
-is in Prop. Turning that proof into a case distinction in Type is a separate step. -/
+/-!
+# Unnamed structure — one orbit of a free involution
+
+AuthorityEffect: None.
+
+The unnamed structure as one orbit of a free involution. The coverage proof
+is in Prop. Turning that proof into a case distinction in Type is a separate step.
+
+External root note: `WitnessedDifference.PointingExtraction` lives at
+`fm/lean/Math/WitnessedDifference/PointingExtraction.lean` (registered in
+`fm/lean/lakefile.toml`).
+-/
 namespace Unnamed
 
 open Aleph.PointedRelations (PtdRel Hom comp idH hom_ext)
 open WitnessedDifference.Beginning (oneOcc oneOcc_initial oneOcc_edge_iff)
 open WitnessedDifference.PointingExtraction (UniqueChoice)
 
-structure Ends (X : Type) where
-  swap : X → X
-  invol : ∀ x, swap (swap x) = x
-  free : ∀ x, swap x ≠ x
-  oneOrbit : ∃ a, ∀ x, x = a ∨ x = swap a
+/-- Alias of `Aleph.PointedRelations.Ends` (single canonical owner). -/
+abbrev Ends := Aleph.PointedRelations.Ends
+
+/-- Shared orbit re-anchoring helper (eliminates the 4x duplicated proof). -/
+theorem Ends.coverAt {X : Type} (e : Ends X) (a : X) :
+    ∀ x : X, x = a ∨ x = e.swap a := by
+  obtain ⟨c, hc⟩ := e.oneOrbit
+  rcases hc a with ea | ea
+  · rw [ea]; exact hc
+  · rw [ea, e.invol]; exact fun x => (hc x).symm
 
 structure Unpointed where
   H : Type
@@ -135,11 +150,29 @@ def MapClass (p q : Unpointed) :=
   Quot (fun f g : Map p q =>
     (∀ x, f.f x = g.f x) ∨ (∀ x, f.swapped.f x = g.f x))
 
+/-- Note: proves non-uniqueness without asserting `Nonempty (Map p q)`.
+See `two_raw_maps` for an explicit pair of distinct maps under `[DecidableEq p.H]`. -/
 theorem raw_maps_not_unique (p q : Unpointed) :
     ¬ ∃ f : Map p q, ∀ g : Map p q, g = f := by
   rintro ⟨f, unique⟩
   obtain ⟨a, _⟩ := p.ends.oneOrbit
   exact q.ends.free (f.f a) (congrArg (fun g : Map p q => g.f a) (unique f.swapped))
+
+/-- Under `[DecidableEq p.H]`, two distinct raw maps `p → q` genuinely exist. -/
+theorem two_raw_maps (p q : Unpointed) [DecidableEq p.H] :
+    ∃ f g : Map p q, f ≠ g := by
+  obtain ⟨a, ha⟩ := p.ends.oneOrbit
+  obtain ⟨b, _⟩ := q.ends.oneOrbit
+  let f (x : p.H) := if x = a then b else q.ends.swap b
+  have f0 : f a = b := if_pos rfl
+  have f1 : f (p.ends.swap a) = q.ends.swap b := if_neg (p.ends.free a)
+  let m : Map p q := ⟨f, by
+    intro x
+    rcases ha x with rfl | rfl
+    · rw [f1, f0]
+    · rw [p.ends.invol, f0, f1, q.ends.invol]⟩
+  refine ⟨m, m.swapped, fun e => q.ends.free (m.f a) ?_⟩
+  exact (congrArg (fun h : Map p q => h.f a) e).symm
 
 theorem unique_map_class (p q : Unpointed) [DecidableEq p.H] :
     ∃ f : MapClass p q, ∀ g : MapClass p q, g = f := by
@@ -165,13 +198,28 @@ theorem unique_map_class (p q : Unpointed) [DecidableEq p.H] :
   · have hm : m.swapped.f a = q.ends.swap b := congrArg q.ends.swap f0
     exact (Quot.sound (r := rel) (Or.inr (agrees m.swapped g (hm.trans h.symm)))).symm
 
-/-- This selection would commute with every isomorphism. The test uses a self-swap. -/
+/-- The swap endomorphism of an unpointed single-orbit object. -/
+def swapMap (p : Unpointed) : Map p p :=
+  ⟨p.ends.swap, fun _ => rfl⟩
+
+/-- Selection commuting with every `Map` morphism (true naturality). -/
+def NaturalSelection : Prop :=
+  ∃ pick : (p : Unpointed) → p.H, ∀ {p q : Unpointed} (f : Map p q), f.f (pick p) = pick q
+
+/-- Fixed-point form of selection invariance (retained for `ProofChecks/Mutants.lean`). -/
 def InvariantSelection : Prop :=
   ∃ pick : (p : Unpointed) → p.H, ∀ p : Unpointed, p.ends.swap (pick p) = pick p
+
+theorem naturalSelection_implies_invariant : NaturalSelection → InvariantSelection := by
+  rintro ⟨pick, hnat⟩
+  exact ⟨pick, fun p => hnat (swapMap p)⟩
 
 theorem no_invariant_selection : ¬ InvariantSelection := by
   rintro ⟨pick, h⟩
   exact boolModel.ends.free (pick boolModel) (h boolModel)
+
+theorem no_natural_selection : ¬ NaturalSelection :=
+  fun h => no_invariant_selection (naturalSelection_implies_invariant h)
 
 /-- A chosen end supplies the pointing. Its partner supplies the other end. -/
 def orient (p : Unpointed) (a : p.H) : PtdRel :=
@@ -180,13 +228,7 @@ def orient (p : Unpointed) (a : p.H) : PtdRel :=
 theorem orient_initial (p : Unpointed) [DecidableEq p.H] (a : p.H) :
     Aleph.PointedRelations.Initial (orient p a) := by
   intro T
-  have cover : ∀ x : p.H, x = a ∨ x = p.ends.swap a := by
-    obtain ⟨c, hc⟩ := p.ends.oneOrbit
-    rcases hc a with e | e
-    · subst a
-      exact hc
-    · rw [e, p.ends.invol]
-      exact fun x => (hc x).symm
+  have cover : ∀ x : p.H, x = a ∨ x = p.ends.swap a := Ends.coverAt p.ends a
   let f (x : p.H) := if x = a then T.a else T.b
   have f0 : f a = T.a := if_pos rfl
   have f1 : f (p.ends.swap a) = T.b := if_neg (p.ends.free a)
@@ -323,23 +365,14 @@ theorem iso_bool (p : Unpointed) [DecidableEq p.H] : IsIso p boolModel := by
     · rw [hx, hb, p.ends.invol, ha]
       rfl
 
-/-- The same selection also supplies the decision needed to reconstruct
-pointed initiality. Unique choice is used only for a single-valued label. -/
-theorem selection_orients (select : BinarySelection) (p : Unpointed) :
+/-- Strictly weaker pricing of `selection_orients`: since the basepoint `a`
+lives inside `∃` in `Prop`, `p.ends.oneOrbit` supplies `a` without choice, so
+`UniqueChoice` suffices (full `BinarySelection` is not required). -/
+theorem unique_choice_orients (choose : UniqueChoice) (p : Unpointed) :
     ∃ a : p.H, Nonempty (DecidableEq p.H) ∧
       Aleph.PointedRelations.Initial (orient p a) := by
-  have two (_ : Unit) : ∃ a b : p.H, a ≠ b ∧ ∀ y : p.H, True ↔ y = a ∨ y = b := by
-    obtain ⟨a, ha⟩ := p.ends.oneOrbit
-    exact ⟨a, p.ends.swap a, (p.ends.free a).symm, fun y => ⟨fun _ => ha y, fun _ => trivial⟩⟩
-  obtain ⟨chooseEnd, _⟩ := select Unit p.H (fun _ _ => True) two
-  let a := chooseEnd ()
-  have cover : ∀ x : p.H, x = a ∨ x = p.ends.swap a := by
-    obtain ⟨c, hc⟩ := p.ends.oneOrbit
-    rcases hc a with e | e
-    · rw [e]
-      exact hc
-    · rw [e, p.ends.invol]
-      exact fun x => (hc x).symm
+  obtain ⟨a, _⟩ := p.ends.oneOrbit
+  have cover : ∀ x : p.H, x = a ∨ x = p.ends.swap a := Ends.coverAt p.ends a
   let label (x : p.H) (b : Bool) := x = if b then p.ends.swap a else a
   have total (x : p.H) : ∃ b, label x b :=
     (cover x).elim (fun h => ⟨false, h⟩) (fun h => ⟨true, h⟩)
@@ -349,7 +382,7 @@ theorem selection_orients (select : BinarySelection) (p : Unpointed) :
     · exact False.elim (p.ends.free a (hc.symm.trans hb))
     · exact False.elim (p.ends.free a (hb.symm.trans hc))
     · rfl
-  obtain ⟨f, hf⟩ := binary_selection_implies_unique_choice select p.H Bool label total single
+  obtain ⟨f, hf⟩ := choose p.H Bool label total single
   let decideEq : DecidableEq p.H := fun x y =>
     if e : f x = f y then
       isTrue (by
@@ -361,6 +394,13 @@ theorem selection_orients (select : BinarySelection) (p : Unpointed) :
         exact hx.trans hy.symm)
     else isFalse (fun h => e (congrArg f h))
   exact ⟨a, ⟨decideEq⟩, @orient_initial p decideEq a⟩
+
+/-- Compatibility wrapper (delegates to `unique_choice_orients` via
+`binary_selection_implies_unique_choice`; does not require `BinarySelection`). -/
+theorem selection_orients (select : BinarySelection) (p : Unpointed) :
+    ∃ a : p.H, Nonempty (DecidableEq p.H) ∧
+      Aleph.PointedRelations.Initial (orient p a) :=
+  unique_choice_orients (binary_selection_implies_unique_choice select) p
 end Unnamed
 
 #print axioms Unnamed.occurrence_forgets_labels
@@ -368,8 +408,10 @@ end Unnamed
 #print axioms Unnamed.relation_iff_ends
 #print axioms Unnamed.unique_occurrence
 #print axioms Unnamed.raw_maps_not_unique
+#print axioms Unnamed.two_raw_maps
 #print axioms Unnamed.unique_map_class
 #print axioms Unnamed.no_invariant_selection
+#print axioms Unnamed.no_natural_selection
 #print axioms Unnamed.orient_initial
 #print axioms Unnamed.oriented_iso_oneOcc
 #print axioms Unnamed.extraction_iff_binary_selection
@@ -377,4 +419,5 @@ end Unnamed
 #print axioms Unnamed.partner_supported
 #print axioms Unnamed.rehouse_partner
 #print axioms Unnamed.iso_bool
+#print axioms Unnamed.unique_choice_orients
 #print axioms Unnamed.selection_orients

@@ -2,9 +2,15 @@ import Aleph.«0.0.0.0.3.Obstruction»
 import Aleph.«0.0.2.1.0.PrimitiveDifference»
 
 /-!
+# Zero-equivalence and specified descent
+
+AuthorityEffect: None.
+
 Zero-equivalence and specified descent, reconstructed using Lean core.
 The carrier, values, equality, equivalence laws, and preservation target are
 explicit inputs. No endpoint, representative selector, or evaluator is supplied.
+Axioms used in this module include `propext`, `funext`, and `Quot.sound`
+(recorded via `#print axioms` at the end of the file).
 -/
 set_option autoImplicit false
 
@@ -211,13 +217,24 @@ theorem pair_descends_iff (S : Setoid α) (φ : α → γ) (ψ : α → η) :
   · rintro ⟨hφ, hψ⟩ x y hxy
     exact Prod.ext (hφ x y hxy) (hψ x y hxy)
 
-theorem localGreenGlobalRed_pair_obstruction (S : Setoid α)
+/-- Partial descent obstruction for a pair readout `(φ, ψ)`: if `φ` is congruent
+on `S` and `ψ` splits an `S`-pair, then `φ` descends while `(φ, ψ)` does not.
+Note: this is coordinate non-descent, NOT a cover/sheaf Local-Green-Global-Red
+(LGGR) coboundary obstruction. -/
+theorem pair_descent_partial_obstruction (S : Setoid α)
     (φ : α → γ) (ψ : α → η) (hφ : UnaryCongruent S φ)
     {x y : α} (hxy : S.r x y) (hne : ψ x ≠ ψ y) :
     UnaryDescends S φ ∧ ¬ UnaryDescends S (fun x => (φ x, ψ x)) := by
   refine ⟨(unary_descends_iff S φ).mpr hφ, ?_⟩
   intro h
   exact unary_no_factor_of_witness S ψ hxy hne ((pair_descends_iff S φ ψ).mp h).2
+
+/-- Deprecated compatibility alias for `pair_descent_partial_obstruction`.
+Do not read this as a sheaf/cochain LGGR theorem. -/
+abbrev localGreenGlobalRed_pair_obstruction (S : Setoid α)
+    (φ : α → γ) (ψ : α → η) (hφ : UnaryCongruent S φ)
+    {x y : α} (hxy : S.r x y) (hne : ψ x ≠ ψ y) :=
+  pair_descent_partial_obstruction S φ ψ hφ hxy hne
 
 /-- Re-encoding remembers precisely the equivalence relation. -/
 def fromSetoid (S : Setoid α) : Kernel α Prop where
@@ -611,5 +628,16 @@ theorem relWitness_iff_quotient_obstruction {X : Type u} {R : Type v} {Q : Type 
   · intro h
     exact ⟨(classOf_eq_iff_zeroRel reports _ _).mp h.1,
       fun same => h.2 ((classOf_eq_iff_zeroRel needs _ _).mpr same)⟩
+
+#print axioms classOf_eq_iff_zeroRel
+#print axioms unary_descends_iff
+#print axioms unaryFactor_unique
+#print axioms binary_descends_iff
+#print axioms binaryFactor_unique
+#print axioms zero_status_descends_iff_refines
+#print axioms pair_descent_partial_obstruction
+#print axioms quotient_obstruction_iff
+#print axioms quotient_factors_iff
+#print axioms relWitness_iff_quotient_obstruction
 
 end OmegaCodex.ZeroEquivalence

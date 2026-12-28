@@ -2,7 +2,7 @@ import Aleph.Core.«1.0.Core»
 import Aleph.Core.«1.1.Aleph»
 import Aleph.«0.0.0.0.3.Obstruction»
 import Aleph.«0.0.0.0.4.Refinement»
-import Aleph.«0.0.0.0.5.AuthIncompleteness»
+import Aleph.«0.9.1.0.1.AuthIncompleteness»
 import Aleph.«0.0.2.1.1.ZeroEquivalence»
 import AlephIR.KernelCongruence
 

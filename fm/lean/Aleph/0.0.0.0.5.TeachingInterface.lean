@@ -2,19 +2,27 @@ import Aleph.«0.0.0.0.0.Mark»
 import Aleph.«0.0.0.0.1.Relation»
 import Aleph.«0.0.0.0.2.Reports»
 import Aleph.«0.0.0.0.3.Obstruction»
-import Aleph.«0.2.1.0.0.Collision»
 
 /-!
+# Aleph.Teaching — single-carrier teaching aliases
+
+AuthorityEffect: None.
+
 Teaching names for one comparison and one sameness predicate.
 
 `Aleph.Obstruction.O` still allows a report codomain and a need codomain
 in independent universes. `Aleph.Obstruction.RelWitness` still takes one
 relation on each. The definitions below are the single-carrier special case.
+
+Note: the previous R0 → R4 upward import of `Aleph.«0.2.1.0.0.Collision»` has
+been removed; `equality_postprocess_is_removal` is proved directly.
+
+Terms: the supplied carriers, comparison, sameness predicate, report, and need.
 -/
 
 namespace Aleph.Teaching
 
-universe u v w
+universe u v w z
 
 /-- Comparison of two elements into a result carrier. -/
 abbrev Comparison (X : Type u) (R : Type v) := X → X → R
@@ -83,9 +91,9 @@ theorem separate_codomains_fit_relWitness
 The need is not changed, so this is not a repair. -/
 theorem postprocess_keeps_obstruction
     {A X : Type u} (iface : SameCarrier A X) (encode : X → X) (a b : A)
-    (preserves : ∀ x y,
-      related iface.comparison iface.sameness x y →
-        related iface.comparison iface.sameness (encode x) (encode y))
+    (preserves : Aleph.Relation.Preserves
+      (related iface.comparison iface.sameness)
+      (related iface.comparison iface.sameness) encode)
     (h : obstruction iface a b) :
     related iface.comparison iface.sameness
         (encode (iface.report a)) (encode (iface.report b)) ∧
@@ -93,17 +101,16 @@ theorem postprocess_keeps_obstruction
   ⟨preserves _ _ h.1, h.2⟩
 
 theorem equality_postprocess_is_removal
-    {A : Type u} {R : Type v} {Q : Type w} {R' : Type v}
+    {A : Type u} {R : Type v} {Q : Type w} {R' : Type z}
     (encode : R → R') (pi : A → R) (need : A → Q) (a b : A)
     (h : Aleph.Obstruction.O pi need a b) :
     Aleph.Obstruction.O (fun x => encode (pi x)) need a b :=
-  Aleph.removal_needs_structure encode h
+  ⟨congrArg encode h.1, h.2⟩
 
 theorem mark_has_no_equality_obstruction
     {Q : Type u} (need : Aleph.Mark.Presentation → Q) (a b : Aleph.Mark.Presentation) :
-    ¬ Aleph.Obstruction.O (fun _ => Aleph.Mark.token) need a b := by
-  intro h
-  exact h.2 (congrArg need (Aleph.Mark.token_unique a b))
+    ¬ Aleph.Obstruction.O (fun _ => Aleph.Mark.token) need a b :=
+  Aleph.Obstruction.mark_source_no_obstruction (fun _ => Aleph.Mark.token) need a b
 
 /-- No source element obstructs, and there is still no decoder `Unit → Empty`. -/
 theorem absent_obstruction_does_not_supply_factors :
@@ -112,4 +119,15 @@ theorem absent_obstruction_does_not_supply_factors :
       ¬ Aleph.Obstruction.Factors Aleph.Obstruction.emptyReport Aleph.Obstruction.emptyAnswer :=
   ⟨Aleph.Obstruction.empty_source_no_pair, Aleph.Obstruction.empty_source_no_factors⟩
 
+#print axioms related_eq
+#print axioms sameness_does_not_yield_equality
+#print axioms trivial_mark_relation_is_not_a_witness
+#print axioms equality_obstruction_iff_O
+#print axioms separate_codomains_fit_relWitness
+#print axioms postprocess_keeps_obstruction
+#print axioms equality_postprocess_is_removal
+#print axioms mark_has_no_equality_obstruction
+#print axioms absent_obstruction_does_not_supply_factors
+
 end Aleph.Teaching
+

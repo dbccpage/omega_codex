@@ -54,6 +54,20 @@ theorem addsStructure_of_mem {rs : List Rule} (h : Rule.addStructure ∈ rs) :
     addsStructure rs = true := by
   simp [addsStructure, h]
 
+/-- `addsStructure` returns `true` exactly when `Rule.addStructure` occurs in `rs`. -/
+theorem addsStructure_iff {rs : List Rule} :
+    addsStructure rs = true ↔ Rule.addStructure ∈ rs := by
+  simp [addsStructure]
+
+#print axioms distinct
+#print axioms cases_two
+#print axioms mem_all
+#print axioms all_length
+#print axioms all_nodup
+#print axioms addsStructure_nil
+#print axioms addsStructure_of_mem
+#print axioms addsStructure_iff
+
 end Rule
 
 end Aleph

@@ -21,6 +21,7 @@ roots = [
   "Aleph.«1.2.0.0.38.PartnerOrbitCoverage»",
   "Aleph.«0.0.2.2.0.DifferenceVocabulary»",
   "Aleph.«0.0.2.2.1.PrimitiveVocabulary»",
+  "Aleph.«1.2.0.0.74.EncounterVocabulary»",
   "Aleph.«1.2.0.0.39.ReaderCorpusReuse»",
   "Aleph.«1.2.0.0.42.ReportReader»",
   "Aleph.«1.2.0.0.48.TwoSidedCorrection»",

@@ -77,7 +77,8 @@ def boolEnds : Ends Bool := ⟨Bool.not, by decide, by decide, ⟨false, by deci
 theorem unit_no_ends : ¬ Nonempty (Ends Unit) :=
   fun ⟨e⟩ => e.free () rfl
 
-/-- The inscription alone does not decide whether a carrier has two ends. -/
+/-- The inscription alone does not decide whether a carrier has two ends
+(a string-only classifier cannot distinguish `Unit` from `Bool`). -/
 theorem inscription_underdetermines_floor :
     ¬ ∃ classify : String → Bool,
       ∀ X : Type, classify "<>" = true ↔ Nonempty (Ends X) := by
@@ -107,8 +108,8 @@ theorem hom_ext {P Q : PtdRel} {h k : Hom P Q} (e : h.f = k.f) : h = k := by
 def Initial (P : PtdRel) : Prop :=
   ∀ T : PtdRel, ∃ h : Hom P T, ∀ h' : Hom P T, h' = h
 
-/-- The directed two-point relation: only `false → true`. -/
-def D2 (x y : Bool) : Prop := x = false ∧ y = true
+/-- The directed two-point relation: only `false → true` (alias of `Aleph.Relation.directed`). -/
+abbrev D2 (x y : Bool) : Prop := Aleph.Relation.directed x y
 
 /-- The symmetric two-point relation. -/
 def S2 (x y : Bool) : Prop := (x = false ∧ y = true) ∨ (x = true ∧ y = false)
@@ -152,6 +153,16 @@ theorem s2_no_hom_to_d2 : ¬ Nonempty (Hom s2 d2) := by
   have h2 : h.f true = true := h.hb
   rw [hedge.1] at h2
   exact Bool.noConfusion h2
+
+#print axioms receive_exact
+#print axioms malformed_refused
+#print axioms floor_has_two_ends
+#print axioms unit_no_ends
+#print axioms inscription_underdetermines_floor
+#print axioms hom_ext
+#print axioms d2_initial
+#print axioms d2_map_injective
+#print axioms s2_no_hom_to_d2
 
 end Aleph.PointedRelations
 

@@ -46,6 +46,61 @@ theorem sameAt_ofComparison {X : Type u} {R : Type v} {A : Type w}
     (c : X → X → R) (judge : A → R → Prop) (criterion : A) (a b : X) :
     SameAt c judge criterion a b ↔ ofComparison c (judge criterion) a b := Iff.rfl
 
+/-- Canonical relation pushforward along a map. -/
+def Push {α : Type u} {β : Type v} (r : On α) (f : α → β) : On β :=
+  fun x y => ∃ a b, r a b ∧ f a = x ∧ f b = y
+
+/-- Canonical universe-polymorphic difference observer: a comparison readout
+`delta : X → X → R` with a zero predicate carrying equivalence laws. -/
+structure DiffObs (X : Type u) (R : Type v) where
+  delta : X → X → R
+  Zero : R → Prop
+  zero_refl : ∀ x, Zero (delta x x)
+  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)
+  zero_trans : ∀ {x y z}, Zero (delta x y) → Zero (delta y z) → Zero (delta x z)
+
+/-- The observer's zero relation. -/
+def ZeroRel {X : Type u} {R : Type v} (O : DiffObs X R) (x y : X) : Prop :=
+  O.Zero (O.delta x y)
+
+/-- `ZeroRel` is an equivalence relation by the three observer laws. -/
+theorem zeroRel_equivalence {X : Type u} {R : Type v} (O : DiffObs X R) :
+    Equivalence (ZeroRel O) :=
+  ⟨O.zero_refl, fun h => O.zero_symm h, fun h1 h2 => O.zero_trans h1 h2⟩
+
+/-- Kernel observer of a view `v : X → V`: zero iff the views agree. -/
+def kernelObs {X : Type u} {V : Type v} (view : X → V) : DiffObs X (V × V) where
+  delta x y := (view x, view y)
+  Zero p := p.1 = p.2
+  zero_refl _ := rfl
+  zero_symm h := h.symm
+  zero_trans h1 h2 := h1.trans h2
+
+theorem kernel_zeroRel {X : Type u} {V : Type v} (view : X → V) (x y : X) :
+    ZeroRel (kernelObs view) x y ↔ view x = view y := Iff.rfl
+
+/-- A non-transitive relation admits no exact labeling into any carrier.
+(Rescued from retired `0.0.2.1.4.RelationLabels`.) -/
+theorem no_exact_labels_of_nontransitive {X : Type u} {L : Type v}
+    (r : On X) {a b c : X}
+    (ab : r a b) (bc : r b c) (ac : ¬ r a c) :
+    ¬ ∃ q : X → L, ∀ x y, q x = q y ↔ r x y := by
+  rintro ⟨q, exactLabels⟩
+  exact ac ((exactLabels a c).mp
+    (((exactLabels a b).mpr ab).trans ((exactLabels b c).mpr bc)))
+
+/-- Three-point path adjacency: reflexive and symmetric, not transitive. -/
+def path3 (x y : Fin 3) : Prop := x.val ≤ y.val + 1 ∧ y.val ≤ x.val + 1
+
+theorem path3_refl_symm :
+    (∀ x : Fin 3, path3 x x) ∧ (∀ x y : Fin 3, path3 x y → path3 y x) :=
+  ⟨fun _ => ⟨Nat.le_succ _, Nat.le_succ _⟩, fun _ _ h => h.symm⟩
+
+theorem path3_has_no_exact_labels (L : Type u) :
+    ¬ ∃ q : Fin 3 → L, ∀ x y, q x = q y ↔ path3 x y :=
+  no_exact_labels_of_nontransitive path3 (a := 0) (b := 1) (c := 2)
+    (by unfold path3; decide) (by unfold path3; decide) (by unfold path3; decide)
+
 /-- A map preserves a supplied relation. -/
 def Preserves {X : Type u} {Y : Type v}
     (P : X → X → Prop) (Q : Y → Y → Prop) (f : X → Y) : Prop :=
@@ -162,33 +217,9 @@ theorem no_attainable_common_lower_bound {R : Type v} {I : Type w}
   rintro ⟨Q, ⟨result, hterms, hQ⟩, hlower⟩
   exact h ⟨result, hterms, refines_infCriterion hlower result hQ⟩
 
-/-- Classically, nonempty survival at each stage on a fixed finite list
-supplies a survivor of all nested stages. The proof gives no stopping-time bound. -/
-theorem finite_nested_attains_infCriterion {R : Type v}
-    (candidates : List R) {P : Nat → R → Prop}
-    (step : ∀ n, CriterionRefines P (n + 1) n)
-    (stage : ∀ n, Attainable (· ∈ candidates) (P n)) :
-    Attainable (· ∈ candidates) (infCriterion P) := by
-  classical
-  apply Classical.byContradiction
-  intro absent
-  have eventual_failure : ∀ x ∈ candidates, ∃ n, ¬ P n x := by
-    intro x hx
-    exact Classical.not_forall.mp (fun hall => absent ⟨x, hx, hall⟩)
-  have uniform_failure (xs : List R) (bad : ∀ x ∈ xs, ∃ n, ¬ P n x) :
-      ∃ n, ∀ x ∈ xs, ¬ P n x := by
-    induction xs with
-    | nil => exact ⟨0, fun _ hx => nomatch hx⟩
-    | cons x xs ih =>
-      obtain ⟨m, hm⟩ := bad x List.mem_cons_self
-      obtain ⟨n, hn⟩ := ih (fun y hy => bad y (List.mem_cons_of_mem x hy))
-      refine ⟨max m n, fun y hy hP => ?_⟩
-      rcases List.mem_cons.mp hy with rfl | hy
-      · exact hm (criterionRefines_of_succ step (Nat.le_max_left ..) y hP)
-      · exact hn y hy (criterionRefines_of_succ step (Nat.le_max_right ..) y hP)
-  obtain ⟨n, hn⟩ := uniform_failure candidates eventual_failure
-  obtain ⟨x, hx, hP⟩ := stage n
-  exact hn x hx hP
+/-! Classical finite nested infimum attainment has been isolated in
+`Aleph.«0.0.0.0.7.ClassicalCriterionInfimum»` so this core module remains
+free of `Classical.choice`. -/
 
 /-- Mark comparison. Both arguments are discarded. The result is the token. -/
 def markComparison (_ _ : Aleph.Mark.Presentation) : Aleph.Mark.Presentation :=
@@ -287,7 +318,11 @@ theorem directed_holds : directed false true := ⟨rfl, rfl⟩
 #print axioms supCriterion_refines
 #print axioms criterion_bounds_need_not_be_represented
 #print axioms criterionRefines_of_succ
+#print axioms zeroRel_equivalence
+#print axioms kernel_zeroRel
+#print axioms no_exact_labels_of_nontransitive
+#print axioms path3_refl_symm
+#print axioms path3_has_no_exact_labels
 #print axioms no_attainable_common_lower_bound
-#print axioms finite_nested_attains_infCriterion
 
 end Aleph.Relation

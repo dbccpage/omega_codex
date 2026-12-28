@@ -1,5 +1,18 @@
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 
+/-!
+# Presentations of the single-orbit free involution
+
+AuthorityEffect: None.
+
+Renumbered from `0.0.2.5.3.Presentations.lean` after merging
+`0.0.2.5.2.ApartnessFibres.lean` into `0.0.2.5.1.ApartFirst.lean`.
+Note: `occurrence_roundtrips` takes an explicit basepoint `a : X` because
+`Ends.oneOrbit` lives in `Prop` and cannot eliminate directly into
+`UnorderedOccurrence X : Type` (even though `occurrence_independent` shows
+the output does not depend on `a`).
+-/
+
 namespace Unnamed.Presentations
 
 open Aleph.PointedRelations (S2)
@@ -24,15 +37,8 @@ theorem free_single_orbit_is_involutive {X : Type} (swap : X → X)
   · simpa only [hx] using ha
   · rw [hx, ha]
 
-def labelAt {X : Type} (e : Ends X) (a : X) : PairLabel X := by
-  refine ⟨a, e.swap a, (e.free a).symm, ?_⟩
-  intro x
-  obtain ⟨c, cover⟩ := e.oneOrbit
-  rcases cover a with ha | ha
-  · rw [ha]
-    exact cover x
-  · rw [ha, e.invol]
-    exact (cover x).symm
+def labelAt {X : Type} (e : Ends X) (a : X) : PairLabel X :=
+  ⟨a, e.swap a, (e.free a).symm, Ends.coverAt e a⟩
 
 /-- Recover the partner as data on a carrier with decidable equality.
 The resulting map does not depend on the representative of the quotient. -/
@@ -68,6 +74,7 @@ theorem occurrence_independent {X : Type} (e : Ends X) (a b : X) :
   · exact Or.inl ⟨h.symm, congrArg e.swap h.symm⟩
   · exact Or.inr ⟨((congrArg e.swap h).trans (e.invol a)).symm, h.symm⟩
 
+/-- Basepoint-indexed roundtrip between `UnorderedOccurrence X` and `Ends X`. -/
 theorem occurrence_roundtrips {X : Type} [DecidableEq X]
     (q : UnorderedOccurrence X) (e : Ends X) (a : X) :
     occurrenceAt (partnerOf q) a = q ∧ partnerOf (occurrenceAt e a) = e := by
@@ -128,3 +135,4 @@ end Unnamed.Presentations
 #print axioms Unnamed.Presentations.occurrence_independent
 #print axioms Unnamed.Presentations.occurrence_roundtrips
 #print axioms Unnamed.Presentations.maps_to_bool_iff_decidable
+

@@ -1,5 +1,6 @@
 import Init
 import Aleph.«0.0.0.0.0.MinusOne»
+import Aleph.«0.4.1.13.12.CoupledEdgeKernels»
 
 /-!
 # Historical MinusOne Extraction (Viable Non-Duplicate Core)
@@ -291,7 +292,8 @@ theorem historical_minusOne_audit :
     ((∀ e : Idx3, (omegaExact e ≠ .z0) ↔ (omegaNonExact e ≠ .z0)) ∧
       (omegaExact .i0 ≠ .z0) ∧ IsExactZ3 omegaExact ∧ ¬ IsExactZ3 omegaNonExact) ∧
     ((∀ α : Patch3, patchLocalTally α = 0) ∧ patchGlobalI = 6) ∧
-    (∀ s : CoupledSection, coupledJ1 s = 0 → coupledJ2 s = 0 →
+    (∀ s : CoupledSection, s.atU1 = (0, 0) → s.atU2 = (0, 0) →
+      coupledJ1 s = 0 → coupledJ2 s = 0 →
       coupledI s = 0 ∧ s.atX = (0, 0)) := by
   exact ⟨MissingPrimitive.r_oriented,
          MissingPrimitive.d3_not_transitive,

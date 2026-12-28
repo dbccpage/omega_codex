@@ -1,4 +1,5 @@
 import Aleph.«0.0.0.0.0.Mark»
+import Aleph.«0.1.1.0.1.PairQuotient»
 
 /-!
 # Ratio rung
@@ -67,6 +68,68 @@ theorem same_refl (p : Ratio) : same p p := rfl
 /-- Matching reads the same in either order. -/
 theorem same_symm {p q : Ratio} (h : same p q) : same q p := Eq.symm h
 
+/-- Matching is transitive (this is where `q.den_pos : 0 < q.den` is spent). -/
+theorem same_trans {p q r : Ratio} (hpq : same p q) (hqr : same q r) : same p r := by
+  unfold same at hpq hqr ⊢
+  have hq : (q.den : Int) ≠ 0 := Int.ofNat_ne_zero.mpr (Nat.ne_of_gt q.den_pos)
+  have hmul : (p.num * (r.den : Int)) * (q.den : Int) =
+      (r.num * (p.den : Int)) * (q.den : Int) := by
+    calc
+      (p.num * (r.den : Int)) * (q.den : Int)
+          = (p.num * (q.den : Int)) * (r.den : Int) := by
+              rw [Int.mul_assoc, Int.mul_comm (r.den : Int) (q.den : Int), ← Int.mul_assoc]
+      _ = (q.num * (p.den : Int)) * (r.den : Int) := by rw [hpq]
+      _ = (q.num * (r.den : Int)) * (p.den : Int) := by
+              rw [Int.mul_assoc, Int.mul_comm (p.den : Int) (r.den : Int), ← Int.mul_assoc]
+      _ = (r.num * (q.den : Int)) * (p.den : Int) := by rw [hqr]
+      _ = (r.num * (p.den : Int)) * (q.den : Int) := by
+              rw [Int.mul_assoc, Int.mul_comm (q.den : Int) (p.den : Int), ← Int.mul_assoc]
+  exact Int.eq_of_mul_eq_mul_right hq hmul
+
+theorem same_equivalence : Equivalence same :=
+  ⟨same_refl, fun h => same_symm h, fun h1 h2 => same_trans h1 h2⟩
+
+/-- Product of two ratios. -/
+def mul (p q : Ratio) : Ratio :=
+  ⟨p.num * q.num, p.den * q.den, Nat.mul_pos p.den_pos q.den_pos⟩
+
+/-- Multiplicative inverse of a strictly positive ratio. -/
+def invPos (p : Ratio) (hpos : 0 < p.num) : Ratio :=
+  ⟨(p.den : Int), p.num.toNat, by omega⟩
+
+theorem mul_invPos_same_one (p : Ratio) (hpos : 0 < p.num) :
+    same (mul p (invPos p hpos)) (ofInt 1) := by
+  unfold same mul invPos ofInt
+  dsimp only
+  have hn : (p.num.toNat : Int) = p.num := Int.toNat_of_nonneg (Int.le_of_lt hpos)
+  simp only [Int.natCast_mul, Int.ofNat_one, hn, Int.mul_one, Int.one_mul]
+  exact Int.mul_comm p.num (p.den : Int)
+
+/-- Bridge between positive `Ratio` matching and `PairQuotient.pairRel posNatMulCCM`. -/
+theorem pos_same_iff_pairRel (p q : Ratio) (hp : 0 < p.num) (hq : 0 < q.num) :
+    same p q ↔
+      Aleph.Arithmetic.PairQuotient.pairRel Aleph.Arithmetic.PairQuotient.posNatMulCCM
+        (⟨p.num.toNat, by omega⟩, ⟨p.den, p.den_pos⟩)
+        (⟨q.num.toNat, by omega⟩, ⟨q.den, q.den_pos⟩) := by
+  unfold same Aleph.Arithmetic.PairQuotient.pairRel Aleph.Arithmetic.PairQuotient.posNatMulCCM
+  have hpn : (p.num.toNat : Int) = p.num := Int.toNat_of_nonneg (Int.le_of_lt hp)
+  have hqn : (q.num.toNat : Int) = q.num := Int.toNat_of_nonneg (Int.le_of_lt hq)
+  constructor
+  · intro h
+    apply Subtype.ext
+    dsimp only
+    apply Int.ofNat.inj
+    rw [Int.ofNat_eq_natCast, Int.ofNat_eq_natCast, Int.natCast_mul, Int.natCast_mul, hpn, hqn,
+      Int.mul_comm (p.den : Int) q.num]
+    exact h
+  · intro h
+    have hnat : p.num.toNat * q.den = p.den * q.num.toNat := congrArg Subtype.val h
+    have hint : ((p.num.toNat * q.den : Nat) : Int) = ((p.den * q.num.toNat : Nat) : Int) :=
+      congrArg Int.ofNat hnat
+    simp only [Int.natCast_mul, hpn, hqn] at hint
+    rw [Int.mul_comm (p.den : Int) q.num] at hint
+    exact hint
+
 /-- On the term `den_pos`, a denominator is never zero. -/
 theorem den_ne_zero (p : Ratio) : p.den ≠ 0 := by
   have h := p.den_pos
@@ -114,5 +177,20 @@ theorem empty_carrier_no_ratio_pair
     (r : Aleph.EmptyCarrier.Presentation → Aleph.EmptyCarrier.Presentation → Prop) :
     ¬ ∃ a b, r a b :=
   Aleph.EmptyCarrier.no_witness r
+
+#print axioms division_obstruction
+#print axioms nat_div_loses_information
+#print axioms same_refl
+#print axioms same_symm
+#print axioms same_trans
+#print axioms same_equivalence
+#print axioms den_ne_zero
+#print axioms division_obstruction_removed
+#print axioms mul_invPos_same_one
+#print axioms pos_same_iff_pairRel
+#print axioms residual_retained
+#print axioms residual_bounded
+#print axioms exact_iff_no_residual
+#print axioms empty_carrier_no_ratio_pair
 
 end Aleph.Arithmetic.Ratio

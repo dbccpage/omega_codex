@@ -76,8 +76,22 @@ theorem rung_distinctness : false ≠ true :=
 theorem rung_distinguishability (x y : Bool) : difference x y = true ↔ S2 x y :=
   difference_correct x y
 
-/-- Identity: the counterpart fixes no participant and undoes itself, so
-identity is recovered from the difference. -/
+/-- Any map sending each participant to an `S2`-apart participant equals
+`counterpart` (uniqueness of the counterpart directly from `S2`). -/
+theorem counterpart_unique_from_S2 (g : Bool → Bool) (h : ∀ x, S2 x (g x)) :
+    ∀ x, g x = counterpart x := by
+  intro x
+  cases x with
+  | false => cases hg : g false with
+    | false => exact False.elim (h false hg.symm)
+    | true => rfl
+  | true => cases hg : g true with
+    | true => exact False.elim (h true hg.symm)
+    | false => rfl
+
+/-- Identity: `counterpart` fixes no participant, undoes itself, and is the
+unique `S2`-derangement (`counterpart_unique_from_S2`). This does not derive
+host equality `=` from `S2`; it characterizes `counterpart` on `Bool`. -/
 theorem rung_identity :
     (∀ x, counterpart x ≠ x) ∧ (∀ x, counterpart (counterpart x) = x) :=
   ⟨counterpart_ne, counterpart_involution⟩
@@ -106,5 +120,14 @@ theorem empty_carrier_has_no_rung
     (r : Aleph.EmptyCarrier.Presentation → Aleph.EmptyCarrier.Presentation → Prop) :
     Irrefl r ∧ ¬ ∃ a b, r a b :=
   ⟨empty_irrefl r, Aleph.EmptyCarrier.no_witness r⟩
+
+#print axioms S2_irrefl
+#print axioms S2_symm
+#print axioms difference_correct
+#print axioms counterpart_ne
+#print axioms counterpart_involution
+#print axioms counterpart_unique_from_S2
+#print axioms S2_two_ends
+#print axioms empty_carrier_has_no_rung
 
 end Aleph.BooleanDifference

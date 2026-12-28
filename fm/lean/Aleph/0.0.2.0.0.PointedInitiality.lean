@@ -3,6 +3,8 @@ import Aleph.«0.0.1.0.0.PointedRelations»
 /-!
 # Pointed initiality: unique maps out of the oriented two-point witness
 
+AuthorityEffect: None.
+
 Source: 19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b, path
 `lean4/Derivation/PrimitiveCats.lean` (`d2_initial`, `initials_iso`, `s2_no_hom_to_d2`,
 `larger_not_initial`, `pointed_rigid`, `wideObj`, `bigObj`, `ptd_on_every_larger_carrier`)
@@ -245,22 +247,45 @@ theorem initial_edge_iff {P : PtdRel} (hP : Initial P) (x y : P.X) :
     subst hy
     exact P.w
 
-/-- The wide object on the two-point carrier `Fin 2` is initial. -/
-theorem wideObj_zero_initial : Initial (wideObj 0) := by
+/-- Initiality transfers across any pointed-relation isomorphism. -/
+theorem initial_of_iso {P Q : PtdRel} (hP : Initial P)
+    (f : Hom P Q) (g : Hom Q P)
+    (hfg : comp f g = idH Q) (hgf : comp g f = idH P) : Initial Q := by
   intro T
-  refine ⟨⟨fun t => match t with | ⟨0, _⟩ => T.a | ⟨_ + 1, _⟩ => T.b, rfl, rfl, ?_⟩, ?_⟩
-  · intro x y hxy
-    obtain ⟨hx, hy⟩ := hxy
-    subst hx
-    subst hy
-    exact T.w
-  · intro h'
-    apply hom_ext
-    funext t
-    match t with
-    | ⟨0, _⟩ => exact h'.ha
-    | ⟨1, _⟩ => exact h'.hb
-    | ⟨n + 2, hn⟩ => exact absurd hn (Nat.not_lt_of_ge (Nat.succ_le_succ (Nat.succ_le_succ (Nat.zero_le n))))
+  obtain ⟨u, hu⟩ := hP T
+  refine ⟨comp u g, ?_⟩
+  intro h'
+  have heq : comp h' f = u := hu (comp h' f)
+  apply hom_ext
+  funext y
+  have hy : f.f (g.f y) = y := congrArg (fun k : Hom Q Q => k.f y) hfg
+  have h1 : h'.f (f.f (g.f y)) = u.f (g.f y) :=
+    congrArg (fun k : Hom P T => k.f (g.f y)) heq
+  rw [hy] at h1
+  exact h1
+
+/-- Rigidity of `D2`: any endomap preserving `D2` is the identity (absorbed from
+retired `0.0.1.3.0.CarrierCut`; reflection `←` is not needed). -/
+theorem oriented_rigid (g : Bool → Bool)
+    (h : ∀ x y, D2 x y → D2 (g x) (g y)) : ∀ x, g x = x := by
+  have hft : D2 (g false) (g true) := h false true ⟨rfl, rfl⟩
+  intro x
+  cases x with
+  | false => exact hft.1
+  | true => exact hft.2
+
+/-- The wide object on the two-point carrier `Fin 2` is initial. -/
+theorem wideObj_zero_initial : Initial (wideObj 0) :=
+  initial_of_iso d2_initial
+    ⟨fun b => cond b ⟨1, by decide⟩ ⟨0, by decide⟩, rfl, rfl, by
+      rintro x y ⟨hx, hy⟩; subst hx; subst hy; exact ⟨rfl, rfl⟩⟩
+    ⟨fun t => match t with | ⟨0, _⟩ => false | ⟨_ + 1, _⟩ => true, rfl, rfl, by
+      rintro x y ⟨hx, hy⟩; subst hx; subst hy; exact ⟨rfl, rfl⟩⟩
+    (hom_ext (funext fun t => match t with
+      | ⟨0, _⟩ => rfl
+      | ⟨1, _⟩ => rfl
+      | ⟨n + 2, hn⟩ => absurd hn (by omega)))
+    (hom_ext (funext fun b => by cases b <;> rfl))
 
 /-- Correction to the legacy sentence: out of `wideObj 0` any two morphisms are equal, so
 "admits two distinct morphisms out" fails at `n = 0`. -/
@@ -298,5 +323,29 @@ def witnessed (P : PtdRel) (h : Irrefl P.r) : Aleph.Relation.Witnessed P.X :=
 
 theorem witnessed_endpoints (P : PtdRel) (h : Irrefl P.r) : P.a ≠ P.b :=
   Aleph.Relation.witnessed_endpoints_ne (witnessed P h)
+
+#print axioms initial_unique
+#print axioms initial_unique_endo
+#print axioms initial_of_iso
+#print axioms oriented_rigid
+#print axioms d2_unique_endo
+#print axioms d2_map_not_injective_into_loop
+#print axioms s2_not_initial
+#print axioms wideHomA_ne_wideHomB
+#print axioms larger_not_initial
+#print axioms wideObj_succ_two_distinct
+#print axioms pointed_rigid
+#print axioms swap_preserves_s2
+#print axioms swap_not_hom_s2
+#print axioms initial_carrier_bool
+#print axioms initial_toBool_unique
+#print axioms initial_a_ne_b
+#print axioms initial_edge_iff
+#print axioms wideObj_zero_initial
+#print axioms wideObj_zero_morphisms_equal
+#print axioms wideObj_initial_iff
+#print axioms wideObj_irrefl
+#print axioms ptd_on_every_larger_carrier
+#print axioms witnessed_endpoints
 
 end Aleph.PointedRelations

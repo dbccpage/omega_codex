@@ -1,15 +1,18 @@
 import Aleph.«0.0.2.3.3.DerivationBasic»
-import Aleph.«0.4.4.0.64.Inertia»
-import Aleph.«0.4.4.0.76.Mention»
-import Aleph.«0.4.4.0.138.TransitionTransport»
 import Aleph.«0.1.3.0.0.ExtensionMinimum»
 
 /-!
 # Challenge 3: minimality, non-uniqueness, and the tie family
 
+AuthorityEffect: None.
+
 All statements are relative to the declared candidate space (`Item` deltas)
 and the declared cost measures: `mu1` = item count, `mu2` = item count then
 new-form arity sum, lexicographically.
+
+Note: the three previous R1 → R5 upward imports (`0.4.4.0.64.Inertia`,
+`0.4.4.0.76.Mention`, `0.4.4.0.138.TransitionTransport`) have been removed;
+the required lemmas live directly in `Aleph.«0.0.2.3.3.DerivationBasic»`.
 -/
 
 namespace Derivation
@@ -96,7 +99,7 @@ theorem deltaBD_valid : validResponse R2L 0 1 deltaBD :=
 /-- Dead-end helper: a regime with no instances cannot host a separation. -/
 theorem no_insts_no_separation {s : Regime} {d d' : Nat}
     (hi : s.insts = []) (hsep : separable s d d') : False :=
-  separable_not_collapsed hsep (collapsed_of_no_insts s hi d d')
+  separable_not_collapsed hsep (collapsed_of_empty_insts s hi d d')
 
 /-- Impossibility below cost 2 on any form-less, instance-less regime:
 every delta of at most one item either fails to apply or leaves the
@@ -408,9 +411,9 @@ theorem genesis_mark_not_separable :
     ¬ separable (⟨3, [1], [(0, [0])], [], [(1, 2)]⟩ : Regime) 1 2 := by
   intro hsep
   have base : collapsed (⟨3, [1], [], [], [(1, 2)]⟩ : Regime) 1 2 :=
-    collapsed_of_no_insts _ rfl 1 2
+    collapsed_of_empty_insts _ rfl 1 2
   have hcol : collapsed (⟨3, [1], [(0, [0])], [], [(1, 2)]⟩ : Regime) 1 2 :=
-    (collapsed_append_unmentioning ⟨3, [1], [], [], [(1, 2)]⟩
+    (collapsed_append_irrelevant ⟨3, [1], [], [], [(1, 2)]⟩
       [(0, [0])] 1 2 (by decide) (by decide)).mpr base
   exact separable_not_collapsed hsep hcol
 
@@ -537,7 +540,7 @@ theorem feasible_iff (source : Regime) (i j : Nat) (δ : List Item) :
   · rintro ⟨s, applied, kept, sep⟩
     exact ⟨s, applied, sep, kept.2⟩
   · rintro ⟨s, applied, sep, kept⟩
-    exact ⟨s, applied, ⟨applyDelta_data_mono applied, kept⟩, sep⟩
+    exact ⟨s, applied, ⟨applyDelta_data_le applied, kept⟩, sep⟩
 
 theorem item_lower {r : Regime} (hf : r.forms = []) (hi : r.insts = []) {i j : Nat}
     {δ : List Item} (h : (task r i j).Feasible δ) : 2 ≤ δ.length := by
@@ -572,7 +575,7 @@ private def certificate {r s : Regime} {i j : Nat} (δ : List Item)
   have obligations : (task r i j).preserves s ∧ (task r i j).discharges s := by
     obtain ⟨out, step, discharge, preserve⟩ := valid
     cases Option.some.inj (step.symm.trans applied)
-    exact ⟨⟨applyDelta_data_mono applied, preserve⟩, discharge⟩
+    exact ⟨⟨applyDelta_data_le applied, preserve⟩, discharge⟩
   exact ⟨δ, s, applied, obligations.1, obligations.2, paid, lower⟩
 
 def L_item_minimum : Attained (task R2L 0 1) natCost List.length 2 :=
@@ -598,12 +601,18 @@ def L_tied_minimum (k : Nat) (positive : 1 ≤ k) :
   certificate (deltaK k) (deltaK_applies k positive) (deltaK_valid k positive)
     _ _ _ (deltaK_length k) (fun _ h => item_lower rfl rfl h)
 
-#print axioms Derivation.applyDelta_data_mono
+#print axioms Derivation.cost1_insufficient
+#print axioms Derivation.cost1_insufficient_F
+#print axioms Derivation.mu1_minimum_not_unique
+#print axioms Derivation.markK_pairwise_noniso
+#print axioms Derivation.genesis_mark_not_separable
+#print axioms Derivation.mu2_unique
+#print axioms Derivation.mu2_unique_F
+#print axioms Derivation.mu2_unique_F_anchored
 #print axioms L_item_minimum
 #print axioms F_item_minimum
 #print axioms L_lex_minimum
 #print axioms F_lex_minimum
-#print axioms Derivation.mu2_unique_F_anchored
 #print axioms L_tied_minimum
 
 end Aleph.GrammarMinimum
