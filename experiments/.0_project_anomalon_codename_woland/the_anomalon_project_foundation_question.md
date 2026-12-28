@@ -227,9 +227,27 @@ Count the full cost of the shared rules, retained libraries, residual proofs, ex
 
 The earlier review tested the repository’s type-pattern code on three hand-built expression trees for the same question about a natural-number operation, `∀ n, op 0 n = n`. Substituting addition, maximum and multiplication produced **one shared pattern**. The retained names restored all three trees exactly. Yet Lean proved the law for addition and maximum and refuted it for multiplication at 1. [11]
 
-There is useful mathematics inside that mismatch. A single proof that `op 0 (op 0 n) = n` can serve both addition and maximum if the caller supplies a checked witness of the first law. The Lean check does exactly this. Multiplication cannot supply that witness. The names are enough to reconstruct the syntax. The law tells us when the same reasoning applies. For another theorem, a different law may suffice.
+### A checked repair can fail while the theorem survives
 
-**What we want Omega to learn from the failed substitution is the missing hypothesis.** In the earlier check the reviewer supplied the hypothesis. The open question is whether the system can discover it, find a local witness in unfamiliar mathematics and avoid demanding it where a weaker condition would do.
+Write `f n = op 0 n`. The target `T` asks for `f (f n) = n` for every `n`. One repair asks for the law `H` that `f n = n` for every `n`. The proof uses that law at `f n` to reach `f n`, then at `n` to reach `n`. The reusable object is the premise together with the checked proof that it suffices. Given a new operation, bind it to that proof and check the premise in the receiving context.
+
+| Evidence for the new operation | What Omega can conclude |
+|---|---|
+| A proof of the premise | Apply the transformer and check the instantiated target. |
+| A refutation of the premise | Close this route and leave other routes available. |
+| Neither within the declared budget | Carry the premise as unresolved and record what the search tried. |
+
+Addition and maximum supply the premise. Multiplication refutes both the premise and the target at 1. A function that swaps 0 and 1 and fixes every other natural number refutes the premise at 0 but satisfies the target everywhere. **A failed premise belongs to a proof route. The target keeps its own status.** The follow-up to the DeepSeek review checked the transformer and both negative controls in Lean 4.35.0 using only Lean core. The five named statements reported no axiom dependencies.
+
+The example shows that this premise can be stronger than the target. Under ordinary implication the target itself is a weakest sufficient premise. Using it as the premise leaves the original proof to be found. Any claim of a weakest useful premise needs a specified class of allowed premises, a rule excluding circular retrieval, and a comparison of what those premises cost to establish.
+
+### What would count as discovering the premise?
+
+Use a failed proof attempt to generate a candidate. For example, a rewrite can leave the open goal `f n = n` under a local binder. Omega would have to generalize that goal, record the terms under which it generalizes, and check that the resulting premise closes the whole proof. A failed substitution alone leaves open which premise, if any, would repair it. The example above supplied the law and the transformer by hand.
+
+A matching type pattern can nominate the operation slots for comparison. When the receiver sees only that pattern, it lacks the evidence needed to decide the guard. It may be able to unfold the definition, use an allowed lemma, or find a checked counterexample. The cost depends on which of those routes is open. A claim of indistinguishability must cover the receiver’s available evidence, including any definition or proof it can inspect.
+
+Retain the typed open goal, the checked transformer, its support and the per-instance guard result. Test discovery with the target statement visible and its proof withheld. At the inspected revision, `ReconstructIR.audit` requires the original declaration in the environment and checks the dependency path against its original name. A blind replay needs a fresh environment, the exact target statement, and a declared support set that excludes the original proof and known equivalent retrieval routes. Comparing dependency types can catch direct duplicates. The held-out corpus must still account for the rest of the available support. [11]
 
 ### How a learned repair would change the next library
 
