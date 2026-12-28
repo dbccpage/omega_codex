@@ -53,7 +53,6 @@ members = [
     "tools/energy_slope_harness",
     "tools/first_things_review",
     "tests/e2e_campaign",
-    "omega_engine/moscow/operads",
 ]
 default-members = [
     "math/algebraic_fields",
