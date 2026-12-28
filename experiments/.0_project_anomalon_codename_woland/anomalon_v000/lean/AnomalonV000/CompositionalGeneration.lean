@@ -73,21 +73,23 @@ def AssignTree.root {S : Type} : AssignTree S → S
 def treeSols {S : Type} : OverlapTree S → List S
   | .node sols _ => sols
 
+mutual
 inductive ValidAssign {S : Type} (compat : S → S → Bool) : OverlapTree S → AssignTree S → Prop
   | node {sols : List S} {children : List (OverlapTree S)} {v : S} {assigns : List (AssignTree S)}
       (hv : v ∈ sols)
       (hch : ValidChildren compat v children assigns) :
       ValidAssign compat (.node sols children) (.node v assigns)
-where
-  inductive ValidChildren {S : Type} (compat : S → S → Bool) (v : S) :
-      List (OverlapTree S) → List (AssignTree S) → Prop
-    | nil : ValidChildren compat v [] []
-    | cons {c : OverlapTree S} {cs : List (OverlapTree S)}
-           {a : AssignTree S} {as : List (AssignTree S)}
-        (hcompat : compat v a.root = true)
-        (hhead : ValidAssign compat c a)
-        (htail : ValidChildren compat v cs as) :
-        ValidChildren compat v (c :: cs) (a :: as)
+
+inductive ValidChildren {S : Type} (compat : S → S → Bool) :
+    S → List (OverlapTree S) → List (AssignTree S) → Prop
+  | nil {v : S} : ValidChildren compat v [] []
+  | cons {v : S} {c : OverlapTree S} {cs : List (OverlapTree S)}
+         {a : AssignTree S} {as : List (AssignTree S)}
+      (hcompat : compat v a.root = true)
+      (hhead : ValidAssign compat c a)
+      (htail : ValidChildren compat v cs as) :
+      ValidChildren compat v (c :: cs) (a :: as)
+end
 
 def IsArcConsistent {S : Type} (compat : S → S → Bool) : OverlapTree S → Prop
   | .node sols children =>
@@ -153,16 +155,16 @@ theorem glueChildren_sound {S : Type} (compat : S → S → Bool) (v : S)
     (children : List (OverlapTree S))
     (hAC : ∀ ch ∈ children, IsArcConsistent compat ch ∧ ∃ t ∈ treeSols ch, compat v t = true) :
     ∃ cs, glueFrom.glueChildren compat v children = some cs ∧
-      ValidAssign.ValidChildren compat v children cs := by
+      ValidChildren compat v children cs := by
   cases children with
   | nil =>
-    exact ⟨[], rfl, ValidAssign.ValidChildren.nil⟩
+    exact ⟨[], rfl, ValidChildren.nil⟩
   | cons c rest =>
     have ⟨hcAC, hcEx⟩ := hAC c (List.mem_cons_self ..)
     obtain ⟨a, ha, hca, hva⟩ := glueFrom_sound compat v c hcAC hcEx
     obtain ⟨as, has, hrest⟩ :=
       glueChildren_sound compat v rest (fun ch hm => hAC ch (List.mem_cons_of_mem _ hm))
-    refine ⟨a :: as, ?_, ValidAssign.ValidChildren.cons hca hva hrest⟩
+    refine ⟨a :: as, ?_, ValidChildren.cons hca hva hrest⟩
     simp [glueFrom.glueChildren, ha, has]
 termination_by sizeOf children
 end
@@ -193,7 +195,7 @@ theorem cm29_three_cycle_h1_obstruction :
     (¬ ∃ x0 x1 x2 : Bool, x0 ≠ x1 ∧ x1 ≠ x2 ∧ x2 ≠ x0) := by
   refine ⟨⟨false, true, by decide⟩,
           ⟨false, true, false, by decide, by decide⟩,
-          ⟨true, false, true, by decide, by decide⟩,
+          ⟨false, false, true, by decide, by decide⟩,
           ⟨false, true, true, by decide, by decide⟩, ?_⟩
   rintro ⟨x0, x1, x2, h01, h12, h20⟩
   cases x0 <;> cases x1 <;> cases x2 <;> simp_all

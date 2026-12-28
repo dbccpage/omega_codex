@@ -53,6 +53,7 @@ theorem f420_no_unique_weakest_pre :
     let L : (Fin 3 → Prop) → Prop := fun P =>
       (∀ i, ¬ P i) ∨ (∀ i, P i ↔ s0 i) ∨ (∀ i, P i ↔ s1 i) ∨ (∀ i, P i)
     ¬ ∃ P, L P ∧ (∀ i, P i → V i) ∧ ∀ Q, L Q → (∀ i, Q i → V i) → ∀ i, Q i → P i := by
+  dsimp only
   rintro ⟨P, hLP, hPV, hMax⟩
   have hs0V : ∀ i : Fin 3, (i.val = 0) → i.val < 2 := fun _ h => by omega
   have hs1V : ∀ i : Fin 3, (i.val = 1) → i.val < 2 := fun _ h => by omega
