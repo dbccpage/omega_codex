@@ -794,7 +794,6 @@ name = "engine_majorana"
 version = "0.1.0"
 dependencies = [
  "engine_functional",
- "engine_fusion_categories",
  "engine_homology",
  "engine_lie_theory",
  "engine_number_theory",
@@ -918,11 +917,8 @@ dependencies = [
  "num-rational",
  "num-traits",
  "omega_general_relativity",
- "proptest",
  "serde",
  "serde_json",
- "tempfile",
- "tfqm_fsp",
  "thiserror",
 ]
 
@@ -1003,7 +999,6 @@ dependencies = [
  "engine_kernel",
  "engine_number_theory",
  "engine_policy",
- "engine_replay",
  "engine_types",
  "hex",
  "lggr_evaluation",
@@ -1205,12 +1200,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1"
 
 [[package]]
-name = "foldhash"
-version = "0.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
-
-[[package]]
 name = "futures-core"
 version = "0.3.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1343,14 +1332,6 @@ dependencies = [
  "cfg-if",
  "futures-util",
  "wasm-bindgen",
-]
-
-[[package]]
-name = "least_action_replay"
-version = "0.1.0"
-dependencies = [
- "governance",
- "serde_json",
 ]
 
 [[package]]
@@ -1506,20 +1487,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "null-cone-replay"
-version = "0.2.3"
-dependencies = [
- "nalgebra",
- "num-bigint",
- "num-complex 0.4.6",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "sha2 0.10.9",
-]
-
-[[package]]
 name = "num-bigint"
 version = "0.4.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1592,32 +1559,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "omega_biology"
-version = "0.1.0"
-dependencies = [
- "engine_number_theory",
- "omega_chemistry",
-]
-
-[[package]]
-name = "omega_chemistry"
-version = "0.1.0"
-dependencies = [
- "engine_combinatorics",
- "engine_homology",
- "engine_number_theory",
- "nalgebra",
-]
-
-[[package]]
-name = "omega_economics"
-version = "0.1.0"
-dependencies = [
- "engine_number_theory",
- "engine_solvers",
-]
-
-[[package]]
 name = "omega_epistemic_immune_system"
 version = "0.1.0"
 dependencies = [
@@ -1640,7 +1581,6 @@ dependencies = [
 name = "omega_general_relativity"
 version = "0.1.0"
 dependencies = [
- "algebraic_fields",
  "engine_holonomy",
  "engine_homology",
  "engine_lie_theory",
@@ -1662,13 +1602,6 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2 0.10.9",
-]
-
-[[package]]
-name = "omega_machine_learning"
-version = "0.1.0"
-dependencies = [
- "engine_number_theory",
 ]
 
 [[package]]
@@ -1783,35 +1716,6 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2 0.10.9",
- "thiserror",
-]
-
-[[package]]
-name = "omega_qcd"
-version = "0.1.0"
-dependencies = [
- "governance",
- "num-bigint",
- "num-rational",
- "num-traits",
-]
-
-[[package]]
-name = "omega_qed"
-version = "0.1.0"
-dependencies = [
- "engine_combinatorics",
- "engine_kernel",
- "engine_lie_theory",
- "engine_number_theory",
- "engine_quantum_physics",
- "governance",
- "linear_algebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "tfqm_fsp",
  "thiserror",
 ]
 
@@ -2212,8 +2116,6 @@ version = "1.0.154"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
 dependencies = [
- "foldhash",
- "indexmap",
  "itoa",
  "memchr",
  "serde",
@@ -2373,27 +2275,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "tfqm_chsh_norm_admission"
-version = "0.1.0"
-dependencies = [
- "governance",
- "num-bigint",
- "num-rational",
- "num-traits",
- "serde_json",
-]
-
-[[package]]
-name = "tfqm_classical_action_wave"
-version = "0.1.0"
-dependencies = [
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
-]
-
-[[package]]
 name = "tfqm_fsp"
 version = "0.1.0"
 dependencies = [
@@ -2405,43 +2286,6 @@ dependencies = [
  "serde",
  "serde_json",
  "thiserror",
-]
-
-[[package]]
-name = "tfqm_gleason_checks"
-version = "0.1.0"
-dependencies = [
- "codex_check_common",
- "governance",
- "hex",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "regex",
- "serde",
- "serde_json",
- "sha2 0.10.9",
-]
-
-[[package]]
-name = "tfqm_ravera_dfm"
-version = "0.1.0"
-dependencies = [
- "num-bigint",
- "num-rational",
- "num-traits",
- "serde_json",
-]
-
-[[package]]
-name = "tfqm_tensor_composition"
-version = "0.1.0"
-dependencies = [
- "governance",
- "num-bigint",
- "num-rational",
- "num-traits",
 ]
 
 [[package]]
