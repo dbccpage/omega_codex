@@ -1,0 +1,25 @@
+[package]
+name = "tfqm_tensor_quantum_modules"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "PolyForm-Noncommercial-1.0.0"
+
+[lib]
+path = "lib.rs"
+test = false
+doctest = false
+
+[dependencies]
+engine_finite_probability = { path = "../../../../../../../../code/rust/math/finite_probability" }
+engine_functional = { path = "../../../../../../../../code/rust/functional" }
+engine_kernel = { path = "../../../../../../../../code/rust/core/kernel" }
+engine_lie_theory = { path = "../../../../../../../../code/rust/math/lie_theory" }
+engine_number_theory = { path = "../../../../../../../../code/rust/math/number_theory" }
+linear_algebra = { path = "../../../../../../../../code/rust/math/linear_algebra" }
+num-bigint = "0.4"
+num-complex = { version = "0.4", features = ["serde"] }
+num-rational = "0.4"
+num-traits = "0.2"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"

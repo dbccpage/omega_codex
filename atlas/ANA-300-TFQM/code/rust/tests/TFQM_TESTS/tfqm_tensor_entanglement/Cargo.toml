@@ -9,10 +9,10 @@ autotests = false
 [workspace]
 
 [dev-dependencies]
-linear_algebra = { path = "../../math/linear_algebra" }
+linear_algebra = { path = "../../../../../../../code/rust/math/linear_algebra" }
 num-traits = "0.2"
-omega_finite_probability = { package = "engine_finite_probability", path = "../../math/finite_probability" }
-omega_number_theory = { package = "engine_number_theory", path = "../../math/number_theory" }
+omega_finite_probability = { package = "engine_finite_probability", path = "../../../../../../../code/rust/math/finite_probability" }
+omega_number_theory = { package = "engine_number_theory", path = "../../../../../../../code/rust/math/number_theory" }
 omega_quantum_physics = { package = "tfqm_tensor_quantum_modules", path = "quantum_modules" }
 omega_solvers = { package = "engine_solvers", path = "../../solvers" }
 
