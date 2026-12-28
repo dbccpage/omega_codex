@@ -50,9 +50,9 @@ claims:
   - claim_id: LGGR3-C08
     mechanization_class: LEAN_FULL
     kind: proven
-    statement: "An evaluator that factors through a quotient is constant on each equivalence class."
-    lean: LGGR3.quotient_evaluator_constant
-    python: quotient_class_violations
+    statement: "A Boolean evaluator descends uniquely to the quotient exactly when it is constant on every class."
+    lean: LGGR3.quotient_descent_iff
+    python: quotient_class_violations; descend_evaluator
   - claim_id: LGGR3-C09
     mechanization_class: LEAN_FULL
     kind: proven
@@ -63,8 +63,8 @@ claims:
     mechanization_class: LEAN_PARTIAL
     kind: definition
     statement: "The overlay reuses one defect record across six named roles with role-specific context."
-    lean: LGGR3.six_roles
-    lean_scope: "Only the six-item list length is mechanized."
+    lean: LGGR3.roles_exact
+    lean_scope: "Length, coverage and absence of duplicates are proved. The role semantics are external."
     python: RoleOverlay; ROLE_NAMES
   - claim_id: LGGR3-C11
     mechanization_class: LEAN_FULL
@@ -75,8 +75,8 @@ claims:
   - claim_id: LGGR3-C12
     mechanization_class: LEAN_FULL
     kind: conditional_proof
-    statement: "Keeping (e1, e2, eg) fixed keeps Delta_E fixed. Equal verdict triples are not equal observations."
-    lean: LGGR3.fixed_observation_preserves_defect
+    statement: "Keeping (e1, e2, eg) fixed keeps Delta_E fixed. Equal triples need not identify the same observation."
+    lean: LGGR3.defect_transport
     python: fixed_verdicts_preserve_defect; fixed_observation_preserves_defect
   - claim_id: LGGR3-C13
     mechanization_class: SCOPE_FENCE
@@ -86,6 +86,8 @@ claims:
     mechanization_class: PYTHON_INSTANCE
     kind: open
     statement: "Constant-output rejection is not a task-specific evaluator-adequacy certificate."
+    lean: LGGR3.varying_output_can_be_always_wrong
+    lean_scope: "A varying Boolean evaluator can fail every input. Task-specific adequacy remains open."
     python: require_non_collapsing
     open_obligation: PL-025-6
   - claim_id: LGGR3-C15

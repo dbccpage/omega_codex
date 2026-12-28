@@ -1,58 +1,42 @@
-# Lean claim map — LGGR III
+# LGGR III Lean claim map
 
-**Checked:** 2026-10-15\
-**Project:** lean4, package LGGR3\
-**Default build target:** LGGR3 (`Core.lean`)\
-**Statement SHA-256:** `86ac847517cf8cd30719a6a63e1dd9b3c6689f1f9b8563edf6b38261b5212421`\
-**Census source SHA-256:** `399991ab34b5c076efc99f81dc1973438c75fb3130ae1aab5cfbf8ab3459215a`\
-**Toolchain/import receipt:** `leanprover/lean4:v4.35.0`; `lake-manifest.json` SHA-256 `f4f0b390203ca8bd6ab43e4397ba7132777218275771e315639a1fa3695a41a4`
+[LGGRIII.lean](../lean4/LGGRIII.lean) uses Lean 4.35.0 with no local imports.
+From the paper directory run `lean -DwarningAsError=true lean4/LGGRIII.lean`.
+The [dependency report](lean_axioms.txt) covers 68 named public declarations,
+including 41 theorems. Seventeen theorems use no axioms. The others use
+subsets of `propext`, `Classical.choice` and `Quot.sound`. Private helpers and
+anonymous examples are excluded from this count.
 
-The public Lean companion contains only the finite statements used by the thin
-paper. It mechanizes the integer reindexing of factorized weights. It does not
-formalize real exponentials or detector adequacy.
+All declaration names below belong to namespace `LGGR3`. The claim IDs
+follow the [paper ledger](../paper_claim_ledger.md).
 
-| paper claim | declaration | status | exact scope |
-|---|---|---|---|
-| C01 | LGGR3.defect | MECHANIZED | integer definition e_g - e_1 e_2 |
-| C02 | LGGR3.defect_range | MECHANIZED | range membership under binary-input hypotheses |
-| C03 | LGGR3.local_green_global_red | MECHANIZED | explicit triple (1,1,0) |
-| C04 | LGGR3.global_sub_local_eq_defect_sum | MECHANIZED | finite lists of integer triples |
-| C05 | LGGR3.binary_defect_cancellation | MECHANIZED | actual binary triples (0,1,1) and (1,1,0) have nonzero defects 1 and -1 with zero sum |
-| C06 | LGGR3.phone_totals | MECHANIZED | fixed five-trace sample |
-| C07 | LGGR3.factorized_integer_kernel_has_zero_residual | MECHANIZED | flattened integer boundary products have zero residual; real exponential kernel remains open |
-| C08 | LGGR3.quotient_evaluator_constant | MECHANIZED | necessity only: a descended Boolean evaluator on arbitrary Setoid X is constant on each class; existence and uniqueness remain prose |
-| C09 | LGGR3.quotient_evaluator_obstruction | MECHANIZED | universally quantified mixed-verdict pair on arbitrary Setoid X rules out every descended evaluator |
-| C10 | LGGR3.six_roles | MECHANIZED-PARTIAL | checks the declared list has six entries; no semantics of the roles |
-| C11 | LGGR3.observer_weights_can_change_a_score | MECHANIZED | integer witness for S_w(R)=wR |
-| C12 | LGGR3.fixed_observation_preserves_defect | MECHANIZED | unchanged integer triple; equal triples are not equal observations |
-| byte-order agreement | LGGR3.direct_agreement_iff | MECHANIZED | bigEndian a b = littleEndian a b iff a = b; Nat example, not a new claim id |
-| byte-order repair | LGGR3.transport_repairs | MECHANIZED | littleEndian b a = bigEndian a b; byte swap, not a new claim id |
-| C13 | — | PROSE | no cochain complex is introduced |
-| C14 / PL-025-6 | — | PROSE / OPEN | no task-specific detector-adequacy theorem |
-| C15 | — | N/A | related-work comparison only |
-| PL-025-8 | — | PROSE / OPEN | real nonnegative exponential kernel is not mechanized |
+| Claim | Lean evidence | Scope and counterexamples |
+|---|---|---|
+| C01 | `defect`, `unrestricted_defect` | The integer formula can take any integer value without the binary restrictions. |
+| C02–C03 | `defect_range`, `binary_signs`, `local_green_global_red`, `zero_includes_joint_rejection` | The three sign interpretations are exact for bits. Only (1,1,0) gives −1. Zero includes joint rejection. |
+| C04 | `global_sub_local_eq_defect_sum` | Finite sums with repetitions, including the empty list. Rates require a positive denominator. |
+| C05 | `binary_defect_cancellation`, `weighted_disagreement_zero_iff`, `zero_weight_can_hide_disagreement` | Opposite signs can cancel. A zero sum of absolute defects with natural weights guarantees agreement on the positive-weight support. |
+| C06 | `phone_totals` | The five Volume III records give totals (1,3,−2). This fixture differs from Volume I in rows 4 and 5. |
+| C07 | `factorized_integer_kernel_has_zero_residual`, `permuted_integer_kernel_has_zero_residual`, `zero_residual_does_not_force_products` | A permutation of the product list suffices. Equal sums alone do not imply that permutation. The path bijection and real exponential kernel are outside the integer proof. |
+| C08 | `quotient_descent_iff`, `quotient_evaluator_constant` | Constancy on classes is equivalent to existence of a unique Boolean decoder on the quotient of any setoid. |
+| C09 | `quotient_evaluator_obstruction`, `quotient_obstruction_has_a_witness`, `defect_eq_iff_global_eq`, `mixed_global_with_constant_defect` | Mixing blocks descent of that evaluator. The signed defect can remain constant if the local product changes too. |
+| C10 | `six_roles`, `roles_exact` | The declared list has length six, covers the role type and has no duplicates. Role meanings and context validation remain external. |
+| C11 | `observer_weights_can_change_a_score`, `observer_score_eq_iff` | At fixed integer residual the scores agree exactly when weights agree or the residual is zero. |
+| C12 | `fixed_observation_preserves_defect`, `defect_transport`, `verdicts_do_not_identify_records` | Preserving all verdicts preserves the defect. Distinct records can share verdicts and different triples can share a defect. |
+| C13 | Scope | No cochain complex is asserted. |
+| C14 | `varying_output_can_be_always_wrong` | Boolean negation varies and fails the identity task on both inputs. The positive task-specific adequacy obligation remains open. |
+| C15 | Interpretation | No equivalence of the compared theories is claimed. |
 
-## Current replay
+## Transport and byte order in §2.1
 
-The source files were copied byte-for-byte to a short temporary directory to
-avoid the Windows path-length limit of the repository checkout, then checked
-with:
-
-    lake build
-    lake env lean check_axioms.lean
-
-The build completed successfully on 2026-12-15 with the pinned toolchain
-`leanprover/lean4:v4.35.0`. The census produced fourteen theorem reports.
-`LGGR3.direct_agreement_iff` depends on propext, Classical.choice, and
-Quot.sound. `LGGR3.transport_repairs` depends on propext and Quot.sound.
-Every other report is axiom-free or uses only propext and Quot.sound. No
-theorem uses a custom axiom, sorry, or admit. The report date line remains
-2026-10-15 because the package verifier pins that field.
-
-The checked report is archived as `lean4/AXIOM_REPORT.txt` with SHA-256
-`4120c7830c5cceb756967fd69d6738619f09042b123644c2eda2320fb074288d`.
-
-The verifier also extracts every `LGGR3.*` handle from this map, the claim
-ledger, and the machine-readable claim map, then asks Lean to resolve all of
-them against `Core.lean`. `research/legacy_omnibus/` is not in this package.
-No older omnibus module is imported by `Core.lean`.
+* `transport_exists_iff` and `invertible_transport_iff` concern realized
+  images. The construction selects representatives using classical choice.
+  `equal_fibers_do_not_validate_chosen_transport` uses two identity
+  encodings and a proposed negation to refute the fixed-map reading.
+* `direct_agreement_iff` and `transport_repairs` are arithmetic identities
+  on naturals. `unbounded_digits_collide` explains the digit bounds.
+  `read_encode`, `encode_read` and `readLittle_injective` handle bounded inputs.
+* `direct_pass_iff` characterizes the complete list of direct successes.
+  `byte_order_counts` proves it contains 256 distinct words out of 65,536
+  and checks the failure fraction by cross multiplication.
+  `byte_transport_roundtrip` proves success after reversal on every word.
