@@ -18716,6 +18716,4791 @@ That is stronger evidence of a common calculus than merely finding similar termi
 
 ## Response
 
+# FOUNDATIONAL INVESTIGATION 011 — RESPONSE
+## Constructive Acquisition, Dynamic Intervention & Full Reconciliation of LGGR I–IX
+
+### Preliminary Discipline
+
+All nine corrections in Part I are accepted and proved in full. Both newly supplied volumes — **LGGR VIII** (v0.1.0, online streaming discovery) and **LGGR IX** (`ANA-098-LGGR-IX`, distinction/composition/chord-square repair tower) — are decomposed atomically and reconciled alongside **LGGR I–VII** and Foundations 000–011. Every computational test, benchmark, and Lean proof reported inside LGGR I–IX is explicitly tagged **REPORTED IN PAPER (NOT EXECUTED HERE)** and separated from theorems proved directly below. Part VIII (Three-Role Adversarial Review) precedes the thirteen required ledgers (**Part IX A–M**).
+
+---
+
+## PART VIII — THREE-ROLE ADVERSARIAL REVIEW
+
+### 1. Reviewer (Strongest Exact Results & Premises)
+
+1. **`T_real_ker` (Realizable Demand-Conflicting Kernel Criterion):** For arbitrary $S \subseteq V$, linear $Q : V \to W$, demand $d : S \to Y$, and $\mathcal{C}_d := \{x - y : x, y \in S,\ d(x) \neq d(y)\}$, $d$ factors through $Q|_S : S \to Q(S)$ **iff** $\ker Q \cap \mathcal{C}_d = \emptyset$ (empty-safe; extending to total $W \to Y$ requires $Y \neq \emptyset$ if $Q(S) \subsetneq W$). Specializes cleanly to `LGGR V` Master Soundness ($\ker Q \cap \operatorname{im} D = \{0\}$).
+2. **`T_opt_rec` (Exact Optimal Recovery Constant vs. Infinite-Dimensional Failure):** On nonzero finite-dimensional normed $S = \operatorname{im} D$ with continuous positively homogeneous $p$ vanishing only at $0$, $C_* = \gamma^{-1}$ ($\gamma = \min_{\|v\|=1, v\in S} p(v)$) is exact and optimal (Euclidean: $1/\sigma_{\min}(Q|_S)$). On infinite-dimensional $\ell^2$, injective $Q(x_n) = (x_n / n)$ has **no** finite $C$ (`CM_l2`), illustrating the Banach closed-range boundary.
+3. **`T_frame` & `T_interv` (Probe-Frame Adjoint Recovery & Intervention Separation):** Antipodal deduplication drops full sign-cube queries to $2^d$; coordinate probes use $2d$; known rank-$r$ visible basis uses $2r$; any frame $\sum_{i=1}^k w_i v_i v_i^T = I_d$ recovers $Hx$ in $2k$ evaluations. Conversely, **no** sequence of deterministic or state-independent randomized **additive** interventions breaks $\ker Q$, whereas non-additive $T(a, b) = (b, a)$ refines $(Qx, QTx) = (a, b)$ without modifying $Q$.
+4. **`T_quant_ret` (Quantitative Two-Sided Chain-Retraction Transport):** Under $G_1 D_T = D_S G_0$, $G_1 F_1 = I$, $\|G_1\| \le L$, $\Phi_S(h) \le L \Phi_T(F_1 h)$; adding bounded $F_1 D_S = D_T F_0$ ($\|F_1\| \le M$, $L > 0$) yields $\frac{1}{L}\Phi_S(h) \le \Phi_T(F_1 h) \le M\Phi_S(h)$ (exact isometry when $L = M = 1$), with multiplicative constant composition ($L_1 L_2, M_1 M_2$).
+5. **`T_minimax_Z` (General Fiber Loss, Integer Ceiling & Equilateral-Triangle Non-Equality):** For general loss $\ell$, $R(r) = \inf_{a \in Y} \sup_{x \in X_r} \ell(a, f(x))$ separates observation uncertainty from target prediction error; integer predictions yield $R_{\mathbb{Z}}(r) = \lceil(\max f(X_r) - \min f(X_r))/2\rceil$; on an equilateral triangle of side `2` in $\mathbb{R}^2$, minimax radius is $2/\sqrt{3} > 1 = \frac{1}{2}\text{diam}$ (`CM_tri`).
+6. **`T_acq` & `T_dyn_acq` (Exact Static & Dynamic Finite Acquisition Calculi):** Proves exact inductive soundness/completeness of static $W(S, b)$, dual bounded obstruction certificates $\neg W(S, b)$, exact Bellman optimum $V(S)$ ($W(S, b) \iff V(S) \le b$), AND dynamic relational state-changing acquisition $W_{\text{dyn}}(B, b)$ over original-anchored beliefs $B \subseteq H_{\text{orig}} \times X_{\text{curr}}$!
+7. **Reconciliation of `LGGR VIII` & `LGGR IX`:** `LGGR VIII` contributes streaming collision monotonicity, prefix-violation permanence (`Thm 3.4` justifying early stopping under fixed every-prefix scope), incremental cycle-closure obstruction, and honest `N=8` / Test 4 empirical scoping (`NO_COLLISION_OBSERVED` $\neq$ `COMPOSABLE_LGGG`). `LGGR IX` delivers the 4-stage **binary chord-square** proving: (A) local repair $\neq$ global repair via odd outer parity, (B) global repair can strictly require breaking an initially flat face (`(1,0) → (0,1) → (0,0)`), (C) knowing exact minimum cost `1` leaves disjoint edit sets $A_\alpha \cap A_\omega = \emptyset$, and (D) exact priced acquisition $C^*_{\text{obs}} = \min(c_0, c_1, c_2)$ instantiating `T_acq`!
+
+### 2. Adversary (Attacks & Hidden-Commitment Catches)
+
+1. **Attack 1 (Both `T_acq` and `T_dyn_acq` Presuppose a Complete Supplied Menu $(\mathcal{Q}, \mathcal{A})$!):** Solving `V(S)` or `W_dyn(B, b)` certifies whether a policy exists *inside* the supplied menu $(\mathcal{Q}, \mathcal{A})$, and emits $\neg W(S, \infty)$ when the menu fails — **yet provides ZERO mechanism for generating a genuinely new observation or operation outside $(\mathcal{Q}, \mathcal{A})$** (such as adding a probe outside $\ker Q$, unlocking outer-edge permission in `LGGR IX Stage A → B`, or inventing a non-additive swap $T$)!
+2. **Attack 2 (Hidden Synthesis Complexity vs. Decision-Tree Existence in `T_acq`!):** Proving $W(S, b)$ exists via backward induction over subsets $S \subseteq H$ requires checking up to $2^{|H|}$ belief subsets in the worst case — **existence of a small decision tree does NOT imply polynomial-time synthesis of that tree** (in fact, minimizing worst-case decision-tree cost on explicit tables is classical NP-hard!).
+3. **Attack 3 (Hidden Non-Destructive / Original-State Anchor in `T_dyn_acq`):** Tracking $B \subseteq H_{\text{orig}} \times X_{\text{curr}}$ solves the formal bookkeeping of original demands under state-changing operations, **yet in a real irreversible physical/computational execution (`Investigation F.5`), an operation can physically destroy the evidence needed to verify whether the original state $h_0$'s obligation was actually met** (`CM_dyn_eat`)!
+4. **Attack 4 (Hidden Non-Circularity Warning on Investigation M's Learning Definition):** Defining learning via (1) preserves existing obligations, (2) reduces obstruction, (3) transferable witness, (4) retains dependencies **still excludes genuine negative learning** (learning that a supplied demand is inconsistent or that no operation in $\mathcal{A}$ suffices, without reducing the obstruction itself: `CM_learn_neg`!) AND depends on the declared evaluation profile `K17`!
+5. **Attack 5 (Four-Engine Premature Consolidation Corrected):** In Part VI, auditing all **8** recurring constructions reveals that they do **NOT** collapse cleanly into 4 (let alone 1) without losing essential structure: `T_rob_gen` (observation fibers), `T_agg_R`/`T_real_ker` (linear kernel separation), `T13R` (image-intersection discrepancy), `T_quant_ret`/`T_exp_red` (retract-section reflection), `T_del_w` (weighted deletion/compatibility), `T_cl_lat`/`T_db` (conservative closure), `T8R3` (conditional derivation registers), and `T_acq`/`T_dyn_acq` (adaptive acquisition) have exact partial reductions AND documented failed reverse reductions!
+
+### 3. Response (Repairs, Weakenings & Withdrawals)
+
+- **Attack 1 accepted completely:** Decomposing `K25` separates **menu-internal acquisition** (now formalized in `T_acq` and `T_dyn_acq`) from **warranted menu extension (`K26`)** — which becomes our **earliest unresolved boundary** (Section L) and single next question (Section M)!
+- **Attack 2 accepted:** Section E and Matrix I explicitly separate decision-tree existence, synthesis complexity, policy size, certificate size, and verification cost.
+- **Attack 3 accepted:** Investigation F explicitly includes `CM_dyn_eat` (evidence-destroying operation) and requires explicit post-operation witness preservation.
+- **Attack 4 accepted:** Investigation M explicitly broadens learning to include **warranted negative discovery** (learning impossibility / menu insufficiency / error retraction) alongside positive repair transfer.
+- **Attack 5 accepted:** Section K replaces premature 4-engine unification with an exact reduction-and-failed-reduction consolidation ledger across all 8 constructions!
+
+---
+
+## PART IX — REQUIRED OUTPUT
+
+### A. Revised Commitment Ledger (Decomposing `K25`)
+
+*(Retaining `K1`–`K24.12`; decomposing `K25` into menu-internal acquisition [formalized!] vs. synthesis efficiency vs. warranted menu extension `K26`.)*
+
+| ID | Precise Meaning | Level | Dependencies | Status | Eliminable? | Consequence of Elimination |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **K1–K24.12** | Retained from Inv. 010 (with `K24` decomposed into 12 separate verification obligations; `K24.7` explicitly separated from verifier soundness per Correction 8) | Instrument / Target | As in Inv. 010 | **SUPPLIED / PROVED / OPEN** | As in Inv. 010 | As in Inv. 010. |
+| **K25** | Undifferentiated "constructive acquisition under bounded resources" | — | — | **DECOMPOSED** into `K25.1`–`K25.3` + `K26` | Replaced below | Conflated menu-internal Bellman planning with policy synthesis cost and menu invention! |
+| **K25.1** | *Menu-internal finite acquisition* (existence of adaptive policy within supplied $(\mathcal{Q}, \mathcal{A})$ and budget $b$) | Target / Operational | Supplied $(H, \mathcal{Q}, \mathcal{A}, c, A, b)$ | **DERIVED / PROVED** (`T_acq`, `T_dyn_acq`) | Derivable from supplied menu + budget | Loses finite decision-tree solvability and dual bounded obstruction certificates. |
+| **K25.2** | *Synthesis vs. execution resource separation* (cost of finding $\tau$ vs. cost of running $\tau$ vs. checking $\tau$) | Computational | Explicit RAM/oracle model | **PROVED** (`CM_synth`) | No, in bounded compute | Confuses small policy size with cheap policy discovery. |
+| **K25.3** | *State-transformation anchor* (tracking $(h_0, x)$ and avoiding evidence-destroying transitions) | Dynamic operational | Transition relation $T_a$ | **DEFINED / PROVED** (`T_dyn_acq`, `CM_dyn_eat`) | Yes only in static non-mutating queries | Operations silently alter demand or erase verification evidence. |
+| **K26** | **Missing-Capability Specification & Warranted Menu Extension** (NEW: moving from $\neg W(S, \infty)$ to specifying and legitimately admitting a new observation $q' \notin \mathcal{Q}$ or operation $a' \notin \mathcal{A}$) | Operational / Foundational frontier | `K18`, `K25.1`, `K24.10` | **OPEN** (earliest boundary, §L) | No, whenever the current menu is proved insufficient! | Actor cannot legitimately exit menu exhaustion without arbitrary oracle stipulation! |
+
+---
+
+### B. Corrections Ledger (Corrections 1–9)
+
+| # | Correction | Verdict | Exact Mathematical Resolution |
+| :--- | :--- | :--- | :--- |
+| **1** | Realizable demand-relative kernel separation (`T_real_ker`) | **ACCEPTED & PROVED** | Proved $d$ factors through $Q|_S \iff \ker Q \cap \mathcal{C}_d = \emptyset$ (empty-safe on $Q(S) \to Y$; total $W \to Y$ requires $Y \neq \emptyset$ if $Q(S) \subsetneq W$). Recovered `LGGR V` Master Soundness at $S = \operatorname{im} D, d = \mathbf{1}_{\{0\}}$. Separated ambient injectivity, realizable injectivity, zero-defect detection, demand-relative, and repair-relative reconstruction. |
+| **2** | Optimal recovery constant & $\ell^2$ countermodel (`T_opt_rec`) | **ACCEPTED & PROVED** | Proved $C_* = \gamma^{-1}$ optimal on nonzero finite-dim normed $S$ (Euclidean: $1/\sigma_{\min}(Q|_S)$). Verified `CM_l2` ($Q(x_n) = x_n / n$ injective on $\ell^2$ with no finite $C$ because $\operatorname{im} Q$ is non-closed!). Separated existence, characterization, certified bound, exact computation, and efficient computation. |
+| **3** | Adjoint probe complexity & frame identity (`T_frame`) | **ACCEPTED & REPAIRED** | Verified $\hat{g}(-\delta) = \hat{g}(\delta)$ (reuses same 2 oracle points, cutting full sign cube from $2^{d+1}$ to $2^d$ distinct evaluations!). Proved $2d$ coordinate probes, $2r$ visible-basis probes, and general frame identity $\sum w_i v_i v_i^T = I_d \implies Hx = \sum w_i \frac{f(x+cv_i)-f(x-cv_i)}{2c} v_i$ in $2k$ evaluations! Withdrew any implication of an exponential lower bound. |
+| **4** | Additive vs. non-additive interventions (`T_interv`) | **ACCEPTED & PROVED** | Proved no adaptive deterministic OR state-independent randomized sequence of additive interventions breaks $k \in \ker Q$, whereas non-additive $T(a,b)=(b,a)$ yields $(Qx, QTx) = (a,b)$ without changing $Q$. Separated all 6 intervention/observation categories. |
+| **5** | Quantitative chain-retraction reflection (`T_quant_ret`) | **ACCEPTED & PROVED** | Proved $\Phi_S(h) \le L \Phi_T(F_1 h)$ and two-sided $\Phi_S(h)/L \le \Phi_T(F_1 h) \le M \Phi_S(h)$ ($L > 0$, exact equality at $L = M = 1$), with multiplicative constant composition ($L_1 L_2, M_1 M_2$); explicitly handled $L = 0$ ($C_S^1 = \{0\}$) and non-closed repair images. |
+| **6** | Observer-fiber minimax vs. robust reconstruction (`T_minimax_Z`) | **ACCEPTED & REPAIRED** | Separated target-space minimax loss $R(r) = \inf_{a \in Y} \sup_{x \in X_r} \ell(a, f(x))$ from observation-space separation $\mu_d > 2\eta$. Proved integer minimax $R_{\mathbb{Z}}(r) = \lceil(\max f(X_r) - \min f(X_r))/2\rceil$ (`CM_int_mid`: `{0,1}` gives `1` vs `1/2`) and equilateral triangle radius $2/\sqrt{3} > 1 = \frac{1}{2}\text{diam}$ (`CM_tri`). |
+| **7** | Scalar residual sufficiency (`T_res_suf`) | **ACCEPTED & WITHDRAWN** | Withdrew any universal claim that no scalar residual can select repairs (balanced ternary encodes finite states injectively!). Proved exact sufficiency criterion $\forall t \in \rho(X), \bigcap_{\rho(x)=t} A(x) \neq \emptyset$ and cataloged what `J*`, `r_c`, `Φ_p`, `CF`, `N_min`, and `dist_TV` individually forget. |
+| **8** | Verification substrates | **ACCEPTED & REPAIRED** | Withdrew categorical valid/invalid substrate labels in Matrix I. Supplied all 4 explicit constructions (`CM_sub1..4`: buggy exact `Int` checker, sound outward-rounded float verifier, buggy interval multiplication, sound conditional symbolic derivation) and separated all 8 verification properties. |
+| **9** | Edge-case audit across cumulative ledger | **ACCEPTED** | Audited and explicitly qualified all 11 edge cases (empty domains, empty $Y$, unattained infima on infinite spaces, Choice-dependent decoders, $d=0$ probes, zero-cost query loops, non-closed repair images, incomplete menus) across Section C! |
+
+---
+
+### C. Exact Theorem Ledger
+
+#### `T_real_ker` — Demand-Relative Realizable Kernel Separation [**PROVED**]
+- **Statement:** Let $S \subseteq V$ be any subset of a vector space $V$, $Q : V \to W$ linear, $d : S \to Y$, and $\mathcal{C}_d := \{x - y : x, y \in S,\ d(x) \neq d(y)\}$. A decoder $f : Q(S) \to Y$ satisfying $\forall x \in S,\ f(Qx) = d(x)$ exists **iff** $\ker Q \cap \mathcal{C}_d = \emptyset$ (extending $f$ to a total map $W \to Y$ additionally requires $Y \neq \emptyset$ whenever $Q(S) \subsetneq W$).
+- **Proof:** $f : Q(S) \to Y$ exists $\iff (\forall x, y \in S,\ Qx = Qy \Rightarrow d(x) = d(y)) \iff \neg\exists x, y \in S,\ (x - y \in \ker Q \land d(x) \neq d(y)) \iff \ker Q \cap \mathcal{C}_d = \emptyset$. Empty $S = \emptyset$ gives $\mathcal{C}_d = \emptyset$ and empty function $\emptyset \to Y$. $\blacksquare$
+
+#### `T_opt_rec` — Optimal Finite-Dimensional Recovery Constant [**PROVED**]
+- **Statement:** Let $S = \operatorname{im} D$ be a nonzero finite-dimensional normed space and $p : S \to \mathbb{R}_{\ge 0}$ continuous, positively homogeneous ($p(\lambda v) = |\lambda| p(v)$), and strictly positive on $S \setminus \{0\}$. Set $\gamma := \min_{v \in S, \|v\|=1} p(v)$. Then $\gamma > 0$ and $C_* := \gamma^{-1}$ is the unique smallest constant satisfying $\forall v \in S,\ \|v\| \le C p(v)$. For Euclidean $p(v) = \|Qv\|_2$, $C_* = 1/\sigma_{\min}(Q|_S)$.
+- **Proof:** Compactness of $\{v \in S : \|v\| = 1\}$ and continuity of $p$ guarantee an attaining $v^*$ with $\gamma = p(v^*) > 0$. For $v \neq 0$, homogeneity gives $p(v) = \|v\| p(v/\|v\|) \ge \gamma \|v\| \implies \|v\| \le \gamma^{-1} p(v)$ (trivial for $v = 0$). Any valid $C$ satisfies $1 = \|v^*\| \le C p(v^*) = C\gamma \implies C \ge \gamma^{-1}$. $\blacksquare$
+- **Limitations:** Fails in infinite dimensions when $\operatorname{im} Q$ is non-closed (`CM_l2`); does not supply an algorithm to compute $\gamma$.
+
+#### `T_frame` — Finite Probe-Frame Adjoint Recovery [**PROVED**]
+- **Statement:** Let $H = Q^T Q \in \mathbb{R}^{d \times d}$ (`d ≥ 1`), $f(x) = \frac{1}{2} x^T H x$, $c > 0$, and let $v_1, \dots, v_k \in \mathbb{R}^d$ and $w_1, \dots, w_k \in \mathbb{R}$ satisfy $\sum_{i=1}^k w_i v_i v_i^T = I_d$ (or more generally $\sum_{i=1}^k w_i v_i v_i^T = P_{\operatorname{im} H}$, the orthogonal projector onto the rank-$r$ visible subspace $\operatorname{im} H$). Then $Hx = \sum_{i=1}^k w_i \frac{f(x+c v_i) - f(x - c v_i)}{2c} v_i$ using at most $2k$ energy evaluations ($k = d$ for coordinate probes; $k = r$ for an orthonormal basis of $\operatorname{im} H$; $k = 2^{d-1}$ for antipodal-deduplicated sign cube!).
+- **Proof:** By exact quadratic expansion, $\frac{f(x + cv_i) - f(x - cv_i)}{2c} = v_i^T H x$. Multiplying by $w_i v_i$ and summing gives $\bigl(\sum_{i=1}^k w_i v_i v_i^T\bigr) H x = P_{\operatorname{im} H} H x = H x$ (since $H x \in \operatorname{im} H$). For antipodal sign pairs $\pm\delta$, $\hat{g}(-\delta) = \hat{g}(\delta)$ queries the exact same two points $\{x \pm c\delta\}$, requiring $2 \cdot 2^{d-1} = 2^d$ distinct evaluations. $\blacksquare$
+
+#### `T_interv` — Additive Intervention Kernel Invariance [**PROVED**]
+- **Statement:** Let $Q : V \to W$ be linear and $k \in \ker Q$. Under any adaptive deterministic OR state-independent randomized policy selecting additive shifts $v_1, v_2, \dots \in V$ based solely on prior reports $Q(x + v_j)$ (and independent random coins $\omega$), the full joint distribution of reports and actions is identical starting from $x$ and from $x + k$.
+- **Proof:** Fix any coin realization $\omega$. Induct on step $t$: at step $1$, $v_1(\omega)$ depends only on $\omega$, and $Q(x + k + v_1) = Q(x + v_1) + Qk = Q(x + v_1)$. If all reports through step $t$ match for $x$ and $x + k$, the deterministic rule given $\omega$ selects the identical next shift $v_{t+1}$, and linearity again yields $Q(x + k + v_{t+1}) = Q(x + v_{t+1})$. Averaging over $\omega$ (independent of $x$ vs $x + k$) gives identical distributions. $\blacksquare$
+
+#### `T_quant_ret` — Quantitative Two-Sided Chain-Retraction Transport [**PROVED**]
+- **Statement:** Let $(C_S^0, C_S^1, D_S)$ and $(C_T^0, C_T^1, D_T)$ be normed linear repair complexes with $G_1 D_T = D_S G_0$, $G_1 F_1 = I_{C_S^1}$, and $\|G_1 z\|_S \le L \|z\|_T$. Then for all $h \in C_S^1$, $\Phi_S(h) \le L \Phi_T(F_1 h)$. If $L > 0$ and additionally $F_1 D_S = D_T F_0$ with $\|F_1 w\|_T \le M \|w\|_S$, then $\frac{1}{L}\Phi_S(h) \le \Phi_T(F_1 h) \le M \Phi_S(h)$. Composing two such chain retractions multiplies the bounds ($L_{12} = L_1 L_2, M_{12} = M_1 M_2$).
+- **Proof:** For any $y \in C_T^0$, $h - D_S G_0 y = G_1 F_1 h - G_1 D_T y = G_1(F_1 h - D_T y)$, so $\Phi_S(h) \le \|h - D_S G_0 y\|_S \le L \|F_1 h - D_T y\|_T$; taking $\inf_y$ yields $\Phi_S(h) \le L \Phi_T(F_1 h)$ (note $L = 0$ forces $G_1 = 0 \Rightarrow C_S^1 = \{0\}$). For the upper bound, for any $x \in C_S^0$, $\Phi_T(F_1 h) \le \|F_1 h - D_T F_0 x\|_T = \|F_1(h - D_S x)\|_T \le M \|h - D_S x\|_S$; taking $\inf_x$ gives $\Phi_T(F_1 h) \le M \Phi_S(h)$. Operator norms are submultiplicative under composition. $\blacksquare$
+
+#### `T_minimax_Z` — Integer Minimax Radius & General Metric Lower Bound [**PROVED**]
+- **Statement:** For finite nonempty $X_r$: (1) if $f : X_r \to \mathbb{Z}$ with $a = \min f(X_r), b = \max f(X_r)$ and $\ell(z, y) = |z - y|$, then $R_{\mathbb{Z}}(r) := \min_{z \in \mathbb{Z}} \max_{x \in X_r} |z - f(x)| = \lceil (b - a)/2 \rceil$, attained at $z^* = \lfloor (a + b)/2 \rfloor$; (2) for any metric answer space $(Y, \ell)$, $R(r) \ge \frac{1}{2} \operatorname{diam} f(X_r)$, with strict inequality possible (`CM_tri`).
+- **Proof:** (1) For any $z \in \mathbb{Z}$, $\max_{x \in X_r} |z - f(x)| = \max(|z - a|, |b - z|) \ge \frac{|z - a| + |b - z|}{2} \ge \frac{b - a}{2}$; integrality forces $\ge \lceil (b - a)/2 \rceil$. Setting $z^* = \lfloor (a + b)/2 \rfloor$ attains $k$ when $b - a = 2k$ and $k + 1$ when $b - a = 2k + 1$, matching $\lceil(b-a)/2\rceil$. (2) For any $a \in Y$ and $x, x' \in X_r$, $\ell(f(x), f(x')) \le \ell(f(x), a) + \ell(a, f(x')) \le 2\sup_{u \in X_r} \ell(a, f(u))$; taking $\sup_{x, x'}$ and $\inf_a$ gives $R(r) \ge \frac{1}{2}\operatorname{diam} f(X_r)$. Strict inequality is proved by `CM_tri`. $\blacksquare$
+
+#### `T_acq` — Exact Finite Static Acquisition & Dual Obstruction Theorem [**PROVED**]
+- **Statement:** Let $H$ be finite, $\mathcal{Q}$ a finite query menu ($q : H \to R_q$, costs $c(q) \in \mathbb{Z}_{>0}$), $A(h) \subseteq Y$, and for nonempty $S \subseteq H$ define $G(S) :\!\iff \bigcap_{h \in S} A(h) \neq \emptyset$, $S_{q, r} := \{h \in S : q(h) = r\}$, and for $b \in \mathbb{Z}_{\ge 0}$:
+  $$W(S, b) :\!\iff G(S) \lor \bigl[\exists q \in \mathcal{Q},\ c(q) \le b : \forall r \in q(S),\ W(S_{q, r}, b - c(q))\bigr].$$
+  Also define $V(S) := 0$ if $G(S)$, else $V(S) := \min_{q \in \mathcal{Q}, |q(S)| \ge 2} [c(q) + \max_{r \in q(S)} V(S_{q, r})]$ ($\min \emptyset := +\infty$). Then:
+  1. $W(S, b)$ holds **iff** there exists a finite deterministic adaptive policy $\tau$ of worst-case cost $\le b$ terminating at leaves satisfying $G(S_{\text{leaf}})$.
+  2. $\neg W(S, b)$ holds **iff** there exists a finite checkable Adversary counter-strategy tree $\sigma$ certifying $\neg G(S)$ and exhibiting for every $q$ with $c(q) \le b$ a realized reply $r \in q(S)$ with sub-certificate for $\neg W(S_{q, r}, b - c(q))$.
+  3. $W(S, b) \iff V(S) \le b$, and non-refining queries ($|q(S)| = 1$) can be strictly discarded without changing $W$ or $V$.
+- **Proof:** (1) & (2) Well-founded induction on $b \in \mathbb{Z}_{\ge 0}$ (since $c(q) \ge 1 \implies b - c(q) < b$ strictly!): at $b = 0$, no query is affordable, so $W(S, 0) \iff G(S)$; for $b > 0$, a tree $\tau$ is either a leaf ($G(S)$) or a root query $q$ ($c(q) \le b$) with valid subtrees $\tau_r$ of cost $\le b - c(q)$ on every realized $r \in q(S)$. Dual tree $\sigma$ follows by finite De Morgan negation. (3) Because $c(q) > 0$, any policy starting with a non-refining query ($S_{q, r} = S$) can be strictly shortened by replacing it with its own child subtree (saving $c(q) > 0$!). Restricting to $|q(S)| \ge 2$ forces $|S_{q, r}| < |S|$ strictly, making $V(S)$ well-founded on $|S|$ and satisfying $V(S) \le b \iff W(S, b)$ by induction on $|S|$. $\blacksquare$
+
+#### `T_dyn_acq` — Dynamic Relational Acquisition Preserving Original Obligations [**PROVED**]
+- **Statement:** Let $B \subseteq H_{\text{orig}} \times X_{\text{curr}}$ be a nonempty finite belief set of (original-state, current-state) pairs, $\mathcal{A}$ a finite action menu with relational transition-observation $T_a \subseteq X_{\text{curr}} \times X_{\text{curr}} \times R_a$, domain $D_a \subseteq X_{\text{curr}}$, and cost $c(a) \in \mathbb{Z}_{>0}$. Define $G_{\text{orig}}(B) :\!\iff \bigcap_{(h_0, x) \in B} A(h_0) \neq \emptyset$, $R_a(B) := \{r : \exists (h_0, x) \in B, \exists x', (x, x', r) \in T_a\}$, and $B_{a, r} := \{(h_0, x') : \exists x, (h_0, x) \in B \land (x, x', r) \in T_a\}$. Then guaranteed-success dynamic acquisition within budget $b$ preserving the **original** obligation $A(h_0)$ holds **iff**:
+  $$W_{\text{dyn}}(B, b) :\!\iff G_{\text{orig}}(B) \lor \Bigl[\exists a \in \mathcal{A},\ c(a) \le b,\ \pi_2(B) \subseteq D_a : \forall r \in R_a(B),\ W_{\text{dyn}}(B_{a, r}, b - c(a))\Bigr].$$
+- **Proof:** Identical well-founded induction on $b \in \mathbb{Z}_{\ge 0}$ since $c(a) \ge 1$; note non-refining actions CANNOT be discarded here because a state-changing action may transition $X_{\text{curr}}$ to unlock a later separating observation (`T_interv`)! $\blacksquare$
+
+#### `T_post_nofine` — Postprocessing Cannot Refine Observation Fibers [**PROVED**]
+- **Statement:** For any observation $q : H \to R$ and any deterministic postprocessing $f : R \to R'$, every fiber of $q$ is contained in a fiber of $f \circ q$: $\forall r \in R,\ q^{-1}(r) \subseteq (f \circ q)^{-1}(f(r))$. Consequently $f \circ q$ can only preserve or coarsen the partition induced by $q$, never strictly refine it.
+- **Proof:** If $h \in q^{-1}(r)$, then $q(h) = r$, so $(f \circ q)(h) = f(r)$, hence $h \in (f \circ q)^{-1}(f(r))$. $\blacksquare$
+
+---
+
+### D. Countermodel Ledger
+
+| ID | Target Claim Refuted | Explicit Structure | Exact Evaluation | Refuted Implication | Scope |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **CM_l2** | Injective linear $Q$ implies finite uniform recovery $C$ | $S = \ell^2$, $Q(x_1, x_2, \dots) = (x_1, x_2/2, x_3/3, \dots)$ | $\ker Q = \{0\}$, yet $\|e_n\|_2 = 1, \|Qe_n\|_2 = 1/n \to 0 \implies$ no finite $C$! | Exact injectivity $\not\Rightarrow$ uniform stable recovery (`T_opt_rec`) | Infinite-dim non-closed range |
+| **CM_tri** | Minimax radius in metric spaces equals $\frac{1}{2}\text{diam}$ | Equilateral triangle in $\mathbb{R}^2$: $(0,0), (2,0), (1,\sqrt{3})$ | $\text{diam} = 2$, yet circumradius $= 2/\sqrt{3} \approx 1.1547 > 1$! | $\frac{1}{2}\text{diam} \not\Leftarrow$ minimax radius (`T_minimax_Z`) | Multi-dim Euclidean spaces |
+| **CM_int_mid** | Scalar half-spread $(b-a)/2$ is attained by integer predictions | $f(X_r) = \{0, 1\}$, predictions $z \in \mathbb{Z}$ | Half-spread $= 1/2$, yet every $z \in \mathbb{Z}$ has max error $\ge 1$! | Real midpoint $\neq$ integer minimax | Discrete prediction spaces |
+| **CM_sub1..4** | Arithmetic substrate alone certifies/refutes verifier soundness | (1) Exact `Int` verifier checking `a+b == a*b` for commutativity; (2) Float verifier checking `|a_fl - b_fl| > 2(η + ε_m·scale)` with outward rounding; (3) Buggy interval `[-2,3]*[-1,4] = [2,12]` dropping `0`; (4) Sound symbolic `G_1 F_1 = I ⊢ Φ_S ≤ L Φ_T` | (1) exact yet unsound; (2) float yet sound; (3) interval yet buggy; (4) symbolic yet sound conditionally! | Substrate $\not\Rightarrow$ verifier soundness | All numerical/symbolic checkers |
+| **CM_acq5** | Separating all 5 bounded acquisition failure modes (Inv. B) | (1) $H=\{0,1\}, c(q)=2, b=1$ (`b < V(S) = 2`); (2) uncovered conflict pair (`V(S) = ∞`, `T_qavail`); (3) $A(h_0) = \emptyset$ (pointwise infeasible under ANY menu); (4) `V(S) = 2 ≤ b` yet greedy heuristic chooses cost-3 probe; (5) DP solver times out at step 50 (`BudgetUnknown`) | Distinct causes of failing to produce a policy! | Failure to find policy $\not\Rightarrow$ impossibility | Acquisition diagnostics |
+| **CM_dyn_eat** | State-changing operations always preserve ability to evaluate original demand | Hidden bit $h_0 \in \{0, 1\}$, destructive action `erase` resets memory to `0` while returning `0` | Destroys the only evidence capable of checking $A(h_0)$! | State transform $\neq$ harmless probe | Irreversible interventions |
+| **CM_chord_A/B/C** | (A) Local repair $\Rightarrow$ global repair; (B) Global repair $\Rightarrow$ monotone local progress; (C) Known min cost $\Rightarrow$ common repair | `LGGR IX §3` binary chord-square (`5` edges over $\mathbb{F}_2$): (A) $s=(1,0)$, chord only (`(1,0)+(1,1)=(0,1)`); (B) chord + face-2 outer edge (`(1,0)→(0,1)→(0,0)`); (C) hidden chord, $s_\alpha=(1,0), s_\omega=(0,1)$, both min cost `1`, $A_\alpha \cap A_\omega = \emptyset$! | Exact finite $\mathbb{F}_2$ witnesses refuting all three claims! | Local repair, monotone progress, and cost-to-repair recovery all refuted! | Cochain repair & priced acquisition |
+| **CM_learn_neg** | Learning requires reducing an obstruction and transferring a positive repair | Actor proves $\neg W(S, \infty)$ (discovers menu $\mathcal{Q}$ is permanently insufficient) without removing the obstruction | Genuine negative discovery (`learning insufficiency`), yet obstruction not reduced! | Positive-repair learning definition too narrow (Inv. M) | Negative learning |
+| **CM_synth** | Existence of small decision tree $\Rightarrow$ cheap synthesis | Explicit $(H, \mathcal{Q})$ encoding Set Cover / Decision Tree Minimization | Optimal tree has small depth/size, while finding it is NP-hard over explicit tables | Policy existence/size $\neq$ synthesis cost | Acquisition complexity |
+
+---
+
+### E. Minimal Finite Acquisition Calculus
+
+A minimal, defensible finite acquisition calculus (not claimed unique or universally smallest) consists of the tuple $\mathfrak{A} = (H_{\text{orig}}, X_{\text{curr}}, Y, A, \mathcal{Q}, \mathcal{A}, c, b)$:
+1. **States:** Nonempty belief sets $B \subseteq H_{\text{orig}} \times X_{\text{curr}}$ (static case: $B = \{(h, h) : h \in S\}$).
+2. **Observations & Operations:** Static queries $q \in \mathcal{Q}$ ($q : X_{\text{curr}} \to R_q$) and relational transitions $a \in \mathcal{A}$ ($T_a \subseteq X_{\text{curr}} \times X_{\text{curr}} \times R_a$, domain $D_a$).
+3. **Demand:** Original-anchored acceptable-answer sets $A(h_0) \subseteq Y$ (preserving original obligations across mutations!).
+4. **Costs & Budget:** Positive costs $c(m) \in \mathbb{Z}_{>0}$ (or Pareto cost vectors in $\mathbb{Z}_{\ge 0}^k$) with budget $b$.
+5. **Terminal Success:** $G_{\text{orig}}(B) \iff \bigcap_{(h_0, x) \in B} A(h_0) \neq \emptyset$, emitting explicit $y \in \bigcap A(h_0)$.
+6. **Typed Refusal Outcomes (never conflated!):** `REFUSE_POINTWISE` ($\exists h_0, A(h_0) = \emptyset$), `REFUSE_MENU_INSUFFICIENT` ($\neg W(B, \infty)$), `REFUSE_BUDGET` ($b < V(B) < \infty$), `REFUSE_SEARCH_TIMEOUT` (`BudgetUnknown`).
+7. **Policy Extraction:** Recursive choice of witnessing $m^*$ from `T_acq` / `T_dyn_acq` builds a finite deterministic decision tree $\tau$.
+8. **Dual Bounded Obstruction Certificate:** Recursive choice of adversarial replies $r^*$ from $\neg W(B, b)$ builds a finite checkable counter-strategy tree $\sigma$.
+9. **Verification:** Checking a candidate policy $\tau$ verifies $G_{\text{orig}}$ at every leaf and path cost $\le b$ in time linear in $|\tau| \cdot |B_0|$; checking $\sigma$ verifies $\neg G_{\text{orig}}$ and branch coverage in time linear in $|\sigma| \cdot |\mathcal{A}|$.
+10. **Composition:** Sequential policy composition attaches a continuation policy $\tau_2$ at every leaf $B_{\text{leaf}}$ of $\tau_1$ whose cost budget $b - \text{cost}(\text{path})$ covers $\tau_2$'s budget (`T_part_comp` domain pullback on leaf beliefs!).
+
+---
+
+### F. Paper Reconciliation Ledger (Complete Series: LGGR I–IX)
+
+*(LGGR I–VII summarized concisely with updates; **LGGR VIII** and **LGGR IX** decomposed atomically!)*
+
+| Paper & Section | Exact Mathematical Claim | Classification | Foundational Counterpart | Forward / Reverse Reduction | Verification Status & Operational Value |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **LGGR I–IV** *(consolidated)* | Evaluator defects $\Delta_E$, weighted path kernels `G1–G4`, carrier collisions, exact $(l,g)$ bounds, float underflow/sign collapse (`LGGR III §5`), moving-witness finite descent (`LGGR IV Thm 2.1`), $3x+1 \pmod{2^n}$ ($\mathbb{Z}$ vs $\mathbb{Z}_2$), image-faithful reflection (`Crit. 5.1`), simplex $J^* = 2(B - k^*)$ | **IDENTICAL / SPECIALIZATION / GENERALIZATION** | `T_enum`, `T_agg_R`, `T_desc`, `T_imref_comp`, `T_del_w`, `K24.7` | Reconciled in Inv. 009–010; `LGGR IV` infinitary towers & `∃`-reflection strictly extend finite rounds | Reported Lean/Python checked (not executed here); high operational value (float refusal, 6-role context) |
+| **LGGR V** *(reconciled)* | $\text{All-Green} \Rightarrow I(s)=0 \iff \operatorname{im} D \cap K = \{0\}$; 6-site unbounded false green; coupled soundness (`Thm 6`); compactness recovery $C_* = 1/\gamma$; diagonal & skew-line distinct $\ell^1, \ell^2, \ell^\infty$ minimizers | **SPECIALIZATION (`T_real_ker`) + GENERALIZATION (coupled recovery & skew norms)** | `T_real_ker`, `T_opt_rec`, `CM_min_sep` | Forward: `T_real_ker` yields Master Criterion at $S = \operatorname{im} D$; reverse fails on non-linear finite $D$ (`W_3`) | Core proofs re-verified; reported Lean checked over `Rat` (not executed here) |
+| **LGGR VI** *(reconciled)* | Nonlinear postprocessing invariance; SVD cylinder; Gram $\ker(Q^T Q) = \ker Q$; centered directional probe $d^T H x$; sign-cube recovery | **IDENTICAL (`Thm 1`) + SPECIALIZATION (`Thm 5` of `T_frame`) + OPERATIONAL (adjoint probing)** | `T_post_nofine`, `T_rob_gen`, `T_frame`, `T_interv` | `T_frame` generalizes `Thm 5` to $2d$ coordinate / $2r$ basis / general frames! Still blind to $\ker Q$ | Exact quadratic algebra re-verified; reported Lean checked over `Rat` (not executed here) |
+| **LGGR VII** *(reconciled)* | Report collision & ceiling; telescoping & `every_prefix` vs `endpoint`; triangle $\ell^1$ dual & cochain classification (budget drift = exact coboundary!); chain-retraction reflection (`Thm 4.3`); 2-point minimax floor $\frac{1}{2}(b-a)$; $CF \le (m-1)N_{\min}$ & $p_*$ vs $Q_{5/8}$ order reversal | **IDENTICAL (§2) + GENERALIZATION (§4–5, strengthened by `T_quant_ret` & `T_minimax_Z`)** | `T_quant_ret`, `T_minimax_Z`, `T_res_suf` | `T_quant_ret` upgrades `Thm 4.3` to two-sided quantitative bounds; `T_minimax_Z` corrects integer rounding | Arithmetic & proofs re-verified; `Thm 5.3` LP optimality reported in separate root file (not executed here) |
+| **LGGR VIII §§2–3** (`Thms 2.1–3.5`) | Streaming report-collision monotonicity (`T ⊆ T'`), postprocessing invariance, verdict ceiling; streaming $\Delta_E$; arbitrary-length telescoping; `PrefixBounded` vs `EndpointBounded`; **prefix-violation monotonicity (`Thm 3.4`)**; unsigned report collision | **SPECIALIZATION + OPERATIONAL REALIZATION** | `T3` (upward monotonicity of obstruction) + `T_post_nofine` + `LGGR VII §3` | Reduces directly to upward monotonicity on append-only traces + `T_bnd`; Anomalon correction rightly notes permanent prefix rejection does NOT authorize stopping or refute endpoint! | Directly re-verified! Reported Lean 4.35.0 checked (`LggrVIII.lean`, not executed here) |
+| **LGGR VIII §4** (`Thms 4.1–4.2`) | Acyclic 2-edge chain exactness ($\Phi = 0$) vs incremental triangle closure obstruction ($\Phi_1 \ge 1$ via dual $z = (1, 1, -1)$) | **SPECIALIZATION + OPERATIONAL (streaming monitor)** | `LGGR VII §4` | Streaming specialization of triangle $\ell^1$ duality; Anomalon correction notes orientation mismatch between Python (`C→A`) and Lean (`A→C`) and refuses unsupported graphs! | Directly re-verified! Reported Lean/Python checked (not executed here) |
+| **LGGR VIII §5** (`Thms 5.1–5.2`, `N=8` benchmark, Tests 1–4) | `Thm 5.1` (under actual `E_g = E_1 ∧ E_2`, local pass $\Rightarrow$ global pass); `Thm 5.2` (colliding local-pass pair forces `NGD`); live `N=8` OpenRouter receipt (`LPR=GPR=1, NGD=0`); Tests 1–4 streaming monitors | **REDUNDANT MATH (`Thms 5.1–5.2` = `LGGR II`) + EMPIRICAL COMMITMENT (`N=8`)** | `LGGR II Thm 3` + `K23.11` | Anomalon correction explicitly confirms `N=8` all-pass does NOT resolve Vol I §9 generally, and Test 4 proves only `NO_COLLISION_OBSERVED` (NOT `G1–G4`!) | Offline replay does NOT authenticate provider origin or digest; reported results NOT executed here |
+| **LGGR IX §§1–2, 4–5** | 8-question tower (distinction → collision → $\Delta_E$ → decoder → joint refinement → priced read → repair existence → min repair cost); boundary splits (cost $\neq$ distinction, norm $\neq$ Boolean, completion $\neq$ descent); `PairwiseGlobalObstruction` (`a=b,b=c,c≠a`) $\neq$ action-set triple | **CONSOLIDATED EXPOSITION / ARCHITECTURAL SPINE** | Mirrors Foundations 000–011 boundaries directly! | No new theorems claimed; aligns independently with our Foundations progression! | Prose synthesis citing uncompiled Lean files (`DER-133` parent unresolved!) |
+| **LGGR IX §3 Stages A–D** (Binary Chord-Square) | **Stage A:** local face repair $\neq$ global repair (`(1,0)+(1,1)=(0,1)`, odd outer-parity invariant); **Stage B:** global repair requires breaking flat face (`(1,0)→(0,1)→(0,0)`); **Stage C:** equal min cost `1` across hidden-chord $\alpha, \omega$ with **disjoint** edit sets $A_\alpha \cap A_\omega = \emptyset$; **Stage D:** priced adaptive acquisition $C^*_{\text{obs}} = \min(c_0, c_1, c_2)$ | **SPECIALIZATION (`Stage A, D` of `CM_q` & `T_acq`) + STRONG COUNTERMODELS (`Stage B, C`)** | `T_acq`, `T_dyn_acq`, `T_res_suf`, `CM_chord_A/B/C` | Stage D is an exact 1-step instance of `T_acq` (`V({α,ω}) = min(c_0,c_1,c_2)`); Stage B refutes greedy monotone repair; Stage C proves min repair cost does NOT determine a common repair! | Core $\mathbb{F}_2$ algebra directly verified! Cited DER-338/339/342 census counts (`1024`, `512`, `10584`) reported in paper (not re-executed here) |
+
+---
+
+### G. Reusable Mathematical Constructions
+
+| Construction | Inputs | Warrants | Transformation | Output | Preservation / Reflection | Composition | Acquisition | Failure Conditions |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **C-1. Static Acquisition Engine (`T_acq`)** | Finite $(H, \mathcal{Q}, c, A, b)$ | Sound static queries, $c > 0$ | Evaluate $W(S, b)$ / $V(S)$ | Decision tree $\tau$ OR dual counter-tree $\sigma$ | Exact (`T_acq`) | Sequential leaf attachment | Exponential DP worst-case (`CM_synth`) | Incomplete menu $\mathcal{Q}$, zero/negative cost loops, budget $< V(S)$ |
+| **C-2. Dynamic Anchored Acquisition (`T_dyn_acq`)** | Finite $(H_{\text{orig}}, X_{\text{curr}}, \mathcal{A}, T_a, c, A, b)$ | Faithful transition semantics & original anchor | Evaluate $W_{\text{dyn}}(B, b)$ | Dynamic intervention tree preserving $A(h_0)$ | Preserves original obligation `A(h_0)` | Sequential action composition | Exponential in belief space | Evidence-destroying actions (`CM_dyn_eat`), unavailable $a' \notin \mathcal{A}$ |
+| **C-3. Probe-Frame Adjoint Reconstructor (`T_frame`)** | Scalar energy $f(x)=\frac{1}{2}\|Qx\|_2^2$, frame $\{v_i, w_i\}$ | Exact quadratic $f$, frame identity $\sum w_i v_i v_i^T = P_{\operatorname{im} H}$ | $2k$ centered probes | Exact visible adjoint vector $Hx$ | Exact on $\operatorname{im} H$; blind to $\ker Q$ | Frame refinement / stacking | $2r$ queries with rank-$r$ basis ($2d$ coords) | Blind to $\ker Q$; rounding error at small $c$ |
+| **C-4. Quantitative Chain-Retraction Transport (`T_quant_ret`)** | Complexes $(S, T)$, $(F_0, F_1, G_0, G_1)$, bounds $L, M$ | $G_1 D_T = D_S G_0, G_1 F_1 = I$, $\|G_1\|\le L, \|F_1\|\le M$ | Transport $\Phi_S(h) \leftrightarrow \Phi_T(F_1 h)$ | Two-sided quantitative obstruction bounds | Exact $\frac{\Phi_S}{L} \le \Phi_T \le M\Phi_S$ | **Composes** (`L_1 L_2, M_1 M_2`) | Checkable; finding $(G_0, G_1)$ OPEN | Non-closed repair image; $L = 0$ degenerate |
+| **C-5. Streaming Online Guard Triad (`LGGR VIII`)** | Stream of reports, increments, handoff edges | Fixed demand & append-only trace | Online collision, prefix-drift, and 3-cycle monitors | Early monotone violation witnesses (`NO_COLLISION_OBSERVED` / breach / $\ell^1$ dual) | Monotone under extension (`Thms 2.1, 3.4`) | Parallel independent monitors | $O(1)$–$O(|T|)$ per step | Absence of collision $\not\Rightarrow$ `G1–G4`; unsupported multi-cycle graphs refused |
+| **C-6. General Fiber Minimax Evaluator (`T_minimax_Z`)** | Fiber $X_r$, target $f$, loss $\ell$, prediction space $Y_{\text{pred}}$ | Sound fiber $X_r$ | Compute $R(r) = \inf_{a \in Y_{\text{pred}}} \sup_{x \in X_r} \ell(a, f(x))$ | Optimal worst-case prediction & unbeatable floor | Invariant under internal evidence-preserving recursion (`LGGR VII Thm 5.1`) | Monotone non-increasing under refinement | Closed-form in $\mathbb{R}, \mathbb{Z}$; convex opt in $\mathbb{R}^d$ | Mis-specified $Y_{\text{pred}}$ (`CM_int_mid`) or assuming $R = \frac{1}{2}\text{diam}$ (`CM_tri`) |
+
+---
+
+### H. Antibody Ledger (Round 11 & LGGR VIII/IX Antibodies)
+
+| ID | Invalid Inference | Counterexample | Corrected Inference | Required Premises | Scope |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **AB86** | Injective linear $Q$ $\implies$ finite uniform recovery constant $C$ | `CM_l2` ($Q(x_n) = x_n / n$ on $\ell^2$) | Uniform recovery requires finite dimension OR closed range $\operatorname{im} Q$ (`T_opt_rec`) | Closed range / finite dim | Math, Comp |
+| **AB87** | Exponential sign-cube enumeration $\implies$ exponential query lower bound for $Hx$ | `T_frame` ($2d$ coordinate probes; $2r$ visible-basis probes!) | Do not infer a lower bound from one naive enumeration algorithm | Explicit adversary lower bound | Math, Comp |
+| **AB88** | Adaptive additive interventions can reveal $\ker Q$ | `T_interv` ($Q(x + k + v) = Q(x + v)$ for all deterministic/indep-rand $v$) | Escaping $\ker Q$ requires a new measurement $Q'$ or non-additive transformation $Q \circ T$ | Non-commuting transform or new sensor | Math, Op, Emp |
+| **AB89** | Minimax prediction radius always equals $\frac{1}{2}\operatorname{diam}$ (or allows fractional midpoints) | `CM_tri` ($2/\sqrt{3} > 1$) & `CM_int_mid` ($R_{\mathbb{Z}}(\{0,1\}) = 1 > 1/2$) | Compute exact $R(r) = \inf_{a \in Y_{\text{pred}}} \sup_{X_r} \ell(a, f(x))$ over the *admissible* prediction space (`T_minimax_Z`) | Declare $Y_{\text{pred}}$ and $\ell$ | Math, Op |
+| **AB90** | Disagreement between specific scalar residuals $\implies$ no scalar residual can suffice | Balanced ternary $W_N$ (`T_bt_R`) + `T_res_suf` | Test residual sufficiency directly via fiber condition $\forall t, \bigcap_{\rho(x)=t} A(x) \neq \emptyset$ | Fiber sufficiency check | Math, Op |
+| **AB91** | Arithmetic substrate (`Int`/`Rat`/`float`/`interval`) determines verifier soundness | `CM_sub1..4` (buggy exact `Int`, sound guarded `float`, buggy interval!) | Verifier soundness depends on algorithm, implementation, rounding spec, and contract — NEVER substrate alone! | Separate substrate from verifier proof | Comp, Op |
+| **AB92** | Local repair per constraint $\implies$ global repair; or global repair admits monotone local progress | `LGGR IX Stage A` (`(1,0)+(1,1)=(0,1)`) & **Stage B** (`(1,0)→(0,1)→(0,0)` must break flat face!) | Quantifier order $\forall i \exists e_i \not\Rightarrow \exists e \forall i$; greedy local-regression forbidding can block valid global repairs! | Allow non-monotone intermediate states | Math, Op |
+| **AB93** | Knowing exact minimum repair cost determines a valid repair | `LGGR IX Stage C` ($s_\alpha=(1,0), s_\omega=(0,1)$, both min cost `1`, $A_\alpha \cap A_\omega = \emptyset$) | Cost equality does not intersect repair sets; separating observation (`Stage D`) is still required! | Separate cost value from repair witness | Math, Op |
+| **AB94** | Absence of observed collision on a trace (`NO_COLLISION_OBSERVED`) $\implies$ composable `LGGG` (`G1–G4`) | `LGGR VIII` Test 4 Evidence Correction (2 rows, missing stage verdicts) | Zero witnessed collisions establishes only bounded non-refutation, NOT `G1–G4` or universal sufficiency! | Separate non-collision from positive proof | Op, Emp |
+| **AB95** | Permanent prefix budget breach automatically authorizes halting or refutes endpoint bound | `LGGR VIII` Anomalon Correction + `Thm 3.3` (`[0, 1, 2, 1]` satisfies endpoint!) | Prefix breach persists strictly for fixed `every_prefix` on append-only traces; stopping still requires authorization (`G_auth`) | Separate demand violation from action authority | Op, Emp |
+
+---
+
+### I. Acquisition and Verification Matrix
+
+| Target Problem | Math. Exist. | Constr. Exist. | Eff. Acq. | Res.-Bnd Acq. | Efficient Acq. | Cert. Exist. | Cert. Verif. | Correct Exec. | Orig.-Dem. Pres. | Emp. Appl. |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Finite static query tree (`T_acq`)** | `V(S)<∞` | Finite tree | Exhaustive DP | `W(S, b)` | NP-hard general (`CM_synth`) | Tree $\tau$ / $\sigma$ | Linear in $|\tau|\cdot|H|$ | External (`K24.5`) | Exact ($G(S)$) | External (`K24.10`) |
+| **Dynamic relational policy (`T_dyn_acq`)** | `W_dyn(B,∞)` | Finite tree | Belief-set DP | `W_dyn(B, b)` | PSPACE/Exp general | Action tree $\tau$ | Linear in tree $\times |B|$ | External | Anchored `A(h_0)` (unless `CM_dyn_eat`) | External |
+| **Adjoint visible signal `Hx` (`T_frame`)** | Always | `2r`/`2d` probes | Exact formula | $b \ge 2r$ (or $2d$) | **$O(d)$ queries!** | Frame identity | $O(d^2)$ check | External | Exact on $\operatorname{im} H$ (blind to $\ker Q$) | Linear-energy model |
+| **Coupled recovery constant `C_*` (`LGGR V`)** | Compactness | $\min_{S_1} p(v)$ | Global opt | Depends on norm | Poly for $\ell^2$ (SVD); hard general | Dual/norm bound | Checkable bound | External | Exact on $\operatorname{im} D$ | Linear model |
+| **Finite descent stage `N` (`T_desc`)** | Finite $C_d$ / compact | Non-effective (`CM_noneff`) | Needs bound | Needs bound | Problem-dependent | Stage map $f_N$ | Check $C_N = \emptyset$ | External | Exact $d = f_N \circ \pi_N$ | External |
+| **Priced chord-square repair (`LGGR IX D`)** | Both feasible | `min(c_0,c_1,c_2)` | **Exact $O(1)$!** | $b \ge \min c_i$ | **$O(1)$!** | 1-step tree | $O(1)$ XOR check | External | Exact on $\mathbb{F}_2^5$ | Toy graph only |
+| **Streaming guard breach (`LGGR VIII`)** | Witnessed | Immediate witness | **Online $O(1)$–$O(|T|)$** | Stream budget | **Linear!** | Pair / index / dual $z$ | Exact rational | External | Exact for declared prefix/cycle | Live $N=8$ bounded only |
+
+---
+
+### J. Structure-Generation Matrix (Investigations J & K)
+
+| Generated Construction | Adds Info? | Reorganizes Info? | Eliminates Info? | New Indep. Commit.? | Needs New Phys. Obs.? | Needs New Op.? | Changes Prot. Demand? |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Obs 1. Postprocessing $f \circ q$** (`T_post_nofine`) | **NO** | Yes | Can coarsen | NO | NO | NO | NO |
+| **Obs 2. Transform + Obs $q \circ T$** (`T_interv`) | **YES** (can refine!) | Yes | Only if $T$ irreversible | NO (if $T \in \mathcal{A}$) | NO (reuses $q$!) | Uses $T \in \mathcal{A}$ | **Risk** if $T$ alters target state! |
+| **Obs 3. Joint product $(q_1, q_2)$** | **YES** (intersects fibers) | Yes | NO | NO (if $q_i \in \mathcal{Q}$) | Uses existing menu | NO | NO |
+| **Obs 4. Retained history $(r_1, \dots, r_t)$** | **YES** (for dynamic states) | Yes | NO | Retention cost (`K6`) | Repeated reads | Memory | NO |
+| **Obs 5. Repeated identical static read** | **NO** (noiseless) / **YES** (noisy avg) | NO | NO | Noise model if noisy | Repeat/reset | Reset | NO |
+| **Obs 6. Adaptive query selection** (`T_acq`) | No more than menu cover (`T_qavail`); lowers cost! | Yes (branches) | NO | NO | Uses menu $\mathcal{Q}$ | Control flow | NO |
+| **Obs 7. Conservative extension / Closure** (`T_db`, `T_cl`) | **NO** ($\operatorname{Mod}$ fixed!) | **YES** (exposes implicit!) | NO | **NO** (conservative!) | NO | NO | NO |
+| **Obs 8. Brand-new measurement $q' \notin \mathcal{Q}$** (`K26`) | **YES** (breaks $\ker Q$!) | Yes | NO | **YES** (menu extension!) | **YES** | **YES** | NO (preserves $D$) |
+| **Op 1. Sequential / Conditional composition** | Generates macro-policies | Yes | Can collapse intermediates | NO (in closure of $\mathcal{A}$) | NO | Derived macro | Risk if state mutated |
+| **Op 2. Iteration (`a^k`)** | Reaches deeper states | Yes | Can lose step trace | Termination bound | NO | Derived | Risk of drift (`LGGR VII §3`) |
+| **Op 3. Partial inversion ($T^{-1}$)** | Undoes reversible shift | Yes | NO | Invertibility premise | NO | Needs physical undo! | Restores original state |
+| **Op 4. Quotienting by $\equiv^{\text{strong}}_{\mathcal{K}, d}$** | **NO** | Yes (compresses) | Erases unprotected syntax | NO (if $d$-congruence) | NO | Derived quotient op | NO (preserves $d$) |
+| **Op 5. Brand-new edit permission $a' \notin \mathcal{A}$** (`LGGR IX A→B`) | Enables previously impossible repair! | Changes reachability | NO | **YES** (menu/auth extension!) | NO | **YES** (`G_auth`!) | NO (solves original $D$) |
+
+---
+
+### K. Consolidation Ledger (Auditing the 8 Candidate Core Constructions Across LGGR I–IX)
+
+1. **Exact Unifications Proved:**
+   - *(1) Observation-fiber sufficiency (`T_rob_gen`)* **subsumes** deterministic report collisions (`LGGR II/III/VII/VIII`), nonlinear postprocessing (`LGGR VI Thm 1`), residual repair sufficiency (`T_res_suf`), and bounded-noise normed separation (`μ_d > 2η`).
+   - *(2) Realizable difference kernel (`T_real_ker`)* **subsumes** `LGGR V` Master Soundness ($\operatorname{im} D \cap \ker Q = \{0\}$), `LGGR VI` Gram identity ($\ker H = \ker Q$), and `T_agg_R` ($\ker W \cap (D - D) \subseteq \{0\}$). *(Exact specialization of (1) to linear maps!)*
+   - *(3) Image-intersection discrepancy (`T13R`: $\Delta_q = \emptyset$)* **subsumes** quotient obstruction concealment, `T_new_overlap_R` collapse, AND **`T_imref_comp`** (exact image-faithful reflection composition!).
+   - *(4) Retract-section reflection (`r ∘ e = id`)* **subsumes** model conservativity (`T_exp_red`), disjoint gluing (`T_joint_disj`), and `LGGR VII` chain-retraction repair reflection (`T_quant_ret`, quantitative!).
+2. **Failed Reductions — Must Remain Distinct (Withdrawing Premature 4-Engine Collapse!):**
+   - **Constraint compatibility / weighted deletion (`T_del_w`, `T_joint_fib`, `R5a`)** does NOT reduce to binary fiber collision (higher-arity $n$-way emptiness with pairwise compatibility!).
+   - **Quantitative repair geometry (`LGGR V` $\Phi_p$ skew norms, `T_minimax_Z` circumradius vs diameter, `LGGR VII` `CF` vs `N_min` order reversal)** does NOT reduce to qualitative existence/obstruction!
+   - **Conditional derivation & closure (`T_cl_lat`, `T_db`, `T8R3`)** does NOT reduce to fiber intersection (generates structure conservatively without shrinking $\operatorname{Mod}$!).
+   - **Dynamic constructive acquisition (`T_acq`, `T_dyn_acq`, `T_frame`)** does NOT reduce to static verification (adds sequential/adaptive cost trees and state-mutating interventions!).
+   - **Infinitary descent & completion (`LGGR IV`: `T_desc`, $\mathbb{Z}$ vs $\mathbb{Z}_2$, `Crit. 5.1`)** does NOT reduce to finite static fibers!
+3. **Mathematically Redundant vs. Operationally Valuable:**
+   - *Redundant:* `LGGR III` & `LGGR VIII` Boolean trichotomy/quotient core (duplicates I/II/VII); `T_joint_disj` (subsumed by `T_joint_fib`).
+   - *Operationally invaluable despite formal overlap:* `LGGR III` binary64 sign/underflow refusal & byte-order transport; `LGGR VI` centered/frame adjoint probing; `LGGR VIII` streaming online monitors & early prefix-breach detection; `LGGR IX` chord-square teaching benchmarks (`Stages A–D`).
+4. **Cross-Domain Summary (Part VII — 7 Domains):** Exact formal translations hold for `T_acq`/`T_dyn_acq` (priced diagnostic tests in baking, chemistry, abstract oncology, math proof search, lab calibration, and computation), `T_frame`/`T_interv` (linear assay blind spots & non-additive perturbations), `T_quant_ret` (bounded repair transport), and `T_minimax_Z` (unbeatable prediction error floor without new observations). Empirical applicability, physical realizability of interventions, and authorization (`G_auth`) remain domain-specific external commitments in every single domain.
+
+---
+
+### L. Earliest Unresolved Boundary
+
+Decomposing `K25` cleanly separated **menu-internal constructive acquisition** (now completely formalized by `T_acq`, `T_dyn_acq`, and `T_frame` — and instantiated verbatim by `LGGR IX Stage D`!) from what sits immediately underneath it:
+
+**`K26` — Missing-Capability Specification & Warranted Menu Extension $(\mathcal{Q}, \mathcal{A}) \to (\mathcal{Q}', \mathcal{A}')$:**
+- Across all eleven investigations and all nine volumes of LGGR (I–IX), whenever the current observation/operation menu fails — `¬W(S, ∞)` in `T_acq`, `ker Q ∩ im D ≠ {0}` in `LGGR V/VI`, uneditable outer face in `LGGR IX Stage A`, fixed fiber floor $\frac{1}{2}(b - a)$ in `LGGR VII Thm 5.1`, or moving witnesses in `LGGR IV` — **no internal policy, postprocessing, additive intervention, or closure over $(\mathcal{Q}, \mathcal{A})$ can resolve the obstruction**.
+- Resolution strictly requires **introducing a genuinely new observation $q' \notin \mathcal{Q}$ or new operation $a' \notin \mathcal{A}$** (expanding the menu itself!).
+- Yet we currently have **no mathematical characterization** of: (1) how a menu-exhaustion obstruction certificate ($\neg W(S, \infty)$ or $\ker Q \cap \mathcal{C}_d$) specifies the **exact minimal missing capability** a new instrument/operation must supply, and (2) what distinguishes a **legitimately realizable, obligation-preserving menu extension** (e.g., adding a real probe $q'$ or unlocking an authorized edit $a'$) from an arbitrary circular oracle (such as "append an oracle returning the final answer")!
+
+---
+
+### M. Next Investigation
+
+**When an acquisition obstruction certificate ($\neg W(S, \infty)$ or $\ker Q \cap \mathcal{C}_d \neq \emptyset$) proves that no policy built from the currently supplied observation and operation menu $(\mathcal{Q}, \mathcal{A})$ can resolve a protected demand, what minimal mathematical structure specifies the exact *missing capability* required of a new observation or operation — and what evidentiary or operational conditions warrant admitting a candidate menu extension $(\mathcal{Q}', \mathcal{A}')$ as legitimate rather than an arbitrary oracle stipulation?**
+
+---
+
+## Response and Prompt 9
+
+# Foundational Investigation 011 — Review and Prompt 012
+
+We now have all nine LGGR volumes incorporated into Gemini's context. LGGR VIII introduces online obstruction discovery, while LGGR IX connects distinction, composition, repair, minimum repair cost, and priced observation through its binary chord-square construction. 
+
+The foundational investigation has independently arrived at much of the same mathematics.
+
+However, Gemini's latest response contains a significant unresolved problem. It establishes how to search an existing space of operations, but not how to derive the specification of a missing operation from the obstruction itself.
+
+I propose that Investigation 012 address this directly, before we begin incorporating the computational papers in earnest.
+
+---
+
+# 1. Review verdict
+
+| Result | Verdict |
+|---|---|
+| Demand-relative kernel separation | **ACCEPTED** |
+| Optimal recovery constant | **ACCEPTED** |
+| Probe-frame reconstruction | **ACCEPTED** |
+| Randomized additive intervention invariance | **ACCEPTED** |
+| Quantitative chain-retraction transport | **ACCEPTED** |
+| Integer and metric minimax results | **ACCEPTED** |
+| Static acquisition recurrence | **ACCEPTED** |
+| Dynamic acquisition recurrence | **REQUIRES CORRECTION** |
+| Dual obstruction certificates | **ACCEPTED — REPRESENTATION CONDITIONS** |
+| Policy verification complexity | **NOT ESTABLISHED** |
+| Streaming obstruction permanence | **ACCEPTED — FIXED SCOPE** |
+| Binary chord-square repair | **ACCEPTED — REPORTED CONSTRUCTION** |
+| Negative learning | **ACCEPTED — DEFINITION INCOMPLETE** |
+| Structure-generation matrix | **REQUIRES CORRECTION** |
+| Eight-construction consolidation | **PROVISIONAL** |
+| K26 missing-capability specification | **OPEN — CORRECT NEXT TARGET** |
+
+---
+
+# 2. Required mathematical corrections
+
+## 2.1 Dynamic acquisition admits vacuous success
+
+Gemini defines dynamic acquisition using a relational transition:
+
+\[
+T_a\subseteq X\times X\times R_a
+\]
+
+and a separately supplied action domain \(D_a\).
+
+Its recurrence requires:
+
+\[
+\pi_2(B)\subseteq D_a
+\]
+
+and:
+
+\[
+\forall r\in R_a(B),\quad
+W_{\mathrm{dyn}}(B_{a,r},b-c(a)).
+\]
+
+The problem is that nothing explicitly requires every state in \(D_a\) to have a successor. 
+
+### Countermodel
+
+Let:
+
+\[
+H=\{0,1\},\qquad X=\{x\},
+\]
+
+\[
+B=\{(0,x),(1,x)\},
+\]
+
+\[
+A(0)=\{0\},\qquad A(1)=\{1\}.
+\]
+
+Supply an action with:
+
+\[
+D_a=\{x\},\qquad T_a=\varnothing.
+\]
+
+The original demand is unresolved:
+
+\[
+G_{\mathrm{orig}}(B)=\mathrm{false}.
+\]
+
+But:
+
+\[
+R_a(B)=\varnothing.
+\]
+
+Consequently, the universal continuation condition is vacuously true.
+
+The recurrence incorrectly certifies successful acquisition through an action that produces no outcome.
+
+### Correction
+
+Require:
+
+\[
+\boxed{
+\forall x\in D_a,\quad
+\exists x',r:\ (x,x',r)\in T_a.
+}
+\]
+
+Alternatively, explicitly represent failure, refusal, and divergence as possible outcomes.
+
+This is not a minor implementation detail. It concerns the semantics of partial operations, which will be central to the computational papers.
+
+---
+
+## 2.2 Anchoring an original state does not establish preservation
+
+Gemini retains pairs:
+
+\[
+(h_0,x_{\mathrm{current}})
+\]
+
+to preserve original obligations across transformations.
+
+This is useful bookkeeping. It does not establish that the operation actually preserves those obligations.
+
+Consider:
+
+\[
+A(h_0)=\{\text{original record remains recoverable}\}.
+\]
+
+An operation can destroy the original record while the mathematical model continues retaining the symbol \(h_0\).
+
+The representation remembers something the execution no longer possesses.
+
+We therefore need to distinguish:
+
+| Property | Meaning |
+|---|---|
+| Original-state reference | A model retains a reference to the initial state |
+| Original-demand reference | The original obligation remains expressible |
+| Evidence preservation | Evidence needed to evaluate the obligation survives |
+| Obligation preservation | The obligation remains satisfied |
+| Reflection | Target success establishes original success |
+| Verification | A surviving witness establishes the preceding claims |
+
+The dynamic calculus currently handles the first two directly. The remaining four require additional contracts.
+
+A more general terminal condition is:
+
+\[
+G(B)
+\iff
+\bigcap_{(h_0,x)\in B}A(h_0,x)\neq\varnothing.
+\]
+
+For history-dependent obligations, even this may be insufficient.
+
+**Antibody:** Retaining a mathematical reference to an object does not establish retention of the object, its evidence, or its operational capabilities.
+
+---
+
+## 2.3 Verification complexity is understated
+
+Gemini claims policy verification is linear in:
+
+\[
+|\tau|\cdot |B_0|.
+\]
+
+It makes similar claims for obstruction certificates. 
+
+This is not established for the supplied general relational model.
+
+A transition can expand a belief:
+
+\[
+|B_{a,r}|>|B|.
+\]
+
+For example:
+
+\[
+B_0=\{(h,x_0)\},
+\]
+
+while one action permits \(n\) possible successor states under the same observation.
+
+Then:
+
+\[
+|B_{a,r}|=n.
+\]
+
+The original belief has cardinality one, but verifying the continuation may require processing \(n\) states.
+
+The cost also depends on:
+
+- Transition representation.
+- Successor enumeration.
+- Answer-set representation.
+- Intersection computation.
+- Arithmetic bit complexity.
+- Certificate representation.
+- Whether the relevant predicates are decidable.
+
+For explicit finite transition tables and explicit finite answer sets, polynomial verification bounds can be established relative to those representations.
+
+The claimed general linear bounds should be withdrawn.
+
+---
+
+## 2.4 Infinite budget is not an infinite policy
+
+Gemini repeatedly uses:
+
+\[
+W(S,\infty).
+\]
+
+This should be explicitly defined as:
+
+\[
+W_\infty(S)
+\iff
+\exists b\in\mathbb N:\ W(S,b).
+\]
+
+It does not mean that an indefinitely running investigation counts as successful.
+
+For finite dynamic belief spaces, we can characterize finite guaranteed acquisition without selecting a budget in advance.
+
+Let:
+
+\[
+Z_0=\{B:G(B)\}.
+\]
+
+Define:
+
+\[
+Z_{n+1}
+=
+Z_n\cup
+\left\{
+B:
+\exists a\text{ enabled at }B,\
+\forall r\in R_a(B),\
+B_{a,r}\in Z_n
+\right\}.
+\]
+
+Assume every enabled action has at least one possible outcome from every retained state.
+
+Then:
+
+\[
+\boxed{
+B\in Z_n
+\iff
+\text{a guaranteed successful policy of depth at most }n
+\text{ exists}.
+}
+\]
+
+**PROVED:** By induction on \(n\).
+
+Since the belief space is finite, this increasing sequence stabilizes.
+
+Let:
+
+\[
+Z_*=\bigcup_{n\ge0}Z_n.
+\]
+
+Then:
+
+\[
+\boxed{
+B\in Z_*
+\iff
+\text{a finite guaranteed successful policy exists}.
+}
+\]
+
+This gives a qualitative acquisition closure independent of positive action costs.
+
+Zero-cost cycles no longer undermine the termination of the mathematical construction.
+
+### Dual obstruction
+
+For every:
+
+\[
+B\notin Z_*,
+\]
+
+we have:
+
+\[
+\neg G(B),
+\]
+
+and every enabled action has an outcome remaining outside \(Z_*\).
+
+Thus the complement of the winning region supplies an invariant obstruction certificate.
+
+This is stronger than merely exhausting a particular finite budget.
+
+---
+
+## 2.5 New observations need not add information
+
+Gemini's structure-generation matrix classifies a brand-new measurement as adding information and breaking the existing kernel. It also treats information loss under transformation as occurring only when the transformation is irreversible. 
+
+Both statements require correction.
+
+### Countermodel A — New operation, no new distinction
+
+Let:
+
+\[
+q(a,b)=a,
+\]
+
+and introduce:
+
+\[
+q'(a,b)=2a.
+\]
+
+Although \(q'\) is a new function:
+
+\[
+\ker q'=\ker q.
+\]
+
+The combined observation adds no distinguishing capacity.
+
+### Countermodel B — Reversible transformation, different lost distinctions
+
+Let:
+
+\[
+q(a,b)=a,
+\qquad
+T(a,b)=(b,a).
+\]
+
+The transformation is invertible.
+
+Nevertheless:
+
+\[
+q\circ T(a,b)=b.
+\]
+
+Replacing \(q\) with \(q\circ T\) loses access to the first coordinate while acquiring access to the second.
+
+Only retaining both:
+
+\[
+(q,q\circ T)
+\]
+
+guarantees refinement of the original observation.
+
+### Countermodel C — A new capability without a new observation
+
+Suppose a system already has two observations:
+
+\[
+q_1(a,b)=a,
+\qquad q_2(a,b)=b.
+\]
+
+But it cannot retain their results simultaneously.
+
+Adding memory can make:
+
+\[
+(q_1,q_2)
+\]
+
+operationally available without adding a new physical measurement.
+
+Therefore:
+
+\[
+\boxed{
+\text{New capability}
+\neq
+\text{new observation function}
+\neq
+\text{new information}.
+}
+\]
+
+---
+
+# 3. The missing-capability problem can already be partially solved
+
+Gemini identifies K26 as the earliest unresolved boundary: how to specify and legitimately admit a new observation or operation when the existing menu is insufficient. Pasted text(20261228-200933).txt
+
+We can make substantial progress immediately.
+
+## 3.1 Exact missing-distinction specification
+
+Let:
+
+\[
+q:X\to R
+\]
+
+be the current observation.
+
+Let:
+
+\[
+d:X\to Y
+\]
+
+be a single-valued protected demand.
+
+Define the unresolved conflict relation:
+
+\[
+\mathcal E(q,d)
+=
+\{
+(x,y):
+q(x)=q(y),\
+d(x)\neq d(y)
+\}.
+\]
+
+Suppose a candidate new observation is:
+
+\[
+p:X\to P.
+\]
+
+Then:
+
+\[
+\boxed{
+d\text{ factors through }(q,p)
+\iff
+\forall(x,y)\in\mathcal E(q,d),\
+p(x)\neq p(y).
+}
+\]
+
+### Proof
+
+The combined observation fails precisely when:
+
+\[
+q(x)=q(y),
+\]
+
+\[
+p(x)=p(y),
+\]
+
+and:
+
+\[
+d(x)\neq d(y).
+\]
+
+These are exactly the unresolved conflict pairs not separated by \(p\).
+
+**PROVED.**
+
+The existing obstruction therefore specifies an exact requirement on a missing observation.
+
+It does not specify a unique observation.
+
+This distinction is essential:
+
+\[
+\boxed{
+\text{Obstruction determines a capability specification,
+not necessarily its realization.}
+}
+\]
+
+---
+
+## 3.2 The minimum number of additional observable distinctions
+
+Suppose \(X\) is finite and \(d\) is single-valued.
+
+Define:
+
+\[
+m_r=|d(q^{-1}(r))|.
+\]
+
+Then the minimum possible cardinality of an additional observation alphabet \(P\), with no restrictions on the observation function \(p\), is:
+
+\[
+\boxed{
+|P|_{\min}=\max_{r\in q(X)}m_r.
+}
+\]
+
+Assume \(X\neq\varnothing\).
+
+### Lower bound
+
+Within any existing observation fiber \(q^{-1}(r)\), different demand values must receive different \(p\)-values.
+
+Therefore:
+
+\[
+|P|\ge m_r
+\]
+
+for every realized \(r\).
+
+### Upper bound
+
+Let:
+
+\[
+m=\max_r m_r.
+\]
+
+For each fiber, assign its distinct demand values distinct labels from:
+
+\[
+\{1,\ldots,m\}.
+\]
+
+Reuse labels across different existing fibers.
+
+Then the pair:
+
+\[
+(q(x),p(x))
+\]
+
+determines \(d(x)\).
+
+**PROVED.**
+
+### Example
+
+| State | Existing report \(q\) | Demand \(d\) | New report \(p\) |
+|---|---:|---:|---:|
+| \(a\) | 0 | A | 0 |
+| \(b\) | 0 | B | 1 |
+| \(c\) | 0 | C | 2 |
+| \(d\) | 1 | D | 0 |
+| \(e\) | 1 | E | 1 |
+
+The original demand has five distinct values.
+
+Yet only three additional report values are required because the existing observation already separates the two fibers.
+
+This is an exact characterization of missing representational capacity.
+
+It is **not** a construction of a physically available instrument.
+
+---
+
+# 4. Set-valued demands require a different calculus
+
+The preceding theorem uses single-valued demands.
+
+For:
+
+\[
+A:X\to\mathcal P(Y),
+\]
+
+a new observation need not distinguish states with different acceptable-answer sets.
+
+It only needs to produce fibers having a common acceptable answer.
+
+Define:
+
+\[
+X_r=q^{-1}(r).
+\]
+
+For each realized \(r\), define the minimum answer-cover number:
+
+\[
+k_r=
+\min
+\left\{
+|C|:
+C\subseteq Y,\
+\forall x\in X_r,\
+C\cap A(x)\neq\varnothing
+\right\}.
+\]
+
+Assume finite nonempty \(X\) and \(Y\), and:
+
+\[
+A(x)\neq\varnothing
+\]
+
+for every \(x\).
+
+Then:
+
+\[
+\boxed{
+|P|_{\min}=\max_r k_r.
+}
+\]
+
+Here \(P\) is the alphabet of an unrestricted additional observation \(p\) sufficient for answer selection.
+
+### Proof
+
+**Lower bound:** Each new report value within an existing fiber must admit a common answer. Selecting one such answer from every realized new report gives a cover of the original fiber.
+
+Thus:
+
+\[
+|P|\ge k_r.
+\]
+
+**Upper bound:** Choose a minimum answer cover:
+
+\[
+C_r=\{y_1,\ldots,y_{k_r}\}.
+\]
+
+For each \(x\in X_r\), assign a label \(i\) satisfying:
+
+\[
+y_i\in A(x).
+\]
+
+The pair \((r,i)\) determines an acceptable answer.
+
+Reuse labels across existing fibers.
+
+**PROVED.**
+
+This generalizes the single-valued result.
+
+If:
+
+\[
+A(x)=\{d(x)\},
+\]
+
+then:
+
+\[
+k_r=|d(X_r)|.
+\]
+
+### Foundational importance
+
+We now have an exact answer to part of K26:
+
+> Given a witnessed representation obstruction, how much additional unrestricted representational capacity is required?
+
+The remaining question is whether that capacity can be obtained through available or constructible operations.
+
+---
+
+# 5. Higher-order obstruction as a hypergraph
+
+This gives another useful reduction.
+
+For a finite observation fiber \(X_r\), define its obstruction hyperedges:
+
+\[
+\mathcal H_r=
+\left\{
+M\subseteq X_r:
+\bigcap_{x\in M}A(x)=\varnothing,\
+M\text{ inclusion-minimal}
+\right\}.
+\]
+
+A candidate observation:
+
+\[
+p:X_r\to P
+\]
+
+is sufficient precisely when no obstruction hyperedge is monochromatic.
+
+That is:
+
+\[
+\boxed{
+\forall M\in\mathcal H_r,\quad |p(M)|\ge2.
+}
+\]
+
+### Proof
+
+If an obstruction hyperedge is monochromatic, its members occupy the same observation fiber and have no common acceptable answer.
+
+Conversely, if a new observation fiber has empty acceptable-answer intersection, finiteness guarantees an inclusion-minimal obstructing subfamily inside it.
+
+That subfamily is monochromatic.
+
+**PROVED.**
+
+Consequently:
+
+\[
+\boxed{
+k_r=\chi(\mathcal H_r),
+}
+\]
+
+where \(\chi\) denotes the minimum number of colors in a coloring with no monochromatic hyperedge.
+
+This unifies several previously separate constructions.
+
+| Earlier construction | Hypergraph specialization |
+|---|---|
+| Binary demand conflict | Two-vertex hyperedge |
+| Higher-order compatibility obstruction | Arbitrary hyperedge |
+| Additional observation | Coloring |
+| Sufficient representation | Valid coloring |
+| Minimum additional alphabet | Chromatic number |
+| Observation refinement | Refinement of color classes |
+| Pointwise infeasibility | Singleton hyperedge |
+| Unrestricted repair selection | Answer-cover construction |
+
+### Three-way example
+
+Let:
+
+\[
+A(a)=\{0,1\},
+\]
+
+\[
+A(b)=\{1,2\},
+\]
+
+\[
+A(c)=\{0,2\}.
+\]
+
+Every pair is compatible, but:
+
+\[
+A(a)\cap A(b)\cap A(c)=\varnothing.
+\]
+
+The obstruction hypergraph contains the single hyperedge:
+
+\[
+\{a,b,c\}.
+\]
+
+Two colors suffice.
+
+A binary conflict graph would contain no edges and would incorrectly suggest that no additional distinction is needed.
+
+This is a precise extension of the original distinction calculus to higher-order demand-relative obstruction.
+
+---
+
+# 6. Linear missing-capability synthesis
+
+We can also derive a stronger version for the LGGR V and VI setting.
+
+Let:
+
+\[
+S\subseteq V
+\]
+
+be a finite-dimensional linear subspace of realizable defects.
+
+Let:
+
+\[
+Q:V\to W
+\]
+
+be the current linear observation.
+
+Define the unresolved subspace:
+
+\[
+K=S\cap\ker Q.
+\]
+
+Suppose we introduce a linear observation:
+
+\[
+P:V\to\mathbb R^k.
+\]
+
+The combined observation is sound on \(S\) precisely when:
+
+\[
+S\cap\ker Q\cap\ker P=\{0\}.
+\]
+
+Equivalently:
+
+\[
+P|_K\text{ is injective}.
+\]
+
+Therefore:
+
+\[
+\boxed{
+k_{\min}=\dim K.
+}
+\]
+
+### Proof
+
+If \(P|_K\) is injective, rank-nullity implies:
+
+\[
+k\ge\dim K.
+\]
+
+Conversely, choose a basis of \(K\), extend it to a basis of \(V\), and construct coordinate functionals extracting the coordinates on \(K\).
+
+These define an observation:
+
+\[
+P:V\to\mathbb R^{\dim K}
+\]
+
+that is injective on \(K\).
+
+**PROVED.**
+
+This gives an exact linear missing-capability theorem:
+
+\[
+\boxed{
+\text{Minimum additional linear measurement dimension}
+=
+\dim(S\cap\ker Q).
+}
+\]
+
+But it requires unrestricted linear measurement design.
+
+If only particular probes are physically available, the minimum may be larger or no sufficient family may exist.
+
+---
+
+## 6.1 Restricted probe synthesis
+
+Suppose the available candidate probes are:
+
+\[
+\mathcal P=\{p_1,\ldots,p_n\}\subseteq V^*.
+\]
+
+A selected subset \(J\) resolves the obstruction precisely when:
+
+\[
+K\cap\bigcap_{j\in J}\ker p_j=\{0\}.
+\]
+
+Equivalently:
+
+\[
+\operatorname{span}\{p_j|_K:j\in J\}=K^*.
+\]
+
+Hence:
+
+\[
+\boxed{
+\text{The candidate probe menu is sufficient}
+\iff
+\operatorname{span}\{p|_K:p\in\mathcal P\}=K^*.
+}
+\]
+
+For independently selectable scalar probes with additive nonnegative costs, the minimum-cost sufficient subset is a minimum-weight basis problem in a representable matroid.
+
+This admits greedy optimization under the stated conditions.
+
+That is particularly interesting because the general finite observation acquisition problem can be combinatorially difficult, while this linear specialization has exploitable structure.
+
+The mathematical structure determines which acquisition algorithms are available.
+
+---
+
+# 7. A deeper boundary: specification versus realization
+
+The new results expose four distinct layers.
+
+| Layer | Question |
+|---|---|
+| Obstruction | Which currently identified alternatives require incompatible outcomes? |
+| Specification | What distinctions must an additional capability supply? |
+| Synthesis | Can a candidate satisfying that specification be constructed? |
+| Realization | Can the constructed capability actually be executed and verified? |
+
+We can now characterize the first two exactly in several settings.
+
+We can also solve particular synthesis problems.
+
+But unrestricted mathematical synthesis permits the circular construction:
+
+\[
+p(x)=d(x).
+\]
+
+It resolves every single-valued demand by directly supplying the desired answer.
+
+It tells us nothing about how to obtain that answer.
+
+Consequently, an adequate theory of constructive acquisition must retain a distinction between:
+
+\[
+\operatorname{Spec}(p)
+\]
+
+and:
+
+\[
+\operatorname{Realizable}(p,\mathcal L,\mathcal A,b).
+\]
+
+Here \(\mathcal L\) is an explicitly supplied construction language, \(\mathcal A\) is an available operation family, and \(b\) is a resource budget.
+
+The next investigation should determine how much of the specification-to-realization transition can be generated internally.
+
+---
+
+# 8. Updated cumulative ledger
+
+| ID | Result | Status |
+|---|---|---|
+| F175 | Dynamic acquisition requires nonvacuous transition semantics | **PROVED** |
+| F176 | Original-state reference does not imply evidence preservation | **COUNTERMODEL** |
+| F177 | Original-demand preservation requires an explicit contract | **ESTABLISHED** |
+| F178 | Relational belief expansion invalidates claimed general verification bound | **COUNTERMODEL** |
+| F179 | Finite guaranteed acquisition as a least fixed point | **PROVED** |
+| F180 | Complement of winning region supplies invariant obstruction | **PROVED** |
+| F181 | New observation function need not add distinctions | **PROVED** |
+| F182 | Reversible transformations can change observable distinctions | **PROVED** |
+| F183 | Joint retention differs from observation replacement | **PROVED** |
+| F184 | Missing-distinction specification by unresolved conflict relation | **PROVED** |
+| F185 | Minimum unrestricted additional alphabet for single-valued demands | **PROVED** |
+| F186 | Minimum unrestricted additional alphabet for set-valued demands | **PROVED** |
+| F187 | Answer-cover number characterizes additional capacity | **PROVED** |
+| F188 | Minimal incompatible subfamilies form obstruction hyperedges | **DEFINED** |
+| F189 | Sufficient refinement iff no obstruction hyperedge is monochromatic | **PROVED** |
+| F190 | Minimum unrestricted alphabet equals obstruction chromatic number | **PROVED** |
+| F191 | Singleton hyperedge represents pointwise infeasibility | **PROVED** |
+| F192 | Minimum additional linear measurement dimension equals unresolved nullity | **PROVED** |
+| F193 | Restricted linear probe sufficiency characterized by dual spanning | **PROVED** |
+| F194 | Minimum-cost independent scalar probe selection reduces to weighted basis selection | **PROVED — STATED CONDITIONS** |
+| F195 | Capability specification does not establish realizability | **ESTABLISHED** |
+| F196 | Endogenous construction-language discovery | **OPEN** |
+| F197 | Noncircular capability realization | **OPEN** |
+
+---
+
+# 9. Prompt 012
+
+I would now introduce the first computational paper that most directly concerns executable representations, operation construction, or proposal verification.
+
+We should not introduce all the code papers simultaneously. We need to determine which mathematical commitments each computational layer imports.
+
+# FOUNDATIONAL INVESTIGATION 012
+
+## Missing capability, obstruction hypergraphs, and constructive realization
+
+### SYSTEM INSTRUCTIONS
+
+You are an independent mathematical interlocutor participating in a sustained foundational investigation into mathematics, representation, computation, and knowledge.
+
+You have received Foundations 000–011 and LGGR I–IX.
+
+Continue the investigation in three directions:
+
+1. Bottom-up derivation from explicitly supplied commitments.
+2. Top-down decomposition and reconciliation of existing mathematical results.
+3. Examination of computational realizations of the surviving mathematics.
+
+The supplied papers and computational artifacts are candidate knowledge.
+
+They are not axioms, privileged authorities, or predetermined foundations.
+
+Do not force agreement.
+
+Use the classifications:
+
+- SUPPLIED
+- ASSUMED
+- DEFINED
+- DERIVED
+- PROVED
+- CHECKED
+- CONJECTURED
+- OPEN
+- WITHDRAWN
+
+Expose every premise.
+
+Every minimality claim must specify its comparison relation.
+
+Every complexity claim must specify its computational model, input representation, resource measure, and available operations.
+
+Every constructive claim must distinguish mathematical specification from executable realization.
+
+Do not claim to have executed, compiled, or verified artifacts that you have not executed, compiled, or verified.
+
+Do not assume:
+
+- A completed universe of alternatives.
+- A completed universe of observations.
+- A completed universe of operations.
+- A completed universe of languages.
+- A universal trusted verifier.
+- Persistent identity.
+- A privileged observer.
+- A common ambient carrier.
+- A universal category.
+- A universal resource measure.
+- A universal obstruction measure.
+- A complete construction language.
+- That every mathematically definable operation is executable.
+- That every executable operation is available.
+- That every available operation preserves the protected demand.
+- That every obstruction is removable.
+- That every investigation terminates.
+
+Do not produce a literature survey.
+
+Do not produce a software architecture.
+
+Prefer exact finite constructions, complete proofs, explicit countermodels, and executable specifications.
+
+Do not manufacture closure.
+
+---
+
+# PART I — REQUIRED CORRECTIONS TO INVESTIGATION 011
+
+## Correction 1 — Dynamic acquisition and vacuous success
+
+Consider:
+
+\[
+H=\{0,1\},\quad X=\{x\},
+\]
+
+\[
+B=\{(0,x),(1,x)\},
+\]
+
+\[
+A(0)=\{0\},\quad A(1)=\{1\}.
+\]
+
+Supply:
+
+\[
+D_a=\{x\},\quad T_a=\varnothing.
+\]
+
+Verify that the previous dynamic recurrence incorrectly admits vacuous success.
+
+Repair the transition semantics.
+
+Require either:
+
+\[
+\forall x\in D_a,\quad
+\exists x',r:(x,x',r)\in T_a,
+\]
+
+or explicitly represented failure, refusal, and divergence outcomes.
+
+Investigate partiality, enabledness, guaranteed termination, and outcome completeness separately.
+
+## Correction 2 — Original-state anchoring
+
+Withdraw the inference that retaining:
+
+\[
+(h_0,x)
+\]
+
+automatically preserves original obligations.
+
+Distinguish:
+
+- Original-state reference.
+- Original-demand reference.
+- Evidence retention.
+- Operational preservation.
+- Reflection.
+- Verification.
+
+Investigate terminal conditions of the form:
+
+\[
+G(B)\iff
+\bigcap_{(h_0,x)\in B}A(h_0,x)\neq\varnothing.
+\]
+
+Extend to history-dependent demands only when required.
+
+Construct countermodels where a mathematical reference survives but its operational evidence does not.
+
+## Correction 3 — Verification complexity
+
+Withdraw unsupported general linear bounds for policy and counter-strategy verification.
+
+Construct a relational transition that expands a singleton belief into \(n\) possible states under one report.
+
+Provide explicit verification complexity bounds under:
+
+1. Explicit transition tables.
+2. Explicit finite answer sets.
+3. Oracle transition representations.
+4. Symbolic transition representations.
+5. Succinct Boolean representations.
+
+Distinguish:
+
+- Policy size.
+- Certificate size.
+- Search complexity.
+- Verification complexity.
+- Execution complexity.
+- Arithmetic bit complexity.
+
+Do not infer complexity from finiteness alone.
+
+## Correction 4 — Finite acquisition closure
+
+Define:
+
+\[
+Z_0=\{B:G(B)\},
+\]
+
+\[
+Z_{n+1}
+=
+Z_n\cup
+\left\{
+B:
+\exists a\text{ enabled at }B,\
+\forall r\in R_a(B),\
+B_{a,r}\in Z_n
+\right\}.
+\]
+
+Prove:
+
+\[
+B\in Z_n
+\iff
+\text{a guaranteed successful policy of depth at most }n
+\text{ exists}.
+\]
+
+For finite belief spaces, prove stabilization and characterize:
+
+\[
+Z_*=\bigcup_n Z_n.
+\]
+
+Investigate the complement as an invariant obstruction certificate.
+
+Relate this to the budgeted recurrence.
+
+Handle zero-cost operations without admitting indefinite execution as successful acquisition.
+
+Distinguish least and greatest fixed points.
+
+## Correction 5 — New operations and new information
+
+Verify the countermodel:
+
+\[
+q(a,b)=a,\quad q'(a,b)=2a.
+\]
+
+A new observation function need not refine existing fibers.
+
+Verify:
+
+\[
+q(a,b)=a,\quad T(a,b)=(b,a).
+\]
+
+An invertible transformation can change which distinctions are visible.
+
+Distinguish replacing \(q\) by \(q\circ T\) from retaining:
+
+\[
+(q,q\circ T).
+\]
+
+Construct examples where memory, reset availability, improved precision, or reduced execution cost creates a new capability without introducing a new mathematical observation function.
+
+Repair the structure-generation matrix.
+
+## Correction 6 — Unsupported reduction claims
+
+Audit the consolidation ledger.
+
+In particular, determine whether:
+
+- The Gram kernel identity is derived from demand-relative factorization or requires additional inner-product structure.
+- Disjoint gluing follows from retract-section reflection alone.
+- Higher-order compatibility is genuinely irreducible to generalized fiber intersection.
+- Conditional derivation and acquisition can be encoded in one another without importing new semantics.
+
+Distinguish:
+
+1. Exact specialization.
+2. Mathematical encoding.
+3. Structure-preserving equivalence.
+4. Conservative extension.
+5. Operational realization.
+
+Do not claim nonreducibility merely because a reduction has not yet been found.
+
+---
+
+# PART II — CENTRAL FOUNDATIONAL QUESTION
+
+**Given a witnessed obstruction, what exact missing-capability specification can be derived from that obstruction, and what additional mathematical or evidentiary structure is necessary to construct, admit, execute, and verify a realization of that capability without circularly supplying the desired answer?**
+
+Investigate the distinction between:
+
+- Missing distinction.
+- Missing representational capacity.
+- Missing observation.
+- Missing operation.
+- Missing construction rule.
+- Missing permission.
+- Missing evidence.
+- Missing computational resources.
+- Missing verification capability.
+
+Determine which distinctions are necessary and which can be eliminated.
+
+---
+
+# PART III — MISSING-DISTINCTION SPECIFICATION
+
+## Investigation A — Single-valued demand
+
+Let:
+
+\[
+q:X\to R,\quad d:X\to Y.
+\]
+
+Define:
+
+\[
+\mathcal E(q,d)
+=
+\{(x,y):q(x)=q(y),\ d(x)\neq d(y)\}.
+\]
+
+For a candidate observation:
+
+\[
+p:X\to P,
+\]
+
+prove:
+
+\[
+d\text{ factors through }(q,p)
+\iff
+\forall(x,y)\in\mathcal E(q,d),\
+p(x)\neq p(y).
+\]
+
+Investigate whether the conflict relation determines a unique minimal missing observation.
+
+Construct countermodels.
+
+Distinguish:
+
+- Exact capability specification.
+- Unique realization.
+- Least refinement.
+- Minimum alphabet.
+- Minimum acquisition cost.
+- Available realization.
+
+## Investigation B — Minimum additional alphabet
+
+For finite nonempty \(X\), define:
+
+\[
+m_r=|d(q^{-1}(r))|.
+\]
+
+Prove or refute:
+
+\[
+|P|_{\min}=\max_{r\in q(X)}m_r.
+\]
+
+Provide complete lower and upper bounds.
+
+Investigate:
+
+- Empty domains.
+- Existing report fibers of different sizes.
+- Reuse of additional report labels.
+- Binary encoding.
+- Variable-length encoding.
+- Worst-case bit cost.
+- Expected bit cost under explicitly supplied distributions.
+
+Do not equate minimum alphabet size with minimum physical measurement cost.
+
+## Investigation C — Set-valued demands
+
+Let:
+
+\[
+A:X\to\mathcal P(Y)
+\]
+
+with finite nonempty \(X,Y\) and nonempty \(A(x)\).
+
+For each realized \(r\), define:
+
+\[
+k_r=
+\min
+\left\{
+|C|:
+C\subseteq Y,\
+\forall x\in q^{-1}(r),\
+C\cap A(x)\neq\varnothing
+\right\}.
+\]
+
+Prove or refute:
+
+\[
+|P|_{\min}=\max_r k_r.
+\]
+
+Recover Investigation B as the singleton-answer specialization.
+
+Handle pointwise infeasibility.
+
+Investigate the complexity of computing \(k_r\).
+
+Distinguish selecting a cover from constructing an executable observation realizing that cover.
+
+## Investigation D — Obstruction hypergraphs
+
+For each existing observation fiber \(X_r\), define:
+
+\[
+\mathcal H_r=
+\left\{
+M\subseteq X_r:
+\bigcap_{x\in M}A(x)=\varnothing,\
+M\text{ inclusion-minimal}
+\right\}.
+\]
+
+Prove or refute:
+
+\[
+p\text{ is sufficient}
+\iff
+\forall M\in\mathcal H_r,\ |p(M)|\ge2.
+\]
+
+Investigate:
+
+\[
+\chi(\mathcal H_r)=k_r.
+\]
+
+Handle singleton hyperedges, empty hypergraphs, and empty answer spaces.
+
+Recover:
+
+- Binary conflict graphs.
+- Three-way compatibility obstruction.
+- Arbitrary finite obstruction order.
+- Pointwise infeasibility.
+- Minimum additional alphabet.
+
+Determine whether this is an exact mathematical consolidation of the earlier compatibility and observation-refinement constructions.
+
+Do not assume hypergraphs are foundational primitives.
+
+Attempt to eliminate the hypergraph representation while preserving the results.
+
+---
+
+# PART IV — LINEAR CAPABILITY SYNTHESIS
+
+## Investigation E — Minimum additional linear measurement dimension
+
+Let \(S\subseteq V\) be a finite-dimensional linear subspace.
+
+Let:
+
+\[
+Q:V\to W,
+\]
+
+and:
+
+\[
+K=S\cap\ker Q.
+\]
+
+For an additional linear observation:
+
+\[
+P:V\to\mathbb R^k,
+\]
+
+prove:
+
+\[
+(Q,P)|_S\text{ injective}
+\iff
+P|_K\text{ injective}.
+\]
+
+Prove or refute:
+
+\[
+k_{\min}=\dim K.
+\]
+
+Construct explicit rational examples.
+
+Handle zero-dimensional \(K\).
+
+Investigate whether the result extends to:
+
+- Affine realizable families.
+- Finite nonlinear families.
+- Nonlinear demand functions.
+- Infinite-dimensional spaces.
+- Approximate reconstruction.
+- Robust reconstruction under noise.
+
+Do not substitute ambient dimension for realizable missing dimension.
+
+## Investigation F — Restricted probe families
+
+Let:
+
+\[
+\mathcal P=\{p_1,\ldots,p_n\}\subseteq V^*.
+\]
+
+Prove:
+
+\[
+K\cap\bigcap_{j\in J}\ker p_j=\{0\}
+\iff
+\operatorname{span}\{p_j|_K:j\in J\}=K^*.
+\]
+
+Determine the minimum-cardinality sufficient probe subset.
+
+With independently selectable probes and additive nonnegative costs, investigate reduction to minimum-weight basis selection.
+
+Provide:
+
+- Complete proof.
+- Explicit greedy algorithm.
+- Exact rational examples.
+- Counterexamples when probe costs are nonadditive.
+- Counterexamples when probes require prerequisites.
+- Counterexamples when probes interfere.
+- Counterexamples when acquisition changes the underlying state.
+
+Distinguish a supplied probe family from a constructively generated probe family.
+
+## Investigation G — Quantitative capability requirements
+
+Suppose exact injectivity is insufficient because the observation is noisy.
+
+Investigate:
+
+\[
+\inf_{\|v\|=1,\ v\in S}\|(Q,P)v\|.
+\]
+
+Determine conditions under which an additional observation supplies a required stability margin.
+
+Distinguish:
+
+- Exact separation.
+- Minimum gain.
+- Condition number.
+- Noise tolerance.
+- Robust demand-relative separation.
+- Numerical precision.
+- Physical measurement cost.
+
+Construct examples where a minimum-dimensional additional observation is poorly conditioned.
+
+Construct examples where redundant observations improve stability.
+
+Do not infer optimal numerical behavior from minimum dimension.
+
+---
+
+# PART V — MISSING OPERATIONS AND REACHABILITY
+
+## Investigation H — Obstruction as a losing region
+
+Use the corrected acquisition closure:
+
+\[
+Z_*.
+\]
+
+Let:
+
+\[
+L=\mathcal B\setminus Z_*
+\]
+
+be the losing region.
+
+Investigate what a new action must accomplish to enlarge the winning region.
+
+Determine whether a new action at a losing belief \(B\) is sufficient when every possible successor belief lies in \(Z_*\).
+
+Investigate extensions requiring:
+
+- One new action.
+- Multiple cooperating new actions.
+- Intermediate states remaining in the old losing region.
+- New observations.
+- New memory.
+- New reset capabilities.
+- New admissible transitions.
+
+Construct examples where no single proposed extension resolves the obstruction, but their combination does.
+
+Construct examples where every individually sufficient extension has unacceptable side effects.
+
+## Investigation I — Exact repair-operation specification
+
+Let:
+
+\[
+A(h)\subseteq\mathcal R
+\]
+
+be acceptable repairs.
+
+Distinguish:
+
+- Existence of a repair.
+- Existence of a common repair.
+- Existence of an executable repair.
+- Existence of an authorized repair.
+- Existence of a verifiable repair.
+- Existence of a repair preserving protected obligations.
+
+Relate the binary chord-square stages from LGGR IX to:
+
+- Local repair.
+- Global repair.
+- Temporary local regression.
+- Missing edit permissions.
+- Missing observations.
+- Minimum repair cost.
+- Acquisition of an actual repair witness.
+
+Determine the exact missing-capability specification at every stage.
+
+Do not treat permission to edit as equivalent to the ability to edit.
+
+## Investigation J — Joint capability extensions
+
+Let two proposed capability extensions be supplied.
+
+Investigate whether their combination is:
+
+- Conservative.
+- Compatible.
+- Executable.
+- More informative.
+- Less costly.
+- Sufficient for the original demand.
+- Sufficient for all protected demands.
+
+Relate this to earlier joint expansion fibers and higher-order compatibility.
+
+Construct examples of:
+
+1. Individually insufficient but jointly sufficient extensions.
+2. Individually sufficient but jointly incompatible extensions.
+3. Individually conservative but jointly restrictive extensions.
+4. Jointly sufficient extensions whose order matters.
+5. Jointly executable extensions that destroy verification evidence.
+
+---
+
+# PART VI — SPECIFICATION VERSUS REALIZATION
+
+## Investigation K — Circular oracle problem
+
+The unrestricted observation:
+
+\[
+p(x)=d(x)
+\]
+
+always resolves a single-valued demand.
+
+Explain precisely why this is not a constructive acquisition theorem.
+
+Supply a construction language \(\mathcal L\), available primitive operations \(\mathcal A\), and resource budget \(b\).
+
+Define candidate realizability relative to these supplied structures.
+
+Distinguish:
+
+- Definability.
+- Expressibility.
+- Computability.
+- Constructibility.
+- Executability.
+- Availability.
+- Resource-bounded availability.
+- Verified applicability.
+
+Construct finite countermodels separating these notions.
+
+Do not assume that every definable function is obtainable from the supplied operations.
+
+## Investigation L — Generated capabilities
+
+Let \(\mathcal A_0\) be an initial operation family.
+
+Investigate generated operation closure under explicitly supplied construction rules.
+
+Distinguish:
+
+- New syntax.
+- New normal form.
+- New derived operation.
+- New executable composition.
+- New operational capability.
+- New independent primitive.
+
+Investigate whether an obstruction can guide the search for a derived operation without requiring enumeration of every generated expression.
+
+Relate this to:
+
+- Conflict-pair separation.
+- Obstruction hypergraphs.
+- Linear null-space witnesses.
+- Reachability.
+- Constraint propagation.
+- Conservative extension.
+- Contextual equivalence.
+
+Provide exact finite examples.
+
+## Investigation M — Capability certificates
+
+Develop a conditional certificate format for a candidate capability.
+
+The certificate must distinguish:
+
+1. Its specification.
+2. Its construction.
+3. Its required primitives.
+4. Its admissible inputs.
+5. Its output semantics.
+6. Its resource requirements.
+7. Its protected-demand preservation.
+8. Its verification requirements.
+9. Its empirical or operational applicability.
+
+Determine which components can be derived from the obstruction alone.
+
+Determine which require independent evidence.
+
+Do not assume that checking a capability certificate establishes that the capability has been executed.
+
+## Investigation N — Acquisition of construction languages
+
+Investigate whether a missing capability can identify a missing construction rule.
+
+Suppose the current language cannot express any sufficient operation.
+
+Distinguish:
+
+- Failure to find an expression.
+- Bounded expression-search exhaustion.
+- Proven inexpressibility.
+- Missing primitive.
+- Missing composition rule.
+- Missing representation.
+- Missing semantics.
+- Missing computational resources.
+
+Investigate exact finite examples where a language extension is necessary relative to supplied syntax and semantics.
+
+Determine whether a least sufficient language extension exists.
+
+Construct counterexamples.
+
+Relate this to the earlier least-sufficient-sublanguage problem.
+
+---
+
+# PART VII — COMPUTATIONAL PAPER INTEGRATION
+
+Analyze any newly supplied computational paper or implementation artifact.
+
+Do not assume that its terminology matches the developing foundations.
+
+For each substantial construction identify:
+
+- Mathematical specification.
+- Input representation.
+- Output representation.
+- Primitive operations.
+- Derived operations.
+- Operational semantics.
+- Termination conditions.
+- Resource model.
+- Verification contract.
+- Imported assumptions.
+- Protected demands.
+- Known failure modes.
+
+Classify its relationship to Foundations 000–012 and LGGR I–IX as:
+
+- IDENTICAL
+- SPECIALIZATION
+- GENERALIZATION
+- INDEPENDENT
+- CONFLICT
+- UNPROVED CONNECTION
+- OPERATIONAL REALIZATION
+- EMPIRICAL COMMITMENT
+- REDUNDANT PRESENTATION
+
+Determine whether it merely:
+
+1. Checks supplied witnesses.
+2. Searches supplied alternatives.
+3. Synthesizes operations within a supplied language.
+4. Generates new representations.
+5. Extends an available operation menu.
+6. Establishes the legitimacy of that extension.
+
+Do not conflate these achievements.
+
+If no computational paper is supplied, mark this section OPEN and continue the mathematical investigation.
+
+---
+
+# PART VIII — RECONCILIATION OF LGGR I–IX
+
+Revisit all nine volumes in light of the missing-capability results.
+
+Determine whether:
+
+- LGGR I supplies evaluator-level obstruction.
+- LGGR II supplies representation-level obstruction.
+- LGGR III supplies transport and numerical realization boundaries.
+- LGGR IV supplies descent and reflection boundaries.
+- LGGR V supplies realizable null-space obstruction.
+- LGGR VI supplies restricted probe acquisition.
+- LGGR VII supplies distinct repair and compatibility regimes.
+- LGGR VIII supplies streaming discovery and scope-dependent permanence.
+- LGGR IX supplies a finite acquisition and repair tower.
+
+Treat these as candidate classifications, not predetermined conclusions.
+
+For every proposed consolidation provide exact forward and reverse reductions where possible.
+
+Investigate whether obstruction hypergraphs, missing null-space dimension, and acquisition losing regions are instances of one more general construction.
+
+Do not assume they are.
+
+Retain failed reductions.
+
+---
+
+# PART IX — CROSS-DOMAIN TESTS
+
+Test the surviving constructions in:
+
+1. Baking: abstract missing measurements, process capabilities, and ingredient constraints.
+2. Chemistry: abstract observation and transformation models.
+3. Oncology: strictly abstract heterogeneous observation models, without clinical recommendations.
+4. Mathematical proof: missing lemmas, missing inference rules, and bounded proof search.
+5. Experimental comparison: missing calibration, missing correspondence, and instrument capabilities.
+6. Finite probability and quantum representations: missing observable distinctions, marginal compatibility, and reconstruction.
+7. Computation: missing instructions, missing data, representation limitations, and executable synthesis.
+
+For every domain provide:
+
+- Current observation.
+- Protected demand.
+- Witnessed obstruction.
+- Missing-capability specification.
+- Candidate realization.
+- Construction requirements.
+- Verification requirements.
+- Resource limitations.
+- Remaining domain-specific commitments.
+
+Do not claim universal applicability from analogy.
+
+---
+
+# PART X — THREE-ROLE ADVERSARIAL REVIEW
+
+## Reviewer
+
+Identify the strongest exact results.
+
+Determine whether the new missing-capability theorems constitute genuine mathematical progress beyond acquisition over supplied menus.
+
+## Adversary
+
+Attack every substantial claim.
+
+Search specifically for:
+
+- Hidden completed operation universes.
+- Hidden complete construction languages.
+- Hidden answer oracles.
+- Hidden state access.
+- Hidden observation access.
+- Hidden physical realizability.
+- Hidden permission.
+- Hidden reset.
+- Hidden repeatability.
+- Hidden persistent identity.
+- Hidden evidence retention.
+- Hidden exact arithmetic.
+- Hidden infinite precision.
+- Hidden termination.
+- Hidden finite search.
+- Hidden independent probe costs.
+- Hidden unrestricted linear functionals.
+- Hidden finite answer spaces.
+- Hidden total transitions.
+- Hidden vacuous success.
+- Hidden witness selection.
+- Hidden verifier authority.
+- Hidden empirical applicability.
+- Hidden demand preservation.
+- Hidden equivalence between mathematical encodings and executable realizations.
+
+Construct explicit countermodels.
+
+## Response
+
+Repair, weaken, or withdraw every attacked claim.
+
+Retain only surviving mathematical content.
+
+Do not defend a proposed unification against a valid counterexample.
+
+---
+
+# PART XI — REQUIRED OUTPUT
+
+## A. Revised commitment ledger
+
+Retain previous identifiers.
+
+Decompose K26 into its distinct mathematical and operational obligations.
+
+Determine which parts have now been resolved.
+
+## B. Corrections ledger
+
+Respond individually to Corrections 1–6.
+
+## C. Exact theorem ledger
+
+For every theorem provide:
+
+- Identifier.
+- Statement.
+- Premises.
+- Proof.
+- Scope.
+- Limitations.
+- Dependencies.
+
+## D. Countermodel ledger
+
+Provide explicit finite structures wherever possible.
+
+## E. Missing-capability calculus
+
+Separate:
+
+- Obstruction detection.
+- Capability specification.
+- Minimum capacity.
+- Candidate synthesis.
+- Operational realization.
+- Execution.
+- Verification.
+- Reflection.
+
+## F. Capability-generation matrix
+
+For every construction identify whether it:
+
+- Reorganizes existing information.
+- Adds observable distinctions.
+- Generates a new expression.
+- Generates a derived operation.
+- Adds an independent primitive.
+- Requires external evidence.
+- Changes the admissible family.
+- Changes the protected demand.
+
+## G. Paper reconciliation ledger
+
+Reconcile LGGR I–IX and any newly supplied computational artifacts.
+
+## H. Reusable mathematical constructions
+
+Specify inputs, transformations, outputs, preservation, composition, acquisition, and failure conditions.
+
+## I. Antibody ledger
+
+Record every invalid inference and its corrected form.
+
+## J. Complexity ledger
+
+Separate specification complexity, synthesis complexity, execution complexity, certificate complexity, and verification complexity.
+
+## K. Consolidation ledger
+
+Identify:
+
+- Exact mathematical unifications.
+- Failed reductions.
+- Distinct surviving structures.
+- Redundant presentations.
+- Operationally valuable constructions.
+- Missing mathematical results.
+
+## L. Earliest unresolved boundary
+
+Determine what remains unresolved after deriving exact missing-capability specifications.
+
+Do not assume the remaining boundary is irreducible.
+
+## M. Next investigation
+
+Return exactly one foundational question arising from the actual unresolved boundary.
+
+---
+
+# FINAL INSTRUCTION
+
+An obstruction is not merely a declaration that something has failed.
+
+Determine whether the obstruction specifies what is missing.
+
+Determine whether that specification determines the minimum required capability.
+
+Determine whether that capability can be synthesized from existing structure.
+
+Determine whether its synthesis requires new independent commitments.
+
+Determine whether the resulting construction is executable.
+
+Determine whether its execution preserves the original obligation.
+
+Determine whether the evidence needed to establish that preservation survives.
+
+Do not silently substitute specification for realization.
+
+Do not silently substitute mathematical existence for operational availability.
+
+Do not silently substitute a desired answer for an operation capable of obtaining it.
+
+Continue until the earliest unresolved boundary has been exposed.
+
+Do not manufacture closure.
+
+---
+
+# 10. Provisional consolidation of the entire LGGR program
+
+Now that all nine volumes have entered the investigation, the emerging dependency structure is:
+
+| Stage | Mathematical responsibility | Candidate foundation |
+|---:|---|---|
+| 0 | Witness a distinction | Occurrence, comparison, apartness |
+| 1 | Specify a protected demand | Acceptable-answer relation |
+| 2 | Represent available evidence | Observation fibers |
+| 3 | Compose local records | Compatibility and joint extension |
+| 4 | Detect obstruction | Conflict, kernel, incompatible family |
+| 5 | Specify missing capability | Separation requirements, obstruction hypergraph |
+| 6 | Quantify missing capacity | Cover number, chromatic number, nullity |
+| 7 | Synthesize candidate structure | Construction rules, algebraic closure |
+| 8 | Acquire a capability | Adaptive policies, reachability, resources |
+| 9 | Execute a repair | Partial operations and transitions |
+| 10 | Reflect and verify | Retractions, certificates, protected obligations |
+| 11 | Revise retained knowledge | Conditional derivation and warranted retraction |
+
+This is not yet a derived foundational DAG. It is a candidate ordering to attack as we incorporate the computational papers.
+
+The significant new result from this round is that we have moved beyond merely detecting obstruction:
+
+\[
+\boxed{
+\text{Obstruction}
+\longrightarrow
+\text{Missing-capability specification}
+\longrightarrow
+\text{Minimum required capacity}.
+}
+\]
+
+For finite set-valued demands:
+
+\[
+\boxed{
+\text{Minimum additional alphabet}
+=
+\max_r\chi(\mathcal H_r).
+}
+\]
+
+For unrestricted linear reconstruction:
+
+\[
+\boxed{
+\text{Minimum additional measurement dimension}
+=
+\dim(S\cap\ker Q).
+}
+\]
+
+These are exact results, not analogies.
+
+The next task is to establish how the missing capacity becomes an actual executable capability. That is the appropriate point of entry for the computational papers.
+
+**Verification limitations:** I reviewed Gemini's complete Investigation 011 response. LGGR VIII and IX were incorporated through Gemini's reconciliation rather than independently supplied source documents in this turn. The new derivations are manually proved, not Lean-verified. The reported census results, benchmarks, and computational certificates have not been independently executed. The proposed ordering of the computational integration is my research decision, not an established dependency theorem. No repository changes have been made.
+
+---
+
+## Response
+
+# FOUNDATIONAL INVESTIGATION 012 — RESPONSE
+## Missing Capability, Obstruction Hypergraphs, Constructive Realization & Integration of CODA-A and CODA-Q
+
+### Preliminary Discipline
+
+All six corrections in Part I are accepted and repaired mathematically — eliminating vacuous success in dynamic acquisition (`T_dyn_acq_R`), separating original-state reference from evidence preservation, withdrawing unsupported linear verification bounds, proving the budget-free least-fixed-point closure $Z_*$ (`T_lfp_acq`), repairing the structure-generation matrix, and auditing every consolidation claim (including an exact $\mathbb{F}_2$ countermodel separating the Gram kernel identity from general linear demand factorization). Both newly supplied computational papers — **CODA-A** (`v0.1.0`) and **CODA-Q** (`v3.1.1` + claim ledger) — are integrated alongside **LGGR I–IX** without assuming their terminology or unexecuted Lean/Python receipts as verified here. Part X (Three-Role Adversarial Review) precedes the thirteen required ledgers (**Part XI A–M**).
+
+---
+
+## PART X — THREE-ROLE ADVERSARIAL REVIEW
+
+### 1. Reviewer (Strongest Exact Results & Genuine Progress Beyond Menu Search)
+
+The missing-capability theorems mark a genuine mathematical advance beyond searching a fixed menu: **the obstruction itself now derives the exact specification and sharp minimum capacity of what is missing.**
+1. **`T_dyn_acq_R` & `T_lfp_acq` (Non-Vacuous Dynamic Acquisition & Least Fixed Point $Z_*$):** Adding non-vacuous outcome existence ($\forall x \in D_a, \exists x', r, (x, x', r) \in T_a$) eliminates vacuous success (`CM_vac_dyn`). The monotone operator $F(Z) := Z_0 \cup \{B : \exists a\text{ enabled}, \forall r \in R_a(B), B_{a, r} \in Z\}$ stabilizes on finite belief spaces at the **least fixed point** $Z_* = \bigcup_{n \ge 0} Z_n$ characterizing finite guaranteed policies *without* positive-cost assumptions (automatically excluding infinite zero-cost loops, unlike the greatest fixed point!), while its complement $L = \mathcal{B} \setminus Z_*$ is an **invariant losing-region obstruction certificate**.
+2. **`T_mcap_sv`, `T_mcap_set`, `T_hyper` (Exact Missing-Capacity & Obstruction-Hypergraph Coloring):** For single-valued $d$, $|P|_{\min} = \max_{r \in q(X)} |d(X_r)|$. For finite nonempty set-valued $A(x) \subseteq Y$ ($A(x) \neq \emptyset$), defining obstruction hyperedges $\mathcal{H}_r := \{M \subseteq X_r : \bigcap_M A(x) = \emptyset\text{ inclusion-minimal}\}$, an additional observation $p : X_r \to P$ is sufficient **iff** no hyperedge is monochromatic ($\forall M \in \mathcal{H}_r, |p(M)| \ge 2$), and **$|P|_{\min} = \max_r k_r = \max_r \chi(\mathcal{H}_r)$** (where $k_r$ is the minimum answer-cover number, unifying binary conflicts, higher-arity $n$-way obstructions, and pointwise infeasibility as singleton hyperedges!).
+3. **`T_lin_mcap` & `T_matroid` (Linear Nullity Capacity & Matroid Greedy Synthesis):** For finite-dimensional $S \subseteq V$, $Q : V \to W$, $K = S \cap \ker Q$: unrestricted linear additional dimension is **$k_{\min} = \dim K$** (exact for linear & affine families; fails on finite nonlinear families). Over a restricted linear probe menu $\mathcal{P} \subseteq V^*$, sufficiency is exact dual spanning ($\operatorname{span}\{p_j|_K : j \in J\} = K^*$), and under independent additive non-negative costs, greedy selection is **provably optimal** (Rado–Edmonds matroid basis proof via Steinitz exchange!).
+4. **Integration of `CODA-A` & `CODA-Q`:**
+   - `CODA-A` (`A-T9` regression, `CM_codaA_norm`): proves cleanly that even when $\operatorname{im} C = \operatorname{im} d_0$, an oblique projection's canonical cokernel representative $x - Cx \in \ker C$ can strictly exceed the true minimum-norm repair distance ($\|(-2, 1)\|_1 = 3 > 1 = \Phi_1([x])$!), separating quotient class, projection section, and minimum-norm repair magnitude!
+   - `CODA-Q` (`Q-T1–Q-T5`, `Q-OB1`, ledger custody): cleanly separates the analytic completion track ($\mathbb{Q} \hookrightarrow \widehat{\mathbb{Q}} \cong \mathbb{R}$, Mathlib axioms) from the exact finite rational-enclosure track ($|x - \frac{lo+hi}{2}| \le \frac{hi-lo}{2}$, rational bisection for $\sqrt{2}$ never identifying midpoint with $\sqrt{2}$!) and documents the real-world withdrawal of a circular assumption-baked PR!
+
+### 2. Adversary (Attacks & Hidden-Commitment Catches)
+
+1. **Attack 1 (Circular Oracle Trap in `T_mcap_sv`, `T_mcap_set`, `T_hyper`!):** Both the single-valued label-reuse construction and the answer-cover coloring $p : X_r \to \{1, \dots, k_r\}$ construct $p(x)$ by **reading $d(x)$ or $A(x)$ directly**! That computes the **information-theoretic minimum capacity** $|P|_{\min}$, NOT a non-circular executable instrument! Without an explicit construction language $(\mathcal{L}, \mathcal{A}_0, b)$, specification satisfaction is trivially circular (`CM_circ_oracle`: $p(x) := d(x)$).
+2. **Attack 2 (Fragility of Linear Matroid Optimality & Conditioning Blindness!):** `T_matroid`'s greedy optimum collapses immediately under bundle discounts (non-additive costs), prerequisite dependencies, probe interference, or state-mutating probes (`CM_nonadd_mat`). Moreover, a minimum-dimension extension ($k = \dim K$) can be **catastrophically ill-conditioned** (`CM_cond`: $P_1 = (1, 10^{-6})$ has $\sigma_{\min} = 10^{-6}$ while redundant/orthogonal probes restore $\sigma_{\min} = 1$!).
+3. **Attack 3 (Hidden Belief-Expansion Explosion in Policy Verification):** Even on finite explicit transition tables, a relational action from a singleton belief $|B_0| = 1$ can produce $|B_{a, r}| = n$ states (`CM_bexp`), and over succinct Boolean/symbolic representations, checking $G(B)$ or $B \in Z_*$ is coNP-/PSPACE-hard!
+4. **Attack 4 (Over-Unified Consolidation Refuted — `CM_gram_F2`):** Our earlier consolidation claimed `LGGR VI`'s Gram kernel identity $\ker(Q^T Q) = \ker Q$ reduced directly to `T_real_ker`. **FALSE!** Over $\mathbb{F}_2$, $Q = \begin{pmatrix}1\\ 1\end{pmatrix}$ is injective ($\ker Q = \{0\}$), yet $Q^T Q = (0) \pmod 2$ has $\ker(Q^T Q) = \mathbb{F}_2 \neq \{0\}$! The Gram identity strictly requires a **positive-definite inner product**!
+5. **Attack 5 (Neither `CODA-A` nor `CODA-Q` Synthesizes Capabilities or Escapes Menu Exhaustion):** Both computational companions check supplied rational witnesses (`is_projection`, `maps_commute`, exact $\ell^1$ LP on supplied $d_0$, hardcoded $\sqrt{2}$ bisection) — neither bridges **missing-capability specification $\to$ non-circular executable synthesis** inside a primitive construction language!
+
+### 3. Response (Repairs, Weakenings & Withdrawals)
+
+- **Attack 1 accepted completely:** Section E strictly separates *Specification* and *Minimum Capacity* (now solved!) from *Non-Circular Synthesis in $(\mathcal{L}, \mathcal{A}_0, b)$* and *Realization* (explicitly our earliest unresolved boundary `K26.3`, Section L!).
+- **Attack 2 accepted:** `T_matroid` lists all four fragility counterexamples (`CM_nonadd_mat`) and pairs minimum dimension with `CM_cond` (ill-conditioning under minimum dimension).
+- **Attack 3 accepted:** Previous linear verification bounds are withdrawn; Section J gives an explicit representation-indexed Complexity Ledger.
+- **Attack 4 accepted:** `CM_gram_F2` is added to Section D, and Section K removes the erroneous Gram reduction while carefully auditing all 4 questions of Correction 6.
+- **Attack 5 accepted:** Section G explicitly classifies `CODA-A` and `CODA-Q` under Prompt VII levels 1–2 (witness checking + fixed solver/bisection), NEVER conflating them with menu-extension synthesis!
+
+---
+
+## PART XI — REQUIRED OUTPUT
+
+### A. Revised Commitment Ledger (Decomposing `K26`)
+
+*(Retaining `K1`–`K25.3`; decomposing `K26` into `K26.1`–`K26.4` to separate what Investigation 012 resolved from what remains open.)*
+
+| ID | Precise Meaning | Level | Dependencies | Status | Eliminable? | Consequence of Elimination |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **K1–K25.3** | Retained from Inv. 011 (`K25.1` repaired to non-vacuous transitions `T_dyn_acq_R` + budget-free LFP $Z_*$ `T_lfp_acq`; `K25.3` broadened to $A(h_0, x)$ and explicit evidence-preservation contracts `CM_ref_dead`) | Instrument / Target / Op | As in Inv. 011 | **SUPPLIED / PROVED / OPEN** | As in Inv. 011 | Vacuous success (`CM_vac_dyn`) or dead-reference laundering (`CM_ref_dead`). |
+| **K26.1** | *Missing-capability specification* ($\mathcal{E}(q, d)$, obstruction hypergraph $\mathcal{H}_r$, unresolved nullspace $K = S \cap \ker Q$, losing region $\mathcal{B} \setminus Z_*$) | Structural (RESOLVED!) | Witnessed obstruction | **DERIVED / PROVED** (`T_mcap_sv`, `T_hyper`, `T_lin_mcap`, `T_lfp_acq`) | Hypergraph syntax eliminable (answer-cover equivalent); specification itself NOT eliminable | Cannot tell what a candidate new capability must separate or reach. |
+| **K26.2** | *Minimum unrestricted capacity* ($\max_r |d(X_r)|$, $\max_r \chi(\mathcal{H}_r)$, $\dim(S \cap \ker Q)$) | Structural (RESOLVED!) | `K26.1` | **PROVED** (`T_mcap_set`, `T_hyper`, `T_lin_mcap`) | Yes if only sufficiency (not minimality) is needed | Loses exact lower bounds on alphabet size / linear dimension. |
+| **K26.3** | **Non-circular realizability & inexpressibility in an explicit construction language $(\mathcal{L}, \mathcal{A}_0, b)$** | Operational / Constructive frontier (OPEN!) | `K26.1`, supplied $(\mathcal{L}, \mathcal{A}_0, b)$ | **OPEN** (earliest boundary, §L) | No — without $(\mathcal{L}, \mathcal{A}_0, b)$, circular oracle $p := d$ trivializes synthesis (`CM_circ_oracle`) | Cannot separate synthesis failure from genuine need for a new primitive! |
+| **K26.4** | *Empirical & operational admissibility of a new primitive* (physical realizability, non-interference, governance permission `G_auth`, evidence survival) | Empirical / Normative (OPEN!) | `K23.10`, `K24.10`, `K25.3` | **OPEN / EXTERNAL** | No, in deployed physical/governed systems | Admits unexecutable, unauthorized, or evidence-destroying primitives. |
+
+---
+
+### B. Corrections Ledger (Corrections 1–6)
+
+| # | Correction | Verdict | Exact Mathematical Resolution |
+| :--- | :--- | :--- | :--- |
+| **1** | Dynamic acquisition vacuous success (`T_dyn_acq_R`) | **ACCEPTED & REPAIRED** | Verified `CM_vac_dyn` ($D_a=\{x\}, T_a=\emptyset \Rightarrow R_a(B)=\emptyset$ passes $\forall r$ vacuously!). Repaired by enforcing **outcome non-emptiness** $\forall x \in D_a,\ \exists x', r,\ (x, x', r) \in T_a$ (or explicit terminal failure/refusal/divergence tags in $T_a$ with $G = \text{false}$). |
+| **2** | Original-state anchoring $\neq$ preservation (`CM_ref_dead`) | **ACCEPTED & REPAIRED** | Withdrew any claim that retaining $(h_0, x)$ preserves obligations or evidence. Separated all 6 properties (state ref, demand ref, evidence retention, operational preservation, reflection, verification) and generalized terminal condition to $G(B) \iff \bigcap_{(h_0, x) \in B} A(h_0, x) \neq \emptyset$ (plus history-indexed $A$ for path constraints). |
+| **3** | Verification complexity (`CM_bexp`) | **ACCEPTED & WITHDRAWN** | Withdrew general linear $|\tau| \cdot |B_0|$ bounds. Constructed `CM_bexp` (singleton belief expanding to $n$ states under one report). Replaced with representation-indexed complexity ledger (Section J: polynomial in explicit tables, impossible without enumerator for oracle tables, coNP-/PSPACE-hard for succinct Boolean circuits). |
+| **4** | Budget-free finite acquisition closure (`T_lfp_acq`) | **ACCEPTED & PROVED** | Proved $B \in Z_n \iff$ guaranteed policy of depth $\le n$ exists; proved stabilization $Z_* = \bigcup_{n \ge 0} Z_n$ on finite $\mathcal{B}$ (least fixed point, strictly excluding infinite zero-cost loops unlike greatest fixed point!); proved $L = \mathcal{B} \setminus Z_*$ is an invariant obstruction certificate, and $B \in Z_* \iff \exists b \in \mathbb{N},\ W(B, b)$ for positive costs. |
+| **5** | New operations vs. new information | **ACCEPTED & REPAIRED** | Verified `q'(a, b) = 2a` (`CM_q2a`: new function, identical kernel!), `q ∘ T` vs `(q, q ∘ T)` (reversible transform can swap lost coordinate!), and memory/reset/precision/cost upgrades creating new capabilities without a new observation function. Repaired Matrix F accordingly. |
+| **6** | Audit of unsupported consolidation reductions | **ACCEPTED & REPAIRED** | (1) **Refuted** Gram-to-`T_real_ker` reduction via `CM_gram_F2` ($Q = (1, 1)^T$ over $\mathbb{F}_2$ has $\ker Q = \{0\}$ yet $Q^T Q = 0$ — requires positive-definite inner product!); (2) Confirmed `T_joint_disj` requires gluing correspondence beyond `r ∘ e = id`; (3) Unified higher-order compatibility with set-valued refinement via obstruction hypergraphs (`T_hyper`); (4) Kept conditional derivation and acquisition semantically distinct (Section K). |
+
+---
+
+### C. Exact Theorem Ledger
+
+#### `T_dyn_acq_R` & `T_lfp_acq` — Non-Vacuous Dynamic Acquisition & Least-Fixed-Point Closure [**PROVED**]
+- **Statement:** Let $H, X$ be finite, $\mathcal{B} := \mathcal{P}(H \times X) \setminus \{\emptyset\}$, terminal goal $G(B) :\!\iff \bigcap_{(h_0, x) \in B} A(h_0, x) \neq \emptyset$, and action menu $\mathcal{A}$ where every $a \in \mathcal{A}$ has domain $D_a \subseteq X$ and transition-observation relation $T_a \subseteq X \times X \times R_a$ satisfying **non-vacuity**: $\forall x \in D_a,\ \exists x', r,\ (x, x', r) \in T_a$. Call $a$ **enabled** at $B$ iff $\pi_2(B) \subseteq D_a$ (guaranteeing $R_a(B) \neq \emptyset$). Define $Z_0 := \{B \in \mathcal{B} : G(B)\}$ and $Z_{n+1} := Z_n \cup \{B \in \mathcal{B} : \exists a \text{ enabled at } B,\ \forall r \in R_a(B),\ B_{a, r} \in Z_n\}$. Then:
+  1. $B \in Z_n \iff$ there exists a finite guaranteed-success adaptive policy of depth $\le n$ from $B$.
+  2. There exists $N \le |\mathcal{B}|$ with $Z_N = Z_{N+1} =: Z_* = \bigcup_{n \ge 0} Z_n$ (the **least fixed point** of $F(Z) := Z_0 \cup \{B : \exists a \text{ enabled}, \forall r \in R_a(B), B_{a, r} \in Z\}$), characterizing existence of a finite guaranteed policy (excluding infinite zero-cost loops, unlike the greatest fixed point $\nu F$).
+  3. Under positive costs $c(a) \ge 1$, $B \in Z_* \iff \exists b \in \mathbb{N},\ W_{\text{dyn}}(B, b)$.
+  4. For every $B$ in the losing region $L := \mathcal{B} \setminus Z_*$: $\neg G(B)$ AND $\forall a \text{ enabled at } B,\ \exists r \in R_a(B),\ B_{a, r} \in L$ (invariant obstruction certificate!).
+- **Proof:** (1) Induction on $n$: base $n=0$ is leaf $G(B)$; step $n \to n+1$: enabledness guarantees $R_a(B) \neq \emptyset$ (preventing vacuous success!) and $B_{a, r} \neq \emptyset$ for all $r \in R_a(B)$, gluing depth-$\le n$ subtrees into a depth-$\le (n+1)$ tree. (2) $Z_0 \subseteq Z_1 \subseteq \dots \subseteq \mathcal{B}$ in finite $\mathcal{B}$ must stabilize at some $N \le |\mathcal{B}|$; $Z_* = \bigcup Z_n$ is the least fixed point by Knaster–Tarski on finite $\mathcal{B}$. (3) Every depth-$n$ policy has finite worst-case cost $\le n \max_a c(a)$; conversely every cost-$b$ policy with $c(a) \ge 1$ has depth $\le b$. (4) Since $F(Z_*) = Z_*$, $B \notin Z_* \iff B \notin F(Z_*) \iff \neg G(B) \land \forall a \text{ enabled},\ \exists r \in R_a(B),\ B_{a, r} \notin Z_*$. $\blacksquare$
+
+#### `T_mcap_sv`, `T_mcap_set`, `T_hyper` — Exact Missing-Capacity & Obstruction-Hypergraph Coloring [**PROVED**]
+- **Statement:** Let $X, Y$ be finite nonempty, $q : X \to R$, $X_r := q^{-1}(r)$ for $r \in q(X)$, and $A : X \to \mathcal{P}(Y)$ with $A(x) \neq \emptyset$ for all $x \in X$. Define answer-cover number $k_r := \min\{|C| : C \subseteq Y,\ \forall x \in X_r,\ C \cap A(x) \neq \emptyset\}$ and obstruction hypergraph $\mathcal{H}_r := \{M \subseteq X_r : \bigcap_{x \in M} A(x) = \emptyset,\ M \text{ inclusion-minimal}\}$. Then:
+  1. *(Single-valued specialization $A(x) = \{d(x)\}$)* $d$ factors through $(q, p)$ **iff** $\forall (x, y) \in \mathcal{E}(q, d),\ p(x) \neq p(y)$; minimum unrestricted alphabet is $|P|_{\min} = \max_{r \in q(X)} |d(X_r)|$.
+  2. *(Hypergraph coloring criterion)* $p : X_r \to P$ yields a decoder on $X_r$ ($\forall z \in p(X_r),\ \bigcap_{p^{-1}(z)} A(x) \neq \emptyset$) **iff** no $M \in \mathcal{H}_r$ is monochromatic ($\forall M \in \mathcal{H}_r,\ |p(M)| \ge 2$). (If some $A(x_0) = \emptyset$, singleton $\{x_0\} \in \mathcal{H}_r$ forces $|p(\{x_0\})| = 1 < 2$, so no coloring exists; if $Y = \emptyset$, $\emptyset \in \mathcal{H}_r$ similarly blocks coloring!)
+  3. *(Exact capacity identity)* For every realized $r \in q(X)$, $\chi(\mathcal{H}_r) = k_r$, and the global minimum unrestricted additional alphabet is $|P|_{\min} = \max_{r \in q(X)} k_r = \max_{r \in q(X)} \chi(\mathcal{H}_r)$.
+- **Proof:** (2) If $M \in \mathcal{H}_r$ satisfies $|p(M)| \le 1$, then $M \subseteq p^{-1}(z)$ for some $z$, forcing $\bigcap_{p^{-1}(z)} A(x) \subseteq \bigcap_M A(x) = \emptyset$. Conversely, if $\bigcap_{p^{-1}(z)} A(x) = \emptyset$, finiteness of $p^{-1}(z)$ yields an inclusion-minimal subset $M \subseteq p^{-1}(z)$ with empty intersection, so $M \in \mathcal{H}_r$ and $|p(M)| \le 1$. (3) Given any valid $c$-coloring $p : X_r \to \{1, \dots, c\}$, picking one $y_i \in \bigcap_{p^{-1}(i)} A(x)$ for each realized color gives a cover $C$ of size $\le c$, so $k_r \le \chi(\mathcal{H}_r)$. Conversely, given a cover $C = \{y_1, \dots, y_{k_r}\}$, map each $x \in X_r$ to an index $i$ with $y_i \in A(x)$; every color class $p^{-1}(i)$ contains $y_i$ in its intersection, so no hyperedge is monochromatic, giving $\chi(\mathcal{H}_r) \le k_r$. Reusing labels $\{1, \dots, \max_r k_r\}$ across disjoint fibers $X_r$ attains $|P|_{\min} = \max_r k_r$. (1) Follows immediately since $A(x) = \{d(x)\}$ gives $k_r = |d(X_r)|$. $\blacksquare$
+- **Limitations:** Computes unrestricted mathematical capacity; constructing $p$ from $C_r$ is circular unless realized inside $(\mathcal{L}, \mathcal{A}_0, b)$ (`CM_circ_oracle`); computing $k_r$ is NP-hard in general (Set Cover).
+
+#### `T_lin_mcap` & `T_matroid` — Linear Missing Dimension & Restricted Probe Matroid Synthesis [**PROVED**]
+- **Statement:** Let $S \subseteq V$ be a finite-dimensional linear (or affine $x_0 + S_0$) subspace over $\mathbb{R}$, $Q : V \to W$ linear, $K := S_0 \cap \ker Q$.
+  1. For linear $P : V \to \mathbb{R}^k$, $(Q, P)|_S$ is injective **iff** $P|_K$ is injective; the minimum $k$ over all linear $P$ is $k_{\min} = \dim K$ (`0` when $K = \{0\}$).
+  2. For a restricted probe menu $\mathcal{P} = \{p_1, \dots, p_n\} \subseteq V^*$, a subset $J \subseteq \{1, \dots, n\}$ satisfies $K \cap \bigcap_{j \in J} \ker p_j = \{0\}$ **iff** $\operatorname{span}\{p_j|_K : j \in J\} = K^*$.
+  3. Under independently selectable probes with additive non-negative costs $c_1 \le c_2 \le \dots \le c_n$, the greedy algorithm (add $j$ to $J$ iff $p_j|_K \notin \operatorname{span}\{p_i|_K : i \in J\}$ until $|J| = \dim K$) produces a **minimum-cost sufficient probe subset** whenever $\operatorname{span}\{p_j|_K : j \in \{1,\dots,n\}\} = K^*$.
+- **Proof:** (1) $(Q, P)(x) = (Q, P)(y) \iff x - y \in S_0 \cap \ker Q \cap \ker P = K \cap \ker P$; injectivity on $K$ forces $k \ge \dim K$ by rank-nullity, attained by extending a basis of $K$ to $V$. (2) Let $U = \operatorname{span}\{p_j|_K : j \in J\} \subseteq K^*$; finite-dim annihilator duality gives $\dim U + \dim U^\perp = \dim K$, where $U^\perp = K \cap \bigcap_{j \in J} \ker p_j$, so $U^\perp = \{0\} \iff U = K^*$. (3) Let greedy output $J = \{i_1 < \dots < i_d\}$ ($d = \dim K$) and let $J^* = \{j_1 < \dots < j_d\}$ be any basis of $K^*$ sorted by index. If $i_r > j_r$ for least $r$, $\{p_{j_1}|_K, \dots, p_{j_r}|_K\}$ has rank $r > r - 1 = \dim\operatorname{span}\{p_{i_1}|_K, \dots, p_{i_{r-1}}|_K\}$, so Steinitz exchange supplies $t \le r$ with $p_{j_t}|_K \notin \operatorname{span}\{p_{i_1}|_K, \dots, p_{i_{r-1}}|_K\}$ and $j_t \le j_r < i_r$, contradicting greedy's choice of $i_r$. Hence $i_r \le j_r \implies c_{i_r} \le c_{j_r}$ for every $r$, proving $\sum_J c \le \sum_{J^*} c$. $\blacksquare$
+- **Limitations:** Fails for non-additive costs, prerequisites, interfering/mutating probes (`CM_nonadd_mat`), nonlinear/finite $D$ (`W_3`), or noisy conditioning (`CM_cond`).
+
+---
+
+### D. Countermodel Ledger
+
+| ID | Target Claim Refuted | Explicit Structure | Exact Evaluation | Refuted Implication | Scope |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **CM_vac_dyn** | Unqualified dynamic recurrence prevents vacuous success | $H=\{0,1\}, X=\{x\}, B=\{(0,x),(1,x)\}, A(0)=\{0\}, A(1)=\{1\}, D_a=\{x\}, T_a=\emptyset$ | $G(B)=\text{false}$, yet $R_a(B)=\emptyset$ makes $\forall r \in R_a(B)$ vacuously true! | Enabledness without outcome non-emptiness | Dynamic acquisition (`T_dyn_acq_R`) |
+| **CM_ref_dead** | Retaining $(h_0, x)$ preserves evidence/obligation | $h_0 \in \{0, 1\}$, `erase` transitions $x \mapsto x_{\text{blank}}$ while keeping symbol $h_0$ | Mathematical label $h_0$ kept, operational evidence erased (`A(h_0, x_blank) = ∅`) | Reference retention $\not\Rightarrow$ evidence retention | Dynamic obligation anchoring |
+| **CM_bexp** | Policy verification is linear in $|\tau| \cdot |B_0|$ | $B_0 = \{(h_0, x_0)\}$ (`|B_0|=1`), $T_a = \{(x_0, x_j, r_0) : j = 1..n\}$ | $|B_{a, r_0}| = n \gg |B_0| = 1$ after 1 step! | Linear-in-$|B_0|$ verification bound | Relational transitions |
+| **CM_q2a** | Every new observation function adds distinctions; reversible transform never loses distinctions | (a) $q(a,b)=a, q'(a,b)=2a$; (b) $q(a,b)=a, T(a,b)=(b,a)$ replacing $q$ by $q \circ T$ | (a) $\ker q' = \ker q$ (0 new distinctions); (b) $q \circ T(a,b) = b$ loses $a$ unless $(q, q\circ T)$ retained! | New function $\not\Rightarrow$ new info; invertibility $\not\Rightarrow$ no loss under replacement | Structure generation |
+| **CM_gram_F2** | Gram kernel identity $\ker(Q^T Q) = \ker Q$ reduces to general linear demand factorization | Field $\mathbb{F}_2$, $Q = \begin{pmatrix}1\\ 1\end{pmatrix} : \mathbb{F}_2 \to \mathbb{F}_2^2$ | $\ker Q = \{0\}$, yet $Q^T Q = (1+1) = (0) \pmod 2 \implies \ker(Q^T Q) = \mathbb{F}_2 \neq \{0\}$! | Gram identity requires positive-definite inner product! | Consolidation audit (Corr. 6) |
+| **CM_nonadd_mat** | Greedy matroid selection stays optimal with non-additive costs / prerequisites | $K = \mathbb{R}^2$, probes $p_1 = e_1^*$ (`c=2`), $p_2 = e_2^*$ (`c=2`), $p_3 = e_1^*+e_2^*$ (`c=2`), bundle discount `c({p_2, p_3}) = 3` | Greedy picks `{p_1, p_2}` (cost `4`), while `{p_2, p_3}` costs `3`! | Non-additive costs break matroid greedy (`T_matroid`) | Restricted linear probe synthesis |
+| **CM_cond** | Minimum-dim additional linear observation gives good numerical stability | $S = \mathbb{R}^2, Q=(1,0), K=\operatorname{span}\{e_2\}$; $P_1 = (1, 10^{-6})$ (`k=1`) vs $P_2=(0,1)$ | $P_1$ achieves $k_{\min} = 1$, yet $\sigma_{\min}(Q, P_1) \approx 10^{-6}$ (ill-conditioned!), while $P_2$ gives $\sigma_{\min} = 1$ | Minimum dimension $\not\Rightarrow$ stable recovery (Inv. G) | Noisy linear acquisition |
+| **CM_codaA_norm** | Canonical projection section $x - Cx$ achieves minimum $\ell^1$ quotient distance | `CODA-A §5.1`: $C(a,b)=(a+2b,0)$ on $\mathbb{Q}^2$, $\operatorname{im} d_0 = \operatorname{im} C$, $x=(0,1)$ | $x - Cx = (-2, 1)$ has $\|x - Cx\|_1 = 3$, whereas $\Phi_1([x]) = \min_t \|(t, 1)\|_1 = 1$! | Canonical projection section $\neq$ min-norm repair | `CODA-A` `A-T9` |
+| **CM_circ_oracle** | Unrestricted capacity construction $p(x)$ is constructive synthesis | Single-valued $d : X \to Y$, pick $p(x) := d(x)$ | Satisfies $\mathcal{E}(q, d)$ trivially, yet presupposes the answer $d$! | Specification satisfaction $\not\Rightarrow$ non-circular realization | Specification vs. realization (Inv. K) |
+| **CM_two_coop** | Individual insufficient extensions remain insufficient when combined | `LGGR IX Stage A → B`: $s=(1,0)$ on chord-square; adding chord alone fails, adding face-2 outer edge alone fails, **adding BOTH** succeeds in 2 steps (`(1,0)→(0,1)→(0,0)`)! | Neither single extension exits $L$, yet their union exits $L$ into $Z_*$! | Individual insufficiency $\not\Rightarrow$ joint insufficiency (Inv. H & J) | Cooperating extensions |
+| **CM_lang_ext** | Every sufficient capability is expressible in base language $\mathcal{L}(\mathcal{A}_0)$ | $\mathcal{L}_0$ = monotone Boolean ops on $\{x\}$ (`0, 1, x, ∧, ∨`), demand $d(x) = \neg x$ | Every $f \in \mathcal{L}_0$ satisfies $f(0) \le f(1)$, proving **inexpressibility** of $d$ without adding a non-monotone primitive (`¬` or `NAND`)! | Expressibility requires language-invariant obstruction (Inv. N) | Language extension |
+
+---
+
+### E. Missing-Capability Calculus (Eight Explicitly Separated Layers)
+
+| Layer | Input | Formal Output | What It Establishes / Does NOT Establish |
+| :--- | :--- | :--- | :--- |
+| **1. Obstruction detection** | $(X, q, A)$ or $(S, Q)$ or $(B, \mathcal{A})$ | Conflict pair $(x,y)$, $v \in K \setminus \{0\}$, or $B \in L = \mathcal{B} \setminus Z_*$ | Establishes current insufficiency; NOT what can fix it. |
+| **2. Capability specification** | Obstruction witness | $\mathcal{E}(q, d)$, hypergraph $\mathcal{H}_r$, subspace $K = S \cap \ker Q$, or exit transitions $L \to Z_*$ | Exact formal target for a missing capability; NOT a unique instrument. |
+| **3. Minimum capacity** | Specification | $\max_r |d(X_r)|$, $\max_r \chi(\mathcal{H}_r)$, $\dim K$ | Sharp unrestricted lower bound; NOT physical or conditioned cost (`CM_cond`). |
+| **4. Candidate synthesis** | Spec + construction language $(\mathcal{L}, \mathcal{A}_0)$ | Derived expression $e \in \mathcal{L}(\mathcal{A}_0)$ or matroid basis $J \subseteq \mathcal{P}$ | Builds a candidate inside $\mathcal{L}(\mathcal{A}_0)$; fails if inexpressible (`CM_lang_ext`). |
+| **5. Operational realization** | Candidate + physical/system contract | Admitted executable probe/action + permission (`G_auth`) + cost | Binds abstract candidate to real execution; NOT proved by math synthesis alone. |
+| **6. Execution** | Realized operation + live state | Actual transition/measurement outcome + side effects | Produces live trace; vulnerable to noise, mutation, or `CM_dyn_eat`. |
+| **7. Verification** | Certificate + verifier contract | Conditional verdict $\Gamma \vdash C$ | Checks conformance to spec; depends on `K24.1`–`K24.12`. |
+| **8. Reflection** | Target witness + reflection map | Original-obligation satisfaction (`Crit. 5.1`, `T_quant_ret`, `T_imref_comp`) | Ensures target success answers original demand, not a replacement! |
+
+---
+
+### F. Capability-Generation Matrix (Investigations J, K, L & Repaired Correction 5)
+
+| Construction | Reorg. Info? | Adds Obs. Dist.? | New Expr.? | Derived Op.? | Indep. Prim.? | Ext. Evid.? | Changes Adm. Fam.? | Changes Prot. Demand? |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1. Deterministic postprocessing $f \circ q$** | Yes | **NO** (`T_post_nofine`) | Yes | Yes | NO | NO | NO | NO |
+| **2. Renamed/scaled obs $q'(a,b) = 2a$ (`CM_q2a`)** | Yes | **NO** ($\ker q' = \ker q$) | Yes | Yes | NO | NO | NO | NO |
+| **3. Replace $q$ by $q \circ T$ ($T$ invertible)** | Swaps! | **Changes** (loses old, gains new!) | Yes | Yes | NO (if $T \in \mathcal{A}_0$) | NO | If $T$ mutates | Risk if $T$ irreversible |
+| **4. Joint retention $(q, q \circ T)$ or memory $(q_1, q_2)$** | Yes | **YES** (refines without new sensor!) | Yes | Yes | Memory/reset (`K6`) | NO | NO (if $T$ resettable) | NO |
+| **5. Conservative closure (`d_b`, `~_R`, `Cl(S)`)** | **YES** | **NO** ($\operatorname{Mod}$ fixed!) | Yes | Derived lookup | NO | NO | **NO** | **NO** |
+| **6. Linear matroid subset $J \subseteq \mathcal{P}$ (`T_matroid`)** | Selects | **YES** (spans $K^*$) | Yes | Composite probe | NO (within $\mathcal{P}$) | Calibration of $\mathcal{P}$ | NO | NO |
+| **7. Brand-new primitive $q' \notin \mathcal{L}(\mathcal{A}_0)$** | No | **YES** (if $\ker q' \not\supseteq K$) | Extends $\mathcal{L}$ | No (new atom!) | **YES (`K26.3`)** | **YES (`K26.4`)** | May reveal hidden states | NO (preserves $D$) |
+| **8. New edit permission $a' \notin \mathcal{A}_0$ (`LGGR IX B`)** | No | No (adds reachability!) | Extends $\mathcal{A}$ | No (new atom!) | **YES (`G_auth`)** | **YES** | Expands reachable states | NO (solves original $D$) |
+
+---
+
+### G. Paper Reconciliation Ledger (LGGR I–IX + CODA-A + CODA-Q)
+
+| Paper | Exact Role in Missing-Capability / Obstruction Framework | Classification | Forward / Reverse Reductions & Exact Boundaries |
+| :--- | :--- | :--- | :--- |
+| **LGGR I–II** | Evaluator-level ($\Delta_E$, signed cancellation, `G1–G4`) & representation-level (carrier collision `Thm 3`, governance flags `G`) obstructions | **SPECIALIZATION (`T_rob_gen`, `T_enum`, `T_agg_R`) + GENERALIZATION (weighted kernels)** | Core reduces to fiber collisions & singleton enumeration; weighted path kernels & 4-term cross-defect extend Boolean calculus |
+| **LGGR III–IV** | Transport/float substrate (`-1/10^400 → -0.0`, byte swap) & descent/completion reflection ($3x+1 \pmod{2^n}$, `Crit. 5.1`, $J^* = 2(B - k^*)$) | **OPERATIONAL (`III`) + GENERALIZATION (`IV`: infinitary towers & `∃`-reflection)** | `J^*/2 = r(\mathcal{T})` (`T_del_w`); image faithfulness composes iff $\Delta_g = \emptyset$ (`T_imref_comp`); infinitary $\mathbb{Z} \hookrightarrow \mathbb{Z}_2$ stays outside finite `T_acq` |
+| **LGGR V–VI** | Realizable null-space obstruction ($\operatorname{im} D \cap \ker Q = \{0\}$, $C_* = 1/\gamma$, skew $\Phi_p$) & restricted probe acquisition (`T_frame`, $2d$/$2r$ probes) | **SPECIALIZATION (`T_real_ker`, `T_frame`) + INDEPENDENT (`Gram` requires inner product: `CM_gram_F2`!)** | `T_lin_mcap` & `T_matroid` extend `LGGR V/VI` from detection to exact missing-dimension & greedy probe synthesis! |
+| **LGGR VII–IX** | Distinct repair/cochain/positive-extension regimes (`VII`), online streaming & permanent prefix violations (`VIII`), and finite chord-square repair + priced acquisition tower (`IX`) | **SPECIALIZATION (`IX D` of `T_acq`; `VIII` of `T3`/`T_bnd`) + STRONG COUNTERMODELS (`VII 5.3`, `IX A–C`)** | `LGGR IX` chord-square stages directly instantiate missing edit permissions (`A→B`), non-monotone local regression (`B`), cost $\neq$ repair (`C`), and priced acquisition (`D`)! |
+| **CODA-A (`v0.1.0`)** | Linear projection residual $\mathrm{residual}(C, x) = x - Cx$ (`A-T1–A-T7`, $V = \operatorname{im} C \oplus \ker C$, commuting transport `A-T5`, cokernel section `A-T6–A-T7`, scope fence `A-S1`, finite cokernel retention `A-T9`) | **SPECIALIZATION (`A-T1–A-T7` of linear retract-section & `LGGR VII Thm 4.3`) + SHARP DISTINCTION (`A-T9` oblique regression `CM_codaA_norm`) + OPERATIONAL REALIZATION (Level 1–2 witness/LP checker)** | `A-T6` quotient section $q \circ s = \text{id}$ matches `T_exp_red`; `A-T9` proves projection section $x - Cx$ ($\|(-2,1)\|_1 = 3$) $\neq$ min-norm repair ($\Phi_1 = 1$)! **Scope:** Checks supplied witnesses & exact rational LP over supplied $d_0$; Lean `A.lean` uses additive groups (scalar linearity prose-only); `A-T9` prose + Python only (NOT executed here). Does NOT synthesize operations or extend menus. |
+| **CODA-Q (`v3.1.1` + Ledger)** | Analytic metric completion (`Q-T1–Q-T3`: $\widehat{X}$, $\widehat{\mathbb{Q}} \cong \mathbb{R}$, unique uniformly continuous extension) + exact finite rational bisection & midpoint enclosure (`Q-D1, Q-T4, Q-T5`) + sample collision (`Q-OB1`) + local schema disjointness (`Q-AUTH1`) | **IDENTICAL (`Q-T4` = `T_minimax_Z`, `Q-OB1` = `T_bnd`) + INDEPENDENT ANALYTIC (`Q-T1–Q-T3` Mathlib) + OPERATIONAL REALIZATION (Level 1–2 rational bisection for $\sqrt{2}$)** | Archimedean counterpart to `LGGR IV`'s $2$-adic completion (`midpoint ≠ √2` mirrors `-1/3 ∉ ℤ`!). Explicit custody withdrawal of earlier circular PR (`§3`) exemplifies our circularity antibody! **Scope:** Analytic theorems wrap Mathlib (`propext, Classical.choice, Quot.sound`, NOT executed here); Python runs hardcoded $\sqrt{2}$ bisection only — does NOT synthesize arbitrary completions or new probes. |
+
+---
+
+### H. Reusable Mathematical Constructions
+
+| Construction | Inputs | Warrants | Transformation | Output | Preservation / Composition | Acquisition | Failure Conditions |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **C-1. Non-Vacuous LFP Acquisition (`T_lfp_acq`)** | Finite $(H, X, \mathcal{A}, T_a, G)$ | $\forall x \in D_a, \exists x', r, (x, x', r) \in T_a$ | Iterate $Z_{n+1} = F(Z_n)$ to fixed point $Z_*$ | Winning region $Z_*$ + invariant losing certificate $L = \mathcal{B} \setminus Z_*$ | Exact finite-depth solvability (immune to 0-cost loops!) | Finite iteration ($\le |\mathcal{B}|$ rounds; Exp in $|H||X|$) | Destructive evidence loss (`CM_ref_dead`), incomplete menu |
+| **C-2. Obstruction-Hypergraph Specifier (`T_hyper`)** | Finite fiber $X_r$, $A : X_r \to \mathcal{P}(Y)$ | Valid $A(x)$ | Extract inclusion-minimal $\mathcal{H}_r$; compute $k_r = \chi(\mathcal{H}_r)$ | Missing-distinction spec + exact minimum alphabet $|P|_{\min}$ | Exact (`T_hyper`); composes across independent fibers via $\max_r$ | NP-hard to compute $k_r$; circular if $p$ built directly from $A$ (`CM_circ_oracle`) | Pointwise $A(x_0)=\emptyset$ (singleton edge) or $Y=\emptyset$ |
+| **C-3. Linear Null-Space Matroid Selector (`T_matroid`)** | Finite-dim $S, Q, \mathcal{P} \subseteq V^*$, additive $c \ge 0$ | Exact linear model + independent additive costs | Sort by $c$; greedy basis of $K^*$ on $K = S \cap \ker Q$ | Minimum-cost sufficient linear probe subset $J$ (`|J| = dim K`) | Exact injectivity on $S$; greedy optimal! | **Polynomial $O(n d^2)$**! | Non-additive costs (`CM_nonadd_mat`), ill-conditioning (`CM_cond`), insufficient $\mathcal{P}$ |
+| **C-4. Linear Projection Section & $\ell^1$ Distance Pair (`CODA-A A-T9`)** | Rational $d_0$, projection $C$ ($\operatorname{im} C = \operatorname{im} d_0$), $x$ | Exact $\mathbb{Q}$ arithmetic + $\operatorname{im} C = \operatorname{im} d_0$ | Compute section $x - Cx \in \ker C$ AND LP $\Phi_1([x])$ | Cokernel rep + exact $\ell^1$ distance (kept strictly separate!) | Commutes with $TC = DT$ (`A-T5`); invariant under $x - d_0 f$ | Polynomial LP + matrix mul | Mismatched $\operatorname{im} C \neq \operatorname{im} d_0$; oblique $\|x - Cx\|_1 > \Phi_1([x])$ (`CM_codaA_norm`) |
+| **C-5. Exact Rational Midpoint Enclosure (`CODA-Q Q-T4/T5`)** | Ordered rational bracket $[lo, hi]$ + monotone test | Exact $\mathbb{Q}$ comparisons | Bisect $m = (lo+hi)/2$; halve width | Certified enclosure $|x - m| \le (hi-lo)/2$ (never identifying $m = x$!) | Width $2^{-n}$ monotone shrinking | $O(n)$ exact rational steps | Non-monotone predicate or missing initial bracket |
+
+---
+
+### I. Antibody Ledger (Round 12 & CODA-A/Q Antibodies)
+
+| ID | Invalid Inference | Counterexample | Corrected Inference | Required Premises | Scope |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **AB96** | Enabled action with empty transition set satisfies $\forall r \in R_a(B)$ soundly | `CM_vac_dyn` ($D_a=\{x\}, T_a=\emptyset$) | Require non-vacuous outcomes $\forall x \in D_a, \exists x', r, (x, x', r) \in T_a$ (or explicit failure tag `⊥`) | Non-vacuous transition semantics (`T_dyn_acq_R`) | Math, Op |
+| **AB97** | Retaining symbol $h_0$ in $(h_0, x)$ preserves original evidence/obligations | `CM_ref_dead` (`erase` destroys original record) | Terminal condition must evaluate $A(h_0, x)$ with explicit evidence-survival contract | Separate reference from operational survival | Op, Emp |
+| **AB98** | Policy verification time is linear in $|\tau| \cdot |B_0|$ on relational transitions | `CM_bexp` (singleton belief expands to $n$ states in 1 step!) | Complexity scales with max belief size $M$ & transition/answer representation (Section J) | Specify representation explicitly | Comp |
+| **AB99** | New observation function $\implies$ new information; invertible transform $\implies$ no lost distinction | `CM_q2a` ($q'=2a$ adds 0; replacing $q$ by $q \circ T$ loses $a$!) | Check fiber refinement explicitly; retain $(q, q \circ T)$ to guarantee refinement | Distinguish replacement from joint retention | Math, Op |
+| **AB100** | $\ker(Q^T Q) = \ker Q$ holds over arbitrary fields via linear factorization | `CM_gram_F2` ($Q=(1,1)^T$ over $\mathbb{F}_2$: $\ker Q=\{0\}$, $Q^T Q = 0$) | Gram kernel identity strictly requires a **positive-definite inner product** | Positive-definite inner product | Math |
+| **AB101** | Unrestricted missing-capacity construction (`|P|_min`) = constructive acquisition | `CM_circ_oracle` ($p(x) := d(x)$) | Separate specification & capacity (`K26.1–2`) from non-circular realization inside $(\mathcal{L}, \mathcal{A}_0, b)$ (`K26.3`) | Explicit construction language | Math, Op |
+| **AB102** | Minimum-dimension linear probe ($k = \dim K$) is numerically well-conditioned | `CM_cond` ($P_1=(1, 10^{-6})$ gives $\sigma_{\min} \approx 10^{-6}$) | Dimension $\neq$ conditioning; noisy stability requires $\sigma_{\min}(Q, P) > 2\eta / \text{tol}$ | Check stability margin, not just rank | Math, Comp, Emp |
+| **AB103** | Canonical projection section $x - Cx$ attains minimum quotient norm $\Phi_1([x])$ | `CM_codaA_norm` ($C(a,b)=(a+2b,0)$: $\|x-Cx\|_1 = 3 > 1 = \Phi_1([x])$) | Separate quotient class $[x]$, projection section $x - Cx$, and min-norm magnitude $\Phi_1([x])$ (`CODA-A A-T9`) | Oblique projections distort norm | Math, Comp |
+| **AB104** | Assuming theorem conclusions as structure fields yields a zero-axiom proof | `CODA-Q` withdrawn PR (`paper_claim_ledger.md §3`) | Audit every structure field/hypothesis; empty `#print axioms` never detects circular hypotheses! | Hypothesis-non-circularity audit | Math, Formal |
+| **AB105** | Rational midpoint $m = (lo+hi)/2$ equals enclosed limit $x$ (or completion solves arbitrary queries) | `CODA-Q §4–5` ($m^2 \neq 2$; $f(t)=0$ vs $g(t)=t(t-1)$ on $\{0, 1\}$) | Enclosure certifies $|x - m| \le (hi-lo)/2$, NEVER $m = x$; continuum queries require modulus/fiber invariance | Exact finite vs analytic separation | Math, Comp |
+
+---
+
+### J. Complexity Ledger (Separating All Five Cost Axes)
+
+| Problem / Model | Specification Complexity | Synthesis Complexity | Execution Complexity | Certificate Size | Verification Complexity |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Static finite acquisition (`T_acq`, explicit tables)** | $O(|H|^2 |Y|)$ (conflict pairs) | Exponential in $|H|$ worst-case (NP-hard min tree!) | Depth $\le |H|$ queries | Tree $|\tau| \le 2|H|-1$ nodes (or dual $\sigma$) | $O(|\tau| \cdot |H| \cdot |Y|)$ on explicit tables |
+| **Dynamic relational LFP (`T_lfp_acq`, explicit tables)** | Explicit $(H, X, T_a, A)$ | $O(|\mathcal{B}| \cdot |\mathcal{A}| \cdot |H||X|^2|R|)$ ($|\mathcal{B}| \le 2^{|H||X|}$) | Depth $\le |\mathcal{B}|$ actions | Policy $\tau$ or losing invariant $L$ | $O(|\tau| \cdot M \cdot (|X||R| + |Y|))$ ($M = \max |B_v|$) |
+| **Succinct Boolean dynamic model (circuit size $s$)** | Size $s$ | EXPTIME / PSPACE-hard | Up to $2^s$ steps | Up to exponential | coNP- / PSPACE-hard even to check leaf $G(B)$! |
+| **Set-valued min capacity $k_r = \chi(\mathcal{H}_r)$ (`T_hyper`)** | $\mathcal{H}_r$ can have $\binom{|X_r|}{|X_r|/2}$ hyperedges! | Set Cover **NP-hard** (in $|X_r|, |Y|$) | $O(1)$ lookup once $p$ realized | Cover $C_r$ size $k_r \le |X_r|$ | $O(k_r \cdot |X_r|)$ to verify cover |
+| **Restricted linear probes (`T_matroid`, additive $c$)** | Compute $K = S \cap \ker Q$: $O(d^3)$ | **Greedy $O(n d^2)$** (matroid optimum!) | $|J| = \dim K$ linear reads | Basis $J$ + inverse on $K$ | $O(d^3)$ rank check on $K$ |
+| **`CODA-A` (`A-T9`) / `CODA-Q` (`Q-T5`)** | Rational matrices / $[1, 2]$ | Exact rational LP / $n$ bisections | $O(n)$ rational ops (`Q-T5`) | Rational $f^*, z^*$ / pair $(lo, hi)$ | Poly in bit-length of rational certs! |
+
+---
+
+### K. Consolidation Ledger (With Full Audit of Correction 6 & Hypergraph/Nullspace/Losing-Region Unification)
+
+1. **Exact Unifications Proved:**
+   - **Set-valued observation refinement + Higher-order compatibility (`R5a`)** $\Longleftrightarrow$ **Obstruction Hypergraph Coloring (`T_hyper`: $\chi(\mathcal{H}_r) = k_r$)**! *(Corrects Inv. 011's premature "irreducible" claim: higher-order compatibility unifies cleanly with set-valued capacity via hypergraph coloring / answer cover!)*
+   - **Linear missing dimension (`T_lin_mcap`, $k_{\min} = \dim K$)** is the **linear-subspace restriction** of `T_mcap_sv` (single-valued separation) combined with linear rank-nullity; **NOT** equivalent to `T_hyper` (which is finite combinatorial coloring rather than vector-space dimension!).
+   - **Static & dynamic acquisition losing regions (`L = B \ Z_*`, `T_lfp_acq`)** strictly **generalize** static observation collisions by adding state-changing relational transitions and multi-step reachability (cannot be reduced back to 1-step hypergraph coloring!).
+   - **`CODA-A` projection splitting (`A-T6`)** + **`LGGR VII Thm 4.3` (`T_quant_ret`)** + **`T_exp_red`** share the exact algebraic **retract-section law (`r ∘ e = id`)**, while **`T_joint_disj`/`T_joint_fib`** strictly requires an additional **gluing correspondence** (Correction 6!).
+2. **Failed Reductions Preserved Distinct:**
+   - **Gram kernel identity (`LGGR VI Thm 3`)** does NOT reduce to `T_real_ker` without a positive-definite inner product (`CM_gram_F2` over $\mathbb{F}_2$!).
+   - **Conditional derivation (`Γ ⊢ C`, `T8R3`)** and **adaptive acquisition (`T_lfp_acq`)** have distinct semantics (logical support vs. interactive decision trees) and are kept distinct.
+   - **Analytic metric completion (`CODA-Q Q-T1–Q-T3`, `LGGR IV` $\mathbb{Z}_2$)** stays distinct from exact finite rational enclosure (`Q-T4–Q-T5`) and finite acquisition (`T_lfp_acq`).
+   - **Projection section (`x - Cx` in `CODA-A`)** stays strictly distinct from **minimum-norm repair (`Φ_1([x])`)** (`CM_codaA_norm`).
+3. **Cross-Domain Summary (Part IX — 7 Domains):** Across baking, chemistry, abstract oncology, mathematical proof, experimental comparison, finite probability tables, and computation, the exact 8-layer missing-capability pipeline (`Obstruction → Spec → Min Capacity → Synthesis in (L, A_0) → Realization → Execution → Verification → Reflection`) cleanly separates what is derivable from the obstruction alone (Layers 1–3) from what requires an explicit construction language (Layer 4) and external empirical/operational warrants (Layers 5–8).
+
+---
+
+### L. Earliest Unresolved Boundary
+
+Investigation 012 resolved Layers 1–3 of `K26`: an obstruction **does** mathematically determine its exact missing-capability specification (`K26.1`: $\mathcal{E}(q, d)$, $\mathcal{H}_r$, $K = S \cap \ker Q$, $L = \mathcal{B} \setminus Z_*$) and sharp unrestricted minimum capacity (`K26.2`: $\max_r \chi(\mathcal{H}_r)$, $\dim K$).
+
+The **earliest genuinely unresolved boundary** now sits squarely at **`K26.3` — Non-Circular Realizability and Inexpressibility Inside an Explicit Construction Language $(\mathcal{L}, \mathcal{A}_0, b)$**:
+- Without an explicit construction language $(\mathcal{L}, \mathcal{A}_0, b)$, unrestricted synthesis collapses to the circular oracle $p(x) := d(x)$ (`CM_circ_oracle`).
+- With a fixed finite menu $(\mathcal{Q}, \mathcal{A})$, we can decide solvability (`T_lfp_acq`) or run greedy basis selection (`T_matroid`), **yet when the menu fails**, an actor holding a construction language $(\mathcal{L}, \mathcal{A}_0)$ faces a sharp three-way split:
+  1. Some derived expression $e \in \mathcal{L}(\mathcal{A}_0)$ satisfies $\operatorname{Spec}$ within budget $b$ (constructive synthesis succeeds!);
+  2. Some $e \in \mathcal{L}(\mathcal{A}_0)$ satisfies $\operatorname{Spec}$, but exceeds budget $b$ or search budget (resource-bounded failure, NOT inexpressibility!);
+  3. **NO** expression in $\mathcal{L}(\mathcal{A}_0)$ can satisfy $\operatorname{Spec}$ (genuine **inexpressibility**, as in `CM_lang_ext` where monotone $\mathcal{L}_0$ cannot express $\neg x$ — genuinely warranting introduction of a new primitive outside $\mathcal{A}_0$!).
+- Both newly integrated computational companions (`CODA-A` and `CODA-Q`) operate strictly at witness-checking and fixed-algorithm levels — neither supplies a general structural criterion for certifying **inexpressibility** in $(\mathcal{L}, \mathcal{A}_0)$ vs. **guided non-enumerative synthesis** of a missing capability!
+
+---
+
+### M. Next Investigation
+
+**Given an exact missing-capability specification derived from an obstruction (such as an obstruction hypergraph $\mathcal{H}_r$, an unresolved nullspace $K$, or a losing belief region $\mathcal{B} \setminus Z_*$) and an explicitly supplied construction language with primitive operations $(\mathcal{L}, \mathcal{A}_0)$, what minimal structural invariants allow an investigation either to synthesize a non-circular realizing operation inside $\mathcal{L}(\mathcal{A}_0)$ or to emit a finite *inexpressibility certificate* proving that no expression in $\mathcal{L}(\mathcal{A}_0)$ satisfies the specification — thereby rigorously distinguishing synthesis failure from the genuine necessity of introducing a new primitive?**
+
+---
+
+## Response and Promot 10
+
+# Foundational Investigation 012 — Review and Prompt 013
+
+**Overall verdict: ACCEPT WITH CORRECTIONS.**
+
+The introduction of CODA-A and CODA-Q is timely. They expose two distinctions that our bottom-up investigation has independently encountered:
+
+- **CODA-A:** A residual, its quotient class, its magnitude, and an operation that removes it are different mathematical objects.
+- **CODA-Q:** A representation, its completion, an approximation, and the ability to evaluate a demand on that representation are different mathematical achievements.
+
+Both papers impose useful restrictions on the emerging foundations. Neither should be imported wholesale as foundational mathematics.
+
+We should continue introducing two CODA papers per round while repeatedly reconciling the accumulated CODA and LGGR results. The objective is convergence toward a smaller mathematical foundation, not an increasingly large catalogue of constructions.
+
+---
+
+# 1. Review verdict
+
+| Construction | Verdict |
+|---|---|
+| Nonvacuous dynamic acquisition | **ACCEPTED** |
+| Least-fixed-point acquisition | **ACCEPTED — FINITENESS CONDITIONS** |
+| Losing-region obstruction | **ACCEPTED** |
+| Minimum unrestricted observation alphabet | **ACCEPTED** |
+| Set-valued answer-cover theorem | **ACCEPTED** |
+| Obstruction hypergraph equivalence | **ACCEPTED — EDGE CASES** |
+| Minimum additional linear dimension | **ACCEPTED** |
+| Weighted matroid probe selection | **ACCEPTED** |
+| Gram kernel counterexample over \(\mathbb F_2\) | **ACCEPTED** |
+| Positive definiteness as necessary for Gram identity | **OVERSTATED** |
+| CODA-A projection residual integration | **ACCEPTED — INCOMPLETE** |
+| CODA-A quotient-distance integration | **ACCEPTED** |
+| CODA-Q completion integration | **ACCEPTED** |
+| CODA-Q enclosure/minimax identification | **INCORRECT** |
+| Computational complexity ledger | **REQUIRES REPAIR** |
+| Necessity of introducing a new primitive | **NOT ESTABLISHED** |
+| K26.3 inexpressibility frontier | **CORRECT NEXT TARGET** |
+
+Gemini has preserved the distinction between unrestricted mathematical synthesis and executable realization. That is important. However, it continues to make claims of necessity and irreducibility that exceed the actual theorems. 
+
+---
+
+# 2. Corrections to Investigation 012
+
+## 2.1 Finite belief space does not imply finite policy representation
+
+Gemini's least-fixed-point theorem supplies finite \(H,X\), but does not explicitly require finite action and report alphabets. Its proof subsequently uses:
+
+\[
+\max_{a\in\mathcal A}c(a).
+\]
+
+That maximum need not exist. 
+
+We must distinguish:
+
+| Property | Meaning |
+|---|---|
+| Finite belief space | Finitely many distinct retained alternatives |
+| Finite policy depth | Uniform finite bound on action sequences |
+| Finite branching | Finitely many outcomes at each policy node |
+| Finite policy representation | Policy can be expressed using finite data |
+| Effective policy execution | Required branches can be computed |
+| Bounded execution cost | All realized executions respect a resource bound |
+
+Even if infinitely many reports lead to only finitely many distinct successor beliefs, an executable classifier mapping reports to those beliefs is additional structure.
+
+The least-fixed-point result remains valid as a mathematical reachability characterization under suitable policy semantics.
+
+Its interpretation as an executable finite algorithm requires further conditions.
+
+**Antibody:** Finitely many semantic states do not imply an effectively presented transition system.
+
+---
+
+## 2.2 The Gram identity does not strictly require positive definiteness
+
+Gemini correctly refutes the arbitrary-field claim using:
+
+\[
+Q=
+\begin{pmatrix}
+1\\1
+\end{pmatrix}
+\quad\text{over }\mathbb F_2.
+\]
+
+Then:
+
+\[
+Q^TQ=0,
+\qquad
+\ker Q=\{0\}.
+\]
+
+However, Gemini concludes that the Gram identity strictly requires a positive-definite inner product. That is too strong. 
+
+### Exact replacement theorem
+
+Let:
+
+\[
+Q:V\to W
+\]
+
+be linear, and suppose \(W\) carries a symmetric bilinear form represented by \(B\).
+
+Then:
+
+\[
+\ker(Q^TBQ)=\ker Q
+\]
+
+if and only if the restriction of the bilinear form to \(\operatorname{im}Q\) is nondegenerate.
+
+Indeed:
+
+\[
+Q^TBQx=0
+\]
+
+means:
+
+\[
+B(Qy,Qx)=0
+\]
+
+for every \(y\in V\).
+
+Consequently:
+
+\[
+Qx\in
+\operatorname{im}Q
+\cap
+(\operatorname{im}Q)^{\perp_B}.
+\]
+
+Therefore:
+
+\[
+\boxed{
+\ker(Q^TBQ)=\ker Q
+\iff
+\operatorname{im}Q\cap
+(\operatorname{im}Q)^{\perp_B}
+=\{0\}.
+}
+\]
+
+**PROVED.**
+
+Positive definiteness is sufficient, but not necessary.
+
+For example:
+
+\[
+Q=I_2,
+\qquad
+B=
+\begin{pmatrix}
+1&0\\
+0&-1
+\end{pmatrix}.
+\]
+
+The form is indefinite, but:
+
+\[
+\ker(Q^TBQ)=\ker Q=\{0\}.
+\]
+
+This is exactly the kind of premise elimination we should be pursuing.
+
+---
+
+## 2.3 Gemini has understated the CODA-A contribution
+
+CODA-A contains more than an example distinguishing projection residual magnitude from minimum repair magnitude.
+
+It supplies an exact relationship between:
+
+\[
+C,\quad I-C,\quad
+\operatorname{im}C,\quad
+\ker C,\quad
+V/\operatorname{im}C.
+\]
+
+It also explicitly restricts the meaning of residuals: neither a decision nor a causal explanation follows from the residual alone. paper(20261228-202441).md
+
+This should become a reusable mathematical construction.
+
+### Projection-residual completeness theorem
+
+Let:
+
+\[
+R\subseteq V
+\]
+
+be a subspace, and let:
+
+\[
+C^2=C,\qquad \operatorname{im}C=R.
+\]
+
+Define:
+
+\[
+\rho_C=I-C.
+\]
+
+Then:
+
+\[
+\rho_C(x)=\rho_C(y)
+\iff
+x-y\in R.
+\]
+
+Consequently, every projection with image \(R\) induces the same observational equivalence relation:
+
+\[
+x\sim_R y
+\iff
+x-y\in R.
+\]
+
+Different projections may select different representatives, but they do not change the quotient information.
+
+### Transport between different residual presentations
+
+Let:
+
+\[
+C_1^2=C_1,\qquad C_2^2=C_2,
+\]
+
+with:
+
+\[
+\operatorname{im}C_1
+=
+\operatorname{im}C_2
+=
+R.
+\]
+
+Define:
+
+\[
+T_{12}
+=
+(I-C_2)|_{\ker C_1}.
+\]
+
+Similarly:
+
+\[
+T_{21}
+=
+(I-C_1)|_{\ker C_2}.
+\]
+
+Then:
+
+\[
+T_{21}T_{12}=I_{\ker C_1},
+\]
+
+and:
+
+\[
+T_{12}T_{21}=I_{\ker C_2}.
+\]
+
+### Proof
+
+For \(u\in\ker C_1\):
+
+\[
+T_{21}T_{12}u
+=
+(I-C_1)(u-C_2u).
+\]
+
+Since \(C_2u\in R\), and \(I-C_1\) vanishes on \(R\):
+
+\[
+T_{21}T_{12}u
+=
+(I-C_1)u=u.
+\]
+
+The reverse identity follows symmetrically.
+
+**PROVED.**
+
+We therefore obtain:
+
+\[
+\boxed{
+\text{Different projection residuals can be exactly equivalent presentations of the same quotient.}
+}
+\]
+
+They need not preserve the norm of their representatives.
+
+This connects CODA-A directly to our earlier work on presentation relativity, conservative transformation, and demand-preserving transport.
+
+---
+
+# 3. CODA-A: exact separation of residual and repair magnitude
+
+The paper correctly distinguishes:
+
+\[
+\rho_C(x)=x-Cx
+\]
+
+from:
+
+\[
+\Phi([x])
+=
+\inf_{r\in R}\|x-r\|.
+\]
+
+Gemini accepts this distinction, but does not extract its general quantitative form.
+
+## 3.1 Projection distortion theorem
+
+Let \(V\) be a normed vector space and \(C\) a bounded projection with image \(R\).
+
+Then:
+
+\[
+\boxed{
+\Phi([x])
+\le
+\|(I-C)x\|
+\le
+\|I-C\|\Phi([x]).
+}
+\]
+
+### Proof
+
+Since \(Cx\in R\):
+
+\[
+\Phi([x])
+\le
+\|x-Cx\|.
+\]
+
+For every \(r\in R\):
+
+\[
+(I-C)r=0.
+\]
+
+Therefore:
+
+\[
+\|(I-C)x\|
+=
+\|(I-C)(x-r)\|
+\le
+\|I-C\|\|x-r\|.
+\]
+
+Taking the infimum over \(r\in R\) gives the upper bound.
+
+**PROVED.**
+
+## 3.2 Exact criterion for minimum-norm residual selection
+
+Under the same assumptions:
+
+\[
+\boxed{
+\|(I-C)x\|=\Phi([x])
+\quad\forall x
+\iff
+\|I-C\|\le1.
+}
+\]
+
+The forward implication follows from:
+
+\[
+\Phi([x])\le\|x\|.
+\]
+
+The reverse follows from the distortion theorem.
+
+**PROVED.**
+
+Thus the relevant condition is not simply that the projection is orthogonal.
+
+It is that the **residual projection is nonexpansive in the declared norm**.
+
+Orthogonal projections satisfy this in Hilbert spaces. Other norms admit different classes of nonexpansive projections.
+
+## 3.3 Exact rational example
+
+Let:
+
+\[
+C_t(a,b)=(a+tb,0),
+\qquad t\in\mathbb Q.
+\]
+
+Every \(C_t\) is a projection onto the same subspace:
+
+\[
+R=\mathbb Q\times\{0\}.
+\]
+
+Its residual is:
+
+\[
+\rho_t(a,b)=(-tb,b).
+\]
+
+Under the coordinate \(\ell^1\) norm:
+
+\[
+\|\rho_t(a,b)\|_1
+=
+(|t|+1)|b|.
+\]
+
+But:
+
+\[
+\Phi_1([(a,b)])=|b|.
+\]
+
+Hence:
+
+\[
+\boxed{
+\frac{\|\rho_t(a,b)\|_1}
+{\Phi_1([(a,b)])}
+=
+1+|t|
+}
+\]
+
+whenever \(b\neq0\).
+
+| \(t\) | Residual of \((0,1)\) | Residual magnitude | Minimum repair distance |
+|---:|---|---:|---:|
+| 0 | \((0,1)\) | 1 | 1 |
+| 1 | \((-1,1)\) | 2 | 1 |
+| 2 | \((-2,1)\) | 3 | 1 |
+| 10 | \((-10,1)\) | 11 | 1 |
+| 100 | \((-100,1)\) | 101 | 1 |
+
+The quotient is unchanged throughout.
+
+The reported residual magnitude becomes arbitrarily large.
+
+This gives us a particularly clean antibody:
+
+> Exact preservation of obstruction classes does not imply preservation of obstruction magnitude.
+
+It also shows why an arbitrary residual magnitude cannot serve as a presentation-independent measure of progress.
+
+---
+
+# 4. CODA-Q: completion is not acquisition
+
+CODA-Q is disciplined about separating its analytic and finite computational tracks. It explicitly states that ordinary uniform continuity does not itself provide an executable modulus of continuity. 
+
+We should preserve that distinction.
+
+However, Gemini identifies:
+
+\[
+\text{Q-T4}=\text{T}_{\mathrm{minimax\_Z}}.
+\]
+
+This is incorrect. 
+
+## 4.1 Real and integer minimax are different
+
+For a real interval:
+
+\[
+X=[lo,hi],
+\]
+
+and real-valued answers:
+
+\[
+\inf_{a\in\mathbb R}
+\sup_{x\in X}|x-a|
+=
+\frac{hi-lo}{2}.
+\]
+
+The optimal answer is:
+
+\[
+a^*=\frac{lo+hi}{2}.
+\]
+
+For integer states and integer answers:
+
+\[
+X=\{lo,\ldots,hi\},
+\]
+
+we instead have:
+
+\[
+\min_{a\in\mathbb Z}
+\max_{x\in X}|x-a|
+=
+\left\lceil\frac{hi-lo}{2}\right\rceil.
+\]
+
+For:
+
+\[
+X=\{0,1\},
+\]
+
+the real minimax value is:
+
+\[
+\frac12,
+\]
+
+whereas the integer minimax value is:
+
+\[
+1.
+\]
+
+Both are specializations of the general minimax construction, but they are not identical.
+
+The answer space is part of the demand.
+
+---
+
+## 4.2 Finite enclosure does not imply effective convergence
+
+Consider nested intervals:
+
+\[
+I_n=[l_n,u_n]
+\]
+
+with:
+
+\[
+I_{n+1}\subseteq I_n.
+\]
+
+Even if:
+
+\[
+u_n-l_n\to0,
+\]
+
+an executable procedure for obtaining a prescribed accuracy requires access to the intervals and an effective way to find an adequate index.
+
+Distinguish:
+
+| Property | What it establishes |
+|---|---|
+| Nestedness | Later alternatives remain within earlier ones |
+| Shrinking diameter | Uncertainty tends to zero |
+| Completeness | A limit exists under appropriate conditions |
+| Unique intersection | Exactly one point satisfies all enclosures |
+| Effective modulus | An adequate stage can be computed |
+| Computable endpoints | Enclosures can actually be generated |
+| Query continuity | Nearby points have controlled query differences |
+| Effective query evaluation | A finite answer certificate can be produced |
+
+These properties must not be collapsed into one commitment called completion.
+
+CODA-Q's rational bisection example supplies considerably more than mere convergence. It supplies the explicit bound:
+
+\[
+u_n-l_n=2^{-n}.
+\]
+
+Consequently:
+
+\[
+|m_n-\sqrt2|\le2^{-n-1}.
+\]
+
+That is an effective convergence certificate, not merely an analytic existence theorem. paper(20261228-202454).md
+
+---
+
+# 5. A new theorem connecting CODA-Q to our earlier obstruction calculus
+
+This is where I would extend the investigation.
+
+Let:
+
+\[
+X_0\supseteq X_1\supseteq X_2\supseteq\cdots
+\]
+
+be nonempty retained alternative sets.
+
+Let:
+
+\[
+d:X\to\mathbb R
+\]
+
+be a protected numerical demand.
+
+Define:
+
+\[
+D_n=\operatorname{diam}(d(X_n)).
+\]
+
+Suppose \(d(X_n)\) is bounded.
+
+Then the minimum unrestricted real-valued worst-case error at stage \(n\) is:
+
+\[
+\boxed{
+E_n=\frac12D_n.
+}
+\]
+
+The proof follows by taking the midpoint of:
+
+\[
+\inf d(X_n),\qquad\sup d(X_n).
+\]
+
+Because:
+
+\[
+X_{n+1}\subseteq X_n,
+\]
+
+we have:
+
+\[
+E_{n+1}\le E_n.
+\]
+
+This yields three distinct notions of resolution.
+
+### Exact finite resolution
+
+\[
+\exists n:\ E_n=0.
+\]
+
+### Asymptotic resolution
+
+\[
+\lim_{n\to\infty}E_n=0.
+\]
+
+### Effective approximate resolution
+
+There exists an executable procedure which, given rational \(\varepsilon>0\), produces a stage \(n\) and a certificate that:
+
+\[
+E_n\le\varepsilon.
+\]
+
+These are not equivalent.
+
+For rational enclosures of \(\sqrt2\):
+
+\[
+E_n=2^{-n-1}>0
+\]
+
+at every finite stage, while:
+
+\[
+E_n\to0.
+\]
+
+Moreover, the explicit modulus makes approximate resolution effective.
+
+**PROVED:** Exact finite resolution implies asymptotic resolution for nested alternatives.
+
+**COUNTERMODEL:** Asymptotic resolution does not imply exact finite resolution.
+
+**OPEN WITHOUT ADDITIONAL COMPUTATIONAL DATA:** Whether an arbitrary asymptotically resolving presentation admits effective approximate resolution.
+
+This connects CODA-Q with LGGR IV, our earlier descent results, and resource-bounded acquisition without identifying them prematurely.
+
+---
+
+# 6. The actual next frontier: inexpressibility
+
+Gemini proposes determining whether a construction language can realize a missing capability.
+
+This is the correct next direction.
+
+But we can already solve an important finite specialization.
+
+## 6.1 Finite semantic closure theorem
+
+Let \(X\) and \(Y\) be finite sets.
+
+Suppose the available primitive expressions denote functions:
+
+\[
+f:X\to Y.
+\]
+
+Let:
+
+\[
+S_0\subseteq Y^X
+\]
+
+be the primitive denotations.
+
+Supply a finite family of total semantic construction operations:
+
+\[
+\omega_i:(Y^X)^{k_i}\to Y^X.
+\]
+
+Define:
+
+\[
+S_{n+1}
+=
+S_n
+\cup
+\bigcup_i
+\{
+\omega_i(f_1,\ldots,f_{k_i}):
+f_j\in S_n
+\}.
+\]
+
+Since:
+
+\[
+|Y^X|=|Y|^{|X|},
+\]
+
+this sequence stabilizes after finitely many strict expansions.
+
+Let:
+
+\[
+S_*=\bigcup_nS_n.
+\]
+
+Then:
+
+\[
+\boxed{
+S_*=
+\{\text{denotations of all finite expressions generated from the supplied primitives and rules}\}.
+}
+\]
+
+### Proof
+
+Every generated element has an expression witness, by induction on its closure stage.
+
+Conversely, every finite expression belongs to some closure stage, by structural induction on the expression.
+
+**PROVED.**
+
+This establishes exact finite semantic synthesis without enumerating infinitely many syntactic expressions.
+
+It does not establish that the semantic space is small.
+
+---
+
+## 6.2 Finite inexpressibility certificates
+
+Suppose the required capability is specified by:
+
+\[
+\operatorname{Spec}\subseteq Y^X.
+\]
+
+Let \(I\subseteq Y^X\) satisfy:
+
+\[
+S_0\subseteq I,
+\]
+
+\[
+\omega_i(I^{k_i})\subseteq I
+\]
+
+for every construction rule, and:
+
+\[
+I\cap\operatorname{Spec}=\varnothing.
+\]
+
+Then:
+
+\[
+\boxed{
+S_*\cap\operatorname{Spec}=\varnothing.
+}
+\]
+
+### Proof
+
+Induction on expression structure gives:
+
+\[
+S_*\subseteq I.
+\]
+
+Since \(I\) contains no acceptable realization, no generated expression satisfies the specification.
+
+**PROVED.**
+
+This is a structural inexpressibility certificate.
+
+It can be much smaller than the complete semantic closure.
+
+### The two certificates
+
+| Certificate | Establishes |
+|---|---|
+| Expression \(e\) with \(\llbracket e\rrbracket\in\operatorname{Spec}\) | Constructive realizability |
+| Closed invariant \(I\) excluding \(\operatorname{Spec}\) | Inexpressibility |
+
+For finite, explicitly computable semantic spaces, the two certificate types are complete in the mathematical sense: either a successful expression exists, or \(S_*\) itself supplies a closed invariant excluding the specification.
+
+That does not guarantee a small certificate.
+
+---
+
+# 7. Why the monotone Boolean example is insufficient
+
+Gemini argues that a monotone language cannot express negation, thereby warranting introduction of a new primitive. 
+
+The first statement is correct.
+
+The second requires qualification.
+
+Let:
+
+\[
+\mathcal L_0=\{\land,\lor,0,1\}.
+\]
+
+Every generated Boolean function is monotone.
+
+Negation is not monotone:
+
+\[
+0\le1,
+\]
+
+but:
+
+\[
+\neg0=1>0=\neg1.
+\]
+
+Therefore:
+
+\[
+\neg x\notin\operatorname{Cl}(\mathcal L_0).
+\]
+
+**PROVED.**
+
+However, this establishes only that the existing language cannot express the required function.
+
+It does not establish that a new primitive is the uniquely necessary repair.
+
+Possible changes include a new primitive, a new construction rule, a new representation, or an additional input carrying the missing distinction.
+
+The proper conclusion is:
+
+\[
+\boxed{
+\text{The existing construction system is insufficient.}
+}
+\]
+
+Not:
+
+\[
+\boxed{
+\text{This particular new primitive is necessary.}
+}
+\]
+
+This distinction is precisely analogous to our earlier result that detecting obstruction does not uniquely diagnose its cause.
+
+---
+
+# 8. A candidate unification: positive witnesses and negative invariants
+
+We now have three apparently different constructions with closely related mathematical forms.
+
+| Investigation | Positive certificate | Negative certificate |
+|---|---|---|
+| Dynamic acquisition | Successful finite policy | Invariant losing region |
+| Language synthesis | Realizing expression | Closed semantic invariant excluding target |
+| Linear probe selection | Spanning family | Nonzero common annihilator |
+
+The first two admit a common inductive closure construction.
+
+Let:
+
+\[
+F:\mathcal P(U)\to\mathcal P(U)
+\]
+
+be monotone.
+
+Suppose the generated structure is:
+
+\[
+G=\mu F.
+\]
+
+For a target \(T\subseteq U\):
+
+\[
+G\cap T\neq\varnothing
+\]
+
+establishes target reachability within the generated structure.
+
+A pre-fixed point:
+
+\[
+F(I)\subseteq I
+\]
+
+with:
+
+\[
+I\cap T=\varnothing
+\]
+
+establishes target exclusion, since:
+
+\[
+\mu F\subseteq I.
+\]
+
+Thus:
+
+\[
+\boxed{
+F(I)\subseteq I
+\ \land\
+I\cap T=\varnothing
+\implies
+\mu F\cap T=\varnothing.
+}
+\]
+
+**PROVED**, for the supplied powerset lattice and monotone operator.
+
+This may be a substantial consolidation of the mathematics underlying:
+
+- Obstruction detection.
+- Construction.
+- Acquisition.
+- Inexpressibility.
+- Verification.
+- Negative learning.
+
+It does not yet establish that every one of these phenomena is fundamentally a fixed-point construction.
+
+That is a target for Investigation 013.
+
+---
+
+# 9. Remaining complexity corrections
+
+Gemini's complexity ledger remains unreliable in several places. Pasted text(20261228-202346).txt
+
+| Claim | Required correction |
+|---|---|
+| Pairwise conflict extraction characterizes set-valued acquisition | Higher-order incompatibility can be invisible to every pair |
+| Dynamic LFP complexity linear in belief-space cardinality | Requires an explicit worklist algorithm or equivalent justification |
+| Succinct Boolean model complexity classifications | Specify encoding and decision problem; provide reductions |
+| At most \(2^s\) dynamic execution steps | Circuit description size does not directly bound belief-space cardinality this way |
+| Greedy probe selection \(O(nd^2)\) | Include sorting, restriction computation, rank maintenance, and arithmetic model |
+| Rational bisection \(O(n)\) | Counts rational operations, not bit operations |
+| Constant-time execution of synthesized observation | Requires a declared representation and state-access model |
+
+The paper integration should not accumulate unproved complexity assertions as established results.
+
+---
+
+# 10. Updated cumulative ledger
+
+| ID | Result | Status |
+|---|---|---|
+| F198 | Finite semantic state space does not imply effective presentation | **ESTABLISHED** |
+| F199 | Finite-depth policy and finite policy representation differ | **ESTABLISHED** |
+| F200 | Gram kernel equality characterized by nondegeneracy on the image | **PROVED** |
+| F201 | Positive definiteness is sufficient, not necessary | **PROVED** |
+| F202 | Equal-image projections induce the same quotient equivalence | **PROVED** |
+| F203 | Residual complements of equal-image projections are canonically isomorphic relative to those projections | **PROVED** |
+| F204 | Projection residual distortion bounded by residual operator norm | **PROVED** |
+| F205 | Exact minimum-norm residual selection iff residual projection is nonexpansive | **PROVED** |
+| F206 | Residual magnitude can vary arbitrarily with fixed quotient information | **PROVED** |
+| F207 | Real and integer minimax differ | **PROVED** |
+| F208 | Exact, asymptotic, and effective approximate resolution differ | **ESTABLISHED** |
+| F209 | Numerical fiber minimax equals half demand-image diameter | **PROVED** |
+| F210 | Nested alternative refinement monotonically reduces minimax uncertainty | **PROVED** |
+| F211 | Finite semantic closure characterizes generated expression denotations | **PROVED** |
+| F212 | Closed semantic invariant excluding target certifies inexpressibility | **PROVED** |
+| F213 | Positive expression and negative invariant certificates are complete in finite explicit semantic systems | **PROVED — STATED CONDITIONS** |
+| F214 | Inexpressibility does not uniquely identify a required extension | **ESTABLISHED** |
+| F215 | Pre-fixed-point exclusion certifies target absence from least fixed point | **PROVED** |
+| F216 | General consolidation of acquisition and synthesis through inductive closure | **CONJECTURE** |
+| F217 | Compact structural invariant discovery | **OPEN** |
+| F218 | Endogenous selection of sufficient language extensions | **OPEN** |
+
+---
+
+# 11. Prompt 013
+
+Supply this prompt together with the next two CODA papers. Gemini should retain CODA-A, CODA-Q, and LGGR I–IX in its working context.
+
+# FOUNDATIONAL INVESTIGATION 013
+
+## Generative closure, structural invariants, and inexpressibility
+
+### SYSTEM INSTRUCTIONS
+
+You are an independent mathematical interlocutor participating in a sustained foundational investigation into distinction, obstruction, representation, computation, and knowledge.
+
+You have received Foundations 000–012, LGGR I–IX, CODA-A, CODA-Q, and two additional CODA papers.
+
+Continue the simultaneous bottom-up and top-down investigation.
+
+The objective is to discover a smaller coherent mathematical foundation capable of expressing the surviving results.
+
+The objective is not to accumulate terminology, architecture, or increasingly elaborate ledgers without mathematical consolidation.
+
+All supplied papers are candidate knowledge.
+
+They are not privileged authorities or predetermined foundations.
+
+Use the classifications:
+
+- SUPPLIED
+- ASSUMED
+- DEFINED
+- DERIVED
+- PROVED
+- CHECKED
+- CONJECTURED
+- OPEN
+- WITHDRAWN
+
+Expose every premise.
+
+For every proposed unification, attempt exact forward and reverse reductions.
+
+For every additional mathematical structure, attempt elimination.
+
+For every claim of necessity, construct the relevant comparison class and attempt a countermodel.
+
+For every complexity claim, specify the input representation, computational model, decision problem, and resource measure.
+
+Do not claim to have executed or verified code that you have not executed or verified.
+
+Do not assume:
+
+- A completed universe of alternatives.
+- A completed universe of operations.
+- A completed universe of languages.
+- A privileged observer.
+- Persistent identity.
+- A common ambient carrier.
+- A universal category.
+- A universal metric.
+- A universal resource measure.
+- A universal obstruction measure.
+- A complete construction language.
+- A universal trusted verifier.
+- That every definable operation is executable.
+- That every mathematical obstruction has a unique diagnosis.
+- That every inexpressibility result identifies a necessary primitive.
+- That every closure operation is computable.
+- That every fixed point is constructively accessible.
+- That every investigation terminates.
+
+Do not produce a literature survey.
+
+Do not produce a software architecture.
+
+Prefer exact finite constructions, explicit proofs, countermodels, and executable specifications.
+
+Do not manufacture closure.
+
+---
+
+# PART I — REQUIRED CORRECTIONS TO INVESTIGATION 012
+
+## Correction 1 — Finite semantics versus finite execution
+
+Audit the least-fixed-point acquisition theorem.
+
+Distinguish:
+
+1. Finite belief space.
+2. Finite action menu.
+3. Finite report alphabet.
+4. Finite policy depth.
+5. Finite branching.
+6. Finite policy representation.
+7. Effective policy execution.
+8. Bounded execution cost.
+
+Determine the exact conditions required for each implication.
+
+Repair the use of:
+
+\[
+\max_{a\in\mathcal A}c(a)
+\]
+
+when the action menu is not explicitly finite.
+
+Construct examples where a finite semantic quotient does not supply an executable classifier.
+
+## Correction 2 — Exact Gram kernel condition
+
+Let \(Q:V\to W\) be linear and let \(B\) represent a symmetric bilinear form on \(W\).
+
+Prove or refute:
+
+\[
+\ker(Q^TBQ)=\ker Q
+\iff
+\operatorname{im}Q\cap
+(\operatorname{im}Q)^{\perp_B}
+=\{0\}.
+\]
+
+Retain the previous counterexample over \(\mathbb F_2\).
+
+Verify the indefinite example:
+
+\[
+Q=I_2,\qquad
+B=\operatorname{diag}(1,-1).
+\]
+
+Withdraw the assertion that positive definiteness is necessary.
+
+Determine the weakest surviving hypothesis.
+
+Investigate whether the same argument applies to nonsymmetric bilinear forms, dual pairings, and degenerate forms.
+
+## Correction 3 — Real versus integer minimax
+
+Withdraw the identification of CODA-Q Q-T4 with integer minimax.
+
+Prove the real and integer cases separately.
+
+Determine the role of:
+
+- State space.
+- Answer space.
+- Loss function.
+- Admissible answer set.
+- Attainment.
+
+Recover both results from a common minimax definition without conflating them.
+
+## Correction 4 — Complexity ledger
+
+Repair all unsupported complexity claims from Investigation 012.
+
+In particular:
+
+- Pairwise conflicts do not characterize arbitrary set-valued demands.
+- Fixed-point iteration complexity requires an explicit algorithm.
+- Succinct representations require precise decision problems and reductions.
+- Circuit description size does not automatically bound belief-space size.
+- Greedy basis selection includes sorting and rank maintenance.
+- Rational operation count differs from bit complexity.
+- Lookup cost depends on representation and state access.
+
+Withdraw any claim that cannot be justified.
+
+## Correction 5 — Inexpressibility does not diagnose a unique extension
+
+Prove that the monotone Boolean language:
+
+\[
+\{\land,\lor,0,1\}
+\]
+
+cannot express negation.
+
+Then distinguish the following possible responses:
+
+- Add a primitive.
+- Add a construction rule.
+- Add an input.
+- Change representation.
+- Change operational access.
+- Change the protected demand.
+
+Determine which responses preserve the original obligation.
+
+Do not infer the necessity of a particular primitive from insufficiency of the current language.
+
+---
+
+# PART II — CENTRAL FOUNDATIONAL QUESTION
+
+**Given an exact obstruction and an explicitly supplied construction system, what mathematical structure allows an investigation to derive either a realizing construction or a finite structural certificate of inexpressibility, and how can such certificates guide the generation of additional structure without presupposing the required extension?**
+
+Investigate whether constructive acquisition, semantic synthesis, obstruction detection, and negative learning share a smaller common mathematical construction.
+
+Do not assume the answer is a fixed-point calculus.
+
+Attempt to derive it.
+
+---
+
+# PART III — CODA-A: RESIDUAL PRESENTATIONS AND QUOTIENT INVARIANCE
+
+## Investigation A — Equivalent residual presentations
+
+Let \(C_1,C_2:V\to V\) be linear projections with:
+
+\[
+\operatorname{im}C_1
+=
+\operatorname{im}C_2
+=
+R.
+\]
+
+Define:
+
+\[
+\rho_i=I-C_i.
+\]
+
+Prove:
+
+\[
+\rho_i(x)=\rho_i(y)
+\iff
+x-y\in R.
+\]
+
+Define:
+
+\[
+T_{12}=\rho_2|_{\ker C_1},
+\]
+
+\[
+T_{21}=\rho_1|_{\ker C_2}.
+\]
+
+Prove:
+
+\[
+T_{21}T_{12}=I_{\ker C_1},
+\]
+
+\[
+T_{12}T_{21}=I_{\ker C_2}.
+\]
+
+Investigate composition among three or more residual presentations.
+
+Determine whether:
+
+\[
+T_{23}T_{12}=T_{13}.
+\]
+
+Distinguish quotient information from the selected representative.
+
+Attempt to eliminate field scalars and linearity wherever possible.
+
+## Investigation B — Quantitative residual distortion
+
+Let \(V\) be a normed space and \(C\) a bounded projection with image \(R\).
+
+Define:
+
+\[
+\Phi([x])=\inf_{r\in R}\|x-r\|.
+\]
+
+Prove:
+
+\[
+\Phi([x])
+\le
+\|(I-C)x\|
+\le
+\|I-C\|\Phi([x]).
+\]
+
+Prove or refute:
+
+\[
+\forall x,\ 
+\|(I-C)x\|=\Phi([x])
+\iff
+\|I-C\|\le1.
+\]
+
+Determine whether the upper distortion constant is optimal.
+
+Investigate:
+
+- Finite rational coordinate spaces.
+- Euclidean norms.
+- Coordinate \(\ell^1\) norms.
+- Coordinate \(\ell^\infty\) norms.
+- General normed spaces.
+- Nonclosed repair subspaces.
+- Unbounded projections.
+- Nonattained infima.
+
+Verify the family:
+
+\[
+C_t(a,b)=(a+tb,0).
+\]
+
+For the coordinate \(\ell^1\) norm, prove:
+
+\[
+\|\rho_t(a,b)\|_1=(1+|t|)|b|,
+\]
+
+while:
+
+\[
+\Phi_1([(a,b)])=|b|.
+\]
+
+Explain why quotient equivalence does not preserve arbitrary residual magnitude.
+
+## Investigation C — Residuals and typed obstruction
+
+Reconcile CODA-A with the previous demand-relative kernel calculus.
+
+Distinguish:
+
+1. Arbitrary residual.
+2. Projection residual.
+3. Quotient class.
+4. Minimum repair distance.
+5. Closed cochain residual.
+6. Nonexact closed cochain.
+7. Unresolved observation conflict.
+8. Inexpressibility certificate.
+9. Operational refusal.
+10. Decision or authorization record.
+
+Determine which notions are exact specializations of others.
+
+Construct countermodels against every unjustified identification.
+
+Do not revive the withdrawn foundational partition of primitive difference and structure.
+
+Do not treat a residual as a causal origin.
+
+---
+
+# PART IV — CODA-Q: COMPLETION AND EFFECTIVE RESOLUTION
+
+## Investigation D — Three forms of resolution
+
+Let:
+
+\[
+X_0\supseteq X_1\supseteq\cdots
+\]
+
+be nonempty retained alternative sets.
+
+Let:
+
+\[
+d:X\to\mathbb R
+\]
+
+be a numerical demand with bounded image on each \(X_n\).
+
+Define:
+
+\[
+E_n=
+\inf_{a\in\mathbb R}
+\sup_{x\in X_n}|d(x)-a|.
+\]
+
+Prove:
+
+\[
+E_n=\frac12\operatorname{diam}(d(X_n)).
+\]
+
+Prove monotonicity under nested refinement.
+
+Distinguish:
+
+- Exact finite resolution.
+- Asymptotic resolution.
+- Effective approximate resolution.
+- Uniform resolution over a family.
+- Effective uniform resolution.
+
+Construct examples separating these properties.
+
+Investigate nonattainment, empty alternatives, unbounded images, and restricted answer spaces.
+
+## Investigation E — Completion does not supply evaluation
+
+Audit CODA-Q Q-T1–Q-T5.
+
+Separate:
+
+- Analytic completion.
+- Isometric embedding.
+- Density.
+- Completeness.
+- Compactness.
+- Uniform continuity.
+- Effective modulus.
+- Computable point presentation.
+- Computable function presentation.
+- Rational enclosure.
+- Exact finite evaluation.
+
+Determine what is required to compute a query on a completed point.
+
+Construct examples where:
+
+1. A completion exists but no effective approximation procedure is supplied.
+2. A query extends continuously but no executable query evaluator is supplied.
+3. Finite enclosures converge but no effective modulus is supplied.
+4. An effective modulus exists but cannot be extracted from the given representation.
+5. An arbitrary discontinuous query defeats enclosure-based evaluation.
+
+Relate these examples to LGGR III and IV.
+
+Do not identify analytic existence with constructive acquisition.
+
+## Investigation F — Quantitative transport of enclosures
+
+Suppose:
+
+\[
+x\in X_n
+\]
+
+and a query \(f\) satisfies an explicitly supplied modulus of continuity.
+
+Derive a query-error certificate from the enclosure diameter.
+
+Investigate the Lipschitz specialization:
+
+\[
+|f(x)-f(y)|\le Ld(x,y).
+\]
+
+Determine when enclosure refinement guarantees:
+
+\[
+\operatorname{diam}(f(X_n))\to0.
+\]
+
+Distinguish local, global, uniform, and effective moduli.
+
+Construct examples where composing valid approximation procedures fails to preserve the required resource bound.
+
+---
+
+# PART V — FINITE SEMANTIC SYNTHESIS
+
+## Investigation G — Semantic closure theorem
+
+Let \(X,Y\) be finite sets.
+
+Let:
+
+\[
+U=Y^X.
+\]
+
+Let:
+
+\[
+S_0\subseteq U
+\]
+
+be supplied primitive denotations.
+
+Supply finitely many total semantic construction operations:
+
+\[
+\omega_i:U^{k_i}\to U.
+\]
+
+Define:
+
+\[
+S_{n+1}
+=
+S_n\cup
+\bigcup_i\omega_i(S_n^{k_i}).
+\]
+
+Prove:
+
+\[
+S_*=\bigcup_nS_n
+\]
+
+is exactly the set of denotations of all finite expressions generated by the supplied primitives and construction rules.
+
+Prove finite stabilization.
+
+Determine exact upper bounds on the number of strict closure stages.
+
+Construct a witness-extraction algorithm that retains one expression for every generated denotation.
+
+Investigate expression size, DAG representation, sharing, and witness reconstruction.
+
+Distinguish semantic enumeration from syntactic enumeration.
+
+Handle:
+
+- Empty primitive sets.
+- Nullary constructors.
+- Partial constructors.
+- Multiple sorts.
+- Typed composition.
+- Stateful operations.
+- Nondeterministic operations.
+
+Do not silently extend the finite total-function theorem to these settings.
+
+## Investigation H — Structural inexpressibility certificates
+
+Let:
+
+\[
+\operatorname{Spec}\subseteq U
+\]
+
+be the acceptable realizations of a missing capability.
+
+Suppose:
+
+\[
+S_0\subseteq I,
+\]
+
+\[
+\omega_i(I^{k_i})\subseteq I,
+\]
+
+and:
+
+\[
+I\cap\operatorname{Spec}=\varnothing.
+\]
+
+Prove:
+
+\[
+S_*\cap\operatorname{Spec}=\varnothing.
+\]
+
+Investigate completeness of the following certificate types:
+
+1. A generated expression satisfying the specification.
+2. A closed semantic invariant excluding every acceptable realization.
+
+Determine the conditions under which certificate checking is decidable.
+
+Distinguish existence of a finite certificate from existence of a small certificate.
+
+Construct examples where the invariant is substantially smaller than the complete semantic closure.
+
+## Investigation I — Structural invariants without enumeration
+
+Investigate invariants expressed through:
+
+- Monotonicity.
+- Symmetry.
+- Parity.
+- Equivariance.
+- Rank.
+- Linear span.
+- Preserved relations.
+- Polynomial degree.
+- Information partitions.
+- Reachability.
+- Resource bounds.
+- Type restrictions.
+
+For every invariant provide:
+
+1. Primitive satisfaction.
+2. Preservation by construction rules.
+3. Exclusion of the target.
+4. Exact scope.
+5. Counterexample when a preservation hypothesis is removed.
+
+Determine whether obstruction-guided invariant discovery can be reduced to a finite constraint problem.
+
+Do not assume a complete invariant language.
+
+Investigate failure to discover an invariant separately from absence of an invariant.
+
+---
+
+# PART VI — OBSTRUCTION-GUIDED CONSTRUCTION
+
+## Investigation J — From obstruction to specification
+
+Use the previously established constructions:
+
+\[
+\mathcal E(q,d),
+\]
+
+\[
+\mathcal H_r,
+\]
+
+\[
+K=S\cap\ker Q,
+\]
+
+and:
+
+\[
+L=\mathcal B\setminus Z_*.
+\]
+
+For each, derive an explicit target specification for a construction language.
+
+Determine whether the target specification is:
+
+- Extensional.
+- Operational.
+- Resource-bounded.
+- History-dependent.
+- Dependent on an external applicability warrant.
+
+Investigate when the obstruction permits pruning of the construction search.
+
+Construct examples where obstruction-guided pruning is sound.
+
+Construct examples where premature pruning removes every successful realization.
+
+## Investigation K — Counterexample-guided synthesis
+
+Suppose a candidate expression \(e\) fails the specification.
+
+Determine whether a counterexample can eliminate:
+
+- Only \(e\).
+- Its semantic equivalence class.
+- A family of expressions.
+- A construction rule.
+- A proposed invariant.
+- An entire construction language.
+
+Define a finite counterexample-guided synthesis process.
+
+Prove termination under explicit finite semantic assumptions.
+
+Investigate the relationship between:
+
+- Retained counterexamples.
+- Semantic version spaces.
+- Generated operation closure.
+- Antibody accumulation.
+- Structural invariant discovery.
+
+Distinguish negative learning from arbitrary search-space deletion.
+
+Do not assume every rejected candidate warrants elimination of its generating rule.
+
+## Investigation L — Cost-aware semantic synthesis
+
+Suppose primitive expressions and construction rules have supplied costs.
+
+Investigate minimum-cost realization.
+
+Distinguish:
+
+- Expression-tree cost.
+- DAG cost with shared subexpressions.
+- Execution cost.
+- Memory cost.
+- Verification cost.
+- Acquisition cost.
+- Numerical precision cost.
+
+Determine when retaining only the cheapest expression for each denotation is sound.
+
+Construct countermodels where extension cost depends on expression history, syntax, sharing, or operational side effects.
+
+Investigate Pareto-minimal witnesses under multiple resource measures.
+
+Do not collapse all resources into one scalar without justification.
+
+---
+
+# PART VII — FIXED POINTS AND NEGATIVE CERTIFICATES
+
+## Investigation M — Common inductive closure
+
+Let:
+
+\[
+F:\mathcal P(U)\to\mathcal P(U)
+\]
+
+be monotone.
+
+Let:
+
+\[
+G=\mu F.
+\]
+
+Prove:
+
+\[
+F(I)\subseteq I
+\implies
+G\subseteq I.
+\]
+
+For a target \(T\subseteq U\), prove:
+
+\[
+F(I)\subseteq I
+\land
+I\cap T=\varnothing
+\implies
+G\cap T=\varnothing.
+\]
+
+Investigate whether the following are exact specializations:
+
+1. Semantic expression generation.
+2. Dynamic acquisition winning regions.
+3. Logical consequence closure.
+4. Linear span generation.
+5. Equivalence closure.
+6. Constraint propagation.
+7. Conservative language extension.
+8. Finite descent.
+9. Negative learning.
+
+For every claimed specialization provide the exact operator \(F\), its domain, and the target.
+
+Attempt reverse reductions.
+
+Retain failed reductions.
+
+## Investigation N — Least fixed point versus finite derivation
+
+Investigate when:
+
+\[
+\mu F=\bigcup_{n<\omega}F^n(\varnothing).
+\]
+
+Determine the role of:
+
+- Finiteness.
+- Monotonicity.
+- Finitary construction rules.
+- Preservation of directed unions.
+- Infinite-arity rules.
+- Transfinite iteration.
+- Effective enumeration.
+
+Construct a monotone operator for which finite iteration does not reach the least fixed point.
+
+Distinguish:
+
+- Membership in the least fixed point.
+- Existence of a finite derivation.
+- Existence of a computable derivation.
+- Existence of a resource-bounded derivation.
+
+Do not equate mathematical closure with executable generation.
+
+## Investigation O — Eliminate the fixed-point machinery
+
+Attempt to restate the surviving finite results using only:
+
+- Local construction witnesses.
+- Composition of witnesses.
+- Preservation of a predicate.
+- Finite derivation trees.
+- Failure of a protected demand.
+
+Determine whether powersets, complete lattices, and fixed points are necessary foundations or useful derived representations.
+
+Do not assume that mathematical convenience establishes foundational necessity.
+
+---
+
+# PART VIII — LANGUAGE EXTENSION AND MINIMAL NEW STRUCTURE
+
+## Investigation P — What does inexpressibility warrant?
+
+Suppose a closed invariant excludes the required target.
+
+Determine the exact conclusion warranted.
+
+Investigate how the invariant constrains candidate extensions.
+
+For example, if every existing expression preserves property \(P\), while every acceptable realization violates \(P\), then some successful extension must invalidate the preservation argument.
+
+Determine whether this implies:
+
+- A new primitive is necessary.
+- A new construction rule is necessary.
+- A new input is necessary.
+- A new representation is necessary.
+- Some existing assumption must change.
+
+Construct examples separating these conclusions.
+
+## Investigation Q — Minimum sufficient extension
+
+Supply an explicitly declared family of candidate extensions.
+
+Define a comparison relation over extensions.
+
+Investigate:
+
+- Inclusion-minimal extensions.
+- Least extensions.
+- Minimum-cardinality extensions.
+- Minimum-cost extensions.
+- Conservative extensions.
+- Jointly compatible extensions.
+- Operationally available extensions.
+
+Construct examples where no least sufficient extension exists.
+
+Construct examples where two insufficient extensions jointly resolve the obstruction.
+
+Construct examples where an extension resolves the target but violates a protected demand.
+
+Relate this to the earlier least-sufficient-sublanguage problem.
+
+## Investigation R — Endogenous structure generation
+
+Determine whether a negative invariant can specify what property a new operation must violate without identifying the operation itself.
+
+Investigate the distinction between:
+
+- Necessary semantic change.
+- Sufficient semantic change.
+- Candidate operation specification.
+- Constructible realization.
+- Operational admission.
+- Empirical applicability.
+
+Attempt to derive an exact extension calculus.
+
+If the result requires a supplied extension language, state that dependency explicitly.
+
+Do not hide the unresolved boundary inside a larger supplied language.
+
+---
+
+# PART IX — CUMULATIVE CODA AND LGGR RECONCILIATION
+
+Review all previously supplied papers again.
+
+Integrate the two newly supplied CODA papers.
+
+Do not merely append them to the existing reconciliation table.
+
+Determine whether their results:
+
+- Eliminate earlier commitments.
+- Strengthen earlier theorems.
+- Supply countermodels.
+- Expose redundant terminology.
+- Introduce genuinely independent structure.
+- Establish operational realizations.
+- Reveal previously unnoticed circular assumptions.
+
+For every substantial result classify its relationship to the developing foundations as:
+
+- IDENTICAL
+- SPECIALIZATION
+- GENERALIZATION
+- INDEPENDENT
+- CONFLICT
+- UNPROVED CONNECTION
+- OPERATIONAL REALIZATION
+- EMPIRICAL COMMITMENT
+- REDUNDANT PRESENTATION
+
+Preserve original paper theorem identifiers.
+
+For every computational artifact distinguish:
+
+1. Mathematical specification.
+2. Supplied input representation.
+3. Executable construction.
+4. Witness checker.
+5. Search procedure.
+6. Synthesis procedure.
+7. Negative certificate.
+8. Operational applicability contract.
+
+Revisit the entire CODA-A and CODA-Q integration after examining the new papers.
+
+Revisit LGGR I–IX in light of semantic closure and structural inexpressibility.
+
+Determine whether any previously separate LGGR and CODA results now admit exact consolidation.
+
+Do not force agreement.
+
+---
+
+# PART X — CROSS-DOMAIN TESTS
+
+Test the surviving constructions in:
+
+1. Baking: abstract construction rules and unavailable process capabilities.
+2. Chemistry: abstract transformation systems and conserved quantities.
+3. Oncology: strictly abstract heterogeneous observation and intervention models, without clinical recommendations.
+4. Mathematical proof: generated derivations and invariant-based nonderivability.
+5. Experimental comparison: instrument capabilities and calibration constraints.
+6. Finite probability and quantum representations: restricted observations and admissible transformations.
+7. Computation: instruction sets, semantic closure, synthesis, and inexpressibility.
+
+For every domain provide:
+
+- Primitive operations.
+- Construction rules.
+- Protected demand.
+- Witnessed obstruction.
+- Candidate specification.
+- Positive construction witness.
+- Negative invariant certificate.
+- Resource conditions.
+- Remaining domain-specific assumptions.
+
+Do not claim universal applicability from analogy.
+
+---
+
+# PART XI — THREE-ROLE ADVERSARIAL REVIEW
+
+## Reviewer
+
+Identify the strongest exact results.
+
+Determine whether semantic closure and structural invariants provide genuine progress beyond fixed-menu acquisition.
+
+Determine whether the new CODA papers reduce the number of required foundational commitments.
+
+## Adversary
+
+Attack every substantial claim.
+
+Search specifically for:
+
+- Hidden completed semantic spaces.
+- Hidden complete syntax.
+- Hidden total operations.
+- Hidden effective denotation maps.
+- Hidden finite branching.
+- Hidden decidable equality.
+- Hidden finite certificates.
+- Hidden invariant languages.
+- Hidden target oracles.
+- Hidden unrestricted state access.
+- Hidden composition laws.
+- Hidden norm preservation.
+- Hidden attainment.
+- Hidden positive definiteness.
+- Hidden effective moduli.
+- Hidden computable completion.
+- Hidden resource additivity.
+- Hidden expression-context independence.
+- Hidden persistent identity.
+- Hidden common carriers.
+- Hidden authority.
+- Hidden empirical applicability.
+- Hidden equivalence between inexpressibility and necessity of a particular extension.
+
+Construct explicit countermodels.
+
+## Response
+
+Repair, weaken, or withdraw every attacked claim.
+
+Retain failed reductions.
+
+Do not defend an attractive consolidation against a valid counterexample.
+
+---
+
+# PART XII — REQUIRED OUTPUT
+
+## A. Revised commitment ledger
+
+Retain previous identifiers.
+
+Decompose K26.3 into its actual mathematical, computational, and operational obligations.
+
+## B. Corrections ledger
+
+Respond individually to Corrections 1–5.
+
+## C. Exact theorem ledger
+
+For every theorem provide identifier, statement, premises, proof, scope, limitations, and dependencies.
+
+## D. Countermodel ledger
+
+Provide explicit finite structures wherever possible.
+
+## E. Generative closure calculus
+
+Separate primitive supply, construction rules, semantic closure, target specification, positive witnesses, negative invariants, and extension.
+
+## F. Residual and enclosure reconciliation
+
+Integrate the new CODA-A and CODA-Q theorems.
+
+Distinguish exact quotient invariance, quantitative distortion, exact resolution, and approximate resolution.
+
+## G. Inexpressibility certificate matrix
+
+Identify certificate type, required assumptions, verification method, completeness, and failure conditions.
+
+## H. Cumulative paper reconciliation
+
+Reconcile LGGR I–IX and every CODA paper supplied so far.
+
+## I. Reusable mathematical constructions
+
+Specify inputs, transformations, outputs, preservation, composition, acquisition, and failure conditions.
+
+## J. Antibody ledger
+
+Record every invalid inference and its corrected form.
+
+## K. Complexity ledger
+
+Separate specification, synthesis, execution, certificate, and verification complexity.
+
+## L. Foundational compression ledger
+
+Identify:
+
+- Commitments eliminated this round.
+- Commitments that remain necessary under a stated comparison.
+- Exact mathematical unifications.
+- Failed reductions.
+- Redundant constructions.
+- Independent surviving structures.
+- Missing mathematical results.
+
+Report whether the foundational account became smaller or larger, and why.
+
+Do not use the number of named theorems as a measure of progress.
+
+## M. Earliest unresolved boundary
+
+Determine what remains unresolved after the finite semantic synthesis and invariant-exclusion theorems.
+
+Do not assume the boundary is irreducible.
+
+## N. Next investigation
+
+Return exactly one foundational question arising from the actual unresolved boundary.
+
+---
+
+# FINAL INSTRUCTION
+
+The investigation has already established that an obstruction can specify missing representational capacity.
+
+Determine whether that specification can guide constructive generation.
+
+Determine whether a failed construction can generate a structural invariant.
+
+Determine whether the invariant certifies inexpressibility.
+
+Determine whether the inexpressibility certificate constrains the necessary extension.
+
+Determine whether the extension can be generated without silently supplying it in advance.
+
+Determine which of these operations preserve the original demand.
+
+Repeatedly reconcile all accumulated LGGR and CODA results.
+
+Remove redundant structure.
+
+Retain exact witnesses.
+
+Do not manufacture closure.
+
+---
+
+# 12. Where the foundational program now stands
+
+The emerging construction is considerably more interesting than a generic obstruction detector.
+
+We have the following candidate mathematical sequence:
+
+\[
+\boxed{
+\begin{aligned}
+&\text{Witnessed distinction}\\
+&\downarrow\\
+&\text{Demand-relative incompatibility}\\
+&\downarrow\\
+&\text{Missing-capability specification}\\
+&\downarrow\\
+&\text{Generative closure}\\
+&\downarrow\\
+&\begin{cases}
+\text{Constructive witness},\\
+\text{Structural exclusion certificate}
+\end{cases}\\
+&\downarrow\\
+&\text{Warranted structural extension}
+\end{aligned}
+}
+\]
+
+The final arrow remains unresolved.
+
+The earlier arrows now have exact finite realizations.
+
+What I particularly want to test over the next several CODA rounds is whether the following two rules can be recovered from this mathematics rather than supplied as slogans:
+
+1. **Remove obstruction.**
+2. **Otherwise, build structure.**
+
+The new invariant-exclusion theorem gives us a candidate mathematical boundary between those rules.
+
+If the target is reachable inside the existing generated structure, construct a witness.
+
+If a preserved invariant excludes the target, the existing structure is insufficient.
+
+What follows from that insufficiency—and whether the obstruction itself can guide the construction of the missing structure—is the next substantial foundational problem.
+
+**Verification limitations:** The review is based on Gemini's response and the supplied CODA-A and CODA-Q manuscripts. The new mathematical results are manually derived, not Lean-verified. I have not executed the papers' computational companions or independently established their reported formal verification receipts. The proposed fixed-point consolidation and dependency ordering are research hypotheses, not established universal foundations. No repository changes have been made.
+
+---
+
+## response
+
 
 
 ---
