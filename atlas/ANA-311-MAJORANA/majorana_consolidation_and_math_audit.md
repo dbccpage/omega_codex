@@ -4,7 +4,7 @@
 
 - **YAML Inventory:** [majorana_files_inventory.yaml](majorana_files_inventory.yaml)
 - **Majorana Research DAG:** [majorana_research_dag.md](majorana_research_dag.md)
-- **Hypothesis register:** [qc_limits_hypothesis_register.md](../qc_limits_hypothesis_register.md)
+- **Hypothesis register:** [qc_limits_and_classical_solvers_dag.md — Hypothesis register (consolidated)](../qc_limits_and_classical_solvers_dag.md#hypothesis-register-consolidated)
 
 ---
 
