@@ -60,7 +60,7 @@
     {"claim_id": "H1", "mechanization_class": "PYTHON"},
     {"claim_id": "H2a", "mechanization_class": "LEAN"},
     {"claim_id": "H2b", "mechanization_class": "LEAN"},
-    {"claim_id": "H2c", "mechanization_class": "PYTHON"},
+    {"claim_id": "H2c", "mechanization_class": "LEAN"},
     {"claim_id": "H3", "mechanization_class": "SCOPE_FENCE"},
     {"claim_id": "H4", "mechanization_class": "SCOPE_FENCE"},
     {"claim_id": "H5", "mechanization_class": "PROSE"},

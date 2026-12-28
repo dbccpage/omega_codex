@@ -33,13 +33,10 @@ This writes PNG and PDF versions of two figures to `public_export/`.
 
 ## Lean 4
 
-The pinned toolchain is recorded in `lean4/lean-toolchain`.
+Use the repository's Lean 4.35.0 toolchain from the paper directory.
 
 ```bash
-cd lean4
-lake build LGGR2
-lake env lean check_axioms.lean
-cd ..
+lean -DwarningAsError=true lean4/LGGRII.lean
 ```
 
 Then scan only source files:
@@ -52,8 +49,9 @@ No match is expected. Build output is intentionally excluded from the archive.
 
 ## Paper artifacts
 
-The builder verifies the Lean target, refreshes `lean4/axiom_report.txt`, and
-uses Pandoc with the byte-pinned shared obstruction preamble. It then runs
+The following steps describe the separate publication package. The Lean
+dependencies for this revision are in `docs/lean_axioms.txt`. The publication
+builder uses Pandoc with the byte-pinned shared obstruction preamble. It then runs
 pdfLaTeX twice and writes the TeX and PDF beside the Markdown source.
 
 ```bash

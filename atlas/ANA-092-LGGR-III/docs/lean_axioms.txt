@@ -1,0 +1,68 @@
+'LGGR3.defect' does not depend on any axioms
+'LGGR3.defect_range' does not depend on any axioms
+'LGGR3.local_green_global_red' does not depend on any axioms
+'LGGR3.binary_signs' does not depend on any axioms
+'LGGR3.unrestricted_defect' depends on axioms: [propext]
+'LGGR3.zero_includes_joint_rejection' does not depend on any axioms
+'LGGR3.globalSum' does not depend on any axioms
+'LGGR3.localSum' does not depend on any axioms
+'LGGR3.defectSum' does not depend on any axioms
+'LGGR3.global_sub_local_eq_defect_sum' depends on axioms: [propext, Quot.sound]
+'LGGR3.binary_defect_cancellation' does not depend on any axioms
+'LGGR3.weightedDisagreement' does not depend on any axioms
+'LGGR3.weighted_disagreement_zero_iff' depends on axioms: [propext, Quot.sound]
+'LGGR3.zero_weight_can_hide_disagreement' does not depend on any axioms
+'LGGR3.phoneSamples' does not depend on any axioms
+'LGGR3.phone_totals' does not depend on any axioms
+'LGGR3.kernelResidual' does not depend on any axioms
+'LGGR3.scaledWeights' does not depend on any axioms
+'LGGR3.pairwiseProducts' does not depend on any axioms
+'LGGR3.boundaryProducts' does not depend on any axioms
+'LGGR3.groupConvolution' does not depend on any axioms
+'LGGR3.factorized_integer_kernel_has_zero_residual' depends on axioms: [propext]
+'LGGR3.permuted_integer_kernel_has_zero_residual' depends on axioms: [propext]
+'LGGR3.zero_residual_does_not_force_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LGGR3.Role' does not depend on any axioms
+'LGGR3.roles' does not depend on any axioms
+'LGGR3.six_roles' does not depend on any axioms
+'LGGR3.roles_exact' depends on axioms: [propext]
+'LGGR3.observerScore' does not depend on any axioms
+'LGGR3.observer_weights_can_change_a_score' does not depend on any axioms
+'LGGR3.observer_score_eq_iff' depends on axioms: [propext]
+'LGGR3.fixed_observation_preserves_defect' does not depend on any axioms
+'LGGR3.defect_transport' does not depend on any axioms
+'LGGR3.varying_output_can_be_always_wrong' does not depend on any axioms
+'LGGR3.Carrier' does not depend on any axioms
+'LGGR3.verdicts_do_not_identify_records' does not depend on any axioms
+'LGGR3.sameClass' does not depend on any axioms
+'LGGR3.carrierSetoid' does not depend on any axioms
+'LGGR3.quotient_evaluator_obstruction' depends on axioms: [Quot.sound]
+'LGGR3.quotient_evaluator_constant' depends on axioms: [Quot.sound]
+'LGGR3.quotient_descent_iff' depends on axioms: [Quot.sound]
+'LGGR3.defect_eq_iff_global_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LGGR3.mixed_global_with_constant_defect' depends on axioms: [propext]
+'LGGR3.quotient_obstruction_has_a_witness' does not depend on any axioms
+'LGGR3.Image' does not depend on any axioms
+'LGGR3.report' does not depend on any axioms
+'LGGR3.report_eq_iff' does not depend on any axioms
+'LGGR3.transport_exists_iff' depends on axioms: [Classical.choice]
+'LGGR3.invertible_transport_iff' depends on axioms: [Classical.choice]
+'LGGR3.equal_fibers_do_not_validate_chosen_transport' does not depend on any axioms
+'LGGR3.bigEndian' does not depend on any axioms
+'LGGR3.littleEndian' does not depend on any axioms
+'LGGR3.direct_agreement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LGGR3.transport_repairs' depends on axioms: [propext, Quot.sound]
+'LGGR3.unbounded_digits_collide' does not depend on any axioms
+'LGGR3.BytePair' does not depend on any axioms
+'LGGR3.encode' depends on axioms: [propext, Quot.sound]
+'LGGR3.readBig' depends on axioms: [propext, Quot.sound]
+'LGGR3.readLittle' depends on axioms: [propext, Quot.sound]
+'LGGR3.read_encode' depends on axioms: [propext, Quot.sound]
+'LGGR3.encode_read' depends on axioms: [propext, Quot.sound]
+'LGGR3.readLittle_swap' depends on axioms: [propext, Quot.sound]
+'LGGR3.byte_transport_roundtrip' depends on axioms: [propext, Quot.sound]
+'LGGR3.readLittle_injective' depends on axioms: [propext, Quot.sound]
+'LGGR3.diagonalWord' depends on axioms: [propext, Quot.sound]
+'LGGR3.directPasses' depends on axioms: [propext, Quot.sound]
+'LGGR3.direct_pass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LGGR3.byte_order_counts' depends on axioms: [propext, Quot.sound]

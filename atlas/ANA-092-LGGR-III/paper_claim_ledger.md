@@ -4,7 +4,7 @@
 **Date:** 2026-10-15 (evidence-capture baseline: 2026-10-15)\
 **Version:** 1.5.3\
 **Primary manuscript:** paper.md\
-**Evidence boundary:** paper-local Python, notebooks, Lean 4, and build scripts
+**Evidence boundary:** paper-local Python and Lean 4 sources
 
 This ledger records the claims retained by the thin synthesis paper. Earlier
 omnibus releases contained many interface-schema claims. Version 1.5.0 removes
@@ -16,26 +16,26 @@ declaration checks as semantic theorems.
 | ID | paper location | exact claim | type | evidence |
 |---|---|---|---|---|
 | LGGR3-C01 | §3.1 | For binary $e_1,e_2,e_g$, define $\Delta_E=e_g-e_1e_2$. | [DEFINITION] | Python EvaluatorVerdictTriple; Lean LGGR3.defect |
-| LGGR3-C02 | Proposition 1 | $\Delta_E\in\{-1,0,1\}$. | [PROVEN] | finite case split; Lean LGGR3.defect_range; Python classify_defect in test_classify_defect |
+| LGGR3-C02 | Proposition 1 | For binary inputs, $\Delta_E\in\{-1,0,1\}$ with the stated sign interpretations. | [PROVEN] | Lean LGGR3.binary_signs and LGGR3.defect_range. LGGR3.unrestricted_defect shows why the binary restriction matters. |
 | LGGR3-C03 | Proposition 2 | $(1,1,0)$ is a local-green/global-red witness with defect $-1$. | [PROVEN] | displayed substitution; Python and Lean witnesses |
 | LGGR3-C04 | Theorem 1 | On every finite sample, $\sum e_g-\sum e_1e_2=\sum\Delta_E$. | [PROVEN] | finite distributivity; Python audit_sample; Lean LGGR3.global_sub_local_eq_defect_sum |
 | LGGR3-C05 | Proposition 3 | Zero aggregate defect need not mean zero pointwise defects. | [PROVEN] | binary triples $(0,1,1)$ and $(1,1,0)$; Lean LGGR3.binary_defect_cancellation; Python AggregateAudit.has_aggregate_cancellation in test_mutation_09_aggregate_cancellation_then_pointwise_recovery |
 | LGGR3-C06 | §4.2 | The five archived triples have totals $(G,L,D)=(1,3,-2)$. | [WORKED EXAMPLE] | Python phone_test; Lean LGGR3.phone_totals |
 | LGGR3-C07 | Theorem 2 | If the composite integer weights are the flattened products of the boundary weight lists, the composite sum equals the sum over boundaries of left-sum times right-sum, and the residual is zero. | [PROVEN] | Lean LGGR3.factorized_integer_kernel_has_zero_residual; Python integer_kernel_residual_is_zero in test_integer_kernel_reindexes; Python audit_kernel_composition in test_explicit_boundary_bijection_and_unweighted_kernel. Real exponentials remain PL-025-8. |
-| LGGR3-C08 | Theorem 3 | If $E$ factors through $X/{\sim}$, it is constant on each equivalence class. | [PROVEN] | necessity only; Lean LGGR3.quotient_evaluator_constant does not construct the descended function or prove uniqueness, which remain the prose theorem; Python quotient_class_violations in test_actual_quotient_classes_construct_descended_evaluator |
-| LGGR3-C09 | Corollary 3.1 | Equivalent carrier elements with different verdicts obstruct evaluator descent. | [PROVEN] | Lean LGGR3.quotient_evaluator_obstruction; Python descend_evaluator in test_actual_mixed_class_blocks_descent |
-| LGGR3-C10 | §7 | The six-role overlay is one common defect record with role-specific context fields. | [DEFINITION] | Python data model |
+| LGGR3-C08 | Theorem 3 | A Boolean evaluator has a unique descent to the quotient exactly when it is constant on every class. | [PROVEN] | Lean LGGR3.quotient_descent_iff and LGGR3.quotient_evaluator_constant. Python descend_evaluator on finite records. |
+| LGGR3-C09 | Corollary 3.1 | Mixed verdicts obstruct descent of the evaluator. A fixed local product transfers the obstruction to the defect. | [PROVEN] | LGGR3.quotient_evaluator_obstruction and LGGR3.defect_eq_iff_global_eq. LGGR3.mixed_global_with_constant_defect shows what fails without the fixed product. |
+| LGGR3-C10 | §7 | Six role labels use a common verdict record with supplied context. | [DEFINITION] | Lean LGGR3.roles_exact checks enumeration only. Python RoleOverlay accepts context labels without proving adequacy. |
 | LGGR3-C11 | Proposition 4 | For $S_w(R)=wR$, changing $w$ can change the score of fixed $R$. | [PROVEN] | witness $(R,w,w')=(1,1,2)$; Lean LGGR3.observer_weights_can_change_a_score; Python observer_score in test_observer_score_and_fixed_observation |
-| LGGR3-C12 | Proposition 5 | A map that preserves $(e_1,e_2,e_g)$ preserves $\Delta_E$. Equal verdict triples are not equal observations. | [PROVEN, CONDITIONAL + fixed verdicts] | substitution; Python fixed_verdicts_preserve_defect, with fixed_observation_preserves_defect kept as an alias; Lean LGGR3.fixed_observation_preserves_defect |
+| LGGR3-C12 | Propositions 5–6 | Preserving all three verdicts preserves the signed defect. Equal verdict triples need not identify the same observation. | [PROVEN, CONDITIONAL] | LGGR3.fixed_observation_preserves_defect, LGGR3.defect_transport and LGGR3.verdicts_do_not_identify_records. |
 | LGGR3-C13 | §8 | The paper uses a signed comparison defect, not a claimed $C^0\to C^1\to C^2$ cochain complex. | [SCOPE FENCE] | ordinary-language scope statement in the manuscript |
-| LGGR3-C14 | §10 | Constant-output rejection is not a general detector-adequacy certificate. | [OPEN] | PL-025-6 |
+| LGGR3-C14 | §10 | Variation in output alone cannot certify accuracy. A task-specific adequacy test remains open. | [COUNTEREXAMPLE / OPEN] | LGGR3.varying_output_can_be_always_wrong, PL-025-6. |
 | LGGR3-C15 | §11 | Sheaf, contract, weighted-automata, and monadic formalisms are related languages, not identified theories. | [INTERPRETIVE] | cited primary literature |
 
 ## 2. Paper-to-Lean boundary
 
-The nested Lake library is LGGR3. Its exported theorem names are stable
-republication handles. A MECHANIZED row means Lean checks the displayed finite
-statement; it does not upgrade a stronger prose claim.
+The file `lean4/LGGRIII.lean` defines namespace `LGGR3`. The
+[claim map](docs/lean_claim_map.md) distinguishes the checked statements,
+their counterexamples and the remaining obligations.
 
 | claim | exported declaration | status | exact limitation |
 |---|---|---|---|
@@ -46,22 +46,19 @@ statement; it does not upgrade a stronger prose claim.
 | C05 | LGGR3.binary_defect_cancellation | MECHANIZED | two explicit binary verdict triples with nonzero cancelling defects. Python test_mutation_09_aggregate_cancellation_then_pointwise_recovery |
 | C06 | LGGR3.phone_totals | MECHANIZED | fixed five-trace fixture. Python test_phone_test_exact_totals |
 | C07 | LGGR3.factorized_integer_kernel_has_zero_residual | MECHANIZED | Lean integer reindexing of factorized weights. Python test_integer_kernel_reindexes. Real exponential kernel remains PL-025-8 |
-| C08 | LGGR3.quotient_evaluator_constant | MECHANIZED | necessity only: a descended Boolean evaluator is constant on each class. Constructive existence and uniqueness remain the prose theorem. Python test_actual_quotient_classes_construct_descended_evaluator |
+| C08 | LGGR3.quotient_descent_iff | MECHANIZED | Existence and uniqueness for Boolean evaluators on any setoid. Python test_actual_quotient_classes_construct_descended_evaluator. |
 | C09 | LGGR3.quotient_evaluator_obstruction | MECHANIZED | obstruction for any equivalent pair with mixed Boolean verdicts. Python test_actual_mixed_class_blocks_descent |
-| C10 | LGGR3.six_roles | MECHANIZED-PARTIAL | length of the declared six-item role list only |
+| C10 | LGGR3.roles_exact | MECHANIZED-PARTIAL | Length, coverage and no duplicate constructors. No interpretation of the labels. |
 | C11 | LGGR3.observer_weights_can_change_a_score | MECHANIZED | integer weighted score. Python test_observer_score_and_fixed_observation |
-| C12 | LGGR3.fixed_observation_preserves_defect | MECHANIZED | fixed input verdicts, which are not the same fact as equal observations. Python test_observer_score_and_fixed_observation |
-| C14 | — | PROSE / OPEN | no detector-adequacy theorem |
+| C12 | LGGR3.defect_transport | MECHANIZED | Assumes all verdicts commute with the supplied map. Python checks equality of individual triples. |
+| C14 | LGGR3.varying_output_can_be_always_wrong | COUNTEREXAMPLE / OPEN | No positive task-specific adequacy theorem. |
 
-The public file exports only definitions and finite statements used by this
-map. The byte-order `Nat` example is not a sixteenth claim.
-`LGGR3.direct_agreement_iff` states that the two-byte big-endian and
-little-endian values agree exactly when the bytes are equal.
-`LGGR3.transport_repairs` states that swapping the bytes restores the
-big-endian value. Both specialize the fiber-transport criterion in the
-manuscript. They do not re-prove Volume I's path-kernel theorem. The older
-schema-oriented modules are not in this package and are not current claim
-evidence.
+The byte-order example illustrates transport. LGGR3.transport_exists_iff
+characterizes existence on realized reports, and LGGR3.invertible_transport_iff
+characterizes invertibility. LGGR3.equal_fibers_do_not_validate_chosen_transport
+refutes the stronger claim about a preselected function. LGGR3.direct_pass_iff
+and LGGR3.byte_order_counts verify the direct count, while
+LGGR3.byte_transport_roundtrip covers all transported inputs.
 
 ## 3. Python binding
 

@@ -28,11 +28,10 @@ changing its mathematics. The main results are elementary but useful:
 the defect has a three-way sign classification; finite sums obey an exact
 global-minus-local identity; cancellation of a total defect does not imply
 pointwise agreement; and an evaluator cannot descend to a quotient if it
-assigns different verdicts to equivalent carrier elements. A tested Python
-implementation, seven teaching and verification notebooks, and a Lean 4 library
-accompany the paper. The Lean library checks the finite integer statements and
-the quotient obstruction. The real-valued weighted-kernel theorem remains
-conditional on the explicit hypotheses inherited from LGGR I [8].
+assigns different verdicts to equivalent carrier elements.
+Lean checks integer sums, quotient descent and transport on
+realized images. The real-valued weighted-kernel result is conditional
+on the composition hypotheses inherited from LGGR I [8].
 
 ## 1. Why this matters
 
@@ -45,8 +44,7 @@ different, but each can ask the same concrete question:
 > its two parts?
 
 Writing that discrepancy down prevents a locally successful pipeline from
-being summarized by a single misleading green status. The overlay is small
-enough to replay and strict enough to reject malformed inputs.
+being summarized by a single misleading green status. The Python guards check the input formats described below.
 
 ## 2. Scope
 
@@ -54,25 +52,46 @@ The results concern finite binary evaluations and declared integer or real
 weights. They do not establish reliability for an arbitrary agent,
 organization, software stack, or physical system. A zero observed defect is
 sample-relative and can also be produced by an empty sample or an
-uninformative evaluator. The real exponential kernel is proved here only
-conditionally in prose, not fully mechanized in Lean. The six-role
+uninformative evaluator. The proof for the real exponential kernel is conditional and appears
+in prose. Lean checks its integer list counterpart. The six-role
 interpretation is a recording convention, not an empirical adequacy result,
 and the related-work comparisons do not identify this model with another
 theory. These are the standing caveats for every result below.
 
 ## 2.1 One compositional failure
 
-The central failure in this package is a byte-order mismatch. Let the domain be the integers \(0,\ldots,2^{16}-1\). The producer encodes \(x=256a+b\) as the big-endian pair \(p(x)=(a,b)\). The consumer reads a pair as a little-endian integer \(c(a,b)=a+256b\). Both maps are injective on the pairs they use. Their direct composition is not the identity: \(258=256\cdot 1+2\) is encoded as \((1,2)\) and decoded as \(513\). Direct agreement holds exactly when \(a=b\), so \(256\) of the \(65536\) domain values pass and the failure fraction is \(255/256\). The transport \(\tau(a,b)=(b,a)\) reverses the two bytes. On this domain, \(c\circ\tau\circ p\) is the identity, so every transported value passes.
+Consider a byte-order mismatch. Let the domain be the integers \(0,\ldots,2^{16}-1\). The producer encodes \(x=256a+b\) as the big-endian pair \(p(x)=(a,b)\). The consumer reads a pair as a little-endian integer \(c(a,b)=a+256b\). Both maps are injective on the pairs they use. Their direct composition is not the identity: \(258=256\cdot 1+2\) is encoded as \((1,2)\) and decoded as \(513\). Direct agreement holds exactly when \(a=b\), so \(256\) of the \(65536\) domain values pass and the failure fraction is \(255/256\). The transport \(\tau(a,b)=(b,a)\) reverses the two bytes. On this domain, \(c\circ\tau\circ p\) is the identity, so every transported value passes.
 
 The same picture separates three situations.
 
 1. **Incompatible transport of two injective encodings.** Here \(p\) and the little-endian reading are both injective, and the failure is the missing transport. Reversing the bytes repairs every value in this finite domain.
-2. **Fiber obstruction.** A report can identify states that require different answers. If \(x\sim y\) while the required verdicts differ, no evaluator descends to that quotient. That is Theorem 3. It is not the same fact as a missing byte swap.
-3. **Numerical collapse of a nonzero quantity to float zero.** In binary64, \(\exp(-1000)=0\) and \(\exp(-500)^2=0\). Those float zeros are not verified kernel equalities, and they are not exact mathematical zeros.
+2. **Fiber obstruction.** A report can identify states that require different answers. If \(x\sim y\) while the required verdicts differ, that verdict function cannot descend to the quotient. That is Theorem 3. It is not the same fact as a missing byte swap.
+3. **Numerical collapse of a nonzero quantity to float zero.** With binary64 rounding to nearest, computing \(\exp(-1000)\) or squaring the computed value of \(\exp(-500)\) produces zero. Those float zeros are not verified kernel equalities, and they are not exact mathematical zeros.
 
-The transport criterion is a specialization of existing fiber-descent mathematics, not a new theorem. Let \(p:X\to R\) and \(q:X\to S\) be realized encodings, and let \(\tau\) send the realized image of \(p\) into \(S\). Then \(q=\tau\circ p\) on that image if and only if \(p(x)=p(y)\) implies \(q(x)=q(y)\). Transport between the two realized images is invertible if and only if the kernels agree: \(p(x)=p(y)\) if and only if \(q(x)=q(y)\). The path-level composition theorem is Volume I, Theorem 1, the evaluated path-kernel identity [8]. This paper does not re-derive it.
+For maps $p:X\to R$ and $q:X\to S$, a transport
+$\tau:p(X)\to q(X)$ satisfying $q(x)=\tau(p(x))$ for all $x$ **exists**
+exactly when $p(x)=p(y)$ implies $q(x)=q(y)$. Necessity follows by applying
+$\tau$. For sufficiency, assign $q(x)$ to the report $p(x)$. The implication
+makes the answer independent of the representative. Such a transport is
+invertible exactly when the converse implication holds too, because then the
+same construction works in reverse. These statements concern the realized
+images, so neither requires an extension to unused reports.
 
-The exhaustive control is the production fixture `code/byte_order_transport.py`: encode big-endian, decode little-endian, transport by reversing bytes, on `range(2**16)`. It records `direct_pass = 256`, `transported_pass = 65536`, and failure fraction \(255/256\). The Lean companion checks the same `Nat` arithmetic. `bigEndian 1 2 = 258`, `littleEndian 1 2 = 513`, and `littleEndian 2 1 = 258`, through `LGGR3.direct_agreement_iff` and `LGGR3.transport_repairs`. Those declarations are not an additional claim-ledger row.
+A particular candidate must still satisfy the equation. For example, take
+both encodings to be the Boolean identity. The fibers agree, yet negation
+sends each input to the wrong value. Lean checks the two existence criteria
+and this counterexample in `transport_exists_iff`, `invertible_transport_iff`
+and `equal_fibers_do_not_validate_chosen_transport`.
+
+The arithmetic identities `direct_agreement_iff` and `transport_repairs`
+hold on all naturals. Injectivity needs bounded digits. For example, the
+unbounded pairs $(0,256)$ and $(1,0)$ both give 256 in big-endian arithmetic.
+For bounded bytes, `direct_pass_iff` lists precisely the diagonal words,
+`byte_order_counts` counts them without duplicates, and
+`byte_transport_roundtrip` covers every 16-bit word.
+The independent Python scan in `code/byte_order_transport.py` enumerates
+the same domain. The fraction describes that enumeration, not a sampled
+failure rate.
 
 ## 3. Finite evaluator calculus
 
@@ -110,7 +129,8 @@ $$
 **Proof.** Both $e_g$ and $e_1e_2$ are binary, so their difference has one of
 the three displayed values. $\square$
 
-The signs are retained. Replacing $\Delta_E$ by $|\Delta_E|$ is useful for
+The bit restriction matters. Without it $(0,1,n)$ gives any integer $n$.
+Zero includes both $(0,0,0)$ and $(1,1,1)$. Replacing $\Delta_E$ by $|\Delta_E|$ is useful for
 magnitude summaries but loses the direction of disagreement.
 
 ### 3.3 A one-trace counterexample
@@ -189,7 +209,9 @@ Consider:
 | 5 | 0 | 0 | 0 | 0 |
 
 The totals are $G=1$, $L=3$, and $D=-2$, hence $1-3=-2$. The companion
-Python test and Lean theorem compute these same integers.
+Python test and Lean theorem compute the same integers. Volume I uses
+different local bits in rows 4 and 5. Each of those rows still has local
+product zero and global verdict zero in both volumes.
 
 ## 5. Evaluated path kernels
 
@@ -257,12 +279,15 @@ where $w_r(\gamma_2,\gamma_1)=\exp[-\lambda(C_r(\gamma_2)+C_r(\gamma_1))]$ (mult
 by proposal masses when applicable). The evaluated partition-function discrepancy is
 thus directly the weighted sum of local evaluator defects $\Delta_E(\gamma_2,\gamma_1)$.
 
-The Lean companion formally mechanizes the integer reindexing. If the composite weight list
-equals the flattened products of the boundary weight lists, the composite sum
-equals the sum over boundaries of left-sum times right-sum, and the residual
-is zero. The Python implementation computes the G1 bijection and G2--G4 from
-concrete finite path records and checks that integer identity on integer
-lists. Real exponentials remain outside both mechanizations.
+Lean checks a finite integer identity for the supplied lists of
+contributions. Reordering the flattened products preserves the sum.
+The converse fails. For the single group with lists [1] and [1,1], the
+product list is [1,1]. The composite list [0,2] has the same sum but
+different entries. Thus zero residual cannot certify factorization or
+a bijection of paths. The Python integer check requires exact list equality.
+The separate Python path audit checks G1–G4 on the supplied records and
+reports numerical status separately. The real exponential theorem remains
+outside the Lean proof.
 
 ## 6. Quotient descent and carrier mixing
 
@@ -291,11 +316,13 @@ if $\bar E'$ also satisfies $\bar E'(q(x))=E(x)$ for all $x$, then for every $[x
 verdicts, the evaluator does not descend to the quotient.
 
 
-The Lean companion's `quotient_evaluator_constant` and
-`quotient_evaluator_obstruction` cover necessity and obstruction, and
-`quotient_obstruction_has_a_witness` shows that the obstruction is inhabited.
-Constructive existence of the descended function, and uniqueness, remain this
-prose theorem. Ledger row C08 stays the narrowed constancy statement.
+Lean proves existence and uniqueness in `quotient_descent_iff` for
+an arbitrary setoid. The obstruction concerns the particular evaluator.
+It transfers to the signed defect if the local product is constant on
+each class, since then subtracting it preserves any difference in global
+verdicts. Without that condition, a class can contain $(0,1,0)$ and
+$(1,1,1)$. Their global verdicts differ but both defects are zero.
+See `defect_eq_iff_global_eq` and `mixed_global_with_constant_defect`.
 
 ## 7. The six-role overlay
 
@@ -317,13 +344,12 @@ declared; it does not change the defect formula.
 | continuum shadow | Is a finite calculation being kept distinct from a limit statement? |
 | action and alignment | Is residual feedback routed as feedback rather than relabeled as success? |
 
-These questions specify what context must be recorded. They do not add a
-seventh role and do not turn a declared field into evidence that a real
-evaluator is adequate. A role record carries a context status, either
-descriptive or schema-validated. Descriptive is the default. The tuple
-`(("scope", "declared"),)` is descriptive context. It is not schema-validated,
-and it is not evidence-backed. PL-025-9 is unchanged: role-readiness fields
-are not theorem evidence.
+Lean checks that the list covers the six constructors without duplicates.
+The table gives suggested checks for each role. Python validates the role
+name, nonempty key/value pairs and a supplied status label. It does not
+test whether those pairs answer the role-specific questions. A caller
+can label a record `schema_validated` without supplying trace evidence.
+The `evidence_backed` property always returns false.
 
 ### 7.1 Observation envelope
 
@@ -333,14 +359,16 @@ $S_w(R)=wR$, changing $w$ can change the score of the same residual.
 **Proof.** Take $R=1$, $w=1$, and $w'=2$. Then
 $S_w(R)=1\ne2=S_{w'}(R)$. $\square$
 
-Scores from different envelopes should therefore not be compared without an
-explicit transport rule.
+For integer inputs, equality of the two scores is equivalent to
+$(w-w')R=0$. Thus changing the weight changes the score exactly when
+the residual is nonzero. The example alone supplies no rule for
+comparing observation contexts.
 
-### 7.2 Integration does not erase a defect
+### 7.2 Preserving verdicts under transport
 
 **Proposition 5 (fixed verdicts).** If a later stage leaves the verdict
 triple $(e_1,e_2,e_g)$ unchanged, it leaves $\Delta_E$ unchanged. Equal
-verdict triples are not equal observations: the carrier, the transport, and
+verdict triples need not identify the same observation because the carrier, the transport, and
 the context may still differ.
 
 **Proof.** $\Delta_E$ is a function of that triple. Substituting the same
@@ -361,37 +389,21 @@ $\Delta_E$. $\square$
 
 ## 8. What is recorded
 
-For each finite observation the package records the two local verdicts, the
-composite verdict, their signed difference, the role in which the comparison
-was made, and enough context to tell whether the compared quantities share a
-carrier, transport rule, and observation scale. A zero says only that the
-composite verdict equals the product of the local verdicts for that record.
-When pointwise defects cancel, the pointwise list is retained. When an
-evaluator varies inside a declared equivalence class, quotient evaluation is
-refused. This paper defines no repair procedure or cochain complex.
+The implementation computes the signed difference from three supplied
+bits. The role overlay can attach descriptive context. Whether the
+context suffices to compare carriers, transport rules or observation
+scales remains a separate question. The pointwise list records disagreements
+even if they cancel. The byte swap is one specific repair. No general
+repair algorithm or cochain complex is defined.
 
 ## 9. Reproducible implementation
 
-The package contains:
-
-- a Python reference implementation of the finite records and guards;
-- tests for valid inputs, invalid inputs, and twelve break-and-recover
-  mutations;
-- seven teaching and verification notebooks, each with plots and optional
-  interactive exploration;
-- a Lean 4 library for the integer identities and quotient
-  statements, plus a current theorem-level axiom report;
-- deterministic scripts for figures, the manuscript build, checksums, and the
-  release archive.
-
-`research/legacy_omnibus/` and `docs/rt/` are not in this package. Tracked
-trees examined for this repair, including commit
-`bc514db18c3e89eb996f310830e5a048451e6eeb`, do not contain those directories.
-The version 1.5.0 change log dated 2026-09-18 is the prose that says an
-earlier omnibus was retained under `research/legacy_omnibus/` and records the
-DOI lineage `10.5281/zenodo.20675954`. The metadata in this package does not
-assert that upload. Both omitted directories are excluded from release
-evidence and are not current claim evidence.
+This directory contains the standalone source `lean4/LGGRIII.lean`,
+the [Lean claim map](docs/lean_claim_map.md), the
+[dependency report](docs/lean_axioms.txt), Python examples and tests.
+The [quick start](docs/quick_start.md) gives the checks available in this
+checkout. Publication notebooks and archive builders are separate from
+the evidence cited here.
 
 ## 10. Falsifiability
 
@@ -404,16 +416,18 @@ result or expose an implementation mismatch:
 4. a quotient evaluator is produced despite two equivalent elements receiving
    different verdicts;
 5. the implementation reports G1, G2, G3, or G4 as satisfied although the
-   concrete path records violate the corresponding condition; or
-6. a notebook result cannot be reproduced from the archived environment.
+   concrete path records violate the corresponding condition, or
+6. the byte-order scan gives a different count from the bounded proof.
 
 A failed hypothesis places the record outside the theorem’s applicable case; it
 does not refute the conditional theorem. Mathematical counterexamples,
 implementation discrepancies, and environmental reproducibility failures are
 distinct outcomes.
 
-The executable constant-output check is only a basic falsifier; the stronger
-task-specific adequacy obligation stated in Section 2 remains open.
+A nonconstant output sample cannot certify correctness. On the two
+Boolean inputs, negation produces both outputs and is always wrong for
+the identity task. Lean checks this in `varying_output_can_be_always_wrong`.
+A task-specific adequacy result remains open.
 
 ## 11. Related work
 
@@ -431,12 +445,11 @@ replayable evaluator overlay.
 
 ## 12. Conclusion
 
-The useful object is the signed discrepancy
-$\Delta_E=e_g-e_1e_2$. It survives changes of role name, exposes
-local-green/global-red traces, adds linearly over finite samples, and refuses
-quotient descent when an evaluator varies inside an equivalence class.
-Everything else in the overlay is context: which carrier, transport,
-observation envelope, and replay data make a comparison meaningful.
+The signed discrepancy $\Delta_E=e_g-e_1e_2$ depends on the supplied
+verdicts. Its sum records the net difference in pass counts. Opposite
+errors can cancel, so the pointwise list carries additional information.
+To decide whether a verdict or defect can be recovered from a quotient,
+check constancy of that specific quantity on each class.
 
 ## References
 
