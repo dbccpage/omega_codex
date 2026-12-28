@@ -1,4 +1,5 @@
 # The Anomalon Project
+
 ## The fundamental question
 
 **How can a system learn, from its own failures, which distinctions a demand forces it to make and which distinctions its present way of asking the question has imposed?**
@@ -16,7 +17,7 @@ In a recorded Omega experiment, two ways of keeping a record each answered **80 
 Three sources each supplied one bit. A question asked whether a chosen nonempty subset of those bits contained an odd number of ones. Across eight possible worlds and ten rounds, the question changed. After each round the system kept either the underlying evidence or just the latest answer and its dependencies. Before buying another observation, the evaluator asked which of the seven questions the retained record still settled.
 
 | Clean run, at most two reads per round | Current answers correct | Questions still answerable after rounds 1, 2, 3 and 10 | Total reads |
-|---|---:|---:|---:|
+| --- | ---: | ---: | ---: |
 | Evidence retained by a checklist | 80/80 | 1, 3, 7, 7 | 24 |
 | Evidence retained by a ledger | 80/80 | 1, 3, 7, 7 | 24 |
 | Latest answer retained | 80/80 | 1, 1, 1, 1 | 104 |
@@ -87,7 +88,7 @@ For a single readout, suppose the task supplies a pseudometric on answers. If on
 Three kinds of change have different obligations.
 
 | Change | What survives | What Omega owes |
-|---|---|---|
+| --- | --- | --- |
 | A new presentation of the same demand | The original success criterion | A translation and replay that recover the required result under the original terms. |
 | A new operation on an existing presentation | Every protected continuation | A preservation argument, or the first separating continuation found. Include the case where only one side refuses. |
 | A new or revised demand | The record of what the previous answer established | Retain the old demand by name. Recheck the new demand, recover missing evidence or state exactly why the old representation is insufficient. |
@@ -103,7 +104,7 @@ To replay a failure across a change of presentation, carry the two cases that ex
 The sixth round gives a precise example of the problem a learning system inherits. Read the three positions as roles local to each account. The first report reads `001`, the second `011`, and the demanded answers on the first side are `010`. A bridge `b` pairs role `i` with role `b(i)`. The reader receives the pair of reported bits. Here `102` means role 0 goes to 1, role 1 to 0 and role 2 to 2. [8]
 
 | What the reader gets | What it can recover |
-|---|---|
+| --- | --- |
 | One known bridge among `012, 021, 102, 201` | Each of these four allows exact recovery. |
 | Even full knowledge of bridge `120` or `210` | Roles 0 and 1 still collide. The demand separates them. |
 | The promise that one of the four good bridges was used | With `012` at role 0 and `102` at role 1 the report is `(0,0)` in both cases. The answers are 0 and 1. |
@@ -172,7 +173,7 @@ Woland should be able to close a review with a common construction supported for
 A failure can occur at the handoff even when every local check succeeds. If the final report merges cases requiring different judgments, no rule that sees only that report can recover both. Test the delivered record against the original demand. Keep available the evidence that would expose an error in the summary itself. [C7]
 
 | Part | Responsibility in the intended system |
-|---|---|
+| --- | --- |
 | **Aleph and Witnessed Difference** | State what has been supplied, what can be distinguished and what justifies identifying two occurrences. |
 | **Symbol Game and rewriting** | Give the system a language for changing its own presentations. Expose the meaning of each change through protected questions and possible future operations. |
 | **AlephIR** | Retain the shared construction, the terms under which it works, its exceptions, provenance, credit and the means of reconstruction. |
@@ -207,7 +208,7 @@ In the opening three-bit experiment, losing the correspondence between one sourc
 These failures call for different repairs.
 
 | What the receiver finds | What Omega should do |
-|---|---|
+| --- | --- |
 | A consequence follows from the record but the current procedure missed it | Change the representation or search and replay against the same evidence. |
 | The evidence survives but the correspondence is uncertain | Quarantine the affected conclusions. Re-establish the link and replay before paying to collect the evidence again. |
 | The source was withdrawn or contradicted | Trace affected dependencies, withdraw unsupported conclusions and obtain independent evidence where needed. Preserve the previous judgment and its grounds. |
@@ -238,7 +239,7 @@ The earlier review tested the repository’s type-pattern code on three hand-bui
 Write `f n = op 0 n`. The target `T` asks for `f (f n) = n` for every `n`. One repair asks for the law `H` that `f n = n` for every `n`. The proof uses that law at `f n` to reach `f n`, then at `n` to reach `n`. The reusable object is the premise together with the checked proof that it suffices. Given a new operation, bind it to that proof and check the premise in the receiving context.
 
 | Evidence for the new operation | What Omega can conclude |
-|---|---|
+| --- | --- |
 | A proof of the premise | Apply the transformer and check the instantiated target. |
 | A refutation of the premise | Close this route and leave other routes available. |
 | Neither within the declared budget | Carry the premise as unresolved and record what the search tried. |
@@ -305,7 +306,7 @@ The papers give evidence that capability can accumulate under changing questions
 The [original project text](https://github.com/dbccpage/omega_codex/blob/79f7f1375cb439463edca663074d48479becd400/experiments/.0_project_anomalon_codename_woland/the_anomalon_project_foundation_question.md) and the [subsequent transfer review](https://github.com/dbccpage/omega_codex/blob/12fc7bd2b9e456b9cf715c3539376a3b12c36876/experiments/.0_project_anomalon_codename_woland/review_000/the_anomalon_project_foundation_question.md) are preserved at their respective revisions. The references below use COGOPS at `f0d7eb89b99c4517adc67fe7592ad59a61632df9`. Evidence labels belong to the sources. This document adds a design interpretation for Anomalon. It does not certify an integrated deployment.
 
 | Source | What bears on this foundation and where it stops |
-|---|---|
+| --- | --- |
 | C0 · [000](https://github.com/dbccpage/omega_codex/blob/f0d7eb89b99c4517adc67fe7592ad59a61632df9/atlas/ANA-006-COGOPS/000_relational_reasoning_and_rsi_impossibility/paper.md#L60-L93) · [ledger](https://github.com/dbccpage/omega_codex/blob/f0d7eb89b99c4517adc67fe7592ad59a61632df9/atlas/ANA-006-COGOPS/000_relational_reasoning_and_rsi_impossibility/paper_claim_ledger.md#L1-L17) | Memory. Theorems 3–4 cover deterministic updates. The ledger redirects older claims to the current paper. The [restart trials](https://github.com/dbccpage/omega_codex/blob/f0d7eb89b99c4517adc67fe7592ad59a61632df9/atlas/ANA-006-COGOPS/000_relational_reasoning_and_rsi_impossibility/paper.md#L143-L169) separate recall from correct use. |
 | C1 · [001](https://github.com/dbccpage/omega_codex/blob/f0d7eb89b99c4517adc67fe7592ad59a61632df9/atlas/ANA-006-COGOPS/001_contextual_prediction_and_self_certification/paper.md#L158-L177) · [map](https://github.com/dbccpage/omega_codex/blob/f0d7eb89b99c4517adc67fe7592ad59a61632df9/atlas/ANA-006-COGOPS/001_contextual_prediction_and_self_certification/docs/mechanization_map.md#L26-L33) | Contextual prediction. One-step preservation extends to finite words. Sections 3.3, 4.1, 5.2 and 6.3 separate uncertainty, completeness, sound decisions and query budgets. No `paper_claim_ledger.md` is present. The paper’s status definitions and the linked mechanization map supply the scope. |
 | C2 · [002](https://github.com/dbccpage/omega_codex/blob/f0d7eb89b99c4517adc67fe7592ad59a61632df9/atlas/ANA-006-COGOPS/002_institutions_that_can_know/paper.md#L325-L375) · [ledger](https://github.com/dbccpage/omega_codex/blob/f0d7eb89b99c4517adc67fe7592ad59a61632df9/atlas/ANA-006-COGOPS/002_institutions_that_can_know/paper_claim_ledger.md#L5-L22) | Institutions. IK-03–07 cover questions, compatibility and common choices. IK-12–16 and section 6.7 frame the proposed handoff. Council performance remains a hypothesis. |
@@ -322,7 +323,7 @@ The [original project text](https://github.com/dbccpage/omega_codex/blob/79f7f13
 
 CODA is the Calculus of Obstruction, Descent, and Authority. CODA-19 fixes that expansion (`DECLARED_POLICY`). ANA-101, 104, 105 and 106 print “Authorization” in their headers. The links use `771b2ebc224ea4cc260999410208d853e473ddef`. Each status below comes from the linked ledger and keeps its vocabulary. The 2026-12-15 alignment edits left historical deposits out of sync with the source.
 
-**Verification**
+## Verification
 
 Pass I reported ledger statuses without rerunning builds or tests. Pass II rebuilt D0 with Lean 4.33.0 and D1, D3–D7 and D9 with 4.34.0-rc1 and reran their named axiom checks. For D8 only the two standalone logical kernels were rechecked on 4.34.0-rc1. D2 remains ledger evidence. The [change register](CHANGE_REGISTER.md) gives the declarations, finite tests, missing sources and limits of these checks. A successful check leaves every supplied premise in place.
 
@@ -331,7 +332,7 @@ One warning governs every row. CODA separates at least six objects that its sour
 Exhaustion is relative to the supplied repair menu (D0). A linear class depends on the repair image (D1, D8). A refusal belongs to an execution (D7, D9). Even the symbol Γ₂ asks two questions. [ANA-110 §1.3](https://github.com/dbccpage/omega_codex/blob/771b2ebc224ea4cc260999410208d853e473ddef/atlas/ANA-110-CODA-PRIM-AXIOMATICS/paper.md) measures raw closure failure by ‖d₁x‖₁. D8 asks how much remains after the allowed second repairs. With unit weights, no first repairs, x = 1 and d₁ = a₂ = identity, raw closure is 1 (`ActiveClosureFailure`). Taking u = −1 leaves 0 at the second stage while the first distance stays 1 (`CoherentResidual`). Pass II replayed this rational example. The two diagnoses answer different questions.
 
 | Source | What bears on this foundation and where it stops |
-|---|---|
+| --- | --- |
 | D0 · [ANA-100-CODA](https://github.com/dbccpage/omega_codex/blob/771b2ebc224ea4cc260999410208d853e473ddef/atlas/ANA-100-CODA/paper.md) · [ledger](https://github.com/dbccpage/omega_codex/blob/771b2ebc224ea4cc260999410208d853e473ddef/atlas/ANA-100-CODA/paper_claim_ledger.md) | The unified statement. Witnessed difference is separately supplied structure; One supplies none of it. Descent on the image, collision persistence, menu-relative exhaustion and tie behaviour are `PROVED_LOCAL` (CODA-01–04). Across the package, 17 of 20 audited declarations have no axiom dependencies. The image factor specification and equivalence use `Classical.choice`. Uniqueness uses `Quot.sound`. CODA-07 (`PROVED_LOCAL`) pulls a supplied target factor back along a commuting square. Norm preservation and transfer of standing do not follow. CODA-08 (`PROVED_LOCAL`) gives individually satisfiable Boolean constraints with no joint solution. The repair-quotient trichotomy and its dual certificate are `PROVED_PROSE` (CODA-05, 06); the general sampling argument is `PROVED_PROSE` (CODA-09). Only the polynomial pair was replayed here, with equal samples at 0, 5, 10 and integrals 50 and 4201/84. The authority separations (CODA-21–26) are `DECLARED_POLICY` with local logical models; no implementation enforcement is claimed. The faithful-representation target is `OPEN` (CODA-17), and the ledger reports a failed point-span candidate (CODA-12, `FINITE_COMPUTATION`). The current code sends e and g to identical point spans. Missing files block the historical replay. Lean checks only the abstract constant-map example. |
 | D1 · [ANA-101-CODA-A](https://github.com/dbccpage/omega_codex/blob/771b2ebc224ea4cc260999410208d853e473ddef/atlas/ANA-101-CODA-A/paper.md) · [ledger](https://github.com/dbccpage/omega_codex/blob/771b2ebc224ea4cc260999410208d853e473ddef/atlas/ANA-101-CODA-A/paper_claim_ledger.md) | Residuals of projections. A-T1–A-T7 are `LEAN-PROVED` over additive commutative groups; A-T7's scalar linearity is prose, and A-T6 identifies leftover classes with the cokernel. A class, its chosen representative and its least magnitude are three different things: A-T9 (`PROSE PROOF / FINITE CHECKS`, no single Lean declaration) concerns finite rational coordinates with the ℓ¹ norm. For C² = C and `im C = im d₀`, positive distance is equivalent to x − Cx being nonzero. Subtracting d₀f preserves both. At x = (0,1), C(a,b) = (a+2b,0) gives norm 3 against distance 1. With C(a,b) = (a,0) the norm is 1 for the same repair image. Pass II checked both examples. A-T8's partition `Real₀ = Diff ∪ Struct` is a retired historical commitment, not a theorem. Within the paper’s finite cochain taxonomy, “Anomalon” names the `ClosedResidual` state: raw closure vanishes and the quotient distance is positive. |
 | D2 · [ANA-102-CODA-Q](https://github.com/dbccpage/omega_codex/blob/771b2ebc224ea4cc260999410208d853e473ddef/atlas/ANA-102-CODA-Q/paper.md) · [ledger](https://github.com/dbccpage/omega_codex/blob/771b2ebc224ea4cc260999410208d853e473ddef/atlas/ANA-102-CODA-Q/paper_claim_ledger.md) | Completion and enclosure. The ledger reports Q-T1–T5 as `Mechanized` using Mathlib for metric completion, extension and real enclosure, with `propext`, `Classical.choice` and `Quot.sound` reported per declaration. That is admitted analytic mathematics, not a derivation of the continuum from witnessed difference, and it stands outside the Mathlib-free discipline of the Aleph developments above. The midpoint can equal the enclosed number, but the half-width bound alone does not establish equality. The ledger also records that an earlier implementation took the completion conclusions as structure fields and is withdrawn as evidence for Q-T1–T5. |
