@@ -52,7 +52,6 @@ omega_ooutwire_primitives = { path = "../core/ooutwire_primitives" }
 governance = { path = "../governance" }
 
 [dev-dependencies]
-num-integer = "0.1"
 engine_homology = { path = "../math/homology" }
 engine_majorana = { path = "../../../src/physics/quantum_physics/majorana" }
 serde_yaml = "0.9"

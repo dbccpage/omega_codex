@@ -1114,7 +1114,6 @@ dependencies = [
  "linear_algebra",
  "nalgebra",
  "num-bigint",
- "num-integer",
  "num-rational",
  "num-traits",
  "omega_general_relativity",
