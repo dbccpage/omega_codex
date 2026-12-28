@@ -1,3 +1,20 @@
+# =====================================================================
+# SUPERSEDED (2026-12-27) -- see ../REPAIR-AUDIT-2026-12-27.md
+# This module is retained for provenance and is NOT the repaired
+# implementation. Known defects (all verified against this source):
+#   * build_recurrent() returns the same poset as build_feedforward()
+#     (its extra edges are already present or closure-implied).
+#   * integrated_information() is a purity heuristic: it assigns
+#     Phi_Q = 1.0 to an uncoupled product state on a single link and
+#     scores a Bell state below a product state; _kl_divergence,
+#     _extract_probability_distribution and _von_neumann_entropy are
+#     defined but never called; no Kan extension is computed anywhere.
+#   * No Cofree/Store comonad is implemented in this module.
+# The repaired implementation is consciousness_v2.py (same directory),
+# run and passing its adversarial red-team suite on 2026-12-27.
+# NOTE: this file imports the external `anomalon_kernel` package, which
+# is not part of this repository; it does not import standalone here.
+# =====================================================================
 """
 --- yaml
 title: consciousness

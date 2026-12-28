@@ -2,12 +2,122 @@
 title: "Monotonicity of the Čech 1-Coboundary Norm under Quantum Channels"
 subtitle: "A Characterization via Semicausal Operations"
 date: 2026-02-16
-status: "Frozen (Ready for Submission)"
+status: "REPAIRED 2026-12-27 (was: Frozen (Ready for Submission)) — functional renamed Δ₀; Theorem 1 superseded by Theorem 1R; Proposition 3 sign corrected. See the Repair Note below."
 subject: "Quantum Information Theory, Mathematical Physics"
 msc: "81P47, 81P16, 18F20, 06A11"
 ---
 
 # Monotonicity of the Čech 1-Coboundary Norm under Quantum Channels
+
+> ## ⚠️ REPAIR NOTE (2026-12-27) — read before citing
+>
+> An adversarial audit found three genuine defects in the frozen version of
+> this paper, plus a naming error that propagates into the ANA000000004
+> solution documents. The original text is preserved below; the items named
+> here are **superseded** by the repaired statements in this note. Full
+> audit: `../REPAIR-AUDIT-2026-12-27.md`. Executable witnesses:
+> `consciousness_v2.py` (run 2026-12-27, all suites passed).
+>
+> **R0 — The functional is not $H^1$.** Definition 2's
+> $H^1_{\mathrm{norm}}(\rho) = \frac{1}{2|E_{\mathrm{cov}}|}\sum \|\delta^0\rho\|_1$
+> is the norm of the **0-coboundary** $\delta^0\rho$. In Čech cohomology
+> $\ker\delta^0 = H^0$ and $\operatorname{im}\delta^0 = B^1$ represents
+> $0 \in H^1 = \ker\delta^1/\operatorname{im}\delta^0$. The functional
+> measures distance from a global section ($H^0$), not a class in $H^1$.
+> It is renamed, here and everywhere in this folder:
+>
+> $$\Delta_0(\rho) := \frac{1}{2\,|E_{\mathrm{cov}}|}
+> \sum_{(a,b)\in E_{\mathrm{cov}}} \|\mathrm{res}_{b\to a}(\rho_b) - \rho_a\|_1 \in [0,1].$$
+>
+> Every occurrence of $H^1_{\mathrm{norm}}$ below should be read as
+> $\Delta_0$. Genuine $H^1$-level obstructions (quotient norm
+> $H^1_{\mathrm{quot}}$, contextual fraction $CF$) are separate objects,
+> implemented in `consciousness_v2.py`.
+>
+> **R1 — Lemma 1's witness construction is broken.** Lemma 1 fixes
+> $\rho_{e_0} = |0\rangle\langle 0|$ and
+> $\rho_{e_1} = |0\cdots 0\rangle\langle 0\cdots 0|$ and asserts the
+> (NAT)-violating cross-term on *this* state is nonzero. That does not
+> follow: (NAT) failing means the two maps differ on *some* state, not on
+> $|0\cdots 0\rangle$. Counterexample: $d(e_0) = d_{\mathrm{env}} = 2$,
+> $\Lambda_{e_1} = \mathrm{CNOT}_{\mathrm{env}\to a}(\cdot)\mathrm{CNOT}^\dagger$,
+> $\Lambda_{e_0} = \mathrm{id}$. (NAT) fails (on
+> $\sigma = |01\rangle\langle 01|$ the reduced outputs are
+> $|1\rangle\langle 1| \ne |0\rangle\langle 0|$), yet on Lemma 1's state
+> $|00\rangle\langle 00|$ the CNOT acts trivially and $D^\Lambda = 0$.
+> (Verified numerically: `consciousness_v2.py` Test 1.) Lemma 2's witness
+> $\sigma$ is never substituted back into $\rho_{e_1}$, and no globally
+> consistent ($\Delta_0(\rho) = 0$) extension of the witness to the whole
+> poset $N$ is constructed — on a general $N$, increases on other edges
+> are non-negative, but the *base* state must first be globally consistent
+> for the comparison $\Delta_0(\Lambda(\rho)) > \Delta_0(\rho) = 0$ to be
+> the claimed violation. Theorem 1 below is therefore **superseded** by:
+>
+> **Theorem 1R (repaired monotonicity characterization).** *Let
+> $\mathcal{Q}$ be a **subsystem-realized** quantum presheaf over a finite
+> poset $(N, \preceq)$: there is a finite register set $U$, a monotone map
+> $S : N \to 2^U$ ($a \preceq b \Rightarrow S(a) \subseteq S(b)$),
+> $\mathcal{H}_x = \bigotimes_{u \in S(x)} \mathcal{H}_u$, and
+> $\mathrm{res}_{b\to a} = \mathrm{Tr}_{S(b)\setminus S(a)}$. Let
+> $\Lambda = \{\Lambda_x\}$ be a CPTP channel family. Then*
+> $$\forall \rho \in C^0(N,\mathcal{Q}),\ \Delta_0(\Lambda(\rho)) \le \Delta_0(\rho)
+> \iff \forall (a,b) \in E_{\mathrm{cov}},\ 
+> \mathrm{Tr}_{S(b)\setminus S(a)} \circ \Lambda_b
+> = \Lambda_a \circ \mathrm{Tr}_{S(b)\setminus S(a)}\ \text{(NAT)}.$$
+> *Proof.* ($\Leftarrow$) Per-edge DPI argument as in the original
+> (2) $\Rightarrow$ (1) proof, unchanged. ($\Rightarrow$) Suppose (NAT)
+> fails at $(a_0, b_0)$. The maps
+> $\Phi = \mathrm{Tr}_{\mathrm{env}} \circ \Lambda_{b_0}$ and
+> $\Psi = \Lambda_{a_0} \circ \mathrm{Tr}_{\mathrm{env}}$ differ; density
+> matrices span the Hermitian operators, so some density matrix $\sigma$
+> has $\|(\Phi - \Psi)(\sigma)\|_1 = \varepsilon > 0$. Build a **globally
+> consistent** 0-cochain on all of $N$: with
+> $\tau_{\mathrm{rest}} = I/\dim \mathcal{H}_{U \setminus S(b_0)}$, set
+> $\Omega = \sigma_{S(b_0)} \otimes \tau_{\mathrm{rest}}$ and
+> $\rho_x = \mathrm{Tr}_{U\setminus S(x)}(\Omega)$ for every $x \in N$.
+> Subsystem realization gives
+> $\mathrm{Tr}_{S(b)\setminus S(a)}(\rho_b) = \rho_a$ on every covering
+> edge, so $\Delta_0(\rho) = 0$; and $\rho_{b_0} = \sigma$,
+> $\rho_{a_0} = \mathrm{Tr}_{\mathrm{env}}(\sigma)$, so
+> $\Delta_0(\Lambda(\rho)) \ge \varepsilon / (2|E_{\mathrm{cov}}|) > 0$.
+> ∎
+>
+> *Scope fence:* Theorem 1R is proved for subsystem-realized presheaves.
+> The frozen Theorem 1, stated for an arbitrary quantum presheaf with
+> per-edge tensor decompositions, is **not** proved by this argument and
+> is downgraded to *open as stated*; the subsystem-realized class is the
+> one the code (`SubsystemPresheaf` in `consciousness_v2.py`) implements,
+> and it is also the class that makes restriction strictly functorial
+> ($\mathrm{res}_{b\to a} \circ \mathrm{res}_{c\to b} = \mathrm{res}_{c\to a}$).
+>
+> **R2 — Sign errors (Proposition 3 and Theorem 2).** As rendered, the
+> frozen Proposition 3 states the bound with a **minus** sign,
+> $\Delta_0(\Lambda(\rho)) \le \Delta_0(\rho) - \frac{1}{2|E_{\mathrm{cov}}|}
+> \sum \|\mathcal{E}_{a,b}(\rho_b)\|_1$, which is false (it claims
+> non-natural channels decrease the defect *more* than natural ones); its
+> own proof's triangle inequality gives a plus. With
+> $\mathcal{E}_{a,b} := \mathrm{Tr}_{\mathrm{env}} \circ \Lambda_b
+> - \Lambda_a \circ \mathrm{Tr}_{\mathrm{env}}$ the correct decomposition
+> is $D^\Lambda_{a,b} = \Lambda_a(D_{a,b}) + \mathcal{E}_{a,b}(\rho_b)$, so:
+>
+> **Proposition 3R.** $\Delta_0(\Lambda(\rho)) \le \Delta_0(\rho)
+> + \frac{1}{2|E_{\mathrm{cov}}|} \sum_{(a,b)} \|\mathcal{E}_{a,b}(\rho_b)\|_1.$
+>
+> Both signs are corrected in place below (Proposition 3 statement and
+> proof display; and the strict-inclusion display in Theorem 2, where the
+> classically correlated output is a **sum**
+> $\frac12|0\rangle\langle 0|\otimes|0\rangle\langle 0|
+> + \frac12|1\rangle\langle 1|\otimes|1\rangle\langle 1|$, not a
+> difference). Theorem 2's classification itself (natural ⟺
+> semilocalizable, [ESW02]) is retained as a cited result; it was not
+> re-proved in this pass. Section 6's computational table reports
+> `proof_engine.py` runs that were likewise not re-run in this pass
+> (status: supplied).
+>
+> **What survives unchanged:** the (2) $\Rightarrow$ (1) DPI direction,
+> Corollary 1 (exact linear decay under depolarizing channels — now read
+> as a statement about $\Delta_0$), and Proposition 2 (convex monoid of
+> natural families).
 
 ## Abstract
 
@@ -206,6 +316,12 @@ then monotonicity can be violated on a presheaf supported entirely on the
 minimal two-element subposet $\{a_0, b_0\}$. The violation is intrinsic
 to the edge and independent of global topology.*
 
+> **[Superseded 2026-12-27 — see Repair Note R1.]** The proof below fixes
+> the state $|0\cdots 0\rangle$ before invoking the failure of (NAT); the
+> CNOT counterexample in R1 shows the cross-term can vanish on exactly
+> that state, and no globally consistent extension to $N$ is constructed.
+> The repaired necessity argument is Theorem 1R in the Repair Note.
+
 **Proof of Lemma 1.** Consider the two-event poset $\{e_0, e_1\}$ with
 $e_0 \prec e_1$, $d(e_0) = d_{a_0}$, $d(e_1) = d_{b_0}$. Set:
 
@@ -313,7 +429,7 @@ $$
 \Lambda_b(|{+}\rangle\langle{+}| \otimes |0\rangle\langle 0|)
 = \tfrac{1}{2}|0\rangle\langle 0| \otimes |0\rangle\langle 0|
 
-- \tfrac{1}{2}|1\rangle\langle 1| \otimes |1\rangle\langle 1|
++ \tfrac{1}{2}|1\rangle\langle 1| \otimes |1\rangle\langle 1|
 
 $$
 
@@ -401,7 +517,7 @@ $$
 $$
 H^1_{\mathrm{norm}}(\Lambda(\rho)) \le H^1_{\mathrm{norm}}(\rho)
 
-- \frac{1}{2|E_{\mathrm{cov}}|}
++ \frac{1}{2|E_{\mathrm{cov}}|}
 \sum_{(a,b) \in E_{\mathrm{cov}}} \|\mathcal{E}_{a,b}(\rho_b)\|_1
 
 $$
@@ -423,7 +539,7 @@ $$
 D^\Lambda_{a,b}
 = \underbrace{\Lambda_a(D_{a,b})}_{\text{natural part}}
 
-- \underbrace{\mathcal{E}*{a,b}(\rho_b)}*{\text{defect}}
++ \underbrace{\mathcal{E}*{a,b}(\rho_b)}*{\text{defect}}
 
 $$
 

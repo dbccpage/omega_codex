@@ -9,6 +9,39 @@ categorical_operations: [sheaf, presheaf, comonad, cohomology, kan_extension, de
 
 # ANA000000004: The Hard Problem of Consciousness
 
+> ## ⚠️ REPAIR BANNER (2026-12-27) — problem statement amended, not replaced
+>
+> The conjecture as posed below was audited against the deposited
+> solution and code (`SOLUTIONS/REPAIR-AUDIT-2026-12-27.md`). Three of
+> its load-bearing claims fail and are amended here; the problem itself
+> — find checkable structural signatures that separate bound, integrated
+> dynamics from fragmented or factorizable ones — remains open and is
+> the version the repaired work addresses.
+>
+> 1. **Layer 4's "precise categorical equivalence" $\Phi \iff H^1$ is
+>    false** in both directions (Bell/single-context vs PR-box
+>    counterexamples), and $\Phi = \|\mathrm{Ran}_K(D) - D\|$ was never
+>    implemented. Amended: $\Phi$, binding, and $H^1$ are independent
+>    axes; any relation between them is a per-model theorem to prove,
+>    not a premise.
+> 2. **"The Hard Part" zombie paragraph is circular**: identical
+>    structure ⇒ identical $H^1$ is conceded by the zombie hypothesis;
+>    the disputed step is the bridge premise $H^1 \ne 0 \iff$
+>    experience. Amended: that premise is an explicit bridge hypothesis,
+>    and the three-axis signature ($B \approx 1$, $CF/H^1_{quot} > 0$,
+>    $\Phi_{dyn} > 0$) is posed as a falsifiable necessary-condition
+>    candidate, not a refutation of zombies.
+> 3. **Predictions 1, 2, 5 are restated** in the repaired falsifiable
+>    form (anesthesia threshold discriminator, interventional unfolding
+>    discriminator, binding/contextuality dissociation) in the Repair
+>    Audit §5; Prediction 5's "$H^1$ proportional to $\Phi$" is
+>    withdrawn.
+>
+> Note also: Layer 3's formula $H^1 = \ker\delta^1/\operatorname{im}\delta^0$
+> is correct as written here — the misidentification of
+> $\|\delta^0\rho\|_1$ with $H^1$ occurred in the *solution and code*,
+> not in this statement.
+
 ## Problem Statement
 
 **Why is there something it is like to be a conscious system?**
@@ -94,6 +127,11 @@ the whole iff H^1(N, Q) != 0.**
 
 This is the precise categorical equivalence: IIT's Phi and sheaf cohomology
 H^1 measure the same obstruction from different angles.
+
+> **[Withdrawn 2026-12-27 — see banner, item 1.]** Both directions fail:
+> a Bell state under a single maximal context has $\Phi_{QMI} = 2$ bits
+> with $CF = 0$; a PR-box across a spacelike cut has $CF = 1$ with zero
+> causal integration. $\Phi$ and $H^1$ are independent axes.
 
 ### Layer 5: Lambda Connections
 

@@ -33,6 +33,39 @@ description: "RETRACTED. The central claim — that the normalized coboundary ma
 >
 > ---
 
+> **REPAIR ADDENDUM (2026-12-27).** The retraction above is correct but
+> incomplete; a deeper audit (`REPAIR-AUDIT-2026-12-27.md`, same folder)
+> adds three findings and a repaired replacement:
+>
+> 1. **The functional is $\Delta_0$, not an $H^1$ proxy in any quotient
+>    sense.** $\|\delta^0\rho\|_1$ is the norm of a 0-coboundary; every
+>    such $\omega = \delta^0\rho$ has $[\omega] = 0 \in H^1$ by
+>    definition. In §6.1 the loop sum of $\omega$ telescopes to 0, so
+>    the reported $0.344$ is a $B^1$ artifact. The repaired true-$H^1$
+>    quotient norm gives $H^1_{quot}(\delta^0\rho) = 0$ on that example
+>    and $1/3$ on a genuinely twisted 3-cycle
+>    (`consciousness_code/consciousness_v2.py`, Test 2).
+> 2. **§6.1's "3-node cycle" is not a poset.** Covering relations
+>    $a \prec b \prec c \prec a$ violate antisymmetry; no finite causal
+>    set contains a directed cycle. (The repaired code's `CausalPoset`
+>    rejects cycles at construction.)
+> 3. **§5.2's identical rows are a code bug, not a coincidence.**
+>    `build_recurrent()` adds only edges already present in, or implied
+>    by transitive closure of, the all-to-all forward construction, so
+>    it returns the *same poset* as `build_feedforward()` with matching
+>    layer/step counts — hence Feedforward $c{=}0.5$ and Recurrent
+>    $p{=}0.2, c{=}0.5$ both reporting $(0.065, 0.314)$. Recurrence was
+>    never tested by this table.
+>
+> The monotonicity theory of the renamed functional is repaired as
+> Theorem 1R in `consciousness_code/h1_monotonicity_theorem.md`
+> (subsystem-realized presheaves; sign-corrected Proposition 3R), and
+> the three-axis replacement (binding $B$ / true $H^1$ and $CF$ /
+> dynamical $\Phi_{dyn}$) is implemented and run in
+> `consciousness_code/consciousness_v2.py`.
+
+> ---
+
 This paper presents a computational framework in which neural-like activity is represented as a causal network endowed with locally defined state spaces. Using a presheaf construction over event covers of the network, we compute the normalized Čech 1-coboundary magnitude as a global descriptor of the system's structure. Across simulations, recurrent architectures consistently produce nontrivial coboundary, whereas feed-forward architectures yield trivial coboundary under the same modelling assumptions.
 
 The work does not propose a theory of consciousness. Instead, it identifies a structural invariant that distinguishes classes of network organisation commonly associated with recurrent integration. These results suggest that topological invariants may offer a complementary structural lens for analysing recurrent dynamics in neural models, while leaving open broader neuroscientific and philosophical interpretation.
