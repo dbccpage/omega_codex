@@ -8,131 +8,207 @@ test: tests/test_black_hole_info.py
 
 # Solution: Information Paradox = H^1 of Quantum Presheaf over Horizon
 
-## Theorem (Information Paradox as Descent Failure)
+> **Status after the 2026-12-27 forensic audit: NOT A SOLUTION.**
+> This file originally claimed a theorem — "`H¹(C, Q)` measures the
+> information deficit; unitarity ⟺ `H¹ = 0`; `H¹(t)` is the Page
+> curve" — for `Q: Caus(C)^op -> Hilb`. That theorem is **retracted**:
+> the central object is ill-typed and the identifications are false
+> as general claims (counterexamples below and in
+> `ANA000000008-REPAIR-NOTE-2026-12-27.md`). What remains, and what
+> this file now contains, is the **corrected replacement model**:
+> a declared causal site with a horizon cut, a sheaf of observable
+> algebras, entropy defined separately from `dim H¹`, a list of
+> corrected theorems with their evidence classes, and the
+> cohomology–information relation stated as a **model-specific
+> conjecture**. The good seed — the local-to-global obstruction
+> idea — is kept. No Lean kernel receipt is claimed beyond the one
+> abstract countermodel named in the repair note.
 
-Let C be the causal set of a black hole spacetime, partitioned into
-exterior E and interior I by horizon H. Let Q: Caus(C)^op -> Hilb be
-the quantum presheaf. Then:
+## The Corrected Model
 
-1. H^1(C, Q) measures the information deficit across the horizon
-2. Unitarity <=> H^1(C, Q) = 0 (descent condition)
-3. Hawking radiation creates time-dependent H^1(t) following the Page curve
-4. Complete evaporation restores H^1 = 0 (unitarity)
+### Step 1: Causal Site and Horizon Cut
 
-## Construction
+Let `(C, ≤)` be a finite causal set with adjoined future boundary
+nodes `∂⁺C`. Define
 
-### Step 1: Black Hole Causal Set
+- `J⁻(∂⁺C) = {x ∈ C : ∃ y ∈ ∂⁺C, x ≤ y}`,
+- horizon `H = ∂J⁻(∂⁺C)` — a **boundary/cut**, not a subset of
+  events chosen by hand,
+- exterior `E = J⁻(∂⁺C) ∖ H`, interior `I = C ∖ J⁻(∂⁺C)`.
 
-Build a causal set representing a Schwarzschild-like spacetime:
+Without `∂⁺C` (or an externally declared cut), a finite causal set
+has no intrinsic event horizon, because "can reach `i⁺`" is
+undefined. The only causal constraint used is: **no directed causal
+chain from `I` to `E`** (the original blanket claim that late
+exterior events are spacelike to all interior events is false —
+infalling exterior events can be causally before interior events —
+and is deleted).
+
+Give `C` a Grothendieck topology or at least a **declared cover**
+`𝒰` (Alexandrov topology, or a finite cover by causal diamonds).
+Every `H¹` below depends on that choice; state it or the symbol is
+undefined. Evaporation is a family `(C_t, H_t)`; events do not move
+between regions (the original Step 4 mechanism is deleted).
+
+### Step 2: Observable Sheaf, States, Entropy
+
+Replace `Q: Caus(C)^op -> Hilb` by a sheaf of local observable
+algebras
 
 ```
-Exterior chain:   e_0 -> e_1 -> ... -> e_{n_ext-1}     (asymptotic observer)
-                                  \
-Horizon events:                    h_0 -> h_1 -> ... -> h_{n_hor-1}
-                                          \
-Interior chain:                            i_0 -> i_1 -> ... -> i_{n_int-1} -> singularity
+𝒜 : Open(C)^op -> Alg,    𝒜(U) = End(H_U)  (finite dimension),
 ```
 
-Key structural rules:
-- Exterior events form a causal chain (time evolution outside)
-- Interior events form a causal chain (falling toward singularity)
-- Horizon events connect exterior to interior (infalling matter crosses)
-- CRITICAL: No causal links from interior -> exterior (horizon is one-way)
-- Late exterior events are spacelike-separated from interior events
+restriction maps algebra homomorphisms for `U ⊆ V`. Descent is a
+statement about **observables**: local operators agreeing on
+overlaps glue. A global state is a positive normalized functional
+on `𝒜(C)` — in finite dimension a density operator `ρ` on `H_C`.
+The local state is
 
-The horizon one-way constraint is what creates the topological obstruction.
+```
+ρ_U = Tr_{U^c} ρ,   only after declaring H_C = H_U ⊗ H_{U^c}.
+```
 
-### Step 2: Quantum State Assignment
+A partial trace is a map on density operators / operator spaces
+with a declared tensor factorization — never a map between Hilbert
+spaces (the original typing is deleted). Entropy is
 
-Assign states based on region and black hole physics:
+```
+S(ρ_U) = -Tr(ρ_U log ρ_U),
+```
 
-**Exterior (early)**: Pure states -- the initial quantum state before
-collapse. High coherence represents the pre-collapse star.
+a real number defined from the state. It is **not** `H¹`.
 
-**Interior**: Pure states -- the infallen matter retains quantum
-coherence inside. The interior is not thermal.
+Cohomology enters only through a separately chosen **abelian
+coefficient sheaf** `ℱ` (e.g. linearized local observables as a
+sheaf of complex vector spaces) on the declared cover `𝒰`:
 
-**Exterior (late, radiation)**: Mixed states -- Hawking radiation is
-thermal (Planck spectrum at temperature T_H = 1/(8 pi M)). The
-radiation state is maximally mixed, carrying no information about
-what fell in.
+```
+C^p(𝒰, ℱ) = ∏ ℱ(U_{i0} ∩ … ∩ U_{ip}),
+H¹(𝒰, ℱ) = ker δ¹ / im δ⁰.
+```
 
-**Horizon**: Entangled states -- the horizon is where the interior
-pure state becomes correlated with the exterior thermal state.
+`H¹` is a vector space; `dim H¹` is the integer one may plot. In
+particular `ker δ⁰ = H⁰` (global sections) — the original Step 3
+passage "the coboundary operator δ⁰ has a non-trivial kernel:
+local sections look consistent locally but fail to glue globally"
+is a **logical inversion** and is deleted: nontrivial `ker δ⁰`
+means multiple global sections; failure to glue is a non-boundary
+class in `ker δ¹ ∖ im δ⁰`.
 
-### Step 3: Information Deficit = H^1
+### Step 3: Corrected State Assignments
 
-Compute H^1 via CechCohomology(quantum_presheaf=qp).h1_obstruction().
+The original Step 2 assignments are replaced:
 
-The key: the horizon one-way constraint means the restriction maps
-from the global presheaf to the exterior lose information. The
-coboundary operator delta^0 has a non-trivial kernel: there exist
-local sections that look consistent locally but fail to glue globally.
+- **Interior**: no claim that the interior *reduced* state is pure.
+  If the global state is pure and the interior reduced state were
+  pure, the Schmidt rank would be 1, the global state would factor,
+  and the exterior marginal would be pure too (Theorem 2 below).
+  "Interior pure + exterior mixed + horizon entangled" is
+  **inconsistent** as a statement about reduced states and is
+  deleted.
+- **Exterior (late, radiation)**: approximately thermal mode by
+  mode (greybody factors, conserved charges, correlations), **not**
+  maximally mixed. A thermal qubit state
+  `ρ_β = diag(e^{-βω}, e^{βω}) / (2 cosh βω)` equals `I/2` only at
+  `β = 0` (Theorem 3 below; finite-checked as Check B).
+- **Horizon**: correlations across the cut are a property of the
+  global state and the declared factorization, not a state type
+  assigned to "horizon events" (the horizon is a cut, Step 1).
 
-H^1 > 0 because:
-- The exterior observer has a thermal (mixed) state
-- The interior has a pure state
-- The restriction map from the global state to the exterior is a
-  partial trace that discards interior degrees of freedom
-- The information that was discarded IS the H^1 obstruction
+### Step 4: Page Curve = Entropy Evolution (not H¹ evolution)
 
-### Step 4: Page Curve = Time Evolution of H^1
+For a pure total state of radiation + remaining black hole,
+`S_rad(t) = S_BH(t)` (fine-grained) at all times for the
+bipartition. Page time is where `S_rad` is **maximal**; "half the
+Bekenstein–Hawking entropy" is an approximate statement about that
+maximum relative to `S_BH(0)`, the *initial* value — the original
+"`S_rad = S_BH / 2` at Page time" and "`I(t) = H¹(C_t, Q_t)` IS
+the Page curve" are both deleted. Evaporation modelling that
+"gradually shifts events from interior to radiation, restoring
+causal links" is deleted: use the family `(C_t, H_t)` of Step 1.
+A Page-like entropy curve already occurs for a pure 3-qubit GHZ
+state with no horizon (Check E), so the Page curve cannot, by
+itself, be evidence about horizon cohomology.
 
-Model evaporation as a sequence of time steps where:
+### Step 5: Discriminator Scenarios (hypotheses, not expectations)
 
-1. At each step, one Hawking quantum is emitted
-2. Early radiation: thermal (random state), H^1 increases
-3. At Page time (~half evaporation): H^1 peaks
-4. Late radiation: purified by entanglement with early radiation, H^1 decreases
-5. Complete evaporation: all information in radiation, H^1 = 0
+The original table's "Expected H¹" column is deleted in full. Each
+scenario is a model hypothesis; nothing about a horizon forces a
+value of `H¹` (a zero or flabby sheaf on the same causal set has
+`H¹ = 0`; a firewall can be modelled with the same sheaf carried
+across the layer; a remnant can be part of a pure global state):
 
-The implementation models this by gradually shifting events from
-"interior" to "radiation" (exterior), restoring causal links:
+| Scenario | Status | What can actually be asserted |
+|---|---|---|
+| Eternal BH | HYPOTHESIS | Permanent cut `(C, H)`; `H¹` depends on `(ℱ, 𝒰)`, unforced |
+| Evaporating BH | HYPOTHESIS | `S_rad` follows the Page curve iff global evolution is unitary |
+| No horizon | HYPOTHESIS | No forced `H¹ = 0`: flat `T²` with constant `ℂ` has `H¹ ≅ ℂ² ≠ 0` |
+| Remnant | HYPOTHESIS | Evaporation halts at a remnant; no forced "small constant `H¹`" |
+| Firewall | HYPOTHESIS | High-energy horizon quanta (AMPS); no forced `H¹` discontinuity |
 
-- Before Page time: new radiation events get mixed states
-- After Page time: new radiation events get states correlated with
-  earlier radiation (partial purification)
+## Corrected Theorem List
 
-### Step 5: Discriminator Tests
+Evidence classes: PROVED (analytic proof in the audit / standard
+result with proof sketched in the repair note), FINITE_CHECK
+(exact finite computation in
+`ANA000000008-PYTHON-Finite-Toy-Checks.py`, run 2026-12-27),
+ESTABLISHED (standard literature result, not re-derived here),
+CONJECTURE, UNDERDEFINED. See the repair note for the full
+claim-status table, including what each claim does **not**
+establish.
 
-| Scenario | Causal Structure | Expected H^1 | Interpretation |
-|----------|-----------------|---------------|----------------|
-| Eternal BH | No evaporation, horizon permanent | > 0 | Information paradox |
-| Evaporating BH | Horizon shrinks, radiation emitted | Page curve -> 0 | Unitarity |
-| No horizon | Flat spacetime, all events connected | = 0 | No paradox |
-| Remnant | Partial evaporation, small horizon remains | small > 0 | Partial info loss |
-| Firewall | Sharp disconnect at horizon | large spike | AMPS scenario |
+1. **Bell non-identification** — PROVED + FINITE_CHECK (Check A,
+   exact rationals). Local marginals do not determine the global
+   state: `Φ⁺`, `Φ⁻` share `ρ_E = ρ_I = I/2`, differ globally.
+   Descent for state marginals fails with no horizon present.
+2. **Pure-marginal product theorem** — PROVED (Schmidt rank) +
+   FINITE_CHECK (Check C). Pure global state with pure interior
+   marginal factors; both marginals pure.
+3. **Thermal non-maximality** — PROVED (analytic) + FINITE_CHECK
+   illustration (Check B, float). `ρ_β = I/2` iff `βω = 0` for the
+   qubit model.
+4. **Unitarity is global** — PROVED by counterexample (Bell state
+   under identity evolution: global unitary, marginals `I/2`).
+   Mixed reduced states do not violate unitarity.
+5. **Čech exactness** — ESTABLISHED + FINITE_CHECK (Check D).
+   `H¹ = ker δ¹ / im δ⁰`; `ker δ⁰ = H⁰`.
+6. **`H¹ ≠ 0` with unitarity** — ESTABLISHED counterexample:
+   `S¹` with constant sheaf `ℂ` has `H¹ ≠ 0` while time
+   translation is unitary. So `H¹ ≠ 0 ⇒` nonunitarity is false.
+7. **No horizon ⇏ `H¹ = 0`** — ESTABLISHED counterexample: flat
+   `T²`, constant `ℂ`, `H¹ ≅ ℂ²`. (Finite analogue finite-checked
+   in Check D: a 3-arc cover with `dim H¹ = 1` and no horizon.)
+   Conversely `H¹ = 0` with nonunitary evolution on a point kills
+   the other implication. **Unitarity ⟺ `H¹ = 0` is false in both
+   directions.**
+8. **Page curve is entanglement** — ESTABLISHED + FINITE_CHECK
+   (Check E, Rényi-2 proxy over exact rational purities).
+   `S_rad = S_BH` (fine-grained) for a pure bipartition; Page time
+   = maximum of `S_rad`.
+9. **Causal-set horizon needs a boundary/cut** — PROVED by
+   definition analysis: without `∂⁺C`, `J⁻(i⁺)` is undefined in a
+   finite causal set.
+10. **Cohomology–information relation** — CONJECTURE. For a
+    *specified* holographic code, cover, and coefficient sheaf,
+    failure of complementary recovery may correspond to a nonzero
+    `H¹` class. Unproved; it is the research problem, not a result.
 
-## Implementation Plan
+## Implementation Plan (superseded)
 
-### Module: black_hole_info.py (Lambda-066)
+The original plan (`black_hole_info.py`, `information_deficit(qp)`
+wrapping an `h1_obstruction()`, a `page_curve()` returning `H¹`
+values, and the 7-test coverage list asserting the scenario table)
+implemented the retracted identifications and is **superseded**.
+The delivered computational content for this folder is instead:
 
-**Enums/Types:**
-- `PenroseRegion(Enum)`: EXTERIOR, INTERIOR, HORIZON, SINGULARITY
-- `EvaporationScenario(Enum)`: ETERNAL, EVAPORATING, NO_HORIZON, REMNANT, FIREWALL
-
-**Builder Functions:**
-- `build_schwarzschild(n_exterior, n_interior, n_horizon, *, seed)` -> CausalSet
-  Builds BH causal set with proper one-way horizon constraint.
-- `assign_hawking_states(qp, cs, regions, *, temperature, seed)` -> QuantumPresheaf
-  Assigns states: pure inside, thermal outside, entangled at horizon.
-
-**Analysis:**
-- `information_deficit(qp)` -> float
-  Wrapper: CechCohomology(quantum_presheaf=qp).h1_obstruction()
-- `page_curve(n_total, *, n_steps, evaporation_rate, seed)` -> List[PagePoint]
-  Computes H^1 at each time step during evaporation.
-
-**Verdict:**
-- `BlackHoleInfoVerdict` (dataclass): h1, is_unitary, page_time, scenario, confidence
-- `black_hole_info_test(cs, qp, regions)` -> BlackHoleInfoVerdict
-
-### Test Coverage
-
-1. Eternal BH: H^1 > 0
-2. Evaporating BH: H^1 follows Page curve, ends at ~0
-3. No-horizon spacetime: H^1 = 0
-4. Remnant: H^1 small but > 0
-5. Page curve monotonicity: increases then decreases
-6. Pure state infalling: H^1 > 0 after crossing horizon
-7. Builder produces valid causal set (acyclic, connected)
+- `ANA000000008-PYTHON-Finite-Toy-Checks.py` — exact-rational
+  finite checks A–E above, run with recorded stdout in the repair
+  note.
+- `ANA000000008-LEAN-Restriction-Countermodel.lean` — the one
+  kernel-checked item: an abstract logic countermodel showing two
+  restriction maps into trivial local types cannot determine a
+  global state. It is **not** a quantum model, and no other Lean
+  obligation (Bell matrices, Schmidt, Čech, topology, Page) is
+  compiled; all remain UNCOMPILED obligations listed in the repair
+  note.
