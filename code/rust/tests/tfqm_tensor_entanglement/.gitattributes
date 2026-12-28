@@ -1,2 +1,0 @@
-# Keep the Anomalon test source hashes reproducible.
-*.rs -text whitespace=cr-at-eol
