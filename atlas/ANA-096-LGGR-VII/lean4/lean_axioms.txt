@@ -1,0 +1,18 @@
+'LggrVII.collision_blocks_factorization' does not depend on any axioms
+'LggrVII.postprocessing_preserves_collision' does not depend on any axioms
+'LggrVII.verdict_ceiling_on_collision' does not depend on any axioms
+'LggrVII.evalDefect_partition' does not depend on any axioms
+'LggrVII.two_step_telescope' depends on axioms: [propext, Quot.sound]
+'LggrVII.three_step_telescope' depends on axioms: [propext, Quot.sound]
+'LggrVII.local_steps_do_not_imply_endpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LggrVII.every_prefix_strictly_stronger_than_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LggrVII.unsigned_report_collision_good_vs_bad' does not depend on any axioms
+'LggrVII.triangle_l1_primal_dual_optimality' depends on axioms: [propext, Quot.sound]
+'LggrVII.filled_triangle_closure_vs_budget_exactness' depends on axioms: [propext, Quot.sound]
+'LggrVII.retraction_reflects_repair_and_obstruction' does not depend on any axioms
+'LggrVII.observer_fiber_two_point_minimax' depends on axioms: [propext, Quot.sound]
+'LggrVII.contextual_fraction_packing_mass_identity' depends on axioms: [propext, Quot.sound]
+'LggrVII.ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal' does not depend on any axioms
+'LggrVII.factorization_iff_no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LggrVII.empty_decoder_obstruction' does not depend on any axioms
+'LggrVII.integer_radius_iff' depends on axioms: [propext, Quot.sound]
