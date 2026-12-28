@@ -1,0 +1,67 @@
+[package]
+name = "tfqm_engine_integration_tests"
+version = "0.1.0"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+publish = false
+autotests = false
+
+[workspace]
+
+[dev-dependencies]
+engine_contracts = { path = "../../../../../../../code/rust/core/contracts" }
+engine_functional = { path = "../../../../../../../code/rust/functional" }
+engine_fusion_categories = { path = "../../../../../../../code/rust/math/fusion_categories" }
+engine_homology = { path = "../../../../../../../code/rust/math/homology" }
+engine_kernel = { path = "../../../../../../../code/rust/core/kernel" }
+engine_majorana = { path = "../../sciences/physics/quantum_physics/majorana" }
+engine_number_theory = { path = "../../../../../../../code/rust/math/number_theory" }
+engine_policy = { path = "../../../../../../../code/rust/core/policy" }
+engine_sheaf_theory = { path = "../../../../../../../code/rust/math/sheaf_theory" }
+linear_algebra = { path = "../../../../../../../code/rust/math/linear_algebra" }
+num-bigint = "0.4"
+num-integer = "0.1"
+num-rational = "0.4"
+num-traits = "0.2"
+omega_finite_probability = { package = "engine_finite_probability", path = "../../../../../../../code/rust/math/finite_probability" }
+omega_general_relativity = { path = "../../sciences/physics/relativity/general_relativity" }
+omega_qed = { path = "../../sciences/physics/quantum_physics/electrodynamics" }
+omega_quantum_physics = { package = "engine_quantum_physics", path = "../../sciences/physics/quantum_physics" }
+omega_solvers = { package = "engine_solvers", path = "../../solvers" }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+tfqm_fsp = { path = "../../sciences/physics/quantum_physics/fermion_sign_problem" }
+thiserror = "2"
+
+[[test]]
+name = "custody_manifest_falsification"
+path = "tests/custody_manifest_falsification.rs"
+
+[[test]]
+name = "homology_contract_conformance"
+path = "tests/homology_contract_conformance.rs"
+
+[[test]]
+name = "projection_layout"
+path = "projection_layout.rs"
+
+[[test]]
+name = "product_non_factorization"
+path = "../tfqm_tensor_entanglement/product_non_factorization.rs"
+
+[[test]]
+name = "separability_witness"
+path = "../tfqm_tensor_entanglement/separability_witness.rs"
+
+[[test]]
+name = "ready_intake"
+path = "../../../../../../../code/rust/tests/ready_intake.rs"
+
+[[test]]
+name = "ready_followup"
+path = "../../../../../../../code/rust/tests/ready_followup.rs"
+
+[[test]]
+name = "suite_report"
+path = "../suite_report.rs"
