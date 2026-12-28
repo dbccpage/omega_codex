@@ -22,8 +22,8 @@ claims:
   - NormalForms.bcnf_implies_3nf
   owe_ids: []
   axioms_observed: not_printed_in_module
-  scope_note: Syntactic checker implication on a caller-supplied list of non-trivial FDs; does not establish dependency
-    preservation or full Codd/Zaniolo equivalence.
+  scope_note: Syntactic checker implication on a caller-supplied list of non-trivial FDs; does not establish dependency preservation
+    or full Codd/Zaniolo equivalence.
 - claim_id: NF-04
   regime: data_at_rest
   status: MECHANIZED_CANONICAL
@@ -36,8 +36,8 @@ claims:
   owe_ids:
   - OWE-4377
   axioms_observed: not_printed_in_module
-  scope_note: Monotonicity of one existence predicate under relation refinement; full chase soundness/completeness
-    and confluence remain OPEN.
+  scope_note: Monotonicity of one existence predicate under relation refinement; full chase soundness/completeness and confluence
+    remain OPEN.
 - claim_id: NF-05
   regime: data_at_rest
   status: MECHANIZED_CANONICAL
@@ -77,8 +77,8 @@ claims:
     sixNF_iff_not_maximal_holds:
     - propext
     - Quot.sound
-  scope_note: Semantic 6NF reduction over finite headings and supplied legal-body predicates; no FD chase or Rust
-    correspondence asserted.
+  scope_note: Semantic 6NF reduction over finite headings and supplied legal-body predicates; no FD chase or Rust correspondence
+    asserted.
 - claim_id: NF-06
   regime: data_at_rest
   status: MECHANIZED_CANONICAL
@@ -133,8 +133,7 @@ claims:
     no_faithful_binary_unit:
     - propext
     - Quot.sound
-  scope_note: Finite-countermodel interpretation step and subsingleton-domain failure; symbolic chase saturation
-    remains external.
+  scope_note: Finite-countermodel interpretation step and subsingleton-domain failure; symbolic chase saturation remains external.
 - claim_id: NF-07
   regime: data_at_rest
   status: MECHANIZED_CANONICAL
@@ -157,8 +156,8 @@ claims:
     fd_implies_mvd: []
     heath_lossless_join: []
     fagin_mvd_lossless_join: []
-  scope_note: Promoted from retired staging NormalForms.lean Sections 1, 3, and 4; core Init only with zero axioms
-    across all 7 printed theorems.
+  scope_note: Promoted from retired staging NormalForms.lean Sections 1, 3, and 4; core Init only with zero axioms across
+    all 7 printed theorems.
 - claim_id: NF-27
   regime: data_at_rest
   status: OPEN
@@ -167,9 +166,11 @@ claims:
   declarations: []
   owe_ids: []
   axioms_observed: open
-  scope_note: 'Remaining unpromoted classical obligations: 5NF->ETNF, strict ETNF separations, reverse NF2 (unnest
-    after nest), general DKNF semantic completeness, and full chase soundness/completeness. Codd-Zaniolo 3NF and
-    EKNF moved to NF-37; higher spectrum and NF2 PNF moved to NF-38.'
+  scope_note: 'Remaining classical obligations beyond NF-37, NF-38, and NF-43: unconditional 5NF->ETNF without DomainCardWitness
+    (refuted by unit5nfNotEtnfSchema), general DKNF semantic completeness beyond the Bucket C constraint family in NF-43,
+    and full chase soundness/completeness. v0.8.3 adds constructive Darwen-Date-Fagin (2012) fiveNF_implies_etnf_of_domain_card,
+    necessity counterexample unit5nfNotEtnfSchema, and schema-level strict separations cyclicSchema (4NF not subset ETNF)
+    and paritySchema (ETNF not subset 5NF).'
 - claim_id: NF-37
   regime: data_at_rest
   status: MECHANIZED_CANONICAL
@@ -236,9 +237,9 @@ claims:
     sci_is_3nf_zaniolo: does not depend on any axioms
     sci_is_3nf_codd: does not depend on any axioms
     sci_not_bcnf: does not depend on any axioms
-  scope_note: Discharges obl.3nf.zaniolo_membership and obl.eknf.subsumption_of_3nf plus the concrete R(Student,
-    Course, Instructor) strict 3NF-not-BCNF separation witness, importing RelationalDecompositions only (zero sorry,
-    zero admit, zero custom axiom, zero native_decide, zero Classical.choice).
+  scope_note: Discharges obl.3nf.zaniolo_membership and obl.eknf.subsumption_of_3nf plus the concrete R(Student, Course, Instructor)
+    strict 3NF-not-BCNF separation witness, importing RelationalDecompositions only (zero sorry, zero admit, zero custom axiom,
+    zero native_decide, zero Classical.choice).
 - claim_id: NF-08
   regime: data_in_motion
   status: MECHANIZED_CANONICAL
@@ -254,8 +255,8 @@ claims:
   - SnfRetirement.BqnfSlice.d1_d0_does_not_determine_group_sum
   owe_ids: []
   axioms_observed: not_printed_in_module
-  scope_note: Integer cochains on oriented arrows and independent grouped integer SUM; remaining SimplexNf/ExternalBqnf
-    return-routing theorems promoted to BqnfReturnRouting.lean (NF-41); general bqnf.boundary_exactness stays open.
+  scope_note: Integer cochains on oriented arrows and independent grouped integer SUM; remaining SimplexNf/ExternalBqnf return-routing
+    theorems promoted to BqnfReturnRouting.lean (NF-41); general bqnf.boundary_exactness stays open.
 - claim_id: NF-09
   regime: data_in_motion
   status: MECHANIZED_CANONICAL
@@ -278,8 +279,8 @@ claims:
   - SnfRetirement.ExternalBqnf.balanced_defect_is_exact
   owe_ids: []
   axioms_observed: not_printed_in_module
-  scope_note: Filled-triangle repair laws, scalar-mean insufficiency on {1,5}/{2,3,4}, (SUM,COUNT) extension soundness,
-    and balanced-defect witness.
+  scope_note: Filled-triangle repair laws, scalar-mean insufficiency on {1,5}/{2,3,4}, (SUM,COUNT) extension soundness, and
+    balanced-defect witness.
 - claim_id: NF-10
   regime: data_in_motion
   status: MECHANIZED_CANONICAL
@@ -342,8 +343,9 @@ claims:
   declarations: []
   owe_ids: []
   axioms_observed: open
-  scope_note: Contract obligations bqnf.boundary_exactness and bqnf.boundary_repair_soundness on nf.change.bqnf
-    remain open.
+  scope_note: Contract obligations bqnf.boundary_exactness (section 6.1) and bqnf.boundary_repair_soundness (section 6.2)
+    of nf.change.bqnf are discharged at Bucket C scope (finite directed multigraphs with a supplied validated spanning-forest
+    witness) in BqnfSpanningForestExactness (NF-44); unbounded and infinite-complex forms remain open.
 - claim_id: NF-15
   regime: data_in_representation
   status: MECHANIZED_SIBLING_ALEPH
@@ -406,8 +408,8 @@ claims:
     AlephIR.additive_insert_delta_is_exact: '[propext]'
     AlephIR.proposed_extensions_are_explicitly_marked: does not depend on any axioms
     AlephIR.all_sql_contracts_have_no_authority: does not depend on any axioms
-  scope_note: 'Promoted to canonical fm/lean/NormalForms/AlephIR.lean (import Init only; zero sorry/admit/custom
-    axioms/Classical.choice; all 17 public theorems carry #print axioms). Retired staging folder removed.'
+  scope_note: 'Promoted to canonical fm/lean/NormalForms/AlephIR.lean (import Init only; zero sorry/admit/custom axioms/Classical.choice;
+    all 17 public theorems carry #print axioms). Retired staging folder removed.'
 - claim_id: NF-17
   regime: data_under_observation
   status: MECHANIZED_CANONICAL
@@ -584,8 +586,8 @@ claims:
     odd_triangle_cannot_be_switched_positive':
     - propext
     - Quot.sound
-  scope_note: General F2 spanning-forest switching normal form with Forest supplied as a witness. Emits 19 Lean
-    v4.35.0 deprecation warnings for if_pos/if_neg/dif_pos/dif_neg.
+  scope_note: General F2 spanning-forest switching normal form with Forest supplied as a witness. Emits 19 Lean v4.35.0 deprecation
+    warnings for if_pos/if_neg/dif_pos/dif_neg.
 - claim_id: NF-22
   regime: simplicial_physical_substrate
   status: MECHANIZED_CANONICAL
@@ -630,8 +632,10 @@ claims:
   declarations: []
   owe_ids: []
   axioms_observed: open
-  scope_note: 47 declared contract proof obligations (45 obl.* + 2 bqnf.obligation.*) tracked in docs/normal_forms/atlas_claim_ledger.md
-    remain open (15 of 62 obligations are now mechanized in canonical Lean).
+  scope_note: 'Of the 62 declared contract proof obligations (60 obl.* + 2 bqnf.obligation.*) tracked in docs/normal_forms/atlas_claim_ledger.md,
+    56 are mechanized in canonical Lean (15 at v0.7.0 plus 41 discharged in v0.8.0-v0.8.3 under NF-43..NF-47, several at stated
+    Bucket C scope) and 6 remain open: obl.narnf.boxed_law_two (statement supplied at v0.8.2 under NF-48, not proved) and
+    the 5 Bucket D obligations.'
 - claim_id: NF-28
   regime: substrate
   status: TESTED_RUST_ONLY
@@ -658,15 +662,15 @@ claims:
   regime: data_in_motion
   status: TESTED_RUST_ONLY
   canonical_file: null
-  scope_note: BQNF repair/validator/F-sign/CDC replay/S(n) dispatch are Rust-tested in cochain/repair.rs; general
-    BQNF obligations stay OPEN under NF-14.
+  scope_note: BQNF repair/validator/F-sign/CDC replay/S(n) dispatch are Rust-tested in cochain/repair.rs; general BQNF obligations
+    stay OPEN under NF-14.
   staging_file: null
 - claim_id: NF-31
   regime: data_at_rest
   status: TESTED_RUST_ONLY
   canonical_file: null
-  scope_note: Relational extension checkers (MVD/ETNF/RFNF/SKNF/DKNF/NF2/GYO/temporal 6NF/Tsou-Fischer) are Rust-tested;
-    general Lean theorems stay OPEN under NF-27.
+  scope_note: Relational extension checkers (MVD/ETNF/RFNF/SKNF/DKNF/NF2/GYO/temporal 6NF/Tsou-Fischer) are Rust-tested; general
+    Lean theorems stay OPEN under NF-27.
   staging_file: null
 - claim_id: NF-32
   regime: data_under_observation
@@ -690,8 +694,7 @@ claims:
   regime: data_in_representation
   status: TESTED_RUST_ONLY
   canonical_file: null
-  scope_note: Bounded level-sequence tower parser and golden corpus are Rust-tested only (full MSS-N Grammar-000
-    not yet ported).
+  scope_note: Bounded level-sequence tower parser and golden corpus are Rust-tested only (full MSS-N Grammar-000 not yet ported).
   staging_file: null
 - claim_id: NF-34
   regime: data_in_representation
@@ -711,10 +714,9 @@ claims:
     NormalForms.FinitePipelineLaws.join_assoc: does not depend on any axioms
     NormalForms.FinitePipelineLaws.join_idem: does not depend on any axioms
     NormalForms.FinitePipelineLaws.join_preserve_left: does not depend on any axioms
-  scope_note: Full 7-file modular NF-IR Rust subsystem (value, prng, kernel, subsumption, wiring, lowering, mod;
-    tests in ir_{kernel,subsumption,wiring,lowering}_tests.rs); canonical AlephIR.decodeFromFinite_correct is owned
-    by NF-16, and FinitePipelineLaws owns inductive decode_list_correct, reach_trans, and the 7-level terminal semilattice
-    laws.
+  scope_note: Full 7-file modular NF-IR Rust subsystem (value, prng, kernel, subsumption, wiring, lowering, mod; tests in
+    ir_{kernel,subsumption,wiring,lowering}_tests.rs); canonical AlephIR.decodeFromFinite_correct is owned by NF-16, and FinitePipelineLaws
+    owns inductive decode_list_correct, reach_trans, and the 7-level terminal semilattice laws.
   staging_file: null
 - claim_id: NF-35
   regime: data_in_motion
@@ -734,8 +736,8 @@ claims:
     NormalForms.FinitePipelineLaws.watermark_advance_monotone: '[propext, Quot.sound]'
     NormalForms.FinitePipelineLaws.regionSum_cons_same: '[propext]'
     NormalForms.FinitePipelineLaws.regionSum_cons_other: '[propext]'
-  scope_note: Bounded multi-hop composition helpers are Rust-tested; ledger-seal, Option-returning watermark, and
-    regionSum finite laws are mechanized.
+  scope_note: Bounded multi-hop composition helpers are Rust-tested; ledger-seal, Option-returning watermark, and regionSum
+    finite laws are mechanized.
   staging_file: null
 - claim_id: NF-36
   regime: data_under_observation
@@ -747,8 +749,8 @@ claims:
   axioms_observed:
     NormalForms.FinitePipelineLaws.token_conservation: '[propext, Quot.sound]'
     NormalForms.FinitePipelineLaws.protected_drop_forces_reject: '[propext, Quot.sound]'
-  scope_note: Bounded RAG/MCP pipeline is Rust-tested with structured WDNF/OBNF/CODA_MUR checks; token conservation
-    and generalized protected-determinant refusal are mechanized in finite form.
+  scope_note: Bounded RAG/MCP pipeline is Rust-tested with structured WDNF/OBNF/CODA_MUR checks; token conservation and generalized
+    protected-determinant refusal are mechanized in finite form.
   staging_file: null
 - claim_id: NF-01
   regime: scope
@@ -815,9 +817,9 @@ claims:
     NormalForms.ClassicalHigherSpectrum.parity_satisfies_all_keys: does not depend on any axioms
     NormalForms.ClassicalHigherSpectrum.sknf_not_imply_5nf_parity_witness: does not depend on any axioms
     NormalForms.ClassicalHigherSpectrum.nf2_nest_unnest_pnf: does not depend on any axioms
-  scope_note: 'Promoted from retired staging NormalForms.lean Sections 6-7: SKNF->RFNF->ETNF->4NF->BCNF, 6NF->5NF,
-    DKNF->5NF, DKNF FD-fragment iff, parity SKNF-not-5NF separation witness, SJT 3NF-not-BCNF witness, and Schek
-    & Scholl PNF nest/unnest round-trip (nf2_nest_unnest_pnf). Zero warnings, zero Classical.choice, zero sorry.'
+  scope_note: 'Promoted from retired staging NormalForms.lean Sections 6-7: SKNF->RFNF->ETNF->4NF->BCNF, 6NF->5NF, DKNF->5NF,
+    DKNF FD-fragment iff, parity SKNF-not-5NF separation witness, SJT 3NF-not-BCNF witness, and Schek & Scholl PNF nest/unnest
+    round-trip (nf2_nest_unnest_pnf). Zero warnings, zero Classical.choice, zero sorry.'
 - claim_id: NF-39
   regime: simplicial_physical_substrate
   status: MECHANIZED_CANONICAL
@@ -868,12 +870,11 @@ claims:
     NormalForms.CochainHodgeAndFsp.micnf_paired_cancels: '[propext, Quot.sound]'
     NormalForms.CochainHodgeAndFsp.micnf_survivor_sum_eq: does not depend on any axioms
     NormalForms.CochainHodgeAndFsp.micnf_partition_sum_positive: '[propext, Quot.sound]'
-  scope_note: 'Promoted from retired staging NormalForms.lean Sections 1 (ExactRat) and 8-10: WIR lossless bridge
-    (obl.bridge.lossless_relvar_encoding), GBQNF exact witness routing, MSS-N K0 nilpotence, rational quotient idempotence,
-    sign-switch involution/composition, Hodge orthogonality & uniqueness (dhnf_decomposition_unique), 2-simplex
-    boundary nilpotence, BSS-NF walk holonomy & odd-cycle obstruction (obl.bssnf.holonomy_soundness), and MIC-NF
-    involution cancellation (obl.micnf.involution_cancellation_soundness). Zero warnings, zero Classical.choice,
-    zero sorry.'
+  scope_note: 'Promoted from retired staging NormalForms.lean Sections 1 (ExactRat) and 8-10: WIR lossless bridge (obl.bridge.lossless_relvar_encoding),
+    GBQNF exact witness routing, MSS-N K0 nilpotence, rational quotient idempotence, sign-switch involution/composition, Hodge
+    orthogonality & uniqueness (dhnf_decomposition_unique), 2-simplex boundary nilpotence, BSS-NF walk holonomy & odd-cycle
+    obstruction (obl.bssnf.holonomy_soundness), and MIC-NF involution cancellation (obl.micnf.involution_cancellation_soundness).
+    Zero warnings, zero Classical.choice, zero sorry.'
 - claim_id: NF-40
   regime: substrate
   status: MECHANIZED_CANONICAL
@@ -926,8 +927,7 @@ claims:
     NormalForms.DerivationAndRuntimeContracts.pdnf_irreflexivity_forces_distinctness: '[propext, Quot.sound]'
     NormalForms.DerivationAndRuntimeContracts.pdnf_no_witness_on_subsingleton: '[propext, Quot.sound]'
     NormalForms.DerivationAndRuntimeContracts.apnf_indist_is_equivalence: does not depend on any axioms
-    NormalForms.DerivationAndRuntimeContracts.rpnf_presentation_leaves_regime_unchanged: does not depend on any
-      axioms
+    NormalForms.DerivationAndRuntimeContracts.rpnf_presentation_leaves_regime_unchanged: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.irnf_sameRay_refl: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.irnf_sameRay_symm: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.irnf_sameRay_trans: '[propext]'
@@ -935,8 +935,7 @@ claims:
     NormalForms.DerivationAndRuntimeContracts.llm_turn_consequential_requires_valid_packet: '[propext]'
     NormalForms.DerivationAndRuntimeContracts.llm_turn_authority_always_none: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.immune_gate_blocks_any_hallucination: '[propext]'
-    NormalForms.DerivationAndRuntimeContracts.coverage_exhaustive_even_when_all_rejected: does not depend on any
-      axioms
+    NormalForms.DerivationAndRuntimeContracts.coverage_exhaustive_even_when_all_rejected: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.sql_student_1nf_fails_3nf: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.sql_student_2nf_reg_fails_3nf: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.sql_student_bcnf_students_ok: does not depend on any axioms
@@ -944,17 +943,15 @@ claims:
     NormalForms.DerivationAndRuntimeContracts.sql_student_bcnf_instructors_ok: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.sql_student_bcnf_regs_ok: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.unmatched6NFKeys_empty_iff: does not depend on any axioms
-    NormalForms.DerivationAndRuntimeContracts.bqnf_additive_insert_agrees_with_recompute: does not depend on any
-      axioms
+    NormalForms.DerivationAndRuntimeContracts.bqnf_additive_insert_agrees_with_recompute: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.all_contracts_count_92: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.all_contracts_non_authoritative: does not depend on any axioms
     NormalForms.DerivationAndRuntimeContracts.all_contracts_valid_stems: '[propext]'
-  scope_note: 'Promoted from retired staging NormalForms.lean Sections 2 and 11-18: authority firewall, PFNF base
-    identity (obl.pfnf.base_retraction_invariance), EQNF quotient factor uniqueness, CODA_MUR refusal laws, TBNF
-    alphabet size 38, MSS-N level -1 empty-string refusal, ASRF self-cert refusal, LLNF length reconstruction, PDNF/APNF/RPNF/IRNF
-    obligations, LLM turn payload v1, immune gate, SQL student progression, additive insert delta, and byte-level
-    92-contract stem check (all_contracts_valid_stems, [propext] only). Zero warnings, zero Classical.choice, zero
-    sorry.'
+  scope_note: 'Promoted from retired staging NormalForms.lean Sections 2 and 11-18: authority firewall, PFNF base identity
+    (obl.pfnf.base_retraction_invariance), EQNF quotient factor uniqueness, CODA_MUR refusal laws, TBNF alphabet size 38,
+    MSS-N level -1 empty-string refusal, ASRF self-cert refusal, LLNF length reconstruction, PDNF/APNF/RPNF/IRNF obligations,
+    LLM turn payload v1, immune gate, SQL student progression, additive insert delta, and byte-level 92-contract stem check
+    (all_contracts_valid_stems, [propext] only). Zero warnings, zero Classical.choice, zero sorry.'
 - claim_id: NF-41
   regime: data_in_motion
   status: MECHANIZED_CANONICAL
@@ -977,9 +974,9 @@ claims:
     NormalForms.BqnfReturnRouting.exact_zero_circulation_is_not_the_zero_potential: does not depend on any axioms
     NormalForms.BqnfReturnRouting.obstruction_routes_to_extension: does not depend on any axioms
     NormalForms.BqnfReturnRouting.unextended_obstruction_retains_remainder: does not depend on any axioms
-  scope_note: Promoted the 7 unique return-routing theorems from retired staging SimplexNf/ExternalBqnf.lean not
-    already in SnfRetirement/ExternalBqnf.lean (distinct_of_witnessed_difference, exact_repair_vanishes, updated_means_distinct,
-    zero_defect_preserves, exact_zero_circulation_is_not_the_zero_potential, obstruction_routes_to_extension, unextended_obstruction_retains_remainder).
+  scope_note: Promoted the 7 unique return-routing theorems from retired staging SimplexNf/ExternalBqnf.lean not already in
+    SnfRetirement/ExternalBqnf.lean (distinct_of_witnessed_difference, exact_repair_vanishes, updated_means_distinct, zero_defect_preserves,
+    exact_zero_circulation_is_not_the_zero_potential, obstruction_routes_to_extension, unextended_obstruction_retains_remainder).
     Zero warnings, zero Classical.choice, zero sorry.
 - claim_id: NF-42
   regime: scope
@@ -989,450 +986,631 @@ claims:
   declarations: []
   owe_ids: []
   axioms_observed: scope_fence_verified_by_python
-  scope_note: 'Flat audited YAML contract estate at atlas/ANA-057-NORMAL-FORMS/normal_forms/: 0 subfolders, 52 flat
-    files (50 unique 3-part <nf.domain.form>.yaml contracts + normal_form_contract_schema.yaml + updated root_normal_forms_index.yaml);
-    0 .yaml files remain in docs/normal_forms/ (20 .md files intact); 50/50 pass _golden_nfs Pydantic validation;
-    0 non-classical normal_form overclaims; authorized_by null; certified_implies_authorized false; 0 forbidden
-    hype hits.'
+  scope_note: 'Flat audited YAML contract estate at atlas/ANA-010-NORMAL-FORMS/normal_forms/: 0 subfolders, 52 flat files
+    (50 unique 3-part <nf.domain.form>.yaml contracts + normal_form_contract_schema.yaml + updated root_normal_forms_index.yaml);
+    0 .yaml files remain in docs/normal_forms/ (20 .md files intact); 50/50 pass _golden_nfs Pydantic validation; 0 non-classical
+    normal_form overclaims; authorized_by null; certified_implies_authorized false; 0 forbidden hype hits.'
 - claim_id: NF-43
   regime: data_at_rest
   status: MECHANIZED_CANONICAL
   canonical_file: fm/lean/NormalForms/ClassicalRelationalClosure.lean
   staging_file: null
   declarations:
+  - NormalForms.ClassicalRelationalClosure.satisfiesFD_of_subset
   - NormalForms.ClassicalRelationalClosure.agreeOn_of_agreeOn_superset
-  - NormalForms.ClassicalRelationalClosure.bcnf_dep_heath_lossless
+  - NormalForms.ClassicalRelationalClosure.oneNF_scalar_domain_terms
+  - NormalForms.ClassicalRelationalClosure.oneNF_candidate_key_identity
+  - NormalForms.ClassicalRelationalClosure.oneNF_set_semantics_fd
+  - NormalForms.ClassicalRelationalClosure.oneNF_key_identity_filter
+  - NormalForms.ClassicalRelationalClosure.twoNF_partial_dep_absurd
+  - NormalForms.ClassicalRelationalClosure.partial_dep_heath_lossless
   - NormalForms.ClassicalRelationalClosure.bcnf_superkey_condition_3nf
-  - NormalForms.ClassicalRelationalClosure.dknf_constraint_preservation
-  - NormalForms.ClassicalRelationalClosure.dknf_deletion_preservation
-  - NormalForms.ClassicalRelationalClosure.dknf_insertion_preservation
-  - NormalForms.ClassicalRelationalClosure.etnf_screen_not_5nf_parity
-  - NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_empty_legal
+  - NormalForms.ClassicalRelationalClosure.bcnf_dep_heath_lossless
+  - NormalForms.ClassicalRelationalClosure.sci_heath_split_lossless
+  - NormalForms.ClassicalRelationalClosure.sci_heath_split_drops_fd
+  - NormalForms.ClassicalRelationalClosure.fourNF_mvd_superkey_condition
+  - NormalForms.ClassicalRelationalClosure.fourNF_bcnf_sem_of_complete_keys
+  - NormalForms.ClassicalRelationalClosure.mvd_fagin_lossless_split
+  - NormalForms.ClassicalRelationalClosure.fiveNF_jd_implied_by_keys
+  - NormalForms.ClassicalRelationalClosure.sknf_screen_strictly_weaker_parity
   - NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_is1nf
+  - NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_empty_legal
   - NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_is5nf
   - NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_not_dknf
-  - NormalForms.ClassicalRelationalClosure.fiveNF_implies_etnf_jd_condition
-  - NormalForms.ClassicalRelationalClosure.fiveNF_jd_implied_by_keys
-  - NormalForms.ClassicalRelationalClosure.fiveNF_to_etnf
-  - NormalForms.ClassicalRelationalClosure.flip_family_collect
-  - NormalForms.ClassicalRelationalClosure.fourNF_bcnf_sem_of_complete_keys
-  - NormalForms.ClassicalRelationalClosure.fourNF_mvd_superkey_condition
-  - NormalForms.ClassicalRelationalClosure.fourNF_screen_not_etnf_cyclic
-  - NormalForms.ClassicalRelationalClosure.mvd_fagin_lossless_split
-  - NormalForms.ClassicalRelationalClosure.nestNF2_head
+  - NormalForms.ClassicalRelationalClosure.ddfBuildFlips_mem_fwd
+  - NormalForms.ClassicalRelationalClosure.ddfBuildFlips_mem_bwd
+  - NormalForms.ClassicalRelationalClosure.ddfBuildFlips_satisfiesKeys
+  - NormalForms.ClassicalRelationalClosure.fiveNF_implies_etnf_of_domain_card
+  - NormalForms.ClassicalRelationalClosure.fiveNF_to_etnf_of_domain_card
+  - NormalForms.ClassicalRelationalClosure.unit5nfNotEtnfSchema_is1nf
+  - NormalForms.ClassicalRelationalClosure.unit5nfNotEtnfSchema_empty_legal
+  - NormalForms.ClassicalRelationalClosure.unit5nfNotEtnfSchema_is5nf
+  - NormalForms.ClassicalRelationalClosure.parityJD_not_trivial
+  - NormalForms.ClassicalRelationalClosure.parityJD_covering
+  - NormalForms.ClassicalRelationalClosure.unit5nfNotEtnfSchema_not_etnf
+  - NormalForms.ClassicalRelationalClosure.twoTuple_satisfies_parityJD
+  - NormalForms.ClassicalRelationalClosure.cyclicSchema_is1nf
+  - NormalForms.ClassicalRelationalClosure.cyclicSchema_is4nf
+  - NormalForms.ClassicalRelationalClosure.cyclicSchema_not_etnf
+  - NormalForms.ClassicalRelationalClosure.paritySchema_is1nf
+  - NormalForms.ClassicalRelationalClosure.parityKeys_superkey_of_two_distinct
+  - NormalForms.ClassicalRelationalClosure.paritySchema_twoTuple_satisfies_keys
+  - NormalForms.ClassicalRelationalClosure.paritySchema_is_bcnf
+  - NormalForms.ClassicalRelationalClosure.paritySchema_is_etnf
+  - NormalForms.ClassicalRelationalClosure.paritySchema_not_5nf
   - NormalForms.ClassicalRelationalClosure.nestNF2_key_mem
+  - NormalForms.ClassicalRelationalClosure.nestNF2_head
+  - NormalForms.ClassicalRelationalClosure.unnest_insertContig_head
+  - NormalForms.ClassicalRelationalClosure.unnest_insertContig_fresh
+  - NormalForms.ClassicalRelationalClosure.unnest_nest_grouped_flat
   - NormalForms.ClassicalRelationalClosure.nf2_counterexample_not_pnf
   - NormalForms.ClassicalRelationalClosure.nf2_non_pnf_counterexample
-  - NormalForms.ClassicalRelationalClosure.oneNF_candidate_key_identity
-  - NormalForms.ClassicalRelationalClosure.oneNF_key_identity_filter
-  - NormalForms.ClassicalRelationalClosure.oneNF_scalar_domain_terms
-  - NormalForms.ClassicalRelationalClosure.oneNF_set_semantics_fd
-  - NormalForms.ClassicalRelationalClosure.partial_dep_heath_lossless
+  - NormalForms.ClassicalRelationalClosure.dknf_constraint_preservation
+  - NormalForms.ClassicalRelationalClosure.dknf_insertion_preservation
+  - NormalForms.ClassicalRelationalClosure.dknf_deletion_preservation
   - NormalForms.ClassicalRelationalClosure.route4NF_certified_iff
   - NormalForms.ClassicalRelationalClosure.route5NF_certified_iff
   - NormalForms.ClassicalRelationalClosure.route6NF_certified_iff
-  - NormalForms.ClassicalRelationalClosure.satisfiesFD_of_subset
-  - NormalForms.ClassicalRelationalClosure.sci_heath_split_drops_fd
-  - NormalForms.ClassicalRelationalClosure.sci_heath_split_lossless
-  - NormalForms.ClassicalRelationalClosure.sknf_screen_strictly_weaker_parity
-  - NormalForms.ClassicalRelationalClosure.totality_4nf_complete_agrees
-  - NormalForms.ClassicalRelationalClosure.totality_5nf_complete_agrees
-  - NormalForms.ClassicalRelationalClosure.totality_6nf_complete_agrees
-  - NormalForms.ClassicalRelationalClosure.totality_all_routes_certified
-  - NormalForms.ClassicalRelationalClosure.totality_missing_domains_forces_refuse
   - NormalForms.ClassicalRelationalClosure.totality_route4NF_refuse_of_missing_domains
   - NormalForms.ClassicalRelationalClosure.totality_route4NF_refuse_of_missing_mvds
   - NormalForms.ClassicalRelationalClosure.totality_route5NF_refuse_of_missing_domains
   - NormalForms.ClassicalRelationalClosure.totality_route5NF_refuse_of_missing_jds
   - NormalForms.ClassicalRelationalClosure.totality_route6NF_refuse_of_missing_domains
   - NormalForms.ClassicalRelationalClosure.totality_route6NF_refuse_of_missing_jds
-  - NormalForms.ClassicalRelationalClosure.twoNF_partial_dep_absurd
-  - NormalForms.ClassicalRelationalClosure.unnest_insertContig_fresh
-  - NormalForms.ClassicalRelationalClosure.unnest_insertContig_head
-  - NormalForms.ClassicalRelationalClosure.unnest_nest_grouped_flat
+  - NormalForms.ClassicalRelationalClosure.totality_missing_domains_forces_refuse
+  - NormalForms.ClassicalRelationalClosure.totality_all_routes_certified
+  - NormalForms.ClassicalRelationalClosure.totality_4nf_complete_agrees
+  - NormalForms.ClassicalRelationalClosure.totality_5nf_complete_agrees
+  - NormalForms.ClassicalRelationalClosure.totality_6nf_complete_agrees
   owe_ids: []
   axioms_observed:
+    NormalForms.ClassicalRelationalClosure.satisfiesFD_of_subset: does not depend on any axioms
     NormalForms.ClassicalRelationalClosure.agreeOn_of_agreeOn_superset: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.bcnf_dep_heath_lossless: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.oneNF_scalar_domain_terms: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.oneNF_candidate_key_identity: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.oneNF_set_semantics_fd: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.oneNF_key_identity_filter: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.twoNF_partial_dep_absurd: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.partial_dep_heath_lossless: does not depend on any axioms
     NormalForms.ClassicalRelationalClosure.bcnf_superkey_condition_3nf: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.dknf_constraint_preservation: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.dknf_deletion_preservation: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.dknf_insertion_preservation: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.etnf_screen_not_5nf_parity: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_empty_legal: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.bcnf_dep_heath_lossless: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.sci_heath_split_lossless: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.sci_heath_split_drops_fd: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.fourNF_mvd_superkey_condition: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.fourNF_bcnf_sem_of_complete_keys: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.mvd_fagin_lossless_split: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.fiveNF_jd_implied_by_keys: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.sknf_screen_strictly_weaker_parity: does not depend on any axioms
     NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_is1nf: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_empty_legal: does not depend on any axioms
     NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_is5nf: does not depend on any axioms
     NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_not_dknf: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.fiveNF_implies_etnf_jd_condition: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.fiveNF_jd_implied_by_keys: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.fiveNF_to_etnf: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.flip_family_collect: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.fourNF_bcnf_sem_of_complete_keys: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.fourNF_mvd_superkey_condition: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.fourNF_screen_not_etnf_cyclic: '[propext]'
-    NormalForms.ClassicalRelationalClosure.mvd_fagin_lossless_split: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.nestNF2_head: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.ddfBuildFlips_mem_fwd: '[propext, Quot.sound]'
+    NormalForms.ClassicalRelationalClosure.ddfBuildFlips_mem_bwd: '[propext, Quot.sound]'
+    NormalForms.ClassicalRelationalClosure.ddfBuildFlips_satisfiesKeys: '[propext, Quot.sound]'
+    NormalForms.ClassicalRelationalClosure.fiveNF_implies_etnf_of_domain_card: '[propext, Quot.sound]'
+    NormalForms.ClassicalRelationalClosure.fiveNF_to_etnf_of_domain_card: '[propext, Quot.sound]'
+    NormalForms.ClassicalRelationalClosure.unit5nfNotEtnfSchema_is1nf: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.unit5nfNotEtnfSchema_empty_legal: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.unit5nfNotEtnfSchema_is5nf: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.parityJD_not_trivial: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.parityJD_covering: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.unit5nfNotEtnfSchema_not_etnf: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.twoTuple_satisfies_parityJD: '[propext]'
+    NormalForms.ClassicalRelationalClosure.cyclicSchema_is1nf: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.cyclicSchema_is4nf: '[propext, Quot.sound]'
+    NormalForms.ClassicalRelationalClosure.cyclicSchema_not_etnf: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.paritySchema_is1nf: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.parityKeys_superkey_of_two_distinct: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.paritySchema_twoTuple_satisfies_keys: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.paritySchema_is_bcnf: '[propext, Quot.sound]'
+    NormalForms.ClassicalRelationalClosure.paritySchema_is_etnf: '[propext, Quot.sound]'
+    NormalForms.ClassicalRelationalClosure.paritySchema_not_5nf: does not depend on any axioms
     NormalForms.ClassicalRelationalClosure.nestNF2_key_mem: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.nestNF2_head: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.unnest_insertContig_head: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.unnest_insertContig_fresh: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.unnest_nest_grouped_flat: does not depend on any axioms
     NormalForms.ClassicalRelationalClosure.nf2_counterexample_not_pnf: does not depend on any axioms
     NormalForms.ClassicalRelationalClosure.nf2_non_pnf_counterexample: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.oneNF_candidate_key_identity: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.oneNF_key_identity_filter: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.oneNF_scalar_domain_terms: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.oneNF_set_semantics_fd: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.partial_dep_heath_lossless: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.dknf_constraint_preservation: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.dknf_insertion_preservation: does not depend on any axioms
+    NormalForms.ClassicalRelationalClosure.dknf_deletion_preservation: does not depend on any axioms
     NormalForms.ClassicalRelationalClosure.route4NF_certified_iff: '[propext]'
     NormalForms.ClassicalRelationalClosure.route5NF_certified_iff: '[propext]'
     NormalForms.ClassicalRelationalClosure.route6NF_certified_iff: '[propext]'
-    NormalForms.ClassicalRelationalClosure.satisfiesFD_of_subset: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.sci_heath_split_drops_fd: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.sci_heath_split_lossless: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.sknf_screen_strictly_weaker_parity: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.totality_4nf_complete_agrees: '[propext]'
-    NormalForms.ClassicalRelationalClosure.totality_5nf_complete_agrees: '[propext]'
-    NormalForms.ClassicalRelationalClosure.totality_6nf_complete_agrees: '[propext]'
-    NormalForms.ClassicalRelationalClosure.totality_all_routes_certified: '[propext]'
-    NormalForms.ClassicalRelationalClosure.totality_missing_domains_forces_refuse: '[propext]'
     NormalForms.ClassicalRelationalClosure.totality_route4NF_refuse_of_missing_domains: '[propext]'
     NormalForms.ClassicalRelationalClosure.totality_route4NF_refuse_of_missing_mvds: '[propext]'
     NormalForms.ClassicalRelationalClosure.totality_route5NF_refuse_of_missing_domains: '[propext]'
     NormalForms.ClassicalRelationalClosure.totality_route5NF_refuse_of_missing_jds: '[propext]'
     NormalForms.ClassicalRelationalClosure.totality_route6NF_refuse_of_missing_domains: '[propext]'
     NormalForms.ClassicalRelationalClosure.totality_route6NF_refuse_of_missing_jds: '[propext]'
-    NormalForms.ClassicalRelationalClosure.twoNF_partial_dep_absurd: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.unnest_insertContig_fresh: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.unnest_insertContig_head: does not depend on any axioms
-    NormalForms.ClassicalRelationalClosure.unnest_nest_grouped_flat: does not depend on any axioms
-  scope_note: 'Classical relational and schema-totality closure (obligations 1-9 of the v0.8.0 assignment): 1NF set semantics and domain terms, 2NF partial dependency elimination via Heath, BCNF superkey condition with the SCI dependency-preservation failure witness, 4NF Fagin MVD theorem, 5NF JD implication with the 5NF-not-DKNF schema separation and the SKNF screen-level parity fence, ETNF under named FlipWitness terms, NF2 reverse unnest-after-nest with a non-PNF counterexample, scoped DKNF (Bucket C) and scoped schema totality (Bucket C).'
+    NormalForms.ClassicalRelationalClosure.totality_missing_domains_forces_refuse: '[propext]'
+    NormalForms.ClassicalRelationalClosure.totality_all_routes_certified: '[propext]'
+    NormalForms.ClassicalRelationalClosure.totality_4nf_complete_agrees: '[propext]'
+    NormalForms.ClassicalRelationalClosure.totality_5nf_complete_agrees: '[propext]'
+    NormalForms.ClassicalRelationalClosure.totality_6nf_complete_agrees: '[propext]'
+  scope_note: 'Classical relational and schema-totality closure (v0.8.3): 1NF, 2NF, BCNF, 4NF, 5NF (with 5NF-not-DKNF schema
+    separation and screen-level SKNF witness), Darwen-Date-Fagin (2012) 5NF->ETNF under explicit DomainCardWitness with necessity
+    counterexample unit5nfNotEtnfSchema (Is5NF and not IsETNF), schema-level strict separations cyclicSchema_is4nf/cyclicSchema_not_etnf
+    (4NF not subset ETNF) and paritySchema_is_etnf/paritySchema_not_5nf (ETNF not subset 5NF), NF2 reverse direction with
+    non-PNF counterexample, and Bucket C scoped DKNF and schema totality.'
 - claim_id: NF-44
   regime: data_in_motion
   status: MECHANIZED_CANONICAL
   canonical_file: fm/lean/NormalForms/BqnfSpanningForestExactness.lean
   staging_file: null
   declarations:
-  - NormalForms.BqnfSpanningForestExactness.aggregate_insert_agrees_with_recompute
-  - NormalForms.BqnfSpanningForestExactness.certified_does_not_authorize
+  - NormalForms.BqnfSpanningForestExactness.SpanningForest.induction
+  - NormalForms.BqnfSpanningForestExactness.other_of_src
+  - NormalForms.BqnfSpanningForestExactness.other_of_not_src
+  - NormalForms.BqnfSpanningForestExactness.SpanningForest.comp_other
+  - NormalForms.BqnfSpanningForestExactness.rootAux_fuel
+  - NormalForms.BqnfSpanningForestExactness.root_of_none
+  - NormalForms.BqnfSpanningForestExactness.root_step
+  - NormalForms.BqnfSpanningForestExactness.root_isRoot
+  - NormalForms.BqnfSpanningForestExactness.comp_root
+  - NormalForms.BqnfSpanningForestExactness.root_eq_of_comp
+  - NormalForms.BqnfSpanningForestExactness.root_edge
+  - NormalForms.BqnfSpanningForestExactness.stepVal_of_src
+  - NormalForms.BqnfSpanningForestExactness.stepVal_of_not_src
+  - NormalForms.BqnfSpanningForestExactness.potAux_fuel
+  - NormalForms.BqnfSpanningForestExactness.treePot_root
+  - NormalForms.BqnfSpanningForestExactness.treePot_step
+  - NormalForms.BqnfSpanningForestExactness.treePot_parent_edge
+  - NormalForms.BqnfSpanningForestExactness.fundCirc_eq_residual
+  - NormalForms.BqnfSpanningForestExactness.fundCirc_of_forest_edge
+  - NormalForms.BqnfSpanningForestExactness.fundCirc_zero_of_chords
+  - NormalForms.BqnfSpanningForestExactness.stepVal_of_coboundary
+  - NormalForms.BqnfSpanningForestExactness.treePot_coboundary
   - NormalForms.BqnfSpanningForestExactness.exact_iff_fundamental_cycles_zero
-  - NormalForms.BqnfSpanningForestExactness.k0_coboundary_is_exact
-  - NormalForms.BqnfSpanningForestExactness.k0_declared_face_edges
-  - NormalForms.BqnfSpanningForestExactness.k0_exact_iff_fundamental_cycles_zero
-  - NormalForms.BqnfSpanningForestExactness.mssn_bqnf_nilpotence_bridge
-  - NormalForms.BqnfSpanningForestExactness.nonzero_fundamental_circulation_rules_out_repair
+  - NormalForms.BqnfSpanningForestExactness.tree_potential_repairs
   - NormalForms.BqnfSpanningForestExactness.potential_difference_eq_root_difference
   - NormalForms.BqnfSpanningForestExactness.potential_unique_up_to_component_constant
-  - NormalForms.BqnfSpanningForestExactness.receipt_gate_never_authorizes
-  - NormalForms.BqnfSpanningForestExactness.tree_potential_repairs
+  - NormalForms.BqnfSpanningForestExactness.aggregate_insert_agrees_with_recompute
+  - NormalForms.BqnfSpanningForestExactness.nonzero_fundamental_circulation_rules_out_repair
+  - NormalForms.BqnfSpanningForestExactness.k0_exact_iff_fundamental_cycles_zero
+  - NormalForms.BqnfSpanningForestExactness.k0_coboundary_is_exact
+  - NormalForms.BqnfSpanningForestExactness.k0_declared_face_edges
+  - NormalForms.BqnfSpanningForestExactness.mssn_bqnf_nilpotence_bridge
   - NormalForms.BqnfSpanningForestExactness.unverified_fails_closed
+  - NormalForms.BqnfSpanningForestExactness.receipt_gate_never_authorizes
+  - NormalForms.BqnfSpanningForestExactness.certified_does_not_authorize
   owe_ids: []
   axioms_observed:
-    NormalForms.BqnfSpanningForestExactness.aggregate_insert_agrees_with_recompute: '[propext]'
-    NormalForms.BqnfSpanningForestExactness.certified_does_not_authorize: does not depend on any axioms
+    NormalForms.BqnfSpanningForestExactness.SpanningForest.induction: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.other_of_src: '[propext]'
+    NormalForms.BqnfSpanningForestExactness.other_of_not_src: '[propext]'
+    NormalForms.BqnfSpanningForestExactness.SpanningForest.comp_other: '[propext]'
+    NormalForms.BqnfSpanningForestExactness.rootAux_fuel: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.root_of_none: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.root_step: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.root_isRoot: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.comp_root: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.root_eq_of_comp: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.root_edge: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.stepVal_of_src: '[propext]'
+    NormalForms.BqnfSpanningForestExactness.stepVal_of_not_src: '[propext]'
+    NormalForms.BqnfSpanningForestExactness.potAux_fuel: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.treePot_root: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.treePot_step: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.treePot_parent_edge: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.fundCirc_eq_residual: does not depend on any axioms
+    NormalForms.BqnfSpanningForestExactness.fundCirc_of_forest_edge: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.fundCirc_zero_of_chords: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.stepVal_of_coboundary: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.treePot_coboundary: '[propext, Quot.sound]'
     NormalForms.BqnfSpanningForestExactness.exact_iff_fundamental_cycles_zero: '[propext, Quot.sound]'
-    NormalForms.BqnfSpanningForestExactness.k0_coboundary_is_exact: does not depend on any axioms
-    NormalForms.BqnfSpanningForestExactness.k0_declared_face_edges: does not depend on any axioms
-    NormalForms.BqnfSpanningForestExactness.k0_exact_iff_fundamental_cycles_zero: '[propext, Quot.sound]'
-    NormalForms.BqnfSpanningForestExactness.mssn_bqnf_nilpotence_bridge: '[propext, Quot.sound]'
-    NormalForms.BqnfSpanningForestExactness.nonzero_fundamental_circulation_rules_out_repair: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.tree_potential_repairs: '[propext, Quot.sound]'
     NormalForms.BqnfSpanningForestExactness.potential_difference_eq_root_difference: '[propext, Quot.sound]'
     NormalForms.BqnfSpanningForestExactness.potential_unique_up_to_component_constant: '[propext, Quot.sound]'
-    NormalForms.BqnfSpanningForestExactness.receipt_gate_never_authorizes: does not depend on any axioms
-    NormalForms.BqnfSpanningForestExactness.tree_potential_repairs: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.aggregate_insert_agrees_with_recompute: '[propext]'
+    NormalForms.BqnfSpanningForestExactness.nonzero_fundamental_circulation_rules_out_repair: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.k0_exact_iff_fundamental_cycles_zero: '[propext, Quot.sound]'
+    NormalForms.BqnfSpanningForestExactness.k0_coboundary_is_exact: does not depend on any axioms
+    NormalForms.BqnfSpanningForestExactness.k0_declared_face_edges: does not depend on any axioms
+    NormalForms.BqnfSpanningForestExactness.mssn_bqnf_nilpotence_bridge: '[propext, Quot.sound]'
     NormalForms.BqnfSpanningForestExactness.unverified_fails_closed: does not depend on any axioms
-  scope_note: 'Finite-graph integer BQNF (obligations 10-14): scoped boundary exactness and repair soundness over finite directed multigraphs with a supplied validated spanning-forest witness, the pinned K0 specialization, the section 13.3 nilpotence bridge, and the receipt unverified firewall.'
+    NormalForms.BqnfSpanningForestExactness.receipt_gate_never_authorizes: does not depend on any axioms
+    NormalForms.BqnfSpanningForestExactness.certified_does_not_authorize: does not depend on any axioms
+  scope_note: 'Finite-graph integer BQNF (v0.8.3): Bucket C scoped boundary exactness and repair soundness over finite directed
+    multigraphs with a supplied validated spanning-forest witness, pinned K0 specialization, section 13.3 nilpotence bridge,
+    and receipt unverified firewall. 100% #print axioms coverage.'
 - claim_id: NF-45
   regime: data_in_motion
   status: MECHANIZED_CANONICAL
   canonical_file: fm/lean/NormalForms/SimplicialBoundaryHomology.lean
   staging_file: null
   declarations:
-  - NormalForms.SimplicialBoundaryHomology.boundary_squared_eval_zero
-  - NormalForms.SimplicialBoundaryHomology.declared_face_exact_repair
-  - NormalForms.SimplicialBoundaryHomology.euler_poincare
-  - NormalForms.SimplicialBoundaryHomology.euler_poincare_two_simplex
-  - NormalForms.SimplicialBoundaryHomology.face_face
-  - NormalForms.SimplicialBoundaryHomology.gbqnf_coboundary_repair_soundness
   - NormalForms.SimplicialBoundaryHomology.gbqnf_stokes_nilpotence
   - NormalForms.SimplicialBoundaryHomology.gbqnf_stokes_nilpotence_vertices
+  - NormalForms.SimplicialBoundaryHomology.gbqnf_coboundary_repair_soundness
+  - NormalForms.SimplicialBoundaryHomology.declared_face_exact_repair
+  - NormalForms.SimplicialBoundaryHomology.face_face
+  - NormalForms.SimplicialBoundaryHomology.evalChain_append
+  - NormalForms.SimplicialBoundaryHomology.evalChain_map_scale
+  - NormalForms.SimplicialBoundaryHomology.evalChain_map_cons
+  - NormalForms.SimplicialBoundaryHomology.evalChain_map_negCons
+  - NormalForms.SimplicialBoundaryHomology.evalChain_chainBoundary_cons
+  - NormalForms.SimplicialBoundaryHomology.evalChain_chainBoundary_map_negCons
+  - NormalForms.SimplicialBoundaryHomology.boundary_squared_eval_zero
   - NormalForms.SimplicialBoundaryHomology.tsnf_boundary_squared_eval_zero
+  - NormalForms.SimplicialBoundaryHomology.altSum_congr
+  - NormalForms.SimplicialBoundaryHomology.altSum_add
+  - NormalForms.SimplicialBoundaryHomology.altSum_sub
+  - NormalForms.SimplicialBoundaryHomology.altSum_bShift
+  - NormalForms.SimplicialBoundaryHomology.euler_poincare
+  - NormalForms.SimplicialBoundaryHomology.euler_poincare_two_simplex
   owe_ids: []
   axioms_observed:
-    NormalForms.SimplicialBoundaryHomology.boundary_squared_eval_zero: '[propext, Quot.sound]'
-    NormalForms.SimplicialBoundaryHomology.declared_face_exact_repair: '[propext, Quot.sound]'
-    NormalForms.SimplicialBoundaryHomology.euler_poincare: '[propext, Quot.sound]'
-    NormalForms.SimplicialBoundaryHomology.euler_poincare_two_simplex: '[propext, Quot.sound]'
-    NormalForms.SimplicialBoundaryHomology.face_face: '[propext, Quot.sound]'
-    NormalForms.SimplicialBoundaryHomology.gbqnf_coboundary_repair_soundness: does not depend on any axioms
     NormalForms.SimplicialBoundaryHomology.gbqnf_stokes_nilpotence: '[propext, Quot.sound]'
     NormalForms.SimplicialBoundaryHomology.gbqnf_stokes_nilpotence_vertices: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.gbqnf_coboundary_repair_soundness: does not depend on any axioms
+    NormalForms.SimplicialBoundaryHomology.declared_face_exact_repair: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.face_face: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.evalChain_append: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.evalChain_map_scale: '[propext]'
+    NormalForms.SimplicialBoundaryHomology.evalChain_map_cons: '[propext]'
+    NormalForms.SimplicialBoundaryHomology.evalChain_map_negCons: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.evalChain_chainBoundary_cons: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.evalChain_chainBoundary_map_negCons: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.boundary_squared_eval_zero: '[propext, Quot.sound]'
     NormalForms.SimplicialBoundaryHomology.tsnf_boundary_squared_eval_zero: '[propext, Quot.sound]'
-  scope_note: 'GBQNF and simplicial homology (obligations 15-18): Stokes nilpotence on declared oriented 2-faces, coboundary repair soundness over an abstract CochainComplex plus a declared-face instance, the simplicial face identity for all k with boundary-squared vanishing via the signed-list chain realization, and scoped Euler-Poincare over dimension data with rank-nullity hypotheses plus a verified 2-simplex instance.'
+    NormalForms.SimplicialBoundaryHomology.altSum_congr: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.altSum_add: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.altSum_sub: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.altSum_bShift: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.euler_poincare: '[propext, Quot.sound]'
+    NormalForms.SimplicialBoundaryHomology.euler_poincare_two_simplex: '[propext, Quot.sound]'
+  scope_note: 'GBQNF and simplicial homology (v0.8.3): Stokes nilpotence, coboundary repair soundness, simplicial face identity
+    for all k with boundary-squared vanishing via the signed-list chain realization, and Bucket C scoped Euler-Poincare with
+    a verified 2-simplex instance. 100% #print axioms coverage.'
 - claim_id: NF-46
   regime: derivation
   status: MECHANIZED_CANONICAL
   canonical_file: fm/lean/NormalForms/AlephObligationBridges.lean
   staging_file: null
   declarations:
-  - NormalForms.AlephObligationBridges.allRel2_length
-  - NormalForms.AlephObligationBridges.apart_classification
-  - NormalForms.AlephObligationBridges.asymm_implies_irrefl
-  - NormalForms.AlephObligationBridges.bool_ne_apartness_local
-  - NormalForms.AlephObligationBridges.boxed_law_two_rejects_external
-  - NormalForms.AlephObligationBridges.boxed_law_two_scoped
+  - NormalForms.AlephObligationBridges.station_order_one_valid
+  - NormalForms.AlephObligationBridges.station_order_two_valid
+  - NormalForms.AlephObligationBridges.station_order_changes_transition
+  - NormalForms.AlephObligationBridges.station_order_same_states
+  - NormalForms.AlephObligationBridges.cm_total_fails_irrefl
+  - NormalForms.AlephObligationBridges.cm_total_symm
+  - NormalForms.AlephObligationBridges.cm_total_cotrans
+  - NormalForms.AlephObligationBridges.cm_oriented_irrefl
+  - NormalForms.AlephObligationBridges.cm_oriented_fails_symm
   - NormalForms.AlephObligationBridges.cm_oriented_cotrans
-  - NormalForms.AlephObligationBridges.cm_pair02_fails_cotrans
   - NormalForms.AlephObligationBridges.cm_pair02_irrefl
   - NormalForms.AlephObligationBridges.cm_pair02_symm
-  - NormalForms.AlephObligationBridges.cm_total_fails_irrefl
-  - NormalForms.AlephObligationBridges.collision_becomes_obstruction_under_irreflexivity
-  - NormalForms.AlephObligationBridges.count_apart
-  - NormalForms.AlephObligationBridges.count_irrefl
-  - NormalForms.AlephObligationBridges.count_trans
-  - NormalForms.AlephObligationBridges.d2_asymm
-  - NormalForms.AlephObligationBridges.eq_trans
-  - NormalForms.AlephObligationBridges.every_bool_rel_is_rel2
+  - NormalForms.AlephObligationBridges.cm_pair02_fails_cotrans
+  - NormalForms.AlephObligationBridges.bool_irrefl_symm_implies_cotrans
+  - NormalForms.AlephObligationBridges.unit_no_countermodel
+  - NormalForms.AlephObligationBridges.bool_ne_apartness_local
   - NormalForms.AlephObligationBridges.identification_always_collides
   - NormalForms.AlephObligationBridges.identification_fiber_has_two
+  - NormalForms.AlephObligationBridges.collision_becomes_obstruction_under_irreflexivity
+  - NormalForms.AlephObligationBridges.allRel2_length
+  - NormalForms.AlephObligationBridges.allRel2_nodup
+  - NormalForms.AlephObligationBridges.every_bool_rel_is_rel2
+  - NormalForms.AlephObligationBridges.count_irrefl
+  - NormalForms.AlephObligationBridges.count_symm
+  - NormalForms.AlephObligationBridges.count_trans
+  - NormalForms.AlephObligationBridges.count_irrefl_symm
+  - NormalForms.AlephObligationBridges.count_apart
+  - NormalForms.AlephObligationBridges.apart_classification
   - NormalForms.AlephObligationBridges.irrefl_symm_classification
-  - NormalForms.AlephObligationBridges.lexLe_antisymm
-  - NormalForms.AlephObligationBridges.lexicographic_minimizer_unique
-  - NormalForms.AlephObligationBridges.minimizerA_count
-  - NormalForms.AlephObligationBridges.minimizerA_separates
-  - NormalForms.AlephObligationBridges.minimizers_distinct
-  - NormalForms.AlephObligationBridges.minimizers_minimal
+  - NormalForms.AlephObligationBridges.asymm_implies_irrefl
+  - NormalForms.AlephObligationBridges.d2_asymm
+  - NormalForms.AlephObligationBridges.d2_trans
+  - NormalForms.AlephObligationBridges.d2_not_symm
+  - NormalForms.AlephObligationBridges.neq_irrefl
+  - NormalForms.AlephObligationBridges.neq_symm
   - NormalForms.AlephObligationBridges.neq_not_asymm
-  - NormalForms.AlephObligationBridges.no_witness_on_fin_one
-  - NormalForms.AlephObligationBridges.no_witness_on_fin_zero
-  - NormalForms.AlephObligationBridges.oriented_cotrans_not_symm
-  - NormalForms.AlephObligationBridges.pair01_not_cotrans
-  - NormalForms.AlephObligationBridges.pair01_not_trans
+  - NormalForms.AlephObligationBridges.neq_cotrans
+  - NormalForms.AlephObligationBridges.neq_not_trans
+  - NormalForms.AlephObligationBridges.dir01_trans
+  - NormalForms.AlephObligationBridges.dir01_not_cotrans
+  - NormalForms.AlephObligationBridges.eq_trans
+  - NormalForms.AlephObligationBridges.eq_not_irrefl
   - NormalForms.AlephObligationBridges.pair01_symm
+  - NormalForms.AlephObligationBridges.pair01_not_trans
+  - NormalForms.AlephObligationBridges.pair01_not_cotrans
+  - NormalForms.AlephObligationBridges.oriented_cotrans_not_symm
   - NormalForms.AlephObligationBridges.pdnf_d2_initial
   - NormalForms.AlephObligationBridges.pdnf_d2_initial_pointed
+  - NormalForms.AlephObligationBridges.witness_multiplicity
   - NormalForms.AlephObligationBridges.prop_collapse_loses_multiplicity
-  - NormalForms.AlephObligationBridges.replay_deterministic
-  - NormalForms.AlephObligationBridges.replay_order_matters
   - NormalForms.AlephObligationBridges.run_eq_foldl
   - NormalForms.AlephObligationBridges.run_unique
-  - NormalForms.AlephObligationBridges.separation_forces_two_le_fin
+  - NormalForms.AlephObligationBridges.replay_deterministic
+  - NormalForms.AlephObligationBridges.replay_order_matters
   - NormalForms.AlephObligationBridges.separation_needs_two_reports
+  - NormalForms.AlephObligationBridges.separation_forces_two_le_fin
+  - NormalForms.AlephObligationBridges.minimizerA_separates
+  - NormalForms.AlephObligationBridges.minimizerB_separates
+  - NormalForms.AlephObligationBridges.minimizerA_count
+  - NormalForms.AlephObligationBridges.minimizerB_count
+  - NormalForms.AlephObligationBridges.minimizers_distinct
+  - NormalForms.AlephObligationBridges.minimizers_minimal
+  - NormalForms.AlephObligationBridges.isoMinA_separates
+  - NormalForms.AlephObligationBridges.isoMinB_separates
+  - NormalForms.AlephObligationBridges.isoMinA_fibers
+  - NormalForms.AlephObligationBridges.isoMinB_fibers
+  - NormalForms.AlephObligationBridges.tied_minimizers_non_isomorphic
+  - NormalForms.AlephObligationBridges.lexLe_antisymm
+  - NormalForms.AlephObligationBridges.lexicographic_minimizer_unique
   - NormalForms.AlephObligationBridges.split_retraction_idempotent
   - NormalForms.AlephObligationBridges.split_retraction_image_iff_fixed
-  - NormalForms.AlephObligationBridges.station_order_changes_transition
-  - NormalForms.AlephObligationBridges.station_order_one_valid
   - NormalForms.AlephObligationBridges.support_floor_distinct
   - NormalForms.AlephObligationBridges.support_list_card_two
-  - NormalForms.AlephObligationBridges.unit_no_countermodel
-  - NormalForms.AlephObligationBridges.witness_multiplicity
+  - NormalForms.AlephObligationBridges.no_witness_on_fin_one
+  - NormalForms.AlephObligationBridges.no_witness_on_fin_zero
+  - NormalForms.AlephObligationBridges.boxed_law_two_scoped
+  - NormalForms.AlephObligationBridges.boxed_law_two_rejects_external
   owe_ids: []
   axioms_observed:
-    NormalForms.AlephObligationBridges.allRel2_length: does not depend on any axioms
-    NormalForms.AlephObligationBridges.apart_classification: does not depend on any axioms
-    NormalForms.AlephObligationBridges.asymm_implies_irrefl: does not depend on any axioms
-    NormalForms.AlephObligationBridges.bool_ne_apartness_local: does not depend on any axioms
-    NormalForms.AlephObligationBridges.boxed_law_two_rejects_external: '[propext]'
-    NormalForms.AlephObligationBridges.boxed_law_two_scoped: does not depend on any axioms
+    NormalForms.AlephObligationBridges.station_order_one_valid: does not depend on any axioms
+    NormalForms.AlephObligationBridges.station_order_two_valid: does not depend on any axioms
+    NormalForms.AlephObligationBridges.station_order_changes_transition: does not depend on any axioms
+    NormalForms.AlephObligationBridges.station_order_same_states: '[propext]'
+    NormalForms.AlephObligationBridges.cm_total_fails_irrefl: does not depend on any axioms
+    NormalForms.AlephObligationBridges.cm_total_symm: does not depend on any axioms
+    NormalForms.AlephObligationBridges.cm_total_cotrans: does not depend on any axioms
+    NormalForms.AlephObligationBridges.cm_oriented_irrefl: does not depend on any axioms
+    NormalForms.AlephObligationBridges.cm_oriented_fails_symm: does not depend on any axioms
     NormalForms.AlephObligationBridges.cm_oriented_cotrans: does not depend on any axioms
-    NormalForms.AlephObligationBridges.cm_pair02_fails_cotrans: '[propext]'
     NormalForms.AlephObligationBridges.cm_pair02_irrefl: '[propext, Quot.sound]'
     NormalForms.AlephObligationBridges.cm_pair02_symm: '[propext, Quot.sound]'
-    NormalForms.AlephObligationBridges.cm_total_fails_irrefl: does not depend on any axioms
-    NormalForms.AlephObligationBridges.collision_becomes_obstruction_under_irreflexivity: does not depend on any axioms
-    NormalForms.AlephObligationBridges.count_apart: does not depend on any axioms
-    NormalForms.AlephObligationBridges.count_irrefl: does not depend on any axioms
-    NormalForms.AlephObligationBridges.count_trans: does not depend on any axioms
-    NormalForms.AlephObligationBridges.d2_asymm: does not depend on any axioms
-    NormalForms.AlephObligationBridges.eq_trans: does not depend on any axioms
-    NormalForms.AlephObligationBridges.every_bool_rel_is_rel2: '[propext]'
+    NormalForms.AlephObligationBridges.cm_pair02_fails_cotrans: '[propext]'
+    NormalForms.AlephObligationBridges.bool_irrefl_symm_implies_cotrans: '[propext]'
+    NormalForms.AlephObligationBridges.unit_no_countermodel: '[propext]'
+    NormalForms.AlephObligationBridges.bool_ne_apartness_local: does not depend on any axioms
     NormalForms.AlephObligationBridges.identification_always_collides: does not depend on any axioms
     NormalForms.AlephObligationBridges.identification_fiber_has_two: '[propext]'
+    NormalForms.AlephObligationBridges.collision_becomes_obstruction_under_irreflexivity: does not depend on any axioms
+    NormalForms.AlephObligationBridges.allRel2_length: does not depend on any axioms
+    NormalForms.AlephObligationBridges.allRel2_nodup: does not depend on any axioms
+    NormalForms.AlephObligationBridges.every_bool_rel_is_rel2: '[propext]'
+    NormalForms.AlephObligationBridges.count_irrefl: does not depend on any axioms
+    NormalForms.AlephObligationBridges.count_symm: does not depend on any axioms
+    NormalForms.AlephObligationBridges.count_trans: does not depend on any axioms
+    NormalForms.AlephObligationBridges.count_irrefl_symm: does not depend on any axioms
+    NormalForms.AlephObligationBridges.count_apart: does not depend on any axioms
+    NormalForms.AlephObligationBridges.apart_classification: does not depend on any axioms
     NormalForms.AlephObligationBridges.irrefl_symm_classification: does not depend on any axioms
-    NormalForms.AlephObligationBridges.lexLe_antisymm: '[propext, Quot.sound]'
-    NormalForms.AlephObligationBridges.lexicographic_minimizer_unique: '[propext, Quot.sound]'
-    NormalForms.AlephObligationBridges.minimizerA_count: '[propext]'
-    NormalForms.AlephObligationBridges.minimizerA_separates: '[propext]'
-    NormalForms.AlephObligationBridges.minimizers_distinct: '[propext]'
-    NormalForms.AlephObligationBridges.minimizers_minimal: '[propext]'
+    NormalForms.AlephObligationBridges.asymm_implies_irrefl: does not depend on any axioms
+    NormalForms.AlephObligationBridges.d2_asymm: does not depend on any axioms
+    NormalForms.AlephObligationBridges.d2_trans: does not depend on any axioms
+    NormalForms.AlephObligationBridges.d2_not_symm: does not depend on any axioms
+    NormalForms.AlephObligationBridges.neq_irrefl: does not depend on any axioms
+    NormalForms.AlephObligationBridges.neq_symm: does not depend on any axioms
     NormalForms.AlephObligationBridges.neq_not_asymm: does not depend on any axioms
-    NormalForms.AlephObligationBridges.no_witness_on_fin_one: '[propext, Quot.sound]'
-    NormalForms.AlephObligationBridges.no_witness_on_fin_zero: does not depend on any axioms
-    NormalForms.AlephObligationBridges.oriented_cotrans_not_symm: does not depend on any axioms
-    NormalForms.AlephObligationBridges.pair01_not_cotrans: '[propext]'
-    NormalForms.AlephObligationBridges.pair01_not_trans: '[propext]'
+    NormalForms.AlephObligationBridges.neq_cotrans: does not depend on any axioms
+    NormalForms.AlephObligationBridges.neq_not_trans: does not depend on any axioms
+    NormalForms.AlephObligationBridges.dir01_trans: '[propext, Quot.sound]'
+    NormalForms.AlephObligationBridges.dir01_not_cotrans: '[propext]'
+    NormalForms.AlephObligationBridges.eq_trans: does not depend on any axioms
+    NormalForms.AlephObligationBridges.eq_not_irrefl: does not depend on any axioms
     NormalForms.AlephObligationBridges.pair01_symm: '[propext, Quot.sound]'
+    NormalForms.AlephObligationBridges.pair01_not_trans: '[propext]'
+    NormalForms.AlephObligationBridges.pair01_not_cotrans: '[propext]'
+    NormalForms.AlephObligationBridges.oriented_cotrans_not_symm: does not depend on any axioms
     NormalForms.AlephObligationBridges.pdnf_d2_initial: '[Quot.sound]'
     NormalForms.AlephObligationBridges.pdnf_d2_initial_pointed: '[propext]'
+    NormalForms.AlephObligationBridges.witness_multiplicity: does not depend on any axioms
     NormalForms.AlephObligationBridges.prop_collapse_loses_multiplicity: does not depend on any axioms
-    NormalForms.AlephObligationBridges.replay_deterministic: does not depend on any axioms
-    NormalForms.AlephObligationBridges.replay_order_matters: does not depend on any axioms
     NormalForms.AlephObligationBridges.run_eq_foldl: does not depend on any axioms
     NormalForms.AlephObligationBridges.run_unique: does not depend on any axioms
-    NormalForms.AlephObligationBridges.separation_forces_two_le_fin: '[propext, Quot.sound]'
+    NormalForms.AlephObligationBridges.replay_deterministic: does not depend on any axioms
+    NormalForms.AlephObligationBridges.replay_order_matters: does not depend on any axioms
     NormalForms.AlephObligationBridges.separation_needs_two_reports: does not depend on any axioms
+    NormalForms.AlephObligationBridges.separation_forces_two_le_fin: '[propext, Quot.sound]'
+    NormalForms.AlephObligationBridges.minimizerA_separates: '[propext]'
+    NormalForms.AlephObligationBridges.minimizerB_separates: '[propext]'
+    NormalForms.AlephObligationBridges.minimizerA_count: '[propext]'
+    NormalForms.AlephObligationBridges.minimizerB_count: '[propext]'
+    NormalForms.AlephObligationBridges.minimizers_distinct: '[propext]'
+    NormalForms.AlephObligationBridges.minimizers_minimal: '[propext]'
+    NormalForms.AlephObligationBridges.isoMinA_separates: '[propext]'
+    NormalForms.AlephObligationBridges.isoMinB_separates: '[propext]'
+    NormalForms.AlephObligationBridges.isoMinA_fibers: '[propext]'
+    NormalForms.AlephObligationBridges.isoMinB_fibers: '[propext]'
+    NormalForms.AlephObligationBridges.tied_minimizers_non_isomorphic: '[propext]'
+    NormalForms.AlephObligationBridges.lexLe_antisymm: '[propext, Quot.sound]'
+    NormalForms.AlephObligationBridges.lexicographic_minimizer_unique: '[propext, Quot.sound]'
     NormalForms.AlephObligationBridges.split_retraction_idempotent: '[Quot.sound]'
     NormalForms.AlephObligationBridges.split_retraction_image_iff_fixed: does not depend on any axioms
-    NormalForms.AlephObligationBridges.station_order_changes_transition: does not depend on any axioms
-    NormalForms.AlephObligationBridges.station_order_one_valid: does not depend on any axioms
     NormalForms.AlephObligationBridges.support_floor_distinct: does not depend on any axioms
     NormalForms.AlephObligationBridges.support_list_card_two: '[propext]'
-    NormalForms.AlephObligationBridges.unit_no_countermodel: '[propext]'
-    NormalForms.AlephObligationBridges.witness_multiplicity: does not depend on any axioms
-  scope_note: 'Aleph bridges and derivation obligations (obligations 19-33): upstream bridges to PrimDiff and PointedRelations where present, local finite-carrier discharges where absent upstream. Obligation 33 (obl.narnf.boxed_law_two) is NOT discharged as an upstream bridge and the register keeps it open; blocker corrected at v0.8.1: 002_s_n is a folder/strand name, TFQ-0510 (dag/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md) records the boxed laws as design rules with no Lean statement and no enforcing checker, the ANA-000 lean map has no boxed-law theorem entry, and the Rust gate in ANA-000 paper.md is a metadata checker on supplied flags (candidate check only); only the scoped contract statement is discharged.'
+    NormalForms.AlephObligationBridges.no_witness_on_fin_one: '[propext, Quot.sound]'
+    NormalForms.AlephObligationBridges.no_witness_on_fin_zero: does not depend on any axioms
+    NormalForms.AlephObligationBridges.boxed_law_two_scoped: does not depend on any axioms
+    NormalForms.AlephObligationBridges.boxed_law_two_rejects_external: '[propext]'
+  scope_note: 'Aleph bridges and derivation obligations 19-32 (v0.8.3): upstream bridges to PrimDiff/PointedRelations where
+    present, local finite-carrier discharges where absent upstream, including bool_irrefl_symm_implies_cotrans (Fin 3 minimality
+    for cmPair02), transitivity-vs-cotransitivity separations neq_not_trans (Bool) and dir01_trans/dir01_not_cotrans (Fin
+    3), and carrier/codomain isomorphism-invariant non-isomorphism tied_minimizers_non_isomorphic on Fin 4. Obligation 33
+    (obl.narnf.boxed_law_two) stays open (statement supplied under NF-48). 100% #print axioms.'
 - claim_id: NF-47
   regime: runtime
   status: MECHANIZED_CANONICAL
   canonical_file: fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean
   staging_file: null
   declarations:
+  - NormalForms.RuntimeSecurityAndMotionLaws.memP_of_mem
+  - NormalForms.RuntimeSecurityAndMotionLaws.mem_of_memP
+  - NormalForms.RuntimeSecurityAndMotionLaws.memP_of_memB
+  - NormalForms.RuntimeSecurityAndMotionLaws.memB_of_memP
+  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_single
+  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_multi
+  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_unsound_projection_square_fails
+  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_unsound_projection_multistep_fails
+  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_derives_sound_projection
+  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_multistep_commutation
+  - NormalForms.RuntimeSecurityAndMotionLaws.overlapResidual_eq_zero_iff
+  - NormalForms.RuntimeSecurityAndMotionLaws.compatible_iff_residuals_vanish
+  - NormalForms.RuntimeSecurityAndMotionLaws.ascnf_sheaf_gluing_unique
   - NormalForms.RuntimeSecurityAndMotionLaws.ascnf_nonzero_residual_blocks_gluing
   - NormalForms.RuntimeSecurityAndMotionLaws.ascnf_residual_one_blocks_gluing
-  - NormalForms.RuntimeSecurityAndMotionLaws.ascnf_sheaf_gluing_unique
-  - NormalForms.RuntimeSecurityAndMotionLaws.compatible_iff_residuals_vanish
-  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_multi
-  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_single
-  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_unsound_projection_multistep_fails
-  - NormalForms.RuntimeSecurityAndMotionLaws.efnf_unsound_projection_square_fails
-  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_assoc_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_comm_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_congr_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_le_add
-  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_left_congr_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_mul_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_right_congr_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_shuffle_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_zero_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_comm_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_le_of_leList
-  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_nil_left
-  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_nil_right
-  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_scale_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_zipAdd_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.forgetEmbedCompat_of_retract
+  - NormalForms.RuntimeSecurityAndMotionLaws.split_embed_injective
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_off_image_iff_retract_fails
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_report_section_blocks_obstruction_resolution
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_blocks_outside_image_obstruction
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_embed_surjective
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_accounting
+  - NormalForms.RuntimeSecurityAndMotionLaws.stageSum_eq_list_sum
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone_step
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_capacity_bound
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_diagonal_schedule_escapes_capacity
+  - NormalForms.RuntimeSecurityAndMotionLaws.recognizeFrom_eq_true_iff
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_recognized_satisfies_grammar
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_refuses_undeclared_terminal
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_semantic_limit_negative_control
+  - NormalForms.RuntimeSecurityAndMotionLaws.void_container_no_elements
+  - NormalForms.RuntimeSecurityAndMotionLaws.void_container_zero_distinctions
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_every_wire
+  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_void_container
+  - NormalForms.RuntimeSecurityAndMotionLaws.henf_packet_acceptance_iff_emitted
+  - NormalForms.RuntimeSecurityAndMotionLaws.henf_lift_acceptance_iff_declared
+  - NormalForms.RuntimeSecurityAndMotionLaws.henf_no_exterior_authority_minted
+  - NormalForms.RuntimeSecurityAndMotionLaws.henf_accepted_packet_authority_none
+  - NormalForms.RuntimeSecurityAndMotionLaws.henf_contract_meta_authority_none
+  - NormalForms.RuntimeSecurityAndMotionLaws.lrbnf_finite_locality_bound
+  - NormalForms.RuntimeSecurityAndMotionLaws.erLe_refl
   - NormalForms.RuntimeSecurityAndMotionLaws.erEquiv_le
   - NormalForms.RuntimeSecurityAndMotionLaws.erEquiv_of_le_of_le
   - NormalForms.RuntimeSecurityAndMotionLaws.erLe_of_equiv_left
   - NormalForms.RuntimeSecurityAndMotionLaws.erLe_of_equiv_right
-  - NormalForms.RuntimeSecurityAndMotionLaws.erLe_refl
   - NormalForms.RuntimeSecurityAndMotionLaws.erLe_trans
-  - NormalForms.RuntimeSecurityAndMotionLaws.erLe_zero_sub
-  - NormalForms.RuntimeSecurityAndMotionLaws.erMul_add_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erMul_assoc_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erMul_comm_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_le_add
+  - NormalForms.RuntimeSecurityAndMotionLaws.erNonneg_num
   - NormalForms.RuntimeSecurityAndMotionLaws.erMul_le_mul_of_nonneg_left
   - NormalForms.RuntimeSecurityAndMotionLaws.erMul_le_mul_of_nonneg_right
-  - NormalForms.RuntimeSecurityAndMotionLaws.erMul_zero_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.erNonneg_num
-  - NormalForms.RuntimeSecurityAndMotionLaws.erTranspose_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_comm_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_assoc_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_zero_equiv
   - NormalForms.RuntimeSecurityAndMotionLaws.erZero_add_equiv
-  - NormalForms.RuntimeSecurityAndMotionLaws.forgetEmbedCompat_of_retract
-  - NormalForms.RuntimeSecurityAndMotionLaws.henf_accepted_packet_authority_none
-  - NormalForms.RuntimeSecurityAndMotionLaws.henf_contract_meta_authority_none
-  - NormalForms.RuntimeSecurityAndMotionLaws.henf_lift_acceptance_iff_declared
-  - NormalForms.RuntimeSecurityAndMotionLaws.henf_no_exterior_authority_minted
-  - NormalForms.RuntimeSecurityAndMotionLaws.henf_packet_acceptance_iff_emitted
-  - NormalForms.RuntimeSecurityAndMotionLaws.lrbnf_finite_locality_bound
-  - NormalForms.RuntimeSecurityAndMotionLaws.memB_of_memP
-  - NormalForms.RuntimeSecurityAndMotionLaws.memP_of_mem
-  - NormalForms.RuntimeSecurityAndMotionLaws.memP_of_memB
-  - NormalForms.RuntimeSecurityAndMotionLaws.mem_of_memP
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_diagonal_schedule_escapes_capacity
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_recognized_satisfies_grammar
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_refuses_undeclared_terminal
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_semantic_limit_negative_control
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_every_wire
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_void_container
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_accounting
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_capacity_bound
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone_step
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_blocks_outside_image_obstruction
-  - NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_embed_surjective
-  - NormalForms.RuntimeSecurityAndMotionLaws.overlapResidual_eq_zero_iff
-  - NormalForms.RuntimeSecurityAndMotionLaws.recognizeFrom_eq_true_iff
-  - NormalForms.RuntimeSecurityAndMotionLaws.split_embed_injective
-  - NormalForms.RuntimeSecurityAndMotionLaws.stageSum_eq_list_sum
-  - NormalForms.RuntimeSecurityAndMotionLaws.void_container_no_elements
-  - NormalForms.RuntimeSecurityAndMotionLaws.void_container_zero_distinctions
-  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_gap_equiv_zero_iff
-  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_gap_nonneg
+  - NormalForms.RuntimeSecurityAndMotionLaws.erMul_comm_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erMul_assoc_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erMul_add_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_mul_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erMul_zero_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_congr_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_left_congr_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_right_congr_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erAdd_shuffle_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_nil_left
+  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_nil_right
+  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_zipAdd_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_scale_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erTranspose_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_comm_equiv
+  - NormalForms.RuntimeSecurityAndMotionLaws.erDot_le_of_leList
   - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_weak_duality
+  - NormalForms.RuntimeSecurityAndMotionLaws.erLe_zero_sub
+  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_gap_nonneg
+  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_gap_equiv_zero_iff
+  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_primal_optimal
   - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_dual_optimal
   - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_optimality_certificate
-  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_primal_optimal
+  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_weak_duality
+  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_zero_gap_certificate
+  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_zero_gap_optimal
+  - NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_positive_gap
   owe_ids: []
   axioms_observed:
+    NormalForms.RuntimeSecurityAndMotionLaws.memP_of_mem: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.mem_of_memP: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.memP_of_memB: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.memB_of_memP: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_single: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_multi: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.efnf_unsound_projection_square_fails: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.efnf_unsound_projection_multistep_fails: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_derives_sound_projection: '[Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_multistep_commutation: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.overlapResidual_eq_zero_iff: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.compatible_iff_residuals_vanish: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.ascnf_sheaf_gluing_unique: '[Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.ascnf_nonzero_residual_blocks_gluing: does not depend on any axioms
     NormalForms.RuntimeSecurityAndMotionLaws.ascnf_residual_one_blocks_gluing: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.ascnf_sheaf_gluing_unique: '[Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.compatible_iff_residuals_vanish: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_multi: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_single: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.efnf_unsound_projection_multistep_fails: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.efnf_unsound_projection_square_fails: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_assoc_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_comm_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_congr_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_le_add: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_left_congr_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_mul_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_right_congr_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_shuffle_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_zero_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erDot_comm_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erDot_le_of_leList: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erDot_nil_left: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erDot_nil_right: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erDot_scale_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erDot_zipAdd_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.forgetEmbedCompat_of_retract: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.split_embed_injective: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_off_image_iff_retract_fails: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_report_section_blocks_obstruction_resolution: does not depend
+      on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_blocks_outside_image_obstruction: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_embed_surjective: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_accounting: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.stageSum_eq_list_sum: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone_step: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_capacity_bound: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_diagonal_schedule_escapes_capacity: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.recognizeFrom_eq_true_iff: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_recognized_satisfies_grammar: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_refuses_undeclared_terminal: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_semantic_limit_negative_control: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.void_container_no_elements: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.void_container_zero_distinctions: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_every_wire: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_void_container: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.henf_packet_acceptance_iff_emitted: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.henf_lift_acceptance_iff_declared: '[propext]'
+    NormalForms.RuntimeSecurityAndMotionLaws.henf_no_exterior_authority_minted: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.henf_accepted_packet_authority_none: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.henf_contract_meta_authority_none: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.lrbnf_finite_locality_bound: does not depend on any axioms
+    NormalForms.RuntimeSecurityAndMotionLaws.erLe_refl: '[propext]'
     NormalForms.RuntimeSecurityAndMotionLaws.erEquiv_le: '[propext, Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.erEquiv_of_le_of_le: '[propext]'
     NormalForms.RuntimeSecurityAndMotionLaws.erLe_of_equiv_left: '[propext, Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.erLe_of_equiv_right: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erLe_refl: '[propext]'
     NormalForms.RuntimeSecurityAndMotionLaws.erLe_trans: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erLe_zero_sub: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erMul_add_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erMul_assoc_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erMul_comm_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_le_add: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erNonneg_num: '[propext, Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.erMul_le_mul_of_nonneg_left: '[propext, Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.erMul_le_mul_of_nonneg_right: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erMul_zero_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erNonneg_num: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.erTranspose_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_comm_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_assoc_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_zero_equiv: '[propext, Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.erZero_add_equiv: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.forgetEmbedCompat_of_retract: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.henf_accepted_packet_authority_none: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.henf_contract_meta_authority_none: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.henf_lift_acceptance_iff_declared: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.henf_no_exterior_authority_minted: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.henf_packet_acceptance_iff_emitted: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.lrbnf_finite_locality_bound: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.memB_of_memP: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.memP_of_mem: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.memP_of_memB: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.mem_of_memP: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_diagonal_schedule_escapes_capacity: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_recognized_satisfies_grammar: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_refuses_undeclared_terminal: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_semantic_limit_negative_control: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_every_wire: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_void_container: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_accounting: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_capacity_bound: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone_step: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_blocks_outside_image_obstruction: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_embed_surjective: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.overlapResidual_eq_zero_iff: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.recognizeFrom_eq_true_iff: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.split_embed_injective: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.stageSum_eq_list_sum: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.void_container_no_elements: '[propext]'
-    NormalForms.RuntimeSecurityAndMotionLaws.void_container_zero_distinctions: does not depend on any axioms
-    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_gap_equiv_zero_iff: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_gap_nonneg: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erMul_comm_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erMul_assoc_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erMul_add_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_mul_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erMul_zero_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_congr_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_left_congr_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_right_congr_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erAdd_shuffle_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erDot_nil_left: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erDot_nil_right: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erDot_zipAdd_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erDot_scale_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erTranspose_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erDot_comm_equiv: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erDot_le_of_leList: '[propext, Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.zfnf_weak_duality: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.erLe_zero_sub: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_gap_nonneg: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_gap_equiv_zero_iff: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_primal_optimal: '[propext, Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_dual_optimal: '[propext, Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_optimality_certificate: '[propext, Quot.sound]'
-    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_primal_optimal: '[propext, Quot.sound]'
-  scope_note: 'Runtime, security, motion, sheaf and exact-rational LP laws (obligations 34-42): EFNF typed commutation square with negative controls, scoped ASCNF finite-cover sheaf gluing, MSSN split-extension retraction obstruction, scoped rent-rule accounting, scoped syntactic firewall with a semantic-limit negative control, void container refusal, HENF exterior authority soundness, scoped LRBNF finite locality, and scoped ZFNF exact-rational weak duality with zero-gap optimality certificates (strong duality and Farkas existence out of scope).'
+    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_weak_duality: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_zero_gap_certificate: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_zero_gap_optimal: '[propext, Quot.sound]'
+    NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_positive_gap: '[propext, Quot.sound]'
+  scope_note: 'Runtime, security, motion, sheaf and exact-rational LP laws (v0.8.3, obligations 34-42): fixed contract IDs
+    nf.security.efnf and nf.motion.horizon_emission, efnf_noninterference_derives_sound_projection and efnf_noninterference_multistep_commutation,
+    scoped ASCNF finite-cover sheaf gluing, MSSN off-image retraction equivalence and report-collapse obstruction (mssn_zero_cost_report_section_blocks_obstruction_resolution),
+    scoped rent-rule accounting and syntactic firewall, void container refusal, HENF exterior authority soundness (type-level
+    ContractAuthority.None fence), scoped LRBNF finite locality, and scoped ZFNF exact-rational weak duality with MatrixShape/WellShapedLP
+    certificates and worked rational LP witnesses (strong duality and Farkas existence stay out of scope).'
 - claim_id: NF-48
   regime: derivation
   status: MECHANIZED_CANONICAL
@@ -1463,22 +1641,34 @@ claims:
     NormalForms.BoxedLawsStatement.law_two_violating_tower_not_law_two: '[propext]'
     NormalForms.BoxedLawsStatement.provenance_boxed_law_one_iff: does not depend on any axioms
     NormalForms.BoxedLawsStatement.provenance_boxed_law_two: does not depend on any axioms
-  scope_note: 'Boxed laws statement (v0.8.2): the Lean statement TFQ-0510 records as its missing obligation. SnTower declares Elem, Obstruction, Realization, present, unresolved, forces, proposes and authorized as parameters (the estate supplies no definitions for these terms beyond the two sentences of TFQ-0510 section 1, repeated in tfq_2407_gth_lang_core and recorded as an import record with conservativity openStatus in atlas/ANA-300-TFQM/lean4/AdmitImport.lean snImport). BoxedLawOne, BoxedLawTwo and BoxedLaws are named propositions over that structure; the laws are stated, not proved, and obl.narnf.boxed_law_two stays open in CoverageRegister because a supplied statement is not a proof of the laws and the contract status upstream_theorem names a proved upstream theorem. Mechanized here: a model of both laws, one violation of each law, independence of the two laws as stated, the consequences no_unresolved_no_growth and realization_alone_refused from the laws as hypotheses, and provenance_boxed_law_one_iff showing the NF-46 provenance-list form is a Law-1 instance.'
+  scope_note: 'Boxed laws statement (v0.8.2): the Lean statement TFQ-0510 records as its missing obligation. SnTower declares
+    Elem, Obstruction, Realization, present, unresolved, forces, proposes and authorized as parameters (the estate supplies
+    no definitions for these terms beyond the two sentences of TFQ-0510 section 1, repeated in tfq_2407_gth_lang_core and
+    recorded as an import record with conservativity openStatus in atlas/ANA-300-TFQM/lean4/AdmitImport.lean snImport). BoxedLawOne,
+    BoxedLawTwo and BoxedLaws are named propositions over that structure; the laws are stated, not proved, and obl.narnf.boxed_law_two
+    stays open in CoverageRegister because a supplied statement is not a proof of the laws and the contract status upstream_theorem
+    names a proved upstream theorem. Mechanized here: a model of both laws, one violation of each law, independence of the
+    two laws as stated, the consequences no_unresolved_no_growth and realization_alone_refused from the laws as hypotheses,
+    and provenance_boxed_law_one_iff showing the NF-46 provenance-list form is a Law-1 instance.'
 docs_normal_forms_accounting:
   register_file: fm/lean/NormalForms/CoverageRegister.lean
   register_entries: 221
   rust_modules_accounted: 38
   index_contracts_accounted: 121
   open_obligation_rows_accounted: 62
-  open_obligation_note: '62 rows in docs/normal_forms/atlas_claim_ledger.md (60 obl.* rows plus 2 bqnf.obligation.*
-    rows): 56 mechanized in canonical Lean at v0.8.0 (15 at v0.7.0 plus 41 discharged in slices 1-4, several at stated Bucket C scope), 6 remain open: obl.narnf.boxed_law_two (design rules in TFQ-0510; a Lean statement of both laws was supplied at v0.8.2 in BoxedLawsStatement under NF-48, stated not proved, so the obligation stays open; blocker corrected at v0.8.1) and the 5 Bucket D obligations (obl.eqnf.claim_hygiene_invariant, obl.efnf.permission_soundness_precondition, obl.rpnf.reading_of_admission_unresolved, obl.scnf.measures_are_declared_not_derived, obl.nf.experimental.7nf).'
+  open_obligation_note: '62 rows in docs/normal_forms/atlas_claim_ledger.md (60 obl.* rows plus 2 bqnf.obligation.* rows):
+    56 mechanized in canonical Lean at v0.8.3 (15 at v0.7.0 plus 41 discharged in slices 1-4, several at stated Bucket C scope),
+    6 remain open: obl.narnf.boxed_law_two (design rules in TFQ-0510; a Lean statement of both laws was supplied at v0.8.2
+    in BoxedLawsStatement under NF-48, stated not proved, so the obligation stays open; blocker corrected at v0.8.1) and the
+    5 Bucket D obligations (obl.eqnf.claim_hygiene_invariant, obl.efnf.permission_soundness_precondition, obl.rpnf.reading_of_admission_unresolved,
+    obl.scnf.measures_are_declared_not_derived, obl.nf.experimental.7nf).'
   status_counts:
-    MECHANIZED_CANONICAL: 103
+    MECHANIZED_CANONICAL: 117
     MECHANIZED_SIBLING_ALEPH: 1
-    TESTED_RUST_ONLY: 40
-    OPEN: 77
+    TESTED_RUST_ONLY: 33
+    OPEN: 70
   flat_normal_forms_yaml_estate:
-    directory: atlas/ANA-057-NORMAL-FORMS/normal_forms
+    directory: atlas/ANA-010-NORMAL-FORMS/normal_forms
     subfolders: 0
     total_flat_files: 52
     unique_contract_yamls: 50

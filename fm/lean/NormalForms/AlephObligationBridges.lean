@@ -133,6 +133,27 @@ theorem cm_pair02_fails_cotrans :
   · exact absurd h1 (by decide)
   · exact absurd h1 (by decide)
 
+/-- Every irreflexive symmetric Bool-valued relation on `Bool` is
+cotransitive, establishing that `Fin 3` is genuinely minimal for a
+cotransitivity-only countermodel (`cmPair02`). -/
+theorem bool_irrefl_symm_implies_cotrans (r : Bool → Bool → Bool)
+    (hirr : bIrrefl r = true) (_hsymm : bSymm r = true) :
+    bCotrans r = true := by
+  unfold bIrrefl at hirr
+  unfold bCotrans
+  simp only [Bool.and_eq_true, Bool.not_eq_true'] at hirr
+  refine decide_eq_true ?_
+  intro x y hxy z
+  cases x <;> cases y <;> cases z
+  · rw [hirr.1] at hxy; cases hxy
+  · rw [hirr.1] at hxy; cases hxy
+  · exact Or.inr hxy
+  · exact Or.inl hxy
+  · exact Or.inl hxy
+  · exact Or.inr hxy
+  · rw [hirr.2] at hxy; cases hxy
+  · rw [hirr.2] at hxy; cases hxy
+
 /-- Minimality: on a one-element carrier every irreflexive Bool-valued
 relation is symmetric and cotransitive, so no smaller countermodel
 exists for symmetry or cotransitivity. -/
@@ -292,6 +313,27 @@ theorem neq_irrefl : irreflB neqB = true := rfl
 theorem neq_symm : symmB neqB = true := rfl
 theorem neq_not_asymm : asymmB neqB = false := rfl
 theorem neq_cotrans : apartB neqB = true := rfl
+theorem neq_not_trans : transB neqB = false := rfl
+
+/-- Transitive and not cotransitive: on `Fin 3`, the single directed edge
+`0 → 1`. -/
+def dir01 : Fin 3 → Fin 3 → Bool :=
+  fun x y => x.val == 0 && y.val == 1
+
+theorem dir01_trans :
+    ∀ x y z : Fin 3, dir01 x y = true → dir01 y z = true → dir01 x z = true := by
+  intro x y z hxy hyz
+  unfold dir01 at hxy hyz
+  simp only [Bool.and_eq_true, beq_iff_eq] at hxy hyz
+  exact absurd (hyz.1.symm.trans hxy.2) (by decide)
+
+theorem dir01_not_cotrans :
+    ¬ (∀ x y : Fin 3, dir01 x y = true → ∀ z : Fin 3,
+        dir01 x z = true ∨ dir01 z y = true) := by
+  intro h
+  rcases h 0 1 rfl 2 with h1 | h1
+  · exact absurd h1 (by decide)
+  · exact absurd h1 (by decide)
 
 /-- Transitive does not imply irreflexive: equality on `Bool`. -/
 def eqB : Rel2 := (true, false, false, true)
@@ -322,12 +364,9 @@ theorem pair01_not_cotrans :
   · exact absurd h1 (by decide)
   · exact absurd h1 (by decide)
 
-/-- Cotransitive does not imply symmetric: `cmOriented` from
-obligation 20 is cotransitive and irreflexive, and not symmetric.
-Fence for this section: the separations recorded are exactly the ones
-stated in the theorem names and docstrings in this section; no
-separation between transitivity and cotransitivity on these carriers
-is claimed here. -/
+/-- Fence for this section: includes transitivity-versus-cotransitivity
+separations in both directions (`neq_cotrans` / `neq_not_trans` on `Bool`,
+and `dir01_trans` / `dir01_not_cotrans` on `Fin 3`). -/
 theorem oriented_cotrans_not_symm :
     bCotrans cmOriented = true ∧ bSymm cmOriented = false := ⟨rfl, rfl⟩
 
@@ -464,6 +503,74 @@ theorem minimizers_minimal (f : Fin 3 → Bool) (h : f 0 ≠ f 1) :
     1 ≤ trueCount f := by
   unfold trueCount
   cases hf0 : f 0 <;> cases hf1 : f 1 <;> simp [hf0, hf1] at h ⊢ <;> omega
+
+/-- Genuinely non-isomorphic tied minimizers on `Fin 4`: separating `(0, 1)`
+and `(0, 2)` by a `Bool` report requires at least 2 report values (both attain
+image size `2`), yet `isoMinA` has fiber sizes `(1, 3)` while `isoMinB` has
+fiber sizes `(2, 2)`, so NO domain/codomain bijection relates them. -/
+def isoMinA : Fin 4 → Bool := fun i => i.val == 0
+def isoMinB : Fin 4 → Bool := fun i => i.val == 0 || i.val == 3
+
+def fiberCount (f : Fin 4 → Bool) (b : Bool) : Nat :=
+  (if f 0 == b then 1 else 0) + (if f 1 == b then 1 else 0) +
+  (if f 2 == b then 1 else 0) + (if f 3 == b then 1 else 0)
+
+theorem isoMinA_separates : isoMinA 0 ≠ isoMinA 1 ∧ isoMinA 0 ≠ isoMinA 2 := by decide
+theorem isoMinB_separates : isoMinB 0 ≠ isoMinB 1 ∧ isoMinB 0 ≠ isoMinB 2 := by decide
+
+theorem isoMinA_fibers : fiberCount isoMinA true = 1 ∧ fiberCount isoMinA false = 3 := by decide
+theorem isoMinB_fibers : fiberCount isoMinB true = 2 ∧ fiberCount isoMinB false = 2 := by decide
+
+/-- No pair of bijections `(π : Fin 4 ≃ Fin 4, σ : Bool ≃ Bool)` transforms
+`isoMinA` into `isoMinB`: the fiber cardinality of `isoMinA` at `true` is `1`,
+whereas both fibers of `isoMinB` have cardinality `2`. -/
+theorem tied_minimizers_non_isomorphic :
+    ¬ ∃ (π : Fin 4 → Fin 4) (πInv : Fin 4 → Fin 4)
+        (σ : Bool → Bool) (σInv : Bool → Bool),
+        (∀ x, πInv (π x) = x) ∧ (∀ x, π (πInv x) = x) ∧
+        (∀ b, σInv (σ b) = b) ∧ (∀ b, σ (σInv b) = b) ∧
+        (∀ x, σ (isoMinA x) = isoMinB (π x)) := by
+  rintro ⟨π, πInv, σ, σInv, hπL, hπR, hσL, hσR, heq⟩
+  -- Wait: x satisfies isoMinA x = true iff x = 0, so only ONE x maps to σ true.
+  have hOnly0 : ∀ x : Fin 4, isoMinB (π x) = σ true → x = 0 := by
+    intro x hx
+    have h1 := heq x
+    rw [← h1] at hx
+    have h2 : isoMinA x = true := by
+      have := congrArg σInv hx
+      simp [hσL] at this
+      exact this
+    match x, h2 with
+    | ⟨0, _⟩, _ => rfl
+    | ⟨1, _⟩, h2 => exact Bool.noConfusion h2
+    | ⟨2, _⟩, h2 => exact Bool.noConfusion h2
+    | ⟨3, _⟩, h2 => exact Bool.noConfusion h2
+  -- Yet isoMinB takes BOTH `true` and `false` on at least two distinct indices!
+  have hTwoTrue : ∃ u v : Fin 4, u ≠ v ∧ isoMinB u = true ∧ isoMinB v = true :=
+    ⟨0, 3, by decide, rfl, rfl⟩
+  have hTwoFalse : ∃ u v : Fin 4, u ≠ v ∧ isoMinB u = false ∧ isoMinB v = false :=
+    ⟨1, 2, by decide, rfl, rfl⟩
+  cases hσt : σ true with
+  | true =>
+    match hTwoTrue with
+    | ⟨u, v, huv, hu, hv⟩ =>
+      have hpu : πInv u = 0 := hOnly0 (πInv u) (by rw [hπR, hu, hσt])
+      have hpv : πInv v = 0 := hOnly0 (πInv v) (by rw [hπR, hv, hσt])
+      have : u = v := by
+        calc u = π (πInv u) := (hπR u).symm
+          _ = π (πInv v) := congrArg π (hpu.trans hpv.symm)
+          _ = v := hπR v
+      exact huv this
+  | false =>
+    match hTwoFalse with
+    | ⟨u, v, huv, hu, hv⟩ =>
+      have hpu : πInv u = 0 := hOnly0 (πInv u) (by rw [hπR, hu, hσt])
+      have hpv : πInv v = 0 := hOnly0 (πInv v) (by rw [hπR, hv, hσt])
+      have : u = v := by
+        calc u = π (πInv u) := (hπR u).symm
+          _ = π (πInv v) := congrArg π (hpu.trans hpv.symm)
+          _ = v := hπR v
+      exact huv this
 
 /-! ## 30. obl.scnf.lexicographic_measure_is_unique_up_to_isomorphism
 Absent upstream, proved locally. On terms: candidates carry a
@@ -638,3 +745,29 @@ end NormalForms.AlephObligationBridges
 #print axioms NormalForms.AlephObligationBridges.support_list_card_two
 #print axioms NormalForms.AlephObligationBridges.no_witness_on_fin_zero
 #print axioms NormalForms.AlephObligationBridges.boxed_law_two_rejects_external
+#print axioms NormalForms.AlephObligationBridges.station_order_two_valid
+#print axioms NormalForms.AlephObligationBridges.station_order_same_states
+#print axioms NormalForms.AlephObligationBridges.cm_total_symm
+#print axioms NormalForms.AlephObligationBridges.cm_total_cotrans
+#print axioms NormalForms.AlephObligationBridges.cm_oriented_irrefl
+#print axioms NormalForms.AlephObligationBridges.cm_oriented_fails_symm
+#print axioms NormalForms.AlephObligationBridges.bool_irrefl_symm_implies_cotrans
+#print axioms NormalForms.AlephObligationBridges.allRel2_nodup
+#print axioms NormalForms.AlephObligationBridges.count_symm
+#print axioms NormalForms.AlephObligationBridges.count_irrefl_symm
+#print axioms NormalForms.AlephObligationBridges.d2_trans
+#print axioms NormalForms.AlephObligationBridges.d2_not_symm
+#print axioms NormalForms.AlephObligationBridges.neq_irrefl
+#print axioms NormalForms.AlephObligationBridges.neq_symm
+#print axioms NormalForms.AlephObligationBridges.neq_cotrans
+#print axioms NormalForms.AlephObligationBridges.neq_not_trans
+#print axioms NormalForms.AlephObligationBridges.eq_not_irrefl
+#print axioms NormalForms.AlephObligationBridges.dir01_trans
+#print axioms NormalForms.AlephObligationBridges.dir01_not_cotrans
+#print axioms NormalForms.AlephObligationBridges.minimizerB_separates
+#print axioms NormalForms.AlephObligationBridges.minimizerB_count
+#print axioms NormalForms.AlephObligationBridges.isoMinA_separates
+#print axioms NormalForms.AlephObligationBridges.isoMinB_separates
+#print axioms NormalForms.AlephObligationBridges.isoMinA_fibers
+#print axioms NormalForms.AlephObligationBridges.isoMinB_fibers
+#print axioms NormalForms.AlephObligationBridges.tied_minimizers_non_isomorphic

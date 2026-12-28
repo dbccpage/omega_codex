@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None. `certified_implies_authorized: false`.
 
-This directory is the **single canonical Lean 4 home** for [`ANA-057-NORMAL-FORMS`](../../../atlas/ANA-057-NORMAL-FORMS/paper_claim_ledger.md).
+This directory is the **single canonical Lean 4 home** for [`ANA-057-NORMAL-FORMS`](../../../atlas/ANA-010-NORMAL-FORMS/paper_claim_ledger.md).
 
 ## Package & Toolchain
 
@@ -12,7 +12,7 @@ This directory is the **single canonical Lean 4 home** for [`ANA-057-NORMAL-FORM
   ```powershell
   lake build NormalForms
   ```
-- **Flat YAML contract estate:** [`atlas/ANA-057-NORMAL-FORMS/normal_forms/`](../../../atlas/ANA-057-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 52 flat files)
+- **Flat YAML contract estate:** [`atlas/ANA-010-NORMAL-FORMS/normal_forms/`](../../../atlas/ANA-010-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 52 flat files)
 
 ## Canonical Modules
 
@@ -36,13 +36,13 @@ This directory is the **single canonical Lean 4 home** for [`ANA-057-NORMAL-FORM
 | `SnfRetirement.SixNfDomains` | `SnfRetirement/SixNfDomains.lean` | Finite-countermodel faithfulness interpretation and singleton-domain failure of 6NF (`OWE-7005`), with `#print axioms`. |
 | `AlephIR` | `AlephIR.lean` | Promoted from `atlas/ANA-057-NORMAL-FORMS/lean4/AlephIR.lean` (`NF-16`): constructive canonicalizer, master normal form, finite kernel-refinement decoder, BQNF update congruence, extremum/quantile routing, certificate/authority separation. `import Init` only, `#print axioms` recorded for all 17 public theorems. |
 | `FinitePipelineLaws` | `FinitePipelineLaws.lean` | Finite laws matching `src/normal_forms/` invariants: authority non-escalation, token conservation, generalized protected-determinant refusal, ASRF refusal cases, observer/subsumption preorders, inductive functional-list decoder soundness, Option-returning watermark transition, 7-level wiring terminal semilattice (`join_comm`/`join_assoc`/`join_idem`/`join_preserve_left`), ledger tamper/unsealed refusal, classical demarcation, single-edge sign-switch composition, and grouped region-sum cons laws. |
-| `ClassicalRelationalClosure` | `ClassicalRelationalClosure.lean` | Classical relational and schema-totality closure (`NF-43`): 1NF/2NF/BCNF/4NF/5NF obligations, NF2 reverse direction, Bucket C scoped DKNF and schema totality, `5NF -> ETNF` under named FlipWitness terms. 50 public theorems, axioms none or `[propext]` only. |
-| `BqnfSpanningForestExactness` | `BqnfSpanningForestExactness.lean` | Finite-graph integer BQNF (`NF-44`): Bucket C scoped boundary exactness and repair soundness, pinned K0 specialization, section 13.3 nilpotence bridge, receipt unverified firewall. 13 public theorems. |
-| `SimplicialBoundaryHomology` | `SimplicialBoundaryHomology.lean` | GBQNF and simplicial homology (`NF-45`): Stokes nilpotence, coboundary repair soundness, simplicial face identity for all `k`, Bucket C scoped Euler-Poincare. 9 public theorems. |
-| `AlephObligationBridges` | `AlephObligationBridges.lean` | Aleph bridges and derivation obligations 19-32 (`NF-46`): upstream bridges to `PrimDiff`/`PointedRelations` where present, local finite-carrier discharges where absent. Obligation 33 stays open (blocker corrected at v0.8.1; a Lean statement of both laws was supplied at v0.8.2 in `BoxedLawsStatement.lean` under `NF-48`, stated as propositions over declared parameters, not proved, so no upstream theorem exists to bridge). 51 public theorems. |
-| `BoxedLawsStatement` | `BoxedLawsStatement.lean` | Lean statement of the two boxed laws of S(n) (`NF-48`, TFQ-0510 missing obligation): `SnTower` with declared parameters, `BoxedLawOne` / `BoxedLawTwo` / `BoxedLaws` as named propositions, a model of both laws, one violation of each law, independence of the two laws, and the provenance-list form as a Law-1 instance. The laws are stated, not proved; `obl.narnf.boxed_law_two` stays open. 11 public theorems. |
-| `RuntimeSecurityAndMotionLaws` | `RuntimeSecurityAndMotionLaws.lean` | Runtime, security, motion, sheaf and exact-rational LP laws (`NF-47`): EFNF commutation, scoped ASCNF gluing, MSSN retraction/rent/firewall/void laws, HENF authority, scoped LRBNF locality, scoped ZFNF weak duality and zero-gap certificates. 74 public theorems. |
-| `CoverageRegister` | `CoverageRegister.lean` | Accounting register: 38 Rust modules + 121 index contracts + 62 obligation rows (60 `obl.*` + 2 `bqnf.obligation.*`) = 221 entries (`103` `MECHANIZED_CANONICAL`, `1` `MECHANIZED_SIBLING_ALEPH`, `40` `TESTED_RUST_ONLY`, `77` `OPEN`; 56 of 62 obligations mechanized, 6 open). The register itself discharges no theorem. |
+| `ClassicalRelationalClosure` | `ClassicalRelationalClosure.lean` | Classical relational and schema-totality closure (`NF-43`): 1NF/2NF/BCNF/4NF/5NF obligations, Darwen–Date–Fagin (2012) `5NF -> ETNF` under `DomainCardWitness` plus `unit5nfNotEtnfSchema`, schema-level `4NF ⊄ ETNF` (`cyclicSchema`) and `ETNF ⊄ 5NF` (`paritySchema`), NF2 reverse direction, Bucket C scoped DKNF and schema totality. 66 public theorems; 100% `#print axioms`; axioms none or `[propext]` only. |
+| `BqnfSpanningForestExactness` | `BqnfSpanningForestExactness.lean` | Finite-graph integer BQNF (`NF-44`): Bucket C scoped boundary exactness and repair soundness, pinned K0 specialization, section 13.3 nilpotence bridge, receipt unverified firewall. 35 public theorems; 100% `#print axioms`. |
+| `SimplicialBoundaryHomology` | `SimplicialBoundaryHomology.lean` | GBQNF and simplicial homology (`NF-45`): Stokes nilpotence, coboundary repair soundness, simplicial face identity for all `k`, Bucket C scoped Euler-Poincare. 19 public theorems; 100% `#print axioms`. |
+| `AlephObligationBridges` | `AlephObligationBridges.lean` | Aleph bridges and derivation obligations 19-32 (`NF-46`): upstream bridges to `PrimDiff`/`PointedRelations` where present, local finite-carrier discharges where absent, `bool_irrefl_symm_implies_cotrans`, transitivity-vs-cotransitivity separations (`neq_not_trans`, `dir01_trans`/`dir01_not_cotrans`), and isomorphism-invariant `tied_minimizers_non_isomorphic` on `Fin 4`. Obligation 33 stays open (statement in `BoxedLawsStatement.lean` under `NF-48`). 77 public theorems; 100% `#print axioms`. |
+| `BoxedLawsStatement` | `BoxedLawsStatement.lean` | Lean statement of the two boxed laws of S(n) (`NF-48`, TFQ-0510 missing obligation): `SnTower` with declared parameters, `BoxedLawOne` / `BoxedLawTwo` / `BoxedLaws` as named propositions, a model of both laws, one violation of each law, independence of the two laws, and the provenance-list form as a Law-1 instance. The laws are stated, not established as theorems; `obl.narnf.boxed_law_two` stays open. 11 public theorems; 100% `#print axioms`. |
+| `RuntimeSecurityAndMotionLaws` | `RuntimeSecurityAndMotionLaws.lean` | Runtime, security, motion, sheaf and exact-rational LP laws (`NF-47`): fixed contract IDs (`nf.security.efnf`, `nf.motion.horizon_emission`), noninterference-derived `SoundProjection`, scoped ASCNF gluing, MSSN off-image/report-collapse obstruction, rent/firewall/void laws, HENF type-level authority fence, scoped LRBNF locality, scoped ZFNF `MatrixShape`/`WellShapedLP` weak duality and worked LP witnesses. 82 public theorems; 100% `#print axioms`. |
+| `CoverageRegister` | `CoverageRegister.lean` | Accounting register: 38 Rust modules + 121 index contracts + 62 obligation rows (60 `obl.*` + 2 `bqnf.obligation.*`) = 221 entries (`117` `MECHANIZED_CANONICAL`, `1` `MECHANIZED_SIBLING_ALEPH`, `33` `TESTED_RUST_ONLY`, `70` `OPEN`; 56 of 62 obligations mechanized, 6 open). The register itself discharges no theorem. |
 
 ## Boundary Rules
 

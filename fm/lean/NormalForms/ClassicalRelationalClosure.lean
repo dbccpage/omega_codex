@@ -35,19 +35,17 @@ Disposition per obligation (full text in
   `sknf_screen_strictly_weaker_parity`, and the schema-level separation
   `fiveNF_not_dknf_witness` (a schema in `Is5NF` that is not in `IsDKNF`
   because of a constraint that is not a join dependency).
-- `obl.etnf.between_4nf_and_5nf`: the 5NF-to-ETNF direction is discharged in
-  the constructive form `fiveNF_implies_etnf_jd_condition` and
-  `fiveNF_to_etnf`: for a finite heading, a non-trivial covering join
-  dependency that the constraints entail has a superkey component, derived
-  from the `Is5NF` hypothesis applied to that join dependency. The derivation
-  uses a named flip-family hypothesis (`FlipFamily`): for each component
-  that is not a superkey there is a tuple agreeing with a base tuple on the
-  component, differing from it at a candidate-key attribute outside the
-  component, with all values in the declared domains, and every such flip
-  family is key-legal. This is the Darwen–Date–Fagin (2012) instance
-  argument, with its instance hypotheses named in the signature rather than
-  hidden. Strictness is recorded at screen/instance level by
-  `etnf_screen_not_5nf_parity` and `fourNF_screen_not_etnf_cyclic`.
+- `obl.etnf.between_4nf_and_5nf`: discharged by
+  `fiveNF_implies_etnf_of_domain_card` and `fiveNF_to_etnf_of_domain_card`
+  (Darwen–Date–Fagin 2012 instance construction with explicit domain
+  cardinality `jd.comps.length + 1`, constructing the flip instance and
+  proving `satisfiesKeys` from first principles with no assumed
+  `hKeysFlip`). The domain-cardinality requirement is shown necessary by
+  `unit5nfNotEtnfSchema_is5nf` / `unit5nfNotEtnfSchema_not_etnf` (singleton
+  `Unit` domain satisfies `Is5NF` while failing `IsETNF`). Genuine
+  schema-level strict separations are proved via
+  `cyclicSchema_is4nf` / `cyclicSchema_not_etnf` (`4NF ⊄ ETNF`) and
+  `paritySchema_is_etnf` / `paritySchema_not_5nf` (`ETNF ⊄ 5NF`).
 - `obl.nf2.nest_unnest_algebraic_isomorphism`: the forward direction is
   `NormalForms.ClassicalHigherSpectrum.nf2_nest_unnest_pnf`. The reverse
   direction on grouped flat relations is `unnest_nest_grouped_flat`.
@@ -421,75 +419,167 @@ theorem fiveNFNotDKNFSchema_not_dknf : ¬ IsDKNF fiveNFNotDKNFSchema := by
 
 /-! ## 6. `obl.etnf.between_4nf_and_5nf` -/
 
-/-- The flip-family terms for the Darwen–Date–Fagin instance argument:
-    relative to a base tuple `t0` and a candidate key `K0`, a flip family
-    for a list of JD components assigns to each component `R` a tuple that
-    agrees with `t0` on `R`, differs from `t0` at an attribute of `K0`
-    outside `R`, and takes values in the declared domains. -/
-def FlipWitness {Attr Val : Type} (S : RelvarSchema Attr Val)
-    (t0 : Tuple Attr Val) (K0 R : List Attr) (s : Tuple Attr Val) : Prop :=
-  (∀ a, memP a S.heading → (S.domainOf a).admits (s a)) ∧
-  agreeOn R s t0 ∧
-  ∃ a, memP a K0 ∧ ¬ memP a R ∧ s a ≠ t0 a
+/-- Explicit domain-cardinality supply for the Darwen–Date–Fagin (2012)
+    flip construction: for every attribute in `S.heading`, `val a` supplies
+    `k` pairwise-distinct values admitted by `S.domainOf a`. Using an
+    explicit function avoids `Classical.choice`. -/
+def DomainCardWitness {Attr Val : Type} (S : RelvarSchema Attr Val) (k : Nat)
+    (val : Attr → Fin k → Val) : Prop :=
+  (∀ a, memP a S.heading → ∀ i j : Fin k, val a i = val a j → i = j) ∧
+  (∀ a, memP a S.heading → ∀ i : Fin k, (S.domainOf a).admits (val a i))
 
-/-- Constructive choice over a finite list of components: a witness for
-    each component collects into a list of witnesses, each of which comes
-    from a component of the list. -/
-theorem flip_family_collect {Attr Val : Type} {S : RelvarSchema Attr Val}
-    {t0 : Tuple Attr Val} {K0 : List Attr} :
-    ∀ (comps : List (List Attr)),
-      (∀ R, memP R comps → ∃ s, FlipWitness S t0 K0 R s) →
-      ∃ ss : List (Tuple Attr Val),
-        (∀ R, memP R comps → ∃ s, memP s ss ∧ FlipWitness S t0 K0 R s) ∧
-        (∀ s, memP s ss → ∃ R, memP R comps ∧ FlipWitness S t0 K0 R s)
-  | [], _ => ⟨[], fun _ h => False.elim h, fun _ h => False.elim h⟩
-  | R :: rest, h => by
-    match h R (Or.inl rfl) with
-    | ⟨s, hs⟩ =>
-      match flip_family_collect rest (fun R' hR' => h R' (Or.inr hR')) with
-      | ⟨ss, hfwd, hbwd⟩ =>
-        refine ⟨s :: ss, ?_, ?_⟩
-        · intro R' hR'
-          cases hR' with
-          | inl h1 =>
-            rw [h1]
-            exact ⟨s, Or.inl rfl, hs⟩
-          | inr hmem =>
-            match hfwd R' hmem with
-            | ⟨s', hs', hw⟩ => exact ⟨s', Or.inr hs', hw⟩
-        · intro s' hs'
-          cases hs' with
-          | inl h1 =>
-            rw [h1]
-            exact ⟨R, Or.inl rfl, hs⟩
-          | inr hmem =>
-            match hbwd s' hmem with
-            | ⟨R', hR', hw⟩ => exact ⟨R', Or.inr hR', hw⟩
+/-- Construct the Darwen–Date–Fagin base tuple using index `0`. -/
+def ddfBaseTuple {Attr Val : Type} {k : Nat} (val : Attr → Fin (k + 1) → Val) :
+    Tuple Attr Val :=
+  fun a => val a ⟨0, Nat.zero_lt_succ k⟩
 
-/-- Constructive 5NF-to-ETNF step for one join dependency
-    (Darwen–Date–Fagin 2012): let `jd` be a non-trivial covering join
-    dependency entailed by the constraints of a 5NF schema. If every
-    component that is not a superkey admits a flip witness relative to a
-    domain-legal base tuple `t0` and a candidate key `K0`, and every flip
-    family is key-legal, then some component of `jd` is a superkey.
-    The superkey component is derived from the 5NF hypothesis applied to
-    `jd`: `JDImpliedByKeys` is applied to the flip instance, the base
-    tuple lies in the projection join of that instance, and the tuple the
-    join returns would have to agree with `t0` on the whole heading while
-    differing from `t0` at a key attribute. The remaining case split is on
-    the decidable screen `isSuperkeyB`, so no excluded middle is used. -/
-theorem fiveNF_implies_etnf_jd_condition {Attr Val : Type} [DecidableEq Attr]
+/-- Construct the Darwen–Date–Fagin flip tuple for component `R` at index `i`:
+    matches the base tuple on `R` and uses the fresh distinct value `i + 1`
+    outside `R`. -/
+def ddfFlipTuple {Attr Val : Type} [DecidableEq Attr] {k : Nat}
+    (val : Attr → Fin (k + 1) → Val) (R : List Attr) (i : Fin k) :
+    Tuple Attr Val :=
+  fun a => if memB a R then val a ⟨0, Nat.zero_lt_succ k⟩
+           else val a ⟨i.val + 1, Nat.succ_lt_succ i.isLt⟩
+
+/-- Build the list of flip tuples indexed by `0, 1, ..., comps.length - 1`. -/
+def ddfBuildFlips {Attr Val : Type} [DecidableEq Attr] {k : Nat}
+    (val : Attr → Fin (k + 1) → Val) :
+    (offset : Nat) → (cs : List (List Attr)) → (offset + cs.length ≤ k) →
+    List (Tuple Attr Val)
+  | _, [], _ => []
+  | off, R :: rs, hle =>
+    have hlt : off < k := by dsimp [List.length] at hle; omega
+    have hnext : off + 1 + rs.length ≤ k := by dsimp [List.length] at hle; omega
+    ddfFlipTuple val R ⟨off, hlt⟩ :: ddfBuildFlips val (off + 1) rs hnext
+
+theorem ddfBuildFlips_mem_fwd {Attr Val : Type} [DecidableEq Attr] {k : Nat}
+    (val : Attr → Fin (k + 1) → Val) :
+    ∀ (off : Nat) (cs : List (List Attr)) (hle : off + cs.length ≤ k) (R : List Attr),
+      memP R cs → ∃ i : Fin k, off ≤ i.val ∧ memP (ddfFlipTuple val R i) (ddfBuildFlips val off cs hle)
+  | _, [], _, _, h => False.elim h
+  | off, R0 :: rs, hle, R, hR => by
+    have hlt : off < k := by dsimp [List.length] at hle; omega
+    have hnext : off + 1 + rs.length ≤ k := by dsimp [List.length] at hle; omega
+    cases hR with
+    | inl heq =>
+      rw [heq]
+      exact ⟨⟨off, hlt⟩, Nat.le_refl _, Or.inl rfl⟩
+    | inr hmem =>
+      match ddfBuildFlips_mem_fwd val (off + 1) rs hnext R hmem with
+      | ⟨i, hge, hfm⟩ => exact ⟨i, by omega, Or.inr hfm⟩
+
+theorem ddfBuildFlips_mem_bwd {Attr Val : Type} [DecidableEq Attr] {k : Nat}
+    (val : Attr → Fin (k + 1) → Val) :
+    ∀ (off : Nat) (cs : List (List Attr)) (hle : off + cs.length ≤ k) (t : Tuple Attr Val),
+      memP t (ddfBuildFlips val off cs hle) →
+      ∃ (R : List Attr) (i : Fin k), memP R cs ∧ off ≤ i.val ∧ t = ddfFlipTuple val R i
+  | _, [], _, _, h => False.elim h
+  | off, R0 :: rs, hle, t, ht => by
+    have hlt : off < k := by dsimp [List.length] at hle; omega
+    have hnext : off + 1 + rs.length ≤ k := by dsimp [List.length] at hle; omega
+    cases ht with
+    | inl heq =>
+      exact ⟨R0, ⟨off, hlt⟩, Or.inl rfl, Nat.le_refl _, heq⟩
+    | inr hmem =>
+      match ddfBuildFlips_mem_bwd val (off + 1) rs hnext t hmem with
+      | ⟨R, i, hRm, hge, heq⟩ => exact ⟨R, i, Or.inr hRm, by omega, heq⟩
+
+/-- Prove `satisfiesKeys` for a list of `ddfBuildFlips` tuples whenever no
+    component in `cs` is a superkey: any two tuples in the flip relation
+    that agree on a candidate key `K` must have the same index (because
+    values at `0, i+1, j+1` are pairwise distinct for `i ≠ j`, forcing
+    `K ⊆ R1` and contradicting that `R1` is not a superkey), and since
+    each index appears at most once in `ddfBuildFlips`, the two tuples
+    are identical on the whole heading. -/
+theorem ddfBuildFlips_satisfiesKeys {Attr Val : Type} [DecidableEq Attr] {k : Nat}
+    {S : RelvarSchema Attr Val} (h1 : Is1NF S)
+    (val : Attr → Fin (k + 1) → Val) (hw : DomainCardWitness S (k + 1) val)
+    (cs : List (List Attr)) (hle : cs.length ≤ k)
+    (hnsk : ∀ R, memP R cs → ¬ isSuperkey S.candidateKeys R) :
+    satisfiesKeys S (ddfBuildFlips val 0 cs (by rw [Nat.zero_add]; exact hle)) := by
+  have hPair : ∀ (off : Nat) (rs : List (List Attr)) (hl : off + rs.length ≤ k)
+      (K : List Attr) (t1 t2 : Tuple Attr Val),
+      memP K S.candidateKeys →
+      (∀ R, memP R rs → ¬ isSuperkey S.candidateKeys R) →
+      memP t1 (ddfBuildFlips val off rs hl) →
+      memP t2 (ddfBuildFlips val off rs hl) →
+      agreeOn K t1 t2 →
+      agreeOn S.heading t1 t2 := by
+    intro off rs
+    induction rs generalizing off with
+    | nil =>
+      intro _ _ _ _ _ _ h1m; exact False.elim h1m
+    | cons R0 rs' ih =>
+      intro hl K t1 t2 hK hns h1m h2m hag
+      have hagree_same_idx : ∀ (R1 R2 : List Attr) (i1 i2 : Fin k),
+          memP R1 (R0 :: rs') → i1 ≠ i2 →
+          agreeOn K (ddfFlipTuple val R1 i1) (ddfFlipTuple val R2 i2) → False := by
+        intro R1 R2 i1 i2 hR1m hne hagK
+        apply hns R1 hR1m
+        refine ⟨K, hK, fun a haK => ?_⟩
+        have haH : memP a S.heading := h1.keysValid.2.1 K hK a haK
+        have heq := hagK a haK
+        dsimp only [ddfFlipTuple] at heq
+        cases hm1 : memB a R1 with
+        | true => exact (memB_eq_true_iff a R1).mp hm1
+        | false =>
+          rw [ite_eq_right (by rw [hm1]; decide)] at heq
+          cases hm2 : memB a R2 with
+          | true =>
+            rw [ite_eq_left hm2] at heq
+            have hfin := hw.1 a haH ⟨i1.val + 1, Nat.succ_lt_succ i1.isLt⟩ ⟨0, Nat.zero_lt_succ k⟩ heq
+            exact False.elim (Nat.succ_ne_zero i1.val (congrArg Fin.val hfin))
+          | false =>
+            rw [ite_eq_right (by rw [hm2]; decide)] at heq
+            have hfin := hw.1 a haH ⟨i1.val + 1, Nat.succ_lt_succ i1.isLt⟩ ⟨i2.val + 1, Nat.succ_lt_succ i2.isLt⟩ heq
+            exact False.elim (hne (Fin.ext (Nat.succ.inj (congrArg Fin.val hfin))))
+      have hlt : off < k := Nat.lt_of_lt_of_le (Nat.lt_succ_self off) (by
+        have hlen : (R0 :: rs').length = rs'.length + 1 := rfl
+        rw [hlen] at hl
+        exact Nat.le_trans (Nat.le_add_right (off + 1) rs'.length) (by
+          rw [Nat.add_right_comm, Nat.add_assoc]; exact hl))
+      have hnext : off + 1 + rs'.length ≤ k := by
+        have hlen : (R0 :: rs').length = rs'.length + 1 := rfl
+        rw [hlen] at hl
+        rw [Nat.add_assoc, Nat.add_comm 1 rs'.length, ← Nat.add_assoc]
+        exact hl
+      cases h1m with
+      | inl ht1 =>
+        cases h2m with
+        | inl ht2 =>
+          rw [ht1, ht2]
+          exact fun _ _ => rfl
+        | inr ht2 =>
+          match ddfBuildFlips_mem_bwd val (off + 1) rs' hnext t2 ht2 with
+          | ⟨R2, i2, _, hge, h2eq⟩ =>
+            rw [ht1, h2eq] at hag
+            exact False.elim (hagree_same_idx R0 R2 ⟨off, hlt⟩ i2 (Or.inl rfl)
+              (fun he => Nat.not_succ_le_self off (by have hv : off = i2.val := congrArg Fin.val he; rw [← hv] at hge; exact hge)) hag)
+      | inr ht1 =>
+        cases h2m with
+        | inl ht2 =>
+          match ddfBuildFlips_mem_bwd val (off + 1) rs' hnext t1 ht1 with
+          | ⟨R1, i1, hR1m, hge, h1eq⟩ =>
+            rw [h1eq, ht2] at hag
+            exact False.elim (hagree_same_idx R1 R0 i1 ⟨off, hlt⟩ (Or.inr hR1m)
+              (fun he => Nat.not_succ_le_self off (by have hv : i1.val = off := congrArg Fin.val he; rw [hv] at hge; exact hge)) hag)
+        | inr ht2 =>
+          exact ih (off + 1) hnext K t1 t2 hK (fun R hR => hns R (Or.inr hR)) ht1 ht2 hag
+  intro K hK t1 t2 ht1 ht2 hag
+  exact hPair 0 cs (by rw [Nat.zero_add]; exact hle) K t1 t2 hK hnsk ht1 ht2 hag
+
+/-- Darwen–Date–Fagin (2012) 5NF-to-ETNF theorem for one join dependency,
+    with explicit domain cardinality `jd.comps.length + 1` and NO assumed
+    `hKeysFlip` hypothesis: the flip relation is constructed explicitly and
+    its key-legality is proved from first principles. -/
+theorem fiveNF_implies_etnf_of_domain_card {Attr Val : Type} [DecidableEq Attr]
     {S : RelvarSchema Attr Val} (h5 : Is5NF S)
     {jd : JD Attr}
     (hnt : ¬ IsTrivialJD S.heading jd)
     (hent : SemEntailsJD S jd)
-    {t0 : Tuple Attr Val} {K0 : List Attr}
-    (hK0 : memP K0 S.candidateKeys)
-    (hFlip : ∀ R, memP R jd.comps → ¬ isSuperkey S.candidateKeys R →
-      ∃ s, FlipWitness S t0 K0 R s)
-    (hKeysFlip : ∀ ss : List (Tuple Attr Val),
-      (∀ s, memP s ss → ∃ R, memP R jd.comps ∧ FlipWitness S t0 K0 R s) →
-      satisfiesKeys S ss) :
+    (val : Attr → Fin (jd.comps.length + 1) → Val)
+    (hw : DomainCardWitness S (jd.comps.length + 1) val) :
     ∃ R, memP R jd.comps ∧ isSuperkey S.candidateKeys R := by
   cases hscreen : anyB (isSuperkeyB S.candidateKeys) jd.comps with
   | true =>
@@ -506,74 +596,586 @@ theorem fiveNF_implies_etnf_jd_condition {Attr Val : Type} [DecidableEq Attr]
         (anyB_eq_true_iff (isSuperkeyB S.candidateKeys) jd.comps).mpr ⟨R, hR, hskB⟩
       rw [hscreen] at hcontra
       exact Bool.noConfusion hcontra
-    match flip_family_collect jd.comps (fun R hR => hFlip R hR (hnsk R hR)) with
-    | ⟨ss, hfwd, hbwd⟩ =>
-      have hDom : satisfiesDomains S ss := by
-        intro t ht a ha
-        match hbwd t ht with
-        | ⟨_, _, hw⟩ => exact hw.1 a ha
-      have hJD : satisfiesJD S.heading ss jd.comps :=
-        h5.jdImplied jd hnt hent ss hDom (hKeysFlip ss hbwd)
-      have hjoin : inProjJoin ss jd.comps t0 := by
-        intro R hR
-        match hfwd R hR with
-        | ⟨s, hs, hw⟩ =>
-          exact ⟨s, hs, fun a ha => (hw.2.1 a ha).symm⟩
-      match hJD t0 hjoin with
-      | ⟨t', ht', hagree⟩ =>
-        match hbwd t' ht' with
-        | ⟨_, _, hw⟩ =>
-          match hw.2.2 with
-          | ⟨a, haK0, _, hne⟩ =>
-            have haH : memP a S.heading :=
-              h5.base1NF.keysValid.2.1 K0 hK0 a haK0
-            exact hne (hagree a haH).symm
+    let ss := ddfBuildFlips val 0 jd.comps (by rw [Nat.zero_add]; exact Nat.le_refl _)
+    have hDom : satisfiesDomains S ss := by
+      intro t ht a ha
+      match ddfBuildFlips_mem_bwd val 0 jd.comps (by rw [Nat.zero_add]; exact Nat.le_refl _) t ht with
+      | ⟨R, i, _, _, heq⟩ =>
+        rw [heq]
+        dsimp only [ddfFlipTuple]
+        cases hm : memB a R with
+        | true => exact hw.2 a ha ⟨0, Nat.zero_lt_succ _⟩
+        | false => exact hw.2 a ha ⟨i.val + 1, Nat.succ_lt_succ i.isLt⟩
+    have hKeys : satisfiesKeys S ss :=
+      ddfBuildFlips_satisfiesKeys h5.base1NF val hw jd.comps (Nat.le_refl _) hnsk
+    have hJD : satisfiesJD S.heading ss jd.comps :=
+      h5.jdImplied jd hnt hent ss hDom hKeys
+    let t0 := ddfBaseTuple val
+    have hjoin : inProjJoin ss jd.comps t0 := by
+      intro R hR
+      match ddfBuildFlips_mem_fwd val 0 jd.comps (by rw [Nat.zero_add]; exact Nat.le_refl _) R hR with
+      | ⟨i, _, hmem⟩ =>
+        refine ⟨ddfFlipTuple val R i, hmem, fun a haR => ?_⟩
+        dsimp only [t0, ddfFlipTuple, ddfBaseTuple]
+        rw [ite_eq_left ((memB_eq_true_iff a R).mpr haR)]
+    match hJD t0 hjoin with
+    | ⟨t', ht', hagree⟩ =>
+      match ddfBuildFlips_mem_bwd val 0 jd.comps (by rw [Nat.zero_add]; exact Nat.le_refl _) t' ht' with
+      | ⟨R, i, hRm, _, heq⟩ =>
+        match h5.base1NF.keysValid.1 with
+        | ⟨K, hK⟩ =>
+          have hnotSub : ¬ subsetP K R := fun hsub => hnsk R hRm ⟨K, hK, hsub⟩
+          match exists_not_mem_of_not_subsetP K R hnotSub with
+          | ⟨a, haK, hnaR⟩ =>
+            have haH : memP a S.heading := h5.base1NF.keysValid.2.1 K hK a haK
+            have hag := hagree a haH
+            rw [heq] at hag
+            dsimp only [ddfFlipTuple, ddfBaseTuple] at hag
+            have hbf : memB a R = false := by
+              cases hb : memB a R with
+              | false => rfl
+              | true => exact False.elim (hnaR ((memB_eq_true_iff a R).mp hb))
+            rw [ite_eq_right (by rw [hbf]; decide)] at hag
+            have hfin := hw.1 a haH ⟨i.val + 1, Nat.succ_lt_succ i.isLt⟩
+              ⟨0, Nat.zero_lt_succ _⟩ hag.symm
+            exact Nat.succ_ne_zero i.val (congrArg Fin.val hfin)
 
-/-- Full ETNF structure from 5NF, given a semantic BCNF base and the
-    flip-family terms for every non-trivial covering entailed JD. -/
-theorem fiveNF_to_etnf {Attr Val : Type} [DecidableEq Attr]
+/-- Full `IsETNF` from `IsBCNF_Sem`, `Is5NF`, and explicit domain-cardinality
+    witnesses for every non-trivial covering entailed JD. -/
+theorem fiveNF_to_etnf_of_domain_card {Attr Val : Type} [DecidableEq Attr]
     {S : RelvarSchema Attr Val}
     (hbcnf : IsBCNF_Sem S) (h5 : Is5NF S)
-    (hFlipAll : ∀ (jd : JD Attr), ¬ IsTrivialJD S.heading jd →
+    (hDomCard : ∀ jd : JD Attr, ¬ IsTrivialJD S.heading jd →
       IsCoveringJD S.heading jd → SemEntailsJD S jd →
-      ∃ (t0 : Tuple Attr Val) (K0 : List Attr),
-        memP K0 S.candidateKeys ∧
-        (∀ R, memP R jd.comps → ¬ isSuperkey S.candidateKeys R →
-          ∃ s, FlipWitness S t0 K0 R s) ∧
-        (∀ ss : List (Tuple Attr Val),
-          (∀ s, memP s ss → ∃ R, memP R jd.comps ∧ FlipWitness S t0 K0 R s) →
-          satisfiesKeys S ss)) :
+      ∃ val : Attr → Fin (jd.comps.length + 1) → Val,
+        DomainCardWitness S (jd.comps.length + 1) val) :
     IsETNF S := by
   refine ⟨hbcnf, ?_⟩
   intro jd hnt hcov hent
-  match hFlipAll jd hnt hcov hent with
-  | ⟨t0, K0, hK0, hFlip, hKeysFlip⟩ =>
-    exact fiveNF_implies_etnf_jd_condition h5 hnt hent hK0 hFlip hKeysFlip
+  match hDomCard jd hnt hcov hent with
+  | ⟨val, hw⟩ =>
+    exact fiveNF_implies_etnf_of_domain_card h5 hnt hent val hw
 
-/-- The ETNF JD screen holds for the parity JD (each component is a
-    candidate key), while the parity JD is not implied by the candidate
-    keys (`sknf_screen_strictly_weaker_parity`): ETNF does not imply 5NF,
-    recorded at screen/instance level on the parity witness. -/
-theorem etnf_screen_not_5nf_parity :
-    is_etnf_jd_compliant parityKeys parityJD = true ∧
-    ¬ satisfiesJD parityHeading parityRel parityJD.comps :=
-  ⟨rfl, sknf_not_imply_5nf_parity_witness⟩
+/-- Necessity of domain cardinality: over a singleton (`Unit`) domain,
+    every instance has at most one distinct tuple, so `unit5nfNotEtnfSchema`
+    is vacuously in `Is5NF` while carrying the non-trivial covering cyclic
+    JD `parityJD` with no superkey component (hence NOT in `IsETNF`). -/
+def unit5nfNotEtnfSchema : RelvarSchema AttrABC Unit where
+  heading := parityHeading
+  domainOf := fun _ => { kind := .scalar, admits := fun _ => True }
+  candidateKeys := [[.A, .B, .C]]
+  fds := []
+  mvds := []
+  jds := [parityJD]
+  extraConstraints := []
 
-/-- The cyclic JD `⋈[[A,B],[B,C],[A,C]]` over the single full candidate key
-    `[[A,B,C]]`: no component passes the ETNF superkey screen, and the JD
-    is not the Fagin split of any MVD (a Fagin split has two components;
-    this JD has three). Recorded at screen level: the ETNF failure of the
-    cyclic JD is not witnessed by any single MVD split. A schema-level
-    4NF membership statement for the cyclic-JD schema is not claimed
-    in this module. -/
-theorem fourNF_screen_not_etnf_cyclic :
-    is_etnf_jd_compliant [[AttrABC.A, AttrABC.B, AttrABC.C]] parityJD = false ∧
-    ∀ X Y : List AttrABC,
-      [X ++ Y, X ++ diffL parityHeading (X ++ Y)] ≠ parityJD.comps := by
-  refine ⟨rfl, ?_⟩
-  intro X Y h
-  have hlen := congrArg List.length h
-  simp [parityJD] at hlen
+theorem unit5nfNotEtnfSchema_is1nf : Is1NF unit5nfNotEtnfSchema := by
+  refine ⟨fun _ _ => rfl, ⟨[.A, .B, .C], Or.inl rfl⟩, ?_, ?_⟩
+  · intro K hK a ha
+    cases hK with
+    | inl h1 => rw [h1] at ha; exact ha
+    | inr hn => exact False.elim hn
+  · intro K1 K2 hK1 hK2 hprop
+    cases hK1 with
+    | inl h1 =>
+      cases hK2 with
+      | inl h2 => rw [h1, h2] at hprop; exact hprop.2 (subsetP_refl _)
+      | inr hn => exact False.elim hn
+    | inr hn => exact False.elim hn
+
+theorem unit5nfNotEtnfSchema_empty_legal :
+    isLegalInstance unit5nfNotEtnfSchema [] := by
+  refine ⟨fun _ h => False.elim h, fun _ _ _ _ h => False.elim h,
+          fun _ h => False.elim h, fun _ h => False.elim h, ?_,
+          fun _ h => False.elim h⟩
+  intro jd hjd t hjoin
+  cases hjd with
+  | inl h1 =>
+    rw [h1] at hjoin
+    match hjoin [.A, .B] (Or.inl rfl) with
+    | ⟨_, ht, _⟩ => exact False.elim ht
+  | inr hn => exact False.elim hn
+
+theorem unit5nfNotEtnfSchema_is5nf : Is5NF unit5nfNotEtnfSchema := by
+  refine ⟨unit5nfNotEtnfSchema_is1nf, ?_⟩
+  intro jd _ hent r _ _ t hjoin
+  cases r with
+  | nil =>
+    match hent [] unit5nfNotEtnfSchema_empty_legal t hjoin with
+    | ⟨_, ht, _⟩ => exact False.elim ht
+  | cons t0 rest =>
+    exact ⟨t0, Or.inl rfl, fun a _ => Subsingleton.elim (t a) (t0 a)⟩
+
+theorem parityJD_not_trivial : ¬ IsTrivialJD parityHeading parityJD := by
+  intro ⟨R, hR, hsub⟩
+  cases hR with
+  | inl h1 =>
+    rw [h1] at hsub
+    have hc := hsub .C (Or.inr (Or.inr (Or.inl rfl)))
+    cases hc with
+    | inl h => exact AttrABC.noConfusion h
+    | inr hr =>
+      cases hr with
+      | inl h => exact AttrABC.noConfusion h
+      | inr hn => exact False.elim hn
+  | inr hr1 =>
+    cases hr1 with
+    | inl h2 =>
+      rw [h2] at hsub
+      have ha := hsub .A (Or.inl rfl)
+      cases ha with
+      | inl h => exact AttrABC.noConfusion h
+      | inr hr =>
+        cases hr with
+        | inl h => exact AttrABC.noConfusion h
+        | inr hn => exact False.elim hn
+    | inr hr2 =>
+      cases hr2 with
+      | inl h3 =>
+        rw [h3] at hsub
+        have hb := hsub .B (Or.inr (Or.inl rfl))
+        cases hb with
+        | inl h => exact AttrABC.noConfusion h
+        | inr hr =>
+          cases hr with
+          | inl h => exact AttrABC.noConfusion h
+          | inr hn => exact False.elim hn
+      | inr hn => exact False.elim hn
+
+theorem parityJD_covering : IsCoveringJD parityHeading parityJD := by
+  intro a ha
+  cases ha with
+  | inl h => rw [h]; exact (memP_unionAll _ _).mpr ⟨[.A, .B], Or.inl rfl, Or.inl rfl⟩
+  | inr hr1 =>
+    cases hr1 with
+    | inl h => rw [h]; exact (memP_unionAll _ _).mpr ⟨[.A, .B], Or.inl rfl, Or.inr (Or.inl rfl)⟩
+    | inr hr2 =>
+      cases hr2 with
+      | inl h => rw [h]; exact (memP_unionAll _ _).mpr ⟨[.B, .C], Or.inr (Or.inl rfl), Or.inr (Or.inl rfl)⟩
+      | inr hn => exact False.elim hn
+
+theorem unit5nfNotEtnfSchema_not_etnf : ¬ IsETNF unit5nfNotEtnfSchema := by
+  intro h
+  have hent : SemEntailsJD unit5nfNotEtnfSchema parityJD :=
+    fun r hr => hr.2.2.2.2.1 parityJD (Or.inl rfl)
+  match h.etnfCond parityJD parityJD_not_trivial parityJD_covering hent with
+  | ⟨R, hR, ⟨K, hK, hsub⟩⟩ =>
+    cases hK with
+    | inl hK1 =>
+      rw [hK1] at hsub
+      exact parityJD_not_trivial ⟨R, hR, hsub⟩
+    | inr hn => exact False.elim hn
+
+/-- Shared lemma: any 2-tuple relation over `{A, B, C}` where the two tuples
+    disagree on two distinct attributes `y ≠ z` satisfies `parityJD`. -/
+theorem twoTuple_satisfies_parityJD {y z : AttrABC} (hyz : y ≠ z)
+    (t0 t1 : Tuple AttrABC Bool)
+    (hd : t0 y ≠ t1 y) (hd' : t0 z ≠ t1 z) :
+    satisfiesJD parityHeading [t0, t1] parityJD.comps := by
+  intro t hjoin
+  have hmem : ∀ a b : AttrABC, a ≠ b →
+      ∃ s, memP s [t0, t1] ∧ s a = t a ∧ s b = t b := by
+    intro a b hab
+    cases a <;> cases b
+    · exact False.elim (hab rfl)
+    · match hjoin [.A, .B] (Or.inl rfl) with
+      | ⟨s, hs, hag⟩ => exact ⟨s, hs, (hag .A (Or.inl rfl)).symm, (hag .B (Or.inr (Or.inl rfl))).symm⟩
+    · match hjoin [.A, .C] (Or.inr (Or.inr (Or.inl rfl))) with
+      | ⟨s, hs, hag⟩ => exact ⟨s, hs, (hag .A (Or.inl rfl)).symm, (hag .C (Or.inr (Or.inl rfl))).symm⟩
+    · match hjoin [.A, .B] (Or.inl rfl) with
+      | ⟨s, hs, hag⟩ => exact ⟨s, hs, (hag .B (Or.inr (Or.inl rfl))).symm, (hag .A (Or.inl rfl)).symm⟩
+    · exact False.elim (hab rfl)
+    · match hjoin [.B, .C] (Or.inr (Or.inl rfl)) with
+      | ⟨s, hs, hag⟩ => exact ⟨s, hs, (hag .B (Or.inl rfl)).symm, (hag .C (Or.inr (Or.inl rfl))).symm⟩
+    · match hjoin [.A, .C] (Or.inr (Or.inr (Or.inl rfl))) with
+      | ⟨s, hs, hag⟩ => exact ⟨s, hs, (hag .C (Or.inr (Or.inl rfl))).symm, (hag .A (Or.inl rfl)).symm⟩
+    · match hjoin [.B, .C] (Or.inr (Or.inl rfl)) with
+      | ⟨s, hs, hag⟩ => exact ⟨s, hs, (hag .C (Or.inr (Or.inl rfl))).symm, (hag .B (Or.inl rfl)).symm⟩
+    · exact False.elim (hab rfl)
+  -- Pick the unique third attribute `w` distinct from `y` and `z`.
+  have hthird : ∀ a b : AttrABC, a ≠ b →
+      ∃ w : AttrABC, w ≠ a ∧ w ≠ b ∧ ∀ c : AttrABC, c = a ∨ c = b ∨ c = w := by
+    intro a b hab
+    cases a <;> cases b
+    · exact False.elim (hab rfl)
+    · exact ⟨.C, by decide, by decide, fun c => by cases c <;> simp⟩
+    · exact ⟨.B, by decide, by decide, fun c => by cases c <;> simp⟩
+    · exact ⟨.C, by decide, by decide, fun c => by cases c <;> simp⟩
+    · exact False.elim (hab rfl)
+    · exact ⟨.A, by decide, by decide, fun c => by cases c <;> simp⟩
+    · exact ⟨.B, by decide, by decide, fun c => by cases c <;> simp⟩
+    · exact ⟨.A, by decide, by decide, fun c => by cases c <;> simp⟩
+    · exact False.elim (hab rfl)
+  match hthird y z hyz with
+  | ⟨w, hwy, hwz, hall⟩ =>
+    match hmem y w hwy.symm, hmem z w hwz.symm with
+    | ⟨s1, hs1, h1y, h1w⟩, ⟨s2, hs2, h2z, h2w⟩ =>
+      match hmem y z hyz with
+      | ⟨s0, hs0, h0y, h0z⟩ =>
+        have hBoolEq : ∀ b1 b2 b3 : Bool, b1 ≠ b2 → b3 = b1 ∨ b3 = b2 := by
+          intro b1 b2 b3 hne; cases b1 <;> cases b2 <;> cases b3 <;> simp at hne ⊢
+        have pick : ∀ s : Tuple AttrABC Bool, memP s [t0, t1] → s = t0 ∨ s = t1 := by
+          intro s hs; cases hs with | inl h => exact Or.inl h | inr hr => cases hr with | inl h => exact Or.inr h | inr hn => exact False.elim hn
+        rcases pick s0 hs0 with hs0e | hs0e <;>
+        rcases pick s1 hs1 with hs1e | hs1e <;>
+        rcases pick s2 hs2 with hs2e | hs2e
+        · refine ⟨t0, Or.inl rfl, fun a _ => ?_⟩
+          rcases hall a with rfl | rfl | rfl
+          · exact (hs0e ▸ h0y).symm
+          · exact (hs0e ▸ h0z).symm
+          · exact (hs1e ▸ h1w).symm
+        · -- s0 = t0, s1 = t0, s2 = t1 => t0 z = t z = t1 z contradicts hd'
+          exact False.elim (hd' ((hs0e ▸ h0z).trans (hs2e ▸ h2z).symm))
+        · -- s0 = t0, s1 = t1 => t0 y = t y = t1 y contradicts hd
+          exact False.elim (hd ((hs0e ▸ h0y).trans (hs1e ▸ h1y).symm))
+        · exact False.elim (hd ((hs0e ▸ h0y).trans (hs1e ▸ h1y).symm))
+        · exact False.elim (hd ((hs1e ▸ h1y).trans (hs0e ▸ h0y).symm))
+        · exact False.elim (hd ((hs1e ▸ h1y).trans (hs0e ▸ h0y).symm))
+        · exact False.elim (hd' ((hs2e ▸ h2z).trans (hs0e ▸ h0z).symm))
+        · refine ⟨t1, Or.inr (Or.inl rfl), fun a _ => ?_⟩
+          rcases hall a with rfl | rfl | rfl
+          · exact (hs0e ▸ h0y).symm
+          · exact (hs0e ▸ h0z).symm
+          · exact (hs1e ▸ h1w).symm
+
+/-- Schema-level `4NF ⊄ ETNF` witness: `cyclicSchema` over `Bool` with
+    single full candidate key `[[A, B, C]]` and the cyclic 3-component JD
+    `parityJD`. -/
+def cyclicSchema : RelvarSchema AttrABC Bool where
+  heading := parityHeading
+  domainOf := fun _ => { kind := .scalar, admits := fun _ => True }
+  candidateKeys := [[.A, .B, .C]]
+  fds := []
+  mvds := []
+  jds := [parityJD]
+  extraConstraints := []
+
+theorem cyclicSchema_is1nf : Is1NF cyclicSchema := by
+  refine ⟨fun _ _ => rfl, ⟨[.A, .B, .C], Or.inl rfl⟩, ?_, ?_⟩
+  · intro K hK a ha
+    cases hK with
+    | inl h1 => rw [h1] at ha; exact ha
+    | inr hn => exact False.elim hn
+  · intro K1 K2 hK1 hK2 hprop
+    cases hK1 with
+    | inl h1 =>
+      cases hK2 with
+      | inl h2 => rw [h1, h2] at hprop; exact hprop.2 (subsetP_refl _)
+      | inr hn => exact False.elim hn
+    | inr hn => exact False.elim hn
+
+theorem cyclicSchema_is4nf : Is4NF cyclicSchema := by
+  refine ⟨cyclicSchema_is1nf, ?_⟩
+  intro X Y hXH hYH hnt hmvd
+  have hNotYX : ¬ subsetP Y X := fun h => hnt (Or.inl h)
+  have hNotHXY : ¬ subsetP parityHeading (X ++ Y) := fun h => hnt (Or.inr h)
+  match exists_not_mem_of_not_subsetP Y X hNotYX,
+        exists_not_mem_of_not_subsetP parityHeading (X ++ Y) hNotHXY with
+  | ⟨y, hyY, hnyX⟩, ⟨z, hzH, hnzXY⟩ =>
+    have hnzX : ¬ memP z X := fun h => hnzXY ((memP_append z X Y).mpr (Or.inl h))
+    have hnzY : ¬ memP z Y := fun h => hnzXY ((memP_append z X Y).mpr (Or.inr h))
+    have hyz : y ≠ z := fun h => hnzY (h ▸ hyY)
+    let t0 : Tuple AttrABC Bool := fun _ => false
+    let t1 : Tuple AttrABC Bool := fun a => decide (a = y ∨ a = z)
+    have hneY : t0 y ≠ t1 y := by simp [t0, t1]
+    have hneZ : t0 z ≠ t1 z := by simp [t0, t1]
+    have hLegal : isLegalInstance cyclicSchema [t0, t1] := by
+      refine ⟨fun _ _ _ _ => True.intro, ?_, fun _ h => False.elim h,
+              fun _ h => False.elim h, ?_, fun _ h => False.elim h⟩
+      · intro K hK u1 u2 hu1 hu2 hag
+        cases hK with
+        | inl hK1 =>
+          rw [hK1] at hag
+          have p1 : u1 = t0 ∨ u1 = t1 := by cases hu1 with | inl h => exact Or.inl h | inr hr => cases hr with | inl h => exact Or.inr h | inr hn => exact False.elim hn
+          have p2 : u2 = t0 ∨ u2 = t1 := by cases hu2 with | inl h => exact Or.inl h | inr hr => cases hr with | inl h => exact Or.inr h | inr hn => exact False.elim hn
+          rcases p1 with rfl | rfl <;> rcases p2 with rfl | rfl
+          · exact fun _ _ => rfl
+          · exact False.elim (hneY (hag y (by cases y <;> dsimp [memP] <;> simp)))
+          · exact False.elim (hneY (hag y (by cases y <;> dsimp [memP] <;> simp)).symm)
+          · exact fun _ _ => rfl
+        | inr hn => exact False.elim hn
+      · intro jd hjd
+        cases hjd with
+        | inl h1 =>
+          rw [h1]
+          exact twoTuple_satisfies_parityJD hyz t0 t1 hneY hneZ
+        | inr hn => exact False.elim hn
+    have hAgX : agreeOn X t1 t0 := by
+      intro a haX
+      have h1 : a ≠ y := fun h => hnyX (h ▸ haX)
+      have h2 : a ≠ z := fun h => hnzX (h ▸ haX)
+      simp [t0, t1, h1, h2]
+    match hmvd [t0, t1] hLegal t1 t0 (Or.inr (Or.inl rfl)) (Or.inl rfl) hAgX with
+    | ⟨t3, ht3, _, h3Y, h3Z⟩ =>
+      have h3y : t3 y = true := by
+        have hy := h3Y y hyY
+        have ht1y : t1 y = true := by simp [t1]
+        exact hy.trans ht1y
+      have h3z : t3 z = false := by
+        have hz := h3Z z ((memP_diffL z parityHeading (X ++ Y)).mpr ⟨hzH, hnzXY⟩)
+        have ht0z : t0 z = false := rfl
+        exact hz.trans ht0z
+      cases ht3 with
+      | inl h1 => rw [h1] at h3y; exact Bool.noConfusion h3y
+      | inr hr =>
+        cases hr with
+        | inl h2 =>
+          rw [h2] at h3z
+          have ht1z : t1 z = true := by simp [t1]
+          rw [ht1z] at h3z
+          exact Bool.noConfusion h3z
+        | inr hn => exact False.elim hn
+
+theorem cyclicSchema_not_etnf : ¬ IsETNF cyclicSchema := by
+  intro h
+  have hent : SemEntailsJD cyclicSchema parityJD :=
+    fun r hr => hr.2.2.2.2.1 parityJD (Or.inl rfl)
+  match h.etnfCond parityJD parityJD_not_trivial parityJD_covering hent with
+  | ⟨R, hR, ⟨K, hK, hsub⟩⟩ =>
+    cases hK with
+    | inl hK1 =>
+      rw [hK1] at hsub
+      exact parityJD_not_trivial ⟨R, hR, hsub⟩
+    | inr hn => exact False.elim hn
+
+/-- Schema-level `ETNF ⊄ 5NF` witness: `paritySchema` over `Bool` with
+    all three 2-attribute candidate keys `parityKeys` and `parityJD`. -/
+def paritySchema : RelvarSchema AttrABC Bool where
+  heading := parityHeading
+  domainOf := fun _ => { kind := .scalar, admits := fun _ => True }
+  candidateKeys := parityKeys
+  fds := []
+  mvds := []
+  jds := [parityJD]
+  extraConstraints := []
+
+theorem paritySchema_is1nf : Is1NF paritySchema := by
+  refine ⟨fun _ _ => rfl, ⟨[.A, .B], Or.inl rfl⟩, ?_, ?_⟩
+  · intro K hK a ha
+    cases hK with
+    | inl h => rw [h] at ha; cases ha with | inl h1 => rw [h1]; exact Or.inl rfl | inr hr => cases hr with | inl h2 => rw [h2]; exact Or.inr (Or.inl rfl) | inr hn => exact False.elim hn
+    | inr hr1 =>
+      cases hr1 with
+      | inl h => rw [h] at ha; cases ha with | inl h1 => rw [h1]; exact Or.inr (Or.inl rfl) | inr hr => cases hr with | inl h2 => rw [h2]; exact Or.inr (Or.inr (Or.inl rfl)) | inr hn => exact False.elim hn
+      | inr hr2 =>
+        cases hr2 with
+        | inl h => rw [h] at ha; cases ha with | inl h1 => rw [h1]; exact Or.inl rfl | inr hr => cases hr with | inl h2 => rw [h2]; exact Or.inr (Or.inr (Or.inl rfl)) | inr hn => exact False.elim hn
+        | inr hn => exact False.elim hn
+  · intro K1 K2 hK1 hK2 hprop
+    have hnot : ¬ properSubsetP K1 K2 := by
+      cases hK1 with
+      | inl h1 => subst h1; cases hK2 with
+        | inl h2 => subst h2; intro hp; exact hp.2 (subsetP_refl _)
+        | inr hr => cases hr with
+          | inl h2 => subst h2; intro hp; have := hp.1 .A (Or.inl rfl); cases this with | inl x => cases x | inr y => cases y with | inl x => cases x | inr z => exact False.elim z
+          | inr hr2 => cases hr2 with
+            | inl h2 => subst h2; intro hp; have := hp.1 .B (Or.inr (Or.inl rfl)); cases this with | inl x => cases x | inr y => cases y with | inl x => cases x | inr z => exact False.elim z
+            | inr hn => exact False.elim hn
+      | inr hr1 => cases hr1 with
+        | inl h1 => subst h1; cases hK2 with
+          | inl h2 => subst h2; intro hp; have := hp.1 .C (Or.inr (Or.inl rfl)); cases this with | inl x => cases x | inr y => cases y with | inl x => cases x | inr z => exact False.elim z
+          | inr hr => cases hr with
+            | inl h2 => subst h2; intro hp; exact hp.2 (subsetP_refl _)
+            | inr hr2 => cases hr2 with
+              | inl h2 => subst h2; intro hp; have := hp.1 .B (Or.inl rfl); cases this with | inl x => cases x | inr y => cases y with | inl x => cases x | inr z => exact False.elim z
+              | inr hn => exact False.elim hn
+        | inr hr2 => cases hr2 with
+          | inl h1 => subst h1; cases hK2 with
+            | inl h2 => subst h2; intro hp; have := hp.1 .C (Or.inr (Or.inl rfl)); cases this with | inl x => cases x | inr y => cases y with | inl x => cases x | inr z => exact False.elim z
+            | inr hr => cases hr with
+              | inl h2 => subst h2; intro hp; have := hp.1 .A (Or.inl rfl); cases this with | inl x => cases x | inr y => cases y with | inl x => cases x | inr z => exact False.elim z
+              | inr hr3 => cases hr3 with
+                | inl h2 => subst h2; intro hp; exact hp.2 (subsetP_refl _)
+                | inr hn => exact False.elim hn
+          | inr hn => exact False.elim hn
+    exact hnot hprop
+
+theorem parityKeys_superkey_of_two_distinct {R : List AttrABC} {a b : AttrABC}
+    (hab : a ≠ b) (ha : memP a R) (hb : memP b R) :
+    isSuperkey parityKeys R := by
+  cases a <;> cases b
+  · exact False.elim (hab rfl)
+  · exact ⟨[.A, .B], Or.inl rfl, fun x hx => by cases hx with | inl h => exact h ▸ ha | inr hr => cases hr with | inl h => exact h ▸ hb | inr hn => exact False.elim hn⟩
+  · exact ⟨[.A, .C], Or.inr (Or.inr (Or.inl rfl)), fun x hx => by cases hx with | inl h => exact h ▸ ha | inr hr => cases hr with | inl h => exact h ▸ hb | inr hn => exact False.elim hn⟩
+  · exact ⟨[.A, .B], Or.inl rfl, fun x hx => by cases hx with | inl h => exact h ▸ hb | inr hr => cases hr with | inl h => exact h ▸ ha | inr hn => exact False.elim hn⟩
+  · exact False.elim (hab rfl)
+  · exact ⟨[.B, .C], Or.inr (Or.inl rfl), fun x hx => by cases hx with | inl h => exact h ▸ ha | inr hr => cases hr with | inl h => exact h ▸ hb | inr hn => exact False.elim hn⟩
+  · exact ⟨[.A, .C], Or.inr (Or.inr (Or.inl rfl)), fun x hx => by cases hx with | inl h => exact h ▸ hb | inr hr => cases hr with | inl h => exact h ▸ ha | inr hn => exact False.elim hn⟩
+  · exact ⟨[.B, .C], Or.inr (Or.inl rfl), fun x hx => by cases hx with | inl h => exact h ▸ hb | inr hr => cases hr with | inl h => exact h ▸ ha | inr hn => exact False.elim hn⟩
+  · exact False.elim (hab rfl)
+
+theorem paritySchema_twoTuple_satisfies_keys {y z : AttrABC} (hyz : y ≠ z)
+    (t0 t1 : Tuple AttrABC Bool) (hdy : t0 y ≠ t1 y) (hdz : t0 z ≠ t1 z) :
+    satisfiesKeys paritySchema [t0, t1] := by
+  intro K hK u1 u2 hu1 hu2 hag
+  have hhit : memP y K ∨ memP z K := by
+    cases hK with
+    | inl h =>
+      rw [h]; cases y <;> cases z
+      · exact False.elim (hyz rfl)
+      · exact Or.inl (Or.inl rfl)
+      · exact Or.inl (Or.inl rfl)
+      · exact Or.inl (Or.inr (Or.inl rfl))
+      · exact False.elim (hyz rfl)
+      · exact Or.inl (Or.inr (Or.inl rfl))
+      · exact Or.inr (Or.inl rfl)
+      · exact Or.inr (Or.inr (Or.inl rfl))
+      · exact False.elim (hyz rfl)
+    | inr hr1 => cases hr1 with
+      | inl h =>
+        rw [h]; cases y <;> cases z
+        · exact False.elim (hyz rfl)
+        · exact Or.inr (Or.inl rfl)
+        · exact Or.inr (Or.inr (Or.inl rfl))
+        · exact Or.inl (Or.inl rfl)
+        · exact False.elim (hyz rfl)
+        · exact Or.inl (Or.inl rfl)
+        · exact Or.inl (Or.inr (Or.inl rfl))
+        · exact Or.inl (Or.inr (Or.inl rfl))
+        · exact False.elim (hyz rfl)
+      | inr hr2 => cases hr2 with
+        | inl h =>
+          rw [h]; cases y <;> cases z
+          · exact False.elim (hyz rfl)
+          · exact Or.inl (Or.inl rfl)
+          · exact Or.inl (Or.inl rfl)
+          · exact Or.inr (Or.inl rfl)
+          · exact False.elim (hyz rfl)
+          · exact Or.inr (Or.inr (Or.inl rfl))
+          · exact Or.inl (Or.inr (Or.inl rfl))
+          · exact Or.inl (Or.inr (Or.inl rfl))
+          · exact False.elim (hyz rfl)
+        | inr hn => exact False.elim hn
+  have p1 : u1 = t0 ∨ u1 = t1 := by cases hu1 with | inl h => exact Or.inl h | inr hr => cases hr with | inl h => exact Or.inr h | inr hn => exact False.elim hn
+  have p2 : u2 = t0 ∨ u2 = t1 := by cases hu2 with | inl h => exact Or.inl h | inr hr => cases hr with | inl h => exact Or.inr h | inr hn => exact False.elim hn
+  rcases p1 with rfl | rfl <;> rcases p2 with rfl | rfl
+  · exact fun _ _ => rfl
+  · rcases hhit with hy | hz
+    · exact False.elim (hdy (hag y hy))
+    · exact False.elim (hdz (hag z hz))
+  · rcases hhit with hy | hz
+    · exact False.elim (hdy (hag y hy).symm)
+    · exact False.elim (hdz (hag z hz).symm)
+  · exact fun _ _ => rfl
+
+theorem paritySchema_is_bcnf : IsBCNF_Sem paritySchema := by
+  refine ⟨paritySchema_is1nf, ?_⟩
+  intro X Y _ _ hNotYX hfd
+  match exists_not_mem_of_not_subsetP Y X hNotYX with
+  | ⟨y, hyY, hnyX⟩ =>
+    have hcases : (∃ a b : AttrABC, a ≠ b ∧ memP a X ∧ memP b X) ∨
+        (∃ z : AttrABC, y ≠ z ∧ ¬ memP z X) := by
+      have notMemOfFalse : ∀ a : AttrABC, memB a X = false → ¬ memP a X := fun a hf hp =>
+        Bool.noConfusion (hf.symm.trans ((memB_eq_true_iff a X).mpr hp))
+      cases hmA : memB .A X <;> cases hmB : memB .B X <;> cases hmC : memB .C X
+      · cases y with
+        | A => exact Or.inr ⟨.B, by decide, notMemOfFalse .B hmB⟩
+        | B => exact Or.inr ⟨.A, by decide, notMemOfFalse .A hmA⟩
+        | C => exact Or.inr ⟨.A, by decide, notMemOfFalse .A hmA⟩
+      · cases y with
+        | A => exact Or.inr ⟨.B, by decide, notMemOfFalse .B hmB⟩
+        | B => exact Or.inr ⟨.A, by decide, notMemOfFalse .A hmA⟩
+        | C => exact False.elim (hnyX ((memB_eq_true_iff .C X).mp hmC))
+      · cases y with
+        | A => exact Or.inr ⟨.C, by decide, notMemOfFalse .C hmC⟩
+        | B => exact False.elim (hnyX ((memB_eq_true_iff .B X).mp hmB))
+        | C => exact Or.inr ⟨.A, by decide, notMemOfFalse .A hmA⟩
+      · exact Or.inl ⟨.B, .C, by decide, (memB_eq_true_iff .B X).mp hmB, (memB_eq_true_iff .C X).mp hmC⟩
+      · cases y with
+        | A => exact False.elim (hnyX ((memB_eq_true_iff .A X).mp hmA))
+        | B => exact Or.inr ⟨.C, by decide, notMemOfFalse .C hmC⟩
+        | C => exact Or.inr ⟨.B, by decide, notMemOfFalse .B hmB⟩
+      · exact Or.inl ⟨.A, .C, by decide, (memB_eq_true_iff .A X).mp hmA, (memB_eq_true_iff .C X).mp hmC⟩
+      · exact Or.inl ⟨.A, .B, by decide, (memB_eq_true_iff .A X).mp hmA, (memB_eq_true_iff .B X).mp hmB⟩
+      · exact Or.inl ⟨.A, .B, by decide, (memB_eq_true_iff .A X).mp hmA, (memB_eq_true_iff .B X).mp hmB⟩
+    match hcases with
+    | Or.inl ⟨a, b, hab, haX, hbX⟩ =>
+      exact parityKeys_superkey_of_two_distinct hab haX hbX
+    | Or.inr ⟨z, hyz, hnzX⟩ =>
+      let t0 : Tuple AttrABC Bool := fun _ => false
+      let t1 : Tuple AttrABC Bool := fun c => decide (c = y ∨ c = z)
+      have hdy : t0 y ≠ t1 y := by simp [t0, t1]
+      have hdz : t0 z ≠ t1 z := by simp [t0, t1]
+      have hLegal : isLegalInstance paritySchema [t0, t1] :=
+        ⟨fun _ _ _ _ => True.intro,
+         paritySchema_twoTuple_satisfies_keys hyz t0 t1 hdy hdz,
+         fun _ h => False.elim h, fun _ h => False.elim h,
+         fun jd hjd => by cases hjd with | inl h1 => rw [h1]; exact twoTuple_satisfies_parityJD hyz t0 t1 hdy hdz | inr hn => exact False.elim hn,
+         fun _ h => False.elim h⟩
+      have hAgX : agreeOn X t0 t1 := fun c hcX => by
+        have h1 : c ≠ y := fun h => hnyX (h ▸ hcX)
+        have h2 : c ≠ z := fun h => hnzX (h ▸ hcX)
+        simp [t0, t1, h1, h2]
+      exact False.elim (hdy (hfd [t0, t1] hLegal t0 t1 (Or.inl rfl) (Or.inr (Or.inl rfl)) hAgX y hyY))
+
+theorem paritySchema_is_etnf : IsETNF paritySchema := by
+  refine ⟨paritySchema_is_bcnf, ?_⟩
+  intro jd _ _ hent
+  cases hscreen : anyB (isSuperkeyB parityKeys) jd.comps with
+  | true =>
+    match (anyB_eq_true_iff (isSuperkeyB parityKeys) jd.comps).mp hscreen with
+    | ⟨R, hR, hskB⟩ => exact ⟨R, hR, (isSuperkeyB_eq_true_iff parityKeys R).mp hskB⟩
+  | false =>
+    exfalso
+    let t0 : Tuple AttrABC Bool := mkTuple3 false false false
+    let t1 : Tuple AttrABC Bool := mkTuple3 true true true
+    have hLegal : isLegalInstance paritySchema [t0, t1] :=
+      ⟨fun _ _ _ _ => True.intro,
+       paritySchema_twoTuple_satisfies_keys (by decide : AttrABC.A ≠ AttrABC.B) t0 t1 (by decide) (by decide),
+       fun _ h => False.elim h, fun _ h => False.elim h,
+       fun jd' hjd' => by cases hjd' with
+         | inl h1 => rw [h1]; exact twoTuple_satisfies_parityJD (by decide : AttrABC.A ≠ AttrABC.B) t0 t1 (by decide) (by decide)
+         | inr hn => exact False.elim hn,
+       fun _ h => False.elim h⟩
+    let tbad : Tuple AttrABC Bool := mkTuple3 false true true
+    have hjoin : inProjJoin [t0, t1] jd.comps tbad := by
+      intro R hR
+      have hnsk : ¬ isSuperkey parityKeys R := fun hsk => by
+        have hcontra := (anyB_eq_true_iff (isSuperkeyB parityKeys) jd.comps).mpr
+          ⟨R, hR, (isSuperkeyB_eq_true_iff parityKeys R).mpr hsk⟩
+        rw [hscreen] at hcontra; exact Bool.noConfusion hcontra
+      have hA_or_not : memB .A R = false ∨ (memB .B R = false ∧ memB .C R = false) := by
+        cases hA : memB .A R <;> cases hB : memB .B R <;> cases hC : memB .C R
+        · exact Or.inl rfl
+        · exact Or.inl rfl
+        · exact Or.inl rfl
+        · exact False.elim (hnsk (parityKeys_superkey_of_two_distinct (by decide : AttrABC.B ≠ AttrABC.C)
+            ((memB_eq_true_iff .B R).mp hB) ((memB_eq_true_iff .C R).mp hC)))
+        · exact Or.inr ⟨rfl, rfl⟩
+        · exact False.elim (hnsk (parityKeys_superkey_of_two_distinct (by decide : AttrABC.A ≠ AttrABC.C)
+            ((memB_eq_true_iff .A R).mp hA) ((memB_eq_true_iff .C R).mp hC)))
+        · exact False.elim (hnsk (parityKeys_superkey_of_two_distinct (by decide : AttrABC.A ≠ AttrABC.B)
+            ((memB_eq_true_iff .A R).mp hA) ((memB_eq_true_iff .B R).mp hB)))
+        · exact False.elim (hnsk (parityKeys_superkey_of_two_distinct (by decide : AttrABC.A ≠ AttrABC.B)
+            ((memB_eq_true_iff .A R).mp hA) ((memB_eq_true_iff .B R).mp hB)))
+      rcases hA_or_not with hA | ⟨hB, hC⟩
+      · refine ⟨t1, Or.inr (Or.inl rfl), fun a ha => ?_⟩
+        cases a
+        · have := (memB_eq_true_iff .A R).mpr ha; rw [hA] at this; exact Bool.noConfusion this
+        · rfl
+        · rfl
+      · refine ⟨t0, Or.inl rfl, fun a ha => ?_⟩
+        cases a
+        · rfl
+        · have := (memB_eq_true_iff .B R).mpr ha; rw [hB] at this; exact Bool.noConfusion this
+        · have := (memB_eq_true_iff .C R).mpr ha; rw [hC] at this; exact Bool.noConfusion this
+    match hent [t0, t1] hLegal tbad hjoin with
+    | ⟨t', ht', hag⟩ =>
+      cases ht' with
+      | inl h1 => rw [h1] at hag; exact Bool.noConfusion (hag .B (Or.inr (Or.inl rfl)))
+      | inr hr =>
+        cases hr with
+        | inl h2 => rw [h2] at hag; exact Bool.noConfusion (hag .A (Or.inl rfl))
+        | inr hn => exact False.elim hn
+
+theorem paritySchema_not_5nf : ¬ Is5NF paritySchema := by
+  intro h5
+  have hent : SemEntailsJD paritySchema parityJD :=
+    fun r hr => hr.2.2.2.2.1 parityJD (Or.inl rfl)
+  have hDom : satisfiesDomains paritySchema parityRel := fun _ _ _ _ => True.intro
+  have hKeys : satisfiesKeys paritySchema parityRel := fun K hK =>
+    satisfiesFD_of_subset (fun _ h => h) (parity_satisfies_all_keys K hK)
+  exact sknf_not_imply_5nf_parity_witness (h5.jdImplied parityJD parityJD_not_trivial hent parityRel hDom hKeys)
 
 /-! ## 7. `obl.nf2.nest_unnest_algebraic_isomorphism` -/
 
@@ -1083,11 +1685,27 @@ theorem totality_6nf_complete_agrees {Attr Val : Type} [DecidableEq Attr]
 #print axioms fiveNFNotDKNFSchema_empty_legal
 #print axioms fiveNFNotDKNFSchema_is5nf
 #print axioms fiveNFNotDKNFSchema_not_dknf
-#print axioms flip_family_collect
-#print axioms fiveNF_implies_etnf_jd_condition
-#print axioms fiveNF_to_etnf
-#print axioms etnf_screen_not_5nf_parity
-#print axioms fourNF_screen_not_etnf_cyclic
+#print axioms ddfBuildFlips_mem_fwd
+#print axioms ddfBuildFlips_mem_bwd
+#print axioms ddfBuildFlips_satisfiesKeys
+#print axioms fiveNF_implies_etnf_of_domain_card
+#print axioms fiveNF_to_etnf_of_domain_card
+#print axioms unit5nfNotEtnfSchema_is1nf
+#print axioms unit5nfNotEtnfSchema_empty_legal
+#print axioms unit5nfNotEtnfSchema_is5nf
+#print axioms parityJD_not_trivial
+#print axioms parityJD_covering
+#print axioms unit5nfNotEtnfSchema_not_etnf
+#print axioms twoTuple_satisfies_parityJD
+#print axioms cyclicSchema_is1nf
+#print axioms cyclicSchema_is4nf
+#print axioms cyclicSchema_not_etnf
+#print axioms paritySchema_is1nf
+#print axioms parityKeys_superkey_of_two_distinct
+#print axioms paritySchema_twoTuple_satisfies_keys
+#print axioms paritySchema_is_bcnf
+#print axioms paritySchema_is_etnf
+#print axioms paritySchema_not_5nf
 #print axioms nestNF2_key_mem
 #print axioms nestNF2_head
 #print axioms unnest_insertContig_head

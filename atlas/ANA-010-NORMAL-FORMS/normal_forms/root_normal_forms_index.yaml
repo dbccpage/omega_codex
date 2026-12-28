@@ -1,7 +1,7 @@
 schema_version: omega.codex.root_normal_forms_index.v1
 authority_effect: None
 certified_implies_authorized: false
-source_dir: atlas/ANA-057-NORMAL-FORMS/normal_forms
+source_dir: atlas/ANA-010-NORMAL-FORMS/normal_forms
 generated_from: omega_engine_normal_forms/index.yaml
 summary:
   total_unique_contracts: 121
