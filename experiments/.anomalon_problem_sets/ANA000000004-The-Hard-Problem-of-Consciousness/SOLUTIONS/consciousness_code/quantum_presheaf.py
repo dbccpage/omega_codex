@@ -1,3 +1,22 @@
+# =====================================================================
+# SUPERSEDED (2026-12-27) -- see ../REPAIR-AUDIT-2026-12-27.md
+# This module is retained for provenance and is NOT the repaired
+# implementation. Known defects (all verified against this source):
+#   * CechCohomology.h1_obstruction() is the normalized 0-coboundary
+#     norm ||delta^0 rho||_1 (renamed Delta_0), not an H^1 class.
+#   * DecoherenceFunctional.born_probability hardcodes |T|^2;
+#     sorkin_third_order is identically 0 for all complex amplitudes
+#     (a tautology, not a test); initial_state is stored but never
+#     used; measure_test overwrites total_probability = 1.0 by hand.
+#   * QuantumPresheaf.restriction silently returns rho_x when
+#     d_y >= d_x (wrong dimension) and partial traces always remove
+#     the last tensor factor regardless of which registers differ.
+# The repaired implementation is consciousness_v2.py (same directory),
+# run and passing its adversarial red-team suite on 2026-12-27.
+# NOTE: this file also imports the external `anomalon_kernel` package,
+# which is not part of this repository; it does not import standalone
+# here either.
+# =====================================================================
 """
 --- yaml
 title: quantum_presheaf
