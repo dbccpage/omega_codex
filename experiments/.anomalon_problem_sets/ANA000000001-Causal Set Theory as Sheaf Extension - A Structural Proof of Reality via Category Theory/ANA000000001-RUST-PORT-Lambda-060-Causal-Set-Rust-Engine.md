@@ -2,7 +2,7 @@
 title: "Problem 000000001: Rust Port of Lambda-060 Causal Set Engine"
 subtitle: "Performance-Critical Rewrite for API-Scale Manifold Discrimination"
 date: 2026-02-16
-status: Complete
+status: Complete as a port; two checks non-conforming with the repaired specification (2026-12-27) — see §4.1 notes and the SOLUTION §0 repair note
 lambda_id: Lambda-060 (Rust)
 location: anomalon_kernel/core/rust/anomalon_core/src/engines/causal_set.rs
 tests: 32 Rust tests (all passed in 0.34s)
@@ -23,6 +23,14 @@ references:
 The Python implementation of Lambda-060 (`causal_set.py`) solves Problem 000000001
 completely: it discriminates manifold-like causal sets from noise via sheaf descent,
 dimensional coherence, curvature coherence, and the Kan extension sandwich.
+
+**[Corrected 2026-12-27]** "Solves completely" is withdrawn (see the
+SOLUTION §0 repair note): the sheaf test is vacuous, the Kan sandwich as
+used is identically zero, the BD coefficients shared by both ports are
+refuted, and the curvature-variance discriminator is withdrawn. This port
+faithfully reproduces the Python engine's *performance*; its two
+categorical checks are non-conforming with the repaired specification
+(§4.1 notes).
 
 However, the Python implementation has inherent performance constraints:
 
@@ -180,12 +188,33 @@ check that dimension estimates are consistent (diff < 2.0). This avoids
 pulling in the full sheaf.py categorical machinery while preserving the
 discriminative power.
 
+**[Non-conforming 2026-12-27]** This check is not a descent check and does
+not preserve the (already vacuous) Python check's meaning: a pairwise
+threshold `|d(U) − d(V)| < 2.0` on a non-monotone estimator drops gluing
+entirely — it never compares sections on overlaps and has no cocycle
+condition. It is a heuristic drift test. Under the repaired specification
+(SOLUTION §2.4/§5.2, corrected 2026-12-27) descent means the chart-descent
+certificate on `Conv(C)` with its Čech cocycle obstruction; neither this
+port nor the Python original implements that, and this paragraph must not
+be cited as a sheaf/descent verification.
+
 **Kan sandwich approximation.** The Python version uses `kan_pair()` from
 Lambda-051 (full coend/end computation). The Rust version approximates:
 for each event in a 15-event subsample, compute the spread of dimension
 estimates from intervals containing that event. Local deviation from global
 mean serves as a proxy for sandwich width. This produces equivalent
 discrimination power with O(n*k) cost instead of O(n^3).
+
+**[Non-conforming 2026-12-27]** Local deviation from a global mean on a
+subsample is not a Kan extension and has no Kan universal property; the
+claim of "equivalent discrimination power" is unsupported. Independently,
+the Python sandwich it approximates is itself void as used (evaluated on
+the image of `K`, where the width is identically 0, and fed non-monotone
+estimators, where it can invert — SOLUTION §5.3, corrected). Under the
+repaired specification the Kan envelopes are evaluated only on a strict
+coarse-graining at unobserved objects and only for monotone observables.
+This port implements neither; the step should be reported as an
+unrelated dispersion heuristic.
 
 ### 4.2 Gamma Function Accuracy
 
@@ -416,15 +445,15 @@ Feature-by-feature comparison between Python and Rust implementations:
 | causal_category() -> FiniteCategory | Uses coend_calculus.py | Not ported (Python-only dep) | Intentional |
 | GeometricData | dataclass(frozen) | #[pyclass] Clone | Full |
 | myrheim_meyer_dimension() | Hybrid chain+MM | Identical algorithm | Full |
-| benincasa_dowker_action() | 2D/4D coefficients | Identical algorithm | Full |
+| benincasa_dowker_action() | 2D/4D coefficients | Identical algorithm — **but the shared coefficients are the refuted ones** (SOLUTION §3.2, corrected 2026-12-27): both ports must switch to layer weights (−2, 4, −2) [2D] and (−1, 9, −16, 8) [4D] | Full (of a wrong stencil) |
 | build_geometric_sheaf() | Returns Presheaf + dict | Returns BTreeMap + restriction pairs | Simplified |
 | minkowski_precedes() | Tuple input | Vec<f64> input | Full |
 | sprinkle_minkowski() | random.Random (MT19937) | xorshift64 (different sequences) | Algo parity, not seed parity |
 | random_poset() | random.Random | xorshift64 | Algo parity, not seed parity |
 | ManifoldLikenessVerdict | dataclass + Score | #[pyclass] + f64 confidence | Full |
 | manifold_likeness_test() | sheaf.py + kan.py integration | Inline sheaf check + Kan approximation | Functionally equivalent |
-| Sheaf descent via Lambda-052 | SheafCondition.verify_gluing() | Inline dimension consistency check | Simplified |
-| Kan sandwich via Lambda-051 | kan_pair() full coend/end | Local deviation approximation | Simplified |
+| Sheaf descent via Lambda-052 | SheafCondition.verify_gluing() | Inline dimension consistency check | **Non-conforming** (2026-12-27): threshold drift test, not gluing — see §4.1 |
+| Kan sandwich via Lambda-051 | kan_pair() full coend/end | Local deviation approximation | **Non-conforming** (2026-12-27): no Kan universal property — see §4.1 |
 | Gamma function | math.gamma (C stdlib) | Lanczos 9-coeff approximation | < 1e-8 error |
 | Binomial coefficient | math.comb (C stdlib) | Iterative multiplication | Exact |
 
@@ -441,8 +470,14 @@ Feature-by-feature comparison between Python and Rust implementations:
    computes Score-enriched Left and Right Kan extensions via coend/end formulas.
    The Rust version approximates this with local dimension deviation, which provides
    equivalent discriminative power at lower computational cost.
+   **[Non-conforming 2026-12-27]** — see §4.1: no Kan universal property;
+   "equivalent discriminative power" unsupported.
 
 4. **Full Lambda-052 sheaf condition**: The Python version uses `SheafCondition` with
    `verify_gluing()`. The Rust version checks dimension consistency across restriction
    pairs directly. The curvature variance check (which is the actual discriminator)
    is identical in both.
+   **[Corrected 2026-12-27]** The curvature variance check is indeed
+   identical in both — and is withdrawn in both (computed with refuted
+   coefficients; extensive variance is not a gluing measure). See SOLUTION
+   §3.2/§7.3 (corrected).
