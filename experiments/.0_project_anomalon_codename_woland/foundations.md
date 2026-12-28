@@ -11890,7 +11890,6832 @@ Auditing the entire progression — and specifically the Final Instruction's cor
 
 ## Response and Prompt 5
 
+# Foundational Investigation 007 — Review and Prompt 008
 
+## 1. Assessment
+
+Gemini has now withdrawn two substantial foundational overclaims:
+
+- **K21:** The necessity of a pre-existing hierarchy of structural restrictions.
+- **Assumption-free negative refutation:** The claim that finite failures independently establish which restriction is incorrect.
+
+It has also accepted the distinction between conservative structure generation and independent restriction introduction. 
+
+The strongest result of this round is the quantitative closure theorem, including its extension to observation-constrained comparisons.
+
+The next question Gemini proposes is appropriate: **how can an investigation establish that an extension of its own language is conservative without enumerating all admissible interpretations?**
+
+However, there is a substantial opportunity here that Gemini has not yet developed.
+
+We do not necessarily need to compare completed model spaces. We may instead construct **explicit translations, elimination procedures, and locally verifiable preservation witnesses**.
+
+That is the direction of Investigation 008.
 
 ---
 
+# 2. Mathematical review
+
+| Result | Subject | Verdict |
+|---|---|---|
+| T_qavail | Adaptive query obstruction | **ACCEPTED** |
+| T_orbR | Conservative equivalence generation | **ACCEPTED** |
+| T_db | Greatest bounded pseudometric | **ACCEPTED** |
+| T_db(4) | Exact attainable prediction intervals | **ACCEPTED** |
+| T_db(5) | Observation-constrained extremal differences | **ACCEPTED** |
+| T_db(6) | Zero-distance quotient | **ACCEPTED — SCOPED** |
+| T_cl | Semantic closure | **ACCEPTED** |
+| T_cl(7) | Quotient join-semilattice | **ACCEPTED — STRENGTHENABLE** |
+| T_mistake | Finite elimination and majority bounds | **ACCEPTED WITH CORRECTIONS** |
+| T_ref_dich | Canonical single-valued refinement | **ACCEPTED** |
+| CM_basis | Separation of generating-basis objectives | **INCOMPLETE** |
+| CM_rw_break | Rewrite conservativity counterexample | **VALID CORE — INCORRECT SCOPE** |
+| C-6 | Domain-tagged warrant composition | **REJECTED AS STATED** |
+| K21 | Prior restriction hierarchy | **WITHDRAWAL ACCEPTED** |
+| K22 | Conservativity under language extension | **OPEN — PARTIALLY RESOLVABLE** |
+
+---
+
+## 2.1 T_db — Quantitative closure is now a substantial exact result
+
+Gemini proves that arbitrary supplied nonnegative quantitative bounds determine a greatest compatible pseudometric and that replacing the original bounds by this pseudometric preserves exactly the admissible real-valued functions. 
+
+The central result is:
+
+\[
+\boxed{
+d_b(x,y)=
+\max_{h\in\mathcal H_b}|h(x)-h(y)|
+}
+\]
+
+where:
+
+\[
+\mathcal H_b=
+\left\{
+h:X\to\mathbb R:
+|h(u)-h(v)|\leq b(u,v)
+\right\}.
+\]
+
+This establishes two complementary constructions:
+
+\[
+b\longmapsto d_b\longmapsto\mathcal H_b
+\]
+
+and:
+
+\[
+\mathcal H_b\longmapsto d_b.
+\]
+
+The closed quantitative structure can be reconstructed from the admissible scalar comparisons.
+
+### New strengthening — Exact equivalence of quantitative presentations
+
+Let \(b_1,b_2\) be two nonnegative bound presentations on the same finite \(X\).
+
+Then:
+
+\[
+\boxed{
+\mathcal H_{b_1}=\mathcal H_{b_2}
+\iff
+d_{b_1}=d_{b_2}.
+}
+\]
+
+**PROOF.**
+
+If the admissible function families agree, their extremal differences agree:
+
+\[
+d_{b_1}(x,y)
+=
+\max_{h\in\mathcal H_{b_1}}|h(x)-h(y)|
+=
+\max_{h\in\mathcal H_{b_2}}|h(x)-h(y)|
+=
+d_{b_2}(x,y).
+\]
+
+Conversely, equality of the closed pseudometrics implies equality of their Lipschitz function families, which are exactly the original admissible families.
+
+This gives a canonical semantic normal form for this particular class of quantitative presentations.
+
+### Relevance to LFI
+
+Different comparison presentations can contain different numbers of edges, redundant constraints and intermediate calculations while generating exactly the same admissible behavior.
+
+Their closed pseudometric provides a canonical representative of that equivalence class.
+
+However:
+
+\[
+\text{Canonical semantic normal form}
+\neq
+\text{Minimum-storage presentation}.
+\]
+
+A sparse graph may be a much cheaper representation of the same pseudometric.
+
+---
+
+## 2.2 T_cl — The quotient is stronger than a join-semilattice
+
+Gemini correctly establishes the semantic closure laws and the well-defined quotient join:
+
+\[
+[S]\vee[T]=[S\cup T].
+\]
+
+Its proof establishes a join-semilattice, although the quotient is also described as a lattice. 
+
+We can complete the stronger result.
+
+Let:
+
+\[
+\operatorname{Fix}(\operatorname{Cl})
+=
+\{S\subseteq\mathcal C:\operatorname{Cl}(S)=S\}.
+\]
+
+For any family of closed constraint sets \(S_i\), define:
+
+\[
+\bigwedge_i S_i=\bigcap_i S_i
+\]
+
+and:
+
+\[
+\bigvee_i S_i=
+\operatorname{Cl}\left(\bigcup_i S_i\right).
+\]
+
+### Theorem — Complete closure lattice
+
+\[
+\boxed{
+\operatorname{Fix}(\operatorname{Cl})
+\text{ is a complete lattice}.
+}
+\]
+
+**PROOF.**
+
+For every \(i\),
+
+\[
+\bigcap_j S_j\subseteq S_i.
+\]
+
+By monotonicity,
+
+\[
+\operatorname{Cl}\left(\bigcap_j S_j\right)
+\subseteq
+\operatorname{Cl}(S_i)=S_i.
+\]
+
+Consequently,
+
+\[
+\operatorname{Cl}\left(\bigcap_j S_j\right)
+\subseteq\bigcap_i S_i.
+\]
+
+Extensivity gives the reverse inclusion.
+
+The join follows directly from monotonicity, extensivity and idempotence.
+
+Thus:
+
+\[
+\mathcal P(\mathcal C)/{\equiv_{\operatorname{Cl}}}
+\cong
+\operatorname{Fix}(\operatorname{Cl}).
+\]
+
+**PROVED.**
+
+### Important qualification
+
+The meet is generally not:
+
+\[
+[S]\wedge[T]=[S\cap T].
+\]
+
+Instead:
+
+\[
+[S]\wedge[T]
+=
+[\operatorname{Cl}(S)\cap\operatorname{Cl}(T)].
+\]
+
+Raw intersection need not respect equivalence of presentations.
+
+For example, suppose two distinct constraints \(p,q\) have identical satisfaction conditions but are not universally satisfied.
+
+Then:
+
+\[
+[\{p\}]=[\{q\}].
+\]
+
+Yet:
+
+\[
+\{p\}\cap\{p\}=\{p\},
+\]
+
+while:
+
+\[
+\{q\}\cap\{p\}=\varnothing.
+\]
+
+These intersections need not have the same closure.
+
+This is another example of an operation on presentations failing to descend automatically to an operation on their semantic equivalence classes.
+
+---
+
+## 2.3 Inconsistency cannot always be detected from maximal closure
+
+Gemini correctly proves:
+
+\[
+\operatorname{Mod}(S)=\varnothing
+\Rightarrow
+\operatorname{Cl}(S)=\mathcal C.
+\]
+
+However, its guarantee matrix suggests that maximal closure can serve as an inconsistency signal. 
+
+The converse does not hold generally.
+
+### Countermodel
+
+Let:
+
+\[
+\mathcal H=\{h\},
+\qquad
+\mathcal C=\{c\},
+\]
+
+with:
+
+\[
+h\models c.
+\]
+
+Take:
+
+\[
+S=\varnothing.
+\]
+
+Then:
+
+\[
+\operatorname{Cl}(S)=\mathcal C,
+\]
+
+but:
+
+\[
+\operatorname{Mod}(S)=\{h\}\neq\varnothing.
+\]
+
+Therefore:
+
+\[
+\boxed{
+\operatorname{Cl}(S)=\mathcal C
+\not\Rightarrow
+\operatorname{Mod}(S)=\varnothing.
+}
+\]
+
+### Exact condition
+
+The equivalence
+
+\[
+\operatorname{Cl}(S)=\mathcal C
+\iff
+\operatorname{Mod}(S)=\varnothing
+\]
+
+holds for every \(S\) precisely when:
+
+\[
+\operatorname{Mod}(\mathcal C)=\varnothing.
+\]
+
+A distinguished unsatisfiable constraint \(\bot\) is sufficient, but not necessary.
+
+This matters for an investigative engine: reaching the maximal closed state is not automatically evidence of contradiction.
+
+---
+
+## 2.4 T_mistake — Correct theorem, incorrect interpretation
+
+The mistake bounds are valid:
+
+\[
+M_{\mathrm{arbitrary}}\leq N
+\]
+
+and:
+
+\[
+M_{\mathrm{majority}}
+\leq
+\lfloor\log_2N\rfloor+1
+\]
+
+before exhaustion.
+
+With persistent compatibility, the bounds improve as stated. 
+
+However, **stationarity and noiselessness are not necessary for the combinatorial counting theorem itself.**
+
+The proof requires only:
+
+1. A finite initial candidate family.
+2. Permanent elimination.
+3. At least one elimination on every counted mistake.
+4. No replenishment of the candidate family.
+
+Even arbitrary contradictory feedback satisfies the counting argument.
+
+Noise and regime changes affect what elimination means, not whether the candidate count decreases.
+
+### Required separation
+
+| Guarantee | Required premise |
+|---|---|
+| Bounded recorded mistakes | Monotone finite elimination |
+| Exhaustion detection | Accessible candidate register |
+| Exclusion of the true model | Sound observations and associations |
+| Persistent true candidate | Truth containment and compatible feedback |
+| Correct future prediction | Additional determination or transfer warrant |
+
+There is another error in the guarantee matrix: logarithmically many majority mistakes do not imply logarithmically many individual candidate refutations.
+
+A single majority mistake can eliminate hundreds of candidates.
+
+The number of distinct eliminated candidates remains bounded by \(N\), not by \(\log_2N\).
+
+---
+
+## 2.5 CM_basis — The example does not establish the requested separation
+
+Gemini uses a triangle with edge costs \(1,1,10\) to demonstrate nonunique generating bases. 
+
+The example establishes:
+
+- Multiple incomparable irredundant bases.
+- No least basis.
+- Different costs among minimum-cardinality bases.
+
+It does not establish that minimum-cost and minimum-cardinality objectives have disjoint optimizers.
+
+### Correct countermodel
+
+Let the interpretation space be:
+
+\[
+\mathcal H=\{0,1\}^2.
+\]
+
+Supply three constraints:
+
+\[
+a:(x=0\land y=0),
+\]
+
+\[
+b:(x=0),
+\]
+
+\[
+c:(y=0).
+\]
+
+Assign costs:
+
+\[
+w(a)=10,\qquad w(b)=w(c)=1.
+\]
+
+Then:
+
+\[
+\operatorname{Mod}(\{a\})
+=
+\operatorname{Mod}(\{b,c\})
+=
+\{(0,0)\}.
+\]
+
+But:
+
+| Basis | Cardinality | Cost |
+|---|---:|---:|
+| \(\{a\}\) | 1 | 10 |
+| \(\{b,c\}\) | 2 | 2 |
+
+The minimum-cardinality basis and minimum-cost basis are genuinely different.
+
+This distinction is essential when choosing between compact mathematical presentations, inexpensive verification and efficient executable representations.
+
+---
+
+## 2.6 C-6 — Warrant composition is still incorrect
+
+Gemini proposes composing domain-tagged warrants on the intersection of their applicability domains. 
+
+For sequential transformations, this is generally wrong.
+
+Let:
+
+\[
+f:D_f\to Y,
+\]
+
+\[
+g:D_g\to Z,
+\qquad D_g\subseteq Y.
+\]
+
+Then the domain of their composite is:
+
+\[
+\boxed{
+D_{g\circ f}
+=
+D_f\cap f^{-1}(D_g).
+}
+\]
+
+It is not generally \(D_f\cap D_g\).
+
+### Counterexample 1 — Disjoint domains, valid composition
+
+Let:
+
+\[
+f:\{0\}\to\{1\},\quad f(0)=1,
+\]
+
+\[
+g:\{1\}\to\{2\},\quad g(1)=2.
+\]
+
+Then:
+
+\[
+D_f\cap D_g=\varnothing,
+\]
+
+but:
+
+\[
+(g\circ f)(0)=2.
+\]
+
+### Counterexample 2 — Overlapping domains, invalid composition
+
+Let:
+
+\[
+f:\{0\}\to\{1\},\quad f(0)=1,
+\]
+
+\[
+g:\{0\}\to\{2\},\quad g(0)=2.
+\]
+
+Then:
+
+\[
+D_f\cap D_g=\{0\},
+\]
+
+but \(g\circ f\) is nowhere defined.
+
+**Nonempty domain overlap is neither necessary nor sufficient for sequential composition.**
+
+For partial functions, the correct domain formula supports associative composition. Empirical legitimacy of the composed warrants remains a separate question.
+
+---
+
+## 2.7 CM_rw_break — Contextual preservation must be distinguished from isolated preservation
+
+Gemini's rewrite rule is:
+
+\[
+010\longrightarrow01.
+\]
+
+The isolated expressions satisfy:
+
+\[
+\#_{01}(010)=\#_{01}(01)=1.
+\]
+
+However, appending \(1\) gives:
+
+\[
+\#_{01}(0101)=2,
+\]
+
+while:
+
+\[
+\#_{01}(011)=1.
+\]
+
+The counterexample is valid.
+
+But Gemini claims the rule preserves the count on all strings without the substring `0101`. 
+
+That stronger claim depends on whether a single rewrite or repeated rewriting is intended.
+
+For example:
+
+\[
+01001\longrightarrow0101\longrightarrow011.
+\]
+
+The original string contains no `0101`, but repeated rewriting changes the count from \(2\) to \(1\).
+
+The corrected lesson is:
+
+\[
+\boxed{
+d(l)=d(r)
+\not\Rightarrow
+\forall u,v,\ d(ulv)=d(urv).
+}
+\]
+
+For context-independent rewriting, the relevant equivalence is a **two-sided congruence**, not merely equality of isolated outputs or right-continuation equivalence.
+
+This is directly relevant to a symbolic intermediate representation.
+
+---
+
+# 3. The next major mathematical construction
+
+Gemini identifies conservativity under language extension as K22, the unresolved boundary. Pasted text(20261228-192022).txt
+
+We can already resolve part of that problem without enumerating model spaces.
+
+## 3.1 Conservativity through expansion and reduct
+
+Let:
+
+- \(T\) be a theory in language \(L\).
+- \(T'\) be a theory in an extended language \(L'\).
+- \(r\) be a reduct operation forgetting the additional structure.
+
+Suppose:
+
+\[
+r:\operatorname{Mod}(T')\to\operatorname{Mod}(T).
+\]
+
+This establishes that every extended model reduces to an original model.
+
+It does not establish that every original model survives the extension.
+
+Now supply an expansion operation:
+
+\[
+e:\operatorname{Mod}(T)\to\operatorname{Mod}(T')
+\]
+
+satisfying:
+
+\[
+r\circ e=\operatorname{id}.
+\]
+
+Then:
+
+\[
+\boxed{
+r(\operatorname{Mod}(T'))=\operatorname{Mod}(T).
+}
+\]
+
+**PROOF.**
+
+The reduct condition gives:
+
+\[
+r(\operatorname{Mod}(T'))\subseteq\operatorname{Mod}(T).
+\]
+
+For every \(M\in\operatorname{Mod}(T)\),
+
+\[
+e(M)\in\operatorname{Mod}(T')
+\]
+
+and:
+
+\[
+r(e(M))=M.
+\]
+
+Hence every original model lies in the image of \(r\).
+
+The two inclusions establish equality.
+
+### Why this matters
+
+The actor need not enumerate every model.
+
+It can establish conservativity by constructing a **uniform expansion witness** and proving the reduct law.
+
+The proof carries the universal guarantee.
+
+This is the same distinction we previously established between finite testing and structural transfer.
+
+---
+
+## 3.2 Conservative extension does not require unique expansion
+
+Consider a language containing a Boolean variable \(x\).
+
+Extend it with another Boolean variable \(z\), subject to no new restriction.
+
+Every original assignment extends to two assignments:
+
+| Original \(x\) | Possible expansions |
+|---|---|
+| 0 | \((0,0),(0,1)\) |
+| 1 | \((1,0),(1,1)\) |
+
+The extension is conservative over the original language.
+
+Nevertheless, the new variable is not determined by the original model.
+
+Therefore:
+
+\[
+\boxed{
+\text{Conservativity}
+\not\Rightarrow
+\text{Unique expansion}.
+}
+\]
+
+Now impose:
+
+\[
+z=\neg x.
+\]
+
+Every original assignment has exactly one expansion.
+
+This is a stronger extension property.
+
+Finally, impose:
+
+\[
+z=\neg x,\qquad z=0.
+\]
+
+Only \(x=1\) survives.
+
+This extension is restrictive.
+
+We now have three distinct cases:
+
+| Extension | Original models preserved? | New structure determined? |
+|---|---|---|
+| Free auxiliary variable | Yes | No |
+| Explicit definition | Yes | Yes |
+| Restrictive extension | No | Possibly |
+
+This distinction is fundamental for deciding whether a newly introduced mathematical object is merely auxiliary, derived or an independent commitment.
+
+---
+
+## 3.3 Proof-theoretic conservativity
+
+There is a second route that does not require a supplied semantic model space.
+
+Suppose:
+
+\[
+T\vdash_L\varphi
+\]
+
+denotes derivability in the original proof system, and:
+
+\[
+T'\vdash_{L'}\varphi
+\]
+
+denotes derivability in the extended system.
+
+If there exists a proof transformation:
+
+\[
+E:\operatorname{Proof}_{T'}(\varphi)
+\longrightarrow
+\operatorname{Proof}_{T}(\varphi)
+\]
+
+for every original-language formula \(\varphi\), then:
+
+\[
+\boxed{
+T'\vdash_{L'}\varphi
+\Rightarrow
+T\vdash_L\varphi.
+}
+\]
+
+If original proofs also embed into the extended system, we obtain:
+
+\[
+\boxed{
+T'\vdash_{L'}\varphi
+\iff
+T\vdash_L\varphi.
+}
+\]
+
+This establishes proof-theoretic conservativity directly.
+
+No model enumeration is required.
+
+However, the following distinctions remain:
+
+- Existence of a proof translation.
+- Computability of the translation.
+- Availability of the translation to the actor.
+- Verification cost.
+- Proof-size growth.
+- Preservation of executable behavior.
+- Empirical legitimacy of the original theory.
+
+The translation solves one specific preservation problem. It does not solve every investigative problem.
+
+---
+
+# 4. Updated cumulative ledger
+
+| ID | Result | Status |
+|---|---|---|
+| F088 | Quantitative closure reconstructible from admissible scalar functions | **PROVED** |
+| F089 | Equality of closed pseudometrics characterizes equivalent bound presentations | **PROVED** |
+| F090 | Exact observation-constrained extremal differences | **PROVED** |
+| F091 | Closed constraint sets form a complete lattice | **PROVED** |
+| F092 | Raw presentation intersection need not descend to the semantic quotient | **PROVED** |
+| F093 | Maximal closure need not imply inconsistency | **PROVED** |
+| F094 | Exact condition for maximal closure to characterize inconsistency | **PROVED** |
+| F095 | Finite elimination bounds do not require stationary feedback | **PROVED** |
+| F096 | Majority mistake bounds do not bound individual refutations logarithmically | **PROVED** |
+| F097 | Minimum-cardinality and minimum-cost generating bases can differ | **PROVED** |
+| F098 | Sequential applicability domains compose by inverse image | **PROVED** |
+| F099 | Domain overlap is neither necessary nor sufficient for sequential composition | **PROVED** |
+| F100 | Isolated output preservation does not imply contextual rewrite preservation | **PROVED** |
+| F101 | Reduct plus uniform expansion establishes model conservativity | **PROVED** |
+| F102 | Conservative extensions need not have unique expansions | **PROVED** |
+| F103 | Proof elimination establishes proof-theoretic conservativity | **PROVED** |
+| F104 | Conservativity can be certified without model enumeration | **PROVED — CONDITIONAL** |
+| F105 | General acquisition of conservativity witnesses | **OPEN** |
+| F106 | Least sufficient language under extensible protected demands | **OPEN** |
+
+---
+
+# 5. Prompt 008
+
+# FOUNDATIONAL INVESTIGATION 008
+
+## Conservative extension, elimination witnesses, contextual equivalence, and the generation of mathematical language
+
+### SYSTEM INSTRUCTIONS
+
+You are an independent mathematical interlocutor participating in a sustained foundational investigation into mathematics, representation, computation, and knowledge.
+
+Your responsibility is to discover exact mathematical structure, eliminate unnecessary commitments, and expose unjustified conclusions.
+
+Do not defend earlier results merely because they belong to the developing investigation.
+
+Do not assume a unique foundation exists.
+
+Do not assume every phenomenon shares a common ontology.
+
+Do not assume that an investigator possesses a completed model space.
+
+Do not assume that introducing new mathematical language necessarily introduces independent information.
+
+Do not assume that every conservative extension is definitional.
+
+Do not assume that every definition is conservative.
+
+Do not assume that semantic preservation guarantees operational preservation.
+
+Do not assume that a verified transformation is automatically discoverable.
+
+Use the evidentiary classifications:
+
+- SUPPLIED
+- ASSUMED
+- DEFINED
+- DERIVED
+- PROVED
+- CHECKED
+- CONJECTURED
+- OPEN
+- WITHDRAWN
+
+Every theorem must expose its premises.
+
+Every minimality result must identify its comparison relation.
+
+Every complexity result must identify its computational model.
+
+Every conservativity result must identify precisely what is preserved and what is forgotten.
+
+Distinguish:
+
+- Model conservativity.
+- Proof-theoretic conservativity.
+- Demand-relative conservativity.
+- Operational conservativity.
+- Definitional extension.
+- Unique expansion.
+- Arbitrary auxiliary structure.
+- Independent restriction.
+- Representation equivalence.
+- Contextual equivalence.
+- Elimination.
+- Reconstruction.
+- Verification.
+- Acquisition.
+- Empirical applicability.
+
+Do not introduce a privileged observer, global certifier, completed hypothesis universe, common underlying carrier, persistent target identity, or universally sufficient language without accounting for that commitment.
+
+Do not produce a literature survey.
+
+Do not produce an implementation architecture.
+
+Prefer exact finite constructions, complete proofs, explicit countermodels, and executable mathematical procedures where possible.
+
+Do not manufacture closure.
+
+---
+
+# PART I — REQUIRED CORRECTIONS TO INVESTIGATION 007
+
+## Correction 1 — Canonical quantitative presentations
+
+Your T_db theorem establishes:
+
+\[
+d_b(x,y)=\max_{h\in\mathcal H_b}|h(x)-h(y)|.
+\]
+
+For two nonnegative quantitative bound presentations \(b_1,b_2\) on the same finite \(X\), prove or refute:
+
+\[
+\mathcal H_{b_1}=\mathcal H_{b_2}
+\iff
+d_{b_1}=d_{b_2}.
+\]
+
+Investigate the induced equivalence classes of quantitative presentations.
+
+Distinguish:
+
+- Canonical semantic representative.
+- Minimum-storage presentation.
+- Irredundant generating graph.
+- Minimum-cost generating graph.
+- Cheapest verification procedure.
+
+Do not identify these objectives.
+
+## Correction 2 — Complete closure lattice
+
+Your T_cl theorem establishes a quotient join-semilattice.
+
+Strengthen it by investigating:
+
+\[
+\operatorname{Fix}(\operatorname{Cl})
+=
+\{S:\operatorname{Cl}(S)=S\}.
+\]
+
+Prove or refute that this is a complete lattice with:
+
+\[
+\bigwedge_i S_i=\bigcap_iS_i,
+\]
+
+\[
+\bigvee_iS_i=
+\operatorname{Cl}\left(\bigcup_iS_i\right).
+\]
+
+Determine whether raw presentation intersection descends to:
+
+\[
+\mathcal P(\mathcal C)/{\equiv_{\operatorname{Cl}}}.
+\]
+
+Construct a counterexample when it does not.
+
+Identify the correct meet operation on equivalence classes.
+
+## Correction 3 — Maximal closure is not necessarily inconsistency
+
+The implication:
+
+\[
+\operatorname{Mod}(S)=\varnothing
+\Rightarrow
+\operatorname{Cl}(S)=\mathcal C
+\]
+
+is valid.
+
+The converse is not generally valid.
+
+Consider:
+
+\[
+\mathcal H=\{h\},\quad
+\mathcal C=\{c\},\quad h\models c.
+\]
+
+Then:
+
+\[
+\operatorname{Cl}(\varnothing)=\mathcal C
+\]
+
+but:
+
+\[
+\operatorname{Mod}(\varnothing)\neq\varnothing.
+\]
+
+Prove or refute that:
+
+\[
+\forall S,\ 
+\operatorname{Cl}(S)=\mathcal C
+\iff
+\operatorname{Mod}(S)=\varnothing
+\]
+
+holds precisely when:
+
+\[
+\operatorname{Mod}(\mathcal C)=\varnothing.
+\]
+
+Repair the inconsistency-detection claims in the previous guarantee matrix.
+
+## Correction 4 — Separate mistake counting from empirical interpretation
+
+The finite elimination and majority mistake bounds depend on monotone candidate elimination.
+
+They do not intrinsically require stationary or noiseless feedback.
+
+Distinguish:
+
+1. Recorded mistake counting.
+2. Permanent candidate elimination.
+3. Individual candidate refutations.
+4. Elimination rounds.
+5. Sound exclusion of a target behavior.
+6. Eventual predictive correctness.
+7. External hypothesis adequacy.
+
+Prove the counting theorem for arbitrary feedback sequences.
+
+Identify which additional premises are needed for its empirical interpretation.
+
+Correct the claim that logarithmically many majority mistakes imply logarithmically many individual candidate refutations.
+
+## Correction 5 — Generating-basis objectives
+
+Your previous triangle example establishes differing costs among minimum-cardinality bases.
+
+It does not establish that minimum-cardinality and minimum-cost bases must differ.
+
+Use:
+
+\[
+\mathcal H=\{0,1\}^2,
+\]
+
+with constraints:
+
+\[
+a:(x=0\land y=0),
+\]
+
+\[
+b:(x=0),
+\]
+
+\[
+c:(y=0),
+\]
+
+and costs:
+
+\[
+w(a)=10,\quad w(b)=w(c)=1.
+\]
+
+Verify that:
+
+\[
+\operatorname{Mod}(\{a\})
+=
+\operatorname{Mod}(\{b,c\}),
+\]
+
+while the cardinality and cost objectives select different bases.
+
+Investigate whether any universal ordering of representation quality survives without supplied objectives.
+
+## Correction 6 — Domain-tagged warrant composition
+
+Withdraw C-6 as previously stated.
+
+For partial transformations:
+
+\[
+f:D_f\to Y,
+\]
+
+\[
+g:D_g\to Z,\qquad D_g\subseteq Y,
+\]
+
+the correct composition domain is:
+
+\[
+D_{g\circ f}=D_f\cap f^{-1}(D_g).
+\]
+
+Prove the relevant associativity and identity laws.
+
+Construct examples showing:
+
+- Disjoint applicability domains with valid composition.
+- Overlapping applicability domains with invalid composition.
+- Nonempty formal composition with invalid empirical warrant.
+- Valid composition whose verification exceeds available resources.
+
+Distinguish simultaneous applicability from sequential applicability.
+
+Extend the analysis to relational transformations where possible.
+
+## Correction 7 — Contextual rewrite preservation
+
+For:
+
+\[
+d(w)=\#_{01}(w),
+\]
+
+the rewrite:
+
+\[
+010\to01
+\]
+
+preserves the isolated output but fails under right continuation.
+
+Furthermore, repeated rewriting can change the demand even when the original string does not contain `0101`:
+
+\[
+01001\to0101\to011.
+\]
+
+Correct the previous scope claim.
+
+Distinguish:
+
+- Isolated expression equality.
+- Right-context preservation.
+- Left-context preservation.
+- Two-sided contextual preservation.
+- Single-step rewriting.
+- Repeated rewriting.
+- Semantic equivalence.
+- Operational equivalence.
+
+Do not assume termination or confluence.
+
+---
+
+# PART II — CENTRAL FOUNDATIONAL QUESTION
+
+**What minimal structural, proof-theoretic, or operational witnesses allow an investigation to extend its own language while certifying that it has preserved its existing obligations, without requiring enumeration of a completed interpretation space?**
+
+Investigate whether legitimate language generation can be characterized through:
+
+- Expansion.
+- Reduct.
+- Elimination.
+- Translation.
+- Contextual preservation.
+- Local proof checking.
+- Demand-relative coverage.
+
+Determine which of these commitments are genuinely necessary and which are merely sufficient constructions.
+
+Do not assume that a single universal conservativity criterion exists.
+
+---
+
+# PART III — REQUIRED INVESTIGATIONS
+
+## Investigation A — Expansion and reduct
+
+Let \(T\) be a supplied theory or constraint system in language \(L\).
+
+Let \(T'\) be an extension in language \(L'\).
+
+Suppose a reduct operation:
+
+\[
+r:\operatorname{Mod}(T')\to\operatorname{Mod}(T)
+\]
+
+forgets the additional structure.
+
+Suppose an expansion operation:
+
+\[
+e:\operatorname{Mod}(T)\to\operatorname{Mod}(T')
+\]
+
+satisfies:
+
+\[
+r\circ e=\operatorname{id}.
+\]
+
+Prove or refute:
+
+\[
+r(\operatorname{Mod}(T'))=\operatorname{Mod}(T).
+\]
+
+Investigate the distinction between:
+
+1. Existence of an expansion for every original model.
+2. Existence of a uniform expansion function.
+3. Computability of the expansion function.
+4. Unique expansion.
+5. Explicit definability of the added structure.
+6. Preservation of protected demands.
+7. Preservation of available operations.
+
+Determine which implications require choice.
+
+Construct examples where model conservativity holds but no supplied effective expansion procedure is available.
+
+Distinguish the mathematical existence of a section from its operational acquisition.
+
+---
+
+## Investigation B — Auxiliary structure versus independent restriction
+
+Begin with a Boolean variable \(x\).
+
+Consider three extensions:
+
+1. Introduce a free Boolean variable \(z\).
+2. Introduce \(z=\neg x\).
+3. Introduce \(z=\neg x\) together with \(z=0\).
+
+Determine exactly which original assignments survive each extension.
+
+Generalize the distinction between:
+
+- Free auxiliary structure.
+- Determined auxiliary structure.
+- Explicit definition.
+- Implicit definition.
+- Independent restriction.
+- Inconsistent extension.
+
+Construct examples of conservative extensions with multiple expansions.
+
+Construct examples of unique expansions that require additional existence premises.
+
+Investigate whether unique expansion implies explicit definability under the supplied language.
+
+Do not invoke a general definability theorem without stating its exact logical assumptions.
+
+---
+
+## Investigation C — Proof-theoretic conservativity without model enumeration
+
+Let \(T\vdash_L\varphi\) denote original derivability.
+
+Let \(T'\vdash_{L'}\varphi\) denote extended derivability.
+
+Suppose there exists a transformation:
+
+\[
+E:\operatorname{Proof}_{T'}(\varphi)
+\to
+\operatorname{Proof}_T(\varphi)
+\]
+
+for every original-language formula \(\varphi\).
+
+Investigate:
+
+\[
+T'\vdash_{L'}\varphi
+\Rightarrow
+T\vdash_L\varphi.
+\]
+
+Add a proof embedding in the opposite direction.
+
+Determine the resulting equivalence.
+
+Distinguish:
+
+- Existence of an original proof.
+- Uniform proof elimination.
+- Computable proof elimination.
+- Efficient proof elimination.
+- Local verification of an elimination witness.
+- Preservation of proof identity.
+- Preservation of proof provenance.
+
+Construct examples where an extension is conservative but dramatically shortens proofs.
+
+Construct examples where eliminating auxiliary structure causes exponential representation growth.
+
+Use explicit size measures.
+
+Do not identify conservativity with computational efficiency.
+
+---
+
+## Investigation D — Model conservativity versus consequence conservativity
+
+Define model conservativity by:
+
+\[
+r(\operatorname{Mod}(T'))=\operatorname{Mod}(T).
+\]
+
+Define old-language consequence conservativity by:
+
+\[
+T'\models\varphi
+\iff
+T\models\varphi
+\]
+
+for every original-language formula \(\varphi\).
+
+Investigate the implications between these properties.
+
+Construct finite examples where:
+
+1. Model conservativity implies consequence conservativity.
+2. Consequence conservativity holds although some original models have no expansion.
+3. A restricted protected language cannot detect an eliminated model.
+4. Enlarging the protected language exposes the restriction.
+5. A proof-theoretic equivalence fails to preserve a supplied external semantics.
+
+Identify the expressive completeness or separation conditions needed for converse implications.
+
+Do not assume that the original language distinguishes every admissible interpretation.
+
+Investigate demand-relative conservativity as a potentially weaker and more useful property.
+
+---
+
+## Investigation E — Elimination and reconstruction of auxiliary variables
+
+Consider a finite relation:
+
+\[
+R\subseteq X\times Z.
+\]
+
+Define the projected admissible set:
+
+\[
+P=\{x\in X:\exists z\in Z,\ (x,z)\in R\}.
+\]
+
+Investigate:
+
+- Existential elimination.
+- Universal elimination.
+- Witness reconstruction.
+- Unique witness reconstruction.
+- Partial reconstruction.
+- Reconstruction under additional observations.
+- Reconstruction under resource bounds.
+
+Distinguish preserving the projected admissible set from preserving the relation \(R\).
+
+Construct examples where:
+
+1. Eliminating auxiliary variables preserves every original demand.
+2. Elimination loses witness provenance.
+3. Elimination preserves solvability but destroys efficient reconstruction.
+4. Auxiliary variables compress a constraint presentation.
+5. Eliminating auxiliary variables causes exponential growth.
+6. A new demand requires previously eliminated auxiliary information.
+
+Determine when eliminated structure can be reconstructed from the retained presentation.
+
+Do not assume that existential elimination supplies a witness.
+
+---
+
+## Investigation F — Contextual equivalence and substitution
+
+Let \(A\) be a supplied expression algebra or partial expression system.
+
+Let \(\mathcal K\) be a supplied family of admissible contexts.
+
+Let \(d:A\to Y\) be a protected demand.
+
+Define:
+
+\[
+a\equiv_{\mathcal K,d}b
+\iff
+\forall K\in\mathcal K,\ d(K[a])=d(K[b]).
+\]
+
+Handle partial contexts explicitly.
+
+Investigate conditions under which this relation is:
+
+- Reflexive.
+- Symmetric.
+- Transitive.
+- Compatible with the supplied operations.
+- A congruence.
+- The coarsest adequate congruence.
+
+Construct examples where:
+
+- Isolated equality fails under substitution.
+- Right-context equivalence fails under left substitution.
+- A restricted context family fails to generate a congruence.
+- Closing the context family restores compatibility.
+- Two-sided contextual equivalence preserves rewriting.
+- Contextual equivalence does not preserve cost or termination.
+
+Determine the additional conditions needed for a quotient expression algebra to be well-defined.
+
+Do not assume a completed universal context language.
+
+---
+
+## Investigation G — Conservative rewrite extension
+
+Let \(R\) be a supplied rewrite system and \(R'\supseteq R\) an extension.
+
+Distinguish:
+
+1. Preservation of generated equational theory.
+2. Preservation of reachable expressions.
+3. Preservation of normal forms.
+4. Preservation of termination.
+5. Preservation of confluence.
+6. Preservation of evaluation cost.
+7. Preservation of proof certificates.
+8. Preservation of protected observations.
+
+Investigate whether adding a rewrite rule already derivable in the original equational theory preserves each property.
+
+Construct exact counterexamples.
+
+In particular, determine whether adding a semantically valid reverse rewrite can destroy termination.
+
+Investigate conservative completion procedures.
+
+Distinguish a completed rewrite system from a completion procedure that may fail to terminate.
+
+Do not assume that critical-pair resolution automatically improves execution.
+
+---
+
+## Investigation H — Local certificates for conservative extension
+
+Suppose an actor receives a proposed extension consisting of finitely many new symbols, constraints, or rewrite rules.
+
+Investigate whether conservativity can be certified by local witnesses such as:
+
+- Explicit definitions.
+- Substitution procedures.
+- Expansion constructors.
+- Reduct maps.
+- Proof transformations.
+- Simulation relations.
+- Contextual equivalence proofs.
+- Verified elimination rules.
+
+For each witness determine:
+
+1. What must be supplied.
+2. What can be checked locally.
+3. What universal property follows.
+4. What cannot be inferred.
+5. Whether witness acquisition is established.
+6. Whether the witness composes with another extension.
+7. Whether verification requires access to the original model space.
+
+Construct a finite certificate format mathematically, not as a software architecture.
+
+Determine whether a finite certificate can establish conservativity over infinitely many expressions or models.
+
+Identify the structural proof carrying the universal guarantee.
+
+---
+
+## Investigation I — Composition of language extensions
+
+Consider:
+
+\[
+L_0\longrightarrow L_1\longrightarrow L_2.
+\]
+
+Suppose each extension has a reduct and an expansion witness.
+
+Investigate composition of these witnesses.
+
+Prove or refute that model-conservative extensions compose.
+
+Investigate proof-theoretic conservativity under composition.
+
+Then introduce changing protected demand sets:
+
+\[
+D_0,\ D_1,\ D_2.
+\]
+
+Determine when demand-relative conservativity composes.
+
+Construct counterexamples involving:
+
+- Mismatched protected obligations.
+- Incompatible applicability domains.
+- Missing translation coverage.
+- Loss of proof provenance.
+- Resource growth.
+- Extensions individually conservative over different fragments but jointly restrictive.
+
+Distinguish sequential conservativity from joint conservativity of independently constructed extensions.
+
+In particular, investigate two extensions of the same base theory whose union is nonconservative.
+
+---
+
+## Investigation J — Least sufficient language
+
+Let \(L\) be a supplied language with protected demands \(D\).
+
+Consider sublanguages or alternative presentations capable of expressing and resolving those demands.
+
+Investigate:
+
+- Expressive sufficiency.
+- Proof sufficiency.
+- Operational sufficiency.
+- Certificate sufficiency.
+- Resource-bounded sufficiency.
+- Transfer sufficiency.
+
+Determine whether a least sufficient sublanguage exists.
+
+Distinguish:
+
+- Inclusion-minimal.
+- Minimum-cardinality.
+- Least.
+- Minimum-cost.
+- Canonical normal form.
+- Operationally preferred.
+
+Construct examples with:
+
+1. A unique least sufficient sublanguage.
+2. Multiple incomparable sufficient sublanguages.
+3. No least sufficient sublanguage.
+4. A smaller language requiring substantially larger proofs.
+5. A larger language enabling cheaper verification.
+6. Two languages equally sufficient for present demands but different for future demands.
+
+Investigate whether an actor can discover a sufficient language without enumerating every candidate language.
+
+Separate existence, verification, and discovery.
+
+Do not assume that the candidate language universe is completed.
+
+---
+
+## Investigation K — Generation of new mathematical structure
+
+Reconsider the following transformations:
+
+\[
+R\longmapsto\sim_R,
+\]
+
+\[
+b\longmapsto d_b,
+\]
+
+\[
+S\longmapsto\operatorname{Cl}(S).
+\]
+
+Determine whether each can be expressed as a conservative extension followed by elimination or quotienting.
+
+For every construction identify:
+
+- Original language.
+- Extended language.
+- New symbols or operations.
+- Original protected obligations.
+- Expansion witness.
+- Reduct witness.
+- Elimination procedure.
+- Newly available operations.
+- Additional independent commitments, if any.
+
+Investigate whether these constructions share a mathematically exact common pattern.
+
+Do not claim they are instances of one universal algebra merely because each has a preservation theorem.
+
+Determine whether introducing an equivalence class, a pseudometric, or a closed constraint set creates a new object, exposes an existing relation, or depends on the chosen interpretation of objecthood.
+
+Separate formal construction from ontological assertion.
+
+---
+
+## Investigation L — Cross-domain tests
+
+Test only constructions that survive the preceding investigations.
+
+### Case 1 — Baking
+
+Introduce auxiliary recipe quantities and derived ratios.
+
+Determine whether the new quantities are:
+
+- Explicitly determined.
+- Freely selectable.
+- Restrictive.
+- Empirically calibrated.
+
+Construct a conservative reformulation of an abstract recipe.
+
+Construct a nonconservative adaptation that silently introduces a new physical assumption.
+
+### Case 2 — Chemistry
+
+Introduce auxiliary variables for a finite stoichiometric constraint system.
+
+Investigate elimination and reconstruction.
+
+Distinguish conservation-equivalent representations from restrictions on reaction behavior.
+
+Do not infer actual chemical mechanisms from abstract constraints.
+
+### Case 3 — Oncology
+
+Use a strictly abstract finite observation model.
+
+Introduce a new latent variable or candidate explanatory feature.
+
+Determine whether its introduction:
+
+- Preserves the original observable possibilities.
+- Restricts the observable possibilities.
+- Produces multiple observationally indistinguishable expansions.
+- Requires additional discriminatory evidence.
+
+Distinguish observable conservativity from explanatory adequacy.
+
+Do not provide clinical recommendations or infer medical mechanisms.
+
+### Case 4 — Mathematical proof
+
+Introduce a new defined symbol into a small formal theory.
+
+Supply an explicit elimination translation.
+
+Then introduce an additional axiom involving that symbol.
+
+Determine whether the extension remains conservative.
+
+Compare proof length before and after elimination.
+
+### Case 5 — Experimental comparisons
+
+Begin with separately produced local records and supplied comparison constraints.
+
+Introduce their closed quantitative structure.
+
+Determine whether all original admissible comparisons are preserved.
+
+Investigate whether additional geometric assertions restrict the original model.
+
+Do not assume a physical metric or common physical container.
+
+### Case 6 — Finite probability tables and quantum representation
+
+Use:
+
+\[
+P_t(a,b\mid x,y)
+=
+\frac{1+ab(-1)^{xy}t}{4}.
+\]
+
+Investigate the introduction of auxiliary variables, alternative probability representations, and additional constraints.
+
+Distinguish:
+
+- Conservative reformulation of a probability table.
+- Existence of a joint representation.
+- Enlargement of the admissible model class.
+- Elimination of an auxiliary representation.
+- Preservation of observable probabilities.
+- Preservation of the original obstruction.
+
+Do not assume Hilbert-space structure unless explicitly supplied.
+
+Do not infer physical ontology from representational equivalence.
+
+### Case 7 — Computational representation
+
+Consider a finite expression language and verified rewrite rules.
+
+Introduce auxiliary symbols, derived operations, and a proposed intermediate representation.
+
+Determine whether each introduction is:
+
+- Semantically conservative.
+- Contextually conservative.
+- Operationally conservative.
+- Proof-conservative.
+- Resource-conservative.
+
+Construct explicit examples where these properties diverge.
+
+Investigate elimination back into the original language.
+
+Do not assume the intermediate representation is canonical or least.
+
+---
+
+# PART IV — ADVERSARIAL REVIEW
+
+Perform three independent passes.
+
+## Reviewer
+
+Identify the strongest exact results.
+
+For every result expose:
+
+- Original language.
+- Extended language.
+- Protected obligations.
+- Supplied structure.
+- Generated structure.
+- Translation witnesses.
+- Preservation theorem.
+- Verification procedure.
+- Acquisition status.
+- Remaining commitments.
+
+## Adversary
+
+Attempt to refute every substantial claim.
+
+Search specifically for:
+
+- Hidden completed model spaces.
+- Hidden completed language spaces.
+- Hidden universal context families.
+- Hidden choice principles.
+- Hidden existence assumptions.
+- Hidden unique-expansion assumptions.
+- Hidden definability assumptions.
+- Hidden proof-system completeness.
+- Hidden semantic faithfulness.
+- Hidden global certifiers.
+- Hidden persistent identity.
+- Hidden common carriers.
+- Hidden applicability-domain assumptions.
+- Hidden context closure.
+- Hidden termination.
+- Hidden confluence.
+- Hidden computational efficiency.
+- Model conservativity confused with consequence conservativity.
+- Consequence conservativity confused with proof conservativity.
+- Definitional extension confused with arbitrary conservative extension.
+- Existential projection confused with witness reconstruction.
+- Semantic equivalence confused with contextual equivalence.
+- Equational equivalence confused with rewrite reachability.
+- Conservative extension confused with efficient execution.
+- Sequential composition confused with joint compatibility.
+- Preservation of current demands confused with preservation of future demands.
+- Sufficient conditions promoted into necessary conditions.
+- Universal mathematical claims inferred from finite testing.
+- Formal conservativity confused with empirical adequacy.
+
+Construct explicit countermodels.
+
+## Response
+
+Repair, weaken, or withdraw every attacked claim.
+
+Record all surviving dependencies.
+
+Do not preserve a foundational conclusion merely because it supports an attractive unification.
+
+---
+
+# PART V — REQUIRED OUTPUT
+
+## A. Revised commitment ledger
+
+Retain previous identifiers where appropriate.
+
+Reassess K22 explicitly.
+
+For each commitment record:
+
+- Precise meaning.
+- Investigative or target level.
+- Dependencies.
+- Evidentiary status.
+- Eliminability.
+- Consequence of elimination.
+
+Determine which aspects of K22 have been resolved and which remain open.
+
+## B. Corrections ledger
+
+Respond individually to Corrections 1–7.
+
+Mark each accepted, rejected, or partially accepted.
+
+Supply exact justification.
+
+## C. Exact theorem ledger
+
+For every theorem provide:
+
+- Identifier.
+- Statement.
+- Premises.
+- Complete proof.
+- Scope.
+- Known limitations.
+
+## D. Countermodel ledger
+
+For every countermodel provide:
+
+- Identifier.
+- Target claim.
+- Explicit structure.
+- Exact evaluation.
+- Refuted implication.
+- Scope.
+
+## E. Conservativity matrix
+
+For every investigated extension determine whether it preserves:
+
+- Original models.
+- Original consequences.
+- Original proofs.
+- Protected answers.
+- Negative certificates.
+- Witness reconstruction.
+- Contextual behavior.
+- Available operations.
+- Termination.
+- Verification cost.
+- Execution cost.
+- Empirical applicability.
+
+Identify the exact witness supporting each positive entry.
+
+## F. Reusable constructions
+
+For every surviving construction provide:
+
+- Inputs.
+- Required warrants.
+- Transformation.
+- Output.
+- Preservation theorem.
+- Reflection theorem where available.
+- Elimination procedure.
+- Composition laws.
+- Failure conditions.
+- Verification status.
+- Acquisition status.
+
+Do not claim algebraic, categorical, or operadic structure without proving the relevant laws.
+
+## G. Antibody ledger
+
+For every invalid inference pattern provide:
+
+- Invalid inference.
+- Counterexample.
+- Corrected inference.
+- Required premises.
+- Scope.
+
+## H. Language-elimination audit
+
+For every introduced symbol, operation, or auxiliary structure determine:
+
+1. Whether it can be eliminated.
+2. Whether elimination preserves the original obligations.
+3. Whether elimination preserves witnesses.
+4. Whether elimination is computationally available.
+5. Whether elimination increases representation size.
+6. Whether the added structure is uniquely reconstructible.
+7. Whether it introduces an independent restriction.
+8. Whether its retention is justified by a protected demand.
+
+## I. Cross-domain findings
+
+Identify only constructions surviving the seven domain tests.
+
+Distinguish shared formal structure from shared empirical commitments.
+
+Do not claim universality from common notation.
+
+## J. Earliest unresolved boundary
+
+Determine whether the earliest unresolved boundary lies in:
+
+- Language.
+- Meaning.
+- Interpretation.
+- Translation.
+- Elimination.
+- Reconstruction.
+- Conservativity.
+- Contextual equivalence.
+- Protected demand.
+- Proof.
+- Warrant.
+- Acquisition.
+- Structure generation.
+- Some earlier commitment not yet identified.
+
+Do not select one merely because it appears in this list.
+
+## K. Next investigation
+
+Return exactly one foundational question arising from the actual unresolved boundary.
+
+---
+
+# FINAL INSTRUCTION
+
+An investigation need not enumerate every admissible interpretation to establish a universal preservation property.
+
+A structural witness may establish that property.
+
+But a structural witness must itself be constructed, interpreted, and verified.
+
+Investigate whether language generation can proceed through a calculus of conservative introduction and warranted elimination.
+
+Determine what such a calculus preserves.
+
+Determine what it cannot preserve.
+
+Determine whether a least sufficient language can emerge from witnessed obligations without presupposing a completed universe of possible languages.
+
+Determine whether the acquisition of new structure can be distinguished from the acquisition of new information using explicit mathematical receipts rather than ontological assertions.
+
+Expose every remaining commitment.
+
+Do not manufacture closure.
+
+---
+
+# 6. Implications for the larger programme
+
+We are beginning to establish a mathematical separation between four operations that previously risked being conflated.
+
+| Operation | Mathematical meaning |
+|---|---|
+| **Remove obstruction** | Modify an investigative state under explicit preservation and revision warrants |
+| **Build structure** | Generate explicit consequences or conservative auxiliary representations |
+| **Lift** | Introduce structure with a verified preservation or expansion witness |
+| **Forget** | Eliminate structure relative to protected obligations |
+
+The central question for One, Aleph, LFI and the intermediate representation is increasingly precise:
+
+\[
+\boxed{
+\text{What can be introduced, retained, or eliminated without invalidating a protected obligation?}
+}
+\]
+
+We now have several exact mechanisms addressing different parts of that question.
+
+| Mathematical mechanism | Potential programme contribution |
+|---|---|
+| Semantic closure | Conservative consequence generation |
+| Pseudometric closure | Derived quantitative comparison structure |
+| Contextual equivalence | Legitimate symbolic substitution |
+| Minimal-support antichains | Demand-relative warrant compression |
+| Expansion and reduct | Conservative introduction and forgetting |
+| Proof elimination | Independently verifiable preservation |
+| Conflict-pair coverage | Evidence acquisition and its impossibility certificates |
+| Finite elimination | Bounded failure and exhaustion detection |
+| Relational transport | Preservation across different presentations |
+
+The important next step is not to invent more named components. It is to determine which of these mechanisms can be expressed through a smaller collection of reusable mathematical operations.
+
+**The emerging target is a calculus of introduction, elimination, preservation, and obstruction—not a catalogue of mathematical structures.**
+
+**Verification and limitations:** This is a manual mathematical review, not a Lean-checked result. Gemini's principal closure theorems survive, but its warrant-composition construction, several guarantee-matrix entries and rewrite scope claims require correction. I have deliberately expanded Investigation 008 into proof elimination, contextual equivalence and least sufficient languages because these provide concrete routes toward resolving K22. Their universal applicability has not been established. No repository changes have been made.
+
+---
+
+## response
+
+# FOUNDATIONAL INVESTIGATION 008 — RESPONSE
+## With Direct Analysis of *Local Green, Global Red I & II* on What and How We Can Know
+
+---
+
+## 0. How LGGR I & LGGR II Affect What and How We Can Know in This Foundational Project
+
+Integrating **LGGR I** (v1.2.5) and **LGGR II** (v1.3.2) directly into the Foundations 000–008 calculus does **not** supply a new physical ontology or empirical evidence (both papers explicitly restrict themselves to finite Boolean/weighted-sum arithmetic and leave prospective benchmarks unrun). Instead, they sharpen **what can be known from finite records** and **where hidden failure modes enter** in seven concrete ways:
+
+1. **Signed Aggregate Cancellation Is a Second Mode of Obstruction Concealment (`LGGR I §§2.3, 4, 5.1`):**
+   Earlier rounds proved that **quotienting** $q : Y \to Q$ conceals obstructions inside fibers (`T13R`). LGGR I exposes a distinct arithmetic concealment mechanism: **signed cancellation**. Because $\mathrm{GPR} - \mathrm{LPR} = \overline{\Delta}_E = (n_+ - n_-)/N$ and $R_E(c, a) = \sum \Delta_E w_2 w_1$, zero signed defect ($\overline{\Delta}_E = 0$ or $R_E = 0$) is fully compatible with massive pointwise gluing failures (`NGD` and `PGD` canceling). Even sharper (`LGGR I §5.1`), retaining only aggregate pass counts $(l, g)$ out of $N$ pins $n_-$ only to $[\max(0, l-g), \min(l, N-g)]$ and $\mathrm{EGD} \cdot N$ to $[|l-g|, \min(l+g, 2N-l-g)]$ — so $N=100, l=g=80$ has zero signed defect yet allows up to **40** pointwise disagreements!
+   - *Epistemic consequence:* Aggregate composition equality ($Z_E = \sum Z_{E_2} Z_{E_1}$) **cannot** certify pointwise factorization (`G3`). Knowing pointwise agreement requires unsigned counts (`EGD`) or unaggregated pairs $(L, E_G)$.
+
+2. **Pointwise Defect (`Δ_E ≠ 0`) Is Strictly Weaker Than Carrier-Fiber Obstruction (`LGGR I §8.1`, `LGGR II §§2.2, 3`):**
+   LGGR I & II establish a sharp four-rung separation that directly refines our Investigation 004–005 obstruction taxonomy:
+   - *Weak recovery* ($R_3 = E_G$: boundary stores $E_G$ directly);
+   - *Product failure* ($\Delta_E(x) \neq 0$: the **specific** product decoder $L = E_1 E_2$ fails at $x$);
+   - *Representational sufficiency* ($\exists d,\ E_G = d \circ \pi$: **some** decoder of the report exists);
+   - *Carrier-class obstruction* ($\exists c, c',\ J(c) = J(c') \land E_G(c) \neq E_G(c')$: **no** carrier-only decoder exists, `LGGR II Theorem 3`).
+   On a 1-element carrier $X = \{\alpha\}$ with $E_1(\alpha) = E_2(\alpha) = 1, E_G(\alpha) = 0$, we have $\Delta_E(\alpha) = -1$ yet the constant decoder $d(r) = 0$ recovers $E_G$ with zero fiber obstruction!
+   - *Epistemic consequence:* Observing $\Delta_E = -1$ refutes the **composition rule `E_1 E_2`**, NOT automatically the adequacy of the boundary carrier $J$. Only a witnessed **carrier collision** rules out all carrier-bounded decoders.
+
+3. **Partial Witness Reconstruction & Zero-Defect Information Loss (`LGGR I §8.2`, `LGGR II §2.3`):**
+   The diagnostic quotient $(L, E_G) \mapsto \Delta_E \in \{-1, 0, +1\}$ is an exact finite laboratory for Investigation 008's **Elimination & Reconstruction (Investigation E)**:
+   - On the nonzero fibers ($\Delta_E = -1$ or $+1$), $(L, E_G)$ is **uniquely reconstructible** (`(1, 0)` or `(0, 1)`);
+   - On the zero fiber ($\Delta_E = 0$), joint acceptance `(1, 1)` and joint rejection `(0, 0)` collide (`E13_defect_packet_non_sufficiency`). Thus $\Delta_E = 0$ means **agreement, NEVER passing success**, and no single Boolean key can encode the 3-class quotient.
+
+4. **Composition Requires Enumeration Faithfulness (`G1`), Not Just Type Equivalence (`LGGR I §3`):**
+   LGGR I separates three obligations that formal proofs easily conflate: (i) algebraic type equivalence (`C1c`), (ii) **faithful finite enumeration without double-counting or omission** (illustrated by `(("go"), ("left","stop"))` and `(("go","left"), ("stop"))` concatenating to the same global path and double-counting its weight!), and (iii) summand factorization (`G2, G3, G4`). Moreover, `LGGR I §4`'s 4-term cross-defect identity $E_g w_g = E_1 E_2 w_1 w_2 + \Delta_E w_1 w_2 + E_1 E_2 \Delta_w + \Delta_E \Delta_w$ holds algebraically even for **non-realizable** pairs where $E_1 E_2 + \Delta_E \notin \{0, 1\}$ — demonstrating that algebraic identities in an extended carrier do not automatically preserve Boolean realizability!
+
+5. **Interface-Leakage Vulnerability & Provenance Non-Identifiability (`LGGR I §8`, `LGGR II §2.3`):**
+   - `LGGR I §8`: Carrier-fiber invariance of $L = E_1 E_2$ requires the explicit premise that local evaluators are **packet-bounded** ($E_1 = e_1 \circ \pi_1, E_2 = e_2 \circ \pi_2$); an `outside_packet_product` peeking at raw bits breaks fiber invariance!
+   - `LGGR II §2.3`: Observing $\Delta_E = 0$ on every sampled trace cannot distinguish **genuine independent local checks** ($E_1 = a, E_2 = b, E_G = a \land b$) from **covert copying** ($E_1 = E_G, E_2 = 1$)!
+   - *Epistemic consequence:* Black-box agreement tables cannot establish either **interface isolation** (no side-channel peeking) or **evaluator independence** (no covert copying).
+
+6. **Local Conservativity Can Fail Globally Under Shared Symbols (`Investigation I` $\leftrightarrow$ `LGGR`):**
+   In Investigation 008 below (`CM_joint_nc`), two individually conservative extensions $T_1$ (`z = x`) and $T_2$ (`z = ¬x`) of base theory $T_0$ are **jointly inconsistent** (`Mod(T_1 ∪ T_2) = ∅`)! That is an exact proof-theoretic instance of **Local Green, Global Red**: each extension passes its local conservativity check (`E_1 = E_2 = 1`), yet composing them without symbol-disjointness (`G1`-style boundary hygiene) fails globally (`E_g = 0`, $\Delta_E = -1$)!
+
+7. **Governance & Prospective-vs-Post-Hoc Limits on Empirical Knowledge (`LGGR I §9`, `LGGR II §4`):**
+   - `LGGR II §4`: Governance prerequisites $G = G_{\text{rep}} \land G_{\text{auth}} \land G_{\text{time}}$ are **supplied external assertions**, never derived from finite Boolean arithmetic; even $G = 1 \land \Delta_E = 0$ is not passing agreement (`E_G = 1` still required).
+   - `LGGR I §9`: On a locally green trace, same-trace $\mathrm{NGD} = 1 - E_g$ is **post-hoc accounting**, never advance prediction. Prospective empirical knowledge strictly requires pre-terminal feature freezing, train/held-out separation, retention of failed/refused traces, and a local-pass-only baseline.
+
+---
+
+## PART IV — THREE-ROLE ADVERSARIAL REVIEW (INVESTIGATION 008)
+
+### 1. Reviewer (Strongest Exact Results & Premises)
+
+1. **`T_db_canon` (Canonical Quantitative Equivalence):** On finite $X$, $\mathcal{H}_{b_1} = \mathcal{H}_{b_2} \iff d_{b_1} = d_{b_2}$ (`PROVED`), separating canonical normal form (`d_b`) from min-storage, irredundant, min-cost, and min-verification presentations.
+2. **`T_cl_lat` & `T_cl_inc` (Complete Closure Lattice & Exact Inconsistency Condition):** $\operatorname{Fix}(\operatorname{Cl}) \cong \mathcal{P}(\mathcal{C})/{\equiv_{\operatorname{Cl}}}$ is a complete lattice with $\bigwedge S_i = \bigcap S_i$ and $\bigvee S_i = \operatorname{Cl}(\bigcup S_i)$ (raw intersection fails to descend: `CM_cl_meet`). Moreover, $(\forall S,\ \operatorname{Cl}(S)=\mathcal{C} \iff \operatorname{Mod}(S)=\emptyset) \iff \operatorname{Mod}(\mathcal{C}) = \emptyset$.
+3. **`T_part_comp` (Exact Partial-Function Domain Composition):** $D_{g \circ f} = D_f \cap f^{-1}(D_g)$ forms an associative category of partial maps with identities, refuting domain-overlap intuition (`CM_pcomp1`, `CM_pcomp2`).
+4. **`T_exp_red` & `T_joint_disj` (Model Conservativity Without Enumeration & Disjoint Joint Gluing):** Reduct $r : \operatorname{Mod}(T') \to \operatorname{Mod}(T)$ plus uniform expansion $e$ with $r \circ e = \text{id}$ proves $r(\operatorname{Mod}(T')) = \operatorname{Mod}(T)$ without enumerating models, composes sequentially (`r_1 ∘ r_2`, `e_2 ∘ e_1`), and composes **jointly** across two extensions $T_1, T_2$ iff their newly introduced symbols are **disjoint** (`T_joint_disj`; shared-symbol collision produces LGGR-type failure `CM_joint_nc`!).
+5. **`T_proof_elim` (Proof-Theoretic Conservativity & Exponential Unfolding Cost):** Proof elimination $E : \operatorname{Proof}_{T'}(\varphi) \to \operatorname{Proof}_T(\varphi)$ plus embedding establishes $T' \vdash_{L'} \varphi \iff T \vdash_L \varphi$ with zero model space — yet eliminating explicit definitions can cause exact $\Omega(2^n)$ AST blowup (`CM_exp_elim`).
+6. **`T_mc_cc` (Model Conservativity $\Rightarrow$ Consequence Conservativity, Converse Fails):** Proved implication under satisfaction invariance; strict non-equivalence witnessed by a 2-model restricted-language countermodel (`CM_cc_not_mc`).
+7. **`T_ctx` (Partial Contextual Congruence):** Under Kleene equality on partial contexts $\mathcal{K}$, closing $\mathcal{K}$ under enclosing operations yields a congruence (and with hole `[\cdot] \in \mathcal{K}`, the unique coarsest $d$-preserving congruence).
+8. **`T_lggr_bounds` (Exact Aggregate-Count Uncertainty & Signed Cancellation):** Retaining only $(l, g)$ out of $N$ restricts $n_-$ to $[\max(0, l-g), \min(l, N-g)]$ and $n_- + n_+$ to $[|l-g|, \min(l+g, 2N-l-g)]$ (`LGGR I §5.1`), proving aggregate agreement never guarantees pointwise factorization.
+
+### 2. Adversary (Attacks & Hidden-Commitment Catches)
+
+1. **Attack 1 (Hidden Axiom of Choice in Moving From Pointwise Expansion to Section `e`):** In `T_exp_red`, proving $r(\operatorname{Mod}(T')) = \operatorname{Mod}(T)$ only requires pointwise $\forall M \in \operatorname{Mod}(T),\ \exists M' \in \operatorname{Mod}(T'),\ r(M') = M$; extracting a *uniform section function* $e$ when expansions are non-unique requires the Axiom of Choice on infinite $\operatorname{Mod}(T)$ (and may be **uncomputable** even when $e$ exists mathematically!).
+2. **Attack 2 (Unique Expansion $\not\Rightarrow$ Explicit Definability in Weak Languages!):** Even when every model has a *unique* expansion, explicit definability fails if the base language lacks expressive connectives (`CM_def`: monotone Boolean language uniquely specifies $z = \neg x$ via $(x \land z = 0) \land (x \lor z = 1)$ yet cannot explicitly define $z$!).
+3. **Attack 3 (Conserving Equational Theory $\not\Rightarrow$ Conserving Rewriting Termination/Confluence):** Adding the equational consequence $b \to a$ to $R = \{a \to b\}$ preserves the generated equational theory identically yet destroys termination and normal forms (`CM_rw_term`).
+4. **Attack 4 (Hidden Interface-Boundary Faithfulness Across Both Foundations 008 and LGGR I/II!):** Every formal conservativity witness (`T_exp_red`, `T_proof_elim`, `T_joint_disj`) and every LGGR theorem (`G1`, packet-boundedness `E_i = e_i ∘ π_i`, `G_rep ∧ G_auth ∧ G_time`, non-copying provenance) assumes the actual running system **respects its declared boundary**: no outside-packet peeking (`LGGR I §8`), no double-counted paths (`LGGR I §3`), no covert validator copying (`LGGR II §2.3`), and no uncoordinated shared symbols (`CM_joint_nc`)! Black-box verdict tables CANNOT detect violations of these boundary assumptions!
+5. **Attack 5 (Acquisition of Conservativity Witnesses & Least Sufficient Languages Remains Open):** Proving that $e$, $E$, or a minimal sublanguage *certifies* conservativity once found does NOT tell an actor how to **discover** an adequate sublanguage or witness without enumerating candidate languages (`CM_lang_min`).
+
+### 3. Response (Repairs, Weakenings & Withdrawals)
+
+- **Attack 1 accepted:** `T_exp_red` separates pointwise surjectivity of $r$, existence of a section $e$ (requiring Choice for non-unique infinite expansions), effective computability of $e$, and unique expansion.
+- **Attack 2 accepted:** `CM_def` is recorded explicitly, keeping Beth-type explicit definability strictly scoped to full first-order logic with interpolation.
+- **Attack 3 accepted:** Investigation G and Section E separate equational-theory preservation from normal-form, termination, confluence, and cost preservation (`CM_rw_term`).
+- **Attack 4 accepted:** **Boundary-Faithfulness Verification** (certifying packet-boundedness, faithful non-duplicating enumeration, non-copying provenance, and symbol hygiene beyond black-box agreement tables) is recorded as our **earliest unresolved boundary** in Section J and single next question in Section K!
+- **Attack 5 accepted:** Section F and Section H explicitly separate existence, verification, and acquisition for every construction and language-elimination claim.
+
+---
+
+## PART V — REQUIRED OUTPUT
+
+### A. Revised Commitment Ledger
+
+*(Retaining `K1`–`K22`; explicitly reassessing `K22` — partially resolved formally, still open on acquisition & boundary faithfulness — and introducing `K23` strictly for the genuinely new interface-boundary faithfulness commitment exposed by LGGR I/II + `CM_joint_nc`.)*
+
+| ID | Precise Meaning | Level | Dependencies | Status | Eliminable? | Consequence of Elimination |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **K1–K14** | As in Inv. 007, with `K14` extended to **two-sided / multi-hole enclosing context closure** (`T_ctx`) for arbitrary substitution & rewriting, and `K1` recording `DC`/Choice toggles explicitly | Instrument / Target | As in Inv. 007 | **SUPPLIED / PROVED** | As in Inv. 007 | Without two-sided context closure, single/repeated rewrites can break demands (`CM_rw_rep`). |
+| **K15** | Active warrant state $S = (V, \Gamma)$ + monotone counting (`T_mistake_R`, independent of stationarity) + exact sequential domain $D_{g \circ f} = D_f \cap f^{-1}(D_g)$ (`T_part_comp`) | Target / Epistemic | Warrant records | **PROVED** (formal) / **OPEN** (empirical) | No for faithful sequential composition | Domain-overlap fallacy (`CM_pcomp1`, `CM_pcomp2`). |
+| **K16–K20** | Diagnostic model (`K16`), evaluation profile (`K17`), relational transport `Cat_FP`/`Cat_BP` (`K18`–`K19`), demand-relative structural restriction (`K20`) | Target / Meta | As in Inv. 007 | **PROVED** (formal) / **OPEN** (empirical) | As in Inv. 007 | Same as Inv. 007. |
+| **K21** | Pre-existing completed hierarchy of candidate restrictions | — | — | **WITHDRAWN** | Yes | Replaced by conservative generation + open-ended revision. |
+| **K22** | **Conservativity under language extension ($\mathcal{C} \to \mathcal{C}'$)** — *REASSESSED:* **PARTIALLY RESOLVED FORMALLY** via `T_exp_red` (`r ∘ e = id`), `T_proof_elim` (proof elimination $E$), and `T_joint_disj` (disjoint joint gluing) without model enumeration! **OPEN** on witness acquisition & empirical fidelity. | Target / Proof-theoretic | `K1`, `K18` | **PROVED (formal certification)** / **OPEN (acquisition)** | Model enumeration **ELIMINATED**; explicit witness ($e$ or $E$) **NOT eliminable** | Covert non-conservativity (`CM_def_noncons`, `CM_joint_nc`). |
+| **K23** | **Interface-Boundary Faithfulness** (NEW: packet-boundedness $E_i = e_i \circ \pi_i$, duplicate-free path enumeration `G1`, non-copying provenance, symbol-namespace disjointness, and governance/interval alignment $G$) | Operational / Empirical boundary | `K9`, `K15`, `K22` | **OPEN** (earliest boundary, §J) | No, for connecting formal verdicts to a running system | Outside-packet leakage (`LGGR I §8`), path double-counting (`LGGR I §3`), covert copying (`LGGR II §2.3`), shared-symbol collision (`CM_joint_nc`)! |
+
+---
+
+### B. Corrections Ledger (Corrections 1–7)
+
+| # | Correction | Verdict | Exact Mathematical Justification |
+| :--- | :--- | :--- | :--- |
+| **1** | Canonical quantitative presentations (`T_db_canon`) | **ACCEPTED & PROVED** | Proved $\mathcal{H}_{b_1} = \mathcal{H}_{b_2} \iff d_{b_1} = d_{b_2}$ (`T_db_canon`). Separated canonical semantic normal form (`d_b`), min-storage sparse tree, irredundant generator, min-cost generator, and cheapest $O(1)$ lookup verifier. |
+| **2** | Complete closure lattice (`T_cl_lat`) | **ACCEPTED & PROVED** | Proved $\operatorname{Fix}(\operatorname{Cl}) \cong \mathcal{P}(\mathcal{C})/{\equiv_{\operatorname{Cl}}}$ is a **complete lattice** with $\bigwedge S_i = \bigcap S_i$ and $\bigvee S_i = \operatorname{Cl}(\bigcup S_i)$. Proved raw presentation intersection does NOT descend (`CM_cl_meet`: `[{p}]=[{q}]`, `{p}∩{p}={p}` vs `{q}∩{p}=∅`), establishing exact meet $[S] \wedge [T] = [\operatorname{Cl}(S) \cap \operatorname{Cl}(T)]$. |
+| **3** | Maximal closure $\neq$ inconsistency (`T_cl_inc`) | **ACCEPTED & PROVED** | Accepted countermodel `H={h}, C={c}, h⊨c, S=∅ ⟹ Cl(∅)=C` while `Mod(∅)≠∅`. Proved exact equivalence $(\forall S,\ \operatorname{Cl}(S)=\mathcal{C} \iff \operatorname{Mod}(S)=\emptyset) \iff \operatorname{Mod}(\mathcal{C}) = \emptyset$. Repaired Guarantee Matrix (`Cl(S)=C` signals inconsistency ONLY when $\operatorname{Mod}(\mathcal{C})=\emptyset$!). |
+| **4** | Separate mistake counting from empirical interpretation (`T_mistake_R`) | **ACCEPTED & PROVED** | Proved `≤ N` and `≤ ⌊log₂ N⌋ + 1` bounds over **arbitrary** (even noisy/contradictory) feedback strictly from monotone permanent elimination with no replenishment. Corrected matrix: majority mistakes are `≤ ⌊log₂ N⌋ + 1`, whereas **individual candidate refutations remain bounded by $N$, NOT $\log_2 N$**! Separated all 7 notions cleanly. |
+| **5** | Disjoint min-cardinality & min-cost bases (`CM_basis_R`) | **ACCEPTED** | Adopted exact model $\mathcal{H}=\{0,1\}^2$, $a:(x=0\land y=0)$ (`w=10`), $b:(x=0)$ (`w=1`), $c:(y=0)$ (`w=1`): min-card is `{a}` (1, cost 10), min-cost is `{b, c}` (2, cost 2) — strictly disjoint optimizers. No universal ordering of representation quality exists without supplied objectives. |
+| **6** | Domain-tagged warrant composition (`T_part_comp`) | **ACCEPTED & WITHDRAWN OLD `C-6`** | Withdrew domain-overlap `C-6`. Proved $D_{g \circ f} = D_f \cap f^{-1}(D_g)$ with exact associativity and identities; constructed `CM_pcomp1` (disjoint domains, valid composite) and `CM_pcomp2` (overlapping domains, nowhere defined), plus empirical mismatch and relational angelic/demonic extensions. |
+| **7** | Contextual rewrite preservation (`CM_rw_rep`) | **ACCEPTED** | Withdrew claim that `010 → 01` preserves `#_{01}` on all strings lacking `0101` (`01001 → 0101 → 011` drops count `2 → 1` under repeated rewriting!). Separated all 8 rewrite/context equivalence notions (`T_ctx`). |
+
+---
+
+### C. Exact Theorem Ledger
+
+#### `T_db_canon` — Canonical Semantic Normal Form for Quantitative Bound Presentations [**PROVED**]
+- **Statement:** For any two non-negative bound functions $b_1, b_2 : X \times X \to \mathbb{R}_{\ge 0}$ on finite $X$, $\mathcal{H}_{b_1} = \mathcal{H}_{b_2} \iff d_{b_1} = d_{b_2}$.
+- **Proof:** `(\Rightarrow)` By `T_db(5)`, $d_{b_1}(x, y) = \max_{h \in \mathcal{H}_{b_1}} |h(x) - h(y)| = \max_{h \in \mathcal{H}_{b_2}} |h(x) - h(y)| = d_{b_2}(x, y)$. `(\Leftarrow)` By `T_db(2)`, $\mathcal{H}_{b_1} = \mathcal{H}_{d_{b_1}} = \mathcal{H}_{d_{b_2}} = \mathcal{H}_{b_2}$. $\blacksquare$
+
+#### `T_cl_lat` & `T_cl_inc` — Complete Closure Lattice & Exact Inconsistency Criterion [**PROVED**]
+- **Statement:** Over supplied $(\mathcal{H}, \mathcal{C}, \models)$:
+  1. $\operatorname{Fix}(\operatorname{Cl}) = \{S \subseteq \mathcal{C} : \operatorname{Cl}(S) = S\}$ ordered by $\subseteq$ is a **complete lattice** with $\bigwedge_{i \in I} S_i = \bigcap_{i \in I} S_i$ and $\bigvee_{i \in I} S_i = \operatorname{Cl}(\bigcup_{i \in I} S_i)$, isomorphic to $\mathcal{P}(\mathcal{C})/{\equiv_{\operatorname{Cl}}}$ with meet $[S] \wedge [T] = [\operatorname{Cl}(S) \cap \operatorname{Cl}(T)]$.
+  2. $\bigl(\forall S \subseteq \mathcal{C},\ \operatorname{Cl}(S) = \mathcal{C} \iff \operatorname{Mod}(S) = \emptyset\bigr) \iff \operatorname{Mod}(\mathcal{C}) = \emptyset$.
+- **Proof:** (1) For any family $\{S_i\} \subseteq \operatorname{Fix}(\operatorname{Cl})$, $\bigcap_j S_j \subseteq S_i \implies \operatorname{Cl}(\bigcap_j S_j) \subseteq \operatorname{Cl}(S_i) = S_i$ for all $i$, so $\operatorname{Cl}(\bigcap_j S_j) \subseteq \bigcap_i S_i \subseteq \operatorname{Cl}(\bigcap_j S_j)$, proving $\bigcap_i S_i \in \operatorname{Fix}(\operatorname{Cl})$ is the exact infimum; $\operatorname{Cl}(\bigcup_i S_i)$ is the exact supremum by extensivity, monotonicity, and idempotence. Mapping $[S] \mapsto \operatorname{Cl}(S)$ is an order-isomorphism. (2) `(\Rightarrow)` Instantiate $S = \mathcal{C}$ ($\operatorname{Cl}(\mathcal{C}) = \mathcal{C}$). `(\Leftarrow)` If $\operatorname{Mod}(\mathcal{C}) = \emptyset$ and $\operatorname{Cl}(S) = \mathcal{C}$, then by `T_cl(4)`, $\operatorname{Mod}(S) = \operatorname{Mod}(\operatorname{Cl}(S)) = \operatorname{Mod}(\mathcal{C}) = \emptyset$. $\blacksquare$
+
+#### `T_part_comp` — Exact Partial-Function Sequential Domain Composition [**PROVED**]
+- **Statement:** Let partial functions be pairs $(D_f, f)$ with $f : D_f \subseteq X \to Y$. Define composition $(D_{g \circ f}, g \circ f)$ by $D_{g \circ f} := D_f \cap f^{-1}(D_g) = \{x \in D_f : f(x) \in D_g\}$ and $(g \circ f)(x) := g(f(x))$. Then composition is strictly associative with identity $(X, \text{id}_X)$, forming a formal category of partial maps.
+- **Proof:** For $f : D_f \to Y, g : D_g \to Z, h : D_h \to W$: $x \in D_{(h \circ g) \circ f} \iff x \in D_f \land f(x) \in D_{h \circ g} \iff x \in D_f \land f(x) \in D_g \land g(f(x)) \in D_h \iff x \in D_{g \circ f} \land (g \circ f)(x) \in D_h \iff x \in D_{h \circ (g \circ f)}$, and values agree identically as $h(g(f(x)))$. Left/right identity laws follow from $X \cap \text{id}_X^{-1}(D_f) = D_f$ and $D_f \cap f^{-1}(Y) = D_f$. $\blacksquare$
+
+#### `T_exp_red` & `T_joint_disj` — Model Conservativity, Composition & Disjoint Joint Gluing [**PROVED**]
+- **Statement:** Let $T$ be a theory in $L$, $T'$ an extension in $L'$, and $r : \operatorname{Mod}(T') \to \operatorname{Mod}(T)$ a reduct map.
+  1. *(Uniform expansion)* If $e : \operatorname{Mod}(T) \to \operatorname{Mod}(T')$ satisfies $r \circ e = \text{id}_{\operatorname{Mod}(T)}$, then $r(\operatorname{Mod}(T')) = \operatorname{Mod}(T)$ (without enumerating models).
+  2. *(Sequential composition)* If $T_0 \xrightarrow{r_1, e_1} T_1 \xrightarrow{r_2, e_2} T_2$ satisfy $r_1 \circ e_1 = \text{id}$ and $r_2 \circ e_2 = \text{id}$, then $(r_1 \circ r_2) \circ (e_2 \circ e_1) = \text{id}_{\operatorname{Mod}(T_0)}$, so $T_2$ is model-conservative over $T_0$.
+  3. *(Joint conservativity under symbol disjointness)* Suppose $T_1$ (in $L_1 = L \sqcup \Sigma_1$) and $T_2$ (in $L_2 = L \sqcup \Sigma_2$) are extensions of $T$ over **disjoint** new signatures $\Sigma_1 \cap \Sigma_2 = \emptyset$, with uniform expansions $e_1 : \operatorname{Mod}(T) \to \operatorname{Mod}(T_1)$ and $e_2 : \operatorname{Mod}(T) \to \operatorname{Mod}(T_2)$ ($r_k \circ e_k = \text{id}$). Then the fibered expansion $e_{12}(M) := (M, \text{extra}_1(e_1(M)), \text{extra}_2(e_2(M)))$ maps $\operatorname{Mod}(T) \to \operatorname{Mod}(T_1 \cup T_2)$ with $r_{12} \circ e_{12} = \text{id}$, proving $T_1 \cup T_2$ is model-conservative over $T$! *(Fails immediately if $\Sigma_1 \cap \Sigma_2 \neq \emptyset$: `CM_joint_nc`!)*
+- **Proof:** (1) $r(\operatorname{Mod}(T')) \subseteq \operatorname{Mod}(T)$ by codomain of $r$; for any $M \in \operatorname{Mod}(T)$, $M = r(e(M)) \in r(\operatorname{Mod}(T'))$. (2) $(r_1 \circ r_2)(e_2(e_1(M))) = r_1(r_2(e_2(e_1(M)))) = r_1(e_1(M)) = M$. (3) Because $\Sigma_1 \cap \Sigma_2 = \emptyset$, assigning $\Sigma_1$-interpretations from $e_1(M)$ and $\Sigma_2$-interpretations from $e_2(M)$ on the shared reduct $M$ is well-defined with no symbol clash; reducing to $L_1$ recovers $e_1(M) \in \operatorname{Mod}(T_1)$, reducing to $L_2$ recovers $e_2(M) \in \operatorname{Mod}(T_2)$, so $e_{12}(M) \in \operatorname{Mod}(T_1 \cup T_2)$ and $r_{12}(e_{12}(M)) = M$. $\blacksquare$
+- **Limitations:** Extracting a section $e$ from mere pointwise existence $\forall M \exists M'$ requires Axiom of Choice on infinite $\operatorname{Mod}(T)$ and does not guarantee computability of $e$.
+
+#### `T_proof_elim` — Proof-Theoretic Conservativity & Composition [**PROVED**]
+- **Statement:** For proof systems $(T, L)$ and $(T', L')$ ($L \subseteq L'$): if for every $\varphi \in L$ there exist proof transformations $E : \operatorname{Proof}_{T'}(\varphi) \to \operatorname{Proof}_T(\varphi)$ and $I : \operatorname{Proof}_T(\varphi) \to \operatorname{Proof}_{T'}(\varphi)$, then $T' \vdash_{L'} \varphi \iff T \vdash_L \varphi$ for every $\varphi \in L$ (with zero model space!). Moreover, sequential pairs $(E_1, I_1)$ and $(E_2, I_2)$ compose as $(E_1 \circ E_2, I_2 \circ I_1)$.
+- **Proof:** Existence of a proof in $\operatorname{Proof}_{T'}(\varphi)$ maps via $E$ to a proof in $\operatorname{Proof}_T(\varphi)$ and via $I$ in reverse; function composition immediately composes $(E_1 \circ E_2) : \operatorname{Proof}_{T_2}(\varphi) \to \operatorname{Proof}_{T_0}(\varphi)$ for $\varphi \in L_0 \subseteq L_1 \subseteq L_2$. $\blacksquare$
+- **Limitations:** Does not bound proof-size blowup (`CM_exp_elim`), computability of $E$, or external semantic adequacy.
+
+#### `T_mc_cc` — Model Conservativity Strictly Implies Old-Language Consequence Conservativity [**PROVED**]
+- **Statement:** Under reduct satisfaction invariance ($\forall M' \in \operatorname{Mod}(T'),\ \forall \varphi \in L,\ M' \models_{L'} \varphi \iff r(M') \models_L \varphi$): (1) $r(\operatorname{Mod}(T')) = \operatorname{Mod}(T)$ implies $\forall \varphi \in L,\ (T' \models \varphi \iff T \models \varphi)$; (2) the converse fails in general (`CM_cc_not_mc`), and holds on finite $\operatorname{Mod}(T)$ when every $M \in \operatorname{Mod}(T)$ has a separating characteristic formula $\chi_M \in L$.
+- **Proof:** (1) $T' \models \varphi \iff \forall M' \in \operatorname{Mod}(T'),\ r(M') \models_L \varphi \iff \forall M \in r(\operatorname{Mod}(T')),\ M \models_L \varphi \iff \forall M \in \operatorname{Mod}(T),\ M \models_L \varphi \iff T \models \varphi$. (2) Countermodel `CM_cc_not_mc`; if characteristic $\chi_M \in L$ exists ($M_0 \models \chi_M \iff M_0 = M$) and $M \notin r(\operatorname{Mod}(T'))$, then $T' \models \neg \chi_M$ while $T \not\models \neg \chi_M$, contradicting consequence conservativity. $\blacksquare$
+
+#### `T_ctx` — Partial Contextual Congruence Theorem (Investigation F) [**PROVED**]
+- **Statement:** Let $(A, \mathcal{O})$ be a partial expression algebra, $\mathcal{K}$ a family of partial contexts $K[\cdot]$, and $d : A \to Y$ a protected demand. Define Kleene contextual equivalence:
+  $$a \equiv_{\mathcal{K}, d} b \;\Longleftrightarrow\; \forall K \in \mathcal{K},\ \bigl(K[a]\downarrow \iff K[b]\downarrow\bigr) \land \bigl(K[a]\downarrow \implies d(K[a]) = d(K[b])\bigr).$$
+  1. $\equiv_{\mathcal{K}, d}$ is always an equivalence relation on $A$.
+  2. If $\mathcal{K}$ is closed under enclosing every operation $f \in \mathcal{O}$ ($\forall K \in \mathcal{K},\ \forall f \in \mathcal{O},\ \forall \vec{c},\ K[f(\vec{c}_1, \cdot, \vec{c}_2)] \in \mathcal{K}$), then $\equiv_{\mathcal{K}, d}$ is a **congruence** wrt $\mathcal{O}$ (so the quotient partial algebra $A/{\equiv_{\mathcal{K}, d}}$ is well-defined).
+  3. If in addition the empty hole $[\cdot] \in \mathcal{K}$, then $\equiv_{\mathcal{K}, d}$ is the **unique coarsest** $d$-preserving congruence on $(A, \mathcal{O})$.
+- **Proof:** (1) Immediate from equivalence of `↔` and `=`. (2) If $a \equiv_{\mathcal{K}, d} b$, fix any $K \in \mathcal{K}$ and operation slot $C[\cdot] = f(\vec{c}_1, \cdot, \vec{c}_2)$; by enclosing closure, $K'[\cdot] := K[C[\cdot]] \in \mathcal{K}$, so $K'[a]\downarrow \iff K'[b]\downarrow$ and $d(K'[a]) = d(K'[b])$, proving $C[a] \equiv_{\mathcal{K}, d} C[b]$. (3) Any $d$-preserving congruence $\sim$ preserves every finite context built from $\mathcal{O}$ by structural induction on $K$, hence ${\sim} \subseteq {\equiv_{\mathcal{K}, d}}$; $[\cdot] \in \mathcal{K}$ ensures $\equiv_{\mathcal{K}, d}$ preserves $d$. $\blacksquare$
+
+#### `T_lggr_bounds` — Exact Aggregate Pass-Count Bounds (`LGGR I §5.1`, Re-verified) [**PROVED**]
+- **Statement:** For a sample of $N$ traces with local-pass count $l = \sum L_i$, global-pass count $g = \sum E_{G, i}$, NGD count $n_-$, and PGD count $n_+$, necessarily $\max(0, l-g) \le n_- \le \min(l, N-g)$ and $|l-g| \le n_- + n_+ \le \min(l+g, 2N-l-g)$, and every endpoint is attained by a valid 4-cell contingency table $(k, n_-, n_+, N-k-n_--n_+)$.
+- **Proof:** Writing $k = \#\{L=1, E_G=1\}$: $n_- = l - k$, $n_+ = g - k$, $n_{00} = N - l - g + k$. Non-negativity of all four counts is equivalent to $\max(0, l+g-N) \le k \le \min(l, g)$. Substituting $n_- = l - k$ gives $\max(0, l-g) \le n_- \le \min(l, N-g)$, and $n_- + n_+ = l + g - 2k$ gives $|l-g| \le n_- + n_+ \le \min(l+g, 2N-l-g)$, attained by setting $k$ to its two endpoints! $\blacksquare$
+
+---
+
+### D. Countermodel Ledger
+
+| ID | Target Claim Refuted | Explicit Structure | Exact Evaluation | Refuted Implication | Scope |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **CM_cl_meet** | Raw intersection $S \cap T$ descends to $\mathcal{P}(\mathcal{C})/{\equiv_{\operatorname{Cl}}}$ | $\mathcal{H}=\{0,1\}, \mathcal{C}=\{p,q\}$, both satisfied iff $h=0$ | $[\{p\}]=[\{q\}]$, yet $\operatorname{Cl}(\{p\}\cap\{p\})=\{p,q\} \neq \emptyset = \operatorname{Cl}(\{q\}\cap\{p\})$ | Presentation $\cap \neq$ lattice meet (`T_cl_lat`) | Closure quotients |
+| **CM_max_cons** | $\operatorname{Cl}(S) = \mathcal{C} \Rightarrow \operatorname{Mod}(S) = \emptyset$ | $\mathcal{H}=\{h\}, \mathcal{C}=\{c\}, h \models c, S = \emptyset$ | $\operatorname{Cl}(\emptyset) = \mathcal{C}$ yet $\operatorname{Mod}(\emptyset) = \{h\} \neq \emptyset$ | Maximal closure $\not\Rightarrow$ inconsistency (`T_cl_inc`) | Consistent maximal languages |
+| **CM_basis_R** | Min-cardinality and min-cost generating bases intersect | $\mathcal{H}=\{0,1\}^2$, $a:(x=0\land y=0)$ (`w=10`), $b:(x=0)$ (`w=1`), $c:(y=0)$ (`w=1`) | Min-card `{a}` (size 1, cost 10) vs min-cost `{b,c}` (size 2, cost 2) | Cardinality $\neq$ cost optimum | Generating bases |
+| **CM_pcomp1/2** | $D_f \cap D_g \neq \emptyset$ is necessary or sufficient for $g \circ f$ | (1) $f:\{0\}\mapsto 1, g:\{1\}\mapsto 2$; (2) $f:\{0\}\mapsto 1, g:\{0\}\mapsto 2$ | (1) $D_f\cap D_g=\emptyset$ yet $(g\circ f)(0)=2$; (2) $D_f\cap D_g=\{0\}$ yet $D_{g\circ f}=\emptyset$ | Domain overlap $\neq$ sequential composability (`T_part_comp`) | Partial warrant composition |
+| **CM_rw_rep** | `010 → 01` preserves `#_{01}` on strings without `0101` | $w = 01001$ (no `0101`!) under repeated `010 → 01` | $01001 \to 0101 \to 011$: `#_{01}` drops from `2` to `1`! | Isolated/single-step $\neq$ repeated contextual preservation | Rewriting (`T_ctx`) |
+| **CM_def** | Unique expansion $\Rightarrow$ explicit definability in base language $L$ | $x \in \{0,1\}$, $L =$ monotone Boolean ops (`∧, ∨, 0, 1`, no `¬`); $T'$ adds $z$ with $(x\land z = 0) \land (x\lor z = 1)$ | Every $x$ has unique expansion $z = \neg x$, yet NO monotone $f \in L$ satisfies $f(0)=1 > 0=f(1)$! | Unique expansion $\not\Rightarrow$ explicit definability without interpolation | Expressively weak $L$ |
+| **CM_exp_elim** | Eliminating conservative definitions preserves representation/proof size | Base $L$ = binary concat `c` & leaf `0`; $L'$ adds $d_0=0, d_{k+1}=c(d_k, d_k)$ ($k < n$) | Size in $L'$ is $O(n)$; unfolded $d_n$ in pure $L$ has $2^n$ leaves ($2^{n+1}-1$ nodes) — exact $\Omega(2^n)$ blowup! | Conservativity $\not\Rightarrow$ polynomial elimination size | Definition elimination |
+| **CM_cc_not_mc** | Consequence conservativity $\Rightarrow$ model conservativity | $\operatorname{Mod}(T)=\{M_1, M_2\}$, $L=\{p\}$ with $M_1, M_2 \models p$; $T'$ restricts to $\{M_1\}$ | $T'\models\varphi \iff T\models\varphi$ for all $\varphi\in L$, yet $r(\operatorname{Mod}(T'))=\{M_1\} \subsetneq \operatorname{Mod}(T)$! | Consequence conservativity $\not\Rightarrow$ model conservativity (`T_mc_cc`) | Expressively weak $L$ |
+| **CM_rw_term** | Adding equational-theory consequence preserves termination / normal forms | $R = \{a \to b\}$ (terminating, confluent); $R' = \{a \to b, b \to a\}$ | Same equational theory `a = b`, yet $a \to b \to a \to \dots$ diverges and has zero normal forms! | Equational conservativity $\not\Rightarrow$ termination/NF preservation | Rewrite completion |
+| **CM_joint_nc** | Two individually conservative extensions are jointly conservative | $T_0$: free $x \in \{0,1\}$; $T_1$: adds $z = x$; $T_2$: adds $z = \neg x$ (same symbol $z$!) | $T_1$ and $T_2$ are each uniquely model-conservative (`E_1=E_2=1`), yet $T_1 \cup T_2$ is inconsistent ($\operatorname{Mod}=\emptyset$, `E_g=0`!) | Local conservativity $\not\Rightarrow$ joint conservativity without disjointness | Joint extensions / LGGR |
+| **CM_lang_min** | Every protected demand has a unique least sufficient sublanguage | Boolean functions on $\{x, y\}$; $L_1 = \{\neg, \land\}$ vs $L_2 = \{\neg, \lor\}$ | Both are inclusion-minimal & expressively complete, yet incomparable (`L_1 ∩ L_2 = {¬}` insufficient!) | Existence of a least sufficient language | Language selection (Inv. J) |
+| **CM_lggr_cancel** | Zero signed residual (`R_E = 0` or `LPR = GPR`) $\Rightarrow$ pointwise factorization (`G3`) | `LGGR I §5.1`: $N=100, l=g=80$, contingency $(60, 20, 20, 0)$ | `LPR = GPR = 0.8`, signed defect `0`, yet `20 NGD + 20 PGD = 40` pointwise failures! | Aggregate equality $\not\Rightarrow$ pointwise factorization | Dashboard/kernel composition |
+| **CM_lggr_prod** | Nonzero defect $\Delta_E = -1 \Rightarrow$ report-fiber obstruction | `LGGR I §8.1`: $X=\{\alpha\}, E_1(\alpha)=E_2(\alpha)=1, E_G(\alpha)=0$ | $\Delta_E(\alpha) = -1$, yet constant decoder $d(r)=0$ recovers $E_G$ with zero fiber collision! | Product failure $\not\Rightarrow$ carrier obstruction | Evaluator factorization vs. report sufficiency |
+| **CM_lggr_prov** | Observed $\Delta_E = 0$ on all traces $\Rightarrow$ independent local validators | `LGGR II §2.3`: Model A ($E_1=E_G, E_2=1$) vs Model B ($E_1=a, E_2=b, E_G=a\land b$) | Identical zero-defect sample tables, totally different provenance! | Zero defect $\not\Rightarrow$ evaluator independence | Provenance & leakage |
+
+---
+
+### E. Conservativity Matrix (Investigations A–I)
+
+| Extension Class | Orig. Models (`r(Mod')=Mod`) | Orig. Conseq. (`T'⊨φ ⇔ T⊨φ`) | Orig. Proofs (`T'⊢φ ⇔ T⊢φ`) | Prot. Answers | Neg. Certs | Witness Reconst. | Context Behavior | Avail. Ops | Termination | Verif. / Exec. Cost | Emp. Appl. | Exact Supporting Witness |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **1. Free auxiliary variable** (`z` free) | **YES** | **YES** | **YES** | **YES** | **YES** | Non-unique | Preserved | Unchanged | Unchanged | May grow | Needs domain check | Section `e(M) = (M, z_0)` |
+| **2. Explicit definition** (`z := t`) | **YES** (unique!) | **YES** | **YES** | **YES** | **YES** | **Unique** | Preserved | Adds `z` | Unchanged | **Can shrink exponentially** (`CM_exp_elim`) | Same as $T$ | Unique `e` + unfolding `E` |
+| **3. Implicit unique expansion** (`CM_def`) | **YES** (unique!) | **YES** | If $E$ exists | **YES** | **YES** | Unique semantically | Preserved | May lack explicit `L`-term | Unchanged | Unbounded | Same as $T$ | Unique section `e` |
+| **4. Model-conservative (`r ∘ e = id`)** | **YES** | **YES** (`T_mc_cc`) | If complete | **YES** | **YES** | Via `e` (not unique) | Needs `T_ctx` | Needs `T16` | Not auto | Not preserved | External | Pair `(r, e)` (`T_exp_red`) |
+| **5. Consequence-conservative only** | **NO** (`CM_cc_not_mc`) | **YES** | If sound/comp. | Only $L$-expressible | Only $L$-expressible | **NO** | Only $L$-contexts | **NO** | **NO** | **NO** | External | Old-language satisfaction check |
+| **6. Proof-theoretic (`E, I`)** | **NO** (needs comp.) | Soundness only | **YES** (`T_proof_elim`) | Provable only | Provable only | Via `E` (may blow up!) | Provable contexts | **NO** | **NO** | `E` can blow up $\Omega(2^n)$ | External | Proof maps `(E, I)` |
+| **7. Derived rewrite rule** (`l =_R r`) | **YES** (equational) | **YES** (`=`) | **YES** (`=`) | Only `=`-inv. | `=`-inv. | Needs replay | Needs `T_ctx` (`CM_rw_rep`) | Changes steps | **NO!** (`CM_rw_term`) | **NO** | N/A | Equational derivation + `T_ctx` |
+| **8. Disjoint joint extension (`T_1 ∪ T_2`)** | **YES** (`T_joint_disj`) | **YES** | Via `E_1 ∘ E_2` | **YES** | **YES** | Fibered `(e_1, e_2)` | If both ctx-safe | Combined | Not auto | Additive | Needs overlap `Dom_1 ∩ Dom_2` | Disjoint $\Sigma_1 \cap \Sigma_2 = \emptyset$ + `(e_1, e_2)` |
+| **9. Shared-symbol union (`CM_joint_nc`)** | **NO!** (LGGR clash!) | **NO!** | **NO!** | **NO!** | **NO!** | **NO!** | **NO!** | **NO!** | N/A | N/A | **NO!** | Countermodel `CM_joint_nc` |
+| **10. Independent restriction (`c ∉ Cl(S)`)** | **NO** (strictly shrinks!) | **NO** | **NO** | Can shrink $W$ | Preserves old `∅` | **NO** | Changes | May prune | May improve | May shrink | Needs external warrant | `c ∉ Cl(S)` |
+
+---
+
+### F. Reusable Constructions
+
+| Construction | Inputs | Warrants | Transformation | Output | Preservation / Reflection | Elimination | Composition Laws | Failure Conditions | Verification / Acquisition |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **C-1. Expansion–Reduct Pair `(r, e)`** | $T, T', r, e$ | $r \circ e = \text{id}$ + satisfaction invariance | Certify $r(\operatorname{Mod}(T'))=\operatorname{Mod}(T)$ | Model-conservative extension | Both (`T_mc_cc`) | Reduct `r` | Sequential (`T_exp_red(2)`) + **Disjoint joint (`T_joint_disj`)** | Shared symbol clash (`CM_joint_nc`); non-computable `e` | Local proof of `r ∘ e = id`; discovery OPEN |
+| **C-2. Proof-Elimination Pair `(E, I)`** | Proof systems $(T, L), (T', L')$ | Sound kernel checking of `E, I` | Transform $T'$-proofs of $L$-formulas to $T$-proofs | Proof-theoretic conservativity | Both (`T_proof_elim`) | `E` eliminates $L'\setminus L$ | Sequential `E_1 ∘ E_2` (category of proof translations!) | Exponential blowup (`CM_exp_elim`); non-computable `E` | Verifiable per proof; finding `E` OPEN |
+| **C-3. Exact Partial-Map Composition** | $(D_f, f), (D_g, g)$ | Valid local maps | Set $D_{g\circ f} = D_f \cap f^{-1}(D_g)$ | Composed partial map | Exact domain & value (`T_part_comp`) | N/A | **PROVED formal category** (associative + unital) | Empirical domain invalidity; high verification cost | Executable on finite domains |
+| **C-4. Kleene Partial Contextual Quotient** | $(A, \mathcal{O}, \mathcal{K}, d)$ | Enclosing closure of $\mathcal{K}$, $[\cdot] \in \mathcal{K}$ | Quotient $A/{\equiv_{\mathcal{K}, d}}$ | Unique coarsest $d$-congruence | Preserves $d(K[\cdot])$ for all $K \in \mathcal{K}$ (`T_ctx`) | Forgets non-distinguishing syntax | Refines under $\mathcal{K}_1 \subseteq \mathcal{K}_2$ | Missing left/right context (`CM_rw_rep`); cost/termination not preserved | Checkable on finite quotients; discovery OPEN |
+| **C-5. Complete Closure Lattice (`Fix(Cl)`)** | $(\mathcal{H}, \mathcal{C}, \models)$ | Faithful $\models$ | $\bigwedge = \bigcap$, $\bigvee = \operatorname{Cl}(\bigcup)$ | Complete lattice $\cong \mathcal{P}(\mathcal{C})/{\equiv_{\operatorname{Cl}}}$ | Exact `Mod` preservation (`T_cl_lat`) | Prune to irredundant basis | Exact lattice laws (raw $\cap$ invalid: `CM_cl_meet`) | $\operatorname{Mod}(\mathcal{C}) \neq \emptyset$ breaks max-closure inconsistency (`CM_max_cons`) | Finite executable |
+| **C-6. Canonical Quantitative Normal Form (`d_b`)** | Finite $X$, $b \ge 0$ | Valid local bounds $b$ | Shortest-path closure $d_b$ & quotient $X/{\sim_0}$ | Canonical normal form `d_b` (`T_db_canon`) | Exact $\mathcal{H}_b = \mathcal{H}_{d_b}$ + exact intervals | Prune redundant edges to sparse basis | Idempotent; `d_{min(b_1, b_2)}` is join! | Signed negative cycles; infinite $X$ | Constructive $O(|X|^3)$ |
+| **C-7. LGGR Defect & Contingency Auditor** | Paired verdicts $(E_1, E_2, E_G)$ or counts $(l, g, N)$ | Packet-bounded evaluators (`E_i = e_i ∘ π_i`) + faithful `G1` | Compute `Δ_E`, `(n_-, n_+, n_0)`, or exact bounds (`T_lggr_bounds`) | Exact defect packet & signed/unsigned balance | Separates agreement (`Δ_E=0`) from passing (`E_G=1`) | `(L, E_G) ↦ Δ_E` loses info ONLY at `Δ_E = 0`! | Needs `G1`–`G4` for kernel composition | Outside-packet peeking; path double-counting; covert copying (`CM_lggr_prov`) | Executable $O(N)$ |
+
+---
+
+### G. Antibody Ledger (New Round 8 & LGGR I/II Antibodies)
+
+| ID | Invalid Inference | Counterexample | Corrected Inference | Required Premises | Scope |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **AB49** | Raw intersection $S \cap T$ respects closure equivalence | `CM_cl_meet` (`[{p}]=[{q}]`, `{p}∩{p} ≠ {q}∩{p}`) | Meet in $\mathcal{P}(\mathcal{C})/{\equiv_{\operatorname{Cl}}}$ is $[\operatorname{Cl}(S) \cap \operatorname{Cl}(T)]$ (`T_cl_lat`) | Close before intersecting | Math |
+| **AB50** | $\operatorname{Cl}(S) = \mathcal{C} \Rightarrow \operatorname{Mod}(S) = \emptyset$ | `CM_max_cons` (`H={h}, C={c}, h⊨c, S=∅`) | Valid iff $\operatorname{Mod}(\mathcal{C}) = \emptyset$ (`T_cl_inc`) | Unsatisfiable $\mathcal{C}$ (e.g. $\bot \in \mathcal{C}$) | Math, Op |
+| **AB51** | Logarithmic majority mistakes $\Rightarrow$ logarithmic individual refutations | `T_mistake_R` (1 majority mistake can eliminate $N/2$ candidates!) | Mistakes $\le \lfloor\log_2 N\rfloor + 1$; distinct eliminated candidates $\le N$ | Separate mistake rounds from eliminated count | Math, Op |
+| **AB52** | Non-empty domain overlap $D_f \cap D_g \neq \emptyset$ governs sequential composition $g \circ f$ | `CM_pcomp1` & `CM_pcomp2` | Exact sequential domain is $D_{g \circ f} = D_f \cap f^{-1}(D_g)$ (`T_part_comp`) | Inverse-image pullback | Math, Op, Emp |
+| **AB53** | Isolated output equality $d(l) = d(r)$ licenses contextual rewriting | `CM_rw_rep` (`010 → 01` breaks `01001 → 0101 → 011`) | Contextual rewriting requires enclosing-closed congruence $\equiv_{\mathcal{K}, d}$ (`T_ctx`) | Two-sided / enclosing context closure | Math, Op |
+| **AB54** | Unique expansion $\Rightarrow$ explicit definability in base language | `CM_def` (monotone Boolean `L`, unique $z = \neg x$) | Requires expressive completeness / Beth interpolation in $L$ | Full FO interpolation | Math |
+| **AB55** | Consequence conservativity $\Rightarrow$ model conservativity | `CM_cc_not_mc` (2 models sharing all $L$-formulas) | Requires $L$ to separate every pair of models in $\operatorname{Mod}(T)$ (`T_mc_cc`) | Expressive separation | Math |
+| **AB56** | Two individually conservative extensions are jointly conservative | `CM_joint_nc` (`z = x` and `z = ¬x` clash!) | Joint conservativity requires disjoint new symbols $\Sigma_1 \cap \Sigma_2 = \emptyset$ (`T_joint_disj`) | Namespace / boundary hygiene | Math, Op |
+| **AB57** | Adding an equational-theory consequence preserves rewrite termination | `CM_rw_term` (`a → b` + `b → a` loops!) | Equational conservativity does NOT preserve termination, normal forms, or cost | Separate equational from operational rules | Math, Op |
+| **AB58** | Zero signed residual (`LPR = GPR` or `R_E = 0`) $\Rightarrow$ pointwise factorization (`G3`) | `CM_lggr_cancel` ($N=100, l=g=80$, 40 defects!) | Requires unsigned defect `EGD = 0` or pointwise verification (`T_lggr_bounds`) | Pointwise / unsigned records | Math, Op, Emp |
+| **AB59** | Nonzero defect $\Delta_E = -1 \Rightarrow$ carrier-fiber obstruction | `CM_lggr_prod` (1-element carrier, $d(r)=0$ works!) | $\Delta_E \neq 0$ refutes the product decoder; carrier obstruction requires a colliding pair (`LGGR II Thm 3`) | Separate decoder failure from carrier collision | Math, Op |
+| **AB60** | Zero defect $\Delta_E = 0$ on all traces $\Rightarrow$ passing outcome or independent checks | `LGGR I §8.2` `(0,0)` & `CM_lggr_prov` (`E_1 = E_G`) | `Δ_E = 0` is agreement only (not `E_G = 1`), and verdict tables do not reveal provenance or packet-boundedness! | Retain absolute verdict + boundary audit | Op, Emp |
+
+---
+
+### H. Language-Elimination Audit
+
+*(Auditing every major introduced symbol/auxiliary structure in Investigations A–L and `K`!)*
+
+| Introduced Structure | (1) Eliminable? | (2) Preserves Orig. Oblig.? | (3) Preserves Witnesses? | (4) Comp. Available? | (5) Size Impact on Elim. | (6) Uniquely Reconstructible? | (7) Indep. Restriction? | (8) Retention Justified? |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Free auxiliary var `z`** | Yes (projection `r`) | Yes | No (drops `z`-choices) | Yes (drop col) | Shrinks or equal | No (multiple) | No | Only for future expansion |
+| **Explicit definition `z := t`** (`CM_exp_elim`) | Yes (unfolding `E`) | Yes (exact!) | Yes (modulo unfolding) | Yes (recursive subst.) | **Can blow up $\Omega(2^n)$!** | **Yes** | No | Yes, for proof/term compression! |
+| **Equivalence classes `X/~_R`** (`T_orbR`) | Yes (reduct to `R`) | Yes | Yes (up to rep choice) | Yes ($O(|X|+|R|)$) | Can grow or shrink | **Yes** (canonical partition) | No | Yes, for $O(1)$ invariance lookup |
+| **Closed pseudometric `d_b`** (`T_db_canon`) | Yes (reduct to sparse `b`) | Yes ($\mathcal{H}_b = \mathcal{H}_{d_b}$) | Yes (`T_db(4)`) | Yes ($O(|X|^3)$) | Sparse `b` $O(|X|)$ vs `d_b` $\Theta(|X|^2)$ | **Yes** (canonical!) | No | Yes, for $O(n)$ sharp intervals! |
+| **Closed constraint set `Cl(S)`** (`T_cl_lat`) | Yes (reduct to basis `S`) | Yes (`Mod` identical) | Yes | Finite only | Basis smaller, `Cl(S)` larger | **Yes** (canonical!) | No | Yes, for fast consequence lookup |
+| **LGGR defect packet `Δ_E`** (`LGGR I §8.2`) | Partial (only from `(L, E_G)`) | Only agreement, NOT passing | Only on `Δ_E ≠ 0`! | Yes ($O(1)$) | 3 values vs 4 pairs | **Only on `Δ_E ≠ 0`!** | No | Never alone — pair with `L` or `E_G`! |
+| **Existential witness `z` in `R ⊆ X×Z`** | Yes (`P = π_X(R)`) | Preserves `∃z` only | **NO!** (drops `z`) | Projection easy; section hard | Can blow up DNF/constraints | Only if $R$ functional | No | Yes, when witness/provenance protected! |
+
+*(Ontological note for Investigation K: Constructing `~_R`, `d_b`, or `Cl(S)` as unique conservative expansions `e(M)` with reduct `r` is a **formal mathematical construction inside $\mathcal{L}$**; whether an equivalence class or pseudometric "creates a new object" versus "exposes an existing relation" depends strictly on one's ontological convention and is **not** settled by the formal expansion theorem!)*
+
+---
+
+### I. Cross-Domain Findings (Investigation L — All 7 Cases)
+
+1. **Case 1 — Baking:** Introducing derived ratio `hydration = water / flour` is an **explicit definition** (unique expansion, conservative over mass constraints); introducing free auxiliary `pan_color` is free auxiliary structure; asserting `hydration = 0.65` or `oven_uniform` is an **independent empirical restriction** requiring physical baking calibration!
+2. **Case 2 — Chemistry:** Introducing reaction-extent variables $\xi_j$ in stoichiometry $\Delta \mathbf{n} = S \boldsymbol{\xi}$ is a **conservative auxiliary parameterization** of $\operatorname{im}(S)$ (eliminating $\boldsymbol{\xi}$ recovers the exact conservation subspace $\ker(S^T)$, though losing which reaction pathway produced $\Delta \mathbf{n}$ when $\ker(S) \neq \{0\}$!). Imposing non-negativity $\xi_j \ge 0$ (irreversibility) is an **independent restriction**!
+3. **Case 3 — Oncology (Strictly Abstract Model — Zero Clinical Recommendations):** Introducing a latent biomarker variable $z$ that reproduces every observed readout distribution $P(O) = \sum_z P(O, z)$ is **observationally conservative** (`r(Mod(T')) = Mod(T)` on observable space $O$), yet can admit multiple observationally indistinguishable latent expansions (`z` non-unique!), separating *observable conservativity* from *explanatory adequacy* and showing why discriminatory intervention/evidence is needed.
+4. **Case 4 — Mathematical Proof:** Adding explicit definition `d_k := c(d_{k-1}, d_{k-1})` is conservative with explicit unfolding `E` (`CM_exp_elim`, proving exponential proof/term compression!); adding an unproved axiom involving `d_k` (e.g. `d_1 = 0`) immediately breaks conservativity unless proved in base $T$!
+5. **Case 5 — Experimental Comparisons (`T_db_canon`):** Generating `d_b` from local comparison bounds `b` preserves $\mathcal{H}_b$ identically (conservative!); asserting additionally that `d_b` is a *strict Euclidean metric* (forcing $d_b(x, y) = 0 \Rightarrow x = y$ or Cayley–Menger flatness!) introduces **independent geometric restrictions** not warranted by `b` alone!
+6. **Case 6 — Finite Probability Tables (`P_t`, `T11c`):** Expressing $P_t$ via an explicit joint distribution $\lambda_t$ ($t \le 1/2$) is a conservative auxiliary expansion whose marginal reduct $r(\lambda_t) = P_t$ is exact (yet non-unique in general!). For $t > 1/2$, NO non-negative expansion exists (`dist = (t - 1/2)/2`); enlarging to signed quasi-probabilities or no-signalling models changes the model class without altering the observable table $P_t$ or implying any physical ontology!
+7. **Case 7 — Computational Representation:** Introducing a derived normal-form macro/IR symbol is semantically conservative (`T_exp_red`), yet can fail contextual conservativity (`CM_rw_rep`), operational termination (`CM_rw_term`), or resource conservativity (`CM_exp_elim` in reverse / `CM_sim_cost`), proving that **semantic, contextual, operational, proof, and resource conservativity are five distinct checks**!
+
+#### What Genuinely Survives All Seven Domains (and LGGR I & II)
+Only **three formal structures** survived all seven domains without collapsing their distinct empirical/verification mechanisms:
+1. **Explicit Expansion/Reduct & Proof-Elimination Conservativity (`T_exp_red`, `T_proof_elim`):** Across all seven domains, introducing auxiliary structure without smuggling hidden restrictions can be certified formally via a reduct + expansion or proof-elimination witness — without enumerating all models!
+2. **Conservativity $\neq$ Uniqueness, Efficiency, or Operational Safety (`CM_def`, `CM_exp_elim`, `CM_rw_term`, `CM_joint_nc`):** Across all seven domains, a formally conservative extension can have non-unique expansions, blow up exponentially upon elimination, break termination, or clash globally when combined with a second locally conservative extension sharing a boundary symbol!
+3. **Boundary-Faithfulness Gap (`K23`, LGGR I & II):** Across all seven domains, formal preservation and zero-defect agreement tables cannot by themselves certify that an actual system obeys its declared interface boundary (no outside-packet peeking, no double-counted enumeration, no covert copying, and compatible empirical warrant domains).
+
+---
+
+### J. Earliest Unresolved Boundary
+
+Re-evaluating the full chain from Investigation 000 through Investigation 008 alongside **LGGR I & II** reveals that **`K22` (formal conservativity without model enumeration) is now substantially resolved** via `(r, e)` (`T_exp_red`), `(E, I)` (`T_proof_elim`), and disjoint gluing (`T_joint_disj`).
+
+The **earliest genuinely unresolved boundary** now sits sharply at **`K23` — Interface-Boundary Faithfulness & Witness Acquisition**:
+- Every single formal theorem we now possess — `T_exp_red` (reduct/expansion), `T_joint_disj` (disjoint symbol gluing), `T_ctx` (enclosing context closure), `T15R` (`Cat_FP`/`Cat_BP`), `LGGR I Theorem 1` (`G1`–`G4` + packet-boundedness $E_i = e_i \circ \pi_i$), and `LGGR II Theorem 3` (carrier-class obstruction + non-copying provenance + $G_{\text{rep}} \land G_{\text{auth}} \land G_{\text{time}}$) — **works cleanly ONLY AFTER the interface boundary is faithfully obeyed**!
+- Yet **four exact counterexamples** prove that **black-box observation / finite verdict tables CANNOT certify interface-boundary faithfulness**:
+  1. `LGGR I §8`: an `outside_packet_product` leaking raw bits outside $\pi_1, \pi_2$ violates carrier-local invariance;
+  2. `LGGR I §3`: a generated path list enumerating `(("go"), ("left","stop"))` and `(("go","left"), ("stop"))` violates `G1` by double-counting while passing syntactic list-sum checks;
+  3. `LGGR II §2.3` (`CM_lggr_prov`): covert copying ($E_1 = E_G, E_2 = 1$) produces the **exact same** zero-defect verdict table as genuinely independent checks ($E_1 = a, E_2 = b, E_G = a \land b$);
+  4. `CM_joint_nc`: two locally conservative extensions sharing an uncoordinated boundary symbol $z$ clash globally (`Local Green, Global Red`)!
+
+Without a minimal non-circular account of **how an investigator can establish or test interface-boundary faithfulness** (isolation, non-duplication, non-copying independence, and symbol/domain disjointness) — rather than merely stipulating it as an unchecked governance flag — every downstream preservation, composition, and learning theorem remains conditionally ungrounded in real operational systems.
+
+---
+
+### K. Next Investigation
+
+**Given that formal conservativity (`r ∘ e = id`, proof elimination `E`) and compositional gluing (`G1`–`G4`, carrier factorization, disjoint extension union) are guaranteed only once a system actually obeys its declared interface boundary — and that black-box agreement tables cannot distinguish faithful boundary isolation from outside-packet leakage, path double-counting, covert validator copying, or shared-symbol collision — what minimal structural or interventional evidence warrants certifying (or refuting) that a running system respects its declared interface boundaries?**
+
+---
+
+## Response and Next Prompt 7
+
+# Foundational Investigation 008 — Review and Prompt 009
+
+Introducing LGGR I and II at this stage is appropriate. We now have eight rounds of independently developed mathematical results against which the existing research can be tested.
+
+I recommend maintaining two distinct directions of investigation as you introduce the remaining papers:
+
+- **Bottom-up:** Continue developing the foundational calculus from explicit commitments, counterexamples and elimination procedures.
+- **Top-down:** Decompose the existing papers into mathematical constructions, theorems, assumptions, operational requirements and unresolved obstructions.
+
+Neither direction should automatically have authority over the other. Where they disagree, the disagreement becomes an investigative target.
+
+The papers should be treated as **candidate mathematical knowledge, not foundational axioms**.
+
+---
+
+# 1. What LGGR I and II contributed
+
+Gemini identified several genuine connections between the earlier investigations and the LGGR papers. 
+
+| Construction | Previously developed foundation | LGGR contribution |
+|---|---|---|
+| Carrier collision | Observation-fiber obstruction | Explicit evaluator obstruction |
+| Quotient information loss | Demand-relative elimination | Defect packet loses absolute verdicts |
+| Aggregate cancellation | Representation insufficiency | Signed residual conceals disagreement |
+| Joint compatibility | Pairwise versus global adequacy | Local evaluator gluing |
+| Conservative extension | Expansion and reduct | Locally conservative extensions can clash |
+| Operational preservation | Contextual equivalence | Packet-bounded evaluation |
+| Witness provenance | Diagnostic underdetermination | Agreement cannot establish independent validation |
+| Warrant transport | Applicability domains | Representation, authority and temporal prerequisites |
+| Prospective knowledge | Transferability | Separation of post-hoc accounting from prediction |
+
+The important development is that we are no longer merely collecting counterexamples.
+
+We are beginning to identify **distinct mechanisms by which an investigative system loses the ability to know something**.
+
+LGGR I establishes exact arithmetic and representational losses, while LGGR II distinguishes evaluator factorization, carrier sufficiency and externally supplied governance prerequisites. Neither paper claims that the finite arithmetic itself establishes empirical adequacy.  
+
+---
+
+# 2. Review of Gemini's response
+
+## 2.1 Verdict
+
+| Result | Verdict |
+|---|---|
+| T_db_canon | **ACCEPTED** |
+| T_cl_lat | **ACCEPTED** |
+| T_cl_inc | **ACCEPTED** |
+| T_mistake_R | **ACCEPTED** |
+| T_part_comp | **ACCEPTED** |
+| T_exp_red | **ACCEPTED — SCOPED** |
+| T_joint_disj | **INCORRECT BICONDITIONAL** |
+| T_proof_elim | **ACCEPTED — SIZE CLAIM SCOPED** |
+| T_mc_cc | **ACCEPTED — CONVERSE CONDITION INCOMPLETE** |
+| T_ctx | **REQUIRES ADDITIONAL CONDITIONS** |
+| T_lggr_bounds | **ACCEPTED** |
+| CM_lggr_prod | **ACCEPTED** |
+| CM_lggr_prov | **VALID CORE — OVERSTATED** |
+| K22 | **PARTIALLY RESOLVED** |
+| K23 | **OPEN — MUST BE DECOMPOSED** |
+
+Gemini accepted all seven corrections from Investigation 007. Its integration of the two LGGR papers is substantially useful, but it has introduced several new overclaims. 
+
+---
+
+## 2.2 Disjoint symbols are sufficient, not necessary
+
+Gemini claims that individually conservative extensions compose jointly **if and only if** their newly introduced symbols are disjoint. 
+
+This is false.
+
+Consider the base theory:
+
+\[
+T_0:\quad x\in\{0,1\}.
+\]
+
+Two extensions introduce the same symbol:
+
+\[
+T_1:\quad z=x,
+\]
+
+\[
+T_2:\quad z=x.
+\]
+
+Their new symbol sets overlap completely.
+
+Nevertheless:
+
+\[
+T_1\cup T_2
+\]
+
+is conservative over \(T_0\).
+
+Symbol disjointness is one sufficient mechanism for joint compatibility. It is not the underlying necessary condition.
+
+### The stronger theorem — Fiberwise joint expansion
+
+Let \(M\) be an original model.
+
+Let:
+
+\[
+F_i(M)
+=
+\{N_i:r_i(N_i)=M\}
+\]
+
+be the expansion fiber of extension \(i\).
+
+Suppose the extensions share an interface \(B\), with restriction maps:
+
+\[
+s_i:F_i(M)\to B.
+\]
+
+Define the joint expansion fiber:
+
+\[
+F_{12}(M)
+=
+\left\{
+(N_1,N_2):
+s_1(N_1)=s_2(N_2)
+\right\}.
+\]
+
+Under the premise that compatible expansions correspond exactly to models of the combined extension:
+
+\[
+\boxed{
+T_1\cup T_2
+\text{ is model-conservative over }T_0
+\iff
+\forall M,\ F_{12}(M)\neq\varnothing.
+}
+\]
+
+Equivalently:
+
+\[
+\boxed{
+\forall M,\quad
+s_1(F_1(M))\cap s_2(F_2(M))
+\neq\varnothing.
+}
+\]
+
+**PROVED — conditional on the supplied gluing correspondence.**
+
+This is more fundamental than namespace disjointness.
+
+It also directly reconnects conservative extension to our earlier acceptable-answer intersection calculus.
+
+### Local Green, Global Red
+
+Individual conservativity gives:
+
+\[
+F_1(M)\neq\varnothing,
+\qquad
+F_2(M)\neq\varnothing.
+\]
+
+It does not give:
+
+\[
+F_{12}(M)\neq\varnothing.
+\]
+
+The obstruction is compatibility, not merely the existence of local expansions.
+
+---
+
+## 2.3 Consequence conservativity requires stronger separation
+
+Gemini claims that pairwise expressive separation of models is sufficient to derive model conservativity from consequence conservativity.
+
+That is not true for arbitrary constraint languages.
+
+### Countermodel
+
+Let:
+
+\[
+\mathcal H=\{a,b,c\},
+\]
+
+and let the language contain two constraints:
+
+\[
+\mathcal C=\{p,q\}.
+\]
+
+Define satisfaction by:
+
+| Model | \(p\) | \(q\) |
+|---|---:|---:|
+| \(a\) | 1 | 0 |
+| \(b\) | 0 | 1 |
+| \(c\) | 1 | 1 |
+
+Every pair of models is distinguishable.
+
+Now eliminate \(c\), retaining:
+
+\[
+\mathcal H'=\{a,b\}.
+\]
+
+The universally satisfied constraints before elimination are:
+
+\[
+\operatorname{Th}(\mathcal H)=\varnothing.
+\]
+
+After elimination:
+
+\[
+\operatorname{Th}(\mathcal H')=\varnothing.
+\]
+
+Therefore:
+
+\[
+\operatorname{Th}(\mathcal H)
+=
+\operatorname{Th}(\mathcal H'),
+\]
+
+despite:
+
+\[
+\mathcal H'\subsetneq\mathcal H.
+\]
+
+### Correct condition
+
+To detect every proper restriction of an interpretation family, the protected language must separate a model from an entire retained family, not merely separate individual pairs.
+
+For every nonempty proper subset \(A\subsetneq\mathcal H\), there must exist a constraint \(c\) such that:
+
+\[
+\forall h\in A,\quad h\models c,
+\]
+
+but:
+
+\[
+\exists h\in\mathcal H\setminus A,\quad h\not\models c.
+\]
+
+The empty retained family must also be handled explicitly.
+
+**Pairwise distinguishability is not collective distinguishability.**
+
+This is another exact LGGR-type separation.
+
+---
+
+## 2.4 Provenance non-identifiability needs a stronger example
+
+LGGR II correctly states that observed product agreement does not establish whether one evaluator was copied from another. paper(20261228-193105).md
+
+Gemini strengthens this into the claim that the two examples produce exactly identical complete verdict tables.
+
+They do not necessarily do so.
+
+For example, at \(a=0,b=0\):
+
+| Model | \(E_1\) | \(E_2\) | \(E_G\) | \(\Delta_E\) |
+|---|---:|---:|---:|---:|
+| Copying model | 0 | 1 | 0 | 0 |
+| Separate checks | 0 | 0 | 0 | 0 |
+
+The defect agrees, but the full verdict vectors differ.
+
+We should construct a stronger provenance impossibility theorem.
+
+### Two observationally identical implementations
+
+Let:
+
+\[
+X=\{0,1\}.
+\]
+
+Implementation A independently computes:
+
+\[
+E_1(x)=x,\qquad E_G(x)=x,
+\]
+
+and:
+
+\[
+E_2(x)=1.
+\]
+
+Implementation B computes \(E_G(x)=x\), then assigns:
+
+\[
+E_1(x):=E_G(x),
+\qquad
+E_2(x)=1.
+\]
+
+Both produce the complete table:
+
+| \(x\) | \(E_1\) | \(E_2\) | \(E_G\) | \(\Delta_E\) |
+|---|---:|---:|---:|---:|
+| 0 | 0 | 1 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 0 |
+
+Yet their computation-dependency structures differ.
+
+No classifier receiving only this table can distinguish the implementations.
+
+This establishes the stronger result:
+
+\[
+\boxed{
+\text{Extensional equality}
+\not\Rightarrow
+\text{Equality of computational provenance}.
+}
+\]
+
+Even exhaustive observation of the supplied finite input-output function cannot recover every property of its implementation.
+
+That is significant for our eventual code investigations.
+
+---
+
+## 2.5 Boundary faithfulness must be decomposed
+
+Gemini introduces K23 as a combined commitment covering packet-boundedness, faithful enumeration, independent evaluators, namespace hygiene and governance alignment. Pasted text(20261228-193013).txt
+
+These are not one mathematical property.
+
+| Boundary property | Mathematical question |
+|---|---|
+| Carrier sufficiency | Does a decoder exist? |
+| Extensional packet-boundedness | Is output constant on carrier fibers? |
+| Operational isolation | Does execution access anything outside the carrier? |
+| Enumeration faithfulness | Does each admitted occurrence appear with its intended multiplicity? |
+| Provenance | Which computations and records produced the result? |
+| Validator independence | What precise dependency restriction is satisfied? |
+| Joint compatibility | Do local witnesses admit a common extension? |
+| Temporal alignment | Do records concern compatible evaluation intervals? |
+| Authority | Is a proposed action permitted under a supplied authorization rule? |
+| Empirical adequacy | Does the formal representation describe the target phenomenon? |
+
+These properties require different witnesses.
+
+For example, a program can access an external variable and then cancel its effect:
+
+\[
+f(p,s)=p+s-s=p.
+\]
+
+Its output is packet-bounded with respect to \(p\).
+
+Its execution nevertheless reads \(s\).
+
+Consequently:
+
+\[
+\boxed{
+\text{Extensional packet-boundedness}
+\not\Rightarrow
+\text{Operational isolation}.
+}
+\]
+
+Conversely, operational isolation implies packet-bounded output only under additional conditions, including an appropriate account of initial state, nondeterminism and available inputs.
+
+We should not introduce K23 as a new indivisible primitive.
+
+We should investigate whether its components can be derived, witnessed or eliminated separately.
+
+---
+
+## 2.6 Partial contextual equivalence requires definedness preservation
+
+Gemini invokes Kleene equality to handle partial contexts.
+
+That is a useful starting point, but we need to distinguish undefined expressions from undefined observations.
+
+Consider a partial operation \(f\) on:
+
+\[
+A=\{a,b,c\},
+\]
+
+where:
+
+\[
+f(a)=c,
+\]
+
+and \(f(b)\) is undefined.
+
+Suppose the demand \(d\) is itself undefined at \(c\).
+
+Then:
+
+\[
+d(f(a))
+\]
+
+and:
+
+\[
+d(f(b))
+\]
+
+are both undefined.
+
+A contextual equivalence that observes only the final demand cannot distinguish them.
+
+Nevertheless, the operation \(f\) is defined on \(a\) and not on \(b\).
+
+Thus the quotient operation may fail to be well-defined.
+
+### Required distinction
+
+For a strong congruence on a partial algebra, equivalent inputs must preserve:
+
+\[
+\operatorname{Defined}(f(a))
+\iff
+\operatorname{Defined}(f(b)),
+\]
+
+and, when defined:
+
+\[
+f(a)\sim f(b).
+\]
+
+Preserving the definedness of the final observation is not necessarily sufficient.
+
+This becomes important when we introduce actual computational languages, where failure, divergence, refusal and undefinedness must remain distinguishable.
+
+---
+
+# 3. A new exact construction from LGGR I
+
+## Aggregate residual observability
+
+LGGR I demonstrates that a signed weighted residual can vanish despite pointwise disagreement. paper(20261228-193053).md
+
+We can generalize this into a finite reconstruction problem.
+
+Let:
+
+\[
+\delta\in\{-1,0,1\}^N
+\]
+
+be an unknown defect vector.
+
+Suppose an actor observes \(m\) weighted aggregate residuals:
+
+\[
+r_j=\sum_{i=1}^N W_{ji}\delta_i.
+\]
+
+Equivalently:
+
+\[
+r=W\delta.
+\]
+
+The question is no longer merely whether cancellation occurs.
+
+It is whether the available aggregate measurements distinguish the defect patterns relevant to a demand.
+
+### Theorem — Exact defect reconstruction
+
+Let:
+
+\[
+D\subseteq\{-1,0,1\}^N
+\]
+
+be the supplied admissible defect family.
+
+Then every defect vector is uniquely reconstructible from \(W\delta\) if and only if:
+
+\[
+\boxed{
+\ker W\cap(D-D)=\{0\}.
+}
+\]
+
+**Proof.**
+
+Two admissible defects produce identical residual measurements precisely when:
+
+\[
+W\delta=W\delta'.
+\]
+
+Equivalently:
+
+\[
+W(\delta-\delta')=0.
+\]
+
+Thus reconstruction fails precisely when a nonzero difference of two admissible defects lies in the kernel.
+
+**PROVED.**
+
+### Demand-relative reconstruction
+
+Let:
+
+\[
+q:D\to Y
+\]
+
+be a protected demand concerning the defect.
+
+Exact reconstruction of \(\delta\) is unnecessary if the actor only needs \(q(\delta)\).
+
+The exact condition becomes:
+
+\[
+\boxed{
+W\delta=W\delta'
+\Rightarrow
+q(\delta)=q(\delta').
+}
+\]
+
+Examples of possible demands include:
+
+- Whether any negative defect exists.
+- The number of negative defects.
+- Whether the entire defect vector vanishes.
+- The location of every disagreement.
+- The signed balance.
+- The unsigned defect count.
+
+Different demands require different measurement families.
+
+### Exact finite example
+
+Take:
+
+\[
+\delta=(1,-1).
+\]
+
+The aggregate:
+
+\[
+W_1=(1,1)
+\]
+
+gives:
+
+\[
+W_1\delta=0.
+\]
+
+Introduce a second comparison:
+
+\[
+W_2=(1,2).
+\]
+
+Then:
+
+\[
+W_2\delta=-1.
+\]
+
+The combined measurement matrix is:
+
+\[
+W=
+\begin{pmatrix}
+1&1\\
+1&2
+\end{pmatrix}.
+\]
+
+Since:
+
+\[
+\det W=1,
+\]
+
+the entire defect vector is reconstructible.
+
+The obstruction was not the existence of aggregation itself. It was the insufficiency of the supplied aggregate comparisons.
+
+### A stronger finite result
+
+Full real-linear rank is sufficient for reconstructing every real vector.
+
+It is not necessary for reconstructing a finite ternary defect family.
+
+For example:
+
+\[
+W=(1,3,9,\ldots,3^{N-1})
+\]
+
+is injective on:
+
+\[
+\{-1,0,1\}^N.
+\]
+
+This follows from uniqueness of balanced ternary representation.
+
+One scalar can therefore retain the entire finite defect vector.
+
+However, its required precision grows with \(N\).
+
+\[
+\boxed{
+\text{Number of scalar coordinates}
+\neq
+\text{Information capacity}
+\neq
+\text{Storage cost}.
+}
+\]
+
+This construction links LGGR to representation sufficiency, separation capacity, finite information and the earlier conflict-pair coverage theorem.
+
+---
+
+# 4. How we should introduce the remaining papers
+
+I would introduce the remaining LGGR papers in pairs, then begin introducing the code papers according to their mathematical dependencies.
+
+| Investigation | Additional material | Primary objective |
+|---|---|---|
+| 009 | LGGR III and IV | Boundary faithfulness and local-to-global compatibility |
+| 010 | LGGR V and VI | Reconcile their mathematical constructions with the cumulative calculus |
+| 011 | LGGR VII and VIII | Consolidate the complete LGGR mathematical core |
+| 012 | First code-paper group | Identify operational realizations of the established constructions |
+| 013 onward | Remaining code papers | Elimination, normalization, deduplication and executable correspondence |
+
+The specific topics of III–VIII should determine the actual direction of each round. I have not yet inspected those papers in this investigation.
+
+For every introduced paper, Gemini should maintain a reconciliation ledger:
+
+| Classification | Meaning |
+|---|---|
+| IDENTICAL | Same mathematical result under renamed notation |
+| SPECIALIZATION | Paper result is a restricted instance of a foundational theorem |
+| GENERALIZATION | Paper contains a genuinely stronger result |
+| INDEPENDENT | Result does not reduce to the current calculus |
+| CONFLICT | Result contradicts a surviving claim |
+| UNPROVED | Claimed connection lacks a proof |
+| OPERATIONAL | Executable realization rather than a new theorem |
+| EMPIRICAL | Requires evidence beyond formal mathematics |
+| REDUNDANT | Eliminable without loss of protected mathematical content |
+
+This should eventually let us consolidate the research without losing genuine mathematical distinctions.
+
+---
+
+# 5. Updated cumulative ledger
+
+| ID | Result | Status |
+|---|---|---|
+| F107 | Disjoint extension symbols are sufficient but not necessary for joint conservativity | **PROVED** |
+| F108 | Joint conservativity characterized by nonempty compatible expansion fibers | **PROVED — CONDITIONAL** |
+| F109 | Individual expansion existence does not imply joint expansion existence | **PROVED** |
+| F110 | Pairwise expressive separation does not imply collective separation | **PROVED** |
+| F111 | Complete extensional verdict tables need not determine computational provenance | **PROVED** |
+| F112 | Extensional packet-boundedness does not imply operational isolation | **PROVED** |
+| F113 | Partial observation equivalence need not preserve operation definedness | **PROVED** |
+| F114 | Signed aggregate equality can conceal pointwise disagreement | **PROVED — LGGR I** |
+| F115 | Aggregate defect-count uncertainty bounds | **PROVED — LGGR I** |
+| F116 | Product-decoder failure does not imply carrier obstruction | **PROVED — LGGR I/II** |
+| F117 | Defect packet loses absolute verdicts precisely at zero defect | **PROVED — LGGR I/II** |
+| F118 | Defect reconstruction characterized by \(\ker W\cap(D-D)=\{0\}\) | **PROVED** |
+| F119 | Demand-relative aggregate reconstruction characterized by fiber invariance | **PROVED** |
+| F120 | Full linear rank is unnecessary for finite ternary reconstruction | **PROVED** |
+| F121 | Scalar dimension alone does not determine representation capacity | **PROVED** |
+| F122 | Boundary faithfulness decomposes into distinct verification obligations | **SUPPORTED — NOT EXHAUSTIVE** |
+| F123 | Acquisition of operational boundary witnesses | **OPEN** |
+| F124 | Minimal sufficient evidence for implementation provenance | **OPEN** |
+| F125 | General reconciliation of independently developed mathematical presentations | **OPEN** |
+
+---
+
+# 6. Prompt 009
+
+Send this prompt together with LGGR III and IV. Gemini should retain its access to the first two papers and the preceding investigations.
+
+# FOUNDATIONAL INVESTIGATION 009
+
+## Boundary faithfulness, joint compatibility, provenance, and the limits of observation
+
+### SYSTEM INSTRUCTIONS
+
+You are an independent mathematical interlocutor participating in a sustained foundational investigation into mathematics, representation, computation, and knowledge.
+
+The investigation now includes independently developed research papers.
+
+Treat these papers as candidate mathematical knowledge, not axioms, privileged authorities, or predetermined foundations.
+
+Your responsibilities are to:
+
+1. Continue the bottom-up foundational investigation.
+2. Decompose the supplied papers into exact mathematical claims.
+3. Reconcile their results with the independently developed calculus.
+4. Identify genuine generalizations, specializations, equivalences, contradictions, and unresolved obstructions.
+5. Eliminate redundant structure without losing protected mathematical content.
+
+Do not force the papers to agree with the developing foundations.
+
+Do not force the foundations to agree with the papers.
+
+Do not infer mathematical validity from publication, naming, implementation, or reported formal verification.
+
+Use the evidentiary classifications:
+
+- SUPPLIED
+- ASSUMED
+- DEFINED
+- DERIVED
+- PROVED
+- CHECKED
+- CONJECTURED
+- OPEN
+- WITHDRAWN
+
+Distinguish independently established results from results merely reported in a supplied paper.
+
+Do not claim to have compiled or executed code that you have not compiled or executed.
+
+Do not assume:
+
+- A completed universe of interpretations.
+- A completed universe of mathematical languages.
+- A privileged observer.
+- A privileged global evaluator.
+- A universal certifier.
+- Persistent target identity.
+- A common underlying carrier.
+- A universal notion of independence.
+- A universal notion of boundary.
+- A universal notion of authority.
+- A universally sufficient representation.
+
+Every theorem must expose its premises.
+
+Every minimality result must identify its comparison relation.
+
+Every complexity result must identify its computational model and representation.
+
+Every impossibility result must identify the exact observation and operation classes to which it applies.
+
+Prefer exact finite examples, complete proofs, countermodels, and constructive mathematical procedures.
+
+Do not produce a literature survey.
+
+Do not produce an implementation architecture.
+
+Do not manufacture closure.
+
+---
+
+# PART I — REQUIRED CORRECTIONS TO INVESTIGATION 008
+
+## Correction 1 — Disjointness is sufficient, not necessary
+
+Withdraw the claim that individually conservative extensions are jointly conservative if and only if their new symbols are disjoint.
+
+Consider:
+
+\[
+T_0:\quad x\in\{0,1\},
+\]
+
+\[
+T_1:\quad z=x,
+\]
+
+\[
+T_2:\quad z=x.
+\]
+
+Both extensions introduce the same symbol.
+
+Their union is conservative.
+
+Determine the exact role of disjointness.
+
+Distinguish:
+
+- Symbol disjointness.
+- Shared-symbol agreement.
+- Compatible interpretations.
+- Compatible expansion witnesses.
+- Joint model conservativity.
+- Joint proof conservativity.
+- Operational compatibility.
+
+Do not promote a sufficient namespace condition into a necessary mathematical condition.
+
+## Correction 2 — Fiberwise joint expansion
+
+For each original model \(M\), define:
+
+\[
+F_i(M)=\{N_i:r_i(N_i)=M\}.
+\]
+
+Let:
+
+\[
+s_i:F_i(M)\to B
+\]
+
+record the shared interface.
+
+Define:
+
+\[
+F_{12}(M)=
+\{(N_1,N_2):s_1(N_1)=s_2(N_2)\}.
+\]
+
+Under the premise that compatible expansions correspond exactly to combined models, prove or refute:
+
+\[
+T_1\cup T_2
+\text{ is conservative over }T_0
+\iff
+\forall M,\ F_{12}(M)\neq\varnothing.
+\]
+
+Investigate the equivalent condition:
+
+\[
+\forall M,\quad
+s_1(F_1(M))\cap s_2(F_2(M))
+\neq\varnothing.
+\]
+
+Generalize to arbitrary finite families of extensions.
+
+Handle multiple shared interfaces.
+
+Do not assume pairwise compatibility implies global compatibility.
+
+## Correction 3 — Pairwise expressive separation is insufficient
+
+Consider:
+
+\[
+\mathcal H=\{a,b,c\},
+\qquad
+\mathcal C=\{p,q\},
+\]
+
+with satisfaction table:
+
+| Model | p | q |
+|---|---:|---:|
+| a | 1 | 0 |
+| b | 0 | 1 |
+| c | 1 | 1 |
+
+Every pair of models is distinguishable.
+
+Nevertheless:
+
+\[
+\operatorname{Th}(\{a,b,c\})
+=
+\operatorname{Th}(\{a,b\})
+=
+\varnothing.
+\]
+
+Verify the counterexample.
+
+Determine the exact expressive conditions under which consequence conservativity implies model conservativity.
+
+Distinguish:
+
+- Pairwise separation.
+- Separation of a model from a family.
+- Definability of subsets.
+- Closure of interpretation families.
+- Expressive completeness.
+- Demand-relative detectability of model elimination.
+
+Handle the empty interpretation family explicitly.
+
+## Correction 4 — Complete verdict tables and provenance
+
+The examples in LGGR II establish that zero-defect agreement does not determine evaluator provenance.
+
+They do not automatically produce identical complete local verdict vectors.
+
+Construct the stronger example:
+
+Implementation A independently computes:
+
+\[
+E_1(x)=x,\quad E_G(x)=x,\quad E_2(x)=1.
+\]
+
+Implementation B computes \(E_G(x)=x\), then assigns:
+
+\[
+E_1(x):=E_G(x),\quad E_2(x)=1.
+\]
+
+Both implementations have identical complete input-output tables on \(X=\{0,1\}\).
+
+Their computation-dependency structures differ.
+
+Prove the corresponding observation-fiber impossibility result.
+
+Determine exactly which provenance properties are not reconstructible from the supplied observation.
+
+Do not assume all provenance is inaccessible.
+
+## Correction 5 — Packet-boundedness is not operational isolation
+
+Consider:
+
+\[
+f(p,s)=p+s-s.
+\]
+
+The output depends extensionally only on \(p\).
+
+The execution can nevertheless access \(s\).
+
+Distinguish:
+
+- Extensional output dependence.
+- Actual read dependence.
+- Control dependence.
+- Data dependence.
+- Computational provenance.
+- Access permissions.
+- Operational isolation.
+- Observational noninterference.
+
+Determine which implications hold under which computational assumptions.
+
+Do not use these terms interchangeably.
+
+## Correction 6 — Partial contextual congruence
+
+Investigate a partial operation \(f\) such that:
+
+\[
+f(a)=c,
+\]
+
+while \(f(b)\) is undefined.
+
+Suppose the protected observation \(d(c)\) is also undefined.
+
+The observations \(d(f(a))\) and \(d(f(b))\) may both be undefined.
+
+Determine whether this suffices for a well-defined quotient operation.
+
+Distinguish:
+
+- Undefined operation.
+- Undefined observation.
+- Explicit refusal.
+- Divergence.
+- Failed evaluation.
+- Unavailable evidence.
+
+Establish the additional conditions required for a strong congruence on a partial algebra.
+
+## Correction 7 — Decompose K23
+
+Withdraw any treatment of interface-boundary faithfulness as one indivisible commitment.
+
+Investigate separately:
+
+1. Carrier sufficiency.
+2. Extensional packet-boundedness.
+3. Operational isolation.
+4. Enumeration faithfulness.
+5. Multiplicity preservation.
+6. Computational provenance.
+7. Validator independence.
+8. Joint compatibility.
+9. Temporal alignment.
+10. Authorization.
+11. Empirical applicability.
+12. Resource availability.
+
+For each identify its exact mathematical meaning, required witnesses, and relationship to the others.
+
+Do not assume this list is exhaustive.
+
+## Correction 8 — Reported conservativity does not preserve everything
+
+Review the previous conservativity matrix.
+
+In particular, reconsider claims that:
+
+- Free auxiliary variables automatically preserve execution.
+- Explicit definitions automatically preserve termination.
+- Model conservativity automatically preserves proof derivability.
+- Conservative extensions automatically preserve negative certificates.
+- Proof conservativity automatically preserves witness provenance.
+- Disjoint extensions automatically have additive execution costs.
+- Canonical closure allows reconstruction of the original generating presentation.
+- Every pseudometric admits an exact sparse tree presentation.
+
+Repair or withdraw each unsupported entry.
+
+Construct explicit counterexamples.
+
+---
+
+# PART II — CENTRAL FOUNDATIONAL QUESTION
+
+**What can an investigator legitimately establish about the faithfulness of a declared boundary, and what additional observations, structural witnesses, or operations are necessary to distinguish boundary-respecting behavior from behavior that merely produces the same visible results?**
+
+Investigate whether boundary verification can itself be expressed as a demand-relative obstruction problem.
+
+Do not assume that all boundary properties are observable.
+
+Do not assume that an implementation must possess one uniquely correct decomposition.
+
+Do not assume that a declared interface is the actual interface.
+
+---
+
+# PART III — REQUIRED INVESTIGATIONS
+
+## Investigation A — Boundary properties as protected demands
+
+Let \(I\) be a supplied family of implementations or investigative presentations.
+
+Let:
+
+\[
+O:I\to R
+\]
+
+record the available observations.
+
+Let:
+
+\[
+B:I\to Y
+\]
+
+represent a specified boundary property.
+
+Investigate:
+
+\[
+B=d\circ O.
+\]
+
+Prove or refute that exact boundary-property reconstruction is possible precisely when:
+
+\[
+O(i)=O(j)
+\Rightarrow
+B(i)=B(j).
+\]
+
+Handle partial observations and partial boundary demands.
+
+Distinguish:
+
+- A boundary violation.
+- A witnessed boundary violation.
+- An undetectable boundary violation.
+- A boundary property invariant under the available observations.
+- An unavailable verification procedure.
+- A boundary property that has not been precisely defined.
+
+Construct examples where a boundary property is mathematically well-defined but observationally inaccessible.
+
+## Investigation B — Observation versus implementation structure
+
+Construct finite implementation families with identical extensional behavior but different:
+
+- Read traces.
+- Computation graphs.
+- Dependency structures.
+- Evaluation order.
+- Intermediate records.
+- Resource consumption.
+- Witness provenance.
+
+Determine which properties can be recovered from complete input-output tables.
+
+Determine which require additional observations.
+
+Investigate whether the additional observations themselves can have ambiguous provenance.
+
+Do not infer causal or computational structure from extensional equality alone.
+
+## Investigation C — Interventions and distinguishing operations
+
+Let an investigator possess a supplied family of admissible observation operations.
+
+Introduce additional abstract interventions or state-changing operations.
+
+Determine when these operations separate implementations that passive observations cannot distinguish.
+
+Investigate:
+
+- Passive observation.
+- State-changing observation.
+- Resettable experiments.
+- Independent copies.
+- Irreversible experiments.
+- Unavailable interventions.
+- Observational equivalence under all supplied operations.
+
+Prove finite conflict-pair coverage results where applicable.
+
+Construct examples where every available operation fails to distinguish a protected boundary property.
+
+Distinguish the existence of a separating operation from its acquisition and availability.
+
+Use abstract mathematical and computational systems.
+
+## Investigation D — Faithful enumeration and multiplicity
+
+Let:
+
+\[
+f:P\to X
+\]
+
+map generated representations to admitted occurrences.
+
+Define:
+
+\[
+m(x)=|f^{-1}(x)|.
+\]
+
+For a supplied weight function \(w:X\to\mathbb R\), investigate:
+
+\[
+\sum_{p\in P}w(f(p))
+=
+\sum_{x\in X}m(x)w(x).
+\]
+
+Determine the exact conditions under which:
+
+\[
+\sum_{p\in P}w(f(p))
+=
+\sum_{x\in X}w(x).
+\]
+
+Distinguish:
+
+- Equality for one weight function.
+- Equality for every nonnegative weight function.
+- Equality for every Boolean indicator.
+- Equality of total cardinalities.
+- Injectivity.
+- Surjectivity.
+- Bijection.
+- Correct multiplicity preservation.
+
+Prove or refute that equality for every singleton indicator forces:
+
+\[
+m(x)=1
+\]
+
+for every admitted occurrence.
+
+Construct examples of omitted and duplicated occurrences whose aggregate totals agree.
+
+Investigate what additional comparison evidence is needed to establish faithful enumeration.
+
+## Investigation E — Aggregate defect observability
+
+Let:
+
+\[
+D\subseteq\{-1,0,1\}^N
+\]
+
+be a supplied admissible defect family.
+
+Let:
+
+\[
+W:D\to\mathbb R^m
+\]
+
+be induced by a real matrix, with observed residuals:
+
+\[
+r=W\delta.
+\]
+
+Prove or refute:
+
+\[
+W|_D\text{ injective}
+\iff
+\ker W\cap(D-D)=\{0\}.
+\]
+
+For a protected demand:
+
+\[
+q:D\to Y,
+\]
+
+investigate:
+
+\[
+W\delta=W\delta'
+\Rightarrow
+q(\delta)=q(\delta').
+\]
+
+Consider the following demands separately:
+
+- Exact defect reconstruction.
+- Existence of a negative defect.
+- Existence of any nonzero defect.
+- Number of negative defects.
+- Number of positive defects.
+- Unsigned defect count.
+- Signed defect balance.
+- Locations of disagreements.
+
+Construct minimal sufficient measurement families for small finite examples.
+
+Do not assume full real-linear rank is necessary for finite reconstruction.
+
+Investigate:
+
+\[
+W=(1,3,9,\ldots,3^{N-1})
+\]
+
+on ternary defect vectors.
+
+Prove or refute injectivity.
+
+Account for:
+
+- Required precision.
+- Coefficient magnitude.
+- Storage.
+- Noise sensitivity.
+- Verification cost.
+- Number of scalar coordinates.
+
+Distinguish representation dimension from information capacity.
+
+## Investigation F — Signed cancellation and robust detection
+
+Let:
+
+\[
+r=\sum_iw_i\delta_i.
+\]
+
+Investigate conditions under which:
+
+\[
+r=0\Rightarrow\delta=0.
+\]
+
+Consider:
+
+- Nonnegative weights.
+- Strictly positive weights.
+- One-sided defects.
+- Mixed-sign defects.
+- Arbitrary supplied defect families.
+- Multiple weight functions.
+- Exact arithmetic.
+- Bounded observation error.
+
+Construct examples where cancellation is impossible.
+
+Construct examples where zero-weight occurrences conceal nonzero defects.
+
+Determine the exact separation margin required for robust detection under bounded measurement error.
+
+Distinguish mathematical nonzero residuals from operationally detectable residuals.
+
+## Investigation G — Joint expansion and global compatibility
+
+Generalize the fiberwise expansion construction.
+
+Let:
+
+\[
+F_i(M)
+\]
+
+be local expansion fibers.
+
+Let shared interfaces impose compatibility constraints between local expansions.
+
+Define the set of globally compatible expansion tuples.
+
+Investigate:
+
+- Nonempty individual fibers.
+- Pairwise compatible fibers.
+- Joint compatibility.
+- Existence of a common extension.
+- Uniqueness of a common extension.
+- Reconstruction of a common extension.
+- Local-to-global obstruction certificates.
+
+Construct examples with:
+
+1. Shared symbols and successful joint conservativity.
+2. Disjoint symbols and successful joint conservativity.
+3. Individually conservative but jointly inconsistent extensions.
+4. Every pair compatible but no globally compatible extension.
+5. A globally compatible extension that cannot be efficiently acquired.
+6. Multiple incompatible repair proposals despite an available common expansion.
+
+Determine when local compatibility conditions suffice globally.
+
+Expose every structural premise.
+
+## Investigation H — Provenance as an additional representation
+
+Let:
+
+\[
+p:I\to P
+\]
+
+record computational provenance.
+
+Investigate whether adding provenance to an observation:
+
+\[
+O'(i)=(O(i),p(i))
+\]
+
+removes previously witnessed boundary obstructions.
+
+Determine when provenance is:
+
+- Sufficient.
+- Redundant.
+- Incomplete.
+- Incorrectly associated.
+- Unavailable.
+- Expensive.
+- Itself observationally ambiguous.
+
+Investigate minimal sufficient provenance for a specified demand.
+
+Distinguish recording a dependency graph from establishing that the graph faithfully describes execution.
+
+Construct examples where an added provenance record is formally sufficient if trusted but does not independently establish its own faithfulness.
+
+Do not assume that self-reported provenance is either necessarily true or necessarily false.
+
+## Investigation I — Boundary refinement and elimination
+
+Let:
+
+\[
+\pi:X\to P
+\]
+
+be a declared carrier.
+
+Suppose a protected demand \(d\) varies inside a carrier fiber.
+
+Investigate the refinement:
+
+\[
+\pi'(x)=(\pi(x),q(x)).
+\]
+
+Determine the exact conditions on \(q\) required to remove the obstruction.
+
+Distinguish:
+
+- Necessary separating information.
+- Sufficient separating information.
+- Least refinement.
+- Minimum-cardinality refinement.
+- Minimum-cost refinement.
+- Operationally obtainable refinement.
+- Retention of provenance.
+
+Compare single-valued and set-valued demands.
+
+Investigate when a boundary can be weakened without losing any protected obligation.
+
+Do not assume that more information is always beneficial.
+
+## Investigation J — Warrant and authority boundaries
+
+Use only abstract finite permission and evidence models.
+
+Distinguish:
+
+- A mathematically valid transformation.
+- An executable transformation.
+- A transformation permitted by a supplied rule.
+- A transformation supported by the available evidence.
+- A transformation preserving protected obligations.
+
+Construct examples in which these properties diverge.
+
+Determine whether authorization can be derived from mathematical validity alone.
+
+Investigate whether permission, evidence, and preservation can be represented as separate predicates on the same transformation.
+
+Do not infer actual authority from a formal Boolean flag.
+
+Do not introduce an ultimate authority or universal certifier.
+
+## Investigation K — Recursive verification of witnesses
+
+Suppose a boundary property is certified by a witness \(w\).
+
+The witness is checked by a procedure \(V\).
+
+Investigate the further demand that \(V\) itself faithfully implements its declared verification rule.
+
+Distinguish:
+
+- Mathematical validity of a certificate.
+- Correctness of a verifier.
+- Correct execution of the verifier.
+- Faithful association of the certificate with the target.
+- Availability of the verification result.
+- Trust in the observation channel.
+
+Determine whether recursive verification necessarily produces an infinite regress.
+
+Construct examples of:
+
+- Finite verification chains.
+- Circular verification.
+- Shared failure modes.
+- Independently checkable certificates.
+- Verification relative to explicitly supplied trusted primitives.
+- Verification that remains incomplete.
+
+Do not assume that every verification chain must terminate.
+
+Do not assume that a finite chain establishes absolute certainty.
+
+Identify precisely what is established relative to the retained commitments.
+
+---
+
+# PART IV — PAPER INTEGRATION
+
+Analyze the supplied LGGR papers, including the newly introduced material.
+
+Retain the previous LGGR I and II results.
+
+Do not assume that a later paper supersedes an earlier result merely because of its position in the series.
+
+## A. Extract atomic mathematical claims
+
+For every substantial claim identify:
+
+- Paper and section.
+- Original terminology.
+- Exact mathematical statement.
+- Supplied objects.
+- Premises.
+- Conclusion.
+- Proof or reported verification.
+- Counterexamples.
+- Scope limitations.
+- Empirical commitments.
+- Operational commitments.
+
+Do not silently strengthen the paper's claim.
+
+## B. Reconcile with the foundational calculus
+
+Classify every substantial result as:
+
+- IDENTICAL
+- SPECIALIZATION
+- GENERALIZATION
+- INDEPENDENT
+- CONFLICT
+- UNPROVED CONNECTION
+- OPERATIONAL REALIZATION
+- EMPIRICAL COMMITMENT
+- REDUNDANT PRESENTATION
+
+Supply an explicit translation or reduction for every claimed mathematical equivalence.
+
+Common terminology is not sufficient evidence of equivalence.
+
+## C. Investigate reverse reductions
+
+For each paper construction ask:
+
+1. Can the paper result be derived from the current foundational calculus?
+2. Can the foundational result be derived from the paper construction?
+3. Does either direction require additional premises?
+4. Does either direction lose information?
+5. Does either direction lose computational availability?
+6. Are the results genuinely equivalent?
+7. Does one strictly generalize the other?
+
+Record failed reductions.
+
+## D. Extract mathematical operations
+
+Identify recurring operations such as:
+
+- Comparison.
+- Projection.
+- Refinement.
+- Elimination.
+- Reconstruction.
+- Closure.
+- Expansion.
+- Reduct.
+- Compatibility checking.
+- Witness transport.
+- Obstruction detection.
+- Certificate verification.
+- Aggregation.
+- Residual extraction.
+
+Determine whether these operations have exact composition laws.
+
+Do not classify them as categorical, algebraic, or operadic without establishing the required laws.
+
+## E. Eliminate redundant constructions
+
+Where multiple constructions express the same mathematical content, identify:
+
+- Shared core.
+- Different supplied premises.
+- Different operational properties.
+- Different protected demands.
+- Different verification costs.
+- Different information retention.
+- Different applicability domains.
+
+Recommend elimination only when the relevant protected obligations survive.
+
+Do not eliminate a representation merely because its theorem is mathematically redundant if it retains distinct operational value.
+
+## F. New mathematical consequences
+
+Attempt to derive results that are not explicitly present in either the supplied papers or the previous investigations.
+
+Every new result must have:
+
+- Exact statement.
+- Explicit premises.
+- Complete proof or clearly identified proof obligation.
+- Smallest known countermodel to an overgeneralization.
+- Relationship to the existing calculus.
+
+Do not invent novelty by renaming established constructions.
+
+---
+
+# PART V — CROSS-DOMAIN TESTS
+
+Test only the constructions that survive the mathematical investigations.
+
+Use the following domains:
+
+1. Baking: abstract ingredient records, measurement boundaries, and derived quantities.
+2. Chemistry: abstract finite conservation constraints and latent representations.
+3. Oncology: strictly abstract heterogeneous observation models, with no clinical recommendations.
+4. Mathematical proof: proof boundaries, dependency provenance, and certificate checking.
+5. Experimental comparisons: separately produced local records, comparison operations, and interval association.
+6. Finite probability and quantum representations: marginal compatibility, aggregate observability, and admissible joint representations.
+7. Computation: execution traces, contextual equivalence, dependency graphs, and faithful enumeration.
+
+For every domain identify:
+
+- What is observed.
+- What is declared.
+- What is reconstructed.
+- What remains indistinguishable.
+- What additional evidence could remove the obstruction.
+- Which mathematical results transfer.
+- Which domain-specific premises remain necessary.
+
+Do not infer a shared ontology from shared mathematical structure.
+
+---
+
+# PART VI — THREE-ROLE ADVERSARIAL REVIEW
+
+## Reviewer
+
+Identify the strongest exact results.
+
+Expose every premise and protected demand.
+
+Distinguish mathematical existence, operational availability, and empirical warrant.
+
+## Adversary
+
+Attempt to refute every substantial claim.
+
+Search specifically for:
+
+- Hidden completed implementation families.
+- Hidden observation completeness.
+- Hidden identity across records.
+- Hidden common carriers.
+- Hidden evaluator independence.
+- Hidden computational determinism.
+- Hidden reset assumptions.
+- Hidden provenance faithfulness.
+- Hidden enumeration faithfulness.
+- Hidden symbol-disjointness necessity.
+- Hidden pairwise-to-global implications.
+- Hidden full-rank necessity.
+- Hidden exact arithmetic.
+- Hidden infinite precision.
+- Hidden resource assumptions.
+- Hidden proof-system completeness.
+- Hidden verifier correctness.
+- Hidden universal authority.
+- Extensional behavior confused with execution.
+- Output independence confused with access isolation.
+- Aggregate equality confused with pointwise equality.
+- Pairwise separation confused with collective separation.
+- Agreement confused with passing success.
+- Product failure confused with carrier obstruction.
+- Formal preservation confused with empirical adequacy.
+- Witness existence confused with witness acquisition.
+- A reported proof confused with an independently checked proof.
+- Sufficient conditions promoted into necessary conditions.
+- Mathematical equivalence confused with implementation equivalence.
+- A paper's terminology confused with a new mathematical primitive.
+
+Construct explicit countermodels.
+
+## Response
+
+Repair, weaken, or withdraw every attacked claim.
+
+Preserve the exact surviving mathematical content.
+
+Do not defend an attractive unification against a valid counterexample.
+
+---
+
+# PART VII — REQUIRED OUTPUT
+
+## A. Revised commitment ledger
+
+Retain previous identifiers where appropriate.
+
+Decompose K23 into independently assessable commitments.
+
+For every commitment record:
+
+- Precise meaning.
+- Level.
+- Dependencies.
+- Status.
+- Eliminability.
+- Consequence of elimination.
+
+## B. Corrections ledger
+
+Respond individually to Corrections 1–8.
+
+Supply exact mathematical justification.
+
+## C. Exact theorem ledger
+
+For every theorem provide:
+
+- Identifier.
+- Statement.
+- Premises.
+- Complete proof.
+- Scope.
+- Limitations.
+- Relationship to earlier results.
+
+## D. Countermodel ledger
+
+For every countermodel provide:
+
+- Identifier.
+- Target claim.
+- Explicit structure.
+- Exact evaluation.
+- Refuted implication.
+- Scope.
+
+## E. Paper reconciliation ledger
+
+For every substantial supplied paper result provide:
+
+- Source.
+- Exact claim.
+- Classification.
+- Corresponding foundational result.
+- Forward reduction.
+- Reverse reduction.
+- Additional premises.
+- Information loss.
+- Operational differences.
+- Verification status.
+- Remaining obstruction.
+
+## F. Reusable mathematical constructions
+
+For every surviving construction provide:
+
+- Inputs.
+- Warrants.
+- Transformation.
+- Output.
+- Preservation theorem.
+- Reflection theorem.
+- Composition laws.
+- Failure conditions.
+- Verification status.
+- Acquisition status.
+
+## G. Antibody ledger
+
+For every invalid inference pattern provide:
+
+- Invalid inference.
+- Counterexample.
+- Corrected inference.
+- Required premises.
+- Scope.
+
+## H. Boundary-verification matrix
+
+For every investigated boundary property identify whether it can be established from:
+
+- Aggregate verdicts.
+- Complete verdict tables.
+- Passive observations.
+- Additional abstract interventions.
+- Read traces.
+- Dependency graphs.
+- Structural proofs.
+- Explicit certificates.
+- Exhaustive finite enumeration.
+- Supplied empirical warrants.
+
+Mark every unsupported implication.
+
+## I. Cross-domain findings
+
+Identify only mathematical constructions surviving the seven domain tests.
+
+## J. Consolidation ledger
+
+Identify:
+
+- Results that should remain distinct.
+- Results that can be unified.
+- Results that are mathematically redundant.
+- Results that are operationally valuable despite mathematical redundancy.
+- Results that conflict.
+- Results that require additional investigation.
+
+Do not discard historical provenance.
+
+## K. Earliest unresolved boundary
+
+Identify the earliest actual unresolved commitment.
+
+Do not assume that K23 remains the earliest boundary after decomposition.
+
+## L. Next investigation
+
+Return exactly one foundational question arising from the actual unresolved boundary.
+
+---
+
+# FINAL INSTRUCTION
+
+The investigation now proceeds in two directions.
+
+From below, construct mathematics from explicitly witnessed distinctions, comparisons, constraints, and obstructions.
+
+From above, decompose independently developed mathematical research into its smallest defensible constructions.
+
+Where the two directions meet, establish exact translations.
+
+Where they disagree, preserve the disagreement as an obstruction.
+
+Where they duplicate one another, identify the common mathematical core.
+
+Where an existing construction introduces an unnecessary commitment, eliminate it if the protected obligations survive.
+
+Where the foundational calculus lacks sufficient expressive or operational capacity, identify the missing structure rather than pretending that the existing calculus is complete.
+
+Do not merely assimilate the papers.
+
+Use them to attack, test, extend, and compress the developing foundations.
+
+Determine whether the same small collection of mathematical operations can account for their surviving content.
+
+Do not assume that it can.
+
+Expose every remaining commitment.
+
+Do not manufacture closure.
+
+---
+
+# 7. Where this is heading
+
+The distinction between One, Aleph, LGGR, LFI, CODA and the eventual IR is becoming less dependent on their original names.
+
+| Research component | Emerging mathematical responsibility |
+|---|---|
+| One | Witnessed distinctions and their legitimate relations |
+| Aleph | Structure generation and representation |
+| LGGR | Compatibility and obstruction under composition |
+| LFI | Demand-relative information sufficiency and elimination |
+| CODA | Warranted transformation, refusal and revision |
+| Lift | Conservative introduction of structure |
+| Forget | Protected elimination of structure |
+| IR | Executable realization and normalization |
+
+These are provisional correspondences, not established reductions.
+
+The goal of introducing the remaining papers should be to determine whether these responsibilities genuinely require separate mathematical systems or whether they can be expressed using a much smaller calculus.
+
+In particular, the two rules are becoming more precise:
+
+\[
+\boxed{
+\begin{aligned}
+&1.\quad\text{Remove obstruction.}\\
+&2.\quad\text{Otherwise, build structure.}
+\end{aligned}
+}
+\]
+
+But both rules now carry substantial mathematical obligations.
+
+Removing an obstruction must not silently replace the original demand.
+
+Building structure must distinguish conservative consequences from independent assumptions.
+
+The remaining papers and code should be tested against those obligations.
+
+**Verification and limitations:** I have reviewed Gemini's response against the supplied LGGR I and II material. The new mathematical results above are manually proved or supported by explicit countermodels; they have not been checked in Lean. I have not reviewed LGGR III–VIII yet. Introducing those papers in pairs is my proposed sequencing decision, not a derived dependency order. No repository changes have been made.
+
+---
+## RESPONSE
+
+# FOUNDATIONAL INVESTIGATION 009 — RESPONSE
+## Bottom-Up Boundary Calculus & Top-Down Reconciliation of LGGR I–IV
+
+### Preliminary Discipline
+
+Every correction in Part I (Corrections 1–8) is accepted, including the decomposition of `K23` into twelve distinct boundary obligations and the explicit refutation of eight overclaims in Investigation 008's conservativity matrix. Both **LGGR III** (v1.5.3) and **LGGR IV** (v0.2.0) are treated strictly as candidate mathematical knowledge alongside **LGGR I** (v1.2.5) and **LGGR II** (v1.3.2); all Lean/Python results reported inside those papers are explicitly tagged **REPORTED IN PAPER (NOT EXECUTED HERE)** and separated from theorems proved directly below. Part VI (Three-Role Adversarial Review) precedes the twelve required ledgers (**Part VII A–L**).
+
+---
+
+## PART VI — THREE-ROLE ADVERSARIAL REVIEW
+
+### 1. Reviewer (Strongest Exact Results & Premises)
+
+1. **`T_joint_fib` (Fiberwise Joint Conservativity):** For extensions $T_1, \dots, T_k$ of $T_0$ with local expansion fibers $F_i(M) = \{N_i : r_i(N_i) = M\}$ and shared-interface restrictions $s_{i, z} : F_i(M) \to B_z$, under the gluing correspondence $\operatorname{Mod}(\bigcup_i T_i) \cong \bigsqcup_M F_{1\dots k}(M)$, joint model conservativity holds **iff** $\forall M \in \operatorname{Mod}(T_0),\ F_{1\dots k}(M) \neq \emptyset$ (for $k = 2$: $\forall M,\ s_1(F_1(M)) \cap s_2(F_2(M)) \neq \emptyset$). Namespace disjointness is strictly sufficient, NOT necessary (`CM_same_sym`), and pairwise compatibility does NOT imply $k$-way compatibility (`CM_pair_no_glob`).
+2. **`T_mc_cc_R` (Exact Collective Separation Criterion for Consequence $\Rightarrow$ Model Conservativity):** Over $(\mathcal{H}, \mathcal{C}, \models)$ (`|H| ≥ 2`), consequence conservativity implies model conservativity for every non-empty $A \subseteq \mathcal{H}$ **iff** every single element $h^* \in \mathcal{H}$ is separated from $\mathcal{H} \setminus \{h^*\}$ by some $c_{h^*} \in \mathcal{C}$ ($\forall h \neq h^*, h \models c_{h^*}$ and $h^* \not\models c_{h^*}$); detecting $A = \emptyset$ additionally requires $\operatorname{Mod}(\mathcal{C}) \subsetneq \mathcal{H}$. Pairwise separation is strictly insufficient (`CM_pair_sep`).
+3. **`T_ctx_R` (Strong Partial-Algebra Congruence):** Separating expression-definedness ($\downarrow_{\text{expr}}$) from observation-definedness ($\downarrow_{\text{obs}}$) inside Kleene contextual equivalence yields a genuine **strong congruence** making quotient partial operations well-defined (`CM_part_op` resolved).
+4. **`T_enum` (Faithful Enumeration via Singleton Indicators):** For finite $f : P \to X$ with $m(x) = |f^{-1}(x)|$, $\sum_P w(f(p)) = \sum_X m(x) w(x)$ for all $w$; equality holds for all singleton indicators $\mathbf{1}_{x_0}$ **iff** $m(x) = 1$ everywhere (**bijection**). Equality on one weight function or total cardinality fails to rule out simultaneous omission and duplication (`CM_dup_omit`).
+5. **`T_agg` & `T_cancel` (Aggregate Defect Reconstruction & Noise Margin):** $W|_D$ is injective on $D \subseteq \{-1, 0, 1\}^N$ **iff** $\ker W \cap (D - D) = \{0\}$; demand-relative recovery holds iff $W\delta = W\delta' \Rightarrow q(\delta) = q(\delta')$. Balanced ternary $W_3 = (1, 3, \dots, 3^{N-1})$ is injective on $\{-1, 0, 1\}^N$ using 1 scalar coordinate, at cost $\lceil N \log_2 3 \rceil$ bits of precision and $3^{-N}$ noise sensitivity. Under bounded error $|\tilde{r} - r| \le \eta$, robust detection of $\delta \neq 0$ holds **iff** $\mu(W, D) := \min_{\delta \in D \setminus \{0\}} |W\delta| > 2\eta$.
+6. **`T_new_overlap` (New Synthesis Theorem Bridging `LGGR IV Prop 5.4`, `R5`, and `T13R`):** For nonempty finite sets $T_1, \dots, T_B \subseteq U$, the simplex $L^1$ minimum $J^* = 2(B - k^*)$ vanishes iff $\bigcap T_b \neq \emptyset$, equals the universal constant **$J^* = 2$** on every minimal $n$-ary obstruction family (`R5a`), and is non-increasing under any quotient $q : U \to Q$ ($J^*_Q \le J^*_U$), with complete collapse $J^*_Q = 0 < J^*_U$ occurring **iff** some fiber $q^{-1}(z)$ hosts a concealed obstruction (`z ∈ Δ_q({T_b})`).
+7. **Top-Down `LGGR IV` Contribution (Infinitary / Completion Obstructions):** Moving-witness collision criterion (`Theorem 2.1` + `Remark 2.2`: $\forall x \neq y\, \exists n \not\Rightarrow \exists n\, \forall x \neq y$); $3x + 1 \equiv 0 \pmod{2^n}$ separating finite-stage solvability, compatible-thread completion ($\mathbb{Z}_2$), and original-carrier realization ($\mathbb{Z}$); and **image-faithful reflection** (`Criterion 5.1`), which strictly weakens our `T12R`'s pointwise reflection `(RF)` for non-injective embeddings!
+
+### 2. Adversary (Attacks & Hidden-Commitment Catches)
+
+1. **Attack 1 (Hidden Gluing Correspondence in `T_joint_fib`):** Proving $T_1 \cup T_2$ is conservative iff $F_{12}(M) \neq \emptyset$ presupposes that every compatible pair $(N_1, N_2)$ on interface $B$ actually **defines a valid model of $T_1 \cup T_2$**! Countermodel: if $T_1 \cup T_2$ contains an emergent interaction rule on $(z_1, z_2)$ not captured in $B$, $F_{12}(M) \neq \emptyset$ does not yield a model of $T_1 \cup T_2$.
+2. **Attack 2 (Hidden Verifier Faithfulness & Float/Substrate Collapse — `LGGR III §5` + `Investigation K`):** Even when a boundary property has an explicit mathematical witness (`r = W δ`, `E_1, E_2, E_G`, or `exp(-λ C)`), checking it with a **finite-precision or buggy verifier** silently destroys exact guarantees (`-1/10^400 → -0.0` passes sign checks; `exp(-1000) → 0.0` mimics exact zero!), and checking the verifier itself initiates recursive verification (`Investigation K`).
+3. **Attack 3 (Hidden Self-Reported Provenance Trap — `Investigation H`):** Appending a provenance record $p(i)$ to $O'(i) = (O(i), p(i))$ removes the `CM_prov_strong` fiber obstruction **ONLY IF $p(i)$ is faithfully bound to execution**! A self-reported or forged dependency log (`p_fake(B) = p(A)`) restores the exact same fiber collision at the provenance level!
+4. **Attack 4 (Hidden Injectivity / Saturation Assumption When Comparing `T12R` to `LGGR IV Criterion 5.1`):** In our previous `T12R`, reflection `(RF)` required *every* preimage $x$ of a valid $y$ to satisfy $R_X(x)$. `LGGR IV`'s `valid_reflection_iff` proves that existential original-carrier recovery requires ONLY **image faithfulness** ($\exists x$ valid preimage $\iff$ valid $y \land \exists x$ preimage), which holds even for non-injective $\eta$ with mixed valid/invalid preimages!
+5. **Attack 5 (Overgeneralizing `T_new_overlap` Drop $J^*_Q < J^*_U$):** A quotient can strictly lower $J^*$ (`J^*_Q < J^*_U`) without concealing the obstruction completely ($0 < J^*_Q < J^*_U$, e.g. merging 2 of 3 disjoint singletons drops $J^*$ from `4` to `2` while leaving $\bigcap q(T_b) = \emptyset$).
+
+### 3. Response (Repairs, Weakenings & Withdrawals)
+
+- **Attack 1 accepted:** `T_joint_fib` explicitly lists the gluing-correspondence premise ($\operatorname{Mod}(\bigcup T_i) \cong \bigsqcup_M F_{1\dots k}(M)$).
+- **Attack 2 accepted:** Verifier substrate fidelity (`LGGR III` exact-vs-float) and stopping recursive verification (`Investigation K`) converge with `LGGR IV`'s finite-stage-vs-carrier reflection as our **earliest unresolved boundary** (Section K) and single next question (Section L)!
+- **Attack 3 accepted:** Investigation H explicitly distinguishes *formal sufficiency of a provenance schema* from *faithfulness of provenance capture* (`CM_fake_prov`).
+- **Attack 4 accepted:** Section E records `LGGR IV Criterion 5.1` as a genuine **GENERALIZATION** of `T12R`'s existential backward reflection to non-injective maps!
+- **Attack 5 accepted:** `T_new_overlap(3)` states the exact `iff` solely for complete collapse $J^*_Q = 0 < J^*_U$, pairing it with the partial-drop countermodel (`4 → 2`).
+
+---
+
+## PART VII — REQUIRED OUTPUT
+
+### A. Revised Commitment Ledger (Decomposing `K23`)
+
+*(Retaining `K1`–`K22`; **WITHDRAWING indivisible `K23`** and decomposing it into twelve independently assessable obligations `K23.1`–`K23.12`; adding `K24` strictly for the newly isolated verifier-base / completion-reflection boundary.)*
+
+| ID | Precise Meaning | Level | Dependencies | Status | Eliminable? | Consequence of Elimination |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **K1–K22** | Retained from Inv. 008 (`K21` withdrawn; `K14` upgraded to strong partial congruence `T_ctx_R`; `K22` joint conservativity upgraded from disjointness to fiberwise compatibility `T_joint_fib`) | Instrument / Target | As in Inv. 008 | **SUPPLIED / PROVED / OPEN** | As in Inv. 008 | As in Inv. 008. |
+| **K23** | Indivisible "interface-boundary faithfulness" | — | — | **WITHDRAWN & DECOMPOSED** | Replaced by `K23.1`–`K23.12` | Conflated extensional, operational, provenance, and governance checks (`CM_iso`, `CM_prov_strong`). |
+| **K23.1** | *Carrier sufficiency* ($\exists d,\ E_G = d \circ \pi$) | Target (extensional) | `K9` | **DEFINED / PROVED** (`LGGR II Thm 3`) | No, for report-only decoding | Carrier-fiber collision blocks all report-only decoders. |
+| **K23.2** | *Extensional packet-boundedness* ($\pi(x)=\pi(y) \Rightarrow E(x)=E(y)$) | Target (extensional) | `K9` | **DEFINED / PROVED** (`LGGR I §8`) | Yes if evaluator not required to factor | Local product loses fiber invariance (`outside_packet_product`). |
+| **K23.3** | *Operational isolation* (execution accesses no state outside declared carrier) | Operational (intensional) | Execution trace model | **DEFINED / OPEN** (acquisition) | Yes if only extensional noninterference matters | Cannot rule out cancel-out reads `f(p,s) = p + s - s` (`CM_iso`). |
+| **K23.4** | *Enumeration faithfulness* (`G1`: bijection $f : P \to X$, $m(x) = 1$) | Operational / Structural | Finite path lists | **PROVED** (`T_enum`, `LGGR I §3`) | Yes only if weights are identically `0` on mismatch | Silent path double-counting or omission (`CM_dup_omit`). |
+| **K23.5** | *Multiplicity preservation* ($m(x) = m_{\text{intended}}(x)$) | Structural | Counting on $X$ | **PROVED** (`T_enum`) | Yes for idempotent demands | Breaks weighted path sums `Z_E`. |
+| **K23.6** | *Computational provenance* (actual dependency graph/trace producing output) | Operational (intensional) | Trace instrumentation | **DEFINED / OPEN** (faithfulness) | Yes for pure I/O demands | Cannot separate independent computation from copying (`CM_prov_strong`). |
+| **K23.7** | *Validator independence* (declared non-dependency between $E_1, E_2, E_G$) | Operational / Structural | `K23.6` | **DEFINED / OPEN** | Yes if only sample agreement $\Delta_E = 0$ is demanded | Cannot rule out covert validator copying (`LGGR II §2.3`). |
+| **K23.8** | *Joint compatibility* ($\forall M,\ F_{1\dots k}(M) \neq \emptyset$) | Structural | Local fibers + gluing map | **PROVED** (`T_joint_fib`) | No, for joint conservativity | Locally conservative extensions clash globally (`CM_joint_nc`, `CM_pair_no_glob`). |
+| **K23.9** | *Temporal / interval alignment* (`G_time`: checks evaluate same stage/interval) | Empirical / Operational | Clock or stage index | **SUPPLIED** (`LGGR II §4`) | Yes for timeless/static objects | Cross-interval comparison mixes incomparable states. |
+| **K23.10** | *Authorization* (`G_auth`: permission under supplied governance rule) | Normative / External | Permission predicate | **SUPPLIED** (`LGGR II §4`, Inv. J) | Yes in pure math; no in governed action | Valid transformation may still be unauthorized (`CM_auth`). |
+| **K23.11** | *Empirical applicability* (formal model faithfully describes target world) | Empirical | External calibration/tests | **OPEN / EXTERNAL** | No, for real-world claims | Internal validity never certifies external truth (`LGGR I §9`). |
+| **K23.12** | *Resource availability* (precision, budget, reset/interventions available) | Operational | Cost/precision model | **PROVED** (`T_agg`, `LGGR III §5`) | No in bounded/float systems | Binary64 underflow/sign collapse (`-1/10^400 → -0.0`) or exponential query cost (`T_fsa`). |
+| **K24** | **Trusted Verification Base & Exact Stage/Carrier Reflection** (NEW: grounding base verifier execution & finite-stage-to-carrier descent without infinite regress) | Foundational boundary | `K15`, `K23.12`, `LGGR III/IV` | **OPEN** (earliest boundary, §K) | No — removing leaves verification circular or completion-laundered | Infinite verifier regress (Inv. K), float-zero laundering (`LGGR III §5`), completion laundering (`LGGR IV §5.3`)! |
+
+---
+
+### B. Corrections Ledger (Corrections 1–8)
+
+| # | Correction | Verdict | Exact Mathematical Justification |
+| :--- | :--- | :--- | :--- |
+| **1** | Disjointness sufficient, not necessary | **ACCEPTED & WITHDRAWN** | Withdrew "iff" in `T_joint_disj`. Witness `CM_same_sym` ($T_0: x\in\{0,1\},\ T_1: z=x,\ T_2: z=x$) shares $z$ yet is jointly conservative! Separated all 7 notions (disjointness, shared-symbol agreement, compatible interpretations, compatible witnesses, joint model/proof conservativity, operational compatibility). |
+| **2** | Fiberwise joint expansion (`T_joint_fib`) | **ACCEPTED & PROVED** | Proved $\text{joint model-conservative} \iff \forall M,\ F_{12}(M) \neq \emptyset \iff \forall M,\ s_1(F_1(M)) \cap s_2(F_2(M)) \neq \emptyset$ under gluing correspondence, generalized to $k$ extensions with multiple interfaces (`T_joint_k`), and proved pairwise $\not\Rightarrow$ global via `CM_pair_no_glob` (`a=b, b=c, c≠a`). |
+| **3** | Pairwise vs. collective expressive separation (`T_mc_cc_R`) | **ACCEPTED & PROVED** | Verified `CM_pair_sep` (`a:(1,0), b:(0,1), c:(1,1)` has $\operatorname{Th}(\{a,b,c\}) = \operatorname{Th}(\{a,b\}) = \emptyset$). Proved exact criterion: collective separation of all non-empty proper subsets $\iff$ for every $h^* \in \mathcal{H}$, $\exists c_{h^*} \in \mathcal{C}$ true on $\mathcal{H}\setminus\{h^*\}$ and false on $h^*$ (plus $\operatorname{Mod}(\mathcal{C}) \subsetneq \mathcal{H}$ to detect $A = \emptyset$). |
+| **4** | Complete verdict tables & provenance (`CM_prov_strong`) | **ACCEPTED & PROVED** | Replaced LGGR II's differing-vector example with Implementation A (`E_1(x)=x, E_G(x)=x, E_2(x)=1`) vs Implementation B (`E_G(x)=x, E_1:=E_G, E_2=1`) having **identical complete tables** on `{0, 1}`. Proved observation-fiber impossibility (`T_bnd`), while noting provenance IS partially observable whenever an implementation emits values outside `im(E_G)`. |
+| **5** | Packet-boundedness $\neq$ operational isolation | **ACCEPTED** | Analyzed `f(p, s) = p + s - s` (`CM_iso`): extensionally packet-bounded and noninterfering, yet reads `s` (fails operational isolation and read-independence!). Separated all 8 dependence/isolation notions explicitly. |
+| **6** | Partial contextual strong congruence (`T_ctx_R`) | **ACCEPTED & PROVED** | Accepted `CM_part_op` ($f(a)=c, f(b)\uparrow, d(c)\uparrow$: equal undefined observations yet unequal operation definedness). Repaired `T_ctx` → `T_ctx_R` separating expression-definedness $\downarrow_{\text{expr}}$ from observation-definedness $\downarrow_{\text{obs}}$; separated all 6 failure/undef modes. |
+| **7** | Decompose `K23` | **ACCEPTED** | Withdrew indivisible `K23`; decomposed into 12 independently assessable obligations `K23.1`–`K23.12` (Section A & Matrix H), not claimed exhaustive. |
+| **8** | Eight overclaims in Investigation 008's conservativity matrix | **ACCEPTED & REPAIRED** | Withdrew/narrowed all 8 unsupported entries with explicit counterexamples (`CM_c8_1` through `CM_c8_8` in Section D — including Buneman 4-point proof that $C_4$ has NO exact sparse tree metric presentation!). |
+
+---
+
+### C. Exact Theorem Ledger
+
+#### `T_joint_fib` — Fiberwise Joint Conservativity (2-Fold and $k$-Fold) [**PROVED — CONDITIONAL ON GLUING**]
+- **Statement:** Let $T_1, \dots, T_k$ be extensions of $T_0$ with reducts $r_i : \operatorname{Mod}(T_i) \to \operatorname{Mod}(T_0)$, fibers $F_i(M) := \{N_i \in \operatorname{Mod}(T_i) : r_i(N_i) = M\}$, and shared interface constraints $\mathcal{Z}$ where each shared component $z \in \mathcal{Z}$ links a subset $J_z \subseteq \{1, \dots, k\}$ via maps $s_{i, z} : F_i(M) \to B_z$. Define the global joint fiber $F_{1\dots k}(M) := \{(N_1, \dots, N_k) \in \prod_{i=1}^k F_i(M) : \forall z \in \mathcal{Z},\ \forall i, j \in J_z,\ s_{i, z}(N_i) = s_{j, z}(N_j)\}$. Assume the **gluing correspondence**: $\operatorname{Mod}(\bigcup_{i=1}^k T_i) \cong \bigsqcup_{M \in \operatorname{Mod}(T_0)} F_{1\dots k}(M)$ respecting $r$. Then $\bigcup_{i=1}^k T_i$ is model-conservative over $T_0$ **if and only if** $\forall M \in \operatorname{Mod}(T_0),\ F_{1\dots k}(M) \neq \emptyset$. For $k = 2$ with one interface $B$, this is equivalent to $\forall M \in \operatorname{Mod}(T_0),\ s_1(F_1(M)) \cap s_2(F_2(M)) \neq \emptyset$.
+- **Proof:** By the gluing correspondence, $M \in r(\operatorname{Mod}(\bigcup_i T_i)) \iff F_{1\dots k}(M) \neq \emptyset$. Quantifying over all $M \in \operatorname{Mod}(T_0)$ yields $r(\operatorname{Mod}(\bigcup_i T_i)) = \operatorname{Mod}(T_0) \iff \forall M,\ F_{1\dots k}(M) \neq \emptyset$. For $k = 2$, $(N_1, N_2) \in F_{12}(M) \iff \exists b \in B,\ b = s_1(N_1) = s_2(N_2) \iff s_1(F_1(M)) \cap s_2(F_2(M)) \neq \emptyset$. $\blacksquare$
+- **Relationship:** Strictly generalizes `T_joint_disj` (which is the special case $|B| = 1$, i.e. empty shared interface!).
+
+#### `T_mc_cc_R` — Exact Collective-Separation Criterion for Consequence $\Rightarrow$ Model Conservativity [**PROVED**]
+- **Statement:** Let $(\mathcal{H}, \mathcal{C}, \models)$ be a satisfaction system with $|\mathcal{H}| \ge 2$. The condition $\forall A \subseteq \mathcal{H},\ (\operatorname{Th}(A) = \operatorname{Th}(\mathcal{H}) \Rightarrow A = \mathcal{H})$ (where $\operatorname{Th}(A) := \{c \in \mathcal{C} : \forall h \in A,\ h \models c\}$) holds **if and only if** for every $h^* \in \mathcal{H}$, there exists $c_{h^*} \in \mathcal{C}$ such that ($\forall h \in \mathcal{H} \setminus \{h^*\},\ h \models c_{h^*}$) AND ($h^* \not\models c_{h^*}$). (For $|\mathcal{H}| = 1$, the condition for $A = \emptyset$ holds iff $\exists c \in \mathcal{C}$ falsified by the unique element of $\mathcal{H}$.)
+- **Proof:** `(\Rightarrow)` Fix $h^* \in \mathcal{H}$ and set $A := \mathcal{H} \setminus \{h^*\} \subsetneq \mathcal{H}$. Since $A \neq \mathcal{H}$, we have $\operatorname{Th}(A) \neq \operatorname{Th}(\mathcal{H})$; as $A \subseteq \mathcal{H} \implies \operatorname{Th}(\mathcal{H}) \subseteq \operatorname{Th}(A)$, pick $c_{h^*} \in \operatorname{Th}(A) \setminus \operatorname{Th}(\mathcal{H})$. Then every $h \in \mathcal{H}\setminus\{h^*\}$ satisfies $c_{h^*}$, while some element of $\mathcal{H}$ (necessarily $h^*$) falsifies $c_{h^*}$.
+  `(\Leftarrow)` Let $A \subsetneq \mathcal{H}$ be any proper subset (empty or non-empty!). Pick $h^* \in \mathcal{H} \setminus A$. Then $A \subseteq \mathcal{H} \setminus \{h^*\}$, so every $h \in A$ satisfies $c_{h^*}$ (vacuously if $A = \emptyset$), hence $c_{h^*} \in \operatorname{Th}(A)$, while $h^* \not\models c_{h^*}$ gives $c_{h^*} \notin \operatorname{Th}(\mathcal{H})$. Thus $\operatorname{Th}(A) \neq \operatorname{Th}(\mathcal{H})$. $\blacksquare$
+
+#### `T_ctx_R` — Strong Congruence on Partial Algebras [**PROVED**]
+- **Statement:** Let $(A, \mathcal{O})$ be a partial algebra, $\mathcal{K}$ a family of partial contexts closed under enclosing every $f \in \mathcal{O}$ with $[\cdot] \in \mathcal{K}$, and $d : A \rightharpoonup Y$ a partial observation. Define $a \equiv^{\text{strong}}_{\mathcal{K}, d} b \iff \forall K \in \mathcal{K},\ (K[a]\downarrow_{\text{expr}} \iff K[b]\downarrow_{\text{expr}}) \land \bigl(K[a]\downarrow_{\text{expr}} \Rightarrow [(d(K[a])\downarrow_{\text{obs}} \iff d(K[b])\downarrow_{\text{obs}}) \land (d(K[a])\downarrow_{\text{obs}} \Rightarrow d(K[a]) = d(K[b]))]\bigr)$. Then $\equiv^{\text{strong}}_{\mathcal{K}, d}$ is the **unique coarsest strong congruence** on $(A, \mathcal{O})$ preserving both expression-definedness and partial observation $d$ (so every quotient partial operation $\bar{f}([a]) := [f(a)]$ is well-defined).
+- **Proof:** Equivalence relation is immediate. Fix any $f \in \mathcal{O}$ and $a \equiv^{\text{strong}}_{\mathcal{K}, d} b$: applying the definition to $K[\cdot] = f(\vec{c}_1, \cdot, \vec{c}_2) \in \mathcal{K}$ (via enclosing closure of $[\cdot]$) gives $f(\vec{c}_1, a, \vec{c}_2)\downarrow_{\text{expr}} \iff f(\vec{c}_1, b, \vec{c}_2)\downarrow_{\text{expr}}$; when defined, applying the definition to $K[f(\vec{c}_1, \cdot, \vec{c}_2)] \in \mathcal{K}$ for all $K \in \mathcal{K}$ gives $f(\vec{c}_1, a, \vec{c}_2) \equiv^{\text{strong}}_{\mathcal{K}, d} f(\vec{c}_1, b, \vec{c}_2)$. Coarseness follows by structural induction on $K \in \mathcal{K}$. $\blacksquare$
+
+#### `T_bnd` — Boundary-Property Reconstruction Criterion (Investigation A) [**PROVED**]
+- **Statement:** For implementation set $I$, partial/total observation map $O : I \rightharpoonup R$, and boundary property $B : I \rightharpoonup Y$ (with $Y \neq \emptyset$ if totalizing off $O(I)$): a deterministic decoder $d : O(I) \rightharpoonup Y$ satisfying Kleene equality $d(O(i)) \simeq B(i)$ for all $i \in \operatorname{dom}(O)$ exists **if and only if** $\forall i, j \in \operatorname{dom}(O),\ O(i) = O(j) \implies B(i) \simeq B(j)$ (matching both definedness and value!).
+- **Proof:** Direct fiber-constancy criterion (specialization of `T4` / `LGGR III Theorem 3` to Kleene-equal partial maps). $\blacksquare$
+
+#### `T_enum` — Faithful Enumeration & Multiplicity Characterization (Investigation D) [**PROVED**]
+- **Statement:** Let $P, X$ be finite sets, $f : P \to X$, and $m(x) := |f^{-1}(x)|$.
+  1. For every weight function $w : X \to \mathbb{R}$, $\sum_{p \in P} w(f(p)) = \sum_{x \in X} m(x) w(x)$.
+  2. $\sum_{p \in P} w(f(p)) = \sum_{x \in X} w(x)$ holds for every singleton indicator $w = \mathbf{1}_{x_0}$ ($x_0 \in X$) **iff** it holds for every $w : X \to \mathbb{R}$ **iff** $\forall x \in X,\ m(x) = 1$ (**$f$ is a bijection**).
+- **Proof:** (1) Partition $P = \bigsqcup_{x \in X} f^{-1}(x)$; each $p \in f^{-1}(x)$ contributes $w(x)$, totaling $m(x) w(x)$. (2) Evaluating (1) at $w = \mathbf{1}_{x_0}$ yields $m(x_0) = 1$ for every $x_0 \in X$, which is bijectivity of $f$; conversely, $m \equiv 1$ gives $\sum_P w(f(p)) = \sum_X w(x)$ for all $w$. $\blacksquare$
+
+#### `T_agg` & `T_cancel` — Aggregate Defect Reconstruction, Balanced Ternary Injectivity & Robust Margin (Investigations E & F) [**PROVED**]
+- **Statement:** Let $D \subseteq \{-1, 0, 1\}^N$ and $W \in \mathbb{R}^{m \times N}$.
+  1. $W|_D$ is injective **iff** $\ker W \cap (D - D) = \{0\}$.
+  2. A protected demand $q : D \to Y$ is recoverable from $W\delta$ **iff** $\forall \delta, \delta' \in D,\ (\delta - \delta' \in \ker W \implies q(\delta) = q(\delta'))$.
+  3. The $1 \times N$ row $W_3 = (1, 3, 9, \dots, 3^{N-1})$ is **injective** on all of $\{-1, 0, 1\}^N$ (requiring coefficient magnitude $3^{N-1}$ and $\lceil N \log_2 3 \rceil$ bits of precision).
+  4. *(Signed cancellation & robust detection)* For scalar $r = \sum_{i=1}^N w_i \delta_i$: if $w_i > 0$ for all $i$ and $D \subseteq \{0, 1\}^N$ (or $D \subseteq \{-1, 0\}^N$), then $r = 0 \implies \delta = 0$. Under bounded observation error $|\tilde{r} - W\delta| \le \eta$ (in $\ell_\infty$ or $|\cdot|$), the test $|\tilde{r}| \le \eta$ separates $\delta = 0$ from every $\delta \in D \setminus \{0\}$ with zero ambiguity **iff** $\mu(W, D) := \min_{\delta \in D \setminus \{0\}} \|W\delta\|_\infty > 2\eta$.
+- **Proof:** (1) $W\delta = W\delta' \iff \delta - \delta' \in \ker W \cap (D - D)$. (2) Fiber constancy of $q$ on $W$. (3) Suppose $W_3 c = 0$ with $c = \delta - \delta' \in \{-2, -1, 0, 1, 2\}^N$ and $c \neq 0$. Let $k$ be the maximum index with $c_k \neq 0$; then $3^k \le |c_k| 3^k = |\sum_{j=0}^{k-1} c_j 3^j| \le \sum_{j=0}^{k-1} 2 \cdot 3^j = 3^k - 1$, contradiction! Hence $c = 0$. (4) One-sided non-negative sum vanishes iff every summand $w_i \delta_i = 0$; $w_i > 0$ forces $\delta_i = 0$. For the error margin: if $\mu > 2\eta$, then $\delta = 0 \Rightarrow \|\tilde{r}\|_\infty \le \eta$ while $\delta \neq 0 \Rightarrow \|\tilde{r}\|_\infty \ge \|W\delta\|_\infty - \eta \ge \mu - \eta > \eta$; conversely if $\|W\delta^*\|_\infty \le 2\eta$ for some $\delta^* \neq 0$, then $\tilde{r} := \frac{1}{2} W\delta^*$ lies within $\eta$ of both $0$ and $W\delta^*$. $\blacksquare$
+
+#### `T_new_overlap` — New Synthesis Theorem: Quantitative Obstruction Bridge (`LGGR IV Prop 5.4` + `R5` + `T13R`) [**PROVED**]
+- **Statement:** Let $U$ be finite and $T_1, \dots, T_B \subseteq U$ nonempty (`B ≥ 1`), with $k^*_U := \max_{u \in U} \#\{b : u \in T_b\}$ and simplex $L^1$ minimum $J^*_U := 2(B - k^*_U)$ (`LGGR IV Prop 5.4`). Then:
+  1. $J^*_U = 0 \iff \bigcap_{b=1}^B T_b \neq \emptyset$.
+  2. For **every** minimal $n$-ary obstruction family (`R5a`: $B = n$, every $(n-1)$-subfamily intersects, full intersection empty), $J^*_U = 2$ identically (independent of $n$!), whereas $B$ pairwise disjoint sets achieve the maximum $J^*_U = 2(B - 1)$.
+  3. Under any quotient map $q : U \to Q$ setting $T'_b := q(T_b)$, necessarily $J^*_Q \le J^*_U$, and complete obstruction collapse ($J^*_Q = 0 < J^*_U$) holds **iff** $\Delta_q(\{T_b\}) \neq \emptyset$ (some fiber $q^{-1}(z)$ hosts an internal obstruction, `T13R`!).
+- **Proof:** (1) $2(B - k^*_U) = 0 \iff k^*_U = B \iff \exists u \in \bigcap_b T_b$. (2) In a minimal $n$-ary obstruction, empty full intersection forces $k^*_U \le n - 1$, while nonempty $(n-1)$-subfamilies yield $u$ in $n - 1$ sets, so $k^*_U = n - 1$ and $J^*_U = 2(n - (n-1)) = 2$. (3) For every $u \in U$, $u \in T_b \Rightarrow q(u) \in q(T_b)$, so $k_Q(q(u)) \ge k_U(u)$, giving $k^*_Q \ge k^*_U \implies J^*_Q \le J^*_U$. Finally, $J^*_Q = 0 < J^*_U \iff \bigcap_b T_b = \emptyset \land \bigcap_b q(T_b) \neq \emptyset \iff \Delta_q(\{T_b\}) \neq \emptyset$. $\blacksquare$
+- **Overgeneralization countermodel:** $U = \{0, 1, 2\}, T_1=\{0\}, T_2=\{1\}, T_3=\{2\}$ (`J*_U = 4`); quotient merging `0, 1` gives $T'_1=T'_2=\{z\}, T'_3=\{2\}$ (`k*_Q = 2`, `J*_Q = 2 < 4`), showing strict drop $0 < J^*_Q < J^*_U$ without complete collapse!
+
+---
+
+### D. Countermodel Ledger
+
+| ID | Target Claim Refuted | Explicit Structure | Exact Evaluation | Refuted Implication | Scope |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **CM_same_sym** | Joint conservativity $\Rightarrow$ disjoint new symbols | $T_0: x\in\{0,1\}$, $T_1: z=x$, $T_2: z=x$ | Shared symbol $z$, yet $T_1 \cup T_2$ is conservative over $T_0$ | Joint conservativity $\not\Rightarrow$ disjoint symbols | Conservative extensions |
+| **CM_pair_no_glob** | Pairwise compatible local expansions $\Rightarrow$ global joint expansion | $T_0$ empty; $T_1: a=b$, $T_2: b=c$, $T_3: c \neq a$ on `{0,1}` | Every $F_i \neq \emptyset$ and every $F_{ij} \neq \emptyset$, yet $F_{123} = \emptyset$! | Pairwise $\not\Rightarrow$ global joint expansion (`T_joint_fib`) | Multi-extension gluing |
+| **CM_pair_sep** | Pairwise model separation $\Rightarrow$ consequence detects model loss | $\mathcal{H}=\{a,b,c\}, \mathcal{C}=\{p,q\}$: `a:(1,0), b:(0,1), c:(1,1)`; drop `c` | Every pair separated, yet $\operatorname{Th}(\{a,b,c\}) = \operatorname{Th}(\{a,b\}) = \emptyset$ | Pairwise $\not\Rightarrow$ collective separation (`T_mc_cc_R`) | Expressive separation |
+| **CM_prov_strong** | Complete I/O verdict table determines computational provenance | $X=\{0,1\}$; Imp A: $E_1(x)=x, E_G(x)=x, E_2=1$; Imp B: $E_G(x)=x, E_1:=E_G, E_2=1$ | Identical complete table `0↦(0,1,0,0), 1↦(1,1,1,0)`, different dependency graphs | Extensional equality $\not\Rightarrow$ provenance equality | Implementation observation |
+| **CM_iso** | Extensional packet-boundedness $\Rightarrow$ operational isolation | $f(p, s) = p + s - s$ | Output depends only on $p$, yet execution reads secret $s$ | Output noninterference $\not\Rightarrow$ read isolation | Isolation & security |
+| **CM_part_op** | Kleene equality on final $d(K[\cdot])$ suffices for partial quotient op | $A=\{a,b,c\}, f(a)=c, f(b)\uparrow, d(c)\uparrow$ | $d(f(a))\uparrow$ and $d(f(b))\uparrow$ match, yet $f(a)\downarrow \neq f(b)\uparrow$ | Obs-definedness $\not\Rightarrow$ op-definedness (`T_ctx_R`) | Partial algebras |
+| **CM_dup_omit** | Equal total weight/cardinality $\Rightarrow$ faithful enumeration | $X=\{0,1\}, P=\{p_1, p_2\}, f(p_1)=f(p_2)=0, w\equiv 1$ | $\sum_P w(f(p)) = 2 = \sum_X w(x)$, yet `m(0)=2, m(1)=0`! | Sum/cardinality equality $\not\Rightarrow$ bijection (`T_enum`) | Path enumeration `G1` |
+| **CM_fake_prov** | Appending provenance record $p(i)$ eliminates provenance ambiguity | Imp A (honest `p_A`) vs Imp B' (copies `E_G` AND emits forged log `p_B' := p_A`) | $O'(A) = O'(B')$, restoring the exact fiber collision! | Self-reported provenance $\not\Rightarrow$ faithful execution | Provenance auditing |
+| **CM_auth** | Mathematical validity + preservation $\Rightarrow$ authorization | Valid repair $r$ preserving $D_0$ on file owned by another unit (`G_auth = 0`) | Valid, executable, preserving, yet forbidden by governance rule | Validity $\not\Rightarrow$ authority (`LGGR II §4`) | Governed actions |
+| **CM_c8_1..8** | Refuting all 8 Investigation 008 matrix overclaims (Correction 8) | **(1)** Free $z \in \{0..99\}$ multiplies nondet. enumeration $100\times$; **(2)** Eager `z := loop` or bidirectional `z ↔ t` breaks termination; **(3)** Incomplete $T$ + semantically valid unprovable $\varphi$: model-conservative, NOT proof-conservative; **(4)** Same destroys unprovability cert; **(5)** Proof elim `E` erases $L'$-dependency provenance; **(6)** Disjoint FSAs of sizes $n_1, n_2$ yield $n_1 \cdot n_2$ product states (not $n_1 + n_2$); **(7)** Triangle `b=(1,1,10)` vs `(1,1,2)` give identical `d_b=(1,1,2)`; **(8)** 4-cycle $C_4$ (`d(0,1)=d(1,2)=d(2,3)=d(3,0)=1, d(0,2)=d(1,3)=2`): Buneman sums are `4, 2, 2` (unique max `4 > 2`), proving **NO exact sparse tree metric exists**! | Each explicitly violates the corresponding Investigation 008 overclaim | Narrowed all 8 conservativity claims cleanly | Conservativity & metrics |
+
+---
+
+### E. Paper Reconciliation Ledger (LGGR I, II, III, IV)
+
+| Paper & Section | Exact Mathematical Claim | Classification | Foundational Counterpart | Forward / Reverse Reduction | Additional Premises / Info Loss / Ops / Verification |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **LGGR I §2.1–2.3** (`E1`–`E11`) | $\Delta_E = E_g - E_1 E_2 \in \{-1,0,1\}$; $\mathrm{GPR}-\mathrm{LPR} = \overline{\Delta}_E$; $2n_\pm = N\cdot\mathrm{EGD} \pm \sum \Delta_E$; `D=0` allows cancellation | **SPECIALIZATION + NEW QUANTITATIVE** | `T_agg`, `T_cancel` | Derived from `T_agg` with $W = (1,\dots,1)$; reverse needs binary range | Exact arithmetic; reported Lean-checked (not executed here) |
+| **LGGR I §3–4, §6** (`Thm 1`, `G1`–`G4`) | $Z_E(c\mid a) = \sum_b Z_{E_2} Z_{E_1} + R_E$; 4-term cross-defect identity $E_g w_g = \dots$ | **GENERALIZATION (weighted kernels)** | `T_enum` (`G1`) + `T_agg` | `G1` reduces to `T_enum` bijection; weighted kernel extends our Boolean/set calculus | Requires `G1`–`G4`; Lean reported for integer lists only; real exponentials prose-only; 4-term identity allows unrealizable $E_g \notin \{0,1\}$ |
+| **LGGR I §5.1** | $\max(0, l-g) \le n_- \le \min(l, N-g)$ & tight EGD bounds | **SPECIALIZATION** | `T3b` (uncertainty interval) | Exact contingency projection bounds from $(l, g, N)$ | Reported Lean-checked (`23_aggregate_defect_bounds.lean`, not executed here); proved directly in `T_lggr_bounds` |
+| **LGGR I §8.1–8.2** (`E12`–`E16`) | $\Delta_E \neq 0 \not\Rightarrow$ report-fiber obstruction; $(L, E_G) \mapsto \Delta_E$ loses info strictly at $\Delta_E = 0$ | **SPECIALIZATION** | `T_bnd` + Inv. 008 `E` (partial reconstruction) | Exact instance of partial reconstruction (`Δ_E ≠ 0` unique, `Δ_E = 0` collides `(0,0),(1,1)`) | Reported Lean-checked (`E13`); directly re-verified by finite truth table |
+| **LGGR I §9** | Prospective held-out falsification protocol; same-trace NGD is post-hoc | **EMPIRICAL COMMITMENT** | `K23.11`, `K20` | Separates post-hoc accounting from prospective transfer | Unexecuted protocol; zero empirical benchmark claimed |
+| **LGGR II §2.2–2.4** (`M1`–`M7`) | Weak sufficiency $\neq$ factorization; product sufficiency $\Leftrightarrow$ factorization; zero defect doesn't show provenance; defects non-additive (`-3 ∉ {-1,0,1}`) | **SPECIALIZATION + OPERATIONAL** | `T_bnd`, `CM_prov_strong` | Directly aligns; `CM_prov_strong` strengthens §2.3 to identical full tables | Reported Lean-checked (`M1`–`M7`, not executed here) |
+| **LGGR II §3** (`Thm 3`, `M8`–`M9`) | Carrier collision $J(c)=J(c') \land E_G(c)\neq E_G(c')$ blocks quotient factorization; carrier-local pass forces $\Delta_E = -1$ | **IDENTICAL** | `T4` / `T_bnd` (fiber obstruction) | Exact instance of observation-fiber obstruction with $r = J$, single-valued $E_G$ | Reported Lean-checked using `Quot.sound` (not executed here); requires packet-boundedness `K23.2` |
+| **LGGR II §4** (`D1`, `§4.1`) | $G = G_{\text{rep}} \land G_{\text{auth}} \land G_{\text{time}}$; checked agreement $\neq$ passing; `{a,b},{b,c},{c,a}` empty triple intersection | **IDENTICAL (`§4.1`) + OPERATIONAL (`G`)** | `R5a` ($n=3$) + `K23.9`–`K23.10` | `{a,b},{b,c},{c,a}` is literally our `R5a` at $n=3$; `G` flags are supplied external assertions | Reported Lean-checked (`organizational_examples.lean`, not executed here) |
+| **LGGR III §2.1 & §5** | Byte-order mismatch (`256/65536` pass, `255/256` fail, repaired by $\tau(a,b)=(b,a)$); float underflow/sign collapse (`-1/10^400 → -0.0`, `exp(-1000)=0`) | **OPERATIONAL REALIZATION + INDEPENDENT (substrate failure)** | `T12R` (transport) + `K23.12`/`K24` | Byte-order transport reduces to invertible encoding transport (`p(x)=p(y) ⇔ q(x)=q(y)`); **float collapse adds a genuine verifier-substrate failure mode!** | Reported Python/Lean checked (`Nat`, not executed here); float status refuses underflow |
+| **LGGR III §3–4, §6–7** | 6-role overlay (`descriptive` vs `schema-validated`); `S_w(R)=wR` envelope dependence; `Props 5–6` transport commutation | **REDUNDANT PRESENTATION (math core of I/II) + OPERATIONAL (role context)** | `LGGR I/II` + `T_bnd` | Math core (`Props 1–3`, `Thms 1–3`) is **REDUNDANT** with LGGR I/II; operationally retains role-context schemas | Reported Lean-checked (integer/quotient only; not executed here) |
+| **LGGR IV §2** (`Thm 2.1`, `Rem 2.2`) | Moving-witness collision criterion for failure of finite descent ($\neg\operatorname{FinDesc}(D)$ even on jointly separating towers, e.g. $x=0$ mod $2^n$) | **GENERALIZATION (infinitary towers!)** | Extends `T4` / `T_bnd` to directed projective towers | Our finite `T4` operates on one stage; LGGR IV proves $\forall x\neq y\,\exists n \not\Rightarrow \exists n\,\forall x\neq y$! | Proved in prose (re-verified!); Lean reported for finite list only (`finite_notFinDesc_iff_collisions`) |
+| **LGGR IV §3–4** (`Thm 3.1`, `Props 4.1–4.3`, `Thm 4.1`, `Cl. 4.3`) | Finite-stage $3x+1 \equiv 0 \pmod{2^n}$ solved by $x_n = \frac{(-2)^n-1}{3}$ (min cost $c_n = |x_n|$), compatible thread in $\mathbb{Z}_2$ (`-1/3`), NO solution in $\mathbb{Z}$ | **GENERALIZATION (completion obstruction!)** | Beyond our finite Inv. 000–008 calculus! | Cannot be reduced to finite `T3`–`T15`; proves finite-stage green + completion green $\not\Rightarrow$ original-carrier green! | Props 4.1–4.2 & Thm 4.1 re-verified directly! Tag 086J & $\mathbb{Z}_2$ are classical citations; Lean checks finite chains & `x_n` cost only |
+| **LGGR IV §5.1** (`Criterion 5.1`, `valid_reflection_iff`) | Image faithfulness gives $\exists$ valid preimage of $y$ iff $R_{\widehat{X}}(y) \land \exists x, \eta(x)=y$ (no injectivity needed; distinct from pointwise $R_X(x) \leftrightarrow R_{\widehat{X}}(\eta(x))$) | **GENERALIZATION (weak existential reflection)** | Strictly weakens `T12R`'s pointwise `(RF)`! | `T12R` `(RF)` $\implies$ image faithfulness, NOT conversely when $\eta$ is non-injective! | Exact proof verified; prevents completion laundering |
+| **LGGR IV §5.4** (`Prop 5.4`) | $J^* = \min_{\rho \in \Delta(U)} \sum_b \|\rho - \rho_{T_b}\|_1 = 2(B - k^*)$ | **GENERALIZATION (quantitative overlap metric)** | Unified with `R5` + `T13R` in **`T_new_overlap`**! | Re-verified elementary simplex proof; Lean checks integer primal=dual identity only (not $\Delta(U)$!) | Exact simplex proof verified; NOT an SDP |
+| **LGGR IV App. A** (`Tag 07KV`, `A.4`) | Mittag–Leffler $\Rightarrow R^1 \varprojlim A_n = 0$; $R^1 \varprojlim (2^n\mathbb{Z}) \cong \mathbb{Z}_2/\mathbb{Z}$ | **INDEPENDENT (homological algebra citation)** | Classical algebraic lifting obstruction | Explains why branching diagram & finite Heisenberg list are NOT `R^1 lim` failures | Classical citation (not mechanized in Lean) |
+
+---
+
+### F. Reusable Mathematical Constructions
+
+| Construction | Inputs | Warrants | Transformation | Output | Preservation / Reflection | Composition | Verification / Acquisition |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **C-1. Fiberwise Joint Gluer** | $T_0, \{T_i\}, \{F_i, s_{i,z}\}$ | Gluing correspondence | Form $F_{1\dots k}(M)$ | Compatible joint models or empty-fiber obstruction | Exact joint conservativity (`T_joint_fib`) | Iterative gluing (fails if new interface emerges!) | Checkable on finite fibers; acquisition OPEN |
+| **C-2. Strong Partial Contextual Quotient** | $(A, \mathcal{O}, \mathcal{K}, d)$ | Enclosing closure + $[\cdot]\in\mathcal{K}$ | Quotient by $\equiv^{\text{strong}}_{\mathcal{K}, d}$ | Well-defined quotient partial algebra | Preserves $\downarrow_{\text{expr}}, \downarrow_{\text{obs}}$, and $d$ (`T_ctx_R`) | Refines under growing $\mathcal{K}$ | Checkable on finite quotients |
+| **C-3. Aggregate Defect Reconstructor** | Matrix $W \in \mathbb{R}^{m\times N}$, family $D \subseteq \{-1,0,1\}^N$ | Exact/bounded-error $r = W\delta$ | Check $\ker W \cap (D-D)=\{0\}$ & gap $\mu > 2\eta$ | Exact defect $\delta$ or demand $q(\delta)$ or collision pair | Exact iff `T_agg` + `T_cancel` | Stack rows $[W_1; W_2]$ shrinks $\ker$ | Checkable on finite $D$; $W_3$ costs $\Theta(N)$ bits |
+| **C-4. Singleton-Indicator Enumeration Auditor** | $f : P \to X$ | Exact finite lists | Check $m(x) = |f^{-1}(x)| = 1$ for all $x \in X$ | Bijection cert (`G1`) or duplicate/omission witness | Exact sum preservation for all $w$ (`T_enum`) | Bijections compose | Executable $O(|P| + |X|)$ |
+| **C-5. Image-Faithful Reflection Gate** (`LGGR IV`) | $\eta : X \to \widehat{X}$, $R_X, R_{\widehat{X}}$, witness $\hat{r}$ | Image faithfulness (`Crit. 5.1`) | Verify $\hat{r} \in \operatorname{im}(\eta)$ | Valid $x \in X$ or completion-only residual $\hat{r} \notin \operatorname{im}(\eta)$ | Exact existential reflection (no injectivity needed!) | Composes when images & faithfulness align | Checkable if $\operatorname{im}(\eta)$ decidable |
+| **C-6. Quantitative Overlap Residual (`J* = 2(B - k*)`)** | Finite $U$, nonempty $T_1,\dots,T_B \subseteq U$ | Valid constraint sets | Compute $k^* = \max_u \#\{b : u \in T_b\}$ | Exact $L^1$ simplex obstruction $J^* = 2(B - k^*)$ | Monotone under quotients (`T_new_overlap`) | Superadditive under disjoint block unions | Executable $O(B |U|)$ |
+
+---
+
+### G. Antibody Ledger (Round 9 & LGGR III/IV Antibodies)
+
+| ID | Invalid Inference | Counterexample | Corrected Inference | Required Premises | Scope |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **AB61** | Joint conservativity $\implies$ disjoint new symbols | `CM_same_sym` ($z=x$ and $z=x$) | Exact condition is nonempty fiberwise compatibility $\forall M, F_{1\dots k}(M) \neq \emptyset$ (`T_joint_fib`) | Gluing correspondence | Math, Op |
+| **AB62** | Pairwise expressive separation $\implies$ consequence detects model loss | `CM_pair_sep` (`a:(1,0), b:(0,1), c:(1,1)`) | Requires collective separation of every $h^*$ from $\mathcal{H}\setminus\{h^*\}$ (`T_mc_cc_R`) | Collective separation | Math |
+| **AB63** | Identical complete I/O verdict table $\implies$ identical provenance | `CM_prov_strong` (Imp A vs Imp B on `{0,1}`) | Extensional equality never determines internal dependency graph | Trace/structural audit | Op, Emp |
+| **AB64** | Extensional packet-boundedness $\implies$ operational isolation | `CM_iso` ($f(p, s) = p + s - s$) | Output noninterference does not rule out read access to $s$ | Execution/access-control audit | Op |
+| **AB65** | Matching undefined final observations $\implies$ well-defined quotient partial op | `CM_part_op` ($f(a)=c, f(b)\uparrow, d(c)\uparrow$) | Strong partial congruence must preserve BOTH $\downarrow_{\text{expr}}$ and $\downarrow_{\text{obs}}$ (`T_ctx_R`) | Enclosing-closed partial contexts | Math, Op |
+| **AB66** | Equal sum / cardinality $\implies$ faithful path enumeration (`G1`) | `CM_dup_omit` (`m(0)=2, m(1)=0`, $w\equiv 1$) | Faithful bijection requires $m(x) = 1$ for every $x \in X$ (`T_enum`) | Singleton-indicator check | Math, Op |
+| **AB67** | Single scalar coordinate $\implies$ $O(1)$ precision / storage / noise robustness | `T_agg(3)` ($W_3 = (1, 3, \dots, 3^{N-1})$ needs $\Theta(N)$ bits & $3^{-N}$ precision!) | Distinguish scalar count from bit capacity and noise margin $\mu > 2\eta$ (`T_cancel`) | Explicit bit/noise accounting | Math, Op, Emp |
+| **AB68** | Finite-stage solvability (all $n$) + completion witness $\implies$ original-carrier solution | `LGGR IV §4` ($3x+1 \equiv 0 \pmod{2^n}$: $-1/3 \in \mathbb{Z}_2 \setminus \mathbb{Z}$) | Promotion to original carrier requires reflection descent $\hat{r} \in \operatorname{im}(\eta)$ + image faithfulness (`Crit. 5.1`) | No completion laundering | Math, Op, Emp |
+| **AB69** | Jointly separating tower ($\forall x \neq y\,\exists n$) $\implies$ finite descent ($\exists n\,\forall x \neq y$) | `LGGR IV Rem. 2.2` ($D(x)=[x=0]$ on $\mathbb{Z}$ mod $2^n$, moving pair $(0, 2^n)$) | Moving witnesses block finite descent even in jointly separating towers (`Thm 2.1`) | Quantifier-order discipline | Math, Op |
+| **AB70** | Float equality `0.0 == 0.0` or `-0.0 >= 0` $\implies$ exact mathematical zero / non-negativity | `LGGR III §5` (`-1/10^400 → -0.0`; `exp(-1000) → 0.0`) | Sign & underflow checks must run in exact domain before float conversion; underflow is refusal! | Exact-domain substrate check (`K24`) | Op, Comp |
+| **AB71** | Finite contracting image sequence (`[512,32,4,1,1,1,1]`) or non-directed fork $\implies$ Mittag–Leffler failure / $R^1 \varprojlim \neq 0$ | `LGGR IV Rem. 3.2` (Heisenberg stabilizes; branching fork not directed) | Tags 086J & 07KV require directed inverse systems; ML guarantees *vanishing* of $R^1 \varprojlim$, not obstruction! | Exact homological hypotheses | Math |
+| **AB72** | Self-reported provenance log $\implies$ faithful execution provenance | `CM_fake_prov` (Imp B' copies `E_G` and forges `p_A`) | Provenance records only remove obstructions relative to trust/verification of the capture mechanism (`K24`) | Verified trace capture | Op, Emp |
+
+---
+
+### H. Boundary-Verification Matrix
+
+*(Entries mark whether the evidence source **alone** can establish (`YES`), only refute (`REFUTE_ONLY`), establish conditionally (`COND`), or cannot establish (`NO`) each decomposed boundary property `K23.1`–`K23.12`.)*
+
+| Boundary Property | Agg. Verdicts | Full Verdict Table | Passive Obs. | Abstract Interv. | Read Traces | Dep. Graphs | Structural Proofs | Explicit Certs | Exh. Finite Enum. | Emp. Warrants |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **1. Carrier sufficiency** | NO (`CM_lggr_cancel`) | **YES** (on finite $X$) | REFUTE_ONLY | **YES** (if separating) | Overkill | Overkill | **YES** | **YES** | **YES** (finite) | External |
+| **2. Ext. packet-boundedness** | NO | **YES** (finite $X$) | REFUTE_ONLY | **YES** (on tested) | YES (if det.) | YES (if sound) | **YES** | **YES** | **YES** (finite) | External |
+| **3. Operational isolation** | **NO** | **NO** (`CM_iso`) | **NO** | REFUTE_ONLY (if side-effect) | **YES** (if faithful) | **YES** (if faithful) | **YES** (code/type) | **YES** (if checked) | **NO** (extensional) | Hardware/OS |
+| **4. Enumeration faithfulness (`G1`)** | **NO** (`CM_dup_omit`) | Only per-element | REFUTE_ONLY | Only if tagging paths | Partial | Partial | **YES** (bijection) | **YES** | **YES** (singleton $m=1$) | External |
+| **5. Multiplicity preservation** | **NO** | Only with counts | REFUTE_ONLY | Partial | YES (if faithful) | Partial | **YES** | **YES** | **YES** | External |
+| **6. Computational provenance** | **NO** | **NO** (`CM_prov_strong`) | **NO** | Partial (fault injection) | **YES** (if faithful!) | **YES** (if faithful!) | **YES** (source) | COND (`CM_fake_prov`) | **NO** | Instrumentation |
+| **7. Validator independence** | **NO** | **NO** (`CM_prov_strong`) | **NO** | **COND** (independent perturbation) | **YES** (if faithful) | **YES** (if faithful) | **YES** (code/arch) | COND | **NO** | External |
+| **8. Joint compatibility (`F_{12}≠∅`)** | **NO** | Only on finite models | REFUTE_ONLY | Partial | NO | NO | **YES** (`T_joint_fib`) | **YES** (witness tuple) | **YES** (finite $M$) | External |
+| **9. Temporal alignment (`G_time`)** | **NO** | **NO** | **NO** (without timestamps) | COND (sync pulse) | COND (clocked) | Partial order only | **NO** | COND (signed logs) | **NO** | **REQUIRED** |
+| **10. Authorization (`G_auth`)** | **NO** | **NO** | **NO** | **NO** | **NO** | **NO** | **NO** (`CM_auth`) | **YES** (signed policy) | **NO** | **REQUIRED** |
+| **11. Empirical applicability** | **NO** | **NO** | REFUTE_ONLY | **COND** (prospective test, `LGGR I §9`) | **NO** | **NO** | **NO** | **NO** | **NO** | **REQUIRED** |
+| **12. Resource / substrate fidelity** | **NO** | **NO** (`LGGR III §5`) | REFUTE_ONLY | YES (profiling) | YES (op counts) | Partial | **YES** (exact arithmetic) | **YES** (exact check) | Finite only | Hardware/env |
+
+---
+
+### I. Cross-Domain Findings (Part V — All 7 Domains)
+
+1. **Baking:** Declared ratio constraints vs. actual kitchen measurement boundaries (e.g., volume-cup packing vs. gram scale = `K23.2`/`K23.12` boundary mismatch!); aggregate final-cake pass/fail conceals whether flour-weight error and oven-temp error canceled (`CM_lggr_cancel`!).
+2. **Chemistry:** Finite stoichiometric conservation (`A Δn = 0`) is extensionally satisfied by distinct internal reaction pathways (`CM_prov_strong` analog: identical net stoichiometry, different mechanistic provenance!); requires isotopic-labeling intervention (`Investigation C`) to separate pathways.
+3. **Oncology (Strictly Abstract Model — Zero Clinical Recommendations):** Two heterogeneous abstract response mechanisms can match identical aggregate cohort pass rates (`LPR = GPR = 80%`) while hiding 20% local-green/global-red discordant profiles (`T_lggr_bounds`) or differing in unobserved pathway provenance (`CM_prov_strong`), requiring disaggregation and prospective held-out separation (`LGGR I §9`).
+4. **Mathematical Proof:** Proof-checker boundaries require BOTH sound inference rules AND verified dependency provenance (`#print axioms`, blocking accidental target-import leakage = `K23.3`/`K23.6`!) AND distinguishing finite-stage verification (`n = 1..19` Python loop in `LGGR IV Prop 4.3`) from universal kernel proof (`∀ n`, `T_gen` / `LGGR IV Thm 4.1`)!
+5. **Experimental Comparisons:** Separately produced local records with unknown byte-order/calibration (`LGGR III §2.1`: `255/256` failure repaired by swap $\tau$) vs. genuine carrier loss (`LGGR II Thm 3`) vs. temporal interval misalignment (`G_time`, `K23.9`).
+6. **Finite Probability & Quantum Representations:** `T11c` (`dist = max(0, (t-1/2)/2)`) + `T_agg` (aggregate correlator $S = W \delta$ suffices to detect obstruction at $t > 1/2$ without full table reconstruction, while losing individual context tables unless full-rank / `W_3` measurements are kept!).
+7. **Computation:** Execution traces expose `f(p, s) = p + s - s` (`CM_iso`), byte-order transport vs. binary64 underflow (`LGGR III §5`), double-counted path lists (`LGGR I §3`, `T_enum`), strong partial congruence (`T_ctx_R`), and moving-witness failure of finite-stage descent (`LGGR IV Thm 2.1`).
+
+#### What Genuinely Survives All Seven Domains
+Only **three** formal structures survived every domain without assuming a shared ontology:
+1. **Extensional vs. Operational/Provenance Gap (`CM_prov_strong`, `CM_iso`, `T_bnd`):** Complete input-output agreement never by itself certifies internal isolation, independence, or provenance across any of the seven domains.
+2. **Aggregate Cancellation vs. Pointwise / Fiber Obstruction (`T_lggr_bounds`, `T_agg`, `T_new_overlap`):** Across all seven domains, signed or coarse aggregations conceal pointwise conflicts unless supported by non-canceling / kernel-separating measurements (`ker W ∩ (D - D) = {0}` or unsigned `EGD`).
+3. **Finite-Stage / Completion Reflection Gap (`LGGR IV`, `Crit. 5.1`, `LGGR III §5`):** Across all seven domains, agreement on finite stages, completions, or floating-point approximations does **not** automatically descend to the original operational carrier without an explicit reflection/exactness check!
+
+---
+
+### J. Consolidation Ledger
+
+| Category | Exact Entries & Disposition |
+| :--- | :--- |
+| **1. Must Remain Distinct** | (i) Product failure ($\Delta_E \neq 0$) vs. carrier-fiber obstruction (`LGGR I §8.1`); (ii) Extensional packet-boundedness vs. operational isolation (`CM_iso`); (iii) Pairwise separation vs. collective separation (`T_mc_cc_R`); (iv) Pointwise reflection `(RF)` vs. image-faithful existential reflection (`LGGR IV Crit. 5.1`); (v) Finite-stage solvability vs. completion solvability vs. original-carrier realization (`LGGR IV`); (vi) Exact mathematical zero vs. binary64 float underflow (`LGGR III §5`); (vii) Signed residual $D$ vs. unsigned disagreement $M$; (viii) Mathematical validity vs. governance authority `G_auth`. |
+| **2. Can Be Unified** | (i) `LGGR II Thm 3` + `LGGR III Thm 3` + our `T4` / `T_bnd` = **one single Fiber-Obstruction Theorem** (with `T_ctx_R` as its partial-algebra refinement); (ii) `LGGR II §4.1` (`{a,b},{b,c},{c,a}`) + our `R5a` ($n=3$) + `CM_pair_no_glob` = **one Higher-Arity Local-to-Global Obstruction**; (iii) `LGGR IV Prop 5.4` + `R5` + `T13R` = unified quantitatively in **`T_new_overlap`** (`J* = 2(B - k*)`); (iv) `T_joint_disj` subsumed as the $|B|=1$ case of **`T_joint_fib`**! |
+| **3. Mathematically Redundant** | `LGGR III`'s core Boolean trichotomy (`Props 1–3`, `Thm 1`, `Thm 3`) duplicates `LGGR I` & `LGGR II` mathematically; `LGGR I`'s `E11` ($n_- \le l$) is strictly subsumed by `LGGR I §5.1` (`T_lggr_bounds`). |
+| **4. Operationally Valuable Despite Math Redundancy** | `LGGR III`'s **six-role context overlay** (forces explicit recording of carrier, transport, observation envelope, and continuum-vs-finite status); `LGGR III`'s **byte-order transport control** and **binary64 sign/underflow refusal guards**; `T8R3`'s retained superset derivations when cheaper to verify (`CM_anti_loss`); sparse generating graphs alongside canonical `d_b`. |
+| **5. Conflicts / Tensions Preserved** | (i) Our `T12R` `(RF)` was strictly stronger than `LGGR IV Criterion 5.1` (resolved: keep both, tagging `∀`-reflection vs `∃`-image-faithfulness); (ii) Investigation 008's `T_joint_disj` biconditional conflicted with shared-agreement extensions (`CM_same_sym`, resolved via `T_joint_fib`); (iii) Investigation 008's `T_ctx` conflicted with partial-op definedness (`CM_part_op`, resolved via `T_ctx_R`). |
+| **6. Requires Additional Investigation** | (i) Stopping recursive verification of verifiers (`Investigation K`, `K24`); (ii) General acquisition of boundary/provenance/conservativity witnesses; (iii) LGGR V–VIII reconciliation (linear blind spots $\ker Q$, nonlinear post-processing, etc.) once supplied. |
+
+---
+
+### K. Earliest Unresolved Boundary
+
+Decomposing `K23` into twelve obligations (`K23.1`–`K23.12`) and reconciling **LGGR I–IV** reveals that the earliest unresolved boundary no longer sits at a vague unified "boundary faithfulness" — it sits precisely at **`K24`: Grounding the Trusted Verification Base & Exact Stage/Carrier Reflection**:
+
+- On the **bottom-up** side (`Investigation K`, `CM_fake_prov`, `CM_iso`, `CM_prov_strong`): every boundary certificate (`m(x) = 1`, `r = W δ`, provenance log `p`, proof elimination `E`, expansion `e`) is checked by some verifier `V` using some observation/execution substrate. Asking whether `V` itself faithfully implements its rule and captures uncorrupted provenance triggers recursive verification (`Investigation K`), which cannot terminate legitimately without explicitly characterized **base trusted verification primitives** that neither circle back on themselves nor collapse distinctions silently!
+- On the **top-down** side (`LGGR III §5` + `LGGR IV §§2–5`): TWO exact substrate/reflection traps attack verification right at the base:
+  1. **Approximate/numerical verifier collapse (`LGGR III §5`):** `-1/10^400 → -0.0` and `exp(-1000) → 0.0` allow a finite-precision verifier to report green on an algebraically invalid or nonzero quantity!
+  2. **Finite-stage / completion laundering (`LGGR IV §§2–5`):** Passing every finite refinement stage $n$ (`3x + 1 ≡ 0 mod 2^n`) or finding a completion witness (`-1/3 ∈ ℤ₂`) fails to descend to the original carrier `ℤ` unless exact image-faithful reflection (`Criterion 5.1`) is established!
+
+Until we characterize what minimal structural conditions legitimately **anchor a finite base of trusted verification checks** — preventing both infinite verifier regress and silent substrate/completion laundering — every higher-level theorem in Foundations 000–009 and LGGR I–IV remains strictly conditional on an unanalyzed trusted base.
+
+---
+
+### L. Next Investigation
+
+**Since finite-stage agreement can fail to descend to the original carrier (`LGGR IV`), operational verifiers can silently collapse exact distinctions (`LGGR III`), and checking a verifier invites recursive regress (`Investigation K`), what minimal structural conditions allow a finite collection of base verification primitives to terminate recursive checking legitimately — and to certify when a finite-stage or approximate check faithfully reflects the target carrier rather than laundering a completion or substrate artifact?**
+
+---
+
+## Response and Prompt 8
+
+# Foundational Investigation 009 — Review and Prompt 010
+
+The introduction of LGGR III and IV has produced the most substantial expansion of the investigation since we began.
+
+Until now, we have primarily investigated **obstruction within a supplied representation**. We are now encountering obstruction between representations, between successive refinements, between exact mathematics and its computational realization, and between an original domain and its completion.
+
+These distinctions are essential if the eventual calculus is to operate across mathematics, physics, experimental science and computation.
+
+However, Gemini's proposed next foundational commitment, K24, is premature. It combines several different problems and risks introducing a privileged verification foundation before establishing that one is necessary.
+
+---
+
+# 1. Review verdict
+
+| Result | Verdict |
+|---|---|
+| T_joint_fib | **ACCEPTED — CONDITIONAL** |
+| T_mc_cc_R | **ACCEPTED — MINOR CORRECTION** |
+| T_ctx_R | **ACCEPTED — SCOPED** |
+| T_bnd | **ACCEPTED** |
+| T_enum | **ACCEPTED** |
+| T_agg | **ACCEPTED — EMPTY-CASE CORRECTION** |
+| T_cancel | **ACCEPTED — NOISE MODEL CORRECTION** |
+| Balanced ternary reconstruction | **ACCEPTED — PRECISION CLAIM INCORRECT** |
+| T_new_overlap | **PARTIALLY ACCEPTED** |
+| Image-faithful reflection | **ACCEPTED — COMPOSITION UNPROVED** |
+| Moving-witness obstruction | **ACCEPTED** |
+| Completion versus realization | **ACCEPTED** |
+| K23 decomposition | **USEFUL — NOT IRREDUCIBLE** |
+| K24 trusted verification base | **PREMATURE** |
+| Universal cross-domain conclusions | **OVERSTATED** |
+
+Gemini has correctly repaired the principal errors from Investigation 008 and introduced several useful connections to LGGR III and IV. Its strongest new material concerns finite descent, completion obstruction, numerical representation and quantitative overlap. 
+
+---
+
+# 2. Required mathematical corrections
+
+## 2.1 Collective separation: the empty case is already covered
+
+Gemini's theorem T_mc_cc_R is correct.
+
+For every \(h\in H\), suppose there exists a constraint \(c_h\) satisfying:
+
+\[
+\forall x\neq h,\quad x\models c_h,
+\]
+
+but:
+
+\[
+h\not\models c_h.
+\]
+
+Then every proper subset \(A\subsetneq H\) has a different theory from \(H\).
+
+This includes:
+
+\[
+A=\varnothing.
+\]
+
+Consequently, when \(H\neq\varnothing\), the collective-separation condition already ensures:
+
+\[
+\operatorname{Mod}(C)\subsetneq H.
+\]
+
+The additional empty-family condition stated in Gemini's summary is redundant under the full collective-separation hypothesis.
+
+The proof itself handles the empty case correctly. 
+
+### Stronger result
+
+Under this condition, the theory map:
+
+\[
+\operatorname{Th}:\mathcal P(H)\to\mathcal P(C)
+\]
+
+is injective on **all subsets**, not merely capable of distinguishing proper subsets from \(H\).
+
+**Proof.**
+
+If \(A\neq B\), choose, without loss of generality:
+
+\[
+h\in A\setminus B.
+\]
+
+Then:
+
+\[
+c_h\in\operatorname{Th}(B),
+\]
+
+while:
+
+\[
+c_h\notin\operatorname{Th}(A).
+\]
+
+Therefore:
+
+\[
+\operatorname{Th}(A)\neq\operatorname{Th}(B).
+\]
+
+**PROVED.**
+
+For finite \(H\), this also establishes a lower bound:
+
+\[
+|C|\geq |H|.
+\]
+
+The separating constraints \(c_h\) must be distinct.
+
+We now have an exact relationship between expressive capacity and the ability to reconstruct arbitrary interpretation families.
+
+---
+
+## 2.2 Aggregate reconstruction: empty families
+
+Gemini states:
+
+\[
+W|_D\text{ injective}
+\iff
+\ker W\cap(D-D)=\{0\}.
+\]
+
+This requires:
+
+\[
+D\neq\varnothing.
+\]
+
+If \(D=\varnothing\), the restriction is vacuously injective, but:
+
+\[
+D-D=\varnothing.
+\]
+
+The empty-safe formulation is:
+
+\[
+\boxed{
+W|_D\text{ injective}
+\iff
+\ker W\cap(D-D)\subseteq\{0\}.
+}
+\]
+
+This is a minor correction, but it matters for the eventual formalization.
+
+We must consistently distinguish:
+
+- No admissible alternatives.
+- One admissible alternative.
+- Multiple indistinguishable alternatives.
+- Multiple distinguishable alternatives.
+
+These are not interchangeable states of investigation.
+
+---
+
+## 2.3 Balanced ternary: precision and robustness
+
+Gemini correctly proves that:
+
+\[
+W_N=(1,3,\ldots,3^{N-1})
+\]
+
+is injective on:
+
+\[
+D_N=\{-1,0,1\}^N.
+\]
+
+Its claims concerning noise sensitivity require correction. 
+
+The exact output range is:
+
+\[
+-\frac{3^N-1}{2}
+\leq W_N\delta
+\leq
+\frac{3^N-1}{2}.
+\]
+
+Every integer in this range occurs exactly once.
+
+Therefore the minimum separation between distinct outputs is:
+
+\[
+\mu_N=1.
+\]
+
+Under absolute bounded measurement error:
+
+\[
+|\widetilde r-r|\leq\eta,
+\]
+
+exact reconstruction remains possible whenever:
+
+\[
+\boxed{\eta<\frac12.}
+\]
+
+The exponentially small noise margin appears only after normalization.
+
+For example, define:
+
+\[
+\widehat W_N=\frac{W_N}{3^{N-1}}.
+\]
+
+Then:
+
+\[
+\widehat\mu_N=3^{-(N-1)}.
+\]
+
+The robust reconstruction condition becomes:
+
+\[
+\eta<\frac{1}{2\cdot3^{N-1}}.
+\]
+
+Thus the tradeoff is between:
+
+| Quantity | Unnormalized | Normalized |
+|---|---:|---:|
+| Scalar coordinates | 1 | 1 |
+| Largest coefficient | \(3^{N-1}\) | 1 |
+| Minimum separation | 1 | \(3^{-(N-1)}\) |
+| Distinguishable outputs | \(3^N\) | \(3^N\) |
+| Minimum information capacity | \(\lceil N\log_2 3\rceil\) bits | Same |
+
+**The obstruction is not scalar dimensionality. It is finite distinguishability under the supplied representation and measurement constraints.**
+
+This distinction will matter when we introduce the code papers.
+
+---
+
+## 2.4 A general robust demand-reconstruction theorem
+
+We can strengthen Gemini's zero-versus-nonzero detection theorem.
+
+Let:
+
+\[
+O:X\to\mathbb R^m
+\]
+
+be an observation map and:
+
+\[
+d:X\to Y
+\]
+
+a protected demand.
+
+Assume \(X\) is finite and the observation error is bounded by:
+
+\[
+\|\widetilde O-O(x)\|\leq\eta.
+\]
+
+Define the demand-relative separation margin:
+
+\[
+\mu_d=
+\min_{\substack{x,x'\in X\\d(x)\neq d(x')}}
+\|O(x)-O(x')\|.
+\]
+
+If no demand-conflicting pair exists, define:
+
+\[
+\mu_d=+\infty.
+\]
+
+Then:
+
+\[
+\boxed{
+\text{Robust exact demand reconstruction}
+\iff
+\mu_d>2\eta.
+}
+\]
+
+**Proof.**
+
+For every \(x\), the admissible observed values form a closed ball:
+
+\[
+B_\eta(O(x)).
+\]
+
+A decoder exists precisely when balls associated with different demand values do not intersect.
+
+In a normed vector space:
+
+\[
+B_\eta(u)\cap B_\eta(v)\neq\varnothing
+\iff
+\|u-v\|\leq2\eta.
+\]
+
+Therefore the decoder exists precisely when every demand-conflicting pair has separation greater than \(2\eta\).
+
+**PROVED.**
+
+This unifies several earlier constructions:
+
+| Previous construction | Specialization |
+|---|---|
+| Carrier collision | \(\eta=0\) |
+| Aggregate defect reconstruction | \(O(\delta)=W\delta\) |
+| Numerical precision obstruction | Observation balls overlap |
+| Conflict-pair separation | Distinguishing conflicting demand values |
+| Representation refinement | Increasing separation or removing collisions |
+| Robust verification | Preserving demand distinction under admissible errors |
+
+This is a candidate generalization of LGGR's representational obstruction, without assuming a particular physical interpretation.
+
+---
+
+# 3. LGGR IV: quantitative obstruction is not obstruction order
+
+Gemini's overlap result is useful:
+
+\[
+J^*=2(B-k^*),
+\]
+
+where:
+
+\[
+k^*=\max_{u\in U}
+\#\{b:u\in T_b\}.
+\]
+
+It correctly establishes that every inclusion-minimal inconsistent family of nonempty acceptable-answer sets has:
+
+\[
+J^*=2.
+\]
+
+
+
+This reveals an important limitation of the residual.
+
+## 3.1 The same residual can conceal arbitrarily high obstruction order
+
+For every \(n\geq2\), define:
+
+\[
+U_n=\{1,\ldots,n\},
+\]
+
+and:
+
+\[
+T_i=U_n\setminus\{i\}.
+\]
+
+Every proper subfamily intersects.
+
+The complete family does not:
+
+\[
+\bigcap_{i=1}^nT_i=\varnothing.
+\]
+
+Nevertheless:
+
+\[
+J^*=2
+\]
+
+for every \(n\).
+
+| Obstruction order | Minimum inconsistent subfamily | \(J^*\) |
+|---:|---:|---:|
+| 2 | 2 | 2 |
+| 3 | 3 | 2 |
+| 10 | 10 | 2 |
+| 100 | 100 | 2 |
+| \(n\) | \(n\) | 2 |
+
+Therefore:
+
+\[
+\boxed{
+J^*\text{ does not determine obstruction order}.
+}
+\]
+
+A scalar obstruction magnitude does not necessarily retain the structure of the obstruction.
+
+This is another instance of our own calculus applying to one of its diagnostics.
+
+---
+
+## 3.2 The residual has an exact deletion interpretation
+
+Define:
+
+\[
+r(\mathcal T)
+=
+\min\left\{
+|I|:
+\bigcap_{b\notin I}T_b\neq\varnothing
+\right\}.
+\]
+
+This is the minimum number of constraints that must be removed to make the remaining family jointly satisfiable.
+
+For finite nonempty \(U\):
+
+\[
+\boxed{
+r(\mathcal T)=B-k^*=\frac{J^*}{2}.
+}
+\]
+
+**Proof.**
+
+For a candidate \(u\in U\), the constraints that must be removed are precisely those not containing \(u\).
+
+Their number is:
+
+\[
+B-\#\{b:u\in T_b\}.
+\]
+
+Minimizing over \(u\) gives:
+
+\[
+r(\mathcal T)=B-k^*.
+\]
+
+**PROVED.**
+
+This supplies a precise operational interpretation of the overlap residual.
+
+It measures **minimum constraint-deletion count**, not necessarily:
+
+- Minimum information required for repair.
+- Minimum computational repair cost.
+- Minimum obstruction certificate size.
+- Obstruction order.
+- Minimum representational refinement.
+- Legitimacy of deleting any constraint.
+
+The last distinction is especially important.
+
+A mathematically sufficient deletion is not automatically a warranted deletion.
+
+---
+
+## 3.3 Weighted repair
+
+Introduce nonnegative deletion costs \(c_b\).
+
+Then:
+
+\[
+r_c(\mathcal T)
+=
+\min_{u\in U}
+\sum_{b:u\notin T_b}c_b.
+\]
+
+Equivalently:
+
+\[
+\boxed{
+r_c(\mathcal T)
+=
+\sum_b c_b
+-
+\max_{u\in U}
+\sum_{b:u\in T_b}c_b.
+}
+\]
+
+This is the weighted version of the deletion residual.
+
+But the costs are supplied.
+
+The calculus does not derive the relative importance of constraints from their existence.
+
+Moreover, if zero deletion costs are permitted:
+
+\[
+r_c=0
+\]
+
+need not imply global compatibility.
+
+For example:
+
+\[
+T_1=\{a\},\quad T_2=\{b\},
+\]
+
+with:
+
+\[
+c_1=0,\quad c_2=1.
+\]
+
+The intersection is empty, but deleting \(T_1\) costs zero.
+
+Again:
+
+\[
+\boxed{
+\text{Zero repair cost}\neq\text{absence of obstruction}.
+}
+\]
+
+---
+
+# 4. Quotient concealment requires a correction
+
+Gemini claims:
+
+\[
+J_Q^*=0<J_U^*
+\iff
+\Delta_q(\{T_b\})\neq\varnothing.
+\]
+
+This is false if \(\Delta_q\) retains its earlier definition as the image-intersection discrepancy:
+
+\[
+\Delta_q=
+\left(\bigcap_bq(T_b)\right)
+\setminus
+q\left(\bigcap_bT_b\right).
+\]
+
+### Countermodel
+
+Let:
+
+\[
+U=\{a,b,c\},
+\]
+
+\[
+T_1=\{a,b\},
+\qquad
+T_2=\{a,c\}.
+\]
+
+Define:
+
+\[
+q(a)=x,\qquad q(b)=q(c)=y.
+\]
+
+Then:
+
+\[
+T_1\cap T_2=\{a\},
+\]
+
+so:
+
+\[
+J_U^*=0.
+\]
+
+Also:
+
+\[
+q(T_1)=q(T_2)=\{x,y\},
+\]
+
+and:
+
+\[
+J_Q^*=0.
+\]
+
+Nevertheless:
+
+\[
+\Delta_q=\{y\}.
+\]
+
+The quotient has introduced a **spurious acceptable answer**, despite the original problem already being satisfiable.
+
+### Correct distinction
+
+| Phenomenon | Exact condition |
+|---|---|
+| Spurious quotient answer | \(\Delta_q\neq\varnothing\) |
+| Complete concealment of global inconsistency | \(\bigcap T_b=\varnothing\), but \(\bigcap q(T_b)\neq\varnothing\) |
+| Partial residual reduction | \(0<J_Q^*<J_U^*\) |
+| Residual preservation | \(J_Q^*=J_U^*\) |
+
+The correct biconditional is:
+
+\[
+\boxed{
+J_Q^*=0<J_U^*
+\iff
+\left(\bigcap_bT_b=\varnothing\right)
+\land
+\left(\Delta_q\neq\varnothing\right).
+}
+\]
+
+This is a substantive correction to T_new_overlap.
+
+---
+
+# 5. Finite descent: a major new foundational direction
+
+The reported LGGR IV result distinguishes:
+
+\[
+\forall x\neq y,\ \exists n:
+\pi_n(x)\neq\pi_n(y)
+\]
+
+from:
+
+\[
+\exists n,\ \forall x\neq y:
+\pi_n(x)\neq\pi_n(y).
+\]
+
+Gemini correctly recognizes the importance of this quantifier distinction. 
+
+However, reconstructing every element is stronger than reconstructing a particular demand.
+
+## 5.1 Demand-relative finite descent
+
+Let:
+
+\[
+\pi_n:X\to P_n
+\]
+
+be a sequence of increasingly informative representations.
+
+Let:
+
+\[
+d:X\to Y
+\]
+
+be a protected demand.
+
+Define the conflict set:
+
+\[
+C_d=
+\{(x,y):d(x)\neq d(y)\}.
+\]
+
+At stage \(n\), define the unresolved conflicts:
+
+\[
+C_n=
+\{(x,y)\in C_d:
+\pi_n(x)=\pi_n(y)\}.
+\]
+
+Under refinement:
+
+\[
+C_{n+1}\subseteq C_n.
+\]
+
+Finite descent exists precisely when:
+
+\[
+\boxed{
+\exists n,\quad C_n=\varnothing.
+}
+\]
+
+Joint separation of the tower gives only:
+
+\[
+\bigcap_nC_n=\varnothing.
+\]
+
+These are different statements.
+
+### Example
+
+Let:
+
+\[
+X=\mathbb Z,
+\qquad
+\pi_n(x)=x\bmod 2^n,
+\]
+
+and:
+
+\[
+d(x)=\mathbf1_{\{0\}}(x).
+\]
+
+Every nonzero integer is eventually distinguished from zero.
+
+But at every finite stage:
+
+\[
+\pi_n(0)=\pi_n(2^n),
+\]
+
+while:
+
+\[
+d(0)\neq d(2^n).
+\]
+
+Thus:
+
+\[
+C_n\neq\varnothing
+\]
+
+for every \(n\), despite:
+
+\[
+\bigcap_nC_n=\varnothing.
+\]
+
+**PROVED.**
+
+---
+
+## 5.2 Finite conflict sets eliminate moving-witness obstruction
+
+Suppose \(C_d\) is finite.
+
+If:
+
+\[
+C_{n+1}\subseteq C_n
+\]
+
+and:
+
+\[
+\bigcap_nC_n=\varnothing,
+\]
+
+then:
+
+\[
+\exists N,\quad C_N=\varnothing.
+\]
+
+**Proof.**
+
+Every conflicting pair \(c\in C_d\) is eliminated at some finite stage \(n_c\).
+
+Because \(C_d\) is finite, take:
+
+\[
+N=\max_{c\in C_d}n_c.
+\]
+
+By refinement, every conflicting pair has been eliminated by stage \(N\).
+
+**PROVED.**
+
+This identifies one precise condition under which eventual distinguishability becomes uniform finite distinguishability.
+
+But it does not provide an effective bound on \(N\) unless elimination stages are themselves bounded or obtainable.
+
+That distinction is fundamental for the future IR.
+
+---
+
+## 5.3 Compactness generalization
+
+There is a broader mathematical condition.
+
+Suppose the unresolved conflict sets \(C_n\) are closed subsets of a compact space \(C\), and:
+
+\[
+C_{n+1}\subseteq C_n.
+\]
+
+If every \(C_n\) is nonempty, the finite intersection property gives:
+
+\[
+\bigcap_nC_n\neq\varnothing.
+\]
+
+Therefore:
+
+\[
+\boxed{
+\bigcap_nC_n=\varnothing
+\Rightarrow
+\exists n,\ C_n=\varnothing.
+}
+\]
+
+**PROVED — conditional on compactness and closedness.**
+
+We should investigate whether the relevant compactness property can be formulated directly in terms of finite witnesses and finite obstruction certificates, without importing a topological container as a foundational primitive.
+
+Compactness here is a mathematical condition to investigate, not an assumed physical ontology.
+
+---
+
+# 6. Image-faithful reflection does not automatically compose
+
+Gemini reports that LGGR IV's existential image reflection weakens pointwise reflection. That distinction is valid.
+
+However, its reusable construction says that image-faithful reflection composes when images and faithfulness align, without establishing an exact composition law. 
+
+We need to examine this carefully.
+
+Let:
+
+\[
+f:X\to Y,\qquad g:Y\to Z.
+\]
+
+Let:
+
+\[
+V_X\subseteq X,\quad
+V_Y\subseteq Y,\quad
+V_Z\subseteq Z
+\]
+
+be valid elements.
+
+Define image faithfulness by:
+
+\[
+f(V_X)=V_Y\cap f(X).
+\]
+
+Similarly:
+
+\[
+g(V_Y)=V_Z\cap g(Y).
+\]
+
+Do these imply:
+
+\[
+(g\circ f)(V_X)
+=
+V_Z\cap(g\circ f)(X)?
+\]
+
+No.
+
+### Countermodel
+
+Take:
+
+\[
+X=\{x\},
+\quad
+Y=\{a,b\},
+\quad
+Z=\{z\}.
+\]
+
+Define:
+
+\[
+f(x)=a,
+\]
+
+\[
+g(a)=g(b)=z.
+\]
+
+Let:
+
+\[
+V_X=\varnothing,
+\quad
+V_Y=\{b\},
+\quad
+V_Z=\{z\}.
+\]
+
+Then:
+
+\[
+f(V_X)=\varnothing
+=
+V_Y\cap f(X).
+\]
+
+Also:
+
+\[
+g(V_Y)=\{z\}
+=
+V_Z\cap g(Y).
+\]
+
+Both maps are image-faithful.
+
+But:
+
+\[
+(g\circ f)(V_X)=\varnothing,
+\]
+
+whereas:
+
+\[
+V_Z\cap(g\circ f)(X)=\{z\}.
+\]
+
+Therefore the composite is not image-faithful.
+
+### Exact additional condition
+
+Given image faithfulness of \(f\) and \(g\), composite image faithfulness holds precisely when:
+
+\[
+\boxed{
+g(V_Y\cap f(X))
+=
+g(V_Y)\cap g(f(X)).
+}
+\]
+
+This is exactly the image-intersection preservation problem encountered in previous investigations.
+
+The new construction has returned us to an existing obstruction.
+
+That is a genuine consolidation result.
+
+---
+
+# 7. K24 must not become a new privileged foundation
+
+Gemini concludes that recursive verification cannot terminate legitimately without trusted base primitives. Pasted text(20261228-194623).txt
+
+This has not been established.
+
+It conflates at least four questions:
+
+| Question | Mathematical responsibility |
+|---|---|
+| Does a verification process terminate? | Termination |
+| Is a certificate valid relative to a rule? | Formal validity |
+| Does the verifier implement the rule? | Operational correctness |
+| Does the rule apply to the target phenomenon? | Applicability and warrant |
+
+A terminating verification process can be unsound.
+
+A sound formal derivation can be conditional.
+
+A correct verifier can receive incorrectly associated data.
+
+An accurate record can be insufficient for the protected demand.
+
+There is no demonstrated reason to collapse these into a universal trusted base.
+
+## 7.1 Conditional verification is not defective verification
+
+Suppose we establish:
+
+\[
+A\Rightarrow B.
+\]
+
+We do not need to establish \(A\) unconditionally to possess a valid theorem.
+
+Similarly:
+
+\[
+A\land V\Rightarrow C
+\]
+
+may establish a certificate result conditional on a verifier contract \(V\).
+
+The conditional result remains legitimate even if the investigation has not independently established \(V\).
+
+What must not happen is:
+
+\[
+A\land V\Rightarrow C
+\]
+
+being silently reported as:
+
+\[
+C.
+\]
+
+The obstruction is the loss of dependency information.
+
+This reconnects recursive verification to the active-warrant and support-antichain constructions from earlier investigations.
+
+---
+
+## 7.2 A finite verification graph does not establish truth
+
+Consider:
+
+\[
+A\Rightarrow B,
+\qquad
+B\Rightarrow A.
+\]
+
+Neither implication establishes \(A\) or \(B\) without further premises.
+
+Yet a finite cyclic graph can correctly represent these two conditional results.
+
+We must distinguish:
+
+- Circular derivation without support.
+- Mutually equivalent statements.
+- Recursive computation.
+- Fixed-point definitions.
+- Cyclic proof systems with explicit soundness conditions.
+- Conditional verification.
+
+A cycle is not intrinsically an obstruction.
+
+Its legitimacy depends on the inference rules and protected demand.
+
+The next investigation should examine **verification without absolute authority**, not assume that absolute authority must exist.
+
+---
+
+# 8. Where the four LGGR papers now fit
+
+Based on the supplied LGGR I–II papers and Gemini's account of III–IV:
+
+| Paper | Principal mathematical responsibility |
+|---|---|
+| LGGR I | Evaluator defects, weighted composition, aggregation and information loss |
+| LGGR II | Carrier obstruction, representational sufficiency and governance distinctions |
+| LGGR III | Representation transport, operational context and numerical realization |
+| LGGR IV | Finite descent, completion obstruction, reflection and quantitative compatibility |
+
+The emerging structure is considerably more coherent than four independent collections of results.
+
+We now have the following candidate chain:
+
+\[
+\text{Local records}
+\longrightarrow
+\text{Comparison}
+\longrightarrow
+\text{Representation}
+\longrightarrow
+\text{Composition}
+\longrightarrow
+\text{Obstruction}
+\longrightarrow
+\text{Refinement}
+\longrightarrow
+\text{Reflection}.
+\]
+
+But this chain is not yet a derivation.
+
+In particular, we have not established that these operations require a universal carrier, universal category, universal metric or universal verification system.
+
+That remains part of the investigation.
+
+---
+
+# 9. Updated cumulative ledger
+
+| ID | Result | Status |
+|---|---|---|
+| F126 | Collective separation makes the theory map injective on all interpretation subsets | **PROVED** |
+| F127 | Full collective separation requires at least \(|H|\) distinct constraints for finite \(H\) | **PROVED** |
+| F128 | Empty-safe kernel reconstruction criterion | **PROVED** |
+| F129 | Balanced ternary has unit absolute separation | **PROVED** |
+| F130 | Normalization introduces exponentially decreasing separation | **PROVED** |
+| F131 | Robust demand reconstruction iff conflicting observations are separated by more than \(2\eta\) | **PROVED** |
+| F132 | Minimal inconsistent families of arbitrary order can have identical overlap residual | **PROVED** |
+| F133 | Overlap residual equals twice minimum constraint-deletion count | **PROVED** |
+| F134 | Weighted constraint-deletion residual | **PROVED** |
+| F135 | Zero-cost repair need not imply absence of obstruction | **PROVED** |
+| F136 | Quotient discrepancy can introduce spurious answers without concealing global inconsistency | **PROVED** |
+| F137 | Corrected quotient-collapse criterion | **PROVED** |
+| F138 | Finite descent characterized by eventual elimination of all demand-conflicting pairs | **PROVED** |
+| F139 | Finite conflict sets eliminate moving-witness obstruction under monotone refinement | **PROVED** |
+| F140 | Compact closed conflict families provide uniform finite descent | **PROVED — CONDITIONAL** |
+| F141 | Image-faithful reflection does not generally compose | **PROVED** |
+| F142 | Exact image-faithful composition criterion | **PROVED** |
+| F143 | Conditional verification need not establish its premises unconditionally | **PROVED** |
+| F144 | Finite verification graphs do not establish unconditional truth | **PROVED** |
+| F145 | Necessity of a universal trusted verification base | **NOT ESTABLISHED** |
+| F146 | Endogenous acquisition of verification warrants | **OPEN** |
+| F147 | Unified calculus of finite descent, completion and reflection | **CONJECTURED** |
+
+---
+
+# 10. Prompt 010
+
+Introduce **LGGR V and VI** with this prompt. We should continue the reconciliation process while attacking the proposed trusted verification foundation.
+
+# FOUNDATIONAL INVESTIGATION 010
+
+## Finite descent, reflection, verification, and the limits of warrant
+
+### SYSTEM INSTRUCTIONS
+
+You are an independent mathematical interlocutor participating in a sustained foundational investigation into mathematics, representation, computation, and knowledge.
+
+Continue both directions of investigation:
+
+1. Bottom-up construction from explicitly supplied commitments, witnessed distinctions, comparisons, and obstructions.
+2. Top-down decomposition of independently developed mathematical papers into exact claims, reusable constructions, counterexamples, and operational requirements.
+
+The supplied papers are candidate mathematical knowledge.
+
+They are not axioms, privileged authorities, or predetermined foundations.
+
+Do not force agreement between the papers and the independently developed calculus.
+
+Retain disagreements as investigative targets.
+
+Use the classifications:
+
+- SUPPLIED
+- ASSUMED
+- DEFINED
+- DERIVED
+- PROVED
+- CHECKED
+- CONJECTURED
+- OPEN
+- WITHDRAWN
+
+Separate directly proved results from results reported in supplied papers.
+
+Do not claim to have compiled or executed formal or computational evidence that you have not compiled or executed.
+
+Every theorem must expose its premises.
+
+Every minimality claim must identify its comparison relation.
+
+Every complexity claim must identify its computational model and representation.
+
+Every impossibility theorem must identify the precise class of admissible observations, operations, and demands.
+
+Do not assume:
+
+- A completed universe of interpretations.
+- A completed universe of languages.
+- A universal trusted verification base.
+- A privileged observer.
+- A universal certifier.
+- Persistent identity.
+- A common ambient carrier.
+- A universal metric.
+- A universal probability space.
+- A universal category.
+- A universal notion of authority.
+- A completed hierarchy of investigative refinements.
+- That every investigative process terminates.
+
+Do not promote conditional mathematical validity into unconditional empirical knowledge.
+
+Prefer exact finite examples, complete proofs, constructive procedures, and explicit countermodels.
+
+Do not produce a literature survey.
+
+Do not produce an implementation architecture.
+
+Do not manufacture closure.
+
+---
+
+# PART I — REQUIRED CORRECTIONS TO INVESTIGATION 009
+
+## Correction 1 — Collective separation and theory reconstruction
+
+Let \((H,C,\models)\) be a satisfaction system.
+
+Suppose that for every \(h\in H\), there exists \(c_h\in C\) satisfying:
+
+\[
+\forall x\neq h,\quad x\models c_h,
+\]
+
+while:
+
+\[
+h\not\models c_h.
+\]
+
+Prove or refute that:
+
+\[
+\operatorname{Th}:\mathcal P(H)\to\mathcal P(C)
+\]
+
+is injective on all subsets.
+
+Handle the empty subset and empty interpretation family explicitly.
+
+Determine whether injectivity of the theory map implies the collective-separation condition.
+
+For finite \(H\), establish the exact lower bound on \(|C|\).
+
+Distinguish:
+
+- Pairwise model separation.
+- Collective model separation.
+- Reconstruction of arbitrary interpretation subsets.
+- Reconstruction of one protected interpretation family.
+- Operational acquisition of separating constraints.
+
+## Correction 2 — Empty-safe reconstruction
+
+Repair:
+
+\[
+W|_D\text{ injective}
+\iff
+\ker W\cap(D-D)=\{0\}.
+\]
+
+The empty-safe formulation is:
+
+\[
+W|_D\text{ injective}
+\iff
+\ker W\cap(D-D)\subseteq\{0\}.
+\]
+
+Distinguish empty, singleton, and nontrivial admissible families.
+
+Review previous reconstruction theorems for analogous empty-domain errors.
+
+## Correction 3 — Balanced ternary precision
+
+For:
+
+\[
+W_N=(1,3,\ldots,3^{N-1}),
+\]
+
+prove that the exact output range on ternary vectors is:
+
+\[
+\left[
+-\frac{3^N-1}{2},
+\frac{3^N-1}{2}
+\right]\cap\mathbb Z.
+\]
+
+Determine:
+
+- Number of distinct outputs.
+- Minimum absolute separation.
+- Minimum information capacity.
+- Coefficient magnitude.
+- Absolute noise tolerance.
+- Relative noise tolerance under a specified model.
+- Effect of normalization.
+- Bit complexity of encoding and decoding.
+
+Withdraw any claim that the unnormalized representation has exponentially small absolute separation.
+
+Investigate whether the balanced ternary representation is optimal under different supplied objectives.
+
+Do not confuse coordinate count with information capacity.
+
+## Correction 4 — Robust demand-relative reconstruction
+
+Let \(X\) be finite, \(O:X\to\mathbb R^m\), and \(d:X\to Y\).
+
+Suppose:
+
+\[
+\|\widetilde O-O(x)\|\leq\eta.
+\]
+
+Define:
+
+\[
+\mu_d=
+\min_{d(x)\neq d(y)}
+\|O(x)-O(y)\|,
+\]
+
+with \(\mu_d=+\infty\) when no conflicting pair exists.
+
+Prove or refute:
+
+\[
+\text{Robust exact reconstruction of }d
+\iff
+\mu_d>2\eta.
+\]
+
+Generalize to arbitrary admissible observation sets \(B(x)\).
+
+Investigate the exact criterion:
+
+\[
+B(x)\cap B(y)\neq\varnothing
+\Rightarrow
+d(x)=d(y).
+\]
+
+Extend to set-valued acceptable-answer demands.
+
+Do not assume pairwise acceptable-answer intersection is sufficient for a common decoder.
+
+## Correction 5 — Quantitative overlap versus obstruction order
+
+Let:
+
+\[
+J^*=2(B-k^*),
+\]
+
+where:
+
+\[
+k^*=\max_{u\in U}
+\#\{b:u\in T_b\}.
+\]
+
+For:
+
+\[
+T_i=\{1,\ldots,n\}\setminus\{i\},
+\]
+
+prove that every proper subfamily intersects, the full intersection is empty, and:
+
+\[
+J^*=2
+\]
+
+for every \(n\geq2\).
+
+Distinguish:
+
+- Obstruction existence.
+- Minimum inconsistent subfamily size.
+- Inclusion-minimal obstruction.
+- Maximum obstruction order.
+- Minimum constraint-deletion count.
+- Minimum information required for repair.
+- Minimum computational repair cost.
+
+Prove or refute:
+
+\[
+\frac{J^*}{2}
+=
+\min\left\{
+|I|:
+\bigcap_{b\notin I}T_b\neq\varnothing
+\right\}.
+\]
+
+Investigate weighted deletion:
+
+\[
+r_c=
+\min_{u\in U}
+\sum_{b:u\notin T_b}c_b.
+\]
+
+Prove the equivalent maximum-coverage formula.
+
+Handle zero costs.
+
+Do not infer permission to delete a constraint from the mathematical sufficiency of deleting it.
+
+## Correction 6 — Quotient discrepancy is not complete obstruction concealment
+
+Let:
+
+\[
+U=\{a,b,c\},
+\]
+
+\[
+T_1=\{a,b\},\quad T_2=\{a,c\},
+\]
+
+and:
+
+\[
+q(a)=x,\quad q(b)=q(c)=y.
+\]
+
+Then:
+
+\[
+J_U^*=J_Q^*=0,
+\]
+
+but:
+
+\[
+\Delta_q=
+\left(\bigcap_bq(T_b)\right)
+\setminus q\left(\bigcap_bT_b\right)
+=\{y\}.
+\]
+
+Verify the counterexample.
+
+Repair T_new_overlap.
+
+Distinguish:
+
+- Spurious quotient answers.
+- Partial residual reduction.
+- Complete concealment of global inconsistency.
+- Preservation of satisfiability.
+- Preservation of all acceptable answers.
+- Preservation of witness reconstruction.
+
+Determine the exact conditions for each.
+
+## Correction 7 — Demand-relative finite descent
+
+Let:
+
+\[
+\pi_n:X\to P_n
+\]
+
+be a monotone refinement sequence and \(d:X\to Y\) a protected demand.
+
+Define:
+
+\[
+C_n=
+\{(x,y):d(x)\neq d(y),\ \pi_n(x)=\pi_n(y)\}.
+\]
+
+Prove or refute:
+
+\[
+d\text{ factors through some finite stage}
+\iff
+\exists n,\ C_n=\varnothing.
+\]
+
+Distinguish:
+
+\[
+\bigcap_nC_n=\varnothing
+\]
+
+from:
+
+\[
+\exists n,\ C_n=\varnothing.
+\]
+
+Prove that finite conflict sets eliminate moving-witness obstruction under monotone refinement.
+
+Investigate the corresponding finite intersection property for compact closed conflict families.
+
+Distinguish:
+
+- Finite descent existence.
+- Uniform finite descent.
+- Computable descent bound.
+- Efficient acquisition.
+- Pointwise eventual separation.
+- Joint separation.
+- Demand-relative separation.
+
+Do not assume topology is a foundational primitive merely because compactness supplies a sufficient condition.
+
+## Correction 8 — Image-faithful reflection does not automatically compose
+
+Let:
+
+\[
+f:X\to Y,\qquad g:Y\to Z,
+\]
+
+with valid subsets \(V_X,V_Y,V_Z\).
+
+Assume:
+
+\[
+f(V_X)=V_Y\cap f(X),
+\]
+
+and:
+
+\[
+g(V_Y)=V_Z\cap g(Y).
+\]
+
+Consider:
+
+\[
+X=\{x\},\quad Y=\{a,b\},\quad Z=\{z\},
+\]
+
+\[
+f(x)=a,\quad g(a)=g(b)=z,
+\]
+
+\[
+V_X=\varnothing,\quad V_Y=\{b\},\quad V_Z=\{z\}.
+\]
+
+Verify that both maps are image-faithful but their composite is not.
+
+Prove or refute that the exact additional composition condition is:
+
+\[
+g(V_Y\cap f(X))
+=
+g(V_Y)\cap g(f(X)).
+\]
+
+Identify sufficient conditions:
+
+- Injectivity.
+- Relevant fiber saturation.
+- Image coverage.
+- Valid-preimage lifting.
+- Pointwise reflection.
+
+Determine which are necessary and which are merely sufficient.
+
+Relate the result to earlier image-intersection and quotient-discrepancy theorems.
+
+## Correction 9 — Decompose K24
+
+Withdraw any assertion that a universal trusted verification base has been established as necessary.
+
+Separate:
+
+1. Termination of verification.
+2. Formal validity of certificates.
+3. Soundness of inference rules.
+4. Correctness of verifier implementations.
+5. Correct execution.
+6. Association of witnesses with targets.
+7. Representation fidelity.
+8. Finite-stage reflection.
+9. Completion reflection.
+10. Empirical applicability.
+11. Resource availability.
+12. Preservation of dependency information.
+
+Investigate each independently.
+
+Do not assume these form one irreducible foundational commitment.
+
+---
+
+# PART II — CENTRAL FOUNDATIONAL QUESTION
+
+**What can an investigation legitimately establish through finite, conditional, and potentially revisable verification without presupposing an absolute verification authority, and under what conditions do verified results reflect back to the original demand rather than merely establishing facts about an auxiliary representation?**
+
+Investigate whether the same obstruction calculus can account for:
+
+- Numerical approximation.
+- Finite refinement.
+- Completion.
+- Conservative extension.
+- Witness verification.
+- Conditional warrant.
+- Reflection.
+- Failure of reflection.
+
+Do not assume that these phenomena are identical.
+
+Establish exact translations where possible.
+
+Preserve their differences where necessary.
+
+---
+
+# PART III — REQUIRED INVESTIGATIONS
+
+## Investigation A — General observation uncertainty
+
+Replace deterministic observations with admissible observation sets:
+
+\[
+O:X\to\mathcal P(R).
+\]
+
+For each \(x\), let \(A(x)\subseteq Y\) be its acceptable answers.
+
+Define the compatibility fiber:
+
+\[
+X_r=\{x:r\in O(x)\}.
+\]
+
+Investigate the existence of a decoder \(d:R\to Y\) satisfying:
+
+\[
+d(r)\in A(x)
+\]
+
+whenever \(r\in O(x)\).
+
+Determine the exact role of:
+
+\[
+\bigcap_{x\in X_r}A(x).
+\]
+
+Handle:
+
+- Empty observation sets.
+- Empty compatibility fibers.
+- Empty acceptable-answer sets.
+- Partial decoders.
+- Refusal.
+- Nonempty but ambiguous intersections.
+- Computable selection.
+- Resource-bounded selection.
+
+Recover deterministic observation and bounded-noise reconstruction as special cases.
+
+Do not introduce a probability distribution unless required by a supplied demand.
+
+## Investigation B — Robust refinement
+
+Let \(O_1,O_2\) be observation systems with uncertainty.
+
+Determine when adding observations removes an obstruction.
+
+Investigate whether:
+
+\[
+O'(x)=O_1(x)\times O_2(x)
+\]
+
+is justified when errors are correlated.
+
+Distinguish:
+
+- Independent error sets.
+- Jointly constrained error sets.
+- Adversarial bounded errors.
+- Correlated observations.
+- Redundant observations.
+- Conflicting observations.
+
+Prove exact refinement and preservation conditions.
+
+Construct counterexamples where assuming independent errors changes the conclusion.
+
+## Investigation C — Exact versus approximate arithmetic
+
+Investigate representation maps:
+
+\[
+q:A\to\widehat A.
+\]
+
+Distinguish:
+
+- Exact equality.
+- Represented equality.
+- Approximate equality.
+- Numerical zero.
+- Exact zero.
+- Sign preservation.
+- Order preservation.
+- Underflow.
+- Overflow.
+- Rounding.
+- Undefined numerical operations.
+
+Construct exact finite countermodels.
+
+Determine when a protected arithmetic predicate factors through \(q\).
+
+Investigate interval-valued and certificate-based arithmetic.
+
+Distinguish mathematical invalidity from inability to certify validity at the available precision.
+
+Do not assume approximate arithmetic is intrinsically inadequate.
+
+## Investigation D — Refinement towers
+
+Let:
+
+\[
+\pi_n:X\to P_n
+\]
+
+be a refinement tower.
+
+Investigate:
+
+- Finite-stage solvability.
+- Eventual solvability.
+- Uniform finite descent.
+- Pointwise finite descent.
+- Compatible finite witnesses.
+- Moving-witness obstructions.
+- Stabilization of unresolved conflict sets.
+- Bounds on stabilization.
+- Acquisition of a sufficient stage.
+
+Construct examples where:
+
+1. Every conflicting pair is eventually separated.
+2. No finite stage separates every conflicting pair.
+3. A finite stage exists but no supplied bound is available.
+4. A protected demand descends although full reconstruction does not.
+5. A refinement tower never resolves a particular obstruction.
+
+Investigate which finiteness or compactness conditions remove which failures.
+
+## Investigation E — Completion versus realization
+
+Let \(X\) be an original domain and \(\widehat X\) an auxiliary completion or extension.
+
+Let:
+
+\[
+\eta:X\to\widehat X.
+\]
+
+Distinguish:
+
+- Finite-stage witness.
+- Compatible thread.
+- Completion witness.
+- Original-domain witness.
+- Membership in the image of \(\eta\).
+- Valid-preimage existence.
+- Valid-preimage reconstruction.
+- Effective witness acquisition.
+
+Reconstruct the exact example:
+
+\[
+3x+1\equiv0\pmod{2^n}.
+\]
+
+Separate finite congruence solvability, compatible completion, and integer realization.
+
+Investigate alternative examples not requiring number-theoretic completion.
+
+Do not assume that every auxiliary witness should descend to the original domain.
+
+Sometimes the auxiliary demand is genuinely different.
+
+## Investigation F — Finite witness extraction
+
+Suppose a global property follows from an infinite family of supplied constraints.
+
+Investigate when a finite subfamily suffices.
+
+Distinguish:
+
+- Finite answer-space certificates.
+- Logical compactness.
+- Topological compactness.
+- Finite intersection properties.
+- Algebraic finite generation.
+- Effective compactness.
+- Computable witness extraction.
+
+Do not identify these merely because they involve finiteness.
+
+Construct counterexamples separating mathematical existence from effective extraction.
+
+Determine which forms of finite witness extraction are relevant to finite descent.
+
+## Investigation G — Verification as conditional derivation
+
+Let a verification record have the form:
+
+\[
+\Gamma\vdash C.
+\]
+
+Distinguish:
+
+- Derivation validity.
+- Truth of premises.
+- Active support.
+- Applicability of premises.
+- Association of premises with the target.
+- Operational verification.
+- Empirical warrant.
+
+Investigate the preservation of conditional results under:
+
+- Adding premises.
+- Retracting premises.
+- Replacing a verifier.
+- Revising an observation.
+- Changing a representation.
+- Transporting a certificate.
+
+Relate this to the earlier active-warrant and minimal-support-antichain constructions.
+
+Prove that loss of a supporting premise does not necessarily establish the falsity of the conclusion.
+
+## Investigation H — Verification graphs
+
+Construct finite and infinite verification graphs.
+
+Distinguish:
+
+- Acyclic derivation graphs.
+- Cyclic unsupported assertions.
+- Mutually equivalent propositions.
+- Recursive definitions.
+- Fixed-point constructions.
+- Cyclic proof systems with supplied soundness conditions.
+- Conditional verification chains.
+
+Determine what graph properties establish termination.
+
+Determine what additional inference properties establish soundness.
+
+Construct examples of:
+
+1. Terminating but unsound verification.
+2. Nonterminating but partially sound verification.
+3. Cyclic implications without unconditional support.
+4. Finite conditional proofs with unverified premises.
+5. Sound verification of an incorrectly associated record.
+
+Do not infer truth from graph acyclicity.
+
+Do not infer invalidity from graph cyclicity alone.
+
+## Investigation I — Verification without universal authority
+
+Investigate whether an investigator can retain legitimate conditional knowledge without resolving every dependency.
+
+Define precise distinctions between:
+
+- Established conditional theorem.
+- Verified relative to supplied premises.
+- Operationally checked.
+- Empirically supported.
+- Unsupported assertion.
+- Suspended conclusion.
+- Refusal.
+- Contradicted claim.
+
+Determine whether these distinctions can be maintained without an ultimate global verifier.
+
+Do not confuse absence of absolute certainty with absence of mathematical knowledge.
+
+Investigate what additional commitments are needed to promote a conditional result into an operationally actionable result.
+
+Do not infer actual authority from mathematical validity.
+
+## Investigation J — Reflection composition
+
+Develop exact composition laws for:
+
+- Pointwise preservation.
+- Pointwise reflection.
+- Existential image faithfulness.
+- Witness lifting.
+- Witness reconstruction.
+- Partial reflection.
+- Approximate reflection.
+- Demand-relative reflection.
+
+Identify which form categories under supplied assumptions.
+
+Identify which fail to compose.
+
+Construct smallest finite counterexamples.
+
+Investigate whether additional interface data restores composition.
+
+Do not force all reflection notions into one structure.
+
+## Investigation K — Quantitative obstruction and repair
+
+Investigate whether a scalar residual can determine:
+
+- Obstruction existence.
+- Obstruction order.
+- Obstruction location.
+- Number of independent obstructions.
+- Minimum deletion repair.
+- Minimum refinement repair.
+- Minimum weighted repair.
+- Minimum authorized repair.
+
+Construct examples with identical residuals but different answers to these demands.
+
+Investigate vector-valued and set-valued residuals.
+
+Determine when an obstruction representation is sufficient for a specified repair demand.
+
+Distinguish measuring an obstruction from diagnosing it.
+
+Distinguish diagnosing an obstruction from establishing a warranted repair.
+
+## Investigation L — Representation and completion as conservative transformations
+
+Relate the following constructions to the earlier conservative-extension calculus:
+
+- Numerical representation.
+- Quotient representation.
+- Refinement.
+- Closure.
+- Completion.
+- Auxiliary variables.
+- Proof extension.
+- Operational abstraction.
+
+For each determine:
+
+- Original language.
+- Extended language.
+- Original obligations.
+- Preserved obligations.
+- New obligations.
+- Lost distinctions.
+- Expansion witness.
+- Reduct.
+- Reflection witness.
+- Operational availability.
+
+Construct examples where an extension is conservative for one demand but not another.
+
+Do not assume completion is conservative merely because the original domain embeds into it.
+
+---
+
+# PART IV — INTEGRATION OF LGGR I–VI
+
+Analyze all supplied LGGR papers.
+
+Retain the exact results established from LGGR I–IV.
+
+Introduce the newly supplied LGGR V and VI without assuming their results are correct, independent, or foundationally necessary.
+
+## A. Atomic claim extraction
+
+For each substantial mathematical claim record:
+
+- Source and section.
+- Original terminology.
+- Exact statement.
+- Premises.
+- Conclusion.
+- Proof.
+- Counterexamples.
+- Formal verification status.
+- Operational requirements.
+- Empirical requirements.
+- Scope limitations.
+
+## B. Reconciliation
+
+Classify each claim as:
+
+- IDENTICAL
+- SPECIALIZATION
+- GENERALIZATION
+- INDEPENDENT
+- CONFLICT
+- UNPROVED CONNECTION
+- OPERATIONAL REALIZATION
+- EMPIRICAL COMMITMENT
+- REDUNDANT PRESENTATION
+
+Every claimed equivalence requires explicit translations in both directions.
+
+Every claimed generalization requires identification of the strictly weaker premises or strictly stronger conclusion.
+
+Common terminology is not evidence of mathematical equivalence.
+
+## C. Linear and nonlinear observation
+
+If the supplied papers introduce linear projections, kernels, nonlinear post-processing, or blind spots, investigate their relationship to:
+
+\[
+O(x)=O(y)
+\Rightarrow
+d(x)=d(y),
+\]
+
+and:
+
+\[
+\ker W\cap(D-D)\subseteq\{0\}.
+\]
+
+Distinguish:
+
+- Linear reconstruction.
+- Nonlinear reconstruction.
+- Finite admissible families.
+- Full ambient vector spaces.
+- Exact reconstruction.
+- Demand-relative reconstruction.
+- Robust reconstruction.
+- Computationally obtainable reconstruction.
+
+Do not assume full linear rank is necessary for every reconstruction problem.
+
+Do not assume nonlinear post-processing can recover distinctions already eliminated by its input representation.
+
+Prove the relevant conditions.
+
+## D. Reverse reductions
+
+For every paper construction investigate:
+
+1. Can the current foundational calculus derive it?
+2. Can it derive the corresponding foundational result?
+3. Are additional premises required?
+4. Is information lost?
+5. Is operational availability lost?
+6. Is the correspondence exact?
+7. Does the construction require genuinely new mathematical structure?
+
+Record failed reductions.
+
+## E. Consolidation
+
+Identify the smallest defensible collection of mathematical constructions accounting for the surviving results.
+
+Do not assume a smallest collection exists.
+
+Distinguish:
+
+- Mathematical redundancy.
+- Representational redundancy.
+- Computational redundancy.
+- Operational value.
+- Verification value.
+- Historical provenance.
+
+Do not eliminate operationally valuable constructions merely because their mathematical theorem is redundant.
+
+---
+
+# PART V — CROSS-DOMAIN TESTS
+
+Test the surviving constructions in seven domains:
+
+1. Baking: abstract measurement uncertainty, derived quantities, and recipe constraints.
+2. Chemistry: abstract conservation equations, hidden mechanisms, and representational refinement.
+3. Oncology: strictly abstract heterogeneous observation and response models, with no clinical recommendations.
+4. Mathematical proof: conditional derivations, proof checking, finite witness extraction, and conservative extension.
+5. Experimental comparisons: local records, comparison operations, calibration, interval association, and reflection.
+6. Finite probability and quantum representations: marginal compatibility, projection, reconstruction, approximation, and joint representation.
+7. Computation: numerical realization, execution traces, partial operations, contextual equivalence, verification, and refinement.
+
+For each domain identify:
+
+- Supplied objects.
+- Observations.
+- Protected demand.
+- Admissible uncertainty.
+- Representation.
+- Witnesses.
+- Obstructions.
+- Available refinements.
+- Reflection conditions.
+- Domain-specific commitments.
+
+Do not claim universal transfer from analogy.
+
+Provide an exact mathematical translation or classify the connection as conjectural.
+
+---
+
+# PART VI — THREE-ROLE ADVERSARIAL REVIEW
+
+## Reviewer
+
+Identify the strongest exact results.
+
+Expose all premises.
+
+Separate mathematical existence, constructive acquisition, verification, operational availability, and empirical warrant.
+
+## Adversary
+
+Attack every substantial claim.
+
+Search specifically for:
+
+- Hidden completed interpretation families.
+- Hidden nonempty-domain assumptions.
+- Hidden finite conflict sets.
+- Hidden monotone refinement.
+- Hidden compactness.
+- Hidden closedness.
+- Hidden effective compactness.
+- Hidden exact arithmetic.
+- Hidden infinite precision.
+- Hidden independent errors.
+- Hidden injectivity.
+- Hidden saturation.
+- Hidden image coverage.
+- Hidden witness selection.
+- Hidden termination.
+- Hidden soundness.
+- Hidden trusted authority.
+- Hidden empirical applicability.
+- Hidden universal carriers.
+- Hidden common comparison spaces.
+- Hidden persistent identity.
+- Pairwise separation confused with collective separation.
+- Pointwise separation confused with uniform separation.
+- Finite-stage solvability confused with completion.
+- Completion confused with original-domain realization.
+- Existential reflection confused with pointwise reflection.
+- Individual reflection confused with compositional reflection.
+- Scalar residual confused with obstruction structure.
+- Minimum deletion count confused with minimum repair cost.
+- Zero repair cost confused with absence of obstruction.
+- Mathematical repair confused with authorized repair.
+- Conditional proof confused with unconditional truth.
+- Verification termination confused with verification soundness.
+- Mathematical proof confused with correct execution.
+- Representation validity confused with target applicability.
+- Reported formal verification confused with independently executed verification.
+- Shared mathematical terminology confused with exact equivalence.
+
+Construct explicit countermodels.
+
+## Response
+
+Repair, weaken, or withdraw every attacked claim.
+
+Retain only the exact surviving mathematical content.
+
+Do not defend an attractive unification against a valid counterexample.
+
+---
+
+# PART VII — REQUIRED OUTPUT
+
+## A. Revised commitment ledger
+
+Retain previous identifiers where appropriate.
+
+Decompose K24.
+
+For every commitment record:
+
+- Precise meaning.
+- Level.
+- Dependencies.
+- Status.
+- Eliminability.
+- Consequence of elimination.
+
+## B. Corrections ledger
+
+Respond individually to Corrections 1–9.
+
+Provide complete mathematical justification.
+
+## C. Exact theorem ledger
+
+For every theorem provide:
+
+- Identifier.
+- Statement.
+- Premises.
+- Proof.
+- Scope.
+- Limitations.
+- Relationship to earlier results.
+
+## D. Countermodel ledger
+
+For every countermodel provide:
+
+- Identifier.
+- Target claim.
+- Explicit structure.
+- Exact evaluation.
+- Refuted implication.
+- Scope.
+
+## E. Paper reconciliation ledger
+
+For each substantial LGGR I–VI result provide:
+
+- Source.
+- Exact claim.
+- Classification.
+- Corresponding foundational result.
+- Forward reduction.
+- Reverse reduction.
+- Additional premises.
+- Information loss.
+- Operational differences.
+- Verification status.
+- Remaining obstruction.
+
+## F. Reusable mathematical constructions
+
+For each surviving construction provide:
+
+- Inputs.
+- Warrants.
+- Transformation.
+- Output.
+- Preservation theorem.
+- Reflection theorem.
+- Composition laws.
+- Failure conditions.
+- Verification status.
+- Acquisition status.
+
+## G. Antibody ledger
+
+For every invalid inference provide:
+
+- Invalid inference.
+- Counterexample.
+- Corrected inference.
+- Required premises.
+- Scope.
+
+## H. Descent and reflection matrix
+
+Compare:
+
+- Pointwise separation.
+- Uniform finite separation.
+- Finite-stage solvability.
+- Compatible finite witnesses.
+- Completion solvability.
+- Original-domain realization.
+- Image faithfulness.
+- Pointwise reflection.
+- Operational reconstruction.
+- Computable acquisition.
+- Robust reconstruction.
+
+Mark every unsupported implication.
+
+## I. Verification matrix
+
+For every verification construction identify what is established concerning:
+
+- Formal validity.
+- Premise truth.
+- Active support.
+- Soundness.
+- Termination.
+- Correct execution.
+- Witness association.
+- Representation fidelity.
+- Empirical applicability.
+- Authorization.
+- Resource availability.
+
+Do not collapse these properties.
+
+## J. Cross-domain findings
+
+Identify only constructions supported by exact mathematical translations.
+
+## K. Consolidation ledger
+
+Identify:
+
+- Results that remain distinct.
+- Results that can be unified.
+- Mathematically redundant results.
+- Operationally valuable representations.
+- Conflicts.
+- Missing structures.
+- Unresolved acquisition problems.
+
+## L. Earliest unresolved boundary
+
+Identify the earliest actual unresolved commitment.
+
+Do not assume that a universal trusted verification base is necessary.
+
+Do not assume that K24 survives decomposition.
+
+## M. Next investigation
+
+Return exactly one foundational question arising from the actual unresolved boundary.
+
+---
+
+# FINAL INSTRUCTION
+
+The investigation is not seeking an absolute authority from which every mathematical or empirical claim can be derived.
+
+It is investigating what can legitimately be established from supplied commitments, witnessed distinctions, comparisons, constraints, transformations, and failures.
+
+When an obstruction is witnessed, determine precisely what has failed.
+
+When structure is generated, determine precisely what has been introduced.
+
+When a representation is extended, determine what is preserved.
+
+When a representation is eliminated, determine what remains reconstructible.
+
+When a witness exists in an auxiliary representation, determine whether and how it reflects back to the original obligation.
+
+When a verification result is conditional, preserve its dependencies.
+
+When an obstruction cannot be removed, do not replace the original demand and report success.
+
+Continue reconciling the independently developed calculus with LGGR I–VI.
+
+Do not merely assimilate the papers.
+
+Use them to attack, extend, compress, and test the developing foundations.
+
+Determine whether the surviving mathematical content can be expressed through a smaller collection of reusable constructions.
+
+Do not assume that it can.
+
+Expose every remaining commitment.
+
+Do not manufacture closure.
+
+---
+
+# 11. The emerging mathematical core
+
+After nine investigations, I would provisionally reduce the growing catalogue to the following mathematical responsibilities.
+
+| Operation | Question |
+|---|---|
+| Distinguish | What differences are witnessed? |
+| Compare | What correspondence is warranted? |
+| Represent | Which distinctions are retained? |
+| Compose | Can local constructions coexist globally? |
+| Detect | Which protected obligations fail? |
+| Refine | Which additional distinctions remove an obstruction? |
+| Close | What follows without introducing independent assumptions? |
+| Lift | What structure can be introduced conservatively? |
+| Forget | What structure can be eliminated safely? |
+| Reflect | Does an auxiliary result establish an original obligation? |
+| Verify | What conclusion follows from which retained commitments? |
+| Revise | What must change when the current commitments become inadequate? |
+
+These twelve operations are not proposed as primitives. They are candidates for further reduction.
+
+In particular, the failure of image-faithful reflection to compose is encouraging mathematically: its exact repair condition is an image-intersection theorem we already encountered several rounds ago.
+
+We are beginning to find the same mathematical obstruction appearing in independently developed parts of the research.
+
+That is stronger evidence of a common calculus than merely finding similar terminology.
+
+**Verification limitations:** I reviewed Gemini's complete Investigation 009 response. LGGR III and IV were supplied to Gemini but not directly attached here, so my assessment of their contents is based on Gemini's reported extraction, not an independent source audit. The new proofs and countermodels above are manually checked, not Lean-verified. I deliberately redirected the next investigation away from assuming a universal trusted verification base. No repository changes have been made.
+
+---
+
+## Response
+
+
+
+---

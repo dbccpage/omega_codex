@@ -1,17 +1,3 @@
-/-!
-# Local Green, Global Red IV: Finite-Stage Solvability and Completion-Relative Obstruction
-Formalization of the core mathematical claims:
-1. Finite descent definition and moving-witness collision criterion
-2. Finite-stage arithmetic identity: 3 * x_n + 1 = (-2)^n
-3. Finite-stage divisibility: 2^n | (3 * x_n + 1)
-4. Successive stage compatibility: 2^n | (x_{n+1} - x_n)
-5. Impossibility of an integral global solution: ¬ ∃ z : Int, ∀ n : Nat, 2^n | (3 * z + 1)
-6. Reflection descent is a definition. Image-level faithfulness is `valid_reflection_iff`
-7. Finite-chain pullback: one top element and a finite list of transitions yield a nonempty compatible thread
-8. Finite overlap identity: the integer expressions agree, and k=B yields a common element
-9. Original-carrier repair cost: |x_n| = (2^n - (-1)^n) / 3, and it is minimal in the stage class
--/
-
 namespace LggrIV
 
 /-- Definition 2.1: A defect D has finite descent through {proj_i} if it factors through some stage i. -/
