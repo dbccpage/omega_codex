@@ -151,9 +151,23 @@ theorem uncommitted_join_exists_iff {Z : Type} (K₁ K₂ : Uncommitted Z) :
 
 /-! ## 4. Exact certified transition invariant (`F449`) -/
 
+/-- Reflexive-transitive closure of a one-step transition relation `R`. -/
+inductive RStar {S : Type} (R : S → S → Prop) : S → S → Prop
+  | refl (s : S) : RStar R s s
+  | step {s u t : S} (h1 : R s u) (h2 : RStar R u t) : RStar R s t
+
+/-- (`F449`) One-step preservation of `Valid` holds iff every finite `RStar`
+    execution trace from a `Valid` state preserves `Valid`. -/
 theorem certified_transition_invariant {S : Type} (Valid : S → Prop) (R : S → S → Prop) :
     (∀ s s', Valid s → R s s' → Valid s') ↔
-    (∀ s s', Valid s → R s s' → Valid s') := Iff.rfl
+    (∀ s s', Valid s → RStar R s s' → Valid s') := by
+  constructor
+  · intro hStep s s' hVs hTrace
+    induction hTrace with
+    | refl _ => exact hVs
+    | step h1 _ ih => exact ih (hStep _ _ hVs h1)
+  · intro hAll s s' hVs h1
+    exact hAll s s' hVs (RStar.step h1 (RStar.refl _))
 
 /-! ## 5. Particular vs universal transfer (`F427`, `F454`) & separations (`F450`, `F453`) -/
 

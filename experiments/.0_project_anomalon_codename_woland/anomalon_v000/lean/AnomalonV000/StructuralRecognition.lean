@@ -161,11 +161,29 @@ theorem f485_query_lower_bound {n : Nat} (t : BitQueryTree n)
 
 /-! ## 4. Conditional dispatch (`F486`) & embedding collision (`F489`) -/
 
-/-- (`F486`) Soundness of table dispatch through a fiber-adequate normalizer `q`. -/
-theorem dispatch_sound_of_kernel {P : Type} {k : Nat}
-    (q : P → Fin k) (A : P → Bool) (table : Fin k → Bool)
-    (hTable : ∀ p, table (q p) = A p) :
-    ∀ p, table (q p) = A p := hTable
+/-- Executable finite dispatch table built by choosing a representative per normal-form fiber. -/
+def dispatchTable {m k : Nat} (q : Fin m → Fin k) (A : Fin m → Bool) (c : Fin k) : Bool :=
+  match (List.finRange m).find? (fun p => decide (q p = c)) with
+  | some p => A p
+  | none => false
+
+/-- (`F486`) Exact fiber-adequacy criterion for executable table dispatch through `q`. -/
+theorem dispatch_sound_of_kernel {m k : Nat} (q : Fin m → Fin k) (A : Fin m → Bool) :
+    (∀ p₁ p₂ : Fin m, q p₁ = q p₂ → A p₁ = A p₂) ↔
+    (∀ p : Fin m, dispatchTable q A (q p) = A p) := by
+  constructor
+  · intro hKer p
+    unfold dispatchTable
+    cases hf : (List.finRange m).find? (fun x => decide (q x = q p)) with
+    | some p' =>
+      have hp' : q p' = q p := by
+        simpa [decide_eq_true_eq] using List.find?_some hf
+      exact hKer p' p hp'
+    | none =>
+      have hno := List.find?_eq_none.mp hf p (List.mem_finRange p)
+      simp at hno
+  · intro hTab p₁ p₂ heq
+    rw [← hTab p₁, ← hTab p₂, heq]
 
 /-- (`F489`) Embedding collision blocks exact applicability recovery (parallel to
     canonical owner `Aleph.Obstruction.O_blocks_factors`). -/
@@ -204,15 +222,60 @@ theorem cm25_nonunique_min_signatures :
   · intro h; have := h 0 3 (by decide); exact absurd this (by decide)
   · intro h; have := h 1 3 (by decide); exact absurd this (by decide)
 
-/-- (`CM26`, `F498`) Non-unique minimal sufficient context: both `{g₁}` (`AᵀA = I`) and
-    `{g₂}` (`det(A) = 1`) individually suffice to license invertibility, and neither
-    is contained in the other. -/
+/-- (`CM26`, `F498`) Concrete 2×2 integer matrix predicates: both orthogonality (`AᵀA = I`)
+    and unit determinant (`det A = 1`) individually imply `det A ≠ 0`, and neither
+    condition implies the other. -/
+def isOrthogonal2x2 (m : Int × Int × Int × Int) : Prop :=
+  m.1 * m.1 + m.2.2.1 * m.2.2.1 = 1 ∧
+  m.2.1 * m.2.1 + m.2.2.2 * m.2.2.2 = 1 ∧
+  m.1 * m.2.1 + m.2.2.1 * m.2.2.2 = 0
+
+def isUnitDet2x2 (m : Int × Int × Int × Int) : Prop :=
+  det2x2 m = 1
+
+theorem orthogonal2x2_det_sq_eq_one (m : Int × Int × Int × Int) (h : isOrthogonal2x2 m) :
+    det2x2 m * det2x2 m = 1 := by
+  rcases m with ⟨a, b, c, d⟩
+  rcases h with ⟨h1, h2, h3⟩
+  have hlagrange :
+      (a * d - b * c) * (a * d - b * c) + (a * b + c * d) * (a * b + c * d) =
+      (a * a + c * c) * (b * b + d * d) := by
+    have t1 : (a * d - b * c) * (a * d - b * c) =
+        a * (a * (d * d)) + b * (b * (c * c)) - (a * (b * (c * d)) + a * (b * (c * d))) := by
+      simp [Int.mul_sub, Int.mul_left_comm, Int.mul_comm]
+      omega
+    have t2 : (a * b + c * d) * (a * b + c * d) =
+        a * (a * (b * b)) + c * (c * (d * d)) + (a * (b * (c * d)) + a * (b * (c * d))) := by
+      simp [Int.mul_add, Int.mul_left_comm, Int.mul_comm]
+      omega
+    have t3 : (a * a + c * c) * (b * b + d * d) =
+        a * (a * (b * b)) + a * (a * (d * d)) + b * (b * (c * c)) + c * (c * (d * d)) := by
+      simp [Int.mul_add, Int.mul_left_comm, Int.mul_comm]
+      omega
+    omega
+  change (a * d - b * c) * (a * d - b * c) = 1
+  rw [h1, h2, h3] at hlagrange
+  simp at hlagrange
+  exact hlagrange
+
 theorem cm26_nonunique_min_context :
-    let suffices1 : Bool → Bool → Prop := fun g1 _ => g1 = true
-    let suffices2 : Bool → Bool → Prop := fun _ g2 => g2 = true
-    (suffices1 true false ∧ ¬ suffices2 true false) ∧
-    (suffices2 false true ∧ ¬ suffices1 false true) := by
-  decide
+    (∀ m, isOrthogonal2x2 m → det2x2 m ≠ 0) ∧
+    (∀ m, isUnitDet2x2 m → det2x2 m ≠ 0) ∧
+    (let mRefl : Int × Int × Int × Int := (1, 0, 0, -1)
+     let mShear : Int × Int × Int × Int := (1, 1, 0, 1)
+     (isOrthogonal2x2 mRefl ∧ ¬ isUnitDet2x2 mRefl) ∧
+     (isUnitDet2x2 mShear ∧ ¬ isOrthogonal2x2 mShear)) := by
+  refine ⟨?_, ?_, ?_⟩
+  · intro m hO hZ
+    have hsq := orthogonal2x2_det_sq_eq_one m hO
+    rw [hZ] at hsq
+    simp at hsq
+  · intro m hU hZ
+    unfold isUnitDet2x2 at hU
+    rw [hZ] at hU
+    cases hU
+  · unfold isOrthogonal2x2 isUnitDet2x2 det2x2
+    decide
 
 /-- (`CM27`, `F498`) Exact rational sparse-wire LLM channel break-even:
     `(L_E/K + T_E) / p_acc(E)`:

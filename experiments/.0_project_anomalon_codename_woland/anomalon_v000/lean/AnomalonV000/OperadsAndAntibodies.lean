@@ -202,10 +202,32 @@ theorem antibody_not_domain_impossibility :
 
 /-! ## 4. Two-signal soundness (`F423`) & Treg rational FDP gate (`F406`) -/
 
-/-- (`F423`) Exact two-signal soundness criterion: conjunction is sound iff `M₁ ∩ M₂ ⊆ F`. -/
-theorem two_signal_sound_iff {X : Type} (M₁ M₂ F : X → Prop) :
-    (∀ x, (M₁ x ∧ M₂ x) → F x) ↔ (∀ x, M₁ x → M₂ x → F x) :=
-  ⟨fun h x h1 h2 => h x ⟨h1, h2⟩, fun h x ⟨h1, h2⟩ => h x h1 h2⟩
+/-- (`F423`) Exact two-signal soundness criterion (constructive over `Bool` predicates):
+    conjunction is sound iff the two detectors' false-positive sets are disjoint. -/
+theorem two_signal_sound_iff {X : Type} (M₁ M₂ F : X → Bool) :
+    (∀ x, (M₁ x && M₂ x) = true → F x = true) ↔
+    (∀ x, ¬ ((M₁ x = true ∧ F x = false) ∧ (M₂ x = true ∧ F x = false))) := by
+  constructor
+  · intro hSound x ⟨⟨h1, hF⟩, ⟨h2, _⟩⟩
+    have hT := hSound x (by simp [h1, h2])
+    rw [hF] at hT
+    cases hT
+  · intro hDisj x hAnd
+    simp only [Bool.and_eq_true] at hAnd
+    cases hF : F x with
+    | true => rfl
+    | false => exact False.elim (hDisj x ⟨⟨hAnd.1, hF⟩, ⟨hAnd.2, hF⟩⟩)
+
+/-- (`F423` witness) On `Fin 3` with `F = {0}`, `M₁ = {0, 1}` and `M₂ = {0, 2}` each
+    admit a false positive, yet their conjunction has zero false positives. -/
+theorem f423_individually_unsound_jointly_sound :
+    let F : Fin 3 → Bool := fun x => decide (x.val = 0)
+    let M₁ : Fin 3 → Bool := fun x => decide (x.val = 0 ∨ x.val = 1)
+    let M₂ : Fin 3 → Bool := fun x => decide (x.val = 0 ∨ x.val = 2)
+    (∃ x : Fin 3, M₁ x = true ∧ F x = false) ∧
+    (∃ x : Fin 3, M₂ x = true ∧ F x = false) ∧
+    (∀ x : Fin 3, (M₁ x && M₂ x) = true → F x = true) := by
+  decide
 
 /-- (`F423`) Independent nonzero false-positive rates still yield nonzero joint error:
     `1/2 * 1/2 = 1/4 > 0`. -/

@@ -1,0 +1,177 @@
+import AnomalonV000.Core
+import AnomalonV000.Acquisition
+import AnomalonV000.DirectedAdversarialRepair
+import AnomalonV000.GenerativeAndConservative
+import AnomalonV000.ContextualRewritingAndTapes
+import AnomalonV000.CertifiedLearning
+import AnomalonV000.OperadsAndAntibodies
+import AnomalonV000.StructuralRecognition
+import AnomalonV000.CompositionalGeneration
+
+/-!
+# AnomalonV000 Axiom Audit
+
+Reports `#print axioms` for every principal theorem, executable correctness theorem,
+and finite countermodel across all nine modules of `AnomalonV000`.
+Expected: every declaration depends only on a subset of `{propext, Classical.choice, Quot.sound}`
+(or no axioms at all). Zero `sorryAx`, zero custom axioms.
+-/
+
+-- AnomalonV000.Core
+#print axioms AnomalonV000.Core.BitSet.compl_compl
+#print axioms AnomalonV000.Core.BitSet.mem_allSubsets
+#print axioms AnomalonV000.Core.BitSet.card_lt_of_ssubset
+#print axioms AnomalonV000.Core.BitSet.weight_lt_of_ssubset_pos
+#print axioms AnomalonV000.Core.exists_max_key
+#print axioms AnomalonV000.Core.exists_min_key
+#print axioms AnomalonV000.Core.QFrac.le_of_mul_le
+#print axioms AnomalonV000.Core.galois_iff
+#print axioms AnomalonV000.Core.perpL_closureL
+#print axioms AnomalonV000.Core.closed_pair_iff
+#print axioms AnomalonV000.Core.lfpFin_is_fixed
+#print axioms AnomalonV000.Core.lfpFin_least
+#print axioms AnomalonV000.Core.lfpFin_mono_op
+
+-- AnomalonV000.Acquisition (repaired F305 + F306 + F356 + F362 + F363 + F367 + F369 + F376 + D4)
+#print axioms AnomalonV000.Acquisition.exists_maximal_infeasible_superset
+#print axioms AnomalonV000.Acquisition.exists_maximal_infeasible_superset_dec
+#print axioms AnomalonV000.Acquisition.exists_maximal_satisfiable_superset
+#print axioms AnomalonV000.Acquisition.maximal_infeasible_antichain
+#print axioms AnomalonV000.Acquisition.feasible_iff_hits_obstructions
+#print axioms AnomalonV000.Acquisition.obstruction_hypergraph_is_clutter
+#print axioms AnomalonV000.Acquisition.maximal_infeasible_iff_minimal_obstruction_compl
+#print axioms AnomalonV000.Acquisition.minimal_obstruction_iff_exists_maximal_infeasible
+#print axioms AnomalonV000.Acquisition.maximal_infeasible_hit_iff_minimal_edge_complement
+#print axioms AnomalonV000.Acquisition.minimal_edges_of_hitting_representation
+#print axioms AnomalonV000.Acquisition.minimal_representation_unique
+#print axioms AnomalonV000.Acquisition.exists_minimal_hitting_subset
+#print axioms AnomalonV000.Acquisition.hits_blocker_iff_contains_edge
+#print axioms AnomalonV000.Acquisition.blocker_is_clutter
+#print axioms AnomalonV000.Acquisition.blocker_involution
+#print axioms AnomalonV000.Acquisition.blocker_involution_empty_family
+#print axioms AnomalonV000.Acquisition.blocker_involution_empty_edge_case
+#print axioms AnomalonV000.Acquisition.minimal_feasible_iff_minimal_transversal
+#print axioms AnomalonV000.Acquisition.hitting_representation_iff_upward
+#print axioms AnomalonV000.Acquisition.nonmonotone_example_has_no_hitting_representation
+#print axioms AnomalonV000.Acquisition.execObstructions_iff
+#print axioms AnomalonV000.Acquisition.execMinCostHittingSet_some_optimal
+#print axioms AnomalonV000.Acquisition.execMinCostHittingSet_none_iff
+#print axioms AnomalonV000.Acquisition.execCegarHS_some_optimal
+#print axioms AnomalonV000.Acquisition.cegar_strict_progress
+#print axioms AnomalonV000.Acquisition.orderConvex_iff_bipolar
+#print axioms AnomalonV000.Acquisition.min_weight_upward_iff
+#print axioms AnomalonV000.Acquisition.pos_weight_argmin_iff
+#print axioms AnomalonV000.Acquisition.zero_weight_argmin_countermodel
+#print axioms AnomalonV000.Acquisition.signed_obstruction_representation
+#print axioms AnomalonV000.Acquisition.unique_coarsest_repair_iff
+#print axioms AnomalonV000.Acquisition.helly3_no_common_answer
+#print axioms AnomalonV000.Acquisition.downward_iff_sub_maximal_satisfiable
+#print axioms AnomalonV000.Acquisition.polarity_covers_maximal_satisfiable
+
+-- AnomalonV000.DirectedAdversarialRepair (F313–F316, F320–F322, F340, F341, F358)
+#print axioms AnomalonV000.DirectedAdversarialRepair.protected_reach_certificate_iff
+#print axioms AnomalonV000.DirectedAdversarialRepair.protCert_subset_Imax
+#print axioms AnomalonV000.DirectedAdversarialRepair.protCert_bracket
+#print axioms AnomalonV000.DirectedAdversarialRepair.protCert_union_closed
+#print axioms AnomalonV000.DirectedAdversarialRepair.protCert_inter_closed
+#print axioms AnomalonV000.DirectedAdversarialRepair.f340_interval_not_all_certs
+#print axioms AnomalonV000.DirectedAdversarialRepair.capReachable_upward
+#print axioms AnomalonV000.DirectedAdversarialRepair.protected_acquisition_iff_hits_cuts
+#print axioms AnomalonV000.DirectedAdversarialRepair.boundedPath_iff_liftedPath
+#print axioms AnomalonV000.DirectedAdversarialRepair.bottleneck_iff_threshold_reach
+#print axioms AnomalonV000.DirectedAdversarialRepair.zero_cost_lift_nonminimal
+#print axioms AnomalonV000.DirectedAdversarialRepair.not_winSure_iff_advTrap
+#print axioms AnomalonV000.DirectedAdversarialRepair.winning_step_has_action
+#print axioms AnomalonV000.DirectedAdversarialRepair.adv_cap_mono
+#print axioms AnomalonV000.DirectedAdversarialRepair.existential_not_sure_winning
+#print axioms AnomalonV000.DirectedAdversarialRepair.blind_partial_obs_obstruction
+
+-- AnomalonV000.GenerativeAndConservative (F353, F355, F365–F367, F371, F383, F386, F387, F392, CM43)
+#print axioms AnomalonV000.GenerativeAndConservative.genClosure_contains_L
+#print axioms AnomalonV000.GenerativeAndConservative.genClosure_closed
+#print axioms AnomalonV000.GenerativeAndConservative.genClosure_least
+#print axioms AnomalonV000.GenerativeAndConservative.genClosure_mono_ops
+#print axioms AnomalonV000.GenerativeAndConservative.invariant_escape_iff
+#print axioms AnomalonV000.GenerativeAndConservative.maximal_invariant_reduction
+#print axioms AnomalonV000.GenerativeAndConservative.cm43_binary_escape_not_antitone
+#print axioms AnomalonV000.GenerativeAndConservative.f366_reachable_protection_not_universal
+#print axioms AnomalonV000.GenerativeAndConservative.protected_gen_orderConvex
+#print axioms AnomalonV000.GenerativeAndConservative.strong_conservative_lift_word
+#print axioms AnomalonV000.GenerativeAndConservative.forward_only_lift_phantom_countermodel
+#print axioms AnomalonV000.GenerativeAndConservative.conservative_exactness_obstruction
+#print axioms AnomalonV000.GenerativeAndConservative.quantitative_conservative_lift_bound
+#print axioms AnomalonV000.GenerativeAndConservative.model_conservative_obstruction_persists
+#print axioms AnomalonV000.GenerativeAndConservative.atomic_macro_bypass_countermodel
+
+-- AnomalonV000.ContextualRewritingAndTapes (F318-S6, F336, F337, F346, F360, F361, F388–F391, F414–F416, F483, CM24)
+#print axioms AnomalonV000.ContextualRewritingAndTapes.lemma_s6_contradiction
+#print axioms AnomalonV000.ContextualRewritingAndTapes.congInterior_isCong
+#print axioms AnomalonV000.ContextualRewritingAndTapes.congClosure_isCong
+#print axioms AnomalonV000.ContextualRewritingAndTapes.congClosure_left_adjoint
+#print axioms AnomalonV000.ContextualRewritingAndTapes.congInterior_right_adjoint
+#print axioms AnomalonV000.ContextualRewritingAndTapes.cong_fixed_iff
+#print axioms AnomalonV000.ContextualRewritingAndTapes.restrictedKernel_isCong_iff
+#print axioms AnomalonV000.ContextualRewritingAndTapes.f361_non_concat_closed_still_cong
+#print axioms AnomalonV000.ContextualRewritingAndTapes.f337_witness_refinement_nonunique
+#print axioms AnomalonV000.ContextualRewritingAndTapes.f388_future_observation_obstruction
+#print axioms AnomalonV000.ContextualRewritingAndTapes.futureObsEq_equiv
+#print axioms AnomalonV000.ContextualRewritingAndTapes.futureObsEq_step_preserved
+#print axioms AnomalonV000.ContextualRewritingAndTapes.futureObsEq_coarsest
+#print axioms AnomalonV000.ContextualRewritingAndTapes.f390_endpoint_eq_not_tape_eq
+#print axioms AnomalonV000.ContextualRewritingAndTapes.ctxTapeEq_sound_rewrite
+#print axioms AnomalonV000.ContextualRewritingAndTapes.ctxTapeEq_greatest
+#print axioms AnomalonV000.ContextualRewritingAndTapes.boundary_subadditivity
+#print axioms AnomalonV000.ContextualRewritingAndTapes.cm24_boundary_indexed_opt_beats_greedy
+
+-- AnomalonV000.CertifiedLearning (F424–F427, F431, F445, F449–F454)
+#print axioms AnomalonV000.CertifiedLearning.unknown_shrinks
+#print axioms AnomalonV000.CertifiedLearning.unknown_empty_iff_complete
+#print axioms AnomalonV000.CertifiedLearning.toClassified_ofClassified
+#print axioms AnomalonV000.CertifiedLearning.ofClassified_toClassified
+#print axioms AnomalonV000.CertifiedLearning.finite_learning_bound
+#print axioms AnomalonV000.CertifiedLearning.uncommitted_join_exists_iff
+#print axioms AnomalonV000.CertifiedLearning.certified_transition_invariant
+#print axioms AnomalonV000.CertifiedLearning.particular_transfer_sound_iff
+#print axioms AnomalonV000.CertifiedLearning.particular_succeeds_universal_fails
+#print axioms AnomalonV000.CertifiedLearning.transport_nonunique_not_conflict
+#print axioms AnomalonV000.CertifiedLearning.structural_validity_not_historical_fidelity
+#print axioms AnomalonV000.CertifiedLearning.groundedClosure_mono
+#print axioms AnomalonV000.CertifiedLearning.f451_circular_justification_excluded
+#print axioms AnomalonV000.CertifiedLearning.f451_alternative_proof_survives
+
+-- AnomalonV000.OperadsAndAntibodies (F406, F420, F423, F501, F502, AB168, CM33a)
+#print axioms AnomalonV000.OperadsAndAntibodies.unique_weakest_pre_iff
+#print axioms AnomalonV000.OperadsAndAntibodies.f420_no_unique_weakest_pre
+#print axioms AnomalonV000.OperadsAndAntibodies.quot_left_ideal_absorbs
+#print axioms AnomalonV000.OperadsAndAntibodies.quot_right_ideal_absorbs
+#print axioms AnomalonV000.OperadsAndAntibodies.quotExec_graft_comm_left
+#print axioms AnomalonV000.OperadsAndAntibodies.concrete_taint_absorbs
+#print axioms AnomalonV000.OperadsAndAntibodies.operad_antibody_conflict
+#print axioms AnomalonV000.OperadsAndAntibodies.antibody_not_domain_impossibility
+#print axioms AnomalonV000.OperadsAndAntibodies.two_signal_sound_iff
+#print axioms AnomalonV000.OperadsAndAntibodies.f423_individually_unsound_jointly_sound
+#print axioms AnomalonV000.OperadsAndAntibodies.independent_two_signal_nonzero_fp
+#print axioms AnomalonV000.OperadsAndAntibodies.treg_fdp_gate_exact
+
+-- AnomalonV000.StructuralRecognition (F482, F485–F487, F489, F493, F494, F497, F498, CM22, CM25–CM27)
+#print axioms AnomalonV000.StructuralRecognition.transitive_aut_preserves_invariant
+#print axioms AnomalonV000.StructuralRecognition.cm22_cyclic_transitive_not_full_sym
+#print axioms AnomalonV000.StructuralRecognition.f485_query_lower_bound
+#print axioms AnomalonV000.StructuralRecognition.dispatch_sound_of_kernel
+#print axioms AnomalonV000.StructuralRecognition.f489_embedding_collision_blocks
+#print axioms AnomalonV000.StructuralRecognition.f487_span_local_not_sound
+#print axioms AnomalonV000.StructuralRecognition.cm25_nonunique_min_signatures
+#print axioms AnomalonV000.StructuralRecognition.orthogonal2x2_det_sq_eq_one
+#print axioms AnomalonV000.StructuralRecognition.cm26_nonunique_min_context
+#print axioms AnomalonV000.StructuralRecognition.cm27_sparse_wire_breakeven
+
+-- AnomalonV000.CompositionalGeneration (F488, F491, F492, F500, F503–F507, CM29–CM32)
+#print axioms AnomalonV000.CompositionalGeneration.forward_only_fails_obs_reflection
+#print axioms AnomalonV000.CompositionalGeneration.arcConsistent_glueTree_valid
+#print axioms AnomalonV000.CompositionalGeneration.cm29_three_cycle_h1_obstruction
+#print axioms AnomalonV000.CompositionalGeneration.cm30_avg_insufficient_sumcount_hom
+#print axioms AnomalonV000.CompositionalGeneration.cm31_finite_sample_underdetermined
+#print axioms AnomalonV000.CompositionalGeneration.f491_monotone_coverage
+#print axioms AnomalonV000.CompositionalGeneration.f506_revision_can_shrink_coverage
+#print axioms AnomalonV000.CompositionalGeneration.succ_only_bound
+#print axioms AnomalonV000.CompositionalGeneration.cm32_succ_vs_double

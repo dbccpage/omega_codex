@@ -237,19 +237,46 @@ theorem cm31_finite_sample_underdetermined (N : Nat) :
 
 /-! ## 5. Coverage monotonicity (`F491`), revision shrinkage (`F506`), & `CM32` (`F507`) -/
 
-/-- (`F491`) Purely additive generator growth yields monotone solvable coverage. -/
-theorem f491_monotone_coverage {P : Type} {Gen : (Nat → Prop) → P → Prop}
-    (hMono : ∀ G₁ G₂, (∀ i, G₁ i → G₂ i) → ∀ p, Gen G₁ p → Gen G₂ p)
-    {G₁ G₂ : Nat → Prop} (hsub : ∀ i, G₁ i → G₂ i) :
-    ∀ p, Gen G₁ p → Gen G₂ p := hMono G₁ G₂ hsub
+/-- Finite-word generator coverage from start state `s` to target `t`. -/
+def CoversFrom {X : Type} (G : List (X → X)) (s target : X) : Prop :=
+  ∃ w : List (X → X), (∀ g ∈ w, g ∈ G) ∧ w.foldl (fun x f => f x) s = target
 
-/-- (`F506`) Grounded revision can strictly shrink solvable coverage when a flawed
-    generator is removed. -/
+/-- (`F491`) Purely additive generator growth yields monotone finite-word coverage. -/
+theorem f491_monotone_coverage {X : Type} {G₁ G₂ : List (X → X)}
+    (hsub : ∀ g ∈ G₁, g ∈ G₂) {s t : X} (hCov : CoversFrom G₁ s t) :
+    CoversFrom G₂ s t := by
+  obtain ⟨w, hw, heq⟩ := hCov
+  exact ⟨w, fun g hg => hsub g (hw g hg), heq⟩
+
+/-- Helper: words drawn from `[fun n => 2 * n]` keep `0` fixed at `0`. -/
+private theorem foldl_double_zero (w : List (Nat → Nat))
+    (hw : ∀ g ∈ w, g ∈ ([fun n => 2 * n] : List (Nat → Nat))) :
+    w.foldl (fun x f => f x) 0 = 0 := by
+  induction w with
+  | nil => rfl
+  | cons g rest ih =>
+    have hg : g = (fun n => 2 * n) := by
+      simpa using hw g (List.mem_cons_self ..)
+    subst hg
+    simp only [List.foldl_cons, Nat.mul_zero]
+    exact ih fun f hf => hw f (List.mem_cons_of_mem _ hf)
+
+/-- (`F506`) Grounded revision removing `succ` from `{succ, double}` strictly shrinks
+    `CoversFrom`: target `1` is reachable from `0` before revision, not after. -/
 theorem f506_revision_can_shrink_coverage :
-    let G1 : Bool → Prop := fun _ => True
-    let G2 : Bool → Prop := fun b => b = false
-    (∀ b, G2 b → G1 b) ∧ (G1 true ∧ ¬ G2 true) :=
-  ⟨fun _ _ => trivial, ⟨trivial, by decide⟩⟩
+    let succF : Nat → Nat := fun n => n + 1
+    let doubleF : Nat → Nat := fun n => 2 * n
+    let G₁ : List (Nat → Nat) := [succF, doubleF]
+    let G₂ : List (Nat → Nat) := [doubleF]
+    (∀ g ∈ G₂, g ∈ G₁) ∧ CoversFrom G₁ 0 1 ∧ ¬ CoversFrom G₂ 0 1 := by
+  refine ⟨fun g hg => List.mem_cons_of_mem _ hg, ?_, ?_⟩
+  · exact ⟨[fun n => n + 1], fun g hg => by
+      simp only [List.mem_cons, List.not_mem_nil, or_false] at hg ⊢
+      exact Or.inl hg, rfl⟩
+  · rintro ⟨w, hw, heq⟩
+    have h0 := foldl_double_zero w hw
+    rw [h0] at heq
+    cases heq
 
 /-- (`CM32`, `F507`) `succ`-only requires ≥ 100 steps to reach 100 from 0, whereas
     conservative extension `{succ, double}` reaches 100 in 9 steps! -/

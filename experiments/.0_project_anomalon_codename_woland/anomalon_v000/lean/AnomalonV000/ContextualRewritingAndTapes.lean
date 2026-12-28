@@ -228,10 +228,42 @@ theorem futureObsEq_step_preserved {X A O : Type} (step : A → X → Option X) 
     have hw := h (a :: w)
     simpa [runObs, hx, hy] using hw
 
-/-- Every representation `r : X → Z` preserving all `runObs` outcomes refines `FutureObsEq`. -/
-theorem futureObsEq_coarsest {X A O Z : Type} (step : A → X → Option X) (obs : X → O)
-    (r : X → Z) (hSuff : ∀ x y, r x = r y → FutureObsEq step obs x y) :
-    ∀ x y, r x = r y → FutureObsEq step obs x y := hSuff
+/-- Helper: if `obs` and `step` factor through `r : X → Z`, then `runObs` factors through `r`. -/
+private theorem runObs_factor {X A O Z : Type}
+    (step : A → X → Option X) (obs : X → O)
+    (r : X → Z) (stepZ : A → Z → Option Z) (g : Z → O)
+    (hObs : ∀ x, obs x = g (r x))
+    (hStep : ∀ a x, (step a x).map r = stepZ a (r x)) :
+    ∀ (w : List A) (x : X), runObs step obs w x = runObs stepZ g w (r x) := by
+  intro w
+  induction w with
+  | nil =>
+    intro x
+    simp [runObs, hObs x]
+  | cons a w ih =>
+    intro x
+    have hs := hStep a x
+    cases hx : step a x with
+    | none =>
+      rw [hx] at hs
+      simp [runObs, hx, ← hs]
+    | some y =>
+      rw [hx] at hs
+      simp only [Option.map_some] at hs
+      simp only [runObs, hx, ← hs]
+      exact ih y
+
+/-- (`F389`, Myhill–Nerode coarseness) Any representation `r : X → Z` through which
+    both `obs` and `step` factor necessarily refines `FutureObsEq`. -/
+theorem futureObsEq_coarsest {X A O Z : Type}
+    (step : A → X → Option X) (obs : X → O)
+    (r : X → Z) (stepZ : A → Z → Option Z) (g : Z → O)
+    (hObs : ∀ x, obs x = g (r x))
+    (hStep : ∀ a x, (step a x).map r = stepZ a (r x)) :
+    ∀ x y, r x = r y → FutureObsEq step obs x y := by
+  intro x y hr w
+  rw [runObs_factor step obs r stepZ g hObs hStep w x,
+      runObs_factor step obs r stepZ g hObs hStep w y, hr]
 
 /-! ## 5. DDC tape semantics (`F390`, `F391`, `F414`, `F415`, `F416`, `F483`, `CM24`) -/
 
@@ -305,11 +337,30 @@ theorem ctxTapeEq_greatest (M : PartialTapeMonoid T) (obs : Option T → Obs)
 
 end TapeCongruence
 
-/-- (`F415`, `F483`) Boundary-indexed optimal cost satisfies subadditivity across
-    every compatible intermediate boundary `b`. -/
-theorem boundary_subadditivity {B : Type} {cStar : B → B → Nat}
-    (hSub : ∀ a b c, cStar a c ≤ cStar a b + cStar b c) (a b c : B) :
-    cStar a c ≤ cStar a b + cStar b c := hSub a b c
+/-- Composable weighted tape system indexed by entry/exit boundaries `B`. -/
+structure ComposableCost (B T : Type) where
+  src : T → B
+  dst : T → B
+  cost : T → Nat
+  comp : T → T → Option T
+  comp_valid : ∀ t₁ t₂, dst t₁ = src t₂ →
+    ∃ t, comp t₁ t₂ = some t ∧ src t = src t₁ ∧ dst t = dst t₂ ∧ cost t = cost t₁ + cost t₂
+
+def IsMinCost {B T : Type} (M : ComposableCost B T) (a c : B) (k : Nat) : Prop :=
+  (∃ t, M.src t = a ∧ M.dst t = c ∧ M.cost t = k) ∧
+  (∀ t, M.src t = a → M.dst t = c → k ≤ M.cost t)
+
+/-- (`F415`, `F483`) Boundary-indexed minimum cost satisfies the triangle inequality
+    across every composable intermediate boundary `b`. -/
+theorem boundary_subadditivity {B T : Type} (M : ComposableCost B T)
+    {a b c : B} {kac kab kbc : Nat}
+    (hac : IsMinCost M a c kac) (hab : IsMinCost M a b kab) (hbc : IsMinCost M b c kbc) :
+    kac ≤ kab + kbc := by
+  obtain ⟨t₁, hs1, hd1, hc1⟩ := hab.1
+  obtain ⟨t₂, hs2, hd2, hc2⟩ := hbc.1
+  obtain ⟨t, _, hst, hdt, hct⟩ := M.comp_valid t₁ t₂ (hd1.trans hs2.symm)
+  have hle := hac.2 t (hst.trans hs1) (hdt.trans hd2)
+  omega
 
 /-- (`F416`, `F483`, `CM24`) Greedy local choice picks boundary `A` (cost `1 + 5 = 6`),
     while boundary-indexed optimum picks boundary `B` (cost `2 + 1 = 3 < 6`). -/
