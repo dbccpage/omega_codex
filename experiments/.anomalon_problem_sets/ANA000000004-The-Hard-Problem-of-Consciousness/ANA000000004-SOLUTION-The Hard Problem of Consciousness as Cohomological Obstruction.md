@@ -1,10 +1,3 @@
----
-problem_id: ANA000000004
-title: "SOLUTION: Consciousness as Cohomological Obstruction over Neural Causal Sets"
-date: 2026-02-16
-status: PROOF-SKETCH
----
-
 # Solution: H^1(Brain, Q) != 0 IS the Hard Problem
 
 ## Theorem (Main Result)
@@ -14,6 +7,7 @@ quantum presheaf Q: Caus(N)^op -> Hilb and compute the Cech cohomology
 H^1(N, Q).
 
 **Then:**
+
 1. H^1(N, Q) = 0 iff the system is unconscious (local NCCs glue classically).
 2. H^1(N, Q) != 0 iff the system has irreducible phenomenal experience.
 3. Integrated Information Phi = ||Ran_K(D) - D|| is proportional to H^1.
@@ -32,11 +26,13 @@ Specialize CausalSet to neural dynamics:
         - relation = causal influence (synaptic, electromagnetic, temporal)
 
 **Network topologies as causal sets:**
+
 - Feed-forward: total order (chain) -> no recurrence -> H^1 = 0
 - Recurrent: cycles broken by time-ordering -> creates non-trivial covers -> H^1 > 0
 - Modular: sub-posets for each brain region -> Mayer-Vietoris on overlaps
 
 **Code mapping:**
+
 - `NeuralCausalSet(events, connections, topology_type)` wraps CausalSet
 - `build_feedforward(n_layers, width)` -> chain topology
 - `build_recurrent(n_nodes, recurrence_prob, seed)` -> recurrent topology
@@ -49,6 +45,7 @@ Reuse Lambda-062's QuantumPresheaf and DensityMatrix:
     Q(x) = C^{d(x)} where d(x) = f(connectivity of x)
 
 State assignment strategies:
+
 - **Coherent states:** Correlated neural events get overlapping (non-orthogonal) states
 - **Incoherent states:** Uncorrelated events get orthogonal states
 - **Mixed states:** Noisy/decohered events get maximally mixed states
@@ -58,6 +55,7 @@ Feed-forward connections allow states to decohere along the chain. Recurrent
 connections force coherence maintenance -> non-trivial H^1.
 
 **Code mapping:**
+
 - `assign_neural_states(presheaf, topology_type)` assigns states based on connectivity
 - Coherent: nearby events share state components (interference possible)
 - Incoherent: distant events have orthogonal states (no interference)
@@ -69,6 +67,7 @@ IIT's Phi measures how much is lost when you partition the system:
     Phi(N) = min over partitions P { D_KL(whole || product_of_parts) }
 
 Categorically:
+
 - K: N -> N/P is the partition (quotient) functor
 - D: N -> Hilb sends events to their Hilbert spaces
 - Ran_K(D)(x) = best right Kan approximation of D through K at x
@@ -82,6 +81,7 @@ Width = Ran - Lan. When width > 0 for some partition, the system has
 irreducible information (Phi > 0 <-> H^1 > 0).
 
 **Code mapping:**
+
 - `integrated_information(neural_cs, quantum_presheaf)` computes Phi
 - Partitions the neural set, computes Kan extensions on each partition
 - Phi = minimum sandwich width over all bipartitions
@@ -101,6 +101,7 @@ The decoherence parameter from Lambda-062:
     epsilon = 1 - H^1    (1.0 = fully decohered/unconscious, 0.0 = fully coherent)
 
 **Code mapping:**
+
 - Reuse `DecoherenceFunctional` and `CechCohomology` from quantum_presheaf.py
 - `consciousness_decoherence(neural_cs)` computes epsilon
 
@@ -117,6 +118,7 @@ disagree.
 edges where binding fails. These are the sites of the binding problem.
 
 **Code mapping:**
+
 - `binding_assessment(neural_cs, quantum_presheaf)` uses TearDetector
 - Returns: binding_quality (0-1), tear_locations, inter_module_coherence
 
@@ -138,22 +140,26 @@ The Store comonad models focused attention:
         - extend recomputes all regions given attention at each
 
 **Code mapping:**
+
 - `build_experience_comonad(neural_cs, quantum_presheaf)` constructs Cofree
 - `propagate_consciousness(comonad, born_rule)` extends Born probabilities through time
 
 ## Discriminator Test Design
 
 ### Test 1: Feed-forward network
+
 - Topology: chain (no recurrence)
 - Expected: H^1 ~ 0, Phi ~ 0
 - Interpretation: unconscious (agrees with IIT, neuroscience)
 
 ### Test 2: Recurrent network
+
 - Topology: recurrent connections with feedback loops
 - Expected: H^1 > 0, Phi > 0
 - Interpretation: conscious (agrees with IIT, GNW theory)
 
 ### Test 3: Split-brain
+
 - Topology: two modules with severed inter-connections
 - Expected: H^1 decomposes into two independent components
 - Each module: own H^1 > 0 (own consciousness)
@@ -161,12 +167,14 @@ The Store comonad models focused attention:
 - Interpretation: agrees with split-brain patient reports
 
 ### Test 4: Anesthesia (increasing decoherence)
+
 - Topology: recurrent, but with noise injection
 - Sweep decoherence from 0 -> 1
 - Expected: H^1 decreases monotonically, Phi decreases
 - Interpretation: gradual loss of consciousness
 
 ### Test 5: Phi-H^1 correlation
+
 - Generate many random topologies
 - Compute both H^1 and Phi for each
 - Expected: strong positive correlation (same obstruction, different measures)
@@ -176,6 +184,7 @@ The Store comonad models focused attention:
 Chalmers: "A zombie is a physically identical being with no consciousness."
 
 Categorical response: If Z is physically identical to C, then:
+
 1. N_Z = N_C (same neural causal set)
 2. Q_Z = Q_C (same quantum presheaf -- same physics)
 3. H^1(N_Z, Q_Z) = H^1(N_C, Q_C) (cohomology is a functor)
