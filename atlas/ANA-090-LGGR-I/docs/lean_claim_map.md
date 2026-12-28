@@ -1,11 +1,16 @@
-# Lean claim map
+# LGGR I Lean claim map
 
-Version 1.2.5 — 2026-10-15. The Zenodo DOI records version 1.2.4. No new DOI is claimed. The 44-declaration root census is unchanged. Paper-local aggregate bounds are in lean4/23_aggregate_defect_bounds.lean.
+[LGGRI.lean](../lean4/LGGRI.lean) combines the quotient library, the finite
+models, the aggregate bounds and the numbered claims. Run
+`lean -DwarningAsError=true lean4/LGGRI.lean` from the paper directory
+with Lean 4.35.0. [The declaration audit](lean_axioms.txt) records the
+dependencies reported by `#print axioms` for each public declaration.
+The 292 public theorems use at most `propext`, `Classical.choice` and
+`Quot.sound`. The audit excludes private helpers.
 
-The nested Lake project formally mechanizes finite Boolean and integer-weight statements.
-It does not formalize the real exponential path weight or a differentiable
-activation model. The paper root module is
-lean4/lggr_i_evaluated_path_kernels.lean.
+The kernels sum integer contributions with multiplicity. Counts become
+rates only with a positive denominator. Real exponential weights and
+differentiation remain outside these proofs.
 
 Status meanings:
 
@@ -23,10 +28,10 @@ Status meanings:
 | B2 | B2_phone_identity; B2b–B2e | MECHANIZED | exact five-trace integer counts |
 | B3 | — | PROSE | classical finite modeling scope |
 | B4 | — | PROSE | real weighted-kernel definition |
-| C1 | C1_kernel_composition_under_G1_G2_G3; C1b; C1c; C1d | MECHANIZED-PARTIAL | finite integer weights and supplied G1 data; no real exponential |
+| C1 | C1_kernel_composition_under_G1_G2_G3; C1b; C1c; C1d | MECHANIZED-PARTIAL | finite integer sums over supplied lists; no real exponential |
 | C2 | C1c_g1_set_isomorphism | MECHANIZED-PARTIAL | G1 is an explicit equivalence between global paths and the dependent disjoint union of compatible pairs; G2–G3 remain supplied hypotheses |
 | D1 | D1_delta_trichotomy | MECHANIZED | Boolean defect range |
-| D2 | D2_defect_corrected_kernel_identity | MECHANIZED-PARTIAL | integer-weight residual identity |
+| D2 | D2_defect_corrected_kernel_identity, corrected_matrix_kernel | MECHANIZED-PARTIAL | additivity, then a matrix term under weight factorization on supplied Cartesian rows |
 | D3 | D3_fully_corrected_kernel_identity | MECHANIZED-PARTIAL | abstract additive two-channel expansion |
 | D4 | D4_cancellation_not_pointwise_zero | MECHANIZED | finite signed cancellation witness |
 | E1 | E1_ngd_pgd_zdr_partition | MECHANIZED | class-count partition |
@@ -37,14 +42,14 @@ Status meanings:
 | E6 | E6_egd_zero_iff_all_zdr | MECHANIZED | zero absolute defect iff all ZDR |
 | E7 | E7_egd_decomposition | MECHANIZED | EGD and ZDR partition |
 | E8 | E8_signed_defect_balance | MECHANIZED | signed count balance |
-| E9 | E9_pass_rates_do_not_determine_egd | MECHANIZED | matched-rate counterexample |
+| E9 | E9_pass_rates_do_not_determine_egd, sample_contingency, ngd_feasible_iff, sharp_defect_endpoints, egd_parity | MECHANIZED | equal margins can hide cancellation. EGD has the parity of their sum |
 | E10 | E10_defect_moment_reconstruction | MECHANIZED | oriented count reconstruction |
 | E11 | E11_ngd_bounded_by_local_pass_count | MECHANIZED | exposure bound |
 | E12 | E12_diagnostic_dashboard_factors | MECHANIZED | defect packet factors through diagnostic quotient |
-| E13 | E13_defect_packet_non_sufficiency | MECHANIZED | packet loses absolute verdicts |
-| E14 | E14_defect_packet_plus_local_determines_global | MECHANIZED | one-bit reconstruction; dual in source module |
+| E13 | E13_defect_packet_non_sufficiency, nonzero_defect_determines_verdicts | MECHANIZED | only zero merges two verdict pairs |
+| E14 | E14_defect_packet_plus_local_determines_global | MECHANIZED | one-bit reconstruction; dual in the same file |
 | E15 | E15_defect_packet_eq_iff_defect_kind_eq | MECHANIZED | kind is packet normal form |
-| E16 | E16_bool_dashboard_cannot_be_exact | MECHANIZED | finite three-class argument |
+| E16 | E16_bool_dashboard_cannot_be_exact, every_diagnostic_pair, every_defect_kind | MECHANIZED | four diagnostic classes, three defect kinds. Three witnesses already rule out a Boolean key |
 | E17 | E17_carrier_collision_induces_zero_relation | MECHANIZED | carrier collision |
 | E18 | E18_global_failure_decomposition | MECHANIZED | failure partition |
 | F1 | — | PROSE | empirical hypothesis |
@@ -55,13 +60,13 @@ Status meanings:
 | P5 | P5_proposal_weighted_composition_under_G1_G2_G3_G4 | MECHANIZED-PARTIAL | integer factorization theorem |
 | P6 | — | PROSE | related-work positioning |
 | H1 | false_red_two_record_counts; cancellation_sample_zero_delta_but_positive_egd | MECHANIZED-PARTIAL | selected finite collapse examples; no adequacy certificate |
-| H2a | H2_structural_guard_implies_ngd_strictly_below_global_failure | MECHANIZED | implication from every explicit structural-guard premise |
+| H2a | H2_structural_guard_implies_ngd_strictly_below_global_failure | MECHANIZED | the supplied joint rejection suffices, as shown by ngd_strict_gap_iff_joint_rejection |
 | H2b | H2b_one_minus_gpr_eq_ngd_add_lrgr | MECHANIZED | global-failure count partition |
-| H2c | — | PROSE | vacuous-local specialization, replayed in Python |
+| H2c | always_local_pass_counts | MECHANIZED | count specialization when all local products pass |
 | H3–H6 | — | PROSE | publication and modeling boundaries |
 | H7 | — | N/A | summary of this map and a current build receipt |
 | I1 | I1_verdict_ceiling | MECHANIZED | target mixed on a carrier fiber cannot factor |
-| I2 | witness_fabrication_indistinguishable | MECHANIZED | source declaration in 21_carrier_kernel_quotient.lean |
+| I2 | witness_fabrication_indistinguishable | MECHANIZED | equal carrier inputs give equal induced verdicts |
 | I3 | I3_local_product_invariant | MECHANIZED | local-product fiber invariance |
 | I4 | I4_green_mixed_forces_negative_defect | MECHANIZED | mixed green fiber yields NGD |
 | I5 | I5_green_mixed_strict_pass_gap | MECHANIZED | finite two-record gap |
@@ -69,14 +74,14 @@ Status meanings:
 | I7a | I7a_diagnostic_pair_factors_when_Eg_invariant | MECHANIZED | the diagnostic pair factors under global-evaluator invariance |
 | I7b | I7b_Eg_no_factor_through_packet_quotient_of_mixed | MECHANIZED | the global evaluator alone cannot factor across a mixed fiber |
 
-## Source modules
+## Limits and counterexamples
 
-The root declarations import the supporting modules 01 through 22, including
-03b_product_of_sums.lean and 03c_g1_set_isomorphism.lean. Each supporting theorem
-is visible through the nested default target. The release check is:
-
-    lake build
-
-The source files contain print-axioms commands for the load-bearing
-declarations. A release receipt must record their live output; this map does
-not substitute a historical count.
+* `g1_allows_duplicate_enumeration` repeats a boundary even though the
+  one-path model satisfies both G1 inverse laws. `kernel_on_matching_corpus`
+  requires a permutation to move the generated sum to another list.
+* `single_crossing_need_not_vanish` gives an integer sign pattern with a
+  nonzero value at the crossing. Neither side condition fixes that value.
+* The named integer examples in `OmegaCore` give arithmetic consequences of
+  supplied numbers. `no_diagonal_only_decoder` varies the free increment
+  while fixing both weights. This proves a failure of recovery in that
+  input model. No physics or organizational authority follows.

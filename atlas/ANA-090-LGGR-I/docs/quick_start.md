@@ -34,8 +34,7 @@ Execute all eight supplemental lessons through the tested harness:
 
 Build the finite Lean development:
 
-    cd lean4
-    lake build
+    lean -DwarningAsError=true lean4/LGGRI.lean
 
 Create the dated archive only after all files are final:
 

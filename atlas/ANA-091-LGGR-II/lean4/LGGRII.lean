@@ -1,19 +1,73 @@
-import primitive_difference
+/-!
+# LGGR II · Boolean verdicts and joint carriers
+
+For one observation the signed defect is the global bit minus the local AND.
+Its sign records disagreement with a declared evaluator. Neither verdict is
+validated against an external outcome here. A representation can recover a
+verdict without that verdict being the AND. Agreement alone tells us nothing
+about how the verdicts were obtained.
+
+The quotient uses equality of joint reports. The local evaluators see only
+their reports. The global evaluator may depend on the whole trace.
+-/
+
+universe u v
+
+structure PrimitiveDifference (α : Type u) (β : Type v) where
+  δ : α → α → β
+  Zero : β → Prop
+  zero_refl : ∀ x, Zero (δ x x)
+  zero_symm : ∀ x y, Zero (δ x y) → Zero (δ y x)
+  zero_trans : ∀ x y z, Zero (δ x y) → Zero (δ y z) → Zero (δ x z)
+
+namespace PrimitiveDifference
+
+variable {α : Type u} {β : Type v}
+
+def ZeroRel (P : PrimitiveDifference α β) (x y : α) : Prop :=
+  P.Zero (P.δ x y)
+
+theorem zeroRel_equivalence (P : PrimitiveDifference α β) :
+    Equivalence P.ZeroRel where
+  refl := P.zero_refl
+  symm := P.zero_symm _ _
+  trans := P.zero_trans _ _ _
+
+def zeroSetoid (P : PrimitiveDifference α β) : Setoid α where
+  r := P.ZeroRel
+  iseqv := P.zeroRel_equivalence
+
+def ResidualQuotient (P : PrimitiveDifference α β) : Type u :=
+  Quotient P.zeroSetoid
+
+def classOf (P : PrimitiveDifference α β) (x : α) : P.ResidualQuotient :=
+  Quotient.mk P.zeroSetoid x
+
+theorem classOf_eq_of_zero
+    (P : PrimitiveDifference α β) {x y : α} (h : P.ZeroRel x y) :
+    P.classOf x = P.classOf y :=
+  Quotient.sound h
+
+end PrimitiveDifference
 
 namespace LGGR
 
+/- D1. The flags are supplied inputs. No owner, clock or repair is constructed. -/
 structure BoundaryClosureConditions where
   gRep : Bool
   gAuth : Bool
   gTime : Bool
   deriving DecidableEq, Repr
 
-def certifiedClosurePossible (c : BoundaryClosureConditions) : Bool :=
+def governancePrerequisitesSatisfied (c : BoundaryClosureConditions) : Bool :=
   c.gRep && c.gAuth && c.gTime
+
+/-- Legacy spelling for the conjunction of flags. This gives no feasibility guarantee. -/
+abbrev certifiedClosurePossible := governancePrerequisitesSatisfied
 
 theorem certified_closure_requires_auth (c : BoundaryClosureConditions)
     (h : certifiedClosurePossible c = true) : c.gAuth = true := by
-  unfold certifiedClosurePossible at h
+  unfold certifiedClosurePossible governancePrerequisitesSatisfied at h
   revert h
   cases c.gRep <;> cases c.gAuth <;> cases c.gTime <;> decide
 
@@ -31,24 +85,21 @@ theorem owner_not_sufficient_without_time :
 
 theorem conjunction_requires_all_three (c : BoundaryClosureConditions) :
     certifiedClosurePossible c = true ↔ (c.gRep = true ∧ c.gAuth = true ∧ c.gTime = true) := by
-  unfold certifiedClosurePossible
+  unfold certifiedClosurePossible governancePrerequisitesSatisfied
   cases c.gRep <;> cases c.gAuth <;> cases c.gTime <;> decide
 
 theorem any_missing_blocks_closure (c : BoundaryClosureConditions)
     (h : c.gRep = false ∨ c.gAuth = false ∨ c.gTime = false) :
     certifiedClosurePossible c = false := by
-  unfold certifiedClosurePossible
+  unfold certifiedClosurePossible governancePrerequisitesSatisfied
   rcases h with h1 | h2 | h3
   · rw [h1]; rfl
   · rw [h2]; cases c.gRep <;> rfl
   · rw [h3]; cases c.gRep <;> cases c.gAuth <;> rfl
--- Governance-focused aliases; earlier names remain available for compatibility.
-abbrev governancePrerequisitesSatisfied := certifiedClosurePossible
 
 theorem governance_prerequisites_require_auth (c : BoundaryClosureConditions)
     (h : governancePrerequisitesSatisfied c = true) : c.gAuth = true :=
   certified_closure_requires_auth c h
-
 
 structure BooleanBoundary where
   e1 : Bool
@@ -59,9 +110,13 @@ structure BooleanBoundary where
   gTime : Bool
   deriving DecidableEq, Repr
 
+/-- M3. Pointwise recovery reads only the third reported bit. The first two
+bits are unconstrained. No uniform decoder over a population is inferred. -/
 def weakBoundarySufficiency (b : BooleanBoundary) : Prop :=
   b.rep.2.2 = b.eG
 
+/-- Equality to this specific AND on one record. Arbitrary quotient
+factorization is a different question, addressed in M8 below. -/
 def evaluatorFactorization (b : BooleanBoundary) : Prop :=
   b.eG = (b.e1 && b.e2)
 
@@ -84,11 +139,39 @@ theorem product_sufficiency_iff_evaluator_factorization (b : BooleanBoundary)
   dsimp [weakBoundarySufficiency] at h_rec
   dsimp [productSufficiency, evaluatorFactorization]
   rw [h_rec]
-  
- 
-def BinaryDefect (x : Int) : Prop :=
-	x = -1 ∨ x = 0 ∨ x = 1
 
+/-- If weak recovery holds on every record, the third projection
+itself is a uniform decoder on the whole report type. -/
+theorem uniform_recovery_gives_decoder {X : Type u} (b : X → BooleanBoundary)
+    (h : ∀ x, weakBoundarySufficiency (b x)) :
+    ∃ d : Bool × Bool × Bool → Bool, ∀ x, d (b x).rep = (b x).eG :=
+  ⟨fun r => r.2.2, h⟩
+
+/-- A different decoder may work even when the third projection fails. -/
+theorem decoder_without_third_bit_recovery :
+    ∃ b : Bool → BooleanBoundary,
+      (∃ d : Bool × Bool × Bool → Bool, ∀ x, d (b x).rep = (b x).eG) ∧
+      ∀ x, ¬ weakBoundarySufficiency (b x) := by
+  refine ⟨fun x => ⟨x, true, x, (x, true, !x), true, true⟩,
+    ⟨Prod.fst, fun _ => rfl⟩, ?_⟩
+  intro x
+  unfold weakBoundarySufficiency
+  cases x <;> decide
+
+/-- M4 needs recovery. A stored product can disagree with the global bit. -/
+theorem product_without_recovery :
+    ∃ b : BooleanBoundary, productSufficiency b ∧ ¬ weakBoundarySufficiency b ∧
+      ¬ evaluatorFactorization b := by
+  refine ⟨⟨true, true, false, (true, true, true), true, true⟩, ?_⟩
+  dsimp [productSufficiency, weakBoundarySufficiency, evaluatorFactorization]
+  decide
+
+/-- The difference of two bits has three possible integer values. -/
+def BinaryDefect (x : Int) : Prop :=
+  x = -1 ∨ x = 0 ∨ x = 1
+
+/-- M5. Arbitrary triples need not sum to a single bit difference.
+This does not rule out addition along compatible chains. -/
 theorem three_binary_defects_sum_can_leave_binary_range :
     ∃ d1 d2 d3 : Int, BinaryDefect d1 ∧ BinaryDefect d2 ∧ BinaryDefect d3 ∧ ¬ BinaryDefect (d1 + d2 + d3) := by
   refine ⟨-1, -1, -1, ?_, ?_, ?_, ?_⟩
@@ -106,6 +189,18 @@ theorem orgDelta_range (eG : Bool) (eLocalProd : Bool) :
   unfold orgDelta BinaryDefect
   cases eG <;> cases eLocalProd <;> decide
 
+/-- In a chain the two intermediate bits cancel. -/
+theorem orgDelta_telescope (a b c d : Bool) :
+    orgDelta a b + orgDelta b c + orgDelta c d = orgDelta a d := by
+  cases a <;> cases b <;> cases c <;> cases d <;> decide
+
+theorem orgDelta_zero_iff (g l : Bool) : orgDelta g l = 0 ↔ g = l := by
+  cases g <;> cases l <;> decide
+
+theorem orgDelta_positive_one_iff (g l : Bool) :
+    orgDelta g l = 1 ↔ g = true ∧ l = false := by
+  cases g <;> cases l <;> decide
+
 theorem organizational_lggr_instance :
     orgDelta false true = -1 := by
   rfl
@@ -114,10 +209,13 @@ theorem organizational_all_pass_instance :
     orgDelta true true = 0 := by
   rfl
 
+/-- Both aggregate bits fail. A false AND requires at least one failed
+local check and leaves the other local checks undetermined. -/
 theorem organizational_all_fail_instance :
     orgDelta false false = 0 := by
   rfl
 
+/-- Historical name for global pass with local product false. No judgment of merit follows. -/
 theorem organizational_unearned_success_instance :
     orgDelta true false = 1 := by
   rfl
@@ -126,10 +224,8 @@ theorem orgDelta_is_negative_one_iff (eG : Bool) (eLocalProd : Bool) :
     orgDelta eG eLocalProd = -1 ↔ (eG = false ∧ eLocalProd = true) := by
   unfold orgDelta
   cases eG <;> cases eLocalProd <;> decide
-  
-open OmegaCore
 
-universe u v w z
+universe w z
 
 structure ComposedTrace (α : Type u) (β : Type v) where
   left : α
@@ -171,6 +267,19 @@ theorem locally_green_transport {α : Type u} {β : Type v} {P : Type w} {Q : Ty
   refine ⟨?_, ?_⟩
   · rw [← h1]; exact hg1
   · rw [← h2]; exact hg2
+
+/-- M9 needs a locally green class. On a mixed class with a constant
+false local bit, the only possible defects are zero and positive one. -/
+theorem mixing_without_local_green :
+    let π : Bool → Unit := fun _ => ()
+    let e : Unit → Bool := fun _ => false
+    let g : ComposedTrace Bool Bool → Bool := fun c => c.left
+    jointCarrier π π ⟨true, false⟩ = jointCarrier π π ⟨false, false⟩ ∧
+      g ⟨true, false⟩ ≠ g ⟨false, false⟩ ∧
+      ∀ c, orgDeltaComposed π π e e g c ≠ -1 := by
+  refine ⟨rfl, by decide, ?_⟩
+  rintro ⟨x, y⟩
+  cases x <;> cases y <;> decide
 
 theorem boundary_carrier_mixing_forces_lggr
     {α : Type u} {β : Type v} {P : Type w} {Q : Type z}
@@ -220,7 +329,30 @@ theorem boundary_carrier_mixing_blocks_quotient_factorization
   have hFc' := hF c'
   rw [← hFc, ← hFc', h_eq] at hmix
   exact hmix rfl
-  
+
+/-- M8. A decoder exists exactly when the global bit is constant
+on each joint report. It need not be the local product. -/
+theorem quotient_factorization_iff
+    {α : Type u} {β : Type v} {P : Type w} {Q : Type z}
+    (π1 : α → P) (π2 : β → Q) (Eg : ComposedTrace α β → Bool) :
+    (∃ F : (jointCarrierPD π1 π2).ResidualQuotient → Bool,
+      ∀ x, F ((jointCarrierPD π1 π2).classOf x) = Eg x) ↔
+    ∀ x y, jointCarrier π1 π2 x = jointCarrier π1 π2 y → Eg x = Eg y := by
+  constructor
+  · rintro ⟨F, hF⟩ x y h
+    rw [← hF x, ← hF y, (jointCarrierPD π1 π2).classOf_eq_of_zero h]
+  · intro h
+    exact ⟨Quotient.lift Eg h, fun _ => rfl⟩
+
+/-- M7. One copied bit suffices for equality when the global bit is false
+or all peers pass. The equalities say nothing about detector provenance. -/
+theorem copied_bit_zero_iff (g peers : Bool) :
+    orgDelta g (g && peers) = 0 ↔ g = false ∨ peers = true := by
+  cases g <;> cases peers <;> decide
+
+theorem copied_bit_failing_peer : orgDelta true (true && false) = 1 := rfl
+
+/-- The legacy collapse names below express pointwise identities only. -/
 theorem aligned_validator_collapsing_detector (eG : Bool) :
     orgDelta eG eG = 0 := by
   cases eG <;> rfl
@@ -251,7 +383,6 @@ theorem aligned_local_product_forces_zero_defect (eG : Bool) :
 theorem aligned_validator_forces_zero_defect (eG : Bool) :
     orgDelta eG eG = 0 :=
   aligned_local_product_forces_zero_defect eG
-
 
 theorem governance_prerequisites_require_boundary_owner
     (c : BoundaryClosureConditions)
@@ -299,49 +430,10 @@ theorem red_is_sound_detection (eG : Bool) (eLocalProd : Bool)
 
 end LGGR
 
-universe u v
-
-structure PrimitiveDifference (α : Type u) (β : Type v) where
-  δ : α → α → β
-  Zero : β → Prop
-  zero_refl : ∀ x, Zero (δ x x)
-  zero_symm : ∀ x y, Zero (δ x y) → Zero (δ y x)
-  zero_trans : ∀ x y z, Zero (δ x y) → Zero (δ y z) → Zero (δ x z)
-
-namespace PrimitiveDifference
-
-variable {α : Type u} {β : Type v}
-
-def ZeroRel (P : PrimitiveDifference α β) (x y : α) : Prop :=
-  P.Zero (P.δ x y)
-
-theorem zeroRel_equivalence (P : PrimitiveDifference α β) :
-    Equivalence P.ZeroRel where
-  refl := P.zero_refl
-  symm := P.zero_symm _ _
-  trans := P.zero_trans _ _ _
-
-def zeroSetoid (P : PrimitiveDifference α β) : Setoid α where
-  r := P.ZeroRel
-  iseqv := P.zeroRel_equivalence
-
-def ResidualQuotient (P : PrimitiveDifference α β) : Type u :=
-  Quotient P.zeroSetoid
-
-def classOf (P : PrimitiveDifference α β) (x : α) : P.ResidualQuotient :=
-  Quotient.mk P.zeroSetoid x
-
-theorem classOf_eq_of_zero
-    (P : PrimitiveDifference α β) {x y : α} (h : P.ZeroRel x y) :
-    P.classOf x = P.classOf y :=
-  Quotient.sound h
-
-end PrimitiveDifference
-
 namespace OrganizationalExample
 
 def governance (rep auth time : Bool) : Bool :=
-  rep && auth && time
+  LGGR.governancePrerequisitesSatisfied ⟨rep, auth, time⟩
 
 def agreement (localPass global_ : Bool) : Bool :=
   localPass == global_
@@ -355,6 +447,17 @@ def passingAgreement
     (localPass global_ rep auth time : Bool) : Bool :=
   checkedAgreement localPass global_ rep auth time &&
     global_
+
+/-- D2. Agreement admits joint failure even with all three flags set. -/
+theorem checkedAgreement_iff (l g r a t : Bool) :
+    checkedAgreement l g r a t = true ↔
+      LGGR.orgDelta g l = 0 ∧ governance r a t = true := by
+  cases l <;> cases g <;> cases r <;> cases a <;> cases t <;> decide
+
+theorem passingAgreement_iff (l g r a t : Bool) :
+    passingAgreement l g r a t = true ↔
+      l = true ∧ g = true ∧ governance r a t = true := by
+  cases l <;> cases g <;> cases r <;> cases a <;> cases t <;> decide
 
 example :
     checkedAgreement false false true true true = true :=
@@ -447,4 +550,3 @@ theorem tripleIntersectionEmpty :
     | .c => Bool.noConfusion (hall i0)
 
 end JointRepairExample
-

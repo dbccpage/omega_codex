@@ -135,8 +135,8 @@ Consequently,
 2n_-=N\,\mathrm{EGD}-\sum_i\Delta_{E,i}.
 \]
 
-These formulas show both the value and the limit of aggregate rates. LPR and
-GPR determine the signed balance \(n_+-n_-\), but not the absolute defect
+The rates alone determine the mean signed defect. With \(N\) fixed,
+LPR and GPR determine the signed balance \(n_+-n_-\), but not the absolute defect
 count \(n_-+n_+\). A sample containing one NGD and one PGD has zero signed
 defect while retaining two pointwise discrepancies.
 
@@ -146,8 +146,10 @@ Global failures split into two disjoint classes:
 \#\{E_g=0\}=n_-+\#\{L=0,E_g=0\}.
 \]
 
-NGD therefore measures the locally passing part of global failure; it is not
-the global-failure rate itself.
+The NGD count falls strictly below the global-failure count exactly when
+some record fails both the local product and the global test. The guard
+in H2a explicitly requires such a record. If all local products pass,
+every global failure is an NGD and the two counts are equal.
 
 ## 3. Conditional kernel composition
 
@@ -218,7 +220,12 @@ Three obligations stay distinct.
    a generated list of segment pairs. It does not by itself require that
    list to enumerate the original path set exactly once.
 
-A list sum can count one global path twice. The pairs
+Even a valid G1 bijection permits a bad enumeration.
+`g1_allows_duplicate_enumeration` counts the only path twice by repeating
+the boundary. `kernel_on_matching_corpus` transfers the sum to a separate
+list when the lists agree up to permutation, including multiplicities.
+
+A different failure occurs when concatenation itself loses the split. The pairs
 \(((\mathtt{go}),(\mathtt{left},\mathtt{stop}))\) and
 \(((\mathtt{go},\mathtt{left}),(\mathtt{stop}))\) are distinct, and both
 concatenate to \((\mathtt{go},\mathtt{left},\mathtt{stop})\). The sum of
@@ -287,16 +294,18 @@ The claim identifiers below match the Lean root module and the claim ledger.
    verdict cannot carry \(E_g\) or \(\Delta_E\).
 2. **E5–E8.** NGD, PGD, and ZDR have the normal forms in Section 2.
    EGD is NGD plus PGD, while the signed defect is PGD minus NGD.
-3. **E9–E11.** LPR and GPR do not determine EGD. EGD together with signed
-   defect reconstructs the oriented defect counts, and NGD count is bounded
+3. **E9–E11.** LPR and GPR do not determine EGD. EGD together with the mean
+   signed defect reconstructs the oriented defect rates. With the sample size we
+   recover the corresponding counts, and NGD count is bounded
    by the local-pass count.
 4. **E12–E16.** The pair \((L,E_g)\) carries the defect packet
    \((\Delta_E,\mathrm{kind})\). The packet alone does not recover the two
    absolute verdicts in every case. A nonzero defect does determine both.
    The information loss is at zero defect, where joint acceptance and joint
    rejection share \(\Delta_E=0\). The packet plus either absolute verdict
-   recovers the other. Three diagnostic classes exist, so no single Boolean
-   key can encode the exact diagnostic quotient. Lean
+   recovers the other. All four local/global verdict pairs occur, while
+   the defect packet has three classes. A single Boolean key cannot
+   distinguish all four pairs. Lean
    `E13_defect_packet_non_sufficiency` is the counterexample to universal
    recovery from the defect packet.
 5. **E17–E18.** A collision under an observed carrier becomes a zero-relation
@@ -322,18 +331,19 @@ and
 |l-g|\le n_-+n_+\le\min(l+g,2N-l-g).
 \]
 
-Both endpoint pairs are attained by a contingency table
+Each endpoint pair is attained by a corresponding contingency table
 \((k,n_-,n_+,N-k-n_--n_+)\), where \(k\) is the joint-acceptance count.
 In particular, \(N=100\) and \(l=g=80\) force signed defect zero while still
-allowing NGD from 0 to 20 and EGD from 0 to 40. Identical 80% pass rates are
-compatible with disagreement on 40 traces.
+allowing NGD counts from 0 to 20 and even EGD counts from 0 to 40.
+Identical 80% pass rates are compatible with disagreement on 40 traces.
 
 `E11_ngd_bounded_by_local_pass_count` proves only the coarser inequality
-\(n_-\le l\). This package does not contain `LggrIDecomposition` or
-`LggrISignedBalance`. The paper-local file
-`lean4/23_aggregate_defect_bounds.lean` proves `ngd_bounds` and `egd_bounds`
-and constructs the four counts in `contingencyAt`. The matching Python
-control is `defect_bounds`. The numerical example is not an executed
+\(n_-\le l\). In `lean4/LGGRI.lean`, `sample_contingency` relates sample
+counts to the four cells. `ngd_bounds` and `egd_bounds` give the inequalities,
+`ngd_feasible_iff` characterizes the feasible NGD counts and
+`sharp_defect_endpoints` proves simultaneous attainment. As `egd_parity`
+shows, the disagreement count has the parity of the sum of the margins.
+The matching Python control is `defect_bounds`. The numerical example is not an executed
 benchmark.
 
 ## 6. Proposal-weighted paths
@@ -542,10 +552,10 @@ weight modes, composition checks, expert models, and observed detector
 warnings. The tests include invalid-input refusal, mutation injection,
 cancellation fixtures, and headless execution of all notebooks.
 
-The nested Lean project formally mechanizes the Boolean trichotomy, sample-count
+The standalone file `lean4/LGGRI.lean` proves the Boolean trichotomy, sample-count
 identities, integer-weight composition and residual identities, diagnostic
 quotient results, detector count identities, and carrier-collision theorems.
-The root module in the `lean4` directory names the declarations by ledger ID.
+The last namespace groups the paper results by ledger ID.
 `docs/lean_claim_map.md` states the exact mechanization boundary.
 
 Neither a Python test nor a Lean build supplies the empirical observations
@@ -558,9 +568,9 @@ The central calculation is small:
 a local pass rate conflates: whether local checks passed, whether the global
 check passed, and whether those verdicts agree under composition. Under an
 explicit path decomposition and factorization hypotheses, evaluated path
-kernels compose. When evaluator factorization fails, the exact signed
-residual records the failure, while pointwise counts prevent cancellation
-from looking clean.
+kernels compose. With factored weights, the signed residual measures the
+net change in the sum. Opposite discrepancies can cancel even when
+pointwise factorization fails. The two oriented counts reveal that loss.
 
 The result is a finite diagnostic calculus. Its next scientific step is a
 prospective, held-out experiment with independently justified evaluators.

@@ -19,16 +19,16 @@ By isolating the evaluator gluing defect Δ_E and demonstrating that aggregate p
 ## Core Theorems
 
 - Theorem 1 (Evaluated Path-Kernel Composition): Under boundary-slice decomposition (G1), multiplicative weights (G2), and evaluator factorization (G3), evaluated path kernels compose exactly over intermediate boundary slices: Z_E(c | a) = ∑_{b ∈ B} Z_{E₂}(c | b) Z_{E₁}(b | a).
-- Theorem D2 (Residual Decomposition): When evaluator factorization fails, the exact difference is captured by a signed residual: Z_E(c | a) = ∑_{b ∈ B} Z_{E₂}(c | b) Z_{E₁}(b | a) + R_E(c, a), where R_E(c, a) = ∑_{b, γ₂, γ₁} Δ_E(γ₂, γ₁) w₂(γ₂) w₁(γ₁).
+- Theorem D2 (Residual Decomposition): Under G1 and G2, the exact difference is captured by a signed residual: Z_E(c | a) = ∑_{b ∈ B} Z_{E₂}(c | b) Z_{E₁}(b | a) + R_E(c, a), where R_E(c, a) = ∑_{b, γ₂, γ₁} Δ_E(γ₂, γ₁) w₂(γ₂) w₁(γ₁).
 - Theorem D3 (Fully Corrected Two-Channel Expansion): When both evaluator and weight factorization fail (w_g = w₁ w₂ + Δ_w), each global contribution expands into four exact terms: E_g w_g = E₁ E₂ w₁ w₂ + Δ_E w₁ w₂ + E₁ E₂ Δ_w + Δ_E Δ_w.
 - Theorems E2–E8 (Finite Defect Identities and Trichotomy): Binary local and global verdicts partition every trace into exactly one of three defect classes: Negative Gluing Defect (NGD, Δ_E = −1), Zero Defect Residual (ZDR, Δ_E = 0), or Positive Gluing Defect (PGD, Δ_E = +1). The signed defect sum equals PGD count minus NGD count, and GPR − LPR = mean(Δ_E).
-- Theorem E9 (Pass Rates Do Not Determine Gluing Defects): Local pass rate (LPR) and global pass rate (GPR) determine the signed balance n₊ − n₋, but do not determine the absolute gluing defect EGD = (n₋ + n₊) / N.
-- Theorem E12–E16 (Diagnostic Quotient Information): The pair (L, E_g) carries the defect packet (Δ_E, kind). Three diagnostic classes exist, so no single Boolean key can encode the exact diagnostic quotient.
+- Theorem E9 (Pass Rates Do Not Determine Gluing Defects): Local pass rate (LPR) and global pass rate (GPR) determine the signed rate (n₊ − n₋) / N for N > 0, but do not determine the absolute gluing defect EGD = (n₋ + n₊) / N.
+- Theorem E12–E16 (Diagnostic Quotient Information): The pair (L, E_g) carries the defect packet (Δ_E, kind). Four diagnostic classes map to three defect classes. No single Boolean key can encode all four verdict pairs.
 - Theorems I1–I7 (Carrier Collision Obstruction): A target verdict varying within a packet fiber cannot factor through packet-bounded evaluators (e ∘ π). In particular, a locally green fiber containing mixed global verdicts forces the presence of an NGD trace, and post-composition cannot separate collided observations.
 
 ## Formal Verification and Computational Artifacts
 
-- Lean 4 Mechanization: Standalone package in lean4/ compiling all modules with zero sorry placeholders and zero errors. Formally verifies finite Boolean trichotomy, count identities, integer-weight kernel composition, residual identities, and carrier quotient collision theorems against standard kernel axioms {propext, Quot.sound}.
+- `lean4/LGGRI.lean` proves the finite count, integer kernel and quotient results. Its public declarations use at most `propext`, `Quot.sound` and `Classical.choice`.
 - Python Reference Engine: Self-contained reference implementation in code/epk_core.py with 134 passing tests achieving >95% statement and branch coverage. Implements exact trajectory segments, boundary slices, evaluator defect calculations, metric reports, and detector adequacy guards.
 - Jupyter Review Notebooks: Eight replayable notebooks in jupyter_notebooks/ (including 00_how_to_read_this_series.ipynb and 06_reviewer_reference_verification.ipynb) executing headlessly via nbclient.
 - Standalone Solvers & Bundled Dependencies: Pinned Python environment via uv.lock, deterministic hash verification, and reproducible document builders.
@@ -52,7 +52,7 @@ Replay companion notebooks:
 
 Build Lean 4 formal proofs:
 
-    cd lean4 && lake build
+    lean -DwarningAsError=true lean4/LGGRI.lean
 
 ## Related Identifiers & Citations
 
