@@ -260,6 +260,20 @@ py -3.12 experiments/ana_000_to_chalmers/code/python/check_unified_package.py --
 
 ---
 
+## 8. Appendix: Integrated Source — ANA000000004 / experiments/010 (Hard Problem, Cohomological Route)
+
+On 2026-12-27, `experiments/010_the_hard_problem_of_consciousness` (the ANA000000004 problem set's standalone copy) was integrated into this package as [`sources/007_ana000000004_hard_problem/`](sources/007_ana000000004_hard_problem/paper.md), and the source folder was deleted. The full census, coverage accounting, and collision check are in [`docs/exp010_integration_crosswalk.md`](docs/exp010_integration_crosswalk.md); the package's atomized claims are in its own ledger, [`sources/007_ana000000004_hard_problem/paper_claim_ledger.md`](sources/007_ana000000004_hard_problem/paper_claim_ledger.md) (`HC-01..HC-35`). **This appendix and the HC rows are outside the canonical 62-row register, the capstone manifest, and every receipt in this package; nothing here changes any canonical claim, count, or status.**
+
+The carried corpus arrives already repaired by its own forensic audit ([`docs/20261227_repair_audit.md`](sources/007_ana000000004_hard_problem/docs/20261227_repair_audit.md)), which stands unmodified. Its surviving mathematical content, at the evidence classes recorded in the HC ledger: the quantity the original code called "H¹" is the 0-coboundary defect Δ₀, not a cohomology class (HC-28); Δ₀ monotonicity holds exactly under a naturality condition for subsystem-realized presheaves (Theorem 1R, HC-08); a true quotient-norm H¹ and the Abramsky–Brandenburger contextual fraction are computed by LP on finite models (HC-13, HC-14); binding, contextuality, and dynamical integration are three independent axes (HC-06); and the edge-inconsistency functional's vanishing, invariance, and filtration results are analytic statements about Δ₀ (HC-20..HC-24). The package's headline consciousness claims as originally stated are refuted or withdrawn in the audit and stay labelled so (HC-03, HC-04, HC-25).
+
+### 8.1 The zombie hypothesis (preserved, bridge-dependent)
+
+Chalmers' zombie is a being physically and functionally identical to a conscious being but lacking phenomenal experience; Chalmers argues such zombies are conceivable, and on his view possible. The ANA000000004 source argues against this (source `paper.md` / `docs/solution.md`, "The Zombie Argument"): a zombie Z physically identical to a conscious system C would carry the same neural causal set and the same quantum presheaf, hence — cohomology being a functor — the same H¹; so Z would satisfy the same structural criterion as C, and a zombie would be impossible.
+
+That argument is preserved here **as a hypothesis, not as a result**. Its own repair audit (Flaw 10) records the downgrade: identical structure ⇒ identical invariants is exactly what the zombie hypothesis concedes, so the argument excludes zombies only if the bridge premise — experience is present exactly when the structural signature is — is already granted, and that premise is the Hard Problem itself. What survives, and is what this package keeps on record, is the **bridge hypothesis** (HC-02): the three-axis signature (binding B ≈ 1, true H¹_quot / CF > 0, Φ_dyn > 0) as a proposed structural necessary-condition candidate for phenomenal experience — falsifiable as a correlate claim, establishing nothing about experience by itself. The functoriality argument as a proof is ledgered refuted (HC-01). This package's canonical owner of the constitutive-bridge question remains CH-11 (`OPEN_BRIDGE`), pursued by the different, pointwise-pullback route of `sources/chalmers_v1/`; the cohomological route preserved here neither discharges nor contradicts it.
+
+---
+
 ## References
 
 1. David J. Chalmers. *The Two-Dimensional Argument Against Materialism*. [Author archive][ref-chalmers-2d]

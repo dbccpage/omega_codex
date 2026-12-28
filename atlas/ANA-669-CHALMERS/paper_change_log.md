@@ -2,6 +2,10 @@
 
 **AuthorityEffect:** None.
 
+## 2026-12-27 (experiments/010 integrated; source folder deleted)
+
+Integrated `experiments/010_the_hard_problem_of_consciousness` (ANA000000004; source commit `93d98e043548a863be4b022872452cf936c27265`) into this package as [`sources/007_ana000000004_hard_problem/`](sources/007_ana000000004_hard_problem/paper.md) and deleted the source folder in the same PR. All 20 non-empty source files are carried byte-identical; the source's two empty files (`paper_claim_ledger.md`, `paper_change_log.md`) were completed at the new home — the package ledger carries 35 atomized rows (`HC-01..HC-35`) with evidence classes. Census, coverage accounting, collision check, and verification record: [`docs/exp010_integration_crosswalk.md`](docs/exp010_integration_crosswalk.md). Manuscript: new appendix §8 only. **The canonical 62-row register, `capstone_manifest.json`, all receipts, Lean modules, and existing suites are unchanged.** The zombie argument is preserved in the carried texts and summarized in §8.1 as what its own repair audit left it: refuted as a proof (HC-01), surviving as the three-axis bridge hypothesis (HC-02); CH-11 remains the canonical owner of the constitutive-bridge question. `code/consciousness_v2.py` was re-run at integration (exit 0, all six suites passed, stdout identical to the source audit's receipt).
+
 ## 2026-12-15 (Live path custody)
 
 Live commands and the capstone verifier now name `experiments/ana_000_to_chalmers/`. The 2026-11-29 receipt remains a historical `PASS` for `experiments/chalmers/` at `e62b834471eaa85453fb23fa0e4a9fc5ec48e070`. It was not rewritten. Section 5.4 now states that three-way exhaustion takes a supplied `QualiaVerdictCertificate`. The capstone stays `UNRESOLVED`. Older entries below keep the historical directory name.
