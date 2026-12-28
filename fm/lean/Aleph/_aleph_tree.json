@@ -21,11 +21,11 @@
     "9": "R7"
   },
   "counts": {
-    "address_files": 826,
-    "address_nodes": 809,
+    "address_files": 827,
+    "address_nodes": 810,
     "shared_addresses": 16,
-    "non_address_lean_modules": 386,
-    "total_files": 1237,
+    "non_address_lean_modules": 382,
+    "total_files": 1234,
     "sciences_annex_lean_files": 62,
     "sciences_external_lean_files": 102
   },
@@ -9143,6 +9143,16 @@
                           "file": "fm/lean/Aleph/1.2.0.0.72.Checkpoint.lean"
                         }
                       ]
+                    },
+                    "73": {
+                      "address": "1.2.0.0.73",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "FirstContactVerdict",
+                          "file": "fm/lean/Aleph/1.2.0.0.73.FirstContactVerdict.lean"
+                        }
+                      ]
                     }
                   }
                 },
@@ -9500,10 +9510,6 @@
     "fm/lean/Aleph/LGGRPrimitiveDifference.lean",
     "fm/lean/Aleph/LiftReceipt.lean",
     "fm/lean/Aleph/NormalForm.lean",
-    "fm/lean/Aleph/OmegaCodex/Bridge.lean",
-    "fm/lean/Aleph/OmegaCodex/Presentation.lean",
-    "fm/lean/Aleph/OmegaCodex/ReadoutDescent.lean",
-    "fm/lean/Aleph/OmegaCodex/Recovery.lean",
     "fm/lean/Aleph/PhysicsAscent.lean",
     "fm/lean/Aleph/PortGluing.lean",
     "fm/lean/Aleph/Sciences.lean",
@@ -9947,6 +9953,11 @@
           "direct_mathlib_import": false
         },
         {
+          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
+          "class": "MATHLIB_BOUND",
+          "direct_mathlib_import": true
+        },
+        {
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CarrierTests.lean",
           "class": "UNCHECKED",
           "direct_mathlib_import": false
@@ -9955,11 +9966,6 @@
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CausalPriceList.lean",
           "class": "UNCHECKED",
           "direct_mathlib_import": false
-        },
-        {
-          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
-          "class": "MATHLIB_BOUND",
-          "direct_mathlib_import": true
         },
         {
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ClassicalActionCounterexamples.lean",
@@ -10197,6 +10203,21 @@
           "direct_mathlib_import": false
         },
         {
+          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean",
+          "class": "UNCHECKED",
+          "direct_mathlib_import": false
+        },
+        {
+          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean",
+          "class": "UNCHECKED",
+          "direct_mathlib_import": false
+        },
+        {
+          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean",
+          "class": "UNCHECKED",
+          "direct_mathlib_import": false
+        },
+        {
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkAll.lean",
           "class": "UNCHECKED",
           "direct_mathlib_import": false
@@ -10223,21 +10244,6 @@
         },
         {
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonFinish.lean",
-          "class": "UNCHECKED",
-          "direct_mathlib_import": false
-        },
-        {
-          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean",
-          "class": "UNCHECKED",
-          "direct_mathlib_import": false
-        },
-        {
-          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean",
-          "class": "UNCHECKED",
-          "direct_mathlib_import": false
-        },
-        {
-          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean",
           "class": "UNCHECKED",
           "direct_mathlib_import": false
         },
@@ -11233,14 +11239,13 @@
     "fm/lean/Aleph/1.2.0.0.70.TriggerNotLicense.lean",
     "fm/lean/Aleph/1.2.0.0.71.TypedPacketShadow.lean",
     "fm/lean/Aleph/1.2.0.0.72.Checkpoint.lean",
+    "fm/lean/Aleph/1.2.0.0.73.FirstContactVerdict.lean",
     "fm/lean/Aleph/1.2.0.0.8.BinaryLawDistinction.lean",
     "fm/lean/Aleph/1.2.0.0.8.ObsDescent.lean",
     "fm/lean/Aleph/1.2.0.0.9.BinaryVariation.lean",
     "fm/lean/Aleph/1.2.0.0.9.PrimitiveCats.lean",
     "fm/lean/Aleph/1.2.0.1.0.LooseFileAxioms.lean",
     "fm/lean/Aleph/1.9.0.0.0.AbsorbedInit.lean",
-    "fm/lean/Aleph/_aleph_tree.json",
-    "fm/lean/Aleph/_aleph_tree.yaml",
     "fm/lean/Aleph/AlephExternal/0.4.4.0.106.Reach.lean",
     "fm/lean/Aleph/AlephExternal/0.4.4.0.111.Rename.lean",
     "fm/lean/Aleph/AlephExternal/0.4.4.0.12.Carry.lean",
@@ -11350,9 +11355,9 @@
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornHermitianCarrier.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornHermitianTraceRepresentation.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornPairingBoundary.lean",
+    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CarrierTests.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CausalPriceList.lean",
-    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ClassicalActionCounterexamples.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ColorTwinCoverage.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ConfK5TorsionReadings.lean",
@@ -11400,15 +11405,15 @@
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonBornCompletion.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumShadow.lean",
+    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean",
+    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean",
+    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkAll.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkCircle.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleason.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonExtras.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonExtrasDropOne.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonFinish.lean",
-    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean",
-    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean",
-    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/IntervalMeasurementEvidence.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/JordanQubit/CatalogueApplications.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/JordanQubit/CatalogueGeometry.lean",
@@ -11447,8 +11452,6 @@
     "fm/lean/Aleph/AlephPhysics.lean",
     "fm/lean/Aleph/AxiomAudit.lean",
     "fm/lean/Aleph/B1_B3_HYGIENE_CENSUS.md",
-    "fm/lean/Aleph/build_aleph_tree.py",
-    "fm/lean/Aleph/check_import_boundary.py",
     "fm/lean/Aleph/ContextualCongruence.lean",
     "fm/lean/Aleph/Contraction.lean",
     "fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean",
@@ -11546,8 +11549,8 @@
     "fm/lean/Aleph/Discovery/ProjectionObstruction.lean",
     "fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/Core.lean",
     "fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
-    "fm/lean/Aleph/Education/aleph_dag.json",
     "fm/lean/Aleph/Education/AlephWords.lean",
+    "fm/lean/Aleph/Education/aleph_dag.json",
     "fm/lean/Aleph/Education/build_aleph_dag.py",
     "fm/lean/Aleph/Education/validate_taxonomy.py",
     "fm/lean/Aleph/ExtremalQuotient.lean",
@@ -11556,16 +11559,12 @@
     "fm/lean/Aleph/HadamardGate.lean",
     "fm/lean/Aleph/HamiltonJacobi.lean",
     "fm/lean/Aleph/IDEA_DEDUPLICATION.md",
+    "fm/lean/Aleph/IRSource.lean",
     "fm/lean/Aleph/IrLedgerCore.lean",
     "fm/lean/Aleph/IrLedgerCounterexamples.lean",
-    "fm/lean/Aleph/IRSource.lean",
     "fm/lean/Aleph/LGGRPrimitiveDifference.lean",
     "fm/lean/Aleph/LiftReceipt.lean",
     "fm/lean/Aleph/NormalForm.lean",
-    "fm/lean/Aleph/OmegaCodex/Bridge.lean",
-    "fm/lean/Aleph/OmegaCodex/Presentation.lean",
-    "fm/lean/Aleph/OmegaCodex/ReadoutDescent.lean",
-    "fm/lean/Aleph/OmegaCodex/Recovery.lean",
     "fm/lean/Aleph/PhysicsAscent.lean",
     "fm/lean/Aleph/PortGluing.lean",
     "fm/lean/Aleph/README.md",
@@ -11646,6 +11645,10 @@
     "fm/lean/Aleph/TwoShipMemory.lean",
     "fm/lean/Aleph/UniqueMarkQuery.lean",
     "fm/lean/Aleph/UnorderedPairs.lean",
-    "fm/lean/Aleph/WitnessRelation.lean"
+    "fm/lean/Aleph/WitnessRelation.lean",
+    "fm/lean/Aleph/_aleph_tree.json",
+    "fm/lean/Aleph/_aleph_tree.yaml",
+    "fm/lean/Aleph/build_aleph_tree.py",
+    "fm/lean/Aleph/check_import_boundary.py"
   ]
 }
