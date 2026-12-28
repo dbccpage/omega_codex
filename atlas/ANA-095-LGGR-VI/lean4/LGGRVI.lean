@@ -673,5 +673,28 @@ theorem sign_cube_recovers
     Rat.mul_comm (twoPow c) (applyGram matrix x i), Rat.mul_assoc,
     Rat.mul_inv_cancel _ (twoPow_ne_zero c), Rat.mul_one]
 
+/-- A visible rational measurement can be erased by an arbitrary return map.
+The abstract GramSystem field needs justification for each implementation. -/
+theorem arbitrary_return_map_can_erase :
+    ∃ measure back : Rat → Rat, measure 1 ≠ 0 ∧ back (measure 1) = 0 := by
+  exact ⟨id, fun _ => 0, by decide, rfl⟩
+
+/-- For the row (1,-1), the all-positive sign misses a nonzero Gram
+response. Repeating this direction cannot substitute for cube averaging. -/
+theorem single_sign_can_miss :
+    let Q : Mat 1 2 := fun _ j => if j.val = 0 then 1 else -1
+    let x : Vec 2 := fun j => if j.val = 0 then 1 else 0
+    applyGram Q x 0 = 1 ∧ dot (fun _ => 1) (applyGram Q x) = 0 := by
+  decide +kernel
+
+/-- Lean totalizes division. At step zero even the identity measurement
+gives a zero quotient for a nonzero directional response. -/
+theorem zero_step_fails :
+    let Q : Mat 1 1 := fun _ _ => 1
+    let x : Vec 1 := fun _ => 1
+    (energy Q (addVec x (smulVec 0 x)) - energy Q (subVec x (smulVec 0 x))) /
+      (2 * 0) ≠ dot x (applyGram Q x) := by
+  decide +kernel
+
 end LGGRVI
 

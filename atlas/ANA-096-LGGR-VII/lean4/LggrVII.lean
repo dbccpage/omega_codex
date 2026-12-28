@@ -176,7 +176,7 @@ theorem filled_triangle_closure_vs_budget_exactness :
   · decide
 
 /-- Theorem 3.3 (`retraction_reflects_repair_and_obstruction`): Let `D_S : C0_S → C1_S` and
-    `D_T : C0_T → C1_T` be repair operators with forward maps `(F0, F1)` and backward maps
+    `D_T : C0_T → C1_T` be repair operators with forward map `F1` and backward maps
     `(G0, G1)` satisfying backward commutation `∀ y, G1 (D_T y) = D_S (G0 y)` and left-inverse
     retraction `G1 (F1 h) = h`. Then:
     (a) any target repair `D_T y = F1 h` pulls back to an exact source repair `D_S (G0 y) = h`;
@@ -230,17 +230,9 @@ theorem contextual_fraction_packing_mass_identity (S m N U R Gamma : Int)
   · omega
   · omega
 
-/-- Theorem 4.3 (`ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal`): Exact rational-scaled
-    certification (over common denominator `768`) of the three-party no-signalling separation:
-    - At `p_*` (`GHZ rnd2`, `k = 4, den = 12`), the optimal local packing mass is `540 / 768`,
-      so `CF(p_*) = (768 - 540) / 768 = 228 / 768 = 19 / 64`, while the optimal signed negative
-      mass is `N_min(p_*) = 75 / 768 = 25 / 256`.
-    - Consequently `CF(p_*) - 2 * N_min(p_*) = (228 - 150) / 768 = 78 / 768 = 13 / 128 > 0`,
-      refuting the universal inequality `CF ≤ 2 * N_min` while satisfying the 8-context bound
-      `CF(p_*) = 228 / 768 ≤ 7 * N_min(p_*) = 525 / 768`.
-    - Compared against the Mermin isotropic state `Q_{5/8}` where `CF(Q_{5/8}) = 1/4 = 192 / 768`
-      and `N_min(Q_{5/8}) = 1/8 = 96 / 768`, the two nonlocality measures reverse relative order:
-      `CF(Q_{5/8}) < CF(p_*)` (`192 < 228`) whereas `N_min(Q_{5/8}) > N_min(p_*)` (`96 > 75`). -/
+/-- Theorem 4.3 compares supplied numerators at scale 768. Interpreting
+these inequalities as a separation requires independent certificates of
+no-signalling, feasibility and optimality for the named instances. -/
 theorem ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal :
     let scale : Int := 768
     let pack_pstar : Int := 540
@@ -258,5 +250,42 @@ theorem ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal :
     cf_q58 < cf_pstar ∧
     n_q58 > n_pstar := by
   decide
+
+/-- A default answer handles reports outside the image. -/
+theorem factorization_iff_no_collision {X A B : Type} (p : X → A) (q : X → B)
+    (fallback : B) :
+    FactorsThrough p q ↔ ∀ x y, ¬ IsCollision p q x y := by
+  classical
+  constructor
+  · exact fun h x y c => collision_blocks_factorization p q x y c h
+  · intro h
+    refine ⟨fun a => if ha : ∃ x, p x = a then q ha.choose else fallback, ?_⟩
+    intro x
+    have hx : ∃ y, p y = p x := ⟨x, rfl⟩
+    dsimp only
+    rw [dite_eq_left hx]
+    exact Classical.byContradiction fun hn => h _ x ⟨hx.choose_spec, hn⟩
+
+/-- The empty query type can prevent a total decoder even without collisions. -/
+theorem empty_decoder_obstruction :
+    let p : Empty → Unit := fun _ => ()
+    let q : Empty → Empty := id
+    (∀ x y, ¬ IsCollision p q x y) ∧ ¬ FactorsThrough p q := by
+  constructor
+  · intro x
+    cases x
+  · rintro ⟨d, _⟩
+    exact Empty.elim (d ())
+
+/-- For odd gaps the integer optimum rounds up. The floor midpoint works
+also for negative endpoints. -/
+theorem integer_radius_iff (a b r : Int) (hab : a ≤ b) :
+    (∃ z, absInt (a - z) ≤ r ∧ absInt (b - z) ≤ r) ↔ (b - a + 1) / 2 ≤ r := by
+  unfold absInt
+  constructor
+  · rintro ⟨z, ha, hb⟩
+    omega
+  · intro h
+    exact ⟨(a + b) / 2, by omega, by omega⟩
 
 end LggrVII

@@ -7,7 +7,7 @@
 
 ## Abstract
 
-Volumes I–VI of the *Local Green, Global Red* (LGGR) series examine when local step verdicts, boundary quotients, finite-stage congruences, or linear observation maps fail to determine a specified global property. The companion study *Bell's Theorem as a Positive-Extension Obstruction* develops quantitative projection residuals for empirical behavior tables and observer-fiber minimax bounds for task prediction under fixed evidence. Volume VII unifies the finite mathematical core of these two lines of work into a single executable and Lean-checked framework. First, we formalize the realized-image decoder-or-collision criterion, its invariance under deterministic postprocessing, the report-only verdict ceiling on colliding pairs, and the exact Boolean evaluator defect partition $\Delta_E = E_g - E_1 E_2 \in \{-1, 0, 1\}$. Second, we derive and machine-check multi-step signed increment telescoping, exhibit the separation between local step admissibility ($|\Delta x_i| \le B$) and cumulative endpoint admissibility ($|x_n - x_0| \le B$), separate `every_prefix` from `endpoint` history queries on excursion traces, and certify the report collision between good and bad histories under unsigned step-magnitude reports. Third, we formalize exact integer-scaled $\ell^1$ primal/dual repair certification on the frustrated 3-cycle, distinguish filled-triangle closure failure ($D_1 h \ne 0$) from exact coboundaries ($h = D_0 x$) and from closed nonexact 1-cochains, and establish repair reflection under left-inverse chain retractions. Fourth, we establish the two-point observer-fiber scalar minimax error floor $\frac{1}{2}(b - a)$ and its midpoint attainment, formalize the $m$-context signed-extension to contextual-fraction packing mass identity $U - R = S - (m - 1)N$, and certify the exact rational separation $CF(p_*) = \frac{19}{64} > 2 N_{\min}(p_*) = \frac{25}{128}$ together with the relative order reversal between $p_*$ and the Mermin isotropic behavior $Q_{5/8}$.
+Volumes I–VI of the *Local Green, Global Red* (LGGR) series examine when local step verdicts, boundary quotients, finite-stage congruences, or linear observation maps fail to determine a specified global property. The companion study *Bell's Theorem as a Positive-Extension Obstruction* develops quantitative projection residuals for empirical behavior tables and observer-fiber minimax bounds for task prediction under fixed evidence. Volume VII unifies the finite mathematical core of these two lines of work into a single executable and Lean-checked framework. First, we formalize the realized-image decoder-or-collision criterion, its invariance under deterministic postprocessing, the report-only verdict ceiling on colliding pairs, and the exact Boolean evaluator defect partition $\Delta_E = E_g - E_1 E_2 \in \{-1, 0, 1\}$. Second, we derive and machine-check multi-step signed increment telescoping, exhibit the separation between local step admissibility ($|\Delta x_i| \le B$) and cumulative endpoint admissibility ($|x_n - x_0| \le B$), separate `every_prefix` from `endpoint` history queries on excursion traces, and certify the report collision between good and bad histories under unsigned step-magnitude reports. Third, we formalize exact integer-scaled $\ell^1$ primal/dual repair certification on the frustrated 3-cycle, distinguish filled-triangle closure failure ($D_1 h \ne 0$) from exact coboundaries ($h = D_0 x$) and from closed nonexact 1-cochains, and establish repair reflection under left-inverse chain retractions. Fourth, we establish the two-point observer-fiber scalar minimax error floor $\frac{1}{2}(b - a)$ with midpoint attainment for even integer gaps, formalize the $m$-context signed-extension to contextual-fraction packing mass identity $U - R = S - (m - 1)N$, and certify the exact rational separation $CF(p_*) = \frac{19}{64} > 2 N_{\min}(p_*) = \frac{25}{128}$ together with the relative order reversal between $p_*$ and the Mermin isotropic behavior $Q_{5/8}$.
 
 **Keywords:** `local-green-global-red`, `finite-obstruction-calculus`, `evaluated-path-kernels`, `observer-sufficiency`, `decoder-or-collision`, `witness-composition`, `cochain-obstruction`, `l1-duality`, `projection-residuals`, `positive-extensions`, `contextual-fraction`, `recursive-self-improvement`
 
@@ -90,13 +90,13 @@ $$D_0 = \begin{pmatrix} -1 & 1 & 0 \\ 0 & -1 & 1 \\ -1 & 0 & 1 \end{pmatrix}, \q
 
 ### 5.1 Observer-Fiber Scalar Minimax Error Floor
 
-Let $\mathcal{H}$ be a nonempty finite history carrier, $O : \mathcal{H} \to Y$ a presentation map with fibers $\mathcal{H}_y = O^{-1}(y)$, and $f : \mathcal{H} \to \mathbb{R}$ a scalar target with fiber spread $W_f(y) = \max_{h \in \mathcal{H}_y} f(h) - \min_{h \in \mathcal{H}_y} f(h)$.
+Let $\mathcal{H}$ be a nonempty finite history carrier, $O : \mathcal{H} \to Y$ a presentation map. For a realized report $y$, take $\mathcal{H}_y = O^{-1}(y)$, and $f : \mathcal{H} \to \mathbb{R}$ a scalar target with fiber spread $W_f(y) = \max_{h \in \mathcal{H}_y} f(h) - \min_{h \in \mathcal{H}_y} f(h)$.
 
 **Theorem 5.1 (`LggrVII.observer_fiber_two_point_minimax`).** *Let $h_0, h_1 \in \mathcal{H}_y$ be two histories in the same observation fiber with integer target values $a = f(h_0) \le b = f(h_1)$. For any integer prediction $z \in \mathbb{Z}$:*
 1. $|a - z| + |b - z| \ge b - a$, *so $\max(2|a - z|, 2|b - z|) \ge b - a$.*
 2. *When $a + b = 2m$, the midpoint prediction $z = m$ attains $2|a - m| = b - a$ and $2|b - m| = b - a$.*
 
-Under evidence-preserving recursion (where an agent updates its internal code, state, or predictor through $n$ steps using only fixed initial report $y = O(h)$ and randomness conditionally independent of $h \in \mathcal{H}_y$), the output distribution of $Z_n$ is identical on $h_0$ and $h_1$, so $\max_{h \in \{h_0, h_1\}} \mathbb{E}|Z_n - f(h)| \ge \frac{1}{2}(b - a) = \frac{1}{2} W_f(y)$.
+For integer predictions, `integer_radius_iff` gives the exact radius $\lceil (b-a)/2\rceil$. A floor midpoint attains it. For a randomized prediction with the same law on both histories, integrating the triangle inequality gives a worst expected absolute error of at least $(b-a)/2$. This is half the fiber spread only for a pair attaining the extremes. The expectation argument is separate from the integer Lean proof.
 
 ### 5.2 Positive Extensions, Contextual Fraction, and Signed Negative Mass
 
@@ -107,6 +107,8 @@ Let $T \in \{0, 1\}^{C \times |\Omega|}$ be the incidence matrix of a finite $m$
 **Theorem 5.2 (`LggrVII.contextual_fraction_packing_mass_identity`).** *In an $m$-context scenario scaled by denominator $S > 0$, if the positive part $u$ of a normalized signed extension has total mass $U = S + N$ and the negative-part context marginals $r = T n$ have total mass $R = m N$, then the excess mass satisfies*
 $$U - R = S - (m N - N) = S - (m - 1)N,$$
 *and any local packing $\gamma \ge 0$ with scaled mass $\Gamma \ge U - R$ satisfies $S - \Gamma \le (m - 1)N$ (corresponding to $CF(p) \le (m - 1) N(q)$).*
+
+The following comparison uses the Python primal and dual checks in `verify_scaled_optima`. The local Lean theorem checks the resulting arithmetic.
 
 **Theorem 5.3 (`LggrVII.ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal`).** *In the three-party, two-setting, two-outcome ($m = 8$) scenario over common denominator $S = 768$, consider the no-signalling mixture*
 $$p_* = \frac{1}{6} W + \frac{1}{3} \ell_{63} + \frac{5}{12} G + \frac{1}{12} Q_{5/8}$$
@@ -123,7 +125,7 @@ From this paper directory:
 
 ```console
 python -m unittest discover -s code/tests -v
-cd lean4 && lake build
+lean -DwarningAsError=true lean4/LggrVII.lean
 ```
 
 ---
@@ -131,16 +133,16 @@ cd lean4 && lake build
 ## 7. Claim Hygiene Summary
 
 1. **What this paper supports:**
-   - Machine-checked Lean 4.35.0 proofs (`LggrVII`) and exact rational Python verifications (`lggr_vii_core.py`) of report-fiber collision non-factorization, postprocessing invariance, report-only verdict ceilings, signed history telescoping and `every_prefix` vs. `endpoint` separation, integer $\ell^1$ triangle primal/dual optimality, chain-retraction repair reflection, two-point observer-fiber minimax bounds, and the $CF(p_*) > 2N_{\min}(p_*)$ separation and order reversal.
+   - Machine-checked Lean 4.35.0 proofs (`LggrVII`) and exact rational Python verifications (`lggr_vii_core.py`) of report-fiber collision non-factorization, postprocessing invariance, report-only verdict ceilings, signed history telescoping and `every_prefix` vs. `endpoint` separation, integer $\ell^1$ triangle primal/dual optimality, chain-retraction repair reflection, two-point observer-fiber minimax bounds, and Python certificate checks for the $CF(p_*) > 2N_{\min}(p_*)$ separation and order reversal.
 2. **What this paper does not support:**
    - Quantum realizability of the no-signalling mixture $p_*$ (whose component $G$ is the full-parity box rather than the quantum Mermin endpoint $Q_1$).
    - Any equivalence between cumulative step-budget drift (which is an exact coboundary $h_{\mathrm{budget}} = D_0(0, 1, 2)^\top$) and nonzero cohomology or physical Bell nonlocality.
    - Any general no-go claim for recursive self-improvement when an agent acquires new informative observations that refine its observation fibers.
 3. **Narrowest defensible claim:**
-   - Within explicitly declared finite carriers, linear cochain complexes, and finite context-incidence matrices, local pass bits and unsigned step magnitudes lose global target distinctions whenever report fibers mix target values; preserving nonrepairability across representations requires a left-inverse retraction condition beyond forward commutation; and on three-party no-signalling tables, contextual fraction $CF$ and signed-extension negative mass $N_{\min}$ satisfy $CF \le (m - 1)N_{\min}$ while separating from $2N_{\min}$ and reversing relative order between $p_*$ and $Q_{5/8}$.
+   - Within explicitly declared finite carriers, linear cochain complexes, and finite context-incidence matrices, local pass bits and unsigned step magnitudes lose global target distinctions whenever report fibers mix target values; a commuting left inverse suffices to reflect repairability; and on three-party no-signalling tables, contextual fraction $CF$ and signed-extension negative mass $N_{\min}$ satisfy $CF \le (m - 1)N_{\min}$ while separating from $2N_{\min}$ and reversing relative order between $p_*$ and $Q_{5/8}$.
 4. **Next test needed:**
    - Determine the tightest scenario-specific constant $c_3 \in [228/75, 7]$ such that $CF(p) \le c_3 N_{\min}(p)$ holds across the full three-party no-signalling polytope, and test whether any quantum-realizable three-qubit behavior achieves $CF(p) > 2 N_{\min}(p)$.
 
 ## Anomalon evidence boundary (2026-12-15)
 
-The deposited C-13 theorem proves a mass identity conditional on the packing inequality. The deposited C-14 theorem verifies the arithmetic of supplied optimum values. Full rational optimality is owned by `fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean` at the repository root; its explicit scaled primal/dual vectors are checked by the revised Python companion. The original root Python bridge was retired, so the standalone tests do not replay it. The finite two-point minimax Lean theorem assumes an integral midpoint; the rational predictor need not have an integral midpoint. A forward map alone need not reflect repairs; the stated left-inverse condition is sufficient, not necessary in every system.
+The deposited C-13 theorem proves a mass identity conditional on the packing inequality. The deposited C-14 theorem verifies the arithmetic of supplied optimum values. Full rational optimality is owned by `fm/lean/Math/WitnessedDifference/CfNegativeMassFixtures.lean` at the repository root; its explicit scaled primal/dual vectors are checked by the revised Python companion. The original root Python bridge was retired, so the standalone tests do not replay it. The equal-error midpoint statement requires an even gap. The integer radius theorem covers both parities. A forward map alone need not reflect repairs; the stated left-inverse condition is sufficient, not necessary in every system.

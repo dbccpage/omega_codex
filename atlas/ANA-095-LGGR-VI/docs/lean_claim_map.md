@@ -11,10 +11,4 @@
 | `LGGRVI-C05` | `LGGRVI.centered_directional_identity` | The centered energy quotient equals the Gram pairing when the step is nonzero. | Rational step, not a float limit. |
 | `LGGRVI-C06` | `LGGRVI.sign_cube_recovers` | The full sign-cube average recovers each coordinate of `Hx`. | The cube is finite and exhaustive. |
 
-`lean4/check_axioms.lean` prints the dependency report for this exact list.
-`lean4/AXIOM_REPORT.txt` is the deterministic normalized output of a fresh
-short-path build and census, bound to the SHA-256 hashes of `Core.lean` and
-`check_axioms.lean`; the verifier recaptures it rather than trusting the stored
-text alone. The Euclidean SVD bound and the orthogonal-range statement are
-classical real-matrix results outside the rational Lean formalization.
-`SHA256SUMS` pins every Lean input and the bundled report.
+For the row (1,−1) and input (1,0), the all-positive direction returns zero. With step zero even the identity measurement fails. An arbitrary return map can erase a visible measurement. See the [ledger](../paper_claim_ledger.md) and [theorem dependencies](../lean4/lean_axioms.txt). The real SVD and orthogonal range arguments remain outside the rational development.

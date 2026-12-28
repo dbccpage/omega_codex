@@ -6,14 +6,26 @@
 
 | ID | Type | Mechanization | Claim | Manuscript | Support | Scope |
 |---|---|---|---|---|---|---|
-| `LGGRVI-C01` | `[PROVED] theorem` | `LEAN_FULL` | Equal observations remain equal after every deterministic observation-only postprocessor. | Theorem 1 | `lean4/Core.lean::postprocessing_invariance`; Python postprocessor test | Arbitrary types and deterministic functions. |
-| `LGGRVI-C02` | `[PROVED] theorem` | `LEAN_FULL` | A zero-preserving postprocessor accepts every state observationally equivalent to the zero state. | Corollary 1 | `lean4/Core.lean::zero_preserving_accepts_hidden`; Python unanimous and k-of-n tests | The verdict sees only `Qx`. |
+| `LGGRVI-C01` | `[PROVED] theorem` | `LEAN_FULL` | Equal observations remain equal after every deterministic observation-only postprocessor. | Theorem 1 | `lean4/LGGRVI.lean::postprocessing_invariance`; Python postprocessor test | Arbitrary types and deterministic functions. |
+| `LGGRVI-C02` | `[PROVED] theorem` | `LEAN_FULL` | A zero-preserving postprocessor accepts every state observationally equivalent to the zero state. | Corollary 1 | `lean4/LGGRVI.lean::zero_preserving_accepts_hidden`; Python unanimous and k-of-n tests | The verdict sees only `Qx`. |
 | `LGGRVI-C03` | `[CLASSICAL] classical background` | `N/A` | The Euclidean cylinder bound stays visible as classical SVD background. It is not mechanized here. | Theorem 2 | SVD paragraph remains in the manuscript. `cylinder_radius` is a float helper, not the proof. | Real singular values are outside the rational Lean development. |
-| `LGGRVI-C04` | `[PROVED] theorem` | `LEAN_FULL` | For every finite rational matrix, `Hx = 0` exactly when `Qx = 0`. | Theorem 3 | `lean4/Core.lean::gram_kernel_iff` and `gram_detectable_iff`; `test_exact_rational_identities_call_shipped_checkers` | Finite rational matrices. `range(H) = (ker Q)` orthogonal complement is outside the rational Lean formalization. |
-| `LGGRVI-C05` | `[PROVED] theorem` | `LEAN_FULL` | The centered two-query derivative of one-half the squared observation equals the Gram pairing for every nonzero rational step. | Theorem 4 | `lean4/Core.lean::centered_directional_identity`; `test_exact_rational_identities_call_shipped_checkers` | Exact rational identity. The float step `1e-5` check is numerical only. |
-| `LGGRVI-C06` | `[PROVED] theorem` | `LEAN_FULL` | Averaging the centered sign probe over the full cube recovers each coordinate of `Hx`. | Theorem 5 | `lean4/Core.lean::sign_cube_recovers`; `test_exact_rational_identities_call_shipped_checkers` | Full finite sign cube. A random subsample is not this theorem. |
+| `LGGRVI-C04` | `[PROVED] theorem` | `LEAN_FULL` | For every finite rational matrix, `Hx = 0` exactly when `Qx = 0`. | Theorem 3 | `lean4/LGGRVI.lean::gram_kernel_iff` and `gram_detectable_iff`; `test_exact_rational_identities_call_shipped_checkers` | Finite rational matrices. `range(H) = (ker Q)` orthogonal complement is outside the rational Lean formalization. |
+| `LGGRVI-C05` | `[PROVED] theorem` | `LEAN_FULL` | The centered two-query derivative of one-half the squared observation equals the Gram pairing for every nonzero rational step. | Theorem 4 | `lean4/LGGRVI.lean::centered_directional_identity`; `test_exact_rational_identities_call_shipped_checkers` | Exact rational identity. The float step `1e-5` check is numerical only. |
+| `LGGRVI-C06` | `[PROVED] theorem` | `LEAN_FULL` | Averaging the centered sign probe over the full cube recovers each coordinate of `Hx`. | Theorem 5 | `lean4/LGGRVI.lean::sign_cube_recovers`; `test_exact_rational_identities_call_shipped_checkers` | Full finite sign cube. A random subsample is not this theorem. |
 | `LGGRVI-C07` | `[COMPUTED] computation` | `PYTHON` | The reference hidden vector is accepted, becomes visible after one watcher-coefficient mutation, and is hidden again after restoration. | §5 | `test_mutation_breaks_and_restoration_recovers_kernel_claim` | One declared finite fixture; not a general mutation-detection rate. |
 
 No claim in this ledger depends on a live language-model response, a cached
 provider receipt, a distributed protocol, a Byzantine bound, a transformer
 model, or a topological construction.
+
+## Lean review of `LGGRVI.lean`
+
+**Statement** Full sign averaging recovers the Gram response.
+
+**Holds On (Terms)** Rational matrices, a nonzero step and uniform weights over the entire cube.
+
+**Discharges / Extends** C04–C06 recover the response. Recovering the input would require controlling the kernel.
+
+**Counterexamples / Excluded Scope** For the row (1,−1) and input (1,0), the all-positive direction returns zero. With step zero even the identity measurement fails. An arbitrary return map can erase a visible measurement.
+
+**Lean / Rust / Receipt Pointers** Reviewed from `e81919ddcd494bf57ab7d34e2cae2a6489935c3d`. See [the source](lean4/LGGRVI.lean) and [the dependency report](lean4/lean_axioms.txt) for 49 named theorems checked with Lean 4.35.0 and warnings treated as errors. New checks include `single_sign_can_miss`, `zero_step_fails`, `arbitrary_return_map_can_erase`.

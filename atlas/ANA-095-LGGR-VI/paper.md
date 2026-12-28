@@ -157,7 +157,7 @@ is recorded here and is not part of the mechanized statement.
 
 so \(Qx=0\). Thus the kernels agree. \(\square\)
 
-Lean formalizes that identity for every finite rational matrix (`lean4/Core.lean` [3]), together with the
+Lean formalizes that identity for every finite rational matrix (`lean4/LGGRVI.lean` [3]), together with the
 equivalent statement that the Gram response is nonzero exactly on detectable
 states. The further sentence \(\operatorname{range}(H)=(\ker Q)^\perp\), which
 uses the orthogonal complement of a real kernel, is outside the rational Lean
@@ -250,7 +250,7 @@ power iteration, generates both figures, and rejects malformed probe inputs.
 
 ## 6. What Lean mechanizes
 
-`lean4/Core.lean` formalizes these statements.
+`lean4/LGGRVI.lean` formalizes these statements.
 
 1. Deterministic postprocessing preserves an equality of observations.
 2. Zero-preserving postprocessing accepts a state with the zero observation.
@@ -266,25 +266,11 @@ power iteration, generates both figures, and rejects malformed probe inputs.
 The Euclidean cylinder bound in Theorem 2 and the orthogonal-range statement in
 Theorem 3 are classical real-matrix results outside the rational Lean formalization.
 Exact rational Python checks call the shipped Fraction functions on the paper
-fixture and on one nonsingular step. `check_axioms.lean` prints the dependency
-report for the mechanized declarations. `lean4/AXIOM_REPORT.txt` records a
-deterministic source-bound rendering of a fresh elaboration; the release
-verifier recaptures and compares it.
+fixture and on one nonsingular step. See the [claim map](docs/lean_claim_map.md) for counterexamples and dependencies.
 
 ## 7. Learning path
 
-The two notebooks are the public interactive face of the package.
-
-- `01_observation_blind_spots.ipynb` starts with shadows and hidden motion,
-  then builds \(Q\), \(\ker Q\), nonlinear verdicts, the SVD cylinder, and the
-  proof of Theorems 1–3. Sliders vary visible and hidden coordinates.
-- `02_adjoint_probes_and_falsifiers.ipynb` derives Theorems 4–5, visualizes
-  sign-probe error, runs the watcher mutation, and ends with research-level
-  questions about noisy or adaptive observations. A widget varies the probe
-  prefix length.
-
-Both notebooks execute from a clean kernel in the test suite; their committed
-outputs are empty.
+The original release described two interactive notebooks. This atlas checkout contains the Python core and Lean source. To explore the limits of recovery, compare the full cube average with `single_sign_can_miss`, then use `zero_step_fails` to check where the centered identity needs a nonzero step.
 
 ## 8. Disposition of the former omnibus
 
@@ -309,33 +295,7 @@ research program.
 
 ## 10. Reproduction
 
-From the package root, install the declared development dependencies and run
-the release verifier:
-
-```text
-uv run --isolated --frozen --extra dev python verify_deposit.py --lean
-```
-
-It runs the full Python suite over eight workers, requires at least 95% line
-and 95% branch coverage separately for each production module, rebuilds the
-TeX and PDF twice with pdfLaTeX, builds the dated archive twice, and performs a
-short-path Lean build and theorem-level axiom census.
-
-To refresh producer outputs before regenerating the manifests:
-
-```text
-uv run --isolated --frozen --extra dev python code/generate_figures.py
-uv run --isolated --frozen --extra dev python scripts/capture_axiom_report.py
-uv run --isolated --frozen --extra dev python scripts/build_paper_artifacts.py
-uv run --isolated --frozen --extra dev python scripts/regen_sha256sums.py
-uv run --isolated --frozen --extra dev python scripts/build_deposit_zip.py
-```
-
-The paper producer verifies the live shared-preamble hash, runs pdfLaTeX
-exactly twice, leaves sections unnumbered, and writes a layout log under
-`dist/`. The archive name carries the paper identifier and release date. The
-release manifest pins the paper, code, notebooks, figures, bundled preamble,
-axiom report, and proof sources.
+From the volume directory with Lean 4.35.0 run `lean -DwarningAsError=true lean4/LGGRVI.lean`. The file uses Lean core only.
 
 ## References
 
