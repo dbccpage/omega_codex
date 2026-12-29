@@ -14,12 +14,16 @@ import AnomalonV000.BeliefSynthesis
 import AnomalonV000.SequentialTreg
 import AnomalonV000.CorpusTailAndChannel
 import AnomalonV000.SemiThueCM28
+import AnomalonV000.GeneralRepairAndGames
+import AnomalonV000.GeneralGlobalization
+import AnomalonV000.ObstructionRealization
+import AnomalonV000.CrossDerivationSynthesis
 
 /-!
 # AnomalonV000 Axiom Audit (v0.2.0)
 
 Reports `#print axioms` for every principal theorem, executable correctness theorem,
-and finite countermodel across all fourteen modules of `AnomalonV000`.
+and finite countermodel across all eighteen modules of `AnomalonV000`.
 Expected: every declaration depends only on a subset of `{propext, Classical.choice, Quot.sound}`
 (or no axioms at all). Zero `sorryAx`, zero custom axioms.
 -/
@@ -273,3 +277,165 @@ Expected: every declaration depends only on a subset of `{propext, Classical.cho
 #print axioms AnomalonV000.SemiThueCM28.diagonal_halting_undecidable
 #print axioms AnomalonV000.SemiThueCM28.cm28_semithue_reach_undecidable_of_universal
 #print axioms AnomalonV000.SemiThueCM28.length_reducing_stReach_decidable
+-- AnomalonV000.Core (Fugu 001–006 combinatorial helpers)
+#print axioms AnomalonV000.Core.BitSet.allSubsets_length
+#print axioms AnomalonV000.Core.BitSet.allSubsets_nodup
+#print axioms AnomalonV000.Core.list_filter_nodup
+#print axioms AnomalonV000.Core.list_filter_length_le_of_imp
+#print axioms AnomalonV000.Core.list_filter_length_lt_of_witness
+#print axioms AnomalonV000.Core.list_length_le_of_inj
+#print axioms AnomalonV000.Core.list_surj_of_inj_eq_length
+
+-- AnomalonV000.Acquisition (Fugu 002: CegarCompletenessAndOracleBounds)
+#print axioms AnomalonV000.Acquisition.validCutList_nil
+#print axioms AnomalonV000.Acquisition.validCutList_cons
+#print axioms AnomalonV000.Acquisition.hits_of_validCutList
+#print axioms AnomalonV000.Acquisition.relaxed_infeasible_implies_infeasible
+#print axioms AnomalonV000.Acquisition.infeasible_of_empty_necessary
+#print axioms AnomalonV000.Acquisition.empty_constraints_optimum
+#print axioms AnomalonV000.Acquisition.optimal_empty_constraints_has_zero_cost
+#print axioms AnomalonV000.Acquisition.zero_cost_multiple_optima
+#print axioms AnomalonV000.Acquisition.only_empty_bitset_of_zero
+#print axioms AnomalonV000.Acquisition.obstructionOracle_iff_upwardClosed
+#print axioms AnomalonV000.Acquisition.excluded_candidate_cannot_recur
+#print axioms AnomalonV000.Acquisition.new_edge_not_already_discovered
+#print axioms AnomalonV000.Acquisition.empty_obstruction_certifies_infeasibility
+#print axioms AnomalonV000.Acquisition.relaxedCard_nil
+#print axioms AnomalonV000.Acquisition.relaxedCard_cons_lt
+#print axioms AnomalonV000.Acquisition.acquire_correct
+#print axioms AnomalonV000.Acquisition.abstract_acquisition_terminates
+#print axioms AnomalonV000.Acquisition.trace_candidates_hit
+#print axioms AnomalonV000.Acquisition.acquire_trace_nodup
+#print axioms AnomalonV000.Acquisition.unsuccessful_iterations_bounded
+#print axioms AnomalonV000.Acquisition.executable_acquisition_correct
+#print axioms AnomalonV000.Acquisition.executable_acquisition_terminates
+#print axioms AnomalonV000.Acquisition.execAcquire_demo_witness
+#print axioms AnomalonV000.Acquisition.infinite_upward_no_clutter_representation
+#print axioms AnomalonV000.Acquisition.complementOracle_exponential_vs_minimalOracle
+#print axioms AnomalonV000.Acquisition.unsound_oracle_false_infeasibility
+#print axioms AnomalonV000.Acquisition.suboptimal_solver_loses_global_opt
+
+-- AnomalonV000.GeneralRepairAndGames (Fugu 003 + 004 + detArena unification)
+#print axioms AnomalonV000.GeneralRepairAndGames.protectedRepair_failure_iff_obstruction
+#print axioms AnomalonV000.GeneralRepairAndGames.protectedRepair_failure_iff_unprotected_or_obstruction
+#print axioms AnomalonV000.GeneralRepairAndGames.unconditional_failure_iff_counterexample
+#print axioms AnomalonV000.GeneralRepairAndGames.reachable_set_is_least
+#print axioms AnomalonV000.GeneralRepairAndGames.protected_avoid_set_is_greatest
+#print axioms AnomalonV000.GeneralRepairAndGames.negative_obstruction_iff_between_extrema
+#print axioms AnomalonV000.GeneralRepairAndGames.failure_iff_nonempty_obstruction_interval
+#print axioms AnomalonV000.GeneralRepairAndGames.enabledRepair_iff_hitsAllExistingCuts
+#print axioms AnomalonV000.GeneralRepairAndGames.enabledRepair_iff_protected_and_hitsAll
+#print axioms AnomalonV000.GeneralRepairAndGames.empty_capability_cut_blocks_all_acquisitions
+#print axioms AnomalonV000.GeneralRepairAndGames.empty_capability_cut_blocks_full_menu
+#print axioms AnomalonV000.GeneralRepairAndGames.protectedRepair_singleton_iff_path
+#print axioms AnomalonV000.GeneralRepairAndGames.existsInitialTargetRepair_iff_cuts
+#print axioms AnomalonV000.GeneralRepairAndGames.everyInitialHasTargetRepair_iff_cuts
+#print axioms AnomalonV000.GeneralRepairAndGames.everyInitialReachesEveryTarget_iff_cuts
+#print axioms AnomalonV000.GeneralRepairAndGames.multi_obligation_strict_hierarchy_nonempty
+#print axioms AnomalonV000.GeneralRepairAndGames.multi_obligation_empty_edge_separations
+#print axioms AnomalonV000.GeneralRepairAndGames.single_reachable_cut_insufficient
+#print axioms AnomalonV000.GeneralRepairAndGames.finite_digraph_protected_equiv
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.reachOp_scottContinuous
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.winning_eq_lfpSet
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.winning_fixed
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.winning_is_least_fixed_point
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.exists_stable_layer
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.stable_layer_is_least_fixed_point
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.memoryless_wins_from_winning
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.win_iff_strategy_within
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.winning_iff_bounded_strategy
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.obstruction_disjoint_win
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.losingRegion_is_greatest_obstruction
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.obstruction_prevents_guarantee
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.winning_mono_adds_actions
+#print axioms AnomalonV000.GeneralRepairAndGames.Arena.winning_mono_restricts_outcomes
+#print axioms AnomalonV000.GeneralRepairAndGames.adding_outcomes_can_destroy_winning
+#print axioms AnomalonV000.GeneralRepairAndGames.observationArena_no_observation_policy_wins_both
+#print axioms AnomalonV000.GeneralRepairAndGames.detArena_winning_iff_protectedRepair
+#print axioms AnomalonV000.GeneralRepairAndGames.detArena_obstruction_iff_negativeObstruction
+#print axioms AnomalonV000.GeneralRepairAndGames.inf_branching_breaks_omega_winning
+#print axioms AnomalonV000.GeneralRepairAndGames.empty_outcomes_vacuous_win_countermodel
+
+-- AnomalonV000.GeneralGlobalization (Fugu 005 + ScopeTree + TDNode bridge)
+#print axioms AnomalonV000.GeneralGlobalization.two_scope_global_nonempty_iff
+#print axioms AnomalonV000.GeneralGlobalization.leaf_gluing
+#print axioms AnomalonV000.GeneralGlobalization.agree_of_runningIntersection
+#print axioms AnomalonV000.GeneralGlobalization.restrictions_agree
+#print axioms AnomalonV000.GeneralGlobalization.restrict_glueRows
+#print axioms AnomalonV000.GeneralGlobalization.globalize_rows_with_owner
+#print axioms AnomalonV000.GeneralGlobalization.globalize_rows
+#print axioms AnomalonV000.GeneralGlobalization.globalize_rows_in_relations
+#print axioms AnomalonV000.GeneralGlobalization.projection_sound
+#print axioms AnomalonV000.GeneralGlobalization.projection_exact_iff_extendable
+#print axioms AnomalonV000.GeneralGlobalization.global_nonempty_iff_compatible_family
+#print axioms AnomalonV000.GeneralGlobalization.firstSatisfying_complete
+#print axioms AnomalonV000.GeneralGlobalization.finiteLeafExtension_complete
+#print axioms AnomalonV000.GeneralGlobalization.cycle_has_no_global_assignment
+#print axioms AnomalonV000.GeneralGlobalization.path_edge_nonempty_consistent_but_no_global
+#print axioms AnomalonV000.GeneralGlobalization.path_running_intersection_fails
+#print axioms AnomalonV000.GeneralGlobalization.scopeTree_projection_exact
+#print axioms AnomalonV000.GeneralGlobalization.scopeTree_global_nonempty_iff
+#print axioms AnomalonV000.GeneralGlobalization.scopeTree_nat_chain_witness
+#print axioms AnomalonV000.GeneralGlobalization.allBagsValid_iff_allNodesValid
+#print axioms AnomalonV000.GeneralGlobalization.treeSubtreeVars_td_iff
+#print axioms AnomalonV000.GeneralGlobalization.hasRIP_implies_treeHasRIP
+
+-- AnomalonV000.ObstructionRealization (Fugu 006 + duality + rigidity + exponential bound)
+#print axioms AnomalonV000.ObstructionRealization.compatible_downward
+#print axioms AnomalonV000.ObstructionRealization.exists_maximal_compatible
+#print axioms AnomalonV000.ObstructionRealization.canonical_realizes
+#print axioms AnomalonV000.ObstructionRealization.minimalIncompatible_iff_minimalEdge
+#print axioms AnomalonV000.ObstructionRealization.minimalIncompatible_iff_mem
+#print axioms AnomalonV000.ObstructionRealization.compatibleB_iff
+#print axioms AnomalonV000.ObstructionRealization.maximalCompatibleB_iff
+#print axioms AnomalonV000.ObstructionRealization.mem_execMaxCompat_iff
+#print axioms AnomalonV000.ObstructionRealization.execMaxCompat_nodup
+#print axioms AnomalonV000.ObstructionRealization.execCanonical_realizes
+#print axioms AnomalonV000.ObstructionRealization.card_maximalCompatible_le
+#print axioms AnomalonV000.ObstructionRealization.minimum_assignment_space_cardinality
+#print axioms AnomalonV000.ObstructionRealization.compatible_empty_clutter
+#print axioms AnomalonV000.ObstructionRealization.maximalCompatible_empty_clutter
+#print axioms AnomalonV000.ObstructionRealization.compatible_empty
+#print axioms AnomalonV000.ObstructionRealization.not_compatible_of_empty_mem
+#print axioms AnomalonV000.ObstructionRealization.compatible_of_zero
+#print axioms AnomalonV000.ObstructionRealization.canonicalAcceptable_eq_empty_of_singleton
+#print axioms AnomalonV000.ObstructionRealization.minimalIncompatible_singleton
+#print axioms AnomalonV000.ObstructionRealization.arbitrary_minimal_obstruction_arity
+#print axioms AnomalonV000.ObstructionRealization.weightedRealizes_iff
+#print axioms AnomalonV000.ObstructionRealization.canonical_weightedRealizes
+#print axioms AnomalonV000.ObstructionRealization.weighted_positive_support_lower_bound
+#print axioms AnomalonV000.ObstructionRealization.zero_weight_separates_weighted_from_unweighted
+#print axioms AnomalonV000.ObstructionRealization.deletionRepair_iff_hits
+#print axioms AnomalonV000.ObstructionRealization.maximalCompatible_iff_blocker_compl
+#print axioms AnomalonV000.ObstructionRealization.obstructions_deletionRepair_iff
+#print axioms AnomalonV000.ObstructionRealization.mem_execBlockers_iff
+#print axioms AnomalonV000.ObstructionRealization.min_realization_card_eq_blocker_count
+#print axioms AnomalonV000.ObstructionRealization.min_realization_unique_up_to_iso
+#print axioms AnomalonV000.ObstructionRealization.non_isomorphic_realizations_same_hypergraph
+#print axioms AnomalonV000.ObstructionRealization.matching_clutter_exponential_lower_bound
+#print axioms AnomalonV000.ObstructionRealization.realizes_restriction
+#print axioms AnomalonV000.ObstructionRealization.realizes_disjoint_product
+#print axioms AnomalonV000.ObstructionRealization.quotient_destroys_incompatibility_countermodel
+#print axioms AnomalonV000.ObstructionRealization.execMaxCompat_pair_witness
+
+-- AnomalonV000.CrossDerivationSynthesis (Investigations D–G, Phase V, Section 13)
+#print axioms AnomalonV000.CrossDerivationSynthesis.hitting_set_not_admissible_repair
+#print axioms AnomalonV000.CrossDerivationSynthesis.min_hitting_set_not_min_executable_repair
+#print axioms AnomalonV000.CrossDerivationSynthesis.two_transition_systems_same_obstructions_diff_reachability
+#print axioms AnomalonV000.CrossDerivationSynthesis.detect_and_represent_not_construct
+#print axioms AnomalonV000.CrossDerivationSynthesis.remove_obstruction_breaks_protected
+#print axioms AnomalonV000.CrossDerivationSynthesis.acquisition_introduces_new_obstruction
+#print axioms AnomalonV000.CrossDerivationSynthesis.one_shot_repair_not_reusable_mechanism
+#print axioms AnomalonV000.CrossDerivationSynthesis.necessaryCap_iff_singleton_obstruction
+#print axioms AnomalonV000.CrossDerivationSynthesis.useful_not_necessary_or_gate
+#print axioms AnomalonV000.CrossDerivationSynthesis.independent_protected_repairs_compose
+#print axioms AnomalonV000.CrossDerivationSynthesis.acquisition_invalidates_prior_acquisition
+#print axioms AnomalonV000.CrossDerivationSynthesis.individually_sufficient_no_common_quotient_reduction
+#print axioms AnomalonV000.CrossDerivationSynthesis.local_repairs_fail_shared_protected
+#print axioms AnomalonV000.CrossDerivationSynthesis.packing_strictly_below_transversal
+#print axioms AnomalonV000.CrossDerivationSynthesis.sufficient_budget_strictly_above_necessary
+#print axioms AnomalonV000.CrossDerivationSynthesis.protectedPath_comp_assoc
+#print axioms AnomalonV000.CrossDerivationSynthesis.protectedPath_comp_id_right
+#print axioms AnomalonV000.CrossDerivationSynthesis.protectedPath_comp_id_left
+#print axioms AnomalonV000.CrossDerivationSynthesis.non_rip_projection_composition_not_associative
+#print axioms AnomalonV000.CrossDerivationSynthesis.six_way_origin_separation

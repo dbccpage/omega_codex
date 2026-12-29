@@ -280,6 +280,19 @@ def buildBagTable (C : FinCSP n V) (d : V) (b : List (Fin n)) : List (Fin n → 
     (bagEdges C b).all fun e => e.2.2 (s e.1) (s e.2.1)
 
 omit [DecidableEq V] in
+theorem enumBagAssigns_mem_dom (dom : List V) (d : V) (b : List (Fin n))
+    (s : Fin n → V) (hs : s ∈ enumBagAssigns dom d b) (v : Fin n) (hv : v ∈ b) :
+    s v ∈ dom := by
+  induction b generalizing s with
+  | nil => simp at hv
+  | cons u us ih =>
+    obtain ⟨row, hrow, h⟩ := List.mem_flatMap.mp hs
+    obtain ⟨val, hval, rfl⟩ := List.mem_map.mp h
+    by_cases huv : v = u
+    · simpa [huv] using hval
+    · simpa [huv] using ih row hrow ((List.mem_cons.mp hv).resolve_left huv)
+
+omit [DecidableEq V] in
 theorem mem_buildBagTable_iff (C : FinCSP n V) (d : V) (b : List (Fin n)) (s : Fin n → V) :
     s ∈ buildBagTable C d b ↔
       s ∈ enumBagAssigns C.dom d b ∧
@@ -387,18 +400,48 @@ theorem populateTD_allBagsValid_iff_satisfies (C : FinCSP n V) (d : V) (sh : TDS
   rw [populateTD_allBagsValid_iff C d sh g (fun v _ => hdom v)]
   exact ⟨fun h e he => h e he (hcov e he), fun h e he _ => h e he⟩
 
+omit [DecidableEq V] in
+theorem populateTD_valid_mem_dom (C : FinCSP n V) (d : V) (sh : TDShape n)
+    (g : Fin n → V) (h : AllBagsValid (populateTD C d sh) g) (v : Fin n)
+    (hv : ShapeVars sh v) : g v ∈ C.dom := by
+  induction sh using populateTD.induct with
+  | case1 b cs ih =>
+    rw [populateTD, AllBagsValid] at h
+    cases hv with
+    | here hv =>
+      obtain ⟨s, hs, hagree⟩ := h.1
+      rw [hagree v hv]
+      exact enumBagAssigns_mem_dom C.dom d b s ((mem_buildBagTable_iff C d b s).mp hs).1 v hv
+    | child hc hv => exact ih _ hc (h.2 _ (List.mem_map_of_mem hc)) hv
+
+omit [DecidableEq V] in
+theorem coversEdge_vars (sh : TDShape n) (u w : Fin n) (r : V → V → Bool)
+    (h : CoversEdge u w r sh) : ShapeVars sh u ∧ ShapeVars sh w := by
+  induction sh using CoversEdge.induct with
+  | case1 b cs ih =>
+    rw [CoversEdge] at h
+    rcases h with ⟨hu, hw⟩ | ⟨c, hc, he⟩
+    · exact ⟨.here hu, .here hw⟩
+    · obtain ⟨hu, hw⟩ := ih c hc he
+      exact ⟨.child hc hu, .child hc hw⟩
+
 /-- End-to-end bounded-width CSP solver from a pure decomposition shape (no hand-supplied tables).
-The shape `sh`, RIP proof, and edge coverage remain explicit terms. -/
+The shape `sh`, RIP proof, and edge coverage remain explicit terms. Variables outside
+the bags are unconstrained and are filled from the domain when needed. -/
 def solveCSPBounded (k : Nat) (C : FinCSP n V) (d : V) (sh : TDShape n) :
     Option (Option (Fin n → V)) :=
-  solveBounded k (populateTD C d sh)
+  match solveBounded k (populateTD C d sh) with
+  | some (some g) => some (match C.dom.head? with
+      | none => if n = 0 then some g else none
+      | some fill => some fun v => if g v ∈ C.dom then g v else fill)
+  | outcome => outcome
 
 theorem solveCSPBounded_spec (k : Nat) (C : FinCSP n V) (d : V) (sh : TDShape n)
     (hr : shapeHasRIP sh) (hcov : CoversAllEdges C sh) :
     match solveCSPBounded k C d sh with
     | none => ¬ shapeMaxBagSize sh ≤ k + 1
     | some none => ¬ ∃ g, (∀ v, g v ∈ C.dom) ∧ SatisfiesCSP C g
-    | some (some g) => shapeMaxBagSize sh ≤ k + 1 ∧ SatisfiesCSP C g := by
+    | some (some g) => shapeMaxBagSize sh ≤ k + 1 ∧ (∀ v, g v ∈ C.dom) ∧ SatisfiesCSP C g := by
   have hb := bounded_spec k (populateTD C d sh) (populateTD_rip C d sh hr)
   unfold solveCSPBounded
   cases hs : solveBounded k (populateTD C d sh) with
@@ -414,26 +457,43 @@ theorem solveCSPBounded_spec (k : Nat) (C : FinCSP n V) (d : V) (sh : TDShape n)
       exact hb ⟨g, (populateTD_allBagsValid_iff_satisfies C d sh hcov g hdom).mpr hsat⟩
     | some g =>
       rw [hs] at hb
-      refine ⟨?_, ?_⟩
-      · have hw := hb.1
+      have hw : shapeMaxBagSize sh ≤ k + 1 := by
+        have hw := hb.1
         unfold HasWidthBound at hw
         rwa [populateTD_maxBagSize] at hw
-      · intro e he
-        apply hb.2.2 e.1 e.2.1 (fun a b => e.2.2 a b = true)
-        have hmem : ∀ (sh' : TDShape n), CoversEdge e.1 e.2.1 e.2.2 sh' →
-            Covered e.1 e.2.1 (fun a b => e.2.2 a b = true) (populateTD C d sh') := by
-          intro sh' hc
-          induction sh' using populateTD.induct with
-          | case1 b cs ih =>
-            rw [populateTD, Covered]
-            rw [CoversEdge] at hc
-            rcases hc with ⟨hu, hw⟩ | ⟨c, hc0, hcc⟩
-            · left
-              refine ⟨hu, hw, fun s hs => ?_⟩
-              exact ((mem_buildBagTable_iff C d b s).mp hs).2 e he hu hw
-            · right
-              exact ⟨populateTD C d c, List.mem_map_of_mem hc0, ih c hc0 hcc⟩
-        exact hmem sh (hcov e he)
+      have hdom := populateTD_valid_mem_dom C d sh g hb.2.1
+      have hsat : SatisfiesCSP C g := by
+        intro e he
+        exact ((populateTD_allBagsValid_iff C d sh g hdom).mp hb.2.1) e he (hcov e he)
+      cases hhead : C.dom.head? with
+      | none =>
+        by_cases hn : n = 0
+        · subst n
+          exact ⟨hw, fun v => Fin.elim0 v, hsat⟩
+        · simp only [ite_eq_right hn]
+          have hnil := List.head?_eq_none_iff.mp hhead
+          rintro ⟨g', hg', _⟩
+          simpa [hnil] using hg' ⟨0, Nat.pos_of_ne_zero hn⟩
+      | some fill =>
+        have hfill : fill ∈ C.dom := List.mem_of_head? hhead
+        refine ⟨hw, fun v => ?_, fun e he => ?_⟩
+        · by_cases hv : g v ∈ C.dom <;> simp [hv, hfill]
+        · obtain ⟨hu, hv⟩ := coversEdge_vars sh e.1 e.2.1 e.2.2 (hcov e he)
+          simpa [hdom _ hu, hdom _ hv] using hsat e he
+
+example :
+    ((solveCSPBounded 0 ({ dom := [true], edges := [] } : FinCSP 1 Bool) false (.node [] [])).map
+      (Option.map fun g => g 0)) = some (some true) := by
+  simp [solveCSPBounded, solveBounded, maxBagSize, maxBagSize.maxBagSizeList, solveTD, prune,
+    populateTD, buildBagTable, enumBagAssigns, bagEdges, List.filter_cons, supported, glueTD,
+    glueTDFrom.glueTDChildren]
+
+example :
+    ((solveCSPBounded 0 ({ dom := [], edges := [] } : FinCSP 1 Bool) false (.node [] [])).map
+      (Option.map fun g => g 0)) = some none := by
+  simp [solveCSPBounded, solveBounded, maxBagSize, maxBagSize.maxBagSizeList, solveTD, prune,
+    populateTD, buildBagTable, enumBagAssigns, bagEdges, List.filter_cons, supported, glueTD,
+    glueTDFrom.glueTDChildren]
 
 /-- Computed `C_4` 2-coloring CSP witness: no hand-supplied tables. -/
 def c4CSP : FinCSP 4 Bool where
@@ -502,7 +562,7 @@ theorem c4_csp_solved :
       exact absurd ⟨g0, hdom0, hsat0⟩ hspec
     | some g =>
       rw [hres] at hspec
-      exact ⟨g, rfl, hspec.2⟩
+      exact ⟨g, rfl, hspec.2.2⟩
 
 /-- Computed `K_3` 2-coloring CSP refutation (`CM29`): no hand-supplied tables. -/
 def k3CSP : FinCSP 3 Bool where

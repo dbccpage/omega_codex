@@ -21,4 +21,3 @@ from omega_engine.moscow.operads.frontend.cli.meta_operad_cli import main  # noq
 if __name__ == "__main__":
     sys.argv.insert(1, "meta-dda-dag-emitter")
     sys.exit(main())
-

@@ -2,6 +2,13 @@
 
 **AuthorityEffect:** None.
 
+## v0.2.0 — Bounded Gluing, Sure Winning, and CM33
+
+- Reconciled the checkpoint with the Fugu 001–006 integration and kept both sets of declarations in the package and axiom audit.
+- Checked separator pruning, a finite-domain binary CSP solver for supplied decompositions, ranked belief rollout, conditional finite FDP bounds, and the CM28 rewriting reduction and decidable fragment.
+- Recorded the canonical SymbolGame wire decoder, sign criterion, and nested-comment hunter regression.
+- Located the seven CM27 records at the pinned Anomalon revision, verified their digests, and recomputed the token totals and lexical counts. Recorded semantic acceptance as an open measurement.
+
 ## v0.1.0 (2026-12-28) — Initial Verified Formalization Pass
 
 - **Isolated branch:** `anomalon/v000-formalization` (branched from `3530d12362`, containing committed pass-1 commit `cadf195c021cbc5bb5897ba9043978b64ba6c294`).

@@ -132,17 +132,16 @@ def provider_contract_change(files: Sequence[str]) -> bool:
 RULE_GATE_MODULE = "omega_engine.moscow.operads.skill_operad.skill_compiler.rule_gate"
 RULE_GATE_TRIGGER = re.compile(
     r"^(\.(agents|claude|codex)/(rules/|registry/|AGENTS\.md$)|AGENTS\.md$|GEMINI\.md$"
-    r"|omega_engine_operads/skill_operad/"
-    r"(yaml/rules_registry\.yaml$|skill_compiler/rule_(gate|scope)\.py$))"
+    r"|omega_engine_operads/skill_operad/yaml/rules_registry\.yaml$"
+    r"|omega_engine/moscow/operads/skill_operad/skill_compiler/rule_(gate|scope)\.py$)"
 )
 OP_INVENTORY_MODULE = (
     "omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory"
 )
 OP_INVENTORY_TRIGGER = re.compile(
     r"^(\.agents/skill_operads/operad_signature\.json$"
-    r"|omega_engine_operads/skill_operad/"
-    r"(yaml/op_inventory\.yaml$|json/operad_signature\.json$|skill_compiler/op_inventory\.py$"
-    r"|domain/planar\.py$))"
+    r"|omega_engine_operads/skill_operad/(yaml/op_inventory\.yaml|json/operad_signature\.json)$"
+    r"|omega_engine/moscow/operads/skill_operad/(skill_compiler/op_inventory\.py|domain/planar\.py)$)"
 )
 SKILL_LISTING_MODULE = (
     "omega_engine.moscow.operads.skill_operad.skill_compiler.skill_listing"
@@ -150,13 +149,13 @@ SKILL_LISTING_MODULE = (
 SKILL_LISTING_TRIGGER = re.compile(
     r"^(\.(agents|claude|codex)/skills/[^/]+/SKILL\.md$"
     r"|\.agents/skill_operads/(operad_signature|capability_catalog\.v1)\.json$"
-    r"|omega_engine_operads/(skill_operad/(json/(operad_signature|"
-    r"capability_catalog\.v1)\.json$|skill_compiler/skill_listing\.py$)"
-    r"|infrastructure/capability_catalog_compiler\.py$))"
+    r"|omega_engine_operads/skill_operad/json/(operad_signature|capability_catalog\.v1)\.json$"
+    r"|omega_engine/moscow/operads/(skill_operad/skill_compiler/skill_listing\.py"
+    r"|infrastructure/capability_catalog_compiler\.py)$)"
 )
 EAGER_LOADING_MODULE = "omega_engine_operations.use_cases.cicd.eager_loading_gate"
 EAGER_LOADING_TRIGGER = re.compile(
-    r"^(omega_engine_[a-z0-9_]+/.*__init__\.py$"
+    r"^((omega_engine_[a-z0-9_]+|omega_engine/moscow/operads)/.*__init__\.py$"
     r"|omega_engine_operations/use_cases/cicd/eager_loading_gate\.py$)"
 )
 F64_CONTRACT_MODULE = "omega_engine_operations.use_cases.cicd.f64_contract_gate"

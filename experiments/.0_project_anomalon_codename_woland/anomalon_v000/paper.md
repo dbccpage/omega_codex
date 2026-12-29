@@ -1,6 +1,6 @@
 # Anomalon v000: Verified Finite Core, Extensions, and Obstructions
 
-- **Version:** `0.1.0`
+- **Version:** `0.2.0`
 - **Status:** `DRAFT` (research checkpoint; not promoted)
 - **AuthorityEffect:** `None.`
 - **Lean Toolchain:** `Lean 4.35.0` (`leanprover/lean4:v4.35.0`, `Init`-only, zero Mathlib, `autoImplicit = false`)
@@ -12,9 +12,9 @@
 
 ## 1. Terms, Scope, and Summary
 
-Results in this document hold only on explicit **terms**: the shared finite carrier types, predicate assumptions, transition signatures, and exact rational arithmetic declared in `lean/AnomalonV000/`. No claim extends beyond its Lean 4.35.0 statement or implies empirical properties of physical systems or trained language models.
+Results in this document hold only on explicit **terms**: the carrier types, predicate assumptions, transition signatures, and exact rational arithmetic declared in `lean/AnomalonV000/`. No claim extends beyond its Lean 4.35.0 statement or implies empirical properties of physical systems or trained language models.
 
-This v0.1.0 formalization performs four operations on the supplied Anomalon Foundations corpus (`../the_anomalon_project_foundation_question.md`, `../foundations.md`, `../foundations_file_2.md`) and the committed pass-1 artifact (`lean/001_monotone_acquisition.lean`, commit `cadf195c02`):
+The initial formalization performed four operations on the Anomalon Foundations corpus ([foundation question](../foundations/foundations_v0.1.md), [foundations v2](../foundations/foundations_v2.md), [foundations v3](../foundations/foundations_v3.md)) and the committed pass-1 artifact (`lean/001_monotone_acquisition.lean`, commit `cadf195c02`):
 
 1. **Audits pass-1 independently**, recording 5 elaboration errors, 4 `sorryAx`-polluted theorems, and 7 Mathlib duplications without mutating the historical pass-1 files.
 2. **Deduplicates against canonical Aleph owners** in `fm/lean/Aleph/` instead of re-formalizing existing obstruction, refinement, and custody lemmas.
@@ -23,10 +23,10 @@ This v0.1.0 formalization performs four operations on the supplied Anomalon Foun
 
 ### Four-Point Artifact Summary
 
-1. **What it supports:** Under the declared finite-carrier and signature terms in Lean 4.35.0 (`Init`-only), `141` audited declarations compile with `0` errors, `0` warnings, `0` `sorryAx`, and `0` custom axioms (`35` zero-axiom, `25` `[propext]`, `49` `[propext, Quot.sound]`, `32` `[propext, Classical.choice, Quot.sound]`). The pass-1 `F305` errors are repaired, 5 thin/tautological declarations caught during review are replaced with substantive constructions/proofs, and representative finite countermodels separate the corpus's negative cases.
-2. **What it does not support:** It does not establish infinite-carrier generalizations, belief-MDP synthesis algorithms beyond the 2-state blind obstruction witness (`F358`), sequential false-discovery control bounds beyond the rational point-check (`F406`), treewidth-`k` compositional gluing beyond acyclic trees (`F503`), empirical LLM channel performance (`CM27`), external code fixes (`CM33`(b)–(d)), or executable Rust parity (deferred per user instruction).
-3. **Narrowest defensible claim:** `AnomalonV000` is a self-contained, `Init`-only Lean 4.35.0 library of `3,861` lines (`4,038` including `AxiomAudit.lean`) that repairs the committed pass-1 `F305` development and checks the exact finite-model statements and countermodels listed in `paper_claim_ledger.md` (`ANM-001`–`ANM-039`).
-4. **Next test needed:** Implement and run the deferred offline Rust parity crate (`anomalon_v000/code/`), extend `F503` gluing from acyclic trees to bounded treewidth-`k` decompositions, and patch the three external `CM33`(b)–(d) defects in their owning repositories/directories.
+1. **What it supports.** The current package adds arbitrary-carrier fixed points, finite sure-winning belief policies, conditional finite FDP bounds, and a bounded-width solver that builds its own bag tables from a supplied decomposition. It also includes the Fugu 001–006 integration and checks the Semi-Thue simulation used in the CM28 reduction.
+2. **Where the terms matter.** Gluing assumes running intersection and edge coverage. Sure winning requires every feasible observation branch to progress. The FDP mean bounds require the stated support and gate conditions, and the finite e-value bound assumes the stated weighted mean bound.
+3. **Countermodels and source.** The [claim ledger](paper_claim_ledger.md) records the witnesses and exact axiom dependencies. The [Fugu receipt](docs/fugu_integration_001_receipt.md) records the integrated derivations.
+4. **Open measurements and proofs.** CM28 still needs an effective universal machine construction for an unconditional undecidability result in this formalization. CM27 has hash-verified historical token and lexical records, and semantic acceptance measurements remain open. The companion Rust parity crate remains deferred.
 
 ---
 
@@ -121,7 +121,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 `lean/AnomalonV000/OperadsAndAntibodies.lean` (252 lines) formalizes precondition non-uniqueness, type-guarded grafting, and scoped antibodies:
 
 - **Weakest preconditions (`F420`):** zero-axiom `unique_weakest_pre_iff` and `Fin 3` countermodel `f420_no_unique_weakest_pre`.
-- **Type-guarded coloured multicategories (`F501`, `CM33`(a)):** `ColouredMulticat` guards slot colour matching via `cs[i]? = some c` (addressing the `CM33`(a) defect noted in `foundations_file_2.md`). Extending with `WithNull` and two-sided ideals yields `quot_left_ideal_absorbs`, `quot_right_ideal_absorbs`, executable `quotExec_graft_comm_left`, and `concrete_taint_absorbs`.
+- **Type-guarded coloured multicategories (`F501`, `CM33`(a)):** `ColouredMulticat` guards slot colour matching via `cs[i]? = some c` (addressing the `CM33`(a) defect noted in foundations v3). Extending with `WithNull` and two-sided ideals yields `quot_left_ideal_absorbs`, `quot_right_ideal_absorbs`, executable `quotExec_graft_comm_left`, and `concrete_taint_absorbs`.
 - **Scoped antibodies and gates (`F502`, `AB168`, `F423`, `F406`):** 10-target `AntibodyTarget`/`ScopedAntibody` with `antibodyUnion` and `antibodyPullback`, `operad_antibody_conflict`, `antibody_not_domain_impossibility`, strengthened Boolean false-positive disjointness `two_signal_sound_iff` plus `f423_individually_unsound_jointly_sound`, `independent_two_signal_nonzero_fp` (`1/4 > 0`), and exact rational `treg_fdp_gate_exact` (`2/5 ≤ 2/5`, `3/6 > 2/5`).
 
 ---
@@ -150,7 +150,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ## 12. Verification Receipts and Deferred Rust Note
 
-Full verbatim command transcripts and axiom lines appear in [docs/verification_receipts.md](docs/verification_receipts.md). Summary:
+The [verification receipts](docs/verification_receipts.md) preserve the v0.1.0 transcripts and record the current v0.2.0 verification. The original pass used the following commands and results.
 
 - `lean --version`: `Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)`.
 - `lake build`: exit `0`, `12` jobs, zero errors, zero warnings.
@@ -160,14 +160,15 @@ Full verbatim command transcripts and axiom lines appear in [docs/verification_r
 
 ---
 
-## 13. Remaining Mathematical Gaps and Next Tests
+## 13. Coverage and Remaining Work
 
-1. **Deferred Rust parity (`GAP-01`):** Build an offline zero-dependency Rust crate under `anomalon_v000/code/` mirroring `lfpFin`, CEGAR-HS, `AdvGame` `cpre`, `QFrac(i128, i128)`, boundary-indexed DP, `NullTree` ideal quotient, `glueTree`, and BFS shortest word for `CM32`.
-2. **Infinite-carrier generalizations (`GAP-02`):** Lift `BitSet n` / `lfpFin` results (`F305`, `F320`, `F353`, `F451`) to complete lattices and ordinal/continuous fixed points where finite stabilization fails.
-3. **Partial-observation synthesis (`GAP-03`):** Move beyond the 2-state blind-move witness (`F358`) to belief-state reachability decidability and bounded-memory policy checks.
-4. **Sequential Treg control bounds (`GAP-04`):** Extend the exact rational point-check `fdpLeThreshold` (`F406`) to sequential false-discovery estimators and stopping rules.
-5. **External `CM33`(b)–(d) code repairs (`GAP-05`):** Patch `PromptWire.Cochain.edgeKey` delimiter collision on `"->"`, `Margarita.classify` missing `0 ≤ phi` guard, and `hunt_antipatterns_support.py` nested block-comment parsing in their owning locations outside `anomalon_v000/`.
-6. **Bounded treewidth-`k` gluing (`GAP-06`):** Generalize acyclic `OverlapTree` gluing (`F503`) to tree decompositions of width `k` with explicit cycle-obstruction witnesses generalizing `CM29`.
-7. **Unformalized corpus tail (`GAP-07`):** Audit and formalize remaining items outside the sampled `F305`–`F507` subset of `foundations.md` and `foundations_file_2.md`.
-8. **Empirical channel measurement (`GAP-08`):** Measure real `(L_E, T_E, p_acc(E))` values against the exact arithmetic threshold in `CM27`.
+The [coverage ledger](docs/coverage_ledger.md#5-coverage-and-open-gaps) records the proof, code, and evidence supporting each gap.
 
+- **GAP-01.** The offline Rust parity crate remains deferred.
+- **GAP-02.** Monotone operators on arbitrary powersets have least and greatest fixed points. The Kleene theorem requires preservation of ascending countable unions. The omega-iteration countermodel exhibits why that term is needed.
+- **GAP-03.** The finite belief-space solver computes sure-winning actions. The rank proof forces a goal within the initial rank on every feasible observation path. Probabilistic winning criteria remain open.
+- **GAP-04.** Finite active runs meeting the support bound satisfy the mean FDP bound. Under the unprotected gate and strict support condition, stopped runs admit the stated overshoot allowance. The first-support counterexample rules out the same unconditional guarantee there.
+- **GAP-05.** SymbolGame checks an injective edge encoding and canonical decoder, and classifies supplied pairs with either negative coordinate as unverified. The registered Lean hunter uses the nested-comment scanner.
+- **GAP-06.** The solver builds tables by enumerating the finite domain, prunes them bottom-up, and checks the supplied width bound. Success gives a domain-valued assignment satisfying all constraints under running intersection and edge coverage. The triangle witness has pairwise-consistent local data and no global 2-colouring. Finding the decomposition remains a separate problem.
+- **GAP-07.** CM28 checks executable steps, failure of any fixed search cutoff, a reduction from machine halting to rewriting, and decidability for length-reducing rules. The undecidability corollary assumes the stated diagonal realization. The broader corpus audit remains open.
+- **GAP-08.** The CM27 source audit reproduces the recorded compression ratio and lexical counts. Measuring semantic acceptance with a specified model and verifier remains open.

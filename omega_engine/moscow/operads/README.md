@@ -2,10 +2,9 @@
 
 **AuthorityEffect:** None.
 
-Canonical location for new and repaired operad Python modules and tests.
-Companion Rust implementations are slated for `src/omega_engine_v0/moscow/operads/` (currently deferred per user instruction).
+Operad Python modules and tests live here under the `omega_engine.moscow.operads` import namespace. Existing data, manifests, and historical receipts remain under `omega_engine_operads/`. The `.agents/` and `.codex/` hosts use relative symlinks for projected scripts and tests, so check out the repository with symlink support before running host entry points.
 
-Legacy copies under `omega_engine_operads/`, `.agents/`, and `.codex/` are not target locations for new operad development.
+The existing Rust operads crate is documented in [ANA-005](../../../atlas/ANA-005-OPERADS/README.md). The Anomalon v000 companion Rust parity crate is deferred.
 
 ## Contents
 

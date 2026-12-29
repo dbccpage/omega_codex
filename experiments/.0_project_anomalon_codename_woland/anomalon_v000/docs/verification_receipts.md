@@ -227,3 +227,11 @@
 - **Forbidden hype pattern:** `\b(proves|guarantees|mathematically verifies|fundamentally|true intelligence|impossible|universal|flawless|perfectly|clearly|obviously|simply|merely|weaponized)\b`
 - **Forbidden terms pattern:** `\b(presupposition|presuppositions|first principles|transcendental|admission)\b`
 - **Result:** `HYPE_HITS=0`, `TERMS_HITS=0`.
+
+## Receipt 6. v0.2.0 Integration
+
+- `lake build AnomalonV000 AnomalonV000.AxiomAudit` with Lean 4.35.0 on x86-64 Linux completed all 23 jobs. The audit reported 370 declarations. The reported dependencies were limited to `propext`, `Classical.choice`, and `Quot.sound`. The solver cases exercise a constrained default outside the domain and an empty domain with an isolated variable.
+- Standalone `lean SymbolGame.lean` succeeded with nine existing linter warnings.
+- The focused Moscow operads Python run passed 230 tests. It included the nested Lean comment scanner, host skill entry points, and the six test files named by the OEOP trace workflow. All 189 Git-tracked host symlinks in the Linux checkout resolved.
+- Collecting the migrated operads suite reported 62 errors, all in test files that also failed collection on the comparison base `b7e7b1e629f094e58b9c0f7d4aa029a44096e47a`. The base reported 66 collection errors. Existing missing packages and repository-root assumptions remain.
+- The seven historical CM27 records matched the digests at the [pinned source revision](https://github.com/dbccpage/anomalon/tree/c1960e8cd5256aed9303aa5979f33b69a45f313f/omega_engine_atlas/coda_atlas/prompts/pilots). The [coverage ledger](coverage_ledger.md#cm27-historical-pilot-receipt) records the recomputed data and the scope of the lexical flags.

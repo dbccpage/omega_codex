@@ -11,9 +11,9 @@
 
 | Source Document | Size | Inspected Scope | Mapping / Status |
 |---|---|---|---|
-| `../the_anomalon_project_foundation_question.md` | 380 lines | Full framing and question constraints | Scoped into `paper.md` §1 and §13; philosophical questions excluded from proof budget per task instructions. |
-| `../foundations.md` | 33,034 lines | Headings indexed; Investigations 000–001, 016–017 (`F305`–`F322`) read directly | Finite acquisition, directed/protected/adversarial repair formalized in `Acquisition.lean` and `DirectedAdversarialRepair.lean`. |
-| `../foundations_file_2.md` | 14,094 lines | Key sections across Investigations 017–023 (`F313`–`F507`, `CM22`–`CM33`, `CM43`) | Formalized across 7 extension modules; `CM33`(a) repaired in `OperadsAndAntibodies.lean`; `CM33`(b)–(d) remain open external defects. |
+| [Foundation question](../../foundations/foundations_v0.1.md) | 380 lines | Full framing and question constraints | Scoped into `paper.md` §1 and §13; philosophical questions excluded from proof budget per task instructions. |
+| [Foundations v2](../../foundations/foundations_v2.md) | 33,034 lines | Headings indexed; Investigations 000–001, 016–017 (`F305`–`F322`) read directly | Finite acquisition, directed/protected/adversarial repair formalized in `Acquisition.lean` and `DirectedAdversarialRepair.lean`. |
+| [Foundations v3](../../foundations/foundations_v3.md) | 14,094 lines | Key sections across Investigations 017–023 (`F313`–`F507`, `CM22`–`CM33`, `CM43`) | Formalized across 7 extension modules; `CM33`(a) repaired in `OperadsAndAntibodies.lean`; `CM33`(b)–(d) are tracked in `GAP-05`. |
 | `lean/001_monotone_acquisition.lean` (commit `cadf195c02`) | 602 lines | Full audit via `task-117` (exit `1`) + line inspection | 5 compile errors + 4 `sorryAx` theorems documented and repaired in `Acquisition.lean`; original file preserved untouched. |
 
 ---
@@ -78,16 +78,32 @@ Existing repository owners under `fm/lean/Aleph/` were verified on disk and cros
 
 ---
 
-## 5. Open Mathematical & Engineering Gaps
+## 5. Coverage and Open Gaps
 
-| Gap ID | Description | Status |
-|---|---|---|
-| `GAP-01` | Offline companion Rust crate (`anomalon_v000/code/`) implementing exact `u32` bitmask, `QFrac(i128, i128)`, DP, tree gluing, and BFS parity tests. | `DEFERRED_USER_INSTRUCTION` |
-| `GAP-02` | Infinite-carrier and non-finite-state extensions beyond `BitSet n` and `lfpFin` (e.g., ordinal/continuous fixed points, infinite hypergraphs). | `OPEN_GAP` |
-| `GAP-03` | Partial-observation belief-MDP decidability and synthesis algorithms beyond the finite 2-state blind obstruction witness (`F358`). | `OPEN_GAP` |
-| `GAP-04` | Probabilistic / sequential-testing control bounds for Treg false-discovery regulation beyond the exact rational point-check `fdpLeThreshold` (`F406`). | `OPEN_GAP` |
-| `GAP-05` | External code defects `CM33`(b)–(d): `PromptWire.Cochain.edgeKey` delimiter collision on `"->"`, `Margarita.classify` missing `0 ≤ phi` guard, and `hunt_antipatterns_support.py` non-nested block-comment flag. Outside `anomalon_v000/`. | `OPEN_EXTERNAL` |
-| `GAP-06` | Bounded treewidth-`k` compositional gluing and cohomology obstruction detection beyond acyclic `OverlapTree` (`F503`) and 3-cycle witness (`CM29`). | `OPEN_GAP` |
-| `GAP-07` | Full formalization of `CM28` / any corpus items beyond the sampled `F305`–`F507` subset in `foundations.md` (33k lines) and `foundations_file_2.md` (14k lines). | `OPEN_GAP` |
-| `GAP-08` | Empirical validation of `CM27` sparse-wire LLM channel parameters `(L_E, T_E, p_acc(E))` on real model workloads (lean theorem checks exact rational arithmetic only). | `OPEN_GAP` |
+| Gap ID | Verified coverage | Remaining scope | Status |
+|---|---|---|---|
+| `GAP-01` | — | Offline Rust parity crate. | `DEFERRED_USER_INSTRUCTION` |
+| `GAP-02` | `InfiniteFixedPoints` proves least and greatest fixed points for monotone powerset operators and a countable Kleene theorem under continuity. | The omega-iteration countermodel separates monotonicity from countable continuity. | `CHECKED_LEAN4` |
+| `GAP-03` | `BeliefSynthesis.beliefWinSure_ranked_reaches_goal` bounds all feasible observation paths by the initial rank in a finite sure-winning game. | Probabilistic winning criteria. | `CHECKED_LEAN4` |
+| `GAP-04` | `SequentialTreg.finite_active_fdr`, `finite_stopped_overshoot_fdr`, and `finite_eprocess_markov_bound` cover stated finite ensembles. | Unconditional statistical control. The first-support counterexample obstructs extending the active-run bound to every run. | `CHECKED_ON_TERMS` |
+| `GAP-05` | `CM33`(b) canonical edge keys and (c) the sign guard are checked in [SymbolGame](../../../../atlas/ANA-004-SYMBOLGAME/lean/SymbolGame.lean). The [comment scanner regression suite](../../../../omega_engine/moscow/operads/tests/test_lean_comment_scanner.py) exercises the registered hunter for (d). | Existing external consumers of legacy wire strings need a canonical key produced from the original endpoints. | `CHECKED_LEAN4_AND_PYTHON` |
+| `GAP-06` | `TreewidthGluing.solveCSPBounded_spec` verifies solving a finite binary CSP with a supplied shape, running intersection and edge coverage. Success gives domain membership and constraint satisfaction, including isolated variables. Computed cycle and triangle cases separate satisfiability from local consistency. | Constructing the decomposition and general cohomological obstruction detection. | `CHECKED_ON_TERMS` |
+| `GAP-07` | `CorpusTailAndChannel` checks selected countermodels. `SemiThueCM28` checks the executable step relation, cutoff obstruction, TM reduction and length-reducing decision procedure. | Realizing an effective universal indexing model and finishing coverage of the wider corpus. | `PARTIAL_COVERAGE` |
+| `GAP-08` | `CorpusTailAndChannel` checks the parametric break-even inequality and the ratios from seven hash-verified historical input-token records. | Semantic acceptance probability and generalization across workloads. | `HISTORICAL_RECORDS_VERIFIED` |
 
+### CM27 Historical Pilot Receipt
+
+The seven JSON files in the [pinned Anomalon source tree](https://github.com/dbccpage/anomalon/tree/c1960e8cd5256aed9303aa5979f33b69a45f313f/omega_engine_atlas/coda_atlas/prompts/pilots) match all seven SHA-256 digests in [the metric summary](../../../../atlas/ANA-004-SYMBOLGAME/lean/prompts/template_operad_compressed.yaml). Recomputing from the source files gives the following.
+
+| Pilot | Baseline input | Compressed input | Baseline lexical result | Compressed lexical result |
+|---|---:|---:|---|---|
+| 004 | 2660 | 349 | Pass | Pass |
+| 005 | 2578 | 168 | Pass | Pass |
+| 006 | 2582 | 163 | Pass | Pass |
+| 007 | 2570 | 149 | Pass | Pass |
+| 008 | 2636 | 156 | Fail | Pass |
+| 009 | 2579 | 137 | Pass | Pass |
+| 010 | 2557 | 148 | Fail | Pass |
+| Total | 18162 | 1270 | 5/7 | 7/7 |
+
+The input-token ratio is `9081/635`. With an illustrative 500-token legend amortized across seven calls, the input-only break-even condition is `p_E / p_0 > 295/3027`. This threshold uses the model of cost in `cm27_parametric_breakeven_iff`. Pilot 008's seed arm has zero output and a lexical pass, which obstructs treating the stored flags as semantic acceptance. This receipt verifies stored bytes and arithmetic. A semantic acceptance estimate requires independently verified responses under specified model and workload terms.

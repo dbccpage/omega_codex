@@ -293,7 +293,169 @@ def subsetb {n : Nat} (A B : BitSet n) : Bool := decide (subset A B)
 def disjointb {n : Nat} (A B : BitSet n) : Bool := decide (disjoint A B)
 def intersectsb {n : Nat} (A B : BitSet n) : Bool := decide (intersects A B)
 
+theorem allSubsets_length : ∀ (n : Nat), (allSubsets n).length = 2 ^ n
+  | 0 => rfl
+  | n + 1 => by
+    unfold allSubsets
+    simp only [List.length_append, List.length_map, allSubsets_length n]
+    rw [Nat.pow_succ]; omega
+
+private theorem nodup_map_of_inj {α β : Type} (f : α → β)
+    (hinj : ∀ a b, f a = f b → a = b) {xs : List α} (h : xs.Nodup) :
+    (xs.map f).Nodup := by
+  induction xs with
+  | nil => exact List.nodup_nil
+  | cons x xs ih =>
+    rw [List.nodup_cons] at h
+    rw [List.map_cons, List.nodup_cons]
+    refine ⟨fun hmem => ?_, ih h.2⟩
+    obtain ⟨y, hy, hfy⟩ := List.mem_map.mp hmem
+    have : y = x := hinj y x hfy
+    exact h.1 (this ▸ hy)
+
+theorem allSubsets_nodup : ∀ (n : Nat), (allSubsets n).Nodup
+  | 0 => by
+    unfold allSubsets
+    simp [List.Nodup]
+  | n + 1 => by
+    unfold allSubsets
+    have ih := allSubsets_nodup n
+    let consF : BitSet n → BitSet (n + 1) := fun s i => Fin.cases (motive := fun _ => Bool) false s i
+    let consT : BitSet n → BitSet (n + 1) := fun s i => Fin.cases (motive := fun _ => Bool) true s i
+    have hinjF : ∀ a b, consF a = consF b → a = b := fun a b h =>
+      ext fun j => by
+        have := congrFun h j.succ
+        simpa [consF] using this
+    have hinjT : ∀ a b, consT a = consT b → a = b := fun a b h =>
+      ext fun j => by
+        have := congrFun h j.succ
+        simpa [consT] using this
+    have hdisj : ∀ x, x ∈ (allSubsets n).map consF → x ∉ (allSubsets n).map consT := by
+      intro x hxF hxT
+      obtain ⟨a, _, ha⟩ := List.mem_map.mp hxF
+      obtain ⟨b, _, hb⟩ := List.mem_map.mp hxT
+      have h0 := congrFun (ha.trans hb.symm) ⟨0, Nat.zero_lt_succ n⟩
+      simp [consF, consT] at h0
+    exact List.nodup_append.mpr ⟨nodup_map_of_inj consF hinjF ih, nodup_map_of_inj consT hinjT ih,
+      fun x hxF y hyT hxy => hdisj x hxF (hxy ▸ hyT)⟩
+
 end BitSet
+
+/-! ### Reusable finite list counting and bijection helpers -/
+
+theorem list_filter_nodup {α : Type} (p : α → Bool) {xs : List α} (h : xs.Nodup) :
+    (xs.filter p).Nodup := by
+  induction xs with
+  | nil => exact List.nodup_nil
+  | cons x xs ih =>
+    rw [List.nodup_cons] at h
+    unfold List.filter
+    cases hp : p x with
+    | false => exact ih h.2
+    | true =>
+      rw [List.nodup_cons]
+      refine ⟨fun hmem => h.1 (List.mem_filter.mp hmem).1, ih h.2⟩
+
+theorem list_filter_length_le_of_imp {α : Type} (p q : α → Bool) (xs : List α)
+    (hsub : ∀ a ∈ xs, p a = true → q a = true) :
+    (xs.filter p).length ≤ (xs.filter q).length := by
+  induction xs with
+  | nil => exact Nat.le_refl 0
+  | cons x xs ih =>
+    have ih' := ih (fun a ha hp => hsub a (List.mem_cons_of_mem _ ha) hp)
+    simp only [List.filter_cons]
+    cases hp : p x with
+    | false =>
+      cases hq : q x with
+      | false => simpa using ih'
+      | true => simp only [Bool.false_eq_true, ↓reduceIte, List.length_cons]; omega
+    | true =>
+      have hq : q x = true := hsub x (List.mem_cons_self ..) hp
+      simp only [hq, ↓reduceIte, List.length_cons]
+      omega
+
+theorem list_filter_length_lt_of_witness {α : Type} (p q : α → Bool) (xs : List α)
+    (hsub : ∀ a ∈ xs, p a = true → q a = true)
+    {a₀ : α} (hmem : a₀ ∈ xs) (hq : q a₀ = true) (hp : p a₀ = false) :
+    (xs.filter p).length < (xs.filter q).length := by
+  induction xs with
+  | nil => cases hmem
+  | cons x xs ih =>
+    simp only [List.filter_cons]
+    rcases List.mem_cons.mp hmem with rfl | hmem'
+    · simp only [hq, hp, Bool.false_eq_true, ↓reduceIte, List.length_cons]
+      have hle := list_filter_length_le_of_imp p q xs
+        (fun a ha hpa => hsub a (List.mem_cons_of_mem _ ha) hpa)
+      omega
+    · have ih' := ih (fun a ha hpa => hsub a (List.mem_cons_of_mem _ ha) hpa) hmem'
+      cases hpx : p x with
+      | false =>
+        cases hqx : q x with
+        | false => simpa using ih'
+        | true => simp only [Bool.false_eq_true, ↓reduceIte, List.length_cons]; omega
+      | true =>
+        have hqx : q x = true := hsub x (List.mem_cons_self ..) hpx
+        simp only [hqx, ↓reduceIte, List.length_cons]
+        omega
+
+theorem list_length_le_of_inj {α β : Type} [DecidableEq β]
+    (xs : List α) (ys : List β) (f : α → β)
+    (hnd : xs.Nodup)
+    (hinj : ∀ a₁ ∈ xs, ∀ a₂ ∈ xs, f a₁ = f a₂ → a₁ = a₂)
+    (hmem : ∀ a ∈ xs, f a ∈ ys) :
+    xs.length ≤ ys.length := by
+  induction xs generalizing ys with
+  | nil => exact Nat.zero_le _
+  | cons u us ih =>
+    rw [List.nodup_cons] at hnd
+    have hfmem : f u ∈ ys := hmem u (List.mem_cons_self ..)
+    have hsub : ∀ x ∈ us, f x ∈ ys.erase (f u) := fun x hx =>
+      (List.mem_erase_of_ne
+        (fun heq => hnd.1 ((hinj x (List.mem_cons_of_mem _ hx) u (List.mem_cons_self ..) heq) ▸ hx))).mpr
+        (hmem x (List.mem_cons_of_mem _ hx))
+    have hih := ih (ys.erase (f u)) hnd.2
+      (fun x hx y hy h => hinj x (List.mem_cons_of_mem _ hx) y (List.mem_cons_of_mem _ hy) h)
+      hsub
+    have hpos : 0 < ys.length := List.length_pos_of_mem hfmem
+    have her : (ys.erase (f u)).length = ys.length - 1 := List.length_erase_of_mem hfmem
+    simp only [List.length_cons]
+    omega
+
+theorem list_surj_of_inj_eq_length {α β : Type} [DecidableEq β]
+    (xs : List α) (ys : List β) (f : α → β)
+    (hndX : xs.Nodup) (hndY : ys.Nodup)
+    (hinj : ∀ a₁ ∈ xs, ∀ a₂ ∈ xs, f a₁ = f a₂ → a₁ = a₂)
+    (hmem : ∀ a ∈ xs, f a ∈ ys)
+    (hlen : xs.length = ys.length) :
+    ∀ b ∈ ys, ∃ a ∈ xs, f a = b := by
+  induction xs generalizing ys with
+  | nil =>
+    intro b hb
+    have h0 : ys.length = 0 := hlen.symm
+    cases ys with
+    | nil => cases hb
+    | cons _ _ => simp at h0
+  | cons a rest ih =>
+    rw [List.nodup_cons] at hndX
+    have hfa : f a ∈ ys := hmem a (List.mem_cons_self ..)
+    have hsub : ∀ x ∈ rest, f x ∈ ys.erase (f a) := fun x hx =>
+      (List.mem_erase_of_ne
+        (fun heq => hndX.1 ((hinj x (List.mem_cons_of_mem _ hx) a (List.mem_cons_self ..) heq) ▸ hx))).mpr
+        (hmem x (List.mem_cons_of_mem _ hx))
+    have hndEr : (ys.erase (f a)).Nodup := hndY.erase (f a)
+    have hpos : 0 < ys.length := List.length_pos_of_mem hfa
+    have hlen' : rest.length = (ys.erase (f a)).length := by
+      have her := List.length_erase_of_mem hfa
+      simp only [List.length_cons] at hlen
+      omega
+    intro b hb
+    by_cases hba : b = f a
+    · exact ⟨a, List.mem_cons_self .., hba.symm⟩
+    · have hbEr : b ∈ ys.erase (f a) := (List.mem_erase_of_ne hba).mpr hb
+      obtain ⟨x, hx, hfx⟩ := ih (ys.erase (f a)) hndX.2 hndEr
+        (fun x hx y hy h => hinj x (List.mem_cons_of_mem _ hx) y (List.mem_cons_of_mem _ hy) h)
+        hsub hlen' b hbEr
+      exact ⟨x, List.mem_cons_of_mem _ hx, hfx⟩
 
 /-! ## 2. Generic extremal lemma (replaces copy-pasted min/max inductions) -/
 

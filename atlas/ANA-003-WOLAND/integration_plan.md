@@ -12,6 +12,7 @@
 This plan **builds on** the Aleph→Omega transition package (Runbook.md, 20,670 B; patches `01-engine` / `02-navigation` / `03-maps`; duplicates/source-count/path-review inventories; 50-package work register). It does not invent a parallel route. What is taken, what is superseded, and why:
 
 **Adopted unchanged (the route):**
+
 - The delivery decision: *start with the running v0 line; move ownership one capability at a time; a migration preserves statement, hypotheses, status, and behaviour.*
 - The seven-step migration procedure — Register → Classify → Map → Move behaviour → Verify → Retire → Recover — including "retirement as its own reviewed change" and "no bulk deletion".
 - The destination contract's *shape*: one authoring folder per active paper, the five-file paper set (`paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`, `paper_lean_reference_map.yaml`, `paper_rust_reference_map.yaml`), claim mappings recorded as exact / conditional / limited example / counterexample / unresolved / inapplicable, resolved in both directions.
@@ -19,7 +20,8 @@ This plan **builds on** the Aleph→Omega transition package (Runbook.md, 20,670
 - The inventory discipline: duplicates by exact bytes (`duplicates.csv`, 1,361,472 B — recorded by size/SHA in this census; too large to read through the connector), consumers/imports/licenses reviewed before any retirement.
 
 **Superseded, explicitly:**
-1. **Atlas numbers.** The Runbook's destination table (ANA-050-OEOS, ANA-051-MOSCOW, ANA-052-WOLAND, ANA-053-SYMBOLGAME, ANA-054-OPERADS, ANA-055-EIS, ANA-056-PCIV, ANA-006-COGOPS) is replaced by the renumbering already executed on `main`: **ANA-001-OEOS, ANA-002-MOSCOW, ANA-003-WOLAND, ANA-004-SYMBOLGAME, ANA-005-OPERADS, ANA-006-EIS, ANA-007-PCIV**, with COGOPS material under ANA-011-COGOPS and the government folders retained under their research IDs (Runbook's own ruling). The Runbook's specific routing "ANA-998-WOLAND-RETINUE → ANA-052-WOLAND" is executed by this pass for the foundation paper (→ ANA-003) and remains open for ANA-998's own paper (MOVE_LEDGER entry 3).
+
+1. **Atlas numbers.** The Runbook's destination table (ANA-050-OEOS, ANA-051-MOSCOW, ANA-052-WOLAND, ANA-053-SYMBOLGAME, ANA-054-OPERADS, ANA-055-EIS, ANA-056-PCIV, ANA-006-COGOPS) is replaced by the renumbering already executed on `main`: **ANA-001-OEOS, ANA-002-MOSCOW, ANA-003-WOLAND, ANA-004-SYMBOLGAME, ANA-005-OPERADS, ANA-006-EIS, ANA-007-PCIV**, with COGOPS material under ANA-011-COGOPS and the government folders retained under their research IDs (Runbook's own ruling). The Runbook's specific routing "ANA-998-WOLAND-RETINUE → ANA-052-WOLAND" was executed first for the foundation paper (→ ANA-003) and completed on 2026-12-28 by integrating `ANA-998-WOLAND-RETINUE` into `ANA-003-WOLAND` and deleting `ANA-998-WOLAND-RETINUE` (`MOVE_LEDGER.md` Entry 3).
 2. **Forwarding imports.** Runbook step 4 permits "a forwarding import when compatibility requires it". Jeremy's standing law overrides this: **no shims** — migrations rewire importers to the canonical owner and delete the old module; a forwarding layer is never the landing state. Where a move cannot yet rewire every importer, the move does not land; the file stays held with the importer list attached.
 3. **The calendar.** The Runbook's Dec 26 – Jan 1 windows have elapsed. This plan is sequenced by gates (§4), not dates; a phase starts when its gate evidence exists, not when a window opens.
 4. **Scope of "engine home".** The Runbook kept Python domain adapters in `omega_engine/` and the Woland substance implicitly in the v0 line. The Part B census (§2) shows the working engine is the Python tree `omega_engine_woland/` plus eight satellite `omega_engine_*` packages and the Rust `woland` crate. The target layout (§3) follows the census, not the older assumption.
@@ -35,7 +37,7 @@ Full census at the pin; every Lean/Rust/Python file read, declarations extracted
 ### 2.1 The three trees
 
 | Tree | Files | Declarations | Composition |
-|---|---:|---:|---|
+| --- | ---: | ---: | --- |
 | `omega_engine_woland/` (Python) | 933 (932 read; 1 zip, 13,436,093 B, recorded by path/size/SHA) | 6,614 (973 classes, 5,641 functions; 6,179 unique names) | `domain/` 110, `infrastructure/` 152, `use_cases/` 91, `the_master_and_margarita/` 78, `tests/` 372, `entrypoints/` 24, `program_profiles/` 25, `experiments/` 21, `documentation/` 20, `profile/` 11, `evidence/` 7, root 6, `tools/` 6, `config/` 5, `controllers/` 3, `render/` 2 |
 | `src/omega_engine/woland/` (Rust crate `woland`) | 135 (134 read; the 8,154,215 B pinned DAG JSON recorded by size/SHA) | 4,878 (2,754 fn, 623 const, 575 impl, 448 struct, 256 mod, 163 enum, 36 trait, 19 type, 4 static; 3,169 unique names) | flat module files at crate root (gates, bout, dialectic, seat_cover, mam, novella, w_run, …) + `teamwork/`, `stage/`, `research_loop/`, `providers/`, `receipts/`, `bin/`, `tests/` |
 | `src/omega_engine/woland_bench/` (Rust crate) | 29 (all read) | 358 (209 fn, 48 struct, 27 const, 23 mod, 17 enum, 30 impl, 2 trait, 2 type; 291 unique names) | Omega Exam lane 1: instance/disguise/host_solve/grade/runner + `learn/` (mine, reuse, transport, warm) + 2 config JSON |
@@ -43,7 +45,7 @@ Full census at the pin; every Lean/Rust/Python file read, declarations extracted
 ### 2.2 The canonical owners they were checked against
 
 | Owner | Files read | Declarations |
-|---|---:|---:|
+| --- | ---: | ---: |
 | `fm/lean/OmegaEngine/Moscow/` (Lean: Operads 7 files, Woland 6, Govt/PCIV README stubs) | 21 | 478 (245 theorem, 159 def, 36 inductive, 33 structure, 5 abbrev) |
 | `src/omega_engine_v0/` (Rust `_v0`) | 66 of 75 listed (`.rs/.md/.toml` downloaded) | 1,288 (814 fn, 133 struct, 111 impl, 76 const, 75 enum, 67 mod, …) |
 | `atlas/ANA-998-WOLAND-RETINUE/` | 6 | 9 Python functions (the W-RUN checker) + the paper/ledger claim set |
@@ -53,7 +55,7 @@ Full census at the pin; every Lean/Rust/Python file read, declarations extracted
 Exact-name overlap (unique declaration names shared with an owner):
 
 | Tree | vs Lean Moscow | vs `_v0` | vs ANA-998 | vs the other Woland trees |
-|---|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: |
 | `omega_engine_woland` (6,179 names) | 1 | 20 | 2 | 152 vs Rust `woland`; 12 vs bench |
 | `src/omega_engine/woland` (3,169 names) | 5 | 85 | 2 | 152 vs Python tree; 44 vs bench |
 | `src/omega_engine/woland_bench` (291 names) | 1 | 26 | 1 | 44 vs Rust `woland`; 12 vs Python tree |
@@ -61,7 +63,7 @@ Exact-name overlap (unique declaration names shared with an owner):
 Per-file classification (byte-identity computed over file bytes across all mirrored trees; name-coverage = ≥50% of a file's declaration names present in one owner, ≥2 names):
 
 | Tree | (i) already owned | (ii) unique — needs a home in the integration | (iii) artifacts / custody |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `omega_engine_woland` | **1** byte-duplicate (an empty `tests/research/__init__.py`, byte-identical to the estate's other empty files — a package marker, not substance) + **1** name-covered (`infrastructure/ion_filter/budget.py`, 2/2 names in `_v0` — weak, recorded not acted on) | 517 source files + 353 test files | 60 files (evidence/, experiments/ run outputs, JSON/data records) + the 13.4 MB KCSA evidence zip |
 | `src/omega_engine/woland` | **0** | 130 source files + 1 test file (`tests/w_run_closure.rs`) | 3 files (`receipts/w-run-closure.json`, `pinned_derivation_dag_17dab78b.json`, `providers/provider_output_schema_cases.json`) |
 | `src/omega_engine/woland_bench` | **0** | 27 source files | 2 config JSON (`config/admission_rule_a.json`, `config/phase1_spec.json` — bench *inputs*, retained with the crate) |
@@ -83,12 +85,12 @@ Substantive source deletions justified by proven coverage: **zero**. The one byt
 
 ## 3. Target layout — when the integration is done
 
-**Papers (atlas).** One authoring folder per program, five-file contract, at the renumbered homes: ANA-001-OEOS, ANA-002-MOSCOW, **ANA-003-WOLAND** (this folder; `paper_foundation.md` is the interim status source until ANA-003's own `paper.md` is written from the census), ANA-004-SYMBOLGAME, ANA-005-OPERADS, ANA-006-EIS, ANA-007-PCIV, ANA-011-COGOPS. ANA-998-WOLAND-RETINUE remains the W-RUN record until its own gated move.
+**Papers (atlas).** One authoring folder per program, five-file contract, at the renumbered homes: ANA-001-OEOS, ANA-002-MOSCOW, **ANA-003-WOLAND** (this folder; holds the W-RUN / Retinue & RN-011..022 paper integrated from `ANA-998-WOLAND-RETINUE`, with `paper_foundation.md` as the interim engine-wide status source until the full census-based chapter is added), ANA-004-SYMBOLGAME, ANA-005-OPERADS, ANA-006-EIS, ANA-007-PCIV, ANA-011-COGOPS. (`ANA-998-WOLAND-RETINUE` was integrated here and deleted on 2026-12-28.)
 
 **Engine home — `omega_engine/`.** The single Python/product home, extending what is already there (`alephir/`, `os/`, `pmo/`):
 
 | Target | Source today | Notes |
-|---|---|---|
+| --- | --- | --- |
 | `omega_engine/woland/` | `omega_engine_woland/` (933 files) | The Python engine whole: domain, infrastructure, use_cases, entrypoints, the_master_and_margarita, tests. Package renamed on the move; importers rewired in the same change (no shim package left behind). |
 | `omega_engine/eis/` | `omega_engine_eis/` | OEEIS, "the one owner of the package's immune logic" (its own docstring). |
 | `omega_engine/pciv/` | `omega_engine_pciv/` | Prompt Civilization package. |
@@ -119,8 +121,8 @@ Every phase follows the Runbook procedure (Register → Classify → Map → Mov
 - **G5 Licences & naming:** licence check (no PolyForm↔permissive mixing) and naming-law check (council titles; seat names; no master/promaster variants introduced) re-run on the moved tree.
 
 | Phase | Move | Gates | Lands after |
-|---|---|---|---|
-| **0. Papers first** | This package: foundation paper + this plan + MOVE_LEDGER into ANA-003; ANA-003 `paper.md` then written from the §2 census (five-file contract completed for Woland). ANA-998 routing decided (stay, or its own gated move). | Census in this plan; paper review. | — (this pass) |
+| --- | --- | --- | --- |
+| **0. Papers first** | This package: foundation paper + this plan + MOVE_LEDGER into ANA-003; `ANA-998-WOLAND-RETINUE` integrated into ANA-003 (2026-12-28); broader ANA-003 engine chapter written from the §2 census. | Census in this plan; paper review. | — (completed for foundation + ANA-998) |
 | **1. Rust consolidation (no move needed)** | Verify `src/omega_engine/woland` builds in-workspace at the pin; register `woland_bench` as the standing transfer instrument (I06); record both crates' receipts. The Rust integration is *verification*, not migration — the crate is already home. | G3 (cargo), G5. | Phase 0 |
 | **2. EIS** | `omega_engine_eis/` → `omega_engine/eis/`; ANA-006 paper completed from the package (pharmacy/admission discipline as its claim set). Smallest satellite, single stated owner — the pilot move. | G1–G5. | Phase 1 |
 | **3. PCIV, Operads (Python), Operations** | `omega_engine_pciv/` → `omega_engine/pciv/`; `omega_engine_operations/` → `omega_engine/operations/`; `omega_engine_operads/` → `omega_engine/operads/` **only when its ANA-005 hold clears** (177 external importers rewired or the tree's Python consumers retired first — until then this row is blocked, not scheduled). One package per PR. | G1–G5 each. | Phase 2 (pattern proven) |
