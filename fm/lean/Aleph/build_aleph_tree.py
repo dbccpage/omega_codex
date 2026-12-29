@@ -1,12 +1,13 @@
-"""Regenerate `_aleph_tree.yaml` and `_aleph_tree.json` from the tree on disk.
+"""Regenerate canonical `_aleph_tree.json` from the tree on disk.
 
-Both manifests are emitted from ONE run over ONE tree state, with identical
-schema (`aleph_address_tree_v1`), identical counts, and a `file_inventory`
-that covers every file beneath `fm/lean/Aleph` exactly once.  The Sciences
-annex (`Aleph/Sciences`) and the Mathlib-bound residue
-(`Aleph/AlephExternal/Sciences`) are listed as non-address modules and are
-additionally recorded, with an import class per Lean file, in the
-`sciences_trees` section of both manifests.
+Emits JSON only (`_aleph_tree.yaml` has been retired) with schema
+`aleph_address_tree_v2` (preserving all `aleph_address_tree_v1` top-level
+keys and metadata), and a `file_inventory` object for every surviving file
+beneath `fm/lean/Aleph` (excluding `__pycache__`) recording `path`,
+`filename`, `byte_size`, `sha256`, `numeric_enumerated`, and `address`.
+For `_aleph_tree.json` itself, `byte_size` and `sha256` are `null` with
+`self_manifest: true` to avoid circular self-hashing while maintaining 100%
+filesystem-to-JSON path coverage.
 
 Regeneration command (from the repository root):
 
@@ -36,16 +37,11 @@ Import classification (per Sciences Lean file, also in
   the deleted `fm/lean/Sciences` tree).  A Mathlib import beyond an
   unresolved import cannot be excluded for such a file, so UNCHECKED
   never certifies core-only status.
-
-At the base this generator was added, no Sciences closure leaves
-`fm/lean/Aleph`, so resolving against the working tree under `fm/lean/`
-and resolving against the tracked file list agree on all 170 Sciences
-Lean files; that agreement is a checked fact about that base, not a
-guarantee for later trees.
 """
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -55,6 +51,7 @@ ALE = Path(__file__).resolve().parent
 FM = ALE.parent
 REPO = FM.parents[1]
 ROOT_REL = "fm/lean/Aleph"
+MANIFEST_REL = f"{ROOT_REL}/_aleph_tree.json"
 
 RUNG = {
     "0": "R0", "1": "R1", "2": "R4", "3": "R2", "4": "R5",
@@ -70,6 +67,14 @@ ADDRESS_RE = re.compile(r"^(\d+(?:\.\d+)*)\.([^.]+)\.lean$")
 
 def rel(path: Path) -> str:
     return path.relative_to(REPO).as_posix()
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 16), b""):
+            h.update(chunk)
+    return h.hexdigest()
 
 
 # Strings and quoted names can contain sequences that resemble comment markers.
@@ -201,19 +206,64 @@ def classify(start: Path, modmap) -> tuple[str, bool]:
 
 def main() -> int:
     all_files = sorted(
-        p for p in ALE.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
-    inventory = [rel(p) for p in all_files]
+        p for p in ALE.rglob("*") if p.is_file() and "__pycache__" not in p.parts
+    )
     lean_files = [p for p in all_files if p.suffix == ".lean"]
+    manifest_path = ALE / "_aleph_tree.json"
 
+    inventory: list[dict] = []
     address: dict[str, list[dict]] = {}
     non_address: list[str] = []
-    for path in lean_files:
-        match = ADDRESS_RE.match(path.name) if path.parent == ALE else None
-        if match:
-            address.setdefault(match.group(1), []).append(
-                {"stem": match.group(2), "file": rel(path)})
+    non_lean_count = 0
+
+    for path in all_files:
+        rpath = rel(path)
+        is_lean = path.suffix == ".lean"
+        if not is_lean:
+            non_lean_count += 1
+        match = ADDRESS_RE.match(path.name) if (is_lean and path.parent == ALE) else None
+        if is_lean:
+            if match:
+                address.setdefault(match.group(1), []).append(
+                    {"stem": match.group(2), "file": rpath}
+                )
+            else:
+                non_address.append(rpath)
+
+        if path == manifest_path:
+            inventory.append({
+                "path": rpath,
+                "filename": path.name,
+                "byte_size": None,
+                "sha256": None,
+                "numeric_enumerated": False,
+                "address": None,
+                "self_manifest": True,
+            })
         else:
-            non_address.append(rel(path))
+            inventory.append({
+                "path": rpath,
+                "filename": path.name,
+                "byte_size": path.stat().st_size,
+                "sha256": sha256_file(path),
+                "numeric_enumerated": bool(match),
+                "address": match.group(1) if match else None,
+            })
+
+    # Ensure the manifest itself is inventoried even on a clean first run.
+    if not any(e["path"] == MANIFEST_REL for e in inventory):
+        inventory.append({
+            "path": MANIFEST_REL,
+            "filename": "_aleph_tree.json",
+            "byte_size": None,
+            "sha256": None,
+            "numeric_enumerated": False,
+            "address": None,
+            "self_manifest": True,
+        })
+        inventory.sort(key=lambda e: e["path"])
+        non_lean_count += 1
+
     non_address.sort()
 
     tree: dict = {}
@@ -230,27 +280,40 @@ def main() -> int:
     for key, sub in (("annex", "Sciences"),
                      ("external_residue", "AlephExternal/Sciences")):
         rows = []
-        for path in sorted((ALE / sub).rglob("*.lean")):
-            cls, direct = classify(path, modmap)
-            rows.append({"file": rel(path), "class": cls,
-                         "direct_mathlib_import": direct})
+        sub_dir = ALE / sub
+        if sub_dir.is_dir():
+            for path in sorted(sub_dir.rglob("*.lean")):
+                cls, direct = classify(path, modmap)
+                rows.append({"file": rel(path), "class": cls,
+                             "direct_mathlib_import": direct})
         sciences_trees[key] = {
             "root": f"{ROOT_REL}/{sub}",
             "lean_files": rows,
         }
 
+    def count_sub_lean(sub: str) -> int:
+        sub_dir = ALE / sub
+        return sum(1 for p in lean_files if p.is_relative_to(sub_dir)) if sub_dir.is_dir() else 0
+
+    address_file_count = sum(len(v) for v in address.values())
     counts = {
-        "address_files": sum(len(v) for v in address.values()),
+        "address_files": address_file_count,
+        "numeric_enumerated_files": address_file_count,
         "address_nodes": len(address),
         "shared_addresses": sum(1 for v in address.values() if len(v) > 1),
         "non_address_lean_modules": len(non_address),
+        "unenumerated_lean_files": len(non_address),
+        "non_lean_files": non_lean_count,
         "total_files": len(inventory),
         "sciences_annex_lean_files": len(sciences_trees["annex"]["lean_files"]),
         "sciences_external_lean_files":
             len(sciences_trees["external_residue"]["lean_files"]),
+        "sciences2_lean_files": count_sub_lean("Sciences2"),
+        "sciences_tfqm_paper_lean_files": count_sub_lean("SciencesTFQMPaper"),
+        "witnessed_difference_lean_files": count_sub_lean("WitnessedDifference"),
     }
     manifest = {
-        "schema": "aleph_address_tree_v1",
+        "schema": "aleph_address_tree_v2",
         "root": ROOT_REL,
         "notes": [
             "Every numeric-prefix Lean module is nested by the numeric "
@@ -258,14 +321,16 @@ def main() -> int:
             "Files that share an address are listed together at that leaf; "
             "the second address component selects the display rung.",
             "Non-address Lean modules are listed separately, and "
-            "file_inventory covers every file beneath the root, including "
-            "this manifest.",
+            "file_inventory covers every surviving file beneath the root "
+            "(excluding __pycache__), including this manifest, with path, "
+            "filename, byte_size, sha256, numeric_enumerated, and address.",
+            "For _aleph_tree.json itself, byte_size and sha256 are null with "
+            "self_manifest=true to avoid circular self-hashing.",
             "sciences_trees records the two Sciences trees explicitly, "
             "with an import class per Lean file; see "
             "Sciences/TREE_REDUCTION.md for method, census and verdicts.",
-            "Regenerated by fm/lean/Aleph/build_aleph_tree.py; the YAML "
-            "and JSON editions are emitted by the same run over the same "
-            "tree state and carry identical counts.",
+            "Regenerated by fm/lean/Aleph/build_aleph_tree.py (JSON only; "
+            "_aleph_tree.yaml has been retired).",
         ],
         "rung_by_second_component": RUNG,
         "counts": counts,
@@ -275,68 +340,14 @@ def main() -> int:
         "file_inventory": inventory,
     }
 
-    (ALE / "_aleph_tree.json").write_text(
-        json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-    (ALE / "_aleph_tree.yaml").write_text(dump_yaml(manifest), encoding="utf-8")
+    manifest_path.write_text(
+        json.dumps(manifest, indent=2) + "\n", encoding="utf-8"
+    )
     print(f"address_files={counts['address_files']} "
           f"non_address={counts['non_address_lean_modules']} "
+          f"non_lean={counts['non_lean_files']} "
           f"total_files={counts['total_files']}")
     return 0
-
-
-def _yaml_scalar(value) -> str:
-    if isinstance(value, bool):
-        return "true" if value else "false"
-    if isinstance(value, int):
-        return str(value)
-    text = str(value)
-    if re.fullmatch(r"[A-Za-z0-9_./«»-]+", text) and not text[0].isdigit():
-        return text
-    return "'" + text.replace("'", "''") + "'"
-
-
-def _yaml_lines(value, indent: int) -> list[str]:
-    pad = "  " * indent
-    lines: list[str] = []
-    if isinstance(value, dict):
-        for key, item in value.items():
-            k = _yaml_scalar(key)
-            if isinstance(item, (dict, list)) and item:
-                lines.append(f"{pad}{k}:")
-                lines.extend(_yaml_lines(item, indent + 1))
-            elif isinstance(item, (dict, list)):
-                lines.append(f"{pad}{k}: {'{}' if isinstance(item, dict) else '[]'}")
-            else:
-                lines.append(f"{pad}{k}: {_yaml_scalar(item)}")
-    elif isinstance(value, list):
-        for item in value:
-            if isinstance(item, dict):
-                sub = _yaml_lines(item, indent + 1)
-                lines.append(f"{pad}- " + sub[0].strip())
-                lines.extend(sub[1:])
-            elif isinstance(item, list):
-                sub = _yaml_lines(item, indent + 1)
-                lines.append(f"{pad}-")
-                lines.extend(sub)
-            else:
-                lines.append(f"{pad}- {_yaml_scalar(item)}")
-    return lines
-
-
-def dump_yaml(manifest: dict) -> str:
-    # Top-level key order mirrors the historical YAML edition.
-    order = ["schema", "root", "notes", "rung_by_second_component", "counts",
-             "tree", "non_address_lean_modules", "sciences_trees",
-             "file_inventory"]
-    lines: list[str] = []
-    for key in order:
-        item = manifest[key]
-        if isinstance(item, (dict, list)) and item:
-            lines.append(f"{key}:")
-            lines.extend(_yaml_lines(item, 1))
-        else:
-            lines.append(f"{key}: {_yaml_scalar(item)}")
-    return "\n".join(lines) + "\n"
 
 
 if __name__ == "__main__":
