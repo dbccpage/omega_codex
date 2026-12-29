@@ -9,7 +9,8 @@ Isolated from `Aleph.«0.0.0.0.2.Relation»` so that the core relational
 interface stays free of `Classical.choice`. For a fixed finite candidate list
 and a nested sequence of predicates (`CriterionRefines P (n + 1) n`), if every
 stage has a survivor, classical reasoning supplies a survivor of all stages.
-No stopping-time bound is produced.
+This is the classical finite-intersection-property (FIP) compactness lemma on
+a fixed finite candidate list. No stopping-time bound is produced.
 
 Terms: `Classical.byContradiction` and `Classical.not_forall` (via `classical`).
 -/

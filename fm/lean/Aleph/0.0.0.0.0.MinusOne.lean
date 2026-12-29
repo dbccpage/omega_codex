@@ -318,7 +318,13 @@ def g3Loc10 : Port G3Tok := ⟨.t01, .adm⟩
 def g3Loc11 : Port G3Tok := ⟨.t01, .dem⟩
 def g3Loc12 : Port G3Tok := ⟨.t12, .dem⟩
 
-/-- Bare non-hit is non-transitive (`10–11` miss, `11–12` miss, `10–12` hit). -/
+/-- Nontransitivity of witnessed exclusive misses in `g3System`:
+`g3Loc10–g3Loc11` and `g3Loc11–g3Loc12` each carry an exclusive miss
+(`HasMiss ∧ ¬ HasHit`), whereas `g3Loc10–g3Loc12` carries an exclusive hit
+(`HasHit ∧ ¬ HasMiss`). This witness distinguishes four separate states:
+absence of a hit witness (`¬ HasHit`), presence of a miss witness (`HasMiss`),
+exclusive miss (`HasMiss ∧ ¬ HasHit`), and complete absence of confrontation
+(`¬ HasHit ∧ ¬ HasMiss`, not exhibited on these three pairs). -/
 theorem g3_not_transitive :
     HasMiss g3System g3Loc10 g3Loc11 ∧ (¬ HasHit g3System g3Loc10 g3Loc11) ∧
     HasMiss g3System g3Loc11 g3Loc12 ∧ (¬ HasHit g3System g3Loc11 g3Loc12) ∧
@@ -371,19 +377,20 @@ def diagSpec {S : Confrontation.{u}} {Rows : Port S.Tok → Prop}
     (P : SelfPairing S Rows) (a : Port S.Tok) (ha : Rows a) : Polarity :=
   (S.verdict (P.diagTok a ha)).flip
 
-/-- Tier-2/Tier-3 collapse lemma: if both `IrreflHit` (Tier 2) and `SelfPairing`
-(Tier 3) hold, every diagonal token has verdict `.miss`. Consequently
-`diagSpec` is identically `.hit` and `confrontation_lawvere_missing_image`
-reduces to `irreflHit_forbids_self_hit`. Non-trivial Lawvere diagonalization
-requires dropping `IrreflHit`. -/
+/-- Explicit-argument alias for `selfPairing_misses_of_irreflHit`.
+
+Under `IrreflHit` (Tier 2) and a supplied `SelfPairing` (Tier 3), every
+witnessed diagonal token has verdict `.miss`, so its polarity-flipped
+specification `diagSpec P a ha` is `.hit`. Consequently, this particular
+polarity-flip diagonal obstruction (`confrontation_lawvere_missing_image`)
+reduces to the impossibility of a self-hit (`irreflHit_forbids_self_hit`).
+This collapse applies to the `Polarity.flip` diagonalization over `SelfPairing`
+and does not generalize to every possible Lawvere construction. -/
 theorem irreflHit_selfPairing_forces_miss (S : Confrontation.{u})
     (hirr : IrreflHit S) (Rows : Port S.Tok → Prop) (P : SelfPairing S Rows)
     (a : Port S.Tok) (ha : Rows a) :
-    S.verdict (P.diagTok a ha) = .miss := by
-  cases hv : S.verdict (P.diagTok a ha) with
-  | miss => rfl
-  | hit =>
-    exact False.elim (hirr (P.diagTok a ha) hv (.trans (P.adm_eq a ha) (P.dem_eq a ha).symm))
+    S.verdict (P.diagTok a ha) = .miss :=
+  selfPairing_misses_of_irreflHit hirr P a ha
 
 theorem confrontation_lawvere_missing_image
     (S : Confrontation.{u}) (hCoh : Coherent S)
@@ -840,6 +847,39 @@ theorem diagonal_not_represented {A Y : Type} (E : A → A → Y) (t : Y → Y)
   | intro a ha =>
     exact free (E a a) (ha a).symm
 
+/-- Functional Lawvere diagonal argument.
+
+Given `E : A → A → Y` and `t : Y → Y`, if some row `a` represents the diagonal
+specification `x ↦ t (E x x)`, then evaluating at `x = a` yields the fixed point
+`E a a` of `t`.
+
+Supplied structure: `E`, `t`, and a representing row `a`.
+Recovered structure: a fixed point of `t`.
+Essential assumptions: diagonal self-application `E a a`; totality of `E`.
+Host-language commitments: `Type u`, `Type v`, `→`, `Eq`, existential elimination. -/
+theorem functionalDiagonalFixedPoint {A : Type u} {Y : Type v}
+    (E : A → A → Y) (t : Y → Y)
+    (hrep : ∃ a : A, ∀ x : A, E a x = t (E x x)) :
+    ∃ y : Y, t y = y := by
+  obtain ⟨a, ha⟩ := hrep
+  exact ⟨E a a, (ha a).symm⟩
+
+/-- Functional Lawvere fixed-point theorem: if every function `A → Y` is
+represented by some row of `E`, then every endomorphism `t : Y → Y` has a
+fixed point. No separate nonemptiness assumption on `A` is needed because
+instantiating `hrep` at `fun x => t (E x x)` supplies a row witness `a : A`.
+
+Supplied structure: `E`, total representability hypothesis, `t`.
+Recovered structure: a fixed point of `t`.
+Essential assumptions: total representability; diagonal self-application.
+Host-language commitments: `Type u`, `Type v`, `→`, `∀`, `∃`. -/
+theorem functionalLawvere_fixedPoint {A : Type u} {Y : Type v}
+    (E : A → A → Y)
+    (hrep : ∀ g : A → Y, ∃ a : A, ∀ x : A, E a x = g x)
+    (t : Y → Y) :
+    ∃ y : Y, t y = y :=
+  functionalDiagonalFixedPoint E t (hrep (fun x => t (E x x)))
+
 /-- Countermodel 1: Missing diagonal representation with ZERO projection obstruction
     under the lossless report `π = id`. -/
 theorem missing_image_without_projection_obstruction :
@@ -866,9 +906,13 @@ theorem projection_obstruction_without_missing_image :
   intro g hmiss
   exact hmiss ⟨false, fun x => by cases g x; rfl⟩
 
-/-- General Bridge (Sufficiency): Missing image becomes a projection obstruction
-    precisely when a represented row collides with the missing diagonal under `π`
-    and separates from it under demand `q`. -/
+/-- Sufficiency lemma: if a row `E a₀` and the twisted diagonal function
+`fun x => t (E x x)` collide under `π` (`hcoll`) and receive distinct demand
+values under `q` (`hsep`), then `ProjectionObstruction π q` holds.
+
+This is a one-way sufficient condition, not a necessary-and-sufficient
+characterization, and it does not assume `MissingImage` or that `t` is
+fixed-point-free; those extra hypotheses are not used by the proof. -/
 theorem missing_image_collision_induces_projection_obstruction
     {A Y R Z : Type} (E : A → A → Y) (t : Y → Y)
     (π : (A → Y) → R) (q : (A → Y) → Z) (a₀ : A)
@@ -936,6 +980,376 @@ theorem constant_report_induces_projection_obstruction
   have hdiag : ∃ a : A, ∀ x : A, E a x = t (E x x) := Eq.mp heq hrep
   exact diagonal_not_represented E t free hdiag
 
+/-! ### 3.4 Confrontation-to-Functional Evaluation Bridge
+
+This subsection isolates the exact conditions under which witnessed
+confrontation incidence (`HasHit`, `HasMiss`) on a specified row collection
+`Rows` and column collection `Cols` admits a total functional evaluation
+`E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity`.
+
+Five distinct notions are separated:
+1. Existence of a verdict (`TotalOn`): `Prop`-level disjunction
+   `HasHit S a c ∨ HasMiss S a c` for every `(a, c)` in `Rows × Cols`.
+2. Uniqueness of a verdict (`UniqueVerdictOn`, implied by `Coherent`):
+   no pair in `Rows × Cols` witnesses both `.hit` and `.miss`.
+3. Decidability: a decision procedure `Decidable (HasHit S a c)` (or
+   `Decidable (HasMiss S a c)`) on `Rows × Cols`.
+4. Constructive extraction of a verdict: computational data returning a
+   witnessed verdict `{ p : Polarity // HasVerdict S a c p }` (`VerdictExtractor`),
+   for instance supplied directly by exhibited tokens (`WitnessedPairing`)
+   without requiring decidability.
+5. Classical existence of an evaluation function: from `UniqueVerdictOn` (or
+   `Coherent`) and `TotalOn` alone, classical logic yields `∃ E, ...` without
+   supplying a computable extractor.
+
+Constructive existence versus computational data:
+- A computationally supplied evaluation function `E` (`Type u`) and a
+  computationally supplied `VerdictExtractor` (`Type u`, or `WitnessedPairing`)
+  are data-level objects from which `evalOfVerdictExtractor`,
+  `WitnessedPairing.eval`, or `evalOfDecidableHit` compute verdicts directly.
+- A constructive `Prop`-level existence proof `∃ E, RepresentsConfrontation ... E`
+  and the proposition `Nonempty (VerdictExtractor S Rows Cols)` assert
+  inhabitation only; they are not themselves computational extractors and do not
+  permit unrestricted extraction from `Prop` into `Type`.
+- A classical `Prop`-level existence proof (`Classical.propDecidable`) uses
+  excluded middle and likewise yields no computational extractor.
+-/
+
+/-- Polarity-indexed witnessed incidence, unifying `HasHit` and `HasMiss`. -/
+def HasVerdict (S : Confrontation.{u}) (a c : Port S.Tok) : Polarity → Prop
+  | .hit  => HasHit S a c
+  | .miss => HasMiss S a c
+
+/-- 1. Existence of a verdict on `(Rows, Cols)` (`Prop`-valued totality).
+Does not by itself exclude clashes or supply computational verdict extraction. -/
+def TotalOn (S : Confrontation.{u}) (Rows Cols : Port S.Tok → Prop) : Prop :=
+  ∀ a, Rows a → ∀ c, Cols c → HasHit S a c ∨ HasMiss S a c
+
+/-- 2. Uniqueness of a verdict on `(Rows, Cols)` (local non-clash). -/
+def UniqueVerdictOn (S : Confrontation.{u}) (Rows Cols : Port S.Tok → Prop) : Prop :=
+  ∀ a, Rows a → ∀ c, Cols c → ¬ (HasHit S a c ∧ HasMiss S a c)
+
+theorem coherent_implies_uniqueVerdictOn {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop} (hCoh : Coherent S) :
+    UniqueVerdictOn S Rows Cols :=
+  fun _ _ _ _ ⟨hh, hm⟩ => coherent_no_clash hCoh hh hm
+
+theorem uniqueVerdictOn_eq {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop} (hUniq : UniqueVerdictOn S Rows Cols)
+    {a c : Port S.Tok} (ha : Rows a) (hc : Cols c)
+    {p₁ p₂ : Polarity}
+    (h₁ : HasVerdict S a c p₁) (h₂ : HasVerdict S a c p₂) :
+    p₁ = p₂ := by
+  cases p₁ <;> cases p₂
+  · rfl
+  · exact False.elim (hUniq a ha c hc ⟨h₁, h₂⟩)
+  · exact False.elim (hUniq a ha c hc ⟨h₂, h₁⟩)
+  · rfl
+
+/-- Specification that a total function `E` on `Rows × Cols` faithfully evaluates
+the witnessed confrontation `S`. -/
+def RepresentsConfrontation (S : Confrontation.{u})
+    (Rows Cols : Port S.Tok → Prop)
+    (E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity) : Prop :=
+  ∀ a c p, E a c = p ↔ HasVerdict S a.1 c.1 p
+
+/-- Pointwise uniqueness of a faithful evaluation: any two total functions
+`E₁`, `E₂` satisfying `RepresentsConfrontation S Rows Cols` agree at every
+admitted row/column pair `(a, c)`. Uses only the `RepresentsConfrontation`
+biconditional (zero axioms; no function extensionality). -/
+theorem represents_unique_pointwise {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    {E₁ E₂ : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity}
+    (h₁ : RepresentsConfrontation S Rows Cols E₁)
+    (h₂ : RepresentsConfrontation S Rows Cols E₂)
+    (a : { p : Port S.Tok // Rows p }) (c : { p : Port S.Tok // Cols p }) :
+    E₁ a c = E₂ a c :=
+  ((h₂ a c (E₁ a c)).mpr ((h₁ a c (E₁ a c)).mp rfl)).symm
+
+/-- 4a. Constructive extraction of a verdict on `(Rows, Cols)` (`Type`-valued).
+No decidability assumption is required. -/
+abbrev VerdictExtractor (S : Confrontation.{u})
+    (Rows Cols : Port S.Tok → Prop) : Type u :=
+  ∀ a, Rows a → ∀ c, Cols c → { p : Polarity // HasVerdict S a c p }
+
+/-- 4b. Explicit computational token witnesses on `(Rows, Cols)`: the rectangular
+analogue of `SelfPairing`. Supplies exhibited tokens glued to every `(a, c)` in
+`Rows × Cols`, yielding verdict extraction and total evaluation without requiring
+any `Decidable` instances. -/
+structure WitnessedPairing (S : Confrontation.{u})
+    (Rows Cols : Port S.Tok → Prop) : Type u where
+  tok    : (a : Port S.Tok) → Rows a → (c : Port S.Tok) → Cols c → S.Tok
+  adm_eq : ∀ a ha c hc, LocusEq S.Glue ⟨tok a ha c hc, .adm⟩ a
+  dem_eq : ∀ a ha c hc, LocusEq S.Glue ⟨tok a ha c hc, .dem⟩ c
+
+/-- Every `WitnessedPairing` supplies a `VerdictExtractor` directly from
+`S.verdict` on the exhibited token, with no decidability assumption. -/
+def WitnessedPairing.toVerdictExtractor {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (W : WitnessedPairing S Rows Cols) : VerdictExtractor S Rows Cols :=
+  fun a ha c hc =>
+    ⟨S.verdict (W.tok a ha c hc), by
+      cases h : S.verdict (W.tok a ha c hc) with
+      | hit  => exact ⟨W.tok a ha c hc, h, W.adm_eq a ha c hc, W.dem_eq a ha c hc⟩
+      | miss => exact ⟨W.tok a ha c hc, h, W.adm_eq a ha c hc, W.dem_eq a ha c hc⟩⟩
+
+/-- Direct total functional evaluation from an explicit `WitnessedPairing`. -/
+def WitnessedPairing.eval {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (W : WitnessedPairing S Rows Cols)
+    (a : { p : Port S.Tok // Rows p }) (c : { p : Port S.Tok // Cols p }) : Polarity :=
+  S.verdict (W.tok a.1 a.2 c.1 c.2)
+
+/-- A square `WitnessedPairing` restricts on the diagonal to a `SelfPairing`. -/
+def WitnessedPairing.toSelfPairing {S : Confrontation.{u}}
+    {Rows : Port S.Tok → Prop}
+    (W : WitnessedPairing S Rows Rows) : SelfPairing S Rows where
+  diagTok a ha := W.tok a ha a ha
+  adm_eq a ha := W.adm_eq a ha a ha
+  dem_eq a ha := W.dem_eq a ha a ha
+
+/-- Constructive evaluation from a `VerdictExtractor` (no decidability needed). -/
+def evalOfVerdictExtractor {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (ext : VerdictExtractor S Rows Cols)
+    (a : { p : Port S.Tok // Rows p }) (c : { p : Port S.Tok // Cols p }) : Polarity :=
+  (ext a.1 a.2 c.1 c.2).1
+
+theorem evalOfVerdictExtractor_represents {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (hUniq : UniqueVerdictOn S Rows Cols)
+    (ext : VerdictExtractor S Rows Cols) :
+    RepresentsConfrontation S Rows Cols (evalOfVerdictExtractor ext) := by
+  intro a c p
+  constructor
+  · intro heq
+    rw [← heq]
+    exact (ext a.1 a.2 c.1 c.2).2
+  · intro hv
+    exact uniqueVerdictOn_eq hUniq a.2 c.2 (ext a.1 a.2 c.1 c.2).2 hv
+
+/-- Under `Coherent S`, explicit computational token witnesses (`WitnessedPairing`)
+constructively yield a faithful total evaluation with zero decidability assumptions. -/
+theorem witnessedPairing_represents {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (hCoh : Coherent S) (W : WitnessedPairing S Rows Cols) :
+    RepresentsConfrontation S Rows Cols W.eval :=
+  evalOfVerdictExtractor_represents (coherent_implies_uniqueVerdictOn hCoh)
+    W.toVerdictExtractor
+
+/-- 3. Decidability route: propositional totality (`TotalOn`) together with
+decidability of `HasHit` on `(Rows, Cols)` constructively yields a
+`VerdictExtractor`. -/
+def verdictExtractorOfDecidableHit {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (hTot : TotalOn S Rows Cols)
+    (hDec : ∀ a, Rows a → ∀ c, Cols c → Decidable (HasHit S a c)) :
+    VerdictExtractor S Rows Cols :=
+  fun a ha c hc =>
+    match hDec a ha c hc with
+    | Decidable.isTrue hh => ⟨.hit, hh⟩
+    | Decidable.isFalse hnh =>
+      ⟨.miss, (hTot a ha c hc).elim (fun hh => False.elim (hnh hh)) id⟩
+
+def evalOfDecidableHit {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (hTot : TotalOn S Rows Cols)
+    (hDec : ∀ a, Rows a → ∀ c, Cols c → Decidable (HasHit S a c)) :
+    { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity :=
+  evalOfVerdictExtractor (verdictExtractorOfDecidableHit hTot hDec)
+
+theorem evalOfDecidableHit_represents {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (hUniq : UniqueVerdictOn S Rows Cols)
+    (hTot : TotalOn S Rows Cols)
+    (hDec : ∀ a, Rows a → ∀ c, Cols c → Decidable (HasHit S a c)) :
+    RepresentsConfrontation S Rows Cols (evalOfDecidableHit hTot hDec) :=
+  evalOfVerdictExtractor_represents hUniq (verdictExtractorOfDecidableHit hTot hDec)
+
+/-- Necessity: any faithful total evaluation `E` forces propositional totality,
+verdict uniqueness, constructive verdict extraction, and decidability of both
+`HasHit` and `HasMiss` on `(Rows, Cols)`. -/
+theorem represents_implies_totalOn {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    {E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity}
+    (hE : RepresentsConfrontation S Rows Cols E) :
+    TotalOn S Rows Cols := by
+  intro a ha c hc
+  cases h : E ⟨a, ha⟩ ⟨c, hc⟩ with
+  | hit  => exact Or.inl ((hE ⟨a, ha⟩ ⟨c, hc⟩ .hit).mp h)
+  | miss => exact Or.inr ((hE ⟨a, ha⟩ ⟨c, hc⟩ .miss).mp h)
+
+theorem represents_implies_uniqueVerdictOn {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    {E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity}
+    (hE : RepresentsConfrontation S Rows Cols E) :
+    UniqueVerdictOn S Rows Cols := by
+  intro a ha c hc ⟨hh, hm⟩
+  have h1 : E ⟨a, ha⟩ ⟨c, hc⟩ = .hit := (hE ⟨a, ha⟩ ⟨c, hc⟩ .hit).mpr hh
+  have h2 : E ⟨a, ha⟩ ⟨c, hc⟩ = .miss := (hE ⟨a, ha⟩ ⟨c, hc⟩ .miss).mpr hm
+  have hbad : Polarity.hit = Polarity.miss := Eq.trans h1.symm h2
+  cases hbad
+
+def verdictExtractorOfRepresents {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    {E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity}
+    (hE : RepresentsConfrontation S Rows Cols E) :
+    VerdictExtractor S Rows Cols :=
+  fun a ha c hc => ⟨E ⟨a, ha⟩ ⟨c, hc⟩, (hE ⟨a, ha⟩ ⟨c, hc⟩ (E ⟨a, ha⟩ ⟨c, hc⟩)).mp rfl⟩
+
+def decidableHitOfRepresents {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    {E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity}
+    (hE : RepresentsConfrontation S Rows Cols E) :
+    ∀ a, Rows a → ∀ c, Cols c → Decidable (HasHit S a c) :=
+  fun a ha c hc =>
+    match h : E ⟨a, ha⟩ ⟨c, hc⟩ with
+    | .hit  => Decidable.isTrue ((hE ⟨a, ha⟩ ⟨c, hc⟩ .hit).mp h)
+    | .miss => Decidable.isFalse fun hh =>
+        Polarity.noConfusion (Eq.trans ((hE ⟨a, ha⟩ ⟨c, hc⟩ .hit).mpr hh).symm h)
+
+def decidableMissOfRepresents {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    {E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity}
+    (hE : RepresentsConfrontation S Rows Cols E) :
+    ∀ a, Rows a → ∀ c, Cols c → Decidable (HasMiss S a c) :=
+  fun a ha c hc =>
+    match h : E ⟨a, ha⟩ ⟨c, hc⟩ with
+    | .miss => Decidable.isTrue ((hE ⟨a, ha⟩ ⟨c, hc⟩ .miss).mp h)
+    | .hit  => Decidable.isFalse fun hm =>
+        Polarity.noConfusion (Eq.trans ((hE ⟨a, ha⟩ ⟨c, hc⟩ .miss).mpr hm).symm h)
+
+/-- Constructive `Prop`-level characterization (via verdict extraction):
+a faithful total evaluation exists iff verdicts are unique on `(Rows, Cols)`
+and `Nonempty (VerdictExtractor S Rows Cols)` holds. Both sides are `Prop`-valued:
+`Nonempty` asserts inhabitation, not unrestricted extraction from `Prop` into
+`Type`. To obtain a computational evaluation function from an actual extractor
+or witness family, apply `evalOfVerdictExtractor` or `WitnessedPairing.eval`. -/
+theorem exists_eval_iff_unique_and_extractor {S : Confrontation.{u}}
+    (Rows Cols : Port S.Tok → Prop) :
+    (∃ E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity,
+      RepresentsConfrontation S Rows Cols E) ↔
+    (UniqueVerdictOn S Rows Cols ∧ Nonempty (VerdictExtractor S Rows Cols)) := by
+  constructor
+  · rintro ⟨E, hE⟩
+    exact ⟨represents_implies_uniqueVerdictOn hE, ⟨verdictExtractorOfRepresents hE⟩⟩
+  · rintro ⟨hUniq, ⟨ext⟩⟩
+    exact ⟨evalOfVerdictExtractor ext, evalOfVerdictExtractor_represents hUniq ext⟩
+
+/-- Constructive `Prop`-level characterization (via propositional totality +
+decidability): a faithful total evaluation exists iff verdicts are unique and
+total on `(Rows, Cols)` and `HasHit` is decidably inhabited on `(Rows, Cols)`.
+Both sides are `Prop`-valued: `Nonempty` asserts inhabitation, not unrestricted
+extraction from `Prop` into `Type`. To obtain a computational evaluation function
+from a supplied decision procedure, apply `evalOfDecidableHit`. -/
+theorem exists_eval_iff_unique_total_decidableHit {S : Confrontation.{u}}
+    (Rows Cols : Port S.Tok → Prop) :
+    (∃ E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity,
+      RepresentsConfrontation S Rows Cols E) ↔
+    (UniqueVerdictOn S Rows Cols ∧ TotalOn S Rows Cols ∧
+      Nonempty (∀ a, Rows a → ∀ c, Cols c → Decidable (HasHit S a c))) := by
+  constructor
+  · rintro ⟨E, hE⟩
+    exact ⟨represents_implies_uniqueVerdictOn hE,
+           represents_implies_totalOn hE,
+           ⟨decidableHitOfRepresents hE⟩⟩
+  · rintro ⟨hUniq, hTot, ⟨hDec⟩⟩
+    exact ⟨evalOfDecidableHit hTot hDec, evalOfDecidableHit_represents hUniq hTot hDec⟩
+
+/-- Bridge to `SelfPairing` and functional Lawvere: on a square collection `Rows`,
+any faithful total evaluation `E` agrees on the diagonal with every supplied
+`SelfPairing S Rows`. -/
+theorem represents_diag_eq_selfPairing {S : Confrontation.{u}}
+    {Rows : Port S.Tok → Prop}
+    {E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Rows c } → Polarity}
+    (hE : RepresentsConfrontation S Rows Rows E)
+    (P : SelfPairing S Rows) (a : { p : Port S.Tok // Rows p }) :
+    E a a = S.verdict (P.diagTok a.1 a.2) := by
+  have hv : HasVerdict S a.1 a.1 (S.verdict (P.diagTok a.1 a.2)) := by
+    cases h : S.verdict (P.diagTok a.1 a.2) with
+    | hit  => exact ⟨P.diagTok a.1 a.2, h, P.adm_eq a.1 a.2, P.dem_eq a.1 a.2⟩
+    | miss => exact ⟨P.diagTok a.1 a.2, h, P.adm_eq a.1 a.2, P.dem_eq a.1 a.2⟩
+  exact (hE a a (S.verdict (P.diagTok a.1 a.2))).mpr hv
+
+/-- When a square confrontation admits a faithful total evaluation `E`,
+the functional Lawvere theorem (`functionalDiagonalFixedPoint` with `Polarity.flip`)
+rules out any row representing `diagSpec P`. -/
+theorem represents_no_diagSpec_row {S : Confrontation.{u}}
+    {Rows : Port S.Tok → Prop}
+    {E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Rows c } → Polarity}
+    (hE : RepresentsConfrontation S Rows Rows E)
+    (P : SelfPairing S Rows) :
+    ¬ ∃ a : { p : Port S.Tok // Rows p },
+        ∀ c : { p : Port S.Tok // Rows p }, E a c = diagSpec P c.1 c.2 := by
+  rintro ⟨a, ha⟩
+  have hrep : ∃ a : { p : Port S.Tok // Rows p },
+      ∀ c : { p : Port S.Tok // Rows p }, E a c = Polarity.flip (E c c) := by
+    refine ⟨a, fun c => ?_⟩
+    rw [ha c, represents_diag_eq_selfPairing hE P c]
+    rfl
+  obtain ⟨p, hp⟩ := functionalDiagonalFixedPoint E Polarity.flip hrep
+  exact Polarity.flip_fpf p hp
+
+/-- Minimal counterexample reusing `singleWitness`: coherence alone does not
+establish totality or admit a total functional evaluation. -/
+theorem singleWitness_coherent : Coherent singleWitness :=
+  fun _ _ _ _ => rfl
+
+theorem singleWitness_no_miss (a c : Port Unit) : ¬ HasMiss singleWitness a c := by
+  rintro ⟨t, hv, _, _⟩
+  cases hv
+
+theorem singleWitness_coherent_not_total :
+    Coherent singleWitness ∧
+    ¬ TotalOn singleWitness (fun _ => True) (fun _ => True) ∧
+    ¬ ∃ E : { _a : Port Unit // True } → { _c : Port Unit // True } → Polarity,
+        RepresentsConfrontation singleWitness (fun _ => True) (fun _ => True) E := by
+  have hNotTot : ¬ TotalOn singleWitness (fun _ => True) (fun _ => True) := by
+    intro hTot
+    cases hTot ⟨(), .dem⟩ trivial ⟨(), .adm⟩ trivial with
+    | inl hh => exact single_oriented_witness_consistent.2.2 hh
+    | inr hm => exact singleWitness_no_miss ⟨(), .dem⟩ ⟨(), .adm⟩ hm
+  refine ⟨singleWitness_coherent, hNotTot, ?_⟩
+  rintro ⟨E, hE⟩
+  exact hNotTot (represents_implies_totalOn hE)
+
+section ClassicalConfrontationBridge
+
+/-! 5. Classical existence of an evaluation function.
+
+The results below use Lean's classical excluded middle (`Classical.propDecidable`).
+Unlike `witnessedPairing_represents`, `evalOfVerdictExtractor_represents`, and
+`evalOfDecidableHit_represents`, they establish nonconstructive existence of `E`
+from `UniqueVerdictOn` (or `Coherent`) and `TotalOn` alone, without computational
+extraction or constructive decidability. -/
+
+theorem classical_exists_eval_of_unique_total {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (hUniq : UniqueVerdictOn S Rows Cols)
+    (hTot : TotalOn S Rows Cols) :
+    ∃ E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity,
+      RepresentsConfrontation S Rows Cols E :=
+  ⟨evalOfDecidableHit hTot (fun a _ c _ => Classical.propDecidable (HasHit S a c)),
+   evalOfDecidableHit_represents hUniq hTot (fun a _ c _ => Classical.propDecidable (HasHit S a c))⟩
+
+theorem classical_exists_eval_of_coherent_total {S : Confrontation.{u}}
+    {Rows Cols : Port S.Tok → Prop}
+    (hCoh : Coherent S)
+    (hTot : TotalOn S Rows Cols) :
+    ∃ E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity,
+      RepresentsConfrontation S Rows Cols E :=
+  classical_exists_eval_of_unique_total (coherent_implies_uniqueVerdictOn hCoh) hTot
+
+theorem classical_exists_eval_iff_unique_total {S : Confrontation.{u}}
+    (Rows Cols : Port S.Tok → Prop) :
+    (∃ E : { a : Port S.Tok // Rows a } → { c : Port S.Tok // Cols c } → Polarity,
+      RepresentsConfrontation S Rows Cols E) ↔
+    (UniqueVerdictOn S Rows Cols ∧ TotalOn S Rows Cols) :=
+  ⟨fun ⟨_, hE⟩ => ⟨represents_implies_uniqueVerdictOn hE, represents_implies_totalOn hE⟩,
+   fun ⟨hUniq, hTot⟩ => classical_exists_eval_of_unique_total hUniq hTot⟩
+
+end ClassicalConfrontationBridge
+
 /-! ## Kernels and realized images -/
 
 /-! ### Kernel and image of a total function -/
@@ -968,8 +1382,9 @@ theorem projectionObstruction_iff_ker_split {X R Z : Type} (π : X → R) (q : X
 
 /-! ### Equivalence of report values -/
 
-/-- Paying for a total report `π : X → R` upgrades bare non-apartness into a genuine
-    equivalence relation (`ReportEq`), unlike bare `¬ HasHit` in `g3_not_transitive`. -/
+/-- Paying for a total report `π : X → R` yields a genuine equivalence relation
+    (`ReportEq`), unlike the witnessed exclusive misses (`HasMiss ∧ ¬ HasHit`)
+    in `g3_not_transitive`, which are not transitive. -/
 abbrev ReportEq {X R : Type} (π : X → R) (x y : X) : Prop := Ker π x y
 
 theorem reportEq_refl  {X R : Type} (π : X → R) (x : X) : ReportEq π x x := rfl
@@ -1019,11 +1434,31 @@ theorem reportEq_trans {X R : Type} (π : X → R) {x y z : X}
 #print axioms scope_not_decodable
 #print axioms bipartite_full_cover_without_diagonal_reuse
 #print axioms diagonal_not_represented
+#print axioms functionalDiagonalFixedPoint
+#print axioms functionalLawvere_fixedPoint
 #print axioms missing_image_without_projection_obstruction
 #print axioms projection_obstruction_without_missing_image
 #print axioms missing_image_collision_induces_projection_obstruction
 #print axioms bridge_decidable_rep_iff
 #print axioms constant_report_induces_projection_obstruction
+#print axioms coherent_implies_uniqueVerdictOn
+#print axioms uniqueVerdictOn_eq
+#print axioms represents_unique_pointwise
+#print axioms evalOfVerdictExtractor_represents
+#print axioms witnessedPairing_represents
+#print axioms evalOfDecidableHit_represents
+#print axioms represents_implies_totalOn
+#print axioms represents_implies_uniqueVerdictOn
+#print axioms exists_eval_iff_unique_and_extractor
+#print axioms exists_eval_iff_unique_total_decidableHit
+#print axioms represents_diag_eq_selfPairing
+#print axioms represents_no_diagSpec_row
+#print axioms singleWitness_coherent
+#print axioms singleWitness_no_miss
+#print axioms singleWitness_coherent_not_total
+#print axioms classical_exists_eval_of_unique_total
+#print axioms classical_exists_eval_of_coherent_total
+#print axioms classical_exists_eval_iff_unique_total
 #print axioms ker_iff_incidence_profile_eq
 #print axioms not_im_iff_empty_fiber
 #print axioms projectionObstruction_iff_ker_split

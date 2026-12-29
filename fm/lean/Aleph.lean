@@ -1,3 +1,4 @@
+import Aleph.«0.0.0.0.0.MinusOne»
 import Aleph.«0.0.0.0.1.Mark»
 import Aleph.«0.4.4.0.2.AuthIncompleteness»
 import Aleph.«0.0.0.0.2.Relation»
@@ -6,6 +7,9 @@ import Aleph.«0.0.0.0.4.FiberObstruction»
 import Aleph.«0.0.0.0.6.CriterionRetention»
 import Aleph.«0.0.0.0.5.Refinement»
 import Aleph.«0.0.0.0.5.TeachingInterface»
+import Aleph.«0.0.0.0.7.ClassicalCriterionInfimum»
+import Aleph.«0.0.0.0.8.MagmoidalLawvere»
+import Aleph.«0.0.0.0.9.DiscreteDescent»
 import Aleph.«0.0.1.0.0.PointedRelations»
 import Aleph.«0.0.1.1.0.BooleanDifference»
 import Aleph.«0.0.1.2.0.Apartness»

@@ -18,11 +18,11 @@ rung_by_second_component:
   '8': R7
   '9': R7
 counts:
-  address_files: 817
-  address_nodes: 801
+  address_files: 818
+  address_nodes: 802
   shared_addresses: 16
   non_address_lean_modules: 2646
-  total_files: 3478
+  total_files: 3479
   sciences_annex_lean_files: 164
   sciences_external_lean_files: 0
 tree:
@@ -90,6 +90,12 @@ tree:
                     files:
                       - stem: MagmoidalLawvere
                         file: fm/lean/Aleph/0.0.0.0.8.MagmoidalLawvere.lean
+                  '9':
+                    address: '0.0.0.0.9'
+                    rung: R0
+                    files:
+                      - stem: DiscreteDescent
+                        file: fm/lean/Aleph/0.0.0.0.9.DiscreteDescent.lean
           '1':
             children:
               '0':
@@ -8519,6 +8525,7 @@ file_inventory:
   - fm/lean/Aleph/0.0.0.0.6.CriterionRetention.lean
   - fm/lean/Aleph/0.0.0.0.7.ClassicalCriterionInfimum.lean
   - fm/lean/Aleph/0.0.0.0.8.MagmoidalLawvere.lean
+  - fm/lean/Aleph/0.0.0.0.9.DiscreteDescent.lean
   - fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean
   - fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean
   - fm/lean/Aleph/0.0.1.2.0.Apartness.lean

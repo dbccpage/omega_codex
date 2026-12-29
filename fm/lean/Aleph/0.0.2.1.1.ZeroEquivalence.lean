@@ -731,6 +731,65 @@ theorem descend_unique (O : Kernel X R) (f : X → Y)
 
 end ObsDescent
 
+namespace Aleph.ZeroEquivalence
+
+universe u1 v1 w1 z1
+
+/-- Exact match between `Aleph.Obstruction.ReportKernel` and `zeroSetoid (kernelObs view)`. -/
+theorem realizedReportFiber_eq_residualQuotient {X : Type u1} {R : Type v1}
+    (view : X → R) :
+    Aleph.Obstruction.ReportKernel view = zeroSetoid (kernelObs view) :=
+  rfl
+
+/-- Quotient universal equivalence (coequalizer bijection): maps out of
+`ResidualQuotient K` correspond bijectively to `zeroSetoid K`-congruent maps out of `α`. -/
+structure QuotientUniversalEquiv {α : Type u1} {β : Type v1} (K : Kernel.{u1, v1} α β) (Y : Type w1) where
+  toCongruent : (ResidualQuotient K → Y) → { f : α → Y // UnaryCongruent (zeroSetoid K) f }
+  toDescended : { f : α → Y // UnaryCongruent (zeroSetoid K) f } → (ResidualQuotient K → Y)
+  left_inv : ∀ F, toDescended (toCongruent F) = F
+  right_inv : ∀ f, toCongruent (toDescended f) = f
+
+def quotient_universal_equiv {α : Type u1} {β : Type v1} (K : Kernel.{u1, v1} α β) (Y : Type w1) :
+    QuotientUniversalEquiv K Y where
+  toCongruent F := ⟨fun x => F (classOf K x),
+    fun _ _ h => congrArg F (Quotient.sound h)⟩
+  toDescended f := unaryFactor (zeroSetoid K) f.1 f.2
+  left_inv F := (unaryFactor_unique (zeroSetoid K) (fun x => F (classOf K x)) _ F (fun _ => rfl)).symm
+  right_inv f := Subtype.ext rfl
+
+/-- Contravariant functoriality of `relabel` (identity law). -/
+theorem relabel_id {α : Type u1} {β : Type v1} (K : Kernel.{u1, v1} α β) : relabel K id = K := by
+  cases K; rfl
+
+/-- Contravariant functoriality of `relabel` (composition law). -/
+theorem relabel_comp {α : Type u1} {β : Type v1} {γ : Type w1} {η : Type z1}
+    (K : Kernel.{u1, v1} α β) (f : γ → α) (g : η → γ) :
+    relabel (relabel K f) g = relabel K (f ∘ g) :=
+  rfl
+
+/-- Functoriality of `relabelQuotientMap` (identity law). -/
+theorem relabelQuotientMap_id {α : Type u1} {β : Type v1} (K : Kernel.{u1, v1} α β)
+    (q : ResidualQuotient K) :
+    relabelQuotientMap K id q = q :=
+  Quotient.inductionOn q fun _ => rfl
+
+/-- Functoriality of `relabelQuotientMap` (composition law). -/
+theorem relabelQuotientMap_comp {α : Type u1} {β : Type v1} {γ : Type w1} {η : Type z1}
+    (K : Kernel.{u1, v1} α β)
+    (f : γ → α) (g : η → γ) (q : ResidualQuotient (relabel K (f ∘ g))) :
+    relabelQuotientMap K (f ∘ g) q =
+      relabelQuotientMap K f (relabelQuotientMap (relabel K f) g q) :=
+  Quotient.inductionOn q fun _ => rfl
+
+#print axioms realizedReportFiber_eq_residualQuotient
+#print axioms quotient_universal_equiv
+#print axioms relabel_id
+#print axioms relabel_comp
+#print axioms relabelQuotientMap_id
+#print axioms relabelQuotientMap_comp
+
+end Aleph.ZeroEquivalence
+
 /-! ## Public theorem axiom census -/
 
 #print axioms Aleph.ZeroEquivalence.kernel_zeroRel

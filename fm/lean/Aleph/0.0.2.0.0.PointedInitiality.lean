@@ -335,9 +335,55 @@ def witnessed (P : PtdRel) (h : Irrefl P.r) : Aleph.Relation.Witnessed P.X :=
 theorem witnessed_endpoints (P : PtdRel) (h : Irrefl P.r) : P.a ≠ P.b :=
   Aleph.Relation.witnessed_endpoints_ne (witnessed P h)
 
+/-- Right identity law for `PtdRel` morphisms. -/
+theorem comp_idH {P Q : PtdRel} (f : Hom P Q) : comp f (idH P) = f := by
+  cases f; rfl
+
+/-- Left identity law for `PtdRel` morphisms. -/
+theorem idH_comp {P Q : PtdRel} (f : Hom P Q) : comp (idH Q) f = f := by
+  cases f; rfl
+
+/-- Associativity of `PtdRel` morphism composition. -/
+theorem comp_assoc {P Q R S : PtdRel} (h : Hom R S) (g : Hom Q R) (f : Hom P Q) :
+    comp (comp h g) f = comp h (comp g f) := by
+  cases h; cases g; cases f; rfl
+
+/-- Isomorphism in `PtdRel`. -/
+structure Iso (P Q : PtdRel) where
+  to : Hom P Q
+  inv : Hom Q P
+  left_inv : comp inv to = idH P
+  right_inv : comp to inv = idH Q
+
+/-- Any two initial objects in `PtdRel` are uniquely isomorphic. -/
+theorem initials_unique_iso {P Q : PtdRel} (hP : Initial P) (hQ : Initial Q) :
+    ∃ iso : Iso P Q, ∀ iso' : Iso P Q, iso'.to = iso.to ∧ iso'.inv = iso.inv := by
+  obtain ⟨f, hf⟩ := hP Q
+  obtain ⟨g, hg⟩ := hQ P
+  refine ⟨⟨f, g, initial_unique_endo hP (comp g f), initial_unique_endo hQ (comp f g)⟩,
+    fun iso' => ⟨hf iso'.to, hg iso'.inv⟩⟩
+
+/-- Terminality in `PtdRel`: a unique morphism from every object. -/
+def Terminal (T : PtdRel) : Prop :=
+  ∀ P : PtdRel, ∃ h : Hom P T, ∀ h' : Hom P T, h' = h
+
+/-- The reflexive one-point object `loop` is terminal in `PtdRel`. -/
+theorem loop_terminal : Terminal loop := by
+  intro P
+  refine ⟨⟨fun _ => (), rfl, rfl, fun _ _ _ => trivial⟩, fun h' => ?_⟩
+  apply hom_ext
+  funext x
+  cases h'.f x
+  rfl
+
 #print axioms initial_unique
 #print axioms initial_unique_endo
 #print axioms initial_of_iso
+#print axioms comp_idH
+#print axioms idH_comp
+#print axioms comp_assoc
+#print axioms initials_unique_iso
+#print axioms loop_terminal
 #print axioms d2_unique_endo
 #print axioms d2_map_not_injective_into_loop
 #print axioms s2_not_initial

@@ -219,6 +219,87 @@ theorem no_attainable_common_lower_bound {R : Type v} {I : Type w}
   rintro ⟨Q, ⟨result, hterms, hQ⟩, hlower⟩
   exact h ⟨result, hterms, refines_infCriterion hlower result hQ⟩
 
+/-- Pullback (inverse image) of a relation along a map. -/
+def Pull {α : Type u} {β : Type v} (s : On β) (f : α → β) : On α :=
+  fun a b => s (f a) (f b)
+
+/-- Direct-image / pullback Galois connection (adjunction): `Push r f ≤ s ↔ r ≤ Pull s f`. -/
+theorem push_le_iff_le_pull {α : Type u} {β : Type v}
+    (r : On α) (s : On β) (f : α → β) :
+    (∀ x y, Push r f x y → s x y) ↔ (∀ a b, r a b → Pull s f a b) := by
+  constructor
+  · intro h a b hab
+    exact h (f a) (f b) ⟨a, b, hab, rfl, rfl⟩
+  · rintro h x y ⟨a, b, hab, rfl, rfl⟩
+    exact h a b hab
+
+theorem preserves_iff_push_le {α : Type u} {β : Type v}
+    (r : On α) (s : On β) (f : α → β) :
+    Preserves r s f ↔ ∀ x y, Push r f x y → s x y :=
+  (push_le_iff_le_pull r s f).symm
+
+theorem preserves_iff_le_pull {α : Type u} {β : Type v}
+    (r : On α) (s : On β) (f : α → β) :
+    Preserves r s f ↔ ∀ a b, r a b → Pull s f a b :=
+  Iff.rfl
+
+theorem reflects_iff_pull_le {α : Type u} {β : Type v}
+    (r : On α) (s : On β) (f : α → β) :
+    Reflects r s f ↔ ∀ a b, Pull s f a b → r a b :=
+  Iff.rfl
+
+/-- Unit of the `Push ⊣ Pull` Galois connection: `r ≤ Pull (Push r f) f`. -/
+theorem le_pull_push {α : Type u} {β : Type v}
+    (r : On α) (f : α → β) (a b : α) (hab : r a b) :
+    Pull (Push r f) f a b :=
+  ⟨a, b, hab, rfl, rfl⟩
+
+/-- Counit of the `Push ⊣ Pull` Galois connection: `Push (Pull s f) f ≤ s`. -/
+theorem push_pull_le {α : Type u} {β : Type v}
+    (s : On β) (f : α → β) (x y : β) (h : Push (Pull s f) f x y) :
+    s x y := by
+  rcases h with ⟨a, b, hab, rfl, rfl⟩
+  exact hab
+
+/-- A labeling `q : X → L` exactly represents `r` when relation membership is label equality. -/
+def ExactLabel {X : Type u} {L : Type v} (r : On X) (q : X → L) : Prop :=
+  ∀ x y, q x = q y ↔ r x y
+
+theorem exactLabel_iff_pull_eq {X : Type u} {L : Type v} (r : On X) (q : X → L) :
+    ExactLabel r q ↔ ∀ x y, Pull Eq q x y ↔ r x y :=
+  Iff.rfl
+
+theorem exactLabel_implies_equivalence {X : Type u} {L : Type v}
+    (r : On X) (q : X → L) (h : ExactLabel r q) : Equivalence r where
+  refl x := (h x x).mp rfl
+  symm hxy := (h _ _).mp ((h _ _).mpr hxy).symm
+  trans hxy hyz := (h _ _).mp (((h _ _).mpr hxy).trans ((h _ _).mpr hyz))
+
+/-- Bottom criterion (empty predicate) in the refinement lattice. -/
+def botCriterion {R : Type v} : R → Prop := fun _ => False
+
+/-- Top criterion (universal predicate) in the refinement lattice. -/
+def topCriterion {R : Type v} : R → Prop := fun _ => True
+
+theorem botCriterion_refines {R : Type v} (P : R → Prop) :
+    CriterionRefines id botCriterion P :=
+  fun _ h => False.elim h
+
+theorem refines_topCriterion {R : Type v} (P : R → Prop) :
+    CriterionRefines id P topCriterion :=
+  fun _ _ => trivial
+
+#print axioms push_le_iff_le_pull
+#print axioms preserves_iff_push_le
+#print axioms preserves_iff_le_pull
+#print axioms reflects_iff_pull_le
+#print axioms le_pull_push
+#print axioms push_pull_le
+#print axioms exactLabel_iff_pull_eq
+#print axioms exactLabel_implies_equivalence
+#print axioms botCriterion_refines
+#print axioms refines_topCriterion
+
 /-- Mark comparison. Both arguments are discarded. The result is the token. -/
 def markComparison (_ _ : Aleph.Mark.Presentation) : Aleph.Mark.Presentation :=
   Aleph.Mark.token
