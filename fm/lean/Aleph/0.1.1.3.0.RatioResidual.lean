@@ -78,10 +78,13 @@ theorem same_symm {p q : Ratio} (h : same p q) : same q p := Eq.symm h
 theorem den_ne_zero (p : Ratio) : p.den ≠ 0 := by
   exact Nat.ne_of_gt p.den_pos
 
+private theorem den_cast_ne_zero (p : Ratio) : (p.den : Int) ≠ 0 :=
+  fun h => den_ne_zero p (Int.ofNat_inj.mp h)
+
 /-- Cross multiplication is transitive because the common denominator is nonzero. -/
 theorem same_trans {p q r : Ratio} (hpq : same p q) (hqr : same q r) : same p r := by
   unfold same at *
-  apply Int.eq_of_mul_eq_mul_right (Int.natCast_ne_zero.mpr (den_ne_zero q))
+  apply Int.eq_of_mul_eq_mul_right (den_cast_ne_zero q)
   calc
     (p.num * (r.den : Int)) * (q.den : Int) =
         (p.num * (q.den : Int)) * (r.den : Int) := by
@@ -141,6 +144,7 @@ theorem mulRat_comm (x y : Rational) : mulRat x y = mulRat y x := by
   refine Quotient.inductionOn₂ x y ?_
   intro p q
   apply Quotient.sound (s := ratioSetoid)
+  change same (p.mul q) (q.mul p)
   simp only [same, Ratio.mul, Int.natCast_mul]
   ac_rfl
 
@@ -171,8 +175,7 @@ theorem mulRat_cancel {z : Rational} (nonzero : z ≠ embedRatioInt 0) :
   simp only [same, Ratio.mul, Int.natCast_mul] at cross
   apply Quotient.sound (s := ratioSetoid)
   change p.num * (q.den : Int) = q.num * (p.den : Int)
-  apply Int.eq_of_mul_eq_mul_left (Int.mul_ne_zero num_ne_zero
-    (Int.natCast_ne_zero.mpr (den_ne_zero r)))
+  apply Int.eq_of_mul_eq_mul_left (Int.mul_ne_zero num_ne_zero (den_cast_ne_zero r))
   calc
     (r.num * (r.den : Int)) * (p.num * (q.den : Int)) = _ := by
       calc
