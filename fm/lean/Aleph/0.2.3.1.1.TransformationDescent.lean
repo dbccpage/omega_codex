@@ -1,6 +1,4 @@
 import Aleph.«0.0.0.0.4.FiberObstruction»
-import Aleph.«0.2.4.9.0.InstitutionRecovery»
-import Aleph.«1.1.0.0.198.FiniteDistinction»
 
 /-!
 # Aleph.Discovery.TransformationDescent
@@ -11,18 +9,16 @@ AuthorityEffect: None.
 
 Common transformation-descent interface unifying observational adequacy
 (Campaign 1) and partition-word append congruences (Campaign 2).
-
-Given a presentation `p : X → R` and a transformation family `Tfam : (X → X) → Prop`:
-- `Descends p t` means `∃ tbar : R → R, ∀ x, tbar (p x) = p (t x)`.
-- `Adequate p t` means `∀ x y, p x = p y → p (t x) = p (t y)`.
-- `BehavioralEquiv p Tfam a b` means `∀ t, Tfam t → p (t a) = p (t b)`.
-
-Terms: carrier `X`, presentation `p : X → R`, and transformation family `Tfam` are supplied.
+Uses `Aleph.Obstruction.{FiberConstant, RealizedReportFiber, Image, compress, Recoverable}`
+directly (no forward `0.2.4.9.0` or upward `1.1.0.0.198` imports; `word_behavior_iff`
+moved to `1.1.0.0.198.FiniteDistinction`).
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Discovery.TransformationDescent
 
-open InstitutionalReasoning
+open Aleph.Obstruction
 abbrev O := @Aleph.Obstruction.O
 abbrev Descends {X R : Type} (p : X → R) (t : X → X) :=
   Aleph.Obstruction.Factors p (p ∘ t)
@@ -151,12 +147,7 @@ theorem wordContext_comp {f g} (hf : WordContextFamily f) (hg : WordContextFamil
   obtain ⟨a,b,rfl⟩ := hg
   exact ⟨l ++ a, b ++ r, by funext w; simp [List.append_assoc]⟩
 
-/-- Finite words of admitted updates realize the existing Wd2 behavioral kernel. -/
-theorem word_behavior_iff {X A R : Type} (p : X → R) (u : X → A → X) (x y : X) :
-    BehavioralEquiv p (fun f => ∃ w, f = fun z => Wd2.polyRunWord u z w) x y ↔
-      Wd2.RInfinity p u x y := by
-  rw [Wd2.rInfinity_iff_word_kernel]
-  exact ⟨fun h w => h _ ⟨w, rfl⟩, fun h _ ⟨w, e⟩ => e ▸ h w⟩
+/-- Finite words of admitted updates realize the Wd2 behavioral kernel (relocated to `1.1.0.0.198.FiniteDistinction`). -/
 
 theorem projected_commutes {X R : Type} (p : X → R) (i : R → X)
     (sectionEq : ∀ r, p (i r) = r) (t : X → X) (h : Adequate p t) (x : X) :
@@ -250,7 +241,24 @@ theorem nonmonotone_fixed_point_counterexample :
 #print axioms profile_recoverable_from_adequate
 #print axioms quotientStep_unique
 #print axioms adequate_iff_quotient
-#print axioms word_behavior_iff
 #print axioms projected_comp
 #print axioms representative_counterexample
 end Aleph.Discovery.TransformationDescent
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Discovery.TransformationDescent.adequate_iff_fiberConstant
+#print axioms Aleph.Discovery.TransformationDescent.behavioralEquiv_refines_base
+#print axioms Aleph.Discovery.TransformationDescent.descends_implies_adequate
+#print axioms Aleph.Discovery.TransformationDescent.iterFamily_comp
+#print axioms Aleph.Discovery.TransformationDescent.iterFamily_has_id
+#print axioms Aleph.Discovery.TransformationDescent.iter_add
+#print axioms Aleph.Discovery.TransformationDescent.nonmonotone_fixed_point_counterexample
+#print axioms Aleph.Discovery.TransformationDescent.obstruction_blocks_descent
+#print axioms Aleph.Discovery.TransformationDescent.profile_adequate
+#print axioms Aleph.Discovery.TransformationDescent.profile_eq_iff
+#print axioms Aleph.Discovery.TransformationDescent.profile_recovers_base
+#print axioms Aleph.Discovery.TransformationDescent.projected_commutes
+#print axioms Aleph.Discovery.TransformationDescent.successor_has_no_stable_stage
+#print axioms Aleph.Discovery.TransformationDescent.wordContext_comp
+#print axioms Aleph.Discovery.TransformationDescent.wordContext_id

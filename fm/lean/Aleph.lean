@@ -45,7 +45,6 @@ import Aleph.«0.2.1.0.0.Collision»
 import Aleph.«0.2.1.1.0.FiniteDecoder»
 import Aleph.«0.2.1.2.0.FeatureReports»
 import Aleph.«0.2.1.3.0.FiniteReportWidth»
-import Aleph.«0.2.1.3.1.FiberWidth»
 import Aleph.«0.2.1.3.2.ImageFactorBridge»
 import Aleph.«0.2.2.0.0.ObserverResolution»
 import Aleph.«0.2.2.0.1.FiniteReportNormalForm»
@@ -58,8 +57,9 @@ import Aleph.«0.2.3.1.4.SixPredicates»
 import Aleph.«0.2.3.1.5.FutureFaithfulCompression»
 import Aleph.«0.2.3.1.6.Diagnostics»
 import Aleph.«0.2.3.1.7.ObserverRelativeNonidentifiability»
-import Aleph.«0.2.3.1.8.FiberDescentClassifier»
-import Aleph.«0.2.3.1.9.IndependentComparison»
+import Aleph.«0.2.3.1.9.FiberWidth»
+import Aleph.«0.2.3.1.10.FiberDescentClassifier»
+import Aleph.«0.8.6.2.0.IndependentComparison»
 import Aleph.«0.2.3.2.0.InstrumentReports»
 import Aleph.«0.2.3.3.0.RestrictionTransport»
 import Aleph.«0.3.0.0.0.SeparatingLessons»

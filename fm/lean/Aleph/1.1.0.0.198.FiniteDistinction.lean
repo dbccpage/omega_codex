@@ -1,3 +1,5 @@
+import Aleph.«0.2.3.1.1.TransformationDescent»
+
 /-!
 Absorbed from `fm/lean/Archive/FiniteDistinction.lean`.
 Declarations keep their statements. The archive module re-exports this one.
@@ -835,6 +837,17 @@ theorem minimal_deterministic_quotient_factorization {S A Y : Type}
       (Quotient.mk (rInfinitySetoid observe update) y)).mp hxy w
     rw [minimal_runWord, minimal_runWord] at hw
     exact hw
+
+/-- Finite words of admitted updates realize the existing Wd2 behavioral kernel
+(relocated from `0.2.3.1.1.TransformationDescent` to eliminate upward-rung import). -/
+theorem word_behavior_iff {X A R : Type} (p : X → R) (u : X → A → X) (x y : X) :
+    Aleph.Discovery.TransformationDescent.BehavioralEquiv p
+      (fun f => ∃ w, f = fun z => polyRunWord u z w) x y ↔
+      RInfinity p u x y := by
+  rw [rInfinity_iff_word_kernel]
+  exact ⟨fun h w => h _ ⟨w, rfl⟩, fun h _ ⟨w, e⟩ => e ▸ h w⟩
+
+#print axioms word_behavior_iff
 
 end Wd2
 
