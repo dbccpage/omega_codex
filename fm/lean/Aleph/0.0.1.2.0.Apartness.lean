@@ -21,14 +21,16 @@ set_option autoImplicit false
 
 namespace Aleph.Apartness
 
-universe u
+universe u v
 
 structure IsApart {X : Type u} (r : X → X → Prop) : Prop where
   irrefl : ∀ x, ¬ r x x
   symm : ∀ x y, r x y → r y x
   cotrans : ∀ x y, r x y → ∀ z, r x z ∨ r z y
 
-theorem bool_ne_isApart : IsApart (fun x y : Bool => x ≠ y) where
+/-- Inequality on any type with decidable equality is a positive apartness. -/
+theorem decidableEq_ne_isApart {X : Type u} [DecidableEq X] :
+    IsApart (fun x y : X => x ≠ y) where
   irrefl := fun _ h => h rfl
   symm := fun _ _ h => Ne.symm h
   cotrans := fun x y hxy z => by
@@ -38,6 +40,33 @@ theorem bool_ne_isApart : IsApart (fun x y : Bool => x ≠ y) where
       exact hxy (hxz.trans hzy)
     · left
       exact hxz
+
+theorem bool_ne_isApart : IsApart (fun x y : Bool => x ≠ y) :=
+  decidableEq_ne_isApart
+
+/-- Bishop–Heyting tightness: negated apartness implies equality. -/
+def IsTight {X : Type u} (r : X → X → Prop) : Prop :=
+  ∀ x y, ¬ r x y → x = y
+
+/-- Inequality on any decidable-equality type is tight (constructively). -/
+theorem decidableEq_ne_tight {X : Type u} [DecidableEq X] :
+    IsTight (fun x y : X => x ≠ y) := by
+  intro x y hne
+  by_cases h : x = y
+  · exact h
+  · exact False.elim (hne h)
+
+/-- Pullback of an apartness along a map `f : X → Y`. -/
+def IsApart.pullback {X : Type u} {Y : Type v} {r : Y → Y → Prop}
+    (hr : IsApart r) (f : X → Y) : IsApart (fun x y => r (f x) (f y)) where
+  irrefl x := hr.irrefl (f x)
+  symm x y h := hr.symm (f x) (f y) h
+  cotrans x y h z := hr.cotrans (f x) (f y) h (f z)
+
+/-- Strong extensionality: `f` reflects apartness back to the source. -/
+def StronglyExtensional {X : Type u} {Y : Type v}
+    (rx : X → X → Prop) (ry : Y → Y → Prop) (f : X → Y) : Prop :=
+  ∀ x₁ x₂, ry (f x₁) (f x₂) → rx x₁ x₂
 
 /-- Under positive apartness, non-apartness is an equivalence relation.
 Transitivity spends cotransitivity. -/
@@ -155,13 +184,38 @@ theorem bystander_unresolved :
   · decide
   · decide
 
+/-- Indistinguishability for the pulled-back inequality apartness equals the kernel of `f`. -/
+theorem pullback_ne_indist_iff_eq {X : Type u} {Y : Type v} [DecidableEq Y]
+    (f : X → Y) (x y : X) :
+    Indist (fun a b => f a ≠ f b) x y ↔ f x = f y := by
+  constructor
+  · exact decidableEq_ne_tight (f x) (f y)
+  · intro heq hne
+    exact hne heq
+
+/-- Strong extensionality contrapositively preserves indistinguishability. -/
+theorem stronglyExtensional_preserves_indist {X : Type u} {Y : Type v}
+    {rx : X → X → Prop} {ry : Y → Y → Prop} {f : X → Y}
+    (hse : StronglyExtensional rx ry f) {x₁ x₂ : X} (h : Indist rx x₁ x₂) :
+    Indist ry (f x₁) (f x₂) :=
+  fun hry => h (hse x₁ x₂ hry)
+
 end Aleph.Apartness
 
 /-! ## Public theorem axiom census -/
 
+#print axioms Aleph.Apartness.IsApart.not_apart_equivalence
 #print axioms Aleph.Apartness.bool_false_apart_true
 #print axioms Aleph.Apartness.bool_ne_isApart
 #print axioms Aleph.Apartness.bystander_unresolved
+#print axioms Aleph.Apartness.decidableEq_ne_isApart
+#print axioms Aleph.Apartness.decidableEq_ne_tight
+#print axioms Aleph.Apartness.IsApart.pullback
+#print axioms Aleph.Apartness.pullback_ne_indist_iff_eq
+#print axioms Aleph.Apartness.stronglyExtensional_preserves_indist
+#print axioms Aleph.Apartness.triEdge3_irrefl
+#print axioms Aleph.Apartness.triEdge3_not_isApart
+#print axioms Aleph.Apartness.triEdge3_symm
 #print axioms Aleph.Apartness.edge3Sym_irrefl
 #print axioms Aleph.Apartness.edge3Sym_not_cotrans
 #print axioms Aleph.Apartness.edge3Sym_symm
