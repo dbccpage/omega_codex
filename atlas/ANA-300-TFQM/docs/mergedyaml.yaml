@@ -1,4 +1,4 @@
-schema_version: omega.contract.v1
+﻿schema_version: omega.contract.v1
 contract_id: urn:omega:math:finite_qm:v1.0.0
 title: FiniteQMContractV1
 kind: math_contract
@@ -257,3 +257,5 @@ nomos_debate_NOT_CANONICAL:
       rust_binding module and listed symbols are realized under omega_q::finite_qm_types.
       Shape-only schema shell — not full QM derivation.
     delta: MATCH_SHAPE_ONLY
+
+
