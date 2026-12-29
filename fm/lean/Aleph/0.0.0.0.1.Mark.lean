@@ -138,6 +138,107 @@ def yonedaReaderEquivSlot (S : Type) : YonedaReaderEquivSlot S :=
 #print axioms reader_roundtrip
 #print axioms yonedaReaderEquivSlot
 
+/-! ## General covariant Yoneda lemma (small `Type 0` endofunctors) and full faithfulness
+
+`yonedaReaderEquivSlot` above is the `F = Id` specialization of the covariant
+Yoneda bijection `Nat(Hom(S, -), F) ≃ F(S)`. Setting `F = Hom(T, -)` yields
+the contravariant full-and-faithful bijection `Nat(Hom(S, -), Hom(T, -)) ≃ (T → S)`.
+-/
+
+/-- An endofunctor on `Type` (level 0), stated with `Init` only. -/
+structure EndoFunctor where
+  obj : Type → Type
+  map : {X Y : Type} → (X → Y) → obj X → obj Y
+  map_id : ∀ {X : Type} (x : obj X), map id x = x
+  map_comp : ∀ {X Y Z : Type} (g : Y → Z) (f : X → Y) (x : obj X),
+    map (g ∘ f) x = map g (map f x)
+
+/-- The identity endofunctor `Id : Type → Type`. -/
+def idFunctor : EndoFunctor where
+  obj X := X
+  map f x := f x
+  map_id _ := rfl
+  map_comp _ _ _ := rfl
+
+/-- The covariant hom-functor `Hom(T, -) : Type → Type`. -/
+def homFunctor (T : Type) : EndoFunctor where
+  obj X := T → X
+  map f g := f ∘ g
+  map_id _ := rfl
+  map_comp _ _ _ := rfl
+
+/-- A natural transformation `Hom(S, -) ⇒ F`. -/
+structure YonedaNat (S : Type) (F : EndoFunctor) where
+  app : (X : Type) → (S → X) → F.obj X
+  naturality : ∀ {X Y : Type} (f : X → Y) (a : S → X),
+    app Y (f ∘ a) = F.map f (app X a)
+
+/-- Forward Yoneda map: evaluate at `id : S → S`. -/
+def yonedaToElem {S : Type} {F : EndoFunctor} (η : YonedaNat S F) : F.obj S :=
+  η.app S id
+
+/-- Inverse Yoneda map: transport an element `x : F.obj S` along `a : S → X`. -/
+def elemToYoneda {S : Type} {F : EndoFunctor} (x : F.obj S) : YonedaNat S F where
+  app _ a := F.map a x
+  naturality f a := F.map_comp f a x
+
+/-- First Yoneda inverse law (`yonedaToElem ∘ elemToYoneda = id`). -/
+theorem yoneda_elem_roundtrip {S : Type} {F : EndoFunctor} (x : F.obj S) :
+    yonedaToElem (elemToYoneda x) = x :=
+  F.map_id x
+
+/-- Pointwise second Yoneda inverse law (no `funext`, zero axioms). -/
+theorem yoneda_nat_roundtrip_pointwise {S : Type} {F : EndoFunctor}
+    (η : YonedaNat S F) (X : Type) (a : S → X) :
+    (elemToYoneda (yonedaToElem η)).app X a = η.app X a :=
+  (η.naturality a id).symm
+
+/-- Structural second Yoneda inverse law (`elemToYoneda ∘ yonedaToElem = id`).
+Uses `funext` (`Quot.sound`) and Lean proof irrelevance on `naturality`. -/
+theorem yoneda_nat_roundtrip {S : Type} {F : EndoFunctor} (η : YonedaNat S F) :
+    elemToYoneda (yonedaToElem η) = η := by
+  have hEq : ∀ {η₁ η₂ : YonedaNat S F}, η₁.app = η₂.app → η₁ = η₂ := by
+    rintro ⟨a₁, h₁⟩ ⟨a₂, h₂⟩ h
+    cases h
+    rfl
+  exact hEq (funext fun X => funext fun a => yoneda_nat_roundtrip_pointwise η X a)
+
+/-- Packaged covariant Yoneda equivalence `Nat(Hom(S, -), F) ≃ F(S)`. -/
+structure YonedaEquiv (S : Type) (F : EndoFunctor) where
+  toElem : YonedaNat S F → F.obj S
+  toNat : F.obj S → YonedaNat S F
+  roundtrip_elem : ∀ x : F.obj S, toElem (toNat x) = x
+  roundtrip_nat : ∀ η : YonedaNat S F, toNat (toElem η) = η
+
+def yonedaEquiv (S : Type) (F : EndoFunctor) : YonedaEquiv S F :=
+  ⟨yonedaToElem, elemToYoneda, yoneda_elem_roundtrip, yoneda_nat_roundtrip⟩
+
+/-- `NatReader S` is strictly equivalent to `YonedaNat S idFunctor`. -/
+def natReaderToYonedaId {S : Type} (r : NatReader S) : YonedaNat S idFunctor where
+  app := r.reader
+  naturality := fun {X Y} f a => r.natural X Y f a
+
+def yonedaIdToNatReader {S : Type} (η : YonedaNat S idFunctor) : NatReader S where
+  reader := η.app
+  natural := fun _ _ f a => η.naturality f a
+
+theorem natReader_is_yoneda_id {S : Type} :
+    (∀ r : NatReader S, yonedaIdToNatReader (natReaderToYonedaId r) = r) ∧
+    (∀ η : YonedaNat S idFunctor, natReaderToYonedaId (yonedaIdToNatReader η) = η) :=
+  ⟨fun r => by cases r; rfl, fun η => by cases η; rfl⟩
+
+/-- Full faithfulness of the contravariant Yoneda embedding:
+`Nat(Hom(S, -), Hom(T, -)) ≃ (T → S)`. -/
+def yonedaEmbedding_full_faithful (S T : Type) : YonedaEquiv S (homFunctor T) :=
+  yonedaEquiv S (homFunctor T)
+
+#print axioms yoneda_elem_roundtrip
+#print axioms yoneda_nat_roundtrip_pointwise
+#print axioms yoneda_nat_roundtrip
+#print axioms yonedaEquiv
+#print axioms natReader_is_yoneda_id
+#print axioms yonedaEmbedding_full_faithful
+
 end Aleph.PreMark
 
 /-!
@@ -177,8 +278,19 @@ theorem no_report_in_empty_expr : ¬ Nonempty (Unit → Empty) :=
 theorem empty_list_holds_no_report : ¬ Nonempty Presentation :=
   fun ⟨report⟩ => nomatch report
 
+/-- Pointwise uniqueness of maps out of `EmptyCarrier.Presentation` (zero axioms). -/
+theorem initial_map_unique_pointwise {X : Type} (f g : Presentation → X) (e : Presentation) :
+    f e = g e :=
+  nomatch e
+
+/-- `EmptyCarrier.Presentation` (`Empty`) is the initial object of `Type`. -/
+theorem isInitial (X : Type) : ∃ f : Presentation → X, ∀ g : Presentation → X, g = f :=
+  ⟨(fun e => nomatch e), fun g => funext fun e => nomatch e⟩
+
 #print axioms no_report_in_empty_expr
 #print axioms empty_list_holds_no_report
+#print axioms initial_map_unique_pointwise
+#print axioms isInitial
 
 end Aleph.EmptyCarrier
 
@@ -216,6 +328,17 @@ theorem only_read (r : PreMark.Read Presentation) (h : PreMark.Natural r)
     (X : Type) (a : Presentation → X) : r X a = a token :=
   (PreMark.representation r h X a).trans (congrArg a (token_unique _ _))
 
+/-- Pointwise uniqueness of maps into `Mark.Presentation` (zero axioms). -/
+theorem terminal_map_unique_pointwise {X : Type} (f g : X → Presentation) (x : X) :
+    f x = g x :=
+  token_unique (f x) (g x)
+
+/-- `Mark.Presentation` (`Unit`) is the terminal object of `Type`. -/
+theorem isTerminal (X : Type) : ∃ f : X → Presentation, ∀ g : X → Presentation, g = f :=
+  ⟨fun _ => token, fun g => funext fun x => token_unique (g x) token⟩
+
 #print axioms only_read
+#print axioms terminal_map_unique_pointwise
+#print axioms isTerminal
 
 end Aleph.Mark
