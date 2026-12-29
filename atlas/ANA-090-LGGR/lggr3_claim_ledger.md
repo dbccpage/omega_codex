@@ -33,9 +33,9 @@ declaration checks as semantic theorems.
 
 ## 2. Paper-to-Lean boundary
 
-The file `lean4/LGGRIII.lean` defines namespace `LGGR3`. The
-[claim map](docs/lean_claim_map.md) distinguishes the checked statements,
-their counterexamples and the remaining obligations.
+The [descent and transport module](lean4/LGGR/DescentAndTransport.lean)
+defines namespace `LGGR3`. The [corpus guide](lean4/README.md) gives the build
+and audit commands.
 
 | claim | exported declaration | status | exact limitation |
 |---|---|---|---|

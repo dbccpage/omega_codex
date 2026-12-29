@@ -398,12 +398,9 @@ repair algorithm or cochain complex is defined.
 
 ## 9. Reproducible implementation
 
-This directory contains the standalone source `lean4/LGGRIII.lean`,
-the [Lean claim map](docs/lean_claim_map.md), the
-[dependency report](docs/lean_axioms.txt), Python examples and tests.
-The [quick start](docs/quick_start.md) gives the checks available in this
-checkout. Publication notebooks and archive builders are separate from
-the evidence cited here.
+The declarations are in [DescentAndTransport.lean](lean4/LGGR/DescentAndTransport.lean)
+and are available through `import LGGRIII` or `import LGGR`. See the
+[corpus build and audit instructions](lean4/README.md).
 
 ## 10. Falsifiability
 
