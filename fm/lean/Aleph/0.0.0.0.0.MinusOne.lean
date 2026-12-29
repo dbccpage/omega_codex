@@ -3,13 +3,9 @@ import Init
 /-!
 # Aleph.MinusOne — Port-Linked Polarized Confrontation
 
-Canonical flat root module at reading address `0.0.0.0.0` (no imports from
-`PreMark`, `Mark`, or `Mathlib`). Constructive Lean 4 core (`Init` only; no
-`sorry`, no `admit`, no `funext`, no `Classical.choice`, no `Quot.sound`, no
-`omega`). Axiom scope, as compiled: the confrontation/Lawvere/scope census
-below is zero-axiom, but the functional bit bridge
-(`bitConfrontation_coherent`, `bitConfrontation_obstruction_iff_kernelO`)
-depends on `propext`; no file-wide zero-axiom claim is made.
+This module defines port gluing, coherent verdicts and the conditions
+under which a shared demand distinguishes two observationally equivalent loci.
+The theorem-level axiom census lists the trust base.
 
 Provenance: consolidated from
 `atlas/ANA-000-ALEPH/lean4/AlephCore/0.0.MinusOne.lean` (historical staging path, retired 2026-12-27)
@@ -362,6 +358,15 @@ structure SelfPairing (S : Confrontation.{u}) (Rows : Port S.Tok → Prop) where
   adm_eq  : ∀ a (ha : Rows a), LocusEq S.Glue ⟨diagTok a ha, .adm⟩ a
   dem_eq  : ∀ a (ha : Rows a), LocusEq S.Glue ⟨diagTok a ha, .dem⟩ a
 
+/-- A self-pairing reuses its two ports. Under hit-irreflexivity every
+supplied diagonal token must therefore miss. -/
+theorem selfPairing_misses_of_irreflHit {S : Confrontation.{u}} {Rows : Port S.Tok → Prop}
+    (irrefl : IrreflHit S) (pairing : SelfPairing S Rows) (a : Port S.Tok) (ha : Rows a) :
+    S.verdict (pairing.diagTok a ha) = .miss := by
+  cases verdict : S.verdict (pairing.diagTok a ha) with
+  | miss => rfl
+  | hit => exact (irrefl _ verdict (.trans (pairing.adm_eq a ha) (pairing.dem_eq a ha).symm)).elim
+
 def diagSpec {S : Confrontation.{u}} {Rows : Port S.Tok → Prop}
     (P : SelfPairing S Rows) (a : Port S.Tok) (ha : Rows a) : Polarity :=
   (S.verdict (P.diagTok a ha)).flip
@@ -425,7 +430,7 @@ theorem confrontation_lawvere_missing_image
             Eq.trans ht.1.symm (Eq.trans hveq hv)
           cases hbad
 
-/-! ## Section 4: Exact Functorial Bridge to Functional `KernelO` -/
+/-! ## The Boolean report obstruction as an incidence collision -/
 
 def KernelO {X : Type u} {R : Type v} {Q : Type w}
     (report : X → R) (demand : X → Q) (a b : X) : Prop :=
@@ -438,275 +443,208 @@ inductive BitTok (X : Type u) : Type u where
 inductive BitGlue {X : Type u} {R : Type v} (π : X → R) :
     Port (BitTok X) → Port (BitTok X) → Prop where
   | sameRep {x y : X} : π x = π y → BitGlue π ⟨.obs x, .dem⟩ ⟨.obs y, .dem⟩
-  | sameX   (x : X)   : BitGlue π ⟨.obs x, .adm⟩ ⟨.dem x, .adm⟩
+  | sameX (x : X) : BitGlue π ⟨.obs x, .adm⟩ ⟨.dem x, .adm⟩
   | sameDem (x y : X) : BitGlue π ⟨.dem x, .dem⟩ ⟨.dem y, .dem⟩
-
-/-- Representation-side ports observed for profile collisions in `bitConfrontation`. -/
-def BitRep {X : Type u} (p : Port (BitTok X)) : Prop :=
-  ∃ x : X, p = ⟨.obs x, .dem⟩
 
 def bitConfrontation {X : Type u} {R : Type v} (π : X → R) (q : X → Bool) :
     Confrontation.{u} where
-  Tok     := BitTok X
+  Tok := BitTok X
   verdict := fun
     | .obs _ => .miss
-    | .dem x => match q x with | true => .hit | false => .miss
-  Glue    := BitGlue π
+    | .dem x => if q x then .hit else .miss
+  Glue := BitGlue π
+
+def bitRep {X : Type u} : Port (BitTok X) → Prop
+  | ⟨.obs _, .dem⟩ => True
+  | _ => False
 
 private def bitAdmX {X : Type u} : Port (BitTok X) → Option X
   | ⟨.obs x, .adm⟩ => some x
   | ⟨.dem x, .adm⟩ => some x
   | ⟨_, .dem⟩      => none
 
-private def bitDemTag {X : Type u} : Port (BitTok X) → Option X
-  | ⟨.dem x, .dem⟩ => some x
-  | _              => none
-
-private def bitKindTag {X : Type u} : Port (BitTok X) → Bool
-  | ⟨.obs _, .dem⟩ => false
-  | _              => true
-
-private def bitRepInv {X : Type u} {R : Type v} (π : X → R) :
+private def bitRepValue {X : Type u} {R : Type v} (π : X → R) :
     Port (BitTok X) → Option R
   | ⟨.obs x, .dem⟩ => some (π x)
   | _              => none
 
-private theorem bitGlue_rolePreserving {X : Type u} {R : Type v}
-    (π : X → R) (q : X → Bool) :
-    RolePreserving (bitConfrontation π q) := by
-  intro p₁ p₂ h
-  cases h <;> rfl
+private def bitDemand {X : Type u} : Port (BitTok X) → Bool
+  | ⟨.dem _, .dem⟩ => true
+  | _ => false
 
-private theorem bitGlue_kind_inv {X : Type u} {R : Type v} (π : X → R)
-    (p₁ p₂ : Port (BitTok X)) (h : BitGlue π p₁ p₂) :
-    bitKindTag p₁ = bitKindTag p₂ := by
-  cases h <;> rfl
+private theorem bitAdmX_eq {X : Type u} {R : Type v} {π : X → R}
+    {p q : Port (BitTok X)} (h : LocusEq (BitGlue π) p q) : bitAdmX p = bitAdmX q :=
+  locusEq_invariant (BitGlue π) bitAdmX (fun _ _ edge => by cases edge <;> rfl) h
 
-private theorem bitGlue_rep_inv {X : Type u} {R : Type v} (π : X → R)
-    (p₁ p₂ : Port (BitTok X)) (h : BitGlue π p₁ p₂) :
-    bitRepInv π p₁ = bitRepInv π p₂ := by
-  cases h with
-  | sameRep heq => exact congrArg some heq
-  | sameX _ => rfl
-  | sameDem _ _ => rfl
+private theorem bitRepValue_eq {X : Type u} {R : Type v} {π : X → R}
+    {p q : Port (BitTok X)} (h : LocusEq (BitGlue π) p q) :
+    bitRepValue π p = bitRepValue π q :=
+  locusEq_invariant (BitGlue π) (bitRepValue π) (fun _ _ edge => by
+    cases edge with
+    | sameRep same => exact congrArg some same
+    | sameX _ => rfl
+    | sameDem _ _ => rfl) h
 
-private theorem bitGlue_adm_x_inv {X : Type u} {R : Type v} (π : X → R)
-    (p₁ p₂ : Port (BitTok X)) (h : BitGlue π p₁ p₂) :
-    bitAdmX p₁ = bitAdmX p₂ := by
-  cases h <;> rfl
+private theorem bitDemand_eq {X : Type u} {R : Type v} {π : X → R}
+    {p q : Port (BitTok X)} (h : LocusEq (BitGlue π) p q) : bitDemand p = bitDemand q :=
+  locusEq_invariant (BitGlue π) bitDemand (fun _ _ edge => by cases edge <;> rfl) h
 
 theorem bitConfrontation_coherent {X : Type u} {R : Type v} (π : X → R) (q : X → Bool) :
     Coherent (bitConfrontation π q) := by
-  intro t₁ t₂ ha hd
-  have hax := locusEq_invariant (BitGlue π) bitAdmX (bitGlue_adm_x_inv π) ha
-  have hk := locusEq_invariant (BitGlue π) bitKindTag (bitGlue_kind_inv π) hd
-  cases t₁ with
-  | obs x =>
-    cases t₂ with
-    | obs _ => rfl
-    | dem _ => cases hk
-  | dem x =>
-    cases t₂ with
-    | obs _ => cases hk
-    | dem y =>
-      have hxy : x = y := Option.some.inj hax
-      cases hxy
-      rfl
+  intro t₁ t₂ adm dem
+  have x := bitAdmX_eq adm
+  have demand := bitDemand_eq dem
+  cases t₁ <;> cases t₂
+  · rfl
+  · cases demand
+  · cases demand
+  · exact congrArg (fun a => if q a then Polarity.hit else Polarity.miss) (Option.some.inj x)
 
-/-- Any `π`-collision induces a `ProfileCollision` on `BitRep` ports in `bitConfrontation`. -/
-theorem bitConfrontation_profileCollision {X : Type u} {R : Type v}
-    (π : X → R) (q : X → Bool) {a b : X} (hπ : π a = π b) :
-    ProfileCollision (bitConfrontation π q) BitRep ⟨.dem a, .adm⟩ ⟨.dem b, .adm⟩ := by
-  rintro r ⟨z, rfl⟩
-  have noHit (x : X) : ¬ HasHit (bitConfrontation π q) ⟨.dem x, .adm⟩ ⟨.obs z, .dem⟩ := by
-    rintro ⟨t, hv, _, hd⟩
-    have hk := locusEq_invariant (BitGlue π) bitKindTag (bitGlue_kind_inv π) hd
-    cases t with
-    | obs _ => cases hv
-    | dem _ => cases hk
-  have hasMiss (x : X) (hx : π x = π z) :
-      HasMiss (bitConfrontation π q) ⟨.dem x, .adm⟩ ⟨.obs z, .dem⟩ :=
-    ⟨.obs x, rfl, .fwd (.sameX x), .fwd (.sameRep hx)⟩
-  have missIff (x : X) :
-      HasMiss (bitConfrontation π q) ⟨.dem x, .adm⟩ ⟨.obs z, .dem⟩ ↔ π x = π z := by
-    constructor
-    · rintro ⟨t, _, ha, hd⟩
-      have hax := locusEq_invariant (BitGlue π) bitAdmX (bitGlue_adm_x_inv π) ha
-      have hk := locusEq_invariant (BitGlue π) bitKindTag (bitGlue_kind_inv π) hd
-      have hr := locusEq_invariant (BitGlue π) (bitRepInv π) (bitGlue_rep_inv π) hd
-      cases t with
-      | obs y =>
-        have hy : y = x := Option.some.inj hax
-        cases hy
-        exact Option.some.inj hr
-      | dem _ => cases hk
-    · exact hasMiss x
-  exact ⟨⟨fun h => False.elim (noHit a h), fun h => False.elim (noHit b h)⟩,
-    (missIff a).trans (by rw [hπ]; exact (missIff b).symm)⟩
+private theorem bit_rep_no_hit {X : Type u} {R : Type v} (π : X → R) (q : X → Bool)
+    (a r : X) : ¬ HasHit (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.obs r, .dem⟩ := by
+  rintro ⟨t, hit, _, dem⟩
+  have tag := bitDemand_eq dem
+  cases t
+  · cases hit
+  · cases tag
 
-/-- Oriented bridge at a single shared demand locus `⟨.dem a, .dem⟩` (using `BitGlue.sameDem`). -/
-theorem bitConfrontation_oriented_obstruction_iff {X : Type u} {R : Type v}
-    (π : X → R) (q : X → Bool) (a b : X) :
-    (LocusEq (BitGlue π) ⟨.obs a, .dem⟩ ⟨.obs b, .dem⟩ ∧
-      ProfileCollision (bitConfrontation π q) BitRep ⟨.dem a, .adm⟩ ⟨.dem b, .adm⟩ ∧
-      ExclusiveHit (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.dem a, .dem⟩ ∧
-      ExclusiveMiss (bitConfrontation π q) ⟨.dem b, .adm⟩ ⟨.dem a, .dem⟩) ↔
-    (π a = π b ∧ q a = true ∧ q b = false) := by
+private theorem bit_rep_miss_iff {X : Type u} {R : Type v} (π : X → R) (q : X → Bool)
+    (a r : X) :
+    HasMiss (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.obs r, .dem⟩ ↔ π a = π r := by
   constructor
-  · rintro ⟨hrep, _, hh, hm⟩
-    have hr := locusEq_invariant (BitGlue π) (bitRepInv π) (bitGlue_rep_inv π) hrep
-    have hπ : π a = π b := Option.some.inj hr
-    have hqa : q a = true := by
-      cases hh.1 with
-      | intro t ht =>
-        have hax := locusEq_invariant (BitGlue π) bitAdmX (bitGlue_adm_x_inv π) ht.2.1
-        cases t with
-        | obs _ => cases ht.1
-        | dem x =>
-          have hx : x = a := Option.some.inj hax
-          cases hx
-          cases hqv : q a with
-          | true => rfl
-          | false =>
-            have hv : (match q a with | true => Polarity.hit | false => Polarity.miss) = Polarity.hit := ht.1
-            rw [hqv] at hv
-            cases hv
-    have hqb : q b = false := by
-      cases hm.1 with
-      | intro t ht =>
-        have hax := locusEq_invariant (BitGlue π) bitAdmX (bitGlue_adm_x_inv π) ht.2.1
-        have hk := locusEq_invariant (BitGlue π) bitKindTag (bitGlue_kind_inv π) ht.2.2
-        cases t with
-        | obs _ => cases hk
-        | dem x =>
-          have hx : x = b := Option.some.inj hax
-          cases hx
-          cases hqv : q b with
-          | false => rfl
-          | true =>
-            have hv : (match q b with | true => Polarity.hit | false => Polarity.miss) = Polarity.miss := ht.1
-            rw [hqv] at hv
-            cases hv
-    exact ⟨hπ, hqa, hqb⟩
-  · rintro ⟨hπ, hqa, hqb⟩
-    have hCoh := bitConfrontation_coherent π q
-    have hh_raw : HasHit (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.dem a, .dem⟩ :=
-      ⟨.dem a, by change (match q a with | true => Polarity.hit | false => Polarity.miss) = Polarity.hit; rw [hqa],
-        .refl _, .refl _⟩
-    have hm_raw : HasMiss (bitConfrontation π q) ⟨.dem b, .adm⟩ ⟨.dem a, .dem⟩ :=
-      ⟨.dem b, by change (match q b with | true => Polarity.hit | false => Polarity.miss) = Polarity.miss; rw [hqb],
-        .refl _, .fwd (.sameDem b a)⟩
-    exact ⟨.fwd (.sameRep hπ),
-      bitConfrontation_profileCollision π q hπ,
-      coherent_hasHit_to_exclusive hCoh hh_raw,
-      coherent_hasMiss_to_exclusive hCoh hm_raw⟩
+  · rintro ⟨t, _, adm, dem⟩
+    have x := bitAdmX_eq adm
+    have tag := bitDemand_eq dem
+    have val := bitRepValue_eq dem
+    cases t with
+    | obs b => exact (congrArg π (Option.some.inj x)).symm.trans (Option.some.inj val)
+    | dem b => cases tag
+  · intro same
+    exact ⟨.obs a, rfl, .fwd (.sameX a), .fwd (.sameRep same)⟩
 
-/-- Full symmetric `KernelO` characterization for `Bool`-valued demands in `bitConfrontation`:
-a pair `(a, b)` satisfies `KernelO π q a b` iff one of the two oriented exclusive obstructions
-holds at the shared demand locus `⟨.dem a, .dem⟩`. -/
+theorem bit_profile_collision_iff {X : Type u} {R : Type v} (π : X → R) (q : X → Bool)
+    (a b : X) :
+    ProfileCollision (bitConfrontation π q) bitRep ⟨.dem a, .adm⟩ ⟨.dem b, .adm⟩ ↔
+      π a = π b := by
+  constructor
+  · intro collision
+    have miss := (bit_rep_miss_iff π q a a).mpr rfl
+    exact ((bit_rep_miss_iff π q b a).mp ((collision ⟨.obs a, .dem⟩ trivial).2.mp miss)).symm
+  · intro same r isRep
+    rcases r with ⟨t, role⟩
+    cases t <;> cases role
+    case obs.dem r =>
+      exact ⟨⟨fun h => (bit_rep_no_hit π q a r h).elim,
+                fun h => (bit_rep_no_hit π q b r h).elim⟩,
+        (bit_rep_miss_iff π q a r).trans
+          ((Iff.intro (fun h => same.symm.trans h) (fun h => same.trans h)).trans
+            (bit_rep_miss_iff π q b r).symm)⟩
+    all_goals exact False.elim isRep
+
+private theorem bit_demand_hit_iff {X : Type u} {R : Type v} (π : X → R) (q : X → Bool)
+    (a c : X) :
+    ExclusiveHit (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.dem c, .dem⟩ ↔ q a = true := by
+  constructor
+  · rintro ⟨⟨t, hit, adm, dem⟩, _⟩
+    have h := bitAdmX_eq adm
+    have tag := bitDemand_eq dem
+    cases t with
+    | obs b => cases tag
+    | dem b =>
+      have same : b = a := Option.some.inj h
+      subst b
+      cases bval : q a with
+      | true => rfl
+      | false => change (if q a then Polarity.hit else .miss) = .hit at hit; rw [bval] at hit; cases hit
+  · intro hit
+    apply coherent_hasHit_to_exclusive (bitConfrontation_coherent π q)
+    exact ⟨.dem a, by change (if q a then Polarity.hit else .miss) = .hit; rw [hit]; rfl,
+      .refl _, .fwd (.sameDem a c)⟩
+
+private theorem bit_demand_miss_iff {X : Type u} {R : Type v} (π : X → R) (q : X → Bool)
+    (a c : X) :
+    ExclusiveMiss (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.dem c, .dem⟩ ↔ q a = false := by
+  constructor
+  · rintro ⟨⟨t, miss, adm, dem⟩, _⟩
+    have h := bitAdmX_eq adm
+    have tag := bitDemand_eq dem
+    cases t with
+    | obs b => cases tag
+    | dem b =>
+      have same : b = a := Option.some.inj h
+      subst b
+      cases bval : q a with
+      | false => rfl
+      | true => change (if q a then Polarity.hit else .miss) = .miss at miss; rw [bval] at miss; cases miss
+  · intro miss
+    apply coherent_hasMiss_to_exclusive (bitConfrontation_coherent π q)
+    exact ⟨.dem a, by change (if q a then Polarity.hit else .miss) = .miss; rw [miss]; rfl,
+      .refl _, .fwd (.sameDem a c)⟩
+
+/-- Two report-equivalent source loci have opposite exclusive verdicts at
+one shared demand locus, in either orientation. -/
 theorem bitConfrontation_obstruction_iff_kernelO {X : Type u} {R : Type v}
     (π : X → R) (q : X → Bool) (a b : X) :
-    KernelO π q a b ↔
-      ((LocusEq (BitGlue π) ⟨.obs a, .dem⟩ ⟨.obs b, .dem⟩ ∧
-          ProfileCollision (bitConfrontation π q) BitRep ⟨.dem a, .adm⟩ ⟨.dem b, .adm⟩ ∧
-          ExclusiveHit (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.dem a, .dem⟩ ∧
-          ExclusiveMiss (bitConfrontation π q) ⟨.dem b, .adm⟩ ⟨.dem a, .dem⟩) ∨
-       (LocusEq (BitGlue π) ⟨.obs b, .dem⟩ ⟨.obs a, .dem⟩ ∧
-          ProfileCollision (bitConfrontation π q) BitRep ⟨.dem b, .adm⟩ ⟨.dem a, .adm⟩ ∧
-          ExclusiveHit (bitConfrontation π q) ⟨.dem b, .adm⟩ ⟨.dem b, .dem⟩ ∧
-          ExclusiveMiss (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.dem b, .dem⟩)) := by
-  rw [bitConfrontation_oriented_obstruction_iff, bitConfrontation_oriented_obstruction_iff]
-  constructor
-  · rintro ⟨hπ, hne⟩
-    cases ha : q a <;> cases hb : q b
-    · exact False.elim (hne (ha.trans hb.symm))
-    · exact Or.inr ⟨hπ.symm, rfl, rfl⟩
-    · exact Or.inl ⟨hπ, rfl, rfl⟩
-    · exact False.elim (hne (ha.trans hb.symm))
-  · rintro (⟨hπ, ha, hb⟩ | ⟨hπ, hb, ha⟩)
-    · exact ⟨hπ, by rw [ha, hb]; intro h; cases h⟩
-    · exact ⟨hπ.symm, by rw [ha, hb]; intro h; cases h⟩
+    (ProfileCollision (bitConfrontation π q) bitRep ⟨.dem a, .adm⟩ ⟨.dem b, .adm⟩ ∧
+      ((ExclusiveHit (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.dem a, .dem⟩ ∧
+        ExclusiveMiss (bitConfrontation π q) ⟨.dem b, .adm⟩ ⟨.dem a, .dem⟩) ∨
+       (ExclusiveMiss (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.dem a, .dem⟩ ∧
+        ExclusiveHit (bitConfrontation π q) ⟨.dem b, .adm⟩ ⟨.dem a, .dem⟩))) ↔
+    KernelO π q a b := by
+  rw [bit_profile_collision_iff, bit_demand_hit_iff, bit_demand_miss_iff,
+    bit_demand_miss_iff, bit_demand_hit_iff]
+  have boolOpposite (x y : Bool) :
+      ((x = true ∧ y = false) ∨ (x = false ∧ y = true)) ↔ x ≠ y := by
+    cases x <;> cases y <;> decide
+  exact and_congr Iff.rfl (boolOpposite (q a) (q b))
 
-theorem kernelO_implies_primitiveProjectionObstruction {X : Type u} {R : Type v}
-    (π : X → R) (q : X → Bool) {a b : X} (h : KernelO π q a b) :
-    PrimitiveProjectionObstruction (bitConfrontation π q) BitRep ⟨.dem a, .dem⟩ := by
-  rcases (bitConfrontation_obstruction_iff_kernelO π q a b).mp h with
-    ⟨_, hprof, hh, hm⟩ | ⟨_, hprof, hh, hm⟩
-  · exact ⟨⟨.dem a, .adm⟩, ⟨.dem b, .adm⟩, hprof, hh, hm⟩
-  · refine ⟨⟨.dem b, .adm⟩, ⟨.dem a, .adm⟩, hprof, ?_, ?_⟩
-    · have hh' : HasHit (bitConfrontation π q) ⟨.dem b, .adm⟩ ⟨.dem a, .dem⟩ :=
-        let ⟨t, hv, ha, hd⟩ := hh.1
-        ⟨t, hv, ha, .trans hd (.fwd (.sameDem b a))⟩
-      exact coherent_hasHit_to_exclusive (bitConfrontation_coherent π q) hh'
-    · have hm' : HasMiss (bitConfrontation π q) ⟨.dem a, .adm⟩ ⟨.dem a, .dem⟩ :=
-        let ⟨t, hv, ha, hd⟩ := hm.1
-        ⟨t, hv, ha, .trans hd (.fwd (.sameDem b a))⟩
-      exact coherent_hasMiss_to_exclusive (bitConfrontation_coherent π q) hm'
+theorem bit_kernelO_to_primitive {X : Type u} {R : Type v} {π : X → R} {q : X → Bool}
+    {a b : X} (h : KernelO π q a b) :
+    PrimitiveProjectionObstruction (bitConfrontation π q) bitRep ⟨.dem a, .dem⟩ := by
+  obtain ⟨collision, verdicts⟩ := (bitConfrontation_obstruction_iff_kernelO π q a b).mpr h
+  rcases verdicts with ⟨hit, miss⟩ | ⟨miss, hit⟩
+  · exact ⟨_, _, collision, hit, miss⟩
+  · exact ⟨_, _, fun r hr => ⟨(collision r hr).1.symm, (collision r hr).2.symm⟩, hit, miss⟩
 
-theorem primitiveProjectionObstruction_implies_exists_kernelO {X : Type u} {R : Type v}
-    (π : X → R) (q : X → Bool) (c : X)
-    (h : PrimitiveProjectionObstruction (bitConfrontation π q) BitRep ⟨.dem c, .dem⟩) :
-    ∃ a b : X, KernelO π q a b := by
-  obtain ⟨p₁, p₂, hprof, hh, hm⟩ := h
-  obtain ⟨t₁, hv₁, ha₁, _⟩ := hh.1
-  obtain ⟨t₂, hv₂, ha₂, hd₂⟩ := hm.1
-  cases t₁ with
-  | obs _ => cases hv₁
+/-- Every primitive collision at the shared demand arises from unequal
+input bits in the same report fiber. -/
+theorem bit_primitive_to_kernelO {X : Type u} {R : Type v} {π : X → R} {q : X → Bool}
+    {c : X} (h : PrimitiveProjectionObstruction (bitConfrontation π q) bitRep ⟨.dem c, .dem⟩) :
+    ∃ a b, KernelO π q a b := by
+  obtain ⟨left, right, collision, hit, miss⟩ := h
+  obtain ⟨t, verdict, adm, dem⟩ := hit.1
+  obtain ⟨t', verdict', adm', dem'⟩ := miss.1
+  have tag := bitDemand_eq dem
+  have tag' := bitDemand_eq dem'
+  cases t with
+  | obs _ => cases tag
   | dem a =>
-    cases t₂ with
-    | obs _ =>
-      have hk₂ := locusEq_invariant (BitGlue π) bitKindTag (bitGlue_kind_inv π) hd₂
-      cases hk₂
+    cases t' with
+    | obs _ => cases tag'
     | dem b =>
-      have hax₁ := locusEq_invariant (BitGlue π) bitAdmX (bitGlue_adm_x_inv π) ha₁
-      have hax₂ := locusEq_invariant (BitGlue π) bitAdmX (bitGlue_adm_x_inv π) ha₂
-      have hm_self : HasMiss (bitConfrontation π q) p₁ ⟨.obs a, .dem⟩ :=
-        ⟨.obs a, rfl, .trans (.fwd (.sameX a)) ha₁, .refl _⟩
-      have hm_p2 : HasMiss (bitConfrontation π q) p₂ ⟨.obs a, .dem⟩ :=
-        (hprof ⟨.obs a, .dem⟩ ⟨a, rfl⟩).2.mp hm_self
-      obtain ⟨t₃, _, ha₃, hd₃⟩ := hm_p2
-      have hax₃ := locusEq_invariant (BitGlue π) bitAdmX (bitGlue_adm_x_inv π) ha₃
-      have hk₃ := locusEq_invariant (BitGlue π) bitKindTag (bitGlue_kind_inv π) hd₃
-      have hr₃ := locusEq_invariant (BitGlue π) (bitRepInv π) (bitGlue_rep_inv π) hd₃
-      cases t₃ with
-      | dem _ => cases hk₃
-      | obs z =>
-        have hzb : z = b := Option.some.inj (hax₃.trans (hax₂.symm))
-        cases hzb
-        have hπ : π b = π a := Option.some.inj hr₃
-        have hqa : q a = true := by
-          cases hqv : q a with
-          | true => rfl
-          | false =>
-            have hv : (match q a with | true => Polarity.hit | false => Polarity.miss) = Polarity.hit := hv₁
-            rw [hqv] at hv; cases hv
-        have hqb : q b = false := by
-          cases hqv : q b with
-          | false => rfl
-          | true =>
-            have hv : (match q b with | true => Polarity.hit | false => Polarity.miss) = Polarity.miss := hv₂
-            rw [hqv] at hv; cases hv
-        exact ⟨a, b, hπ.symm, by rw [hqa, hqb]; intro e; cases e⟩
-
-/-! ## Section 5: Master Audit & Zero-Axiom Census -/
-
-#print axioms rolePreserving_implies_irreflHit
-#print axioms coherent_opposite_verdict_separates_adm
-#print axioms coherent_no_clash
-#print axioms primitive_obstruction_forces_distinct_loci
-#print axioms single_oriented_witness_consistent
-#print axioms symmetric_apartness_refuted_by_single_witness
-#print axioms g3_not_rolePreserving
-#print axioms g3_not_transitive
-#print axioms irreflHit_selfPairing_forces_miss
-#print axioms confrontation_lawvere_missing_image
-#print axioms bitConfrontation_coherent
-#print axioms bitConfrontation_profileCollision
-#print axioms bitConfrontation_oriented_obstruction_iff
-#print axioms bitConfrontation_obstruction_iff_kernelO
-#print axioms kernelO_implies_primitiveProjectionObstruction
-#print axioms primitiveProjectionObstruction_implies_exists_kernelO
-
+      have profiles : ProfileCollision (bitConfrontation π q) bitRep
+          ⟨.dem a, .adm⟩ ⟨.dem b, .adm⟩ := by
+        intro r hr
+        have ⟨hHit, hMiss⟩ := collision r hr
+        refine ⟨⟨?_, ?_⟩, ⟨?_, ?_⟩⟩
+        · rintro ⟨x, vx, ax, dx⟩
+          obtain ⟨y, vy, ay, dy⟩ := hHit.mp ⟨x, vx, .trans ax adm, dx⟩
+          exact ⟨y, vy, .trans ay adm'.symm, dy⟩
+        · rintro ⟨x, vx, ax, dx⟩
+          obtain ⟨y, vy, ay, dy⟩ := hHit.mpr ⟨x, vx, .trans ax adm', dx⟩
+          exact ⟨y, vy, .trans ay adm.symm, dy⟩
+        · rintro ⟨x, vx, ax, dx⟩
+          obtain ⟨y, vy, ay, dy⟩ := hMiss.mp ⟨x, vx, .trans ax adm, dx⟩
+          exact ⟨y, vy, .trans ay adm'.symm, dy⟩
+        · rintro ⟨x, vx, ax, dx⟩
+          obtain ⟨y, vy, ay, dy⟩ := hMiss.mpr ⟨x, vx, .trans ax adm', dx⟩
+          exact ⟨y, vy, .trans ay adm.symm, dy⟩
+      refine ⟨a, b, (bit_profile_collision_iff π q a b).mp profiles, ?_⟩
+      intro same
+      change (if q a then Polarity.hit else .miss) = .hit at verdict
+      change (if q b then Polarity.hit else .miss) = .miss at verdict'
+      exact Polarity.noConfusion (verdict.symm.trans ((congrArg
+        (fun x => if x then Polarity.hit else .miss) same).trans verdict'))
 
 /-! ## Section 6: Recovered paper-local MinusOne content (PR #1584)
 
@@ -998,13 +936,9 @@ theorem constant_report_induces_projection_obstruction
   have hdiag : ∃ a : A, ∀ x : A, E a x = t (E x x) := Eq.mp heq hrep
   exact diagonal_not_represented E t free hdiag
 
-/-! `PointedMagmoidalDiag` and `magmoidal_lawvere_fixed_point` have been split
-out to `Aleph.«0.0.0.0.8.MagmoidalLawvere»` (no formal bridge to `Confrontation`
-is asserted here). -/
+/-! ## Kernels and realized images -/
 
-/-! ## Section 7: Deriving the Dual Triad as Strictly Higher-Cost Layers -/
-
-/-! ### 7.1 Layer A: Kernel / Image from Total Functional Incidence -/
+/-! ### Kernel and image of a total function -/
 
 def Ker {A B : Type} (f : A → B) (a₁ a₂ : A) : Prop := f a₁ = f a₂
 def Im  {A B : Type} (f : A → B) (b : B) : Prop := ∃ a : A, f a = b
@@ -1032,11 +966,10 @@ theorem projectionObstruction_iff_ker_split {X R Z : Type} (π : X → R) (q : X
     ProjectionObstruction π q ↔ ∃ x y : X, Ker π x y ∧ q x ≠ q y :=
   ⟨fun h => h, fun h => h⟩
 
-/-! ### 7.2 Layer B: Quotient / Residual Equivalence (`ReportEq := Ker`) -/
+/-! ### Equivalence of report values -/
 
 /-- Paying for a total report `π : X → R` upgrades bare non-apartness into a genuine
-    equivalence relation (`ReportEq`, alias of `Ker`), unlike bare `¬ HasHit` in
-    `g3_not_transitive`. -/
+    equivalence relation (`ReportEq`), unlike bare `¬ HasHit` in `g3_not_transitive`. -/
 abbrev ReportEq {X R : Type} (π : X → R) (x y : X) : Prop := Ker π x y
 
 theorem reportEq_refl  {X R : Type} (π : X → R) (x : X) : ReportEq π x x := rfl
@@ -1045,15 +978,46 @@ theorem reportEq_symm  {X R : Type} (π : X → R) {x y : X} (h : ReportEq π x 
 theorem reportEq_trans {X R : Type} (π : X → R) {x y z : X}
     (h1 : ReportEq π x y) (h2 : ReportEq π y z) : ReportEq π x z := Eq.trans h1 h2
 
-/-! `CoupledSection` and `coupled_two_edge_nontrivial_kernels_sound` (repaired
-with explicit edge coboundaries and boundary-pinning hypotheses) have been moved
-to `Aleph.«0.4.1.13.12.CoupledEdgeKernels»`. -/
+/-! ## Axiom census -/
 
-/-! ## Section 8: Recovered-Content Axiom Census -/
-
+#print axioms Polarity.flip_fpf
+#print axioms Polarity.flip_involutive
+#print axioms LocusEq.symm
+#print axioms locusEq_invariant
+#print axioms unlinked_locusEq_iff
+#print axioms rolePreserving_preserves_role
+#print axioms rolePreserving_implies_irreflHit
+#print axioms coherent_opposite_verdict_separates_adm
+#print axioms coherent_no_clash
+#print axioms coherent_hasHit_to_exclusive
+#print axioms coherent_hasMiss_to_exclusive
+#print axioms irreflHit_forbids_self_hit
+#print axioms primitive_obstruction_forces_distinct_loci
+#print axioms singleWitness_unlinked
+#print axioms singleWitness_rolePreserving
+#print axioms singleWitness_irrefl
+#print axioms single_oriented_witness_consistent
+#print axioms symmetric_apartness_refuted_by_single_witness
+#print axioms g3Glue_respects_locus
+#print axioms g3_irrefl
+#print axioms g3_coherent
+#print axioms g3_not_rolePreserving
+#print axioms g3_not_transitive
+#print axioms selfPairing_misses_of_irreflHit
+#print axioms confrontation_lawvere_missing_image
+#print axioms bitConfrontation_coherent
+#print axioms bit_profile_collision_iff
+#print axioms bitConfrontation_obstruction_iff_kernelO
+#print axioms bit_kernelO_to_primitive
+#print axioms bit_primitive_to_kernelO
+#print axioms scopeSystem_rolePreserving
+#print axioms scopeGlue_respects_locus
+#print axioms scopeSystem_coherent
 #print axioms scope_primitive_obstruction
+#print axioms scope_obstruction
 #print axioms scope_not_decodable
 #print axioms bipartite_full_cover_without_diagonal_reuse
+#print axioms diagonal_not_represented
 #print axioms missing_image_without_projection_obstruction
 #print axioms projection_obstruction_without_missing_image
 #print axioms missing_image_collision_induces_projection_obstruction

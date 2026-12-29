@@ -1,4 +1,4 @@
-import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.1.3.0.1.DerivationBasic»
 import Aleph.«0.4.4.0.64.Inertia»
 import Aleph.«0.4.4.0.103.19L57G1Quot»
 import Aleph.«0.4.4.0.27.Counting»
@@ -183,7 +183,7 @@ open Derivation
 #print axioms PrimDiff.bool_irrefl_witness_classification
 #print axioms PrimDiff.D2_not_pointed_iso_S2
 #print axioms PrimDiff.D2_S2_collapse_equiv
-#print axioms PrimDiff.symmetric_no_equivariant_classifier
+#print axioms PrimDiff.symmetric_no_invariant_classifier
 #print axioms PrimDiff.swap_is_S2_automorphism
 #print axioms PrimDiff.oriented_rigid
 #print axioms PrimDiff.oriented_classifier_exists
@@ -326,7 +326,6 @@ open Derivation
 #print axioms DiffInterface.tower_fuel_terminates
 #print axioms DiffInterface.bool_view_pigeonhole
 #print axioms DiffInterface.bool_grammar_obstruction
-#print axioms DiffInterface.no_bool_view_is_closed
 #print axioms DiffInterface.cm_freshness
 #print axioms DiffInterface.cm_tagging
 #print axioms DiffInterface.cm_edge

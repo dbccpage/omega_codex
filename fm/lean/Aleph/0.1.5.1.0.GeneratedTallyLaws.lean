@@ -13,8 +13,6 @@ Source: TheLibraryOfBabel/aleph_001.lean at 62385639f939, lines 1818–2551.
 
 namespace Aleph.GeneratedCounting
 
-deriving instance Repr for Tally
-
 /-! ## 2.1 Generated counting object (`Tally`) — zero `Nat` dependency -/
 
 def tTwo   : Tally := .extend (.extend .empty)
@@ -54,36 +52,6 @@ theorem tally_ne_isApart : Aleph.Apartness.IsApart (fun x y : Tally => x ≠ y) 
     by_cases hxz : x = z
     · right; intro hzy; exact hxy (hxz.trans hzy)
     · left; exact hxz
-
-theorem tAdd_assoc (a b c : Tally) : tAdd (tAdd a b) c = tAdd a (tAdd b c) := by
-  induction c with
-  | empty => rfl
-  | extend c ih => rw [tAdd_extend_right, tAdd_extend_right, tAdd_extend_right, ih]
-
-theorem tAdd_cancel_right {a b c : Tally} (h : tAdd a c = tAdd b c) : a = b := by
-  induction c with
-  | empty => exact h
-  | extend c ih => exact ih (tally_inj h)
-
-theorem tAdd_cancel_left {a b c : Tally} (h : tAdd c a = tAdd c b) : a = b := by
-  rw [tAdd_comm c a, tAdd_comm c b] at h
-  exact tAdd_cancel_right h
-
-theorem tAdd_eq_empty_iff (a b : Tally) :
-    tAdd a b = .empty ↔ a = .empty ∧ b = .empty := by
-  constructor
-  · intro h
-    cases b with
-    | empty => exact ⟨h, rfl⟩
-    | extend b => exact False.elim (tally_sep (tAdd a b) h)
-  · intro ⟨ha, hb⟩
-    rw [ha, hb]
-    rfl
-
-/-- Intrinsic multiplication on `Tally` (derived from `tAdd`, zero `Nat`). -/
-def tMul (a : Tally) : Tally → Tally
-  | .empty    => .empty
-  | .extend b => tAdd (tMul a b) a
 
 theorem tMul_empty_right (a : Tally) : tMul a .empty = .empty := rfl
 theorem tMul_extend_right (a b : Tally) : tMul a (.extend b) = tAdd (tMul a b) a := rfl
@@ -532,9 +500,7 @@ theorem pigeonhole_lt {n m : Nat} (h : m < n) :
   have hEq := hinj ⟨x.val, Nat.lt_of_lt_of_le x.isLt h⟩ ⟨y.val, Nat.lt_of_lt_of_le y.isLt h⟩ hxy
   exact Fin.ext (Fin.mk.inj hEq)
 
-def natToTally : Nat → Tally
-  | 0     => .empty
-  | n + 1 => .extend (natToTally n)
+abbrev natToTally := Aleph.Arithmetic.Tally.ofNat
 
 theorem natToTally_inj : ∀ a b : Nat, natToTally a = natToTally b → a = b
   | 0, 0, _ => rfl
@@ -675,32 +641,21 @@ theorem g3_binary_width_lower_bound (L n : Nat) (h : 2 ^ L < n) :
 
 /-! ## 2.6 Post-construction comparison with conventional `Nat` -/
 
-def tallyToNat : Tally → Nat
-  | .empty    => 0
-  | .extend n => Nat.succ (tallyToNat n)
+abbrev tallyToNat := Aleph.Arithmetic.Tally.toNat
 
-theorem tallyToNat_natToTally (n : Nat) : tallyToNat (natToTally n) = n := by
-  induction n with
-  | zero => rfl
-  | succ n ih => exact congrArg Nat.succ ih
+theorem tallyToNat_natToTally (n : Nat) : tallyToNat (natToTally n) = n :=
+  Aleph.Arithmetic.Tally.toNat_ofNat n
 
-theorem natToTally_tallyToNat (t : Tally) : natToTally (tallyToNat t) = t := by
-  induction t with
-  | empty => rfl
-  | extend t ih => exact congrArg Tally.extend ih
+theorem natToTally_tallyToNat (t : Tally) : natToTally (tallyToNat t) = t :=
+  Aleph.Arithmetic.Tally.ofNat_toNat t
 
 theorem tallyToNat_add (a b : Tally) :
-    tallyToNat (tAdd a b) = tallyToNat a + tallyToNat b := by
-  induction b with
-  | empty => rfl
-  | extend b ih => simp only [tAdd, tallyToNat, Nat.add_succ]; exact congrArg Nat.succ ih
+    tallyToNat (tAdd a b) = tallyToNat a + tallyToNat b :=
+  Aleph.Arithmetic.Tally.toNat_add a b
 
 theorem tallyToNat_mul (a b : Tally) :
-    tallyToNat (tMul a b) = tallyToNat a * tallyToNat b := by
-  induction b with
-  | empty => rfl
-  | extend b ih =>
-      simp only [tMul, tallyToNat_add, tallyToNat, ih, Nat.mul_succ]
+    tallyToNat (tMul a b) = tallyToNat a * tallyToNat b :=
+  Aleph.Arithmetic.Tally.toNat_mul a b
 
 theorem tally_iso_nat :
     (∀ n : Nat, tallyToNat (natToTally n) = n) ∧
@@ -711,49 +666,8 @@ theorem tally_iso_nat :
     (∀ a b : Tally, tallyToNat (tMul a b) = tallyToNat a * tallyToNat b) :=
   ⟨tallyToNat_natToTally, natToTally_tallyToNat, rfl, fun _ => rfl, tallyToNat_add, tallyToNat_mul⟩
 
-/-- Interpret an empty/extend tally using the zero/next representation. -/
-def toArithmetic : Tally → Aleph.Arithmetic.Tally
-  | .empty => .zero
-  | .extend t => .next (toArithmetic t)
-
-/-- Recover the generated tally by recursion on the zero/next representation. -/
-def fromArithmetic : Aleph.Arithmetic.Tally → Tally
-  | .zero => .empty
-  | .next t => .extend (fromArithmetic t)
-
-theorem from_toArithmetic : Function.LeftInverse fromArithmetic toArithmetic := by
-  intro t
-  induction t with
-  | empty => rfl
-  | extend t ih => exact congrArg Tally.extend ih
-
-theorem to_fromArithmetic : Function.LeftInverse toArithmetic fromArithmetic := by
-  intro t
-  induction t with
-  | zero => rfl
-  | next t ih => exact congrArg Aleph.Arithmetic.Tally.next ih
-
-theorem toArithmetic_add (a b : Tally) :
-    toArithmetic (tAdd a b) = Aleph.Arithmetic.Tally.add (toArithmetic a) (toArithmetic b) := by
-  induction b with
-  | empty => rfl
-  | extend b ih => exact congrArg Aleph.Arithmetic.Tally.next ih
-
-theorem toArithmetic_mul (a b : Tally) :
-    toArithmetic (tMul a b) = Aleph.Arithmetic.Tally.mul (toArithmetic a) (toArithmetic b) := by
-  induction b with
-  | empty => rfl
-  | extend b ih =>
-      exact (toArithmetic_add (tMul a b) a).trans
-        (congrArg (fun t => Aleph.Arithmetic.Tally.add t (toArithmetic a)) ih)
-
-theorem toArithmetic_read (t : Tally) : (toArithmetic t).toNat = tallyToNat t := by
-  induction t with
-  | empty => rfl
-  | extend t ih => exact congrArg Nat.succ ih
-
 theorem tallyLt_iff_before (a b : Tally) :
-    TallyLt a b ↔ Aleph.Arithmetic.Tally.before (toArithmetic a) (toArithmetic b) := by
+    TallyLt a b ↔ Aleph.Arithmetic.Tally.before a b := by
   induction a generalizing b with
   | empty =>
       cases b with
@@ -769,11 +683,6 @@ theorem tallyLt_iff_before (a b : Tally) :
           · intro h
             exact .extend_lt ((ih b).mpr (Nat.lt_of_succ_lt_succ h))
 
-#print axioms from_toArithmetic
-#print axioms to_fromArithmetic
-#print axioms toArithmetic_add
-#print axioms toArithmetic_mul
-#print axioms toArithmetic_read
 #print axioms tallyLt_iff_before
 
 end Aleph.GeneratedCounting

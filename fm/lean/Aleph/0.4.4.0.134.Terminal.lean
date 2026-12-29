@@ -48,9 +48,9 @@ protocol theorem.
 AuthorityEffect: None.
 -/
 
-namespace AuthorizationIncompleteness.TerminalAuthorizationBoundary
+namespace Aleph.AuthorizationIncompleteness.TerminalAuthorizationBoundary
 
-open AuthorizationIncompleteness.GlobalComputabilityLift
+open Aleph.AuthorizationIncompleteness.GlobalComputabilityLift
 
 /-- The semantic terminal vocabulary separates a positive authorization,
     a semantically supported rejection, and an unresolved result. -/
@@ -208,15 +208,15 @@ theorem finite_closed_terminalizer_remains_possible :
     bool_terminalization_rejection_sound,
     bool_terminalization_closed⟩
 
-end AuthorizationIncompleteness.TerminalAuthorizationBoundary
+end Aleph.AuthorizationIncompleteness.TerminalAuthorizationBoundary
 
 #print axioms
-  AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete
+  Aleph.AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete
 #print axioms
-  AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization
+  Aleph.AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization
 #print axioms
-  AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete
+  Aleph.AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete
 #print axioms
-  AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization
+  Aleph.AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization
 #print axioms
-  AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible
+  Aleph.AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible

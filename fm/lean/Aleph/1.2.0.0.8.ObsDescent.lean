@@ -1,4 +1,5 @@
-import Aleph.«0.0.2.4.1.UnaryDescent»
+import Aleph.«0.0.2.3.2.DiffInterface»
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 import Aleph.«0.4.4.0.17.Compression»
 
 /-!

@@ -1,6 +1,8 @@
+import Aleph.«0.0.2.3.2.DiffInterface»
+import Aleph.«0.1.3.1.1.ContextEvaluation»
 import Aleph.«0.2.5.0.8.FourStartingPoints»
 import Aleph.«1.2.0.0.28.Ignition»
-import Aleph.«0.0.2.4.1.UnaryDescent»
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 import Aleph.«0.3.3.0.1.PassageReports»
 import Aleph.«1.2.0.0.22.EncounterPerformance»
 
@@ -30,17 +32,6 @@ namespace OmegaCodex.Genesis.GenesisReadings
 open Derivation PrimitivePassage DiffInterface
 open OmegaCodex.Cosmos.EncounterPerformance
 
-/-- Only the data registered in the regime enter a compiled column. -/
-def contextColumn (r : Regime) (c : Ctx) : List Nat :=
-  (List.range r.data).filter fun d => decide (derivable r (plug c d))
-
-theorem mem_contextColumn (r : Regime) (c : Ctx) (d : Fin r.data) :
-    d.val ∈ contextColumn r c ↔ derivable r (plug c d.val) := by
-  simp [contextColumn, d.isLt]
-
-def contextColumns (r : Regime) : List (List Nat) :=
-  (Ignition.ctxList r).map (contextColumn r)
-
 /-- Finite executable presentation of the historical contextual collapse. -/
 theorem collapsed_iff_zero (r : Regime) (i j : Fin r.data) :
     collapsed r i.val j.val ↔ zeroP (contextColumns r) i.val j.val = true := by
@@ -55,38 +46,6 @@ theorem collapsed_iff_zero (r : Regime) (i j : Fin r.data) :
       List.mem_map.mpr ⟨c, Ignition.mem_ctxList.mpr hc, rfl⟩
     exact (mem_contextColumn r c i).symm.trans
       ((same _ member).trans (mem_contextColumn r c j))
-
-/-- An actual context separating the two registrations can be returned to the reader. -/
-def separatingContext (r : Regime) (i j : Fin r.data) : Option Ctx :=
-  (Ignition.ctxList r).find? fun c => decide (Ignition.question r c i.val ≠ Ignition.question r c j.val)
-
-/-- The particular returned context is well formed and gives opposite verdicts. -/
-theorem returned_context_sound {r : Regime} {i j : Fin r.data} {c : Ctx}
-    (found : separatingContext r i j = some c) :
-    wfCtx r c ∧ ¬ (derivable r (plug c i.val) ↔ derivable r (plug c j.val)) := by
-  unfold separatingContext at found
-  refine ⟨Ignition.mem_ctxList.mp (List.mem_of_find?_eq_some found), ?_⟩
-  have split : decide (Ignition.question r c i.val ≠ Ignition.question r c j.val) = true :=
-    List.find?_some (p := fun key => decide (Ignition.question r key i.val ≠ Ignition.question r key j.val)) found
-  exact fun equiv => (of_decide_eq_true split) ((Ignition.question_eq_iff ..).mpr equiv)
-
-theorem separatingContext_spec (r : Regime) (i j : Fin r.data) :
-    (separatingContext r i j).isSome = true ↔ separable r i.val j.val := by
-  cases found : separatingContext r i j with
-  | some c => exact ⟨fun _ => ⟨c, returned_context_sound found⟩, fun _ => rfl⟩
-  | none =>
-    refine ⟨fun yes => Bool.noConfusion yes, ?_⟩
-    rintro ⟨c, valid, split⟩
-    unfold separatingContext at found
-    have denied := List.find?_eq_none.mp found c (Ignition.mem_ctxList.mpr valid)
-    exact (denied (decide_eq_true (fun eq => split ((Ignition.question_eq_iff ..).mp eq)))).elim
-
-def contextView (r : Regime) (i : Fin r.data) : List Bool :=
-  columnReading (contextColumns r) i.val
-
-theorem collapsed_iff_view (r : Regime) (i j : Fin r.data) :
-    collapsed r i.val j.val ↔ contextView r i = contextView r j :=
-  (collapsed_iff_zero r i j).trans (zero_iff_reading _ _ _)
 
 theorem separated_positions {r : Regime} {i j : Fin r.data} (h : separable r i.val j.val) :
     i ≠ j :=

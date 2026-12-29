@@ -1,5 +1,5 @@
-import Aleph.«0.0.2.4.0.RelationFoundations»
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.2.3.1.PrimitiveCore»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Aleph.«0.2.5.0.10.PartialObservation»

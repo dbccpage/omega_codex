@@ -419,7 +419,7 @@ def ends : Bool → Tri
 
 theorem triad_site_iso_d2 (x y : Bool) : D2 x y ↔ Unc triad (ends x) (ends y) := by
   rw [triad_unc_iff]
-  cases x <;> cases y <;> simp [D2, ends]
+  cases x <;> cases y <;> simp [Aleph.Relation.directed, ends]
 
 /-- The triad's directed site as a DER-102 pointed relation. -/
 def triadSite : PtdRel :=

@@ -1,4 +1,4 @@
-import Aleph.«0.0.2.0.1.OccurrenceSupport»
+import Aleph.«0.0.2.1.4.OccurrenceSupport»
 import Aleph.«1.2.0.0.18.EdgeWithoutNodes»
 import WitnessedDifference.ExternalWitness
 import Aleph.«1.1.0.0.126.OccurrenceCoverage»
@@ -30,7 +30,7 @@ def PairOrbit {X : Type} (flip : X → X) : Prop :=
 has an occupied orbit, so a term of the carrier is a separate requirement. -/
 theorem ends_iff {X : Type} (flip : X → X) (invol : ∀ x, flip (flip x) = x)
     (free : ∀ x, flip x ≠ x) :
-    (∃ e : Unnamed.Ends X, e.swap = flip) ↔ Nonempty X ∧ PairOrbit flip := by
+    (∃ e : Aleph.Unpointed.Ends X, e.swap = flip) ↔ Nonempty X ∧ PairOrbit flip := by
   constructor
   · rintro ⟨e, rfl⟩
     obtain ⟨a, covers⟩ := e.oneOrbit
@@ -43,11 +43,11 @@ theorem ends_iff {X : Type} (flip : X → X) (invol : ∀ x, flip (flip x) = x)
       · exact Or.inr (by rw [hx, hy, e.invol])
       · exact Or.inl (hy.trans hx.symm)
   · rintro ⟨⟨a⟩, pairs⟩
-    exact ⟨⟨flip, invol, free, a, pairs a⟩, rfl⟩
+    exact ⟨⟨flip, free, a, pairs a⟩, rfl⟩
 
 theorem empty_flip :
     (∀ x : Empty, id (id x) = x) ∧ (∀ x : Empty, id x ≠ x) ∧ PairOrbit (@id Empty) ∧
-      ¬ Nonempty (Unnamed.Ends Empty) := by
+      ¬ Nonempty (Aleph.Unpointed.Ends Empty) := by
   refine ⟨(by intro x; cases x), (by intro x; cases x), (by intro x; cases x), ?_⟩
   rintro ⟨e⟩
   obtain ⟨x, _⟩ := e.oneOrbit

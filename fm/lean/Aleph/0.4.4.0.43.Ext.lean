@@ -1,4 +1,4 @@
-import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.1.3.0.1.DerivationBasic»
 
 /-!
 # Aleph.«0.4.4.0.43.Ext»
@@ -119,9 +119,9 @@ theorem applyItem_ext {r s : Regime} (h : RegimeExt r s) (it : Item) :
       exact ⟨by simp [h.1], h.2.1, h.2.2.1, h.2.2.2.1, h.2.2.2.2⟩
   | newForm a =>
       by_cases h1 : 1 ≤ a
-      · simp only [applyItem, if_pos h1]
+      · simp only [applyItem, Item.toEvent, stepE, if_pos h1]
         exact ⟨h.1, by rw [h.2.1], h.2.2.1, h.2.2.2.1, h.2.2.2.2⟩
-      · simp only [applyItem, if_neg h1]
+      · simp only [applyItem, Item.toEvent, stepE, if_neg h1]
         trivial
   | newInst f args =>
       have hcond : (f < r.forms.length ∧ args.length = r.forms.getD f 0 ∧
@@ -131,20 +131,20 @@ theorem applyItem_ext {r s : Regime} (h : RegimeExt r s) (it : Item) :
         rw [h.1, h.2.1]
       by_cases h1 : f < r.forms.length ∧ args.length = r.forms.getD f 0 ∧
           (∀ x ∈ args, x < r.data)
-      · simp only [applyItem, if_pos h1, if_pos (hcond.mp h1)]
+      · simp only [applyItem, Item.toEvent, stepE, if_pos h1, if_pos (hcond.mp h1)]
         exact ⟨h.1, h.2.1, SetEq.insertNew' h.2.2.1 _, h.2.2.2.1,
           h.2.2.2.2⟩
-      · simp only [applyItem, if_neg h1,
+      · simp only [applyItem, Item.toEvent, stepE, if_neg h1,
           if_neg (fun hc => h1 (hcond.mpr hc))]
         trivial
   | newRuleAll f =>
       have hcond : f < r.forms.length ↔ f < s.forms.length := by
         rw [h.2.1]
       by_cases h1 : f < r.forms.length
-      · simp only [applyItem, if_pos h1, if_pos (hcond.mp h1)]
+      · simp only [applyItem, Item.toEvent, stepE, if_pos h1, if_pos (hcond.mp h1)]
         exact ⟨h.1, h.2.1, h.2.2.1, SetEq.insertNew' h.2.2.2.1 _,
           h.2.2.2.2⟩
-      · simp only [applyItem, if_neg h1,
+      · simp only [applyItem, Item.toEvent, stepE, if_neg h1,
           if_neg (fun hc => h1 (hcond.mpr hc))]
         trivial
 

@@ -1,6 +1,6 @@
 import WitnessedDifference.WitnessedIdentityGroupoid
 import WitnessedDifference.UniversalImageDescent
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Witnessed paths act on all carrier and readout values

@@ -1,5 +1,5 @@
-import Aleph.«0.0.0.0.1.Relation»
 import Aleph.«0.1.1.0.0.GeneratedCounting»
+import Aleph.«0.0.0.0.2.Relation»
 
 /-!
 # Aleph.«0.1.1.1.0.TallyArithmetic» — zero, next, previous, count, order, add, multiply
@@ -21,20 +21,28 @@ Source: §3 `Tally` of `AnomalonCosmos/TheAleph/aleph.lean` (`aleph:sec_3`).
 
 open Aleph.Relation
 
+set_option autoImplicit false
+
+namespace Aleph.GeneratedCounting.Tally
+
+/-- Read the generated tally as a host natural number. -/
+def toNat : Aleph.GeneratedCounting.Tally → Nat
+  | .empty => 0
+  | .extend t => t.toNat + 1
+
+end Aleph.GeneratedCounting.Tally
+
 namespace Aleph.Arithmetic
 
-/-- Tallies of marks. -/
-inductive Tally where
-  | zero : Tally
-  | next : Tally → Tally
-  deriving DecidableEq, Repr
+/-- The generated tally, with zero/next names for the host readout. -/
+abbrev Tally := Aleph.GeneratedCounting.Tally
 
 namespace Tally
 
-/-- Read a tally as a host natural number. -/
-def toNat : Tally → Nat
-  | zero => 0
-  | next t => t.toNat + 1
+@[match_pattern] abbrev zero : Tally := Aleph.GeneratedCounting.Tally.empty
+@[match_pattern] abbrev next := Aleph.GeneratedCounting.Tally.extend
+
+abbrev toNat (t : Tally) : Nat := Aleph.GeneratedCounting.Tally.toNat t
 
 /-- Write a host natural number as a tally. -/
 def ofNat : Nat → Tally
@@ -52,12 +60,12 @@ theorem ofNat_toNat : ∀ t, ofNat t.toNat = t
   | next t => congrArg next (ofNat_toNat t)
 
 /-- `next` never lands on `zero`. -/
-theorem next_ne_zero (t : Tally) : next t ≠ zero := by
-  intro h; cases h
+theorem next_ne_zero (t : Tally) : next t ≠ zero :=
+  Aleph.GeneratedCounting.tally_sep t
 
 /-- `next` is injective. -/
-theorem next_inj {s t : Tally} (h : next s = next t) : s = t := by
-  cases h; rfl
+theorem next_inj {s t : Tally} (h : next s = next t) : s = t :=
+  Aleph.GeneratedCounting.tally_inj h
 
 /-- Previous, with a typed refusal (`none`) at zero. -/
 def prev : Tally → Option Tally
@@ -101,15 +109,11 @@ theorem before_next (t : Tally) : before t (next t) := Nat.lt_succ_self t.toNat
 theorem before_ne {a b : Tally} (h : before a b) : a ≠ b :=
   irrefl_witness_ne before_irrefl h
 
-/-- Add: repeat `next`. -/
-def add : Tally → Tally → Tally
-  | a, zero => a
-  | a, next b => next (add a b)
+/-- Addition of generated tallies. -/
+abbrev add := Aleph.GeneratedCounting.tAdd
 
-/-- Multiply: repeat `add`. -/
-def mul : Tally → Tally → Tally
-  | _, zero => zero
-  | a, next b => add (mul a b) a
+/-- Multiplication of generated tallies. -/
+abbrev mul := Aleph.GeneratedCounting.tMul
 
 /-- Tally addition reads back as host addition (no `omega`). -/
 theorem toNat_add (a : Tally) : ∀ b, (add a b).toNat = a.toNat + b.toNat
@@ -123,7 +127,11 @@ theorem toNat_mul (a : Tally) : ∀ b, (mul a b).toNat = a.toNat * b.toNat
   | zero => rfl
   | next b => by
     show (add (mul a b) a).toNat = a.toNat * (b.toNat + 1)
-    rw [toNat_add, toNat_mul a b, Nat.mul_add, Nat.mul_one]
+    have ih := toNat_mul a b
+    calc
+      (add (mul a b) a).toNat = (mul a b).toNat + a.toNat := toNat_add _ _
+      _ = a.toNat * b.toNat + a.toNat := congrArg (· + a.toNat) ih
+      _ = a.toNat * (b.toNat + 1) := by rw [Nat.mul_add, Nat.mul_one]
 
 /-- The subtraction obstruction: no tally plus one is zero. -/
 theorem subtraction_obstruction : ¬ ∃ x : Tally, add x (next zero) = zero :=
@@ -170,3 +178,20 @@ end Tally
 
 end Aleph.Arithmetic
 
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Arithmetic.Tally.before_irrefl
+#print axioms Aleph.Arithmetic.Tally.before_ne
+#print axioms Aleph.Arithmetic.Tally.before_next
+#print axioms Aleph.Arithmetic.Tally.card_two_ends
+#print axioms Aleph.Arithmetic.Tally.next_inj
+#print axioms Aleph.Arithmetic.Tally.next_ne_zero
+#print axioms Aleph.Arithmetic.Tally.no_predecessor_of_zero
+#print axioms Aleph.Arithmetic.Tally.ofNat_toNat
+#print axioms Aleph.Arithmetic.Tally.prev_next
+#print axioms Aleph.Arithmetic.Tally.prev_zero_refused
+#print axioms Aleph.Arithmetic.Tally.subtraction_obstruction
+#print axioms Aleph.Arithmetic.Tally.toNat_add
+#print axioms Aleph.Arithmetic.Tally.toNat_card
+#print axioms Aleph.Arithmetic.Tally.toNat_mul
+#print axioms Aleph.Arithmetic.Tally.toNat_ofNat

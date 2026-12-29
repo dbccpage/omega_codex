@@ -1,4 +1,4 @@
-import FiniteStateEffectReadout
+import WitnessedDifference.FiniteStateEffectReadout
 import Std
 
 /-! Two-by-two Hermitian forms over ordinary rationals, using the existing

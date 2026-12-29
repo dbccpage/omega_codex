@@ -213,10 +213,10 @@ def sourceLocalFactor : SourceQuotient → DefectKind × Bool :=
 def sourceGlobalFactor : SourceQuotient → DefectKind × Bool :=
   Quotient.lift defectKindWithGlobal (fun x y h => (defect_kind_with_global_eq_iff_diagnostic_dashboard_zero x y).mpr h)
 def omegaLocalFactor : OmegaQuotient → EvaluatorGluingDefect.DefectKind × Bool :=
-  OmegaCodex.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaKindWithLocal
+  Aleph.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaKindWithLocal
     (fun x y h => (omega_local_pair_iff_diagnostic x y).mpr h)
 def omegaGlobalFactor : OmegaQuotient → EvaluatorGluingDefect.DefectKind × Bool :=
-  OmegaCodex.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaKindWithGlobal
+  Aleph.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaKindWithGlobal
     (fun x y h => (omega_global_pair_iff_diagnostic x y).mpr h)
 
 theorem source_local_factor_mk (x : EvalTriple) :
@@ -243,13 +243,13 @@ theorem global_factor_correspondence (q : SourceQuotient) :
 
 theorem source_local_factor_unique (F : SourceQuotient → DefectKind × Bool)
     (hF : ∀ x, F (OmegaCore.PrimitiveDifference.classOf diagnosticDashboardPrimitiveDifference x) = defectKindWithLocal x) : F = sourceLocalFactor :=
-  OmegaCodex.ZeroEquivalence.unaryFactor_unique
+  Aleph.ZeroEquivalence.unaryFactor_unique
     (OmegaCore.PrimitiveDifference.zeroSetoid diagnosticDashboardPrimitiveDifference) defectKindWithLocal
     (fun x y h => (defect_kind_with_local_eq_iff_diagnostic_dashboard_zero x y).mpr h) F hF
 
 theorem source_global_factor_unique (F : SourceQuotient → DefectKind × Bool)
     (hF : ∀ x, F (OmegaCore.PrimitiveDifference.classOf diagnosticDashboardPrimitiveDifference x) = defectKindWithGlobal x) : F = sourceGlobalFactor :=
-  OmegaCodex.ZeroEquivalence.unaryFactor_unique
+  Aleph.ZeroEquivalence.unaryFactor_unique
     (OmegaCore.PrimitiveDifference.zeroSetoid diagnosticDashboardPrimitiveDifference) defectKindWithGlobal
     (fun x y h => (defect_kind_with_global_eq_iff_diagnostic_dashboard_zero x y).mpr h) F hF
 

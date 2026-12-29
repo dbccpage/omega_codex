@@ -35,7 +35,7 @@ theorem licensed_iff_received_scope_and_unique_fibers {X : Type} (frame : List U
 theorem licensed_has_unique_occurrence {X : Type} {frame : List UInt8}
     {receiptScope reportScope : Nat} {report : X → Bool}
     (h : Licensed frame receiptScope reportScope report) :
-    ∃ occurrence : Unnamed.UnorderedOccurrence X, Denotes inscription occurrence ∧
+    ∃ occurrence : Aleph.Unpointed.UnorderedOccurrence X, Denotes inscription occurrence ∧
       ∀ other, Denotes inscription other → other = occurrence := by
   obtain ⟨a, ha, uniqueA⟩ := h.2.2 false
   obtain ⟨b, hb, uniqueB⟩ := h.2.2 true

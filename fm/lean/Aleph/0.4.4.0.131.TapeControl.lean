@@ -37,7 +37,7 @@ absence.
 AuthorityEffect: None.
 -/
 
-namespace AuthorizationIncompleteness.TapeControlModels
+namespace Aleph.AuthorizationIncompleteness.TapeControlModels
 
 /-- A finite tape alphabet with a declared blank symbol. -/
 inductive TapeCell where
@@ -205,11 +205,11 @@ theorem unread_report_blocks_content_decider :
   have impossible : (true : Bool) = false := blank.symm.trans marked
   cases impossible
 
-end AuthorizationIncompleteness.TapeControlModels
+end Aleph.AuthorizationIncompleteness.TapeControlModels
 
-#print axioms AuthorizationIncompleteness.TapeControlModels.blank_is_a_declared_tape_cell
-#print axioms AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract
-#print axioms AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters
-#print axioms AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy
-#print axioms AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider
-#print axioms AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider
+#print axioms Aleph.AuthorizationIncompleteness.TapeControlModels.blank_is_a_declared_tape_cell
+#print axioms Aleph.AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract
+#print axioms Aleph.AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters
+#print axioms Aleph.AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy
+#print axioms Aleph.AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider
+#print axioms Aleph.AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider

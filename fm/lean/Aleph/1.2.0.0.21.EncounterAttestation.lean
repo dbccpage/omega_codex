@@ -1,4 +1,5 @@
-import Aleph.«1.2.0.0.74.EncounterVocabulary»
+import Aleph.«0.0.2.2.0.DifferenceVocabulary»
+import Aleph.«0.2.4.0.24.EncounterWarrants»
 import Aleph.«1.2.0.0.51.WarrantHistories»
 
 /-!

@@ -70,7 +70,7 @@ theorem complement_partner {X : Type} (p : CertifiedPair X) (x : X) :
   change p.endpoint (!(!(!(p.report x)))) = p.endpoint (!(p.report x))
   exact congrArg p.endpoint (Bool.not_not _)
 
-def pairLabel {X : Type} (p : CertifiedPair X) : Unnamed.PairLabel X where
+def pairLabel {X : Type} (p : CertifiedPair X) : Aleph.Unpointed.PairLabel X where
   a := p.endpoint false
   b := p.endpoint true
   distinct equal := Bool.noConfusion
@@ -81,9 +81,8 @@ def pairLabel {X : Type} (p : CertifiedPair X) : Unnamed.PairLabel X where
     · exact Or.inl (by simpa only [h] using cover)
     · exact Or.inr (by simpa only [h] using cover)
 
-def ends {X : Type} (p : CertifiedPair X) : Unnamed.Ends X where
+def ends {X : Type} (p : CertifiedPair X) : Aleph.Unpointed.Ends X where
   swap := partner p
-  invol := partner_involutive p
   free := partner_free p
   oneOrbit := by
     have atFirst : partner p (p.endpoint false) = p.endpoint true :=
@@ -92,8 +91,8 @@ def ends {X : Type} (p : CertifiedPair X) : Unnamed.Ends X where
       ((pairLabel p).covers x).imp_right (fun h => h.trans atFirst.symm)⟩
 
 theorem complement_occurrence {X : Type} (p : CertifiedPair X) :
-    (Quot.mk Unnamed.SamePair (pairLabel (complement p)) : Unnamed.UnorderedOccurrence X) =
-      Quot.mk Unnamed.SamePair (pairLabel p) := by
+    (Quot.mk Aleph.Unpointed.SamePair (pairLabel (complement p)) : Aleph.Unpointed.UnorderedOccurrence X) =
+      Quot.mk Aleph.Unpointed.SamePair (pairLabel p) := by
   apply Quot.sound
   exact Or.inr ⟨rfl, rfl⟩
 

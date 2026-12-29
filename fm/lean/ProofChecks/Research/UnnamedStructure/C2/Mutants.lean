@@ -1,6 +1,6 @@
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 
-namespace Unnamed.C2Mutants
+namespace Aleph.Unpointed.C2Mutants
 
 local instance : DecidableEq boolModel.H := inferInstanceAs (DecidableEq Bool)
 
@@ -89,4 +89,4 @@ example (h : M15) : False := by
   obtain ⟨a, _, ir⟩ := h
   exact ir a trivial
 
-end Unnamed.C2Mutants
+end Aleph.Unpointed.C2Mutants

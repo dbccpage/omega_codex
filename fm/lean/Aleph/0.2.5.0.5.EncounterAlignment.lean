@@ -1,3 +1,4 @@
+import Aleph.«0.2.4.0.24.EncounterWarrants»
 import Aleph.«0.2.5.0.13.ReciprocalHandoff»
 import Aleph.«0.2.5.0.6.EncounterCollision»
 
@@ -221,3 +222,17 @@ theorem anchor_selects (flip : Bool) : aligns flip ⟨false⟩ ⟨false⟩ ↔ f
 
 end TwoLogs
 end Eschaton.Encounter
+
+namespace OmegaCodex.Cosmos.PrimitiveVocabulary
+
+/-- Both matching rules accept two different right entries for one left entry. -/
+theorem togetherness_can_leave_encounter_ambiguous :
+    let pairing := Togetherness (fun (_ : Unit) (_ : Bool) => True) (fun _ _ => True)
+    pairing () false ∧ pairing () true ∧ ¬ Eschaton.Encounter.RecognizedAt pairing () false := by
+  refine ⟨⟨True.intro, True.intro⟩, ⟨True.intro, True.intro⟩, ?_⟩
+  intro unique
+  exact Bool.noConfusion (unique.2.1 true ⟨True.intro, True.intro⟩)
+
+#print axioms togetherness_can_leave_encounter_ambiguous
+
+end OmegaCodex.Cosmos.PrimitiveVocabulary

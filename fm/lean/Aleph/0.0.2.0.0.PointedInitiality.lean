@@ -1,6 +1,8 @@
 import Aleph.«0.0.1.0.0.PointedRelations»
 
 /-!
+AuthorityEffect: None.
+
 # Pointed initiality: unique maps out of the oriented two-point witness
 
 AuthorityEffect: None.
@@ -96,6 +98,8 @@ every object", comparison class "all pointed witnessed relations on `Type`", and
 measure.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.PointedRelations
 
 /-- Identity morphism. -/
@@ -125,6 +129,44 @@ theorem initial_unique {P : PtdRel} (hP : Initial P) {T : PtdRel} (h k : Hom P T
     h = k := by
   obtain ⟨u, hu⟩ := hP T
   exact (hu h).trans (hu k).symm
+
+/-- Initiality transports from a pointed relation to a retract.
+An isomorphism supplies the pointwise retraction used here. -/
+theorem initial_of_iso {P Q : PtdRel} (initial : Initial Q)
+    (to : Hom P Q) (back : Hom Q P) (left : ∀ x, back.f (to.f x) = x) :
+    Initial P := by
+  intro T
+  obtain ⟨out, unique⟩ := initial T
+  refine ⟨comp out to, fun other => ?_⟩
+  apply hom_ext
+  funext x
+  have same := congrArg (fun h : Hom Q T => h.f (to.f x)) (unique (comp other back))
+  exact (congrArg other.f (left x)).symm.trans same
+
+/-- A decidable two-point carrier with exactly the designated directed
+edge is a retract of the canonical initial object. -/
+theorem initial_of_two_points (P : PtdRel) [DecidableEq P.X] (distinct : P.a ≠ P.b)
+    (covers : ∀ x, x = P.a ∨ x = P.b)
+    (edge : ∀ x y, P.r x y → x = P.a ∧ y = P.b) : Initial P := by
+  let read (x : P.X) : Bool := if x = P.a then false else true
+  let write (b : Bool) : P.X := if b then P.b else P.a
+  have atA : read P.a = false := ite_eq_left rfl
+  have atB : read P.b = true := ite_eq_right distinct.symm
+  let to : Hom P d2 := ⟨read, atA, atB, fun x y h =>
+    ⟨(congrArg read (edge x y h).1).trans atA, (congrArg read (edge x y h).2).trans atB⟩⟩
+  let back : Hom d2 P := ⟨write, rfl, rfl, fun _ _ h =>
+    h.1.symm ▸ h.2.symm ▸ P.w⟩
+  apply initial_of_iso d2_initial to back
+  intro x
+  rcases covers x with eq | eq
+  · subst x
+    change write (read P.a) = P.a
+    rw [atA]
+    rfl
+  · subst x
+    change write (read P.b) = P.b
+    rw [atB]
+    rfl
 
 /-- Every endomorphism of an initial object is the identity. -/
 theorem initial_unique_endo {P : PtdRel} (hP : Initial P) (h : Hom P P) : h = idH P :=
@@ -247,45 +289,14 @@ theorem initial_edge_iff {P : PtdRel} (hP : Initial P) (x y : P.X) :
     subst hy
     exact P.w
 
-/-- Initiality transfers across any pointed-relation isomorphism. -/
-theorem initial_of_iso {P Q : PtdRel} (hP : Initial P)
-    (f : Hom P Q) (g : Hom Q P)
-    (hfg : comp f g = idH Q) (hgf : comp g f = idH P) : Initial Q := by
-  intro T
-  obtain ⟨u, hu⟩ := hP T
-  refine ⟨comp u g, ?_⟩
-  intro h'
-  have heq : comp h' f = u := hu (comp h' f)
-  apply hom_ext
-  funext y
-  have hy : f.f (g.f y) = y := congrArg (fun k : Hom Q Q => k.f y) hfg
-  have h1 : h'.f (f.f (g.f y)) = u.f (g.f y) :=
-    congrArg (fun k : Hom P T => k.f (g.f y)) heq
-  rw [hy] at h1
-  exact h1
-
-/-- Rigidity of `D2`: any endomap preserving `D2` is the identity (absorbed from
-retired `0.0.1.3.0.CarrierCut`; reflection `←` is not needed). -/
-theorem oriented_rigid (g : Bool → Bool)
-    (h : ∀ x y, D2 x y → D2 (g x) (g y)) : ∀ x, g x = x := by
-  have hft : D2 (g false) (g true) := h false true ⟨rfl, rfl⟩
-  intro x
-  cases x with
-  | false => exact hft.1
-  | true => exact hft.2
-
 /-- The wide object on the two-point carrier `Fin 2` is initial. -/
-theorem wideObj_zero_initial : Initial (wideObj 0) :=
-  initial_of_iso d2_initial
-    ⟨fun b => cond b ⟨1, by decide⟩ ⟨0, by decide⟩, rfl, rfl, by
-      rintro x y ⟨hx, hy⟩; subst hx; subst hy; exact ⟨rfl, rfl⟩⟩
-    ⟨fun t => match t with | ⟨0, _⟩ => false | ⟨_ + 1, _⟩ => true, rfl, rfl, by
-      rintro x y ⟨hx, hy⟩; subst hx; subst hy; exact ⟨rfl, rfl⟩⟩
-    (hom_ext (funext fun t => match t with
-      | ⟨0, _⟩ => rfl
-      | ⟨1, _⟩ => rfl
-      | ⟨n + 2, hn⟩ => absurd hn (by omega)))
-    (hom_ext (funext fun b => by cases b <;> rfl))
+theorem wideObj_zero_initial : Initial (wideObj 0) := by
+  letI : DecidableEq (wideObj 0).X := inferInstanceAs (DecidableEq (Fin 2))
+  apply initial_of_two_points (wideObj 0)
+  · decide
+  · change ∀ x : Fin 2, x = 0 ∨ x = 1
+    decide
+  · exact fun _ _ edge => edge
 
 /-- Correction to the legacy sentence: out of `wideObj 0` any two morphisms are equal, so
 "admits two distinct morphisms out" fails at `n = 0`. -/
@@ -349,3 +360,29 @@ theorem witnessed_endpoints (P : PtdRel) (h : Irrefl P.r) : P.a ≠ P.b :=
 #print axioms witnessed_endpoints
 
 end Aleph.PointedRelations
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.PointedRelations.d2_map_not_injective_into_loop
+#print axioms Aleph.PointedRelations.d2_unique_endo
+#print axioms Aleph.PointedRelations.initial_a_ne_b
+#print axioms Aleph.PointedRelations.initial_carrier_bool
+#print axioms Aleph.PointedRelations.initial_edge_iff
+#print axioms Aleph.PointedRelations.initial_of_iso
+#print axioms Aleph.PointedRelations.initial_of_two_points
+#print axioms Aleph.PointedRelations.initial_toBool_unique
+#print axioms Aleph.PointedRelations.initial_unique
+#print axioms Aleph.PointedRelations.initial_unique_endo
+#print axioms Aleph.PointedRelations.larger_not_initial
+#print axioms Aleph.PointedRelations.pointed_rigid
+#print axioms Aleph.PointedRelations.ptd_on_every_larger_carrier
+#print axioms Aleph.PointedRelations.s2_not_initial
+#print axioms Aleph.PointedRelations.swap_not_hom_s2
+#print axioms Aleph.PointedRelations.swap_preserves_s2
+#print axioms Aleph.PointedRelations.wideHomA_ne_wideHomB
+#print axioms Aleph.PointedRelations.wideObj_initial_iff
+#print axioms Aleph.PointedRelations.wideObj_irrefl
+#print axioms Aleph.PointedRelations.wideObj_succ_two_distinct
+#print axioms Aleph.PointedRelations.wideObj_zero_initial
+#print axioms Aleph.PointedRelations.wideObj_zero_morphisms_equal
+#print axioms Aleph.PointedRelations.witnessed_endpoints

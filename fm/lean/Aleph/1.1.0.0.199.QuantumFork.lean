@@ -2,7 +2,7 @@ import Aleph.«0.0.2.5.0.UnnamedStructure»
 import WitnessedDifference.DropOneImports
 import Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»
 
-namespace Unnamed.QuantumFork
+namespace Aleph.Unpointed.QuantumFork
 
 open scoped WitnessedDifference.DropOneImports
 open WitnessedDifference.DropOneImports (scaledSwapG halfStep1 gaussian_half_steps)
@@ -103,7 +103,7 @@ theorem scalar_half_exchange_requires_root {K : Type} [Lean.Grind.CommRing K] (a
            rw [Ring.sub_eq_add_neg, AddCommMonoid.add_assoc, Ring.neg_add_cancel, Semiring.add_zero]
          _ = d := by rw [h, AddCommMonoid.zero_add]
   rw [← had] at h2
-  exact Unnamed.QuantumFork.antisymmetric_square a b h1 h2
+  exact Aleph.Unpointed.QuantumFork.antisymmetric_square a b h1 h2
 
 theorem scalar_half_exchange_of_root {K : Type} [Lean.Grind.Field K] (twoNe : (1 : K) + 1 ≠ 0)
     (i : K) (hi : i * i = -1) :
@@ -235,17 +235,17 @@ theorem no_full_recovery_from_retraction (r : HermitianMass → MassPair)
     rw [← inv (embed (r phasePlus)), ret, inv]
   exact (by decide : (0 : Int) ≠ 1) (congrArg (fun q : HermitianMass => q.coherence.im) e)
 
-end Unnamed.QuantumFork
+end Aleph.Unpointed.QuantumFork
 
-#print axioms Unnamed.QuantumFork.no_internal_half_exchange
-#print axioms Unnamed.QuantumFork.four_point_half_exchange
-#print axioms Unnamed.QuantumFork.half_exchange_needs_four
-#print axioms Unnamed.QuantumFork.antisymmetric_square
-#print axioms Unnamed.QuantumFork.scalar_half_exchange_requires_root
-#print axioms Unnamed.QuantumFork.scalar_half_exchange_of_root
-#print axioms Unnamed.QuantumFork.field_half_exchange_iff
-#print axioms Unnamed.QuantumFork.gaussian_half_exchange
-#print axioms Unnamed.QuantumFork.diagonal_retract
-#print axioms Unnamed.QuantumFork.sign_average_gives_retraction
-#print axioms Unnamed.QuantumFork.phase_lost
-#print axioms Unnamed.QuantumFork.no_full_recovery_from_retraction
+#print axioms Aleph.Unpointed.QuantumFork.no_internal_half_exchange
+#print axioms Aleph.Unpointed.QuantumFork.four_point_half_exchange
+#print axioms Aleph.Unpointed.QuantumFork.half_exchange_needs_four
+#print axioms Aleph.Unpointed.QuantumFork.antisymmetric_square
+#print axioms Aleph.Unpointed.QuantumFork.scalar_half_exchange_requires_root
+#print axioms Aleph.Unpointed.QuantumFork.scalar_half_exchange_of_root
+#print axioms Aleph.Unpointed.QuantumFork.field_half_exchange_iff
+#print axioms Aleph.Unpointed.QuantumFork.gaussian_half_exchange
+#print axioms Aleph.Unpointed.QuantumFork.diagonal_retract
+#print axioms Aleph.Unpointed.QuantumFork.sign_average_gives_retraction
+#print axioms Aleph.Unpointed.QuantumFork.phase_lost
+#print axioms Aleph.Unpointed.QuantumFork.no_full_recovery_from_retraction

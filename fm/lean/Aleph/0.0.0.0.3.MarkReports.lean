@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.1.Relation»
+import Aleph.«0.0.0.0.2.Relation»
 
 /-!
 # Aleph.Report — reports and demands
@@ -21,6 +21,8 @@ a dimension.
 
 Terms: the source, the report codomain, and the answer type are supplied.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Report
 

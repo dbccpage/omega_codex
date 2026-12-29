@@ -1,5 +1,5 @@
 import Aleph.Sciences.Relativity.BoxReggeAction
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 Integer quarter-turn deficits on a supplied finite table of box hinges. A zone

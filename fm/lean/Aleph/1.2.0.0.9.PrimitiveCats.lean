@@ -381,14 +381,12 @@ endofunction preserving and reflecting the relation. -/
 def IsRelAuto (r : Bool → Bool → Prop) (f : Bool → Bool) : Prop :=
   BoolBijective f ∧ ∀ x y, r x y ↔ r (f x) (f y)
 
-/-- Unpointed rigidity of the oriented relation: any endofunction
-preserving and reflecting `D2` fixes both elements (restatement of
-`PrimDiff.oriented_rigid`). -/
+/-- An endofunction preserving and reflecting `D2` fixes both elements. -/
 theorem d2_autos (f : Bool → Bool)
     (hiff : ∀ x y, PrimDiff.D2 x y ↔ PrimDiff.D2 (f x) (f y)) :
     f false = false ∧ f true = true :=
-  ⟨PrimDiff.oriented_rigid f hiff false,
-   PrimDiff.oriented_rigid f hiff true⟩
+  let fixes := PrimDiff.oriented_rigid f (fun x y => (hiff x y).mp)
+  ⟨fixes false, fixes true⟩
 
 /-- The swap preserves and reflects `S2` (reused from `PrimDiff`). -/
 theorem s2_swap_auto :

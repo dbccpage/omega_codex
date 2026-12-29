@@ -1,23 +1,21 @@
-import Aleph.«0.0.0.0.0.Mark»
-import Aleph.«0.0.0.0.1.Relation»
-import Aleph.«0.0.0.0.2.Reports»
-import Aleph.«0.0.0.0.3.Obstruction»
-import Aleph.«0.0.0.0.5.TeachingInterface»
-import Aleph.«0.0.0.0.6.CriterionRetention»
-import Aleph.«0.0.0.0.7.ClassicalCriterionInfimum»
-import Aleph.«0.0.0.0.8.MagmoidalLawvere»
-import Aleph.«0.0.0.0.4.Refinement»
+import Aleph.«0.0.0.0.1.Mark»
+import Aleph.«0.4.4.0.2.AuthIncompleteness»
+import Aleph.«0.0.0.0.2.Relation»
+import Aleph.«0.0.0.0.3.MarkReports»
+import Aleph.«0.0.0.0.4.FiberObstruction»
+import Aleph.«0.0.0.0.7.CriterionRetention»
+import Aleph.«0.0.0.0.5.Refinement»
+import Aleph.«0.0.0.0.6.TeachingInterface»
 import Aleph.«0.0.1.0.0.PointedRelations»
 import Aleph.«0.0.1.1.0.BooleanDifference»
 import Aleph.«0.0.1.2.0.Apartness»
 import Aleph.«0.0.2.0.0.PointedInitiality»
-import Aleph.«0.0.2.0.1.OccurrenceSupport»
+import Aleph.«0.0.2.1.4.OccurrenceSupport»
 import Aleph.«0.0.2.1.0.PrimitiveDifference»
 import Aleph.«0.0.2.1.1.ZeroEquivalence»
 import Aleph.«0.0.2.1.2.ApartnessSchemaPrices»
-import Aleph.«0.0.2.1.3.PositiveApartness»
+import Aleph.«0.0.2.3.3.PositiveApartness»
 import Aleph.«0.0.2.2.0.DifferenceVocabulary»
-import Aleph.«0.0.2.2.1.PrimitiveVocabulary»
 import Aleph.«0.1.0.0.0.ExtensionLabels»
 import Aleph.«0.1.1.0.0.GeneratedCounting»
 import Aleph.«0.1.1.0.1.PairQuotient»
@@ -289,9 +287,7 @@ import Aleph.«0.8.6.1.1.ChannelsFrontier»
 import Aleph.«0.0.2.3.0.PrimDiff»
 import Aleph.«0.0.2.3.1.PrimitiveCore»
 import Aleph.«0.0.2.3.2.DiffInterface»
-import Aleph.«0.0.2.3.3.DerivationBasic»
-import Aleph.«0.0.2.4.0.RelationFoundations»
-import Aleph.«0.0.2.4.1.UnaryDescent»
+import Aleph.«0.1.3.0.1.DerivationBasic»
 import Aleph.«0.2.4.0.10.PointedOccurrence»
 import Aleph.«0.2.4.0.11.PointedOccurrenceCompat»
 import Aleph.«0.2.4.0.12.PrimitiveWitness»
@@ -324,8 +320,6 @@ import Aleph.«0.3.5.0.1.CueWindows»
 import Aleph.«0.3.5.0.3.KeepEndorsement»
 import Aleph.«0.3.5.0.4.Participation»
 import Aleph.«0.4.4.0.10.CanonicalMinimizer»
-import Aleph.«0.4.4.0.100.PrimDiff»
-import Aleph.«0.4.4.0.101.PrimitiveCore»
 import Aleph.«0.4.4.0.102.Progress»
 import Aleph.«0.4.4.0.103.19L57G1Quot»
 import Aleph.«0.4.4.0.105.Raise»
@@ -366,7 +360,6 @@ import Aleph.«0.4.4.0.143.WeightProfile»
 import Aleph.«0.4.4.0.16.Completion»
 import Aleph.«0.4.4.0.17.Compression»
 import Aleph.«0.4.4.0.18.Constitution»
-import Aleph.«0.4.4.0.2.AuthIncompleteness»
 import Aleph.«0.4.4.0.23.Core»
 import Aleph.«0.4.4.0.26.CountTransport»
 import Aleph.«0.4.4.0.27.Counting»
@@ -374,7 +367,6 @@ import Aleph.«0.4.4.0.29.Composing»
 import Aleph.«0.4.4.0.3.AuthorizationComparison»
 import Aleph.«0.4.4.0.33.DerivationG1Class»
 import Aleph.«0.4.4.0.38.DerivationQuot»
-import Aleph.«0.4.4.0.39.DiffInterface»
 import Aleph.«0.4.4.0.4.Balance»
 import Aleph.«0.4.4.0.40.DirectTM»
 import Aleph.«0.4.4.0.42.Erasure»
@@ -504,15 +496,13 @@ The original section identifiers below point into the Cosmos DAG.
 
 | Module | Source section or construction |
 | --- | --- |
-| `Aleph.«0.0.0.0.0.Mark»` | inhabited one-token presentation `Aleph.Mark.Presentation` = `Unit`; empty carrier `Aleph.EmptyCarrier.Presentation` = `Empty` |
-| `Aleph.«0.0.0.0.1.Relation»` | `ofComparison`, trivial relation on the mark, `Irrefl`, `Witnessed` |
-| `Aleph.«0.0.0.0.2.Reports»` | `Report`, `Demand`, one-valued occasion report |
-| `Aleph.«0.0.0.0.3.Obstruction»` | `O`, `Factors`, `Cert`, empty-source counterexample |
-| `Aleph.«0.0.0.0.6.CriterionRetention»` | criterion-relative retention, judged recovery, and composition; analysis-free bridge for tower constructions |
-| `Aleph.«0.0.0.0.7.ClassicalCriterionInfimum»` | classical finite nested infimum attainment (isolated from `Relation`) |
-| `Aleph.«0.0.0.0.8.MagmoidalLawvere»` | substructural pointed magmoidal Lawvere fixed-point lemma (split from `MinusOne`) |
-| `Aleph.«0.0.0.0.4.Refinement»` | `Joint` pairs the report with the demanded answer |
-| `Aleph.«0.0.0.0.5.TeachingInterface»` | single-comparison specialization of `O`; not a replacement for separate codomains |
+| `Aleph.«0.0.0.0.1.Mark»` | inhabited one-token presentation `Aleph.Mark.Presentation` = `Unit`; empty carrier `Aleph.EmptyCarrier.Presentation` = `Empty` |
+| `Aleph.«0.0.0.0.2.Relation»` | `ofComparison`, trivial relation on the mark, `Irrefl`, `Witnessed` |
+| `Aleph.«0.0.0.0.3.MarkReports»` | `Report`, `Demand`, one-valued occasion report |
+| `Aleph.«0.0.0.0.4.FiberObstruction»` | `O`, `Factors`, `Cert`, empty-source counterexample |
+| `Aleph.«0.0.0.0.7.CriterionRetention»` | criterion-relative retention, judged recovery, and composition; analysis-free bridge for tower constructions |
+| `Aleph.«0.0.0.0.5.Refinement»` | `Joint` pairs the report with the demanded answer |
+| `Aleph.«0.0.0.0.6.TeachingInterface»` | single-comparison specialization of `O`; not a replacement for separate codomains |
 | `Aleph.«0.9.1.0.0.AnaPaperAdapters»` | paper-facing applications of canonical declarations |
 | `Aleph.«0.0.1.0.0.PointedRelations»` | `aleph:sec_0A` Pre-Genesis core |
 | `Aleph.«0.1.2.0.0.TwoPointIndexObstruction»` | PreGen carrier; inner product, completeness, bounded operators, ℓ², and closed subspaces are not supplied |
@@ -524,7 +514,7 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.1.1.2.0.SignedDifference»` | `aleph:sec_3` signed difference |
 | `Aleph.«0.1.1.3.0.RatioResidual»` | `aleph:sec_3` ratio and modulus |
 | `Aleph.«0.0.1.2.0.Apartness»` | `aleph:sec_3A` apartness interface |
-| `Aleph.«0.0.0.0.0.Mark»` | `aleph:sec_3A` empty expression carries no report |
+| `Aleph.«0.0.0.0.1.Mark»` | `aleph:sec_3A` empty expression carries no report |
 | `Aleph.«0.2.0.0.0.ReportTerms»` | `aleph:sec_3A` four terms on a report system |
 | `Aleph.«0.2.0.1.0.EmptyReportBoundary»` | `aleph:sec_3A` report term taken on before the empty carrier supports it |
 | `Aleph.«0.2.0.1.1.RetainBoundary»` | `aleph:sec_3A` retain term taken on before the counted list supports it |
@@ -532,6 +522,7 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.2.0.1.3.RenewBoundary»` | `aleph:sec_3A` renew term taken on before the one-shot carrier supports it |
 | `Aleph.«0.2.0.1.4.InitialReportBoundary»` | `aleph:sec_3A` initial report taken on before the one-point carrier supports it |
 | `Aleph.«0.1.1.0.0.GeneratedCounting»` | `aleph:sec_3A` generated counting and addition |
+| `Aleph.«0.0.1.1.0.BooleanDifference»` | `aleph:sec_3A` directed cut and symmetric link |
 | `Aleph.«0.2.1.2.0.FeatureReports»` | `aleph:sec_4` reports as lists of added features |
 | `Aleph.«0.3.0.0.0.SeparatingLessons»` | `aleph:sec_5` terms and the learner |
 | `Aleph.«0.3.0.1.0.ActivePairLedger»` | `aleph:sec_6` finite listing and mistake budget |
@@ -582,5 +573,5 @@ and `fm/lean/AnomalonCosmos/Authorization/AuthIncompleteness`.
 They do not add Cosmos DAG section claims.
 Some of those modules stay on disk and are not imported here.
 Their pfp `Derivation` imports declare the same `Derivation` names as
-Aleph.«0.0.2.3.3.DerivationBasic», or another import is not a lake root.
+Aleph.«0.1.3.0.1.DerivationBasic», or another import is not a lake root.
 -/

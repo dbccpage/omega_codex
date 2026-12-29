@@ -1,4 +1,4 @@
-import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.1.3.0.1.DerivationBasic»
 import Aleph.«0.4.4.0.64.Inertia»
 
 /-!
@@ -107,7 +107,7 @@ theorem mark_progress (r : Regime) (hwf : r.wf) (i j : Nat)
             r.insts ++ [(r.forms.length, [j])], r.rules, r.reqs⟩ := by
     have h1 : applyItem r (.newForm 1) =
         some { r with forms := r.forms ++ [1] } := by
-      simp only [applyItem]
+      simp only [applyItem, Item.toEvent, stepE]
       rw [if_pos (by omega)]
     have hcond : r.forms.length < (r.forms ++ [1]).length ∧
         ([j] : List Nat).length = (r.forms ++ [1]).getD r.forms.length 0 ∧
@@ -126,7 +126,7 @@ theorem mark_progress (r : Regime) (hwf : r.wf) (i j : Nat)
         (.newInst r.forms.length [j]) =
         some ⟨r.data, r.forms ++ [1],
               r.insts ++ [(r.forms.length, [j])], r.rules, r.reqs⟩ := by
-      simp only [applyItem]
+      simp only [applyItem, Item.toEvent, stepE]
       rw [if_pos hcond]
       simp [insertNew_of_not_mem hfresh]
     calc applyDelta r [.newForm 1, .newInst r.forms.length [j]]

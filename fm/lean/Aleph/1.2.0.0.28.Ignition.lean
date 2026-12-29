@@ -1,4 +1,5 @@
-import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.1.3.1.1.ContextEvaluation»
+import Aleph.«0.1.3.0.1.DerivationBasic»
 import Aleph.«0.4.4.0.64.Inertia»
 import Aleph.«0.4.4.0.76.Mention»
 import Aleph.«0.4.4.0.102.Progress»
@@ -303,7 +304,7 @@ theorem applyItem_wf {r s : Regime} (hwf : r.wf) {it : Item}
         obtain ⟨h1, h2⟩ := hreq q hq
         exact ⟨h1, Nat.lt_succ_of_lt h2⟩
   | newForm a =>
-      simp only [applyItem] at h
+      simp only [applyItem, Item.toEvent, stepE] at h
       split at h
       · rename_i ha
         have hs : s = { r with forms := r.forms ++ [a] } := (Option.some.inj h).symm
@@ -331,7 +332,7 @@ theorem applyItem_wf {r s : Regime} (hwf : r.wf) {it : Item}
             exact ha
       · cases h
   | newInst f args =>
-      simp only [applyItem] at h
+      simp only [applyItem, Item.toEvent, stepE] at h
       split at h
       · rename_i hc
         have hs : s = { r with insts := insertNew r.insts (f, args) } :=
@@ -345,7 +346,7 @@ theorem applyItem_wf {r s : Regime} (hwf : r.wf) {it : Item}
           exact ⟨hc.1, hc.2.1, hc.2.2⟩
       · cases h
   | newRuleAll f =>
-      simp only [applyItem] at h
+      simp only [applyItem, Item.toEvent, stepE] at h
       split at h
       · rename_i hc
         have hs : s = { r with rules := insertNew r.rules f } := (Option.some.inj h).symm
@@ -382,14 +383,14 @@ theorem applyItem_rules {r s : Regime} {it : Item}
       subst hs
       rfl
   | newForm a =>
-      simp only [applyItem] at h
+      simp only [applyItem, Item.toEvent, stepE] at h
       split at h
       · have hs : s = { r with forms := r.forms ++ [a] } := (Option.some.inj h).symm
         subst hs
         rfl
       · cases h
   | newInst f args =>
-      simp only [applyItem] at h
+      simp only [applyItem, Item.toEvent, stepE] at h
       split at h
       · have hs : s = { r with insts := insertNew r.insts (f, args) } :=
           (Option.some.inj h).symm
@@ -587,7 +588,7 @@ theorem markDelta_applies {r : Regime} (hwf : r.wf) :
       (.newForm 1)
       = some ⟨r.data + 2, r.forms ++ [1], r.insts, r.rules,
               insertNew r.reqs (r.data, r.data + 1)⟩ := by
-    simp only [applyItem]
+    simp only [applyItem, Item.toEvent, stepE]
     rw [if_pos (Nat.le_refl 1)]
     rfl
   have hcond : r.forms.length < (r.forms ++ [1]).length ∧
@@ -603,7 +604,7 @@ theorem markDelta_applies {r : Regime} (hwf : r.wf) :
   have h2 : applyItem (⟨r.data + 2, r.forms ++ [1], r.insts, r.rules,
               insertNew r.reqs (r.data, r.data + 1)⟩ : Regime)
       (.newInst r.forms.length [r.data + 1]) = some (blockState r) := by
-    simp only [applyItem]
+    simp only [applyItem, Item.toEvent, stepE]
     rw [if_pos hcond]
     rw [insertNew_of_not_mem (fresh_mark_not_inst hwf)]
     unfold blockState
@@ -745,87 +746,6 @@ theorem idle_and_active_both_lawful {r : Regime} (hg : Good r) :
   ⟨rfl, block_replays hg, blockState_ne r⟩
 
 /-! ## 6. The residual bridge on the actual carrier -/
-
-/-- The admissible slots over `n` data: a hole, or an admitted datum. -/
-def slotOptions (n : Nat) : List (Option Nat) := none :: (List.range n).map some
-
-theorem mem_slotOptions {n : Nat} {s : Option Nat} :
-    s ∈ slotOptions n ↔ slotOk n s := by
-  cases s with
-  | none => simp [slotOptions, slotOk]
-  | some x => simp [slotOptions, slotOk]
-
-/-- All lists of a given length over a list of options. -/
-def tuples {α : Type} (opts : List α) : Nat → List (List α)
-  | 0 => [[]]
-  | n + 1 => opts.flatMap (fun o => (tuples opts n).map (fun l => o :: l))
-
-theorem mem_tuples {α : Type} (opts : List α) :
-    ∀ (n : Nat) (l : List α), l ∈ tuples opts n ↔ l.length = n ∧ ∀ x ∈ l, x ∈ opts
-  | 0, l => by
-      constructor
-      · intro h
-        have hl : l = [] := List.mem_singleton.mp h
-        subst hl
-        exact ⟨rfl, fun x hx => absurd hx List.not_mem_nil⟩
-      · rintro ⟨hl, _⟩
-        cases l with
-        | nil => exact List.mem_singleton.mpr rfl
-        | cons a t => exact absurd hl (Nat.succ_ne_zero _)
-  | n + 1, l => by
-      constructor
-      · intro h
-        have h' : l ∈ opts.flatMap (fun o => (tuples opts n).map (fun l => o :: l)) := h
-        simp only [List.mem_flatMap, List.mem_map] at h'
-        obtain ⟨o, ho, l', hl', rfl⟩ := h'
-        obtain ⟨hlen, hall⟩ := (mem_tuples opts n l').mp hl'
-        refine ⟨by show l'.length + 1 = n + 1; rw [hlen], ?_⟩
-        intro x hx
-        rcases List.mem_cons.mp hx with rfl | hx
-        · exact ho
-        · exact hall x hx
-      · rintro ⟨hlen, hall⟩
-        cases l with
-        | nil => exact absurd hlen.symm (Nat.succ_ne_zero n)
-        | cons o l' =>
-            show o :: l' ∈ opts.flatMap (fun o => (tuples opts n).map (fun l => o :: l))
-            simp only [List.mem_flatMap, List.mem_map]
-            refine ⟨o, hall o List.mem_cons_self, l', ?_, rfl⟩
-            exact (mem_tuples opts n l').mpr
-              ⟨Nat.succ.inj hlen, fun x hx => hall x (List.mem_cons_of_mem _ hx)⟩
-
-/-- The finite list of well-formed contexts of a regime. -/
-def ctxList (r : Regime) : List Ctx :=
-  (List.range r.forms.length).flatMap fun f =>
-    ((tuples (slotOptions r.data) (r.forms.getD f 0)).filter
-        (fun s => decide (none ∈ s))).map (fun s => ⟨f, s⟩)
-
-theorem mem_ctxList {r : Regime} {c : Ctx} : c ∈ ctxList r ↔ wfCtx r c := by
-  unfold ctxList wfCtx
-  simp only [List.mem_flatMap, List.mem_range, List.mem_map, List.mem_filter,
-    decide_eq_true_eq]
-  constructor
-  · rintro ⟨f, hf, s, ⟨hs, hhole⟩, rfl⟩
-    obtain ⟨hlen, hall⟩ := (mem_tuples _ _ s).mp hs
-    exact ⟨hf, hlen, hhole, fun x hx => mem_slotOptions.mp (hall x hx)⟩
-  · rintro ⟨hf, hlen, hhole, hok⟩
-    exact ⟨c.form, hf, c.slots,
-      ⟨(mem_tuples _ _ _).mpr ⟨hlen, fun x hx => mem_slotOptions.mpr (hok x hx)⟩, hhole⟩, rfl⟩
-
-/-- The question asked by one context: is the plug derivable? -/
-def question (r : Regime) (c : Ctx) : Nat → Nat :=
-  fun d => if derivable r (plug c d) then 1 else 0
-
-/-- The declared question family of a regime: one question per well-formed
-context.  This is the profile presentation, as represented data. -/
-def questions (r : Regime) : List (Nat → Nat) := (ctxList r).map (question r)
-
-theorem question_eq_iff (r : Regime) (c : Ctx) (d d' : Nat) :
-    question r c d = question r c d' ↔
-      (derivable r (plug c d) ↔ derivable r (plug c d')) := by
-  unfold question
-  by_cases h1 : derivable r (plug c d) <;> by_cases h2 : derivable r (plug c d') <;>
-    simp [h1, h2]
 
 /-- **Signature agreement is collapse**: the sealed `Compression`
 signature equality over the context family is exactly the sealed

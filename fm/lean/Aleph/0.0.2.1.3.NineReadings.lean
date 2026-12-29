@@ -1,6 +1,8 @@
 import Aleph.«0.0.2.1.2.ApartnessSchemaPrices»
 
 /-!
+AuthorityEffect: None.
+
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/NineReadings.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
 Declarations keep their statements. Imports of retired modules name the current owner.
 -/
@@ -109,6 +111,8 @@ Negative fixtures: the 51 countermodels are the fixtures for the implications th
 fail; `d2_not_symm`, `tri_not_cotrans`, `triSym_not_cotrans` show the laws `Bs`,
 `Bc` are not vacuous; `bl_nonvacuous` carries a located witness.
 -/
+
+set_option autoImplicit false
 
 namespace WitnessedDifference.NineReadings
 
@@ -1052,3 +1056,152 @@ theorem kind_tally :
   decide
 
 end WitnessedDifference.NineReadings
+
+/-! ## Public theorem axiom census -/
+
+#print axioms WitnessedDifference.NineReadings.D_iff_ne
+#print axioms WitnessedDifference.NineReadings.bl_iff_a_of_decidable
+#print axioms WitnessedDifference.NineReadings.bl_nonvacuous
+#print axioms WitnessedDifference.NineReadings.boolEmptyMerged_d
+#print axioms WitnessedDifference.NineReadings.boolEmptyMerged_not_e
+#print axioms WitnessedDifference.NineReadings.boolEmpty_d
+#print axioms WitnessedDifference.NineReadings.boolEmpty_e
+#print axioms WitnessedDifference.NineReadings.boolEmpty_not_a
+#print axioms WitnessedDifference.NineReadings.boolEmpty_not_c
+#print axioms WitnessedDifference.NineReadings.boolEmpty_not_w
+#print axioms WitnessedDifference.NineReadings.cell_sound
+#print axioms WitnessedDifference.NineReadings.clos_empty_id
+#print axioms WitnessedDifference.NineReadings.cotrans_auto_on_two
+#print axioms WitnessedDifference.NineReadings.d2Bare_a
+#print axioms WitnessedDifference.NineReadings.d2Bare_bc
+#print axioms WitnessedDifference.NineReadings.d2Bare_bl
+#print axioms WitnessedDifference.NineReadings.d2Bare_not_bs
+#print axioms WitnessedDifference.NineReadings.d2Bare_not_c
+#print axioms WitnessedDifference.NineReadings.d2Bare_not_f
+#print axioms WitnessedDifference.NineReadings.d2Merged_a
+#print axioms WitnessedDifference.NineReadings.d2Merged_bc
+#print axioms WitnessedDifference.NineReadings.d2Merged_bl
+#print axioms WitnessedDifference.NineReadings.d2Merged_not_e
+#print axioms WitnessedDifference.NineReadings.d2ProtectedMerged_f
+#print axioms WitnessedDifference.NineReadings.d2ProtectedMerged_not_e
+#print axioms WitnessedDifference.NineReadings.d2Protected_f
+#print axioms WitnessedDifference.NineReadings.d2Protected_not_bs
+#print axioms WitnessedDifference.NineReadings.d2_edge
+#print axioms WitnessedDifference.NineReadings.d2_irrefl
+#print axioms WitnessedDifference.NineReadings.d2_not_symm
+#print axioms WitnessedDifference.NineReadings.e_empty_iff_d
+#print axioms WitnessedDifference.NineReadings.factors_through_point_iff
+#print axioms WitnessedDifference.NineReadings.imp_a_d
+#print axioms WitnessedDifference.NineReadings.imp_a_w
+#print axioms WitnessedDifference.NineReadings.imp_bc_a
+#print axioms WitnessedDifference.NineReadings.imp_bc_d
+#print axioms WitnessedDifference.NineReadings.imp_bc_w
+#print axioms WitnessedDifference.NineReadings.imp_bl_a
+#print axioms WitnessedDifference.NineReadings.imp_bl_d
+#print axioms WitnessedDifference.NineReadings.imp_bl_w
+#print axioms WitnessedDifference.NineReadings.imp_bs_a
+#print axioms WitnessedDifference.NineReadings.imp_bs_d
+#print axioms WitnessedDifference.NineReadings.imp_bs_w
+#print axioms WitnessedDifference.NineReadings.imp_c_w
+#print axioms WitnessedDifference.NineReadings.imp_e_d
+#print axioms WitnessedDifference.NineReadings.imp_f_a
+#print axioms WitnessedDifference.NineReadings.imp_f_c
+#print axioms WitnessedDifference.NineReadings.imp_f_d
+#print axioms WitnessedDifference.NineReadings.imp_f_w
+#print axioms WitnessedDifference.NineReadings.irred_empty_iff_ne
+#print axioms WitnessedDifference.NineReadings.irrefl_witness_ne
+#print axioms WitnessedDifference.NineReadings.kind_tally
+#print axioms WitnessedDifference.NineReadings.merger_erases
+#print axioms WitnessedDifference.NineReadings.merger_two
+#print axioms WitnessedDifference.NineReadings.nimp_a_bc
+#print axioms WitnessedDifference.NineReadings.nimp_a_bs
+#print axioms WitnessedDifference.NineReadings.nimp_a_c
+#print axioms WitnessedDifference.NineReadings.nimp_a_e
+#print axioms WitnessedDifference.NineReadings.nimp_a_f
+#print axioms WitnessedDifference.NineReadings.nimp_bc_bs
+#print axioms WitnessedDifference.NineReadings.nimp_bc_c
+#print axioms WitnessedDifference.NineReadings.nimp_bc_e
+#print axioms WitnessedDifference.NineReadings.nimp_bc_f
+#print axioms WitnessedDifference.NineReadings.nimp_bl_bc
+#print axioms WitnessedDifference.NineReadings.nimp_bl_bs
+#print axioms WitnessedDifference.NineReadings.nimp_bl_c
+#print axioms WitnessedDifference.NineReadings.nimp_bl_e
+#print axioms WitnessedDifference.NineReadings.nimp_bl_f
+#print axioms WitnessedDifference.NineReadings.nimp_bs_bc
+#print axioms WitnessedDifference.NineReadings.nimp_bs_c
+#print axioms WitnessedDifference.NineReadings.nimp_bs_e
+#print axioms WitnessedDifference.NineReadings.nimp_bs_f
+#print axioms WitnessedDifference.NineReadings.nimp_c_a
+#print axioms WitnessedDifference.NineReadings.nimp_c_bc
+#print axioms WitnessedDifference.NineReadings.nimp_c_bl
+#print axioms WitnessedDifference.NineReadings.nimp_c_bs
+#print axioms WitnessedDifference.NineReadings.nimp_c_d
+#print axioms WitnessedDifference.NineReadings.nimp_c_e
+#print axioms WitnessedDifference.NineReadings.nimp_c_f
+#print axioms WitnessedDifference.NineReadings.nimp_d_a
+#print axioms WitnessedDifference.NineReadings.nimp_d_bc
+#print axioms WitnessedDifference.NineReadings.nimp_d_bl
+#print axioms WitnessedDifference.NineReadings.nimp_d_bs
+#print axioms WitnessedDifference.NineReadings.nimp_d_c
+#print axioms WitnessedDifference.NineReadings.nimp_d_e
+#print axioms WitnessedDifference.NineReadings.nimp_d_f
+#print axioms WitnessedDifference.NineReadings.nimp_d_w
+#print axioms WitnessedDifference.NineReadings.nimp_e_a
+#print axioms WitnessedDifference.NineReadings.nimp_e_bc
+#print axioms WitnessedDifference.NineReadings.nimp_e_bl
+#print axioms WitnessedDifference.NineReadings.nimp_e_bs
+#print axioms WitnessedDifference.NineReadings.nimp_e_c
+#print axioms WitnessedDifference.NineReadings.nimp_e_f
+#print axioms WitnessedDifference.NineReadings.nimp_e_w
+#print axioms WitnessedDifference.NineReadings.nimp_f_bc
+#print axioms WitnessedDifference.NineReadings.nimp_f_bs
+#print axioms WitnessedDifference.NineReadings.nimp_f_e
+#print axioms WitnessedDifference.NineReadings.nimp_w_a
+#print axioms WitnessedDifference.NineReadings.nimp_w_bc
+#print axioms WitnessedDifference.NineReadings.nimp_w_bl
+#print axioms WitnessedDifference.NineReadings.nimp_w_bs
+#print axioms WitnessedDifference.NineReadings.nimp_w_c
+#print axioms WitnessedDifference.NineReadings.nimp_w_d
+#print axioms WitnessedDifference.NineReadings.nimp_w_e
+#print axioms WitnessedDifference.NineReadings.nimp_w_f
+#print axioms WitnessedDifference.NineReadings.no_dec_cm_a_bl
+#print axioms WitnessedDifference.NineReadings.no_dec_cm_bc_bl
+#print axioms WitnessedDifference.NineReadings.no_dec_cm_bs_bl
+#print axioms WitnessedDifference.NineReadings.no_dec_cm_f_bl
+#print axioms WitnessedDifference.NineReadings.no_witness_on_subsingleton
+#print axioms WitnessedDifference.NineReadings.not_bc_of_not_a
+#print axioms WitnessedDifference.NineReadings.not_bl_of_not_a
+#print axioms WitnessedDifference.NineReadings.not_bs_of_not_a
+#print axioms WitnessedDifference.NineReadings.not_f_of_not_a
+#print axioms WitnessedDifference.NineReadings.prot_not_from_witness
+#print axioms WitnessedDifference.NineReadings.ret_not_from_witness
+#print axioms WitnessedDifference.NineReadings.s2Bare_bs
+#print axioms WitnessedDifference.NineReadings.s2Bare_not_c
+#print axioms WitnessedDifference.NineReadings.s2Bare_not_f
+#print axioms WitnessedDifference.NineReadings.s2Merged_bs
+#print axioms WitnessedDifference.NineReadings.s2Merged_not_e
+#print axioms WitnessedDifference.NineReadings.s2_irrefl
+#print axioms WitnessedDifference.NineReadings.s2_symm
+#print axioms WitnessedDifference.NineReadings.triProtected_f
+#print axioms WitnessedDifference.NineReadings.triProtected_not_bc
+#print axioms WitnessedDifference.NineReadings.triR_edge
+#print axioms WitnessedDifference.NineReadings.triR_irrefl
+#print axioms WitnessedDifference.NineReadings.triSym_bs
+#print axioms WitnessedDifference.NineReadings.triSym_edge
+#print axioms WitnessedDifference.NineReadings.triSym_irrefl
+#print axioms WitnessedDifference.NineReadings.triSym_not_bc
+#print axioms WitnessedDifference.NineReadings.triSym_not_cotrans
+#print axioms WitnessedDifference.NineReadings.triSym_symm
+#print axioms WitnessedDifference.NineReadings.tri_a
+#print axioms WitnessedDifference.NineReadings.tri_bl
+#print axioms WitnessedDifference.NineReadings.tri_not_bc
+#print axioms WitnessedDifference.NineReadings.tri_not_cotrans
+#print axioms WitnessedDifference.NineReadings.unitBare_not_a
+#print axioms WitnessedDifference.NineReadings.unitBare_not_c
+#print axioms WitnessedDifference.NineReadings.unitBare_not_d
+#print axioms WitnessedDifference.NineReadings.unitBare_not_e
+#print axioms WitnessedDifference.NineReadings.unitBare_w
+#print axioms WitnessedDifference.NineReadings.unitFull_c
+#print axioms WitnessedDifference.NineReadings.unitFull_not_a
+#print axioms WitnessedDifference.NineReadings.unitFull_not_d
+#print axioms WitnessedDifference.NineReadings.unitFull_not_e

@@ -750,7 +750,7 @@ theorem lggr_edgewise_uniformity_obstruction :
       ∀ c : CochainDiag 1,
         F ((cochainPD 1).classOf c) = (diagMap 1 c, weightMap 1 c)) := by
   obtain ⟨x, y, hrel, hne⟩ := weight_witness
-  exact ObstructionCore.PrimitiveDifference.localGreenGlobalRed_pair_obstruction_of_witness
+  exact ObstructionCore.PrimitiveDifference.pair_of_reads_does_not_descend_of_witness
     (cochainPD 1)
     (diagMap 1)
     (weightMap 1)
@@ -772,7 +772,7 @@ theorem lggr_edgewise_uniformity_obstruction_succ (n : Nat) :
         F ((cochainPD (Nat.succ n)).classOf c) =
           (diagMap (Nat.succ n) c, weightMap (Nat.succ n) c)) := by
   obtain ⟨x, y, hrel, hne⟩ := weight_witness_succ n
-  exact ObstructionCore.PrimitiveDifference.localGreenGlobalRed_pair_obstruction_of_witness
+  exact ObstructionCore.PrimitiveDifference.pair_of_reads_does_not_descend_of_witness
     (cochainPD (Nat.succ n))
     (diagMap (Nat.succ n))
     (weightMap (Nat.succ n))

@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.1.Relation»
+import Aleph.«0.0.0.0.2.Relation»
 
 /-!
 # Criterion-relative retention and recovery
@@ -112,35 +112,30 @@ theorem judgedRecovery_comp
   rw [middle_exact]
   exact hXY x
 
-/-- Composition of two *judged* recoveries, explicitly pricing retention of
-`sourceCompare` by `downYX` and transitivity of `SameAt sourceCompare`. -/
-theorem judgedRecovery_comp_judged
+/-- Two judged recoveries compose when the downward map preserves
+the middle judgment and the source judgment is transitive. -/
+theorem judgedRecovery_comp_of_retains
     {X : Type u} {Y : Type v} {Z : Type w} {R : Type x} {A : Type y}
     {sourceCompare : X → X → R} {middleCompare : Y → Y → R}
     {judge : A → R → Prop} {criterion : A}
     {upXY : X → Y} {downYX : Y → X} {upYZ : Y → Z} {downZY : Z → Y}
     (hXY : JudgedRecovery sourceCompare judge criterion upXY downYX)
     (hYZ : JudgedRecovery middleCompare judge criterion upYZ downZY)
-    (hRet : RetainsAt middleCompare sourceCompare judge criterion downYX)
-    (hTrans : ∀ a b c,
-      SameAt sourceCompare judge criterion a b →
-      SameAt sourceCompare judge criterion b c →
-      SameAt sourceCompare judge criterion a c) :
+    (keep : RetainsAt middleCompare sourceCompare judge criterion downYX)
+    (trans : ∀ {a b c}, SameAt sourceCompare judge criterion a b →
+      SameAt sourceCompare judge criterion b c → SameAt sourceCompare judge criterion a c) :
     JudgedRecovery sourceCompare judge criterion
-      (fun x => upYZ (upXY x)) (fun z => downYX (downZY z)) := by
-  intro x
-  exact hTrans _ (downYX (upXY x)) x (hRet _ _ (hYZ (upXY x))) (hXY x)
+      (fun x => upYZ (upXY x)) (fun z => downYX (downZY z)) :=
+  fun x => trans (keep _ _ (hYZ (upXY x))) (hXY x)
 
+/-- The first-coordinate judgment distinguishes two classes while allowing
+recovery to change the second coordinate inside either class. -/
 theorem judgedRecovery_does_not_force_exact :
-    ∃ (compare : Bool → Bool → Unit) (judge : Unit → Unit → Prop)
-      (up : Bool → Unit) (down : Unit → Bool),
-      JudgedRecovery compare judge () up down ∧ ¬ ExactRecovery up down := by
-  refine ⟨fun _ _ => (), fun _ _ => True, fun _ => (), fun _ => false, ?_, ?_⟩
-  · intro x
-    trivial
-  · intro exact
-    have := exact true
-    cases this
+    ∃ (up : Bool × Bool → Bool) (down : Bool → Bool × Bool),
+      JudgedRecovery (fun x y => (x.1, y.1)) (fun _ p => p.1 = p.2) () up down ∧
+      ¬ ExactRecovery up down := by
+  refine ⟨Prod.fst, fun b => (b, false), fun _ => rfl, ?_⟩
+  exact fun h => Bool.false_ne_true (congrArg Prod.snd (h (false, true)))
 
 /-- Stronger counterexample using a nontrivial equivalence relation (agreement
 on the first coordinate of `Bool × Bool`). -/
@@ -165,7 +160,7 @@ theorem judgedRecovery_nontrivial_not_exact :
 #print axioms exactRecovery_implies_judgedRecovery
 #print axioms retainsAt_comp
 #print axioms judgedRecovery_comp
-#print axioms judgedRecovery_comp_judged
+#print axioms judgedRecovery_comp_of_retains
 #print axioms judgedRecovery_does_not_force_exact
 #print axioms judgedRecovery_nontrivial_not_exact
 #print axioms retainsAt_iff_preserves

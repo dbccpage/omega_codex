@@ -1,6 +1,6 @@
 import Aleph.«1.1.0.0.199.QuantumFork»
 
-namespace Unnamed.QuantumFork
+namespace Aleph.Unpointed.QuantumFork
 
 /-- Four places suffice for any supplied single pair, even when
 its own equality is undecidable. The extra bit is the cycle position. -/
@@ -28,7 +28,7 @@ theorem retraction_loses_imaginary_coherence (r : HermitianMass → MassPair)
     ∃ p q : HermitianMass, r p = r q ∧ p.coherence.im ≠ q.coherence.im :=
   ⟨phasePlus, embed (r phasePlus), (retract _).symm, by change (1 : Int) ≠ 0; decide⟩
 
-end Unnamed.QuantumFork
+end Aleph.Unpointed.QuantumFork
 
-#print axioms Unnamed.QuantumFork.half_exchange_on_four
-#print axioms Unnamed.QuantumFork.retraction_loses_imaginary_coherence
+#print axioms Aleph.Unpointed.QuantumFork.half_exchange_on_four
+#print axioms Aleph.Unpointed.QuantumFork.retraction_loses_imaginary_coherence

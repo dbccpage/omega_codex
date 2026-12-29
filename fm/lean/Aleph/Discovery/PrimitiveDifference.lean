@@ -450,7 +450,7 @@ theorem not_invariantCongruent_of_zeroRel_ne
   intro hcongr
   exact hne (hcongr x y hxy)
 
-theorem localGreenGlobalRed_pair_obstruction
+theorem pair_of_reads_does_not_descend
     (P : PrimitiveDifference α β) (φ : α → γ) (ψ : α → η)
     (hφ : P.InvariantCongruent φ)
     (hψ : ¬ P.InvariantCongruent ψ) :
@@ -462,7 +462,7 @@ theorem localGreenGlobalRed_pair_obstruction
   · exact (invariantFactor_exists_iff_invariantCongruent P φ).mpr hφ
   · exact invariantPair_no_factor_of_right_not_invariant P φ ψ hψ
 
-theorem localGreenGlobalRed_pair_obstruction_of_witness
+theorem pair_of_reads_does_not_descend_of_witness
     (P : PrimitiveDifference α β) (φ : α → γ) (ψ : α → η)
     (hφ : P.InvariantCongruent φ)
     {x y : α} (hxy : P.ZeroRel x y) (hne : ψ x ≠ ψ y) :
@@ -470,7 +470,7 @@ theorem localGreenGlobalRed_pair_obstruction_of_witness
         ∀ x : α, F (P.classOf x) = φ x) ∧
       ¬ (∃ F : P.ResidualQuotient → γ × η,
         ∀ x : α, F (P.classOf x) = (φ x, ψ x)) := by
-  exact localGreenGlobalRed_pair_obstruction P φ ψ hφ
+  exact pair_of_reads_does_not_descend P φ ψ hφ
     (not_invariantCongruent_of_zeroRel_ne P ψ hxy hne)
 
 theorem localGreenGlobalRed_pair_witness_and_obstruction
@@ -486,7 +486,7 @@ theorem localGreenGlobalRed_pair_witness_and_obstruction
   refine ⟨hφ x y hxy, ?_, ?_⟩
   · intro hpair
     exact hne (congrArg Prod.snd hpair)
-  · exact localGreenGlobalRed_pair_obstruction_of_witness P φ ψ hφ hxy hne
+  · exact pair_of_reads_does_not_descend_of_witness P φ ψ hφ hxy hne
 
 def contextFingerprintPD (κ : Type z) (φ : α → γ) :
     PrimitiveDifference (κ × α) Prop where
@@ -537,7 +537,7 @@ theorem localGreenGlobalRed_context_obstruction_of_witness
         ∀ s : κ × α,
           F ((contextFingerprintPD κ φ).classOf s) =
             (contextLocal (κ := κ) φ s, contextGlobal (κ := κ) ψ s)) := by
-  exact localGreenGlobalRed_pair_obstruction_of_witness
+  exact pair_of_reads_does_not_descend_of_witness
     (contextFingerprintPD κ φ)
     (contextLocal (κ := κ) φ)
     (contextGlobal (κ := κ) ψ)

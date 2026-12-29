@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 `Mind` is a carrier of feature reports, a memory list, and a belief field,

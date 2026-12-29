@@ -45,7 +45,7 @@ set_option autoImplicit false
 
 namespace OmegaCodex.Computation.BoundaryProjectionBridge
 
-open OmegaCodex.ZeroEquivalence
+open Aleph.ZeroEquivalence
 open OmegaCodex.Computation.CountDerivLowerBounds
 
 /-! ## Part 1. Commutative Additive Monoid Targets and Finite Pushforward `q_* w` -/

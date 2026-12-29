@@ -1,5 +1,5 @@
 import Aleph.«0.2.3.1.2.ObservationalAdequacy»
-import Aleph.«0.0.0.0.4.Refinement»
+import Aleph.«0.0.0.0.5.Refinement»
 import Aleph.«0.1.5.0.0.ReportCapacity»
 
 /-!
@@ -14,11 +14,11 @@ Piece 1 of the piece-by-piece expansion of `Aleph.Discovery` from
 This module is the finite fiber/report residue that the existing owners do
 not already state, recovered at statement level before writing:
 
-- `Aleph.Obstruction` (`0.0.0.0.3.Obstruction`) owns `O`, `Factors`
+- `Aleph.Obstruction` (`0.0.0.0.4.FiberObstruction`) owns `O`, `Factors`
   (decoder on the whole report type), `Cert`, `ReportKernel`,
   `RealizedReportFiber`, and decode-from-realized-quotient iff fiber
   constancy (`realized_fiber_decode_iff`).
-- `Aleph.Refinement` (`0.0.0.0.4.Refinement`) owns the joint report
+- `Aleph.Refinement` (`0.0.0.0.5.Refinement`) owns the joint report
   `Joint`, `joint_adequate` (both coordinates factor through `Joint`),
   and `joint_eq_iff`; this module uses `Joint` directly, with no local
   copy.

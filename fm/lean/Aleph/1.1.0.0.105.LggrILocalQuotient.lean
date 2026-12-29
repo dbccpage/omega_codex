@@ -240,7 +240,7 @@ theorem quotient_right_inverse (q : OmegaQuotient) : toOmegaQuotient (fromOmegaQ
 
 theorem descent_correspondence {γ : Type} (φ : EvalTriple → γ) :
     (∃ F : SourceQuotient → γ, ∀ x, F (OmegaCore.PrimitiveDifference.classOf localDashboardPrimitiveDifference x) = φ x) ↔
-      OmegaCodex.ZeroEquivalence.UnaryDescends omegaLocalSetoid (fun x => φ (fromOmega x)) := by
+      Aleph.ZeroEquivalence.UnaryDescends omegaLocalSetoid (fun x => φ (fromOmega x)) := by
   constructor
   · rintro ⟨F,hF⟩
     exact ⟨fun q => F (fromOmegaQuotient q),fun x => hF (fromOmega x)⟩
@@ -264,15 +264,15 @@ theorem omega_exact_witness :
   ⟨(zero_relation_correspondence _ _).mp local_dashboard_zero_identifies_all_green_and_lggr,by decide,by decide⟩
 
 theorem omega_global_no_factor :
-    ¬ OmegaCodex.ZeroEquivalence.UnaryDescends omegaLocalSetoid EvaluatorGluingDefect.gpass :=
-  OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness _ _ omega_exact_witness.1 omega_exact_witness.2.1
+    ¬ Aleph.ZeroEquivalence.UnaryDescends omegaLocalSetoid EvaluatorGluingDefect.gpass :=
+  Aleph.ZeroEquivalence.unary_no_factor_of_witness _ _ omega_exact_witness.1 omega_exact_witness.2.1
 
 theorem omega_delta_no_factor :
-    ¬ OmegaCodex.ZeroEquivalence.UnaryDescends omegaLocalSetoid EvaluatorGluingDefect.delta :=
-  OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness _ _ omega_exact_witness.1 omega_exact_witness.2.2
+    ¬ Aleph.ZeroEquivalence.UnaryDescends omegaLocalSetoid EvaluatorGluingDefect.delta :=
+  Aleph.ZeroEquivalence.unary_no_factor_of_witness _ _ omega_exact_witness.1 omega_exact_witness.2.2
 
 def omegaLocalReadout : OmegaQuotient → Bool :=
-  OmegaCodex.ZeroEquivalence.unaryFactor omegaLocalSetoid EvaluatorGluingDefect.loc (fun _ _ h => h)
+  Aleph.ZeroEquivalence.unaryFactor omegaLocalSetoid EvaluatorGluingDefect.loc (fun _ _ h => h)
 
 def sourceLocalReadout : SourceQuotient → Bool :=
   Quotient.lift isLocalGreenTriple (by intro x y h; exact beq_iff_eq.mp h)
@@ -289,8 +289,8 @@ theorem local_readout_correspondence (q : SourceQuotient) :
   exact LggrICountGap.source_local x
 
 theorem omega_local_descends :
-    OmegaCodex.ZeroEquivalence.UnaryDescends omegaLocalSetoid EvaluatorGluingDefect.loc :=
-  (OmegaCodex.ZeroEquivalence.unary_descends_iff _ _).mpr (fun _ _ h => h)
+    Aleph.ZeroEquivalence.UnaryDescends omegaLocalSetoid EvaluatorGluingDefect.loc :=
+  (Aleph.ZeroEquivalence.unary_descends_iff _ _).mpr (fun _ _ h => h)
 
 theorem class_readout_left_inverse (b : Bool) : omegaLocalReadout (classForLocal b) = b := by cases b <;> rfl
 

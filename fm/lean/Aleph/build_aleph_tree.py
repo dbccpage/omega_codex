@@ -72,30 +72,54 @@ def rel(path: Path) -> str:
     return path.relative_to(REPO).as_posix()
 
 
-def header_imports(path: Path) -> list[str]:
-    """Header imports of one Lean file (mirrors check_import_boundary.py)."""
+# Strings and quoted names can contain sequences that resemble comment markers.
+LEAN_TOKENS = re.compile(r'"(?:\\.|[^"\\])*"|«[^»]*»|/-|-/|--|\n', re.S)
+COMMENT_TOKENS = re.compile(r'/-|-/|\n')
+MODULE_NAME = re.compile(r'(?:(?:«[^»]+»|[^.\s«»]+)\.)*(?:«[^»]+»|[^.\s«»]+)')
+
+
+def lean_code(source: str) -> str:
+    """Mask line and nested block comments while preserving source positions."""
+    source = source.removeprefix("\ufeff")
+    output = []
     depth = 0
-    names: list[str] = []
-    with path.open(encoding="utf-8", errors="replace") as stream:
-        for line in stream:
-            code = []
-            for token in re.split(r"(/-|-\\/|--)", line):
-                if token == "/-":
-                    depth += 1
-                elif token == "-/" and depth:
-                    depth -= 1
-                elif token == "--" and not depth:
-                    break
-                elif not depth:
-                    code.append(token)
-            line = "".join(code).strip().lstrip("\ufeff")
-            if line in {"", "module", "prelude"}:
-                continue
-            match = re.fullmatch(
-                r"(?:(?:public|private|meta)\s+)*import\s+(?:all\s+)?(.+)", line)
-            if not match:
-                break
-            names.extend(match[1].split())
+    pos = 0
+    while True:
+        token = (COMMENT_TOKENS if depth else LEAN_TOKENS).search(source, pos)
+        stop = token.start() if token else len(source)
+        chunk = source[pos:stop]
+        output.append(" " * len(chunk) if depth else chunk)
+        if token is None:
+            break
+        marker = token[0]
+        pos = token.end()
+        if marker == "/-":
+            depth += 1
+            output.append("  ")
+        elif marker == "-/" and depth:
+            depth -= 1
+            output.append("  ")
+        elif marker == "--" and not depth:
+            stop = source.find("\n", pos)
+            pos = len(source) if stop == -1 else stop
+            output.append(" " * (pos - token.start()))
+        else:
+            output.append(marker)
+    return "".join(output)
+
+
+def header_imports(path: Path) -> list[str]:
+    """Read the import header, including quoted module components."""
+    names = []
+    source = path.read_text(encoding="utf-8")
+    for line in lean_code(source).splitlines():
+        line = line.strip()
+        if line in {"", "module", "prelude"}:
+            continue
+        match = re.fullmatch(r"(?:(?:public|private|meta)\s+)*import\s+(?:all\s+)?(.+)", line)
+        if not match:
+            break
+        names.extend(MODULE_NAME.findall(match[1]))
     return names
 
 

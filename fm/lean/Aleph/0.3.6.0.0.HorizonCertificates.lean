@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 import GenesisAtlas.Ch04_HorizonAndEndogenous
 
 /-!

@@ -43,7 +43,7 @@ set_option autoImplicit false
 
 namespace WitnessedDifference.FormerTwonessBoundary
 
-open Unnamed (Ends)
+open Aleph.Unpointed (Ends)
 open WitnessedDifference.ApartnessSchemaPrices (DNE)
 open WitnessedDifference.FormerClosure
   (W Formed atMostOne_plift atMostOne_w formed_atMostOne
@@ -283,12 +283,12 @@ theorem subcarrierEnds_iff_offDiagonal {A : Type} [DecidableEq A] :
     have decSub : DecidableEq { z : A // S z } :=
       fun u v => if h : u.val = v.val then isTrue (Subtype.ext h)
         else isFalse (fun eq => h (congrArg Subtype.val eq))
-    let p : Unnamed.PairLabel { z : A // S z } :=
+    let p : Aleph.Unpointed.PairLabel { z : A // S z } :=
       { a := ⟨x, Or.inl rfl⟩
         b := ⟨y, Or.inr rfl⟩
         distinct := fun eq => hxy (congrArg Subtype.val eq)
         covers := fun z => z.property.imp (fun h => Subtype.ext h) (fun h => Subtype.ext h) }
-    exact ⟨S, ⟨@Unnamed.Ends.ofLabel { z : A // S z } decSub p⟩⟩
+    exact ⟨S, ⟨@Aleph.Unpointed.Ends.ofLabel { z : A // S z } decSub p⟩⟩
 
 /-- None of the four standard two-ness entry carriers lies inside `OneClosed`. -/
 theorem entry_carriers_outside_oneClosed :

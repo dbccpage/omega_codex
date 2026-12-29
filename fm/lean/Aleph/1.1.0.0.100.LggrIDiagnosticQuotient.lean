@@ -20,7 +20,7 @@ theorem invariantFactor_exists_iff_invariantCongruent
     (∃ F : P.ResidualQuotient → γ,
         ∀ x : α, F (P.classOf x) = φ x)
       ↔ P.InvariantCongruent φ :=
-  OmegaCodex.ZeroEquivalence.unary_descends_iff (zeroSetoid P) φ
+  Aleph.ZeroEquivalence.unary_descends_iff (zeroSetoid P) φ
 end PrimitiveDifference
 end OmegaCore
 namespace Source
@@ -147,7 +147,7 @@ theorem source_relation (x y : EvalTriple) :
   cases a <;> cases b <;> cases c <;> cases d <;> cases e <;> cases f <;> decide
 
 theorem omega_packet_congruent :
-    OmegaCodex.ZeroEquivalence.UnaryCongruent omegaDiagnosticSetoid omegaPacket := by
+    Aleph.ZeroEquivalence.UnaryCongruent omegaDiagnosticSetoid omegaPacket := by
   intro x y h
   have hd := EvaluatorGluingDefect.delta_determined_by_diag_class h
   have hl : EvaluatorGluingDefect.loc x = EvaluatorGluingDefect.loc y := congrArg Prod.fst h
@@ -195,7 +195,7 @@ def sourceFactor : SourceQuotient → DefectPacket :=
   Quotient.lift defectPacket defect_packet_invariant_on_diagnostic_dashboard
 
 def omegaFactor : OmegaQuotient → DefectPacket :=
-  OmegaCodex.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaPacket omega_packet_congruent
+  Aleph.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaPacket omega_packet_congruent
 
 theorem source_factor_mk (x : EvalTriple) :
     sourceFactor (OmegaCore.PrimitiveDifference.classOf diagnosticDashboardPrimitiveDifference x) = defectPacket x := rfl
@@ -211,16 +211,16 @@ theorem factor_correspondence (q : SourceQuotient) : sourceFactor q = omegaFacto
 theorem source_factor_unique (F : SourceQuotient → DefectPacket)
     (hF : ∀ x, F (OmegaCore.PrimitiveDifference.classOf diagnosticDashboardPrimitiveDifference x) = defectPacket x) :
     F = sourceFactor :=
-  OmegaCodex.ZeroEquivalence.unaryFactor_unique
+  Aleph.ZeroEquivalence.unaryFactor_unique
     (OmegaCore.PrimitiveDifference.zeroSetoid diagnosticDashboardPrimitiveDifference)
     defectPacket defect_packet_invariant_on_diagnostic_dashboard F hF
 
 theorem omega_factor_unique (F : OmegaQuotient → DefectPacket)
     (hF : ∀ x, F (Quotient.mk omegaDiagnosticSetoid x) = omegaPacket x) : F = omegaFactor :=
-  OmegaCodex.ZeroEquivalence.unaryFactor_unique omegaDiagnosticSetoid omegaPacket omega_packet_congruent F hF
+  Aleph.ZeroEquivalence.unaryFactor_unique omegaDiagnosticSetoid omegaPacket omega_packet_congruent F hF
 
-theorem omega_packet_descends : OmegaCodex.ZeroEquivalence.UnaryDescends omegaDiagnosticSetoid omegaPacket :=
-  (OmegaCodex.ZeroEquivalence.unary_descends_iff _ _).mpr omega_packet_congruent
+theorem omega_packet_descends : Aleph.ZeroEquivalence.UnaryDescends omegaDiagnosticSetoid omegaPacket :=
+  (Aleph.ZeroEquivalence.unary_descends_iff _ _).mpr omega_packet_congruent
 
 theorem source_factor_via_omega :
     ∃ F : SourceQuotient → DefectPacket,

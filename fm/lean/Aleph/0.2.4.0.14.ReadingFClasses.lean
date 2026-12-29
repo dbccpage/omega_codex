@@ -12,7 +12,7 @@ Terms are the hypotheses of each declaration.
 This module does not support an inference the source does not prove.
 One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
-This module is not imported from Aleph.lean. FClassDistinctness is not a lake root. It also imports Aleph.«0.2.4.0.18.ResponsePrices», which imports pfp Derivation modules. Those Derivation names clash with Aleph.«0.0.2.3.3.DerivationBasic». The declarations in this file stay.
+This module is not imported from Aleph.lean. FClassDistinctness is not a lake root. It also imports Aleph.«0.2.4.0.18.ResponsePrices», which imports pfp Derivation modules. Those Derivation names clash with Aleph.«0.1.3.0.1.DerivationBasic». The declarations in this file stay.
 -/
 
 /-! The archived five Reading-F representatives use unary or binary forms.

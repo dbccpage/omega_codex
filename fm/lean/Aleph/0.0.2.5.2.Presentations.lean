@@ -1,19 +1,12 @@
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 
 /-!
-# Presentations of the single-orbit free involution
-
 AuthorityEffect: None.
-
-Renumbered from `0.0.2.5.3.Presentations.lean` after merging
-`0.0.2.5.2.ApartnessFibres.lean` into `0.0.2.5.1.ApartFirst.lean`.
-Note: `occurrence_roundtrips` takes an explicit basepoint `a : X` because
-`Ends.oneOrbit` lives in `Prop` and cannot eliminate directly into
-`UnorderedOccurrence X : Type` (even though `occurrence_independent` shows
-the output does not depend on `a`).
 -/
 
-namespace Unnamed.Presentations
+set_option autoImplicit false
+
+namespace Aleph.Unpointed.Presentations
 
 open Aleph.PointedRelations (S2)
 
@@ -24,21 +17,8 @@ theorem bool_graph_iff_s2 :
   unfold S2
   decide
 
-/-- In this one-orbit grammar, involutivity is a consequence of
-freeness and exhaustive coverage. This is a field elimination. -/
-theorem free_single_orbit_is_involutive {X : Type} (swap : X → X)
-    (free : ∀ x, swap x ≠ x) (oneOrbit : ∃ a, ∀ x, x = a ∨ x = swap a) :
-    ∀ x, swap (swap x) = x := by
-  obtain ⟨a, covers⟩ := oneOrbit
-  have ha : swap (swap a) = a :=
-    (covers (swap (swap a))).elim id (fun h => False.elim (free (swap a) h))
-  intro x
-  rcases covers x with hx | hx
-  · simpa only [hx] using ha
-  · rw [hx, ha]
-
 def labelAt {X : Type} (e : Ends X) (a : X) : PairLabel X :=
-  ⟨a, e.swap a, (e.free a).symm, Ends.coverAt e a⟩
+  ⟨a, e.swap a, (e.free a).symm, e.coversAt a⟩
 
 /-- Recover the partner as data on a carrier with decidable equality.
 The resulting map does not depend on the representative of the quotient. -/
@@ -74,7 +54,8 @@ theorem occurrence_independent {X : Type} (e : Ends X) (a b : X) :
   · exact Or.inl ⟨h.symm, congrArg e.swap h.symm⟩
   · exact Or.inr ⟨((congrArg e.swap h).trans (e.invol a)).symm, h.symm⟩
 
-/-- Basepoint-indexed roundtrip between `UnorderedOccurrence X` and `Ends X`. -/
+/-- The basepoint supplies a representative of the unordered pair.
+`occurrence_independent` makes the quotient value independent of that choice. -/
 theorem occurrence_roundtrips {X : Type} [DecidableEq X]
     (q : UnorderedOccurrence X) (e : Ends X) (a : X) :
     occurrenceAt (partnerOf q) a = q ∧ partnerOf (occurrenceAt e a) = e := by
@@ -92,10 +73,10 @@ theorem occurrence_roundtrips {X : Type} [DecidableEq X]
       rcases hx with hx | hx
       · subst x
         change (if a = a then e.swap a else a) = e.swap a
-        exact if_pos rfl
+        exact ite_eq_left rfl
       · subst x
         change (if e.swap a = a then e.swap a else a) = e.swap (e.swap a)
-        rw [e.invol, if_neg (e.free a)]
+        rw [e.invol, ite_eq_right (e.free a)]
     cases he : partnerOf (occurrenceAt e a)
     cases h' : e
     rw [he, h'] at h
@@ -128,11 +109,11 @@ theorem maps_to_bool_iff_decidable (p : Unpointed) :
     obtain ⟨q, _⟩ := @unique_map_class p boolModel de
     exact ⟨q⟩
 
-end Unnamed.Presentations
+end Aleph.Unpointed.Presentations
 
-#print axioms Unnamed.Presentations.bool_graph_iff_s2
-#print axioms Unnamed.Presentations.free_single_orbit_is_involutive
-#print axioms Unnamed.Presentations.occurrence_independent
-#print axioms Unnamed.Presentations.occurrence_roundtrips
-#print axioms Unnamed.Presentations.maps_to_bool_iff_decidable
+/-! ## Public theorem axiom census -/
 
+#print axioms Aleph.Unpointed.Presentations.bool_graph_iff_s2
+#print axioms Aleph.Unpointed.Presentations.maps_to_bool_iff_decidable
+#print axioms Aleph.Unpointed.Presentations.occurrence_independent
+#print axioms Aleph.Unpointed.Presentations.occurrence_roundtrips

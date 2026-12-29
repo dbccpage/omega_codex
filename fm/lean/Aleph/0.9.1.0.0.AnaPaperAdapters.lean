@@ -1,5 +1,5 @@
-import Aleph.«0.0.0.0.1.Relation»
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.2.Relation»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 import Aleph.«0.0.1.0.0.PointedRelations»
 import Aleph.«0.1.3.1.0.GrammarMinimum»
 import Aleph.«0.1.5.0.0.ReportCapacity»

@@ -1,10 +1,10 @@
 import Aleph.«0.0.2.5.5.Rebuild»
 
-namespace Unnamed.Rebuild.C6Mutants
+namespace Aleph.Unpointed.Rebuild.C6Mutants
 
 open Aleph.PointedRelations (PtdRel Initial Irrefl d2 loop)
 open WitnessedDifference.Beginning (Forced beginningBill HasThird)
-open UnnamedStructure.C1 (localBill)
+open Aleph.Yardstick (localBill)
 
 def M01 : Prop := orient boolModel true = d2
 example (h : M01) : False := by
@@ -44,4 +44,4 @@ example (h : M08) : False := by
   obtain ⟨r, noLoop, a, b, holds⟩ := h Unit ⟨id, fun _ _ eq => eq⟩
   exact noLoop () holds
 
-end Unnamed.Rebuild.C6Mutants
+end Aleph.Unpointed.Rebuild.C6Mutants

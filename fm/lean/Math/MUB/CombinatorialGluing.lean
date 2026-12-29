@@ -238,7 +238,7 @@ theorem swap_is_S2_automorphism : ∀ x y, S2 x y ↔ S2 (!x) (!y) := by
   cases x <;> cases y <;> simp [S2]
 
 /-- Any Boolean classifier invariant under `S2` transposition is constant. -/
-theorem symmetric_no_equivariant_classifier (f : Bool → Bool)
+theorem symmetric_no_invariant_classifier (f : Bool → Bool)
     (hinv : ∀ x, f (!x) = f x) : f false = f true := by
   simpa using (hinv false).symm
 

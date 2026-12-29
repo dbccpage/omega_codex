@@ -1,45 +1,21 @@
-import Aleph.«0.0.0.0.0.Mark»
 import Aleph.«0.0.0.0.0.MinusOne»
-import Aleph.«0.0.0.0.1.Relation»
-import Aleph.«0.0.0.0.2.Reports»
-import Aleph.«0.0.0.0.3.Obstruction»
-import Aleph.«0.0.0.0.4.Refinement»
-import Aleph.«0.0.1.0.0.PointedRelations»
+import Aleph.«0.0.0.0.1.Mark»
+import Aleph.«0.0.0.0.2.Relation»
+import Aleph.«0.0.0.0.3.MarkReports»
+import Aleph.«0.0.0.0.4.FiberObstruction»
+import Aleph.«0.0.0.0.5.Refinement»
+import Aleph.«0.0.2.0.0.PointedInitiality»
 import Aleph.«0.1.1.0.0.GeneratedCounting»
 import Aleph.«0.1.1.0.1.PairQuotient»
-import Aleph.«0.4.1.13.12.CoupledEdgeKernels»
 
 /-!
-# Aleph.GenerativeReconstruction — 20-Item Cross-Rung Reconstruction Index
+# Generative reconstruction and its terms
 
 AuthorityEffect: None.
 
-Relocated from `0.0.0.0.8.GenerativeReconstruction.lean` to adapter rung
-`0.9.1.0.2` (removing the R0 anthology violation and the unused
-`CriterionRetention` import). Each item delegates to its canonical owner where
-one exists and pairs a positive statement with an obstruction or countermodel.
-
-Scope honesty: these 20 constructions are NOT all derived from bare
-`Aleph.MinusOne.Confrontation` alone; each item spends its explicitly stated
-host or canonical-owner terms (`PreMark.Read`, `PtdRel`, `Tally`,
-`PairQuotient`, `Int`, `Z3`, `CoupledSection`, bicyclic `Nat × Nat`).
-
-Repairs over the retired `0.0.0.0.8` file:
-- `R02`: delegates to `Aleph.Mark.only_read`.
-- `R03`: delegates to `Aleph.PointedRelations.d2_initial`.
-- `R04`: adds an explicit non-injective obstruction witness (`r04_const_bool_obstructed`).
-- `R07`: adds an explicit fiber-splitting non-descent witness (`r07_split_fiber_no_descent`).
-- `R10`: uses `Aleph.Refinement.joint_universal` (not just idempotence).
-- `R12`: delegates to `Aleph.GeneratedCounting.Tally` and `tally_inj`.
-- `R14`/`R16`: delegate to `Aleph.Arithmetic.PairQuotient` (no duplicate definition).
-- `R17`: defines `CoordVec.l1` explicitly and keeps the `Z3` cochain falsifier.
-- `R19`: delegates to repaired `Aleph.MinusOne.coupled_two_edge_nontrivial_kernels_sound`
-  with explicit boundary-pinning hypotheses.
-- `R20`: replaces the broken constant-`Bool` `lfEval` with a genuine retract
-  pair on `Nat × Nat` (`F (L s) = s` for all `s`, `L (F (0, 0)) = (1, 1) ≠ (0, 0)`,
-  and explicit word normal form `r20_word_normal_form`).
-
-Zero `sorry`, zero `admit`, zero custom axioms, zero Mathlib.
+This index connects several independent constructions to their Lean owners.
+Each result uses the supplied terms in its own statement. The cochain
+examples have a separate address.
 -/
 
 set_option autoImplicit false
@@ -80,8 +56,12 @@ theorem r02_no_anonymous_choice (r : Aleph.PreMark.Read Bool)
 
 /-! ## R03 — Relations & Pointed Initiality -/
 
-theorem r03_d2_initial : Aleph.PointedRelations.Initial Aleph.PointedRelations.d2 :=
-  Aleph.PointedRelations.d2_initial
+open Aleph.PointedRelations (PtdRel Hom D2 d2)
+
+theorem r03_d2_initial (T : PtdRel) :
+    ∃ h : Hom d2 T, ∀ h' : Hom d2 T, ∀ x, h'.f x = h.f x := by
+  obtain ⟨h, unique⟩ := Aleph.PointedRelations.d2_initial T
+  exact ⟨h, fun h' x => congrArg (fun m : Hom d2 T => m.f x) (unique h')⟩
 
 theorem r03_asymmetry_blocks_symmetry :
     ¬ ∃ Sym : Port Unit → Port Unit → Prop,
@@ -293,8 +273,7 @@ theorem r11_no_attainable_common_lower_bound {R : Type v} {I : Type w}
 /-! ## R12 — Counting (`GeneratedCounting.Tally` & Pigeonhole Obstruction) -/
 
 theorem r12_tally_extend_inj {m n : Aleph.GeneratedCounting.Tally}
-    (h : Aleph.GeneratedCounting.Tally.extend m = Aleph.GeneratedCounting.Tally.extend n) :
-    m = n :=
+    (h : Aleph.GeneratedCounting.Tally.extend m = Aleph.GeneratedCounting.Tally.extend n) : m = n :=
   Aleph.GeneratedCounting.tally_inj h
 
 theorem r12_step_oneway {S : Type u} (step : S → S → Prop) (mu : S → Nat)
@@ -397,16 +376,19 @@ theorem r13_bool_and_not_cancellative :
 
 /-! ## R14 — Signed Balance (delegates to `Aleph.Arithmetic.PairQuotient`) -/
 
-theorem r14_signed_balance_inv_cancel (x : Aleph.Arithmetic.PairQuotient.SignedBalance) :
-    Aleph.Arithmetic.PairQuotient.mul Aleph.Arithmetic.PairQuotient.natAddCCM x
-      (Aleph.Arithmetic.PairQuotient.inv Aleph.Arithmetic.PairQuotient.natAddCCM x) =
-    Aleph.Arithmetic.PairQuotient.one Aleph.Arithmetic.PairQuotient.natAddCCM :=
-  Aleph.Arithmetic.PairQuotient.signed_balance_inv_cancel x
+open Aleph.Arithmetic.PairQuotient
+
+theorem r14_pair_quotient_inv_cancel {M : Type u} (C : CancellativeCommMonoid M)
+    (x : PairQuotient C) : mul C x (inv C x) = one C :=
+  inv_cancel C x
 
 theorem r14_nat_has_no_add_inverse : ¬ ∃ x : Nat, 1 + x = 0 :=
-  Aleph.Arithmetic.PairQuotient.nat_no_add_inverse
+  nat_no_add_inverse
 
-/-! ## R15 — Groups (`GroupPresentation` & `Z3`) -/
+/-! ## R15 — Groups (4-Field `GroupPresentation` — No 6-Deep Typeclass Chain)
+    Positive: `op (op a b) (inv b) = a` directly from `GroupPresentation`.
+    Instance: exact finite group `Z3`.
+    Obstruction: `boolAndMonoid` admits no right inverse for `false`. -/
 
 structure GroupPresentation (G : Type u) extends MonoidPresentation G where
   inv        : G → G
@@ -447,159 +429,26 @@ theorem r15_absorbing_monoid_no_inverse :
 
 /-! ## R16 — Ratio / Localization (delegates to `Aleph.Arithmetic.PairQuotient`) -/
 
-theorem r16_pos_ratio_inv_cancel (x : Aleph.Arithmetic.PairQuotient.PosRatio) :
-    Aleph.Arithmetic.PairQuotient.mul Aleph.Arithmetic.PairQuotient.posNatMulCCM x
-      (Aleph.Arithmetic.PairQuotient.inv Aleph.Arithmetic.PairQuotient.posNatMulCCM x) =
-    Aleph.Arithmetic.PairQuotient.one Aleph.Arithmetic.PairQuotient.posNatMulCCM :=
-  Aleph.Arithmetic.PairQuotient.pos_ratio_inv_cancel x
+theorem r16_pos_ratio_inv_cancel (x : PosRatio) :
+    mul posNatMulCCM x (inv posNatMulCCM x) = one posNatMulCCM :=
+  pos_ratio_inv_cancel x
 
 theorem r16_zero_den_collapses_cross_mul :
     (1 : Nat) * 0 = 2 * 0 ∧ (1 : Nat) ≠ 2 :=
-  Aleph.Arithmetic.PairQuotient.zero_den_collapses_cross_mul
+  zero_den_collapses_cross_mul
 
-/-! ## R17 — Linear Structures & Equal-Support `Z3` Cochain Falsifier -/
+/-! ## R20 — typed lift and forget, and a separate endomorphism model
 
-abbrev CoordVec (n : Nat) := Fin n → Int
+The lift tags a value and the typed forget map discards the tag. The
+endomorphisms of the tagged carrier assign a Boolean flag. A nonempty
+sequence of these updates has the same effect as its final update.
+-/
 
-def vAdd {n : Nat} (u v : CoordVec n) : CoordVec n := fun i => u i + v i
-def vScale {n : Nat} (c : Int) (v : CoordVec n) : CoordVec n := fun i => c * v i
+def liftTag {X : Type u} (x : X) : X × Bool := (x, true)
+def forgetTag {X : Type u} (p : X × Bool) : X := p.1
 
-def CoordVec.l1 : {n : Nat} → CoordVec n → Nat
-  | 0, _ => 0
-  | n + 1, v => (v ⟨n, Nat.lt_succ_self n⟩).natAbs +
-      CoordVec.l1 (fun i : Fin n => v ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩)
-
-theorem r17_scale_distrib {n : Nat} (c : Int) (u v : CoordVec n) (i : Fin n) :
-    vScale c (vAdd u v) i = vAdd (vScale c u) (vScale c v) i :=
-  Int.mul_add c (u i) (v i)
-
-def d0Z3 (f : Idx3 → Z3) : Idx3 → Z3
-  | .i0 => z3Add (f .i1) (z3Neg (f .i0))
-  | .i1 => z3Add (f .i2) (z3Neg (f .i1))
-  | .i2 => z3Add (f .i0) (z3Neg (f .i2))
-
-def d1Z3 (ω : Idx3 → Z3) : Z3 := z3Add (z3Add (ω .i0) (ω .i1)) (ω .i2)
-
-theorem r17_c3_d1_d0_zero (f : Idx3 → Z3) : d1Z3 (d0Z3 f) = .z0 := by
-  have ha : ∀ a b c : Z3, z3Add (z3Add (z3Add b (z3Neg a)) (z3Add c (z3Neg b))) (z3Add a (z3Neg c)) = .z0 := by
-    intro a b c; cases a <;> cases b <;> cases c <;> rfl
-  exact ha (f .i0) (f .i1) (f .i2)
-
-def omegaExact : Idx3 → Z3 | .i0 => .z1 | .i1 => .z2 | .i2 => .z0
-def omegaNonExact : Idx3 → Z3 | .i0 => .z1 | .i1 => .z1 | .i2 => .z0
-
-theorem r17_equal_support_separates_exact_and_nonexact :
-    (∀ e : Idx3, (omegaExact e ≠ .z0) ↔ (omegaNonExact e ≠ .z0)) ∧
-    (∃ f : Idx3 → Z3, ∀ e : Idx3, d0Z3 f e = omegaExact e) ∧
-    (¬ ∃ f : Idx3 → Z3, ∀ e : Idx3, d0Z3 f e = omegaNonExact e) := by
-  refine ⟨?_, ⟨fun | .i0 => .z0 | .i1 => .z1 | .i2 => .z0, fun e => by cases e <;> rfl⟩, ?_⟩
-  · intro e; cases e <;> exact ⟨by decide, by decide⟩
-  · rintro ⟨f, hf⟩
-    have h0 := r17_c3_d1_d0_zero f
-    have h1 : d1Z3 (d0Z3 f) = d1Z3 omegaNonExact := by
-      unfold d1Z3
-      rw [hf .i0, hf .i1, hf .i2]
-    rw [h1] at h0
-    cases h0
-
-/-! ## R18 — Boundary & Coboundary (`IR-1` Strictly Weaker than `IR-2`) -/
-
-abbrev C0 := Idx3 → Int
-abbrev C1 := Idx3 → Int
-
-def d0Int (f : C0) : C1
-  | .i0 => f .i1 - f .i0
-  | .i1 => f .i2 - f .i1
-  | .i2 => f .i0 - f .i2
-
-def d0TwiceInt (f : C0) : C1 := fun e => 2 * d0Int f e
-
-theorem r18_same_kernel_diff_image :
-    (∀ f g : C0, d0Int f = d0Int g ↔ d0TwiceInt f = d0TwiceInt g) ∧
-    (∃ ω : C1, (∃ f : C0, d0Int f = ω) ∧ ¬ ∃ f : C0, d0TwiceInt f = ω) := by
-  constructor
-  · intro f g
-    constructor
-    · intro h
-      funext e
-      change 2 * d0Int f e = 2 * d0Int g e
-      rw [h]
-    · intro h
-      funext e
-      have he : 2 * d0Int f e = 2 * d0Int g e := congrFun h e
-      omega
-  · refine ⟨d0Int (fun | .i0 => 0 | .i1 => 1 | .i2 => 2), ⟨_, rfl⟩, ?_⟩
-    rintro ⟨f, hf⟩
-    have h0 : 2 * (f .i1 - f .i0) = 1 := congrFun hf .i0
-    omega
-
-/-! ## R19 — Local-to-Global Gluing (Coupled Soundness vs Hard-Coded Defect Cover) -/
-
-inductive Patch3 where | p0 | p1 | p2 deriving DecidableEq, Repr
-inductive Edge6 where | e01_0 | e01_1 | e12_1 | e12_2 | e20_2 | e20_0 deriving DecidableEq, Repr
-
-structure Vec3 where
-  x : Int
-  y : Int
-  z : Int
-  deriving DecidableEq, Repr
-def Vec3.l1 (v : Vec3) : Nat := v.x.natAbs + v.y.natAbs + v.z.natAbs
-
-def patchUpper : Edge6 → Patch3
-  | .e01_0 => .p0 | .e01_1 => .p1 | .e12_1 => .p1
-  | .e12_2 => .p2 | .e20_2 => .p2 | .e20_0 => .p0
-
-/-- Supplied per-edge defect fixture (not asserted to be the coboundary of a section). -/
-def patchDefect : Edge6 → Vec3
-  | .e01_0 => ⟨1, 0, 0⟩ | .e20_0 => ⟨1, 0, 0⟩
-  | .e01_1 => ⟨0, 1, 0⟩ | .e12_1 => ⟨0, 1, 0⟩
-  | .e12_2 => ⟨0, 0, 1⟩ | .e20_2 => ⟨0, 0, 1⟩
-
-def patchGlobalI : Nat :=
-  (patchDefect .e01_0).l1 + (patchDefect .e01_1).l1 +
-  (patchDefect .e12_1).l1 + (patchDefect .e12_2).l1 +
-  (patchDefect .e20_2).l1 + (patchDefect .e20_0).l1
-
-def delCoord : Patch3 → Vec3 → Int × Int
-  | .p0, v => (v.y, v.z)
-  | .p1, v => (v.x, v.z)
-  | .p2, v => (v.x, v.y)
-
-def l1Pair (p : Int × Int) : Nat := p.1.natAbs + p.2.natAbs
-
-def patchLocalTally : Patch3 → Nat
-  | .p0 => l1Pair (delCoord .p0 (patchDefect .e01_0)) + l1Pair (delCoord .p0 (patchDefect .e20_0))
-  | .p1 => l1Pair (delCoord .p1 (patchDefect .e01_1)) + l1Pair (delCoord .p1 (patchDefect .e12_1))
-  | .p2 => l1Pair (delCoord .p2 (patchDefect .e12_2)) + l1Pair (delCoord .p2 (patchDefect .e20_2))
-
-theorem r19_lggr_all_green_global_red :
-    (∀ e : Edge6, ∃ α : Patch3, patchUpper e = α) ∧
-    (∀ α : Patch3, patchLocalTally α = 0) ∧
-    patchGlobalI = 6 := by
-  refine ⟨fun e => ⟨patchUpper e, rfl⟩, fun α => by cases α <;> rfl, rfl⟩
-
-/-- Delegates to the repaired boundary-pinned theorem in `0.4.1.13.12.CoupledEdgeKernels`. -/
-theorem r19_coupled_two_edge_sound (s : CoupledSection)
-    (hu1 : s.atU1 = (0, 0)) (hu2 : s.atU2 = (0, 0))
-    (j1 : coupledJ1 s = 0) (j2 : coupledJ2 s = 0) :
-    coupledI s = 0 ∧ s.atX = (0, 0) :=
-  coupled_two_edge_nontrivial_kernels_sound.2.2 s hu1 hu2 j1 j2
-
-/-! ## R20 — Non-Commuting Bicyclic Retract (`F ∘ L = id`, `L ∘ F ≠ id`, NF `L^m ∘ F^n`) -/
-
-inductive LF where | L | F deriving DecidableEq, Repr
-
-/-- Bicyclic monoid action on `Nat × Nat`:
-    `L (m, n) = (m + 1, n)` and `F (0, n) = (0, n + 1)`, `F (m + 1, n) = (m, n)`.
-    Then `F (L s) = s` everywhere while `L (F (0, 0)) = (1, 1) ≠ (0, 0)`. -/
-def lfStep : LF → Nat × Nat → Nat × Nat
-  | .L, (m, n) => (m + 1, n)
-  | .F, (0, n) => (0, n + 1)
-  | .F, (m + 1, n) => (m, n)
-
-def lfRun : List LF → Nat × Nat → Nat × Nat
-  | [], s => s
-  | k :: w, s => lfRun w (lfStep k s)
+theorem r20_forget_cancels_lift {X : Type u} (x : X) :
+    forgetTag (liftTag x) = x := rfl
 
 /-- `F` cancels `L` on every state (`F ∘ L = id`). -/
 theorem r20_forget_cancels_lift (s : Nat × Nat) :
@@ -607,9 +456,26 @@ theorem r20_forget_cancels_lift (s : Nat × Nat) :
 
 /-- `L ∘ F` does not equal `id`: `(0, 0)` maps to `(1, 1)`. -/
 theorem r20_lift_forget_loss :
-    lfStep .L (lfStep .F (0, 0)) = (1, 1) ∧
-    lfStep .L (lfStep .F (0, 0)) ≠ (0, 0) :=
-  ⟨rfl, by decide⟩
+    liftTag (forgetTag (0, false)) ≠ ((0 : Nat), false) := by decide
+
+inductive LF where | lift | forget deriving DecidableEq, Repr
+
+def lfEval {X : Type u} : LF → (X × Bool) → (X × Bool)
+  | .lift, p => liftTag (forgetTag p)
+  | .forget, p => (forgetTag p, false)
+
+theorem lf_fold_preserves_value {X : Type u} (steps : List LF) (p : X × Bool) :
+    (steps.foldl (fun value step => lfEval step value) p).1 = p.1 := by
+  induction steps generalizing p with
+  | nil => rfl
+  | cons step rest ih =>
+    cases step <;> exact ih _
+
+theorem lf_final_update {X : Type u} (steps : List LF) (last : LF) (p : X × Bool) :
+    (steps ++ [last]).foldl (fun value step => lfEval step value) p = lfEval last p := by
+  rw [List.foldl_append]
+  change lfEval last (steps.foldl (fun value step => lfEval step value) p) = lfEval last p
+  cases last <;> exact congrArg (fun x => (x, _)) (lf_fold_preserves_value steps p)
 
 /-- One reduction step on accumulator `(fCount, lCount)` representing
     `L^lCount ∘ F^fCount` (left-to-right `F^fCount ++ L^lCount`). -/
@@ -723,12 +589,8 @@ theorem r20_criterion_bounds_not_represented :
 #print axioms r15_absorbing_monoid_no_inverse
 #print axioms r16_pos_ratio_inv_cancel
 #print axioms r16_zero_den_collapses_cross_mul
-#print axioms r17_scale_distrib
-#print axioms r17_c3_d1_d0_zero
-#print axioms r17_equal_support_separates_exact_and_nonexact
-#print axioms r18_same_kernel_diff_image
-#print axioms r19_lggr_all_green_global_red
-#print axioms r19_coupled_two_edge_sound
+#print axioms lf_fold_preserves_value
+#print axioms lf_final_update
 #print axioms r20_forget_cancels_lift
 #print axioms r20_lift_forget_loss
 #print axioms r20_word_normal_form

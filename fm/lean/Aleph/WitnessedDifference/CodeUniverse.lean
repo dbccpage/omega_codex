@@ -55,7 +55,7 @@ set_option autoImplicit false
 
 namespace WitnessedDifference.CodeUniverse
 
-open Unnamed (Ends)
+open Aleph.Unpointed (Ends)
 open WitnessedDifference.FormerClosure (W Formed formed_atMostOne)
 open WitnessedDifference.FormerTwonessBoundary
   (OneClosed BoolEmbeds)

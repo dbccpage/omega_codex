@@ -47,9 +47,9 @@ a halting, Rice, Godel, LLM, replay-custody, or authorization claim.
 AuthorityEffect: None.
 -/
 
-namespace AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels
+namespace Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels
 
-open AuthorizationIncompleteness.DirectTuringMachineModels
+open Aleph.AuthorizationIncompleteness.DirectTuringMachineModels
 
 /-- Canonical finite tag for a declared tape symbol. -/
 def encodeTapeSymbol : TapeSymbol -> Nat
@@ -168,21 +168,21 @@ theorem invalid_move_tag_is_rejected :
     decodeMachine [0, 0, 0, 1, 0, 3] = none := by
   rfl
 
-end AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels
+end Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels
 
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected

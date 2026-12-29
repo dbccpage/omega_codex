@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.1.Relation»
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-!
 # Aleph.«0.0.2.3.2.DiffInterface»
@@ -36,6 +36,8 @@ demand carrier is a predicate, so closure does not choose a preferred
 representative; and every countermodel is a concrete finite instance.
 -/
 
+set_option autoImplicit false
+
 namespace DiffInterface
 
 variable {X X' R V : Type}
@@ -45,34 +47,22 @@ variable {X X' R V : Type}
 `δ : X → X → R` with `Zero : R → Prop`.  The equivalence laws are
 *fields*: an observer is admitted only together with its proofs. -/
 
-/-- Canonical difference observer (alias of `Aleph.Relation.DiffObs`). -/
-abbrev DiffObs (X R : Type) := Aleph.Relation.DiffObs X R
-
-/-- `ZeroRel x y` iff the observer's difference value is zero (alias of `Aleph.Relation.ZeroRel`). -/
-abbrev ZeroRel (O : DiffObs X R) (x y : X) : Prop := Aleph.Relation.ZeroRel O x y
-
-/-- The equivalence proof — established *before* any quotient below. -/
-theorem zeroRel_equivalence (O : DiffObs X R) :
-    Equivalence (ZeroRel O) :=
-  Aleph.Relation.zeroRel_equivalence O
-
-/-- Kernel observers (alias of `Aleph.Relation.kernelObs`). -/
-abbrev kernelObs (view : X → V) : DiffObs X (V × V) := Aleph.Relation.kernelObs view
-
-theorem kernel_zeroRel (view : X → V) (x y : X) :
-    ZeroRel (kernelObs view) x y ↔ view x = view y := Iff.rfl
+abbrev DiffObs := Aleph.ZeroEquivalence.Kernel
+abbrev ZeroRel := @Aleph.ZeroEquivalence.ZeroRel
+abbrev zeroRel_equivalence := @Aleph.ZeroEquivalence.zeroRel_equivalence
+abbrev kernelObs := @Aleph.ZeroEquivalence.kernelObs
+abbrev kernel_zeroRel := @Aleph.ZeroEquivalence.kernel_zeroRel
 
 /-! ## The quotient — constructed only downstream of the equivalence
 
 `ObsQuotient` needs the `Setoid`, which needs `zeroRel_equivalence`:
 the ordering discipline is enforced by the dependency itself. -/
 
-def obsSetoid (O : DiffObs X R) : Setoid X :=
-  ⟨ZeroRel O, zeroRel_equivalence O⟩
+abbrev obsSetoid := @Aleph.ZeroEquivalence.zeroSetoid
 
-def ObsQuotient (O : DiffObs X R) : Type := Quotient (obsSetoid O)
+abbrev ObsQuotient (O : DiffObs X R) : Type := Quotient (obsSetoid O)
 
-def ObsQuotient.mk (O : DiffObs X R) (x : X) : ObsQuotient O :=
+abbrev ObsQuotient.mk (O : DiffObs X R) (x : X) : ObsQuotient O :=
   Quotient.mk (obsSetoid O) x
 
 /-- The quotient identifies exactly the zero-pairs (soundness half). -/
@@ -160,16 +150,18 @@ theorem bare_reflection_certifies_active_obstruction
   ⟨B.fresh_from_live_image _ B.parent_live,
    B.pair_retained, B.pair_zero, B.pair_guarded⟩
 
-/-- Preservation fields of `BareReflection` carry every old live active
-obstruction forward to the new stage. -/
-theorem bare_reflection_embeds_old_obstructions
-    {S : Stage X R} {S' : Stage X' R} (B : BareReflection S S')
-    {x y : X} (hx : S.live x) (hy : S.live y)
-    (hobs : ActiveObstruction S x y) :
-    ActiveObstruction S' (B.embed x) (B.embed y) :=
-  ⟨B.retained_embed x y hobs.1,
-   (B.zero_preserved x y hx hy).mp hobs.2.1,
-   B.guarded_embed x y hobs.2.2⟩
+/-- The reflection embeds the old live observation, retention and
+protection judgments and supplies a fresh live point. -/
+theorem bare_reflection_preserves_stage {S : Stage X R} {S' : Stage X' R}
+    (B : BareReflection S S') :
+    Function.Injective B.embed ∧ S'.live B.fresh ∧
+      (∀ x, S.live x → S'.live (B.embed x)) ∧
+      (∀ x y, S.live x → S.live y →
+        (ZeroRel S.obs x y ↔ ZeroRel S'.obs (B.embed x) (B.embed y))) ∧
+      (∀ x y, S.retained x y → S'.retained (B.embed x) (B.embed y)) ∧
+      (∀ x y, S.guarded x y → S'.guarded (B.embed x) (B.embed y)) :=
+  ⟨fun {_ _} h => (B.retract_embed _).symm.trans ((congrArg B.retract h).trans (B.retract_embed _)),
+    B.fresh_live, B.live_embed, B.zero_preserved, B.retained_embed, B.guarded_embed⟩
 
 /-! ## Observer refinement -/
 
@@ -252,6 +244,15 @@ theorem closure_adds_no_obstruction {S : Stage X R} {G : StageMaps S}
     ActiveObstruction C.apply x y → ActiveObstruction S x y :=
   fun ⟨hr, hz, hg⟩ => ⟨hr, C.refines x y hz, hg⟩
 
+/-- A declared map sends each demand to another active demand before
+closure, and the mapped pair has been discharged after closure. -/
+theorem closure_discharges_mapped_demand {S : Stage X R} {G : StageMaps S}
+    (C : ClosureStep S G) {g : X → X} (member : g ∈ G.maps)
+    {x y : X} (demand : C.D x y) :
+    ActiveObstruction S (g x) (g y) ∧ ¬ ActiveObstruction C.apply (g x) (g y) :=
+  let mapped := C.map_saturated.2 g member x y demand
+  ⟨C.demands_active _ _ mapped, closure_kills_demanded C _ _ mapped⟩
+
 /-! ## Extension proposals — data, never transitions
 
 The interface can represent a request for a new carrier point or new
@@ -271,6 +272,12 @@ structure ExtensionProposal (X R : Type) where
 inductive ClosureOutcome (S : Stage X R) (G : StageMaps S) where
   | step (C : ClosureStep S G)
   | propose (p : ExtensionProposal X R)
+
+/-- Interpret a closure outcome as a change of observer or a proposal. -/
+def ClosureOutcome.apply {S : Stage X R} {G : StageMaps S} :
+    ClosureOutcome S G → Stage X R ⊕ ExtensionProposal X R
+  | .step close => .inl close.apply
+  | .propose proposal => .inr proposal
 
 /-! ## The fuel driver and its termination -/
 
@@ -656,6 +663,19 @@ theorem towerNext_decrease (st st' : Nat × Nat)
     | nil => exact absurd hp hne
     | cons a l => simp
 
+/-- The executable transition on a just-reflected tower stage agrees
+with the stage obtained from its map-saturated closure certificate. -/
+theorem towerNext_agrees_with_closure (n : Nat) :
+    towerNext (n + 2, n) = some (.inl (n + 2, n + 1)) ∧
+      ClosureOutcome.apply (.step (towerClosure n)) = .inl (mkStage (n + 2) (n + 1)) := by
+  refine ⟨?_, rfl⟩
+  have nonempty : activePairs (n + 2) n ≠ [] := by
+    intro empty
+    have positive := preclose_measure_pos n
+    simp [measureC, empty] at positive
+  have horizon : n + 2 - 1 = n + 1 := by omega
+  simp [towerNext, nonempty, horizon]
+
 /-- **Fuel termination, concretely**: with fuel exceeding the declared
 measure, the tower driver reaches `closed` or `proposal` — via the
 strict decrease and the generic driver theorem. -/
@@ -697,11 +717,6 @@ theorem bool_grammar_obstruction (view : Nat → Bool) :
   · exact ⟨1, 2, by omega,
       ⟨by omega, by omega⟩, h, by omega, by omega, by omega⟩
 
-/-- Compatibility alias for `bool_grammar_obstruction`. -/
-theorem no_bool_view_is_closed (view : Nat → Bool) :
-    ∃ x y, x ≠ y ∧ ActiveObstruction (bStage view) x y :=
-  bool_grammar_obstruction view
-
 /-- An available proposal for this family: a request for new observer
 structure carrying the undischarged demand set.  Data only — no stage
 is constructed from it here, and no decision theorem forces its use. -/
@@ -714,86 +729,66 @@ def boolProposal (view' : Nat → Bool) :
 /-! ## Countermodels
 
 Each names a feature that does **not**, by itself, produce
-observer-visible difference.  Each accompanying stage is unprotected,
-and the theorem explicitly verifies that its displayed pair is not an
-active obstruction.  All are concrete finite instances. -/
+observer-visible difference. The examples use live, retained and
+protected points. Their obstruction follows from the view that is
+actually available to the observer. -/
 
-/-- **Freshness alone.**  The tower's new point `1` (outside the live
-image of the size-1 stage) is observer-zero with its parent under the stale
-horizon; with protection removed, it is not an active obstruction
-either. -/
-def freshUnguarded : Stage Nat (Nat × Nat) :=
-  { mkStage 2 0 with guarded := fun _ _ => False }
-
+/-- Freshness of the point does not change the stale observer's report. -/
 theorem cm_freshness :
-    ((0 : Nat) ≠ 1) ∧ ZeroRel (mkStage 2 0).obs 0 1 ∧
-      ¬ ActiveObstruction freshUnguarded 0 1 :=
-  ⟨by decide, by show cview 0 0 = cview 0 1; decide,
-   no_guard_no_obstruction _ (fun _ _ h => h) 0 1⟩
+    ((0 : Nat) ≠ 1) ∧ ActiveObstruction (mkStage 2 0) 0 1 := by
+  simpa using tower_obstruction 0
 
-/-- **Tagging alone.**  A presence tag carried by both points: the
-kernel observer of the tag bit sees zero, and without protection there
-is no obstruction. -/
+/-- The common tag sees presence and leaves the two live points identified. -/
 def tagView (i : Nat) : Bool := decide (0 < i)
 
 def tagStage : Stage Nat (Bool × Bool) :=
   { live := fun i => i < 3
     retained := fun i j => i < 3 ∧ j < 3
-    guarded := fun _ _ => False
+    guarded := fun i j => i = 1 ∧ j = 2
     obs := kernelObs tagView }
 
 theorem cm_tagging :
     tagView 1 = true ∧ tagView 2 = true ∧ ((1 : Nat) ≠ 2) ∧
-      ZeroRel tagStage.obs 1 2 ∧ ¬ ActiveObstruction tagStage 1 2 :=
-  ⟨by decide, by decide, by decide,
-   by show tagView 1 = tagView 2; decide,
-   no_guard_no_obstruction _ (fun _ _ h => h) 1 2⟩
+      ActiveObstruction tagStage 1 2 :=
+  ⟨rfl, rfl, by decide, ⟨by decide, by decide⟩, rfl, rfl, rfl⟩
 
-/-- **An edge alone.**  Under a symmetric incidence view, both
-endpoints of the single edge look identical: an admitted relation
-instance does not by itself separate (or orient) its endpoints. -/
+/-- The incidence bit sees membership in the named edge. Both endpoints
+produce the same incidence bit. -/
 def edgeView (i : Nat) : Bool :=
   [((0 : Nat), (1 : Nat))].any fun e => e.1 == i || e.2 == i
 
 def edgeStage : Stage Nat (Bool × Bool) where
   live i := i < 2
   retained i j := i < 2 ∧ j < 2
-  guarded := fun _ _ => False
+  guarded i j := i = 0 ∧ j = 1
   obs := kernelObs edgeView
 
 theorem cm_edge :
     edgeView 0 = true ∧ edgeView 1 = true ∧ ((0 : Nat) ≠ 1) ∧
-      ZeroRel edgeStage.obs 0 1 ∧ ¬ ActiveObstruction edgeStage 0 1 := by
-  refine ⟨by decide, by decide, by decide, ?_,
-    no_guard_no_obstruction _ (fun _ _ h => h) 0 1⟩
-  show edgeView 0 = edgeView 1
-  decide
+      ActiveObstruction edgeStage 0 1 :=
+  ⟨rfl, rfl, by decide, ⟨by decide, by decide⟩, rfl, rfl, rfl⟩
 
-/-- **A new hash alone.**  An injective label external to the observer (here
-the identity) that the observer does not read: distinct hashes, zero
-difference. -/
+/-- The externally supplied hash distinguishes endpoints. The observer
+returns the same value on both. -/
 def hashStage : Stage Nat (Unit × Unit) where
   live i := i < 2
   retained i j := i < 2 ∧ j < 2
-  guarded := fun _ _ => False
+  guarded i j := i = 0 ∧ j = 1
   obs := kernelObs (fun _ : Nat => ())
 
 theorem cm_hash :
-    (∀ i j : Nat, (fun x => x) i = (fun x => x) j → i = j) ∧
-      ((0 : Nat) ≠ 1) ∧
-      ZeroRel hashStage.obs 0 1 ∧ ¬ ActiveObstruction hashStage 0 1 :=
-  ⟨fun _ _ h => h, by decide, rfl,
-   no_guard_no_obstruction _ (fun _ _ h => h) 0 1⟩
+    ∃ hash : Nat → Nat, Function.Injective hash ∧ hash 0 ≠ hash 1 ∧
+      ActiveObstruction hashStage 0 1 :=
+  ⟨id, fun {_ _} h => h, by decide, ⟨by decide, by decide⟩, rfl, rfl, rfl⟩
 
-/-- **Repetition alone.**  Two occurrence indices presenting one token:
-the token view collapses them; occurrence multiplicity is invisible to
-a presence-grade observer. -/
+/-- Distinct occurrence indices bearing one token leave a guarded
+distinction unresolved by a token-only observer. -/
 def tokenOf : Nat → Unit := fun _ => ()
 
 def repetitionStage : Stage Nat (Unit × Unit) where
   live i := i < 2
   retained i j := i < 2 ∧ j < 2
-  guarded := fun _ _ => False
+  guarded i j := i = 0 ∧ j = 1
   obs := kernelObs tokenOf
 
 /-- Guarded-vs-unguarded blindness separation: when `ZeroRel S.obs x y` holds
@@ -810,11 +805,8 @@ theorem observer_blind_despite_guard (S : Stage X R) (x y : X)
   ⟨⟨hret, hzero, rfl, rfl⟩, no_guard_no_obstruction _ (fun _ _ h => h) x y⟩
 
 theorem cm_repetition :
-    tokenOf 0 = tokenOf 1 ∧ ((0 : Nat) ≠ 1) ∧
-      ZeroRel repetitionStage.obs 0 1 ∧
-      ¬ ActiveObstruction repetitionStage 0 1 :=
-  ⟨rfl, by decide, rfl,
-   no_guard_no_obstruction _ (fun _ _ h => h) 0 1⟩
+    tokenOf 0 = tokenOf 1 ∧ ((0 : Nat) ≠ 1) ∧ ActiveObstruction repetitionStage 0 1 :=
+  ⟨rfl, by decide, ⟨by decide, by decide⟩, rfl, rfl, rfl⟩
 
 #print axioms zeroRel_equivalence
 #print axioms obsQuotient_eq_of_zero
@@ -830,3 +822,41 @@ theorem cm_repetition :
 #print axioms observer_blind_despite_guard
 
 end DiffInterface
+
+/-! ## Public theorem axiom census -/
+
+#print axioms DiffInterface.bare_reflection_certifies_active_obstruction
+#print axioms DiffInterface.bare_reflection_preserves_stage
+#print axioms DiffInterface.bool_grammar_obstruction
+#print axioms DiffInterface.bool_view_pigeonhole
+#print axioms DiffInterface.closed_measure_zero
+#print axioms DiffInterface.closure_adds_no_obstruction
+#print axioms DiffInterface.closure_discharges_mapped_demand
+#print axioms DiffInterface.closure_kills_demanded
+#print axioms DiffInterface.closure_preserves_old_distinctions
+#print axioms DiffInterface.cm_edge
+#print axioms DiffInterface.cm_freshness
+#print axioms DiffInterface.cm_hash
+#print axioms DiffInterface.cm_repetition
+#print axioms DiffInterface.cm_tagging
+#print axioms DiffInterface.cview_distinct_mono
+#print axioms DiffInterface.distinguished_not_active
+#print axioms DiffInterface.drive_terminates
+#print axioms DiffInterface.mem_activePairs
+#print axioms DiffInterface.mem_activePairs_iff_active
+#print axioms DiffInterface.no_guard_no_obstruction
+#print axioms DiffInterface.obsQuotient_eq_of_zero
+#print axioms DiffInterface.preclose_measure_pos
+#print axioms DiffInterface.refines_preserves_distinctions
+#print axioms DiffInterface.swapTop_live_inj
+#print axioms DiffInterface.swapTop_view
+#print axioms DiffInterface.towerNext_agrees_with_closure
+#print axioms DiffInterface.towerNext_decrease
+#print axioms DiffInterface.tower_closed
+#print axioms DiffInterface.tower_demand_bound
+#print axioms DiffInterface.tower_demand_characterized
+#print axioms DiffInterface.tower_fuel_terminates
+#print axioms DiffInterface.tower_obstruction
+#print axioms DiffInterface.tower_step_composes
+#print axioms DiffInterface.tower_successor_step
+#print axioms DiffInterface.unretained_not_active

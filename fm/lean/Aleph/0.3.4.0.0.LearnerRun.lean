@@ -313,13 +313,13 @@ structure Agent (H A : Type) where
 def Agent.start : Agent H A := ⟨initialState, []⟩
 
 /-- Recall the most recently remembered occasion whose current report matches. -/
-def recall (σ : PoolRefusal.Aleph H) (mem : List (H × A)) (x : H) : Option (H × A) :=
+def «recall» (σ : PoolRefusal.Aleph H) (mem : List (H × A)) (x : H) : Option (H × A) :=
   lookupByReport Prod.fst σ.report mem (σ.report x)
 
 /-- The reply is a remembered correction; `none` is a typed refusal. Its inputs
 are the agent and the occasion only. -/
 def reply (s : Agent H A) (x : H) : Option A :=
-  (recall s.self s.memory x).map Prod.snd
+  («recall» s.self s.memory x).map Prod.snd
 
 /-- One refusal is counted when the recall is empty. -/
 def refusedAt (s : Agent H A) (x : H) : Nat :=
@@ -328,7 +328,7 @@ def refusedAt (s : Agent H A) (x : H) : Nat :=
   | none => 1
 
 theorem recall_spec {σ : PoolRefusal.Aleph H} {mem : List (H × A)} {x : H} {m : H × A}
-    (h : recall σ mem x = some m) : m ∈ mem ∧ σ.report m.1 = σ.report x :=
+    (h : «recall» σ mem x = some m) : m ∈ mem ∧ σ.report m.1 = σ.report x :=
   lookupByReport_spec h
 
 /-- Every memory item lies on the listing and carries the correction it received. -/
@@ -352,7 +352,7 @@ variable {H A : Type} [DecidableEq A]
   witness, and remember the occasion (rule 2); the witnessed collision is then
   gone (rule 1). -/
 def meet (T : Terms H A) (s : Agent H A) (x : H) : Agent H A :=
-  match recall s.self s.memory x with
+  match «recall» s.self s.memory x with
   | none => ⟨s.self, (x, T.need x) :: s.memory⟩
   | some m =>
     if m.2 = T.need x then s
@@ -376,7 +376,7 @@ theorem meet_cases (T : Terms H A) (W : List H) (s : Agent H A) (x : H)
       Mistake T s.self m.1 x ∧
       meet T s x = ⟨learn T s.self (m.1, x), (x, T.need x) :: s.memory⟩) := by
   unfold reply meet
-  cases hr : recall s.self s.memory x with
+  cases hr : «recall» s.self s.memory x with
   | none => exact Or.inl ⟨rfl, rfl⟩
   | some m =>
     obtain ⟨hm, hrep⟩ := recall_spec hr

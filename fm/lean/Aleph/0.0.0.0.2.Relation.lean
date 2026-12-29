@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.0.Mark»
+import Aleph.«0.0.0.0.1.Mark»
 
 /-!
 # Aleph.Relation — one relational interface
@@ -25,6 +25,8 @@ a dimension.
 Terms: the relation, or the comparison and criterion, are supplied. An
 arbitrary comparison is not given symmetry or transitivity.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Relation
 
@@ -217,9 +219,42 @@ theorem no_attainable_common_lower_bound {R : Type v} {I : Type w}
   rintro ⟨Q, ⟨result, hterms, hQ⟩, hlower⟩
   exact h ⟨result, hterms, refines_infCriterion hlower result hQ⟩
 
-/-! Classical finite nested infimum attainment has been isolated in
-`Aleph.«0.0.0.0.7.ClassicalCriterionInfimum»` so this core module remains
-free of `Classical.choice`. -/
+section ClassicalFiniteCriterion
+
+/-! The following finite-attainment result uses classical excluded middle
+through the Lean host. The surrounding criterion calculus is constructive. -/
+
+/-- Classically, nonempty survival at each stage on a fixed finite list
+supplies a survivor of all nested stages. The proof gives no stopping-time bound. -/
+theorem finite_nested_attains_infCriterion {R : Type v}
+    (candidates : List R) {P : Nat → R → Prop}
+    (step : ∀ n, CriterionRefines P (n + 1) n)
+    (stage : ∀ n, Attainable (· ∈ candidates) (P n)) :
+    Attainable (· ∈ candidates) (infCriterion P) := by
+  classical
+  apply Classical.byContradiction
+  intro absent
+  have eventual_failure : ∀ x ∈ candidates, ∃ n, ¬ P n x := by
+    intro x hx
+    exact Classical.not_forall.mp (fun hall => absent ⟨x, hx, hall⟩)
+  have uniform_failure (xs : List R) (bad : ∀ x ∈ xs, ∃ n, ¬ P n x) :
+      ∃ n, ∀ x ∈ xs, ¬ P n x := by
+    induction xs with
+    | nil => exact ⟨0, fun _ hx => nomatch hx⟩
+    | cons x xs ih =>
+      obtain ⟨m, hm⟩ := bad x List.mem_cons_self
+      obtain ⟨n, hn⟩ := ih (fun y hy => bad y (List.mem_cons_of_mem x hy))
+      refine ⟨max m n, fun y hy hP => ?_⟩
+      rcases List.mem_cons.mp hy with rfl | hy
+      · exact hm (criterionRefines_of_succ step (Nat.le_max_left ..) y hP)
+      · exact hn y hy (criterionRefines_of_succ step (Nat.le_max_right ..) y hP)
+  obtain ⟨n, hn⟩ := uniform_failure candidates eventual_failure
+  obtain ⟨x, hx, hP⟩ := stage n
+  exact hn x hx hP
+
+#print axioms finite_nested_attains_infCriterion
+
+end ClassicalFiniteCriterion
 
 /-- Mark comparison. Both arguments are discarded. The result is the token. -/
 def markComparison (_ _ : Aleph.Mark.Presentation) : Aleph.Mark.Presentation :=
@@ -326,3 +361,60 @@ theorem directed_holds : directed false true := ⟨rfl, rfl⟩
 #print axioms no_attainable_common_lower_bound
 
 end Aleph.Relation
+
+namespace Aleph
+
+universe u v
+
+/-- The image of a relation along a map: two points are related when some related pair maps to them. -/
+def Push {H : Type u} {R : Type v} (r : H → H → Prop) (f : H → R) (u v : R) : Prop :=
+  ∃ a b, r a b ∧ f a = u ∧ f b = v
+
+end Aleph
+
+namespace Aleph.Relation
+
+/-- Deduplicating insertion: the admitted collections are sets, so
+re-admission is a no-op. -/
+def insertNew {α : Type} [DecidableEq α] (l : List α) (a : α) : List α :=
+  if a ∈ l then l else l ++ [a]
+
+@[simp] theorem insertNew_nil {α : Type} [DecidableEq α] (a : α) :
+    insertNew [] a = [a] := rfl
+
+theorem insertNew_of_not_mem {α : Type} [DecidableEq α] {l : List α}
+    {a : α} (h : a ∉ l) : insertNew l a = l ++ [a] := by
+  simp [insertNew, h]
+
+theorem insertNew_of_mem {α : Type} [DecidableEq α] {l : List α}
+    {a : α} (h : a ∈ l) : insertNew l a = l := by
+  simp [insertNew, h]
+
+/-- Membership after deduplicating insertion. -/
+theorem mem_insertNew {α : Type} [DecidableEq α] {l : List α} {a x : α} :
+    x ∈ insertNew l a ↔ x ∈ l ∨ x = a := by
+  by_cases h : a ∈ l
+  · rw [insertNew_of_mem h]
+    constructor
+    · exact Or.inl
+    · intro hx
+      cases hx with
+      | inl hx => exact hx
+      | inr hx => exact hx ▸ h
+  · rw [insertNew_of_not_mem h]
+    simp [List.mem_append]
+
+/-- Inserting the same element a second time has no effect. -/
+theorem insertNew_idempotent {α : Type} [DecidableEq α] (l : List α) (a : α) :
+    insertNew (insertNew l a) a = insertNew l a :=
+  insertNew_of_mem (mem_insertNew.mpr (Or.inr rfl))
+
+end Aleph.Relation
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Relation.insertNew_idempotent
+#print axioms Aleph.Relation.insertNew_nil
+#print axioms Aleph.Relation.insertNew_of_mem
+#print axioms Aleph.Relation.insertNew_of_not_mem
+#print axioms Aleph.Relation.mem_insertNew

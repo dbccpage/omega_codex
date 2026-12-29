@@ -22,7 +22,7 @@ structure MemoryRun where
 
 def ask (lesson : FinitePractice.Lesson) (run : MemoryRun) (x : Fin 4) : MemoryRun :=
   let nextMemory := run.memory ++ [(x, FinitePractice.parity x)]
-  match MemoryRecall.recall ⟨FinitePractice.report run.practice⟩ run.memory x with
+  match MemoryRecall.«recall» ⟨FinitePractice.report run.practice⟩ run.memory x with
   | none => {run with memory := nextMemory, refusals := run.refusals + 1}
   | some (a, answer) =>
     { run with

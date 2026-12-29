@@ -18,7 +18,7 @@ The reading address is a filing address. It is not a parent, not a value of S(n)
 The adapter only repackages the observer fields. The factorization proofs use its original setoid. -/
 namespace OmegaCodexEschaton.ObsDescentBridge
 
-open OmegaCodex.ZeroEquivalence
+open Aleph.ZeroEquivalence
 variable {X R Y : Type}
 
 def toKernel (O : DiffInterface.DiffObs X R) : Kernel X R where

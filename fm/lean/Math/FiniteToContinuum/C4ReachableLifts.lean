@@ -5,7 +5,7 @@ import WitnessedDifference.ProbeAndLiftSelection
 then test what happens if its supported local bit is retained as well. -/
 namespace FiniteToContinuum.C4ReachableLifts
 
-open Unnamed.LocalDifference (prNext prCover prSupport sharedIsAlice outcomeIndex prOutcome pr_table_support)
+open Aleph.Unpointed.LocalDifference (prNext prCover prSupport sharedIsAlice outcomeIndex prOutcome pr_table_support)
 open WitnessedDifference.ChshRepairFloor (prBox)
 open WitnessedDifference.ProbeAndLiftSelection (sheetCoordinates)
 open ReachableDyadicGrowth (Reached)

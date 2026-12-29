@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Collision: the witnessed irreflexive difference between report and need
@@ -45,12 +45,12 @@ instance instDecidableCollision [DecidableEq R] [DecidableEq A]
 /-- No occasion collides with itself. -/
 theorem collision_irrefl (report : H → R) (need : H → A) :
     Irrefl (Collision report need) :=
-  fun _ h => h.2 rfl
+  Aleph.Obstruction.O_irrefl report need
 
 /-- A collision read in the other order is again a collision. -/
 theorem collision_symm {report : H → R} {need : H → A} {a b : H}
     (h : Collision report need a b) : Collision report need b a :=
-  ⟨h.1.symm, fun e => h.2 e.symm⟩
+  Aleph.Obstruction.O_symm h
 
 /-- The two ends of a witnessed collision are different occasions. -/
 theorem collision_ends_distinct {report : H → R} {need : H → A} {a b : H}
@@ -68,7 +68,7 @@ theorem removal_needs_structure {R' : Type z} (g : R → R')
     {report : H → R} {need : H → A} {a b : H}
     (h : Collision report need a b) :
     Collision (fun x => g (report x)) need a b :=
-  ⟨congrArg g h.1, h.2⟩
+  Aleph.Obstruction.O_postprocess g h
 
 /-- Need-apartness: the two occasions call for different answers. -/
 def NeedApart (need : H → A) (x y : H) : Prop := need x ≠ need y
@@ -76,10 +76,6 @@ def NeedApart (need : H → A) (x y : H) : Prop := need x ≠ need y
 /-- No occasion is need-apart from itself. -/
 theorem needApart_irrefl (need : H → A) : Irrefl (NeedApart need) :=
   fun _ h => h rfl
-
-/-- The image of a relation along a map (alias of `Aleph.Relation.Push`). -/
-abbrev Push {H : Type u} {R : Type v} (r : H → H → Prop) (f : H → R) (u v : R) : Prop :=
-  Aleph.Relation.Push r f u v
 
 /-- Need-apartness pushed along the report stays irreflexive exactly when the report has no collision. -/
 theorem push_irrefl_iff_no_collision (report : H → R) (need : H → A) :

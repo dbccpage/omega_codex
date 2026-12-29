@@ -1,7 +1,7 @@
 import Aleph.«0.0.2.5.5.Rebuild»
 
 /-!
-# ChoicePrinciplePrices: choice, decidability, and logic prices on U0 and Z/2-models (DER-14102)
+# ChoicePrinciplePrices: choice, decidability, and logic prices on Unpointed and Z/2-models (DER-14102)
 
 Layer: formal distinction throughout. Nothing here is an operational specification or a
 performed witnessing.
@@ -22,15 +22,15 @@ and `DER-402`, this module establishes in Lean 4.33.0 core:
      `Bool` equality test `(i : I) → F i → F i → Bool` across any family of propositionally
      two-element fibres with zero use of `EM` or `WLEM`
      (`uniqueChoiceBool_uniform_twoFibre_eqb`).
-   - Pointed family orientation `FamilyOrientation` across `p : I → U0` is equivalent to
+   - Pointed family orientation `FamilyOrientation` across `p : I → Unpointed` is equivalent to
      `BinarySelection` (`familyOrientation_iff_binarySelection`), contrasting with per-object
      orientation `↔ UniqueChoiceBool` (`DER-803`).
 
 2. **Decidable carrier equality (`OWE-45`) and excluded-middle / cotransitivity (`OWE-36`, `DER-90`)
    prices:**
-   - At a single `p : U0` and `a : p.H`, pointed initiality `Initial (orient p a)` is equivalent
+   - At a single `p : Unpointed` and `a : p.H`, pointed initiality `Initial (orient p a)` is equivalent
      to `Nonempty (DecidableEq p.H)` (`pointed_initial_iff_decidableEq`).
-   - Quantified over all `p : U0`, `∀ p : U0, Nonempty (DecidableEq p.H)` is equivalent to
+   - Quantified over all `p : Unpointed`, `∀ p : Unpointed, Nonempty (DecidableEq p.H)` is equivalent to
      `UniqueChoiceBool` (`u0_decidableEq_schema_iff_uniqueChoiceBool`).
    - Quantified over all `X : Type`, `∀ X : Type, Nonempty (DecidableEq X)` is equivalent to
      `BoolComp`, hence `EM ∧ UniqueChoiceBool` (`carrier_decidableEq_schema_iff_boolComp`).
@@ -67,13 +67,13 @@ set_option autoImplicit false
 
 namespace WitnessedDifference.ChoicePrinciplePrices
 
-open Unnamed
-  (Ends U0 boolModel orient BinarySelection
+open Aleph.Unpointed
+  (Ends Unpointed boolModel orient BinarySelection
    binary_selection_implies_unique_choice)
-open Unnamed.Presentations (labelAt)
-open Unnamed.Rebuild
+open Aleph.Unpointed.Presentations (labelAt)
+open Aleph.Unpointed.Rebuild
   (oriented_local_iff_decidable_eq per_object_orientation_iff_unique_choice_bool)
-open UnnamedStructure.C1 (localBill local_iff_initial)
+open Aleph.Yardstick (localBill local_iff_initial)
 open Aleph.PointedRelations (Initial)
 open WitnessedDifference.PointingExtraction (UniqueChoice uniqueChoice_bool)
 open WitnessedDifference.LocatedCellPrices
@@ -88,13 +88,13 @@ open WitnessedDifference.ApartnessSchemaPrices
 def TwoElement (X : Type) : Prop :=
   ∃ a b : X, a ≠ b ∧ ∀ x : X, x = a ∨ x = b
 
-/-- Existence in `Prop` of a section for every `Type`-indexed family of `U0` objects. -/
+/-- Existence in `Prop` of a section for every `Type`-indexed family of `Unpointed` objects. -/
 def U0FamilySection : Prop :=
-  ∀ (I : Type) (p : I → U0), Nonempty (∀ i : I, (p i).H)
+  ∀ (I : Type) (p : I → Unpointed), Nonempty (∀ i : I, (p i).H)
 
-/-- Family-indexed pointed-initial orientation across arbitrary `p : I → U0`. -/
+/-- Family-indexed pointed-initial orientation across arbitrary `p : I → Unpointed`. -/
 def FamilyOrientation : Prop :=
-  ∀ (I : Type) (p : I → U0),
+  ∀ (I : Type) (p : I → Unpointed),
     ∃ pick : (i : I) → (p i).H, ∀ i : I, localBill (orient (p i) (pick i))
 
 /-- Boolean comprehension restricted to pointwise decided predicates (`∀ x, P x ∨ ¬ P x`). -/
@@ -138,7 +138,7 @@ theorem binarySelection_implies_u0FamilySection (b : BinarySelection) :
     (fun i => ends_twoElement (p i).ends)
 
 /-- Padding `{ y : Y // R i y }` with a `Bool` flip bit turns any total single-valued relation
-into a `U0` family, so `U0FamilySection` implies full `UniqueChoice`. -/
+into a `Unpointed` family, so `U0FamilySection` implies full `UniqueChoice`. -/
 theorem u0FamilySection_implies_uniqueChoice (s : U0FamilySection) :
     UniqueChoice := by
   intro I Y R htot huniq
@@ -281,7 +281,7 @@ theorem uniqueChoiceBool_uniform_twoFibre_eqb (ucb : UniqueChoiceBool)
     (fun z => twoElement_eq_or_ne (h z.1) z.2.1 z.2.2)
   exact ⟨fun i x y => f ⟨i, (x, y)⟩, fun i x y => (hf ⟨i, (x, y)⟩).symm⟩
 
-/-- Pointed family orientation across `p : I → U0` is equivalent to `BinarySelection`. -/
+/-- Pointed family orientation across `p : I → Unpointed` is equivalent to `BinarySelection`. -/
 theorem familyOrientation_iff_binarySelection :
     FamilyOrientation ↔ BinarySelection := by
   constructor
@@ -300,16 +300,16 @@ theorem familyOrientation_iff_binarySelection :
 
 /-! ## Decidable equality (`OWE-45`) and logical schema prices (`OWE-36`, `DER-90`) -/
 
-/-- Single-object price (`OWE-45` on `U0`): pointed initiality of `orient p a` is equivalent to
+/-- Single-object price (`OWE-45` on `Unpointed`): pointed initiality of `orient p a` is equivalent to
 `Nonempty (DecidableEq p.H)`. -/
-theorem pointed_initial_iff_decidableEq (p : U0) (a : p.H) :
+theorem pointed_initial_iff_decidableEq (p : Unpointed) (a : p.H) :
     Initial (orient p a) ↔ Nonempty (DecidableEq p.H) :=
   (local_iff_initial (orient p a)).symm.trans (oriented_local_iff_decidable_eq p a)
 
-/-- `U0`-schema price (`OWE-45` across `U0`): decidable equality on every `p : U0` is equivalent
+/-- `Unpointed`-schema price (`OWE-45` across `Unpointed`): decidable equality on every `p : Unpointed` is equivalent
 to `UniqueChoiceBool`. -/
 theorem u0_decidableEq_schema_iff_uniqueChoiceBool :
-    (∀ p : U0, Nonempty (DecidableEq p.H)) ↔ UniqueChoiceBool := by
+    (∀ p : Unpointed, Nonempty (DecidableEq p.H)) ↔ UniqueChoiceBool := by
   constructor
   · intro hdec
     apply per_object_orientation_iff_unique_choice_bool.mp
@@ -529,9 +529,9 @@ theorem z2_flip_no_global_selector :
     have hfix : f () = !(f ()) := hmap ()
     cases hb : f () <;> rw [hb] at hfix <;> exact Bool.noConfusion hfix
 
-/-- Equivariant `U0` bundle over a base `(I, a)`. -/
+/-- Equivariant `Unpointed` bundle over a base `(I, a)`. -/
 structure Z2U0Bundle {I : Type} (a : Z2Act I) where
-  fibre : I → U0
+  fibre : I → Unpointed
   totalAct : Z2Act (Sigma fun i : I => (fibre i).H)
   projComm : ∀ z, (totalAct.act z).1 = a.act z.1
   swapComm : ∀ z, totalAct.act ⟨z.1, (fibre z.1).ends.swap z.2⟩ =
@@ -543,7 +543,7 @@ def flipU0Bundle : Z2U0Bundle (trivAct Unit) where
   projComm _ := rfl
   swapComm _ := rfl
 
-/-- Global equivariant `U0` bundle section extraction fails on `flipU0Bundle`. -/
+/-- Global equivariant `Unpointed` bundle section extraction fails on `flipU0Bundle`. -/
 theorem z2_bundle_global_section_refuted :
     ¬ (∀ (I : Type) (a : Z2Act I) (B : Z2U0Bundle a),
         ∃ s : (i : I) → (B.fibre i).H,

@@ -2,6 +2,8 @@ import Aleph.«0.0.1.2.0.Apartness»
 import Aleph.«0.0.2.3.1.PrimitiveCore»
 
 /-!
+AuthorityEffect: None.
+
 # Positive apartness, indistinguishability, and the retained orientation
 
 AuthorityEffect: None.
@@ -49,6 +51,8 @@ Contents, in dependency order:
    is extensionally trivial (`oriented_family_trivial`).
 -/
 
+set_option autoImplicit false
+
 namespace Apartness
 
 open PrimDiff PrimitiveCore
@@ -57,41 +61,9 @@ open PrimDiff PrimitiveCore
 separately admitted laws on one asserted-difference relation. -/
 abbrev IsApart {X : Type} (r : X → X → Prop) := Aleph.Apartness.IsApart r
 
-/-- Indistinguishability: the negation of apartness.  A negative
-notion by construction — its laws must be earned from the positive
-ones. -/
-def Indist {X : Type} (r : X → X → Prop) (x y : X) : Prop := ¬ r x y
+abbrev Indist := @Aleph.Apartness.Indist
 
-/-- Reflexivity of indistinguishability is exactly irreflexivity of
-the apartness. -/
-theorem indist_refl {X : Type} {r : X → X → Prop} (h : IsApart r) :
-    ∀ x, Indist r x x := h.irrefl
-
-/-- Symmetry of indistinguishability from symmetry of apartness. -/
-theorem indist_symm {X : Type} {r : X → X → Prop} (h : IsApart r)
-    {x y : X} (hxy : Indist r x y) : Indist r y x :=
-  fun hyx => hxy (h.symm y x hyx)
-
-/-- Transitivity of indistinguishability: the cotransitivity law,
-spent exactly here.  A difference between the endpoints would split
-against the midpoint. -/
-theorem indist_trans {X : Type} {r : X → X → Prop} (h : IsApart r)
-    {x y z : X} (hxy : Indist r x y) (hyz : Indist r y z) :
-    Indist r x z :=
-  fun hxz =>
-    match h.cotrans x z hxz y with
-    | Or.inl hxy' => hxy hxy'
-    | Or.inr hyz' => hyz hyz'
-
-/-- **Indistinguishability under positive apartness is an
-equivalence.** (Delegates to `Aleph.Apartness.IsApart.not_apart_equivalence`.) -/
-theorem indist_equivalence {X : Type} {r : X → X → Prop}
-    (h : IsApart r) :
-    (∀ x, Indist r x x) ∧
-    (∀ x y, Indist r x y → Indist r y x) ∧
-    (∀ x y z, Indist r x y → Indist r y z → Indist r x z) :=
-  let eq := Aleph.Apartness.IsApart.not_apart_equivalence h
-  ⟨eq.refl, fun _ _ => eq.symm, fun _ _ _ => eq.trans⟩
+export Aleph.Apartness (indist_refl indist_symm indist_trans indist_equivalence)
 
 /-! ## Insufficiency, by finite countermodels -/
 
@@ -345,3 +317,32 @@ theorem oriented_family_trivial (F : (Bool → Bool) → Prop)
 #print axioms oriented_family_trivial
 
 end Apartness
+
+/-! ## Public theorem axiom census -/
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Apartness.apart_preserver_pair
+#print axioms Apartness.bare_breaks_refl
+#print axioms Apartness.clos_oriented_iff
+#print axioms Apartness.collapse_preserves_neither
+#print axioms Apartness.id_preserves_apart
+#print axioms Apartness.id_preserves_oriented
+#print axioms Apartness.irrefl_alone_breaks_symm
+#print axioms Apartness.orientations_differ
+#print axioms Apartness.orientations_same_apartness
+#print axioms Apartness.orientations_same_indist
+#print axioms Apartness.oriented_comp
+#print axioms Apartness.oriented_family_trivial
+#print axioms Apartness.oriented_pres_iff
+#print axioms Apartness.oriented_preserver_unique
+#print axioms Apartness.retained_orientation_not_swap_invariant
+#print axioms Apartness.s2_indist_equivalence
+#print axioms Apartness.s2_isApart
+#print axioms Apartness.subsingleton_indist_total
+#print axioms Apartness.swap_breaks_oriented
+#print axioms Apartness.swap_preserves_apart
+#print axioms Apartness.symm_without_cotrans_breaks_trans
+#print axioms Apartness.triSymRel_irrefl
+#print axioms Apartness.triSymRel_symm
+#print axioms Apartness.two_point_indist_trans

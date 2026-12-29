@@ -1,4 +1,4 @@
-import PricedObservation
+import Aleph.«0.1.3.2.1.PricedObservation»
 import WitnessedDifference.HiddenChordSquare
 
 /-!

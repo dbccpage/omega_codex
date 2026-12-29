@@ -30,6 +30,8 @@ side's (omega_wdp::observation_cost).
 -/
 set_option linter.unusedSectionVars false
 
+set_option autoImplicit false
+
 namespace OmegaCodex.PricedObservation
 
 /-! ## Extended costs -/
@@ -314,8 +316,17 @@ def sufficientB (S : Suite k) : Bool :=
     !(decide (inst.report x = inst.report y) && S.all (fun i => decide (inst.meas i x = inst.meas i y)))
       || decide (inst.question x = inst.question y)
 
+/-- A suite's executable membership check compares the bounded indices by value. -/
+def suiteHas (S : Suite k) (i : Fin k) : Bool :=
+  S.any fun j => Nat.beq i.val j.val
+
+theorem suiteHas_iff (S : Suite k) (i : Fin k) : suiteHas S i = true ↔ i ∈ S := by
+  rw [suiteHas, List.any_eq_true]
+  exact ⟨fun ⟨j, belongs, eq⟩ => (Fin.ext (Nat.beq_eq.mp eq)).symm ▸ belongs,
+    fun belongs => ⟨i, belongs, Nat.beq_eq.mpr rfl⟩⟩
+
 /-- The members of a suite, once each, in instrument order. -/
-def members (S : Suite k) : List (Fin k) := (shelf k).filter fun i => decide (i ∈ S)
+def members (S : Suite k) : List (Fin k) := (shelf k).filter (suiteHas S)
 
 /-- Sum of prices along a list of instruments. -/
 def sumPrice (l : List (Fin k)) : Nat := l.foldr (fun i acc => inst.price i + acc) 0
@@ -516,14 +527,14 @@ theorem sufficient_congr {S T : Suite k} (h : ∀ i, i ∈ S ↔ i ∈ T) :
   · intro hT x y hp hall; exact hT x y hp (fun i hi => hall i ((h i).mpr hi))
 
 theorem mem_members {S : Suite k} {i : Fin k} : i ∈ members S ↔ i ∈ S := by
-  simp only [members, List.mem_filter, decide_eq_true_eq]
+  simp only [members, List.mem_filter, suiteHas_iff]
   exact ⟨fun h => h.2, fun h => ⟨mem_shelf i, h⟩⟩
 
 theorem members_members (S : Suite k) : members (members S) = members S := by
   apply List.filter_congr
   intro i _
-  simp only [decide_eq_decide]
-  exact mem_members
+  exact Bool.eq_iff_iff.mpr
+    ((suiteHas_iff _ _).trans (mem_members.trans (suiteHas_iff _ _).symm))
 
 theorem cost_members (S : Suite k) : cost inst (members S) = cost inst S := by
   simp only [cost, members_members]
@@ -660,7 +671,7 @@ theorem option_congr {V₁ V₂ : List (Fin n) → Cost} {C : List (Fin n)} (i :
   cases hs : splits inst i C with
   | false => rfl
   | true =>
-    simp only [if_true]
+    simp only [ite_true]
     rw [List.map_congr_left (h hs)]
 
 /-- Fuel independence: once the fuel reaches `|C|`, the recursion has its final value. -/
@@ -684,7 +695,7 @@ theorem Vf_stable : ∀ (f g : Nat) (C : List (Fin n)), C.length ≤ f → C.len
       cases hq : qconst inst C with
       | true => rfl
       | false =>
-        simp only [Bool.false_eq_true, if_false]
+        simp only [Bool.false_eq_true, ite_false]
         congr 1
         apply List.map_congr_left
         intro i _
@@ -706,7 +717,7 @@ theorem V_bellman (C : List (Fin n)) :
     cases hq : qconst inst C with
     | true => rfl
     | false =>
-      simp only [Bool.false_eq_true, if_false]
+      simp only [Bool.false_eq_true, ite_false]
       congr 1
       apply List.map_congr_left
       intro i _
@@ -733,7 +744,7 @@ theorem bellman_unique (W : List (Fin n) → Cost)
       cases hq : qconst inst C with
       | true => rfl
       | false =>
-        simp only [Bool.false_eq_true, if_false]
+        simp only [Bool.false_eq_true, ite_false]
         congr 1
         apply List.map_congr_left
         intro i _
@@ -813,7 +824,7 @@ theorem V_le_wc : ∀ (t : Tree k M) (C : List (Fin n)), Correct inst t C →
           rw [wc_ask]; exact natMax_map_add_ge hne _ _
         unfold option
         rw [hs]
-        simp only [if_true]
+        simp only [ite_true]
         cases hm : maxList (C.map fun x => V inst (branch inst i C (inst.meas i x))) with
         | inf => rw [hm] at h2; exact absurd h2 id
         | fin w =>
@@ -908,7 +919,7 @@ theorem optTree_spec : ∀ (f : Nat) (C : List (Fin n)) (v : Nat), C.length ≤ 
     | true =>
       rw [V_of_qconst inst hq] at hV
       cases hV
-      simp only [optTree, hq, if_true]
+      simp only [optTree, hq, ite_true]
       exact ⟨(qconst_iff inst C).mp hq, wc_leaf inst C⟩
     | false =>
       have hne := not_qconst_ne_nil inst hq
@@ -927,14 +938,14 @@ theorem optTree_spec : ∀ (f : Nat) (C : List (Fin n)) (v : Nat), C.length ≤ 
         have h1 := List.find?_some hp'
         have h2 : option inst (V inst) C j = V inst C := of_decide_eq_true h1
         have hj : option inst (V inst) C j = .fin v := h2.trans hV
-        simp only [optTree, hq, Bool.false_eq_true, if_false, hp]
+        simp only [optTree, hq, Bool.false_eq_true, ite_false, hp]
         -- Unpack the option of `j`.
         unfold option at hj
         cases hs : splits inst j C with
         | false => rw [hs] at hj; cases hj
         | true =>
           rw [hs] at hj
-          simp only [if_true] at hj
+          simp only [ite_true] at hj
           cases hm : maxList (C.map fun x => V inst (branch inst j C (inst.meas j x))) with
           | inf => rw [hm] at hj; cases hj
           | fin w =>
@@ -1328,7 +1339,7 @@ theorem Vf_scale : ∀ (f : Nat) (C : List (Fin n)),
     cases qconst inst C with
     | true => rfl
     | false =>
-      simp only [Bool.false_eq_true, if_false]
+      simp only [Bool.false_eq_true, ite_false]
       have hfun : Vf (scaleBy c inst) f = fun D => (Vf inst f D).scale c := funext ih
       rw [hfun, ← minList_scale, List.map_map]
       congr 1
@@ -1550,7 +1561,7 @@ namespace Witness
 set_option maxRecDepth 100000
 
 /-- Outcome table lookup; out-of-range entries are `0` and never occur below. -/
-def row (l : List Nat) (x : Fin n) : Nat := l.getD x.val 0
+def row {n : Nat} (l : List Nat) (x : Fin n) : Nat := l.getD x.val 0
 
 /-- The section 14.6 four-state instance: constant `p`, distinct answers,
 `A = (0,0,1,1)`, `B = (0,1,0,0)`, `C = (0,0,0,1)` with prices `1, 3, 3`. -/
@@ -1608,3 +1619,106 @@ theorem submitted_infeasible :
 end Witness
 
 end OmegaCodex.PricedObservation
+
+/-! ## Public theorem axiom census -/
+
+#print axioms OmegaCodex.PricedObservation.Cost.fin_le_fin
+#print axioms OmegaCodex.PricedObservation.Cost.inf_le
+#print axioms OmegaCodex.PricedObservation.Cost.le_inf
+#print axioms OmegaCodex.PricedObservation.Cost.le_refl
+#print axioms OmegaCodex.PricedObservation.Cost.le_trans
+#print axioms OmegaCodex.PricedObservation.Cost.scale_addNat
+#print axioms OmegaCodex.PricedObservation.Cost.scale_inj
+#print axioms OmegaCodex.PricedObservation.V_bellman
+#print axioms OmegaCodex.PricedObservation.V_eq_fin_iff
+#print axioms OmegaCodex.PricedObservation.V_eq_inf_iff
+#print axioms OmegaCodex.PricedObservation.V_le_wc
+#print axioms OmegaCodex.PricedObservation.V_of_not_qconst
+#print axioms OmegaCodex.PricedObservation.V_of_qconst
+#print axioms OmegaCodex.PricedObservation.V_scale
+#print axioms OmegaCodex.PricedObservation.Vf_scale
+#print axioms OmegaCodex.PricedObservation.Vf_stable
+#print axioms OmegaCodex.PricedObservation.Witness.fano_fixed
+#print axioms OmegaCodex.PricedObservation.Witness.fourState_adaptive
+#print axioms OmegaCodex.PricedObservation.Witness.fourState_first
+#print axioms OmegaCodex.PricedObservation.Witness.fourState_fixed
+#print axioms OmegaCodex.PricedObservation.Witness.submitted_badPair
+#print axioms OmegaCodex.PricedObservation.Witness.submitted_infeasible
+#print axioms OmegaCodex.PricedObservation.adaptiveOpt_empty
+#print axioms OmegaCodex.PricedObservation.adaptiveOpt_le
+#print axioms OmegaCodex.PricedObservation.adaptiveOpt_le_fixedOpt
+#print axioms OmegaCodex.PricedObservation.adaptiveOpt_scale
+#print axioms OmegaCodex.PricedObservation.adaptiveOpt_spec
+#print axioms OmegaCodex.PricedObservation.badPair_iff_separators_nil
+#print axioms OmegaCodex.PricedObservation.bellmanTable_complete
+#print axioms OmegaCodex.PricedObservation.bellman_unique
+#print axioms OmegaCodex.PricedObservation.branch_eq_self
+#print axioms OmegaCodex.PricedObservation.branch_shorter
+#print axioms OmegaCodex.PricedObservation.correct_confuses
+#print axioms OmegaCodex.PricedObservation.correct_scale
+#print axioms OmegaCodex.PricedObservation.correct_seqTree
+#print axioms OmegaCodex.PricedObservation.cost_le_scale_iff
+#print axioms OmegaCodex.PricedObservation.cost_members
+#print axioms OmegaCodex.PricedObservation.cost_scale
+#print axioms OmegaCodex.PricedObservation.exists_of_all_false
+#print axioms OmegaCodex.PricedObservation.feasibility_iff
+#print axioms OmegaCodex.PricedObservation.filter_mem_subsets
+#print axioms OmegaCodex.PricedObservation.fixedOpt_attained
+#print axioms OmegaCodex.PricedObservation.fixedOpt_eq_inf_iff
+#print axioms OmegaCodex.PricedObservation.fixedOpt_le
+#print axioms OmegaCodex.PricedObservation.fixedOpt_scale
+#print axioms OmegaCodex.PricedObservation.fixedOpt_spec
+#print axioms OmegaCodex.PricedObservation.fixedRow_suff
+#print axioms OmegaCodex.PricedObservation.fixedTable_complete
+#print axioms OmegaCodex.PricedObservation.fixed_infeasible_iff
+#print axioms OmegaCodex.PricedObservation.le_maxList
+#print axioms OmegaCodex.PricedObservation.le_natMax
+#print axioms OmegaCodex.PricedObservation.maxList_attained
+#print axioms OmegaCodex.PricedObservation.maxList_le_iff
+#print axioms OmegaCodex.PricedObservation.maxList_map_scale
+#print axioms OmegaCodex.PricedObservation.maxList_ne_inf
+#print axioms OmegaCodex.PricedObservation.maxList_scale
+#print axioms OmegaCodex.PricedObservation.mem_branch
+#print axioms OmegaCodex.PricedObservation.mem_fiber
+#print axioms OmegaCodex.PricedObservation.mem_members
+#print axioms OmegaCodex.PricedObservation.mem_shelf
+#print axioms OmegaCodex.PricedObservation.mem_states
+#print axioms OmegaCodex.PricedObservation.members_mem_subsets
+#print axioms OmegaCodex.PricedObservation.members_members
+#print axioms OmegaCodex.PricedObservation.minList_attained
+#print axioms OmegaCodex.PricedObservation.minList_eq_inf
+#print axioms OmegaCodex.PricedObservation.minList_le
+#print axioms OmegaCodex.PricedObservation.minList_scale
+#print axioms OmegaCodex.PricedObservation.natMax_le_iff
+#print axioms OmegaCodex.PricedObservation.natMax_map_add_ge
+#print axioms OmegaCodex.PricedObservation.natMax_map_mul
+#print axioms OmegaCodex.PricedObservation.natMax_mem
+#print axioms OmegaCodex.PricedObservation.not_qconst_ne_nil
+#print axioms OmegaCodex.PricedObservation.optTree_scale
+#print axioms OmegaCodex.PricedObservation.optTree_spec
+#print axioms OmegaCodex.PricedObservation.optimalStrategy_scale
+#print axioms OmegaCodex.PricedObservation.optimalStrategy_spec
+#print axioms OmegaCodex.PricedObservation.optimalSuite_scale
+#print axioms OmegaCodex.PricedObservation.optimalTree_scale
+#print axioms OmegaCodex.PricedObservation.optimalTree_spec
+#print axioms OmegaCodex.PricedObservation.option_congr
+#print axioms OmegaCodex.PricedObservation.option_scale
+#print axioms OmegaCodex.PricedObservation.pathCost_scale
+#print axioms OmegaCodex.PricedObservation.pathCost_seqTree
+#print axioms OmegaCodex.PricedObservation.pick_scale
+#print axioms OmegaCodex.PricedObservation.pick_spec
+#print axioms OmegaCodex.PricedObservation.qconst_iff
+#print axioms OmegaCodex.PricedObservation.same_rational_prices
+#print axioms OmegaCodex.PricedObservation.splits_iff
+#print axioms OmegaCodex.PricedObservation.strategyCost_scale
+#print axioms OmegaCodex.PricedObservation.strategy_exists_iff
+#print axioms OmegaCodex.PricedObservation.sufficientB_iff
+#print axioms OmegaCodex.PricedObservation.sufficient_congr
+#print axioms OmegaCodex.PricedObservation.sufficient_iff_hits
+#print axioms OmegaCodex.PricedObservation.sufficient_scale
+#print axioms OmegaCodex.PricedObservation.suiteHas_iff
+#print axioms OmegaCodex.PricedObservation.sumPrice_scale
+#print axioms OmegaCodex.PricedObservation.wc_ask
+#print axioms OmegaCodex.PricedObservation.wc_branch_le
+#print axioms OmegaCodex.PricedObservation.wc_leaf
+#print axioms OmegaCodex.PricedObservation.wc_scale

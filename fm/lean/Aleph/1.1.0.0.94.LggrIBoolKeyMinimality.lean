@@ -124,12 +124,12 @@ theorem representatives_distinct (k l : Fin 4) (h : k ≠ l) :
 theorem source_key_factor_unique (F : SourceQuotient → Fin 4)
     (hF : ∀ x, F (OmegaCore.PrimitiveDifference.classOf diagnosticDashboardPrimitiveDifference x) = sourceKey4 x) :
     F = sourceKeyFactor :=
-  OmegaCodex.ZeroEquivalence.unaryFactor_unique
+  Aleph.ZeroEquivalence.unaryFactor_unique
     (OmegaCore.PrimitiveDifference.zeroSetoid diagnosticDashboardPrimitiveDifference) sourceKey4
     (fun x y h => (source_key4_exact x y).mpr h) F hF
 
 def omegaKeyFactor : OmegaQuotient → Fin 4 :=
-  OmegaCodex.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid EvaluatorGluingDefect.key4
+  Aleph.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid EvaluatorGluingDefect.key4
     (fun x y h => (EvaluatorGluingDefect.key4_exact x y).mpr h)
 
 theorem omega_key_factor_mk (x : EvaluatorGluingDefect.EvalTriple) :

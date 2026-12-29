@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Aleph.Refinement — joint report
@@ -9,8 +9,8 @@ AuthorityEffect: None.
 case. It does not search for the answer, and it assigns no cost.
 
 The old report and the demand both factor through `Joint`. A report through
-which both factor separates every pair that `Joint` separates, under those
-factoring hypotheses. The comparison is about retained distinctions.
+which both factor also factors `Joint`. This universal property preserves
+every pair distinguished by `Joint`.
 
 On `Occasion`, `rho` is the joint report of `pi` and `keepCase`. It separates
 the two occasions and supplies `keepCase`. The constant demand `sameToken`
@@ -21,6 +21,8 @@ a dimension.
 
 Terms: `pi` and `need` are supplied. No cost order is used.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Refinement
 
@@ -46,17 +48,22 @@ theorem joint_eq_iff {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (n
   ⟨fun h => ⟨congrArg Prod.fst h, congrArg Prod.snd h⟩,
    fun h => Prod.ext h.1 h.2⟩
 
-/-- Universal factoring property of `Joint pi need`: any report through which
-both `pi` and `need` factor also factors `Joint pi need`. This establishes
-kernel-universality (product universal property); it does not claim minimality
-of codomain cardinality. -/
-theorem joint_universal {X : Type u} {R : Type v} {Q : Type w} {R' : Type z}
-    (pi : Report X R) (need : Demand X Q) (refined : Report X R')
-    (hpi : Factors refined pi) (hneed : Factors refined need) :
-    Factors refined (Joint pi need) :=
-  let ⟨p, hp⟩ := hpi
-  let ⟨d, hd⟩ := hneed
-  ⟨fun r => (p r, d r), fun a => Prod.ext (hp a) (hd a)⟩
+/-- A report through which both coordinates factor also factors the joint report. -/
+theorem joint_least {X : Type u} {R : Type v} {Q : Type w} {R' : Type z}
+    {pi : Report X R} {need : Demand X Q} {refined : X → R'}
+    (reportFactors : Factors refined pi) (needFactors : Factors refined need) :
+    Factors refined (Joint pi need) := by
+  obtain ⟨report, hr⟩ := reportFactors
+  obtain ⟨answer, ha⟩ := needFactors
+  exact ⟨fun r => (report r, answer r), fun a => Prod.ext (hr a) (ha a)⟩
+
+/-- Every distinction of the joint report survives in each common refinement. -/
+theorem joint_separation {X : Type u} {R : Type v} {Q : Type w} {R' : Type z}
+    {pi : Report X R} {need : Demand X Q} {refined : X → R'}
+    (reportFactors : Factors refined pi) (needFactors : Factors refined need)
+    {a b : X} (different : Joint pi need a ≠ Joint pi need b) : refined a ≠ refined b := by
+  obtain ⟨decode, agrees⟩ := joint_least reportFactors needFactors
+  exact fun h => different ((agrees a).symm.trans ((congrArg decode h).trans (agrees b)))
 
 /-- An adequate report preserves every distinction the demand requires. -/
 theorem adequate_preserves {X : Type u} {R : Type v} {Q : Type w} (rho : Report X R) (need : Demand X Q)
@@ -87,12 +94,13 @@ def sameToken : Demand Occasion Aleph.Mark.Presentation := fun _ => Aleph.Mark.t
 
 /-- Under that constant demand, the one-valued report supplies the answer. -/
 theorem constant_need_factors : Factors pi sameToken :=
-  Aleph.Report.constant_demand_decodes pi Aleph.Mark.token
+  Report.constant_demand_decodes pi Aleph.Mark.token
 
 #print axioms joint_adequate
 #print axioms joint_eq_iff
 #print axioms joint_universal
 #print axioms joint_least
+#print axioms joint_separation
 #print axioms adequate_preserves
 #print axioms paired_separates
 #print axioms paired_factors

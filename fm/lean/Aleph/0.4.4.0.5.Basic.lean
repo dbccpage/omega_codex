@@ -1,4 +1,4 @@
-import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.1.3.0.1.DerivationBasic»
 
 /-!
 # Aleph.«0.4.4.0.5.Basic»
@@ -6,7 +6,7 @@ import Aleph.«0.0.2.3.3.DerivationBasic»
 AuthorityEffect: None.
 
 Restates `fm/lean/AnomalonCosmos/U1/19L57G1/Basic.lean`.
-Each declaration below has the same signature in `Aleph.«0.0.2.3.3.DerivationBasic»`.
+Each declaration below has the same signature in `Aleph.«0.1.3.0.1.DerivationBasic»`.
 That declaration carries both sources. This module does not redeclare it and does not add a property.
 Terms are the hypotheses of each declaration.
 This module does not support an inference the source does not prove.

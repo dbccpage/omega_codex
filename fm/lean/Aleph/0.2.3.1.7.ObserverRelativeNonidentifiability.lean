@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Aleph.Discovery.ObserverRelativeNonidentifiability
@@ -23,20 +23,20 @@ separately from verification status in the staging crosswalk):
   different answer, exact extra-observation completion criterion), and
   `ObserverBridge.kerLE_not_decidable_from_A_alone`
   (`0.2.3.0.0.ObserverBridge`: two maps on one shared carrier, no contexts).
-  Canonical `O`/`Factors` is `Aleph.Obstruction` (`0.0.0.0.3.Obstruction`).
+  Canonical `O`/`Factors` is `Aleph.Obstruction` (`0.0.0.0.4.FiberObstruction`).
   This module does not reprove the general schema as a new result; it
   proves the finite directed instantiation and packages its hypotheses in
   exactly the CapabilityAdequacy shape (`schema_shape_instantiation`:
   observe := transcript, profile := reverseAnswer, models := [M0, M1]).
   The no-decoder conclusions are specializations of the canonical owner
   `Aleph.Obstruction.O_blocks_factors`, imported here
-  (`Aleph.«0.0.0.0.3.Obstruction»`): `no_decoder_over_uncoupled_class` is
+  (`Aleph.«0.0.0.0.4.FiberObstruction»`): `no_decoder_over_uncoupled_class` is
   that theorem at pi := transcript, need := reverseAnswer, pair `M0`/`M1`;
   `no_decoder_from_transcript` and `constant_receipt_fails` are the same
   specialization over the subtype of models in `[M0, M1]` (report
   `fun m => transcript m.1`, resp. `fun m => (transcript m.1, bit)`).
-  The owner's dependency closure (`0.0.0.0.0.Mark` ← `0.0.0.0.1.Relation`
-  ← `0.0.0.0.2.Reports` ← `0.0.0.0.3.Obstruction`) was fetched and
+  The owner's dependency closure (`0.0.0.0.1.Mark` ← `0.0.0.0.2.Relation`
+  ← `0.0.0.0.3.MarkReports` ← `0.0.0.0.4.FiberObstruction`) was fetched and
   compiled locally under both toolchains for this repair; the remaining
   owners (CapabilityAdequacy, MirrorNonIdentification, ObserverBridge,
   FiberDescent, ObserverCompletion) are still not imported — their

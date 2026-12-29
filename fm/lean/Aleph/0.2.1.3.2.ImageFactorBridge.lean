@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 import Aleph.«0.2.3.1.3.FiberDescent»
 import Aleph.«0.2.3.1.0.QuotientDescent»
 

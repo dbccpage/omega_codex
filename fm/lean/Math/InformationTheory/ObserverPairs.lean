@@ -5,7 +5,7 @@ set_option autoImplicit false
 namespace OmegaCodexEschaton.ObserverPairs
 
 open OmegaCodexEschaton.Observation
-open OmegaCodex.ZeroEquivalence (UnaryDescends BinaryDescends BinaryCongruent)
+open Aleph.ZeroEquivalence (UnaryDescends BinaryDescends BinaryCongruent)
 universe u v w z
 variable {X : Type u} {R : Type v} {Y : Type w} {Z : Type z}
 
@@ -19,23 +19,23 @@ theorem descendMod_exists_iff (O : Observer X R) (f : X → Y) (S : Setoid Y) :
 theorem pair_descend_exists_iff (O : Observer X R) (f : X → Y) (g : X → Z) :
     UnaryDescends (obsSetoid O) (fun x => (f x, g x)) ↔
       UnaryDescends (obsSetoid O) f ∧ UnaryDescends (obsSetoid O) g :=
-  OmegaCodex.ZeroEquivalence.pair_descends_iff (obsSetoid O) f g
+  Aleph.ZeroEquivalence.pair_descends_iff (obsSetoid O) f g
 
 theorem view_descends_pair_blocked (O : Observer X R) (f : X → Y) (g : X → Z)
     (hf : ClassConstant O f) {x y : X} (hxy : ZeroRel O x y) (hg : g x ≠ g y) :
     UnaryDescends (obsSetoid O) f ∧ ¬ UnaryDescends (obsSetoid O) (fun x => (f x, g x)) :=
-  OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction (obsSetoid O) f g hf hxy hg
+  Aleph.ZeroEquivalence.pair_of_reads_does_not_descend (obsSetoid O) f g hf hxy hg
 
 def DeltaConstant (O : Observer X R) := BinaryCongruent (obsSetoid O) O.delta
 
 theorem cross_delta_iff (O : Observer X R) (P : Observer X Y) :
     BinaryDescends (obsSetoid O) P.delta ↔ BinaryCongruent (obsSetoid O) P.delta :=
-  OmegaCodex.ZeroEquivalence.binary_descends_iff (obsSetoid O) P.delta
+  Aleph.ZeroEquivalence.binary_descends_iff (obsSetoid O) P.delta
 
 theorem deltaDescendMod_exists_iff (O : Observer X R) (S : Setoid R) :
     BinaryDescends (obsSetoid O) (fun x y => Quotient.mk S (O.delta x y)) ↔
       ∀ a b c d, ZeroRel O a b → ZeroRel O c d → S.r (O.delta a c) (O.delta b d) :=
-  (OmegaCodex.ZeroEquivalence.binary_descends_iff (obsSetoid O) _).trans
+  (Aleph.ZeroEquivalence.binary_descends_iff (obsSetoid O) _).trans
     ⟨fun h a b c d hab hcd => Quotient.exact (h a b c d hab hcd),
      fun h a b c d hab hcd => Quotient.sound (h a b c d hab hcd)⟩
 

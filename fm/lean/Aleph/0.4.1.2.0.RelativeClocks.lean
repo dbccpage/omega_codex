@@ -1,5 +1,5 @@
 import Aleph.«0.4.1.0.0.IntegerCochains»
-import Aleph.«0.0.0.0.1.Relation»
+import Aleph.«0.0.0.0.2.Relation»
 
 /-!
 Three reported processes each label corresponding events by an integer. An edge

@@ -1,11 +1,9 @@
-import Aleph.«0.0.0.0.0.Mark»
-import Aleph.«0.0.0.0.1.Relation»
-import Aleph.«0.0.0.0.2.Reports»
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.1.Mark»
+import Aleph.«0.0.0.0.2.Relation»
+import Aleph.«0.0.0.0.3.MarkReports»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
-# Aleph.Teaching — single-carrier teaching aliases
-
 AuthorityEffect: None.
 
 Teaching names for one comparison and one sameness predicate.
@@ -19,6 +17,8 @@ been removed; `equality_postprocess_is_removal` is proved directly.
 
 Terms: the supplied carriers, comparison, sameness predicate, report, and need.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Teaching
 
@@ -56,24 +56,24 @@ theorem trivial_mark_relation_is_not_a_witness :
       ¬ Nonempty (Aleph.Relation.Witnessed Aleph.Mark.Presentation) :=
   ⟨Aleph.Relation.trivialOnMark_holds, Aleph.Relation.mark_no_witnessed⟩
 
-/-- Report and need land in one carrier, and comparison is equality-shaped. -/
-structure SameCarrier (A X : Type u) where
+/-- Report and need land in one carrier, with a common comparison and criterion. -/
+structure SameCarrier (A : Type u) (X : Type v) where
   report : A → X
   need : A → X
   comparison : Comparison X (X × X)
   sameness : Sameness (X × X)
 
-def equalityInterface {A X : Type u} (report need : A → X) : SameCarrier A X where
+def equalityInterface {A : Type u} {X : Type v} (report need : A → X) : SameCarrier A X where
   report := report
   need := need
   comparison := eqComparison X
   sameness := eqSameness X
 
-def obstruction {A X : Type u} (iface : SameCarrier A X) (a b : A) : Prop :=
-  related iface.comparison iface.sameness (iface.report a) (iface.report b) ∧
-    ¬ related iface.comparison iface.sameness (iface.need a) (iface.need b)
+abbrev obstruction {A : Type u} {X : Type v} (iface : SameCarrier A X) (a b : A) : Prop :=
+  let same := related iface.comparison iface.sameness
+  Aleph.Obstruction.RelWitness same same iface.report iface.need a b
 
-theorem equality_obstruction_iff_O {A X : Type u} (report need : A → X) (a b : A) :
+theorem equality_obstruction_iff_O {A : Type u} {X : Type v} (report need : A → X) (a b : A) :
     obstruction (equalityInterface report need) a b ↔
       Aleph.Obstruction.O report need a b := Iff.rfl
 
@@ -90,22 +90,22 @@ theorem separate_codomains_fit_relWitness
 /-- A map of the old report that preserves sameness keeps the report conjunct.
 The need is not changed, so this is not a repair. -/
 theorem postprocess_keeps_obstruction
-    {A X : Type u} (iface : SameCarrier A X) (encode : X → X) (a b : A)
-    (preserves : Aleph.Relation.Preserves
-      (related iface.comparison iface.sameness)
-      (related iface.comparison iface.sameness) encode)
+    {A : Type u} {X : Type v} (iface : SameCarrier A X) (encode : X → X) (a b : A)
+    (preserves : ∀ x y,
+      related iface.comparison iface.sameness x y →
+        related iface.comparison iface.sameness (encode x) (encode y))
     (h : obstruction iface a b) :
     related iface.comparison iface.sameness
         (encode (iface.report a)) (encode (iface.report b)) ∧
       ¬ related iface.comparison iface.sameness (iface.need a) (iface.need b) :=
-  ⟨preserves _ _ h.1, h.2⟩
+  Aleph.Obstruction.relWitness_postprocess encode preserves h
 
-theorem equality_postprocess_is_removal
+theorem equality_postprocess_keeps_obstruction
     {A : Type u} {R : Type v} {Q : Type w} {R' : Type z}
     (encode : R → R') (pi : A → R) (need : A → Q) (a b : A)
     (h : Aleph.Obstruction.O pi need a b) :
     Aleph.Obstruction.O (fun x => encode (pi x)) need a b :=
-  ⟨congrArg encode h.1, h.2⟩
+  Aleph.Obstruction.O_postprocess encode h
 
 theorem mark_has_no_equality_obstruction
     {Q : Type u} (need : Aleph.Mark.Presentation → Q) (a b : Aleph.Mark.Presentation) :
@@ -125,7 +125,7 @@ theorem absent_obstruction_does_not_supply_factors :
 #print axioms equality_obstruction_iff_O
 #print axioms separate_codomains_fit_relWitness
 #print axioms postprocess_keeps_obstruction
-#print axioms equality_postprocess_is_removal
+#print axioms equality_postprocess_keeps_obstruction
 #print axioms mark_has_no_equality_obstruction
 #print axioms absent_obstruction_does_not_supply_factors
 

@@ -191,10 +191,10 @@ lean_lib AlephRelationImports where
   roots := #[
     `Aleph.«1.1.0.0.28.FiniteHermitianization»,
     `Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»,
-    `Aleph.«0.0.0.0.0.Mark», `Aleph.«0.0.0.0.1.Relation», `Aleph.«0.0.0.0.2.Reports»,
-    `Aleph.«0.0.0.0.3.Obstruction», `Aleph.«0.0.1.0.0.PointedRelations»,
+    `Aleph.«0.0.0.0.1.Mark», `Aleph.«0.0.0.0.2.Relation», `Aleph.«0.0.0.0.3.MarkReports»,
+    `Aleph.«0.0.0.0.4.FiberObstruction», `Aleph.«0.0.1.0.0.PointedRelations»,
     `Aleph.«0.0.1.1.0.BooleanDifference», `Aleph.«0.0.2.0.0.PointedInitiality»,
-    `Aleph.«0.0.2.0.1.OccurrenceSupport», `Aleph.«0.0.2.1.0.PrimitiveDifference»,
+    `Aleph.«0.0.2.1.4.OccurrenceSupport», `Aleph.«0.0.2.1.0.PrimitiveDifference»,
     `Aleph.«0.0.2.1.1.ZeroEquivalence», `Aleph.«0.0.2.1.2.ApartnessSchemaPrices»,
     `Aleph.«0.2.1.0.0.Collision», `AnomalonCosmos.LGGRPrimitiveDifference,
     `Aleph.«0.2.4.0.6.Observation», `Aleph.«0.2.4.0.12.PrimitiveWitness»,

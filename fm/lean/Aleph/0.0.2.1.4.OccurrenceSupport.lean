@@ -1,6 +1,8 @@
 import WitnessedDifference.PointingFloor
 
 /-!
+AuthorityEffect: None.
+
 # The beginning as one occurrence with unglued ends
 
 AuthorityEffect: None.
@@ -66,6 +68,8 @@ relation. `Forced` is the predicate defined here and no more; its models are the
 witnessed relations of PointedInitiality, and the same statements over quivers with the
 unglued-ends condition are not carried. The host is not removed and not priced.
 -/
+
+set_option autoImplicit false
 
 namespace WitnessedDifference.Beginning
 
@@ -238,20 +242,24 @@ theorem own_ends_asymm (Oc : Type) :
   rintro x y ⟨o, hs, _⟩ ⟨o', _, ht'⟩
   exact Bool.noConfusion (congrArg Prod.snd (hs.trans ht'.symm))
 
+/-- Unglued ends cannot form a self-edge. -/
+theorem own_ends_irrefl (Oc : Type) : Irrefl (qRel (endS (Oc := Oc)) endT) :=
+  fun x edge => own_ends_asymm Oc x x edge edge
+
 /-- One occurrence, its two ends, the edge between them. -/
 def oneOcc : PtdRel := ⟨Unit × Bool, qRel endS endT, endS (), endT (), quiver_token endS endT ()⟩
 
 /-- The one-occurrence object has exactly one morphism into every pointed witnessed
-relation. No irreflexivity is assumed of the target. (Transferred from `d2_initial`
-via `initial_of_iso`.) -/
-theorem oneOcc_initial : Initial oneOcc :=
-  initial_of_iso d2_initial
-    ⟨fun b => ((), b), rfl, rfl, by
-      rintro x y ⟨hx, hy⟩; subst hx; subst hy; exact quiver_token endS endT ()⟩
-    ⟨fun p => p.2, rfl, rfl, by
-      rintro x y ⟨o, hs, ht⟩; subst hs; subst ht; exact ⟨rfl, rfl⟩⟩
-    (hom_ext (funext fun ⟨u, b⟩ => by cases u; rfl))
-    (hom_ext (funext fun b => by cases b <;> rfl))
+relation. No irreflexivity is assumed of the target. -/
+theorem oneOcc_initial : Initial oneOcc := by
+  letI : DecidableEq oneOcc.X := inferInstanceAs (DecidableEq (Unit × Bool))
+  apply initial_of_two_points oneOcc
+  · decide
+  · rintro ⟨⟨⟩, _ | _⟩
+    · exact Or.inl rfl
+    · exact Or.inr rfl
+  · rintro _ _ ⟨⟨⟩, left, right⟩
+    exact ⟨left.symm, right.symm⟩
 
 theorem oneOcc_ne : oneOcc.a ≠ oneOcc.b := initial_a_ne_b oneOcc_initial
 
@@ -433,3 +441,43 @@ theorem oneOccWitness_endpoints : oneOccWitness.left ≠ oneOccWitness.right :=
 #print axioms step_carries_beginning
 
 end WitnessedDifference.Beginning
+
+/-! ## Public theorem axiom census -/
+
+#print axioms WitnessedDifference.Beginning.beginning_embeds
+#print axioms WitnessedDifference.Beginning.bill_leaves_open
+#print axioms WitnessedDifference.Beginning.collapse_not_rehousing
+#print axioms WitnessedDifference.Beginning.isEnd_iff_glue
+#print axioms WitnessedDifference.Beginning.loop_step_not_oneway
+#print axioms WitnessedDifference.Beginning.merge_makes_loop
+#print axioms WitnessedDifference.Beginning.ne_forced
+#print axioms WitnessedDifference.Beginning.not_forced_of_model
+#print axioms WitnessedDifference.Beginning.ofEnds_injective
+#print axioms WitnessedDifference.Beginning.ofEnds_onto_iff_supported
+#print axioms WitnessedDifference.Beginning.oneOccWitness_endpoints
+#print axioms WitnessedDifference.Beginning.oneOcc_bill
+#print axioms WitnessedDifference.Beginning.oneOcc_edge_iff
+#print axioms WitnessedDifference.Beginning.oneOcc_initial
+#print axioms WitnessedDifference.Beginning.oneOcc_iso_d2
+#print axioms WitnessedDifference.Beginning.oneOcc_ne
+#print axioms WitnessedDifference.Beginning.oneOcc_no_second_edge
+#print axioms WitnessedDifference.Beginning.oneOcc_no_third
+#print axioms WitnessedDifference.Beginning.own_ends_asymm
+#print axioms WitnessedDifference.Beginning.own_ends_glue_id
+#print axioms WitnessedDifference.Beginning.own_ends_irrefl
+#print axioms WitnessedDifference.Beginning.own_ends_supported
+#print axioms WitnessedDifference.Beginning.rehouse_irrefl
+#print axioms WitnessedDifference.Beginning.rehouse_outside
+#print axioms WitnessedDifference.Beginning.rehouse_rel
+#print axioms WitnessedDifference.Beginning.rehouse_supported_iff
+#print axioms WitnessedDifference.Beginning.related_are_ends
+#print axioms WitnessedDifference.Beginning.second_edge_not_forced
+#print axioms WitnessedDifference.Beginning.step_carries_beginning
+#print axioms WitnessedDifference.Beginning.step_oneway
+#print axioms WitnessedDifference.Beginning.succ_step_raises
+#print axioms WitnessedDifference.Beginning.support_can_fail
+#print axioms WitnessedDifference.Beginning.supported_iff_glue_onto
+#print axioms WitnessedDifference.Beginning.third_not_forced
+#print axioms WitnessedDifference.Beginning.twoOccA_ne_twoOccB
+#print axioms WitnessedDifference.Beginning.twoOcc_not_initial
+#print axioms WitnessedDifference.Beginning.unoccupied_unrelated

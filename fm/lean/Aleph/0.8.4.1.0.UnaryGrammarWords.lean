@@ -1,5 +1,5 @@
 import Aleph.«0.8.4.1.1.GrammarDepthCeiling»
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Word representation for a fixed unary grammar

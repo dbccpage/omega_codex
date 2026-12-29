@@ -1,7 +1,7 @@
 import Aleph.«0.2.5.0.14.RosterPreparation»
 import Aleph.«0.2.5.0.5.EncounterAlignment»
 import Aleph.«1.2.0.0.39.ReaderCorpusReuse»
-import Aleph.«1.2.0.0.74.EncounterVocabulary»
+import Aleph.«0.2.4.0.24.EncounterWarrants»
 import Aleph.«0.2.5.0.7.FixedCueResponse»
 
 /-!

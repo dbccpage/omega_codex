@@ -1,5 +1,5 @@
 import Aleph.«0.8.1.0.0.FiniteReportIR»
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 import InformationTheory.RelativeCompression
 
 /-! A finite canonical word preserves the report kernel on its supplied enumeration.

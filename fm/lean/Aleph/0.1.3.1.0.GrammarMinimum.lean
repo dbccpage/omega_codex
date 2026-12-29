@@ -1,4 +1,4 @@
-import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.1.3.0.1.DerivationBasic»
 import Aleph.«0.1.3.0.0.ExtensionMinimum»
 
 /-!
@@ -15,13 +15,12 @@ Note: the three previous R1 → R5 upward imports (`0.4.4.0.64.Inertia`,
 the required lemmas live directly in `Aleph.«0.0.2.3.3.DerivationBasic»`.
 -/
 
+set_option autoImplicit false
+
 namespace Derivation
 
 /-- New-form arity sum: the second component of `mu2`. -/
-def aritySum : List Item → Nat
-  | [] => 0
-  | .newForm a :: rest => a + aritySum rest
-  | _ :: rest => aritySum rest
+abbrev aritySum := formAritySum
 
 /-- Single-item deltas decompose. -/
 theorem applyDelta_single (r : Regime) (a : Item) :
@@ -94,6 +93,17 @@ theorem deltaBL_valid : validResponse R2L 0 1 deltaBL :=
 theorem deltaBD_valid : validResponse R2L 0 1 deltaBD :=
   validResponse_R2L _ BD (by decide) BD_separable
 
+/-- With raw indices the existing grammar can distinguish a registered
+datum from one beyond the carrier. Registered requests exclude this case. -/
+theorem validResponse_unregistered_control :
+    validResponse R2L 0 2 deltaU0 ∧ ¬ 2 < R2L.data := by
+  refine ⟨⟨U0, by decide, ⟨⟨0, [none]⟩, by decide, by decide⟩, ?_⟩, by decide⟩
+  intro q hq
+  have same : q = (0, 1) := by
+    simpa [R2L] using hq
+  rw [same]
+  exact U0_separable
+
 /-! ## No zero- or one-item delta suffices -/
 
 /-- Dead-end helper: a regime with no instances cannot host a separation. -/
@@ -130,7 +140,7 @@ theorem cost1_insufficient_general (r : Regime) (hforms : r.forms = [])
             refine no_insts_no_separation ?_ hsep
             exact hinsts
         | newForm a =>
-            simp only [applyItem] at happ
+            simp only [applyItem, Item.toEvent, stepE] at happ
             split at happ
             · have hz := Option.some.inj happ
               subst hz
@@ -138,12 +148,12 @@ theorem cost1_insufficient_general (r : Regime) (hforms : r.forms = [])
               exact hinsts
             · cases happ
         | newInst f args =>
-            simp only [applyItem] at happ
-            rw [if_neg (by simp [hforms])] at happ
+            simp only [applyItem, Item.toEvent, stepE] at happ
+            rw [ite_eq_right (by simp [hforms])] at happ
             cases happ
         | newRuleAll f =>
-            simp only [applyItem] at happ
-            rw [if_neg (by simp [hforms])] at happ
+            simp only [applyItem, Item.toEvent, stepE] at happ
+            rw [ite_eq_right (by simp [hforms])] at happ
             cases happ
 
 /-- Impossibility below cost 2 at Challenge 3, reading L. -/
@@ -313,14 +323,14 @@ theorem deltaK_applies (k : Nat) (hk : 1 ≤ k) :
   rw [applyDelta_pair]
   have h1 : applyItem R2L (.newForm k) =
       some ⟨2, [k], [], [], [(0, 1)]⟩ := by
-    simp only [applyItem]
-    rw [if_pos hk]
+    simp only [applyItem, Item.toEvent, stepE]
+    rw [ite_eq_left hk]
     rfl
   rw [h1]
   show applyItem ⟨2, [k], [], [], [(0, 1)]⟩
       (.newInst 0 (List.replicate k 1)) = some (markK k)
-  simp only [applyItem]
-  rw [if_pos]
+  simp only [applyItem, Item.toEvent, stepE]
+  rw [ite_eq_left]
   · rfl
   · refine ⟨by simp, by simp, ?_⟩
     intro x hx
@@ -428,8 +438,8 @@ theorem successful_pair_shape {r : Regime} (hf : r.forms = []) (hi : r.insts = [
   obtain ⟨s, applied, splitPair, keeps⟩ := valid
   have steps := (applyDelta_pair r a b).symm.trans applied
   cases a with
-  | newInst f args => simp [applyItem, hf] at steps
-  | newRuleAll f => simp [applyItem, hf] at steps
+  | newInst f args => simp [applyItem, Item.toEvent, stepE, hf] at steps
+  | newRuleAll f => simp [applyItem, Item.toEvent, stepE, hf] at steps
   | newDatum =>
     let r₁ := {r with data := r.data + 1}
     have last : applyItem r₁ b = some s := steps
@@ -439,7 +449,7 @@ theorem successful_pair_shape {r : Regime} (hf : r.forms = []) (hi : r.insts = [
   | newForm k =>
     by_cases hk : 1 ≤ k
     · let r₁ := {r with forms := [k]}
-      have first : applyItem r (.newForm k) = some r₁ := by simp [applyItem, hk, hf, r₁]
+      have first : applyItem r (.newForm k) = some r₁ := by simp [applyItem, Item.toEvent, stepE, hk, hf, r₁]
       rw [first] at steps
       have last : applyItem r₁ b = some s := steps
       have mustHaveInstance : s.insts ≠ [] := fun absent => no_insts_no_separation absent splitPair
@@ -449,21 +459,21 @@ theorem successful_pair_shape {r : Regime} (hf : r.forms = []) (hi : r.insts = [
         rw [← target] at mustHaveInstance
         exact (mustHaveInstance hi).elim
       | newForm k' =>
-        simp only [applyItem] at last
+        simp only [applyItem, Item.toEvent, stepE] at last
         split at last
         · have target := Option.some.inj last
           rw [← target] at mustHaveInstance
           exact (mustHaveInstance hi).elim
         · cases last
       | newRuleAll f =>
-        simp only [applyItem] at last
+        simp only [applyItem, Item.toEvent, stepE] at last
         split at last
         · have target := Option.some.inj last
           rw [← target] at mustHaveInstance
           exact (mustHaveInstance hi).elim
         · cases last
       | newInst f args =>
-        simp only [applyItem] at last
+        simp only [applyItem, Item.toEvent, stepE] at last
         split at last
         · rename_i cond
           obtain ⟨formBound, arity, datumBounds⟩ := cond
@@ -474,7 +484,7 @@ theorem successful_pair_shape {r : Regime} (hf : r.forms = []) (hi : r.insts = [
           rw [applied, ← target]
           simp [r₁, hi]
         · cases last
-    · simp [applyItem, hk] at steps
+    · simp [applyItem, Item.toEvent, stepE, hk] at steps
 
 /-- At secondary cost at most one, a successful two-item response marks a
 single registered datum with a unary form. -/
@@ -483,7 +493,7 @@ private theorem unary_response {r : Regime} (hf : r.forms = []) (hi : r.insts = 
     (arityBound : aritySum [a, b] ≤ 1) :
     ∃ d, d < r.data ∧ applyDelta r [a, b] = some {r with forms := [1], insts := [(0, [d])]} := by
   obtain ⟨k, args, rfl, rfl, positive, size, bounds, applied⟩ := successful_pair_shape hf hi valid
-  simp [aritySum] at arityBound
+  simp [aritySum, formAritySum] at arityBound
   have one : k = 1 := by omega
   subst one
   match args, size with
@@ -565,9 +575,11 @@ theorem item_arity_lower {r : Regime} (hf : r.forms = []) (hi : r.insts = []) {i
     | [a, b], _ =>
       obtain ⟨k, args, rfl, rfl, positive, _, _, _⟩ :=
         successful_pair_shape hf hi ((feasible_iff r i j _).mp h)
-      simpa [aritySum] using positive
+      simpa [aritySum, formAritySum] using positive
 
-private def certificate {r s : Regime} {i j : Nat} (δ : List Item)
+universe u
+
+private def certificate {C : Type u} {r s : Regime} {i j : Nat} (δ : List Item)
     (applied : applyDelta r δ = some s) (valid : validResponse r i j δ)
     (order : CostOrder C) (price : List Item → C) (v : C) (paid : price δ = v)
     (lower : ∀ e, (task r i j).Feasible e → order.le v (price e)) :
@@ -616,3 +628,39 @@ def L_tied_minimum (k : Nat) (positive : 1 ≤ k) :
 #print axioms L_tied_minimum
 
 end Aleph.GrammarMinimum
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.GrammarMinimum.feasible_iff
+#print axioms Aleph.GrammarMinimum.item_arity_lower
+#print axioms Aleph.GrammarMinimum.item_lower
+#print axioms Derivation.BD_separable
+#print axioms Derivation.BL_not_iso_BD
+#print axioms Derivation.BL_separable
+#print axioms Derivation.U0_not_iso_BD
+#print axioms Derivation.U0_not_iso_BL
+#print axioms Derivation.U0_separable
+#print axioms Derivation.U1_separable
+#print axioms Derivation.applyDelta_pair
+#print axioms Derivation.applyDelta_single
+#print axioms Derivation.cost1_insufficient
+#print axioms Derivation.cost1_insufficient_F
+#print axioms Derivation.cost1_insufficient_general
+#print axioms Derivation.deltaBD_valid
+#print axioms Derivation.deltaBL_valid
+#print axioms Derivation.deltaK_applies
+#print axioms Derivation.deltaK_length
+#print axioms Derivation.deltaK_valid
+#print axioms Derivation.deltaU0F_valid
+#print axioms Derivation.deltaU0_valid
+#print axioms Derivation.deltaU1_valid
+#print axioms Derivation.genesis_mark_not_separable
+#print axioms Derivation.markK_pairwise_noniso
+#print axioms Derivation.markK_separable
+#print axioms Derivation.mu1_minimum_not_unique
+#print axioms Derivation.mu2_unique
+#print axioms Derivation.mu2_unique_F
+#print axioms Derivation.no_insts_no_separation
+#print axioms Derivation.successful_pair_shape
+#print axioms Derivation.validResponse_R2L
+#print axioms Derivation.validResponse_unregistered_control

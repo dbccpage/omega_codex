@@ -1,5 +1,5 @@
 import Aleph.«0.4.2.3.0.SignedCutProducts»
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Signed cut moment parity

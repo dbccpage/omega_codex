@@ -1,61 +1,19 @@
 import Aleph.«0.0.2.5.0.UnnamedStructure»
-import WitnessedDifference.TwonessSupply
-import Computation.ReachCertificate
 
 /-!
-# Reflective presentations and readout bridges
-
 AuthorityEffect: None.
-
-Renumbered from `0.0.2.5.4.Reflective.lean` and merged with
-`0.0.2.5.5.ReflectionBridges.lean` (same namespace `Unnamed.Reflective`).
-Generalizes the Boolean image model (`surjImageModel`, `surjImageModel_iso_bool`)
-to any surjective `check : W → Bool`, showing `verdictImageModel` does not
-depend mathematically on `Computation.ReachCertificate`.
-
-External root note: `WitnessedDifference.TwonessSupply` and
-`Computation.ReachCertificate` live under `fm/lean/Math/`.
 -/
 
-namespace Unnamed.Reflective
+set_option autoImplicit false
+
+namespace Aleph.Unpointed.Reflective
 
 open WitnessedDifference.LocatedCellPrices
   (DecidedProp UniqueChoiceBool uniqueChoiceBool_iff_decided_readout)
-open OmegaCodex.Computation.ReachCertificate
-  (Word checkWord encodeInput swapRules swap_input_word swap_input_word_accepted
-   malformed_input_refused wrong_target_refused)
-
-/-- Any surjective `check : W → Bool` produces a two-element image model
-isomorphic to `boolModel` (independent of `ReachCertificate`). -/
-def surjImageModel {W : Type} (check : W → Bool)
-    (w0 w1 : W) (h0 : check w0 = false) (h1 : check w1 = true) : Unpointed :=
-  let Img := { b : Bool // Nonempty { w : W // check w = b } }
-  let mk (b : Bool) : Img := match b with
-    | false => ⟨false, ⟨⟨w0, h0⟩⟩⟩
-    | true => ⟨true, ⟨⟨w1, h1⟩⟩⟩
-  ⟨Img, ⟨fun v => mk (Bool.not v.val),
-    (by rintro ⟨b, _⟩; apply Subtype.ext; cases b <;> rfl),
-    (by rintro ⟨b, _⟩ e; cases b <;> exact Bool.noConfusion (congrArg Subtype.val e)),
-    ⟨mk false, (by
-      rintro ⟨b, _⟩
-      cases b
-      · exact Or.inl (Subtype.ext rfl)
-      · exact Or.inr (Subtype.ext rfl))⟩⟩⟩
-
-theorem surjImageModel_iso_bool {W : Type} (check : W → Bool)
-    (w0 w1 : W) (h0 : check w0 = false) (h1 : check w1 = true) :
-    IsIso (surjImageModel check w0 w1 h0 h1) boolModel :=
-  ⟨Subtype.val, fun b => match b with
-      | false => ⟨false, ⟨⟨w0, h0⟩⟩⟩
-      | true => ⟨true, ⟨⟨w1, h1⟩⟩⟩,
-    (by rintro ⟨b, _⟩; apply Subtype.ext; cases b <;> rfl),
-    (by intro b; cases b <;> rfl),
-    (by rintro ⟨b, _⟩; cases b <;> rfl)⟩
 
 /-- The sum door, with exchange of injections. -/
 def sumModel : Unpointed :=
   ⟨Unit ⊕ Unit, ⟨(fun | .inl _ => .inr () | .inr _ => .inl ()),
-    (by rintro (⟨⟩ | ⟨⟩) <;> rfl),
     (by rintro (⟨⟩ | ⟨⟩) <;> intro h <;> nomatch h),
     ⟨.inl (), by rintro (⟨⟩ | ⟨⟩); exact Or.inl rfl; exact Or.inr rfl⟩⟩⟩
 
@@ -65,7 +23,6 @@ theorem sum_models_pair : IsIso sumModel boolModel :=
 /-- The option door gives the same exchange with different constructors. -/
 def optionModel : Unpointed :=
   ⟨Option Unit, ⟨(fun | none => some () | some _ => none),
-    (by rintro (_ | ⟨⟩) <;> rfl),
     (by rintro (_ | ⟨⟩) <;> intro h <;> nomatch h),
     ⟨none, by rintro (_ | ⟨⟩); exact Or.inl rfl; exact Or.inr rfl⟩⟩⟩
 
@@ -85,16 +42,7 @@ def propSwap (p : PropPair) : PropPair :=
     · exact Or.inl ((congrArg Not e).trans (propext ⟨fun hn => hn True.intro, False.elim⟩))⟩
 
 def propModel : Unpointed :=
-  ⟨PropPair, ⟨propSwap, (by
-    intro p
-    apply Subtype.ext
-    change (¬ ¬ p.val) = p.val
-    have h : p.val = False ∨ p.val = True := p.property
-    rcases h with e | e
-    · exact (congrArg (fun q : Prop => ¬ ¬ q) e).trans
-        ((propext ⟨fun h => h id, False.elim⟩).trans e.symm)
-    · exact (congrArg (fun q : Prop => ¬ ¬ q) e).trans
-        ((propext ⟨fun _ => True.intro, fun _ h => h True.intro⟩).trans e.symm)),
+  ⟨PropPair, ⟨propSwap,
     (by
       intro p h
       have he : (¬ p.val) = p.val := congrArg Subtype.val h
@@ -183,68 +131,46 @@ theorem prop_readout_iff_unique_choice : PropReadout ↔ UniqueChoiceBool := by
       exact ⟨fun hp => False.elim (Eq.mp e hp), fun hft => Bool.noConfusion hft⟩
   · exact prop_readout_of_unique_choice
 
-def VerdictOf (b : Bool) := { input : Word // checkWord input = b }
+universe u
 
-def accepted : VerdictOf true :=
-  ⟨encodeInput swapRules [1, 2, 2] [2, 2, 1] [(0, 0), (0, 1)],
-    swap_input_word.symm ▸ swap_input_word_accepted⟩
+/-- The actual image of a Boolean reader. -/
+def VerdictImage {W : Type u} (check : W → Bool) :=
+  { b : Bool // ∃ w, check w = b }
 
-def refused : VerdictOf false :=
-  ⟨[5, 0], malformed_input_refused⟩
+def witnessedVerdict {W : Type u} {check : W → Bool}
+    (onto : Function.Surjective check) (b : Bool) : VerdictImage check :=
+  ⟨b, onto b⟩
 
-/-- Witnesses nonemptiness of both verdict fibres alongside the identity iso on
-`boolModel`; for the isomorphism of the checker's actual image with `boolModel`,
-see `checker_image_iso`. -/
-theorem checker_realizes_pair :
-    IsIso boolModel boolModel ∧ Nonempty (VerdictOf false) ∧ Nonempty (VerdictOf true) :=
-  ⟨⟨id, id, fun _ => rfl, fun _ => rfl, fun _ => rfl⟩, ⟨refused⟩, ⟨accepted⟩⟩
+def verdictImageModel {W : Type} {check : W → Bool}
+    (onto : Function.Surjective check) : Unpointed :=
+  ⟨VerdictImage check, ⟨fun v => witnessedVerdict onto (!v.val),
+    (by rintro ⟨b, _⟩ e; cases b <;> exact Bool.noConfusion (congrArg Subtype.val e)),
+    ⟨witnessedVerdict onto false, (by
+      rintro ⟨b, _⟩
+      cases b
+      · exact Or.inl (Subtype.ext rfl)
+      · exact Or.inr (Subtype.ext rfl))⟩⟩⟩
 
-theorem checker_distinguishes_inputs :
-    checkWord accepted.val ≠ checkWord refused.val := by
-  rw [accepted.property, refused.property]
-  decide
+def imageOf {W : Type u} (check : W → Bool) (w : W) : VerdictImage check :=
+  ⟨check w, ⟨w, rfl⟩⟩
 
-def VerdictImage := { b : Bool // Nonempty (VerdictOf b) }
+theorem verdict_image_iso {W : Type} {check : W → Bool} (onto : Function.Surjective check) :
+    IsIso (verdictImageModel onto) boolModel :=
+  ⟨Subtype.val, witnessedVerdict onto, fun _ => Subtype.ext rfl, fun _ => rfl, fun _ => rfl⟩
 
-def witnessedVerdict (b : Bool) : VerdictImage :=
-  match b with
-  | false => ⟨false, ⟨refused⟩⟩
-  | true => ⟨true, ⟨accepted⟩⟩
+theorem verdict_image_receives {W : Type u} (check : W → Bool) :
+    Function.Surjective (imageOf check) := by
+  rintro ⟨b, ⟨w, equation⟩⟩
+  exact ⟨w, Subtype.ext equation⟩
 
-/-- The actual image of the checker (instance of `surjImageModel`). -/
-def verdictImageModel : Unpointed :=
-  surjImageModel checkWord refused.val accepted.val refused.property accepted.property
+end Aleph.Unpointed.Reflective
 
-def imageOf (w : Word) : VerdictImage := ⟨checkWord w, ⟨⟨w, rfl⟩⟩⟩
+/-! ## Public theorem axiom census -/
 
-theorem checker_image_iso : IsIso verdictImageModel boolModel :=
-  surjImageModel_iso_bool checkWord refused.val accepted.val refused.property accepted.property
-
-theorem checker_image_receives : ∀ v : VerdictImage, ∃ w : Word, imageOf w = v := by
-  rintro ⟨b, ⟨⟨w, hw⟩⟩⟩
-  exact ⟨w, Subtype.ext hw⟩
-
-/-- Both verdicts also occur on syntactically encoded inputs. The negative
-example has a valid move list with a different requested target. -/
-theorem checker_encoded_verdicts :
-    ∃ positive negative : Word, imageOf positive = witnessedVerdict true ∧
-      imageOf negative = witnessedVerdict false ∧
-      negative = encodeInput swapRules [1, 2, 2] [2, 1, 2] [(0, 0), (0, 1)] := by
-  refine ⟨accepted.val, _, Subtype.ext accepted.property, ?_, rfl⟩
-  apply Subtype.ext
-  exact (OmegaCodex.Computation.ReachCertificate.checkWord_encodeInput _ _ _ _).trans wrong_target_refused
-
-end Unnamed.Reflective
-
-#print axioms Unnamed.Reflective.surjImageModel_iso_bool
-#print axioms Unnamed.Reflective.sum_models_pair
-#print axioms Unnamed.Reflective.inductive_models_pair
-#print axioms Unnamed.Reflective.prop_iso_iff_readout
-#print axioms Unnamed.Reflective.prop_readout_of_unique_choice
-#print axioms Unnamed.Reflective.prop_readout_iff_unique_choice
-#print axioms Unnamed.Reflective.checker_realizes_pair
-#print axioms Unnamed.Reflective.checker_distinguishes_inputs
-#print axioms Unnamed.Reflective.checker_image_iso
-#print axioms Unnamed.Reflective.checker_image_receives
-#print axioms Unnamed.Reflective.checker_encoded_verdicts
-
+#print axioms Aleph.Unpointed.Reflective.inductive_models_pair
+#print axioms Aleph.Unpointed.Reflective.prop_iso_iff_readout
+#print axioms Aleph.Unpointed.Reflective.prop_readout_iff_unique_choice
+#print axioms Aleph.Unpointed.Reflective.prop_readout_of_unique_choice
+#print axioms Aleph.Unpointed.Reflective.sum_models_pair
+#print axioms Aleph.Unpointed.Reflective.verdict_image_iso
+#print axioms Aleph.Unpointed.Reflective.verdict_image_receives

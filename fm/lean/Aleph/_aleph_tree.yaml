@@ -18,11 +18,11 @@ rung_by_second_component:
   '8': R7
   '9': R7
 counts:
-  address_files: 826
-  address_nodes: 809
-  shared_addresses: 16
-  non_address_lean_modules: 382
-  total_files: 1233
+  address_files: 821
+  address_nodes: 806
+  shared_addresses: 15
+  non_address_lean_modules: 679
+  total_files: 1525
   sciences_annex_lean_files: 62
   sciences_external_lean_files: 102
 tree:
@@ -38,42 +38,38 @@ tree:
                     address: '0.0.0.0.0'
                     rung: R0
                     files:
-                      - stem: Mark
-                        file: fm/lean/Aleph/0.0.0.0.0.Mark.lean
                       - stem: MinusOne
                         file: fm/lean/Aleph/0.0.0.0.0.MinusOne.lean
-                      - stem: PreMark
-                        file: fm/lean/Aleph/0.0.0.0.0.PreMark.lean
                   '1':
                     address: '0.0.0.0.1'
                     rung: R0
                     files:
-                      - stem: Relation
-                        file: fm/lean/Aleph/0.0.0.0.1.Relation.lean
+                      - stem: Mark
+                        file: fm/lean/Aleph/0.0.0.0.1.Mark.lean
                   '2':
                     address: '0.0.0.0.2'
                     rung: R0
                     files:
-                      - stem: Reports
-                        file: fm/lean/Aleph/0.0.0.0.2.Reports.lean
+                      - stem: Relation
+                        file: fm/lean/Aleph/0.0.0.0.2.Relation.lean
                   '3':
                     address: '0.0.0.0.3'
                     rung: R0
                     files:
-                      - stem: Obstruction
-                        file: fm/lean/Aleph/0.0.0.0.3.Obstruction.lean
+                      - stem: MarkReports
+                        file: fm/lean/Aleph/0.0.0.0.3.MarkReports.lean
                   '4':
                     address: '0.0.0.0.4'
                     rung: R0
                     files:
-                      - stem: Refinement
-                        file: fm/lean/Aleph/0.0.0.0.4.Refinement.lean
+                      - stem: FiberObstruction
+                        file: fm/lean/Aleph/0.0.0.0.4.FiberObstruction.lean
                   '5':
                     address: '0.0.0.0.5'
                     rung: R0
                     files:
-                      - stem: TeachingInterface
-                        file: fm/lean/Aleph/0.0.0.0.5.TeachingInterface.lean
+                      - stem: Refinement
+                        file: fm/lean/Aleph/0.0.0.0.5.Refinement.lean
                   '6':
                     address: '0.0.0.0.6'
                     rung: R0
@@ -84,14 +80,8 @@ tree:
                     address: '0.0.0.0.7'
                     rung: R0
                     files:
-                      - stem: ClassicalCriterionInfimum
-                        file: fm/lean/Aleph/0.0.0.0.7.ClassicalCriterionInfimum.lean
-                  '8':
-                    address: '0.0.0.0.8'
-                    rung: R0
-                    files:
-                      - stem: MagmoidalLawvere
-                        file: fm/lean/Aleph/0.0.0.0.8.MagmoidalLawvere.lean
+                      - stem: CriterionRetention
+                        file: fm/lean/Aleph/0.0.0.0.7.CriterionRetention.lean
           '1':
             children:
               '0':
@@ -128,12 +118,6 @@ tree:
                     files:
                       - stem: PointedInitiality
                         file: fm/lean/Aleph/0.0.2.0.0.PointedInitiality.lean
-                  '1':
-                    address: '0.0.2.0.1'
-                    rung: R0
-                    files:
-                      - stem: OccurrenceSupport
-                        file: fm/lean/Aleph/0.0.2.0.1.OccurrenceSupport.lean
               '1':
                 children:
                   '0':
@@ -158,8 +142,14 @@ tree:
                     address: '0.0.2.1.3'
                     rung: R0
                     files:
-                      - stem: PositiveApartness
-                        file: fm/lean/Aleph/0.0.2.1.3.PositiveApartness.lean
+                      - stem: NineReadings
+                        file: fm/lean/Aleph/0.0.2.1.3.NineReadings.lean
+                  '4':
+                    address: '0.0.2.1.4'
+                    rung: R0
+                    files:
+                      - stem: OccurrenceSupport
+                        file: fm/lean/Aleph/0.0.2.1.4.OccurrenceSupport.lean
               '2':
                 children:
                   '0':
@@ -168,12 +158,6 @@ tree:
                     files:
                       - stem: DifferenceVocabulary
                         file: fm/lean/Aleph/0.0.2.2.0.DifferenceVocabulary.lean
-                  '1':
-                    address: '0.0.2.2.1'
-                    rung: R0
-                    files:
-                      - stem: PrimitiveVocabulary
-                        file: fm/lean/Aleph/0.0.2.2.1.PrimitiveVocabulary.lean
               '3':
                 children:
                   '0':
@@ -198,22 +182,14 @@ tree:
                     address: '0.0.2.3.3'
                     rung: R0
                     files:
-                      - stem: DerivationBasic
-                        file: fm/lean/Aleph/0.0.2.3.3.DerivationBasic.lean
-              '4':
-                children:
-                  '0':
-                    address: '0.0.2.4.0'
+                      - stem: PositiveApartness
+                        file: fm/lean/Aleph/0.0.2.3.3.PositiveApartness.lean
+                  '4':
+                    address: '0.0.2.3.4'
                     rung: R0
                     files:
-                      - stem: RelationFoundations
-                        file: fm/lean/Aleph/0.0.2.4.0.RelationFoundations.lean
-                  '1':
-                    address: '0.0.2.4.1'
-                    rung: R0
-                    files:
-                      - stem: UnaryDescent
-                        file: fm/lean/Aleph/0.0.2.4.1.UnaryDescent.lean
+                      - stem: ClassicalLocated
+                        file: fm/lean/Aleph/0.0.2.3.4.ClassicalLocated.lean
               '5':
                 children:
                   '0':
@@ -324,6 +300,12 @@ tree:
                     files:
                       - stem: ExtensionMinimum
                         file: fm/lean/Aleph/0.1.3.0.0.ExtensionMinimum.lean
+                  '1':
+                    address: '0.1.3.0.1'
+                    rung: R1
+                    files:
+                      - stem: DerivationBasic
+                        file: fm/lean/Aleph/0.1.3.0.1.DerivationBasic.lean
               '1':
                 children:
                   '0':
@@ -332,6 +314,26 @@ tree:
                     files:
                       - stem: GrammarMinimum
                         file: fm/lean/Aleph/0.1.3.1.0.GrammarMinimum.lean
+                  '1':
+                    address: '0.1.3.1.1'
+                    rung: R1
+                    files:
+                      - stem: ContextEvaluation
+                        file: fm/lean/Aleph/0.1.3.1.1.ContextEvaluation.lean
+              '2':
+                children:
+                  '0':
+                    address: '0.1.3.2.0'
+                    rung: R1
+                    files:
+                      - stem: ContextualRepair
+                        file: fm/lean/Aleph/0.1.3.2.0.ContextualRepair.lean
+                  '1':
+                    address: '0.1.3.2.1'
+                    rung: R1
+                    files:
+                      - stem: PricedObservation
+                        file: fm/lean/Aleph/0.1.3.2.1.PricedObservation.lean
               '3':
                 children:
                   '0':
@@ -466,6 +468,14 @@ tree:
                     files:
                       - stem: SourceMinimumRSI
                         file: fm/lean/Aleph/0.1.6.1.0.SourceMinimumRSI.lean
+              '2':
+                children:
+                  '0':
+                    address: '0.1.6.2.0'
+                    rung: R1
+                    files:
+                      - stem: GenerativeReconstruction
+                        file: fm/lean/Aleph/0.1.6.2.0.GenerativeReconstruction.lean
       '2':
         children:
           '0':
@@ -808,6 +818,12 @@ tree:
                     files:
                       - stem: BoundaryWeights
                         file: fm/lean/Aleph/0.2.4.0.23.BoundaryWeights.lean
+                  '24':
+                    address: '0.2.4.0.24'
+                    rung: R4
+                    files:
+                      - stem: EncounterWarrants
+                        file: fm/lean/Aleph/0.2.4.0.24.EncounterWarrants.lean
               '1':
                 children:
                   '0':
@@ -1224,6 +1240,30 @@ tree:
                     files:
                       - stem: ObservedCycles
                         file: fm/lean/Aleph/0.3.3.2.0.ObservedCycles.lean
+                  '1':
+                    address: '0.3.3.2.1'
+                    rung: R2
+                    files:
+                      - stem: MagmoidalDiagonal
+                        file: fm/lean/Aleph/0.3.3.2.1.MagmoidalDiagonal.lean
+                  '2':
+                    address: '0.3.3.2.2'
+                    rung: R2
+                    files:
+                      - stem: CoupledBoundary
+                        file: fm/lean/Aleph/0.3.3.2.2.CoupledBoundary.lean
+                  '3':
+                    address: '0.3.3.2.3'
+                    rung: R2
+                    files:
+                      - stem: CochainReconstruction
+                        file: fm/lean/Aleph/0.3.3.2.3.CochainReconstruction.lean
+                  '4':
+                    address: '0.3.3.2.4'
+                    rung: R2
+                    files:
+                      - stem: ReachVerdictModel
+                        file: fm/lean/Aleph/0.3.3.2.4.ReachVerdictModel.lean
           '4':
             children:
               '0':
@@ -2048,12 +2088,6 @@ tree:
                     files:
                       - stem: Core
                         file: fm/lean/Aleph/0.4.4.0.23.Core.lean
-                  '24':
-                    address: '0.4.4.0.24'
-                    rung: R5
-                    files:
-                      - stem: CosmosBeginningChecks
-                        file: fm/lean/Aleph/0.4.4.0.24.CosmosBeginningChecks.lean
                   '26':
                     address: '0.4.4.0.26'
                     rung: R5
@@ -2132,12 +2166,6 @@ tree:
                     files:
                       - stem: DerivationQuot
                         file: fm/lean/Aleph/0.4.4.0.38.DerivationQuot.lean
-                  '39':
-                    address: '0.4.4.0.39'
-                    rung: R5
-                    files:
-                      - stem: DiffInterface
-                        file: fm/lean/Aleph/0.4.4.0.39.DiffInterface.lean
                   '40':
                     address: '0.4.4.0.40'
                     rung: R5
@@ -2480,18 +2508,6 @@ tree:
                     files:
                       - stem: PresentationRelativity
                         file: fm/lean/Aleph/0.4.4.0.99.PresentationRelativity.lean
-                  '100':
-                    address: '0.4.4.0.100'
-                    rung: R5
-                    files:
-                      - stem: PrimDiff
-                        file: fm/lean/Aleph/0.4.4.0.100.PrimDiff.lean
-                  '101':
-                    address: '0.4.4.0.101'
-                    rung: R5
-                    files:
-                      - stem: PrimitiveCore
-                        file: fm/lean/Aleph/0.4.4.0.101.PrimitiveCore.lean
                   '102':
                     address: '0.4.4.0.102'
                     rung: R5
@@ -4304,12 +4320,6 @@ tree:
                     files:
                       - stem: NamedRelationProjection
                         file: fm/lean/Aleph/1.1.0.0.118.NamedRelationProjection.lean
-                  '119':
-                    address: '1.1.0.0.119'
-                    rung: R1
-                    files:
-                      - stem: NineReadings
-                        file: fm/lean/Aleph/1.1.0.0.119.NineReadings.lean
                   '120':
                     address: '1.1.0.0.120'
                     rung: R1
@@ -5793,6 +5803,303 @@ non_address_lean_modules:
   - fm/lean/Aleph/UniqueMarkQuery.lean
   - fm/lean/Aleph/UnorderedPairs.lean
   - fm/lean/Aleph/WitnessRelation.lean
+  - fm/lean/Aleph/WitnessedDifference/AbstractSuccessionRecursion.lean
+  - fm/lean/Aleph/WitnessedDifference/ActionPhaseRefinement.lean
+  - fm/lean/Aleph/WitnessedDifference/ActionSufficiency.lean
+  - fm/lean/Aleph/WitnessedDifference/ActivationScore.lean
+  - fm/lean/Aleph/WitnessedDifference/AdaptiveQueryBudget.lean
+  - fm/lean/Aleph/WitnessedDifference/AdditiveReachContainment.lean
+  - fm/lean/Aleph/WitnessedDifference/AdjointProbing.lean
+  - fm/lean/Aleph/WitnessedDifference/AnnulusRepairMinimum.lean
+  - fm/lean/Aleph/WitnessedDifference/AnonymousWitnessStep.lean
+  - fm/lean/Aleph/WitnessedDifference/AreaSpectrumLadder.lean
+  - fm/lean/Aleph/WitnessedDifference/AtMostNProbeCount.lean
+  - fm/lean/Aleph/WitnessedDifference/AttainedCarrierCoordinateLift.lean
+  - fm/lean/Aleph/WitnessedDifference/BalancePreservingEdits.lean
+  - fm/lean/Aleph/WitnessedDifference/BeliefGameQuotient.lean
+  - fm/lean/Aleph/WitnessedDifference/BellFragmentBoundary.lean
+  - fm/lean/Aleph/WitnessedDifference/BellFragmentGluing.lean
+  - fm/lean/Aleph/WitnessedDifference/BinaryReturnLift.lean
+  - fm/lean/Aleph/WitnessedDifference/BinaryVisibility.lean
+  - fm/lean/Aleph/WitnessedDifference/BinaryWindowCost.lean
+  - fm/lean/Aleph/WitnessedDifference/BlochDecay.lean
+  - fm/lean/Aleph/WitnessedDifference/BookkeepingObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/BornNormalizationLaws.lean
+  - fm/lean/Aleph/WitnessedDifference/BornPresentationBridge.lean
+  - fm/lean/Aleph/WitnessedDifference/BornReadoutCharacterization.lean
+  - fm/lean/Aleph/WitnessedDifference/CARResponseWitness.lean
+  - fm/lean/Aleph/WitnessedDifference/CabelloParity.lean
+  - fm/lean/Aleph/WitnessedDifference/CancellationCertificate.lean
+  - fm/lean/Aleph/WitnessedDifference/CarJordanWigner.lean
+  - fm/lean/Aleph/WitnessedDifference/CausalOrder.lean
+  - fm/lean/Aleph/WitnessedDifference/CechContextCohomology.lean
+  - fm/lean/Aleph/WitnessedDifference/CertifiedPreservers.lean
+  - fm/lean/Aleph/WitnessedDifference/CertifiedProgress.lean
+  - fm/lean/Aleph/WitnessedDifference/CfNegativeMassFixtures.lean
+  - fm/lean/Aleph/WitnessedDifference/ChoicePrinciplePrices.lean
+  - fm/lean/Aleph/WitnessedDifference/ChordSquareRepairPrice.lean
+  - fm/lean/Aleph/WitnessedDifference/ChshRepairFloor.lean
+  - fm/lean/Aleph/WitnessedDifference/ClassicalComponentGluing.lean
+  - fm/lean/Aleph/WitnessedDifference/ClassicalCorner.lean
+  - fm/lean/Aleph/WitnessedDifference/ClassicalPackage.lean
+  - fm/lean/Aleph/WitnessedDifference/ClassicalZeroClassRetract.lean
+  - fm/lean/Aleph/WitnessedDifference/CliqueSplit.lean
+  - fm/lean/Aleph/WitnessedDifference/CochainTransport.lean
+  - fm/lean/Aleph/WitnessedDifference/CodeUniverse.lean
+  - fm/lean/Aleph/WitnessedDifference/CoherentPresentation2Groupoid.lean
+  - fm/lean/Aleph/WitnessedDifference/CommonActionBellman.lean
+  - fm/lean/Aleph/WitnessedDifference/ComparisonPropagation.lean
+  - fm/lean/Aleph/WitnessedDifference/CompletionRelativeObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/ComplexGrowth.lean
+  - fm/lean/Aleph/WitnessedDifference/ComponentCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/ComponentHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/ComponentRepair.lean
+  - fm/lean/Aleph/WitnessedDifference/ComponentReports.lean
+  - fm/lean/Aleph/WitnessedDifference/Composition.lean
+  - fm/lean/Aleph/WitnessedDifference/ConditionalCoordinateLift.lean
+  - fm/lean/Aleph/WitnessedDifference/ConeDilation.lean
+  - fm/lean/Aleph/WitnessedDifference/ConeIntervalCalibration.lean
+  - fm/lean/Aleph/WitnessedDifference/ConstructorFibreTwoness.lean
+  - fm/lean/Aleph/WitnessedDifference/ContextReflection.lean
+  - fm/lean/Aleph/WitnessedDifference/ContextualFractionCertificates.lean
+  - fm/lean/Aleph/WitnessedDifference/CornerHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/CountingFailure.lean
+  - fm/lean/Aleph/WitnessedDifference/CurvatureRefinement.lean
+  - fm/lean/Aleph/WitnessedDifference/CycleL1Minimum.lean
+  - fm/lean/Aleph/WitnessedDifference/CycleRepairOverlap.lean
+  - fm/lean/Aleph/WitnessedDifference/CycleRepairWeightBlocks.lean
+  - fm/lean/Aleph/WitnessedDifference/CyclicFisher.lean
+  - fm/lean/Aleph/WitnessedDifference/DaggerObserverPairing.lean
+  - fm/lean/Aleph/WitnessedDifference/DeBruijnWindows.lean
+  - fm/lean/Aleph/WitnessedDifference/DecoderMinimax.lean
+  - fm/lean/Aleph/WitnessedDifference/Descent.lean
+  - fm/lean/Aleph/WitnessedDifference/DetectorCarrierCollapse.lean
+  - fm/lean/Aleph/WitnessedDifference/DiagonalFlip.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteFisher.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteGaussBonnet.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteHodgeSplit.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteNoetherLadder.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteSchrodingerRefinement.lean
+  - fm/lean/Aleph/WitnessedDifference/DisjointAdditiveGauge.lean
+  - fm/lean/Aleph/WitnessedDifference/DisjointMatrix.lean
+  - fm/lean/Aleph/WitnessedDifference/DistinctImageCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/DropOneImports.lean
+  - fm/lean/Aleph/WitnessedDifference/DyadicCircleCharacters.lean
+  - fm/lean/Aleph/WitnessedDifference/DyadicCompactOpen.lean
+  - fm/lean/Aleph/WitnessedDifference/EditableChordSquare.lean
+  - fm/lean/Aleph/WitnessedDifference/ExactProgressQuotient.lean
+  - fm/lean/Aleph/WitnessedDifference/ExchangeLinearForest.lean
+  - fm/lean/Aleph/WitnessedDifference/ExchangePortObservation.lean
+  - fm/lean/Aleph/WitnessedDifference/ExchangeSignCharacter.lean
+  - fm/lean/Aleph/WitnessedDifference/ExecutableReasoning.lean
+  - fm/lean/Aleph/WitnessedDifference/ExternalWitness.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/DyadicSchedules.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/FundamentalCalculus.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/IntervalDomain.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/MinimumPolynomial.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/RealHostReductions.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/ScoreBounds.lean
+  - fm/lean/Aleph/WitnessedDifference/F2WitnessTrichotomy.lean
+  - fm/lean/Aleph/WitnessedDifference/FaithfulRepresentation.lean
+  - fm/lean/Aleph/WitnessedDifference/FamilyEmbedding.lean
+  - fm/lean/Aleph/WitnessedDifference/FamilyRelations.lean
+  - fm/lean/Aleph/WitnessedDifference/FiberMinimaxAcceptor.lean
+  - fm/lean/Aleph/WitnessedDifference/FibreRadius.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteCommutatorTrace.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteConstraintRepresentation.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteGravityObstructions.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteHermitianization.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteHostPrinciples.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteProcessComposition.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteRouting.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteStateEffectReadout.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteWindowObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/FootprintCommutation.lean
+  - fm/lean/Aleph/WitnessedDifference/ForcedSignSlackness.lean
+  - fm/lean/Aleph/WitnessedDifference/ForestCutPotential.lean
+  - fm/lean/Aleph/WitnessedDifference/FormerClosure.lean
+  - fm/lean/Aleph/WitnessedDifference/FormerTwonessBoundary.lean
+  - fm/lean/Aleph/WitnessedDifference/ForwardDifferenceCertificates.lean
+  - fm/lean/Aleph/WitnessedDifference/FourIntervalGluing.lean
+  - fm/lean/Aleph/WitnessedDifference/FourReturnRepair.lean
+  - fm/lean/Aleph/WitnessedDifference/FunctionalClassification.lean
+  - fm/lean/Aleph/WitnessedDifference/GammaReconciliation.lean
+  - fm/lean/Aleph/WitnessedDifference/GaussianQuadraticSelector.lean
+  - fm/lean/Aleph/WitnessedDifference/GaussianReadout.lean
+  - fm/lean/Aleph/WitnessedDifference/GaussianWeightWidth.lean
+  - fm/lean/Aleph/WitnessedDifference/GenesisIncidence.lean
+  - fm/lean/Aleph/WitnessedDifference/GraphTallyCohomology.lean
+  - fm/lean/Aleph/WitnessedDifference/GroupoidCoordinates.lean
+  - fm/lean/Aleph/WitnessedDifference/GuardedChainTransport.lean
+  - fm/lean/Aleph/WitnessedDifference/GuardedHistoryCoherence.lean
+  - fm/lean/Aleph/WitnessedDifference/GuardedScheduleTopology.lean
+  - fm/lean/Aleph/WitnessedDifference/H3AccountThird.lean
+  - fm/lean/Aleph/WitnessedDifference/H3AccountTwentyfifth.lean
+  - fm/lean/Aleph/WitnessedDifference/H3DischargeThird.lean
+  - fm/lean/Aleph/WitnessedDifference/HiddenChordSquare.lean
+  - fm/lean/Aleph/WitnessedDifference/HigherSimplicialCohomology.lean
+  - fm/lean/Aleph/WitnessedDifference/HilbertLiftCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/History.lean
+  - fm/lean/Aleph/WitnessedDifference/HollowSphereDualities.lean
+  - fm/lean/Aleph/WitnessedDifference/HornAbovePointConverse.lean
+  - fm/lean/Aleph/WitnessedDifference/IdentificationObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/IncrementalF2Repair.lean
+  - fm/lean/Aleph/WitnessedDifference/InnerBookkeeping.lean
+  - fm/lean/Aleph/WitnessedDifference/InnerSeparability.lean
+  - fm/lean/Aleph/WitnessedDifference/InnerSeparabilityCountermodel.lean
+  - fm/lean/Aleph/WitnessedDifference/InstrumentAdapter.lean
+  - fm/lean/Aleph/WitnessedDifference/InstrumentRepeatability.lean
+  - fm/lean/Aleph/WitnessedDifference/Interference.lean
+  - fm/lean/Aleph/WitnessedDifference/IntervalCandidateSearch.lean
+  - fm/lean/Aleph/WitnessedDifference/InvolutionCancellation.lean
+  - fm/lean/Aleph/WitnessedDifference/JointLorentzianCausalSpinor.lean
+  - fm/lean/Aleph/WitnessedDifference/KernelJoin.lean
+  - fm/lean/Aleph/WitnessedDifference/LeibnizianGraph.lean
+  - fm/lean/Aleph/WitnessedDifference/LggrIKernelComposition.lean
+  - fm/lean/Aleph/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean
+  - fm/lean/Aleph/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean
+  - fm/lean/Aleph/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/LocalCalculus.lean
+  - fm/lean/Aleph/WitnessedDifference/LocalObservationCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/LocalTomographyTensor.lean
+  - fm/lean/Aleph/WitnessedDifference/LocatedCellPrices.lean
+  - fm/lean/Aleph/WitnessedDifference/LorentzSprinklingObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/MarkedGraphBounds.lean
+  - fm/lean/Aleph/WitnessedDifference/MeronThermoLimitConstants.lean
+  - fm/lean/Aleph/WitnessedDifference/MetricInducedReggeHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/MinkowskiRepair.lean
+  - fm/lean/Aleph/WitnessedDifference/MonoidalAssociatorObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/MorphismClasses.lean
+  - fm/lean/Aleph/WitnessedDifference/MultiplicityNormalization.lean
+  - fm/lean/Aleph/WitnessedDifference/MyrheimMeyer.lean
+  - fm/lean/Aleph/WitnessedDifference/NativeFutureCompression.lean
+  - fm/lean/Aleph/WitnessedDifference/NaturalSectionHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/NoCloningStorage.lean
+  - fm/lean/Aleph/WitnessedDifference/NoisyTriangleMarginals.lean
+  - fm/lean/Aleph/WitnessedDifference/NonabelianCurvatureShadow.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverCensus.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverCoverage.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverDescent.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverIdentity.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverRedundancy.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverResolution.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverVisibility.lean
+  - fm/lean/Aleph/WitnessedDifference/Obstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/OperationalInnerSplitting.lean
+  - fm/lean/Aleph/WitnessedDifference/OrbitCalibration.lean
+  - fm/lean/Aleph/WitnessedDifference/OrbitEditClock.lean
+  - fm/lean/Aleph/WitnessedDifference/OrderedPairReadout.lean
+  - fm/lean/Aleph/WitnessedDifference/PairedCycleRepair.lean
+  - fm/lean/Aleph/WitnessedDifference/PairedPartnerReturn.lean
+  - fm/lean/Aleph/WitnessedDifference/PathAction.lean
+  - fm/lean/Aleph/WitnessedDifference/PathDependentCost.lean
+  - fm/lean/Aleph/WitnessedDifference/PathSum.lean
+  - fm/lean/Aleph/WitnessedDifference/PathSumExtensions.lean
+  - fm/lean/Aleph/WitnessedDifference/PhaseMultiplicity.lean
+  - fm/lean/Aleph/WitnessedDifference/PointedRelation.lean
+  - fm/lean/Aleph/WitnessedDifference/PointingExtraction.lean
+  - fm/lean/Aleph/WitnessedDifference/PointingFloor.lean
+  - fm/lean/Aleph/WitnessedDifference/PowerChartSelector.lean
+  - fm/lean/Aleph/WitnessedDifference/PrefixEndpointAdmissibility.lean
+  - fm/lean/Aleph/WitnessedDifference/PrefixThreads.lean
+  - fm/lean/Aleph/WitnessedDifference/PresentationCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/PresentationDuality.lean
+  - fm/lean/Aleph/WitnessedDifference/PresentationIdentity.lean
+  - fm/lean/Aleph/WitnessedDifference/PricedHiddenChordSquare.lean
+  - fm/lean/Aleph/WitnessedDifference/Probability.lean
+  - fm/lean/Aleph/WitnessedDifference/ProbeAcquisition.lean
+  - fm/lean/Aleph/WitnessedDifference/ProductOfExperts.lean
+  - fm/lean/Aleph/WitnessedDifference/ProjectiveFrameRigidity.lean
+  - fm/lean/Aleph/WitnessedDifference/ProtectedCharacterQuotient.lean
+  - fm/lean/Aleph/WitnessedDifference/QuadraticPathHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/QuadraticPathSum.lean
+  - fm/lean/Aleph/WitnessedDifference/QuantumImports.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalBoostGroup.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalFormTransport.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalLorentzBoost.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalPhaseBoundary.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalRepairMinima.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalUnitaryReachability.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalWeightBlocks.lean
+  - fm/lean/Aleph/WitnessedDifference/ReadoutPathDescent.lean
+  - fm/lean/Aleph/WitnessedDifference/ReadoutPlurality.lean
+  - fm/lean/Aleph/WitnessedDifference/ReconstructionCertificate.lean
+  - fm/lean/Aleph/WitnessedDifference/ReconstructionClassification.lean
+  - fm/lean/Aleph/WitnessedDifference/RecordDetermination.lean
+  - fm/lean/Aleph/WitnessedDifference/RefinedMarkPairs.lean
+  - fm/lean/Aleph/WitnessedDifference/RefinementFactorization.lean
+  - fm/lean/Aleph/WitnessedDifference/RelabelNoether.lean
+  - fm/lean/Aleph/WitnessedDifference/RelatedFamily2Groupoid.lean
+  - fm/lean/Aleph/WitnessedDifference/RelationLaws.lean
+  - fm/lean/Aleph/WitnessedDifference/RelationalRetention.lean
+  - fm/lean/Aleph/WitnessedDifference/RelativeHolonomyBridge.lean
+  - fm/lean/Aleph/WitnessedDifference/RelativePhasePairing.lean
+  - fm/lean/Aleph/WitnessedDifference/RelativePhaseWitness.lean
+  - fm/lean/Aleph/WitnessedDifference/RepairMassBridge.lean
+  - fm/lean/Aleph/WitnessedDifference/RepairPieces.lean
+  - fm/lean/Aleph/WitnessedDifference/RepresentativeCalibration.lean
+  - fm/lean/Aleph/WitnessedDifference/ResolvedRepairCapacity.lean
+  - fm/lean/Aleph/WitnessedDifference/RetentionChoices.lean
+  - fm/lean/Aleph/WitnessedDifference/ReturnOrbit.lean
+  - fm/lean/Aleph/WitnessedDifference/ReturnPairingBridge.lean
+  - fm/lean/Aleph/WitnessedDifference/ScalarWalkIdentification.lean
+  - fm/lean/Aleph/WitnessedDifference/ScalarWalkStepCohomology.lean
+  - fm/lean/Aleph/WitnessedDifference/SectorCapacity.lean
+  - fm/lean/Aleph/WitnessedDifference/SemiringCoarseGraining.lean
+  - fm/lean/Aleph/WitnessedDifference/SemiringTransport.lean
+  - fm/lean/Aleph/WitnessedDifference/SequentialRetention.lean
+  - fm/lean/Aleph/WitnessedDifference/ShadowPhaseBlindDescent.lean
+  - fm/lean/Aleph/WitnessedDifference/SharedCarrierGluing.lean
+  - fm/lean/Aleph/WitnessedDifference/ShiftMinimumBounds.lean
+  - fm/lean/Aleph/WitnessedDifference/ShiftSumPhiOne.lean
+  - fm/lean/Aleph/WitnessedDifference/SignMatrixClassification.lean
+  - fm/lean/Aleph/WitnessedDifference/SignMatrixMixing.lean
+  - fm/lean/Aleph/WitnessedDifference/SignedBellReconstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/SignedCycleWeightBlocks.lean
+  - fm/lean/Aleph/WitnessedDifference/SignedGraphBalance.lean
+  - fm/lean/Aleph/WitnessedDifference/SimplicialCochainComplexSlice.lean
+  - fm/lean/Aleph/WitnessedDifference/SimulationCycleCollapse.lean
+  - fm/lean/Aleph/WitnessedDifference/SingleCrossing.lean
+  - fm/lean/Aleph/WitnessedDifference/SinkTotalisedDynamics.lean
+  - fm/lean/Aleph/WitnessedDifference/SmithCertificate.lean
+  - fm/lean/Aleph/WitnessedDifference/SparseChainTransportBounds.lean
+  - fm/lean/Aleph/WitnessedDifference/SpinBeforeArea.lean
+  - fm/lean/Aleph/WitnessedDifference/SpinSubsetArea.lean
+  - fm/lean/Aleph/WitnessedDifference/SuccessionNaturals.lean
+  - fm/lean/Aleph/WitnessedDifference/SymmetricRepairMemory.lean
+  - fm/lean/Aleph/WitnessedDifference/Symmetry.lean
+  - fm/lean/Aleph/WitnessedDifference/TallyLadder.lean
+  - fm/lean/Aleph/WitnessedDifference/TallyLadderFourRun.lean
+  - fm/lean/Aleph/WitnessedDifference/ToleranceAdapter.lean
+  - fm/lean/Aleph/WitnessedDifference/ToleranceHolonomyBound.lean
+  - fm/lean/Aleph/WitnessedDifference/ToricCodeSmallSurfaces.lean
+  - fm/lean/Aleph/WitnessedDifference/ToricSyndromeCorrespondence.lean
+  - fm/lean/Aleph/WitnessedDifference/TorsionPairingCertificate.lean
+  - fm/lean/Aleph/WitnessedDifference/TransportIdentifiability.lean
+  - fm/lean/Aleph/WitnessedDifference/TriangleBlindness.lean
+  - fm/lean/Aleph/WitnessedDifference/TriangleNegativeMass.lean
+  - fm/lean/Aleph/WitnessedDifference/TrotterCharPoly.lean
+  - fm/lean/Aleph/WitnessedDifference/TrotterObservableFiltering.lean
+  - fm/lean/Aleph/WitnessedDifference/TseitinParity.lean
+  - fm/lean/Aleph/WitnessedDifference/TsirelsonOperatorSOS.lean
+  - fm/lean/Aleph/WitnessedDifference/TwoMoves.lean
+  - fm/lean/Aleph/WitnessedDifference/TwonessSupply.lean
+  - fm/lean/Aleph/WitnessedDifference/UnitCalibration.lean
+  - fm/lean/Aleph/WitnessedDifference/UniversalImageDescent.lean
+  - fm/lean/Aleph/WitnessedDifference/UniversalRetention.lean
+  - fm/lean/Aleph/WitnessedDifference/UnorderedPointing.lean
+  - fm/lean/Aleph/WitnessedDifference/WCodeSuccession.lean
+  - fm/lean/Aleph/WitnessedDifference/WalkReachableObservations.lean
+  - fm/lean/Aleph/WitnessedDifference/WalkSiteControl.lean
+  - fm/lean/Aleph/WitnessedDifference/WalkTransportCovariance.lean
+  - fm/lean/Aleph/WitnessedDifference/WdpBatch2.lean
+  - fm/lean/Aleph/WitnessedDifference/WdpParser.lean
+  - fm/lean/Aleph/WitnessedDifference/WdpSyntax.lean
+  - fm/lean/Aleph/WitnessedDifference/WeightKeepingNotForced.lean
+  - fm/lean/Aleph/WitnessedDifference/WitnessedIdentityGroupoid.lean
+  - fm/lean/Aleph/WitnessedDifference/WitnessedReasoning.lean
+  - fm/lean/Aleph/WitnessedDifference/WitnessedUnivalencePrice.lean
+  - fm/lean/Aleph/WitnessedDifference/Z2Associator.lean
 sciences_trees:
   annex:
     root: fm/lean/Aleph/Sciences
@@ -6293,34 +6600,29 @@ sciences_trees:
         class: MATHLIB_BOUND
         direct_mathlib_import: true
 file_inventory:
-  - fm/lean/Aleph/0.0.0.0.0.Mark.lean
   - fm/lean/Aleph/0.0.0.0.0.MinusOne.lean
-  - fm/lean/Aleph/0.0.0.0.0.PreMark.lean
-  - fm/lean/Aleph/0.0.0.0.1.Relation.lean
-  - fm/lean/Aleph/0.0.0.0.2.Reports.lean
-  - fm/lean/Aleph/0.0.0.0.3.Obstruction.lean
-  - fm/lean/Aleph/0.0.0.0.4.Refinement.lean
-  - fm/lean/Aleph/0.0.0.0.5.TeachingInterface.lean
-  - fm/lean/Aleph/0.0.0.0.6.CriterionRetention.lean
-  - fm/lean/Aleph/0.0.0.0.7.ClassicalCriterionInfimum.lean
-  - fm/lean/Aleph/0.0.0.0.8.MagmoidalLawvere.lean
+  - fm/lean/Aleph/0.0.0.0.1.Mark.lean
+  - fm/lean/Aleph/0.0.0.0.2.Relation.lean
+  - fm/lean/Aleph/0.0.0.0.3.MarkReports.lean
+  - fm/lean/Aleph/0.0.0.0.4.FiberObstruction.lean
+  - fm/lean/Aleph/0.0.0.0.5.Refinement.lean
+  - fm/lean/Aleph/0.0.0.0.6.TeachingInterface.lean
+  - fm/lean/Aleph/0.0.0.0.7.CriterionRetention.lean
   - fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean
   - fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean
   - fm/lean/Aleph/0.0.1.2.0.Apartness.lean
   - fm/lean/Aleph/0.0.2.0.0.PointedInitiality.lean
-  - fm/lean/Aleph/0.0.2.0.1.OccurrenceSupport.lean
   - fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean
   - fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean
   - fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean
-  - fm/lean/Aleph/0.0.2.1.3.PositiveApartness.lean
+  - fm/lean/Aleph/0.0.2.1.3.NineReadings.lean
+  - fm/lean/Aleph/0.0.2.1.4.OccurrenceSupport.lean
   - fm/lean/Aleph/0.0.2.2.0.DifferenceVocabulary.lean
-  - fm/lean/Aleph/0.0.2.2.1.PrimitiveVocabulary.lean
   - fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean
   - fm/lean/Aleph/0.0.2.3.1.PrimitiveCore.lean
   - fm/lean/Aleph/0.0.2.3.2.DiffInterface.lean
-  - fm/lean/Aleph/0.0.2.3.3.DerivationBasic.lean
-  - fm/lean/Aleph/0.0.2.4.0.RelationFoundations.lean
-  - fm/lean/Aleph/0.0.2.4.1.UnaryDescent.lean
+  - fm/lean/Aleph/0.0.2.3.3.PositiveApartness.lean
+  - fm/lean/Aleph/0.0.2.3.4.ClassicalLocated.lean
   - fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean
   - fm/lean/Aleph/0.0.2.5.1.ApartFirst.lean
   - fm/lean/Aleph/0.0.2.5.2.Presentations.lean
@@ -6335,7 +6637,11 @@ file_inventory:
   - fm/lean/Aleph/0.1.1.3.0.RatioResidual.lean
   - fm/lean/Aleph/0.1.2.0.0.TwoPointIndexObstruction.lean
   - fm/lean/Aleph/0.1.3.0.0.ExtensionMinimum.lean
+  - fm/lean/Aleph/0.1.3.0.1.DerivationBasic.lean
   - fm/lean/Aleph/0.1.3.1.0.GrammarMinimum.lean
+  - fm/lean/Aleph/0.1.3.1.1.ContextEvaluation.lean
+  - fm/lean/Aleph/0.1.3.2.0.ContextualRepair.lean
+  - fm/lean/Aleph/0.1.3.2.1.PricedObservation.lean
   - fm/lean/Aleph/0.1.3.3.0.InstrumentCosts.lean
   - fm/lean/Aleph/0.1.3.4.0.MinimumTransfer.lean
   - fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean
@@ -6353,6 +6659,7 @@ file_inventory:
   - fm/lean/Aleph/0.1.5.6.0.HeronControls.lean
   - fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean
   - fm/lean/Aleph/0.1.6.1.0.SourceMinimumRSI.lean
+  - fm/lean/Aleph/0.1.6.2.0.GenerativeReconstruction.lean
   - fm/lean/Aleph/0.2.0.0.0.ReportTerms.lean
   - fm/lean/Aleph/0.2.0.1.0.EmptyReportBoundary.lean
   - fm/lean/Aleph/0.2.0.1.1.RetainBoundary.lean
@@ -6397,6 +6704,7 @@ file_inventory:
   - fm/lean/Aleph/0.2.4.0.21.TransportObstruction.lean
   - fm/lean/Aleph/0.2.4.0.22.Beginning.lean
   - fm/lean/Aleph/0.2.4.0.23.BoundaryWeights.lean
+  - fm/lean/Aleph/0.2.4.0.24.EncounterWarrants.lean
   - fm/lean/Aleph/0.2.4.0.3.InterpreterLimits.lean
   - fm/lean/Aleph/0.2.4.0.4.NetworkFidelity.lean
   - fm/lean/Aleph/0.2.4.0.5.ObsDescentBridge.lean
@@ -6459,6 +6767,10 @@ file_inventory:
   - fm/lean/Aleph/0.3.3.1.0.PracticePassage.lean
   - fm/lean/Aleph/0.3.3.1.1.PracticeReceipts.lean
   - fm/lean/Aleph/0.3.3.2.0.ObservedCycles.lean
+  - fm/lean/Aleph/0.3.3.2.1.MagmoidalDiagonal.lean
+  - fm/lean/Aleph/0.3.3.2.2.CoupledBoundary.lean
+  - fm/lean/Aleph/0.3.3.2.3.CochainReconstruction.lean
+  - fm/lean/Aleph/0.3.3.2.4.ReachVerdictModel.lean
   - fm/lean/Aleph/0.3.4.0.0.LearnerRun.lean
   - fm/lean/Aleph/0.3.4.1.0.PoolRunBounds.lean
   - fm/lean/Aleph/0.3.4.2.0.DistinctionTransports.lean
@@ -6560,8 +6872,6 @@ file_inventory:
   - fm/lean/Aleph/0.4.4.0.0.ProbabilisticGluing.lean
   - fm/lean/Aleph/0.4.4.0.1.Attachment.lean
   - fm/lean/Aleph/0.4.4.0.10.CanonicalMinimizer.lean
-  - fm/lean/Aleph/0.4.4.0.100.PrimDiff.lean
-  - fm/lean/Aleph/0.4.4.0.101.PrimitiveCore.lean
   - fm/lean/Aleph/0.4.4.0.102.Progress.lean
   - fm/lean/Aleph/0.4.4.0.103.19L57G1Quot.lean
   - fm/lean/Aleph/0.4.4.0.104.QuotientRetention.lean
@@ -6616,7 +6926,6 @@ file_inventory:
   - fm/lean/Aleph/0.4.4.0.20.ContactKernel.lean
   - fm/lean/Aleph/0.4.4.0.22.ControllerCategory.lean
   - fm/lean/Aleph/0.4.4.0.23.Core.lean
-  - fm/lean/Aleph/0.4.4.0.24.CosmosBeginningChecks.lean
   - fm/lean/Aleph/0.4.4.0.26.CountTransport.lean
   - fm/lean/Aleph/0.4.4.0.27.Counting.lean
   - fm/lean/Aleph/0.4.4.0.28.Derivation.lean
@@ -6631,7 +6940,6 @@ file_inventory:
   - fm/lean/Aleph/0.4.4.0.36.IsoCanonCompat.lean
   - fm/lean/Aleph/0.4.4.0.37.IsoCollapseCompat.lean
   - fm/lean/Aleph/0.4.4.0.38.DerivationQuot.lean
-  - fm/lean/Aleph/0.4.4.0.39.DiffInterface.lean
   - fm/lean/Aleph/0.4.4.0.4.Balance.lean
   - fm/lean/Aleph/0.4.4.0.40.DirectTM.lean
   - fm/lean/Aleph/0.4.4.0.41.EndogenousFidelityGenerator.lean
@@ -6836,7 +7144,6 @@ file_inventory:
   - fm/lean/Aleph/1.1.0.0.116.MarkedGaugeTransport.lean
   - fm/lean/Aleph/1.1.0.0.117.Measurement.lean
   - fm/lean/Aleph/1.1.0.0.118.NamedRelationProjection.lean
-  - fm/lean/Aleph/1.1.0.0.119.NineReadings.lean
   - fm/lean/Aleph/1.1.0.0.12.DyadicEncounterHandover.lean
   - fm/lean/Aleph/1.1.0.0.120.Observer.lean
   - fm/lean/Aleph/1.1.0.0.121.ObserverAdapterCompleteness.lean
@@ -7526,3 +7833,304 @@ file_inventory:
   - fm/lean/Aleph/UniqueMarkQuery.lean
   - fm/lean/Aleph/UnorderedPairs.lean
   - fm/lean/Aleph/WitnessRelation.lean
+  - fm/lean/Aleph/WitnessedDifference/AbstractSuccessionRecursion.lean
+  - fm/lean/Aleph/WitnessedDifference/ActionPhaseRefinement.lean
+  - fm/lean/Aleph/WitnessedDifference/ActionSufficiency.lean
+  - fm/lean/Aleph/WitnessedDifference/ActivationScore.lean
+  - fm/lean/Aleph/WitnessedDifference/AdaptiveQueryBudget.lean
+  - fm/lean/Aleph/WitnessedDifference/AdditiveReachContainment.lean
+  - fm/lean/Aleph/WitnessedDifference/AdjointProbing.lean
+  - fm/lean/Aleph/WitnessedDifference/AnnulusRepairMinimum.lean
+  - fm/lean/Aleph/WitnessedDifference/AnonymousWitnessStep.lean
+  - fm/lean/Aleph/WitnessedDifference/AreaSpectrumLadder.lean
+  - fm/lean/Aleph/WitnessedDifference/AtMostNProbeCount.lean
+  - fm/lean/Aleph/WitnessedDifference/AttainedCarrierCoordinateLift.lean
+  - fm/lean/Aleph/WitnessedDifference/BalancePreservingEdits.lean
+  - fm/lean/Aleph/WitnessedDifference/BeliefGameQuotient.lean
+  - fm/lean/Aleph/WitnessedDifference/BellFragmentBoundary.lean
+  - fm/lean/Aleph/WitnessedDifference/BellFragmentGluing.lean
+  - fm/lean/Aleph/WitnessedDifference/BinaryReturnLift.lean
+  - fm/lean/Aleph/WitnessedDifference/BinaryVisibility.lean
+  - fm/lean/Aleph/WitnessedDifference/BinaryWindowCost.lean
+  - fm/lean/Aleph/WitnessedDifference/BlochDecay.lean
+  - fm/lean/Aleph/WitnessedDifference/BookkeepingObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/BornNormalizationLaws.lean
+  - fm/lean/Aleph/WitnessedDifference/BornPresentationBridge.lean
+  - fm/lean/Aleph/WitnessedDifference/BornReadoutCharacterization.lean
+  - fm/lean/Aleph/WitnessedDifference/CARResponseWitness.lean
+  - fm/lean/Aleph/WitnessedDifference/CabelloParity.lean
+  - fm/lean/Aleph/WitnessedDifference/CancellationCertificate.lean
+  - fm/lean/Aleph/WitnessedDifference/CarJordanWigner.lean
+  - fm/lean/Aleph/WitnessedDifference/CausalOrder.lean
+  - fm/lean/Aleph/WitnessedDifference/CechContextCohomology.lean
+  - fm/lean/Aleph/WitnessedDifference/CertifiedPreservers.lean
+  - fm/lean/Aleph/WitnessedDifference/CertifiedProgress.lean
+  - fm/lean/Aleph/WitnessedDifference/CfNegativeMassFixtures.lean
+  - fm/lean/Aleph/WitnessedDifference/ChoicePrinciplePrices.lean
+  - fm/lean/Aleph/WitnessedDifference/ChordSquareRepairPrice.lean
+  - fm/lean/Aleph/WitnessedDifference/ChshRepairFloor.lean
+  - fm/lean/Aleph/WitnessedDifference/ClassicalComponentGluing.lean
+  - fm/lean/Aleph/WitnessedDifference/ClassicalCorner.lean
+  - fm/lean/Aleph/WitnessedDifference/ClassicalPackage.lean
+  - fm/lean/Aleph/WitnessedDifference/ClassicalZeroClassRetract.lean
+  - fm/lean/Aleph/WitnessedDifference/CliqueSplit.lean
+  - fm/lean/Aleph/WitnessedDifference/CochainTransport.lean
+  - fm/lean/Aleph/WitnessedDifference/CodeUniverse.lean
+  - fm/lean/Aleph/WitnessedDifference/CoherentPresentation2Groupoid.lean
+  - fm/lean/Aleph/WitnessedDifference/CommonActionBellman.lean
+  - fm/lean/Aleph/WitnessedDifference/ComparisonPropagation.lean
+  - fm/lean/Aleph/WitnessedDifference/CompletionRelativeObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/ComplexGrowth.lean
+  - fm/lean/Aleph/WitnessedDifference/ComponentCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/ComponentHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/ComponentRepair.lean
+  - fm/lean/Aleph/WitnessedDifference/ComponentReports.lean
+  - fm/lean/Aleph/WitnessedDifference/Composition.lean
+  - fm/lean/Aleph/WitnessedDifference/ConditionalCoordinateLift.lean
+  - fm/lean/Aleph/WitnessedDifference/ConeDilation.lean
+  - fm/lean/Aleph/WitnessedDifference/ConeIntervalCalibration.lean
+  - fm/lean/Aleph/WitnessedDifference/ConstructorFibreTwoness.lean
+  - fm/lean/Aleph/WitnessedDifference/ContextReflection.lean
+  - fm/lean/Aleph/WitnessedDifference/ContextualFractionCertificates.lean
+  - fm/lean/Aleph/WitnessedDifference/CornerHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/CountingFailure.lean
+  - fm/lean/Aleph/WitnessedDifference/CurvatureRefinement.lean
+  - fm/lean/Aleph/WitnessedDifference/CycleL1Minimum.lean
+  - fm/lean/Aleph/WitnessedDifference/CycleRepairOverlap.lean
+  - fm/lean/Aleph/WitnessedDifference/CycleRepairWeightBlocks.lean
+  - fm/lean/Aleph/WitnessedDifference/CyclicFisher.lean
+  - fm/lean/Aleph/WitnessedDifference/DaggerObserverPairing.lean
+  - fm/lean/Aleph/WitnessedDifference/DeBruijnWindows.lean
+  - fm/lean/Aleph/WitnessedDifference/DecoderMinimax.lean
+  - fm/lean/Aleph/WitnessedDifference/Descent.lean
+  - fm/lean/Aleph/WitnessedDifference/DetectorCarrierCollapse.lean
+  - fm/lean/Aleph/WitnessedDifference/DiagonalFlip.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteFisher.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteGaussBonnet.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteHodgeSplit.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteNoetherLadder.lean
+  - fm/lean/Aleph/WitnessedDifference/DiscreteSchrodingerRefinement.lean
+  - fm/lean/Aleph/WitnessedDifference/DisjointAdditiveGauge.lean
+  - fm/lean/Aleph/WitnessedDifference/DisjointMatrix.lean
+  - fm/lean/Aleph/WitnessedDifference/DistinctImageCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/DropOneImports.lean
+  - fm/lean/Aleph/WitnessedDifference/DyadicCircleCharacters.lean
+  - fm/lean/Aleph/WitnessedDifference/DyadicCompactOpen.lean
+  - fm/lean/Aleph/WitnessedDifference/EditableChordSquare.lean
+  - fm/lean/Aleph/WitnessedDifference/ExactProgressQuotient.lean
+  - fm/lean/Aleph/WitnessedDifference/ExchangeLinearForest.lean
+  - fm/lean/Aleph/WitnessedDifference/ExchangePortObservation.lean
+  - fm/lean/Aleph/WitnessedDifference/ExchangeSignCharacter.lean
+  - fm/lean/Aleph/WitnessedDifference/ExecutableReasoning.lean
+  - fm/lean/Aleph/WitnessedDifference/ExternalWitness.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/DyadicSchedules.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/FundamentalCalculus.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/IntervalDomain.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/MinimumPolynomial.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/RealHostReductions.lean
+  - fm/lean/Aleph/WitnessedDifference/F2/ScoreBounds.lean
+  - fm/lean/Aleph/WitnessedDifference/F2WitnessTrichotomy.lean
+  - fm/lean/Aleph/WitnessedDifference/FaithfulRepresentation.lean
+  - fm/lean/Aleph/WitnessedDifference/FamilyEmbedding.lean
+  - fm/lean/Aleph/WitnessedDifference/FamilyRelations.lean
+  - fm/lean/Aleph/WitnessedDifference/FiberMinimaxAcceptor.lean
+  - fm/lean/Aleph/WitnessedDifference/FibreRadius.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteCommutatorTrace.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteConstraintRepresentation.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteGravityObstructions.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteHermitianization.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteHostPrinciples.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteProcessComposition.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteRouting.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteStateEffectReadout.lean
+  - fm/lean/Aleph/WitnessedDifference/FiniteWindowObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/FootprintCommutation.lean
+  - fm/lean/Aleph/WitnessedDifference/ForcedSignSlackness.lean
+  - fm/lean/Aleph/WitnessedDifference/ForestCutPotential.lean
+  - fm/lean/Aleph/WitnessedDifference/FormerClosure.lean
+  - fm/lean/Aleph/WitnessedDifference/FormerTwonessBoundary.lean
+  - fm/lean/Aleph/WitnessedDifference/ForwardDifferenceCertificates.lean
+  - fm/lean/Aleph/WitnessedDifference/FourIntervalGluing.lean
+  - fm/lean/Aleph/WitnessedDifference/FourReturnRepair.lean
+  - fm/lean/Aleph/WitnessedDifference/FunctionalClassification.lean
+  - fm/lean/Aleph/WitnessedDifference/GammaReconciliation.lean
+  - fm/lean/Aleph/WitnessedDifference/GaussianQuadraticSelector.lean
+  - fm/lean/Aleph/WitnessedDifference/GaussianReadout.lean
+  - fm/lean/Aleph/WitnessedDifference/GaussianWeightWidth.lean
+  - fm/lean/Aleph/WitnessedDifference/GenesisIncidence.lean
+  - fm/lean/Aleph/WitnessedDifference/GraphTallyCohomology.lean
+  - fm/lean/Aleph/WitnessedDifference/GroupoidCoordinates.lean
+  - fm/lean/Aleph/WitnessedDifference/GuardedChainTransport.lean
+  - fm/lean/Aleph/WitnessedDifference/GuardedHistoryCoherence.lean
+  - fm/lean/Aleph/WitnessedDifference/GuardedScheduleTopology.lean
+  - fm/lean/Aleph/WitnessedDifference/H3AccountThird.lean
+  - fm/lean/Aleph/WitnessedDifference/H3AccountTwentyfifth.lean
+  - fm/lean/Aleph/WitnessedDifference/H3DischargeThird.lean
+  - fm/lean/Aleph/WitnessedDifference/HiddenChordSquare.lean
+  - fm/lean/Aleph/WitnessedDifference/HigherSimplicialCohomology.lean
+  - fm/lean/Aleph/WitnessedDifference/HilbertLiftCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/History.lean
+  - fm/lean/Aleph/WitnessedDifference/HollowSphereDualities.lean
+  - fm/lean/Aleph/WitnessedDifference/HornAbovePointConverse.lean
+  - fm/lean/Aleph/WitnessedDifference/IdentificationObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/IncrementalF2Repair.lean
+  - fm/lean/Aleph/WitnessedDifference/InnerBookkeeping.lean
+  - fm/lean/Aleph/WitnessedDifference/InnerSeparability.lean
+  - fm/lean/Aleph/WitnessedDifference/InnerSeparabilityCountermodel.lean
+  - fm/lean/Aleph/WitnessedDifference/InstrumentAdapter.lean
+  - fm/lean/Aleph/WitnessedDifference/InstrumentRepeatability.lean
+  - fm/lean/Aleph/WitnessedDifference/Interference.lean
+  - fm/lean/Aleph/WitnessedDifference/IntervalCandidateSearch.lean
+  - fm/lean/Aleph/WitnessedDifference/InvolutionCancellation.lean
+  - fm/lean/Aleph/WitnessedDifference/JointLorentzianCausalSpinor.lean
+  - fm/lean/Aleph/WitnessedDifference/KernelJoin.lean
+  - fm/lean/Aleph/WitnessedDifference/LeibnizianGraph.lean
+  - fm/lean/Aleph/WitnessedDifference/LggrIKernelComposition.lean
+  - fm/lean/Aleph/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean
+  - fm/lean/Aleph/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean
+  - fm/lean/Aleph/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/LocalCalculus.lean
+  - fm/lean/Aleph/WitnessedDifference/LocalObservationCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/LocalTomographyTensor.lean
+  - fm/lean/Aleph/WitnessedDifference/LocatedCellPrices.lean
+  - fm/lean/Aleph/WitnessedDifference/LorentzSprinklingObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/MarkedGraphBounds.lean
+  - fm/lean/Aleph/WitnessedDifference/MeronThermoLimitConstants.lean
+  - fm/lean/Aleph/WitnessedDifference/MetricInducedReggeHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/MinkowskiRepair.lean
+  - fm/lean/Aleph/WitnessedDifference/MonoidalAssociatorObstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/MorphismClasses.lean
+  - fm/lean/Aleph/WitnessedDifference/MultiplicityNormalization.lean
+  - fm/lean/Aleph/WitnessedDifference/MyrheimMeyer.lean
+  - fm/lean/Aleph/WitnessedDifference/NativeFutureCompression.lean
+  - fm/lean/Aleph/WitnessedDifference/NaturalSectionHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/NoCloningStorage.lean
+  - fm/lean/Aleph/WitnessedDifference/NoisyTriangleMarginals.lean
+  - fm/lean/Aleph/WitnessedDifference/NonabelianCurvatureShadow.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverCensus.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverCoverage.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverDescent.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverIdentity.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverRedundancy.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverResolution.lean
+  - fm/lean/Aleph/WitnessedDifference/ObserverVisibility.lean
+  - fm/lean/Aleph/WitnessedDifference/Obstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/OperationalInnerSplitting.lean
+  - fm/lean/Aleph/WitnessedDifference/OrbitCalibration.lean
+  - fm/lean/Aleph/WitnessedDifference/OrbitEditClock.lean
+  - fm/lean/Aleph/WitnessedDifference/OrderedPairReadout.lean
+  - fm/lean/Aleph/WitnessedDifference/PairedCycleRepair.lean
+  - fm/lean/Aleph/WitnessedDifference/PairedPartnerReturn.lean
+  - fm/lean/Aleph/WitnessedDifference/PathAction.lean
+  - fm/lean/Aleph/WitnessedDifference/PathDependentCost.lean
+  - fm/lean/Aleph/WitnessedDifference/PathSum.lean
+  - fm/lean/Aleph/WitnessedDifference/PathSumExtensions.lean
+  - fm/lean/Aleph/WitnessedDifference/PhaseMultiplicity.lean
+  - fm/lean/Aleph/WitnessedDifference/PointedRelation.lean
+  - fm/lean/Aleph/WitnessedDifference/PointingExtraction.lean
+  - fm/lean/Aleph/WitnessedDifference/PointingFloor.lean
+  - fm/lean/Aleph/WitnessedDifference/PowerChartSelector.lean
+  - fm/lean/Aleph/WitnessedDifference/PrefixEndpointAdmissibility.lean
+  - fm/lean/Aleph/WitnessedDifference/PrefixThreads.lean
+  - fm/lean/Aleph/WitnessedDifference/PresentationCompletion.lean
+  - fm/lean/Aleph/WitnessedDifference/PresentationDuality.lean
+  - fm/lean/Aleph/WitnessedDifference/PresentationIdentity.lean
+  - fm/lean/Aleph/WitnessedDifference/PricedHiddenChordSquare.lean
+  - fm/lean/Aleph/WitnessedDifference/Probability.lean
+  - fm/lean/Aleph/WitnessedDifference/ProbeAcquisition.lean
+  - fm/lean/Aleph/WitnessedDifference/ProductOfExperts.lean
+  - fm/lean/Aleph/WitnessedDifference/ProjectiveFrameRigidity.lean
+  - fm/lean/Aleph/WitnessedDifference/ProtectedCharacterQuotient.lean
+  - fm/lean/Aleph/WitnessedDifference/QuadraticPathHolonomy.lean
+  - fm/lean/Aleph/WitnessedDifference/QuadraticPathSum.lean
+  - fm/lean/Aleph/WitnessedDifference/QuantumImports.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalBoostGroup.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalFormTransport.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalLorentzBoost.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalPhaseBoundary.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalRepairMinima.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalUnitaryReachability.lean
+  - fm/lean/Aleph/WitnessedDifference/RationalWeightBlocks.lean
+  - fm/lean/Aleph/WitnessedDifference/ReadoutPathDescent.lean
+  - fm/lean/Aleph/WitnessedDifference/ReadoutPlurality.lean
+  - fm/lean/Aleph/WitnessedDifference/ReconstructionCertificate.lean
+  - fm/lean/Aleph/WitnessedDifference/ReconstructionClassification.lean
+  - fm/lean/Aleph/WitnessedDifference/RecordDetermination.lean
+  - fm/lean/Aleph/WitnessedDifference/RefinedMarkPairs.lean
+  - fm/lean/Aleph/WitnessedDifference/RefinementFactorization.lean
+  - fm/lean/Aleph/WitnessedDifference/RelabelNoether.lean
+  - fm/lean/Aleph/WitnessedDifference/RelatedFamily2Groupoid.lean
+  - fm/lean/Aleph/WitnessedDifference/RelationLaws.lean
+  - fm/lean/Aleph/WitnessedDifference/RelationalRetention.lean
+  - fm/lean/Aleph/WitnessedDifference/RelativeHolonomyBridge.lean
+  - fm/lean/Aleph/WitnessedDifference/RelativePhasePairing.lean
+  - fm/lean/Aleph/WitnessedDifference/RelativePhaseWitness.lean
+  - fm/lean/Aleph/WitnessedDifference/RepairMassBridge.lean
+  - fm/lean/Aleph/WitnessedDifference/RepairPieces.lean
+  - fm/lean/Aleph/WitnessedDifference/RepresentativeCalibration.lean
+  - fm/lean/Aleph/WitnessedDifference/ResolvedRepairCapacity.lean
+  - fm/lean/Aleph/WitnessedDifference/RetentionChoices.lean
+  - fm/lean/Aleph/WitnessedDifference/ReturnOrbit.lean
+  - fm/lean/Aleph/WitnessedDifference/ReturnPairingBridge.lean
+  - fm/lean/Aleph/WitnessedDifference/ScalarWalkIdentification.lean
+  - fm/lean/Aleph/WitnessedDifference/ScalarWalkStepCohomology.lean
+  - fm/lean/Aleph/WitnessedDifference/SectorCapacity.lean
+  - fm/lean/Aleph/WitnessedDifference/SemiringCoarseGraining.lean
+  - fm/lean/Aleph/WitnessedDifference/SemiringTransport.lean
+  - fm/lean/Aleph/WitnessedDifference/SequentialRetention.lean
+  - fm/lean/Aleph/WitnessedDifference/ShadowPhaseBlindDescent.lean
+  - fm/lean/Aleph/WitnessedDifference/SharedCarrierGluing.lean
+  - fm/lean/Aleph/WitnessedDifference/ShiftMinimumBounds.lean
+  - fm/lean/Aleph/WitnessedDifference/ShiftSumPhiOne.lean
+  - fm/lean/Aleph/WitnessedDifference/SignMatrixClassification.lean
+  - fm/lean/Aleph/WitnessedDifference/SignMatrixMixing.lean
+  - fm/lean/Aleph/WitnessedDifference/SignedBellReconstruction.lean
+  - fm/lean/Aleph/WitnessedDifference/SignedCycleWeightBlocks.lean
+  - fm/lean/Aleph/WitnessedDifference/SignedGraphBalance.lean
+  - fm/lean/Aleph/WitnessedDifference/SimplicialCochainComplexSlice.lean
+  - fm/lean/Aleph/WitnessedDifference/SimulationCycleCollapse.lean
+  - fm/lean/Aleph/WitnessedDifference/SingleCrossing.lean
+  - fm/lean/Aleph/WitnessedDifference/SinkTotalisedDynamics.lean
+  - fm/lean/Aleph/WitnessedDifference/SmithCertificate.lean
+  - fm/lean/Aleph/WitnessedDifference/SparseChainTransportBounds.lean
+  - fm/lean/Aleph/WitnessedDifference/SpinBeforeArea.lean
+  - fm/lean/Aleph/WitnessedDifference/SpinSubsetArea.lean
+  - fm/lean/Aleph/WitnessedDifference/SuccessionNaturals.lean
+  - fm/lean/Aleph/WitnessedDifference/SymmetricRepairMemory.lean
+  - fm/lean/Aleph/WitnessedDifference/Symmetry.lean
+  - fm/lean/Aleph/WitnessedDifference/TallyLadder.lean
+  - fm/lean/Aleph/WitnessedDifference/TallyLadderFourRun.lean
+  - fm/lean/Aleph/WitnessedDifference/ToleranceAdapter.lean
+  - fm/lean/Aleph/WitnessedDifference/ToleranceHolonomyBound.lean
+  - fm/lean/Aleph/WitnessedDifference/ToricCodeSmallSurfaces.lean
+  - fm/lean/Aleph/WitnessedDifference/ToricSyndromeCorrespondence.lean
+  - fm/lean/Aleph/WitnessedDifference/TorsionPairingCertificate.lean
+  - fm/lean/Aleph/WitnessedDifference/TransportIdentifiability.lean
+  - fm/lean/Aleph/WitnessedDifference/TriangleBlindness.lean
+  - fm/lean/Aleph/WitnessedDifference/TriangleNegativeMass.lean
+  - fm/lean/Aleph/WitnessedDifference/TrotterCharPoly.lean
+  - fm/lean/Aleph/WitnessedDifference/TrotterObservableFiltering.lean
+  - fm/lean/Aleph/WitnessedDifference/TseitinParity.lean
+  - fm/lean/Aleph/WitnessedDifference/TsirelsonOperatorSOS.lean
+  - fm/lean/Aleph/WitnessedDifference/TwoMoves.lean
+  - fm/lean/Aleph/WitnessedDifference/TwonessSupply.lean
+  - fm/lean/Aleph/WitnessedDifference/UnitCalibration.lean
+  - fm/lean/Aleph/WitnessedDifference/UniversalImageDescent.lean
+  - fm/lean/Aleph/WitnessedDifference/UniversalRetention.lean
+  - fm/lean/Aleph/WitnessedDifference/UnorderedPointing.lean
+  - fm/lean/Aleph/WitnessedDifference/WCodeSuccession.lean
+  - fm/lean/Aleph/WitnessedDifference/WalkReachableObservations.lean
+  - fm/lean/Aleph/WitnessedDifference/WalkSiteControl.lean
+  - fm/lean/Aleph/WitnessedDifference/WalkTransportCovariance.lean
+  - fm/lean/Aleph/WitnessedDifference/WdpBatch2.lean
+  - fm/lean/Aleph/WitnessedDifference/WdpParser.lean
+  - fm/lean/Aleph/WitnessedDifference/WdpSyntax.lean
+  - fm/lean/Aleph/WitnessedDifference/WeightKeepingNotForced.lean
+  - fm/lean/Aleph/WitnessedDifference/WitnessedIdentityGroupoid.lean
+  - fm/lean/Aleph/WitnessedDifference/WitnessedReasoning.lean
+  - fm/lean/Aleph/WitnessedDifference/WitnessedUnivalencePrice.lean
+  - fm/lean/Aleph/WitnessedDifference/Z2Associator.lean
+  - fm/lean/Aleph/_aleph_tree.json
+  - fm/lean/Aleph/_aleph_tree.yaml
+  - fm/lean/Aleph/build_aleph_tree.py
+  - fm/lean/Aleph/check_import_boundary.py

@@ -701,7 +701,7 @@ end
 # Exterior port order at the terminal collectors
 
 Each named station retains its two original lists of exterior bits
-in local port order. Unnamed stations carry no exterior bits.
+in local port order. Aleph.Unpointed stations carry no exterior bits.
 -/
 
 noncomputable section

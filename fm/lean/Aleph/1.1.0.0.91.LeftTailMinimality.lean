@@ -13,9 +13,9 @@ Declarations keep their statements. Imports of retired modules name the current 
 
 Layer: formal distinction throughout. No operational claim or physical reading is asserted.
 
-Setting. Rung R1 of the Codex spine carries `U0` (`Unnamed.Ends X` on `X : Type`) under
+Setting. Rung R1 of the Codex spine carries `U0` (`Aleph.Unpointed.Ends X` on `X : Type`) under
 `S0_lean_core_host` and `U0_free_single_orbit`. Extending the `DER-804` yardstick
-(`UnnamedStructure.C1`), this module freezes an explicit finite R1 comparison class
+(`Aleph.Yardstick`), this module freezes an explicit finite R1 comparison class
 `C_left_tail` (`LeftTailCandidate`) with syntactic field counts, two-ness rank, extra price
 counts, and semantic interpretation obligations into `U0`, evaluating Candidates 1 through 5:
 
@@ -76,10 +76,10 @@ set_option autoImplicit false
 
 namespace WitnessedDifference.LeftTailMinimality
 
-open Unnamed (Ends U0 boolModel orient)
-open Unnamed.Presentations (free_single_orbit_is_involutive labelAt)
-open Unnamed.Rebuild (oriented_local_iff_decidable_eq per_object_orientation_iff_unique_choice_bool)
-open UnnamedStructure.C1 (localBill)
+open Aleph.Unpointed (Ends U0 boolModel orient)
+open Aleph.Unpointed.Presentations (free_single_orbit_is_involutive labelAt)
+open Aleph.Unpointed.Rebuild (oriented_local_iff_decidable_eq per_object_orientation_iff_unique_choice_bool)
+open Aleph.Yardstick (localBill)
 open Aleph.PointedRelations (PtdRel)
 open WitnessedDifference.ApartnessSchemaPrices (Tri)
 open WitnessedDifference.LocatedCellPrices (UniqueChoiceBool)

@@ -1,6 +1,6 @@
 import ProjectionObstruction.DualWitness.ZeroGap
 import Aleph.«0.4.1.0.0.IntegerCochains»
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 Scaling and ordered integer objective values. A finite dual certificate below supplies attainment and the comparison against every gauge in its domain.

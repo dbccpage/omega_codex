@@ -57,7 +57,7 @@ set_option autoImplicit false
 
 namespace WitnessedDifference.WCodeSuccession
 
-open Unnamed (Ends)
+open Aleph.Unpointed (Ends)
 open WitnessedDifference.CodeUniverse (WTree CodeEquiv U El)
 open WitnessedDifference.SuccessionNaturals
   (Pointed StepInjective OriginFresh Minimal IsSuccession Plus iter stepN)

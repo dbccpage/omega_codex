@@ -1,6 +1,8 @@
 import Aleph.«0.0.1.1.0.BooleanDifference»
 
 /-!
+AuthorityEffect: None.
+
 # Symmetric primitive difference
 
 AuthorityEffect: None.
@@ -16,6 +18,8 @@ register is an added transition specification, not a consequence of S2.
 Note: the previous R0 → R4 upward import of `Aleph.«0.2.1.0.0.Collision»` has
 been removed; `Push` aliases `Aleph.Relation.Push`.
 -/
+set_option autoImplicit false
+
 namespace OmegaCodex.PrimitiveDifference
 
 universe u v
@@ -212,3 +216,34 @@ theorem static_relation_does_not_force_refusal (s : Register) :
 #print axioms static_relation_does_not_force_refusal
 
 end OmegaCodex.PrimitiveDifference
+
+/-! ## Public theorem axiom census -/
+
+#print axioms OmegaCodex.PrimitiveDifference.S2_irrefl
+#print axioms OmegaCodex.PrimitiveDifference.S2_legacy_reading
+#print axioms OmegaCodex.PrimitiveDifference.binary_difference_nonconstant
+#print axioms OmegaCodex.PrimitiveDifference.binary_difference_swap_invariant
+#print axioms OmegaCodex.PrimitiveDifference.counterpart_characterization
+#print axioms OmegaCodex.PrimitiveDifference.counterpart_eq_not
+#print axioms OmegaCodex.PrimitiveDifference.counterpart_equivariant
+#print axioms OmegaCodex.PrimitiveDifference.counterpart_involution
+#print axioms OmegaCodex.PrimitiveDifference.counterpart_ne
+#print axioms OmegaCodex.PrimitiveDifference.counterpart_unique
+#print axioms OmegaCodex.PrimitiveDifference.difference_correct
+#print axioms OmegaCodex.PrimitiveDifference.difference_eq_xor
+#print axioms OmegaCodex.PrimitiveDifference.identified_witness_violates_irrefl
+#print axioms OmegaCodex.PrimitiveDifference.irrefl_iff_soundness
+#print axioms OmegaCodex.PrimitiveDifference.irrefl_witness_ne
+#print axioms OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl
+#print axioms OmegaCodex.PrimitiveDifference.no_invariant_unary_separator
+#print axioms OmegaCodex.PrimitiveDifference.no_swap_fixed_participant
+#print axioms OmegaCodex.PrimitiveDifference.nontrivial_output_action
+#print axioms OmegaCodex.PrimitiveDifference.registered_acceptance_on_identity
+#print axioms OmegaCodex.PrimitiveDifference.registered_refusal_correct
+#print axioms OmegaCodex.PrimitiveDifference.registered_refusal_on_collapse
+#print axioms OmegaCodex.PrimitiveDifference.reject_iff_identifies
+#print axioms OmegaCodex.PrimitiveDifference.reject_invariant_under_input_swap
+#print axioms OmegaCodex.PrimitiveDifference.reject_invariant_under_output_swap
+#print axioms OmegaCodex.PrimitiveDifference.static_relation_does_not_force_refusal
+#print axioms OmegaCodex.PrimitiveDifference.swap_preserves_relation
+#print axioms OmegaCodex.PrimitiveDifference.universal_soundness_iff_entails_irrefl

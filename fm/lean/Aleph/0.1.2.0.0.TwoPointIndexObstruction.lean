@@ -9,12 +9,12 @@ This file starts from the pointed two-end presentation.
 The first file gives the mark frame `<>` as the bytes `[0x3C, 0x3E]`,
 a receipt for those bytes, a two-end floor, and pointed initiality of `d2`.
 
-`OnL2`, `ISP`, and `HilbertSpaceForm` are hosted here only as tagged copies
-of `IndexedHost`, which requires an injective `Nat → X`. The four remaining
-fields (`innerProduct`, `completeness`, `boundedOperator`, `closedSubspace`)
-carry no axioms and play no role in any proof below; the obstruction is purely
-the finite pigeonhole fact `ends_not_nat_indexed`. No analytic claim beyond
-non-existence of an injection `Nat → X` is asserted.
+`OnL2`, `ISP`, and `HilbertSpaceForm` are hosted here only as structures
+that each require an injective `Nat → X`, plus an inner product, completeness,
+a bounded-operator predicate, and a closed-subspace predicate. These fields
+carry no analytic laws. The obstruction uses only the injection requirement.
+A two-end floor has two points,
+so that injection is absent and none of the three hosts is inhabited.
 
 Terms: `markBytes`, `Receipt`, `receive`, `Ends`, `TwoPointCarrier`,
 `floor_has_two_ends`, `unit_no_ends`, `d2`, `Initial`, `receive_exact`,
@@ -22,6 +22,8 @@ Terms: `markBytes`, `Receipt`, `receive`, `Ends`, `TwoPointCarrier`,
 `HilbertSpaceFormHost`, `pregen_carrier`,
 `pregen_blocks_onL2_notISP_hilbertSpaceForm`.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.TwoPointIndexObstruction
 
@@ -103,3 +105,7 @@ theorem pregen_blocks_onL2_notISP_hilbertSpaceForm {X : Type} (e : Ends X) :
 #print axioms pregen_blocks_onL2_notISP_hilbertSpaceForm
 
 end Aleph.TwoPointIndexObstruction
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.TwoPointIndexObstruction.ends_not_nat_indexed

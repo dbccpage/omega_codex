@@ -1,4 +1,4 @@
-import Aleph.«0.9.1.0.1.AuthIncompleteness»
+import Aleph.«0.4.4.0.2.AuthIncompleteness»
 import Aleph.«0.4.4.0.57.GlobalLift»
 import Aleph.«0.4.4.0.84.PDBridge»
 import Computation.AuthorizationBoundary
@@ -19,7 +19,7 @@ The reading address is a filing address. It is not a parent, not a value of S(n)
 
 namespace OmegaCodex.TFQM.AuthorizationComparison
 
-open AuthorizationIncompleteness
+open Aleph.AuthorizationIncompleteness
 open OmegaCodex.Computation
 
 section Reports
@@ -27,17 +27,17 @@ section Reports
 variable {P R : Type} (report : P → R) (valid : P → Bool) (authorize : R → Bool)
 
 theorem same_factorization :
-    AuthorizationIncompleteness.FactorsThrough report valid authorize ↔
+    Aleph.AuthorizationIncompleteness.FactorsThrough report valid authorize ↔
       AuthorizationBoundary.FactorsThrough report valid authorize := Iff.rfl
 
 theorem same_adequacy :
-    AuthorizationIncompleteness.Adequate report valid ↔
+    Aleph.AuthorizationIncompleteness.Adequate report valid ↔
       AuthorizationBoundary.Adequate report valid := Iff.rfl
 
 theorem source_split_blocks_omega_authorizer
     (split : ∃ x y, report x = report y ∧ valid x ≠ valid y) :
     ¬ ∃ d, AuthorizationBoundary.FactorsThrough report valid d :=
-  AuthorizationIncompleteness.split_fiber_blocks_total_authorization report valid split
+  Aleph.AuthorizationIncompleteness.split_fiber_blocks_total_authorization report valid split
 
 end Reports
 
@@ -46,10 +46,11 @@ section Quotients
 variable {X D : Type}
 
 def toKernel (p : ProjectionFiber.Core.PrimitiveDifference X D) : ZeroEquivalence.Kernel X D :=
-  ⟨p.δ, p.Zero, p.zero_refl, p.zero_symm, p.zero_trans⟩
+  ⟨p.δ, p.Zero, fun x => p.zero_refl x,
+    fun {x y} => p.zero_symm x y, fun {x y z} => p.zero_trans x y z⟩
 
 def toPrimitive (k : ZeroEquivalence.Kernel X D) : ProjectionFiber.Core.PrimitiveDifference X D :=
-  ⟨k.δ, k.Zero, k.zero_refl, k.zero_symm, k.zero_trans⟩
+  ⟨k.delta, k.Zero, fun x => k.zero_refl x, @k.zero_symm, @k.zero_trans⟩
 
 theorem primitive_round_trip (p : ProjectionFiber.Core.PrimitiveDifference X D) :
     toPrimitive (toKernel p) = p := rfl

@@ -1,5 +1,5 @@
-import Aleph.«0.0.0.0.0.Mark»
 import Aleph.«0.1.1.0.1.PairQuotient»
+import Aleph.«0.0.0.0.1.Mark»
 
 /-!
 # Ratio rung
@@ -12,6 +12,10 @@ matching test and shows that the refused halving is available there; it records
 the modulus as the residual that a refused exact division keeps; and it notes
 that the empty carrier raises no ratio question.
 
+Multiplication descends to the signed quotient. It is associative and
+commutative, preserves integer multiplication, and cancels by any nonzero
+factor.
+
 AuthorityEffect: None.
 
 Terms: arithmetic and decidable equality come from the host `Int` and `Nat`
@@ -23,6 +27,8 @@ Restates AnomalonCosmos/TheAleph/aleph.lean lines 633-685, the ratio and
 residual material of that section; the fold and coordinate material of those
 lines belongs to a later rung and is left out here.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Arithmetic.Ratio
 
@@ -132,8 +138,151 @@ theorem pos_same_iff_pairRel (p q : Ratio) (hp : 0 < p.num) (hq : 0 < q.num) :
 
 /-- On the term `den_pos`, a denominator is never zero. -/
 theorem den_ne_zero (p : Ratio) : p.den ≠ 0 := by
-  have h := p.den_pos
-  omega
+  exact Nat.ne_of_gt p.den_pos
+
+private theorem den_cast_ne_zero (p : Ratio) : (p.den : Int) ≠ 0 :=
+  fun h => den_ne_zero p (Int.ofNat_inj.mp h)
+
+/-- Cross multiplication is transitive because the common denominator is nonzero. -/
+theorem same_trans {p q r : Ratio} (hpq : same p q) (hqr : same q r) : same p r := by
+  unfold same at *
+  apply Int.eq_of_mul_eq_mul_right (den_cast_ne_zero q)
+  calc
+    (p.num * (r.den : Int)) * (q.den : Int) =
+        (p.num * (q.den : Int)) * (r.den : Int) := by
+      rw [Int.mul_assoc, Int.mul_comm (r.den : Int), ← Int.mul_assoc]
+    _ = (q.num * (p.den : Int)) * (r.den : Int) := congrArg (· * (r.den : Int)) hpq
+    _ = (q.num * (r.den : Int)) * (p.den : Int) := by
+      rw [Int.mul_assoc, Int.mul_comm (p.den : Int), ← Int.mul_assoc]
+    _ = (r.num * (q.den : Int)) * (p.den : Int) := congrArg (· * (p.den : Int)) hqr
+    _ = (r.num * (p.den : Int)) * (q.den : Int) := by
+      rw [Int.mul_assoc, Int.mul_comm (q.den : Int), ← Int.mul_assoc]
+
+def ratioSetoid : Setoid Ratio :=
+  ⟨same, ⟨same_refl, same_symm, same_trans⟩⟩
+
+/-- Signed ratios, with equal cross products identified. -/
+abbrev Rational := Quotient ratioSetoid
+
+def ofRatio (p : Ratio) : Rational := Quotient.mk ratioSetoid p
+
+theorem ofRatio_eq_iff (p q : Ratio) : ofRatio p = ofRatio q ↔ same p q :=
+  ⟨Quotient.exact, fun h => Quotient.sound (s := ratioSetoid) h⟩
+
+def embedRatioInt (z : Int) : Rational := ofRatio (ofInt z)
+
+theorem embedRatioInt_injective : Function.Injective embedRatioInt := by
+  intro x y eq
+  have cross := Quotient.exact (s := ratioSetoid) eq
+  change x * 1 = y * 1 at cross
+  simpa only [Int.mul_one] using cross
+
+/-- Multiply numerators and positive denominators separately. -/
+def Ratio.mul (p q : Ratio) : Ratio :=
+  ⟨p.num * q.num, p.den * q.den, Nat.mul_pos p.den_pos q.den_pos⟩
+
+theorem mul_respects {p p' q q' : Ratio} (hp : same p p') (hq : same q q') :
+    same (p.mul q) (p'.mul q') := by
+  unfold same at hp hq
+  simp only [same, Ratio.mul, Int.natCast_mul]
+  calc
+    p.num * q.num * ((p'.den : Int) * (q'.den : Int)) =
+        (p.num * (p'.den : Int)) * (q.num * (q'.den : Int)) := by ac_rfl
+    _ = (p'.num * (p.den : Int)) * (q'.num * (q.den : Int)) := by rw [hp, hq]
+    _ = p'.num * q'.num * ((p.den : Int) * (q.den : Int)) := by ac_rfl
+
+def mulRat (x y : Rational) : Rational :=
+  Quotient.liftOn₂ x y (fun p q => ofRatio (p.mul q))
+    (fun _ _ _ _ hp hq => Quotient.sound (s := ratioSetoid) (mul_respects hp hq))
+
+theorem mulRat_assoc (x y z : Rational) : mulRat (mulRat x y) z = mulRat x (mulRat y z) := by
+  refine Quotient.inductionOn₃ x y z ?_
+  intro p q r
+  apply Quotient.sound (s := ratioSetoid)
+  change same ((p.mul q).mul r) (p.mul (q.mul r))
+  simp only [same, Ratio.mul, Int.natCast_mul, Int.mul_assoc]
+
+theorem mulRat_comm (x y : Rational) : mulRat x y = mulRat y x := by
+  refine Quotient.inductionOn₂ x y ?_
+  intro p q
+  apply Quotient.sound (s := ratioSetoid)
+  change same (p.mul q) (q.mul p)
+  simp only [same, Ratio.mul, Int.natCast_mul]
+  ac_rfl
+
+theorem mulRat_one (x : Rational) : mulRat x (embedRatioInt 1) = x := by
+  refine Quotient.inductionOn x ?_
+  intro p
+  apply Quotient.sound (s := ratioSetoid)
+  change same (p.mul (ofInt 1)) p
+  simp only [same, Ratio.mul, ofInt, Nat.mul_one, Int.mul_one]
+
+theorem embedRatioInt_mul (x y : Int) :
+    embedRatioInt (x * y) = mulRat (embedRatioInt x) (embedRatioInt y) := rfl
+
+theorem mulRat_cancel {z : Rational} (nonzero : z ≠ embedRatioInt 0) :
+    Function.Injective (mulRat z) := by
+  revert nonzero
+  refine Quotient.inductionOn z ?_
+  intro r nonzero x y
+  refine Quotient.inductionOn₂ x y ?_
+  intro p q eq
+  have num_ne_zero : r.num ≠ 0 := by
+    intro num_eq_zero
+    apply nonzero
+    apply Quotient.sound (s := ratioSetoid)
+    change same r (ofInt 0)
+    simp only [same, ofInt, num_eq_zero, Int.zero_mul]
+  have cross : same (r.mul p) (r.mul q) := Quotient.exact (s := ratioSetoid) eq
+  simp only [same, Ratio.mul, Int.natCast_mul] at cross
+  apply Quotient.sound (s := ratioSetoid)
+  change p.num * (q.den : Int) = q.num * (p.den : Int)
+  apply Int.eq_of_mul_eq_mul_left (Int.mul_ne_zero num_ne_zero (den_cast_ne_zero r))
+  calc
+    (r.num * (r.den : Int)) * (p.num * (q.den : Int)) = _ := by
+      calc
+        _ = r.num * p.num * ((r.den : Int) * (q.den : Int)) := by ac_rfl
+        _ = r.num * q.num * ((r.den : Int) * (p.den : Int)) := cross
+        _ = _ := by ac_rfl
+
+theorem scaleInt_respects (z : Int) {p q : Ratio} (h : same p q) :
+    same (scaleInt z p) (scaleInt z q) := by
+  change (z * p.num) * (q.den : Int) = (z * q.num) * (p.den : Int)
+  rw [Int.mul_assoc, Int.mul_assoc]
+  exact congrArg (z * ·) h
+
+def scaleRat (z : Int) : Rational → Rational :=
+  Quotient.lift (fun p => ofRatio (scaleInt z p))
+    (fun _ _ h => Quotient.sound (s := ratioSetoid) (scaleInt_respects z h))
+
+theorem scaleRat_cancel {z : Int} (nonzero : z ≠ 0) :
+    Function.Injective (scaleRat z) := by
+  intro x y
+  refine Quotient.inductionOn₂ x y ?_
+  intro p q h
+  have cross : same (scaleInt z p) (scaleInt z q) := Quotient.exact (s := ratioSetoid) h
+  change (z * p.num) * (q.den : Int) = (z * q.num) * (p.den : Int) at cross
+  rw [Int.mul_assoc, Int.mul_assoc] at cross
+  exact Quotient.sound (s := ratioSetoid) (Int.eq_of_mul_eq_mul_left nonzero cross)
+
+theorem scaleRat_zero_not_injective : ¬ Function.Injective (scaleRat 0) := by
+  intro injective
+  exact Int.zero_ne_one (embedRatioInt_injective (injective
+    (show scaleRat 0 (embedRatioInt 0) = scaleRat 0 (embedRatioInt 1) from rfl)))
+
+/-- A positive natural ratio embeds into the signed ratio space. -/
+def Ratio.ofPositivePair (p q : Aleph.Arithmetic.PairQuotient.PosNat) : Ratio :=
+  ⟨(p.val : Int), q.val, q.property⟩
+
+theorem positive_pair_same_iff (p q r s : Aleph.Arithmetic.PairQuotient.PosNat) :
+    same (Ratio.ofPositivePair p q) (Ratio.ofPositivePair r s) ↔
+      Aleph.Arithmetic.PairQuotient.pairRel Aleph.Arithmetic.PairQuotient.posNatMulCCM
+        (p, q) (r, s) := by
+  change (p.val : Int) * (s.val : Int) = (r.val : Int) * (q.val : Int) ↔
+    Aleph.Arithmetic.PairQuotient.posNatMulCCM.op p s =
+      Aleph.Arithmetic.PairQuotient.posNatMulCCM.op q r
+  rw [← Int.natCast_mul, ← Int.natCast_mul, Int.ofNat_inj, Nat.mul_comm r.val q.val]
+  exact ⟨fun h => Subtype.ext h, fun h => congrArg Subtype.val h⟩
 
 /-- The halving refused on `Int` is available here: twice one half matches one. -/
 theorem division_obstruction_removed : same (scaleInt 2 half) (ofInt 1) := by
@@ -194,3 +343,34 @@ theorem empty_carrier_no_ratio_pair
 #print axioms empty_carrier_no_ratio_pair
 
 end Aleph.Arithmetic.Ratio
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Arithmetic.Ratio.den_ne_zero
+#print axioms Aleph.Arithmetic.Ratio.division_obstruction
+#print axioms Aleph.Arithmetic.Ratio.division_obstruction_removed
+#print axioms Aleph.Arithmetic.Ratio.embedRatioInt_injective
+#print axioms Aleph.Arithmetic.Ratio.embedRatioInt_mul
+#print axioms Aleph.Arithmetic.Ratio.empty_carrier_no_ratio_pair
+#print axioms Aleph.Arithmetic.Ratio.exact_iff_no_residual
+#print axioms Aleph.Arithmetic.Ratio.exact_of_no_residual
+#print axioms Aleph.Arithmetic.Ratio.mul_respects
+#print axioms Aleph.Arithmetic.Ratio.mulRat_assoc
+#print axioms Aleph.Arithmetic.Ratio.mulRat_cancel
+#print axioms Aleph.Arithmetic.Ratio.mulRat_comm
+#print axioms Aleph.Arithmetic.Ratio.mulRat_one
+#print axioms Aleph.Arithmetic.Ratio.nat_div_loses_information
+#print axioms Aleph.Arithmetic.Ratio.no_residual_of_exact
+#print axioms Aleph.Arithmetic.Ratio.ofRatio_eq_iff
+#print axioms Aleph.Arithmetic.Ratio.positive_pair_same_iff
+#print axioms Aleph.Arithmetic.Ratio.residual_bounded
+#print axioms Aleph.Arithmetic.Ratio.residual_retained
+#print axioms Aleph.Arithmetic.Ratio.same_def
+#print axioms Aleph.Arithmetic.Ratio.same_refl
+#print axioms Aleph.Arithmetic.Ratio.same_symm
+#print axioms Aleph.Arithmetic.Ratio.same_trans
+#print axioms Aleph.Arithmetic.Ratio.scaleInt_respects
+#print axioms Aleph.Arithmetic.Ratio.scaleRat_cancel
+#print axioms Aleph.Arithmetic.Ratio.scaleRat_zero_not_injective
+#print axioms Aleph.Arithmetic.Ratio.seven_by_two_keeps_residual
+#print axioms Aleph.Arithmetic.Ratio.seven_by_two_rebuilt

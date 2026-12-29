@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.2.Reports»
+import Aleph.«0.0.0.0.3.MarkReports»
 import Aleph.«0.0.0.0.0.MinusOne»
 
 /-!
@@ -32,11 +32,10 @@ Its proof applies `Aleph.EmptyCarrier.no_report_in_empty_expr`
 to the decoder `Factors` would require. The refusal is the missing
 function `Unit → Empty`, not a recovery equation at a source element.
 
-The reading address `0.0.0.0.3` is not a parent, not a value of S(n), and not
-a dimension.
-
 Terms: `pi` and `need` are supplied.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Obstruction
 
@@ -46,23 +45,23 @@ open Aleph.Report
 
 /-- Equal report and unequal demand at a supplied pair. -/
 abbrev O {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) (a b : X) : Prop :=
-  pi a = pi b ∧ need a ≠ need b
+  MinusOne.KernelO pi need a b
 
-def CriterionO {X : Type u} {R : Type v} {A : Type w} {Q : Type x}
+/-- A pair agrees under the supplied report relation and fails the supplied need relation. -/
+abbrev RelWitness {X : Type u} {R : Type v} {Q : Type w}
+    (rr : Relation.On R) (rq : Relation.On Q) (pi : Report X R) (need : Demand X Q) :
+    Relation.On X := fun a b => rr (pi a) (pi b) ∧ ¬ rq (need a) (need b)
+
+abbrev CriterionO {X : Type u} {R : Type v} {A : Type w} {Q : Type x}
     (compare : X → X → R) (judge : A → R → Prop) (criterion : A)
     (need : Demand X Q) (a b : X) : Prop :=
-  Relation.SameAt compare judge criterion a b ∧ need a ≠ need b
+  RelWitness (Relation.SameAt compare judge criterion) Eq id need a b
 
 theorem O_iff_equality_criterion {X : Type u} {R : Type v} {Q : Type w}
     (pi : Report X R) (need : Demand X Q) (a b : X) :
     O pi need a b ↔ CriterionO (fun x y => (pi x, pi y))
       (fun (_ : Unit) (pair : R × R) => pair.1 = pair.2) () need a b := by
-  simp [O, CriterionO, Relation.SameAt]
-
-/-- A pair agrees under the supplied report relation and fails the supplied need relation. -/
-def RelWitness {X : Type u} {R : Type v} {Q : Type w}
-    (rr : Relation.On R) (rq : Relation.On Q) (pi : Report X R) (need : Demand X Q) :
-    Relation.On X := fun a b => rr (pi a) (pi b) ∧ ¬ rq (need a) (need b)
+  rfl
 
 section RelWitnessLaws
 
@@ -88,6 +87,20 @@ theorem relWitness_blocks_decoder {a b : X} (h : RelWitness rr rq pi need a b)
 theorem relWitness_eq_iff {a b : X} : RelWitness Eq Eq pi need a b ↔ O pi need a b := Iff.rfl
 
 end RelWitnessLaws
+
+/-- Re-reading a report preserves a witness when the report relation is preserved. -/
+theorem relWitness_postprocess {X : Type u} {R : Type v} {Q : Type w} {S : Type x}
+    {rr : Relation.On R} {rs : Relation.On S} {rq : Relation.On Q}
+    {pi : Report X R} {need : Demand X Q} {a b : X} (encode : R → S)
+    (preserves : ∀ r s, rr r s → rs (encode r) (encode s))
+    (h : RelWitness rr rq pi need a b) : RelWitness rs rq (encode ∘ pi) need a b :=
+  ⟨preserves _ _ h.1, h.2⟩
+
+theorem O_postprocess {X : Type u} {R : Type v} {Q : Type w} {S : Type x}
+    {pi : Report X R} {need : Demand X Q} {a b : X} (encode : R → S)
+    (h : O pi need a b) : O (encode ∘ pi) need a b :=
+  relWitness_postprocess (rr := Eq) (rs := Eq) (rq := Eq) encode
+    (fun _ _ eq => congrArg encode eq) h
 
 /-- Some decoder recovers the demand from the report at every source element. -/
 abbrev Factors {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) : Prop :=
@@ -146,36 +159,41 @@ theorem realized_fiber_decode_iff {X : Type u} {R : Type v} {Q : Type w}
       _ = need b := hd b
   · exact demand_descends_to_realized_fibers pi need
 
-/-- Constructive bridge from `¬ O` to fiber-constancy requires `DecidableEq Q`. -/
-theorem fiber_constant_of_no_O_decidable {X : Type u} {R : Type v} {Q : Type w}
-    [DecidableEq Q] (pi : Report X R) (need : Demand X Q)
-    (hno : ∀ a b, ¬ O pi need a b) : ∀ a b, pi a = pi b → need a = need b := by
-  intro a b hab
-  by_cases hq : need a = need b
-  · exact hq
-  · exact False.elim (hno a b ⟨hab, hq⟩)
-
-/-- Extension from fiber-constancy to `Factors` when `pi` has a supplied section `R → X`. -/
-theorem factors_of_fiber_constant_of_section {X : Type u} {R : Type v} {Q : Type w}
-    (pi : Report X R) (need : Demand X Q)
-    (sec : R → X) (hsec : ∀ r, pi (sec r) = r)
-    (hconst : ∀ a b, pi a = pi b → need a = need b) :
+/-- A decoder on realized fibers extends to all reports when supplied
+with a lift from every report to a fiber lying over it. -/
+theorem factors_of_fiber_decoder {X : Type u} {R : Type v} {Q : Type w}
+    {pi : Report X R} {need : Demand X Q}
+    (decode : RealizedReportFiber pi → Q)
+    (agrees : ∀ a, decode (Quotient.mk (ReportKernel pi) a) = need a)
+    (lift : R → RealizedReportFiber pi)
+    (on_image : ∀ a, lift (pi a) = Quotient.mk (ReportKernel pi) a) :
     Factors pi need :=
-  ⟨fun r => need (sec r), fun a => hconst (sec (pi a)) a (hsec (pi a))⟩
+  ⟨fun r => decode (lift r), fun a => (congrArg decode (on_image a)).trans (agrees a)⟩
 
-/-- Extension from fiber-constancy to `Factors` given a default answer `q0 : Q`
-and a constructive preimage selector on the realized image of `pi`. -/
-theorem factors_of_fiber_constant_of_decidable_image {X : Type u} {R : Type v} {Q : Type w}
-    (pi : Report X R) (need : Demand X Q) (q0 : Q)
-    (choose : (r : R) → Option { x : X // pi x = r })
-    (hcomplete : ∀ a, ∃ x, choose (pi a) = some x)
-    (hconst : ∀ a b, pi a = pi b → need a = need b) :
-    Factors pi need := by
-  refine ⟨fun r => match choose r with | some x => need x.val | none => q0, fun a => ?_⟩
-  obtain ⟨x, hx⟩ := hcomplete a
+/-- Split surjectivity supplies a total decoder from the report-fiber law. -/
+theorem factors_of_fiber_law_with_section {X : Type u} {R : Type v} {Q : Type w}
+    {pi : Report X R} {need : Demand X Q}
+    (sectionMap : R → X) (section_right : ∀ r, pi (sectionMap r) = r)
+    (law : ∀ a b, pi a = pi b → need a = need b) :
+    Factors pi need :=
+  ⟨fun r => need (sectionMap r), fun a => law (sectionMap (pi a)) a (section_right (pi a))⟩
+
+/-- A lookup can select a source on the image and supply an answer only off the image. -/
+theorem factors_of_fiber_law_with_lookup {X : Type u} {R : Type v} {Q : Type w}
+    {pi : Report X R} {need : Demand X Q}
+    (lookup : ∀ r : R, {a : X // pi a = r} ⊕' (∀ a, pi a ≠ r))
+    (fallback : ∀ r : R, (∀ a, pi a ≠ r) → Q)
+    (law : ∀ a b, pi a = pi b → need a = need b) : Factors pi need := by
+  refine ⟨fun r => match lookup r with
+    | .inl source => need source.val
+    | .inr absent => fallback r absent, ?_⟩
+  intro a
   dsimp only
-  rw [hx]
-  exact hconst x.val a x.property
+  split
+  · rename_i source _
+    exact law source.val a source.property
+  · rename_i absent _
+    exact False.elim (absent a rfl)
 
 /-- A witnessed `O` rules out a decoder for that report and demand. -/
 theorem O_blocks_factors {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q)
@@ -294,11 +312,16 @@ theorem empty_source_no_factors :
 
 #print axioms O_iff_equality_criterion
 #print axioms criterionO_blocks_factors
+#print axioms factors_of_fiber_decoder
+#print axioms factors_of_fiber_law_with_section
+#print axioms factors_of_fiber_law_with_lookup
 #print axioms O_blocks_factors
+#print axioms O_postprocess
 #print axioms relWitness_irrefl
 #print axioms relWitness_symm
 #print axioms relWitness_blocks_decoder
 #print axioms relWitness_eq_iff
+#print axioms relWitness_postprocess
 #print axioms O_irrefl
 #print axioms O_symm
 #print axioms subsingleton_source_no_obstruction
@@ -319,7 +342,7 @@ theorem empty_source_no_factors :
 
 
 /-- Bridge: MinusOne's kernel obstruction and the functional obstruction
-are the same predicate (definitionally, across arbitrary universes). -/
+are the same predicate (definitionally). -/
 theorem kernelO_iff_obstructionO {X : Type u} {R : Type v} {Q : Type w}
     (q : X → R) (need : X → Q) (a b : X) :
     Aleph.MinusOne.KernelO q need a b ↔ O q need a b :=
