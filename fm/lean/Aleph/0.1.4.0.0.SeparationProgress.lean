@@ -1,23 +1,26 @@
-import Aleph.«1.2.0.0.47.TorsorAndOperations»
 import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-!
 # Pruned 4-tuple regime, general arity-weight uniqueness, and multi-round closure (Slice 2)
 
+AuthorityEffect: None.
+
 Reconstructs the 4-tuple Regime4 without the uniform-rule store in the core state
-(while retaining a standalone rule-monotonicity bridge), connects context-plugging
+(while retaining a standalone rule-monotonicity bridge; `Regime4` is the rule-free
+specialization of `0.1.3.0.1.DerivationBasic.Regime`), connects context-plugging
 indistinguishability to ZeroEquivalence.Kernel, establishes mention irrelevance and
 instance-permutation invariance, checks general strictly-increasing arity-weight
 uniqueness (OQ-04, with the RT-01 scope witness), and checks the explicit-pair versus
 quotient-refinement multi-round bounds (OQ-05, with the RT-09 re-collapse witness).
+
+Note: `StrictRegimeTransition4` carries `same_data : s.data = r.data`, so
+`Run.round_bound : stages.length ≤ r.data - 1` holds only on fixed-carrier runs.
 -/
 set_option autoImplicit false
 
 namespace OmegaCodex.MinimalSeparation
 
-open OmegaCodex.PrimitiveDifference
 open Aleph.ZeroEquivalence
-open OmegaCodex.TorsorAndOperations
 
 /-! ## Section 1: Pruned 4-tuple Regime4 and bridge to ZeroEquivalence.Kernel -/
 
@@ -1456,3 +1459,71 @@ theorem fresh_stage (r : Regime4)
 #print axioms fresh_stage
 
 end Aleph.SeparationProgress
+
+/-! ## Public theorem axiom census -/
+
+#print axioms OmegaCodex.MinimalSeparation.applyDelta4_freshUnaryDelta4
+#print axioms OmegaCodex.MinimalSeparation.applyDelta4_pair
+#print axioms OmegaCodex.MinimalSeparation.classCount4_le
+#print axioms OmegaCodex.MinimalSeparation.classCount4_mono_of_imp
+#print axioms OmegaCodex.MinimalSeparation.classCount4_pos_of_pos
+#print axioms OmegaCodex.MinimalSeparation.classCount4_strict_mono_of_witness
+#print axioms OmegaCodex.MinimalSeparation.collapsed4Bool_boolEquivOn4
+#print axioms OmegaCodex.MinimalSeparation.collapsed4_equivalence
+#print axioms OmegaCodex.MinimalSeparation.collapsed4_fresh_datum_imp
+#print axioms OmegaCodex.MinimalSeparation.collapsed4_fresh_form_iff
+#print axioms OmegaCodex.MinimalSeparation.collapsed4_iff_all_ctxKernel4_zero
+#print axioms OmegaCodex.MinimalSeparation.collapsed4_iff_collapsed4Bool
+#print axioms OmegaCodex.MinimalSeparation.collapsed4_of_no_insts
+#print axioms OmegaCodex.MinimalSeparation.cost1_insufficient_general
+#print axioms OmegaCodex.MinimalSeparation.ctxKernel4_zeroRel_iff
+#print axioms OmegaCodex.MinimalSeparation.derivable4Bool_beq_eq_false_iff
+#print axioms OmegaCodex.MinimalSeparation.derivable4Bool_beq_eq_true_iff
+#print axioms OmegaCodex.MinimalSeparation.exists_new_rep_of_strictRefinementOn4
+#print axioms OmegaCodex.MinimalSeparation.exists_rep_of_equiv4
+#print axioms OmegaCodex.MinimalSeparation.exists_rep_of_equiv4_aux
+#print axioms OmegaCodex.MinimalSeparation.explicit_pair_round_bound
+#print axioms OmegaCodex.MinimalSeparation.genesis_mark_not_separable4
+#print axioms OmegaCodex.MinimalSeparation.getD_append_last4
+#print axioms OmegaCodex.MinimalSeparation.getD_append_left4
+#print axioms OmegaCodex.MinimalSeparation.hasEarlierEquiv4_eq_false_iff
+#print axioms OmegaCodex.MinimalSeparation.hasEarlierEquiv4_iff
+#print axioms OmegaCodex.MinimalSeparation.isRep4_eq_false_iff
+#print axioms OmegaCodex.MinimalSeparation.isRep4_iff
+#print axioms OmegaCodex.MinimalSeparation.isRep4_imp_of_refines
+#print axioms OmegaCodex.MinimalSeparation.list_all_eq_false_iff4
+#print axioms OmegaCodex.MinimalSeparation.list_all_eq_true_iff4
+#print axioms OmegaCodex.MinimalSeparation.mem_allSlotLists4_iff
+#print axioms OmegaCodex.MinimalSeparation.mem_allSlotOptions4_iff
+#print axioms OmegaCodex.MinimalSeparation.mem_allWfCtxs4_iff
+#print axioms OmegaCodex.MinimalSeparation.mem_foldr_append_iff
+#print axioms OmegaCodex.MinimalSeparation.mem_insertNew4_iff
+#print axioms OmegaCodex.MinimalSeparation.mu2_unique_F_general
+#print axioms OmegaCodex.MinimalSeparation.mu2_unique_general
+#print axioms OmegaCodex.MinimalSeparation.n3_unary_splits_two_pairs
+#print axioms OmegaCodex.MinimalSeparation.no_insts_no_separation4
+#print axioms OmegaCodex.MinimalSeparation.phiLinear4_strict
+#print axioms OmegaCodex.MinimalSeparation.phiMultiHole4_strict
+#print axioms OmegaCodex.MinimalSeparation.phiSingleHole4_strict
+#print axioms OmegaCodex.MinimalSeparation.pow_pos_of_pos4
+#print axioms OmegaCodex.MinimalSeparation.pow_succ_gap4
+#print axioms OmegaCodex.MinimalSeparation.quotient_refinement_bound
+#print axioms OmegaCodex.MinimalSeparation.quotient_refinement_from_one
+#print axioms OmegaCodex.MinimalSeparation.regime4_strict_class_count_growth
+#print axioms OmegaCodex.MinimalSeparation.regimeClassCount4_le
+#print axioms OmegaCodex.MinimalSeparation.regimeClassCount4_pos
+#print axioms OmegaCodex.MinimalSeparation.regimeRefinementRun4_round_bound
+#print axioms OmegaCodex.MinimalSeparation.regimeRefinementRun4_to_quotRefRun
+#print axioms OmegaCodex.MinimalSeparation.rt01_zero_unary_weight_three_item_countermodel
+#print axioms OmegaCodex.MinimalSeparation.rt09_class_count_comparison
+#print axioms OmegaCodex.MinimalSeparation.rt09_fresh_form_strictly_refines_all_pairs
+#print axioms OmegaCodex.MinimalSeparation.rt09_unrequested_pair_recollapse_witness
+#print axioms OmegaCodex.MinimalSeparation.separable4_iff_collapsed4Bool_false
+#print axioms OmegaCodex.MinimalSeparation.separable4_not_collapsed4
+#print axioms OmegaCodex.MinimalSeparation.separable4_perm_invariant
+#print axioms OmegaCodex.MinimalSeparation.separableWithRules_implies_separable4
+#print axioms OmegaCodex.MinimalSeparation.stepFreshUnary4_class_count_growth
+#print axioms OmegaCodex.MinimalSeparation.stepFreshUnary4_strict_transition
+#print axioms OmegaCodex.MinimalSeparation.strictRegimeTransition4_to_strictRefinementOn4
+#print axioms OmegaCodex.MinimalSeparation.strict_gap_for_n_ge_3
+#print axioms OmegaCodex.MinimalSeparation.strict_refinement_classCount4_inc

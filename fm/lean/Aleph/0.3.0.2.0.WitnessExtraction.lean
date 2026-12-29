@@ -1,3 +1,5 @@
+import Aleph.«0.0.0.0.4.FiberObstruction»
+
 /-!
 # Witness extraction
 
@@ -80,5 +82,13 @@ theorem extract_witness_on_wrong {H A : Type} (need : H → A) (W : List H) (σ 
     {x : H} (hx : x ∈ W) (hwrong : answer need W σ x ≠ some (need x)) :
     ∃ h, consult W σ x = some h ∧ Mistake need σ h x :=
   wrong_answer_is_mistake need W σ hx hwrong
+
+/-- `Mistake` is the same pair shape as `Aleph.Obstruction.O` at the sheet's report
+(relocated from `0.2.3.1.10.FiberDescentClassifier` to eliminate upward-rung import). -/
+theorem mistake_iff_O {H A : Type} (need : H → A) (σ : Sheet H) (h x : H) :
+    Mistake need σ h x ↔ Aleph.Obstruction.O σ.report need h x :=
+  Iff.rfl
+
+#print axioms mistake_iff_O
 
 end Aleph.WitnessExtraction

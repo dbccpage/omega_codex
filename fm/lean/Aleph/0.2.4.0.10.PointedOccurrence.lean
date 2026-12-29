@@ -1,26 +1,25 @@
+import Aleph.«0.0.1.0.0.PointedRelations»
 import Aleph.«0.0.2.1.4.OccurrenceSupport»
-import Aleph.«1.2.0.0.18.EdgeWithoutNodes»
-import WitnessedDifference.ExternalWitness
-import Aleph.«1.1.0.0.126.OccurrenceCoverage»
+import Aleph.«0.0.2.5.0.UnnamedStructure»
 
 /-!
-# Aleph.«0.2.4.0.10.PointedOccurrence»
+# Pointed occurrence characterizations and finite controls
 
 AuthorityEffect: None.
 
-Restates `fm/lean/AnomalonCosmos/U0/PointedOccurrence.lean`.
-Each declaration keeps that source statement and that source name.
-Terms are the hypotheses of each declaration.
-This module does not support an inference the source does not prove.
-One example in the source stays one example.
-The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
+Self-contained structural characterizations of `Aleph.Unpointed.Ends`,
+`Aleph.PointedRelations.S2`, and `WitnessedDifference.Beginning.Supported`,
+together with minimal finite countermodels (`Empty` and `Bool × Bool`).
+The three summary wrappers that depended on `1.2.0.0.18`, `1.1.0.0.126`, and
+`WitnessedDifference.ExternalWitness` have been relocated to
+`1.2.0.0.76.PointedOccurrenceCompat`, eliminating all upward-rung imports.
 -/
 
 set_option autoImplicit false
+
 namespace OmegaCodexEschaton.PointedOccurrence
 
 open WitnessedDifference
-open OmegaCodex.IncidenceIdentity (LocallyDistinct)
 
 /-- An involution describes the orbit of a supplied point even on a carrier with many orbits. -/
 def PairOrbit {X : Type} (flip : X → X) : Prop :=
@@ -83,32 +82,10 @@ theorem supported_one_iff {X : Type} (s t : Unit → X) :
   · intro h v
     exact ⟨(), h v⟩
 
-theorem inhabited_edges_need_filling (I : Type) (i : I) :
-    ¬ Nonempty (OmegaCodex.IncidenceIdentity.Pole I → Empty) :=
-  EdgeWithoutNodes.no_empty_filling i
-
-theorem initial_with_no_boolean_licence :
-    Aleph.PointedRelations.Initial Beginning.oneOcc ∧
-      ∀ s : ExternalWitness.Lic Bool, ExternalWitness.Irrefl s → ∀ c x y, ¬ s.L c x y :=
-  ⟨Beginning.oneOcc_initial, ExternalWitness.no_licence_on_bool⟩
-
-theorem triangle_supported_without_coloring :
-    Beginning.Supported (fun i => OccurrenceCoverage.triangleFill (i, false))
-        (fun i => OccurrenceCoverage.triangleFill (i, true)) ∧
-    LocallyDistinct OccurrenceCoverage.triangleFill ∧
-    ¬ ∃ color : Fin 3 → Bool, LocallyDistinct (color ∘ OccurrenceCoverage.triangleFill) := by
-  refine ⟨fun v => ⟨v, Or.inl rfl⟩, OccurrenceCoverage.triangle_distinct,
-    OccurrenceCoverage.triangle_has_no_boolean_coloring⟩
-
-#print axioms PairOrbit
 #print axioms ends_iff
 #print axioms empty_flip
-#print axioms flipFirst
 #print axioms four_two_cycles
 #print axioms swap_invariant_relation
 #print axioms supported_one_iff
-#print axioms inhabited_edges_need_filling
-#print axioms initial_with_no_boolean_licence
-#print axioms triangle_supported_without_coloring
 
 end OmegaCodexEschaton.PointedOccurrence

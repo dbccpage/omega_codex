@@ -18,6 +18,8 @@ Source: §4 of `AnomalonCosmos/TheAleph/aleph.lean` (`aleph:sec_4`).
 
 namespace Aleph
 
+set_option autoImplicit false
+
 section Features
 
 variable {H A : Type}
@@ -82,3 +84,13 @@ end Features
 
 end Aleph
 
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.nil_collision_of_need_ne
+#print axioms Aleph.readout_cons
+#print axioms Aleph.readout_eq_of_agree
+#print axioms Aleph.readout_length
+#print axioms Aleph.readout_mem_eq
+#print axioms Aleph.readout_nil
+#print axioms Aleph.refine_no_new_collision
+#print axioms Aleph.separating_feature_removes

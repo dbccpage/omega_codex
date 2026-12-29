@@ -157,6 +157,43 @@ theorem judgedRecovery_nontrivial_not_exact :
     have bad := h (false, true)
     cases bad
 
+/-- A split monomorphism (`ExactRecovery`) is injective. -/
+theorem exactRecovery_injective {X : Type u} {Y : Type v}
+    {up : X → Y} {down : Y → X} (h : ExactRecovery up down) :
+    Function.Injective up :=
+  fun x y hxy => (h x).symm.trans ((congrArg down hxy).trans (h y))
+
+/-- A retraction (`down` in `ExactRecovery`) is surjective. -/
+theorem exactRecovery_surjective {X : Type u} {Y : Type v}
+    {up : X → Y} {down : Y → X} (h : ExactRecovery up down) :
+    Function.Surjective down :=
+  fun x => ⟨up x, h x⟩
+
+/-- The induced operator `up ∘ down` on `Y` is idempotent. -/
+theorem exactRecovery_idempotent {X : Type u} {Y : Type v}
+    {up : X → Y} {down : Y → X} (h : ExactRecovery up down) (y : Y) :
+    up (down (up (down y))) = up (down y) :=
+  congrArg up (h (down y))
+
+/-- Split monomorphisms (section–retraction pairs) compose. -/
+theorem exactRecovery_comp {X : Type u} {Y : Type v} {Z : Type w}
+    {upXY : X → Y} {downYX : Y → X} {upYZ : Y → Z} {downZY : Z → Y}
+    (hXY : ExactRecovery upXY downYX) (hYZ : ExactRecovery upYZ downZY) :
+    ExactRecovery (fun x => upYZ (upXY x)) (fun z => downYX (downZY z)) := by
+  intro x
+  dsimp only
+  rw [hYZ (upXY x), hXY x]
+
+/-- Exact semiconjugacy (`targetOp ∘ up = up ∘ sourceOp`) together with a
+retraction yields recovered dynamics (contrasts with `exactRecovery_does_not_force_commutation`). -/
+theorem semiconjugacy_implies_recoveredDynamics {X : Type u} {Y : Type v}
+    {up : X → Y} {down : Y → X} {sourceOp : X → X} {targetOp : Y → Y}
+    (exact : ExactRecovery up down)
+    (comm : ∀ a, targetOp (up a) = up (sourceOp a)) :
+    RecoveredDynamics up down sourceOp targetOp := by
+  intro a
+  rw [comm a, exact (sourceOp a)]
+
 #print axioms exactRecovery_implies_judgedRecovery
 #print axioms retainsAt_comp
 #print axioms judgedRecovery_comp
@@ -165,6 +202,11 @@ theorem judgedRecovery_nontrivial_not_exact :
 #print axioms judgedRecovery_nontrivial_not_exact
 #print axioms retainsAt_iff_preserves
 #print axioms exactRecovery_does_not_force_commutation
+#print axioms exactRecovery_injective
+#print axioms exactRecovery_surjective
+#print axioms exactRecovery_idempotent
+#print axioms exactRecovery_comp
+#print axioms semiconjugacy_implies_recoveredDynamics
 
 end Aleph.Relation
 

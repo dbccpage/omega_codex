@@ -1,11 +1,15 @@
+import Aleph.«0.0.0.0.0.MinusOne»
 import Aleph.«0.0.0.0.1.Mark»
 import Aleph.«0.4.4.0.2.AuthIncompleteness»
 import Aleph.«0.0.0.0.2.Relation»
 import Aleph.«0.0.0.0.3.MarkReports»
 import Aleph.«0.0.0.0.4.FiberObstruction»
-import Aleph.«0.0.0.0.7.CriterionRetention»
+import Aleph.«0.0.0.0.6.CriterionRetention»
 import Aleph.«0.0.0.0.5.Refinement»
-import Aleph.«0.0.0.0.6.TeachingInterface»
+import Aleph.«0.0.0.0.5.TeachingInterface»
+import Aleph.«0.0.0.0.7.ClassicalCriterionInfimum»
+import Aleph.«0.0.0.0.8.MagmoidalLawvere»
+import Aleph.«0.0.0.0.9.DiscreteDescent»
 import Aleph.«0.0.1.0.0.PointedRelations»
 import Aleph.«0.0.1.1.0.BooleanDifference»
 import Aleph.«0.0.1.2.0.Apartness»
@@ -39,19 +43,12 @@ import Aleph.«0.1.5.3.0.GaussianIntegers»
 import Aleph.«0.1.5.4.0.GaussianLocalization»
 import Aleph.«0.1.5.4.1.RatioInterpretation»
 import Aleph.«0.1.5.5.0.LiftSchedules»
-import Aleph.«0.1.5.6.0.HeronControls»
-import Aleph.«0.1.5.5.1.StageCapacityControls»
 import Aleph.«0.2.0.0.0.ReportTerms»
-import Aleph.«0.2.0.1.0.EmptyReportBoundary»
-import Aleph.«0.2.0.1.1.RetainBoundary»
-import Aleph.«0.2.0.1.2.StableLabelBoundary»
-import Aleph.«0.2.0.1.3.RenewBoundary»
-import Aleph.«0.2.0.1.4.InitialReportBoundary»
+import Aleph.«0.2.0.1.0.ReportTermsBoundaries»
 import Aleph.«0.2.1.0.0.Collision»
 import Aleph.«0.2.1.1.0.FiniteDecoder»
 import Aleph.«0.2.1.2.0.FeatureReports»
 import Aleph.«0.2.1.3.0.FiniteReportWidth»
-import Aleph.«0.2.1.3.1.FiberWidth»
 import Aleph.«0.2.1.3.2.ImageFactorBridge»
 import Aleph.«0.2.2.0.0.ObserverResolution»
 import Aleph.«0.2.2.0.1.FiniteReportNormalForm»
@@ -64,8 +61,9 @@ import Aleph.«0.2.3.1.4.SixPredicates»
 import Aleph.«0.2.3.1.5.FutureFaithfulCompression»
 import Aleph.«0.2.3.1.6.Diagnostics»
 import Aleph.«0.2.3.1.7.ObserverRelativeNonidentifiability»
-import Aleph.«0.2.3.1.8.FiberDescentClassifier»
-import Aleph.«0.2.3.1.9.IndependentComparison»
+import Aleph.«0.2.3.1.9.FiberWidth»
+import Aleph.«0.2.3.1.10.FiberDescentClassifier»
+import Aleph.«0.8.6.2.0.IndependentComparison»
 import Aleph.«0.2.3.2.0.InstrumentReports»
 import Aleph.«0.2.3.3.0.RestrictionTransport»
 import Aleph.«0.3.0.0.0.SeparatingLessons»
@@ -213,7 +211,7 @@ import Aleph.«0.9.0.0.0.AxiomReport»
 import Aleph.«1.9.0.0.0.AbsorbedInit»
 import Aleph.«0.9.1.0.0.AnaPaperAdapters»
 import Aleph.«0.9.1.0.1.AuthIncompleteness»
-import Aleph.«0.9.1.0.2.GenerativeReconstruction»
+import Aleph.«0.1.6.2.0.GenerativeReconstruction»
 
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 import Aleph.«0.0.2.5.1.ApartFirst»
@@ -229,8 +227,8 @@ import Aleph.«1.1.0.0.206.BellPositiveExtension»
 import Aleph.«1.2.0.0.54.LocalDifference»
 
 
-import Aleph.«0.1.6.0.0.Paper000Relational»
-import Aleph.«0.1.6.1.0.SourceMinimumRSI»
+import Aleph.«0.1.6.0.0.FiniteMemoryHorizonBounds»
+import Aleph.«0.1.6.1.0.TapDeleteCostDescent»
 import Aleph.«0.2.4.0.0.CapabilityAdequacy»
 import Aleph.«0.2.4.1.0.CodeArena»
 import Aleph.«0.2.4.2.0.GuardedQuery»
@@ -289,7 +287,7 @@ import Aleph.«0.0.2.3.1.PrimitiveCore»
 import Aleph.«0.0.2.3.2.DiffInterface»
 import Aleph.«0.1.3.0.1.DerivationBasic»
 import Aleph.«0.2.4.0.10.PointedOccurrence»
-import Aleph.«0.2.4.0.11.PointedOccurrenceCompat»
+import Aleph.«1.2.0.0.76.PointedOccurrenceCompat»
 import Aleph.«0.2.4.0.12.PrimitiveWitness»
 import Aleph.«0.2.4.0.13.PrimitiveWitnessCompat»
 import Aleph.«0.2.4.0.15.RelativeCompressionCompat»
@@ -297,10 +295,8 @@ import Aleph.«0.2.4.0.16.ReportCollision»
 import Aleph.«0.2.4.0.19.StageRefinementCompat»
 import Aleph.«0.2.4.0.20.ThreePointMapInvalidation»
 import Aleph.«0.2.4.0.22.Beginning»
-import Aleph.«0.2.4.0.5.ObsDescentBridge»
 import Aleph.«0.2.4.0.6.Observation»
-import Aleph.«0.2.4.0.7.ObservationCompat»
-import Aleph.«0.2.4.0.8.ObserverPairsCompat»
+import Aleph.«0.2.4.0.8.LiveStageDescentCountermodel»
 import Aleph.«0.2.5.0.0.BypassContact»
 import Aleph.«0.2.5.0.1.ColumnInstallation»
 import Aleph.«0.2.5.0.10.PartialObservation»
@@ -516,11 +512,7 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.0.1.2.0.Apartness»` | `aleph:sec_3A` apartness interface |
 | `Aleph.«0.0.0.0.1.Mark»` | `aleph:sec_3A` empty expression carries no report |
 | `Aleph.«0.2.0.0.0.ReportTerms»` | `aleph:sec_3A` four terms on a report system |
-| `Aleph.«0.2.0.1.0.EmptyReportBoundary»` | `aleph:sec_3A` report term taken on before the empty carrier supports it |
-| `Aleph.«0.2.0.1.1.RetainBoundary»` | `aleph:sec_3A` retain term taken on before the counted list supports it |
-| `Aleph.«0.2.0.1.2.StableLabelBoundary»` | `aleph:sec_3A` distinct term taken on before the rebinding supports it |
-| `Aleph.«0.2.0.1.3.RenewBoundary»` | `aleph:sec_3A` renew term taken on before the one-shot carrier supports it |
-| `Aleph.«0.2.0.1.4.InitialReportBoundary»` | `aleph:sec_3A` initial report taken on before the one-point carrier supports it |
+| `Aleph.«0.2.0.1.0.ReportTermsBoundaries»` | `aleph:sec_3A` independence boundaries for the four report terms (consolidated from `EmptyReportBoundary`, `RetainBoundary`, `StableLabelBoundary`→`DistinctLabelBoundary`, `RenewBoundary`, `InitialReportBoundary`) |
 | `Aleph.«0.1.1.0.0.GeneratedCounting»` | `aleph:sec_3A` generated counting and addition |
 | `Aleph.«0.0.1.1.0.BooleanDifference»` | `aleph:sec_3A` directed cut and symmetric link |
 | `Aleph.«0.2.1.2.0.FeatureReports»` | `aleph:sec_4` reports as lists of added features |

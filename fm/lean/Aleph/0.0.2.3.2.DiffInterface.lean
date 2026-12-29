@@ -811,7 +811,6 @@ theorem cm_repetition :
 #print axioms zeroRel_equivalence
 #print axioms obsQuotient_eq_of_zero
 #print axioms bare_reflection_certifies_active_obstruction
-#print axioms bare_reflection_embeds_old_obstructions
 #print axioms closure_discharges_orbit
 #print axioms tower_step_composes
 #print axioms tower_successor_step

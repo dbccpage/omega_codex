@@ -1,26 +1,22 @@
 import InformationTheory.StageRefinement
-import Aleph.«0.2.4.0.7.ObservationCompat»
+import Aleph.«1.2.0.0.8.ObsDescent»
 
 /-!
 # Aleph.«0.2.4.0.19.StageRefinementCompat»
 
 AuthorityEffect: None.
 
-Restates `fm/lean/AnomalonCosmos/U0/StageRefinementCompat.lean`.
-Each declaration keeps that source statement and that source name.
-Terms are the hypotheses of each declaration.
-This module does not support an inference the source does not prove.
-One example in the source stays one example.
-The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
+Updated after unifying `Observation.Observer := Aleph.ZeroEquivalence.Kernel`
+and retiring `0.2.4.0.7.ObservationCompat`.
 -/
 
-/-! Comparison with the pinned Stage, ClosureStep and value-side quotient map. -/
 set_option autoImplicit false
 namespace OmegaCodexEschaton.StageRefinementCompat
 open OmegaCodexEschaton.Observation (project)
-open OmegaCodexEschaton.ObservationCompat (ofFrozen)
 open OmegaCodexEschaton.StageRefinement
 variable {X R : Type}
+
+def ofFrozen {X R : Type} (O : DiffInterface.DiffObs X R) : Observation.Observer X R := O
 
 def stageOf (S : DiffInterface.Stage X R) : Stage X R :=
   ⟨S.live, S.retained, S.guarded, ofFrozen S.obs⟩

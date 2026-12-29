@@ -182,6 +182,11 @@ def LeastNontrivial (bills : PointedBill → Prop) (B : PointedBill) : Prop :=
 def MinimalNontrivial (bills : PointedBill → Prop) (B : PointedBill) : Prop :=
   bills B ∧ Nontrivial B ∧ ∀ C, bills C → Nontrivial C → C ⪯ B → B ⪯ C
 
+/-- Legacy four-conjunct atom definition (fourth conjunct is implied by the third). -/
+def Atom (bills : PointedBill → Prop) (B : PointedBill) : Prop :=
+  bills B ∧ Nontrivial B ∧ (∀ C, bills C → Nontrivial C → B ⪯ C) ∧
+    (∀ C, bills C → Nontrivial C → C ⪯ B → B ⪯ C)
+
 theorem atom_iff_least (bills : PointedBill → Prop) (B : PointedBill) :
     Atom bills B ↔ LeastNontrivial bills B :=
   ⟨fun ⟨h1, h2, h3, _⟩ => ⟨h1, h2, h3⟩,
@@ -439,10 +444,19 @@ theorem spareBill_rehousing {P Q : PtdRel} (e : Housing P Q) :
 def NoContainer (Q : PointedQuiver) : Prop :=
   (¬ Nonempty (Q.Oc → Empty)) ∧ (¬ Nonempty (Q.V → Empty)) ∧ Supported Q.s Q.t
 
-/-- The bijective re-housing conjuncts of `NoContainer` hold automatically for
+/-- Legacy four-conjunct `NoContainer` (the re-housing conjunct follows from `Supported`). -/
+def NoContainerWithRehousing (Q : PointedQuiver) : Prop :=
+  (¬ Nonempty (Q.Oc → Empty)) ∧ (¬ Nonempty (Q.V → Empty)) ∧ Supported Q.s Q.t ∧
+    ∀ (Y : Type) (j : Q.V → Y),
+      (∀ x y, j x = j y → x = y) → (∀ y, ∃ x, j x = y) →
+      (∀ x y, qRel (j ∘ Q.s) (j ∘ Q.t) (j x) (j y) ↔ qRel Q.s Q.t x y) ∧
+        (Irrefl (qRel (j ∘ Q.s) (j ∘ Q.t)) ↔ Irrefl (qRel Q.s Q.t)) ∧
+        Supported (j ∘ Q.s) (j ∘ Q.t)
+
+/-- The bijective re-housing conjuncts of `NoContainerWithRehousing` hold automatically for
 every `Supported` quiver by `OccurrenceSupport`. -/
 theorem noContainer_iff_core (Q : PointedQuiver) :
-    NoContainer Q ↔ NoContainerCore Q :=
+    NoContainerWithRehousing Q ↔ NoContainer Q :=
   ⟨fun ⟨h1, h2, h3, _⟩ => ⟨h1, h2, h3⟩,
    fun ⟨h1, h2, h3⟩ => ⟨h1, h2, h3, fun _ j hj hon =>
      ⟨rehouse_rel Q.s Q.t j hj, rehouse_irrefl Q.s Q.t j hj,
@@ -530,7 +544,10 @@ end AxiomReport
 /-! ## Public theorem axiom census -/
 
 #print axioms Aleph.Yardstick.arbitrary_collapse
+#print axioms Aleph.Yardstick.atom_iff_least
+#print axioms Aleph.Yardstick.beginningBill_minimal_among_distinct_pointing
 #print axioms Aleph.Yardstick.beginningBill_not_local
+#print axioms Aleph.Yardstick.beginningBill_not_minimal_unrestricted
 #print axioms Aleph.Yardstick.beginning_equivalent_to_distinct_pointing
 #print axioms Aleph.Yardstick.beginning_not_minimal
 #print axioms Aleph.Yardstick.build_invariants
@@ -538,8 +555,10 @@ end AxiomReport
 #print axioms Aleph.Yardstick.grammar_does_not_collapse
 #print axioms Aleph.Yardstick.injection_adds_unoccupied
 #print axioms Aleph.Yardstick.interpretation_preorder
+#print axioms Aleph.Yardstick.localBill_not_minimal
 #print axioms Aleph.Yardstick.local_iff_initial
 #print axioms Aleph.Yardstick.local_not_minimal
+#print axioms Aleph.Yardstick.noContainer_iff_core
 #print axioms Aleph.Yardstick.oneOcc_local
 #print axioms Aleph.Yardstick.oneOcc_no_container
 #print axioms Aleph.Yardstick.oneOcc_nontrivial

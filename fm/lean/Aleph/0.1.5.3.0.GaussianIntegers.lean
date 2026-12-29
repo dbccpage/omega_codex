@@ -1,6 +1,18 @@
 import Aleph.«0.1.5.2.0.BalanceCompletion»
 
 /-!
+# Gaussian integers over the balance completion
+
+AuthorityEffect: None.
+
+Constructs `SnGauss` (`re, im : BalInt`), proves its commutative ring, norm,
+integral-domain, division-obstruction, and universal-property laws, and records
+four `IntRingExtension` independence countermodels.
+-/
+
+set_option autoImplicit false
+
+/-!
 # Gaussian integers over the balance quotient
 
 A pair of balances supplies the real and imaginary components. The ring laws and universal property specify the admitted ring and square root of minus one.
@@ -25,13 +37,8 @@ structure SnGauss where
 theorem snGauss_ext {z w : SnGauss} (hre : z.re = w.re) (him : z.im = w.im) : z = w := by
   cases z; cases w; simp_all
 
-theorem snGauss_ne_isApart : Aleph.Apartness.IsApart (fun x y : SnGauss => x ≠ y) where
-  irrefl  := fun _ h => h rfl
-  symm    := fun _ _ h => Ne.symm h
-  cotrans := fun x y hxy z => by
-    by_cases hxz : x = z
-    · right; intro hzy; exact hxy (hxz.trans hzy)
-    · left; exact hxz
+theorem snGauss_ne_isApart : Aleph.Apartness.IsApart (fun x y : SnGauss => x ≠ y) :=
+  Aleph.Apartness.decidableEq_ne_isApart
 
 def gZero : SnGauss := ⟨bZero, bZero⟩
 def gOne  : SnGauss := ⟨bOne, bZero⟩
@@ -303,7 +310,7 @@ private theorem ring_zero_mul {T : Type} (R : CommRingStruct T) (x : T) : R.mul 
 private theorem ring_mul_zero {T : Type} (R : CommRingStruct T) (x : T) : R.mul x R.zero = R.zero := by
   rw [R.mul_comm]; exact ring_zero_mul R x
 
-private theorem ring_neg_mul {T : Type} (R : CommRingStruct T) (x y : T) :
+theorem ring_neg_mul {T : Type} (R : CommRingStruct T) (x y : T) :
     R.mul (R.neg x) y = R.neg (R.mul x y) := by
   have h1 : R.add (R.mul x y) (R.mul (R.neg x) y) = R.zero := by
     rw [← R.distrib_r, R.add_neg, ring_zero_mul]
@@ -311,7 +318,7 @@ private theorem ring_neg_mul {T : Type} (R : CommRingStruct T) (x y : T) :
   rw [← R.add_assoc, R.neg_add, R.zero_add, R.add_zero] at h2
   exact h2
 
-private theorem ring_mul_neg {T : Type} (R : CommRingStruct T) (x y : T) :
+theorem ring_mul_neg {T : Type} (R : CommRingStruct T) (x y : T) :
     R.mul x (R.neg y) = R.neg (R.mul x y) := by
   rw [R.mul_comm, ring_neg_mul, R.mul_comm]
 
@@ -875,3 +882,51 @@ theorem encodePairGauss_inj (z w : SnGauss)
   exact snGauss_ext hre him
 
 end Aleph.Arithmetic.Gaussian
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Arithmetic.Gaussian.bGauss_sufficient
+#print axioms Aleph.Arithmetic.Gaussian.cm_gauss_drop_gen_prod
+#print axioms Aleph.Arithmetic.Gaussian.cm_gauss_drop_hom_swapped
+#print axioms Aleph.Arithmetic.Gaussian.cm_gauss_drop_inj_z5
+#print axioms Aleph.Arithmetic.Gaussian.cm_gauss_drop_quad_dual
+#print axioms Aleph.Arithmetic.Gaussian.embedInt_add
+#print axioms Aleph.Arithmetic.Gaussian.embedInt_inj
+#print axioms Aleph.Arithmetic.Gaussian.embedInt_mul
+#print axioms Aleph.Arithmetic.Gaussian.embedInt_neg
+#print axioms Aleph.Arithmetic.Gaussian.embedInt_one
+#print axioms Aleph.Arithmetic.Gaussian.embedInt_zero
+#print axioms Aleph.Arithmetic.Gaussian.encodePairGauss_inj
+#print axioms Aleph.Arithmetic.Gaussian.encodeSignedGauss_inj
+#print axioms Aleph.Arithmetic.Gaussian.gAdd_assoc
+#print axioms Aleph.Arithmetic.Gaussian.gAdd_comm
+#print axioms Aleph.Arithmetic.Gaussian.gAdd_neg_left
+#print axioms Aleph.Arithmetic.Gaussian.gAdd_neg_right
+#print axioms Aleph.Arithmetic.Gaussian.gAdd_zero_left
+#print axioms Aleph.Arithmetic.Gaussian.gAdd_zero_right
+#print axioms Aleph.Arithmetic.Gaussian.gConj_add
+#print axioms Aleph.Arithmetic.Gaussian.gConj_involutive
+#print axioms Aleph.Arithmetic.Gaussian.gConj_mul
+#print axioms Aleph.Arithmetic.Gaussian.gI_sq_add_one
+#print axioms Aleph.Arithmetic.Gaussian.gI_sq_eq_neg_one
+#print axioms Aleph.Arithmetic.Gaussian.gMul_assoc
+#print axioms Aleph.Arithmetic.Gaussian.gMul_comm
+#print axioms Aleph.Arithmetic.Gaussian.gMul_conj_eq_norm
+#print axioms Aleph.Arithmetic.Gaussian.gMul_distrib_left
+#print axioms Aleph.Arithmetic.Gaussian.gMul_distrib_right
+#print axioms Aleph.Arithmetic.Gaussian.gMul_one_left
+#print axioms Aleph.Arithmetic.Gaussian.gMul_one_right
+#print axioms Aleph.Arithmetic.Gaussian.gMul_zero_left
+#print axioms Aleph.Arithmetic.Gaussian.gMul_zero_right
+#print axioms Aleph.Arithmetic.Gaussian.gNorm_eq_zero_iff
+#print axioms Aleph.Arithmetic.Gaussian.gNorm_mul
+#print axioms Aleph.Arithmetic.Gaussian.imaginary_unit_not_in_integer_image
+#print axioms Aleph.Arithmetic.Gaussian.map_toGaussGlyph_prefix_free
+#print axioms Aleph.Arithmetic.Gaussian.ring_mul_neg
+#print axioms Aleph.Arithmetic.Gaussian.ring_neg_mul
+#print axioms Aleph.Arithmetic.Gaussian.snGauss_ext
+#print axioms Aleph.Arithmetic.Gaussian.snGauss_ne_isApart
+#print axioms Aleph.Arithmetic.Gaussian.snGauss_no_half
+#print axioms Aleph.Arithmetic.Gaussian.snGauss_no_zero_divisors
+#print axioms Aleph.Arithmetic.Gaussian.snGauss_universal_property
+#print axioms Aleph.Arithmetic.Gaussian.swapZeroOne_involutive

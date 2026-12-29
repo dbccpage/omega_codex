@@ -1,6 +1,21 @@
 import Aleph.«0.1.5.3.0.GaussianIntegers»
 
 /-!
+# Gaussian localization (fraction field of `SnGauss`)
+
+AuthorityEffect: None.
+
+Constructs `SnGaussRat` as formal fractions `num / den` (`den ≠ gZero`) over the
+integral domain `SnGauss`, proves full field laws (with totalized convention
+`qInv qZero = qZero`), denominator rationalization, universal property, canonical
+reduced forms, `snGaussRat_no_sqrt_two`, and Heron step residual plus concrete
+non-contraction controls (`heron_non_contraction_half`,
+`heron_non_contraction_one_tenth_nat`, consolidated from `0.1.5.6.0.HeronControls`).
+-/
+
+set_option autoImplicit false
+
+/-!
 # Localization of Gaussian integers
 
 Fractions retain a nonzero denominator. Their quotient carries field operations, a universal property of localization, reduced encodings and explicit limits of the resulting field.
@@ -152,13 +167,8 @@ instance : DecidableEq SnGaussRat := fun x y =>
   if h : qEqBool x y = true then isTrue ((qEqBool_iff x y).mp h)
   else isFalse (fun hxy => h ((qEqBool_iff x y).mpr hxy))
 
-theorem snGaussRat_ne_isApart : Aleph.Apartness.IsApart (fun x y : SnGaussRat => x ≠ y) where
-  irrefl  := fun _ h => h rfl
-  symm    := fun _ _ h => Ne.symm h
-  cotrans := fun x y hxy z => by
-    by_cases hxz : x = z
-    · right; intro hzy; exact hxy (hxz.trans hzy)
-    · left; exact hxz
+theorem snGaussRat_ne_isApart : Aleph.Apartness.IsApart (fun x y : SnGaussRat => x ≠ y) :=
+  Aleph.Apartness.decidableEq_ne_isApart
 
 /-! ## 5.2 Field Operations, Nonzero Division, Rationalization & Norm -/
 
@@ -1632,4 +1642,166 @@ theorem heron_step_residual (x : SnGaussRat) (hx : x ≠ qZero) :
                (qInv (qMul (embedGauss (embedInt (bAdd bTwo bTwo))) (qMul x x))) := by
             rw [← qMul_assoc, hclear]
 
+/-! ## Consolidated Heron non-contraction controls (from `0.1.5.6.0.HeronControls`) -/
+
+private theorem embedInt_intToBalInt_ne_gZero {k : Int} (hk : k ≠ 0) :
+    embedInt (intToBalInt k) ≠ gZero := by
+  intro h
+  have h1 := congrArg (fun z => balIntToInt z.re) h
+  change balIntToInt (intToBalInt k) = balIntToInt bZero at h1
+  rw [balIntToInt_intToBalInt] at h1
+  exact hk h1
+
+/-- Exact rational non-contraction witness for `heronStep` at `x = 1/2` in `SnGaussRat`:
+`|x² - 2| = 7/4 = 28/16`, whereas `|heronStep(1/2)² - 2| = |(9/4)² - 2| = 49/16 > 28/16`. -/
+theorem heron_non_contraction_half :
+    let x := qHalf
+    let fx := heronStep x
+    let r7_4 := qMk (embedInt (intToBalInt 7)) (embedInt (intToBalInt 4))
+      (embedInt_intToBalInt_ne_gZero (by omega))
+    let r49_16 := qMk (embedInt (intToBalInt 49)) (embedInt (intToBalInt 16))
+      (embedInt_intToBalInt_ne_gZero (by omega))
+    x ≠ qZero ∧
+    qSub (qMul x x) qTwo = qNeg r7_4 ∧
+    qSub (qMul fx fx) qTwo = r49_16 ∧
+    (7 * 16 < 49 * 4) := by
+  have hxNe : qHalf ≠ qZero := by
+    intro h
+    have hmul := congrArg (fun u => qMul qTwo u) h
+    rw [snGaussRat_resolves_half, qMul_zero_right] at hmul
+    exact gOne_ne_gZero (embedGauss_inj hmul)
+  have hInvHalf : qInv qHalf = qTwo := by
+    have h1 : qInv qHalf = qMul (qInv qHalf) qOne := (qMul_one_right _).symm
+    rw [h1, ← snGaussRat_resolves_half, ← qMul_assoc,
+      qMul_comm (qInv qHalf) qTwo, qMul_assoc, qMul_inv_left _ hxNe, qMul_one_right]
+  have hQuad : qSub (qMul qHalf qHalf) qTwo =
+      qNeg (qMk (embedInt (intToBalInt 7)) (embedInt (intToBalInt 4))
+        (embedInt_intToBalInt_ne_gZero (by omega))) := by
+    dsimp only [qHalf, qTwo, qNeg, qSub]
+    apply qMk_sound
+    apply snGauss_ext
+    · apply balIntToInt_injective
+      simp [gMul, gAdd, gNeg, bSub, embedInt, bTwo,
+        balIntToInt_add, balIntToInt_neg, balIntToInt_mul, balIntToInt_intToBalInt]
+      rfl
+    · apply balIntToInt_injective
+      simp [gMul, gAdd, gNeg, bSub, embedInt, bTwo,
+        balIntToInt_add, balIntToInt_neg, balIntToInt_mul, balIntToInt_intToBalInt]
+      rfl
+  have hFxEq : heronStep qHalf =
+      qMk (embedInt (intToBalInt 9)) (embedInt (intToBalInt 4))
+        (embedInt_intToBalInt_ne_gZero (by omega)) := by
+    dsimp only [heronStep, qDiv]
+    rw [hInvHalf]
+    dsimp only [qHalf, qTwo]
+    apply qMk_sound
+    apply snGauss_ext
+    · apply balIntToInt_injective
+      simp [gMul, gAdd, bSub, embedInt, bTwo,
+        balIntToInt_add, balIntToInt_neg, balIntToInt_mul, balIntToInt_intToBalInt]
+      rfl
+    · apply balIntToInt_injective
+      simp [gMul, gAdd, bSub, embedInt, bTwo,
+        balIntToInt_add, balIntToInt_neg, balIntToInt_mul, balIntToInt_intToBalInt]
+      rfl
+  have hHeronQuad : qSub (qMul (heronStep qHalf) (heronStep qHalf)) qTwo =
+      qMk (embedInt (intToBalInt 49)) (embedInt (intToBalInt 16))
+        (embedInt_intToBalInt_ne_gZero (by omega)) := by
+    rw [hFxEq]
+    dsimp only [qSub, qTwo, qNeg]
+    apply qMk_sound
+    apply snGauss_ext
+    · apply balIntToInt_injective
+      simp [gMul, gAdd, gNeg, bSub, embedInt, bTwo,
+        balIntToInt_add, balIntToInt_neg, balIntToInt_mul, balIntToInt_intToBalInt]
+      rfl
+    · apply balIntToInt_injective
+      simp [gMul, gAdd, gNeg, bSub, embedInt, bTwo,
+        balIntToInt_add, balIntToInt_neg, balIntToInt_mul, balIntToInt_intToBalInt]
+      rfl
+  refine ⟨hxNe, hQuad, hHeronQuad, by decide⟩
+
+/-- Exact integer residual check for `x = 1/10`: `|x² - 2| = 199/100 < 39601/400 = |heronStep(1/10)² - 2|`. -/
+theorem heron_non_contraction_one_tenth_nat :
+    let xNum := 1
+    let xDen := 10
+    let hxNum := xNum * xNum + 2 * xDen * xDen
+    let hxDen := 2 * xNum * xDen
+    (hxNum = 201 ∧ hxDen = 20) ∧
+    (2 * xDen * xDen - xNum * xNum = 199) ∧
+    (hxNum * hxNum - 2 * hxDen * hxDen = 39601) ∧
+    (199 * 4 < 39601) := by
+  decide
+
 end Aleph.Arithmetic.GaussianFractions
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Arithmetic.GaussianFractions.bGaussRat_sufficient
+#print axioms Aleph.Arithmetic.GaussianFractions.canonToGaussRat_gaussRatToCanon
+#print axioms Aleph.Arithmetic.GaussianFractions.cm_qrat_drop_gen_prod
+#print axioms Aleph.Arithmetic.GaussianFractions.cm_qrat_drop_hom_swapped
+#print axioms Aleph.Arithmetic.GaussianFractions.cm_qrat_drop_inj_zero_ring
+#print axioms Aleph.Arithmetic.GaussianFractions.cm_qrat_drop_inv_gauss
+#print axioms Aleph.Arithmetic.GaussianFractions.cm_zero_divisor_localization_trans_fails
+#print axioms Aleph.Arithmetic.GaussianFractions.embedGauss_add
+#print axioms Aleph.Arithmetic.GaussianFractions.embedGauss_inj
+#print axioms Aleph.Arithmetic.GaussianFractions.embedGauss_mul
+#print axioms Aleph.Arithmetic.GaussianFractions.embedGauss_neg
+#print axioms Aleph.Arithmetic.GaussianFractions.embedGauss_one
+#print axioms Aleph.Arithmetic.GaussianFractions.embedGauss_zero
+#print axioms Aleph.Arithmetic.GaussianFractions.encodePairGaussRat_inj
+#print axioms Aleph.Arithmetic.GaussianFractions.encodeSignedGaussRat_inj
+#print axioms Aleph.Arithmetic.GaussianFractions.gConj_eq_zero_iff
+#print axioms Aleph.Arithmetic.GaussianFractions.gMul_cancel_right
+#print axioms Aleph.Arithmetic.GaussianFractions.gMul_ne_zero
+#print axioms Aleph.Arithmetic.GaussianFractions.gNorm_toInt_pos
+#print axioms Aleph.Arithmetic.GaussianFractions.gOne_ne_gZero
+#print axioms Aleph.Arithmetic.GaussianFractions.gTwo_ne_gZero
+#print axioms Aleph.Arithmetic.GaussianFractions.gaussRatCanonTuple_respects
+#print axioms Aleph.Arithmetic.GaussianFractions.gaussRatToCanon_inj
+#print axioms Aleph.Arithmetic.GaussianFractions.half_not_in_gaussian_integer_image
+#print axioms Aleph.Arithmetic.GaussianFractions.heron_non_contraction_half
+#print axioms Aleph.Arithmetic.GaussianFractions.heron_non_contraction_one_tenth_nat
+#print axioms Aleph.Arithmetic.GaussianFractions.heron_step_residual
+#print axioms Aleph.Arithmetic.GaussianFractions.map_toGaussRatGlyph_prefix_free
+#print axioms Aleph.Arithmetic.GaussianFractions.nat_no_sqrt_two
+#print axioms Aleph.Arithmetic.GaussianFractions.qAdd_assoc
+#print axioms Aleph.Arithmetic.GaussianFractions.qAdd_comm
+#print axioms Aleph.Arithmetic.GaussianFractions.qAdd_neg_left
+#print axioms Aleph.Arithmetic.GaussianFractions.qAdd_neg_right
+#print axioms Aleph.Arithmetic.GaussianFractions.qAdd_zero_left
+#print axioms Aleph.Arithmetic.GaussianFractions.qAdd_zero_right
+#print axioms Aleph.Arithmetic.GaussianFractions.qConj_add
+#print axioms Aleph.Arithmetic.GaussianFractions.qConj_involutive
+#print axioms Aleph.Arithmetic.GaussianFractions.qConj_mul
+#print axioms Aleph.Arithmetic.GaussianFractions.qEqBool_iff
+#print axioms Aleph.Arithmetic.GaussianFractions.qEquiv_refl
+#print axioms Aleph.Arithmetic.GaussianFractions.qEquiv_symm
+#print axioms Aleph.Arithmetic.GaussianFractions.qEquiv_trans
+#print axioms Aleph.Arithmetic.GaussianFractions.qI_sq_add_one
+#print axioms Aleph.Arithmetic.GaussianFractions.qMk_sound
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_assoc
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_comm
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_conj_eq_norm
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_distrib_left
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_distrib_right
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_inv_left
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_inv_right
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_one_left
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_one_right
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_zero_left
+#print axioms Aleph.Arithmetic.GaussianFractions.qMul_zero_right
+#print axioms Aleph.Arithmetic.GaussianFractions.qNorm_eq_zero_iff
+#print axioms Aleph.Arithmetic.GaussianFractions.qNorm_mul
+#print axioms Aleph.Arithmetic.GaussianFractions.qOne_ne_qZero
+#print axioms Aleph.Arithmetic.GaussianFractions.qRat_real_den_rep
+#print axioms Aleph.Arithmetic.GaussianFractions.qRecord_distinct_same_ratio
+#print axioms Aleph.Arithmetic.GaussianFractions.snGaussRat_ne_isApart
+#print axioms Aleph.Arithmetic.GaussianFractions.snGaussRat_no_sqrt_two
+#print axioms Aleph.Arithmetic.GaussianFractions.snGaussRat_no_zero_divisors
+#print axioms Aleph.Arithmetic.GaussianFractions.snGaussRat_resolves_half
+#print axioms Aleph.Arithmetic.GaussianFractions.snGaussRat_solves_all_nonzero_div
+#print axioms Aleph.Arithmetic.GaussianFractions.snGaussRat_universal_property
+#print axioms Aleph.Arithmetic.GaussianFractions.swapGaussOneNegOne_involutive
+#print axioms Aleph.Arithmetic.GaussianFractions.swapGaussOneNegOne_ne_zero

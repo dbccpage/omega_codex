@@ -214,10 +214,6 @@ def InvariantSelection : Prop :=
   ∃ pick : (p : Unpointed) → p.H, ∀ p q : Unpointed, ∀ f : Map p q,
     (Function.Injective f.f ∧ ∀ y, ∃ x, f.f x = y) → f.f (pick p) = pick q
 
-theorem naturalSelection_implies_invariant : NaturalSelection → InvariantSelection := by
-  rintro ⟨pick, hnat⟩
-  exact ⟨pick, fun p => hnat (swapMap p)⟩
-
 theorem no_invariant_selection : ¬ InvariantSelection := by
   rintro ⟨pick, h⟩
   let swap : Map boolModel boolModel := ⟨Bool.not, fun _ => rfl⟩
@@ -225,17 +221,6 @@ theorem no_invariant_selection : ¬ InvariantSelection := by
     ⟨fun x y e => (Bool.not_not x).symm.trans ((congrArg Bool.not e).trans (Bool.not_not y)),
       fun y => ⟨!y, Bool.not_not y⟩⟩
   exact boolModel.ends.free (pick boolModel) (h boolModel boolModel swap bijective)
-
-theorem two_raw_maps (p q : Unpointed) [DecidableEq p.H] :
-    ∃ f g : Map p q, f ≠ g := by
-  obtain ⟨qmap, _⟩ := unique_map_class p q
-  refine Quot.inductionOn qmap fun f => ?_
-  obtain ⟨a, _⟩ := p.ends.oneOrbit
-  exact ⟨f.swapped, f, fun h =>
-    q.ends.free (f.f a) (congrArg (fun m : Map p q => m.f a) h)⟩
-
-theorem no_natural_selection : ¬ NaturalSelection :=
-  fun h => no_invariant_selection (naturalSelection_implies_invariant h)
 
 /-- A chosen end supplies the pointing. Its partner supplies the other end. -/
 def orient (p : Unpointed) (a : p.H) : PtdRel :=

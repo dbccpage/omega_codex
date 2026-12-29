@@ -1,5 +1,7 @@
 import Aleph.«0.2.3.1.1.TransformationDescent»
 
+set_option autoImplicit false
+
 /-!
 # Selection/control diagnostics (Discovery/Pfp, piece 8)
 
@@ -776,3 +778,66 @@ private theorem two_step_raw_family_not_closure :
 #print axioms two_step_raw_family_not_closure
 
 end Aleph.Discovery.Pfp
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Discovery.Pfp.acceptance_not_authority
+#print axioms Aleph.Discovery.Pfp.applyWord_cons
+#print axioms Aleph.Discovery.Pfp.applyWord_nil
+#print axioms Aleph.Discovery.Pfp.approx_eq_not_transitive
+#print axioms Aleph.Discovery.Pfp.closure_le_of_attained
+#print axioms Aleph.Discovery.Pfp.constant_diag_not_accepted
+#print axioms Aleph.Discovery.Pfp.contEq_all_maps_eq
+#print axioms Aleph.Discovery.Pfp.contEq_eq_ker_of_preserved
+#print axioms Aleph.Discovery.Pfp.contEq_largest
+#print axioms Aleph.Discovery.Pfp.contEq_preserved
+#print axioms Aleph.Discovery.Pfp.contEq_quotient_well_defined
+#print axioms Aleph.Discovery.Pfp.contEq_refl
+#print axioms Aleph.Discovery.Pfp.contEq_subset_ker
+#print axioms Aleph.Discovery.Pfp.contEq_symm
+#print axioms Aleph.Discovery.Pfp.contEq_trans
+#print axioms Aleph.Discovery.Pfp.coord_le_weightedNorm
+#print axioms Aleph.Discovery.Pfp.cumulative_tolerance_sum
+#print axioms Aleph.Discovery.Pfp.deletion_not_detected
+#print axioms Aleph.Discovery.Pfp.diag_eq_not_state_eq
+#print axioms Aleph.Discovery.Pfp.epsRatio_exact_branch
+#print axioms Aleph.Discovery.Pfp.epsRatio_example
+#print axioms Aleph.Discovery.Pfp.epsRatio_inf_branch
+#print axioms Aleph.Discovery.Pfp.epsRatio_zero_not_exact_ceiling
+#print axioms Aleph.Discovery.Pfp.equal_diag_separates
+#print axioms Aleph.Discovery.Pfp.exactTriangle_cycle_sum_zero
+#print axioms Aleph.Discovery.Pfp.exact_but_clause_violating
+#print axioms Aleph.Discovery.Pfp.expansionPass_example
+#print axioms Aleph.Discovery.Pfp.filled_triangle_phi_eq_gamma
+#print axioms Aleph.Discovery.Pfp.fixed_tolerance_unbounded
+#print axioms Aleph.Discovery.Pfp.gamma_zero_phi_pos
+#print axioms Aleph.Discovery.Pfp.least_score_not_feasible
+#print axioms Aleph.Discovery.Pfp.lexLess_first_coord
+#print axioms Aleph.Discovery.Pfp.lexLess_irrefl
+#print axioms Aleph.Discovery.Pfp.lexLess_not_of_first_gt
+#print axioms Aleph.Discovery.Pfp.local_exact_not_global
+#print axioms Aleph.Discovery.Pfp.name_not_determine_candidate
+#print axioms Aleph.Discovery.Pfp.phi_zero_gamma_zero
+#print axioms Aleph.Discovery.Pfp.prop41_label_irrelevant
+#print axioms Aleph.Discovery.Pfp.prop41_same_diag_same_decision
+#print axioms Aleph.Discovery.Pfp.quotient_not_bound_raw
+#print axioms Aleph.Discovery.Pfp.ranking_band_membership
+#print axioms Aleph.Discovery.Pfp.ranking_selected_not_F_minimal
+#print axioms Aleph.Discovery.Pfp.ranking_tolerance_not_relax_admission
+#print axioms Aleph.Discovery.Pfp.ratioPass_inconsistent_rejected
+#print axioms Aleph.Discovery.Pfp.ratioPass_pos_iff
+#print axioms Aleph.Discovery.Pfp.ratioPass_zero_pos_fails
+#print axioms Aleph.Discovery.Pfp.ratioPass_zero_zero
+#print axioms Aleph.Discovery.Pfp.raw_coord_bound
+#print axioms Aleph.Discovery.Pfp.raw_unbounded_despite_zero_diag
+#print axioms Aleph.Discovery.Pfp.real_descent_nonterminating
+#print axioms Aleph.Discovery.Pfp.residual_coord_bound
+#print axioms Aleph.Discovery.Pfp.same_label_different_decision
+#print axioms Aleph.Discovery.Pfp.selectLeast_empty
+#print axioms Aleph.Discovery.Pfp.selectLeast_singleton
+#print axioms Aleph.Discovery.Pfp.skew_commutator_2x2
+#print axioms Aleph.Discovery.Pfp.supplied_diag_not_certify_field
+#print axioms Aleph.Discovery.Pfp.surrogate_not_clause_count
+#print axioms Aleph.Discovery.Pfp.transfer_reduces_norm
+#print axioms Aleph.Discovery.Pfp.unobserved_arbitrary
+#print axioms Aleph.Discovery.Pfp.weightedNorm_nil

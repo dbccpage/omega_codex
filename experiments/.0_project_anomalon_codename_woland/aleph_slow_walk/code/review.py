@@ -1,4 +1,4 @@
-"""Single-source review queue for aleph_address_tree_v1. Python 3.10+, PyYAML."""
+"""Single-source review queue for aleph_address_tree_v2 (JSON) and legacy v1 (YAML sample). Python 3.10+, PyYAML."""
 import argparse, csv, hashlib, heapq, json, re, sys
 from pathlib import Path
 from collections import Counter
@@ -25,8 +25,15 @@ class Loader(yaml.SafeLoader):
         return out
 
 def manifest(root):
-    data = yaml.load((root/'_aleph_tree.yaml').read_text(encoding='utf8'), Loader=Loader)
-    require((data['schema'],data['root'])==('aleph_address_tree_v1',ROOT),'unknown schema or root')
+    json_path = root/'_aleph_tree.json'
+    yaml_path = root/'_aleph_tree.yaml'
+    if json_path.is_file():
+        data = json.loads(json_path.read_text(encoding='utf8'))
+    elif yaml_path.is_file():
+        data = yaml.load(yaml_path.read_text(encoding='utf8'), Loader=Loader)
+    else:
+        raise FileNotFoundError(f"neither {json_path} nor {yaml_path} exists")
+    require(data.get('schema') in ('aleph_address_tree_v1', 'aleph_address_tree_v2') and data.get('root')==ROOT,'unknown schema or root')
     rows = {}
     addresses = Counter()
     def add(path, addr='', rung=''):
@@ -56,7 +63,19 @@ def manifest(root):
     for p in data['non_address_lean_modules']:
         require(not re.match(r'^\d+\.',p[len(ROOT)+1:]),f"numeric root module misplaced {p}")
         add(p)
-    inv=data['file_inventory']
+    raw_inv=data['file_inventory']
+    inv=[]
+    for entry in raw_inv:
+        if isinstance(entry, dict):
+            path=entry['path']
+            if entry.get('self_manifest'):
+                require(entry.get('sha256') is None and entry.get('byte_size') is None, f"invalid self_manifest entry {entry}")
+            else:
+                require(isinstance(entry.get('byte_size'), int) and entry['byte_size'] >= 0, f"invalid byte_size {entry}")
+                require(isinstance(entry.get('sha256'), str) and bool(re.fullmatch(r'[0-9a-f]{64}', entry['sha256'])), f"invalid sha256 {entry}")
+            inv.append(path)
+        else:
+            inv.append(entry)
     require(len(inv)==len(set(inv)), "duplicate inventory entry")
     require({ROOT+'/'+p for p in rows}=={p for p in inv if p.endswith('.lean')}, "Lean inventory mismatch")
     counts.update(non_address_lean_modules=len(rows)-counts['address_files'],total_files=len(inv))
@@ -68,7 +87,8 @@ def manifest(root):
         counts['sciences_'+tag+'_lean_files']=len(listed)
         for x in listed:
             rows[x['file'][len(ROOT)+1:]]['science']=tag+'/'+x['class']
-    require(counts==data['counts'],f"counts differ: {counts} vs {data['counts']}")
+    for k, v in counts.items():
+        require(data['counts'].get(k)==v, f"count differs for {k}: {v} vs {data['counts'].get(k)}")
     return rows,counts,set(inv)
 
 def imports(src):
@@ -202,7 +222,7 @@ def run(a):
             rows[path] = dict(path=path,position=len(rows)+1,address="",rung="",science="",sampled=False)
         files.update(extra)
     if mode=="full":
-        actual={ROOT+'/'+p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()}
+        actual={ROOT+'/'+p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file() and '__pycache__' not in p.parts}
         drift = sorted(p for p in actual^inv if not p.endswith(".lean"))
         if drift:
             require(not a.strict, f"Non-Lean inventory differs: {drift[:20]}")

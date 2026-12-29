@@ -1,5 +1,3 @@
-import Aleph.«0.8.6.0.0.ProposalFidelityCore»
-
 /-!
 # Future-faithful compression (Discovery/Pfp, piece 3)
 
@@ -53,6 +51,8 @@ relations (paper Appendix S), and any physical observer,
 adapter, or model behaviour.  Faithfulness is always relative
 to the declared table and word class, never absolute.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Discovery.Pfp
 
@@ -945,3 +945,39 @@ private theorem label_and_enablement_agree_cost_separates :
 #print axioms label_and_enablement_agree_cost_separates
 
 end Aleph.Discovery.Pfp
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Discovery.Pfp.chain_runWord
+#print axioms Aleph.Discovery.Pfp.chain_wordCost
+#print axioms Aleph.Discovery.Pfp.class_enlargement_countermodel
+#print axioms Aleph.Discovery.Pfp.coarsest_kernel_unique
+#print axioms Aleph.Discovery.Pfp.descends_unique_on_image
+#print axioms Aleph.Discovery.Pfp.enablement_not_faithful
+#print axioms Aleph.Discovery.Pfp.faithfulFor_mono
+#print axioms Aleph.Discovery.Pfp.faithful_horizonEq
+#print axioms Aleph.Discovery.Pfp.faithful_iff_kernel_and_stable
+#print axioms Aleph.Discovery.Pfp.faithful_kernel_futureEq
+#print axioms Aleph.Discovery.Pfp.faithful_refines_refineReport
+#print axioms Aleph.Discovery.Pfp.futureEq_iff_all_horizons
+#print axioms Aleph.Discovery.Pfp.horizonEq_mono
+#print axioms Aleph.Discovery.Pfp.horizonEq_zero_iff
+#print axioms Aleph.Discovery.Pfp.positive_self_loop_increases
+#print axioms Aleph.Discovery.Pfp.profile_faithful
+#print axioms Aleph.Discovery.Pfp.profile_kernel_iff_futureEq
+#print axioms Aleph.Discovery.Pfp.profile_refines
+#print axioms Aleph.Discovery.Pfp.refineReport_monotone
+#print axioms Aleph.Discovery.Pfp.refineReport_refines_initial
+#print axioms Aleph.Discovery.Pfp.refineStep_refines
+#print axioms Aleph.Discovery.Pfp.runWord_nil
+#print axioms Aleph.Discovery.Pfp.stabilized_refineReport_stable
+#print axioms Aleph.Discovery.Pfp.stable_cost
+#print axioms Aleph.Discovery.Pfp.stable_enablement
+#print axioms Aleph.Discovery.Pfp.stable_endpoint_label
+#print axioms Aleph.Discovery.Pfp.stable_implies_adequate_and_observables
+#print axioms Aleph.Discovery.Pfp.stable_label
+#print axioms Aleph.Discovery.Pfp.stable_of_adequate_and_observables
+#print axioms Aleph.Discovery.Pfp.stable_of_injective
+#print axioms Aleph.Discovery.Pfp.stable_of_no_actions
+#print axioms Aleph.Discovery.Pfp.stable_successor
+#print axioms Aleph.Discovery.Pfp.wordCost_nil

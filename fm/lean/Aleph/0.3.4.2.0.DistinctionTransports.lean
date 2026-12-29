@@ -227,7 +227,7 @@ def spentPrefix (cost : Nat → Nat) : Nat → Nat
   | 0 => 0
   | k + 1 => spentPrefix cost k + cost k
 
-/-- Generic budget prefix invariant (`Paper000Relational.spending_prefix_invariant`):
+/-- Generic budget prefix invariant (`Aleph.FiniteMemoryHorizonBounds.spending_prefix_invariant`):
 if every step preserves `budget (k + 1) + cost k ≤ budget k`, cumulative spending
 plus remaining budget never exceeds the initial stock. -/
 theorem Budget.prefix_bound (budget cost : Nat → Nat) (L : Nat)
@@ -787,12 +787,12 @@ end MergeTheorem
 
 section CompilationBridge
 
-/-- Generic total first-order fold (`Paper000Relational.runWord`). -/
+/-- Generic total first-order fold (`Aleph.FiniteMemoryHorizonBounds.runWord`). -/
 def runWord {X A : Type} (step : X → A → X) (x : X) : List A → X
   | [] => x
   | a :: rest => runWord step (step x a) rest
 
-/-- Preservation lemma for codegen (`Paper000Relational.run_updates_commute`):
+/-- Preservation lemma for codegen (`Aleph.FiniteMemoryHorizonBounds.run_updates_commute`):
 any commuting state projection preserves step semantics across every finite word. -/
 theorem run_updates_commute {X A M : Type} (step : X → A → X)
     (memory : X → M) (update : M → A → M)

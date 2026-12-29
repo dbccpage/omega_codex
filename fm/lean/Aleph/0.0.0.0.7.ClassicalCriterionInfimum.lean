@@ -1,18 +1,21 @@
-import Aleph.«0.0.0.0.1.Relation»
+import Aleph.«0.0.0.0.2.Relation»
 
 /-!
 # Aleph.Relation.ClassicalCriterionInfimum — classical finite nested infimum
 
 AuthorityEffect: None.
 
-Isolated from `Aleph.«0.0.0.0.1.Relation»` so that the core relational
+Isolated from `Aleph.«0.0.0.0.2.Relation»` so that the core relational
 interface stays free of `Classical.choice`. For a fixed finite candidate list
 and a nested sequence of predicates (`CriterionRefines P (n + 1) n`), if every
 stage has a survivor, classical reasoning supplies a survivor of all stages.
-No stopping-time bound is produced.
+This is the classical finite-intersection-property (FIP) compactness lemma on
+a fixed finite candidate list. No stopping-time bound is produced.
 
 Terms: `Classical.byContradiction` and `Classical.not_forall` (via `classical`).
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Relation
 

@@ -1,7 +1,15 @@
 import Aleph.«0.1.5.0.0.ReportCapacity»
-import Aleph.«0.2.4.9.0.InstitutionRecovery»
 
-/-! Report descent, tests, and minimum finite widths for one edge and the five-cycle. -/
+/-!
+# Report descent, tests, and minimum finite widths
+
+AuthorityEffect: None.
+
+Report descent on quotients and supplied sections (using
+`Aleph.Obstruction.FiberConstant`/`RealizedReportFiber` directly without any
+forward import), observation budgets, and minimum report widths (2 for one
+edge, 3 for the five-cycle).
+-/
 set_option autoImplicit false
 
 namespace Anomalon.Reports
@@ -9,7 +17,7 @@ universe u v w
 
 def FibreConstant {X : Type u} {P : Type v} {Y : Type w}
     (rep : X → P) (need : X → Y) : Prop :=
-  InstitutionalReasoning.FiberConstant rep need
+  Aleph.Obstruction.FiberConstant rep need
 
 def Decodes {X : Type u} {P : Type v} {Y : Type w}
     (rep : X → P) (need : X → Y) (decode : P → Y) : Prop :=
@@ -43,8 +51,12 @@ def fibreMk {X : Type u} {P : Type v} (rep : X → P) (x : X) : FibreQuot rep :=
 
 theorem quotient_decoder_iff {X : Type u} {P : Type v} {Y : Type w}
     (rep : X → P) (need : X → Y) :
-    FibreConstant rep need ↔ Factors (fibreMk rep) need :=
-  (InstitutionalReasoning.recoverable_iff_fiber_constant rep need).symm
+    FibreConstant rep need ↔ Factors (fibreMk rep) need := by
+  constructor
+  · intro h
+    exact ⟨Quot.lift need h, fun _ => rfl⟩
+  · rintro ⟨d, hd⟩ x y hxy
+    exact (hd x).symm.trans ((congrArg d (Quot.sound hxy)).trans (hd y))
 
 -- A supplied section yields a total decoder on raw reports, without choice.
 theorem decoder_iff_of_section {X : Type u} {P : Type v} {Y : Type w}
@@ -249,3 +261,33 @@ theorem c5_faithful_unary_words : Faithful C5Edge unaryC5Report := by
   exact color3_proper a b edge (Fin.eq_of_val_eq (unaryCode_injective sameWord))
 
 end Anomalon.FiniteReports
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Anomalon.FiniteReports.C5Edge_irrefl
+#print axioms Anomalon.FiniteReports.C5Edge_symm
+#print axioms Anomalon.FiniteReports.c5_faithful_unary_words
+#print axioms Anomalon.FiniteReports.c5_minimum_three
+#print axioms Anomalon.FiniteReports.c5_width_lower_bound
+#print axioms Anomalon.FiniteReports.color3_explicit
+#print axioms Anomalon.FiniteReports.color3_proper
+#print axioms Anomalon.FiniteReports.colorOne_proper
+#print axioms Anomalon.FiniteReports.faithful_iff_proper
+#print axioms Anomalon.FiniteReports.single_edge_minimum_two
+#print axioms Anomalon.FiniteReports.single_edge_width_lower_bound
+#print axioms Anomalon.FiniteReports.unaryCode_injective
+#print axioms Anomalon.Observations.collapsed_of_no_tests
+#print axioms Anomalon.Observations.empty_observations_control
+#print axioms Anomalon.Observations.no_demand_quiescent
+#print axioms Anomalon.Observations.obstruction_iff_demand
+#print axioms Anomalon.Observations.one_observation_separates
+#print axioms Anomalon.Observations.rounds_le_budget
+#print axioms Anomalon.Observations.strict_decrease_budget
+#print axioms Anomalon.Reports.changed_result_requires_changed_support
+#print axioms Anomalon.Reports.collision_blocks_decoder
+#print axioms Anomalon.Reports.complete_receipt_succeeds
+#print axioms Anomalon.Reports.constant_receipt_fails
+#print axioms Anomalon.Reports.decoder_iff_of_section
+#print axioms Anomalon.Reports.decodes_fibreConstant
+#print axioms Anomalon.Reports.obstruction_blocks_decoder
+#print axioms Anomalon.Reports.quotient_decoder_iff

@@ -336,9 +336,93 @@ theorem empty_source_no_factors :
 #print axioms empty_source_no_factors
 #print axioms demand_descends_to_realized_fibers
 #print axioms realized_fiber_decode_iff
-#print axioms fiber_constant_of_no_O_decidable
-#print axioms factors_of_fiber_constant_of_section
-#print axioms factors_of_fiber_constant_of_decidable_image
+
+/-- Two functions agree on equal reports. -/
+abbrev FiberConstant {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) : Prop :=
+  ∀ a b, pi a = pi b → need a = need b
+
+/-- A demand recovers from the realized report quotient (no inhabitedness premise). -/
+abbrev Recoverable {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) : Prop :=
+  ∃ decode : RealizedReportFiber pi → Q,
+    ∀ a, decode (Quotient.mk (ReportKernel pi) a) = need a
+
+/-- Alias of `RealizedReportFiber` (matching the quotient-image terminology of `0.2.3.1.*`). -/
+abbrev Image {X : Type u} {R : Type v} (pi : Report X R) := RealizedReportFiber pi
+
+/-- Canonical projection onto `Image pi`. -/
+abbrev compress {X : Type u} {R : Type v} (pi : Report X R) (x : X) : Image pi :=
+  Quotient.mk (ReportKernel pi) x
+
+/-- Recoverability on realized report fibers is equivalent to fiber constancy. -/
+theorem recoverable_iff_fiberConstant {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) :
+    Recoverable pi need ↔ FiberConstant pi need :=
+  realized_fiber_decode_iff pi need
+
+/-- Compatibility alias for `recoverable_iff_fiberConstant`. -/
+theorem recoverable_iff_fiber_constant {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) :
+    Recoverable pi need ↔ FiberConstant pi need :=
+  recoverable_iff_fiberConstant pi need
+
+/-- Kernel pair of a report `pi : X → R`, i.e. the pullback `X ×_R X`. -/
+abbrev KernelPair {X : Type u} {R : Type v} (pi : Report X R) :=
+  { p : X × X // pi p.1 = pi p.2 }
+
+/-- Uniqueness of any decoder factoring a demand through `RealizedReportFiber pi`. -/
+theorem realized_fiber_decode_unique {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q)
+    {d₁ d₂ : RealizedReportFiber pi → Q}
+    (h₁ : ∀ a, d₁ (Quotient.mk (ReportKernel pi) a) = need a)
+    (h₂ : ∀ a, d₂ (Quotient.mk (ReportKernel pi) a) = need a) : d₁ = d₂ :=
+  funext fun q => Quotient.inductionOn q fun a => (h₁ a).trans (h₂ a).symm
+
+/-- Universal property: `RealizedReportFiber pi` is the coequalizer of the
+two projections `fst, snd : KernelPair pi → X`. -/
+theorem realizedReportFiber_isCoequalizer {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) :
+    (∀ e : KernelPair pi, need e.1.1 = need e.1.2) ↔
+    ∃ decode : RealizedReportFiber pi → Q,
+      (∀ a, decode (Quotient.mk (ReportKernel pi) a) = need a) ∧
+      ∀ decode', (∀ a, decode' (Quotient.mk (ReportKernel pi) a) = need a) →
+        decode' = decode := by
+  constructor
+  · intro h
+    obtain ⟨decode, hdec⟩ := demand_descends_to_realized_fibers pi need
+      (fun a b hab => h ⟨(a, b), hab⟩)
+    exact ⟨decode, hdec, fun decode' hdec' => realized_fiber_decode_unique pi need hdec' hdec⟩
+  · rintro ⟨decode, hdec, _⟩ ⟨⟨a, b⟩, hab⟩
+    exact (realized_fiber_decode_iff pi need).mp ⟨decode, hdec⟩ a b hab
+
+/-- Canonical surjection (epimorphism) onto `RealizedReportFiber pi`. -/
+def realizedProjection {X : Type u} {R : Type v} (pi : Report X R) (x : X) :
+    RealizedReportFiber pi :=
+  Quotient.mk (ReportKernel pi) x
+
+/-- Canonical injection (monomorphism) from `RealizedReportFiber pi` into `R`. -/
+def realizedInclusion {X : Type u} {R : Type v} (pi : Report X R) :
+    RealizedReportFiber pi → R :=
+  Quotient.lift pi (fun _ _ h => h)
+
+/-- Canonical epi–mono image factorization `pi = realizedInclusion pi ∘ realizedProjection pi`. -/
+theorem realized_epi_mono_factorization {X : Type u} {R : Type v} (pi : Report X R) :
+    (∀ x, realizedInclusion pi (realizedProjection pi x) = pi x) ∧
+    Function.Surjective (realizedProjection pi) ∧
+    Function.Injective (realizedInclusion pi) := by
+  refine ⟨fun _ => rfl, ?_, ?_⟩
+  · intro q
+    exact Quotient.inductionOn q fun x => ⟨x, rfl⟩
+  · intro q₁ q₂ heq
+    refine Quotient.inductionOn₂ q₁ q₂ (fun a b hab => ?_) heq
+    exact Quotient.sound hab
+
+#print axioms recoverable_iff_fiberConstant
+#print axioms recoverable_iff_fiber_constant
+#print axioms realized_fiber_decode_unique
+#print axioms realizedReportFiber_isCoequalizer
+#print axioms realized_epi_mono_factorization
 
 
 /-- Bridge: MinusOne's kernel obstruction and the functional obstruction

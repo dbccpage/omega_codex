@@ -385,7 +385,7 @@ def IsRelAuto (r : Bool → Bool → Prop) (f : Bool → Bool) : Prop :=
 theorem d2_autos (f : Bool → Bool)
     (hiff : ∀ x y, PrimDiff.D2 x y ↔ PrimDiff.D2 (f x) (f y)) :
     f false = false ∧ f true = true :=
-  let fixes := PrimDiff.oriented_rigid f (fun x y => (hiff x y).mp)
+  let fixes := PrimDiff.oriented_rigid_of_preserves f (fun x y => (hiff x y).mp)
   ⟨fixes false, fixes true⟩
 
 /-- The swap preserves and reflects `S2` (reused from `PrimDiff`). -/
