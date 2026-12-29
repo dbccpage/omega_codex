@@ -1,0 +1,61 @@
+{
+  "input": "Deliver two exact clerical/verification artifacts: (1) In adversarial_notes, write ready-to-paste Markdown entries for docs/antibody_catalog.md covering the 4 Wave-9 antibodies (AB-PHEN-13: AB_BIT_NOT_NULL_FIBRE, AB-PHEN-14: AB_FIXED_COPY_NOT_SWITCH, AB-PHEN-15: AB_LABEL_CHANGE_NOT_PHYSICAL_COUPLING, AB-PHEN-16: AB_CAND_FIXED_NULL_QUANTIFIER) plus two new M4 antibodies: AB-PHEN-17: AB_BUNDLE_DECK_INVERSION (non-product bundle still admitting vertical automorphism) and AB-PHEN-18: AB_SUBSECTION_DARK_COPY (rigid bundle still admitting single-section subtype restriction Image(s) =~ U), along with the final Claim Hygiene ledger verdict keeping CH-11, UM-07, SD-08A, SD-08C, and SD-08D strictly OPEN_BRIDGE (metaphysical selection among Forks A, B, and C stays open), pairing them with new LEAN4_CHECKED rows CH-12 and UM-09 for the Fork A/B/C Three-Way Exhaustion & Conditional Independence theorems, and explicitly mapping UM-06's 4th pillar (Qualia stalk/acquaintance FirstPersonEncounterTerms / LocalGlobalObstructionSchema) so UM-06 upgrades CANDIDATE -> LEAN4_CHECKED on declared external 4-pillar Terms; (2) In python_exact_witness, write an exact zero-float Python script enumerating surjective maps p : Fin 4 -> Fin 2 with projectable deterministic transitions to verify that every rigid lift still admits either a 2-element invariant section copy or a transient stalk.",
+  "instructions": "You are the Antibody Catalog & Final Verdict Editor. Set lean_module_source to \"\" and theorem_names to []. Put an executable zero-float Python finite-model enumerator in python_exact_witness (zero float literals, zero float() calls). Keep Claim Hygiene (AB-GOV-01: use bounded verbs such as establishes, shows, or checks rather than broad epistemic certainty or hype modifiers) and Terms discipline (AB-GOV-02: use terms/Terms for what must hold between parties). Emit strict schema JSON.",
+  "model": "gpt-5.4-mini",
+  "reasoning": {
+    "effort": "low"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

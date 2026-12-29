@@ -1,0 +1,35 @@
+{
+  "checked_utc": "2026-11-19T05:37:36.3415006Z",
+  "composition_32_cases": {
+    "passed": 32,
+    "total": 32,
+    "all_passed": true
+  },
+  "reindexing_32_cases": {
+    "passed": 32,
+    "total": 32,
+    "all_passed": true
+  },
+  "counterexample_non_bijective": {
+    "chi_f": 1,
+    "breaks_xor_law": true,
+    "chi_gf": 1,
+    "chi_g": 1
+  },
+  "counterexample_changed_middle": {
+    "breaks_xor_law": true,
+    "chi_uv": 1,
+    "chi_uw": 1,
+    "chi_vprime_w": 1
+  },
+  "g04_three_row_collision": {
+    "distinct_targets": 3,
+    "exact_decoder_exists": false,
+    "distinct_inputs": 1
+  },
+  "enriched_report_concordance_8_cases": {
+    "passed": 8,
+    "total": 8,
+    "all_passed": true
+  }
+}

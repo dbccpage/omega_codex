@@ -1,0 +1,61 @@
+{
+  "input": "Attack hidden circularity in both Fork A and Fork B over finite models directly using Chalmers.Core ('import Init', 'import ChalmersCore', 'open Chalmers.Core', without redefining shared Chalmers.Core types locally).\n\nExact exported Chalmers.Core API signatures:\n- IsBijection {alpha : Type} (f g : alpha -> alpha) : Prop\n- structure IntrinsicBundleLift (E U I O : Type) where (proj : E -> U) (stepE : E -> I -> E) (stepU : U -> I -> U) (outE : E -> O) (outU : U -> O) (surj : forall u : U, Exists fun e : E => proj e = u)\n- IntrinsicBundleLift.StepProjectable; IntrinsicBundleLift.OutProjectable; IntrinsicBundleLift.VerticalAuto; IntrinsicBundleLift.HasSection\n- structure FirstPersonEncounterTerms where (sealedAccountConfirmed excludesTwoStateComparator allNullExcluded : Bool)\n- closedEncounterTerms : FirstPersonEncounterTerms; publicOnlyEncounterTerms : FirstPersonEncounterTerms\n- FirstPersonEncounterTerms.closesStalk (enc : FirstPersonEncounterTerms) (pi : EnactedCarrierPi) : Bool\n- structure ConstitutiveBridgeCandidate (Pi V X : Type); SurvivesNTBijection\n\nEstablish constructively: (1) theorem rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states: on finite IntrinsicBundleLift E U I O with StepProjectable and OutProjectable, given a closed section sec : U -> E (HasSection and stepE (sec u) i = sec (stepU u i)), show that restricting to the single-section subtype E_sub = { e : E // Exists fun u => sec u = e } yields an operational copy isomorphic to U (recreating the U x {0} deletion dark copy via subtype restriction Image(sec) =~ U rather than fiber inversion, AB-PHEN-18); AND exhibit a finite rigid bundle p : Fin 4 -> Fin 2 with fiber size >= 2 over reachable states, StepProjectable + OutProjectable transitions, trivial VerticalAuto (Aut_U(E) = {id}), and a transient stalk collapsing into an invariant section copy; (2) theorem disguised_acquaintance_index_is_equivalent_to_external_terms_row: show constructively that any predicate/valuation on EnactedCarrierPi x Bool (or U x Bool) separating (u, true) from (u, false) while respecting physical relabeling invariance (AB-PHEN-08) is constructively inter-derivable with supplying an explicit external observer-indexed Terms / FirstPersonEncounterTerms valuation.",
+  "instructions": "You are Black Rod / Symmetry Hunter attacking hidden circularity in Fork A and Fork B in Lean 4.33.0. Emit ONLY strict schema JSON. Begin lean_module_source with 'import Init\\nimport ChalmersCore\\nopen Chalmers.Core'. DO NOT redefine EnactedCarrierPi, IntrinsicBundleLift, ConstitutiveBridgeCandidate, FirstPersonEncounterTerms, or SurvivesNTBijection locally. Constructive proofs only; NEVER write substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'unsafe ', 'partial ', or '#eval' anywhere in lean_module_source, and DO NOT write '#print axioms' in lean_module_source; include any namespace prefix in theorem_names; zero float literals and zero float() calls in python_exact_witness. ChalmersCore structures do NOT have @[ext] lemmas.",
+  "model": "fugu-max",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

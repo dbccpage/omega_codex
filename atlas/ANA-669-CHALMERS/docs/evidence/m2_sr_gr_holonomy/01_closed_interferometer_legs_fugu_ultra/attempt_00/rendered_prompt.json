@@ -1,0 +1,61 @@
+{
+  "input": "Target claims: SD-02A, SD-05A, SD-05B, SD-08B. Extend the static-hold Rindler vs Schwarzschild V^2 = 1/2 clock collision to a closed 4-leg discrete interferometer (splitLeg -> upperTravelLeg / lowerRecombLeg -> holdLeg -> recombine) with 6-element S3 discrete frame transports and exact algebraic phase/clock arithmetic. Formalize in Init-only Lean 4.33.0: (1) ClosedInterferometerLoop and PlaquetteConnection types with vertex-local S3 gauge/frame group action R(g) at the 4 vertices; (2) concrete srBoostDiamondLoop (K = 0 rational Pythagorean boost legs (3,4,5) / (5,12,13) with nontrivial closed-loop proper-time difference yet trivial closed-loop curvature plaquette holonomy K = e) and grTidalPlaquetteLoop (K != e contractible tidal plaquette holonomy [s01, s12] = c021); (3) theorem sr_boost_diamond_zero_curvature_holonomy and theorem gr_tidal_plaquette_regauging_invariant showing K = e vs K != e separation is invariant across all 6^4 = 1296 local vertex regaugings (g0, g1, g2, g3); and (4) theorem closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings exhibiting concrete finite witnesses that collide on static-hold visibility (V^2 = 1/2) yet separate on closed-loop recombination holonomy across all vertex regaugings. Provide an exact fractions.Fraction / integer verification script in python_exact_witness.",
+  "instructions": "You are a constructive Lean 4.33.0 mathematical physicist. Emit ONLY a JSON object matching the required schema. Rules for lean_module_source: (1) 'import Init' ONLY; (2) constructive proofs only (prefer decide, rfl, omega, explicit cases); (3) CRITICAL RAW-TEXT FILTER: never write the substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'axiom', 'unsafe', 'partial', '#eval', 'extern', or 'implemented_by' anywhere in lean_module_source, not even inside comments; (4) declare theorems at top level (or give fully qualified namespace names in theorem_names) so '#print axioms <name>' appended at EOF succeeds; (5) python_exact_witness must use exact integer or fractions.Fraction arithmetic with zero float literals, zero complex literals, and zero float() calls.",
+  "model": "fugu-ultra",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

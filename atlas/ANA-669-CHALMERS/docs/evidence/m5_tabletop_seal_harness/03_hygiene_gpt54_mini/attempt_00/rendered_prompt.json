@@ -1,0 +1,61 @@
+{
+  "input": "Audit the strict epistemic boundary between offline preregistration software readiness (M5-Harness commitment sealer, AB-PHYS-09 postselection gate, AB-PHYS-13 exact integer covariance gate) and unperformed empirical trials: verify that CH-01, QP-03, SD-04B, and GR-08 remain strictly EMPIRICAL_HYPOTHESIS with 0 live human or hardware trials claimed, use Terms vocabulary (Terms, supplies_terms, holds_on) with zero forbidden hype or presupposition words, state explicit (task, comparison class, cost/score measure) triples on bounds, and provide a 4-point Claim Hygiene summary in adversarial_notes.",
+  "instructions": "You are the Claim Hygiene and Terms lexicon auditor for M5-Harness. Return strict JSON matching the schema. Leave lean_module_source as the empty string \"\" and theorem_names as []. In python_exact_witness, write a short stdlib Python snippet using ONLY int, bool, fractions.Fraction, and re (ZERO float literals, ZERO float() calls) that checks claim-status tags and forbidden vocabulary.",
+  "model": "gpt-5.4-mini",
+  "reasoning": {
+    "effort": "low"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

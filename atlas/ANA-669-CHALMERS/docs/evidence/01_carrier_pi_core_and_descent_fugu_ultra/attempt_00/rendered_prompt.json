@@ -1,0 +1,61 @@
+{
+  "input": "Target claim: UM-06A (upgrading operational four-shadow carrier CANDIDATE to LEAN4_CHECKED while keeping UM-06 Qualia stalk/acquaintance CANDIDATE for M4). Using 'import Init' and 'import ChalmersCore' ('open Chalmers.Core') WITHOUT redefining EnactedCarrierPi locally, work directly on Chalmers.Core.EnactedCarrierPi, Chalmers.Core.PiShadowTerms, fullShadowTerms, bareShadowTerms, piStarFlat, piStarTidal, projectQM, projectSR, projectGR, projectMind, and LocalGlobalObstructionSchema.\n\nExact exported Chalmers.Core API signatures:\n- structure QSqrt2 where (a : Int) (b : Int); QSqrt2.ltBool (x y : QSqrt2) : Bool; QSqrt2.leBool (x y : QSqrt2) : Bool\n- structure QSqrt2I where (re : QSqrt2) (im : QSqrt2)\n- inductive S3 | e | s01 | s12 | s02 | c012 | c021; inductive PhaseMu4 | p1 | pI | pNeg1 | pNegI\n- inductive ReflMode | direct | inverted | faultZ; evalReflMode : ReflMode → Bool → Bool → Bool; classifyMode : ReflMode → ReflMode; structure ReflState9 where (rho : ReflMode) (selfTag : ReflMode)\n- inductive ReflInput | eval (x z : Bool) | warrant (vAtX1 auth : Bool) | perturb (target : ReflMode) | selfAudit\n- structure LocalGlobalObstructionSchema (State LocalReport Target : Type) where (localProj : State → LocalReport) (globalTarget : State → Target) (witnessA : State) (witnessB : State) (localAgree : localProj witnessA = localProj witnessB) (targetDiffer : globalTarget witnessA ≠ globalTarget witnessB)\n- structure LorentzLeg where (dt dx dtau : Int); LorentzLeg.validTimelike (l : LorentzLeg) : Bool\n- structure PlaquetteConnection where (uSplit uUpper uHold uLower : S3); PlaquetteConnection.holonomy : PlaquetteConnection → S3\n- structure ErasedConnectionLoopRecord where (splitLeg upperTravelLeg holdLeg lowerRecombLeg : LorentzLeg) (recombPhase : PhaseMu4)\n- structure PiShadowTerms where (qmPhaseTerms srCausalTerms grHolonomyTerms mindLocusTerms : Bool); fullShadowTerms := ⟨true, true, true, true⟩; bareShadowTerms := ⟨false, false, false, false⟩\n- structure EnactedCarrierPi where (occLeft occRight : Nat) (carriedTouch : Bool) (splitLeg upperTravelLeg holdLeg lowerRecombLeg : LorentzLeg) (conn : PlaquetteConnection) (recombPhase : PhaseMu4) (baseQutrit : Fin 3) (qmGhzQuantumNum8 qmGhzClassicalCap8 : QSqrt2) (qmLocusBMarginal : QSqrt2I) (locusAStamp locusBStamp : Bool) (reflState : ReflState9) (announcedCmd : ReflMode)\n- eraseCarrierConnection : EnactedCarrierPi → ErasedConnectionLoopRecord; EnactedCarrierPi.closedLoopPPlusNum4 : EnactedCarrierPi → Int; EnactedCarrierPi.properTimeDiff : EnactedCarrierPi → Int\n- structure QMShadowView where (activeWinNum8 : QSqrt2) (locusBMarginal : QSqrt2I) (recombPhase : Option PhaseMu4)\n- structure SRShadowView where (coordSpans : (Int × Int) × (Int × Int) × (Int × Int) × (Int × Int)) (properTimeDiff : Option Int)\n- structure GRShadowView where (erasedLoop : ErasedConnectionLoopRecord) (assignedHolonomy : Option S3) (detectorPPlusNum4 : Option Int)\n- structure MindShadowView where (activeTag : ReflMode) (locusAStamp : Option Bool) (carriedTouch : Option Bool)\n- projectQM : PiShadowTerms → EnactedCarrierPi → QMShadowView; projectSR : PiShadowTerms → EnactedCarrierPi → SRShadowView; projectGR : PiShadowTerms → EnactedCarrierPi → GRShadowView; projectMind : PiShadowTerms → EnactedCarrierPi → MindShadowView\n- piStarFlat : EnactedCarrierPi (has splitLeg=⟨65,39,52⟩, upperTravelLeg=⟨65,-39,52⟩, holdLeg=⟨65,-25,60⟩, lowerRecombLeg=⟨65,25,60⟩, properTimeDiff=-16, conn=⟨.s01,.s12,.s12,.s01⟩ with holonomy=.e and closedLoopPPlusNum4=4, qmGhzQuantumNum8=⟨5,1⟩, qmGhzClassicalCap8=⟨6,0⟩, reflState=⟨.faultZ,.direct⟩, announcedCmd=.direct); piStarTidal := { piStarFlat with conn := ⟨.s12, .s01, .s12, .s01⟩ } (holonomy=.c021, closedLoopPPlusNum4=2).\n\nProve: (1) theorem pi_concrete_inhabited_and_well_typed exhibiting concrete Chalmers.Core.EnactedCarrierPi instances (piStarFlat and piStarTidal under fullShadowTerms) simultaneously inhabiting nontrivial QM GHZ advantage (QSqrt2.ltBool ⟨6, 0⟩ (projectQM fullShadowTerms piStarFlat).activeWinNum8 = true), SR proper-time asymmetry (piStarFlat.splitLeg.validTimelike = true, (projectSR fullShadowTerms piStarFlat).properTimeDiff = some (-16)), GR assigned plaquette holonomy separation ((projectGR fullShadowTerms piStarFlat).assignedHolonomy = some .e ∧ (projectGR fullShadowTerms piStarFlat).detectorPPlusNum4 = some 4 vs (projectGR fullShadowTerms piStarTidal).assignedHolonomy = some .c021 ∧ (projectGR fullShadowTerms piStarTidal).detectorPPlusNum4 = some 2), and Mind 2-query faultZ identification ((projectMind fullShadowTerms piStarFlat).activeTag = .faultZ vs bareShadowTerms .direct); (2) theorem four_shadows_share_local_global_obstruction proving Nonempty (LocalGlobalObstructionSchema EnactedCarrierPi QMShadowView QSqrt2) ∧ Nonempty (LocalGlobalObstructionSchema EnactedCarrierPi SRShadowView Int) ∧ Nonempty (LocalGlobalObstructionSchema EnactedCarrierPi GRShadowView (S3 × Int)) ∧ Nonempty (LocalGlobalObstructionSchema EnactedCarrierPi MindShadowView (ReflMode × Bool × Bool)) by instantiating LocalGlobalObstructionSchema with stripped localProj (projectQM/SR/GR/Mind with that shadow's term set to false) vs full globalTarget on concrete EnactedCarrierPi witness pairs.",
+  "instructions": "You are Principal Type Theorist proving operational descent on the shared unified primitive carrier Chalmers.Core.EnactedCarrierPi in Lean 4.33.0. Emit ONLY strict schema JSON. Rules: begin lean_module_source with 'import Init\\nimport ChalmersCore\\nopen Chalmers.Core'; DO NOT redefine EnactedCarrierPi or PiShadowTerms locally—prove all theorems directly over Chalmers.Core.EnactedCarrierPi, Chalmers.Core.PiShadowTerms, projectQM, projectSR, projectGR, and projectMind; constructive proofs only; NEVER write substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'unsafe ', 'partial ', or '#eval' anywhere in lean_module_source (not even in comments), and DO NOT write '#print axioms' in lean_module_source (the harness appends '#print axioms <thm>' automatically using theorem_names, so include any namespace prefix in theorem_names); zero float literals and zero float() calls in python_exact_witness.",
+  "model": "fugu-ultra",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "input": "Construct explicit adversarial counterexamples in Init-only Lean 4.33.0 (namespace M5Opponent) and exact zero-float Python across M-ORB-PAD (QP-03), C-RIM-FRESH (CH-01), and unannounced coupling-shift (SD-04B): (1) Retrospective unsealed testimony forgery (DER-16571: sealedBeforeReview = false, confirmedAtReadback = false, commitTick >= reviewTick, payload hash tamper, or Answer.noticedLater) attempting to mimic a valid pre-review account, and show the seal gate rejects every forgery while admitting a valid preregistered dry-run witness; (2) Selective missed-click postselection (AB-PHYS-09) where dropping non-coincident/missed slots inflates apparent win rate on retained trials (e.g. 4/4 on retained subset vs 6/8 = 3/4 across all 8 scheduled slots, or postselected CHSH 4 vs all-slot 3/2), and show the scheduled-slot completeness gate rejects any dropped-trial denominator while admitting fair-fallback / bit-0-fallback full-denominator logs; (3) Correlated paired-error covariance attack (AB-PHYS-13: shared hidden fair sign Z in {-1, +1} with rA = Z * ellA * kA and rB = Z * ellB * kB where marginal sums vanish sumA = 0 and sumB = 0 yet cleared-denominator covariance N * sumAB - sumA * sumB != 0) plus C-RIM-FRESH initial-word postselection and SD-04B unannounced-shift yoked-replay leakage, proving the exact integer gates reject every attack while admitting clean synthetic dry-run controls.",
+  "instructions": "You are Black Rod / Jester, an adversarial protocol red-teamer in Init-only Lean 4.33.0 and exact zero-float Python. Return strict JSON matching the schema. CRITICAL GATES: (1) In lean_module_source, use ONLY 'import Init' (no Std, no Mathlib; prefer finite types, Bool/Int/Nat, decide, rfl, cases, omega). (2) NEVER write any of the forbidden substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'axiom', 'unsafe', 'partial', or '#eval' ANYWHERE in lean_module_source, NOT EVEN INSIDE COMMENTS. (3) List exact fully-qualified theorem names in theorem_names (e.g. 'M5Opponent.retrospective_forgery_rejected' if inside 'namespace M5Opponent') and do NOT put '#print axioms' in lean_module_source. (4) In python_exact_witness, use ZERO floating-point literals and ZERO float() calls (use int, bool, fractions.Fraction, hashlib.sha256).",
+  "model": "gpt-6.2-sol",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "input": "Target claims: UM-06A, SD-08A, CH-11, UM-07. Close PR #517 Gap 3 directly in Lean 4 on Chalmers.Core.EnactedCarrierPi ('import Init', 'import ChalmersCore', 'open Chalmers.Core', without redefining EnactedCarrierPi locally): instantiate finite selective Kraus / weighted stochastic transition kernels on EnactedCarrierPi × Bool (using Dist α := List (α × Nat), mapDist, scaleDist, bindDist, eventWeight, AdaptiveProtocol, runKernel, liftKernel, liftReadout from Chalmers.Core paired with exact branch weights, S3 regauge updates pi.regauge g, and locus-write mutations pi.mindLocalStep st inp). Prove constructively (without noncomputable defs if possible, using structural recursion on AdaptiveProtocol): (1) theorem pi_kraus_product_lift_preserves_all_branch_weights: any EnactedCarrierPi-factoring selective instrument on EnactedCarrierPi × Bool produces identical multi-step protocol outcome weight distributions from (pi, true) and (pi, false) for every finite AdaptiveProtocol; (2) theorem pi_kraus_factors_iff_full_selective_trace_invariant: under full post-outcome state observability on EnactedCarrierPi, independence of branch weights and post-measurement EnactedCarrierPi states from Bool is constructively equivalent to EnactedCarrierPi-factorization of the selective instrument.",
+  "instructions": "You are Symmetry Hunter closing PR #517 Gap 3 on Chalmers.Core.EnactedCarrierPi in Lean 4.33.0. Emit ONLY strict schema JSON. Begin lean_module_source with 'import Init\\nimport ChalmersCore\\nopen Chalmers.Core'; DO NOT redefine EnactedCarrierPi locally; never write substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'unsafe ', 'partial ', or '#eval' anywhere in lean_module_source, and DO NOT write '#print axioms' in lean_module_source; list exact theorem names (including any namespace prefix) in theorem_names; zero float literals in python_exact_witness.",
+  "model": "gpt-6.2-sol",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

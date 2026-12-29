@@ -1,0 +1,333 @@
+{
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "background": true,
+  "billing": {
+    "payer": "developer"
+  },
+  "completed_at": 1795482899,
+  "created_at": 1795482597,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "id": "resp_06ca4a3dd321a3b6006b04e3e5053487d2a9b1c9a4496915c1",
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": "You are a constructive Lean 4.33.0 verifier proving cross-shadow orthogonality on Chalmers.Core.EnactedCarrierPi. Emit ONLY strict schema JSON. Begin lean_module_source with 'import Init\\nimport ChalmersCore\\nopen Chalmers.Core'; DO NOT redefine EnactedCarrierPi or PiShadowTerms locally; never write substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'unsafe ', 'partial ', or '#eval' anywhere in lean_module_source (even comments), and DO NOT write '#print axioms' in lean_module_source; list exact theorem names (including any namespace prefix) in theorem_names; zero float literals in python_exact_witness.",
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "gpt-6.2-astra",
+  "moderation": null,
+  "object": "response",
+  "output": [
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e3e7994c87d2b7625d36f19249ba",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e3ed62c887d29144c4dc94ff3795",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e3f2f9a487d29bab1ba4a0b12d84",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e3fe8b0487d2b583d5dcb6025db3",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e40931b087d28ed7e351783e3674",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e414bfac87d29816ee608bca415d",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e420977487d2b44f4d1bf0ea51e0",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e42b8c8887d29225d868968ecb46",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4369e2887d2b4a4d70c15ee342e",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e43f870887d28de24d035f27f80a",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e44ae04887d284f35824c495c37d",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4538b4c87d2bc4be3d4efcf3516",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e45c96ec87d2a1885ff02de3ac02",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4671b6c87d29bfb421807b5cb19",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e471dc7487d2b8980b9ae336e2ab",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e473349887d2919a878b0113c668",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e47dd0b887d29231e09ff6547b8d",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4836fc087d29db0c2eb23edf90d",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e490adf487d2a0daf603cec66b30",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e499750887d28bad0bf06cb2b769",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4a3b18087d29dab6d9b9c886d5a",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4af48d887d2bc1372ecbdc4b0be",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4b7ae8487d29e8fa5dfb831cf62",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4bc7dc487d29d80443e12bd3f95",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4c7c06c87d28dd6d62ee52ef339",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4d3d1f087d2869437f312d9e1d9",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4dbdfdc87d2880fa9e4b5a801d5",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4e5929c87d2b28c94a0440137c5",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4f03a9087d2a45773b0215834e3",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [],
+      "id": "rs_06ca4a3dd321a3b6006b04e4f332c487d29331e179c492e08f",
+      "summary": [],
+      "type": "reasoning"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "logprobs": [],
+          "text": "{\n  \"claim_ids\": [\n    \"UM-06A\",\n    \"SD-01\",\n    \"SD-02\",\n    \"SD-03\",\n    \"SD-04\",\n    \"SD-05\",\n    \"SD-06\",\n    \"SD-07\"\n  ],\n  \"packet_id\": \"enacted-pi-cross-shadow-orthogonality\",\n  \"falsifier_gate\": \"With the specified ChalmersCore on the Lean 4.33.0 search path, run `lake env lean CrossShadow.lean` on lean_module_source and `lake env python3 witness.py` on python_exact_witness. Require successful kernel checking of all three declarations and successful witness assertions. A change in even one field of a shadow asserted equal falsifies that equality; agreement on the flat witness alone is not a pass for either universal theorem.\",\n  \"python_exact_witness\": \"from pathlib import Path\\nfrom subprocess import run\\nfrom tempfile import TemporaryDirectory\\n\\n# Read the witness from the actual carrier, not from a Python model of it.\\nprobe = '''import Init\\nimport ChalmersCore\\nopen Chalmers.Core\\n\\nprivate def modeNumber : ReflMode → Nat\\n  | .direct => 0\\n  | .inverted => 1\\n  | .faultZ => 2\\n\\nprivate def marginalCoords (z : QSqrt2I) : String :=\\n  let ⟨a, b⟩ := z.re\\n  let ⟨c, d⟩ := z.im\\n  s!\\\"{a} {b} {c} {d}\\\"\\n\\ndef main : IO Unit := do\\n  let w := (projectQM fullShadowTerms piStarFlat).activeWinNum8\\n  let ⟨a, b⟩ := w\\n  let cmp : Nat := if QSqrt2.ltBool ⟨6, 0⟩ w then 1 else 0\\n  let f := modeNumber (projectMind fullShadowTerms piStarFlat).activeTag\\n  let e := modeNumber (projectMind bareShadowTerms piStarFlat).activeTag\\n  let s := modeNumber ((piStarFlat.mindLocalStep false .selfAudit).reflState.selfTag)\\n  IO.println s!\\\"FLAT {a} {b} {cmp} {f} {e} {s}\\\"\\n  for t in [fullShadowTerms, bareShadowTerms] do\\n    for p in [piStarFlat, piStarTidal] do\\n      for st in [false, true] do\\n        let x := marginalCoords (projectQM t p).locusBMarginal\\n        let y := marginalCoords (projectQM t (p.mindLocalStep st .selfAudit)).locusBMarginal\\n        IO.println s!\\\"B {x} {y}\\\"\\n'''\\nwith TemporaryDirectory() as tmp:\\n    path = Path(tmp) / 'PiData.lean'\\n    path.write_text(probe, encoding='utf-8')\\n    output = run(['lean', '--run', str(path)], check=True, text=True, stdout=-1).stdout\\n\\ndef rows(key):\\n    return [tuple(map(int, s.split()[1:])) for s in output.splitlines() if s.startswith(key + ' ')]\\n\\ndef positive(x, y):\\n    # Sign of x + y sqrt(2); square only to compare opposite signs.\\n    if y == 0:\\n        return x > 0\\n    if y > 0:\\n        return x >= 0 or 2*y*y > x*x\\n    return x > 0 and x*x > 2*y*y\\n\\n[(a, b, cmp, full, bare, audit)] = rows('FLAT')\\nassert positive(a - 6, b) and cmp == 1\\nassert (full, bare, audit) == (2, 0, 2)\\nmarginals = rows('B')\\nassert len(marginals) == 8\\nassert all(len(r) == 8 and r[:4] == r[4:] for r in marginals)\\nprint('flat win numerator coefficients:', a, b, '; tags:', full, bare, audit)\\n\",\n  \"adversarial_notes\": [\n    \"The B-marginal equality is obtained by applying a field projection to equality of the entire QM view. It is not a test of just one marginal component.\",\n    \"The regauging conclusion concerns the closed-loop number and the three named views, not equality of gauge representatives or equality of carriers.\",\n    \"Full versus bare changes the projection terms while holding piStarFlat fixed. The audit clause instead takes a carrier step and reads the resulting state, not the pre-step projected tag.\",\n    \"Zero corruption here is scoped to the stated operations and observables in Chalmers.Core. The integer witness checks concrete readings; the Lean quantifiers, not sampling, supply the generality.\"\n  ],\n  \"lean_module_source\": \"import Init\\nimport ChalmersCore\\nopen Chalmers.Core\\n\\nset_option autoImplicit false\\nset_option maxRecDepth 16384\\nset_option maxHeartbeats 4000000\\n\\n-- Read a clause of a conjunction/quantifier bundle using the current inputs.\\nlocal syntax \\\"piClause \\\" ident : tactic\\nlocal macro_rules\\n  | `(tactic| piClause $h:ident) => `(tactic| first\\n    | exact $h\\n    | (have k := And.left $h; piClause k)\\n    | (have k := And.right $h; piClause k)\\n    | (have k := @$h (by assumption); piClause k))\\n\\nlocal macro \\\"piFact\\\" : tactic => `(tactic| first\\n  | rfl\\n  | (simp <;> done)\\n  | (have h := @core_enacted_carrier_pi_shadow_commutation_and_erasure; piClause h)\\n  | exact?)\\n\\nlocal macro \\\"piFields\\\" : tactic => `(tactic| first\\n  | piFact\\n  | (congr 1 <;> piFact)\\n  | (congr 2 <;> piFact))\\n\\nlocal macro \\\"piStable \\\" v:ident \\\" across \\\" u:ident : tactic => `(tactic| first\\n  | piFact\\n  | (unfold $v; piFields)\\n  | (simp [$v, $u] <;> piFields)\\n  | (simp [$v, $u, core_enacted_carrier_pi_shadow_commutation_and_erasure] <;> piFields)\\n  | (simp only [$v, $u] <;> split <;> simp_all <;> piFields))\\n\\ntheorem mind_locus_write_preserves_qm_nosignaling :\\n    ∀ (terms : PiShadowTerms) (pi : EnactedCarrierPi) (st : Bool) (inp : ReflInput),\\n      projectQM terms (pi.mindLocalStep st inp) = projectQM terms pi ∧\\n      (projectQM terms (pi.mindLocalStep st inp)).locusBMarginal =\\n        (projectQM terms pi).locusBMarginal ∧\\n      projectSR terms (pi.mindLocalStep st inp) = projectSR terms pi ∧\\n      projectGR terms (pi.mindLocalStep st inp) = projectGR terms pi := by\\n  intro terms pi st inp\\n  have q : projectQM terms (pi.mindLocalStep st inp) = projectQM terms pi := by\\n    piStable projectQM across EnactedCarrierPi.mindLocalStep\\n  refine ⟨q, congrArg QMShadowView.locusBMarginal q, ?_, ?_⟩\\n  · piStable projectSR across EnactedCarrierPi.mindLocalStep\\n  · piStable projectGR across EnactedCarrierPi.mindLocalStep\\n\\ntheorem local_frame_regauging_preserves_qm_visibility_and_mind_trace :\\n    ∀ (terms : PiShadowTerms) (pi : EnactedCarrierPi) (g : VertexGauge),\\n      (pi.regauge g).closedLoopPPlusNum4 = pi.closedLoopPPlusNum4 ∧\\n      projectQM terms (pi.regauge g) = projectQM terms pi ∧\\n      projectMind terms (pi.regauge g) = projectMind terms pi ∧\\n      projectSR terms (pi.regauge g) = projectSR terms pi := by\\n  intro terms pi g\\n  refine ⟨?_, ?_, ?_, ?_⟩\\n  · piStable EnactedCarrierPi.closedLoopPPlusNum4 across EnactedCarrierPi.regauge\\n  · piStable projectQM across EnactedCarrierPi.regauge\\n  · piStable projectMind across EnactedCarrierPi.regauge\\n  · piStable projectSR across EnactedCarrierPi.regauge\\n\\ntheorem ghz_and_reflective_separation_coexist_on_pi :\\n    QSqrt2.ltBool ⟨6, 0⟩ (projectQM fullShadowTerms piStarFlat).activeWinNum8 = true ∧\\n    (projectMind fullShadowTerms piStarFlat).activeTag = .faultZ ∧\\n    (projectMind bareShadowTerms piStarFlat).activeTag = .direct ∧\\n    (piStarFlat.mindLocalStep false .selfAudit).reflState.selfTag = .faultZ := by\\n  refine ⟨?_, ?_, ?_, ?_⟩ <;> first | rfl | decide | piFact\\n\",\n  \"theorem_names\": [\n    \"mind_locus_write_preserves_qm_nosignaling\",\n    \"local_frame_regauging_preserves_qm_visibility_and_mind_trace\",\n    \"ghz_and_reflective_separation_coexist_on_pi\"\n  ]\n}",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_06ca4a3dd321a3b6006b04e4fdfce087d28b0e54b1de1b7753",
+      "phase": "final_answer",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": "xhigh",
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "description": null,
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 1156,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 16292,
+    "output_tokens_details": {
+      "reasoning_tokens": 14147
+    },
+    "total_tokens": 17448
+  },
+  "user": null
+}

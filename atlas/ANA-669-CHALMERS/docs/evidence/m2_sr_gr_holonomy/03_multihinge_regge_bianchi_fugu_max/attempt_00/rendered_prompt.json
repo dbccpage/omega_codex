@@ -1,0 +1,61 @@
+{
+  "input": "Target claims: SD-06A, SD-06B, OWE-10704, OWE-10705. Upgrade the 1-DOF scalar stiffness model S_total(kappa) to a finite MultiHingeReggeComplex over exact integer/cleared-denominator deficit vector kappa = (k1, k2, k3) with linearized boundary/coboundary operators satisfying discrete Bianchi d o d = 0 and linear Bianchi constraint B(kappa) = c1*k1 + c2*k2 + c3*k3 = 0. Formalize in Init-only Lean 4.33.0: (1) theorem multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy showing uniform positive rescaling s > 0 of the external stiffness/action unit leaves stationary hinge configurations unchanged (absolute bare units G, hbar remain external Terms per OWE-10704) and when coupling/stiffness alpha = 0, distinct matter stress vectors induce degenerate/unconstrained hinge sets (OWE-10705); (2) theorem multi_hinge_bianchi_identity_and_stiffness_uniqueness showing discrete Bianchi cocycle closure, positive-definite quadratic stiffness uniqueness on the Bianchi-admissible subspace, and the cleared-denominator SD-06B two-species mass-normalized shift identity (proportionality g_a * m_b = g_b * m_a with g_a=2, m_a=3, g_b=4, m_b=6 yields equal normalized shift 1/2, whereas unequal m_b=600 diverges to 1/200 != 1/2).",
+  "instructions": "You are a constructive Lean 4.33.0 formalizer for discrete Regge gravity. Emit ONLY strict schema JSON. 'import Init' ONLY; zero occurrences of substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'axiom', 'unsafe', 'partial', '#eval', 'extern', or 'implemented_by' anywhere in lean_module_source (even in comments); declare top-level or fully qualified names in theorem_names; zero float literals and zero float() calls in python_exact_witness.",
+  "model": "fugu-max",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}
