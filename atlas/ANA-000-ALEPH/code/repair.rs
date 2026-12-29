@@ -11,7 +11,7 @@
 //! choice; "no member is dropped because another member also repairs" is
 //! the Lean theorem, and here it is what a filter is.
 //!
-//! The Core engine prices this family under every declared measure and
+//! The engine prices this family under every declared measure and
 //! quotients it into classes.  It never picks.
 
 use crate::candidate::{is_structure_creating, Delta};
@@ -55,7 +55,8 @@ pub fn repair_family(base: &Regime, target: Pair, menu: &Menu) -> RepairFamily {
     RepairFamily { target, members, examined: menu.items.len() }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:repair:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/repair.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:repair:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

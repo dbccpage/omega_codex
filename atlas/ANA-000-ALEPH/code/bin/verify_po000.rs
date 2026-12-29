@@ -7,7 +7,7 @@
 //!
 //! `AuthorityEffect: None.`
 
-use omega_ooutwire_primitives::alpha_projection_obstruction::verify::{
+use engine_wire_primitives::alpha_projection_obstruction::verify::{
     verify_receipt_text, VerificationSummary, REQUIRED_LEDGER_CLAIMS,
 };
 use std::path::Path;
@@ -126,7 +126,7 @@ impl PinnedInventoryWitness {
 
 fn main() {
     let receipt_path = std::env::args().nth(1).unwrap_or_else(|| {
-        let default_path = omega_ooutwire_primitives::alpha_projection_obstruction::receipt_path();
+        let default_path = engine_wire_primitives::alpha_projection_obstruction::receipt_path();
         default_path.to_string_lossy().into_owned()
     });
 
@@ -181,7 +181,8 @@ fn main() {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:verify-po000:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/bin/verify_po000.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:verify-po000:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)

@@ -5,7 +5,7 @@
 //! L3 (a declared API discipline); the licence gate whose grantor the
 //! estate does not model; the sealed external continuation policy.
 //!
-//! This trait is the whole of what the Core engine asks for, and it is
+//! This trait is the whole of what the engine asks for, and it is
 //! exactly the author's four primitives with the estate's names beside
 //! them:
 //!
@@ -145,7 +145,8 @@ impl Outside for Scripted {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:outside:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/outside.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:outside:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

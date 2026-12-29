@@ -32,7 +32,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_743abb39<T> for std::result::Res
         }
     }
 }
-use omega_ooutwire_primitives::alpha_projection_obstruction::run;
+use engine_wire_primitives::alpha_projection_obstruction::run;
 
 fn admission_exit(completed: bool, checks: bool) -> i32 {
     if !completed {
@@ -52,7 +52,8 @@ enum ProjError {
     Bound,
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:main:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/main.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:main:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 
@@ -133,7 +134,7 @@ fn main() {
     let text = run.to_text();
     print!("{text}");
     if write {
-        let path = omega_ooutwire_primitives::alpha_projection_obstruction::receipt_path();
+        let path = engine_wire_primitives::alpha_projection_obstruction::receipt_path();
         std::fs::write(&path, text.as_bytes()).checked_invariant_743abb39("write RECEIPT.txt");
         eprintln!("wrote {}", path.display());
     }

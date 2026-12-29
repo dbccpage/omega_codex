@@ -24,7 +24,7 @@
 //! The represented refusal path separately recomputes its menu certificate.
 //!
 //! ```compile_fail
-//! use omega_ooutwire_primitives::certificate::{Certificate, TestResult};
+//! use engine_wire_primitives::certificate::{Certificate, TestResult};
 //! let green = TestResult { name: "suite".into(), passed: true };
 //! let _c: Certificate = Certificate::from(green);
 //! ```
@@ -131,7 +131,8 @@ impl fmt::Display for Certificate {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:certificate:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/certificate.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:certificate:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

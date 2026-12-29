@@ -26,7 +26,8 @@ pub fn certifies(h: &[Event], claimed: &Regime) -> bool {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:certification:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/certification.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:certification:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

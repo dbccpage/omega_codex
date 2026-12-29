@@ -431,7 +431,8 @@ pub fn semigroup_defect_instance() -> SemigroupDefectInstance {
     SemigroupDefectInstance { t_quarter_turns: 1, s_quarter_turns: 1, start, direct, stepped, defect, is_nonzero }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:retraction-geometry:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:retraction-geometry:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)

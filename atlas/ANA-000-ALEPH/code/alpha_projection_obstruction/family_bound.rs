@@ -327,7 +327,8 @@ pub fn receipt_family() -> (Vec<FiniteFamilyMember>, UniformFamilyPremises) {
     (members, UniformFamilyPremises { g_star: q(2), eta_star: Rational::new(1, 2), nu_star: q(3), a_star: q(1) })
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:family-bound:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/family_bound.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:family-bound:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

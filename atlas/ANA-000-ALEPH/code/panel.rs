@@ -14,7 +14,7 @@
 //! reaches the panel's joint quotient and nothing beyond it.
 //!
 //! This is the *third* sense of evaluation (crosstab §3) and the one an
-//! engine most wants to skip: All-Green is not All-Correct (E2).  The Core
+//! engine most wants to skip: All-Green is not All-Correct (E2).  The Omega
 //! engine reports its panel's blind spot on demand for that reason, and the
 //! `ObserverIncomplete` terminal exists for the case where the panel cannot
 //! see what the metatheory sees.
@@ -59,7 +59,8 @@ pub fn cert_neg(panel: &[Evaluator], r: &Regime, p: Pair) -> bool {
     !panel.is_empty() && panel.iter().all(|e| e.valid_for(r, p) && !e.verdict(r, p))
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:panel:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/panel.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:panel:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

@@ -48,7 +48,8 @@ pub fn obstructed_truncated(base: &Regime, target: Pair, menu: &Menu, k: usize) 
         && menu.items.iter().take(k).all(|d| !response_valid_naive(base, target, d).unwrap_or(false))
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:obstruction:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/obstruction.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:obstruction:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

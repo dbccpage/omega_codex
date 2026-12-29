@@ -724,7 +724,8 @@ pub fn default_scalars() -> Vec<Rational> {
     vec![q(0), q(1), q(2)]
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:replica-hierarchy:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:replica-hierarchy:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)

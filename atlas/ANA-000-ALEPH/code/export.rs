@@ -136,7 +136,8 @@ pub fn verify_full_replay(history: &[Event], checkpoints: &[(usize, u64)]) -> Re
     Ok(())
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:export:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/export.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:export:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

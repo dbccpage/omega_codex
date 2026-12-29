@@ -124,7 +124,8 @@ fn two_requirement_situation() -> (Regime, Delta, crate::mark::Pair, crate::mark
     (base, delta, p01, p12)
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:hidden:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/hidden.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:hidden:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

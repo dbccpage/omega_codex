@@ -3,7 +3,7 @@
 //! `AuthorityEffect: None.`
 //!
 //! Named modules for the 19L57G1 primitives and their local interpretations,
-//! in dependency order, together with a declared Core engine. Nothing here
+//! in dependency order, together with a declared engine. Nothing here
 //! is the sealed derivation; everything here is a *reading* of it, written
 //! so that the reading can be run and checked instead of remembered.
 //!
@@ -61,7 +61,7 @@
 //! | coda-audit | export — deterministic serialisation and full replay | `export.rs` |
 //! | twelfth sort | boundary — one two-sided boundary, readings U and O | `boundary.rs` |
 //! | outside | the push from outside: supply, demand, choice, licence, fuel | `outside.rs` |
-//! | engine | core engine — the fold with four holes | `engine.rs` |
+//! | engine | omega — the fold with four holes | `omega.rs` |
 //! | study | PO-000 replicated — the projection-obstruction paper, exact and numerical rails, read through the primitives above | `alpha_projection_obstruction/` |
 //!
 //! ## What a green test suite certifies
@@ -137,7 +137,7 @@ pub mod boundary;
 
 // the outside, and the engine
 pub mod outside;
-pub mod engine;
+pub mod fold_engine;
 
 // a study: PO-000 (projection obstruction) replicated from the primitives.
 // A directory module; the L3 census recurses into it.
@@ -145,7 +145,8 @@ pub mod alpha_projection_obstruction;
 
 // test-only helpers; excluded from the L3 census by name
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:lib:l4-production-boundary:v1
+// Origin: vendor/engine/engine_wire_primitives/src/lib.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:lib:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

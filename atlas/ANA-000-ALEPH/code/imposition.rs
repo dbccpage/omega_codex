@@ -7,7 +7,7 @@
 //! response (`response.rs` checks all of `reqs`, not only the newest).  It is
 //! also *external*: the sealed derivation never derived a demand from inside
 //! the object language — that is `OB-1`, the standing obstruction, and it is
-//! why the Core engine takes its demands from `outside.rs` and nowhere else.
+//! why the engine takes its demands from `outside.rs` and nowhere else.
 //!
 //! A requirement is not yet an *active obstruction*.  Recording `(i, j)` says
 //! the pair must become separable; an obstruction is that record **plus** the
@@ -31,7 +31,8 @@ pub fn impose(r: &Regime, pair: Pair) -> Result<Regime, AdmissionError> {
     Ok(out)
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:imposition:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/imposition.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:imposition:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

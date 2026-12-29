@@ -642,7 +642,8 @@ pub fn receipt_presentation() -> ObservationPresentation {
     ObservationPresentation::new(vec!["e1".into(), "e2".into()], maps).checked_invariant_e27ad78c("valid fixture")
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:cochain-presentation:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/cochain_presentation.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:cochain-presentation:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

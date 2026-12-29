@@ -193,7 +193,8 @@ pub fn receipt_fixture() -> (CoveringEdgeDiagram, Section) {
     (diagram, section)
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:covering-edge:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/covering_edge.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:covering-edge:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

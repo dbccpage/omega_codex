@@ -428,7 +428,8 @@ fn join_signed_terms(parts: &[String]) -> String {
     out
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:rational:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/rational.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:rational:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

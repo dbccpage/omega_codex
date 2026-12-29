@@ -61,7 +61,8 @@ pub fn holding(r: &Regime) -> Vec<Judgment> {
     out
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:judgment:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/judgment.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:judgment:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 
