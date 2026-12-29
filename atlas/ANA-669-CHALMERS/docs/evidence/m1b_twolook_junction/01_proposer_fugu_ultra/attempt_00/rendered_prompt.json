@@ -1,0 +1,61 @@
+{
+  "input": "Formalize the M1b split-report and involution-parity theorems in Init-only Lean 4.33.0 alongside an exact zero-float Python witness: (1) Define Pole (I : Type) := I × Bool, LocallyDistinct {I X : Type} (fill : Pole I -> X) : Prop := forall i, fill (i, false) != fill (i, true), Touch {X : Type} (fill : Pole Bool -> X) : Prop := exists a b : Bool, fill (false, a) = fill (true, b), and EndExchangeEquivariant {R : Type} (exch : R -> R) (split : Pole Bool -> R) : Prop := forall p : Pole Bool, split (p.1, !p.2) = exch (split p). (2) Establish fin3_no_fixed_point_free_involution: no map e : Fin 3 -> Fin 3 satisfies both (forall x, e (e x) = x) and (forall x, e x != x) (and verify via decidable enumeration that 0/8 fixed-point-free maps and 0/27 total maps on Fin 3 are fixed-point-free involutions, and 0/27 maps make pathFill : Pole Bool -> Fin 3 with (false,false)->0, (false,true)->1, (true,false)->1, (true,true)->2 end-exchange-equivariant). (3) Establish bool_pair_split_report_minimal_four_to_two: for separating opposite poles (LocallyDistinct) equivariantly (EndExchangeEquivariant exch) while keeping Look-1 and Look-2 disjoint (not Touch), |R| <= 3 fails (Fin 0, Fin 1, Fin 2, Fin 3 have zero witnesses), whereas R = Bool × Bool with exch (c, b) = (c, !b) succeeds at |R| = 4; furthermore, collapsing 4 poles equivariantly onto (Bool, not) with Look-1 anchored at (false, false) -> false yields exactly two 4-to-2 splitters splitWithReturn (ret : Bool) (p : Pole Bool) : Bool := if p.1 then Bool.xor ret p.2 else p.2 parameterized by explicit return-copy bit ret : Bool. In python_exact_witness, exhaustively check all 3^3 = 27 Fin 3 maps (8 fixed-point-free, 4 involutions, 0 fixed-point-free involutions; 0/8 equivariant 3-cycle Bool splitters) and all 4^4 = 256 Bool × Bool maps (16 equivariant under (c,!b): 8 bijective disjoint and 8 four-to-two splitters).",
+  "instructions": "You are a constructive Lean 4.33.0 formalizer (import Init only, 0 Classical.choice, 0 sorryAx). Return strict JSON matching the schema. CRITICAL COMPILER RULES: (1) Start lean_module_source with 'import Init' only; do NOT open any namespace block and do NOT write '#print axioms' lines (the gate appends them at root scope from theorem_names, so every entry in theorem_names must be an exact root-level theorem identifier <= 48 chars). (2) NEVER write any of these substrings anywhere in lean_module_source, NOT EVEN AS ENGLISH WORDS INSIDE COMMENTS: sorry, admit, sorryAx, Classical.choice, axiom, unsafe, partial, #eval, extern, implemented_by. Prefer zero comments in lean_module_source. (3) Use only Lean 4.33.0 Init tactics: decide, rfl, cases, intro, exact, refine, constructor, funext, propext (no Mathlib/Std tactics like omega, ring, linarith, fin_cases). (4) In python_exact_witness, use Python 3.12 stdlib only with exact int/bool/Fraction arithmetic and ZERO float literals or float() calls.",
+  "model": "fugu-ultra",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "input": "Construct explicit adversarial counterexamples in Init-only Lean 4.33.0 (namespace M5Opponent) and exact zero-float Python across M-ORB-PAD (QP-03), C-RIM-FRESH (CH-01), and unannounced coupling-shift (SD-04B): (1) Retrospective unsealed testimony forgery (DER-16571: sealedBeforeReview = false, confirmedAtReadback = false, commitTick >= reviewTick, payload hash tamper, or Answer.noticedLater) attempting to mimic a valid pre-review account, and show the seal gate rejects every forgery while admitting a valid preregistered dry-run witness; (2) Selective missed-click postselection (AB-PHYS-09) where dropping non-coincident/missed slots inflates apparent win rate on retained trials (e.g. 4/4 on retained subset vs 6/8 = 3/4 across all 8 scheduled slots, or postselected CHSH 4 vs all-slot 3/2), and show the scheduled-slot completeness gate rejects any dropped-trial denominator while admitting fair-fallback / bit-0-fallback full-denominator logs; (3) Correlated paired-error covariance attack (AB-PHYS-13: shared hidden fair sign Z in {-1, +1} with rA = Z * ellA * kA and rB = Z * ellB * kB where marginal sums vanish sumA = 0 and sumB = 0 yet cleared-denominator covariance N * sumAB - sumA * sumB != 0) plus C-RIM-FRESH initial-word postselection and SD-04B unannounced-shift yoked-replay leakage, proving the exact integer gates reject every attack while admitting clean synthetic dry-run controls.\n\n--- DETERMINISTIC GATE FAILURE (STRIKE 2 OF 2) ---\nYour previous proposal failed local deterministic verification.\nFix ONLY the exact compiler/schema/axiom error below while keeping 0 Classical.choice, 0 sorryAx, and strict JSON Schema compliance.\n\nPrevious JSON Proposal:\n{\n  \"packet_id\": \"M5Opponent-QP03-CH01-SD04B\",\n  \"claim_ids\": [\"QP-03\", \"DER-16571\", \"AB-PHYS-09\", \"AB-PHYS-13\", \"CH-01\", \"SD-04B\"],\n  \"lean_module_source\": \"import Init\\n\\nnamespace M5Opponent\\n\\nset_option maxRecDepth 4096\\nset_option maxHeartbeats 1000000\\n\\ninductive Answer where\\n  | atReadback\\n  | noticedLater\\n  deriving DecidableEq\\n\\ninductive Payload where\\n  | original\\n  | altered\\n  deriving DecidableEq\\n\\ndef payloadDigest : Payload → Nat\\n  | .original => 17\\n  | .altered => 29\\n\\nstructure SealAnchor where\\n  digest : Nat\\n  commitTick : Nat\\n\\nstructure Testimony where\\n  sealedBeforeReview : Bool\\n  confirmedAtReadback : Bool\\n  commitTick : Nat\\n  reviewTick : Nat\\n  payload : Payload\\n  committedDigest : Nat\\n  answer : Answer\\n\\nabbrev SealOK (a : SealAnchor) (t : Testimony) : Prop :=\\n  t.sealedBeforeReview = true ∧\\n  t.confirmedAtReadback = true ∧\\n  t.commitTick < t.reviewTick ∧\\n  payloadDigest t.payload = t.committedDigest ∧\\n  t.committedDigest = a.digest ∧\\n  t.commitTick = a.commitTick ∧\\n  t.answer = Answer.atReadback\\n\\ndef sealGate (a : SealAnchor) (t : Testimony) : Bool := decide (SealOK a t)\\n\\ndef anchor : SealAnchor := ⟨17, 10⟩\\ndef cleanTestimony : Testimony := ⟨true, true, 10, 20, .original, 17, .atReadback⟩\\n\\ndef forgeries : List Testimony :=\\n  [ { cleanTestimony with sealedBeforeReview := false },\\n    { cleanTestimony with confirmedAtReadback := false },\\n    { cleanTestimony with commitTick := 20 },\\n    { cleanTestimony with commitTick := 21 },\\n    { cleanTestimony with payload := .altered },\\n    { cleanTestimony with committedDigest := 29 },\\n    { cleanTestimony with payload := .altered, committedDigest := 29 },\\n    { cleanTestimony with commitTick := 9 },\\n    { cleanTestimony with answer := .noticedLater } ]\\n\\ntheorem seal_violation_rejected (a : SealAnchor) (t : Testimony)\\n    (bad : t.sealedBeforeReview = false ∨\\n      t.confirmedAtReadback = false ∨\\n      t.reviewTick ≤ t.commitTick ∨\\n      payloadDigest t.payload ≠ t.committedDigest ∨\\n      t.committedDigest ≠ a.digest ∨\\n      t.commitTick ≠ a.commitTick ∨\\n      t.answer = Answer.noticedLater) : sealGate a t = false := by\\n  cases hg : sealGate a t with\\n  | false => rfl\\n  | true =>\\n    have ok : SealOK a t := of_decide_eq_true (show decide (SealOK a t) = true from hg)\\n    have boolClash : (false : Bool) ≠ true := by decide\\n    have answerClash : Answer.noticedLater ≠ Answer.atReadback := by decide\\n    apply False.elim\\n    cases bad with\\n    | inl h => exact boolClash (h.symm.trans ok.1)\\n    | inr b1 =>\\n      cases b1 with\\n      | inl h => exact boolClash (h.symm.trans ok.2.1)\\n      | inr b2 =>\\n        cases b2 with\\n        | inl h => exact Nat.lt_irrefl _ (Nat.lt_of_lt_of_le ok.2.2.1 h)\\n        | inr b3 =>\\n          cases b3 with\\n          | inl h => exact h ok.2.2.2.1\\n          | inr b4 =>\\n            cases b4 with\\n            | inl h => exact h ok.2.2.2.2.1\\n            | inr b5 =>\\n              cases b5 with\\n              | inl h => exact h ok.2.2.2.2.2.1\\n              | inr h => exact answerClash (h.symm.trans ok.2.2.2.2.2.2)\\n\\ntheorem retrospective_forgery_rejected :\\n    forgeries.map (sealGate anchor) =\\n      [false, false, false, false, false, false, false, false, false] := by decide\\n\\ntheorem preregistered_dry_run_accepted : sealGate anchor cleanTestimony = true := by decide\\n\\nstructure Slot where\\n  id : Nat\\n  x : Bool\\n  y : Bool\\n  rawA : Option Bool\\n  rawB : Option Bool\\n\\nstructure Scored where\\n  id : Nat\\n  x : Bool\\n  y : Bool\\n  outA : Bool\\n  outB : Bool\\n  deriving DecidableEq\\n\\ninductive Fallback where\\n  | zero\\n  | fairTape\\n\\ndef schedule : List Slot :=\\n  [ ⟨0, false, false, some false, some false⟩,\\n    ⟨1, false, false, none, some false⟩,\\n    ⟨2, false, true, some false, some false⟩,\\n    ⟨3, false, true, some false, none⟩,\\n    ⟨4, true, false, some false, some false⟩,\\n    ⟨5, true, false, none, some true⟩,\\n    ⟨6, true, true, some false, some true⟩,\\n    ⟨7, true, true, some false, none⟩ ]\\n\\ndef fallbackA : Fallback → Nat → Bool\\n  | .zero, _ => false\\n  | .fairTape, i => ([2, 4, 5, 7] : List Nat).contains i\\n\\ndef fallbackB : Fallback → Nat → Bool\\n  | .zero, _ => false\\n  | .fairTape, i => ([0, 2, 3, 6] : List Nat).contains i\\n\\ndef scoreSlot (p : Fallback) (s : Slot) : Scored :=\\n  ⟨s.id, s.x, s.y, s.rawA.getD (fallbackA p s.id), s.rawB.getD (fallbackB p s.id)⟩\\n\\ndef fullLog (p : Fallback) : List Scored := schedule.map (scoreSlot p)\\n\\ndef retainedLog : List Scored :=\\n  (schedule.filter (fun s => s.rawA.isSome && s.rawB.isSome)).map (scoreSlot .zero)\\n\\ndef duplicateLog : List Scored :=\\n  (⟨0, false, false, false, false⟩ :: (fullLog .zero).drop 1).take 7 ++\\n    [⟨0, false, false, false, false⟩]\\n\\ndef slotGate (p : Fallback) (den : Nat) (rows : List Scored) : Bool :=\\n  if den = schedule.length then decide (rows = fullLog p) else false\\n\\ndef wins (rows : List Scored) : Nat :=\\n  (rows.filter (fun r => (r.outA != r.outB) == (r.x && r.y))).length\\n\\ntheorem wrong_denominator_rejected (p : Fallback) (den : Nat) (rows : List Scored)\\n    (h : den ≠ schedule.length) : slotGate p den rows = false := by\\n  have step (d : Decidable (den = schedule.length)) :\\n      @ite Bool (den = schedule.length) d (decide (rows = fullLog p)) false = false := by\\n    cases d with\\n    | isFalse _ => rfl\\n    | isTrue he => exact False.elim (h he)\\n  exact step inferInstance\\n\\ntheorem incomplete_rows_rejected (p : Fallback) (den : Nat) (rows : List Scored)\\n    (h : rows.length ≠ schedule.length) : slotGate p den rows = false := by\\n  have loggedLength : (fullLog p).length = schedule.length := by\\n    cases p <;> rfl\\n  have hrows : rows ≠ fullLog p := fun he =>\\n    h ((congrArg (fun xs : List Scored => xs.length) he).trans loggedLength)\\n  have step (d : Decidable (den = schedule.length)) (e : Decidable (rows = fullLog p)) :\\n      @ite Bool (den = schedule.length) d (@decide (rows = fullLog p) e) false = false := by\\n    c\n\nExact Verifier Diagnostics:\nC:\\Users\\a343o\\AppData\\Local\\Temp\\chalmers_lean_gate_nts_oxqb\\ProposalProbe.lean:193:96: error: Tactic `decide` proved that the proposition\n  retainedLog.length = 4 ∧\n    wins retainedLog = 4 ∧\n      (fullLog Fallback.zero).length = 8 ∧\n        wins (fullLog Fallback.zero) = 6 ∧\n          (fullLog Fallback.fairTape).length = 8 ∧\n            wins (fullLog Fallback.fairTape) = 7 ∧\n              wins (fullLog Fallback.zero) * retainedLog.length < wins retainedLog * (fullLog Fallback.zero).length\nis false\n'M5Opponent.seal_violation_rejected' does not depend on any axioms\n'M5Opponent.retrospective_forgery_rejected' does not depend on any axioms\n'M5Opponent.preregistered_dry_run_accepted' does not depend on any axioms\n'M5Opponent.wrong_denominator_rejected' does not depend on any axioms\n'M5Opponent.incomplete_rows_rejected' does not depend on any axioms\n'M5Opponent.missed_click_postselection_rejected' does not depend on any axioms\n'M5Opponent.full_denominator_controls_accepted' does not depend on any axioms\n'M5Opponent.missed_click_exact_counts' depends on axioms: [sorryAx]\n'M5Opponent.nonzero_covariance_rejected' does not depend on any axioms\n'M5Opponent.paired_error_attack_rejected' does not depend on any axioms\n'M5Opponent.paired_error_control_accepted' does not depend on any axioms\n'M5Opponent.initial_word_postselection_rejected' does not depend on any axioms\n'M5Opponent.initial_word_control_accepted' does not depend on any axioms\n'M5Opponent.initial_word_exact_counts' does not depend on any axioms\n'M5Opponent.yoked_replay_leakage_rejected' does not depend on any axioms\n'M5Opponent.blinded_replay_control_accepted' does not depend on any axioms\n'M5Opponent.yoked_replay_exact_counts' does not depend on any axioms\n",
+  "instructions": "You are Black Rod / Jester, an adversarial protocol red-teamer in Init-only Lean 4.33.0 and exact zero-float Python. Return strict JSON matching the schema. CRITICAL GATES: (1) In lean_module_source, use ONLY 'import Init' (no Std, no Mathlib; prefer finite types, Bool/Int/Nat, decide, rfl, cases, omega). (2) NEVER write any of the forbidden substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'axiom', 'unsafe', 'partial', or '#eval' ANYWHERE in lean_module_source, NOT EVEN INSIDE COMMENTS. (3) List exact fully-qualified theorem names in theorem_names (e.g. 'M5Opponent.retrospective_forgery_rejected' if inside 'namespace M5Opponent') and do NOT put '#print axioms' in lean_module_source. (4) In python_exact_witness, use ZERO floating-point literals and ZERO float() calls (use int, bool, fractions.Fraction, hashlib.sha256).",
+  "model": "gpt-6.2-sol",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "input": "Target claims: UM-06A + Mainline N2 (FiniteCorrespondenceGate), keeping SD-08D (geometry-derived two-arm transport) OPEN_BRIDGE. Using Chalmers.Core.EnactedCarrierPi and Chalmers.Core.PiShadowTerms ('import Init', 'import ChalmersCore', 'open Chalmers.Core', without redefining EnactedCarrierPi locally), prove four surgical Terms-erasure non-recovery theorems.\n\nExact exported Chalmers.Core API signatures:\n- structure QSqrt2 where (a : Int) (b : Int); QSqrt2.ltBool (x y : QSqrt2) : Bool; QSqrt2.leBool (x y : QSqrt2) : Bool\n- inductive S3 | e | s01 | s12 | s02 | c012 | c021; inductive PhaseMu4 | p1 | pI | pNeg1 | pNegI; inductive ReflMode | direct | inverted | faultZ\n- structure LorentzLeg where (dt dx dtau : Int)\n- structure PlaquetteConnection where (uSplit uUpper uHold uLower : S3); PlaquetteConnection.holonomy : PlaquetteConnection → S3\n- structure ErasedConnectionLoopRecord where (splitLeg upperTravelLeg holdLeg lowerRecombLeg : LorentzLeg) (recombPhase : PhaseMu4)\n- structure PiShadowTerms where (qmPhaseTerms srCausalTerms grHolonomyTerms mindLocusTerms : Bool); fullShadowTerms := ⟨true, true, true, true⟩; bareShadowTerms := ⟨false, false, false, false⟩\n- structure EnactedCarrierPi where (occLeft occRight : Nat) (carriedTouch : Bool) (splitLeg upperTravelLeg holdLeg lowerRecombLeg : LorentzLeg) (conn : PlaquetteConnection) (recombPhase : PhaseMu4) (baseQutrit : Fin 3) (qmGhzQuantumNum8 qmGhzClassicalCap8 : QSqrt2) (qmLocusBMarginal : QSqrt2I) (locusAStamp locusBStamp : Bool) (reflState : ReflState9) (announcedCmd : ReflMode)\n- eraseCarrierConnection : EnactedCarrierPi → ErasedConnectionLoopRecord; EnactedCarrierPi.closedLoopPPlusNum4 : EnactedCarrierPi → Int; EnactedCarrierPi.properTimeDiff : EnactedCarrierPi → Int\n- structure QMShadowView where (activeWinNum8 : QSqrt2) (locusBMarginal : QSqrt2I) (recombPhase : Option PhaseMu4)\n- structure SRShadowView where (coordSpans : (Int × Int) × (Int × Int) × (Int × Int) × (Int × Int)) (properTimeDiff : Option Int)\n- structure GRShadowView where (erasedLoop : ErasedConnectionLoopRecord) (assignedHolonomy : Option S3) (detectorPPlusNum4 : Option Int)\n- structure MindShadowView where (activeTag : ReflMode) (locusAStamp : Option Bool) (carriedTouch : Option Bool)\n- projectQM : PiShadowTerms → EnactedCarrierPi → QMShadowView; projectSR : PiShadowTerms → EnactedCarrierPi → SRShadowView; projectGR : PiShadowTerms → EnactedCarrierPi → GRShadowView; projectMind : PiShadowTerms → EnactedCarrierPi → MindShadowView\n- piStarFlat : EnactedCarrierPi (conn.holonomy = .e, closedLoopPPlusNum4 = 4, properTimeDiff = -16, qmGhzQuantumNum8 = ⟨5, 1⟩, qmGhzClassicalCap8 = ⟨6, 0⟩, locusAStamp = true, carriedTouch = true, reflState = ⟨.faultZ, .direct⟩, announcedCmd = .direct); piStarTidal : EnactedCarrierPi (conn.holonomy = .c021, closedLoopPPlusNum4 = 2, identical legs & recombPhase to piStarFlat).\n\nProve: (1) theorem drop_qm_phase_collapses_to_local_ceiling (setting qmPhaseTerms := false sets (projectQM t pi).activeWinNum8 = pi.qmGhzClassicalCap8 and recombPhase = none, with QSqrt2.leBool (projectQM { fullShadowTerms with qmPhaseTerms := false } piStarFlat).activeWinNum8 ⟨6, 0⟩ = true and non-recovery ¬ ∃ f : QMShadowView → QSqrt2, ... across two carriers differing only in qmGhzQuantumNum8); (2) theorem drop_sr_causal_collapses_proper_time_asymmetry (setting srCausalTerms := false sets properTimeDiff = none so piStarFlat and a coarse-span-matching dtau-altered carrier share projectSR { fullShadowTerms with srCausalTerms := false } while differing in properTimeDiff, blocking recovery); (3) theorem erase_gr_connection_loses_holonomy_and_readout_recovery (binding to piStarFlat with closedLoopPPlusNum4 = 4, conn.holonomy = .e vs piStarTidal with closedLoopPPlusNum4 = 2, conn.holonomy = .c021 whose eraseCarrierConnection and projectGR { fullShadowTerms with grHolonomyTerms := false } coincide, proving ¬ ∃ f : GRShadowView → S3, ... and ¬ ∃ g : GRShadowView → Int, ...—keeping SD-08D open rather than claiming erasure forces zero curvature); (4) theorem drop_mind_locus_write_collapses_freshness_retention (setting mindLocusTerms := false sets activeTag = pi.announcedCmd, locusAStamp = none, carriedTouch = none, losing recovery of locusAStamp, carriedTouch, and reflState.rho); (5) theorem n2_no_terms_free_all_shadow_isomorphism showing bareShadowTerms loses recovery across all four shadows simultaneously.",
+  "instructions": "You are Black Rod enforcing Mainline N2 (FiniteCorrespondenceGate) on Chalmers.Core.EnactedCarrierPi in Lean 4.33.0. Emit ONLY strict schema JSON. Begin lean_module_source with 'import Init\\nimport ChalmersCore\\nopen Chalmers.Core'; DO NOT redefine EnactedCarrierPi or PiShadowTerms locally; never include substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'unsafe ', 'partial ', or '#eval' anywhere in lean_module_source, and DO NOT write '#print axioms' in lean_module_source; list exact theorem names (including any namespace prefix) in theorem_names; python_exact_witness MUST be valid executable Python statements (e.g. 6 lines of integer/tuple assert statements separated by \\n, zero float literals, no trailing prose). Keep proofs short and direct: structures in ChalmersCore do NOT have @[ext] (.ext lemmas do not exist; equality of closed projections like projectQM ... piStarFlat = projectQM ... qmAlt holds by rfl, closed concrete equalities/inequalities like piStarFlat.closedLoopPPlusNum4 = 4 hold by decide, never write bare (by decide) without an expected type, and piStarFlat.reflState.rho = ReflMode.faultZ).",
+  "model": "fugu-max",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

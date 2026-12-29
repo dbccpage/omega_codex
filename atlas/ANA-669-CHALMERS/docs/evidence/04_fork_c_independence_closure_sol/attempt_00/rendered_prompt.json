@@ -1,0 +1,61 @@
+{
+  "input": "Target claims: CH-12, UM-09, UM-06 (4th-pillar Qualia stalk/acquaintance FirstPersonEncounterTerms / LocalGlobalObstructionSchema), DER-16571, while keeping CH-11, UM-07, SD-08A, SD-08C, SD-08D strictly OPEN_BRIDGE. Synthesize the final monograph verdict theorem directly over Chalmers.Core ('import Init', 'import ChalmersCore', 'open Chalmers.Core', without redefining shared Chalmers.Core types locally).\n\nExact exported Chalmers.Core API signatures:\n- structure EnactedCarrierPi (...); piStarFlat : EnactedCarrierPi; piStarTidal : EnactedCarrierPi; isEnactedReflectivePi (pi : EnactedCarrierPi) : Bool\n- structure PiShadowTerms (...); fullShadowTerms : PiShadowTerms; bareShadowTerms : PiShadowTerms\n- structure PublicOperationalTracePi where (qm : QMShadowView) (sr : SRShadowView) (gr : GRShadowView) (mind : MindShadowView); publicOperationalTracePi (terms : PiShadowTerms) (pi : EnactedCarrierPi) : PublicOperationalTracePi\n- structure FirstPersonEncounterTerms where (sealedAccountConfirmed excludesTwoStateComparator allNullExcluded : Bool); closedEncounterTerms : FirstPersonEncounterTerms; publicOnlyEncounterTerms : FirstPersonEncounterTerms; FirstPersonEncounterTerms.closesStalk (enc : FirstPersonEncounterTerms) (pi : EnactedCarrierPi) : Bool\n- structure QualiaShadowView where (publicTrace : PublicOperationalTracePi) (enactedStalkPresent : Bool); projectQualia (shadowTerms : PiShadowTerms) (enc : FirstPersonEncounterTerms) (pi : EnactedCarrierPi) : QualiaShadowView\n- structure LocalGlobalObstructionSchema (State LocalReport Target : Type); core_schema_fiber_constancy_iff; piPublicTraceObstruction; piEncounterTermsObstruction; core_qualia_stalk_schema_and_encounter_terms\n- ConstitutiveBridgeCandidate; PubliclyGrounded; ExcludesTwoStateComparator; SurvivesNTBijection; AllNullQuantified; IntrinsicBundleLift\n\nEstablish constructively: (1) Define PublicOperationalTheoryPi (pi : EnactedCarrierPi) encompassing public third-person trace invariants via publicOperationalTracePi fullShadowTerms pi alongside non-degenerate reflective structure isEnactedReflectivePi pi = true (excluding 2-state comparators per AB-PHEN-04); (2) theorem phenomenal_presence_independent_of_public_operational_theory: for every finite carrier instance pi satisfying PublicOperationalTheoryPi pi, construct two models M_pos and M_zero realizing identical PublicOperationalTracePi fullShadowTerms traces with M_pos.present = true and M_zero.present = false, instantiating LocalGlobalObstructionSchema; (3) theorem first_person_encounter_terms_uniquely_close_stalk (DER-16571 & UM-06 4th-pillar bridge): adjoining closedEncounterTerms : FirstPersonEncounterTerms uniquely selects M_pos on enacted reflective piStarFlat via projectQualia while keeping 2-state comparators excluded and introducing zero third-person PublicOperationalTracePi contradiction; (4) theorem qualia_three_way_exhaustion_and_conditional_independence_on_pi: every extension over EnactedCarrierPi falls into either [Fork A] explicit constitutive Terms passing Gates 2-4, [Fork B] non-factorizable Russellian intrinsic admissibility blocking Pi x Bool product typing, or [Fork C] structural independence admitting both lit and dark fibers unless FirstPersonEncounterTerms is supplied.",
+  "instructions": "You are the Obstruction Theorist formalizing the Fork C Structural Independence Closure Theorem and UM-06 4th-pillar Qualia mapping in Lean 4.33.0. Emit ONLY strict schema JSON. Begin lean_module_source with 'import Init\\nimport ChalmersCore\\nopen Chalmers.Core'. DO NOT redefine EnactedCarrierPi, PiShadowTerms, PublicOperationalTracePi, ConstitutiveBridgeCandidate, IntrinsicBundleLift, FirstPersonEncounterTerms, QualiaShadowView, or LocalGlobalObstructionSchema locally. Constructive proofs only; NEVER write substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'unsafe ', 'partial ', or '#eval' anywhere in lean_module_source, and DO NOT write '#print axioms' in lean_module_source; include any namespace prefix in theorem_names; zero float literals and zero float() calls in python_exact_witness.",
+  "model": "gpt-6.2-sol",
+  "reasoning": {
+    "effort": "high"
+  },
+  "store": false,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

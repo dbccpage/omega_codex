@@ -1,0 +1,62 @@
+{
+  "background": true,
+  "input": "Attempt to break the SR-vs-GR closed-interferometer separation by constructing a piecewise-accelerated flat-space Rindler loop plus non-abelian discrete frame rotations (Thomas-Wigner rotation) and local vertex regaugings that mimic a K != e tidal plaquette. Formalize the exact boundary in Init-only Lean 4.33.0: (1) theorem thomas_wigner_flat_holonomy_factors_as_pure_coboundary showing that on any simply connected 2x2 grid of flat Lorentz/S3 frame transitions where each elementary plaquette has trivial curvature holonomy, the perimeter holonomy is trivial (or pure basepoint conjugation when vertex-regauged); (2) theorem rindler_matches_single_edge_hold_not_tidal_2cell showing exact agreement on a single static-hold edge (V^2 = 1/2) paired with universal non-cancellation across all local vertex regaugings against a nonzero tidal 2-cell plaquette witness; and (3) check discrete 2-state phase sign flips at pi, establishing the exact non-degenerate phase/frame condition needed to block pi-aliasing.",
+  "instructions": "You are Symmetry Hunter / Black Rod auditing Slice M2 in Lean 4.33.0. Emit ONLY strict schema JSON. Rules for lean_module_source: 'import Init' ONLY; never include substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'axiom', 'unsafe', 'partial', '#eval', 'extern', or 'implemented_by' anywhere (not even inside comments); list exact top-level or fully qualified theorem names in theorem_names; use zero float literals and zero float() calls in python_exact_witness.",
+  "model": "gpt-6.2-astra",
+  "reasoning": {
+    "effort": "xhigh"
+  },
+  "store": true,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}

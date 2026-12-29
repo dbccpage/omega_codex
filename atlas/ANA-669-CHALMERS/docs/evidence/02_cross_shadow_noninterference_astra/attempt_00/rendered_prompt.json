@@ -1,0 +1,62 @@
+{
+  "background": true,
+  "input": "Target claims: UM-06A, SD-01..07. Using Chalmers.Core.EnactedCarrierPi and Chalmers.Core.PiShadowTerms (via 'import Init', 'import ChalmersCore', 'open Chalmers.Core', without redefining EnactedCarrierPi locally), prove that uniting QM, SR, GR, and Mind inside Chalmers.Core.EnactedCarrierPi introduces zero cross-shadow corruption.\n\nExact exported Chalmers.Core API signatures:\n- QSqrt2.ltBool (x y : QSqrt2) : Bool; structure QSqrt2I where (re : QSqrt2) (im : QSqrt2)\n- structure VertexGauge where (g0 g1 g2 g3 : S3)\n- inductive ReflMode | direct | inverted | faultZ; inductive ReflInput | eval (x z : Bool) | warrant (vAtX1 auth : Bool) | perturb (target : ReflMode) | selfAudit; mRefl : Mealy ReflState9 ReflInput (Option (Bool × ReflMode))\n- EnactedCarrierPi.mindLocalStep (pi : EnactedCarrierPi) (newStampA : Bool) (inp : ReflInput) : EnactedCarrierPi\n- EnactedCarrierPi.regauge (pi : EnactedCarrierPi) (g : VertexGauge) : EnactedCarrierPi\n- EnactedCarrierPi.closedLoopPPlusNum4 (pi : EnactedCarrierPi) : Int\n- structure QMShadowView where (activeWinNum8 : QSqrt2) (locusBMarginal : QSqrt2I) (recombPhase : Option PhaseMu4)\n- structure MindShadowView where (activeTag : ReflMode) (locusAStamp : Option Bool) (carriedTouch : Option Bool)\n- projectQM : PiShadowTerms → EnactedCarrierPi → QMShadowView; projectSR : PiShadowTerms → EnactedCarrierPi → SRShadowView; projectGR : PiShadowTerms → EnactedCarrierPi → GRShadowView; projectMind : PiShadowTerms → EnactedCarrierPi → MindShadowView\n- fullShadowTerms : PiShadowTerms; bareShadowTerms : PiShadowTerms; piStarFlat : EnactedCarrierPi; piStarTidal : EnactedCarrierPi; core_enacted_carrier_pi_shadow_commutation_and_erasure.\n\nProve: (1) theorem mind_locus_write_preserves_qm_nosignaling: ∀ (terms : PiShadowTerms) (pi : EnactedCarrierPi) (st : Bool) (inp : ReflInput), projectQM terms (pi.mindLocalStep st inp) = projectQM terms pi ∧ (projectQM terms (pi.mindLocalStep st inp)).locusBMarginal = (projectQM terms pi).locusBMarginal ∧ projectSR terms (pi.mindLocalStep st inp) = projectSR terms pi ∧ projectGR terms (pi.mindLocalStep st inp) = projectGR terms pi; (2) theorem local_frame_regauging_preserves_qm_visibility_and_mind_trace: ∀ (terms : PiShadowTerms) (pi : EnactedCarrierPi) (g : VertexGauge), (pi.regauge g).closedLoopPPlusNum4 = pi.closedLoopPPlusNum4 ∧ projectQM terms (pi.regauge g) = projectQM terms pi ∧ projectMind terms (pi.regauge g) = projectMind terms pi ∧ projectSR terms (pi.regauge g) = projectSR terms pi; (3) theorem ghz_and_reflective_separation_coexist_on_pi: exhibit on piStarFlat simultaneous QSqrt2.ltBool ⟨6, 0⟩ (projectQM fullShadowTerms piStarFlat).activeWinNum8 = true, (projectMind fullShadowTerms piStarFlat).activeTag = .faultZ, (projectMind bareShadowTerms piStarFlat).activeTag = .direct, and mRefl selfAudit synchronization ((piStarFlat.mindLocalStep false .selfAudit).reflState.selfTag = .faultZ).",
+  "instructions": "You are a constructive Lean 4.33.0 verifier proving cross-shadow orthogonality on Chalmers.Core.EnactedCarrierPi. Emit ONLY strict schema JSON. Begin lean_module_source with 'import Init\\nimport ChalmersCore\\nopen Chalmers.Core'; DO NOT redefine EnactedCarrierPi or PiShadowTerms locally; never write substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'unsafe ', 'partial ', or '#eval' anywhere in lean_module_source (even comments), and DO NOT write '#print axioms' in lean_module_source; list exact theorem names (including any namespace prefix) in theorem_names; zero float literals in python_exact_witness.",
+  "model": "gpt-6.2-astra",
+  "reasoning": {
+    "effort": "xhigh"
+  },
+  "store": true,
+  "text": {
+    "format": {
+      "name": "chalmers_derivation_proposal",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "adversarial_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "falsifier_gate": {
+            "type": "string"
+          },
+          "lean_module_source": {
+            "type": "string"
+          },
+          "packet_id": {
+            "type": "string"
+          },
+          "python_exact_witness": {
+            "type": "string"
+          },
+          "theorem_names": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "packet_id",
+          "claim_ids",
+          "lean_module_source",
+          "theorem_names",
+          "python_exact_witness",
+          "falsifier_gate",
+          "adversarial_notes"
+        ],
+        "type": "object"
+      },
+      "strict": true,
+      "type": "json_schema"
+    }
+  }
+}
