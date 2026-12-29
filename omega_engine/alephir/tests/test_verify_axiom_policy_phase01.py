@@ -15,6 +15,7 @@ Run:  python3 -m unittest tests.test_verify_axiom_policy_phase01 -v
 """
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
 import tempfile
@@ -25,8 +26,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from aleph_ir.infrastructure.verify_common import (  # noqa: E402
     STANDARD_AXIOM_POLICY, CandidatePair, CheckSpec, LeanEnv)
+from aleph_ir.infrastructure import verify_replay  # noqa: E402
 from aleph_ir.infrastructure.verify_replay import (  # noqa: E402
-    _parse_axioms, unauthorized_axioms, verify_pairs)
+    AXIOM_CENSUS_METHOD, _parse_axioms, unauthorized_axioms, verify_pairs)
 
 GOOD = """
 namespace A
@@ -42,6 +44,9 @@ end B
 BAD_BASE = """
 import Good
 axiom Bad.iffAx : ∀ x, A.S x ↔ B.T x
+-- Shadows a policy name inside the check namespace: inside
+-- ``namespace AlephIRCheck`` #print axioms displays it as ``propext``.
+axiom AlephIRCheck.propext : True
 theorem Bad.sorried : ∀ x, A.S x ↔ B.T x := sorry
 """
 
@@ -82,23 +87,70 @@ class TestAxiomPolicyUnits(unittest.TestCase):
 
     def test_missing_census_raises(self):
         with self.assertRaises(RuntimeError):
-            _parse_axioms("no axiom lines at all", ["check0"])
+            _parse_axioms("", {9: "check0"})
 
     def test_malformed_census_raises(self):
-        log = "'AlephIRCheck.check0' depends on axioms: [propext\n"
+        log = jlog((9, "'AlephIRCheck.check0' depends on axioms: [propext"))
         with self.assertRaises(RuntimeError):
-            _parse_axioms(log, ["check0"])
+            _parse_axioms(log, {9: "check0"})
 
     def test_mismatched_census_raises(self):
-        log = "'OtherNs.check0' does not depend on any axioms\n"
+        log = jlog((9, "'OtherNs.check0' does not depend on any axioms"))
         with self.assertRaises(RuntimeError):
-            _parse_axioms(log, ["check0"])
+            _parse_axioms(log, {9: "check0"})
 
-    def test_conflicting_duplicate_census_raises(self):
-        log = ("'AlephIRCheck.check0' does not depend on any axioms\n"
-               "'AlephIRCheck.check0' depends on axioms: [sorryAx]\n")
+    def test_two_messages_on_print_line_raise(self):
+        log = jlog((9, "'AlephIRCheck.check0' does not depend on any axioms"),
+                   (9, "'AlephIRCheck.check0' depends on axioms: [sorryAx]"))
         with self.assertRaises(RuntimeError):
-            _parse_axioms(log, ["check0"])
+            _parse_axioms(log, {9: "check0"})
+
+    def test_census_bound_to_its_print_line(self):
+        log = jlog((9, "'AlephIRCheck.check0' depends on axioms: [propext]"),
+                   (10, "'AlephIRCheck.check1' does not depend on any axioms"))
+        self.assertEqual(_parse_axioms(log, {9: "check0", 10: "check1"}),
+                         {"check0": ["propext"], "check1": []})
+        # Swapped lines: each print line must name its own theorem.
+        with self.assertRaises(RuntimeError):
+            _parse_axioms(log, {9: "check1", 10: "check0"})
+
+    def test_census_shaped_candidate_output_raises(self):
+        # A candidate line (here 4) that prints census-like text is refused,
+        # even though the real census on line 9 is present and clean.
+        log = jlog((4, "'AlephIRCheck.check0' does not depend on any axioms"),
+                   (9, "'AlephIRCheck.check0' depends on axioms: [sorryAx]"))
+        with self.assertRaises(RuntimeError):
+            _parse_axioms(log, {9: "check0"})
+
+    def test_non_information_or_unparseable_census_raises(self):
+        log = jlog((9, "'AlephIRCheck.check0' does not depend on any axioms"),
+                   severity="warning")
+        with self.assertRaises(RuntimeError):
+            _parse_axioms(log, {9: "check0"})
+        with self.assertRaises(RuntimeError):
+            _parse_axioms("'AlephIRCheck.check0' does not depend on any "
+                          "axioms\n", {9: "check0"})
+
+    def test_command_and_metaprogram_fragments_refused(self):
+        for proof in ("set_option debug.skipKernelTC true in fun x => eq_comm",
+                      "by run_tac pure ()",
+                      "fun x => eq_comm @[command_elab Foo] def bar := 1",
+                      "fun x => eq_comm elab_rules : term | _ => pure x",
+                      "fun x => eq_comm macro_rules | _ => x",
+                      "fun x => eq_comm theorem t : True := trivial",
+                      "fun x => eq_comm end AlephIRCheck"):
+            with self.subTest(proof=proof):
+                with self.assertRaises(ValueError):
+                    verify_pairs([CandidatePair("A.S", "B.T",
+                                                checks=(iff(proof),))],
+                                 env=LeanEnv(workdir=Path(tempfile.gettempdir())
+                                             / "never-used"))
+
+
+def jlog(*entries, severity="information"):
+    return "".join(json.dumps({"pos": {"line": line, "column": 0},
+                               "severity": severity, "data": data}) + "\n"
+                   for line, data in entries)
 
 
 @unittest.skipUnless(lean_available(), "no Lean binary available")
@@ -142,6 +194,9 @@ class TestAxiomPolicyLive(unittest.TestCase):
             # 7 same pair, kernel proof: promoted.
             CandidatePair("A.Dec", "B.Dec", checks=(iff(
                 "⟨fun _ => rfl, fun _ => rfl⟩", stmt="A.Dec ↔ B.Dec"),)),
+            # 8 custom axiom whose short display name is ``propext``.
+            CandidatePair("A.S", "B.T", checks=(iff(
+                "fun x => (fun (_ : True) => eq_comm) AlephIRCheck.propext"),)),
         ]
         cls.rows = verify_pairs(pairs, env=cls.env).rows
 
@@ -161,7 +216,7 @@ class TestAxiomPolicyLive(unittest.TestCase):
         # Lean 4.35 compiles ``decide +native`` to an auxiliary axiom
         # ``<thm>._native.decide.ax_…`` (older toolchains: Lean.ofReduceBool).
         expected = {2: "Bad.iffAx", 3: "Bad.iffAx", 4: "sorryAx",
-                    6: "._native.decide."}
+                    6: "._native.decide.", 8: "AlephIRCheck.propext"}
         for idx, axiom in expected.items():
             with self.subTest(idx=idx):
                 row = self.rows[idx]
@@ -187,6 +242,30 @@ class TestAxiomPolicyLive(unittest.TestCase):
         self.assertEqual(row["class"], "unresolved", row)
         self.assertEqual(row["attempts"][0]["status"], "failed", row)
         self.assertFalse(row["attempts"][0]["kernel_checked"])
+
+    def test_shadowed_policy_name_recorded_in_full(self):
+        attempt = self.rows[8]["attempts"][0]
+        self.assertEqual(attempt["axioms"], ["AlephIRCheck.propext"])
+        self.assertEqual(attempt["status"], "rejected-unauthorized-axiom")
+
+    def test_census_method_recorded(self):
+        self.assertEqual(self.rows[0]["axiom_census_method"],
+                         AXIOM_CENSUS_METHOD)
+
+    def test_structured_census_disagreement_records_nothing(self):
+        real = verify_replay._structured_census
+
+        def lying(env, workdir, theorems):
+            out = real(env, workdir, theorems)
+            return {t: [] for t in out}  # hides every axiom
+        verify_replay._structured_census = lying
+        try:
+            with self.assertRaises(RuntimeError) as ctx:
+                verify_pairs([CandidatePair("A.S", "B.T", checks=(iff(
+                    "Bad.h3"),))], env=self.env)
+        finally:
+            verify_replay._structured_census = real
+        self.assertIn("disagreement", str(ctx.exception))
 
     def test_policy_checked_recorded_on_promoted_attempts(self):
         attempt = self.rows[0]["attempts"][0]

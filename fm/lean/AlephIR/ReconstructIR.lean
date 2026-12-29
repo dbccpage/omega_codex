@@ -44,15 +44,33 @@ def support (env : Environment) (original : Name) (roots : Array Name) :
   return visited.size
 
 /-- Binder annotations agree at every binder of two expressions already known
-to be alpha-equivalent (`Expr.eqv`, Lean's `==`, ignores binder annotations;
-`Expr.equal` also compares binder names, which are not part of the statement). -/
+to be alpha-equivalent.  `Expr.eqv` (Lean's `==`) ignores binder names and
+binder annotations; `Expr.equal` also compares binder names, which are not
+part of the statement.
+
+Expr fields under `statementCorrespondence` (Lean 4.35, checked by
+`tests/test_reconstruct_audit_phase01.py`):
+* compared exactly by `==`: node kinds, constants and their universe levels
+  (after positional renaming of the declaration's own parameters), literals,
+  `bvar` indices, `letE` `nonDep` (`let` vs `have`), `mdata` key/value maps,
+  `proj` structure name and field index;
+* compared exactly here: `binderInfo` of `forallE`/`lam`, and `letE`
+  `nonDep` again, so this function does not depend on what `==` happens to
+  include;
+* preserved up to renaming: universe parameter names (positional), binder
+  names (alpha);
+* deliberately excluded: binder names, and the `mdata`/`letE` declaration
+  names, which carry no statement content.  Proof terms are not compared at
+  all: this is statement correspondence, not exact expression
+  reconstruction.  A later faithful reconstruction (Phase 10) needs binder
+  names and proof bodies too. -/
 partial def sameBinderInfo : Expr → Expr → Bool
   | .forallE _ d b bi, .forallE _ d' b' bi' =>
     bi == bi' && sameBinderInfo d d' && sameBinderInfo b b'
   | .lam _ d b bi, .lam _ d' b' bi' =>
     bi == bi' && sameBinderInfo d d' && sameBinderInfo b b'
-  | .letE _ t v b _, .letE _ t' v' b' _ =>
-    sameBinderInfo t t' && sameBinderInfo v v' && sameBinderInfo b b'
+  | .letE _ t v b nd, .letE _ t' v' b' nd' =>
+    nd == nd' && sameBinderInfo t t' && sameBinderInfo v v' && sameBinderInfo b b'
   | .app f a, .app f' a' => sameBinderInfo f f' && sameBinderInfo a a'
   | .mdata _ e, .mdata _ e' => sameBinderInfo e e'
   | .proj _ _ e, .proj _ _ e' => sameBinderInfo e e'

@@ -18,7 +18,7 @@ from pathlib import Path
 from ..domain import schemas as _schemas
 
 
-from .verify_common import _FORBIDDEN_TOKENS, _KEYWORDS, _NAME_RE, _UNIVERSE_NAMES
+from .verify_common import _FORBIDDEN_TOKENS, _FRAGMENT_COMMAND_TOKENS, _KEYWORDS, _NAME_RE, _UNIVERSE_NAMES
 
 
 def validate_name(name, what="name"):
@@ -47,6 +47,10 @@ def _validate_code_fragment(text, what):
         raise ValueError(f"{what} contains a command separator: {text!r}")
     if _FORBIDDEN_TOKENS.search(text):
         raise ValueError(f"{what} contains a forbidden token: {text!r}")
+    if _FRAGMENT_COMMAND_TOKENS.search(text):
+        raise ValueError(
+            f"{what} contains command-level or metaprogramming syntax: "
+            f"{text!r}")
     return text.strip()
 
 

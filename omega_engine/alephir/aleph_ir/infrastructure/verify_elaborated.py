@@ -18,7 +18,7 @@ from pathlib import Path
 from ..domain import schemas as _schemas
 
 
-from .verify_common import _BINDER_INFO_NAMES, _VACUOUS_HYPOTHESIS_HEADS
+from .verify_common import NONVACUITY_ESTABLISHED, NONVACUITY_NOT_ESTABLISHED, VACUITY_DETECTED, _BINDER_INFO_NAMES, _INHABITED_BINDER_HEADS, _VACUOUS_HYPOTHESIS_HEADS
 
 
 @dataclass
@@ -43,6 +43,8 @@ class ElaboratedVerdict:
     # Restriction recorded on a demoted verdict, e.g. "universe-specialized".
     restriction: str | None = None
     universe_correspondence: dict | None = None
+    # detected-vacuous / established-nonvacuous / nonvacuity-not-established
+    nonvacuity: str = NONVACUITY_NOT_ESTABLISHED
 
     @property
     def validated(self):
@@ -65,6 +67,7 @@ class ElaboratedVerdict:
             "proposition_tree": self.proposition_tree,
             "restriction": self.restriction,
             "universe_correspondence": self.universe_correspondence,
+            "nonvacuity": self.nonvacuity,
         }
 
 
@@ -145,6 +148,15 @@ def _is_vacuous_type(tree):
     return const is not None and const[0] in _VACUOUS_HYPOTHESIS_HEADS
 
 
+def _is_known_inhabited_type(tree):
+    """A sort, or a bare constant from the closed inhabited list.  Anything
+    else (``Fin 0``, ``0 = 1``, a variable type) is not established."""
+    if isinstance(tree, list) and len(tree) == 2 and tree[0] == "sort":
+        return True
+    const = _tree_const(tree)
+    return const is not None and const[0] in _INHABITED_BINDER_HEADS
+
+
 def _level_param_indices(tree, found=None):
     """Indices ``i`` of every level-parameter node ``["u", i]`` in ``tree``."""
     found = set() if found is None else found
@@ -194,6 +206,9 @@ def _universe_correspondence(left_universes, right_universes,
     right_idx = [lv[1] for lv in right_universes]
     if set(left_idx) != set(right_idx):
         return "the two heads use different universe parameters", info
+    # positions[p] = q: universe position p of the left head is bound to
+    # the same check-theorem parameter as position q of the right head.
+    info["positions"] = [right_idx.index(i) for i in left_idx]
     if left_idx == right_idx:
         info["kind"] = "identity"
         return None, info
@@ -206,7 +221,6 @@ def _universe_correspondence(left_universes, right_universes,
             return (f"universe permutation not fixed by the {side} "
                     "declaration telescope"), info
     info["kind"] = "permutation"
-    info["left_to_right"] = {str(i): right_idx.index(i) for i in left_idx}
     return None, info
 
 
@@ -340,7 +354,7 @@ def classify_elaborated_contract(kind, left, right, same_body,
             unconditional_edge_promoted=unconditional,
             arguments=left_args, right_arguments=right_args,
             left_universes=left_universes, right_universes=right_universes,
-            binders=binder_records, **kw)
+            binders=binder_records, nonvacuity=nonvacuity, **kw)
 
     # Binder roles: a pi binder occurring in the conclusion arguments is
     # (part of) the argument substitution; one occurring nowhere is a
@@ -378,6 +392,13 @@ def classify_elaborated_contract(kind, left, right, same_body,
         binder_records.append(record)
         if role in ("hypothesis", "universal"):
             hypotheses.append(record)
+
+    if vacuous:
+        nonvacuity = VACUITY_DETECTED
+    elif all(_is_known_inhabited_type(b["type_tree"]) for b in binders):
+        nonvacuity = NONVACUITY_ESTABLISHED
+    else:
+        nonvacuity = NONVACUITY_NOT_ESTABLISHED
 
     witness = None
     if shape == "separating-instance":

@@ -31,6 +31,34 @@ def _nonnull_str(value: Any, default: str = "") -> str:
     return str(value)
 
 
+def positional_refusal(substitution_json: Any) -> str | None:
+    """Why an edge cannot be projected as a name-to-name morphism, or None.
+
+    A staging morphism records only ``src_name -> dst_name``: it can carry
+    no universe correspondence, so a reader takes it as positional
+    (``A.{u,v}`` against ``B.{u,v}``).  An edge proved at a universe
+    permutation (``A.{u,v}`` against ``B.{v,u}``), or at different level
+    arguments on the two heads, is refused rather than projected (review F02).
+    """
+    if substitution_json is None:
+        return None
+    try:
+        sub = json.loads(substitution_json)
+    except (TypeError, ValueError):
+        return "substitution_json is not valid JSON"
+    if not isinstance(sub, dict):
+        return None
+    corr = sub.get("universe_correspondence")
+    if isinstance(corr, dict) and corr.get("kind") not in (None, "identity"):
+        return ("universe correspondence is "
+                f"{corr.get('kind')} {corr.get('positions')}; a name-to-name "
+                "morphism would read it as positional")
+    if sub.get("left_universes") != sub.get("right_universes"):
+        return ("heads are instantiated at different universe arguments; a "
+                "name-to-name morphism would read them as positional")
+    return None
+
+
 def export_staging_bundle(db_path: Path | str, *, limit: int = 5000) -> dict[str, Any]:
     """Project active declarations, edges, and snapshots into zero-NULL staging dicts."""
     conn = sqlite3.connect(str(db_path))
@@ -95,10 +123,11 @@ def export_staging_bundle(db_path: Path | str, *, limit: int = 5000) -> dict[str
             })
 
         edges = []
+        refused = []
         if "checked_edge" in tables:
             for row in conn.execute(
                 "SELECT e.evidence_key, e.relation, e.theorem_name, e.environment, "
-                "e.evidence_complete, s.name, d.name "
+                "e.evidence_complete, s.name, d.name, e.substitution_json "
                 "FROM checked_edge e "
                 "JOIN declaration s ON s.id=e.src_decl "
                 "JOIN declaration d ON d.id=e.dst_decl "
@@ -106,6 +135,17 @@ def export_staging_bundle(db_path: Path | str, *, limit: int = 5000) -> dict[str
                 "ORDER BY e.id ASC LIMIT ?",
                 (int(limit),),
             ).fetchall():
+                reason = positional_refusal(row[7])
+                if reason is not None:
+                    refused.append({
+                        "evidence_key": _nonnull_str(row[0]),
+                        "src_name": _nonnull_str(row[5]),
+                        "dst_name": _nonnull_str(row[6]),
+                        "relation": _nonnull_str(row[1], "unresolved"),
+                        "reason": reason,
+                        "authority_effect": "None",
+                    })
+                    continue
                 edges.append({
                     "evidence_key": _nonnull_str(row[0]),
                     "target_schema": "codex_derivations.dag_morphism",
@@ -129,6 +169,7 @@ def export_staging_bundle(db_path: Path | str, *, limit: int = 5000) -> dict[str
             "snapshots": snapshots,
             "declarations": decl_objects,
             "morphisms": edges,
+            "refused_morphisms": refused,
         }
     finally:
         conn.close()

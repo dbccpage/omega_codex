@@ -38,6 +38,7 @@ def W2.{u, v} (n : Nat) : Prop :=
 def P : Prop := True
 def E (x : PEmpty.{1}) : Prop := True
 def S (n : Nat) : Prop := n = 0
+def F (x : Fin 0) : Prop := True
 end A
 namespace B
 def V.{u} (n : Nat) : Prop := PUnit.{u+1} = PUnit.{u+1}
@@ -49,6 +50,8 @@ def Q : Prop := False
 def Uf.{u} (n : Nat) : Prop := PUnit.{u+1} = PUnit.{u+1} → False
 def E (x : PEmpty.{1}) : Prop := True
 def T (n : Nat) : Prop := 0 = n
+def F (x : Fin 0) : Prop := True
+def Pt : Prop := True
 end B
 """
 
@@ -102,6 +105,32 @@ CASES = [
 ]
 
 
+# Vacuity authority (review F03): (pair, check, class, unconditional, nonvacuity).
+NONVAC_CASES = [
+    # Empty declaration domain: a valid full-domain equivalence is kept, but
+    # nonvacuity is not established.
+    (("A.F", "B.F"), iff("∀ x : Fin 0, A.F x ↔ B.F x", "fun x => Iff.rfl"),
+     "proved-logical-iff", True, "nonvacuity-not-established"),
+    # Uninhabited premise not caught by head matching: conditional only.
+    (("A.P", "B.Q"), iff("∀ h : Fin 0, A.P ↔ B.Q", "fun h => h.elim0"),
+     "conditional", False, "nonvacuity-not-established"),
+    # Contradictory equality premise: conditional only.
+    (("A.P", "B.Q"), iff("∀ h : 0 = 1, A.P ↔ B.Q",
+                         "fun h => absurd h (by decide)"),
+     "conditional", False, "nonvacuity-not-established"),
+    # Inhabited domain.
+    (("A.S", "B.T"), iff("∀ x, A.S x ↔ B.T x", "fun x => eq_comm"),
+     "proved-logical-iff", True, "established-nonvacuous"),
+    # No binders at all.
+    (("A.P", "B.Pt"), iff("A.P ↔ B.Pt", "Iff.rfl"),
+     "proved-logical-iff", True, "established-nonvacuous"),
+    # Detected vacuity.
+    (("A.P", "B.Q"), iff("∀ h : PEmpty.{1}, A.P ↔ B.Q",
+                         "fun h => PEmpty.elim h"),
+     "vacuous-no-promotion", False, "detected-vacuous"),
+]
+
+
 class TestVacuityHeads(unittest.TestCase):
     def test_pempty_any_level(self):
         for levels in ([["s", ["0"]]], [["s", ["s", ["0"]]]], [["u", 0]], []):
@@ -127,7 +156,10 @@ class TestUniverseAndVacuity(unittest.TestCase):
                       workdir=root / "checks")
         pairs = [CandidatePair(a, b, checks=(spec,))
                  for (a, b), spec, _, _ in CASES]
-        cls.rows = verify_pairs(pairs, env=env).rows
+        pairs += [CandidatePair(a, b, checks=(spec,))
+                  for (a, b), spec, _, _, _ in NONVAC_CASES]
+        rows = verify_pairs(pairs, env=env).rows
+        cls.rows, cls.nonvac_rows = rows[:len(CASES)], rows[len(CASES):]
 
     @classmethod
     def tearDownClass(cls):
@@ -144,6 +176,17 @@ class TestUniverseAndVacuity(unittest.TestCase):
                 promoted = cls_ in ("proved-logical-iff",
                                     "verified-separating-counterexample")
                 self.assertEqual(row["edge_promoted"], promoted, row)
+
+    def test_vacuity_authority(self):
+        for idx, (_p, spec, cls_, uncond, nonvac) in enumerate(NONVAC_CASES):
+            with self.subTest(idx=idx, statement=spec.statement):
+                row = self.nonvac_rows[idx]
+                self.assertEqual(row["class"], cls_, row)
+                self.assertEqual(row["unconditional_edge_promoted"], uncond,
+                                 row)
+                self.assertEqual(row["nonvacuity"], nonvac, row)
+                self.assertEqual(row["elaborated_contract"]["nonvacuity"],
+                                 nonvac, row)
 
     def test_correspondence_kinds_recorded(self):
         self.assertEqual(

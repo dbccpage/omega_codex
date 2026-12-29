@@ -109,6 +109,15 @@ def same_relation(a, b):
                for i, j in itertools.product(range(n), repeat=2))
 
 
+# Proved acceptance, checked partition, unproved minimality (review F05).
+PARTITION_CONTRACT = {
+    "refines_report": True,
+    "stable_under_transitions": True,
+    "checked_by": "checkPartition (checkPartition_iff)",
+    "coarsest": "not-proved",
+}
+
+
 @unittest.skipUnless(_binary() is not None and _binary().is_file(),
                      "aleph-demand-check binary not built")
 class TestDemandCheckPhase01(unittest.TestCase):
@@ -143,6 +152,16 @@ class TestDemandCheckPhase01(unittest.TestCase):
                 rc, out = run(instance(labels, transitions=[rot]))
                 self.assertEqual(rc, 0, out)
                 self.assertEqual(out["payload"]["stable_classes"], n, out)
+
+    def test_partition_carries_no_minimality_authority(self):
+        rc, out = run(instance(["a", "a", "b"], transitions=[[1, 0, 2]]))
+        self.assertEqual(rc, 0, out)
+        contract = out["payload"]["partition_contract"]
+        self.assertEqual(contract, PARTITION_CONTRACT)
+        rc, out = run(instance(["a", "a", "b"], transitions=[[0, 2, 1]]))
+        self.assertEqual(rc, 10, out)
+        self.assertEqual(out["payload"]["partition_contract"],
+                         PARTITION_CONTRACT)
 
     # Fail-closed input contract ----------------------------------------------
 
@@ -227,6 +246,9 @@ class TestDemandCheckPhase01(unittest.TestCase):
                         if want_part is not None and got is not None:
                             self.assertTrue(same_relation(got, want_part),
                                             (report, t, got, want_part))
+                        if got is not None:
+                            self.assertEqual(payload["partition_contract"],
+                                             PARTITION_CONTRACT, out)
                         checked += 1
         self.assertGreater(checked, 1500)
 

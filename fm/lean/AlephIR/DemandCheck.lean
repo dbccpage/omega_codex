@@ -2,7 +2,7 @@ import Lean.Data.Json
 
 /-!
 Native Lean executable component for finite demand-preservation checking,
-transition-stability checking, and coarsest-partition reporting.
+transition-stability checking, and stable-partition reporting.
 
 AuthorityEffect: None.
 Pure Lean 4.35.0 core + `Lean.Data.Json`. Zero Mathlib, zero `sorry`,
@@ -22,6 +22,16 @@ Phase 01 (ALEPHIR_REFACTOR_001) shape:
 * Partition signatures are structured class identifiers (`List Nat`), not
   strings joined with a delimiter; `canon_eq_iff` states that renumbering
   keeps exactly the distinctions of the signatures.
+* Three different authorities, kept apart in the output (`partition_contract`):
+  - proved acceptance: `decide_accepted_iff`;
+  - checked partition: every reported partition is run through
+    `checkPartition`, and `checkPartition_iff` proves that `true` means the
+    partition refines the report and is stable under the transitions (an
+    adequate partition);
+  - unproved minimality: `refinePartition` is meant to be the coarsest such
+    partition, but no theorem says so.  The output says `"coarsest":
+    "not-proved"`; the Python oracle tests (exhaustive for carriers up to 3)
+    are tests, not a proof.
 -/
 
 open Lean (Json ToJson)
@@ -222,9 +232,11 @@ theorem canon_eq_iff [BEq α] [LawfulBEq α] (xs : List α) (i j : Nat)
 /-- Count distinct classes of a signature list. -/
 def countClasses [BEq α] (xs : List α) : Nat := (xs.eraseDups).length
 
-/-- Coarsest refinement of `report` stable under every transition, computed on
+/-- Iterated refinement of `report` under every transition, computed on
 structured signatures `(own class, class of each image)`.  Refinement only
-splits classes, so at most `n` passes change the count. -/
+splits classes, so at most `n` passes change the count.  Intended to be the
+coarsest stable refinement; that is NOT proved.  Its output is checked as an
+adequate partition by `checkPartition` before it is reported. -/
 def refinePartition (n : Nat) (report : Array String)
     (transitions : Array (Array Nat)) : List Nat × Nat := Id.run do
   let mut part : List Nat := canon ((List.range n).map fun i => report.getD i "")
@@ -238,6 +250,34 @@ def refinePartition (n : Nat) (report : Array String)
     part := next
     passes := passes + 1
   return (part, passes)
+
+/-- Class labels of a partition, as strings, so the proved pair checker applies. -/
+def partitionLabels (part : List Nat) : Array String := (part.map toString).toArray
+
+/-- Formal spec: equal labels imply equal reports on `[0, n)`. -/
+def RefinesReport (n : Nat) (labels report : Array String) : Prop :=
+  ∀ i j, i < n → j < n → labels.getD i "" = labels.getD j "" →
+    report.getD i "" = report.getD j ""
+
+/-- Executable adequacy check of a reported partition, built only from the
+proved scans: refinement is demand preservation of `report` by the labels;
+stability is `checkTransitions` on the labels. -/
+def checkPartition (n : Nat) (labels report : Array String)
+    (transitions : Array (Array Nat)) : Bool :=
+  (checkOneDemand n labels report 0).isNone && (checkTransitions n labels transitions).isNone
+
+/-- `checkPartition` accepts exactly the adequate partitions: refining the
+report and stable under every transition.  Says nothing about minimality. -/
+theorem checkPartition_iff (n : Nat) (labels report : Array String)
+    (transitions : Array (Array Nat)) :
+    checkPartition n labels report transitions = true ↔
+      RefinesReport n labels report ∧ StableAll n labels transitions := by
+  rw [← checkTransitions_none_iff]
+  unfold checkPartition RefinesReport
+  rw [← checkOneDemand_none_iff n labels report 0]
+  simp [Option.isNone_iff_eq_none]
+
+#print axioms checkPartition_iff
 
 /-- Convert any JSON value into a canonical key for finite equality checks.
 Scalars carry a type prefix; compound values use their canonical compression. -/
@@ -355,6 +395,19 @@ def parseInput (input : String) : Except (String × String) Input := do
 
 def partitionJson (part : List Nat) : Json := Json.arr (part.toArray.map fun (k : Nat) => Lean.toJson k)
 
+/-- The authority record of a reported partition, or `none` when it fails
+`checkPartition` (then nothing is reported as a partition). -/
+def partitionContract (n : Nat) (report : Array String) (transitions : Array (Array Nat))
+    (part : List Nat) : Option Json :=
+  if part.length == n && checkPartition n (partitionLabels part) report transitions then
+    some (Json.mkObj [
+      ("refines_report", Json.bool true),
+      ("stable_under_transitions", Json.bool true),
+      ("checked_by", Json.str "checkPartition (checkPartition_iff)"),
+      ("coarsest", Json.str "not-proved")])
+  else
+    none
+
 def runFromJson (input : String) : IO UInt32 := do
   let inp ← match parseInput input with
     | .ok v => pure v
@@ -384,6 +437,9 @@ def runFromJson (input : String) : IO UInt32 := do
     let ti := t.getD w.leftIdx 0
     let tj := t.getD w.rightIdx 0
     let (refined, passes) := refinePartition n inp.report #[t]
+    let some contract := partitionContract n inp.report #[t] refined
+      | emitOutcome "internal-error" (Json.mkObj [
+          ("reason", Json.str "refined partition failed checkPartition")])
     emitOutcome "obstructed" (Json.mkObj [
       ("kind", Json.str "transition-instability"),
       ("transition_name", Json.str (inp.transitionNames.getD w.demandIdx "")),
@@ -397,10 +453,14 @@ def runFromJson (input : String) : IO UInt32 := do
       ("carrier_size", Json.num n),
       ("refined_classes", Json.num (countClasses refined)),
       ("refinement_passes", Json.num passes),
-      ("refined_partition", partitionJson refined)
+      ("refined_partition", partitionJson refined),
+      ("partition_contract", contract)
     ])
   | .accepted =>
     let (stablePart, stablePasses) := refinePartition n inp.report inp.transitions
+    let some contract := partitionContract n inp.report inp.transitions stablePart
+      | emitOutcome "internal-error" (Json.mkObj [
+          ("reason", Json.str "stable partition failed checkPartition")])
     emitOutcome "accepted" (Json.mkObj [
       ("carrier_size", Json.num n),
       ("demands_checked", Json.num inp.demands.size),
@@ -408,7 +468,8 @@ def runFromJson (input : String) : IO UInt32 := do
       ("initial_classes", Json.num initial),
       ("stable_classes", Json.num (countClasses stablePart)),
       ("refinement_passes", Json.num stablePasses),
-      ("partition", partitionJson stablePart)
+      ("partition", partitionJson stablePart),
+      ("partition_contract", contract)
     ])
 
 end AlephIR.DemandCheck

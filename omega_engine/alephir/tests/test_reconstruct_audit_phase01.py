@@ -34,13 +34,26 @@ CHECKER = Path(os.environ.get(
 PREFIX = "ALEPH_IR_RECONSTRUCTION "
 
 FIXTURE = """
+import Lean
 namespace Fix
 theorem mono : ∀ n : Nat, n + 0 = n := fun _ => rfl
 theorem poly.{u} : ∀ {α : Sort u} (a : α), a = a := fun _ => rfl
 theorem poly2.{u, v} : ∀ {α : Sort u} {β : Sort v} (a : α) (b : β),
     a = a ∧ b = b := fun _ _ => ⟨rfl, rfl⟩
 def defProof : ∀ n : Nat, n = n := fun _ => rfl
+theorem letStmt : let x := 0; x = x := rfl
 end Fix
+-- Lean 4.35 elaborates a surface `let` in a statement with nonDep = true;
+-- this target carries nonDep = false, built directly as an Expr.
+open Lean in
+run_cmd Lean.Elab.Command.liftCoreM do
+  let nat := Expr.const ``Nat []
+  let ty := Expr.letE `x nat (mkNatLit 0)
+    (mkApp3 (.const ``Eq [1]) nat (.bvar 0) (.bvar 0)) false
+  let pf := Expr.letE `x nat (mkNatLit 0)
+    (mkApp2 (.const ``Eq.refl [1]) nat (.bvar 0)) false
+  addDecl (.thmDecl { name := `Fix.depLetStmt, levelParams := [],
+                      type := ty, value := pf })
 """
 
 # (label, generated theorem text, original, regenerated, accepted)
@@ -85,6 +98,11 @@ CASES = [
     ("borrows-original",
      "theorem g : type_of% @_root_.Fix.mono := Fix.mono",
      "Fix.mono", False, False),
+    # letE nonDep (``let`` vs ``have``) is statement content (review F04).
+    ("let-regenerated-renamed",
+     "theorem g : let y := 0; y = y := rfl", "Fix.letStmt", True, True),
+    ("let-nondep-flag-changed",
+     "theorem g : let x := 0; x = x := rfl", "Fix.depLetStmt", True, False),
     ("original-not-a-theorem",
      "theorem g : type_of% @_root_.Fix.defProof := fun _ => rfl",
      "Fix.defProof", False, False),
@@ -186,6 +204,7 @@ class TestReconstructAudit(unittest.TestCase):
             "binder-info-changed": "changes binder annotations",
             "borrows-original": "circular reconstruction",
             "original-not-a-theorem": "not a theorem",
+            "let-nondep-flag-changed": "differs from indexed target",
         }
         for label, fragment in reasons.items():
             with self.subTest(case=label):
