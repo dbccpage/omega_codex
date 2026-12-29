@@ -4,14 +4,14 @@
 
 use std::path::PathBuf;
 
+use ana054_operads::subcolours::{FACET_NAMES, SETTLED_SUBCOLOURS};
 use omega_operad_canon::{OperadColour, SUBCOLOUR_SCHEMAS};
 use serde_json::Value;
 
-use crate::subcolours::{FACET_NAMES, SETTLED_SUBCOLOURS};
-
 pub fn parity_vectors_path() -> PathBuf {
+    // Fixture lives outside this crate (historical path; absent in current tree).
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../../../experiments/pfp/operads/code/tests/parity_vectors.json")
+        .join("../../../experiments/pfp/operads/code/tests/parity_vectors.json")
 }
 
 pub fn load_parity_vectors() -> Result<Value, String> {

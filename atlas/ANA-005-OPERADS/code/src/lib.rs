@@ -4,7 +4,8 @@
 //! - Stratum 1: `omega_operad_canon` (`C_10`, `DdcOp`, `SUBCOLOUR_SCHEMAS`, `TermsFacet`)
 //! - Stratum 2: `engine_operad_theory`, `omega_operads`, `omega_obstruction_transfer`
 //! - Stratum 3: `pfp_operads`, `engine_symbol_host_runtime::{operad, operand}`
-//! - `subcolours`: `OP-18` `PortColour`, erasure, refinement, and 5-axis `LifecycleFacets`
+//! - `subcolours`: re-exported from `ana054_operads::subcolours` (`OP-18` `PortColour`,
+//!   erasure, refinement, and 5-axis `LifecycleFacets`)
 //! - `woland_swarm_operad`: 5-seat blind handoff, 7-stage/8-letter DDC trace,
 //!   `SwarmSpecialization`, `SkillOperandV1`, `ImmuneScreenPort`, `BudgetLedgerState`,
 //!   and `WolandOperadReceipt` (`AuthorityEffect: "None"`, `authorized_by: None`).
@@ -13,9 +14,10 @@
 #![forbid(unsafe_code)]
 
 pub mod parity;
-pub mod subcolours;
 pub mod woland_swarm_operad;
 
+pub use ana054_operads;
+pub use ana054_operads::subcolours;
 pub use engine_operad_theory;
 pub use engine_symbol_host_runtime;
 pub use engine_symbol_host_runtime::{operad, operand};
@@ -43,7 +45,7 @@ pub use pfp_operads::families::immune_port::{
     ImmuneScreenVerdictV1, LocalImmuneScreenPort,
 };
 
-pub use subcolours::{
+pub use ana054_operads::subcolours::{
     check_exact_subcolour, check_facet_names, check_port_refines_base, check_tree_refines_coarse,
     erase, parse_port, parse_subcolour, refines, DeclarationFacet, ExecutorBindingFacet,
     LifecycleFacets, PortColour, SchemaBindingFacet, SubcolourError, SubcolourRefusalCode,

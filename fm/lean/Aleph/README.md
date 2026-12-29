@@ -171,7 +171,7 @@ and imports Mathlib, so Aleph does not import it. The Init bridge is
 [`Woland`](Woland/README.md) is imported by the Aleph aggregate.
 [`RetinueRun.lean`](Woland/RetinueRun.lean) records the W-RUN string gates.
 The repair kernels in that directory are not that wave.
-The paper is [`ANA-998-WOLAND-RETINUE`](../../../atlas/papers/000_anomalon_cosmos/ANA-998-WOLAND-RETINUE/paper.md).
+The paper is [`ANA-003-WOLAND`](../../../atlas/ANA-003-WOLAND/paper.md) (integrated from `ANA-998-WOLAND-RETINUE`).
 Reading order is not a proof dependency.
 The executable schedule is `src/omega_engine/woland`.
 
