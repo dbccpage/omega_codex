@@ -12,7 +12,7 @@ AuthorityEffect: None.
 Harvested via AlephIR's `omega_engine/alephir/aleph_ir/infrastructure/inventory_lean.py:LeanInventory.scan` (`3,472` `.lean` files, `8,211` dependency edge visits, `import-parser/v3`, `dep-fp/v1`).
 
 | Metric | Count | Bytes |
-|---|---:|---:|
+| --- | ---: | ---: |
 | Pre-deletion files on disk under `fm/lean/Aleph/` (excl. `__pycache__`) | 3,487 (`3,472` `.lean`) | — |
 | Byte-identical `.lean` duplicate groups found | 106 | 1,893,104 extra bytes |
 | Verified safe duplicates deleted (`git rm`) | **83** | **1,052,951 saved** |
@@ -22,6 +22,7 @@ Harvested via AlephIR's `omega_engine/alephir/aleph_ir/infrastructure/inventory_
 | Stale entries in old `_aleph_tree.json` (not on disk) | 240 | — |
 
 Deleted by rule:
+
 - `neither_referenced_keep_tfqm_drop_sciences2`: 59 files (665,439 B)
 - `tfqm_referenced_over_unreferenced_sciences2`: 10 files (265,284 B)
 - `root_canonical_over_unreferenced_tfqm`: 10 files (91,601 B)
