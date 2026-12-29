@@ -269,7 +269,7 @@ def _write(path: Path, raw: bytes) -> None:
 
 def command_compile(parsed) -> dict:
     """Re-validate every admitted candidate in ledger order, then write its catalogue entry."""
-    from omega_engine_operads.contracts.typed_capabilities_v1 import (
+    from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import (
         canonical_bytes,
         parse_typed_capability,
     )

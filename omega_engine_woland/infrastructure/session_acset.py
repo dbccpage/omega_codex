@@ -16,7 +16,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
-from omega_engine_operads.domain.pfp_operad.specification import SourceDocument
+from omega_engine.moscow.operads.domain.pfp_operad.specification import SourceDocument
 from omega_engine_pfp.domain.normal_forms.bqnf_validator import (
     BqnfBoundary, BqnfCdcEvent, BqnfEvaluationResult, BqnfValidator,
 )

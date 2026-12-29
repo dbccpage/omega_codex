@@ -339,7 +339,7 @@ def _resolve_census_roots(raw_paths: list[str] | None, repo_root: Path) -> list[
     if raw_paths:
         return [Path(p) if Path(p).is_absolute() else repo_root / p for p in raw_paths]
     return [
-        repo_root / "omega_engine_operads" / "tests",
+        repo_root / "omega_engine/moscow/operads" / "tests",
         repo_root / "omega_engine_operations" / "tests",
         repo_root / "omega_engine_governance" / "tests",
     ]

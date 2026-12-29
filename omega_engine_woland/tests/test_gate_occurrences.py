@@ -14,8 +14,8 @@ from omega_engine_woland.infrastructure.gate_occurrences import (
 )
 from omega_engine_woland.infrastructure.teamwork_native_gates import bind_native_gate_check
 from omega_engine_woland.domain.native_gate_check import native_digest
-from omega_engine_operads.skill_operad.resolver.native_runtime import run_native
-from omega_engine_operads.skill_operad.skill_compiler.op_inventory import (
+from omega_engine.moscow.operads.skill_operad.resolver.native_runtime import run_native
+from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import (
     HostBinding, OpInventory, OpSpec, SkillDecomposition, Wire,
 )
 

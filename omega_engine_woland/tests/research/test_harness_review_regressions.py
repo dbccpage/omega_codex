@@ -5,7 +5,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from omega_engine_operads.domain.autopoiesis.research import HarnessCandidateV1
+from omega_engine.moscow.operads.domain.autopoiesis.research import HarnessCandidateV1
 from omega_engine_operations.domain.rop.result import Ok
 from omega_engine_pfp.infrastructure.adapters.harness_provider import ModelCall
 from omega_engine_woland.entrypoints.research import harness_cli
@@ -135,7 +135,7 @@ def test_repeated_preflight_does_not_promote_a_settled_refusal(tmp_path, monkeyp
 def test_resigned_provider_result_or_configuration_is_rejected(
     tmp_path, monkeypatch, mutation, error
 ):
-    from omega_engine_operads.domain.autopoiesis.learning import canonical
+    from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical
     from omega_engine_woland.infrastructure.research.harness_replay import replay
     from omega_engine_woland.tests.research.test_harness_execution import ROOT, prepared
 
@@ -182,7 +182,7 @@ def test_blank_diagnosis_is_not_a_rewrite(tmp_path):
 
 
 def test_outer_proposal_replays_against_exact_provider_reply(tmp_path, monkeypatch):
-    from omega_engine_operads.domain.autopoiesis.learning import canonical
+    from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical
     from omega_engine_woland.infrastructure.research.harness_replay import replay
     from omega_engine_woland.tests.research.test_harness_execution import (
         ROOT,

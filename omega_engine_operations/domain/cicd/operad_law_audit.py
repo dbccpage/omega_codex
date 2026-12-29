@@ -51,7 +51,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from omega_engine_operads.domain.operad.law_audit import (
+from omega_engine.moscow.operads.domain.operad.law_audit import (
     AssociativityFinding,
     LawOutcome,
     OperadAuditError,

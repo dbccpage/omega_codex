@@ -3,8 +3,8 @@
 import hashlib
 from pathlib import Path
 
-from omega_engine_operads.domain.autopoiesis.learning import digest
-from omega_engine_operads.domain.autopoiesis.research import PHASE_CAPS, ExperimentSpecV1
+from omega_engine.moscow.operads.domain.autopoiesis.learning import digest
+from omega_engine.moscow.operads.domain.autopoiesis.research import PHASE_CAPS, ExperimentSpecV1
 from omega_engine_woland.infrastructure.research.harness_tasks import (
     freeze_tasks,
     installed_checker_adapter,
@@ -87,7 +87,7 @@ SOURCE_DIRS = (
     "omega_engine_prompt_civilization/controllers",
     "omega_engine_woland/domain",
     "omega_engine_woland/infrastructure/estates",
-    "omega_engine_operads/domain/anti_skills",
+    "omega_engine/moscow/operads/domain/anti_skills",
     "omega_engine_operations/domain/rop",
     "omega_engine_epistemic_immune_system/domain",
     "omega_engine_epistemic_immune_system/infrastructure",
@@ -97,12 +97,12 @@ SOURCE_DIRS = (
     "omega_engine_woland/use_cases/providers",
     "omega_engine_woland/use_cases/research",
     "omega_engine_woland/entrypoints/research",
-    "omega_engine_operads/domain/autopoiesis",
+    "omega_engine/moscow/operads/domain/autopoiesis",
     "omega_engine_operads/contracts",
     "omega_engine_operads/application",
     "omega_engine_operads/infrastructure",
-    "omega_engine_operads/domain/entities",
-    "omega_engine_operads/domain/value_objects",
+    "omega_engine/moscow/operads/domain/entities",
+    "omega_engine/moscow/operads/domain/value_objects",
     "omega_engine_operads/catalog/contracts/v1",
     "omega_engine_operads/skill_operad/resolver",
     "omega_engine_operads/skill_operad/skill_compiler",

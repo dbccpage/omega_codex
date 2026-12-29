@@ -3,6 +3,7 @@ name: OEOP trace process-crash contract
 on:
   pull_request:
     paths:
+      - 'omega_engine/moscow/operads/**'
       - 'omega_engine_operads/**'
       - 'omega_engine_operations/domain/rop/**'
       - 'omega_engine_operations/use_cases/packaging/**'
@@ -57,12 +58,12 @@ jobs:
       - name: Native journal, crash, grant and alias checks
         run: >-
           python -m pytest -q -o addopts=''
-          omega_engine_operads/tests/ddc_execution/test_trace_transactions.py
-          omega_engine_operads/tests/ddc_execution/test_trace_execution_lifecycle.py
-          omega_engine_operads/tests/ddc_execution/test_trace_codec_and_paths.py
+          omega_engine/moscow/operads/tests/ddc_execution/test_trace_transactions.py
+          omega_engine/moscow/operads/tests/ddc_execution/test_trace_execution_lifecycle.py
+          omega_engine/moscow/operads/tests/ddc_execution/test_trace_codec_and_paths.py
       - name: Existing engine and public failure behavior
         run: >-
           python -m pytest -q -o addopts=''
-          omega_engine_operads/tests/ddc_execution/test_meta_operad_engine.py
-          omega_engine_operads/tests/ddc_execution/test_execution_refusals.py
-          omega_engine_operads/tests/unit/test_architecture_review_repairs.py
+          omega_engine/moscow/operads/tests/ddc_execution/test_meta_operad_engine.py
+          omega_engine/moscow/operads/tests/ddc_execution/test_execution_refusals.py
+          omega_engine/moscow/operads/tests/unit/test_architecture_review_repairs.py

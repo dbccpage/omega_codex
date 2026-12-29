@@ -1,7 +1,7 @@
 """Replayable direct/composed comparison using Woland's accounted gateway."""
 
 from __future__ import annotations
-from omega_engine_operads.infrastructure.native_workflow_runtime import build_workflow_validator
+from omega_engine.moscow.operads.infrastructure.native_workflow_runtime import build_workflow_validator
 
 import base64
 from dataclasses import asdict
@@ -12,17 +12,17 @@ import re
 from time import monotonic
 
 from omega_engine_operations.domain.rop.result import Err
-from omega_engine_operads.application.queries.validate_workflows import ValidateWorkflowsHandler
-from omega_engine_operads.application.workflow_planner import plan_workflow
-from omega_engine_operads.application.woland_candidate_plan import port_contract
-from omega_engine_operads.contracts.claim_hygiene_v1 import EFFECTS, validate_value
-from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
-from omega_engine_operads.contracts.workflow_comparison_v1 import (
+from omega_engine.moscow.operads.application.queries.validate_workflows import ValidateWorkflowsHandler
+from omega_engine.moscow.operads.application.workflow_planner import plan_workflow
+from omega_engine.moscow.operads.application.woland_candidate_plan import port_contract
+from omega_engine.moscow.operads.contracts.claim_hygiene_v1 import EFFECTS, validate_value
+from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
+from omega_engine.moscow.operads.contracts.workflow_comparison_v1 import (
     WorkflowComparisonRequestV1,
     HygieneFixtureBankV1,
 )
-from omega_engine_operads.domain.anti_skills.json_wire import loads_strict_json
-from omega_engine_operads.domain.value_objects.planning import PlanSearchRequestV1
+from omega_engine.moscow.operads.domain.anti_skills.json_wire import loads_strict_json
+from omega_engine.moscow.operads.domain.value_objects.planning import PlanSearchRequestV1
 from omega_engine_woland.domain.providers.types import CandidateRequest, DecodingParamsV1, Provider
 from .claim_hygiene_runtime import ClaimHygieneRuntime
 

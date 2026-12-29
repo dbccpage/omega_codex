@@ -10,14 +10,14 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from omega_engine_operads.contracts.ddc_code_repair_v1 import (
+from omega_engine.moscow.operads.contracts.ddc_code_repair_v1 import (
     CodeRepairRequestV1,
     LocalCheckV1,
     canonical,
 )
-from omega_engine_operads.domain.value_objects.content_digest import ContentDigest
-from omega_engine_operads.infrastructure.ddc_code_repair import load_code_repair_family
-from omega_engine_operads.skill_operad.skill_compiler.op_inventory import check_inventory
+from omega_engine.moscow.operads.domain.value_objects.content_digest import ContentDigest
+from omega_engine.moscow.operads.infrastructure.ddc_code_repair import load_code_repair_family
+from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import check_inventory
 from omega_engine_prompt_civilization.infrastructure.genealogy_adapter import FileGenealogyAdapter
 from omega_engine_woland.entrypoints.code_repair_cli import main
 from omega_engine_woland.infrastructure.ddc_code_repair import CodeRepairRuntime

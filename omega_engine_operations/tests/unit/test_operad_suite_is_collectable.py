@@ -33,7 +33,7 @@ import pytest
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[3]
 
-CANON_OPERAD = REPO_ROOT / "omega_engine_operads" / "skill_operad"
+CANON_OPERAD = REPO_ROOT / "omega_engine/moscow/operads" / "skill_operad"
 CANON_CONFTEST = CANON_OPERAD / "conftest.py"
 SKILL_COMPILER_SUITE = (
     CANON_OPERAD / "skill_compiler" / "tests" / "test_skill_compiler.py"

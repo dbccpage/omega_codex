@@ -14,7 +14,7 @@ from omega_engine_operations.domain.rop.result import Ok
 from omega_engine_woland.infrastructure.estates.oewas_native_anti_skill import (
     load_native_anti_skill_gate,
 )
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
     AntiSkillSubjectV1,
 )
 

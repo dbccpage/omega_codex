@@ -274,7 +274,7 @@ def _operation_lookup(inventory):
 
 
 def _validate_bound_operation(step: RetinueStep) -> None:
-    from omega_engine_operads.skill_operad.skill_compiler.op_inventory import (
+    from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import (
         OpInventory,
         Wire,
         wire_term,

@@ -4,7 +4,7 @@ The rules live in ``omega_symbol_game_runtime::operad`` and are reached
 through the host actions ``operad_validate_prompt``, ``operad_graft_slot``,
 ``operad_evaluate_ideals`` and ``operad_check_annihilator``. Python only
 shapes the wire. These tests replace the retired Python twin in
-``omega_engine_operads/domain/pfp_operad`` and keep its behaviours:
+``omega_engine/moscow/operads/domain/pfp_operad`` and keep its behaviours:
 
 - declared colours, immutable leaf spans with offsets [i, j];
 - operators with input and output colours and an arity;
@@ -22,7 +22,7 @@ from typing import Any
 import pytest
 
 from omega_engine_operating_system.adapters.rust_host.ffi import locate_host_binary
-from omega_engine_operads.ffi import RustOperadHost
+from omega_engine.moscow.operads.ffi import RustOperadHost
 
 SCHEMA = "omega.coda.categorical-operad-prompt.v2"
 SOURCE = "x + 2*y = 5\n2*x - y = 0\nx + y"

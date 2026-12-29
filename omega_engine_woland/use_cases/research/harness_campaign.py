@@ -2,7 +2,7 @@
 
 from dataclasses import asdict
 
-from omega_engine_operads.domain.autopoiesis.research import HarnessCandidateV1, EvaluationReceiptV1
+from omega_engine.moscow.operads.domain.autopoiesis.research import HarnessCandidateV1, EvaluationReceiptV1
 from omega_engine_operations.domain.rop.result import Err
 from omega_engine_woland.domain.providers.types import ProviderError
 import json

@@ -19,7 +19,7 @@ from omega_engine_woland.domain.connection import ConnectionReceiptV1, EstateNam
 from omega_engine_woland.domain.estate_ports import AntiSkillDecisionV1
 from omega_engine_woland.domain.evidence import is_sha256_ref
 from omega_engine_woland.domain.specialization import PortName
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
     AntiSkillSubjectV1,
     canonical_json_bytes,
 )

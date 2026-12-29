@@ -118,7 +118,7 @@ def test_catalogue_entry_pins_the_witness_excerpt(corpus):
         instruction=("omega_engine_operads/catalog/contracts/v1/instructions/woland-x.md", b"guidance"), corpus_runs=len(corpus), corpus_digest=sd.corpus_sha256(corpus), model="m")
     assert entry["lesson"]["evidence_excerpt"] in raw.decode("utf-8")
     assert entry["kind"] == "anti_pattern" and entry["witness"] == entry["lesson"]["evidence_excerpt"]
-    from omega_engine_operads.contracts.typed_capabilities_v1 import (
+    from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import (
         canonical_bytes,
         parse_typed_capability,
     )

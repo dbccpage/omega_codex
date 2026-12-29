@@ -8,7 +8,7 @@ turn's response schema before any content reaches the campaign.
 import json
 from dataclasses import dataclass
 
-from omega_engine_operads.domain.autopoiesis.learning import canonical
+from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical
 from omega_engine_operations.domain.rop.result import Err
 from omega_engine_pfp.infrastructure.adapters.harness_budget import HarnessBudgetLedger
 from omega_engine_pfp.infrastructure.task_turn import prepare_task_turn

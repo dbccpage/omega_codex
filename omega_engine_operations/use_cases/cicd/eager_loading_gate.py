@@ -71,7 +71,7 @@ PRIMARY_PROBE_PACKAGES: tuple[str, ...] = (
     "omega_engine_pfp.infrastructure.taxonomy",
     "omega_engine_woland.domain",
     "omega_engine_woland.use_cases.teamwork",
-    "omega_engine_operads.domain",
+    "omega_engine.moscow.operads.domain",
     "omega_engine_operations.use_cases.cicd",
     "omega_engine_library.domain",
     "omega_engine_epistemic_immune_system.domain",

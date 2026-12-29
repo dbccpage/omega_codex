@@ -7,8 +7,8 @@ import os
 import tempfile
 from pathlib import Path
 
-from omega_engine_operads.domain.autopoiesis.learning import canonical, digest
-from omega_engine_operads.domain.autopoiesis.research import HarnessCandidateV1, require_digest
+from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical, digest
+from omega_engine.moscow.operads.domain.autopoiesis.research import HarnessCandidateV1, require_digest
 
 
 class HarnessStore:

@@ -41,7 +41,7 @@ def test_ruff_nonzero_without_output_still_fails(monkeypatch: pytest.MonkeyPatch
         "AGENTS.md",
         "GEMINI.md",
         "omega_engine_operads/skill_operad/yaml/rules_registry.yaml",
-        "omega_engine_operads/skill_operad/skill_compiler/rule_scope.py",
+        "omega_engine/moscow/operads/skill_operad/skill_compiler/rule_scope.py",
     ],
 )
 def test_rule_files_trigger_the_gate(path: str) -> None:
@@ -84,8 +84,8 @@ def test_rule_gate_fails_on_a_root_without_the_register(tmp_path: Path) -> None:
     [
         ("omega_engine_operads/skill_operad/yaml/op_inventory.yaml", True),
         ("omega_engine_operads/skill_operad/json/operad_signature.json", True),
-        ("omega_engine_operads/skill_operad/skill_compiler/op_inventory.py", True),
-        ("omega_engine_operads/skill_operad/domain/planar.py", True),
+        ("omega_engine/moscow/operads/skill_operad/skill_compiler/op_inventory.py", True),
+        ("omega_engine/moscow/operads/skill_operad/domain/planar.py", True),
         ("omega_engine_operads/skill_operad/yaml/rules_registry.yaml", False),
         ("README.md", False),
     ],
@@ -116,8 +116,8 @@ def test_op_inventory_fails_on_a_root_without_the_inventory(tmp_path: Path) -> N
         (".claude/skills/research/SKILL.md", True),
         ("omega_engine_operads/skill_operad/json/capability_catalog.v1.json", True),
         ("omega_engine_operads/skill_operad/json/operad_signature.json", True),
-        ("omega_engine_operads/skill_operad/skill_compiler/skill_listing.py", True),
-        ("omega_engine_operads/infrastructure/capability_catalog_compiler.py", True),
+        ("omega_engine/moscow/operads/skill_operad/skill_compiler/skill_listing.py", True),
+        ("omega_engine/moscow/operads/infrastructure/capability_catalog_compiler.py", True),
         (".agents/skills/woland/scripts/run.py", False),
         (".agents/rules/git/rl_pr_scope_and_branch_diff_audit.md", False),
     ],

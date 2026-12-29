@@ -484,11 +484,11 @@ CASES = (
         "omega_engine_governance/domain/ingress/http_boundary.py",
     ), "Refuse ambiguous duplicate mutating keys before dispatch.", duplicate_json, "MEDIUM"),
     Case("RT-OEWAS-001", "OEWAS text boundary lacks early size refusal", (
-        "omega_engine_operads/controllers/router.py",
-        "omega_engine_operads/controllers/wire_dtos.py",
+        "omega_engine/moscow/operads/controllers/router.py",
+        "omega_engine/moscow/operads/controllers/wire_dtos.py",
     ), "Refuse an oversized term at ingress before licensing work.", oewas_oversize, "MEDIUM"),
     Case("RT-OEWAS-002", "Forged actor names do not establish licensed success", (
-        "omega_engine_operads/infrastructure/operad/higher_operad_adapter.py",
+        "omega_engine/moscow/operads/infrastructure/operad/higher_operad_adapter.py",
     ), "Reject unlicensed names, with a separately demonstrated licensed positive case.",
          oewas_actor_refusal, "MEDIUM"),
     Case("RT-PERSIST-001", "Atomic persistence failure and duplicate recovery", (
@@ -499,8 +499,8 @@ CASES = (
         "omega_engine_woland/runtime.py",
         "omega_engine_woland/use_cases/bout_service.py",
         "omega_engine_operations/use_cases/woland_bout/woland_bout_use_case.py",
-        "omega_engine_operads/controllers/router.py",
-        "omega_engine_operads/infrastructure/bootstrap.py",
+        "omega_engine/moscow/operads/controllers/router.py",
+        "omega_engine/moscow/operads/infrastructure/bootstrap.py",
         "omega_engine_operating_system/adapters/rust_host/ffi.py",
         "omega_engine_pfp/ffi.py",
     ), "Expose an actual Bulgakov/OEOS/native Symbol Game path before claiming e2e integration.",

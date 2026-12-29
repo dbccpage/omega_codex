@@ -134,7 +134,7 @@ def test_margarita_replays_existing_exact_certificate():
 
 def test_declarations_refine_existing_colours_without_claiming_admission():
     from omega_engine_woland.infrastructure.typed_operad import operation_declarations
-    from omega_engine_operads.domain.ddc_execution.constants import (
+    from omega_engine.moscow.operads.domain.ddc_execution.constants import (
         ADMITTED_FINITE_COLOURS,
     )
     declarations = operation_declarations()
@@ -152,10 +152,10 @@ def test_declarations_bind_actual_host_effects_without_widening_guidance_effects
     from dataclasses import replace
 
     from omega_engine_woland.infrastructure.typed_operad import operation_declarations
-    from omega_engine_operads.application.commands.compile_catalog import (
+    from omega_engine.moscow.operads.application.commands.compile_catalog import (
         operation_content_digest,
     )
-    from omega_engine_operads.application.woland_candidate_plan import (
+    from omega_engine.moscow.operads.application.woland_candidate_plan import (
         _CAPABILITY_NAME,
     )
     operations = {str(op.operation_id): op for op in operation_declarations()}

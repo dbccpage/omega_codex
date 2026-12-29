@@ -65,7 +65,7 @@ OPTIONAL_FIELDS: tuple[str, ...] = ("families",)
 META_PACKAGES: frozenset[str] = frozenset({"_shared", "_templates"})
 
 #: The closed operad colour vocabulary, mirrored from
-#: `omega_engine_operads.domain.planar_substitution`.
+#: `omega_engine.moscow.operads.domain.planar_substitution`.
 #:
 #: Closed on purpose: an operation whose colour is outside this set cannot be
 #: composed with anything, and silently admitting it would make composability

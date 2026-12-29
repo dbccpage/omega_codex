@@ -108,7 +108,7 @@ def test_compact_learning_prepares_and_replays_nonempty_native_ddc_steps(tmp_pat
         load_ddc_program,
         persist_ddc_program,
     )
-    from omega_engine_operads.skill_operad.ddc_trace_logger import TraceLogger
+    from omega_engine.moscow.operads.skill_operad.ddc_trace_logger import TraceLogger
 
     source = action()
     logger = TraceLogger("compact-learning-control", trace_dir=tmp_path, auto_lifecycle=False)

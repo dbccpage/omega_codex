@@ -98,7 +98,7 @@ def verify_governance_skill(repo_root: Path) -> Result[str, Refusal]:
 def execute_pre_clean_harvest(repo_root: Path) -> Result[str, Refusal]:
     """Execute pre-clean harvest gate to seal ephemeral state into CAS vault."""
     try:
-        from omega_engine_operads.frontend.cli.harvest_cli import run_harvest_cli
+        from omega_engine.moscow.operads.frontend.cli.harvest_cli import run_harvest_cli
 
         ret = run_harvest_cli(["pre-clean-teamwork"])
         if ret != 0:

@@ -1,28 +1,28 @@
 """Woland-owned execution profiles for the bounded lexical hygiene family."""
 
 from __future__ import annotations
-from omega_engine_operads.infrastructure.native_workflow_runtime import build_workflow_validator
+from omega_engine.moscow.operads.infrastructure.native_workflow_runtime import build_workflow_validator
 
 from hashlib import sha256
 from pathlib import Path
 
-from omega_engine_operads.application.queries.validate_workflows import ValidateWorkflowsHandler
-from omega_engine_operads.application.typed_workflow_compiler import compile_typed_workflow
-from omega_engine_operads.application.workflow_syntax import syntax_digest
-from omega_engine_operads.application.woland_candidate_plan import port_contract
-from omega_engine_operads.contracts.claim_hygiene_v1 import (
+from omega_engine.moscow.operads.application.queries.validate_workflows import ValidateWorkflowsHandler
+from omega_engine.moscow.operads.application.typed_workflow_compiler import compile_typed_workflow
+from omega_engine.moscow.operads.application.workflow_syntax import syntax_digest
+from omega_engine.moscow.operads.application.woland_candidate_plan import port_contract
+from omega_engine.moscow.operads.contracts.claim_hygiene_v1 import (
     EFFECTS,
     GUARD,
     LEGACY_COLOURS,
     OPERATIONS,
     validate_value,
 )
-from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes
-from omega_engine_operads.domain.value_objects.content_digest import ContentDigest
-from omega_engine_operads.infrastructure.claim_hygiene_family import load_claim_hygiene_family
-from omega_engine_operads.skill_operad.resolver import executors
-from omega_engine_operads.skill_operad.resolver.native_runtime import run_native
-from omega_engine_operads.skill_operad.skill_compiler.op_inventory import Wire
+from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes
+from omega_engine.moscow.operads.domain.value_objects.content_digest import ContentDigest
+from omega_engine.moscow.operads.infrastructure.claim_hygiene_family import load_claim_hygiene_family
+from omega_engine.moscow.operads.skill_operad.resolver import executors
+from omega_engine.moscow.operads.skill_operad.resolver.native_runtime import run_native
+from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import Wire
 from omega_engine_operating_system.adapters.rust_host.ffi import (
     RustSymbolGameHost,
     locate_host_binary,
@@ -85,8 +85,8 @@ class ClaimHygieneRuntime:
         }
         paths = (
             "omega_engine_woland/infrastructure/claim_hygiene_runtime.py",
-            "omega_engine_operads/contracts/claim_hygiene_v1.py",
-            "omega_engine_operads/skill_operad/resolver/executors.py",
+            "omega_engine/moscow/operads/contracts/claim_hygiene_v1.py",
+            "omega_engine/moscow/operads/skill_operad/resolver/executors.py",
             "omega_engine_research_papers/use_cases/paper_iteration/paper_preflight.py",
         )
         if scanner is not None:

@@ -241,7 +241,7 @@ def test_resumed_task_work_keeps_existing_learning_reset():
 def test_v1_v2_retained_wire_and_meron_role_bytes_remain_readable():
     root = Path(__file__).resolve().parents[2]
     historical = root / "_ic/woland/working/meron_plain_seed_20261013_01/state.json"
-    from omega_engine_operads.infrastructure.autopoiesis.git_learning import git_blob
+    from omega_engine.moscow.operads.infrastructure.autopoiesis.git_learning import git_blob
     # The working directory was retired; replay exact historical bytes without
     # recreating it or rebasing its receipt onto a current source revision.
     raw = git_blob(root, '9149ccbeda59079e119ea0389f984e96c3bab3c1:' + historical.relative_to(root).as_posix())

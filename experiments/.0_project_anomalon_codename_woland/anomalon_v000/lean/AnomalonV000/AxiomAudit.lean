@@ -8,6 +8,7 @@ import AnomalonV000.OperadsAndAntibodies
 import AnomalonV000.StructuralRecognition
 import AnomalonV000.CompositionalGeneration
 import AnomalonV000.TreewidthGluing
+import AnomalonV000.SeparatorPruning
 import AnomalonV000.InfiniteFixedPoints
 import AnomalonV000.BeliefSynthesis
 import AnomalonV000.SequentialTreg
@@ -245,3 +246,11 @@ Expected: every declaration depends only on a subset of `{propext, Classical.cho
 #print axioms AnomalonV000.CorpusTailAndChannel.f506_lawvere_omega_tower_misses_diagonal
 #print axioms AnomalonV000.CorpusTailAndChannel.cm27_parametric_breakeven_iff
 #print axioms AnomalonV000.CorpusTailAndChannel.cm27_stored_pilot_ratios
+
+#print axioms AnomalonV000.TreewidthGluing.valid_prune
+#print axioms AnomalonV000.TreewidthGluing.solveTD_spec
+#print axioms AnomalonV000.TreewidthGluing.bounded_spec
+#print axioms AnomalonV000.TreewidthGluing.triangle_rows_complete
+#print axioms AnomalonV000.BeliefSynthesis.rankedAction_progress
+#print axioms AnomalonV000.SequentialTreg.finite_active_fdr
+#print axioms AnomalonV000.SequentialTreg.initial_support_counterexample

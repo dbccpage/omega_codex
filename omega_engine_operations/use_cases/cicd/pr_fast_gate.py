@@ -129,14 +129,14 @@ def provider_contract_change(files: Sequence[str]) -> bool:
                              "omega_engine_pfp/infrastructure/trace/"))
                or p == "omega_engine/crates_rs/omega_symbol_game/src/port_host.rs"
                or p in PROVIDER_CONSUMER_TESTS for p in files)
-RULE_GATE_MODULE = "omega_engine_operads.skill_operad.skill_compiler.rule_gate"
+RULE_GATE_MODULE = "omega_engine.moscow.operads.skill_operad.skill_compiler.rule_gate"
 RULE_GATE_TRIGGER = re.compile(
     r"^(\.(agents|claude|codex)/(rules/|registry/|AGENTS\.md$)|AGENTS\.md$|GEMINI\.md$"
     r"|omega_engine_operads/skill_operad/"
     r"(yaml/rules_registry\.yaml$|skill_compiler/rule_(gate|scope)\.py$))"
 )
 OP_INVENTORY_MODULE = (
-    "omega_engine_operads.skill_operad.skill_compiler.op_inventory"
+    "omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory"
 )
 OP_INVENTORY_TRIGGER = re.compile(
     r"^(\.agents/skill_operads/operad_signature\.json$"
@@ -145,7 +145,7 @@ OP_INVENTORY_TRIGGER = re.compile(
     r"|domain/planar\.py$))"
 )
 SKILL_LISTING_MODULE = (
-    "omega_engine_operads.skill_operad.skill_compiler.skill_listing"
+    "omega_engine.moscow.operads.skill_operad.skill_compiler.skill_listing"
 )
 SKILL_LISTING_TRIGGER = re.compile(
     r"^(\.(agents|claude|codex)/skills/[^/]+/SKILL\.md$"

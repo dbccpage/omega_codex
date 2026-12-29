@@ -1,6 +1,6 @@
 """Use the existing protected-span engine to separate immutable host context from edits."""
 
-from omega_engine_operads.domain.autopoiesis.learning import canonical
+from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical
 from omega_engine_prompt_civilization.domain.models import ProtectedSpanV1, PromptGenomeV1
 from omega_engine_prompt_civilization.use_cases.forge import PromptMutationEngineV1
 

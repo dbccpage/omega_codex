@@ -262,7 +262,7 @@ def test_the_repaired_suites_no_longer_carry_a_census_literal():
     reintroduces a literal into any of them, this fails and names the file.
     """
     repaired = (
-        REPO_ROOT / "omega_engine_operads" / "tests" / "unit" / "test_planar_slot_laws.py",
+        REPO_ROOT / "omega_engine/moscow/operads" / "tests" / "unit" / "test_planar_slot_laws.py",
         REPO_ROOT
         / "omega_engine_operations"
         / "tests"

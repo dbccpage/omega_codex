@@ -26,7 +26,7 @@ from omega_engine_governance.domain.ingress.limits import (
     REFUSAL_TEXT_TOO_LARGE,
     IngressRefusal,
 )
-from omega_engine_operads.application.woland_instruction_admission import (
+from omega_engine.moscow.operads.application.woland_instruction_admission import (
     ordered_bodies_digest,
 )
 from omega_engine_operations.domain.rop.result import Err, Ok, Refusal

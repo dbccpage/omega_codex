@@ -29,7 +29,7 @@ def _package(name: str, directory: Path) -> types.ModuleType:
 def _mount_packages() -> None:
     """Load operad domain modules without running relocated package initializers."""
     _package("omega_engine_operads", OPERADS)
-    _package("omega_engine_operads.domain", OPERADS / "domain")
+    _package("omega_engine.moscow.operads.domain", OPERADS / "domain")
     _package("omega_engine_operations", OPERATIONS)
     _package("omega_engine_operations.domain", OPERATIONS / "domain")
     _package("omega_engine_operations.domain.rop", OPERATIONS / "domain" / "rop")
@@ -37,7 +37,7 @@ def _mount_packages() -> None:
 
 _mount_packages()
 
-from omega_engine_operads.domain.planar_substitution import (  # noqa: E402
+from omega_engine.moscow.operads.domain.planar_substitution import (  # noqa: E402
     OperadOperation,
     PortColour,
     associativity_witness,

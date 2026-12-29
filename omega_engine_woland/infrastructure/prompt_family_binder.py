@@ -8,7 +8,7 @@ from typing import Any, Mapping, Protocol
 
 from omega_engine_pfp.domain.types.prompt_templates import AntibodySlot, GuidanceSlot
 from omega_engine_pfp.infrastructure.immune_fence import NativeImmuneFenceRenderer
-from omega_engine_operads.domain.prompt_hierarchy.models import PromptTreeNode
+from omega_engine.moscow.operads.domain.prompt_hierarchy.models import PromptTreeNode
 
 
 def attach_failure_to_prompt_family(

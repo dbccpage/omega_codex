@@ -601,7 +601,7 @@ def build_woland_service(
             collection_init_error = exc
 
     if learning_completion is None and resolved_root is not None:
-        from omega_engine_operads.infrastructure.autopoiesis.learning_runtime import (
+        from omega_engine.moscow.operads.infrastructure.autopoiesis.learning_runtime import (
             build_learning_completion,
         )
 
@@ -1109,7 +1109,7 @@ def notify_persisted_learning(
     import importlib
     import warnings
 
-    from omega_engine_operads.infrastructure.autopoiesis.learning_runtime import (
+    from omega_engine.moscow.operads.infrastructure.autopoiesis.learning_runtime import (
         build_learning_completion,
     )
     from omega_engine_operations.infrastructure.intelligence_digestion import (

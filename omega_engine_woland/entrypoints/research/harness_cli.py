@@ -7,8 +7,8 @@ import json
 import os
 from pathlib import Path
 
-from omega_engine_operads.domain.autopoiesis.learning import canonical, digest
-from omega_engine_operads.domain.autopoiesis.research import HarnessCandidateV1
+from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical, digest
+from omega_engine.moscow.operads.domain.autopoiesis.research import HarnessCandidateV1
 from omega_engine_operating_system.adapters.research_container import RootlessContainerRunner
 from omega_engine_operating_system.adapters.rust_host.ffi import locate_host_binary
 from omega_engine_operations.domain.rop.result import Err

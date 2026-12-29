@@ -10,9 +10,9 @@ import pytest
 @pytest.mark.parametrize(
     "package, export, child, attribute",
     [
-        ("omega_engine_operads.domain.events", "DomainEventV3", "domain_event_v3", "DomainEventV3"),
-        ("omega_engine_operads.domain.governance_digest", "Finding", "finding", "Finding"),
-        ("omega_engine_operads.infrastructure.operad", "NativeWorkflowHostAdapter", "native_host_workflow_adapter", "NativeWorkflowHostAdapter"),
+        ("omega_engine.moscow.operads.domain.events", "DomainEventV3", "domain_event_v3", "DomainEventV3"),
+        ("omega_engine.moscow.operads.domain.governance_digest", "Finding", "finding", "Finding"),
+        ("omega_engine.moscow.operads.infrastructure.operad", "NativeWorkflowHostAdapter", "native_host_workflow_adapter", "NativeWorkflowHostAdapter"),
         ("omega_engine_pfp.domain.bounded_contexts.mathematics", "tower", "tower", None),
         ("omega_engine_pfp.domain.bounded_contexts.governance", "TypeRegister", "type_register", "TypeRegister"),
         ("omega_engine_pfp.domain.bounded_contexts.symbol_game.prompt_artifact", "PromptArtifactV1", "entity", "PromptArtifactV1"),

@@ -9,7 +9,7 @@ from omega_engine_operations.tests.packaging.test_skill_mirror_transaction impor
     update,
 )
 from omega_engine_operations.use_cases.packaging import sync_cross_host_skills as sync
-from omega_engine_operads.domain.ddc_execution.trace_contract import is_trace_runtime_name
+from omega_engine.moscow.operads.domain.ddc_execution.trace_contract import is_trace_runtime_name
 
 RUNTIME = {
     "evidence_trace.json": b"historical report",

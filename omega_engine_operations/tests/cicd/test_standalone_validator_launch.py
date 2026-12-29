@@ -14,10 +14,10 @@ from omega_engine_operations.infrastructure.cicd.local_ci_execution import _run_
     ("relative", "expected"),
     [
         (
-            "omega_engine_operads/skill_operad/validate_operad.py",
+            "omega_engine/moscow/operads/skill_operad/validate_operad.py",
             "Structural registry validation PASS",
         ),
-        ("omega_engine_operads/skill_operad/skill_compiler/rule_gate.py", "PASS: rule trees match"),
+        ("omega_engine/moscow/operads/skill_operad/skill_compiler/rule_gate.py", "PASS: rule trees match"),
     ],
 )
 def test_standalone_validator_uses_source_owner_without_pythonpath(relative, expected):

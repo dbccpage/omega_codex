@@ -19,7 +19,7 @@ repo_root = Path(__file__).resolve().parents[4]
 if str(repo_root) not in sys.path:
     sys.path.insert(0, str(repo_root))
 
-from omega_engine_operads.skill_operad.ddc_operad_parser import DdcOperadParser
+from omega_engine.moscow.operads.skill_operad.ddc_operad_parser import DdcOperadParser
 
 
 def _build_synthetic_tape(steps_payload: list[dict]) -> list[dict]:

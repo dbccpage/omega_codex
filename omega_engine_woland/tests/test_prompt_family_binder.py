@@ -7,7 +7,7 @@ import pytest
 from omega_engine_pfp.infrastructure.immune_fence import ImmuneFenceRefusal
 from omega_engine_pfp.infrastructure.task_turn import prepare_task_turn
 from omega_engine_woland.infrastructure.prompt_family_binder import PromptFamilyBinder
-from omega_engine_operads.domain.prompt_hierarchy.parser import (
+from omega_engine.moscow.operads.domain.prompt_hierarchy.parser import (
     load_prompt_node_from_binding_dict,
 )
 
@@ -98,7 +98,7 @@ def test_sidecar_scope_must_agree_with_prompt_uri():
 
 def test_pfp_yaml_loader_honors_explicit_sidecar_scope(tmp_path):
     import yaml
-    from omega_engine_operads.infrastructure.parser.prompt_hierarchy_loader import (
+    from omega_engine.moscow.operads.infrastructure.parser.prompt_hierarchy_loader import (
         load_prompt_node_from_pfp_yaml,
     )
     path = tmp_path / "tao.yaml"

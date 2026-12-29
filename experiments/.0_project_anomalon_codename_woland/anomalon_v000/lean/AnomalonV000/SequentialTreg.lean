@@ -553,4 +553,48 @@ theorem alpha_wealth_fp_bound (cfg : AlphaWealthConfig) (es : List TregEvent) :
   rw [← hL, ← hR] at hScaled
   exact Int.le_of_mul_le_mul_left hScaled hWPos
 
+/-- A stopping rule can choose any finite prefix. For an ensemble of
+active, sufficiently supported runs, bound the exact mean FDP by tau.
+Repeated runs encode integer probability weights. Empty sums use 0/1. -/
+def fdpTerm (s : TregState) : QFrac :=
+  if h : 0 < s.totalSupp then QFrac.mkPos s.fpCount s.totalSupp h else QFrac.zero
+
+def fdpSum (cfg : TregConfig) : List (List TregEvent) → QFrac
+  | [] => QFrac.zero
+  | es :: rest => QFrac.add (fdpTerm (runTreg cfg TregState.init es)) (fdpSum cfg rest)
+
+theorem finite_active_fdr (cfg : TregConfig) (hu : cfg.protectedGate = false)
+    (runs : List (List TregEvent))
+    (ha : ∀ es ∈ runs, let s := runTreg cfg TregState.init es
+                       s.downgraded = false ∧ cfg.minSupp ≤ s.totalSupp) :
+    let total := fdpSum cfg runs
+    total.num * cfg.tau.den ≤ cfg.tau.num * (runs.length : Int) * total.den := by
+  induction runs with
+  | nil => simp [fdpSum, QFrac.zero, QFrac.ofInt]
+  | cons es xs ih =>
+    let s := runTreg cfg TregState.init es
+    have h : s.downgraded = false ∧ cfg.minSupp ≤ s.totalSupp := ha es (by simp)
+    have hp := Nat.lt_of_lt_of_le cfg.minSupp_pos h.2
+    have hf : QFrac.le (fdpTerm s) cfg.tau := by
+      rw [fdpTerm, dite_eq_left hp]
+      exact treg_active_fdp_le_tau cfg hu _ es
+        (by intro _ hmin; exact absurd hmin (Nat.not_le.mpr cfg.minSupp_pos)) h.1 h.2
+    have hr := ih (fun ys hy => ha ys (List.mem_cons_of_mem _ hy))
+    let x := fdpTerm s
+    let y := fdpSum cfg xs
+    have hl := Int.mul_le_mul_of_nonneg_right hf (Int.natCast_nonneg y.den)
+    have ht := Int.mul_le_mul_of_nonneg_right hr (Int.natCast_nonneg x.den)
+    change (QFrac.add x y).num * cfg.tau.den ≤
+      cfg.tau.num * ((es :: xs).length : Int) * (QFrac.add x y).den
+    simp only [QFrac.add, List.length_cons, Int.natCast_add, Int.natCast_one, Int.natCast_mul]
+    grind
+
+/-- At the first support check, all observations can be false positives.
+The strict support inequality in the overshoot theorem matters. -/
+theorem initial_support_counterexample :
+    let cfg : TregConfig := ⟨QFrac.zero, by decide, by decide, 2, by decide, false⟩
+    let s := runTreg cfg TregState.init [.fp 1, .fp 2]
+    s.downgraded = true ∧ s.totalSupp = 2 ∧ s.fpCount = 2 ∧
+      QFrac.lt (QFrac.mkPos 1 2) (fdpTerm s) := by decide
+
 end AnomalonV000.SequentialTreg

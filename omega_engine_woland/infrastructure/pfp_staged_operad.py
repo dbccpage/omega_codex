@@ -23,14 +23,14 @@ from omega_engine_pfp.domain.contracts.staged_operad import (
 )
 from omega_engine_pfp.domain.stages.stages import HOST_STAGES, StageController
 from omega_engine_pfp.use_cases.pfp_stages import RunPfpPipelineUseCase
-from omega_engine_operads.application import pfp_staged_operad as staged
-from omega_engine_operads.skill_operad.resolver.native_runtime import (
+from omega_engine.moscow.operads.application import pfp_staged_operad as staged
+from omega_engine.moscow.operads.skill_operad.resolver.native_runtime import (
     NativeOperadRefusal,
     native_validate,
     run_native,
 )
-from omega_engine_operads.skill_operad.resolver.resolver import RunReceipt
-from omega_engine_operads.skill_operad.skill_compiler.op_inventory import Wire
+from omega_engine.moscow.operads.skill_operad.resolver.resolver import RunReceipt
+from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import Wire
 
 
 _PROFILE = staged.StagedOperadProfile(

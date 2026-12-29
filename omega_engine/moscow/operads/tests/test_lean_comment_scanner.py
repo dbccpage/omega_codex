@@ -85,3 +85,16 @@ def test_real_anomalon_core_and_acquisition_have_zero_findings() -> None:
     assert receipt.findings == []
     assert receipt.status == "PASS"
 
+
+
+def test_registered_hunter_reads_same_nested_comments(tmp_path: Path) -> None:
+    from importlib import import_module
+
+    hunter = import_module(
+        "omega_engine.moscow.operads.skills.auto-code-anti-pattern-hunter.scripts.hunt_antipatterns_support"
+    )
+    p = tmp_path / "nested.lean"
+    p.write_text('/- /- -/ sorry -/\n/- /- -/\nsorry -/ theorem bad : True := by sorry\n')
+    findings = hunter.scan_file(p, tmp_path)
+    assert [(f.line_number, f.pattern_id) for f in findings] == [(3, "AP_LN_001")]
+    assert [f.line_number for f in scan_file(p, tmp_path)] == [3]

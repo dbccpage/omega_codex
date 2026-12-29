@@ -55,7 +55,7 @@ from omega_engine_epistemic_immune_system.domain.value_objects import (
     Signal1Match,
     Signal2Danger,
 )
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
     AntiSkillSpecV2,
 )
 

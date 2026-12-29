@@ -126,7 +126,7 @@ def test_http_route_map_reports_provider_and_auth_gaps(tmp_path):
             },
             {
                 "record_type": "file",
-                "path": "omega_engine_operads/controllers/router.py",
+                "path": "omega_engine/moscow/operads/controllers/router.py",
                 "blob_oid": "2" * 40,
                 "sha256": "b" * 64,
             },
@@ -143,7 +143,7 @@ app.post("/api/extract-dag", async (req, res) => {
 """,
         encoding="utf-8",
     )
-    router = source / "omega_engine_operads" / "controllers" / "router.py"
+    router = source / "omega_engine/moscow/operads" / "controllers" / "router.py"
     router.parent.mkdir(parents=True)
     router.write_text(
         """

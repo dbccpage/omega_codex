@@ -149,7 +149,7 @@ jobs:
         run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/symgam-http" omega_engine_governance/tests/test_ingress_limits.py omega_engine_operations/tests/unit/test_http_ingress.py omega_engine_woland/tests/test_ingress_ordering.py
 
       - name: Local request containment tests
-        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/symgam-local-http" omega_engine_operations/tests/unit/test_http_local_containment.py omega_engine_operads/tests/contract/test_http_request_boundary.py
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/symgam-local-http" omega_engine_operations/tests/unit/test_http_local_containment.py omega_engine/moscow/operads/tests/contract/test_http_request_boundary.py
 
       - name: Native Windows provider invariants and codecs
         run: cargo test --manifest-path omega_engine/crates_rs/Cargo.toml --locked -p omega_woland --test provider_anthropic_fixture --test provider_budget_policy --test provider_local_http --test provider_message_parity --test provider_python_parity --test provider_settlement_contract

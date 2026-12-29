@@ -3,8 +3,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 import pytest
 
-from omega_engine_operads.domain.autopoiesis.learning import digest
-from omega_engine_operads.domain.autopoiesis.research import ExperimentSpecV1
+from omega_engine.moscow.operads.domain.autopoiesis.learning import digest
+from omega_engine.moscow.operads.domain.autopoiesis.research import ExperimentSpecV1
 from omega_engine_pfp.infrastructure.adapters.harness_budget import HarnessBudgetLedger
 from omega_engine_pfp.infrastructure.adapters.harness_provider import HarnessProvider
 from omega_engine_woland.domain.providers.budget import (

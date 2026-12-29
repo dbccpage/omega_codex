@@ -275,7 +275,7 @@ def test_fire_witness_rule_gate(tmp_path: Path) -> None:
     """rule_gate_v1 fires when a registered rule exceeds the size ceiling."""
     gate = (
         REPO_ROOT
-        / "omega_engine_operads"
+        / "omega_engine/moscow/operads"
         / "skill_operad"
         / "skill_compiler"
         / "rule_gate.py"

@@ -167,7 +167,7 @@ class TestTier1UpgradesAndFeaturesCoverage:
         """F04: Verify U04 typed skill operands from canonical operand registry."""
         registry_path = (
             REPO_ROOT
-            / "omega_engine_operads"
+            / "omega_engine/moscow/operads"
             / "skill_operad"
             / "json"
             / "operand_registry.json"

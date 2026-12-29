@@ -72,7 +72,7 @@ from omega_engine_pfp.domain.immune.danger_gate import (
 # -----------------------------------------------------------------------------
 # Part 4 Imports: Polarized Operads
 # -----------------------------------------------------------------------------
-from omega_engine_operads.domain.pfp_operad.errors import (
+from omega_engine.moscow.operads.domain.pfp_operad.errors import (
     ArityMismatchError,
     IllTypedCompositionError,
     OperadError,
@@ -81,16 +81,16 @@ from omega_engine_operads.domain.pfp_operad.errors import (
     ProhibitedRepairError,
     SliceViolationError,
 )
-from omega_engine_operads.domain.pfp_operad.graft import GraftSite, PlanarGraft
-from omega_engine_operads.domain.pfp_operad.morphisms import (
+from omega_engine.moscow.operads.domain.pfp_operad.graft import GraftSite, PlanarGraft
+from omega_engine.moscow.operads.domain.pfp_operad.morphisms import (
     CandidatePatch,
     ConstructiveMorphism,
     Finding as OperadFinding,
     InterrogativeMorphism,
     RepairMorphism,
 )
-from omega_engine_operads.domain.pfp_operad.operad import PolarizedOperadTriad
-from omega_engine_operads.domain.pfp_operad.polarity import Polarity
+from omega_engine.moscow.operads.domain.pfp_operad.operad import PolarizedOperadTriad
+from omega_engine.moscow.operads.domain.pfp_operad.polarity import Polarity
 
 # -----------------------------------------------------------------------------
 # Part 7 Imports: Solvers and Retraction

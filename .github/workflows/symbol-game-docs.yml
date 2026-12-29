@@ -10,8 +10,8 @@ on:
       - "omega_engine/crates_rs/omega_symbol_game_runtime/**"
       - "omega_engine_education/curriculum/**"
       - "omega_engine_education/education_app/**"
-      - "omega_engine_operads/skills/governance-pfp/scripts/**"
-      - "omega_engine_operads/skills/governance-pedagogy/scripts/**"
+      - "omega_engine/moscow/operads/skills/governance-pfp/scripts/**"
+      - "omega_engine/moscow/operads/skills/governance-pedagogy/scripts/**"
       - ".markdownlint.json"
       - ".github/workflows/symbol-game-docs.yml"
   workflow_dispatch:
@@ -69,7 +69,7 @@ jobs:
       # The retired _meta lock/provenance inputs are not recreated here.
       # This gate checks the current live documentation contract and PFP controls.
       - name: Verify live Genesis and S(n) references and PFP invariants
-        run: python omega_engine_operads/skills/governance-pfp/scripts/check_symbol_game.py
+        run: python omega_engine/moscow/operads/skills/governance-pfp/scripts/check_symbol_game.py
 
       # The curriculum notebooks, concepts and authored PFP pages moved to
       # omega_codex/education/9_omega_engine_documentation on 2026-11-17, so the

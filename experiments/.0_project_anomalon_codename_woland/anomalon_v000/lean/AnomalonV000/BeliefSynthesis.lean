@@ -516,4 +516,41 @@ theorem f358_probe_then_act_beats_memoryless :
       have : (1 : Nat) = 3 := congrArg Fin.val hk1
       omega
 
+/-- Search downwards for the first winning layer. Extracting from the
+entire fixed point could choose a self-loop and never reach the goal. -/
+def layer {n a o : Nat} (G : POGame n a o) (k : Nat) : BitSet (2 ^ n) :=
+  iterF (closeOp (beliefGoals G) (beliefCpre G)) k empty
+
+def rankedAction {n a o : Nat} (G : POGame n a o) (B : BitSet n) :
+    Nat → Option (Fin a × Nat)
+  | 0 => none
+  | k + 1 =>
+    if layer G k (encodeBitSet B) then rankedAction G B k
+    else if beliefGoal G B then none
+    else (extractBeliefAction G B (layer G k)).map (fun u => (u,k))
+
+/-- Start with fuel 2^n for beliefWinSure. Each possible observation
+selects a successor winning with strictly less fuel. -/
+theorem rankedAction_progress {n a o : Nat} (G : POGame n a o) (B : BitSet n)
+    (fuel : Nat) (hw : layer G fuel (encodeBitSet B) = true) (hnt : beliefGoal G B = false) :
+    ∃ u k, rankedAction G B fuel = some (u,k) ∧ k < fuel ∧
+      beliefEnabled G B u = true ∧ ∀ obs, beliefNonEmpty (beliefNext G B u obs) = true →
+        layer G k (encodeBitSet (beliefNext G B u obs)) = true := by
+  induction fuel with
+  | zero => contradiction
+  | succ j ih =>
+    rw [rankedAction]
+    cases old : layer G j (encodeBitSet B) with
+    | true =>
+      obtain ⟨u,k,he,hlt,hs⟩ := ih old
+      exact ⟨u,k,he,by omega,hs⟩
+    | false =>
+      obtain ⟨u,he⟩ := belief_winning_step_has_action G B j hw old hnt
+      have ht := List.find?_some he
+      simp only [Bool.and_eq_true, List.all_eq_true, List.mem_finRange, true_implies,
+        Bool.or_eq_true, Bool.not_eq_true'] at ht
+      refine ⟨u,j,by simp [hnt,layer,he],Nat.lt_succ_self _,ht.1,?_⟩
+      intro obs hn
+      exact (ht.2 obs).resolve_left (by simp [hn])
+
 end AnomalonV000.BeliefSynthesis

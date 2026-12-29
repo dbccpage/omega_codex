@@ -7,7 +7,7 @@ a separate gate. AuthorityEffect: None.
 """
 
 from __future__ import annotations
-from omega_engine_operads.infrastructure.ssh_signature_verifier import SshSignatureVerifier
+from omega_engine.moscow.operads.infrastructure.ssh_signature_verifier import SshSignatureVerifier
 
 import hashlib
 import json
@@ -15,22 +15,22 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 
 from omega_engine_operations.domain.rop.result import Err, Ok, Refusal, Result
-from omega_engine_operads.application.woland_candidate_plan import (
+from omega_engine.moscow.operads.application.woland_candidate_plan import (
     PlanNodeV01,
     PlanRefusal,
     candidate_plan_material,
 )
-from omega_engine_operads.application.woland_instruction_admission import (
+from omega_engine.moscow.operads.application.woland_instruction_admission import (
     InstructionAdmissionRefusal,
     instruction_plan_transport,
     verify_signed_instruction_admission,
 )
-from omega_engine_operads.application.woland_task_selection import (
+from omega_engine.moscow.operads.application.woland_task_selection import (
     WolandCandidateRouteV01,
     WolandTaskShapeV01,
     select_candidate_plan,
 )
-from omega_engine_operads.infrastructure.fs.woland_operand_source import (
+from omega_engine.moscow.operads.infrastructure.fs.woland_operand_source import (
     read_woland_operand_sources,
 )
 
@@ -80,7 +80,7 @@ def read_route_documents(repo_root: Path, route: OeopSourceRouteV01):
         return read_candidate_route(repo_root, route).documents
     if route.source_kind != "typed_contracts":
         raise PlanRefusal("SOURCE_KIND_INVALID", route.source_kind)
-    from omega_engine_operads.infrastructure.typed_contract_compiler import (
+    from omega_engine.moscow.operads.infrastructure.typed_contract_compiler import (
         compile_typed_contracts,
     )
 
@@ -96,7 +96,7 @@ def read_route_documents(repo_root: Path, route: OeopSourceRouteV01):
 def read_candidate_route(repo_root: Path, spec: OeopSourceRouteV01):
     projection, projection_path = None, None
     if spec.source_kind == "projection":
-        from omega_engine_operads.infrastructure.providers.projection_manifest_adapter import (
+        from omega_engine.moscow.operads.infrastructure.providers.projection_manifest_adapter import (
             read_projection_documents,
         )
 

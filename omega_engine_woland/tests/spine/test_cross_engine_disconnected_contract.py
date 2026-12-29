@@ -11,7 +11,7 @@ from omega_engine_woland.infrastructure.estates.oewas_anti_skill import OeopAnti
 from omega_engine_woland.runtime import build_woland_swarm
 from omega_engine_woland.use_cases.base_swarm.specializations import RESEARCH_PROFILE_V01
 from omega_engine_woland.use_cases.base_swarm.woland_swarm import OmegaEngineWolandSwarm
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import AntiSkillSubjectV1
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import AntiSkillSubjectV1
 
 
 @pytest.fixture

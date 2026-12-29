@@ -39,7 +39,7 @@ def test_t_w020_001_pciv_commit_reveal_rejects_tampered_digest() -> None:
     )
     harvest = _load(
         "w020_harvest_record",
-        ROOT / "omega_engine_operads" / "domain" / "autopoiesis" / "harvest_record.py",
+        ROOT / "omega_engine/moscow/operads" / "domain" / "autopoiesis" / "harvest_record.py",
     )
 
     body = {"leaf": "alpha", "n": 1}

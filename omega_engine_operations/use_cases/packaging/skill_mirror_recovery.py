@@ -283,7 +283,7 @@ class MirrorRecovery:
 
     @staticmethod
     def _runtime_remains(package: Path) -> bool:
-        from omega_engine_operads.domain.ddc_execution.trace_contract import is_trace_runtime_name
+        from omega_engine.moscow.operads.domain.ddc_execution.trace_contract import is_trace_runtime_name
 
         return package.is_dir() and any(
             is_trace_runtime_name(path.name) for path in package.rglob("*")

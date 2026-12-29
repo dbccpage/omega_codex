@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-from omega_engine_operads.application.anti_skill.anti_skill_v2 import (
+from omega_engine.moscow.operads.application.anti_skill.anti_skill_v2 import (
     ActiveAntiSkillRuntimeV1,
 )
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
     AntiSkillSubjectV1,
 )
 

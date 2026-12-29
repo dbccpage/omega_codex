@@ -8,9 +8,9 @@ from omega_engine_epistemic_immune_system.use_cases.research_memory import (
     failure_guidance,
     memory_metrics,
 )
-from omega_engine_operads.domain.anti_skills.json_wire import loads_strict_json
-from omega_engine_operads.domain.autopoiesis.learning import digest
-from omega_engine_operads.domain.autopoiesis.research import EvaluationReceiptV1, HarnessCandidateV1
+from omega_engine.moscow.operads.domain.anti_skills.json_wire import loads_strict_json
+from omega_engine.moscow.operads.domain.autopoiesis.learning import digest
+from omega_engine.moscow.operads.domain.autopoiesis.research import EvaluationReceiptV1, HarnessCandidateV1
 from omega_engine_woland.domain.providers.types import ProviderError
 from omega_engine_woland.infrastructure.research.harness_tasks import (
     execute_cases,

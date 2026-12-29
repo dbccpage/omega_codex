@@ -22,7 +22,7 @@ from omega_engine_epistemic_immune_system.tests.auth_support import (
     signed,
 )
 from omega_engine_epistemic_immune_system.use_cases.antibody_admission import assess_antibody
-from omega_engine_operads.infrastructure.storage.receipt_ledger import (
+from omega_engine.moscow.operads.infrastructure.storage.receipt_ledger import (
     GENESIS_DIGEST,
     ReceiptLedger,
 )

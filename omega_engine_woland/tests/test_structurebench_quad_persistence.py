@@ -5,7 +5,7 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-from omega_engine_operads.structurebench.evaluator import (
+from omega_engine.moscow.operads.structurebench.evaluator import (
     ConstraintOutcome,
 )
 from omega_engine_woland.domain.models import WolandBoutReceiptV1
