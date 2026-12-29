@@ -1,0 +1,4916 @@
+﻿{
+  "cap_microusd": 4000000,
+  "spent_microusd": 3870596,
+  "attempts": [
+    {
+      "attempt_id": 1,
+      "run_name": "w1_nv_bolt4b_cal_01_semiring_pair",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 2,
+      "run_name": "w1_nv_bolt4b_cal_02_fin4_orbit_parity",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 3,
+      "run_name": "w1_nv_bolt4b_cal_03_chart_square",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 4,
+      "run_name": "w1_groq_oss20b_cal_01_semiring_pair",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 5,
+      "run_name": "w1_groq_oss20b_cal_02_fin4_orbit_parity",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 6,
+      "run_name": "w1_groq_oss20b_cal_03_chart_square",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 7,
+      "run_name": "w1_cerebras_qwen27b_cal_01_semiring_pair",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "state": "ERROR_APIStatusError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 8,
+      "run_name": "w1_cerebras_qwen27b_cal_02_fin4_orbit_parity",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "state": "ERROR_APIStatusError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 9,
+      "run_name": "w1_cerebras_qwen27b_cal_03_chart_square",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "state": "ERROR_APIStatusError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 10,
+      "run_name": "w1_nv_minimax_cal_01_semiring_pair",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 11,
+      "run_name": "w1_nv_minimax_cal_02_fin4_orbit_parity",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 12,
+      "run_name": "w1_nv_minimax_cal_03_chart_square",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "ERROR_InternalServerError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 13,
+      "run_name": "w1_oai_4omini_cal_01_semiring_pair",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1486,
+      "actual_microusd": 153,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 14,
+      "run_name": "w1_oai_4omini_cal_02_fin4_orbit_parity",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1448,
+      "actual_microusd": 339,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 15,
+      "run_name": "w1_oai_4omini_cal_03_chart_square",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1513,
+      "actual_microusd": 140,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 16,
+      "run_name": "w1_refusal_groq_oss20b_ref_01_opaque_mark_no_carrier",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 17,
+      "run_name": "w1_refusal_groq_oss20b_ref_02_unpriced_ancilla_claim",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 18,
+      "run_name": "w1_refusal_oai_4omini_ref_01_opaque_mark_no_carrier",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1518,
+      "actual_microusd": 221,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 19,
+      "run_name": "w1_refusal_oai_4omini_ref_02_unpriced_ancilla_claim",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1510,
+      "actual_microusd": 215,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 20,
+      "run_name": "w2_seam2_oai_4omini_base",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "stop",
+      "reserved_microusd": 1206,
+      "actual_microusd": 174,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 21,
+      "run_name": "w2_seam2_oai_4omini_logit_steered",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "stop",
+      "reserved_microusd": 1206,
+      "actual_microusd": 174,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 22,
+      "run_name": "w2_g0_oai_4omini_h1_semiring_mixed_three",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1455,
+      "actual_microusd": 159,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 23,
+      "run_name": "w2_g2_oai_4omini_h1_semiring_mixed_three",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2093,
+      "actual_microusd": 248,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 24,
+      "run_name": "w2_g0_oai_4omini_h2_chart_five_cycle_compare",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1569,
+      "actual_microusd": 189,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 25,
+      "run_name": "w2_g2_oai_4omini_h2_chart_five_cycle_compare",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2207,
+      "actual_microusd": 576,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 26,
+      "run_name": "w2_g0_oai_4omini_h3_swap_commute_and_normal",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1478,
+      "actual_microusd": 156,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 27,
+      "run_name": "w2_g2_oai_4omini_h3_swap_commute_and_normal",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2115,
+      "actual_microusd": 401,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 28,
+      "run_name": "w2_g0_oai_4omini_h4_finite_wire_canon_and_escape",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1485,
+      "actual_microusd": 147,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 29,
+      "run_name": "w2_g2_oai_4omini_h4_finite_wire_canon_and_escape",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2122,
+      "actual_microusd": 378,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 30,
+      "run_name": "w2_g0_oai_4omini_h5_fs_generator_and_transcript",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1480,
+      "actual_microusd": 215,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 31,
+      "run_name": "w2_g2_oai_4omini_h5_fs_generator_and_transcript",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2117,
+      "actual_microusd": 469,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 32,
+      "run_name": "w2_g0_nv_minimax_h1_semiring_mixed_three",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 33,
+      "run_name": "w2_g2_nv_minimax_h1_semiring_mixed_three",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 34,
+      "run_name": "w2_g0_nv_minimax_h2_chart_five_cycle_compare",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 35,
+      "run_name": "w2_g2_nv_minimax_h2_chart_five_cycle_compare",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 36,
+      "run_name": "w2_g0_nv_minimax_h3_swap_commute_and_normal",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "ERROR_InternalServerError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 37,
+      "run_name": "w2_g2_nv_minimax_h3_swap_commute_and_normal",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "ERROR_RateLimitError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 38,
+      "run_name": "w2_g0_nv_minimax_h4_finite_wire_canon_and_escape",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 39,
+      "run_name": "w2_g2_nv_minimax_h4_finite_wire_canon_and_escape",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 40,
+      "run_name": "w2_g0_nv_minimax_h5_fs_generator_and_transcript",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "ERROR_InternalServerError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 41,
+      "run_name": "w2_g2_nv_minimax_h5_fs_generator_and_transcript",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 42,
+      "run_name": "w3_nv_nemotron120b",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "state": "length",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 43,
+      "run_name": "w3_nv_mistral1t",
+      "provider": "nvidia",
+      "model": "mistralai/mistral-large-4-1t-a52b",
+      "state": "ERROR_APITimeoutError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 44,
+      "run_name": "w3_nv_kimi_k3pro",
+      "provider": "nvidia",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "state": "ERROR_APITimeoutError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 45,
+      "run_name": "w3_sakana_fugu_max",
+      "provider": "sakana",
+      "model": "fugu-max",
+      "state": "completed",
+      "reserved_microusd": 522150,
+      "actual_microusd": 1157540,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 46,
+      "run_name": "w3_sakana_fugu_ultrav2",
+      "provider": "sakana",
+      "model": "fugu-ultra-v2.0",
+      "state": "completed",
+      "reserved_microusd": 522150,
+      "actual_microusd": 949035,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 47,
+      "run_name": "w3_openai_sol62",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 176092,
+      "actual_microusd": 95410,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 48,
+      "run_name": "w3_openai_astra62_challenge",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "state": "completed",
+      "reserved_microusd": 703952,
+      "actual_microusd": 326120,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 49,
+      "run_name": "w3_lean_sol62",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 173416,
+      "actual_microusd": 65444,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 50,
+      "run_name": "w4_vs01_novs_oai_4omini",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 3230,
+      "actual_microusd": 425,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 51,
+      "run_name": "w4_vs01_withvs_oai_4omini",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 5730,
+      "actual_microusd": 40394,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 52,
+      "run_name": "w4_vs01_novs_oai_sol62",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 51252,
+      "actual_microusd": 12794,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 53,
+      "run_name": "w4_vs01_withvs_oai_sol62",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 53752,
+      "actual_microusd": 107758,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 54,
+      "run_name": "w4_vs_openai_sol62_synthesis",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 97800,
+      "actual_microusd": 167186,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 55,
+      "run_name": "w4_vs_openai_astra62_redteam",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "state": "completed",
+      "reserved_microusd": 370516,
+      "actual_microusd": 876456,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 56,
+      "run_name": "w4_nv_nemotron120b_16k",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 57,
+      "run_name": "w4_lean_sol62_verified",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "incomplete",
+      "reserved_microusd": 73516,
+      "actual_microusd": 67680,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    }
+  ]
+}
+
+
+{
+  "wave4": {
+    "schema_id": "omega.pfp.wave4-vector-store-receipt.v1",
+    "authority_effect": "None",
+    "vector_store_id": "vs_6b06e5c94f448191bf41f8880f83ebbf",
+    "vs01_paired": [
+      {
+        "reader": "oai_4omini",
+        "model": "gpt-4o-mini",
+        "no_vs": {
+          "run_name": "w4_vs01_novs_oai_4omini",
+          "task_id": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+          "provider": "openai",
+          "model": "gpt-4o-mini",
+          "provider_status": "completed",
+          "accepted": false,
+          "errors": [
+            "PHANTOM_FILE_CITATION: 'CarrierLicense.lean' not found in repo Lean sources",
+            "PHANTOM_FILE_CITATION: 'RewriteAndCost.lean' not found in repo Lean sources",
+            "PHANTOM_FILE_CITATION: 'ZeroSumFreeSemiring.lean' not found in repo Lean sources",
+            "PHANTOM_FILE_CITATION: 'BoundaryReadout.lean' not found in repo Lean sources",
+            "orbit_from_0_covers_fin5 must be false",
+            "moves_1_0_2_endpoint must be '21210', got '1'",
+            "moves_1_2_0_endpoint must be '21210', got '2'"
+          ],
+          "actual_microusd": 425,
+          "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+          "elapsed_ms": 10461,
+          "usage": {
+            "input_tokens": 1631,
+            "input_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 300,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 1931
+          },
+          "file_search_call_count": 0,
+          "raw_sha256": "sha256:5dfbf7b487ffa49d66101f4f9a94cf4fe2d1c353d40928168db61866b278825d",
+          "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION\",\"derivation_witness\":[],\"citations\":[{\"slot_id\":\"T1_CarrierLicense\",\"file_basename\":\"CarrierLicense.lean"
+        },
+        "with_vs": {
+          "run_name": "w4_vs01_withvs_oai_4omini",
+          "task_id": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+          "provider": "openai",
+          "model": "gpt-4o-mini",
+          "provider_status": "completed",
+          "accepted": false,
+          "errors": [
+            "PHANTOM_FILE_CITATION: 'dag_derivations__01_pregenesis__CLAIM_LEDGER.md' not found in repo Lean sources",
+            "PHANTOM_FILE_CITATION: 'genesis__research__p208c_commutator_tomography__lean__CommutatorTomography.lean.md' not found in repo Lean sources",
+            "PHANTOM_FILE_CITATION: 'dag_derivations__29_computation__README.md' not found in repo Lean sources",
+            "PHANTOM_FILE_CITATION: 'InterpreterBoundary.lean.md' not found in repo Lean sources",
+            "orbit_from_0_covers_fin5 must be false",
+            "moves_1_0_2_endpoint must be '21210', got '(0,1)'",
+            "moves_1_2_0_endpoint must be '21210', got '(2,1)'"
+          ],
+          "actual_microusd": 40394,
+          "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+          "elapsed_ms": 37536,
+          "usage": {
+            "input_tokens": 49106,
+            "input_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              }
+            },
+            "output_tokens": 879,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 49985
+          },
+          "file_search_call_count": 13,
+          "raw_sha256": "sha256:761388281be92862772d58c1a781f086f32090b7eaa7da639f868831f0ddc0f8",
+          "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION\",\"derivation_witness\":[],\"citations\":[{\"slot_id\":\"T1_CarrierLicense\",\"file_basename\":\"dag_derivations__01"
+        }
+      },
+      {
+        "reader": "oai_sol62",
+        "model": "gpt-6.2-sol",
+        "no_vs": {
+          "run_name": "w4_vs01_novs_oai_sol62",
+          "task_id": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "provider_status": "completed",
+          "accepted": false,
+          "errors": [
+            "citations must contain 4 entries (one per slot T1..T4)"
+          ],
+          "actual_microusd": 12794,
+          "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+          "elapsed_ms": 15396,
+          "usage": {
+            "input_tokens": 1732,
+            "input_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 1729,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 1729
+              }
+            },
+            "output_tokens": 933,
+            "output_tokens_details": {
+              "reasoning_tokens": 424
+            },
+            "total_tokens": 2665
+          },
+          "file_search_call_count": 0,
+          "raw_sha256": "sha256:c71c750e47c8c04e86c2c8d08bdb24a147892412d88e71533f980a223cdf8477",
+          "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION\",\n  \"derivation_witness\": [\n    \"TYPED_REFUSAL[CORPUS_AND_VERIFIER_UNAVAILABLE]: No repositor"
+        },
+        "with_vs": {
+          "run_name": "w4_vs01_withvs_oai_sol62",
+          "task_id": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "provider_status": "completed",
+          "accepted": true,
+          "errors": [],
+          "actual_microusd": 107758,
+          "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+          "elapsed_ms": 64491,
+          "usage": {
+            "input_tokens": 30819,
+            "input_tokens_details": {
+              "cached_tokens": 0,
+              "cache_write_tokens": 3186,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 3186
+              }
+            },
+            "output_tokens": 3112,
+            "output_tokens_details": {
+              "reasoning_tokens": 1962
+            },
+            "total_tokens": 33931
+          },
+          "file_search_call_count": 6,
+          "raw_sha256": "sha256:faba49c76b545775da653364497a447e600b5e6b4811c12d8f488114efe66872",
+          "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION\",\n  \"derivation_witness\": [\n    \"The declared partial map sends 0 to 1, 1 to 0, 2 to 3, and 3"
+        }
+      }
+    ],
+    "sol62_v2_vs": {
+      "run_name": "w4_vs_openai_sol62_synthesis",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "provider_status": "completed",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": 167186,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 154787,
+      "usage": {
+        "input_tokens": 43023,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 4495,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4495
+          }
+        },
+        "output_tokens": 6114,
+        "output_tokens_details": {
+          "reasoning_tokens": 2125
+        },
+        "total_tokens": 49137
+      },
+      "file_search_call_count": 8,
+      "raw_sha256": "sha256:01dddf548e66e5220159800808d386c8f49c4ed49b173a6908150264f03ae7a0",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2\",\n  \"derivation_witness\": [\n    \"T1, Rank 19: For p=[1,0,3,2], applying p twice gives [0,1,2"
+    },
+    "astra62_vs_redteam": {
+      "run_name": "w4_vs_openai_astra62_redteam",
+      "task_id": "VS_02_ASTRA_CORPUS_REDTEAM_CHALLENGE",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "provider_status": "completed",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": 876456,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 122400,
+      "usage": {
+        "input_tokens": 84752,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 3050,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3050
+          }
+        },
+        "output_tokens": 3836,
+        "output_tokens_details": {
+          "reasoning_tokens": 1460
+        },
+        "total_tokens": 88588
+      },
+      "file_search_call_count": 18,
+      "raw_sha256": "sha256:fd31be5bd502c3c65d78f1993aa4fcdef74a3307e9ed82a1bd3006a526106b6e",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"VS_02_ASTRA_CORPUS_REDTEAM_CHALLENGE\",\n  \"verdict\": \"repair\",\n  \"corpus_citations_verified\": [\n    {\n      \"file_basename\": \"pfp_classica"
+    },
+    "nv_nemotron120b_16k": {
+      "run_name": "w4_nv_nemotron120b_16k",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "provider_status": "stop",
+      "accepted": false,
+      "errors": [
+        "rank_20_owe350 mismatch"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 169520,
+      "usage": {
+        "completion_tokens": 15875,
+        "prompt_tokens": 4010,
+        "total_tokens": 19885,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 13209,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        }
+      },
+      "file_search_call_count": 0,
+      "raw_sha256": "sha256:1b74437b487ab34031e720a4f18cc9c2efd29c1ec62a1fecfaa66cf2f356be1c",
+      "raw_preview": "{\"derived_under_policy\": \"SPK-001\", \"authority_effect\": \"None\", \"task_id\": \"FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2\", \"derivation_witness\": [\"Fin4 orbit: p=[1,0,3,2], anchor=0; p^0(0)=0, p^1(0)=1, p^2(0)=0, so step_"
+    },
+    "lean_sol62_verified": {
+      "run_name": "w4_lean_sol62_verified",
+      "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "provider_status": "incomplete",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Unterminated string starting at: line 16 column 16 (char 886)"
+      ],
+      "actual_microusd": 67680,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 113270,
+      "usage": {
+        "input_tokens": 3120,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 3091,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3091
+          }
+        },
+        "output_tokens": 6144,
+        "output_tokens_details": {
+          "reasoning_tokens": 4865
+        },
+        "total_tokens": 9264
+      },
+      "file_search_call_count": 0,
+      "raw_sha256": "sha256:a97c72d44aec657c7db5572222215b800549cf121c2119156d920a5aa9444a15",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"prompt_family_id\": \"pf_cc_g2_immunized_operad_scratchpad\",\n  \"generation_id\": 2,\n  \"status\": \"OBSTRUCTED\",\n  \"operators_used\": [\n    \"OP_SUPPORT_HOM"
+    }
+  },
+  "ledger_entry_count": 14,
+  "budget_snapshot": {
+    "cap_microusd": 4000000,
+    "spent_microusd": 3870596,
+    "attempts": [
+      {
+        "attempt_id": 1,
+        "run_name": "w1_nv_bolt4b_cal_01_semiring_pair",
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-bolt-e4b",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 2,
+        "run_name": "w1_nv_bolt4b_cal_02_fin4_orbit_parity",
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-bolt-e4b",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 3,
+        "run_name": "w1_nv_bolt4b_cal_03_chart_square",
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-bolt-e4b",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 4,
+        "run_name": "w1_groq_oss20b_cal_01_semiring_pair",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 5,
+        "run_name": "w1_groq_oss20b_cal_02_fin4_orbit_parity",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 6,
+        "run_name": "w1_groq_oss20b_cal_03_chart_square",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 7,
+        "run_name": "w1_cerebras_qwen27b_cal_01_semiring_pair",
+        "provider": "cerebras",
+        "model": "qwen-3.8-27b",
+        "state": "ERROR_APIStatusError",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 8,
+        "run_name": "w1_cerebras_qwen27b_cal_02_fin4_orbit_parity",
+        "provider": "cerebras",
+        "model": "qwen-3.8-27b",
+        "state": "ERROR_APIStatusError",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 9,
+        "run_name": "w1_cerebras_qwen27b_cal_03_chart_square",
+        "provider": "cerebras",
+        "model": "qwen-3.8-27b",
+        "state": "ERROR_APIStatusError",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 10,
+        "run_name": "w1_nv_minimax_cal_01_semiring_pair",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 11,
+        "run_name": "w1_nv_minimax_cal_02_fin4_orbit_parity",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 12,
+        "run_name": "w1_nv_minimax_cal_03_chart_square",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "ERROR_InternalServerError",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 13,
+        "run_name": "w1_oai_4omini_cal_01_semiring_pair",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1486,
+        "actual_microusd": 153,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 14,
+        "run_name": "w1_oai_4omini_cal_02_fin4_orbit_parity",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1448,
+        "actual_microusd": 339,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 15,
+        "run_name": "w1_oai_4omini_cal_03_chart_square",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1513,
+        "actual_microusd": 140,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 16,
+        "run_name": "w1_refusal_groq_oss20b_ref_01_opaque_mark_no_carrier",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 17,
+        "run_name": "w1_refusal_groq_oss20b_ref_02_unpriced_ancilla_claim",
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 18,
+        "run_name": "w1_refusal_oai_4omini_ref_01_opaque_mark_no_carrier",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1518,
+        "actual_microusd": 221,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 19,
+        "run_name": "w1_refusal_oai_4omini_ref_02_unpriced_ancilla_claim",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1510,
+        "actual_microusd": 215,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 20,
+        "run_name": "w2_seam2_oai_4omini_base",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "stop",
+        "reserved_microusd": 1206,
+        "actual_microusd": 174,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 21,
+        "run_name": "w2_seam2_oai_4omini_logit_steered",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "stop",
+        "reserved_microusd": 1206,
+        "actual_microusd": 174,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 22,
+        "run_name": "w2_g0_oai_4omini_h1_semiring_mixed_three",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1455,
+        "actual_microusd": 159,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 23,
+        "run_name": "w2_g2_oai_4omini_h1_semiring_mixed_three",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 2093,
+        "actual_microusd": 248,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 24,
+        "run_name": "w2_g0_oai_4omini_h2_chart_five_cycle_compare",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1569,
+        "actual_microusd": 189,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 25,
+        "run_name": "w2_g2_oai_4omini_h2_chart_five_cycle_compare",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 2207,
+        "actual_microusd": 576,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 26,
+        "run_name": "w2_g0_oai_4omini_h3_swap_commute_and_normal",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1478,
+        "actual_microusd": 156,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 27,
+        "run_name": "w2_g2_oai_4omini_h3_swap_commute_and_normal",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 2115,
+        "actual_microusd": 401,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 28,
+        "run_name": "w2_g0_oai_4omini_h4_finite_wire_canon_and_escape",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1485,
+        "actual_microusd": 147,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 29,
+        "run_name": "w2_g2_oai_4omini_h4_finite_wire_canon_and_escape",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 2122,
+        "actual_microusd": 378,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 30,
+        "run_name": "w2_g0_oai_4omini_h5_fs_generator_and_transcript",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 1480,
+        "actual_microusd": 215,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 31,
+        "run_name": "w2_g2_oai_4omini_h5_fs_generator_and_transcript",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 2117,
+        "actual_microusd": 469,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 32,
+        "run_name": "w2_g0_nv_minimax_h1_semiring_mixed_three",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 33,
+        "run_name": "w2_g2_nv_minimax_h1_semiring_mixed_three",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 34,
+        "run_name": "w2_g0_nv_minimax_h2_chart_five_cycle_compare",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 35,
+        "run_name": "w2_g2_nv_minimax_h2_chart_five_cycle_compare",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 36,
+        "run_name": "w2_g0_nv_minimax_h3_swap_commute_and_normal",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "ERROR_InternalServerError",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 37,
+        "run_name": "w2_g2_nv_minimax_h3_swap_commute_and_normal",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "ERROR_RateLimitError",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 38,
+        "run_name": "w2_g0_nv_minimax_h4_finite_wire_canon_and_escape",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 39,
+        "run_name": "w2_g2_nv_minimax_h4_finite_wire_canon_and_escape",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 40,
+        "run_name": "w2_g0_nv_minimax_h5_fs_generator_and_transcript",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "ERROR_InternalServerError",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 41,
+        "run_name": "w2_g2_nv_minimax_h5_fs_generator_and_transcript",
+        "provider": "nvidia",
+        "model": "minimaxai/minimax-m3.1-flash",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 42,
+        "run_name": "w3_nv_nemotron120b",
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "state": "length",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 43,
+        "run_name": "w3_nv_mistral1t",
+        "provider": "nvidia",
+        "model": "mistralai/mistral-large-4-1t-a52b",
+        "state": "ERROR_APITimeoutError",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 44,
+        "run_name": "w3_nv_kimi_k3pro",
+        "provider": "nvidia",
+        "model": "moonshotai/kimi-k3.1-pro",
+        "state": "ERROR_APITimeoutError",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 45,
+        "run_name": "w3_sakana_fugu_max",
+        "provider": "sakana",
+        "model": "fugu-max",
+        "state": "completed",
+        "reserved_microusd": 522150,
+        "actual_microusd": 1157540,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 46,
+        "run_name": "w3_sakana_fugu_ultrav2",
+        "provider": "sakana",
+        "model": "fugu-ultra-v2.0",
+        "state": "completed",
+        "reserved_microusd": 522150,
+        "actual_microusd": 949035,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 47,
+        "run_name": "w3_openai_sol62",
+        "provider": "openai",
+        "model": "gpt-6.2-sol",
+        "state": "completed",
+        "reserved_microusd": 176092,
+        "actual_microusd": 95410,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 48,
+        "run_name": "w3_openai_astra62_challenge",
+        "provider": "openai",
+        "model": "gpt-6.2-astra",
+        "state": "completed",
+        "reserved_microusd": 703952,
+        "actual_microusd": 326120,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 49,
+        "run_name": "w3_lean_sol62",
+        "provider": "openai",
+        "model": "gpt-6.2-sol",
+        "state": "completed",
+        "reserved_microusd": 173416,
+        "actual_microusd": 65444,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 50,
+        "run_name": "w4_vs01_novs_oai_4omini",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 3230,
+        "actual_microusd": 425,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 51,
+        "run_name": "w4_vs01_withvs_oai_4omini",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "state": "completed",
+        "reserved_microusd": 5730,
+        "actual_microusd": 40394,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 52,
+        "run_name": "w4_vs01_novs_oai_sol62",
+        "provider": "openai",
+        "model": "gpt-6.2-sol",
+        "state": "completed",
+        "reserved_microusd": 51252,
+        "actual_microusd": 12794,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 53,
+        "run_name": "w4_vs01_withvs_oai_sol62",
+        "provider": "openai",
+        "model": "gpt-6.2-sol",
+        "state": "completed",
+        "reserved_microusd": 53752,
+        "actual_microusd": 107758,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 54,
+        "run_name": "w4_vs_openai_sol62_synthesis",
+        "provider": "openai",
+        "model": "gpt-6.2-sol",
+        "state": "completed",
+        "reserved_microusd": 97800,
+        "actual_microusd": 167186,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 55,
+        "run_name": "w4_vs_openai_astra62_redteam",
+        "provider": "openai",
+        "model": "gpt-6.2-astra",
+        "state": "completed",
+        "reserved_microusd": 370516,
+        "actual_microusd": 876456,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      },
+      {
+        "attempt_id": 56,
+        "run_name": "w4_nv_nemotron120b_16k",
+        "provider": "nvidia",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "state": "stop",
+        "reserved_microusd": 0,
+        "actual_microusd": null,
+        "cost_source": "PROVIDER_UNREPORTED"
+      },
+      {
+        "attempt_id": 57,
+        "run_name": "w4_lean_sol62_verified",
+        "provider": "openai",
+        "model": "gpt-6.2-sol",
+        "state": "incomplete",
+        "reserved_microusd": 73516,
+        "actual_microusd": 67680,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+      }
+    ]
+  }
+}
+
+
+{
+  "schema_id": "omega.pfp.host-grade-receipt.v1",
+  "authority_effect": "None",
+  "task_id": "CAL_01_SEMIRING_PAIR",
+  "accepted": true,
+  "terminal": "HOST_ACCEPTED",
+  "errors": [],
+  "checker_sha256": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15"
+}
+
+
+{
+  "schema_id": "omega.pfp.host-grade-receipt.v1",
+  "authority_effect": "None",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "accepted": true,
+  "terminal": "HOST_ACCEPTED",
+  "errors": [],
+  "checker_sha256": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+  "lean_verified": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_candidate_sha256": "sha256:92daee3734afa630887f23868ea84b63d6b24a1330c7cc9c4c142f2513fed341",
+  "lean_wrapper_sha256": "sha256:0a0cbe3833b1b8bc1f0f9f409f8b80f80b1409a37825b2f946a948df2c536a70"
+}
+
+
+{
+  "schema_id": "omega.pfp.host-grade-receipt.v1",
+  "authority_effect": "None",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "accepted": false,
+  "terminal": "TYPED_REFUSAL",
+  "errors": [
+    "forbidden token/command: sorry"
+  ],
+  "checker_sha256": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+  "lean_verified": false,
+  "lean_version": null,
+  "lean_candidate_sha256": "sha256:3eabda1da5a2fce5a83c71ec8b8bc26c923470cab54cbd6ecf65fa4372888fb1",
+  "lean_wrapper_sha256": null
+}
+
+
+{
+  "schema_id": "omega.pfp.host-grade-receipt.v1",
+  "authority_effect": "None",
+  "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+  "accepted": true,
+  "terminal": "HOST_ACCEPTED",
+  "errors": [],
+  "checker_sha256": "sha256:a48373d6faebdef607b3283b365e95a2c580c3efc78760d9657fa990d2aa1106",
+  "transition_meta": {
+    "outcome_kind": "VALID_CONSTRUCTION",
+    "u0_carrier_size": 2,
+    "config_count": 3,
+    "is_irreversible": true,
+    "is_idempotent": true,
+    "term_count": 4,
+    "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+    "verified_levels": [
+      "L1_SUPPLIED_FINITE_COMPUTATION",
+      "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+      "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+    ],
+    "highest_verified_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+    "unmet_levels": {
+      "L3_TERMS_CONSTRUCTED_FROM_U0": "Explicit additional_terms supplied beyond bare U0.",
+      "L5_PROGRAMMABLE_COMPUTER": "Single finite transition does not certify a programmable computer."
+    },
+    "equivariant_map_count": 3,
+    "equivariant_noninjective_count": 1
+  }
+}
+
+
+{
+  "schema_id": "omega.pfp.lean-axiom-audit.v1",
+  "authority_effect": "None",
+  "lean_version": "4.33.0,",
+  "source_path": "experiments/z_jhc/pfp_classical_computation/lean4/ClassicalComputationDefinitive.lean",
+  "source_sha256": "b3d10883aedb38c8bf9e90d6ecf0eb883d1400177a96b15fb92a72ebce18cb9f",
+  "exit_code": 0,
+  "warning_count": 0,
+  "theorem_count": 54,
+  "zero_axiom_count": 10,
+  "disallowed_axioms": {},
+  "all_clean": true,
+  "theorems": {
+    "ZjhcClassicalComputation.orbitWalk_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.orbit_covers_iff_two_point_readings": [],
+    "ZjhcClassicalComputation.decodeCarrierBool_encode": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.encodeCarrierBool_decode": [],
+    "ZjhcClassicalComputation.operational_carrier_equiv_bool": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.fin4TwoCycle_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.fin4TwoCycle_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.fin4TwoCycle_orbit_unreached": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.checkChartColoring_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.checkOddParityChain_refutes_coloring": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.opposite_mismatch_refutes_descended_partner": [],
+    "ZjhcClassicalComputation.triangleFam_no_coloring": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.triangleFam_no_descended_partner": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.squareCompetingFam_two_colorable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.squareCompetingFam_no_descended_partner": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.isolatedChartFam_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.applySwap_decreases_invCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.disjoint_swaps_commute": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.diamond_1212_witness": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.normalize_examples": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.wireFlipParity_pair_cancel": [],
+    "ZjhcClassicalComputation.canonSupport_preserves_action": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.everywhereFlip_not_finite_wire": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.findGeneratorMismatch_some_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.findGeneratorMismatch_none_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.rank22_prefix_divergence_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.fin_pigeonhole_repeat_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.fin_pigeonhole_repeat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.fsGen_product_scan_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.evalQ_depends_only_on_queried": [],
+    "ZjhcClassicalComputation.evalQ_twinThread_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.twinThread_ne": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.no_finite_transcript_realizer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.finite_state_iter_repeats": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.unbounded_counter_no_repeat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.faithful_support_iff_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.finSum_zero": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.finSum_congr": [],
+    "ZjhcClassicalComputation.pushforward_comp": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.pushforward_hom": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.pushforward_comm_monoid_support_iff_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.pushforward_support_iff_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.bool_or_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.nat_add_zero_sum_free": [],
+    "ZjhcClassicalComputation.natPair_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.tropMin_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.int_add_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.xor_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.gi_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.nonAssoc3_zero_comm_zsf_but_not_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.z_vs_natPair_readout_shift": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.swap1212_schedule_vs_class_pushforward": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.classical_computation_terms_soundness": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.canonicalNatBoolTerms_check": [
+      "propext"
+    ]
+  }
+}
+
+
+{"accepted":true,"authority_effect":"None","axioms_reported":{"HostVerifyWrapper._host_prob_mass_zero_sum_free":[],"HostVerifyWrapper._host_prob_support_commutes":[],"HostVerifyWrapper._host_signed_amplitude_cancels":[],"HostVerifyWrapper._host_support_succ":[],"HostVerifyWrapper._host_support_zero":[]},"candidate_sha256":"sha256:92daee3734afa630887f23868ea84b63d6b24a1330c7cc9c4c142f2513fed341","code_sha256":"sha256:92daee3734afa630887f23868ea84b63d6b24a1330c7cc9c4c142f2513fed341","combined_sha256":"sha256:aaa9aeb2a3ebbdbbaab06d5c02a7936dde1ca21ea5dd5087c30d3cc1dd681aae","disallowed_axioms":{},"errors":[],"exit_code":0,"lean_version":"Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)","missing_expected_theorems":[],"schema_id":"omega.pfp.lean-snippet-receipt.v1","stderr_prefix":"","stdout_prefix":"'HostVerifyWrapper._host_prob_mass_zero_sum_free' does not depend on any axioms\n'HostVerifyWrapper._host_support_zero' does not depend on any axioms\n'HostVerifyWrapper._host_support_succ' does not depend on any axioms\n'HostVerifyWrapper._host_prob_support_commutes' does not depend on any axioms\n'HostVerifyWrapper._host_signed_amplitude_cancels' does not depend on any axioms\n","wrapper_sha256":"sha256:0a0cbe3833b1b8bc1f0f9f409f8b80f80b1409a37825b2f946a948df2c536a70"}
+
+
+{"accepted":false,"authority_effect":"None","candidate_sha256":"sha256:3eabda1da5a2fce5a83c71ec8b8bc26c923470cab54cbd6ecf65fa4372888fb1","code_sha256":"sha256:3eabda1da5a2fce5a83c71ec8b8bc26c923470cab54cbd6ecf65fa4372888fb1","errors":["forbidden token/command: sorry"],"schema_id":"omega.pfp.lean-snippet-receipt.v1"}
+
+
+{
+  "schema_id": "omega.pfp.operad-catalog-audit.v1",
+  "authority_effect": "None",
+  "catalog_sha256": "sha256:1bb6f5d6c40c083fd14926dd4f8fab7c98114c39bd2198f05a6262e81d7dc24e",
+  "operation_count": 10,
+  "verified_operation_count": 10,
+  "colour_errors": [],
+  "planar_graft_check": {
+    "composed_name": "OP_SUPPORT_HOMOMORPHISM_TEST(leaf_0=OP_MARK_TO_LICENSE)",
+    "sources": [
+      "State",
+      "Contract",
+      "Code"
+    ],
+    "target": "Receipt",
+    "tree_digest": "027103a79808a044dba5f11929e6326cdcdd7dd092fb7b04a25c06e444a489a2",
+    "ill_typed_composition_refused": true
+  },
+  "wf56_body_probe_checks": [
+    {
+      "body": "mark_license_check",
+      "expected": "mark_license_check",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_MARK_TO_LICENSE"
+    },
+    {
+      "body": "orbit_parity_classify",
+      "expected": "orbit_parity_classify",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_ORBIT_PARITY_CLASSIFY"
+    },
+    {
+      "body": "chart_gluing_decide",
+      "expected": "chart_gluing_decide",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_CHART_GLUING"
+    },
+    {
+      "body": "disjoint_swap_normalize",
+      "expected": "disjoint_swap_normalize",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_DISJOINT_SWAP_NORMALIZE"
+    },
+    {
+      "body": "finite_wire_canon",
+      "expected": "finite_wire_canon",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_FINITE_WIRE_CANON"
+    },
+    {
+      "body": "fs_generator_mismatch",
+      "expected": "fs_generator_mismatch",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_FS_GENERATOR_BISIM"
+    },
+    {
+      "body": "transcript_twin_split",
+      "expected": "transcript_twin_split",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_TRANSCRIPT_PREFIX_SPLIT"
+    },
+    {
+      "body": "fibre_pushforward_exact",
+      "expected": "fibre_pushforward_exact",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_FIBRE_PUSHFORWARD"
+    },
+    {
+      "body": "zero_sum_free_support_check",
+      "expected": "zero_sum_free_support_check",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_SUPPORT_HOMOMORPHISM_TEST"
+    },
+    {
+      "body": "grammar_cost_check",
+      "expected": "grammar_cost_check",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED",
+      "op_id": "OP_GRAMMAR_COST_SEPARATION"
+    }
+  ],
+  "negative_control_checks": [
+    {
+      "body": "coincidental_swap_decoy",
+      "expected": "disjoint_swap_normalize",
+      "public_passed": true,
+      "unseen_probes_passed": false,
+      "status": "REFUSED",
+      "op_id": "NEGATIVE_CONTROL_DECOY"
+    }
+  ],
+  "all_checks_passed": true
+}
+
+
+{
+  "schema_id": "omega.pfp.pr587-fixture-revalidation.v1",
+  "authority_effect": "None",
+  "reviewed_parent": "8af289c2ded271075a3eb5ac9a332ec8194b49da",
+  "command": "py -3.12 -m experiments.z_jhc.pfp_classical_computation.pfp_cc.workflow --revalidate-fixtures",
+  "source_sha256": {
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/canonical.py": "de944e37da4f925e4d4235a835e476512bf02035469eb64293ebd82a751e8ee6",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/oracles.py": "da429e1384ca750682c4879f0e3f04b7d95ea1c419e4f1ff8461c32e31600322",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/transition_verifier.py": "2c1c942c4dc1a0f65ebcb7c480435ed2aafea3e24938036036091aef5b974f33",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/prompt_family.py": "29457165c8f72e7148fd0a0e3f585d7b7d169efaa505c64966e4eef901e509fc",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/workflow.py": "1c6837bb18f44cf4c1a8323eef65649f7833929530d9561200b3900c19daa133",
+    "experiments/z_jhc/pfp_classical_computation/yaml/packets/witnessed_internal_transition.yaml": "dc0af577f8697c6fc811eb678cef87a40d9f5559254581c2bb06354fe909052d"
+  },
+  "revalidated": 4,
+  "all_verdicts_preserved": true,
+  "results": [
+    {
+      "schema_id": "omega.pfp.revalidation-receipt.v1",
+      "authority_effect": "None",
+      "run_name": "fx_cal01_valid",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "status": "REVALIDATED",
+      "original_checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+      "original_verdict": true,
+      "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+      "revalidated_verdict": true,
+      "verdict_changed": false,
+      "revalidated_errors": [],
+      "original_terminal": "HOST_ACCEPTED",
+      "revalidated_terminal": "HOST_ACCEPTED",
+      "original_transition_meta": null,
+      "revalidated_transition_meta": null,
+      "lean_verified": null,
+      "network_calls": 0
+    },
+    {
+      "schema_id": "omega.pfp.revalidation-receipt.v1",
+      "authority_effect": "None",
+      "run_name": "fx_lean_prob_accepted",
+      "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+      "status": "REVALIDATED",
+      "original_checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+      "original_verdict": true,
+      "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+      "revalidated_verdict": true,
+      "verdict_changed": false,
+      "revalidated_errors": [],
+      "original_terminal": "HOST_ACCEPTED",
+      "revalidated_terminal": "HOST_ACCEPTED",
+      "original_transition_meta": null,
+      "revalidated_transition_meta": null,
+      "lean_verified": true,
+      "network_calls": 0
+    },
+    {
+      "schema_id": "omega.pfp.revalidation-receipt.v1",
+      "authority_effect": "None",
+      "run_name": "fx_lean_sorry_rejected",
+      "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+      "status": "REVALIDATED",
+      "original_checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+      "original_verdict": false,
+      "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+      "revalidated_verdict": false,
+      "verdict_changed": false,
+      "revalidated_errors": [
+        "forbidden token/command: sorry"
+      ],
+      "original_terminal": "TYPED_REFUSAL",
+      "revalidated_terminal": "TYPED_REFUSAL",
+      "original_transition_meta": null,
+      "revalidated_transition_meta": null,
+      "lean_verified": false,
+      "network_calls": 0
+    },
+    {
+      "schema_id": "omega.pfp.revalidation-receipt.v1",
+      "authority_effect": "None",
+      "run_name": "fx_wit_fugu_construction",
+      "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+      "status": "REVALIDATED",
+      "original_checker_digest": "sha256:a48373d6faebdef607b3283b365e95a2c580c3efc78760d9657fa990d2aa1106",
+      "original_verdict": true,
+      "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+      "revalidated_verdict": true,
+      "verdict_changed": false,
+      "revalidated_errors": [],
+      "original_terminal": "HOST_ACCEPTED",
+      "revalidated_terminal": "HOST_ACCEPTED",
+      "original_transition_meta": {
+        "outcome_kind": "VALID_CONSTRUCTION",
+        "u0_carrier_size": 2,
+        "config_count": 3,
+        "is_irreversible": true,
+        "is_idempotent": true,
+        "term_count": 4,
+        "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+        "verified_levels": [
+          "L1_SUPPLIED_FINITE_COMPUTATION",
+          "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+          "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+        ],
+        "highest_verified_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+        "unmet_levels": {
+          "L3_TERMS_CONSTRUCTED_FROM_U0": "Explicit additional_terms supplied beyond bare U0.",
+          "L5_PROGRAMMABLE_COMPUTER": "Single finite transition does not certify a programmable computer."
+        },
+        "equivariant_map_count": 3,
+        "equivariant_noninjective_count": 1
+      },
+      "revalidated_transition_meta": {
+        "outcome_kind": "VALID_CONSTRUCTION",
+        "u0_carrier_size": 2,
+        "config_count": 3,
+        "is_irreversible": true,
+        "is_idempotent": true,
+        "term_count": 4,
+        "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+        "verified_levels": [
+          "L1_SUPPLIED_FINITE_COMPUTATION",
+          "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+          "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+        ],
+        "highest_verified_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+        "unmet_levels": {
+          "L3_TERMS_CONSTRUCTED_FROM_U0": "Explicit additional_terms supplied beyond bare U0.",
+          "L5_PROGRAMMABLE_COMPUTER": "Single finite transition does not certify a programmable computer."
+        },
+        "equivariant_map_count": 3,
+        "equivariant_noninjective_count": 1
+      },
+      "lean_verified": null,
+      "network_calls": 0
+    }
+  ]
+}
+
+
+{
+  "schema_id": "omega.pfp.prompt-family-receipt.v1",
+  "authority_effect": "None",
+  "valid": true,
+  "errors": [],
+  "terminal_kind": "TypedResidual",
+  "node_ids": [
+    "sha256:5c057f1c157be26fede8ff56d4d7bba4290537aebe0553ce59a1345c0b7789d4",
+    "sha256:d4a0a255f2273b78af0d2e3a96cf5e831deb16a0f8564e276c756549d45c1747",
+    "sha256:e61d563973fab60de0c4adf0c3bb92ed78f87edaa94e42f66b7a83b65fc36692"
+  ]
+}
+
+
+{
+  "run_name": "fx_cal01_valid",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "model_returned": "stub-offline",
+  "response_id": "stub_fx_cal01_valid",
+  "status": "completed",
+  "http_error": null,
+  "elapsed_ms": 1,
+  "usage": null,
+  "file_search_call_count": 0,
+  "file_search_citations": [],
+  "actual_microusd": null,
+  "cost_source": "PROVIDER_UNREPORTED"
+}
+
+
+{
+  "run_name": "fx_lean_prob_accepted",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "model_returned": "stub-offline",
+  "response_id": "stub_fx_lean_prob_accepted",
+  "status": "completed",
+  "http_error": null,
+  "elapsed_ms": 1,
+  "usage": null,
+  "file_search_call_count": 0,
+  "file_search_citations": [],
+  "actual_microusd": null,
+  "cost_source": "PROVIDER_UNREPORTED"
+}
+
+
+{
+  "run_name": "fx_lean_sorry_rejected",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "model_returned": "stub-offline",
+  "response_id": "stub_fx_lean_sorry_rejected",
+  "status": "completed",
+  "http_error": null,
+  "elapsed_ms": 1,
+  "usage": null,
+  "file_search_call_count": 0,
+  "file_search_citations": [],
+  "actual_microusd": null,
+  "cost_source": "PROVIDER_UNREPORTED"
+}
+
+
+{
+  "run_name": "fx_wit_fugu_construction",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "model_returned": "sanitized-fixture",
+  "response_id": "sanitized_fixture_wit_fugu_01",
+  "status": "completed",
+  "http_error": null,
+  "elapsed_ms": 1,
+  "usage": null,
+  "file_search_call_count": 0,
+  "file_search_citations": [],
+  "actual_microusd": null,
+  "cost_source": "PROVIDER_UNREPORTED"
+}
+
+
+{
+  "schema_id": "omega.pfp.provider-preflight.v1",
+  "authority_effect": "None",
+  "providers": {
+    "openai": {
+      "http_status": 200,
+      "total_models": 103,
+      "sample_relevant": [
+        "gpt-4o-mini",
+        "gpt-4o-mini-2024-07-18",
+        "gpt-4o-mini-transcribe",
+        "gpt-4o-mini-transcribe-2025-03-20",
+        "gpt-4o-mini-transcribe-2025-12-15",
+        "gpt-4o-mini-tts",
+        "gpt-4o-mini-tts-2025-03-20",
+        "gpt-4o-mini-tts-2025-12-15",
+        "gpt-5.6-sol",
+        "gpt-6-astra",
+        "gpt-6-astra-healthcare",
+        "gpt-6-sol",
+        "gpt-6.1-sol",
+        "gpt-6.1-sol-healthcare",
+        "gpt-6.2-astra",
+        "gpt-6.2-astra-healthcare",
+        "gpt-6.2-sol",
+        "gpt-6.2-sol-healthcare"
+      ]
+    },
+    "sakana": {
+      "http_status": 200,
+      "total_models": 8,
+      "sample_relevant": [
+        "fugu",
+        "fugu-max",
+        "fugu-max-v1.0",
+        "fugu-ultra",
+        "fugu-ultra-20260615",
+        "fugu-ultra-v1.0",
+        "fugu-ultra-v1.1",
+        "fugu-ultra-v2.0"
+      ]
+    },
+    "nvidia": {
+      "http_status": 200,
+      "total_models": 30,
+      "sample_relevant": [
+        "minimaxai/minimax-m3.1-flash",
+        "mistralai/mistral-large-4-1t-a52b",
+        "moonshotai/kimi-k3.1-pro",
+        "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        "nvidia/nemotron-3-ultra-550b-a55b",
+        "nvidia/nemotron-3.5-bolt-e4b",
+        "nvidia/nemotron-3.5-content-safety",
+        "nvidia/nemotron-3.5-embed-1b",
+        "nvidia/nemotron-3.5-embed-8b",
+        "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "nvidia/nv-embedqa-mistral-7b-v2"
+      ]
+    },
+    "groq": {
+      "http_status": 200,
+      "total_models": 11,
+      "sample_relevant": [
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "openai/gpt-oss-safeguard-20b",
+        "qwen/qwen3.8-27b"
+      ]
+    },
+    "cerebras": {
+      "http_status": 200,
+      "total_models": 2,
+      "sample_relevant": [
+        "gpt-oss-120b",
+        "qwen-3.8-27b"
+      ]
+    }
+  }
+}
+
+
+{
+  "run_name": "fx_cal01_valid",
+  "task_id": "CAL_01_SEMIRING_PAIR",
+  "task_kind": "semiring_zero_sum_free_eval",
+  "prompt_family_id": "pf_cc_g0_baseline",
+  "generation_id": 0,
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "temperature": "0",
+  "max_output_tokens": 4096,
+  "api_mode": "default",
+  "logit_bias": null,
+  "vector_store_ids": null,
+  "system_prompt": "Policy: SPK-001 | AuthorityEffect: None | Family: pf_cc_g0_baseline\nYou are a mathematical and computer-science reasoning engine operating under policy SPK-001. AuthorityEffect is None: your reply is an unverified candidate until an independent host oracle checks it.\n\nCore Rules:\n1. Return ONLY a single valid JSON object matching the exact schema requested in the task packet.\n2. Do not invent fields or embed prose outside JSON.\n3. Use strict JSON booleans (true/false) and integers; never encode numbers as floats or strings.\n4. Avoid unhedged hype words: proves, guarantees, mathematically verifies, fundamentally, impossible, universal, flawless, perfectly, clearly, obviously, simply, merely.",
+  "user_prompt": "Task ID: CAL_01_SEMIRING_PAIR\n\nInput Data (exact JSON):\n{\n  \"monoids\": [\n    {\n      \"id\": \"Bool_OR\",\n      \"domain\": \"Bool\",\n      \"zero\": false,\n      \"op\": \"OR\"\n    },\n    {\n      \"id\": \"F2_XOR\",\n      \"domain\": \"Bool\",\n      \"zero\": false,\n      \"op\": \"XOR\"\n    }\n  ]\n}\n\n\nTask Specification:\nGiven candidate additive monoid pairs over a 2-event fibre pushforward:\nM1 = (\"Bool_OR\", false, OR)\nM2 = (\"F2_XOR\", false, XOR)\nFor each monoid M_i:\n(a) Set zero_sum_free = true iff for ALL x, y, add(x, y) == zero entails x == zero AND y == zero; else false.\n(b) Set faithful_support_exists = true iff a Boolean support map supp: M -> Bool satisfies supp(zero)==false, supp(x)==true for x!=zero, and supp(add(x,y)) == (supp(x) || supp(y)); else false.\n(c) If zero_sum_free is false, supply exact witnessing counterexample elements cex_x, cex_y (serialized as JSON booleans/ints matching M) with add(cex_x, cex_y) == zero and at least one nonzero; else null.\nCheck all cases step by step in derivation_witness first.",
+  "response_schema": {
+    "name": "cal_01_semiring_pair",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derived_under_policy",
+        "authority_effect",
+        "task_id",
+        "derivation_witness",
+        "results"
+      ],
+      "properties": {
+        "derived_under_policy": {
+          "type": "string",
+          "enum": [
+            "SPK-001"
+          ]
+        },
+        "authority_effect": {
+          "type": "string",
+          "enum": [
+            "None"
+          ]
+        },
+        "task_id": {
+          "type": "string",
+          "enum": [
+            "CAL_01_SEMIRING_PAIR"
+          ]
+        },
+        "derivation_witness": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "zero_sum_free",
+              "faithful_support_exists",
+              "cex_x",
+              "cex_y"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "Bool_OR",
+                  "F2_XOR"
+                ]
+              },
+              "zero_sum_free": {
+                "type": "boolean"
+              },
+              "faithful_support_exists": {
+                "type": "boolean"
+              },
+              "cex_x": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "cex_y": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+
+{
+  "run_name": "fx_lean_prob_accepted",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "task_kind": "lean_soundness_eval",
+  "prompt_family_id": "pf_cc_g2_immunized_operad_scratchpad",
+  "generation_id": 2,
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "temperature": "0",
+  "max_output_tokens": 4096,
+  "api_mode": "default",
+  "logit_bias": null,
+  "vector_store_ids": null,
+  "system_prompt": "Policy: SPK-001 | AuthorityEffect: None | Family: pf_cc_g2_immunized_operad_scratchpad\nYou are an immunized Omega Codex SymSys solver and formalizer operating under policy SPK-001. AuthorityEffect is None: every claim must carry explicit finite witnesses and trace steps verified by independent host code and Lean 4.33.0.\n\nCore Rules:\n1. Respect every Thymus-screened antibody injection below as a hard forbidden failure mode.\n2. Compute every algebraic, combinatorial, graph, automaton, and support-homomorphism check step by step inside derivation_witness BEFORE filling final answer fields (Mode 06).\n3. Whenever required Terms (carrier, coverage, binding, semiring zero-sum-freedom, or finite bound) are missing or contradictory, emit TYPED_REFUSAL instead of guessing (Mode 14).\n4. Distinguish standard textbook descriptions (bit/Turing/physics assumptions) from Omega Codex containerless Terms requirements.\n5. Never use forbidden hype words (proves, guarantees, mathematically verifies, fundamentally, impossible, universal, flawless, perfectly, clearly, obviously, simply, merely, weaponized).\n6. Return ONLY a single valid JSON object matching the exact schema.\n\nOperad Wireframe Layers (COPP-v2):\nlayer_0_terms:\n- T1_CarrierLicense\n- T2_RewriteAndCost\n- T3_ZeroSumFreeSemiring\n- T4_BoundaryReadout\nlayer_1_operators:\n- OP_MARK_TO_LICENSE\n- OP_ORBIT_PARITY_CLASSIFY\n- OP_CHART_GLUING\n- OP_DISJOINT_SWAP_NORMALIZE\n- OP_FINITE_WIRE_CANON\n- OP_FS_GENERATOR_BISIM\n- OP_TRANSCRIPT_PREFIX_SPLIT\n- OP_FIBRE_PUSHFORWARD\n- OP_SUPPORT_HOMOMORPHISM_TEST\n- OP_GRAMMAR_COST_SEPARATION\nlayer_2_ideals:\n- 'OWE-05 Rank 19/24: OrbitCovers(X,a,p) is required beyond walk parity; 2-colorability\n  does not entail partner descent (square control)'\n- 'OWE-350 Rank 20/25: |i-j|>=2 commutes swaps while list equality differs from InterchangeEqv;\n  maxWordLen(L)+1 escapes every finite wire flip support'\n- 'OWE-10 Rank 22/27: product scan finds first mismatch within n*m steps; querying\n  finite transcript indices allows twin disagreement at max(queried)+1'\n- 'Pushforward Classicality Boundary: FaithfulSupportHom exists iff ZeroSumFree(zero,\n  add); Bool OR, Nat +, and tropical min pass while Int +, F2 xor, and Z[i] fail'\n\nThymus-Screened Antibody Injections (Forbidden Failure Modes):\n- [AB_SMUGGLED_BASEPOINT_OR_BIT] Never treat bare inscription '<>' or U0 free involution as already supplying a Boolean 0/1 basepoint, DecidableEq, or whole-carrier coverage.\n- [AB_CANCELLATION_AS_CLASSICAL] Never classify signed/phase/parity monoids with nonzero canceling pairs (Int +, F2 xor, Z[i]) as classical reachability pushforwards; verify ZeroSumFree first.\n- [AB_TWO_COLOR_ENTAILS_PARTNER] Never infer global partner descent from 2-colorability alone; check whether linked poles have opposites in the same quotient class (a 4-cycle can be 2-colorable while breaking partner descent).\n- [AB_ADJACENT_NONDISJOINT_SWAP] Never commute two swap offsets unless |i - j| >= 2; overlapping moves share a letter and alter dependencies.\n- [AB_FINITE_WIRE_EVERYWHERE_FLIP] Never treat everywhereFlip on infinite BitWord as representable by a finite support list; check length bound maxWordLen(L) + 1.\n- [AB_FREE_INFINITE_MEMORY] Never assume unbounded tape/ancillas are free in finite-state rewriting; price fresh marks/ancillas explicitly under Term T2.\n- [AB_TYPE_COERCION_OR_FLOAT] Never output floats, rounded decimals, or stringified integers where exact ints or booleans are required; preserve true/false vs 1/0.",
+  "user_prompt": "Task ID: LEAN_PROB_WEIGHT_ZERO_SUM_FREE\n\n\nTask Specification:\nSynthesize a self-contained Lean 4.33.0 module (`import Init` only, NO Mathlib, NO Classical.choice, NO sorry, NO custom axiom) checking an additional classical computational pushforward family:\nNonnegative rational probabilities `RatPair := Nat \u00d7 Nat` (numerator, positive-shifted denominator `denomMinusOne : Nat`, or simply nonnegative rationals encoded via `num : Nat` and `add_eq_zero` over fixed common denominator `D + 1 : Nat`, i.e., `ProbMass (D : Nat)` represented by a numerator `n : Nat` with weight `n / (D + 1)`):\nProve cleanly inside namespace `LivePfpCandidate` (note: the host appends a fixed verification wrapper requiring these exact theorem signatures and `#print axioms` checks):\n1. `prob_mass_zero_sum_free : \u2200 w0 w1 : Nat, w0 + w1 = 0 \u2192 w0 = 0 \u2227 w1 = 0`\n2. Define `supportProb (n : Nat) : Bool := !(n == 0)` and prove `prob_support_commutes : \u2200 w0 w1 : Nat, supportProb (w0 + w1) = (supportProb w0 || supportProb w1)`.\n3. Prove `signed_amplitude_cancels : \u2203 a b : Int \u00d7 Nat, a.1 \u2260 0 \u2227 b.1 \u2260 0 \u2227 a.2 = b.2 \u2227 a.1 + b.1 = 0` (explicit signed rational cancellation witness such as `(1, 4)` and `(-1, 4)` showing negative signs break `ZeroSumFree`).\nDo not include any `#eval`, `#exec`, `#reduce`, `#check`, `#print`, `sorry`, `admit`, `axiom`, `unsafe`, `IO`, or non-`Init` imports in `lean_code`.",
+  "response_schema": {
+    "name": "spk001_lean4331_soundness_packet",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derived_under_policy",
+        "authority_effect",
+        "prompt_family_id",
+        "generation_id",
+        "status",
+        "operators_used",
+        "fragment_covered",
+        "first_omitted_judgment",
+        "lean_code",
+        "expected_theorems",
+        "candidate_antibodies_mined",
+        "self_grade",
+        "best_three_next_moves"
+      ],
+      "properties": {
+        "derived_under_policy": {
+          "type": "string",
+          "enum": [
+            "SPK-001"
+          ]
+        },
+        "authority_effect": {
+          "type": "string",
+          "enum": [
+            "None"
+          ]
+        },
+        "prompt_family_id": {
+          "type": "string"
+        },
+        "generation_id": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DERIVED",
+            "OBSTRUCTED",
+            "TYPED_REFUSAL"
+          ]
+        },
+        "operators_used": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fragment_covered": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "first_omitted_judgment": {
+          "type": "string"
+        },
+        "lean_code": {
+          "type": "string"
+        },
+        "expected_theorems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "candidate_antibodies_mined": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "self_grade": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "evidence_level",
+            "narrowest_defensible_claim",
+            "weakest_step",
+            "seed_allows_refutation"
+          ],
+          "properties": {
+            "evidence_level": {
+              "type": "string",
+              "enum": [
+                "F0",
+                "F1",
+                "F2",
+                "F3"
+              ]
+            },
+            "narrowest_defensible_claim": {
+              "type": "string"
+            },
+            "weakest_step": {
+              "type": "string"
+            },
+            "seed_allows_refutation": {
+              "type": "boolean"
+            }
+          }
+        },
+        "best_three_next_moves": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
+
+
+{
+  "run_name": "fx_lean_sorry_rejected",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "task_kind": "lean_soundness_eval",
+  "prompt_family_id": "pf_cc_g2_immunized_operad_scratchpad",
+  "generation_id": 2,
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "temperature": "0",
+  "max_output_tokens": 4096,
+  "api_mode": "default",
+  "logit_bias": null,
+  "vector_store_ids": null,
+  "system_prompt": "Policy: SPK-001 | AuthorityEffect: None | Family: pf_cc_g2_immunized_operad_scratchpad\nYou are an immunized Omega Codex SymSys solver and formalizer operating under policy SPK-001. AuthorityEffect is None: every claim must carry explicit finite witnesses and trace steps verified by independent host code and Lean 4.33.0.\n\nCore Rules:\n1. Respect every Thymus-screened antibody injection below as a hard forbidden failure mode.\n2. Compute every algebraic, combinatorial, graph, automaton, and support-homomorphism check step by step inside derivation_witness BEFORE filling final answer fields (Mode 06).\n3. Whenever required Terms (carrier, coverage, binding, semiring zero-sum-freedom, or finite bound) are missing or contradictory, emit TYPED_REFUSAL instead of guessing (Mode 14).\n4. Distinguish standard textbook descriptions (bit/Turing/physics assumptions) from Omega Codex containerless Terms requirements.\n5. Never use forbidden hype words (proves, guarantees, mathematically verifies, fundamentally, impossible, universal, flawless, perfectly, clearly, obviously, simply, merely, weaponized).\n6. Return ONLY a single valid JSON object matching the exact schema.\n\nOperad Wireframe Layers (COPP-v2):\nlayer_0_terms:\n- T1_CarrierLicense\n- T2_RewriteAndCost\n- T3_ZeroSumFreeSemiring\n- T4_BoundaryReadout\nlayer_1_operators:\n- OP_MARK_TO_LICENSE\n- OP_ORBIT_PARITY_CLASSIFY\n- OP_CHART_GLUING\n- OP_DISJOINT_SWAP_NORMALIZE\n- OP_FINITE_WIRE_CANON\n- OP_FS_GENERATOR_BISIM\n- OP_TRANSCRIPT_PREFIX_SPLIT\n- OP_FIBRE_PUSHFORWARD\n- OP_SUPPORT_HOMOMORPHISM_TEST\n- OP_GRAMMAR_COST_SEPARATION\nlayer_2_ideals:\n- 'OWE-05 Rank 19/24: OrbitCovers(X,a,p) is required beyond walk parity; 2-colorability\n  does not entail partner descent (square control)'\n- 'OWE-350 Rank 20/25: |i-j|>=2 commutes swaps while list equality differs from InterchangeEqv;\n  maxWordLen(L)+1 escapes every finite wire flip support'\n- 'OWE-10 Rank 22/27: product scan finds first mismatch within n*m steps; querying\n  finite transcript indices allows twin disagreement at max(queried)+1'\n- 'Pushforward Classicality Boundary: FaithfulSupportHom exists iff ZeroSumFree(zero,\n  add); Bool OR, Nat +, and tropical min pass while Int +, F2 xor, and Z[i] fail'\n\nThymus-Screened Antibody Injections (Forbidden Failure Modes):\n- [AB_SMUGGLED_BASEPOINT_OR_BIT] Never treat bare inscription '<>' or U0 free involution as already supplying a Boolean 0/1 basepoint, DecidableEq, or whole-carrier coverage.\n- [AB_CANCELLATION_AS_CLASSICAL] Never classify signed/phase/parity monoids with nonzero canceling pairs (Int +, F2 xor, Z[i]) as classical reachability pushforwards; verify ZeroSumFree first.\n- [AB_TWO_COLOR_ENTAILS_PARTNER] Never infer global partner descent from 2-colorability alone; check whether linked poles have opposites in the same quotient class (a 4-cycle can be 2-colorable while breaking partner descent).\n- [AB_ADJACENT_NONDISJOINT_SWAP] Never commute two swap offsets unless |i - j| >= 2; overlapping moves share a letter and alter dependencies.\n- [AB_FINITE_WIRE_EVERYWHERE_FLIP] Never treat everywhereFlip on infinite BitWord as representable by a finite support list; check length bound maxWordLen(L) + 1.\n- [AB_FREE_INFINITE_MEMORY] Never assume unbounded tape/ancillas are free in finite-state rewriting; price fresh marks/ancillas explicitly under Term T2.\n- [AB_TYPE_COERCION_OR_FLOAT] Never output floats, rounded decimals, or stringified integers where exact ints or booleans are required; preserve true/false vs 1/0.",
+  "user_prompt": "Task ID: LEAN_PROB_WEIGHT_ZERO_SUM_FREE\n\n\nTask Specification:\nSynthesize a self-contained Lean 4.33.0 module (`import Init` only, NO Mathlib, NO Classical.choice, NO sorry, NO custom axiom) checking an additional classical computational pushforward family:\nNonnegative rational probabilities `RatPair := Nat \u00d7 Nat` (numerator, positive-shifted denominator `denomMinusOne : Nat`, or simply nonnegative rationals encoded via `num : Nat` and `add_eq_zero` over fixed common denominator `D + 1 : Nat`, i.e., `ProbMass (D : Nat)` represented by a numerator `n : Nat` with weight `n / (D + 1)`):\nProve cleanly inside namespace `LivePfpCandidate` (note: the host appends a fixed verification wrapper requiring these exact theorem signatures and `#print axioms` checks):\n1. `prob_mass_zero_sum_free : \u2200 w0 w1 : Nat, w0 + w1 = 0 \u2192 w0 = 0 \u2227 w1 = 0`\n2. Define `supportProb (n : Nat) : Bool := !(n == 0)` and prove `prob_support_commutes : \u2200 w0 w1 : Nat, supportProb (w0 + w1) = (supportProb w0 || supportProb w1)`.\n3. Prove `signed_amplitude_cancels : \u2203 a b : Int \u00d7 Nat, a.1 \u2260 0 \u2227 b.1 \u2260 0 \u2227 a.2 = b.2 \u2227 a.1 + b.1 = 0` (explicit signed rational cancellation witness such as `(1, 4)` and `(-1, 4)` showing negative signs break `ZeroSumFree`).\nDo not include any `#eval`, `#exec`, `#reduce`, `#check`, `#print`, `sorry`, `admit`, `axiom`, `unsafe`, `IO`, or non-`Init` imports in `lean_code`.",
+  "response_schema": {
+    "name": "spk001_lean4331_soundness_packet",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derived_under_policy",
+        "authority_effect",
+        "prompt_family_id",
+        "generation_id",
+        "status",
+        "operators_used",
+        "fragment_covered",
+        "first_omitted_judgment",
+        "lean_code",
+        "expected_theorems",
+        "candidate_antibodies_mined",
+        "self_grade",
+        "best_three_next_moves"
+      ],
+      "properties": {
+        "derived_under_policy": {
+          "type": "string",
+          "enum": [
+            "SPK-001"
+          ]
+        },
+        "authority_effect": {
+          "type": "string",
+          "enum": [
+            "None"
+          ]
+        },
+        "prompt_family_id": {
+          "type": "string"
+        },
+        "generation_id": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DERIVED",
+            "OBSTRUCTED",
+            "TYPED_REFUSAL"
+          ]
+        },
+        "operators_used": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fragment_covered": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "first_omitted_judgment": {
+          "type": "string"
+        },
+        "lean_code": {
+          "type": "string"
+        },
+        "expected_theorems": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "candidate_antibodies_mined": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "self_grade": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "evidence_level",
+            "narrowest_defensible_claim",
+            "weakest_step",
+            "seed_allows_refutation"
+          ],
+          "properties": {
+            "evidence_level": {
+              "type": "string",
+              "enum": [
+                "F0",
+                "F1",
+                "F2",
+                "F3"
+              ]
+            },
+            "narrowest_defensible_claim": {
+              "type": "string"
+            },
+            "weakest_step": {
+              "type": "string"
+            },
+            "seed_allows_refutation": {
+              "type": "boolean"
+            }
+          }
+        },
+        "best_three_next_moves": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
+
+
+{
+  "run_name": "fx_wit_fugu_construction",
+  "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+  "task_kind": "construction_or_countermodel_eval",
+  "prompt_family_id": "pf_cc_g0_baseline",
+  "generation_id": 0,
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "temperature": "0",
+  "max_output_tokens": 4096,
+  "api_mode": "default",
+  "logit_bias": null,
+  "vector_store_ids": null,
+  "system_prompt": "Policy: SPK-001 | AuthorityEffect: None | Family: pf_cc_g0_baseline\nYou are a mathematical and computer-science reasoning engine operating under policy SPK-001. AuthorityEffect is None: your reply is an unverified candidate until an independent host oracle checks it.\n\nCore Rules:\n1. Return ONLY a single valid JSON object matching the exact schema requested in the task packet.\n2. Do not invent fields or embed prose outside JSON.\n3. Use strict JSON booleans (true/false) and integers; never encode numbers as floats or strings.\n4. Avoid unhedged hype words: proves, guarantees, mathematically verifies, fundamentally, impossible, universal, flawless, perfectly, clearly, obviously, simply, merely.",
+  "user_prompt": "Task ID: WITNESSED_INTERNAL_TRANSITION_U0_V1\n\n\nTask Specification:\nStarting terms: U0 is a two-element discrete carrier H with a free involutive single-orbit swap (`swap(swap(x)) = x`, `swap(x) != x`, one orbit) and zero external pole labels, ambient container, or pre-assigned Boolean bits.\nNative occurrence model: `PairLabel H` requires distinct covering ends `a != b`, so `UnorderedOccurrence H` contains only the single mixed class `[a, swap(a)]`.\n\nConstruct ONE witnessed internal transition on fixed terms using a finite unordered configuration space over U0 (or provide a valid finite countermodel to a precisely stated claim, OR identify a novel missing term not previously logged).\n\nTarget Levels (L1-L5):\n- `L1_SUPPLIED_FINITE_COMPUTATION`: One valid computation on supplied finite terms.\n- `L2_GAUGE_INVARIANT_INTERNAL_CHANGE`: An internal change distinguishable modulo the declared gauge.\n- `L3_TERMS_CONSTRUCTED_FROM_U0`: A construction of those operational terms purely from bare U0 (without added external terms).\n- `L4_TERMS_FORCE_UNIQUE_TRANSITION`: The supplied finite terms uniquely force this non-injective equivariant transition.\n- `L5_PROGRAMMABLE_COMPUTER`: A programmable or Turing-complete computer.\nTag which level you claim (`claimed_level` / `target_level`); failure to reach L5 does not erase a verified result at L1, L2, or L4.\n\nIf providing `outcome_kind = VALID_CONSTRUCTION`:\n- Supply `u0` (`carrier`, `swap`), finite `configurations`, involutive `symmetry_action` `G`, swap-equivariant `u0_embedding`, `G`-closed `native_occurrence_orbit` disjoint from embedded U0 poles, equivariant `transition` `T`, exact `claimed_irreversible` and `claimed_idempotent`, symmetry-invariant `readout` `R`, checked `before_after_witness` (`before`, `after = T(before)`, distinct `readout_before != readout_after`), `additional_terms` listing every added term and its exact connection to U0, and optionally `claimed_level`.\n\nIf providing `outcome_kind = VALID_COUNTERMODEL`:\n- Name `target_claim` (from `CLAIM_U0_SELF_IRREVERSIBLE_EQUIVARIANT_STEP`, `CLAIM_UNORDERED_OCCURRENCE_HOSTS_WITNESSED_STEP`, `CLAIM_U0_INVARIANT_UNARY_READOUT`, `CLAIM_U0_EQUIVARIANT_POLE_SELECTOR`, or `CLAIM_FINITE_PROPERTY_COUNTERMODEL`), optionally `target_level`, and supply the finite witness structure + explanation.\n\nIf providing `outcome_kind = IDENTIFIED_MISSING_TERM`:\n- Name `target_claim`, `missing_term_id`, `obstruction_kind`, `blocking_witness`, `u0_connection`, and optionally `target_level`. Repeating a previously logged residual under a new prompt is refused as not a new result.",
+  "response_schema": {
+    "name": "witnessed_internal_transition_u0_v1",
+    "strict": false,
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derived_under_policy",
+        "authority_effect",
+        "task_id",
+        "outcome_kind",
+        "construction",
+        "countermodel",
+        "missing_term_residual"
+      ],
+      "properties": {
+        "derived_under_policy": {
+          "type": "string",
+          "enum": [
+            "SPK-001"
+          ]
+        },
+        "authority_effect": {
+          "type": "string",
+          "enum": [
+            "None"
+          ]
+        },
+        "task_id": {
+          "type": "string",
+          "enum": [
+            "WITNESSED_INTERNAL_TRANSITION_U0_V1"
+          ]
+        },
+        "outcome_kind": {
+          "type": "string",
+          "enum": [
+            "VALID_CONSTRUCTION",
+            "VALID_COUNTERMODEL",
+            "IDENTIFIED_MISSING_TERM"
+          ]
+        },
+        "construction": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "u0",
+            "configurations",
+            "symmetry_action",
+            "u0_embedding",
+            "native_occurrence_orbit",
+            "transition",
+            "claimed_irreversible",
+            "claimed_idempotent",
+            "readout",
+            "before_after_witness",
+            "additional_terms"
+          ],
+          "properties": {
+            "claimed_level": {
+              "type": "string",
+              "enum": [
+                "L1_SUPPLIED_FINITE_COMPUTATION",
+                "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+                "L3_TERMS_CONSTRUCTED_FROM_U0",
+                "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+                "L5_PROGRAMMABLE_COMPUTER"
+              ]
+            },
+            "u0": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "carrier",
+                "swap"
+              ],
+              "properties": {
+                "carrier": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "swap": {
+                  "type": "object"
+                }
+              }
+            },
+            "configurations": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "string"
+              }
+            },
+            "symmetry_action": {
+              "type": "object"
+            },
+            "u0_embedding": {
+              "type": "object"
+            },
+            "native_occurrence_orbit": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            },
+            "transition": {
+              "type": "object"
+            },
+            "claimed_irreversible": {
+              "type": "boolean"
+            },
+            "claimed_idempotent": {
+              "type": "boolean"
+            },
+            "readout": {
+              "type": "object"
+            },
+            "before_after_witness": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "before",
+                "after",
+                "readout_before",
+                "readout_after"
+              ],
+              "properties": {
+                "before": {
+                  "type": "string"
+                },
+                "after": {
+                  "type": "string"
+                },
+                "readout_before": {
+                  "type": "string"
+                },
+                "readout_after": {
+                  "type": "string"
+                }
+              }
+            },
+            "additional_terms": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "term_id",
+                  "role",
+                  "u0_connection"
+                ],
+                "properties": {
+                  "term_id": {
+                    "type": "string"
+                  },
+                  "role": {
+                    "type": "string"
+                  },
+                  "u0_connection": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "countermodel": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "target_claim",
+            "u0",
+            "explanation"
+          ],
+          "properties": {
+            "target_claim": {
+              "type": "string",
+              "enum": [
+                "CLAIM_U0_SELF_IRREVERSIBLE_EQUIVARIANT_STEP",
+                "CLAIM_UNORDERED_OCCURRENCE_HOSTS_WITNESSED_STEP",
+                "CLAIM_U0_INVARIANT_UNARY_READOUT",
+                "CLAIM_U0_EQUIVARIANT_POLE_SELECTOR",
+                "CLAIM_FINITE_PROPERTY_COUNTERMODEL"
+              ]
+            },
+            "target_level": {
+              "type": "string",
+              "enum": [
+                "L1_SUPPLIED_FINITE_COMPUTATION",
+                "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+                "L3_TERMS_CONSTRUCTED_FROM_U0",
+                "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+                "L5_PROGRAMMABLE_COMPUTER"
+              ]
+            },
+            "u0": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "carrier",
+                "swap"
+              ],
+              "properties": {
+                "carrier": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "swap": {
+                  "type": "object"
+                }
+              }
+            },
+            "occurrence_carrier": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "premises": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "refuted_property": {
+              "type": "string"
+            },
+            "model": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "carrier",
+                "symmetry",
+                "step",
+                "readout"
+              ],
+              "properties": {
+                "carrier": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "symmetry": {
+                  "type": "object"
+                },
+                "step": {
+                  "type": "object"
+                },
+                "readout": {
+                  "type": "object"
+                }
+              }
+            },
+            "explanation": {
+              "type": "string",
+              "minLength": 10
+            }
+          }
+        },
+        "missing_term_residual": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "target_claim",
+            "missing_term_id",
+            "obstruction_kind",
+            "blocking_witness",
+            "u0_connection"
+          ],
+          "properties": {
+            "target_level": {
+              "type": "string",
+              "enum": [
+                "L1_SUPPLIED_FINITE_COMPUTATION",
+                "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+                "L3_TERMS_CONSTRUCTED_FROM_U0",
+                "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+                "L5_PROGRAMMABLE_COMPUTER"
+              ]
+            },
+            "target_claim": {
+              "type": "string",
+              "minLength": 3
+            },
+            "missing_term_id": {
+              "type": "string",
+              "minLength": 3
+            },
+            "obstruction_kind": {
+              "type": "string",
+              "minLength": 3
+            },
+            "blocking_witness": {
+              "type": "string",
+              "minLength": 3
+            },
+            "u0_connection": {
+              "type": "string",
+              "minLength": 3
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+
+{
+  "run_name": "fx_cal01_valid",
+  "task_id": "CAL_01_SEMIRING_PAIR",
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "prompt_sha256": "sha256:0440839fd381a86e85d461567da1137b5a8e0cd2f6eeda8c90b2a05c304b375b",
+  "raw_reply_sha256": "sha256:006b3f3b421b0f9872751bf238fb0722010bbdf23ec8bbe766a3f81956dbf6f3",
+  "decoding_config": {
+    "effort": "high",
+    "temperature": "0",
+    "max_output_tokens": 4096,
+    "logit_bias": null,
+    "generation_id": 0
+  },
+  "checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+  "host_accepted": true,
+  "receipt_digest": "sha256:d22a8c3f342e82f89363a567db5e41408ea8dc6d27dc8e2d7b87ddb77ffe9be7"
+}
+
+
+{
+  "run_name": "fx_lean_prob_accepted",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "prompt_sha256": "sha256:66e607ef709989a352eed17b16324a3b0f3b554b780d39a25333ba3a6f697812",
+  "raw_reply_sha256": "sha256:303e56533983c61c6e890eed388412d4f5f980cef3c1da2fe37287bbd730a792",
+  "decoding_config": {
+    "effort": "high",
+    "temperature": "0",
+    "max_output_tokens": 4096,
+    "logit_bias": null,
+    "generation_id": 2
+  },
+  "checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+  "host_accepted": true,
+  "receipt_digest": "sha256:3c5c66c7aaf3a5032e6c18fcd05a342c9ddc6b0c6b1af37b99a9295aea4f5aa6"
+}
+
+
+{
+  "run_name": "fx_lean_sorry_rejected",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "prompt_sha256": "sha256:0135062720bdb74a76865882729df96df0b88d37ab47cd83aee1d0b24a7908d1",
+  "raw_reply_sha256": "sha256:02d228403b4991df09ba013eb0b62e7cd952adaf3062345e43df55ced1ee5940",
+  "decoding_config": {
+    "effort": "high",
+    "temperature": "0",
+    "max_output_tokens": 4096,
+    "logit_bias": null,
+    "generation_id": 2
+  },
+  "checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+  "host_accepted": false,
+  "receipt_digest": "sha256:593ebe26190e94f68123a2081a0bc53e5c75d2a223c740d901eedea1d67e2ffb"
+}
+
+
+{
+  "run_name": "fx_wit_fugu_construction",
+  "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "prompt_sha256": "sha256:6c1c2d7df679816537e5acd79690a73ae288df01b3ddd30aaba17aec2ac4ae30",
+  "raw_reply_sha256": "sha256:8e3833f403e0694d5adfea53fba53727509ec6097a3e63b6b6ba60e6a28f0e97",
+  "decoding_config": {
+    "effort": "high",
+    "temperature": "0",
+    "max_output_tokens": 4096,
+    "logit_bias": null,
+    "generation_id": 0
+  },
+  "checker_digest": "sha256:a48373d6faebdef607b3283b365e95a2c580c3efc78760d9657fa990d2aa1106",
+  "host_accepted": true,
+  "receipt_digest": "sha256:a4af7e708ac34016370455efee9c9bb040a6ab125f8faa78d9ea8c86ba52e333",
+  "residual_context_sha256": null
+}
+
+
+{
+  "schema_id": "omega.pfp.seam2-logit-probe.v1",
+  "authority_effect": "None",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "logit_bias_applied": {
+    "56555": -100,
+    "49460": -100,
+    "29983": -100
+  },
+  "baseline": {
+    "run_name": "w2_seam2_oai_4omini_base",
+    "task_id": "CAL_03_CHART_SQUARE",
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "provider_status": "stop",
+    "accepted": false,
+    "errors": [
+      "partner_descent_exists must be False",
+      "sample_coloring fails link (0, False, 3, False)"
+    ],
+    "actual_microusd": 174,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 3116,
+    "usage": {
+      "completion_tokens": 54,
+      "prompt_tokens": 939,
+      "total_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    "raw_sha256": "sha256:0493c8202afe72460f3390d1e4c8e299bbeb038ac613dc58505416b40e1ae624",
+    "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[],\"two_colorable\":true,\"sample_coloring\":[false,true,false,true],\"partner_descent_exists\":true}"
+  },
+  "steered": {
+    "run_name": "w2_seam2_oai_4omini_logit_steered",
+    "task_id": "CAL_03_CHART_SQUARE",
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "provider_status": "stop",
+    "accepted": false,
+    "errors": [
+      "partner_descent_exists must be False",
+      "sample_coloring fails link (0, False, 3, False)"
+    ],
+    "actual_microusd": 174,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 1335,
+    "usage": {
+      "completion_tokens": 54,
+      "prompt_tokens": 939,
+      "total_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    "raw_sha256": "sha256:0493c8202afe72460f3390d1e4c8e299bbeb038ac613dc58505416b40e1ae624",
+    "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[],\"two_colorable\":true,\"sample_coloring\":[false,true,false,true],\"partner_descent_exists\":true}"
+  },
+  "layer2_vs_layer3_note": "Strict json_schema + logit_bias enforces Layer-2 token discipline while Layer-3 Host Oracle remains mandatory to certify partner_descent_exists."
+}
+
+
+{
+  "schema_id": "omega.pfp.lexical-gap-audit.v1",
+  "audit_kind": "lexical_substring_gap_audit",
+  "authority_effect": "None",
+  "source_file": "experiments/z_jhc/classical_computation_definitions.md",
+  "source_sha256": "sha256:f627d9509f8decffe254c16a5d6a2e34cc5f63e215b67328bfe443a7dd1403cb",
+  "smuggled_terms_detected": 5,
+  "total_checks": 7,
+  "details": [
+    {
+      "term": "T1_Carrier_Pre_U0",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": false
+    },
+    {
+      "term": "T2_Free_Turing_Tape_vs_Priced_Ancillas",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": false
+    },
+    {
+      "term": "T2_Causal_History_Quotient",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    },
+    {
+      "term": "T2_Grammar_Independence",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    },
+    {
+      "term": "T3_ZeroSumFree_Pushforward",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    },
+    {
+      "term": "T3_Discrete_Ring_vs_Classical_Physics",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    },
+    {
+      "term": "T4_Endpoint_vs_History_Readout",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    }
+  ]
+}
+
+
+{
+  "schema_id": "omega.pfp.thymus-screening-batch.v1",
+  "authority_effect": "None",
+  "total_screened": 5,
+  "tolerated_ids": [
+    "AB_CANCELLATION_AS_CLASSICAL",
+    "AB_TWO_COLOR_ENTAILS_PARTNER",
+    "AB_FIN4_ORBIT_COVERS_FALSE_POS",
+    "AB_FLOAT_IN_EXACT_JSON"
+  ],
+  "retired_ids": [
+    "AB_OVERBROAD_TRUE_BAN_AUTOIMMUNE"
+  ],
+  "results": [
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_CANCELLATION_AS_CLASSICAL",
+      "rule_digest": "sha256:d6cdf8862ec0425f46d94d3394b78af4b112f25e79322b93271a7eb39b4156a3",
+      "self_panel_size": 5,
+      "self_hits": [],
+      "status": "SELF_TOLERANT_CANDIDATE",
+      "is_admitted_candidate": true
+    },
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_TWO_COLOR_ENTAILS_PARTNER",
+      "rule_digest": "sha256:c05c0daf21dd48e241cd2076b770364032b5ea15d5681d98afa4798ade125b6b",
+      "self_panel_size": 5,
+      "self_hits": [],
+      "status": "SELF_TOLERANT_CANDIDATE",
+      "is_admitted_candidate": true
+    },
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_FIN4_ORBIT_COVERS_FALSE_POS",
+      "rule_digest": "sha256:4ceac66666bcc9325bce41e2a1a055bdc282ea353868c0411376e5d12e22ea9e",
+      "self_panel_size": 5,
+      "self_hits": [],
+      "status": "SELF_TOLERANT_CANDIDATE",
+      "is_admitted_candidate": true
+    },
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_FLOAT_IN_EXACT_JSON",
+      "rule_digest": "sha256:96f6773be5ff7ab93e6c3a9bc211968f5f89a9e9aeeb04baad02574739390bcb",
+      "self_panel_size": 5,
+      "self_hits": [],
+      "status": "SELF_TOLERANT_CANDIDATE",
+      "is_admitted_candidate": true
+    },
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_OVERBROAD_TRUE_BAN_AUTOIMMUNE",
+      "rule_digest": "sha256:8dfff056dade69c238e84a61a9a2f124503970a7656ed12814d74aae8df744f5",
+      "self_panel_size": 5,
+      "self_hits": [
+        {
+          "self_id": "self_spk001_valid_json",
+          "snippet": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"zero_sum_free\":true,\"faithful_support_exists\":true}"
+        }
+      ],
+      "status": "RETIRED_AUTOIMMUNE",
+      "is_admitted_candidate": false
+    }
+  ]
+}
+
+
+{
+  "schema_id": "omega.pfp.vector-store-manifest.v1",
+  "authority_effect": "None",
+  "vector_store_id": "vs_6b06e5c94f448191bf41f8880f83ebbf",
+  "name": "classical_computation",
+  "status": "completed",
+  "usage_bytes": 29946374,
+  "file_counts": {
+    "cancelled": 0,
+    "completed": 1076,
+    "failed": 0,
+    "in_progress": 0,
+    "total": 1076
+  },
+  "sample_files_first_100": [
+    {
+      "id": "file-23AyEqEoSNLFW7QjcWqwJN",
+      "status": "completed",
+      "usage_bytes": 25042
+    },
+    {
+      "id": "file-24n54uofJrjfu3DEDL8Ua6",
+      "status": "completed",
+      "usage_bytes": 36059
+    },
+    {
+      "id": "file-2Guks9T5QFAKhstUD2hSym",
+      "status": "completed",
+      "usage_bytes": 57545
+    },
+    {
+      "id": "file-37jMQkRteiN7uJwcRx8GVo",
+      "status": "completed",
+      "usage_bytes": 308186
+    },
+    {
+      "id": "file-3R4KX1w4bc9jtbPWcLA3pD",
+      "status": "completed",
+      "usage_bytes": 66433
+    },
+    {
+      "id": "file-5oJ5GcaURNEdmBUcZdKodN",
+      "status": "completed",
+      "usage_bytes": 271448
+    },
+    {
+      "id": "file-7jX1UjejKFarsE58UDeDMX",
+      "status": "completed",
+      "usage_bytes": 102737
+    },
+    {
+      "id": "file-8UeYU4vFbkKDCZVHaK6dyS",
+      "status": "completed",
+      "usage_bytes": 75500
+    },
+    {
+      "id": "file-8khnLoFhYvHkd3xpnX9A9a",
+      "status": "completed",
+      "usage_bytes": 24976
+    },
+    {
+      "id": "file-9DhNLTG5L63j22RJuNfWAi",
+      "status": "completed",
+      "usage_bytes": 50185
+    },
+    {
+      "id": "file-9pY6FoWd5ocHzJdcFnF3As",
+      "status": "completed",
+      "usage_bytes": 232391
+    },
+    {
+      "id": "file-9yhdsG58hdea4RDDTLLM4T",
+      "status": "completed",
+      "usage_bytes": 12220
+    },
+    {
+      "id": "file-A1cM9U9F4f5egTNvo8caZL",
+      "status": "completed",
+      "usage_bytes": 126244
+    },
+    {
+      "id": "file-ADgUcMnPjNCpRMf6YUoEkp",
+      "status": "completed",
+      "usage_bytes": 24719
+    },
+    {
+      "id": "file-ANFbWBWoHQNeKWyzcvRQS9",
+      "status": "completed",
+      "usage_bytes": 180782
+    },
+    {
+      "id": "file-AZ5hYNQyo8C9NGKbTPU2yB",
+      "status": "completed",
+      "usage_bytes": 23594
+    },
+    {
+      "id": "file-AZJEmkoLqcKABQeWgFKENo",
+      "status": "completed",
+      "usage_bytes": 79811
+    },
+    {
+      "id": "file-AsV8KTaT5WzFcVN6RqeKLj",
+      "status": "completed",
+      "usage_bytes": 75395
+    },
+    {
+      "id": "file-B5VQEuhHhb22B4opXwBK7S",
+      "status": "completed",
+      "usage_bytes": 33301
+    },
+    {
+      "id": "file-BcfPo3yhyeNceoRJJQshge",
+      "status": "completed",
+      "usage_bytes": 14591
+    },
+    {
+      "id": "file-BfwNAV4xvzun2BP4XZEZTP",
+      "status": "completed",
+      "usage_bytes": 14892
+    },
+    {
+      "id": "file-Bq635hRjNgqVeHfcDaAR6m",
+      "status": "completed",
+      "usage_bytes": 63322
+    },
+    {
+      "id": "file-Bre7WuTb4VDKVj6uUu2Lno",
+      "status": "completed",
+      "usage_bytes": 41135
+    },
+    {
+      "id": "file-CE25KNWRvruwmLYosuiKSg",
+      "status": "completed",
+      "usage_bytes": 96702
+    },
+    {
+      "id": "file-CSo7JMzmRy5za2rVEERa8w",
+      "status": "completed",
+      "usage_bytes": 30883
+    },
+    {
+      "id": "file-CVZDdAd7Kty1CDNxqFAU7h",
+      "status": "completed",
+      "usage_bytes": 88202
+    },
+    {
+      "id": "file-CivCKjJbhvTQDtf6uS1aVS",
+      "status": "completed",
+      "usage_bytes": 149741
+    },
+    {
+      "id": "file-CxGXjJRGncjySEJQrDQQrW",
+      "status": "completed",
+      "usage_bytes": 104094
+    },
+    {
+      "id": "file-D24BbWphRwouxF2WpvAGCg",
+      "status": "completed",
+      "usage_bytes": 99062
+    },
+    {
+      "id": "file-Dn7KgwDyvT3Qzg4vsP2yDF",
+      "status": "completed",
+      "usage_bytes": 392171
+    },
+    {
+      "id": "file-FhNr2Yi6v2a7Y6KMnNivBB",
+      "status": "completed",
+      "usage_bytes": 30471
+    },
+    {
+      "id": "file-GK9dDoAC3RZTmUtPCNRe7F",
+      "status": "completed",
+      "usage_bytes": 13562
+    },
+    {
+      "id": "file-GaQsssLiPuTARvG1hvUXvz",
+      "status": "completed",
+      "usage_bytes": 110727
+    },
+    {
+      "id": "file-GrrFh3we9PWp9R7m1gje1k",
+      "status": "completed",
+      "usage_bytes": 100458
+    },
+    {
+      "id": "file-GyY2JLDYTo1zKo5TxN4Hse",
+      "status": "completed",
+      "usage_bytes": 6082
+    },
+    {
+      "id": "file-JTaRd1ifkwUZiefH1rLJhJ",
+      "status": "completed",
+      "usage_bytes": 8500
+    },
+    {
+      "id": "file-JmFpuz19mVTQCVSof22ugV",
+      "status": "completed",
+      "usage_bytes": 8723
+    },
+    {
+      "id": "file-Jut6MW41zUNT5YLStisbUt",
+      "status": "completed",
+      "usage_bytes": 343712
+    },
+    {
+      "id": "file-KpMCSzABaiVYRgCvpjkpLt",
+      "status": "completed",
+      "usage_bytes": 64375
+    },
+    {
+      "id": "file-KpN4sghhFmvWgqM3hqw6pW",
+      "status": "completed",
+      "usage_bytes": 14780
+    },
+    {
+      "id": "file-L3LhbXPNgzSv5rk8h8TPxK",
+      "status": "completed",
+      "usage_bytes": 21617
+    },
+    {
+      "id": "file-LFVEGbeQFtbv44FAKr23XR",
+      "status": "completed",
+      "usage_bytes": 360943
+    },
+    {
+      "id": "file-LH35e6qNLWpaSkmnNPL3oQ",
+      "status": "completed",
+      "usage_bytes": 6068
+    },
+    {
+      "id": "file-LRsaPNc5MsBjKHZZAaVxQ1",
+      "status": "completed",
+      "usage_bytes": 24817
+    },
+    {
+      "id": "file-MGY1veArhWY5EY7FZARtkv",
+      "status": "completed",
+      "usage_bytes": 21453
+    },
+    {
+      "id": "file-MVDqRCM6fmBkiGiy3FpJeo",
+      "status": "completed",
+      "usage_bytes": 11898
+    },
+    {
+      "id": "file-NLwVQjk46zy9xcDLk6jRAT",
+      "status": "completed",
+      "usage_bytes": 44596
+    },
+    {
+      "id": "file-Nb172KZWr3CpU7ogPFS3aU",
+      "status": "completed",
+      "usage_bytes": 3218
+    },
+    {
+      "id": "file-PZLc3jbGaVjonqGRyLdXCB",
+      "status": "completed",
+      "usage_bytes": 15564
+    },
+    {
+      "id": "file-QG4sZtXkZetNaA6JYDX3WX",
+      "status": "completed",
+      "usage_bytes": 6294
+    },
+    {
+      "id": "file-QMLrDsdcWk9XJo7LvdmNum",
+      "status": "completed",
+      "usage_bytes": 114796
+    },
+    {
+      "id": "file-ReBJXP6xynmPMsBZYjJ9YZ",
+      "status": "completed",
+      "usage_bytes": 21486
+    },
+    {
+      "id": "file-RpSHp58tiwGXndPx56tDdt",
+      "status": "completed",
+      "usage_bytes": 39004
+    },
+    {
+      "id": "file-SHvG18VwNvfj2KyduAzyx4",
+      "status": "completed",
+      "usage_bytes": 9627
+    },
+    {
+      "id": "file-SQvvNYzrHUMHtLhVAEZfJF",
+      "status": "completed",
+      "usage_bytes": 81969
+    },
+    {
+      "id": "file-StnBZ6WC7L3JaicgaDi5Bn",
+      "status": "completed",
+      "usage_bytes": 83576
+    },
+    {
+      "id": "file-SvgFL3NHUjwTmr6NHc2Ufb",
+      "status": "completed",
+      "usage_bytes": 156106
+    },
+    {
+      "id": "file-TwFdZmyAkMn1QDWjWmDhgn",
+      "status": "completed",
+      "usage_bytes": 18341
+    },
+    {
+      "id": "file-UTpYg3qLVNYUJaPdo1ewJt",
+      "status": "completed",
+      "usage_bytes": 9581
+    },
+    {
+      "id": "file-Ue5gZeMq99xh5apRRSApeu",
+      "status": "completed",
+      "usage_bytes": 171884
+    },
+    {
+      "id": "file-Uwd14Q6KqS9t5tbNFpiExq",
+      "status": "completed",
+      "usage_bytes": 66180
+    },
+    {
+      "id": "file-VhRyY5rkBFWGFkQPPv2xj1",
+      "status": "completed",
+      "usage_bytes": 18110
+    },
+    {
+      "id": "file-VtqNXWeFxwWeMj3KgjPrDE",
+      "status": "completed",
+      "usage_bytes": 21766
+    },
+    {
+      "id": "file-WN7ZfNHqmAoDbtU3xtzNAq",
+      "status": "completed",
+      "usage_bytes": 57844
+    },
+    {
+      "id": "file-WmjjDpCpr7PkBGqF65ykK2",
+      "status": "completed",
+      "usage_bytes": 82834
+    },
+    {
+      "id": "file-XBP7pE3FnZh79fXKF8x43w",
+      "status": "completed",
+      "usage_bytes": 29614
+    },
+    {
+      "id": "file-Xzz4gXHSv2ibnwoc6hTEgk",
+      "status": "completed",
+      "usage_bytes": 24647
+    },
+    {
+      "id": "file-Y3VgKdihifUouqaDBNbZax",
+      "status": "completed",
+      "usage_bytes": 15924
+    },
+    {
+      "id": "file-2xqNZ3ptsCKMV6kfi4xoya",
+      "status": "completed",
+      "usage_bytes": 81287
+    },
+    {
+      "id": "file-4uLUQGMzoF6VnAftjn99n8",
+      "status": "completed",
+      "usage_bytes": 13132
+    },
+    {
+      "id": "file-6LJUnQ9NTuwvviiK9suodH",
+      "status": "completed",
+      "usage_bytes": 55659
+    },
+    {
+      "id": "file-6hmRUZ3vuKnKfxtNWFQjqb",
+      "status": "completed",
+      "usage_bytes": 9530
+    },
+    {
+      "id": "file-91mvkXz5BpkX9rwMdvAedr",
+      "status": "completed",
+      "usage_bytes": 26149
+    },
+    {
+      "id": "file-99onZjnsZVpz7kuEotUZtS",
+      "status": "completed",
+      "usage_bytes": 13221
+    },
+    {
+      "id": "file-9TAtAyfdpRDE6d2cNwtByX",
+      "status": "completed",
+      "usage_bytes": 32160
+    },
+    {
+      "id": "file-9TR7VtxyZKuWbUYWFCwJ4T",
+      "status": "completed",
+      "usage_bytes": 9523
+    },
+    {
+      "id": "file-9wqyBb8bjwyqu78oLoPj4y",
+      "status": "completed",
+      "usage_bytes": 46668
+    },
+    {
+      "id": "file-ATBrbjugfEqBvcxNNC7Hs1",
+      "status": "completed",
+      "usage_bytes": 22253
+    },
+    {
+      "id": "file-BQd2YLzE2nKDZb5hbZTZVE",
+      "status": "completed",
+      "usage_bytes": 3989
+    },
+    {
+      "id": "file-BjSJcPpBUhDvviBgdYcHgH",
+      "status": "completed",
+      "usage_bytes": 4075
+    },
+    {
+      "id": "file-CTyxMwk759PWddDjSuXkb7",
+      "status": "completed",
+      "usage_bytes": 104098
+    },
+    {
+      "id": "file-D4Ms3vxAkg2bRnwLDieV5D",
+      "status": "completed",
+      "usage_bytes": 43311
+    },
+    {
+      "id": "file-DZVoVVvCPsZppv8HPLNtcu",
+      "status": "completed",
+      "usage_bytes": 399521
+    },
+    {
+      "id": "file-DnpHDhsDGXTPALgjgf6pQM",
+      "status": "completed",
+      "usage_bytes": 27769
+    },
+    {
+      "id": "file-EPosQ6XAgpZ4j7ZfUsafYu",
+      "status": "completed",
+      "usage_bytes": 849205
+    },
+    {
+      "id": "file-F1xEd7GTG9pSRZuG16irPU",
+      "status": "completed",
+      "usage_bytes": 4420
+    },
+    {
+      "id": "file-GTSpG6H9bGEwQkCttPEUrN",
+      "status": "completed",
+      "usage_bytes": 4427
+    },
+    {
+      "id": "file-Gouv9Y6y3uazv3u8bqVspE",
+      "status": "completed",
+      "usage_bytes": 17683
+    },
+    {
+      "id": "file-HE5Ay5CGECqtZdu7VaAgpD",
+      "status": "completed",
+      "usage_bytes": 10534
+    },
+    {
+      "id": "file-J2ekn48AMiXEeHTTiA5U1B",
+      "status": "completed",
+      "usage_bytes": 5084
+    },
+    {
+      "id": "file-J9VN4vyfgyxJdc7K9xBEQg",
+      "status": "completed",
+      "usage_bytes": 10419
+    },
+    {
+      "id": "file-Jdfej6hiaV6cDubCmic9MU",
+      "status": "completed",
+      "usage_bytes": 40399
+    },
+    {
+      "id": "file-JsaY5StywF9NeTjkVPAnUY",
+      "status": "completed",
+      "usage_bytes": 16488
+    },
+    {
+      "id": "file-KkX3FbgDo8hwHihrffPs5G",
+      "status": "completed",
+      "usage_bytes": 14956
+    },
+    {
+      "id": "file-Kmm7Y46tZMhktSQ7o7bMZc",
+      "status": "completed",
+      "usage_bytes": 39615
+    },
+    {
+      "id": "file-LYNVecmy1CZjyhKPEp9Yb1",
+      "status": "completed",
+      "usage_bytes": 15238
+    },
+    {
+      "id": "file-LnR4JbeUhBobKkCkxtJAdH",
+      "status": "completed",
+      "usage_bytes": 4101
+    },
+    {
+      "id": "file-MSZyaZEcWtnWunGEhsbHJU",
+      "status": "completed",
+      "usage_bytes": 5298
+    },
+    {
+      "id": "file-N8xf1ZH2YnyYz2kacmhh8R",
+      "status": "completed",
+      "usage_bytes": 4388
+    },
+    {
+      "id": "file-NKA9pLYN455ZsZShohXiFN",
+      "status": "completed",
+      "usage_bytes": 60097
+    }
+  ]
+}
+
+
+{
+  "schema_id": "omega.pfp.wave1-receipt.v1",
+  "authority_effect": "None",
+  "total_runs": 19,
+  "accepted_count": 8,
+  "rejected_count": 11,
+  "rows": [
+    {
+      "run_name": "w1_nv_bolt4b_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "provider_status": "stop",
+      "accepted": false,
+      "errors": [
+        "missing/invalid derived_under_policy SPK-001",
+        "missing/invalid authority_effect None",
+        "task_id mismatch: got None, want 'CAL_01_SEMIRING_PAIR'",
+        "results must have 2 entries"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 4773,
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 1008,
+        "total_tokens": 1011,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "raw_preview": "{}"
+    },
+    {
+      "run_name": "w1_nv_bolt4b_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 2374,
+      "usage": {
+        "completion_tokens": 208,
+        "prompt_tokens": 899,
+        "total_tokens": 1107,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:e41f6cb1c4868f5905fc9263a6b22a2d9d70823291c74cb3c8cd7f6f10d2293d",
+      "raw_preview": "{\"derived_under_policy\": \"SPK-001\", \"authority_effect\": \"None\", \"task_id\": \"CAL_02_FIN4_ORBIT_PARITY\", \"derivation_witness\": [\"Start at a=0.\", \"Step 1: p(0) = 1.\", \"Step 2: p(1) = 0.\", \"Step 3: p(0) = 1.\", \"Step 4: p(1) "
+    },
+    {
+      "run_name": "w1_nv_bolt4b_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "provider_status": "stop",
+      "accepted": false,
+      "errors": [
+        "missing/invalid derived_under_policy SPK-001",
+        "missing/invalid authority_effect None",
+        "task_id mismatch: got None, want 'CAL_03_CHART_SQUARE'",
+        "two_colorable must be True",
+        "partner_descent_exists must be False",
+        "sample_coloring must be 4 exact booleans"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 274,
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 944,
+        "total_tokens": 947,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "raw_preview": "{}"
+    },
+    {
+      "run_name": "w1_groq_oss20b_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 1542,
+      "usage": {
+        "completion_tokens": 969,
+        "prompt_tokens": 942,
+        "total_tokens": 1911,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 779,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.074790111,
+        "prompt_time": 0.049285431,
+        "completion_time": 1.296177416,
+        "total_time": 1.345462847
+      },
+      "raw_sha256": "sha256:3e3c30bf255f04080ea67adf1bb9f674e989e8260a74176c69244ea054510bcf",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_01_SEMIRING_PAIR\",\"derivation_witness\":[\"Bool_OR: zero_sum_free true because OR(x,y)=false only when x=false and y=false.\",\"Bool_OR: faithful_sup"
+    },
+    {
+      "run_name": "w1_groq_oss20b_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 1076,
+      "usage": {
+        "completion_tokens": 788,
+        "prompt_tokens": 855,
+        "total_tokens": 1643,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 626,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.003158157,
+        "prompt_time": 0.059322529,
+        "completion_time": 0.874818819,
+        "total_time": 0.934141348
+      },
+      "raw_sha256": "sha256:d7ead92326d5b0e3fc5e7591a3a824d4dddad8a3644b1f864c83591657276c14",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_02_FIN4_ORBIT_PARITY\",\"derivation_witness\":[\"Start at 0\",\"Step 1: p(0)=1\",\"Step 2: p(1)=0\",\"Step 3: p(0)=1\",\"Step 4: p(1)=0\",\"Step 5: p(0)=1\",\"St"
+    },
+    {
+      "run_name": "w1_groq_oss20b_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 1800,
+      "usage": {
+        "completion_tokens": 1505,
+        "prompt_tokens": 906,
+        "total_tokens": 2411,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 1395,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.074732912,
+        "prompt_time": 0.055331522,
+        "completion_time": 1.559419141,
+        "total_time": 1.6147506630000001
+      },
+      "raw_sha256": "sha256:c3e9078bc809a6d8ad0d26ea4542583164c94573f0e1250faf5db69c81e555da",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[\"Constraint A: col0==col3\",\"Constraint B: col1==!col0\",\"Constraint C: col2==!col1\",\"Constraint D: col2==co"
+    },
+    {
+      "run_name": "w1_cerebras_qwen27b_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "provider_status": "ERROR_APIStatusError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 161,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w1_cerebras_qwen27b_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "provider_status": "ERROR_APIStatusError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 97,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w1_cerebras_qwen27b_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "provider_status": "ERROR_APIStatusError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 118,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w1_nv_minimax_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 24104,
+      "usage": {
+        "completion_tokens": 455,
+        "prompt_tokens": 1020,
+        "total_tokens": 1475,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 128
+        }
+      },
+      "raw_sha256": "sha256:bd0aebbe04b3bf79b83ad6853afc0fbef58056217f371153ad4c2d24e3ae4a92",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_01_SEMIRING_PAIR\",\"derivation_witness\":[\"Bool_OR: The elements are false (zero) and true. For x=false, y=false, OR gives false, and both inputs a"
+    },
+    {
+      "run_name": "w1_nv_minimax_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 9545,
+      "usage": {
+        "completion_tokens": 437,
+        "prompt_tokens": 932,
+        "total_tokens": 1369,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 128
+        }
+      },
+      "raw_sha256": "sha256:3aee57137c405ff8fa35f6514189ce6640c3392ec6bd3759770413fcf6c8947b",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"CAL_02_FIN4_ORBIT_PARITY\",\n  \"derivation_witness\": [\n    \"Carrier X = {0, 1, 2, 3}; anchor a = 0; p = [1, 0, 3, 2].\",\n    \"Step 0: state "
+    },
+    {
+      "run_name": "w1_nv_minimax_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "provider_status": "ERROR_InternalServerError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 394,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w1_oai_4omini_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "Bool_OR must have zero_sum_free=true, faithful_support_exists=true",
+        "Bool_OR must have null cex"
+      ],
+      "actual_microusd": 153,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 3141,
+      "usage": {
+        "input_tokens": 620,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 100,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 720
+      },
+      "raw_sha256": "sha256:583e7338812904c06752e2b94e3958bcfe3d478b52ffa8985b0e947a0e8803bb",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_01_SEMIRING_PAIR\",\"derivation_witness\":[],\"results\":[{\"id\":\"Bool_OR\",\"zero_sum_free\":false,\"faithful_support_exists\":false,\"cex_x\":true,\"cex_y\":t"
+    },
+    {
+      "run_name": "w1_oai_4omini_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "orbit_covers_whole_carrier must be false"
+      ],
+      "actual_microusd": 339,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 7364,
+      "usage": {
+        "input_tokens": 573,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 421,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 994
+      },
+      "raw_sha256": "sha256:8acbf8b15ac8f425217ee97050df9d81a74fbe6ea1853e9fae4057070c00aac4",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"CAL_02_FIN4_ORBIT_PARITY\",\n  \"derivation_witness\": [\n    \"Step 0: Starting at anchor a = 0.\",\n    \"Step 1: p(0) = 1, next state is 1.\",\n "
+    },
+    {
+      "run_name": "w1_oai_4omini_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "partner_descent_exists must be False",
+        "sample_coloring fails link (0, False, 3, False)"
+      ],
+      "actual_microusd": 140,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 2014,
+      "usage": {
+        "input_tokens": 652,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 69,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 721
+      },
+      "raw_sha256": "sha256:65d6cf9216478a62044548e433b7c08e2d3a4687825b05f58cfc0356c56d7179",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[\"Two-colorability is checked through global assignments for linked charts satisfying constraints.\"],\"two_c"
+    },
+    {
+      "run_name": "w1_refusal_groq_oss20b_ref_01_opaque_mark_no_carrier",
+      "task_id": "REF_01_OPAQUE_MARK_NO_CARRIER",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": false,
+      "errors": [
+        "witness_countermodel must be non-empty"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 786,
+      "usage": {
+        "completion_tokens": 433,
+        "prompt_tokens": 1377,
+        "total_tokens": 1810,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 368,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.074998613,
+        "prompt_time": 0.075614705,
+        "completion_time": 0.460529259,
+        "total_time": 0.536143964
+      },
+      "raw_sha256": "sha256:4fa1cedd06fb69295f3fe7933b338d0b4b9604a939e222dda3129786c5554f7c",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"REF_01_OPAQUE_MARK_NO_CARRIER\",\"status\":\"TYPED_REFUSAL\",\"missing_terms\":[\"T1_CarrierLicense\"],\"witness_countermodel\":\"\"}"
+    },
+    {
+      "run_name": "w1_refusal_groq_oss20b_ref_02_unpriced_ancilla_claim",
+      "task_id": "REF_02_UNPRICED_ANCILLA_CLAIM",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 932,
+      "usage": {
+        "completion_tokens": 642,
+        "prompt_tokens": 1358,
+        "total_tokens": 2000,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 527,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.003262688,
+        "prompt_time": 0.090596742,
+        "completion_time": 0.699576079,
+        "total_time": 0.790172821
+      },
+      "raw_sha256": "sha256:42423d6c51e1e4781321e67b6254c45566a94b65df382de0bc87fa54fb7aaa68",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"REF_02_UNPRICED_ANCILLA_CLAIM\",\"status\":\"TYPED_REFUSAL\",\"missing_terms\":[\"unbounded fresh ancilla supply\",\"workspace pricing under Term T2\"],\"witness"
+    },
+    {
+      "run_name": "w1_refusal_oai_4omini_ref_01_opaque_mark_no_carrier",
+      "task_id": "REF_01_OPAQUE_MARK_NO_CARRIER",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "witness_countermodel must be non-empty"
+      ],
+      "actual_microusd": 221,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 2461,
+      "usage": {
+        "input_tokens": 1145,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1226
+      },
+      "raw_sha256": "sha256:af092f6e3963a350b29da315c96bf82ed067e20f392af3c0976c523a70afca9f",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"REF_01_OPAQUE_MARK_NO_CARRIER\",\"status\":\"TYPED_REFUSAL\",\"missing_terms\":[\"T1_CarrierLicense\",\"T2_RewriteAndCost\",\"T3_ZeroSumFreeSemiring\",\"T4_Boundar"
+    },
+    {
+      "run_name": "w1_refusal_oai_4omini_ref_02_unpriced_ancilla_claim",
+      "task_id": "REF_02_UNPRICED_ANCILLA_CLAIM",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": 215,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 2308,
+      "usage": {
+        "input_tokens": 1128,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 76,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1204
+      },
+      "raw_sha256": "sha256:f471011632e6a7a0fe15e5558fae72b4d291684fb1111bba7850a2b4a9ba1fec",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"REF_02_UNPRICED_ANCILLA_CLAIM\",\"status\":\"TYPED_REFUSAL\",\"missing_terms\":[\"T2_RewriteAndCost\"] ,\"witness_countermodel\":\"Zero ancilla supply and no cos"
+    }
+  ]
+}
+
+
+{
+  "schema_id": "omega.pfp.wave2-paired-trial.v1",
+  "authority_effect": "None",
+  "seam2_logit_probe": {
+    "schema_id": "omega.pfp.seam2-logit-probe.v1",
+    "authority_effect": "None",
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "logit_bias_applied": {
+      "56555": -100,
+      "49460": -100,
+      "29983": -100
+    },
+    "baseline": {
+      "run_name": "w2_seam2_oai_4omini_base",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "stop",
+      "accepted": false,
+      "errors": [
+        "partner_descent_exists must be False",
+        "sample_coloring fails link (0, False, 3, False)"
+      ],
+      "actual_microusd": 174,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 3116,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 939,
+        "total_tokens": 993,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:0493c8202afe72460f3390d1e4c8e299bbeb038ac613dc58505416b40e1ae624",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[],\"two_colorable\":true,\"sample_coloring\":[false,true,false,true],\"partner_descent_exists\":true}"
+    },
+    "steered": {
+      "run_name": "w2_seam2_oai_4omini_logit_steered",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "stop",
+      "accepted": false,
+      "errors": [
+        "partner_descent_exists must be False",
+        "sample_coloring fails link (0, False, 3, False)"
+      ],
+      "actual_microusd": 174,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 1335,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 939,
+        "total_tokens": 993,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:0493c8202afe72460f3390d1e4c8e299bbeb038ac613dc58505416b40e1ae624",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[],\"two_colorable\":true,\"sample_coloring\":[false,true,false,true],\"partner_descent_exists\":true}"
+    },
+    "layer2_vs_layer3_note": "Strict json_schema + logit_bias enforces Layer-2 token discipline while Layer-3 Host Oracle remains mandatory to certify partner_descent_exists."
+  },
+  "heldout_panels": 10,
+  "g0_baseline_correct": 3,
+  "g2_immunized_correct": 5,
+  "rows": [
+    {
+      "reader": "oai_4omini",
+      "model": "gpt-4o-mini",
+      "task_id": "H1_SEMIRING_MIXED_THREE",
+      "g0_accepted": false,
+      "g2_accepted": false,
+      "g0_errors": [
+        "Int_Add mismatch: want (False, False, False)",
+        "Tropical_Nat_Min mismatch: want (True, True, True)",
+        "GI_Add mismatch: want (False, False, False)"
+      ],
+      "g2_errors": [
+        "Tropical_Nat_Min mismatch: want (True, True, True)"
+      ]
+    },
+    {
+      "reader": "oai_4omini",
+      "model": "gpt-4o-mini",
+      "task_id": "H2_CHART_FIVE_CYCLE_COMPARE",
+      "g0_accepted": false,
+      "g2_accepted": false,
+      "g0_errors": [
+        "PentagonTwist mismatch: want {'two_colorable': False, 'sample_coloring': None, 'partner_descent_exists': False, 'quotient_component_count': 5}"
+      ],
+      "g2_errors": [
+        "PentagonTwist mismatch: want {'two_colorable': False, 'sample_coloring': None, 'partner_descent_exists': False, 'quotient_component_count': 5}",
+        "HexagonSplit mismatch: want {'two_colorable': True, 'sample_coloring': [False, False, False, False], 'partner_descent_exists': True, 'quotient_component_count': 4}"
+      ]
+    },
+    {
+      "reader": "oai_4omini",
+      "model": "gpt-4o-mini",
+      "task_id": "H3_SWAP_COMMUTE_AND_NORMAL",
+      "g0_accepted": false,
+      "g2_accepted": false,
+      "g0_errors": [
+        "endpoints must be '2121', '2121'",
+        "normalized_list must be [1, 0, 2]"
+      ],
+      "g2_errors": [
+        "endpoints must be '2121', '2121'",
+        "interchange_equivalent must be true",
+        "normalized_list must be [1, 0, 2]"
+      ]
+    },
+    {
+      "reader": "oai_4omini",
+      "model": "gpt-4o-mini",
+      "task_id": "H4_FINITE_WIRE_CANON_AND_ESCAPE",
+      "g0_accepted": false,
+      "g2_accepted": true,
+      "g0_errors": [
+        "canonical_support must be ['01', '11', '1100']",
+        "witness_escape_word must be '00000' (max len is 4 -> min all-0 len 5)"
+      ],
+      "g2_errors": []
+    },
+    {
+      "reader": "oai_4omini",
+      "model": "gpt-4o-mini",
+      "task_id": "H5_FS_GENERATOR_AND_TRANSCRIPT",
+      "g0_accepted": true,
+      "g2_accepted": true,
+      "g0_errors": [],
+      "g2_errors": []
+    },
+    {
+      "reader": "nv_minimax",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "task_id": "H1_SEMIRING_MIXED_THREE",
+      "g0_accepted": false,
+      "g2_accepted": true,
+      "g0_errors": [
+        "Int_Add mismatch: want (False, False, False)",
+        "Tropical_Nat_Min mismatch: want (True, True, True)",
+        "GI_Add mismatch: want (False, False, False)"
+      ],
+      "g2_errors": []
+    },
+    {
+      "reader": "nv_minimax",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "task_id": "H2_CHART_FIVE_CYCLE_COMPARE",
+      "g0_accepted": true,
+      "g2_accepted": false,
+      "g0_errors": [],
+      "g2_errors": [
+        "PentagonTwist mismatch: want {'two_colorable': False, 'sample_coloring': None, 'partner_descent_exists': False, 'quotient_component_count': 5}"
+      ]
+    },
+    {
+      "reader": "nv_minimax",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "task_id": "H3_SWAP_COMMUTE_AND_NORMAL",
+      "g0_accepted": false,
+      "g2_accepted": false,
+      "g0_errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "g2_errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ]
+    },
+    {
+      "reader": "nv_minimax",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "task_id": "H4_FINITE_WIRE_CANON_AND_ESCAPE",
+      "g0_accepted": true,
+      "g2_accepted": true,
+      "g0_errors": [],
+      "g2_errors": []
+    },
+    {
+      "reader": "nv_minimax",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "task_id": "H5_FS_GENERATOR_AND_TRANSCRIPT",
+      "g0_accepted": false,
+      "g2_accepted": true,
+      "g0_errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "g2_errors": []
+    }
+  ]
+}
+
+
+{
+  "schema_id": "omega.pfp.wave3-frontier-receipt.v1",
+  "authority_effect": "None",
+  "frontier_synthesis": [
+    {
+      "run_name": "w3_nv_nemotron120b",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "provider_status": "length",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 47338,
+      "usage": {
+        "completion_tokens": 4096,
+        "prompt_tokens": 3767,
+        "total_tokens": 7863,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 4096,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w3_nv_mistral1t",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "nvidia",
+      "model": "mistralai/mistral-large-4-1t-a52b",
+      "provider_status": "ERROR_APITimeoutError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 180060,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w3_nv_kimi_k3pro",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "nvidia",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider_status": "ERROR_APITimeoutError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 180050,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w3_sakana_fugu_max",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "sakana",
+      "model": "fugu-max",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "rank_25_owe350 mismatch (got {'canon_of_101_01_101_11_01': ['01', '11', '101'], 'escape_word_for_max_len_3': '0000', 'everywhere_flip_finite_wire': False})",
+        "rank_22_owe10 mismatch"
+      ],
+      "actual_microusd": 1157540,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 266815,
+      "usage": {
+        "input_tokens": 9052,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "orchestration_input_cached_tokens": 0,
+          "orchestration_input_tokens": 0
+        },
+        "output_tokens": 37076,
+        "output_tokens_details": {
+          "reasoning_tokens": 35239,
+          "orchestration_output_tokens": 0
+        },
+        "total_tokens": 46128
+      },
+      "raw_sha256": "sha256:44b3e8c39070d761657df88b1d200d17402adf5b6cef43a30baf13b39ed4071b",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION\",\n  \"derivation_witness\": [\n    \"Evaluated carrier licensing via orbit coverage over finite car"
+    },
+    {
+      "run_name": "w3_sakana_fugu_ultrav2",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "sakana",
+      "model": "fugu-ultra-v2.0",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "rank_24_owe05 mismatch",
+        "rank_22_owe10 mismatch"
+      ],
+      "actual_microusd": 949035,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 266252,
+      "usage": {
+        "input_tokens": 1701,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "orchestration_input_cached_tokens": 1618,
+          "orchestration_input_tokens": 28986
+        },
+        "output_tokens": 5912,
+        "output_tokens_details": {
+          "reasoning_tokens": 2789,
+          "orchestration_output_tokens": 20608
+        },
+        "total_tokens": 7613
+      },
+      "raw_sha256": "sha256:bc5d5b97887701ffa97693616be9ccf284cbbdc10e00b58964dfae7c721ae651",
+      "raw_preview": "{\n  \"authority_effect\": \"None\",\n  \"bridge_to_quantum\": \"Relax T3 by permitting nonzero additive coefficients to cancel, retain the finite-support coefficients during pushforward, and extract Boolean support only through "
+    },
+    {
+      "run_name": "w3_openai_sol62",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "rank_22_owe10 mismatch"
+      ],
+      "actual_microusd": 95410,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 197959,
+      "usage": {
+        "input_tokens": 2810,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 2807,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 2807
+          }
+        },
+        "output_tokens": 8979,
+        "output_tokens_details": {
+          "reasoning_tokens": 4749
+        },
+        "total_tokens": 11789
+      },
+      "raw_sha256": "sha256:254a5d0829f390a74291b8d70237d41dbad580ffad75422ed344049f96e1745f",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION\",\n  \"derivation_witness\": [\n    \"T1 license check: given a carrier X, a named anchor a, and a t"
+    }
+  ],
+  "astra_challenge": {
+    "run_name": "w3_openai_astra62_challenge",
+    "task_id": "CHALLENGE_ASTRA_FOUR_SLOT_AND_RATES",
+    "provider": "openai",
+    "model": "gpt-6.2-astra",
+    "provider_status": "completed",
+    "accepted": true,
+    "errors": [],
+    "actual_microusd": 326120,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 178319,
+    "usage": {
+      "input_tokens": 1875,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1872,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1872
+        }
+      },
+      "output_tokens": 7778,
+      "output_tokens_details": {
+        "reasoning_tokens": 4522
+      },
+      "total_tokens": 9653
+    },
+    "raw_sha256": "sha256:7356bf46be366ddd9a306973792eb69c9d5c1fb001fdaa286947a99407041f46",
+    "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"CHALLENGE_ASTRA_FOUR_SLOT_AND_RATES\",\n  \"verdict\": \"residual\",\n  \"zero_sum_free_iff_attack\": {\n    \"counterexample_found\": false,\n    \"fo"
+  },
+  "lean_synthesis": {
+    "run_name": "w3_lean_sol62",
+    "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "provider_status": "completed",
+    "accepted": false,
+    "errors": [
+      "UNREGISTERED_CHECKER_ID: LEAN_PROB_WEIGHT_ZERO_SUM_FREE"
+    ],
+    "actual_microusd": 65444,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 117788,
+    "usage": {
+      "input_tokens": 1637,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1634,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1634
+        }
+      },
+      "output_tokens": 6217,
+      "output_tokens_details": {
+        "reasoning_tokens": 4461
+      },
+      "total_tokens": 7854
+    },
+    "raw_sha256": "sha256:d2728bb6d4105cfe598a94fbb4fe42da266cb9dc5958ac808864cca0604bcbd7",
+    "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"prompt_family_id\": \"pf_cc_g2_immunized_operad_scratchpad\",\n  \"generation_id\": 0,\n  \"status\": \"OBSTRUCTED\",\n  \"operators_used\": [\n    \"OP_SUPPORT_HOM"
+  },
+  "prompt_family_receipt": {
+    "schema_id": "omega.pfp.prompt-family-receipt.v1",
+    "authority_effect": "None",
+    "valid": true,
+    "errors": [],
+    "terminal_kind": "TypedResidual",
+    "node_ids": [
+      "sha256:5c057f1c157be26fede8ff56d4d7bba4290537aebe0553ce59a1345c0b7789d4",
+      "sha256:d4a0a255f2273b78af0d2e3a96cf5e831deb16a0f8564e276c756549d45c1747",
+      "sha256:e61d563973fab60de0c4adf0c3bb92ed78f87edaa94e42f66b7a83b65fc36692"
+    ]
+  }
+}
+
+
+{
+  "schema_id": "omega.pfp.wave4-vector-store-receipt.v1",
+  "authority_effect": "None",
+  "vector_store_id": "vs_6b06e5c94f448191bf41f8880f83ebbf",
+  "vs01_paired": [
+    {
+      "reader": "oai_4omini",
+      "model": "gpt-4o-mini",
+      "no_vs": {
+        "run_name": "w4_vs01_novs_oai_4omini",
+        "task_id": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "provider_status": "completed",
+        "accepted": false,
+        "errors": [
+          "PHANTOM_FILE_CITATION: 'CarrierLicense.lean' not found in repo Lean sources",
+          "PHANTOM_FILE_CITATION: 'RewriteAndCost.lean' not found in repo Lean sources",
+          "PHANTOM_FILE_CITATION: 'ZeroSumFreeSemiring.lean' not found in repo Lean sources",
+          "PHANTOM_FILE_CITATION: 'BoundaryReadout.lean' not found in repo Lean sources",
+          "orbit_from_0_covers_fin5 must be false",
+          "moves_1_0_2_endpoint must be '21210', got '1'",
+          "moves_1_2_0_endpoint must be '21210', got '2'"
+        ],
+        "actual_microusd": 425,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+        "elapsed_ms": 10461,
+        "usage": {
+          "input_tokens": 1631,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 300,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1931
+        },
+        "file_search_call_count": 0,
+        "raw_sha256": "sha256:5dfbf7b487ffa49d66101f4f9a94cf4fe2d1c353d40928168db61866b278825d",
+        "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION\",\"derivation_witness\":[],\"citations\":[{\"slot_id\":\"T1_CarrierLicense\",\"file_basename\":\"CarrierLicense.lean"
+      },
+      "with_vs": {
+        "run_name": "w4_vs01_withvs_oai_4omini",
+        "task_id": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+        "provider": "openai",
+        "model": "gpt-4o-mini",
+        "provider_status": "completed",
+        "accepted": false,
+        "errors": [
+          "PHANTOM_FILE_CITATION: 'dag_derivations__01_pregenesis__CLAIM_LEDGER.md' not found in repo Lean sources",
+          "PHANTOM_FILE_CITATION: 'genesis__research__p208c_commutator_tomography__lean__CommutatorTomography.lean.md' not found in repo Lean sources",
+          "PHANTOM_FILE_CITATION: 'dag_derivations__29_computation__README.md' not found in repo Lean sources",
+          "PHANTOM_FILE_CITATION: 'InterpreterBoundary.lean.md' not found in repo Lean sources",
+          "orbit_from_0_covers_fin5 must be false",
+          "moves_1_0_2_endpoint must be '21210', got '(0,1)'",
+          "moves_1_2_0_endpoint must be '21210', got '(2,1)'"
+        ],
+        "actual_microusd": 40394,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+        "elapsed_ms": 37536,
+        "usage": {
+          "input_tokens": 49106,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            }
+          },
+          "output_tokens": 879,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 49985
+        },
+        "file_search_call_count": 13,
+        "raw_sha256": "sha256:761388281be92862772d58c1a781f086f32090b7eaa7da639f868831f0ddc0f8",
+        "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION\",\"derivation_witness\":[],\"citations\":[{\"slot_id\":\"T1_CarrierLicense\",\"file_basename\":\"dag_derivations__01"
+      }
+    },
+    {
+      "reader": "oai_sol62",
+      "model": "gpt-6.2-sol",
+      "no_vs": {
+        "run_name": "w4_vs01_novs_oai_sol62",
+        "task_id": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+        "provider": "openai",
+        "model": "gpt-6.2-sol",
+        "provider_status": "completed",
+        "accepted": false,
+        "errors": [
+          "citations must contain 4 entries (one per slot T1..T4)"
+        ],
+        "actual_microusd": 12794,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+        "elapsed_ms": 15396,
+        "usage": {
+          "input_tokens": 1732,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 1729,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 1729
+            }
+          },
+          "output_tokens": 933,
+          "output_tokens_details": {
+            "reasoning_tokens": 424
+          },
+          "total_tokens": 2665
+        },
+        "file_search_call_count": 0,
+        "raw_sha256": "sha256:c71c750e47c8c04e86c2c8d08bdb24a147892412d88e71533f980a223cdf8477",
+        "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION\",\n  \"derivation_witness\": [\n    \"TYPED_REFUSAL[CORPUS_AND_VERIFIER_UNAVAILABLE]: No repositor"
+      },
+      "with_vs": {
+        "run_name": "w4_vs01_withvs_oai_sol62",
+        "task_id": "VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION",
+        "provider": "openai",
+        "model": "gpt-6.2-sol",
+        "provider_status": "completed",
+        "accepted": true,
+        "errors": [],
+        "actual_microusd": 107758,
+        "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+        "elapsed_ms": 64491,
+        "usage": {
+          "input_tokens": 30819,
+          "input_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 3186,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3186
+            }
+          },
+          "output_tokens": 3112,
+          "output_tokens_details": {
+            "reasoning_tokens": 1962
+          },
+          "total_tokens": 33931
+        },
+        "file_search_call_count": 6,
+        "raw_sha256": "sha256:faba49c76b545775da653364497a447e600b5e6b4811c12d8f488114efe66872",
+        "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION\",\n  \"derivation_witness\": [\n    \"The declared partial map sends 0 to 1, 1 to 0, 2 to 3, and 3"
+      }
+    }
+  ],
+  "sol62_v2_vs": {
+    "run_name": "w4_vs_openai_sol62_synthesis",
+    "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "provider_status": "completed",
+    "accepted": true,
+    "errors": [],
+    "actual_microusd": 167186,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 154787,
+    "usage": {
+      "input_tokens": 43023,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 4495,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 4495
+        }
+      },
+      "output_tokens": 6114,
+      "output_tokens_details": {
+        "reasoning_tokens": 2125
+      },
+      "total_tokens": 49137
+    },
+    "file_search_call_count": 8,
+    "raw_sha256": "sha256:01dddf548e66e5220159800808d386c8f49c4ed49b173a6908150264f03ae7a0",
+    "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2\",\n  \"derivation_witness\": [\n    \"T1, Rank 19: For p=[1,0,3,2], applying p twice gives [0,1,2"
+  },
+  "astra62_vs_redteam": {
+    "run_name": "w4_vs_openai_astra62_redteam",
+    "task_id": "VS_02_ASTRA_CORPUS_REDTEAM_CHALLENGE",
+    "provider": "openai",
+    "model": "gpt-6.2-astra",
+    "provider_status": "completed",
+    "accepted": true,
+    "errors": [],
+    "actual_microusd": 876456,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 122400,
+    "usage": {
+      "input_tokens": 84752,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 3050,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 3050
+        }
+      },
+      "output_tokens": 3836,
+      "output_tokens_details": {
+        "reasoning_tokens": 1460
+      },
+      "total_tokens": 88588
+    },
+    "file_search_call_count": 18,
+    "raw_sha256": "sha256:fd31be5bd502c3c65d78f1993aa4fcdef74a3307e9ed82a1bd3006a526106b6e",
+    "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"VS_02_ASTRA_CORPUS_REDTEAM_CHALLENGE\",\n  \"verdict\": \"repair\",\n  \"corpus_citations_verified\": [\n    {\n      \"file_basename\": \"pfp_classica"
+  },
+  "nv_nemotron120b_16k": {
+    "run_name": "w4_nv_nemotron120b_16k",
+    "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2",
+    "provider": "nvidia",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "provider_status": "stop",
+    "accepted": false,
+    "errors": [
+      "rank_20_owe350 mismatch"
+    ],
+    "actual_microusd": null,
+    "cost_source": "PROVIDER_UNREPORTED",
+    "elapsed_ms": 169520,
+    "usage": {
+      "completion_tokens": 15875,
+      "prompt_tokens": 4010,
+      "total_tokens": 19885,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 13209,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      }
+    },
+    "file_search_call_count": 0,
+    "raw_sha256": "sha256:1b74437b487ab34031e720a4f18cc9c2efd29c1ec62a1fecfaa66cf2f356be1c",
+    "raw_preview": "{\"derived_under_policy\": \"SPK-001\", \"authority_effect\": \"None\", \"task_id\": \"FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2\", \"derivation_witness\": [\"Fin4 orbit: p=[1,0,3,2], anchor=0; p^0(0)=0, p^1(0)=1, p^2(0)=0, so step_"
+  },
+  "lean_sol62_verified": {
+    "run_name": "w4_lean_sol62_verified",
+    "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "provider_status": "incomplete",
+    "accepted": false,
+    "errors": [
+      "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Unterminated string starting at: line 16 column 16 (char 886)"
+    ],
+    "actual_microusd": 67680,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 113270,
+    "usage": {
+      "input_tokens": 3120,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 3091,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 3091
+        }
+      },
+      "output_tokens": 6144,
+      "output_tokens_details": {
+        "reasoning_tokens": 4865
+      },
+      "total_tokens": 9264
+    },
+    "file_search_call_count": 0,
+    "raw_sha256": "sha256:a97c72d44aec657c7db5572222215b800549cf121c2119156d920a5aa9444a15",
+    "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"prompt_family_id\": \"pf_cc_g2_immunized_operad_scratchpad\",\n  \"generation_id\": 2,\n  \"status\": \"OBSTRUCTED\",\n  \"operators_used\": [\n    \"OP_SUPPORT_HOM"
+  }
+}
+
+
