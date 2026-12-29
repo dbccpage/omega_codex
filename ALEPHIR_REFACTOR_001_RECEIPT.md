@@ -6,7 +6,8 @@ AuthorityEffect: None.
 |---|---|
 | Review | `ALEPHIR_ADVERSARIAL_REVIEW_001.md`, TARGET 001 (merge `99b4836b`) |
 | Start commit | `32b971a21141dc007e1ae0f94a7b7a2bfeffc4b8` (`origin/main`, re-fetched before commit: unchanged) |
-| Implementation commit | `1da4a40e96669287278c506ea7c2341222d59942` (this receipt is the next commit) |
+| Implementation commit | `1da4a40e96669287278c506ea7c2341222d59942` |
+| Review-repair commit | `b22a7c4425790759683d61849136b9ae69707352` (final implementation; this receipt update is the next commit) |
 | Branch | `claude/alephir-refactor-01-verification` |
 | Toolchain | Lean 4.35.0 (`eb6cafb7`), Lake 5.0.0-src+eb6cafb, rustc/cargo 1.100.1, Python 3.13.18, Linux x86_64 |
 
@@ -39,7 +40,7 @@ No schema version change. New row/verdict fields are additive. Demand-check `par
 - **Repair:** transitive census from Lean's `#print axioms` (already transitive; existing infrastructure) checked against `{propext, Quot.sound, Classical.choice}`; anything else → status `rejected-unauthorized-axiom`, never a verdict. `-DwarningAsError=true` (with `-Dlinter.unusedVariables=false`, a binder-name style lint) on Trial and Checked compiles. A census line repeated with a different list raises.
 - **Final behaviour:** unauthorized proofs are `class=unresolved`, `evidence=UNRESOLVED`, `edge_promoted=False`, with `kernel_checked=True, policy_checked=False`. Lean 4.35 compiles `decide +native` to an auxiliary axiom `<thm>._native.decide.ax_*`, rejected by the same allowlist. Direct `sorryAx` now fails at trial (warning → error).
 - **Evidence:** `python3 -m unittest tests.test_verify_axiom_policy_phase01` → 10 tests OK.
-- **Remaining limitation:** a malformed census raises `RuntimeError` (no rows) rather than returning labelled refusal rows.
+- **Remaining limitation:** a malformed census raises `RuntimeError` (no rows) rather than returning labelled refusal rows. See F01 below for the census authority.
 
 ### D3 — verify_elaborated universe specialization and PEmpty vacuity
 
@@ -48,7 +49,7 @@ No schema version change. New row/verdict fields are additive. Demand-check `par
 - **Repair:** `_universe_correspondence`: each head at its declaration arity, only `["u", i]` levels, distinct, same parameter set on both heads; identity, or a permutation whose parameters all occur in both telescopes (binder types then compared under it). Failure → `specialized-agreement` with `restriction="universe-specialized"`, not promoted. Applies to full-domain, declaration-Eq, rfl and conditional verdicts; separating witnesses stay instances. `PEmpty` is vacuous with any level arguments, and a vacuous binder in any role (premise or domain) gives `vacuous-no-promotion`. A vacuous statement is not called false.
 - **Final behaviour:** the cases above are refused; genuine polymorphic, renamed, telescope-fixed permutation and inhabited-domain equivalences promote.
 - **Evidence:** `python3 -m unittest tests.test_verify_universe_vacuity_phase01 tests.test_ir003_contract` → 25 tests OK. `test_ir003_contract` row 14 (`@A.U.{0} ↔ @B.V.{0}`) previously asserted full-domain; it was the defect and now asserts `universe-specialized`.
-- **Remaining limitation:** vacuity detection is by head (`False`, `Empty`, `PEmpty`); other empty types (`Fin 0`, `0 = 1` premises) are not detected. Conditional promotion still does not require general arguments (`0 = 0 → A.Pt 0 ∧ B.Q0 0` is promoted as conditional only).
+- **Remaining limitation:** vacuity detection is by head (`False`, `Empty`, `PEmpty`); other empty types (`Fin 0`, `0 = 1` premises) are not detected, and verdicts now say so (F03). Conditional promotion still does not require general arguments (`0 = 0 → A.Pt 0 ∧ B.Q0 0` is promoted as conditional only).
 
 ### D4 — DemandCheck delimiter collision, silent malformed input, disconnected proof
 
@@ -58,13 +59,64 @@ No schema version change. New row/verdict fields are additive. Demand-check `par
 - **Mathematical obligations established (Lean, axioms ⊆ {propext, Quot.sound, Classical.choice}):** `checkOneDemand_none_iff`, `checkOneDemand_some_sound`, `checkDemands_none_iff` (↔ `PreservesAll`), `stableUnder_iff_checkOneDemand`, `checkTransitions_none_iff` (↔ `StableAll`), `decide_accepted_iff` (accepted ↔ `PreservesAll ∧ StableAll`), `canon_eq_iff` (renumbering keeps exactly the signature distinctions).
 - **Final behaviour:** all refusal cases exit 11 with the documented code; deterministic exhaustive comparison against an independent set-partition oracle (n ≤ 3, delimiter-laden labels, all maps; plus two-transition cases) agrees on outcome and partition.
 - **Evidence:** `lake build AlephIR aleph-demand-check` OK; `python3 -m unittest tests.test_demand_check_phase01 tests.test_aleph_ir_v0` → 14 tests OK.
-- **Remaining limitation:** `refinePartition` (reported partition) is not itself proved coarsest; only acceptance is proved. `jsonKey` numbers use `JsonNumber.toString` (e.g. `1` vs `1.0` distinct).
+- **Remaining limitation:** `refinePartition` is not proved coarsest (see F05). `jsonKey` numbers use `JsonNumber.toString` (e.g. `1` vs `1.0` distinct).
 
 ## Promotion boundary (01E)
 
 Searched `edge_promoted`, `full-domain-logical-equivalence`, `CHECKED`, `proved`, `accepted`, `regenerated` across `omega_engine/alephir` and `src/alephir`. Promotion is set only in `verify_elaborated` verdicts consumed by `verify_replay` rows, and a verdict exists only for policy-checked attempts. `reconstruction.py` marks `CHECKED` only on an audit receipt; cached receipts are keyed by `VERIFIER_SHA256`, which binds the checker source (test `TestReceiptBinding`), so receipts from the old checker are not reused. `conditions.py` transport requires zero axioms and monomorphic targets (stricter; unchanged). `verify_statement_shape` is a recorded prefilter only. No bypass found. Result kinds map onto existing fields: kernel checked = `kernel_checked`/`statement_evidence`; policy checked = `policy_checked`; restricted = `specialized-agreement` + `restriction`; dependent reconstruction = `reconstruction_mode`; independently reconstructed = never issued; refused = `unresolved`/`rejected-*`/exit 11.
 
-## Verification commands and outcomes
+## Review repairs (PR #1827 review, 2026-12-29)
+
+Each finding: what was checked, disposition, evidence. "PR head" means `552b5134`; the repro scripts ran the same input against both trees.
+
+### F01 — axiom census authority (HIGH)
+
+- **Checked:** which text the census was read from, whether a candidate can influence it, whether ambiguous output can promote, and whether the census is bound to the checked declaration.
+- **Finding (real promotion at PR head):** `#print axioms` ran inside `namespace AlephIRCheck`, where Lean prints names relative to the namespace. An imported `axiom AlephIRCheck.propext : True` was displayed as `propext` and passed the policy. Repro (custom axiom used by the proof): PR head `proved-logical-iff, edge_promoted=True, axioms=['propext']`; repair `unresolved, rejected-unauthorized-axiom, axioms=['AlephIRCheck.propext']`. The same display effect made `decide +native` axioms print as `check6._native…`.
+- **Other surfaces:** the textual census was matched anywhere in the log, so tactic output (`trace`, `run_tac logInfo`) could print census-shaped text. A fragment could also carry further commands without `#` or `;` (`@[command_elab …] def`, `macro_rules`, `elab_rules`), including ones that replace `#print axioms`, or `set_option debug.skipKernelTC true in`.
+- **Repair:** (1) `Checked.lean` is compiled with `--json`; the census of `checkN` is the one information message on its own `#print axioms` line, which names `AlephIRCheck.checkN`. Census-shaped text on any other line, a missing or extra message, wrong severity or wrong name raises (nothing recorded). (2) The census commands run after `end AlephIRCheck`, name the theorem in full, under `set_option pp.fullNames true`. (3) A structured census, new `fm/lean/AlephIR/AxiomCensus.lean` (`lean --run`, `importModules`, `Lean.collectAxioms` over `Checked.olean`), must agree with the text as a set, else `RuntimeError`. Recorded axioms are the structured full names. (4) Fragments containing command-level or metaprogramming words (`_FRAGMENT_COMMAND_TOKENS`: `@[`, `set_option`, `macro`, `elab`, `run_tac`, `theorem`, `end`, …) are refused as malformed (`ValueError`), in addition to `#`, `;` and the existing forbidden tokens.
+- **Trust assumptions (not independently authenticated):** the pinned Lean toolchain (kernel, elaborator, `collectAxioms`); the configured `imports`/`preamble`, which are operator configuration, not candidate input; and the axiom summaries stored in imported `.olean` files, which `collectAxioms` and `#print axioms` both read. A forged `.olean` is out of scope. The census is now taken from the environment, but it is still produced by the same Lean process family, not by an independent checker.
+- **Deferred to Phase 02:** emitting the census from ExportIR with the rest of the declaration record, so a single export carries it. ExportIR is unchanged here.
+- **Evidence:** `tests.test_verify_axiom_policy_phase01`, 17 tests OK (new: line binding, swapped lines, census-shaped candidate output, wrong severity, non-JSON log, 7 refused fragments, shadowed `AlephIRCheck.propext`, structured-census disagreement → `RuntimeError`, `axiom_census_method` recorded).
+
+### F02 — universe permutation transport (HIGH)
+
+- **Checked:** every reader of verify rows and `checked_edge`. Rows reach `index_evidence.add_checked_edge` (relation, contract, scope, substitution, …). The one production reader that projects checked edges onward is `pg_dag_bridge.export_staging_bundle`, which emitted `src_name -> dst_name` with `morphism_kind = relation` and nothing else. `query_checked_edges`/`get_checked_edge` have no production caller; `conditions.py` transport admits only monomorphic, zero-axiom targets.
+- **Finding (real at PR head):** the row substitution held the level arguments but not the correspondence, and the bridge projected `A.W.{u,v} ↔ B.Wswap.{v,u}` as the plain morphism `A.W -proved-logical-iff-> B.Wswap`, which a reader takes as positional. Repro: PR head `morphisms: [('A.W','proved-logical-iff','B.Wswap')]`; repair `morphisms: [], refused: 1`.
+- **Repair:** `universe_correspondence` (with `positions[p] = q`, replacing the ambiguous `left_to_right` map added earlier in this PR) is in the row and in its `substitution`, so it is stored with the edge and is part of its evidence key. `pg_dag_bridge.positional_refusal` refuses any edge whose correspondence is not identity, or whose two heads carry different level arguments; those go to `refused_morphisms` with a reason. No new transport machinery.
+- **Evidence:** new `tests.test_universe_permutation_transport_phase01`, 5 tests OK, end to end (live `verify_pairs` → index → staging bundle). The positional statement `A.W.{u,v} α β ↔ B.Wswap.{u,v} α β` does not elaborate (`failed`, unresolved). The permutation edge is stored with its permutation and refused by the bridge; the identity control edge is projected.
+
+### F03 — vacuity authority (MEDIUM)
+
+- **Disposition:** every verdict and row carries `nonvacuity`: `detected-vacuous` (head `False`/`Empty`/`PEmpty`), `established-nonvacuous` (every binder type is a sort or a bare constant from a closed inhabited list: `Nat`, `Int`, `Bool`, `Unit`, `PUnit`, `True`, `String`; no binders counts), otherwise `nonvacuity-not-established`. No inhabitation procedure. Classes and promotion are unchanged, so valid empty-domain and conditional theorems are kept.
+- **Evidence:** `tests.test_verify_universe_vacuity_phase01`, 4 tests OK (new `NONVAC_CASES`). `∀ x : Fin 0, A.F x ↔ B.F x` → `proved-logical-iff`, not established. `∀ h : Fin 0, …` and `∀ h : 0 = 1, …` → `conditional`, unconditional False, not established. `∀ x : Nat, …` and binder-free `A.P ↔ B.Pt` → established. `PEmpty` → detected.
+
+### F04 — reconstruction metadata (MEDIUM)
+
+- **Checked in Lean 4.35:** `Expr.eqv` (`==`) distinguishes `letE` `nonDep`, `mdata` maps, and `proj` structure and index; it ignores binder names and binder annotations. So the discarded `nonDep` field in `sameBinderInfo` was already compared by `genType == expected`: no soundness gap.
+- **Repair:** `sameBinderInfo` now compares `nonDep` itself. The docstring gives the field table: exact (`==`); exact here (`binderInfo`, `nonDep`); up to renaming (universe parameters positionally, binder names alpha); deliberately excluded (binder names, `letE` names; proof terms are not compared at all). The contract is statement correspondence, not exact expression reconstruction; Phase 10 needs binder names and proof bodies.
+- **Evidence:** `tests.test_reconstruct_audit_phase01`, 4 tests OK. New cases: `let`-statement regenerated with renaming (accepted), and a target with `nonDep = false` built directly as an `Expr` (Lean 4.35 elaborates a surface `let` in a statement with `nonDep = true`) against a generated `let` statement → refused, "differs from indexed target". This case pins existing behaviour; it would also pass at PR head.
+
+### F05 — partition minimality (MEDIUM)
+
+- **Repair:** new `checkPartition` built from the proved scans, and `checkPartition_iff`: `checkPartition … = true ↔ RefinesReport ∧ StableAll` over the partition's class labels (axioms: propext, Quot.sound). Every reported partition (`partition`, `refined_partition`) passes it before output, else `internal-error`. Output `partition_contract = {refines_report: true, stable_under_transitions: true, checked_by: "checkPartition (checkPartition_iff)", coarsest: "not-proved"}`. Docstrings no longer call `refinePartition` the coarsest refinement.
+- **Three authorities:** proved acceptance (`decide_accepted_iff`); checked partition (`checkPartition_iff`); minimality, tested against the oracle (exhaustive n ≤ 3) but not proved.
+- **Deferred:** a proof that `refinePartition` is the coarsest stable refinement. It is not small enough for this phase.
+- **Evidence:** `tests.test_demand_check_phase01`, 9 tests OK (the exhaustive oracle test now also checks `partition_contract` on every case).
+
+### Re-verification (review repairs)
+
+| Command | Outcome |
+|---|---|
+| `lake build AlephIR aleph-demand-check` (`fm/lean`) | PASS; all `#print axioms` in DemandCheck ⊆ {propext, Quot.sound, Classical.choice} |
+| `lean --run fm/lean/AlephIR/AxiomCensus.lean …` | runs (used by every live verify test) |
+| `python3 -m unittest tests.test_verify_obstruction_refine tests.test_ir003_contract tests.test_ir003_index` | PASS, 83 |
+| `python3 -m unittest tests.test_reconstruct_audit_phase01 tests.test_verify_axiom_policy_phase01 tests.test_verify_universe_vacuity_phase01 tests.test_demand_check_phase01 tests.test_universe_permutation_transport_phase01 tests.test_aleph_ir_v0` | PASS, 45 |
+| `python3 -m unittest discover -s tests -t .` | 673 run: 4 FAIL + 5 ERROR, exactly the same 9 already failing on `main` (list below); nothing new; 18 skipped |
+| `ruff check --select F` on the five changed verifier modules | 36 findings before and after (unused boilerplate imports already there); new and changed tests clean |
+| Rust | no Rust file changed; not re-run |
+
+## Verification commands and outcomes (initial implementation)
 
 All from `omega_engine/alephir` with Lean 4.35.0 on `PATH` unless noted.
 
@@ -81,7 +133,18 @@ Pre-existing failures: `test_all_fixtures_compile`, `test_astra_documents_and_ba
 
 ## Phase 02 handoff
 
-- ExportIR should emit the per-declaration transitive axiom census so `verify_replay` need not parse `#print axioms` text (removes the census-spoofing surface handled here by conflict refusal).
+- ExportIR should emit the per-declaration transitive axiom census in the same record, so one export carries it. Today `verify_replay` uses the line-bound full-name `#print axioms` text, cross-checked against `AxiomCensus.lean` (F01).
 - Fix the `ExportIR.lean not found` path in `test_evaluate_adversarial`/`test_schemas_e2e` so their 11 IR checks run.
-- Consumers of `elaborated_contract` should read `restriction` and `universe_correspondence`; reconstruction consumers should read `reconstruction_mode` and must not treat `CHECKED` as independent.
-- Open: vacuity beyond head matching; generality of conditional promotions; proof that `refinePartition` is the coarsest stable refinement.
+- Consumers of `elaborated_contract` and `checked_edge` must read `restriction`, `universe_correspondence` and `nonvacuity`; a consumer that cannot apply a non-identity correspondence must refuse it, as `pg_dag_bridge` now does. Reconstruction consumers should read `reconstruction_mode` and must not treat `CHECKED` as independent.
+
+## Remaining trust assumptions
+
+- Pinned Lean 4.35.0 toolchain (kernel, elaborator, `collectAxioms`), configured imports and preamble, and their `.olean` axiom summaries (F01).
+- Vacuity: only detected or established as above. `nonvacuity-not-established` is the honest default (F03).
+- Reconstruction: statement correspondence only; never independent (F04, D1).
+
+## Deferred obligations
+
+- Proof that `refinePartition` is the coarsest stable refinement (F05).
+- Structured census inside ExportIR (F01, Phase 02).
+- Vacuity beyond head matching; generality of conditional promotions (F03, D3).
