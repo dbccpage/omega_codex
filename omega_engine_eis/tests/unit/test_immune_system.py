@@ -190,19 +190,19 @@ class TestEpistemicImmuneSystem(unittest.TestCase):
 
     def test_immune_guarded_substitute_tolerated_and_suppressed(self) -> None:
         """Planar substitution guarded by the independent two-signal gate through the port."""
-        from omega_engine_operads.application.immune_guards import (
+        from omega_engine.moscow.operads.application.immune_guards import (
             immune_guarded_substitute,
         )
-        from omega_engine_operads.application.ports.immune_screen_port import (
+        from omega_engine.moscow.operads.application.ports.immune_screen_port import (
             DetectorIdentity,
             DetectorMatch,
             HostDangerObservation,
         )
-        from omega_engine_operads.domain.planar_substitution import (
+        from omega_engine.moscow.operads.domain.planar_substitution import (
             OperadOperation,
             SubstitutionError,
         )
-        from omega_engine_operads.infrastructure.immune import OeeisImmuneAdapter
+        from omega_engine.moscow.operads.infrastructure.immune import OeeisImmuneAdapter
 
         immune = OeeisImmuneAdapter()
         detector = DetectorIdentity("prompt-scanner", frozenset(), False)
@@ -239,20 +239,20 @@ class TestEpistemicImmuneSystem(unittest.TestCase):
 
     def test_workflow_immune_guard_policy(self) -> None:
         """Workflow report gated by DangerSignalPolicy through the port."""
-        from omega_engine_operads.application.immune_guards import (
+        from omega_engine.moscow.operads.application.immune_guards import (
             validate_workflow_immune_guard,
         )
-        from omega_engine_operads.application.ports.immune_screen_port import (
+        from omega_engine.moscow.operads.application.ports.immune_screen_port import (
             DetectorIdentity,
             DetectorMatch,
             HostDangerObservation,
         )
-        from omega_engine_operads.domain.planar_substitution import OperadOperation
-        from omega_engine_operads.domain.workflow_graph import (
+        from omega_engine.moscow.operads.domain.planar_substitution import OperadOperation
+        from omega_engine.moscow.operads.domain.workflow_graph import (
             DangerSignalPolicy,
             WorkflowReport,
         )
-        from omega_engine_operads.infrastructure.immune import OeeisImmuneAdapter
+        from omega_engine.moscow.operads.infrastructure.immune import OeeisImmuneAdapter
 
         immune = OeeisImmuneAdapter()
         detector = DetectorIdentity("prompt-scanner", frozenset(), False)
@@ -290,17 +290,17 @@ class TestEpistemicImmuneSystem(unittest.TestCase):
         """Planar substitution gated by the exact allosteric gate through the immune port."""
         from fractions import Fraction
 
-        from omega_engine_operads.application.immune_guards import (
+        from omega_engine.moscow.operads.application.immune_guards import (
             allosteric_consensus_substitute,
         )
-        from omega_engine_operads.application.ports.immune_screen_port import (
+        from omega_engine.moscow.operads.application.ports.immune_screen_port import (
             SensorReading,
         )
-        from omega_engine_operads.domain.planar_substitution import (
+        from omega_engine.moscow.operads.domain.planar_substitution import (
             OperadOperation,
             SubstitutionError,
         )
-        from omega_engine_operads.infrastructure.immune import OeeisImmuneAdapter
+        from omega_engine.moscow.operads.infrastructure.immune import OeeisImmuneAdapter
 
         immune = OeeisImmuneAdapter()
         theta = OperadOperation(name="theta_op", source_colours=("Code",), target_colour="Audit")
@@ -331,14 +331,14 @@ class TestEpistemicImmuneSystem(unittest.TestCase):
 
     def test_admit_skill_with_thymus_gate(self) -> None:
         """Assert candidate skills are screened against self-panel fixtures."""
-        from omega_engine_operads.application.immune_guards import (
+        from omega_engine.moscow.operads.application.immune_guards import (
             admit_skill_with_thymus,
         )
-        from omega_engine_operads.domain.capability_catalog_v1 import (
+        from omega_engine.moscow.operads.domain.capability_catalog_v1 import (
             CapabilityCatalogRefusal,
             SkillCapabilityV1,
         )
-        from omega_engine_operads.infrastructure.immune import OeeisImmuneAdapter
+        from omega_engine.moscow.operads.infrastructure.immune import OeeisImmuneAdapter
 
         thymus = OeeisImmuneAdapter(self_panel=["theorem coboundary_nilpotent : d1 * d0 = 0"])
 
@@ -391,8 +391,8 @@ class TestEpistemicImmuneSystem(unittest.TestCase):
         from fractions import Fraction
         from hashlib import sha256
 
-        from omega_engine_operads.domain.operad import OperadTregSupervisor
-        from omega_engine_operads.domain.operad.treg import CheckedFalsePositive
+        from omega_engine.moscow.operads.domain.operad import OperadTregSupervisor
+        from omega_engine.moscow.operads.domain.operad.treg import CheckedFalsePositive
 
         def checked(subject):
             return CheckedFalsePositive('anti-op', sha256(subject.encode()).hexdigest(),
@@ -492,14 +492,14 @@ class TestEpistemicImmuneSystem(unittest.TestCase):
         Mutation: dropping re.escape admits the '*' trigger (as a regex it does not
         match the fixture) and refuses 'c++' as a regex syntax error.
         """
-        from omega_engine_operads.application.immune_guards import (
+        from omega_engine.moscow.operads.application.immune_guards import (
             admit_skill_with_thymus,
         )
-        from omega_engine_operads.domain.capability_catalog_v1 import (
+        from omega_engine.moscow.operads.domain.capability_catalog_v1 import (
             CapabilityCatalogRefusal,
             SkillCapabilityV1,
         )
-        from omega_engine_operads.infrastructure.immune import OeeisImmuneAdapter
+        from omega_engine.moscow.operads.infrastructure.immune import OeeisImmuneAdapter
 
         thymus = OeeisImmuneAdapter(self_panel=["theorem coboundary_nilpotent : d1 * d0 = 0"])
 
@@ -538,7 +538,7 @@ class TestEpistemicImmuneSystem(unittest.TestCase):
         """Unconfirmed suppression never contributes a false positive."""
         from fractions import Fraction
 
-        from omega_engine_operads.domain.operad import OperadTregSupervisor
+        from omega_engine.moscow.operads.domain.operad import OperadTregSupervisor
 
         supervisor = OperadTregSupervisor(tau_threshold=Fraction(2, 5))
         self.assertIsNone(supervisor.record_operation_step("op", suppressed=True, danger_confirmed=False))

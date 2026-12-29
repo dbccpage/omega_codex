@@ -2,6 +2,8 @@
 # Generated counting
 
 This file defines the generated tally `Tally` and addition on it, with no use of `Nat`.
+Associativity, cancellation, and multiplication laws live in
+`Aleph.«0.1.5.1.0.GeneratedTallyLaws»` (same namespace `Aleph.GeneratedCounting`).
 
 AuthorityEffect: None.
 

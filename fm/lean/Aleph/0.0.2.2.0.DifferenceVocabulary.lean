@@ -7,6 +7,8 @@ AuthorityEffect: None.
 
 # Comparisons with a supplied zero predicate
 
+AuthorityEffect: None.
+
 A comparison takes two ordered inputs and returns a value. The supplied
 predicate says which values count as zero.
 Each law names its additional terms.
@@ -67,13 +69,24 @@ theorem somethingness_with_unequal_input {D : Difference X R} {Z : ZeroRelation 
   obtain ⟨y, allowed, different⟩ := someDifference
   exact ⟨y, allowed, different, noSameness_ne diagonal different⟩
 
-/-- Symmetry reverses the first comparison to x. Transitivity joins it to the second. -/
+/-- Pairwise sameness from universal sameness with `x` (does not require
+`∃ y, against y`). -/
+theorem nothingness_pairwise_of_all {D : Difference X R} {Z : ZeroRelation R}
+    {against : X → Prop} {x : X}
+    (all : ∀ y, against y → Sameness D Z x y)
+    (symm : ∀ {p q}, Sameness D Z p q → Sameness D Z q p)
+    (trans : ∀ {p q r}, Sameness D Z p q → Sameness D Z q r → Sameness D Z p r)
+    {y z : X} (hy : against y) (hz : against z) : Sameness D Z y z :=
+  trans (symm (all y hy)) (all z hz)
+
+/-- Symmetry reverses the first comparison to `x`. Transitivity joins it to the second.
+(Note: `collapse.1` is unused; see `nothingness_pairwise_of_all`.) -/
 theorem nothingness_pairwise_of_symm_trans {D : Difference X R} {Z : ZeroRelation R}
     {against : X → Prop} {x : X} (collapse : Nothingness D Z against x)
     (symm : ∀ {p q}, Sameness D Z p q → Sameness D Z q p)
     (trans : ∀ {p q r}, Sameness D Z p q → Sameness D Z q r → Sameness D Z p r)
     {y z : X} (hy : against y) (hz : against z) : Sameness D Z y z :=
-  trans (symm (collapse.2 y hy)) (collapse.2 z hz)
+  nothingness_pairwise_of_all collapse.2 symm trans hy hz
 
 /-- The converse uses a nonempty range and stability of each zero verdict.
 Stability means that refuting a refutation of this verdict suffices to prove it. -/
@@ -87,6 +100,14 @@ theorem nothingness_iff_no_somethingness_of_stable {D : Difference X R} {Z : Zer
     refine ⟨offered, ?_⟩
     intro y allowed
     exact stable y allowed (not_somethingness_iff.mp none y allowed)
+
+#print axioms noSameness_ne
+#print axioms nothingness_excludes_somethingness
+#print axioms not_somethingness_iff
+#print axioms somethingness_with_unequal_input
+#print axioms nothingness_pairwise_of_all
+#print axioms nothingness_pairwise_of_symm_trans
+#print axioms nothingness_iff_no_somethingness_of_stable
 
 end OmegaCodex.Cosmos.PrimitiveVocabulary
 

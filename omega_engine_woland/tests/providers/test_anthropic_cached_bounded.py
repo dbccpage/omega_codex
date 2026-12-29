@@ -4,7 +4,7 @@ from datetime import datetime,timezone
 import json
 import pytest
 from omega_engine_operations.domain.rop.result import Ok,Err
-from omega_engine_operads.contracts.workflow_comparison_v4 import batch_response_format
+from omega_engine.moscow.operads.contracts.workflow_comparison_v4 import batch_response_format
 from omega_engine_woland.domain.providers.types import CandidateRequest,DecodingParamsV1,Provider,ProviderError
 from omega_engine_woland.domain.providers.allowlist import ModelAllowlist
 from omega_engine_woland.domain.providers.budget import BudgetController,GatewayPolicy

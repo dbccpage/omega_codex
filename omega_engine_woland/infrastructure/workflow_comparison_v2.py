@@ -4,12 +4,12 @@ from __future__ import annotations
 from dataclasses import asdict
 from pathlib import Path
 
-from omega_engine_operads.contracts.claim_hygiene_v1 import validate_value
-from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
-from omega_engine_operads.contracts.workflow_comparison_v2 import HygieneFixtureBankV2, WorkflowComparisonRequestV2
-from omega_engine_operads.contracts.workflow_comparison_v3 import WorkflowComparisonRequestV3
-from omega_engine_operads.contracts.workflow_comparison_v4 import WorkflowComparisonRequestV4, batch_response_format
-from omega_engine_operads.domain.anti_skills.json_wire import loads_strict_json
+from omega_engine.moscow.operads.contracts.claim_hygiene_v1 import validate_value
+from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
+from omega_engine.moscow.operads.contracts.workflow_comparison_v2 import HygieneFixtureBankV2, WorkflowComparisonRequestV2
+from omega_engine.moscow.operads.contracts.workflow_comparison_v3 import WorkflowComparisonRequestV3
+from omega_engine.moscow.operads.contracts.workflow_comparison_v4 import WorkflowComparisonRequestV4, batch_response_format
+from omega_engine.moscow.operads.domain.anti_skills.json_wire import loads_strict_json
 from omega_engine_woland.domain.providers.types import Provider, DecodingParamsV1
 from .claim_hygiene_runtime import ClaimHygieneRuntime
 from .providers.generation_reconciler import GenerationReconciler
@@ -34,8 +34,8 @@ DRIVERS = (
     "omega_engine_woland/use_cases/providers/completion.py",
     "omega_engine_woland/domain/providers/budget.py",
     "omega_engine_woland/domain/providers/allowlist.py",
-    "omega_engine_operads/contracts/workflow_comparison_v1.py",
-    "omega_engine_operads/contracts/workflow_comparison_v2.py",
+    "omega_engine/moscow/operads/contracts/workflow_comparison_v1.py",
+    "omega_engine/moscow/operads/contracts/workflow_comparison_v2.py",
 )
 
 
@@ -67,12 +67,12 @@ def comparison_settings(request):
         provider, limit, drivers = comparison_settings(WorkflowComparisonRequestV3(
             run_id=request.run_id, prior_report=request.prior_report, prior_receipt_digest=request.prior_receipt_digest))
         return provider, limit, drivers + (
-            "omega_engine_operads/contracts/workflow_comparison_v4.py",
+            "omega_engine/moscow/operads/contracts/workflow_comparison_v4.py",
             "omega_engine_woland/infrastructure/providers/anthropic_structured_bounded.py")
     if isinstance(request, WorkflowComparisonRequestV3):
         from .providers.anthropic_bounded import PILOT_OUTPUT_TOKENS
         return Provider.ANTHROPIC, PILOT_OUTPUT_TOKENS, DRIVERS + (
-            "omega_engine_operads/contracts/workflow_comparison_v3.py",
+            "omega_engine/moscow/operads/contracts/workflow_comparison_v3.py",
             "omega_engine_woland/infrastructure/providers/anthropic_bounded.py",
             "omega_engine_woland/infrastructure/providers/anthropic_messages.py",
             "omega_engine_woland/infrastructure/providers/credential_source.py",

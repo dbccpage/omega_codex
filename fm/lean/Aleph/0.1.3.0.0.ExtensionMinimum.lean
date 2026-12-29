@@ -3,12 +3,17 @@ AuthorityEffect: None.
 
 # Attained cost of a structural extension
 
+AuthorityEffect: None.
+
 A task specifies what an operation can produce, the obligations its result
 preserves, and the demand it discharges. Prices and their order are additional
 data. A certificate carries one actual operation and result and compares its
 price with every feasible competitor. Infeasibility and an unattained infimum
-each require their own evidence. A task can be posed before any of these
-facts is known.
+each require their own evidence (`infeasible_not_attained`,
+`infimumOnly_not_attained`, `infimumOnly_satisfiable`). A task can be posed
+before any of these facts is known.
+
+Terms: the supplied `Task`, `CostOrder`, and `price` function.
 -/
 
 set_option autoImplicit false

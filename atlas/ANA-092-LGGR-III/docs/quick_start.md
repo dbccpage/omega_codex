@@ -1,73 +1,35 @@
-# Quick start — LGGR III
+# LGGR III checks
 
-**Version:** 1.5.3\
-**Date:** 2026-10-15
-
-## Prerequisites
-
-- Python 3.11 or newer
-- Lean 4.35.0 through Elan/Lake, as pinned by `lean4/lean-toolchain`
-- a TeX/Pandoc toolchain only when rebuilding the PDF
-
-## Python
-
-From the package root:
-
-    uv sync --frozen --extra dev
-    uv run --frozen --extra dev python -m pytest -n 8 code/tests \
-      --cov=epk_gtla_overlay_core \
-      --cov=generate_figures \
-      --cov=run_notebook \
-      --cov-branch \
-      --cov-report=term-missing \
-      --cov-fail-under=95
-
-The suite includes unit checks, twelve paired break-detect-recover mutations,
-two-run figure hashing, notebook structure checks, and headless notebook
-execution. `verify_deposit.py` additionally enforces at least 95% branch-aware
-coverage for each production module separately.
-
-## Notebooks
-
-Run the public sequence (`00_start_here.ipynb` through `06_reviewer_verification.ipynb`):
-
-    uv run --frozen --extra dev python code/run_notebook.py
-
-This is the one documented public launcher. The notebooks support both novice and professional
-reading routes; interactive widgets are optional during headless execution.
+Run these commands from the paper directory. The repository root pins
+Lean 4.35.0. This checkout uses a standalone Lean file.
 
 ## Lean
 
-From the package root:
+    lean -DwarningAsError=true lean4/LGGRIII.lean
 
-    cd lean4
-    lake build
-    lake env lean check_axioms.lean
+The [claim map](lean_claim_map.md) lists the mathematical scope.
+To inspect the dependency reports for two central results, use a
+temporary output directory.
 
-On Windows, a checkout whose full path exceeds the toolchain's file-creation
-limit can be copied byte-for-byte to a short temporary directory for the build.
-That workaround changes no source and must be reported as environmental.
+```bash
+out=$(mktemp -d)
+lean -o "$out/LGGRIII.olean" lean4/LGGRIII.lean
+LEAN_PATH="$out" lean --stdin <<'LEAN'
+import LGGRIII
+#print axioms LGGR3.quotient_descent_iff
+#print axioms LGGR3.transport_exists_iff
+LEAN
+```
 
-## Figures and paper
+## Finite Python checks
 
-Generate both figures:
+Use Python 3.11 or later with pytest installed.
 
-    uv run --frozen --extra dev python code/generate_figures.py
+```bash
+PYTHONPATH=code python -m pytest -q code/tests/test_lean_claims.py code/tests/test_epk_gtla_overlay_core.py code/tests/test_invasive_injections.py
+PYTHONPATH=code python -c 'from byte_order_transport import scan_domain; print(scan_domain())'
+```
 
-Build the TeX and PDF when Pandoc and pdfLaTeX are available. The script uses
-the bundled shared preamble and runs pdfLaTeX until auxiliary state converges:
-
-    python scripts/build_paper_artifacts.py
-
-## Deposit verification
-
-After every intended file is final:
-
-    uv run --frozen --extra dev python scripts/regen_sha256sums.py
-    uv run --frozen --extra dev python verify_deposit.py --lean
-
-The verifier does not upload or mint a DOI. The archive builder creates the
-byte-reproducible dated archive
-`lggr_iii_epk_gtla_overlay_2026-10-15.zip` only after verification succeeds:
-
-    uv run --frozen --extra dev python scripts/build_deposit_zip.py
+The scan returns 256 direct passes, 65,536 passes after transport and
+a direct failure fraction of 255/256. These checks do not require a
+notebook, a publication archive or a TeX installation.

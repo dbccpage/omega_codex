@@ -24,6 +24,8 @@ firewall from the government contracts is adopted as this package's naming law.
 | `crosswalk_appendix_tree1.md` | Per-file disposition for all 4,066 Tree 1 files (bytes + full blob SHA at base) |
 | `crosswalk_appendix_trees23_code.md` | Per-file disposition for Trees 2–3 (198 files) and `code/rust/omega_engine/` (7 files) |
 | `DELETION_LEDGER.md` | Deletion ledger for Trees 1–3 + `code/rust/omega_engine/`: **0 entries this pass**; held sections with reasons and counts; custody scan recorded |
+| `code/` | Integrated `omega_moscow_operads` Rust crate (`Cargo.toml`, `src/{lib,parity,woland_swarm_operad}.rs`, `tests/{parity_vectors,woland_swarm_operad}.rs`) moved from `code/rust/omega_engine/moscow/operads/` (2026-12-28); `subcolours` re-exported from `rust/` (`ana054_operads`) |
+| `rust/` | Staged `ana054_operads` crate (`Cargo.toml`, `NOTICE.md`, `src/`, `tests/canon.rs`, `data/operad_canon.json`) |
 
 ## Status (v0.1.0)
 

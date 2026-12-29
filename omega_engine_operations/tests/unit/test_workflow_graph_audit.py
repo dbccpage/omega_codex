@@ -35,10 +35,10 @@ from pathlib import Path
 import pytest
 
 import omega_engine_operations.infrastructure.cicd.workflow_validator_registration  # noqa: F401
-from omega_engine_operads.domain.planar_substitution import (
+from omega_engine.moscow.operads.domain.planar_substitution import (
     OperadOperation,
 )
-from omega_engine_operads.domain.workflow_graph import validate_workflow
+from omega_engine.moscow.operads.domain.workflow_graph import validate_workflow
 from omega_engine_operations.domain.cicd import workflow_graph_audit as audit
 
 REPO_ROOT = Path(__file__).resolve().parents[3]

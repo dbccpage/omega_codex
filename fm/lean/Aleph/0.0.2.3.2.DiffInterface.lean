@@ -229,6 +229,12 @@ theorem closure_kills_demanded {S : Stage X R} {G : StageMaps S}
     ¬ ActiveObstruction C.apply x y :=
   fun ⟨_, hz, _⟩ => C.discharges x y hD (C.demand_offdiag x y hD) hz
 
+/-- Map saturation propagates discharge across the entire declared `StageMaps` orbit. -/
+theorem closure_discharges_orbit {S : Stage X R} {G : StageMaps S}
+    (C : ClosureStep S G) {g : X → X} (hg : g ∈ G.maps) {x y : X} (hD : C.D x y) :
+    ¬ ActiveObstruction C.apply (g x) (g y) :=
+  closure_kills_demanded C (g x) (g y) (C.map_saturated.2 g hg x y hD)
+
 /-- Closure creates no new active obstruction: activity after a step
 pulls back to activity before it.  Together with discharge, this is an
 ingredient of a decrease proof; finiteness and a removed active pair are
@@ -606,14 +612,41 @@ theorem tower_demand_characterized (n x y : Nat) :
 theorem tower_demand_bound (n : Nat) : (towerDemandList n).length = 2 :=
   rfl
 
-/-- The concrete driver: close if no active pair remains, else one
-same-carrier re-synchronization.  (This family never needs an
-extension — its result type has room at every horizon; the family that
-has no closed view in its declared grammar is below.) -/
+/-- The concrete driver: close if no active pair remains, else jump directly
+to the closed full horizon `(st.1, st.1 - 1)`. Note: `towerNext` does not
+invoke `towerClosure` step-by-step; it closes in at most one step
+(`tower_closes_in_one_step`). `towerClosure n` is connected at `(n + 2, n)` by
+`towerNext_step_sound`. -/
 def towerNext (st : Nat × Nat) :
     Option ((Nat × Nat) ⊕ ExtensionProposal Nat (Nat × Nat)) :=
   if activePairs st.1 st.2 = [] then none
   else some (.inl (st.1, st.1 - 1))
+
+theorem towerNext_step_sound (n : Nat) :
+    towerNext (n + 2, n) = some (.inl (n + 2, n + 1)) ∧
+      (towerClosure n).apply = mkStage (n + 2) (n + 1) := by
+  refine ⟨?_, rfl⟩
+  unfold towerNext
+  have hne : activePairs (n + 2) n ≠ [] := by
+    intro h
+    have hp := preclose_measure_pos n
+    simp [measureC, h] at hp
+  simp [hne]
+
+theorem tower_closes_in_one_step (s h : Nat) :
+    drive towerNext 2 (s, h) = .closed (s, h) ∨
+      drive towerNext 2 (s, h) = .closed (s, s - 1) := by
+  cases hap : activePairs s h with
+  | nil =>
+    left
+    simp [drive, towerNext, hap]
+  | cons a l =>
+    have hc : activePairs s (s - 1) = [] := by
+      have hm := closed_measure_zero s
+      unfold measureC at hm
+      exact List.eq_nil_of_length_eq_zero hm
+    right
+    simp [drive, towerNext, hap, hc]
 
 theorem towerNext_decrease (st st' : Nat × Nat)
     (h : towerNext st = some (.inl st')) :
@@ -758,9 +791,35 @@ def repetitionStage : Stage Nat (Unit × Unit) where
   guarded i j := i = 0 ∧ j = 1
   obs := kernelObs tokenOf
 
+/-- Guarded-vs-unguarded blindness separation: when `ZeroRel S.obs x y` holds
+on a distinct retained pair, enabling `guarded` turns it into an active
+obstruction while disabling `guarded` suppresses `ActiveObstruction` without
+making the observer less blind. (The five `cm_*` theorems below all use
+`guarded := False`, so their `¬ ActiveObstruction` conjunct follows directly
+from `no_guard_no_obstruction`; `cm_hash` and `cm_repetition` share the same
+constant `Unit` observer.) -/
+theorem observer_blind_despite_guard (S : Stage X R) (x y : X)
+    (hret : S.retained x y) (hzero : ZeroRel S.obs x y) :
+    ActiveObstruction { S with guarded := fun a b => a = x ∧ b = y } x y ∧
+      ¬ ActiveObstruction { S with guarded := fun _ _ => False } x y :=
+  ⟨⟨hret, hzero, rfl, rfl⟩, no_guard_no_obstruction _ (fun _ _ h => h) x y⟩
+
 theorem cm_repetition :
     tokenOf 0 = tokenOf 1 ∧ ((0 : Nat) ≠ 1) ∧ ActiveObstruction repetitionStage 0 1 :=
   ⟨rfl, by decide, ⟨by decide, by decide⟩, rfl, rfl, rfl⟩
+
+#print axioms zeroRel_equivalence
+#print axioms obsQuotient_eq_of_zero
+#print axioms bare_reflection_certifies_active_obstruction
+#print axioms bare_reflection_embeds_old_obstructions
+#print axioms closure_discharges_orbit
+#print axioms tower_step_composes
+#print axioms tower_successor_step
+#print axioms towerNext_step_sound
+#print axioms tower_closes_in_one_step
+#print axioms tower_fuel_terminates
+#print axioms bool_grammar_obstruction
+#print axioms observer_blind_despite_guard
 
 end DiffInterface
 

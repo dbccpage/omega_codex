@@ -9765,11 +9765,89 @@ structure Cochain (n : Nat) where
 def zeroCochain (n : Nat) : Cochain n :=
   { value := fun _ => 0 }
 
-/-- Legacy wire key: may collide if vertex IDs contain `->`.
-Use a typed pair for semantic identity, or require an explicit injectivity receipt. -/
+private def escEdgeChars : List Char → List Char
+  | [] => []
+  | '\\' :: cs => '\\' :: '\\' :: escEdgeChars cs
+  | '|' :: cs => '\\' :: '|' :: escEdgeChars cs
+  | c :: cs => c :: escEdgeChars cs
+
+private def unescEdgeLeft : List Char → Option (List Char × List Char)
+  | [] => none
+  | '\\' :: '\\' :: cs =>
+    match unescEdgeLeft cs with
+    | some (l, r) => some ('\\' :: l, r)
+    | none => none
+  | '\\' :: '|' :: cs =>
+    match unescEdgeLeft cs with
+    | some (l, r) => some ('|' :: l, r)
+    | none => none
+  | '|' :: cs => some ([], cs)
+  | c :: cs =>
+    match unescEdgeLeft cs with
+    | some (l, r) => some (c :: l, r)
+    | none => none
+
+private def unescEdgeSingle : List Char → Option (List Char)
+  | [] => some []
+  | '\\' :: '\\' :: cs => (unescEdgeSingle cs).map ('\\' :: ·)
+  | '\\' :: '|' :: cs => (unescEdgeSingle cs).map ('|' :: ·)
+  | '\\' :: _ => none
+  | '|' :: _ => none
+  | c :: cs => (unescEdgeSingle cs).map (c :: ·)
+
+private theorem unescEdgeLeft_escEdgeChars (a r : List Char) :
+    unescEdgeLeft (escEdgeChars a ++ '|' :: r) = some (a, r) := by
+  induction a with
+  | nil => simp [escEdgeChars, unescEdgeLeft]
+  | cons c cs ih =>
+    by_cases hbs : c = '\\'
+    · subst hbs
+      simp [escEdgeChars, unescEdgeLeft, ih]
+    · by_cases hbar : c = '|'
+      · subst hbar
+        simp [escEdgeChars, unescEdgeLeft, ih]
+      · simp [escEdgeChars, unescEdgeLeft, hbs, ih]
+
+private theorem unescEdgeSingle_escEdgeChars (b : List Char) :
+    unescEdgeSingle (escEdgeChars b) = some b := by
+  induction b with
+  | nil => simp [escEdgeChars, unescEdgeSingle]
+  | cons c cs ih =>
+    by_cases hbs : c = '\\'
+    · subst hbs
+      simp [escEdgeChars, unescEdgeSingle, ih]
+    · by_cases hbar : c = '|'
+      · subst hbar
+        simp [escEdgeChars, unescEdgeSingle, ih]
+      · simp [escEdgeChars, unescEdgeSingle, hbs, ih]
+
+/-- Injective escaped wire key preventing delimiter collisions on vertex IDs
+containing `"->"`, `"|"`, or `"\\"`. Repairs CM33(b). -/
 def edgeKey (e : String × String) : String :=
   match e with
-  | (a, b) => a ++ "->" ++ b
+  | (a, b) => String.ofList (escEdgeChars a.toList ++ '|' :: escEdgeChars b.toList)
+
+/-- Only accept canonical encodings. In particular, the legacy arrow
+delimiter has no unambiguous inverse. -/
+def decodeEdgeKey (key : String) : Option (String × String) := do
+  let (l, r) ← unescEdgeLeft key.toList
+  let rhs ← unescEdgeSingle r
+  let e := (String.ofList l, String.ofList rhs)
+  if edgeKey e = key then some e else none
+
+theorem decode_edgeKey (e : String × String) : decodeEdgeKey (edgeKey e) = some e := by
+  rcases e with ⟨a,b⟩
+  simp [decodeEdgeKey, edgeKey, unescEdgeLeft_escEdgeChars, unescEdgeSingle_escEdgeChars]
+
+theorem edgeKey_injective (e₁ e₂ : String × String) (h : edgeKey e₁ = edgeKey e₂) :
+    e₁ = e₂ := by
+  simpa only [decode_edgeKey, Option.some.injEq] using congrArg decodeEdgeKey h
+
+theorem reject_legacy_ambiguous_key : decodeEdgeKey "a->b->c" = none := by decide
+
+theorem edgeKey_no_arrow_collision :
+    edgeKey ("a->b", "c") ≠ edgeKey ("a", "b->c") := by
+  decide
 
 def d0OnEdge (c0 : Cochain 0) (e : String × String) : Rat :=
   match e with
@@ -9999,9 +10077,9 @@ def canonicalCochain0 : Cochain 0 :=
 
 def canonicalCochain1 : Cochain 1 :=
   { value := fun s =>
-      if s = "v0->v1" then (1 : Rat) / 2
-      else if s = "v1->v2" then (1 : Rat) / 2
-      else if s = "v2->v0" then (-1 : Rat)
+      if s = edgeKey ("v0", "v1") then (1 : Rat) / 2
+      else if s = edgeKey ("v1", "v2") then (1 : Rat) / 2
+      else if s = edgeKey ("v2", "v0") then (-1 : Rat)
       else 0 }
 
 def canonicalExample : CochainRepresentation :=
@@ -10125,12 +10203,14 @@ structure L1DualCertificate (n0 n1 n2 : Nat) (C : CochainComplex n0 n1 n2)
 def sorkinCurvature {n0 n1 n2 : Nat} (C : CochainComplex n0 n1 n2) (c : Fin n1 → Rat) : Rat :=
   l1Norm (C.d1 c)
 
-/-- Colored operad signatures and operations for the Operadic Derivation Framework. -/
+/-- Colored operad signatures and operations for the Operadic Derivation Framework.
+Slot colour-match proof `cs[i]? = some d` repairs CM33(a). -/
 structure ColoredOperad (Color : Type) where
   Op : List Color → Color → Type
   id : (c : Color) → Op [c] c
   graft : {c : Color} → {cs : List Color} → {d : Color} → {ds : List Color} →
-    (i : Nat) → Op cs c → Op ds d → Op (cs.take i ++ ds ++ cs.drop (i + 1)) c
+    (i : Nat) → (h : cs[i]? = some d) → Op cs c → Op ds d →
+    Op (cs.take i ++ ds ++ cs.drop (i + 1)) c
 
 /-- Standard algebraic operad families catalogued for Finite QM. -/
 inductive OperadFamily
@@ -10345,16 +10425,54 @@ inductive GateState where
   | exact | stabilizedSurvivor | openObstruction | unverified
   deriving DecidableEq, Repr
 
-/-- The supplied value is the result of replay on an admitted carrier. -/
+/-- The supplied value is the result of replay on an admitted carrier.
+Negative primal or curvature values are classified as `.unverified` (repairs CM33(c)). -/
 def classify (primal : Option Rat) (curvature : Rat) : GateState :=
   match primal with
   | none => .unverified
   | some phi =>
-    if curvature ≠ 0 then .openObstruction
+    if phi < 0 ∨ curvature < 0 then .unverified
+    else if curvature ≠ 0 then .openObstruction
     else if phi = 0 then .exact else .stabilizedSurvivor
 
 theorem missing_certificate_is_unverified (curvature : Rat) :
     classify none curvature = .unverified := rfl
+
+theorem negative_primal_is_unverified (phi curvature : Rat) (h : phi < 0) :
+    classify (some phi) curvature = .unverified := by
+  unfold classify
+  simp [h]
+
+theorem negative_curvature_is_unverified (phi curvature : Rat) (h : curvature < 0) :
+    classify (some phi) curvature = .unverified := by
+  unfold classify
+  simp [h]
+
+theorem cm33c_negative_primal_zero_curvature_unverified :
+    classify (some (-1)) 0 = .unverified := by
+  decide
+
+theorem positive_primal_zero_curvature_is_survivor (phi : Rat) (h : 0 < phi) :
+    classify (some phi) 0 = .stabilizedSurvivor := by
+  unfold classify
+  have hnotlt : ¬ phi < 0 := Rat.not_lt.mpr (Rat.le_of_lt h)
+  have hne : phi ≠ 0 := fun heq => by
+    rw [heq] at h
+    exact Rat.lt_irrefl h
+  simp [hnotlt, hne]
+
+/-- Both signs must be checked before classifying a supplied certificate.
+This is a statement about the numeric gate only. -/
+theorem unverified_iff (phi curvature : Rat) :
+    classify (some phi) curvature = .unverified ↔ phi < 0 ∨ curvature < 0 := by
+  rw [classify]
+  split
+  · exact iff_of_true rfl ‹_›
+  · rename_i hn
+    rw [iff_false_intro hn]
+    split
+    · simp
+    · split <;> simp
 
 /-- TieR uses an ordered separating key on residuals. Existence of a least
 key in the optimal set is a separate obligation. -/

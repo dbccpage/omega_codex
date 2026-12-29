@@ -5,7 +5,7 @@ import json
 import random
 import re
 
-from omega_engine_operads.domain.autopoiesis.learning import canonical, digest
+from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical, digest
 from omega_engine_woland.infrastructure.research.checker_adapter import ENTRYPOINTS
 
 

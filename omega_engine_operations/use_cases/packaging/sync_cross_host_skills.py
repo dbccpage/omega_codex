@@ -359,7 +359,7 @@ def repo_root_from(start: Path | None = None) -> Path:
 
 
 def _should_skip(path: Path) -> bool:
-    from omega_engine_operads.domain.ddc_execution.trace_contract import is_trace_runtime_name
+    from omega_engine.moscow.operads.domain.ddc_execution.trace_contract import is_trace_runtime_name
 
     if is_trace_runtime_name(path.name):
         return True

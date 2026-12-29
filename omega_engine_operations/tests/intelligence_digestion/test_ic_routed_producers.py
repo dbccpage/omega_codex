@@ -9,15 +9,15 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_operads.infrastructure.file_receipt_writer import (
+from omega_engine.moscow.operads.infrastructure.file_receipt_writer import (
     receipt_destination_allowed,
 )
-from omega_engine_operads.domain.autopoiesis.entities import HarvestSnapshot
-from omega_engine_operads.frontend.cli import harvest_cli
-from omega_engine_operads.infrastructure.autopoiesis.file_harvest_vault import (
+from omega_engine.moscow.operads.domain.autopoiesis.entities import HarvestSnapshot
+from omega_engine.moscow.operads.frontend.cli import harvest_cli
+from omega_engine.moscow.operads.infrastructure.autopoiesis.file_harvest_vault import (
     FileHarvestVault,
 )
-from omega_engine_operads.infrastructure.fs.governance_corpus_adapter import (
+from omega_engine.moscow.operads.infrastructure.fs.governance_corpus_adapter import (
     FsGovernanceCorpusAdapter,
 )
 from omega_engine_operating_system.adapters.intelligence_custody.ic_routing import (

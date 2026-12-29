@@ -1,8 +1,8 @@
 """Schema-bound text generation retains the existing full-context liability bound."""
 from dataclasses import replace
 import json
-from omega_engine_operads.contracts.workflow_comparison_v4 import batch_response_format
-from omega_engine_operads.domain.anti_skills.json_wire import loads_strict_json
+from omega_engine.moscow.operads.contracts.workflow_comparison_v4 import batch_response_format
+from omega_engine.moscow.operads.domain.anti_skills.json_wire import loads_strict_json
 from omega_engine_woland.domain.providers.types import ProviderError, thaw_json
 from omega_engine_woland.domain.providers.attempt import TransportFailure, RetryClass
 from .anthropic_bounded import BoundedAnthropicTransport

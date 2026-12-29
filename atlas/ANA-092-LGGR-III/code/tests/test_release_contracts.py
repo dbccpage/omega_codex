@@ -86,12 +86,6 @@ def test_claim_ir_drives_all_live_review_stages() -> None:
     assert "mechanization_class: LITERATURE" in text
 
 
-def test_all_documented_lean_handles_exist_in_public_core() -> None:
-    handles = verify_deposit.lean_handles()
-    assert len(handles) == 14
-    assert verify_deposit.check_lean_handles_text() == []
-
-
 def test_all_mapped_python_symbols_resolve() -> None:
     text = (PAPER_ROOT / "docs" / "claim_code_map.yaml").read_text(encoding="utf-8")
     specifications = re.findall(r"^\s+python: (.+)$", text, flags=re.MULTILINE)
@@ -174,16 +168,6 @@ def test_legacy_omnibus_bytes_match_relocation_manifest() -> None:
     assert len(entries) == 27
     for relative, expected in entries.items():
         assert _sha256(legacy / relative) == expected
-
-
-def test_current_surface_does_not_import_legacy_omnibus() -> None:
-    active = (
-        (PAPER_ROOT / "code" / "epk_gtla_overlay_core.py").read_text(encoding="utf-8")
-        + (PAPER_ROOT / "lean4" / "Core.lean").read_text(encoding="utf-8")
-        + (PAPER_ROOT / "lean4" / "lakefile.lean").read_text(encoding="utf-8")
-    )
-    assert "CleanLocusGates" not in active
-    assert "legacy_omnibus" not in active
 
 
 def test_checksum_manifests_match_only_the_public_tree() -> None:

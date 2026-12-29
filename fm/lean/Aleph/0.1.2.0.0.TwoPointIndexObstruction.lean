@@ -100,6 +100,7 @@ theorem pregen_blocks_onL2_notISP_hilbertSpaceForm {X : Type} (e : Ends X) :
   ⟨ends_no_indexed_host e .onL2, ends_no_indexed_host e .notISP,
     ends_no_indexed_host e .hilbertSpaceForm⟩
 
+#print axioms ends_not_nat_indexed
 #print axioms ends_no_indexed_host
 #print axioms pregen_blocks_onL2_notISP_hilbertSpaceForm
 

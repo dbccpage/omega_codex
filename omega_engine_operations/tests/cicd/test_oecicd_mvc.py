@@ -125,7 +125,7 @@ def test_cicd_controller_pre_clean_teamwork_invocation(monkeypatch) -> None:
         return 0
 
     monkeypatch.setattr(
-        "omega_engine_operads.frontend.cli.harvest_cli.run_harvest_cli",
+        "omega_engine.moscow.operads.frontend.cli.harvest_cli.run_harvest_cli",
         mock_run_harvest,
     )
 
@@ -144,7 +144,7 @@ def test_cicd_controller_pre_clean_teamwork_invocation(monkeypatch) -> None:
         return 1
 
     monkeypatch.setattr(
-        "omega_engine_operads.frontend.cli.harvest_cli.run_harvest_cli",
+        "omega_engine.moscow.operads.frontend.cli.harvest_cli.run_harvest_cli",
         mock_run_harvest_fail,
     )
 

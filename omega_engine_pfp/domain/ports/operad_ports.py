@@ -8,7 +8,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any, Mapping, Protocol, runtime_checkable
 
-from omega_engine_operads.domain.pfp_operad.graft import PlanarGraft
+from omega_engine.moscow.operads.domain.pfp_operad.graft import PlanarGraft
 
 
 @dataclass(frozen=True, slots=True)

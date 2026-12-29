@@ -69,7 +69,7 @@ from omega_engine_woland.infrastructure.experiments.council_notice import NullCo
 from omega_engine_woland.use_cases.anti_skill_predispatch import (
     require_pre_dispatch_clear,
 )
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
     AntiSkillSubjectV1,
 )
 

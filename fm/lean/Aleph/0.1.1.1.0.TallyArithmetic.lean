@@ -8,12 +8,13 @@ AuthorityEffect: None.
 
 Tallies of marks: `zero` and `next`. Previous carries a typed refusal at zero.
 Counting a list, a strict order, addition and multiplication follow, each read
-back into host `Nat` through `toNat`. The subtraction obstruction closes the
-file; `Aleph.«0.1.1.2.0.SignedDifference»` removes it.
+back into host `Nat` through `toNat`. An explicit isomorphism crosswalk links
+`Aleph.Arithmetic.Tally` to `Aleph.GeneratedCounting.Tally`. The subtraction
+obstruction closes the file; `Aleph.«0.1.1.2.0.SignedDifference»` removes it.
 
-Terms: Lean core `Nat`, `List`, `Option`, and `omega` for host arithmetic after
-the `toNat` crosswalk. These are host specifications adjacent to the learner,
-not structures it synthesizes.
+Terms: Lean core `Nat`, `List`, and `Option` for host arithmetic after the
+`toNat` crosswalk (no `omega` required). These are host specifications adjacent
+to the learner, not structures it synthesizes.
 
 Source: §3 `Tally` of `AnomalonCosmos/TheAleph/aleph.lean` (`aleph:sec_3`).
 -/
@@ -114,7 +115,7 @@ abbrev add := Aleph.GeneratedCounting.tAdd
 /-- Multiplication of generated tallies. -/
 abbrev mul := Aleph.GeneratedCounting.tMul
 
-/-- Tally addition reads back as host addition. -/
+/-- Tally addition reads back as host addition (no `omega`). -/
 theorem toNat_add (a : Tally) : ∀ b, (add a b).toNat = a.toNat + b.toNat
   | zero => rfl
   | next b => by
@@ -135,6 +136,43 @@ theorem toNat_mul (a : Tally) : ∀ b, (mul a b).toNat = a.toNat * b.toNat
 /-- The subtraction obstruction: no tally plus one is zero. -/
 theorem subtraction_obstruction : ¬ ∃ x : Tally, add x (next zero) = zero :=
   fun ⟨x, h⟩ => next_ne_zero (add x zero) h
+
+/-- Explicit crosswalk to `Aleph.GeneratedCounting.Tally`. -/
+def toGenerated : Tally → Aleph.GeneratedCounting.Tally
+  | zero => .empty
+  | next t => .extend (toGenerated t)
+
+/-- Explicit crosswalk from `Aleph.GeneratedCounting.Tally`. -/
+def ofGenerated : Aleph.GeneratedCounting.Tally → Tally
+  | .empty => zero
+  | .extend t => next (ofGenerated t)
+
+theorem ofGenerated_toGenerated : ∀ t, ofGenerated (toGenerated t) = t
+  | zero => rfl
+  | next t => congrArg next (ofGenerated_toGenerated t)
+
+theorem toGenerated_ofGenerated : ∀ t, toGenerated (ofGenerated t) = t
+  | .empty => rfl
+  | .extend t => congrArg Aleph.GeneratedCounting.Tally.extend (toGenerated_ofGenerated t)
+
+theorem toGenerated_add (a : Tally) : ∀ b,
+    toGenerated (add a b) = Aleph.GeneratedCounting.tAdd (toGenerated a) (toGenerated b)
+  | zero => rfl
+  | next b => congrArg Aleph.GeneratedCounting.Tally.extend (toGenerated_add a b)
+
+#print axioms toNat_ofNat
+#print axioms ofNat_toNat
+#print axioms next_ne_zero
+#print axioms next_inj
+#print axioms toNat_card
+#print axioms before_irrefl
+#print axioms before_ne
+#print axioms toNat_add
+#print axioms toNat_mul
+#print axioms subtraction_obstruction
+#print axioms ofGenerated_toGenerated
+#print axioms toGenerated_ofGenerated
+#print axioms toGenerated_add
 
 end Tally
 

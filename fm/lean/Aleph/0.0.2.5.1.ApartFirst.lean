@@ -1,4 +1,5 @@
 import Aleph.«0.0.2.5.0.UnnamedStructure»
+import Aleph.«0.0.1.2.0.Apartness»
 import WitnessedDifference.TwonessSupply
 
 /-!
@@ -29,9 +30,8 @@ structure Pair (X : Type) extends Signature X where
   oneOrbit : ∃ a, ∀ x, Same toSignature x a ∨ Same toSignature x (swap a)
 
 theorem same_equivalence {X : Type} (S : Signature X) (co : Cotrans S.apart) :
-    Equivalence (Same S) := by
-  refine ⟨S.irrefl, fun h h' => h (S.symm _ _ h'), fun hxy hyz hxz => ?_⟩
-  exact (co _ _ hxz _).elim hxy hyz
+    Equivalence (Same S) :=
+  Aleph.Apartness.IsApart.not_apart_equivalence ⟨S.irrefl, S.symm, co⟩
 
 theorem same_can_fail_transitivity :
     ∃ S : Signature (Bool × Bool), ¬ (∀ x y z, Same S x y → Same S y z → Same S x z) := by
@@ -72,13 +72,7 @@ cotransitivity and tightness. Case analysis here produces propositions. -/
 theorem single_orbit_apart (p : Aleph.Unpointed.Unpointed) :
     Cotrans (Unpointed.apartSignature p).apart ∧
     ∃ P : Pair p.H, P.toSignature = Unpointed.apartSignature p ∧ Tight P := by
-  have cover (x z : p.H) : z = x ∨ z = p.ends.swap x := by
-    obtain ⟨a, ha⟩ := p.ends.oneOrbit
-    rcases ha x with ex | ex
-    · rw [ex]
-      exact ha z
-    · rw [ex, p.ends.invol]
-      exact (ha z).symm
+  have cover (x z : p.H) : z = x ∨ z = p.ends.swap x := Ends.coverAt p.ends x z
   have tight (x y : p.H) (h : Same (Unpointed.apartSignature p) x y) : x = y :=
     (cover x y).elim Eq.symm (fun e => False.elim (h e))
   refine ⟨?_, ?_⟩

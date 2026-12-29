@@ -7,8 +7,8 @@ from collections import defaultdict
 from dataclasses import asdict
 from fractions import Fraction
 
-from omega_engine_operads.domain.autopoiesis.learning import canonical, digest
-from omega_engine_operads.domain.autopoiesis.research import (
+from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical, digest
+from omega_engine.moscow.operads.domain.autopoiesis.research import (
     PHASE_CAPS,
     EvaluationReceiptV1,
     ExperimentSpecV1,

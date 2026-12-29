@@ -31,7 +31,7 @@ from omega_engine_woland.runtime import (
     stage_scheduler as DeterministicSchedulerV1,
     validate_profile_composition as validate_swarm_composition,
 )
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
     AntiSkillSubjectV1,
 )
 

@@ -19,7 +19,7 @@ from pydantic import (
 from omega_engine_pfp.domain.entities.candidate_artifact import CandidateArtifactV1
 from omega_engine_pfp.domain.homology.cochain import Cochain
 from omega_engine_pfp.domain.shared_kernel.result import TerminalStatus as PfpTerminalStatus
-from omega_engine_operads.domain.pfp_operad.specification import SourceByteSpan, SourceDocument
+from omega_engine.moscow.operads.domain.pfp_operad.specification import SourceByteSpan, SourceDocument
 from omega_engine_pfp.domain.pfp_ingress import strict_json
 from omega_engine_pfp.domain.shared_kernel.canonical import canonical_unwire
 from omega_engine_woland.domain.evidence import (
@@ -33,7 +33,7 @@ from omega_engine_woland.domain.native_gate_check import (
     NativePrimaryGateReceipt,
     native_response_semantics,
 )
-from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes
+from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes
 
 Digest = Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]
 Name = Annotated[str, Field(min_length=1, max_length=256)]

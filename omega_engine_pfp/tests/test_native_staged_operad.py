@@ -20,14 +20,14 @@ from omega_engine_pfp.use_cases.execute_stage_pipeline import (
     _EducationPipelineAdapter,
 )
 from omega_engine_woland.infrastructure.pfp_staged_operad import RunNativeStagedPfpUseCase
-from omega_engine_operads.application.pfp_staged_operad import (
+from omega_engine.moscow.operads.application.pfp_staged_operad import (
     StagedOperadProfile,
     operation_id,
     staged_wire,
 )
 from omega_engine_pfp.domain.contracts.staged_operad import CONTROLLER_VERSION, MAX_STAGE
 from omega_engine_pfp.domain.stages.stages import HOST_STAGES
-from omega_engine_operads.skill_operad.skill_compiler.op_inventory import Wire
+from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import Wire
 
 
 class Provider(OfflineDeterministicPfpProvider):
@@ -372,7 +372,7 @@ def test_opt_in_without_an_injected_composition_runner_refuses_before_dispatch()
 
 
 def test_checked_stage_occurrence_stops_the_composite_before_later_dispatch():
-    from omega_engine_operads.skill_operad.resolver.resolver import CheckedOccurrenceRejection
+    from omega_engine.moscow.operads.skill_operad.resolver.resolver import CheckedOccurrenceRejection
 
     snapshots = []
     def checked(invocation):

@@ -36,7 +36,7 @@ def filter_promoted_operands(
 def test_operand_registry_loading_and_promotion_filter():
     repo_root = Path(__file__).resolve().parents[3]
     registry_path = (
-        repo_root / "omega_engine_operads" / "skill_operad" / "json" / "operand_registry.json"
+        repo_root / "omega_engine/moscow/operads" / "skill_operad" / "json" / "operand_registry.json"
     )
     assert registry_path.is_file(), f"registry missing at {registry_path}"
 

@@ -8,15 +8,15 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_operads.domain.capability_catalog_v1 import (
+from omega_engine.moscow.operads.domain.capability_catalog_v1 import (
     decode_capability_catalog,
 )
-from omega_engine_operads.infrastructure.capability_catalog_compiler import (
+from omega_engine.moscow.operads.infrastructure.capability_catalog_compiler import (
     CatalogCompileRefusal,
     projection_bytes,
     verify_host_projections,
 )
-from omega_engine_operads.infrastructure.typed_contract_compiler import (
+from omega_engine.moscow.operads.infrastructure.typed_contract_compiler import (
     read_typed_package_resource,
 )
 

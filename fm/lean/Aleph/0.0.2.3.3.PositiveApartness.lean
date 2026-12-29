@@ -6,6 +6,8 @@ AuthorityEffect: None.
 
 # Positive apartness, indistinguishability, and the retained orientation
 
+AuthorityEffect: None.
+
 A pre-observational module: nothing here mentions observation
 columns, collapse maps, or response families.  The vocabulary is the
 native one — asserted difference, retention, admitted operations.
@@ -90,20 +92,20 @@ theorem subsingleton_indist_total {X : Type} [Subsingleton X]
   intro hxy
   exact PrimDiff.irrefl_witness_ne hi hxy (Subsingleton.elim x y)
 
-/-- The three-point relation with one symmetrized edge: irreflexive
-and symmetric, not cotransitive. -/
-def triSymRel : Fin 3 → Fin 3 → Prop :=
-  fun x y => (x = 0 ∧ y = 1) ∨ (x = 1 ∧ y = 0)
+/-- The three-point relation with one symmetrized edge (alias of `PrimitiveCore.triSymR`). -/
+abbrev triSymRel : Fin 3 → Fin 3 → Prop := PrimitiveCore.triSymR
 
 instance (x y : Fin 3) : Decidable (triSymRel x y) := by
-  unfold triSymRel; infer_instance
+  unfold triSymRel PrimitiveCore.triSymR PrimDiff.Sym PrimitiveCore.triR; infer_instance
 
 theorem triSymRel_irrefl : PrimDiff.Irrefl triSymRel := by
-  unfold PrimDiff.Irrefl triSymRel
+  intro x
+  revert x
+  unfold triSymRel PrimitiveCore.triSymR PrimDiff.Sym PrimitiveCore.triR
   decide
 
 theorem triSymRel_symm : ∀ x y, triSymRel x y → triSymRel y x := by
-  unfold triSymRel
+  unfold triSymRel PrimitiveCore.triSymR PrimDiff.Sym PrimitiveCore.triR
   decide
 
 /-- Irreflexivity and symmetry without cotransitivity are
@@ -190,13 +192,13 @@ theorem retained_orientation_not_swap_invariant :
 /-! ## Which admitted operations preserve the retained oriented
 witness — the exact characterization -/
 
-/-- An operation preserves the retained oriented witness when it
-carries the ordered pair to an asserted ordered pair. -/
+/-- An operation preserves the retained oriented witness `(false, true)`
+(on `Bool → Bool` this only inspects the single pair `(false, true)`). -/
 def PreservesOriented (f : Bool → Bool) : Prop :=
   D2 (f false) (f true)
 
-/-- An operation preserves the symmetric apartness of the witness
-when it carries the pair to an apart pair. -/
+/-- An operation preserves symmetric apartness on the witness pair `(false, true)`
+(on `Bool → Bool` this only inspects `(false, true)`). -/
 def PreservesApart (f : Bool → Bool) : Prop :=
   S2 (f false) (f true)
 
@@ -302,6 +304,17 @@ theorem oriented_family_trivial (F : (Bool → Bool) → Prop)
     (h : ∀ f, F f → PreservesOriented f) :
     ∀ f, F f → f = id :=
   fun f hf => oriented_preserver_unique f (h f hf)
+
+#print axioms indist_equivalence
+#print axioms symm_without_cotrans_breaks_trans
+#print axioms two_point_indist_trans
+#print axioms s2_isApart
+#print axioms orientations_same_apartness
+#print axioms orientations_differ
+#print axioms oriented_preserver_unique
+#print axioms apart_preserver_pair
+#print axioms clos_oriented_iff
+#print axioms oriented_family_trivial
 
 end Apartness
 

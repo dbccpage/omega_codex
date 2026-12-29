@@ -10,7 +10,7 @@ from __future__ import annotations
 import hashlib
 
 from omega_engine_operations.domain.rop.result import Err, Ok, Refusal, Result
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
     AntiSkillSubjectV1,
 )
 

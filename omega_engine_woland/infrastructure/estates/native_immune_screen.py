@@ -13,7 +13,7 @@ from dataclasses import asdict
 
 from omega_engine_operating_system.adapters.rust_host.ffi import RustSymbolGameHost
 from omega_engine_operations.domain.rop.result import Err, Ok, Result
-from omega_engine_operads.application.ports.immune_screen_port import (
+from omega_engine.moscow.operads.application.ports.immune_screen_port import (
     DetectorIdentity,
     DetectorMatch,
     HostDangerObservation,

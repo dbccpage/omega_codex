@@ -3,8 +3,8 @@ from pathlib import Path
 from copy import deepcopy
 from .claim_hygiene_runtime import ClaimHygieneRuntime
 from .workflow_comparison import FIXTURES, _bindings, _planned, _score, normalized_findings
-from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
-from omega_engine_operads.domain.anti_skills.json_wire import loads_strict_json
+from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
+from omega_engine.moscow.operads.domain.anti_skills.json_wire import loads_strict_json
 
 
 def replay_deterministic_report(directory: Path, *, repo_root: Path, expected_receipt_digest: str):

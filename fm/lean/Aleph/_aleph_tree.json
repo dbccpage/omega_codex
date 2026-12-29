@@ -103,8 +103,8 @@
                       "rung": "R0",
                       "files": [
                         {
-                          "stem": "TeachingInterface",
-                          "file": "fm/lean/Aleph/0.0.0.0.6.TeachingInterface.lean"
+                          "stem": "CriterionRetention",
+                          "file": "fm/lean/Aleph/0.0.0.0.6.CriterionRetention.lean"
                         }
                       ]
                     },
@@ -113,8 +113,8 @@
                       "rung": "R0",
                       "files": [
                         {
-                          "stem": "CriterionRetention",
-                          "file": "fm/lean/Aleph/0.0.0.0.7.CriterionRetention.lean"
+                          "stem": "ClassicalCriterionInfimum",
+                          "file": "fm/lean/Aleph/0.0.0.0.7.ClassicalCriterionInfimum.lean"
                         }
                       ]
                     }
@@ -1827,6 +1827,16 @@
                           "file": "fm/lean/Aleph/0.2.5.0.14.RosterPreparation.lean"
                         }
                       ]
+                    },
+                    "15": {
+                      "address": "0.2.5.0.15",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "ContextualRepair",
+                          "file": "fm/lean/Aleph/0.2.5.0.15.ContextualRepair.lean"
+                        }
+                      ]
                     }
                   }
                 }
@@ -2951,6 +2961,16 @@
                         {
                           "stem": "CoveringHigherSynthesis",
                           "file": "fm/lean/Aleph/0.4.1.13.11.CoveringHigherSynthesis.lean"
+                        }
+                      ]
+                    },
+                    "12": {
+                      "address": "0.4.1.13.12",
+                      "rung": "R5",
+                      "files": [
+                        {
+                          "stem": "CoupledEdgeKernels",
+                          "file": "fm/lean/Aleph/0.4.1.13.12.CoupledEdgeKernels.lean"
                         }
                       ]
                     }
@@ -5835,6 +5855,26 @@
                         {
                           "stem": "AnaPaperAdapters",
                           "file": "fm/lean/Aleph/0.9.1.0.0.AnaPaperAdapters.lean"
+                        }
+                      ]
+                    },
+                    "1": {
+                      "address": "0.9.1.0.1",
+                      "rung": "R7",
+                      "files": [
+                        {
+                          "stem": "AuthIncompleteness",
+                          "file": "fm/lean/Aleph/0.9.1.0.1.AuthIncompleteness.lean"
+                        }
+                      ]
+                    },
+                    "2": {
+                      "address": "0.9.1.0.2",
+                      "rung": "R7",
+                      "files": [
+                        {
+                          "stem": "GenerativeReconstruction",
+                          "file": "fm/lean/Aleph/0.9.1.0.2.GenerativeReconstruction.lean"
                         }
                       ]
                     }
@@ -9101,6 +9141,16 @@
                           "file": "fm/lean/Aleph/1.2.0.0.73.FirstContactVerdict.lean"
                         }
                       ]
+                    },
+                    "74": {
+                      "address": "1.2.0.0.74",
+                      "rung": "R4",
+                      "files": [
+                        {
+                          "stem": "EncounterVocabulary",
+                          "file": "fm/lean/Aleph/1.2.0.0.74.EncounterVocabulary.lean"
+                        }
+                      ]
                     }
                   }
                 },
@@ -10198,11 +10248,6 @@
           "direct_mathlib_import": false
         },
         {
-          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
-          "class": "MATHLIB_BOUND",
-          "direct_mathlib_import": true
-        },
-        {
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CarrierTests.lean",
           "class": "UNCHECKED",
           "direct_mathlib_import": false
@@ -10211,6 +10256,11 @@
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CausalPriceList.lean",
           "class": "UNCHECKED",
           "direct_mathlib_import": false
+        },
+        {
+          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
+          "class": "MATHLIB_BOUND",
+          "direct_mathlib_import": true
         },
         {
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ClassicalActionCounterexamples.lean",
@@ -10448,21 +10498,6 @@
           "direct_mathlib_import": false
         },
         {
-          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean",
-          "class": "UNCHECKED",
-          "direct_mathlib_import": false
-        },
-        {
-          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean",
-          "class": "UNCHECKED",
-          "direct_mathlib_import": false
-        },
-        {
-          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean",
-          "class": "UNCHECKED",
-          "direct_mathlib_import": false
-        },
-        {
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkAll.lean",
           "class": "UNCHECKED",
           "direct_mathlib_import": false
@@ -10489,6 +10524,21 @@
         },
         {
           "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonFinish.lean",
+          "class": "UNCHECKED",
+          "direct_mathlib_import": false
+        },
+        {
+          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean",
+          "class": "UNCHECKED",
+          "direct_mathlib_import": false
+        },
+        {
+          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean",
+          "class": "UNCHECKED",
+          "direct_mathlib_import": false
+        },
+        {
+          "file": "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean",
           "class": "UNCHECKED",
           "direct_mathlib_import": false
         },
@@ -10800,6 +10850,7 @@
     "fm/lean/Aleph/0.2.5.0.12.PassageReadings.lean",
     "fm/lean/Aleph/0.2.5.0.13.ReciprocalHandoff.lean",
     "fm/lean/Aleph/0.2.5.0.14.RosterPreparation.lean",
+    "fm/lean/Aleph/0.2.5.0.15.ContextualRepair.lean",
     "fm/lean/Aleph/0.2.5.0.2.ContactHandoff.lean",
     "fm/lean/Aleph/0.2.5.0.3.ContextProgram.lean",
     "fm/lean/Aleph/0.2.5.0.4.ContextReadings.lean",
@@ -10879,6 +10930,7 @@
     "fm/lean/Aleph/0.4.1.13.1.HigherCellOnset.lean",
     "fm/lean/Aleph/0.4.1.13.10.CochainBoundary.lean",
     "fm/lean/Aleph/0.4.1.13.11.CoveringHigherSynthesis.lean",
+    "fm/lean/Aleph/0.4.1.13.12.CoupledEdgeKernels.lean",
     "fm/lean/Aleph/0.4.1.13.2.CertifiedHolonomy.lean",
     "fm/lean/Aleph/0.4.1.13.3.Gluing.lean",
     "fm/lean/Aleph/0.4.1.13.4.FiniteObstruction.lean",
@@ -11154,6 +11206,8 @@
     "fm/lean/Aleph/0.8.6.1.1.ChannelsFrontier.lean",
     "fm/lean/Aleph/0.9.0.0.0.AxiomReport.lean",
     "fm/lean/Aleph/0.9.1.0.0.AnaPaperAdapters.lean",
+    "fm/lean/Aleph/0.9.1.0.1.AuthIncompleteness.lean",
+    "fm/lean/Aleph/0.9.1.0.2.GenerativeReconstruction.lean",
     "fm/lean/Aleph/1.0.0.0.0.AdmitCore.lean",
     "fm/lean/Aleph/1.0.0.0.1.AdmitImport.lean",
     "fm/lean/Aleph/1.0.0.0.17.InertDiamond.lean",
@@ -11479,12 +11533,15 @@
     "fm/lean/Aleph/1.2.0.0.71.TypedPacketShadow.lean",
     "fm/lean/Aleph/1.2.0.0.72.Checkpoint.lean",
     "fm/lean/Aleph/1.2.0.0.73.FirstContactVerdict.lean",
+    "fm/lean/Aleph/1.2.0.0.74.EncounterVocabulary.lean",
     "fm/lean/Aleph/1.2.0.0.8.BinaryLawDistinction.lean",
     "fm/lean/Aleph/1.2.0.0.8.ObsDescent.lean",
     "fm/lean/Aleph/1.2.0.0.9.BinaryVariation.lean",
     "fm/lean/Aleph/1.2.0.0.9.PrimitiveCats.lean",
     "fm/lean/Aleph/1.2.0.1.0.LooseFileAxioms.lean",
     "fm/lean/Aleph/1.9.0.0.0.AbsorbedInit.lean",
+    "fm/lean/Aleph/_aleph_tree.json",
+    "fm/lean/Aleph/_aleph_tree.yaml",
     "fm/lean/Aleph/AlephExternal/0.4.4.0.106.Reach.lean",
     "fm/lean/Aleph/AlephExternal/0.4.4.0.111.Rename.lean",
     "fm/lean/Aleph/AlephExternal/0.4.4.0.12.Carry.lean",
@@ -11594,9 +11651,9 @@
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornHermitianCarrier.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornHermitianTraceRepresentation.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/BornPairingBoundary.lean",
-    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CarrierTests.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CausalPriceList.lean",
+    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ClassicalActionCounterexamples.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ColorTwinCoverage.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/ConfK5TorsionReadings.lean",
@@ -11644,15 +11701,15 @@
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonBornCompletion.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/GleasonContinuumShadow.lean",
-    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean",
-    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean",
-    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkAll.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkCircle.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleason.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonExtras.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonExtrasDropOne.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HilbertWalkGleasonFinish.lean",
+    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWCarrierThread.lean",
+    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWFullThread.lean",
+    "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/HWThread.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/IntervalMeasurementEvidence.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/JordanQubit/CatalogueApplications.lean",
     "fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/JordanQubit/CatalogueGeometry.lean",
@@ -11691,6 +11748,8 @@
     "fm/lean/Aleph/AlephPhysics.lean",
     "fm/lean/Aleph/AxiomAudit.lean",
     "fm/lean/Aleph/B1_B3_HYGIENE_CENSUS.md",
+    "fm/lean/Aleph/build_aleph_tree.py",
+    "fm/lean/Aleph/check_import_boundary.py",
     "fm/lean/Aleph/ContextualCongruence.lean",
     "fm/lean/Aleph/Contraction.lean",
     "fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean",
@@ -11788,8 +11847,8 @@
     "fm/lean/Aleph/Discovery/ProjectionObstruction.lean",
     "fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/Core.lean",
     "fm/lean/Aleph/Discovery/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
-    "fm/lean/Aleph/Education/AlephWords.lean",
     "fm/lean/Aleph/Education/aleph_dag.json",
+    "fm/lean/Aleph/Education/AlephWords.lean",
     "fm/lean/Aleph/Education/build_aleph_dag.py",
     "fm/lean/Aleph/Education/validate_taxonomy.py",
     "fm/lean/Aleph/ExtremalQuotient.lean",
@@ -11798,9 +11857,9 @@
     "fm/lean/Aleph/HadamardGate.lean",
     "fm/lean/Aleph/HamiltonJacobi.lean",
     "fm/lean/Aleph/IDEA_DEDUPLICATION.md",
-    "fm/lean/Aleph/IRSource.lean",
     "fm/lean/Aleph/IrLedgerCore.lean",
     "fm/lean/Aleph/IrLedgerCounterexamples.lean",
+    "fm/lean/Aleph/IRSource.lean",
     "fm/lean/Aleph/LGGRPrimitiveDifference.lean",
     "fm/lean/Aleph/LiftReceipt.lean",
     "fm/lean/Aleph/NormalForm.lean",

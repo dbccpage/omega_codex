@@ -13,12 +13,12 @@ from dataclasses import asdict
 from pathlib import Path
 
 from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
-from omega_engine_operads.application.governance_digest.lesson import lesson_status
-from omega_engine_operads.domain.autopoiesis.learning import (
+from omega_engine.moscow.operads.application.governance_digest.lesson import lesson_status
+from omega_engine.moscow.operads.domain.autopoiesis.learning import (
     EvidenceSource,
     LearningEpisodeV1,
 )
-from omega_engine_operads.domain.governance_digest.records import (
+from omega_engine.moscow.operads.domain.governance_digest.records import (
     EditLocator,
     Finding,
     Proposal,

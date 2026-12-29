@@ -32,7 +32,7 @@ from typing import Optional
 
 import pytest
 
-from omega_engine_operads.structurebench import (
+from omega_engine.moscow.operads.structurebench import (
     ConstraintOutcome,
     evaluate_bundle,
 )

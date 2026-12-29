@@ -2,13 +2,13 @@
 
 **AuthorityEffect:** None. `certified_implies_authorized: false`.
 
-This crate is the canonical home for Normal Forms Rust implementation code and tests backing [`ANA-057-NORMAL-FORMS`](../../atlas/ANA-057-NORMAL-FORMS/paper_claim_ledger.md).
+This crate is the canonical home for Normal Forms Rust implementation code and tests backing [`ANA-057-NORMAL-FORMS`](../../atlas/ANA-010-NORMAL-FORMS/paper_claim_ledger.md).
 
 ## Related Canonical Homes
 
 - **Canonical Lean 4:** [`fm/lean/NormalForms/`](../../fm/lean/NormalForms/README.md) (`lake build NormalForms`, `leanprover/lean4:v4.35.0`)
-- **Flat YAML contract estate:** [`atlas/ANA-057-NORMAL-FORMS/normal_forms/`](../../atlas/ANA-057-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 52 flat files)
-- **Claim ledger & maps:** [`paper_claim_ledger.md`](../../atlas/ANA-057-NORMAL-FORMS/paper_claim_ledger.md), [`paper_lean_reference_map.yaml`](../../atlas/ANA-057-NORMAL-FORMS/paper_lean_reference_map.yaml), [`paper_rust_reference_map.yaml`](../../atlas/ANA-057-NORMAL-FORMS/paper_rust_reference_map.yaml)
+- **Flat YAML contract estate:** [`atlas/ANA-010-NORMAL-FORMS/normal_forms/`](../../atlas/ANA-010-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 52 flat files)
+- **Claim ledger & maps:** [`paper_claim_ledger.md`](../../atlas/ANA-010-NORMAL-FORMS/paper_claim_ledger.md), [`paper_lean_reference_map.yaml`](../../atlas/ANA-010-NORMAL-FORMS/paper_lean_reference_map.yaml), [`paper_rust_reference_map.yaml`](../../atlas/ANA-010-NORMAL-FORMS/paper_rust_reference_map.yaml)
 
 ## Implemented Slices (`contracts/` + `cochain/` + `relational/` + `domain/` + `composition/`)
 
@@ -55,7 +55,7 @@ The full 7-file modular `src/ir/` subsystem is now ported (`v0.6.0`). Legacy sou
 
 ## Added Subsystems (`v0.5.0`, `NF-28`–`NF-36`)
 
-All 81 files under `atlas/ANA-057-NORMAL-FORMS/code/` are accounted for with explicit `port_grade` (`FULL_PORT`, `BOUNDED_FINITE_SLICE`, or `NON_RUNTIME_DOC_OR_SCRIPT`) under `source_port_coverage` in `atlas/ANA-057-NORMAL-FORMS/paper_rust_reference_map.yaml`.
+All 81 files under `atlas/ANA-010-NORMAL-FORMS/code/` are accounted for with explicit `port_grade` (`FULL_PORT`, `BOUNDED_FINITE_SLICE`, or `NON_RUNTIME_DOC_OR_SCRIPT`) under `source_port_coverage` in `atlas/ANA-010-NORMAL-FORMS/paper_rust_reference_map.yaml`.
 
 | Module | Grade / Scope |
 | --- | --- |
@@ -69,4 +69,4 @@ All 81 files under `atlas/ANA-057-NORMAL-FORMS/code/` are accounted for with exp
 | `composition/multi_hop.rs` | `BOUNDED_FINITE_SLICE` — Lossless key-based project-and-rejoin, transport hop, monotone watermarks, paid revenue, evidence-only certificate status (`NF-35`) |
 | `ai/` | `BOUNDED_FINITE_SLICE` — Structured WDNF cut, structured OBNF collision, CODA_MUR token conservation & protected-determinant checks, ASRF, freshness (`NF-36`) |
 
-> v0.8.0 note: the ANA-057 open-obligation discharge at v0.8.0 is Lean-only (`NF-43` to `NF-47` in `fm/lean/NormalForms/`); this Rust crate is unchanged by that discharge and remains at 60 passing tests (debug and release, clippy clean). The nearest existing finite checker coverage for each new claim is recorded in `paper_rust_reference_map.yaml`.
+> v0.8.3 note: the ANA-057 (`atlas/ANA-010-NORMAL-FORMS/`) open-obligation discharges at v0.8.0–v0.8.3 are Lean-only (`NF-43` to `NF-48` in `fm/lean/NormalForms/`); this Rust crate is unchanged and remains at 60 passing tests (debug and release, clippy clean). The nearest existing finite checker coverage for each claim is recorded in `paper_rust_reference_map.yaml`.

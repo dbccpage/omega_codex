@@ -1,13 +1,15 @@
 /-!
 # Generic PairQuotient (Grothendieck / localization completion)
 
-Migrated from the `0.0.0.0.8.GenerativeReconstruction` benchmark (`R14` / `R16`)
+Migrated from the `GenerativeReconstruction` benchmark (`R14` / `R16`)
 to its earliest justified flat address under `0.1.1.*` (before both
 `0.1.1.2.0.SignedDifference` and `0.1.1.3.0.RatioResidual`).
 
 Unifies additive signed-difference pairs `(a, b) ~ (c, d) ↔ a + d = b + c`
 and multiplicative positive-ratio pairs `(p, q) ~ (r, s) ↔ p * s = q * r`
-as two instances of one cancellative commutative-monoid quotient construction.
+as two instances of one universe-polymorphic cancellative commutative-monoid
+quotient construction, with abelian group laws (`mul_assoc`, `mul_comm`,
+`one_mul`, `mul_one`, `inv_cancel`) and an injective monoid embedding `embed`.
 
 AuthorityEffect: None.
 
@@ -21,6 +23,8 @@ set_option autoImplicit false
 universe u
 
 namespace Aleph.Arithmetic.PairQuotient
+
+universe u
 
 /-- A cancellative commutative monoid presented explicitly without Mathlib typeclasses. -/
 structure CancellativeCommMonoid (M : Type u) where

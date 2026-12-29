@@ -8,9 +8,17 @@ AuthorityEffect: None.
 
 C1: a yardstick in a declared host and construction grammar.
 Source baseline: omega_codex 0fe1da579f0bb67baf650fe6ee79447f995c61bc.
-See REPORT.md for the source audit, interpretation scope, and open statements.
 No chronology, occurrence, physical claim, or removal of the Lean host is asserted.
 The grammar below is an admission. It is not a census of all possible grammars.
+
+Repairs:
+- Splits `LeastNontrivial` from `MinimalNontrivial` (noting `Atom` is equivalent
+  to `LeastNontrivial` because conjunct 4 is redundant).
+- Proves `localBill_not_minimal` via `product d2 d2`,
+  `beginningBill_not_minimal_unrestricted` via `beginningBill ∨ (· = spare)`,
+  and `beginningBill_minimal_among_distinct_pointing`.
+- Proves `noContainer_iff_core`, documenting that the bijective re-housing
+  conjuncts of `NoContainer` are tautological consequences of `Supported`.
 -/
 set_option autoImplicit false
 
@@ -46,8 +54,7 @@ def Unpointed.rel (U : Unpointed) := hRel U.ends.swap (fun h => h)
 def inhabitedUnpointed : UnpointedBill := fun U => Nonempty U.H
 abbrev boolUnpointed := Aleph.Unpointed.boolModel
 
-/-- Local data and laws. The Boolean readout is explicit, not extracted from an Or.
-All quantifiers after P range over its carrier or the supplied Bool. -/
+/-- Local data and laws. The Boolean readout is explicit, not extracted from an Or. -/
 def localBill (P : PtdRel) : Prop :=
   ∃ read : P.X → Bool,
     read P.a = false ∧ read P.b = true ∧
@@ -109,10 +116,6 @@ structure Housing (P Q : PtdRel) where
   pb : to P.b = Q.b
   rel : ∀ x y, P.r x y ↔ Q.r (to x) (to y)
 
-/-- The admitted construction grammar. No production inserts an arbitrary constant
-model. The one constant production is the declared one-point reflexive object.
-Products use two constructions from the same input. Re-housing is bijective.
-This grammar differs from DER-401's Code; no equivalence is claimed. -/
 inductive Build : PtdRel → PtdRel → Prop where
   | keep (P) : Build P P
   | forget (P) : Build P loop
@@ -123,8 +126,6 @@ inductive Build : PtdRel → PtdRel → Prop where
   | rehouse {P Q} : Housing P Q → Build P Q
   | compose {P Q R} : Build P Q → Build Q R → Build P R
 
-/-- B ≤ B' means each B' model has a grammar derivation to some B model.
-Existence is in Prop, per model. Uniform executable extraction is not asserted. -/
 def Interprets (B B' : PointedBill) : Prop :=
   ∀ P, B' P → ∃ Q, Build P Q ∧ B Q
 
@@ -133,7 +134,6 @@ infix:50 " ⪯ " => Interprets
 def ArbitraryInterprets {M : Type u} (B B' : Bill M) : Prop :=
   ∃ f : M → M, ∀ m, B' m → B (f m)
 
-/-- Every pair of satisfiable bills mutually interprets under arbitrary functions. -/
 theorem arbitrary_collapse {M : Type u} (B C : Bill M)
     (hB : ∃ m, B m) (hC : ∃ m, C m) :
     ArbitraryInterprets B C ∧ ArbitraryInterprets C B := by
@@ -141,7 +141,6 @@ theorem arbitrary_collapse {M : Type u} (B C : Bill M)
   obtain ⟨c, hc⟩ := hC
   exact ⟨⟨fun _ => b, fun _ _ => hb⟩, ⟨fun _ => c, fun _ _ => hc⟩⟩
 
-/-- A preorder on predicates. A partial order needs a quotient by mutual interpretation. -/
 theorem interpretation_preorder :
     (∀ B : PointedBill, B ⪯ B) ∧
     (∀ A B C : PointedBill, A ⪯ B → B ⪯ C → A ⪯ C) := by
@@ -151,7 +150,6 @@ theorem interpretation_preorder :
   obtain ⟨R, hqr, hr⟩ := hab Q hq
   exact ⟨R, .compose hpq hqr, hr⟩
 
-/-- Two invariants, scoped exactly to Build. No cost is assigned. -/
 theorem build_invariants {P Q : PtdRel} (h : Build P Q) :
     (P.a = P.b → Q.a = Q.b) ∧ (AtMostOne P.X → AtMostOne Q.X) := by
   induction h with
@@ -162,23 +160,17 @@ theorem build_invariants {P Q : PtdRel} (h : Build P Q) :
   | symmetrize => exact ⟨id, id⟩
   | product _ _ ih ih' =>
     constructor
-    · intro e
-      exact Prod.ext (ih.1 e) (ih'.1 e)
-    · intro hs x y
-      exact Prod.ext (ih.2 hs x.1 y.1) (ih'.2 hs x.2 y.2)
+    · intro e; exact Prod.ext (ih.1 e) (ih'.1 e)
+    · intro hs x y; exact Prod.ext (ih.2 hs x.1 y.1) (ih'.2 hs x.2 y.2)
   | rehouse e =>
     constructor
-    · intro h
-      exact e.pa.symm.trans ((congrArg e.to h).trans e.pb)
-    · intro hs x y
-      exact (e.right x).symm.trans ((congrArg e.to (hs _ _)).trans (e.right y))
+    · intro h; exact e.pa.symm.trans ((congrArg e.to h).trans e.pb)
+    · intro hs x y; exact (e.right x).symm.trans ((congrArg e.to (hs _ _)).trans (e.right y))
   | compose _ _ ih ih' => exact ⟨fun h => ih'.1 (ih.1 h), fun h => ih'.2 (ih.2 h)⟩
 
 def trivialBill : PointedBill := fun P => AtMostOne P.X
 def Trivial (B : PointedBill) : Prop := B loop
 
-/-- Satisfiable, and no model is constructible from loop in Build.
-This is stronger than merely failing at the named presentation loop. -/
 def Nontrivial (B : PointedBill) : Prop :=
   (∃ P, B P) ∧ ¬ ∃ Q, Build loop Q ∧ B Q
 
@@ -189,6 +181,11 @@ def LeastNontrivial (bills : PointedBill → Prop) (B : PointedBill) : Prop :=
 /-- No strictly smaller nontrivial bill lies in the declared comparison class. -/
 def MinimalNontrivial (bills : PointedBill → Prop) (B : PointedBill) : Prop :=
   bills B ∧ Nontrivial B ∧ ∀ C, bills C → Nontrivial C → C ⪯ B → B ⪯ C
+
+theorem atom_iff_least (bills : PointedBill → Prop) (B : PointedBill) :
+    Atom bills B ↔ LeastNontrivial bills B :=
+  ⟨fun ⟨h1, h2, h3, _⟩ => ⟨h1, h2, h3⟩,
+   fun ⟨h1, h2, h3⟩ => ⟨h1, h2, h3, fun C hC hN _ => h3 C hC hN⟩⟩
 
 theorem grammar_does_not_collapse :
     Trivial trivialBill ∧ (trivialBill ⪯ localBill) ∧ ¬ (localBill ⪯ trivialBill) := by
@@ -206,7 +203,6 @@ theorem oneOcc_nontrivial :
   · rintro ⟨Q, hQ, hir⟩
     exact ne_forced Q hir ((build_invariants hQ).1 rfl)
 
-/-- Counterbill: a merged pointing and another place. -/
 def spareBill : PointedBill := fun P => P.a = P.b ∧ ∃ x : P.X, x ≠ P.a
 def spare : PtdRel := ⟨Bool, fun x y => x = false ∧ y = false,
   false, false, ⟨rfl, rfl⟩⟩
@@ -323,6 +319,107 @@ theorem local_not_minimal : ¬ MinimalNontrivial (fun _ => True) localBill := by
     ((local_iff_initial Q).mp hQ)) read (fun {_ _} eq =>
       (inverse _).symm.trans ((congrArg write eq).trans (inverse _))))
 
+private def AtLeastThree (X : Type) : Prop :=
+  ∃ x y z : X, x ≠ y ∧ x ≠ z ∧ y ≠ z
+
+private theorem build_preserves_one_or_three {P Q : PtdRel} (h : Build P Q)
+    (hp : AtMostOne P.X ∨ AtLeastThree P.X) :
+    AtMostOne Q.X ∨ AtLeastThree Q.X := by
+  induction h with
+  | keep => exact hp
+  | forget => exact Or.inl (fun _ _ => rfl)
+  | reverse => exact hp
+  | thin => exact hp
+  | symmetrize => exact hp
+  | @product _ Q1 Q2 _ _ ih1 ih2 =>
+    rcases ih1 hp with ha1 | ⟨x1, y1, z1, hxy, hxz, hyz⟩
+    · rcases ih2 hp with ha2 | ⟨x2, y2, z2, hxy, hxz, hyz⟩
+      · exact Or.inl (fun a b => Prod.ext (ha1 a.1 b.1) (ha2 a.2 b.2))
+      · exact Or.inr ⟨(Q1.a, x2), (Q1.a, y2), (Q1.a, z2),
+          fun e => hxy (congrArg Prod.snd e),
+          fun e => hxz (congrArg Prod.snd e),
+          fun e => hyz (congrArg Prod.snd e)⟩
+    · exact Or.inr ⟨(x1, Q2.a), (y1, Q2.a), (z1, Q2.a),
+        fun e => hxy (congrArg Prod.fst e),
+        fun e => hxz (congrArg Prod.fst e),
+        fun e => hyz (congrArg Prod.fst e)⟩
+  | rehouse e =>
+    rcases hp with ha | ⟨x, y, z, hxy, hxz, hyz⟩
+    · exact Or.inl (fun a b => (e.right a).symm.trans ((congrArg e.to (ha _ _)).trans (e.right b)))
+    · refine Or.inr ⟨e.to x, e.to y, e.to z, ?_, ?_, ?_⟩
+      · intro he; exact hxy ((e.left x).symm.trans ((congrArg e.back he).trans (e.left y)))
+      · intro he; exact hxz ((e.left x).symm.trans ((congrArg e.back he).trans (e.left z)))
+      · intro he; exact hyz ((e.left y).symm.trans ((congrArg e.back he).trans (e.left z)))
+  | compose _ _ ih1 ih2 => exact ih2 (ih1 hp)
+
+/-- `localBill` fails even true minimality: `product d2 d2` sits strictly below
+`localBill` in `Build` (cardinality 4 vs 2). -/
+theorem localBill_not_minimal : ¬ MinimalNontrivial (fun _ => True) localBill := by
+  let C : PointedBill := fun P => P = product d2 d2
+  have h3 : AtLeastThree (product d2 d2).X :=
+    ⟨(false, false), (false, true), (true, false),
+      fun e => Bool.noConfusion (congrArg Prod.snd e),
+      fun e => Bool.noConfusion (congrArg Prod.fst e),
+      fun e => Bool.noConfusion (congrArg Prod.fst e)⟩
+  have hNC : Nontrivial C := by
+    refine ⟨⟨product d2 d2, rfl⟩, ?_⟩
+    rintro ⟨Q, hQ, rfl⟩
+    exact Bool.noConfusion (congrArg Prod.fst ((build_invariants hQ).1 rfl))
+  have hCB : C ⪯ localBill := by
+    intro P hP
+    obtain ⟨read, ha, hb, recov, rel⟩ := hP
+    let PtoD2 : Housing P d2 :=
+      { to := read
+        back := fun b => cond b P.b P.a
+        left := recov
+        right := fun b => by cases b with | false => exact ha | true => exact hb
+        pa := ha
+        pb := hb
+        rel := fun x y => (rel x y).trans ⟨fun ⟨hx, hy⟩ => ⟨hx ▸ ha, hy ▸ hb⟩,
+          fun ⟨hx, hy⟩ => ⟨by rw [← recov x, hx]; rfl, by rw [← recov y, hy]; rfl⟩⟩ }
+    exact ⟨product d2 d2, .product (.rehouse PtoD2) (.rehouse PtoD2), rfl⟩
+  intro hmin
+  obtain ⟨Q, hQ, hloc⟩ := hmin.2.2 C trivial hNC hCB (product d2 d2) rfl
+  rcases build_preserves_one_or_three hQ (Or.inr h3) with ha | ⟨x, y, z, hxy, hxz, hyz⟩
+  · exact initial_a_ne_b ((local_iff_initial Q).mp hloc) (ha Q.a Q.b)
+  · obtain ⟨read, _, _, recov, _⟩ := hloc
+    have inj : ∀ u v : Q.X, read u = read v → u = v :=
+      fun u v e => (recov u).symm.trans ((congrArg (fun b => cond b Q.b Q.a) e).trans (recov v))
+    cases hx : read x <;> cases hy : read y <;> cases hz : read z
+    · exact hxy (inj x y (hx.trans hy.symm))
+    · exact hxy (inj x y (hx.trans hy.symm))
+    · exact hxz (inj x z (hx.trans hz.symm))
+    · exact hyz (inj y z (hy.trans hz.symm))
+    · exact hyz (inj y z (hy.trans hz.symm))
+    · exact hxz (inj x z (hx.trans hz.symm))
+    · exact hxy (inj x y (hx.trans hy.symm))
+    · exact hxy (inj x y (hx.trans hy.symm))
+
+/-- Over unrestricted bills, `beginningBill` also fails minimality via the
+disjunctive bill `fun P => beginningBill P ∨ P = spare`. -/
+theorem beginningBill_not_minimal_unrestricted :
+    ¬ MinimalNontrivial (fun _ => True) beginningBill := by
+  let C : PointedBill := fun P => beginningBill P ∨ P = spare
+  have hNC : Nontrivial C := by
+    refine ⟨⟨oneOcc, Or.inl oneOcc_bill⟩, ?_⟩
+    rintro ⟨Q, hQ, hc⟩
+    rcases hc with hb | rfl
+    · exact ne_forced Q hb ((build_invariants hQ).1 rfl)
+    · exact Bool.noConfusion ((build_invariants hQ).2 (fun _ _ => rfl) false true)
+  have hCB : C ⪯ beginningBill := fun P hP => ⟨P, .keep P, Or.inl hP⟩
+  intro hmin
+  obtain ⟨Q, hQ, hb⟩ := hmin.2.2 C trivial hNC hCB spare (Or.inr rfl)
+  exact ne_forced Q hb ((build_invariants hQ).1 rfl)
+
+/-- Restricted to bills whose models all have distinct designated points,
+`beginningBill` IS least (hence minimal) via `Build.thin`. -/
+theorem beginningBill_minimal_among_distinct_pointing :
+    MinimalNontrivial (fun B => ∀ P, B P → P.a ≠ P.b) beginningBill := by
+  refine ⟨ne_forced, oneOcc_nontrivial.2.2, ?_⟩
+  intro C hC _ _ P hP
+  have hne : P.a ≠ P.b := hC P hP
+  exact ⟨thin P, .thin P, fun x ⟨hx, hy⟩ => hne (hx.symm.trans hy)⟩
+
 theorem spareBill_rehousing {P Q : PtdRel} (e : Housing P Q) :
     spareBill P ↔ spareBill Q := by
   constructor
@@ -342,6 +439,15 @@ theorem spareBill_rehousing {P Q : PtdRel} (e : Housing P Q) :
 def NoContainer (Q : PointedQuiver) : Prop :=
   (¬ Nonempty (Q.Oc → Empty)) ∧ (¬ Nonempty (Q.V → Empty)) ∧ Supported Q.s Q.t
 
+/-- The bijective re-housing conjuncts of `NoContainer` hold automatically for
+every `Supported` quiver by `OccurrenceSupport`. -/
+theorem noContainer_iff_core (Q : PointedQuiver) :
+    NoContainer Q ↔ NoContainerCore Q :=
+  ⟨fun ⟨h1, h2, h3, _⟩ => ⟨h1, h2, h3⟩,
+   fun ⟨h1, h2, h3⟩ => ⟨h1, h2, h3, fun _ j hj hon =>
+     ⟨rehouse_rel Q.s Q.t j hj, rehouse_irrefl Q.s Q.t j hj,
+      rehouse_supported_of_surj Q.s Q.t j h3 hon⟩⟩⟩
+
 def oneQuiver : PointedQuiver := ⟨Unit, Unit × Bool, endS, endT, ()⟩
 
 theorem oneOcc_no_container :
@@ -358,7 +464,6 @@ theorem supported_rehousing {Q : PointedQuiver} (h : NoContainer Q)
     rehouse_irrefl Q.s Q.t j (fun _ _ eq => inj eq),
     (rehouse_supported_iff Q.s Q.t j (fun _ _ eq => inj eq)).mpr ⟨h.2.2, onto⟩⟩
 
-/-- The larger, injective re-housing class does NOT preserve full support. -/
 theorem injection_adds_unoccupied :
     (∀ x y : oneQuiver.V, some x = some y → x = y) ∧
     ¬ Supported (fun o => some (oneQuiver.s o)) (fun o => some (oneQuiver.t o)) := by
@@ -382,8 +487,6 @@ theorem beginningBill_not_local : ¬ Local beginningBill := by
     · exact Bool.noConfusion h.2
   exact s2_not_initial.2 ((h s2).mp hs)
 
-/-- This test forgets the pointing and asks for reversal invariance of the relation.
-It asserts neither absence of chronology nor invariance under every presentation syntax. -/
 def NoOrder (P : PtdRel) : Prop := ∀ x y, P.r x y → P.r y x
 
 theorem oneOcc_not_noOrder : ¬ NoOrder oneOcc := by
@@ -410,10 +513,12 @@ open Aleph.Yardstick
 #print axioms arbitrary_collapse
 #print axioms interpretation_preorder
 #print axioms build_invariants
+#print axioms atom_iff_least
 #print axioms grammar_does_not_collapse
 #print axioms oneOcc_nontrivial
 #print axioms oneOcc_not_least
 #print axioms spareBill_rehousing
+#print axioms noContainer_iff_core
 #print axioms oneOcc_no_container
 #print axioms injection_adds_unoccupied
 #print axioms oneOcc_local

@@ -1,0 +1,429 @@
+'OmegaCore.PrimitiveDifference' does not depend on any axioms
+'OmegaCore.DifferenceKernel' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.ZeroRel' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.zeroRel_refl' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.zeroRel_symm' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.zeroRel_trans' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.zeroRel_equivalence' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.zeroSetoid' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.ResidualQuotient' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.classOf' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.classOf_eq_of_zero' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.classOf_eq_iff_zeroRel' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.DeltaCongruent' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.deltaFactor' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.deltaFactor_classOf_classOf' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.deltaFactor_requires_congruence' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaFactor_exists_iff_deltaCongruent' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaFactor_unique' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaFactor_no_factor_of_not_deltaCongruent' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaFactor_no_factor_of_zeroRel_ne' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.DeltaCongruentMod' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.deltaFactorMod' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaFactorMod_classOf_classOf' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaFactorMod_requires_congruence' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaFactorMod_exists_iff_deltaCongruentMod' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaFactorMod_no_factor_of_not_deltaCongruentMod' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaFactorMod_no_factor_of_zeroRel_not_rel' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.quotientMapOfSetoidImp_mk' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.deltaCongruentMod_of_setoid_imp' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.deltaFactorMod_exists_of_setoid_imp' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.boolAllZeroNonconstant' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.boolAllZeroNonconstant_not_deltaCongruent' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.boolAllZeroNonconstant_no_factorization' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.InvariantCongruent' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.invariantFactor' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.invariantFactor_classOf' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.invariantFactor_unique' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactor_requires_congruence' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactor_exists_iff_invariantCongruent' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactor_no_factor_of_not_invariant' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactor_no_factor_of_zeroRel_ne' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantCongruent_pair_iff' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.invariantFactor_pair_exists_iff' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactor_pair_exists_iff_component_factors' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantPair_no_factor_of_left_not_invariant' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantPair_no_factor_of_right_not_invariant' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.not_invariantCongruent_of_zeroRel_ne' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_obstruction' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_obstruction_of_witness' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_witness_and_obstruction' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.contextFingerprintPD' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.contextLocal' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.contextGlobal' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.contextFingerprint_invariant' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.context_witness_zero_related' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.context_global_differs' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.localGreenGlobalRed_context_obstruction_of_witness' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.InvariantCongruentMod' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.invariantFactorMod' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactorMod_classOf' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactorMod_requires_congruence' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactorMod_exists_iff_invariantCongruentMod' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactorMod_no_factor_of_not_invariantCongruentMod' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactorMod_no_factor_of_zeroRel_not_rel' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantCongruentMod_of_setoid_imp' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.invariantFactorMod_exists_of_setoid_imp' depends on axioms: [Quot.sound]
+'OmegaCore.PrimitiveDifference.productSetoid' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.invariantCongruentMod_pair_iff' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.invariantFactorMod_pair_exists_iff' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantFactorMod_pair_exists_iff_component_factors' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantPairMod_no_factor_of_left_not_invariantCongruentMod' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.invariantPairMod_no_factor_of_right_not_invariantCongruentMod' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_mod_obstruction' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_mod_obstruction_of_witness' depends on axioms: [propext, Quot.sound]
+'OmegaCore.PrimitiveDifference.boolAllZeroNonconstant_classifier_not_invariantCongruent' does not depend on any axioms
+'OmegaCore.PrimitiveDifference.boolAllZeroNonconstant_no_invariant_factorization' depends on axioms: [Quot.sound]
+'OmegaCore.QuotientCompatiblePrimitiveDifference' does not depend on any axioms
+'OmegaCore.PointedPrimitiveDifference' does not depend on any axioms
+'OmegaCore.PointedPrimitiveDifference.zeroClass' does not depend on any axioms
+'OmegaCore.PointedPrimitiveDifference.IsZeroClass' does not depend on any axioms
+'OmegaCore.interferencePrimitiveDifference' does not depend on any axioms
+'OmegaCore.interferencePrimitiveDifference_eq' depends on axioms: [propext, Quot.sound]
+'OmegaCore.interference_nonzero_of_delta_nonzero' depends on axioms: [propext, Quot.sound]
+'OmegaCore.no_diagonal_only_decoder' depends on axioms: [propext, Quot.sound]
+'OmegaCore.productDefectPrimitiveDifference' does not depend on any axioms
+'OmegaCore.product_defect_nonzero_of_nonfactor' depends on axioms: [propext, Quot.sound]
+'OmegaCore.contextualityPrimitiveDifference' does not depend on any axioms
+'OmegaCore.contextuality_nonzero_of_parity_failure' depends on axioms: [propext, Quot.sound]
+'OmegaCore.cptpTraceNormPrimitiveDifference' does not depend on any axioms
+'OmegaCore.cptp_trace_norm_nonzero_of_residual' depends on axioms: [propext, Quot.sound]
+'OmegaCore.holonomyCurvaturePrimitiveDifference' does not depend on any axioms
+'OmegaCore.holonomy_curvature_nonzero_of_nonabelian' depends on axioms: [propext, Quot.sound]
+'OmegaCore.authorityNonPromotionPrimitiveDifference' does not depend on any axioms
+'OmegaCore.authority_non_promotion_nonzero_of_unsealed' depends on axioms: [propext, Quot.sound]
+'OmegaCore.gellMannDecoherencePrimitiveDifference' does not depend on any axioms
+'OmegaCore.gellMannDecoherencePrimitiveDifference_eq_offdiagonal' depends on axioms: [propext, Quot.sound]
+'OmegaCore.gellMannDecoherencePrimitiveDifference_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+'OmegaCore.gellMannDecoherencePrimitiveDifference_ne_zero_iff' depends on axioms: [propext, Quot.sound]
+'OmegaCore.decoherence_nonzero_of_offdiagonal' depends on axioms: [propext, Quot.sound]
+'OmegaCore.decoherence_nonzero_of_offdiagonal_weight' depends on axioms: [propext, Quot.sound]
+'OmegaCore.thresholdRepairCapacityPrimitiveDifference' does not depend on any axioms
+'OmegaCore.threshold_repair_nonzero_of_unabsorbed' depends on axioms: [propext, Quot.sound]
+'OmegaCore.classicalLimitPrimitiveDifference' does not depend on any axioms
+'OmegaCore.classical_limit_nonzero_of_unprojected' depends on axioms: [propext, Quot.sound]
+'PaperAE004.b2i' does not depend on any axioms
+'PaperAE004.localProduct' does not depend on any axioms
+'PaperAE004.deltaEval' does not depend on any axioms
+'PaperAE004.local_green_global_red_counterexample' does not depend on any axioms
+'PaperAE004.deltaEval_range' does not depend on any axioms
+'PaperAE004.phoneLocalSum' does not depend on any axioms
+'PaperAE004.phoneGlobalSum' does not depend on any axioms
+'PaperAE004.phoneDeltaSum' does not depend on any axioms
+'PaperAE004.phoneNegativeDefectCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.phone_local_sum' does not depend on any axioms
+'PaperAE004.phone_global_sum' does not depend on any axioms
+'PaperAE004.phone_delta_sum' does not depend on any axioms
+'PaperAE004.phone_identity_global_minus_local' does not depend on any axioms
+'PaperAE004.phone_negative_defect_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.isNGD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.isPGD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.isZDR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.exactly_one_defect_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.ngd_pgd_zdr_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.ngd_pgd_zdr_pairwise_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.EvalTriple' does not depend on any axioms
+'PaperAE004.isNGDTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.isPGDTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.isZDRTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.classCount' does not depend on any axioms
+'PaperAE004.defect_class_count_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.cancellationDeltaNeg' does not depend on any axioms
+'PaperAE004.cancellationDeltaPos' does not depend on any axioms
+'PaperAE004.cancellation_negative_delta' does not depend on any axioms
+'PaperAE004.cancellation_positive_delta' does not depend on any axioms
+'PaperAE004.cancellation_net_zero' does not depend on any axioms
+'PaperAE004.cancellation_not_pointwise_zero' does not depend on any axioms
+'PaperAE004.SegmentPair' does not depend on any axioms
+'PaperAE004.flatten' does not depend on any axioms
+'PaperAE004.flatKernel' does not depend on any axioms
+'PaperAE004.boundaryKernel' does not depend on any axioms
+'PaperAE004.finite_boundary_sum_reindexing' depends on axioms: [propext]
+'PaperAE004.list_sum_map_congr_mem' depends on axioms: [propext]
+'PaperAE004.globalContribution' does not depend on any axioms
+'PaperAE004.factoredContribution' does not depend on any axioms
+'PaperAE004.pointwise_factorization_gives_contribution' does not depend on any axioms
+'PaperAE004.kernel_pair_sum_reindexing_under_G1_G2_G3' depends on axioms: [propext]
+'PaperAE004.BoundaryRow' does not depend on any axioms
+'PaperAE004.cartesianPairs' does not depend on any axioms
+'PaperAE004.BoundaryRow.pairs' does not depend on any axioms
+'PaperAE004.pairProductContribution' does not depend on any axioms
+'PaperAE004.pairProductContribution_mk' does not depend on any axioms
+'PaperAE004.segmentSum' does not depend on any axioms
+'PaperAE004.rowMatrixProduct' does not depend on any axioms
+'PaperAE004.matrixKernel' does not depend on any axioms
+'PaperAE004.single_right_product_sum' depends on axioms: [propext]
+'PaperAE004.row_cartesian_product_factorization' depends on axioms: [propext]
+'PaperAE004.boundary_rows_product_of_sums' depends on axioms: [propext]
+'PaperAE004.kernel_composition_under_G1_G2_G3' depends on axioms: [propext]
+'PaperAE004.Equiv' does not depend on any axioms
+'PaperAE004.G1_BoundarySliceDecomposition' does not depend on any axioms
+'PaperAE004.g1_set_isomorphism' does not depend on any axioms
+'PaperAE004.boundaryFullPaths' depends on axioms: [propext]
+'PaperAE004.rawFullPaths' depends on axioms: [propext]
+'PaperAE004.list_sum_const_mul' depends on axioms: [propext]
+'PaperAE004.raw_single_right_sum' depends on axioms: [propext]
+'PaperAE004.raw_boundary_paths_factorization' depends on axioms: [propext, Quot.sound]
+'PaperAE004.raw_kernel_composition_under_G1_G2_G3' depends on axioms: [propext, Quot.sound]
+'PaperAE004.weightedKernel' does not depend on any axioms
+'PaperAE004.evaluatorResidual' does not depend on any axioms
+'PaperAE004.pointwise_eval_defect_identity' depends on axioms: [propext]
+'PaperAE004.list_sum_map_add' depends on axioms: [propext]
+'PaperAE004.defect_corrected_kernel_identity' depends on axioms: [propext]
+'PaperAE004.unitDecomposition' does not depend on any axioms
+'PaperAE004.g1_allows_duplicate_enumeration' depends on axioms: [propext, Quot.sound]
+'PaperAE004.kernel_on_matching_corpus' depends on axioms: [propext, Quot.sound]
+'PaperAE004.corrected_matrix_kernel' depends on axioms: [propext, Quot.sound]
+'PaperAE004.correctedCompositeContribution' does not depend on any axioms
+'PaperAE004.fullyCorrectedExpansion' does not depend on any axioms
+'PaperAE004.pointwise_full_defect_expansion' depends on axioms: [propext]
+'PaperAE004.fully_corrected_kernel_identity' depends on axioms: [propext]
+'PaperAE004.proposalActionWeight' does not depend on any axioms
+'PaperAE004.proposalWeightedContribution' does not depend on any axioms
+'PaperAE004.proposal_action_weight_factorizes' depends on axioms: [propext]
+'PaperAE004.proposal_weighted_pair_sum_reindexing_under_G1_G2_G3_G4' depends on axioms: [propext]
+'PaperAE004.proposal_weighted_composition_under_G1_G2_G3_G4' depends on axioms: [propext]
+'PaperAE004.activationScore' does not depend on any axioms
+'PaperAE004.activationDerivativeExpression' does not depend on any axioms
+'PaperAE004.activation_derivative_formula' does not depend on any axioms
+'PaperAE004.activation_first_order_condition' depends on axioms: [propext]
+'PaperAE004.SingleCrossing' does not depend on any axioms
+'PaperAE004.sign_positive_before_single_crossing' does not depend on any axioms
+'PaperAE004.sign_negative_after_single_crossing' does not depend on any axioms
+'PaperAE004.single_crossing_need_not_vanish' depends on axioms: [propext]
+'PaperAE004.alwaysPositiveDerivative' does not depend on any axioms
+'PaperAE004.always_positive_derivative_has_no_negative_side' does not depend on any axioms
+'PaperAE004.isLocalGreenTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.isGlobalGreenTriple' does not depend on any axioms
+'PaperAE004.localPassCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.globalPassCount' does not depend on any axioms
+'PaperAE004.deltaSum' does not depend on any axioms
+'PaperAE004.singletonAllGreen' does not depend on any axioms
+'PaperAE004.singletonLocalGreenGlobalRed' does not depend on any axioms
+'PaperAE004.singleton_all_green_dashboard_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.singleton_lggr_dashboard_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.same_local_pass_count_different_global_ngd_and_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.local_pass_count_does_not_determine_global_pass_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.local_pass_count_does_not_determine_ngd_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.local_pass_count_does_not_determine_delta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.all_local_green_can_be_all_global_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.allGreenTriple' does not depend on any axioms
+'PaperAE004.lggrTriple' does not depend on any axioms
+'PaperAE004.sameLocalGreenDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.localDashboardPrimitiveDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.tripleEvaluatorDefect' does not depend on any axioms
+'PaperAE004.local_dashboard_zero_identifies_all_green_and_lggr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.global_classifier_not_invariant_on_local_dashboard_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.evaluator_defect_not_invariant_on_local_dashboard_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.global_classifier_no_factor_through_local_dashboard_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.evaluator_defect_no_factor_through_local_dashboard_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.ngd_iff_local_green_global_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.pgd_iff_local_red_global_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.zdr_iff_global_equals_local_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.local_green_global_red_iff_ngd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_class_semantic_normal_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.isEGDTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.egdCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.allZDR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.cancellationSamples' does not depend on any axioms
+'PaperAE004.egd_false_iff_zdr_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.egd_true_iff_zdr_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.egd_count_zero_iff_all_zdr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.cancellation_sample_zero_delta_but_positive_egd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.zero_mean_delta_does_not_force_zero_egd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.pointwise_egd_iff_ngd_or_pgd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.egd_count_eq_ngd_plus_pgd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.egd_zdr_count_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.egd_count_eq_length_minus_zdr_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.deltaSum_cons' does not depend on any axioms
+'PaperAE004.localPassCount_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.globalPassCount_cons' does not depend on any axioms
+'PaperAE004.pointwise_delta_eq_pgd_minus_ngd_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.pointwise_global_minus_local_indicator_eq_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.delta_sum_eq_pgd_count_minus_ngd_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.global_minus_local_count_eq_delta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.global_minus_local_count_eq_pgd_minus_ngd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.zero_signed_delta_iff_ngd_pgd_counts_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.global_count_eq_local_count_iff_ngd_pgd_counts_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.rateMatchedCleanSamples' does not depend on any axioms
+'PaperAE004.rateMatchedCancellingSamples' does not depend on any axioms
+'PaperAE004.rate_matched_clean_sample_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.rate_matched_cancelling_sample_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.same_lpr_gpr_and_delta_sum_different_egd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.pass_rates_do_not_determine_egd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.pass_rates_do_not_determine_defect_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.egd_plus_delta_eq_twice_pgd_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.egd_minus_delta_eq_twice_ngd_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.same_egd_and_delta_sum_imply_same_ngd_pgd_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.same_length_egd_and_delta_sum_imply_same_defect_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.isLocalAndGlobalGreenTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.localAndGlobalGreenCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.pointwise_local_green_iff_lgg_or_ngd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.local_pass_count_eq_lgg_count_plus_ngd_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.ngd_count_le_local_pass_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.local_pass_count_zero_implies_ngd_count_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.ngd_count_positive_implies_local_pass_count_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.DefectPacket' does not depend on any axioms
+'PaperAE004.sameDiagnosticDashboardDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.diagnosticDashboardPrimitiveDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defectPacket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.diagnostic_dashboard_zero_iff_same_local_and_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.diagnostic_dashboard_refines_local_dashboard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.diagnostic_dashboard_separates_all_green_and_lggr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_invariant_on_diagnostic_dashboard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_factors_through_diagnostic_dashboard_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.localRedGlobalRedTriple' does not depend on any axioms
+'PaperAE004.diagnostic_dashboard_zero_implies_defect_packet_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_eq_does_not_imply_diagnostic_dashboard_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.same_defect_packet_can_have_different_local_and_global_verdicts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_does_not_determine_local_pass_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_does_not_determine_global_verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defectPacketWithLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defectPacketWithGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_with_local_eq_iff_diagnostic_dashboard_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_with_global_eq_iff_diagnostic_dashboard_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_plus_local_determines_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_plus_global_determines_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_with_local_factors_through_diagnostic_dashboard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_with_global_factors_through_diagnostic_dashboard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.DefectKind' does not depend on any axioms
+'PaperAE004.defectKind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defectKindWithLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defectKindWithGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_packet_eq_iff_defect_kind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_kind_with_local_eq_iff_diagnostic_dashboard_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_kind_with_global_eq_iff_diagnostic_dashboard_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_kind_plus_local_determines_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_kind_plus_global_determines_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_kind_with_local_factors_through_diagnostic_dashboard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.defect_kind_with_global_factors_through_diagnostic_dashboard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.every_diagnostic_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.every_defect_kind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.nonzero_defect_determines_verdicts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.three_pairwise_distinct_diagnostic_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.bool_dashboard_cannot_be_exact_diagnostic_dashboard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.exact_diagnostic_dashboard_needs_non_bool_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.carrierKernelPD' does not depend on any axioms
+'PaperAE004.carrierKernelPD_zeroRel' does not depend on any axioms
+'PaperAE004.inducedEvaluator' does not depend on any axioms
+'PaperAE004.CarrierBounded' does not depend on any axioms
+'PaperAE004.kernel_constancy' does not depend on any axioms
+'PaperAE004.induced_evaluator_invariant' does not depend on any axioms
+'PaperAE004.carrier_bounded_invariant' does not depend on any axioms
+'PaperAE004.invariant_implies_carrier_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.carrier_bounded_iff_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.verdict_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.witness_fabrication_indistinguishable' does not depend on any axioms
+'PaperAE004.carrier_cannot_separate_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.collapseUnit' does not depend on any axioms
+'PaperAE004.collapse_unit_collides' does not depend on any axioms
+'PaperAE004.witness_fabrication_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.Composed' does not depend on any axioms
+'PaperAE004.jointCarrier' does not depend on any axioms
+'PaperAE004.jointCarrierPD' does not depend on any axioms
+'PaperAE004.localProductComposed' does not depend on any axioms
+'PaperAE004.LocallyGreen' does not depend on any axioms
+'PaperAE004.deltaComposed' does not depend on any axioms
+'PaperAE004.local_product_invariant' does not depend on any axioms
+'PaperAE004.locally_green_class_transport' does not depend on any axioms
+'PaperAE004.green_mixed_forces_negative_defect' does not depend on any axioms
+'PaperAE004.sample_green_mixed_forces_ngd' does not depend on any axioms
+'PaperAE004.green_mixed_strict_pass_gap' depends on axioms: [propext, Quot.sound]
+'PaperAE004.no_downstream_refinement' does not depend on any axioms
+'PaperAE004.kernel_coarsens_under_post' does not depend on any axioms
+'PaperAE004.downstream_cannot_separate_collided_pair' does not depend on any axioms
+'PaperAE004.delta_invariant_of_Eg_invariant' does not depend on any axioms
+'PaperAE004.diagnostic_pair_factors_when_Eg_invariant' depends on axioms: [Quot.sound]
+'PaperAE004.delta_factors_when_Eg_invariant' depends on axioms: [Quot.sound]
+'PaperAE004.Eg_not_invariant_of_mixed' does not depend on any axioms
+'PaperAE004.Eg_no_factor_through_packet_quotient_of_mixed' depends on axioms: [Quot.sound]
+'PaperAE004.delta_differs_on_mixed_class' depends on axioms: [propext, Quot.sound]
+'PaperAE004.delta_no_factor_through_packet_quotient_of_mixed' depends on axioms: [propext, Quot.sound]
+'PaperAE004.demoPi' does not depend on any axioms
+'PaperAE004.demoLocalGreen' does not depend on any axioms
+'PaperAE004.demoGlobal' does not depend on any axioms
+'PaperAE004.demoTraceGreen' does not depend on any axioms
+'PaperAE004.demoTraceRed' does not depend on any axioms
+'PaperAE004.demo_same_joint_class' does not depend on any axioms
+'PaperAE004.demo_locally_green' does not depend on any axioms
+'PaperAE004.demo_mixed' does not depend on any axioms
+'PaperAE004.demo_green_mixed_forces_negative_defect' does not depend on any axioms
+'PaperAE004.demo_Eg_no_factor_through_packet_quotient' depends on axioms: [Quot.sound]
+'PaperAE004.isLRGRTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.isGlobalFailureTriple' does not depend on any axioms
+'PaperAE004.globalFailureCount' does not depend on any axioms
+'PaperAE004.lrgrCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.sample_count_eq_global_pass_add_global_failure' depends on axioms: [propext, Quot.sound]
+'PaperAE004.global_failure_indicator_eq_ngd_add_lrgr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.global_failure_count_eq_ngd_add_lrgr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.one_minus_gpr_eq_ngd_add_lrgr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.ngd_strictly_below_global_failure_iff_lrgr_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.falseRedTwoRecord' does not depend on any axioms
+'PaperAE004.false_red_two_record_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.falseRedStrongFourRecord' does not depend on any axioms
+'PaperAE004.false_red_strong_four_record_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.false_red_strong_four_record_evaluators_nonconstant' does not depend on any axioms
+'PaperAE004.DetectorStructuralClaims' does not depend on any axioms
+'PaperAE004.DetectorStructuralGuard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.classCount_positive_of_member' depends on axioms: [propext, Quot.sound]
+'PaperAE004.ngd_strict_gap_iff_joint_rejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.always_local_pass_failure_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.always_local_pass_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.structural_guard_implies_lrgr_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAE004.structural_guard_implies_ngd_strictly_below_global_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DefectContingency' does not depend on any axioms
+'contingencyAt' does not depend on any axioms
+'ngd_bounds' depends on axioms: [propext, Quot.sound]
+'egd_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'contingencyAt_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DefectContingency.hasMargins' does not depend on any axioms
+'ngd_feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sharp_defect_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'egd_parity' depends on axioms: [propext, Quot.sound]
+'PaperAE004.sample_contingency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bounds_attained_at_100_80_80' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1b_delta_range' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2_phone_identity' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2b_phone_local_passes' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2c_phone_global_passes' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2d_phone_delta_sum' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B2e_phone_ngd_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1_kernel_composition_under_G1_G2_G3' depends on axioms: [propext]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1b_kernel_pair_sum_reindexing_under_G1_G2_G3' depends on axioms: [propext]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1c_g1_set_isomorphism' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.C1d_raw_kernel_composition_under_G1_G2_G3' depends on axioms: [propext, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D1_delta_trichotomy' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D2_defect_corrected_kernel_identity' depends on axioms: [propext]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D3_fully_corrected_kernel_identity' depends on axioms: [propext]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.D4_cancellation_not_pointwise_zero' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E1_ngd_pgd_zdr_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E2_count_gap_eq_delta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E3_local_pass_count_does_not_determine_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E4_local_dashboard_does_not_carry_global_or_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E5_defect_class_semantic_normal_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E6_egd_zero_iff_all_zdr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E7_egd_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E8_signed_defect_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E9_pass_rates_do_not_determine_egd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E10_defect_moment_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E11_ngd_bounded_by_local_pass_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E12_diagnostic_dashboard_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E13_defect_packet_non_sufficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E14_defect_packet_plus_local_determines_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E15_defect_packet_eq_iff_defect_kind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E16_bool_dashboard_cannot_be_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_collision_induces_zero_relation' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E17_carrier_cannot_separate_witness' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E18_global_failure_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.P5_proposal_weighted_composition_under_G1_G2_G3_G4' depends on axioms: [propext]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2_structural_guard_implies_ngd_strictly_below_global_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.H2b_one_minus_gpr_eq_ngd_add_lrgr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I3_local_product_invariant' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I4_green_mixed_forces_negative_defect' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I5_green_mixed_strict_pass_gap' depends on axioms: [propext, Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I6_no_downstream_refinement' does not depend on any axioms
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7a_diagnostic_pair_factors_when_Eg_invariant' depends on axioms: [Quot.sound]
+'n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I7b_Eg_no_factor_through_packet_quotient_of_mixed' depends on axioms: [Quot.sound]

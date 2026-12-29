@@ -19,8 +19,8 @@ import hashlib
 import json
 from dataclasses import dataclass
 
-from omega_engine_operads.domain.operad.colours import ColourSignature
-from omega_engine_operads.domain.operad.planar import compose_colour_signatures
+from omega_engine.moscow.operads.domain.operad.colours import ColourSignature
+from omega_engine.moscow.operads.domain.operad.planar import compose_colour_signatures
 
 KINDS = frozenset({'context', 'generate', 'normalize', 'check', 'repair', 'synthesize'})
 

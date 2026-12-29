@@ -56,7 +56,7 @@ from omega_engine_epistemic_immune_system.domain.safe_pattern import (
 )
 from omega_engine_epistemic_immune_system.domain.thymus import ThymusGate
 from omega_engine_epistemic_immune_system.domain.value_objects import DetectorRule
-from omega_engine_operads.contracts.ddc_code_repair_v1 import (
+from omega_engine.moscow.operads.contracts.ddc_code_repair_v1 import (
     CodeRepairRequestV1,
     LocalCheckV1,
 )

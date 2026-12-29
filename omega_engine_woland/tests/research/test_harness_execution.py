@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pytest
 
-from omega_engine_operads.domain.autopoiesis.learning import canonical, digest
+from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical, digest
 from omega_engine_operations.domain.rop.result import Ok
 from omega_engine_pfp.infrastructure.adapters.harness_budget import HarnessBudgetLedger
 from omega_engine_pfp.infrastructure.adapters.harness_provider import HarnessProvider

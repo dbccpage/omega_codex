@@ -369,22 +369,116 @@ theorem applyItem_preserves_wf {r r' : Regime} {it : Item}
           exact hf
       · cases happ
 
-/-- Applying a candidate delta preserves regime well-formedness. -/
-theorem applyDelta_preserves_wf {δ : List Item} {r r' : Regime}
-    (hwf : r.wf) (happ : applyDelta r δ = some r') : r'.wf := by
+theorem applyItem_eq_stepE (r : Regime) (it : Item) :
+    applyItem r it = stepE r it.toEvent := by
+  cases it <;> rfl
+
+theorem applyDelta_eq_replayE (r : Regime) (δ : List Item) :
+    applyDelta r δ = replayE (δ.map Item.toEvent) r := by
   induction δ generalizing r with
-  | nil =>
-      cases happ
-      exact hwf
+  | nil => rfl
   | cons it rest ih =>
-      simp only [applyDelta, List.foldlM_cons] at happ
-      cases hit : applyItem r it with
-      | none =>
-          rw [hit] at happ
-          cases happ
-      | some mid =>
-          rw [hit] at happ
-          exact ih (applyItem_preserves_wf hwf hit) happ
+    simp only [applyDelta, replayE, List.map_cons, List.foldlM_cons, ← applyItem_eq_stepE]
+    cases h : applyItem r it with
+    | none => rfl
+    | some mid => exact ih mid
+
+/-- Applying a single candidate item preserves regime well-formedness
+(delegates to `stepE_preserves_wf`). -/
+theorem applyItem_preserves_wf {r r' : Regime} {it : Item}
+    (hwf : r.wf) (happ : applyItem r it = some r') : r'.wf :=
+  stepE_preserves_wf hwf ((applyItem_eq_stepE r it).symm.trans happ)
+
+/-- Applying a candidate delta preserves regime well-formedness
+(delegates to `replayE_preserves_wf`). -/
+theorem applyDelta_preserves_wf {δ : List Item} {r r' : Regime}
+    (hwf : r.wf) (happ : applyDelta r δ = some r') : r'.wf :=
+  replayE_preserves_wf hwf ((applyDelta_eq_replayE r δ).symm.trans happ)
+
+/-- Datum count is monotone non-decreasing across `applyDelta`. -/
+theorem applyItem_data_le {r s : Regime} {it : Item} (h : applyItem r it = some s) :
+    r.data ≤ s.data := by
+  cases it with
+  | newDatum => cases h; exact Nat.le_succ r.data
+  | newForm a =>
+    simp only [applyItem] at h
+    split at h
+    · cases h; exact Nat.le_refl _
+    · cases h
+  | newInst f args =>
+    simp only [applyItem] at h
+    split at h
+    · cases h; exact Nat.le_refl _
+    · cases h
+  | newRuleAll f =>
+    simp only [applyItem] at h
+    split at h
+    · cases h; exact Nat.le_refl _
+    · cases h
+
+theorem applyDelta_data_le {r s : Regime} {δ : List Item}
+    (h : applyDelta r δ = some s) : r.data ≤ s.data := by
+  induction δ generalizing r with
+  | nil => cases h; exact Nat.le_refl _
+  | cons it rest ih =>
+    simp only [applyDelta, List.foldlM_cons] at h
+    cases hit : applyItem r it with
+    | none => rw [hit] at h; cases h
+    | some mid =>
+      rw [hit] at h
+      exact Nat.le_trans (applyItem_data_le hit) (ih h)
+
+/-- With no admitted instances, every pair of data is collapsed (pure
+`DerivationBasic` form used by `GrammarMinimum` without importing R5 `Inertia`). -/
+theorem collapsed_of_empty_insts (r : Regime) (hi : r.insts = []) (d d' : Nat) :
+    collapsed r d d' := by
+  intro c _
+  constructor <;> intro h <;> cases h with
+  | inl hm => rw [hi] at hm; cases hm
+  | inr hr => exact Or.inr hr
+
+/-- Appending instances that mention neither `d` nor `d'` preserves collapse
+(pure `DerivationBasic` mention lemma used by `GrammarMinimum` without importing R5 `Mention`). -/
+theorem collapsed_append_irrelevant (r : Regime) (extra : List Inst) (d d' : Nat)
+    (hd : ∀ p ∈ extra, d ∉ p.2) (hd' : ∀ p ∈ extra, d' ∉ p.2) :
+    collapsed { r with insts := r.insts ++ extra } d d' ↔ collapsed r d d' := by
+  have plug_mem (c : Ctx) (hc : none ∈ c.slots) (x : Nat)
+      (hx : ∀ p ∈ extra, x ∉ p.2) :
+      plug c x ∈ r.insts ++ extra ↔ plug c x ∈ r.insts := by
+    have hm : x ∈ (plug c x).2 := List.mem_map.mpr ⟨none, hc, rfl⟩
+    constructor
+    · intro h
+      rcases List.mem_append.mp h with h1 | h2
+      · exact h1
+      · exact False.elim (hx (plug c x) h2 hm)
+    · exact fun h => List.mem_append.mpr (Or.inl h)
+  have deriv_iff (c : Ctx) (hc : none ∈ c.slots) (x : Nat)
+      (hx : ∀ p ∈ extra, x ∉ p.2) :
+      derivable { r with insts := r.insts ++ extra } (plug c x) ↔
+        derivable r (plug c x) := by
+    unfold derivable
+    exact or_congr_left (plug_mem c hc x hx)
+  have wf_iff (c : Ctx) :
+      wfCtx { r with insts := r.insts ++ extra } c ↔ wfCtx r c := Iff.rfl
+  constructor
+  · intro h c hwf
+    have hc := h c ((wf_iff c).mpr hwf)
+    exact (deriv_iff c hwf.2.2.1 d hd).symm.trans (hc.trans (deriv_iff c hwf.2.2.1 d' hd'))
+  · intro h c hwf
+    have hwf' := (wf_iff c).mp hwf
+    exact (deriv_iff c hwf'.2.2.1 d hd).trans ((h c hwf').trans (deriv_iff c hwf'.2.2.1 d' hd').symm)
+
+#print axioms insertNew_idempotent
+#print axioms separable_not_collapsed
+#print axioms stepE_preserves_wf
+#print axioms replayE_preserves_wf
+#print axioms applyItem_eq_stepE
+#print axioms applyDelta_eq_replayE
+#print axioms applyItem_preserves_wf
+#print axioms applyDelta_preserves_wf
+#print axioms applyDelta_data_le
+#print axioms collapsed_of_empty_insts
+#print axioms collapsed_append_irrelevant
 
 /-- Key collapse lemma: with no admitted instances, derivability depends
 only on the form, hence every pair of data is observationally collapsed

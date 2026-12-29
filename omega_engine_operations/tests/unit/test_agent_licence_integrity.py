@@ -11,7 +11,7 @@ import re
 
 import pytest
 
-from omega_engine_operads.infrastructure.fs_reader import (
+from omega_engine.moscow.operads.infrastructure.fs_reader import (
     FRONTMATTER_REGEX,
     parse_skill_frontmatter,
 )

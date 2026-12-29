@@ -12,7 +12,7 @@ from omega_engine_operations.domain.cicd.workflow_graph_audit import (
     WorkflowHostFailure,
     register_workflow_validator,
 )
-from omega_engine_operads.infrastructure.workflow_loader import (
+from omega_engine.moscow.operads.infrastructure.workflow_loader import (
     WorkflowError,
     unknown_operations,
     validate_all,

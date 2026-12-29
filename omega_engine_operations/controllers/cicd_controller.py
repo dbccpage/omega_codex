@@ -107,7 +107,7 @@ class CicdController:
     ) -> tuple[LocalCiExecutionReceiptV3, tuple[GateResult, ...]]:
         """Execute all active gates, construct receipt, and optionally write atomic report."""
         if pre_clean_teamwork:
-            from omega_engine_operads.frontend.cli.harvest_cli import run_harvest_cli
+            from omega_engine.moscow.operads.frontend.cli.harvest_cli import run_harvest_cli
 
             exit_code = run_harvest_cli(["pre-clean-teamwork", "--clear-after"])
             if exit_code != 0:

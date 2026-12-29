@@ -24,7 +24,7 @@ from omega_engine_epistemic_immune_system.tests.unit.test_immune_admission_use_c
     hit_for,
 )
 from omega_engine_epistemic_immune_system.use_cases.guard_activation import activate_learned_guard
-from omega_engine_operads.infrastructure.storage.receipt_ledger import (
+from omega_engine.moscow.operads.infrastructure.storage.receipt_ledger import (
     GENESIS_DIGEST,
     ReceiptLedger,
 )

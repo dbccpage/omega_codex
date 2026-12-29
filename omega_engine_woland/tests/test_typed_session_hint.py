@@ -43,8 +43,8 @@ def test_registered_host_only_hint_executes_actual_checker_and_preserves_source(
 
 
 def test_selected_hint_is_an_actual_child_in_existing_native_composition(tmp_path):
-    from omega_engine_operads.skill_operad.resolver.native_runtime import run_native
-    from omega_engine_operads.skill_operad.skill_compiler.op_inventory import (
+    from omega_engine.moscow.operads.skill_operad.resolver.native_runtime import run_native
+    from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import (
         OpInventory, OpSpec, SkillDecomposition, Wire,
     )
     request, checker, calls = request_and_checker(tmp_path)

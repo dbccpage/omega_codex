@@ -1,0 +1,36 @@
+{
+  "schema_version": "omega.pfp.work-prices.v1",
+  "authority_effect": "None",
+  "unit": "integer micro-USD per million tokens (1 USD = 1000000 micro-USD); no floats anywhere",
+  "purpose": "Prices the work lane reserves against. A model that is not listed here is refused WORK_MODEL_UNPRICED. Reservation = ceil(input_bound * input_price / 1e6) + ceil(max_tokens * output_price / 1e6), where input_bound is the request body bytes plus 4096 (omega_woland anthropic worst_case).",
+  "source": "Copied from omega_engine_pfp/fixtures/empirical/anthropic_pricing_20261015.json (official pricing documentation read 2026-10-15; the engine's own run could not re-read it). Cross-checked 2026-11-06 against the Claude API pricing table cached 2026-10-06 (Haiku 5.5 $0.10/$0.50, Sonnet 5.5 $2/$10, Opus 5.5 $4/$20 per MTok): all three agree. Haiku 5.5 prices prompts over 100K tokens at $0.50/$2.50, which this file does not model, so keep Haiku off the work lane or re-price before use. stale_after_utc is the engine's own review date, not the provider's: after it every work call is refused WORK_MODEL_UNPRICED until this file is re-observed.",
+  "observations": [
+    {
+      "model_deployment_id": "claude-haiku-5-5",
+      "input_microusd_per_mtok": 100000,
+      "output_microusd_per_mtok": 500000,
+      "effective_from_utc": "2026-10-15T17:55:41.762120Z",
+      "observed_at_utc": "2026-10-15T17:55:41.762120Z",
+      "stale_after_utc": "2027-02-06T00:00:00.000000Z",
+      "evidence_digest": "sha256:2962fab7fd893dc5cdbeed95bd523b35adef1da94cc9156bd94fcef5aa61cf50"
+    },
+    {
+      "model_deployment_id": "claude-sonnet-5-5",
+      "input_microusd_per_mtok": 2000000,
+      "output_microusd_per_mtok": 10000000,
+      "effective_from_utc": "2026-10-15T17:55:41.762120Z",
+      "observed_at_utc": "2026-10-15T17:55:41.762120Z",
+      "stale_after_utc": "2027-02-06T00:00:00.000000Z",
+      "evidence_digest": "sha256:8dff6913cc2fdd90c426aed43d4624e9ae7a38c2aa16bfd734d343fa2a4c44d8"
+    },
+    {
+      "model_deployment_id": "claude-opus-5-5",
+      "input_microusd_per_mtok": 4000000,
+      "output_microusd_per_mtok": 20000000,
+      "effective_from_utc": "2026-10-15T17:55:41.762120Z",
+      "observed_at_utc": "2026-10-15T17:55:41.762120Z",
+      "stale_after_utc": "2027-02-06T00:00:00.000000Z",
+      "evidence_digest": "sha256:d843a0bead0e0b4700bb96a4cebfc17f4c67da4e40000144dde9a8884686c7c5"
+    }
+  ]
+}

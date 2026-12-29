@@ -5,6 +5,12 @@ AuthorityEffect: None.
 
 # The beginning as one occurrence with unglued ends
 
+AuthorityEffect: None.
+
+External root note: `WitnessedDifference.PointingFloor` lives at
+`fm/lean/Math/WitnessedDifference/PointingFloor.lean` (registered in
+`fm/lean/lakefile.toml`, outside the `fm/lean/Aleph` address manifest).
+
 Source: `research/cosmos_beginning/CosmosBeginningChecks.lean`, the check file of the note
 `research/cosmos_beginning/FIRST_50_STEPS.md` (2026-11-11). Its statements are taken over
 with their proofs, with these changes: the definitions `qRel`, `endS`, `endT` and `glue` are
@@ -188,8 +194,18 @@ theorem collapse_not_rehousing :
   ⟨(quiver_irrefl_iff endS endT).mpr own_ends_noloop,
    fun h => h () (merge_makes_loop endS endT collapse () rfl)⟩
 
+/-- Surjectivity of `j` transfers support forward without requiring injectivity. -/
+theorem rehouse_supported_of_surj {Oc V V' : Type} (s t : Oc → V) (j : V → V')
+    (hs : Supported s t) (hon : ∀ v', ∃ x, j x = v') :
+    Supported (fun o => j (s o)) (fun o => j (t o)) := by
+  intro v'
+  obtain ⟨x, hx⟩ := hon v'
+  obtain ⟨o, e | e⟩ := hs x
+  · exact ⟨o, Or.inl ((congrArg j e).trans hx)⟩
+  · exact ⟨o, Or.inr ((congrArg j e).trans hx)⟩
+
 /-- After an injective re-housing every place is an end exactly when the original was
-supported and the map reaches every place. -/
+supported and the map reaches every place. (Injectivity `hj` is used only in `→`.) -/
 theorem rehouse_supported_iff {Oc V V' : Type} (s t : Oc → V) (j : V → V')
     (hj : ∀ x y, j x = j y → x = y) :
     Supported (fun o => j (s o)) (fun o => j (t o)) ↔
@@ -205,11 +221,8 @@ theorem rehouse_supported_iff {Oc V V' : Type} (s t : Oc → V) (j : V → V')
       obtain ⟨o, e | e⟩ := h v'
       · exact ⟨s o, e⟩
       · exact ⟨t o, e⟩
-  · rintro ⟨hs, hon⟩ v'
-    obtain ⟨x, hx⟩ := hon v'
-    obtain ⟨o, e | e⟩ := hs x
-    · exact ⟨o, Or.inl ((congrArg j e).trans hx)⟩
-    · exact ⟨o, Or.inr ((congrArg j e).trans hx)⟩
+  · rintro ⟨hs, hon⟩
+    exact rehouse_supported_of_surj s t j hs hon
 
 /-! ## One occurrence with unglued ends is an initial pointed witnessed relation -/
 
@@ -359,18 +372,16 @@ theorem bill_leaves_open :
 theorem ne_forced : Forced beginningBill (fun P => P.a ≠ P.b) :=
   fun P hP e => hP P.a (e ▸ P.w)
 
-/-- The beginning is in every model of its bill, injectively. -/
+/-- The beginning is in every model of its bill, injectively (delegates to
+`d2_map_injective`). -/
 theorem beginning_embeds (T : PtdRel) (hT : beginningBill T) (h : Hom oneOcc T) :
     ∀ x y : oneOcc.X, h.f x = h.f y → x = y := by
-  have hne : T.a ≠ T.b := ne_forced T hT
+  let g : Hom d2 oneOcc :=
+    ⟨fun b => ((), b), rfl, rfl, by
+      rintro x y ⟨hx, hy⟩; subst hx; subst hy; exact quiver_token endS endT ()⟩
   rintro ⟨u, b⟩ ⟨u', b'⟩ e
-  cases u
-  cases u'
-  cases b <;> cases b'
-  · rfl
-  · exact absurd ((h.ha.symm.trans e).trans h.hb) hne
-  · exact absurd ((h.hb.symm.trans e).trans h.ha) (fun k => hne k.symm)
-  · rfl
+  cases u; cases u'
+  exact congrArg (fun k => ((), k)) (d2_map_injective hT (comp h g) b b' e)
 
 /-! ## A step that strictly raises a count is again a one-way difference -/
 
@@ -415,6 +426,19 @@ def oneOccWitness : Aleph.Relation.Witnessed oneOcc.X :=
 
 theorem oneOccWitness_endpoints : oneOccWitness.left ≠ oneOccWitness.right :=
   Aleph.Relation.witnessed_endpoints_ne oneOccWitness
+
+#print axioms ofEnds_injective
+#print axioms ofEnds_onto_iff_supported
+#print axioms rehouse_rel
+#print axioms rehouse_irrefl
+#print axioms rehouse_supported_of_surj
+#print axioms rehouse_supported_iff
+#print axioms oneOcc_initial
+#print axioms oneOcc_iso_d2
+#print axioms twoOcc_not_initial
+#print axioms beginning_embeds
+#print axioms step_oneway
+#print axioms step_carries_beginning
 
 end WitnessedDifference.Beginning
 

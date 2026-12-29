@@ -80,7 +80,7 @@ from omega_engine_pfp.domain.ports.pfp_ports import (
     PfpLlmProviderPort,
 )
 from omega_engine_pfp.domain.shared_kernel.result import TerminalStatus
-from omega_engine_operads.ffi import RustOperadHost
+from omega_engine.moscow.operads.ffi import RustOperadHost
 from omega_engine_pfp.domain.prompts.prompts import PromptPacket
 from omega_engine_pfp.domain.stages.stages import (
     ChallengeReplay,

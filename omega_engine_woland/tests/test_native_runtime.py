@@ -4,7 +4,7 @@ import json
 from fractions import Fraction
 from pathlib import Path
 
-from omega_engine_operads.application.woland_instruction_admission import (
+from omega_engine.moscow.operads.application.woland_instruction_admission import (
     ordered_bodies_digest,
 )
 from omega_engine_operations.domain.rop.result import Ok

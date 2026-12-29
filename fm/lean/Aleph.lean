@@ -18,13 +18,14 @@ import Aleph.«0.0.2.3.3.PositiveApartness»
 import Aleph.«0.0.2.2.0.DifferenceVocabulary»
 import Aleph.«0.1.0.0.0.ExtensionLabels»
 import Aleph.«0.1.1.0.0.GeneratedCounting»
+import Aleph.«0.1.1.0.1.PairQuotient»
 import Aleph.«0.1.1.1.0.TallyArithmetic»
 import Aleph.«0.1.1.2.0.SignedDifference»
 import Aleph.«0.1.1.3.0.RatioResidual»
 import Aleph.«0.1.2.0.0.TwoPointIndexObstruction»
 import Aleph.«0.1.3.0.0.ExtensionMinimum»
 import Aleph.«0.1.3.1.0.GrammarMinimum»
-import Aleph.«0.1.3.2.0.ContextualRepair»
+import Aleph.«0.2.5.0.15.ContextualRepair»
 import Aleph.«0.1.3.3.0.InstrumentCosts»
 import Aleph.«0.1.3.4.0.MinimumTransfer»
 import Aleph.«0.1.4.0.0.SeparationProgress»
@@ -143,6 +144,7 @@ import Aleph.«0.4.1.13.8.ContextGraphBoundary»
 import Aleph.«0.4.1.13.9.PairwiseGlobalObstruction»
 import Aleph.«0.4.1.13.10.CochainBoundary»
 import Aleph.«0.4.1.13.11.CoveringHigherSynthesis»
+import Aleph.«0.4.1.13.12.CoupledEdgeKernels»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»
@@ -210,6 +212,8 @@ import Aleph.«0.8.4.1.0.UnaryGrammarWords»
 import Aleph.«0.9.0.0.0.AxiomReport»
 import Aleph.«1.9.0.0.0.AbsorbedInit»
 import Aleph.«0.9.1.0.0.AnaPaperAdapters»
+import Aleph.«0.9.1.0.1.AuthIncompleteness»
+import Aleph.«0.9.1.0.2.GenerativeReconstruction»
 
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 import Aleph.«0.0.2.5.1.ApartFirst»
@@ -474,6 +478,7 @@ import Aleph.«1.2.0.0.50.VerdictMinimum»
 import Aleph.«1.2.0.0.51.WarrantHistories»
 import Aleph.«1.2.0.0.52.WitnessedComparison»
 import Aleph.«1.2.0.0.53.ProfilePreorderBridge»
+import Aleph.«1.2.0.0.74.EncounterVocabulary»
 import Aleph.«1.2.0.1.0.LooseFileAxioms»
 import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 import Aleph.«1.1.0.0.198.FiniteDistinction»

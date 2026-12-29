@@ -29,7 +29,7 @@ from omega_engine_woland.domain.native_gate_check import (
     native_response_semantics,
     validate_typed_primary_outcome,
 )
-from omega_engine_operads.skill_operad.resolver.resolver import (
+from omega_engine.moscow.operads.skill_operad.resolver.resolver import (
     CheckedOccurrenceRejection,
     InvocationSnapshot,
 )

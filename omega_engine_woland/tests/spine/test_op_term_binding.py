@@ -21,11 +21,11 @@ def action_for(role):
 
 @pytest.fixture
 def native_spy(monkeypatch):
-    from omega_engine_operads.skill_operad.resolver import native_runtime
+    from omega_engine.moscow.operads.skill_operad.resolver import native_runtime
     calls = []
     def validate(inventory, wire, **kwargs):
         calls.append(wire)
-        from omega_engine_operads.skill_operad.skill_compiler.op_inventory import wire_term
+        from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import wire_term
         wire_term(wire, {op.op_id: op for skill in inventory.skills for op in skill.ops})
         return {'status': 'VALID', 'term_id': 't' * 64, 'inventory_sha256': 'i' * 64,
             'operation_ids': [wire.op], 'leaves': ['State'],

@@ -20,7 +20,7 @@ _SYNC_PATH = (
 )
 _PARSER_PATH = (
     _REPO
-    / "omega_engine_operads"
+    / "omega_engine/moscow/operads"
     / "infrastructure"
     / "lossless_skill_parser.py"
 )

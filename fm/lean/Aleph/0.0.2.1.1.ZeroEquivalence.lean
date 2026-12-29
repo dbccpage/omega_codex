@@ -7,6 +7,8 @@ AuthorityEffect: None.
 Zero-equivalence and specified descent, reconstructed using Lean core.
 The carrier, values, equality, equivalence laws, and preservation target are
 explicit inputs. No endpoint, representative selector, or evaluator is supplied.
+Axioms used in this module include `propext`, `funext`, and `Quot.sound`
+(recorded via `#print axioms` at the end of the file).
 -/
 set_option autoImplicit false
 
@@ -231,6 +233,13 @@ theorem pair_of_reads_does_not_descend (S : Setoid α)
   refine ⟨(unary_descends_iff S φ).mpr hφ, ?_⟩
   intro h
   exact unary_no_factor_of_witness S ψ hxy hne ((pair_descends_iff S φ ψ).mp h).2
+
+/-- Deprecated compatibility alias for `pair_descent_partial_obstruction`.
+Do not read this as a sheaf/cochain LGGR theorem. -/
+abbrev localGreenGlobalRed_pair_obstruction (S : Setoid α)
+    (φ : α → γ) (ψ : α → η) (hφ : UnaryCongruent S φ)
+    {x y : α} (hxy : S.r x y) (hne : ψ x ≠ ψ y) :=
+  pair_descent_partial_obstruction S φ ψ hφ hxy hne
 
 /-- Re-encoding remembers precisely the equivalence relation. -/
 def fromSetoid (S : Setoid α) : Kernel α Prop where

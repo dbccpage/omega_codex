@@ -105,13 +105,14 @@ Review-only; outside deletion scope. Full per-file census (path/size/blob/role/c
 | Folder DDA contract pair (`contracts_dda_packets_v1_0_0`) | 2 | **cited-in-paper-only** — four-axis separation |
 | All remaining packets | 516 | **cited-in-paper-only at family level / not individually cited** — skimmed-not-read in census (roles from `title:` fields only); no ANA-054 claim rests on any of them; nothing absorbed, nothing deleted |
 
-## 8. `code/rust/omega_engine/` (7 files at base) — D1 PENDING
+## 8. `code/rust/omega_engine/` (7 files at base) — absorbed and deleted (2026-12-28)
 
 Per-file list: `crosswalk_appendix_trees23_code.md`.
 
 | Group | Files | Disposition |
 |---|---:|---|
-| `moscow/operads/Cargo.toml`, `src/lib.rs`, `src/parity.rs`, `src/subcolours.rs`, `src/woland_swarm_operad.rs`, `tests/parity_vectors.rs`, `tests/woland_swarm_operad.rs` | 7 | **PENDING** — D1 Rust crosswalk not received at finalization. Interim disposition: **held**; interim owner of record: crate `omega_moscow_operads` (owners.md §2.1, PolyForm-Noncommercial-1.0.0). No absorption or coverage is claimed |
+| `moscow/operads/Cargo.toml`, `src/subcolours.rs` | 2 | **absorbed-into** `rust/` (`ana054_operads`); deleted in PR #1771 (`DELETION_EXECUTION.md`) |
+| `moscow/operads/src/lib.rs`, `src/parity.rs`, `src/woland_swarm_operad.rs`, `tests/parity_vectors.rs`, `tests/woland_swarm_operad.rs` | 5 | **absorbed-into** `code/` (`omega_moscow_operads` crate, re-exporting `ana054_operads::subcolours`); `code/rust/omega_engine/` deleted (2026-12-28) |
 
 ## 9. Lean kernel — D2 PENDING
 
@@ -130,4 +131,4 @@ Per-file list: `crosswalk_appendix_trees23_code.md`.
 | 5 `operators/` | 11 | 0 | 0 | 11 | 0 | 0 (out of scope) |
 | 6 `operad_theory/` (govt) | 1 | 0 | 0 | 1 | 0 | 0 (out of scope) |
 | 7 `_law/40_packets/` | 578 | 0 | 20 (in substance) | 578 | 0 | 0 (out of scope) |
-| `code/rust/omega_engine/` | 7 | 0 | 0 | 0 | 7 (PENDING D1) | 0 |
+| `code/rust/omega_engine/` | 7 | 7 (2 in `rust/`, 5 in `code/`) | 0 | 0 | 0 | 7 (deleted after absorption) |

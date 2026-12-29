@@ -140,7 +140,11 @@ theorem demand_descends_to_realized_fibers {X : Type u} {R : Type v} {Q : Type w
   · intro a
     rfl
 
-/-- A demand decodes from the realized-report quotient iff it is constant on report fibers. -/
+/-- A demand decodes from the realized-report quotient iff it is constant on report fibers.
+Note: this theorem uses `Quot.sound` and produces a map from `RealizedReportFiber pi`,
+not from the full codomain `R` (`Factors pi need`). See `factors_of_fiber_constant_of_section`
+and `factors_of_fiber_constant_of_decidable_image` for the extra hypotheses required to
+extend to `Factors pi need` (and `empty_source_no_factors` for why they cannot be dropped). -/
 theorem realized_fiber_decode_iff {X : Type u} {R : Type v} {Q : Type w}
     (pi : Report X R) (need : Demand X Q) :
     (∃ decode : RealizedReportFiber pi → Q,
@@ -332,6 +336,9 @@ theorem empty_source_no_factors :
 #print axioms empty_source_no_factors
 #print axioms demand_descends_to_realized_fibers
 #print axioms realized_fiber_decode_iff
+#print axioms fiber_constant_of_no_O_decidable
+#print axioms factors_of_fiber_constant_of_section
+#print axioms factors_of_fiber_constant_of_decidable_image
 
 
 /-- Bridge: MinusOne's kernel obstruction and the functional obstruction

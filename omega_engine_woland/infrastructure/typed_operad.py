@@ -10,21 +10,21 @@ from pathlib import Path
 from omega_engine_pfp.domain.prompts.prompts import PromptPacket
 from pydantic import BaseModel
 
-from omega_engine_operads.application.commands.compile_catalog import (
+from omega_engine.moscow.operads.application.commands.compile_catalog import (
     operation_content_digest,
 )
-from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes
-from omega_engine_operads.domain.entities.operation_v3 import (
+from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes
+from omega_engine.moscow.operads.domain.entities.operation_v3 import (
     OperationV3,
     PortSpecV3,
 )
-from omega_engine_operads.domain.value_objects.content_digest import ContentDigest
-from omega_engine_operads.domain.value_objects.identifier import (
+from omega_engine.moscow.operads.domain.value_objects.content_digest import ContentDigest
+from omega_engine.moscow.operads.domain.value_objects.identifier import (
     ColourId,
     OperationId,
     SchemaRef,
 )
-from omega_engine_operads.domain.value_objects.lifecycle_facets import (
+from omega_engine.moscow.operads.domain.value_objects.lifecycle_facets import (
     DeclarationFacet,
     ExecutorBindingFacet,
     SchemaBindingFacet,
@@ -32,14 +32,14 @@ from omega_engine_operads.domain.value_objects.lifecycle_facets import (
     TermsFacet,
     ValidationFacet,
 )
-from omega_engine_operads.skill_operad.resolver.native_runtime import run_native
-from omega_engine_operads.skill_operad.resolver.resolver import (
+from omega_engine.moscow.operads.skill_operad.resolver.native_runtime import run_native
+from omega_engine.moscow.operads.skill_operad.resolver.resolver import (
     ExecutionResult,
     Refusal,
     RunReceipt,
     digest,
 )
-from omega_engine_operads.skill_operad.skill_compiler.op_inventory import (
+from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import (
     HostBinding,
     OpInventory,
     OpSpec,

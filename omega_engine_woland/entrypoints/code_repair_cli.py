@@ -6,7 +6,7 @@ import argparse
 import json
 from pathlib import Path
 
-from omega_engine_operads.contracts.ddc_code_repair_v1 import CodeRepairRequestV1
+from omega_engine.moscow.operads.contracts.ddc_code_repair_v1 import CodeRepairRequestV1
 from omega_engine_woland.infrastructure.ddc_code_repair import CodeRepairRuntime
 from omega_engine_woland.infrastructure.estates.oeeis_immune import OeeisImmuneAdapter
 from omega_engine_woland.infrastructure.estates.prompt_civ_genealogy import (

@@ -2,7 +2,7 @@
 
 import json
 
-from omega_engine_operads.domain.autopoiesis.research import HarnessCandidateV1
+from omega_engine.moscow.operads.domain.autopoiesis.research import HarnessCandidateV1
 
 
 SEARCH = """import math,random

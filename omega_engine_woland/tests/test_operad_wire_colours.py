@@ -14,7 +14,7 @@ import pytest
 from omega_engine_operating_system.adapters.rust_host.ffi import RustSymbolGameHost
 from omega_engine_operations.domain.rop.result import Ok
 from omega_engine_pfp.domain.shared_kernel.result import TerminalStatus as PfpTerminalStatus
-from omega_engine_operads.domain.pfp_operad.specification import SourceByteSpan, SourceDocument
+from omega_engine.moscow.operads.domain.pfp_operad.specification import SourceByteSpan, SourceDocument
 from omega_engine_woland.domain.evidence import CandidateCheckV1, CheckerVerdict, MeasurementStatus
 from omega_engine_woland.infrastructure.operad_contracts import (
     CochainDefect,
@@ -282,7 +282,7 @@ def test_a_checker_receipt_without_the_defect_identity_cannot_observe_residual(a
 
 def test_new_wire_colour_ports_bind_distinct_models_without_changing_the_coarse_catalog():
     from omega_engine_woland.infrastructure.typed_operad import wire_colour_ports
-    from omega_engine_operads.domain.ddc_execution.constants import (
+    from omega_engine.moscow.operads.domain.ddc_execution.constants import (
         ADMITTED_FINITE_COLOURS,
     )
 

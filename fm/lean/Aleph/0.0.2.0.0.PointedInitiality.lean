@@ -5,6 +5,8 @@ AuthorityEffect: None.
 
 # Pointed initiality: unique maps out of the oriented two-point witness
 
+AuthorityEffect: None.
+
 Source: 19L57G1 at revision 217130a61a1c591d42f746f7508ffa27b6f7b03b, path
 `lean4/Derivation/PrimitiveCats.lean` (`d2_initial`, `initials_iso`, `s2_no_hom_to_d2`,
 `larger_not_initial`, `pointed_rigid`, `wideObj`, `bigObj`, `ptd_on_every_larger_carrier`)
@@ -332,6 +334,30 @@ def witnessed (P : PtdRel) (h : Irrefl P.r) : Aleph.Relation.Witnessed P.X :=
 
 theorem witnessed_endpoints (P : PtdRel) (h : Irrefl P.r) : P.a ≠ P.b :=
   Aleph.Relation.witnessed_endpoints_ne (witnessed P h)
+
+#print axioms initial_unique
+#print axioms initial_unique_endo
+#print axioms initial_of_iso
+#print axioms oriented_rigid
+#print axioms d2_unique_endo
+#print axioms d2_map_not_injective_into_loop
+#print axioms s2_not_initial
+#print axioms wideHomA_ne_wideHomB
+#print axioms larger_not_initial
+#print axioms wideObj_succ_two_distinct
+#print axioms pointed_rigid
+#print axioms swap_preserves_s2
+#print axioms swap_not_hom_s2
+#print axioms initial_carrier_bool
+#print axioms initial_toBool_unique
+#print axioms initial_a_ne_b
+#print axioms initial_edge_iff
+#print axioms wideObj_zero_initial
+#print axioms wideObj_zero_morphisms_equal
+#print axioms wideObj_initial_iff
+#print axioms wideObj_irrefl
+#print axioms ptd_on_every_larger_carrier
+#print axioms witnessed_endpoints
 
 end Aleph.PointedRelations
 

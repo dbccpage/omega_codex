@@ -12,17 +12,12 @@ abstract: |
   finite Boolean model with local evaluators, a global evaluator, and their
   signed disagreement. The negative value is exactly the local-green/global-red
   configuration. A weak representation that recovers the global verdict does
-  not imply evaluator factorization, while product sufficiency—requiring the
-  recovered global coordinate to equal the local-pass product—is equivalent to
-  factorization. Agreement of the local product with the global verdict is
-  not, by itself, a passing outcome. We separate this arithmetic from three
-  declared governance prerequisites and formalize the carrier obstruction: a
-  global evaluator
-  varying inside a local carrier class cannot factor through the corresponding
-  quotient, formalizing the standard requirement that functions descending to
-  equivalence classes respect their identifications. Lean 4 checks the finite
-  theorems; Python supplies executable audits, falsifiers, figures, and a
-  tested notebook.
+  not imply evaluator factorization. Given that recovery, equality of the
+  stored bit with the local product is equivalent to factorization.
+  Agreement includes joint rejection. Three supplied flags separately
+  describe governance readiness. The global evaluator descends to the
+  joint carrier quotient exactly when it is constant on each class.
+  Lean checks these results. Python supplies executable examples.
 ---
 
 ## 1. The composition problem
@@ -60,7 +55,7 @@ Because both terms are Boolean,
 
 Lean evidence: claim-ledger row **M1**.
 
-The four Boolean inputs have distinct readings:
+The four pairs of Boolean values have the following readings.
 
 - \((E_G,L)=(0,1)\) gives \(\Delta_E=-1\): every local evaluator
   passes and the global evaluator fails.
@@ -100,14 +95,11 @@ Lean evidence: claim-ledger row **M2**.
 
 ### 2.2 Weak representation does not imply factorization
 
-Let a boundary representation be
-
-\[
-R(x)=(E_1(x),E_2(x),E_G(x)).
-\]
-
-Call it *weakly sufficient* when its third coordinate recovers \(E_G\). This
-condition says nothing about whether \(E_G=E_1E_2\).
+Let \(R(x)=(r_1(x),r_2(x),r_3(x))\) be a supplied Boolean report.
+Weak recovery at \(x\) means \(r_3(x)=E_G(x)\). Storing the global bit
+directly makes this true by construction. The first two coordinates need
+not equal the local bits. This condition alone puts no restriction on
+\(E_G(x)\) relative to the local product.
 
 **Proposition 2.** Weak sufficiency, an owner flag, and temporal coherence do
 not imply evaluator factorization.
@@ -135,21 +127,18 @@ R_3=E_1E_2 \quad\Longleftrightarrow\quad E_G=E_1E_2.
 The Python census evaluates this equivalence on every 8-bit Boolean boundary.
 Lean evidence: claim-ledger row **M4**.
 
-Four readings stay distinct. Weak recovery, used by Proposition 2 and by
-**M4**, says only that the third coordinate of \(R\) equals \(E_G\).
-Representational sufficiency is the stronger statement that some decoder
-exists. In `fm/lean/Aleph/0.0.0.0.3.Obstruction.lean`,
-`Aleph.Obstruction.Factors` is the existence of a map \(d\) such that
-\(d(\pi(a))\) equals the demand at every source element. Product sufficiency,
-already stated above, requires the recovered global coordinate to equal the
-local product; under weak recovery that is evaluator factorization (**M4**).
-Carrier obstruction is the statement that equal reports and unequal demands
-cannot have such a decoder. The same Lean file defines `O` by
-\(\pi(a)=\pi(b)\) and unequal demands, and `O_blocks_factors` concludes that
-`Factors` fails. This package does not import Aleph, so those names are
-citations of declarations that were read. They are not a reduction checked
-inside this Lean project. **M3** and **M4** remain the Boolean statements of
-this paper.
+There are two different quantifiers here. Recovery at one record makes
+no claim about the others. If the third bit recovers the verdict at
+**every** record, projection onto that bit gives a decoder for the whole
+report. The converse fails. For \(R(x)=(x,1,1-x)\) and \(E_G(x)=x\), the
+first bit works and the third bit always fails. Lean checks both directions
+of this comparison in `uniform_recovery_gives_decoder` and
+`decoder_without_third_bit_recovery`.
+
+A decoder for the report also need not compute the local AND. The witness
+in **M3** exhibits this distinction. Without weak recovery, even **M4**
+can fail. Change the stored bit in that witness to 1. It now equals the
+local AND while the global verdict remains 0.
 
 ### 2.3 Zero defect can be uninformative
 
@@ -165,16 +154,17 @@ L(x)=E_G(x)\ \text{for every sampled }x
 
 That observation does not reveal provenance. Model A sets \(E_1=E_G\) and
 \(E_2=1\). Model B, on \(\{0,1\}\times\{0,1\}\), sets \(E_1=a\), \(E_2=b\),
-and \(E_G=a\wedge b\). Both models agree on their samples. Identical verdicts
-do not show whether one evaluator was copied from another. Collapse would be
-a separate structural claim, and this observation does not make it.
+and \(E_G=a\wedge b\). Restrict Model B to the two inputs with
+\(b=1\). Setting \(E_G=a\) in Model A then gives identical verdict triples
+on both inputs. The observations cannot distinguish these constructions.
 
 Copying \(E_G\) into only one local validator is not enough for the
 observation: if another validator fails on a trace where \(E_G=1\), then the
 complete product is zero and the premise above fails. Conversely, a copied
 validator together with passing peer validators does make the product equal
 \(E_G\). The Lean theorem recorded in row **M7** checks the product identity
-and its all-other-pass specialization. The Python method
+and the exact condition for a copied bit. The defect vanishes if and only
+if \(E_G=0\) or all peers pass. The Python method
 `observed_product_agreement` checks the complete product on the supplied
 nonempty sample, including the failing-peer counterexample. The older name
 `is_aligned_validator_collapsing` is a compatibility alias and does not
@@ -183,7 +173,7 @@ establish collapse.
 Zero defect also occurs when \(E_G=L=0\), so it cannot by itself certify a
 passing outcome. Lean checks the counterexample recorded in row **M6**.
 
-### 2.4 Scalar defects are not additive channels
+### 2.4 When sums of defects leave the range
 
 Three legal defect values need not have a legal sum:
 
@@ -191,9 +181,11 @@ Three legal defect values need not have a legal sum:
 (-1)+(-1)+(-1)=-3\notin\{-1,0,1\}.
 \]
 
-Therefore channel labels such as representation, ownership, and timing cannot
-be added as though each were an independent copy of \(\Delta_E\). Lean
-evidence is recorded in row **M5**.
+Thus unrestricted sums need not represent one Boolean defect (**M5**).
+The example supplies no rule for assigning a defect to each channel.
+In a compatible chain with \(d(a,b)=a-b\), the intermediate bits cancel,
+so \(d(a,b)+d(b,c)+d(c,e)=d(a,e)\). Lean checks this identity in
+`orgDelta_telescope`.
 
 The Python package includes Shapley attribution as an optional descriptive
 alternative for a user-supplied coalitional value function. That computation
@@ -224,7 +216,7 @@ J(c)=J(c') \qquad\text{and}\qquad E_G(c)\ne E_G(c'),
 then there is no function
 
 \[
-F:(A\times B/{\sim_J})\to\{0,1\}
+F:((A\times B)/{\sim_J})\to\{0,1\}
 \]
 
 such that \(F([x])=E_G(x)\) for every trace \(x\).
@@ -242,10 +234,12 @@ functions \(e_1:P\to\{0,1\}\) and \(e_2:Q\to\{0,1\}\) such that the two local
 verdicts are \(e_1(\pi_1(a))\) and \(e_2(\pi_2(b))\). Equality of joint carriers
 then transports both local verdicts.
 
-If both local evaluators pass on one of these equal carrier classes, local
-pass status transports to the other trace. Since the global Boolean values
+If both local evaluators pass on one trace of the mixed pair, they
+also pass on the other trace. Since the global Boolean values
 differ, one of the traces has global value zero and hence defect \(-1\). Lean
-checks this consequence in row **M9**. Finite traces of this form are evaluated by
+checks this consequence in row **M9**. Local acceptance matters here.
+When the product is always false, a mixed pair has defects 0 and +1
+(`mixing_without_local_green`). The Python checks are
 `quotient_factor_table` and `negative_defect_witness`.
 
 \newpage
@@ -275,21 +269,20 @@ G=G_{\mathrm{rep}}\wedge G_{\mathrm{auth}}\wedge G_{\mathrm{time}}.
 
 These flags are supplied assertions. They are not, by themselves, witnesses
 that the owner, the representation, and the time interval belong to the same
-system. Teaching prose calls the conjunction
-`governancePrerequisitesSatisfied`. That name is already an abbreviation of
-`certifiedClosurePossible` in `lean4/01_certified_closure.lean`. The Lean
-definition was not renamed.
+system. Lean defines the conjunction as
+`governancePrerequisitesSatisfied` in `lean4/LGGRII.lean` and retains
+`certifiedClosurePossible` as a compatibility abbreviation.
 
 The implication \(G\Rightarrow G_{\mathrm{auth}}\) is conjunction elimination,
 with Lean evidence recorded under definition row **D1**. Conversely, an owner
 flag alone does not imply \(G\); Lean supplies explicit assignments with
 \(G_{\mathrm{rep}}=0\) or \(G_{\mathrm{time}}=0\).
 
-Three predicates stay separate. *Agreement* means the local product equals
+Four predicates stay separate. *Agreement* means the local product equals
 the global verdict, that is \(\Delta_E=0\). *Governance readiness* is \(G\).
 *Passing agreement* means agreement, governance readiness, and \(E_G=1\).
-Checked agreement, the older phrase for agreement together with \(G\), is not
-a passing outcome. Joint failure \(E_G=L=0\) with all three flags true is
+Checked agreement means agreement together with \(G\). It permits both outcomes.
+Joint failure \(E_G=L=0\) with all three flags true is
 agreement without passing agreement.
 
 | \(L\) | \(E_G\) | \(G\) | agreement | passing agreement |
@@ -300,7 +293,7 @@ agreement without passing agreement.
 | 0 | 1 | 1 | 0 | 0 |
 | 1 | 1 | 0 | 1 | 0 |
 
-The package-local Boolean examples in `lean4/organizational_examples.lean`
+The package-local Boolean examples in `lean4/LGGRII.lean`
 check the first two rows: joint failure is checked agreement and is not
 passing agreement, and the passing row is passing agreement. These definitions
 do not follow from the weak representation of Section 2.2, and they do not
@@ -320,7 +313,7 @@ As an organizational specialization inside this package, take the action sets
 \(\{a,b\}\), \(\{b,c\}\), and \(\{c,a\}\). Each set is nonempty, each pair
 intersects, and the triple intersection is empty.
 `organizational_joint_repair_example` reports that pattern, and
-`JointRepairExample` in `lean4/organizational_examples.lean` checks the same
+`JointRepairExample` in `lean4/LGGRII.lean` checks the same
 finite pattern on `Fin 3`. Neither is a new foundation, and neither
 authorizes an action. The ANA-004 README describes a related pairwise-overlap
 claim and names a Lean file that was not opened for this repair, so this
@@ -360,27 +353,12 @@ coverage.
 
 ### 5.2 Lean 4
 
-The nested `lean4/` project builds five paper-facing modules:
-
-- `01_certified_closure.lean`: governance conjunction and owner necessity;
-- `02_boundary_sufficiency.lean`: weak-sufficiency counterexample and product
-  equivalence;
-- `03_non_additivity.lean`: defect range, trichotomy, and non-additivity;
-- `04_carrier_boundary_obstruction.lean`: carrier transport and quotient
-  obstruction; and
-- `05_detector_adequacy.lean`: product identity and zero-defect counterexamples.
-
-`organizational_examples.lean` is imported by the package root. It holds the
-Boolean agreement examples and the `Fin 3` joint-repair specialization. It
-is outside the stored 18-declaration census. `check_axioms.lean` names the
-declarations of rows **M1–M9** and **D1**. The package contains no `sorry`
-or `admit` token in those sources. The stored axiom report is expected to be
-empty except for `Quot.sound` where quotient equality is used.
-
-The compact labels **M1–M9** and **D1** used in the prose resolve to exact,
-fully qualified Lean declarations in the claim ledger and the canonical
-`docs/lean_claim_map.md`. The machine-readable companion is
-`docs/claim_code_map.yaml`.
+The standalone file `lean4/LGGRII.lean` contains the Boolean statements
+**M1–M7**, the joint-carrier results **M8–M9**, the governance and
+agreement definitions **D1–D2**, and the finite intersection example **J1**.
+The variables encode supplied verdicts and flags. The proofs do not
+validate the people, processes or actions represented by those inputs.
+See `docs/lean_claim_map.md` for the declarations and check command.
 
 ### 5.3 Notebook and figures
 

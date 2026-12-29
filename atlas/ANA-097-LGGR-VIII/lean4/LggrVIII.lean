@@ -156,8 +156,8 @@ theorem online_prefix_strictly_stronger_than_endpoint :
     omega
 
 /-- Theorem 7 (`prefix_violation_monotonicity`, Claim C-07): Once a prefix violation occurs
-    at any step, no extension `H ++ H'` can restore prefix admissibility, establishing the
-    soundness of online early stopping. -/
+    at any step, no append can restore the fixed every-prefix property.
+    Endpoint acceptance and execution policy are separate questions. -/
 theorem prefix_violation_monotonicity (B : Int) (H H' : List Int)
     (hviol : ¬ PrefixBounded B H) :
     ¬ PrefixBounded B (H ++ H') := by
@@ -213,7 +213,7 @@ def openChainD1 (_e : Int × Int) : Int :=
 def openChainResidual (h1 h2 x0 x1 x2 : Int) : Int :=
   absInt (h1 - (x1 - x0)) + absInt (h2 - (x2 - x1))
 
-/-- Theorem 9 (`open_chain_exactness`, Claim C-09): Any acyclic streaming tree of 1-cochains
+/-- Theorem 9 (`open_chain_exactness`, Claim C-09): The two-edge chain with integer cochain
     `(h1, h2)` has zero circulation `openChainD1 = 0`, is an exact coboundary under potential
     `(0, h1, h1 + h2)`, and achieves zero L1 repair residual. -/
 theorem open_chain_exactness (h1 h2 : Int) :
@@ -254,11 +254,9 @@ theorem incremental_cycle_closure_obstruction (h1 h2 h3 : Int) (h_inconsistent :
 def evalDefect2 (e1 e2 eg : Bool) : Int :=
   boolToInt eg - boolToInt e1 * boolToInt e2
 
-/-- Theorem 11 (`boundary_sufficient_gluing_certifies_lggg`, Claim C-11): When intermediate
-    boundary summaries are sufficient for the global invariant (satisfying G1–G4 composition
-    `eg = (e1 && e2)`), if all local stage checks pass (`e1 = true` and `e2 = true`), then global
-    integration passes (`eg = true`) and the evaluator defect vanishes (`evalDefect2 e1 e2 eg = 0`),
-    certifying composable LGGG. -/
+/-- Theorem 11 (C-11) assumes the product identity directly. Together
+    with two local passes it entails global acceptance and zero defect.
+    Deriving that identity from a boundary protocol is a separate obligation. -/
 theorem boundary_sufficient_gluing_certifies_lggg (e1 e2 eg : Bool)
     (h_gluing : eg = (e1 && e2)) (he1 : e1 = true) (he2 : e2 = true) :
     eg = true ∧ evalDefect2 e1 e2 eg = 0 := by
@@ -362,11 +360,8 @@ def minInt (a b : Int) : Int :=
   if a ≤ b then a else b
 
 /-- Theorem 16 (`streaming_observer_fiber_minimax_monotonicity`):
-    When an observer fiber already contains target values `q_min ≤ q_max` (with twice-minimax
-    error floor `q_max - q_min`), observing an additional state with target value `q_new` on the
-    same fiber updates the fiber bounds to `minInt q_min q_new` and `maxInt q_max q_new`, and the
-    twice-minimax error floor is monotonically non-decreasing:
-    `maxInt q_max q_new - minInt q_min q_new ≥ q_max - q_min ≥ 0`. -/
+    Adding a target to an observed range cannot decrease its diameter.
+    For integer predictions the corresponding minimax radius rounds up. -/
 theorem streaming_observer_fiber_minimax_monotonicity (q_min q_max q_new : Int)
     (h_ord : q_min ≤ q_max) :
     maxInt q_max q_new - minInt q_min q_new ≥ q_max - q_min ∧
@@ -433,7 +428,7 @@ theorem coarsened_macro_stage_masks_internal_prefix_breach :
   exact ⟨h1, h3⟩
 
 /-- Theorem 20 (`minimal_metadata_refinement_eliminates_collision`):
-    Given a base report map `p : α → β`, an auxiliary metadata feature map `m : α → γ`, and a
+    No minimality is asserted. Given a base report map `p : α → β`, an auxiliary metadata feature map `m : α → γ`, and a
     protected query `q : α → δ`:
     1. If `x` and `y` collide under `p` (`IsCollision p q x y`), enriching the report to the
        product map `p_ext z = (p z, m z)` eliminates the collision between `x` and `y` whenever
@@ -485,11 +480,11 @@ def weightedL1Cost3 (w1 w2 w3 r1 r2 r3 : Int) : Int :=
   w1 * absInt r1 + w2 * absInt r2 + w3 * absInt r3
 
 /-- Theorem 22 (`l1_dual_witness_subgradient_weight_sensitivity`):
-    1. (Dual Feasibility Under Non-Negative Weight Increases): If a dual witness `(z1, z2, z3)`
+    1. (Preservation of coordinate bounds): If a dual witness `(z1, z2, z3)`
        satisfies `|zi| ≤ wi` and weight increments satisfy `dwi ≥ 0`, then `|zi| ≤ wi + dwi`.
-    2. (Monotonicity of Weighted L1 Residual): For any residual vector `(r1, r2, r3)` and
+    2. (Fixed residual identity, with sign proved separately in `fixed_residual_mono`): For any residual vector `(r1, r2, r3)` and
        non-negative weight increments `dw1, dw2, dw3 ≥ 0`, the weighted L1 cost satisfies
-       `weightedL1Cost3 (w1 + dw1) (w2 + dw2) (w3 + dw3) r1 r2 r3 - weightedL1Cost3 w1 w2 w3 r1 r2 r3 = dw1 * |r1| + dw2 * |r2| + dw3 * |r3| ≥ 0`. -/
+       `weightedL1Cost3 (w1 + dw1) (w2 + dw2) (w3 + dw3) r1 r2 r3 - weightedL1Cost3 w1 w2 w3 r1 r2 r3 = dw1 * |r1| + dw2 * |r2| + dw3 * |r3|`. -/
 theorem l1_dual_witness_subgradient_weight_sensitivity
     (w1 w2 w3 dw1 dw2 dw3 z1 z2 z3 r1 r2 r3 : Int)
     (hw1 : absInt z1 ≤ w1) (hw2 : absInt z2 ≤ w2) (hw3 : absInt z3 ≤ w3)
@@ -506,6 +501,7 @@ theorem l1_dual_witness_subgradient_weight_sensitivity
   omega
 
 /-- Theorem 23 (`cycle_bottleneck_weight_pivot_threshold`):
+    Only two specified costs are compared. Global optimality would require a separate argument.
     Consider a frustrated cycle (or coupled cycle cut) with nonzero defect magnitude `d > 0`,
     where breaking the active chord `e` incurs cost `w_e * d` while breaking the alternative
     tree cut incurs cost `C_alt * d`:
@@ -524,5 +520,68 @@ theorem cycle_bottleneck_weight_pivot_threshold (w_e C_alt d : Int) (hd : d > 0)
     rw [h_eq]
   · intro h_gt
     exact Int.mul_lt_mul_of_pos_right h_gt hd
+
+/-- Two local passes alone leave the global answer unconstrained. -/
+theorem local_passes_without_gluing :
+    evalDefect2 true true false = -1 ∧ evalDefect2 true true true = 0 := by
+  decide
+
+/-- Exact condition on the entire domain for metadata to remove all collisions.
+Separating one example establishes only a pairwise result. -/
+theorem refinement_iff_separates {X A B M : Type}
+    (p : X → A) (q : X → B) (m : X → M) :
+    (∀ x y, ¬ IsCollision (fun z => (p z, m z)) q x y) ↔
+    ∀ x y, IsCollision p q x y → m x ≠ m y := by
+  constructor
+  · intro h x y c he
+    exact h x y ⟨Prod.ext c.1 he, c.2⟩
+  · intro h x y c
+    exact h x y ⟨congrArg Prod.fst c.1, c.2⟩ (congrArg Prod.snd c.1)
+
+/-- Even one bit can be insufficient for a single report with three answers. -/
+theorem one_bit_insufficient (m : Fin 3 → Bool) :
+    ∃ x y, IsCollision (fun z => ((), m z)) id x y := by
+  by_cases h : m 0 = m 1
+  · exact ⟨0, 1, Prod.ext rfl h, by decide⟩
+  by_cases k : m 0 = m 2
+  · exact ⟨0, 2, Prod.ext rfl k, by decide⟩
+  have he : m 1 = m 2 := by
+    cases h0 : m 0 <;> cases h1 : m 1 <;> cases h2 : m 2 <;> simp_all
+  exact ⟨1, 2, Prod.ext rfl he, by decide⟩
+
+/-- Monotonicity at a fixed residual needs no dual certificate. -/
+theorem fixed_residual_mono (a b c x y z i j k : Int)
+    (ha : a ≤ x) (hb : b ≤ y) (hc : c ≤ z) :
+    weightedL1Cost3 a b c i j k ≤ weightedL1Cost3 x y z i j k := by
+  have hn (u : Int) : 0 ≤ absInt u := by unfold absInt; omega
+  exact Int.add_le_add (Int.add_le_add (Int.mul_le_mul_of_nonneg_right ha (hn i))
+    (Int.mul_le_mul_of_nonneg_right hb (hn j))) (Int.mul_le_mul_of_nonneg_right hc (hn k))
+
+/-- Equal circulation, different preferred repairs after a weight increase.
+The cost change of the first residual overestimates the change in the
+minimum over these two candidates. -/
+theorem fixed_cost_change_can_overstate :
+    cycleD1 1 0 0 = cycleD1 0 1 0 ∧
+    let a := fun w => weightedL1Cost3 w 2 3 1 0 0
+    let b := fun w => weightedL1Cost3 w 2 3 0 1 0
+    a 1 < b 1 ∧ b 4 < a 4 ∧
+    minInt (a 4) (b 4) - minInt (a 1) (b 1) < a 4 - a 1 := by
+  decide
+
+/-- Exact unweighted minimum over all integer potentials on this triangle. -/
+theorem triangle_minimum (a b c : Int) :
+    (∀ x y z, absInt (cycleD1 a b c) ≤ cycleL1Residual a b c x y z) ∧
+    cycleL1Residual a b c 0 a (a + b) = absInt (cycleD1 a b c) := by
+  unfold cycleL1Residual cycleD1 absInt
+  constructor
+  · intro x y z
+    omega
+  · omega
+
+/-- The rounded half-diameter also grows weakly under extension. -/
+theorem integer_radius_monotone (a b c : Int) (h : a ≤ b) :
+    (b - a + 1) / 2 ≤ (maxInt b c - minInt a c + 1) / 2 := by
+  have := (streaming_observer_fiber_minimax_monotonicity a b c h).1
+  omega
 
 end LggrVIII

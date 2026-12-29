@@ -371,6 +371,20 @@ def diagSpec {S : Confrontation.{u}} {Rows : Port S.Tok → Prop}
     (P : SelfPairing S Rows) (a : Port S.Tok) (ha : Rows a) : Polarity :=
   (S.verdict (P.diagTok a ha)).flip
 
+/-- Tier-2/Tier-3 collapse lemma: if both `IrreflHit` (Tier 2) and `SelfPairing`
+(Tier 3) hold, every diagonal token has verdict `.miss`. Consequently
+`diagSpec` is identically `.hit` and `confrontation_lawvere_missing_image`
+reduces to `irreflHit_forbids_self_hit`. Non-trivial Lawvere diagonalization
+requires dropping `IrreflHit`. -/
+theorem irreflHit_selfPairing_forces_miss (S : Confrontation.{u})
+    (hirr : IrreflHit S) (Rows : Port S.Tok → Prop) (P : SelfPairing S Rows)
+    (a : Port S.Tok) (ha : Rows a) :
+    S.verdict (P.diagTok a ha) = .miss := by
+  cases hv : S.verdict (P.diagTok a ha) with
+  | miss => rfl
+  | hit =>
+    exact False.elim (hirr (P.diagTok a ha) hv (.trans (P.adm_eq a ha) (P.dem_eq a ha).symm))
+
 theorem confrontation_lawvere_missing_image
     (S : Confrontation.{u}) (hCoh : Coherent S)
     (Rows : Port S.Tok → Prop) (P : SelfPairing S Rows) :

@@ -72,7 +72,7 @@ def test_unmediated_comparison_live_gateways_refuse(module, function, tmp_path):
 def _harness(tmp_path, text=None):
     import json
 
-    from omega_engine_operads.domain.autopoiesis.learning import canonical
+    from omega_engine.moscow.operads.domain.autopoiesis.learning import canonical
     from omega_engine_woland.tests.research.test_harness_execution import prepared
 
     store, spec, candidate, transport, evaluator = prepared(tmp_path)

@@ -39,6 +39,30 @@ theorem bool_ne_isApart : IsApart (fun x y : Bool => x ≠ y) where
     · left
       exact hxz
 
+/-- Under positive apartness, non-apartness is an equivalence relation.
+Transitivity spends cotransitivity. -/
+theorem IsApart.not_apart_equivalence {X : Type} {r : X → X → Prop} (h : IsApart r) :
+    Equivalence (fun x y => ¬ r x y) where
+  refl := h.irrefl
+  symm hxy hyx := hxy (h.symm _ _ hyx)
+  trans hxy hyz hxz := (h.cotrans _ _ hxz _).elim hxy hyz
+
+/-- Minimal three-point irreflexive, symmetric, non-cotransitive relation
+(one undirected edge `0 — 1`, isolated point `2`). -/
+def triEdge3 (x y : Fin 3) : Prop := (x = 0 ∧ y = 1) ∨ (x = 1 ∧ y = 0)
+
+theorem triEdge3_irrefl : ∀ x : Fin 3, ¬ triEdge3 x x := by
+  unfold triEdge3; decide
+
+theorem triEdge3_symm : ∀ x y : Fin 3, triEdge3 x y → triEdge3 y x := by
+  unfold triEdge3; decide
+
+theorem triEdge3_not_isApart : ¬ IsApart triEdge3 := by
+  intro h
+  rcases h.cotrans 0 1 (Or.inl ⟨rfl, rfl⟩) 2 with h02 | h21
+  · rcases h02 with ⟨_, h⟩ | ⟨h, _⟩ <;> exact absurd h (by decide)
+  · rcases h21 with ⟨h, _⟩ | ⟨h, _⟩ <;> exact absurd h (by decide)
+
 theorem bool_false_apart_true : (fun x y : Bool => x ≠ y) false true := by
   decide
 

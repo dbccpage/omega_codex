@@ -21,7 +21,7 @@ import pytest
 
 def _load_module():
     root = Path(__file__).resolve().parents[3]
-    path = root / "omega_engine_operads" / "skill_operad" / "verify_shared_standard.py"
+    path = root / "omega_engine/moscow/operads" / "skill_operad" / "verify_shared_standard.py"
     spec = importlib.util.spec_from_file_location("verify_shared_standard", path)
     assert spec and spec.loader
     module = importlib.util.module_from_spec(spec)
@@ -299,7 +299,7 @@ def test_the_standard_gate_declares_no_mutating_argument() -> None:
     `verify_skill_names.py` is classified a tool.
     """
     source = (
-        REPO_ROOT / "omega_engine_operads" / "skill_operad" / "verify_shared_standard.py"
+        REPO_ROOT / "omega_engine/moscow/operads" / "skill_operad" / "verify_shared_standard.py"
     ).read_text(encoding="utf-8")
     for mutating in ('"--fix"', "'--fix'", '"--apply"', "'--apply'", '"--write"'):
         assert f"add_argument({mutating}" not in source.replace(" ", ""), (

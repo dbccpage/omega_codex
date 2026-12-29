@@ -46,7 +46,7 @@ class _AcceptingHost:
         from omega_engine_operations.domain.rop.result import Ok
 
         return Ok(b'{"status":"ACCEPTED","authority_effect":"None"}')
-from omega_engine_operads.structurebench.evaluator import (
+from omega_engine.moscow.operads.structurebench.evaluator import (
     ConstraintOutcome,
 )
 from omega_engine_woland.use_cases.persistence import persist_bout_run_folder

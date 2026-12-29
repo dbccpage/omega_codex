@@ -161,11 +161,29 @@ def MapClass (p q : Unpointed) :=
   Quot (fun f g : Map p q =>
     (∀ x, f.f x = g.f x) ∨ (∀ x, f.swapped.f x = g.f x))
 
+/-- Note: proves non-uniqueness without asserting `Nonempty (Map p q)`.
+See `two_raw_maps` for an explicit pair of distinct maps under `[DecidableEq p.H]`. -/
 theorem raw_maps_not_unique (p q : Unpointed) :
     ¬ ∃ f : Map p q, ∀ g : Map p q, g = f := by
   rintro ⟨f, unique⟩
   obtain ⟨a, _⟩ := p.ends.oneOrbit
   exact q.ends.free (f.f a) (congrArg (fun g : Map p q => g.f a) (unique f.swapped))
+
+/-- Under `[DecidableEq p.H]`, two distinct raw maps `p → q` genuinely exist. -/
+theorem two_raw_maps (p q : Unpointed) [DecidableEq p.H] :
+    ∃ f g : Map p q, f ≠ g := by
+  obtain ⟨a, ha⟩ := p.ends.oneOrbit
+  obtain ⟨b, _⟩ := q.ends.oneOrbit
+  let f (x : p.H) := if x = a then b else q.ends.swap b
+  have f0 : f a = b := if_pos rfl
+  have f1 : f (p.ends.swap a) = q.ends.swap b := if_neg (p.ends.free a)
+  let m : Map p q := ⟨f, by
+    intro x
+    rcases ha x with rfl | rfl
+    · rw [f1, f0]
+    · rw [p.ends.invol, f0, f1, q.ends.invol]⟩
+  refine ⟨m, m.swapped, fun e => q.ends.free (m.f a) ?_⟩
+  exact (congrArg (fun h : Map p q => h.f a) e).symm
 
 theorem unique_map_class (p q : Unpointed) [DecidableEq p.H] :
     ∃ f : MapClass p q, ∀ g : MapClass p q, g = f := by
@@ -196,6 +214,10 @@ def InvariantSelection : Prop :=
   ∃ pick : (p : Unpointed) → p.H, ∀ p q : Unpointed, ∀ f : Map p q,
     (Function.Injective f.f ∧ ∀ y, ∃ x, f.f x = y) → f.f (pick p) = pick q
 
+theorem naturalSelection_implies_invariant : NaturalSelection → InvariantSelection := by
+  rintro ⟨pick, hnat⟩
+  exact ⟨pick, fun p => hnat (swapMap p)⟩
+
 theorem no_invariant_selection : ¬ InvariantSelection := by
   rintro ⟨pick, h⟩
   let swap : Map boolModel boolModel := ⟨Bool.not, fun _ => rfl⟩
@@ -211,6 +233,9 @@ theorem two_raw_maps (p q : Unpointed) [DecidableEq p.H] :
   obtain ⟨a, _⟩ := p.ends.oneOrbit
   exact ⟨f.swapped, f, fun h =>
     q.ends.free (f.f a) (congrArg (fun m : Map p q => m.f a) h)⟩
+
+theorem no_natural_selection : ¬ NaturalSelection :=
+  fun h => no_invariant_selection (naturalSelection_implies_invariant h)
 
 /-- A chosen end supplies the pointing. Its partner supplies the other end. -/
 def orient (p : Unpointed) (a : p.H) : PtdRel :=

@@ -24,7 +24,7 @@ ROWS = (
     ("omega_engine_operations/domain/claim_hygiene/enums.py", 1),
     ("omega_engine_operations/use_cases/claim_hygiene/lint_documents.py", 2),
     ("omega_engine_operations/tests/claim_hygiene/test_readme_linter.py", 3),
-    ("omega_engine_operads/tests/unit/test_typed_workflow_wire.py", 1),
+    ("omega_engine/moscow/operads/tests/unit/test_typed_workflow_wire.py", 1),
     ("tests/audit_fixtures/test_diagnostic_views.py", 3),
 )
 
@@ -48,8 +48,8 @@ RETIRED_CONTEXTS = (
     "omega_engine_education/documentation/022_state_of_documentaion.md",
     "omega_engine_education/documentation/024_state_of_documentaion.md",
     "omega_engine_education/documentation/026_state_of_documentaion.md",
-    "omega_engine_operads/domain/anti_skills/research_papers.py",
-    "omega_engine_operads/structurebench/evaluator.py",
+    "omega_engine/moscow/operads/domain/anti_skills/research_papers.py",
+    "omega_engine/moscow/operads/structurebench/evaluator.py",
     "omega_engine_pfp/domain/canonical.py",
 )
 

@@ -4,7 +4,7 @@ import os
 
 import pytest
 
-from omega_engine_operads.application.ports.immune_screen_port import (
+from omega_engine.moscow.operads.application.ports.immune_screen_port import (
     DetectorIdentity,
     DetectorMatch,
     HostDangerObservation,

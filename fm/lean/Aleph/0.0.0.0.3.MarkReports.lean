@@ -28,10 +28,11 @@ namespace Aleph.Report
 
 universe u v w
 
-/-- What is reported from each supplied case. -/
+/-- What is reported from each supplied case. Legacy synonym for `Report`
+retained for downstream compatibility; prefer `Report`. -/
 abbrev Admission (X : Type u) (R : Type v) := X → R
 
-/-- `Report` and `Admission` are the same role. -/
+/-- Canonical report map from supplied cases to reported values. -/
 abbrev Report (X : Type u) (R : Type v) := Admission X R
 
 /-- One required answer for each case. -/

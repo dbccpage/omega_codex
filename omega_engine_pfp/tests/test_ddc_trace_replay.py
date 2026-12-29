@@ -9,7 +9,7 @@ from omega_engine_pfp.domain.aggregates.research_run_root import (
     ResearchRunRootError,
     semantic_dda_from_trace,
 )
-from omega_engine_operads.skill_operad.ddc_trace_logger import TraceLogger
+from omega_engine.moscow.operads.skill_operad.ddc_trace_logger import TraceLogger
 
 
 def trace(tmp_path):

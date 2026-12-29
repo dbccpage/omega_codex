@@ -39,7 +39,7 @@ def test_t_w020_001_pciv_commit_reveal_rejects_tampered_digest() -> None:
     )
     harvest = _load(
         "w020_harvest_record",
-        ROOT / "omega_engine_operads" / "domain" / "autopoiesis" / "harvest_record.py",
+        ROOT / "omega_engine/moscow/operads" / "domain" / "autopoiesis" / "harvest_record.py",
     )
 
     body = {"leaf": "alpha", "n": 1}
@@ -168,11 +168,11 @@ def test_t_w019_001_cogops_four_axes_and_claim_hygiene() -> None:
     assert folded.status == "PROCEED"
     assert folded.status != echo["status"]
     support = (
-        ROOT / "omega_engine_operads" / "contracts" / "claim_hygiene_v1_support.py"
+        ROOT / "omega_engine" / "moscow" / "operads" / "contracts" / "claim_hygiene_v1_support.py"
     ).read_text(encoding="utf-8")
     assert 'GUARD = "glossa.refuse_missing_claim_envelope"' in support
     assert '"glossa.scan_hype_prose"' in support
     contract = (
-        ROOT / "omega_engine_operads" / "contracts" / "claim_hygiene_v1.py"
+        ROOT / "omega_engine" / "moscow" / "operads" / "contracts" / "claim_hygiene_v1.py"
     ).read_text(encoding="utf-8")
     assert "A lexical finding is not a truth judgment." in contract

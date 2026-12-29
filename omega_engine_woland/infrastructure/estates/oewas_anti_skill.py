@@ -20,10 +20,10 @@ from omega_engine_woland.domain.connection import ConnectionReceiptV1, EstateNam
 from omega_engine_woland.domain.estate_ports import AntiSkillDecisionV1
 from omega_engine_woland.domain.specialization import PortName
 from omega_engine_woland.profile.anti_skill import evaluate_woland_anti_skill_gate
-from omega_engine_operads.application.anti_skill.anti_skill_v2 import (
+from omega_engine.moscow.operads.application.anti_skill.anti_skill_v2 import (
     ActiveAntiSkillRuntimeV1,
 )
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
     AntiSkillSubjectV1,
 )
 

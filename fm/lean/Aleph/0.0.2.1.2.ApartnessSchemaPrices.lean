@@ -5,6 +5,8 @@ AuthorityEffect: None.
 
 # ApartnessSchemaPrices: logical prices of observer-apartness schemas
 
+AuthorityEffect: None.
+
 Source: 19L57G1 @217130a, `lean4/Derivation/ContactBridge.lean`
 (`cotrans_schema_iff_wlem`, `stability_schema_iff_dne`,
 `located_schema_implies_wlem`), `lean4/Derivation/PrimitiveCore.lean`
@@ -212,6 +214,15 @@ theorem oriented_not_cotrans :
 
 theorem obsApart_iff_nonzero {X R : Type} (O : DiffObs X R) (x y : X) :
     obsApart O x y ↔ Aleph.ZeroEquivalence.Nonzero O x y := Iff.rfl
+
+#print axioms cotrans_schema_iff_wlem
+#print axioms stability_schema_iff_dne
+#print axioms located_schema_implies_wlem
+#print axioms located_of_decidable
+#print axioms obsApart_cotrans_of_decidable
+#print axioms boolObs_cotrans
+#print axioms boolObs_located
+#print axioms oriented_not_cotrans
 
 end WitnessedDifference.ApartnessSchemaPrices
 

@@ -26,7 +26,7 @@ def sqlite_task_store() -> Any:
 
 def create_oeop_container(*, workspace_root: Path) -> Any:
     """The OEOP container, mountable router included."""
-    from omega_engine_operads.infrastructure.bootstrap import create_oeop_container as create
+    from omega_engine.moscow.operads.infrastructure.bootstrap import create_oeop_container as create
 
     return create(workspace_root=workspace_root)
 

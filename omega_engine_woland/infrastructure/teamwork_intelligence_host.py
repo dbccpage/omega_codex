@@ -1135,7 +1135,7 @@ def _sealed_program(binding, path, loaded, premises, program_digest, teamwork_dd
 def _seal_teamwork_procedure(run: TeamworkRun, action: TeamworkAction, *, output_dir):
     import tempfile
 
-    from omega_engine_operads.skill_operad.ddc_trace_logger import TraceLogger
+    from omega_engine.moscow.operads.skill_operad.ddc_trace_logger import TraceLogger
 
     from ..use_cases.prompt_family_replay import (
         _program_digest,

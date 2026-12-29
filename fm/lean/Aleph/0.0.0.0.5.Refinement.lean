@@ -71,6 +71,15 @@ theorem adequate_preserves {X : Type u} {R : Type v} {Q : Type w} (rho : Report 
     (hne : need a ≠ need b) : rho a ≠ rho b :=
   fun heq => hne ((hd a).symm.trans ((congrArg d heq).trans (hd b)))
 
+/-- Separation corollary of `joint_universal`: any report through which both
+`pi` and `need` factor separates every pair `Joint pi need` separates. -/
+theorem joint_least {X : Type u} {R : Type v} {Q : Type w} {R' : Type z} (pi : Report X R) (need : Demand X Q)
+    (refined : X → R') (p : R' → R) (hp : ∀ a, p (refined a) = pi a)
+    (d : R' → Q) (hd : ∀ a, d (refined a) = need a) {a b : X}
+    (hne : Joint pi need a ≠ Joint pi need b) : refined a ≠ refined b :=
+  let ⟨j, hj⟩ := joint_universal pi need refined ⟨p, hp⟩ ⟨d, hd⟩
+  adequate_preserves refined (Joint pi need) j hj hne
+
 /-- Joint report of the one-valued occasion report and the case-keeping demand. -/
 def rho : Occasion → Aleph.Mark.Presentation × Occasion := Joint pi keepCase
 
@@ -89,6 +98,7 @@ theorem constant_need_factors : Factors pi sameToken :=
 
 #print axioms joint_adequate
 #print axioms joint_eq_iff
+#print axioms joint_universal
 #print axioms joint_least
 #print axioms joint_separation
 #print axioms adequate_preserves

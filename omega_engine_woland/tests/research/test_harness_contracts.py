@@ -7,8 +7,8 @@ from omega_engine_epistemic_immune_system.use_cases.research_memory import (
     FailureObservationV1,
     failure_guidance,
 )
-from omega_engine_operads.domain.autopoiesis.learning import digest
-from omega_engine_operads.domain.autopoiesis.research import EvaluationReceiptV1, ExperimentSpecV1
+from omega_engine.moscow.operads.domain.autopoiesis.learning import digest
+from omega_engine.moscow.operads.domain.autopoiesis.research import EvaluationReceiptV1, ExperimentSpecV1
 from omega_engine_prompt_civilization.use_cases.research_selection import decide
 from omega_engine_woland.infrastructure.research.harness_evaluator import parse_proposal
 from omega_engine_woland.infrastructure.research.harness_store import HarnessStore

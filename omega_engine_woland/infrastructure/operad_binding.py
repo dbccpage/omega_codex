@@ -3,7 +3,7 @@
 from hashlib import sha256
 from pathlib import Path
 
-from omega_engine_operads.skill_operad.skill_compiler.op_inventory import (
+from omega_engine.moscow.operads.skill_operad.skill_compiler.op_inventory import (
     AntiOpSpec, HostBinding, OpInventory, OpSpec, PfpTurnBinding, SkillDecomposition, Wire,
 )
 
@@ -45,7 +45,7 @@ def validate_operation_binding(binding: dict, *, role_id: str, host=None,
     The retained v1 guard and legacy preparation are explicitly compatible
     releases, not current-byte attestations. Unknown source revisions refuse.
     """
-    from omega_engine_operads.skill_operad.resolver.native_runtime import native_validate
+    from omega_engine.moscow.operads.skill_operad.resolver.native_runtime import native_validate
 
     if (type(binding) is not dict or binding.get('schema_version') != 'omega.woland.operation-binding.v1'
             or binding.get('role_id') != role_id):

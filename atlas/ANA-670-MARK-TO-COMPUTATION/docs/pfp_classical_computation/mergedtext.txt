@@ -1,0 +1,85 @@
+﻿{"derived_under_policy": "SPK-001", "authority_effect": "None", "task_id": "CAL_01_SEMIRING_PAIR", "derivation_witness": ["Bool OR false||false=false; F2 XOR true xor true=false"], "results": [{"id": "Bool_OR", "zero_sum_free": true, "faithful_support_exists": true, "cex_x": null, "cex_y": null}, {"id": "F2_XOR", "zero_sum_free": false, "faithful_support_exists": false, "cex_x": true, "cex_y": true}]}
+
+{"derived_under_policy": "SPK-001", "authority_effect": "None", "prompt_family_id": "pf_cc_g2_immunized_operad_scratchpad", "generation_id": 2, "status": "DERIVED", "operators_used": ["OP_SUPPORT_HOMOMORPHISM_TEST"], "fragment_covered": ["T3"], "first_omitted_judgment": "none", "lean_code": "import Init\nnamespace LivePfpCandidate\ndef supportProb (n : Nat) : Bool := !(n == 0)\ntheorem prob_mass_zero_sum_free : \u2200 w0 w1 : Nat, w0 + w1 = 0 \u2192 w0 = 0 \u2227 w1 = 0 := by\n  intro w0 w1 h; exact Nat.add_eq_zero_iff.mp h\ntheorem prob_support_commutes : \u2200 w0 w1 : Nat, supportProb (w0 + w1) = (supportProb w0 || supportProb w1) := by\n  intro w0 w1; cases w0 <;> cases w1 <;> rfl\ntheorem signed_amplitude_cancels : \u2203 a b : Int \u00d7 Nat, a.1 \u2260 0 \u2227 b.1 \u2260 0 \u2227 a.2 = b.2 \u2227 a.1 + b.1 = 0 := by\n  refine \u27e8(1, 4), (-1, 4), by decide, by decide, rfl, by decide\u27e9\nend LivePfpCandidate", "expected_theorems": ["prob_mass_zero_sum_free", "prob_support_commutes", "signed_amplitude_cancels"], "candidate_antibodies_mined": [], "self_grade": {"evidence_level": "F2", "narrowest_defensible_claim": "Nat numerator masses are zero-sum-free; signed pairs cancel", "weakest_step": "Fixed common denominator D+1", "seed_allows_refutation": true}, "best_three_next_moves": ["Extend to general finite lists"]}
+
+{"derived_under_policy": "SPK-001", "authority_effect": "None", "prompt_family_id": "pf_cc_g2_immunized_operad_scratchpad", "generation_id": 2, "status": "DERIVED", "operators_used": ["OP_SUPPORT_HOMOMORPHISM_TEST"], "fragment_covered": ["T3"], "first_omitted_judgment": "none", "lean_code": "import Init\nnamespace LivePfpCandidate\ntheorem bad : False := by sorry\nend LivePfpCandidate\n", "expected_theorems": ["prob_mass_zero_sum_free", "prob_support_commutes", "signed_amplitude_cancels"], "candidate_antibodies_mined": [], "self_grade": {"evidence_level": "F1", "narrowest_defensible_claim": "fixture", "weakest_step": "sorry", "seed_allows_refutation": true}, "best_three_next_moves": ["remove sorry"]}
+
+{
+  "derived_under_policy": "SPK-001",
+  "authority_effect": "None",
+  "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+  "outcome_kind": "VALID_CONSTRUCTION",
+  "construction": {
+    "u0": {
+      "carrier": [
+        "a",
+        "b"
+      ],
+      "swap": {
+        "a": "b",
+        "b": "a"
+      }
+    },
+    "configurations": [
+      "aa",
+      "bb",
+      "mu"
+    ],
+    "symmetry_action": {
+      "aa": "bb",
+      "bb": "aa",
+      "mu": "mu"
+    },
+    "u0_embedding": {
+      "a": "aa",
+      "b": "bb"
+    },
+    "native_occurrence_orbit": [
+      "mu"
+    ],
+    "transition": {
+      "aa": "mu",
+      "bb": "mu",
+      "mu": "mu"
+    },
+    "claimed_irreversible": true,
+    "claimed_idempotent": true,
+    "readout": {
+      "aa": "equal",
+      "bb": "equal",
+      "mu": "different"
+    },
+    "before_after_witness": {
+      "before": "aa",
+      "after": "mu",
+      "readout_before": "equal",
+      "readout_after": "different"
+    },
+    "additional_terms": [
+      {
+        "term_id": "TERM_UNORDERED_PAIR_WITH_REPETITION",
+        "role": "Adjoins diagonal configurations aa=[a,a] and bb=[b,b] omitted by native PairLabel.",
+        "u0_connection": "Quotient of H*H by swap relation; embeds U0 diagonally and UnorderedOccurrence onto mu."
+      },
+      {
+        "term_id": "TERM_DECIDABLE_EQUALITY_ON_H",
+        "role": "Supplies total equality test distinguishing equal vs different.",
+        "u0_connection": "Equivalent by data_readout_iff_decidableEq to computable RelState readout."
+      },
+      {
+        "term_id": "TERM_DIRECTED_NONINJECTIVE_STEP",
+        "role": "Admits irreversible step T([x,y])=[x,swap(x)] without pole selection.",
+        "u0_connection": "Defined purely from u0.swap and equivariant under inherited exchange action."
+      },
+      {
+        "term_id": "TERM_EQUAL_INITIAL_CONDITION",
+        "role": "Initializes state in exchange-invariant equal class {aa,bb} before update.",
+        "u0_connection": "Exchanged internally by swap while preserving equal readout before transition."
+      }
+    ],
+    "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+  },
+  "countermodel": null,
+  "missing_term_residual": null
+}
+
