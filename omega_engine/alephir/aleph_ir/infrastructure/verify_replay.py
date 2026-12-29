@@ -18,7 +18,7 @@ from pathlib import Path
 from ..domain import schemas as _schemas
 
 
-from .verify_common import CHECK_KINDS, CandidatePair, CleanRecompileFailure, ENV_FINGERPRINT_KIND, ENV_PROVENANCE_BINDING_USE, LeanEnv, NAMESPACE, VerifyResult, _BUDGET_NOTE, _FORBIDDEN_TOKENS, _ISOLATED_NOTE, _NAME_RE, _NEVER_REPLAYED_NOTE, _SCOPE_RANK, _TIMEOUT_NOTE
+from .verify_common import REPLAY_LEAN_OPTIONS, STANDARD_AXIOM_POLICY, STANDARD_AXIOM_POLICY_NAME, CHECK_KINDS, CandidatePair, CleanRecompileFailure, ENV_FINGERPRINT_KIND, ENV_PROVENANCE_BINDING_USE, LeanEnv, NAMESPACE, VerifyResult, _BUDGET_NOTE, _FORBIDDEN_TOKENS, _ISOLATED_NOTE, _NAME_RE, _NEVER_REPLAYED_NOTE, _SCOPE_RANK, _TIMEOUT_NOTE
 from .verify_elaborated import classify_elaborated_contract
 from .verify_env import _run_lean, compute_env_digest, toolchain_string
 from .verify_names import _validate_code_fragment, explicit_ref, universe_names, validate_name
@@ -92,12 +92,21 @@ def _parse_axioms(log, theorem_names):
     for match in pattern.finditer(log):
         name = match.group("name")
         raw = match.group("list")
-        axioms[name] = [] if raw is None else [
+        found = [] if raw is None else [
             a.strip() for a in raw.replace("\n", " ").split(",") if a.strip()]
+        if name in axioms and axioms[name] != found:
+            raise RuntimeError(
+                f"conflicting axiom census lines for {name}; log: {log[:500]}")
+        axioms[name] = found
     missing = [n for n in theorem_names if f"{NAMESPACE}.{n}" not in axioms]
     if missing:
         raise RuntimeError(f"axiom audit missing for {missing}; log: {log[:500]}")
     return {n: axioms[f"{NAMESPACE}.{n}"] for n in theorem_names}
+
+
+def unauthorized_axioms(axioms, policy=STANDARD_AXIOM_POLICY):
+    """Axioms outside ``policy``, in census order."""
+    return [a for a in axioms if a not in policy]
 
 
 def _export_elaborated(env, workdir, names):
@@ -219,7 +228,8 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
         trial_text = header + "".join(a["line_text"] + "\n" for a in generated) \
             + f"end {NAMESPACE}\n"
         (workdir / "Trial.lean").write_text(trial_text)
-        proc = _run_lean(env, ["Trial.lean"], cwd=workdir)
+        proc = _run_lean(env, [*REPLAY_LEAN_OPTIONS, "Trial.lean"],
+                         cwd=workdir)
         trial_log = proc.stdout
         (workdir / "trial.log").write_text(trial_log)
         header_lines = header.count("\n")
@@ -245,8 +255,8 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
             + "".join(f"#print axioms {a['theorem']}\n" for a in survivors) \
             + f"end {NAMESPACE}\n"
         (workdir / "Checked.lean").write_text(checked_text)
-        proc = _run_lean(env, ["-o", "Checked.olean", "Checked.lean"],
-                         cwd=workdir)
+        proc = _run_lean(env, [*REPLAY_LEAN_OPTIONS, "-o", "Checked.olean",
+                               "Checked.lean"], cwd=workdir)
         checked_log = proc.stdout
         (workdir / "checked.log").write_text(checked_log)
         if proc.returncode != 0:
@@ -258,10 +268,19 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
         axiom_map = _parse_axioms(checked_log, [a["theorem"] for a in survivors])
         for attempt in survivors:
             attempt["axioms"] = axiom_map[attempt["theorem"]]
+            attempt["kernel_checked"] = True
+            outside = unauthorized_axioms(attempt["axioms"])
+            attempt["policy_checked"] = not outside
             if "sorryAx" in attempt["axioms"]:
                 attempt["status"] = "rejected-sorryAx"
                 attempt["detail"] = ("axiom audit contains sorryAx; admitted "
                                      "proof is not evidence")
+            elif outside:
+                attempt["status"] = "rejected-unauthorized-axiom"
+                attempt["detail"] = (
+                    f"kernel-checked, but depends on {outside} outside the "
+                    f"{STANDARD_AXIOM_POLICY_NAME} policy "
+                    f"{sorted(STANDARD_AXIOM_POLICY)}; not evidence")
             else:
                 attempt["status"] = "proved"
 
@@ -316,6 +335,9 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
             "proof_term": a["spec"].proof_term,
             "hypotheses": list(a["spec"].hypotheses),
             "axioms": a.get("axioms"),
+            # Kernel acceptance and policy acceptance are separate facts.
+            "kernel_checked": a.get("kernel_checked", False),
+            "policy_checked": a.get("policy_checked", False),
             "statement_evidence": ("kernel-checked-statement"
                                    if a["status"] == "proved" else None),
             # Elaborated contract (promotion authority).
@@ -404,6 +426,7 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
             "proof": proof,
             "owner": owner,
             "axioms": axioms,
+            "axiom_policy": STANDARD_AXIOM_POLICY_NAME,
             "toolchain": toolchain,
             "env_digest": env_digest,
             # partial fingerprint labelling: env_digest must not be used

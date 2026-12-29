@@ -40,6 +40,9 @@ class ElaboratedVerdict:
     vacuous_hypothesis: bool = False
     binders: list = field(default_factory=list)
     proposition_tree: object = None  # elaborated type tree of the check
+    # Restriction recorded on a demoted verdict, e.g. "universe-specialized".
+    restriction: str | None = None
+    universe_correspondence: dict | None = None
 
     @property
     def validated(self):
@@ -60,6 +63,8 @@ class ElaboratedVerdict:
             "vacuous_hypothesis": self.vacuous_hypothesis,
             "binders": self.binders,
             "proposition_tree": self.proposition_tree,
+            "restriction": self.restriction,
+            "universe_correspondence": self.universe_correspondence,
         }
 
 
@@ -135,9 +140,74 @@ def _subst_levels(tree, levels):
 
 
 def _is_vacuous_type(tree):
+    """An uninhabited head (False, Empty, PEmpty at any universe level)."""
     const = _tree_const(tree)
-    return const is not None and const[0] in _VACUOUS_HYPOTHESIS_HEADS \
-        and not const[1]
+    return const is not None and const[0] in _VACUOUS_HYPOTHESIS_HEADS
+
+
+def _level_param_indices(tree, found=None):
+    """Indices ``i`` of every level-parameter node ``["u", i]`` in ``tree``."""
+    found = set() if found is None else found
+    if isinstance(tree, list):
+        if len(tree) == 2 and tree[0] == "u" and isinstance(tree[1], int):
+            found.add(tree[1])
+        else:
+            for child in tree:
+                _level_param_indices(child, found)
+    return found
+
+
+def _universe_correspondence(left_universes, right_universes,
+                             left_record, right_record, tele_left,
+                             tele_right):
+    """Is the universe instantiation on both heads unrestricted?
+
+    Returns ``(None, info)`` when it is, else ``(reason, info)``.  Each head
+    must be instantiated at exactly its declaration's level-parameter arity,
+    by pairwise distinct universe parameters of the check theorem (no
+    concrete level such as ``0``, no ``u+1``, no collapse ``.{u,u}``), and
+    both heads must use the same parameter set.  Positional identity is the
+    plain correspondence; a permutation counts only when every parameter
+    occurs in the declaration telescope, whose binder types are then
+    compared at that instantiation (so the telescope fixes the
+    correspondence).  Renaming is free: the check theorem's own names are
+    positional indices.
+    """
+    info = {"left": left_universes, "right": right_universes}
+    for side, universes, record in (("left", left_universes, left_record),
+                                    ("right", right_universes, right_record)):
+        arity = len(record.get("level_params") or [])
+        if len(universes) != arity:
+            return (f"{side} head instantiated at {len(universes)} universe "
+                    f"levels, declaration has {arity}"), info
+        indices = []
+        for level in universes:
+            if not (isinstance(level, list) and len(level) == 2
+                    and level[0] == "u" and isinstance(level[1], int)):
+                return (f"{side} head instantiated at a concrete or compound "
+                        f"universe level {level!r}"), info
+            indices.append(level[1])
+        if len(set(indices)) != len(indices):
+            return (f"{side} head collapses independent universe "
+                    "parameters"), info
+    left_idx = [lv[1] for lv in left_universes]
+    right_idx = [lv[1] for lv in right_universes]
+    if set(left_idx) != set(right_idx):
+        return "the two heads use different universe parameters", info
+    if left_idx == right_idx:
+        info["kind"] = "identity"
+        return None, info
+    for side, idx, tele in (("left", left_idx, tele_left),
+                            ("right", right_idx, tele_right)):
+        pinned = set()
+        for _bi, dom in tele:
+            _level_param_indices(dom, pinned)
+        if pinned != set(range(len(idx))):
+            return (f"universe permutation not fixed by the {side} "
+                    "declaration telescope"), info
+    info["kind"] = "permutation"
+    info["left_to_right"] = {str(i): right_idx.index(i) for i in left_idx}
+    return None, info
 
 
 def _kernel_verdict(detail, shape=None):
@@ -293,8 +363,9 @@ def classify_elaborated_contract(kind, left, right, same_body,
             role = "argument"
         else:
             role = "hypothesis"
-        is_vacuous = _is_vacuous_type(binder["type_tree"]) and (
-            role in ("hypothesis", "universal", "witness"))
+        # An uninhabited premise or domain (any role) makes the statement
+        # vacuous: true, but no evidence of an unrestricted relation.
+        is_vacuous = _is_vacuous_type(binder["type_tree"])
         vacuous = vacuous or is_vacuous
         record = {
             "binder_index": pos, "binder_kind": binder["kind"],
@@ -322,8 +393,8 @@ def classify_elaborated_contract(kind, left, right, same_body,
     if vacuous:
         return verdict(
             "vacuous-no-promotion",
-            "elaborated statement is vacuous under a False/Empty "
-            "hypothesis/witness binder; it establishes no relation "
+            "elaborated statement is vacuous under a False/Empty/PEmpty "
+            "premise or domain binder; it establishes no relation "
             "between the declarations",
             "vacuous-no-promotion", False, False,
             hypotheses=hypotheses, witness=witness, vacuous_hypothesis=True)
@@ -355,6 +426,25 @@ def classify_elaborated_contract(kind, left, right, same_body,
             f"explicit arguments differ at positions {differing}; not an "
             "agreement/separation on identical arguments", shape=shape)
     universes_differ = left_universes != right_universes
+    universe_reason, universe_info = _universe_correspondence(
+        left_universes, right_universes, left_record, right_record,
+        tele_left, tele_right)
+
+    def universe_specialized(extra=""):
+        return verdict(
+            "specialized-agreement",
+            "universe-specialized: " + universe_reason + extra
+            + "; agreement holds only at the recorded universe "
+            "instantiation, not for the declarations as such",
+            "specialized-agreement", False, False,
+            differing_implicit_positions=differing_implicit,
+            restriction="universe-specialized",
+            universe_correspondence=universe_info)
+
+    # Separating witnesses are instances by contract; rfl is gated below.
+    if universe_reason is not None and shape != "separating-instance" \
+            and kind != "rfl":
+        return universe_specialized()
 
     # Conditional: hypothesis/universal binders present.  Promoted only as
     # the conditional relation, with elaborated hypotheses recorded.
@@ -395,6 +485,8 @@ def classify_elaborated_contract(kind, left, right, same_body,
 
     # Generated rfl: Eq between the declarations themselves.
     if kind == "rfl":
+        if universe_reason is not None:
+            return universe_specialized()
         if binders or left_args or right_args or universes_differ:
             return _kernel_verdict(
                 "generated rfl check elaborated to an unexpected shape; "
@@ -425,7 +517,7 @@ def classify_elaborated_contract(kind, left, right, same_body,
         and isinstance(arg[1], int) and 0 <= arg[1] < n_binders else None
         for arg in left_args]
     full_domain = (
-        not differing and not universes_differ
+        not differing and universe_reason is None
         and len(left_args) == len(tele_left) == len(tele_right)
         and n_binders == len(left_args)
         and arg_binder_positions == list(range(n_binders))
@@ -434,17 +526,19 @@ def classify_elaborated_contract(kind, left, right, same_body,
                 == _subst_levels(tele_right[pos][1], right_universes)
                 for pos in range(n_binders)))
     declaration_eq = (shape == "eq" and not binders and not left_args
-                      and not differing and not universes_differ)
+                      and not differing and universe_reason is None
+                      and not universes_differ)
     if full_domain or declaration_eq:
         cls = "proved-logical-iff" if shape == "iff" \
             else "proved-propositional"
         detail = ("binders are exactly the declaration telescope applied "
-                  "identically to both heads at identical universe "
-                  "instantiations" if full_domain else
+                  "identically to both heads, universe parameters bound "
+                  f"and corresponding ({universe_info.get('kind')})"
+                  if full_domain else
                   "Eq between the declarations themselves at identical "
                   "universe instantiations")
         return verdict("full-domain-logical-equivalence", detail, cls,
-                       True, True)
+                       True, True, universe_correspondence=universe_info)
 
     reasons = []
     if differing_implicit:

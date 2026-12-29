@@ -43,7 +43,45 @@ def support (env : Environment) (original : Name) (roots : Array Name) :
     pending := pending ++ info.getUsedConstantsAsSet.toArray
   return visited.size
 
-/-- The caller generates a theorem at the exact original type and then audits it. -/
+/-- Binder annotations agree at every binder of two expressions already known
+to be alpha-equivalent (`Expr.eqv`, Lean's `==`, ignores binder annotations;
+`Expr.equal` also compares binder names, which are not part of the statement). -/
+partial def sameBinderInfo : Expr → Expr → Bool
+  | .forallE _ d b bi, .forallE _ d' b' bi' =>
+    bi == bi' && sameBinderInfo d d' && sameBinderInfo b b'
+  | .lam _ d b bi, .lam _ d' b' bi' =>
+    bi == bi' && sameBinderInfo d d' && sameBinderInfo b b'
+  | .letE _ t v b _, .letE _ t' v' b' _ =>
+    sameBinderInfo t t' && sameBinderInfo v v' && sameBinderInfo b b'
+  | .app f a, .app f' a' => sameBinderInfo f f' && sameBinderInfo a a'
+  | .mdata _ e, .mdata _ e' => sameBinderInfo e e'
+  | .proj _ _ e, .proj _ _ e' => sameBinderInfo e e'
+  | .forallE .., _ | .lam .., _ | .letE .., _ | .app .., _ | .mdata .., _ | .proj .., _ => false
+  | _, .forallE .. | _, .lam .. | _, .letE .. | _, .app .. | _, .mdata .. | _, .proj .. => false
+  | _, _ => true
+
+/-- Exact statement correspondence between a generated theorem and its target.
+Universe parameters correspond positionally (renaming is allowed, arity and
+distinctness are required, so a concrete instance `foo.{0}` or a collapse
+`foo.{u,u}` of a polymorphic target cannot pass); the instantiated target type
+must be alpha-equivalent to the generated type with identical binder
+annotations.  Applied whatever the reconstruction mode. -/
+def statementCorrespondence (genLevels targetLevels : List Name) (genType targetType : Expr) :
+    Except String Unit := do
+  unless genLevels.length == targetLevels.length do
+    throw s!"universe count changed ({targetLevels.length} -> {genLevels.length})"
+  unless genLevels.eraseDups.length == genLevels.length do
+    throw "generated universe parameters are not distinct"
+  let expected := targetType.instantiateLevelParams targetLevels (genLevels.map Level.param)
+  unless genType == expected do
+    throw "generated statement differs from indexed target"
+  unless sameBinderInfo genType expected do
+    throw "generated statement changes binder annotations"
+
+/-- The caller generates a theorem at the exact original type and then audits it.
+`regenerated = false` means the statement was elaborated from the original
+declaration (`type_of%`): a dependent reconstruction.  No mode of this audit
+issues an independent reconstruction certificate (Phase 10). -/
 def audit (generated original owner : Name) (artifact : String) (regenerated : Bool := false) : CommandElabM Unit := do
   let env := (← getEnv).setExporting false
   let some (.thmInfo info) := env.find? generated
@@ -58,12 +96,11 @@ def audit (generated original owner : Name) (artifact : String) (regenerated : B
     throwError "imported artifact disagrees with the corpus build receipt"
   let some target := env.find? original
     | throwError "missing target type"
-  if regenerated || (info.levelParams.isEmpty && target.levelParams.isEmpty) then
-    unless info.levelParams.length == target.levelParams.length do
-      throwError "universe count changed"
-    let expected := target.type.instantiateLevelParams target.levelParams (info.levelParams.map Level.param)
-    unless info.type == expected do
-      throwError "regenerated statement differs from indexed target"
+  unless target matches .thmInfo _ do
+    throwError "original declaration is not a theorem"
+  match statementCorrespondence info.levelParams target.levelParams info.type target.type with
+  | .ok () => pure ()
+  | .error msg => throwError "{msg}"
   let ax ← collectAxioms generated
   let originalAx ← collectAxioms original
   for name in ax do
@@ -77,6 +114,10 @@ def audit (generated original owner : Name) (artifact : String) (regenerated : B
   let receipt := Json.mkObj [
     ("theorem", toJson generated.toString),
     ("original", toJson original.toString),
+    ("reconstruction_mode", toJson (if regenerated then "regenerated-statement" else "dependent-type-of")),
+    ("independent_reconstruction", toJson false),
+    ("universe_params", toJson (info.levelParams.map Name.toString)),
+    ("original_universe_params", toJson (target.levelParams.map Name.toString)),
     ("axioms", toJson (ax.map Name.toString)),
     ("original_axioms", toJson (originalAx.map Name.toString)),
     ("support_count", toJson count),

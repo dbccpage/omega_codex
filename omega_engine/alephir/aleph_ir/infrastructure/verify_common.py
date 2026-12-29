@@ -152,7 +152,26 @@ _BINDER_INFO_NAMES = {0: "default", 1: "implicit", 2: "strict-implicit",
                       3: "instance-implicit"}
 
 
-_VACUOUS_HYPOTHESIS_HEADS = frozenset({"False", "Empty"})
+# Vacuity heads.  ``PEmpty`` is universe polymorphic: it is recognised
+# whatever its universe arguments (``PEmpty.{1}``, ``PEmpty.{u+1}``).
+_VACUOUS_HYPOTHESIS_HEADS = frozenset({"False", "Empty", "PEmpty"})
+
+
+# Standard mathematical verification policy: the only axioms a replayed proof
+# may depend on (transitively, as reported by Lean's ``#print axioms``).
+# Anything else -- ``sorryAx``, ``Lean.ofReduceBool``, ``Lean.trustCompiler``,
+# ``decide +native`` auxiliary axioms, any custom axiom -- is kernel-checked
+# but not policy-checked, and never promotes.  Do not enlarge silently; a
+# different policy needs its own name and an explicit caller.
+STANDARD_AXIOM_POLICY_NAME = "standard-mathematical"
+STANDARD_AXIOM_POLICY = frozenset({"propext", "Quot.sound", "Classical.choice"})
+
+
+# Lean options for every replay compile: warnings are errors (a `sorry`
+# warning, a deprecation, a linter-reported problem cannot pass), except the
+# unused-variable style linter, which reports binder names, not evidence.
+REPLAY_LEAN_OPTIONS = ("-DwarningAsError=true",
+                       "-Dlinter.unusedVariables=false")
 
 
 @dataclass
