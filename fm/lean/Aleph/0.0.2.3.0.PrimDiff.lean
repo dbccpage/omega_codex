@@ -341,11 +341,10 @@ theorem symmetric_no_invariant_classifier :
 theorem swap_is_S2_automorphism :
     ∀ x y, S2 x y ↔ S2 (Bool.not x) (Bool.not y) := by decide
 
-/-- The oriented two-element difference is rigid: any endomap preserving
-and reflecting the oriented edge fixes both endpoints. -/
+/-- Every endomap preserving the oriented edge fixes both endpoints. -/
 theorem oriented_rigid (f : Bool → Bool)
-    (hiff : ∀ x y, D2 x y ↔ D2 (f x) (f y)) : ∀ x, f x = x := by
-  have h := (hiff false true).mp (by decide)
+    (preserves : ∀ x y, D2 x y → D2 (f x) (f y)) : ∀ x, f x = x := by
+  have h := preserves false true (by decide)
   intro x
   cases x with
   | false => exact h.1

@@ -30,26 +30,26 @@ def Agent.start : Agent H A :=
   ⟨Sheet.bare, []⟩
 
 /-- The first entry in `mem` whose report matches the report of `x`. -/
-def recall (σ : Sheet H) (mem : List (H × A)) (x : H) : Option (H × A) :=
+def «recall» (σ : Sheet H) (mem : List (H × A)) (x : H) : Option (H × A) :=
   mem.find? (fun m => decide (σ.report m.1 = σ.report x))
 
 /-- The reply is the correction on the recalled entry of the list the agent holds.
 `none` is the case where that list has no matching report. -/
 def reply (s : Agent H A) (x : H) : Option A :=
-  (recall s.self s.memory x).map Prod.snd
+  («recall» s.self s.memory x).map Prod.snd
 
 /-- A recalled entry lies in the held list and has the same report as the occasion. -/
 theorem recall_spec {σ : Sheet H} {mem : List (H × A)} {x : H} {m : H × A}
-    (h : recall σ mem x = some m) : m ∈ mem ∧ σ.report m.1 = σ.report x :=
+    (h : «recall» σ mem x = some m) : m ∈ mem ∧ σ.report m.1 = σ.report x :=
   ⟨List.mem_of_find?_eq_some h,
     of_decide_eq_true
       (List.find?_some (p := fun m : H × A => decide (σ.report m.1 = σ.report x)) h)⟩
 
 /-- No entry of the held list has the same report when recall returns `none`. -/
 theorem recall_none {σ : Sheet H} {mem : List (H × A)} {x : H}
-    (h : recall σ mem x = none) : ∀ m ∈ mem, σ.report m.1 ≠ σ.report x := by
+    (h : «recall» σ mem x = none) : ∀ m ∈ mem, σ.report m.1 ≠ σ.report x := by
   intro m hm he
-  unfold recall at h
+  unfold «recall» at h
   rw [List.find?_eq_none] at h
   exact h m hm (decide_eq_true he)
 
@@ -57,7 +57,7 @@ theorem recall_none {σ : Sheet H} {mem : List (H × A)} {x : H}
 theorem reply_from_memory {s : Agent H A} {x : H} {a : A} (h : reply s x = some a) :
     ∃ m ∈ s.memory, m.2 = a ∧ s.self.report m.1 = s.self.report x := by
   unfold reply at h
-  cases hr : recall s.self s.memory x with
+  cases hr : «recall» s.self s.memory x with
   | none =>
     rw [hr] at h
     cases h
@@ -71,7 +71,7 @@ theorem reply_ne_none_of_mem {s : Agent H A} {x : H} {a : A} (h : (x, a) ∈ s.m
     reply s x ≠ none := by
   intro hn
   unfold reply at hn
-  cases hr : recall s.self s.memory x with
+  cases hr : «recall» s.self s.memory x with
   | none => exact recall_none hr (x, a) h rfl
   | some _ =>
     rw [hr] at hn

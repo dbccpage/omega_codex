@@ -606,7 +606,7 @@ private theorem applyWord_append {X : Type} (w₁ w₂ : List (X → X)) (x : X)
 
 private theorem generated_holds_id {X : Type} (G : (X → X) → Prop) :
     Generated G (id : X → X) :=
-  ⟨[], fun _ h => by cases h, fun _ => rfl⟩
+  ⟨[], (fun _ h => nomatch h), fun _ => rfl⟩
 
 /-- Composition follows application order: `f` runs before `g`. -/
 private theorem generated_comp {X : Type} {G : (X → X) → Prop} {f g : X → X}
@@ -620,6 +620,7 @@ private theorem generated_comp {X : Type} {G : (X → X) → Prop} {f g : X → 
     · exact hw₁ T h
     · exact hw₂ T h
   · intro x
+    change g (f x) = applyWord (w₁ ++ w₂) x
     rw [hg (f x), hf x, ← applyWord_append]
 
 private theorem contEq_iff_behavioral_generated {X Y : Type} (d : X → Y)
@@ -690,7 +691,8 @@ private theorem generated_singleton_iff_iterFamily {X : Type} (T f : X → X) :
     funext x
     rw [hpt x]
     exact applyWord_const hw x
-  · intro ⟨n, rfl⟩
+  · intro ⟨n, hn⟩
+    subst f
     refine ⟨List.replicate n T, ?_, ?_⟩
     · intro S hS
       exact replicate_mem_eq hS
