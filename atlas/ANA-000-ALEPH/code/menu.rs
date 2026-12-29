@@ -73,7 +73,8 @@ pub fn menu(base: &Regime, bounds: &Bounds) -> Menu {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:menu:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/menu.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:menu:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

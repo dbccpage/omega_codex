@@ -155,7 +155,8 @@ impl<B: Bits, R: Reader<B::Vector>> Observer<B, R> {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:observer:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/observer.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:observer:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

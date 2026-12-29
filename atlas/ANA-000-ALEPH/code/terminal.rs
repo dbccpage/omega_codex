@@ -11,7 +11,7 @@
 //! construction*: it reads a run verdict and a scope and names a status.  It
 //! never changes state.
 //!
-//! The author's Core engine has five stopping points.  Two are named in the
+//! The author's engine has five stopping points.  Two are named in the
 //! conversation: **exact** and **budget unknown** ("I give you a budget and
 //! you've overran it").  The mapping used here:
 //!
@@ -175,7 +175,8 @@ impl fmt::Display for Terminal {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:terminal:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/terminal.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:terminal:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

@@ -202,7 +202,8 @@ pub fn response_valid_naive(
     Ok(satisfies(&augmented))
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:response:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/response.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:response:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

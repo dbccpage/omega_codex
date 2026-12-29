@@ -241,7 +241,8 @@ pub fn linear_projection_transfer_certificate(rho: &Matrix, sigma: &Matrix, proj
     reverse_triangle_certificate(rho, sigma, &projection.mul(rho), &projection.mul(sigma), lipschitz)
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:transfer:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/transfer.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:transfer:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

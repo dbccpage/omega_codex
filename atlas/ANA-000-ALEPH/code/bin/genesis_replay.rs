@@ -1,6 +1,6 @@
 //! Line-oriented paper reproduction interface, with no registry dependencies.
 use std::io::{self, BufRead};
-use omega_ooutwire_primitives::{admission::step, bounds::Bounds,
+use engine_wire_primitives::{admission::step, bounds::Bounds,
     canonical::{portable_key_v1, decode_portable_key_v1, encode_structural_key_v1},
     context::{contexts, plug}, event::Event, mark::{Mark, Pair}, measure::MeasureKind,
     minima::challenge3, profile::derivable, reading::readings, regime::Regime,
@@ -176,7 +176,8 @@ fn run(line: &str) -> Result<String, String> {
     Ok(format!("{hex}|{}|{}", ctxs.len(), observations.join(",")))
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:genesis-replay:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/bin/genesis_replay.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:genesis-replay:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

@@ -33,18 +33,18 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_89ee294e<T> for std::result::Res
         }
     }
 }
-use omega_ooutwire_primitives::boundary::reflection_census;
-use omega_ooutwire_primitives::bounds::Bounds;
-use omega_ooutwire_primitives::hash::hex;
-use omega_ooutwire_primitives::measure::{Measure, MeasureKind};
-use omega_ooutwire_primitives::minima::challenge3;
-use omega_ooutwire_primitives::engine::{Config, Gate, Core, Report};
-use omega_ooutwire_primitives::outside::{Scripted, Silent};
-use omega_ooutwire_primitives::reading::{readings, Reading};
-use omega_ooutwire_primitives::replay::replay;
-use omega_ooutwire_primitives::tree::build_tree;
+use engine_wire_primitives::boundary::reflection_census;
+use engine_wire_primitives::bounds::Bounds;
+use engine_wire_primitives::hash::hex;
+use engine_wire_primitives::measure::{Measure, MeasureKind};
+use engine_wire_primitives::minima::challenge3;
+use engine_wire_primitives::fold_engine::{Config, Gate, FoldEngine, Report};
+use engine_wire_primitives::outside::{Scripted, Silent};
+use engine_wire_primitives::reading::{readings, Reading};
+use engine_wire_primitives::replay::replay;
+use engine_wire_primitives::tree::build_tree;
 
-fn print_move(m: &omega_ooutwire_primitives::engine::Move) {
+fn print_move(m: &engine_wire_primitives::fold_engine::Move) {
     let prices: Vec<String> = m.prices.iter().map(|(mk, c, n)| format!("{}={:?} in {} class(es)", mk.name(), c, n)).collect();
     println!(
         "  round {:>2}  target {}  origin {:?}  menu {}  repairs {}  augmentations {}  gate {:?}  role {}",
@@ -112,11 +112,11 @@ fn run_reading(reading: &Reading) {
     // Unpushed: a silent outside.
     let mut cfg = Config::sealed(reading.name);
     cfg.closure_policy = false;
-    let report = Core::new(Silent, cfg).run(&reading.genesis);
+    let report = FoldEngine::new(Silent, cfg).run(&reading.genesis);
     print_report(&format!("reading {}, silent outside, closure policy off", reading.name), &report, &bounds);
     // Pushed: one demand, first class, licence, fuel.
     let script = Scripted::one_demand(reading.target, 6);
-    let mut omega = Core::new(script, Config::sealed(reading.name));
+    let mut omega = FoldEngine::new(script, Config::sealed(reading.name));
     let report = omega.run(&reading.genesis);
     print_report(&format!("reading {}, scripted outside", reading.name), &report, &bounds);
     println!("what the outside was asked, in order:");
@@ -128,7 +128,7 @@ fn run_reading(reading: &Reading) {
 
 fn main() {
     let full = std::env::args().any(|a| a == "--full");
-    println!("ooutwire_primitives — the Core engine over the sealed primitives.  AuthorityEffect: None.\n");
+    println!("ooutwire_primitives — the Omega engine over the sealed primitives.  AuthorityEffect: None.\n");
 
     println!("--- sealed Challenge 3, recomputed (pins: L mu1 6 raw / 3 classes; L mu2 2 / 1; F mu1 10 / 5; F mu2 2 / 1) ---");
     for reading in readings() {
@@ -181,7 +181,8 @@ fn main() {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:main:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/main.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:main:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

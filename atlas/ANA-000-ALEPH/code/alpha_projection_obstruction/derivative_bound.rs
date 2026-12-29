@@ -117,7 +117,8 @@ impl SecondDerivativeBoundCertificate {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:derivative-bound:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/derivative_bound.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:derivative-bound:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

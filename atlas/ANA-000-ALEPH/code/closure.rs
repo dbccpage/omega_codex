@@ -21,7 +21,7 @@
 //!
 //! A collapsed pair is not an obstruction by itself. This policy records a
 //! requirement; an obstruction additionally needs exhausted repair search.
-//! The Core engine (`core.rs`) accepts a demand from the
+//! The engine (`omega.rs`) accepts a demand from the
 //! outside or from this policy, and records which — because the difference
 //! between "the world asked" and "the policy reissued" is the difference OB-1
 //! is about.
@@ -44,7 +44,8 @@ pub fn closure_round_bound(n_data: usize) -> usize {
     n_data * n_data.saturating_sub(1) / 2
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:closure:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/closure.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:closure:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

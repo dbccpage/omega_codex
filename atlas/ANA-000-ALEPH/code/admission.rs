@@ -77,7 +77,8 @@ fn admit_rule_all(r: &Regime, form: usize) -> Result<Regime, AdmissionError> {
     Ok(out)
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:admission:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/admission.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:admission:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

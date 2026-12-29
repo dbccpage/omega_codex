@@ -160,7 +160,8 @@ pub fn run_experiment() -> ExperimentResult {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:projection-factor:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/projection_factor.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:projection-factor:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

@@ -310,7 +310,8 @@ pub fn side_free_automorphisms(n_marks: usize) -> Vec<Vec<usize>> {
     permutations(n_marks)
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:boundary:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/boundary.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:boundary:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

@@ -33,22 +33,24 @@ pub fn edge_events(parent: &Regime, edge: &crate::tree::Edge) -> Vec<Event> {
     out
 }
 
-/// Errors returned when parsing a `separate(i, j)` protocol string.
+// Exact carrier witness.
+/// Refusal reasons when parsing a `separate(i, j)` challenge string.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum SeparateError {
-    /// String did not match `separate(i, j)` syntax.
+    /// Input does not match the `separate(<left>, <right>)` envelope.
     Protocol,
-    /// One of the index operands was not a valid unsigned decimal integer.
+    /// An index token is empty or contains non-ASCII-digit bytes.
     Index,
-    /// The two separated indices were equal.
+    /// The two parsed indices are equal.
     Distinct,
-    /// Canonical `separate(i, j)` formatting did not round-trip the input string.
+    /// Formatted `separate(i, j)` does not round-trip to the input string.
     Roundtrip,
-    /// Integer index parsing overflowed `usize`.
+    /// Parsed index overflows `usize`.
     Overflow,
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:testkit:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/testkit.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:testkit:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

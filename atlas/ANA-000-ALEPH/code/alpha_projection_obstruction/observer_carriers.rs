@@ -807,7 +807,7 @@ pub fn coupled_carrier_certificate() -> Result<CoupledCarrierCertificate, String
 ///
 /// ### Source correspondence (`po000_l004_observer_visibility.lean`)
 /// These are source-level comparisons, not generated Lean bindings or a new build.
-/// * `exactness.accepted` (`ω ∉ im(d₀)`) ↔ `PO000.ObserverVisibility.QuotientWitness.core_not_exact`
+/// * `exactness.accepted` (`ω ∉ im(d₀)`) ↔ `PO000.ObserverVisibility.QuotientWitness.omega_not_exact`
 /// * `quotient.distance == 2` (lower bound) ↔ `PO000.ObserverVisibility.QuotientWitness.repair_mass_ge_two`
 /// * `quotient.distance == 2` (Lean attainment at α=0; Rust may choose another minimizer) ↔ `PO000.ObserverVisibility.QuotientWitness.repair_mass_attained`
 /// * Quantification correspondence:
@@ -839,7 +839,8 @@ pub fn quotient_witness() -> Result<QuotientWitness, String> {
     Ok(QuotientWitness { d0, omega, exactness, quotient })
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:observer-carriers:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/observer_carriers.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:observer-carriers:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

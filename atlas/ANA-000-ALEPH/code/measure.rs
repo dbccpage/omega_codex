@@ -66,7 +66,8 @@ impl Measure for MeasureKind {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:measure:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/measure.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:measure:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

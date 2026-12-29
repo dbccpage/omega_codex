@@ -22,7 +22,7 @@
 //! * **notes** are represented and inert (`support.rs`).
 //!
 //! With supported bounds and well-formed carriers, guard failure leaves the world
-//! unchanged and returns a `Verdict::Refused(reason)`.  The Core engine
+//! unchanged and returns a `Verdict::Refused(reason)`.  The engine
 //! records the verdict; nothing is absorbed silently.
 
 
@@ -121,7 +121,7 @@ pub enum Verdict {
 
 impl World {
     /// The Lean genesis: nothing admitted, budget 0, licence granted, no
-    /// notes.  The Core engine always records its own funding and licence
+    /// notes.  The engine always records its own funding and licence
     /// events, so the default never decides anything off the record.
     pub fn genesis() -> World {
         World { regime: Regime::genesis(), budget: Budget(0), license: License(true), refusals: Vec::new(), notes: Vec::new() }
@@ -239,7 +239,8 @@ pub fn step_world(w: &World, e: &WorldEvent, bounds: &Bounds) -> (World, Verdict
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:world:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/world.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:world:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

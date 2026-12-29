@@ -518,7 +518,8 @@ pub fn single_triangle_bridge() -> Result<GaugeCouplingBridge, String> {
     GaugeCouplingBridge::new(complex, corners)
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:gauge-coupling-bridge:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/gauge_coupling_bridge.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:gauge-coupling-bridge:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

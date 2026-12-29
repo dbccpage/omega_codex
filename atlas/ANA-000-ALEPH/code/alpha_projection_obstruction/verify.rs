@@ -88,7 +88,7 @@ pub struct VerificationSummary {
 pub fn verify_receipt_text(text: &str) -> Result<VerificationSummary, Vec<String>> {
     let reference = include_str!(concat!(
         env!("CARGO_MANIFEST_DIR"),
-        "/RECEIPT.txt"
+        "/receipts/alpha_projection_obstruction.txt"
     ));
     let actual: Vec<_> = text.lines().collect();
     let expected: Vec<_> = reference.lines().collect();
@@ -136,7 +136,8 @@ pub fn verify_receipt_text(text: &str) -> Result<VerificationSummary, Vec<String
     })
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:verify:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/verify.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:verify:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

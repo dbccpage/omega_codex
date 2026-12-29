@@ -180,7 +180,8 @@ pub fn challenge3(base: &Regime, target: Pair, measure: MeasureKind, bounds: &Bo
     Challenge3 { measure, cost: mr.cost, valid_at_minimum: mr.deltas.len(), classes }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:minima:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/minima.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:minima:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

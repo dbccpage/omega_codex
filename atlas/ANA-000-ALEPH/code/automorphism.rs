@@ -104,7 +104,8 @@ pub fn pair_orbits(r: &Regime, pairs: &[Pair]) -> Result<Vec<Vec<Pair>>, IsoBudg
     Ok(orbits)
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:automorphism:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/automorphism.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:automorphism:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

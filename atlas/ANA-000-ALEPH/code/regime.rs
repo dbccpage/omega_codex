@@ -51,7 +51,7 @@ impl Inst {
 /// Admitted state, externally read-only; trusted crate code can construct it.
 ///
 /// ```compile_fail
-/// use omega_ooutwire_primitives::regime::Regime;
+/// use engine_wire_primitives::regime::Regime;
 /// let mut r = Regime::genesis();
 /// r.data.clear();
 /// ```
@@ -119,7 +119,8 @@ impl Default for Regime {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:regime:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/regime.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:regime:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

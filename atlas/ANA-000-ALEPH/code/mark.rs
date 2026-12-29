@@ -110,7 +110,8 @@ impl fmt::Display for Pair {
     }
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:mark:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/mark.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:mark:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

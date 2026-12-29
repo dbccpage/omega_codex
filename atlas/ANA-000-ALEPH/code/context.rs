@@ -80,7 +80,8 @@ pub fn plug(c: &Context, d: Mark) -> Inst {
     Inst::new(c.form, c.slots.iter().map(|s| s.unwrap_or(d)).collect())
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:context:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/context.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:context:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 

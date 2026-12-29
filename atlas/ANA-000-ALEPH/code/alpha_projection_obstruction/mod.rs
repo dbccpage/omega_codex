@@ -105,7 +105,7 @@ pub mod verify;
 /// Pinned PO-000 receipt. `verify::verify_receipt_text` compiles this same file.
 pub fn receipt_path() -> std::path::PathBuf {
     std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("RECEIPT.txt")
+        .join("receipts/alpha_projection_obstruction.txt")
 }
 
 use std::collections::BTreeMap;
@@ -591,7 +591,7 @@ fn observer_receipts() -> Result<(ClaimEvidence, ClaimEvidence, ClaimEvidence, C
             witness: vec![
                 ("d0", witness.d0.to_string()),
                 ("omega", witness.omega.to_string()),
-                ("core_exact", witness.exactness.is_exact_coboundary.to_string()),
+                ("omega_exact", witness.exactness.is_exact_coboundary.to_string()),
                 ("separator", witness.exactness.separating_left_kernel_vector.as_ref().map_or("none".into(), |v| v.to_string())),
                 ("quotient_distance", witness.quotient.distance.to_string()),
                 ("primal_repair", witness.quotient.repair_witness.to_string()),
@@ -747,7 +747,8 @@ pub fn run() -> Result<MechanizationRun, String> {
     Ok(MechanizationRun { paper_version: "6.3", results, executable_checks_passed, refusals_present })
 }
 
-// Claim: urn:core:crates_rs:core-ooutwire-primitives:mod:l4-production-boundary:v1
+// Origin: code/rust/src/engine/engine_wire_primitives/src/alpha_projection_obstruction/mod.rs
+// Claim: urn:omega:crates_rs:omega-wire-primitives:mod:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
 
