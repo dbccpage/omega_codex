@@ -2,7 +2,7 @@
 
 from fractions import Fraction
 
-from omega_engine_operads.domain.autopoiesis.research import IncumbentDecisionV1
+from omega_engine.moscow.operads.domain.autopoiesis.research import IncumbentDecisionV1
 from omega_engine_prompt_civilization.use_cases.fitness import ParetoFrontSelectorV1
 
 

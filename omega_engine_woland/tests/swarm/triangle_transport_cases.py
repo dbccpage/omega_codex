@@ -210,7 +210,7 @@ def _vector_registry(tmp_path, vector, prior):
 
     from omega_engine_pfp.domain.rewriting.finite_dpo import DpoRule, FiniteACSet, Part, rule_digest
 
-    from omega_engine_operads.skill_operad.ddc_trace_logger import TraceLogger
+    from omega_engine.moscow.operads.skill_operad.ddc_trace_logger import TraceLogger
     from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
     from omega_engine_woland.use_cases.prompt_family_replay import persist_ddc_program
 

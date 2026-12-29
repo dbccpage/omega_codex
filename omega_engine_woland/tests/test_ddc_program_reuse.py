@@ -9,7 +9,7 @@ from omega_engine_woland.use_cases.prompt_family_replay import (
     persist_ddc_program,
     prepare_ddc_reuse_turn,
 )
-from omega_engine_operads.skill_operad.ddc_trace_logger import TraceLogger
+from omega_engine.moscow.operads.skill_operad.ddc_trace_logger import TraceLogger
 
 SEED = "solve the meron sign problem inside our finite system"
 PREMISES = {"sites": 4, "repetitions": 2, "q": "3", "family": "spinless_U_equals_t"}

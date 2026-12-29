@@ -11,7 +11,7 @@ from omega_engine_operations.domain.packaging.skill_frontmatter_audit import (
     SkillParseFailure,
     register_skill_parser,
 )
-from omega_engine_operads.infrastructure.lossless_skill_parser import (
+from omega_engine.moscow.operads.infrastructure.lossless_skill_parser import (
     LosslessParseError,
     parse_bytes,
 )

@@ -39,7 +39,7 @@ def test_f_prompt_01_retired_python_crates_path_is_gone() -> None:
 
 def test_f_prompt_02_antiskillspecv2_stays_proposed_with_no_runtime_enforcement() -> None:
     """F-PROMPT-02: AntiSkillSpecV2 constructor rejects non-PROPOSED status or runtime_enforcement=True."""
-    from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+    from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
         AntiSkillSpecV2,
     )
 

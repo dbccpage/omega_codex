@@ -44,7 +44,7 @@ from omega_engine_epistemic_immune_system.domain.guard_activation import (
     GuardActivationReceiptV1,
     evaluate_activation,
 )
-from omega_engine_operads.domain.anti_skills.anti_skill_v2 import (
+from omega_engine.moscow.operads.domain.anti_skills.anti_skill_v2 import (
     AntiSkillActivationProfileV1,
     AntiSkillHitV1,
 )
@@ -391,7 +391,7 @@ def test_a_profile_that_is_not_a_digest_is_refused():
 
 def test_receipt_ids_are_unchanged_by_the_move():
     """The canonical id is byte-identical to OEWAS anti-skill canonical_id."""
-    from omega_engine_operads.domain.anti_skills.canonical import canonical_id
+    from omega_engine.moscow.operads.domain.anti_skills.canonical import canonical_id
 
     danger = make_danger()
     payload = {key: value for key, value in danger.to_dict().items() if key != "receipt_id"}

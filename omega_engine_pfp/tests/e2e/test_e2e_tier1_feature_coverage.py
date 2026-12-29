@@ -818,7 +818,7 @@ class TestPolarizedOperadTier1:
         - Witness: ProhibitedRepairError, ProhibitedEvaluationError, IllTypedCompositionError.
         - Mutation: Allowing O^- to emit patches without raising turns test red.
         """
-        from omega_engine_operads.domain.pfp_operad import (
+        from omega_engine.moscow.operads.domain.pfp_operad import (
             ConstructiveMorphism,
             GraftSite,
             IllTypedCompositionError,

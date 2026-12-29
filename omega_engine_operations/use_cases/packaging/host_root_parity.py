@@ -144,7 +144,7 @@ def _index(host: str, root: str, repo_root: Path) -> dict[str, str] | None:
         return None
     found: dict[str, str] = {}
     for path in sorted(base.rglob("*")):
-        from omega_engine_operads.domain.ddc_execution.trace_contract import is_trace_runtime_name
+        from omega_engine.moscow.operads.domain.ddc_execution.trace_contract import is_trace_runtime_name
 
         if is_trace_runtime_name(path.name):
             continue

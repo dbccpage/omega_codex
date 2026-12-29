@@ -68,7 +68,7 @@ def test_actual_checked_occurrence_retains_projection_and_refuses_changed_field(
     import json
     from dataclasses import replace
     from omega_engine_woland.tests.test_gate_occurrences import setup
-    from omega_engine_operads.skill_operad.resolver.native_runtime import run_native
+    from omega_engine.moscow.operads.skill_operad.resolver.native_runtime import run_native
 
     wire, inventory, checker = setup()
     consumed = []

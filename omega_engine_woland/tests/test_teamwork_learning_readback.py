@@ -12,7 +12,7 @@ from omega_engine_woland.use_cases.prompt_family_replay import (
     persist_ddc_program,
 )
 from omega_engine_woland.use_cases.teamwork import TeamworkDdcProgram
-from omega_engine_operads.skill_operad.ddc_trace_logger import TraceLogger
+from omega_engine.moscow.operads.skill_operad.ddc_trace_logger import TraceLogger
 
 
 @pytest.mark.parametrize("executor,missing_cost,status,known,unknown,total", [

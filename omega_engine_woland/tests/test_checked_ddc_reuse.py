@@ -9,7 +9,7 @@ from types import SimpleNamespace
 import pytest
 from omega_engine_pfp.domain.rewriting.finite_dpo import DpoRule, FiniteACSet, Part, rule_digest
 
-from omega_engine_operads.skill_operad.ddc_trace_logger import TraceLogger
+from omega_engine.moscow.operads.skill_operad.ddc_trace_logger import TraceLogger
 from omega_engine_operations.domain.rop.result import Err, Ok
 from omega_engine_woland.domain.checked_reuse import (
     BoundReuseChecker,

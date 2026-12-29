@@ -10,9 +10,9 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 # bounded nightly health check) to the explicit `release-verification.yml`.
 WORKFLOW_PATH = REPO_ROOT / ".github" / "workflows" / "release-verification.yml"
 CONTAINMENT_SOURCES = (
-    "omega_engine_operads/controllers/router.py",
-    "omega_engine_operads/controllers/wire_dtos.py",
-    "omega_engine_operads/frontend/api/app.py",
+    "omega_engine/moscow/operads/controllers/router.py",
+    "omega_engine/moscow/operads/controllers/wire_dtos.py",
+    "omega_engine/moscow/operads/frontend/api/app.py",
 )
 
 
@@ -111,7 +111,7 @@ def _assert_native_order(steps: list[dict]) -> None:
         "python -m pytest -q -n 8 --import-mode=importlib "
         '--basetemp "${{ runner.temp }}/symgam-local-http" '
         "omega_engine_operations/tests/unit/test_http_local_containment.py "
-        "omega_engine_operads/tests/contract/test_http_request_boundary.py"
+        "omega_engine/moscow/operads/tests/contract/test_http_request_boundary.py"
     )
     assert steps[build_index]["working-directory"] == "omega_engine/crates_rs"
     assert steps[build_index]["run"] == "cargo build --locked -j 1 -p omega_symbol_game"
@@ -257,7 +257,7 @@ def _assert_containment_source_trigger(workflow: dict, source_path: str) -> None
     )
     assert "if" not in job and "if" not in step
     assert (
-        "omega_engine_operads/tests/contract/test_http_request_boundary.py"
+        "omega_engine/moscow/operads/tests/contract/test_http_request_boundary.py"
         in step["run"].split()
     )
 

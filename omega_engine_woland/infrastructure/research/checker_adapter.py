@@ -25,7 +25,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from uuid import uuid4
 
-from omega_engine_operads.domain.autopoiesis.learning import digest
+from omega_engine.moscow.operads.domain.autopoiesis.learning import digest
 
 ADAPTER_VERSION = "pfp.wf11.dual_certificate_checkers.v1"
 CORPUS_LAYOUT = "workflows/wf11_dual_certificate_synthesis/pilots"

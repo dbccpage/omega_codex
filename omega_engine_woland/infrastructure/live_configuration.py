@@ -12,24 +12,24 @@ from dataclasses import asdict, replace
 from pathlib import Path
 
 from omega_engine_operations.domain.rop.result import Err
-from omega_engine_operads.application.woland_candidate_plan import (
+from omega_engine.moscow.operads.application.woland_candidate_plan import (
     CandidateInstructionPlanV01,
     PlanNodeV01,
     compile_candidate_plan,
 )
-from omega_engine_operads.application.woland_instruction_admission import (
+from omega_engine.moscow.operads.application.woland_instruction_admission import (
     SCHEMA,
     SIGNATURE_NAMESPACE,
     source_snapshot_digest,
 )
-from omega_engine_operads.application.woland_task_selection import (
+from omega_engine.moscow.operads.application.woland_task_selection import (
     WolandCandidateRouteV01,
     WolandTaskShapeV01,
     select_candidate_plan,
 )
-from omega_engine_operads.domain.entities.operation_v3 import PortSpecV3
-from omega_engine_operads.domain.value_objects.content_digest import ContentDigest
-from omega_engine_operads.domain.value_objects.identifier import ColourId, SchemaRef
+from omega_engine.moscow.operads.domain.entities.operation_v3 import PortSpecV3
+from omega_engine.moscow.operads.domain.value_objects.content_digest import ContentDigest
+from omega_engine.moscow.operads.domain.value_objects.identifier import ColourId, SchemaRef
 
 from ..domain.instruction_ingress import instruction_request_digest
 from ..domain.models import SymbolGameRequestV1, WolandBoutRequestV1

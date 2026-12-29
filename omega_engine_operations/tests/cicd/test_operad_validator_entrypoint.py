@@ -7,14 +7,14 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[3]
-SCRIPT = ROOT / "omega_engine_operads/skill_operad/validate_operad.py"
+SCRIPT = ROOT / "omega_engine/moscow/operads/skill_operad/validate_operad.py"
 
 
 @pytest.mark.parametrize("invocation", ["script", "module"])
 def test_operad_validator_resolves_package_imports(invocation, tmp_path):
     arguments = (
         ["-I", str(SCRIPT)] if invocation == "script"
-        else ["-m", "omega_engine_operads.skill_operad.validate_operad"]
+        else ["-m", "omega_engine.moscow.operads.skill_operad.validate_operad"]
     )
     result = subprocess.run(
         [sys.executable, *arguments],

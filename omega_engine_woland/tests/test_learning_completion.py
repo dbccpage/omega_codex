@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from omega_engine_operads.infrastructure.autopoiesis.git_learning import command
-from omega_engine_operads.infrastructure.autopoiesis.learning_runtime import (
+from omega_engine.moscow.operads.infrastructure.autopoiesis.git_learning import command
+from omega_engine.moscow.operads.infrastructure.autopoiesis.learning_runtime import (
     build_learning_completion,
 )
 from omega_engine_operations.infrastructure.intelligence_digestion import (

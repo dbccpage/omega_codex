@@ -516,4 +516,187 @@ theorem f358_probe_then_act_beats_memoryless :
       have : (1 : Nat) = 3 := congrArg Fin.val hk1
       omega
 
+/-- Search downwards for the first winning layer. Extracting from the
+entire fixed point could choose a self-loop and never reach the goal. -/
+def layer {n a o : Nat} (G : POGame n a o) (k : Nat) : BitSet (2 ^ n) :=
+  iterF (closeOp (beliefGoals G) (beliefCpre G)) k empty
+
+def rankedAction {n a o : Nat} (G : POGame n a o) (B : BitSet n) :
+    Nat → Option (Fin a × Nat)
+  | 0 => none
+  | k + 1 =>
+    if layer G k (encodeBitSet B) then rankedAction G B k
+    else if beliefGoal G B then none
+    else (extractBeliefAction G B (layer G k)).map (fun u => (u,k))
+
+/-- Start with fuel 2^n for beliefWinSure. Each possible observation
+selects a successor winning with strictly less fuel. -/
+theorem rankedAction_progress {n a o : Nat} (G : POGame n a o) (B : BitSet n)
+    (fuel : Nat) (hw : layer G fuel (encodeBitSet B) = true) (hnt : beliefGoal G B = false) :
+    ∃ u k, rankedAction G B fuel = some (u,k) ∧ k < fuel ∧
+      beliefEnabled G B u = true ∧ ∀ obs, beliefNonEmpty (beliefNext G B u obs) = true →
+        layer G k (encodeBitSet (beliefNext G B u obs)) = true := by
+  induction fuel with
+  | zero => contradiction
+  | succ j ih =>
+    rw [rankedAction]
+    cases old : layer G j (encodeBitSet B) with
+    | true =>
+      obtain ⟨u,k,he,hlt,hs⟩ := ih old
+      exact ⟨u,k,he,by omega,hs⟩
+    | false =>
+      obtain ⟨u,he⟩ := belief_winning_step_has_action G B j hw old hnt
+      have ht := List.find?_some he
+      simp only [Bool.and_eq_true, List.all_eq_true, List.mem_finRange, true_implies,
+        Bool.or_eq_true, Bool.not_eq_true'] at ht
+      refine ⟨u,j,by simp [hnt,layer,he],Nat.lt_succ_self _,ht.1,?_⟩
+      intro obs hn
+      exact (ht.2 obs).resolve_left (by simp [hn])
+
+/-- Execute the ranked belief policy along an observation stream, stopping once
+`beliefGoal G B = true`. Returns `(stepsUsed, finalBelief)`. -/
+def execBeliefRun {n a o : Nat} (G : POGame n a o) (obsSeq : Nat → Fin o)
+    (fuel t : Nat) (B : BitSet n) : Option (Nat × BitSet n) :=
+  if beliefGoal G B then some (0, B)
+  else
+    match fuel with
+    | 0 => none
+    | j + 1 =>
+      match rankedAction G B (j + 1) with
+      | none => none
+      | some (u, k) =>
+        if hk : k ≤ j then
+          let B' := beliefNext G B u (obsSeq t)
+          if beliefNonEmpty B' then
+            (execBeliefRun G obsSeq k (t + 1) B').map fun (steps, Bf) => (steps + 1, Bf)
+          else
+            none
+        else
+          none
+termination_by fuel
+decreasing_by omega
+
+/-- Helper: strong-induction rollout bound for `execBeliefRun`. -/
+private theorem rankedAction_reaches_goal_aux {n a o : Nat} (G : POGame n a o)
+    (obsSeq : Nat → Fin o) :
+    ∀ (fuel t : Nat) (B : BitSet n),
+      layer G fuel (encodeBitSet B) = true →
+      (∀ (B' : BitSet n) (u : Fin a) (s : Nat),
+        beliefGoal G B' = false →
+        beliefEnabled G B' u = true →
+        beliefNonEmpty (beliefNext G B' u (obsSeq s)) = true) →
+      ∃ steps Bf, execBeliefRun G obsSeq fuel t B = some (steps, Bf) ∧
+        steps ≤ fuel ∧ beliefGoal G Bf = true := by
+  intro fuel
+  induction fuel using Nat.strongRecOn with
+  | ind fuel ih =>
+    intro t B hw hcons
+    cases hg : beliefGoal G B with
+    | true =>
+      exact ⟨0, B, by rw [execBeliefRun.eq_def]; simp [hg], Nat.zero_le _, hg⟩
+    | false =>
+      cases fuel with
+      | zero =>
+        unfold layer iterF at hw
+        simp [BitSet.empty] at hw
+      | succ j =>
+        obtain ⟨u, k, hact, hlt, hen, hnext⟩ := rankedAction_progress G B (j + 1) hw hg
+        have hne := hcons B u t hg hen
+        have hlay := hnext (obsSeq t) hne
+        have hk : k ≤ j := Nat.lt_succ_iff.mp hlt
+        obtain ⟨steps, Bf, hrun, hle, hgoal⟩ := ih k hlt (t + 1) (beliefNext G B u (obsSeq t)) hlay hcons
+        refine ⟨steps + 1, Bf, ?_, by omega, hgoal⟩
+        rw [execBeliefRun.eq_def]
+        simp [hg, hact, hk, hne, hrun]
+
+/-- Any belief in `layer G fuel` reaches a goal belief within at most `fuel` steps
+under every consistent adversarial observation stream. -/
+theorem rankedAction_reaches_goal {n a o : Nat} (G : POGame n a o)
+    (fuel : Nat) (obsSeq : Nat → Fin o) (t : Nat) (B : BitSet n)
+    (hw : layer G fuel (encodeBitSet B) = true)
+    (hcons : ∀ (B' : BitSet n) (u : Fin a) (s : Nat),
+      beliefGoal G B' = false →
+      beliefEnabled G B' u = true →
+      beliefNonEmpty (beliefNext G B' u (obsSeq s)) = true) :
+    ∃ steps Bf, execBeliefRun G obsSeq fuel t B = some (steps, Bf) ∧
+      steps ≤ fuel ∧ beliefGoal G Bf = true :=
+  rankedAction_reaches_goal_aux G obsSeq fuel t B hw hcons
+
+/-- Any belief in `beliefWinSure G` reaches a goal belief within at most `2^n` steps
+under every consistent adversarial observation stream. -/
+theorem beliefWinSure_ranked_reaches_goal {n a o : Nat} (G : POGame n a o)
+    (obsSeq : Nat → Fin o) (B : BitSet n)
+    (hw : beliefWinSure G (encodeBitSet B) = true)
+    (hcons : ∀ (B' : BitSet n) (u : Fin a) (s : Nat),
+      beliefGoal G B' = false →
+      beliefEnabled G B' u = true →
+      beliefNonEmpty (beliefNext G B' u (obsSeq s)) = true) :
+    ∃ steps Bf, execBeliefRun G obsSeq (2 ^ n) 0 B = some (steps, Bf) ∧
+      steps ≤ 2 ^ n ∧ beliefGoal G Bf = true :=
+  rankedAction_reaches_goal G (2 ^ n) obsSeq 0 B hw hcons
+
+/-- Concrete executable rollout witness on `probeGame`: from initial belief `{0, 1}`,
+`rankedAction` picks action `0` (rank `2`), which reaches goal belief `{3}` in `1` step on
+observation `2` (`obsDirect`) and in `2` steps on observation `0` followed by `2` (`obsTwoStep`). -/
+theorem probeGame_ranked_rollout :
+    let initB : BitSet 4 := fun i => decide (i.val = 0 ∨ i.val = 1)
+    let obsDirect : Nat → Fin 3 := fun _ => ⟨2, by omega⟩
+    let obsTwoStep : Nat → Fin 3 := fun t => if t = 0 then ⟨0, by omega⟩ else ⟨2, by omega⟩
+    rankedAction probeGame initB 16 = some (⟨0, by omega⟩, 2) ∧
+    execBeliefRun probeGame obsDirect 16 0 initB = some (1, singleton ⟨3, by omega⟩) ∧
+    execBeliefRun probeGame obsTwoStep 16 0 initB = some (2, singleton ⟨3, by omega⟩) := by
+  dsimp only
+  let initB : BitSet 4 := fun i => decide (i.val = 0 ∨ i.val = 1)
+  have hact0 : rankedAction probeGame initB 16 = some (⟨0, by omega⟩, 2) := by decide
+  have hact1 : rankedAction probeGame (singleton ⟨1, by omega⟩) 2 = some (⟨1, by omega⟩, 1) := by
+    decide
+  have hgoal0 : beliefGoal probeGame initB = false := by decide
+  have hgoal1 : beliefGoal probeGame (singleton ⟨1, by omega⟩) = false := by decide
+  have hgoal3 : beliefGoal probeGame (singleton ⟨3, by omega⟩) = true := by decide
+  have hnext_0_2 : beliefNext probeGame initB ⟨0, by omega⟩ ⟨2, by omega⟩ =
+      singleton ⟨3, by omega⟩ := by
+    funext i
+    have h : ∀ j : Fin 4, beliefNext probeGame initB ⟨0, by omega⟩ ⟨2, by omega⟩ j =
+        singleton ⟨3, by omega⟩ j := by decide
+    exact h i
+  have hnext_0_0 : beliefNext probeGame initB ⟨0, by omega⟩ ⟨0, by omega⟩ =
+      singleton ⟨1, by omega⟩ := by
+    funext i
+    have h : ∀ j : Fin 4, beliefNext probeGame initB ⟨0, by omega⟩ ⟨0, by omega⟩ j =
+        singleton ⟨1, by omega⟩ j := by decide
+    exact h i
+  have hnext_1_2 : beliefNext probeGame (singleton ⟨1, by omega⟩) ⟨1, by omega⟩ ⟨2, by omega⟩ =
+      singleton ⟨3, by omega⟩ := by
+    funext i
+    have h : ∀ j : Fin 4,
+        beliefNext probeGame (singleton ⟨1, by omega⟩) ⟨1, by omega⟩ ⟨2, by omega⟩ j =
+          singleton ⟨3, by omega⟩ j := by decide
+    exact h i
+  have hne1 : beliefNonEmpty (singleton (⟨1, by omega⟩ : Fin 4)) = true := by decide
+  have hne3 : beliefNonEmpty (singleton (⟨3, by omega⟩ : Fin 4)) = true := by decide
+  refine ⟨hact0, ?_, ?_⟩
+  · rw [execBeliefRun.eq_def]
+    simp only [show (fun i : Fin 4 => decide (i.val = 0 ∨ i.val = 1)) = initB from rfl,
+      show (15 + 1 : Nat) = 16 from rfl,
+      hgoal0, Bool.false_eq_true, ↓reduceIte, hact0, hnext_0_2, hne3]
+    have hk : (2 : Nat) ≤ 15 := by omega
+    simp only [hk, ↓reduceDIte]
+    rw [execBeliefRun.eq_def]
+    simp only [hgoal3, ↓reduceIte, Option.map_some]
+  · rw [execBeliefRun.eq_def]
+    simp only [show (fun i : Fin 4 => decide (i.val = 0 ∨ i.val = 1)) = initB from rfl,
+      show (15 + 1 : Nat) = 16 from rfl,
+      hgoal0, Bool.false_eq_true, ↓reduceIte, hact0, hnext_0_0, hne1]
+    have hk : (2 : Nat) ≤ 15 := by omega
+    simp only [hk, ↓reduceDIte]
+    rw [execBeliefRun.eq_def]
+    simp only [show (1 + 1 : Nat) = 2 from rfl,
+      show (0 + 1 : Nat) = 1 from rfl,
+      hgoal1, Bool.false_eq_true, ↓reduceIte, hact1]
+    simp only [show ¬((1 : Nat) = 0) by omega, ↓reduceIte, hnext_1_2, hne3]
+    have hk1 : (1 : Nat) ≤ 1 := by omega
+    simp only [hk1, ↓reduceDIte]
+    rw [execBeliefRun.eq_def]
+    simp only [hgoal3, ↓reduceIte, Option.map_some]
+
 end AnomalonV000.BeliefSynthesis

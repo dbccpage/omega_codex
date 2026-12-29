@@ -16,10 +16,10 @@ import sqlite3
 
 import pytest
 
-from omega_engine_operads.infrastructure.storage import (
+from omega_engine.moscow.operads.infrastructure.storage import (
     receipt_ledger as receipt_ledger_module,
 )
-from omega_engine_operads.infrastructure.storage.receipt_ledger import (
+from omega_engine.moscow.operads.infrastructure.storage.receipt_ledger import (
     GENESIS_DIGEST,
     ChainCompletion,
     ChainStatus,

@@ -19,13 +19,13 @@ import yaml
 
 from omega_engine_epistemic_immune_system.use_cases.pharmacy_search import PharmacySearchIndex
 from omega_engine_pfp.domain.pfp_ingress import strict_json
-from omega_engine_operads.application.ports.immune_screen_port import (
+from omega_engine.moscow.operads.application.ports.immune_screen_port import (
     DetectorIdentity,
     DetectorMatch,
     HostDangerObservation,
 )
 from omega_engine_woland.infrastructure.estates.native_immune_screen import NativeImmuneScreen
-from omega_engine_operads.infrastructure.parser.prompt_hierarchy_loader import (
+from omega_engine.moscow.operads.infrastructure.parser.prompt_hierarchy_loader import (
     load_prompt_node_from_pfp_yaml,
 )
 from omega_engine_woland.entrypoints import teamwork_cli

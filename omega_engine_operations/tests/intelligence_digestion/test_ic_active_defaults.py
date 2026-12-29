@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from omega_engine_operads.infrastructure.ddc_execution.ddc_tape import (
+from omega_engine.moscow.operads.infrastructure.ddc_execution.ddc_tape import (
     FileDdcReceiptStorage,
 )
 from omega_engine_pfp.domain.bridge.symbol_game_packet_ledger import PacketLedgerWriter

@@ -85,3 +85,72 @@ def test_real_anomalon_core_and_acquisition_have_zero_findings() -> None:
     assert receipt.findings == []
     assert receipt.status == "PASS"
 
+
+
+def test_registered_hunter_reads_same_nested_comments(tmp_path: Path) -> None:
+    from importlib import import_module
+
+    hunter = import_module(
+        "omega_engine.moscow.operads.skills.auto-code-anti-pattern-hunter.scripts.hunt_antipatterns_support"
+    )
+    p = tmp_path / "nested.lean"
+    p.write_text('/- /- -/ sorry -/\n/- /- -/\nsorry -/ theorem bad : True := by sorry\n')
+    findings = hunter.scan_file(p, tmp_path)
+    assert [(f.line_number, f.pattern_id) for f in findings] == [(3, "AP_LN_001")]
+    assert [f.line_number for f in scan_file(p, tmp_path)] == [3]
+
+
+def test_char_literal_double_quote_does_not_hide_sorry(tmp_path: Path) -> None:
+    src = "def q : Char := '\"'\ntheorem bad : True := sorry\n"
+    findings = _scan_text(tmp_path, "char_lit.lean", src)
+    assert [(f.line_number, f.pattern_id) for f in findings] == [(2, "AP_LN_001")]
+
+
+def test_ident_prime_does_not_start_char_literal(tmp_path: Path) -> None:
+    src = "def x' := '\"' -- note\ntheorem bad : True := sorry\n"
+    findings = _scan_text(tmp_path, "prime.lean", src)
+    assert [(f.line_number, f.pattern_id) for f in findings] == [(2, "AP_LN_001")]
+
+
+def test_registered_hunter_flags_windows_and_posix_host_paths(tmp_path: Path) -> None:
+    from importlib import import_module
+
+    hunter = import_module(
+        "omega_engine.moscow.operads.skills.auto-code-anti-pattern-hunter.scripts.hunt_antipatterns_support"
+    )
+    bad = tmp_path / "paths.py"
+    bad.write_text(
+        'WIN = "C:/Users/alice/project"\n'
+        'MAC = "/Users/alice/project/file.py"\n'
+        'LNX = "/home/bob/work/app.py"\n'
+        'URL = "https://example.com/home/bob/page"\n'
+        'REL = "omega_engine/moscow/operads"\n',
+        encoding="utf-8",
+    )
+    findings = [f for f in hunter.scan_file(bad, tmp_path) if f.pattern_id == "AP_PY_006"]
+    assert [f.line_number for f in findings] == [1, 2, 3]
+
+
+def test_registered_hunter_healthy_certifications_truthful(tmp_path: Path) -> None:
+    from importlib import import_module
+
+    hunter = import_module(
+        "omega_engine.moscow.operads.skills.auto-code-anti-pattern-hunter.scripts.hunt_antipatterns_support"
+    )
+    clean_lean = tmp_path / "clean.lean"
+    clean_lean.write_text("theorem ok : True := trivial\n", encoding="utf-8")
+    clean_receipt = hunter.run_hunter([clean_lean], tmp_path)
+    assert clean_receipt.status == "PASS"
+    assert clean_receipt.healthy_certifications == [
+        {
+            "language": "lean4",
+            "checked_pattern_id": "AP_LN_001",
+            "dual_pattern": "HP_LN_001_zero_sorry_axiom_allowlist",
+            "scanned_files_count": 1,
+        }
+    ]
+    dirty_lean = tmp_path / "dirty.lean"
+    dirty_lean.write_text("theorem bad : True := sorry\n", encoding="utf-8")
+    dirty_receipt = hunter.run_hunter([dirty_lean], tmp_path)
+    assert dirty_receipt.status == "FINDINGS"
+    assert dirty_receipt.healthy_certifications == []

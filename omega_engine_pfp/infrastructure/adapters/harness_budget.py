@@ -3,7 +3,7 @@
 import json
 import sqlite3
 
-from omega_engine_operads.domain.autopoiesis.research import PHASE_CAPS
+from omega_engine.moscow.operads.domain.autopoiesis.research import PHASE_CAPS
 from omega_engine_woland.domain.providers.types import ProviderError
 from omega_engine_woland.infrastructure.providers.budget_ledger import SqliteBudgetLedger
 

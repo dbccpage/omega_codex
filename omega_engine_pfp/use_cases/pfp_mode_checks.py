@@ -49,10 +49,10 @@ def _glyph(data):
 
 
 def _prompt_guard(data):
-    from omega_engine_operads.domain.prompt_hierarchy.evaluator import (
+    from omega_engine.moscow.operads.domain.prompt_hierarchy.evaluator import (
         DEFAULT_KEYWORD_PATTERNS, evaluate_prompt_gates,
     )
-    from omega_engine_operads.domain.prompt_hierarchy.models import AntiOpBinding, PromptTreeNode, PromptUri
+    from omega_engine.moscow.operads.domain.prompt_hierarchy.models import AntiOpBinding, PromptTreeNode, PromptUri
 
     _fields(data, {"prompt_uri", "anti_op", "payload", "harmful_control", "benign_control"})
     _require(data["anti_op"] in DEFAULT_KEYWORD_PATTERNS and DEFAULT_KEYWORD_PATTERNS[data["anti_op"]], "PROMPT_DETECTOR_UNAVAILABLE")
@@ -69,8 +69,8 @@ def _prompt_guard(data):
 
 
 def _skills(data):
-    from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes, parse_typed_capability
-    from omega_engine_operads.domain.operad.signature_substitution import check_operad_compose
+    from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes, parse_typed_capability
+    from omega_engine.moscow.operads.domain.operad.signature_substitution import check_operad_compose
 
     _fields(data, {"contracts", "instructions", "bindings", "root"})
     _require(type(data["contracts"]) is list and 1 <= len(data["contracts"]) <= 16, "SKILL_CONTRACTS_REQUIRED")

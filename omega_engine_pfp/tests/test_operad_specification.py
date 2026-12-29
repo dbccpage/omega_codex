@@ -11,7 +11,7 @@ import pytest
 import yaml
 from pydantic import ValidationError
 
-from omega_engine_operads.domain.pfp_operad.specification import (
+from omega_engine.moscow.operads.domain.pfp_operad.specification import (
     ArchitectureSpec,
     parse_architecture_json,
 )

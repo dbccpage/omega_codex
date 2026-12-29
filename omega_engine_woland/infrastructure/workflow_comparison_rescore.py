@@ -1,13 +1,13 @@
 """Versioned, zero-inference reevaluation of source-verified retained responses."""
 from copy import deepcopy
 from pathlib import Path
-from omega_engine_operads.contracts.claim_hygiene_scoring_v2 import POLICY, normalize_audit_v2
-from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
-from omega_engine_operads.domain.anti_skills.json_wire import loads_strict_json
+from omega_engine.moscow.operads.contracts.claim_hygiene_scoring_v2 import POLICY, normalize_audit_v2
+from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
+from omega_engine.moscow.operads.domain.anti_skills.json_wire import loads_strict_json
 from .workflow_comparison import _score, _write
 from .workflow_comparison_replay_v2 import replay_comparison_v2
 
-DRIVERS = ("omega_engine_operads/contracts/claim_hygiene_scoring_v2.py",
+DRIVERS = ("omega_engine/moscow/operads/contracts/claim_hygiene_scoring_v2.py",
            "omega_engine_woland/infrastructure/workflow_comparison_rescore.py")
 
 

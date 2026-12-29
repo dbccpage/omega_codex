@@ -1,6 +1,6 @@
 """Koroviev Debate Role: Structural Critic & Anti-Skill AST Prosecution.
 
-Runs the anti-skill AST checkers from omega_engine_operads.domain.anti_skills
+Runs the anti-skill AST checkers from omega_engine.moscow.operads.domain.anti_skills
 against candidate diffs or source code before passing candidate proposals to Old Man.
 Emits blocking prosecution objections on structural defects rather than generic prose.
 
@@ -13,7 +13,7 @@ from collections.abc import Mapping
 from dataclasses import dataclass
 from typing import Any
 
-from omega_engine_operads.domain.anti_skills import (
+from omega_engine.moscow.operads.domain.anti_skills import (
     AstAntiSkillFinding,
     scan_candidate_ast_for_anti_skills,
 )

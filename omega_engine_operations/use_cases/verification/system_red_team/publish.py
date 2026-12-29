@@ -310,7 +310,7 @@ def attack_findings(attacks: dict[str, Any], node: dict[str, Any]) -> list[dict[
             "RT-OEWAS-001",
             "medium",
             "OEWAS term API reaches licensing refusal instead of the 16 KiB text-field refusal.",
-            "omega_engine_operads/controllers/router.py:64; omega_engine_operads/infrastructure/operad/higher_operad_adapter.py:74",
+            "omega_engine/moscow/operads/controllers/router.py:64; omega_engine/moscow/operads/infrastructure/operad/higher_operad_adapter.py:74",
             "boundary ordering",
             "Apply byte-size checks at OEWAS request decoding before term authorization.",
             "Oversized term text returned LICENSE_WITNESS_REQUIRED rather than a text-size refusal.",

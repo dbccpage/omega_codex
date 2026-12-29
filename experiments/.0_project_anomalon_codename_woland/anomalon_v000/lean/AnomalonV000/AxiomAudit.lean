@@ -8,10 +8,12 @@ import AnomalonV000.OperadsAndAntibodies
 import AnomalonV000.StructuralRecognition
 import AnomalonV000.CompositionalGeneration
 import AnomalonV000.TreewidthGluing
+import AnomalonV000.SeparatorPruning
 import AnomalonV000.InfiniteFixedPoints
 import AnomalonV000.BeliefSynthesis
 import AnomalonV000.SequentialTreg
 import AnomalonV000.CorpusTailAndChannel
+import AnomalonV000.SemiThueCM28
 import AnomalonV000.GeneralRepairAndGames
 import AnomalonV000.GeneralGlobalization
 import AnomalonV000.ObstructionRealization
@@ -250,6 +252,31 @@ Expected: every declaration depends only on a subset of `{propext, Classical.cho
 #print axioms AnomalonV000.CorpusTailAndChannel.cm27_parametric_breakeven_iff
 #print axioms AnomalonV000.CorpusTailAndChannel.cm27_stored_pilot_ratios
 
+#print axioms AnomalonV000.TreewidthGluing.valid_prune
+#print axioms AnomalonV000.TreewidthGluing.solveTD_spec
+#print axioms AnomalonV000.TreewidthGluing.bounded_spec
+#print axioms AnomalonV000.TreewidthGluing.triangle_rows_complete
+#print axioms AnomalonV000.BeliefSynthesis.rankedAction_progress
+#print axioms AnomalonV000.SequentialTreg.finite_active_fdr
+#print axioms AnomalonV000.SequentialTreg.initial_support_counterexample
+
+-- Step 2 extensions: GAP-06 CSP-to-table bridge, GAP-03 rollout, GAP-04 stopped ensemble & e-process, GAP-07 CM28
+#print axioms AnomalonV000.TreewidthGluing.populateTD_allBagsValid_iff_satisfies
+#print axioms AnomalonV000.TreewidthGluing.solveCSPBounded_spec
+#print axioms AnomalonV000.TreewidthGluing.c4_csp_solved
+#print axioms AnomalonV000.TreewidthGluing.k3_csp_refuted
+#print axioms AnomalonV000.BeliefSynthesis.rankedAction_reaches_goal
+#print axioms AnomalonV000.BeliefSynthesis.beliefWinSure_ranked_reaches_goal
+#print axioms AnomalonV000.BeliefSynthesis.probeGame_ranked_rollout
+#print axioms AnomalonV000.SequentialTreg.finite_stopped_overshoot_fdr
+#print axioms AnomalonV000.SequentialTreg.finite_eprocess_markov_bound
+#print axioms AnomalonV000.SequentialTreg.eprocess_step_le
+#print axioms AnomalonV000.SemiThueCM28.mem_execOneStep_iff
+#print axioms AnomalonV000.SemiThueCM28.cm28_bounded_depth_incomplete
+#print axioms AnomalonV000.SemiThueCM28.tm_halts_iff_stReach
+#print axioms AnomalonV000.SemiThueCM28.diagonal_halting_undecidable
+#print axioms AnomalonV000.SemiThueCM28.cm28_semithue_reach_undecidable_of_universal
+#print axioms AnomalonV000.SemiThueCM28.length_reducing_stReach_decidable
 -- AnomalonV000.Core (Fugu 001–006 combinatorial helpers)
 #print axioms AnomalonV000.Core.BitSet.allSubsets_length
 #print axioms AnomalonV000.Core.BitSet.allSubsets_nodup

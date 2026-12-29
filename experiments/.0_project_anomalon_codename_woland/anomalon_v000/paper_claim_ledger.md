@@ -1,9 +1,9 @@
 # Anomalon v000 Paper Claim Ledger
 
 **AuthorityEffect:** None.
-**Paper:** `paper.md` (v0.1.0, `DRAFT`)
+**Paper:** `paper.md` (v0.2.0, `DRAFT`)
 **Lean Package:** `lean/AnomalonV000/` (`leanprover/lean4:v4.35.0`, `Init` only)
-**Receipt source:** `docs/verification_receipts.md` (`BUILD_EXIT=0`, `AUDIT_EXIT=0`, `141` audited declarations, `0` `sorryAx`, `0` custom axioms)
+**Receipt source:** `docs/verification_receipts.md` (initial audit and v0.2.0 verification)
 **Rust status:** Deferred per user instruction (`skip rust code for now`).
 
 Abbreviations for exact `#print axioms` sets:
@@ -37,7 +37,7 @@ Abbreviations for exact `#print axioms` sets:
 | `ANM-012` | `F315`, `F316` | `DirectedAdversarialRepair.{capReachable_upward,protected_acquisition_iff_hits_cuts}` | `PQ`, `PCQ` | `CHECKED_LEAN4` | Finite capability menu `Fin m` over `DiGraph n`. |
 | `ANM-013` | `F314`, `F321`, `F341` | `DirectedAdversarialRepair.{boundedPath_iff_liftedPath,bottleneck_iff_threshold_reach,zero_cost_lift_nonminimal}` | `PQ`, `PQ`, `NONE` | `CHECKED_LEAN4` | Non-negative natural edge weights and finite budget `B`; zero-cost edges defeat naive lifted minimality (`F341`). |
 | `ANM-014` | `F322` | `DirectedAdversarialRepair.{not_winSure_iff_advTrap,winning_step_has_action,adv_cap_mono,existential_not_sure_winning}` | `PCQ`, `PQ`, `PQ`, `PQ` | `CHECKED_LEAN4` | Full-observation finite `AdvGame n a`; `winSure` differs from existential reachability. |
-| `ANM-015` | `F358` | `DirectedAdversarialRepair.blind_partial_obs_obstruction` | `PQ` | `CHECKED_LEAN4` | 2-state finite blind-move countermodel only; belief-MDP synthesis remains `GAP-03`. |
+| `ANM-015` | `F358` | `DirectedAdversarialRepair.blind_partial_obs_obstruction` | `PQ` | `CHECKED_LEAN4` | 2-state finite blind-move countermodel only; see `ANM-044` for finite sure-winning synthesis. |
 
 ## Generative Closure and Conservative Extension
 
@@ -70,9 +70,9 @@ Abbreviations for exact `#print axioms` sets:
 | Claim ID | Corpus IDs | Lean Module & Declaration(s) | Exact Axioms | Status | Scope Fence |
 |---|---|---|---|---|---|
 | `ANM-027` | `F420` | `OperadsAndAntibodies.{unique_weakest_pre_iff,f420_no_unique_weakest_pre}` | `NONE`, `PQ` | `CHECKED_LEAN4` | Expressible weakest precondition fails uniqueness on `Fin 3` witness. |
-| `ANM-028` | `F501`, `CM33`(a) | `OperadsAndAntibodies.{quot_left_ideal_absorbs,quot_right_ideal_absorbs,quotExec_graft_comm_left,concrete_taint_absorbs}` | `PCQ`, `PCQ`, `P`, `P` | `CHECKED_LEAN4` | Strictly type-guarded `ColouredMulticat` (`cs[i]? = some c`); `CM33`(b)–(d) remain `GAP-05`. |
+| `ANM-028` | `F501`, `CM33`(a) | `OperadsAndAntibodies.{quot_left_ideal_absorbs,quot_right_ideal_absorbs,quotExec_graft_comm_left,concrete_taint_absorbs}` | `PCQ`, `PCQ`, `P`, `P` | `CHECKED_LEAN4` | Strictly type-guarded `ColouredMulticat` (`cs[i]? = some c`); see `ANM-041` for `CM33`(b)–(d). |
 | `ANM-029` | `F502`, `AB168` | `OperadsAndAntibodies.{operad_antibody_conflict,antibody_not_domain_impossibility}` | `NONE` | `CHECKED_LEAN4` | 10-target `ScopedAntibody`; single-operad exclusion does not imply domain impossibility (`AB168`). |
-| `ANM-030` | `F423`, `F406` | `OperadsAndAntibodies.{two_signal_sound_iff,f423_individually_unsound_jointly_sound,independent_two_signal_nonzero_fp,treg_fdp_gate_exact}` | `P`, `PQ`, `PQ`, `PQ` | `CHECKED_LEAN4` | Constructive Boolean false-positive disjointness (`F423`) and exact rational point-check `fdpLeThreshold` (`F406`). Sequential control bounds remain `GAP-04`. |
+| `ANM-030` | `F423`, `F406` | `OperadsAndAntibodies.{two_signal_sound_iff,f423_individually_unsound_jointly_sound,independent_two_signal_nonzero_fp,treg_fdp_gate_exact}` | `P`, `PQ`, `PQ`, `PQ` | `CHECKED_LEAN4` | Constructive Boolean false-positive disjointness (`F423`) and exact rational point-check `fdpLeThreshold` (`F406`). see `ANM-045` for conditional finite-ensemble bounds. |
 
 ## Structural Recognition
 
@@ -89,7 +89,7 @@ Abbreviations for exact `#print axioms` sets:
 | Claim ID | Corpus IDs | Lean Module & Declaration(s) | Exact Axioms | Status | Scope Fence |
 |---|---|---|---|---|---|
 | `ANM-036` | `F488`, `F500` | `CompositionalGeneration.forward_only_fails_obs_reflection` | `NONE` | `CHECKED_LEAN4` | `BilateralReduction.comp` preserves solutions and obstructions; forward-only transfer fails obstruction reflection. |
-| `ANM-037` | `F503`, `F492`, `CM29` | `CompositionalGeneration.{arcConsistent_glueTree_valid,cm29_three_cycle_h1_obstruction}` | `PQ`, `P` | `CHECKED_LEAN4` | Executable acyclic `OverlapTree` gluing (`glueTree`); general treewidth-`k` remains `GAP-06`. |
+| `ANM-037` | `F503`, `F492`, `CM29` | `CompositionalGeneration.{arcConsistent_glueTree_valid,cm29_three_cycle_h1_obstruction}` | `PQ`, `P` | `CHECKED_LEAN4` | Executable acyclic `OverlapTree` gluing (`glueTree`); see `ANM-046` for supplied bounded-width decompositions. |
 | `ANM-038` | `CM30`, `CM31`, `F504`, `F505` | `CompositionalGeneration.{cm30_avg_insufficient_sumcount_hom,cm31_finite_sample_underdetermined}` | `P` | `CHECKED_LEAN4` | Exact `QFrac` mean collision on `[1,5]` vs `[2,3,4]` and finite-sample divergence at `x = N`. |
 | `ANM-039` | `F491`, `F506`, `F507`, `CM32` | `CompositionalGeneration.{f491_monotone_coverage,f506_revision_can_shrink_coverage,succ_only_bound,cm32_succ_vs_double}` | `NONE`, `P`, `PQ`, `PQ` | `CHECKED_LEAN4` | Concrete `CoversFrom` word semantics; `succ`-only requires `≥100` steps vs 9-step `{succ, double}` word reaching `100`. |
 
@@ -98,6 +98,17 @@ Abbreviations for exact `#print axioms` sets:
 | Claim ID | Corpus IDs | Owner / Target | Status | Notes |
 |---|---|---|---|---|
 | `ANM-040` | Rust parity | `anomalon_v000/code/` (not created) | `DEFERRED_RUST` | Skipped per user directive (`skip rust code for now`). |
-| `ANM-041` | `CM33`(b)–(d) | External crates / scripts outside `anomalon_v000/` | `OPEN_EXTERNAL` | See `GAP-05` in `docs/coverage_ledger.md`. |
+| `ANM-041` | `CM33`(b)–(d) | SymbolGame and Moscow operads scanner | `CHECKED_LEAN4_AND_PYTHON` | Canonical wire round trip, numeric sign criterion and nested comments through the registered hunter. See `GAP-05`. |
 | `ANM-042` | Upstream Aleph | `fm/lean/Aleph/{0.0.0.0.3,0.0.0.0.4,0.2.3.1.5,0.8.6.1.0,0.8.6.0.2,0.3.6.1.0}.*.lean` | `EXTERNAL_OWNER_ALEPH` | Cross-referenced rather than duplicated. |
 
+
+## v0.2.0 Extensions
+
+| Claim ID | Corpus IDs | Lean Module & Declaration(s) | Exact Axioms | Status | Scope Fence |
+|---|---|---|---|---|---|
+| `ANM-043` | `GAP-02` | `InfiniteFixedPoints.{kleene_lfp_eq,omega_iter_misses_transfinite_lfp}` | `NONE`, `PCQ` | `CHECKED_LEAN4` | Countable continuity gives Kleene iteration. The countermodel exhibits failure under monotonicity alone. |
+| `ANM-044` | `F358` | `BeliefSynthesis.{rankedAction_progress,beliefWinSure_ranked_reaches_goal}` | `PCQ`, `PCQ` | `CHECKED_LEAN4` | Finite sure-winning belief game, all feasible observation branches. |
+| `ANM-045` | `F406` | `SequentialTreg.{finite_active_fdr,finite_stopped_overshoot_fdr,finite_eprocess_markov_bound,initial_support_counterexample}` | `PCQ`, `PCQ`, `PCQ`, `PQ` | `CHECKED_ON_TERMS` | Finite support and gate conditions for FDP. The e-value result uses a weighted mean assumption. |
+| `ANM-046` | `F503`, `CM29` | `TreewidthGluing.{valid_prune,solveCSPBounded_spec,c4_csp_solved,k3_csp_refuted}` | `PCQ`, `PCQ`, `PCQ`, `PCQ` | `CHECKED_ON_TERMS` | Supplied bounded-width shape with running intersection and edge coverage. |
+| `ANM-047` | `CM28` | `SemiThueCM28.{mem_execOneStep_iff,cm28_bounded_depth_incomplete,tm_halts_iff_stReach,cm28_semithue_reach_undecidable_of_universal,length_reducing_stReach_decidable}` | `PQ`, `PQ`, `PCQ`, `PCQ`, `PCQ` | `CHECKED_ON_TERMS` | The diagonal realization is a hypothesis of the undecidability corollary. The length-reducing fragment is decidable. |
+| `ANM-048` | `CM27`, `F498` | `CorpusTailAndChannel.{cm27_parametric_breakeven_iff,cm27_stored_pilot_ratios}` | `PQ`, `PQ` | `CHECKED_LEAN4` | Positive acceptance parameters and amortization count. The seven historical records measure tokens and lexical flags. |

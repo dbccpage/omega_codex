@@ -13,6 +13,10 @@ from __future__ import annotations
 from collections.abc import Sequence
 
 
+def _is_ident_char(ch: str) -> bool:
+    return ch.isalnum() or ch in "_?!'"
+
+
 def strip_lean_comments_by_line(lines: Sequence[str]) -> list[str]:
     """Return one code-only string per input line with comments and strings blanked."""
     block_depth = 0
@@ -59,6 +63,15 @@ def strip_lean_comments_by_line(lines: Sequence[str]) -> list[str]:
                 i += 2
                 out.append(" ")
                 continue
+            if ch == "'" and (i == 0 or not _is_ident_char(line[i - 1])):
+                if i + 3 < n and line[i + 1] == "\\" and line[i + 3] == "'":
+                    i += 4
+                    out.append(" ")
+                    continue
+                if i + 2 < n and line[i + 1] != "\\" and line[i + 1] != "'" and line[i + 2] == "'":
+                    i += 3
+                    out.append(" ")
+                    continue
             if ch == '"':
                 in_string = True
                 i += 1

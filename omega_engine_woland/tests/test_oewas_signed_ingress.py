@@ -27,19 +27,19 @@ from omega_engine_woland.infrastructure.oewas_instruction_ingress import (
 )
 from omega_engine_woland.use_cases.base_swarm.specializations import RESEARCH_PROFILE_V01
 from omega_engine_woland.use_cases.bout_service import WolandSwarmService
-from omega_engine_operads.application.woland_candidate_plan import (
+from omega_engine.moscow.operads.application.woland_candidate_plan import (
     PlanNodeV01,
     compile_candidate_plan,
 )
-from omega_engine_operads.application.woland_instruction_admission import (
+from omega_engine.moscow.operads.application.woland_instruction_admission import (
     source_snapshot_digest,
 )
-from omega_engine_operads.application.woland_task_selection import (
+from omega_engine.moscow.operads.application.woland_task_selection import (
     WolandCandidateRouteV01,
     WolandTaskShapeV01,
     select_candidate_plan,
 )
-from omega_engine_operads.infrastructure.fs.woland_operand_source import (
+from omega_engine.moscow.operads.infrastructure.fs.woland_operand_source import (
     read_woland_operand_sources,
 )
 

@@ -9827,27 +9827,23 @@ def edgeKey (e : String × String) : String :=
   match e with
   | (a, b) => String.ofList (escEdgeChars a.toList ++ '|' :: escEdgeChars b.toList)
 
+/-- Only accept canonical encodings. In particular, the legacy arrow
+delimiter has no unambiguous inverse. -/
+def decodeEdgeKey (key : String) : Option (String × String) := do
+  let (l, r) ← unescEdgeLeft key.toList
+  let rhs ← unescEdgeSingle r
+  let e := (String.ofList l, String.ofList rhs)
+  if edgeKey e = key then some e else none
+
+theorem decode_edgeKey (e : String × String) : decodeEdgeKey (edgeKey e) = some e := by
+  rcases e with ⟨a,b⟩
+  simp [decodeEdgeKey, edgeKey, unescEdgeLeft_escEdgeChars, unescEdgeSingle_escEdgeChars]
+
 theorem edgeKey_injective (e₁ e₂ : String × String) (h : edgeKey e₁ = edgeKey e₂) :
     e₁ = e₂ := by
-  rcases e₁ with ⟨a₁, b₁⟩
-  rcases e₂ with ⟨a₂, b₂⟩
-  have hl : escEdgeChars a₁.toList ++ '|' :: escEdgeChars b₁.toList =
-            escEdgeChars a₂.toList ++ '|' :: escEdgeChars b₂.toList := by
-    have := congrArg String.toList h
-    simpa [edgeKey] using this
-  have hsplit := congrArg unescEdgeLeft hl
-  rw [unescEdgeLeft_escEdgeChars, unescEdgeLeft_escEdgeChars] at hsplit
-  injection hsplit with hpair
-  have ha : a₁.toList = a₂.toList := congrArg Prod.fst hpair
-  have hbEsc : escEdgeChars b₁.toList = escEdgeChars b₂.toList := congrArg Prod.snd hpair
-  have hbOpt := congrArg unescEdgeSingle hbEsc
-  rw [unescEdgeSingle_escEdgeChars, unescEdgeSingle_escEdgeChars] at hbOpt
-  injection hbOpt with hb
-  have haS : a₁ = a₂ := by
-    rw [← String.ofList_toList (s := a₁), ← String.ofList_toList (s := a₂), ha]
-  have hbS : b₁ = b₂ := by
-    rw [← String.ofList_toList (s := b₁), ← String.ofList_toList (s := b₂), hb]
-  rw [haS, hbS]
+  simpa only [decode_edgeKey, Option.some.injEq] using congrArg decodeEdgeKey h
+
+theorem reject_legacy_ambiguous_key : decodeEdgeKey "a->b->c" = none := by decide
 
 theorem edgeKey_no_arrow_collision :
     edgeKey ("a->b", "c") ≠ edgeKey ("a", "b->c") := by
@@ -10464,6 +10460,19 @@ theorem positive_primal_zero_curvature_is_survivor (phi : Rat) (h : 0 < phi) :
     rw [heq] at h
     exact Rat.lt_irrefl h
   simp [hnotlt, hne]
+
+/-- Both signs must be checked before classifying a supplied certificate.
+This is a statement about the numeric gate only. -/
+theorem unverified_iff (phi curvature : Rat) :
+    classify (some phi) curvature = .unverified ↔ phi < 0 ∨ curvature < 0 := by
+  rw [classify]
+  split
+  · exact iff_of_true rfl ‹_›
+  · rename_i hn
+    rw [iff_false_intro hn]
+    split
+    · simp
+    · split <;> simp
 
 /-- TieR uses an ordered separating key on residuals. Existence of a least
 key in the optimal set is a separate obligation. -/

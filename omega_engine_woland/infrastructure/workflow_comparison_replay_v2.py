@@ -8,10 +8,10 @@ from copy import deepcopy
 from dataclasses import asdict
 from datetime import datetime
 
-from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
-from omega_engine_operads.contracts.workflow_comparison_v2 import HygieneFixtureBankV2
-from omega_engine_operads.contracts.workflow_comparison_v4 import WorkflowComparisonRequestV4
-from omega_engine_operads.domain.anti_skills.json_wire import loads_strict_json
+from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
+from omega_engine.moscow.operads.contracts.workflow_comparison_v2 import HygieneFixtureBankV2
+from omega_engine.moscow.operads.contracts.workflow_comparison_v4 import WorkflowComparisonRequestV4
+from omega_engine.moscow.operads.domain.anti_skills.json_wire import loads_strict_json
 from omega_engine_woland.domain.providers.types import CandidateRequest, Provider
 from omega_engine_woland.use_cases.providers.completion import request_digest
 from .claim_hygiene_runtime import ClaimHygieneRuntime

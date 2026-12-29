@@ -16,7 +16,7 @@ from pathlib import Path
 from omega_engine_woland.domain import native
 from omega_engine_woland.domain.native_gate_check import native_digest
 from omega_engine_woland.infrastructure.native import DefaultNativeOperationPort
-from omega_engine_operads.skill_operad.resolver.native_runtime import (
+from omega_engine.moscow.operads.skill_operad.resolver.native_runtime import (
     native_validate,
 )
 

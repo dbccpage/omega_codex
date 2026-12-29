@@ -5,7 +5,7 @@ No keepalive inference, cache-hit assumption, or refund authorizes spending.
 """
 from datetime import datetime
 import json
-from omega_engine_operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
+from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import canonical_bytes, digest_bytes
 from omega_engine_woland.domain.providers.types import ProviderError
 from omega_engine_woland.domain.providers.attempt import TransportFailure, RetryClass
 from omega_engine_woland.domain.providers.budget import PriceTable, pricing_observation

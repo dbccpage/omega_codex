@@ -105,7 +105,7 @@ REVIEWED_NONEXECUTING_CONTEXTS = (
         "checker description, deliberately flawed quotation and expected diagnostic",
     ),
     (
-        "omega_engine_operads/tests/unit/test_typed_workflow_wire.py",
+        "omega_engine/moscow/operads/tests/unit/test_typed_workflow_wire.py",
         "604ec1e6f54ac09ca9cd0aa930d81b626b20d29a535534f6921cee63379b8c81",
         "canonical_json_claim", "claims the RFC-numbered canonical JSON scheme", 1,
         "invalid profile fixture explicitly asserted to raise, not an accepted format",

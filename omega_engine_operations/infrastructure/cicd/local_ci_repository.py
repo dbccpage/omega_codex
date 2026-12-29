@@ -99,11 +99,11 @@ _TRUSTED_EVALUATOR_PATH_PAIRS: Final = (
         "module_shadow_scan_v1",
         "omega_engine_operations/infrastructure/cicd/workflow_validator_registration.py",
     ),
-    ("operad_structure_v1", "omega_engine_operads/skill_operad/validate_operad.py"),
+    ("operad_structure_v1", "omega_engine/moscow/operads/skill_operad/validate_operad.py"),
     ("paper_deposit_verify_v1", "omega_engine_operations/use_cases/cicd/paper_deposit_verify.py"),
     (
         "rule_gate_v1",
-        "omega_engine_operads/skill_operad/skill_compiler/rule_gate.py",
+        "omega_engine/moscow/operads/skill_operad/skill_compiler/rule_gate.py",
     ),
     ("runbook_execution_v1", "omega_engine_operations/use_cases/cicd/runbook_execution.py"),
     (

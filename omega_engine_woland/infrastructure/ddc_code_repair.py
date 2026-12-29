@@ -7,7 +7,7 @@ not a theorem, and the original source is never patched by the runner.
 """
 
 from __future__ import annotations
-from omega_engine_operads.infrastructure.native_workflow_runtime import build_workflow_validator
+from omega_engine.moscow.operads.infrastructure.native_workflow_runtime import build_workflow_validator
 
 import hashlib
 import os
@@ -15,9 +15,9 @@ import stat
 import subprocess
 from pathlib import Path
 
-from omega_engine_operads.application.queries.validate_workflows import ValidateWorkflowsHandler
-from omega_engine_operads.application.typed_workflow_compiler import compile_typed_workflow
-from omega_engine_operads.contracts.ddc_code_repair_v1 import (
+from omega_engine.moscow.operads.application.queries.validate_workflows import ValidateWorkflowsHandler
+from omega_engine.moscow.operads.application.typed_workflow_compiler import compile_typed_workflow
+from omega_engine.moscow.operads.contracts.ddc_code_repair_v1 import (
     EXECUTOR_METHODS,
     CheckObservationV1,
     CodeRepairRequestV1,
@@ -29,9 +29,9 @@ from omega_engine_operads.contracts.ddc_code_repair_v1 import (
     relative_file,
     sha256,
 )
-from omega_engine_operads.domain.value_objects.content_digest import ContentDigest
-from omega_engine_operads.infrastructure.ddc_code_repair import EFFECTS, load_code_repair_family
-from omega_engine_operads.skill_operad.resolver.native_runtime import run_native
+from omega_engine.moscow.operads.domain.value_objects.content_digest import ContentDigest
+from omega_engine.moscow.operads.infrastructure.ddc_code_repair import EFFECTS, load_code_repair_family
+from omega_engine.moscow.operads.skill_operad.resolver.native_runtime import run_native
 from omega_engine_operations.domain.rop.result import Err
 from omega_engine_woland.domain.estate_ports import PromptGenealogyPort
 from omega_engine_woland.domain.evidence import CandidateCheckV1

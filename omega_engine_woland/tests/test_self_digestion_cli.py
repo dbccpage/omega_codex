@@ -70,7 +70,7 @@ def test_caps_refuse_before_dispatch(ledger, monkeypatch, capsys):
 
 
 def test_compile_writes_pinned_catalogue_entries_and_registry(ledger, tmp_path, monkeypatch, capsys):
-    from omega_engine_operads.contracts.typed_capabilities_v1 import parse_typed_capability
+    from omega_engine.moscow.operads.contracts.typed_capabilities_v1 import parse_typed_capability
 
     call, _ = _stub([{"candidates": [GOOD]}, {"candidates": []}])
     monkeypatch.setattr(cli, "_call", lambda *a: call(*a)[0])

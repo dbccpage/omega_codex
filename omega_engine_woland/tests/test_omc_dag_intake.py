@@ -88,7 +88,7 @@ def sample_omc_dir(tmp_path: Path) -> Path:
     rec3 = {
         "timestamp_utc": "2026-10-01T00:00:00Z",
         "audit_id": "omc_report_coloured_operad_workflow",
-        "target": "omega_engine_operads/skill_operad/coloured_operad.py",
+        "target": "omega_engine/moscow/operads/skill_operad/coloured_operad.py",
         "target_hash": "c" * 64,
         "verdict": "GO",
         "audited_files": ["coloured_operad.py", "ddc_operad_parser.py"],

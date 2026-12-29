@@ -157,7 +157,7 @@ class GraphProviderAdapter:
     def _admit(self, task: GraphTaskV1) -> Result[dict, Refusal]:
         """Freshly verify selected source bytes and screen this bound dispatch."""
         from omega_engine_woland.use_cases.anti_skill_predispatch import require_pre_dispatch_clear
-        from omega_engine_operads.application.woland_instruction_admission import (
+        from omega_engine.moscow.operads.application.woland_instruction_admission import (
             ordered_bodies_digest,
         )
 

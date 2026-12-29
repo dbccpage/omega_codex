@@ -13,8 +13,8 @@ ROUTE_SOURCE_FILES = (
     "server.ts",
     "api/routes/solver.py",
     "omega_engine_operating_system/entrypoints/api.py",
-    "omega_engine_operads/controllers/router.py",
-    "omega_engine_operads/frontend/api/app.py",
+    "omega_engine/moscow/operads/controllers/router.py",
+    "omega_engine/moscow/operads/frontend/api/app.py",
 )
 
 from omega_engine_operations.use_cases.verification.system_red_team.publish import (
@@ -344,7 +344,7 @@ def recovery_findings(summary: dict[str, Any]) -> list[dict[str, Any]]:
             "category": "runtime licensing evidence",
             "severity": "high",
             "confidence": "high",
-            "affected_source_anchors": "omega_engine_operads/infrastructure/operad/higher_operad_adapter.py; omega_engine_operads/application/commands/compile_licensed_term.py",
+            "affected_source_anchors": "omega_engine/moscow/operads/infrastructure/operad/higher_operad_adapter.py; omega_engine/moscow/operads/application/commands/compile_licensed_term.py",
             "attack_prerequisites": "Loopback-only deterministic OEWAS API/container probe; no live provider or external service.",
             "violated_obligation": "Runtime actor licensing needs independent refusal and licensed-success witnesses; static import-boundary checks do not prove runtime authorization.",
             "expected_behavior": "Forged actor identities refuse, and an explicitly licensed fixture actor succeeds and recovers after a refusal without state contamination.",
