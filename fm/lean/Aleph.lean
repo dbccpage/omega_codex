@@ -40,11 +40,7 @@ import Aleph.«0.1.5.4.0.GaussianLocalization»
 import Aleph.«0.1.5.4.1.RatioInterpretation»
 import Aleph.«0.1.5.5.0.LiftSchedules»
 import Aleph.«0.2.0.0.0.ReportTerms»
-import Aleph.«0.2.0.1.0.EmptyReportBoundary»
-import Aleph.«0.2.0.1.1.RetainBoundary»
-import Aleph.«0.2.0.1.2.StableLabelBoundary»
-import Aleph.«0.2.0.1.3.RenewBoundary»
-import Aleph.«0.2.0.1.4.InitialReportBoundary»
+import Aleph.«0.2.0.1.0.ReportTermsBoundaries»
 import Aleph.«0.2.1.0.0.Collision»
 import Aleph.«0.2.1.1.0.FiniteDecoder»
 import Aleph.«0.2.1.2.0.FeatureReports»
@@ -227,8 +223,8 @@ import Aleph.«1.1.0.0.206.BellPositiveExtension»
 import Aleph.«1.2.0.0.54.LocalDifference»
 
 
-import Aleph.«0.1.6.0.0.Paper000Relational»
-import Aleph.«0.1.6.1.0.SourceMinimumRSI»
+import Aleph.«0.1.6.0.0.FiniteMemoryHorizonBounds»
+import Aleph.«0.1.6.1.0.TapDeleteCostDescent»
 import Aleph.«0.2.4.0.0.CapabilityAdequacy»
 import Aleph.«0.2.4.1.0.CodeArena»
 import Aleph.«0.2.4.2.0.GuardedQuery»
@@ -514,11 +510,7 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.0.1.2.0.Apartness»` | `aleph:sec_3A` apartness interface |
 | `Aleph.«0.0.0.0.1.Mark»` | `aleph:sec_3A` empty expression carries no report |
 | `Aleph.«0.2.0.0.0.ReportTerms»` | `aleph:sec_3A` four terms on a report system |
-| `Aleph.«0.2.0.1.0.EmptyReportBoundary»` | `aleph:sec_3A` report term taken on before the empty carrier supports it |
-| `Aleph.«0.2.0.1.1.RetainBoundary»` | `aleph:sec_3A` retain term taken on before the counted list supports it |
-| `Aleph.«0.2.0.1.2.StableLabelBoundary»` | `aleph:sec_3A` distinct term taken on before the rebinding supports it |
-| `Aleph.«0.2.0.1.3.RenewBoundary»` | `aleph:sec_3A` renew term taken on before the one-shot carrier supports it |
-| `Aleph.«0.2.0.1.4.InitialReportBoundary»` | `aleph:sec_3A` initial report taken on before the one-point carrier supports it |
+| `Aleph.«0.2.0.1.0.ReportTermsBoundaries»` | `aleph:sec_3A` independence boundaries for the four report terms (consolidated from `EmptyReportBoundary`, `RetainBoundary`, `StableLabelBoundary`→`DistinctLabelBoundary`, `RenewBoundary`, `InitialReportBoundary`) |
 | `Aleph.«0.1.1.0.0.GeneratedCounting»` | `aleph:sec_3A` generated counting and addition |
 | `Aleph.«0.0.1.1.0.BooleanDifference»` | `aleph:sec_3A` directed cut and symmetric link |
 | `Aleph.«0.2.1.2.0.FeatureReports»` | `aleph:sec_4` reports as lists of added features |

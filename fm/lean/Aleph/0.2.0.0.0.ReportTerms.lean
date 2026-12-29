@@ -15,6 +15,8 @@ Restates `fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean` lines
 1623-1671 (the four-term report system in `namespace SN`).
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.ReportTerms
 
 structure ReportSystem where
@@ -65,3 +67,8 @@ theorem second_report_labels_differ (S : ReportSystem)
   exact ⟨r0, r1, hNe⟩
 
 end Aleph.ReportTerms
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.ReportTerms.four_terms_second_report
+#print axioms Aleph.ReportTerms.second_report_labels_differ

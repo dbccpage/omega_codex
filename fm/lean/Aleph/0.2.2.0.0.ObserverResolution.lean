@@ -1,4 +1,16 @@
-/-! Source slices and target mappings are recorded in the companion proof table. -/
+import Aleph.«0.1.5.0.0.ReportCapacity»
+
+/-!
+# Finite observer resolution calculus
+
+AuthorityEffect: None.
+
+Source slices and target mappings are recorded in the companion proof table.
+Delegates `pigeonhole` to `Aleph.ReportCapacity.fin_pigeonhole`.
+-/
+
+set_option autoImplicit false
+
 namespace Reasoning.ObserverResolution
 
 theorem bool_eq_of_iff {a b : Bool} (h : a = true ↔ b = true) : a = b := by
@@ -443,19 +455,9 @@ theorem map_nodup_of_inj (f : Nat → Nat) :
 theorem pigeonhole (B : Nat) (f : Nat → Nat)
     (hf : ∀ p, p < B + 1 → f p < B) :
     ∃ p, p < B + 1 ∧ ∃ q, q < B + 1 ∧ p ≠ q ∧ f p = f q := by
-  refine Decidable.byContradiction ?_
-  intro hcon
-  have hinj : ∀ p, p < B + 1 → ∀ q, q < B + 1 → p ≠ q → f p ≠ f q :=
-    fun p hp q hq hpq hfe => hcon ⟨p, hp, q, hq, hpq, hfe⟩
-  have hnd : List.Nodup ((upto (B + 1)).map f) :=
-    map_nodup_of_inj f (B + 1) hinj
-  have hall : ∀ y ∈ (upto (B + 1)).map f, y < B := by
-    intro y hy
-    obtain ⟨x, hx, rfl⟩ := List.mem_map.mp hy
-    exact hf x (upto_mem (B + 1) x hx)
-  have hle := nodup_length_le B ((upto (B + 1)).map f) hnd hall
-  rw [List.length_map, upto_length] at hle
-  omega
+  let g : Fin (B + 1) → Fin B := fun i => ⟨f i.val, hf i.val i.isLt⟩
+  obtain ⟨a, b, hne, heq⟩ := Aleph.ReportCapacity.fin_pigeonhole g
+  exact ⟨a.val, a.isLt, b.val, b.isLt, fun hv => hne (Fin.ext hv), congrArg Fin.val heq⟩
 
 theorem resolution_ceiling (E : Evaluator) (f : Nat → Nat) :
     ∃ s t, s < 2 ^ E.length + 1 ∧ t < 2 ^ E.length + 1 ∧ s ≠ t ∧
@@ -760,3 +762,61 @@ theorem sharpObserver_congr (D : List Nat) (p p' : Presentation) (m : Nat)
   rw [fiberIdx_congr D p p' h x hx]
 
 end Reasoning.ObserverResolution
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Reasoning.ObserverResolution.actor_consistent
+#print axioms Reasoning.ObserverResolution.bitObserver_kernel
+#print axioms Reasoning.ObserverResolution.bitObserver_sharp
+#print axioms Reasoning.ObserverResolution.bool_eq_of_iff
+#print axioms Reasoning.ObserverResolution.dedupL_cons
+#print axioms Reasoning.ObserverResolution.encode_inj
+#print axioms Reasoning.ObserverResolution.encode_lt
+#print axioms Reasoning.ObserverResolution.fiberIdx_congr
+#print axioms Reasoning.ObserverResolution.fiberIdx_eq_iff
+#print axioms Reasoning.ObserverResolution.fiberIdx_lt
+#print axioms Reasoning.ObserverResolution.filter_eq_nil_of_none
+#print axioms Reasoning.ObserverResolution.filter_nodup
+#print axioms Reasoning.ObserverResolution.length_filter_split
+#print axioms Reasoning.ObserverResolution.map_nodup_of_inj
+#print axioms Reasoning.ObserverResolution.markOne_consistent
+#print axioms Reasoning.ObserverResolution.markOne_eq
+#print axioms Reasoning.ObserverResolution.markOne_separates
+#print axioms Reasoning.ObserverResolution.memB_cons
+#print axioms Reasoning.ObserverResolution.memB_iff
+#print axioms Reasoning.ObserverResolution.mem_bitView
+#print axioms Reasoning.ObserverResolution.mem_classList_of_mem
+#print axioms Reasoning.ObserverResolution.mem_dedupL
+#print axioms Reasoning.ObserverResolution.nodup_filter_eq_le_one
+#print axioms Reasoning.ObserverResolution.nodup_head
+#print axioms Reasoning.ObserverResolution.nodup_length_le
+#print axioms Reasoning.ObserverResolution.nodup_tail
+#print axioms Reasoning.ObserverResolution.not_sharp_of_many_fibers
+#print axioms Reasoning.ObserverResolution.observer_cannot_read_resolution
+#print axioms Reasoning.ObserverResolution.pQ_exact
+#print axioms Reasoning.ObserverResolution.pQ_spec
+#print axioms Reasoning.ObserverResolution.pick_cons
+#print axioms Reasoning.ObserverResolution.pick_holds
+#print axioms Reasoning.ObserverResolution.pick_mem
+#print axioms Reasoning.ObserverResolution.pick_some_of_mem
+#print axioms Reasoning.ObserverResolution.pigeonhole
+#print axioms Reasoning.ObserverResolution.posOf_cons
+#print axioms Reasoning.ObserverResolution.posOf_dedupL_congr
+#print axioms Reasoning.ObserverResolution.posOf_inj
+#print axioms Reasoning.ObserverResolution.posOf_lt
+#print axioms Reasoning.ObserverResolution.resolution_ceiling
+#print axioms Reasoning.ObserverResolution.sepB_eq_false_iff
+#print axioms Reasoning.ObserverResolution.sharpObserver_congr
+#print axioms Reasoning.ObserverResolution.sharpObserver_sharp
+#print axioms Reasoning.ObserverResolution.sharp_fixes_partition
+#print axioms Reasoning.ObserverResolution.sigCode_lt
+#print axioms Reasoning.ObserverResolution.sigEq_iff_sigList
+#print axioms Reasoning.ObserverResolution.sigList_questions_bounded
+#print axioms Reasoning.ObserverResolution.sigList_questions_length
+#print axioms Reasoning.ObserverResolution.sigList_single
+#print axioms Reasoning.ObserverResolution.upto_length
+#print axioms Reasoning.ObserverResolution.upto_mem
+#print axioms Reasoning.ObserverResolution.verdictB_eq_false_iff
+#print axioms Reasoning.ObserverResolution.verdictB_false_iff_sigEq
+#print axioms Reasoning.ObserverResolution.verdict_false_of_sigCode_eq
+#print axioms Reasoning.ObserverResolution.viewQ_eq_iff
