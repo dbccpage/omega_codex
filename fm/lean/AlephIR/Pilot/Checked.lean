@@ -7,7 +7,7 @@ import Aleph.«0.8.1.0.2.LastLiteralReport»
 import Aleph.«0.8.1.0.3.LastLiteralReportLaws»
 import Aleph.«1.1.0.0.198.FiniteDistinction»
 import InformationTheory.RelativeCompression
-import PricedObservation
+import Aleph.«0.1.3.2.1.PricedObservation»
 import ReportFiberDescent
 import SeparationCapacity
 namespace PilotPairs

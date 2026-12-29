@@ -2,7 +2,7 @@ import Research.UnnamedStructure.C2.UnnamedStructure
 
 namespace Owe200
 
-open Unnamed (BinarySelection)
+open Aleph.Unpointed (BinarySelection)
 open WitnessedDifference.PointingExtraction (UniqueChoice)
 
 /-- Every Type 0 family of propositionally two-element fibres has a section in Prop. -/

@@ -9,7 +9,7 @@ This package has no Mathlib build, and a new proof here may use only `propext` a
 The source statements below are not proved in this module.
 They do not support a computable-decider inference on Aleph's terms,
 and they do not support transport of that refusal along a `Computable` reduction.
-The finite pair in `Aleph.«0.0.0.0.5.AuthIncompleteness»` is a different statement.
+The finite pair in `Aleph.«0.4.4.0.2.AuthIncompleteness»` is a different statement.
 
 * `theorem halting_has_no_computable_decider (n : Nat) : NoTotalDecider (fun d : Code → Bool => Computable d) (fun c : Code => (Code.eval c n).Dom)`
 * `theorem computable_closed_under_computable_reduction {H P : Type} [Primcodable H] [Primcodable P] {hard : H → Prop} {valid : P → Prop} (reduction : ValidityReduction hard valid) (hmap : Computable reduction.map) : ClosedUnderReduction (fun d : H → Bool => Computable d) (fun a : P → Bool => Computable a) reduction`

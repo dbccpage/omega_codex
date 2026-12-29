@@ -3,7 +3,7 @@
 
 AuthorityEffect: None.
 
-Every transition in the Aleph library is labelled by one of two rules:
+The labels for the transition interface described here have two cases:
 remove a witnessed obstruction, or add structure. This file fixes the label
 type and the facts about the labels alone. Later files tie each label to its
 effect on a report.
@@ -12,6 +12,8 @@ Terms: Lean core (`inductive`, `DecidableEq`, `List`).
 
 Source: §1 of `AnomalonCosmos/TheAleph/aleph.lean` (`aleph:sec_1`).
 -/
+
+set_option autoImplicit false
 
 namespace Aleph
 
@@ -58,3 +60,12 @@ end Rule
 
 end Aleph
 
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Rule.addsStructure_nil
+#print axioms Aleph.Rule.addsStructure_of_mem
+#print axioms Aleph.Rule.all_length
+#print axioms Aleph.Rule.all_nodup
+#print axioms Aleph.Rule.cases_two
+#print axioms Aleph.Rule.distinct
+#print axioms Aleph.Rule.mem_all

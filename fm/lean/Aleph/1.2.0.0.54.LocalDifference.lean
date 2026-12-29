@@ -1,7 +1,7 @@
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 import Aleph.«1.2.0.0.12.ContextParityCertificates»
 
-namespace Unnamed.LocalDifference
+namespace Aleph.Unpointed.LocalDifference
 
 /-- The incidence category of a cover. The nonidentity arrows are
 the inclusions of an overlap into its two contexts. -/
@@ -165,12 +165,12 @@ theorem specker_no_nonnegative_extension :
   rintro ⟨a, b, c, d, e, f, g, h, ha, _, _, _, _, _, _, hh, ab, bc, ca⟩
   exact specker_no_global_table a b c d e f g h ha hh ab bc ca
 
-end Unnamed.LocalDifference
+end Aleph.Unpointed.LocalDifference
 
-#print axioms Unnamed.LocalDifference.classical_iff_glues
-#print axioms Unnamed.LocalDifference.one_context_recovers
-#print axioms Unnamed.LocalDifference.two_contexts_glue
-#print axioms Unnamed.LocalDifference.two_pair_presheaf_glues
-#print axioms Unnamed.LocalDifference.specker_no_section
-#print axioms Unnamed.LocalDifference.specker_no_nonnegative_extension
-#print axioms Unnamed.LocalDifference.two_binary_tables_glue
+#print axioms Aleph.Unpointed.LocalDifference.classical_iff_glues
+#print axioms Aleph.Unpointed.LocalDifference.one_context_recovers
+#print axioms Aleph.Unpointed.LocalDifference.two_contexts_glue
+#print axioms Aleph.Unpointed.LocalDifference.two_pair_presheaf_glues
+#print axioms Aleph.Unpointed.LocalDifference.specker_no_section
+#print axioms Aleph.Unpointed.LocalDifference.specker_no_nonnegative_extension
+#print axioms Aleph.Unpointed.LocalDifference.two_binary_tables_glue

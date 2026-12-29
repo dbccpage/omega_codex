@@ -51,27 +51,27 @@ theorem E17_carrier_cannot_separate_witness {Ω P : Type} (π : Ω → P) (x y :
   E17_carrier_collision_induces_zero_relation π x y hFiber
 
 def omegaCarrierKernel {Ω : Type u} {P : Type v} (π : Ω → P) :
-    OmegaCodex.ZeroEquivalence.Kernel Ω Prop where
-  δ := (carrierKernelPD π).δ
+    Aleph.ZeroEquivalence.Kernel Ω Prop where
+  delta := (carrierKernelPD π).δ
   Zero := (carrierKernelPD π).Zero
   zero_refl := (carrierKernelPD π).zero_refl
-  zero_symm := (carrierKernelPD π).zero_symm
-  zero_trans := (carrierKernelPD π).zero_trans
+  zero_symm := fun {x y} => (carrierKernelPD π).zero_symm x y
+  zero_trans := fun {x y z} => (carrierKernelPD π).zero_trans x y z
 
 theorem omega_relation {Ω : Type u} {P : Type v} (π : Ω → P) (x y : Ω) :
-    OmegaCodex.ZeroEquivalence.ZeroRel (omegaCarrierKernel π) x y ↔ π x = π y := Iff.rfl
+    Aleph.ZeroEquivalence.ZeroRel (omegaCarrierKernel π) x y ↔ π x = π y := Iff.rfl
 
 theorem relation_correspondence {Ω : Type u} {P : Type v} (π : Ω → P) (x y : Ω) :
-    (carrierKernelPD π).ZeroRel x y ↔ OmegaCodex.ZeroEquivalence.ZeroRel (omegaCarrierKernel π) x y := Iff.rfl
+    (carrierKernelPD π).ZeroRel x y ↔ Aleph.ZeroEquivalence.ZeroRel (omegaCarrierKernel π) x y := Iff.rfl
 
 def SourceQuotient {Ω : Type u} {P : Type v} (π : Ω → P) :=
   OmegaCore.PrimitiveDifference.ResidualQuotient (carrierKernelPD π)
 def OmegaQuotient {Ω : Type u} {P : Type v} (π : Ω → P) :=
-  OmegaCodex.ZeroEquivalence.ResidualQuotient (omegaCarrierKernel π)
+  Aleph.ZeroEquivalence.ResidualQuotient (omegaCarrierKernel π)
 def sourceClass {Ω : Type u} {P : Type v} (π : Ω → P) (x : Ω) : SourceQuotient π :=
   OmegaCore.PrimitiveDifference.classOf (carrierKernelPD π) x
 def omegaClass {Ω : Type u} {P : Type v} (π : Ω → P) (x : Ω) : OmegaQuotient π :=
-  OmegaCodex.ZeroEquivalence.classOf (omegaCarrierKernel π) x
+  Aleph.ZeroEquivalence.classOf (omegaCarrierKernel π) x
 
 def toOmegaQuotient {Ω : Type u} {P : Type v} (π : Ω → P) : SourceQuotient π → OmegaQuotient π :=
   Quotient.lift (omegaClass π) (fun _ _ h => Quotient.sound h)
@@ -98,7 +98,7 @@ theorem quotient_right_inverse {Ω : Type u} {P : Type v} (π : Ω → P) (q : O
 
 theorem source_class_eq_iff_carrier {Ω : Type u} {P : Type v} (π : Ω → P) (x y : Ω) :
     sourceClass π x = sourceClass π y ↔ π x = π y := by
-  have h := OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel (omegaCarrierKernel π) x y
+  have h := Aleph.ZeroEquivalence.classOf_eq_iff_zeroRel (omegaCarrierKernel π) x y
   constructor
   · intro eq
     exact h.mp (congrArg (toOmegaQuotient π) eq)
@@ -114,10 +114,10 @@ theorem separation_classes {Ω : Type u} {P : Type v} (π : Ω → P) (x y : Ω)
   fun eq => h ((source_class_eq_iff_carrier π x y).mp eq)
 
 def sourceKey {Ω : Type u} {P : Type v} (π : Ω → P) : SourceQuotient π → P :=
-  OmegaCodex.ZeroEquivalence.unaryFactor (OmegaCore.PrimitiveDifference.zeroSetoid (carrierKernelPD π)) π
+  Aleph.ZeroEquivalence.unaryFactor (OmegaCore.PrimitiveDifference.zeroSetoid (carrierKernelPD π)) π
     (fun _ _ h => h)
 def omegaKey {Ω : Type u} {P : Type v} (π : Ω → P) : OmegaQuotient π → P :=
-  OmegaCodex.ZeroEquivalence.unaryFactor (OmegaCodex.ZeroEquivalence.zeroSetoid (omegaCarrierKernel π)) π
+  Aleph.ZeroEquivalence.unaryFactor (Aleph.ZeroEquivalence.zeroSetoid (omegaCarrierKernel π)) π
     (fun _ _ h => h)
 
 theorem source_key_mk {Ω : Type u} {P : Type v} (π : Ω → P) (x : Ω) :
@@ -144,10 +144,10 @@ theorem source_key_realized {Ω : Type u} {P : Type v} (π : Ω → P) (q : Sour
   exact ⟨x,rfl⟩
 
 def sourceReadout {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool) : SourceQuotient π → Bool :=
-  OmegaCodex.ZeroEquivalence.unaryFactor (OmegaCore.PrimitiveDifference.zeroSetoid (carrierKernelPD π))
+  Aleph.ZeroEquivalence.unaryFactor (OmegaCore.PrimitiveDifference.zeroSetoid (carrierKernelPD π))
     (inducedEvaluator π e) (fun _ _ h => kernel_constancy π e h)
 def omegaReadout {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool) : OmegaQuotient π → Bool :=
-  OmegaCodex.ZeroEquivalence.unaryFactor (OmegaCodex.ZeroEquivalence.zeroSetoid (omegaCarrierKernel π))
+  Aleph.ZeroEquivalence.unaryFactor (Aleph.ZeroEquivalence.zeroSetoid (omegaCarrierKernel π))
     (inducedEvaluator π e) (fun _ _ h => kernel_constancy π e h)
 
 theorem source_readout_mk {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool) (x : Ω) :
@@ -164,7 +164,7 @@ theorem readout_correspondence {Ω : Type u} {P : Type v} (π : Ω → P) (e : P
 theorem source_readout_unique {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool)
     (F : SourceQuotient π → Bool) (hF : ∀ x, F (sourceClass π x) = inducedEvaluator π e x) :
     F = sourceReadout π e :=
-  OmegaCodex.ZeroEquivalence.unaryFactor_unique
+  Aleph.ZeroEquivalence.unaryFactor_unique
     (OmegaCore.PrimitiveDifference.zeroSetoid (carrierKernelPD π))
     (inducedEvaluator π e) (fun _ _ h => kernel_constancy π e h) F hF
 
@@ -191,7 +191,7 @@ theorem source_quotient_subsingleton_iff {Ω : Type u} {P : Type v} (π : Ω →
   · intro h x y
     exact (source_class_eq_iff_carrier π x y).mp (h.elim _ _)
   · intro h
-    have ht := (OmegaCodex.ZeroEquivalence.quotient_subsingleton_iff (omegaCarrierKernel π)).mpr h
+    have ht := (Aleph.ZeroEquivalence.quotient_subsingleton_iff (omegaCarrierKernel π)).mpr h
     constructor
     intro q r
     have eq := congrArg (fromOmegaQuotient π) (ht.elim (toOmegaQuotient π q) (toOmegaQuotient π r))

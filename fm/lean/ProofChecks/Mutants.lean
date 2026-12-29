@@ -47,25 +47,25 @@ lake target; until someone does that, this file is the honest form:
 one place, plainly labelled, no pretending to be a library.
 -/
 
-import Aleph.«0.0.2.5.6.Yardstick»
+import Aleph.«0.0.2.5.4.Yardstick»
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 import Aleph.«0.0.2.5.1.ApartFirst»
 import Aleph.«1.1.0.0.199.QuantumFork»
 import Aleph.«1.2.0.0.54.LocalDifference»
-import Aleph.«0.0.2.5.4.Reflective»
-import Aleph.«0.0.2.5.7.Rebuild»
-import Aleph.«0.0.2.5.2.ApartnessFibres»
+import Aleph.«0.0.2.5.3.Reflective»
+import Aleph.«0.0.2.5.5.Rebuild»
+import Aleph.«0.0.2.5.1.ApartFirst»
 import Contextuality.ContextualModels
 import Aleph.«1.1.0.0.200.HalfExchangeExtension»
-import Aleph.«0.0.2.5.8.OrientationPrice»
+import Aleph.«0.0.2.5.5.Rebuild»
 
-/-! ## Yardstick — Aleph.«0.0.2.5.6.Yardstick»
-    Namespace: `UnnamedStructure.C1.Mutants` -/
+/-! ## Yardstick — Aleph.«0.0.2.5.4.Yardstick»
+    Namespace: `Aleph.Yardstick.Mutants` -/
 /-! False-statement certificates for the fifteen Yardstick theorems.
 These theorems are falsity certificates. Their own mutants drop the outer negation, giving the same M01-M15 statements.
 Each corresponding file in mutants/ attempts to prove the false statement.
 -/
-namespace UnnamedStructure.C1.Mutants
+namespace Aleph.Yardstick.Mutants
 open Aleph.PointedRelations
 open WitnessedDifference.Beginning
 
@@ -95,8 +95,8 @@ def M06 : Prop := localBill loop
 theorem refutesM06 : ¬ M06 := fun h =>
   initial_a_ne_b ((local_iff_initial loop).mp h) rfl
 
-def M07 : Prop := Atom (fun _ => True) localBill
-theorem refutesM07 : ¬ M07 := oneOcc_not_atom.2.2.1
+def M07 : Prop := LeastNontrivial (fun _ => True) localBill
+theorem refutesM07 : ¬ M07 := oneOcc_not_least.2.2.1
 
 def M08 : Prop := ∀ P Q, spareBill P ↔ spareBill Q
 theorem refutesM08 : ¬ M08 := by
@@ -131,11 +131,11 @@ theorem refutesM14 : ¬ M14 := refutesM06
 def M15 : Prop := ¬ inhabitedU0 boolU0
 theorem refutesM15 : ¬ M15 := fun h => h u0_scope.2.1
 
-end UnnamedStructure.C1.Mutants
+end Aleph.Yardstick.Mutants
 
 /-! ## UnnamedStructure — Aleph.«0.0.2.5.0.UnnamedStructure»
-    Namespace: `Unnamed.C2Mutants` -/
-namespace Unnamed.C2Mutants
+    Namespace: `Aleph.Unpointed.C2Mutants` -/
+namespace Aleph.Unpointed.C2Mutants
 
 local instance : DecidableEq boolModel.H := inferInstanceAs (DecidableEq Bool)
 
@@ -224,11 +224,11 @@ example (h : M15) : False := by
   obtain ⟨a, _, ir⟩ := h
   exact ir a trivial
 
-end Unnamed.C2Mutants
+end Aleph.Unpointed.C2Mutants
 
 /-! ## ApartFirst — Aleph.«0.0.2.5.1.ApartFirst»
-    Namespace: `Unnamed.ApartFirst.C3Mutants` -/
-namespace Unnamed.ApartFirst.C3Mutants
+    Namespace: `Aleph.Unpointed.ApartFirst.C3Mutants` -/
+namespace Aleph.Unpointed.ApartFirst.C3Mutants
 
 open WitnessedDifference.ApartnessSchemaPrices (DiffObs obsApart Cotrans Tri oriented_not_cotrans)
 open WitnessedDifference.Beginning (beginningBill HasThird Forced bill_leaves_open)
@@ -265,13 +265,13 @@ example (h : M08) : False := by
   obtain ⟨a, b, ne, _⟩ := distinction_at_type_level
   exact ne (h a b)
 
-end Unnamed.ApartFirst.C3Mutants
+end Aleph.Unpointed.ApartFirst.C3Mutants
 
 /-! ## QuantumFork — Aleph.«1.1.0.0.199.QuantumFork» + LocalDifference — Aleph.«1.2.0.0.54.LocalDifference»
-    Namespace: `Unnamed.QuantumFork.C4Mutants` -/
-namespace Unnamed.QuantumFork.C4Mutants
+    Namespace: `Aleph.Unpointed.QuantumFork.C4Mutants` -/
+namespace Aleph.Unpointed.QuantumFork.C4Mutants
 
-open Unnamed.LocalDifference
+open Aleph.Unpointed.LocalDifference
 open scoped WitnessedDifference.DropOneImports
 open WitnessedDifference.DropOneImports (M2 halfStep1 scaledSwapG scaledSwapZ rational_swap_no_square_root M2.mul)
 open WitnessedDifference.ShadowPhaseBlindDescent (fnSum mu2 dconj)
@@ -386,11 +386,11 @@ example (h : M19) : False := by
   have h4 := nonneg true false true
   omega
 
-end Unnamed.QuantumFork.C4Mutants
+end Aleph.Unpointed.QuantumFork.C4Mutants
 
-/-! ## Reflective — Aleph.«0.0.2.5.4.Reflective»
-    Namespace: `Unnamed.Reflective.C5Mutants` -/
-namespace Unnamed.Reflective.C5Mutants
+/-! ## Reflective — Aleph.«0.0.2.5.3.Reflective»
+    Namespace: `Aleph.Unpointed.Reflective.C5Mutants` -/
+namespace Aleph.Unpointed.Reflective.C5Mutants
 
 def M01 : Prop := ∃ (f : sumModel.H → Unit) (g : Unit → sumModel.H), ∀ x, g (f x) = x
 example (h : M01) : False := by
@@ -419,15 +419,15 @@ def M06 : Prop :=
     OmegaCodex.Computation.ReachCertificate.checkWord refused.val
 example (h : M06) : False := checker_distinguishes_inputs h
 
-end Unnamed.Reflective.C5Mutants
+end Aleph.Unpointed.Reflective.C5Mutants
 
-/-! ## Rebuild — Aleph.«0.0.2.5.7.Rebuild»
-    Namespace: `Unnamed.Rebuild.C6Mutants` -/
-namespace Unnamed.Rebuild.C6Mutants
+/-! ## Rebuild — Aleph.«0.0.2.5.5.Rebuild»
+    Namespace: `Aleph.Unpointed.Rebuild.C6Mutants` -/
+namespace Aleph.Unpointed.Rebuild.C6Mutants
 
 open Aleph.PointedRelations (PtdRel Initial Irrefl d2 loop)
 open WitnessedDifference.Beginning (Forced beginningBill HasThird)
-open UnnamedStructure.C1 (localBill)
+open Aleph.Yardstick (localBill)
 
 def M01 : Prop := orient boolModel true = d2
 example (h : M01) : False := by
@@ -467,17 +467,17 @@ example (h : M08) : False := by
   obtain ⟨r, noLoop, a, b, holds⟩ := h Unit ⟨id, fun _ _ eq => eq⟩
   exact noLoop () holds
 
-end Unnamed.Rebuild.C6Mutants
+end Aleph.Unpointed.Rebuild.C6Mutants
 
 /-! ## Review set (cross-cutting) — ApartnessFibres, ContextualModels, HalfExchangeExtension, OrientationPrice
-    Namespace: `Unnamed.ReviewMutants` -/
-namespace Unnamed.ReviewMutants
+    Namespace: `Aleph.Unpointed.ReviewMutants` -/
+namespace Aleph.Unpointed.ReviewMutants
 
-open Unnamed.Presentations
-open Unnamed.ApartFirst
-open Unnamed.LocalDifference
-open Unnamed.QuantumFork
-open Unnamed.Reflective
+open Aleph.Unpointed.Presentations
+open Aleph.Unpointed.ApartFirst
+open Aleph.Unpointed.LocalDifference
+open Aleph.Unpointed.QuantumFork
+open Aleph.Unpointed.Reflective
 open Aleph.PointedRelations (D2 loop)
 open WitnessedDifference.ChshRepairFloor (prBox)
 open OmegaCodex.Computation.ReachCertificate (encodeInput swapRules)
@@ -550,7 +550,7 @@ example (h : M15) : False := by
   obtain ⟨_, _, _, negative, rfl⟩ := checker_encoded_verdicts
   exact Bool.noConfusion (congrArg Subtype.val (negative.symm.trans h))
 
-def M16 : Prop := UnnamedStructure.C1.localBill loop
+def M16 : Prop := Aleph.Yardstick.localBill loop
 example (h : M16) : False := by
   obtain ⟨_, ha, hb, _⟩ := h
   exact Bool.noConfusion (ha.symm.trans hb)
@@ -568,10 +568,10 @@ def M18 : Prop :=
     if x then (prNext x y).1 = x else (prNext x y).2 = y
 example (h : M18) : False := Bool.noConfusion (h false false)
 
-end Unnamed.ReviewMutants
+end Aleph.Unpointed.ReviewMutants
 
 section AxiomReport
-open UnnamedStructure.C1.Mutants
+open Aleph.Yardstick.Mutants
 #print axioms refutesM01
 #print axioms refutesM02
 #print axioms refutesM03

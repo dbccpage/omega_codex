@@ -17,7 +17,7 @@ Terms are the hypotheses of each declaration.
 This module does not support an inference the source does not prove.
 One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
-This module is not imported from Aleph.lean. It imports pfp Derivation modules. Those modules declare the same Derivation names as Aleph.«0.0.2.3.3.DerivationBasic». The joint environment does not support that load. The declarations in this file stay.
+This module is not imported from Aleph.lean. It imports pfp Derivation modules. Those modules declare the same Derivation names as Aleph.«0.1.3.0.1.DerivationBasic». The joint environment does not support that load. The declarations in this file stay.
 -/
 
 namespace OmegaCodexEschaton.BoundaryWeights

@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.1.Relation»
+import Aleph.«0.0.0.0.2.Relation»
 
 /-!
 # Aleph.«0.0.1.0.0.PointedRelations» — mark frame, two ends, and pointed initiality
@@ -23,6 +23,8 @@ Source: §0A of `AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean`
 
 open Aleph.Relation
 
+set_option autoImplicit false
+
 namespace Aleph.PointedRelations
 
 /-- The one receipt the frame can produce. -/
@@ -42,9 +44,9 @@ theorem receive_exact (frame : List UInt8) :
     receive frame = some .mark ↔ frame = markBytes := by
   unfold receive
   by_cases h : frame = markBytes
-  · rw [if_pos h]
+  · rw [ite_eq_left h]
     exact ⟨fun _ => h, fun _ => rfl⟩
-  · rw [if_neg h]
+  · rw [ite_eq_right h]
     constructor
     · intro bad
       nomatch bad
@@ -108,7 +110,7 @@ def Initial (P : PtdRel) : Prop :=
   ∀ T : PtdRel, ∃ h : Hom P T, ∀ h' : Hom P T, h' = h
 
 /-- The directed two-point relation: only `false → true`. -/
-def D2 (x y : Bool) : Prop := x = false ∧ y = true
+abbrev D2 := Aleph.Relation.directed
 
 /-- The symmetric two-point relation. -/
 def S2 (x y : Bool) : Prop := (x = false ∧ y = true) ∨ (x = true ∧ y = false)
@@ -155,3 +157,14 @@ theorem s2_no_hom_to_d2 : ¬ Nonempty (Hom s2 d2) := by
 
 end Aleph.PointedRelations
 
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.PointedRelations.d2_initial
+#print axioms Aleph.PointedRelations.d2_map_injective
+#print axioms Aleph.PointedRelations.floor_has_two_ends
+#print axioms Aleph.PointedRelations.hom_ext
+#print axioms Aleph.PointedRelations.inscription_underdetermines_floor
+#print axioms Aleph.PointedRelations.malformed_refused
+#print axioms Aleph.PointedRelations.receive_exact
+#print axioms Aleph.PointedRelations.s2_no_hom_to_d2
+#print axioms Aleph.PointedRelations.unit_no_ends

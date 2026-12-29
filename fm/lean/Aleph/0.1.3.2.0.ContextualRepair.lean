@@ -1,9 +1,11 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 import Aleph.«0.1.3.1.0.GrammarMinimum»
-import Aleph.«0.2.5.0.4.ContextReadings»
+import Aleph.«0.1.3.1.1.ContextEvaluation»
 
 /-!
 # A contextual repair of one requested pair
+
+AuthorityEffect: None.
 
 The two Boolean cases are embedded as two supplied registrations. Their
 demand keeps the case. Their initial report consists of the computed columns
@@ -11,6 +13,8 @@ for all well-formed contexts on the source regime. Execution uses the
 four-constructor derivation grammar and must preserve the registered requirements.
 The returned context distinguishes these two target registrations.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.ContextualRepair
 
@@ -35,7 +39,7 @@ theorem obstruction_iff_collapsed (r : Regime) (i j : Fin r.data) :
 /-- The before-state obstruction, execution, preserved obligations and
 returned separating context all refer to the same operation. -/
 theorem executed_pair_repair {r : Regime} (i j : Fin r.data) (δ : List Item)
-    (blocked : collapsed r i.val j.val) (valid : validResponse r i.val j.val δ) :
+    (blocked : collapsed r i.val j.val) (valid : validRegisteredResponse r i j δ) :
     Obstruction.O (pairReport r i j) id false true ∧
     ∃ s, ∃ kept : r.data ≤ s.data, applyDelta r δ = some s ∧
       (∀ q ∈ r.reqs, separable s q.1 q.2) ∧
@@ -61,6 +65,7 @@ theorem unary_replays :
     applyDelta R2F deltaU1 = some U0F ∧
     separatingContext U0F ⟨1, by decide⟩ ⟨2, by decide⟩ = some ⟨0, [none]⟩ := by decide
 
+#print axioms pairIndex_injective
 #print axioms obstruction_iff_collapsed
 #print axioms executed_pair_repair
 #print axioms unary_replays

@@ -1,4 +1,6 @@
 /-!
+AuthorityEffect: None.
+
 # Attained cost of a structural extension
 
 A task specifies what an operation can produce, the obligations its result
@@ -9,7 +11,13 @@ each require their own evidence. A task can be posed before any of these
 facts is known.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.ExtensionMinimum
+
+universe u v w
+
+variable {Operation : Type u} {Result : Type v} {Cost : Type w}
 
 structure Task (Operation : Type u) (Result : Type v) where
   applies : Operation → Result → Prop
@@ -90,4 +98,31 @@ theorem attained_iff (task : Task Operation Result) (order : CostOrder Cost)
   · rintro ⟨⟨op, ⟨out, applied, preserved, discharged⟩, paid⟩, lower⟩
     exact ⟨⟨op, out, applied, preserved, discharged, paid, lower⟩⟩
 
+/-- Two attained minimum prices are equivalent in the declared preorder. -/
+theorem Attained.equivalent_value {task : Task Operation Result} {order : CostOrder Cost}
+    {price : Operation → Cost} {v w : Cost}
+    (first : Attained task order price v) (second : Attained task order price w) :
+    order.le v w ∧ order.le w v :=
+  ⟨second.isInfimum.2 _ first.lower, first.isInfimum.2 _ second.lower⟩
+
+/-- On a preorder, the infimum can be represented by a value different
+from the price of every feasible operation, yet equivalent to one. -/
+theorem infimum_representation_gap :
+    let task : Task Unit Unit := ⟨fun _ _ => True, fun _ => True, fun _ => True⟩
+    let order : CostOrder Bool := ⟨fun _ _ => True, fun _ => trivial, fun _ _ => trivial⟩
+    let price : Unit → Bool := fun _ => false
+    IsInfimum task order price true ∧
+      ¬ Nonempty (Attained task order price true) ∧
+      ¬ InfimumOnly task order price true := by
+  exact ⟨⟨fun _ _ => trivial, fun _ _ => trivial⟩,
+    fun ⟨c⟩ => Bool.false_ne_true c.paid,
+    fun h => h.2.2 ⟨(), ⟨(), trivial, trivial, trivial⟩, trivial, trivial⟩⟩
+
 end Aleph.ExtensionMinimum
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.ExtensionMinimum.Attained.equivalent_value
+#print axioms Aleph.ExtensionMinimum.Attained.isInfimum
+#print axioms Aleph.ExtensionMinimum.attained_iff
+#print axioms Aleph.ExtensionMinimum.infimum_representation_gap

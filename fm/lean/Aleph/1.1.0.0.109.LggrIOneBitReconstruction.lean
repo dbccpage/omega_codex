@@ -142,10 +142,10 @@ def sourceLocalFactor : SourceQuotient → DefectPacket × Bool :=
 def sourceGlobalFactor : SourceQuotient → DefectPacket × Bool :=
   Quotient.lift defectPacketWithGlobal (fun x y h => (defect_packet_with_global_eq_iff_diagnostic_dashboard_zero x y).mpr h)
 def omegaLocalFactor : OmegaQuotient → DefectPacket × Bool :=
-  OmegaCodex.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaPacketWithLocal
+  Aleph.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaPacketWithLocal
     (fun x y h => (omega_local_pair_iff_diagnostic x y).mpr h)
 def omegaGlobalFactor : OmegaQuotient → DefectPacket × Bool :=
-  OmegaCodex.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaPacketWithGlobal
+  Aleph.ZeroEquivalence.unaryFactor omegaDiagnosticSetoid omegaPacketWithGlobal
     (fun x y h => (omega_global_pair_iff_diagnostic x y).mpr h)
 
 theorem source_local_factor_mk (x : EvalTriple) :
@@ -172,13 +172,13 @@ theorem global_factor_correspondence (q : SourceQuotient) :
 
 theorem source_local_factor_unique (F : SourceQuotient → DefectPacket × Bool)
     (hF : ∀ x, F (OmegaCore.PrimitiveDifference.classOf diagnosticDashboardPrimitiveDifference x) = defectPacketWithLocal x) : F = sourceLocalFactor :=
-  OmegaCodex.ZeroEquivalence.unaryFactor_unique
+  Aleph.ZeroEquivalence.unaryFactor_unique
     (OmegaCore.PrimitiveDifference.zeroSetoid diagnosticDashboardPrimitiveDifference) defectPacketWithLocal
     (fun x y h => (defect_packet_with_local_eq_iff_diagnostic_dashboard_zero x y).mpr h) F hF
 
 theorem source_global_factor_unique (F : SourceQuotient → DefectPacket × Bool)
     (hF : ∀ x, F (OmegaCore.PrimitiveDifference.classOf diagnosticDashboardPrimitiveDifference x) = defectPacketWithGlobal x) : F = sourceGlobalFactor :=
-  OmegaCodex.ZeroEquivalence.unaryFactor_unique
+  Aleph.ZeroEquivalence.unaryFactor_unique
     (OmegaCore.PrimitiveDifference.zeroSetoid diagnosticDashboardPrimitiveDifference) defectPacketWithGlobal
     (fun x y h => (defect_packet_with_global_eq_iff_diagnostic_dashboard_zero x y).mpr h) F hF
 

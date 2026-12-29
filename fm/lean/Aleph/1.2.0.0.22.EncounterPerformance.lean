@@ -1,3 +1,4 @@
+import Aleph.«0.2.4.0.24.EncounterWarrants»
 /-!
 # Aleph.«1.2.0.0.22.EncounterPerformance»
 
@@ -21,21 +22,11 @@ universe u v w
 
 /-- A sound reading of this party's view accepts the claim at this history.
 It may decline to give a verdict elsewhere. -/
-def WarrantsAt {H : Type u} {V : Type v}
-    (view : H → V) (claim : H → Prop) (h : H) : Prop :=
-  ∃ accepts : V → Prop, accepts (view h) ∧ ∀ k, accepts (view k) → claim k
-
-/-- Exact criterion for a propositional warrant at one supplied history. -/
+abbrev WarrantsAt := @Aleph.EncounterWarrants.WarrantsAt
 theorem warrantsAt_iff {H : Type u} {V : Type v}
     (view : H → V) (claim : H → Prop) (h : H) :
-    WarrantsAt view claim h ↔ ∀ k, view k = view h → claim k := by
-  constructor
-  · rintro ⟨accepts, accepted, sound⟩ k same
-    apply sound
-    rw [same]
-    exact accepted
-  · intro survives
-    exact ⟨fun record => record = view h, rfl, survives⟩
+    WarrantsAt view claim h ↔ ∀ k, view k = view h → claim k :=
+  Aleph.EncounterWarrants.warrantsAt_iff view claim h
 
 /-- The same proposed act can ground the two readings if each party can
 warrant it locally and the parties supply its link to both performances. -/
@@ -111,3 +102,16 @@ theorem own_indicators :
 
 end Replay
 end OmegaCodex.Cosmos.EncounterPerformance
+
+namespace OmegaCodex.Cosmos.PrimitiveVocabulary
+
+/-- The same affirmative transcript can come from either one-sided replay. -/
+theorem transcript_cannot_witness_both :
+    ¬ Witness EncounterPerformance.Replay.transcript
+      (fun k => EncounterPerformance.Replay.leftHere k = true)
+      (fun k => EncounterPerformance.Replay.rightHere k = true) .live :=
+  EncounterPerformance.Replay.transcript_cannot_warrant
+
+#print axioms transcript_cannot_witness_both
+
+end OmegaCodex.Cosmos.PrimitiveVocabulary

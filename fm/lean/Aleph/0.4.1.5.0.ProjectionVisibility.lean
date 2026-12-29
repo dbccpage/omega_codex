@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 import Aleph.«0.4.0.0.0.CyclePeriod»
 
 /-!

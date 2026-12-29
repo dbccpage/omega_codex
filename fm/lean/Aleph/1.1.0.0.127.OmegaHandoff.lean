@@ -12,7 +12,7 @@ Their interpretation on an intended carrier is a separate term. -/
 namespace WitnessedDifference.OmegaHandoff
 
 open BoundaryReceipt (receive markBytes)
-open Unnamed (PairLabel SamePair UnorderedOccurrence Ends)
+open Aleph.Unpointed (PairLabel SamePair UnorderedOccurrence Ends)
 
 structure Sheet where
   scope : Nat
@@ -252,13 +252,13 @@ theorem length_cannot_recognize_mark :
 
 def Occ {X : Type} (R : X → X → Prop) : Prop := ∃ x y, x ≠ y ∧ R x y
 
-def swapEdge (u : Unnamed.Unpointed) (x y : u.H) : Prop :=
+def swapEdge (u : Aleph.Unpointed.Unpointed) (x y : u.H) : Prop :=
   y = u.ends.swap x ∨ x = u.ends.swap y
 
-theorem swapEdge_symmetric (u : Unnamed.Unpointed) (x y : u.H) :
+theorem swapEdge_symmetric (u : Aleph.Unpointed.Unpointed) (x y : u.H) :
     swapEdge u x y → swapEdge u y x := Or.symm
 
-theorem of_unpointed (u : Unnamed.Unpointed) : Occ (swapEdge u) := by
+theorem of_unpointed (u : Aleph.Unpointed.Unpointed) : Occ (swapEdge u) := by
   obtain ⟨a, _⟩ := u.ends.oneOrbit
   exact ⟨a, u.ends.swap a, (u.ends.free a).symm, Or.inl rfl⟩
 
@@ -278,7 +278,7 @@ the edge visible and makes any Unpointed expansion on that carrier impossible. -
 def oneEdge (x y : Fin 3) : Prop := (x = 0 ∧ y = 1) ∨ (x = 1 ∧ y = 0)
 
 theorem three_point_obstruction :
-    (∀ x y, oneEdge x y → oneEdge y x) ∧ Occ oneEdge ∧ ¬ Nonempty (Unnamed.Ends (Fin 3)) := by
+    (∀ x y, oneEdge x y → oneEdge y x) ∧ Occ oneEdge ∧ ¬ Nonempty (Aleph.Unpointed.Ends (Fin 3)) := by
   refine ⟨?_, ⟨0, 1, by decide, Or.inl ⟨rfl,rfl⟩⟩, ?_⟩
   · intro x y edge
     rcases edge with ⟨a,b⟩ | ⟨a,b⟩

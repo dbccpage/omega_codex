@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 /-! Finite directed obstruction sections. Compatibility is always explicit. W-RUN does not execute this section. -/
 
 set_option autoImplicit false

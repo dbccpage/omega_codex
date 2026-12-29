@@ -186,17 +186,17 @@ name = "UnnamedStructureC2"
 srcDir = "fm/lean"
 roots = [
   "Aleph.«0.0.2.5.0.UnnamedStructure»",
-  "Aleph.«0.0.2.5.6.Yardstick»",
-  "Aleph.«0.0.2.5.3.Presentations»",
+  "Aleph.«0.0.2.5.4.Yardstick»",
+  "Aleph.«0.0.2.5.2.Presentations»",
   "Aleph.«0.0.2.5.1.ApartFirst»",
-  "Aleph.«0.0.2.5.2.ApartnessFibres»",
+  "Aleph.«0.0.2.5.1.ApartFirst»",
   "Aleph.«1.2.0.0.54.LocalDifference»",
   "Aleph.«1.1.0.0.199.QuantumFork»",
   "Aleph.«1.1.0.0.200.HalfExchangeExtension»",
-  "Aleph.«0.0.2.5.4.Reflective»",
-  "Aleph.«0.0.2.5.5.ReflectionBridges»",
-  "Aleph.«0.0.2.5.7.Rebuild»",
-  "Aleph.«0.0.2.5.8.OrientationPrice»",
+  "Aleph.«0.0.2.5.3.Reflective»",
+  "Aleph.«0.0.2.5.3.Reflective»",
+  "Aleph.«0.0.2.5.5.Rebuild»",
+  "Aleph.«0.0.2.5.5.Rebuild»",
 ]
 
 [[lean_lib]]
@@ -268,7 +268,8 @@ srcDir = "fm/lean/Math/Logic"
 # Codex slice C (OBL-03): GEN-WDP-47 finite priced observation; core only, no Mathlib.
 [[lean_lib]]
 name = "PricedObservation"
-srcDir = "fm/lean/Math/InformationTheory"
+srcDir = "fm/lean"
+roots = ["Aleph.«0.1.3.2.1.PricedObservation»"]
 
 # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
 [[lean_lib]]
@@ -305,35 +306,35 @@ roots = [
 # Computation wave (atlas/archive/090_computation_complexity_pvnp, TFQM@fdf9bbd6); core only, no Mathlib.
 [[lean_lib]]
 name = "Computation"
+roots = []
+needs = ["ComputationMath", "ComputationWitnessedDifference"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "ComputationMath"
 srcDir = "fm/lean/Math"
 roots = [
   "Computation.Rewriting",
   "Computation.BooleFromDifference",
   "Computation.BinaryCoding",
-  # Spine rung 4 exit test (DER-500 block); core only, no Mathlib.
   "Computation.SourceCoding",
   "Computation.CircuitCounting",
   "Computation.WordRewriting",
   "Computation.TuringRewriting",
   "Computation.DiagonalHalting",
-  "WitnessedDifference.DiagonalFlip",
   "Computation.AuthorizationBoundary",
   "Computation.AuthorizationMachines",
   "Computation.PolyTimeClasses",
   "Computation.TagColouring",
   "Computation.SignedSumCount",
   "Computation.FaultToleranceRecurrences",
-  # Spine rung 7 (DER-702, DER-703): reach certificates and their checker; core only.
   "Computation.ReachCertificate",
   "Computation.PresentationTransportBoundary",
   "Computation.FiniteRelabelingWords",
   "Computation.FiniteRelabelingCongruence",
-  # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "Computation.SeparatedWordsStateBound",
   "Computation.SortingNetworkObstructions",
-  # Peel one form (DER-11000): null subspaces of a symmetric trilinear Bool form; core only.
   "Computation.PeelOneForm",
-  # Milestone 9 slice 1 (DER-12900): checking against blind search, counted costs; core only.
   "Computation.CheckSearchCost",
   "Computation.TapeWitnessGuard",
   "Computation.UnaryWitnessBudget",
@@ -360,9 +361,7 @@ roots = [
   "Computation.ModularDigons",
   "Computation.ErasingReach",
   "Computation.LocalTableau",
-  # Milestone 9 slice 2 (DER-12901): sign cancellation by a sign-reversing involution; core only.
   "Computation.SignCancellation",
-  # Milestone 9 slice 3 (DER-12902): counted NP verifier reusing CheckSearchCost; core only.
   "Computation.CertificateVerifier",
   "Computation.R7NativeBoundary",
   "Computation.R7DisjointInterchange",
@@ -383,10 +382,18 @@ roots = [
   "Computation.ShortcutsAndQuantitativeErasure",
   "Computation.SparseCountingCompiler",
   "Computation.BoundaryProjectionBridge",
-  "Computation.SignedTensorCrossing"
+  "Computation.SignedTensorCrossing",
 ]
 
 # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
+
+[[lean_lib]]
+name = "ComputationWitnessedDifference"
+srcDir = "fm/lean/Aleph"
+roots = [
+  "WitnessedDifference.DiagonalFlip",
+]
+
 [[lean_lib]]
 name = "SideRecordMinimum"
 srcDir = "fm/lean/Math/InformationTheory"
@@ -1078,7 +1085,7 @@ roots = [
   "Aleph.«1.1.0.0.126.OccurrenceCoverage»",
   "Aleph.«1.1.0.0.143.ReceiptAdmission»",
   "Aleph.«1.1.0.0.144.ReceiptPartnerIncidence»",
-  "Aleph.«1.1.0.0.119.NineReadings»",
+  "Aleph.«0.0.2.1.3.NineReadings»",
   "Aleph.«1.1.0.0.35.GenesisConstruction»",
   "Aleph.«1.1.0.0.20.EngineReasoningGates»",
   "Aleph.«1.1.0.0.170.SwarmClaimLedgerContract»",
@@ -1107,10 +1114,10 @@ srcDir = "fm/lean"
 roots = [
   "Aleph.«0.0.2.3.0.PrimDiff»",
   "Aleph.«0.0.2.3.1.PrimitiveCore»",
-  "Aleph.«0.0.2.3.3.DerivationBasic»",
+  "Aleph.«0.1.3.0.1.DerivationBasic»",
   "Aleph.«0.0.2.3.2.DiffInterface»",
-  "Aleph.«0.0.2.4.1.UnaryDescent»",
-  "Aleph.«0.0.2.4.0.RelationFoundations»",
+  "Aleph.«0.0.2.1.1.ZeroEquivalence»",
+  "Aleph.«0.0.2.3.1.PrimitiveCore»",
   "Aleph.«0.2.5.0.5.EncounterAlignment»",
   "Aleph.«0.2.5.0.6.EncounterCollision»",
   "Aleph.«0.2.5.0.10.PartialObservation»",
@@ -1202,15 +1209,14 @@ roots = [
 
 [[lean_lib]]
 name = "AnomalonCosmosMathWD"
+roots = []
+needs = ["AnomalonCosmosMathWDMath", "AnomalonCosmosMathWDWitnessedDifference"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "AnomalonCosmosMathWDMath"
 srcDir = "fm/lean/Math"
 roots = [
-  "WitnessedDifference.ChoicePrinciplePrices",
-  "WitnessedDifference.ChshRepairFloor",
-  "WitnessedDifference.ExternalWitness",
-  "WitnessedDifference.MorphismClasses",
-  "WitnessedDifference.SignedGraphBalance",
-  "WitnessedDifference.TwonessSupply",
-  "WitnessedDifference.UnorderedPointing",
   "BookedPhase.Kernel",
   "Contextuality.ContextualModels",
   "OmegaCodex.Presentation",
@@ -1224,6 +1230,21 @@ roots = [
   "Algebra.LocalGlobalObstruction",
   "Logic.HornSoundnessTransfer",
   "OmegaCodex.Recovery",
+  "Probability.WalkHolonomy",
+  "Reasoning.ReportClosure",
+]
+
+[[lean_lib]]
+name = "AnomalonCosmosMathWDWitnessedDifference"
+srcDir = "fm/lean/Aleph"
+roots = [
+  "WitnessedDifference.ChoicePrinciplePrices",
+  "WitnessedDifference.ChshRepairFloor",
+  "WitnessedDifference.ExternalWitness",
+  "WitnessedDifference.MorphismClasses",
+  "WitnessedDifference.SignedGraphBalance",
+  "WitnessedDifference.TwonessSupply",
+  "WitnessedDifference.UnorderedPointing",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
   "WitnessedDifference.F2WitnessTrichotomy",
@@ -1243,8 +1264,6 @@ roots = [
   "WitnessedDifference.UniversalImageDescent",
   "WitnessedDifference.RecordDetermination",
   "WitnessedDifference.CechContextCohomology",
-  "Probability.WalkHolonomy",
-  "Reasoning.ReportClosure",
   "WitnessedDifference.TseitinParity",
   "WitnessedDifference.CancellationCertificate",
   "WitnessedDifference.SimulationCycleCollapse",

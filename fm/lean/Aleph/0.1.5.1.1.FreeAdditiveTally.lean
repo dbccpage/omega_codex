@@ -41,20 +41,11 @@ theorem evaluate_eq_tallyRec {M : Type} (op : M → M → M) (zero generator : M
   | empty => rfl
   | extend n ih => exact congrArg (fun a => op a generator) ih
 
-/-- Corresponding constructors of the two tally presentations support the same recursion. -/
-theorem toArithmetic_rec {M : Sort u} (zero : M) (step : M → M) (n : Tally) :
-    Aleph.Arithmetic.Tally.rec (motive := fun _ => M) zero (fun _ a => step a) (toArithmetic n) =
-      Tally.rec (motive := fun _ => M) zero (fun _ a => step a) n := by
-  induction n with
-  | empty => rfl
-  | extend n ih => exact congrArg step ih
-
-/-- The inverse tally presentation transports the induction principle back to every arithmetic tally. -/
-theorem arithmetic_induction (P : Aleph.Arithmetic.Tally → Prop) (atZero : P .zero)
-    (atNext : ∀ n, P n → P (.next n)) (a : Aleph.Arithmetic.Tally) : P a := by
-  have onGenerated := tally_ind (fun n => P (toArithmetic n)) atZero
-    (fun n h => atNext (toArithmetic n) h) (fromArithmetic a)
-  exact (to_fromArithmetic a) ▸ onGenerated
+/-- The generated induction principle applies directly to the arithmetic tally. -/
+theorem arithmetic_induction (P : Aleph.Arithmetic.Tally → Prop)
+    (atZero : P .zero) (atNext : ∀ n, P n → P (.next n)) :
+    ∀ n, P n :=
+  tally_ind P atZero atNext
 
 /-- An interpretation sends zero and one to their designated values and preserves addition. -/
 def Additive {M : Type u} (op : M → M → M) (zero generator : M) (f : Tally → M) : Prop :=
@@ -127,7 +118,6 @@ theorem count_coordinate_decodes :
 
 #print axioms generated_values_iff
 #print axioms free_additive
-#print axioms toArithmetic_rec
 #print axioms arithmetic_induction
 #print axioms parity_cannot_decode_count
 #print axioms count_refinement_separates

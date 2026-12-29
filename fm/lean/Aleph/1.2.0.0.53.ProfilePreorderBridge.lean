@@ -95,7 +95,7 @@ namespace OmegaCodex.ProfilePreorderAndGenerator
 
 open OmegaCodex.PrimitiveDifference
 open OmegaCodex.MirrorNonIdentification
-open OmegaCodex.ZeroEquivalence
+open Aleph.ZeroEquivalence
 open OmegaCodex.TorsorAndOperations
 
 universe u v

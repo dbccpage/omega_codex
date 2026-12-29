@@ -1,8 +1,10 @@
 import Aleph.«0.1.3.0.0.ExtensionMinimum»
-import Aleph.«0.0.0.0.3.Obstruction»
-import PricedObservation
+import Aleph.«0.0.0.0.4.FiberObstruction»
+import Aleph.«0.1.3.2.1.PricedObservation»
 
 /-!
+AuthorityEffect: None.
+
 # Instrument prices as attained extension costs
 
 A fixed suite returns the free report and the readings of the selected
@@ -11,6 +13,8 @@ using its free report and returns the readings along its measured path. The pric
 `OmegaCodex.PricedObservation`. Fixed prices sum the selected instrument prices.
 Adaptive prices give the worst path cost over the finite state set.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.InstrumentCosts
 
@@ -138,3 +142,9 @@ theorem four_state_prices :
 #print axioms four_state_prices
 
 end Aleph.InstrumentCosts
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.InstrumentCosts.adaptive_feasible
+#print axioms Aleph.InstrumentCosts.fixed_feasible
+#print axioms Aleph.InstrumentCosts.unresolved_iff_obstruction

@@ -11,9 +11,9 @@
   Canonical owners recovered first (statement level, blob-SHA-matched to
   main cf80c893; see OWNER_RECOVERY.md):
     * `Aleph.Obstruction.O pi need a b := pi a = pi b ∧ need a ≠ need b`
-      and `Factors`, `O_blocks_factors`  (0.0.0.0.3.Obstruction)
+      and `Factors`, `O_blocks_factors`  (0.0.0.0.4.FiberObstruction)
     * `Aleph.Refinement.Joint`, `joint_adequate`, `joint_least`
-      (least *distinguishing*, no cost priced)  (0.0.0.0.4.Refinement)
+      (least *distinguishing*, no cost priced)  (0.0.0.0.5.Refinement)
     * post-processing cannot remove the obstruction
       (0.0.0.0.6.TeachingInterface, 0.2.1.0.0.Collision)
   So the two-reports core itself is already owned and is NOT rebuilt here.
@@ -48,7 +48,7 @@
   every declaration is audited with `#print axioms` at the end.
 -/
 
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 namespace Aleph.Discovery.Cogops
 

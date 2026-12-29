@@ -1,7 +1,15 @@
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 import WitnessedDifference.TwonessSupply
 
-namespace Unnamed.ApartFirst
+/-!
+AuthorityEffect: None.
+-/
+
+set_option autoImplicit false
+
+namespace Aleph.Unpointed.ApartFirst
+
+universe u
 
 open WitnessedDifference.ApartnessSchemaPrices (Cotrans WLEM obsApart DiffObs)
 open WitnessedDifference.Beginning (Forced beginningBill HasThird oneOcc oneOcc_no_third bill_leaves_open)
@@ -46,7 +54,7 @@ def Tight {X : Type} (P : Pair X) : Prop :=
 
 theorem tight_pair_gives_ends {X : Type} (P : Pair X) (tight : Tight P) :
     Nonempty (Ends X) := by
-  refine ⟨⟨P.swap, fun x => tight _ _ (P.returnSame x), ?_, ?_⟩⟩
+  refine ⟨⟨P.swap, ?_, ?_⟩⟩
   · intro x e
     have h := P.apartSwap x
     rw [e] at h
@@ -54,14 +62,14 @@ theorem tight_pair_gives_ends {X : Type} (P : Pair X) (tight : Tight P) :
   · obtain ⟨a, cover⟩ := P.oneOrbit
     exact ⟨a, fun x => (cover x).imp (tight _ _) (tight _ _)⟩
 
-def Unpointed.apartSignature (p : Unnamed.Unpointed) : Signature p.H :=
+def Unpointed.apartSignature (p : Aleph.Unpointed.Unpointed) : Signature p.H :=
   ⟨fun x y => y = p.ends.swap x,
     fun x h => p.ends.free x h.symm,
     fun x _ h => by rw [h, p.ends.invol]⟩
 
 /-- A covered partner graph gives an apartness-first presentation, including
 cotransitivity and tightness. Case analysis here produces propositions. -/
-theorem single_orbit_apart (p : Unnamed.Unpointed) :
+theorem single_orbit_apart (p : Aleph.Unpointed.Unpointed) :
     Cotrans (Unpointed.apartSignature p).apart ∧
     ∃ P : Pair p.H, P.toSignature = Unpointed.apartSignature p ∧ Tight P := by
   have cover (x z : p.H) : z = x ∨ z = p.ends.swap x := by
@@ -105,13 +113,10 @@ structure Catalog (M : Type u) where
 def ForcedOn {M : Type u} (C : Catalog M) (bill fact : M → Prop) : Prop :=
   ∀ i : C.Index, bill (C.object i) → fact (C.object i)
 
-def oneOccCatalog : Catalog Aleph.PointedRelations.PtdRel :=
-  ⟨Unit, fun _ => oneOcc⟩
-
 theorem restricted_forcing_can_be_stronger :
-    ForcedOn oneOccCatalog beginningBill (fun P => ¬ HasThird P) ∧
+    (beginningBill oneOcc → ¬ HasThird oneOcc) ∧
       ¬ Forced beginningBill (fun P => ¬ HasThird P) := by
-  refine ⟨fun _ _ => oneOcc_no_third, fun hall => ?_⟩
+  refine ⟨fun _ => oneOcc_no_third, fun hall => ?_⟩
   obtain ⟨P, hb, ht⟩ := bill_leaves_open.2
   exact hall P hb ht
 
@@ -133,13 +138,53 @@ theorem distinction_at_type_level :
   intro x
   exact x.property.imp (fun h => Subtype.ext h) (fun h => Subtype.ext h)
 
-end Unnamed.ApartFirst
+end Aleph.Unpointed.ApartFirst
 
-#print axioms Unnamed.ApartFirst.same_equivalence
-#print axioms Unnamed.ApartFirst.same_can_fail_transitivity
-#print axioms Unnamed.ApartFirst.tight_pair_gives_ends
-#print axioms Unnamed.ApartFirst.single_orbit_apart
-#print axioms Unnamed.ApartFirst.observer_cotransitivity_price
-#print axioms Unnamed.ApartFirst.restricted_forcing_can_be_stronger
-#print axioms Unnamed.ApartFirst.relative_unique_map_class
-#print axioms Unnamed.ApartFirst.distinction_at_type_level
+#print axioms Aleph.Unpointed.ApartFirst.same_equivalence
+#print axioms Aleph.Unpointed.ApartFirst.same_can_fail_transitivity
+#print axioms Aleph.Unpointed.ApartFirst.tight_pair_gives_ends
+#print axioms Aleph.Unpointed.ApartFirst.single_orbit_apart
+#print axioms Aleph.Unpointed.ApartFirst.observer_cotransitivity_price
+#print axioms Aleph.Unpointed.ApartFirst.restricted_forcing_can_be_stronger
+#print axioms Aleph.Unpointed.ApartFirst.relative_unique_map_class
+#print axioms Aleph.Unpointed.ApartFirst.distinction_at_type_level
+
+namespace Aleph.Unpointed.ApartFirst
+
+open WitnessedDifference.ApartnessSchemaPrices (Cotrans)
+
+/-- Two sameness classes of two points each. The second coordinate
+distinguishes points in the host and is invisible to apartness. -/
+def nonTightPair : Pair (Bool × Bool) where
+  apart x y := x.1 ≠ y.1
+  irrefl _ different := different rfl
+  symm _ _ := Ne.symm
+  swap x := (!x.1, x.2)
+  returnSame := by rintro ⟨a, _⟩ h; cases a <;> exact h rfl
+  apartSwap := by rintro ⟨a, _⟩; change a ≠ !a; exact (WitnessedDifference.PointingFloor.not_ne_self a).symm
+  oneOrbit := by
+    refine ⟨(false, false), ?_⟩
+    rintro ⟨a, _⟩
+    cases a
+    · exact Or.inl (fun h => h rfl)
+    · exact Or.inr (fun h => h rfl)
+
+theorem cotransitive_pair_can_fail_tightness :
+    Cotrans nonTightPair.apart ∧ ¬ Tight nonTightPair := by
+  constructor
+  · intro x y h z
+    change x.1 ≠ y.1 at h
+    change x.1 ≠ z.1 ∨ z.1 ≠ y.1
+    if e : x.1 = z.1 then
+      exact Or.inr (fun f => h (e.trans f))
+    else
+      exact Or.inl e
+  · intro tight
+    have e := tight (false, false) (false, true) (fun h => h rfl)
+    exact Bool.noConfusion (congrArg Prod.snd e)
+
+end Aleph.Unpointed.ApartFirst
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Unpointed.ApartFirst.cotransitive_pair_can_fail_tightness

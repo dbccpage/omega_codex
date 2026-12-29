@@ -14,7 +14,7 @@ namespace WitnessedDifference.ProbeAndLiftSelection
 open BridgeObligationReductions (step4Sheet step4Triv)
 open TraceAndGluing (Lift window independentlyWritable independent_iff_disjoint independent_ten_slot_floor)
 open OmegaCodex.ProfilePreorderAndGenerator (reflectIndex3 stick3Left)
-open Unnamed.LocalDifference (prNext sharedIsAlice pr_overlap_is_shared)
+open Aleph.Unpointed.LocalDifference (prNext sharedIsAlice pr_overlap_is_shared)
 
 /-! A step in the C4 context cover preserves its designated shared setting.
 The visible bit below is the parity of the two settings. -/

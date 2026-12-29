@@ -17,10 +17,10 @@ labels cannot classify existence of an unordered occurrence. -/
 theorem frame_and_scopes_do_not_classify (scope : Nat) :
     ¬ ∃ classify : List UInt8 → Nat → Nat → Bool,
       ∀ X : Type, classify markBytes scope scope = true ↔
-        Nonempty (Unnamed.UnorderedOccurrence X) := by
+        Nonempty (Aleph.Unpointed.UnorderedOccurrence X) := by
   rintro ⟨classify, correct⟩
-  have yes := (correct Bool).mpr (Unnamed.occurrence_iff_ends.mpr ⟨Unnamed.boolModel.ends⟩)
-  obtain ⟨ends⟩ := Unnamed.occurrence_iff_ends.mp ((correct Unit).mp yes)
+  have yes := (correct Bool).mpr (Aleph.Unpointed.occurrence_iff_ends.mpr ⟨Aleph.Unpointed.boolModel.ends⟩)
+  obtain ⟨ends⟩ := Aleph.Unpointed.occurrence_iff_ends.mp ((correct Unit).mp yes)
   exact ends.free () (Subsingleton.elim _ _)
 
 /-- Exposing the full licence verdict separates two expansions of the shared
@@ -60,7 +60,7 @@ theorem covered_index_has_unique_occurrence {X : Type} {frame : List UInt8}
     (index : Fin bits.length → X) (report : X → Bool)
     (covers : ∀ x, ∃ i, index i = x)
     (binds : ∀ i, report (index i) = bits.get i) :
-    ∃ occurrence : Unnamed.UnorderedOccurrence X, FirstThings.Denotes FirstThings.inscription occurrence ∧
+    ∃ occurrence : Aleph.Unpointed.UnorderedOccurrence X, FirstThings.Denotes FirstThings.inscription occurrence ∧
       ∀ other, FirstThings.Denotes FirstThings.inscription other → other = occurrence :=
   licensed_has_unique_occurrence (accepted_index_transfers_license accepted index report covers binds)
 
@@ -148,13 +148,13 @@ theorem indexedEndpoint_reports {X : Type} {frame : List UInt8} {receiptScope re
 endpoint picked equivariantly on that input would change to its Boolean
 complement. This fails even on the pair (false,true). -/
 theorem no_swap_equivariant_selector :
-    ¬ ∃ choose : Unnamed.UnorderedOccurrence Bool → Bool,
-      ∀ p q : Unnamed.PairLabel Bool, q.a = !p.a → q.b = !p.b →
-        choose (Quot.mk Unnamed.SamePair q) = !(choose (Quot.mk Unnamed.SamePair p)) := by
+    ¬ ∃ choose : Aleph.Unpointed.UnorderedOccurrence Bool → Bool,
+      ∀ p q : Aleph.Unpointed.PairLabel Bool, q.a = !p.a → q.b = !p.b →
+        choose (Quot.mk Aleph.Unpointed.SamePair q) = !(choose (Quot.mk Aleph.Unpointed.SamePair p)) := by
   rintro ⟨choose, equivariant⟩
-  let p : Unnamed.PairLabel Bool := ⟨false, true, by decide, fun x => by cases x <;> simp⟩
-  have fixed := (congrArg choose (Unnamed.occurrence_forgets_labels p)).trans (equivariant p p.swapped rfl rfl)
-  cases h : choose (Quot.mk Unnamed.SamePair p) <;> simp [h] at fixed
+  let p : Aleph.Unpointed.PairLabel Bool := ⟨false, true, by decide, fun x => by cases x <;> simp⟩
+  have fixed := (congrArg choose (Aleph.Unpointed.occurrence_forgets_labels p)).trans (equivariant p p.swapped rfl rfl)
+  cases h : choose (Quot.mk Aleph.Unpointed.SamePair p) <;> simp [h] at fixed
 
 /-- Incidences 0, 1 and 2 present the three directed edges of a triangle. -/
 def triangleFill (p : Pole (Fin 3)) : Fin 3 := if p.2 then p.1 + 1 else p.1

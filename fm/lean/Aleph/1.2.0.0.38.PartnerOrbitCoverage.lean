@@ -77,7 +77,7 @@ theorem licensed_iff_reaches {X : Type} (p : X → X) (a : X) (report : X → Bo
 theorem unique_occurrence_of_reaches {X : Type} (p : X → X) (a : X) (report : X → Bool)
     (back : p (p a) = a) (apart : report (p a) ≠ report a) (scope : Nat)
     (reaches : ReachesAll p a) :
-    ∃ o : Unnamed.UnorderedOccurrence X, FirstThings.Denotes FirstThings.inscription o ∧
+    ∃ o : Aleph.Unpointed.UnorderedOccurrence X, FirstThings.Denotes FirstThings.inscription o ∧
       ∀ other, FirstThings.Denotes FirstThings.inscription other → other = o :=
   licensed_has_unique_occurrence ((licensed_iff_reaches p a report back apart scope).2 reaches)
 
@@ -121,7 +121,7 @@ theorem two_cycles_control (scope : Nat) :
     exact Bool.noConfusion (congrArg Prod.fst hn)
 
 /-- For any proposed covering pair, changing one coordinate of each yields a missed vertex. -/
-theorem two_cycles_have_no_occurrence : ¬ Nonempty (Unnamed.UnorderedOccurrence (Bool × Bool)) := by
+theorem two_cycles_have_no_occurrence : ¬ Nonempty (Aleph.Unpointed.UnorderedOccurrence (Bool × Bool)) := by
   rintro ⟨o⟩
   induction o using Quot.ind with
   | _ label =>

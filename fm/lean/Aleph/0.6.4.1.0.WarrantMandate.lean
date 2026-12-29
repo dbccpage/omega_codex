@@ -23,7 +23,7 @@
       prices; rectangle criterion supplied, not built here).
 
   Canonical owners recovered first (OWNER_RECOVERY.md):
-    * `0.0.0.0.5.AuthIncompleteness` — authorization needs adequacy,
+    * `0.4.4.0.2.AuthIncompleteness` — authorization needs adequacy,
       split fibre blocks total authorization (Bool-demand adequacy,
       one direction; name collision fenced).
     * `0.2.5.0.9.LocalContactWarrant` — local_warrant_iff fibre

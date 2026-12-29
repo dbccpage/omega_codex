@@ -274,11 +274,11 @@ theorem mu2_unique_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 < �
       have happ2 : applyItem r1 b = some s := happ
       cases a with
       | newInst f args =>
-          simp only [applyItem] at ha
+          simp only [applyItem, Item.toEvent, stepE] at ha
           rw [if_neg (by simp [R2L])] at ha
           cases ha
       | newRuleAll f =>
-          simp only [applyItem] at ha
+          simp only [applyItem, Item.toEvent, stepE] at ha
           rw [if_neg (by simp [R2L])] at ha
           cases ha
       | newDatum =>
@@ -286,11 +286,11 @@ theorem mu2_unique_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 < �
           subst hr1
           cases b with
           | newInst f args =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               rw [if_neg (by simp)] at happ2
               cases happ2
           | newRuleAll f =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               rw [if_neg (by simp)] at happ2
               cases happ2
           | newDatum =>
@@ -298,7 +298,7 @@ theorem mu2_unique_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 < �
               subst hz
               exact absurd (no_insts_no_separation rfl hsep) id
           | newForm c =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               split at happ2
               · have hz := Option.some.inj happ2
                 subst hz
@@ -310,11 +310,11 @@ theorem mu2_unique_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 < �
             | inr hge => exact hge
             | inl hlt =>
                 exfalso
-                simp only [applyItem] at ha
+                simp only [applyItem, Item.toEvent, stepE] at ha
                 rw [if_neg (by omega)] at ha
                 cases ha
           have hr1 : r1 = ⟨2, [c], [], [], [(0, 1)]⟩ := by
-            simp only [applyItem] at ha
+            simp only [applyItem, Item.toEvent, stepE] at ha
             rw [if_pos hc1] at ha
             exact (Option.some.inj ha).symm
           subst hr1
@@ -324,14 +324,14 @@ theorem mu2_unique_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 < �
               subst hz
               exact absurd (no_insts_no_separation rfl hsep) id
           | newForm c' =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               split at happ2
               · have hz := Option.some.inj happ2
                 subst hz
                 exact absurd (no_insts_no_separation rfl hsep) id
               · cases happ2
           | newRuleAll f =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               split at happ2
               · have hz := Option.some.inj happ2
                 subst hz
@@ -347,7 +347,7 @@ theorem mu2_unique_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 < �
                     have hlt_phi := hφ c hge2
                     omega
               subst hc
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               split at happ2
               next hcond =>
                 have hz := Option.some.inj happ2
@@ -390,11 +390,11 @@ theorem mu2_unique_F_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 <
       have happ2 : applyItem r1 b = some s := happ
       cases a with
       | newInst f args =>
-          simp only [applyItem] at ha
+          simp only [applyItem, Item.toEvent, stepE] at ha
           rw [if_neg (by simp [R2F])] at ha
           cases ha
       | newRuleAll f =>
-          simp only [applyItem] at ha
+          simp only [applyItem, Item.toEvent, stepE] at ha
           rw [if_neg (by simp [R2F])] at ha
           cases ha
       | newDatum =>
@@ -402,11 +402,11 @@ theorem mu2_unique_F_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 <
           subst hr1
           cases b with
           | newInst f args =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               rw [if_neg (by simp)] at happ2
               cases happ2
           | newRuleAll f =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               rw [if_neg (by simp)] at happ2
               cases happ2
           | newDatum =>
@@ -414,7 +414,7 @@ theorem mu2_unique_F_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 <
               subst hz
               exact absurd (no_insts_no_separation rfl hsep) id
           | newForm c =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               split at happ2
               · have hz := Option.some.inj happ2
                 subst hz
@@ -426,11 +426,11 @@ theorem mu2_unique_F_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 <
             | inr hge => exact hge
             | inl hlt =>
                 exfalso
-                simp only [applyItem] at ha
+                simp only [applyItem, Item.toEvent, stepE] at ha
                 rw [if_neg (by omega)] at ha
                 cases ha
           have hr1 : r1 = ⟨3, [c], [], [], [(1, 2)]⟩ := by
-            simp only [applyItem] at ha
+            simp only [applyItem, Item.toEvent, stepE] at ha
             rw [if_pos hc1] at ha
             exact (Option.some.inj ha).symm
           subst hr1
@@ -440,14 +440,14 @@ theorem mu2_unique_F_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 <
               subst hz
               exact absurd (no_insts_no_separation rfl hsep) id
           | newForm c' =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               split at happ2
               · have hz := Option.some.inj happ2
                 subst hz
                 exact absurd (no_insts_no_separation rfl hsep) id
               · cases happ2
           | newRuleAll f =>
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               split at happ2
               · have hz := Option.some.inj happ2
                 subst hz
@@ -463,7 +463,7 @@ theorem mu2_unique_F_general (φ : Nat → Nat) (hφ : ∀ k, 2 ≤ k → φ 1 <
                     have hlt_phi := hφ c hge2
                     omega
               subst hc
-              simp only [applyItem] at happ2
+              simp only [applyItem, Item.toEvent, stepE] at happ2
               split at happ2
               next hcond =>
                 have hz := Option.some.inj happ2

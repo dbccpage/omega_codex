@@ -1,3 +1,5 @@
+import Aleph.«0.0.0.0.2.Relation»
+
 /-!
 # Apartness interface
 
@@ -15,9 +17,13 @@ Restates `fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean` lines
 specialized to `Bool`.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.Apartness
 
-structure IsApart {X : Type} (r : X → X → Prop) : Prop where
+universe u
+
+structure IsApart {X : Type u} (r : X → X → Prop) : Prop where
   irrefl : ∀ x, ¬ r x x
   symm : ∀ x y, r x y → r y x
   cotrans : ∀ x y, r x y → ∀ z, r x z ∨ r z y
@@ -36,4 +42,109 @@ theorem bool_ne_isApart : IsApart (fun x y : Bool => x ≠ y) where
 theorem bool_false_apart_true : (fun x y : Bool => x ≠ y) false true := by
   decide
 
+/-- Indistinguishability: the negation of apartness.  A negative
+notion by construction — its laws must be earned from the positive
+ones. -/
+def Indist {X : Type u} (r : X → X → Prop) (x y : X) : Prop := ¬ r x y
+
+/-- Reflexivity of indistinguishability is exactly irreflexivity of
+the apartness. -/
+theorem indist_refl {X : Type u} {r : X → X → Prop} (h : IsApart r) :
+    ∀ x, Indist r x x := h.irrefl
+
+/-- Symmetry of indistinguishability from symmetry of apartness. -/
+theorem indist_symm {X : Type u} {r : X → X → Prop} (h : IsApart r)
+    {x y : X} (hxy : Indist r x y) : Indist r y x :=
+  fun hyx => hxy (h.symm y x hyx)
+
+/-- Transitivity of indistinguishability: the cotransitivity law,
+spent exactly here.  A difference between the endpoints would split
+against the midpoint. -/
+theorem indist_trans {X : Type u} {r : X → X → Prop} (h : IsApart r)
+    {x y z : X} (hxy : Indist r x y) (hyz : Indist r y z) :
+    Indist r x z :=
+  fun hxz =>
+    match h.cotrans x z hxz y with
+    | Or.inl hxy' => hxy hxy'
+    | Or.inr hyz' => hyz hyz'
+
+/-- **Indistinguishability under positive apartness is an
+equivalence.** -/
+theorem indist_equivalence {X : Type u} {r : X → X → Prop}
+    (h : IsApart r) :
+    (∀ x, Indist r x x) ∧
+    (∀ x y, Indist r x y → Indist r y x) ∧
+    (∀ x y z, Indist r x y → Indist r y z → Indist r x z) :=
+  ⟨indist_refl h,
+   fun _ _ => indist_symm h,
+   fun _ _ _ => indist_trans h⟩
+
+/-- One directed edge on `{0,1,2}`, with `2` unused. -/
+def edge3 : Fin 3 → Fin 3 → Prop := fun x y => x = 0 ∧ y = 1
+
+theorem edge3_irrefl : Aleph.Relation.Irrefl edge3 := by
+  intro x hx
+  exact absurd (hx.1.symm.trans hx.2) (by decide)
+
+theorem edge3_witness : edge3 0 1 := ⟨rfl, rfl⟩
+
+theorem edge3_not_cotrans : ¬ (∀ x y, edge3 x y → ∀ z, edge3 x z ∨ edge3 z y) := by
+  intro h
+  cases h 0 1 edge3_witness 2 with
+  | inl hl => exact absurd hl.2 (by decide)
+  | inr hr => exact absurd hr.1 (by decide)
+
+/-- The same edge and its reverse. The third point is still unresolved. -/
+def edge3Sym : Fin 3 → Fin 3 → Prop := (fun x y => edge3 x y ∨ edge3 y x)
+
+theorem edge3Sym_irrefl : Aleph.Relation.Irrefl edge3Sym := by
+  intro x hx
+  exact edge3_irrefl x (hx.elim id id)
+
+theorem edge3Sym_symm : ∀ x y, edge3Sym x y → edge3Sym y x := by
+  intro _ _ h
+  cases h with
+  | inl h => exact Or.inr h
+  | inr h => exact Or.inl h
+
+theorem edge3Sym_not_cotrans : ¬ (∀ x y, edge3Sym x y → ∀ z, edge3Sym x z ∨ edge3Sym z y) := by
+  intro h
+  cases h 0 1 (Or.inl edge3_witness) 2 with
+  | inl hl =>
+      cases hl with
+      | inl hl => exact absurd hl.2 (by decide)
+      | inr hl => exact absurd hl.1 (by decide)
+  | inr hr =>
+      cases hr with
+      | inl hr => exact absurd hr.1 (by decide)
+      | inr hr => exact absurd hr.1 (by decide)
+
+/-- The missing comparisons do not identify `2` with either end. -/
+theorem bystander_unresolved :
+    edge3 0 1 ∧ ¬ edge3 0 2 ∧ ¬ edge3 2 1 ∧
+      (0 : Fin 3) ≠ 2 ∧ (2 : Fin 3) ≠ 1 := by
+  refine ⟨edge3_witness, ?_, ?_, ?_, ?_⟩
+  · intro h
+    exact absurd h.2 (by decide)
+  · intro h
+    exact absurd h.1 (by decide)
+  · decide
+  · decide
+
 end Aleph.Apartness
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Apartness.bool_false_apart_true
+#print axioms Aleph.Apartness.bool_ne_isApart
+#print axioms Aleph.Apartness.bystander_unresolved
+#print axioms Aleph.Apartness.edge3Sym_irrefl
+#print axioms Aleph.Apartness.edge3Sym_not_cotrans
+#print axioms Aleph.Apartness.edge3Sym_symm
+#print axioms Aleph.Apartness.edge3_irrefl
+#print axioms Aleph.Apartness.edge3_not_cotrans
+#print axioms Aleph.Apartness.edge3_witness
+#print axioms Aleph.Apartness.indist_equivalence
+#print axioms Aleph.Apartness.indist_refl
+#print axioms Aleph.Apartness.indist_symm
+#print axioms Aleph.Apartness.indist_trans

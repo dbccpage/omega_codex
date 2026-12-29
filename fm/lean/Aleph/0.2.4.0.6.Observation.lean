@@ -15,7 +15,7 @@ The reading address is a filing address. It is not a parent, not a value of S(n)
 
 /-! Observer primitives for the Eschaton lessons. The observer supplies the
 comparison, the meaning of zero and three laws. Unary descent specializes
-the maintained setoid results in `OmegaCodex.ZeroEquivalence`. -/
+the maintained setoid results in `Aleph.ZeroEquivalence`. -/
 set_option autoImplicit false
 
 namespace OmegaCodexEschaton.Observation
@@ -37,15 +37,15 @@ def obsSetoid (O : Observer X R) : Setoid X where
   iseqv := ⟨O.zero_refl, fun h => O.zero_symm h, fun h k => O.zero_trans h k⟩
 
 /-- The observer keeps the full comparison readout when interpreted as a law-bearing kernel. -/
-def Observer.toKernel (O : Observer X R) : OmegaCodex.ZeroEquivalence.Kernel X R where
-  δ := O.delta
+def Observer.toKernel (O : Observer X R) : Aleph.ZeroEquivalence.Kernel X R where
+  delta := O.delta
   Zero := O.Zero
   zero_refl := O.zero_refl
-  zero_symm _ _ := O.zero_symm
-  zero_trans _ _ _ := O.zero_trans
+  zero_symm := O.zero_symm
+  zero_trans := O.zero_trans
 
 theorem obsSetoid_eq_zeroSetoid (O : Observer X R) :
-    obsSetoid O = OmegaCodex.ZeroEquivalence.zeroSetoid O.toKernel := rfl
+    obsSetoid O = Aleph.ZeroEquivalence.zeroSetoid O.toKernel := rfl
 
 def ObsQuotient (O : Observer X R) := Quotient (obsSetoid O)
 
@@ -55,18 +55,18 @@ def ClassConstant (O : Observer X R) (f : X → Y) : Prop :=
   ∀ x y, ZeroRel O x y → f x = f y
 
 def descend (O : Observer X R) (f : X → Y) (h : ClassConstant O f) : ObsQuotient O → Y :=
-  OmegaCodex.ZeroEquivalence.unaryFactor (obsSetoid O) f h
+  Aleph.ZeroEquivalence.unaryFactor (obsSetoid O) f h
 
 theorem descend_project (O : Observer X R) (f : X → Y) (h : ClassConstant O f) (x : X) :
     descend O f h (project O x) = f x := rfl
 
 theorem descends_iff (O : Observer X R) (f : X → Y) :
     (∃ F : ObsQuotient O → Y, ∀ x, F (project O x) = f x) ↔ ClassConstant O f :=
-  OmegaCodex.ZeroEquivalence.unary_descends_iff (obsSetoid O) f
+  Aleph.ZeroEquivalence.unary_descends_iff (obsSetoid O) f
 
 theorem factor_unique (O : Observer X R) (f : X → Y) (h : ClassConstant O f)
     (F : ObsQuotient O → Y) (hF : ∀ x, F (project O x) = f x) : F = descend O f h :=
-  OmegaCodex.ZeroEquivalence.unaryFactor_unique (obsSetoid O) f h F hF
+  Aleph.ZeroEquivalence.unaryFactor_unique (obsSetoid O) f h F hF
 
 def kernelObs (view : X → R) : Observer X (R × R) where
   delta x y := (view x, view y)

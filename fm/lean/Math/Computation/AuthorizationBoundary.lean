@@ -46,7 +46,7 @@ What the module states.
   extensions read only the carrier type of the primitive, not `mark` or `zero`, so this is
   not a fact about difference structure).
 * Primitive Difference quotient bridge (namespace `PDBridge`): over the zero-equivalence
-  kernel `OmegaCodex.ZeroEquivalence.Kernel` (DER-05) a quotient-only decision exists iff
+  kernel `Aleph.ZeroEquivalence.Kernel` (DER-05) a quotient-only decision exists iff
   validity is constant on ZeroRel classes; the collapse kernel on Bool blocks it.
 
 Admissions, by name: Lean core host; `Bool` as the verdict carrier; the decision class
@@ -712,7 +712,7 @@ end PDModels
 
 namespace PDBridge
 
-open OmegaCodex.ZeroEquivalence
+open Aleph.ZeroEquivalence
 
 /-- If a decision factors through the residual quotient, validity is constant on ZeroRel
     classes. -/

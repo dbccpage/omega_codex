@@ -1,5 +1,5 @@
 import Aleph.«0.0.2.1.2.ApartnessSchemaPrices»
-import Aleph.«1.1.0.0.119.NineReadings»
+import Aleph.«0.0.2.1.3.NineReadings»
 
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/OneWayReading.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.

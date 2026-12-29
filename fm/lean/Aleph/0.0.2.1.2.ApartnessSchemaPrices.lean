@@ -1,6 +1,8 @@
 import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-!
+AuthorityEffect: None.
+
 # ApartnessSchemaPrices: logical prices of observer-apartness schemas
 
 Source: 19L57G1 @217130a, `lean4/Derivation/ContactBridge.lean`
@@ -41,9 +43,8 @@ yields locatedness of every observer apartness.  It would need a
 function-comprehension principle beyond the weak law.  No finite
 countermodel can settle it: every decidable relation is located
 (`located_of_decidable`), and every finite fixture here is decidable.
-For the same reason the four legacy `Bl` cells (A, Bs, Bc, F into Bl)
-must not be read as refuted or as independence results; they stay
-OPEN.
+The four uniform implications into Bl have excluded-middle lower bounds
+and classical proofs recorded with the typed implication matrix.
 
 Admissions: none.  No hypothesis of any theorem is an admitted
 principle; `WLEM` and `DNE` are definitions that appear only inside the
@@ -52,22 +53,12 @@ case analysis, `decide` on finite carriers.  No choice, no excluded
 middle; allowed axioms {propext}.
 -/
 
+set_option autoImplicit false
+
 namespace WitnessedDifference.ApartnessSchemaPrices
 
-/-- An observer: a difference readout `delta` into values `R` with a
-zero predicate whose zero relation carries the three equivalence
-laws. -/
-structure DiffObs (X R : Type) where
-  delta : X → X → R
-  Zero : R → Prop
-  zero_refl : ∀ x, Zero (delta x x)
-  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)
-  zero_trans : ∀ {x y z},
-    Zero (delta x y) → Zero (delta y z) → Zero (delta x z)
-
-/-- The observer's zero relation. -/
-def ZeroRel {X R : Type} (O : DiffObs X R) (x y : X) : Prop :=
-  O.Zero (O.delta x y)
+abbrev DiffObs := Aleph.ZeroEquivalence.Kernel
+abbrev ZeroRel := @Aleph.ZeroEquivalence.ZeroRel
 
 /-- Observer apartness: the difference value is not zero. -/
 def obsApart {X R : Type} (O : DiffObs X R) (x y : X) : Prop :=
@@ -202,12 +193,12 @@ def boolObs : DiffObs Bool (Bool × Bool) where
 
 /-- The fixture's apartness is cotransitive, decided by `decide`. -/
 theorem boolObs_cotrans : Cotrans (obsApart boolObs) := by
-  unfold Cotrans obsApart ZeroRel boolObs
+  change ∀ x y : Bool, x ≠ y → ∀ z, x ≠ z ∨ z ≠ y
   decide
 
 /-- The fixture's apartness is located, decided by `decide`. -/
 theorem boolObs_located : Located (obsApart boolObs) :=
-  ⟨fun x y => x != y, by unfold obsApart ZeroRel boolObs; decide⟩
+  ⟨fun x y => x != y, by change ∀ x y : Bool, x ≠ y ↔ (x != y) = true; decide⟩
 
 /-- Cotransitivity is not vacuous: the oriented single edge
 `t0 → t1` fails it at `t2` (explicit witness; each disjunct dies by
@@ -219,28 +210,19 @@ theorem oriented_not_cotrans :
   · cases h2
   · cases h1
 
-/-- Changing the record interface carries both the comparison values and the three supplied laws. -/
-def DiffObs.toKernel {X R : Type} (O : DiffObs X R) : OmegaCodex.ZeroEquivalence.Kernel X R where
-  δ := O.delta
-  Zero := O.Zero
-  zero_refl := O.zero_refl
-  zero_symm _ _ := O.zero_symm
-  zero_trans _ _ _ := O.zero_trans
-
-def DiffObs.ofKernel {X R : Type} (K : OmegaCodex.ZeroEquivalence.Kernel X R) : DiffObs X R where
-  delta := K.δ
-  Zero := K.Zero
-  zero_refl := K.zero_refl
-  zero_symm := K.zero_symm _ _
-  zero_trans := K.zero_trans _ _ _
-
-theorem DiffObs.of_toKernel {X R : Type} (O : DiffObs X R) :
-    DiffObs.ofKernel O.toKernel = O := rfl
-
-theorem DiffObs.to_ofKernel {X R : Type} (K : OmegaCodex.ZeroEquivalence.Kernel X R) :
-    (DiffObs.ofKernel K).toKernel = K := rfl
-
 theorem obsApart_iff_nonzero {X R : Type} (O : DiffObs X R) (x y : X) :
-    obsApart O x y ↔ OmegaCodex.ZeroEquivalence.Nonzero O.toKernel x y := Iff.rfl
+    obsApart O x y ↔ Aleph.ZeroEquivalence.Nonzero O x y := Iff.rfl
 
 end WitnessedDifference.ApartnessSchemaPrices
+
+/-! ## Public theorem axiom census -/
+
+#print axioms WitnessedDifference.ApartnessSchemaPrices.boolObs_cotrans
+#print axioms WitnessedDifference.ApartnessSchemaPrices.boolObs_located
+#print axioms WitnessedDifference.ApartnessSchemaPrices.cotrans_schema_iff_wlem
+#print axioms WitnessedDifference.ApartnessSchemaPrices.located_of_decidable
+#print axioms WitnessedDifference.ApartnessSchemaPrices.located_schema_implies_wlem
+#print axioms WitnessedDifference.ApartnessSchemaPrices.obsApart_cotrans_of_decidable
+#print axioms WitnessedDifference.ApartnessSchemaPrices.obsApart_iff_nonzero
+#print axioms WitnessedDifference.ApartnessSchemaPrices.oriented_not_cotrans
+#print axioms WitnessedDifference.ApartnessSchemaPrices.stability_schema_iff_dne

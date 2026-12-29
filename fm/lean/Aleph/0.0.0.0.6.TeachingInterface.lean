@@ -1,16 +1,19 @@
-import Aleph.«0.0.0.0.0.Mark»
-import Aleph.«0.0.0.0.1.Relation»
-import Aleph.«0.0.0.0.2.Reports»
-import Aleph.«0.0.0.0.3.Obstruction»
-import Aleph.«0.2.1.0.0.Collision»
+import Aleph.«0.0.0.0.1.Mark»
+import Aleph.«0.0.0.0.2.Relation»
+import Aleph.«0.0.0.0.3.MarkReports»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
+AuthorityEffect: None.
+
 Teaching names for one comparison and one sameness predicate.
 
 `Aleph.Obstruction.O` still allows a report codomain and a need codomain
 in independent universes. `Aleph.Obstruction.RelWitness` still takes one
 relation on each. The definitions below are the single-carrier special case.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.Teaching
 
@@ -92,12 +95,12 @@ theorem postprocess_keeps_obstruction
       ¬ related iface.comparison iface.sameness (iface.need a) (iface.need b) :=
   ⟨preserves _ _ h.1, h.2⟩
 
-theorem equality_postprocess_is_removal
+theorem equality_postprocess_keeps_obstruction
     {A : Type u} {R : Type v} {Q : Type w} {R' : Type v}
     (encode : R → R') (pi : A → R) (need : A → Q) (a b : A)
     (h : Aleph.Obstruction.O pi need a b) :
     Aleph.Obstruction.O (fun x => encode (pi x)) need a b :=
-  Aleph.removal_needs_structure encode h
+  ⟨congrArg encode h.1, h.2⟩
 
 theorem mark_has_no_equality_obstruction
     {Q : Type u} (need : Aleph.Mark.Presentation → Q) (a b : Aleph.Mark.Presentation) :
@@ -111,5 +114,15 @@ theorem absent_obstruction_does_not_supply_factors :
         Aleph.Obstruction.O Aleph.Obstruction.emptyReport Aleph.Obstruction.emptyAnswer a b) ∧
       ¬ Aleph.Obstruction.Factors Aleph.Obstruction.emptyReport Aleph.Obstruction.emptyAnswer :=
   ⟨Aleph.Obstruction.empty_source_no_pair, Aleph.Obstruction.empty_source_no_factors⟩
+
+#print axioms related_eq
+#print axioms sameness_does_not_yield_equality
+#print axioms trivial_mark_relation_is_not_a_witness
+#print axioms equality_obstruction_iff_O
+#print axioms separate_codomains_fit_relWitness
+#print axioms postprocess_keeps_obstruction
+#print axioms equality_postprocess_keeps_obstruction
+#print axioms mark_has_no_equality_obstruction
+#print axioms absent_obstruction_does_not_supply_factors
 
 end Aleph.Teaching

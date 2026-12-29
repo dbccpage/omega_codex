@@ -1,4 +1,5 @@
-import Aleph.«0.0.0.0.0.Mark»
+import Aleph.«0.1.1.0.1.PairQuotient»
+import Aleph.«0.0.0.0.1.Mark»
 import Aleph.«0.1.1.1.0.TallyArithmetic»
 
 /-!
@@ -18,7 +19,11 @@ Restates AnomalonCosmos/TheAleph/aleph.lean lines 597-632, with host `Nat`
 counts standing in for `Tally`.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.Arithmetic.Signed
+
+open Aleph.Arithmetic.PairQuotient
 
 /-- A signed difference is a retained pair of host counts read as `pos - neg`. -/
 structure Diff where
@@ -48,8 +53,9 @@ end Diff
 /-! ## The obstruction on `Nat` -/
 
 /-- No host count sits one step below zero. -/
-theorem nat_no_pred_of_zero : ¬ ∃ n : Nat, n + 1 = 0 :=
-  fun h => h.elim fun n hn => Nat.succ_ne_zero n hn
+theorem nat_no_pred_of_zero : ¬ ∃ n : Nat, n + 1 = 0 := by
+  rintro ⟨n, zero⟩
+  exact nat_no_add_inverse ⟨n, (Nat.add_comm 1 n).trans zero⟩
 
 /-- Truncated subtraction merges counts at or below the subtrahend. -/
 theorem nat_sub_merges {a b c : Nat} (ha : a ≤ c) (hb : b ≤ c) :
@@ -102,6 +108,44 @@ theorem same_iff_toInt (d e : Diff) :
   unfold Diff.same Diff.toInt
   constructor <;> intro h <;> omega
 
+/-- Send a retained representative to the canonical additive quotient. -/
+def Diff.toBalance (d : Diff) : SignedBalance :=
+  PairQuotient.mk natAddCCM d.pos d.neg
+
+theorem same_iff_toBalance (d e : Diff) : d.same e ↔ d.toBalance = e.toBalance := by
+  rw [Diff.toBalance, Diff.toBalance, mk_eq_mk_iff]
+  change d.pos + e.neg = e.pos + d.neg ↔ d.pos + e.neg = d.neg + e.pos
+  rw [Nat.add_comm d.neg e.pos]
+
+theorem toBalance_add (d e : Diff) :
+    (d.add e).toBalance = mul natAddCCM d.toBalance e.toBalance := rfl
+
+theorem toBalance_ofNat (n : Nat) :
+    (Diff.ofNat n).toBalance = embed natAddCCM n := rfl
+
+/-- Host subtraction is a well-defined reading of a balance class. -/
+def balanceToInt : SignedBalance → Int :=
+  Quotient.lift (fun pair => (Diff.mk pair.1 pair.2).toInt) (by
+    intro p q same
+    apply (same_iff_toInt (Diff.mk p.1 p.2) (Diff.mk q.1 q.2)).mp
+    change p.1 + q.2 = p.2 + q.1 at same
+    exact same.trans (Nat.add_comm p.2 q.1))
+
+theorem balanceToInt_toBalance (d : Diff) : balanceToInt d.toBalance = d.toInt := rfl
+
+theorem balanceToInt_injective : Function.Injective balanceToInt := by
+  intro x y
+  refine Quotient.inductionOn₂ x y ?_
+  intro p q h
+  exact (same_iff_toBalance (Diff.mk p.1 p.2) (Diff.mk q.1 q.2)).mp
+    ((same_iff_toInt (Diff.mk p.1 p.2) (Diff.mk q.1 q.2)).mpr h)
+
+theorem balanceToInt_add (x y : SignedBalance) :
+    balanceToInt (mul natAddCCM x y) = balanceToInt x + balanceToInt y := by
+  refine Quotient.inductionOn₂ x y ?_
+  intro p q
+  exact toInt_add (Diff.mk p.1 p.2) (Diff.mk q.1 q.2)
+
 /-- The retained pairs for the witnessed counts have different readings. -/
 theorem diff_separates_witness :
     (Diff.mk 0 1).toInt ≠ (Diff.mk 1 1).toInt := by
@@ -145,8 +189,8 @@ theorem ofTally_add (a b : Aleph.Arithmetic.Tally) :
 
 /-- The tally subtraction obstruction and its signed removal on the carried successor. -/
 theorem tally_subtraction_obstruction_removed :
-    (¬ ∃ x : Aleph.Arithmetic.Tally, Aleph.Arithmetic.Tally.add x (.next .zero) = .zero) ∧
-      Diff.same (Diff.add ⟨0, 1⟩ (Diff.ofTally (.next .zero))) (Diff.ofTally .zero) :=
+    (¬ ∃ x : Aleph.Arithmetic.Tally, Aleph.Arithmetic.Tally.add x (.extend .empty) = .empty) ∧
+      Diff.same (Diff.add ⟨0, 1⟩ (Diff.ofTally (.extend .empty))) (Diff.ofTally .empty) :=
   ⟨Aleph.Arithmetic.Tally.subtraction_obstruction, rfl⟩
 
 /-- Subtracting a carried tally on the right cancels in `Diff.toInt`. -/
@@ -164,3 +208,30 @@ theorem ofTally_right_cancel {a b c : Aleph.Arithmetic.Tally}
   simpa only [Aleph.Arithmetic.Tally.ofNat_toNat] using hof
 
 end Aleph.Arithmetic.Signed
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Arithmetic.Signed.balanceToInt_add
+#print axioms Aleph.Arithmetic.Signed.balanceToInt_injective
+#print axioms Aleph.Arithmetic.Signed.balanceToInt_toBalance
+#print axioms Aleph.Arithmetic.Signed.diff_separates_witness
+#print axioms Aleph.Arithmetic.Signed.empty_carrier_no_separated_pair
+#print axioms Aleph.Arithmetic.Signed.int_sub_add_cancel
+#print axioms Aleph.Arithmetic.Signed.int_sub_right_cancel
+#print axioms Aleph.Arithmetic.Signed.int_sub_separates_witness
+#print axioms Aleph.Arithmetic.Signed.nat_no_pred_of_zero
+#print axioms Aleph.Arithmetic.Signed.nat_sub_merges
+#print axioms Aleph.Arithmetic.Signed.nat_sub_not_right_cancel
+#print axioms Aleph.Arithmetic.Signed.nat_sub_witness
+#print axioms Aleph.Arithmetic.Signed.ofTally_add
+#print axioms Aleph.Arithmetic.Signed.ofTally_right_cancel
+#print axioms Aleph.Arithmetic.Signed.same_iff_toBalance
+#print axioms Aleph.Arithmetic.Signed.same_iff_toInt
+#print axioms Aleph.Arithmetic.Signed.subtraction_obstruction_removed
+#print axioms Aleph.Arithmetic.Signed.subtraction_obstruction_removed_toInt
+#print axioms Aleph.Arithmetic.Signed.tally_subtraction_obstruction_removed
+#print axioms Aleph.Arithmetic.Signed.toBalance_add
+#print axioms Aleph.Arithmetic.Signed.toBalance_ofNat
+#print axioms Aleph.Arithmetic.Signed.toInt_add
+#print axioms Aleph.Arithmetic.Signed.toInt_ofNat
+#print axioms Aleph.Arithmetic.Signed.toInt_ofTally

@@ -1,7 +1,7 @@
 import Aleph.«1.2.0.0.54.LocalDifference»
 import WitnessedDifference.ChshRepairFloor
 
-namespace Unnamed.LocalDifference
+namespace Aleph.Unpointed.LocalDifference
 
 open WitnessedDifference.ChshRepairFloor (prBox)
 
@@ -78,10 +78,10 @@ def untwistedTriangle : Presheaf triangle :=
 theorem triangle_can_glue : Nonempty (Section untwistedTriangle) :=
   ⟨⟨fun _ => false, fun _ => rfl⟩⟩
 
-end Unnamed.LocalDifference
+end Aleph.Unpointed.LocalDifference
 
-#print axioms Unnamed.LocalDifference.pr_table_support
-#print axioms Unnamed.LocalDifference.pr_table_matching_overlap
-#print axioms Unnamed.LocalDifference.pr_no_section
-#print axioms Unnamed.LocalDifference.triangle_can_glue
-#print axioms Unnamed.LocalDifference.pr_overlap_is_shared
+#print axioms Aleph.Unpointed.LocalDifference.pr_table_support
+#print axioms Aleph.Unpointed.LocalDifference.pr_table_matching_overlap
+#print axioms Aleph.Unpointed.LocalDifference.pr_no_section
+#print axioms Aleph.Unpointed.LocalDifference.triangle_can_glue
+#print axioms Aleph.Unpointed.LocalDifference.pr_overlap_is_shared

@@ -1,5 +1,5 @@
 import FiniteToContinuum.DyadicDualThreads
-import Aleph.«0.0.0.0.1.Relation»
+import Aleph.«0.0.0.0.2.Relation»
 
 /-!
 # Aleph.«1.2.0.0.17.DyadicThreadTopologyPrices»

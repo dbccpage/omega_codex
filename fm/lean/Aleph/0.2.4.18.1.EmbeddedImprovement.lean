@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 import Aleph.«0.2.4.17.0.SharedReportRanking»
 import Aleph.«0.2.4.18.0.WholeFiberAcceptance»
 import Aleph.«0.4.1.5.0.ProjectionVisibility»

@@ -1,4 +1,4 @@
-import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.1.3.0.1.DerivationBasic»
 
 /-!
 # Aleph.«0.4.4.0.64.Inertia»
@@ -56,17 +56,6 @@ theorem underivable_of_empty (r : Regime) (hi : r.insts = [])
   cases h with
   | inl h => rw [hi] at h; cases h
   | inr h => rw [hr] at h; cases h
-
-/-- Key collapse lemma: with no admitted instances, derivability depends
-only on the form, hence every pair of data is observationally collapsed
-(uniform rules cannot separate). -/
-theorem collapsed_of_no_insts (r : Regime) (hi : r.insts = [])
-    (d d' : Nat) : collapsed r d d' := by
-  intro c _
-  constructor <;> intro h <;>
-    cases h with
-    | inl h => rw [hi] at h; cases h
-    | inr h => exact Or.inr h
 
 /-- Challenge 2 (reading L): the two admitted, externally distinct data are
 observationally collapsed. -/

@@ -37,7 +37,7 @@ a supplied terminal policy.
 AuthorityEffect: None.
 -/
 
-namespace AuthorizationIncompleteness.DirectTuringMachineModels
+namespace Aleph.AuthorizationIncompleteness.DirectTuringMachineModels
 
 /-- A finite tape alphabet with an explicit blank symbol. -/
 inductive TapeSymbol where
@@ -275,23 +275,23 @@ theorem syntactic_halt_does_not_select_direct_machine_policy :
       leaveAllOpen.decide StepResult.halted = false := by
   exact ⟨rfl, rfl⟩
 
-end AuthorizationIncompleteness.DirectTuringMachineModels
+end Aleph.AuthorizationIncompleteness.DirectTuringMachineModels
 
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineModels.blank_symbol_is_not_option_absence
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineModels.blank_symbol_is_not_option_absence
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt
 #print axioms
-  AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy
+  Aleph.AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy

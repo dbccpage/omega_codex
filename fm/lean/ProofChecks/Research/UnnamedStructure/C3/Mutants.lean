@@ -1,6 +1,6 @@
 import Aleph.«0.0.2.5.1.ApartFirst»
 
-namespace Unnamed.ApartFirst.C3Mutants
+namespace Aleph.Unpointed.ApartFirst.C3Mutants
 
 open WitnessedDifference.ApartnessSchemaPrices (DiffObs obsApart Cotrans Tri oriented_not_cotrans)
 open WitnessedDifference.Beginning (beginningBill HasThird Forced bill_leaves_open)
@@ -37,4 +37,4 @@ example (h : M08) : False := by
   obtain ⟨a, b, ne, _⟩ := distinction_at_type_level
   exact ne (h a b)
 
-end Unnamed.ApartFirst.C3Mutants
+end Aleph.Unpointed.ApartFirst.C3Mutants

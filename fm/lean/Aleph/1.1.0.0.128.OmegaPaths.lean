@@ -22,7 +22,7 @@ namespace WitnessedDifference.OmegaPaths
 
 open WitnessedDifference (FinitePath)
 open WitnessedDifference.OmegaHandoff (Sheet Matches accepts edge_iff)
-open Unnamed (Unpointed)
+open Aleph.Unpointed (Unpointed)
 
 def IsEnd (p : Nat × Nat) (n : Nat) : Prop := n = p.1 ∨ n = p.2
 abbrev EndOf (p : Nat × Nat) := {n : Nat // IsEnd p n}

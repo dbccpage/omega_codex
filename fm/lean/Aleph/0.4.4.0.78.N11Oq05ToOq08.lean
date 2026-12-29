@@ -48,7 +48,7 @@ set_option autoImplicit false
 namespace MinimalChainAuditOQ05To08
 
 open OmegaCodex.PrimitiveDifference
-open OmegaCodex.ZeroEquivalence
+open Aleph.ZeroEquivalence
 open OmegaCodex.MinimalSeparation hiding ExplicitQRun QuotRefRun
 
 /-! =========================================================================

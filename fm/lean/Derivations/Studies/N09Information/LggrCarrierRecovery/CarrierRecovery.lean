@@ -91,7 +91,7 @@ def diagnosticFactor {A : Type u} {B : Type v} {P : Type w} {Q : Type z}
     (g : PaperAE004.Composed A B → Bool)
     (invariant : (PaperAE004.jointCarrierPD p q).InvariantCongruent g) :
     (PaperAE004.jointCarrierPD p q).ResidualQuotient → Int × Bool :=
-  OmegaCodex.ZeroEquivalence.unaryFactor (PaperAE004.jointCarrierPD p q).zeroSetoid
+  Aleph.ZeroEquivalence.unaryFactor (PaperAE004.jointCarrierPD p q).zeroSetoid
     (fun c => (PaperAE004.localProductComposed p q a b c, g c))
     (fun x y same => Prod.ext (recover_I3 p q a b x y same) (invariant x y same))
 
@@ -102,7 +102,7 @@ theorem recover_I7a {A : Type u} {B : Type v} {P : Type w} {Q : Type z}
     ∃ f : (PaperAE004.jointCarrierPD p q).ResidualQuotient → Int × Bool,
       ∀ c, f ((PaperAE004.jointCarrierPD p q).classOf c) = (PaperAE004.localProductComposed p q a b c, g c) :=
   ⟨diagnosticFactor p q a b g invariant,
-    OmegaCodex.ZeroEquivalence.unaryFactor_mk (PaperAE004.jointCarrierPD p q).zeroSetoid _ _⟩
+    Aleph.ZeroEquivalence.unaryFactor_mk (PaperAE004.jointCarrierPD p q).zeroSetoid _ _⟩
 
 theorem recover_I7b {A : Type u} {B : Type v} {P : Type w} {Q : Type z}
     (p : A → P) (q : B → Q) (g : PaperAE004.Composed A B → Bool)
@@ -110,7 +110,7 @@ theorem recover_I7b {A : Type u} {B : Type v} {P : Type w} {Q : Type z}
     (same : PaperAE004.jointCarrier p q x = PaperAE004.jointCarrier p q y) (different : g x ≠ g y) :
     ¬ (∃ f : (PaperAE004.jointCarrierPD p q).ResidualQuotient → Bool,
       ∀ c, f ((PaperAE004.jointCarrierPD p q).classOf c) = g c) :=
-  OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness (PaperAE004.jointCarrierPD p q).zeroSetoid g same different
+  Aleph.ZeroEquivalence.unary_no_factor_of_witness (PaperAE004.jointCarrierPD p q).zeroSetoid g same different
 
 #print recover_I1
 #print recover_I2

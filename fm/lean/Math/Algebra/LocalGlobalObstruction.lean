@@ -16,7 +16,7 @@ set_option autoImplicit false
 namespace OmegaCodex.LocalGlobalObstruction
 
 open OmegaCodex.PrimitiveDifference
-open OmegaCodex.ZeroEquivalence
+open Aleph.ZeroEquivalence
 open OmegaCodex.TorsorAndOperations
 
 /-! ## Section 1: OQ-02 Cochain window, RT-04 orientation bridge, & d^2 = 0 -/

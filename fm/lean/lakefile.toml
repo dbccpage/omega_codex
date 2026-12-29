@@ -4,6 +4,12 @@ defaultTargets = ["CosmosCheckpoint", "SpineReplays", "GenesisCoreFoundations", 
 
 [[lean_lib]]
 name = "CosmosCheckpoint"
+roots = []
+needs = ["CosmosCheckpointNumbered", "CosmosCheckpointQuantum", "CosmosCheckpointAlgebra"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "CosmosCheckpointNumbered"
 roots = [
   "Aleph.«1.2.0.0.4.AttestationControls»",
   "Aleph.«1.2.0.0.7.BinaryCoordinates»",
@@ -20,7 +26,7 @@ roots = [
   "Aleph.«1.2.0.0.37.PartnerNameWarrant»",
   "Aleph.«1.2.0.0.38.PartnerOrbitCoverage»",
   "Aleph.«0.0.2.2.0.DifferenceVocabulary»",
-  "Aleph.«0.0.2.2.1.PrimitiveVocabulary»",
+  "Aleph.«0.0.2.2.0.DifferenceVocabulary»",
   "Aleph.«1.2.0.0.39.ReaderCorpusReuse»",
   "Aleph.«1.2.0.0.42.ReportReader»",
   "Aleph.«1.2.0.0.48.TwoSidedCorrection»",
@@ -33,12 +39,9 @@ roots = [
   "Aleph.«1.2.0.0.6.BinaryChannel»",
   "Aleph.«1.2.0.0.8.BinaryLawDistinction»",
   "Aleph.«1.2.0.0.9.BinaryVariation»",
-  "RationalQubitCarrier",
   "Aleph.«1.2.0.0.58.DiagonalTrace»",
   "Aleph.«1.2.0.0.55.CoherentPreparations»",
-  "WeightedFlipChannel",
   "Aleph.«1.2.0.0.57.DiagonalErasure»",
-  "SquareGramRepair",
 ]
 
 [[lean_lib]]
@@ -47,9 +50,9 @@ srcDir = "."
 roots = [
   "Aleph.«0.0.2.3.0.PrimDiff»",
   "Aleph.«0.0.2.3.1.PrimitiveCore»",
-  "Aleph.«0.0.2.3.3.DerivationBasic»",
+  "Aleph.«0.1.3.0.1.DerivationBasic»",
   "Aleph.«0.0.2.3.2.DiffInterface»",
-  "Aleph.«0.0.2.4.0.RelationFoundations»",
+  "Aleph.«0.0.2.3.1.PrimitiveCore»",
   "Aleph.«0.2.5.0.5.EncounterAlignment»",
   "Aleph.«0.2.5.0.6.EncounterCollision»",
   "Aleph.«0.2.5.0.10.PartialObservation»",
@@ -60,13 +63,13 @@ roots = [
   "Aleph.«0.2.5.0.14.RosterPreparation»",
   "Aleph.«0.2.5.0.3.ContextProgram»",
   "Aleph.«0.2.5.0.8.FourStartingPoints»",
-  "Aleph.«0.0.2.4.1.UnaryDescent»",
+  "Aleph.«0.0.2.1.1.ZeroEquivalence»",
 ]
 
 [[lean_lib]]
 name = "GenesisFoundations"
 srcDir = "."
-roots = ["Aleph.«0.0.2.4.0.RelationFoundations»", "Aleph.«0.2.5.0.4.ContextReadings»", "Aleph.«0.2.5.0.12.PassageReadings»", "Aleph.«0.2.5.0.1.ColumnInstallation»", "Aleph.«0.2.5.0.14.RosterPreparation»", "Aleph.«0.2.5.0.3.ContextProgram»"]
+roots = ["Aleph.«0.0.2.3.1.PrimitiveCore»", "Aleph.«0.2.5.0.4.ContextReadings»", "Aleph.«0.2.5.0.12.PassageReadings»", "Aleph.«0.2.5.0.1.ColumnInstallation»", "Aleph.«0.2.5.0.14.RosterPreparation»", "Aleph.«0.2.5.0.3.ContextProgram»"]
 
 [[lean_lib]]
 name = "GenesisPrototype"
@@ -87,19 +90,19 @@ defaultFacets = ["extraDep"]
 
 [[lean_lib]]
 name = "SpineReplays"
+roots = []
+needs = ["SpineNumberedReplays", "SpineWitnessedDifferenceReplays", "SpineLinearReplays",
+  "SpineAlgebraReplays", "SpineNumberReplays"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "SpineNumberedReplays"
 roots = [
   "Aleph.«1.1.0.0.28.FiniteHermitianization»",
   "Aleph.Sciences.Relativity.HappyMincut",
   "Aleph.Sciences.Relativity.PatchInterval",
   "Aleph.«1.1.0.0.203.AdditiveTensorCompletion»",
-  "DaggerObserverPairing",
-  "FiniteStateEffectReadout",
-  "MatrixAdapter",
-  "RawFractionArithmetic",
   "Aleph.«1.2.0.0.40.RegimeAndColon»",
-  "ThreeIsNotARationalNorm",
-  "TriangleFactor",
-  "WeightSplitting",
 ]
 
 [[lean_lib]]
@@ -110,7 +113,8 @@ roots = ["GleasonComplexSphere", "GleasonRealSphere"]
 # Codex slice C (OBL-03 / DER-340): GEN-WDP-47 finite priced observation; core only, no Mathlib.
 [[lean_lib]]
 name = "PricedObservation"
-srcDir = "Math/InformationTheory"
+srcDir = "."
+roots = ["Aleph.«0.1.3.2.1.PricedObservation»"]
 
 [[lean_lib]]
 name = "GleasonContinuum"
@@ -156,11 +160,11 @@ roots = [
   "AllowedCollarConcatenation",
   "AllowedCountableConcatenation",
   "AllowedPathRestriction",
-  "Aleph.«0.0.2.1.3.PositiveApartness»",
+  "Aleph.«0.0.2.3.3.PositiveApartness»",
   "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»",
   "Aleph.«0.4.4.0.1.Attachment»",
   "BasePathCodes",
-  "Aleph.«0.0.2.0.1.OccurrenceSupport»",
+  "Aleph.«0.0.2.1.4.OccurrenceSupport»",
   "BehavioralQuotient",
   "BilipschitzPathCost",
   "BlockOperators",
@@ -605,6 +609,12 @@ roots = ["Tfqm.LggrFiniteResults"]
 
 [[lean_lib]]
 name = "CheckpointMath"
+roots = []
+needs = ["CheckpointMathMath", "CheckpointMathWitnessedDifference"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "CheckpointMathMath"
 srcDir = "Math"
 roots = [
   "BornObserver.DiagonalRetraction",
@@ -615,7 +625,6 @@ roots = [
   "Computation.KleeneArithmetic",
   "Computation.KleeneDeciders",
   "Computation.DiagonalHalting",
-  "WitnessedDifference.DiagonalFlip",
   "Computation.PolyTimeClasses",
   "Computation.RationalCircuitError",
   "Computation.ReachCertificate",
@@ -625,6 +634,13 @@ roots = [
   "FiniteToContinuum.DyadicDualThreads",
   "PhaseKernels.CayleyStep",
   "PhaseKernels.QiMatrixCayley",
+]
+
+[[lean_lib]]
+name = "CheckpointMathWitnessedDifference"
+srcDir = "Aleph"
+roots = [
+  "WitnessedDifference.DiagonalFlip",
 ]
 
 [[lean_lib]]
@@ -674,10 +690,10 @@ srcDir = "."
 roots = [
   "Aleph.«0.0.2.3.0.PrimDiff»",
   "Aleph.«0.0.2.3.1.PrimitiveCore»",
-  "Aleph.«0.0.2.3.3.DerivationBasic»",
+  "Aleph.«0.1.3.0.1.DerivationBasic»",
   "Aleph.«0.0.2.3.2.DiffInterface»",
-  "Aleph.«0.0.2.4.1.UnaryDescent»",
-  "Aleph.«0.0.2.4.0.RelationFoundations»",
+  "Aleph.«0.0.2.1.1.ZeroEquivalence»",
+  "Aleph.«0.0.2.3.1.PrimitiveCore»",
   "Aleph.«0.2.5.0.5.EncounterAlignment»",
   "Aleph.«0.2.5.0.6.EncounterCollision»",
   "Aleph.«0.2.5.0.10.PartialObservation»",
@@ -776,15 +792,14 @@ roots = [
 
 [[lean_lib]]
 name = "AnomalonCosmosMathWD"
+roots = []
+needs = ["AnomalonCosmosMathWDMath", "AnomalonCosmosMathWDWitnessedDifference"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "AnomalonCosmosMathWDMath"
 srcDir = "Math"
 roots = [
-  "WitnessedDifference.ChoicePrinciplePrices",
-  "WitnessedDifference.ChshRepairFloor",
-  "WitnessedDifference.ExternalWitness",
-  "WitnessedDifference.MorphismClasses",
-  "WitnessedDifference.SignedGraphBalance",
-  "WitnessedDifference.TwonessSupply",
-  "WitnessedDifference.UnorderedPointing",
   "BookedPhase.Kernel",
   "Contextuality.ContextualModels",
   "InformationTheory.ObserverPairs",
@@ -806,6 +821,23 @@ roots = [
   "Computation.TagColouring",
   "Computation.WitnessedDifferenceErasure",
   "Logic.HornSoundnessTransfer",
+  "Probability.WalkHolonomy",
+  "Reasoning.ReportClosure",
+]
+
+# The OmegaCodex declarations are owned by their numbered Aleph modules.
+
+[[lean_lib]]
+name = "AnomalonCosmosMathWDWitnessedDifference"
+srcDir = "Aleph"
+roots = [
+  "WitnessedDifference.ChoicePrinciplePrices",
+  "WitnessedDifference.ChshRepairFloor",
+  "WitnessedDifference.ExternalWitness",
+  "WitnessedDifference.MorphismClasses",
+  "WitnessedDifference.SignedGraphBalance",
+  "WitnessedDifference.TwonessSupply",
+  "WitnessedDifference.UnorderedPointing",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
   "WitnessedDifference.F2WitnessTrichotomy",
@@ -825,8 +857,6 @@ roots = [
   "WitnessedDifference.UniversalImageDescent",
   "WitnessedDifference.RecordDetermination",
   "WitnessedDifference.CechContextCohomology",
-  "Probability.WalkHolonomy",
-  "Reasoning.ReportClosure",
   "WitnessedDifference.TseitinParity",
   "WitnessedDifference.CancellationCertificate",
   "WitnessedDifference.SimulationCycleCollapse",
@@ -834,7 +864,6 @@ roots = [
   "WitnessedDifference.WitnessedIdentityGroupoid",
 ]
 
-# The OmegaCodex declarations are owned by their numbered Aleph modules.
 [[lean_lib]]
 name = "AlephOmegaCodex"
 srcDir = "."
@@ -866,8 +895,48 @@ roots = ["OmegaEngine.Moscow.Woland"]
 
 [[lean_lib]]
 name = "AlephSrcMath"
+roots = []
+needs = ["AlephSrcMathMath", "AlephSrcMathWitnessedDifference"]
+defaultFacets = ["extraDep"]
+
+[[lean_lib]]
+name = "AlephSrcMathMath"
 srcDir = "Math"
-roots = ["WitnessedDifference.CertifiedPreservers", "WitnessedDifference.Obstruction", "WitnessedDifference.CycleL1Minimum", "WitnessedDifference.BalancePreservingEdits", "WitnessedDifference.ClassicalZeroClassRetract", "WitnessedDifference.FunctionalClassification", "WitnessedDifference.ProbeAcquisition", "WitnessedDifference.ProductOfExperts", "WitnessedDifference.AdditiveReachContainment", "Algebra.RawFractionArithmetic", "AlgebraicTopology.FiniteCochain", "LinearAlgebra.WeylCommutant", "Geometry.CayleyMengerSchlafli", "Reasoning.EncounterClocks", "Reasoning.EncounterTestimony", "WitnessedDifference.AreaSpectrumLadder", "WitnessedDifference.CoherentPresentation2Groupoid", "WitnessedDifference.ComponentHolonomy", "WitnessedDifference.FamilyRelations", "WitnessedDifference.IdentificationObstruction", "WitnessedDifference.LggrIKernelComposition", "WitnessedDifference.NaturalSectionHolonomy", "WitnessedDifference.NonabelianCurvatureShadow", "WitnessedDifference.RelatedFamily2Groupoid", "WitnessedDifference.CurvatureRefinement", "WitnessedDifference.FiniteGravityObstructions", "WitnessedDifference.GraphTallyCohomology"]
+roots = [
+  "Algebra.RawFractionArithmetic",
+  "AlgebraicTopology.FiniteCochain",
+  "LinearAlgebra.WeylCommutant",
+  "Geometry.CayleyMengerSchlafli",
+  "Reasoning.EncounterClocks",
+  "Reasoning.EncounterTestimony",
+]
+
+[[lean_lib]]
+name = "AlephSrcMathWitnessedDifference"
+srcDir = "Aleph"
+roots = [
+  "WitnessedDifference.CertifiedPreservers",
+  "WitnessedDifference.Obstruction",
+  "WitnessedDifference.CycleL1Minimum",
+  "WitnessedDifference.BalancePreservingEdits",
+  "WitnessedDifference.ClassicalZeroClassRetract",
+  "WitnessedDifference.FunctionalClassification",
+  "WitnessedDifference.ProbeAcquisition",
+  "WitnessedDifference.ProductOfExperts",
+  "WitnessedDifference.AdditiveReachContainment",
+  "WitnessedDifference.AreaSpectrumLadder",
+  "WitnessedDifference.CoherentPresentation2Groupoid",
+  "WitnessedDifference.ComponentHolonomy",
+  "WitnessedDifference.FamilyRelations",
+  "WitnessedDifference.IdentificationObstruction",
+  "WitnessedDifference.LggrIKernelComposition",
+  "WitnessedDifference.NaturalSectionHolonomy",
+  "WitnessedDifference.NonabelianCurvatureShadow",
+  "WitnessedDifference.RelatedFamily2Groupoid",
+  "WitnessedDifference.CurvatureRefinement",
+  "WitnessedDifference.FiniteGravityObstructions",
+  "WitnessedDifference.GraphTallyCohomology",
+]
 
 [[lean_lib]]
 name = "Aleph"
@@ -900,7 +969,7 @@ roots = ["InformationTheory.RelativeCompression"]
 [[lean_lib]]
 name = "ReportFiberDescent"
 srcDir = "Math/InformationTheory"
-roots = ["PricedObservation", "ReportFiberDescent"]
+roots = ["ReportFiberDescent"]
 
 # Verified finite integer models sharing the three-edge Aleph interpretation.
 [[lean_lib]]
@@ -1073,7 +1142,7 @@ roots = [
 # EPIC000 A1: WDP and Aleph executable-reasoning sources for AlephIR.WdpReasoning.
 [[lean_lib]]
 name = "WdpExecutableReasoning"
-srcDir = "Math"
+srcDir = "Aleph"
 roots = ["WitnessedDifference.WitnessedReasoning", "WitnessedDifference.ExecutableReasoning"]
 
 [[lean_lib]]
@@ -1131,3 +1200,40 @@ roots = [
 name = "aleph-lean-check"
 srcDir = "."
 root = "Aleph.Core.AlephCheckMain"
+
+
+# Source roots for the relocated checkpoint and spine replay modules.
+[[lean_lib]]
+name = "CosmosCheckpointQuantum"
+srcDir = "Sciences/Physics/Quantum"
+roots = ["RationalQubitCarrier", "WeightedFlipChannel"]
+
+[[lean_lib]]
+name = "CosmosCheckpointAlgebra"
+srcDir = "Math"
+roots = ["LinearAlgebra.SquareGramRepair"]
+
+[[lean_lib]]
+name = "SpineWitnessedDifferenceReplays"
+srcDir = "Aleph"
+roots = ["WitnessedDifference.DaggerObserverPairing", "WitnessedDifference.FiniteStateEffectReadout"]
+
+[[lean_lib]]
+name = "SpineLinearReplays"
+srcDir = "Math/LinearAlgebra"
+roots = ["MatrixAdapter", "TriangleFactor"]
+
+[[lean_lib]]
+name = "SpineAlgebraReplays"
+srcDir = "Math/Algebra"
+roots = ["RawFractionArithmetic", "WeightSplitting"]
+
+[[lean_lib]]
+name = "SpineMatrixPhaseSource"
+srcDir = "Math"
+roots = ["PhaseKernels.QiMatrixCayley"]
+
+[[lean_lib]]
+name = "SpineNumberReplays"
+srcDir = "Math/NumberTheory"
+roots = ["ThreeIsNotARationalNorm"]

@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 import Aleph.«0.2.4.9.0.InstitutionRecovery»
 import Aleph.«1.1.0.0.198.FiniteDistinction»
 

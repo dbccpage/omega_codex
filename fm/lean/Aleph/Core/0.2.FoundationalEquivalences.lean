@@ -1,8 +1,8 @@
 import Aleph.Core.«1.0.Core»
 import Aleph.Core.«1.1.Aleph»
-import Aleph.«0.0.0.0.3.Obstruction»
-import Aleph.«0.0.0.0.4.Refinement»
-import Aleph.«0.0.0.0.5.AuthIncompleteness»
+import Aleph.«0.0.0.0.4.FiberObstruction»
+import Aleph.«0.0.0.0.5.Refinement»
+import Aleph.«0.4.4.0.2.AuthIncompleteness»
 import Aleph.«0.0.2.1.1.ZeroEquivalence»
 import AlephIR.KernelCongruence
 
@@ -17,7 +17,7 @@ Terms (host, priced): imports `AlephCore.«1.0.Core»`, `AlephCore.«1.1.Aleph»
 zero `admit`, zero custom axioms, zero Mathlib.
 
 This module proves definitional-equivalence bridges across `One` (`AlephCore.Kernel`),
-`Aleph`, `AuthorizationIncompleteness`, `ZeroEquivalence`, `AlephIR.KernelCongruence`,
+`Aleph`, `Aleph.AuthorizationIncompleteness`, `ZeroEquivalence`, `AlephIR.KernelCongruence`,
 and the report-decoder fiber law, together with finite separation controls showing
 where apparent duplicates diverge without extra terms. It does NOT deduplicate the
 underlying definitions: `AlephCore.Kernel.O` (`1.0.Core`) and `Aleph.Obstruction.O`
@@ -62,13 +62,13 @@ theorem one_joint_eq_aleph_joint {X : Type u} {R : Type v} {Q : Type w}
   rfl
 
 /-- On Boolean validity demands, `AlephCore.Kernel.FiberConstant` is definitionally
-identical to `AuthorizationIncompleteness.Adequate`.
+identical to `Aleph.AuthorizationIncompleteness.Adequate`.
 Supports: integrating the authorization-incompleteness fiber law into the core kernel.
 Does not support: extending this equivalence to claims about real LLMs or general policy engines. -/
 theorem fiberConstant_iff_authAdequate {Proposal Report : Type}
     (report : Proposal → Report) (valid : Proposal → Bool) :
     AlephCore.Kernel.FiberConstant report valid ↔
-      AuthorizationIncompleteness.Adequate report valid :=
+      Aleph.AuthorizationIncompleteness.Adequate report valid :=
   Iff.rfl
 
 /-- `AuthorizationIncompleteness.FactorsThrough` witnesses `AlephCore.Kernel.Factors`.
@@ -77,29 +77,29 @@ Does not support: claiming `Adequate` entails `Factors` without inhabited codoma
 theorem auth_factorsThrough_implies_one_factors {Proposal Report : Type}
     (report : Proposal → Report) (valid : Proposal → Bool)
     (authorize : Report → Bool)
-    (h : AuthorizationIncompleteness.FactorsThrough report valid authorize) :
+    (h : Aleph.AuthorizationIncompleteness.FactorsThrough report valid authorize) :
     AlephCore.Kernel.Factors report valid :=
   ⟨authorize, h⟩
 
 /-! ## Category B — Provably Equivalent Structures -/
 
-/-- Forward map from `AlephCore.Dual.Observer` to `OmegaCodex.ZeroEquivalence.Kernel`. -/
+/-- Forward map from `AlephCore.Dual.Observer` to `Aleph.ZeroEquivalence.Kernel`. -/
 def observerToZeroKernel {X : Type u} {A : Type v}
-    (obs : AlephCore.Dual.Observer X A) : OmegaCodex.ZeroEquivalence.Kernel X A where
-  δ := obs.delta
+    (obs : AlephCore.Dual.Observer X A) : Aleph.ZeroEquivalence.Kernel X A where
+  delta := obs.delta
   Zero := obs.zero
   zero_refl := obs.refl
-  zero_symm := obs.symm
-  zero_trans := obs.trans
+  zero_symm := fun {x y} => obs.symm x y
+  zero_trans := fun {x y z} => obs.trans x y z
 
-/-- Inverse map from `OmegaCodex.ZeroEquivalence.Kernel` to `AlephCore.Dual.Observer`. -/
+/-- Inverse map from `Aleph.ZeroEquivalence.Kernel` to `AlephCore.Dual.Observer`. -/
 def zeroKernelToObserver {X : Type u} {A : Type v}
-    (K : OmegaCodex.ZeroEquivalence.Kernel X A) : AlephCore.Dual.Observer X A where
-  delta := K.δ
+    (K : Aleph.ZeroEquivalence.Kernel X A) : AlephCore.Dual.Observer X A where
+  delta := K.delta
   zero := K.Zero
   refl := K.zero_refl
-  symm := K.zero_symm
-  trans := K.zero_trans
+  symm := @K.zero_symm
+  trans := @K.zero_trans
 
 theorem observer_zeroKernel_left_inv {X : Type u} {A : Type v}
     (obs : AlephCore.Dual.Observer X A) :
@@ -108,17 +108,17 @@ theorem observer_zeroKernel_left_inv {X : Type u} {A : Type v}
   rfl
 
 theorem observer_zeroKernel_right_inv {X : Type u} {A : Type v}
-    (K : OmegaCodex.ZeroEquivalence.Kernel X A) :
+    (K : Aleph.ZeroEquivalence.Kernel X A) :
     observerToZeroKernel (zeroKernelToObserver K) = K := by
   cases K
   rfl
 
 /-- The zero-equivalence relation is preserved definitionally across the bijection.
-Supports: unifying `AlephCore.Dual.Observer` and `OmegaCodex.ZeroEquivalence.Kernel` as one concept.
+Supports: unifying `AlephCore.Dual.Observer` and `Aleph.ZeroEquivalence.Kernel` as one concept.
 Does not support: claiming any metric or topological property follows from `ZeroRel`. -/
 theorem observer_zeroRel_iff_kernel_zeroRel {X : Type u} {A : Type v}
     (obs : AlephCore.Dual.Observer X A) (x y : X) :
-    obs.ZeroRel x y ↔ OmegaCodex.ZeroEquivalence.ZeroRel (observerToZeroKernel obs) x y :=
+    obs.ZeroRel x y ↔ Aleph.ZeroEquivalence.ZeroRel (observerToZeroKernel obs) x y :=
   Iff.rfl
 
 /-- `ReportDecoder.decoder_preserves_fibers` (from `experiments/006/lean4/ReportDecoderFiberLaw.lean`)

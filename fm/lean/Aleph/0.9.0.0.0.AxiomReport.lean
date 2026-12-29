@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.4.Refinement»
+import Aleph.«0.0.0.0.5.Refinement»
 import Aleph.«0.3.0.0.0.SeparatingLessons»
 import Aleph.«0.3.0.1.0.ActivePairLedger»
 import Aleph.«0.3.0.2.0.WitnessExtraction»
@@ -29,8 +29,8 @@ Terms: each `#print axioms` line holds on the named theorem.
 DAG section: `aleph:sec_20`.
 
 The lines are a headline selection. They are not a line-range census.
-Core headlines are declarations in `0.0.0.0.0.Mark` through
-`0.0.0.0.4.Refinement`.
+Core headlines are declarations in `0.0.0.0.1.Mark` through
+`0.0.0.0.5.Refinement`.
 -/
 
 #print axioms Aleph.Mark.presentation_not_empty_carrier

@@ -1,5 +1,5 @@
 import Aleph.«0.3.3.0.0.Passage»
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Declared column reports in the passage

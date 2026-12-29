@@ -1,3 +1,6 @@
+import Aleph.«0.0.2.1.3.NineReadings»
+import Aleph.«0.0.1.2.0.Apartness»
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 import Aleph.«0.0.2.3.0.PrimDiff»
 
 /-!
@@ -33,6 +36,8 @@ logic, finite case analysis, and the decidability apparatus of the
 metalanguage (`Decidable`, `decide`). The four explicitly classical
 implications use Lean’s classical decision instance.
 -/
+
+set_option autoImplicit false
 
 namespace PrimitiveCore
 
@@ -83,14 +88,6 @@ theorem Classifier.located {X : Type} {r : X → X → Prop} (c : Classifier r) 
 theorem located_of_decidable {X : Type} (r : X → X → Prop)
     [inst : ∀ x y, Decidable (r x y)] : Located r :=
   (classifierOfDecidable r).located
-
-/-- Classical decisions give existence in Prop for every relation.
-The cost is classical decidability of each `r x y`, not a choice of
-witnesses: a uniform choice-free A-to-Bl implication would give excluded
-middle (`em_of_uniform_a_bl`). -/
-theorem located_classical {X : Type} (r : X → X → Prop) : Located r := by
-  classical
-  exact located_of_decidable r
 
 /-! ## The nine candidate predicates -/
 
@@ -558,29 +555,68 @@ two-element (or smaller) countermodel cannot exist. -/
 theorem nimp_a_bc : ∃ S : Setting, A S ∧ ¬ Bc S :=
   ⟨tri, tri_a, tri_not_bc⟩
 
-/-- Any uniform proof of the A-to-Bl implication decides every proposition
-at proposition level. The reverse Boolean edge encodes `p`. -/
+private def reverseEdge (p : Prop) : Bool → Bool → Prop
+  | false, true => True
+  | true, false => p
+  | _, _ => False
+
+private def reverseSetting (p : Prop) : Setting :=
+  ⟨Bool, reverseEdge p, false, true, fun _ _ => True, fun _ _ => True, fun _ => False⟩
+
+private theorem reverseSetting_a (p : Prop) : A (reverseSetting p) :=
+  ⟨trivial, fun x => by cases x <;> exact id⟩
+
+private theorem bit_spec_em {p : Prop} (b : Bool) (spec : p ↔ b = true) : p ∨ ¬ p := by
+  cases b
+  · exact Or.inr (fun hp => Bool.noConfusion (spec.mp hp))
+  · exact Or.inl (spec.mpr rfl)
+
+private theorem reverse_located_em (p : Prop) (h : Bl (reverseSetting p)) : p ∨ ¬ p := by
+  obtain ⟨f, hf⟩ := h.2
+  exact bit_spec_em (f true false) (hf true false)
+
+/-- The unrestricted A-to-Bl schema gives excluded middle. -/
 theorem em_of_uniform_a_bl (all : ∀ S : Setting, A S → Bl S) (p : Prop) :
+    p ∨ ¬ p :=
+  reverse_located_em p (all _ (reverseSetting_a p))
+
+/-- Every irreflexive relation on the two-point carrier is cotransitive. -/
+theorem em_of_uniform_bc_bl (all : ∀ S : Setting, Bc S → Bl S) (p : Prop) :
+    p ∨ ¬ p :=
+  reverse_located_em p (all _
+    ⟨reverseSetting_a p, cotrans_auto_on_two (reverseEdge p) (reverseSetting_a p).2⟩)
+
+/-- Protection and retention on the designated edge leave the reverse edge free. -/
+theorem em_of_uniform_f_bl (all : ∀ S : Setting, F S → Bl S) (p : Prop) :
+    p ∨ ¬ p :=
+  reverse_located_em p (all _ ⟨reverseSetting_a p, trivial, trivial⟩)
+
+private def symmetricEdge (p : Prop) : Bool ⊕ Bool → Bool ⊕ Bool → Prop
+  | .inl a, .inl b => a ≠ b
+  | .inr a, .inr b => a ≠ b ∧ p
+  | _, _ => False
+
+/-- The unconditional edge witnesses Bs. A second symmetric edge encodes
+the proposition independently. -/
+theorem em_of_uniform_bs_bl (all : ∀ S : Setting, Bs S → Bl S) (p : Prop) :
     p ∨ ¬ p := by
-  let r : Bool → Bool → Prop
-    | false, true => True
-    | true, false => p
-    | _, _ => False
-  let S : Setting := ⟨Bool, r, false, true, fun _ _ => False,
-    fun _ _ => False, fun _ => False⟩
-  have a : A S := ⟨True.intro, by intro x; cases x <;> exact id⟩
-  obtain ⟨f, hf⟩ := (all S a).2
-  have spec : p ↔ f true false = true := hf true false
-  cases h : f true false with
-  | false => exact Or.inr (fun hp => Bool.noConfusion (h.symm.trans (spec.mp hp)))
-  | true => exact Or.inl (spec.mpr h)
-
-theorem imp_a_bl_classical (S : Setting) (h : A S) : Bl S :=
-  ⟨h, located_classical S.r⟩
-
-/-- Legacy status name retained for clients of the original matrix. -/
-def open_cell_a_bl : String :=
-  "imp_a_bl_classical proves the implication with classical choice; the choice-free implication requires a separate proof"
+  let S : Setting := ⟨Bool ⊕ Bool, symmetricEdge p, .inl false, .inl true,
+    fun _ _ => False, fun _ _ => False, fun _ => False⟩
+  have irrefl : PrimDiff.Irrefl S.r := by
+    rintro (x | x) h
+    · exact h rfl
+    · exact h.1 rfl
+  have symmetric : ∀ x y, S.r x y → S.r y x := by
+    rintro (x | x) (y | y) h
+    · exact Ne.symm h
+    · exact h.elim
+    · exact h.elim
+    · exact ⟨Ne.symm h.1, h.2⟩
+  obtain ⟨f, hf⟩ := (all S ⟨⟨Bool.false_ne_true, irrefl⟩, symmetric⟩).2
+  have spec : (false ≠ true ∧ p) ↔ f (.inr false) (.inr true) = true :=
+    hf (.inr false) (.inr true)
+  exact bit_spec_em _ ⟨fun hp => spec.mp ⟨Bool.false_ne_true, hp⟩,
+    fun yes => (spec.mpr yes).2⟩
 
 theorem nimp_a_c : ∃ S : Setting, A S ∧ ¬ C S :=
   ⟨d2Bare, d2Bare_a, d2Bare_not_c⟩
@@ -611,13 +647,6 @@ symmetric and irreflexive but not cotransitive at the third point. -/
 theorem nimp_bs_bc : ∃ S : Setting, Bs S ∧ ¬ Bc S :=
   ⟨triSym, triSym_bs, triSym_not_bc⟩
 
-theorem imp_bs_bl_classical (S : Setting) (h : Bs S) : Bl S :=
-  ⟨h.1, located_classical S.r⟩
-
-/-- Legacy status name retained for clients of the original matrix. -/
-def open_cell_bs_bl : String :=
-  "imp_bs_bl_classical proves the implication with classical choice; the choice-free implication requires a separate proof"
-
 theorem nimp_bs_c : ∃ S : Setting, Bs S ∧ ¬ C S :=
   ⟨s2Bare, s2Bare_bs, s2Bare_not_c⟩
 
@@ -640,13 +669,6 @@ theorem imp_bc_a : ∀ S : Setting, Bc S → A S := fun _ h => h.1
 (`cotrans_auto_on_two`) but not symmetric. -/
 theorem nimp_bc_bs : ∃ S : Setting, Bc S ∧ ¬ Bs S :=
   ⟨d2Bare, d2Bare_bc, d2Bare_not_bs⟩
-
-theorem imp_bc_bl_classical (S : Setting) (h : Bc S) : Bl S :=
-  ⟨h.1, located_classical S.r⟩
-
-/-- Legacy status name retained for clients of the original matrix. -/
-def open_cell_bc_bl : String :=
-  "imp_bc_bl_classical proves the implication with classical choice; the choice-free implication requires a separate proof"
 
 theorem nimp_bc_c : ∃ S : Setting, Bc S ∧ ¬ C S :=
   ⟨d2Bare, d2Bare_bc, d2Bare_not_c⟩
@@ -809,13 +831,6 @@ carrier size three (see `cotrans_auto_on_two`). -/
 theorem nimp_f_bc : ∃ S : Setting, F S ∧ ¬ Bc S :=
   ⟨triProtected, triProtected_f, triProtected_not_bc⟩
 
-theorem imp_f_bl_classical (S : Setting) (h : F S) : Bl S :=
-  ⟨h.1, located_classical S.r⟩
-
-/-- Legacy status name retained for clients of the original matrix. -/
-def open_cell_f_bl : String :=
-  "imp_f_bl_classical proves the implication with classical choice; the choice-free implication requires a separate proof"
-
 theorem imp_f_c : ∀ S : Setting, F S → C S := fun _ h =>
   ⟨h.1.1, h.2.2⟩
 
@@ -880,100 +895,360 @@ theorem bool_class (r : Bool → Bool → Prop)
 
 /-! ## Machine-checkable matrix export -/
 
-/-- The 72 ordered cells with status tags, literal, for mechanical
-cross-checking against the theorem names in this file:
-"IMPLIES" ↔ `imp_<src>_<tgt>`, "COUNTERMODEL" ↔ `nimp_<src>_<tgt>`,
-"OPEN_LOCATED" marks the four choice-free obligations. The classical
-view resolves each by `imp_<src>_bl_classical`.
-Boundary: this list is metadata. No declaration in this file checks that
-a cell corresponds to the named theorem or countermodel; the tally
-theorems below check only the list's own length and status counts. -/
-def matrixCells : List (String × String × String) := [
-  ("W", "A", "COUNTERMODEL"),
-  ("W", "Bs", "COUNTERMODEL"),
-  ("W", "Bc", "COUNTERMODEL"),
-  ("W", "Bl", "COUNTERMODEL"),
-  ("W", "C", "COUNTERMODEL"),
-  ("W", "D", "COUNTERMODEL"),
-  ("W", "E", "COUNTERMODEL"),
-  ("W", "F", "COUNTERMODEL"),
-  ("A", "W", "IMPLIES"),
-  ("A", "Bs", "COUNTERMODEL"),
-  ("A", "Bc", "COUNTERMODEL"),
-  ("A", "Bl", "OPEN_LOCATED"),
-  ("A", "C", "COUNTERMODEL"),
-  ("A", "D", "IMPLIES"),
-  ("A", "E", "COUNTERMODEL"),
-  ("A", "F", "COUNTERMODEL"),
-  ("Bs", "W", "IMPLIES"),
-  ("Bs", "A", "IMPLIES"),
-  ("Bs", "Bc", "COUNTERMODEL"),
-  ("Bs", "Bl", "OPEN_LOCATED"),
-  ("Bs", "C", "COUNTERMODEL"),
-  ("Bs", "D", "IMPLIES"),
-  ("Bs", "E", "COUNTERMODEL"),
-  ("Bs", "F", "COUNTERMODEL"),
-  ("Bc", "W", "IMPLIES"),
-  ("Bc", "A", "IMPLIES"),
-  ("Bc", "Bs", "COUNTERMODEL"),
-  ("Bc", "Bl", "OPEN_LOCATED"),
-  ("Bc", "C", "COUNTERMODEL"),
-  ("Bc", "D", "IMPLIES"),
-  ("Bc", "E", "COUNTERMODEL"),
-  ("Bc", "F", "COUNTERMODEL"),
-  ("Bl", "W", "IMPLIES"),
-  ("Bl", "A", "IMPLIES"),
-  ("Bl", "Bs", "COUNTERMODEL"),
-  ("Bl", "Bc", "COUNTERMODEL"),
-  ("Bl", "C", "COUNTERMODEL"),
-  ("Bl", "D", "IMPLIES"),
-  ("Bl", "E", "COUNTERMODEL"),
-  ("Bl", "F", "COUNTERMODEL"),
-  ("C", "W", "IMPLIES"),
-  ("C", "A", "COUNTERMODEL"),
-  ("C", "Bs", "COUNTERMODEL"),
-  ("C", "Bc", "COUNTERMODEL"),
-  ("C", "Bl", "COUNTERMODEL"),
-  ("C", "D", "COUNTERMODEL"),
-  ("C", "E", "COUNTERMODEL"),
-  ("C", "F", "COUNTERMODEL"),
-  ("D", "W", "COUNTERMODEL"),
-  ("D", "A", "COUNTERMODEL"),
-  ("D", "Bs", "COUNTERMODEL"),
-  ("D", "Bc", "COUNTERMODEL"),
-  ("D", "Bl", "COUNTERMODEL"),
-  ("D", "C", "COUNTERMODEL"),
-  ("D", "E", "COUNTERMODEL"),
-  ("D", "F", "COUNTERMODEL"),
-  ("E", "W", "COUNTERMODEL"),
-  ("E", "A", "COUNTERMODEL"),
-  ("E", "Bs", "COUNTERMODEL"),
-  ("E", "Bc", "COUNTERMODEL"),
-  ("E", "Bl", "COUNTERMODEL"),
-  ("E", "C", "COUNTERMODEL"),
-  ("E", "D", "IMPLIES"),
-  ("E", "F", "COUNTERMODEL"),
-  ("F", "W", "IMPLIES"),
-  ("F", "A", "IMPLIES"),
-  ("F", "Bs", "COUNTERMODEL"),
-  ("F", "Bc", "COUNTERMODEL"),
-  ("F", "Bl", "OPEN_LOCATED"),
-  ("F", "C", "IMPLIES"),
-  ("F", "D", "IMPLIES"),
-  ("F", "E", "COUNTERMODEL")
-]
+open WitnessedDifference.NineReadings (Reading Cell kind)
 
-/-- Same cells and countermodels, with the four classical proof obligations resolved. -/
-def classicalMatrixCells : List (String × String × String) :=
-  matrixCells.map fun (src, tgt, kind) =>
-    (src, tgt, if kind == "OPEN_LOCATED" then "IMPLIES_CLASSICAL" else kind)
+/-- Interpret each matrix label on the common setting. -/
+def matrixHolds : Reading → Setting → Prop
+  | .w => W
+  | .a => A
+  | .bs => Bs
+  | .bc => Bc
+  | .bl => Bl
+  | .c => C
+  | .d => D
+  | .e => E
+  | .f => F
 
-theorem classical_matrix_tally :
-    (classicalMatrixCells.filter (fun cell => cell.2.2 == "IMPLIES")).length = 17 ∧
-    (classicalMatrixCells.filter (fun cell => cell.2.2 == "IMPLIES_CLASSICAL")).length = 4 ∧
-    (classicalMatrixCells.filter (fun cell => cell.2.2 == "COUNTERMODEL")).length = 51 := by
-  decide
+def MatrixImp (p q : Reading) : Prop :=
+  ∀ S, matrixHolds p S → matrixHolds q S
 
-theorem matrixCells_length : matrixCells.length = 72 := rfl
+def MatrixEvidence (p q : Reading) : Cell → Prop
+  | .same | .imp => MatrixImp p q
+  | .counter => ∃ S, matrixHolds p S ∧ ¬ matrixHolds q S
+  | .open_ => MatrixImp p q → ∀ P : Prop, P ∨ ¬ P
+
+/-- Each ordered cell carries its theorem, countermodel, or lower bound on
+the logical terms needed for a uniform implication. -/
+theorem matrix_sound : ∀ p q, MatrixEvidence p q (kind p q)
+  | .w, .w => fun _ h => h
+  | .w, .a => nimp_w_a
+  | .w, .bs => nimp_w_bs
+  | .w, .bc => nimp_w_bc
+  | .w, .bl => nimp_w_bl
+  | .w, .c => nimp_w_c
+  | .w, .d => nimp_w_d
+  | .w, .e => nimp_w_e
+  | .w, .f => nimp_w_f
+  | .a, .a => fun _ h => h
+  | .a, .w => imp_a_w
+  | .a, .bs => nimp_a_bs
+  | .a, .bc => nimp_a_bc
+  | .a, .bl => em_of_uniform_a_bl
+  | .a, .c => nimp_a_c
+  | .a, .d => imp_a_d
+  | .a, .e => nimp_a_e
+  | .a, .f => nimp_a_f
+  | .bs, .bs => fun _ h => h
+  | .bs, .w => imp_bs_w
+  | .bs, .a => imp_bs_a
+  | .bs, .bc => nimp_bs_bc
+  | .bs, .bl => em_of_uniform_bs_bl
+  | .bs, .c => nimp_bs_c
+  | .bs, .d => imp_bs_d
+  | .bs, .e => nimp_bs_e
+  | .bs, .f => nimp_bs_f
+  | .bc, .bc => fun _ h => h
+  | .bc, .w => imp_bc_w
+  | .bc, .a => imp_bc_a
+  | .bc, .bs => nimp_bc_bs
+  | .bc, .bl => em_of_uniform_bc_bl
+  | .bc, .c => nimp_bc_c
+  | .bc, .d => imp_bc_d
+  | .bc, .e => nimp_bc_e
+  | .bc, .f => nimp_bc_f
+  | .bl, .bl => fun _ h => h
+  | .bl, .w => imp_bl_w
+  | .bl, .a => imp_bl_a
+  | .bl, .bs => nimp_bl_bs
+  | .bl, .bc => nimp_bl_bc
+  | .bl, .c => nimp_bl_c
+  | .bl, .d => imp_bl_d
+  | .bl, .e => nimp_bl_e
+  | .bl, .f => nimp_bl_f
+  | .c, .c => fun _ h => h
+  | .c, .w => imp_c_w
+  | .c, .a => nimp_c_a
+  | .c, .bs => nimp_c_bs
+  | .c, .bc => nimp_c_bc
+  | .c, .bl => nimp_c_bl
+  | .c, .d => nimp_c_d
+  | .c, .e => nimp_c_e
+  | .c, .f => nimp_c_f
+  | .d, .d => fun _ h => h
+  | .d, .w => nimp_d_w
+  | .d, .a => nimp_d_a
+  | .d, .bs => nimp_d_bs
+  | .d, .bc => nimp_d_bc
+  | .d, .bl => nimp_d_bl
+  | .d, .c => nimp_d_c
+  | .d, .e => nimp_d_e
+  | .d, .f => nimp_d_f
+  | .e, .e => fun _ h => h
+  | .e, .w => nimp_e_w
+  | .e, .a => nimp_e_a
+  | .e, .bs => nimp_e_bs
+  | .e, .bc => nimp_e_bc
+  | .e, .bl => nimp_e_bl
+  | .e, .c => nimp_e_c
+  | .e, .d => imp_e_d
+  | .e, .f => nimp_e_f
+  | .f, .f => fun _ h => h
+  | .f, .w => imp_f_w
+  | .f, .a => imp_f_a
+  | .f, .bs => nimp_f_bs
+  | .f, .bc => nimp_f_bc
+  | .f, .bl => em_of_uniform_f_bl
+  | .f, .c => imp_f_c
+  | .f, .d => imp_f_d
+  | .f, .e => nimp_f_e
+
+def matrixCells : List (Reading × Reading × Cell) :=
+  Reading.all.flatMap fun p =>
+    (Reading.all.filter fun q => decide (p ≠ q)).map fun q => (p, q, kind p q)
+
+theorem matrixCells_length : matrixCells.length = 72 := by decide
 
 end PrimitiveCore
+
+/-! ## Public theorem axiom census -/
+
+#print axioms PrimitiveCore.Classifier.located
+#print axioms PrimitiveCore.D_iff_ne
+#print axioms PrimitiveCore.boolEmptyMerged_d
+#print axioms PrimitiveCore.boolEmptyMerged_not_e
+#print axioms PrimitiveCore.boolEmpty_d
+#print axioms PrimitiveCore.boolEmpty_e
+#print axioms PrimitiveCore.boolEmpty_not_a
+#print axioms PrimitiveCore.boolEmpty_not_c
+#print axioms PrimitiveCore.boolEmpty_not_w
+#print axioms PrimitiveCore.bool_class
+#print axioms PrimitiveCore.cotrans_auto_on_two
+#print axioms PrimitiveCore.d2Bare_a
+#print axioms PrimitiveCore.d2Bare_bc
+#print axioms PrimitiveCore.d2Bare_bl
+#print axioms PrimitiveCore.d2Bare_not_bs
+#print axioms PrimitiveCore.d2Bare_not_c
+#print axioms PrimitiveCore.d2Bare_not_f
+#print axioms PrimitiveCore.d2Merged_a
+#print axioms PrimitiveCore.d2Merged_bc
+#print axioms PrimitiveCore.d2Merged_bl
+#print axioms PrimitiveCore.d2Merged_not_e
+#print axioms PrimitiveCore.d2ProtectedMerged_f
+#print axioms PrimitiveCore.d2ProtectedMerged_not_e
+#print axioms PrimitiveCore.d2Protected_f
+#print axioms PrimitiveCore.d2Protected_not_bs
+#print axioms PrimitiveCore.d2_not_symm
+#print axioms PrimitiveCore.e_empty_iff_d
+#print axioms PrimitiveCore.em_of_uniform_a_bl
+#print axioms PrimitiveCore.f_ops_irrelevant
+#print axioms PrimitiveCore.imp_a_d
+#print axioms PrimitiveCore.imp_a_w
+#print axioms PrimitiveCore.imp_bc_a
+#print axioms PrimitiveCore.imp_bc_d
+#print axioms PrimitiveCore.imp_bc_w
+#print axioms PrimitiveCore.imp_bl_a
+#print axioms PrimitiveCore.imp_bl_d
+#print axioms PrimitiveCore.imp_bl_w
+#print axioms PrimitiveCore.imp_bs_a
+#print axioms PrimitiveCore.imp_bs_d
+#print axioms PrimitiveCore.imp_bs_w
+#print axioms PrimitiveCore.imp_c_w
+#print axioms PrimitiveCore.imp_e_d
+#print axioms PrimitiveCore.imp_f_a
+#print axioms PrimitiveCore.imp_f_c
+#print axioms PrimitiveCore.imp_f_d
+#print axioms PrimitiveCore.imp_f_w
+#print axioms PrimitiveCore.located_of_decidable
+#print axioms PrimitiveCore.matrixCells_length
+#print axioms PrimitiveCore.nimp_a_bc
+#print axioms PrimitiveCore.nimp_a_bs
+#print axioms PrimitiveCore.nimp_a_c
+#print axioms PrimitiveCore.nimp_a_e
+#print axioms PrimitiveCore.nimp_a_f
+#print axioms PrimitiveCore.nimp_bc_bs
+#print axioms PrimitiveCore.nimp_bc_c
+#print axioms PrimitiveCore.nimp_bc_e
+#print axioms PrimitiveCore.nimp_bc_f
+#print axioms PrimitiveCore.nimp_bl_bc
+#print axioms PrimitiveCore.nimp_bl_bs
+#print axioms PrimitiveCore.nimp_bl_c
+#print axioms PrimitiveCore.nimp_bl_e
+#print axioms PrimitiveCore.nimp_bl_f
+#print axioms PrimitiveCore.nimp_bs_bc
+#print axioms PrimitiveCore.nimp_bs_c
+#print axioms PrimitiveCore.nimp_bs_e
+#print axioms PrimitiveCore.nimp_bs_f
+#print axioms PrimitiveCore.nimp_c_a
+#print axioms PrimitiveCore.nimp_c_bc
+#print axioms PrimitiveCore.nimp_c_bl
+#print axioms PrimitiveCore.nimp_c_bs
+#print axioms PrimitiveCore.nimp_c_d
+#print axioms PrimitiveCore.nimp_c_e
+#print axioms PrimitiveCore.nimp_c_f
+#print axioms PrimitiveCore.nimp_d_a
+#print axioms PrimitiveCore.nimp_d_bc
+#print axioms PrimitiveCore.nimp_d_bl
+#print axioms PrimitiveCore.nimp_d_bs
+#print axioms PrimitiveCore.nimp_d_c
+#print axioms PrimitiveCore.nimp_d_e
+#print axioms PrimitiveCore.nimp_d_f
+#print axioms PrimitiveCore.nimp_d_w
+#print axioms PrimitiveCore.nimp_e_a
+#print axioms PrimitiveCore.nimp_e_bc
+#print axioms PrimitiveCore.nimp_e_bl
+#print axioms PrimitiveCore.nimp_e_bs
+#print axioms PrimitiveCore.nimp_e_c
+#print axioms PrimitiveCore.nimp_e_f
+#print axioms PrimitiveCore.nimp_e_w
+#print axioms PrimitiveCore.nimp_f_bc
+#print axioms PrimitiveCore.nimp_f_bs
+#print axioms PrimitiveCore.nimp_f_e
+#print axioms PrimitiveCore.nimp_w_a
+#print axioms PrimitiveCore.nimp_w_bc
+#print axioms PrimitiveCore.nimp_w_bl
+#print axioms PrimitiveCore.nimp_w_bs
+#print axioms PrimitiveCore.nimp_w_c
+#print axioms PrimitiveCore.nimp_w_d
+#print axioms PrimitiveCore.nimp_w_e
+#print axioms PrimitiveCore.nimp_w_f
+#print axioms PrimitiveCore.not_bc_of_not_a
+#print axioms PrimitiveCore.not_bl_of_not_a
+#print axioms PrimitiveCore.not_bs_of_not_a
+#print axioms PrimitiveCore.not_f_of_not_a
+#print axioms PrimitiveCore.prot_not_from_witness
+#print axioms PrimitiveCore.ret_not_from_witness
+#print axioms PrimitiveCore.s2Bare_bs
+#print axioms PrimitiveCore.s2Bare_not_c
+#print axioms PrimitiveCore.s2Bare_not_f
+#print axioms PrimitiveCore.s2Merged_bs
+#print axioms PrimitiveCore.s2Merged_not_e
+#print axioms PrimitiveCore.triProtected_f
+#print axioms PrimitiveCore.triProtected_not_bc
+#print axioms PrimitiveCore.triR_edge
+#print axioms PrimitiveCore.triR_irrefl
+#print axioms PrimitiveCore.triSymR_edge
+#print axioms PrimitiveCore.triSymR_irrefl
+#print axioms PrimitiveCore.triSymR_symm
+#print axioms PrimitiveCore.triSym_bs
+#print axioms PrimitiveCore.triSym_not_bc
+#print axioms PrimitiveCore.tri_a
+#print axioms PrimitiveCore.tri_bl
+#print axioms PrimitiveCore.tri_not_bc
+#print axioms PrimitiveCore.unitBare_not_a
+#print axioms PrimitiveCore.unitBare_not_c
+#print axioms PrimitiveCore.unitBare_not_d
+#print axioms PrimitiveCore.unitBare_not_e
+#print axioms PrimitiveCore.unitBare_w
+#print axioms PrimitiveCore.unitFull_c
+#print axioms PrimitiveCore.unitFull_not_a
+#print axioms PrimitiveCore.unitFull_not_d
+#print axioms PrimitiveCore.unitFull_not_e
+
+namespace Eschaton
+
+/-! ## From PrimDiff
+
+A witnessed pair and inequality of its endpoints are separate.
+Irreflexivity is what joins them. -/
+
+def Irrefl {α : Type} (r : α → α → Prop) : Prop :=
+  PrimDiff.Irrefl r
+
+theorem irrefl_witness_ne {α : Type} {r : α → α → Prop} (hi : Irrefl r)
+    {a b : α} (h : r a b) : a ≠ b :=
+  PrimDiff.irrefl_witness_ne hi h
+
+/-- A one-point carrier can carry a self-relation. Irreflexivity is not supplied. -/
+theorem selfdiff_consistent :
+    ∃ r : Unit → Unit → Prop, r () () :=
+  PrimDiff.selfdiff_consistent
+
+/-- Inequality in the metatheory can hold while the relation asserts nothing. -/
+theorem meta_diff_without_assertion :
+    ∃ r : Bool → Bool → Prop, ¬ r false true ∧ false ≠ true :=
+  PrimDiff.meta_diff_without_assertion
+
+theorem no_witness_on_subsingleton {α : Type} [Subsingleton α]
+    {r : α → α → Prop} (hi : Irrefl r) (a b : α) : ¬ r a b :=
+  PrimDiff.no_witness_on_subsingleton hi a b
+
+/-! ## From PrimitiveCore
+
+Cotransitivity is a further law. On a two-point carrier, irreflexivity
+already yields it. On three points, one edge does not. -/
+
+def Cotrans {α : Type} (r : α → α → Prop) : Prop :=
+  PrimitiveCore.Cotrans r
+
+def Sym {α : Type} (r : α → α → Prop) : α → α → Prop :=
+  PrimDiff.Sym r
+
+theorem cotrans_on_bool {r : Bool → Bool → Prop} (hi : Irrefl r) : Cotrans r :=
+  PrimitiveCore.cotrans_auto_on_two r hi
+
+abbrev edge3 := Aleph.Apartness.edge3
+abbrev edge3_irrefl := Aleph.Apartness.edge3_irrefl
+abbrev edge3_witness := Aleph.Apartness.edge3_witness
+abbrev edge3_not_cotrans := Aleph.Apartness.edge3_not_cotrans
+abbrev edge3Sym := Aleph.Apartness.edge3Sym
+abbrev edge3Sym_irrefl := Aleph.Apartness.edge3Sym_irrefl
+abbrev edge3Sym_symm := Aleph.Apartness.edge3Sym_symm
+abbrev edge3Sym_not_cotrans := Aleph.Apartness.edge3Sym_not_cotrans
+abbrev bystander_unresolved := Aleph.Apartness.bystander_unresolved
+
+/-! ## From DiffInterface
+
+`ZeroRel` is an equivalence because the three laws are fields of the
+observer. The historical file then forms a quotient. This slice stops
+before that quotient. -/
+
+abbrev DiffObs := Aleph.ZeroEquivalence.Kernel
+abbrev ZeroRel := @Aleph.ZeroEquivalence.ZeroRel
+abbrev zeroRel_equivalence := @Aleph.ZeroEquivalence.zeroRel_equivalence
+abbrev kernelObs := @Aleph.ZeroEquivalence.kernelObs
+abbrev kernel_zeroRel := @Aleph.ZeroEquivalence.kernel_zeroRel
+
+/-! ## Boundary
+
+If separation is inequality of a view into a carrier with decidable
+equality, the fresh point is resolved. That case split is about the
+codomain. The three-point edge above has no such view, and it leaves
+the third point unresolved. -/
+
+theorem ne_cotrans {V : Type} [DecidableEq V] {p q b : V} (h : p ≠ q) :
+    p ≠ b ∨ b ≠ q := by
+  by_cases hp : p = b
+  · by_cases hq : b = q
+    · exact absurd (hp.trans hq) h
+    · exact Or.inr hq
+  · exact Or.inl hp
+
+theorem kernel_separation_cotrans {X V : Type} [DecidableEq V] (view : X → V)
+    {p q b : X} (h : ¬ ZeroRel (kernelObs view) p q) :
+    ¬ ZeroRel (kernelObs view) p b ∨ ¬ ZeroRel (kernelObs view) b q := by
+  have hne : view p ≠ view q := by
+    intro he
+    exact h ((kernel_zeroRel view p q).mpr he)
+  cases ne_cotrans hne with
+  | inl hl =>
+      exact Or.inl fun hz => hl ((kernel_zeroRel view p b).mp hz)
+  | inr hr =>
+      exact Or.inr fun hz => hr ((kernel_zeroRel view b q).mp hz)
+
+end Eschaton
+
+/-! ## Public theorem axiom census -/
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Eschaton.cotrans_on_bool
+#print axioms Eschaton.irrefl_witness_ne
+#print axioms Eschaton.kernel_separation_cotrans
+#print axioms Eschaton.meta_diff_without_assertion
+#print axioms Eschaton.ne_cotrans
+#print axioms Eschaton.no_witness_on_subsingleton
+#print axioms Eschaton.selfdiff_consistent
+#print axioms PrimitiveCore.em_of_uniform_bc_bl
+#print axioms PrimitiveCore.em_of_uniform_bs_bl
+#print axioms PrimitiveCore.em_of_uniform_f_bl
+#print axioms PrimitiveCore.matrix_sound

@@ -8,7 +8,7 @@ a2c2f1b4a79d8e17366a97be9cce8bcc37ae1ebd.
 AuthorityEffect: None.
 
 Finite deterministic observational adequacy and refinement stabilization.
-Matches the `O` and `Factors` definitions of `Aleph.Obstruction` (`0.0.0.0.3.Obstruction.lean`),
+Matches the `O` and `Factors` definitions of `Aleph.Obstruction` (`0.0.0.0.4.FiberObstruction.lean`),
 specialized to the transition-consistency demand `N = pi ∘ T`.
 
 Terms: carrier `X`, report type `R`, report `pi : X → R`, and transition `T : X → X` are supplied.

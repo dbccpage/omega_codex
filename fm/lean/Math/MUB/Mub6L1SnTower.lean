@@ -10,7 +10,7 @@ rigidity theorems:
   witnessed irreflexive relation.
 - Theorem 3.3 (`oriented_rigid`): the directed cut `D₂` on `Bool` is rigid —
   every endomap preserving and reflecting it is the identity (`Aut(D₂) = {id}`).
-- Theorem 3.4 (`swap_is_S2_automorphism`, `symmetric_no_equivariant_classifier`):
+- Theorem 3.4 (`swap_is_S2_automorphism`, `symmetric_no_invariant_classifier`):
   Boolean negation is an `S₂` automorphism, and every classifier invariant under
   it is constant.
 
@@ -58,7 +58,7 @@ theorem swap_is_S2_automorphism : ∀ x y, S2 x y ↔ S2 (!x) (!y) := by
 
 /-- Theorem 3.4b. Any Boolean classifier invariant under the `S₂` transposition
 (`f (!x) = f x`) is constant. -/
-theorem symmetric_no_equivariant_classifier (f : Bool → Bool)
+theorem symmetric_no_invariant_classifier (f : Bool → Bool)
     (hinv : ∀ x, f (!x) = f x) : f false = f true := by
   simpa using (hinv false).symm
 

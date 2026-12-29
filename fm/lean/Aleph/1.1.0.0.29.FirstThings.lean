@@ -8,7 +8,7 @@ Declarations keep their statements. Imports of retired modules name the current 
 
 namespace WitnessedDifference.FirstThings
 
-open Unnamed
+open Aleph.Unpointed
 
 def inscription : String := "<>"
 

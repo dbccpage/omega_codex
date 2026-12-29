@@ -1,5 +1,5 @@
-import Aleph.«0.0.2.0.1.OccurrenceSupport»
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.2.1.4.OccurrenceSupport»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Finite readings of a supplied ladder

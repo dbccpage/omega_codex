@@ -1,4 +1,4 @@
-import FiniteStateEffectReadout
+import WitnessedDifference.FiniteStateEffectReadout
 namespace SpineSquare
 open WitnessedDifference.FiniteHermitianization WitnessedDifference.FiniteStateEffectReadout
 def herm (a b : Rat) (z : GaussianRat) : GMatrix2 := ⟨⟨a,0⟩,z,gconj z,⟨b,0⟩⟩

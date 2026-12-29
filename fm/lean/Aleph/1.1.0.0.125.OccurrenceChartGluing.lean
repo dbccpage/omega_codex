@@ -77,7 +77,7 @@ theorem bound_license_iff_coverage {X : Type} {frame : List UInt8}
 /-- The extra occupant also defeats the unordered occurrence itself when
 two old occupants are distinct, regardless of how the new one is reported. -/
 theorem extension_has_no_occurrence {X : Type} {x y : X} (distinct : x ≠ y) :
-    ¬ Nonempty (Unnamed.UnorderedOccurrence (Option X)) := by
+    ¬ Nonempty (Aleph.Unpointed.UnorderedOccurrence (Option X)) := by
   rintro ⟨occurs⟩
   refine Quot.inductionOn occurs ?_
   rintro ⟨a, b, _, cover⟩
@@ -97,7 +97,7 @@ theorem no_indexed_observation_occurrence {frame : List UInt8} {receiptScope rep
       ∀ (X : Type) (index : Fin bits.length → X) (report : X → Bool),
         (∀ i, report (index i) = bits.get i) →
         (classify (fun i => report (index i)) (fun i j => index i = index j) ↔
-          Nonempty (Unnamed.UnorderedOccurrence X)) := by
+          Nonempty (Aleph.Unpointed.UnorderedOccurrence X)) := by
   rintro ⟨classify, correct⟩
   have licensed := (check_indexed_iff_licensed frame receiptScope reportScope bits).mp accepted
   obtain ⟨occurs, _, _⟩ := licensed_has_unique_occurrence licensed

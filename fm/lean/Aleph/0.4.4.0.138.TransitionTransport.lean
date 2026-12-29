@@ -329,107 +329,6 @@ theorem insertNew_map_on {α β : Type} [DecidableEq α] [DecidableEq β]
     rw [insertNew_of_not_mem hm, insertNew_of_not_mem hm', List.map_append]
     rfl
 
-/-- Admission can only grow the datum count. -/
-theorem applyItem_data_mono {r s : Regime} {it : Item}
-    (h : applyItem r it = some s) : r.data ≤ s.data := by
-  cases it with
-  | newDatum =>
-    injection h with h
-    subst h
-    exact Nat.le_succ _
-  | newForm a =>
-    simp only [applyItem] at h
-    split at h
-    · injection h with h
-      subst h
-      exact Nat.le_refl _
-    · exact nomatch h
-  | newInst fm args =>
-    simp only [applyItem] at h
-    split at h
-    · injection h with h
-      subst h
-      exact Nat.le_refl _
-    · exact nomatch h
-  | newRuleAll fm =>
-    simp only [applyItem] at h
-    split at h
-    · injection h with h
-      subst h
-      exact Nat.le_refl _
-    · exact nomatch h
-
-/-- No item touches the requirement store: the `Item` grammar has no
-imposition constructor.  This is the delta half of the round shape. -/
-theorem applyItem_reqs {r s : Regime} {it : Item}
-    (h : applyItem r it = some s) : s.reqs = r.reqs := by
-  cases it with
-  | newDatum =>
-    injection h with h
-    subst h
-    rfl
-  | newForm a =>
-    simp only [applyItem] at h
-    split at h
-    · injection h with h
-      subst h
-      rfl
-    · exact nomatch h
-  | newInst fm args =>
-    simp only [applyItem] at h
-    split at h
-    · injection h with h
-      subst h
-      rfl
-    · exact nomatch h
-  | newRuleAll fm =>
-    simp only [applyItem] at h
-    split at h
-    · injection h with h
-      subst h
-      rfl
-    · exact nomatch h
-
-theorem applyDelta_nil (r : Regime) : applyDelta r [] = some r := rfl
-
-theorem applyDelta_cons (r : Regime) (it : Item) (δ : List Item) :
-    applyDelta r (it :: δ)
-      = (applyItem r it).bind (fun s => applyDelta s δ) := rfl
-
-theorem applyDelta_data_mono {δ : List Item} :
-    ∀ {r s : Regime}, applyDelta r δ = some s → r.data ≤ s.data := by
-  induction δ with
-  | nil =>
-    intro r s h
-    injection h with h
-    subst h
-    exact Nat.le_refl _
-  | cons it rest ih =>
-    intro r s h
-    rw [applyDelta_cons] at h
-    cases happ : applyItem r it with
-    | none => rw [happ] at h; exact nomatch h
-    | some r1 =>
-      rw [happ] at h
-      exact Nat.le_trans (applyItem_data_mono happ) (ih h)
-
-theorem applyDelta_reqs {δ : List Item} :
-    ∀ {r s : Regime}, applyDelta r δ = some s → s.reqs = r.reqs := by
-  induction δ with
-  | nil =>
-    intro r s h
-    injection h with h
-    subst h
-    rfl
-  | cons it rest ih =>
-    intro r s h
-    rw [applyDelta_cons] at h
-    cases happ : applyItem r it with
-    | none => rw [happ] at h; exact nomatch h
-    | some r1 =>
-      rw [happ] at h
-      exact (ih h).trans (applyItem_reqs happ)
-
 /-- One item commutes with the padded action.  The hypothesis is only
 `n ≤ r.data`: below `n` the padding is the bijection; between `n` and
 `r.data` — data introduced by earlier items of the same delta — it is
@@ -928,14 +827,6 @@ preserves it. -/
 theorem mapItem_length (f : Nat → Nat) (δ : List Item) :
     (δ.map (mapItem f)).length = δ.length :=
   by rw [List.length_map]
-
-/-- The second component of the second declared cost measure. -/
-def formAritySum : List Item → Nat
-  | [] => 0
-  | .newForm a :: rest => a + formAritySum rest
-  | .newDatum :: rest => formAritySum rest
-  | .newInst _ _ :: rest => formAritySum rest
-  | .newRuleAll _ :: rest => formAritySum rest
 
 /-- The item action fixes `newForm`, so the sum is preserved. -/
 theorem formAritySum_map (f : Nat → Nat) (δ : List Item) :

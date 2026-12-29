@@ -13,14 +13,14 @@ open ProbeAndLiftSelection (keepsSharedSetting handoff_changes_both_settings set
 open BridgeObligationReductions (step4Triv step4Sheet)
 open OmegaCodex.ProfilePreorderAndGenerator (IntertwinesCounterpart Stick3 Stick10
   stick3Left reflectIndex3 reflectIndex10 reflect10)
-open Unnamed.LocalDifference (prCover prSupport)
+open Aleph.Unpointed.LocalDifference (prCover prSupport)
 
 /-! N05–N20. Extend the actual partner operation to two sheets, without
 selecting an endpoint or using the name of either sheet. -/
 
-def split (p : Unnamed.Unpointed) (s : p.H × Bool) : p.H × Bool := (p.ends.swap s.1, s.2)
+def split (p : Aleph.Unpointed.Unpointed) (s : p.H × Bool) : p.H × Bool := (p.ends.swap s.1, s.2)
 
-theorem split_commutes_with_maps {p q : Unnamed.Unpointed} (m : Unnamed.Map p q)
+theorem split_commutes_with_maps {p q : Aleph.Unpointed.Unpointed} (m : Aleph.Unpointed.Map p q)
     (s : p.H × Bool) :
     Prod.map m.f id (split p s) = split q (Prod.map m.f id s) :=
   Prod.ext (m.commutes s.1) rfl
@@ -45,7 +45,7 @@ theorem two_step_return_excludes_directed_handoff {State : Type} (f : State → 
   change (read s).1 = !(read s).1 at eq
   cases h : (read s).1 <;> simp [h] at eq
 
-theorem split_lift_over_primitive_pair (p : Unnamed.Unpointed) :
+theorem split_lift_over_primitive_pair (p : Aleph.Unpointed.Unpointed) :
     (∀ s, (split p s).1 = p.ends.swap s.1 ∧ split p s ≠ s ∧ split p (split p s) = s) ∧
     ¬ ∃ read : p.H × Bool → Bool × Bool,
       ∀ s, keepsSharedSetting (read s) (read (split p s)) := by

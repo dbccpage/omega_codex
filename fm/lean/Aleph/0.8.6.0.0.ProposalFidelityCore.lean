@@ -17,7 +17,7 @@ restated: it is already owned by
 (`factorization_iff_fiber_constancy`) and the operads ledger SW-01.
 Preservation-under-report adequacy is owned by
 `Discovery/TransformationDescent` and `Discovery/ObservationalAdequacy`;
-authorization adequacy by `0.0.0.0.5.AuthIncompleteness`.  This file
+authorization adequacy by `0.4.4.0.2.AuthIncompleteness`.  This file
 states only the binding residue those owners do not state: pipeline
 preservation for partial steps, receipt scope, terminal-sort
 separation, and the countermodels showing checked evidence does not

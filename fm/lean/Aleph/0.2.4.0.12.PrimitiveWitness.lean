@@ -18,7 +18,7 @@ set_option autoImplicit false
 namespace OmegaCodexEschaton.PrimitiveWitness
 
 open OmegaCodex.PrimitiveDifference (Irrefl S2)
-open OmegaCodex.ZeroEquivalence (Three isolatedEdge)
+open Aleph.ZeroEquivalence (Three isolatedEdge)
 universe u v
 variable {X : Type u} {Y : Type v}
 
@@ -68,9 +68,9 @@ theorem isolated_edge_boundary :
     Irrefl isolatedEdge ∧ (∀ x y, isolatedEdge x y → isolatedEdge y x) ∧
       isolatedEdge .zero .one ∧
       ¬ ∃ S : Setoid Three, ∀ x y, isolatedEdge x y ↔ ¬ S.r x y :=
-  ⟨OmegaCodex.ZeroEquivalence.isolatedEdge_irrefl, OmegaCodex.ZeroEquivalence.isolatedEdge_symm,
-   OmegaCodex.ZeroEquivalence.isolatedEdge_witness,
-   OmegaCodex.ZeroEquivalence.isolatedEdge_not_equivalence_complement⟩
+  ⟨Aleph.ZeroEquivalence.isolatedEdge_irrefl, Aleph.ZeroEquivalence.isolatedEdge_symm,
+   Aleph.ZeroEquivalence.isolatedEdge_witness,
+   Aleph.ZeroEquivalence.isolatedEdge_not_equivalence_complement⟩
 
 def triSymRel (x y : Fin 3) : Prop := (x = 0 ∧ y = 1) ∨ (x = 1 ∧ y = 0)
 

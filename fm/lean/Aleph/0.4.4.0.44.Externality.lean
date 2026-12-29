@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.5.AuthIncompleteness»
+import Aleph.«0.4.4.0.2.AuthIncompleteness»
 
 /-!
 # Aleph.«0.4.4.0.44.Externality»
@@ -41,7 +41,7 @@ isolation, cryptographic binding, or semantic truth beyond `valid`.
 AuthorityEffect: None.
 -/
 
-namespace AuthorizationIncompleteness.LogicalExternalityModels
+namespace Aleph.AuthorizationIncompleteness.LogicalExternalityModels
 
 /-- A proposal/report interface with labels for the proposal and
     evaluator execution sites. The labels alone carry no trust claim. -/
@@ -118,9 +118,9 @@ theorem physical_separation_neither_needed_nor_sufficient_for_toy_authorization 
   exact ⟨⟨coLocatedComplete_same_site, coLocatedComplete_can_authorize⟩,
     ⟨separatedCollapsed_distinct_sites, separatedCollapsed_cannot_authorize⟩⟩
 
-end AuthorizationIncompleteness.LogicalExternalityModels
+end Aleph.AuthorizationIncompleteness.LogicalExternalityModels
 
-#print axioms AuthorizationIncompleteness.LogicalExternalityModels.can_authorize_requires_adequacy
-#print axioms AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize
-#print axioms AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize
-#print axioms AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization
+#print axioms Aleph.AuthorizationIncompleteness.LogicalExternalityModels.can_authorize_requires_adequacy
+#print axioms Aleph.AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize
+#print axioms Aleph.AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize
+#print axioms Aleph.AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization

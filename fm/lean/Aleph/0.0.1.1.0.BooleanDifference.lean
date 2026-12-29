@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.1.Relation»
+import Aleph.«0.0.0.0.2.Relation»
 
 /-!
 # First rungs of the ladder over the host `Bool`
@@ -21,6 +21,8 @@ lines 477-500.
 -/
 
 open Aleph.Relation
+
+set_option autoImplicit false
 
 namespace Aleph.BooleanDifference
 
@@ -76,11 +78,20 @@ theorem rung_distinctness : false ≠ true :=
 theorem rung_distinguishability (x y : Bool) : difference x y = true ↔ S2 x y :=
   difference_correct x y
 
-/-- Identity: the counterpart fixes no participant and undoes itself, so
-identity is recovered from the difference. -/
+/-- The two-point relation determines the unique counterpart at each input. -/
+theorem counterpart_unique {x y : Bool} (apart : S2 x y) : y = counterpart x := by
+  cases x <;> cases y
+  · exact (apart rfl).elim
+  · rfl
+  · rfl
+  · exact (apart rfl).elim
+
+/-- The counterpart is the unique related end, and applying it twice
+returns the original point. -/
 theorem rung_identity :
-    (∀ x, counterpart x ≠ x) ∧ (∀ x, counterpart (counterpart x) = x) :=
-  ⟨counterpart_ne, counterpart_involution⟩
+    (∀ x y, S2 x y ↔ y = counterpart x) ∧ (∀ x, counterpart (counterpart x) = x) :=
+  ⟨fun x _ => ⟨counterpart_unique, fun h => h ▸ S2_symm _ _ (counterpart_ne x)⟩,
+    counterpart_involution⟩
 
 /-- The classifier returns `false` when both positions hold the same
 participant. -/
@@ -108,3 +119,213 @@ theorem empty_carrier_has_no_rung
   ⟨empty_irrefl r, Aleph.EmptyCarrier.no_witness r⟩
 
 end Aleph.BooleanDifference
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.BooleanDifference.S2_false_true
+#print axioms Aleph.BooleanDifference.S2_irrefl
+#print axioms Aleph.BooleanDifference.S2_symm
+#print axioms Aleph.BooleanDifference.S2_true_false
+#print axioms Aleph.BooleanDifference.S2_two_ends
+#print axioms Aleph.BooleanDifference.counterpart_apart
+#print axioms Aleph.BooleanDifference.counterpart_involution
+#print axioms Aleph.BooleanDifference.counterpart_ne
+#print axioms Aleph.BooleanDifference.difference_correct
+#print axioms Aleph.BooleanDifference.difference_self
+#print axioms Aleph.BooleanDifference.empty_carrier_has_no_rung
+#print axioms Aleph.BooleanDifference.rung_apartness
+#print axioms Aleph.BooleanDifference.rung_distinctness
+#print axioms Aleph.BooleanDifference.rung_distinguishability
+#print axioms Aleph.BooleanDifference.rung_identity
+
+namespace Aleph.CarrierCut
+
+theorem irrefl_witness_ne {α : Type} (r : α → α → Prop) (hirr : ∀ x, ¬ r x x)
+    {a b : α} (hab : r a b) : a ≠ b := by
+  intro h
+  subst h
+  exact hirr a hab
+
+theorem no_witness_on_subsingleton {α : Type} (r : α → α → Prop) (hirr : ∀ x, ¬ r x x)
+    (hsub : ∀ x y : α, x = y) (a b : α) : ¬ r a b := by
+  intro hab
+  have h : a = b := hsub a b
+  subst h
+  exact hirr a hab
+
+abbrev D2 := Aleph.Relation.directed
+
+theorem oriented_rigid (g : Bool → Bool)
+    (h : ∀ x y, D2 x y → D2 (g x) (g y)) : ∀ x, g x = x := by
+  have hft : D2 (g false) (g true) := h false true ⟨rfl, rfl⟩
+  intro x
+  cases x with
+  | false => exact hft.1
+  | true => exact hft.2
+
+abbrev S2 := Aleph.BooleanDifference.S2
+
+theorem swap_is_S2_automorphism : ∀ x y, S2 x y ↔ S2 (!x) (!y) := by
+  intro x y
+  cases x <;> cases y <;> simp [S2, Aleph.BooleanDifference.S2]
+
+theorem swap_invariant_classifier_agrees (f : Bool → Bool)
+    (hinv : ∀ x, f (!x) = f x) : f false = f true :=
+  (hinv false).symm
+
+theorem d2_irrefl (x : Bool) : ¬ D2 x x := by
+  intro h
+  cases x with
+  | false => exact Bool.noConfusion h.2
+  | true => exact Bool.noConfusion h.1
+
+end Aleph.CarrierCut
+
+/-! ## Public theorem axiom census -/
+
+/-!
+AuthorityEffect: None.
+ Exact labels for a supplied comparison and collapse tests for the two Boolean relations. -/
+
+namespace Aleph.Ground
+universe u v w
+
+abbrev Difference (X : Type u) (R : Type v) := X → X → R
+abbrev ZeroRelation (R : Type v) := R → Prop
+def Sameness {X : Type u} {R : Type v}
+    (D : Difference X R) (Z : ZeroRelation R) (x y : X) : Prop := Aleph.Relation.ofComparison D Z x y
+def NoSameness {X : Type u} {R : Type v}
+    (D : Difference X R) (Z : ZeroRelation R) (x y : X) : Prop := ¬ Sameness D Z x y
+def DiagonalZero {X : Type u} {R : Type v}
+    (D : Difference X R) (Z : ZeroRelation R) : Prop := ∀ x, Sameness D Z x x
+
+-- Laws are hypotheses; no domain-specific axiom is postulated.
+theorem ne_of_noSameness {X : Type u} {R : Type v}
+    {D : Difference X R} {Z : ZeroRelation R} {x y : X}
+    (diag : Sameness D Z x x) (off : NoSameness D Z x y) : x ≠ y := by
+  intro h; subst y; exact off diag
+
+theorem diagonal_law_is_needed :
+    let D : Difference Unit Unit := fun _ _ => ()
+    let Z : ZeroRelation Unit := fun _ => False
+    NoSameness D Z () () ∧ (() : Unit) = () := ⟨id, rfl⟩
+
+theorem ne_of_local_refusal {X : Type u} {r : X → X → Prop} {a b : X}
+    (edge : r a b) (refuse : ¬ r a a) : a ≠ b := by
+  intro h; subst b; exact refuse edge
+
+theorem bare_relation_and_host_inequality_are_distinct :
+    (∃ r : Unit → Unit → Prop, r () ()) ∧
+    (∃ r : Bool → Bool → Prop, false ≠ true ∧ ¬ r false true) :=
+  ⟨⟨fun _ _ => True, trivial⟩, ⟨fun _ _ => False, Bool.noConfusion, id⟩⟩
+
+theorem transport_separates {X : Type u} {Y : Type v} {r : X → X → Prop}
+    (f : X → Y) (s : Y → Y → Prop) (refuse : ∀ y, ¬ s y y)
+    (preserve : ∀ x y, r x y → s (f x) (f y)) {a b : X} (edge : r a b) :
+    f a ≠ f b := ne_of_local_refusal (preserve a b edge) (refuse (f a))
+
+theorem no_common_match {X : Type u} {r : X → X → Prop}
+    (symm : ∀ {a b}, r a b → r b a)
+    (trans : ∀ {a b c}, r a b → r b c → r a c)
+    {a b : X} (apart : ¬ r a b) : ¬ ∃ x, r x a ∧ r x b := by
+  rintro ⟨x, ha, hb⟩; exact apart (trans (symm ha) hb)
+
+theorem no_exact_labels_of_nontransitive {X : Type u} {L : Type v}
+    (r : X → X → Prop) {a b c : X}
+    (ab : r a b) (bc : r b c) (ac : ¬ r a c) :
+    ¬ ∃ q : X → L, ∀ x y, q x = q y ↔ r x y := by
+  rintro ⟨q, exactLabels⟩
+  exact ac ((exactLabels a c).mp
+    (((exactLabels a b).mpr ab).trans ((exactLabels b c).mpr bc)))
+
+def path (x y : Fin 3) : Prop := x.val ≤ y.val + 1 ∧ y.val ≤ x.val + 1
+
+theorem path_refl_symm :
+    (∀ x : Fin 3, path x x) ∧ (∀ x y : Fin 3, path x y → path y x) :=
+  ⟨fun _ => ⟨Nat.le_succ _, Nat.le_succ _⟩, fun _ _ h => h.symm⟩
+
+theorem path_has_no_exact_labels (L : Type u) :
+    ¬ ∃ q : Fin 3 → L, ∀ x y, q x = q y ↔ path x y :=
+  no_exact_labels_of_nontransitive path (a := 0) (b := 1) (c := 2)
+    (by unfold path; decide) (by unfold path; decide) (by unfold path; decide)
+
+end Aleph.Ground
+
+namespace Aleph.Symmetry
+
+abbrev Directed := Aleph.Relation.directed
+abbrev Apart := Aleph.BooleanDifference.S2
+def Collapses {Y : Type} (r : Bool → Bool → Prop) (q : Bool → Y) : Prop :=
+  ∃ x y, r x y ∧ q x = q y
+
+theorem directed_collapse_iff {Y : Type} (q : Bool → Y) :
+    Collapses Directed q ↔ q false = q true := by
+  constructor
+  · rintro ⟨x, y, ⟨rfl, rfl⟩, h⟩; exact h
+  · intro h; exact ⟨false, true, ⟨rfl, rfl⟩, h⟩
+
+theorem apart_collapse_iff {Y : Type} (q : Bool → Y) :
+    Collapses Apart q ↔ q false = q true := by
+  constructor
+  · rintro ⟨x, y, ne, eq⟩
+    cases x <;> cases y
+    · exact False.elim (ne rfl)
+    · exact eq
+    · exact eq.symm
+    · exact False.elim (ne rfl)
+  · intro h; exact ⟨false, true, Bool.noConfusion, h⟩
+
+theorem same_collapse_test {Y : Type} (q : Bool → Y) :
+    Collapses Directed q ↔ Collapses Apart q :=
+  (directed_collapse_iff q).trans (apart_collapse_iff q).symm
+
+theorem directed_preserving_rigid (f : Bool → Bool)
+    (preserve : ∀ x y, Directed x y → Directed (f x) (f y)) : ∀ x, f x = x := by
+  have h := preserve false true ⟨rfl, rfl⟩
+  intro x; cases x
+  · exact h.1
+  · exact h.2
+
+theorem swap_control :
+    (∀ x y : Bool, Apart x y ↔ Apart (!x) (!y)) ∧
+    ¬ (∀ x y : Bool, Directed x y ↔ Directed (!x) (!y)) ∧
+    ¬ (∃ x : Bool, !x = x) := by
+  unfold Apart Directed Aleph.Relation.directed Aleph.BooleanDifference.S2
+  decide
+
+theorem invariant_cannot_separate {Y : Type} (f : Bool → Y)
+    (invariant : ∀ x, f (!x) = f x) : f false = f true := (invariant false).symm
+
+theorem equivariant_can_separate :
+    (∀ x : Bool, (id (!x) : Bool) = !(id x)) ∧ id false ≠ id true :=
+  ⟨fun _ => rfl, Bool.noConfusion⟩
+
+end Aleph.Symmetry
+
+/-! ## Public theorem axiom census -/
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.BooleanDifference.counterpart_unique
+#print axioms Aleph.CarrierCut.d2_irrefl
+#print axioms Aleph.CarrierCut.irrefl_witness_ne
+#print axioms Aleph.CarrierCut.no_witness_on_subsingleton
+#print axioms Aleph.CarrierCut.oriented_rigid
+#print axioms Aleph.CarrierCut.swap_invariant_classifier_agrees
+#print axioms Aleph.CarrierCut.swap_is_S2_automorphism
+#print axioms Aleph.Ground.bare_relation_and_host_inequality_are_distinct
+#print axioms Aleph.Ground.diagonal_law_is_needed
+#print axioms Aleph.Ground.ne_of_local_refusal
+#print axioms Aleph.Ground.ne_of_noSameness
+#print axioms Aleph.Ground.no_common_match
+#print axioms Aleph.Ground.no_exact_labels_of_nontransitive
+#print axioms Aleph.Ground.path_has_no_exact_labels
+#print axioms Aleph.Ground.path_refl_symm
+#print axioms Aleph.Ground.transport_separates
+#print axioms Aleph.Symmetry.apart_collapse_iff
+#print axioms Aleph.Symmetry.directed_collapse_iff
+#print axioms Aleph.Symmetry.directed_preserving_rigid
+#print axioms Aleph.Symmetry.equivariant_can_separate
+#print axioms Aleph.Symmetry.invariant_cannot_separate
+#print axioms Aleph.Symmetry.same_collapse_test
+#print axioms Aleph.Symmetry.swap_control

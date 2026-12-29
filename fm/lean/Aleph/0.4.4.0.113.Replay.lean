@@ -35,7 +35,7 @@ production authorization protocol.
 AuthorityEffect: None.
 -/
 
-namespace AuthorizationIncompleteness.ReplayPacketBindingModels
+namespace Aleph.AuthorizationIncompleteness.ReplayPacketBindingModels
 
 /-- Version labels are finite stand-ins for schema, checker, and contract
     version bindings. -/
@@ -295,19 +295,19 @@ theorem terminal_policy_is_not_selected_by_verification :
       terminalize openTrueRoot.policy .verified = .open := by
   exact ⟨rfl, rfl⟩
 
-end AuthorizationIncompleteness.ReplayPacketBindingModels
+end Aleph.AuthorizationIncompleteness.ReplayPacketBindingModels
 
 #print axioms
-  AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content
+  Aleph.AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content
 #print axioms
-  AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected
+  Aleph.AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected
 #print axioms
-  AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected
+  Aleph.AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected
 #print axioms
-  AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected
+  Aleph.AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected
 #print axioms
-  AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission
+  Aleph.AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission
 #print axioms
-  AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission
+  Aleph.AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission
 #print axioms
-  AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification
+  Aleph.AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification

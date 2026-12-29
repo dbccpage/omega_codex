@@ -327,21 +327,21 @@ theorem applyItem_data_eq {r s : Regime} {it : Item}
   cases it with
   | newDatum => exact absurd rfl hne
   | newForm a =>
-    simp only [applyItem] at h
+    simp only [applyItem, Item.toEvent, stepE] at h
     split at h
     · injection h with h
       subst h
       rfl
     · exact nomatch h
   | newInst fm args =>
-    simp only [applyItem] at h
+    simp only [applyItem, Item.toEvent, stepE] at h
     split at h
     · injection h with h
       subst h
       rfl
     · exact nomatch h
   | newRuleAll f =>
-    simp only [applyItem] at h
+    simp only [applyItem, Item.toEvent, stepE] at h
     split at h
     · injection h with h
       subst h

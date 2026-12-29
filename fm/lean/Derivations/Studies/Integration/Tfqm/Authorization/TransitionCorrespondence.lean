@@ -4,7 +4,7 @@ import Computation.AuthorizationMachines
 /-! Correspondence between the manifest-bound transition model and Omega's finite model. -/
 namespace OmegaCodex.TFQM.AuthorizationCorrespondence
 
-open AuthorizationIncompleteness
+open Aleph.AuthorizationIncompleteness
 open OmegaCodex.Computation.AuthorizationMachines
 
 def toOmega : TapeTransitionInvariantModels.Configuration → TapeTransition.Configuration

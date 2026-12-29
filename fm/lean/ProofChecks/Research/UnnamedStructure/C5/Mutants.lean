@@ -1,6 +1,6 @@
-import Aleph.«0.0.2.5.4.Reflective»
+import Aleph.«0.0.2.5.3.Reflective»
 
-namespace Unnamed.Reflective.C5Mutants
+namespace Aleph.Unpointed.Reflective.C5Mutants
 
 def M01 : Prop := ∃ (f : sumModel.H → Unit) (g : Unit → sumModel.H), ∀ x, g (f x) = x
 example (h : M01) : False := by
@@ -29,4 +29,4 @@ def M06 : Prop :=
     OmegaCodex.Computation.ReachCertificate.checkWord refused.val
 example (h : M06) : False := checker_distinguishes_inputs h
 
-end Unnamed.Reflective.C5Mutants
+end Aleph.Unpointed.Reflective.C5Mutants

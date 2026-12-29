@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 `Aleph.«0.8.0.0.0.BilateralRecordChecker»` defines party sheets, an involutive flip, collision

@@ -1,10 +1,10 @@
-import Aleph.«0.0.2.5.6.Yardstick»
+import Aleph.«0.0.2.5.4.Yardstick»
 
 /-! False-statement certificates for the fifteen Yardstick theorems.
 These theorems are falsity certificates. Their own mutants drop the outer negation, giving the same M01-M15 statements.
 Each corresponding file in mutants/ attempts to prove the false statement.
 -/
-namespace UnnamedStructure.C1.Mutants
+namespace Aleph.Yardstick.Mutants
 open Aleph.PointedRelations
 open WitnessedDifference.Beginning
 
@@ -34,8 +34,8 @@ def M06 : Prop := localBill loop
 theorem refutesM06 : ¬ M06 := fun h =>
   initial_a_ne_b ((local_iff_initial loop).mp h) rfl
 
-def M07 : Prop := Atom (fun _ => True) localBill
-theorem refutesM07 : ¬ M07 := oneOcc_not_atom.2.2.1
+def M07 : Prop := LeastNontrivial (fun _ => True) localBill
+theorem refutesM07 : ¬ M07 := oneOcc_not_least.2.2.1
 
 def M08 : Prop := ∀ P Q, spareBill P ↔ spareBill Q
 theorem refutesM08 : ¬ M08 := by
@@ -70,10 +70,10 @@ theorem refutesM14 : ¬ M14 := refutesM06
 def M15 : Prop := ¬ inhabitedU0 boolU0
 theorem refutesM15 : ¬ M15 := fun h => h u0_scope.2.1
 
-end UnnamedStructure.C1.Mutants
+end Aleph.Yardstick.Mutants
 
 section AxiomReport
-open UnnamedStructure.C1.Mutants
+open Aleph.Yardstick.Mutants
 #print axioms refutesM01
 #print axioms refutesM02
 #print axioms refutesM03

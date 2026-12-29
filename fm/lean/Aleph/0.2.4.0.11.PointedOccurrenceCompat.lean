@@ -73,10 +73,10 @@ theorem distinct_recorded_ends_require_token (t0 : Nat) (h : List Derivation.TEv
     | cons u us => simp [ht]
 
 theorem frozen_ends (B : Breaking.Break) :
-    (∃ e : Unnamed.Ends B.Whole, e.swap = B.e) ↔ Nonempty B.Whole ∧ Breaking.SingleOrbit B :=
+    (∃ e : Aleph.Unpointed.Ends B.Whole, e.swap = B.e) ↔ Nonempty B.Whole ∧ Breaking.SingleOrbit B :=
   ends_iff B.e B.e_involutive B.e_no_fixed
 
-theorem frozen_empty : ¬ Nonempty (Unnamed.Ends Breaking.emptyBreak.Whole) := empty_flip.2.2.2
+theorem frozen_empty : ¬ Nonempty (Aleph.Unpointed.Ends Breaking.emptyBreak.Whole) := empty_flip.2.2.2
 
 theorem frozen_four : type_of% Breaking.fourBreak_not_singleOrbit := four_two_cycles.2.2
 

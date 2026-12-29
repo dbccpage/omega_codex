@@ -34,6 +34,8 @@ Candidate glossary (paper: `paper/primitive_difference.md`):
 * A5  — the two-element carriers: oriented `D2` and symmetric `S2`.
 -/
 
+set_option autoImplicit false
+
 namespace PrimDiff
 
 /-- Irreflexivity: the weakest object-level fidelity commitment studied
@@ -329,7 +331,7 @@ theorem D2_S2_collapse_equiv {β : Type} (c : Bool → β) :
 the two inputs forces the classifier to agree at both inputs. For an output
 that also swaps, the identity is equivariant and separates the inputs
 (`OmegaCodex.PrimitiveDifference.nontrivial_output_action`). -/
-theorem symmetric_no_equivariant_classifier :
+theorem symmetric_no_invariant_classifier :
     ∀ f : Bool → Bool, (∀ x, f (Bool.not x) = f x) → f false = f true := by
   intro f h
   have := h false
@@ -561,3 +563,50 @@ theorem merger_erases {α : Type} {F : (α → α) → Prop} {v : α}
   fun h => h _ (Clos.base hF) rfl
 
 end PrimDiff
+
+/-! ## Public theorem axiom census -/
+
+#print axioms PrimDiff.D2_S2_collapse_equiv
+#print axioms PrimDiff.D2_initial_pointed
+#print axioms PrimDiff.D2_irrefl
+#print axioms PrimDiff.D2_not_pointed_iso_S2
+#print axioms PrimDiff.D2_witness
+#print axioms PrimDiff.S2_irrefl
+#print axioms PrimDiff.bare_collapse_admissible
+#print axioms PrimDiff.bool_irrefl_nonempty_classification
+#print axioms PrimDiff.bool_irrefl_witness_classification
+#print axioms PrimDiff.clos_empty_id
+#print axioms PrimDiff.collapse_unobstructed_without_fidelity
+#print axioms PrimDiff.collision_not_irrefl
+#print axioms PrimDiff.collision_of_identifying_witness
+#print axioms PrimDiff.collision_transpose_invariant
+#print axioms PrimDiff.const_presentation_unfaithful
+#print axioms PrimDiff.factors_through_point_iff
+#print axioms PrimDiff.id_presentation_faithful
+#print axioms PrimDiff.irred_antitone
+#print axioms PrimDiff.irred_empty_iff_ne
+#print axioms PrimDiff.irrefl_witness_ne
+#print axioms PrimDiff.merger_erases
+#print axioms PrimDiff.meta_diff_without_assertion
+#print axioms PrimDiff.multiplicity_invisible_to_presence
+#print axioms PrimDiff.no_witness_on_subsingleton
+#print axioms PrimDiff.obstruction_under_irrefl
+#print axioms PrimDiff.one_point_hosts_bare_witness
+#print axioms PrimDiff.orientation_data_invisible_to_collapse
+#print axioms PrimDiff.oriented_classifier_exists
+#print axioms PrimDiff.oriented_rigid
+#print axioms PrimDiff.push_witness
+#print axioms PrimDiff.repetition_new_occurrence
+#print axioms PrimDiff.repetition_no_new_content
+#print axioms PrimDiff.selfdiff_consistent
+#print axioms PrimDiff.single_oriented_witness_consistent
+#print axioms PrimDiff.swap_auto_of_S2_not_of_D2
+#print axioms PrimDiff.swap_carries_D2_to_D2rev
+#print axioms PrimDiff.swap_is_S2_automorphism
+#print axioms PrimDiff.swap_twice_restores_D2
+#print axioms PrimDiff.swap_twice_restores_D2rev
+#print axioms PrimDiff.sym_D2_eq_S2
+#print axioms PrimDiff.sym_D2rev_eq_S2
+#print axioms PrimDiff.symm_selfdiff_consistent
+#print axioms PrimDiff.symmetric_no_invariant_classifier
+#print axioms PrimDiff.witnessed_irrefl_on_every_larger_carrier

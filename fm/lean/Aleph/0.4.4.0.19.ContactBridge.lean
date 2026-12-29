@@ -2,7 +2,7 @@ import Aleph.«0.0.2.3.1.PrimitiveCore»
 import Aleph.«0.0.2.3.2.DiffInterface»
 import Aleph.«1.2.0.0.8.ObsDescent»
 import Aleph.«1.2.0.0.9.PrimitiveCats»
-import Aleph.«0.0.2.1.3.PositiveApartness»
+import Aleph.«0.0.2.3.3.PositiveApartness»
 import Aleph.«0.3.3.0.0.Passage»
 
 /-!
@@ -18,7 +18,7 @@ One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
 `ObsDescent` is supplied by `Aleph.«1.2.0.0.8.ObsDescent»` (`DiffInterface` by `Aleph.«0.0.2.3.2.DiffInterface»`).
 `PrimitiveCats` is supplied by `Aleph.«1.2.0.0.9.PrimitiveCats»`.
-`Apartness` is supplied by `Aleph.«0.0.2.1.3.PositiveApartness»`.
+`Apartness` is supplied by `Aleph.«0.0.2.3.3.PositiveApartness»`.
 `PrimitivePassage` is supplied by `Aleph.«0.3.3.0.0.Passage»`.
 -/
 

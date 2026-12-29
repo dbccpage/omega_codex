@@ -75,21 +75,21 @@ theorem applyItem_rules_mono {r s : Regime} {it : Item}
     subst h
     exact fun g hg => hg
   | newForm a =>
-    simp only [applyItem] at h
+    simp only [applyItem, Item.toEvent, stepE] at h
     split at h
     · injection h with h
       subst h
       exact fun g hg => hg
     · exact nomatch h
   | newInst fm args =>
-    simp only [applyItem] at h
+    simp only [applyItem, Item.toEvent, stepE] at h
     split at h
     · injection h with h
       subst h
       exact fun g hg => hg
     · exact nomatch h
   | newRuleAll f =>
-    simp only [applyItem] at h
+    simp only [applyItem, Item.toEvent, stepE] at h
     split at h
     · injection h with h
       subst h
@@ -143,7 +143,7 @@ theorem applyDelta_dropRules {δ : List Item} :
       rw [applyDelta_cons]
       exact ih rs h'
     | newForm a =>
-      simp only [applyItem] at h
+      simp only [applyItem, Item.toEvent, stepE] at h
       split at h
       next hg =>
         have h' : applyDelta { r with forms := r.forms ++ [a] } rest
@@ -164,7 +164,7 @@ theorem applyDelta_dropRules {δ : List Item} :
           exact h
         exact nomatch hnone
     | newInst fm args =>
-      simp only [applyItem] at h
+      simp only [applyItem, Item.toEvent, stepE] at h
       split at h
       next hg =>
         have h' : applyDelta
@@ -188,7 +188,7 @@ theorem applyDelta_dropRules {δ : List Item} :
           exact h
         exact nomatch hnone
     | newRuleAll f =>
-      simp only [applyItem] at h
+      simp only [applyItem, Item.toEvent, stepE] at h
       split at h
       next hg =>
         have h' : applyDelta

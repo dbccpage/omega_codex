@@ -26,7 +26,7 @@ set_option autoImplicit false
 namespace OmegaCodex.RetentionAndRefusal
 
 open OmegaCodex.PrimitiveDifference
-open OmegaCodex.ZeroEquivalence
+open Aleph.ZeroEquivalence
 open OmegaCodex.TorsorAndOperations
 
 /-! ## Section 1: Five-mode refusal hierarchy (Refusal.lean) -/

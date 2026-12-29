@@ -1,15 +1,15 @@
-import Aleph.«0.0.2.5.2.ApartnessFibres»
+import Aleph.«0.0.2.5.1.ApartFirst»
 import Contextuality.ContextualModels
 import Aleph.«1.1.0.0.200.HalfExchangeExtension»
-import Aleph.«0.0.2.5.8.OrientationPrice»
+import Aleph.«0.0.2.5.5.Rebuild»
 
-namespace Unnamed.ReviewMutants
+namespace Aleph.Unpointed.ReviewMutants
 
-open Unnamed.Presentations
-open Unnamed.ApartFirst
-open Unnamed.LocalDifference
-open Unnamed.QuantumFork
-open Unnamed.Reflective
+open Aleph.Unpointed.Presentations
+open Aleph.Unpointed.ApartFirst
+open Aleph.Unpointed.LocalDifference
+open Aleph.Unpointed.QuantumFork
+open Aleph.Unpointed.Reflective
 open Aleph.PointedRelations (D2 loop)
 open WitnessedDifference.ChshRepairFloor (prBox)
 open OmegaCodex.Computation.ReachCertificate (encodeInput swapRules)
@@ -82,7 +82,7 @@ example (h : M15) : False := by
   obtain ⟨_, _, _, negative, rfl⟩ := checker_encoded_verdicts
   exact Bool.noConfusion (congrArg Subtype.val (negative.symm.trans h))
 
-def M16 : Prop := UnnamedStructure.C1.localBill loop
+def M16 : Prop := Aleph.Yardstick.localBill loop
 example (h : M16) : False := by
   obtain ⟨_, ha, hb, _⟩ := h
   exact Bool.noConfusion (ha.symm.trans hb)
@@ -100,4 +100,4 @@ def M18 : Prop :=
     if x then (prNext x y).1 = x else (prNext x y).2 = y
 example (h : M18) : False := Bool.noConfusion (h false false)
 
-end Unnamed.ReviewMutants
+end Aleph.Unpointed.ReviewMutants

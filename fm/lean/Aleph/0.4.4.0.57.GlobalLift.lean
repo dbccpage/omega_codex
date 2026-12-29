@@ -40,7 +40,7 @@ reduction, and it says nothing about P versus NP.
 AuthorityEffect: None.
 -/
 
-namespace AuthorizationIncompleteness.GlobalComputabilityLift
+namespace Aleph.AuthorizationIncompleteness.GlobalComputabilityLift
 
 /-- A Boolean procedure decides a predicate exactly when it is sound and
     complete for that predicate on every input in the stated carrier. -/
@@ -108,9 +108,9 @@ theorem no_source_decider_blocks_total_authorizer
   exact noSourceDecider
     (total_authorizer_yields_source_decider reduction closure hasAuthorizer)
 
-end AuthorizationIncompleteness.GlobalComputabilityLift
+end Aleph.AuthorizationIncompleteness.GlobalComputabilityLift
 
 #print axioms
-  AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider
+  Aleph.AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider
 #print axioms
-  AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer
+  Aleph.AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer

@@ -34,7 +34,7 @@ general naturality theorem about all Primitive Differences.
 AuthorityEffect: None.
 -/
 
-namespace AuthorizationIncompleteness.PrimitiveDifferenceModels
+namespace Aleph.AuthorizationIncompleteness.PrimitiveDifferenceModels
 
 /-- A minimal raw difference interface. The later J011 binding must use
     its complete laws; this file deliberately does not claim to do so. -/
@@ -106,9 +106,9 @@ theorem primitive_interface_has_distinct_authorization_extensions :
     same_primitive_extensions_split_policy.1,
     same_primitive_extensions_split_policy.2⟩
 
-end AuthorizationIncompleteness.PrimitiveDifferenceModels
+end Aleph.AuthorizationIncompleteness.PrimitiveDifferenceModels
 
-#print axioms AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive_has_two_marks
-#print axioms AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity
-#print axioms AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy
-#print axioms AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions
+#print axioms Aleph.AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive_has_two_marks
+#print axioms Aleph.AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity
+#print axioms Aleph.AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy
+#print axioms Aleph.AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions

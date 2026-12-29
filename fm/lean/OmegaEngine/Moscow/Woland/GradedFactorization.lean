@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 /-! Honest depth-indexed factorization certificates. W-RUN does not execute this certificate. -/
 
 set_option autoImplicit false

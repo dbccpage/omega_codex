@@ -16,7 +16,7 @@ set_option autoImplicit false
 namespace OmegaCodex.MinimalSeparation
 
 open OmegaCodex.PrimitiveDifference
-open OmegaCodex.ZeroEquivalence
+open Aleph.ZeroEquivalence
 open OmegaCodex.TorsorAndOperations
 
 /-! ## Section 1: Pruned 4-tuple Regime4 and bridge to ZeroEquivalence.Kernel -/

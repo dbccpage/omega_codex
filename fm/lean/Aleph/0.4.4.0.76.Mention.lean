@@ -1,4 +1,4 @@
-import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.1.3.0.1.DerivationBasic»
 
 /-!
 # Aleph.«0.4.4.0.76.Mention»
@@ -58,13 +58,6 @@ namespace Derivation
 
 /-! ## The hole makes the datum mentioned -/
 
-/-- Every plugged instance mentions its datum, because every
-well-formed context has a hole and the hole receives it. -/
-theorem mem_plug_of_hole {c : Ctx} (h : none ∈ c.slots) (d : Nat) :
-    d ∈ (plug c d).2 := by
-  simp only [plug]
-  exact List.mem_map.mpr ⟨none, h, rfl⟩
-
 /-- An instance whose arguments are all below `n` is not a plug of a
 datum that is not below `n`. -/
 theorem not_mem_of_arg_out_of_range {r : Regime}
@@ -100,41 +93,6 @@ theorem exists_out_of_range_slot (n : Nat) :
         · exact ⟨x, List.mem_cons_self, hx⟩
     · obtain ⟨x, hx, hxn⟩ := ih hall
       exact ⟨x, List.mem_cons_of_mem _ hx, hxn⟩
-
-/-! ## R3 — the mention lemma -/
-
-/-- **R3.**  Adding instances that mention neither target datum leaves
-the collapse of that pair exactly as it was.
-
-This is the statement the pruning uses: an instance-only delta can only
-change the target pair's profiles by mentioning a target datum. -/
-theorem collapsed_append_unmentioning
-    (r : Regime) (new : List Inst) (d d' : Nat)
-    (hd : ∀ p ∈ new, d ∉ p.2) (hd' : ∀ p ∈ new, d' ∉ p.2) :
-    collapsed { r with insts := r.insts ++ new } d d' ↔ collapsed r d d' := by
-  have key : ∀ (e : Nat) (c : Ctx), none ∈ c.slots →
-      (∀ p ∈ new, e ∉ p.2) →
-      (derivable { r with insts := r.insts ++ new } (plug c e)
-        ↔ derivable r (plug c e)) := by
-    intro e c hhole hnew
-    constructor
-    · rintro (hm | hr)
-      · rcases List.mem_append.mp hm with h | h
-        · exact Or.inl h
-        · exact absurd (mem_plug_of_hole hhole e) (hnew _ h)
-      · exact Or.inr hr
-    · rintro (hm | hr)
-      · exact Or.inl (List.mem_append.mpr (Or.inl hm))
-      · exact Or.inr hr
-  constructor
-  · intro h c hc
-    have hhole : none ∈ c.slots := hc.2.2.1
-    rw [← key d c hhole hd, ← key d' c hhole hd']
-    exact h c hc
-  · intro h c hc
-    have hhole : none ∈ c.slots := hc.2.2.1
-    rw [key d c hhole hd, key d' c hhole hd']
-    exact h c hc
 
 /-! ## R1 — a fresh datum is irrelevant -/
 
