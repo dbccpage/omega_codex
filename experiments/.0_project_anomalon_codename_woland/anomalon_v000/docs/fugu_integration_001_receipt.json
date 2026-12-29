@@ -3949,9 +3949,9 @@
     }
   ],
   "git_and_pr": {
-    "code_commit": "PENDING",
-    "pr_number": "PENDING",
-    "pr_url": "PENDING",
+    "code_commit": "94e327b74690af3ed8b7bf6713c02f0b6a19938a",
+    "pr_number": 1809,
+    "pr_url": "https://github.com/dbccpage/omega_codex/pull/1809",
     "merged": false
   }
 }

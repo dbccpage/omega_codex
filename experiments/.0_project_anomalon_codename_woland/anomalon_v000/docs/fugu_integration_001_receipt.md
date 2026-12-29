@@ -69,5 +69,5 @@ This receipt summarizes the Lean 4.35.0 (`Init`-only) integration of the six Fug
 
 ## Git and PR Metadata
 
-- Code commit: `PENDING`
-- PR: `PENDING` (not merged)
+- Code commit: `94e327b74690af3ed8b7bf6713c02f0b6a19938a`
+- PR: `#1809` — https://github.com/dbccpage/omega_codex/pull/1809 (not merged)
