@@ -3,9 +3,9 @@ import Aleph.«0.4.4.0.2.AuthIncompleteness»
 import Aleph.«0.0.0.0.2.Relation»
 import Aleph.«0.0.0.0.3.MarkReports»
 import Aleph.«0.0.0.0.4.FiberObstruction»
-import Aleph.«0.0.0.0.7.CriterionRetention»
+import Aleph.«0.0.0.0.6.CriterionRetention»
 import Aleph.«0.0.0.0.5.Refinement»
-import Aleph.«0.0.0.0.6.TeachingInterface»
+import Aleph.«0.0.0.0.5.TeachingInterface»
 import Aleph.«0.0.1.0.0.PointedRelations»
 import Aleph.«0.0.1.1.0.BooleanDifference»
 import Aleph.«0.0.1.2.0.Apartness»
@@ -213,7 +213,7 @@ import Aleph.«0.9.0.0.0.AxiomReport»
 import Aleph.«1.9.0.0.0.AbsorbedInit»
 import Aleph.«0.9.1.0.0.AnaPaperAdapters»
 import Aleph.«0.9.1.0.1.AuthIncompleteness»
-import Aleph.«0.9.1.0.2.GenerativeReconstruction»
+import Aleph.«0.1.6.2.0.GenerativeReconstruction»
 
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 import Aleph.«0.0.2.5.1.ApartFirst»

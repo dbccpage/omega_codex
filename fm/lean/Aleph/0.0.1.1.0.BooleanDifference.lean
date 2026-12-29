@@ -123,7 +123,7 @@ theorem empty_carrier_has_no_rung
 #print axioms difference_correct
 #print axioms counterpart_ne
 #print axioms counterpart_involution
-#print axioms counterpart_unique_from_S2
+#print axioms counterpart_unique
 #print axioms S2_two_ends
 #print axioms empty_carrier_has_no_rung
 

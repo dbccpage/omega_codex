@@ -49,8 +49,8 @@ theorem joint_eq_iff {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (n
    fun h => Prod.ext h.1 h.2⟩
 
 /-- A report through which both coordinates factor also factors the joint report. -/
-theorem joint_least {X : Type u} {R : Type v} {Q : Type w} {R' : Type z}
-    {pi : Report X R} {need : Demand X Q} {refined : X → R'}
+theorem joint_universal {X : Type u} {R : Type v} {Q : Type w} {R' : Type z}
+    (pi : Report X R) (need : Demand X Q) (refined : X → R')
     (reportFactors : Factors refined pi) (needFactors : Factors refined need) :
     Factors refined (Joint pi need) := by
   obtain ⟨report, hr⟩ := reportFactors
@@ -62,7 +62,7 @@ theorem joint_separation {X : Type u} {R : Type v} {Q : Type w} {R' : Type z}
     {pi : Report X R} {need : Demand X Q} {refined : X → R'}
     (reportFactors : Factors refined pi) (needFactors : Factors refined need)
     {a b : X} (different : Joint pi need a ≠ Joint pi need b) : refined a ≠ refined b := by
-  obtain ⟨decode, agrees⟩ := joint_least reportFactors needFactors
+  obtain ⟨decode, agrees⟩ := joint_universal pi need refined reportFactors needFactors
   exact fun h => different ((agrees a).symm.trans ((congrArg decode h).trans (agrees b)))
 
 /-- An adequate report preserves every distinction the demand requires. -/
@@ -70,6 +70,13 @@ theorem adequate_preserves {X : Type u} {R : Type v} {Q : Type w} (rho : Report 
     (d : R → Q) (hd : ∀ a, d (rho a) = need a) {a b : X}
     (hne : need a ≠ need b) : rho a ≠ rho b :=
   fun heq => hne ((hd a).symm.trans ((congrArg d heq).trans (hd b)))
+
+/-- Any coordinate added to remove an obstruction must separate the obstructed pair. -/
+theorem added_coordinate_must_separate {X : Type u} {R : Type v} {S : Type w} {Q : Type z}
+    {pi : Report X R} {need : Demand X Q} {a b : X}
+    (h : O pi need a b) (extra : X → S) (decoded : Factors (Joint pi extra) need) :
+    extra a ≠ extra b := fun same =>
+  O_blocks_factors (Joint pi extra) need ⟨Prod.ext h.1 same, h.2⟩ decoded
 
 /-- Separation corollary of `joint_universal`: any report through which both
 `pi` and `need` factor separates every pair `Joint pi need` separates. -/
@@ -102,6 +109,7 @@ theorem constant_need_factors : Factors pi sameToken :=
 #print axioms joint_least
 #print axioms joint_separation
 #print axioms adequate_preserves
+#print axioms added_coordinate_must_separate
 #print axioms paired_separates
 #print axioms paired_factors
 #print axioms constant_need_factors

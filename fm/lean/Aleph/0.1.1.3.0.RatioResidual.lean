@@ -143,21 +143,6 @@ theorem den_ne_zero (p : Ratio) : p.den ≠ 0 := by
 private theorem den_cast_ne_zero (p : Ratio) : (p.den : Int) ≠ 0 :=
   fun h => den_ne_zero p (Int.ofNat_inj.mp h)
 
-/-- Cross multiplication is transitive because the common denominator is nonzero. -/
-theorem same_trans {p q r : Ratio} (hpq : same p q) (hqr : same q r) : same p r := by
-  unfold same at *
-  apply Int.eq_of_mul_eq_mul_right (den_cast_ne_zero q)
-  calc
-    (p.num * (r.den : Int)) * (q.den : Int) =
-        (p.num * (q.den : Int)) * (r.den : Int) := by
-      rw [Int.mul_assoc, Int.mul_comm (r.den : Int), ← Int.mul_assoc]
-    _ = (q.num * (p.den : Int)) * (r.den : Int) := congrArg (· * (r.den : Int)) hpq
-    _ = (q.num * (r.den : Int)) * (p.den : Int) := by
-      rw [Int.mul_assoc, Int.mul_comm (p.den : Int), ← Int.mul_assoc]
-    _ = (r.num * (q.den : Int)) * (p.den : Int) := congrArg (· * (p.den : Int)) hqr
-    _ = (r.num * (p.den : Int)) * (q.den : Int) := by
-      rw [Int.mul_assoc, Int.mul_comm (q.den : Int), ← Int.mul_assoc]
-
 def ratioSetoid : Setoid Ratio :=
   ⟨same, ⟨same_refl, same_symm, same_trans⟩⟩
 

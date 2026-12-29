@@ -28,7 +28,9 @@ structure IsApart {X : Type u} (r : X → X → Prop) : Prop where
   symm : ∀ x y, r x y → r y x
   cotrans : ∀ x y, r x y → ∀ z, r x z ∨ r z y
 
-theorem bool_ne_isApart : IsApart (fun x y : Bool => x ≠ y) where
+/-- Inequality on any type with decidable equality is a positive apartness. -/
+theorem decidableEq_ne_isApart {X : Type u} [DecidableEq X] :
+    IsApart (fun x y : X => x ≠ y) where
   irrefl := fun _ h => h rfl
   symm := fun _ _ h => Ne.symm h
   cotrans := fun x y hxy z => by
@@ -38,6 +40,9 @@ theorem bool_ne_isApart : IsApart (fun x y : Bool => x ≠ y) where
       exact hxy (hxz.trans hzy)
     · left
       exact hxz
+
+theorem bool_ne_isApart : IsApart (fun x y : Bool => x ≠ y) :=
+  decidableEq_ne_isApart
 
 /-- Under positive apartness, non-apartness is an equivalence relation.
 Transitivity spends cotransitivity. -/
@@ -159,9 +164,11 @@ end Aleph.Apartness
 
 /-! ## Public theorem axiom census -/
 
+#print axioms Aleph.Apartness.IsApart.not_apart_equivalence
 #print axioms Aleph.Apartness.bool_false_apart_true
 #print axioms Aleph.Apartness.bool_ne_isApart
 #print axioms Aleph.Apartness.bystander_unresolved
+#print axioms Aleph.Apartness.decidableEq_ne_isApart
 #print axioms Aleph.Apartness.edge3Sym_irrefl
 #print axioms Aleph.Apartness.edge3Sym_not_cotrans
 #print axioms Aleph.Apartness.edge3Sym_symm
@@ -172,3 +179,6 @@ end Aleph.Apartness
 #print axioms Aleph.Apartness.indist_refl
 #print axioms Aleph.Apartness.indist_symm
 #print axioms Aleph.Apartness.indist_trans
+#print axioms Aleph.Apartness.triEdge3_irrefl
+#print axioms Aleph.Apartness.triEdge3_not_isApart
+#print axioms Aleph.Apartness.triEdge3_symm

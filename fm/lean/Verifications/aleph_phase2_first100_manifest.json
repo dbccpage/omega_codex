@@ -1,0 +1,2110 @@
+{
+  "schema": "aleph_phase2_first100_manifest_v1",
+  "starting_sha": "2ff5f71567429b04af9d45fb427965242d2bb6e2",
+  "branch": "antigravity/aleph-first-100",
+  "continuation_point_after_100": "fm/lean/Aleph/0.2.4.0.12.PrimitiveWitness.lean",
+  "baseline_summary": {
+    "file_count": 100,
+    "total_lines": 37251,
+    "total_defs": 1273,
+    "total_theorems": 2554,
+    "files_with_paper_name": [
+      "fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean"
+    ]
+  },
+  "files": [
+    {
+      "index": 1,
+      "original_file": "fm/lean/Aleph/0.0.0.0.0.MinusOne.lean",
+      "stem": "0.0.0.0.0.MinusOne",
+      "lines": 1033,
+      "baseline_defs": 53,
+      "baseline_theorems": 59,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 49,
+      "baseline_namespaces": [
+        "Aleph.MinusOne"
+      ],
+      "baseline_imports": [
+        "Init"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 2,
+      "original_file": "fm/lean/Aleph/0.0.0.0.1.Mark.lean",
+      "stem": "0.0.0.0.1.Mark",
+      "lines": 149,
+      "baseline_defs": 6,
+      "baseline_theorems": 15,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 15,
+      "baseline_namespaces": [
+        "Aleph.PreMark",
+        "Aleph.EmptyCarrier",
+        "Aleph.Mark"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 3,
+      "original_file": "fm/lean/Aleph/0.0.0.0.2.Relation.lean",
+      "stem": "0.0.0.0.2.Relation",
+      "lines": 420,
+      "baseline_defs": 24,
+      "baseline_theorems": 34,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 34,
+      "baseline_namespaces": [
+        "Aleph.Relation",
+        "Aleph",
+        "Aleph.Relation"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.1.Mark\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 4,
+      "original_file": "fm/lean/Aleph/0.0.0.0.3.MarkReports.lean",
+      "stem": "0.0.0.0.3.MarkReports",
+      "lines": 93,
+      "baseline_defs": 7,
+      "baseline_theorems": 6,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 6,
+      "baseline_namespaces": [
+        "Aleph.Report"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 5,
+      "original_file": "fm/lean/Aleph/0.0.0.0.4.FiberObstruction.lean",
+      "stem": "0.0.0.0.4.FiberObstruction",
+      "lines": 353,
+      "baseline_defs": 12,
+      "baseline_theorems": 27,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 30,
+      "baseline_namespaces": [
+        "Aleph.Obstruction"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.3.MarkReports\u00bb",
+        "Aleph.\u00ab0.0.0.0.0.MinusOne\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 6,
+      "original_file": "fm/lean/Aleph/0.0.0.0.5.Refinement.lean",
+      "stem": "0.0.0.0.5.Refinement",
+      "lines": 109,
+      "baseline_defs": 3,
+      "baseline_theorems": 9,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 9,
+      "baseline_namespaces": [
+        "Aleph.Refinement"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 7,
+      "original_file": "fm/lean/Aleph/0.0.0.0.5.TeachingInterface.lean",
+      "stem": "0.0.0.0.5.TeachingInterface",
+      "lines": 133,
+      "baseline_defs": 10,
+      "baseline_theorems": 9,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 9,
+      "baseline_namespaces": [
+        "Aleph.Teaching"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.1.Mark\u00bb",
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb",
+        "Aleph.\u00ab0.0.0.0.3.MarkReports\u00bb",
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 8,
+      "original_file": "fm/lean/Aleph/0.0.0.0.6.CriterionRetention.lean",
+      "stem": "0.0.0.0.6.CriterionRetention",
+      "lines": 170,
+      "baseline_defs": 5,
+      "baseline_theorems": 8,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 8,
+      "baseline_namespaces": [
+        "Aleph.Relation"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 9,
+      "original_file": "fm/lean/Aleph/0.0.0.0.7.ClassicalCriterionInfimum.lean",
+      "stem": "0.0.0.0.7.ClassicalCriterionInfimum",
+      "lines": 52,
+      "baseline_defs": 0,
+      "baseline_theorems": 1,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 1,
+      "baseline_namespaces": [
+        "Aleph.Relation"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.1.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 10,
+      "original_file": "fm/lean/Aleph/0.0.0.0.8.MagmoidalLawvere.lean",
+      "stem": "0.0.0.0.8.MagmoidalLawvere",
+      "lines": 62,
+      "baseline_defs": 1,
+      "baseline_theorems": 1,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 1,
+      "baseline_namespaces": [
+        "Aleph.MinusOne"
+      ],
+      "baseline_imports": [
+        "Init"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 11,
+      "original_file": "fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean",
+      "stem": "0.0.1.0.0.PointedRelations",
+      "lines": 181,
+      "baseline_defs": 13,
+      "baseline_theorems": 9,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 18,
+      "baseline_namespaces": [
+        "Aleph.PointedRelations"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 12,
+      "original_file": "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean",
+      "stem": "0.0.1.1.0.BooleanDifference",
+      "lines": 340,
+      "baseline_defs": 14,
+      "baseline_theorems": 38,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 46,
+      "baseline_namespaces": [
+        "Aleph.BooleanDifference",
+        "Aleph.CarrierCut",
+        "Aleph.Ground",
+        "Aleph.Symmetry"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 13,
+      "original_file": "fm/lean/Aleph/0.0.1.2.0.Apartness.lean",
+      "stem": "0.0.1.2.0.Apartness",
+      "lines": 174,
+      "baseline_defs": 5,
+      "baseline_theorems": 17,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 13,
+      "baseline_namespaces": [
+        "Aleph.Apartness"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 14,
+      "original_file": "fm/lean/Aleph/0.0.2.0.0.PointedInitiality.lean",
+      "stem": "0.0.2.0.0.PointedInitiality",
+      "lines": 388,
+      "baseline_defs": 9,
+      "baseline_theorems": 23,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 46,
+      "baseline_namespaces": [
+        "Aleph.PointedRelations"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.1.0.0.PointedRelations\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 15,
+      "original_file": "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
+      "stem": "0.0.2.1.0.PrimitiveDifference",
+      "lines": 249,
+      "baseline_defs": 9,
+      "baseline_theorems": 29,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 38,
+      "baseline_namespaces": [
+        "OmegaCodex.PrimitiveDifference"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.1.1.0.BooleanDifference\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 16,
+      "original_file": "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean",
+      "stem": "0.0.2.1.1.ZeroEquivalence",
+      "lines": 738,
+      "baseline_defs": 35,
+      "baseline_theorems": 69,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 69,
+      "baseline_namespaces": [
+        "Aleph.ZeroEquivalence",
+        "ObsDescent"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+        "Aleph.\u00ab0.0.2.1.0.PrimitiveDifference\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 17,
+      "original_file": "fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean",
+      "stem": "0.0.2.1.2.ApartnessSchemaPrices",
+      "lines": 239,
+      "baseline_defs": 13,
+      "baseline_theorems": 9,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 17,
+      "baseline_namespaces": [
+        "WitnessedDifference.ApartnessSchemaPrices"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.1.1.ZeroEquivalence\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 18,
+      "original_file": "fm/lean/Aleph/0.0.2.1.3.NineReadings.lean",
+      "stem": "0.0.2.1.3.NineReadings",
+      "lines": 1207,
+      "baseline_defs": 40,
+      "baseline_theorems": 146,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 146,
+      "baseline_namespaces": [
+        "WitnessedDifference.NineReadings"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.1.2.ApartnessSchemaPrices\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 19,
+      "original_file": "fm/lean/Aleph/0.0.2.1.4.OccurrenceSupport.lean",
+      "stem": "0.0.2.1.4.OccurrenceSupport",
+      "lines": 483,
+      "baseline_defs": 16,
+      "baseline_theorems": 38,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 49,
+      "baseline_namespaces": [
+        "WitnessedDifference.Beginning"
+      ],
+      "baseline_imports": [
+        "WitnessedDifference.PointingFloor"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 20,
+      "original_file": "fm/lean/Aleph/0.0.2.2.0.DifferenceVocabulary.lean",
+      "stem": "0.0.2.2.0.DifferenceVocabulary",
+      "lines": 274,
+      "baseline_defs": 10,
+      "baseline_theorems": 19,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 25,
+      "baseline_namespaces": [
+        "OmegaCodex.Cosmos.PrimitiveVocabulary",
+        "OmegaCodex.Cosmos.PrimitiveVocabulary"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.1.2.0.Apartness\u00bb",
+        "Aleph.\u00ab0.0.2.1.1.ZeroEquivalence\u00bb",
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 21,
+      "original_file": "fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean",
+      "stem": "0.0.2.3.0.PrimDiff",
+      "lines": 658,
+      "baseline_defs": 12,
+      "baseline_theorems": 48,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 57,
+      "baseline_namespaces": [
+        "PrimDiff"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.1.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 22,
+      "original_file": "fm/lean/Aleph/0.0.2.3.1.PrimitiveCore.lean",
+      "stem": "0.0.2.3.1.PrimitiveCore",
+      "lines": 1305,
+      "baseline_defs": 53,
+      "baseline_theorems": 146,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 151,
+      "baseline_namespaces": [
+        "PrimitiveCore",
+        "Eschaton"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.1.3.NineReadings\u00bb",
+        "Aleph.\u00ab0.0.1.2.0.Apartness\u00bb",
+        "Aleph.\u00ab0.0.2.1.1.ZeroEquivalence\u00bb",
+        "Aleph.\u00ab0.0.2.3.0.PrimDiff\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 23,
+      "original_file": "fm/lean/Aleph/0.0.2.3.2.DiffInterface.lean",
+      "stem": "0.0.2.3.2.DiffInterface",
+      "lines": 862,
+      "baseline_defs": 43,
+      "baseline_theorems": 39,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 47,
+      "baseline_namespaces": [
+        "DiffInterface"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.1.1.ZeroEquivalence\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 24,
+      "original_file": "fm/lean/Aleph/0.0.2.3.3.PositiveApartness.lean",
+      "stem": "0.0.2.3.3.PositiveApartness",
+      "lines": 348,
+      "baseline_defs": 5,
+      "baseline_theorems": 24,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 34,
+      "baseline_namespaces": [
+        "Apartness"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.1.2.0.Apartness\u00bb",
+        "Aleph.\u00ab0.0.2.3.1.PrimitiveCore\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 25,
+      "original_file": "fm/lean/Aleph/0.0.2.3.4.ClassicalLocated.lean",
+      "stem": "0.0.2.3.4.ClassicalLocated",
+      "lines": 44,
+      "baseline_defs": 0,
+      "baseline_theorems": 5,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 5,
+      "baseline_namespaces": [
+        "PrimitiveCore"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.3.1.PrimitiveCore\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 26,
+      "original_file": "fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
+      "stem": "0.0.2.5.0.UnnamedStructure",
+      "lines": 418,
+      "baseline_defs": 20,
+      "baseline_theorems": 22,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 19,
+      "baseline_namespaces": [
+        "Aleph.Unpointed"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.1.4.OccurrenceSupport\u00bb",
+        "WitnessedDifference.PointingExtraction"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 27,
+      "original_file": "fm/lean/Aleph/0.0.2.5.1.ApartFirst.lean",
+      "stem": "0.0.2.5.1.ApartFirst",
+      "lines": 184,
+      "baseline_defs": 10,
+      "baseline_theorems": 9,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 9,
+      "baseline_namespaces": [
+        "Aleph.Unpointed.ApartFirst",
+        "Aleph.Unpointed.ApartFirst"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.5.0.UnnamedStructure\u00bb",
+        "Aleph.\u00ab0.0.1.2.0.Apartness\u00bb",
+        "WitnessedDifference.TwonessSupply"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 28,
+      "original_file": "fm/lean/Aleph/0.0.2.5.2.Presentations.lean",
+      "stem": "0.0.2.5.2.Presentations",
+      "lines": 119,
+      "baseline_defs": 3,
+      "baseline_theorems": 4,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 4,
+      "baseline_namespaces": [
+        "Aleph.Unpointed.Presentations"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.5.0.UnnamedStructure\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 29,
+      "original_file": "fm/lean/Aleph/0.0.2.5.3.Reflective.lean",
+      "stem": "0.0.2.5.3.Reflective",
+      "lines": 176,
+      "baseline_defs": 12,
+      "baseline_theorems": 7,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 7,
+      "baseline_namespaces": [
+        "Aleph.Unpointed.Reflective"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.5.0.UnnamedStructure\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 30,
+      "original_file": "fm/lean/Aleph/0.0.2.5.4.Yardstick.lean",
+      "stem": "0.0.2.5.4.Yardstick",
+      "lines": 550,
+      "baseline_defs": 32,
+      "baseline_theorems": 26,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 35,
+      "baseline_namespaces": [
+        "Aleph.Yardstick"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.1.1.0.BooleanDifference\u00bb",
+        "Aleph.\u00ab0.0.2.5.0.UnnamedStructure\u00bb",
+        "Aleph.\u00ab0.0.2.1.4.OccurrenceSupport\u00bb",
+        "WitnessedDifference.TwonessSupply"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 31,
+      "original_file": "fm/lean/Aleph/0.0.2.5.5.Rebuild.lean",
+      "stem": "0.0.2.5.5.Rebuild",
+      "lines": 150,
+      "baseline_defs": 2,
+      "baseline_theorems": 10,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 10,
+      "baseline_namespaces": [
+        "Aleph.Unpointed.Rebuild",
+        "Aleph.Unpointed.Rebuild"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.5.2.Presentations\u00bb",
+        "Aleph.\u00ab0.0.2.5.3.Reflective\u00bb",
+        "Aleph.\u00ab0.0.2.5.4.Yardstick\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 32,
+      "original_file": "fm/lean/Aleph/0.1.0.0.0.ExtensionLabels.lean",
+      "stem": "0.1.0.0.0.ExtensionLabels",
+      "lines": 85,
+      "baseline_defs": 3,
+      "baseline_theorems": 8,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 15,
+      "baseline_namespaces": [
+        "Aleph",
+        "Rule"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 33,
+      "original_file": "fm/lean/Aleph/0.1.1.0.0.GeneratedCounting.lean",
+      "stem": "0.1.1.0.0.GeneratedCounting",
+      "lines": 107,
+      "baseline_defs": 5,
+      "baseline_theorems": 12,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 12,
+      "baseline_namespaces": [
+        "Aleph.GeneratedCounting"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 34,
+      "original_file": "fm/lean/Aleph/0.1.1.0.1.PairQuotient.lean",
+      "stem": "0.1.1.0.1.PairQuotient",
+      "lines": 240,
+      "baseline_defs": 14,
+      "baseline_theorems": 17,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 15,
+      "baseline_namespaces": [
+        "Aleph.Arithmetic.PairQuotient"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 35,
+      "original_file": "fm/lean/Aleph/0.1.1.1.0.TallyArithmetic.lean",
+      "stem": "0.1.1.1.0.TallyArithmetic",
+      "lines": 197,
+      "baseline_defs": 13,
+      "baseline_theorems": 18,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 28,
+      "baseline_namespaces": [
+        "Aleph.GeneratedCounting.Tally",
+        "Aleph.Arithmetic",
+        "Tally"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.1.0.0.GeneratedCounting\u00bb",
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 36,
+      "original_file": "fm/lean/Aleph/0.1.1.2.0.SignedDifference.lean",
+      "stem": "0.1.1.2.0.SignedDifference",
+      "lines": 288,
+      "baseline_defs": 9,
+      "baseline_theorems": 28,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 39,
+      "baseline_namespaces": [
+        "Aleph.Arithmetic.Signed",
+        "Diff"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.1.0.1.PairQuotient\u00bb",
+        "Aleph.\u00ab0.0.0.0.1.Mark\u00bb",
+        "Aleph.\u00ab0.1.1.1.0.TallyArithmetic\u00bb",
+        "Aleph.\u00ab0.1.1.0.1.PairQuotient\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 37,
+      "original_file": "fm/lean/Aleph/0.1.1.3.0.RatioResidual.lean",
+      "stem": "0.1.1.3.0.RatioResidual",
+      "lines": 376,
+      "baseline_defs": 15,
+      "baseline_theorems": 33,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 42,
+      "baseline_namespaces": [
+        "Aleph.Arithmetic.Ratio"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.1.0.1.PairQuotient\u00bb",
+        "Aleph.\u00ab0.0.0.0.1.Mark\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 38,
+      "original_file": "fm/lean/Aleph/0.1.2.0.0.TwoPointIndexObstruction.lean",
+      "stem": "0.1.2.0.0.TwoPointIndexObstruction",
+      "lines": 111,
+      "baseline_defs": 6,
+      "baseline_theorems": 4,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 5,
+      "baseline_namespaces": [
+        "Aleph.TwoPointIndexObstruction"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.1.0.0.PointedRelations\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 39,
+      "original_file": "fm/lean/Aleph/0.1.3.0.0.ExtensionMinimum.lean",
+      "stem": "0.1.3.0.0.ExtensionMinimum",
+      "lines": 133,
+      "baseline_defs": 10,
+      "baseline_theorems": 4,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 4,
+      "baseline_namespaces": [
+        "Aleph.ExtensionMinimum"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 40,
+      "original_file": "fm/lean/Aleph/0.1.3.0.1.DerivationBasic.lean",
+      "stem": "0.1.3.0.1.DerivationBasic",
+      "lines": 665,
+      "baseline_defs": 22,
+      "baseline_theorems": 24,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 27,
+      "baseline_namespaces": [
+        "Derivation"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 41,
+      "original_file": "fm/lean/Aleph/0.1.3.1.0.GrammarMinimum.lean",
+      "stem": "0.1.3.1.0.GrammarMinimum",
+      "lines": 666,
+      "baseline_defs": 28,
+      "baseline_theorems": 35,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 46,
+      "baseline_namespaces": [
+        "Derivation",
+        "Aleph.GrammarMinimum"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.3.0.1.DerivationBasic\u00bb",
+        "Aleph.\u00ab0.1.3.0.0.ExtensionMinimum\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 42,
+      "original_file": "fm/lean/Aleph/0.1.3.1.1.ContextEvaluation.lean",
+      "stem": "0.1.3.1.1.ContextEvaluation",
+      "lines": 176,
+      "baseline_defs": 9,
+      "baseline_theorems": 8,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 8,
+      "baseline_namespaces": [
+        "Ignition",
+        "OmegaCodex.Genesis.GenesisReadings"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.3.0.1.DerivationBasic\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 43,
+      "original_file": "fm/lean/Aleph/0.1.3.2.1.PricedObservation.lean",
+      "stem": "0.1.3.2.1.PricedObservation",
+      "lines": 1724,
+      "baseline_defs": 56,
+      "baseline_theorems": 100,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 100,
+      "baseline_namespaces": [
+        "OmegaCodex.PricedObservation",
+        "Cost",
+        "Witness"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 44,
+      "original_file": "fm/lean/Aleph/0.1.3.3.0.InstrumentCosts.lean",
+      "stem": "0.1.3.3.0.InstrumentCosts",
+      "lines": 157,
+      "baseline_defs": 5,
+      "baseline_theorems": 8,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 11,
+      "baseline_namespaces": [
+        "Aleph.InstrumentCosts"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.3.0.0.ExtensionMinimum\u00bb",
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+        "Aleph.\u00ab0.1.3.2.1.PricedObservation\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 45,
+      "original_file": "fm/lean/Aleph/0.1.3.4.0.MinimumTransfer.lean",
+      "stem": "0.1.3.4.0.MinimumTransfer",
+      "lines": 178,
+      "baseline_defs": 10,
+      "baseline_theorems": 10,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 10,
+      "baseline_namespaces": [
+        "Aleph.MinimumTransfer",
+        "Precision"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.3.1.0.GrammarMinimum\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 46,
+      "original_file": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
+      "stem": "0.1.4.0.0.SeparationProgress",
+      "lines": 1458,
+      "baseline_defs": 60,
+      "baseline_theorems": 72,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 6,
+      "baseline_namespaces": [
+        "OmegaCodex.MinimalSeparation",
+        "Aleph.SeparationProgress"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab1.2.0.0.47.TorsorAndOperations\u00bb",
+        "Aleph.\u00ab0.0.2.1.1.ZeroEquivalence\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 47,
+      "original_file": "fm/lean/Aleph/0.1.4.1.0.PricedRuns.lean",
+      "stem": "0.1.4.1.0.PricedRuns",
+      "lines": 218,
+      "baseline_defs": 21,
+      "baseline_theorems": 16,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 7,
+      "baseline_namespaces": [
+        "Aleph.PricedRuns",
+        "Acquisition"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.3.0.0.ExtensionMinimum\u00bb",
+        "Aleph.\u00ab0.1.4.0.0.SeparationProgress\u00bb",
+        "Aleph.\u00ab0.2.1.2.0.FeatureReports\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 48,
+      "original_file": "fm/lean/Aleph/0.1.5.0.0.ReportCapacity.lean",
+      "stem": "0.1.5.0.0.ReportCapacity",
+      "lines": 328,
+      "baseline_defs": 14,
+      "baseline_theorems": 14,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 2,
+      "baseline_namespaces": [
+        "Aleph.ReportCapacity"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 49,
+      "original_file": "fm/lean/Aleph/0.1.5.1.0.GeneratedTallyLaws.lean",
+      "stem": "0.1.5.1.0.GeneratedTallyLaws",
+      "lines": 688,
+      "baseline_defs": 33,
+      "baseline_theorems": 61,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 1,
+      "baseline_namespaces": [
+        "Aleph.GeneratedCounting"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.1.0.0.GeneratedCounting\u00bb",
+        "Aleph.\u00ab0.0.1.2.0.Apartness\u00bb",
+        "Aleph.\u00ab0.1.5.0.0.ReportCapacity\u00bb",
+        "Aleph.\u00ab0.1.1.1.0.TallyArithmetic\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 50,
+      "original_file": "fm/lean/Aleph/0.1.5.1.1.FreeAdditiveTally.lean",
+      "stem": "0.1.5.1.1.FreeAdditiveTally",
+      "lines": 125,
+      "baseline_defs": 3,
+      "baseline_theorems": 13,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 5,
+      "baseline_namespaces": [
+        "Aleph.FreeAdditiveTally"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.5.1.0.GeneratedTallyLaws\u00bb",
+        "Aleph.\u00ab0.2.3.0.0.ObserverBridge\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 51,
+      "original_file": "fm/lean/Aleph/0.1.5.2.0.BalanceCompletion.lean",
+      "stem": "0.1.5.2.0.BalanceCompletion",
+      "lines": 1356,
+      "baseline_defs": 47,
+      "baseline_theorems": 98,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 3,
+      "baseline_namespaces": [
+        "Aleph.Arithmetic.Balance"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.5.1.0.GeneratedTallyLaws\u00bb",
+        "Aleph.\u00ab0.1.1.2.0.SignedDifference\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 52,
+      "original_file": "fm/lean/Aleph/0.1.5.2.1.FreeAdditiveBalance.lean",
+      "stem": "0.1.5.2.1.FreeAdditiveBalance",
+      "lines": 56,
+      "baseline_defs": 0,
+      "baseline_theorems": 3,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 2,
+      "baseline_namespaces": [
+        "Aleph.FreeAdditiveBalance"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.5.1.1.FreeAdditiveTally\u00bb",
+        "Aleph.\u00ab0.1.5.2.0.BalanceCompletion\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 53,
+      "original_file": "fm/lean/Aleph/0.1.5.3.0.GaussianIntegers.lean",
+      "stem": "0.1.5.3.0.GaussianIntegers",
+      "lines": 877,
+      "baseline_defs": 31,
+      "baseline_theorems": 55,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.Arithmetic.Gaussian"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.5.2.0.BalanceCompletion\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 54,
+      "original_file": "fm/lean/Aleph/0.1.5.4.0.GaussianLocalization.lean",
+      "stem": "0.1.5.4.0.GaussianLocalization",
+      "lines": 1635,
+      "baseline_defs": 42,
+      "baseline_theorems": 79,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.Arithmetic.GaussianFractions"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.5.3.0.GaussianIntegers\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 55,
+      "original_file": "fm/lean/Aleph/0.1.5.4.1.RatioInterpretation.lean",
+      "stem": "0.1.5.4.1.RatioInterpretation",
+      "lines": 72,
+      "baseline_defs": 2,
+      "baseline_theorems": 7,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 3,
+      "baseline_namespaces": [
+        "Aleph.Arithmetic.Ratio"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.1.3.0.RatioResidual\u00bb",
+        "Aleph.\u00ab0.1.5.4.0.GaussianLocalization\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 56,
+      "original_file": "fm/lean/Aleph/0.1.5.5.0.LiftSchedules.lean",
+      "stem": "0.1.5.5.0.LiftSchedules",
+      "lines": 708,
+      "baseline_defs": 18,
+      "baseline_theorems": 66,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.LiftSchedules"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.5.0.0.ReportCapacity\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 57,
+      "original_file": "fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean",
+      "stem": "0.1.5.5.1.StageCapacityControls",
+      "lines": 203,
+      "baseline_defs": 17,
+      "baseline_theorems": 22,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Anomalon.Stages",
+        "Anomalon.SubsetSchedule"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.5.5.0.LiftSchedules\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 58,
+      "original_file": "fm/lean/Aleph/0.1.5.6.0.HeronControls.lean",
+      "stem": "0.1.5.6.0.HeronControls",
+      "lines": 163,
+      "baseline_defs": 4,
+      "baseline_theorems": 4,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 2,
+      "baseline_namespaces": [
+        "Aleph.Arithmetic.HeronControls"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.5.4.0.GaussianLocalization\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 59,
+      "original_file": "fm/lean/Aleph/0.1.6.0.0.Paper000Relational.lean",
+      "stem": "0.1.6.0.0.Paper000Relational",
+      "lines": 699,
+      "baseline_defs": 26,
+      "baseline_theorems": 55,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Paper000Relational"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": true
+    },
+    {
+      "index": 60,
+      "original_file": "fm/lean/Aleph/0.1.6.1.0.SourceMinimumRSI.lean",
+      "stem": "0.1.6.1.0.SourceMinimumRSI",
+      "lines": 56,
+      "baseline_defs": 6,
+      "baseline_theorems": 5,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 5,
+      "baseline_namespaces": [
+        "MinimumRSI"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 61,
+      "original_file": "fm/lean/Aleph/0.1.6.2.0.GenerativeReconstruction.lean",
+      "stem": "0.1.6.2.0.GenerativeReconstruction",
+      "lines": 599,
+      "baseline_defs": 27,
+      "baseline_theorems": 48,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 44,
+      "baseline_namespaces": [
+        "Aleph.GenerativeReconstruction"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.0.MinusOne\u00bb",
+        "Aleph.\u00ab0.0.0.0.1.Mark\u00bb",
+        "Aleph.\u00ab0.0.0.0.2.Relation\u00bb",
+        "Aleph.\u00ab0.0.0.0.3.MarkReports\u00bb",
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+        "Aleph.\u00ab0.0.0.0.5.Refinement\u00bb",
+        "Aleph.\u00ab0.0.2.0.0.PointedInitiality\u00bb",
+        "Aleph.\u00ab0.1.1.0.0.GeneratedCounting\u00bb",
+        "Aleph.\u00ab0.1.1.0.1.PairQuotient\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 62,
+      "original_file": "fm/lean/Aleph/0.2.0.0.0.ReportTerms.lean",
+      "stem": "0.2.0.0.0.ReportTerms",
+      "lines": 67,
+      "baseline_defs": 5,
+      "baseline_theorems": 2,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.ReportTerms"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 63,
+      "original_file": "fm/lean/Aleph/0.2.0.1.0.EmptyReportBoundary.lean",
+      "stem": "0.2.0.1.0.EmptyReportBoundary",
+      "lines": 51,
+      "baseline_defs": 1,
+      "baseline_theorems": 1,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.EmptyReportBoundary"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.0.0.0.ReportTerms\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 64,
+      "original_file": "fm/lean/Aleph/0.2.0.1.1.RetainBoundary.lean",
+      "stem": "0.2.0.1.1.RetainBoundary",
+      "lines": 49,
+      "baseline_defs": 1,
+      "baseline_theorems": 1,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.RetainBoundary"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.0.0.0.ReportTerms\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 65,
+      "original_file": "fm/lean/Aleph/0.2.0.1.2.StableLabelBoundary.lean",
+      "stem": "0.2.0.1.2.StableLabelBoundary",
+      "lines": 47,
+      "baseline_defs": 1,
+      "baseline_theorems": 1,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.StableLabelBoundary"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.0.0.0.ReportTerms\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 66,
+      "original_file": "fm/lean/Aleph/0.2.0.1.3.RenewBoundary.lean",
+      "stem": "0.2.0.1.3.RenewBoundary",
+      "lines": 51,
+      "baseline_defs": 1,
+      "baseline_theorems": 1,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.RenewBoundary"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.0.0.0.ReportTerms\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 67,
+      "original_file": "fm/lean/Aleph/0.2.0.1.4.InitialReportBoundary.lean",
+      "stem": "0.2.0.1.4.InitialReportBoundary",
+      "lines": 51,
+      "baseline_defs": 1,
+      "baseline_theorems": 1,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.InitialReportBoundary"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.0.0.0.ReportTerms\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 68,
+      "original_file": "fm/lean/Aleph/0.2.1.0.0.Collision.lean",
+      "stem": "0.2.1.0.0.Collision",
+      "lines": 88,
+      "baseline_defs": 2,
+      "baseline_theorems": 7,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 69,
+      "original_file": "fm/lean/Aleph/0.2.1.1.0.FiniteDecoder.lean",
+      "stem": "0.2.1.1.0.FiniteDecoder",
+      "lines": 89,
+      "baseline_defs": 2,
+      "baseline_theorems": 5,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.1.0.0.Collision\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 70,
+      "original_file": "fm/lean/Aleph/0.2.1.2.0.FeatureReports.lean",
+      "stem": "0.2.1.2.0.FeatureReports",
+      "lines": 84,
+      "baseline_defs": 1,
+      "baseline_theorems": 8,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.1.0.0.Collision\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 71,
+      "original_file": "fm/lean/Aleph/0.2.1.3.0.FiniteReportWidth.lean",
+      "stem": "0.2.1.3.0.FiniteReportWidth",
+      "lines": 251,
+      "baseline_defs": 24,
+      "baseline_theorems": 29,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Anomalon.Reports",
+        "Anomalon.Observations",
+        "Anomalon.FiniteReports"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.5.0.0.ReportCapacity\u00bb",
+        "Aleph.\u00ab0.2.4.9.0.InstitutionRecovery\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 72,
+      "original_file": "fm/lean/Aleph/0.2.1.3.1.FiberWidth.lean",
+      "stem": "0.2.1.3.1.FiberWidth",
+      "lines": 1428,
+      "baseline_defs": 12,
+      "baseline_theorems": 66,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 61,
+      "baseline_namespaces": [
+        "Aleph.Discovery.FiberWidth"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.3.1.3.FiberDescent\u00bb",
+        "Aleph.\u00ab0.2.1.3.0.FiniteReportWidth\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 73,
+      "original_file": "fm/lean/Aleph/0.2.1.3.2.ImageFactorBridge.lean",
+      "stem": "0.2.1.3.2.ImageFactorBridge",
+      "lines": 243,
+      "baseline_defs": 1,
+      "baseline_theorems": 17,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 10,
+      "baseline_namespaces": [
+        "Aleph.ImageFactor"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+        "Aleph.\u00ab0.2.3.1.3.FiberDescent\u00bb",
+        "Aleph.\u00ab0.2.3.1.0.QuotientDescent\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 74,
+      "original_file": "fm/lean/Aleph/0.2.2.0.0.ObserverResolution.lean",
+      "stem": "0.2.2.0.0.ObserverResolution",
+      "lines": 762,
+      "baseline_defs": 26,
+      "baseline_theorems": 55,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Reasoning.ObserverResolution"
+      ],
+      "baseline_imports": [],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 75,
+      "original_file": "fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean",
+      "stem": "0.2.2.0.1.FiniteReportNormalForm",
+      "lines": 62,
+      "baseline_defs": 2,
+      "baseline_theorems": 5,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 5,
+      "baseline_namespaces": [
+        "Aleph.FiniteReport"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.2.0.0.ObserverResolution\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 76,
+      "original_file": "fm/lean/Aleph/0.2.3.0.0.ObserverBridge.lean",
+      "stem": "0.2.3.0.0.ObserverBridge",
+      "lines": 359,
+      "baseline_defs": 13,
+      "baseline_theorems": 26,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 25,
+      "baseline_namespaces": [
+        "ObserverBridge",
+        "ObserverBridge",
+        "Aleph.ReportDescent"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.5.Refinement\u00bb",
+        "Aleph.\u00ab0.2.4.0.6.Observation\u00bb",
+        "ReportFiberDescent"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 77,
+      "original_file": "fm/lean/Aleph/0.2.3.1.0.QuotientDescent.lean",
+      "stem": "0.2.3.1.0.QuotientDescent",
+      "lines": 54,
+      "baseline_defs": 0,
+      "baseline_theorems": 4,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 4,
+      "baseline_namespaces": [
+        "Aleph.QuotientDescent"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab1.2.0.0.8.ObsDescent\u00bb",
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 78,
+      "original_file": "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean",
+      "stem": "0.2.3.1.1.TransformationDescent",
+      "lines": 256,
+      "baseline_defs": 10,
+      "baseline_theorems": 25,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 10,
+      "baseline_namespaces": [
+        "Aleph.Discovery.TransformationDescent"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+        "Aleph.\u00ab0.2.4.9.0.InstitutionRecovery\u00bb",
+        "Aleph.\u00ab1.1.0.0.198.FiniteDistinction\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 79,
+      "original_file": "fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean",
+      "stem": "0.2.3.1.2.ObservationalAdequacy",
+      "lines": 548,
+      "baseline_defs": 12,
+      "baseline_theorems": 37,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 18,
+      "baseline_namespaces": [
+        "Aleph.Discovery.ObservationalAdequacy"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.3.1.1.TransformationDescent\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 80,
+      "original_file": "fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean",
+      "stem": "0.2.3.1.3.FiberDescent",
+      "lines": 950,
+      "baseline_defs": 4,
+      "baseline_theorems": 54,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 49,
+      "baseline_namespaces": [
+        "Aleph.Discovery.FiberDescent"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.3.1.2.ObservationalAdequacy\u00bb",
+        "Aleph.\u00ab0.0.0.0.5.Refinement\u00bb",
+        "Aleph.\u00ab0.1.5.0.0.ReportCapacity\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 81,
+      "original_file": "fm/lean/Aleph/0.2.3.1.4.SixPredicates.lean",
+      "stem": "0.2.3.1.4.SixPredicates",
+      "lines": 730,
+      "baseline_defs": 9,
+      "baseline_theorems": 54,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 54,
+      "baseline_namespaces": [
+        "Aleph.Discovery.SixPredicates"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.3.1.3.FiberDescent\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 82,
+      "original_file": "fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean",
+      "stem": "0.2.3.1.5.FutureFaithfulCompression",
+      "lines": 947,
+      "baseline_defs": 19,
+      "baseline_theorems": 45,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 12,
+      "baseline_namespaces": [
+        "Aleph.Discovery.Pfp"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.8.6.0.0.ProposalFidelityCore\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 83,
+      "original_file": "fm/lean/Aleph/0.2.3.1.6.Diagnostics.lean",
+      "stem": "0.2.3.1.6.Diagnostics",
+      "lines": 778,
+      "baseline_defs": 16,
+      "baseline_theorems": 72,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 5,
+      "baseline_namespaces": [
+        "Aleph.Discovery.Pfp",
+        "Step6"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.3.1.1.TransformationDescent\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 84,
+      "original_file": "fm/lean/Aleph/0.2.3.1.7.ObserverRelativeNonidentifiability.lean",
+      "stem": "0.2.3.1.7.ObserverRelativeNonidentifiability",
+      "lines": 868,
+      "baseline_defs": 24,
+      "baseline_theorems": 45,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 45,
+      "baseline_namespaces": [
+        "Aleph.Discovery.ObserverRelativeNonidentifiability"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 85,
+      "original_file": "fm/lean/Aleph/0.2.3.1.8.FiberDescentClassifier.lean",
+      "stem": "0.2.3.1.8.FiberDescentClassifier",
+      "lines": 1086,
+      "baseline_defs": 5,
+      "baseline_theorems": 63,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 63,
+      "baseline_namespaces": [
+        "Aleph.Discovery.FiberDescent"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.3.1.3.FiberDescent\u00bb",
+        "Aleph.\u00ab0.2.1.3.1.FiberWidth\u00bb",
+        "Aleph.\u00ab0.2.1.3.2.ImageFactorBridge\u00bb",
+        "Aleph.\u00ab0.3.0.2.0.WitnessExtraction\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 86,
+      "original_file": "fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+      "stem": "0.2.3.1.9.IndependentComparison",
+      "lines": 82,
+      "baseline_defs": 4,
+      "baseline_theorems": 5,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.IndependentComparison"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.4.FiberObstruction\u00bb",
+        "Aleph.TwoShipMemory",
+        "Aleph.IrLedgerCounterexamples"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 87,
+      "original_file": "fm/lean/Aleph/0.2.3.2.0.InstrumentReports.lean",
+      "stem": "0.2.3.2.0.InstrumentReports",
+      "lines": 55,
+      "baseline_defs": 3,
+      "baseline_theorems": 4,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 0,
+      "baseline_namespaces": [
+        "Aleph.InstrumentReports"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.1.3.0.0.ExtensionMinimum\u00bb",
+        "Aleph.\u00ab0.2.3.0.0.ObserverBridge\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 88,
+      "original_file": "fm/lean/Aleph/0.2.3.3.0.RestrictionTransport.lean",
+      "stem": "0.2.3.3.0.RestrictionTransport",
+      "lines": 60,
+      "baseline_defs": 0,
+      "baseline_theorems": 3,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 3,
+      "baseline_namespaces": [
+        "Aleph.RestrictionTransport"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.0.0.5.Refinement\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 89,
+      "original_file": "fm/lean/Aleph/0.2.4.0.0.CapabilityAdequacy.lean",
+      "stem": "0.2.4.0.0.CapabilityAdequacy",
+      "lines": 144,
+      "baseline_defs": 8,
+      "baseline_theorems": 11,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": false,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 11,
+      "baseline_namespaces": [
+        "CognitiveWarfare.CapabilityAdequacy"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.1.1.0.FiniteDecoder\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 90,
+      "original_file": "fm/lean/Aleph/0.2.4.0.1.ClosureContinuation.lean",
+      "stem": "0.2.4.0.1.ClosureContinuation",
+      "lines": 96,
+      "baseline_defs": 5,
+      "baseline_theorems": 5,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 10,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.ClosureContinuation"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.4.0.20.ThreePointMapInvalidation\u00bb",
+        "Derivation.QuotientRetention",
+        "Derivation.ResidualClosure"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 91,
+      "original_file": "fm/lean/Aleph/0.2.4.0.2.FactorDomainsCompat.lean",
+      "stem": "0.2.4.0.2.FactorDomainsCompat",
+      "lines": 41,
+      "baseline_defs": 0,
+      "baseline_theorems": 3,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 3,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.FactorDomainsCompat"
+      ],
+      "baseline_imports": [
+        "InformationTheory.FactorDomains",
+        "Derivation.Compression"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 92,
+      "original_file": "fm/lean/Aleph/0.2.4.0.3.InterpreterLimits.lean",
+      "stem": "0.2.4.0.3.InterpreterLimits",
+      "lines": 83,
+      "baseline_defs": 0,
+      "baseline_theorems": 6,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 6,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.InterpreterLimits"
+      ],
+      "baseline_imports": [
+        "Derivation.ControllerCategory",
+        "Derivation.InterpreterBoundary",
+        "Derivation.Initiality",
+        "Aleph.\u00ab0.4.4.0.55.19L57G1G1Class\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 93,
+      "original_file": "fm/lean/Aleph/0.2.4.0.4.NetworkFidelity.lean",
+      "stem": "0.2.4.0.4.NetworkFidelity",
+      "lines": 113,
+      "baseline_defs": 4,
+      "baseline_theorems": 9,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 13,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.NetworkFidelity"
+      ],
+      "baseline_imports": [
+        "Derivation.NoOutsideFidelity",
+        "Derivation.EndogenousFidelityGenerator",
+        "WitnessedDifference.NaturalSectionHolonomy",
+        "ProjectionObstruction.Factorization.ProjectionFactor"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 94,
+      "original_file": "fm/lean/Aleph/0.2.4.0.5.ObsDescentBridge.lean",
+      "stem": "0.2.4.0.5.ObsDescentBridge",
+      "lines": 60,
+      "baseline_defs": 1,
+      "baseline_theorems": 6,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 7,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.ObsDescentBridge"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab1.2.0.0.8.ObsDescent\u00bb",
+        "Aleph.\u00ab0.0.2.1.1.ZeroEquivalence\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 95,
+      "original_file": "fm/lean/Aleph/0.2.4.0.6.Observation.lean",
+      "stem": "0.2.4.0.6.Observation",
+      "lines": 139,
+      "baseline_defs": 11,
+      "baseline_theorems": 8,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 23,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.Observation"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.1.1.ZeroEquivalence\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 96,
+      "original_file": "fm/lean/Aleph/0.2.4.0.7.ObservationCompat.lean",
+      "stem": "0.2.4.0.7.ObservationCompat",
+      "lines": 68,
+      "baseline_defs": 2,
+      "baseline_theorems": 9,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 11,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.ObservationCompat"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.4.0.6.Observation\u00bb",
+        "Aleph.\u00ab1.2.0.0.8.ObsDescent\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 97,
+      "original_file": "fm/lean/Aleph/0.2.4.0.8.ObserverPairsCompat.lean",
+      "stem": "0.2.4.0.8.ObserverPairsCompat",
+      "lines": 99,
+      "baseline_defs": 4,
+      "baseline_theorems": 7,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 11,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.ObserverPairsCompat"
+      ],
+      "baseline_imports": [
+        "InformationTheory.ObserverPairs",
+        "Aleph.\u00ab0.2.4.0.7.ObservationCompat\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 98,
+      "original_file": "fm/lean/Aleph/0.2.4.0.9.PassageAttachment.lean",
+      "stem": "0.2.4.0.9.PassageAttachment",
+      "lines": 99,
+      "baseline_defs": 1,
+      "baseline_theorems": 6,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": false,
+      "baseline_print_axioms_count": 10,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.PassageAttachment"
+      ],
+      "baseline_imports": [
+        "Derivation.PrimitiveContact",
+        "Derivation.ContactKernel",
+        "Derivation.StableContent",
+        "Derivation.GraphGenesis",
+        "Derivation.Horizon"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 99,
+      "original_file": "fm/lean/Aleph/0.2.4.0.10.PointedOccurrence.lean",
+      "stem": "0.2.4.0.10.PointedOccurrence",
+      "lines": 114,
+      "baseline_defs": 2,
+      "baseline_theorems": 8,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 10,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.PointedOccurrence"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.0.2.1.4.OccurrenceSupport\u00bb",
+        "Aleph.\u00ab1.2.0.0.18.EdgeWithoutNodes\u00bb",
+        "WitnessedDifference.ExternalWitness",
+        "Aleph.\u00ab1.1.0.0.126.OccurrenceCoverage\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    },
+    {
+      "index": 100,
+      "original_file": "fm/lean/Aleph/0.2.4.0.11.PointedOccurrenceCompat.lean",
+      "stem": "0.2.4.0.11.PointedOccurrenceCompat",
+      "lines": 94,
+      "baseline_defs": 3,
+      "baseline_theorems": 7,
+      "baseline_axioms_decl": [],
+      "baseline_has_sorry_or_admit": false,
+      "baseline_has_authority_effect": true,
+      "baseline_has_auto_implicit_false": true,
+      "baseline_print_axioms_count": 10,
+      "baseline_namespaces": [
+        "OmegaCodexEschaton.PointedOccurrenceCompat"
+      ],
+      "baseline_imports": [
+        "Aleph.\u00ab0.2.4.0.10.PointedOccurrence\u00bb",
+        "Aleph.\u00ab0.4.4.0.9.Bridge\u00bb",
+        "Aleph.\u00ab0.4.4.0.8.Breaking\u00bb",
+        "Aleph.\u00ab1.2.0.0.9.PrimitiveCats\u00bb"
+      ],
+      "baseline_paper_in_name_or_ns": false
+    }
+  ]
+}

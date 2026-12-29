@@ -234,12 +234,12 @@ theorem pair_of_reads_does_not_descend (S : Setoid α)
   intro h
   exact unary_no_factor_of_witness S ψ hxy hne ((pair_descends_iff S φ ψ).mp h).2
 
-/-- Deprecated compatibility alias for `pair_descent_partial_obstruction`.
+/-- Deprecated compatibility alias for `pair_of_reads_does_not_descend`.
 Do not read this as a sheaf/cochain LGGR theorem. -/
 abbrev localGreenGlobalRed_pair_obstruction (S : Setoid α)
     (φ : α → γ) (ψ : α → η) (hφ : UnaryCongruent S φ)
     {x y : α} (hxy : S.r x y) (hne : ψ x ≠ ψ y) :=
-  pair_descent_partial_obstruction S φ ψ hφ hxy hne
+  pair_of_reads_does_not_descend S φ ψ hφ hxy hne
 
 /-- Re-encoding remembers precisely the equivalence relation. -/
 def fromSetoid (S : Setoid α) : Kernel α Prop where

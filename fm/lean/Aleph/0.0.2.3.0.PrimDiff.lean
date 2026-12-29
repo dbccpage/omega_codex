@@ -1,4 +1,4 @@
-import Aleph.«0.0.0.0.1.Relation»
+import Aleph.«0.0.0.0.2.Relation»
 
 /-!
 # Aleph.«0.0.2.3.0.PrimDiff»
@@ -358,7 +358,7 @@ theorem swap_is_S2_automorphism :
     ∀ x y, S2 x y ↔ S2 (Bool.not x) (Bool.not y) := by decide
 
 /-- Every endomap preserving the oriented edge fixes both endpoints. -/
-theorem oriented_rigid (f : Bool → Bool)
+theorem oriented_rigid_of_preserves (f : Bool → Bool)
     (preserves : ∀ x y, D2 x y → D2 (f x) (f y)) : ∀ x, f x = x := by
   have h := preserves false true (by decide)
   intro x
