@@ -24,8 +24,6 @@ universe u
 
 namespace Aleph.Arithmetic.PairQuotient
 
-universe u
-
 /-- A cancellative commutative monoid presented explicitly without Mathlib typeclasses. -/
 structure CancellativeCommMonoid (M : Type u) where
   op : M → M → M

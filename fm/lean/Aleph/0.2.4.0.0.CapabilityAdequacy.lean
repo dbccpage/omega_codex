@@ -1,11 +1,17 @@
 import Aleph.«0.2.1.1.0.FiniteDecoder»
 
 /-!
+# Capability adequacy
+
+AuthorityEffect: None.
+
 AST-03. A test plan fixes an observation map. Adequacy is evaluated against
 a separately specified capability profile on a declared list of models.
 The profile supplies the comparison terms. The public observations need
 not determine it.
 -/
+
+set_option autoImplicit false
 
 namespace CognitiveWarfare.CapabilityAdequacy
 

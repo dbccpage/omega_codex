@@ -383,35 +383,29 @@ theorem applyDelta_eq_replayE (r : Regime) (δ : List Item) :
     | none => rfl
     | some mid => exact ih mid
 
-/-- Applying a single candidate item preserves regime well-formedness
-(delegates to `stepE_preserves_wf`). -/
-theorem applyItem_preserves_wf {r r' : Regime} {it : Item}
-    (hwf : r.wf) (happ : applyItem r it = some r') : r'.wf :=
-  stepE_preserves_wf hwf ((applyItem_eq_stepE r it).symm.trans happ)
-
 /-- Applying a candidate delta preserves regime well-formedness
 (delegates to `replayE_preserves_wf`). -/
 theorem applyDelta_preserves_wf {δ : List Item} {r r' : Regime}
     (hwf : r.wf) (happ : applyDelta r δ = some r') : r'.wf :=
   replayE_preserves_wf hwf ((applyDelta_eq_replayE r δ).symm.trans happ)
 
-/-- Datum count is monotone non-decreasing across `applyDelta`. -/
+/-- Datum count is monotone non-decreasing across `applyItem`. -/
 theorem applyItem_data_le {r s : Regime} {it : Item} (h : applyItem r it = some s) :
     r.data ≤ s.data := by
   cases it with
   | newDatum => cases h; exact Nat.le_succ r.data
   | newForm a =>
-    simp only [applyItem] at h
+    simp only [applyItem, Item.toEvent, stepE] at h
     split at h
     · cases h; exact Nat.le_refl _
     · cases h
   | newInst f args =>
-    simp only [applyItem] at h
+    simp only [applyItem, Item.toEvent, stepE] at h
     split at h
     · cases h; exact Nat.le_refl _
     · cases h
   | newRuleAll f =>
-    simp only [applyItem] at h
+    simp only [applyItem, Item.toEvent, stepE] at h
     split at h
     · cases h; exact Nat.le_refl _
     · cases h
@@ -468,14 +462,14 @@ theorem collapsed_append_irrelevant (r : Regime) (extra : List Inst) (d d' : Nat
     have hwf' := (wf_iff c).mp hwf
     exact (deriv_iff c hwf'.2.2.1 d hd).trans ((h c hwf').trans (deriv_iff c hwf'.2.2.1 d' hd').symm)
 
-#print axioms insertNew_idempotent
+#print axioms Aleph.Relation.insertNew_idempotent
 #print axioms separable_not_collapsed
 #print axioms stepE_preserves_wf
 #print axioms replayE_preserves_wf
 #print axioms applyItem_eq_stepE
 #print axioms applyDelta_eq_replayE
 #print axioms applyItem_preserves_wf
-#print axioms applyDelta_preserves_wf
+#print axioms applyItem_data_le
 #print axioms applyDelta_data_le
 #print axioms collapsed_of_empty_insts
 #print axioms collapsed_append_irrelevant

@@ -1,14 +1,19 @@
 import Aleph.«0.0.0.0.5.Refinement»
-import Aleph.«0.2.4.0.6.Observation»
-import ReportFiberDescent
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
+import Aleph.«0.2.1.3.2.ImageFactorBridge»
 
 /-!
-# ObserverBridge — referee experiments (core Lean 4.33, no Mathlib)
+# ObserverBridge — referee experiments (core Lean 4.35)
+
+AuthorityEffect: None.
 
 Everything below is stated over ADMITTED data: a state type `S`, observation
 maps `QA : S → OA`, `QB : S → OB`, and Lean's own types, functions, equality
 and propositional logic (the metatheory). Nothing is derived from `<>`.
 The axiom report is printed at the end of the file.
+Uses `Aleph.Obstruction.FiberConstant`, `Aleph.ImageFactor`,
+`Aleph.ZeroEquivalence`, and `Aleph.Refinement` directly (no out-of-Aleph or
+forward `0.2.4` imports).
 -/
 set_option autoImplicit false
 namespace ObserverBridge
@@ -18,7 +23,7 @@ variable {S : Type u} {OA : Type v} {OB : Type w}
 
 /-- Kernel inclusion: whatever A cannot tell apart, B cannot either. -/
 def KerLE (QA : S → OA) (QB : S → OB) : Prop :=
-  ReportFiberDescent.ConstantOnFibers QA QB
+  Aleph.Obstruction.FiberConstant QA QB
 
 /-- A translation realizes B on the image of A. -/
 def Translates (QA : S → OA) (QB : S → OB) : Prop :=
@@ -219,6 +224,7 @@ end ObserverBridge
 
 #print axioms ObserverBridge.kerLE_of_translates
 #print axioms ObserverBridge.translates_of_kerLE_classical
+#print axioms ObserverBridge.pick_mem
 #print axioms ObserverBridge.listTranslate_spec
 #print axioms ObserverBridge.parity_half_mutual_loss
 #print axioms ObserverBridge.parity_half_joint_sharp
@@ -276,8 +282,8 @@ theorem kerLE_not_decidable_misaligned :
 
 /-- (c) Aligned joint data decides it: on a finite carrier with decidable
 report equality, `KerLE` is a decidable proposition and `decide` settles it. -/
-instance : Decidable (KerLE q3A q3A) := by unfold KerLE ReportFiberDescent.ConstantOnFibers; infer_instance
-instance : Decidable (KerLE q3A q3B) := by unfold KerLE ReportFiberDescent.ConstantOnFibers; infer_instance
+instance : Decidable (KerLE q3A q3A) := by unfold KerLE Aleph.Obstruction.FiberConstant; infer_instance
+instance : Decidable (KerLE q3A q3B) := by unfold KerLE Aleph.Obstruction.FiberConstant; infer_instance
 theorem aligned_decides_pos : KerLE q3A q3A := by decide
 theorem aligned_decides_neg : ¬ KerLE q3A q3B := by decide
 
@@ -291,18 +297,24 @@ universe u v w z
 variable {X : Type u} {R : Type v} {Q : Type w} {T : Type z}
 
 /-- Inclusion of the report kernel gives exactly one decoder on its actual
-image. This uses the representative in the existing image-descent theorem. -/
+image (delegates to `Aleph.ImageFactor`). -/
 theorem image_decoder_iff (p : X → R) (q : X → Q) :
-    (∃ d : ReportFiberDescent.Image p → Q, (∀ x, d (ReportFiberDescent.lifted p x) = q x) ∧
-      ∀ d', (∀ x, d' (ReportFiberDescent.lifted p x) = q x) → d' = d) ↔ KerLE p q :=
-  ReportFiberDescent.unique_decoder_iff p q
+    (∃ d : Aleph.ImageFactor.SubtypeImage p → Q,
+      (∀ x, d ⟨p x, ⟨x, rfl⟩⟩ = q x) ∧
+      ∀ d', (∀ x, d' ⟨p x, ⟨x, rfl⟩⟩ = q x) → d' = d) ↔ KerLE p q := by
+  constructor
+  · rintro ⟨d, hd, _⟩
+    exact Aleph.ImageFactor.fiber_constant_of_subtype_decoder d hd
+  · intro h
+    obtain ⟨d, hd⟩ := (Aleph.ImageFactor.subtype_decoder_iff_fiber_constant p q).mpr h
+    exact ⟨d, hd, fun d' hd' => funext fun r => Aleph.ImageFactor.subtype_decoder_unique hd' hd r⟩
 
 /-- On the quotient by equality of reported values, `Quotient.lift` gives
 a decoder from kernel inclusion without choosing a representative. -/
 theorem quotient_decoder_iff (p : X → R) (q : X → Q) :
-    Factors (OmegaCodexEschaton.Observation.project
-      (OmegaCodexEschaton.Observation.kernelObs p)) q ↔ KerLE p q :=
-  OmegaCodexEschaton.Observation.descends_iff (OmegaCodexEschaton.Observation.kernelObs p) q
+    Factors (Quotient.mk (Aleph.ZeroEquivalence.zeroSetoid (Aleph.ZeroEquivalence.kernelObs p))) q ↔
+      KerLE p q :=
+  ObsDescent.descend_exists_iff (Aleph.ZeroEquivalence.kernelObs p) q
 
 /-- On the empty source, kernel inclusion is vacuous, while a total
 translation would have to return an element of the empty need type. -/
@@ -330,11 +342,11 @@ theorem coarsened_witness {p : X → R} {q : X → Q} {a b : X}
   ⟨congrArg g h.1, h.2⟩
 
 /-- Successful decoding after adding a coordinate requires this coordinate
-to distinguish the witnessed pair. -/
+to distinguish the witnessed pair (delegates to `Aleph.Refinement`). -/
 theorem added_coordinate_must_separate {p : X → R} {q : X → Q} {a b : X}
     (h : O p q a b) (extra : X → T) (decoded : Factors (Refinement.Joint p extra) q) :
     extra a ≠ extra b :=
-  fun e => O_blocks_factors _ q ⟨(Refinement.joint_eq_iff p extra a b).mpr ⟨h.1, e⟩, h.2⟩ decoded
+  Refinement.added_coordinate_must_separate h extra decoded
 
 /-- Computing the new coordinate from the old report preserves its witnessed
 collision, and the resulting pair report cannot decode the need. -/

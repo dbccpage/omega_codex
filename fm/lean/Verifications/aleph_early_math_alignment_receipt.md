@@ -5,7 +5,7 @@ AuthorityEffect: None.
 ## Metadata
 
 | Field | Value |
-|---|---|
+| --- | --- |
 | Branch | `antigravity/aleph-early-math-alignment` |
 | Starting commit SHA (`origin/wdp-lean`) | `0eed00cf8faf91327c80e361c35dc4fe2cf6fab4` |
 | Lean toolchain | `leanprover/lean4:v4.35.0` (Lake 5.0.0) |
@@ -18,7 +18,7 @@ AuthorityEffect: None.
 Classification labels distinguish exact equivalences, specializations, generalizations, and structural correspondences.
 
 | Module | Established Mathematical Structure | Relationship | Key Declarations | Axiom Ceiling |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | `0.0.0.0.1.Mark.lean` | Covariant Yoneda lemma `Nat(Hom(S, -), F) ≃ F(S)` on `Type 0`, `F = Id` specialization, contravariant full faithfulness `Nat(Hom(S, -), Hom(T, -)) ≃ (T → S)`, initial object (`Empty`), terminal object (`Unit`) | `EXACT EQUIVALENCE` (`yonedaEquiv`, `natReader_is_yoneda_id`), `SPECIALIZATION` (`yonedaReaderEquivSlot`, `yonedaEmbedding_full_faithful`), `EXACT EQUIVALENCE` (`EmptyCarrier.isInitial`, `Mark.isTerminal`) | `EndoFunctor`, `idFunctor`, `homFunctor`, `YonedaNat`, `yonedaEquiv`, `natReader_is_yoneda_id`, `yonedaEmbedding_full_faithful`, `EmptyCarrier.isInitial`, `Mark.isTerminal` | `{}` pointwise; `{Quot.sound}` via `funext` for structural equality |
 | `0.0.0.0.2.Relation.lean` | Direct-image / pullback Galois connection `Push ⊣ Pull`, kernel-pair exact-label characterization, bottom/top of refinement lattice | `EXACT EQUIVALENCE` (`push_le_iff_le_pull`, `exactLabel_iff_pull_eq`), `STRUCTURAL CORRESPONDENCE` (`botCriterion`, `topCriterion` with `infCriterion`/`supCriterion`) | `Pull`, `push_le_iff_le_pull`, `preserves_iff_push_le`, `preserves_iff_le_pull`, `reflects_iff_pull_le`, `le_pull_push`, `push_pull_le`, `ExactLabel`, `exactLabel_implies_equivalence`, `botCriterion`, `topCriterion` | `{}` (removed duplicate classical `finite_nested_attains_infCriterion`) |
 | `0.0.0.0.4.FiberObstruction.lean` | Kernel-pair coequalizer universal property and canonical epi–mono image factorization of `pi : X → R` | `EXACT EQUIVALENCE` (`realizedReportFiber_isCoequalizer`, `recoverable_iff_fiberConstant`), `SPECIALIZATION` (`realized_epi_mono_factorization`) | `FiberConstant`, `Recoverable`, `KernelPair`, `realized_fiber_decode_unique`, `realizedReportFiber_isCoequalizer`, `realizedProjection`, `realizedInclusion`, `realized_epi_mono_factorization` | `{Quot.sound}` |
@@ -32,6 +32,7 @@ Classification labels distinguish exact equivalences, specializations, generaliz
 | `0.0.2.1.1.ZeroEquivalence.lean` | Quotient coequalizer bijection, exact match with `Obstruction.ReportKernel`, contravariant functoriality of `relabel` | `EXACT EQUIVALENCE` (`quotient_universal_equiv`, `realizedReportFiber_eq_residualQuotient`) | `realizedReportFiber_eq_residualQuotient`, `QuotientUniversalEquiv`, `quotient_universal_equiv`, `relabel_id`, `relabel_comp`, `relabelQuotientMap_id`, `relabelQuotientMap_comp` | `{}` / `{Quot.sound}` |
 
 Also repaired pre-existing elaboration issues in scope:
+
 - `0.0.1.1.0.BooleanDifference.lean:126`: fixed dangling `#print axioms counterpart_unique_from_S2` → `counterpart_unique`.
 - `0.0.1.2.0.Apartness.lean`: added missing `#print axioms` for `triEdge3_irrefl`, `triEdge3_not_isApart`, `triEdge3_symm`.
 - `0.0.2.0.0.PointedInitiality.lean`: removed dangling `#print axioms oriented_rigid`.
@@ -41,7 +42,7 @@ Also repaired pre-existing elaboration issues in scope:
 ## Verification Results
 
 | Check | Result | Status |
-|---|---|---|
+| --- | --- | --- |
 | `lake build` across all 17 early Aleph modules | Exit 0, 18 jobs, 0 errors, 0 `sorryAx`, 0 custom axioms | `CHECKED` |
 | Axiom audit across build log (500 `#print axioms` lines) | `Classical.choice` only in the 3 explicit `MinusOne.classical_*` theorems and `0.0.0.0.7.ClassicalCriterionInfimum.finite_nested_attains_infCriterion`; all other 15 modules use only `{}` / `{propext}` / `{Quot.sound}` | `CHECKED` |
 | `0.0.1.2.0.Apartness.lean` rebuild after 3 added `#print axioms` | Exit 0, 4 jobs; `triEdge3_irrefl`, `triEdge3_not_isApart`, `triEdge3_symm` depend on `[propext]` | `CHECKED` |

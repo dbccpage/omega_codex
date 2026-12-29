@@ -72,7 +72,7 @@ cotransitivity and tightness. Case analysis here produces propositions. -/
 theorem single_orbit_apart (p : Aleph.Unpointed.Unpointed) :
     Cotrans (Unpointed.apartSignature p).apart ∧
     ∃ P : Pair p.H, P.toSignature = Unpointed.apartSignature p ∧ Tight P := by
-  have cover (x z : p.H) : z = x ∨ z = p.ends.swap x := Ends.coverAt p.ends x z
+  have cover (x z : p.H) : z = x ∨ z = p.ends.swap x := Ends.coversAt p.ends x z
   have tight (x y : p.H) (h : Same (Unpointed.apartSignature p) x y) : x = y :=
     (cover x y).elim Eq.symm (fun e => False.elim (h e))
   refine ⟨?_, ?_⟩

@@ -1,14 +1,18 @@
 import Aleph.«0.1.5.1.0.GeneratedTallyLaws»
-import Aleph.«0.2.3.0.0.ObserverBridge»
+import Aleph.«0.0.0.0.5.Refinement»
 
 /-!
 # Additive interpretation of generated tallies
+
+AuthorityEffect: None.
 
 The admitted closure consists of `empty` and arbitrarily many applications of `extend`.
 The tally datatype supplies these finite terms and its induction principle. Assigning a
 value to one extension determines an additive map into every associative operation with
 an identity. The two-element parity interpretation identifies zero and two extensions.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.FreeAdditiveTally
 
@@ -110,16 +114,24 @@ theorem parity_cannot_decode_count : ¬ Aleph.Obstruction.Factors parity tallyTo
 theorem count_refinement_separates {R : Type v} (extra : Tally → R)
     (decoded : Aleph.Obstruction.Factors (Aleph.Refinement.Joint parity extra) tallyToNat) :
     extra .empty ≠ extra tTwo :=
-  Aleph.ReportDescent.added_coordinate_must_separate parity_obstruction extra decoded
+  Aleph.Refinement.added_coordinate_must_separate parity_obstruction extra decoded
 
 theorem count_coordinate_decodes :
     Aleph.Obstruction.Factors (Aleph.Refinement.Joint parity tallyToNat) tallyToNat :=
   ⟨Prod.snd, fun _ => rfl⟩
 
 #print axioms generated_values_iff
-#print axioms free_additive
+#print axioms evaluate_eq_tallyRec
 #print axioms arithmetic_induction
+#print axioms evaluate_additive
+#print axioms additive_unique
+#print axioms free_additive
+#print axioms nat_interpretation
+#print axioms parity_additive
+#print axioms parity_orbit
+#print axioms parity_obstruction
 #print axioms parity_cannot_decode_count
 #print axioms count_refinement_separates
+#print axioms count_coordinate_decodes
 
 end Aleph.FreeAdditiveTally

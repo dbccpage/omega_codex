@@ -2,6 +2,19 @@ import Aleph.«0.1.5.1.0.GeneratedTallyLaws»
 import Aleph.«0.1.1.2.0.SignedDifference»
 
 /-!
+# Balance completion (Grothendieck quotient of generated tallies)
+
+AuthorityEffect: None.
+
+Constructs `BalInt` as formal differences of `Tally` with full commutative ring
+laws, universal property into arbitrary groups, `SignedInt` normal form,
+quadratic obstruction (`balInt_no_sqrt_neg_one`), and `B_Int` independence
+countermodels. Also bridges to `Aleph.Arithmetic.Signed.Diff` (`0.1.1.2.0`).
+-/
+
+set_option autoImplicit false
+
+/-!
 # Balance completion of generated tallies
 
 Integer balances identify pairs with equal cross-sums. Quotient operations, the universal mapping property, normalization and the interpretation in host Int are proved for this relation.
@@ -570,13 +583,8 @@ instance : DecidableEq BalInt := fun x y =>
   else
     isFalse (fun hxy => h (congrArg balIntToSigned hxy))
 
-theorem balInt_ne_isApart : Aleph.Apartness.IsApart (fun x y : BalInt => x ≠ y) where
-  irrefl  := fun _ h => h rfl
-  symm    := fun _ _ h => Ne.symm h
-  cotrans := fun x y hxy z => by
-    by_cases hxz : x = z
-    · right; intro hzy; exact hxy (hxz.trans hzy)
-    · left; exact hxz
+theorem balInt_ne_isApart : Aleph.Apartness.IsApart (fun x y : BalInt => x ≠ y) :=
+  Aleph.Apartness.decidableEq_ne_isApart
 
 /-- Every square in `BalInt` equals an embedded positive count (`x^2 ≥ 0`). -/
 theorem bMul_self_eq_embedTally (x : BalInt) :
@@ -1354,3 +1362,99 @@ theorem ofSignedDifference_add (d e : Aleph.Arithmetic.Signed.Diff) :
 #print axioms ofSignedDifference_add
 
 end Aleph.Arithmetic.Balance
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Arithmetic.Balance.bAddTweaked_nonneg_left
+#print axioms Aleph.Arithmetic.Balance.bAddTweaked_zero_right
+#print axioms Aleph.Arithmetic.Balance.bAdd_assoc
+#print axioms Aleph.Arithmetic.Balance.bAdd_cancel_left
+#print axioms Aleph.Arithmetic.Balance.bAdd_cancel_right
+#print axioms Aleph.Arithmetic.Balance.bAdd_comm
+#print axioms Aleph.Arithmetic.Balance.bAdd_mk
+#print axioms Aleph.Arithmetic.Balance.bAdd_neg_left
+#print axioms Aleph.Arithmetic.Balance.bAdd_neg_right
+#print axioms Aleph.Arithmetic.Balance.bAdd_zero_left
+#print axioms Aleph.Arithmetic.Balance.bAdd_zero_right
+#print axioms Aleph.Arithmetic.Balance.bInt_sufficient
+#print axioms Aleph.Arithmetic.Balance.bMk_sound
+#print axioms Aleph.Arithmetic.Balance.bMul_assoc
+#print axioms Aleph.Arithmetic.Balance.bMul_comm
+#print axioms Aleph.Arithmetic.Balance.bMul_distrib_left
+#print axioms Aleph.Arithmetic.Balance.bMul_distrib_right
+#print axioms Aleph.Arithmetic.Balance.bMul_mk
+#print axioms Aleph.Arithmetic.Balance.bMul_neg_left
+#print axioms Aleph.Arithmetic.Balance.bMul_neg_right
+#print axioms Aleph.Arithmetic.Balance.bMul_one_left
+#print axioms Aleph.Arithmetic.Balance.bMul_one_right
+#print axioms Aleph.Arithmetic.Balance.bMul_self_eq_embedTally
+#print axioms Aleph.Arithmetic.Balance.bMul_self_eq_zero_iff
+#print axioms Aleph.Arithmetic.Balance.bMul_zero_left
+#print axioms Aleph.Arithmetic.Balance.bMul_zero_right
+#print axioms Aleph.Arithmetic.Balance.bNeg_bAdd
+#print axioms Aleph.Arithmetic.Balance.bNeg_bNeg
+#print axioms Aleph.Arithmetic.Balance.bNeg_mk
+#print axioms Aleph.Arithmetic.Balance.balAdd_respects
+#print axioms Aleph.Arithmetic.Balance.balEquiv_refl
+#print axioms Aleph.Arithmetic.Balance.balEquiv_shift
+#print axioms Aleph.Arithmetic.Balance.balEquiv_symm
+#print axioms Aleph.Arithmetic.Balance.balEquiv_trans
+#print axioms Aleph.Arithmetic.Balance.balIntToInt_add
+#print axioms Aleph.Arithmetic.Balance.balIntToInt_embed
+#print axioms Aleph.Arithmetic.Balance.balIntToInt_injective
+#print axioms Aleph.Arithmetic.Balance.balIntToInt_intToBalInt
+#print axioms Aleph.Arithmetic.Balance.balIntToInt_mul
+#print axioms Aleph.Arithmetic.Balance.balIntToInt_neg
+#print axioms Aleph.Arithmetic.Balance.balIntToSigned_signedToBalInt
+#print axioms Aleph.Arithmetic.Balance.balInt_is_difference
+#print axioms Aleph.Arithmetic.Balance.balInt_iso_int
+#print axioms Aleph.Arithmetic.Balance.balInt_mul_eq_zero_iff
+#print axioms Aleph.Arithmetic.Balance.balInt_ne_isApart
+#print axioms Aleph.Arithmetic.Balance.balInt_no_sqrt_neg_one
+#print axioms Aleph.Arithmetic.Balance.balInt_solves_all_balances
+#print axioms Aleph.Arithmetic.Balance.balInt_sq_add_sq_eq_zero_iff
+#print axioms Aleph.Arithmetic.Balance.balInt_universal_property
+#print axioms Aleph.Arithmetic.Balance.balMulPair_comm
+#print axioms Aleph.Arithmetic.Balance.balMul_respects
+#print axioms Aleph.Arithmetic.Balance.balMul_respects_left
+#print axioms Aleph.Arithmetic.Balance.balNeg_respects
+#print axioms Aleph.Arithmetic.Balance.balRecord_distinct_same_balance
+#print axioms Aleph.Arithmetic.Balance.cm_int_drop_assoc_loop
+#print axioms Aleph.Arithmetic.Balance.cm_int_drop_gen_extra
+#print axioms Aleph.Arithmetic.Balance.cm_int_drop_hom_shifted
+#print axioms Aleph.Arithmetic.Balance.cm_int_drop_inj_z2
+#print axioms Aleph.Arithmetic.Balance.cm_int_drop_inj_z3
+#print axioms Aleph.Arithmetic.Balance.cm_int_drop_inv_tally
+#print axioms Aleph.Arithmetic.Balance.cm_noncancellative_trans_fails
+#print axioms Aleph.Arithmetic.Balance.embedTally_add
+#print axioms Aleph.Arithmetic.Balance.embedTally_inj
+#print axioms Aleph.Arithmetic.Balance.embedTally_mul
+#print axioms Aleph.Arithmetic.Balance.embedTally_one
+#print axioms Aleph.Arithmetic.Balance.embedTally_zero
+#print axioms Aleph.Arithmetic.Balance.encodePairUnaryAux_prefix_free
+#print axioms Aleph.Arithmetic.Balance.encodePairUnary_inj
+#print axioms Aleph.Arithmetic.Balance.encodePosUnary_inj
+#print axioms Aleph.Arithmetic.Balance.encodePosUnary_prefix_free
+#print axioms Aleph.Arithmetic.Balance.encodeSignedUnaryAux_inj
+#print axioms Aleph.Arithmetic.Balance.encodeSignedUnaryAux_prefix_free
+#print axioms Aleph.Arithmetic.Balance.encodeSignedUnary_inj
+#print axioms Aleph.Arithmetic.Balance.group_cancel_left
+#print axioms Aleph.Arithmetic.Balance.group_cancel_right
+#print axioms Aleph.Arithmetic.Balance.group_generated_by_tally_is_comm
+#print axioms Aleph.Arithmetic.Balance.group_neg_add_rev
+#print axioms Aleph.Arithmetic.Balance.group_neg_unique
+#print axioms Aleph.Arithmetic.Balance.group_neg_zero
+#print axioms Aleph.Arithmetic.Balance.intToBalInt_balIntToInt
+#print axioms Aleph.Arithmetic.Balance.neg_one_not_in_tally_image
+#print axioms Aleph.Arithmetic.Balance.normalizePair_add_cancel
+#print axioms Aleph.Arithmetic.Balance.normalizePair_respects
+#print axioms Aleph.Arithmetic.Balance.signedToBalInt_balIntToSigned
+#print axioms Aleph.Arithmetic.Balance.signedToBalInt_normalizePair
+#print axioms Aleph.Arithmetic.Balance.symmetricRange_inj
+#print axioms Aleph.Arithmetic.Balance.tallyMod3_add
+#print axioms Aleph.Arithmetic.Balance.tallyParity_add
+#print axioms Aleph.Arithmetic.Balance.tally_balance_obstructed
+#print axioms Aleph.Arithmetic.Balance.tally_hom_comm
+#print axioms Aleph.Arithmetic.Balance.tally_hom_comm_neg
+#print axioms Aleph.Arithmetic.Balance.tally_hom_neg_comm_neg
+#print axioms Aleph.Arithmetic.Balance.tally_no_neg_one

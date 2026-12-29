@@ -7,15 +7,18 @@ AuthorityEffect: None.
 
 # Instrument prices as attained extension costs
 
-AuthorityEffect: None.
-
 A fixed suite returns the free report and the readings of the selected
 instruments. A report-first strategy routes each input to a decision tree
 using its free report and returns the readings along its measured path. The
-prices and candidate classes come from `OmegaCodex.PricedObservation`
-(external root: `fm/lean/Math/InformationTheory/PricedObservation.lean`).
+prices and candidate classes come from `Aleph.«0.1.3.2.1.PricedObservation»`
+(`OmegaCodex.PricedObservation`).
 Fixed prices sum the selected instrument prices. Adaptive prices give the
 worst path cost over the finite state set.
+
+Note on feasibility semantics: `fixedTask.discharges` and
+`adaptiveTask.discharges` require fiber constancy (`∀ x y, ¬ Obstruction.O result inst.question x y`),
+not a total ambient decoder `Factors` (which can differ when `n = 0` and
+`A = Empty`, cf. `0.0.0.0.4.empty_source_no_factors`).
 -/
 
 set_option autoImplicit false
@@ -149,9 +152,3 @@ theorem four_state_prices :
 #print axioms four_state_prices
 
 end Aleph.InstrumentCosts
-
-/-! ## Public theorem axiom census -/
-
-#print axioms Aleph.InstrumentCosts.adaptive_feasible
-#print axioms Aleph.InstrumentCosts.fixed_feasible
-#print axioms Aleph.InstrumentCosts.unresolved_iff_obstruction

@@ -3,10 +3,16 @@ import Aleph.«0.0.0.0.4.FiberObstruction»
 /-!
 # Finite report capacity and lawful lifts
 
+AuthorityEffect: None.
+
 A stage supplies a report and a glyph count. A lift carries an embedding, a partial retraction and an old-report projection. The minimum in the finite counting example ranges over lifts satisfying its stated capacity contract.
 
 Source: TheLibraryOfBabel/aleph_001.lean at 62385639f939, lines 1501–1804.
 -/
+
+set_option autoImplicit false
+
+universe u v w
 
 namespace Aleph.ReportCapacity
 
@@ -326,3 +332,12 @@ theorem obstruction_iff_witness {H : Type u} {R : Type v} {A : Type w}
 #print axioms not_eliminable_of_obstruction
 
 end Aleph.ReportCapacity
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.ReportCapacity.ch03_alone_no_demand
+#print axioms Aleph.ReportCapacity.ch03_counting_forces_minimal_lift
+#print axioms Aleph.ReportCapacity.ch03_counting_obstruction_at_stage
+#print axioms Aleph.ReportCapacity.empty_expr_no_lawful_lift_to_unit
+#print axioms Aleph.ReportCapacity.fin_pigeonhole
+#print axioms Aleph.ReportCapacity.haltsAtMostOne_iff_subsingleton

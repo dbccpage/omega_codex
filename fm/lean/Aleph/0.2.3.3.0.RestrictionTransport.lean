@@ -15,6 +15,8 @@ Terms: supplied carriers, maps and the two compatibility equations.
 AuthorityEffect: None.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.RestrictionTransport
 
 open Aleph.Obstruction Aleph.Refinement
@@ -31,7 +33,7 @@ theorem obstruction_iff_on_image (restrict : Y → X)
     (a b : Y) :
     O smallReport smallNeed (restrict a) (restrict b) ↔
       O largeReport largeNeed a b := by
-  simp only [O, reportCommutes, needCommutes]
+  simp only [O, Aleph.MinusOne.KernelO, reportCommutes, needCommutes]
 
 /-- Supplying the demand as a coordinate rules out its own obstruction. -/
 theorem joint_has_no_own_obstruction (report : X → R) (need : X → Q) (a b : X) :

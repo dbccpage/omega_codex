@@ -17,6 +17,8 @@ No stochastic, quantum, or continuum claims are made here.
 
 namespace Aleph.Discovery.ObservationalAdequacy
 
+set_option autoImplicit false
+
 /-- Compatibility names for the shared obstruction and descent owners. -/
 abbrev O := @Aleph.Obstruction.O
 abbrev Factors := @Aleph.Obstruction.Factors
@@ -546,3 +548,19 @@ theorem stabilized_eq_behavioralEquiv {X R : Type} (pi : X → R) (T : X → X) 
 #print axioms stabilization_bound_sharp
 
 end Aleph.Discovery.ObservationalAdequacy
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Discovery.ObservationalAdequacy.adequate_no_obstruction
+#print axioms Aleph.Discovery.ObservationalAdequacy.dedupList_length_le
+#print axioms Aleph.Discovery.ObservationalAdequacy.dedupList_nodup
+#print axioms Aleph.Discovery.ObservationalAdequacy.ex_depth0_obstruction
+#print axioms Aleph.Discovery.ObservationalAdequacy.ex_depth1_stabilizes
+#print axioms Aleph.Discovery.ObservationalAdequacy.finite_refinement_bound
+#print axioms Aleph.Discovery.ObservationalAdequacy.induced_implies_adequate
+#print axioms Aleph.Discovery.ObservationalAdequacy.mem_dedupList
+#print axioms Aleph.Discovery.ObservationalAdequacy.nodup_length_eq_of_iff
+#print axioms Aleph.Discovery.ObservationalAdequacy.nodup_length_le_of_subset
+#print axioms Aleph.Discovery.ObservationalAdequacy.piN_eq_iff_iter
+#print axioms Aleph.Discovery.ObservationalAdequacy.piN_refines_base
+#print axioms Aleph.Discovery.ObservationalAdequacy.piN_succ_iff

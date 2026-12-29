@@ -86,10 +86,10 @@ theorem adequate_partition_refinement_injective {R : Type} (report : List Nat �
   (append_observations_eq_iff u v).mp ⟨refines _ _ eq, fun a => refines _ _ (append a _ _ eq)⟩
 
 theorem partition_append_obstruction :
-    O partitionWord (fun w => partitionWord (w ++ [7])) [7] [8] := by decide
+    O partitionWord (fun w => partitionWord (w ++ [7])) [7] [8] := ⟨rfl, by decide⟩
 
 theorem partition_prepend_obstruction :
-    O partitionWord (fun w => partitionWord (7 :: w)) [7] [8] := by decide
+    O partitionWord (fun w => partitionWord (7 :: w)) [7] [8] := ⟨rfl, by decide⟩
 
 theorem no_partition_append_decoder :
     ¬ Descends partitionWord (· ++ [7]) :=

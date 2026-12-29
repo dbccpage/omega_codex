@@ -5,17 +5,14 @@ import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 AuthorityEffect: None.
 
-Restates `fm/lean/AnomalonCosmos/U0/Observation.lean`.
-Each declaration keeps that source statement and that source name.
-Terms are the hypotheses of each declaration.
-This module does not support an inference the source does not prove.
-One example in the source stays one example.
-The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
+Unifies `OmegaCodexEschaton.Observation.Observer` directly with the canonical
+`Aleph.ZeroEquivalence.Kernel` (`abbrev`, eliminating the nominal split that
+previously required `0.2.4.0.7.ObservationCompat` and caused the
+`0.2.3.0.0 → 0.2.4.0.6` rung inversion). Retains the dependent indexed-family
+profile specialization (`SameProfile`, `profileObs`, `task_descent_*`,
+`collapsed_quotient_barrier`).
 -/
 
-/-! Observer primitives for the Eschaton lessons. The observer supplies the
-comparison, the meaning of zero and three laws. Unary descent specializes
-the maintained setoid results in `Aleph.ZeroEquivalence`. -/
 set_option autoImplicit false
 
 namespace OmegaCodexEschaton.Observation
@@ -23,38 +20,27 @@ namespace OmegaCodexEschaton.Observation
 universe u v w
 variable {X : Type u} {R : Type v} {Y : Type w}
 
-structure Observer (X : Type u) (R : Type v) where
-  delta : X → X → R
-  Zero : R → Prop
-  zero_refl : ∀ x, Zero (delta x x)
-  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)
-  zero_trans : ∀ {x y z}, Zero (delta x y) → Zero (delta y z) → Zero (delta x z)
+/-- Canonical observer is `Aleph.ZeroEquivalence.Kernel` (no second nominal copy). -/
+abbrev Observer (X : Type u) (R : Type v) := Aleph.ZeroEquivalence.Kernel X R
 
-def ZeroRel (O : Observer X R) (x y : X) : Prop := O.Zero (O.delta x y)
+abbrev ZeroRel (O : Observer X R) (x y : X) : Prop := Aleph.ZeroEquivalence.ZeroRel O x y
 
-def obsSetoid (O : Observer X R) : Setoid X where
-  r := ZeroRel O
-  iseqv := ⟨O.zero_refl, fun h => O.zero_symm h, fun h k => O.zero_trans h k⟩
+abbrev obsSetoid (O : Observer X R) : Setoid X := Aleph.ZeroEquivalence.zeroSetoid O
 
-/-- The observer keeps the full comparison readout when interpreted as a law-bearing kernel. -/
-def Observer.toKernel (O : Observer X R) : Aleph.ZeroEquivalence.Kernel X R where
-  delta := O.delta
-  Zero := O.Zero
-  zero_refl := O.zero_refl
-  zero_symm := O.zero_symm
-  zero_trans := O.zero_trans
+/-- Identity interpretation of `Observer` as `Aleph.ZeroEquivalence.Kernel`. -/
+abbrev Observer.toKernel (O : Observer X R) : Aleph.ZeroEquivalence.Kernel X R := O
 
 theorem obsSetoid_eq_zeroSetoid (O : Observer X R) :
     obsSetoid O = Aleph.ZeroEquivalence.zeroSetoid O.toKernel := rfl
 
-def ObsQuotient (O : Observer X R) := Quotient (obsSetoid O)
+abbrev ObsQuotient (O : Observer X R) := Aleph.ZeroEquivalence.ResidualQuotient O
 
-def project (O : Observer X R) (x : X) : ObsQuotient O := Quotient.mk (obsSetoid O) x
+abbrev project (O : Observer X R) (x : X) : ObsQuotient O := Aleph.ZeroEquivalence.classOf O x
 
-def ClassConstant (O : Observer X R) (f : X → Y) : Prop :=
-  ∀ x y, ZeroRel O x y → f x = f y
+abbrev ClassConstant (O : Observer X R) (f : X → Y) : Prop :=
+  Aleph.ZeroEquivalence.UnaryCongruent (obsSetoid O) f
 
-def descend (O : Observer X R) (f : X → Y) (h : ClassConstant O f) : ObsQuotient O → Y :=
+abbrev descend (O : Observer X R) (f : X → Y) (h : ClassConstant O f) : ObsQuotient O → Y :=
   Aleph.ZeroEquivalence.unaryFactor (obsSetoid O) f h
 
 theorem descend_project (O : Observer X R) (f : X → Y) (h : ClassConstant O f) (x : X) :
@@ -68,18 +54,13 @@ theorem factor_unique (O : Observer X R) (f : X → Y) (h : ClassConstant O f)
     (F : ObsQuotient O → Y) (hF : ∀ x, F (project O x) = f x) : F = descend O f h :=
   Aleph.ZeroEquivalence.unaryFactor_unique (obsSetoid O) f h F hF
 
-def kernelObs (view : X → R) : Observer X (R × R) where
-  delta x y := (view x, view y)
-  Zero p := p.1 = p.2
-  zero_refl _ := rfl
-  zero_symm h := h.symm
-  zero_trans h k := h.trans k
+abbrev kernelObs (view : X → R) : Observer X (R × R) := Aleph.ZeroEquivalence.kernelObs view
 
 theorem kernel_zeroRel (view : X → R) (x y : X) :
     ZeroRel (kernelObs view) x y ↔ view x = view y := Iff.rfl
 
-/-! Indexed reports from the archived PreMssn observation model. Each index
-may return a different type. Its quotient and factor proofs use the observer above. -/
+/-! Indexed reports from the PreMssn observation model. Each index may return a
+different type. Its quotient and factor proofs use the observer above. -/
 
 variable {I : Type v} {V : I → Type w}
 
@@ -105,33 +86,19 @@ theorem task_descent_unique (observe : ∀ i, X → V i) (task : X → A)
     (F G : ObsQuotient (profileObs observe) → A)
     (hF : ∀ x, F (project _ x) = task x) (hG : ∀ x, G (project _ x) = task x) : F = G := by
   have h := (task_descent_iff observe task).mp ⟨F, hF⟩
-  exact (factor_unique (profileObs observe) task h F hF).trans (factor_unique (profileObs observe) task h G hG).symm
+  exact (factor_unique (profileObs observe) task h F hF).trans
+    (factor_unique (profileObs observe) task h G hG).symm
 
 theorem collapsed_quotient_barrier (observe : ∀ i, X → V i) (task : X → A) (a b : X)
     (same : SameProfile observe a b) (different : task a ≠ task b) :
     ¬ ∃ F : ObsQuotient (profileObs observe) → A, ∀ x, F (project _ x) = task x :=
   fun factor => different ((task_descent_iff observe task).mp factor a b same)
 
-#print axioms Observer
-#print axioms Observer.mk
-#print axioms Observer.delta
-#print axioms Observer.Zero
-#print axioms Observer.zero_refl
-#print axioms Observer.zero_symm
-#print axioms Observer.zero_trans
-#print axioms ZeroRel
-#print axioms obsSetoid
-#print axioms ObsQuotient
-#print axioms project
-#print axioms ClassConstant
-#print axioms descend
+#print axioms obsSetoid_eq_zeroSetoid
 #print axioms descend_project
 #print axioms descends_iff
 #print axioms factor_unique
-#print axioms kernelObs
 #print axioms kernel_zeroRel
-#print axioms SameProfile
-#print axioms profileObs
 #print axioms task_descent_iff
 #print axioms task_descent_unique
 #print axioms collapsed_quotient_barrier

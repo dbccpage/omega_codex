@@ -78,7 +78,7 @@ Lean 4.33.0 checked all 130 public theorem signatures of the former `Anomalon.le
 | --- | --- |
 | Local refusal, exact relation labels, directed and symmetric collapse | [RelationLabels](0.0.2.1.4.RelationLabels.lean) |
 | Report descent on a quotient or supplied section, observation budgets, minimum report widths 2 for one edge and 3 for the five-cycle | [FiniteReportWidth](0.2.1.3.0.FiniteReportWidth.lean) |
-| Lawful lifts, a zero-glyph information gain, unbounded words over one glyph, and the distinct frugal and greedy schedules | [StageCapacityControls](0.1.5.5.1.StageCapacityControls.lean) |
+| Lawful lifts, a zero-glyph information gain, unbounded words over one glyph, and the distinct frugal and greedy schedules | [LiftSchedules](0.1.5.5.0.LiftSchedules.lean) |
 | Deterministic interaction with finite fuel. Sound exhaustion by depth `D` is possible exactly when every permitted live address is below `D`. | [FiniteExhaustion](0.3.6.1.0.FiniteExhaustion.lean) |
 | Triangle boundaries, signed chains, partial addresses and Boolean edge replay | [BoundaryAndEdgeExamples](0.4.2.0.1.BoundaryAndEdgeExamples.lean) |
 | Conditional integer bit bounds, quadratic readouts, modular descent and the finite lookup price | [QuadraticAndModularReadouts](0.7.2.3.0.QuadraticAndModularReadouts.lean) reuses `OmegaCodex.Recovery`, `Bridge` and `ReadoutDescent` |

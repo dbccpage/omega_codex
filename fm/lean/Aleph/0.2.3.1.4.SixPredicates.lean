@@ -71,6 +71,8 @@ publishing the note does not close it), nor any statement of
 papers 010--130 beyond the finite statements proved here.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.Discovery.SixPredicates
 
 open Aleph.Discovery.FiberDescent

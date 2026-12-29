@@ -19,6 +19,8 @@ Source: §2 "Finite decoder criterion" of `AnomalonCosmos/TheAleph/aleph.lean`
 
 namespace Aleph
 
+set_option autoImplicit false
+
 section Decoder
 
 variable {H R A : Type} [DecidableEq R]
@@ -87,3 +89,10 @@ end Decoder
 
 end Aleph
 
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.decoder_iff_no_collision
+#print axioms Aleph.decoder_of_no_collision
+#print axioms Aleph.lookupByReport_none
+#print axioms Aleph.lookupByReport_some_of_mem
+#print axioms Aleph.lookupByReport_spec
