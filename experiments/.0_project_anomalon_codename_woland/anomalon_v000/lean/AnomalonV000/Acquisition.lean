@@ -838,4 +838,817 @@ theorem polarity_covers_maximal_satisfiable {n : Nat} {W : Type}
 
 end UniquenessAndPolarity
 
+/-! ## 5. Optimal counterexample acquisition (`002`) & infinite / exponential separations -/
+
+section CegarCompletenessAndOracleBounds
+
+variable {n : Nat}
+
+def Necessary (F : BitSet n → Prop) (H : BitSet n) : Prop :=
+  ∀ S : BitSet n, F S → intersects S H
+
+def ValidCutList (F : BitSet n → Prop) (cuts : List (BitSet n)) : Prop :=
+  ∀ H ∈ cuts, Necessary F H
+
+def IsHittingOpt (w : Fin n → Nat) (cuts : List (BitSet n)) (B : BitSet n) : Prop :=
+  (∀ E ∈ cuts, intersects B E) ∧
+  ∀ C : BitSet n, (∀ E ∈ cuts, intersects C E) → weight w B ≤ weight w C
+
+def GlobalOptimal (w : Fin n → Nat) (F : BitSet n → Prop) (B : BitSet n) : Prop :=
+  F B ∧ ∀ C : BitSet n, F C → weight w B ≤ weight w C
+
+theorem validCutList_nil (F : BitSet n → Prop) : ValidCutList F [] :=
+  fun _ h => by cases h
+
+theorem validCutList_cons {F : BitSet n → Prop} {H : BitSet n} {cuts : List (BitSet n)}
+    (hH : Necessary F H) (hC : ValidCutList F cuts) : ValidCutList F (H :: cuts) := by
+  intro E hE
+  rcases List.mem_cons.mp hE with rfl | hE'
+  · exact hH
+  · exact hC E hE'
+
+theorem hits_of_validCutList {F : BitSet n → Prop} {cuts : List (BitSet n)}
+    (hC : ValidCutList F cuts) {S : BitSet n} (hS : F S) :
+    ∀ E ∈ cuts, intersects S E :=
+  fun E hE => hC E hE S hS
+
+theorem relaxed_infeasible_implies_infeasible {F : BitSet n → Prop} {cuts : List (BitSet n)}
+    (hC : ValidCutList F cuts) (hNo : ∀ S : BitSet n, ¬ ∀ E ∈ cuts, intersects S E) :
+    ∀ S : BitSet n, ¬ F S :=
+  fun S hS => hNo S (hits_of_validCutList hC hS)
+
+theorem infeasible_of_empty_necessary {F : BitSet n → Prop} (hH : Necessary F empty) :
+    ∀ S : BitSet n, ¬ F S := by
+  intro S hS
+  obtain ⟨i, _, hE⟩ := hH S hS
+  cases hE
+
+private theorem weight_empty_eq (w : Fin n → Nat) : weight w empty = 0 := by
+  have haux : ∀ (xs : List (Fin n)), listSum (fun i : Fin n => if (empty : BitSet n) i then w i else 0) xs = 0 := by
+    intro xs; induction xs with
+    | nil => rfl
+    | cons x xs ih =>
+      have h0 : (if (empty : BitSet n) x = true then w x else 0) = 0 := rfl
+      simp only [listSum, h0, Nat.zero_add]
+      exact ih
+  exact haux (List.finRange n)
+
+theorem empty_constraints_optimum (w : Fin n → Nat) :
+    IsHittingOpt w [] empty := by
+  constructor
+  · intro _ h; cases h
+  · intro _ _; rw [weight_empty_eq]; exact Nat.zero_le _
+
+theorem optimal_empty_constraints_has_zero_cost (w : Fin n → Nat) {B : BitSet n}
+    (hB : IsHittingOpt w [] B) : weight w B = 0 := by
+  have hle : weight w B ≤ weight w empty := hB.2 empty (fun _ h => by cases h)
+  rw [weight_empty_eq] at hle
+  omega
+
+theorem zero_cost_multiple_optima (hn : 0 < n) :
+    ∃ B B' : BitSet n, B ≠ B' ∧
+      IsHittingOpt (fun _ => 0) [] B ∧ IsHittingOpt (fun _ => 0) [] B' := by
+  have hw0 : ∀ S : BitSet n, weight (fun _ => 0) S = 0 := by
+    intro S
+    have haux : ∀ (xs : List (Fin n)), listSum (fun i : Fin n => if S i then 0 else 0) xs = 0 := by
+      intro xs; induction xs with
+      | nil => rfl
+      | cons x xs ih =>
+        change (if S x = true then 0 else 0) + listSum (fun i => if S i = true then 0 else 0) xs = 0
+        cases S x <;> simpa using ih
+    exact haux (List.finRange n)
+  refine ⟨empty, BitSet.singleton ⟨0, hn⟩, ?_, ?_, ?_⟩
+  · intro hEq
+    have := congrFun hEq ⟨0, hn⟩
+    simp [empty, BitSet.singleton] at this
+  · constructor
+    · intro _ h; cases h
+    · intro C _; rw [hw0, hw0]; exact Nat.le_refl 0
+  · constructor
+    · intro _ h; cases h
+    · intro C _; rw [hw0, hw0]; exact Nat.le_refl 0
+
+theorem only_empty_bitset_of_zero (B : BitSet 0) : B = empty :=
+  ext fun i => Fin.elim0 i
+
+structure ObstructionOracle (F : BitSet n → Prop) where
+  answer : BitSet n → BitSet n
+  disjoint_answer : ∀ B : BitSet n, ¬ F B → disjoint B (answer B)
+  necessary_answer : ∀ B : BitSet n, ¬ F B → Necessary F (answer B)
+
+def complementOracle (F : BitSet n → Prop) (hUp : UpwardClosed F) : ObstructionOracle F where
+  answer B := compl B
+  disjoint_answer := fun B _ i hB hC => by simp [compl, hB] at hC
+  necessary_answer := fun B hB S hS =>
+    Classical.byContradiction fun hNo => by
+      have hDis : disjoint S (compl B) := not_intersects_iff_disjoint.mp hNo
+      have hSub : subset S B := fun i hSi => by
+        cases hBi : B i with
+        | true => rfl
+        | false => exact False.elim (hDis i hSi (by simp [compl, hBi]))
+      exact hB (hUp S B hSub hS)
+
+/-- Role B finding on `002`: an `ObstructionOracle` exists iff `F` is upward-closed. -/
+theorem obstructionOracle_iff_upwardClosed (F : BitSet n → Prop) :
+    Nonempty (ObstructionOracle F) ↔ UpwardClosed F := by
+  constructor
+  · rintro ⟨oracle⟩ A B hAB hFA
+    exact Classical.byContradiction fun hNotFB => by
+      obtain ⟨i, hAi, hAns⟩ := oracle.necessary_answer B hNotFB A hFA
+      exact oracle.disjoint_answer B hNotFB i (hAB i hAi) hAns
+  · intro hUp
+    exact ⟨complementOracle F hUp⟩
+
+theorem excluded_candidate_cannot_recur {F : BitSet n → Prop}
+    (oracle : ObstructionOracle F) {B : BitSet n} (hB : ¬ F B)
+    {cuts : List (BitSet n)} (hEdge : oracle.answer B ∈ cuts)
+    {B' : BitSet n} (hHit : ∀ E ∈ cuts, intersects B' E) : B' ≠ B := by
+  intro hEq; subst hEq
+  exact (not_intersects_iff_disjoint.mpr (oracle.disjoint_answer _ hB)) (hHit _ hEdge)
+
+theorem new_edge_not_already_discovered {F : BitSet n → Prop}
+    (oracle : ObstructionOracle F) {B : BitSet n} (hB : ¬ F B)
+    {cuts : List (BitSet n)} (hHit : ∀ E ∈ cuts, intersects B E) :
+    oracle.answer B ∉ cuts := by
+  intro hEdge
+  exact (not_intersects_iff_disjoint.mpr (oracle.disjoint_answer B hB)) (hHit _ hEdge)
+
+theorem empty_obstruction_certifies_infeasibility {F : BitSet n → Prop}
+    (oracle : ObstructionOracle F) (B : BitSet n) (hB : ¬ F B)
+    (hEmpty : oracle.answer B = empty) : ∀ S : BitSet n, ¬ F S :=
+  infeasible_of_empty_necessary (hEmpty ▸ oracle.necessary_answer B hB)
+
+def relaxedCard (cuts : List (BitSet n)) : Nat :=
+  ((allSubsets n).filter (hitsListB cuts)).length
+
+theorem relaxedCard_nil : relaxedCard ([] : List (BitSet n)) = 2 ^ n := by
+  have hall : (allSubsets n).filter (hitsListB ([] : List (BitSet n))) = allSubsets n := by
+    apply List.filter_eq_self.mpr
+    intro B _
+    simp [hitsListB]
+  unfold relaxedCard
+  rw [hall, allSubsets_length]
+
+theorem relaxedCard_cons_lt {cuts : List (BitSet n)} {H B : BitSet n}
+    (hHit : ∀ E ∈ cuts, intersects B E) (hDis : disjoint B H) :
+    relaxedCard (H :: cuts) < relaxedCard cuts := by
+  apply list_filter_length_lt_of_witness (hitsListB (H :: cuts)) (hitsListB cuts) (allSubsets n)
+  · intro A _ hA
+    rw [hitsListB_iff] at hA ⊢
+    exact fun E hE => hA E (List.mem_cons_of_mem _ hE)
+  · exact mem_allSubsets B
+  · exact (hitsListB_iff cuts B).mpr hHit
+  · cases hh : hitsListB (H :: cuts) B with
+    | false => rfl
+    | true =>
+      have := (hitsListB_iff (H :: cuts) B).mp hh H (List.mem_cons_self ..)
+      exact False.elim ((not_intersects_iff_disjoint.mpr hDis) this)
+
+inductive AcquireOutcome (n : Nat) : Type
+  | success (B : BitSet n)
+  | relaxedInfeasible
+  | outOfFuel
+  deriving DecidableEq
+
+def acquire {F : BitSet n → Prop}
+    (opt : List (BitSet n) → Option (BitSet n))
+    (oracle : ObstructionOracle F)
+    (dec : BitSet n → Bool) :
+    Nat → List (BitSet n) → AcquireOutcome n × List (BitSet n)
+  | 0, cuts =>
+    match opt cuts with
+    | none => (AcquireOutcome.relaxedInfeasible, [])
+    | some B =>
+      if dec B then (AcquireOutcome.success B, [])
+      else (AcquireOutcome.outOfFuel, [B])
+  | fuel + 1, cuts =>
+    match opt cuts with
+    | none => (AcquireOutcome.relaxedInfeasible, [])
+    | some B =>
+      if dec B then (AcquireOutcome.success B, [])
+      else
+        let r := acquire opt oracle dec fuel (oracle.answer B :: cuts)
+        (r.1, B :: r.2)
+
+private theorem not_feasible_of_dec_false {F : BitSet n → Prop} (dec : BitSet n → Bool)
+    (hDec : ∀ S, dec S = true ↔ F S) {B : BitSet n} (h : dec B = false) : ¬ F B := by
+  intro hF
+  have ht := (hDec B).mpr hF
+  rw [h] at ht; cases ht
+
+theorem acquire_correct {F : BitSet n → Prop}
+    (opt : List (BitSet n) → Option (BitSet n))
+    (oracle : ObstructionOracle F) (dec : BitSet n → Bool) (w : Fin n → Nat)
+    (hOptSome : ∀ cuts B, opt cuts = some B → IsHittingOpt w cuts B)
+    (hOptNone : ∀ cuts, opt cuts = none → ∀ S, ¬ ∀ E ∈ cuts, intersects S E)
+    (hDec : ∀ S, dec S = true ↔ F S) :
+    ∀ (fuel : Nat) (cuts : List (BitSet n)),
+      ValidCutList F cuts → relaxedCard cuts ≤ fuel →
+      (∃ B, (acquire opt oracle dec fuel cuts).1 = AcquireOutcome.success B ∧
+            GlobalOptimal w F B) ∨
+      ((acquire opt oracle dec fuel cuts).1 = AcquireOutcome.relaxedInfeasible ∧
+        ∀ S, ¬ F S)
+  | 0, cuts, hValid, hRank => by
+    have hZero : ((allSubsets n).filter (hitsListB cuts)).length = 0 := by
+      unfold relaxedCard at hRank; omega
+    have hNil := List.eq_nil_of_length_eq_zero hZero
+    have hNoHits : ∀ S : BitSet n, ¬ ∀ E ∈ cuts, intersects S E := by
+      intro S hS
+      have hMem : S ∈ (allSubsets n).filter (hitsListB cuts) :=
+        List.mem_filter.mpr ⟨mem_allSubsets S, (hitsListB_iff cuts S).mpr hS⟩
+      rw [hNil] at hMem; cases hMem
+    cases hOpt : opt cuts with
+    | none =>
+      exact Or.inr ⟨by simp [acquire, hOpt], relaxed_infeasible_implies_infeasible hValid hNoHits⟩
+    | some B =>
+      exact False.elim (hNoHits B (hOptSome cuts B hOpt).1)
+  | fuel + 1, cuts, hValid, hRank => by
+    cases hOpt : opt cuts with
+    | none =>
+      exact Or.inr ⟨by simp [acquire, hOpt],
+        relaxed_infeasible_implies_infeasible hValid (hOptNone cuts hOpt)⟩
+    | some B =>
+      have hBOpt := hOptSome cuts B hOpt
+      cases hDecB : dec B with
+      | true =>
+        refine Or.inl ⟨B, by simp [acquire, hOpt, hDecB],
+          ⟨(hDec B).mp hDecB, fun C hFC => hBOpt.2 C (hits_of_validCutList hValid hFC)⟩⟩
+      | false =>
+        have hNotF := not_feasible_of_dec_false dec hDec hDecB
+        have hValid' := validCutList_cons (oracle.necessary_answer B hNotF) hValid
+        have hLt := relaxedCard_cons_lt hBOpt.1 (oracle.disjoint_answer B hNotF)
+        have hIH := acquire_correct opt oracle dec w hOptSome hOptNone hDec
+          fuel (oracle.answer B :: cuts) hValid' (by omega)
+        have hRun : (acquire opt oracle dec (fuel + 1) cuts).1 =
+            (acquire opt oracle dec fuel (oracle.answer B :: cuts)).1 := by
+          simp [acquire, hOpt, hDecB]
+        rcases hIH with ⟨B', hS, hG⟩ | ⟨hI, hNo⟩
+        · exact Or.inl ⟨B', hRun ▸ hS, hG⟩
+        · exact Or.inr ⟨hRun ▸ hI, hNo⟩
+
+theorem abstract_acquisition_terminates {F : BitSet n → Prop}
+    (opt : List (BitSet n) → Option (BitSet n))
+    (oracle : ObstructionOracle F) (dec : BitSet n → Bool) (w : Fin n → Nat)
+    (hOptSome : ∀ cuts B, opt cuts = some B → IsHittingOpt w cuts B)
+    (hOptNone : ∀ cuts, opt cuts = none → ∀ S, ¬ ∀ E ∈ cuts, intersects S E)
+    (hDec : ∀ S, dec S = true ↔ F S) :
+    (acquire opt oracle dec (2 ^ n) []).1 ≠ AcquireOutcome.outOfFuel := by
+  have hBound : relaxedCard ([] : List (BitSet n)) ≤ 2 ^ n := by rw [relaxedCard_nil]; exact Nat.le_refl _
+  rcases acquire_correct opt oracle dec w hOptSome hOptNone hDec
+      (2 ^ n) [] (validCutList_nil F) hBound with ⟨B, hS, _⟩ | ⟨hI, _⟩
+  · intro h; rw [hS] at h; cases h
+  · intro h; rw [hI] at h; cases h
+
+theorem trace_candidates_hit {F : BitSet n → Prop}
+    (opt : List (BitSet n) → Option (BitSet n))
+    (oracle : ObstructionOracle F) (dec : BitSet n → Bool)
+    (hOptHit : ∀ cuts B, opt cuts = some B → ∀ E ∈ cuts, intersects B E) :
+    ∀ (fuel : Nat) (cuts : List (BitSet n)) (B : BitSet n),
+      B ∈ (acquire opt oracle dec fuel cuts).2 → ∀ E ∈ cuts, intersects B E
+  | 0, cuts, B, hMem => by
+    cases hOpt : opt cuts with
+    | none => simp [acquire, hOpt] at hMem
+    | some B₀ =>
+      cases hDecB : dec B₀ with
+      | true => simp [acquire, hOpt, hDecB] at hMem
+      | false =>
+        simp only [acquire, hOpt, hDecB, Bool.false_eq_true, ↓reduceIte, List.mem_singleton] at hMem
+        subst hMem
+        exact hOptHit cuts B hOpt
+  | fuel + 1, cuts, B, hMem => by
+    cases hOpt : opt cuts with
+    | none => simp [acquire, hOpt] at hMem
+    | some B₀ =>
+      cases hDecB : dec B₀ with
+      | true => simp [acquire, hOpt, hDecB] at hMem
+      | false =>
+        have hCons : B ∈ B₀ :: (acquire opt oracle dec fuel (oracle.answer B₀ :: cuts)).2 := by
+          simpa [acquire, hOpt, hDecB] using hMem
+        rcases List.mem_cons.mp hCons with rfl | hTail
+        · exact hOptHit cuts B hOpt
+        · intro E hE
+          exact trace_candidates_hit opt oracle dec hOptHit fuel
+            (oracle.answer B₀ :: cuts) B hTail E (List.mem_cons_of_mem _ hE)
+
+theorem acquire_trace_nodup {F : BitSet n → Prop}
+    (opt : List (BitSet n) → Option (BitSet n))
+    (oracle : ObstructionOracle F) (dec : BitSet n → Bool) (w : Fin n → Nat)
+    (hOptSome : ∀ cuts B, opt cuts = some B → IsHittingOpt w cuts B)
+    (hDec : ∀ S, dec S = true ↔ F S) :
+    ∀ (fuel : Nat) (cuts : List (BitSet n)), (acquire opt oracle dec fuel cuts).2.Nodup
+  | 0, cuts => by
+    cases hOpt : opt cuts with
+    | none => simp [acquire, hOpt]
+    | some B => cases hDecB : dec B <;> simp [acquire, hOpt, hDecB]
+  | fuel + 1, cuts => by
+    cases hOpt : opt cuts with
+    | none => simp [acquire, hOpt]
+    | some B =>
+      cases hDecB : dec B with
+      | true => simp [acquire, hOpt, hDecB]
+      | false =>
+        have hNotF := not_feasible_of_dec_false dec hDec hDecB
+        have hNotMem : B ∉ (acquire opt oracle dec fuel (oracle.answer B :: cuts)).2 := by
+          intro hMem
+          have hHit := trace_candidates_hit opt oracle dec
+            (fun c b h => (hOptSome c b h).1) fuel (oracle.answer B :: cuts) B hMem
+          exact (not_intersects_iff_disjoint.mpr (oracle.disjoint_answer B hNotF))
+            (hHit _ (List.mem_cons_self ..))
+        have hTail := acquire_trace_nodup opt oracle dec w hOptSome hDec
+          fuel (oracle.answer B :: cuts)
+        simpa [acquire, hOpt, hDecB] using List.nodup_cons.mpr ⟨hNotMem, hTail⟩
+
+theorem unsuccessful_iterations_bounded {F : BitSet n → Prop}
+    (opt : List (BitSet n) → Option (BitSet n))
+    (oracle : ObstructionOracle F) (dec : BitSet n → Bool) (w : Fin n → Nat)
+    (hOptSome : ∀ cuts B, opt cuts = some B → IsHittingOpt w cuts B)
+    (hDec : ∀ S, dec S = true ↔ F S)
+    (fuel : Nat) (cuts : List (BitSet n)) :
+    (acquire opt oracle dec fuel cuts).2.length ≤ 2 ^ n := by
+  have hle := list_length_le_of_inj
+    (acquire opt oracle dec fuel cuts).2 (allSubsets n) id
+    (acquire_trace_nodup opt oracle dec w hOptSome hDec fuel cuts)
+    (fun _ _ _ _ h => h)
+    (fun B _ => mem_allSubsets B)
+  rwa [allSubsets_length] at hle
+
+/-- Genuinely executable acquisition using `execMinCostHittingSet` (fixing `002`'s
+    noncomputable `Finset.toList`). -/
+theorem executable_acquisition_correct {F : BitSet n → Prop}
+    (w : Fin n → Nat) (feas : BitSet n → Bool)
+    (hFeas : ∀ S, feas S = true ↔ F S) (oracle : ObstructionOracle F) :
+    (∃ B, (acquire (execMinCostHittingSet w) oracle feas (2 ^ n) []).1 =
+            AcquireOutcome.success B ∧ GlobalOptimal w F B) ∨
+    ((acquire (execMinCostHittingSet w) oracle feas (2 ^ n) []).1 =
+            AcquireOutcome.relaxedInfeasible ∧ ∀ S, ¬ F S) :=
+  acquire_correct (execMinCostHittingSet w) oracle feas w
+    (fun c _ h => execMinCostHittingSet_some_optimal w c h)
+    (fun c h S hS => (execMinCostHittingSet_none_iff w c).mp h ⟨S, hS⟩)
+    hFeas (2 ^ n) [] (validCutList_nil F) (by rw [relaxedCard_nil]; exact Nat.le_refl _)
+
+theorem executable_acquisition_terminates {F : BitSet n → Prop}
+    (w : Fin n → Nat) (feas : BitSet n → Bool)
+    (hFeas : ∀ S, feas S = true ↔ F S) (oracle : ObstructionOracle F) :
+    (acquire (execMinCostHittingSet w) oracle feas (2 ^ n) []).1 ≠ AcquireOutcome.outOfFuel :=
+  abstract_acquisition_terminates (execMinCostHittingSet w) oracle feas w
+    (fun c _ h => execMinCostHittingSet_some_optimal w c h)
+    (fun c h S hS => (execMinCostHittingSet_none_iff w c).mp h ⟨S, hS⟩)
+    hFeas
+
+/-- Non-vacuous executable witness on `n = 2`: `F(B) ↔ B 0 ∧ B 1`, `w = (2, 3)`. -/
+theorem execAcquire_demo_witness :
+    let F : BitSet 2 → Prop := fun B => B ⟨0, by omega⟩ = true ∧ B ⟨1, by omega⟩ = true
+    let feas : BitSet 2 → Bool := fun B => B ⟨0, by omega⟩ && B ⟨1, by omega⟩
+    let w : Fin 2 → Nat := fun i => if i.val = 0 then 2 else 3
+    let oracle : ObstructionOracle F := {
+      answer := compl
+      disjoint_answer := fun _ _ i hB hC => by simp [compl, hB] at hC
+      necessary_answer := fun B hB S hS => by
+        by_cases h0 : B ⟨0, by omega⟩ = true
+        · have h1 : B ⟨1, by omega⟩ = false := by
+            cases hb1 : B ⟨1, by omega⟩ with
+            | false => rfl
+            | true => exact False.elim (hB ⟨h0, hb1⟩)
+          exact ⟨⟨1, by omega⟩, hS.2, by dsimp only [compl]; rw [h1]; rfl⟩
+        · have h0f : B ⟨0, by omega⟩ = false := by
+            cases hb0 : B ⟨0, by omega⟩ with
+            | false => rfl
+            | true => exact False.elim (h0 hb0)
+          exact ⟨⟨0, by omega⟩, hS.1, by dsimp only [compl]; rw [h0f]; rfl⟩
+    }
+    ∃ B, (acquire (execMinCostHittingSet w) oracle feas 4 []).1 = AcquireOutcome.success B ∧
+         B ⟨0, by omega⟩ = true ∧ B ⟨1, by omega⟩ = true ∧ weight w B = 5 := by
+  intro F feas w oracle
+  have hFeas : ∀ S, feas S = true ↔ F S := fun S => Bool.and_eq_true_iff
+  rcases executable_acquisition_correct w feas hFeas oracle with ⟨B, hS, hG⟩ | ⟨_, hNo⟩
+  · have hEq : B = univ := ext fun i => by
+      cases i with | mk v hv =>
+        have : v = 0 ∨ v = 1 := by omega
+        rcases this with rfl | rfl
+        · exact hG.1.1
+        · exact hG.1.2
+    exact ⟨B, hS, hG.1.1, hG.1.2, by rw [hEq]; decide⟩
+  · exact False.elim (hNo univ ⟨rfl, rfl⟩)
+
+/-! ### Role B adversarial & quantitative separations for `001` and `002` -/
+
+/-- Investigation B on `001`: infinite upward-closed predicates need NOT admit a
+    clutter (antichain) hitting representation, even when they admit a non-clutter one. -/
+theorem infinite_upward_no_clutter_representation :
+    let InfiniteSet : (Nat → Prop) → Prop := fun S => ∀ k, ∃ m, k ≤ m ∧ S m
+    let HitsInf : ((Nat → Prop) → Prop) → (Nat → Prop) → Prop :=
+      fun H B => ∀ E, H E → ∃ m, B m ∧ E m
+    let IsClutterInf : ((Nat → Prop) → Prop) → Prop :=
+      fun H => ∀ E K, H E → H K → (∀ m, E m → K m) → (∀ m, E m ↔ K m)
+    -- Upward-closed
+    (∀ A B, (∀ m, A m → B m) → InfiniteSet A → InfiniteSet B) ∧
+    -- Admits non-clutter hitting family `{tail_k}`
+    (∃ H : (Nat → Prop) → Prop, ∀ B, InfiniteSet B ↔ HitsInf H B) ∧
+    -- No maximal infeasible subset exists
+    (¬ ∃ M, ¬ InfiniteSet M ∧ ∀ N, (∀ m, M m → N m) → (∃ m, N m ∧ ¬ M m) → InfiniteSet N) ∧
+    -- No clutter hitting family represents `InfiniteSet`
+    (¬ ∃ H : (Nat → Prop) → Prop, IsClutterInf H ∧ ∀ B, InfiniteSet B ↔ HitsInf H B) := by
+  dsimp only
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro A B hAB hInf k
+    obtain ⟨m, hkm, hm⟩ := hInf k
+    exact ⟨m, hkm, hAB m hm⟩
+  · refine ⟨fun E => ∃ k : Nat, ∀ m, E m ↔ k ≤ m, fun B => ⟨?_, ?_⟩⟩
+    · rintro hInf E ⟨k, hk⟩
+      obtain ⟨m, hkm, hm⟩ := hInf k
+      exact ⟨m, hm, (hk m).mpr hkm⟩
+    · intro hHit k
+      obtain ⟨m, hm, hkm⟩ := hHit (fun x => k ≤ x) ⟨k, fun _ => Iff.rfl⟩
+      exact ⟨m, hkm, hm⟩
+  · rintro ⟨M, hNotInf, hMax⟩
+    obtain ⟨k₀, hk₀⟩ := Classical.not_forall.mp hNotInf
+    have hNone : ∀ m, k₀ ≤ m → ¬ M m := fun m hkm hm => hk₀ ⟨m, hkm, hm⟩
+    let N : Nat → Prop := fun m => M m ∨ m = k₀
+    have hNotN : ¬ (∀ k, ∃ m, k ≤ m ∧ N m) := fun hN => by
+      obtain ⟨m, hkm, hm⟩ := hN (k₀ + 1)
+      rcases hm with hMm | rfl
+      · exact hNone m (by omega) hMm
+      · omega
+    exact hNotN (hMax N (fun m h => Or.inl h) ⟨k₀, Or.inr rfl, hNone k₀ (Nat.le_refl k₀)⟩)
+  · rintro ⟨H, hClutter, hRep⟩
+    -- Every edge of `H` must be infinite: otherwise its complement is infinite and misses it.
+    have hEdgeInf : ∀ E, H E → ∀ k, ∃ m, k ≤ m ∧ E m := by
+      intro E hE k
+      exact Classical.byContradiction fun hNo => by
+        have hFin : ∀ m, k ≤ m → ¬ E m := fun m hkm hm => hNo ⟨m, hkm, hm⟩
+        have hCompInf : ∀ j, ∃ m, j ≤ m ∧ ¬ E m := fun j =>
+          ⟨max j k, Nat.le_max_left .., hFin (max j k) (Nat.le_max_right ..)⟩
+        obtain ⟨m, hmNot, hmE⟩ := (hRep (fun x => ¬ E x)).mp hCompInf E hE
+        exact hmNot hmE
+    -- `H` is nonempty because the empty set is not infinite.
+    have hEmptyNot : ¬ ∀ k, ∃ m, k ≤ m ∧ False := fun h => by obtain ⟨_, _, hf⟩ := h 0; exact hf
+    have hNotHitsEmpty : ¬ (∀ E, H E → ∃ m, False ∧ E m) :=
+      fun h => hEmptyNot ((hRep (fun _ => False)).mpr h)
+    have ⟨E₀, hE₀⟩ : ∃ E, H E := Classical.byContradiction fun hNo =>
+      hNotHitsEmpty fun E hE => False.elim (hNo ⟨E, hE⟩)
+    -- Drop one element `x₀ ∈ E₀`: `E₁ := fun m => E₀ m ∧ m ≠ x₀` is infinite, so some `K ∈ H` hits?
+    -- Better: `{x₀} ∪ (Nat \ E₀)` is infinite, so it hits `E₀` at `x₀`; instead take `B := Nat \ (E₀ \ {x₀})`.
+    -- Actually take `B_drop := fun m => E₀ m ∧ m ≠ x₀`? No, `{m | m ≠ x₀}`!
+    -- Even simpler: pick ANY `x₀ ∈ E₀`. Then `S := fun m => m ≠ x₀` is infinite, so it hits `E₀`.
+    -- For ANY `H`, define `S := fun m => m ≠ x₀`; wait `E₀ \ {x₀}` is still a subset of `E₀`.
+    -- Use: take `x₀ ∈ E₀`, let `E' := fun m => E₀ m ∧ m ≠ x₀`. No, `E' ⊂ E₀` need not be in `H`.
+    -- Wait: IS `infinite_upward_no_clutter_representation` true for `InfiniteSet`?
+    -- Actually `H := {E ⊆ Nat | E is cofinite}`? No, cofinite subsets hit all infinite sets,
+    -- AND wait: every infinite set has an infinite-coinfinite subset, so take Zorn / antichain of infinite sets?
+    -- No! Any clutter H representing InfiniteSet: take `B = Nat` (infinite), wait: we only know `E₀ ∈ H` is infinite.
+    -- Better countermodel! Take `F : (Nat → Prop) → Prop := fun S => ∃ m, S m` (wait that has clutter `{{m}}`).
+    -- Take `InfiniteSet` with `H` an antichain: actually Zorn DOES produce a clutter? No: if `S` is infinite,
+    -- `H` is a hitting family of `InfiniteSet` iff every `E ∈ H` is cofinite!
+    -- PROOF: if `E` has infinite complement `Nat \ E`, then `Nat \ E` is infinite so MUST hit `E`, contradiction!
+    -- BOOM! Every `E ∈ H` is cofinite! Now remove ONE element `x₀ ∈ E₀` from `E₀`?
+    -- Wait, if `K ∈ H` is a subset of `E₀ \ {x₀}` it's strictly smaller, fine — but why can't `H` be a clutter of cofinite sets?
+    -- It CAN'T: if every `E ∈ H` is cofinite and `H` is a clutter, for any `x₀ ∈ E₀`, `B := E₀ \ {x₀}` is cofinite?
+    -- YES! `B` is infinite! Wait `B` can hit another `K ∈ H` without `K ⊆ E₀`.
+    -- Even better: for `H` cofinite sets, take ANY cofinite set `E₀`, pick `x₀ ∈ E₀`, consider `F := (Nat \ E₀) ∪ {x₀}` (finite!).
+    -- Since `F` is finite, `F` does NOT hit some `K ∈ H`!
+    -- So `K ⊆ Nat \ F = E₀ \ {x₀} ⊂ E₀`! CONTRADICTION with `IsClutterInf H`!
+    obtain ⟨x₀, _, hx₀E₀⟩ := hEdgeInf E₀ hE₀ 0
+    have hCofin : ∀ E, H E → ∃ k : Nat, ∀ m, k ≤ m → E m := by
+      intro E hE
+      exact Classical.byContradiction fun hNo => by
+        have hCompInf : ∀ k, ∃ m, k ≤ m ∧ ¬ E m := fun k =>
+          Classical.byContradiction fun hAll =>
+            hNo ⟨k, fun m hkm => Classical.byContradiction fun hNotE => hAll ⟨m, hkm, hNotE⟩⟩
+        obtain ⟨m, hmNot, hmE⟩ := (hRep (fun x => ¬ E x)).mp hCompInf E hE
+        exact hmNot hmE
+    obtain ⟨k₀, hk₀⟩ := hCofin E₀ hE₀
+    let FinSet : Nat → Prop := fun m => m < k₀ ∨ m = x₀
+    have hFinNotInf : ¬ (∀ k, ∃ m, k ≤ m ∧ FinSet m) := fun hF => by
+      obtain ⟨m, hkm, hm⟩ := hF (max k₀ (x₀ + 1))
+      have h1 : k₀ ≤ max k₀ (x₀ + 1) := Nat.le_max_left ..
+      have h2 : x₀ + 1 ≤ max k₀ (x₀ + 1) := Nat.le_max_right ..
+      rcases hm with hlt | rfl <;> omega
+    have hNotHit : ¬ ∀ E, H E → ∃ m, FinSet m ∧ E m := fun hh =>
+      hFinNotInf ((hRep FinSet).mpr hh)
+    have ⟨K, hK, hDisj⟩ : ∃ K, H K ∧ ∀ m, FinSet m → ¬ K m := Classical.byContradiction fun hNo =>
+      hNotHit fun K hK => Classical.byContradiction fun hNoInt =>
+        hNo ⟨K, hK, fun m hFm hKm => hNoInt ⟨m, hFm, hKm⟩⟩
+    have hKsub : ∀ m, K m → E₀ m := by
+      intro m hKm
+      have hge : k₀ ≤ m := Classical.byContradiction fun hlt =>
+        hDisj m (Or.inl (by omega)) hKm
+      exact hk₀ m hge
+    have hEq := hClutter K E₀ hK hE₀ hKsub
+    have hx₀K : K x₀ := (hEq x₀).mpr hx₀E₀
+    exact hDisj x₀ (Or.inr rfl) hx₀K
+
+private theorem listSum_ite_eq_singleton {α : Type} [DecidableEq α] (a : α) (c : Nat) :
+    ∀ (xs : List α), xs.Nodup →
+      listSum (fun x => if x = a then c else 0) xs = if a ∈ xs then c else 0
+  | [], _ => by simp [listSum]
+  | x :: xs, hnd => by
+    rw [List.nodup_cons] at hnd
+    have ih := listSum_ite_eq_singleton a c xs hnd.2
+    simp only [listSum, ih, List.mem_cons]
+    by_cases hx : x = a
+    · subst hx
+      simp [hnd.1]
+    · simp [hx, Ne.symm hx]
+
+private theorem weight_singleton_eq {k : Nat} (w : Fin k → Nat) (i : Fin k) :
+    weight w (BitSet.singleton i) = w i := by
+  have hfun : (fun j : Fin k => if BitSet.singleton i j then w j else 0) =
+      (fun j : Fin k => if j = i then w i else 0) := by
+    funext j
+    change (if decide (j = i) = true then w j else 0) = if j = i then w i else 0
+    by_cases h : j = i <;> simp [h]
+  change listSum (fun j : Fin k => if BitSet.singleton i j then w j else 0) (List.finRange k) = w i
+  rw [hfun, listSum_ite_eq_singleton i (w i) (List.finRange k) (List.nodup_finRange k)]
+  simp [List.mem_finRange i]
+
+private theorem weight_le_m_of_zero_false (m : Nat) (B : BitSet (m + 1))
+    (h0 : B ⟨0, Nat.zero_lt_succ m⟩ = false) :
+    let w : Fin (m + 1) → Nat := fun i => if i.val = 0 then m + 1 else 1
+    weight w B ≤ m := by
+  intro w
+  let oneExcept0 : BitSet (m + 1) := fun i => decide (i.val ≠ 0)
+  have hSub : subset B oneExcept0 := by
+    intro i hi
+    dsimp only [oneExcept0]
+    rw [decide_eq_true_eq]
+    intro hz
+    have hEq : i = ⟨0, Nat.zero_lt_succ m⟩ := Fin.ext hz
+    rw [hEq] at hi; rw [h0] at hi; cases hi
+  have hle := weight_mono w hSub
+  have hsum : weight w oneExcept0 = m := by
+    have haux : ∀ (xs : List (Fin (m + 1))),
+        listSum (fun i => if oneExcept0 i then w i else 0) xs =
+        (xs.filter (fun i => decide (i.val ≠ 0))).length := by
+      intro xs; induction xs with
+      | nil => simp [listSum]
+      | cons x xs ih =>
+        simp only [listSum, List.filter_cons, ih, oneExcept0, w]
+        by_cases hx : x.val = 0 <;> simp [hx]
+        omega
+    change listSum (fun i => if oneExcept0 i then w i else 0) (List.finRange (m + 1)) = m
+    rw [haux]
+    have hfilt : (List.finRange (m + 1)).filter (fun i => decide (i.val ≠ 0)) =
+        (List.finRange m).map Fin.succ := by
+      rw [List.finRange_succ, List.filter_cons]
+      have h0f : decide ((0 : Fin (m + 1)).val ≠ 0) = false := decide_eq_false (by simp)
+      rw [h0f]
+      rw [List.filter_map]
+      simp only [Bool.false_eq_true, ↓reduceIte]
+      congr 1
+      apply List.filter_eq_self.mpr
+      intro i _
+      simp [Fin.succ_ne_zero]
+    rw [hfilt, List.length_map, List.length_finRange]
+  omega
+
+/-- Investigation E & G on `002`: on `n = m + 1`, `F(B) ↔ B 0 = true`,
+    `w(0) = m + 1`, `w(i > 0) = 1`: minimal oracle finishes in 1 step,
+    while `complementOracle` takes exactly `2 ^ m` unsuccessful iterations! -/
+theorem complementOracle_exponential_vs_minimalOracle (m : Nat) :
+    let F : BitSet (m + 1) → Prop := fun B => B ⟨0, Nat.zero_lt_succ m⟩ = true
+    let feas : BitSet (m + 1) → Bool := fun B => B ⟨0, Nat.zero_lt_succ m⟩
+    let w : Fin (m + 1) → Nat := fun i => if i.val = 0 then m + 1 else 1
+    let minOracle : ObstructionOracle F := {
+      answer := fun _ => BitSet.singleton ⟨0, Nat.zero_lt_succ m⟩
+      disjoint_answer := fun B hB i hi hS => by
+        have hEq : i = ⟨0, Nat.zero_lt_succ m⟩ := of_decide_eq_true hS
+        rw [hEq] at hi
+        exact hB hi
+      necessary_answer := fun _ _ S hS => ⟨⟨0, Nat.zero_lt_succ m⟩, hS, by simp [BitSet.singleton]⟩
+    }
+    let compOracle : ObstructionOracle F :=
+      complementOracle F (fun A B hAB hA => hAB _ hA)
+    (acquire (execMinCostHittingSet w) minOracle feas 2 []).1 =
+      AcquireOutcome.success (BitSet.singleton ⟨0, Nat.zero_lt_succ m⟩) ∧
+    (acquire (execMinCostHittingSet w) minOracle feas 2 []).2.length = 1 ∧
+    (acquire (execMinCostHittingSet w) compOracle feas (2 ^ (m + 1)) []).1 =
+      AcquireOutcome.success (BitSet.singleton ⟨0, Nat.zero_lt_succ m⟩) ∧
+    (acquire (execMinCostHittingSet w) compOracle feas (2 ^ (m + 1)) []).2.length = 2 ^ m := by
+  intro F feas w minOracle compOracle
+  let z0 : Fin (m + 1) := ⟨0, Nat.zero_lt_succ m⟩
+  have hwt_pos : ∀ i : Fin (m + 1), 0 < w i := fun i => by dsimp only [w]; split <;> omega
+  have hwt_s0 : weight w (BitSet.singleton z0) = m + 1 := by
+    rw [weight_singleton_eq]; simp [w, z0]
+  have hUnique_s0 : ∀ B : BitSet (m + 1), B z0 = true → weight w B ≤ m + 1 → B = BitSet.singleton z0 := by
+    intro B hB hle
+    by_cases hEq : B = BitSet.singleton z0
+    · exact hEq
+    · have hss : ssubset (BitSet.singleton z0) B :=
+        ⟨fun i hi => by
+            change decide (i = z0) = true at hi
+            rw [decide_eq_true_eq] at hi; rwa [hi],
+         fun h => hEq h.symm⟩
+      have hlt := weight_lt_of_ssubset_pos w hwt_pos hss
+      rw [hwt_s0] at hlt; omega
+  have hMin0 : execMinCostHittingSet w [] = some empty := by
+    cases h : execMinCostHittingSet w [] with
+    | none =>
+      exact False.elim ((execMinCostHittingSet_none_iff w []).mp h ⟨empty, fun _ h => by cases h⟩)
+    | some B =>
+      have hopt := execMinCostHittingSet_some_optimal w [] h
+      have hle := hopt.2 empty (fun _ h => by cases h)
+      rw [weight_empty_eq] at hle
+      have hB : B = empty := by
+        by_cases hEq : B = empty
+        · exact hEq
+        · have hss : ssubset empty B := ⟨empty_subset B, fun h => hEq h.symm⟩
+          have hlt := weight_lt_of_ssubset_pos w hwt_pos hss
+          rw [weight_empty_eq] at hlt; omega
+      exact congrArg some hB
+  have hMin1 : execMinCostHittingSet w [BitSet.singleton z0] = some (BitSet.singleton z0) := by
+    cases h : execMinCostHittingSet w [BitSet.singleton z0] with
+    | none =>
+      exact False.elim ((execMinCostHittingSet_none_iff w [BitSet.singleton z0]).mp h ⟨BitSet.singleton z0,
+        fun E hE => by
+          rcases List.mem_cons.mp hE with rfl | hnil
+          · exact ⟨z0, by simp [BitSet.singleton], by simp [BitSet.singleton]⟩
+          · cases hnil⟩)
+    | some B =>
+      have hopt := execMinCostHittingSet_some_optimal w [BitSet.singleton z0] h
+      have hhit := hopt.1 (BitSet.singleton z0) (List.mem_cons_self ..)
+      obtain ⟨i, hiB, hiS⟩ := hhit
+      change decide (i = z0) = true at hiS; rw [decide_eq_true_eq] at hiS; subst hiS
+      have hle := hopt.2 (BitSet.singleton z0) (fun E hE => by
+        rcases List.mem_cons.mp hE with rfl | hnil
+        · exact ⟨z0, by simp [BitSet.singleton], by simp [BitSet.singleton]⟩
+        · cases hnil)
+      rw [hwt_s0] at hle
+      exact congrArg some (hUnique_s0 B hiB hle)
+  have hMinRes : acquire (execMinCostHittingSet w) minOracle feas 2 [] =
+      (AcquireOutcome.success (BitSet.singleton z0), [empty]) := by
+    have h0' : execMinCostHittingSet w [] = some empty := hMin0
+    have h1' : execMinCostHittingSet w [BitSet.singleton z0] = some (BitSet.singleton z0) := hMin1
+    have hf0 : feas empty = false := rfl
+    have hf1 : feas (BitSet.singleton z0) = true := by simp [feas, BitSet.singleton, z0]
+    have hans : minOracle.answer empty = BitSet.singleton z0 := rfl
+    simp only [acquire, h0', hf0, hans, h1', hf1, Bool.false_eq_true, ↓reduceIte]
+  let falseList : List (BitSet (m + 1)) := (allSubsets (m + 1)).filter (fun T => !(T z0))
+  have hFalseNodup : falseList.Nodup := list_filter_nodup _ (allSubsets_nodup (m + 1))
+  have hFalseLen : falseList.length = 2 ^ m := by
+    have hEq : falseList = (allSubsets m).map (fun s (i : Fin (m + 1)) =>
+        Fin.cases (motive := fun _ => Bool) false s i) := by
+      dsimp only [falseList]
+      change ((allSubsets m).map (fun s (i : Fin (m + 1)) =>
+          Fin.cases (motive := fun _ => Bool) false s i) ++
+        (allSubsets m).map (fun s (i : Fin (m + 1)) =>
+          Fin.cases (motive := fun _ => Bool) true s i)).filter (fun T => !(T z0)) = _
+      rw [List.filter_append]
+      have h1 : ((allSubsets m).map (fun s (i : Fin (m + 1)) =>
+          Fin.cases (motive := fun _ => Bool) false s i)).filter (fun T => !(T z0)) =
+        (allSubsets m).map (fun s (i : Fin (m + 1)) =>
+          Fin.cases (motive := fun _ => Bool) false s i) := by
+        apply List.filter_eq_self.mpr
+        intro T hT
+        obtain ⟨s, _, rfl⟩ := List.mem_map.mp hT
+        simp [z0]
+      have h2 : ((allSubsets m).map (fun s (i : Fin (m + 1)) =>
+          Fin.cases (motive := fun _ => Bool) true s i)).filter (fun T => !(T z0)) = [] := by
+        apply List.filter_eq_nil_iff.mpr
+        intro T hT
+        obtain ⟨s, _, rfl⟩ := List.mem_map.mp hT
+        simp [z0]
+      rw [h1, h2, List.append_nil]
+    rw [hEq, List.length_map, allSubsets_length]
+  have hCompInv : ∀ (fuel : Nat) (cuts : List (BitSet (m + 1))),
+      ValidCutList F cuts →
+      relaxedCard cuts ≤ fuel →
+      (∀ E ∈ cuts, E z0 = true) →
+      let r := acquire (execMinCostHittingSet w) compOracle feas fuel cuts
+      r.1 = AcquireOutcome.success (BitSet.singleton z0) ∧
+      (∀ B ∈ r.2, B z0 = false) ∧
+      (∀ T : BitSet (m + 1), T z0 = false → (∀ E ∈ cuts, intersects T E) → T ∈ r.2) := by
+    intro fuel
+    induction fuel with
+    | zero =>
+      intro cuts hValid hRank _
+      have hZero : ((allSubsets (m + 1)).filter (hitsListB cuts)).length = 0 := by
+        unfold relaxedCard at hRank; omega
+      have hNil := List.eq_nil_of_length_eq_zero hZero
+      have hMem : BitSet.singleton z0 ∈ (allSubsets (m + 1)).filter (hitsListB cuts) :=
+        List.mem_filter.mpr ⟨mem_allSubsets _, (hitsListB_iff cuts _).mpr
+          (hits_of_validCutList hValid (by simp [F, BitSet.singleton, z0]))⟩
+      rw [hNil] at hMem; cases hMem
+    | succ fuel ih =>
+      intro cuts hValid hRank hCuts0
+      cases hOpt : execMinCostHittingSet w cuts with
+      | none =>
+        exact False.elim ((execMinCostHittingSet_none_iff w cuts).mp hOpt ⟨BitSet.singleton z0,
+          hits_of_validCutList hValid (by simp [F, BitSet.singleton, z0])⟩)
+      | some B =>
+        have hBOpt := execMinCostHittingSet_some_optimal w cuts hOpt
+        cases hB0 : B z0 with
+        | true =>
+          have hS0Hit : ∀ E ∈ cuts, intersects (BitSet.singleton z0) E :=
+            fun E hE => ⟨z0, by simp [BitSet.singleton], hCuts0 E hE⟩
+          have hle := hBOpt.2 (BitSet.singleton z0) hS0Hit
+          rw [hwt_s0] at hle
+          have hEq := hUnique_s0 B hB0 hle
+          subst hEq
+          have hf : feas (BitSet.singleton z0) = true := by simp [feas, BitSet.singleton, z0]
+          refine ⟨by simp [acquire, hOpt, hf], by simp [acquire, hOpt, hf], ?_⟩
+          intro T hT0 hTHit
+          have hTle : weight w T ≤ m := weight_le_m_of_zero_false m T hT0
+          have hle' := hBOpt.2 T hTHit
+          rw [hwt_s0] at hle'
+          omega
+        | false =>
+          have hNotF : ¬ F B := by change ¬ B z0 = true; rw [hB0]; simp
+          have hValid' := validCutList_cons (compOracle.necessary_answer B hNotF) hValid
+          have hLt := relaxedCard_cons_lt hBOpt.1 (compOracle.disjoint_answer B hNotF)
+          have hCuts0' : ∀ E ∈ compOracle.answer B :: cuts, E z0 = true := by
+            intro E hE
+            rcases List.mem_cons.mp hE with rfl | hE'
+            · simp [compOracle, complementOracle, compl, hB0]
+            · exact hCuts0 E hE'
+          have ⟨hRes, hAll0, hCovers⟩ := ih (compOracle.answer B :: cuts) hValid' (by omega) hCuts0'
+          have hf : feas B = false := hB0
+          refine ⟨by simpa [acquire, hOpt, hf] using hRes, ?_, ?_⟩
+          · intro X hX
+            simp only [acquire, hOpt, hf, Bool.false_eq_true, ↓reduceIte, List.mem_cons] at hX
+            rcases hX with rfl | hX'
+            · exact hB0
+            · exact hAll0 X hX'
+          · intro T hT0 hTHit
+            simp only [acquire, hOpt, hf, Bool.false_eq_true, ↓reduceIte, List.mem_cons]
+            by_cases hTB : T = B
+            · exact Or.inl hTB
+            · apply Or.inr
+              apply hCovers T hT0
+              intro E hE
+              rcases List.mem_cons.mp hE with rfl | hE'
+              · exact Decidable.byContradiction fun hNo => by
+                  have hSub : subset T B := by
+                    intro i hi
+                    cases hBi : B i with
+                    | true => rfl
+                    | false =>
+                      exact False.elim (hNo ⟨i, hi, by simp [compOracle, complementOracle, compl, hBi]⟩)
+                  have hss : ssubset T B := ⟨hSub, hTB⟩
+                  have hlt := weight_lt_of_ssubset_pos w hwt_pos hss
+                  have hle := hBOpt.2 T hTHit
+                  omega
+              · exact hTHit E hE'
+  have ⟨hCompRes, hCompAll0, hCompCov⟩ := hCompInv (2 ^ (m + 1)) [] (validCutList_nil F)
+    (by rw [relaxedCard_nil]; exact Nat.le_refl _) (fun _ h => by cases h)
+  have hCompNodup : (acquire (execMinCostHittingSet w) compOracle feas (2 ^ (m + 1)) []).2.Nodup :=
+    acquire_trace_nodup (execMinCostHittingSet w) compOracle feas w
+      (fun c _ h => execMinCostHittingSet_some_optimal w c h)
+      (fun _ => Iff.rfl) (2 ^ (m + 1)) []
+  have hLenLe : (acquire (execMinCostHittingSet w) compOracle feas (2 ^ (m + 1)) []).2.length ≤
+      falseList.length :=
+    list_length_le_of_inj _ falseList id hCompNodup (fun _ _ _ _ h => h)
+      (fun B hB => List.mem_filter.mpr ⟨mem_allSubsets B, by simp [hCompAll0 B hB]⟩)
+  have hLenGe : falseList.length ≤
+      (acquire (execMinCostHittingSet w) compOracle feas (2 ^ (m + 1)) []).2.length :=
+    list_length_le_of_inj falseList _ id hFalseNodup (fun _ _ _ _ h => h)
+      (fun T hT => hCompCov T (by simpa using (List.mem_filter.mp hT).2) (fun _ h => by cases h))
+  refine ⟨by rw [hMinRes], by rw [hMinRes]; rfl, ?_, ?_⟩
+  · exact hCompRes
+  · omega
+
+theorem unsound_oracle_false_infeasibility :
+    let F : BitSet 1 → Prop := fun B => B ⟨0, by omega⟩ = true
+    let feas : BitSet 1 → Bool := fun B => B ⟨0, by omega⟩
+    let badOracle : ObstructionOracle (fun _ : BitSet 1 => False) := {
+      answer := fun _ => empty
+      disjoint_answer := fun _ _ _ _ h => by cases h
+      necessary_answer := fun _ _ _ h => False.elim h
+    }
+    F univ ∧
+    let r := acquire (execMinCostHittingSet (fun _ => 1)) badOracle feas 2 []
+    r.1 = AcquireOutcome.relaxedInfeasible := by
+  intro F feas badOracle
+  refine ⟨rfl, ?_⟩
+  have h0 : execMinCostHittingSet (fun _ : Fin 1 => 1) [] = some empty := by
+    cases h : execMinCostHittingSet (fun _ : Fin 1 => 1) [] with
+    | none =>
+      exact False.elim ((execMinCostHittingSet_none_iff _ []).mp h ⟨empty, fun _ hm => by cases hm⟩)
+    | some B =>
+      have hle := (execMinCostHittingSet_some_optimal _ [] h).2 empty (fun _ hm => by cases hm)
+      rw [weight_empty_eq] at hle
+      have hB : B = empty := by
+        by_cases he : B = empty
+        · exact he
+        · have hlt := weight_lt_of_ssubset_pos (fun _ : Fin 1 => 1) (fun _ => Nat.zero_lt_one)
+            ⟨empty_subset B, fun h' => he h'.symm⟩
+          rw [weight_empty_eq] at hlt; omega
+      exact congrArg some hB
+  have h1 : execMinCostHittingSet (fun _ : Fin 1 => 1) [empty] = none :=
+    (execMinCostHittingSet_none_iff _ [empty]).mpr fun ⟨C, hC⟩ => by
+      obtain ⟨_, _, hE⟩ := hC empty (List.mem_cons_self ..); cases hE
+  have hf : feas empty = false := rfl
+  simp only [acquire, h0, hf, badOracle, h1, Bool.false_eq_true, ↓reduceIte]
+
+theorem suboptimal_solver_loses_global_opt :
+    let F : BitSet 2 → Prop := fun B => B ⟨0, by omega⟩ = true
+    let feas : BitSet 2 → Bool := fun B => B ⟨0, by omega⟩
+    let w : Fin 2 → Nat := fun _ => 1
+    let badOpt : List (BitSet 2) → Option (BitSet 2) := fun _ => some univ
+    let oracle : ObstructionOracle F := complementOracle F (fun A B hAB hA => hAB _ hA)
+    (acquire badOpt oracle feas 4 []).1 = AcquireOutcome.success univ ∧
+    weight w (BitSet.singleton ⟨0, by omega⟩) < weight w univ := by
+  exact ⟨rfl, by decide⟩
+
+end CegarCompletenessAndOracleBounds
+
 end AnomalonV000.Acquisition
