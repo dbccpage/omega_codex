@@ -6,13 +6,13 @@ Per-file disposition at base `9b3d51bf65e3898bcbc21edf6162d2fdccd7a4d6`; full bl
 
 | Path | Bytes | Blob SHA (base 9b3d51bf) | Disposition |
 |---|---:|---|---|
-| `code/rust/omega_engine/moscow/operads/Cargo.toml` | 868 | `4c3a7d71faf28673e5084f072c599ece56651c60` | PENDING — D1 Rust crosswalk not received at finalization; owner crate `omega_moscow_operads` (owners.md §2.1); HELD until D1 lands |
-| `code/rust/omega_engine/moscow/operads/src/lib.rs` | 2616 | `04d96f37e4bf4fa1b0ea9b9ac96144872230a04c` | PENDING — D1 Rust crosswalk not received at finalization; owner crate `omega_moscow_operads` (owners.md §2.1); HELD until D1 lands |
-| `code/rust/omega_engine/moscow/operads/src/parity.rs` | 2373 | `a004eba4f114fab0986736b399fe7215d393bc68` | PENDING — D1 Rust crosswalk not received at finalization; owner crate `omega_moscow_operads` (owners.md §2.1); HELD until D1 lands |
-| `code/rust/omega_engine/moscow/operads/src/subcolours.rs` | 13416 | `29fd1f5db8ea3832582e911f9375d977531e8613` | PENDING — D1 Rust crosswalk not received at finalization; owner crate `omega_moscow_operads` (owners.md §2.1); HELD until D1 lands |
-| `code/rust/omega_engine/moscow/operads/src/woland_swarm_operad.rs` | 25295 | `eda838ca2eedf849b2a7cba41f45935316f35aa9` | PENDING — D1 Rust crosswalk not received at finalization; owner crate `omega_moscow_operads` (owners.md §2.1); HELD until D1 lands |
-| `code/rust/omega_engine/moscow/operads/tests/parity_vectors.rs` | 5244 | `0cb50cc4ec04617d4c5e537a73b1df69f21d44ef` | PENDING — D1 Rust crosswalk not received at finalization; owner crate `omega_moscow_operads` (owners.md §2.1); HELD until D1 lands |
-| `code/rust/omega_engine/moscow/operads/tests/woland_swarm_operad.rs` | 12591 | `65ce63e2b9b5c3049295c07843552411b2696e72` | PENDING — D1 Rust crosswalk not received at finalization; owner crate `omega_moscow_operads` (owners.md §2.1); HELD until D1 lands |
+| `code/rust/omega_engine/moscow/operads/Cargo.toml` | 868 | `4c3a7d71faf28673e5084f072c599ece56651c60` | Absorbed (adapted) into `rust/Cargo.toml`; source deleted in PR #1771 |
+| `code/rust/omega_engine/moscow/operads/src/lib.rs` | 2616 | `04d96f37e4bf4fa1b0ea9b9ac96144872230a04c` | Absorbed (adapted to re-export `ana054_operads::subcolours`) into `code/src/lib.rs`; source deleted 2026-12-28 |
+| `code/rust/omega_engine/moscow/operads/src/parity.rs` | 2373 | `a004eba4f114fab0986736b399fe7215d393bc68` | Absorbed (adapted to use `ana054_operads::subcolours` and `code/` depth) into `code/src/parity.rs`; source deleted 2026-12-28 |
+| `code/rust/omega_engine/moscow/operads/src/subcolours.rs` | 13416 | `29fd1f5db8ea3832582e911f9375d977531e8613` | Absorbed into `rust/src/subcolours.rs`; source deleted in PR #1771 |
+| `code/rust/omega_engine/moscow/operads/src/woland_swarm_operad.rs` | 25295 | `eda838ca2eedf849b2a7cba41f45935316f35aa9` | Absorbed verbatim into `code/src/woland_swarm_operad.rs`; source deleted 2026-12-28 |
+| `code/rust/omega_engine/moscow/operads/tests/parity_vectors.rs` | 5244 | `0cb50cc4ec04617d4c5e537a73b1df69f21d44ef` | Absorbed (adapted for `ana054_operads::OperadColour`) into `code/tests/parity_vectors.rs`; source deleted 2026-12-28 |
+| `code/rust/omega_engine/moscow/operads/tests/woland_swarm_operad.rs` | 12591 | `65ce63e2b9b5c3049295c07843552411b2696e72` | Absorbed verbatim into `code/tests/woland_swarm_operad.rs`; source deleted 2026-12-28 |
 | `src/omega_engine/operad_canon/canon.rs` | 2546 | `b567e3f7852fafec320979f12f23834f9e04f273` | HELD — content NOT ESTABLISHED (census tree2_3: inventory complete, bodies unread, GitHub 429); no declaration-level coverage; not deletion-eligible |
 | `src/omega_engine/operad_canon/compose.rs` | 14117 | `b47fe1d95ba9c7074ecd3795e0dca42bc606d7ce` | HELD — content NOT ESTABLISHED (census tree2_3: inventory complete, bodies unread, GitHub 429); no declaration-level coverage; not deletion-eligible |
 | `src/omega_engine/operad_canon/estate.rs` | 22571 | `7fbe3304ab20178f1e36dca4204b29ce1aa5b640` | HELD — content NOT ESTABLISHED (census tree2_3: inventory complete, bodies unread, GitHub 429); no declaration-level coverage; not deletion-eligible |

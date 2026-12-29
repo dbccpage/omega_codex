@@ -38,7 +38,7 @@ Findings of the custody scan (path-name scan over the full per-file inventories 
 ## §H3 — HELD: Trees 2–3 source files and `code/rust/omega_engine/` (186 files)
 
 - Trees 2–3 non-artifact sources: 179 files (23 + 175 − 19 run artifacts). **Reason:** content NOT ESTABLISHED; no declaration-level coverage can be shown; inventory-level slop flags (mergedrust monoliths, `_1` duplication, competing/absent roots) are grounds for a content census, not for deletion.
-- `code/rust/omega_engine/moscow/operads/` (7 files). **Reason:** PENDING — D1 Rust crosswalk not received at finalization; owner of record is the live crate `omega_moscow_operads` (PolyForm-Noncommercial-1.0.0), and deleting a live owner's files on a pending crosswalk is exactly what the gate exists to prevent.
+- `code/rust/omega_engine/moscow/operads/` (7 files at base). **Original status:** PENDING D1 Rust crosswalk. **Post-finalization disposition:** `Cargo.toml` and `src/subcolours.rs` were absorbed into `rust/` and deleted in PR #1771; the remaining 5 files (`src/{lib,parity,woland_swarm_operad}.rs`, `tests/{parity_vectors,woland_swarm_operad}.rs`) were absorbed into `code/` (`omega_moscow_operads`) on 2026-12-28 and `code/rust/omega_engine/` deleted.
 
 ## §H4 — HELD: Tree 1 non-receipt files (2,490 files)
 
@@ -51,6 +51,6 @@ All Tree 1 files outside `receipts/`. **Reasons, by group** (detail in CROSSWALK
 | Tree 1 `omega_engine_operads/` | 4,066 (§H1: 1,576; §H4: 2,490) | 0 |
 | Tree 2 `operad_canon/` | 23 (§H3) | 0 |
 | Tree 3 `pfp_operads/` | 175 (§H2: 19; §H3: 156) | 0 |
-| `code/rust/omega_engine/` | 7 (§H3, PENDING D1) | 0 |
-| **Total in scope** | **4,271** | **0** |
+| `code/rust/omega_engine/` | 0 remaining (2 deleted in PR #1771; 5 moved to `code/` and source deleted 2026-12-28) | 7 (2 `rust/`, 5 `code/`) |
+| **Total in scope** | **4,264** | **7** |
 | Custody-held (§C) | 0 found | — |

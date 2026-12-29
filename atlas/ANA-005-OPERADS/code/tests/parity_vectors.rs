@@ -1,4 +1,4 @@
-use omega_moscow_operads::omega_operad_canon::OperadColour;
+use omega_moscow_operads::ana054_operads::OperadColour;
 use omega_moscow_operads::parity::{load_parity_vectors, verify_canon_parity};
 use omega_moscow_operads::subcolours::{
     check_exact_subcolour, check_facet_names, check_port_refines_base, check_tree_refines_coarse,

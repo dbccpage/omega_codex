@@ -1,7 +1,7 @@
 # Woland
 
 Woland-only Lean lives in this directory. The paper is
-[`ANA-998-WOLAND-RETINUE`](../../../../../atlas/ANA-998-WOLAND-RETINUE/paper.md).
+[`ANA-003-WOLAND`](../../../../../atlas/ANA-003-WOLAND/paper.md) (integrated from `ANA-998-WOLAND-RETINUE`).
 
 `RetinueRun.lean` records the decisions the finished `W-RUN` wave checks:
 exact archive admission, recorded model ids compared by string equality, a refused live mode,
