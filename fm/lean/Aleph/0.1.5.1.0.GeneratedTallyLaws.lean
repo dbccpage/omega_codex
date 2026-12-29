@@ -4,6 +4,18 @@ import Aleph.«0.1.5.0.0.ReportCapacity»
 import Aleph.«0.1.1.1.0.TallyArithmetic»
 
 /-!
+# Generated tally laws, finite repertoires, and Peano demand analysis
+
+AuthorityEffect: None.
+
+Extends `Aleph.GeneratedCounting.Tally` with induction, recursor, initiality,
+semiring laws, order laws, Nat-free finite repertoires, Peano demand
+independence countermodels, and finite encoding bounds.
+-/
+
+set_option autoImplicit false
+
+/-!
 # Arithmetic of generated tallies
 
 The empty tally and its extension supply the carriers for recursion, addition, multiplication and order. The capacity and encoding results name their additional finite hosts.
@@ -45,13 +57,8 @@ theorem tally_initial {X : Type} (x0 : X) (f : X → X) :
   | empty => exact hg0
   | extend n ih => rw [hgs n, tallyRec_extend, ih]
 
-theorem tally_ne_isApart : Aleph.Apartness.IsApart (fun x y : Tally => x ≠ y) where
-  irrefl  := fun _ h => h rfl
-  symm    := fun _ _ h => Ne.symm h
-  cotrans := fun x y hxy z => by
-    by_cases hxz : x = z
-    · right; intro hzy; exact hxy (hxz.trans hzy)
-    · left; exact hxz
+theorem tally_ne_isApart : Aleph.Apartness.IsApart (fun x y : Tally => x ≠ y) :=
+  Aleph.Apartness.decidableEq_ne_isApart
 
 theorem tMul_empty_right (a : Tally) : tMul a .empty = .empty := rfl
 theorem tMul_extend_right (a b : Tally) : tMul a (.extend b) = tAdd (tMul a b) a := rfl
@@ -686,3 +693,66 @@ theorem tallyLt_iff_before (a b : Tally) :
 #print axioms tallyLt_iff_before
 
 end Aleph.GeneratedCounting
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.GeneratedCounting.admit_answers_preceding
+#print axioms Aleph.GeneratedCounting.bNat_sufficient
+#print axioms Aleph.GeneratedCounting.bitsToFin_inj
+#print axioms Aleph.GeneratedCounting.ch03_bridge_tower_exact_obstruction
+#print axioms Aleph.GeneratedCounting.cm_drop_gen_extra_copy
+#print axioms Aleph.GeneratedCounting.cm_drop_inj_fixedpoint
+#print axioms Aleph.GeneratedCounting.cm_drop_sep_cycle
+#print axioms Aleph.GeneratedCounting.cm_erasing_distinctions
+#print axioms Aleph.GeneratedCounting.cm_frozen_snapshot
+#print axioms Aleph.GeneratedCounting.cm_idempotent_addition
+#print axioms Aleph.GeneratedCounting.cm_missing_extension
+#print axioms Aleph.GeneratedCounting.cm_rebinding_meaning
+#print axioms Aleph.GeneratedCounting.cm_repertoire_013_contains_own_count
+#print axioms Aleph.GeneratedCounting.distinct_remove
+#print axioms Aleph.GeneratedCounting.encodeUnary_inj
+#print axioms Aleph.GeneratedCounting.encodeUnary_prefix_free
+#print axioms Aleph.GeneratedCounting.g1_exact_threshold
+#print axioms Aleph.GeneratedCounting.g3_binary_width_lower_bound
+#print axioms Aleph.GeneratedCounting.memList_remove_iff
+#print axioms Aleph.GeneratedCounting.natToTally_inj
+#print axioms Aleph.GeneratedCounting.natToTally_tallyToNat
+#print axioms Aleph.GeneratedCounting.not_mem_tower
+#print axioms Aleph.GeneratedCounting.pigeonhole_fin
+#print axioms Aleph.GeneratedCounting.pigeonhole_lt
+#print axioms Aleph.GeneratedCounting.renewed_demand
+#print axioms Aleph.GeneratedCounting.repCount_ext
+#print axioms Aleph.GeneratedCounting.repCount_swap
+#print axioms Aleph.GeneratedCounting.repCount_tower
+#print axioms Aleph.GeneratedCounting.repListCount_ext
+#print axioms Aleph.GeneratedCounting.repListCount_remove
+#print axioms Aleph.GeneratedCounting.sep_and_inj_force_no_fin
+#print axioms Aleph.GeneratedCounting.tMul_assoc
+#print axioms Aleph.GeneratedCounting.tMul_comm
+#print axioms Aleph.GeneratedCounting.tMul_distrib_left
+#print axioms Aleph.GeneratedCounting.tMul_distrib_right
+#print axioms Aleph.GeneratedCounting.tMul_empty_left
+#print axioms Aleph.GeneratedCounting.tMul_empty_right
+#print axioms Aleph.GeneratedCounting.tMul_eq_empty_iff
+#print axioms Aleph.GeneratedCounting.tMul_extend_left
+#print axioms Aleph.GeneratedCounting.tMul_extend_right
+#print axioms Aleph.GeneratedCounting.tMul_one_left
+#print axioms Aleph.GeneratedCounting.tMul_one_right
+#print axioms Aleph.GeneratedCounting.tallyLt_extend_iff
+#print axioms Aleph.GeneratedCounting.tallyLt_extend_self
+#print axioms Aleph.GeneratedCounting.tallyLt_irrefl
+#print axioms Aleph.GeneratedCounting.tallyLt_not_lt_empty
+#print axioms Aleph.GeneratedCounting.tallyLt_of_add_right
+#print axioms Aleph.GeneratedCounting.tallyLt_of_lt_extend
+#print axioms Aleph.GeneratedCounting.tallyLt_trans
+#print axioms Aleph.GeneratedCounting.tallyRec_empty
+#print axioms Aleph.GeneratedCounting.tallyRec_extend
+#print axioms Aleph.GeneratedCounting.tallyToNat_add
+#print axioms Aleph.GeneratedCounting.tallyToNat_mul
+#print axioms Aleph.GeneratedCounting.tallyToNat_natToTally
+#print axioms Aleph.GeneratedCounting.tally_ind
+#print axioms Aleph.GeneratedCounting.tally_initial
+#print axioms Aleph.GeneratedCounting.tally_iso_nat
+#print axioms Aleph.GeneratedCounting.tally_ne_isApart
+#print axioms Aleph.GeneratedCounting.tower_mem_iff
+#print axioms Aleph.GeneratedCounting.zero_distinct_from_occurrence_of_zero

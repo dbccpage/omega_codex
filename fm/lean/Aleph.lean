@@ -39,8 +39,6 @@ import Aleph.«0.1.5.3.0.GaussianIntegers»
 import Aleph.«0.1.5.4.0.GaussianLocalization»
 import Aleph.«0.1.5.4.1.RatioInterpretation»
 import Aleph.«0.1.5.5.0.LiftSchedules»
-import Aleph.«0.1.5.6.0.HeronControls»
-import Aleph.«0.1.5.5.1.StageCapacityControls»
 import Aleph.«0.2.0.0.0.ReportTerms»
 import Aleph.«0.2.0.1.0.EmptyReportBoundary»
 import Aleph.«0.2.0.1.1.RetainBoundary»

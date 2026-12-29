@@ -1,9 +1,11 @@
 import Aleph.«0.1.3.0.0.ExtensionMinimum»
 import Aleph.«0.1.4.0.0.SeparationProgress»
-import Aleph.«0.2.1.2.0.FeatureReports»
+import Aleph.«0.0.0.0.4.FiberObstruction»
 
 /-!
 # Two executed repair schedules
+
+AuthorityEffect: None.
 
 The first schedule splits a three-datum regime twice, preserves the earlier
 distinctions, and reaches the fixed carrier's capacity. The second prices
@@ -12,6 +14,8 @@ two. The instrument wired to both channels costs three. Each acquired
 instrument remains installed for subsequent demands. The first demand asks
 for the left bit, and the next retains the left bit and asks for the right.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.PricedRuns
 
@@ -66,7 +70,7 @@ def Instrument.charge : Instrument → Nat
 abbrev State := List Instrument
 
 def report (installed : State) (x : Case) : List Bool :=
-  readout (installed.flatMap Instrument.channels) x
+  (installed.flatMap Instrument.channels).map (fun f => f x)
 
 def price : List Instrument → Nat
   | [] => 0
@@ -74,15 +78,9 @@ def price : List Instrument → Nat
 
 def acquire (old additions : State) : State := additions ++ old
 
-private theorem readout_append (xs ys : List (Case → Bool)) (x : Case) :
-    readout (xs ++ ys) x = readout xs x ++ readout ys x := by
-  induction xs with
-  | nil => rfl
-  | cons f xs ih => simp [readout, ih]
-
 theorem acquire_preserves (old additions : State) : Factors (report (acquire old additions)) (report old) := by
   refine ⟨fun bytes => bytes.drop (additions.flatMap Instrument.channels).length, fun x => ?_⟩
-  simp [report, acquire, List.flatMap_append, readout_append, ← readout_length _ x]
+  simp [report, acquire, List.flatMap_append, List.map_append]
 
 def LeftDemand (s : State) : Prop := Factors (report s) (Prod.fst : Case → Bool)
 def RightDemand (s : State) : Prop := Factors (report s) (Prod.snd : Case → Bool)
@@ -198,13 +196,13 @@ theorem local_minima_cost_more :
       schedulePrice whole_minimum.operation < schedulePrice greedy :=
   ⟨⟨execute _, rfl, execute_preserves _, left_installed, right_after_left⟩, rfl, by decide⟩
 
--- Displays the actual first and final reports under both acquisition schedules.
-#eval [([Instrument.left], [Instrument.right]), ([Instrument.both], [])].map fun plan =>
-  let states := execute plan
-  (schedulePrice plan, [(false, false), (false, true), (true, false), (true, true)].map
-    (fun x => (report states.1 x, report states.2 x)))
-
 #print axioms acquire_preserves
+#print axioms no_left_before
+#print axioms no_right_after_left
+#print axioms no_left_after_right
+#print axioms both_lower
+#print axioms execute_preserves
+#print axioms price_append
 #print axioms local_left_minimum
 #print axioms local_right_minimum
 #print axioms whole_minimum

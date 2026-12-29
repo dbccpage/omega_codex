@@ -3,10 +3,17 @@ import Aleph.«0.1.5.0.0.ReportCapacity»
 /-!
 # Lawful lifts and finite naming schedules
 
+AuthorityEffect: None.
+
 The progress and schedule results quantify over the supplied glyph budgets, retractions, old reports and schedule policies.
+Consolidates the unique capacity and subset-schedule controls from `0.1.5.5.1.StageCapacityControls`.
 
 Source: TheLibraryOfBabel/aleph_001.lean at 62385639f939, lines 6410–7107.
 -/
+
+set_option autoImplicit false
+
+universe u v w
 
 namespace Aleph.LiftSchedules
 
@@ -687,22 +694,162 @@ theorem cantor_demand_driver_step {X : Type u} (S : Stage.{u, v} X)
     ∃ g : S.Expr → Bool, ∀ e : S.Expr, f e ≠ g :=
   cantor_no_surjection f
 
-/-- Cosmos G39 (`KEEP_AS_KILL`): neither tuple `(2, 4, 6, 1, 0)` nor `(2, 3, 4, 5, 6)` is adopted as `S(n)`. -/
-theorem cosmos_g39_tuples_disagree : (2, 4, 6, 1, 0) ≠ (2, 3, 4, 5, 6) := by decide
+/-! ## Consolidated stage capacity & subset-schedule controls (from `0.1.5.5.1.StageCapacityControls`) -/
 
-/-- Layer-3 Riemann quarantine (`mssn_reading.md`): `F(s) = (4s - 1)(4s - 3)` is symmetric around `1/2`,
-vanishes at `1/4` and `3/4` (`4s ∈ {1, 3}`), and evaluates to `-1 ≠ 0` at `s = 1/2` (`4s = 2`). -/
-theorem mssn_reading_symmetry_off_line_zeros :
-    ((1 - 1 : Int) * (1 - 3) = 0) ∧
-    ((3 - 1 : Int) * (3 - 3) = 0) ∧
-    ((2 - 1 : Int) * (2 - 3) = -1) ∧
-    ((2 - 1 : Int) * (2 - 3) ≠ 0) := by
-  decide
+theorem lawfulLift_zeroCost_subsingleton {X : Type} {S S' : Stage.{0, 0} X}
+    (l : LawfulLift S S') (hz : l.addedGlyphs = 0)
+    (h : ∀ a b : S.Expr, a = b) (a b : S'.Expr) : a = b := by
+  obtain ⟨x, rfl⟩ := l.zeroCost_surj hz a
+  obtain ⟨y, rfl⟩ := l.zeroCost_surj hz b
+  exact congrArg l.embed (h x y)
 
-/-- Layer-3 Riemann quarantine (`mssn_reading.md`): irreducibility in `2ℕ + 3ℕ` does not give unique
-factorization (`6 = 2 + 2 + 2 = 3 + 3`). -/
-theorem mssn_reading_nonunique_factorization_2_3 :
-    2 * 3 + 3 * 0 = 6 ∧ 2 * 0 + 3 * 2 = 6 ∧ (3, 0) ≠ (0, 2) := by
-  decide
+/-- Zero added glyphs need not mean zero new report information. -/
+theorem zeroCost_can_gain_report_information :
+    let S : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := fun _ => false }
+    let S' : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := id }
+    ∃ l : LawfulLift S S', l.addedGlyphs = 0 ∧ Resolves id S' ∧ ¬ Resolves id S := by
+  obtain ⟨l, hz, hr⟩ := rule1_elimination_nonvacuous
+  exact ⟨l, hz, hr, fun h => Bool.noConfusion (h false true rfl)⟩
+
+theorem capacity_one_forces_subsingleton {X : Type} (S : Stage.{0, 0} X)
+    (hCount : S.glyphCount = 1) (hCap : HasCapacity id S)
+    (a b : S.Expr) : a = b := by
+  obtain ⟨code, hInj⟩ := hCap
+  apply hInj
+  apply Fin.ext
+  have ha : (code a).val < 1 := hCount ▸ (code a).isLt
+  have hb : (code b).val < 1 := hCount ▸ (code b).isLt
+  exact (Nat.eq_zero_of_le_zero (Nat.le_of_lt_succ ha)).trans
+    (Nat.eq_zero_of_le_zero (Nat.le_of_lt_succ hb)).symm
+
+theorem two_expressions_exceed_capacity_one :
+    ¬ HasCapacity id ({ glyphCount := 1, Expr := Fin 2, rep := id } : Stage.{0, 0} (Fin 2)) := by
+  intro h
+  have he := capacity_one_forces_subsingleton _ rfl h ⟨0, by decide⟩ ⟨1, by decide⟩
+  exact Nat.zero_ne_one (congrArg Fin.val he)
+
+theorem stockBacklog_mono (a b : Nat) (h : a ≤ b) :
+    UofS a ≤ UofS b := by
+  change pow2 a - a ≤ pow2 b - b
+  induction b with
+  | zero =>
+      have he : a = 0 := by omega
+      subst a
+      exact Nat.le_refl _
+  | succ k ih =>
+      by_cases hk : a ≤ k
+      · have h1 := ih hk
+        have h2 := pow2_ge_succ k
+        have h3 : pow2 (k + 1) = 2 * pow2 k := rfl
+        omega
+      · have he : a = k + 1 := by omega
+        subst a
+        exact Nat.le_refl _
+
+theorem model_does_not_determine_third_stock : frugal.S 3 ≠ greedy.S 3 := by decide
+
+private def extendWordList {α : Type} {m : Nat} (f : Fin m → List α) : Nat → List α :=
+  fun i => if h : i < m then f ⟨i, h⟩ else []
+
+theorem finite_words_not_exhaustive {α : Type} (letter : α) (m : Nat)
+    (f : Fin m → List α) : ∃ w : List α, ∀ i : Fin m, f i ≠ w := by
+  refine ⟨List.replicate (maxLen (extendWordList f) m + 1) letter, ?_⟩
+  intro i heq
+  have h0 : extendWordList f i.val = f i := by unfold extendWordList; rw [dif_pos i.isLt]
+  have h1 : (extendWordList f i.val).length = maxLen (extendWordList f) m + 1 := by
+    rw [h0, heq, List.length_replicate]
+  have h2 := maxLen_ge (extendWordList f) m i.val i.isLt
+  omega
+
+/-- A weaker section law without the off-image `none` condition. -/
+structure WeakLift (a b : Nat) where
+  embed : Fin a → Fin b
+  embedInj : ∀ x y, embed x = embed y → x = y
+  retract : Fin b → Option (Fin a)
+  retract_embed : ∀ e, retract (embed e) = some e
+
+theorem weak_section_allows_off_image_value :
+    ∃ l : WeakLift 1 2, (∀ e : Fin 1, l.embed e ≠ ⟨1, by decide⟩) ∧
+      l.retract ⟨1, by decide⟩ = some ⟨0, by decide⟩ := by
+  refine ⟨{
+    embed := fun _ => ⟨0, by decide⟩
+    embedInj := fun x y _ => Subsingleton.elim x y
+    retract := fun _ => some ⟨0, by decide⟩
+    retract_embed := fun e => congrArg some (Subsingleton.elim _ e)
+  }, ?_, rfl⟩
+  intro e h
+  exact Nat.zero_ne_one (congrArg Fin.val h)
 
 end Aleph.LiftSchedules
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.LiftSchedules.S_ge_id
+#print axioms Aleph.LiftSchedules.S_ge_one
+#print axioms Aleph.LiftSchedules.S_one_forced
+#print axioms Aleph.LiftSchedules.S_three_range
+#print axioms Aleph.LiftSchedules.S_two_forced
+#print axioms Aleph.LiftSchedules.U_ground_one
+#print axioms Aleph.LiftSchedules.U_grows
+#print axioms Aleph.LiftSchedules.U_min_frugal
+#print axioms Aleph.LiftSchedules.U_step_up
+#print axioms Aleph.LiftSchedules.cantor_demand_driver_step
+#print axioms Aleph.LiftSchedules.cantor_no_surjection
+#print axioms Aleph.LiftSchedules.capacity_lower_bound_of_resolves
+#print axioms Aleph.LiftSchedules.capacity_one_forces_subsingleton
+#print axioms Aleph.LiftSchedules.certifiedStage_hasCapacity
+#print axioms Aleph.LiftSchedules.certified_fin4_resolves_at_cap4
+#print axioms Aleph.LiftSchedules.certified_unit_to_fin4_rejected_under_id_cap
+#print axioms Aleph.LiftSchedules.cost0_cannot_win
+#print axioms Aleph.LiftSchedules.eliminate_floor
+#print axioms Aleph.LiftSchedules.eliminate_loses_patterns
+#print axioms Aleph.LiftSchedules.eliminate_not_minimalLift
+#print axioms Aleph.LiftSchedules.eliminate_shrinks_backlog
+#print axioms Aleph.LiftSchedules.fin3_maximal_injective_stabilizes
+#print axioms Aleph.LiftSchedules.finite_words_not_exhaustive
+#print axioms Aleph.LiftSchedules.forget_embed_and_zeroCost_blocks_obstruction_resolution
+#print axioms Aleph.LiftSchedules.forget_embed_and_zeroCost_forces_repCompat
+#print axioms Aleph.LiftSchedules.frugal_delta
+#print axioms Aleph.LiftSchedules.glm_diagonal
+#print axioms Aleph.LiftSchedules.glyphTally_eq_init_plus_sum
+#print axioms Aleph.LiftSchedules.greedy_delta
+#print axioms Aleph.LiftSchedules.image_restricted_forget_embed_allows_rule1_split
+#print axioms Aleph.LiftSchedules.lawfulLift_embed_inj
+#print axioms Aleph.LiftSchedules.lawfulLift_preservesPrior
+#print axioms Aleph.LiftSchedules.lawfulLift_retract_off_image_none
+#print axioms Aleph.LiftSchedules.lawfulLift_sectionLaw
+#print axioms Aleph.LiftSchedules.lawfulLift_zeroCost_subsingleton
+#print axioms Aleph.LiftSchedules.len_replicate
+#print axioms Aleph.LiftSchedules.lift_grows_debt
+#print axioms Aleph.LiftSchedules.lookahead_beats_greedy_tie
+#print axioms Aleph.LiftSchedules.maxLen_ge
+#print axioms Aleph.LiftSchedules.minimalLift_cost_unique
+#print axioms Aleph.LiftSchedules.minimalLift_rules_out_zero_cost
+#print axioms Aleph.LiftSchedules.model_does_not_determine_third_stock
+#print axioms Aleph.LiftSchedules.no_zeroCost_lift_unit_to_bool
+#print axioms Aleph.LiftSchedules.off_image_withdrawal_underdetermined
+#print axioms Aleph.LiftSchedules.oracle_sum_cheat_blocked_by_zeroCost_surj
+#print axioms Aleph.LiftSchedules.pow2_gap
+#print axioms Aleph.LiftSchedules.pow2_gap'
+#print axioms Aleph.LiftSchedules.pow2_ge_double
+#print axioms Aleph.LiftSchedules.pow2_ge_succ
+#print axioms Aleph.LiftSchedules.pow2_mono
+#print axioms Aleph.LiftSchedules.pow2_one
+#print axioms Aleph.LiftSchedules.pow2_pos
+#print axioms Aleph.LiftSchedules.pow2_succ
+#print axioms Aleph.LiftSchedules.pow2_two
+#print axioms Aleph.LiftSchedules.pow2_zero
+#print axioms Aleph.LiftSchedules.repCompat_blocks_obstruction_resolution
+#print axioms Aleph.LiftSchedules.resolves_not_implies_eliminable_empty
+#print axioms Aleph.LiftSchedules.retract_forget_divergence_witness
+#print axioms Aleph.LiftSchedules.rule1_elimination_nonvacuous
+#print axioms Aleph.LiftSchedules.stockBacklog_mono
+#print axioms Aleph.LiftSchedules.subset_cap_counterexample_three_way
+#print axioms Aleph.LiftSchedules.tower_strict
+#print axioms Aleph.LiftSchedules.two_expressions_exceed_capacity_one
+#print axioms Aleph.LiftSchedules.unbounded_list_violates_hasCapacity_id
+#print axioms Aleph.LiftSchedules.uncertified_unit_to_fin4_lawfulLift
+#print axioms Aleph.LiftSchedules.weak_section_allows_off_image_value
+#print axioms Aleph.LiftSchedules.witness_carrying_image_has_decoder
+#print axioms Aleph.LiftSchedules.zeroCost_can_gain_report_information
+#print axioms Aleph.LiftSchedules.zero_fresh_glyph_unary_word_control
