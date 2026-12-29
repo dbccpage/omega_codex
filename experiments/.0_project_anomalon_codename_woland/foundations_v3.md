@@ -9328,12 +9328,4309 @@ end FoundationsIII_005
 
 ## response and prompt 4
 
+# Foundations III — Review 5
 
+## 1. Overall verdict
+
+Gemini's Investigation 005 is a substantive advance toward the mathematical foundations of Anomalon, particularly **Aleph IR, structural necessity, representation selection, and the retention of reusable computational knowledge**.
+
+However, several claims remain stronger than their mathematical justification. The most important distinction emerging from this round is between:
+
+- Structure required by evidence.
+- Structure required by the chosen mathematical language.
+- Structure required by a computational budget.
+- Structure required by protected demands.
+- Structure introduced merely by our choice of representation.
+
+This distinction may become one of the central results of the Anomalon programme.
+
+Gemini has produced 18 new numbered results, eight candidate operads, 16 antibodies, and 12 open mathematical obligations. It also proposes reducing the previous mathematical generating family to six generators. The Lean remains uncompiled. 
+
+**Verdict: retain the investigation, repair the identified mathematical defects, and advance to Investigation 006. Do not yet freeze the six-generator basis or incorporate the Lean wholesale into Aleph.**
+
+---
+
+# 2. Mathematical review
+
+| Result | Verdict | Assessment |
+|---|---|---|
+| FL111 | RETAIN WITH REPAIR | Minimal supports provide a useful calculus of structural necessity. |
+| FL112 | RETAIN WITH REPAIR | Budget-relative necessity is important; infinite Pareto boundaries require correction. |
+| FL113 | RETAIN | Strong exact separation between relational, ordered and canonical representations. |
+| FL114 | RETAIN | Standard preorder antisymmetrization, correctly applied. |
+| FL115 | RETAIN | Exact finite minimum-poset characterization. |
+| FL116 | RESTRICT | Establishes conflicting optimization objectives, not universal nonexistence of a least language. |
+| FL117 | REPAIR | Logical conservativity of language extensions needs precise conditions. |
+| FL118 | RETAIN WITH REPAIR | Important application of fiber adequacy; feasibility and executable reconstruction remain separate. |
+| FL119 | DEVELOP | Reconstruction contracts are central to Aleph IR. |
+| FL120 | RETAIN | Logical compression and executable compression genuinely differ. |
+| FL121 | RETAIN WITH REPAIR | Shortcut retention is valuable; coverage and interference must be separated. |
+| FL122 | REPAIR | Bellman recurrence needs a complete unsolvability condition. |
+| FL123 | REPAIR | Skeleton reconstruction theorem has a boundary-condition error. |
+| FL124 | REPAIR | Incorrect equivalence involving probability-one validity and nonempty intersections. |
+| FL125 | RETAIN | Certificate-language extension is a genuine form of capability acquisition. |
+| FL126 | DOWNGRADE | Six candidate generators, not six proved irreducible generators. |
+| FL127 | REPAIR | Shared fiber structure is correct; aggregation cost and invertibility claims are not. |
+| FL128 | DEVELOP | Promising solution-shape interface, but necessity of its components is unproved. |
+
+---
+
+# 3. The strongest result: necessity has provenance
+
+## FL111 — Constrained representation calculus
+
+Gemini introduces a common representation universe and filters it according to evidence, language, budget and protected demands:
+
+\[
+\mathcal H(E,L,B,D)
+=
+\{h\in\mathcal H:
+h\models E,\;
+h\in L,\;
+c(h)\le B,\;
+h\models D\}.
+\]
+
+A proposition becomes necessary relative to this admitted family when it holds throughout the family.
+
+This is mathematically straightforward, but its implications for our programme are substantial. Gemini correctly recognizes that the different restrictions have different operational meanings, even though they can all be represented extensionally as predicates. 
+
+Consider three objects \(a,b,c\), with observations:
+
+\[
+a\ne b,\qquad b\ne c.
+\]
+
+Under unrestricted equality representations, nothing forces:
+
+\[
+a=c.
+\]
+
+But if the representation is restricted to two distinguishable types, then:
+
+\[
+a=c
+\]
+
+becomes necessary.
+
+We have not discovered another empirical fact about the objects. We have discovered a consequence of the representation budget.
+
+This provides a mathematical explanation of how a system can mistake **compression-induced necessity for discovered structure**.
+
+## FL129 — Exact attribution of necessity
+
+**PROVED — under classical semantics.**
+
+Let \(E\) be feasible evidence and \(R\) a finite family of additional restrictions. Assume \(E\cup R\) is feasible.
+
+Define:
+
+\[
+\mathsf{Supp}_E(\varphi)
+=
+\min_{\subseteq}
+\{S\subseteq R:E\cup S\models\varphi\}.
+\]
+
+Then:
+
+\[
+E\models\varphi
+\iff
+\varnothing\in\mathsf{Supp}_E(\varphi).
+\]
+
+Moreover:
+
+\[
+E\cup R\models\varphi
+\iff
+\mathsf{Supp}_E(\varphi)\ne\varnothing.
+\]
+
+Consequently, if
+
+\[
+E\not\models\varphi
+\quad\text{but}\quad
+E\cup R\models\varphi,
+\]
+
+every minimal support is nonempty.
+
+The proposition is forced by at least one additional restriction.
+
+This gives Anomalon a mathematical mechanism for distinguishing evidence-relative consequences from consequences introduced by its own modelling decisions.
+
+### Important correction
+
+Minimal support is not necessarily causal attribution.
+
+A minimal support establishes sufficient logical conditions. It does not establish which historical event caused a proposition to become true.
+
+Also, the minimal-inconsistent-core correspondence requires a feasible base and careful treatment of the distinguished occurrence of \(\neg\varphi\).
+
+**AB-L104:** Do not confuse logical support with causal provenance.
+
+---
+
+# 4. Budget-relative necessity and its disappearance
+
+## FL112 — Admission thresholds
+
+This is another result worth retaining.
+
+For a proposition \(\varphi\), Gemini distinguishes four states:
+
+| Admitted models satisfying \(\varphi\) | Admitted models satisfying \(\neg\varphi\) | Verdict |
+|---|---|---|
+| None | None | Infeasible |
+| Present | None | Forced true |
+| None | Present | Forced false |
+| Present | Present | Ambiguous |
+
+This is preferable to ordinary binary entailment because it refuses to interpret an empty model family as successful knowledge acquisition.
+
+The scalar-budget construction is sound when the relevant minima are attained. Gemini also correctly identifies the unattained-infimum problem. 
+
+However, its proposed generalization to minimal Pareto antichains is not universally valid.
+
+Consider:
+
+\[
+C=\{(1+1/n,1+1/n):n\ge1\}.
+\]
+
+Every element is strictly dominated by another element.
+
+Therefore:
+
+\[
+\operatorname{Min}(C)=\varnothing,
+\]
+
+although many budgets admit feasible models.
+
+The minimal antichain does not reconstruct the admission region.
+
+## FL130 — Exact budget admission regions
+
+**PROVED.**
+
+Let \(P\) be a partially ordered resource space and:
+
+\[
+c:\mathcal H\to P.
+\]
+
+Define:
+
+\[
+U_\varphi
+=
+\uparrow\{c(h):h\models\varphi\},
+\]
+
+\[
+U_{\neg\varphi}
+=
+\uparrow\{c(h):h\not\models\varphi\}.
+\]
+
+The complete budget-relative classification is:
+
+\[
+\begin{aligned}
+\mathsf{Infeasible}
+&=P\setminus(U_\varphi\cup U_{\neg\varphi}),\\
+\mathsf{ForcedTrue}
+&=U_\varphi\setminus U_{\neg\varphi},\\
+\mathsf{ForcedFalse}
+&=U_{\neg\varphi}\setminus U_\varphi,\\
+\mathsf{Ambiguous}
+&=U_\varphi\cap U_{\neg\varphi}.
+\end{aligned}
+\]
+
+This requires neither scalar costs nor attained minima.
+
+Finite Pareto antichains are a special representation of these regions when the relevant upward sets admit finite minimal generating families.
+
+This is the stronger theorem Gemini should formalize.
+
+### Consequence for Anomalon
+
+Increasing a budget can make previously necessary propositions become ambiguous.
+
+The system has acquired additional computational or representational capability, but lost some of its earlier apparent certainty.
+
+That is not necessarily a failure of learning.
+
+It may be the removal of an unjustified distinction.
+
+---
+
+# 5. Representation mathematics: FL113–FL117
+
+## 5.1 The generalized crown theorem
+
+Gemini's crown construction is valuable because it establishes an exact separation between different mathematical languages.
+
+For:
+
+\[
+M_n(i,j)=\mathbf 1_{i\ne j},
+\]
+
+we have, for \(n\ge3\):
+
+| Representation language | Required carrier size |
+|---|---:|
+| Arbitrary binary relation | \(n\) |
+| Preorder | \(2n\) |
+| Partial order | \(2n\) |
+| Formal concept lattice | \(2^n\) |
+
+The first three are minimum representation sizes under the specified realization interfaces. The last is the size of a particular canonical construction, not a minimum over all representations. 
+
+This distinction matters.
+
+A canonical mathematical representation can be exponentially larger than a representation sufficient for the original demand.
+
+Canonical does not mean minimal.
+
+### FL131 — Representation overhead
+
+**DEFINED.**
+
+For a demand \(D\), representation language \(L\), and cost measure \(c\), define:
+
+\[
+m_L(D)=
+\inf_{h\in\operatorname{Real}_L(D)}c(h).
+\]
+
+Given a canonical construction \(K_L(D)\), define its overhead, when meaningful, by:
+
+\[
+\Omega_L(D)
+=
+c(K_L(D))-m_L(D).
+\]
+
+A multiplicative version can be defined when \(m_L(D)>0\).
+
+The crown example establishes an exponential cardinality separation between the formal concept lattice construction and a sufficient poset representation.
+
+This should become a benchmark for Aleph IR.
+
+**Do not retain a canonical construction simply because it is canonical. Retain it when its additional structure serves a protected demand.**
+
+## 5.2 GAP-L068 can be closed immediately
+
+Gemini leaves open the minimum-poset characterization under a shared representation map \(c=d\).
+
+Under the stated unrestricted interface, this is elementary.
+
+### FL132 — Shared-map poset realization
+
+**PROVED.**
+
+Let \(M:I\times I\to\{0,1\}\).
+
+There exists a poset \(P\) and map \(c:I\to P\) such that:
+
+\[
+M(i,j)=1
+\iff
+c(i)\le c(j)
+\]
+
+if and only if the relation defined by \(M\) is reflexive and transitive.
+
+When such a representation exists, define:
+
+\[
+i\sim j
+\iff
+M(i,j)=1\land M(j,i)=1.
+\]
+
+Then the minimum carrier size is:
+
+\[
+m_{\mathrm{poset}}(M)=|I/{\sim}|.
+\]
+
+**Proof.**
+
+Every pullback of a partial order is reflexive and transitive.
+
+Conversely, quotient the supplied preorder by mutual comparability. This gives a partial order.
+
+In every exact realization:
+
+\[
+c(i)=c(j)
+\iff
+i\sim j.
+\]
+
+Thus every realization has at least one distinct element per equivalence class, and the quotient attains the bound.
+
+\(\square\)
+
+Gemini's GAP-L068 should be closed for this interface. Additional injectivity, cost or operational constraints would define different problems.
+
+## 5.3 FL117 — Conservativity needs a proper definition
+
+Adding a new primitive operation does not necessarily change the old model class.
+
+For example, extending a theory of sets with an unconstrained unary function allows every nonempty original model to be expanded using the identity function.
+
+The expanded structures contain additional data, but the original theory need not acquire any new consequences.
+
+We must distinguish:
+
+| Extension | Relevant question |
+|---|---|
+| Definitional | Is the new structure uniquely determined? |
+| Model-conservative | Can every original model be expanded? |
+| Deductively conservative | Are new old-language theorems introduced? |
+| Computational | Are new executable operations available? |
+| Budgeted | Are previously expensive demands now affordable? |
+| Observational | Can previously indistinguishable cases now be distinguished? |
+
+These are not interchangeable.
+
+---
+
+# 6. Aleph IR: compression is a joint optimization problem
+
+FL119–FL121 are directly relevant to what we are building.
+
+Gemini correctly separates a logically sufficient knowledge base from an executable, budget-sufficient knowledge base. It also identifies shortcut retention as a potentially combinatorial optimization problem. 
+
+Consider the base operation:
+
+\[
+s(x)=x+1.
+\]
+
+From \(0\), every natural number is reachable.
+
+Now introduce:
+
+\[
+d(x)=2x.
+\]
+
+On the natural numbers, doubling introduces no new unbounded reachability from \(0\).
+
+But it changes the cost of reaching particular targets.
+
+This establishes that two computational presentations can have identical unbounded capabilities while having different bounded capabilities.
+
+## FL133 — Exact costed computational equivalence
+
+**PROVED.**
+
+Let \(G\) be an admitted generator family, and let:
+
+\[
+c_G(d)=\inf\{\operatorname{cost}(t):t
+\text{ is a valid }G\text{-construction satisfying }d\}.
+\]
+
+Use \(+\infty\) when no valid construction exists.
+
+Define budgeted capability using existence of a construction:
+
+\[
+\mathcal C_B(G)
+=
+\{d:\exists t,\;
+t\models d,\;
+\operatorname{cost}(t)\le B\}.
+\]
+
+Then:
+
+\[
+\mathcal C_B(G_1)=\mathcal C_B(G_2)
+\quad\text{for every }B
+\]
+
+if and only if the two systems have identical cost-admission regions for every demand.
+
+For natural-number costs, this reduces to:
+
+\[
+c_{G_1}(d)=c_{G_2}(d)
+\quad\forall d.
+\]
+
+For arbitrary real costs, equality of infima alone is insufficient because one system may attain its infimum while the other does not.
+
+### Implication
+
+Aleph IR should not have a single redundancy verdict.
+
+| Redundancy level | Removal preserves |
+|---|---|
+| R0 | Source content |
+| R1 | Definitional meaning |
+| R2 | Logical consequences |
+| R3 | Protected theorem reconstruction |
+| R4 | Executable capability |
+| R5 | Budgeted executable capability |
+| R6 | Verification capability |
+| R7 | Required provenance |
+
+These are proposed comparison dimensions, not a proved strict hierarchy.
+
+A theorem may be redundant at R2 and indispensable at R5.
+
+## 6.1 Shortcut interference
+
+Gemini's reduction to budgeted maximum coverage is valid under its non-interaction assumption.
+
+But the example in FL121 does not adequately isolate genuine interaction from ordinary competition for storage.
+
+We need a stronger counterexample.
+
+### FL134 — Complementary computational shortcuts
+
+**PROVED.**
+
+Let the initial state be \(0\), the target be \(3\), and the admitted base operation be:
+
+\[
+s(x)=x+1.
+\]
+
+Set the execution budget to two operations.
+
+Introduce optional shortcuts:
+
+\[
+a:0\mapsto2,
+\]
+
+\[
+b:2\mapsto3.
+\]
+
+This particular example is insufficient because \(a\) alone followed by \(s\) already reaches the target.
+
+Instead, use the following directed transition system:
+
+\[
+0\xrightarrow{a}1\xrightarrow{b}2,
+\]
+
+with no base edges and target \(2\).
+
+Then:
+
+\[
+\mathcal C(\{a\})=\varnothing,
+\]
+
+\[
+\mathcal C(\{b\})=\varnothing,
+\]
+
+but:
+
+\[
+\mathcal C(\{a,b\})=\{2\}.
+\]
+
+Thus:
+
+\[
+\mathcal C(\{a,b\})
+\supsetneq
+\mathcal C(\{a\})\cup\mathcal C(\{b\}).
+\]
+
+The value of retained operations can be compositional rather than additive.
+
+Consequently, general shortcut retention is not reducible to ordinary maximum coverage by assigning each shortcut an independent demand-coverage set.
+
+This is important for the structural solution-shape tower: **the value of an operad may become apparent only after another operad is acquired.**
+
+---
+
+# 7. Additional mathematical defects
+
+## 7.1 FL122 — Active acquisition
+
+The Bellman recurrence minimizes over informative tests, but it only explicitly handles exhaustion when \(T=\varnothing\).
+
+A nonempty test family may contain no informative test.
+
+The correct unresolved terminal condition is:
+
+\[
+\{t\in T:t\text{ is informative on }W'\}
+=
+\varnothing.
+\]
+
+Alternatively, define the minimum of the empty candidate family to be \(+\infty\).
+
+More importantly, identifying a query and refuting the current model language are distinct objectives.
+
+A test strategy can identify \(q(w)\) without determining whether the admitted mathematical language can represent \(w\).
+
+### FL135 — Joint discovery demand
+
+**PROVED.**
+
+If the protected objective is both query identification and model-class adequacy, use the joint demand:
+
+\[
+\widehat q(w)
+=
+(q(w),F_H(w)).
+\]
+
+Identification of \(\widehat q\) implies identification of both components.
+
+Identification of either component alone does not imply identification of the other.
+
+This is a direct LGGR-style application to active mathematical discovery.
+
+## 7.2 FL123 — Higher-order reconstruction
+
+Gemini's maximal skeleton completion is written as:
+
+\[
+K_{\max}
+=
+\{s\subseteq V:
+\text{all }(k+1)\text{-subsets of }s
+\text{ belong to }K_0\}.
+\]
+
+This incorrectly admits missing lower-dimensional faces by vacuous truth.
+
+For example, let \(k=2\) and let \(K_0\) contain two vertices but not their connecting edge.
+
+The two-element set has no three-element subsets.
+
+It is therefore admitted by Gemini's formula, incorrectly adding an edge absent from the supplied skeleton.
+
+### FL136 — Correct maximal skeleton completion
+
+**PROVED.**
+
+For a valid \(k\)-skeleton \(K_0\), define:
+
+\[
+K_{\max}
+=
+\left\{
+s\subseteq V:
+\forall t\subseteq s,\;
+|t|\le k+1\Rightarrow t\in K_0
+\right\}.
+\]
+
+Then:
+
+\[
+K_0\subseteq K\subseteq K_{\max}
+\]
+
+for every simplicial complex \(K\) having skeleton \(K_0\).
+
+The uniqueness criterion based on the absence of a complete \((k+2)\)-vertex boundary survives this correction.
+
+Gemini's underlying result is worth retaining, but the displayed construction must be repaired. 
+
+## 7.3 FL124 — Probabilistic adequacy
+
+Gemini states, for countable \(X\):
+
+\[
+\forall x,\Pr[u\in A(x)]=1
+\iff
+\Pr[u\in\bigcap_x A(x)]=1
+\iff
+\bigcap_x A(x)\ne\varnothing.
+\]
+
+The final equivalence is false for a fixed probability distribution.
+
+Take:
+
+\[
+U=\{0,1\},\quad A(x)=\{0\},\quad\mu=\delta_1.
+\]
+
+The intersection is nonempty, but its probability is zero.
+
+### FL137 — Correct probabilistic adequacy
+
+**PROVED.**
+
+For a fixed probability measure \(\mu\), a countable index family and measurable acceptable sets:
+
+\[
+\forall x,\mu(A(x))=1
+\iff
+\mu\left(\bigcap_x A(x)\right)=1.
+\]
+
+Either implies:
+
+\[
+\bigcap_x A(x)\ne\varnothing.
+\]
+
+The converse holds if we are permitted to choose an appropriate probability measure, such as a Dirac measure supported on a common acceptable element.
+
+Gemini's finite minimax LP is otherwise a valuable construction.
+
+For the acceptable sets:
+
+\[
+A_1=\{0,1\},\quad
+A_2=\{1,2\},\quad
+A_3=\{0,2\},
+\]
+
+the deterministic worst-case error is \(1\), whereas the optimal randomized worst-case error is:
+
+\[
+\varepsilon^*=\frac13.
+\]
+
+That gives an exact quantitative separation between deterministic and randomized relational adequacy. 
+
+---
+
+# 8. The six-generator basis is not yet established
+
+Gemini proposes:
+
+| Generator | Mathematical mechanism |
+|---|---|
+| G-I | Constrained fiber adequacy |
+| G-II | Constraint closure and conflict cores |
+| G-III | Costed generative closure |
+| G-IV | Symmetry and diagonal escape |
+| G-V | Commutative-monoid pushforward |
+| G-VI | Verification and scoped authority |
+
+This is a useful consolidation candidate. It is not yet a proved irreducible mathematical basis. 
+
+There are several unresolved issues.
+
+**G-I and G-II:** Constraint satisfaction can be expressed as nonemptiness of a filtered fiber. However, this does not automatically reconstruct closure algorithms, minimal conflict certificates or their computational properties.
+
+**G-II and G-III:** Both can be represented as closure constructions. Whether one can replace the other depends on the admitted generation language and resource contract.
+
+**G-IV:** Equivariance and diagonalization have been grouped together without an exact reduction demonstrating why they form one generator.
+
+**G-V:** Finite additive aggregation introduces algebraic structure not supplied by a bare fiber. Nevertheless, the independence of this generator remains relative to the allowed encoding language.
+
+**G-VI:** Verification and authority are distinct obligations. Grouping them under one generator may repeat the same artificial compression Gemini correctly rejected for aggregation and authority.
+
+### FL138 — Generator irreducibility is relative
+
+**DEFINED.**
+
+A generator family \(G\) is irredundant relative to:
+
+\[
+(D,\mathcal R,B)
+\]
+
+when, for every \(g\in G\), there exists a protected demand \(d\in D\) reconstructible from \(G\) but not reconstructible from:
+
+\[
+G\setminus\{g\}
+\]
+
+using admitted reconstruction operations \(\mathcal R\) within budget \(B\).
+
+Without specifying the reconstruction language, protected demands and resource restrictions, claims of irreducibility are underspecified.
+
+**AB-L105:** Do not promote a useful classification into a minimal mathematical generating basis.
+
+---
+
+# 9. Reversible dilation and aggregation
+
+FL127 contains a good structural observation and two incorrect conclusions.
+
+Both constructions operate over the fibers of a map:
+
+\[
+q:X\to Y.
+\]
+
+Reversible dilation retains enough information to distinguish elements inside each fiber.
+
+Pushforward aggregates values across each fiber:
+
+\[
+(q_*w)(y)=\sum_{q(x)=y}w(x).
+\]
+
+Gemini correctly recognizes their shared fiber structure. 
+
+However:
+
+1. \(\log_2|\operatorname{im}(q_*w)|\) is not a general computational or storage cost for pushforward.
+2. Zero-sum-free aggregation is not invertibility.
+
+For the second defect, take two weights in \(\mathbb N\):
+
+\[
+(1,2),\qquad(2,1).
+\]
+
+Both aggregate to \(3\).
+
+The monoid is zero-sum-free, but the original weights cannot be recovered.
+
+### FL139 — Three distinct fiber obligations
+
+**PROVED by separation.**
+
+For a finite map \(q:X\to Y\), distinguish:
+
+| Obligation | Exact question |
+|---|---|
+| Individual reconstruction | Which element of the fiber produced the record? |
+| Support detection | Was any nonzero contribution present? |
+| Weight reconstruction | Which complete weight assignment produced the aggregate? |
+
+These obligations are mathematically distinct.
+
+The minimum auxiliary alphabet for individual reconstruction is governed by maximum fiber cardinality.
+
+Support detection can be governed by zero-sum-free aggregation.
+
+Weight reconstruction requires injectivity of the aggregation map on the admitted weight family.
+
+This is a stronger unification than FL127 because it preserves the distinct demands instead of conflating their costs.
+
+---
+
+# 10. Structural solution shapes: the next major mathematical target
+
+Gemini proposes:
+
+\[
+\Sigma=
+(D_{\mathrm{param}},
+\mathcal I,
+\mathrm{App},
+\mathrm{Build},
+\mathrm{Rel},
+\mathcal C_B,
+V_{\mathrm{cert}},
+\mathrm{Obs},
+\mathrm{Recon}).
+\]
+
+This is a useful candidate interface. Its assertion that particular components are logically or computationally necessary is not established. 
+
+For example, a universally applicable construction need not store a separate applicability predicate. A construction verified once through a universal theorem may not require a separate per-instance certificate generator.
+
+We should not define a solution shape by requiring every possible component.
+
+We should define it by the **capability it preserves and transfers**.
+
+## FL140 — Demand-relative solution-shape equivalence
+
+**DEFINED.**
+
+Let \(S\) be a retained mathematical construction with an explicitly admitted execution interface.
+
+Define its capability profile:
+
+\[
+\Gamma_S(d,B)
+=
+\mathbf 1[
+S\text{ supplies a valid construction for }d
+\text{ within }B
+].
+\]
+
+Two shapes are capability-equivalent relative to a protected demand family \(D\) when:
+
+\[
+S_1\equiv_D S_2
+\iff
+\forall d\in D,\forall B,\;
+\Gamma_{S_1}(d,B)=\Gamma_{S_2}(d,B).
+\]
+
+Additional observation, verification and provenance demands can refine this equivalence.
+
+This moves us toward the mathematical object we actually seek:
+
+**A solution shape is not necessarily a particular stored representation. It may be an equivalence class of presentations preserving transferable computational capability.**
+
+Whether this equivalence admits effective recognition, canonical representatives or tractable composition remains open.
+
+---
+
+# 11. Lean audit
+
+**Status: NOT READY FOR MERGE.**
+
+Gemini explicitly acknowledges that no Lean compiler was executed. It also includes a false theorem and then flags it for deletion in its own final audit. Pasted text(20261229-013716).txt
+
+| Declaration | Problem |
+|---|---|
+| `one_color_increase_of_identify` | False without nonadjacency hypotheses. Delete. |
+| `one_color_increase_clean` | Mathematically plausible; compilation and proof-term correctness unverified. |
+| `forced_true_iff_below_countermodel` | States only a sufficient implication, not an iff. |
+| `min_cost_monotone` | Preserves a lower bound; does not construct or compare attained minima. |
+| `preorder_to_poset_quot` | Mathematical statement sound; quotient API and proof need compilation. |
+| `thirdFin` | Replace complicated case analysis with a standard finite-cardinality argument where available. |
+| `crownN_no_cod_eq_dom` | Establishes cross-role disjointness only; not the complete cardinality theorem. |
+| `cliqueComplex_maximal` | Proves one inclusion, not the full maximal-completion and uniqueness theorem. |
+| `law_reconstructs_query_iff` | Merely rearranges conjunctions; does not construct a decoder. |
+| `relational_decoder_iff` | Only the forward implication is stated. |
+| `minimal_support_iff_inconsistent` | Proves entailment equivalence, not minimal-support characterization. |
+
+The most serious recurring defect is **theorem-name inflation**: declaration names and surrounding prose claim more than the Lean statement actually establishes.
+
+Zero `sorry` does not establish mathematical coverage.
+
+---
+
+# 12. Foundations III — Prompt 6
+
+The next investigation should move beyond accumulating isolated representation theorems.
+
+It should establish the joint mathematics of **representation, executable knowledge, structural learning and certificate acquisition**.
+
+# FOUNDATIONS III
+
+## INVESTIGATION 006
+
+### Structural Learning, Executable Knowledge, Representation Frontiers and the Mathematics of Solution Shapes
+
+## 0. Governing objective
+
+We are investigating the foundations of learning and computation.
+
+Our central question remains:
+
+What is the least structure necessary for an encounter to change what becomes possible in subsequent encounters, and under what conditions does that change constitute transferable knowledge?
+
+We have developed substantial mathematics concerning:
+
+- Witnessed difference.
+- Observation adequacy.
+- Structural necessity.
+- Constraint closure.
+- Representation minimization.
+- Budget-relative capability.
+- Computational obstruction.
+- Mathematical compression.
+- Executable reconstruction.
+- Active evidence acquisition.
+- Verification.
+- Operads and antibodies.
+- Structural solution shapes.
+
+We must now determine how these constructions participate in a single mathematical account of learning.
+
+Do not merely produce another collection of independent mathematical observations.
+
+Seek exact relationships, reconstruction theorems, separation theorems and necessary additional structures.
+
+The two governing operations remain:
+
+1. Remove obstruction.
+2. Where obstruction cannot be removed within admitted structure, build additional structure.
+
+## 1. Register continuity
+
+The latest review establishes or proposes FL129–FL140.
+
+Continue numbering at:
+
+- FL141+
+- AB-L106+
+- CM-L068+
+- OP-L041+
+- GAP-L079+
+
+Do not silently overwrite previous results.
+
+Repair them explicitly.
+
+## 2. Mandatory repairs to Investigation 005
+
+Before advancing, resolve the following defects.
+
+### FL111
+
+Distinguish logical minimal support from causal provenance.
+
+Require a feasible evidence base.
+
+Establish the precise correspondence between minimal supports and minimal inconsistent cores containing a distinguished negated query.
+
+Handle overdetermination and nonunique supports.
+
+### FL112
+
+Replace unrestricted claims about minimal Pareto antichains with exact upward admission regions.
+
+Use FL130.
+
+Establish the conditions under which finite antichains reconstruct the entire admission region.
+
+Handle unattained infima and empty feasible families.
+
+### FL113–FL115
+
+Retain the generalized crown results.
+
+Distinguish minimum realization size from canonical construction size.
+
+Close GAP-L068 using FL132 under the unrestricted shared-map interface.
+
+Investigate genuinely new constraints only after this case has been settled.
+
+### FL116–FL117
+
+Separate conflicting optimization objectives from nonexistence of a least sufficient language.
+
+Separate definitional, model, deductive, executable, budgeted and observational conservativity.
+
+Do not assume adding a primitive operation changes the original model class.
+
+### FL118
+
+Require nonempty compatible model families when interpreting constancy as successful reconstruction.
+
+Separate existence of a decoder from effective construction of a decoder.
+
+### FL119–FL121
+
+Retain logical versus executable compression.
+
+Use FL133 and FL134.
+
+Distinguish independent shortcut coverage from complementary and interfering operations.
+
+### FL122
+
+Handle nonempty test families containing no informative tests.
+
+Distinguish query identification from model-language refutation.
+
+Use the joint demand of FL135 where both are protected.
+
+### FL123
+
+Repair the maximal skeleton completion using FL136.
+
+### FL124
+
+Repair the probability-one equivalence using FL137.
+
+Distinguish fixed distributions from existence of a suitable distribution.
+
+### FL126
+
+The six proposed generators are candidates.
+
+Their irreducibility has not been proved.
+
+Use FL138.
+
+### FL127
+
+Withdraw the unsupported pushforward cost formula.
+
+Withdraw identification of zero-sum-free aggregation with invertibility.
+
+Use the three separate fiber obligations in FL139.
+
+### FL128
+
+Treat the proposed solution-shape tuple as an interface candidate, not a necessary universal definition.
+
+Investigate FL140.
+
+## 3. The central new problem
+
+Suppose a system has retained mathematical knowledge K.
+
+It encounters a demand d.
+
+The encounter may produce:
+
+A. An answer.
+
+B. A proof.
+
+C. An executable construction.
+
+D. A reusable reduction.
+
+E. A new distinction.
+
+F. A new operation.
+
+G. A new representation.
+
+H. A new verification mechanism.
+
+I. A new obstruction certificate.
+
+J. A new mechanism for acquiring subsequent knowledge.
+
+These outcomes are not necessarily mutually exclusive.
+
+They need not form a hierarchy.
+
+Determine the least mathematical structure required to distinguish them.
+
+Investigate which outcomes change the capability of K on subsequent demands.
+
+Distinguish learning from merely recording another mathematical object.
+
+## 4. Representation, computation and verification as coupled variables
+
+Previous investigations often optimize one of the following independently:
+
+- Representation language.
+- Generator family.
+- Shortcut family.
+- Certificate language.
+- Observation family.
+- Reconstruction mechanism.
+
+This is insufficient.
+
+A representation can be compact but expensive to evaluate.
+
+A generator family can be small but expensive to verify.
+
+A certificate language can be expressive but computationally inaccessible.
+
+A shortcut can be valuable only in combination with another shortcut.
+
+A representation can require observations unavailable to the system.
+
+Investigate the joint mathematical problem.
+
+Let a candidate knowledge presentation be:
+
+K = (L, G, C, O, R)
+
+where:
+
+L is an admitted representation language.
+
+G is an admitted generative family.
+
+C is an admitted certificate language.
+
+O is an admitted observation family.
+
+R is an admitted reconstruction family.
+
+This is a candidate interface, not a foundational primitive.
+
+Determine which components can be derived from others.
+
+Determine which components require independent supplied structure.
+
+Construct a joint capability relation.
+
+## 5. The joint capability frontier
+
+For protected demands D, define a resource vector that may include:
+
+- Representation storage.
+- Generator storage.
+- Recognition cost.
+- Information-acquisition cost.
+- Execution cost.
+- Certificate-generation cost.
+- Verification cost.
+- Reconstruction cost.
+- Revision cost.
+
+Do not assume these resources can be reduced to one scalar.
+
+Investigate the family of feasible knowledge presentations satisfying D.
+
+Characterize its Pareto frontier.
+
+Determine conditions for:
+
+- Existence.
+- Attainment.
+- Finite representation.
+- Effective enumeration.
+- Exact optimization.
+- Approximate optimization.
+- Compositional reconstruction.
+
+Provide counterexamples separating these properties.
+
+Seek the strongest finite theorem before considering infinite cases.
+
+## 6. Structural necessity versus acquired knowledge
+
+Use FL129 and FL130.
+
+Suppose a proposition becomes necessary after restricting the representation family.
+
+Investigate whether this is:
+
+- Evidence-induced necessity.
+- Language-induced necessity.
+- Budget-induced necessity.
+- Protection-induced necessity.
+- Prior-knowledge-induced necessity.
+
+These sources may overlap.
+
+Develop an exact support calculus that retains source types.
+
+Investigate whether an encounter can remove a previously necessary proposition without introducing contradictory empirical evidence.
+
+Determine when this constitutes learning rather than loss of knowledge.
+
+Construct finite examples.
+
+## 7. Learning by expanding a representation language
+
+Suppose L cannot express a demand adequately.
+
+An extension L' can introduce:
+
+- A new type.
+- A new relation.
+- A new operation.
+- A new observation.
+- A new composition rule.
+- A new certificate.
+- A new abstraction.
+
+Investigate how to distinguish:
+
+1. Definitional extension.
+2. Conservative structural extension.
+3. Increased expressive power.
+4. Increased executable capability.
+5. Increased budgeted capability.
+6. Changed mathematical semantics.
+7. Changed demand.
+
+Construct exact separating examples.
+
+Do not identify language extension with learning automatically.
+
+A new symbol that merely renames an existing construction may provide no new capability.
+
+A derived operation may nevertheless improve computational capability.
+
+## 8. Learning by retaining executable shortcuts
+
+Investigate the general shortcut retention problem.
+
+Let G be an existing generator family.
+
+Let S be a finite family of candidate retained constructions.
+
+For a selected subset A of S, define its capability:
+
+C(A) = protected demands reachable using G ∪ A within the admitted budget.
+
+Investigate:
+
+- Monotonicity.
+- Submodularity.
+- Supermodularity.
+- Complementarity.
+- Interference.
+- Storage restrictions.
+- Execution restrictions.
+- Shared intermediate constructions.
+
+Prove sufficient conditions under which C reduces to ordinary maximum coverage.
+
+Construct exact counterexamples showing when that reduction fails.
+
+Investigate whether the general problem can be represented by directed hypergraphs, AND-OR structures, weighted derivation systems or another smaller mathematical construction.
+
+Do not merely rename the problem.
+
+Supply exact reductions.
+
+## 9. Learning by acquiring a certificate language
+
+FL125 establishes that mathematical truth and certifiable truth differ relative to an admitted certificate language.
+
+Investigate the acquisition of new certificate mechanisms.
+
+Suppose a true proposition cannot be certified within C.
+
+An extension C' may permit its certification.
+
+Determine when this extension is:
+
+- Sound.
+- Conservative.
+- Effectively checkable.
+- Effectively generative.
+- Computationally beneficial.
+- Transferable to a demand family.
+
+Investigate minimal certificate extensions.
+
+Distinguish:
+
+A certificate that exists.
+
+A certificate that can be discovered.
+
+A certificate that can be checked.
+
+A certificate that can be generated within budget.
+
+A certificate that establishes optimality.
+
+Investigate whether certificate acquisition can itself be represented as a generative closure problem.
+
+## 10. The mathematics of a structural solution shape
+
+We seek a mathematical object capable of representing reusable solution structure across different domains.
+
+Do not assume the nine-component tuple from FL128 is minimal.
+
+Begin with capability preservation.
+
+Use FL140.
+
+Investigate whether a structural solution shape can be defined as an equivalence class of computational presentations relative to:
+
+- Protected demands.
+- Admitted transformations.
+- Resource contracts.
+- Verification obligations.
+- Observation requirements.
+
+Distinguish a shape from a particular program implementing it.
+
+Distinguish a shape from a stored answer.
+
+Distinguish a shape from a mathematical theorem.
+
+Determine whether one shape can have multiple operationally inequivalent implementations.
+
+Determine whether two logically equivalent shapes can differ computationally.
+
+Determine when a shape has a canonical representative.
+
+Determine when canonical recognition is undecidable.
+
+## 11. Shape morphisms and transfer
+
+Investigate exact mathematical transformations between solution shapes.
+
+A candidate transformation may contain:
+
+- Input translation.
+- Applicability translation.
+- Output reconstruction.
+- Correctness preservation.
+- Obstruction transport.
+- Certificate transport.
+- Resource accounting.
+
+Determine the weakest sufficient conditions for successful transfer.
+
+Separate:
+
+- Particular-instance transfer.
+- Universal transfer.
+- Approximate transfer.
+- Budget-preserving transfer.
+- Certificate-preserving transfer.
+- Failure-preserving transfer.
+
+Prove composition results.
+
+Investigate identities.
+
+Investigate whether these constructions form a category under appropriate restrictions.
+
+Do not assume categorical language supplies missing mathematics.
+
+## 12. Compositional acquisition of capability
+
+A retained shape may solve no new demand independently.
+
+It may become valuable only when composed with another shape.
+
+Investigate exact finite examples of:
+
+- Independent capability.
+- Complementary capability.
+- Redundant capability.
+- Conflicting capability.
+- Budget-dependent complementarity.
+- Certificate-dependent complementarity.
+
+Determine whether capability acquisition admits a useful algebraic structure.
+
+Investigate the relationship to operads and typed composition.
+
+Do not assume every reusable construction is an operad in the mathematical sense.
+
+If operadic structure is claimed, supply the composition laws, typing and identities.
+
+## 13. Antibodies as structural exclusions
+
+A failed construction can reveal:
+
+- Inapplicability of a shape.
+- Insufficient resources.
+- Missing observations.
+- Failed composition.
+- Inadequate certificate language.
+- Invalid mathematical assumptions.
+
+Investigate how such failures can be retained as scoped mathematical exclusions.
+
+Distinguish:
+
+- Refutation of a particular execution.
+- Refutation of a construction family.
+- Refutation of a representation language.
+- Refutation of a proposed mathematical law.
+
+Determine when an antibody can safely prune a family of future constructions.
+
+Determine when it would incorrectly exclude a valid construction.
+
+Investigate transport of antibodies across shape morphisms.
+
+Do not treat absence of a discovered solution as a negative certificate.
+
+## 14. Aleph IR and the retention problem
+
+Aleph IR seeks to extract the meaningful mathematical content of large formal corpora.
+
+Its objective is not merely syntactic deduplication.
+
+Investigate exact retention criteria preserving:
+
+- Logical consequences.
+- Protected theorem reconstruction.
+- Executable constructions.
+- Budgeted capability.
+- Verification.
+- Required provenance.
+
+A general theorem may logically subsume many specialized theorems.
+
+It may not replace their executable usefulness.
+
+Investigate the mathematics of retaining:
+
+- A general theorem.
+- Specialized executable constructions.
+- A reconstruction mechanism.
+- A verified reduction.
+- A cached certificate.
+
+Seek a joint retention theorem.
+
+Construct examples where removing every logically redundant declaration destroys a protected computational capability.
+
+## 15. Recognition versus discovery
+
+The structural solution-shape tower should recognize previously solved demand families before expensive search begins.
+
+Distinguish:
+
+- Exact cached lookup.
+- Normalized lookup.
+- Parameterized applicability recognition.
+- Structural matching.
+- Verified reduction.
+- Compositional discovery.
+- New mathematical invention.
+
+Investigate the cost of each.
+
+Do not claim O(1) arbitrary semantic recognition.
+
+A bounded-key lookup may be constant-time relative to a stated machine model.
+
+The cost of constructing the key, validating applicability, executing the solution and verifying its result must remain explicit.
+
+Determine when no new external proposal generation is required.
+
+Investigate how previously retained knowledge changes the demand from discovery to recognition.
+
+## 16. Learning to learn
+
+Suppose a system acquires a new acquisition mechanism.
+
+For example:
+
+- A better observation-selection procedure.
+- A better reconstruction procedure.
+- A better search rule.
+- A better verification method.
+- A better compression mechanism.
+- A better shape-recognition mechanism.
+
+Determine when this constitutes learning to learn.
+
+Distinguish acquisition of a new answer from acquisition of a mechanism that changes the cost or possibility of subsequent acquisitions.
+
+Investigate a higher-order capability relation.
+
+Avoid assuming an infinite tower is necessary.
+
+Determine when a higher-order acquisition mechanism can be represented at the same mathematical level as an ordinary computational construction.
+
+Seek exact collapse and separation theorems.
+
+## 17. The six-generator question
+
+Return to the proposed six-generator family.
+
+Investigate exact reconstruction relationships among:
+
+G-I. Constrained fiber adequacy.
+
+G-II. Constraint closure and conflict cores.
+
+G-III. Costed generative closure.
+
+G-IV. Symmetry and diagonal escape.
+
+G-V. Commutative-monoid pushforward.
+
+G-VI. Verification and scoped authority.
+
+Separate symmetry from diagonalization unless a reduction is established.
+
+Separate verification from authority unless a reduction is established.
+
+For every proposed merge, supply:
+
+1. An explicit representation map.
+2. Reconstruction of the protected mathematical operation.
+3. Preservation of relevant demands.
+4. Preservation or explicit change of computational resources.
+5. A counterexample establishing the limits of the reduction.
+
+Do not claim irreducibility without fixing the reconstruction language.
+
+Do not claim a universal minimum mathematical basis.
+
+## 18. The Anomalon question
+
+We are developing a mathematical account of learning that should not depend on one particular implementation or biological substrate.
+
+Return to the central question.
+
+What distinguishes a system that has changed from a system that has learned?
+
+Investigate the following candidate:
+
+An encounter constitutes capability learning relative to a demand family when it produces a retained change that expands transferable valid capability or reduces the resources necessary to exercise that capability.
+
+Attack this definition.
+
+Does it exclude forgetting?
+
+Does it exclude improved uncertainty calibration?
+
+Does it exclude learning that a demand is impossible?
+
+Does it exclude learning that a previously accepted claim was unsupported?
+
+Does it require a persistent learner?
+
+Does it confuse learning with externally supplied improvement?
+
+Does it confuse learning with optimization?
+
+Does it require a future demand to occur?
+
+Can learning be collective?
+
+Can learning reduce capability in one direction while increasing it in another?
+
+Construct exact countermodels.
+
+Seek a weaker and more defensible mathematical account.
+
+Do not equate learning with consciousness.
+
+Do not reduce the social or ethical dimensions of knowledge to computational capability.
+
+## 19. Required finite experiments
+
+Construct and independently check finite examples establishing the following separations:
+
+1. Logical equivalence without budgeted equivalence.
+2. Canonical representation without minimum representation.
+3. Minimum storage without minimum execution cost.
+4. Independent shortcut value versus complementary shortcut value.
+5. Mathematical truth without an admitted certificate.
+6. Certificate existence without effective certificate generation.
+7. Evidence-relative necessity versus budget-relative necessity.
+8. Query identification without model-language identification.
+9. Shape equivalence without identical implementation.
+10. Shape transfer without failure transport.
+11. Acquisition of an answer without acquisition of transferable capability.
+12. Acquisition of a new learning mechanism without immediate acquisition of new answers.
+
+Use exact finite data.
+
+Supply executable checkers where appropriate.
+
+Do not substitute numerical approximations for exact mathematical claims.
+
+## 20. Lean discipline
+
+Review the Lean emitted in Investigation 005.
+
+Delete the false duplicate coloring theorem.
+
+Correct theorem names that claim an iff while stating one implication.
+
+Correct declarations whose names claim minimum-support or reconstruction results while proving only weaker statements.
+
+Do not retain trivial restatements merely to increase theorem counts.
+
+Prioritize the following new formalization targets:
+
+- Typed minimal-support calculus.
+- Exact upward budget admission regions.
+- Shared-map minimum poset realization.
+- Correct maximal skeleton completion.
+- Cost-admission equivalence.
+- Complementary generative capability.
+- Joint query and model-class identification.
+- Scoped capability equivalence.
+- Sound shape transfer.
+- Certificate-language extension.
+
+Reuse existing Aleph, CODA and LGGR mathematics when available.
+
+Do not invent parallel definitions unnecessarily.
+
+No sorry.
+
+No admit.
+
+No custom axioms asserting desired results.
+
+No impossible theorem statements.
+
+No placeholders.
+
+No theorem-name inflation.
+
+If Lean cannot be executed, explicitly label every declaration UNCOMPILED.
+
+## 21. Adversarial review
+
+For every substantial result, perform:
+
+REVIEWER
+
+State the exact claim and its significance.
+
+ADVERSARY
+
+Attack its assumptions, typing, quantifiers, constructivity, resource model, verification conditions and claimed generality.
+
+RESPONSE
+
+Repair, prove, restrict or withdraw the claim.
+
+Prefer exact countermodels over rhetorical objections.
+
+Do not defend a result merely because it supports the programme.
+
+## 22. Required output
+
+A. Repairs to Investigation 005.
+
+B. Strongest retained mathematical results.
+
+C. Joint representation-computation-verification calculus.
+
+D. Exact capability-frontier theorems.
+
+E. Structural solution-shape mathematics.
+
+F. Mathematical transfer and composition results.
+
+G. Shortcut complementarity and retention.
+
+H. Certificate acquisition.
+
+I. Learning and learning-to-learn distinctions.
+
+J. Generator reconstruction and separation.
+
+K. Exact finite countermodels.
+
+L. New operads and antibodies.
+
+M. Updated foundational gap register.
+
+N. Lean formalization candidates.
+
+O. The single strongest next mathematical question.
+
+## 23. Final instruction
+
+Do not produce a software architecture.
+
+Do not produce another broad literature survey.
+
+Do not attempt to prove that all mathematics reduces to our current constructions.
+
+Do not assume our existing mathematical language is sufficient.
+
+We are trying to discover the structure that makes learning possible.
+
+We are trying to discover when retained mathematical knowledge changes what can subsequently be constructed, recognized, verified or understood.
+
+Remove obstruction.
+
+Where necessary, build structure.
+
+Determine which structure was genuinely required.
+
+Determine which structure we imposed ourselves.
+
+Then establish what has actually been learned.
+
+---
+
+# 13. Where this leaves Anomalon
+
+The programme is beginning to distinguish three mathematical problems that should not be collapsed into one.
+
+| Problem | Central question |
+|---|---|
+| **Aleph IR** | What mathematical structure must survive compression? |
+| **Structural solution shapes** | What retained structure can transfer computational capability to another demand? |
+| **Anomalon** | What constitutes learning when an encounter changes subsequent possibilities? |
+
+The first concerns retention. The second concerns transfer. The third concerns the acquisition and revision of capability itself.
+
+The next investigation should concentrate on their mathematical relationships.
+
+In particular, the strongest emerging question is:
+
+> **Can a system acquire a mathematical construction that changes its ability to acquire further mathematical constructions, and can this change be characterized without assuming a particular learner, representation language or computational substrate?**
+
+That is a more foundational target than optimizing the current six-generator family.
+
+**Verification boundary:** I reviewed Gemini's mathematical statements and supplied Lean at source level. I did not independently compile its Lean or replay its reported Python experiments. The new results FL129–FL139 are mathematical derivations or definitions given here; FL140 is a proposed definition, not an established universal characterization. The redundancy dimensions and joint-frontier formulation are research directions rather than proved minimal structures.
 
 ---
 
 
 ## Response
+
+# FOUNDATIONS III — INVESTIGATION 006
+
+## Structural Learning, Executable Knowledge, Representation Frontiers and the Mathematics of Solution Shapes
+
+**Status & Verification Boundary**
+- **Exact finite computations & countermodels:** All finite claims, LP dual certificates, matrix/concept-lattice checks, Bellman recurrences, skeleton completions, shortcut regimes, category laws, operad-failure witnesses, and experiments 1–12 reported below were independently executed in Python using exact arithmetic (`fractions.Fraction`, `int`, exhaustive finite enumeration — zero floating-point approximations for exact claims).
+- **Prior-source boundary:** Only *Review 5* (not the full verbatim source file of Investigation 005 or its verbatim Lean file) is available in this environment. Repairs reference the exact statements and declaration names recorded in *Review 5* without claiming to quote unseen text.
+- **Lean boundary:** No Lean 4 compiler (`lean` / `lake`) is installed in this environment. Every Lean 4 declaration in Section N is explicitly labeled **`UNCOMPILED`** and restricted to minimal, self-contained core Lean 4 declarations with zero `sorry`, zero `admit`, zero custom axioms, and no speculative Mathlib lemma names.
+- **Register continuity:** Continues from Review 5's `FL129–FL140` and `AB-L104–AB-L105` at **`FL141+`**, **`AB-L106+`**, **`CM-L068+`**, **`OP-L041+`**, and **`GAP-L079+`**. `GAP-L068` is explicitly closed under the unrestricted shared-map interface.
+
+---
+
+## A. Repairs to Investigation 005
+
+Every defect identified in Review 5 is resolved explicitly below (without silently overwriting FL111–FL128).
+
+| Prior ID | Review 5 Verdict | Explicit Repair / Status in Investigation 006 |
+|---|---|---|
+| **FL111** | RETAIN WITH REPAIR | Repaired by **FL141**: requires feasible base $E$; indexes restrictions $R = \{r_i\}_{i \in I}$ with source-type tags $\tau(i) \subseteq \{\mathsf{E},\mathsf{L},\mathsf{B},\mathsf{P},\mathsf{K}\}$ so extensionally identical predicates keep distinct provenance; proves exact MIC bijection when $E \cup R$ is feasible and splits genuine vs. vacuous contradiction cores when $E \cup R$ is infeasible; handles overdetermination (`CM-L080`, `AB-L106`, `AB-L107`); retains `AB-L104` (logical support $\ne$ causal provenance). |
+| **FL112** | RETAIN WITH REPAIR | Repaired by **FL142** using **FL130**: replaces minimal Pareto antichains with exact upward admission regions $U_\varphi, U_{\neg\varphi} \subseteq P$; proves finite antichain reconstruction holds for all upward sets iff $(P, \le)$ is a well-quasi-order (wqo), separating both wqo failure modes and empty feasible families (`AB-L108`). |
+| **FL113–FL115** | RETAIN | Retained with **FL143** sharpening FL131: proves that within *finite lattices*, the canonical FCA concept lattice $\mathfrak{B}(I,J,M)$ is exact-minimum ($m_{\mathrm{lat}}(M) = |\mathfrak{B}(I,J,M)|$), so the $2^n$ vs. $2n$ gap on $M_n$ ($n \ge 3$) is a *cross-language tax*, distinct from *within-language* canonical overhead (e.g., $I_4$: bipartite canonical size $8$ vs. shared poset size $4$). Closes **GAP-L068** via **FL132** and classifies constrained variants in **FL144**. |
+| **FL116–FL117** | RESTRICT / REPAIR | Repaired by **FL145**: separates Pareto objective conflict (even when a unique inclusion-least language exists) from nonexistence of an inclusion-least sufficient language; formalizes all 6 conservativity notions (definitional, model, deductive, observational, unbounded-executable, budgeted-executable) with exact implications and separations. |
+| **FL118** | RETAIN WITH REPAIR | Repaired in **FL145**: requires nonempty compatible fiber $\mathcal{H}_E(x) \ne \varnothing$ for adequacy; separates (1) set-theoretic decoder existence, (2) computable decoder existence, and (3) budgeted membership in an admitted reconstruction family $R$. |
+| **FL119–FL121** | RETAIN / REPAIR | Extended by **FL146** using **FL133** and **FL134**: separates independent single-shortcut coverage (exact BMC reduction), complementary multi-shortcut chains, non-monotone interference (dispatch overhead & greedy rewriting), shared intermediate storage, and tree-vs.-DAG derivation cost. |
+| **FL122** | REPAIR | Repaired explicitly: Bellman minimization is restricted to strictly informative tests $I(W') = \{t \in T : |\{t(w) : w \in W'\}| \ge 2\}$; $I(W') = \varnothing$ on non-constant $q|_{W'}$ returns $+\infty$ (terminating even with $0$-cost uninformative tests, verified in Python). Joint query and model-class adequacy uses **FL135** $\widehat{q}(w) = (q(w), F_H(w))$ (`CM-L075`). |
+| **FL123** | REPAIR | Replaced by **FL136**: $K_{\max} = \{s \subseteq V : \forall t \subseteq s,\; |t| \le k+1 \Rightarrow t \in K_0\}$. Old formula wrongly admitted missing edge $\{0,1\}$ at $k=2$; repaired formula excludes it and preserves the uniqueness iff (absence of empty $(k+2)$-vertex boundary). Verified in Python (`CM-L082`). |
+| **FL124** | REPAIR | Replaced by **FL137**: fixed $\mu$ gives $\forall x,\mu(A(x))=1 \iff \mu(\bigcap_x A(x))=1 \implies \bigcap_x A(x) \ne \varnothing$ (countable $X$); converse holds only under $\exists \mu$. Uncountable caveat recorded ($[0,1]\setminus\{x\}$). Finite minimax LP certified exact with primal = dual = $1/3$ vs. deterministic $1$ (`CM-L082`). |
+| **FL125** | RETAIN | Extended by **FL151**: 5-stage separation (truth, existence, checkability, generation, optimality) with unconditional query-complexity gap (`CM-L073`). |
+| **FL126** | DOWNGRADE | Downgraded via **FL138** to a candidate consolidation family. **FL154** splits `G-IV` into `G-IVa` (Symmetry) / `G-IVb` (Diagonalization) and `G-VI` into `G-VIa` (Verification) / `G-VIb` (Authority), giving explicit 5-part merge audits. |
+| **FL127** | REPAIR | Withdraws $\log_2|\mathrm{im}(q_* w)|$ as a general pushforward cost (`CM-L083`: $3^{10}=59{,}049$ distinct aggregate vectors vs. $|\mathrm{im}(q_*w)| \le 3$) and withdraws "zero-sum-free $\implies$ invertible" (`(1,2)` and `(2,1)` in $\mathbb{N}$ both sum to $3$). Replaced by **FL147** using **FL139**. |
+| **FL128** | DEVELOP | Treats the 9-tuple as an optional interface schema, not a universally minimal definition. Replaced as foundation by **FL149–FL150** building directly on **FL140**. |
+
+### Mandatory Lean Repairs (Specification Level — Prior Verbatim Lean Unavailable)
+
+| Flagged Declaration | Defect Noted in Review 5 | Required Disposition |
+|---|---|---|
+| `one_color_increase_of_identify` | False without nonadjacency hypotheses | **DELETE** outright. |
+| `one_color_increase_clean` | Plausible; uncompiled | Keep marked **`UNCOMPILED`** until checked by `lean`. |
+| `forced_true_iff_below_countermodel` | One-way implication, named `iff` | Rename to `forced_true_of_below_min_countermodel` or prove the converse explicitly under attained-minimum hypotheses. |
+| `min_cost_monotone` | Lower-bound preservation only | Rename to `cost_lower_bound_monotone` unless attained minima are constructed. |
+| `preorder_to_poset_quot` | API/proof uncompiled | Replaced by core-Lean-4 `shared_map_poset_realizable_iff` (Section N, `UNCOMPILED`). |
+| `thirdFin` | Over-complicated case analysis | Replace by standard cardinality/pigeonhole proof (`Finset.card` once Mathlib is available; 3-line proof of $m_{\mathrm{poset}}(M_n)=2n$ recorded in Section B). |
+| `crownN_no_cod_eq_dom` | Cross-role disjointness only | Do not claim full cardinality theorem; combine with injectivity of `c` and `d` to yield `2n ≤ |P|`. |
+| `cliqueComplex_maximal` | One inclusion only | Replaced by `maximal_skeleton_completion_iff` / full `K_max` characterization (Section N, `UNCOMPILED`). |
+| `law_reconstructs_query_iff` | Rearranges conjunctions; no decoder | Rename to reflect logical equivalence only, or supply explicit decoder construction. |
+| `relational_decoder_iff` | Forward direction only | Rename `..._of_...` or supply converse under nonempty fiber hypothesis. |
+| `minimal_support_iff_inconsistent` | Entailment equivalence only | Replaced by `minimal_support_iff_mic_of_feasible` (Section N, `UNCOMPILED`). |
+
+---
+
+## B. Strongest Retained & Repaired Mathematical Results
+
+### FL141 — Typed Minimal-Support Calculus, Overdetermination & MIC Bijection *(PROVED; repairs FL111, extends FL129)*
+
+Let $\mathcal{H}$ be a universe of models, $E$ a **feasible** evidence base ($\mathrm{Mod}(E) \ne \varnothing$), and $R = \{r_i\}_{i \in I}$ a **finite indexed family** of additional restrictions (indexing preserves distinct provenance even when $r_i$ and $r_j$ are extensionally identical). Let $\tau : I \to \mathcal{P}(\mathcal{T})$ assign source types from $\mathcal{T} = \{\mathsf{E}_{\mathrm{add}}, \mathsf{L}, \mathsf{B}, \mathsf{P}, \mathsf{K}\}$ (additional evidence, language, budget, protection, prior knowledge). For $S \subseteq I$, write $R_S = \{r_i : i \in S\}$ and $\mathsf{Supp}_E(\varphi) = \min_{\subseteq}\{S \subseteq I : E \cup R_S \models \varphi\}$. Let $\star \notin I$ be a fresh index labeled $\neg\varphi$, and let $\mathsf{MIC}_E(\{\neg\varphi\}) = \min_{\subseteq}\{M \subseteq I \cup \{\star\} : E \cup R_{M \cap I} \cup (\{\neg\varphi\}\text{ if }\star\in M)\text{ is unsatisfiable}\}$.
+
+1. **Exact support–unsatisfiability equivalence:** For every $S \subseteq I$, $E \cup R_S \models \varphi \iff E \cup R_S \cup \{\neg\varphi\}$ is unsatisfiable.
+2. **Feasible-total bijection:** If $E \cup R$ is **feasible**, then no $M \subseteq I$ makes $E \cup R_M$ unsatisfiable; hence every $M \in \mathsf{MIC}_E(\{\neg\varphi\})$ contains $\star$, and $S \mapsto S \cup \{\star\}$ is an **exact bijection** $\mathsf{Supp}_E(\varphi) \xrightarrow{\sim} \mathsf{MIC}_E(\{\neg\varphi\})$. (This holds in boundary cases too: $E \models \varphi$ yields $\{\varnothing\} \leftrightarrow \{\{\star\}\}$; $E \cup R \not\models \varphi$ yields $\varnothing \leftrightarrow \varnothing$.)
+3. **Infeasible-total decomposition:** If $E \cup R$ is **infeasible**, then $\mathsf{MIC}_E(\{\neg\varphi\})$ partitions disjointly into:
+   - *Genuine (non-vacuous) cores* $\{M : \star \in M\}$, giving minimal supports $S = M \setminus \{\star\}$ for which $E \cup R_S$ is feasible;
+   - *Vacuous (ex-falso) cores* $\{M : \star \notin M\}$, which are minimal inconsistent subsets of $R$ over $E$ and vacuously entail *every* proposition $\psi$.
+   And $\mathsf{Supp}_E(\varphi) = \{M \setminus \{\star\} : M \in \mathsf{MIC}_E(\{\neg\varphi\})\}$.
+4. **Indispensability vs. overdetermination:** For finite $I$, restriction $i \in I$ is *indispensable* ($i \in \bigcap \mathsf{Supp}_E(\varphi)$) iff $E \cup R_{I \setminus \{i\}} \not\models \varphi$; source type $t \in \mathcal{T}$ is *indispensable* iff $E \cup R_{\{i : t \notin \tau(i)\}} \not\models \varphi$. Under overdetermination (`CM-L080`), $E \not\models \varphi$ can hold even when **no** single restriction and **no** single source type is indispensable.
+
+**Proof.** (1) Immediate from classical semantics. (2) If $M \subseteq I$ were unsatisfiable over $E$, monotonicity would make $E \cup R$ unsatisfiable, contradiction. Thus every unsatisfiable $M \subseteq I \cup \{\star\}$ has $\star \in M$, and $S \mapsto S \cup \{\star\}$ is an order-isomorphism between $\{S \subseteq I : E \cup R_S \models \varphi\}$ and $\{M \subseteq I \cup \{\star\} : E \cup R_{M \cap I} \cup \{\neg\varphi\}^{\mathbf 1_{\star \in M}}\text{ unsat}\}$, restricting to minimal elements. (3) Split minimal unsatisfiable subsets by membership of $\star$; if $\star \notin M$, then $E \cup R_M$ is already unsat, so $M \not\supsetneq S$ for any smaller unsat $S$, and $S = M$ is minimal supporting; if $\star \in M$, then $M \setminus \{\star\}$ cannot be unsat over $E$ (by minimality of $M$), hence is feasible and minimal supporting. (4) Finite $I$ ensures every supporting $S$ contains a minimal support. $\square$
+
+> **Adversarial Review — FL141**
+> - *REVIEWER:* Gives exact typed provenance attribution and repairs the vacuous-entailment edge case.
+> - *ADVERSARY:* Does this capture *causal* provenance, or handle *non-classical / intuitionistic* logics, or *infinite* $R$? Also, what about two restrictions $r_1$ (type L) and $r_2$ (type B) where the modeler mislabeled $r_2$?
+> - *RESPONSE:* Restricted explicitly to classical semantics, finite $R$, and *logical* support only (`AB-L104`). For infinite $R$, (4) fails without compactness (infinite descending chains of supports). Mislabeling $\tau$ produces wrong attribution tags — provenance tagging is sound only relative to the supplied $\tau$. When $E \cup R$ is infeasible, core $M$ with $\star \notin M$ MUST be flagged as a contradiction core (`AB-L107`), never reported as evidence for $\varphi$.
+
+### Epistemic Calibration Rule (Section 6)
+Suppose an encounter relaxes a restriction $r \in R$ (without changing $E$ or encountering contradictory data), flipping $\varphi$ from `ForcedTrue` to `Ambiguous`:
+- If $E \models \varphi$ ($\varnothing \in \mathsf{Supp}_E(\varphi)$), losing $\varphi$ requires weakening $E$ or soundness failure → **loss of evidence-backed knowledge**.
+- If $E \not\models \varphi$ and $r$ is a *modeling/compression restriction* (not independently justified as holding of the target world), relaxing $r$ removes a **spurious artifact of restriction** → **epistemic calibration improvement**.
+- If $r$ is a *justified external law / true prior constraint*, relaxing $r$ loses valid prior-backed entailment. Thus syntactic support type alone cannot distinguish calibration from loss without $r$'s **epistemic justification status** (`GAP-L085`).
+
+---
+
+### FL142 — Exact Upward Budget Regions & Finite-Antichain Characterization *(PROVED; repairs FL112, extends FL130)*
+
+Let $(P, \le)$ be a poset, $c : \mathcal{H}_E \to P$ on feasible evidence models $\mathcal{H}_E$, and define $U_\varphi = \uparrow\{c(h) : h \in \mathcal{H}_E, h \models \varphi\}$, $U_{\neg\varphi} = \uparrow\{c(h) : h \in \mathcal{H}_E, h \not\models \varphi\}$. Using **FL130**'s 4-way partition:
+
+1. **Order topology of verdicts:** `Ambiguous` $= U_\varphi \cap U_{\neg\varphi}$ is **upward-closed**; `Infeasible` $= P \setminus (U_\varphi \cup U_{\neg\varphi})$ is **downward-closed**; `ForcedTrue` $= U_\varphi \setminus U_{\neg\varphi}$ and `ForcedFalse` $= U_{\neg\varphi} \setminus U_\varphi$ are **order-convex** ($p_1 \le p_2 \le p_3$ with $p_1, p_3 \in \mathsf{ForcedTrue} \implies p_2 \in \mathsf{ForcedTrue}$).
+2. **Resource-dependent truth flipping:** In a non-total poset $P$, both `ForcedTrue` and `ForcedFalse` can be simultaneously nonempty at incomparable budgets $p_1 \parallel p_2$, both collapsing to `Ambiguous` at their join $p_1 \vee p_2$ (`CM-L074`: `(1,2) → ForcedTrue`, `(2,1) → ForcedFalse`, `(2,2) → Ambiguous`).
+3. **Exact finite-antichain theorem (wqo characterization):** Every upward-closed subset $U \subseteq P$ is reconstructed by a finite Pareto antichain ($U = \uparrow \operatorname{Min}(U)$ with $\operatorname{Min}(U)$ finite) **if and only if** $(P, \le)$ is a **well-quasi-order (wqo)** (no infinite strictly descending chain and no infinite antichain). In particular, this holds unconditionally for $P = (\mathbb{N}^m, \le_{\mathrm{prod}})$ and $(\mathbb{N}_\infty^m, \le_{\mathrm{prod}})$ by Dickson's Lemma.
+4. **Empty feasible family:** $\mathcal{H}_E = \varnothing \implies U_\varphi = U_{\neg\varphi} = \varnothing = \uparrow \varnothing$ (distinguished from $U \ne \varnothing$ with $\operatorname{Min}(U) = \varnothing$!).
+
+**Proof.** (1) Intersection of upward sets is upward; complement of union of upward sets is downward; for $p_1 \le p_2 \le p_3$, $p_1 \in U_\varphi \implies p_2 \in U_\varphi$, and $p_2 \in U_{\neg\varphi} \implies p_3 \in U_{\neg\varphi}$, contradiction. (3) ($\Rightarrow$) If $P$ has an infinite antichain $A$, then $U = \uparrow A$ has $\operatorname{Min}(U) = A$ infinite; if $P$ has an infinite strictly descending chain $x_0 > x_1 > \dots$, then $U = \uparrow\{x_n\}$ has $\operatorname{Min}(U) = \varnothing$ yet $U \ne \varnothing$. ($\Leftarrow$) Every $x \in U$ dominates a minimal element of $U$ (else construct a strictly descending chain in $U$), and $\operatorname{Min}(U)$ is an antichain, hence finite. $\square$
+
+> **Adversarial Review — FL142**
+> - *REVIEWER:* Completely fixes FL112 and discovers order-convexity and incomparable truth flipping.
+> - *ADVERSARY:* Does $(\mathbb{R}_{\ge 0}^2, \le)$ satisfy this for *closed* sets? What about *attained* minima for a *single* $U$?
+> - *RESPONSE:* Even a closed upward set in $\mathbb{R}_{\ge 0}^2$, e.g. $U = \uparrow\{(t, 1-t) : t \in [0,1]\}$, has no infinite descending chain inside $U$ yet has an uncountable minimal antichain $\operatorname{Min}(U) = \{(t, 1-t)\}$; and the open-boundary $U = \{(x,y) : x+y > 2\}$ has $\operatorname{Min}(U) = \varnothing$ despite having the exact same closure as $\{(x,y) : x+y \ge 2\}$. Thus the *specific* $U$ must satisfy both attainment and finite minimality; wqo guarantees it uniformly for all $U$.
+
+---
+
+### FL143 — Exact FCA Minimum-Lattice Theorem vs. Language-Induced Representation Tax *(PROVED; strengthens FL113–FL115, FL131)*
+
+Let $M : I \times J \to \{0,1\}$ be a finite binary matrix. Consider bipartite order realizations $(L, \le, c, d)$ with $c : I \to L$, $d : J \to L$, and $M(i,j) = 1 \iff c(i) \le d(j)$.
+
+1. **Exact minimum within finite lattices:** For every **finite** lattice $L$ realizing $M$, $|\mathfrak{B}(I, J, M)| \le |L|$, and the canonical formal concept lattice $\mathfrak{B}(I, J, M)$ realizes $M$. Therefore:
+   $$m_{\mathrm{lat}}(M) = |\mathfrak{B}(I, J, M)|, \qquad \Omega_{\mathrm{lat}}(M) = 0.$$
+2. **Generalized crown separation ($n \ge 3$):** For $M_n(i,j) = \mathbf{1}_{i \ne j}$:
+   - Minimum arbitrary relation: $n$
+   - Minimum preorder / bipartite poset: $2n$ *(proof: $c$ injective since $c(i)=c(i') \implies c(i')\le d(i')$; $d$ injective symmetrically; $c(i) \ne d(j)$ directly if $i=j$ by reflexivity, and if $i \ne j$ pick $k \notin \{i,j\}$ so $c(k) \le d(j) = c(i) \le d(k)$ by transitivity, contradiction!)* — Note sharpness: at $n=2$, $m_{\mathrm{poset}}(M_2) = 2$ (2-element antichain with $c(0)=d(1), c(1)=d(0)$!).
+   - Minimum finite lattice ($n \ge 1$): **$2^n$** (every subset $S \subseteq [n]$ yields a distinct concept extent/intent because $x_S = \bigvee_{i \in S} c(i)$ satisfies $x_S \le d(j) \iff j \notin S$!).
+3. **Cross-language tax vs. within-language overhead:** For $M_n$ ($n \ge 3$), the $2^n - 2n$ blowup is a **language-induced tax** ($m_{\mathrm{lat}}(M_n) - m_{\mathrm{poset}}(M_n)$), NOT non-minimality inside lattices. By contrast, *within* bipartite posets, taking the canonical FCA concept lattice incurs $\Omega_{\mathrm{poset}}(M_n) = 2^n - 2n > 0$; and for $I_4$, the canonical bipartite poset has size $8$ vs. minimum poset size $4$ ($\Omega_{\mathrm{poset}}(I_4) = 4$).
+
+**Proof of (1).** Every finite lattice $L$ is bounded, so every subset $A \subseteq I$ has a join $x_A = \bigvee_{i \in A} c(i) \in L$ (with $x_\varnothing = \bot_L$). For every $j \in J$, $x_A \le d(j) \iff \forall i \in A,\; c(i) \le d(j) \iff \forall i \in A,\; M(i,j)=1 \iff j \in A'$. Distinct formal concepts $(A_1, B_1) \ne (A_2, B_2)$ satisfy $B_1 = A_1' \ne A_2' = B_2$, hence $x_{A_1} \ne x_{A_2}$. Thus $(A, B) \mapsto x_A$ injects $\mathfrak{B}(I,J,M) \hookrightarrow L$. Conversely, $c(i) = (\{i\}'', \{i\}')$ and $d(j) = (\{j\}', \{j\}'')$ satisfy $c(i) \le d(j) \iff \{i\}'' \subseteq \{j\}' \iff i \in \{j\}' \iff M(i,j)=1$. $\square$
+
+*(Verified across $M_1..M_6$ and 50 random matrices up to $5\times 5$ in Python.)*
+
+> **Adversarial Review — FL143**
+> - *REVIEWER:* Sharpens Review 5's note about canonical FCA not being "a minimum over all representations" into the exact dichotomy: optimal inside finite lattices, exponentially wasteful relative to posets.
+> - *ADVERSARY:* Does (1) hold for **infinite non-bounded** lattices? What about *weighted* bit-storage rather than carrier cardinality?
+> - *RESPONSE:* If $L$ lacks $\bot$ or $\top$, the empty extent/intent joins may be absent, weakening the bound to $|L| \ge |\mathfrak{B}(I,J,M)| - 2$ (stated explicitly as finite/complete lattices). For bit-storage, a carrier of size $2^n$ can still encode elements in $n$ bits (binary vectors $\{0,1\}^n$ under product order!), whereas a $2n$-element crown uses $\lceil \log_2(2n)\rceil = \lceil \log_2 n\rceil + 1$ bits — wait: *carrier cardinality* is exponential, *element index bits* are $n$ vs. $\Theta(\log n)$ (still exponential separation in element-addressing bits and linear vs. logarithmic in $n$!). Also, the Boolean lattice $B_n$ actually stores all *meet/join lookup relations* implicitly in $O(n)$ bits per element (bitwise OR/AND), so carrier size $\ne$ description length of the presentation! (`AB-L109`.)
+
+---
+
+### FL144 — Closing GAP-L068 & Constrained Shared-Map Poset Realizations *(PROVED)*
+
+**`GAP-L068` is CLOSED** under the unrestricted shared-map interface ($c = d$) by **FL132**: $M : I \times I \to \{0,1\}$ is shared-map poset realizable iff $M$ is reflexive and transitive, and then $m_{\mathrm{poset}}^{\mathrm{shared}}(M) = |I/{\sim}|$ where $i \sim j \iff M(i,j) = M(j,i) = 1$.
+
+Now examine genuinely constrained variants:
+1. **Injective shared-map:** Realizable iff $M$ is reflexive, transitive, *and* antisymmetric (already a poset); unique size $|I|$.
+2. **One-way total-order relaxation** ($M(i,j)=1 \implies c(i) \le c(j)$ into a chain): Always realizable; minimum chain size equals the number of strongly connected components (SCCs) of the directed graph of $M$ (topological ordering of the condensation DAG).
+3. **Bounded width/height/dimension (exact realization):** Since the quotient poset $P = I/{\sim}$ is unique up to isomorphism, width, height, and order dimension are rigidly determined by $M$ (cannot be lowered without weakening exactness or switching to bipartite maps).
+4. **Partial-matrix preorder completion (`{0, 1, ?}`):** Given $M : I \times I \to \{0, 1, ?\}$, decide if a preorder completion exists (polynomial time: take reflexive-transitive closure of $1$-entries and verify no $0$-entry is forced to $1$). However, **minimizing the quotient size $|I/{\sim}|$ of a valid preorder completion is NP-hard**!
+   - *Exact reduction from Graph Coloring:* Given simple graph $G = (V, E)$, define $M(v,v) = 1$, $M(u,v) = 0$ for $\{u,v\} \in E$, and $M(u,v) = ?$ otherwise. Any proper $k$-coloring $\kappa : V \to [k]$ yields a valid antichain preorder $u \preceq v \iff \kappa(u) = \kappa(v)$ with $|V/{\sim}| = k$. Conversely, any valid preorder completion $P$ forbids $u \sim v$ for $\{u,v\} \in E$ (since $u \sim v \implies u \preceq v \implies M(u,v) = 1$, contradicting $0$), so its equivalence classes form a proper $|V/{\sim}|$-coloring of $G$. Hence $\min |V/{\sim}| = \chi(G)$. *(Verified on $C_5$: $\min |V/{\sim}| = 3 = \chi(C_5)$.)*
+
+---
+
+## C. Joint Representation–Computation–Verification Calculus
+
+### The Five-Slot Presentation Interface (Candidate, Not Primitive)
+
+Fix a background demand universe $\mathcal{D}$, world/instance space $\mathcal{W}$, and partially ordered resource space $(P, \le_P)$. Write a candidate **knowledge presentation** as:
+$$K = (L, G, C, O, R)$$
+where $L$ is the admitted model/representation language, $G$ the generative construction system (with costed validity relation $t \vdash_G (d, p)$ upward-monotone in $p$, avoiding mandatory attained infima), $C = (\Pi, \mathsf{Chk}_C, \mathsf{Chk}_C^\bot)$ the sound certificate and refutation checker, $O$ the admitted observation probes $o : \mathcal{W} \to Y_o$, and $R$ the admitted executable reconstruction/decoder family.
+
+Instead of collapsing these into one scalar "knowledge" predicate, define the **joint capability profile** $\Gamma_K^{\mathcal{O}}(d, p)$ over protected obligation dimensions $\mathcal{O} \subseteq \{\mathsf{Run}, \mathsf{Cert}, \mathsf{Refute}, \mathsf{Obs}, \mathsf{Prov}, \mathsf{Calib}, \mathsf{Acq}\}$:
+- $\mathsf{Run}_K(d, p)$: $\exists t \in \mathrm{Terms}(G),\; t \vdash_G (d, p)$ (valid construction within $p$).
+- $\mathsf{Cert}_K(d, p)$: $\exists t \in \mathrm{Terms}(G), \pi \in \Pi_C,\; \mathsf{Chk}_C(t, d, \pi) \land \mathrm{jointCost}(t, \pi, \mathsf{chk}) \le_P p$.
+- $\mathsf{Refute}_K(\mathcal{F}, d, p_0, p)$: $\exists \pi^\bot \in \Pi_C,\; \mathsf{Chk}_C^\bot(\mathcal{F}, d, p_0, \pi^\bot) \land \mathrm{cost}(\pi^\bot) \le_P p$ (sound antibody proving no $t \in \mathcal{F}$ meets $(d, p_0)$).
+- $\mathsf{Obs}_K(d, p)$: $\exists O_0 \subseteq O, r \in R,\; \mathrm{cost}(O_0, r) \le_P p \land \forall w \in \mathcal{W}_E,\; \mathcal{H}_E(O_0(w)) \ne \varnothing \land r(O_0(w)) \models_d w$.
+- $\mathsf{Calib}_K(\varphi, p)$: returns FL130's exact 4-state verdict relative to $L$ and $p$ (refusing spurious forcing).
+
+### Distinguishing All 10 Encounter Outcomes (A–J)
+
+The 10 outcomes need neither be mutually exclusive nor form a linear hierarchy. They are distinguished by **which slot of $(K, E, D, P)$ changes** and **which slice of $\Gamma_K^{\mathcal{O}}$ moves**:
+
+| Outcome | Minimal Structural Delta | Changes Capability on Unseen $d' \ne d$? |
+|---|---|---|
+| **A. Answer** | Appends literal $(d_0, a)$ to output trace | **No** (constant profile on $d' \ne d$; `CM-L078`). |
+| **B. Proof** | Static $\pi \in \Pi_C$ for single $\varphi$, verified in existing $C$ | **No** on $\mathsf{Run}$; lowers $\mathsf{Cert}(\varphi, \cdot)$ only if cached (R6). |
+| **C. Executable construction** | Term $t \in \mathrm{Terms}(G)$ realizing $d$ (or family $D_0$) | Yes on $D_0$ if parameterized/stored; else $d$ only. |
+| **D. Reusable reduction** | Shape morphism $\mu = (\tau, \rho, \phi, \dots) : \mathcal{X}_1 \to \mathcal{X}_2$ | **Yes** across all $d \in D_1$ via pullback from $\mathcal{X}_2$. |
+| **E. New distinction** | Adds probe $o$ to $O$ refining $\ker(O)$ | **Yes** for queries whose fibers are separated by $o$. |
+| **F. New operation** | Adds constructor $g$ to $G$ | **Yes** (reachability, cost reduction, or catalysis). |
+| **G. New representation** | Expands/changes $L$ (new models or encoding) | **Yes** (removes language-induced forcing; alters encoding cost). |
+| **H. New verification mechanism** | Expands $C = (\Pi, \mathsf{Chk})$ | **Yes** on $\mathsf{Cert}$ / $\mathsf{Refute}$ (soundness obligation required if non-derived). |
+| **I. New obstruction certificate** | Adds scoped antibody $(\mathcal{F}, d, p_0, \pi^\bot)$ | **Yes** on $\mathsf{Refute}$ and pruning cost on $(d' \ge d, p' \le p_0)$. |
+| **J. New acquisition mechanism** | Adds meta-operator $M : (K, e) \mapsto K'$ | **Yes** on $\Gamma^{(1)}$ (higher-order frontier; `CM-L079`), possibly zero delta on current $\Gamma_K$! |
+
+### FL145 — Six-Way Conservativity, FL116 Separation & Five-Component Independence *(PROVED)*
+
+1. **FL116 separation (two distinct phenomena):**
+   - *Pareto objective conflict despite unique least language:* For target $16$ from $0$, $G_a = \{s\}$ has storage $1$, exec $16$; $G_b = \{s, d\}$ has storage $2$, exec $5$. Here $G_a \subsetneq G_b$ is the unique inclusion-least sufficient language, yet $G_a$ and $G_b$ are Pareto-incomparable under `(storage, exec)`.
+   - *Nonexistence of inclusion-least sufficient language:* From $0$ to $2$ with empty base and edges $a:0\to 2$, $b:0\to 2$, both $\{a\}$ and $\{b\}$ suffice, while $\{a\} \cap \{b\} = \varnothing$ fails.
+
+2. **Six-way conservativity taxonomy for extension $(T, L, G, C, O) \to (T', L', G', C', O')$:**
+   - **Definitional** ($\forall \mathcal{M} \models T, \exists! \mathcal{M}' \models T'$ expanding $\mathcal{M}$) $\implies$ **Model-conservative** ($\exists \mathcal{M}'$) $\implies$ **Deductively conservative** ($\forall \varphi \in \mathrm{Sent}(L),\; T' \models \varphi \iff T \models \varphi$).
+   - **Strict separations:**
+     - Model $\not\implies$ Definitional: adding unconstrained unary $f$ to nonempty set theory expands every model ($f = \mathrm{id}$), yet admits multiple expansions when $|\mathcal{M}| \ge 2$.
+     - Deductive $\not\implies$ Model (infinite signature/models): $T = \mathrm{Th}(\mathbb{N}, S, 0)$, extend by constant $c$ and $\{c \ne S^n(0) : n \in \mathbb{N}\}$. By compactness every finite subset holds in $\mathbb{N}$ (deductively conservative), yet the standard model $\mathbb{N}$ has no expansion to $T'$. *(Over finite signatures and purely finite models, elementarily equivalent finite models are isomorphic, so deductive conservativity implies model conservativity.)*
+     - Definitional + Model + Deductive + **Executable** ($\mathcal{C}_\infty$ unchanged) $\not\implies$ **Budgeted** ($\mathcal{C}_B$ unchanged): adding $d(x)=2x$ to $(\mathbb{N}, 0, s(x)=x+1)$ is definitional and preserves unbounded reachability, yet cuts reaching $16$ from $16$ steps to $5$ (`CM-L068`).
+     - Model/Deductive conservativity $\not\implies$ **Observational** conservativity: adding a new externally probed predicate $P(x)$ unconstrained by $T$ leaves $T$-models expandable while strictly refining observable equivalence classes.
+
+3. **FL118 repair (3-level reconstruction adequacy):** Require $\mathcal{H}_E(x) \ne \varnothing$ for every observation $x$. Separate: (i) *Set-theoretic decoder existence* (constant fibers on $\mathcal{H}_E(x)$, or nonempty fiber intersection for relational adequacy), (ii) *Computable decoder existence*, and (iii) *Admitted budgeted decoder* ($\exists r \in R$ within $p$).
+
+4. **Five-component independence of $K = (L, G, C, O, R)$ (verified in Python):**
+   - *Partial derivability (unbounded idealization):* Given unbounded classical computation and a total decidable semantics for $L$, a decoder $r$ is derivable from $(O, L)$ by model enumeration, and a replay certificate $C_{\mathrm{replay}}$ is derivable from $(G, L)$ by re-execution.
+   - *General budgeted independence:* Holding the other four components fixed, varying **each** component individually strictly changes $\Gamma_K^{\mathcal{O}}$:
+     - **Vary $L$:** 2-type vs. 3-type equality models under $E = \{a \ne b, b \ne c\}$ flips $a=c$ between `ForcedTrue` and `Ambiguous`.
+     - **Vary $G$:** $\{s\}$ vs. $\{s, d\}$ on target $16$ at $B = 5$ flips reachability (`16 > 5` vs. `5 ≤ 5`).
+     - **Vary $C$:** On $K_{3,2}$ ("no perfect matching"), $C_0$ (isolated-vertex witness) fails while $C_1$ (Hall-subset witness) succeeds.
+     - **Vary $O$:** On $\{0,1\}^2$ with query $\mathsf{XOR}$, $O_0 = \{\mathrm{bit}_0\}$ fails fiber constancy while $O_1 = \{\mathrm{bit}_0, \mathrm{bit}_1\}$ succeeds.
+     - **Vary $R$:** On $\{0,1\}^2$ with full observation $O_1$ and query $\mathsf{AND}$, $R_0 =$ affine maps over $\mathbb{F}_2$ fails (checked exhaustively over all $8$ affine functions) while $R_1 =$ all Boolean functions succeeds.
+
+> **Adversarial Review — FL145**
+> - *REVIEWER:* Gives the exact dependency boundary between $(L, G, C, O, R)$ without reifying the tuple as a universal primitive.
+> - *ADVERSARY:* Couldn't $R$ be absorbed into $G$ (executable generators) or $O$ into $G$ (queries)?
+> - *RESPONSE:* Only if external probes are assumed computable inside $G$ (false for empirical observations) and decoders are executed in the same resource/syntax class as constructive generators (fails when $R$ is restricted, e.g., constant-depth recognition keys vs. general synthesis $G$). Thus independence is strictly relative to the budgeted, typed interface — NOT an ontological claim about five irreducible constituents of mathematics.
+
+---
+
+## D. Exact Capability-Frontier Theorems
+
+### FL148 — Multi-Resource Capability-Frontier Theorem *(PROVED)*
+
+Let $\mathcal{K}$ be a candidate class of knowledge presentations, $D$ a protected demand set, and $r : \mathcal{K} \to P$ a vector resource map (e.g., storage, generator storage, recognition, acquisition, execution, cert-generation, verification, reconstruction, revision costs — NOT assumed scalar). Set $\mathcal{F}(D) = \{K \in \mathcal{K} : K \text{ validly satisfies } D\}$ and $U(D) = \uparrow r(\mathcal{F}(D))$.
+
+| Regime | Existence | Attainment | Finite Frontier | Effective Enumeration | Exact Linear Scalarization |
+|---|---|---|---|---|---|
+| **Finite $\mathcal{K}$, any poset $P$** | Iff $\mathcal{F}(D) \ne \varnothing$ | **Yes** | **Yes** | Yes (if validity & $r$ decidable) | **No** (misses non-convex Pareto points) |
+| **Countably infinite $\mathcal{K}$, $P = \mathbb{N}_\infty^m$** | Iff $\mathcal{F}(D) \ne \varnothing$ | **Yes** (Dickson) | **Yes** (Dickson) | **No** (in general uncomputable) | **No** |
+| **Continuous $P = \mathbb{R}_{\ge 0}^m$ ($m \ge 2$)** | Iff $\mathcal{F}(D) \ne \varnothing$ | **No** (`(1+1/n,1+1/n)`) | **No** (`{(t,1-t)}`) | **No** | **No** |
+
+**Exact sub-results:**
+1. **Failure of positive linear scalarization (`AB-L110`, `CM-L081`):** On Pareto frontier $\{(0,4), (3,3), (4,0)\}$, for *every* $\lambda_1, \lambda_2 > 0$, $\min(4\lambda_2, 4\lambda_1) \le 2(\lambda_1 + \lambda_2) < 3(\lambda_1 + \lambda_2)$, so $(3,3)$ is strictly Pareto-optimal yet never minimizes $\lambda_1 r_1 + \lambda_2 r_2$. By contrast, **weighted Chebyshev scalarization** $\min_{p} \max_i \lambda_i r_i$ (with $\lambda_1 = \lambda_2 = 1$) attains $(3,3)$ (and recovers all Pareto points up to weak dominance).
+2. **Uncomputability of finite Dickson frontiers:** For a Turing machine $M$, let $K_n$ have cost $(1,1)$ if $M$ halts in $\le n$ steps, else $(2,2)$. Then $\mathcal{F}(D)$ is computably enumerable and $U(D) \subseteq \mathbb{N}^2$ has a **single-point finite Pareto minimum** ($\{(1,1)\}$ or $\{(2,2)\}$), yet deciding which one it is solves the Halting Problem. Any finite enumeration prefix yields only an *inner approximation* $U_t(D) \subseteq U(D)$ monotonically converging to $U(D)$ — never a self-certifying optimality proof.
+3. **Approximate frontiers:** On a bounded strictly positive box $[r_{\min}, r_{\max}]^m \subset \mathbb{R}_{>0}^m$, a logarithmic grid of size $\prod_{i=1}^m \lceil \log_{1+\varepsilon}(r_{\max}/r_{\min}) \rceil$ yields a finite multiplicative $(1+\varepsilon)$-Pareto cover (picking one feasible point per occupied grid cell). Fails if coordinates can be $0$ or unbounded.
+4. **Compositional frontier reconstruction:**
+   - *Sufficient condition (Minkowski composition):* If presentations decompose disjointly as $K = (K_1, K_2)$ with coordinatewise-additive (or $\max$) cost and no shared components, then $\operatorname{Min}(U(D_1 \cup D_2)) = \operatorname{Min}(\operatorname{Min}(U(D_1)) + \operatorname{Min}(U(D_2)))$.
+   - *General failure (`AB-L111`, `CM-L081`):* Let $a$ cover $\{d_1\}$ (cost $2$), $b$ cover $\{d_2\}$ (cost $2$), and shared generator $s$ cover $\{d_1, d_2\}$ (cost $3$). On $\{d_1\}$ alone, $s$ is strictly dominated by $a$; on $\{d_2\}$ alone, $s$ is strictly dominated by $b$; yet on $\{d_1, d_2\}$, $\{s\}$ (cost $3$) strictly beats $\{a, b\}$ (cost $4$).
+
+> **Adversarial Review — FL148**
+> - *REVIEWER:* Addresses all 7 frontier properties in Section 5 with sharp finite and computability separations.
+> - *ADVERSARY:* Does the Chebyshev scalarization guarantee *strict* Pareto optimality (not weakly dominated points)? And in (2), what if `U(D)` is downward-checkable?
+> - *RESPONSE:* Plain Chebyshev $\min \max_i \lambda_i r_i$ can return *weakly* Pareto-optimal points (e.g., `(3,0)` tied with `(3,1)` on $\lambda=(1,1)$); *augmented* Chebyshev ($\max_i \lambda_i r_i + \rho \sum_i r_i$ for sufficiently small $\rho > 0$ on finite sets) eliminates weakly dominated ties. In (2), optimality can only be certified if an independent **dual lower-bound / refutation certificate** (`FL151`, `FL152`) rules out all cheaper points.
+
+---
+
+## E. Structural Solution-Shape Mathematics
+
+### FL149 — Demand-Relative Solution Shapes, Optionality & Recognition Complexity *(DEFINED + PROVED; develops FL128, FL140)*
+
+Fix demands $D$, resource poset $P$, and protected obligation subset $\mathcal{O}_{\mathrm{prot}} \subseteq \{\mathsf{Run}, \mathsf{Cert}, \mathsf{Refute}, \mathsf{Obs}, \mathsf{Prov}\}$. Using **FL140**:
+$$S_1 \equiv_{D, \mathcal{O}_{\mathrm{prot}}, P} S_2 \iff \forall d \in D,\; \forall p \in P,\; \Gamma_{S_1}^{\mathcal{O}_{\mathrm{prot}}}(d, p) = \Gamma_{S_2}^{\mathcal{O}_{\mathrm{prot}}}(d, p).$$
+A **structural solution shape** is an equivalence class $[S]_{D, \mathcal{O}_{\mathrm{prot}}, P}$ of presentations preserving transferable, budgeted capability on $(D, \mathcal{O}_{\mathrm{prot}}, P)$ — *not* a fixed 9-tuple syntax.
+
+1. **Optionality of FL128's 9 components:** Every extra interface slot is *demand-triggered*, not universally necessary. For total universally applicable $S$ with $\mathcal{O}_{\mathrm{prot}} = \{\mathsf{Run}\}$, omitting $\mathrm{App}$, $V_{\mathrm{cert}}$, and $\mathrm{Obs}$ leaves $[S]$ unchanged. Once $\mathsf{Cert} \in \mathcal{O}_{\mathrm{prot}}$ (or $S$ is partial on $D$), omitting $V_{\mathrm{cert}}$ (or $\mathrm{App}$) strictly alters $[S]$.
+2. **Exact ontological distinctions:**
+   - *Answer* $\ne$ *Shape*: answer fixes a single instance $d_0$ (`CM-L078`).
+   - *Program* $\ne$ *Shape*: multiple distinct implementations lie in one class (`CM-L076`: `impl1` direct compare-swap and `impl2` difference-sign compare both solve pair sorting in $1$ comparison, so `impl1 ≡ impl2`).
+   - *Theorem* $\ne$ *Shape*: logical truth ignores $P$, whereas `impl3` (same sorted output, $2$ comparisons on $(2,1)$) is logically equivalent to `impl1` yet **inequivalent** as a shape at $B=1$ (`CM-L076`).
+3. **Canonical representatives & recognition complexity:**
+   - *Finite decidable case:* If $D$, $P$ (or wqo minimal generating frontiers), and bounded checking are finite/decidable, then $\equiv_{D, \mathcal{O}_{\mathrm{prot}}, P}$ is **decidable**, and a canonical representative exists (minimum-storage member with fixed deterministic tie-break).
+   - *Turing-complete case (step-budgeted equivalence):* For fixed $d$ and all finite step budgets $P = \mathbb{N}$ (or all $(n, B) \in \mathbb{N}^2$), each pointwise check $\Gamma_S(n, B)$ is decidable by bounded simulation, so deciding $S_1 \equiv_{\mathbb{N}, \mathbb{N}} S_2$ is **$\Pi^0_1$-complete** (reduction from co-Halt: $S_M \equiv_{\{d\}, \mathbb{N}} S_{\mathrm{loop}} \iff M$ never halts).
+   - *Turing-complete case (unbounded equivalence):* Deciding $\forall n \in \mathbb{N},\; (\exists B, \Gamma_{S_1}(n,B)) \iff (\exists B, \Gamma_{S_2}(n,B))$ is equality of c.e. sets ($W_{e_1} = W_{e_2}$), hence **$\Pi^0_2$-complete**.
+
+### Recognition vs. Discovery Cost Ladder (Section 15)
+
+No claim of $O(1)$ arbitrary semantic recognition is made. Separate the cost explicitly into $c_{\mathrm{key}} + c_{\mathrm{lookup}} + c_{\mathrm{app}} + c_{\mathrm{exec}} + c_{\mathrm{chk}}$:
+
+| Tier | Mechanism | When External Proposal Search Is Zero | Hidden Cost That Must Stay Explicit |
+|---|---|---|---|
+| 1 | Exact cached lookup | Yes (bounded key hit) | Key hashing/serialization $c_{\mathrm{key}}$ + equality check |
+| 2 | Normalized lookup | Yes (normal form hit) | Normalization cost $c_{\mathrm{norm}}$ (can be huge or undecidable!) |
+| 3 | Parameterized applicability check | Yes ($\mathrm{App}(d)$ true) | Checking preconditions $c_{\mathrm{app}}$ + instantiation |
+| 4 | Structural matching (graph/AST isomorphism) | Yes (modulo matcher) | Matching cost (e.g., isomorphism/unification) |
+| 5 | Verified reduction (shape morphism $\mu$) | Yes (if $\mu$ stored) | Constructing $\tau(d)$, running target, executing $\rho$, checking |
+| 6 | Compositional discovery (AND-OR/operad search) | No (internal search) | Combinatorial frontier search over $K$ |
+| 7 | New mathematical invention ($L/C/G$ expansion) | No (extension needed) | External proposal + soundness/verification obligation |
+
+---
+
+## F. Mathematical Transfer and Composition Results
+
+### FL150 — Costed Shape Morphisms, Exact Category & Colored Operad *(PROVED)*
+
+Let a **demand-shape interface** $\mathcal{X} = (D, \mathrm{App}, \mathrm{Sol}, \mathrm{Cert}, \mathrm{Ref}, P, \models, \mathsf{Chk}, \mathsf{Chk}^\bot)$ fix a demand set, applicability predicate, solution/certificate/refutation types, and a resource poset $P$. A **costed shape morphism** (solving $\mathcal{X}_1$ by reducing to $\mathcal{X}_2$) is a tuple $\mu = (\tau, \rho, \phi, \gamma, \delta) : \mathcal{X}_1 \to \mathcal{X}_2$:
+- $\tau : D_1 \to D_2$ with $\mathrm{App}_1(d) \implies \mathrm{App}_2(\tau(d))$ (*input/applicability translation*);
+- $\rho : D_1 \times \mathrm{Sol}_2 \to \mathrm{Sol}_1$ with $y \models_2 \tau(d) \implies \rho(d, y) \models_1 d$ (*sound output reconstruction*);
+- $\phi : P_2 \to P_1$ monotone (*resource transformer*: solving $\tau(d)$ within $p_2$ gives a solution to $d$ within $\phi(p_2)$);
+- *(Optional)* $\gamma : D_1 \times \mathrm{Sol}_2 \times \mathrm{Cert}_2 \to \mathrm{Cert}_1$ with $\mathsf{Chk}_2(y, \tau(d), \pi) \implies \mathsf{Chk}_1(\rho(d,y), d, \gamma(d,y,\pi))$ (*certificate transport*);
+- *(Optional)* $\delta : D_1 \times \mathrm{Ref}_2 \to \mathrm{Ref}_1$ with $\mathsf{Chk}_2^\bot(\tau(d), p_2, \pi^\bot) \implies \mathsf{Chk}_1^\bot(d, p_1, \delta(d, \pi^\bot))$ (*failure/antibody transport*, valid **only** under a completeness condition: solvability of $d$ within $p_1 \implies$ solvability of $\tau(d)$ within $p_2$!).
+
+**1. Category Theorem:** Under identity $\mathrm{id}_{\mathcal{X}} = (\mathrm{id}_D, (d,y)\mapsto y, \mathrm{id}_P, (d,y,\pi)\mapsto \pi, (d,\pi^\bot)\mapsto \pi^\bot)$ and composition $\nu \circ \mu : \mathcal{X}_1 \to \mathcal{X}_3$ defined by:
+$$\begin{aligned}
+\tau_{\nu\circ\mu}(d) &= \tau_\nu(\tau_\mu(d)), &
+\rho_{\nu\circ\mu}(d, z) &= \rho_\mu\bigl(d, \rho_\nu(\tau_\mu(d), z)\bigr), \\
+\phi_{\nu\circ\mu}(p) &= \phi_\mu(\phi_\nu(p)), &
+\gamma_{\nu\circ\mu}(d, z, \pi) &= \gamma_\mu\bigl(d, \rho_\nu(\tau_\mu(d), z), \gamma_\nu(\tau_\mu(d), z, \pi)\bigr), \\
+\delta_{\nu\circ\mu}(d, \pi^\bot) &= \delta_\mu\bigl(d, \delta_\nu(\tau_\mu(d), \pi^\bot)\bigr),
+\end{aligned}$$
+demand-shape interfaces and costed shape morphisms form a **category** $\mathbf{Shp}$ (exact soundness, resource monotonicity, left/right unit, and associativity laws verified symbolically and in Python on a 3-morphism chain; definitional `rfl` in Lean 4!).
+
+**2. Distinguished Subcategories (transfer separation):**
+- *Particular-instance transfer:* restrict $D_1 = \{d_0\}$.
+- *Universal transfer:* full $D_1$ (no $\gamma, \delta$ required).
+- *Budget-preserving transfer:* wide subcategory with $P_1 = P_2 = P$ and $\phi_\mu(p) \le p$.
+- *Certificate-preserving transfer:* subcategory requiring $\gamma$.
+- *Failure-preserving transfer:* subcategory requiring $\delta$ (strictly smaller! `CM-L077`: reducing integer square roots $x^2 = d$ to *even* square roots $(2y)^2 = d$ gives sound universal transfer via $\rho(d,y)=2y$, yet fails failure transport at $d=9$: unsolvable in $\mathcal{X}_2$, solvable as $x=3$ in $\mathcal{X}_1$; `AB-L114`).
+- *Approximate transfer:* replace $\models$ by $\models_\varepsilon$ and attach monotone error transformers $f_\mu$ composing as $f_\mu \circ f_\nu$ (exact transfer is the subcategory $f_\mu = \mathrm{id}$).
+
+**3. Black-box descent condition (quotienting to $\equiv_{D,P}$):** Pullback $\mu^* : S_2 \mapsto \mu^*(S_2)$ descends cleanly to shape equivalence classes ($S_2 \equiv_{D_2,P_2} S_2' \implies \mu^*(S_2) \equiv_{D_1,P_1} \mu^*(S_2')$) **provided** $\mu$ obeys the *black-box cost law* $\mathrm{cost}_1(\mu^*(S_2)(d)) = \phi_\mu(\mathrm{cost}_2(S_2(\tau(d))))$. If $\mu$ inspects implementation internals (e.g., AST length of $S_2$), descent fails.
+
+**4. Colored Operad of Stateless Combinators (`OP-L043`):** Multi-input combinators $f \in \mathsf{Comp}(\mathcal{X}_1, \dots, \mathcal{X}_k; \mathcal{X})$ mapping valid solutions $(y_1, \dots, y_k)$ to a valid solution $y$ with monotone cost transformer $\phi_f : P_1 \times \dots \times P_k \to P$ form a **symmetric colored operad** under ordinary substitution (identity, associativity, and $\Sigma_k$-equivariance verified in Python). **Boundary (`AB-L117`, `CM-L084`):** Not every reusable composition is an operad! Adding a per-boundary rounding barrier `comp_barrier(A, B)(p) = 2 * ceil(A(B(p)) / 2)` gives `((f ∘ g) ∘ h)(0) = 2 ≠ 4 = (f ∘ (g ∘ h))(0)` for $f(p)=p+1, g(p)=p, h(p)=p+1$, breaking even arity-1 associativity.
+
+> **Adversarial Review — FL150**
+> - *REVIEWER:* Gives genuine category laws and a strict colored-operad boundary rather than invoking category theory metaphorically.
+> - *ADVERSARY:* For `δ` (failure transport), does composition preserve failure transport if `p_1` and `p_2` are transformed *contravariantly* while `δ` expects exact `φ` bounds?
+> - *RESPONSE:* Good catch! For failure transport with resource bounds, $\mu$ needs a *separate* lower-bound transformer $\psi_\mu : P_1 \to P_2$ certifying: "if $d$ is solvable in $\mathcal{X}_1$ within $p_1$, then $\tau_\mu(d)$ is solvable in $\mathcal{X}_2$ within $\psi_\mu(p_1)$" (monotone, composing *covariantly*: $\psi_{\nu\circ\mu} = \psi_\nu \circ \psi_\mu$!). Contrapositively, $\mathsf{Chk}_2^\bot(\tau_\mu(d), \psi_\mu(p_1), \pi^\bot) \implies \mathsf{Chk}_1^\bot(d, p_1, \delta_\mu(d, \pi^\bot))$. Notice $\phi_\mu$ bounds upper-cost soundness while $\psi_\mu$ bounds lower-cost completeness! Keeping them distinct prevents a subtle direction mismatch.
+
+---
+
+## G. Shortcut Complementarity and Retention
+
+### FL146 — Shortcut Retention, BMC Boundary, Interference & AND-OR Hypergraph Reduction *(PROVED; repairs FL119–FL121, extends FL133–FL134)*
+
+Given base generators $G$, candidate shortcuts $S$, protected demands $D$, execution budget $B_{\mathrm{exec}}$, and storage constraint $w(A) \le B_{\mathrm{store}}$, define $\mathcal{C}(A) = \{d \in D : \exists (G \cup A)\text{-construction for } d \text{ costing} \le B_{\mathrm{exec}}\}$ and $v(A) = |\mathcal{C}(A)|$ (or weighted sum).
+
+1. **Monotonicity vs. Interference (`AB-L113`, `CM-L071`):**
+   - If adding shortcuts never increases the cost of any existing derivation or disables any rule, then $A_1 \subseteq A_2 \implies \mathcal{C}(A_1) \subseteq \mathcal{C}(A_2)$.
+   - *Non-monotonicity counterexamples (both verified in Python):*
+     - **Dispatch penalty:** If each step pays $\text{edge\_cost} + \max(0, |A|-1)$ and $a:0\to 1$, $b:0\to 2$ each cost $2$ at $B_{\mathrm{exec}}=2$, then $\mathcal{C}(\{a\}) = \{1\}$ while $\mathcal{C}(\{a,b\}) = \varnothing$ (strictly shrinks!).
+     - **Greedy non-confluent rewriting:** Rule $a: x \to \mathsf{WIN}$, higher-priority rule $b: x \to \mathsf{DEAD}$: $\mathcal{C}(\{a\}) = \{\mathsf{WIN}\}$ while $\mathcal{C}(\{a,b\}) = \varnothing$!
+2. **Exact Reduction Theorem to Budgeted Maximum Coverage (BMC):** Assume (i) non-interference, (ii) additive storage $w(A) = \sum_{s \in A} w(s)$, and (iii) **single-shortcut bottleneck** (for every $d \in D$, every valid $(G \cup A)$-derivation of $d$ within $B_{\mathrm{exec}}$ uses **at most one** shortcut from $S$ — or every $d$ solved by $A$ is already solved by some singleton $\{s\} \subseteq A$). Defining $C_s = \mathcal{C}(\{s\}) \setminus \mathcal{C}(\varnothing)$, we have the **exact identity** $\mathcal{C}(A) = \mathcal{C}(\varnothing) \cup \bigcup_{s \in A} C_s$ for all $A \subseteq S$. Hence $v(A)$ is monotone submodular and the problem reduces exactly (preserving optima and $(1 - 1/e)$ approximation) to BMC.
+3. **Failure of BMC & All 6 Compositional Patterns (all verified in Python, `CM-L071`):**
+   - *Independent:* $a:0\to 1$, $b:0\to 2$ ($B=1$) → $\mathcal{C}(\{a,b\}) = \{1,2\} = \mathcal{C}(\{a\}) \sqcup \mathcal{C}(\{b\})$.
+   - *Complementary (strictly violates submodularity):* $0 \xrightarrow{a} 1 \xrightarrow{b} 2$ ($B=2$) → $v(\varnothing)=v(\{a\})=v(\{b\})=0, v(\{a,b\})=1$, so $v(\{a,b\})-v(\{b\}) = 1 > 0 = v(\{a\})-v(\varnothing)$.
+   - *Redundant:* $a, b : 0 \to 1$ ($B=1$) → $\mathcal{C}(\{a\}) = \mathcal{C}(\{b\}) = \mathcal{C}(\{a,b\}) = \{1\}$.
+   - *Conflicting:* Dispatch overhead or greedy rewrite interference (above).
+   - *Budget-dependent complementarity:* Base $G$: $0\xrightarrow{2}1\xrightarrow{2}2$; shortcuts $a:0\xrightarrow{1}1, b:1\xrightarrow{1}2$. At $B=2$: complementary ($\{a,b\}$ only). At $B=3$: independent/redundant ($\{a\}$ or $\{b\}$ alone suffice). At $B=4$: $G$ alone suffices!
+   - *Certificate-dependent complementarity:* Demand "sorted output + permutation witness" for $(2,1)$: $a$ emits $(1,2)$, $b$ emits $\pi=(1,0)$; $\mathcal{C}_{\mathrm{cert}}(\{a\}) = \mathcal{C}_{\mathrm{cert}}(\{b\}) = \varnothing$, $\mathcal{C}_{\mathrm{cert}}(\{a,b\}) = \{d\}$.
+4. **Shared Intermediate Storage (submodular storage cost):** If $s_1$ depends on $\{h, l_1\}$ (cost $2+1=3$) and $s_2$ on $\{h, l_2\}$ (cost $2+1=3$), then $w(\{s_1, s_2\}) = 2+1+1 = 4 < 6$. Storage becomes a hypergraph/set-union budget, breaking linear knapsack assumptions.
+5. **Exact General Reduction — Resource-Bounded AND-OR Directed Hypergraph Activation:**
+   For non-interfering multi-argument constructors $g(u_1, \dots, u_k) \to v$ with nonnegative integer execution cost $\Delta b$, form vertices $V = \text{constructible types}$ and directed hyperedges $e = (\mathrm{Tail}(e) \to v)$ labeled by $(g \in G \cup S, \Delta b)$ (with a separate dependency hypergraph over storage modules for $w(A)$!). Then $d \in \mathcal{C}(A)$ **iff** there exists a valid derivation **DAG** (hyperpath from axioms to $d$) using only labels in $G \cup A$ of total cost $\le B_{\mathrm{exec}}$.
+   - **Tree-cost vs. DAG-cost exponential gap (`CM-L084`):** For repeated doubling $x_0 = 1, x_i = x_{i-1} + x_{i-1}$ ($2^k$), DAG-cost is **$k$** additions while unshared tree-cost is **$2^k - 1$** additions ($k=10$: $10$ vs. $1023$). Thus tree-Bellman DP overcharges whenever intermediate constructions are memoized/shared!
+
+### FL156 — Aleph IR Joint Retention Theorem *(PROVED)*
+
+For a formal corpus $\mathcal{K}_0$ and redundancy dimensions `R0–R7` (Review 5), let $\mathcal{P}_{\mathrm{prot}} \subseteq \mathcal{K}_0$ be protected declarations/obligations over $(D, \mathcal{O}_{\mathrm{prot}}, P)$. A subset $\mathcal{K}' \subseteq \mathcal{K}_0$ is **capability-adequate** iff $\Gamma_{\mathcal{K}'}^{\mathcal{O}_{\mathrm{prot}}}(d, p) = \Gamma_{\mathcal{K}_0}^{\mathcal{O}_{\mathrm{prot}}}(d, p)$ for all $d \in D, p \in P$.
+- A declaration $x \in \mathcal{K}_0$ may be **logically redundant (R2)** (e.g., $q(x) = 4x$ is definable as $d(d(x))$ and $s^{3x}(x)$) yet **indispensable at R5** (reaching $16$ from $0$ in $B=3$ steps takes `{s, d, q}`: `0→1→4→16` = 3 steps; removing $q$ increases cost to $5 > 3$; removing $d, q$ increases cost to $16 > 3$, `CM-L085`).
+- Therefore, **joint retention** requires retaining a subset hitting the protected AND-OR derivation hyperpaths across *all* protected dimensions (logical, reconstruction, executable, budgeted, verification, provenance), NOT iteratively deleting every R2-redundant declaration!
+
+---
+
+## H. Certificate Acquisition & Antibodies
+
+### FL151 — Five-Stage Certificate Separation & Extension Boundary *(PROVED; extends FL125)*
+
+For a certificate system $C = (\Pi, \mathsf{Chk})$ over truths $(L, D)$ with soundness $\forall d, \pi,\; \mathsf{Chk}(d, \pi) \implies \models_L d$, five properties strictly separate:
+1. **Truth** ($\models_L d$) vs. **Certificate existence** ($\exists \pi \in \Pi, \mathsf{Chk}(d, \pi)$): `CM-L072` — on $K_{3,2}$, "no perfect matching exists" is true, uncertifiable in $C_0$ (degree-$0$ vertex witness), soundly and efficiently certifiable in $C_1 = C_0 \cup \{\text{Hall subset } S : |N(S)| < |S|\}$.
+2. **Certificate existence** vs. **Effective checkability** within $B_{\mathrm{chk}}$ (e.g., arbitrary uncomputable $\mathsf{Chk}$ predicate vs. $O(|S|+|E|)$ Hall check).
+3. **Effective checkability** vs. **Budgeted generation/discovery** within $B_{\mathrm{gen}}$ (**unconditional theorem, `CM-L073`**, zero complexity assumptions!): for an unknown bijection $f : [n] \to [n]$ ($n=8$) and target $y=0$, a certificate $x$ with $f(x)=y$ *exists* and checks in **$1$** query, while any deterministic algorithm with query budget $B < n$ misses $x$ on an adversarial consistent bijection (worst-case generation cost **$n$** queries!).
+4. **Feasibility certificate** vs. **Optimality certificate**: on directed graph $0\xrightarrow{2}1\xrightarrow{2}2, 0\xrightarrow{5}2$, path $0\to 1\to 2$ (cost $4$) certifies *upper bound $\le 4$*, while dual potential $\pi=(0,2,4)$ ($\pi(v)-\pi(u) \le w(u,v)$ for all edges, $\pi(2)-\pi(0)=4$) certifies *lower bound $\ge 4$*, hence **exact optimality**. (Likewise in `CM-L082`: primal $p=(\tfrac13,\tfrac13,\tfrac13)$ + dual $q=(\tfrac13,\tfrac13,\tfrac13)$ jointly certify $\varepsilon^* = \tfrac13$.)
+5. **Minimal extensions — Generative Closure vs. External Soundness Boundary:**
+   - *Derived-lemma / macro / extension-variable certificate extensions* (adding sound rules derivable in $C$, e.g. Tseitin definitions or cached lemmas) form a **generative closure problem** over $C$: automatically sound relative to $C$ and truth-conservative, potentially yielding exponential proof-size speedup.
+   - *Strength / reflection extensions* (adding a schema certifying truths unprovable in $C$, e.g. Hall's lemma or counting/parity invariants to a fragment lacking them) are **NOT** internal generative closure of $C$: they carry an external soundness obligation $\forall d,\pi,\; \mathsf{Chk}'(d,\pi) \implies \models_L d$ (for sufficiently strong arithmetic $C$, unconditional self-certification hits Gödel's second incompleteness barrier).
+
+### FL152 — Scoped Antibodies as Mathematical Exclusions *(PROVED)*
+
+An **antibody** is a tuple $\alpha = (\mathcal{F}, d, p_0, \pi^\bot)$ with soundness $\mathsf{Chk}^\bot(\mathcal{F}, d, p_0, \pi^\bot) \implies \forall t \in \mathcal{F},\; \neg(t \vdash (d, p_0))$. Four distinct scopes must never be conflated: (1) single execution $\mathcal{F}=\{t_0\}$, (2) construction family $\mathcal{F} \subseteq \mathrm{Terms}(G)$, (3) representation language $\mathcal{F} = L$, (4) universal law (empty solution space across all $L$).
+- **Sound pruning & monotonicity:** A sound antibody safely prunes any $t \in \mathcal{F}$ when targeting any **stronger** demand $d' \ge d$ or **tighter** budget $p' \le p_0$ (monotone in $d$, antitone in $p_0$).
+- **Invalid generalization (`AB-L116`):** Expanding $\mathcal{F} \to \mathcal{F}' \supset \mathcal{F}$ (e.g., pruning even $x \in \{0,2,4\}$ for $x^2=9$ and generalizing to $\{0..4\}$ falsely declares $x=3$ impossible!), weakening $d$, or relaxing $p_0 \to p' > p_0$ destroys soundness.
+- **No negative inference from failed search (`AB-L115`):** Failing to discover a solution within finite explored subset $\mathcal{F}_0 \subsetneq \mathcal{F}$ produces an antibody for $\mathcal{F}_0$ only, never for $\mathcal{F}$.
+- **Transport:** $\alpha$ transfers backward along $\mu : \mathcal{X}_1 \to \mathcal{X}_2$ iff $\mu$ belongs to the failure-preserving subcategory with lower-bound transformer $\psi_\mu$ (FL150).
+
+---
+
+## I. Learning, Learning-to-Learn & The Anomalon Question
+
+### FL153 — Learning to Learn: Separation & Universality Collapse *(PROVED)*
+
+Let $M : \mathcal{K} \times \mathcal{E} \to \mathcal{K}$ be a level-1 acquisition operator updating presentations along encounter traces $e$. Define the **higher-order acquisition profile**:
+$$\Gamma^{(1)}_{K, M}(D, p_{\mathrm{acq}}, p_{\mathrm{run}}) = \mathbf{1}\bigl[\exists \text{ trace } e \text{ costing} \le p_{\mathrm{acq}} \text{ s.t. } M^*(K, e) \text{ satisfies } (D, p_{\mathrm{run}})\bigr].$$
+1. **Strict separation from immediate object-level learning (`CM-L079`):** On 8 hidden worlds $\{0..7\}$ with empty initial knowledge $K = \varnothing$ and budget $p_{\mathrm{acq}} = 3$, upgrading the test-selection mechanism from $M_0$ (single-world indicator probes, worst-case cost $7$) to $M_1$ (3 coordinate-bit probes, worst-case cost $3$) adds **zero immediate answers** to $K$ yet flips $\Gamma^{(1)}_{K, M}$ from $0$ to $1$ on full world identification.
+2. **Exact Collapse Theorem (no infinite tower required above universality):** Suppose $\mathcal{K}$ is *reflective* for its acquisition operators $\mathcal{M}$: there is an encoding $\ulcorner \cdot \urcorner : \mathcal{M} \hookrightarrow G$ and a fixed universal interpreter $U \in G$ simulating $\ulcorner M \urcorner$ on $(K, e)$ with monotone overhead $\phi_U$. Then level-1 acquisition reduces to level-0 generative capability (acquiring $\ulcorner M_1 \urcorner$ inside $G$ under extended meta-demand $D_{\mathrm{meta}}$), up to overhead $\phi_U$.
+3. **Non-collapse boundary:** When $G$ is expressivity- or depth-restricted below $\mathcal{M}$ (e.g., finite-state transducers executing unbounded inductive search, or fixed-soundness $C$ unable to self-certify a stronger $C'$), $\mathcal{M}$ does not embed into $G$, keeping level-1 strictly above level-0.
+
+### Attacking the Candidate Definition of Learning (Section 18)
+
+Candidate $L_{\mathrm{cand}}$: *"An encounter constitutes capability learning relative to a demand family when it produces a retained change that expands transferable valid capability or reduces the resources necessary to exercise that capability."*
+
+| Attack Question | Verdict on $L_{\mathrm{cand}}$ | Exact Countermodel / Analysis |
+|---|---|---|
+| 1. Excludes forgetting? | Mixed | Uncompensated loss is excluded; **strategic eviction** reducing dispatch overhead (`{d1, junk1, junk2}` cost $3>2$ $\to$ `{d1}` cost $1\le 2$) *counts* as learning. |
+| 2. Excludes uncertainty calibration? | **DEFECT** | Relaxing $B=1$ (`a=c` falsely forced) to $B=2$ (`Ambiguous`) drops positive answers $1 \to 0$ yet improves epistemic calibration (`CM-L074`). |
+| 3. Excludes negative/impossibility knowledge? | **DEFECT** | Acquiring antibody $\pi^\bot$ produces no positive construction unless $\mathsf{Refute}$ is added to the profile. |
+| 4. Excludes discovering lack of support? | **DEFECT** | Discovering $E \not\models \varphi$ removes an unjustified claim without creating a solver. |
+| 5. Requires persistent learner? | No | Externalized retention (shared corpus/stigmergy) transfers capability across transient agents. |
+| 6. Confuses learning with external transplant? | **MAJOR DEFECT** | Downloading an oracle-supplied artifact produces identical capability delta with zero encounter-mediated derivation! |
+| 7. Confuses learning with optimization? | Partially | Pure cost-reduction ($p$ drops on fixed $D$) satisfies $L_{\mathrm{cand}}$; must be separated from *expressive/structural* learning. |
+| 8. Requires a future demand to occur? | No | Capability is dispositional over $D$ (though *verifying* transfer needs testing on $D$, exposing overfitting on $D_{\mathrm{seen}}$ vs. $D_{\mathrm{unseen}}$). |
+| 9. Can learning be collective? | Yes | Shared $K_{\mathrm{pub}}$ lets agent $A_1$'s encounter expand agent $A_2$'s capability (`GAP-L089`). |
+| 10. Handles trade-offs (gain on $D_+$, loss on $D_-$)? | **DEFECT** | Storage cap $1$: swapping solver for $d_1$ with solver for $d_2$ gives incomparable profiles `(1,0) ∥ (0,1)`. |
+
+### FL155 — Scoped Encounter-Mediated Revision *(DEFINED; weaker & defensible replacement)*
+
+Define **learning** not as a binary predicate on a system, but as a **4-parameter indexed relation** $\mathsf{Learn}(e, K \to K';\; D, \mathcal{O}, P, \mathrm{Attr})$ holding when:
+1. **Encounter conditioning ($\mathrm{Attr}$):** The retained update $K \to K'$ is mediated by $e$ under a recorded derivation/provenance mode (tagged `internal` vs. `external-oracle` vs. `hybrid`, separating genuine derivation from silent transplant — full non-circular formalization of $\mathrm{Attr}$ excluding spurious random triggers remains open as `GAP-L087`);
+2. **Non-regression / Pareto typing over $\mathcal{O} \subseteq \{\mathsf{Run}, \mathsf{Cert}, \mathsf{Refute}, \mathsf{Calib}, \mathsf{Prov}, \mathsf{Acq}\}$:**
+   - *Strict learning on $(D, \mathcal{O}, P)$:* $\Gamma_{K'}^{\mathcal{O}}(d, p) \succeq \Gamma_K^{\mathcal{O}}(d, p)$ everywhere on $D \times P$, strict somewhere.
+   - *Selective / trade-off learning:* strictly improves on $(D_+, \mathcal{O}_+, P_+)$ while regressing on $(D_-, \mathcal{O}_-, P_-)$, reported explicitly as a vector trade-off (never collapsed to a scalar!).
+3. **Explicit scope exclusion:** $\mathsf{Learn}$ makes zero claims about consciousness, sentience, agency, or social/ethical worth of knowledge.
+
+---
+
+## J. Generator Reconstruction & Separation Audit (`FL154`; refines FL126 via FL138)
+
+The six generators from Investigation 005 are **NOT** a proved irreducible basis. Splitting `G-IV` and `G-VI` yields an **8-slot candidate family**: `G-I` (Constrained fiber adequacy), `G-II` (Constraint closure & conflict cores), `G-III` (Costed generative closure), `G-IVa` (Symmetry/Equivariance), `G-IVb` (Diagonal escape), `G-V` (Commutative-monoid pushforward), `G-VIa` (Verification/Certification), `G-VIb` (Scoped Authority).
+
+| Proposed Merge / Test | (1) Explicit Map | (2) Operation Reconstruction | (3) Demand Preservation | (4) Resource Change | (5) Separation Limit / Counterexample |
+|---|---|---|---|---|---|
+| **G-I vs. G-II** (Fiber vs. Closure/MIC) | Solution tuple $\mapsto$ element of filtered fiber $\mathcal{H}_E$ | Feasibility matches fiber nonemptiness; *propagation & MUS extraction* do NOT follow from bare membership | Preserves extensional SAT only | Naive subset search over $I$ for MUS costs $O(2^{|I|})$ calls vs. structured propagation/CDCL | `GAP-L083`: bare fiber oracle lacks local propagation rules and conflict-core certificates without search overhead. |
+| **G-II vs. G-III** (Closure vs. Costed Gen.) | Embed unweighted rule $A \to b$ as cost-$0$ hyperedge $(A \to b, 0)$ | **One-way exact:** G-III recovers forward closure of G-II | Preserves positive reachability | $0$ blowup in G-II $\hookrightarrow$ G-III | **Reverse fails** without adding cost monoid arithmetic AND $\bot$-detection/minimality (conflict cores require negation/empty clause, not pure forward generation). |
+| **G-IVa vs. G-IVb** (Symmetry vs. Diagonal) | *None general.* Group $G \le \mathrm{Aut}(X)$ vs. self-application $e:A\to Y^A$ + fixed-point-free $\delta:Y\to Y$ | Cannot reconstruct $\delta$-escape from automorphisms or orbit quotients from diagonalization | Fails cross-preservation | N/A | **`CM-L085`:** Digraph $0\to 1\to 2$ has $\mathrm{Aut}=\{\mathrm{id}\}$ (trivial symmetry), yet Cantor diagonalization still escapes every $f:\{0,1,2\}\to\{0,1\}^3$. **Keep split.** |
+| **G-V vs. G-I** (Pushforward vs. Fiber) | Encode weight $w(x) \in \mathbb{N}$ via auxiliary unary set of size $w(x)$ inside fiber | Bare fiber projection returns support $\{y\}$ only, erasing multiplicity | Loses additive counts unless encoded | Unary encoding blows up exponentially in numeric value $w$ | **`CM-L085`:** `(1,0)` and `(1,1)` share identical nonempty image `{0}` yet sum to `1 ≠ 2`; `(1,2)` and `(2,1)` collide to `3`. |
+| **G-VIa vs. G-VIb** (Verification vs. Authority) | *None general.* Semantic relation $\mathsf{Chk}(t,d,\pi)$ vs. trust scope $\mathsf{Auth}(a, S)$ | Cannot derive proof validity from trust or trust delegation from proof | Fails both ways | N/A | **`CM-L085`:** `(2+2=4, valid_proof=True, auth=False)` vs. `(axiom_A, valid_proof=False, auth=True)`. **Keep split.** |
+
+**Verdict:** Relative to polynomial-overhead reconstruction without unstated arithmetic/trust extensions, `G-IV` and `G-VI` must **remain separated**; `G-II` embeds into `G-III` only if $\bot$/conflict-core extraction is supplied separately; **no universal minimum generator basis is claimed**.
+
+---
+
+## K. Exact Finite Countermodels (`CM-L068–CM-L085`, All 12 Required Experiments Verified)
+
+Every countermodel below was verified in Python with exact arithmetic (`int` / `Fraction`):
+
+| ID | Exp # | Property Separated | Exact Witness Data & Verified Output |
+|---|---|---|---|
+| **CM-L068** | **1** | Logical/unbounded equiv $\not\implies$ budgeted equiv | $G_1=\{x\mapsto x+1\}$, $G_2=\{x\mapsto x+1, x\mapsto 2x\}$ from $0$: identical unbounded reachability on all $\mathbb{N}$; target $8$ costs `8` vs. `4` steps (target $16$: `16` vs. `5`). |
+| **CM-L069** | **2** | Canonical $\not\implies$ minimum representation | Crown $M_n$ ($n=1..6$): concept count $= 2^n$; bipartite poset $= 2n$ ($n\ge 3$); $M_2$ poset $= 2$. Identity $I_4$: canonical bipartite poset $= 8$ vs. shared poset $= 4$. |
+| **CM-L070** | **3** | Minimum storage $\not\implies$ minimum exec cost | Target $16$ from $0$, bit-length cost of constants: `{+1}` (1 bit, 16 steps), `{+1, *4}` (4 bits, 3 steps), `{+16}` (5 bits, 1 step) — strict 3-point Pareto frontier. |
+| **CM-L071** | **4** | Independent vs. complementary shortcuts (+ 4 extra regimes) | Indep: $a:0\to 1, b:0\to 2$ ($B=1$). Comp: $0\xrightarrow{a}1\xrightarrow{b}2$ ($B=2$: $v: 0,0,0,1$). Redund: both $0\to 1$. Dispatch penalty: `a` gives `{1}`, `{a,b}` gives `∅`. Greedy rewrite: `a` gives `WIN`, `{a,b}` gives `DEAD`. Budget flip: $G=\{0\xrightarrow{2}1\xrightarrow{2}2\}, a:0\xrightarrow{1}1, b:1\xrightarrow{1}2$ at $B=2,3,4$. Cert-comp: pair+perm witness for `(2,1)`. |
+| **CM-L072** | **5** | Math truth without admitted certificate | $K_{3,2}$ ("no size-3 matching", verified over all $2^3=8$ maps): $C_0$ (degree-0 node) fails; $C_1$ (Hall subset $S=L, |N(L)|=2<3$) succeeds. |
+| **CM-L073** | **6** | Cert existence without budgeted generation | Bijection $f:[8]\to[8]$, $y=0$: certificate checks in `1` query; for every budget $B \in \{0..7\}$, consistent adversarial bijection hides $0$ outside queried set (worst-case gen = `8`). |
+| **CM-L074** | **7** | Evidence- vs. budget-relative necessity + truth flip | $P=\{0,1,2\}^2$, models `(T,(1,2))`, `(F,(2,1))`, `(T,(2,2))`: `(0,0)→Infeasible`, `(1,2)→ForcedTrue`, `(2,1)→ForcedFalse`, `(2,2)→Ambiguous`. Plus `{(1+1/n,1+1/n)}` empty-min chain. |
+| **CM-L075** | **8** | Query ID without model-class ID (+ uninf probe) | 4 worlds $(q, F_H) \in \{0,1\}^2$: `t1` IDs `q` only (fails `F_H` & joint); `t2` IDs `F_H` only (fails `q` & joint); `{t1,t2}` IDs joint at cost `2`. Cost-`0` constant probe terminates returning `UNSOLVABLE` ($+\infty$). |
+| **CM-L076** | **9** | Shape equiv without identical implementation | Pair sorting on $\{0,1,2\}^2$: `impl1` (compare-swap, 1 cmp) $\equiv$ `impl2` (diff-sign, 1 cmp) $\not\equiv$ `impl3` (2 cmps on `(2,1)` at $B=1$, though logically equiv at $B=\infty$). |
+| **CM-L077** | **10** | Shape transfer without failure transport | $\mathcal{X}_1: x^2=d$, $\mathcal{X}_2: (2y)^2=d$ on $\{0..3\}$; $\tau(d)=d, \rho(d,y)=2y$ is sound universally, yet $d=9$ fails in $\mathcal{X}_2$ while $x=3$ solves $\mathcal{X}_1$. |
+| **CM-L078** | **11** | Answer acquisition without transferable capability | Powers of 2 on `{d1..d4}`: adding `{d2: 4}` to lookup `{d1: 2}` leaves unseen `{d3, d4}` capability `0 → 0`; rule `2^n` solves all. |
+| **CM-L079** | **12** | New learning mechanism without immediate answers | 8 worlds, $K=\varnothing$, $p_{\mathrm{acq}}=3$: `M0` (indicator probes, worst-case `7 > 3`) vs. `M1` (bit probes, worst-case `3 ≤ 3`) — zero immediate answers stored at upgrade! |
+| **CM-L080** | — | Overdetermination & infeasible vacuous core | $(a,b,c) \in \{0,1,2\}^3$, $E=\{a\ne b, b\ne c\}$, $\varphi=(a=c)$, $R=\{r_1(\mathsf{L}), r_2(\mathsf{B}), r_3(\mathsf{P})\}$: $\mathsf{Supp}_E=\{\{r_1\},\{r_2\},\{r_3\}\}$, every single-factor/single-type ablation fails to free $\varphi$. Adding $r_4=(a=b)$ splits MIC into 3 genuine + 1 vacuous core `{r4}`. |
+| **CM-L081** | — | Non-convex Pareto & non-compositional optimum | Frontier `{(0,4),(3,3),(4,0)}`: positive linear weights miss `(3,3)`, Chebyshev hits `(3,3)`. Shared `s` (cost 3) beats `{a,b}` (cost 4) jointly despite dominated on `d1` (`2<3`) and `d2` (`2<3`). |
+| **CM-L082** | — | Old skeleton bug + prob-1 + minimax LP | $k=2$, $K_0=\{\varnothing,\{0\},\{1\}\}$: old formula admits `{0,1}`, FL136 rejects it. Fixed $\mu=\delta_1, A_x=\{0\}$: nonempty inter, prob `0`. Sets `{0,1},{1,2},{0,2}`: det `1`, primal = dual = `1/3`. |
+| **CM-L083** | — | Pushforward cost, collision & $\mathbb{Z}_2$ support | $q:[20]\to[10], w\in\{0,1\}$: $3^{10}=59{,}049$ vectors vs. $|\mathrm{im}(q_*w)|\le 3$. `(1,2),(2,1)` $\mapsto 3$. Superincreasing `(0/1, 0/2)` injects all $16$ weights. In $\mathbb{Z}_2$: $1+1=0$. |
+| **CM-L084** | — | Operad assoc failure & Tree-vs.-DAG gap | `comp_barrier(A,B)(p) = 2*ceil(A(B(p))/2)` gives `((f∘g)∘h)(0)=2 ≠ 4=(f∘(g∘h))(0)`. Repeated doubling $k=10$: DAG `10` vs. Tree `1023`. |
+| **CM-L085** | — | Generator splits & Aleph IR pruning failure | `Aut(0→1→2)={id}` yet Cantor diag escapes `f`. Verified-unauth vs. unverified-auth. Pushforward vs. bare image. Removing logically redundant `q(x)=4x` breaks `B=3` reachability to `16` (`3→5`). |
+
+*(Plus `C5` partial-preorder coloring check: $\min |V/{\sim}| = 3 = \chi(C_5)$; 5-component $(L,G,C,O,R)$ separation checks; `eviction (3→1 ≤ 2)`.)*
+
+---
+
+## L. New Operads / Typed Operators & Antibodies
+
+### Compositional Operators (`OP-L041–OP-L048`)
+*(Explicit discipline: only **`OP-L043`** and **`OP-L046`** are proved to satisfy strict colored-operad / category composition laws; the remaining entries are typed structural operators without claiming full operadic laws.)*
+
+- **`OP-L041`** *(Typed operator)* — **Provenance-Tagged Minimal-Support Attribution:** $(E, \{r_i, \tau(i)\}, \varphi) \mapsto (\mathsf{MIC}_{\mathrm{genuine}}, \mathsf{MIC}_{\mathrm{vacuous}})$.
+- **`OP-L042`** *(Typed operator)* — **Four-State Upward Admission Classifier:** $(P, c, \mathcal{H}_E, \varphi) \mapsto (U_\varphi \setminus U_{\neg\varphi}, U_{\neg\varphi} \setminus U_\varphi, U_\varphi \cap U_{\neg\varphi}, P \setminus (U_\varphi \cup U_{\neg\varphi}))$.
+- **`OP-L043`** *(Proved symmetric colored operad / category `Shp`)* — **Costed Shape Combinator & Morphism Composition:** stateless typed combinators with monotone cost transformers $\phi_f : \prod P_i \to P$ (FL150).
+- **`OP-L044`** *(Typed hypergraph operator)* — **AND-OR Derivation-DAG Activation:** maps active shortcut set $A$ and hypergraph $(V, E)$ to budget-bounded reachable demands $\mathcal{C}(A)$ (FL146).
+- **`OP-L045`** *(Product operator)* — **Joint Discovery Demand Pairing:** $(q, F_H) \mapsto \widehat{q}(w) = (q(w), F_H(w))$ (FL135).
+- **`OP-L046`** *(Proved monoidal pairing)* — **Certificate-Carrying Execution Combinator:** composes output-generator `a` with witness-generator `b` under joint checker $\mathsf{Chk}(a(x), d, b(x))$ (`CM-L071`).
+- **`OP-L047`** *(Typed contravariant transport)* — **Scoped Antibody Pruning & Failure-Transport Pullback:** pulls $\alpha = (\mathcal{F}, d, p_0, \pi^\bot)$ back along $(\delta_\mu, \psi_\mu)$ with antitone $p_0$-weakening guard (FL152).
+- **`OP-L048`** *(Reflective interpreter)* — **Meta-Acquisition Evaluation Operator:** $U(\ulcorner M \urcorner, K, e) \mapsto K'$ (collapses level-1 to level-0 when $U \in G$, FL153).
+
+### New Antibodies (`AB-L106–AB-L119`)
+
+| ID | Excluded Error / False Inference | Exact Trigger / Guard |
+|---|---|---|
+| **AB-L106** | Single-factor ablation fallacy under overdetermined supports | Do not infer non-involvement of $r_i$ from $E \cup R_{I \setminus \{i\}} \models \varphi$ (`CM-L080`). |
+| **AB-L107** | Vacuous contradiction core treated as genuine support | Reject any MIC with $\star \notin M$ as support for $\varphi$; report `INFEASIBLE(M)` instead. |
+| **AB-L108** | Minimal Pareto antichain assumed complete for $U$ | Require wqo on $P$ or explicit proof of attainment + finite minimality (`FL142`). |
+| **AB-L109** | Cross-language minimum tax conflated with canonical bloat | Always index $m_L(D)$ and $\Omega_L(D)$ by the *same* language $L$ and cost metric (`FL143`). |
+| **AB-L110** | Positive linear scalarization assumed Pareto-complete | Use Chebyshev/augmented-Chebyshev or explicit frontier enumeration (`CM-L081`). |
+| **AB-L111** | Sub-demand Pareto-optimal pieces assumed jointly optimal | Forbidden whenever generators, lemmas, or storage are shared (`CM-L081`). |
+| **AB-L112** | Shortcut retention reduced to BMC under multi-shortcut chains | Require single-shortcut bottleneck before applying BMC reduction (`FL146`). |
+| **AB-L113** | Monotonicity assumed under dispatch overhead or greedy rules | Check non-interference before assuming $A_1 \subseteq A_2 \implies \mathcal{C}(A_1) \subseteq \mathcal{C}(A_2)$. |
+| **AB-L114** | Antibody transported across a merely *sufficient* reduction | Require completeness + lower-bound transformer $\psi_\mu$ (`CM-L077`). |
+| **AB-L115** | Failed finite search treated as impossibility proof | Tag failure as $\mathcal{F}_{\mathrm{explored}}$ only; never promote to $\mathcal{F}$ (`FL152`). |
+| **AB-L116** | Scoped antibody applied after relaxing $p$, weakening $d$, or widening $\mathcal{F}$ | Re-verify soundness upon any relaxation outside $(d' \ge d, p' \le p_0, \mathcal{F}' \subseteq \mathcal{F})$. |
+| **AB-L117** | Stateful/rounding-barrier composition declared an operad | Verify arity-1 and partial-substitution associativity on cost transformers (`CM-L084`). |
+| **AB-L118** | Unqualified capability delta equated with learning | Include calibration, refutation, attribution, and Pareto trade-offs (`FL155`). |
+| **AB-L119** | Theorem-name inflation (naming implication as `iff`, bound as full theorem) | Match declaration name strictly to the proved statement (Section N). |
+
+---
+
+## M. Updated Foundational Gap Register
+
+- **`GAP-L068` — CLOSED:** Unrestricted shared-map poset realizability and minimum carrier size solved completely by **FL132** (and **FL144**).
+
+| ID | Open Foundational Problem | Scope / Why Open |
+|---|---|---|
+| **GAP-L079** | Approximability / parameterized complexity of partial-matrix preorder completion (`{0,1,?}`) | Proven NP-hard via Graph Coloring (**FL144**); tractability with dense $1$-entries or bounded treewidth unknown. |
+| **GAP-L080** | Tight approximability of Budgeted AND-OR Hypergraph Derivation Activation | Generalizes both BMC and Set Cover; bounds for bounded derivation depth/treewidth $k$ open. |
+| **GAP-L081** | Decidable syntactic fragments enforcing the black-box cost law | Needed for automatic quotient descent of shape morphisms modulo $\equiv_{D,P}$ (**FL150**). |
+| **GAP-L082** | Dynamic capability-frontier maintenance including revision/eviction cost $r_{\mathrm{rev}}$ | Static frontiers analyzed (**FL148**); online insertion/eviction trade-offs uncharacterized. |
+| **GAP-L083** | Complexity separation of `G-I` (fiber adequacy) vs. `G-II` (propagation / MUS extraction) | Unconditional query-complexity separation vs. poly-time $\mathcal{R}$ remains open (**FL154**). |
+| **GAP-L084** | Minimal sound certificate-extension calculus in bounded arithmetic fragments | Separating conservative speedup rules from external reflection obligations (**FL151**). |
+| **GAP-L085** | Formal epistemic justification status for prior restrictions | Distinguishing calibration learning from losing valid prior laws without an oracle (**FL141**). |
+| **GAP-L086** | Statistical/partial-sample analogue of `Learn` over partially observed $D_{\mathrm{unseen}}$ | Bridging deductive capability profiles to PAC/inductive generalization guarantees (**FL155**). |
+| **GAP-L087** | Non-circular formalization of encounter conditioning ($\mathrm{Attr}$) | Ruling out spurious trigger-randomness while admitting internal derivation & verified external input. |
+| **GAP-L088** | Canonical normal forms / saturation for capability-equivalent shapes on decidable fragments | Effective recognition & compression bounds for `[S]_{D,P}` (**FL149**). |
+| **GAP-L089** | Collective / stigmergic learning across asymmetric multi-agent access profiles | Shared $K_{\mathrm{pub}}$ where agents differ in $(O_i, G_i, C_i)$ (**FL155**). |
+| **GAP-L090** | Machine-checked Lean 4 compilation and integration with Aleph/CODA/LGGR | Requires installing/running `lean` and auditing against actual existing repo namespaces. |
+
+---
+
+## N. Lean 4 Formalization Candidates *(ALL **`UNCOMPILED`**)*
+
+No Lean 4 compiler is available in this environment. Every declaration below is **`UNCOMPILED`**, written in self-contained core Lean 4 (no speculative Mathlib imports), with zero `sorry`, zero `admit`, zero custom axioms, and strictly scoped theorem names (`AB-L119`). Reuse/align with existing Aleph/CODA/LGGR poset/set definitions during actual compilation (`GAP-L090`).
+
+```lean
+-- STATUS: ALL DECLARATIONS BELOW ARE UNCOMPILED (no Lean compiler in environment).
+-- Self-contained Lean 4 core; align with Aleph/CODA/LGGR types before merge.
+
+namespace Anomalon.F3_006
+
+-- 1. Exact upward budget admission regions (FL130 / FL142) — UNCOMPILED
+structure Poset (P : Type u) where
+  le       : P → P → Prop
+  le_refl  : ∀ p, le p p
+  le_trans : ∀ {a b c}, le a b → le b c → le a c
+  le_anti  : ∀ {a b}, le a b → le b a → a = b
+
+def upward {P : Type u} (po : Poset P) (S : P → Prop) (p : P) : Prop :=
+  ∃ q, S q ∧ po.le q p
+
+theorem upward_is_upper {P : Type u} (po : Poset P) (S : P → Prop)
+    {p₁ p₂ : P} (h : po.le p₁ p₂) (hu : upward po S p₁) : upward po S p₂ :=
+  let ⟨q, hq, hqp⟩ := hu
+  ⟨q, hq, po.le_trans hqp h⟩
+
+def ForcedTrue {P : Type u} (po : Poset P) (St Sf : P → Prop) (p : P) : Prop :=
+  upward po St p ∧ ¬ upward po Sf p
+
+def Ambiguous {P : Type u} (po : Poset P) (St Sf : P → Prop) (p : P) : Prop :=
+  upward po St p ∧ upward po Sf p
+
+theorem ambiguous_upper {P : Type u} (po : Poset P) (St Sf : P → Prop)
+    {p₁ p₂ : P} (h : po.le p₁ p₂) (ha : Ambiguous po St Sf p₁) :
+    Ambiguous po St Sf p₂ :=
+  ⟨upward_is_upper po St h ha.1, upward_is_upper po Sf h ha.2⟩
+
+theorem forcedTrue_order_convex {P : Type u} (po : Poset P) (St Sf : P → Prop)
+    {p₁ p₂ p₃ : P} (h12 : po.le p₁ p₂) (h23 : po.le p₂ p₃)
+    (hf1 : ForcedTrue po St Sf p₁) (hf3 : ForcedTrue po St Sf p₃) :
+    ForcedTrue po St Sf p₂ :=
+  ⟨upward_is_upper po St h12 hf1.1,
+   fun h2f => hf3.2 (upward_is_upper po Sf h23 h2f)⟩
+
+-- 2. Shared-map poset realizability & quotient injection (FL132 / FL144) — UNCOMPILED
+def SharedRealizable {I : Type u} (M : I → I → Bool) : Prop :=
+  ∃ (P : Type u) (po : Poset P) (c : I → P),
+    ∀ i j, M i j = true ↔ po.le (c i) (c j)
+
+def mutualSetoid {I : Type u} (M : I → I → Bool)
+    (hRefl : ∀ i, M i i = true)
+    (hTrans : ∀ {i j k}, M i j = true → M j k = true → M i k = true) : Setoid I where
+  r i j := M i j = true ∧ M j i = true
+  iseqv := {
+    refl  := fun i => ⟨hRefl i, hRefl i⟩
+    symm  := fun h => ⟨h.2, h.1⟩
+    trans := fun h1 h2 => ⟨hTrans h1.1 h2.1, hTrans h2.2 h1.2⟩
+  }
+
+theorem shared_map_poset_realizable_iff {I : Type u} (M : I → I → Bool) :
+    SharedRealizable M ↔
+      (∀ i, M i i = true) ∧
+      (∀ {i j k}, M i j = true → M j k = true → M i k = true) := by
+  constructor
+  · rintro ⟨P, po, c, h⟩
+    refine ⟨fun i => (h i i).mpr (po.le_refl (c i)), ?_⟩
+    intro i j k hij hjk
+    exact (h i k).mpr (po.le_trans ((h i j).mp hij) ((h j k).mp hjk))
+  · rintro ⟨hRefl, hTrans⟩
+    let s := mutualSetoid M hRefl hTrans
+    refine ⟨Quotient s, {
+      le := Quotient.lift₂ (fun i j => M i j = true) (by
+        intro i₁ j₁ i₂ j₂ hi hj
+        exact propext ⟨
+          fun h => hTrans hi.2 (hTrans h hj.1),
+          fun h => hTrans hi.1 (hTrans h hj.2)⟩),
+      le_refl := fun q => Quotient.inductionOn q (fun i => hRefl i),
+      le_trans := fun {a b c} => Quotient.inductionOn₃ a b c
+        (fun _ _ _ h1 h2 => hTrans h1 h2),
+      le_anti := fun {a b} => Quotient.inductionOn₂ a b
+        (fun _ _ h1 h2 => Quotient.sound ⟨h1, h2⟩)
+    }, Quotient.mk s, fun _ _ => Iff.rfl⟩
+
+theorem shared_map_quotient_injects {I P : Type u} (M : I → I → Bool)
+    (po : Poset P) (c : I → P)
+    (hReal : ∀ i j, M i j = true ↔ po.le (c i) (c j))
+    (hRefl : ∀ i, M i i = true)
+    (hTrans : ∀ {i j k}, M i j = true → M j k = true → M i k = true) :
+    let s := mutualSetoid M hRefl hTrans
+    ∃ ι : Quotient s → P, ∀ q₁ q₂, ι q₁ = ι q₂ → q₁ = q₂ := by
+  intro s
+  refine ⟨Quotient.lift c (fun i j h =>
+    po.le_anti ((hReal i j).mp h.1) ((hReal j i).mp h.2)), ?_⟩
+  intro q₁ q₂ hEq
+  refine Quotient.inductionOn₂ q₁ q₂ (fun i j h => ?_) hEq
+  exact Quotient.sound
+    ⟨(hReal i j).mpr (h ▸ po.le_refl (c i)),
+     (hReal j i).mpr (h ▸ po.le_refl (c i))⟩
+
+-- 3. Minimal support ↔ MIC bijection under feasible E ∪ R (FL141) — UNCOMPILED
+def Sub {α : Type u} (A B : α → Prop) : Prop := ∀ x, A x → B x
+
+def Sat {H I : Type u} (E : H → Prop) (r : I → H → Prop) (S : I → Prop) : Prop :=
+  ∃ h, E h ∧ ∀ i, S i → r i h
+
+def Entails {H I : Type u} (E : H → Prop) (r : I → H → Prop)
+    (S : I → Prop) (φ : H → Prop) : Prop :=
+  ∀ h, E h → (∀ i, S i → r i h) → φ h
+
+def addNeg {I : Type u} (S : I → Prop) : Option I → Prop
+  | none   => True
+  | some i => S i
+
+def optPred {H I : Type u} (r : I → H → Prop) (φ : H → Prop) : Option I → H → Prop
+  | none,   h => ¬ φ h
+  | some i, h => r i h
+
+theorem entails_iff_not_sat_addNeg {H I : Type u} (E : H → Prop)
+    (r : I → H → Prop) (S : I → Prop) (φ : H → Prop) :
+    Entails E r S φ ↔ ¬ Sat E (optPred r φ) (addNeg S) := by
+  constructor
+  · intro hEnt ⟨h, hE, hAll⟩
+    have hNeg : ¬ φ h := hAll none trivial
+    have hPos : φ h := hEnt h hE (fun i hi => hAll (some i) hi)
+    exact hNeg hPos
+  · intro hUnsat h hE hS
+    by_cases hφ : φ h
+    · exact hφ
+    · exfalso
+      apply hUnsat
+      refine ⟨h, hE, fun o ho => ?_⟩
+      cases o with
+      | none   => exact hφ
+      | some i => exact hS i ho
+
+def IsMinSupport {H I : Type u} (E : H → Prop) (r : I → H → Prop)
+    (R : I → Prop) (φ : H → Prop) (S : I → Prop) : Prop :=
+  Sub S R ∧ Entails E r S φ ∧
+  ∀ T, Sub T S → Entails E r T φ → Sub S T
+
+def IsMIC {H I : Type u} (E : H → Prop) (r : I → H → Prop)
+    (R : I → Prop) (φ : H → Prop) (M : Option I → Prop) : Prop :=
+  Sub M (addNeg R) ∧ ¬ Sat E (optPred r φ) M ∧
+  ∀ N, Sub N M → ¬ Sat E (optPred r φ) N → Sub M N
+
+theorem minimal_support_iff_mic_of_feasible {H I : Type u}
+    (E : H → Prop) (r : I → H → Prop) (R : I → Prop) (φ : H → Prop)
+    (S : I → Prop) (hFeas : Sat E r R) :
+    IsMinSupport E r R φ S ↔ IsMIC E r R φ (addNeg S) := by
+  constructor
+  · rintro ⟨hSR, hEnt, hMin⟩
+    refine ⟨?_, (entails_iff_not_sat_addNeg E r S φ).mp hEnt, ?_⟩
+    · intro o ho; cases o with
+      | none   => trivial
+      | some i => exact hSR i ho
+    · intro N hNsub hNunsat
+      have hNone : N none := by
+        by_cases hn : N none
+        · exact hn
+        · exfalso
+          obtain ⟨h, hE, hR⟩ := hFeas
+          apply hNunsat
+          refine ⟨h, hE, fun o ho => ?_⟩
+          cases o with
+          | none   => exact absurd ho hn
+          | some i => exact hR i (hSR i (hNsub (some i) ho))
+      let T : I → Prop := fun i => N (some i)
+      have hTS : Sub T S := fun i hi => hNsub (some i) hi
+      have hTadd : addNeg T = N := by
+        funext o; cases o with
+        | none   => exact propext ⟨fun _ => hNone, fun _ => trivial⟩
+        | some i => rfl
+      have hTent : Entails E r T φ :=
+        (entails_iff_not_sat_addNeg E r T φ).mpr (hTadd.symm ▸ hNunsat)
+      have hST : Sub S T := hMin T hTS hTent
+      intro o ho; cases o with
+      | none   => exact hNone
+      | some i => exact hST i ho
+  · rintro ⟨hSubR, hUnsat, hMin⟩
+    refine ⟨fun i hi => hSubR (some i) hi,
+            (entails_iff_not_sat_addNeg E r S φ).mpr hUnsat, ?_⟩
+    intro T hTS hTent
+    have hNsub : Sub (addNeg T) (addNeg S) := by
+      intro o ho; cases o with
+      | none   => trivial
+      | some i => exact hTS i ho
+    have hNunsat : ¬ Sat E (optPred r φ) (addNeg T) :=
+      (entails_iff_not_sat_addNeg E r T φ).mp hTent
+    have hBack := hMin (addNeg T) hNsub hNunsat
+    exact fun i hi => hBack (some i) hi
+
+-- 4. Correct maximal skeleton completion (FL136) — UNCOMPILED
+-- CardLe is parameterized abstractly so no Finset dependency is assumed.
+def DownClosed {V : Type u} (K : (V → Prop) → Prop) : Prop :=
+  ∀ {s t}, Sub t s → K s → K t
+
+def KMax {V : Type u} (K₀ : (V → Prop) → Prop) (CardLe : (V → Prop) → Nat → Prop)
+    (k : Nat) (s : V → Prop) : Prop :=
+  ∀ t, Sub t s → CardLe t (k + 1) → K₀ t
+
+theorem kMax_downClosed {V : Type u} (K₀ : (V → Prop) → Prop)
+    (CardLe : (V → Prop) → Nat → Prop) (k : Nat) :
+    DownClosed (KMax K₀ CardLe k) := by
+  intro s t hts hs u hut huCard
+  exact hs u (fun x hx => hts x (hut x hx)) huCard
+
+theorem kMax_skeleton_iff {V : Type u} (K₀ : (V → Prop) → Prop)
+    (CardLe : (V → Prop) → Nat → Prop) (k : Nat)
+    (hDC₀ : DownClosed K₀) {s : V → Prop} (hCard : CardLe s (k + 1)) :
+    KMax K₀ CardLe k s ↔ K₀ s :=
+  ⟨fun h => h s (fun _ hx => hx) hCard,
+   fun hs _ hts _ => hDC₀ hts hs⟩
+
+theorem kMax_contains_every_extension {V : Type u}
+    (K₀ K : (V → Prop) → Prop) (CardLe : (V → Prop) → Nat → Prop) (k : Nat)
+    (hDC : DownClosed K)
+    (hSkel : ∀ t, CardLe t (k + 1) → (K t ↔ K₀ t))
+    {s : V → Prop} (hs : K s) :
+    KMax K₀ CardLe k s :=
+  fun t hts htCard => (hSkel t htCard).mp (hDC hts hs)
+
+-- 5. Nat-cost admission equivalence (FL133) — UNCOMPILED
+def CapB {G D T : Type u} (valid : G → T → D → Prop) (cost : T → Nat)
+    (g : G) (B : Nat) (d : D) : Prop :=
+  ∃ t, valid g t d ∧ cost t ≤ B
+
+def HasMinCost {G D T : Type u} (valid : G → T → D → Prop) (cost : T → Nat)
+    (g : G) (d : D) (n : Nat) : Prop :=
+  (∃ t, valid g t d ∧ cost t = n) ∧ ∀ t, valid g t d → n ≤ cost t
+
+theorem capB_eq_iff_same_min_cost {G D T : Type u}
+    (valid : G → T → D → Prop) (cost : T → Nat) (g₁ g₂ : G)
+    (hAttain : ∀ g d, (∃ t, valid g t d) → ∃ n, HasMinCost valid cost g d n) :
+    (∀ B d, CapB valid cost g₁ B d ↔ CapB valid cost g₂ B d) ↔
+    (∀ d n, HasMinCost valid cost g₁ d n ↔ HasMinCost valid cost g₂ d n) := by
+  constructor
+  · intro hCap d n
+    have aux : ∀ a b, (∀ B, CapB valid cost a B d ↔ CapB valid cost b B d) →
+        HasMinCost valid cost a d n → HasMinCost valid cost b d n := by
+      intro a b hAB ⟨⟨ta, hva, hca⟩, hLb⟩
+      have hB : CapB valid cost b n d := (hAB n).mp ⟨ta, hva, hca ▸ Nat.le_refl n⟩
+      obtain ⟨tb, hvb, hcb⟩ := hB
+      have hge : ∀ t, valid b t d → n ≤ cost t := by
+        intro t hv
+        by_cases hle : cost t ≤ n
+        · obtain ⟨ta', hva', hca'⟩ := (hAB (cost t)).mpr ⟨t, hv, Nat.le_refl _⟩
+          exact Nat.le_trans (hLb ta' hva') hca'
+        · exact Nat.le_of_not_ge hle
+      exact ⟨⟨tb, hvb, Nat.le_antisymm hcb (hge tb hvb)⟩, hge⟩
+    exact ⟨aux g₁ g₂ (fun B => hCap B d), aux g₂ g₁ (fun B => (hCap B d).symm)⟩
+  · intro hMin B d
+    have fwd : ∀ a b, (∀ n, HasMinCost valid cost a d n ↔ HasMinCost valid cost b d n) →
+        CapB valid cost a B d → CapB valid cost b B d := by
+      intro a b hAB ⟨ta, hva, hca⟩
+      obtain ⟨m, hm⟩ := hAttain a d ⟨ta, hva⟩
+      have hm_le_B : m ≤ B := Nat.le_trans (hm.2 ta hva) hca
+      obtain ⟨⟨tb, hvb, hcb⟩, _⟩ := (hAB m).mp hm
+      exact ⟨tb, hvb, hcb ▸ hm_le_B⟩
+    exact ⟨fwd g₁ g₂ (hMin d), fwd g₂ g₁ (fun n => (hMin d n).symm)⟩
+
+-- 6. Complementary capability separation witness (FL134) — UNCOMPILED
+inductive CEdge | a | b
+inductive CState | s0 | s1 | s2
+
+inductive Step (A : CEdge → Prop) : CState → CState → Prop
+  | stepA : A .a → Step A .s0 .s1
+  | stepB : A .b → Step A .s1 .s2
+
+inductive Reach (A : CEdge → Prop) : CState → CState → Prop
+  | refl (x) : Reach A x x
+  | cons {x y z} : Step A x y → Reach A y z → Reach A x z
+
+theorem not_reach_only_a : ¬ Reach (fun e => e = .a) .s0 .s2 := by
+  intro h
+  cases h with
+  | cons s1 r1 =>
+    cases s1
+    cases r1 with
+    | cons s2 _ =>
+      cases s2 with
+      | stepB hb => cases hb
+
+theorem not_reach_only_b : ¬ Reach (fun e => e = .b) .s0 .s2 := by
+  intro h
+  cases h with
+  | cons s1 _ =>
+    cases s1 with
+    | stepA ha => cases ha
+
+theorem reach_both_ab : Reach (fun _ => True) .s0 .s2 :=
+  .cons (.stepA trivial) (.cons (.stepB trivial) (.refl .s2))
+
+-- 7. Joint discovery demand identification (FL135) — UNCOMPILED
+def Identifies {W T Y : Type u} (tests : T → Prop) (obs : T → W → Y)
+    {Q : Type u} (q : W → Q) : Prop :=
+  ∀ w₁ w₂, (∀ t, tests t → obs t w₁ = obs t w₂) → q w₁ = q w₂
+
+theorem identifies_joint_iff {W T Y Q F : Type u}
+    (tests : T → Prop) (obs : T → W → Y) (q : W → Q) (f : W → F) :
+    Identifies tests obs (fun w => (q w, f w)) ↔
+      Identifies tests obs q ∧ Identifies tests obs f :=
+  ⟨fun h => ⟨fun w₁ w₂ ht => congrArg Prod.fst (h w₁ w₂ ht),
+             fun w₁ w₂ ht => congrArg Prod.snd (h w₁ w₂ ht)⟩,
+   fun ⟨hq, hf⟩ w₁ w₂ ht => Prod.ext (hq w₁ w₂ ht) (hf w₁ w₂ ht)⟩
+
+-- 8. Scoped capability equivalence (FL140) — UNCOMPILED
+def CapEquiv {S D P : Type u} (dom : D → Prop)
+    (Γ : S → D → P → Prop) (s₁ s₂ : S) : Prop :=
+  ∀ d, dom d → ∀ p, Γ s₁ d p ↔ Γ s₂ d p
+
+theorem capEquiv_equivalence {S D P : Type u} (dom : D → Prop)
+    (Γ : S → D → P → Prop) : Equivalence (CapEquiv dom Γ) where
+  refl  := fun _ _ _ _ => Iff.rfl
+  symm  := fun h d hd p => (h d hd p).symm
+  trans := fun h1 h2 d hd p => (h1 d hd p).trans (h2 d hd p)
+
+-- 9. Sound costed shape morphisms & exact category laws (FL150) — UNCOMPILED
+structure ShapeIface where
+  D   : Type u
+  Sol : Type u
+  P   : Type u
+  po  : Poset P
+  sat : Sol → D → P → Prop
+  mono : ∀ {y d p₁ p₂}, po.le p₁ p₂ → sat y d p₁ → sat y d p₂
+
+structure ShapeMor (X Y : ShapeIface) where
+  tau      : X.D → Y.D
+  rho      : X.D → Y.Sol → X.Sol
+  phi      : Y.P → X.P
+  phi_mono : ∀ {p₁ p₂}, Y.po.le p₁ p₂ → X.po.le (phi p₁) (phi p₂)
+  sound    : ∀ d y p, Y.sat y (tau d) p → X.sat (rho d y) d (phi p)
+
+def ShapeMor.id (X : ShapeIface) : ShapeMor X X where
+  tau      := fun d => d
+  rho      := fun _ y => y
+  phi      := fun p => p
+  phi_mono := fun h => h
+  sound    := fun _ _ _ h => h
+
+def ShapeMor.comp {X Y Z : ShapeIface}
+    (μ : ShapeMor X Y) (ν : ShapeMor Y Z) : ShapeMor X Z where
+  tau      := fun d => ν.tau (μ.tau d)
+  rho      := fun d z => μ.rho d (ν.rho (μ.tau d) z)
+  phi      := fun p => μ.phi (ν.phi p)
+  phi_mono := fun h => μ.phi_mono (ν.phi_mono h)
+  sound    := fun d z p h => μ.sound d (ν.rho (μ.tau d) z) (ν.phi p)
+                             (ν.sound (μ.tau d) z p h)
+
+theorem shapeMor_id_comp {X Y : ShapeIface} (μ : ShapeMor X Y) :
+    ShapeMor.comp (ShapeMor.id X) μ = μ := rfl
+
+theorem shapeMor_comp_id {X Y : ShapeIface} (μ : ShapeMor X Y) :
+    ShapeMor.comp μ (ShapeMor.id Y) = μ := rfl
+
+theorem shapeMor_comp_assoc {W X Y Z : ShapeIface}
+    (μ : ShapeMor W X) (ν : ShapeMor X Y) (ξ : ShapeMor Y Z) :
+    ShapeMor.comp (ShapeMor.comp μ ν) ξ =
+      ShapeMor.comp μ (ShapeMor.comp ν ξ) := rfl
+
+-- 10. Sound, truth-conservative certificate-language extension (FL151) — UNCOMPILED
+structure CertSys (D Π : Type u) where
+  holds : D → Prop
+  chk   : D → Π → Prop
+  sound : ∀ d π, chk d π → holds d
+
+def CertSys.certifiable {D Π : Type u} (C : CertSys D Π) (d : D) : Prop :=
+  ∃ π, C.chk d π
+
+def CertSys.extend {D Π : Type u} (C : CertSys D Π)
+    (extra : D → Π → Prop) (hExtra : ∀ d π, extra d π → C.holds d) :
+    CertSys D Π where
+  holds := C.holds
+  chk   := fun d π => C.chk d π ∨ extra d π
+  sound := fun d π h => h.elim (C.sound d π) (hExtra d π)
+
+theorem certSys_extend_monotone {D Π : Type u} (C : CertSys D Π)
+    (extra : D → Π → Prop) (hExtra : ∀ d π, extra d π → C.holds d)
+    (d : D) (h : C.certifiable d) :
+    (C.extend extra hExtra).certifiable d :=
+  let ⟨π, hπ⟩ := h
+  ⟨π, Or.inl hπ⟩
+
+end Anomalon.F3_006
+```
+
+---
+
+## O. The Single Strongest Next Mathematical Question
+
+We now have an exact separation between:
+- **Aleph IR** (what structure must survive compression: joint hitting sets across `R0–R7`, **FL156**),
+- **Solution shapes** (equivalence classes preserving budgeted capability, transferring along the category `Shp` of costed shape morphisms, **FL149–FL150**), and
+- **Anomalon** (encounter-mediated, provenance-tagged Pareto revision over `(Run, Cert, Refute, Calib, Prov, Acq)`, **FL155**),
+
+along with three tightly coupled open bottlenecks: **uncomputability of optimality without independent refutation certificates (FL148, FL151)**, **non-circular encounter attribution (GAP-L087)**, and **distinguishing genuine epistemic calibration from loss of valid prior laws (GAP-L085)**.
+
+Those three converge on a single question that should govern **Investigation 007**:
+
+> **Under what weakest resource-bounded interface can a system *internally* certify — without an external oracle — that an encounter-mediated revision $K \to K'$ both (i) expanded its higher-order acquisition frontier $\Gamma^{(1)}$ (or recalibrated an unjustified restriction) and (ii) preserved soundness and lower-bound integrity on protected demands, rather than trading unmeasured risk or silent assumption-relaxation for apparent progress?**
+
+Answering that question separates **self-certifying structural learning** from mere unverified heuristic drift — independently of learner substrate, implementation language, or any premature claim of a minimal generator basis.
+
+---
+
+## response and prompt 5
+
+# Foundations III — Review 6
+
+## 1. Overall verdict
+
+Investigation 006 is a substantial consolidation of the Anomalon programme. Gemini is beginning to connect the mathematics of **retention, structural recognition, executable capability, verification, and learning itself**.
+
+The strongest developments are:
+
+- Exact attribution of mathematical necessity to admitted restrictions.
+- Resource-dependent capability frontiers.
+- Structural solution shapes defined by capability equivalence rather than stored syntax.
+- Costed transformations between solution shapes.
+- Complementary value of retained mathematical constructions.
+- Separation of certificate existence, verification, discovery and optimality.
+- Higher-order acquisition: learning something that changes the ability to learn subsequently.
+
+However, there are still mathematical errors, including an incorrect minimum-chain theorem, an incorrect query-complexity lower bound, and several claims of equivalence that establish only sufficient conditions.
+
+Gemini reports exact Python experiments but explicitly states that the Lean remains uncompiled. It also did not have the complete original Investigation 005 source available. 
+
+**Verdict: retain the investigation, repair the defects below, and advance. Do not yet consolidate FL141–FL156 into Aleph as established results without individual verification.**
+
+---
+
+# 2. Result ledger
+
+| Result | Verdict | Assessment |
+|---|---|---|
+| FL141 | REPAIR | Minimal-support calculus is valuable, but the infeasible-family decomposition is false. |
+| FL142 | RETAIN WITH REPAIR | Strong wqo characterization; minor order-theoretic errors. |
+| FL143 | RETAIN | Exact minimum-lattice theorem is particularly valuable. |
+| FL144 | REPAIR | Minimum-chain SCC claim is false; graph-coloring reduction survives. |
+| FL145 | RESTRICT | Conservativity distinctions are useful; several implications require additional assumptions. |
+| FL146 | RETAIN WITH REPAIR | Complementarity and maximum-coverage boundary are strong. |
+| FL147 | RETAIN | Individual reconstruction, support detection and aggregation remain distinct. |
+| FL148 | REPAIR | Finite resource frontiers are sound; compositional reconstruction needs stronger hypotheses. |
+| FL149 | DEVELOP | Capability equivalence is promising but not automatically a compositional equivalence. |
+| FL150 | REPAIR | Category construction is valuable; quotient descent and failure transport are incomplete. |
+| FL151 | REPAIR | Certificate distinctions survive; permutation query lower bound is incorrect. |
+| FL152 | REPAIR | Scoped exclusions are useful; transport iff is too strong. |
+| FL153 | REPAIR | Higher-order acquisition is important; existential and worst-case acquisition are conflated. |
+| FL154 | RETAIN AS RESEARCH | Generator reconstruction audits are preferable to premature irreducibility claims. |
+| FL155 | DEVELOP | Learning as multidimensional revision is promising but attribution remains unresolved. |
+| FL156 | REPAIR | Joint retention requires complete derivations, not merely hitting derivations. |
+
+---
+
+# 3. FL141 — Minimal support has another defect
+
+Gemini claims that when the complete restriction family is infeasible, removing the distinguished negated-query index from every minimal inconsistent core recovers exactly the minimal supports of the query. 
+
+This is false.
+
+Consider:
+
+\[
+E=\varnothing,\qquad
+R=\{p,\neg p\},\qquad
+\varphi=p.
+\]
+
+Introduce the distinguished occurrence:
+
+\[
+\star=\neg\varphi=\neg p.
+\]
+
+The minimal inconsistent cores are:
+
+\[
+\{p,\neg p\},
+\qquad
+\{p,\star\}.
+\]
+
+Removing \(\star\) produces:
+
+\[
+\{p,\neg p\},
+\qquad
+\{p\}.
+\]
+
+But the only minimal support of \(p\) is:
+
+\[
+\{p\}.
+\]
+
+The first set is not a minimal support.
+
+## FL157 — Correct general support-core correspondence
+
+**PROVED.**
+
+Let \(\mathcal M\) be the family of minimal inconsistent cores in the augmented indexed restriction family.
+
+Define:
+
+\[
+\pi(M)=M\setminus\{\star\}.
+\]
+
+For a finite restriction family:
+
+\[
+\boxed{
+\mathsf{Supp}_E(\varphi)
+=
+\min_{\subseteq}
+\{\pi(M):M\in\mathcal M\}
+}
+\]
+
+The final minimization is necessary.
+
+**Proof.** Every projected core entails \(\varphi\), either genuinely or vacuously. Conversely, every supporting restriction set \(S\) makes \(S\cup\{\star\}\) inconsistent and therefore contains an augmented minimal inconsistent core whose projection lies inside \(S\). Taking inclusion-minimal elements establishes equality.
+
+### Further correction
+
+Indispensability must be defined only when the complete restriction family entails the proposition.
+
+Otherwise:
+
+\[
+\mathsf{Supp}_E(\varphi)=\varnothing,
+\]
+
+and universal membership across an empty support family becomes vacuous.
+
+**AB-L120:** Projection of a minimal object need not preserve minimality.
+
+This antibody is directly relevant to LGGR, CODA and Aleph IR.
+
+---
+
+# 4. FL143 — One of the strongest results in this investigation
+
+Gemini establishes that the formal concept lattice is not merely a canonical construction: it is a minimum-cardinality finite lattice realizing the supplied incidence matrix. 
+
+For the generalized crown:
+
+\[
+M_n(i,j)=\mathbf 1_{i\ne j},
+\]
+
+we obtain:
+
+| Admitted representation | Minimum carrier size |
+|---|---:|
+| Arbitrary relation | \(n\) |
+| Preorder, \(n\ge3\) | \(2n\) |
+| Poset, \(n\ge3\) | \(2n\) |
+| Finite lattice | \(2^n\) |
+
+This gives us something considerably stronger than a generic claim that abstraction introduces overhead.
+
+**A mathematical language can impose an exact, provable representation tax.**
+
+The lattice is optimal within its language. The language itself is expensive relative to the original incidence demand.
+
+## FL158 — Nested-language representation tax
+
+**PROVED.**
+
+Let:
+
+\[
+L_1\subseteq L_2
+\]
+
+be admitted representation families with a common cost function and a common realization contract.
+
+Define:
+
+\[
+m_L(D)=
+\inf_{h\in\operatorname{Real}_L(D)}c(h).
+\]
+
+Then:
+
+\[
+m_{L_2}(D)\le m_{L_1}(D).
+\]
+
+Where both minima are finite, the language-induced tax is:
+
+\[
+\tau_{L_1\mid L_2}(D)
+=
+m_{L_1}(D)-m_{L_2}(D).
+\]
+
+For nested families:
+
+\[
+L_1\subseteq L_2\subseteq L_3,
+\]
+
+the taxes telescope:
+
+\[
+\tau_{L_1\mid L_3}
+=
+\tau_{L_1\mid L_2}
++
+\tau_{L_2\mid L_3}.
+\]
+
+This does not establish that the least expensive language is preferable for every subsequent demand. Additional structure may purchase new operations, composition laws or verification capabilities.
+
+### Implication for Aleph
+
+We should distinguish:
+
+| Cost | Source |
+|---|---|
+| Demand cost | Structure necessary to satisfy the original demand |
+| Language tax | Additional structure required by the chosen language |
+| Implementation overhead | Inefficiency within that language |
+| Retention cost | Cost of preserving reusable mathematical structure |
+| Verification cost | Cost of establishing that the construction is valid |
+
+This is a useful mathematical foundation for deciding what Aleph should retain.
+
+---
+
+# 5. FL144 — The minimum-chain theorem is false
+
+Gemini claims that the minimum chain size for the one-way realization:
+
+\[
+M(i,j)=1\Longrightarrow c(i)\le c(j)
+\]
+
+equals the number of strongly connected components. 
+
+But a constant map into a singleton chain satisfies every such implication.
+
+## FL159 — Three different chain realization problems
+
+**PROVED.**
+
+For a nonempty finite directed graph:
+
+| Requirement | Minimum chain size |
+|---|---:|
+| Every edge preserves weak order | \(1\) |
+| Distinct SCCs must receive distinct values | Number of SCCs |
+| Every inter-SCC edge strictly increases | Longest path in the condensation DAG, counted in vertices |
+
+The third construction assigns each SCC its maximum predecessor-path length.
+
+These are three distinct demands.
+
+The original theorem silently introduces a distinction-preservation requirement absent from its statement.
+
+That is precisely the foundational mistake Anomalon is intended to identify.
+
+**AB-L121:** Do not introduce injectivity or distinction preservation into a weak realization contract without declaring it.
+
+The partial-preorder completion and graph-coloring reduction should be retained.
+
+---
+
+# 6. The deeper problem with structural solution shapes
+
+FL149 defines a structural solution shape through equality of capability profiles:
+
+\[
+S_1\equiv S_2
+\iff
+\forall d,p,\;
+\Gamma_{S_1}(d,p)=\Gamma_{S_2}(d,p).
+\]
+
+This is an excellent starting point. 
+
+However, it does not yet establish the mathematical object we need.
+
+Two constructions can solve precisely the same isolated demands at precisely the same cost while having different capabilities when composed with other constructions.
+
+## FL160 — Isolated capability equivalence is not compositional equivalence
+
+**PROVED by finite counterexample.**
+
+Let the protected demand be to produce an acceptable value:
+
+\[
+A=\{a,b\}.
+\]
+
+Consider two constructions:
+
+\[
+S_1(*)=a,\qquad S_2(*)=b.
+\]
+
+Both cost one operation. Both satisfy the demand.
+
+Therefore:
+
+\[
+S_1\equiv S_2
+\]
+
+under the isolated Boolean capability profile.
+
+Now introduce an admitted continuation:
+
+\[
+T(a)=\mathsf{Success},
+\qquad
+T(b)=\mathsf{Failure}.
+\]
+
+Then:
+
+\[
+T\circ S_1\not\equiv T\circ S_2.
+\]
+
+Thus isolated capability equivalence is not necessarily a congruence under composition.
+
+### Why this matters
+
+Suppose Aleph IR identifies two mathematical constructions as equivalent and deletes one.
+
+If their differences are observable by later constructions, that deletion can destroy a future capability even though every presently tested isolated demand remains satisfied.
+
+This is another LGGR obstruction.
+
+Local equivalence does not automatically globalize under composition.
+
+## FL161 — Contextual solution-shape equivalence
+
+**DEFINED.**
+
+Let \(\mathcal C\) be an admitted family of well-typed computational contexts.
+
+Define:
+
+\[
+S_1\equiv_{\mathcal C,D,P}S_2
+\]
+
+if and only if:
+
+\[
+\forall C\in\mathcal C,\;
+\forall d\in D,\;
+\forall p\in P,
+\]
+
+\[
+\Gamma_{C[S_1]}(d,p)
+=
+\Gamma_{C[S_2]}(d,p).
+\]
+
+If the context family contains identities and is closed under well-typed context composition, this equivalence is preserved by admitted contexts.
+
+**PROVED.**
+
+For any admitted context \(T\), testing \(T[S_1]\) and \(T[S_2]\) under \(C\) is equivalent to testing \(S_1,S_2\) under the composite context \(C[T[-]]\).
+
+The assumed closure supplies that context.
+
+### Consequence
+
+We now have several distinct notions of shape equivalence:
+
+| Equivalence | Preserves |
+|---|---|
+| Logical | Mathematical truth |
+| Extensional | Input-output behaviour |
+| Budgeted | Isolated resource-bounded capability |
+| Contextual | Capability under admitted composition |
+| Verification-relative | Required certification behaviour |
+| Acquisition-relative | Ability to acquire subsequent capabilities |
+
+These are comparison dimensions, not necessarily a strict hierarchy.
+
+**Contextual capability equivalence is the more appropriate candidate for compositional retention in Aleph IR.**
+
+---
+
+# 7. FL150 — Shape morphisms need stronger resource contracts
+
+Gemini's proposed category of costed reductions is valuable. It separates input translation, output reconstruction, resource transformation and optional certificate transport. 
+
+The distinction between two resource transformers is especially important:
+
+\[
+\phi:P_2\to P_1
+\]
+
+for positive solution transport, and:
+
+\[
+\psi:P_1\to P_2
+\]
+
+for the completeness condition supporting negative transport.
+
+These need not be inverses.
+
+However, the proposed black-box cost law is insufficient for descent to shape equivalence classes.
+
+The counterexample in FL160 demonstrates why: equal execution costs do not guarantee equal continuation behaviour.
+
+## FL162 — Exact quotient-descent criterion
+
+**PROVED.**
+
+Let:
+
+\[
+F:X\to Y
+\]
+
+be a transformation between presentation families, with equivalences \(\sim_X,\sim_Y\).
+
+A well-defined induced transformation:
+
+\[
+\overline F:X/{\sim_X}\to Y/{\sim_Y}
+\]
+
+satisfying:
+
+\[
+\overline F([x])=[F(x)]
+\]
+
+exists if and only if:
+
+\[
+x\sim_X x'
+\Longrightarrow
+F(x)\sim_Y F(x').
+\]
+
+The black-box cost law can be part of a sufficient condition, but it does not replace this criterion.
+
+### Additional defects in FL150
+
+- Failure certificates may depend explicitly on the source and target budgets. The transport function must accommodate that dependence.
+- Budget-preserving morphisms with a fixed resource poset form a subcategory on the corresponding objects, not automatically a wide subcategory of every heterogeneous-resource interface.
+- The colored operad requires precise multi-input demand semantics, not merely functions combining valid outputs.
+- Approximate transfer needs a typed error model and explicit composition laws.
+
+**AB-L122:** Equality of resource costs does not establish contextual substitutability.
+
+---
+
+# 8. FL151 — Certificate generation lower bound
+
+Gemini claims that finding the inverse image of a target under an unknown permutation requires \(n\) queries in the worst case. 
+
+This is false when the permutation promise is trusted.
+
+After querying \(n-1\) inputs without finding the target, the remaining input must be its inverse image.
+
+## FL163 — Exact promised-permutation acquisition cost
+
+**PROVED.**
+
+Let:
+
+\[
+f:[n]\to[n]
+\]
+
+be an unknown permutation, accessible through point queries.
+
+Given \(y\), the deterministic worst-case query complexity of finding:
+
+\[
+x=f^{-1}(y)
+\]
+
+is:
+
+\[
+\boxed{n-1}
+\]
+
+for \(n\ge1\).
+
+**Upper bound:** Query all but one input. If none returns \(y\), output the remaining input.
+
+**Lower bound:** After fewer than \(n-1\) unsuccessful queries, at least two inputs remain unqueried. Two permutations consistent with the transcript can place \(y\) at different remaining inputs.
+
+If the result must additionally contain a directly observed query receipt:
+
+\[
+f(x)=y,
+\]
+
+the worst-case cost becomes \(n\).
+
+This produces a stronger result than Gemini's original claim.
+
+| Demand | Worst-case queries |
+|---|---:|
+| Infer the inverse using the permutation promise | \(n-1\) |
+| Obtain a direct positive observation | \(n\) |
+| Check a supplied candidate | \(1\) |
+
+The distinction is between **deductive acquisition and direct observational certification**.
+
+This is another example of a resource cost introduced by a protected verification demand rather than by the answer itself.
+
+---
+
+# 9. FL156 — Aleph IR retention is not a hitting-set problem in general
+
+Gemini correctly recognizes that deleting every logically redundant declaration can destroy budgeted executable capability.
+
+However, its proposed retention condition refers to hitting protected derivation hyperpaths. Pasted text(20261229-014919).txt
+
+Hitting a derivation is not sufficient to preserve it.
+
+Suppose:
+
+\[
+a\land b\Longrightarrow d.
+\]
+
+Retaining only \(a\) intersects the derivation support but does not reconstruct \(d\).
+
+## FL164 — Exact finite derivation-retention theorem
+
+**PROVED under fixed, non-interfering derivation semantics.**
+
+Let \(U\) be a finite declaration universe.
+
+For each protected demand \(d\), let:
+
+\[
+\mathcal M_d\subseteq 2^U
+\]
+
+be the family of inclusion-minimal declaration supports sufficient to reconstruct \(d\) within its protected resource contract.
+
+A retained corpus \(K\subseteq U\) preserves every protected demand if and only if:
+
+\[
+\boxed{
+\forall d\in D,\;
+\exists M\in\mathcal M_d,\;
+M\subseteq K
+}
+\]
+
+Equivalently, with Boolean retention variables \(x_u\):
+
+\[
+\bigwedge_{d\in D}
+\left(
+\bigvee_{M\in\mathcal M_d}
+\bigwedge_{u\in M}x_u
+\right).
+\]
+
+This is a monotone Boolean retention problem with nested AND-OR structure.
+
+A weighted optimization is:
+
+\[
+\min_{K\subseteq U}\sum_{u\in K}w(u)
+\]
+
+subject to the retention condition.
+
+### Dual hitting-set formulation
+
+A hitting-set formulation does exist, but it is obtained from the dual obstruction family.
+
+Let:
+
+\[
+\mathcal F_d
+=
+\max_{\subseteq}
+\{A\subseteq U:A\text{ cannot reconstruct }d\}.
+\]
+
+Then:
+
+\[
+K\text{ reconstructs }d
+\iff
+\forall F\in\mathcal F_d,\;
+K\cap(U\setminus F)\ne\varnothing.
+\]
+
+The distinction is:
+
+- Preserve at least one complete sufficient derivation.
+- Hit every maximal-failure complement.
+
+Do not hit arbitrary successful derivations.
+
+**AB-L123:** A retained corpus must contain a sufficient support, not merely intersect one.
+
+This should be a principal theorem of Aleph IR.
+
+---
+
+# 10. Learning to learn: FL153 contains the most consequential unresolved issue
+
+Gemini introduces:
+
+\[
+\Gamma^{(1)}_{K,M}(D,p_a,p_r)
+=
+\mathbf1[
+\exists e:
+M^*(K,e)\text{ satisfies }(D,p_r)
+].
+\]
+
+It then uses worst-case identification costs to establish a separation between acquisition mechanisms.
+
+But the definition quantifies existentially over encounter traces, while the example uses worst-case guarantees.
+
+These are different mathematical objects.
+
+## FL165 — Four acquisition modalities
+
+**DEFINED.**
+
+Let \(\Pi\) be admitted acquisition policies, \(W\) possible worlds, and:
+
+\[
+\mathsf{Good}(\pi,w,B)
+\]
+
+mean that policy \(\pi\) acquires the protected capability within budget \(B\) in world \(w\).
+
+We can distinguish:
+
+\[
+A_{\exists\exists}(B)
+=
+\exists\pi\exists w\;\mathsf{Good}(\pi,w,B),
+\]
+
+\[
+A_{\forall\exists}(B)
+=
+\forall w\exists\pi\;\mathsf{Good}(\pi,w,B),
+\]
+
+\[
+A_{\exists\forall}(B)
+=
+\exists\pi\forall w\;\mathsf{Good}(\pi,w,B).
+\]
+
+For a supplied policy:
+
+\[
+A_{\pi,\forall}(B)
+=
+\forall w\;\mathsf{Good}(\pi,w,B).
+\]
+
+These distinguish possible acquisition, world-dependent acquisition, uniform guaranteed acquisition and the performance of a particular acquisition mechanism.
+
+## FL166 — Exact quantifier separation
+
+**PROVED.**
+
+Let:
+
+\[
+W=\{0,1\},
+\]
+
+with two policies:
+
+\[
+\pi_0:\text{ output }0,
+\qquad
+\pi_1:\text{ output }1.
+\]
+
+The demand is to identify the world without observations.
+
+Then:
+
+\[
+\forall w\exists\pi\;\mathsf{Good}(\pi,w,0)
+\]
+
+holds.
+
+But:
+
+\[
+\exists\pi\forall w\;\mathsf{Good}(\pi,w,0)
+\]
+
+fails.
+
+A world-specific successful policy is not a uniformly successful acquisition mechanism.
+
+This is a foundational local-green/global-red separation inside learning itself.
+
+### Implication for Anomalon
+
+An acquisition mechanism must not receive credit merely because a favourable encounter could produce knowledge.
+
+We need to know whether its capability is:
+
+- Possible.
+- Guaranteed.
+- Conditional.
+- Distribution-relative.
+- Adversarially robust.
+- Dependent on externally supplied information.
+
+**AB-L124:** Do not use existential encounter semantics to establish worst-case learning guarantees.
+
+---
+
+# 11. Additional corrections
+
+| Result | Required repair |
+|---|---|
+| FL142 | The closed upward region \(x+y\ge1\) does contain infinite descending chains. Its relevant defect is an infinite minimal antichain. |
+| FL143 | The address-length separation is \(n\) versus \(\Theta(\log n)\), not exponential in address-length bits. |
+| FL145 | Unique expansion and definitional extension should be distinguished unless the relevant definability theorem and logical setting are supplied. |
+| FL145 | Model enumeration requires effective enumerability and an appropriate decidable satisfaction relation. Classical semantics alone does not supply a computable decoder. |
+| FL146 | Greedy rewrite failure is policy failure, not failure of existential derivability, unless priority is part of the admitted transition semantics. |
+| FL148 | Minkowski frontier reconstruction requires independent factorization of feasible presentations and sufficient attainment conditions. Maximum-cost composition needs its own operation rather than addition. |
+| FL148 | Finite frontier existence does not imply effective frontier discovery. |
+| FL149 | A finite demand set and finite budget set do not alone guarantee effective minimization over an unrestricted presentation family. |
+| FL152 | Failure-preserving morphisms supply sufficient conditions for antibody transport. A particular antibody can transport without universal failure preservation. |
+| FL153 | Universal interpretation does not establish self-verification, sound reflection or preservation of resource contracts. |
+| FL155 | Identical before-and-after capability profiles do not establish identical learning histories. |
+
+---
+
+# 12. The central Anomalon problem is becoming clearer
+
+The previous investigations have largely studied **what mathematical structure permits a system to solve a demand**.
+
+The next investigation should study **what permits a system to establish that it has learned something**.
+
+Those are different.
+
+Consider:
+
+\[
+K\longrightarrow K'.
+\]
+
+A measured improvement can have several explanations:
+
+| Explanation | What actually changed |
+|---|---|
+| Discovery | A valid construction was found |
+| Retention | A previously available construction became reusable |
+| Compression | The same capability became cheaper |
+| Recognition | Previously retained capability became accessible |
+| External acquisition | Another participant supplied a construction |
+| Calibration | An unjustified claim was withdrawn |
+| Relaxation | The original demand was weakened |
+| Risk transfer | A verification or protection obligation was removed |
+| Accounting artifact | A resource cost was omitted |
+| Structural invention | The admitted construction language was extended |
+
+The mathematical problem is to distinguish these explanations using available evidence.
+
+The system cannot infer its own learning history from endpoint capability alone.
+
+## FL167 — Learning-history nonidentifiability
+
+**PROVED by finite countermodel.**
+
+Let:
+
+\[
+K_0=\varnothing,\qquad K_1=\{a\}.
+\]
+
+Consider two histories:
+
+\[
+h_1:
+\text{derive }a\text{ from an admitted encounter},
+\]
+
+\[
+h_2:
+\text{receive }a\text{ from an external source}.
+\]
+
+Both produce the same retained state.
+
+Consequently, any observation depending only on:
+
+\[
+(K_0,K_1)
+\]
+
+cannot distinguish the histories.
+
+To distinguish them requires an additional observation, receipt, provenance relation or encounter-dependent record.
+
+This does not mean external acquisition cannot constitute learning. It means the mechanism of acquisition cannot be reconstructed from endpoint capability alone.
+
+This result reconnects Anomalon directly to DDC.
+
+The DDC tape is potentially not just an execution record. It can be a witness of the difference between distinct acquisition histories that produce identical retained mathematics.
+
+---
+
+# 13. Foundations III — Prompt 7
+
+The next investigation should concentrate on **certified learning, contextual capability, acquisition provenance and self-verification**.
+
+# FOUNDATIONS III
+
+## INVESTIGATION 007
+
+### Certified Learning, Contextual Solution Shapes, Acquisition Provenance and the Limits of Self-Verification
+
+## 0. Governing objective
+
+We are investigating a substrate-independent mathematics of learning.
+
+Our central question remains:
+
+What is the least structure necessary for an encounter to change what becomes possible in subsequent encounters, and under what conditions does that change constitute transferable knowledge?
+
+We have now developed substantial mathematics of:
+
+- Representation adequacy.
+- Structural necessity.
+- Obstruction.
+- Generative capability.
+- Resource-dependent capability.
+- Mathematical compression.
+- Executable reconstruction.
+- Structural solution shapes.
+- Certificate acquisition.
+- Scoped exclusion.
+- Higher-order acquisition.
+
+We must now investigate whether a system can establish that a change constitutes genuine learning.
+
+Do not assume that a measured improvement establishes learning.
+
+Do not assume that a retained construction establishes its own provenance.
+
+Do not assume that an internally accepted certificate establishes unrestricted soundness.
+
+Do not assume that successful acquisition in one encounter establishes transferable acquisition capability.
+
+Our two governing operations remain:
+
+1. Remove obstruction.
+2. Where obstruction cannot be removed, build additional structure.
+
+Determine what additional structure is necessary to establish that either operation has actually succeeded.
+
+## 1. Register continuity
+
+Review 6 establishes or proposes FL157–FL167.
+
+Continue numbering at:
+
+- FL168+
+- AB-L125+
+- CM-L086+
+- OP-L041 or the next unused operad index
+- GAP-L091+
+
+Audit existing register indices before assigning new identifiers.
+
+Do not silently overwrite previous results.
+
+## 2. Mandatory repairs to Investigation 006
+
+### FL141
+
+Repair the infeasible-total support-core decomposition.
+
+Use FL157:
+
+Minimal supports are the inclusion-minimal elements of the projected augmented minimal inconsistent cores.
+
+Projection does not necessarily preserve minimality.
+
+Supply the counterexample E empty, R = {p, not p}, query p.
+
+Guard indispensability claims by existence of a supporting family.
+
+### FL142
+
+Retain the wqo characterization.
+
+Correct the claim that a closed upward region with an infinite minimal antichain contains no infinite descending chains.
+
+Distinguish finite frontier representation from effective frontier computation.
+
+### FL143
+
+Retain the exact minimum finite lattice theorem.
+
+Use FL158 to distinguish language tax from within-language overhead.
+
+Do not confuse carrier cardinality, element-address length, complete representation length and computational cost.
+
+### FL144
+
+Withdraw the minimum-chain SCC theorem under weak edge preservation.
+
+Use FL159.
+
+Distinguish weak order preservation, strict preservation between SCCs and injectivity on SCCs.
+
+Retain the graph-coloring reduction.
+
+### FL145
+
+Repair conservativity claims.
+
+Separate unique expansion from definitional extension.
+
+Specify the assumptions required for effective model enumeration and decoder construction.
+
+### FL146
+
+Separate existential derivability from deterministic policy behaviour.
+
+Retain complementarity and independent-coverage results.
+
+Make all derivation-sharing assumptions explicit.
+
+### FL148
+
+Repair the compositional frontier theorem.
+
+Require exact factorization of feasible presentations.
+
+Handle unattained frontiers.
+
+Separate additive, maximum and other resource-composition operations.
+
+### FL149–FL150
+
+Use FL160–FL162.
+
+Isolated capability equivalence is not necessarily a congruence.
+
+A black-box cost law does not establish contextual substitutability.
+
+Develop contextual solution-shape equivalence.
+
+Repair budget-indexed failure transport.
+
+### FL151
+
+Replace the permutation acquisition lower bound with FL163.
+
+Under a trusted permutation promise, finding the inverse requires n−1 queries.
+
+Obtaining a direct positive observation can require n queries.
+
+Checking a supplied inverse requires one query.
+
+Distinguish deductive acquisition from direct observational certification.
+
+### FL152
+
+Universal failure-preserving transport is sufficient for transporting every applicable antibody.
+
+It is not necessary for transporting one particular antibody.
+
+### FL153
+
+Use FL165 and FL166.
+
+Repair the quantifier mismatch between existential encounter traces and worst-case acquisition guarantees.
+
+Separate possible acquisition, uniform acquisition and supplied-policy acquisition.
+
+Universal interpretation does not establish sound self-reflection.
+
+### FL155
+
+Use FL167.
+
+Endpoint capability does not identify acquisition history.
+
+### FL156
+
+Replace the successful-derivation hitting-set claim with FL164.
+
+A retained corpus must contain at least one complete sufficient derivation support for every protected demand.
+
+Derive the correct dual hitting-set formulation from maximal failure families.
+
+## 3. The central new question
+
+Under what weakest interface can a system certify that an encounter-mediated revision constitutes learning rather than:
+
+- Unverified heuristic drift.
+- External replacement.
+- A favourable accident.
+- Demand weakening.
+- Protection removal.
+- Silent resource reassignment.
+- Verification bypass.
+- Unjustified certainty.
+- Unmeasured loss of capability.
+
+Do not attempt to solve this by defining learning to mean whatever passes a supplied verifier.
+
+The verifier itself is part of the mathematical problem.
+
+Investigate which verification obligations can be internal, which must remain relative to supplied assumptions, and which cannot be established at all under the admitted interface.
+
+## 4. Learning as a relation between histories
+
+Begin with an encounter history rather than a persistent learner.
+
+A candidate record may contain:
+
+- Initial retained structure.
+- Encounter observations.
+- Admitted transformations.
+- Constructed objects.
+- Removed restrictions.
+- Acquired distinctions.
+- Verification receipts.
+- Final retained structure.
+
+Do not assume every component is necessary.
+
+Investigate the least record required to distinguish different acquisition mechanisms.
+
+Use FL167.
+
+Construct examples of different histories with identical initial and final capability profiles.
+
+Determine which additional observations distinguish them.
+
+Distinguish:
+
+1. Acquisition of an answer.
+2. Acquisition of a derivation.
+3. Acquisition of a reusable procedure.
+4. Acquisition of a new representation.
+5. Acquisition of a verification mechanism.
+6. Acquisition of an acquisition mechanism.
+7. Acquisition of a justified exclusion.
+8. Withdrawal of an unjustified claim.
+
+Do not assume these form a hierarchy.
+
+## 5. Encounter attribution without an uncharged causal oracle
+
+Investigate whether an encounter contributed to a retained capability.
+
+Possible notions include:
+
+- Temporal precedence.
+- Dependence of a recorded derivation on encounter evidence.
+- Counterfactual necessity.
+- Minimal logical support.
+- Minimal operational support.
+- Information dependence.
+- Provenance.
+- Causal contribution.
+
+Separate them.
+
+A receipt referring to an encounter does not establish that the encounter was necessary.
+
+A counterfactual comparison requires a specified intervention semantics.
+
+Logical support is not causal provenance.
+
+Determine the weakest exact attribution relation that can be established without assuming a complete causal model.
+
+Construct examples of:
+
+- Necessary but insufficient encounters.
+- Sufficient but unnecessary encounters.
+- Redundant encounters.
+- Complementary encounters.
+- Misleading encounters.
+- External contributions.
+- Multiple independent derivations.
+
+Investigate how these compose.
+
+## 6. The DDC tape as a mathematical witness
+
+The DDC programme records transformations used to remove obstruction or build structure.
+
+Investigate the distinction between:
+
+- A tape describing a successful execution.
+- A tape sufficient to replay that execution.
+- A tape establishing validity.
+- A tape identifying which encounter contributed information.
+- A tape establishing transferable capability.
+- A tape establishing optimality.
+- A tape establishing that a new operation was necessary.
+
+Do not assume replay establishes all seven.
+
+Determine the observation equivalences induced by different tape contracts.
+
+Investigate minimal tape retention.
+
+Determine when two tapes can be merged without destroying acquisition provenance.
+
+Determine when endpoint equivalence is insufficient.
+
+Relate this to contextual tape congruence from Foundations II.
+
+## 7. Contextual solution shapes
+
+Use FL160 and FL161.
+
+Investigate the contextual capability equivalence:
+
+S1 ≡ S2
+
+when every admitted context preserves equality of their protected capability profiles.
+
+Determine:
+
+- The required context closure.
+- Whether a greatest compatible equivalence exists.
+- Whether it can be constructed effectively.
+- Whether a finite distinguishing context basis exists.
+- Whether minimum distinguishing contexts can be acquired.
+- Whether canonical representatives exist.
+- Whether contextual equivalence is decidable.
+
+Seek finite-state and finite-algebra results first.
+
+Relate the construction to existing Aleph mathematics concerning contextual congruence, automata minimization and observational adequacy.
+
+Do not recreate equivalent mathematics under new names.
+
+## 8. Acquisition-relative equivalence
+
+Two systems may have identical current capabilities but different abilities to acquire new capabilities.
+
+Define an acquisition-relative comparison.
+
+Distinguish:
+
+- Equality of current capability.
+- Equality of reachable future capability.
+- Equality of budgeted future capability.
+- Equality under all admitted encounter sequences.
+- Equality of acquisition policies.
+- Equality of guaranteed acquisition.
+- Equality of acquisition verification.
+
+Investigate whether contextual equivalence can absorb acquisition-relative equivalence by admitting acquisition contexts.
+
+Determine when this reduction works.
+
+Determine when it introduces additional structure or unbounded computational obligations.
+
+## 9. Exact acquisition quantifiers
+
+Use FL165 and FL166.
+
+Investigate:
+
+- There exists an encounter producing capability.
+- Every world admits a successful acquisition policy.
+- One policy succeeds in every admitted world.
+- A supplied policy succeeds in every admitted world.
+- A randomized policy succeeds with a specified probability.
+- An adversarially robust policy succeeds within budget.
+
+Do not exchange quantifier order.
+
+Determine when these notions coincide.
+
+Construct finite counterexamples when they differ.
+
+Investigate their relationship to:
+
+- Partial observation.
+- Belief-state synthesis.
+- Adaptive acquisition.
+- Collective acquisition.
+- Sequential verification.
+
+Reuse existing Anomalon results where possible.
+
+## 10. Learning certificates
+
+Investigate certificates for the following claims:
+
+A. A retained construction is valid.
+
+B. A previously unavailable demand is now satisfiable.
+
+C. A previously expensive demand is now cheaper.
+
+D. A previously unjustified claim has been withdrawn.
+
+E. A previously unknown impossibility has been established.
+
+F. A new acquisition mechanism improves guaranteed acquisition.
+
+G. A protected capability has been preserved.
+
+H. No protected resource has been silently omitted.
+
+Determine which certificates require:
+
+- Positive witnesses.
+- Negative witnesses.
+- Lower bounds.
+- Universal quantification.
+- Comparison against a prior state.
+- Independent replay.
+- Trusted semantic assumptions.
+
+Do not assume a positive witness establishes novelty.
+
+To establish that a capability is genuinely new, a system may require a negative certificate concerning its prior capability.
+
+Investigate this obstruction carefully.
+
+## 11. The novelty-certification problem
+
+Suppose K' supplies a construction satisfying d.
+
+To establish that d represents newly acquired capability, it is insufficient to show that K' succeeds.
+
+One must also establish that K did not already possess the relevant capability under the same contract.
+
+Investigate the distinction between:
+
+- Newly discovered by a particular policy.
+- Newly stored.
+- Newly recognized.
+- Newly executable.
+- Newly affordable.
+- Newly expressible.
+- Newly derivable.
+- Newly certifiable.
+
+Construct exact separating examples.
+
+Investigate the computability of novelty certification.
+
+Seek reductions from undecidable reachability, program equivalence and theorem derivability where appropriate.
+
+Determine the strongest finite fragments admitting complete novelty certificates.
+
+## 12. Certification of improvement
+
+Let K and K' be knowledge presentations.
+
+Investigate the problem of certifying:
+
+- At least one new capability.
+- Preservation of every protected old capability.
+- Strict improvement on a selected resource.
+- Pareto improvement.
+- Improved uncertainty calibration.
+- Improved acquisition capability.
+
+Separate pointwise certificates from universal certificates.
+
+Investigate whether finite evidence can establish universal improvement.
+
+Determine when a simulation relation or verified reduction suffices.
+
+Determine when exhaustive checking is necessary.
+
+Determine when the problem is undecidable.
+
+Do not infer global improvement from a finite benchmark unless the benchmark is proved complete for the admitted demand family.
+
+## 13. Soundness under revision
+
+Suppose a system changes:
+
+- Its representation language.
+- Its generative operations.
+- Its certificate checker.
+- Its admitted observations.
+- Its inference rules.
+- Its resource accounting.
+- Its protected demands.
+
+Investigate the mathematical conditions under which soundness survives.
+
+Separate:
+
+1. Preservation of a fixed semantic interpretation.
+2. Conservative extension.
+3. Soundness relative to new assumptions.
+4. Changed semantic interpretation.
+5. Withdrawal of an invalid assumption.
+6. Extension of certificate-generating power.
+7. Extension of certificate-checking power.
+
+Determine which transitions can be certified internally relative to existing soundness assumptions.
+
+Determine which require additional assumptions.
+
+Do not use a system's acceptance of its own extension as proof that the extension is sound.
+
+## 14. The limits of self-verification
+
+Investigate the weakest meaningful notion of self-certification.
+
+Distinguish:
+
+- Checking a concrete execution.
+- Checking a concrete proof.
+- Proving preservation of an invariant.
+- Proving soundness of a restricted subsystem.
+- Proving consistency of a subsystem.
+- Proving soundness of a stronger extension.
+- Proving unrestricted soundness of the complete verifying system.
+
+Do not invoke Gödel or Rice as generic objections.
+
+Whenever an impossibility theorem is used, state the exact hypotheses and the exact property that cannot be established.
+
+Investigate finite systems, bounded fragments and reflective systems separately.
+
+Determine when a hierarchy of verifiers is unnecessary.
+
+Determine when a verifier hierarchy merely moves the unresolved assumption upward.
+
+Seek precise relative-certification theorems.
+
+## 15. Verification versus authority
+
+The Omega Engine and Woland Retinue separate proposal generation, criticism, validation and acceptance.
+
+Investigate the mathematics of that separation.
+
+A verifier may establish that a proposition follows from supplied premises.
+
+It does not necessarily establish that the premises are authorized, empirically justified or appropriate to the demand.
+
+Distinguish:
+
+- Mathematical validity.
+- Empirical adequacy.
+- Admission.
+- Authorization.
+- Historical fidelity.
+- Resource compliance.
+- Final acceptance.
+
+Investigate whether any of these can be derived from others.
+
+Construct exact counterexamples.
+
+Do not assume that multiple agreeing agents establish correctness.
+
+Do not assume that independent verification requires a separate persistent agent.
+
+## 16. Aleph IR retention and certified compression
+
+Use FL164.
+
+Develop the exact joint retention problem over:
+
+- Protected derivability.
+- Executable reconstruction.
+- Budgeted capability.
+- Contextual substitutability.
+- Certificate generation.
+- Certificate checking.
+- Required provenance.
+- Acquisition capability.
+
+Investigate minimal sufficient supports and maximal failure families.
+
+Determine when these families can be acquired incrementally.
+
+Determine when a counterexample-guided procedure terminates.
+
+Investigate whether a deleted declaration can become necessary after a new demand or context is admitted.
+
+Separate:
+
+- Redundancy relative to current demands.
+- Redundancy relative to admitted future contexts.
+- Redundancy relative to all expressible demands.
+
+Determine which of these is effectively decidable.
+
+## 17. Learning by discovering unjustified restrictions
+
+Return to FL141 and FL142.
+
+A system may learn that a previous conclusion depended on an unjustified restriction.
+
+Investigate the mathematical difference between:
+
+- Removing a false assumption.
+- Removing an unsupported assumption.
+- Removing a true but unnecessary assumption.
+- Removing a true and necessary assumption.
+- Relaxing a computational restriction.
+- Expanding a representation language.
+
+Do not assume the truth of a restriction is internally accessible.
+
+Investigate what can be established from support calculus alone.
+
+Investigate what requires new observations.
+
+Investigate whether improved calibration can be certified without knowing the actual world.
+
+Construct exact finite examples.
+
+## 18. Collective acquisition and distributed verification
+
+Investigate learning when no individual participant possesses the complete acquired structure.
+
+Let different participants have different observations, operations, certificate languages and reconstruction capabilities.
+
+Distinguish:
+
+- Individually retained knowledge.
+- Distributed knowledge.
+- Jointly reconstructible knowledge.
+- Jointly executable knowledge.
+- Jointly verifiable knowledge.
+- Jointly accessible acquisition capability.
+
+Investigate when distributed certificates compose.
+
+Investigate when locally sound revisions conflict globally.
+
+Investigate whether collective learning can occur without a persistent individual learner.
+
+Do not reduce participation, care, trust or social responsibility to mathematical capability.
+
+State clearly which aspects the mathematics captures and which remain outside its contract.
+
+## 19. The learning-to-learn collapse question
+
+Return to FL153.
+
+Suppose acquisition mechanisms can themselves be represented as executable constructions.
+
+Determine when higher-order acquisition reduces to ordinary generative capability.
+
+Account for:
+
+- Interpreter availability.
+- Encoding cost.
+- Execution overhead.
+- Verification.
+- Resource bounds.
+- Semantic adequacy.
+- Soundness of acquisition transformations.
+
+Determine whether higher-order capability remains distinguishable even when the same computational substrate executes both levels.
+
+Distinguish representational collapse from semantic collapse.
+
+Do not assume that universal computation eliminates every meaningful distinction between levels.
+
+## 20. Required exact finite experiments
+
+Construct and check:
+
+1. A minimal-support projection that fails to preserve minimality.
+2. Weak chain realization collapsing all distinctions.
+3. Equal isolated capability with unequal contextual capability.
+4. Equal current capability with unequal acquisition capability.
+5. Identical endpoint states produced by different acquisition histories.
+6. A replayable tape that fails to establish acquisition provenance.
+7. A successful construction that does not establish novelty.
+8. A new certificate that does not establish a new mathematical truth.
+9. A valid improvement on one demand that destroys another protected capability.
+10. An apparent improvement produced by weakening the demand.
+11. A genuine calibration improvement without a new positive answer.
+12. A locally sound revision that fails under collective composition.
+13. A retained declaration that is logically redundant but contextually indispensable.
+14. A self-verifying finite subsystem with an explicit trusted boundary.
+15. A higher-order acquisition mechanism represented at the ordinary execution level while preserving its distinct acquisition semantics.
+
+Use exact finite data.
+
+Separate independently checked computation from mathematical proof.
+
+## 21. Lean discipline
+
+Prioritize:
+
+- FL157 projected-core minimization.
+- FL159 chain realization separation.
+- FL160 contextual capability counterexample.
+- FL161 contextual congruence.
+- FL162 quotient descent.
+- FL163 finite permutation query complexity.
+- FL164 derivation retention and dual obstruction families.
+- FL165 acquisition modalities.
+- FL166 quantifier separation.
+- FL167 history nonidentifiability.
+
+Then formalize the strongest new results.
+
+Reuse existing Aleph, CODA, LGGR and Anomalon definitions.
+
+Do not create parallel versions of standard mathematical structures merely to avoid imports.
+
+Do not emit trivial implication theorems under names suggesting complete reconstruction, optimality or equivalence.
+
+No sorry.
+
+No admit.
+
+No custom axioms asserting the desired result.
+
+If compilation is unavailable, explicitly label every declaration UNCOMPILED.
+
+## 22. Adversarial review
+
+For every substantial result:
+
+REVIEWER
+
+State the exact claim and why it matters.
+
+ADVERSARY
+
+Attack the assumptions, quantifier order, resource contract, observation interface, semantic interpretation, verification conditions and generality.
+
+RESPONSE
+
+Repair, restrict, prove or withdraw.
+
+Use exact countermodels.
+
+Do not preserve a theorem because it supports the programme.
+
+## 23. Required output
+
+A. Repairs to Investigation 006.
+
+B. Acquisition-history mathematics.
+
+C. Encounter attribution.
+
+D. DDC tape witness calculus.
+
+E. Contextual solution-shape equivalence.
+
+F. Acquisition-relative equivalence.
+
+G. Exact acquisition quantifiers.
+
+H. Learning and novelty certificates.
+
+I. Soundness under revision.
+
+J. Relative self-certification and impossibility results.
+
+K. Certified mathematical retention.
+
+L. Collective acquisition.
+
+M. Higher-order acquisition collapse and separation.
+
+N. Exact finite experiments.
+
+O. New operads and antibodies.
+
+P. Updated foundational gap register.
+
+Q. Lean formalization candidates.
+
+R. The single strongest next mathematical question.
+
+## 24. Final instruction
+
+Do not produce a software architecture.
+
+Do not produce a literature survey.
+
+Do not assume that learning is equivalent to optimization.
+
+Do not assume that learning is equivalent to knowledge accumulation.
+
+Do not assume that knowledge is exhausted by mathematical representation.
+
+Do not equate learning with consciousness.
+
+We are seeking the mathematical structure that permits an encounter to change subsequent possibilities.
+
+We must now establish when such a change can be recognized, attributed, retained, transferred and verified.
+
+Distinguish the change from its certificate.
+
+Distinguish the certificate from its authority.
+
+Distinguish the acquisition from its history.
+
+Distinguish successful execution from transferable knowledge.
+
+Remove obstruction.
+
+Where necessary, build structure.
+
+Then determine whether the resulting structure justifies the claim that something has been learned.
+
+---
+
+# 14. Research position after Investigation 006
+
+The relationships between the programmes are becoming more precise.
+
+| Programme | Mathematical responsibility |
+|---|---|
+| One | Witnessed distinctions |
+| Projection Obstruction | Distinctions lost or distorted under representation |
+| LGGR | Failure of local properties to globalize |
+| CODA | Obstruction, admissible repair and structural extension |
+| DDC | Transformation histories and their receipts |
+| Aleph | Retained mathematical structure |
+| Aleph IR | Demand-relative compression and reconstruction |
+| Solution shapes | Transferable and compositional capability |
+| Operads | Constructive composition |
+| Antibodies | Justified, scoped exclusion |
+| Woland Retinue | Adversarial proposal and verification roles |
+| Omega Engine | Execution and acquisition of retained capabilities |
+| **Anomalon** | **The mathematics of acquisition, revision and learning** |
+
+The most promising connection from this round is between **DDC tapes and the nonidentifiability of learning histories**.
+
+Aleph tells us what mathematical structure survives.
+
+The solution-shape tower tells us what that structure can do.
+
+DDC may tell us how that structure was acquired.
+
+Anomalon must determine what the acquisition establishes about subsequent possibilities.
+
+These are related but noninterchangeable mathematical obligations.
+
+**Verification boundary:** I reviewed the supplied Investigation 006 text and derived the corrections above mathematically. I did not independently compile Gemini's Lean or reproduce its reported Python experiments. FL161 and FL165 are proposed definitions; their suitability as foundational interfaces remains open. The programme-responsibility table is a proposed consolidation, not a proved decomposition into irreducible mathematical components.
+
+---
+
+## Response
+
+
+
+---
 
 
 
