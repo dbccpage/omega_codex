@@ -1,13 +1,13 @@
-import Derivation.PrimitiveContact
-import Derivation.ContactKernel
-import Derivation.StableContent
-import Derivation.GraphGenesis
-import Derivation.Horizon
+import Aleph.«0.4.4.0.126.StableContent»
+import Aleph.«0.4.4.0.58.GraphGenesis»
+import Aleph.«0.4.4.0.63.Horizon»
 
 /-!
-# Aleph.«0.2.4.0.9.PassageAttachment»
+# Aleph.«0.4.4.0.152.PassageAttachment»
 
 AuthorityEffect: None.
+
+Relocated from `0.2.4.0.9.PassageAttachment.lean`.
 
 Restates `fm/lean/AnomalonCosmos/U0/PassageAttachment.lean`.
 Each declaration keeps that source statement and that source name.
@@ -17,6 +17,8 @@ One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
 This module is not imported from Aleph.lean. It imports pfp Derivation modules. Those modules declare the same Derivation names as Aleph.«0.1.3.0.1.DerivationBasic». The joint environment does not support that load. The declarations in this file stay.
 -/
+
+set_option autoImplicit false
 
 namespace OmegaCodexEschaton.PassageAttachment
 open PrimitivePassage Attachment GraphGenesis

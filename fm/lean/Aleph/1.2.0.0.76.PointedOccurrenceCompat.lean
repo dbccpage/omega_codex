@@ -2,18 +2,18 @@ import Aleph.«0.2.4.0.10.PointedOccurrence»
 import Aleph.«0.4.4.0.9.Bridge»
 import Aleph.«0.4.4.0.8.Breaking»
 import Aleph.«1.2.0.0.9.PrimitiveCats»
+import Aleph.«1.2.0.0.18.EdgeWithoutNodes»
+import WitnessedDifference.ExternalWitness
+import Aleph.«1.1.0.0.126.OccurrenceCoverage»
 
 /-!
-# Aleph.«0.2.4.0.11.PointedOccurrenceCompat»
+# Aleph.«1.2.0.0.76.PointedOccurrenceCompat»
 
 AuthorityEffect: None.
 
-Restates `fm/lean/AnomalonCosmos/U0/PointedOccurrenceCompat.lean`.
-Each declaration keeps that source statement and that source name.
-Terms are the hypotheses of each declaration.
-This module does not support an inference the source does not prove.
-One example in the source stays one example.
-The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
+Relocated from `0.2.4.0.11.PointedOccurrenceCompat` to eliminate upward-rung
+imports (`0.4.4.0.8`, `0.4.4.0.9`, `1.2.0.0.9`, `1.2.0.0.18`, `1.1.0.0.126`).
+Also absorbs the three summary wrappers moved from `0.2.4.0.10.PointedOccurrence`.
 -/
 
 set_option autoImplicit false
@@ -49,7 +49,7 @@ theorem frozen_swap_invariant : type_of% @Bridge.equivariant_witness_is_S2 :=
   by
     intro S hinv hi hedge x y
     refine (swap_invariant_relation S hinv hi hedge x y).trans ?_
-    cases x <;> cases y <;> simp [Aleph.PointedRelations.S2, PrimDiff.S2, PrimDiff.Sym, PrimDiff.D2]
+    cases x <;> cases y <;> simp [Aleph.PointedRelations.S2, PrimDiff.S2, PrimDiff.Sym, PrimDiff.D2, Aleph.Relation.directed]
 
 /-- Two different interpreted ends must actually occur in the output token list.
 Under this link to the replay, the frozen history needs another datum token. -/
@@ -79,6 +79,28 @@ theorem frozen_ends (B : Breaking.Break) :
 theorem frozen_empty : ¬ Nonempty (Aleph.Unpointed.Ends Breaking.emptyBreak.Whole) := empty_flip.2.2.2
 
 theorem frozen_four : type_of% Breaking.fourBreak_not_singleOrbit := four_two_cycles.2.2
+
+theorem inhabited_edges_need_filling (I : Type) (i : I) :
+    ¬ Nonempty (OmegaCodex.IncidenceIdentity.Pole I → Empty) :=
+  EdgeWithoutNodes.no_empty_filling i
+
+theorem initial_with_no_boolean_licence :
+    Aleph.PointedRelations.Initial Beginning.oneOcc ∧
+      ∀ s : ExternalWitness.Lic Bool, ExternalWitness.Irrefl s → ∀ c x y, ¬ s.L c x y :=
+  ⟨Beginning.oneOcc_initial, ExternalWitness.no_licence_on_bool⟩
+
+theorem triangle_supported_without_coloring :
+    Beginning.Supported (fun i => OccurrenceCoverage.triangleFill (i, false))
+        (fun i => OccurrenceCoverage.triangleFill (i, true)) ∧
+    OmegaCodex.IncidenceIdentity.LocallyDistinct OccurrenceCoverage.triangleFill ∧
+    ¬ ∃ color : Fin 3 → Bool,
+        OmegaCodex.IncidenceIdentity.LocallyDistinct (color ∘ OccurrenceCoverage.triangleFill) := by
+  refine ⟨fun v => ⟨v, Or.inl rfl⟩, OccurrenceCoverage.triangle_distinct,
+    OccurrenceCoverage.triangle_has_no_boolean_coloring⟩
+
+#print axioms inhabited_edges_need_filling
+#print axioms initial_with_no_boolean_licence
+#print axioms triangle_supported_without_coloring
 
 #print axioms toPointed
 #print axioms toHom

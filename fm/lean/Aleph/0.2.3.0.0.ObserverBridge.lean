@@ -224,6 +224,7 @@ end ObserverBridge
 
 #print axioms ObserverBridge.kerLE_of_translates
 #print axioms ObserverBridge.translates_of_kerLE_classical
+#print axioms ObserverBridge.pick_mem
 #print axioms ObserverBridge.listTranslate_spec
 #print axioms ObserverBridge.parity_half_mutual_loss
 #print axioms ObserverBridge.parity_half_joint_sharp

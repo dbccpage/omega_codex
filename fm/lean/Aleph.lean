@@ -283,7 +283,7 @@ import Aleph.«0.0.2.3.1.PrimitiveCore»
 import Aleph.«0.0.2.3.2.DiffInterface»
 import Aleph.«0.1.3.0.1.DerivationBasic»
 import Aleph.«0.2.4.0.10.PointedOccurrence»
-import Aleph.«0.2.4.0.11.PointedOccurrenceCompat»
+import Aleph.«1.2.0.0.76.PointedOccurrenceCompat»
 import Aleph.«0.2.4.0.12.PrimitiveWitness»
 import Aleph.«0.2.4.0.13.PrimitiveWitnessCompat»
 import Aleph.«0.2.4.0.15.RelativeCompressionCompat»
@@ -291,10 +291,8 @@ import Aleph.«0.2.4.0.16.ReportCollision»
 import Aleph.«0.2.4.0.19.StageRefinementCompat»
 import Aleph.«0.2.4.0.20.ThreePointMapInvalidation»
 import Aleph.«0.2.4.0.22.Beginning»
-import Aleph.«0.2.4.0.5.ObsDescentBridge»
 import Aleph.«0.2.4.0.6.Observation»
-import Aleph.«0.2.4.0.7.ObservationCompat»
-import Aleph.«0.2.4.0.8.ObserverPairsCompat»
+import Aleph.«0.2.4.0.8.LiveStageDescentCountermodel»
 import Aleph.«0.2.5.0.0.BypassContact»
 import Aleph.«0.2.5.0.1.ColumnInstallation»
 import Aleph.«0.2.5.0.10.PartialObservation»
