@@ -1,12 +1,14 @@
-import Derivation.NoOutsideFidelity
-import Derivation.EndogenousFidelityGenerator
+import Aleph.«0.4.4.0.149.NoOutsideFidelity»
+import Aleph.«0.4.4.0.41.EndogenousFidelityGenerator»
 import WitnessedDifference.NaturalSectionHolonomy
-import ProjectionObstruction.Factorization.ProjectionFactor
+import Aleph.Discovery.ProjectionObstruction.ProjectionFactor
 
 /-!
-# Aleph.«0.2.4.0.4.NetworkFidelity»
+# Aleph.«1.2.0.0.75.NetworkFidelity»
 
 AuthorityEffect: None.
+
+Relocated from `0.2.4.0.4.NetworkFidelity.lean`.
 
 Restates `fm/lean/AnomalonCosmos/U0/NetworkFidelity.lean`.
 Each declaration keeps that source statement and that source name.

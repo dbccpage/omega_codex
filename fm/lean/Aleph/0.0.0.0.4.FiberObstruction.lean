@@ -334,11 +334,40 @@ theorem empty_source_no_factors :
 #print axioms directed_not_obstruction_relation
 #print axioms empty_source_no_pair
 #print axioms empty_source_no_factors
+/-- Two functions agree on equal reports. -/
+abbrev FiberConstant {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) : Prop :=
+  ∀ a b, pi a = pi b → need a = need b
+
+/-- A demand recovers from the realized report quotient (no inhabitedness premise). -/
+abbrev Recoverable {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) : Prop :=
+  ∃ decode : RealizedReportFiber pi → Q,
+    ∀ a, decode (Quotient.mk (ReportKernel pi) a) = need a
+
+/-- Alias of `RealizedReportFiber` (matching the quotient-image terminology of `0.2.3.1.*`). -/
+abbrev Image {X : Type u} {R : Type v} (pi : Report X R) := RealizedReportFiber pi
+
+/-- Canonical projection onto `Image pi`. -/
+abbrev compress {X : Type u} {R : Type v} (pi : Report X R) (x : X) : Image pi :=
+  Quotient.mk (ReportKernel pi) x
+
+/-- Recoverability on realized report fibers is equivalent to fiber constancy. -/
+theorem recoverable_iff_fiberConstant {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) :
+    Recoverable pi need ↔ FiberConstant pi need :=
+  realized_fiber_decode_iff pi need
+
+/-- Compatibility alias for `recoverable_iff_fiberConstant`. -/
+theorem recoverable_iff_fiber_constant {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) :
+    Recoverable pi need ↔ FiberConstant pi need :=
+  recoverable_iff_fiberConstant pi need
+
 #print axioms demand_descends_to_realized_fibers
 #print axioms realized_fiber_decode_iff
-#print axioms fiber_constant_of_no_O_decidable
-#print axioms factors_of_fiber_constant_of_section
-#print axioms factors_of_fiber_constant_of_decidable_image
+#print axioms recoverable_iff_fiberConstant
+#print axioms recoverable_iff_fiber_constant
 
 
 /-- Bridge: MinusOne's kernel obstruction and the functional obstruction

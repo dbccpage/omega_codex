@@ -1,4 +1,17 @@
-namespace MinimumRSI
+/-!
+# Tap/delete card cost descent
+
+AuthorityEffect: None.
+
+A two-instruction card machine (`tap`, `delete`) where every `program taps`
+computes the same output `deleteTap`, each step removes one `tap` and strictly
+decreases runtime cost, and `[delete]` is a fixed point.
+(Renamed from `0.1.6.1.0.SourceMinimumRSI` / `MinimumRSI`.)
+-/
+
+set_option autoImplicit false
+
+namespace Aleph.TapDeleteCostDescent
 
 inductive Instruction where
   | tap
@@ -53,4 +66,4 @@ theorem delete_card_fixed : step (program 0) = program 0 := rfl
 #print axioms strict_step_cost
 #print axioms delete_card_fixed
 
-end MinimumRSI
+end Aleph.TapDeleteCostDescent

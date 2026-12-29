@@ -1,5 +1,16 @@
 import Aleph.«0.2.2.0.0.ObserverResolution»
 
+/-!
+# Finite report normal forms
+
+AuthorityEffect: None.
+
+Canonical class-label normal forms for a finite presentation on a supplied
+enumeration `D : List Nat`, complete up to kernel equivalence on `D`.
+-/
+
+set_option autoImplicit false
+
 namespace Aleph.FiniteReport
 
 open Reasoning.ObserverResolution

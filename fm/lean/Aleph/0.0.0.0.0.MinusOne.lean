@@ -1004,6 +1004,7 @@ theorem reportEq_trans {X R : Type} (π : X → R) {x y z : X}
 #print axioms g3_not_rolePreserving
 #print axioms g3_not_transitive
 #print axioms selfPairing_misses_of_irreflHit
+#print axioms irreflHit_selfPairing_forces_miss
 #print axioms confrontation_lawvere_missing_image
 #print axioms bitConfrontation_coherent
 #print axioms bit_profile_collision_iff

@@ -24,6 +24,8 @@ takes from other modules are restated inline here and shown directly.
 AuthorityEffect: None.
 -/
 
+set_option autoImplicit false
+
 open Aleph.Relation
 
 namespace Aleph
@@ -86,3 +88,13 @@ theorem push_irrefl_iff_no_collision (report : H → R) (need : H → A) :
      | ⟨a, b, hab, ha, hb⟩ => hno a b ⟨ha.trans hb.symm, hab⟩⟩
 
 end Aleph
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.collision_blocks_decoder
+#print axioms Aleph.collision_ends_distinct
+#print axioms Aleph.collision_irrefl
+#print axioms Aleph.collision_symm
+#print axioms Aleph.needApart_irrefl
+#print axioms Aleph.push_irrefl_iff_no_collision
+#print axioms Aleph.removal_needs_structure

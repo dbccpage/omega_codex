@@ -1,12 +1,14 @@
-import Derivation.ControllerCategory
-import Derivation.InterpreterBoundary
-import Derivation.Initiality
+import Aleph.«0.4.4.0.22.ControllerCategory»
+import Aleph.«0.4.4.0.66.InterpreterBoundary»
+import Aleph.«0.4.4.0.65.Initiality»
 import Aleph.«0.4.4.0.55.19L57G1G1Class»
 
 /-!
-# Aleph.«0.2.4.0.3.InterpreterLimits»
+# Aleph.«0.4.4.0.151.InterpreterLimits»
 
 AuthorityEffect: None.
+
+Relocated from `0.2.4.0.3.InterpreterLimits.lean`.
 
 Restates `fm/lean/AnomalonCosmos/U0/InterpreterLimits.lean`.
 Each declaration keeps that source statement and that source name.
@@ -16,6 +18,8 @@ One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
 This module is not imported from Aleph.lean. It imports pfp Derivation modules. Those modules declare the same Derivation names as Aleph.«0.1.3.0.1.DerivationBasic». The joint environment does not support that load. The declarations in this file stay.
 -/
+
+set_option autoImplicit false
 
 namespace OmegaCodexEschaton.InterpreterLimits
 open Represented Constitution

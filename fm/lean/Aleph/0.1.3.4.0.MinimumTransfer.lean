@@ -3,6 +3,8 @@ import Aleph.«0.1.3.1.0.GrammarMinimum»
 /-!
 # Comparing prices across candidate languages
 
+AuthorityEffect: None.
+
 An encoding of successful old operations supplies a feasible new operation.
 A lower bound uses expansion in the opposite direction and compares what the
 two languages charge. In the Genesis L grammar, a unary-install macro executes
@@ -10,11 +12,14 @@ the original two items. Counting the macro as one instruction gives minimum
 one. Charging its expansion restores minimum two.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.MinimumTransfer
 
 open ExtensionMinimum
 
-theorem forward_upper {old : Task OldOp OldResult} {new : Task NewOp NewResult}
+theorem forward_upper {OldOp OldResult NewOp NewResult Cost : Type}
+    {old : Task OldOp OldResult} {new : Task NewOp NewResult}
     {oldPrice : OldOp → Cost} {newPrice : NewOp → Cost} {order : CostOrder Cost}
     {value : Cost} (minimum : Attained old order oldPrice value)
     (encode : OldOp → NewOp) (works : ∀ op, old.Feasible op → new.Feasible (encode op))
@@ -25,7 +30,8 @@ theorem forward_upper {old : Task OldOp OldResult} {new : Task NewOp NewResult}
   · exact Eq.mp (congrArg (order.le (newPrice (encode minimum.operation))) minimum.paid)
       (charge minimum.operation)
 
-theorem reverse_lower {old : Task OldOp OldResult} {new : Task NewOp NewResult}
+theorem reverse_lower {OldOp OldResult NewOp NewResult Cost : Type}
+    {old : Task OldOp OldResult} {new : Task NewOp NewResult}
     {oldPrice : OldOp → Cost} {newPrice : NewOp → Cost} {order : CostOrder Cost}
     {value : Cost} (bound : LowerBound old order oldPrice value)
     (expand : NewOp → OldOp) (works : ∀ op, new.Feasible op → old.Feasible (expand op))
@@ -33,7 +39,8 @@ theorem reverse_lower {old : Task OldOp OldResult} {new : Task NewOp NewResult}
     LowerBound new order newPrice value :=
   fun op feasible => order.trans (bound (expand op) (works op feasible)) (charge op feasible)
 
-theorem infimum_excludes_attainment {task : Task Op Result} {order : CostOrder Cost}
+theorem infimum_excludes_attainment {Op Result Cost : Type}
+    {task : Task Op Result} {order : CostOrder Cost}
     {price : Op → Cost} {limit value : Cost} (infimum : InfimumOnly task order price limit) :
     ¬ Nonempty (Attained task order price value) := by
   rintro ⟨minimum⟩
@@ -44,12 +51,14 @@ theorem infimum_excludes_attainment {task : Task Op Result} {order : CostOrder C
   rw [minimum.paid]
   exact infimum.2.1.2 value minimum.lower
 
-theorem infeasible_excludes_infimum {task : Task Op Result} {order : CostOrder Cost}
+theorem infeasible_excludes_infimum {Op Result Cost : Type}
+    {task : Task Op Result} {order : CostOrder Cost}
     {price : Op → Cost} {value : Cost} (empty : task.Infeasible) :
     ¬ InfimumOnly task order price value :=
   fun infimum => let ⟨op, works⟩ := infimum.1; empty op works
 
-theorem infeasible_excludes_attainment {task : Task Op Result} {order : CostOrder Cost}
+theorem infeasible_excludes_attainment {Op Result Cost : Type}
+    {task : Task Op Result} {order : CostOrder Cost}
     {price : Op → Cost} {value : Cost} (empty : task.Infeasible) :
     ¬ Nonempty (Attained task order price value) := by
   rintro ⟨minimum⟩
@@ -169,8 +178,10 @@ theorem unit_charged_macro_breaks_old_bound : ¬ LowerBound macroTask natCost in
 #print axioms infimum_excludes_attainment
 #print axioms infeasible_excludes_infimum
 #print axioms infeasible_excludes_attainment
+#print axioms Precision.enabled_iff
 #print axioms Precision.enabled_infimum
 #print axioms Precision.disabled_empty
+#print axioms native_upper
 #print axioms macro_instruction_minimum
 #print axioms macro_expansion_minimum
 #print axioms unit_charged_macro_breaks_old_bound

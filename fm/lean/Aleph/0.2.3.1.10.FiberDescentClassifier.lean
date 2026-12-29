@@ -1,7 +1,6 @@
 import Aleph.«0.2.3.1.3.FiberDescent»
-import Aleph.«0.2.1.3.1.FiberWidth»
+import Aleph.«0.2.3.1.9.FiberWidth»
 import Aleph.«0.2.1.3.2.ImageFactorBridge»
-import Aleph.«0.3.0.2.0.WitnessExtraction»
 
 /-!
 # Fiber descent classifier (paper 110, Wave 1)
@@ -59,10 +58,11 @@ establish C15/C19–C21/C23/C26/C30/C31 (finite/executable fixtures),
 C22 (indefinite geometry), or the OPEN rows C24/C32/C37/C38.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.Discovery.FiberDescent
 
 open Aleph.Obstruction
-open InstitutionalReasoning
 
 universe u v w t
 
@@ -334,12 +334,7 @@ theorem findObstruction_singleton_none {X : Type u} {R : Type v} {Q : Type w}
     rw [h1, h2] at ho
     exact absurd ho (O_irrefl r d a)
 
-/-- The `WitnessExtraction` owner's `Mistake` is the same pair
-shape as `O` at the sheet's report; no second witness notion. -/
-theorem mistake_iff_O {H : Type} {A : Type}
-    (need : H → A) (σ : Aleph.WitnessExtraction.Sheet H) (h x : H) :
-    Aleph.WitnessExtraction.Mistake need σ h x ↔ O σ.report need h x :=
-  Iff.rfl
+/-! `mistake_iff_O` relocated to `0.3.0.2.0.WitnessExtraction` to eliminate the upward-rung import. -/
 
 /-! ## 3. Coarsest admissible refinement -/
 
@@ -1035,7 +1030,6 @@ theorem restricted_search_not_universal_int :
 #print axioms kernelLe_of_findObstruction_none_cover
 #print axioms findObstruction_none_not_covering_countermodel
 #print axioms findObstruction_singleton_none
-#print axioms mistake_iff_O
 #print axioms joint_admissible
 #print axioms joint_coarsest_admissible
 #print axioms admissible_iff_refines_joint

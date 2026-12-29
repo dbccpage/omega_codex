@@ -4,10 +4,14 @@ import Aleph.«0.1.5.2.0.BalanceCompletion»
 /-!
 # A designated group element determines an additive balance map
 
+AuthorityEffect: None.
+
 The generated tally maps into the supplied group by iterating its designated element.
 The existing balance quotient extends that tally map to formal differences. The two
 uniqueness statements compose, so zero, one and addition determine the whole map.
 -/
+
+set_option autoImplicit false
 
 namespace Aleph.FreeAdditiveBalance
 
@@ -51,6 +55,7 @@ theorem integer_readout_unique (h : BalInt → Int) (hZero : h bZero = 0) (hOne 
     (unique balIntToInt integer_readout.1 integer_readout.2.1 integer_readout.2.2 z).symm
 
 #print axioms free_additive_balance
+#print axioms integer_readout
 #print axioms integer_readout_unique
 
 end Aleph.FreeAdditiveBalance

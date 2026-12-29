@@ -1,15 +1,21 @@
 import Aleph.«0.1.3.0.0.ExtensionMinimum»
-import Aleph.«0.2.3.0.0.ObserverBridge»
+import Aleph.«0.0.0.0.5.Refinement»
 
 /-!
+# Instrument reports as fixed query plans
+
+AuthorityEffect: None.
+
 A fixed list of instrument choices queries an admitted device. The original report
 is retained. A decoder is an obligation on the resulting record. Neither the
 planner nor the execution function takes a demand value as an input.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.InstrumentReports
 
-open Obstruction ExtensionMinimum
+open Obstruction Refinement ExtensionMinimum
 
 universe u v w z t
 variable {X : Type u} {R : Type v} {I : Type w} {A : Type z} {Q : Type t}
@@ -42,7 +48,7 @@ theorem answers_separate {base : X → R} {read : I → X → A} {need : X → Q
     {plan : List I} {a b : X} (h : O base need a b)
     (decoded : Factors (record base read plan) need) :
     acquire read plan a ≠ acquire read plan b :=
-  ReportDescent.added_coordinate_must_separate h (acquire read plan) decoded
+  Refinement.added_coordinate_must_separate h (acquire read plan) decoded
 
 theorem one_query_lower {base : X → R} (read : I → X → A) {need : X → Q} {a b : X}
     (h : O base need a b) : LowerBound (task base read need) natCost List.length 1 := by
@@ -51,5 +57,10 @@ theorem one_query_lower {base : X → R} (read : I → X → A) {need : X → Q}
   | nil =>
     exact False.elim (answers_separate h ((feasible_iff _ _ _ _).mp feasible) rfl)
   | cons i rest => exact Nat.succ_le_succ (Nat.zero_le _)
+
+#print axioms retained
+#print axioms feasible_iff
+#print axioms answers_separate
+#print axioms one_query_lower
 
 end Aleph.InstrumentReports

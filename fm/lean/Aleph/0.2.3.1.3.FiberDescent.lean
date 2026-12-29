@@ -1,4 +1,3 @@
-import Aleph.«0.2.3.1.2.ObservationalAdequacy»
 import Aleph.«0.0.0.0.5.Refinement»
 import Aleph.«0.1.5.0.0.ReportCapacity»
 
@@ -76,10 +75,11 @@ a finite constant `K`, minimax values) stays priced as Terms in the
 campaign ledger, not imported here.
 -/
 
+set_option autoImplicit false
+
 namespace Aleph.Discovery.FiberDescent
 
 open Aleph.Obstruction
-open InstitutionalReasoning
 
 universe u v w
 
@@ -274,13 +274,13 @@ theorem obstructionIn_sound {X : Type u} {R : Type v} {Q : Type w}
     ∃ a ∈ l, ∃ b ∈ l, O pi need a b := by
   obtain ⟨a, ha, h⟩ := exists_mem_of_any_eq_true h
   obtain ⟨b, hb, h⟩ := exists_mem_of_any_eq_true h
-  exact ⟨a, ha, b, hb, of_decide_eq_true h⟩
+  exact ⟨a, ha, b, hb, (of_decide_eq_true h : pi a = pi b ∧ need a ≠ need b)⟩
 
 theorem obstructionIn_complete {X : Type u} {R : Type v} {Q : Type w}
     [DecidableEq R] [DecidableEq Q] {pi : X → R} {need : X → Q}
     {l : List X} {a b : X} (ha : a ∈ l) (hb : b ∈ l)
     (h : O pi need a b) : obstructionIn pi need l = true :=
-  any_eq_true_of_mem ha (any_eq_true_of_mem hb (decide_eq_true h))
+  any_eq_true_of_mem ha (any_eq_true_of_mem hb (decide_eq_true (show pi a = pi b ∧ need a ≠ need b from h)))
 
 /-- Checker-clean on a list covering the carrier gives fiber constancy,
 hence (nonempty demand) a decoder. -/
@@ -948,3 +948,9 @@ end RetractionDefect
 #print axioms ir_idempotent
 
 end Aleph.Discovery.FiberDescent
+
+/-! ## Public theorem axiom census -/
+
+#print axioms Aleph.Discovery.FiberDescent.obstruction_empty_iff_factors
+#print axioms Aleph.Discovery.FiberDescent.obstruction_empty_iff_fiber_constant
+#print axioms Aleph.Discovery.FiberDescent.retraction_defect_commutes

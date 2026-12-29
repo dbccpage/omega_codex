@@ -1,11 +1,13 @@
 import Aleph.«0.2.4.0.20.ThreePointMapInvalidation»
-import Derivation.QuotientRetention
-import Derivation.ResidualClosure
+import Aleph.«0.4.4.0.104.QuotientRetention»
+import Aleph.«0.4.4.0.115.ResidualClosure»
 
 /-!
-# Aleph.«0.2.4.0.1.ClosureContinuation»
+# Aleph.«0.4.4.0.150.ClosureContinuation»
 
 AuthorityEffect: None.
+
+Relocated from `0.2.4.0.1.ClosureContinuation.lean`.
 
 Restates `fm/lean/AnomalonCosmos/U0/ClosureContinuation.lean`.
 Each declaration keeps that source statement and that source name.

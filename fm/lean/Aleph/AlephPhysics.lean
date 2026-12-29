@@ -4,7 +4,7 @@ import Aleph.HamiltonJacobi
 import Aleph.HadamardGate
 import Aleph.UniqueMarkQuery
 import Aleph.UnorderedPairs
-import Aleph.«0.2.3.1.9.IndependentComparison»
+import Aleph.«0.8.6.2.0.IndependentComparison»
 import Aleph.«0.4.1.12.6.RelayGauge»
 import Aleph.«1.1.0.0.206.BellPositiveExtension»
 

@@ -7,6 +7,7 @@ import Aleph.«0.0.0.0.5.Refinement»
 import Aleph.«0.0.2.0.0.PointedInitiality»
 import Aleph.«0.1.1.0.0.GeneratedCounting»
 import Aleph.«0.1.1.0.1.PairQuotient»
+import Aleph.«0.1.5.0.0.ReportCapacity»
 
 /-!
 # Generative reconstruction and its terms
@@ -282,73 +283,9 @@ theorem r12_step_oneway {S : Type u} (step : S → S → Prop) (mu : S → Nat)
   ⟨fun x h => Nat.lt_irrefl _ (hmu x x h),
    fun x y h h' => Nat.lt_irrefl _ (Nat.lt_trans (hmu x y h) (hmu y x h'))⟩
 
-private theorem fin_pigeonhole :
-    ∀ n (f : Fin (n + 1) → Fin n), ∃ a b : Fin (n + 1), a ≠ b ∧ f a = f b
-  | 0, f => nomatch (f ⟨0, Nat.zero_lt_succ 0⟩)
-  | n + 1, f => by
-    let last : Fin (n + 2) := ⟨n + 1, Nat.lt_succ_self (n + 1)⟩
-    let target : Fin (n + 1) := f last
-    let pred : Fin (n + 1) → Bool :=
-      fun i => decide (f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩ = target)
-    match hm : (List.finRange (n + 1)).find? pred with
-    | some i =>
-      have hpred : pred i = true := List.find?_some hm
-      have heq : f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩ = f last := of_decide_eq_true hpred
-      have hne : (⟨i.val, Nat.lt_succ_of_lt i.isLt⟩ : Fin (n + 2)) ≠ last := by
-        intro h
-        have hv : i.val = n + 1 := congrArg Fin.val h
-        exact Nat.ne_of_lt i.isLt hv
-      exact ⟨⟨i.val, Nat.lt_succ_of_lt i.isLt⟩, last, hne, heq⟩
-    | none =>
-      have hne_last : ∀ i : Fin (n + 1), f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩ ≠ target := by
-        intro i hi
-        have hmem : i ∈ List.finRange (n + 1) := List.mem_finRange i
-        have hp : pred i = true := decide_eq_true hi
-        exact List.find?_eq_none.mp hm i hmem hp
-      let g : Fin (n + 1) → Fin n := fun i =>
-        let v := f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩
-        if hlt : v.val < target.val then
-          ⟨v.val, Nat.lt_of_lt_of_le hlt (Nat.le_of_lt_succ target.isLt)⟩
-        else
-          have hgt : target.val < v.val := by
-            apply Nat.lt_of_le_of_ne (Nat.le_of_not_lt hlt)
-            intro he
-            exact hne_last i (Fin.ext he.symm)
-          ⟨v.val - 1, by omega⟩
-      obtain ⟨i, j, hij, hgij⟩ := fin_pigeonhole n g
-      have hval_eq : (g i).val = (g j).val := congrArg Fin.val hgij
-      have hfij : f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩ = f ⟨j.val, Nat.lt_succ_of_lt j.isLt⟩ := by
-        apply Fin.ext
-        by_cases hi : (f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩).val < target.val <;>
-        by_cases hj : (f ⟨j.val, Nat.lt_succ_of_lt j.isLt⟩).val < target.val
-        · have h1 : (g i).val = (f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩).val := by simp [g, hi]
-          have h2 : (g j).val = (f ⟨j.val, Nat.lt_succ_of_lt j.isLt⟩).val := by simp [g, hj]
-          omega
-        · have h1 : (g i).val = (f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩).val := by simp [g, hi]
-          have h2 : (g j).val = (f ⟨j.val, Nat.lt_succ_of_lt j.isLt⟩).val - 1 := by simp [g, hj]
-          have hj_ne : (f ⟨j.val, Nat.lt_succ_of_lt j.isLt⟩).val ≠ target.val :=
-            fun he => hne_last j (Fin.ext he)
-          omega
-        · have h1 : (g i).val = (f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩).val - 1 := by simp [g, hi]
-          have h2 : (g j).val = (f ⟨j.val, Nat.lt_succ_of_lt j.isLt⟩).val := by simp [g, hj]
-          have hi_ne : (f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩).val ≠ target.val :=
-            fun he => hne_last i (Fin.ext he)
-          omega
-        · have h1 : (g i).val = (f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩).val - 1 := by simp [g, hi]
-          have h2 : (g j).val = (f ⟨j.val, Nat.lt_succ_of_lt j.isLt⟩).val - 1 := by simp [g, hj]
-          have hi_ne : (f ⟨i.val, Nat.lt_succ_of_lt i.isLt⟩).val ≠ target.val :=
-            fun he => hne_last i (Fin.ext he)
-          have hj_ne : (f ⟨j.val, Nat.lt_succ_of_lt j.isLt⟩).val ≠ target.val :=
-            fun he => hne_last j (Fin.ext he)
-          omega
-      refine ⟨⟨i.val, Nat.lt_succ_of_lt i.isLt⟩, ⟨j.val, Nat.lt_succ_of_lt j.isLt⟩, ?_, hfij⟩
-      intro he
-      have hvv : i.val = j.val := congrArg (fun x : Fin (n + 2) => x.val) he
-      exact hij (Fin.ext hvv)
-
 theorem r12_pigeonhole_obstruction (n : Nat) (f : Fin (n + 1) → Fin n) :
     ∃ a b : Fin (n + 1), Aleph.Obstruction.O f id a b := by
-  obtain ⟨a, b, hne, heq⟩ := fin_pigeonhole n f
+  obtain ⟨a, b, hne, heq⟩ := Aleph.ReportCapacity.fin_pigeonhole f
   exact ⟨a, b, heq, hne⟩
 
 /-! ## R13 — Algebraic Operations (Monoid Presentation) -/
@@ -450,11 +387,7 @@ def forgetTag {X : Type u} (p : X × Bool) : X := p.1
 theorem r20_forget_cancels_lift {X : Type u} (x : X) :
     forgetTag (liftTag x) = x := rfl
 
-/-- `F` cancels `L` on every state (`F ∘ L = id`). -/
-theorem r20_forget_cancels_lift (s : Nat × Nat) :
-    lfStep .F (lfStep .L s) = s := rfl
-
-/-- `L ∘ F` does not equal `id`: `(0, 0)` maps to `(1, 1)`. -/
+/-- `L ∘ F` does not equal `id`: `(0, false)` maps to `(0, true)`. -/
 theorem r20_lift_forget_loss :
     liftTag (forgetTag (0, false)) ≠ ((0 : Nat), false) := by decide
 
@@ -477,36 +410,52 @@ theorem lf_final_update {X : Type u} (steps : List LF) (last : LF) (p : X × Boo
   change lfEval last (steps.foldl (fun value step => lfEval step value) p) = lfEval last p
   cases last <;> exact congrArg (fun x => (x, _)) (lf_fold_preserves_value steps p)
 
+/-- Bicyclic monoid alphabet (`L` push, `F` pop/floor-increment) on `Nat × Nat`. -/
+inductive BicyclicLF where | L | F deriving DecidableEq, Repr
+
+def lfStep : BicyclicLF → Nat × Nat → Nat × Nat
+  | .L, (m, n) => (m + 1, n)
+  | .F, (0, n) => (0, n + 1)
+  | .F, (m + 1, n) => (m, n)
+
+def lfRun : List BicyclicLF → Nat × Nat → Nat × Nat
+  | [], s => s
+  | k :: w, s => lfRun w (lfStep k s)
+
+/-- `F` cancels `L` on every state (`F ∘ L = id`). -/
+theorem r20_bicyclic_forget_cancels_lift (s : Nat × Nat) :
+    lfStep .F (lfStep .L s) = s := rfl
+
 /-- One reduction step on accumulator `(fCount, lCount)` representing
     `L^lCount ∘ F^fCount` (left-to-right `F^fCount ++ L^lCount`). -/
-def lfReduceStep (acc : Nat × Nat) : LF → Nat × Nat
+def lfReduceStep (acc : Nat × Nat) : BicyclicLF → Nat × Nat
   | .L => (acc.1, acc.2 + 1)
   | .F =>
     match acc.2 with
     | 0 => (acc.1 + 1, 0)
     | l + 1 => (acc.1, l)
 
-def lfReduce (acc : Nat × Nat) : List LF → Nat × Nat
+def lfReduce (acc : Nat × Nat) : List BicyclicLF → Nat × Nat
   | [] => acc
   | k :: w => lfReduce (lfReduceStep acc k) w
 
 def lfApplyNF (fl : Nat × Nat) (s : Nat × Nat) : Nat × Nat :=
   lfRun (List.replicate fl.1 .F ++ List.replicate fl.2 .L) s
 
-private theorem lfRun_append (u v : List LF) (s : Nat × Nat) :
+private theorem lfRun_append (u v : List BicyclicLF) (s : Nat × Nat) :
     lfRun (u ++ v) s = lfRun v (lfRun u s) := by
   induction u generalizing s with
   | nil => rfl
   | cons k u ih => exact ih (lfStep k s)
 
-private theorem lfApplyNF_step (acc : Nat × Nat) (k : LF) (s : Nat × Nat) :
+private theorem lfApplyNF_step (acc : Nat × Nat) (k : BicyclicLF) (s : Nat × Nat) :
     lfApplyNF (lfReduceStep acc k) s = lfStep k (lfApplyNF acc s) := by
   obtain ⟨f, l⟩ := acc
   cases k with
   | L =>
     simp only [lfReduceStep, lfApplyNF]
     rw [lfRun_append, lfRun_append]
-    have hrep : List.replicate (l + 1) LF.L = List.replicate l LF.L ++ [LF.L] :=
+    have hrep : List.replicate (l + 1) BicyclicLF.L = List.replicate l BicyclicLF.L ++ [BicyclicLF.L] :=
       List.replicate_succ'
     rw [hrep, lfRun_append]
     rfl
@@ -514,23 +463,23 @@ private theorem lfApplyNF_step (acc : Nat × Nat) (k : LF) (s : Nat × Nat) :
     cases l with
     | zero =>
       simp only [lfReduceStep, lfApplyNF, List.replicate_zero, List.append_nil]
-      have hrep : List.replicate (f + 1) LF.F = List.replicate f LF.F ++ [LF.F] :=
+      have hrep : List.replicate (f + 1) BicyclicLF.F = List.replicate f BicyclicLF.F ++ [BicyclicLF.F] :=
         List.replicate_succ'
       rw [hrep, lfRun_append]
       rfl
     | succ l' =>
       simp only [lfReduceStep, lfApplyNF]
       rw [lfRun_append, lfRun_append]
-      have hrep : List.replicate (l' + 1) LF.L = List.replicate l' LF.L ++ [LF.L] :=
+      have hrep : List.replicate (l' + 1) BicyclicLF.L = List.replicate l' BicyclicLF.L ++ [BicyclicLF.L] :=
         List.replicate_succ'
       rw [hrep, lfRun_append]
-      exact (r20_forget_cancels_lift (lfRun (List.replicate l' .L) (lfRun (List.replicate f .F) s))).symm
+      exact (r20_bicyclic_forget_cancels_lift (lfRun (List.replicate l' .L) (lfRun (List.replicate f .F) s))).symm
 
-/-- Every word `w : List LF` acts identically to a canonical `L^m ∘ F^n`
+/-- Every word `w : List BicyclicLF` acts identically to a canonical `L^m ∘ F^n`
     normal form (`List.replicate n .F ++ List.replicate m .L` in left-to-right `lfRun`). -/
-theorem r20_word_normal_form (w : List LF) (s : Nat × Nat) :
+theorem r20_word_normal_form (w : List BicyclicLF) (s : Nat × Nat) :
     ∃ m n : Nat, lfRun w s = lfRun (List.replicate n .F ++ List.replicate m .L) s := by
-  suffices h : ∀ (u : List LF) (acc : Nat × Nat),
+  suffices h : ∀ (u : List BicyclicLF) (acc : Nat × Nat),
       lfRun u (lfApplyNF acc s) = lfApplyNF (lfReduce acc u) s by
     refine ⟨(lfReduce (0, 0) w).2, (lfReduce (0, 0) w).1, ?_⟩
     simpa [lfApplyNF, lfRun] using h w (0, 0)
@@ -583,7 +532,7 @@ theorem r20_criterion_bounds_not_represented :
 #print axioms r12_pigeonhole_obstruction
 #print axioms r13_list_monoid_not_comm
 #print axioms r13_bool_and_not_cancellative
-#print axioms r14_signed_balance_inv_cancel
+#print axioms r14_pair_quotient_inv_cancel
 #print axioms r14_nat_has_no_add_inverse
 #print axioms r15_group_mul_inv_cancel_right
 #print axioms r15_absorbing_monoid_no_inverse
@@ -592,6 +541,7 @@ theorem r20_criterion_bounds_not_represented :
 #print axioms lf_fold_preserves_value
 #print axioms lf_final_update
 #print axioms r20_forget_cancels_lift
+#print axioms r20_bicyclic_forget_cancels_lift
 #print axioms r20_lift_forget_loss
 #print axioms r20_word_normal_form
 #print axioms r20_criterion_bounds_not_represented

@@ -338,7 +338,6 @@ theorem witnessed_endpoints (P : PtdRel) (h : Irrefl P.r) : P.a ≠ P.b :=
 #print axioms initial_unique
 #print axioms initial_unique_endo
 #print axioms initial_of_iso
-#print axioms oriented_rigid
 #print axioms d2_unique_endo
 #print axioms d2_map_not_injective_into_loop
 #print axioms s2_not_initial
