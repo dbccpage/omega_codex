@@ -23,7 +23,7 @@ def test_the_retired_duplicate_path_is_gone() -> None:
 
 
 def test_oewas_does_not_re_export_prompt_civilization() -> None:
-    import omega_engine_operads as oewas
+    import omega_engine.moscow.operads as oewas
 
     assert "prompt_civilization" not in oewas.__all__
     with pytest.raises(AttributeError):

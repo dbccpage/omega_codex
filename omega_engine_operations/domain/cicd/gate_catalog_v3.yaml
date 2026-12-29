@@ -56,9 +56,9 @@ gates:
     cwd: "."
     route:
       runner_kind: "PYTHON"
-      entrypoint: "omega_engine_operads/skill_operad/validate_operad.py"
+      entrypoint: "omega_engine/moscow/operads/skill_operad/validate_operad.py"
       argv:
-        - "omega_engine_operads/skill_operad/validate_operad.py"
+        - "omega_engine/moscow/operads/skill_operad/validate_operad.py"
 
   - gate_id: "rule_gate_v1"
     disposition: "REQUIRED"
@@ -66,9 +66,9 @@ gates:
     cwd: "."
     route:
       runner_kind: "PYTHON"
-      entrypoint: "omega_engine_operads/skill_operad/skill_compiler/rule_gate.py"
+      entrypoint: "omega_engine/moscow/operads/skill_operad/skill_compiler/rule_gate.py"
       argv:
-        - "omega_engine_operads/skill_operad/skill_compiler/rule_gate.py"
+        - "omega_engine/moscow/operads/skill_operad/skill_compiler/rule_gate.py"
 
   - gate_id: "rust_tautology_ratchet_v1"
     disposition: "REQUIRED"

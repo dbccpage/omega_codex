@@ -32,7 +32,7 @@ def _agents_composition_model():
     import sys
     from pathlib import Path
 
-    path = Path(__file__).resolve().parents[5] / ".agents/skill_operads/data_types/operad_data_type.py"
+    path = Path(__file__).resolve().parents[5] / "omega_engine/moscow/operads/skill_operad/operad_data_type.py"
     spec = importlib.util.spec_from_file_location("ar011_agents_operad_data_type", path)
     assert spec is not None and spec.loader is not None
     module = importlib.util.module_from_spec(spec)

@@ -114,7 +114,7 @@ class EpisodeTests(unittest.TestCase):
                     append_episode(root, ep)
 
     def test_persisted_episode_rows_match_their_utc_day_filename(self) -> None:
-        repo_root = PKG.parents[2]
+        repo_root = PKG.parents[4]
         episode_root = repo_root / "runs" / "skill_compiler" / "episodes"
         for path in sorted(episode_root.glob("*.jsonl")):
             for line in path.read_text(encoding="utf-8").splitlines():
@@ -128,7 +128,7 @@ class EpisodeTests(unittest.TestCase):
 
 class CanonicalPlacementTests(unittest.TestCase):
     def test_compiler_and_eval_bank_have_one_canonical_home(self) -> None:
-        repo_root = PKG.parents[2]
+        repo_root = PKG.parents[4]
         self.assertTrue((repo_root / "omega_engine/moscow/operads" / "skill_operad" / "skill_compiler").is_dir())
         self.assertTrue((repo_root / "omega_engine/moscow/operads" / "skill_operad" / "skill_compiler" / "eval_bank" / "cases.json").is_file())
         for host in (".agents", ".antigravity", ".claude", ".codex", ".gemini"):

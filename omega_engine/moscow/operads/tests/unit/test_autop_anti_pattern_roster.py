@@ -9,10 +9,12 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[5]
-ORCHESTRATOR = REPO / "omega_engine_operads" / "skills" / "auto-oe-autop" / "scripts" / "orchestrate_autop.py"
+ORCHESTRATOR = REPO / "omega_engine" / "moscow" / "operads" / "skills" / "auto-oe-autop" / "scripts" / "orchestrate_autop.py"
 LEAN_AUDITOR = (
     REPO
-    / "omega_engine_operads"
+    / "omega_engine"
+    / "moscow"
+    / "operads"
     / "skills"
     / "techne-code-lean4-anti-patterns"
     / "scripts"
@@ -20,13 +22,15 @@ LEAN_AUDITOR = (
 )
 RUST_AUDITOR = (
     REPO
-    / "omega_engine_operads"
+    / "omega_engine"
+    / "moscow"
+    / "operads"
     / "skills"
     / "techne-code-rust-anti-patterns"
     / "scripts"
     / "rust_anti_pattern_auditor.py"
 )
-LINT = REPO / "omega_engine_operads" / "skills" / "auto-anti-pattern-lint" / "scripts" / "anti_pattern_lint.py"
+LINT = REPO / "omega_engine" / "moscow" / "operads" / "skills" / "auto-anti-pattern-lint" / "scripts" / "anti_pattern_lint.py"
 CATALOG_SLOTS = (
     "autop",
     "html",

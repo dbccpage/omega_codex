@@ -10,7 +10,7 @@ from .confined_source_reader import read_confined, unique_object
 
 class FileImplementationSources:
     def __init__(self, root: Path | None = None) -> None:
-        self.root = (root or Path(__file__).absolute().parents[2]).absolute()
+        self.root = (root or Path(__file__).absolute().parents[4]).absolute()
 
     def read_group(
         self, group: str

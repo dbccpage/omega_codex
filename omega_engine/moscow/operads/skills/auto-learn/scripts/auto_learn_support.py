@@ -266,7 +266,9 @@ def repair_file(
     if check_diff:
         lint_script = (
             repo_root
-            / "omega_engine_operads"
+            / "omega_engine"
+            / "moscow"
+            / "operads"
             / "skills"
             / "auto-anti-pattern-lint"
             / "scripts"
@@ -379,7 +381,9 @@ def discover_suggestions_from_repo(repo_root: Path) -> List[Dict[str, Any]]:
                 pass
     lint_script = (
         repo_root
-        / "omega_engine_operads"
+        / "omega_engine"
+        / "moscow"
+        / "operads"
         / "skills"
         / "auto-anti-pattern-lint"
         / "scripts"
@@ -414,7 +418,9 @@ def discover_suggestions_for_files(repo_root: Path, files: List[str]) -> List[Di
     """Audit specified files directly to extract remediation suggestions."""
     lint_script = (
         repo_root
-        / "omega_engine_operads"
+        / "omega_engine"
+        / "moscow"
+        / "operads"
         / "skills"
         / "auto-anti-pattern-lint"
         / "scripts"

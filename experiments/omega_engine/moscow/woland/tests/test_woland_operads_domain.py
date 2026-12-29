@@ -13,7 +13,7 @@ import pytest
 
 MOSCOW = Path(__file__).resolve().parents[1]
 ROOT = Path(__file__).resolve().parents[4]
-OPERADS = ROOT / "omega_engine_operads"
+OPERADS = ROOT / "omega_engine" / "moscow" / "operads"
 OPERATIONS = ROOT / "omega_engine_operations"
 
 

@@ -12,17 +12,18 @@ from pathlib import Path
 import threading
 from typing import Any
 
-from omega_engine_operating_system.adapters.rust_host import ffi as native_host
 from omega_engine_operations.domain.rop.result import Refusal, Result
+
+
+def _load_native_host():
+    from omega_engine_operating_system.adapters.rust_host import ffi as native_host
+
+    return native_host
 
 
 def find_omega_symbol_game_binary() -> Path:
     """Locate the native executable by delegating to the canonical OEOS seam."""
-    from omega_engine_operating_system.adapters.rust_host.ffi import (
-        locate_host_binary,
-    )
-
-    located = locate_host_binary()
+    located = _load_native_host().locate_host_binary()
     if located.is_err:
         refusal = located.unwrap_err()
         raise FileNotFoundError(
@@ -40,7 +41,7 @@ class RustOperadHost:
             self._binary_path = Path(binary_path).resolve()
         else:
             self._binary_path = find_omega_symbol_game_binary()
-        self._host = native_host.RustSymbolGameHost(
+        self._host = _load_native_host().RustSymbolGameHost(
             binary=self._binary_path, timeout_seconds=30
         )
 

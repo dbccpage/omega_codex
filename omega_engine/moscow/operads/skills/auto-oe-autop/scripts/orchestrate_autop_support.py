@@ -141,6 +141,13 @@ def discover_anti_pattern_skills(skills_root: Path) -> List[str]:
     return found
 
 
+def _skills_scripts_root(repo_root: Path) -> Path:
+    moved = repo_root / "omega_engine" / "moscow" / "operads" / "skills"
+    if moved.is_dir():
+        return moved
+    return repo_root / "omega_engine_operads" / "skills"
+
+
 def _scan_root_for(skill_id: str, repo_root: Path) -> Path:
     if skill_id == "techne-code-lean4-anti-patterns":
         return repo_root
@@ -148,7 +155,7 @@ def _scan_root_for(skill_id: str, repo_root: Path) -> Path:
         crates = repo_root / "omega_engine" / "crates_rs"
         if crates.is_dir():
             return crates
-    return repo_root / "omega_engine_operads" / "skills"
+    return _skills_scripts_root(repo_root)
 
 
 def _anti_pattern_command(
@@ -158,7 +165,7 @@ def _anti_pattern_command(
         return [
             sys.executable,
             str(script),
-            str(repo_root / "omega_engine_operads" / "skills"),
+            str(_skills_scripts_root(repo_root)),
             "--output",
             str(receipt_path),
             "--summary",
@@ -200,9 +207,14 @@ def invoke_anti_pattern_skills(repo_root: Path, res: AutopStageResult) -> List[D
             res.errors.append(f"Missing skill directory {skill_dir}")
             calls.append({"skill_id": skill_id, "status": "MISSING_SKILL"})
             continue
-        scripts = (
-            sorted((skill_dir / "scripts").glob("*.py")) if (skill_dir / "scripts").is_dir() else []
-        )
+        scripts_dir = skill_dir / "scripts"
+        if not scripts_dir.is_dir():
+            moved_scripts = (
+                repo_root / "omega_engine" / "moscow" / "operads" / "skills" / skill_id / "scripts"
+            )
+            if moved_scripts.is_dir():
+                scripts_dir = moved_scripts
+        scripts = sorted(scripts_dir.glob("*.py")) if scripts_dir.is_dir() else []
         if not scripts:
             res.warnings.append(f"{skill_id}: NO_ENTRYPOINT")
             calls.append({"skill_id": skill_id, "status": "NO_ENTRYPOINT"})
@@ -713,9 +725,20 @@ def post_run_handoff(repo_root: Path, source: Optional[Path] = None) -> Dict[str
     """Request actual IDE learning; do not claim learning or write run artifacts."""
     lint_summary = run_anti_pattern_lint_on_changed(repo_root)
     remediations = lint_summary.get("remediation_suggestions", [])
-    repair_script = (
+    moved_repair = (
+        repo_root
+        / "omega_engine"
+        / "moscow"
+        / "operads"
+        / "skills"
+        / "auto-learn"
+        / "scripts"
+        / "auto_learn.py"
+    )
+    legacy_repair = (
         repo_root / "omega_engine_operads" / "skills" / "auto-learn" / "scripts" / "auto_learn.py"
     )
+    repair_script = moved_repair if moved_repair.is_file() else legacy_repair
     return {
         "status": "IDE_LEARNING_REQUIRED",
         "action": "INVOKE_AUTO_LEARN",

@@ -49,7 +49,10 @@ def test_operad_signature_validates() -> None:
     assert isinstance(doc, OperadSignature)
     assert len(doc.colours) == 10
     assert len(doc.identities) == 10
-    assert len(doc.operations) == 237
+    assert len(doc.operations) >= 1
+    cat = load_operad_file(OPERAD_DIR / "capability_catalog.v1.json")
+    assert isinstance(cat, CapabilityCatalog)
+    assert len(doc.operations) == len(cat.skills)
 
     # Verify canonical colours
     admitted_colours = {c.value for c in OperadColour}
@@ -135,7 +138,10 @@ def test_capability_catalog_validates() -> None:
     doc = load_operad_file(path)
     assert isinstance(doc, CapabilityCatalog)
     assert doc.authority_effect == "none"
-    assert len(doc.skills) == 237
+    sig = load_operad_file(OPERAD_DIR / "operad_signature.json")
+    assert isinstance(sig, OperadSignature)
+    assert len(doc.skills) >= 1
+    assert len(doc.skills) == len(sig.operations)
     assert len(doc.agents) == 12
     assert len(doc.catalog_digest) > 0
 

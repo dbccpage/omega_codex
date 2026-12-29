@@ -597,4 +597,289 @@ theorem initial_support_counterexample :
     s.downgraded = true ∧ s.totalSupp = 2 ∧ s.fpCount = 2 ∧
       QFrac.lt (QFrac.mkPos 1 2) (fdpTerm s) := by decide
 
+/-! ## 4. Unconditional stopped-ensemble overshoot & exact rational Ville/Markov e-process bound -/
+
+/-- Exact rational sum upper bound: if every element `fdpTerm(run)` is `≤ bound`,
+then `fdpSum cfg runs / runs.length ≤ bound` (exact cross-multiplied `Int`). -/
+private theorem fdpSum_le_of_pointwise (cfg : TregConfig) (bound : QFrac)
+    (runs : List (List TregEvent))
+    (hpt : ∀ es ∈ runs, QFrac.le (fdpTerm (runTreg cfg TregState.init es)) bound) :
+    let total := fdpSum cfg runs
+    total.num * (bound.den : Int) ≤ bound.num * (runs.length : Int) * (total.den : Int) := by
+  induction runs with
+  | nil => simp [fdpSum, QFrac.zero, QFrac.ofInt]
+  | cons es xs ih =>
+    have hx : QFrac.le (fdpTerm (runTreg cfg TregState.init es)) bound :=
+      hpt es (List.mem_cons_self ..)
+    have hr := ih (fun ys hy => hpt ys (List.mem_cons_of_mem _ hy))
+    let x := fdpTerm (runTreg cfg TregState.init es)
+    let y := fdpSum cfg xs
+    change (QFrac.add x y).num * (bound.den : Int) ≤
+      bound.num * ((es :: xs).length : Int) * ((QFrac.add x y).den : Int)
+    simp only [QFrac.add, List.length_cons, Int.natCast_add, Int.natCast_one, Int.natCast_mul]
+    have hl := Int.mul_le_mul_of_nonneg_right hx (Int.natCast_nonneg y.den)
+    have ht := Int.mul_le_mul_of_nonneg_right hr (Int.natCast_nonneg x.den)
+    grind
+
+/-- Unconditional stopped-ensemble overshoot bound: for ANY finite ensemble of unprotected
+Treg runs (including downgraded runs) with `cfg.minSupp < totalSupp`, the exact mean FDP
+is bounded by `cfg.tau + 1 / (cfg.minSupp + 1)`. Contrast `initial_support_counterexample`,
+which shows the strict inequality `cfg.minSupp < totalSupp` is required. -/
+theorem finite_stopped_overshoot_fdr (cfg : TregConfig) (hu : cfg.protectedGate = false)
+    (runs : List (List TregEvent))
+    (hgt : ∀ es ∈ runs, cfg.minSupp < (runTreg cfg TregState.init es).totalSupp) :
+    let bound := QFrac.add cfg.tau (QFrac.mkPos 1 (cfg.minSupp + 1) (by omega))
+    let total := fdpSum cfg runs
+    total.num * (bound.den : Int) ≤ bound.num * (runs.length : Int) * (total.den : Int) := by
+  apply fdpSum_le_of_pointwise cfg _ runs
+  intro es hes
+  let s := runTreg cfg TregState.init es
+  have hg : cfg.minSupp < s.totalSupp := hgt es hes
+  have hp : 0 < s.totalSupp := Nat.lt_trans cfg.minSupp_pos hg
+  have hover := treg_stopping_overshoot_bound cfg hu es hg
+  rw [fdpTerm, dite_eq_left hp]
+  -- `s.fpCount / s.totalSupp ≤ tau + 1 / s.totalSupp ≤ tau + 1 / (minSupp + 1)`
+  have hmono : QFrac.le
+      (QFrac.add cfg.tau (QFrac.mkPos 1 s.totalSupp hp))
+      (QFrac.add cfg.tau (QFrac.mkPos 1 (cfg.minSupp + 1) (by omega))) := by
+    unfold QFrac.le QFrac.add QFrac.mkPos
+    dsimp only
+    have hle : (cfg.minSupp + 1 : Int) ≤ (s.totalSupp : Int) := by omega
+    have hden : (0 : Int) ≤ (cfg.tau.den : Int) := Int.natCast_nonneg _
+    have hmul : (cfg.tau.den : Int) * (cfg.minSupp + 1 : Int) ≤
+        (cfg.tau.den : Int) * (s.totalSupp : Int) :=
+      Int.mul_le_mul_of_nonneg_left hle hden
+    have hL : (cfg.tau.num * (s.totalSupp : Int) + 1 * (cfg.tau.den : Int)) *
+        ((cfg.tau.den * (cfg.minSupp + 1) : Nat) : Int) =
+        cfg.tau.num * (cfg.tau.den : Int) * (s.totalSupp : Int) * (cfg.minSupp + 1 : Int) +
+        (cfg.tau.den : Int) * ((cfg.tau.den : Int) * (cfg.minSupp + 1 : Int)) := by
+      rw [Int.one_mul, Int.natCast_mul, Int.natCast_add, Int.natCast_one, Int.add_mul]
+      rw [show cfg.tau.num * (s.totalSupp : Int) * ((cfg.tau.den : Int) * ((cfg.minSupp : Int) + 1)) =
+            cfg.tau.num * (cfg.tau.den : Int) * (s.totalSupp : Int) * ((cfg.minSupp : Int) + 1) by
+          simp [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]]
+    have hR : (cfg.tau.num * ((cfg.minSupp + 1 : Nat) : Int) + 1 * (cfg.tau.den : Int)) *
+        ((cfg.tau.den * s.totalSupp : Nat) : Int) =
+        cfg.tau.num * (cfg.tau.den : Int) * (s.totalSupp : Int) * (cfg.minSupp + 1 : Int) +
+        (cfg.tau.den : Int) * ((cfg.tau.den : Int) * (s.totalSupp : Int)) := by
+      rw [Int.one_mul, Int.natCast_mul, Int.natCast_add, Int.natCast_one, Int.add_mul]
+      rw [show cfg.tau.num * ((cfg.minSupp : Int) + 1) * ((cfg.tau.den : Int) * (s.totalSupp : Int)) =
+            cfg.tau.num * (cfg.tau.den : Int) * (s.totalSupp : Int) * ((cfg.minSupp : Int) + 1) by
+          simp [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]]
+    rw [hL, hR]
+    exact Int.add_le_add_left (Int.mul_le_mul_of_nonneg_left hmul hden) _
+  -- Transitivity of `QFrac.le` via positive denominators.
+  have hpos1 : (0 : Int) < ((QFrac.add cfg.tau (QFrac.mkPos 1 s.totalSupp hp)).den : Int) :=
+    Int.natCast_pos.mpr (QFrac.add cfg.tau (QFrac.mkPos 1 s.totalSupp hp)).den_pos
+  unfold QFrac.le at hover hmono ⊢
+  have h1 := Int.mul_le_mul_of_nonneg_right hover
+    (Int.natCast_nonneg (QFrac.add cfg.tau (QFrac.mkPos 1 (cfg.minSupp + 1) (by omega))).den)
+  have h2 := Int.mul_le_mul_of_nonneg_right hmono
+    (Int.natCast_nonneg (QFrac.mkPos (s.fpCount : Int) s.totalSupp hp).den)
+  have hmid :
+      (QFrac.mkPos (s.fpCount : Int) s.totalSupp hp).num *
+        ((QFrac.add cfg.tau (QFrac.mkPos 1 (cfg.minSupp + 1) (by omega))).den : Int) *
+        ((QFrac.add cfg.tau (QFrac.mkPos 1 s.totalSupp hp)).den : Int) ≤
+      (QFrac.add cfg.tau (QFrac.mkPos 1 (cfg.minSupp + 1) (by omega))).num *
+        ((QFrac.mkPos (s.fpCount : Int) s.totalSupp hp).den : Int) *
+        ((QFrac.add cfg.tau (QFrac.mkPos 1 s.totalSupp hp)).den : Int) := by
+    let pA := (QFrac.mkPos (s.fpCount : Int) s.totalSupp hp)
+    let pB := QFrac.add cfg.tau (QFrac.mkPos 1 s.totalSupp hp)
+    let pC := QFrac.add cfg.tau (QFrac.mkPos 1 (cfg.minSupp + 1) (by omega))
+    calc pA.num * (pC.den : Int) * (pB.den : Int)
+        = pA.num * (pB.den : Int) * (pC.den : Int) := by
+          rw [Int.mul_assoc, Int.mul_comm (pC.den : Int), ← Int.mul_assoc]
+      _ ≤ pB.num * (pA.den : Int) * (pC.den : Int) := h1
+      _ = pB.num * (pC.den : Int) * (pA.den : Int) := by
+          rw [Int.mul_assoc, Int.mul_comm (pA.den : Int), ← Int.mul_assoc]
+      _ ≤ pC.num * (pB.den : Int) * (pA.den : Int) := h2
+      _ = pC.num * (pA.den : Int) * (pB.den : Int) := by
+          rw [Int.mul_assoc, Int.mul_comm (pB.den : Int), ← Int.mul_assoc]
+  exact Int.le_of_mul_le_mul_right hmid hpos1
+
+/-! ### Exact rational finite-space Ville / Markov e-process bound -/
+
+/-- Weighted sum of exact rationals over a finite list of `(weight, eVal)` outcomes. -/
+def weightedQSum : List (Nat × QFrac) → QFrac
+  | [] => QFrac.zero
+  | (w, e) :: rest => QFrac.add (QFrac.mul (QFrac.ofInt w) e) (weightedQSum rest)
+
+def totalWeight : List (Nat × QFrac) → Nat
+  | [] => 0
+  | (w, _) :: rest => w + totalWeight rest
+
+/-- Total weight of outcomes where `eVal ≥ 1 / alpha` (i.e., `1 ≤ alpha * eVal`). -/
+def badWeight (alpha : QFrac) : List (Nat × QFrac) → Nat
+  | [] => 0
+  | (w, e) :: rest =>
+    (if QFrac.le QFrac.one (QFrac.mul alpha e) then w else 0) + badWeight alpha rest
+
+/-- Exact rational finite Markov inequality on e-values:
+if all `e_i ≥ 0` and `0 < alpha`, then `(badWeight alpha xs) ≤ alpha * weightedQSum xs`. -/
+theorem finite_markov_indicator_bound (alpha : QFrac) (ha : 0 < alpha.num)
+    (xs : List (Nat × QFrac)) (hnn : ∀ p ∈ xs, 0 ≤ p.2.num) :
+    let s := weightedQSum xs
+    ((badWeight alpha xs : Int) * (alpha.den : Int) * (s.den : Int)) ≤
+      alpha.num * s.num := by
+  induction xs with
+  | nil => simp [weightedQSum, badWeight, QFrac.zero, QFrac.ofInt]
+  | cons p rest ih =>
+    rcases p with ⟨w, e⟩
+    have he : 0 ≤ e.num := hnn (w, e) (List.mem_cons_self ..)
+    have hrest := ih (fun q hq => hnn q (List.mem_cons_of_mem _ hq))
+    have hw_term :
+        ((if QFrac.le QFrac.one (QFrac.mul alpha e) then w else 0 : Nat) : Int) *
+          (alpha.den : Int) * (e.den : Int) ≤
+        alpha.num * ((w : Int) * e.num) := by
+      by_cases hb : QFrac.le QFrac.one (QFrac.mul alpha e)
+      · simp only [hb, ↓reduceIte]
+        unfold QFrac.le QFrac.one QFrac.mul QFrac.ofInt at hb
+        dsimp only at hb
+        have h1 : 1 * ((alpha.den * e.den : Nat) : Int) ≤ alpha.num * e.num := by
+          simpa using hb
+        have hm := Int.mul_le_mul_of_nonneg_left h1 (Int.natCast_nonneg w)
+        simp only [Int.one_mul, Int.natCast_mul] at hm
+        have hL : (w : Int) * (alpha.den : Int) * (e.den : Int) = (w : Int) * ((alpha.den : Int) * (e.den : Int)) := by
+          rw [Int.mul_assoc]
+        have hR : alpha.num * ((w : Int) * e.num) = (w : Int) * (alpha.num * e.num) := by
+          rw [Int.mul_left_comm]
+        rw [hL, hR]; exact hm
+      · simp only [hb, ↓reduceIte, Int.natCast_zero, Int.zero_mul]
+        exact Int.mul_nonneg (Int.le_of_lt ha) (Int.mul_nonneg (Int.natCast_nonneg w) he)
+    let r := weightedQSum rest
+    have hL := Int.mul_le_mul_of_nonneg_right hw_term (Int.natCast_nonneg r.den)
+    have hR := Int.mul_le_mul_of_nonneg_right hrest (Int.natCast_nonneg e.den)
+    let c : Nat := if QFrac.le QFrac.one (QFrac.mul alpha e) then w else 0
+    change ((c + badWeight alpha rest : Nat) : Int) *
+        (alpha.den : Int) * (((1 * e.den) * r.den : Nat) : Int) ≤
+      alpha.num * ((w : Int) * e.num * (r.den : Int) + r.num * ((1 * e.den : Nat) : Int))
+    simp only [Nat.one_mul, Int.natCast_add, Int.natCast_mul]
+    have hsum := Int.add_le_add hL hR
+    have hEqL :
+        ((c : Int) + (badWeight alpha rest : Int)) *
+          (alpha.den : Int) * ((e.den : Int) * (r.den : Int)) =
+        ((c : Int) * (alpha.den : Int) * (e.den : Int) * (r.den : Int)) +
+        ((badWeight alpha rest : Int) * (alpha.den : Int) * (r.den : Int) * (e.den : Int)) := by
+      rw [Int.add_mul, Int.add_mul]
+      rw [show (badWeight alpha rest : Int) * (alpha.den : Int) * ((e.den : Int) * (r.den : Int)) =
+            (badWeight alpha rest : Int) * (alpha.den : Int) * (r.den : Int) * (e.den : Int) by
+          simp [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]]
+      rw [show (c : Int) * (alpha.den : Int) * ((e.den : Int) * (r.den : Int)) =
+            (c : Int) * (alpha.den : Int) * (e.den : Int) * (r.den : Int) by
+          rw [← Int.mul_assoc]]
+    have hEqR :
+        alpha.num * ((w : Int) * e.num * (r.den : Int) + r.num * (e.den : Int)) =
+        alpha.num * ((w : Int) * e.num) * (r.den : Int) + alpha.num * r.num * (e.den : Int) := by
+      rw [Int.mul_add]
+      congr 1
+      · simp [Int.mul_assoc, Int.mul_comm]
+      · simp [Int.mul_left_comm, Int.mul_comm]
+    rw [hEqL, hEqR]
+    exact hsum
+
+/-- Exact rational finite-space Ville / Markov bound:
+if every `e_i ≥ 0`, `0 < alpha`, and the weighted average e-value is at most `1`
+(`weightedQSum xs ≤ totalWeight xs`), then the total weight with `e_i ≥ 1 / alpha`
+satisfies `badWeight alpha xs ≤ alpha * totalWeight xs` (exact cross-multiplied `Int`). -/
+theorem finite_eprocess_markov_bound (alpha : QFrac) (ha : 0 < alpha.num)
+    (xs : List (Nat × QFrac))
+    (hnn : ∀ p ∈ xs, 0 ≤ p.2.num)
+    (havg : QFrac.le (weightedQSum xs) (QFrac.ofInt (totalWeight xs))) :
+    (badWeight alpha xs : Int) * (alpha.den : Int) ≤
+      alpha.num * (totalWeight xs : Int) := by
+  have hm := finite_markov_indicator_bound alpha ha xs hnn
+  let s := weightedQSum xs
+  unfold QFrac.le QFrac.ofInt at havg
+  dsimp only at havg
+  have havg' : s.num ≤ (totalWeight xs : Int) * (s.den : Int) := by
+    simpa [s, Int.mul_one] using havg
+  have hscaled := Int.mul_le_mul_of_nonneg_left havg' (Int.le_of_lt ha)
+  have hchain : (badWeight alpha xs : Int) * (alpha.den : Int) * (s.den : Int) ≤
+      alpha.num * (totalWeight xs : Int) * (s.den : Int) := by
+    have hR : alpha.num * ((totalWeight xs : Int) * (s.den : Int)) =
+        alpha.num * (totalWeight xs : Int) * (s.den : Int) := (Int.mul_assoc ..).symm
+    exact Int.le_trans hm (hR ▸ hscaled)
+  exact Int.le_of_mul_le_mul_right hchain (Int.natCast_pos.mpr s.den_pos)
+
+/-- Finite-branching discrete nonnegative supermartingale (e-process) step lemma:
+if each branch `b` multiplies the current nonnegative e-value `e0` by a nonnegative
+step factor whose weighted average is `≤ 1`, then the weighted sum of next-step
+e-values is `≤ totalWeight * e0`. -/
+def scaleOutcomes (e0 : QFrac) (xs : List (Nat × QFrac)) : List (Nat × QFrac) :=
+  xs.map fun (w, f) => (w, QFrac.mul e0 f)
+
+theorem weightedQSum_scaleOutcomes (e0 : QFrac) (xs : List (Nat × QFrac)) :
+    QFrac.eqv (weightedQSum (scaleOutcomes e0 xs)) (QFrac.mul e0 (weightedQSum xs)) := by
+  induction xs with
+  | nil => simp [scaleOutcomes, weightedQSum, QFrac.eqv, QFrac.mul, QFrac.zero, QFrac.ofInt]
+  | cons p rest ih =>
+    rcases p with ⟨w, f⟩
+    unfold QFrac.eqv at ih ⊢
+    let a := weightedQSum (scaleOutcomes e0 rest)
+    let b := weightedQSum rest
+    have hsimp :
+        (weightedQSum (scaleOutcomes e0 ((w, f) :: rest))).num *
+          ((QFrac.mul e0 (weightedQSum ((w, f) :: rest))).den : Int) =
+        (QFrac.mul e0 (weightedQSum ((w, f) :: rest))).num *
+          ((weightedQSum (scaleOutcomes e0 ((w, f) :: rest))).den : Int) := by
+      change ((w : Int) * (e0.num * f.num) * (a.den : Int) + a.num * ((1 * (e0.den * f.den) : Nat) : Int)) *
+          ((e0.den * ((1 * f.den) * b.den) : Nat) : Int) =
+        (e0.num * ((w : Int) * f.num * (b.den : Int) + b.num * ((1 * f.den : Nat) : Int))) *
+          (((1 * (e0.den * f.den)) * a.den : Nat) : Int)
+      simp only [Nat.one_mul, Int.natCast_mul]
+      rw [Int.add_mul, Int.mul_add, Int.add_mul]
+      have hih : a.num * ((e0.den : Int) * (b.den : Int)) = e0.num * b.num * (a.den : Int) := by
+        simpa [a, b, QFrac.mul, Int.natCast_mul] using ih
+      have ht1 :
+          (w : Int) * (e0.num * f.num) * (a.den : Int) * ((e0.den : Int) * ((f.den : Int) * (b.den : Int))) =
+          e0.num * ((w : Int) * f.num * (b.den : Int)) * ((e0.den : Int) * (f.den : Int) * (a.den : Int)) := by
+        simp [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]
+      have ht2 :
+          a.num * ((e0.den : Int) * (f.den : Int)) * ((e0.den : Int) * ((f.den : Int) * (b.den : Int))) =
+          e0.num * (b.num * (f.den : Int)) * ((e0.den : Int) * (f.den : Int) * (a.den : Int)) := by
+        calc a.num * ((e0.den : Int) * (f.den : Int)) * ((e0.den : Int) * ((f.den : Int) * (b.den : Int)))
+            = (a.num * ((e0.den : Int) * (b.den : Int))) * ((e0.den : Int) * (f.den : Int) * (f.den : Int)) := by
+              simp [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]
+          _ = (e0.num * b.num * (a.den : Int)) * ((e0.den : Int) * (f.den : Int) * (f.den : Int)) := by
+              rw [hih]
+          _ = e0.num * (b.num * (f.den : Int)) * ((e0.den : Int) * (f.den : Int) * (a.den : Int)) := by
+              simp [Int.mul_assoc, Int.mul_left_comm, Int.mul_comm]
+      rw [ht1, ht2]
+    exact hsimp
+
+theorem eprocess_step_le (e0 : QFrac) (he0 : 0 ≤ e0.num)
+    (xs : List (Nat × QFrac))
+    (hstep : QFrac.le (weightedQSum xs) (QFrac.ofInt (totalWeight xs))) :
+    QFrac.le (weightedQSum (scaleOutcomes e0 xs))
+      (QFrac.mul (QFrac.ofInt (totalWeight xs)) e0) := by
+  have heq := weightedQSum_scaleOutcomes e0 xs
+  have hmul := QFrac.le_of_mul_le he0 hstep
+  let lhs := weightedQSum (scaleOutcomes e0 xs)
+  let mid := QFrac.mul e0 (weightedQSum xs)
+  let r1 := QFrac.mul e0 (QFrac.ofInt (totalWeight xs))
+  let r2 := QFrac.mul (QFrac.ofInt (totalWeight xs)) e0
+  have hpos : (0 : Int) < (mid.den : Int) := Int.natCast_pos.mpr mid.den_pos
+  have h1 : lhs.num * (r2.den : Int) * (mid.den : Int) =
+      mid.num * (r2.den : Int) * (lhs.den : Int) := by
+    have : lhs.num * (mid.den : Int) = mid.num * (lhs.den : Int) := heq
+    calc lhs.num * (r2.den : Int) * (mid.den : Int)
+        = (lhs.num * (mid.den : Int)) * (r2.den : Int) := by
+          rw [Int.mul_assoc, Int.mul_comm (r2.den : Int) (mid.den : Int), ← Int.mul_assoc]
+      _ = (mid.num * (lhs.den : Int)) * (r2.den : Int) := by rw [this]
+      _ = mid.num * (r2.den : Int) * (lhs.den : Int) := by
+          rw [Int.mul_assoc, Int.mul_comm (lhs.den : Int) (r2.den : Int), ← Int.mul_assoc]
+  have h2 : mid.num * (r2.den : Int) ≤ r2.num * (mid.den : Int) := by
+    have hcomm_n : r1.num = r2.num := by simp [r1, r2, QFrac.mul, QFrac.ofInt, Int.mul_comm]
+    have hcomm_d : r1.den = r2.den := by simp [r1, r2, QFrac.mul, QFrac.ofInt, Nat.mul_comm]
+    have hm : mid.num * (r1.den : Int) ≤ r1.num * (mid.den : Int) := hmul
+    rwa [hcomm_n, hcomm_d] at hm
+  have h3 := Int.mul_le_mul_of_nonneg_right h2 (Int.natCast_nonneg lhs.den)
+  have h4 : lhs.num * (r2.den : Int) * (mid.den : Int) ≤
+      r2.num * (lhs.den : Int) * (mid.den : Int) := by
+    calc lhs.num * (r2.den : Int) * (mid.den : Int)
+        = mid.num * (r2.den : Int) * (lhs.den : Int) := h1
+      _ ≤ r2.num * (mid.den : Int) * (lhs.den : Int) := h3
+      _ = r2.num * (lhs.den : Int) * (mid.den : Int) := by
+          rw [Int.mul_assoc, Int.mul_comm (mid.den : Int) (lhs.den : Int), ← Int.mul_assoc]
+  exact Int.le_of_mul_le_mul_right h4 hpos
+
 end AnomalonV000.SequentialTreg

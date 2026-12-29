@@ -97,6 +97,7 @@ def scan_file(file_path: Path, repo_root: Path) -> List[PatternFinding]:
             ) and (
                 re.search("['\\\"]file:///[a-zA-Z]:", line)
                 or re.search("['\\\"][a-zA-Z]:[/\\\\]Users[/\\\\]", line)
+                or re.search("['\\\"]/(?:Users|home)/[A-Za-z0-9._-]+/", line)
             ):
                 findings.append(
                     PatternFinding(
@@ -215,14 +216,45 @@ def run_hunter(
                     all_files.append(p)
     all_files.sort()
     findings: List[PatternFinding] = []
+    scanned_by_lang: Dict[str, int] = {}
+    ext_to_lang = {".py": "python", ".rs": "rust", ".lean": "lean4", ".sql": "sql"}
+    checked_duals: Dict[str, List[tuple[str, str]]] = {
+        "python": [
+            ("AP_PY_001", "HP_PY_001_scoped_mypy_overrides"),
+            ("AP_PY_006", "HP_PY_006_dynamic_repository_relative_resolution"),
+            ("AP_SQL_001", "HP_SQL_001_parameterized_query_binding"),
+        ],
+        "rust": [("AP_RS_002", "HP_RS_002_deterministic_key_trait_derive")],
+        "lean4": [("AP_LN_001", "HP_LN_001_zero_sorry_axiom_allowlist")],
+        "sql": [("AP_SQL_002", "HP_SQL_002_unit_of_work_transaction_fence")],
+    }
     for f in all_files:
+        lang = ext_to_lang.get(f.suffix.lower())
+        if lang is not None:
+            scanned_by_lang[lang] = scanned_by_lang.get(lang, 0) + 1
         findings.extend(scan_file(f, repo_root))
+    found_ids = {finding.pattern_id for finding in findings}
+    healthy_certifications: List[Dict[str, Any]] = []
+    for lang, count in sorted(scanned_by_lang.items()):
+        if count <= 0:
+            continue
+        for pat_id, dual in checked_duals.get(lang, []):
+            if pat_id not in found_ids:
+                healthy_certifications.append(
+                    {
+                        "language": lang,
+                        "checked_pattern_id": pat_id,
+                        "dual_pattern": dual,
+                        "scanned_files_count": count,
+                    }
+                )
     receipt = ScanReceipt(
         scan_id=f"AP_SCAN_{datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%d_%H%M%S')}",
         timestamp_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
         authority_effect="None",
         scanned_files_count=len(all_files),
         findings=findings,
+        healthy_certifications=healthy_certifications,
         status="PASS" if not findings else "FINDINGS",
     )
     if output_path:

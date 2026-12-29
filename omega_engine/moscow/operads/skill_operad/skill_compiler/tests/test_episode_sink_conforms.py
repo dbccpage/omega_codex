@@ -33,7 +33,7 @@ import pathlib
 import pytest
 
 HERE = pathlib.Path(__file__).resolve()
-REPO_ROOT = HERE.parents[4]
+REPO_ROOT = HERE.parents[6]
 EPISODES = REPO_ROOT / "runs" / "skill_compiler" / "episodes"
 BASELINE = (
     HERE.parents[2] / "json" / "episode_sink_baseline.json"

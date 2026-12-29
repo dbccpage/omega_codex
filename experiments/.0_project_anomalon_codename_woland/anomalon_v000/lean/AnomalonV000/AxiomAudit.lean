@@ -13,6 +13,7 @@ import AnomalonV000.InfiniteFixedPoints
 import AnomalonV000.BeliefSynthesis
 import AnomalonV000.SequentialTreg
 import AnomalonV000.CorpusTailAndChannel
+import AnomalonV000.SemiThueCM28
 
 /-!
 # AnomalonV000 Axiom Audit (v0.2.0)
@@ -254,3 +255,21 @@ Expected: every declaration depends only on a subset of `{propext, Classical.cho
 #print axioms AnomalonV000.BeliefSynthesis.rankedAction_progress
 #print axioms AnomalonV000.SequentialTreg.finite_active_fdr
 #print axioms AnomalonV000.SequentialTreg.initial_support_counterexample
+
+-- Step 2 extensions: GAP-06 CSP-to-table bridge, GAP-03 rollout, GAP-04 stopped ensemble & e-process, GAP-07 CM28
+#print axioms AnomalonV000.TreewidthGluing.populateTD_allBagsValid_iff_satisfies
+#print axioms AnomalonV000.TreewidthGluing.solveCSPBounded_spec
+#print axioms AnomalonV000.TreewidthGluing.c4_csp_solved
+#print axioms AnomalonV000.TreewidthGluing.k3_csp_refuted
+#print axioms AnomalonV000.BeliefSynthesis.rankedAction_reaches_goal
+#print axioms AnomalonV000.BeliefSynthesis.beliefWinSure_ranked_reaches_goal
+#print axioms AnomalonV000.BeliefSynthesis.probeGame_ranked_rollout
+#print axioms AnomalonV000.SequentialTreg.finite_stopped_overshoot_fdr
+#print axioms AnomalonV000.SequentialTreg.finite_eprocess_markov_bound
+#print axioms AnomalonV000.SequentialTreg.eprocess_step_le
+#print axioms AnomalonV000.SemiThueCM28.mem_execOneStep_iff
+#print axioms AnomalonV000.SemiThueCM28.cm28_bounded_depth_incomplete
+#print axioms AnomalonV000.SemiThueCM28.tm_halts_iff_stReach
+#print axioms AnomalonV000.SemiThueCM28.diagonal_halting_undecidable
+#print axioms AnomalonV000.SemiThueCM28.cm28_semithue_reach_undecidable_of_universal
+#print axioms AnomalonV000.SemiThueCM28.length_reducing_stReach_decidable

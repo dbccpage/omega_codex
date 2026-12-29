@@ -13,12 +13,13 @@ import AnomalonV000.InfiniteFixedPoints
 import AnomalonV000.BeliefSynthesis
 import AnomalonV000.SequentialTreg
 import AnomalonV000.CorpusTailAndChannel
+import AnomalonV000.SemiThueCM28
 
 /-!
 # Anomalon v000: Hermetic Lean 4.35.0 Formalization (v0.2.0)
 
 Zero Mathlib, zero `sorry`, zero `admit`, zero custom axioms, zero `native_decide`.
-Imports all fifteen modules covering the audited and repaired `F305` acquisition core,
+Imports all sixteen modules covering the audited and repaired `F305` acquisition core,
 the twelve required extension topics, finite countermodels (`CM02`, `CM11`, `CM13`, `CM15`–`CM32`, `CM43`),
 bounded treewidth-`k` gluing (`GAP-06`), infinite-carrier fixed points (`GAP-02`),
 partial-observation belief-space synthesis (`GAP-03`), sequential Treg & Alpha-Wealth bounds (`GAP-04`),
