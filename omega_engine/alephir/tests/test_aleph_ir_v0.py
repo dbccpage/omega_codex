@@ -122,7 +122,7 @@ class TestNativeLeanDemandCheck(unittest.TestCase):
         self.assertEqual(out["payload"]["code"], "length-mismatch")
         # Transition out of bounds
         rc, out = self._run_raw(
-            b'{"carrier":[0,1],"report":["A","B"],"transitions":[{"name":"bad","map":[0,5]}]}'
+            b'{"carrier":[0,1],"report":["A","B"],"demands":[],"transitions":[{"name":"bad","map":[0,5]}]}'
         )
         self.assertEqual(rc, 11)
         self.assertEqual(out["payload"]["code"], "transition-out-of-bounds")

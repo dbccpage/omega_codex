@@ -106,6 +106,24 @@ _FORBIDDEN_TOKENS = re.compile(
     r"(?<![A-Za-z0-9_'.])(?:sorry|admit|native_decide|axiom)(?![A-Za-z0-9_'])")
 
 
+# Command-level and metaprogramming syntax a candidate fragment may not
+# carry (review F01).  A fragment is spliced into one generated theorem line;
+# these words could end that command and start another (``@[command_elab]``
+# to replace ``#print axioms``, ``set_option debug.skipKernelTC``) or run
+# code that logs text (``run_tac``, ``by_elab``).  ``#`` and ``;`` are
+# refused separately.
+_FRAGMENT_COMMAND_TOKENS = re.compile(
+    r"@\[|(?<![A-Za-z0-9_'.])(?:"
+    r"theorem|lemma|def|abbrev|instance|example|opaque|structure|class|"
+    r"inductive|coinductive|mutual|namespace|section|end|universe|variable|"
+    r"import|export|attribute|deriving|macro|macro_rules|syntax|elab|"
+    r"elab_rules|notation|infix|infixl|infixr|prefix|postfix|"
+    r"declare_syntax_cat|initialize|builtin_initialize|set_option|"
+    r"run_cmd|run_elab|run_meta|run_tac|by_elab|unsafe|private|protected|"
+    r"noncomputable|partial|implemented_by|extern"
+    r")(?![A-Za-z0-9_'])")
+
+
 _UNIVERSE_NAMES = ("u", "v", "w")
 
 
@@ -152,7 +170,36 @@ _BINDER_INFO_NAMES = {0: "default", 1: "implicit", 2: "strict-implicit",
                       3: "instance-implicit"}
 
 
-_VACUOUS_HYPOTHESIS_HEADS = frozenset({"False", "Empty"})
+# Vacuity heads.  ``PEmpty`` is universe polymorphic: it is recognised
+# whatever its universe arguments (``PEmpty.{1}``, ``PEmpty.{u+1}``).
+_VACUOUS_HYPOTHESIS_HEADS = frozenset({"False", "Empty", "PEmpty"})
+
+# Vacuity authority (review F03).  Detection is head matching only: no
+# inhabitation procedure is attempted, so "not detected" never means
+# "nonvacuous".  Nonvacuity is established only when every binder's type is
+# a sort or a bare constant from this closed list of inhabited types.
+VACUITY_DETECTED = "detected-vacuous"
+NONVACUITY_ESTABLISHED = "established-nonvacuous"
+NONVACUITY_NOT_ESTABLISHED = "nonvacuity-not-established"
+_INHABITED_BINDER_HEADS = frozenset(
+    {"Nat", "Int", "Bool", "Unit", "PUnit", "True", "String"})
+
+
+# Standard mathematical verification policy: the only axioms a replayed proof
+# may depend on (transitively, as reported by Lean's ``#print axioms``).
+# Anything else -- ``sorryAx``, ``Lean.ofReduceBool``, ``Lean.trustCompiler``,
+# ``decide +native`` auxiliary axioms, any custom axiom -- is kernel-checked
+# but not policy-checked, and never promotes.  Do not enlarge silently; a
+# different policy needs its own name and an explicit caller.
+STANDARD_AXIOM_POLICY_NAME = "standard-mathematical"
+STANDARD_AXIOM_POLICY = frozenset({"propext", "Quot.sound", "Classical.choice"})
+
+
+# Lean options for every replay compile: warnings are errors (a `sorry`
+# warning, a deprecation, a linter-reported problem cannot pass), except the
+# unused-variable style linter, which reports binder names, not evidence.
+REPLAY_LEAN_OPTIONS = ("-DwarningAsError=true",
+                       "-Dlinter.unusedVariables=false")
 
 
 @dataclass

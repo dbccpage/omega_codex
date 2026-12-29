@@ -18,7 +18,7 @@ from pathlib import Path
 from ..domain import schemas as _schemas
 
 
-from .verify_common import CHECK_KINDS, CandidatePair, CleanRecompileFailure, ENV_FINGERPRINT_KIND, ENV_PROVENANCE_BINDING_USE, LeanEnv, NAMESPACE, VerifyResult, _BUDGET_NOTE, _FORBIDDEN_TOKENS, _ISOLATED_NOTE, _NAME_RE, _NEVER_REPLAYED_NOTE, _SCOPE_RANK, _TIMEOUT_NOTE
+from .verify_common import REPLAY_LEAN_OPTIONS, STANDARD_AXIOM_POLICY, STANDARD_AXIOM_POLICY_NAME, CHECK_KINDS, CandidatePair, CleanRecompileFailure, ENV_FINGERPRINT_KIND, ENV_PROVENANCE_BINDING_USE, LeanEnv, NAMESPACE, VerifyResult, _BUDGET_NOTE, _FORBIDDEN_TOKENS, _ISOLATED_NOTE, _NAME_RE, _NEVER_REPLAYED_NOTE, _SCOPE_RANK, _TIMEOUT_NOTE
 from .verify_elaborated import classify_elaborated_contract
 from .verify_env import _run_lean, compute_env_digest, toolchain_string
 from .verify_names import _validate_code_fragment, explicit_ref, universe_names, validate_name
@@ -83,21 +83,149 @@ def _header(env):
     return "\n".join(lines) + "\n", max_u
 
 
-def _parse_axioms(log, theorem_names):
-    """Map generated theorem name -> axiom list from #print axioms output."""
+_CENSUS_RE = re.compile(
+    r"'(?P<name>[^']+)' (?:does not depend on any axioms|"
+    r"depends on axioms: \[(?P<list>[^\]]*)\])", re.DOTALL)
+
+
+def _parse_census_text(data):
+    """``(name, axioms)`` if ``data`` is exactly one census message, else None."""
+    match = _CENSUS_RE.fullmatch(data.strip())
+    if match is None:
+        return None
+    raw = match.group("list")
+    found = [] if raw is None else [
+        a.strip() for a in raw.replace("\n", " ").split(",") if a.strip()]
+    return match.group("name"), found
+
+
+def _parse_axioms(log, print_lines):
+    """Bind each ``#print axioms`` line of Checked.lean to its own message.
+
+    ``log`` is ``lean --json`` output (one message object per line);
+    ``print_lines`` maps the 1-based line of each generated
+    ``#print axioms checkN`` command to ``checkN``.  The census of ``checkN``
+    is the single information message positioned on that line whose text
+    names ``NAMESPACE.checkN``.  Refused (``RuntimeError``), so nothing is
+    recorded: an unparseable line, a census-shaped message anywhere else
+    (candidate output imitating the census), no census or more than one
+    message on a print line, or a census naming another declaration.
+    """
+    by_line = {}
+    for raw in log.splitlines():
+        if not raw.strip():
+            continue
+        try:
+            msg = json.loads(raw)
+            line = int(msg["pos"]["line"])
+            severity, data = msg["severity"], msg["data"]
+        except (ValueError, KeyError, TypeError) as exc:
+            raise RuntimeError(
+                f"unparseable Lean message in census log ({exc}): "
+                f"{raw[:300]}") from exc
+        if line not in print_lines:
+            if isinstance(data, str) and _CENSUS_RE.search(data):
+                raise RuntimeError(
+                    f"census-shaped message outside the #print axioms lines "
+                    f"(line {line}); candidate output is not a census: "
+                    f"{data[:300]}")
+            continue
+        by_line.setdefault(line, []).append((severity, data))
     axioms = {}
-    pattern = re.compile(
-        r"'(?P<name>[^']+)' (?:does not depend on any axioms|"
-        r"depends on axioms: \[(?P<list>[^\]]*)\])", re.DOTALL)
-    for match in pattern.finditer(log):
-        name = match.group("name")
-        raw = match.group("list")
-        axioms[name] = [] if raw is None else [
-            a.strip() for a in raw.replace("\n", " ").split(",") if a.strip()]
-    missing = [n for n in theorem_names if f"{NAMESPACE}.{n}" not in axioms]
-    if missing:
-        raise RuntimeError(f"axiom audit missing for {missing}; log: {log[:500]}")
-    return {n: axioms[f"{NAMESPACE}.{n}"] for n in theorem_names}
+    for line, theorem in print_lines.items():
+        msgs = by_line.get(line, [])
+        if len(msgs) != 1:
+            raise RuntimeError(
+                f"axiom audit for {theorem} expects exactly one message on "
+                f"line {line}, got {len(msgs)}: {msgs!r:.300}")
+        severity, data = msgs[0]
+        parsed = _parse_census_text(data) if isinstance(data, str) else None
+        if severity != "information" or parsed is None:
+            raise RuntimeError(
+                f"axiom audit for {theorem} is malformed: {data!r:.300}")
+        name, found = parsed
+        if name != f"{NAMESPACE}.{theorem}":
+            raise RuntimeError(
+                f"axiom audit on line {line} names {name}, expected "
+                f"{NAMESPACE}.{theorem}")
+        axioms[theorem] = found
+    return axioms
+
+
+def _axiom_census_path():
+    return Path(__file__).resolve().parents[4] / "fm" / "lean" / "AlephIR" \
+        / "AxiomCensus.lean"
+
+
+def _structured_census(env, workdir, theorems):
+    """``collectAxioms`` over ``Checked.olean`` for ``NAMESPACE.checkN``.
+
+    Runs ``AxiomCensus.lean`` with ``lean --run`` (``importModules``: no
+    command elaborator, macro or initializer of Checked runs).  Any failure
+    raises ``RuntimeError``: there is no fallback to the textual census.
+    """
+    script = _axiom_census_path()
+    if not script.is_file():
+        raise RuntimeError(f"structured axiom census not found at {script}")
+    lean_bin = env.resolved_lean()
+    sub_env = env.subprocess_env()
+    sub_env["LEAN_PATH"] = os.pathsep.join(
+        [str(Path(workdir).resolve())] + env.effective_lean_path())
+    lean_dir = Path(lean_bin).resolve().parent
+    if (lean_dir.parent / "lib" / "lean").is_dir():
+        sub_env["LEAN_SYSROOT"] = str(lean_dir.parent)
+    sub_env["PATH"] = str(lean_dir) + os.pathsep + sub_env.get("PATH", "")
+    names = [f"{NAMESPACE}.{t}" for t in theorems]
+    cmd = [lean_bin, "--run", str(script), "--module", "Checked"]
+    for name in names:
+        cmd += ["--decl", name]
+    try:
+        proc = subprocess.run(cmd, cwd=workdir, env=sub_env,
+                              stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                              text=True, timeout=env.timeout)
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        raise RuntimeError(f"structured axiom census did not run: {exc}") \
+            from exc
+    (Path(workdir) / "axiom_census.jsonl").write_text(proc.stdout)
+    if proc.returncode != 0:
+        raise RuntimeError(f"structured axiom census exited "
+                           f"{proc.returncode}: {proc.stderr[:500]}")
+    rows = {}
+    try:
+        for line in proc.stdout.splitlines():
+            if line.strip():
+                row = json.loads(line)
+                if row["requested_name"] in rows:
+                    raise RuntimeError(
+                        f"duplicate census row for {row['requested_name']}")
+                rows[row["requested_name"]] = row
+    except (ValueError, KeyError, TypeError) as exc:
+        raise RuntimeError(f"structured axiom census unparseable: {exc}") \
+            from exc
+    out = {}
+    for theorem, name in zip(theorems, names):
+        row = rows.get(name)
+        if row is None or row.get("found") is not True \
+                or not isinstance(row.get("axioms"), list):
+            raise RuntimeError(f"structured axiom census has no record for "
+                               f"{name}: {row!r}")
+        out[theorem] = row["axioms"]
+    return out
+
+
+AXIOM_CENSUS_METHOD = {
+    "textual": "#print axioms, bound to its own command line (lean --json)",
+    "structured": "collectAxioms over Checked.olean (AxiomCensus.lean)",
+    "rule": "both must agree as sets, else nothing is recorded",
+    "trusted": ["pinned Lean toolchain (kernel, elaborator, collectAxioms)",
+                "configured imports and preamble, and their .olean axiom "
+                "summaries"],
+}
+
+
+def unauthorized_axioms(axioms, policy=STANDARD_AXIOM_POLICY):
+    """Axioms outside ``policy``, in census order."""
+    return [a for a in axioms if a not in policy]
 
 
 def _export_elaborated(env, workdir, names):
@@ -219,7 +347,8 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
         trial_text = header + "".join(a["line_text"] + "\n" for a in generated) \
             + f"end {NAMESPACE}\n"
         (workdir / "Trial.lean").write_text(trial_text)
-        proc = _run_lean(env, ["Trial.lean"], cwd=workdir)
+        proc = _run_lean(env, [*REPLAY_LEAN_OPTIONS, "Trial.lean"],
+                         cwd=workdir)
         trial_log = proc.stdout
         (workdir / "trial.log").write_text(trial_log)
         header_lines = header.count("\n")
@@ -241,12 +370,21 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
     checked_log = ""
     axiom_map = {}
     if survivors:
+        # The census commands sit outside the namespace, name each theorem
+        # in full and print full names: inside ``namespace`` (or under an
+        # ``open``) #print axioms shortens names, so ``check6._native…`` or
+        # ``propext`` could stand for ``AlephIRCheck.propext``.
         checked_text = header + "".join(a["line_text"] + "\n" for a in survivors) \
-            + "".join(f"#print axioms {a['theorem']}\n" for a in survivors) \
-            + f"end {NAMESPACE}\n"
+            + f"end {NAMESPACE}\n" \
+            + "".join(f"set_option pp.fullNames true in "
+                      f"#print axioms {NAMESPACE}.{a['theorem']}\n"
+                      for a in survivors)
+        first_print = header.count("\n") + len(survivors) + 2
+        print_lines = {first_print + k: a["theorem"]
+                       for k, a in enumerate(survivors)}
         (workdir / "Checked.lean").write_text(checked_text)
-        proc = _run_lean(env, ["-o", "Checked.olean", "Checked.lean"],
-                         cwd=workdir)
+        proc = _run_lean(env, [*REPLAY_LEAN_OPTIONS, "--json", "-o",
+                               "Checked.olean", "Checked.lean"], cwd=workdir)
         checked_log = proc.stdout
         (workdir / "checked.log").write_text(checked_log)
         if proc.returncode != 0:
@@ -255,13 +393,31 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
                 f"positive evidence recorded: {checked_log[:1000]}",
                 checked_log=checked_log, toolchain=toolchain,
                 env_digest=env_digest, env_manifest=env_payload)
-        axiom_map = _parse_axioms(checked_log, [a["theorem"] for a in survivors])
+        axiom_map = _parse_axioms(checked_log, print_lines)
+        structured = _structured_census(
+            env, workdir, [a["theorem"] for a in survivors])
+        for theorem, found in axiom_map.items():
+            if sorted(found) != sorted(structured[theorem]):
+                raise RuntimeError(
+                    f"axiom census disagreement for {theorem}: #print axioms "
+                    f"{sorted(found)} vs collectAxioms "
+                    f"{sorted(structured[theorem])}; nothing recorded")
         for attempt in survivors:
-            attempt["axioms"] = axiom_map[attempt["theorem"]]
+            # Full names from the environment; the text only corroborates.
+            attempt["axioms"] = sorted(structured[attempt["theorem"]])
+            attempt["kernel_checked"] = True
+            outside = unauthorized_axioms(attempt["axioms"])
+            attempt["policy_checked"] = not outside
             if "sorryAx" in attempt["axioms"]:
                 attempt["status"] = "rejected-sorryAx"
                 attempt["detail"] = ("axiom audit contains sorryAx; admitted "
                                      "proof is not evidence")
+            elif outside:
+                attempt["status"] = "rejected-unauthorized-axiom"
+                attempt["detail"] = (
+                    f"kernel-checked, but depends on {outside} outside the "
+                    f"{STANDARD_AXIOM_POLICY_NAME} policy "
+                    f"{sorted(STANDARD_AXIOM_POLICY)}; not evidence")
             else:
                 attempt["status"] = "proved"
 
@@ -316,6 +472,9 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
             "proof_term": a["spec"].proof_term,
             "hypotheses": list(a["spec"].hypotheses),
             "axioms": a.get("axioms"),
+            # Kernel acceptance and policy acceptance are separate facts.
+            "kernel_checked": a.get("kernel_checked", False),
+            "policy_checked": a.get("policy_checked", False),
             "statement_evidence": ("kernel-checked-statement"
                                    if a["status"] == "proved" else None),
             # Elaborated contract (promotion authority).
@@ -404,6 +563,8 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
             "proof": proof,
             "owner": owner,
             "axioms": axioms,
+            "axiom_policy": STANDARD_AXIOM_POLICY_NAME,
+            "axiom_census_method": AXIOM_CENSUS_METHOD if shown else None,
             "toolchain": toolchain,
             "env_digest": env_digest,
             # partial fingerprint labelling: env_digest must not be used
@@ -433,6 +594,8 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
             "separating_witness": verdict.witness if verdict else None,
             "vacuous_hypothesis": bool(verdict
                                        and verdict.vacuous_hypothesis),
+            # Absence of detected vacuity is not established nonvacuity.
+            "nonvacuity": verdict.nonvacuity if verdict else None,
             "left_universes": verdict.left_universes if verdict else [],
             "right_universes": verdict.right_universes if verdict else [],
             "differing_implicit_positions": (
@@ -462,7 +625,12 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
                 "right_universes": verdict.right_universes,
                 "differing_implicit_positions":
                     verdict.differing_implicit_positions,
+                # Persisted with the edge and part of its evidence key: a
+                # permutation edge is never a positional one (review F02).
+                "universe_correspondence": verdict.universe_correspondence,
             } if verdict else None),
+            "universe_correspondence": (verdict.universe_correspondence
+                                        if verdict else None),
             # checked_edge index aliases + attempt-level detail
             "relation": cls,
             "theorem_name": (f"{NAMESPACE}.{shown['theorem']}"

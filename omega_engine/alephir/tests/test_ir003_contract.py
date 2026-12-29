@@ -132,7 +132,7 @@ class TestElaboratedContract(unittest.TestCase):
             CandidatePair("A.U", "B.V", checks=(check(
                 "iff", "∀ x, @A.U.{0} x ↔ @B.V.{1} x",
                 "fun x => ⟨fun _ => rfl, fun _ => rfl⟩"),)),
-            # 14: same universe instantiation, full domain at that universe.
+            # 14: same concrete universe on both heads: universe-specialized.
             CandidatePair("A.U", "B.V", checks=(check(
                 "iff", "∀ x, @A.U.{0} x ↔ @B.V.{0} x",
                 "fun x => Iff.rfl"),)),
@@ -315,11 +315,16 @@ class TestElaboratedContract(unittest.TestCase):
         self.assertEqual(row["left_universes"], [["0"]])
         self.assertEqual(row["right_universes"], [["s", ["0"]]])
 
-    def test_same_universe_full_domain(self):
-        row = self.assertRow(14, "proved-logical-iff",
-                             "full-domain-logical-equivalence", True, True,
-                             "IFF")
+    def test_same_universe_concrete_level_is_universe_specialized(self):
+        # Phase 01 D3: the same concrete level on both heads (``.{0}``) is
+        # agreement at that universe only, not a full-domain equivalence of
+        # the universe-polymorphic declarations.
+        row = self.assertRow(14, "specialized-agreement",
+                             "specialized-agreement", False, False,
+                             "UNRESOLVED")
         self.assertEqual(row["left_universes"], [["0"]])
+        self.assertEqual(row["elaborated_contract"]["restriction"],
+                         "universe-specialized")
 
     def test_implicit_telescope_full_vs_differing_instance(self):
         self.assertRow(15, "proved-logical-iff",
