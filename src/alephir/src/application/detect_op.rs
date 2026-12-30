@@ -5,7 +5,9 @@
 use crate::domain::detect::{
     alias_whitelist_from_text, detect_cli_payload, AliasWhitelist, DetectCliPayload, DetectRecord,
 };
-use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH, read_bounded_line, LineRead};
+use crate::infrastructure::jsonl::{
+    parse_json_bounded, read_bounded_line, LineRead, MAX_JSON_DEPTH,
+};
 use crate::outcome::{EngineError, EngineResult, MathematicalOutcome};
 use std::io::BufRead;
 use std::path::Path;
@@ -55,9 +57,8 @@ pub fn run_detect<R: BufRead>(
     let records = load_detect_records(reader)?;
     let whitelist: Option<AliasWhitelist> = match opts.aliases_path {
         Some(path) => {
-            let text = std::fs::read_to_string(path).map_err(|e| {
-                EngineError::new("io-error", format!("{}: {e}", path.display()))
-            })?;
+            let text = std::fs::read_to_string(path)
+                .map_err(|e| EngineError::new("io-error", format!("{}: {e}", path.display())))?;
             Some(alias_whitelist_from_text(&text)?)
         }
         None => None,

@@ -9,5 +9,6 @@ pub mod detect;
 pub mod export_record;
 pub mod expr;
 pub mod generalize;
+pub mod import_header;
 pub mod inventory;
 pub mod ir_keys;

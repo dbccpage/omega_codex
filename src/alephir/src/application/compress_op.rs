@@ -8,7 +8,9 @@ use crate::outcome::{
 };
 use serde_json::Value;
 
-pub fn run_compress_raw(input: &CompressInput) -> Result<CompressionReceipt, crate::outcome::EngineError> {
+pub fn run_compress_raw(
+    input: &CompressInput,
+) -> Result<CompressionReceipt, crate::outcome::EngineError> {
     compress_under_demand(input)
 }
 

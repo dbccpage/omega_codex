@@ -1,0 +1,389 @@
+//! One native-exporter job: run `aleph-export-ir --pairs` for one module,
+//! write its JSONL shard atomically, and summarise what came back.
+//!
+//! AuthorityEffect: None. The runner checks transport facts (exit status,
+//! JSON lines, record identity, receipt lines) only. It does not validate
+//! export receipts or provenance (the Python `export_provenance` validator
+//! and the Rust ingest contract own that), and it never claims a module's
+//! declarations are complete.
+//!
+//! Receipt (F04): the exporter's receipt line is kept verbatim, written
+//! next to the shard as `<shard-stem>.receipt.json`, and returned for the
+//! job row. Transport checks only: schema, `module_identity` equal to the
+//! job's module, `requested_artifact` naming the job's `.olean`,
+//! `artifact_digest` equal to the digest taken before the run (else the
+//! artifact changed under the exporter), and a `loaded_modules` list (the
+//! compiled environment the export depended on). Keeping the receipt is
+//! not authenticating it: `export_provenance.validate_receipt` still owns
+//! that.
+//!
+//! Temporary files: `<final>.<pid>.tmp`, unique per process; a guard
+//! removes them on every exit path. The receipt is renamed into place
+//! before the shard, so a crash between the renames leaves a receipt that
+//! no longer matches its job row, which the pool detects.
+//!
+//! Deadline (F07): the child runs in its own process group (Unix); on
+//! timeout the whole group is killed, and the stderr reader is waited for
+//! a bounded grace period only, so a descendant that keeps stderr open
+//! cannot hold the job past its deadline. No transitive `.olean` is
+//! copied: the child gets `LEAN_PATH`.
+
+use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
+use crate::outcome::EngineError;
+use sha2::{Digest, Sha256};
+use std::fs;
+use std::io::{BufRead, BufReader, Read};
+use std::path::{Path, PathBuf};
+use std::process::{Command, Stdio};
+use std::time::{Duration, Instant};
+
+pub const EXPORT_RECEIPT_SCHEMA_V2: &str = "aleph_ir.export_receipt/v2";
+
+#[derive(Clone, Debug)]
+pub struct ExportJob {
+    pub path: String,
+    pub module: String,
+    pub olean: PathBuf,
+    /// SHA-256 of `olean` taken before the run.
+    pub olean_sha256: String,
+    pub shard: PathBuf,
+}
+
+/// Grace period for the stderr reader after the child exits or is killed.
+pub const STDERR_GRACE: Duration = Duration::from_secs(2);
+
+#[derive(Clone, Debug)]
+pub struct ExportSettings {
+    pub exporter: PathBuf,
+    pub lean_path: String,
+    pub include_proofs: bool,
+    pub max_decls: Option<usize>,
+    pub timeout: Duration,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum JobState {
+    Done,
+    Failed(String),
+}
+
+#[derive(Clone, Debug)]
+pub struct JobResult {
+    pub path: String,
+    pub module: String,
+    pub state: JobState,
+    pub exit_code: Option<i32>,
+    pub records: usize,
+    pub malformed_lines: usize,
+    pub receipts: usize,
+    pub shard_sha256: String,
+    pub shard_bytes: u64,
+    pub shard_mtime_ns: i64,
+    /// The receipt line exactly as the exporter wrote it.
+    pub receipt_json: Option<String>,
+    pub receipt_sha256: String,
+    pub receipt_bytes: u64,
+    pub receipt_mtime_ns: i64,
+    /// `provenance.loaded_modules` of the receipt.
+    pub loaded_modules: Vec<String>,
+    pub stderr_tail: String,
+    pub elapsed_ms: u64,
+}
+
+struct TmpGuard(PathBuf);
+
+impl Drop for TmpGuard {
+    fn drop(&mut self) {
+        let _ = fs::remove_file(&self.0);
+    }
+}
+
+fn tmp_of(path: &Path) -> PathBuf {
+    let mut s = path.as_os_str().to_owned();
+    s.push(format!(".{}.tmp", std::process::id()));
+    PathBuf::from(s)
+}
+
+/// `shards/ab/<h>.jsonl` -> `shards/ab/<h>.receipt.json`.
+pub fn receipt_path_of(shard: &Path) -> PathBuf {
+    shard.with_extension("receipt.json")
+}
+
+fn same_file(a: &Path, b: &Path) -> bool {
+    a == b || matches!((fs::canonicalize(a), fs::canonicalize(b)), (Ok(x), Ok(y)) if x == y)
+}
+
+#[cfg(unix)]
+fn own_process_group(cmd: &mut Command) {
+    use std::os::unix::process::CommandExt;
+    cmd.process_group(0);
+}
+
+#[cfg(not(unix))]
+fn own_process_group(_cmd: &mut Command) {}
+
+/// Kill the child and, on Unix, every process in its group.
+fn kill_tree(child: &mut std::process::Child) {
+    #[cfg(unix)]
+    {
+        let _ = Command::new("kill")
+            .args(["-KILL", &format!("-{}", child.id())])
+            .stdout(Stdio::null())
+            .stderr(Stdio::null())
+            .status();
+    }
+    let _ = child.kill();
+    let _ = child.wait();
+}
+
+pub fn run_export_job(job: &ExportJob, cfg: &ExportSettings) -> JobResult {
+    let started = Instant::now();
+    let mut result = JobResult {
+        path: job.path.clone(),
+        module: job.module.clone(),
+        state: JobState::Failed("not-run".into()),
+        exit_code: None,
+        records: 0,
+        malformed_lines: 0,
+        receipts: 0,
+        shard_sha256: String::new(),
+        shard_bytes: 0,
+        shard_mtime_ns: 0,
+        receipt_json: None,
+        receipt_sha256: String::new(),
+        receipt_bytes: 0,
+        receipt_mtime_ns: 0,
+        loaded_modules: Vec::new(),
+        stderr_tail: String::new(),
+        elapsed_ms: 0,
+    };
+    let outcome = run_inner(job, cfg, &mut result);
+    if let Err(e) = outcome {
+        result.state = JobState::Failed(e.code);
+        if result.stderr_tail.is_empty() {
+            result.stderr_tail = e.detail;
+        }
+    }
+    result.elapsed_ms = started.elapsed().as_millis() as u64;
+    result
+}
+
+fn run_inner(
+    job: &ExportJob,
+    cfg: &ExportSettings,
+    result: &mut JobResult,
+) -> Result<(), EngineError> {
+    let io = |e: std::io::Error| EngineError::new("io-error", e.to_string());
+    if let Some(parent) = job.shard.parent() {
+        fs::create_dir_all(parent).map_err(io)?;
+    }
+    let tmp = tmp_of(&job.shard);
+    let guard = TmpGuard(tmp.clone());
+    let out = fs::File::create(&tmp).map_err(io)?;
+    let mut cmd = Command::new(&cfg.exporter);
+    cmd.arg("--pairs");
+    if cfg.include_proofs {
+        cmd.arg("--include-proofs");
+    }
+    if let Some(m) = cfg.max_decls {
+        cmd.args(["--max", &m.to_string()]);
+    }
+    cmd.arg(&job.module).arg(&job.olean);
+    cmd.env("LEAN_PATH", &cfg.lean_path);
+    cmd.stdin(Stdio::null()).stdout(out).stderr(Stdio::piped());
+    own_process_group(&mut cmd);
+    let mut child = cmd.spawn().map_err(|e| {
+        EngineError::new(
+            "exporter-spawn-failed",
+            format!("{}: {e}", cfg.exporter.display()),
+        )
+    })?;
+    // Drain stderr on a thread so a chatty child cannot block; the result
+    // comes back over a channel so waiting for it is bounded.
+    let mut stderr = child.stderr.take();
+    let (err_tx, err_rx) = std::sync::mpsc::channel::<Vec<u8>>();
+    std::thread::spawn(move || {
+        let mut buf = Vec::new();
+        if let Some(s) = stderr.as_mut() {
+            let _ = s.read_to_end(&mut buf);
+        }
+        let _ = err_tx.send(buf);
+    });
+    let deadline = Instant::now() + cfg.timeout;
+    let status = loop {
+        match child.try_wait().map_err(io)? {
+            Some(st) => break Some(st),
+            None if Instant::now() >= deadline => {
+                kill_tree(&mut child);
+                break None;
+            }
+            None => std::thread::sleep(Duration::from_millis(5)),
+        }
+    };
+    let wait_for = deadline
+        .saturating_duration_since(Instant::now())
+        .min(STDERR_GRACE)
+        .max(Duration::from_millis(200));
+    let err_bytes = match err_rx.recv_timeout(wait_for) {
+        Ok(b) => Some(b),
+        Err(_) => {
+            // A descendant still holds stderr open: kill the group and give
+            // the reader one more grace period, then abandon it.
+            kill_tree(&mut child);
+            err_rx.recv_timeout(STDERR_GRACE).ok()
+        }
+    };
+    let err_text = String::from_utf8_lossy(err_bytes.as_deref().unwrap_or_default()).into_owned();
+    let mut receipt_line: Option<String> = None;
+    for line in err_text.lines() {
+        let t = line.trim();
+        if t.starts_with('{') && t.contains(EXPORT_RECEIPT_SCHEMA_V2) {
+            match parse_json_bounded(t, MAX_JSON_DEPTH) {
+                Ok(v)
+                    if v.get("schema").and_then(|s| s.as_str())
+                        == Some(EXPORT_RECEIPT_SCHEMA_V2) =>
+                {
+                    result.receipts += 1;
+                    receipt_line = Some(t.to_owned());
+                }
+                _ => result.malformed_lines += 1,
+            }
+        }
+    }
+    let tail_start = err_text.len().saturating_sub(400);
+    let mut cut = tail_start;
+    while !err_text.is_char_boundary(cut) {
+        cut += 1;
+    }
+    result.stderr_tail = err_text[cut..].to_owned();
+    if status.is_some() && err_bytes.is_none() {
+        return Err(EngineError::new(
+            "exporter-stderr-not-closed",
+            "a descendant kept stderr open past the exporter's exit; process group killed",
+        ));
+    }
+    let Some(status) = status else {
+        return Err(EngineError::new(
+            "exporter-timeout",
+            format!("process group killed after {:?}", cfg.timeout),
+        ));
+    };
+    result.exit_code = status.code();
+
+    // Validate the shard line by line: JSON, `module` equal to the job's
+    // module, `name` a string. Hash the bytes as read.
+    let file = fs::File::open(&tmp).map_err(io)?;
+    let mut hasher = Sha256::new();
+    let mut reader = BufReader::new(file);
+    let mut line = String::new();
+    loop {
+        line.clear();
+        let n = reader.read_line(&mut line).map_err(io)?;
+        if n == 0 {
+            break;
+        }
+        hasher.update(line.as_bytes());
+        result.shard_bytes += n as u64;
+        let t = line.trim();
+        if t.is_empty() {
+            continue;
+        }
+        match parse_json_bounded(t, MAX_JSON_DEPTH) {
+            Ok(v)
+                if v.get("module").and_then(|m| m.as_str()) == Some(job.module.as_str())
+                    && v.get("name").is_some_and(|n| n.is_string()) =>
+            {
+                result.records += 1
+            }
+            _ => result.malformed_lines += 1,
+        }
+    }
+    result.shard_sha256 = format!("{:x}", hasher.finalize());
+    if !status.success() {
+        return Err(EngineError::new(
+            "exporter-nonzero-exit",
+            format!("exit {:?}", status.code()),
+        ));
+    }
+    if result.malformed_lines > 0 {
+        return Err(EngineError::new(
+            "exporter-malformed-output",
+            format!("{} malformed lines", result.malformed_lines),
+        ));
+    }
+    if result.receipts != 1 {
+        return Err(EngineError::new(
+            "exporter-receipt-count",
+            format!(
+                "expected 1 export receipt for one module, saw {}",
+                result.receipts
+            ),
+        ));
+    }
+    let line = receipt_line.unwrap_or_default();
+    result.loaded_modules = check_receipt_transport(&line, job)?;
+    // Publish: receipt first, then shard (see module doc).
+    let receipt_path = receipt_path_of(&job.shard);
+    let receipt_tmp = tmp_of(&receipt_path);
+    let receipt_guard = TmpGuard(receipt_tmp.clone());
+    let mut receipt_bytes = line.clone().into_bytes();
+    receipt_bytes.push(b'\n');
+    fs::write(&receipt_tmp, &receipt_bytes).map_err(io)?;
+    fs::rename(&receipt_tmp, &receipt_path).map_err(io)?;
+    drop(receipt_guard);
+    fs::rename(&tmp, &job.shard).map_err(io)?;
+    drop(guard); // tmp no longer exists; removal is a no-op
+    let shard_meta = fs::metadata(&job.shard).map_err(io)?;
+    let receipt_meta = fs::metadata(&receipt_path).map_err(io)?;
+    result.shard_mtime_ns = crate::infrastructure::source_scan::mtime_ns(&shard_meta);
+    result.receipt_mtime_ns = crate::infrastructure::source_scan::mtime_ns(&receipt_meta);
+    result.receipt_bytes = receipt_bytes.len() as u64;
+    result.receipt_sha256 = format!("{:x}", Sha256::digest(&receipt_bytes));
+    result.receipt_json = Some(line);
+    result.state = JobState::Done;
+    Ok(())
+}
+
+/// Transport checks on the receipt line; returns `loaded_modules`.
+fn check_receipt_transport(line: &str, job: &ExportJob) -> Result<Vec<String>, EngineError> {
+    let bad = |what: String| EngineError::new("exporter-receipt-mismatch", what);
+    let v = parse_json_bounded(line, MAX_JSON_DEPTH)
+        .map_err(|e| bad(format!("receipt is not JSON: {}", e.detail)))?;
+    let module = v.get("module_identity").and_then(|m| m.as_str());
+    if module != Some(job.module.as_str()) {
+        return Err(bad(format!(
+            "receipt module_identity {module:?} != job module {:?}",
+            job.module
+        )));
+    }
+    let requested = v.get("requested_artifact").and_then(|m| m.as_str());
+    if !requested.is_some_and(|r| same_file(Path::new(r), &job.olean)) {
+        return Err(bad(format!(
+            "receipt requested_artifact {requested:?} is not {}",
+            job.olean.display()
+        )));
+    }
+    let digest = v.get("artifact_digest").and_then(|m| m.as_str());
+    if digest != Some(job.olean_sha256.as_str()) {
+        return Err(EngineError::new(
+            "artifact-changed-during-export",
+            format!(
+                "receipt artifact_digest {digest:?}, pre-run sha256 {}",
+                job.olean_sha256
+            ),
+        ));
+    }
+    let loaded = v
+        .get("provenance")
+        .and_then(|p| p.get("loaded_modules"))
+        .and_then(|l| l.as_array())
+        .ok_or_else(|| bad("receipt has no provenance.loaded_modules list".into()))?;
+    loaded
+        .iter()
+        .map(|m| {
+            m.as_str()
+                .map(str::to_owned)
+                .ok_or_else(|| bad("loaded_modules entry is not a string".into()))
+        })
+        .collect()
+}

@@ -17,11 +17,13 @@ use aleph_ir::application::corpus_ops::{
 };
 use aleph_ir::application::dag_ops::{analyze_jsonl, verify_witness};
 use aleph_ir::application::detect_op::{run_detect, DetectOptions};
+use aleph_ir::application::export_pool_op::{run_export_pool, ExportPoolConfig};
 use aleph_ir::application::generalize_op::{
     extract_pair, run_anti_unify, run_anti_unify_batch, run_canonical_condition,
     run_index_conditions, run_query_conditions, run_transport_cert_with_universes,
 };
 use aleph_ir::application::inventory_ops::inventory_tree;
+use aleph_ir::application::sync_op::{run_sync, SyncConfig};
 use aleph_ir::domain::compress::CompressInput;
 use aleph_ir::domain::expr::Budget;
 use aleph_ir::domain::generalize::{
@@ -678,7 +680,11 @@ fn run_analyze_families(args: &[String]) -> ExitCode {
             "usage: aleph-ir analyze-families --db <path.sqlite> [--min-cluster N] [--limit N]",
         );
     };
-    emit_result(analyze_families(&PathBuf::from(db_path), min_cluster, limit))
+    emit_result(analyze_families(
+        &PathBuf::from(db_path),
+        min_cluster,
+        limit,
+    ))
 }
 
 fn run_backfill(args: &[String]) -> ExitCode {
@@ -698,10 +704,7 @@ fn run_backfill(args: &[String]) -> ExitCode {
         }
     }
     let Some(db_path) = db else {
-        return emit_error(
-            "usage",
-            "usage: aleph-ir backfill --db <path.sqlite>",
-        );
+        return emit_error("usage", "usage: aleph-ir backfill --db <path.sqlite>");
     };
     emit_result(backfill_deps_and_sigs(&PathBuf::from(db_path)))
 }
@@ -826,18 +829,15 @@ fn read_json_input(path: &str) -> Result<serde_json::Value, ExitCode> {
 
 /// `aleph-ir inventory` — computational core ported from
 /// `omega_engine/alephir/aleph_ir/inventory.py` + converge.py
-/// `inventory_tree`. SQLite three-pass scan and the Lean header
-/// grammar are fenced to slice 2. AuthorityEffect: None; digests are
+/// `inventory_tree`. Output is the standard `EngineEnvelope`
+/// (ALEPHIR_REFACTOR_005); the incremental scan and the Lean header
+/// grammar are `aleph-ir sync`. AuthorityEffect: None; digests are
 /// invalidation indexes, not certificates.
 fn run_inventory(args: &[String]) -> ExitCode {
     match args.first().map(String::as_str) {
         Some("canon") => {
             let names: Vec<String> = args[1..].iter().map(|n| canon_module(n)).collect();
-            if emit_json(&json!({ "canon": names })) {
-                ExitCode::from(0)
-            } else {
-                ExitCode::from(2)
-            }
+            emit_result(Ok(MathematicalOutcome::Accepted(json!({ "canon": names }))))
         }
         Some("fingerprint") => {
             let mut input: Option<String> = None;
@@ -869,16 +869,7 @@ fn run_inventory(args: &[String]) -> ExitCode {
                         return emit_error("usage", format!("invalid fingerprint nodes: {e}"))
                     }
                 };
-            match fingerprint_dependencies(&nodes) {
-                Ok(result) => {
-                    if emit_json(&result) {
-                        ExitCode::from(0)
-                    } else {
-                        ExitCode::from(2)
-                    }
-                }
-                Err(err) => emit_error(&err.code, err.detail),
-            }
+            emit_result(fingerprint_dependencies(&nodes).map(MathematicalOutcome::Accepted))
         }
         Some("reuse") => {
             let mut input: Option<String> = None;
@@ -907,16 +898,12 @@ fn run_inventory(args: &[String]) -> ExitCode {
                 Ok(n) => n,
                 Err(e) => return emit_error("usage", format!("invalid reuse inputs: {e}")),
             };
-            match decide_artifact_reuse(&inputs) {
-                Ok(decision) => {
-                    if emit_json(&decision) {
-                        ExitCode::from(0)
-                    } else {
-                        ExitCode::from(2)
-                    }
-                }
-                Err(reason) => emit_error(&reason.code, reason.detail),
-            }
+            // A violated reuse contract is a refusal (exit 11), not an
+            // infrastructure error.
+            emit_result(Ok(match decide_artifact_reuse(&inputs) {
+                Ok(decision) => MathematicalOutcome::Accepted(decision),
+                Err(reason) => MathematicalOutcome::Refused(reason),
+            }))
         }
         Some("tree") => {
             let mut repo = PathBuf::from(".");
@@ -952,16 +939,10 @@ fn run_inventory(args: &[String]) -> ExitCode {
                     "usage: aleph-ir inventory tree [--repo <path>] [--revision <rev>] [--prefix <path>]... --out <manifest.jsonl>",
                 );
             };
-            match inventory_tree(&repo, &revision, &out, &prefixes) {
-                Ok(summary) => {
-                    if emit_json(&summary) {
-                        ExitCode::from(0)
-                    } else {
-                        ExitCode::from(2)
-                    }
-                }
-                Err(err) => emit_error(&err.code, err.detail),
-            }
+            emit_result(
+                inventory_tree(&repo, &revision, &out, &prefixes)
+                    .map(MathematicalOutcome::Accepted),
+            )
         }
         _ => emit_error(
             "usage",
@@ -1098,7 +1079,9 @@ fn run_generalize(args: &[String]) -> ExitCode {
                     run_anti_unify_batch(BufReader::new(stdin.lock()), bijective_holes, max_holes)
                 } else {
                     match File::open(&batch_path) {
-                        Ok(f) => run_anti_unify_batch(BufReader::new(f), bijective_holes, max_holes),
+                        Ok(f) => {
+                            run_anti_unify_batch(BufReader::new(f), bijective_holes, max_holes)
+                        }
                         Err(e) => Err(EngineError::new("io-error", format!("{batch_path}: {e}"))),
                     }
                 };
@@ -1129,11 +1112,15 @@ fn run_generalize(args: &[String]) -> ExitCode {
             } else if let (Some(l_raw), Some(r_raw)) = (left_json, right_json) {
                 let l = match parse_json_bounded(&l_raw, MAX_JSON_DEPTH) {
                     Ok(v) => v,
-                    Err(e) => return emit_error("malformed-json", format!("--left-json: {}", e.detail)),
+                    Err(e) => {
+                        return emit_error("malformed-json", format!("--left-json: {}", e.detail))
+                    }
                 };
                 let r = match parse_json_bounded(&r_raw, MAX_JSON_DEPTH) {
                     Ok(v) => v,
-                    Err(e) => return emit_error("malformed-json", format!("--right-json: {}", e.detail)),
+                    Err(e) => {
+                        return emit_error("malformed-json", format!("--right-json: {}", e.detail))
+                    }
                 };
                 (l, r)
             } else {
@@ -1266,7 +1253,11 @@ fn run_generalize(args: &[String]) -> ExitCode {
                     "usage: aleph-ir generalize --mode query-conditions --db <path.sqlite> --kind <KIND> --name <NAME>",
                 );
             };
-            emit_result(run_query_conditions(&PathBuf::from(db_path), &qkind, &qname))
+            emit_result(run_query_conditions(
+                &PathBuf::from(db_path),
+                &qkind,
+                &qname,
+            ))
         }
         other => emit_error("usage", format!("unknown generalize --mode: {other}")),
     }
@@ -1546,16 +1537,169 @@ fn run_account(args: &[String]) -> ExitCode {
         }
     }
     let Some(manifest) = manifest else {
-        return emit_error("usage", "usage: aleph-ir account --manifest M.json [--lean BIN]");
+        return emit_error(
+            "usage",
+            "usage: aleph-ir account --manifest M.json [--lean BIN]",
+        );
     };
     let lean_path = lean.map(PathBuf::from);
     match load_account_input(&PathBuf::from(manifest), lean_path.as_deref()) {
         Ok(input) => emit_result(Ok(aleph_ir::domain::accounting::account(input))),
-        Err(ManifestProblem::Refused(reason)) => emit_result::<()>(Ok(
-            aleph_ir::outcome::MathematicalOutcome::Refused(reason),
-        )),
+        Err(ManifestProblem::Refused(reason)) => {
+            emit_result::<()>(Ok(aleph_ir::outcome::MathematicalOutcome::Refused(reason)))
+        }
         Err(ManifestProblem::Error(err)) => emit_error(&err.code, err.detail),
     }
+}
+
+fn run_sync_cmd(args: &[String]) -> ExitCode {
+    let mut root: Option<PathBuf> = None;
+    let mut module_root: Option<PathBuf> = None;
+    let mut db: Option<PathBuf> = None;
+    let mut jobs: Option<usize> = None;
+    let mut max_reads: Option<usize> = None;
+    let mut verify_all = false;
+    let mut batch: usize = 1024;
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--root" => match parse_str_flag("--root", args.get(i + 1)) {
+                Ok(v) => root = Some(PathBuf::from(v)),
+                Err(c) => return c,
+            },
+            "--module-root" => match parse_str_flag("--module-root", args.get(i + 1)) {
+                Ok(v) => module_root = Some(PathBuf::from(v)),
+                Err(c) => return c,
+            },
+            "--db" => match parse_str_flag("--db", args.get(i + 1)) {
+                Ok(v) => db = Some(PathBuf::from(v)),
+                Err(c) => return c,
+            },
+            "--jobs" => match parse_usize_flag("--jobs", args.get(i + 1)) {
+                Ok(v) => jobs = Some(v),
+                Err(c) => return c,
+            },
+            "--max-reads" => match parse_usize_flag("--max-reads", args.get(i + 1)) {
+                Ok(v) => max_reads = Some(v),
+                Err(c) => return c,
+            },
+            "--batch" => match parse_usize_flag("--batch", args.get(i + 1)) {
+                Ok(v) => batch = v,
+                Err(c) => return c,
+            },
+            "--verify-all" => {
+                verify_all = true;
+                i += 1;
+                continue;
+            }
+            other => return emit_error("usage", format!("unknown flag: {other}")),
+        }
+        i += 2;
+    }
+    let (Some(root), Some(db)) = (root, db) else {
+        return emit_error(
+            "usage",
+            "usage: aleph-ir sync --root <dir> --db <sync.sqlite> [--module-root <dir>] [--jobs N] [--max-reads N] [--batch N] [--verify-all]",
+        );
+    };
+    emit_result(run_sync(&SyncConfig {
+        root,
+        module_root,
+        db,
+        jobs,
+        max_reads,
+        verify_all,
+        batch,
+    }))
+}
+
+fn run_export_pool_cmd(args: &[String]) -> ExitCode {
+    let mut sync_db: Option<PathBuf> = None;
+    let mut olean_root: Option<PathBuf> = None;
+    let mut out_dir: Option<PathBuf> = None;
+    let mut exporter: Option<PathBuf> = None;
+    let mut jobs: usize = std::thread::available_parallelism().map_or(1, |n| n.get());
+    let mut include_proofs = false;
+    let mut max_decls: Option<usize> = None;
+    let mut timeout_s: u64 = 600;
+    let mut path_prefix: Option<String> = None;
+    let mut limit: Option<usize> = None;
+    let mut retry_failed = false;
+    let mut verify_artifacts = false;
+    let mut toolchain_libdir: Option<PathBuf> = None;
+    let mut i = 0;
+    while i < args.len() {
+        let flag = args[i].as_str();
+        match flag {
+            "--verify-artifacts" => {
+                verify_artifacts = true;
+                i += 1;
+                continue;
+            }
+            "--include-proofs" => {
+                include_proofs = true;
+                i += 1;
+                continue;
+            }
+            "--retry-failed" => {
+                retry_failed = true;
+                i += 1;
+                continue;
+            }
+            "--sync-db" | "--olean-root" | "--out" | "--exporter" | "--prefix"
+            | "--toolchain-libdir" => {
+                let v = match parse_str_flag(flag, args.get(i + 1)) {
+                    Ok(v) => v,
+                    Err(c) => return c,
+                };
+                match flag {
+                    "--sync-db" => sync_db = Some(PathBuf::from(v)),
+                    "--olean-root" => olean_root = Some(PathBuf::from(v)),
+                    "--out" => out_dir = Some(PathBuf::from(v)),
+                    "--exporter" => exporter = Some(PathBuf::from(v)),
+                    "--toolchain-libdir" => toolchain_libdir = Some(PathBuf::from(v)),
+                    _ => path_prefix = Some(v),
+                }
+            }
+            "--jobs" | "--max" | "--timeout-s" | "--limit" => {
+                let v = match parse_usize_flag(flag, args.get(i + 1)) {
+                    Ok(v) => v,
+                    Err(c) => return c,
+                };
+                match flag {
+                    "--jobs" => jobs = v.max(1),
+                    "--max" => max_decls = Some(v),
+                    "--timeout-s" => timeout_s = v as u64,
+                    _ => limit = Some(v),
+                }
+            }
+            other => return emit_error("usage", format!("unknown flag: {other}")),
+        }
+        i += 2;
+    }
+    let (Some(sync_db), Some(olean_root), Some(out_dir), Some(exporter)) =
+        (sync_db, olean_root, out_dir, exporter)
+    else {
+        return emit_error(
+            "usage",
+            "usage: aleph-ir export-pool --sync-db <sync.sqlite> --olean-root <dir> --out <dir> --exporter <aleph-export-ir> [--jobs N] [--include-proofs] [--max N] [--timeout-s S] [--prefix PATH] [--limit N] [--retry-failed] [--toolchain-libdir DIR] [--verify-artifacts]",
+        );
+    };
+    emit_result(run_export_pool(&ExportPoolConfig {
+        sync_db,
+        olean_root,
+        out_dir,
+        exporter,
+        toolchain_libdir,
+        jobs,
+        include_proofs,
+        max_decls,
+        timeout_s,
+        path_prefix,
+        limit,
+        retry_failed,
+        verify_artifacts,
+    }))
 }
 
 fn main() -> ExitCode {
@@ -1575,9 +1719,11 @@ fn main() -> ExitCode {
         Some("detect") => run_detect_cmd(&args[1..]),
         Some("compress") => run_compress_cmd(&args[1..]),
         Some("account") => run_account(&args[1..]),
+        Some("sync") => run_sync_cmd(&args[1..]),
+        Some("export-pool") => run_export_pool_cmd(&args[1..]),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool> [args...]",
         ),
     }
 }

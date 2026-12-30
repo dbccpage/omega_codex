@@ -1,0 +1,493 @@
+{
+ "schema": "aleph_ir.import-header-cases/v1",
+ "parser_version": "import-parser/v3",
+ "oracle": "omega_engine/alephir/aleph_ir/domain/module_identity.py parse_import_facts",
+ "cases": [
+  {
+   "text": "import A.B\nimport C\n\ntheorem x : True := trivial",
+   "lean_header_only": true,
+   "targets": [
+    "A.B",
+    "C"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "module\nprelude\nimport Init.Data.List\n",
+   "lean_header_only": true,
+   "targets": [
+    "Init.Data.List"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A\n/-- doc -/\nimport B",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A\n/-! mod doc -/\nimport B",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A -- trailing\nimport /- inline -/ B\n",
+   "lean_header_only": true,
+   "targets": [
+    "A",
+    "B"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A B\n",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import all Foo\nimport all\n",
+   "lean_header_only": true,
+   "targets": [
+    "Foo"
+   ],
+   "modifiers": {
+    "Foo": [
+     "all"
+    ]
+   },
+   "anomalies": 1
+  },
+  {
+   "text": "public import X\nprivate meta import Y\nmeta import Z\n",
+   "lean_header_only": true,
+   "targets": [
+    "X",
+    "Y",
+    "Z"
+   ],
+   "modifiers": {
+    "X": [
+     "public"
+    ],
+    "Y": [
+     "meta",
+     "private"
+    ],
+    "Z": [
+     "meta"
+    ]
+   },
+   "anomalies": 0
+  },
+  {
+   "text": "public section\nimport X",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "public foo",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "﻿import A",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import A\rimport B",
+   "lean_header_only": true,
+   "targets": [
+    "A",
+    "B"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import A\r\nimport B\r\n",
+   "lean_header_only": true,
+   "targets": [
+    "A",
+    "B"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import Aleph.«0.0.0.0.1.Mark»\nimport Aleph.«foo-bar».Baz\n",
+   "lean_header_only": true,
+   "targets": [
+    "Aleph.«0.0.0.0.1.Mark»",
+    "Aleph.«foo-bar».Baz"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import Aleph.«unterminated\nimport B",
+   "lean_header_only": true,
+   "targets": [
+    "Aleph"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import Foo?\nimport Bar!\nimport Foo.Bar'\n",
+   "lean_header_only": true,
+   "targets": [
+    "Bar!",
+    "Foo.Bar'",
+    "Foo?"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import Foo.123\n",
+   "lean_header_only": true,
+   "targets": [
+    "Foo"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import Foo.\n",
+   "lean_header_only": true,
+   "targets": [
+    "Foo"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "/- unterminated comment\nimport A",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "/- a /- nested -/ still -/ import A",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A\n@[simp] theorem t : True := trivial\nimport B",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A\n#check A\n",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A\nset_option x true\nimport B",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A\nfoo bar\n",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import 123",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import import",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 2
+  },
+  {
+   "text": "import\n\nimport B",
+   "lean_header_only": true,
+   "targets": [
+    "B"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import A;\n",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "\"string\" import A",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import ℕ.α\nimport Über.Größe\n",
+   "lean_header_only": true,
+   "targets": [
+    "Über.Größe",
+    "ℕ.α"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A\nnoncomputable section\n",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "module\nmodule\nimport A",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "prelude\nmodule\nimport A",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import A\nprelude",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import A\nimport B\nimport A",
+   "lean_header_only": true,
+   "targets": [
+    "A",
+    "B"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "-- only a comment\n",
+   "lean_header_only": true,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import A\nopen B in\n",
+   "lean_header_only": true,
+   "targets": [
+    "A"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "private import X.Y\nprivate theorem t : True := trivial",
+   "lean_header_only": true,
+   "targets": [
+    "X.Y"
+   ],
+   "modifiers": {
+    "X.Y": [
+     "private"
+    ]
+   },
+   "anomalies": 0
+  },
+  {
+   "text": "#!/bin/sh\n# import Foo\nimport Bar\n",
+   "lean_header_only": false,
+   "targets": [
+    "Bar",
+    "Foo"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "x = \"import NotThis\"\nimport Real.Name\n",
+   "lean_header_only": false,
+   "targets": [
+    "Real.Name"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "r\"raw import Hidden\" import Shown\n",
+   "lean_header_only": false,
+   "targets": [
+    "Shown"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "r#\"raw \" import Hidden2\"# import Shown2\n",
+   "lean_header_only": false,
+   "targets": [
+    "Shown2"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "'\\'' import Q\n'a' import R\n",
+   "lean_header_only": false,
+   "targets": [
+    "Q",
+    "R"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "public meta import W\nprivate import V\nmeta import U\n",
+   "lean_header_only": false,
+   "targets": [
+    "U",
+    "V",
+    "W"
+   ],
+   "modifiers": {
+    "W": [
+     "meta"
+    ],
+    "V": [
+     "private"
+    ],
+    "U": [
+     "meta"
+    ]
+   },
+   "anomalies": 0
+  },
+  {
+   "text": "/- import Commented -/ import Live",
+   "lean_header_only": false,
+   "targets": [
+    "Live"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "import\n",
+   "lean_header_only": false,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "\"unterminated import A",
+   "lean_header_only": false,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "r#\"unterminated raw",
+   "lean_header_only": false,
+   "targets": [],
+   "modifiers": {},
+   "anomalies": 1
+  },
+  {
+   "text": "import «open quote\nimport Next",
+   "lean_header_only": false,
+   "targets": [
+    "Next"
+   ],
+   "modifiers": {},
+   "anomalies": 2
+  },
+  {
+   "text": "﻿import BomSide\n",
+   "lean_header_only": false,
+   "targets": [
+    "BomSide"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  },
+  {
+   "text": "data \r more import CrSide",
+   "lean_header_only": false,
+   "targets": [
+    "CrSide"
+   ],
+   "modifiers": {},
+   "anomalies": 0
+  }
+ ]
+}

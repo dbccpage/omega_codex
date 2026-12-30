@@ -11,14 +11,17 @@
 //! - Refuses pre-existing databases with `PRAGMA user_version != 4` (never migrates in place).
 //! - Immutable `expr_node` rows: `INSERT OR IGNORE` + full structural check on key match.
 
-use crate::domain::expr::{canonical_json, node_content_key, sha256_hex, ExprInterner, StructuralSig};
+use crate::domain::expr::{
+    canonical_json, node_content_key, sha256_hex, ExprInterner, StructuralSig,
+};
 use crate::domain::generalize::{
-    anti_unify, canonical_condition, peel_pi_binders, transport_certificate_with_universes, AntiUnifyOutcome,
+    anti_unify, canonical_condition, peel_pi_binders, transport_certificate_with_universes,
+    AntiUnifyOutcome,
 };
 use crate::domain::ir_keys::{
-    build_scope_parts, record_dep_pairs, BackfillReport, DepHub, DepNodeInfo, DependencyPairs,
-    FamilyAnalysisReport, FamilyCluster, QueryFilter, DeclarationSummary,
-    CORPUS_CONTRACT_VERSION, SCHEMA_VERSION,
+    build_scope_parts, record_dep_pairs, BackfillReport, DeclarationSummary, DepHub, DepNodeInfo,
+    DependencyPairs, FamilyAnalysisReport, FamilyCluster, QueryFilter, CORPUS_CONTRACT_VERSION,
+    SCHEMA_VERSION,
 };
 use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
 use crate::infrastructure::sqlite_ffi::{SqliteDb, Stmt, TxGuard};
@@ -438,7 +441,9 @@ impl CorpusStore {
             }));
         }
         let total_active = self
-            .scalar_count("SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL")
+            .scalar_count(
+                "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL",
+            )
             .map_err(RefusalOrError::Err)?;
         let indexed_sig = self
             .scalar_count(
@@ -467,7 +472,9 @@ impl CorpusStore {
     /// JSON parses plus N dependency queries; kept as the corroborating
     /// check for the flag-based [`Self::check_index_coverage`].
     #[allow(dead_code)]
-    pub(crate) fn audit_index_coverage_full(&self) -> Result<(usize, usize, usize), RefusalOrError> {
+    pub(crate) fn audit_index_coverage_full(
+        &self,
+    ) -> Result<(usize, usize, usize), RefusalOrError> {
         let table_count = {
             let mut st = self
                 .db
@@ -488,7 +495,9 @@ impl CorpusStore {
             }));
         }
         let total_active = self
-            .scalar_count("SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL")
+            .scalar_count(
+                "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL",
+            )
             .map_err(RefusalOrError::Err)?;
         let indexed_sig = self
             .scalar_count(
@@ -947,9 +956,9 @@ impl CorpusStore {
         let declarations = "declaration d LEFT JOIN module_build m ON m.id=d.module_build_id";
         let callers = "decl_dep dd JOIN declaration d ON d.id=dd.decl_id LEFT JOIN module_build m ON m.id=d.module_build_id";
 
-        let fwd = self
-            .db
-            .prepare("SELECT target_name,slot FROM decl_dep WHERE decl_id=? ORDER BY target_name,slot")?;
+        let fwd = self.db.prepare(
+            "SELECT target_name,slot FROM decl_dep WHERE decl_id=? ORDER BY target_name,slot",
+        )?;
         let resolve = |status: &str| {
             self.db.prepare(&format!(
                 "SELECT {DEP_NODE_COLUMNS} FROM {declarations}
@@ -994,9 +1003,9 @@ impl CorpusStore {
             "INSERT OR IGNORE INTO decl_structural_sig(decl_id,conclusion_head,pi_depth,coercion_depth,stripped_type_key,coercion_stripped_key,basis_hint) VALUES(?,?,?,?,?,?,?)",
         )?;
         let mut del_dep = self.db.prepare("DELETE FROM decl_dep WHERE decl_id=?")?;
-        let mut ins_dep = self.db.prepare(
-            "INSERT OR IGNORE INTO decl_dep(decl_id,target_name,slot) VALUES(?,?,?)",
-        )?;
+        let mut ins_dep = self
+            .db
+            .prepare("INSERT OR IGNORE INTO decl_dep(decl_id,target_name,slot) VALUES(?,?,?)")?;
         let mut declarations_scanned = 0;
         let mut sigs_inserted = 0;
         let mut deps_inserted = 0;
@@ -1174,7 +1183,8 @@ impl CorpusStore {
             let u_usize = usize::try_from(uc.max(0)).unwrap_or(0);
             match canonical_condition(&type_tree, u_usize) {
                 Ok(cond) => {
-                    let bucket = sha256_hex(canonical_json(&Value::String(cond.key.clone()))?.as_bytes());
+                    let bucket =
+                        sha256_hex(canonical_json(&Value::String(cond.key.clone()))?.as_bytes());
                     let mapping_json = canonical_json(&json!(cond.mapping))?;
                     sel_match.reset()?;
                     sel_match.bind_text(1, &bucket)?;
@@ -1187,7 +1197,14 @@ impl CorpusStore {
                         let other_uc = sel_match.col_i64(2);
                         if let Ok(other_rec) = parse_json_bounded(&other_rec_json, MAX_JSON_DEPTH) {
                             if let Some(other_tree) = other_rec.get("type_tree").cloned() {
-                                transport_pairs.push((other_id, decl_id, other_tree, type_tree.clone(), other_uc, uc));
+                                transport_pairs.push((
+                                    other_id,
+                                    decl_id,
+                                    other_tree,
+                                    type_tree.clone(),
+                                    other_uc,
+                                    uc,
+                                ));
                             }
                         }
                     }
@@ -1218,9 +1235,8 @@ impl CorpusStore {
                     if let AntiUnifyOutcome::Complete(proposal) =
                         anti_unify(first_tree, &type_tree, false, None)?
                     {
-                        let ev = serde_json::to_string(&proposal).map_err(|e| {
-                            EngineError::new("serialization-error", e.to_string())
-                        })?;
+                        let ev = serde_json::to_string(&proposal)
+                            .map_err(|e| EngineError::new("serialization-error", e.to_string()))?;
                         ins_pair.reset()?;
                         ins_pair.bind_i64(1, *first_id)?;
                         ins_pair.bind_i64(2, decl_id)?;
@@ -1236,7 +1252,8 @@ impl CorpusStore {
         }
 
         let mut transport_pairs_inserted = 0usize;
-        for (n, (lhs, rhs, left, right, lhs_uc, rhs_uc)) in transport_pairs.into_iter().enumerate() {
+        for (n, (lhs, rhs, left, right, lhs_uc, rhs_uc)) in transport_pairs.into_iter().enumerate()
+        {
             let evidence = if lhs_uc != rhs_uc {
                 json!({
                     "status": "unsupported",
@@ -1675,7 +1692,10 @@ pub(crate) fn persist_interned_subtree(
             continue;
         }
         let key = interner.node_key(nid).ok_or_else(|| {
-            RefusalOrError::Err(EngineError::new("missing-node", format!("key missing for {nid}")))
+            RefusalOrError::Err(EngineError::new(
+                "missing-node",
+                format!("key missing for {nid}"),
+            ))
         })?;
         if let Some(cached_id) = caches.key_row_cache.get(key) {
             caches.local_row_cache.insert(nid, cached_id);
@@ -1748,12 +1768,16 @@ pub(crate) fn persist_interned_subtree(
         caches.key_row_cache.insert(key.to_owned(), row_id);
         caches.local_row_cache.insert(nid, row_id);
     }
-    caches.local_row_cache.get(&root_local).copied().ok_or_else(|| {
-        RefusalOrError::Err(EngineError::new(
-            "missing-node",
-            format!("root node {root_local} was not persisted"),
-        ))
-    })
+    caches
+        .local_row_cache
+        .get(&root_local)
+        .copied()
+        .ok_or_else(|| {
+            RefusalOrError::Err(EngineError::new(
+                "missing-node",
+                format!("root node {root_local} was not persisted"),
+            ))
+        })
 }
 
 struct StoredExprRow {
@@ -1867,7 +1891,10 @@ fn resolve_expr_iterative(db: &SqliteDb, root: i64) -> Result<Value, EngineError
                     EngineError::new("corrupt-dag", format!("missing child slot at {nid}"))
                 })?;
                 let (actual_ck, child) = built.get(&cid).ok_or_else(|| {
-                    EngineError::new("corrupt-dag", format!("child {cid} not rebuilt before {nid}"))
+                    EngineError::new(
+                        "corrupt-dag",
+                        format!("child {cid} not rebuilt before {nid}"),
+                    )
                 })?;
                 if actual_ck != expected_ck {
                     return Err(EngineError::new(
@@ -2131,7 +2158,9 @@ mod phase03_tests {
             assert_eq!(verdicts(&store), (false, false), "after {sql}");
             drop(store.db().prepare("SELECT 1").unwrap());
             match backfill_deps_and_sigs(&db).unwrap() {
-                MathematicalOutcome::Accepted(r) => assert!(r.index_coverage_complete, "{sql}: {r:?}"),
+                MathematicalOutcome::Accepted(r) => {
+                    assert!(r.index_coverage_complete, "{sql}: {r:?}")
+                }
                 other => panic!("{other:?}"),
             }
             assert_eq!(verdicts(&store), (true, true), "after backfill of {sql}");
@@ -2154,7 +2183,10 @@ mod phase03_tests {
         match backfill_deps_and_sigs(&db).unwrap() {
             MathematicalOutcome::Accepted(r) => {
                 assert!(r.index_coverage_complete);
-                assert_eq!(r.declarations_scanned, 0, "nothing needed repair, only flags");
+                assert_eq!(
+                    r.declarations_scanned, 0,
+                    "nothing needed repair, only flags"
+                );
             }
             other => panic!("{other:?}"),
         }
@@ -2201,7 +2233,10 @@ mod phase03_tests {
         let rw = CorpusStore::open(&db).unwrap();
         assert_eq!(rw.scalar_count("PRAGMA synchronous").unwrap(), 1);
         let ro = CorpusStore::open_readonly(&db).unwrap();
-        assert_eq!(ro.scalar_count("SELECT COUNT(*) FROM declaration").unwrap(), 3);
+        assert_eq!(
+            ro.scalar_count("SELECT COUNT(*) FROM declaration").unwrap(),
+            3
+        );
         let err = ro.db().exec("DELETE FROM declaration;").unwrap_err();
         assert!(err.detail.contains("readonly"), "{err:?}");
         let _ = std::fs::remove_dir_all(&dir);
@@ -2232,10 +2267,28 @@ mod phase03_tests {
         let db = dir.join("u.sqlite");
         let c = |n: &str| json!(["c", [null, n], []]);
         let eq0 = json!(["c", [null, "Eq"], [["0"]]]);
-        let left = json!(["pi", 0, c("Nat"), ["pi", 0, c("Bool"),
-            ["@", ["@", ["@", eq0, c("Bool")], ["v", 0]], ["v", 0]]]]);
-        let right = json!(["pi", 0, c("Bool"), ["pi", 0, c("Nat"),
-            ["@", ["@", ["@", eq0, c("Bool")], ["v", 1]], ["v", 1]]]]);
+        let left = json!([
+            "pi",
+            0,
+            c("Nat"),
+            [
+                "pi",
+                0,
+                c("Bool"),
+                ["@", ["@", ["@", eq0, c("Bool")], ["v", 0]], ["v", 0]]
+            ]
+        ]);
+        let right = json!([
+            "pi",
+            0,
+            c("Bool"),
+            [
+                "pi",
+                0,
+                c("Nat"),
+                ["@", ["@", ["@", eq0, c("Bool")], ["v", 1]], ["v", 1]]
+            ]
+        ]);
         let text = format!(
             "{}\n{}\n",
             json!({"module":"M","name":"M.l","kind":"theorem","level_params":["u"],"type_tree":left,"body_tree":null,"deps_type":[],"deps_body":[]}),
@@ -2255,7 +2308,10 @@ mod phase03_tests {
         let evidence: Value = serde_json::from_str(&st.col_text(0)).unwrap();
         let indexed_key = st.col_text(1);
         assert_eq!(evidence["status"], "SUPPORTED", "{evidence}");
-        assert_eq!(evidence["canonical_key"].as_str(), Some(indexed_key.as_str()));
+        assert_eq!(
+            evidence["canonical_key"].as_str(),
+            Some(indexed_key.as_str())
+        );
         assert!(indexed_key.contains("\"pi-unit/v1\",1,"), "{indexed_key}");
         drop(st);
         let _ = std::fs::remove_dir_all(&dir);

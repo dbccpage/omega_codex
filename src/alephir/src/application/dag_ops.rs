@@ -6,7 +6,9 @@ use crate::domain::expr::{
     canonical_json, sha256_hex, Budget, ExprInterner, InternStop, DEFAULT_DEMAND,
     OBSERVATION_CONTRACT, REPRESENTATION_VERSION,
 };
-use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH, read_bounded_line, LineRead};
+use crate::infrastructure::jsonl::{
+    parse_json_bounded, read_bounded_line, LineRead, MAX_JSON_DEPTH,
+};
 use crate::outcome::{
     EngineError, EngineResult, MathematicalOutcome, ObstructionWitness, PartialReceipt,
     RefusalReason,
@@ -133,9 +135,13 @@ pub fn analyze_jsonl<R: BufRead>(
                 }));
             }
         }
-        let json_limit = budget.max_expr_depth.map(|d| d.saturating_add(16)).unwrap_or(MAX_JSON_DEPTH);
-        let row: Value = parse_json_bounded(trimmed, json_limit)
-            .map_err(|e| EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail)))?;
+        let json_limit = budget
+            .max_expr_depth
+            .map(|d| d.saturating_add(16))
+            .unwrap_or(MAX_JSON_DEPTH);
+        let row: Value = parse_json_bounded(trimmed, json_limit).map_err(|e| {
+            EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail))
+        })?;
         let obj = row.as_object().ok_or_else(|| {
             EngineError::new(
                 "malformed-record",
@@ -200,7 +206,9 @@ pub fn analyze_jsonl<R: BufRead>(
         let body_key = if let Some(bt) = body_tree {
             let bid = match interner.intern_with_budget(bt, &budget, Some(started), 0) {
                 Ok(id) => id,
-                Err(InternStop::Refused(reason)) => return Ok(MathematicalOutcome::Refused(reason)),
+                Err(InternStop::Refused(reason)) => {
+                    return Ok(MathematicalOutcome::Refused(reason))
+                }
                 Err(InternStop::BudgetHit(kind, limit)) => {
                     return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
                         budget_kind: kind.to_owned(),
@@ -402,7 +410,10 @@ pub fn verify_witness<R: BufRead>(
         if trimmed.is_empty() {
             continue;
         }
-        let json_limit = budget.max_expr_depth.map(|d| d.saturating_add(16)).unwrap_or(MAX_JSON_DEPTH);
+        let json_limit = budget
+            .max_expr_depth
+            .map(|d| d.saturating_add(16))
+            .unwrap_or(MAX_JSON_DEPTH);
         let row: Value = parse_json_bounded(trimmed, json_limit)
             .map_err(|e| EngineError::new("malformed-json", e.detail))?;
         let obj = row
@@ -459,7 +470,10 @@ pub fn verify_witness<R: BufRead>(
     if actual_digest != witness.input_digest {
         return Ok(MathematicalOutcome::Refused(RefusalReason {
             code: "input-digest-mismatch".to_owned(),
-            detail: format!("witness expected {}, got {actual_digest}", witness.input_digest),
+            detail: format!(
+                "witness expected {}, got {actual_digest}",
+                witness.input_digest
+            ),
         }));
     }
     let left_id = match interner.node_id_by_key(&witness.left_node_key) {
@@ -467,7 +481,10 @@ pub fn verify_witness<R: BufRead>(
         None => {
             return Ok(MathematicalOutcome::Refused(RefusalReason {
                 code: "missing-node-key".to_owned(),
-                detail: format!("left_node_key not found in corpus: {}", witness.left_node_key),
+                detail: format!(
+                    "left_node_key not found in corpus: {}",
+                    witness.left_node_key
+                ),
             }));
         }
     };
@@ -476,7 +493,10 @@ pub fn verify_witness<R: BufRead>(
         None => {
             return Ok(MathematicalOutcome::Refused(RefusalReason {
                 code: "missing-node-key".to_owned(),
-                detail: format!("right_node_key not found in corpus: {}", witness.right_node_key),
+                detail: format!(
+                    "right_node_key not found in corpus: {}",
+                    witness.right_node_key
+                ),
             }));
         }
     };
@@ -663,8 +683,7 @@ mod tests {
         let bad_json = analyze_jsonl(Cursor::new("{not json"), Budget::unbounded(), false, false);
         assert!(bad_json.is_err());
 
-        let bad_arity =
-            r#"{"module":"M","name":"x","kind":"def","type_tree":["pi",0,["sort",["0"]]],"body_tree":null}"#;
+        let bad_arity = r#"{"module":"M","name":"x","kind":"def","type_tree":["pi",0,["sort",["0"]]],"body_tree":null}"#;
         let out = analyze_jsonl(Cursor::new(bad_arity), Budget::unbounded(), false, false)
             .expect("bad arity is a structured refusal");
         assert!(matches!(out, MathematicalOutcome::Refused(r) if r.code == "malformed-arity"));
@@ -709,7 +728,9 @@ mod tests {
         let altered = format!("{corpus}\n");
         let out = verify_witness(Cursor::new(altered), &witness, Budget::unbounded())
             .expect("no engine error");
-        assert!(matches!(out, MathematicalOutcome::Refused(r) if r.code == "input-digest-mismatch"));
+        assert!(
+            matches!(out, MathematicalOutcome::Refused(r) if r.code == "input-digest-mismatch")
+        );
 
         let mut bad_contract = witness.clone();
         bad_contract.observation_contract = "wrong".to_owned();
@@ -815,4 +836,3 @@ mod tests {
         ));
     }
 }
-

@@ -98,9 +98,7 @@ fn valid_level(level: &Value, depth: usize) -> bool {
         "0" => arr.len() == 1,
         "s" => arr.len() == 2 && valid_level(&arr[1], depth + 1),
         "max" | "imax" => {
-            arr.len() == 3
-                && valid_level(&arr[1], depth + 1)
-                && valid_level(&arr[2], depth + 1)
+            arr.len() == 3 && valid_level(&arr[1], depth + 1) && valid_level(&arr[2], depth + 1)
         }
         "u" => arr.len() == 2 && is_nonneg_int(&arr[1]),
         _ => false,
@@ -141,8 +139,7 @@ fn validate(tree: &Value, allow_holes: bool, depth: usize) -> Result<(), WalkRef
         if !allow_holes {
             return Err(malformed("pre-existing hole marker in input tree"));
         }
-        let valid_hole = arr.len() == 2
-            && arr[1].as_str().is_some_and(|s| !s.is_empty());
+        let valid_hole = arr.len() == 2 && arr[1].as_str().is_some_and(|s| !s.is_empty());
         if !valid_hole {
             return Err(malformed("hole needs exactly one non-empty name"));
         }
@@ -193,8 +190,7 @@ fn validate(tree: &Value, allow_holes: bool, depth: usize) -> Result<(), WalkRef
             validate(&arr[2], allow_holes, depth + 1)?;
         }
         "pi" | "lam" => {
-            let kind_ok = arr.len() == 4
-                && nonneg_usize(&arr[1]).is_some_and(|k| k <= 3);
+            let kind_ok = arr.len() == 4 && nonneg_usize(&arr[1]).is_some_and(|k| k <= 3);
             if !kind_ok {
                 return Err(malformed(format!(
                     "{tag} needs a binder kind in 0..3, domain, body"
@@ -213,9 +209,7 @@ fn validate(tree: &Value, allow_holes: bool, depth: usize) -> Result<(), WalkRef
         }
         "proj" => {
             if arr.len() != 4 || !valid_name(&arr[1]) || !is_nonneg_int(&arr[2]) {
-                return Err(malformed(
-                    "proj needs a name, non-negative index, and term",
-                ));
+                return Err(malformed("proj needs a name, non-negative index, and term"));
             }
             validate(&arr[3], allow_holes, depth + 1)?;
         }
@@ -232,15 +226,12 @@ fn has_out_of_scope(tree: &Value, depth: usize, internal: usize) -> bool {
         return false;
     };
     match tag {
-        "v" if arr.len() >= 2 => {
-            match nonneg_usize(&arr[1]) {
-                Some(idx) => idx >= depth + internal,
-                None => true,
-            }
-        }
+        "v" if arr.len() >= 2 => match nonneg_usize(&arr[1]) {
+            Some(idx) => idx >= depth + internal,
+            None => true,
+        },
         "@" if arr.len() >= 3 => {
-            has_out_of_scope(&arr[1], depth, internal)
-                || has_out_of_scope(&arr[2], depth, internal)
+            has_out_of_scope(&arr[1], depth, internal) || has_out_of_scope(&arr[2], depth, internal)
         }
         "pi" | "lam" if arr.len() >= 4 => {
             has_out_of_scope(&arr[2], depth, internal)
@@ -687,12 +678,12 @@ pub fn anti_unify(
 ) -> Result<AntiUnifyOutcome, EngineError> {
     if let Err(stop) = validate(left, false, 0).and_then(|_| validate(right, false, 0)) {
         return match stop {
-            WalkRefuse::Refuse { code, detail } => {
-                Ok(AntiUnifyOutcome::Complete(refused_result(code, detail, true)))
-            }
-            WalkRefuse::BudgetHit { allocated } => {
-                Ok(AntiUnifyOutcome::BudgetExhausted { holes_allocated: allocated })
-            }
+            WalkRefuse::Refuse { code, detail } => Ok(AntiUnifyOutcome::Complete(refused_result(
+                code, detail, true,
+            ))),
+            WalkRefuse::BudgetHit { allocated } => Ok(AntiUnifyOutcome::BudgetExhausted {
+                holes_allocated: allocated,
+            }),
             WalkRefuse::Error(e) => Err(e),
         };
     }
@@ -711,7 +702,9 @@ pub fn anti_unify(
     let template = match state.walk(left, right, 0, &mut context) {
         Ok(t) => t,
         Err(WalkRefuse::Refuse { code, detail }) => {
-            return Ok(AntiUnifyOutcome::Complete(refused_result(code, detail, true)));
+            return Ok(AntiUnifyOutcome::Complete(refused_result(
+                code, detail, true,
+            )));
         }
         Err(WalkRefuse::BudgetHit { allocated }) => {
             return Ok(AntiUnifyOutcome::BudgetExhausted {
@@ -787,7 +780,9 @@ pub fn supplied_generator_control(
 ) -> AntiUnifyResult {
     let check = || -> Result<Vec<String>, WalkRefuse> {
         if originals.len() < 2 || substitutions.len() != originals.len() {
-            return Err(malformed("need one substitution per original, at least two"));
+            return Err(malformed(
+                "need one substitution per original, at least two",
+            ));
         }
         validate(template, true, 0)?;
         if has_variable_head(template) {
@@ -831,7 +826,9 @@ pub fn supplied_generator_control(
             let actual_set: std::collections::BTreeSet<&str> =
                 theta.keys().map(String::as_str).collect();
             if actual_set != expected_set {
-                return Err(malformed("substitution must name exactly the template holes"));
+                return Err(malformed(
+                    "substitution must name exactly the template holes",
+                ));
             }
             for val in theta.values() {
                 validate(val, false, 0)?;
@@ -854,7 +851,8 @@ pub fn supplied_generator_control(
                         Some("out-of-scope") => {
                             return Err(WalkRefuse::Refuse {
                                 code: "out-of-scope",
-                                detail: "de Bruijn index escapes every surrounding binder".to_owned(),
+                                detail: "de Bruijn index escapes every surrounding binder"
+                                    .to_owned(),
                             });
                         }
                         _ => {}
@@ -1080,10 +1078,16 @@ pub fn canonical_condition(
                     .map_err(|e| RefusalReason::generalization_refused(&e.code, e.detail))?;
                 match &best {
                     None => {
-                        best = Some(CanonicalCondition { key, mapping: names });
+                        best = Some(CanonicalCondition {
+                            key,
+                            mapping: names,
+                        });
                     }
                     Some(prev) if key < prev.key => {
-                        best = Some(CanonicalCondition { key, mapping: names });
+                        best = Some(CanonicalCondition {
+                            key,
+                            mapping: names,
+                        });
                     }
                     _ => {}
                 }
@@ -1163,19 +1167,25 @@ pub fn render_condition(tree: &Value, context: &[String]) -> Result<String, Refu
     }
 }
 
-pub fn transport_term(src: &[Option<usize>], dst: &[Option<usize>]) -> Result<String, RefusalReason> {
+pub fn transport_term(
+    src: &[Option<usize>],
+    dst: &[Option<usize>],
+) -> Result<String, RefusalReason> {
     let xs: Vec<String> = (0..dst.len()).map(|i| format!("_x{i}")).collect();
     let mut args = Vec::with_capacity(src.len());
     for item in src {
         match item {
             None => args.push("True.intro".to_owned()),
             Some(v) => {
-                let pos = dst.iter().position(|d| d.as_ref() == Some(v)).ok_or_else(|| {
-                    RefusalReason::generalization_refused(
-                        "structural-mismatch",
-                        "binder mapping mismatch",
-                    )
-                })?;
+                let pos = dst
+                    .iter()
+                    .position(|d| d.as_ref() == Some(v))
+                    .ok_or_else(|| {
+                        RefusalReason::generalization_refused(
+                            "structural-mismatch",
+                            "binder mapping mismatch",
+                        )
+                    })?;
                 args.push(xs[pos].clone());
             }
         }
@@ -1333,7 +1343,10 @@ mod tests {
             nat.clone(),
             pi(
                 bool_ty.clone(),
-                app(app(app(eq0.clone(), bool_ty.clone()), json!(["v", 0])), json!(["v", 0])),
+                app(
+                    app(app(eq0.clone(), bool_ty.clone()), json!(["v", 0])),
+                    json!(["v", 0]),
+                ),
                 0,
             ),
             0,

@@ -3,10 +3,12 @@
 //! AuthorityEffect: None.
 
 use crate::domain::generalize::{
-    anti_unify, canonical_condition, transport_certificate_with_universes, AntiUnifyOutcome, AntiUnifyResult,
-    CanonicalCondition, TransportCertificate,
+    anti_unify, canonical_condition, transport_certificate_with_universes, AntiUnifyOutcome,
+    AntiUnifyResult, CanonicalCondition, TransportCertificate,
 };
-use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH, read_bounded_line, LineRead};
+use crate::infrastructure::jsonl::{
+    parse_json_bounded, read_bounded_line, LineRead, MAX_JSON_DEPTH,
+};
 use crate::infrastructure::store::{
     ConditionIndexReport, ConditionQueryHit, CorpusStore, RefusalOrError,
 };
@@ -82,8 +84,9 @@ pub fn run_anti_unify_batch<R: BufRead>(
         if trimmed.is_empty() {
             continue;
         }
-        let val = parse_json_bounded(trimmed, MAX_JSON_DEPTH)
-            .map_err(|e| EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail)))?;
+        let val = parse_json_bounded(trimmed, MAX_JSON_DEPTH).map_err(|e| {
+            EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail))
+        })?;
         let (left, right) = extract_pair(&val)?;
         match anti_unify(&left, &right, bijective_holes, max_holes)? {
             AntiUnifyOutcome::Complete(item) => results.push(item),
@@ -121,10 +124,7 @@ pub fn extract_pair(val: &Value) -> Result<(Value, Value), EngineError> {
     ))
 }
 
-pub fn run_canonical_condition(
-    tree: &Value,
-    universes: usize,
-) -> EngineResult<CanonicalCondition> {
+pub fn run_canonical_condition(tree: &Value, universes: usize) -> EngineResult<CanonicalCondition> {
     match canonical_condition(tree, universes) {
         Ok(cond) => Ok(MathematicalOutcome::Accepted(cond)),
         Err(reason) => Ok(MathematicalOutcome::Refused(reason)),

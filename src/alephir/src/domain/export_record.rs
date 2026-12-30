@@ -8,12 +8,31 @@
 use serde_json::{Map, Value};
 
 pub const RECORD_SCHEMA: &str = "export-ir-v2";
-const KINDS: &[&str] = &["def", "theorem", "axiom", "opaque", "inductive", "ctor", "recursor", "quot"];
+const KINDS: &[&str] = &[
+    "def",
+    "theorem",
+    "axiom",
+    "opaque",
+    "inductive",
+    "ctor",
+    "recursor",
+    "quot",
+];
 const KIND_STATUSES: &[&str] = &["extracted", "public-stub-unresolved"];
-const BODY_STATUSES: &[&str] = &["extracted", "omitted-policy", "omitted-budget", "not-applicable", "unavailable"];
+const BODY_STATUSES: &[&str] = &[
+    "extracted",
+    "omitted-policy",
+    "omitted-budget",
+    "not-applicable",
+    "unavailable",
+];
 const DEPS_VALUE_STATUSES: &[&str] = &["complete", "not-applicable", "unavailable"];
 const SAFETIES: &[&str] = &["safe", "unsafe", "partial"];
-const TRANSITIVE_STATUSES: &[&str] = &["collected", "incomplete-missing-constants", "not-collected-scan-mode"];
+const TRANSITIVE_STATUSES: &[&str] = &[
+    "collected",
+    "incomplete-missing-constants",
+    "not-collected-scan-mode",
+];
 
 #[derive(Clone, Copy)]
 enum Ty {
@@ -28,16 +47,33 @@ enum Ty {
 /// Every required v2 field with its JSON type (same table as Python's
 /// `V2_FIELD_TYPES` plus `schema_version`).
 const FIELDS: &[(&str, Ty)] = &[
-    ("schema", Ty::Str), ("module", Ty::Str), ("source_file", Ty::Str), ("name", Ty::Str),
-    ("kind", Ty::Str), ("kind_status", Ty::Str), ("body_status", Ty::Str),
-    ("deps_value_status", Ty::Str), ("safety", Ty::Str),
-    ("is_private_name", Ty::Bool), ("is_unsafe", Ty::Bool),
-    ("level_params", Ty::List), ("type_binders", Ty::List), ("body_binders", Ty::List),
-    ("deps_type", Ty::List), ("deps_body", Ty::List), ("deps_value", Ty::List),
-    ("deps_rules", Ty::List), ("deps_direct", Ty::List), ("type_tree", Ty::List),
-    ("body_tree", Ty::ListOrNull), ("mutual_group", Ty::ListOrNull),
-    ("reducibility_hints", Ty::DictOrNull), ("axiom_census", Ty::Dict),
-    ("attributes", Ty::Dict), ("tree_stats", Ty::Dict), ("extra", Ty::Dict),
+    ("schema", Ty::Str),
+    ("module", Ty::Str),
+    ("source_file", Ty::Str),
+    ("name", Ty::Str),
+    ("kind", Ty::Str),
+    ("kind_status", Ty::Str),
+    ("body_status", Ty::Str),
+    ("deps_value_status", Ty::Str),
+    ("safety", Ty::Str),
+    ("is_private_name", Ty::Bool),
+    ("is_unsafe", Ty::Bool),
+    ("level_params", Ty::List),
+    ("type_binders", Ty::List),
+    ("body_binders", Ty::List),
+    ("deps_type", Ty::List),
+    ("deps_body", Ty::List),
+    ("deps_value", Ty::List),
+    ("deps_rules", Ty::List),
+    ("deps_direct", Ty::List),
+    ("type_tree", Ty::List),
+    ("body_tree", Ty::ListOrNull),
+    ("mutual_group", Ty::ListOrNull),
+    ("reducibility_hints", Ty::DictOrNull),
+    ("axiom_census", Ty::Dict),
+    ("attributes", Ty::Dict),
+    ("tree_stats", Ty::Dict),
+    ("extra", Ty::Dict),
 ];
 
 fn type_ok(v: &Value, ty: Ty) -> bool {
@@ -53,8 +89,14 @@ fn type_ok(v: &Value, ty: Ty) -> bool {
 
 /// Fields only an export-ir-v2 record carries (same list as Python
 /// `V2_ONLY_FIELDS`); on a v0/v1 record they are a contradiction.
-const V2_ONLY_FIELDS: &[&str] = &["schema", "kind_status", "axiom_census", "attributes",
-    "deps_value_status", "is_private_name"];
+const V2_ONLY_FIELDS: &[&str] = &[
+    "schema",
+    "kind_status",
+    "axiom_census",
+    "attributes",
+    "deps_value_status",
+    "is_private_name",
+];
 
 fn looks_v2(obj: &Map<String, Value>) -> bool {
     V2_ONLY_FIELDS.iter().any(|f| obj.contains_key(*f))
@@ -66,14 +108,20 @@ pub fn record_version(obj: &Map<String, Value>) -> Result<i64, String> {
     match obj.get("schema_version") {
         None if looks_v2(obj) => Err("export-ir-v2 shaped record has no schema_version".into()),
         None => Ok(1),
-        Some(v) => v.as_i64().filter(|_| v.is_i64() || v.is_u64())
+        Some(v) => v
+            .as_i64()
+            .filter(|_| v.is_i64() || v.is_u64())
             .ok_or_else(|| format!("schema_version is not an integer: {v}")),
     }
 }
 
 fn str_in(obj: &Map<String, Value>, field: &str, allowed: &[&str]) -> Result<(), String> {
     let s = obj.get(field).and_then(Value::as_str).unwrap_or("");
-    if allowed.contains(&s) { Ok(()) } else { Err(format!("unknown {field} {s:?}")) }
+    if allowed.contains(&s) {
+        Ok(())
+    } else {
+        Err(format!("unknown {field} {s:?}"))
+    }
 }
 
 /// Version of the record; refuses unknown versions and v2 records that break
@@ -89,7 +137,11 @@ pub fn check_record_schema(obj: &Map<String, Value>) -> Result<i64, String> {
         }
         return Ok(version);
     }
-    let missing: Vec<&str> = FIELDS.iter().map(|(f, _)| *f).filter(|f| !obj.contains_key(*f)).collect();
+    let missing: Vec<&str> = FIELDS
+        .iter()
+        .map(|(f, _)| *f)
+        .filter(|f| !obj.contains_key(*f))
+        .collect();
     if !missing.is_empty() {
         return Err(format!("export-ir-v2 record missing {missing:?}"));
     }
@@ -119,14 +171,19 @@ pub fn check_record_schema(obj: &Map<String, Value>) -> Result<i64, String> {
         return Err("is_unsafe disagrees with safety".into());
     }
     let census = obj["axiom_census"].as_object().expect("type checked above");
-    let status = census.get("transitive_status").and_then(Value::as_str).unwrap_or("");
+    let status = census
+        .get("transitive_status")
+        .and_then(Value::as_str)
+        .unwrap_or("");
     if !TRANSITIVE_STATUSES.contains(&status) {
         return Err(format!("unknown transitive_status {status:?}"));
     }
     let axioms = census.get("transitive_axioms");
     match status {
         "collected" => {
-            let ok = axioms.and_then(Value::as_array).is_some_and(|a| a.iter().all(Value::is_string));
+            let ok = axioms
+                .and_then(Value::as_array)
+                .is_some_and(|a| a.iter().all(Value::is_string));
             if !ok {
                 return Err("collected census without a list of names".into());
             }

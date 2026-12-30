@@ -28,3 +28,4 @@ serde_json = { version = "1.0", features = ["arbitrary_precision", "unbounded_de
 sha2 = "0.10"
 flate2 = "1"
 zstd = { version = "0.13", default-features = false }
+rayon = "1"

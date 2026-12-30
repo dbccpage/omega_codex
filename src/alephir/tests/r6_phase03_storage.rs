@@ -7,7 +7,7 @@
 //! AuthorityEffect: None.
 
 use aleph_ir::application::corpus_ops::{
-    inspect_declaration, ingest_jsonl, query_declarations, query_deps,
+    ingest_jsonl, inspect_declaration, query_declarations, query_deps,
 };
 use aleph_ir::application::dag_ops::{analyze_jsonl, verify_witness};
 use aleph_ir::application::generalize_op::run_query_conditions;
@@ -140,7 +140,10 @@ fn b_d_depth_2000_round_trip_on_one_mib_stack() {
             }
         })
         .unwrap();
-    handle.join().expect("no stack overflow").expect("round trip");
+    handle
+        .join()
+        .expect("no stack overflow")
+        .expect("round trip");
 }
 
 /// (b) Past the bound every loader refuses with `malformed-json`; it never
@@ -202,7 +205,10 @@ fn c_ingest_time_budget_mid_batch_counts_only_durable_rows() {
     let db = dir.join("t.sqlite");
     let mut text = String::new();
     for i in 0..10 {
-        text.push_str(&decl_line(&format!("M.t{i}"), &json!(["c", [null, format!("C{i}")], []])));
+        text.push_str(&decl_line(
+            &format!("M.t{i}"),
+            &json!(["c", [null, format!("C{i}")], []]),
+        ));
         text.push('\n');
     }
     let reader = StallingReader {
@@ -246,11 +252,16 @@ fn c_no_resume_refuses_existing_corpus() {
     let db = dir.join("n.sqlite");
     let line = format!("{}\n", decl_line("M.a", &json!(["c", [null, "A"], []])));
     assert!(matches!(
-        ingest_jsonl(Cursor::new(line.clone()), &cfg(&db, 10, true, Budget::unbounded())),
+        ingest_jsonl(
+            Cursor::new(line.clone()),
+            &cfg(&db, 10, true, Budget::unbounded())
+        ),
         Ok(MathematicalOutcome::Accepted(_))
     ));
     match ingest_jsonl(Cursor::new(line), &cfg(&db, 10, false, Budget::unbounded())) {
-        Ok(MathematicalOutcome::Refused(r)) => assert_eq!(r.code, "resume-disabled-existing-corpus"),
+        Ok(MathematicalOutcome::Refused(r)) => {
+            assert_eq!(r.code, "resume-disabled-existing-corpus")
+        }
         other => panic!("--no-resume must refuse a non-empty corpus, got {other:?}"),
     }
     let _ = std::fs::remove_dir_all(&dir);
@@ -307,7 +318,9 @@ fn d_inspect_depth_2000_on_one_mib_stack() {
                 other => return Err(format!("ingest: {other:?}")),
             }
             let out = match inspect_declaration(&db, None, Some("M.deep"), None) {
-                Ok(MathematicalOutcome::Accepted(d)) => Ok((d.verified_round_trip, d.type_tree == tree)),
+                Ok(MathematicalOutcome::Accepted(d)) => {
+                    Ok((d.verified_round_trip, d.type_tree == tree))
+                }
                 other => Err(format!("{other:?}")),
             };
             let _ = std::fs::remove_dir_all(&dir);
@@ -342,7 +355,11 @@ fn i_affected_query_is_bounded_and_exact() {
     let n = 300;
     let mut text = String::new();
     for i in 0..n {
-        let deps: Vec<String> = if i == 0 { vec![] } else { vec![format!("M.c{}", i - 1)] };
+        let deps: Vec<String> = if i == 0 {
+            vec![]
+        } else {
+            vec![format!("M.c{}", i - 1)]
+        };
         text.push_str(
             &json!({"module":"M","name":format!("M.c{i}"),"kind":"theorem","level_params":[],
                     "type_tree":["c",[null,format!("T{i}")],[]],"body_tree":null,
@@ -360,7 +377,11 @@ fn i_affected_query_is_bounded_and_exact() {
             let names: Vec<String> = hits.into_iter().map(|h| h.name).collect();
             assert_eq!(
                 names,
-                vec![format!("M.c{}", n - 3), format!("M.c{}", n - 2), format!("M.c{}", n - 1)]
+                vec![
+                    format!("M.c{}", n - 3),
+                    format!("M.c{}", n - 2),
+                    format!("M.c{}", n - 1)
+                ]
             );
         }
         other => panic!("short affected chain must answer exactly, got {other:?}"),
@@ -382,7 +403,11 @@ fn a_deps_query_on_50k_declarations() {
     let n = 50_000;
     let mut text = String::with_capacity(n * 200);
     for i in 0..n {
-        let deps: Vec<String> = if i == 0 { vec![] } else { vec![format!("M.d{}", i - 1)] };
+        let deps: Vec<String> = if i == 0 {
+            vec![]
+        } else {
+            vec![format!("M.d{}", i - 1)]
+        };
         text.push_str(
             &json!({"module":"M","name":format!("M.d{i}"),"kind":"theorem","level_params":[],
                     "type_tree":["c",[null,format!("T{i}")],[]],"body_tree":null,
@@ -393,7 +418,10 @@ fn a_deps_query_on_50k_declarations() {
     }
     let t0 = Instant::now();
     assert!(matches!(
-        ingest_jsonl(Cursor::new(text), &cfg(&db, 2000, true, Budget::unbounded())),
+        ingest_jsonl(
+            Cursor::new(text),
+            &cfg(&db, 2000, true, Budget::unbounded())
+        ),
         Ok(MathematicalOutcome::Accepted(_))
     ));
     let ingest_ms = t0.elapsed().as_millis();
@@ -411,7 +439,10 @@ fn a_deps_query_on_50k_declarations() {
     }
     eprintln!("r6 a_deps_query_on_50k: ingest_ms={ingest_ms} query_ms={query_ms}");
     if !cfg!(debug_assertions) {
-        assert!(query_ms < 50, "deps query took {query_ms} ms on 50k declarations");
+        assert!(
+            query_ms < 50,
+            "deps query took {query_ms} ms on 50k declarations"
+        );
     }
     let _ = std::fs::remove_dir_all(&dir);
 }

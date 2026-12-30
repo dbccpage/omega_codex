@@ -465,9 +465,9 @@ pub fn fingerprint_dependencies(
             continue;
         }
 
-        let node_id = comp.first().ok_or_else(|| {
-            EngineError::new("tarjan-empty-component", "SCC component was empty")
-        })?;
+        let node_id = comp
+            .first()
+            .ok_or_else(|| EngineError::new("tarjan-empty-component", "SCC component was empty"))?;
         let node = nodes
             .get(node_id)
             .ok_or_else(|| EngineError::new("missing-node", format!("unknown node {node_id}")))?;
@@ -720,9 +720,10 @@ pub fn parse_git_tree_records(
         if record.is_empty() {
             continue;
         }
-        let tab = record.iter().position(|b| *b == b'\t').ok_or_else(|| {
-            EngineError::new("malformed-git-tree", "malformed Git tree record")
-        })?;
+        let tab = record
+            .iter()
+            .position(|b| *b == b'\t')
+            .ok_or_else(|| EngineError::new("malformed-git-tree", "malformed Git tree record"))?;
         let (meta, raw_path) = record.split_at(tab);
         let raw_path = &raw_path[1..];
         let path = std::str::from_utf8(raw_path).map_err(|_| {

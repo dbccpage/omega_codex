@@ -49,14 +49,27 @@ impl SqliteDb {
     /// (durable at checkpoint in WAL mode; a crash can lose only the last
     /// committed transactions, never corrupt the file), foreign keys on.
     pub(crate) fn open(path: &Path) -> Result<Self, EngineError> {
-        let db = Self::open_with_flags(
-            path,
-            ffi::SQLITE_OPEN_READWRITE | ffi::SQLITE_OPEN_CREATE,
-        )?;
-        db.exec("PRAGMA journal_mode=WAL;")?;
+        let db = Self::open_with_flags(path, ffi::SQLITE_OPEN_READWRITE | ffi::SQLITE_OPEN_CREATE)?;
+        // busy_timeout first: switching to WAL needs a lock, and a second
+        // process opening the same file must wait for it, not fail with
+        // SQLITE_BUSY (ALEPHIR_REFACTOR_005).
+        db.exec("PRAGMA busy_timeout=5000;")?;
+        // The journal-mode switch can return SQLITE_BUSY without calling
+        // the busy handler when two processes open a fresh file at once;
+        // retry it for the same 5 s budget.
+        let mut attempts = 0u32;
+        loop {
+            match db.exec("PRAGMA journal_mode=WAL;") {
+                Ok(()) => break,
+                Err(e) if attempts < 500 && e.detail.contains("database is locked") => {
+                    attempts += 1;
+                    std::thread::sleep(std::time::Duration::from_millis(10));
+                }
+                Err(e) => return Err(e),
+            }
+        }
         db.exec("PRAGMA synchronous=NORMAL;")?;
         db.exec("PRAGMA foreign_keys=ON;")?;
-        db.exec("PRAGMA busy_timeout=5000;")?;
         Ok(db)
     }
 
@@ -140,7 +153,11 @@ impl SqliteDb {
             } else {
                 self.errmsg()
             };
-            return Err(EngineError::new("sqlite-exec-error", msg));
+            let head: String = sql.trim().chars().take(48).collect();
+            return Err(EngineError::new(
+                "sqlite-exec-error",
+                format!("{msg} (in: {head})"),
+            ));
         }
         Ok(())
     }
@@ -157,7 +174,10 @@ impl SqliteDb {
         if rc != ffi::SQLITE_OK || stmt.is_null() {
             return Err(EngineError::new("sqlite-prepare-error", self.errmsg()));
         }
-        Ok(Stmt { raw: stmt, db: self })
+        Ok(Stmt {
+            raw: stmt,
+            db: self,
+        })
     }
 
     pub(crate) fn begin_read(&self) -> Result<TxGuard<'_>, EngineError> {
@@ -243,13 +263,11 @@ impl<'a> Stmt<'a> {
     }
 
     pub(crate) fn bind_text(&mut self, idx: i32, val: &str) -> Result<(), EngineError> {
-        let len = i32::try_from(val.len()).map_err(|_| {
-            EngineError::new("sqlite-bind-error", "text length exceeds i32::MAX")
-        })?;
+        let len = i32::try_from(val.len())
+            .map_err(|_| EngineError::new("sqlite-bind-error", "text length exceeds i32::MAX"))?;
         // SAFETY: `-1isize` is SQLite's documented `SQLITE_TRANSIENT` sentinel,
         // instructing SQLite to copy `val` immediately during `sqlite3_bind_text`.
-        let transient =
-            unsafe { std::mem::transmute::<isize, ffi::sqlite3_destructor_type>(-1) };
+        let transient = unsafe { std::mem::transmute::<isize, ffi::sqlite3_destructor_type>(-1) };
         // SAFETY: `self.raw` is valid, `val.as_ptr()` is valid for `len` bytes,
         // and `SQLITE_TRANSIENT` copies the slice before this call returns.
         let rc = unsafe {
@@ -267,11 +285,7 @@ impl<'a> Stmt<'a> {
         Ok(())
     }
 
-    pub(crate) fn bind_opt_text(
-        &mut self,
-        idx: i32,
-        val: Option<&str>,
-    ) -> Result<(), EngineError> {
+    pub(crate) fn bind_opt_text(&mut self, idx: i32, val: Option<&str>) -> Result<(), EngineError> {
         match val {
             Some(s) => self.bind_text(idx, s),
             None => self.bind_null(idx),
@@ -358,4 +372,3 @@ impl<'a> Stmt<'a> {
         }
     }
 }
-

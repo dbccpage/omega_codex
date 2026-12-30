@@ -17,4 +17,3 @@ pub fn inventory_tree(
 ) -> Result<TreeInventory, EngineError> {
     scan_git_tree(repo, revision, out, prefixes)
 }
-

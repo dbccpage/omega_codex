@@ -82,8 +82,7 @@ pub fn read_bounded_line<R: BufRead>(
             let new_len = buf.len().saturating_add(chunk.len());
             if let Some(limit) = max_record_bytes {
                 let mut content_len = new_len.saturating_sub(1);
-                if (pos > 0 && avail[pos - 1] == b'\r')
-                    || (pos == 0 && buf.last() == Some(&b'\r'))
+                if (pos > 0 && avail[pos - 1] == b'\r') || (pos == 0 && buf.last() == Some(&b'\r'))
                 {
                     content_len = content_len.saturating_sub(1);
                 }
@@ -109,4 +108,3 @@ pub fn read_bounded_line<R: BufRead>(
         }
     }
 }
-
