@@ -80,7 +80,11 @@ validation_criteria:
 proof_obligations:
 - id: efnf.permission_soundness_precondition
   status: open_proof_obligation
-  note: Independent verification that pi_U correctly implements declared authorization policy
+  statement: At every data time t, under the policy in force at the authorization decision time d, two source
+    states have the same view under pi_{U, t} if and only if they agree on every field the policy allows U.
+  ref: fm/lean/NormalForms/PermissionSoundnessStatement.lean
+  note: Independent verification that pi_U correctly implements declared authorization policy. It is a precondition
+    on each adapter, not a law of all adapters. The masked view satisfies it and the identity projection does not.
 - id: efnf.typed_commutation_square
   status: theorem_shaped
   statement: pi_{U, t+1} o Delta_t = Delta_{U, t} o pi_{U, t} holds on all valid transitions under verified sound
