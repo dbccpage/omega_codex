@@ -10,7 +10,7 @@ SOURCE = LEAN_ROOT / "LGGR" / "DescentAndTransport.lean"
 
 
 def test_all_documented_lean_handles_exist_in_public_core() -> None:
-    documents = [PAPER_ROOT / "lggr3.md", PAPER_ROOT / "lggr3_claim_ledger.md"]
+    documents = [PAPER_ROOT / "paper.md", PAPER_ROOT / "paper_claim_ledger.md"]
     text = "\n".join(path.read_text(encoding="utf-8") for path in documents)
     handles = set(re.findall(r"\bLGGR3\.(\w+)", text))
     source = SOURCE.read_text(encoding="utf-8")
