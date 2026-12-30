@@ -88,6 +88,19 @@ Enforcement is prospective and mechanical, in the narrow form a check can honest
 | `ProvenanceClass` | Obstruction: the four RN-022 provenance classes (imported, represented, independently reconstructed, independently verified) existed only as words in review prose; `ResultProvenance` has two classes and is about checker origin, not about how a mathematical item entered the record. |
 | `EvaluationRecord` | Obstruction: no record type combined validity, novelty and provenance for one item, so the RN-021/RN-022 evaluation ledger had nothing to keep its rows in, and nothing could refuse a verified label supplied without a checker run. |
 | `EvaluationRefusal` | Obstruction: the verified-class gate (RN-022) needs typed refusals for a verified claim without a checker-run reference and for a checker-run reference decorating an unverified class; no existing refusal type names either failure. |
+| `QuipRefusal` | Obstruction: no existing refusal type can say that two states were measured on different terms, that a reading set is empty, or which compression level lost which fact; `symbol_wire::Refusal::ResidualOpen` carries no level. |
+| `Terms` | Obstruction: two density observations could be compared although their sampler, feature map or pair checker differed; no type in the crate carried those shared rows, so the comparison could not be refused. |
+| `Reading` | Obstruction: `sbe_process` takes one text and returns one state, so several sampled readings of the same prompt with their counts could not be represented. |
+| `QuipState` | Obstruction: the 28-bin letter-pair state puts every digit in one bin, so replacing 15359 by 99999 leaves it exactly unchanged; no state over readings existed. |
+| `Question` | Obstruction: nothing in the crate paired a question with the replies each reading predicts, so the value of asking could not be computed. |
+| `QuestionScore` | Obstruction: an entropy drop and its cost had no typed result, so a question that costs more than it removes could not be told from a useful one. |
+| `PairVerdict` | Obstruction: `SignedGraph` signs are 0 or 1, so an unrelated pair had to be recorded as agreement or contradiction, which creates false cycles. |
+| `TwoCamps` | Obstruction: the signed-graph repair needs a protected cycle and returns a changed signing; it does not name the claims on an odd cycle for a person to recheck. |
+| `ClaimGroups` | Obstruction: three mutually exclusive open answers form an odd triangle and are consistent; the sign test alone reports them as a fault. |
+| `LevelRecord` | Obstruction: `renormalize` handles one level of `key=value` lines and records no size, so loss against compression could not be tracked across levels of prose. |
+| `PartEffect` | Obstruction: `app::ablation` tallies two declared arms over seeds; it cannot say which part of one prompt carries the effect. |
+| `QuipRoute` | Obstruction: `symbol_wire::Route` has only refuse and repair, so asking the person a question was not a possible outcome. |
+| `QuipReport` | Obstruction: the state's entropy and its ordinary-probability twins had no common record, so a gain could be reported without the baseline it must beat. |
 
 ## Measurement
 
