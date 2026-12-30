@@ -1,5 +1,19 @@
 # Apeiron I · Change log
 
+## Corrective pass after review
+
+Jeremy's review of #1871 (2026-12-30) accepted the consolidation with Aleph, the retained results, the vacuity correction and the incomparable learners. It asked for five overstatements to be narrowed. Only `paper.md` and the claim ledger changed. The Lean, the Rust and their hashes are unchanged, so the checks below still apply.
+
+| Finding | Correction |
+|---|---|
+| F01: the missed flash does not refute learning ≡ compression | Separated record count ($N-1$ for $Q_N$) from an available program ($\le c+\lceil\log_2(N+1)\rceil$ in a fixed language, upper bound only). Narrow claim refuted: "every learning event lowers the least record count". Description length and the broad hypothesis are OPEN |
+| F02: a canonical quotient is not a privileged presentation | Refutation restricted to "no common demand-preserving quotient exists". Canonical equivalence, quotient up to isomorphism, encoding, generative language and optimal representation are now distinguished |
+| F03: non-unique minima are not a missing optimum | H4-c now reads "minimum length does not uniquely identify a translation" |
+| F04: Myhill–Nerode and $L^*$ say less about learning | Existence, identification, computability, cost and termination are separated. $L^*$ is tied to its query protocol |
+| F05: failed substitution | R2 is limited to extending a supplied deterministic system. Necessity and sufficiency for concept acquisition are OPEN |
+
+All five broad hypotheses are now OPEN, with a summary table at the end of paper §5. `Agree.run_copies` and `Agree.same_copies` stay as a known-answer AlephIR fixture. The three Aleph implementations were deliberately not consolidated.
+
 ## Second working draft · adversarial revision
 
 [Paper](paper.md) · [Claim ledger](paper_claim_ledger.md)

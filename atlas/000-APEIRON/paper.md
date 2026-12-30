@@ -1,6 +1,6 @@
 # Apeiron I · Comparison without a direction
 
-*Second working draft · Omega Codex*
+*Second working draft, corrected after review · Omega Codex*
 
 ## Abstract
 
@@ -8,7 +8,7 @@ A lamp is dark after one press and dark after two. Press once more and the answe
 
 The first draft built a predictive object from this asymmetry. An independent review found that most of that construction already exists in Aleph. We verified the review against the Lean sources, rebased the formalization on Aleph's `BehavioralQuotient`, and kept six results that Aleph does not state. We then dropped the draft's working picture, in which representation moves toward something more basic. Five competing hypotheses take its place: learning is compression; human mathematics is the accessible part of something larger; the world constrains mathematics; there is no privileged global presentation; mathematics begins when substitution fails. Each gets its strongest form, an attack and a verdict.
 
-Three verdicts rest on proofs. Learning cannot mean "fewer records": learning that a pulse misses one flash raises the least record count from three to $N-1$. A global presentation is free whenever comparisons can be performed jointly on one carrier, so the fourth hypothesis needs a failure of joint performance before it can hold. Failed substitution is necessary and sufficient for a forced *refinement* of a fixed agreement relation, and is neither for coarsening or for new operations. Everything philosophical in what follows is labelled as such.
+All five hypotheses remain open. The theorems constrain them without choosing between them. Learning that a pulse misses one flash raises the least deterministic record count from three to $N-1$, while a program for the new sequence grows only by an encoding of $N$. Measures of compression therefore diverge, and none of them can stand in for "compression" as such. On one carrier with jointly performable tests, a common agreement relation and its quotient always exist. A canonical encoding or language does not follow. Failed substitution is exactly the condition for being forced to refine a supplied deterministic system. Whether it governs how concepts are acquired in general is a separate question. A theorem that constrains a hypothesis is not a theorem that refutes it. Everything philosophical in what follows is labelled as such.
 
 ## 1. The questions
 
@@ -90,7 +90,7 @@ Three other review findings were checked.
 
 - **Vacuity.** Theorem 7 of the first draft holds when no old pair matches, so it then certifies anything. `Agree.bilingual_vacuous` proves this. The worked example is not vacuous, because `Pulse.reset_match` exhibits the matched reset pair for both translations.
 - **Cost.** The least record count is not the least description, computation or proof. The draft said so, and Section 7 now separates these quantities.
-- **Learning baseline.** Angluin's $L^*$ ([Angluin 1987](https://doi.org/10.1016/0890-5401(87)90052-6)) learns the minimal automaton from membership and equivalence queries. Any Apeiron learning experiment must beat or differ from it. The next experiment (Section 9) uses it as the control.
+- **Learning baseline.** Angluin's $L^*$ ([Angluin 1987](https://doi.org/10.1016/0890-5401(87)90052-6)) identifies the minimal automaton of a regular language in polynomially many queries, given a teacher that answers membership and equivalence queries exactly. That is a result about one protocol, not about learning in general. Any Apeiron learning experiment must beat or differ from it. The next experiment (Section 9) uses it as the control.
 
 The review also reported independent reproduction of the finite tables and matching source hashes. Our own runs are in the [change log](paper_change_log.md).
 
@@ -116,15 +116,15 @@ All are **PROVED** in [Apeiron.lean](lean4/Apeiron.lean) with core Lean 4.35 and
 
 ## 5. Five hypotheses
 
-Each hypothesis gets three passes. The researcher builds the strongest version, the adversary attacks it and the adjudicator keeps what survives. The labels are **ESTABLISHED** (published mathematics), **PROVED** (Lean here), **CHECKED** (finite computation here), **ASSUMED**, **CONJECTURE**, **REFUTED** and **OPEN**. The hypotheses are not merged into one theory.
+Each hypothesis gets three passes. The researcher builds the strongest version, the adversary attacks it and the adjudicator keeps what survives. The labels are **ESTABLISHED** (published mathematics), **PROVED** (Lean here), **CHECKED** (finite computation here), **ASSUMED**, **CONJECTURE**, **REFUTED** and **OPEN**. The hypotheses are not merged into one theory. A theorem that constrains a hypothesis is not taken to refute it: each verdict below is attached to a narrow, stated claim, and the broad hypothesis is judged separately at the end of the section.
 
 ### Hypothesis I · Learning and compression are the same thing
 
-**Researcher.** A system learns when it finds a more economical organization of the distinctions that matter. In the lamp setting the most economical exact organization is the coarsest relation preserving the reading under all continuations. Aleph proves it is coarsest (`greatest_invariant_relation`), and $L^*$ reaches it from queries. Compression comes in at least five kinds: of a representation (records), of a computation (native letters per use, R7), of a proof (statement against proof length), of future effort ([prospective compression](docs/papers/full_2605.09985.txt#L36-L50)), and compression that permits new constructions (R4). On this view learning is movement in any of these that keeps the demanded distinctions.
+**Researcher.** A system learns when it finds a more economical organization of the distinctions that matter. In the lamp setting the most economical exact organization is the coarsest relation preserving the reading under all continuations. Aleph proves it is coarsest (`greatest_invariant_relation`). Under the $L^*$ protocol, a regular target is identified from queries. Compression comes in at least five kinds: of a representation (records), of a computation (native letters per use, R7), of a proof (statement against proof length), of future effort ([prospective compression](docs/papers/full_2605.09985.txt#L36-L50)), and compression that permits new constructions (R4). On this view learning is movement in any of these that keeps the demanded distinctions.
 
 **Adversary.**
 
-- *Learning a fact can enlarge the representation.* Before index $N$ the pulse needs three records. After learning that the flash at $N$ is missed, every exact device needs $N-1$ (R6). The new fact is true and was acquired, and the least representation grew.
+- *Learning a fact can enlarge one representation and not another.* Let $P(n)=[n\bmod 3=0]$ and, for $N$ divisible by three, $Q_N(n)=[n<N]\,[n\bmod 3=0]$. Before index $N$ the pulse needs three records. Every deterministic unary realization of $Q_N$ needs $N-1$ reachable records, and one attains it (R6). Yet $Q_N$ has a program made of a fixed expression plus a binary encoding of $N$, so its length is $c+\lceil\log_2(N+1)\rceil$ for a constant $c$ that depends on the programming language. Record count grows linearly while this available description grows logarithmically. This is an upper bound on one description. No lower bound on minimum description length for every $N$ is claimed: for special $N$ the shortest program can be much shorter.
 - *Two-part codes do not decide.* Charge the data as well as the model, and both the pulse and the foil code the six observed bits. The data cannot choose between them (R5). Preferring the shorter model is a further choice.
 - *Overfitting.* With five records three devices fit $100100$, and two of them predict darkness next (R6 table).
 - *Lossy compression is not learning.* Merging $a$ with $aa$ shortens the record and destroys prediction (R1 fails).
@@ -132,10 +132,11 @@ Each hypothesis gets three passes. The researcher builds the strongest version, 
 
 **Adjudicator.**
 
-- "Learning ≡ fewer records or shorter representation": **REFUTED** (R6, PROVED).
-- "Relative to a fixed demand and continuation class, exact learning ends at the coarsest agreement relation": **ESTABLISHED** (Myhill–Nerode, $L^*$). This names where learning stops, not what learning is.
-- The five kinds of compression come apart. Records against proof length: **ESTABLISHED** (Maruyama–Seya). Records against letters per use: R7 ties on letters and records while differing in alignment, **PROVED**. A single order containing all five is **OPEN**, and we expect none.
-- Surviving form: learning changes which distinctions are kept or added *relative to a demand*. Some changes compress and some expand. Whether every learning event lowers *some* cost in a well-defined order is a **CONJECTURE** with no candidate order yet.
+- "Every learning event reduces the minimum deterministic record count": **REFUTED** (R6, PROVED).
+- "Measures of compression can diverge": **PROVED** for record count against an available program ($Q_N$ above, with R6). Records against proof length: **ESTABLISHED** (Maruyama–Seya).
+- "Every learning event reduces description length": **OPEN** as formulated. It needs a fixed description language and a definition of the learning event.
+- Myhill–Nerode says when a minimal deterministic representation *exists* and what it is: **ESTABLISHED**. Identifying it from finite data, whether that is computable, what it costs, and whether a given learner terminates are separate questions. $L^*$ answers them for one query protocol on regular targets. Without such terms finite observations do not certify the infinite continuation (R5).
+- "Learning and compression are one phenomenon": **OPEN**. The results above rule out identifying compression with any single one of these quantities.
 
 ### Hypothesis II · Human mathematics is the accessible part of a larger mathematics
 
@@ -168,7 +169,7 @@ Each hypothesis gets three passes. The researcher builds the strongest version, 
 
 - "Within a fixed set of shared comparisons, a change of language is a match from the reset pair, and a different prediction is a separating word": **PROVED** (definition of `Match` with R3 and R7).
 - "Comparisons supply lower bounds and witnesses against merging. Identifications need an added economy term": **PROVED** in the lamp setting (R5, R6).
-- "Mathematical necessity comes from world constraints rather than compression": **REFUTED** as a dichotomy. In R5 the necessity of the cycle uses both the comparison and the record bound.
+- "In the lamp setting, the necessity of the cycle uses both a comparison and a record bound" (R5): **PROVED**. This constrains any account that credits necessity to world constraints *alone*. Whether such an account survives elsewhere is **OPEN**.
 - "The set of shared comparisons is fixed by the world": **ASSUMED** in every physical use, **OPEN** as a question.
 
 ### Hypothesis IV · There is no privileged global presentation
@@ -177,16 +178,18 @@ Each hypothesis gets three passes. The researcher builds the strongest version, 
 
 **Adversary.**
 
-- *Inside the Aleph instrument a global presentation is free.* For any family of readings on one carrier with deterministic dynamics, the joint demand gives the coarsest relation preserving all of them at once (`ContextualCongruence.equivD_union`). The two translations also live together on the product carrier. Within one carrier, with copyable positions and jointly performable tests, there is always a best exact presentation for the union of demands.
+- *Inside the Aleph instrument a common quotient is free.* For any family of readings on one carrier with deterministic dynamics, agreement under the joint demand is the intersection of the agreements, $E_{D_1\cup D_2}=E_{D_1}\cap E_{D_2}$ (`ContextualCongruence.equivD_union`). It is the coarsest relation preserving all of them at once. Its quotient is canonical up to isomorphism. The two translations also live together on the product carrier.
 - *R7 uses copies.* The separating probe acts on "a copy of the right position". If a test consumed or altered the device, "continue" and "probe" could not both be performed from the same position. That is exactly the setting in which contextuality arises.
-- *Ties are not obstructions.* Two minimal translations show that minimality does not select. They do not show that no global presentation exists.
+- *A canonical quotient is not a canonical presentation.* Five claims need to be kept apart: a canonical equivalence, a canonical quotient up to isomorphism, a canonical encoding, a canonical generative language, and a universally optimal representation. `equivD_union` gives the first two under supplied joint terms. It says nothing about the last three.
+- *Ties are not obstructions.* Two minimal translations show that minimality does not select. They do not show that no optimum or no global presentation exists.
 
 **Adjudicator.**
 
-- "No privileged global presentation" inside one deterministic carrier with jointly performable comparisons: **REFUTED** (`equivD_union`, ESTABLISHED in Aleph).
+- "No common demand-preserving quotient exists" on one deterministic carrier with jointly performable comparisons: **REFUTED** (`equivD_union`, ESTABLISHED in Aleph).
 - "No global section when comparisons are performable only in contexts": **ESTABLISHED** (Abramsky–Brandenburger; Aleph's Boolean instance).
-- "No universally best representation by minimal length": **PROVED** (R7).
-- The surviving question is what licenses requiring a global presentation. Our material gives a partial answer: it is free when all comparisons can be performed jointly on one carrier, and it is an extra term otherwise. Whether joint performance is the *only* route to a global presentation in this setting is **OPEN**. This is narrower than rediscovering [LGGR](../ANA-090-LGGR/paper.md), [CODA](../ANA-100-CODA/paper.md) or the [projection obstruction](../ANA-021-PROJ-OBS/README.md) programmes, and it points at them.
+- "Minimum length does not uniquely identify a translation": **PROVED** (R7). This shows the set of minimizers has at least two elements. It does not show that the set is empty, or that no translation is optimal across several demands.
+- Whether a canonical encoding, generative language or universally optimal representation exists, even where the common quotient does: **OPEN**.
+- What licenses *requiring* a global presentation? A common quotient is free when all comparisons can be performed jointly on one carrier, and is an extra term otherwise. Whether joint performance is the *only* route to it in this setting is **OPEN**. This is narrower than rediscovering [LGGR](../ANA-090-LGGR/paper.md), [CODA](../ANA-100-CODA/paper.md) or the [projection obstruction](../ANA-021-PROJ-OBS/README.md) programmes, and it points at them.
 
 ### Hypothesis V · Mathematics begins when substitution fails
 
@@ -200,12 +203,24 @@ Each hypothesis gets three passes. The researcher builds the strongest version, 
 
 **Adjudicator.**
 
-- "Failed substitution is necessary and sufficient for a forced refinement of a fixed agreement relation": **PROVED** for the stated instrument (R2 with its classical contrapositive).
-- "Failed substitution is sufficient for mathematical structure": **REFUTED**. Coarsening and products arise without it.
-- "Failed substitution is necessary for mathematical structure": **REFUTED** (R1, R4, `alignment`).
+- "When a supplied deterministic system is extended by a reading and an operation, failed substitution is necessary and sufficient for its agreement relation to be refined": **PROVED** (R2 with its classical contrapositive). The theorem is about extending a supplied system and nothing wider.
+- "Inside an already supplied language, coarsening, products and symmetries can be found without a prior failure" (R1, R4, `alignment`): **PROVED** for these instances. These are constructions within a language. They do not say how that language was acquired, so they do not settle whether failed substitution is necessary or sufficient for acquiring concepts in general.
+- "Failed substitution is necessary, sufficient, both or neither for mathematical concept acquisition": **OPEN**.
 - "Failures drive most concept acquisition in practice": **CONJECTURE**, empirical and untested here.
 
-Hypotheses I and V act on opposite moves in the same order of agreement relations: agreements license coarsening, and failures force refinement. This is an observation about the two hypotheses, not a synthesis. Hypothesis V is the better account of when a distinction becomes *compulsory*. Hypothesis I is the better account of when one becomes *dispensable*. Neither accounts for adding operations.
+Hypotheses I and V act on opposite moves in the same order of agreement relations: agreements license coarsening, and failures force refinement. This is an observation about the two hypotheses, not a synthesis. In the formal setting here, Hypothesis V gives the exact account of when a distinction becomes *compulsory*, and agreement (R1) gives the account of when one becomes *dispensable*. Neither account yet covers how new operations are found.
+
+### Where the five stand
+
+| Hypothesis | Assessment | What the mathematics did |
+|---|---|---|
+| I. Learning and compression are connected | OPEN | Compression measures diverge (R6 against $Q_N$'s program) |
+| II. Accessible part of a larger mathematics | OPEN | Finite model of incomparable learners (R8) |
+| III. Encountered regularities constrain mathematics | OPEN | Comparison necessity shown in restricted settings (R5, R6) |
+| IV. No privileged global presentation | OPEN | Common quotients exist under joint terms and do not settle it |
+| V. Mathematics begins when substitution fails | OPEN | Exact local refinement criterion (R2) |
+
+All five remaining open is the expected outcome at this stage. The mathematics constrains the hypotheses without yet choosing between them.
 
 ## 6. The eight questions, answered as far as the material goes
 
@@ -231,6 +246,7 @@ Hypotheses I and V act on opposite moves in the same order of agreement relation
 | Short statement, every proof long | Maruyama–Seya, first construction | ESTABLISHED |
 | Short program, long certificate | Maruyama–Seya, second construction: provability cost exceeds computation cost | ESTABLISHED |
 | Short expression, infeasible evaluation | $2\uparrow\uparrow n$; unwrapped Mathlib length (Aksenov et al.) | ESTABLISHED |
+| Many records, short program | $Q_N$: $N-1$ reachable records (R6), program length at most $c+\lceil\log_2(N+1)\rceil$ in a fixed language. Upper bound only | PROVED (records) / ESTABLISHED (program bound) |
 | Exact and minimal, not generative | The suffix-$ab$ quotient is the least exact presentation and supports no product (R4) | PROVED |
 | Discoverable only with a new choice | The flash at index 6 is not determined by $100100$ (R5). The intended translation is not determined by any original observation (R7) | PROVED |
 | Equal results, different organization | R7, `reset_match` | PROVED |
@@ -246,9 +262,9 @@ The bundle's [bounded-interaction Myhill–Nerode](docs/papers/2603.21399.txt#L9
 We keep six.
 
 - **O1. Examining a demand.** Give a formal account of when a demand should change, beyond preservation of supplied demands. R7 shows that observations alone cannot choose it.
-- **O2. Joint performance.** In a deterministic setting, is joint performance of comparisons on one carrier the exact condition under which a global presentation exists?
+- **O2. Joint performance and canonical presentation.** In a deterministic setting, is joint performance of comparisons on one carrier the exact condition under which a common quotient exists? Where it exists, is there ever a canonical encoding or language beyond the quotient up to isomorphism?
 - **O3. A learner-relative cost.** Fix one proxy for comprehension before testing. Does it separate from record count, letters per use and proof length on AlephIR outputs?
-- **O4. One order for compression.** Is there an order on representations under which every learning event in Hypothesis I is a decrease? We expect not, and a counterexample would close it.
+- **O4. Learning and description length.** Fix a description language and a definition of a learning event. Does every learning event reduce two-part description length? Record count has already been separated from description length.
 - **O5. New letters.** Can the discovery of an instruction outside the alphabet be stated without supplying the alphabet in advance?
 - **O6. Beyond $L^*$.** On families with tied translations such as R7, where do query learners report a unique answer that the data do not support?
 

@@ -16,7 +16,7 @@ These identifiers are local to the paper and change no DAG status. Labels: **EST
 
 **Lean** [Agree.run_copies, Agree.same_copies](lean4/Apeiron.lean#L24-L42). Verdicts per row are in [paper §3](paper.md#3-relation-to-existing-aleph-mathematics).
 
-**Use** AlephIR consolidation fixture: three Aleph definitions that a correct consolidation should identify.
+**Use** Known-answer AlephIR consolidation fixture: three Aleph definitions that a correct consolidation should identify. The three Aleph implementations are deliberately left unconsolidated (Jeremy, 2026-12-30).
 
 ## Part B · Retained formal results
 
@@ -106,7 +106,7 @@ These identifiers are local to the paper and change no DAG status. Labels: **EST
 
 **countermodel** Five records labelled $10010$ with a final self-loop fit $100100$ and predict 0.
 
-**obstructs** Learning a true exception can raise the least record count (Hypothesis I).
+**obstructs** Learning a true exception can raise the least record count while an available program grows only by an encoding of $N$ (Hypothesis I: compression measures diverge).
 
 **Lean / Rust** [Pulse.Tracks.shift … Pulse.five](lean4/Apeiron.lean#L258-L327). Rust: `smallest_dissent_has_five_reachable_records`, `delayed_flash_bound_across_ten_prefixes`.
 
@@ -144,27 +144,35 @@ These identifiers are local to the paper and change no DAG status. Labels: **EST
 
 | ID | Claim | Status | Basis |
 |---|---|---|---|
-| H1-a | Learning ≡ fewer records or shorter representation | REFUTED | AP-06 |
-| H1-b | Exact learning under a fixed demand ends at the coarsest agreement | ESTABLISHED | Myhill–Nerode; Angluin 1987 |
+| H1-a | Every learning event reduces the minimum deterministic record count | REFUTED | AP-06 |
+| H1-b | Record count and an available program length diverge ($Q_N$: $N-1$ records, program $\le c+\lceil\log_2(N+1)\rceil$ in a fixed language; no lower bound claimed) | PROVED (records) / ESTABLISHED (upper bound) | AP-06, paper §5 |
 | H1-c | Record count and proof length come apart | ESTABLISHED | Maruyama–Seya |
-| H1-d | One order containing all five kinds of compression | OPEN | — |
-| H1-e | Every learning event lowers some cost in a definite order | CONJECTURE | no candidate order |
+| H1-d | Every learning event reduces description length | OPEN as formulated | needs a description language and a learning-event definition |
+| H1-e | Myhill–Nerode: existence and form of the minimal deterministic representation | ESTABLISHED | identification, computability, cost and termination are separate; $L^*$ settles them for one query protocol on regular targets |
+| H1 | Learning and compression are one phenomenon, or closely connected | OPEN | — |
 | H2-a | Learners can have incomparable distinctions | PROVED | AP-09 |
 | H2-b | Different internal representations with identical results on shared comparisons | PROVED | AP-07, AP-08 |
 | H2-c | Accessible mathematics is part of one universal collection | ASSUMED | defined only after a joint instrument |
 | H2-d | AlephIR can find useful representations hard for humans | CONJECTURE | needs a comprehension proxy fixed in advance |
+| H2 | Accessible mathematics is a portion of a greater mathematics | OPEN | — |
 | H3-a | Change of language = match from reset; different prediction = separating word (fixed shared comparisons) | PROVED | AP-03, AP-07 |
 | H3-b | Comparisons give lower bounds and witnesses against merging; identifications need an economy term | PROVED (lamp setting) | AP-05, AP-06 |
-| H3-c | Necessity comes from world constraints rather than compression | REFUTED as a dichotomy | AP-05 uses both |
+| H3-c | In the lamp setting the cycle's necessity uses both a comparison and a record bound | PROVED | AP-05; constrains "world constraints alone" |
 | H3-d | The shared comparisons are fixed by the world | ASSUMED / OPEN | — |
-| H4-a | No privileged global presentation within one deterministic carrier with jointly performable tests | REFUTED | `ContextualCongruence.equivD_union` |
+| H3 | Encountered regularities constrain mathematics | OPEN | — |
+| H4-a | No common demand-preserving quotient exists on one deterministic carrier with jointly performable tests | REFUTED | `ContextualCongruence.equivD_union` |
 | H4-b | No global section when tests are performable only in contexts | ESTABLISHED | Abramsky–Brandenburger; Aleph `PairwiseGlobalObstruction` |
-| H4-c | No universally best representation by minimal length | PROVED | AP-07 |
-| H4-d | Joint performance is the only route to a global presentation here | OPEN | — |
-| H5-a | Failed substitution is necessary and sufficient for forced refinement of a fixed agreement relation | PROVED | AP-02 |
-| H5-b | Failed substitution is sufficient for mathematical structure | REFUTED | AP-01, AP-04 |
-| H5-c | Failed substitution is necessary for mathematical structure | REFUTED | AP-01, AP-04, `Pulse.alignment` |
+| H4-c | Minimum length does not uniquely identify a translation | PROVED | AP-07; does not show absence of an optimum |
+| H4-d | A canonical encoding, generative language or universally optimal representation exists where the common quotient does | OPEN | — |
+| H4-e | Joint performance is the only route to a common quotient here | OPEN | — |
+| H4 | No privileged global presentation | OPEN | — |
+| H5-a | Extending a supplied deterministic system: failed substitution is necessary and sufficient for refinement of its agreement relation | PROVED | AP-02 |
+| H5-b | Inside a supplied language, coarsening, products and symmetries arise without prior failure | PROVED (instances) | AP-01, AP-04, `Pulse.alignment`; silent on how the language was acquired |
+| H5-c | Failed substitution is necessary / sufficient for concept acquisition generally | OPEN | — |
 | H5-d | Failures drive most concept acquisition in practice | CONJECTURE | empirical, untested |
+| H5 | Mathematics begins when substitution fails | OPEN | — |
+
+A row that constrains a broad hypothesis does not refute it. Every broad hypothesis (rows H1–H5) is OPEN.
 
 ## Part D · Six properties
 
@@ -175,6 +183,7 @@ These identifiers are local to the paper and change no DAG status. Labels: **EST
 | P-3 | Short statement, every proof long | ESTABLISHED (Maruyama–Seya) |
 | P-4 | Short program, long certificate | ESTABLISHED (Maruyama–Seya) |
 | P-5 | Short expression, infeasible evaluation | ESTABLISHED |
+| P-9 | Many records, short program ($Q_N$) | PROVED (records) / ESTABLISHED (upper bound only) |
 | P-6 | Exact and minimal, not generative | PROVED (AP-04) |
 | P-7 | Not discoverable without a new choice | PROVED (AP-05, AP-07) |
 | P-8 | Comprehensible ≠ compressible | ASSUMED (no measure) |
