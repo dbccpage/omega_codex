@@ -265,6 +265,20 @@ class BlindReplayPhase10(unittest.TestCase):
         rc, j = self.replay(records=self.mutated(TARGET, swap), proof="archive")
         self.assertEqual((rc, j["refusal"]), (2, "target-rejected"), j)
 
+    def test_tampered_dependency_proof_is_rejected_by_the_kernel(self) -> None:
+        # the kernel check of an in-module dependency is synchronous: a wrong
+        # proof of `token_unique` stops the replay of the target that uses it
+        other = next(r for r in self.full if r["kind"] == "theorem" and r["name"] != "Aleph.Mark.token_unique"
+                     and r["name"] != TARGET)
+
+        def swap(r):
+            r["body_tree"] = other["body_tree"]
+            r["body_binders"] = other["body_binders"]
+            r["structured_names"]["body_binders"] = other["structured_names"]["body_binders"]
+            r["tree_stats"]["body"] = other["tree_stats"]["body"]
+        rc, j = self.replay(records=self.mutated("Aleph.Mark.token_unique", swap), proof="archive")
+        self.assertEqual((rc, j["refusal"]), (2, "kernel-rejected-dependency"), j)
+
     def test_axiom_in_closure_is_refused(self) -> None:
         def to_axiom(r):
             r["kind"] = "axiom"

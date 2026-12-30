@@ -1,0 +1,522 @@
+{
+ "archive": "mine/heldout.schemas.asd",
+ "archive_entries": 1292,
+ "archive_entries_matched_to_modules": 1292,
+ "decode": "accepted",
+ "modules": {
+  "Aleph.\u00ab0.0.1.2.0.Apartness\u00bb": {
+   "archive_entries": 37,
+   "archive_statement": {
+    "counts": {
+     "blind-replay-verified": 3,
+     "blind-statement-verified": 34
+    },
+    "examples": {}
+   },
+   "archive_statement_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 37
+    },
+    "examples": {}
+   },
+   "imports": [
+    "Aleph.\u00ab0.0.0.0.2.Relation\u00bb",
+    "Init"
+   ],
+   "oracle": {
+    "body_checked": 36,
+    "body_exact": 36,
+    "records": 39,
+    "refusals": {},
+    "type_exact": 39,
+    "types_in_absorbed_fragment": 0
+   },
+   "oracle_mismatches": 0,
+   "record_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 39
+    },
+    "examples": {}
+   },
+   "record_statement": {
+    "counts": {
+     "blind-replay-verified": 3,
+     "blind-statement-verified": 36
+    },
+    "examples": {}
+   }
+  },
+  "Aleph.\u00ab0.1.1.0.0.GeneratedCounting\u00bb": {
+   "archive_entries": 46,
+   "archive_statement": {
+    "counts": {
+     "blind-replay-verified": 4,
+     "blind-statement-verified": 42
+    },
+    "examples": {}
+   },
+   "archive_statement_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 45,
+     "refused:mdata-erased": 1
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "Aleph.GeneratedCounting.tAdd_eq_empty_iff",
+      "mdata-erased: body tree"
+     ]
+    }
+   },
+   "imports": [
+    "Init"
+   ],
+   "oracle": {
+    "body_checked": 55,
+    "body_exact": 55,
+    "records": 64,
+    "refusals": {
+     "body-mdata-erased": 5
+    },
+    "type_exact": 64,
+    "types_in_absorbed_fragment": 16
+   },
+   "oracle_mismatches": 0,
+   "record_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 55,
+     "refused:mdata-erased": 5,
+     "refused:unsafe-definition": 4
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "Aleph.GeneratedCounting.instDecidableEqTally.decEq._sunfold",
+      "mdata-erased: body tree"
+     ],
+     "refused:unsafe-definition": [
+      "Aleph.GeneratedCounting.instDecidableEqTally.decEq._unsafe_rec",
+      "Aleph.GeneratedCounting.instDecidableEqTally.decEq._unsafe_rec is partial"
+     ]
+    }
+   },
+   "record_statement": {
+    "counts": {
+     "blind-replay-verified": 4,
+     "blind-statement-verified": 56,
+     "refused:unsafe-definition": 4
+    },
+    "examples": {
+     "refused:unsafe-definition": [
+      "Aleph.GeneratedCounting.instDecidableEqTally.decEq._unsafe_rec",
+      "Aleph.GeneratedCounting.instDecidableEqTally.decEq._unsafe_rec is partial"
+     ]
+    }
+   }
+  },
+  "Aleph.\u00ab0.1.1.1.0.TallyArithmetic\u00bb": {
+   "archive_entries": 45,
+   "archive_statement": {
+    "counts": {
+     "blind-statement-verified": 45
+    },
+    "examples": {}
+   },
+   "archive_statement_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 45
+    },
+    "examples": {}
+   },
+   "imports": [
+    "Aleph.\u00ab0.0.0.0.2.Relation\u00bb",
+    "Aleph.\u00ab0.1.1.0.0.GeneratedCounting\u00bb",
+    "Init"
+   ],
+   "oracle": {
+    "body_checked": 63,
+    "body_exact": 63,
+    "records": 68,
+    "refusals": {
+     "body-mdata-erased": 5
+    },
+    "type_exact": 68,
+    "types_in_absorbed_fragment": 26
+   },
+   "oracle_mismatches": 0,
+   "record_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 58,
+     "refused:mdata-erased": 5,
+     "refused:unsafe-definition": 5
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "Aleph.Arithmetic.Tally.card._sunfold",
+      "mdata-erased: body tree"
+     ],
+     "refused:unsafe-definition": [
+      "Aleph.Arithmetic.Tally.card._unsafe_rec",
+      "Aleph.Arithmetic.Tally.card._unsafe_rec is partial"
+     ]
+    }
+   },
+   "record_statement": {
+    "counts": {
+     "blind-statement-verified": 63,
+     "refused:unsafe-definition": 5
+    },
+    "examples": {
+     "refused:unsafe-definition": [
+      "Aleph.Arithmetic.Tally.card._unsafe_rec",
+      "Aleph.Arithmetic.Tally.card._unsafe_rec is partial"
+     ]
+    }
+   }
+  },
+  "Aleph.\u00ab0.1.1.2.0.SignedDifference\u00bb": {
+   "archive_entries": 59,
+   "archive_statement": {
+    "counts": {
+     "blind-replay-verified": 3,
+     "blind-statement-verified": 56
+    },
+    "examples": {}
+   },
+   "archive_statement_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 59
+    },
+    "examples": {}
+   },
+   "imports": [
+    "Aleph.\u00ab0.0.0.0.1.Mark\u00bb",
+    "Aleph.\u00ab0.1.1.0.1.PairQuotient\u00bb",
+    "Aleph.\u00ab0.1.1.1.0.TallyArithmetic\u00bb",
+    "Init"
+   ],
+   "oracle": {
+    "body_checked": 73,
+    "body_exact": 73,
+    "records": 76,
+    "refusals": {},
+    "type_exact": 76,
+    "types_in_absorbed_fragment": 16
+   },
+   "oracle_mismatches": 0,
+   "record_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 76
+    },
+    "examples": {}
+   },
+   "record_statement": {
+    "counts": {
+     "blind-replay-verified": 3,
+     "blind-statement-verified": 73
+    },
+    "examples": {}
+   }
+  },
+  "Aleph.\u00ab0.2.4.19.0.BoundedLoss\u00bb": {
+   "archive_entries": 158,
+   "archive_statement": {
+    "counts": {
+     "blind-statement-verified": 157,
+     "refused:oracle-mismatch": 1
+    },
+    "examples": {
+     "refused:oracle-mismatch": [
+      "BoundedLoss.binary_erasure_lower",
+      "['BoundedLoss.binary_erasure_lower: not in oracle']"
+     ]
+    }
+   },
+   "archive_statement_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 89,
+     "refused:mdata-erased": 69
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "BoundedLoss.uniform_error_iff_fold_max",
+      "mdata-erased: body tree"
+     ]
+    }
+   },
+   "imports": [
+    "Init"
+   ],
+   "oracle": {
+    "body_checked": 211,
+    "body_exact": 211,
+    "records": 318,
+    "refusals": {
+     "body-mdata-erased": 107,
+     "mdata-erased": 43,
+     "oracle-mdata-present": 43
+    },
+    "type_exact": 275,
+    "types_in_absorbed_fragment": 4
+   },
+   "oracle_mismatches": 0,
+   "record_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 201,
+     "refused:mdata-erased": 116,
+     "refused:unsafe-definition": 1
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "BoundedLoss.balanced_erasure_optimal_lower",
+      "mdata-erased: body tree"
+     ],
+     "refused:unsafe-definition": [
+      "BoundedLoss.spendPivots._unsafe_rec",
+      "BoundedLoss.spendPivots._unsafe_rec is partial"
+     ]
+    }
+   },
+   "record_statement": {
+    "counts": {
+     "blind-statement-verified": 274,
+     "refused:mdata-erased": 43,
+     "refused:unsafe-definition": 1
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "BoundedLoss.balanced_fiber_cancels._proof_1_1",
+      "mdata-erased: type tree"
+     ],
+     "refused:unsafe-definition": [
+      "BoundedLoss.spendPivots._unsafe_rec",
+      "BoundedLoss.spendPivots._unsafe_rec is partial"
+     ]
+    }
+   }
+  },
+  "Aleph.\u00ab0.3.3.0.0.Passage\u00bb": {
+   "archive_entries": 209,
+   "archive_statement": {
+    "counts": {
+     "blind-replay-verified": 16,
+     "blind-statement-verified": 193
+    },
+    "examples": {}
+   },
+   "archive_statement_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 191,
+     "refused:mdata-erased": 18
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "PrimitivePassage.asserted_offdiag_step",
+      "mdata-erased: body tree"
+     ]
+    }
+   },
+   "imports": [
+    "Aleph.\u00ab0.0.2.3.0.PrimDiff\u00bb",
+    "Aleph.\u00ab0.0.2.3.1.PrimitiveCore\u00bb",
+    "Init"
+   ],
+   "oracle": {
+    "body_checked": 247,
+    "body_exact": 247,
+    "records": 274,
+    "refusals": {
+     "body-mdata-erased": 11
+    },
+    "type_exact": 274,
+    "types_in_absorbed_fragment": 38
+   },
+   "oracle_mismatches": 0,
+   "record_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 256,
+     "refused:mdata-erased": 18
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "PrimitivePassage.assert_transport",
+      "mdata-erased: body tree"
+     ]
+    }
+   },
+   "record_statement": {
+    "counts": {
+     "blind-replay-verified": 16,
+     "blind-statement-verified": 258
+    },
+    "examples": {}
+   }
+  },
+  "Aleph.\u00ab0.4.4.0.0.ProbabilisticGluing\u00bb": {
+   "archive_entries": 156,
+   "archive_statement": {
+    "counts": {
+     "blind-replay-verified": 6,
+     "blind-statement-verified": 149,
+     "refused:mdata-erased": 1
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "ProbabilisticGluing.basis_geometry",
+      "mdata-erased: body tree"
+     ]
+    }
+   },
+   "archive_statement_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 153,
+     "refused:mdata-erased": 3
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "ProbabilisticGluing.basis_geometry",
+      "mdata-erased: body tree"
+     ]
+    }
+   },
+   "imports": [
+    "Init"
+   ],
+   "oracle": {
+    "body_checked": 158,
+    "body_exact": 158,
+    "records": 167,
+    "refusals": {
+     "body-mdata-erased": 3
+    },
+    "type_exact": 167,
+    "types_in_absorbed_fragment": 68
+   },
+   "oracle_mismatches": 0,
+   "record_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 160,
+     "refused:mdata-erased": 6,
+     "refused:unsafe-definition": 1
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "ProbabilisticGluing.basis_geometry",
+      "mdata-erased: body tree"
+     ],
+     "refused:unsafe-definition": [
+      "ProbabilisticGluing.insertNat._unsafe_rec",
+      "ProbabilisticGluing.insertNat._unsafe_rec is partial"
+     ]
+    }
+   },
+   "record_statement": {
+    "counts": {
+     "blind-replay-verified": 6,
+     "blind-statement-verified": 159,
+     "refused:mdata-erased": 1,
+     "refused:unsafe-definition": 1
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "ProbabilisticGluing.basis_geometry",
+      "mdata-erased: body tree"
+     ],
+     "refused:unsafe-definition": [
+      "ProbabilisticGluing.insertNat._unsafe_rec",
+      "ProbabilisticGluing.insertNat._unsafe_rec is partial"
+     ]
+    }
+   }
+  },
+  "Aleph.\u00ab0.4.4.0.137.TransitionAlphabet\u00bb": {
+   "archive_entries": 582,
+   "archive_statement": {
+    "counts": {
+     "blind-replay-verified": 67,
+     "blind-statement-verified": 494,
+     "refused:mdata-erased": 21
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "TransitionAlphabet.isEnvOwned.eq_5",
+      "mdata-erased: body tree"
+     ]
+    }
+   },
+   "archive_statement_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 529,
+     "refused:mdata-erased": 53
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "TransitionAlphabet.isEnvOwned.eq_5",
+      "mdata-erased: body tree"
+     ]
+    }
+   },
+   "imports": [
+    "Aleph.\u00ab0.3.3.0.0.Passage\u00bb",
+    "Init"
+   ],
+   "oracle": {
+    "body_checked": 626,
+    "body_exact": 626,
+    "records": 710,
+    "refusals": {
+     "body-mdata-erased": 17,
+     "mdata-erased": 4,
+     "oracle-mdata-present": 4
+    },
+    "type_exact": 706,
+    "types_in_absorbed_fragment": 171
+   },
+   "oracle_mismatches": 0,
+   "record_archive_proof": {
+    "counts": {
+     "blind-replay-verified": 643,
+     "refused:mdata-erased": 66,
+     "refused:unsafe-definition": 1
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "TransitionAlphabet.accepted_eq_guardHolds",
+      "mdata-erased: body tree"
+     ],
+     "refused:unsafe-definition": [
+      "TransitionAlphabet.dedup._unsafe_rec",
+      "TransitionAlphabet.dedup._unsafe_rec is partial"
+     ]
+    }
+   },
+   "record_statement": {
+    "counts": {
+     "blind-replay-verified": 67,
+     "blind-statement-verified": 611,
+     "refused:mdata-erased": 31,
+     "refused:unsafe-definition": 1
+    },
+    "examples": {
+     "refused:mdata-erased": [
+      "TransitionAlphabet.append_ne._proof_1_1",
+      "mdata-erased: type tree"
+     ],
+     "refused:unsafe-definition": [
+      "TransitionAlphabet.dedup._unsafe_rec",
+      "TransitionAlphabet.dedup._unsafe_rec is partial"
+     ]
+    }
+   }
+  }
+ },
+ "schema": "aleph_ir.phase10-blind-replay-report/v1",
+ "totals": {
+  "archive_statement:total": 1292,
+  "archive_statement:verified": 1269,
+  "archive_statement_archive_proof:total": 1292,
+  "archive_statement_archive_proof:verified": 1148,
+  "record_archive_proof:total": 1716,
+  "record_archive_proof:verified": 1488,
+  "record_statement:total": 1716,
+  "record_statement:verified": 1629
+ }
+}
