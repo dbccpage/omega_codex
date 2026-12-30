@@ -475,6 +475,46 @@ S_{\max}(t)-2=4g^2t^2+O(t^4).
 $$
 Thus the initial product normal rate is $2g$, but the optimized Bell excess has zero first derivative. The optimal measurement directions in (20) are chosen separately for each $t$; this is not a claim about one fixed experimental setting table. It demonstrates directly why a product-residual onset theorem is not itself a Bell-onset theorem.
 
+## 6.4 A retained error syndrome in a CHSH test
+
+This example changes only what one party keeps. Alice holds a block of $n\in\{1,2\}$ qubits and Bob holds one noiseless qubit. The pair starts in $(|0_L\rangle|0\rangle+|1_L\rangle|1\rangle)/\sqrt2$, with $|0_L\rangle=|{+}\cdots{+}\rangle$ and $|1_L\rangle=|{-}\cdots{-}\rangle$. Each of Alice's qubits suffers an independent $Z$ error with probability $p\in[0,1/2]$. Bob measures $X$ and $Z$. Every trial is scored with $S$ from Section 3.2, and no trial is dropped.
+
+For $n=2$ the syndrome is the sign of $X_1X_2$. Two readouts are compared on the same source and the same noise.
+
+- **Record discarded.** Alice recovers the logical qubit by a fixed rule, forgets the syndrome, and uses one fixed pair of logical observables in every trial.
+- **Record retained.** Alice keeps the syndrome and may choose the pair of logical observables separately for each value.
+
+**Statement.** Write $r=1-2p$ and $q_0=(1-p)^2+p^2$. The largest scores over two-outcome local measurements are
+$$
+S_{\rm disc}=2\sqrt{1+r^2},\qquad
+S_{\rm ret}=2\sqrt{q_0^2+r^2}+2(1-q_0).
+$$
+The first also holds for $n=1$. As $p\downarrow0$ the deficits from $2\sqrt2$ are $2\sqrt2\,p+O(p^2)$ and $(4\sqrt2-4)p+O(p^2)$. The relative reduction of the leading coefficient is therefore $\sqrt2-1$. The scores agree at $p=0$ and at $p=1/2$, and $S_{\rm ret}>S_{\rm disc}$ for $0<p<1/2$.
+
+**Holds on (terms).** The stated source, code, independent one-sided phase noise and noiseless Bob; all trials scored; two-outcome measurements by each party; under retention, Alice's observable may depend on her own syndrome and on nothing held by Bob.
+
+**Discharges / extends.** Extends Sections 3.2 and 6.3. It supplies [ANA-011/001 Section 5.2](../001_contextual_prediction_and_self_certification/paper.md#52-memory-under-partial-observation-reports-and-decisions) with a scored case in which one more retained observation enlarges the available decisions.
+
+**Counterexamples / excluded scope.**
+
+- countermodel: at $0<p<1/2$ the two readouts receive the same noisy state and score differently.
+- obstructs: inferring the attained score from the source and the noise without stating the retained report and the readout actions.
+- No threshold, larger code, other noise model, experimental loss or finite-sample statement is made.
+
+**Lean / Rust / receipt pointers.** No Lean declaration. The [receipt](docs/syndrome_record_chsh_receipt.json) states both reports and the readout actions. [`code/syndrome_record_chsh.py`](code/syndrome_record_chsh.py) computes each score from the closed form and again by enumerating all $2^n$ error branches as state vectors. This is a floating-point replay.
+
+**Proof.** In the logical basis a double error acts as the logical flip $Z_1Z_2$, and a single error does so with probability $1/2$ after the fixed recovery. The error commutes with $Z_1Z_2$, so correlations along that axis are undamaged. The noisy state is block diagonal in the syndrome. The sign $s=+1$ occurs with probability $q_0$ and has logical correlation matrix $T_+$ with singular values $1,\eta,\eta$, where $\eta=r/q_0$. The sign $s=-1$ occurs with probability $q_1=1-q_0$ and has $T_-$ with singular values $1,0,0$ along the same undamaged axis.
+
+Suppose first that both of Bob's observables are nontrivial, with Bloch vectors $b_0+b_1=2\cos\theta\,u$ and $b_0-b_1=2\sin\theta\,v$, $u\perp v$, as in the proof of (20). Alice's best response in each block gives, after maximizing over $\theta$, $S=2\sqrt{f(u)^2+f(v)^2}$ with $f(u)=q_0\|T_+u\|+q_1\|T_-u\|$. Let $a$ and $b$ be the squared components of $u$ and $v$ on the undamaged axis, so $a+b\le1$. Then
+$$
+f(u)^2=q_0^2\bigl(\eta^2+(1-\eta^2)a\bigr)+q_1^2a+2q_0q_1\sqrt{\eta^2a+(1-\eta^2)a^2}.
+$$
+This is increasing in $a$. It is also concave, because $\sqrt{c_1a+c_2a^2}$ with $c_1,c_2\ge0$ has second derivative $-c_1^2/(4(c_1a+c_2a^2)^{3/2})\le0$. Hence $a=b=1/2$ is optimal and gives $S_{\rm ret}$, which Bob's $X$ and $Z$ attain. If one of Bob's observables is $\pm I$, his two observables are compatible and $S\le2$. A multiple of the identity on Alice's side contributes nothing, because Bob's marginal is maximally mixed. With the syndrome forgotten the logical correlation matrix has singular values $1,r,r$, and the argument for (20) gives $S_{\rm disc}$. Finally, $\sqrt{1+r^2}=\|(q_0,r)+(q_1,0)\|\le\sqrt{q_0^2+r^2}+q_1$, strictly for $0<p<1/2$. $\square$
+
+At $p=10^{-4}$ the replay gives $2.828144296177$ with the record discarded and $2.828261427606$ with it retained. The comparison and these two checkpoints come from a review of Tsui, Huang and Ramanathan [25]. That preprint could not be opened while this section was written, so the derivation above is independent of its text and has not been compared with its Theorem 3.
+
+The larger score belongs to a different measurement, not to a different state. In the terms of Section 3 each readout has its own behavior, and each behavior has its own distance to the local polytope.
+
 # 7 Cochains and the positivity obstruction
 
 ## 7.1 Overlap consistency survives Bell violation
@@ -510,6 +550,32 @@ For $1/2<v<1$, every outcome pair in every context of (10) has strictly positive
 This establishes the limit of the parity construction without diminishing its endpoint result. Probability weights, not forbidden events, obstruct positive gluing in this full-support quantum example. The support-derived cohomological obstruction of [6] is not a complete detector of probabilistic Bell nonlocality.
 
 The scalar Hodge decomposition in [P2, Section 5] concerns a declared linear cochain complex. Its harmonic component depends on that complex and the chosen inner product. Equating its norm with (3) would require an additional theorem incorporating positivity. No such equivalence is assumed here. Similarly, the temporal semigroup defect of [P2, Section 6.2] concerns repeated retraction of dynamics, not the existence of a setting-independent positive extension.
+
+## 7.4 Separate and joint extension across two refinements
+
+For a CHSH-compatible table, Fine's theorem supplies a joint distribution at one index. Benander [26, Section 8.1] asks whether such distributions can be chosen coherently across refinements of the index. The following finite instance fixes the terms of that question and decides it.
+
+The root index has the attributes $A_0,A_1,B_0,B_1$, each $\pm1$, and its stated tables are the four pairs $(A_i,B_j)$. Refinement $C$ records one further sign $c$ and states the four tables $(A_i,B_j,c)$. Refinement $D$ does the same with a sign $d$. No index states $c$ with $d$, $A_0$ with $A_1$, or $B_0$ with $B_1$. Valuations are all sign assignments of the attributes at an index. The transport rule is that forgetting the record maps the refined measure to the root measure. No probability is conditioned away.
+
+At the root every pair table is uniform. In $C$ the sign $c$ is fair and every product satisfies $A_iB_j=c$. In $D$ the sign $d$ is fair, with $A_0B_j=d$ and $A_1B_j=-d$.
+
+**Statement.** Each of the three indices has a joint distribution with its stated tables, and every refined table maps to the root table. No coherent family exists for the three together. If $D$ is replaced by a copy of $C$, a coherent family exists.
+
+**Holds on (terms).** The three indices, tables, valuations and transport rule above.
+
+**Discharges / extends.** Decides this instance of the question in [26, Section 8.1]. The general question is not decided.
+
+**Counterexamples / excluded scope.**
+
+- countermodel: the pair of refinements $C$ and $D$.
+- obstructs: inferring a coherent family from a Fine joint at every index together with agreement of all stated tables on overlaps.
+- One refinement alone never obstructs under this rule, since the root measure can be taken to be the image of the refined one.
+
+**Lean / Rust / receipt pointers.** No Lean declaration. [`code/refinement_extension.py`](code/refinement_extension.py) builds the exact rational linear system and uses the simplex and the independent certificate checker of [ANA-011/001 Section 2.2](../001_contextual_prediction_and_self_certification/paper.md). A byte-for-byte copy of that module is included as [`code/contextuality_lp.py`](code/contextuality_lp.py), with its SHA-256 pinned in the script, so the certificate replays from this package alone. Feasible cases return an explicit measure, and the joint case returns a replayed infeasibility certificate.
+
+**Proof.** The tables of $C$ give $A_0A_1=(A_0B_0)(A_1B_0)=1$ almost surely, and those of $D$ give $A_0A_1=-1$ almost surely. Both refined measures would have to map to one root measure, which is impossible. Conversely a coherent family for three such indices is the same as one measure on $(A_0,A_1,B_0,B_1,c,d)$ with all stated tables, by gluing the refined measures conditionally independently over the root assignment. This turns the question into a finite linear program. $\square$
+
+The root table alone leaves $A_0A_1$ free, and each refinement settles it in a different way. This is an ordinary marginal problem on an enlarged family of contexts, of the kind treated in [4] and, for causal orders, by the causal polytopes and their linear programs in Gogioso and Pinzani [27]. No new class of obstruction is claimed. Benander's own transport maps may carry conditions that this rule omits, and the instance says nothing about those.
 
 # 8 A higher-order Bell observation
 
@@ -1305,6 +1371,16 @@ A context is a collection of jointly performable measurements. Contextuality ask
 
 The elementary CHSH and small Hamiltonian calculations are advanced undergraduate or introductory graduate material. Convex duality, quantum measurement theory, and resource-theoretic comparisons are graduate topics. The reusable Lean proofs and reproducible certificate package constitute substantial formal-methods work. That assessment does not establish new mathematical priority. This release is a checked synthesis, concrete dynamical extension, and exact quantum counterexample to the factor-two conjecture. The counterexample uses established chained Bell measurements; no priority claim follows. Section 8.5 further disproves factor four and separates unbounded cycle-cover ratios from complete-table comparisons. The longer reader's note, `docs/contextuality_side_note.md`, explains the measures, the literature, and what would constitute a stronger research advance. Current nearby work includes simplicial resource transformations [15] and reported Lean CHSH rigidity [16], neither of which is reproduced by merely deriving CHSH again.
 
+## 13.2 Many copies enlarge the experiment
+
+Two December 2026 preprints show that Bell violation can be activated by using many copies. Barizien, Brunner, Donnadieu and Sekatski [28] report that every distillable state violates a Bell inequality when enough copies are measured jointly, without classical communication or local filtering. Zhang, Wang and Chen [29] report the same for finite-dimensional states distillable by local operations and two-way classical communication, with one joint projective measurement per setting in each laboratory and every trial entering the score. Both statements are cited from the preprints' abstracts and summaries. Their proofs were not checked here.
+
+The premises matter for reading these results beside Theorem 1. The state is finite-dimensional and distillable. Each party measures all of its copies jointly inside its own laboratory. The parties do not communicate during the Bell test, although distillability itself is defined with communication. All trials are kept, so there is no postselection to account for.
+
+Passing from one copy to $N$ copies changes the experiment. The state becomes $\rho^{\otimes N}$, the allowed local observables grow from operators on one system to operators on $N$ systems, and the setting and outcome sets may change with them. Hence $p_1(ab|xy)$ from one copy and $p_N(ab|xy)$ from $N$ copies are different behaviors with different local polytopes. A positive extension of $p_1$ remains valid for $p_1$. It is not a positive extension of $p_N$, and a violation by $p_N$ does not revoke it. What fails is the inference from "every one-copy behavior of $\rho$ in a given scenario is local" to "every many-copy behavior of $\rho$ is local". Every positive-extension statement in this paper is about one fixed behavior and carries no claim about larger copy numbers.
+
+Section 6.4 has the same form on a smaller scale. The noisy state is fixed, and enlarging the retained record and the readout actions changes the behavior being tested.
+
 # References
 
 **[P1]** J. H. Carroll. *Projection Obstruction for Factorized States*. PO-000, version 6.9.20 (2026). Companion manuscript; its supplemental Lean census checks real uncertainty and correction bounds under declared analytic premises.
@@ -1364,5 +1440,15 @@ The elementary CHSH and small Hamiltonian calculations are advanced undergraduat
 762671d8cd1d61fbd30212d2bebb869aadc95850, preserved with byte hashes in
 docs/wdp_continuum_sources.json. Used for presentation and completion
 definitions; their historical validation is separate from this Bell census.
+
+**[25]** Tsui, Huang and Ramanathan. arXiv:2612.44210 (2026). [Primary preprint](https://arxiv.org/abs/2612.44210). Cited through a review of its Theorem 3, Equation (11) and Appendix C; the preprint itself was not read for this edition.
+
+**[26]** Benander. *Causality from Indexed Information States*. Draft (December 2026). [Author's copy](https://aethus.org/aethic-code/development/papers/quant_causal.pdf).
+
+**[27]** S. Gogioso and N. Pinzani. *The Geometry of Causality*. arXiv:2303.09017v2. [Primary preprint](https://arxiv.org/abs/2303.09017).
+
+**[28]** Barizien, Brunner, Donnadieu and Sekatski. *All Distillable States are Multi-Copy Bell Nonlocal*. arXiv:2612.24527v1 (2026). [Primary preprint](https://arxiv.org/abs/2612.24527).
+
+**[29]** Zhang, Wang and Chen. *Distillability Implies Many-Copy Bell Nonlocality*. arXiv:2612.26335v2 (2026). [Primary preprint](https://arxiv.org/abs/2612.26335).
 
 **Preparation note.** Prepared with AI assistance from the user-supplied Bell draft and the cited sources. The finite arguments are research claims offered for review. The formalized subset, ordinary theorem premises, and remaining written/numerical results are identified in Section 11.1 and the claim ledger.

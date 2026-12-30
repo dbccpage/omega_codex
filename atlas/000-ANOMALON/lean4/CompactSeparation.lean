@@ -129,9 +129,10 @@ theorem finrank_fun_finset {X : Type u} {K : Type v} [Field K] (E : Finset X) :
         invFun := fun f x => f.val ⟨x.val, Finset.mem_insert_of_mem x.property⟩
         left_inv := fun g => funext fun ⟨x, hx⟩ => dif_pos hx
         right_inv := fun f => Subtype.ext (funext fun ⟨x, hx⟩ => by
+          change (if h : x ∈ s then f.val ⟨x, Finset.mem_insert_of_mem h⟩ else 0) = f.val ⟨x, hx⟩
           rcases Finset.mem_insert.mp hx with rfl | hxs
           · rw [dif_neg ha]
-            exact f.property.symm
+            exact (LinearMap.mem_ker.mp f.property).symm
           · rw [dif_pos hxs])
         map_add' := fun g₁ g₂ => Subtype.ext (funext fun x => by
           change (if h : x.val ∈ s then g₁ ⟨x.val, h⟩ + g₂ ⟨x.val, h⟩ else 0) =
@@ -152,7 +153,7 @@ theorem finrank_fun_finset {X : Type u} {K : Type v} [Field K] (E : Finset X) :
 /-- Dimension of `Fin n → K` is `n` (derived cleanly from `finrank_fun_finset`). -/
 theorem finrank_fin_fun_eq {K : Type v} [Field K] (n : ℕ) :
     Module.finrank K (Fin n → K) = n := by
-  let e : ((Finset.univ : Finset (Fin n)) → K) ≃ₗ[K] (Fin n → K) :=
+  let e : (↥(Finset.univ : Finset (Fin n)) → K) ≃ₗ[K] (Fin n → K) :=
     { toFun := fun f i => f ⟨i, Finset.mem_univ i⟩
       invFun := fun g x => g x.val
       left_inv := fun _ => rfl
@@ -269,7 +270,8 @@ theorem exists_evalSet_separating_outside_subspace {X : Type u} {K : Type v} [Fi
     have hval : p.1.val + p.2 • t = q.1.val + q.2 • t := congrArg Subtype.val hpq
     have hsub : (p.2 - q.2) • t = q.1.val - p.1.val := by
       rw [sub_smul]
-      exact eq_sub_of_add_eq' (by rw [add_comm, ← eq_sub_iff_add_eq.mpr hval]; abel)
+      have h1 : p.2 • t = q.1.val + q.2 • t - p.1.val := eq_sub_of_add_eq' hval
+      rw [h1]; abel
     have hc : p.2 - q.2 = 0 := by
       by_contra hne
       have htW : t ∈ W := by
@@ -349,7 +351,7 @@ theorem exists_evalSet_separating_in_subspace {X : Type u} {K : Type v} [Field K
 
 /-! ## Section 3: Sharp examples for the `d` and `d + 1` bounds (Requirement 4) -/
 
-/-- General sharpness of the `d` bound (for every `d : ℕ` and every field `K`):
+/- General sharpness of the `d` bound (for every `d : ℕ` and every field `K`):
     on `W = ⊤ ≤ (Fin d → K)` with `t = 0` and `S = {Pi.single i 1 | i : Fin d}`,
     `dim W = d`, `t ∈ W \ S`, and every evaluation set separating `t` from `S`
     (or injective on `W`) has cardinality at least `d`. -/
@@ -385,7 +387,7 @@ theorem sharp_d_lower_bound (K : Type v) [Field K] (d : ℕ) (E : Finset (Fin d)
     obtain ⟨x, hxE, hne⟩ := hsep (Pi.single i (1 : K)) ⟨i, rfl⟩
     have hxi : x = i := by
       by_contra h
-      exact hne (Pi.single_eq_of_ne h (1 : K))
+      exact hne (Pi.single_eq_of_ne h _)
     exact hxi ▸ hxE
   have hle := Finset.card_le_card huniv
   rwa [Finset.card_univ, Fintype.card_fin] at hle
@@ -399,7 +401,7 @@ theorem sharp_d_attained (K : Type v) [Field K] (d : ℕ) :
 
 end SharpBoundD
 
-/-- General sharpness of the `d + 1` bound (for every `d : ℕ` and every field `K`):
+/- General sharpness of the `d + 1` bound (for every `d : ℕ` and every field `K`):
     on the zero-sum hyperplane `W = ker(∑) ≤ (Fin (d + 1) → K)` (dimension `d`) with
     `t = Pi.single 0 1 ∉ W`, every evaluation set `E` with `E.card ≤ d` satisfies
     `t|_E ∈ W|_E`; thus separating `t` from `W` requires `E.card = d + 1`. -/
@@ -659,7 +661,7 @@ def minCardOfList : List (Finset X) → Option (Finset X)
 
 theorem minCardOfList_some_mem :
     ∀ (L : List (Finset X)) (E : Finset X), minCardOfList L = some E → E ∈ L
-  | [], _, h => Option.noConfusion h
+  | [], _, h => (by first | cases h | exact absurd h (by simp))
   | A :: rest, E, h => by
       dsimp only [minCardOfList] at h
       cases hrec : minCardOfList rest with
@@ -680,7 +682,7 @@ theorem minCardOfList_some_mem :
 theorem minCardOfList_some_le :
     ∀ (L : List (Finset X)) (E : Finset X),
       minCardOfList L = some E → ∀ E' ∈ L, E.card ≤ E'.card
-  | [], _, h => Option.noConfusion h
+  | [], _, h => (by first | cases h | exact absurd h (by simp))
   | A :: rest, E, h => by
       dsimp only [minCardOfList] at h
       cases hrec : minCardOfList rest with
@@ -696,8 +698,8 @@ theorem minCardOfList_some_le :
             | cons B bs =>
               dsimp only [minCardOfList] at hrec
               cases h2 : minCardOfList bs <;> rw [h2] at hrec
-              · exact Option.noConfusion hrec
-              · split_ifs at hrec <;> exact Option.noConfusion hrec
+              · exact (by first | cases hrec | exact absurd hrec (by simp))
+              · (try dsimp only at hrec); split_ifs at hrec <;> exact (by first | cases hrec | exact absurd hrec (by simp))
           rw [hnil] at htail
           cases htail
       | some best =>
@@ -725,12 +727,12 @@ theorem minCardOfList_eq_none_iff :
       · intro h
         dsimp only [minCardOfList] at h
         cases hrec : minCardOfList rest with
-        | none => rw [hrec] at h; exact Option.noConfusion h
+        | none => rw [hrec] at h; exact (by first | cases h | exact absurd h (by simp))
         | some best =>
           rw [hrec] at h
-          split_ifs at h <;> exact Option.noConfusion h
+          (try dsimp only at h); split_ifs at h <;> exact (by first | cases h | exact absurd h (by simp))
       · intro h
-        exact List.noConfusion h
+        exact (by first | cases h | exact absurd h (by simp))
 
 /-- Computable minimum hitting-set solver over the complete disagreement sets of `C`. -/
 def minSeparatingFrom (U : List X) (t : X → Y) (C : List (X → Y)) : Option (Finset X) :=
@@ -741,7 +743,7 @@ theorem minSeparatingFrom_some_spec (U : List X) (t : X → Y) (C : List (X → 
     IsMinSeparatingOn U E t C := by
   have hmem := minCardOfList_some_mem _ E h
   rw [List.mem_filter] at hmem
-  refine ⟨allSubsets_subset_mem U E hmem.1, of_decide_eq_true hmem.2, ?_⟩
+  refine ⟨allSubsets_subset_mem U E hmem.1, of_decide_eq_true (p := ∀ s ∈ C, ∃ x ∈ E, s x ≠ t x) hmem.2, ?_⟩
   intro E' hE'sub hE'sep
   have hE'mem : E' ∈ (allSubsets U).filter (fun F => decide (∀ s ∈ C, ∃ x ∈ F, s x ≠ t x)) :=
     List.mem_filter.mpr ⟨mem_allSubsets_of_subset U E' hE'sub, decide_eq_true hE'sep⟩
@@ -778,18 +780,20 @@ theorem fullCegisLoop_sound_optimal (U : List X) (t : X → Y) (S : List (X → 
       (∀ s ∈ C, s ∈ S) →
       fullCegisLoop U t S fuel C = some E →
       IsMinSeparatingOn U E t S
-  | 0, _, _, _, h => Option.noConfusion h
+  | 0, _, _, _, h => (by first | cases h | exact absurd h (by simp))
   | fuel + 1, C, E, hCS, h => by
       dsimp only [fullCegisLoop] at h
       cases hmin : minSeparatingFrom U t C with
-      | none => rw [hmin] at h; exact Option.noConfusion h
+      | none => rw [hmin] at h; exact (by first | cases h | exact absurd h (by simp))
       | some E₀ =>
         rw [hmin] at h
         have hspec := minSeparatingFrom_some_spec U t C hmin
         cases hfind : S.find? (fun s => decide (∀ x ∈ E₀, s x = t x)) with
         | none =>
+          dsimp only at h
           rw [hfind] at h
-          cases h
+          have h' : E₀ = E := by injection h
+          subst h'
           have hsepS : ListSeparates E₀ t S := by
             intro s hsS
             have hnot := List.find?_eq_none.mp hfind s hsS
@@ -799,6 +803,7 @@ theorem fullCegisLoop_sound_optimal (U : List X) (t : X → Y) (S : List (X → 
               hnotall fun x hx => Classical.byContradiction fun hne => hno ⟨x, hx, hne⟩
           exact fullCegis_global_optimality U t hCS hspec hsepS
         | some s_ce =>
+          dsimp only at h
           rw [hfind] at h
           have hs_mem : s_ce ∈ S := List.mem_of_find?_eq_some hfind
           have hCS' : ∀ s ∈ s_ce :: C, s ∈ S := by
@@ -854,7 +859,7 @@ theorem fullCegisLoop_complete (U : List X) (t : X → Y) (S : List (X → Y))
         | some s_ce =>
           have hs_mem : s_ce ∈ S := List.mem_of_find?_eq_some hfind
           have hs_eq : ∀ x ∈ E₀, s_ce x = t x :=
-            of_decide_eq_true (List.find?_some hfind)
+            of_decide_eq_true (List.find?_some (p := fun s : X → Y => decide (∀ x ∈ E₀, s x = t x)) hfind)
           have hnot_eq_C : ∀ c ∈ C, ¬ ∀ x ∈ U, s_ce x = c x := by
             intro c hcC hsame
             rcases hspec.2.1 c hcC with ⟨x, hxE₀, hne⟩
@@ -880,11 +885,11 @@ theorem fullCegisLoop_complete (U : List X) (t : X → Y) (S : List (X → Y))
               dsimp only [p]
               simp only [Bool.not_eq_true', List.any_eq_false]
               intro c hcC
-              exact decide_eq_false (hnot_eq_C c hcC)
+              exact fun h => hnot_eq_C c hcC (of_decide_eq_true h)
             have hq_sce : q s_ce = false := by
               dsimp only [q]
               simp only [List.any_cons, Bool.not_eq_false']
-              have hrefl : decide (∀ x ∈ U, s_ce x = s_ce x) = true := decide_eq_true (fun _ _ => rfl)
+              have hrefl : decide (∀ x ∈ U, True) = true := decide_eq_true (fun _ _ => trivial)
               rw [hrefl]
               rfl
             have hstrict : ∀ (L : List (X → Y)), s_ce ∈ L →
@@ -938,7 +943,7 @@ theorem fullCegis_globally_optimal_of_feasible (U : List X) (t : X → Y) (S : L
     (hfeas : ∀ s ∈ S, ∃ x ∈ U, s x ≠ t x) :
     ∃ E : Finset X, fullCegis U t S = some E ∧ IsMinSeparatingOn U E t S := by
   apply fullCegisLoop_complete U t S hfeas (S.length + 1) [] (fun _ h => by cases h)
-  have hle : (S.filter (fun s => !([].any (fun c => decide (∀ x ∈ U, s x = c x))))).length ≤ S.length :=
+  have hle : (S.filter (fun s => !(([] : List (X → Y)).any (fun c => decide (∀ x ∈ U, s x = c x))))).length ≤ S.length :=
     List.length_filter_le _ _
   omega
 
@@ -946,7 +951,7 @@ end FullDisagreementCEGIS
 
 /-! ## Section 6: Countermodels showing single-point CEGIS destroys global optimality -/
 
-/-- Minimal 3-point, 2-function countermodel:
+/- Minimal 3-point, 2-function countermodel:
     `D_{s₁} = {0, 2}`, `D_{s₂} = {1, 2}`, global optimum `{2}` (cardinality `1`).
     If single-point CEGIS retains only the valid witness `0 ∈ D_{s₁}` from `s₁`,
     then for EVERY valid witness `x₂ ∈ D_{s₂}` (`1` or `2`), every set hitting
@@ -984,7 +989,9 @@ theorem opt_singleton_min : IsMinSeparatingOn U ({p2} : Finset (Fin 3)) t S := b
   have h1 : ({p2} : Finset (Fin 3)).card = 1 := Finset.card_singleton p2
   omega
 
-theorem p0_valid_witness_s1 : p0 ∈ disagreementSet t s₁ := by decide
+theorem p0_valid_witness_s1 : p0 ∈ disagreementSet t s₁ := by
+  change s₁ p0 ≠ t p0
+  decide
 
 theorem s2_fails_on_p0 : ∀ x ∈ ({p0} : Finset (Fin 3)), s₂ x = t x := by
   intro x hx
@@ -1015,7 +1022,7 @@ theorem single_point_retention_destroys_optimality
 
 end CountermodelSinglePointCegis
 
-/-- Unbounded `k`-to-`1` suboptimality countermodel:
+/- Unbounded `k`-to-`1` suboptimality countermodel:
     for every `k : ℕ`, on `Fin (k + 1)` with `D_{s_i} = {i.castSucc, Fin.last k}`,
     the global optimum `{Fin.last k}` has cardinality `1`, while retaining the
     valid witness `i.castSucc ∈ D_{s_i}` for each `i : Fin k` forces cardinality `≥ k`. -/
@@ -1052,7 +1059,7 @@ theorem single_point_retention_forces_card_ge_k (k : ℕ) (E : Finset (Fin (k + 
     rcases Finset.mem_image.mp hx with ⟨i, _, rfl⟩
     exact hret i
   have hcard_img : img.card = k := by
-    rw [Finset.card_image_of_injective _ Fin.castSucc_injective, Finset.card_univ, Fintype.card_fin]
+    rw [Finset.card_image_of_injective _ (Fin.castSucc_injective _), Finset.card_univ, Fintype.card_fin]
   have hle := Finset.card_le_card hsub
   omega
 

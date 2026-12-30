@@ -34,6 +34,9 @@ REQUIRED_CATALOGS = (
     "svg",
 )
 
+#: New patterns go in the first root. The second holds the earlier estate.
+PATTERN_ROOTS = ("omega_engine/moscow/operads/patterns", "omega_engine_operads/patterns")
+
 IGNORED_DIRS: Set[str] = {
     ".git",
     ".lake",
@@ -103,13 +106,18 @@ def _load_healthy_pattern(dual_name: str, repo_root: Path, lang: str) -> Dict[st
         return {}
     if not dual_name.endswith(".md"):
         dual_name = f"{dual_name}.md"
-    hp_path = repo_root / "omega_engine_operads" / "patterns" / "helpful" / lang / dual_name
-    if not hp_path.is_file():
-        candidates = list((repo_root / "omega_engine_operads" / "patterns" / "helpful").glob(f"*/{dual_name}"))
-        if candidates:
-            hp_path = candidates[0]
-    if not hp_path.is_file():
+    candidates = [
+        path
+        for root in PATTERN_ROOTS
+        for path in [
+            repo_root / root / "helpful" / lang / dual_name,
+            *sorted((repo_root / root / "helpful").glob(f"*/{dual_name}")),
+        ]
+        if path.is_file()
+    ]
+    if not candidates:
         return {}
+    hp_path = candidates[0]
     content = hp_path.read_text(encoding="utf-8", errors="replace")
     return {
         "dual_pattern_path": str(hp_path.relative_to(repo_root)).replace("\\", "/"),
@@ -147,7 +155,7 @@ def _load_antibodies(repo_root: Path) -> Dict[str, Dict[str, Any]]:
     return abs_dict
 
 
-def audit_catalog(catalog: Path) -> List[Dict[str, Any]]:
+def audit_catalog(catalog: Path, required_slots: tuple[str, ...] = REQUIRED_CATALOGS) -> List[Dict[str, Any]]:
     findings: List[Dict[str, Any]] = []
     if not catalog.is_dir():
         return [
@@ -161,7 +169,7 @@ def audit_catalog(catalog: Path) -> List[Dict[str, Any]]:
     anti_root = catalog / "anti" if (catalog / "anti").is_dir() else catalog
     helpful_root = catalog / "helpful" if (catalog / "helpful").is_dir() else catalog
 
-    for name in REQUIRED_CATALOGS:
+    for name in required_slots:
         slot = anti_root / name
         if not slot.is_dir():
             findings.append(
@@ -513,6 +521,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     catalog_findings: List[Dict[str, Any]] = []
     if catalog.is_dir():
         catalog_findings = audit_catalog(catalog)
+    if catalog == default_cat and (repo_root / PATTERN_ROOTS[0]).is_dir():
+        catalog_findings += audit_catalog(repo_root / PATTERN_ROOTS[0], required_slots=())
 
     # Load antibodies index for enrichment
     ab_index = _load_antibodies(repo_root)

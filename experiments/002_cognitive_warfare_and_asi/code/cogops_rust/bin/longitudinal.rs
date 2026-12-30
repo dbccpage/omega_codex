@@ -5,7 +5,7 @@ use std::{env, path::Path, process::ExitCode};
 
 fn run() -> Result<()> {
     let repository = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../..")
+        .join("../../../..")
         .canonicalize()?;
     let args: Vec<_> = env::args_os().skip(1).collect();
     match args.as_slice() {

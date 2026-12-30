@@ -1,0 +1,6 @@
+.lake/
+b/
+*.olean
+*.ilean
+*.trace
+*.hash

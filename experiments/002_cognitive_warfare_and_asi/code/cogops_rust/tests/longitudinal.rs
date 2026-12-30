@@ -381,7 +381,7 @@ fn plan_replay_rejects_scalar_coercion_and_extra_payloads() {
 fn coverage_checks_the_exact_published_schedule_and_refuses_missing_cases() {
     let cases = design();
     let headers: Vec<EpisodeHeader> = serde_json::from_str(include_str!(
-        "../../../dag/derivations/cw_migration/source/publication_records/evidence/longitudinal-publication-20261101/episodes.json"
+        "../../../../../dag/derivations/cw_migration/source/publication_records/evidence/longitudinal-publication-20261101/episodes.json"
     )).unwrap();
     let worlds: Vec<World> = cases.iter().map(|case| case.world).collect();
     check_coverage(&headers, &worlds).unwrap();

@@ -4,6 +4,25 @@
   "detailed_scope": "docs/formalization.md",
   "claims": [
     {
+      "id": "Section 6.4",
+      "coverage": "Written optimality argument with floating-point branch enumeration; no Lean declaration",
+      "declarations": [],
+      "checks": [
+        "code/syndrome_record_chsh.py",
+        "code/tests/test_syndrome_record_chsh.py"
+      ]
+    },
+    {
+      "id": "Section 7.4",
+      "coverage": "Written argument for one finite instance with exact rational certificates; no Lean declaration",
+      "declarations": [],
+      "checks": [
+        "code/refinement_extension.py",
+        "code/contextuality_lp.py",
+        "code/tests/test_refinement_extension.py"
+      ]
+    },
+    {
       "id": "Theorem 1",
       "coverage": "Lean finite and probability-integral equivalences",
       "declarations": [

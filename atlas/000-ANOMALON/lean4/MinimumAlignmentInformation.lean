@@ -57,7 +57,7 @@ theorem isProperColoring_comp_of_injective {V : Type u} {T : Type t} {T' : Type 
   rcases hne e he with ⟨v₀, hv₀⟩
   rcases hmono with ⟨col', hcol'⟩
   refine hc e he ⟨c v₀, fun v hv => hg ?_⟩
-  rw [hcol' v hv, hcol' v₀ hv₀]
+  exact (hcol' v hv).trans (hcol' v₀ hv₀).symm
 
 theorem isProperColoring_of_edges_subset {V : Type u} {T : Type t}
     {H₁ H₂ : Hypergraph V} (hsub : H₁.edges ⊆ H₂.edges) {c : V → T}
@@ -100,7 +100,7 @@ theorem Colorable.mono_of_noEmptyEdge {V : Type u} {H : Hypergraph V}
   rcases hm with ⟨c, hc⟩
   refine ⟨Fin.castLE hmk ∘ c, isProperColoring_comp_of_injective hne ?_ hc⟩
   intro a b hab
-  exact Fin.ext (congrArg Fin.val hab)
+  exact Fin.castLE_injective hmk hab
 
 theorem chromaticNumber_eq_top_iff {V : Type u} (H : Hypergraph V) :
     H.chromaticNumber = ⊤ ↔ ∀ k : ℕ, ¬ H.Colorable k := by
@@ -112,7 +112,7 @@ theorem chromaticNumber_eq_top_iff {V : Type u} (H : Hypergraph V) :
   · intro hnone
     have hempty : { n : ENat | ∃ k : ℕ, n = (k : ENat) ∧ H.Colorable k } = ∅ := by
       ext n
-      simp only [Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+      simp only [Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]
       rintro ⟨k, -, hk⟩
       exact hnone k hk
     rw [chromaticNumber, hempty, sInf_empty]
@@ -173,7 +173,7 @@ theorem chromaticNumber_le_natCast_iff_of_noEmptyEdge {V : Type u} {H : Hypergra
 theorem chromaticNumber_eq_zero_of_isEmpty {V : Type u} [IsEmpty V] (H : Hypergraph V) :
     H.chromaticNumber = 0 := by
   have h0 : H.Colorable 0 := ⟨fun v => isEmptyElim v, fun e _ ⟨col, _⟩ => Fin.elim0 col⟩
-  exact le_antisymm (by simpa using h0.chromaticNumber_le) (zero_le _)
+  exact le_antisymm (by simpa using h0.chromaticNumber_le) (zero_le)
 
 theorem chromaticNumber_mono {V : Type u} {H₁ H₂ : Hypergraph V}
     (hsub : H₁.edges ⊆ H₂.edges) : H₁.chromaticNumber ≤ H₂.chromaticNumber := by
@@ -227,7 +227,7 @@ theorem isLeast_cardChromaticNumber {V : Type u} {H : Hypergraph V} (h : H.IsCol
   rcases h with ⟨T, c, hc⟩
   have hne : ({ κ : Cardinal.{u} | H.ColorableCard κ }).Nonempty :=
     ⟨Cardinal.mk T, T, rfl, c, hc⟩
-  refine ⟨csInf_mem hne, fun κ hκ => csInf_le ⟨0, fun _ _ => zero_le _⟩ hκ⟩
+  refine ⟨csInf_mem hne, fun κ hκ => csInf_le ⟨0, fun _ _ => zero_le⟩ hκ⟩
 
 end Hypergraph
 
@@ -296,7 +296,7 @@ theorem incompatHypergraph_eq_iUnion {M : Type u} {X : Type v} {Y : Type w}
     incompatHypergraph Acc = Hypergraph.iUnion (sliceIncompatHypergraph Acc) := by
   ext S
   simp only [incompatHypergraph, Hypergraph.iUnion, sliceIncompatHypergraph,
-    Set.mem_setOf_eq, Set.mem_iUnion, Incompatible, Compatible, IncompatibleAt]
+    Set.mem_ofPred_eq, Set.mem_iUnion, Incompatible, Compatible, IncompatibleAt]
   constructor
   · rintro ⟨hS, hinc⟩
     rw [not_forall] at hinc
@@ -310,7 +310,7 @@ theorem incompatHypergraphAll_eq_iUnion {M : Type u} {X : Type v} {Y : Type w}
     incompatHypergraphAll Acc = Hypergraph.iUnion (sliceIncompatHypergraphAll Acc) := by
   ext S
   simp only [incompatHypergraphAll, Hypergraph.iUnion, sliceIncompatHypergraphAll,
-    Set.mem_setOf_eq, Set.mem_iUnion, Incompatible, Compatible, IncompatibleAt]
+    Set.mem_ofPred_eq, Set.mem_iUnion, Incompatible, Compatible, IncompatibleAt]
   exact not_forall
 
 -- Mode-only decoders: total vs range-restricted (to handle non-surjective tag maps).
@@ -482,11 +482,13 @@ theorem modeTaggedSolvable_of_range {M : Type u} {X : Type v} {Y : Type w} {T : 
   intro col x
   by_cases hmem : col ∈ Set.range τ
   · exact hr col hmem x
-  · rcases hside with hsurj | hemptyX | ⟨y₀⟩ | ⟨m₀⟩
+  · rcases hside with hsurj | hemptyX | hY | hM
     · exact False.elim (hmem (hsurj col))
     · exact isEmptyElim x
-    · exact ⟨y₀, fun m hm => False.elim (hmem ⟨m, hm⟩)⟩
-    · rcases hr (τ m₀) ⟨m₀, rfl⟩ x with ⟨y₀, _⟩
+    · rcases hY with ⟨y₀⟩
+      exact ⟨y₀, fun m hm => False.elim (hmem ⟨m, hm⟩)⟩
+    · rcases hM with ⟨m₀⟩
+      rcases hr (τ m₀) ⟨m₀, rfl⟩ x with ⟨y₀, _⟩
       exact ⟨y₀, fun m hm => False.elim (hmem ⟨m, hm⟩)⟩
 
 theorem modeTaggedSolvable_iff_range_of_surjective
@@ -575,9 +577,8 @@ theorem modeRangeTaggedSolvable_reflect_comp {M : Type u} {X : Type v} {Y : Type
     {T : Type t} {T' : Type t'} {Acc : M → X → Y → Prop} {τ : M → T} {g : T → T'}
     (h : ModeRangeTaggedSolvable Acc (g ∘ τ)) : ModeRangeTaggedSolvable Acc τ := by
   rcases h with ⟨d, hd⟩
-  refine ⟨fun col x => d ⟨g col.1, ?_⟩ x, fun m x => hd m x⟩
-  rcases col.2 with ⟨m, rfl⟩
-  exact ⟨m, rfl⟩
+  exact ⟨fun col x => d ⟨g col.1, col.2.elim (fun m hm => ⟨m, congrArg g hm⟩)⟩ x,
+    fun m x => hd m x⟩
 
 theorem modeRangeTaggedSolvable_preserve_comp_injective {M : Type u} {X : Type v} {Y : Type w}
     {T : Type t} {T' : Type t'} {Acc : M → X → Y → Prop} {τ : M → T} {g : T → T'}
@@ -615,6 +616,7 @@ theorem modeTaggedSolvable_pullback_reflect_surjective {M : Type u} {M' : Type t
   refine ⟨fun m => τ' (s m), d, fun m x => ?_⟩
   have hsm : φ (s m) = m := Classical.choose_spec (hφ m)
   have hacc := hd (s m) x
+  change Acc (φ (s m)) x _ at hacc
   rwa [hsm] at hacc
 
 theorem modeTaggedSolvable_pullback_nonSurjective_not_reflected :
@@ -698,8 +700,9 @@ noncomputable def minRangeModeTags {M : Type u} {X : Type v} {Y : Type w}
 theorem hasModeTagging_iff_colorable_all {M : Type u} {X : Type v} {Y : Type w}
     (Acc : M → X → Y → Prop) (k : ℕ) :
     HasModeTagging Acc k ↔ (incompatHypergraphAll Acc).Colorable k := by
-  constructor <;> rintro ⟨τ, h⟩ <;> exact ⟨τ, (modeTagged_iff_isProperColoring Acc τ).mp h⟩
-  <|> exact ⟨τ, (modeTagged_iff_isProperColoring Acc τ).mpr h⟩
+  constructor <;> rintro ⟨τ, h⟩
+  · exact ⟨τ, (modeTagged_iff_isProperColoring Acc τ).mp h⟩
+  · exact ⟨τ, (modeTagged_iff_isProperColoring Acc τ).mpr h⟩
 
 theorem hasRangeModeTagging_iff_colorable {M : Type u} {X : Type v} {Y : Type w}
     (Acc : M → X → Y → Prop) (k : ℕ) :
@@ -735,7 +738,7 @@ theorem minModeTags_eq_chromaticNumberAll {M : Type u} {X : Type v} {Y : Type w}
   unfold minModeTags Hypergraph.chromaticNumber
   congr 1
   ext n
-  simp only [Set.mem_setOf_eq, hasModeTagging_iff_colorable_all]
+  simp only [Set.mem_ofPred_eq, hasModeTagging_iff_colorable_all]
 
 theorem minRangeModeTags_eq_chromaticNumber {M : Type u} {X : Type v} {Y : Type w}
     (Acc : M → X → Y → Prop) :
@@ -743,7 +746,7 @@ theorem minRangeModeTags_eq_chromaticNumber {M : Type u} {X : Type v} {Y : Type 
   unfold minRangeModeTags Hypergraph.chromaticNumber
   congr 1
   ext n
-  simp only [Set.mem_setOf_eq, hasRangeModeTagging_iff_colorable]
+  simp only [Set.mem_ofPred_eq, hasRangeModeTagging_iff_colorable]
 
 theorem minModeTags_eq_minRangeModeTags {M : Type u} {X : Type v} {Y : Type w}
     (Acc : M → X → Y → Prop) :
@@ -849,7 +852,7 @@ theorem isLeast_minModeTagsCard {M : Type u} {X : Type v} {Y : Type w}
   rcases hfeas with ⟨T, τ, hτ⟩
   have hne : ({ κ : Cardinal.{u} | HasModeTaggingCard Acc κ }).Nonempty :=
     ⟨Cardinal.mk T, T, rfl, τ, hτ⟩
-  exact ⟨csInf_mem hne, fun κ hκ => csInf_le ⟨0, fun _ _ => zero_le _⟩ hκ⟩
+  exact ⟨csInf_mem hne, fun κ hκ => csInf_le ⟨0, fun _ _ => zero_le⟩ hκ⟩
 
 theorem minModeTagsCard_le_of_range {M : Type u} {X : Type v} {Y : Type w} {T : Type t}
     {Acc : M → X → Y → Prop} {τ : M → T} (h : ModeRangeTaggedSolvable Acc τ) :
@@ -863,7 +866,7 @@ theorem minModeTagsCard_le_of_range {M : Type u} {X : Type v} {Y : Type w} {T : 
     exact Quotient.sound hab
   have hq : ModeTaggedSolvable Acc q := modeTaggedSolvable_quotient_ker h
   have hleQ : minModeTagsCard Acc ≤ Cardinal.mk Q :=
-    csInf_le ⟨0, fun _ _ => zero_le _⟩ ⟨Q, rfl, q, hq⟩
+    csInf_le ⟨0, fun _ _ => zero_le⟩ ⟨Q, rfl, q, hq⟩
   let g' : ULift.{t} Q → ULift.{u} T := fun x => ULift.up (g x.down)
   have hg' : Function.Injective g' := by
     rintro ⟨x⟩ ⟨y⟩ hxy
@@ -893,12 +896,12 @@ theorem minModeTagsCard_eq_cardChromaticNumber {M : Type u} {X : Type v} {Y : Ty
       exact hR.2 ⟨T, hT, τ, hc⟩
   · have hLempty : { κ : Cardinal.{u} | HasModeTaggingCard Acc κ } = ∅ := by
       ext κ
-      simp only [Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+      simp only [Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]
       rintro ⟨T, -, τ, hτ⟩
       exact hfeas ⟨T, τ, hτ⟩
     have hRempty : { κ : Cardinal.{u} | (incompatHypergraph Acc).ColorableCard κ } = ∅ := by
       ext κ
-      simp only [Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+      simp only [Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]
       rintro ⟨T, -, c, hc⟩
       exact hfeas ((modeFeasible_iff_isColorable Acc).mpr ⟨T, c, hc⟩)
     rw [minModeTagsCard, Hypergraph.cardChromaticNumber, hLempty, hRempty]
@@ -914,11 +917,11 @@ def PairwiseCompatible {M : Type u} {X : Type v} {Y : Type w}
 def pairwiseIncompatGraph {M : Type u} {X : Type v} {Y : Type w}
     (Acc : M → X → Y → Prop) : SimpleGraph M where
   Adj m₁ m₂ := m₁ ≠ m₂ ∧ Incompatible Acc ({m₁, m₂} : Set M)
-  symm := by
+  symm := ⟨by
     intro m₁ m₂ ⟨hne, hinc⟩
     refine ⟨hne.symm, ?_⟩
-    rwa [Set.pair_comm]
-  loopless := fun _ h => h.1 rfl
+    rwa [Set.pair_comm]⟩
+  loopless := ⟨fun _ h => h.1 rfl⟩
 
 theorem pairwiseIncompatGraph_colorable_of_rangeModeTagging
     {M : Type u} {X : Type v} {Y : Type w} {Acc : M → X → Y → Prop} {k : ℕ}
@@ -1015,7 +1018,10 @@ theorem pairwiseGraph_strictly_less_counterexample :
     · intro k hk
       rcases hk with ⟨τ, d, hd⟩
       by_contra hlt
-      have hcases : k = 0 ∨ k = 1 := by omega
+      have hcases : k = 0 ∨ k = 1 := by
+        have hlt' := lt_of_not_ge hlt
+        norm_cast at hlt'
+        omega
       rcases hcases with rfl | rfl
       · exact Fin.elim0 (τ 0)
       · let y₀ : Fin 3 := d 0 ()
@@ -1083,7 +1089,10 @@ theorem equivClosure_unsound_counterexample :
   · intro k hk
     rcases hk with ⟨τ, d, hd⟩
     by_contra hlt
-    have hcases : k = 0 ∨ k = 1 := by omega
+    have hcases : k = 0 ∨ k = 1 := by
+      have hlt' := lt_of_not_ge hlt
+      norm_cast at hlt'
+      omega
     rcases hcases with rfl | rfl
     · exact Fin.elim0 (τ 0)
     · have h0 : d (τ 0) () = 0 := hd 0 ()
@@ -1107,7 +1116,9 @@ theorem finitary_chromaticNumber_le_minModeTags {M : Type u} {X : Type v} {Y : T
     (Acc : M → X → Y → Prop) :
     (finitaryIncompatHypergraph Acc).chromaticNumber ≤ minModeTags Acc := by
   rw [minModeTags_eq_chromaticNumber]
-  exact Hypergraph.chromaticNumber_mono (fun _ h => ⟨h.1, h.2.2⟩)
+  exact Hypergraph.chromaticNumber_mono 
+      (show (finitaryIncompatHypergraph Acc).edges ⊆ (incompatHypergraph Acc).edges from
+        fun _ h => ⟨h.1, h.2.2⟩)
 
 theorem minimal_chromaticNumber_le_minModeTags {M : Type u} {X : Type v} {Y : Type w}
     (Acc : M → X → Y → Prop) :
@@ -1119,7 +1130,7 @@ theorem finitary_eq_full_of_finite_modes {M : Type u} {X : Type v} {Y : Type w}
     [Finite M] (Acc : M → X → Y → Prop) :
     finitaryIncompatHypergraph Acc = incompatHypergraph Acc := by
   ext S
-  simp only [finitaryIncompatHypergraph, incompatHypergraph, Set.mem_setOf_eq]
+  simp only [finitaryIncompatHypergraph, incompatHypergraph, Set.mem_ofPred_eq]
   exact ⟨fun h => ⟨h.1, h.2.2⟩, fun h => ⟨h.1, Set.toFinite S, h.2⟩⟩
 
 -- Compactness-by-finiteness: finite acceptable-answer sets force finitary incompatibility.
@@ -1209,7 +1220,9 @@ theorem finitary_properColoring_iff_of_finite_acceptable
       ⟨Set.insert_nonempty m₀ F, hFfin.insert m₀, hFinc.mono (Set.subset_insert m₀ F)⟩
     rcases hmono with ⟨col, hcol⟩
     exact hc F' hF'mem ⟨col, fun m hm => hcol m (hF'sub hm)⟩
-  · exact Hypergraph.isProperColoring_of_edges_subset (fun _ h => ⟨h.1, h.2.2⟩)
+  · exact Hypergraph.isProperColoring_of_edges_subset 
+      (show (finitaryIncompatHypergraph Acc).edges ⊆ (incompatHypergraph Acc).edges from
+        fun _ h => ⟨h.1, h.2.2⟩)
 
 theorem finitary_chromaticNumber_eq_minModeTags_of_finite_acceptable
     {M : Type u} {X : Type v} {Y : Type w}
@@ -1219,7 +1232,7 @@ theorem finitary_chromaticNumber_eq_minModeTags_of_finite_acceptable
   unfold Hypergraph.chromaticNumber
   congr 1
   ext n
-  simp only [Set.mem_setOf_eq, Hypergraph.Colorable,
+  simp only [Set.mem_ofPred_eq, Hypergraph.Colorable,
     finitary_properColoring_iff_of_finite_acceptable hfin]
 
 theorem minimal_properColoring_iff_of_finite_acceptable
@@ -1239,7 +1252,9 @@ theorem minimal_properColoring_iff_of_finite_acceptable
       ⟨K, hKF', hKmin⟩
     rcases hmono with ⟨col, hcol⟩
     exact hc K hKmin ⟨col, fun m hm => hcol m (hF'sub (hKF' hm))⟩
-  · exact Hypergraph.isProperColoring_of_edges_subset (fun _ h => ⟨h.1, h.2.1⟩)
+  · exact Hypergraph.isProperColoring_of_edges_subset
+      (show (minimalIncompatHypergraph Acc).edges ⊆ (incompatHypergraph Acc).edges from
+        fun _ h => ⟨h.1, h.2.1⟩)
 
 theorem minimal_chromaticNumber_eq_minModeTags_of_finite_acceptable
     {M : Type u} {X : Type v} {Y : Type w}
@@ -1249,7 +1264,7 @@ theorem minimal_chromaticNumber_eq_minModeTags_of_finite_acceptable
   unfold Hypergraph.chromaticNumber
   congr 1
   ext n
-  simp only [Set.mem_setOf_eq, Hypergraph.Colorable,
+  simp only [Set.mem_ofPred_eq, Hypergraph.Colorable,
     minimal_properColoring_iff_of_finite_acceptable hfin]
 
 -- Infinite countermodel separating finitary/minimal hypergraphs from full set-hypergraph
@@ -1274,7 +1289,7 @@ private lemma exists_upper_bound_finset (s : Finset ℕ) : ∃ B : ℕ, ∀ m �
     rcases ih with ⟨B, hB⟩
     refine ⟨max a B, fun m hm => ?_⟩
     rcases Finset.mem_insert.mp hm with rfl | hms
-    · exact le_max_left a B
+    · exact le_max_left _ B
     · exact le_trans (hB m hms) (le_max_right a B)
 
 theorem unboundedThreshold_finitary_lt_minModeTags :
@@ -1291,12 +1306,12 @@ theorem unboundedThreshold_finitary_lt_minModeTags :
     exact ⟨B, fun m hm => hB m ((hF.mem_toFinset).mpr hm)⟩
   have hfinitary_empty : (finitaryIncompatHypergraph unboundedThresholdAcc).edges = ∅ := by
     ext S
-    simp only [finitaryIncompatHypergraph, Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+    simp only [finitaryIncompatHypergraph, Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]
     rintro ⟨-, hSfin, hSinc⟩
     exact hSinc (hfin_comp S hSfin)
   have hmin_empty : (minimalIncompatHypergraph unboundedThresholdAcc).edges = ∅ := by
     ext S
-    simp only [minimalIncompatHypergraph, Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+    simp only [minimalIncompatHypergraph, Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]
     rintro ⟨⟨m₀, hm₀⟩, hSinc, hmin⟩
     have hSinf : S.Infinite := fun hSfin => hSinc (hfin_comp S hSfin)
     let T : Set ℕ := S \ {m₀}
@@ -1312,7 +1327,7 @@ theorem unboundedThreshold_finitary_lt_minModeTags :
         intro m hm
         by_cases hEq : m = m₀
         · subst hEq
-          exact le_max_left m₀ B
+          exact le_max_left _ B
         · exact le_trans (hB m ⟨hm, hEq⟩) (le_max_right m₀ B)
       exact hSinf ((Set.finite_Iic (max m₀ B)).subset hSubBound)
     exact hmin T hTne hTssub hTinc
@@ -1503,7 +1518,7 @@ theorem minCaseTags_eq_top_iff {M : Type u} {X : Type v} {Y : Type w}
   · intro hnone
     have hempty : { n : ENat | ∃ k : ℕ, n = (k : ENat) ∧ HasCaseTagging Acc k } = ∅ := by
       ext n
-      simp only [Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+      simp only [Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]
       rintro ⟨k, -, hk⟩
       exact hnone k hk
     rw [minCaseTags, hempty, sInf_empty]
@@ -1513,7 +1528,7 @@ theorem minCaseTags_eq_zero_of_isEmpty_cases {M : Type u} {X : Type v} {Y : Type
     minCaseTags Acc = 0 := by
   have h0 : HasCaseTagging Acc 0 :=
     ⟨fun _ x => isEmptyElim x, fun i => Fin.elim0 i, fun _ x => isEmptyElim x⟩
-  exact le_antisymm (by simpa using sInf_le ⟨0, rfl, h0⟩) (zero_le _)
+  exact le_antisymm (show minCaseTags Acc ≤ ((0 : ℕ) : ENat) from sInf_le (show ∃ k : ℕ, _ ∧ _ from ⟨0, rfl, h0⟩)) (zero_le)
 
 -- Principal theorem: minimum case-dependent tags equals the supremum of slice chromatic numbers.
 theorem minCaseTags_eq_iSup_sliceChromaticNumber {M : Type u} {X : Type v} {Y : Type w}
@@ -1536,11 +1551,11 @@ theorem minCaseTags_eq_iSup_sliceChromaticNumber {M : Type u} {X : Type v} {Y : 
       exact le_top
     · by_cases hX : IsEmpty X
       · rw [minCaseTags_eq_zero_of_isEmpty_cases Acc]
-        exact zero_le S
+        exact zero_le
       · by_cases hM : IsEmpty M
         · have h0 : HasCaseTagging Acc 0 :=
             ⟨fun m => isEmptyElim m, fun i => Fin.elim0 i, fun m => isEmptyElim m⟩
-          exact le_trans (by simpa using sInf_le ⟨0, rfl, h0⟩) (zero_le S)
+          exact le_trans (show minCaseTags Acc ≤ ((0 : ℕ) : ENat) from sInf_le (show ∃ k : ℕ, _ ∧ _ from ⟨0, rfl, h0⟩)) (zero_le)
         · haveI : Nonempty M := not_isEmpty_iff.mp hM
           rcases ‹Nonempty M› with ⟨m₀⟩
           rcases ENat.ne_top_iff_exists.mp htop with ⟨k, hk⟩
@@ -1609,6 +1624,7 @@ theorem minModeTags_le_pow_of_fintype {M : Type u} {X : Type v} {Y : Type w} [Fi
     (Acc : M → X → Y → Prop) {k : ℕ} (hk : HasCaseTagging Acc k) :
     minModeTags Acc ≤ ((k ^ Fintype.card X : ℕ) : ENat) := by
   rcases hk with ⟨σ, d, hd⟩
+  classical
   let e : (X → Fin k) ≃ Fin (k ^ Fintype.card X) :=
     Fintype.equivFinOfCardEq (by simp [Fintype.card_fun])
   have hmode : HasModeTagging Acc (k ^ Fintype.card X) := by
@@ -1656,7 +1672,7 @@ theorem isLeast_minCaseTagsCard {M : Type u} {X : Type v} {Y : Type w}
   rcases hfeas with ⟨T, σ, hσ⟩
   have hne : ({ κ : Cardinal.{u} | HasCaseTaggingCard Acc κ }).Nonempty :=
     ⟨Cardinal.mk T, T, rfl, σ, hσ⟩
-  exact ⟨csInf_mem hne, fun κ hκ => csInf_le ⟨0, fun _ _ => zero_le _⟩ hκ⟩
+  exact ⟨csInf_mem hne, fun κ hκ => csInf_le ⟨0, fun _ _ => zero_le⟩ hκ⟩
 
 theorem minCaseTagsCard_le_minModeTagsCard {M : Type u} {X : Type v} {Y : Type w}
     {Acc : M → X → Y → Prop} (hfeas : ModeFeasible Acc) :
@@ -1705,7 +1721,7 @@ theorem minModeTagsCard_le_prod_sliceCardChromaticNumber
     exact Quotient.sound hab
   have hq : ModeTaggedSolvable Acc q := modeTaggedSolvable_quotient_ker hτ_range
   have hleQ : minModeTagsCard Acc ≤ Cardinal.mk Q :=
-    csInf_le ⟨0, fun _ _ => zero_le _⟩ ⟨Q, rfl, q, hq⟩
+    csInf_le ⟨0, fun _ _ => zero_le⟩ ⟨Q, rfl, q, hq⟩
   let g' : ULift.{v} Q → ((x : X) → Tx x) := fun z => g z.down
   have hg' : Function.Injective g' := by
     rintro ⟨a⟩ ⟨b⟩ hab
@@ -1735,7 +1751,7 @@ theorem minModeTagsCard_le_minCaseTagsCard_pow {M : Type u} {X : Type v} {Y : Ty
   have hq : ModeTaggedSolvable Acc q :=
     modeTaggedSolvable_quotient_ker (modeRangeTaggedSolvable_of_total hmode)
   have hleQ : minModeTagsCard Acc ≤ Cardinal.mk Q :=
-    csInf_le ⟨0, fun _ _ => zero_le _⟩ ⟨Q, rfl, q, hq⟩
+    csInf_le ⟨0, fun _ _ => zero_le⟩ ⟨Q, rfl, q, hq⟩
   let g' : ULift.{v} Q → (X → T) := fun z => g z.down
   have hg' : Function.Injective g' := by
     rintro ⟨a⟩ ⟨b⟩ hab
@@ -1756,7 +1772,7 @@ theorem minCaseTags_eq_minModeTags_of_isEmpty_modes {M : Type u} {X : Type v} {Y
     rw [minModeTags_eq_chromaticNumber]
     exact Hypergraph.chromaticNumber_eq_zero_of_isEmpty _
   have hC0 : minCaseTags Acc = 0 :=
-    le_antisymm (hM0 ▸ minCaseTags_le_minModeTags Acc) (zero_le _)
+    le_antisymm (hM0 ▸ minCaseTags_le_minModeTags Acc) (zero_le)
   exact hC0.trans hM0.symm
 
 theorem minCaseTags_eq_minModeTags_of_unique_case {M : Type u} {X : Type v} {Y : Type w}
@@ -1805,9 +1821,10 @@ theorem minCaseTags_eq_one_iff_minModeTags_eq_one {M : Type u} {X : Type v} {Y :
       exact hk1 ▸ hleast.1
     have hnot0 : ¬ HasCaseTagging Acc 0 := by
       intro h0
-      have hle : minCaseTags Acc ≤ 0 := by simpa using sInf_le ⟨0, rfl, h0⟩
+      have hle : minCaseTags Acc ≤ 0 := 
+        (show minCaseTags Acc ≤ ((0 : ℕ) : ENat) from sInf_le (show ∃ k : ℕ, _ ∧ _ from ⟨0, rfl, h0⟩))
       rw [hc1] at hle
-      exact absurd (le_antisymm hle (zero_le _)) (by simp)
+      exact absurd (le_antisymm hle (zero_le)) (by simp)
     refine minModeTags_eq_of_isLeast (hhas1.mp h1) (fun m hm => ?_)
     by_contra hlt
     have hm0 : m = 0 := by omega
@@ -1828,9 +1845,10 @@ theorem minCaseTags_eq_one_iff_minModeTags_eq_one {M : Type u} {X : Type v} {Y :
       exact hk1 ▸ hleast.1
     have hnot0 : ¬ HasModeTagging Acc 0 := by
       intro h0
-      have hle : minModeTags Acc ≤ 0 := by simpa using sInf_le ⟨0, rfl, h0⟩
+      have hle : minModeTags Acc ≤ 0 := 
+        (show minModeTags Acc ≤ ((0 : ℕ) : ENat) from sInf_le (show ∃ k : ℕ, _ ∧ _ from ⟨0, rfl, h0⟩))
       rw [hm1] at hle
-      exact absurd (le_antisymm hle (zero_le _)) (by simp)
+      exact absurd (le_antisymm hle (zero_le)) (by simp)
     refine minCaseTags_eq_of_isLeast (hhas1.mpr h1) (fun m hm => ?_)
     by_contra hlt
     have hm0 : m = 0 := by omega
@@ -2082,7 +2100,10 @@ theorem relational_three_way_separation :
     · intro k hk
       rcases hk with ⟨σ, d, hd⟩
       by_contra hlt
-      have hcases : k = 0 ∨ k = 1 := by omega
+      have hcases : k = 0 ∨ k = 1 := by
+        have hlt' := lt_of_not_ge hlt
+        norm_cast at hlt'
+        omega
       rcases hcases with rfl | rfl
       · exact Fin.elim0 (σ (0, 0) 0)
       · let y₀ : Fin 3 := d 0 0
@@ -2127,7 +2148,10 @@ theorem relational_three_way_separation :
     · intro k hk
       rcases hk with ⟨τ, d, hd⟩
       by_contra hlt
-      have hcases : k = 0 ∨ k = 1 ∨ k = 2 := by omega
+      have hcases : k = 0 ∨ k = 1 ∨ k = 2 := by
+        have hlt' := lt_of_not_ge hlt
+        norm_cast at hlt'
+        omega
       rcases hcases with rfl | rfl | rfl
       · exact Fin.elim0 (τ (0, 0))
       · let y₀ : Fin 3 := d 0 0

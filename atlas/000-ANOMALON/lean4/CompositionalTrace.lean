@@ -51,6 +51,10 @@ def Faithful {C : SmallCategory.{u, v}} {D : SmallCategory.{w, z}}
 def TotalArrow (C : SmallCategory.{u, v}) : Type (max u v) :=
   Σ (x : C.Obj) (y : C.Obj), C.Hom x y
 
+instance instFintypeTotalArrow (C : SmallCategory.{u, v})
+    [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b)] : Fintype (TotalArrow C) :=
+  inferInstanceAs (Fintype (Σ (x : C.Obj) (y : C.Obj), C.Hom x y))
+
 /-- The one-object category associated with a monoid `M`. -/
 def oneObjCat (M : Type w) [Monoid M] : SmallCategory.{0, w} where
   Obj := PUnit
@@ -64,7 +68,7 @@ def oneObjCat (M : Type w) [Monoid M] : SmallCategory.{0, w} where
 /-- Injectivity of a monoid-valued functor on the total set of arrows (distinct from hom-set faithfulness). -/
 def TotalArrowInjective {C : SmallCategory.{u, v}} {M : Type w} [Monoid M]
     (G : CatFunctor C (oneObjCat M)) : Prop :=
-  Function.Injective (fun a : TotalArrow C => G.map a.2.2)
+  Function.Injective (fun a : TotalArrow C => (G.map (x := a.1) (y := a.2.1) a.2.2 : M))
 
 /-- Isomorphisms in a small category. -/
 def IsIso (C : SmallCategory.{u, v}) {x y : C.Obj} (f : C.Hom x y) : Prop :=
@@ -157,7 +161,7 @@ theorem card_sliceFiber_lower_bounds (C : SmallCategory.{u, v})
   · haveI : Nonempty (C.Hom x x) := ⟨C.id x⟩
     exact Fintype.card_pos
   · rw [card_sliceFiber_eq_sum]
-    exact Finset.single_le_sum (fun _ _ => Nat.zero_le _) (Finset.mem_univ x)
+    exact Finset.single_le_sum (f := fun a => Fintype.card (C.Hom a x)) (fun _ _ => Nat.zero_le _) (Finset.mem_univ x)
 
 /-- Requirement 5c (uniform hom-set upper bound): if every `|Hom(a, x)| ≤ H`, then
     `|F(x)| ≤ |Ob(C)| * H`. -/
@@ -189,7 +193,7 @@ theorem card_sliceFiber_le_totalArrow (C : SmallCategory.{u, v})
     [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b)] (x : C.Obj) :
     Fintype.card (SliceFiber C x) ≤ Fintype.card (TotalArrow C) := by
   rw [← sum_card_sliceFiber_eq_totalArrow C]
-  exact Finset.single_le_sum (fun _ _ => Nat.zero_le _) (Finset.mem_univ x)
+  exact Finset.single_le_sum (f := fun x => Fintype.card (SliceFiber C x)) (fun _ _ => Nat.zero_le _) (Finset.mem_univ x)
 
 /-! ## Section 3: Local-identity obstruction and hom-set faithfulness vs. total-arrow injectivity -/
 
@@ -218,11 +222,7 @@ theorem arrowMul0_assoc {C : SmallCategory.{u, v}} [DecidableEq C.Obj]
     | none => rfl
     | some v =>
       cases c with
-      | none =>
-        rcases u with ⟨y, z, h⟩
-        rcases v with ⟨x, y', g⟩
-        dsimp only [arrowMul0]
-        split <;> rfl
+      | none => rw [arrowMul0_none_right, arrowMul0_none_right, arrowMul0_none_right]
       | some w =>
         rcases u with ⟨z₁, z₂, h⟩
         rcases v with ⟨y₁, y₂, g⟩
@@ -237,9 +237,7 @@ theorem arrowMul0_assoc {C : SmallCategory.{u, v}} [DecidableEq C.Obj]
         · by_cases h2 : x₂ = y₁
           · subst h2
             simp only [↓reduceDIte, h1]
-            rfl
           · simp only [h1, h2, ↓reduceDIte]
-            rfl
 
 /-- Local-identity obstruction (left): when `C` has two distinct objects, the naive
     arrow semigroup with zero admits no left identity element (constructive). -/
@@ -250,7 +248,7 @@ theorem arrowMul0_no_left_id {C : SmallCategory.{u, v}} [DecidableEq C.Obj]
   cases u with
   | none =>
     have hx := hu (some ⟨x, x, C.id x⟩)
-    exact Option.noConfusion hx
+    exact (by first | cases hx | exact absurd hx (by simp))
   | some t =>
     rcases t with ⟨a, b, h⟩
     have hx := hu (some ⟨x, x, C.id x⟩)
@@ -260,12 +258,12 @@ theorem arrowMul0_no_left_id {C : SmallCategory.{u, v}} [DecidableEq C.Obj]
       by_cases h1 : x = a
       · exact h1
       · simp only [h1, ↓reduceDIte] at hx
-        exact Option.noConfusion hx
+        exact (by first | cases hx | exact absurd hx (by simp))
     have hya : y = a := by
       by_cases h2 : y = a
       · exact h2
       · simp only [h2, ↓reduceDIte] at hy
-        exact Option.noConfusion hy
+        exact (by first | cases hy | exact absurd hy (by simp))
     exact hne (hxa.trans hya.symm)
 
 /-- Local-identity obstruction (right): when `C` has two distinct objects, the naive
@@ -278,7 +276,7 @@ theorem arrowMul0_no_right_id {C : SmallCategory.{u, v}} [DecidableEq C.Obj]
   | none =>
     have hx := hu (some ⟨x, x, C.id x⟩)
     rw [arrowMul0_none_right] at hx
-    exact Option.noConfusion hx
+    exact (by first | cases hx | exact absurd hx (by simp))
   | some t =>
     rcases t with ⟨a, b, h⟩
     have hx := hu (some ⟨x, x, C.id x⟩)
@@ -288,12 +286,12 @@ theorem arrowMul0_no_right_id {C : SmallCategory.{u, v}} [DecidableEq C.Obj]
       by_cases h1 : b = x
       · exact h1
       · simp only [h1, ↓reduceDIte] at hx
-        exact Option.noConfusion hx
+        exact (by first | cases hx | exact absurd hx (by simp))
     have hby : b = y := by
       by_cases h2 : b = y
       · exact h2
       · simp only [h2, ↓reduceDIte] at hy
-        exact Option.noConfusion hy
+        exact (by first | cases hy | exact absurd hy (by simp))
     exact hne (hbx.symm.trans hby)
 
 /-- Adjoining a fresh global unit `none` to the naive arrow semigroup with zero yields a
@@ -318,8 +316,9 @@ instance instMonoidArrowMonoidWithZero (C : SmallCategory.{u, v}) [DecidableEq C
     rcases a with ⟨oa⟩
     rcases b with ⟨ob⟩
     rcases c with ⟨oc⟩
-    cases oa <;> cases ob <;> cases oc <;> simp only [arrowMonoidMul]
-    exact congrArg (fun t => ArrowMonoidWithZero.mk (some t)) (arrowMul0_assoc _ _ _)
+    cases oa <;> cases ob <;> cases oc <;> first
+      | rfl
+      | exact congrArg (fun t => ArrowMonoidWithZero.mk (some t)) (arrowMul0_assoc _ _ _)
 
 def arrowEmbed {C : SmallCategory.{u, v}} (a : TotalArrow C) : ArrowMonoidWithZero C :=
   ⟨some (some a)⟩
@@ -340,13 +339,14 @@ theorem arrowEmbed_comp {C : SmallCategory.{u, v}} [DecidableEq C.Obj]
 theorem arrowEmbed_ne_one {C : SmallCategory.{u, v}} [DecidableEq C.Obj] (x : C.Obj) :
     arrowEmbed ⟨x, x, C.id x⟩ ≠ (1 : ArrowMonoidWithZero C) := by
   intro h
-  exact Option.noConfusion (congrArg ArrowMonoidWithZero.val h)
+  exact (by first | cases (congrArg ArrowMonoidWithZero.val h) | exact absurd (congrArg ArrowMonoidWithZero.val h) (by simp))
 
 /-- Every functor into a one-object monoid category collapses all local identities to `1`. -/
 theorem functor_to_monoid_collapses_identities {C : SmallCategory.{u, v}}
     {M : Type w} [Monoid M] (G : CatFunctor C (oneObjCat M)) (x y : C.Obj) :
     G.map (C.id x) = G.map (C.id y) := by
   rw [G.map_id x, G.map_id y]
+  rfl
 
 /-- Distinction theorem: whenever `C` has two distinct objects, NO functor into ANY
     one-object monoid category can be injective on the total set of arrows. -/
@@ -355,6 +355,7 @@ theorem not_totalArrowInjective_of_two_objects {C : SmallCategory.{u, v}}
     {x y : C.Obj} (hne : x ≠ y) :
     ¬ TotalArrowInjective G := by
   intro hinj
+  unfold TotalArrowInjective at hinj
   have heq : (⟨x, x, C.id x⟩ : TotalArrow C) = ⟨y, y, C.id y⟩ :=
     hinj (functor_to_monoid_collapses_identities G x y)
   exact hne (Sigma.mk.inj heq).1
@@ -363,9 +364,10 @@ theorem not_totalArrowInjective_of_two_objects {C : SmallCategory.{u, v}}
 theorem totalArrowInjective_iff_faithful_of_subsingleton {C : SmallCategory.{u, v}}
     [Subsingleton C.Obj] {M : Type w} [Monoid M] (G : CatFunctor C (oneObjCat M)) :
     TotalArrowInjective G ↔ Faithful G := by
+  unfold TotalArrowInjective
   constructor
   · intro hinj x y f g hfg
-    have heq := hinj (a₁ := ⟨x, y, f⟩) (a₂ := ⟨x, y, g⟩) hfg
+    have heq := @hinj ⟨x, y, f⟩ ⟨x, y, g⟩ hfg
     have h2 : (⟨y, f⟩ : Σ y', C.Hom x y') = ⟨y, g⟩ := eq_of_heq (Sigma.mk.inj heq).2
     exact eq_of_heq (Sigma.mk.inj h2).2
   · intro hfaith ⟨x₁, y₁, f₁⟩ ⟨x₂, y₂, f₂⟩ hmap
@@ -407,7 +409,7 @@ theorem finite_monoid_dedekind_finite {M : Type w} [Monoid M] [Fintype M]
         = 1 * a ^ (m + 1) := (one_mul _).symm
       _ = (b ^ p * a ^ p) * a ^ (m + 1) := by rw [pow_mul_pow_eq_one hba p]
       _ = b ^ p * (a ^ p * a ^ (m + 1)) := mul_assoc _ _ _
-      _ = b ^ p * a ^ (p + (m + 1)) := by rw [pow_add]
+      _ = b ^ p * a ^ (p + (m + 1)) := by rw [pow_add a p (m + 1)]
       _ = b ^ p * a ^ q := by rw [← hm]
       _ = b ^ p * a ^ p := by rw [← hapq]
       _ = 1 := pow_mul_pow_eq_one hba p
@@ -428,15 +430,12 @@ theorem dedekindFinite_of_faithful_to_dedekindFinite_monoid {C : SmallCategory.{
     (G : CatFunctor C (oneObjCat M)) (hG : Faithful G) :
     DedekindFinite C := by
   intro x y f g hgf
-  have hba : G.map g * G.map f = 1 := by
-    calc G.map g * G.map f = G.map (C.comp g f) := (G.map_comp g f).symm
-      _ = G.map (C.id x) := by rw [hgf]
-      _ = 1 := G.map_id x
-  have hab : G.map f * G.map g = 1 := hM (G.map f) (G.map g) hba
-  apply hG
-  calc G.map (C.comp f g) = G.map f * G.map g := G.map_comp f g
-    _ = 1 := hab
-    _ = G.map (C.id y) := (G.map_id y).symm
+  let mf : M := G.map f
+  let mg : M := G.map g
+  have hba : mg * mf = 1 :=
+    (G.map_comp g f).symm.trans ((congrArg (fun t => (G.map t : M)) hgf).trans (G.map_id x))
+  have hab : mf * mg = 1 := hM mf mg hba
+  exact hG ((G.map_comp f g).trans (Eq.trans hab (G.map_id y).symm))
 
 /-- Corollary: any category admitting a faithful functor into a finite monoid
     must be Dedekind-finite (constructive). -/
@@ -447,7 +446,7 @@ theorem dedekindFinite_of_faithful_to_finite_monoid {C : SmallCategory.{u, v}}
   dedekindFinite_of_faithful_to_dedekindFinite_monoid
     (fun _ _ h => finite_monoid_dedekind_finite h) G hG
 
-/-- Minimal finite counterexample (2 objects, 5 arrows): the split-idempotent category.
+/- Minimal finite counterexample (2 objects, 5 arrows): the split-idempotent category.
     Objects: `false` (retract), `true` (ambient).
     Arrows: `id_false`, `sec : false → true`, `ret : true → false`, `id_true`, `idem = sec ∘ ret`. -/
 namespace SplitIdemCat
@@ -486,16 +485,14 @@ instance instFintypeSplitHom (x y : cat.Obj) : Fintype (cat.Hom x y) := by
   cases x <;> cases y <;> dsimp [cat, SplitHom] <;> infer_instance
 
 theorem card_totalArrows : Fintype.card (TotalArrow cat) = 5 := by
-  change Fintype.card (Σ (x : Bool) (y : Bool), SplitHom x y) = 5
-  rw [Fintype.card_sigma]
-  simp only [Fintype.card_sigma, Fintype.sum_bool, SplitHom, Fintype.card_unit, Fintype.card_bool]
-  decide
+  rfl
 
 theorem not_dedekindFinite : ¬ DedekindFinite cat := by
   intro hDF
-  have h : cat.comp (() : cat.Hom false true) (() : cat.Hom true false) = cat.id true :=
-    hDF (() : cat.Hom false true) (() : cat.Hom true false) rfl
-  exact Bool.noConfusion h
+  let s : cat.Hom false true := ()
+  let r : cat.Hom true false := ()
+  have h : cat.comp s r = cat.id true := hDF s r rfl
+  exact Bool.false_ne_true h
 
 /-- Impossibility theorem: `SplitIdemCat.cat` is a finite category admitting NO faithful
     functor into ANY finite one-object monoid category. -/
@@ -531,9 +528,9 @@ theorem toEndNat_faithful : Faithful toEndNat := by
   · rfl
   · rfl
   · have h0 := congrFun (congrArg EndMonoid.toFun h) 0
-    exact Nat.noConfusion h0
+    exact (by first | cases h0 | exact absurd h0 (by simp))
   · have h0 := congrFun (congrArg EndMonoid.toFun h) 0
-    exact Nat.noConfusion h0
+    exact (by first | cases h0 | exact absurd h0 (by simp))
   · rfl
 
 end SplitIdemCat
@@ -607,7 +604,7 @@ theorem card_sliceFiber_lt_paddedTargetCard
     Fintype.card (SliceFiber C x) < paddedTargetCard C := by
   have hle : Fintype.card (SliceFiber C x) ≤
       Finset.univ.sup (fun z : C.Obj => Fintype.card (SliceFiber C z)) :=
-    Finset.le_sup (Finset.mem_univ x)
+    Finset.le_sup (f := fun z : C.Obj => Fintype.card (SliceFiber C z)) (Finset.mem_univ x)
   unfold paddedTargetCard
   omega
 
@@ -651,6 +648,17 @@ noncomputable def paddedMap [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b
       else
         Sum.inr ⟨0, paddedExtra_pos C y⟩
 
+theorem paddedMap_inr_of_isIso [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b)]
+    {x y : C.Obj} {f : C.Hom x y} (hf : IsIso C f)
+    (p : Fin (paddedTargetCard C - Fintype.card (SliceFiber C x))) :
+    paddedMap C f (Sum.inr p) = Sum.inr (Fin.cast (congrArg (fun m => paddedTargetCard C - m)
+      (sliceFiber_card_eq_of_isIso C hf)) p) := dif_pos hf
+
+theorem paddedMap_inr_of_not_isIso [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b)]
+    {x y : C.Obj} {f : C.Hom x y} (hf : ¬ IsIso C f)
+    (p : Fin (paddedTargetCard C - Fintype.card (SliceFiber C x))) :
+    paddedMap C f (Sum.inr p) = Sum.inr ⟨0, paddedExtra_pos C y⟩ := dif_neg hf
+
 theorem paddedMap_id [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b)] (x : C.Obj) :
     paddedMap C (C.id x) = id := by
   funext u
@@ -660,10 +668,7 @@ theorem paddedMap_id [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b)] (x :
     rw [sliceMap_id]
     rfl
   | inr p =>
-    dsimp only [paddedMap]
-    rw [dif_pos (isIso_id C x)]
-    congr 1
-    exact Fin.ext rfl
+    exact paddedMap_inr_of_isIso C (isIso_id C x) p
 
 theorem paddedMap_comp [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b)]
     (hDF : DedekindFinite C) {x y z : C.Obj} (g : C.Hom y z) (f : C.Hom x y) :
@@ -679,21 +684,19 @@ theorem paddedMap_comp [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b)]
     by_cases hf : IsIso C f
     · by_cases hg : IsIso C g
       · have hgf : IsIso C (C.comp g f) := isIso_comp C hf hg
-        simp only [paddedMap, dif_pos hf, dif_pos hg, dif_pos hgf]
-        congr 1
-        exact Fin.ext rfl
+        rw [paddedMap_inr_of_isIso C hf, paddedMap_inr_of_isIso C hg, paddedMap_inr_of_isIso C hgf]
+        rfl
       · have hgf : ¬ IsIso C (C.comp g f) :=
           fun h => hg (isIso_right_of_comp_isIso C hDF h)
-        simp only [paddedMap, dif_pos hf, dif_neg hg, dif_neg hgf]
+        rw [paddedMap_inr_of_isIso C hf, paddedMap_inr_of_not_isIso C hg, paddedMap_inr_of_not_isIso C hgf]
     · by_cases hg : IsIso C g
       · have hgf : ¬ IsIso C (C.comp g f) :=
           fun h => hf (isIso_left_of_comp_isIso C hDF h)
-        simp only [paddedMap, dif_neg hf, dif_pos hg, dif_neg hgf]
-        congr 1
-        exact Fin.ext rfl
+        rw [paddedMap_inr_of_not_isIso C hf, paddedMap_inr_of_isIso C hg, paddedMap_inr_of_not_isIso C hgf]
+        rfl
       · have hgf : ¬ IsIso C (C.comp g f) :=
           fun h => hf (isIso_left_of_comp_isIso C hDF h)
-        simp only [paddedMap, dif_neg hf, dif_neg hg, dif_neg hgf]
+        rw [paddedMap_inr_of_not_isIso C hf, paddedMap_inr_of_not_isIso C hg, paddedMap_inr_of_not_isIso C hgf]
 
 theorem paddedMap_faithful [Fintype C.Obj] [∀ a b : C.Obj, Fintype (C.Hom a b)]
     {x y : C.Obj} {f₁ f₂ : C.Hom x y} (h : paddedMap C f₁ = paddedMap C f₂) :
@@ -882,8 +885,8 @@ theorem vertexGroupHom_injective {G : SmallGroupoid.{u, v}} {M : Type w} [Monoid
 /-- Lower bound: every finite monoid admitting a faithful functor from `G` has cardinality
     at least `|Hom_G(x₀, x₀)|` (constructive). -/
 theorem card_vertexGroup_le_of_faithful {G : SmallGroupoid.{u, v}} {M : Type w}
-    [Monoid M] [Fintype M] [Fintype (G.Hom x₀ x₀)]
-    (Φ : CatFunctor G.toSmallCategory (oneObjCat M)) (hΦ : Faithful Φ) (x₀ : G.Obj) :
+    [Monoid M] [Fintype M] (x₀ : G.Obj) [Fintype (G.Hom x₀ x₀)]
+    (Φ : CatFunctor G.toSmallCategory (oneObjCat M)) (hΦ : Faithful Φ) :
     Fintype.card (G.Hom x₀ x₀) ≤ Fintype.card M := by
   rw [← card_vertexGroup G x₀]
   exact Fintype.card_le_of_injective (vertexGroupHom Φ x₀) (vertexGroupHom_injective hΦ x₀)
@@ -895,16 +898,10 @@ def vertexGroupUnitsHom {G : SmallGroupoid.{u, v}} {M : Type w} [Monoid M]
   toFun a :=
     { val := Φ.map a.hom
       inv := Φ.map (G.inv a.hom)
-      val_inv := by
-        calc Φ.map a.hom * Φ.map (G.inv a.hom)
-            = Φ.map (G.comp a.hom (G.inv a.hom)) := (Φ.map_comp _ _).symm
-          _ = Φ.map (G.id x₀) := by rw [G.comp_inv]
-          _ = 1 := Φ.map_id x₀
-      inv_val := by
-        calc Φ.map (G.inv a.hom) * Φ.map a.hom
-            = Φ.map (G.comp (G.inv a.hom) a.hom) := (Φ.map_comp _ _).symm
-          _ = Φ.map (G.id x₀) := by rw [G.inv_comp]
-          _ = 1 := Φ.map_id x₀ }
+      val_inv := (Φ.map_comp _ _).symm.trans
+        ((congrArg (fun t => (Φ.map t : M)) (G.comp_inv a.hom)).trans (Φ.map_id x₀))
+      inv_val := (Φ.map_comp _ _).symm.trans
+        ((congrArg (fun t => (Φ.map t : M)) (G.inv_comp a.hom)).trans (Φ.map_id x₀)) }
   map_one' := Units.ext (Φ.map_id x₀)
   map_mul' a b := Units.ext (Φ.map_comp a.hom b.hom)
 
@@ -916,8 +913,8 @@ theorem vertexGroupUnitsHom_injective {G : SmallGroupoid.{u, v}} {M : Type w} [M
 
 /-- Sharper Lagrange divisibility bound: `|Aut_G(x₀)|` divides `|Mˣ|` and `|Mˣ| ≤ |M|`. -/
 theorem card_vertexGroup_dvd_card_units {G : SmallGroupoid.{u, v}} {M : Type w}
-    [Monoid M] [Fintype M] [DecidableEq M] [Fintype (G.Hom x₀ x₀)]
-    (Φ : CatFunctor G.toSmallCategory (oneObjCat M)) (hΦ : Faithful Φ) (x₀ : G.Obj) :
+    [Monoid M] [Fintype M] [DecidableEq M] (x₀ : G.Obj) [Fintype (G.Hom x₀ x₀)]
+    (Φ : CatFunctor G.toSmallCategory (oneObjCat M)) (hΦ : Faithful Φ) :
     Fintype.card (G.Hom x₀ x₀) ∣ Fintype.card Mˣ ∧ Fintype.card Mˣ ≤ Fintype.card M := by
   let φ := vertexGroupUnitsHom Φ x₀
   have hinj : Function.Injective φ := vertexGroupUnitsHom_injective hΦ x₀
@@ -929,7 +926,7 @@ theorem card_vertexGroup_dvd_card_units {G : SmallGroupoid.{u, v}} {M : Type w}
     exact ⟨a, rfl⟩
   refine ⟨?_, Fintype.card_le_of_injective Units.val Units.val_injective⟩
   rw [← card_vertexGroup G x₀, heq]
-  exact Subgroup.card_subgroup_dvd_card φ.range
+  simpa [Nat.card_eq_fintype_card] using Subgroup.card_subgroup_dvd_card φ.range
 
 /-- Exact minimum cardinality of a faithful compositional trace monoid for a connected
     finite groupoid with basepoint `x₀`: attained at `|Hom_G(x₀, x₀)|` by `VertexGroup G x₀`. -/
@@ -945,7 +942,7 @@ theorem connected_groupoid_min_trace_monoid_card (G : SmallGroupoid.{u, v})
   · obtain ⟨Φ, hΦ⟩ := exists_faithful_to_vertexGroup G hconn x₀
     exact ⟨VertexGroup G x₀, inferInstance, inferInstance, Φ, hΦ, card_vertexGroup G x₀⟩
   · intro M _ _ Φ hΦ
-    exact card_vertexGroup_le_of_faithful Φ hΦ x₀
+    exact card_vertexGroup_le_of_faithful x₀ Φ hΦ
 
 /-- Uniqueness up to monoid isomorphism: every minimum-cardinality faithful trace monoid
     for a connected finite groupoid is isomorphic (as a monoid, hence a group) to `VertexGroup G x₀`. -/
@@ -971,14 +968,14 @@ theorem empty_groupoid_min_trace_monoid_card (G : SmallGroupoid.{u, v}) [IsEmpty
              map := fun {x} => isEmptyElim x
              map_id := fun x => isEmptyElim x
              map_comp := fun {x} => isEmptyElim x },
-           fun {x} => isEmptyElim x, Fintype.card_punit⟩, ?_⟩
+           fun {x _ _ _} _ => (IsEmpty.false x).elim, Fintype.card_punit⟩, ?_⟩
   intro M _ _
   haveI : Nonempty M := ⟨1⟩
   exact Fintype.card_pos
 
 /-! ## Section 7: Countermodels separating connected vs. disconnected groupoids and hom-set vs. total-arrow injectivity -/
 
-/-- Indiscrete 2-object groupoid `I₂` (2 objects, 4 total arrows, trivial vertex group):
+/- Indiscrete 2-object groupoid `I₂` (2 objects, 4 total arrows, trivial vertex group):
     admits a faithful functor into the 1-element monoid `PUnit`, yet admits NO
     total-arrow-injective functor into ANY monoid. -/
 namespace IndiscreteGroupoid2
@@ -1012,7 +1009,7 @@ theorem no_totalArrowInjective (M : Type w) [Monoid M]
 
 end IndiscreteGroupoid2
 
-/-- Disconnected finite groupoid `B(C₂) ⊔ B(C₃)`:
+/- Disconnected finite groupoid `B(C₂) ⊔ B(C₃)`:
     maximum vertex-group cardinality is `3`, yet Lagrange's theorem on `Mˣ` forces
     `6 ≤ |M|` for every faithful finite trace monoid `M` (attained by `C₂ × C₃`). -/
 namespace DisconnectedGroupoidZ2Z3
@@ -1076,8 +1073,8 @@ def grp : SmallGroupoid.{0, 0} where
   id := fun x => match x with | false => (1 : Cyc2) | true => (1 : Cyc3)
   comp := fun {x y z} g f =>
     match x, y, z, g, f with
-    | false, false, false, g, f => g * f
-    | true,  true,  true,  g, f => g * f
+    | false, false, false, g, f => (show Cyc2 from g) * (show Cyc2 from f)
+    | true,  true,  true,  g, f => (show Cyc3 from g) * (show Cyc3 from f)
     | false, false, true,  g, _ => PEmpty.elim g
     | false, true,  _,     _, f => PEmpty.elim f
     | true,  false, _,     _, f => PEmpty.elim f
@@ -1085,51 +1082,51 @@ def grp : SmallGroupoid.{0, 0} where
   id_comp := by
     intro x y f
     cases x <;> cases y
-    · exact one_mul f
+    · exact one_mul (show Cyc2 from f)
     · exact PEmpty.elim f
     · exact PEmpty.elim f
-    · exact one_mul f
+    · exact one_mul (show Cyc3 from f)
   comp_id := by
     intro x y f
     cases x <;> cases y
-    · exact mul_one f
+    · exact mul_one (show Cyc2 from f)
     · exact PEmpty.elim f
     · exact PEmpty.elim f
-    · exact mul_one f
+    · exact mul_one (show Cyc3 from f)
   comp_assoc := by
     intro w x y z h g f
-    cases w <;> cases x <;> cases y <;> cases z
-    · exact mul_assoc h g f
-    · exact PEmpty.elim h
-    · exact PEmpty.elim g
-    · exact PEmpty.elim f
-    · exact PEmpty.elim f
-    · exact PEmpty.elim g
-    · exact PEmpty.elim h
-    · exact mul_assoc h g f
+    cases w <;> cases x <;> cases y <;> cases z <;> first
+      | exact mul_assoc (show Cyc2 from h) (show Cyc2 from g) (show Cyc2 from f)
+      | exact mul_assoc (show Cyc3 from h) (show Cyc3 from g) (show Cyc3 from f)
+      | exact PEmpty.elim (show PEmpty from f)
+      | exact PEmpty.elim (show PEmpty from g)
+      | exact PEmpty.elim (show PEmpty from h)
   inv := fun {x y} f =>
     match x, y, f with
-    | false, false, f => f⁻¹
-    | true,  true,  f => f⁻¹
+    | false, false, f => Inv.inv (α := Cyc2) f
+    | true,  true,  f => Inv.inv (α := Cyc3) f
     | false, true,  f => PEmpty.elim f
     | true,  false, f => PEmpty.elim f
   inv_comp := by
     intro x y f
     cases x <;> cases y
-    · exact inv_mul_cancel f
+    · exact inv_mul_cancel (show Cyc2 from f)
     · exact PEmpty.elim f
     · exact PEmpty.elim f
-    · exact inv_mul_cancel f
+    · exact inv_mul_cancel (show Cyc3 from f)
   comp_inv := by
     intro x y f
     cases x <;> cases y
-    · exact mul_inv_cancel f
+    · exact mul_inv_cancel (show Cyc2 from f)
     · exact PEmpty.elim f
     · exact PEmpty.elim f
-    · exact mul_inv_cancel f
+    · exact mul_inv_cancel (show Cyc3 from f)
 
 instance instFintypeDiscHom (x y : grp.Obj) : Fintype (grp.Hom x y) := by
   cases x <;> cases y <;> dsimp [grp, DiscHom] <;> infer_instance
+
+instance : Fintype (grp.Hom false false) := inferInstanceAs (Fintype Cyc2)
+instance : Fintype (grp.Hom true true) := inferInstanceAs (Fintype Cyc3)
 
 theorem card_hom_false : Fintype.card (grp.Hom false false) = 2 := by
   change Fintype.card Cyc2 = 2
@@ -1144,8 +1141,8 @@ theorem card_hom_true : Fintype.card (grp.Hom true true) = 3 := by
 theorem six_le_card_of_faithful {M : Type w} [Monoid M] [Fintype M] [DecidableEq M]
     (Φ : CatFunctor grp.toSmallCategory (oneObjCat M)) (hΦ : Faithful Φ) :
     6 ≤ Fintype.card M := by
-  have h2 := card_vertexGroup_dvd_card_units Φ hΦ false
-  have h3 := card_vertexGroup_dvd_card_units Φ hΦ true
+  have h2 := card_vertexGroup_dvd_card_units (x₀ := false) Φ hΦ
+  have h3 := card_vertexGroup_dvd_card_units (x₀ := true) Φ hΦ
   rw [card_hom_false] at h2
   rw [card_hom_true] at h3
   rcases h2.1 with ⟨k, hk⟩
@@ -1168,15 +1165,15 @@ def toProd : CatFunctor grp.toSmallCategory (oneObjCat (Cyc2 × Cyc3)) where
   map_id := by intro x; cases x <;> rfl
   map_comp := by
     intro x y z g f
-    cases x <;> cases y <;> cases z
-    · exact Prod.ext rfl (mul_one (1 : Cyc3)).symm
-    · exact PEmpty.elim g
-    · exact PEmpty.elim f
-    · exact PEmpty.elim f
-    · exact PEmpty.elim f
-    · exact PEmpty.elim f
-    · exact PEmpty.elim g
-    · exact Prod.ext (mul_one (1 : Cyc2)).symm rfl
+    cases x <;> cases y <;> cases z <;> first
+      | exact PEmpty.elim (show PEmpty from f)
+      | exact PEmpty.elim (show PEmpty from g)
+      | (show ((show Cyc2 from g) * (show Cyc2 from f), (1 : Cyc3)) =
+            ((show Cyc2 from g), (1 : Cyc3)) * ((show Cyc2 from f), (1 : Cyc3))
+         exact Prod.ext rfl (mul_one (1 : Cyc3)).symm)
+      | (show ((1 : Cyc2), (show Cyc3 from g) * (show Cyc3 from f)) =
+            ((1 : Cyc2), (show Cyc3 from g)) * ((1 : Cyc2), (show Cyc3 from f))
+         exact Prod.ext (mul_one (1 : Cyc2)).symm rfl)
 
 theorem toProd_faithful : Faithful toProd := by
   intro x y f g h

@@ -95,6 +95,9 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 RUFF_RULES = "E9,F63,F7,F82"
+# Packages restored byte for byte from git history (see RESTORED_FROM.md in each).
+# They are read as sources, so their Python is neither linted nor selected as tests.
+HISTORICAL_ROOTS = ("omega_engine_research_papers/", "_kits/")
 REWRITE_SUFFIXES = (".py", ".rs")
 TEST_TIMEOUT_SECONDS = 300
 DEFAULT_MAX_TEST_FILES = 40
@@ -414,11 +417,20 @@ def _is_receipt_evidence(path: str) -> bool:
     )
 
 
+def is_historical(path: str) -> bool:
+    return path.startswith(HISTORICAL_ROOTS)
+
+
+def lintable_python(files: Sequence[str]) -> list[str]:
+    """Changed Python files that the syntax and ruff checks read."""
+    return [p for p in files if p.endswith(".py") and not is_historical(p)]
+
+
 def select_tests(
     root: Path, files: Sequence[str]
 ) -> tuple[list[str], set[str]]:
     """Return the selected test files and the subset the branch changed."""
-    files = [p for p in files if not _is_receipt_evidence(p)]
+    files = [p for p in files if not _is_receipt_evidence(p) and not is_historical(p)]
     changed_tests = {p for p in files if is_test_file(p) and (root / p).is_file()}
     # A module's tests are looked for in its own top-level package only, so a
     # common stem such as ``state`` does not pull in every package's tests.
@@ -429,7 +441,7 @@ def select_tests(
     }
     tracked = [
         p for p in _git(root, "ls-files", "*.py").splitlines()
-        if not _is_receipt_evidence(p)
+        if not _is_receipt_evidence(p) and not is_historical(p)
     ]
     matched = {p for p in tracked if (Path(p).parts[0], Path(p).name) in wanted}
     if provider_contract_change(files):
@@ -764,8 +776,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     configure_native_environment(root)
     started = time.monotonic()
     files = changed_files(root, args.base)
-    python_files = [p for p in files if p.endswith(".py")]
+    python_files = lintable_python(files)
     print(f"pr_fast_gate: {len(files)} changed files ({len(python_files)} Python) vs {args.base}")
+    historical = sum(p.endswith(".py") and is_historical(p) for p in files)
+    if historical:
+        print(f"pr_fast_gate: {historical} restored historical Python files left out of lint and test selection "
+              f"({', '.join(HISTORICAL_ROOTS)})")
     touched = affected_paths(root, args.base)
     release = args.release_candidate
     if args.web_only:

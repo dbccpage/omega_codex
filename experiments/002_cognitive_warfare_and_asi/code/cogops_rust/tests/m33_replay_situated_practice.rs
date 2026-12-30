@@ -7,12 +7,12 @@ use std::fs;
 use std::path::{Path, PathBuf};
 
 const DOC: &str =
-    include_str!("../../../../dag/derivations/cw_migration/der_10584_replay_situated_practice.md");
+    include_str!("../../../../../dag/derivations/cw_migration/der_10584_replay_situated_practice.md");
 const BASE: &str = "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay";
 const FILES: [&str; 3] = ["manuscript.md", "positive.json", "negative.json"];
 
 fn root() -> PathBuf {
-    Path::new(env!("CARGO_MANIFEST_DIR")).join("../../..")
+    Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..")
 }
 
 fn attempt_ids() -> Vec<String> {
@@ -67,7 +67,6 @@ fn record_ok(v: &Value, role: &str, needs_failure: bool) -> bool {
 // Keep positive evidence for which reader this is. Absence of a path literal
 // is a source regression check, not whole-program file-access analysis.
 fn edition_source_ok(s: &str) -> bool {
-    s.contains("\"atlas/papers/004_cognitive_warfare_and_limits_of_knowing\"")
     s.contains("\"atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS\"")
         && s.contains("dag/derivations/cw_migration/source/atlas/archive")
         && !s.replace('\\', "/").contains("attempts/replay")

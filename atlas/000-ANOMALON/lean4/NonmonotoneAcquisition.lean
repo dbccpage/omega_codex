@@ -103,7 +103,7 @@ theorem self_extends_pos {U : Type u} (c : SignedPartial U) : Extends c.pos c :=
   ⟨Finset.Subset.refl _, c.disjoint⟩
 
 theorem extends_empty {U : Type u} (B : Finset U) : Extends B (SignedPartial.empty U) :=
-  ⟨Finset.empty_subset _, Finset.disjoint_left.mpr fun _ _ h => by simp at h⟩
+  ⟨Finset.empty_subset _, Finset.disjoint_left.mpr fun _ _ h => absurd h (Finset.notMem_empty _)⟩
 
 theorem size_lt_of_strict_subPartial {U : Type u} {c₁ c₂ : SignedPartial U}
     (hsub : SubPartial c₁ c₂) (hne : c₁ ≠ c₂) :
@@ -138,7 +138,7 @@ theorem extends_ofComplete_iff {U : Type u} [Fintype U] [DecidableEq U]
     · exfalso
       exact Finset.disjoint_left.mp hdisj hxB' (Finset.mem_sdiff.mpr ⟨Finset.mem_univ x, hxB⟩)
   · rintro rfl
-    exact ⟨Finset.Subset.refl _, (ofComplete B).disjoint⟩
+    exact ⟨Finset.Subset.refl _, (ofComplete _).disjoint⟩
 
 theorem ofComplete_size {U : Type u} [Fintype U] [DecidableEq U] (B : Finset U) :
     (ofComplete B).size = Fintype.card U := by
@@ -146,9 +146,9 @@ theorem ofComplete_size {U : Type u} [Fintype U] [DecidableEq U] (B : Finset U) 
     ext x
     by_cases hx : x ∈ B <;> simp [hx]
   have h := Finset.card_union_of_disjoint (ofComplete B).disjoint
-  change B.card + (Finset.univ \ B).card = (B ∪ (Finset.univ \ B)).card at h
+  change (B ∪ (Finset.univ \ B)).card = B.card + (Finset.univ \ B).card at h
   rw [hunion, Finset.card_univ] at h
-  exact h
+  exact h.symm
 
 /-- A signed obstruction certificate is a partial configuration having no feasible completion. -/
 def IsObstruction {U : Type u} (F : Finset U → Prop) (c : SignedPartial U) : Prop :=
@@ -197,7 +197,8 @@ private theorem exists_minimal_obstruction_below_aux {U : Type u} {F : Finset U 
       have hn0 : c.neg.card = 0 := by unfold SignedPartial.size at h0; omega
       have hp : c.pos = ∅ := Finset.card_eq_zero.mp hp0
       have hn : c.neg = ∅ := Finset.card_eq_zero.mp hn0
-      rw [hp] at hsub; rw [hn] at hsub
+      unfold SubPartial at hsub
+      rw [hp, hn] at hsub
       exact SignedPartial.ext
         ((Finset.subset_empty.mp hsub.1).trans hp.symm)
         ((Finset.subset_empty.mp hsub.2).trans hn.symm)
@@ -363,7 +364,7 @@ theorem satisfiesBlockingClause_iff_not_extends {U : Type u} [DecidableEq U]
 theorem feasible_iff_all_minimal_clauses {U : Type u} [Fintype U] [DecidableEq U]
     (F : Finset U → Prop) (B : Finset U) :
     F B ↔ ∀ m : SignedPartial U, IsMinimalObstruction F m → SatisfiesBlockingClause B m := by
-  rw [feasible_iff_no_minimal_obstruction]
+  rw [feasible_iff_no_minimal_obstruction F B]
   exact forall_congr' fun m => imp_congr_right fun _ => (satisfiesBlockingClause_iff_not_extends B m).symm
 
 /-! ## Section 4: Pure-sign clauses and exact monotone hitting-set specialization (Requirements 5 and 6) -/
@@ -434,7 +435,7 @@ theorem positive_literals_suffice_iff_upwardClosed {U : Type u} [Fintype U] [Dec
       ∃ ℋ : Set (Finset U), ∀ B : Finset U, F B ↔ ∀ H ∈ ℋ, (B ∩ H).Nonempty := by
     intro hpos0
     refine ⟨{H : Finset U | IsMinimalObstruction F (pureNegPartial H)}, fun B => ?_⟩
-    rw [feasible_iff_all_minimal_clauses]
+    rw [feasible_iff_all_minimal_clauses F B]
     constructor
     · intro hall H hH
       exact (blockingClause_pureNeg_iff_hits B H).mp (hall (pureNegPartial H) hH)
@@ -474,7 +475,7 @@ theorem negative_literals_suffice_iff_downwardClosed {U : Type u} [Fintype U] [D
       ∃ ℱ : Set (Finset U), ∀ B : Finset U, F B ↔ ∀ K ∈ ℱ, ¬ K ⊆ B := by
     intro hneg0
     refine ⟨{K : Finset U | IsMinimalObstruction F (purePosPartial K)}, fun B => ?_⟩
-    rw [feasible_iff_all_minimal_clauses]
+    rw [feasible_iff_all_minimal_clauses F B]
     constructor
     · intro hall K hK
       exact (blockingClause_purePos_iff_not_subset B K).mp (hall (purePosPartial K) hK)
@@ -518,7 +519,7 @@ theorem monotone_hitting_set_specialization {U : Type u} [Fintype U] [DecidableE
     · rintro ⟨ho, hm⟩
       refine ⟨(hobs H).mp ho, fun H' hss => Classical.byContradiction fun hnot => ?_⟩
       have heq := hm (pureNegPartial H') ⟨Finset.empty_subset _, hss.1⟩ ((hobs H').mpr hnot)
-      exact hss.2 (congrArg SignedPartial.neg heq ▸ Finset.Subset.refl _)
+      exact hss.2 (show H' = H from congrArg SignedPartial.neg heq).ge
     · rintro ⟨hnot, hstrict⟩
       refine ⟨(hobs H).mpr hnot, fun c' hsub hc' => ?_⟩
       have hp' : c'.pos = ∅ := Finset.subset_empty.mp hsub.1
@@ -532,7 +533,7 @@ theorem monotone_hitting_set_specialization {U : Type u} [Fintype U] [DecidableE
       ∀ H : Finset U, IsMinimalObstruction F (pureNegPartial H) → (B ∩ H).Nonempty := by
     have hpos0 := (positive_literals_suffice_iff_upwardClosed F).1.mp hup
     intro B
-    rw [feasible_iff_all_minimal_clauses]
+    rw [feasible_iff_all_minimal_clauses F B]
     constructor
     · intro hall H hH
       exact (blockingClause_pureNeg_iff_hits B H).mp (hall (pureNegPartial H) hH)
@@ -581,7 +582,7 @@ theorem mem_allSubsets_of_complete {uList : List U} (hu : ∀ x : U, x ∈ uList
       intro S hS
       have hSe : S = ∅ := by
         ext x
-        exact ⟨fun hx => by cases hS x hx, fun hx => by simp at hx⟩
+        exact ⟨fun hx => (List.not_mem_nil (hS x hx)).elim, fun hx => absurd hx (Finset.notMem_empty x)⟩
       rw [hSe]
       exact List.mem_singleton.mpr rfl
     | cons a as ih =>
@@ -610,7 +611,7 @@ def minCostOfList (cost : U → ℕ) : List (Finset U) → Option (Finset U)
 
 theorem minCostOfList_some_mem (cost : U → ℕ) :
     ∀ (L : List (Finset U)) (B : Finset U), minCostOfList cost L = some B → B ∈ L
-  | [], _, h => Option.noConfusion h
+  | [], _, h => (by first | cases h | exact absurd h (by simp))
   | A :: rest, B, h => by
       dsimp only [minCostOfList] at h
       cases hrec : minCostOfList cost rest with
@@ -626,7 +627,7 @@ theorem minCostOfList_some_mem (cost : U → ℕ) :
 theorem minCostOfList_some_le (cost : U → ℕ) :
     ∀ (L : List (Finset U)) (B : Finset U),
       minCostOfList cost L = some B → ∀ B' ∈ L, configCost cost B ≤ configCost cost B'
-  | [], _, h => Option.noConfusion h
+  | [], _, h => (by first | cases h | exact absurd h (by simp))
   | A :: rest, B, h => by
       dsimp only [minCostOfList] at h
       cases hrec : minCostOfList cost rest with
@@ -641,8 +642,8 @@ theorem minCostOfList_some_le (cost : U → ℕ) :
             | cons C cs =>
               dsimp only [minCostOfList] at hrec
               cases h2 : minCostOfList cost cs <;> rw [h2] at hrec
-              · exact Option.noConfusion hrec
-              · split_ifs at hrec <;> exact Option.noConfusion hrec
+              · exact (by first | cases hrec | exact absurd hrec (by simp))
+              · (try dsimp only at hrec); split_ifs at hrec <;> exact (by first | cases hrec | exact absurd hrec (by simp))
           rw [hnil] at htail; cases htail
       | some best =>
         rw [hrec] at h
@@ -669,11 +670,11 @@ theorem minCostOfList_eq_none_iff (cost : U → ℕ) :
       · intro h
         dsimp only [minCostOfList] at h
         cases hrec : minCostOfList cost rest with
-        | none => rw [hrec] at h; exact Option.noConfusion h
+        | none => rw [hrec] at h; exact (by first | cases h | exact absurd h (by simp))
         | some best =>
           rw [hrec] at h
-          split_ifs at h <;> exact Option.noConfusion h
-      · intro h; exact List.noConfusion h
+          (try dsimp only at h); split_ifs at h <;> exact (by first | cases h | exact absurd h (by simp))
+      · intro h; exact (by first | cases h | exact absurd h (by simp))
 
 /-- Computable minimum-cost candidate avoiding all signed obstructions in `K`.
     Note: finite enumeration establishes exactness, not polynomial-time synthesis. -/
@@ -871,11 +872,11 @@ theorem signedCegisLoop_sound_optimal {uList : List U} (hu : ∀ x : U, x ∈ uL
       (∀ c ∈ K, IsObstruction F c) →
       signedCegisLoop uList F oracle cost fuel K = some B →
       IsMinCostFeasible F cost B
-  | 0, _, _, _, h => Option.noConfusion h
+  | 0, _, _, _, h => (by first | cases h | exact absurd h (by simp))
   | fuel + 1, K, B, hKobs, h => by
       dsimp only [signedCegisLoop] at h
       cases hmin : minCostAvoiding uList cost K with
-      | none => rw [hmin] at h; exact Option.noConfusion h
+      | none => rw [hmin] at h; exact (by first | cases h | exact absurd h (by simp))
       | some B₀ =>
         rw [hmin] at h
         have hspec := minCostAvoiding_some_spec hu cost K hmin
@@ -1038,7 +1039,7 @@ theorem card_completions_of_partial {U : Type u} [Fintype U] [DecidableEq U]
             f ⟨x, hx⟩ = true := by
           simp only [Finset.mem_union, Finset.mem_filter, hxp, false_or, hx, true_and, ↓reduceDIte]
         cases hfx : f ⟨x, hx⟩
-        · exact decide_eq_false (fun h => Bool.noConfusion (hfx.symm.trans (hiff.mp h)))
+        · exact decide_eq_false (fun h => (by first | cases (hfx.symm.trans (hiff.mp h)) | exact absurd (hfx.symm.trans (hiff.mp h)) (by simp)))
         · exact decide_eq_true (hiff.mpr hfx) }
   rw [Fintype.card_congr e, Fintype.card_fun, Fintype.card_bool, Fintype.card_coe, hfree_card]
 
@@ -1047,7 +1048,7 @@ theorem card_completions_ofComplete {U : Type u} [Fintype U] [DecidableEq U] (B 
     Fintype.card {B' : Finset U // Extends B' (ofComplete B)} = 1 := by
   rw [card_completions_of_partial, ofComplete_size, Nat.sub_self, pow_zero]
 
-/-- Exponential separation between partial obstruction certificates and full-configuration
+/- Exponential separation between partial obstruction certificates and full-configuration
     exclusion: on `Fin (n + 1)` with `F B := 0 ∉ B`, a single partial certificate `({0}, ∅)`
     excludes all `2^n` infeasible configurations, whereas any list of fewer than `2^n`
     full-configuration exclusions leaves at least one infeasible configuration unexcluded. -/
@@ -1065,7 +1066,7 @@ theorem singleCert_blocks_all_infeasible (n : ℕ) (B : Finset (Fin (n + 1))) :
   constructor
   · intro h
     have h0 : (0 : Fin (n + 1)) ∈ B := Classical.byContradiction h
-    exact ⟨Finset.singleton_subset_iff.mpr h0, Finset.disjoint_left.mpr fun _ _ h => by simp at h⟩
+    exact ⟨Finset.singleton_subset_iff.mpr h0, Finset.disjoint_left.mpr fun _ _ h => absurd h (Finset.notMem_empty _)⟩
   · rintro ⟨hsub, _⟩ hnot
     exact hnot (Finset.singleton_subset_iff.mp hsub)
 
@@ -1106,13 +1107,15 @@ end SeparationPartialVsFull
 
 /-! ## Section 7: Nonmonotone countermodels defeating positive hitting constraints -/
 
-/-- Countermodel 1 (exact-one / XOR on `Bool`):
+/- Countermodel 1 (exact-one / XOR on `Bool`):
     `F_xor B := B.card = 1` is neither upward-closed nor downward-closed, CANNOT be
     represented by positive hitting constraints (nor negative-only constraints),
     and is exactly characterized by the two minimal obstructions `(∅, univ)` and `(univ, ∅)`. -/
 namespace CountermodelXorNonmonotone
 
 def F_xor (B : Finset Bool) : Prop := B.card = 1
+
+instance (B : Finset Bool) : Decidable (F_xor B) := inferInstanceAs (Decidable (B.card = 1))
 
 theorem not_upwardClosed : ¬ UpwardClosed F_xor := by
   intro hup
@@ -1153,13 +1156,15 @@ theorem exact_two_signed_clauses (B : Finset Bool) :
 
 end CountermodelXorNonmonotone
 
-/-- Countermodel 2 (implication `false ∈ B → true ∈ B` on `Bool`):
+/- Countermodel 2 (implication `false ∈ B → true ∈ B` on `Bool`):
     neither positive-only nor negative-only clauses suffice, and its UNIQUE minimal
     signed obstruction certificate `({false}, {true})` genuinely mixes both signs
     (`pos ≠ ∅` and `neg ≠ ∅`), corresponding to the Horn clause `¬false ∨ true`. -/
 namespace CountermodelMixedSignMinimal
 
 def F_imp (B : Finset Bool) : Prop := false ∈ B → true ∈ B
+
+instance (B : Finset Bool) : Decidable (F_imp B) := inferInstanceAs (Decidable (false ∈ B → true ∈ B))
 
 def m_horn : SignedPartial Bool where
   pos := {false}
@@ -1186,7 +1191,7 @@ theorem m_horn_minimal_mixed :
   · intro x hx hobs
     have hxf : x = false := Finset.mem_singleton.mp hx
     subst hxf
-    refine hobs ∅ ⟨?_, Finset.disjoint_left.mpr fun _ h => by simp at h⟩ (by decide)
+    refine hobs ∅ ⟨?_, Finset.disjoint_left.mpr fun _ h => absurd h (Finset.notMem_empty _)⟩ (by decide)
     simp [erasePos, m_horn]
   · intro x hx hobs
     have hxt : x = true := Finset.mem_singleton.mp hx

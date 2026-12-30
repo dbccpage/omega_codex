@@ -11,8 +11,8 @@ zero custom axioms, zero `native_decide`, zero `unsafe`.
 Formalizes `CM28` (`GAP-07`): finite Semi-Thue rewriting systems have decidable single-step
 execution (`mem_execOneStep_iff`), escape every fixed search depth (`cm28_bounded_depth_incomplete`),
 faithfully simulate deterministic 1-tape Turing machine halting (`tm_halts_iff_stReach`),
-inherit a diagonalization undecidability barrier under any universal indexing model
-(`cm28_semithue_reach_undecidable_of_universal`), and contrast with a decidable
+(`cm28_semithue_reach_undecidable_of_universal` is kept as a record: its term `hdiag` cannot hold; use
+`AuditRepairs.reach_not_in_class_of_halting`), and contrast with a decidable
 length-reducing fragment (`length_reducing_stReach_decidable`, `execReachLengthReducing`).
 -/
 

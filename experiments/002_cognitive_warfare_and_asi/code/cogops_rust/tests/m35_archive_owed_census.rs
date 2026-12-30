@@ -9,7 +9,7 @@ type Hist = BTreeMap<String, usize>;
 type Check = Result<(), String>;
 
 const RUN: &str =
-    "../../../dag/derivations/cw_migration/source/runs/observer_context_2026-11-15";
+    "../../../../dag/derivations/cw_migration/source/runs/observer_context_2026-11-15";
 const REV: &str = "51ef9154c86276f4bd740e93f21fe0a6f672d5bf";
 
 const PINS: [Pin; 5] = [

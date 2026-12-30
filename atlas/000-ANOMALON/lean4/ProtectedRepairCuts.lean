@@ -472,4 +472,13 @@ theorem everyInitialHasTargetRepair_iff_cuts
 
 theorem protectedRepair_singleton_iff_path
     {E : X → X → Prop} {P : Set X} {s t : X} :
-    ProtectedRepair E P ({t} : Set X) s ↔ ProtectedPath E P
+    ProtectedRepair E P ({t} : Set X) s ↔ ProtectedPath E P s t := by
+  constructor
+  · rintro ⟨u, hu, hp⟩
+    exact (show u = t from hu) ▸ hp
+  · intro hp
+    exact ⟨t, rfl, hp⟩
+
+end DirectedProtectedRepair
+
+#print axioms DirectedProtectedRepair.enabledRepair_iff_hitsAllExistingCuts

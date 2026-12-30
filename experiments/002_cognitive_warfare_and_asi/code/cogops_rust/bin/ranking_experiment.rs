@@ -26,7 +26,7 @@ fn run(args: &[String]) -> Result<(), Box<dyn Error>> {
         _ => return Err(USAGE.into()),
     };
     let root = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../..")
+        .join("../../../..")
         .canonicalize()?;
     let report = if mode == "--output" {
         let report = campaign(&root, &env::current_exe()?, path, args)?;

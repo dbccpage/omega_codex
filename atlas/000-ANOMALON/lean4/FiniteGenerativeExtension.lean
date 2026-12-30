@@ -174,7 +174,7 @@ theorem extension_criterion
   · intro hgenerated I hI htarget hExtra
     have hUnion : ConstructorClosed C (base ∪ extra) allowed I := by
       intro k hk args hargs hout
-      rcases Set.mem_union.mp hk with hbase | hextra
+      rcases (Set.mem_union _ _ _).mp hk with hbase | hextra
       · exact hI.closed k hbase args hargs hout
       · exact hExtra k hextra args hargs hout
     exact htarget
@@ -190,11 +190,11 @@ theorem extension_criterion
       · exact generated_subset_allowed C (base ∪ extra) seeds allowed
       · intro k hk args hargs hout
         exact generated_closed C (base ∪ extra) seeds allowed k
-          (Set.mem_union.mpr (Or.inl hk)) args hargs hout
+          ((Set.mem_union _ _ _).mpr (Or.inl hk)) args hargs hout
     have hExtra : ConstructorClosed C extra allowed I := by
       intro k hk args hargs hout
       exact generated_closed C (base ∪ extra) seeds allowed k
-        (Set.mem_union.mpr (Or.inr hk)) args hargs hout
+        ((Set.mem_union _ _ _).mpr (Or.inr hk)) args hargs hout
     exact (hbreak I hI hnotGenerated) hExtra
 
 def AddedBy
@@ -227,7 +227,7 @@ theorem stage_succ_subset
       Stage C enabled seeds allowed (n + 1) := by
   intro x hx
   change x ∈ Next C enabled allowed (Stage C enabled seeds allowed n)
-  exact Set.mem_union.mpr (Or.inl hx)
+  exact (Set.mem_union _ _ _).mpr (Or.inl hx)
 
 theorem stage_monotone
     {U : Type u} {K : Type v}
@@ -252,7 +252,7 @@ theorem stage_subset_generated
   | succ n ih =>
       intro x hx
       change x ∈ Next C enabled allowed (Stage C enabled seeds allowed n) at hx
-      rcases Set.mem_union.mp hx with hx | hx
+      rcases (Set.mem_union _ _ _).mp hx with hx | hx
       · exact ih hx
       · rcases hx with ⟨k, hk, args, hargs, hout, heq⟩
         subst x
@@ -278,7 +278,7 @@ theorem stage_fixed_eq_generated
           Stage C enabled seeds allowed (n + 1) := by
         change (C k).eval args ∈
           Next C enabled allowed (Stage C enabled seeds allowed n)
-        exact Set.mem_union.mpr
+        exact (Set.mem_union _ _ _).mpr
           (Or.inr ⟨k, hk, args, hargs, hout, rfl⟩)
       rw [← hfixed] at hxnext
       exact hxnext
@@ -436,9 +436,9 @@ theorem generated_mono_extra
     exact generated_contains_seeds C (base ∪ B) seeds allowed hs ha
   · intro k hk args hargs hout
     have hk' : k ∈ base ∪ B := by
-      rcases Set.mem_union.mp hk with hbase | hA
-      · exact Set.mem_union.mpr (Or.inl hbase)
-      · exact Set.mem_union.mpr (Or.inr (hAB hA))
+      rcases (Set.mem_union _ _ _).mp hk with hbase | hA
+      · exact (Set.mem_union _ _ _).mpr (Or.inl hbase)
+      · exact (Set.mem_union _ _ _).mpr (Or.inr (hAB hA))
     exact generated_closed C (base ∪ B) seeds allowed k hk' args hargs hout
 
 theorem finite_optional_acquisition_iff_breaks_all
@@ -521,14 +521,20 @@ inductive DemoState
   | a
   | b
   | target
-  deriving DecidableEq, Fintype, Repr
+  deriving DecidableEq, Repr
+
+instance : Fintype DemoState :=
+  ⟨{.seed, .a, .b, .target}, by intro a; cases a <;> decide⟩
 
 inductive DemoOp
   | makeA
   | makeB
   | finishA
   | finishB
-  deriving DecidableEq, Fintype, Repr
+  deriving DecidableEq, Repr
+
+instance : Fintype DemoOp :=
+  ⟨{.makeA, .makeB, .finishA, .finishB}, by intro a; cases a <;> decide⟩
 
 def demoConstructor : DemoOp → Constructor DemoState
   | .makeA => ⟨0, fun _ => DemoState.a⟩
@@ -566,7 +572,7 @@ def demoInvariantBNoFinish : Set DemoState := {DemoState.seed, DemoState.b}
 
 def demoProtected : Set DemoState := {DemoState.seed, DemoState.a}
 
-theorem demo_a_derivation :
+def demo_a_derivation :
     Derivation demoConstructor demoChoiceA demoSeeds Set.univ DemoState.a := by
   have h :
       Derivation demoConstructor demoChoiceA demoSeeds Set.univ
@@ -577,19 +583,18 @@ theorem demo_a_derivation :
         exact Fin.elim0 i)
   simpa [demoConstructor, demoEmptyArgs] using h
 
-theorem demo_target_derivation_A :
+def demo_target_derivation_A :
     Derivation demoConstructor demoChoiceA demoSeeds Set.univ DemoState.target := by
   have h :
       Derivation demoConstructor demoChoiceA demoSeeds Set.univ
         ((demoConstructor DemoOp.finishA).eval demoAArgs) :=
-    Derivation.build DemoOp.finishA (by simp [demoChoiceA]) demoAArgs
-      (by simp) (by
+    Derivation.build (C := demoConstructor) DemoOp.finishA (Or.inr rfl) demoAArgs
+      (Set.mem_univ _) (by
         intro i
-        fin_cases i
-        simpa [demoAArgs] using demo_a_derivation)
+        exact demo_a_derivation)
   simpa [demoConstructor, demoAArgs] using h
 
-theorem demo_b_derivation :
+def demo_b_derivation :
     Derivation demoConstructor demoChoiceB demoSeeds Set.univ DemoState.b := by
   have h :
       Derivation demoConstructor demoChoiceB demoSeeds Set.univ
@@ -600,16 +605,15 @@ theorem demo_b_derivation :
         exact Fin.elim0 i)
   simpa [demoConstructor, demoEmptyArgs] using h
 
-theorem demo_target_derivation_B :
+def demo_target_derivation_B :
     Derivation demoConstructor demoChoiceB demoSeeds Set.univ DemoState.target := by
   have h :
       Derivation demoConstructor demoChoiceB demoSeeds Set.univ
         ((demoConstructor DemoOp.finishB).eval demoBArgs) :=
-    Derivation.build DemoOp.finishB (by simp [demoChoiceB]) demoBArgs
-      (by simp) (by
+    Derivation.build (C := demoConstructor) DemoOp.finishB (Or.inr rfl) demoBArgs
+      (Set.mem_univ _) (by
         intro i
-        fin_cases i
-        simpa [demoBArgs] using demo_b_derivation)
+        exact demo_b_derivation)
   simpa [demoConstructor, demoBArgs] using h
 
 theorem demo_success_A :

@@ -49,5 +49,9 @@ KERNEL_CHECKED means the named declaration was read and an application in `lean4
 | C37 | PO-023 undecidability transport: embedding, transition and predicate preservation, encoding effectivity, horizon representation | OPEN | Not established |
 | C38 | A theorem that every productivity definition has non-enumerable non-halting | OPEN | Not stated. C34 and C35 are the declared machines only |
 | C39 | `Aleph.QuotientDescent`, `JointReportStopping`, and `StoppingDisclosure` are the fiber, geometry, or stop-bit theorems of this note | REFUTED | The files were read. Their statements are different. `JointReportStopping` had no olean in `.lake/build/lib/lean` and was not imported |
+| C40 | An allowed inverse on attained codes need not extend to an allowed total decoder | FINITE_EXHAUSTIVE | Section 3.1. All eight total maps, `test_inverse_is_allowed_on_attained_codes_and_does_not_extend`. Two decoders exist without the allowed class. No Lean declaration |
+| C41 | A one-step kernel depends on the preparation, and a time-constant kernel does not give a Markov reported process | PROVED | Section 3.2, \(T_2\) with an independent hidden bit. Exact replay at sampled weights: `test_hidden_leak_kernel_is_the_preparation_and_does_not_compose`. No Lean declaration |
+| C42 | A deterministic kernel implies the fiber law | REFUTED | Section 3.2, \(T_2\) with hidden weight \(0\) or \(1\). `test_dirac_kernel_does_not_give_the_fiber_law` |
+| C43 | The fiber law gives a deterministic kernel that is independent of the preparation and composes | PROVED | Section 3.2, item 3. Replayed for \(T_1\) and \(T_3\) |
 
 The classical choice in C04 is the off-image and preimage construction inside `exists_descent_iff_fiber_law`. It is not an axiom of the explicit Boolean witness in C05.

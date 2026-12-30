@@ -48,4 +48,6 @@ def main(argv):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv))
+    from aleph_ir.infrastructure.memory_cap import run_capped
+
+    sys.exit(run_capped(lambda: main(sys.argv)))

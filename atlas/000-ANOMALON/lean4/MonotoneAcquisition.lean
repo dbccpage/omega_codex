@@ -334,7 +334,7 @@ theorem maximal_infeasible_hit_iff_minimal_edge_complement
         have hNsub : N ⊆ Finset.univ \ E := by
           intro x hxN
           by_contra hxE
-          exact hNo ⟨x, hxN, hxE⟩
+          exact hNo ⟨x, hxN, by simpa using hxE⟩
         have hEq : N = Finset.univ \ E :=
           Finset.Subset.antisymm hNsub hProper.1
         exact hProper.2 hEq.symm
@@ -363,10 +363,10 @@ theorem minimal_edges_of_hitting_representation
     have hMaxF : MaximalInfeasible F (Finset.univ \ E) := by
       constructor
       · intro hF
-        exact hMaxH.1 ((hRep (Finset.univ \ E)).2 hF)
+        exact hMaxH.1 ((hRep (Finset.univ \ E)).1 hF)
       · intro N hN
-        exact (hRep N).1 (hMaxH.2 N hN)
-    exact ⟨Finset.univ \ E, hMaxF, rfl⟩
+        exact (hRep N).2 (hMaxH.2 N hN)
+    exact ⟨Finset.univ \ E, hMaxF, (univ_sdiff_sdiff_cancel E).symm⟩
   · intro hObs
     rcases hObs with ⟨M, hM, hEM⟩
     have hMaxH : MaximalInfeasible (fun B => Hits H B) M := by
@@ -465,7 +465,7 @@ theorem blocker_involution
     · have hKHits : Hits (Blocker H) K :=
         (hits_blocker_iff_contains_edge H K).2
           ⟨K, hK, by intro x hx; exact hx⟩
-      exact (hDouble.2 K ⟨hKE, hEq⟩) hKHits
+      exact absurd hKHits (hDouble.2 K ⟨hKE, hEq⟩)
   · intro hE
     have hHit : Hits (Blocker H) E :=
       (hits_blocker_iff_contains_edge H E).2

@@ -97,6 +97,19 @@ pub fn analyze_jsonl<R: BufRead>(
                     elapsed_ms: started.elapsed().as_millis() as u64,
                 }));
             }
+            // The interner holds the whole input's DAG and cannot spill.
+            LineRead::MemoryCap(seen_len) => {
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_memory".to_owned(),
+                    limit: crate::infrastructure::memory_cap::cap_bytes().unwrap_or(0),
+                    counted_as: "attempted".to_owned(),
+                    declarations_processed: declarations,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read: input_bytes_read.saturating_add(seen_len),
+                    elapsed_ms: started.elapsed().as_millis() as u64,
+                }));
+            }
             LineRead::Line(()) => {}
         }
         input_bytes_read = input_bytes_read.saturating_add(line_buf.len());
@@ -392,6 +405,18 @@ pub fn verify_witness<R: BufRead>(
                 return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
                     budget_kind: "max_record_bytes".to_owned(),
                     limit: budget.max_record_bytes.unwrap_or(0) as u64,
+                    counted_as: "attempted".to_owned(),
+                    declarations_processed: declarations,
+                    total_expr_nodes: interner.total_visits(),
+                    unique_dag_nodes: interner.unique_nodes(),
+                    input_bytes_read: input_bytes_read.saturating_add(seen_len),
+                    elapsed_ms: started.elapsed().as_millis() as u64,
+                }));
+            }
+            LineRead::MemoryCap(seen_len) => {
+                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                    budget_kind: "max_memory".to_owned(),
+                    limit: crate::infrastructure::memory_cap::cap_bytes().unwrap_or(0),
                     counted_as: "attempted".to_owned(),
                     declarations_processed: declarations,
                     total_expr_nodes: interner.total_visits(),

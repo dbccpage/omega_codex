@@ -39,6 +39,99 @@ use std::time::{Duration, Instant};
 
 pub const EXPORT_RECEIPT_SCHEMA_V2: &str = "aleph_ir.export_receipt/v2";
 
+/// Longest stderr line kept, and how much ordinary stderr tail is kept.
+/// A chatty or runaway child can no longer grow the parent's heap without
+/// bound; receipt lines are always kept (up to the line bound).
+const STDERR_LINE_MAX: usize = 16 << 20;
+const STDERR_TAIL_MAX: usize = 64 << 10;
+
+/// Read a child's stderr to EOF keeping only receipt lines and a bounded
+/// tail, in their original order.
+pub(crate) fn read_stderr_bounded<R: Read>(mut r: R) -> Vec<u8> {
+    let mut kept: Vec<(usize, Vec<u8>)> = Vec::new();
+    let mut tail: std::collections::VecDeque<(usize, Vec<u8>)> = std::collections::VecDeque::new();
+    let mut tail_bytes = 0usize;
+    let mut line: Vec<u8> = Vec::new();
+    let mut overflow = false;
+    let mut seq = 0usize;
+    let mut chunk = vec![0u8; 64 << 10];
+    let mut finish = |line: &mut Vec<u8>, overflow: &mut bool, seq: &mut usize| {
+        line.push(b'\n');
+        let l = std::mem::take(line);
+        if !*overflow && l.windows(EXPORT_RECEIPT_SCHEMA_V2.len()).any(|w| w == EXPORT_RECEIPT_SCHEMA_V2.as_bytes()) {
+            kept.push((*seq, l));
+        } else {
+            tail_bytes += l.len();
+            tail.push_back((*seq, l));
+            while tail_bytes > STDERR_TAIL_MAX && tail.len() > 1 {
+                if let Some((_, d)) = tail.pop_front() {
+                    tail_bytes -= d.len();
+                }
+            }
+        }
+        *overflow = false;
+        *seq += 1;
+    };
+    loop {
+        let n = match r.read(&mut chunk) {
+            Ok(0) | Err(_) => break,
+            Ok(n) => n,
+        };
+        for &b in &chunk[..n] {
+            if b == b'\n' {
+                finish(&mut line, &mut overflow, &mut seq);
+            } else if line.len() < STDERR_LINE_MAX {
+                line.push(b);
+            } else {
+                overflow = true;
+            }
+        }
+    }
+    if !line.is_empty() {
+        finish(&mut line, &mut overflow, &mut seq);
+    }
+    let mut all: Vec<(usize, Vec<u8>)> = kept;
+    all.extend(tail);
+    all.sort_by_key(|(s, _)| *s);
+    all.into_iter().flat_map(|(_, l)| l).collect()
+}
+
+/// The last `max` bytes of a log file, read without loading the whole file.
+pub(crate) fn read_tail(path: &Path, max: u64) -> String {
+    use std::io::{Seek, SeekFrom};
+    let Ok(mut f) = fs::File::open(path) else { return String::new() };
+    let len = f.metadata().map(|m| m.len()).unwrap_or(0);
+    let _ = f.seek(SeekFrom::Start(len.saturating_sub(max)));
+    let mut buf = Vec::new();
+    let _ = f.take(max).read_to_end(&mut buf);
+    String::from_utf8_lossy(&buf).into_owned()
+}
+
+/// Poll a running child until it exits, its deadline passes, or the memory
+/// cap's watch says it must be killed. `Ok(Some(status))` = exited,
+/// `Ok(None)` = timed out (group killed), `Err(rss)` = killed by the cap.
+pub fn wait_capped(
+    child: &mut std::process::Child,
+    deadline: Instant,
+    poll: Duration,
+) -> std::io::Result<Result<Option<std::process::ExitStatus>, u64>> {
+    let mut watch = crate::infrastructure::memory_cap::ChildWatch::new(child);
+    loop {
+        if let Some(st) = child.try_wait()? {
+            return Ok(Ok(Some(st)));
+        }
+        if Instant::now() >= deadline {
+            kill_tree(child);
+            return Ok(Ok(None));
+        }
+        if let Some(rss) = watch.check(child) {
+            kill_tree(child);
+            return Ok(Err(rss));
+        }
+        std::thread::sleep(poll);
+    }
+}
+
 #[derive(Clone, Debug)]
 pub struct ExportJob {
     pub path: String,
@@ -192,6 +285,7 @@ fn run_inner(
     cmd.env("LEAN_PATH", &cfg.lean_path);
     cmd.stdin(Stdio::null()).stdout(out).stderr(Stdio::piped());
     own_process_group(&mut cmd);
+    crate::infrastructure::memory_cap::wait_for_child_headroom(cfg.timeout);
     let mut child = cmd.spawn().map_err(|e| {
         EngineError::new(
             "exporter-spawn-failed",
@@ -203,21 +297,21 @@ fn run_inner(
     let mut stderr = child.stderr.take();
     let (err_tx, err_rx) = std::sync::mpsc::channel::<Vec<u8>>();
     std::thread::spawn(move || {
-        let mut buf = Vec::new();
-        if let Some(s) = stderr.as_mut() {
-            let _ = s.read_to_end(&mut buf);
-        }
+        let buf = match stderr.as_mut() {
+            Some(s) => read_stderr_bounded(s),
+            None => Vec::new(),
+        };
         let _ = err_tx.send(buf);
     });
     let deadline = Instant::now() + cfg.timeout;
-    let status = loop {
-        match child.try_wait().map_err(io)? {
-            Some(st) => break Some(st),
-            None if Instant::now() >= deadline => {
-                kill_tree(&mut child);
-                break None;
-            }
-            None => std::thread::sleep(Duration::from_millis(5)),
+    let status = match wait_capped(&mut child, deadline, Duration::from_millis(5)).map_err(io)? {
+        Ok(st) => st,
+        Err(rss) => {
+            let _ = err_rx.recv_timeout(STDERR_GRACE);
+            return Err(EngineError::new(
+                "exporter-memory-cap",
+                crate::infrastructure::memory_cap::child_kill_detail("exporter", rss),
+            ));
         }
     };
     let wait_for = deadline
@@ -427,20 +521,20 @@ pub fn query_final_env(
     cmd.env("LEAN_PATH", lean_path);
     cmd.stdin(Stdio::null()).stdout(out).stderr(err);
     own_process_group(&mut cmd);
+    crate::infrastructure::memory_cap::wait_for_child_headroom(timeout);
     let mut child = cmd.spawn().map_err(|e| format!("exporter spawn failed: {e}"))?;
     let deadline = Instant::now() + timeout;
-    let status = loop {
-        match child.try_wait().map_err(|e| e.to_string())? {
-            Some(st) => break st,
-            None if Instant::now() >= deadline => {
-                kill_tree(&mut child);
-                return Err(format!("final-environment export timed out after {} s", timeout.as_secs()));
-            }
-            None => std::thread::sleep(Duration::from_millis(50)),
+    let status = match wait_capped(&mut child, deadline, Duration::from_millis(50)).map_err(|e| e.to_string())? {
+        Ok(Some(st)) => st,
+        Ok(None) => {
+            return Err(format!("final-environment export timed out after {} s", timeout.as_secs()));
+        }
+        Err(rss) => {
+            return Err(crate::infrastructure::memory_cap::child_kill_detail("final-environment exporter", rss));
         }
     };
     if !status.success() {
-        let tail = fs::read_to_string(&err_path).unwrap_or_default();
+        let tail = read_tail(&err_path, 4096);
         let tail: String = tail.chars().rev().take(600).collect::<Vec<_>>().into_iter().rev().collect();
         return Err(format!("final-environment export exited with {status}: {tail}"));
     }

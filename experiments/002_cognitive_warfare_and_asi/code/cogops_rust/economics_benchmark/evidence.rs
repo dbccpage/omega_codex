@@ -28,7 +28,7 @@ impl PreparedProof {
     /// The prepared proof is shared by the three treatments.
     pub fn check(root: &Path) -> Result<Self> {
         let root = fs::canonicalize(root)?;
-        let path = fs::canonicalize(root.join("fm/lean/CognitiveWarfare/Source/Institution.lean"))?;
+        let path = fs::canonicalize(root.join("fm/lean/Aleph/0.3.5.6.0.SourceInstitution.lean"))?;
         if !path.starts_with(&root) {
             return Err("registered proof source resolves outside the repository".into());
         }

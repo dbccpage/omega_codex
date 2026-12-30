@@ -25,6 +25,7 @@ from omega_engine_applications.omega_codex_apps.codex_papers.domain.rules.pandoc
     describe_missing_glyphs,
     parse_missing_glyphs,
 )
+from omega_engine_applications.omega_codex_apps.codex_papers.domain.rules.ports import PaperRulesUnavailableError
 
 # ==============================================================================
 # PIPELINE ENUMERATIONS & TYPED STATUSES
@@ -103,6 +104,7 @@ class ExecutionConstants:
     TEX_PASS_COUNT = 3
 
     OVERFULL_HBOX_TOKEN = "Overfull \\hbox"
+    MISSING_CHARACTER_TOKEN = "Missing character:"
     CENSUS_WRITE_FLAG = "--write"
 
     LAKE_BUILD_CMD = ("lake", "build")
@@ -370,6 +372,27 @@ def _execute_lean_step(paper_dir: Path, py_runner: List[str], res: RebuildPackag
         )
 
 
+def _missing_glyph_report(log: str) -> str:
+    """Describe dropped characters, or return an empty string when the log reports none.
+
+    XeLaTeX exits 0 while dropping these characters from the PDF. The log line
+    alone decides the failure, so a build needs no native host. The host, when
+    it is there, adds the counts and the suggested preamble mapping.
+    """
+    lines = [line.strip() for line in log.splitlines() if ExecutionConstants.MISSING_CHARACTER_TOKEN in line]
+    if not lines:
+        return ""
+    try:
+        counts = parse_missing_glyphs(log)
+        if counts:
+            return describe_missing_glyphs(counts)
+    except PaperRulesUnavailableError:
+        pass
+    distinct = list(dict.fromkeys(lines))
+    more = f"; and {len(distinct) - 10} more" if len(distinct) > 10 else ""
+    return "; ".join(distinct[:10]) + more
+
+
 def _execute_pdf_rebuild_step(paper_dir: Path, res: RebuildPackageResult, verbose: bool) -> None:
     """Step 3: Regenerate from Markdown when a builder is supplied, then compile TeX."""
     manuscript, candidates = find_root_manuscript(paper_dir)
@@ -440,12 +463,11 @@ def _execute_pdf_rebuild_step(paper_dir: Path, res: RebuildPackageResult, verbos
 
         compiled_log = Path(output_dir) / f"{tex.stem}.log"
         if compiled_log.is_file():
-            missing = parse_missing_glyphs(compiled_log.read_text(encoding="utf-8", errors="replace"))
+            missing = _missing_glyph_report(compiled_log.read_text(encoding="utf-8", errors="replace"))
             if missing:
-                # XeLaTeX exits 0 while dropping these characters from the PDF.
                 res.record_failure(
                     PipelineStepName.PDF_REBUILD,
-                    f"TeX log reports missing glyphs: {describe_missing_glyphs(missing)}",
+                    f"TeX log reports missing glyphs: {missing}",
                     details="Glyphs dropped from PDF",
                     verbose=verbose,
                 )

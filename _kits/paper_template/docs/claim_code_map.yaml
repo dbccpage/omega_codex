@@ -1,0 +1,11 @@
+paper_id: "{{PAPER_SLUG}}"
+claims:
+  - id: "T1"
+    kind: "LEAN4_PROOF"
+    target: "lean4/Core.lean:theorem_monotonic_descent"
+  - id: "C1"
+    kind: "CODE_DEMO_PYTHON"
+    target: "code/tests/test_{{PAPER_SLUG}}.py:test_obstruction_evaluation"
+  - id: "W1"
+    kind: "WORKED_EXAMPLE"
+    target: "code/{{PAPER_SLUG}}_core.py:example_cyclic_complex"
