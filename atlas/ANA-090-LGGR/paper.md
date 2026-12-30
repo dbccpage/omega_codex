@@ -358,7 +358,7 @@ allowing NGD counts from 0 to 20 and even EGD counts from 0 to 40.
 Identical 80% pass rates are compatible with disagreement on 40 traces.
 
 `E11_ngd_bounded_by_local_pass_count` proves only the coarser inequality
-\(n_-\le l\). In `lean4/LGGRI.lean`, `sample_contingency` relates sample
+\(n_-\le l\). In `lean4/LGGR/EvaluatedPathKernels.lean`, `sample_contingency` relates sample
 counts to the four cells. `ngd_bounds` and `egd_bounds` give the inequalities,
 `ngd_feasible_iff` characterizes the feasible NGD counts and
 `sharp_defect_endpoints` proves simultaneous attainment. As `egd_parity`
@@ -894,7 +894,7 @@ G=G_{\mathrm{rep}}\wedge G_{\mathrm{auth}}\wedge G_{\mathrm{time}}.
 These flags are supplied assertions. They are not, by themselves, witnesses
 that the owner, the representation, and the time interval belong to the same
 system. Lean defines the conjunction as
-`governancePrerequisitesSatisfied` in `lean4/LGGRII.lean` and retains
+`governancePrerequisitesSatisfied` in `lean4/LGGR/JointCarriers.lean` and retains
 `certifiedClosurePossible` as a compatibility abbreviation.
 
 The implication \(G\Rightarrow G_{\mathrm{auth}}\) is conjunction elimination,
@@ -917,7 +917,7 @@ agreement without passing agreement.
 | 0 | 1 | 1 | 0 | 0 |
 | 1 | 1 | 0 | 1 | 0 |
 
-The package-local Boolean examples in `lean4/LGGRII.lean`
+The package-local Boolean examples in `lean4/LGGR/JointCarriers.lean`
 check the first two rows: joint failure is checked agreement and is not
 passing agreement, and the passing row is passing agreement. These definitions
 do not follow from the weak representation of Section 2.2, and they do not
@@ -937,7 +937,7 @@ As an organizational specialization inside this package, take the action sets
 \(\{a,b\}\), \(\{b,c\}\), and \(\{c,a\}\). Each set is nonempty, each pair
 intersects, and the triple intersection is empty.
 `organizational_joint_repair_example` reports that pattern, and
-`JointRepairExample` in `lean4/LGGRII.lean` checks the same
+`JointRepairExample` in `lean4/LGGR/JointCarriers.lean` checks the same
 finite pattern on `Fin 3`. Neither is a new foundation, and neither
 authorizes an action. The ANA-004 README describes a related pairwise-overlap
 claim and names a Lean file that was not opened for this repair, so this
@@ -1419,7 +1419,7 @@ repair algorithm or cochain complex is defined.
 ### 9. Reproducible implementation
 
 The declarations are in [DescentAndTransport.lean](lean4/LGGR/DescentAndTransport.lean)
-and are available through `import LGGRIII` or `import LGGR`. See the
+and are available through `import LGGR.DescentAndTransport`. See the
 [corpus build and audit instructions](lean4/README.md).
 
 ### 10. Falsifiability
@@ -2196,7 +2196,7 @@ If $\alpha\ge 0$, then $\|r(\alpha)\|_\infty\ge|1+\alpha|=1+\alpha\ge 1$, so equ
 
 The chain $1\le\sqrt{2}\le 2$ is therefore the chain of these three infima. Evaluating the three norms only at $\alpha=0$ gives upper bounds on the infima. The matching lower bounds are the three calculations above. The $\ell^1$ identity and the squared $\ell^2$ identity are rational. The symbol $\sqrt{2}$ names the positive square root of the proved square $2$; the real square-root conclusion is proved above and has no separate Lean declaration here. $\blacksquare$
 
-The lemma is one cochain and one diagonal repair line. The next lemma keeps that image and replaces the single residual by the residual of an arbitrary scalar pair. Neither lemma computes a quotient distance for a general norm or a non-diagonal image. The rational content — the $\ell^1$ attainment interval, the squared Euclidean identity and its unique minimizer, and the $\ell^\infty$ identity — is `MinkowskiRepair.r2_l1_iff`, `MinkowskiRepair.r2_l2_sq_iff`, and `MinkowskiRepair.r2_linf_iff` in `lean4/LGGRV.lean`. That file is not a Lake root. `quotient_attained_minkowski_chain` still evaluates the three norms only at $\alpha=0$ and does not prove these infima. The positive square roots name the proved squares. The pointwise comparison $\|r(\alpha)\|_\infty\le\|r(\alpha)\|_2\le\|r(\alpha)\|_1$ does not by itself name the infima. No dashboard margin, sheaf, or observation map is added.
+The lemma is one cochain and one diagonal repair line. The next lemma keeps that image and replaces the single residual by the residual of an arbitrary scalar pair. Neither lemma computes a quotient distance for a general norm or a non-diagonal image. The rational content — the $\ell^1$ attainment interval, the squared Euclidean identity and its unique minimizer, and the $\ell^\infty$ identity — is `MinkowskiRepair.r2_l1_iff`, `MinkowskiRepair.r2_l2_sq_iff`, and `MinkowskiRepair.r2_linf_iff` in `lean4/LGGR/RationalProjections.lean`. `quotient_attained_minkowski_chain` still evaluates the three norms only at $\alpha=0$ and does not prove these infima. The positive square roots name the proved squares. The pointwise comparison $\|r(\alpha)\|_\infty\le\|r(\alpha)\|_2\le\|r(\alpha)\|_1$ does not by itself name the infima. No dashboard margin, sheaf, or observation map is added.
 
 **Lemma (Minkowski distances of a stated scalar cochain).** Let the scalar coupled repair image remain $\{(-\alpha,-\alpha):\alpha\in\mathbb R\}$. Let $\omega=(a,b)$ with $a,b\in\mathbb R$, and let the residual be $r(\alpha)=(a+\alpha,\,b+\alpha)$. For $p\in\{1,2,\infty\}$ set
 $$\Phi_p(\omega)=\inf_{\alpha\in\mathbb R}\|r(\alpha)\|_p.$$
@@ -2230,7 +2230,7 @@ The three formulas give the chain $\Phi_\infty(\omega)\le\Phi_2(\omega)\le\Phi_1
 
 The zero-repair residual is $r(0)=(a,b)$, so $\|(a,b)\|_p\ge\Phi_p(\omega)$. For $p=1$, the repair $\alpha=0$ lies in $[-M,-m]$ if and only if $m\le 0\le M$, equivalently $ab\le 0$; then $|a|+|b|=|a-b|$. If $ab>0$, then $\alpha=0$ lies outside that interval and $|a|+|b|>|a-b|$. For $p\in\{2,\infty\}$ the only attaining repair is $\alpha=0$ if and only if $a+b=0$. If $a+b\ne 0$, the zero-repair value is strictly larger than the infimum. $\blacksquare$
 
-The lemma is every cochain in $\mathbb R^2$ and the same diagonal repair line. It does not compute a quotient distance for a norm other than $p\in\{1,2,\infty\}$, a non-diagonal image, a third component, or a vector-valued fiber. The rational content is `MinkowskiRepair.diag_l1_iff`, `MinkowskiRepair.diag_l2_sq_iff`, and `MinkowskiRepair.diag_linf_iff` in `lean4/LGGRV.lean`. The symbol $|a-b|/\sqrt{2}$ names the positive square root of the proved square $(a-b)^2/2$. The declaration `quotient_attained_minkowski_chain` still evaluates a residual only at $\alpha=0$, and for a general pair that evaluation is the upper bound above, not the infimum. No dashboard margin, sheaf, or observation map is added. The next lemma leaves this diagonal image and computes the same three distances on one stated non-diagonal line.
+The lemma is every cochain in $\mathbb R^2$ and the same diagonal repair line. It does not compute a quotient distance for a norm other than $p\in\{1,2,\infty\}$, a non-diagonal image, a third component, or a vector-valued fiber. The rational content is `MinkowskiRepair.diag_l1_iff`, `MinkowskiRepair.diag_l2_sq_iff`, and `MinkowskiRepair.diag_linf_iff` in `lean4/LGGR/RationalProjections.lean`. The symbol $|a-b|/\sqrt{2}$ names the positive square root of the proved square $(a-b)^2/2$. The declaration `quotient_attained_minkowski_chain` still evaluates a residual only at $\alpha=0$, and for a general pair that evaluation is the upper bound above, not the infimum. No dashboard margin, sheaf, or observation map is added. The next lemma leaves this diagonal image and computes the same three distances on one stated non-diagonal line.
 
 **Lemma (Minkowski distances on one non-diagonal line).** Let the repair image be $\{(-\alpha,-2\alpha):\alpha\in\mathbb R\}$, the line through the origin in the direction $(-1,-2)$. It is not the diagonal. Let $\omega=(a,b)$ with $a,b\in\mathbb R$, and let the residual be $r(\alpha)=(a+\alpha,\,b+2\alpha)$. For $p\in\{1,2,\infty\}$ set
 $$\Phi_p(\omega)=\inf_{\alpha\in\mathbb R}\|r(\alpha)\|_p.$$
@@ -2268,7 +2268,7 @@ Since $2<\sqrt{5}<3$, the coefficients $1/3$, $1/\sqrt{5}$, and $1/2$ are strict
 
 The zero-repair residual is $r(0)=(a,b)$, so $\|(a,b)\|_p\ge\Phi_p(\omega)$. Each infimum is attained at exactly one repair, so equality holds if and only if that repair is $\alpha=0$. For $p=1$ this says $b=0$. For $p=2$ it says $a+2b=0$. For $p=\infty$ it says $a+b=0$. If the corresponding linear condition fails, the zero-repair value is strictly larger than the infimum. $\blacksquare$
 
-The lemma is every cochain in $\mathbb R^2$ and this one line. The line is not the image of the scalar coupled operator. The lemma does not compute a quotient distance for a norm other than $p\in\{1,2,\infty\}$, a second direction, a third component, or a vector-valued fiber. The rational content is `MinkowskiRepair.skew_l1_iff`, `MinkowskiRepair.skew_l2_sq_iff`, and `MinkowskiRepair.skew_linf_iff` in `lean4/LGGRV.lean`. The symbol $|2a-b|/\sqrt{5}$ names the positive square root of the proved square $(2a-b)^2/5$. The declaration `quotient_attained_minkowski_chain` still evaluates a diagonal residual only at $\alpha=0$. No dashboard margin, sheaf, or observation map is added.
+The lemma is every cochain in $\mathbb R^2$ and this one line. The line is not the image of the scalar coupled operator. The lemma does not compute a quotient distance for a norm other than $p\in\{1,2,\infty\}$, a second direction, a third component, or a vector-valued fiber. The rational content is `MinkowskiRepair.skew_l1_iff`, `MinkowskiRepair.skew_l2_sq_iff`, and `MinkowskiRepair.skew_linf_iff` in `lean4/LGGR/RationalProjections.lean`. The symbol $|2a-b|/\sqrt{5}$ names the positive square root of the proved square $(2a-b)^2/5$. The declaration `quotient_attained_minkowski_chain` still evaluates a diagonal residual only at $\alpha=0$. No dashboard margin, sheaf, or observation map is added.
 
 For the companion discussion, see §7.4.12 of the anchor manuscript, in the v6.3 release cited as [1]. False green (Theorem 3) and irreparable red reflect distinct structural failures: raw inconsistency in the presence of unobserved directions versus unreachability in the quotient geometry. Raw section defects belong to $\operatorname{im}D$; a positive quotient distance instead identifies a cochain that remains separated from that fixed repair image. Changing the allowed repair operator is a different problem.
 
@@ -2281,7 +2281,7 @@ For the companion discussion, see §7.4.12 of the anchor manuscript, in the v6.3
 
 ### 6. The machine-checked evidence
 
-The combined [Lean source](lean4/LGGRV.lean) checks the observer statements and explicit defect calculations. See the [claim ledger](paper_claim_ledger.md#volume-v) for the Mathlib build command and scope. The graph realization remains a separate argument in §3.
+[ObserverVisibility](lean4/LGGR/ObserverVisibility.lean) checks the observer statements, and [RationalProjections](lean4/LGGR/RationalProjections.lean) checks the explicit rational repair calculations. See the [claim ledger](paper_claim_ledger.md#volume-v) for the Mathlib build command and scope. The graph realization remains a separate argument in §3.
 
 All declarations below have the prefix `ObserverVisibility.`. Where a subnamespace is specified, append it before the declaration name.
 
@@ -2326,7 +2326,7 @@ All declarations below have the prefix `ObserverVisibility.`. Where a subnamespa
 - `repair_mass_attained`
 - `omega_not_exact`
 
-**Repair lemmas — namespace `MinkowskiRepair` in `LGGRV.lean`**
+**Repair lemmas — namespace `MinkowskiRepair` in `RationalProjections.lean`**
 
 - Diagonal repair: `diag_l1_iff`, `diag_l2_sq_iff`, `diag_linf_iff`.
 - The pair $(1,-1)$: `r2_l1_iff`, `r2_l2_sq_iff`, `r2_linf_iff`.
@@ -2335,7 +2335,7 @@ All declarations below have the prefix `ObserverVisibility.`. Where a subnamespa
 
 These 19 reported declarations are over `Rat`. Euclidean identities concern squares. The real-valued infimum and square-root statements in §4 are proved in prose. The finite-dimensional recovery proposition also has a written proof and no Lean declaration here.
 
-The `CycleBlindSpot`, `Redundancy`, `NonlinearEvaluation`, and `MinkowskiQuotient` developments in `LGGRV.lean` are supplementary. Their historical labels “Theorem 7”, “Theorem 7-prime”, and “Redundancy Corollary” do not refer to numbered results in this manuscript, whose numbered theorems are 1–6. They remain available without enlarging the current paper's claims.
+The `CycleBlindSpot`, `Redundancy`, `NonlinearEvaluation`, and `MinkowskiQuotient` developments in `ObserverVisibility.lean` are supplementary. Their historical labels “Theorem 7”, “Theorem 7-prime”, and “Redundancy Corollary” do not refer to numbered results in this manuscript, whose numbered theorems are 1–6. They remain available without enlarging the current paper's claims.
 
 Theorems 1, 2, and 5 are proved over arbitrary finite interface sets, seminormed state spaces, and contractive measurements. The Master Soundness Criterion additionally assumes `hnorm_zero` on the supplied realizable set; for arbitrary cochain subsets $S$ it establishes $S \cap K \subseteq \{0\}$, and its intersection-equals-singleton form $S \cap K = \{0\}$ uses $0 \in S$ (such as $S = \operatorname{im} D$). Theorems 3, 4, and 6 are the explicit finite systems described, with their exact constants. For Theorem 3, the Lean declarations cover the edge-level defect calculations described below. The six-site graph realization follows from the explicit assignment and calculation in §3. The exact Python replay checks the resulting edge-cochain arithmetic; it does not independently reconstruct the graph incidence operator.
 
@@ -2516,7 +2516,7 @@ is recorded here and is not part of the mechanized statement.
 
 so \(Qx=0\). Thus the kernels agree. \(\square\)
 
-Lean formalizes that identity for every finite rational matrix (`lean4/LGGRVI.lean` [3]), together with the
+Lean formalizes that identity for every finite rational matrix (`lean4/LGGR/GramProbes.lean` [3]), together with the
 equivalent statement that the Gram response is nonzero exactly on detectable
 states. The further sentence \(\operatorname{range}(H)=(\ker Q)^\perp\), which
 uses the orthogonal complement of a real kernel, is outside the rational Lean
@@ -2609,7 +2609,7 @@ power iteration, generates both figures, and rejects malformed probe inputs.
 
 ### 6. What Lean mechanizes
 
-`lean4/LGGRVI.lean` formalizes these statements.
+`lean4/LGGR/GramProbes.lean` formalizes these statements.
 
 1. Deterministic postprocessing preserves an equality of observations.
 2. Zero-preserving postprocessing accepts a state with the zero observation.
@@ -2654,7 +2654,7 @@ research program.
 
 ### 10. Reproduction
 
-From the research program directory, run `(cd lean4 && lake build LGGRVI)` with Lean 4.35.0. The module uses Lean core only.
+From the research program directory, run `(cd lean4 && lake build LGGR.GramProbes)` with Lean 4.35.0. The module uses Lean core only.
 
 ### References
 
@@ -2696,7 +2696,7 @@ A recurring failure mode in multi-stage evaluation and distributed observation i
 3. **Linear repair distance vs. cohomological closure:** Given a linear coboundary operator $D_0 : C^0 \to C^1$ and defect $h \in C^1$, what certifies a positive weighted $\ell^1$ repair residual $\Phi(h) = \min_x \|h - D_0 x\|_{1,w} > 0$, when is $h$ a closure failure ($D_1 h \ne 0$) rather than a closed nonexact class ($D_1 h = 0, h \notin \mathrm{im}(D_0)$), and when does a representation map $(F_0, F_1)$ preserve nonrepairability?
 4. **Positive-extension projection residuals vs. signed extensions:** Given a finite context-incidence matrix $T$ and empirical behavior $p$, how do total-variation distance to the positive local polytope $\mathcal{L} = T\Delta(\Omega)$, minimum negative mass $N_{\min}(p)$ of normalized signed extensions $Tq = p$, and the contextual fraction $CF(p) = 1 - \max\{\mathbf{1}^\top \gamma : \gamma \ge 0,\, T\gamma \le p\}$ compare across symmetric and general multipartite no-signalling tables?
 
-This manuscript records the exact finite theorems answering each question, maps claims to Lean 4.35.0 declarations with the evidence boundaries specified below in [`lean4/LggrVII.lean`](lean4/LggrVII.lean) and an executable Python test in [`code/tests/test_lggr_vii_core.py`](code/tests/test_lggr_vii_core.py), and maintains strict non-conflation between these four regimes.
+This manuscript records the exact finite theorems answering each question, maps claims to Lean 4.35.0 declarations with the evidence boundaries specified below in [`lean4/LGGR/FiberBounds.lean`](lean4/LGGR/FiberBounds.lean) and an executable Python test in [`code/tests/test_lggr_vii_core.py`](code/tests/test_lggr_vii_core.py), and maintains strict non-conflation between these four regimes.
 
 ---
 
@@ -2799,7 +2799,7 @@ From this paper directory:
 
 ```console
 python -m unittest discover -s code/tests -v
-(cd lean4 && lake build LggrVII)
+(cd lean4 && lake build LGGR.FiberBounds)
 ```
 
 ---
@@ -2855,7 +2855,7 @@ Volume VIII addresses the problem of **online streaming discovery**: distinguish
 3. Incremental tracking of directed triangle handoffs as directed edges in a 1-cochain complex, computing the exact rational $\ell^1$ repair distance and dual witness upon cycle closure.
 4. An empirical evaluation addressing the Volume I §9 benchmark specification with live OpenRouter models and deterministic offline replay receipts.
 
-The twelve principal mathematical statements have historical Lean 4.35.0 bindings ([`lean4/LggrVIII.lean`](lean4/LggrVIII.lean)) with zero `sorry` and zero custom axioms, and the companion contains finite regression tests ([`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py)).
+The twelve principal mathematical statements have historical Lean 4.35.0 bindings ([`lean4/LGGR/Streaming.lean`](lean4/LGGR/Streaming.lean)) with zero `sorry` and zero custom axioms, and the companion contains finite regression tests ([`code/tests/test_lggr_viii_core.py`](code/tests/test_lggr_viii_core.py)).
 
 ---
 
@@ -3088,7 +3088,7 @@ From the volume directory:
 python -m unittest discover -s code/tests -v
 
 # 2. Build the Volume VIII Lean module:
-(cd lean4 && lake build LggrVIII)
+(cd lean4 && lake build LGGR.Streaming)
 ```
 
 ### Anomalon integration evidence correction (2026-12-15)

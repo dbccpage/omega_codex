@@ -1,9 +1,8 @@
 # LGGR Lean corpus
 
-Use `import LGGR` for all nine volumes or `import LGGR.Core` for the Lean-only
-developments. Lake pins Lean and Mathlib to 4.35.0. All LGGR source dependencies
-are in this directory. The base for this migration is
-`2ff5f71567429b04af9d45fb427965242d2bb6e2`.
+Import the proof module you need, for example `import LGGR.DescentAndTransport`.
+The table below maps each volume to its modules. Lake pins Lean and Mathlib to
+4.35.0. The package build checks every module under `LGGR/`.
 
 From this directory, with Elan and Rust on the path:
 
@@ -18,14 +17,13 @@ lake exe cache get \
   Mathlib.Data.Matrix.Mul Mathlib.Algebra.Order.Field.Rat Mathlib.Algebra.Order.Ring.Abs \
   Mathlib.Algebra.GroupWithZero.Action.Pi Mathlib.Algebra.BigOperators.Ring.List \
   Mathlib.Algebra.BigOperators.Fin Mathlib.Algebra.Order.BigOperators.Group.Finset
-lake build LGGR LGGR.Audit LegacyVolumes
+lake build LGGR
 ```
 
-The historical module names remain import shims. `LGGRI` also supplies the
-historical contingency names and the scoped boundary-bijection notation.
-New work can use the namespaced table and Mathlib's `Equiv` through
-`LGGR.boundaryEquiv`. The audit prints selected dependencies and checks
-the corpus against Lean's standard logical principles `propext`, `Quot.sound`
+Volume I's contingency declarations live in `LGGR.Contingency`.
+The Mathlib equivalence is available as `LGGR.boundaryEquiv` from
+`LGGR.MathlibBridge`. The `LGGR.Audit` module prints selected dependencies
+and checks all theorem declarations against `propext`, `Quot.sound`,
 and `Classical.choice`.
 
 ## Reading order and mathematical provenance
@@ -76,7 +74,7 @@ is a replay on this graph. The proof of the priced-read bound is in
 
 ## Verification for this migration
 
-Lean 4.35.0 passed `lake build LGGR LGGR.Audit LegacyVolumes`. The audit
+Lean 4.35.0 passed `lake build LGGR`. The audit
 checked 1,373 theorem declarations, including private and generated lemmas.
 Both Volume III claim-link checks passed. Rust compiled with warnings denied,
 and its 1,024 minimum-cost rows matched Lean's byte for byte.

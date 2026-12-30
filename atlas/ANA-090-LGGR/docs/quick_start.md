@@ -34,7 +34,7 @@ Execute all eight supplemental lessons through the tested harness:
 
 Build the finite Lean development:
 
-    (cd lean4 && lake build LGGRI)
+    (cd lean4 && lake build LGGR.NumberedClaims)
 
 See the [corpus guide](../lean4/README.md) for the complete build and replay commands.
 

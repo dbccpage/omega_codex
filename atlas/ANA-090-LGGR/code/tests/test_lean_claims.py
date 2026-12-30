@@ -18,12 +18,12 @@ def test_all_documented_lean_handles_exist_in_public_core() -> None:
     assert {"defect", "quotient_descent_iff", "byte_order_counts"} <= handles
     assert handles <= set(names), sorted(handles - set(names))
 
-    subprocess.run(["lake", "build", "LGGRIII"], cwd=LEAN_ROOT, check=True)
+    subprocess.run(["lake", "build", "LGGR.DescentAndTransport"], cwd=LEAN_ROOT, check=True)
     commands = "\n".join(f"#check LGGR3.{name}" for name in sorted(handles))
     result = subprocess.run(
         ["lake", "env", "lean", "-DwarningAsError=true", "--stdin"],
         cwd=LEAN_ROOT,
-        input="import LGGRIII\n" + commands + "\n",
+        input="import LGGR.DescentAndTransport\n" + commands + "\n",
         capture_output=True,
         text=True,
     )

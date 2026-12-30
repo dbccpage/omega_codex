@@ -9,7 +9,4 @@ rev = "v4.35.0"
 
 [[lean_lib]]
 name = "LGGR"
-
-[[lean_lib]]
-name = "LegacyVolumes"
-roots = ["LGGRI", "LGGRII", "LGGRIII", "LGGRIV", "LGGRV", "LGGRVI", "LggrVII", "LggrVIII"]
+globs = ["LGGR.+"]
