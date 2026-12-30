@@ -591,3 +591,6 @@ theorem counterStates_not_partial_contextually_equivalent :
 #print axioms ContextualResidual.factorToContextual_observation
 #print axioms ContextualResidual.factorToContextual_transition
 #print axioms ContextualResidual.partitionCount_strict
+
+#print axioms ContextualResidual.refinement_rounds_add_classes_le
+#print axioms ContextualResidual.refinement_rounds_lt_states

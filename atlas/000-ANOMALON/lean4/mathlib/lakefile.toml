@@ -11,12 +11,15 @@ rev = "v4.35.0"
 name = "AnomalonMathlib"
 srcDir = ".."
 roots = [
+  "Acquisition",
   "AcyclicGlobalization",
   "AdversarialRepair",
   "CompactSeparation",
   "CompositionalTrace",
   "ConstructiveRepairSynthesis",
   "ContextualResiduaQuotientl",
+  "Core",
+  "CoreFinsetBridge",
   "DirectedQuantitativeDuality",
   "FiniteGenerativeExtension",
   "InfiniteGlobalization",
