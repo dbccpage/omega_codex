@@ -35,8 +35,8 @@ decoder gives the name back (`encodeChecked`), so the round trip holds by
 construction whatever the string encoding is.  The concrete pair used by the
 tooling is `FName.dotted` / `FName.ofDotted`.
 
-Core only: no `Classical`, no `propext`-dependent tactic beyond what `simp`
-and `cases` produce; the axiom report is printed at the end of the file.
+Core only (no Mathlib); the proofs use `propext` (through `simp`) and no
+other axiom.  The axiom report is printed at the end of the file.
 -/
 
 set_option autoImplicit false

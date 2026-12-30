@@ -104,19 +104,43 @@ def stage(receipt: dict, target: str, dest: Path) -> None:
     assert not Path(str(dest.joinpath(*module_parts(target))) + ".olean").exists()
 
 
-def replay(records: Path, target: str, imports: list[str], spath: Path, proof: str,
-           oracle: Path, statement_from: Path | None = None) -> dict:
-    args = [REPLAY, "replay", "--records", records, "--target", target, "--proof", proof,
-            "--oracle", oracle, "--search-path", spath]
+def replay_args(records: Path, imports: list[str], spath: Path, proof: str, oracle: Path,
+                statement_from: Path | None) -> list:
+    args = [REPLAY, "replay", "--records", records, "--proof", proof, "--oracle", oracle,
+            "--search-path", spath]
     for i in imports:
         args += ["--import", i]
     if statement_from is not None:
         args += ["--statement-from", statement_from]
-    p = run(args)
+    return args
+
+
+def replay(records: Path, target: str, imports: list[str], spath: Path, proof: str,
+           oracle: Path, statement_from: Path | None = None) -> dict:
+    p = run(replay_args(records, imports, spath, proof, oracle, statement_from) + ["--target", target])
     try:
         return json.loads(p.stdout)
     except json.JSONDecodeError:
         return {"verdict": "crash", "detail": p.stderr[:300]}
+
+
+def replay_batch(records: Path, targets: list[str], imports: list[str], spath: Path, proof: str,
+                 oracle: Path, statement_from: Path | None, scratch: Path) -> list[dict]:
+    """One process for many targets (`--targets-file`): records are parsed and
+    modules imported once.  If the batch dies part way, the rest run one by one."""
+    tf = scratch / "targets.txt"
+    tf.write_text("".join(t + "\n" for t in targets))
+    p = run(replay_args(records, imports, spath, proof, oracle, statement_from) + ["--targets-file", tf])
+    out = []
+    for line in p.stdout.splitlines():
+        try:
+            out.append(json.loads(line))
+        except json.JSONDecodeError:
+            break
+    for j, t in zip(out, targets):
+        if j.get("target") not in (None, t):
+            raise SystemExit(f"batch receipt order broken: {j.get('target')} != {t}")
+    return out + [replay(records, t, imports, spath, proof, oracle, statement_from) for t in targets[len(out):]]
 
 
 def key(j: dict) -> str:
@@ -171,8 +195,14 @@ def main() -> int:
                              ("record_statement", [(n, "statement", None) for n in sorted(names)]),
                              ("record_archive_proof", [(n, "archive", None) for n in sorted(names)])):
             c, ex = collections.Counter(), {}
-            for n, proof, sf in items:
-                j = replay(full, n, imports, spath, proof, oracle, sf)
+            if not items:
+                results = []
+            else:
+                _, proof, sf = items[0]
+                assert all(i[1:] == (proof, sf) for i in items)
+                results = replay_batch(full, [n for n, _, _ in items], imports, spath, proof, oracle, sf,
+                                       w / "full")
+            for (n, _, _), j in zip(items, results):
                 k = key(j)
                 c[k] += 1
                 if k != "blind-replay-verified":

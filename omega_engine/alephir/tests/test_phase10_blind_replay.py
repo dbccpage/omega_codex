@@ -141,6 +141,34 @@ class BlindReplayPhase10(unittest.TestCase):
         bad.write_text("fun r h X a => rfl\n")
         rc, j = self.replay(proof=f"term-file:{bad}")
         self.assertEqual((rc, j["refusal"]), (2, "target-rejected"))
+        self.assertIn("Type mismatch", j["detail"])
+
+    def test_only_read_tactic_proof_blind(self) -> None:
+        tac = self.tmp / "tac.lean"
+        tac.write_text("by intro r h X a; exact h _ X a id\n")
+        rc, j = self.replay(proof=f"term-file:{tac}")
+        self.assertEqual((rc, j["verdict"]), (0, "blind-replay-verified"), j)
+        # a failing tactic is refused by name, never carried as `sorryAx`
+        bad = self.tmp / "tac_bad.lean"
+        bad.write_text("by simp\n")
+        rc, j = self.replay(proof=f"term-file:{bad}")
+        self.assertEqual((rc, j["refusal"]), (2, "target-rejected"), j)
+        self.assertIn("replacement-proof-elab-error", j["detail"])
+
+    def test_batch_receipts_equal_single_receipts(self) -> None:
+        names = [r["name"] for r in self.full][:25] + [TARGET, "Aleph.Mark.no_such_constant"]
+        tf = self.tmp / "targets.txt"
+        tf.write_text("".join(n + "\n" for n in names))
+        args = [str(REPLAY), "replay", "--records", str(self.records), "--proof", "archive",
+                "--import", "Init", "--oracle", str(self.oracle)]
+        p = subprocess.run(args + ["--targets-file", str(tf)], capture_output=True, text=True)
+        batch = p.stdout.splitlines()
+        self.assertEqual(p.returncode, 2, "the worst exit code wins")
+        self.assertEqual(len(batch), len(names))
+        for n, line in zip(names, batch):
+            q = subprocess.run(args + ["--target", n], capture_output=True, text=True)
+            self.assertEqual(line, q.stdout.strip(), n)
+        self.assertEqual(json.loads(batch[-1])["refusal"], "target-not-in-records")
 
     def test_every_mark_declaration_replays_blind(self) -> None:
         names = [r["name"] for r in self.full]

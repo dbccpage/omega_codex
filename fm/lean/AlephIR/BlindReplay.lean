@@ -534,6 +534,7 @@ def oracleMain (module : Name) (olean : String) (records : String) (out : String
 structure Opts where
   records : String := ""
   target : String := ""
+  targetsFile : Option String := none
   imports : Array Name := #[]
   searchPaths : Array String := #[]
   proof : String := "archive"
@@ -713,6 +714,15 @@ def elabProof (src : String) (us : List Name) (ty : Expr) : TermElabM Expr := do
   let e ← Term.elabTermEnsuringType stx ty
   Term.synthesizeSyntheticMVarsNoPostponing
   let e ← instantiateMVars e
+  -- An elaboration error is logged, not thrown, and the term gets `sorryAx`:
+  -- refuse it here so the refusal names the cause.
+  let log ← Core.getMessageLog
+  if log.hasErrors then
+    let first ← match log.toList.find? (·.severity == .error) with
+      | some m => m.data.toString
+      | none => pure ""
+    throwError "replacement-proof-elab-error: {first.take 200}"
+  if e.hasSorry then throwError "replacement-proof-elab-error: sorry"
   if e.hasMVar || e.hasFVar then throwError "replacement-proof-incomplete"
   return e
 
@@ -756,8 +766,20 @@ def archiveStatement (path : String) (target : Name) : IO (Except String (Faithf
   let anon := Json.arr ((List.replicate (countBinders t) (Json.arr #["[anonymous]", toJson 0])).toArray)
   return (decodeWithBinders us.toArray t anon (lenient := true)).map (·, us)
 
-def replayMain (o : Opts) : IO UInt32 := do
-  let (recs, errs) ← readRecords o.records
+/-- Batch mode (`--targets-file`) reads the records and imports the modules
+once; every target then starts from that same imported environment (an
+`Environment` is a value: one target's additions never reach the next). -/
+structure Cache where
+  recs : Option (Array Rec × Array String) := none
+  env : Option Environment := none
+
+def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
+  let (recs, errs) ← match (← cache.get).recs with
+    | some x => pure x
+    | none => do
+      let x ← readRecords o.records
+      cache.modify ({ · with recs := some x })
+      pure x
   unless errs.isEmpty do return ← refuse o "record-errors" (", ".intercalate errs.toList)
   let mut byName : Std.HashMap Name Rec := {}
   let mut byStr : Std.HashMap String Rec := {}
@@ -788,8 +810,13 @@ def replayMain (o : Opts) : IO UInt32 := do
       return ← refuse o "target-olean-reachable" p.toString
   let needExts := o.proof.startsWith "term-file:"
   let imps := o.imports.map fun m => ({ module := m } : Import)
-  let env0 ← try importModules imps {} (loadExts := needExts) (level := .private)
-    catch e => return ← refuse o "import-failed" (toString e)
+  let env0 ← match (← cache.get).env with
+    | some e => pure e
+    | none =>
+      let e ← try importModules imps {} (loadExts := needExts) (level := .private)
+        catch e => return ← refuse o "import-failed" (toString e)
+      cache.modify ({ · with env := some e })
+      pure e
   let env := env0.setExporting false
   let loaded := env.header.moduleNames
   if loaded.contains targetModule then
@@ -800,8 +827,8 @@ def replayMain (o : Opts) : IO UInt32 := do
   -- (`--statement-from`: name, level count and type tree only; no binder or
   -- universe names, which the archive does not carry)
   let fromArchive := o.statementFrom.isSome
-  if fromArchive && isBlock then
-    return ← refuse o "archive-statement-for-block" tr.kind
+  if tr.kind == "def" && jstr tr.json "safety" != some "safe" then
+    return ← refuse o "unsafe-definition" s!"{targetName} is {(jstr tr.json "safety").getD "?"}"
   if fromArchive && o.proof == "archive" then
     return ← refuse o "archive-statement-needs-statement-or-replacement-proof" o.proof
   let (tyF, us) ← match o.statementFrom with
@@ -861,7 +888,11 @@ def replayMain (o : Opts) : IO UInt32 := do
         let s ← inferType ty
         let s ← whnf s
         match s with
-        | .sort l => pure l
+        | .sort l =>
+          -- a theorem's statement must be a proposition
+          if tr.kind == "theorem" && !(← isLevelDefEq l levelZero) then
+            throwError "theorem-statement-not-a-proposition"
+          pure l
         | _ => throwError "statement-not-a-type"
       let aux := targetName ++ `_aleph_statement
       addDecl (.defnDecl { name := aux, levelParams := us, type := .sort lvl, value := ty,
@@ -883,7 +914,15 @@ def replayMain (o : Opts) : IO UInt32 := do
   let added := addedName.toString
   env := envT
   let storedOk : Bool := match env.find? addedName with
-    | some ci => if o.proof == "statement" && !isBlock then ci.value?.any (·.equal ty) else ci.type.equal ty
+    | some ci =>
+      if isBlock && fromArchive then
+        -- the kernel generated this constant from the replayed block; the
+        -- archive statement must be it, modulo binder and universe names
+        ci.levelParams.length == us.length &&
+          (match FaithfulExpr.ofExpr (ci.type.instantiateLevelParams ci.levelParams (us.map Level.param)) with
+           | .ok f => eraseNames f == eraseNames tyF
+           | .error _ => false)
+      else if o.proof == "statement" && !isBlock then ci.value?.any (·.equal ty) else ci.type.equal ty
     | none => false
   unless storedOk do return ← refuse o "stored-statement-differs" added
   -- axioms
@@ -1008,6 +1047,7 @@ partial def parseReplay (o : Opts) : List String → Except String Opts
   | "--replay" :: v :: r => parseReplay { o with extra := o.extra.push v } r
   | "--oracle" :: v :: r => parseReplay { o with oracle := some v } r
   | "--statement-from" :: v :: r => parseReplay { o with statementFrom := some v } r
+  | "--targets-file" :: v :: r => parseReplay { o with targetsFile := some v } r
   | a :: _ => throw s!"unknown argument {a}"
 
 end AlephIR.BlindReplay
@@ -1021,14 +1061,25 @@ unsafe def main (args : List String) : IO UInt32 := do
     match parseReplay {} rest with
     | .error e => IO.eprintln e; return 64
     | .ok o =>
-      if o.records.isEmpty || o.target.isEmpty then
-        IO.eprintln "replay needs --records and --target"; return 64
+      if o.records.isEmpty || (o.target.isEmpty == o.targetsFile.isNone) then
+        IO.eprintln "replay needs --records and exactly one of --target, --targets-file"; return 64
       unless o.proof == "archive" || o.proof == "statement" || o.proof.startsWith "term-file:" do
         IO.eprintln s!"unknown --proof {o.proof}"; return 64
       -- elaborating a replacement proof needs the imported modules' extensions
       -- (parsers, notations, instances): their initializers run
       if o.proof.startsWith "term-file:" then enableInitializersExecution
-      replayMain o
+      let cache ← IO.mkRef ({} : AlephIR.BlindReplay.Cache)
+      match o.targetsFile with
+      | none => replayMain o cache
+      | some f =>
+        -- one receipt line per target, in file order; exit code is the worst
+        let mut worst : UInt32 := 0
+        for t in (← IO.FS.lines f) do
+          if t.all Char.isWhitespace then continue
+          let rc ← replayMain { o with target := t } cache
+          let rank : UInt32 → Nat := fun c => if c == 0 then 0 else if c == 3 then 1 else 2
+          if rank rc > rank worst then worst := rc
+        return worst
   | _ =>
     IO.eprintln "usage: aleph-blind-replay oracle --module M --olean F --records R --out O\n       aleph-blind-replay replay --records R --target N [--import M]... [--search-path D]... [--proof archive|statement|term-file:P] [--replay N]... [--oracle O]"
     return 64
