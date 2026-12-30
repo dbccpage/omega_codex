@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.RayFormIntegral.OfPointwiseIdentity
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.RayFormIntegral.PointwiseIdentity
+set_option autoImplicit false
+
+theorem ArtinGalois.RayForm.omegaIntegralEqRayFormWedgeOfTheta_holds : ArtinGalois.RayForm.OmegaIntegralEqRayFormWedgeOfTheta := ArtinGaloisProofs.RayFormEdgeVectors.omegaIntegralEqRayFormWedgeOfTheta_of_rayPt ArtinGaloisProofs.RayFormEdgeVectors.rayPt

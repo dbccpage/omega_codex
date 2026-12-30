@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.FreeCover.DualityAndTransport.PolydiscTransport
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.FreeCover.DualityAndTransport.TransportedMatrices
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.OpenGroupSplitting.Assembly.Splitting
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.OpenGroupSplitting.Assembly.DeterminantOperator
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Up.TransportRankOne
+open AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem transportedAction_holds₃_atEveryPrime : TransportedActionAtEveryPrime p := Tra.transportedActionReduction_holds₂_atEveryPrime p SenSplittingMarkedGroup.galoisDataGivesSenOperator_holds_atEveryPrime (SenSplittingMarkedGroup.senCommutesTwistedEquivariantMap_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Up.TransportRankOne
+
+end

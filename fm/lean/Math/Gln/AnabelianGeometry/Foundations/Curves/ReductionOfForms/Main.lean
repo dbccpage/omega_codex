@@ -1,0 +1,25 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.EqualCharacteristicStatements
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfForms.WellDefined
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfForms.InducedDerivation
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfForms.DerivativeCommutes
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfForms.BoundedDerivation
+
+namespace PadicSections
+namespace G
+namespace Z
+
+open PadicSections.Z
+
+open PadicSections.B PadicSections.V
+
+theorem derivationCommutesWithReduction_holds : DerivationCommutesWithReduction := derivationCommutesWithReduction_of_bounded_derivation exists_boundedDerivation_holds
+
+theorem separatingDerivationReduction_holds : SeparatingDerivationReduction := separatingDerivation_of_bounded_derivation exists_boundedDerivation_holds
+
+theorem formReductionWellDefined_holds₂ : FormReductionWellDefined.{0} := formReductionWellDefined_of_derivationCommutes derivationCommutesWithReduction_holds
+
+end Z
+end G
+end PadicSections

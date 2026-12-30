@@ -1,0 +1,25 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.CurvesGoodReduction.Curves.BasicProperties
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRoch.LargeDegree
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRoch.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRochDuality.Membership
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRochDuality.OnePointStep
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRochDuality.Exhaustion
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRochDuality.IndexOfSpeciality
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRochDuality.Supremum
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRochDuality.CanonicalDivisor
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRochDuality.Surjectivity
+
+namespace PadicSections
+namespace K
+
+theorem codimEqIndexOfSpeciality_holds : CodimEqIndexOfSpeciality.{0} :=
+  codimEqIndexOfSpeciality_of_orderBoundedSum sumSpace_one_point_step (sumSpace_eq_top_of_step memOrderBoundedSubmodules_holds sumSpace_one_point_step) riemann_roch_one_point_step
+
+theorem riemann_roch_any_char : V.RiemannRochAlgClosed.{0} :=
+  riemann_roch_of_linear_forms V.CBaseT_base riemann_roch_large_degree mulMapsOrderBoundedSum_holds codimEqIndexOfSpeciality_holds
+    (exists_maximal_divisor_linear_form memOrderBoundedSubmodules_holds (sumSpace_eq_top_of_step memOrderBoundedSubmodules_holds sumSpace_one_point_step) codimEqIndexOfSpeciality_holds (orderBoundedSumMaxEqSup_of_memOrderBounded memOrderBoundedSubmodules_holds))
+    (annihilatorEqRiemannRochSmul_of_codimEqIndex codimEqIndexOfSpeciality_holds)
+
+end K
+end PadicSections

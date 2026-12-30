@@ -1,0 +1,6 @@
+import Gln.AnabelianGeometry.Foundations.TraceFormula.FrobeniusTrace.FirstReduction
+import Gln.AnabelianGeometry.Foundations.TraceFormula.CocycleTrace.Conditional
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.CompactMatrixGroups.Main
+namespace PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory
+theorem traceFormula_of_fundamentalIdentity_of_cuspInertia (h : E1) (c : CuspInertiaGeneratorsBasis) : LFunctionRationality := traceFormulaImplication_holds h compactMatrixGroup_lemma_holds (cocycleTrace_of_invariantCharacters h compactMatrixGroup_lemma_holds c) c
+end PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory

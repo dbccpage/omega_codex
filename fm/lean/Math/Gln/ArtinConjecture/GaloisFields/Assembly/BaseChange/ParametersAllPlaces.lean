@@ -1,0 +1,18 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.Parameters
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.HighestWeight
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.InductiveStep
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.TopCase
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.LatticeDatum.TotallyComplexExistence
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.Cuspidality.TotallyComplexField
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ParabolicCohomology.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicModule.Weight
+import Gln.ArtinConjecture.GaloisFields.RealGroups.LocalParameters.ArchimedeanPlace
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicModule.VectorExistence
+import Gln.ArtinConjecture.GaloisFields.Assembly.ZetaTower.Step
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicModule.Wigner
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ModerateGrowth.Main
+set_option autoImplicit false
+theorem ArtinGalois.RCt.parDAll_holds : ArtinGalois.RCt.ParDAll :=
+  ArtinGalois.RCt.ParDOf_holds ArtinGalois.RCt.hWD_holds ArtinGalois.RCt.step_holds (ArtinGalois.ArchimedeanStandardDatum.topOfOf_holds
+    ⟨ArtinGalois.RCt.hWD_holds, ArtinGalois.ArchimedeanStandardDatum.gNEx_holds, ArtinGalois.ArchimedeanStandardDatum.cuspN_holds, ArtinGalois.ArchimedeanStandardDatum.cohN_holds, ArtinGalois.ArchimedeanStandardDatum.wtN_holds, ArtinGalois.ArchimedeanStandardDatum.archN_holds,
+      ArtinGalois.ArchimedeanStandardDatum.vecN_holds, ArtinGalois.ArchimedeanStandardDatum.zStep_holds⟩ ArtinGalois.ArchimedeanStandardDatum.wignerLemmaHarmonicForms_holds ArtinGalois.ArchimedeanStandardDatum.psiN_holds)

@@ -1,0 +1,130 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.Defs
+
+namespace AbsoluteGrothendieck.DepthThreeToAllJets
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.MagnusFoxCusps
+open AbsoluteGrothendieck.SenOperatorOnFunctions (IsSen ac PP Pol TotalDegreeBelow TotalAndWeightOneDegreeBelow dy xt Fn exponentBidegree)
+open AbsoluteGrothendieck.FirstOrderJetsCompleteCurves (ClosedNormalSubgroupData FactorsThroughCuspQuotient KillsInterCuspSubgroup CuspQuotientBidegreeFunctionals BidegreeSpan Mon MemKerAbelianisationModPow Frame)
+open AbsoluteGrothendieck.InnerNilpotentPart (HomsKillingCusps WeightHomSpan IsSurfaceGroupQuotient One O3)
+open AbsoluteGrothendieck.FirstOrderJetsCompleteCurves.InductionSteps (st_M)
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+def IsOneCuspSenDerivative {B : ClosedSurfaceGroupGalois.L0.Base p} (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])) : Prop :=
+  One c ∧ IsSen p (ac p c.ρ) T
+
+def SemisimplePartExists : Prop := ∀ (K N : Type) [Field K] [AddCommGroup N] [Module K N] (T : Module.End K N), IsSemisimplePart₂ T (SemisimplePart T)
+def SenOperatorBasicFacts : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ V : Subgroup c.F, IsOpenNormalOverN V → TlA p c.ρ T V
+def SenOperatorWeightFacts : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ V : Subgroup c.F, IsOpenNormalOverN V → DerivativeWeightProps p c.ρ T V
+def GenericOrGeneratorStatement : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (V : Subgroup c.F), IsOpenNormalOverN V →
+    (∃ (g : ℕ) (α β : Fin g → V), Gen p c.ρ V g α β ∧ V.index + 1 ≤ g) ∧
+    ∃ V' : Subgroup c.F, Big V' ∧ V' ≤ V
+def FunctionNormBound : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ V : Subgroup c.F, IsOpenNormalOverN V → (∀ k : ℕ, IsOpenNormalOverN (st_M p V k)) ∧ ∀ j : ℕ, ∃ C : ℝ, 0 ≤ C ∧ ∀ k : ℕ,
+      ∀ f ∈ Pol p (st_M p V k) j, ∀ C' : ℝ, (∀ y : c.F, ‖f y‖ ≤ C') → ∀ y : c.F, ‖T f y‖ ≤ C * (p : ℝ) ^ k * C'
+def ConjugationShiftsByDirection : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ V : Subgroup c.F, IsOpenNormalOverN V → ∀ q : c.F,
+      ∃ a : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], SupportedInBidegrees p c.ρ V {(1, 0), (0, 1)} a ∧
+        (∀ φ ∈ HomsKillingCusps p V, ∀ m : c.F → ℂ_[p], (∀ v : V, m v = φ v) → a m = T (xt p V q φ) q) ∧
+        ∀ j b : ℕ, ∀ f ∈ QuotientBidegreeFunctionals p c.ρ V (TotalAndWeightOneDegreeBelow j b), (fun y : c.F => f (q * y * q⁻¹)) ∈ QuotientBidegreeFunctionals p c.ρ V (TotalAndWeightOneDegreeBelow j b) ∧
+          ∀ V0 : Subgroup c.F, IsOpenNormalOverN V0 → (∀ z ∈ AbelianisationKernel p V0, z ∈ V ∧ ∀ y : c.F, f (z * y) = f z + f y) →
+            ∀ z ∈ AbelianisationKernel p V0, T f (q * z * q⁻¹) = T (fun y : c.F => f (q * y * q⁻¹)) z + DifferenceContractionEnd a f (q * z * q⁻¹)
+def DirectionExistsInnerModSquare : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    O3 p c T →
+    ∃ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l ∧ ∀ V : Subgroup c.F, IsOpenNormalOverN V → ExistsNilpotentPartFormula p c.ρ T l V (TotalDegreeBelow 2)
+def RelatorKillerIsCurl : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (V : Subgroup c.F), IsOpenNormalOverN V →
+    ∀ (g : ℕ) (α β : Fin g → V), Gen p c.ρ V g α β → 2 ≤ g → ∀ j b : ℕ, ∀ f ∈ QuotientBidegreeFunctionals p c.ρ V (TotalAndWeightOneDegreeBelow j b),
+    ∃ φ : Fin g × Bool → Fin g × Bool → c.F → ℂ_[p],
+      (∀ r s : Fin g × Bool, (fun v : V => φ r s v) ∈ BidegreeSpan p c.ρ V (TotalAndWeightOneDegreeBelow (j + 1) b) ∧ φ s r = -φ r s) ∧
+      ∀ r : Fin g × Bool, ∀ w ∈ V, f (w * gn α β r) - f w = ∑ s : Fin g × Bool, rho α β s (φ r s) w
+def KoszulClosedFamiliesAreBoundaries : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (V : Subgroup c.F), IsOpenNormalOverN V →
+    ∀ (g : ℕ) (α β : Fin g → V), Gen p c.ρ V g α β → 3 ≤ g → ∀ j b : ℕ,
+    (∀ f ∈ QuotientBidegreeFunctionals p c.ρ V (TotalAndWeightOneDegreeBelow j b), ∃ e : Fin g × Bool → c.F → ℂ_[p], (∀ r : Fin g × Bool, e r ∈ QuotientBidegreeFunctionals p c.ρ V (TotalAndWeightOneDegreeBelow (j + 1) b)) ∧
+      ∀ v ∈ V, f v = ∑ r : Fin g × Bool, (tr (gn α β r) (e r) v - e r v)) ∧
+    ∀ e : Fin g × Bool → c.F → ℂ_[p], (∀ r : Fin g × Bool, e r ∈ QuotientBidegreeFunctionals p c.ρ V (TotalAndWeightOneDegreeBelow j b)) →
+      (∀ v ∈ V, ∑ r : Fin g × Bool, (tr (gn α β r) (e r) v - e r v) = 0) →
+      ∃ u : Fin g × Bool → Fin g × Bool → c.F → ℂ_[p],
+        (∀ r s : Fin g × Bool, u r s ∈ QuotientBidegreeFunctionals p c.ρ V (TotalAndWeightOneDegreeBelow (j + 1) b) ∧ u s r = -u r s) ∧
+        ∀ r : Fin g × Bool, ∀ v ∈ V, e r v = ∑ s : Fin g × Bool, (tr (gn α β s) (u r s) v - u r s v)
+def HP_Cut : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    ∀ V : Subgroup c.F, Big V → ∀ j b : ℕ, NilpotentPartScalarOnKernel p c.ρ T l V (TotalAndWeightOneDegreeBelow (j + 1) b) → ExistsNilpotentPartFormula p c.ρ T l V (TotalAndWeightOneDegreeBelow j b)
+def DescentStep₂ : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    ∀ V V' : Subgroup c.F, IsOpenNormalOverN V → IsOpenNormalOverN V' → V' ≤ V →
+      ∀ (y : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p]) (j b : ℕ), PYy p c.ρ T l V' y (TotalAndWeightOneDegreeBelow j b) → PYy p c.ρ T l V y (TotalAndWeightOneDegreeBelow j b)
+def SquarefreeAnnihilatorOnKernel : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    ∀ V : Subgroup c.F, IsOpenNormalOverN V → ∀ j b n : ℕ,
+      KillsKernelOnBidegrees p c.ρ V (TotalAndWeightOneDegreeBelow j b) (PP (T - DifferenceContractionEnd l) n) → NilpotentPartScalarOnKernel p c.ρ T l V (TotalAndWeightOneDegreeBelow j b)
+def VanishingOnLevels : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    ∀ n b : ℕ, (∀ V : Subgroup c.F, IsOpenNormalOverN V → ExistsNilpotentPartFormula p c.ρ T l V (TotalAndWeightOneDegreeBelow n b)) →
+      ∀ V : Subgroup c.F, IsOpenNormalOverN V → Van p c.ρ V n b (PP (T - DifferenceContractionEnd l) (b + 1))
+def TwoOperatorsStep : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    ∀ V : Subgroup c.F, IsOpenNormalOverN V → IsFiniteOrderOperator p c.ρ V 2 1 (PP (T - DifferenceContractionEnd l) 2) ∧
+      ((∀ j : ℕ, Van p c.ρ V j 1 (PP (T - DifferenceContractionEnd l) 2)) → IsFiniteOrderOperator p c.ρ V 3 2 (PP (T - DifferenceContractionEnd l) 3))
+def TensorStep : Prop := ∀ (K ι : Type) [Field K] [CharZero K] [Fintype ι] [DecidableEq ι] (π : Equiv.Perm ι) (ε : ι → K)
+    (n : ℕ) (μ : ι → ι → ι → ι → MvPolynomial ι K) (ρ : ι → MvPolynomial ι K), 4 ≤ Fintype.card ι → n ≤ 2 →
+    (∀ r : ι, π (π r) = r ∧ ε r ≠ 0 ∧ ε (π r) = -ε r ∧ ρ r = MvPolynomial.C (ε r) * MvPolynomial.X (π r)) →
+    (∀ r s i j : ι, (μ r s i j).IsHomogeneous n ∧ μ s r i j = -μ r s i j ∧ μ r s j i = -μ r s i j) →
+    (∀ r s t i j : ι, ρ t * μ r s i j + ρ r * μ s t i j + ρ s * μ t r i j = 0) →
+    (∀ r s i j k : ι, MvPolynomial.X k * μ r s i j + MvPolynomial.X i * μ r s j k + MvPolynomial.X j * μ r s k i = 0) →
+    (∀ s i j : ι, ∑ r : ι, MvPolynomial.X r * μ r s i j = 0) →
+    ∃ κ : K, (n = 2 ∨ κ = 0) ∧ ∀ r s i j : ι, μ r s i j = MvPolynomial.C κ *
+      (ρ s * ((if r = i then MvPolynomial.X j else 0) - if r = j then MvPolynomial.X i else 0) -
+        ρ r * ((if s = i then MvPolynomial.X j else 0) - if s = j then MvPolynomial.X i else 0))
+def HighVanishingOperatorZero : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (V : Subgroup c.F), Big V →
+    ∀ (a b : ℕ) (O : Module.End ℂ_[p] (c.F → ℂ_[p])), IsFiniteOrderOperator p c.ρ V a b O → Van p c.ρ V (a + 1) b O →
+    ∀ j : ℕ, KillsKernelOnBidegrees p c.ρ V (TotalAndWeightOneDegreeBelow j b) O
+def VanishingOperatorIsForm : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (V : Subgroup c.F), Big V →
+    ∀ (a b : ℕ) (O : Module.End ℂ_[p] (c.F → ℂ_[p])), IsFiniteOrderOperator p c.ρ V a b O → Van p c.ρ V a b O → Kap p c.ρ V a b O
+def AuxiliaryLinearStatement : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (V V' : Subgroup c.F), Big V → IsOpenNormalOverN V' → V' ≤ V →
+    ∀ (a : ℕ) (κ : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p]), SupportedInBidegrees p c.ρ V {d | d.1 + d.2 = a} κ →
+    (∀ f ∈ QuotientBidegreeFunctionals p c.ρ V (TotalAndWeightOneDegreeBelow (a + 2) 1), ∀ z ∈ AbelianisationKernel p V', DifferenceContractionEnd κ f z = 0) →
+    ∀ m : c.F → ℂ_[p], (fun v : V => m v) ∈ Mon p c.ρ V (a, 0) → κ m = 0
+def DegreeTwoFormVanishes : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    (∀ V : Subgroup c.F, IsOpenNormalOverN V → ExistsNilpotentPartFormula p c.ρ T l V (TotalDegreeBelow 2)) →
+    (∀ V : Subgroup c.F, Big V → Kap p c.ρ V 2 1 (PP (T - DifferenceContractionEnd l) 2)) →
+    ∀ V : Subgroup c.F, Big V → KillsKernelOnBidegrees p c.ρ V (TotalAndWeightOneDegreeBelow 4 1) (PP (T - DifferenceContractionEnd l) 2)
+def DegreeThreeFormVanishes : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    ∀ V : Subgroup c.F, Big V → KillsKernelOnBidegrees p c.ρ V (TotalAndWeightOneDegreeBelow 5 1) (PP (T - DifferenceContractionEnd l) 2) →
+    Kap p c.ρ V 3 2 (PP (T - DifferenceContractionEnd l) 3) → KillsKernelOnBidegrees p c.ρ V (TotalAndWeightOneDegreeBelow 5 2) (PP (T - DifferenceContractionEnd l) 3)
+def LeadingFormRealization : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (V : Subgroup c.F), IsOpenNormalOverN V →
+    ∀ (g : ℕ) (α β : Fin g → V), Gen p c.ρ V g α β → ∀ (n : ℕ) (τ : List (Fin g × Bool) → ℂ_[p]), n ≤ 4 →
+    (∀ u v : List (Fin g × Bool), u.length + v.length + 2 = n →
+      ∑ i : Fin g, (τ (u ++ (i, false) :: (i, true) :: v) - τ (u ++ (i, true) :: (i, false) :: v)) = 0) →
+    ∃ f ∈ Pol p V (n + 1), FactorsThroughCuspQuotient f ∧ (0 < n → f 1 = 0) ∧
+      ∀ u : List (Fin g × Bool), u.length = n → SenOperatorTraceBound.dif (u.map (gn α β)) f = τ u
+def DerivationStep : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ V : Subgroup c.F, IsOpenNormalOverN V → ∀ j : ℕ, ∀ f ∈ Pol p V j, FactorsThroughCuspQuotient f →
+      (f ∈ Submodule.span ℂ_[p] {e : c.F → ℂ_[p] | e ∈ Pol p V j ∧ FactorsThroughCuspQuotient e ∧ ∃ k : ℕ, e ∈ T.maxGenEigenspace (k : ℂ_[p])}) ∧
+      (T - SemisimplePart T) f ∈ Pol p V j ∧ FactorsThroughCuspQuotient ((T - SemisimplePart T) f) ∧ (T - SemisimplePart T) f 1 = 0 ∧
+      ((∀ v ∈ V, f v = 0) → ∀ v ∈ V, (T - SemisimplePart T) f v = 0) ∧
+      (∀ u ∈ V, ∀ v ∈ V, (T - SemisimplePart T) f (u * v) =
+        (T - SemisimplePart T) (fun y : c.F => f (y * v)) u + (T - SemisimplePart T) (fun y : c.F => f (u * y)) v) ∧
+      ∀ j' : ℕ, ∀ f' ∈ Pol p V j', FactorsThroughCuspQuotient f' → (T - SemisimplePart T) (f * f') = (T - SemisimplePart T) f * f' + f * (T - SemisimplePart T) f'
+def DepthFourInner : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    ∀ V : Subgroup c.F, Big V → ExistsNilpotentPartFormula p c.ρ T l V (TotalDegreeBelow 2) → ExistsNilpotentPartFormula p c.ρ T l V (TotalAndWeightOneDegreeBelow 4 1) →
+      ExistsNilpotentPartFormula p c.ρ T l V (TotalAndWeightOneDegreeBelow 3 2)
+def AuxiliaryFinalStatement : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    ∀ V : Subgroup c.F, Big V → (∀ j : ℕ, ExistsNilpotentPartFormula p c.ρ T l V (TotalAndWeightOneDegreeBelow j 2)) →
+      ∃ y : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], ∀ j : ℕ, PYy p c.ρ T l V y (TotalAndWeightOneDegreeBelow j j)
+
+def DirectionFixedByOpenGroup : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    ∀ l : (c.F → ℂ_[p]) →ₗ[ℂ_[p]] ℂ_[p], IsLam p c.ρ l →
+    ∀ V : Subgroup c.F, Big V → NilpotentPartScalarOnKernel p c.ρ T l V (TotalAndWeightOneDegreeBelow 3 1) → ∀ φ ∈ FirstOrderJetsCompleteCurves.WeightHomsKillingCusps p c.ρ V 0,
+      ∃ H : Subgroup (padicInertiaSubgroup p), IsOpen (H : Set (padicInertiaSubgroup p)) ∧ ∀ σ ∈ H, ∀ m : c.F → ℂ_[p], (∀ v : V, m v = φ v) →
+        σ • l m = l m
+
+def AllJetsFromDepthThree : Prop := ∀ (B : ClosedSurfaceGroupGalois.L0.Base p) (c : ClosedSurfaceGroupGalois.L0.Cap p B) (T : Module.End ℂ_[p] (c.F → ℂ_[p])), IsOneCuspSenDerivative p c T →
+    O3 p c T → NilpotentPartOnAllJets p c.ρ T
+
+end
+end AbsoluteGrothendieck.DepthThreeToAllJets

@@ -1,0 +1,12 @@
+import Gln.Reciprocity.AllWeights.EtaleCohomology.WeightMonodromy.PadicFields
+import Gln.Reciprocity.AllWeights.EtaleCohomology.DelignePurity.Main
+
+noncomputable section
+
+open AlgebraicGeometry
+
+namespace ReciprocityAllWeights.EtaleCohomologyOfVarieties
+
+theorem weightMonodromyConjecture : OverPAdicFields := overPAdicFields delignePurity
+
+end ReciprocityAllWeights.EtaleCohomologyOfVarieties

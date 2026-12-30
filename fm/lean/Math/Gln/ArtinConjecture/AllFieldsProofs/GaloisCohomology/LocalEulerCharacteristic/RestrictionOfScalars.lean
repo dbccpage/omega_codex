@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.AllFieldsProofs.GaloisCohomology.LocalEulerCharacteristic.RestrictionTateDual
+set_option autoImplicit false
+
+theorem ArtinGalois.TateEulerLimit.restrictScalarsEulerAllPrimes_holds : ArtinGalois.TateEulerLimit.RestrictScalarsEulerAllPrimes := by
+  unfold ArtinGalois.TateEulerLimit.RestrictScalarsEulerAllPrimes
+  intro q _
+  exact ArtinGaloisProofs.CohomologyRestrictScalars₂.resE_holds

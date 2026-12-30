@@ -44,10 +44,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16801. Recovered claim (medium value): convention_price: on odd triangle 8/8 vertex relabelings preserve holonomy 1 (pointwise_parity_blind) while 32/64 half-edge slot relabelings flip parity (slot_toggles_parity) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.5 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f4f1bd0195785461d65314996ed45ddd4364a7f122711c293ba1568d1f7cb462",
+  "statement_sha256": "32dffd5a02951f3473397f7d4bb58e6afeea6d8e1a4056c3217daeddf2004400",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -86,7 +86,7 @@
       "statement_sha256": "bdbb35633091f536387b89217a8b27175f2432aa2e4bda719fb5c4ad177c9fbd"
     },
     "rationale": "The archived convention comparison distinguishes eight unchanged vertex choices from 32 parity flips under independent slot choices.",
-    "reviewed_statement_sha256": "f4f1bd0195785461d65314996ed45ddd4364a7f122711c293ba1568d1f7cb462",
+    "reviewed_statement_sha256": "32dffd5a02951f3473397f7d4bb58e6afeea6d8e1a4056c3217daeddf2004400",
     "slug": "odd-triangle-holonomy-preservation-and-slot-flip-counts",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

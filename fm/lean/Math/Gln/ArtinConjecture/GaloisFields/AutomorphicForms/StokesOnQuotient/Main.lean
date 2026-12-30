@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.StokesOnQuotient.ExactFormPairing
+set_option autoImplicit false
+
+theorem ArtinGalois.QuotientStokesForms.quotientStokesOfDivergence_holds : ArtinGalois.QuotientStokesForms.QuotientStokesOfDivergence := by
+  unfold ArtinGalois.QuotientStokesForms.QuotientStokesOfDivergence
+  intro hDiv
+  exact ArtinGaloisProofs.SlabStokes.stokes_quotient_of_compact_support (ArtinGaloisProofs.SlabStokes.compact_support_stokes_of_divergence hDiv)

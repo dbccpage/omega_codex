@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.GodementJacquetLocal.RamifiedLocalSeries
+set_option autoImplicit false
+
+theorem ArtinGalois.HeckeEigenStandardLevel.stdD_holds : ArtinGalois.HeckeEigenStandardLevel.StandardCharacterSelfDualMeasure := by
+  unfold ArtinGalois.HeckeEigenStandardLevel.StandardCharacterSelfDualMeasure
+  exact ArtinGaloisProofs.LocalZetaFourier.stdD
+
+theorem ArtinGalois.HeckeEigenStandardLevel.locT_holds : ArtinGalois.HeckeEigenStandardLevel.LocalSeriesFunctionalEquation := by
+  unfold ArtinGalois.HeckeEigenStandardLevel.LocalSeriesFunctionalEquation
+  exact ArtinGaloisProofs.LocalZetaFourier.locT

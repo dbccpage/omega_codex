@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.UniformModerateGrowth.OpenLevel
+import Gln.ArtinConjecture.GaloisFields.Adeles.OpenLevel.Main
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.Mo.smoothOfGoodTransportClaim_holds : ArtinGalois.AutomorphicHeckeAnalysis.Mo.SmoothOfGoodTransportClaim := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.Mo.SmoothOfGoodTransportClaim
+  exact ArtinGaloisProofs.ArchimedeanOneParameterSmoothness.smoothOfGoodTransport_of ArtinGalois.AutomorphicHeckeAnalysis.LevelSubgroupOpen.levelNeighbourhoodOpen_holds

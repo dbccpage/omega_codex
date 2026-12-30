@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.FunctionFieldHomomorphisms.Part01
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerDatum.Normalization
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.FrobeniusNormalization.Main
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerDatum.Kernel
+
+namespace PadicSections
+namespace G
+
+theorem existsKummerDatumNormalisation_holds : ExistsKummerDatumNormalisation := existsKummerDatumNormalisation_of twistsDifferByFrobenius_holds kummerZeroIffTrivialFamily_holds
+
+theorem kummerDatum_block_holds : BlockP := blockP_of_existsKummerDatumNormalisation existsKummerDatumNormalisation_holds
+
+end G
+end PadicSections

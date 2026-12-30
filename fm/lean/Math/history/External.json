@@ -1,0 +1,18 @@
+{
+  "files": {
+    "External/13.lean": {"blob": "249f70c724ac428fc5663376786cd53b36b1f6ee", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/23.lean": {"blob": "6e3d4f42e066f7d4de45b44f2cebdc0bf2fc9c85", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/35.lean": {"blob": "f2e9ec07c9cf3da57a6a8898bc446b23f9b5f7cc", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/4.lean": {"blob": "d90468e8d7b86773724806200d5f9a0d32ec7a23", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/Complexity.lean": {"blob": "9371e7702155d651bbd32ccff3e3bddf4146dcc6", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/Measurement.lean": {"blob": "3bec85a8426ce44b08f7aaed88d553e5665a7180", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/P450GroundEnergy.lean": {"blob": "5aecd829d7c70e270076225c755922b5de1869b4", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/PartialDensityOperator.lean": {"blob": "aa1102eaa773844e11409c0478e4b21ef3636315", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/PvsNP.lean": {"blob": "aeda4d0e7971ac918f3d3eefc658ae395d6a2906", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/ResourceCounting.lean": {"blob": "1a0a49ebbe77716c95941f9c849c738e85059bc9", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/RiemannHypothesis.lean": {"blob": "d61564428c03040e5d0161bc03721333dabdea19", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/Semantics.lean": {"blob": "c93bd9ea7abf9cce9182e6273282e57e189fdbab", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__Grover__Verification.lean": {"blob": "6ac0a2e04527ef1f50e4cf99d74fb15244bac4af", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "External/external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__QFT__Verification.lean": {"blob": "915ba62e2c2651a68557d8be43bbbaf518fe677a", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
+  }
+}

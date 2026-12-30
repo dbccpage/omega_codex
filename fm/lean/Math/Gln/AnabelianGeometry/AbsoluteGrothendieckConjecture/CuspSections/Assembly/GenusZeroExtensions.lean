@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MarkedGroupsManyCusps.Assembly.ProvedStatements
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.Main
+namespace AbsoluteGrothendieck.TruncatedMagnusSeries.Top
+variable (p : ℕ) [Fact p.Prime]
+
+theorem markedExtensionGenusZero_holds : AbsoluteGrothendieck.InertiaProjectiveLifting.MarkedExtensionGenusZero p :=
+  AbsoluteGrothendieck.InertiaProjectiveLifting.markedExtensionGenusZero_of_marked_actions p (AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.Top.genus_zero_weights_zero_one p)
+    (AbsoluteGrothendieck.MagnusFoxCusps.Top.conditionDOfWCuspidal_of_openSubgroupType p (AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.Top.open_subgroup_type_with_cusps p) (AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.Top.cusp_group_conditions_imply p))
+
+end AbsoluteGrothendieck.TruncatedMagnusSeries.Top

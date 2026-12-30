@@ -1,0 +1,116 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.TraceConstant
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyComplexes.RankBound
+import Gln.ArtinConjecture.GaloisFields.Statements.LevelComparison.Hypotheses
+import Gln.ArtinConjecture.GaloisFields.Statements.LevelComparison.SymmetricOperators
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalLemmas.JacquetModules
+import Gln.ArtinConjecture.GaloisFields.Statements.LevelComparison.FinitenessAndHeckeHomomorphism
+import Gln.ArtinConjecture.GaloisFields.Statements.LevelComparison.LocalHeckeAction
+import Gln.ArtinConjecture.GaloisFields.Statements.LevelComparison.ConvolutionOperators
+import Gln.ArtinConjecture.GaloisFields.Statements.LevelComparison.InvariantPolynomials
+import Gln.ArtinConjecture.GaloisFields.Statements.LevelComparison.AffineWeylProduct
+import Gln.ArtinConjecture.GaloisFields.Statements.LevelComparison.HeckeProductConvolution
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.HypothesisImplications
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.HypothesisReductions
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyComplexes.GaloisStableLevels
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.FibreComparison
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.LimitIsomorphism
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.UniformLevel
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.LevelLoweringOperators
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.LevelInclusion
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.FreeModel
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.FreeResolution
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.Operators
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.CoefficientChange
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.Shapiro
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.CountFiniteOrderCharacters
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.LocalSelections
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.CountGenericTwist
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalLemmas.PrincipalSeriesPairs
+import Gln.ArtinConjecture.GaloisFields.Statements.PrincipalSeries.Main
+import Gln.ArtinConjecture.GaloisFields.Statements.Whittaker.Shalika
+import Gln.ArtinConjecture.GaloisFields.Statements.Whittaker.GlobalIntegrals
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.FlathHypothesis
+import Gln.ArtinConjecture.GaloisFields.Statements.AutomorphicHypotheses.MultiplicityOneBaseChange
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.HeckeOperators
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.Integrality
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.IntegralCohomologyLattice
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.FiniteModelHecke
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.UniformLevel
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.LevelDescent
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.HeckeIrreducibilityTrace
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.OccurrenceFiniteOrderPoints
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.AlgebraicCentralCharacter
+import Gln.ArtinConjecture.GaloisFields.Statements.TotallyComplexFields.HighestWeightData
+import Gln.ArtinConjecture.GaloisFields.Statements.TotallyComplexFields.TopAssembly
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.CochainTensorDecomposition
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.HypothesesConjunction
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyModel.WeightSumZeroFixedRank
+import Gln.ArtinConjecture.GaloisFields.Statements.TotallyComplexFields.GeneralLinearGeometry
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyModel.SphericalEigenvectorAnyLevel
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyModel.EigenclassPairing
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyModel.NonEisensteinEigenclasses
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyModel.CompactRepresentatives
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyModel.PairingHeckeAdjoint
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.FiniteModelGalois
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.NaturalModelGalois
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.LevelMatching
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.LevelLowering
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.OperatorsOverCoefficientRings
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.NaturalityAndBaseChange
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.AdelicGaloisExtension
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.GaloisOperators
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.OccurrenceAndCuspidalPoints
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.DegreeDecomposition
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.BernsteinBlockIdempotent
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.BiinvariantBlockIdempotent
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.LocalHeckeOperator
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.UnramifiedHeckeOperator
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.LocalOperatorCount
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.SphericalAndToral
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.OperatorComparison
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.OperatorComparisonModel
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.FiniteModelWithOperators
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.HeckeLine
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.HeckeOperatorsLocalGlobal
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.LevelZeroFibre
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.LevelZeroComparison
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.FiniteModelCases
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.NaturalFiniteModelCases
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.IntegralFormControl
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.HighestWeight
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.FiniteModel
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.QuotientFibres
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.NaturalModel
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.WeightComparison
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyHypotheses.LocalTrace
+import Gln.ArtinConjecture.GaloisFields.Statements.HidaFamilies.AdmissibleLoci
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalModels.MatrixModels
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalModels.MinimalModels
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalModels.SummandOverLocalRing
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalModels.UniquenessAndRelations
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalModels.LimitAndHecke
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyComplexes.ComparisonAndCount
+import Gln.ArtinConjecture.GaloisFields.Families.Statements.LevelSets
+import Gln.ArtinConjecture.GaloisFields.Statements.TotallyComplexFields.CuspidalCohomology
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.CohomologyEmbedding
+set_option autoImplicit false
+namespace ArtinGalois.Fam
+def AsmCanN : Prop := ArtinGalois.Fam.F8B_lev.LocalComponentIsotypic →
+  (∀ {B : Base} (D : Datum B), ArtinGalois.CuspidalCohomologyInputs.P2c D ∧ ArtinGalois.CuspidalCohomologyInputs.BottomDegreeDescription D) →
+  ArtinGalois.GlobalWhittakerIntegral.Basics →
+  ArtinGalois.Fam.LocalParameterExistsUnique →
+  ArtinGalois.Fam.SatakeIffUnramifiedParameter →
+  LocalCorrespondence.LLC →
+  (∀ {B : Base} (D : Datum B), ArtinGalois.CuspidalCohomologyInputs.BottomDegreeDescription D) →
+  ArtinGalois.ArchimedeanStandardDatum.InGt →
+  (∀ (B : Base) (D : Datum B), ArtinGalois.CuspidalCohomologyInputs.EigensystemIsIsobaric D) →
+  (∀ (B : Base) (D : Datum B), ArtinGalois.CuspidalCohomologyInputs.GaloisSignOnCohomology D) →
+  (∃ a ε r, LocalCorrespondence.IsLocalLanglandsData a ε r) →
+  ArtinGalois.Fam.BernIdemW →
+  ArtinGalois.Fam.NaturalFiniteModelLeviOperators →
+  ArtinGalois.Fam.NebentypusDataPinned →
+  ArtinGalois.Fam.ContrB →
+  ArtinGalois.Fam.UpNilpotentOnCochains →
+  ArtinGalois.Fam.NaturalFiniteCochainModel →
+  @CanHypTr canSpec ∧ @CanonEx canSpec
+end ArtinGalois.Fam

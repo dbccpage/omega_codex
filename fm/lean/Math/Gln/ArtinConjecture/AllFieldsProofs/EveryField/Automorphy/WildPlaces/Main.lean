@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.Automorphy.WildPlaces.Construction
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.Automorphy.WildPlaces.IntegersIntoFamily
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.Automorphy.WildPlaces.OrdinaryPrincipalSeries
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace ArtinAllFieldsProofs.EfAuto.fa
+
+theorem ordinaryAtOffPlaces_holds : ArtinAllFieldsProofs.EfAuto.AlgebraicModule.OrdinaryAtOffPlaces :=
+  ArtinAllFieldsProofs.EfAuto.WildPlacesOffBlockParts.join ArtinAllFieldsProofs.EfAuto.WildPlacesOffBlock.part1 ArtinAllFieldsProofs.EfAuto.WildPlacesOffBlock.part2 ArtinAllFieldsProofs.EfAuto.WildPlacesOffBlock.part3
+
+end ArtinAllFieldsProofs.EfAuto.fa

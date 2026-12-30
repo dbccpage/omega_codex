@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24551. Recovered claim (low value): Attributed graph morphisms form a category (comp_identity, identity_comp, comp_assoc) and injective morphisms are left-cancellable. Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), comp_assoc, injective_left_cancel. A check exists (woland/ConcreteHintDPO.lean:comp_assoc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "b9bfedad91387e47b5f2fc189c8eb76c6e7babe36335e11fea0c8d505cd3a8bf",
+  "statement_sha256": "e07ea22c0b539f31f7eed0ca90bee37b582f42f9b8fb78e5611818f0bcafb417",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -60,7 +60,7 @@
   "taxonomy_review": {
     "matching_source": "DER-24551",
     "rationale": "Inherited subject classification from discharged source DER-24551.",
-    "reviewed_statement_sha256": "b9bfedad91387e47b5f2fc189c8eb76c6e7babe36335e11fea0c8d505cd3a8bf",
+    "reviewed_statement_sha256": "e07ea22c0b539f31f7eed0ca90bee37b582f42f9b8fb78e5611818f0bcafb417",
     "slug": "attributed-graph-morphism-category",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

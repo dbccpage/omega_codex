@@ -1,0 +1,35 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocallySymmetricSpaces.CombinatorialPoincareDuality
+import Gln.ArtinConjecture.GaloisFields.Topology.PoincareDuality.OfFundamentalChain
+import Gln.ArtinConjecture.GaloisFields.Combinatorics.OrderedSubdivision.GenericOrderedFan
+import Gln.ArtinConjecture.GaloisFields.Combinatorics.OrderedSubdivision.Main
+import Gln.ArtinConjecture.GaloisFields.Topology.ConeFan.Main
+import Gln.ArtinConjecture.GaloisFields.Topology.ConeFan.ProperActionOnRays
+import Gln.ArtinConjecture.GaloisFields.Topology.ComponentFans.Main
+import Gln.ArtinConjecture.GaloisFields.Topology.FanTriangulation.Main
+import Gln.ArtinConjecture.GaloisFields.Topology.TruncationTriangulation.Main
+import Gln.ArtinConjecture.GaloisFields.Assembly.FundamentalChain.Triangulation
+import Gln.ArtinConjecture.GaloisFields.Assembly.FundamentalChain.Existence
+import Gln.ArtinConjecture.GaloisFields.MeasureTheory.FundamentalDomains.SlabUnfolding
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeHomology.RelativeCycle
+import Gln.ArtinConjecture.GaloisFields.Lattices.MahlerCriterion.CompactTruncation
+import Gln.ArtinConjecture.GaloisFields.Topology.FundamentalChain.OrbitCombinatorics
+import Gln.ArtinConjecture.GaloisFields.Topology.TruncationTriangulation.OrientationInvariance
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.CombinatorialPoincareFromFan
+
+theorem combinatorialPoincareDualityOfFundChain_holds : ArtinGalois.CombinatorialPoincareFromFan.CombinatorialPoincareDualityOfFundChain := by
+  unfold ArtinGalois.CombinatorialPoincareFromFan.CombinatorialPoincareDualityOfFundChain
+  exact ArtinGaloisProofs.IntersectionSignPoincareDuality.combinatorialPoincareDuality_of_fund
+
+theorem combinatorialPoincareDualityOfFanRays_holds : ArtinGalois.CombinatorialPoincareFromFan.CombinatorialPoincareDualityOfFanRays := by
+  unfold ArtinGalois.CombinatorialPoincareFromFan.CombinatorialPoincareDualityOfFanRays
+  intro hP
+  exact ArtinGaloisProofs.IntersectionSignPoincareDuality.combinatorialPoincareDuality_of_fund (ArtinGalois.FundamentalChainSplit.fundamentalChain_of_parts_holds
+    (ArtinGalois.SmallTriangulationOrientation.tJoin_holds
+      (ArtinGalois.NeighbourhoodTriangulation.geometryOfNeighbourhoodTriang_holds (ArtinGalois.LoewnerFineOrderedFan.triangulation_of_orderedFan_holds (ArtinGalois.FineOrderedFan.componentFan_holds
+        (ArtinGalois.OpenConeFanExistence.cFanJ2_holds (ArtinGalois.OrderedFanSubdivision.oFanGenJ_holds hP ArtinGalois.OrderedFanSubdivision.ordSub_holds) ArtinGalois.OpenConeFanExistence.stabRaysProper_holds))))
+      ArtinGalois.SmallTriangulationOrientation.comb_holds ArtinGalois.SmallTriangulationOrientation.orientInv_holds ArtinGalois.FundamentalChainSplit.truncCpt_holds)
+    ArtinGalois.FundamentalChainSplit.unfold_holds ArtinGalois.FundamentalChainSplit.relCycle_holds)
+
+end ArtinGalois.CombinatorialPoincareFromFan

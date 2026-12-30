@@ -1,0 +1,11 @@
+import Gln.Functoriality.SmallRank.GaloisRepresentations.UnitaryGroups.FromShimuraVariety
+import Gln.Functoriality.SmallRank.AutomorphicForms.WeightCongruences.TypeOperator
+import Gln.Functoriality.SmallRank.Assembly.UnitaryShimuraVariety.Main
+import Gln.Functoriality.SmallRank.AutomorphicForms.DefiniteUnitaryGroups.ExistenceClauses
+import Gln.Functoriality.SmallRank.Adeles.AlgebrasWithInvolution.HyperspecialFrame
+import Gln.Functoriality.SmallRank.ClassFieldTheory.CyclicExtensions.PrescribedQuadraticCharacter
+namespace UnitarySimilitudeShimura
+theorem galoisRepWeightZeroUnitary_of_cohomology (hc : HasCoh) : GaloisRepWeightZeroUnitary := galoisRepWeightZeroUnitary_of_shimuraVariety₂ hc UnitaryShimuraModels.shVar
+theorem galoisRepOfCuspidalGL_main (hc : HasCoh) (ub : UnitaryBaseChangeInputs) (i : AutomorphicTensorProduct.In) : GaloisRepOfCuspidalGL :=
+  galoisRep_cuspidal_GL_of_unitary (galoisRepWeightZeroUnitary_of_cohomology hc) ub (TameTaylorWilesSystems.localJacquetLanglands_of_type UnitaryBaseChange.exists_hyperspecial_frame_inert) i AutomorphicTensorProduct.fl
+end UnitarySimilitudeShimura

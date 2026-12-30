@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_o_e: O does not imply E (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "474d7cc0622dbd40a90a7f802fdcd3e44dbea34ce5d2b0eed4ec4afbf8500580",
+  "statement_sha256": "ca1361b0f2f9a26bf7059bd356793ab5a226743393c3deeb28f5f58071c4dced",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The merged fixture has a one-way asserted edge and a supplied operation that identifies the endpoints.",
-    "reviewed_statement_sha256": "474d7cc0622dbd40a90a7f802fdcd3e44dbea34ce5d2b0eed4ec4afbf8500580",
+    "reviewed_statement_sha256": "ca1361b0f2f9a26bf7059bd356793ab5a226743393c3deeb28f5f58071c4dced",
     "slug": "one-way-edge-does-not-force-irreducibility",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.TruncationTail.IntegratedBound
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.Pt.xTail_holds : ArtinGalois.AutomorphicHeckeAnalysis.Pt.ContourShiftTailInput :=
+  ArtinGaloisProofs.MeanTailBound.truncation_tail_of_pieces ArtinGaloisProofs.MeanTailBound.pointwise_tail_bound_holds ArtinGaloisProofs.MeanTailBound.tailBound_holds

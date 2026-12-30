@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalMeans.UniquenessStatement
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LocalUniqueness.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.SpecialWhittaker.Existence
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.LocalUniquenessRestated.locUniqP_holds : ArtinGalois.AutomorphicHeckeAnalysis.LocalUniquenessRestated.LocUniqP :=
+  ArtinGalois.AutomorphicHeckeAnalysis.LocalUniquenessOfSpecial.locUniqQ_holds ArtinGalois.AutomorphicHeckeAnalysis.SpecialWhittakerExistence.specEx_holds

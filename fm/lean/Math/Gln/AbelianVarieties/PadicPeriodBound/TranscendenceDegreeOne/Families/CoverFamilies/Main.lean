@@ -1,0 +1,7 @@
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.CoverFamilies.Blocks
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.CoverFamilies.Domination
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.CoverFamilies.NearModules
+
+namespace TranscendenceDegreeOne.E
+theorem family_blocks_holds : FamilyBlocksStatement := blk_of coverFamily_domination (@nearModules_of_domination (@independentMultiplesContained_holds) coverFamily_domination) (@nearModules_statement_holds)
+end TranscendenceDegreeOne.E

@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorRankOne.DifferenceQuotients.Cauchy
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorRankOne.GammaModules.NormConvergence
+
+namespace AbsoluteGrothendieck.SenOperatorRankOne.DifferenceQuotients
+
+open AbsoluteGrothendieck.SenOperatorRankOne.Stmt
+
+theorem cocycle_deriv_exists : cocycleDerivExists := AbsoluteGrothendieck.SenOperatorRankOne.A.cocycle_deriv_exists_of_cauchy diffQuotCauchy_holds
+
+theorem diffQuotNormConvergence_holds : diffQuotNormConvergence := AbsoluteGrothendieck.SenOperatorRankOne.A.S2n_of diffQuotCauchy_holds
+
+end AbsoluteGrothendieck.SenOperatorRankOne.DifferenceQuotients

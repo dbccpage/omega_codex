@@ -1,0 +1,19 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.GeometricTower.Reduction
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.GeometricTower.FrobeniusLift
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.GeometricTower.TowerStability
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.GeometricTower.FrobeniusRestriction
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.GeometricTower.FunctionField
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.GeometricTower.ArtinFixedField
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.InertiaKernel.Main
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.Openness.Main
+
+namespace PadicSections
+namespace G
+
+theorem existsTowerSetup_of2 (hH : PlacesOverFiniteNonempty) (hO : ExistsIntegralOrder) : FunctionFieldLFunctionRoots.ExistsTowerSetup :=
+  existsTowerSetup_of (existsStableFunctionField_of stableFieldGaloisConstruction_holds adjoinIsFunctionField_holds hH) towerStableUnderGroup_holds
+    restrictsToFrobenius_holds existsFrobeniusLift_holds hO normalizedRepTrivialOverTower_holds towerRepOpenKernels_holds openSubgroupHasFiniteIndex_holds
+
+end G
+end PadicSections

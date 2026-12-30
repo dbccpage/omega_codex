@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SliceSquareIntegrability.Statement
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.Sv.j2_holds : ArtinGalois.AutomorphicHeckeAnalysis.Sv.J2 := ArtinGaloisProofs.SliceL2Bound.j2_of_l1 ArtinGaloisProofs.SliceL2Bound.adelicWeightL1Bound_holds

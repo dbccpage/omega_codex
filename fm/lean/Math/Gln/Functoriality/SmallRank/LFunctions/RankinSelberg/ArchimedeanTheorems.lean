@@ -1,0 +1,12 @@
+import Gln.Functoriality.SmallRank.LFunctions.RankinSelberg.Main
+import Gln.Functoriality.SmallRank.LFunctions.RankinSelbergUnfolding.ArchimedeanInequality
+import Gln.Functoriality.SmallRank.LFunctions.RankinSelbergUnfolding.KernelWhittakerBounds
+import Gln.Functoriality.SmallRank.LFunctions.RankinSelbergGeneric.FinitePlaces
+import Gln.Functoriality.SmallRank.LFunctions.GodementJacquet.ExactConstant
+import Gln.Functoriality.SmallRank.LFunctions.RankinSelbergPoles.ArchimedeanWhittaker
+namespace RankinSelbergTheory.Main
+theorem unfoldingModerateGrowth₂ : ArchimedeanWhittakerTheory.UnfoldingModerateGrowth := UnfoldingMajorant.unfoldingModerateGrowth_holds
+theorem asmG : ArchimedeanWhittakerTheory.CommonIntegralsOfBorelEisenstein := GenericDualIntegral.asmG_of_kernelUnfolding UnfoldingMajorant.kernelUnfolding_holds
+theorem exactGodementJacquetGamma_arch : ArchimedeanWhittakerTheory.ExactGodementJacquetGamma := GodementJacquetExactConstant.exactGodementJacquetGamma_holds
+theorem poleG2 : PoleAnalysis.PoleG2 := PoleAnalysis.poleG2
+end RankinSelbergTheory.Main

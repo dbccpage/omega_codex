@@ -1,0 +1,21 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionOne.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionOne.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionFive.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionThree.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionFour.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionEight.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionEight.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionEight.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionSeven.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionSeven.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionEight.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionSix.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionSix.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionFive.Part03
+
+namespace ProPGrothendieck.ProPGrothendieckLemmas
+open ProPGrothendieck.AbsoluteGenusZero.N.Pf
+theorem sectionFive_lemma1 : ObstructionBilinear := obstructionBilinear_of hL1 hL3 hO2 shortPathIntegrals_holds legendreCurveClaim_holds
+theorem p0_all : P0 := p0_of torsionRankAndQuaternionAction_holds up_holds
+theorem q8_pre (en : ObstructionVanishes) : Q8 := q8_of up_holds sk_holds (liftsAndTerms_of_obstructionBilinear sectionFive_lemma1) (latticesFilledClaim_of_pushPull (pushPullClaim_of_pullIsPullback up_holds auxiliaryReduction_holds)) (r2_of sectionFive_lemma1 torsionRankAndQuaternionAction_holds up_holds p0_all) (r3_of sectionFive_lemma1 torsionRankAndQuaternionAction_holds up_holds p0_all) en
+end ProPGrothendieck.ProPGrothendieckLemmas

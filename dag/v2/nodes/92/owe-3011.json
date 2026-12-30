@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-704. Among unordered one-way structures, d2 is initial (d2_initial_unordered_oneway). Source: dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N17.",
-  "statement_sha256": "d2294f2e6fd58b5230519b720a94772db2817bc3d4388b17649e1e8960e11ed4",
+  "statement_sha256": "b07abcac1ab45517788a8d15026439816b47f2c7db86b3154eeced822c7424a2",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "8c43c4e65d1a91dbc97f9cd34350b2b056582033712f0d2e09c83835922677b4"
     },
     "rationale": "Within the one-way comparison class, any unordered arrow keeps the orientation, so the specified pair has the initial-map property.",
-    "reviewed_statement_sha256": "d2294f2e6fd58b5230519b720a94772db2817bc3d4388b17649e1e8960e11ed4",
+    "reviewed_statement_sha256": "b07abcac1ab45517788a8d15026439816b47f2c7db86b3154eeced822c7424a2",
     "slug": "oriented-pair-initial-among-unordered-one-way-objects",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

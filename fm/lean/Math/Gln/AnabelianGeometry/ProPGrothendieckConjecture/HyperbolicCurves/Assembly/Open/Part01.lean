@@ -1,0 +1,26 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.Assembly.Unit
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.FormInjectivity
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.FormInjectivityAssembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.Continuity
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.TateWeightVectors
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.Averaging
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.SheetTrace
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.MaximumPrinciple
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.DivisibleClassesOpen
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.PolynomialCongruenceIntegers
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.NearbyPoints
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.RemovingZerosAndPoles
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.SheetRoots
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.CharacterExponential
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.FiniteZeros
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.DiscBounds.OneLevel.Main
+
+namespace ProPGrothendieck.HyperbolicCurves
+theorem j_R : RestrictionCompositionFormRules ∧ OrderOfZeroOfForms ∧ GaloisActionAndLayers ∧ WeightsZeroAndOne₂ ∧ GeneratorsAndCharacterOnLine := ⟨co_holds, orderOfZeroOfForms_holds, galoisActionAndLayers_holds, weightsZeroAndOne_holds, generatorsAndCharacterOnLine_of_galoisActionAndLayers co_holds galoisActionAndLayers_holds⟩
+theorem j_s0 : S0 := s0_of j_R
+theorem j_k0 : K0 := k0_of j_R st_holds j_s0 (s1p_of j_R j_s0) (s2p_of j_R j_s0) (s3_of j_R j_s0)
+theorem formInjectivity_statement_holds : LKg := formInjectivity_statement_of_vanishing_lemmas j_R unramifiedParameter_statement_holds (kf_of j_R) (vanishingOfVanishingNearOne_of_formRules j_R) (cl_of j_R j_s0) (independenceIsOpen_of j_R j_s0) (mv_of j_R j_s0 j_k0 (simpleZerosMoveContinuously_of j_R j_s0))
+theorem j_n0a : N0a := n0a_of j_n0k (towerLevels_of j_R j_i4 (g0_of j_R) formInjectivity_statement_holds)
+theorem openTargetMapsGeometric_and_centralizer : OpenTargetMapsGeometric ∧ OpenCurveCentralizerGeometric ∧ NPa := ⟨((geometric_statements_implications normalized_graph_source_group_holds conjugation_graph_holds).2.1 j_n0a).1, ((geometric_statements_implications normalized_graph_source_group_holds conjugation_graph_holds).2.1 j_n0a).2, subPadic_prime_set_corollary_one auxiliaryStatement_holds₃ subPadic_prime_set_holds j_n0a⟩
+end ProPGrothendieck.HyperbolicCurves

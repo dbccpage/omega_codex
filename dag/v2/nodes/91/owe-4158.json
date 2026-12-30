@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16759. Recovered claim (low value): adversarial_schema_codebase_spoofed_metadata_and_side_channel_audit: All-assignment spoofed-metadata collision and side-channel underallocation lower bounds on the 4-state stream `X = {s00, s01, s10, s11}` with `K = 4` injection classes `(benign_exec, prompt_override, tool_hijack, exfil_payload)`, s Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4998. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.adversarial_schema_codebase_spoofed_metadata_and_side_channel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "ca4e8c70a6537cf6e97ca62f6ec2bd04c6129c55e4efa84a3244d81fd2f3a734",
+  "statement": "Discharged by DER-16759. Recovered claim (low value): adversarial_schema_codebase_spoofed_metadata_and_side_channel_audit: All-assignment spoofed-metadata collision and side-channel underallocation lower bounds on the 4-state stream `X = {s00, s01, s10, s11}` with `K = 4` injection classes `(benign_exec, prompt_override, tool_hijack, exfil_payload)`, s Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4998. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.adversarial_schema_codebase_spoofed_metadata_and_side_channel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4a4ea0499917344b591d0aefebdc42047f1345765c1e44a8b2fc7229d2796a0b",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

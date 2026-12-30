@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part11.Preliminaries
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part11.Lemmas.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Main.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part20.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Sublemmas.Main
+
+namespace ProPGrothendieck.MotivicMarkedExtensions.T1.K
+theorem co_head : ProPGrothendieck.MotivicMarkedExtensions.T1.K.CriterionWithoutLocalClause ∧ ProPGrothendieck.MotivicMarkedExtensions.T1.K.ClosedSurfaceExamples := ⟨co_pre ProPGrothendieck.MotivicMarkedExtensions.T1.Top.c1_head.1 ProPGrothendieck.MotivicMarkedExtensions.CurveAtEachPlace.g_head.2.1 ProPGrothendieck.PlaceModelReduction.L.K.relativeDegree_all, closedSurfaceExamples_holds⟩
+end ProPGrothendieck.MotivicMarkedExtensions.T1.K

@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16748. Recovered claim (low value): boundary_quorum_codebase_mixing_and_quorum_masking_audit: Boundary-mixing and majority quorum-masking vs. exact fiber payload verification in a 3-module codebase (`pricing_quorum`, `tax_quorum`, `settlement_quorum`): 1. general pass-flag boundary-mixing & 2-of-3 quorum-masking laws: - If two codeb Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4367. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.boundary_quorum_codebase_mixing_and_quorum_masking_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5e11309864126b2f7efddf44ceedac634f4ea0433f84ba0daa0878ec692c0064",
+  "statement": "Discharged by DER-16748. Recovered claim (low value): boundary_quorum_codebase_mixing_and_quorum_masking_audit: Boundary-mixing and majority quorum-masking vs. exact fiber payload verification in a 3-module codebase (`pricing_quorum`, `tax_quorum`, `settlement_quorum`): 1. general pass-flag boundary-mixing & 2-of-3 quorum-masking laws: - If two codeb Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4367. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.boundary_quorum_codebase_mixing_and_quorum_masking_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "02df856f683ac70889dcee28f3994ef243334bd56c1b0d66b29a083f2985abf3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

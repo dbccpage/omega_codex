@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GaussFields.HyodoTheorem.LogDerivative.ApproximateForm
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GaussFields.FontaineTheta.SquareQuotientGaloisAction
+
+namespace AbsoluteGrothendieck.GaussFields.HyodoTheorem
+
+universe u
+
+theorem kummerLogDerivAlgebraicUnit_thm : kummerLogDerivAlgebraicUnit.{u} := kummerLogDerivAlgebraicUnit_of_pkg AbsoluteGrothendieck.GaussFields.H1.ainfModXiSqDataExists_holds
+
+theorem kummerLogDerivApprox_thm : kummerLogDerivApprox.{u} := kummerLogDerivApprox_of_pkg AbsoluteGrothendieck.GaussFields.H1.ainfModXiSqDataExists_holds
+
+theorem kummerLogDerivOfAxLemma_thm : kummerLogDerivOfAxLemma.{u} := kummerLogDerivOfAxLemma_of_pkg AbsoluteGrothendieck.GaussFields.H1.ainfModXiSqDataExists_holds
+
+end AbsoluteGrothendieck.GaussFields.HyodoTheorem

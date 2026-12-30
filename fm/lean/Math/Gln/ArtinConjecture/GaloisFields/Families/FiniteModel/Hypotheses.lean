@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CohomologyComparison.NaturalModelGalois
+import Gln.ArtinConjecture.GaloisFields.Statements.FiniteModel.UniformLevel
+import Gln.ArtinConjecture.GaloisFields.Statements.FreeQuotients.RetractData
+set_option autoImplicit false
+namespace ArtinGaloisProofs.ChainEndomorphismSymmetrisation
+export ArtinGalois.Fam.FiniteModelHeckeGalois (operator_isChainMap opX HasHeckeGaloisOperators OpUnifS OpenIS NaturalFiniteModelGalois)
+end ArtinGaloisProofs.ChainEndomorphismSymmetrisation

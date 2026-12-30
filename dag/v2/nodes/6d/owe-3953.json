@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Inferring F from I lowers response cost to 1 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md (sha256 857bac9b52cd), F section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a7042fe9e5fd1101fa4a54b95c3d31e4884399a572fd1a3f7237ceca05dab12b",
+  "statement_sha256": "aa3148e3c30dacf717675a3272625c521c8fb7fbd9f22033f84fc42ddecfe79b",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The alternate grammar lets one instance introduce its missing form. The quoted two-item lower bound uses the original separate form term.",
-    "reviewed_statement_sha256": "a7042fe9e5fd1101fa4a54b95c3d31e4884399a572fd1a3f7237ceca05dab12b",
+    "reviewed_statement_sha256": "aa3148e3c30dacf717675a3272625c521c8fb7fbd9f22033f84fc42ddecfe79b",
     "slug": "instance-inferred-form-reduces-separation-item-cost",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

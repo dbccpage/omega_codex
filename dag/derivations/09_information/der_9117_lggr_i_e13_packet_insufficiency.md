@@ -29,7 +29,7 @@ The 81-row comparison covers eight complete packets, 64 pairs, eight readout dec
 - [Exact source custody](der_9117/evidence/source_custody.json), [historical proof replay](../../../lean4/DerivationSources/N09Information/Der9117/Evidence/LegacyProofAudit.lean) and [original axiom log](der_9117/evidence/legacy_proof_audit.txt).
 - [Rust](../../../code/rust/math/information_theory/information/lggr_packet_insufficiency.rs), [mutation and custody checks](../../../code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs), [fixture](der_9117/evidence/comparison.tsv) and [Lean oracle](../../../lean4/DerivationSources/N09Information/Der9117/Evidence/E13Oracle.lean).
 - [Numerical execution](der_9117/evidence/numerical_execution.json), [validation](der_9117/evidence/validation.json), [author review](der_9117/evidence/author_review.md) and [gated receipt](../integration/verification/evidence/gated_execution_receipts/test_lggr_packet_insufficiency.json).
-- [Atlas](../../../atlas/documentation/claims_and_dag/atlas.md), [claim ledger](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9117), [DAG](../../derivation_dag.json) and [spine](../../codex_spine.json).
+- [Atlas](../../../atlas/000-ATLAS-DAG/atlas.md), [claim ledger](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-9117), [DAG](../../derivation_dag.json) and [spine](../../codex_spine.json).
 
 Historical replay includes the complete original E12 prerequisite proof terms. Two of six historical declarations use propext, Classical.choice and Quot.sound; four are axiom-free. The active 16 declarations use no Classical.choice or Quot.sound: fifteen are axiom-free and one uses propext.
 

@@ -2,6 +2,18 @@
 
 **AuthorityEffect:** None. `certified_implies_authorized: false`.
 
+## v0.8.4 — 2026-12-30
+
+- Compared the 34 DAG promotions with their obligations: 22 stand, 12 returned to `OPEN`. DAG totals: 35 `PROVED_LEAN`, 40 `OPEN`, 43 `PROSE_ONLY`, 2 `ARCHIVED_UNREPLAYED`, 1 `TESTED_RUST`.
+- Replaced the build receipt with a declaration-level correspondence receipt, and added `src/normal_forms/tests/dag_correspondence_tests.rs`.
+- Added bridge theorems `aonf_two_rule_source_form` and `sernf_old_image_base`, and `balanced_defect_values`.
+- Moved old intake notes to `historical_notes`; refreshed the `ext.bqnf.*` theorem names; added `main_dag_ids`.
+- `nf.change.bqnf`: `obstruction_class_required` false to true, route evidence recorded.
+- Repaired the `include_str` path in `AgentFour/Remainder.lean`.
+- The main DAG is unchanged and not synchronized.
+- After a second review: the correspondence check reads typed records, refuses missing or malformed censuses, empty proof lists, repeated identifiers, short-name matches and differing main-row mappings, with a failing case for each. A fresh AlephIR export matches the receipt, and `leanchecker` replays the cited modules.
+- Updated the `Remainder.lean` hash in `Remainder.json` after elaborating the file on Lean `v4.33.0`.
+
 ## v0.4.0 — 2026-12-26
 
 - Losslessly resolved the 3 colliding YAML pairs in `docs/normal_forms/gen/` (`aonf`, `rpnf`, `provenance`): newer `# Draft declaration` copies hold the canonical `nf.*` names; older copies are preserved under `reading_notes__nf.*` (zero `normal_forms__` filenames remain; zero files deleted).
@@ -95,3 +107,9 @@ Adversarial review and repair of `v0.8.0`–`v0.8.2` (findings F01–F10) on bra
 ## v0.8.4 — 2026-12-30
 
 - Renamed `fm/lean/NormalForms/AlephIR.lean` to `NormalFormsAlephIR.lean` and its Lake root `AlephIR` to `NormalFormsAlephIR` (ALEPHIR_REFACTOR_006): `import AlephIR` had resolved to this module instead of the `AlephIR` tooling library. Content and `namespace AlephIR` unchanged; `NF-16` paths updated in `paper.md`, `paper_claim_ledger.md`, `paper_lean_reference_map.yaml` and `fm/lean/NormalForms/README.md`.
+
+## v0.8.5 — 2026-12-30
+
+- Added 24 YAML contracts from `dag/derivations/10_snf_retirement/contracts_json/`, so `normal_forms/` holds 74 unique contracts in 76 files (`NF-42`). 11 of them are the classical true normal forms.
+- `NormalFormsCore.lean`: two `decide` calls replaced so `lake build NormalForms` completes (38 jobs, exit 0, Lean 4.35.0).
+- ANA-010 DAG: 34 obligations moved from `OPEN` to `PROVED_LEAN`; 28 stay `OPEN`, 22 of them with a note on what the cited theorems do not cover.

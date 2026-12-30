@@ -1,0 +1,23 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusDegree.StabilizerAtLevelOfParts
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusStabilizer.LevelZero
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.ProfinitePowers.Uniqueness
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.ProfinitePowers.ConjugationOnClosure
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.ProfinitePowers.PartsOfProduct
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.ProfinitePowers.PartCommutes
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusStabilizer.Constants
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.Uniqueness
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem frobeniusPartnerAtLevel_holds : FrobeniusPartnerAtLevel :=
+  frobeniusPartnerAtLevel_of_parts profinitePowerUnique_holds profinitePowersCommute_holds primaryPartsOfCommutingProduct_holds primaryPartCommutesOfConjPow_holds conjPowOnCyclicClosure_holds
+    proROfOpenNormal_holds inertiaFixesConstants_holds₂ frobeniusDegreeOnConstants_holds fixedPrimitiveRootCongruence_holds inertialAtTopTrivial_holds constantDegreeUnique_holds
+
+end G
+end PadicSections
+
+end

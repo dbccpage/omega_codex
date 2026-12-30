@@ -1,0 +1,6 @@
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.FunctionFieldEulerCharacteristic.FromReciprocity
+import Gln.AnabelianGeometry.Foundations.FieldTheory.Derivations.Integrality
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.FunctionFieldReciprocity.Main
+namespace PadicSections.G.PurityGeneralLinear
+theorem tame_representation_euler_number : TameEulerCharacteristicDegree := PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.ec_of_di_of_rec PadicSections.G.fieldOfCoverExists_holds PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.reciprocity_holds
+end PadicSections.G.PurityGeneralLinear

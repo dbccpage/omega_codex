@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SecondMomentCircles.BoxBound.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SecondMomentCircles.PadicFourierExpansion.AdditiveCharacter
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SecondMomentCircles.PadicFourierExpansion.LevelsAndCells
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SecondMomentCircles.PrincipalUnits.ExponentSeparation
+
+namespace AbsoluteGrothendieck.SecondMomentDistributions.BoxBound
+open AbsoluteGrothendieck.SecondMomentDistributions
+
+theorem planarPushforwardMeanBound_holds (p : ℕ) [Fact p.Prime] : PlanarPushforwardMeanBound p :=
+  planarPushforwardMeanBound_of (p := p) AbsoluteGrothendieck.SecondMomentDistributions.D.d_D1_thm AbsoluteGrothendieck.SecondMomentDistributions.D.addCharIntegerKernelFacts_holds (AbsoluteGrothendieck.SecondMomentDistributions.U.principalUnitUniqueExponent_holds p)
+    AbsoluteGrothendieck.SecondMomentDistributions.D.locallyConstantHasLevel_holds AbsoluteGrothendieck.SecondMomentDistributions.D.d_D2_thm
+
+end AbsoluteGrothendieck.SecondMomentDistributions.BoxBound

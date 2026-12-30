@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.CompleteCurves.Injectivity
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.CompleteCurves.InjectivityLemmas
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.SplitTowers.Conjugation
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.TreeAndVertexCurves
+
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.WeightOneInjectivity₂
+variable {p : ℕ} [Fact p.Prime]
+
+theorem differentialInjective_of_puncturedCurveFullTower_atEveryPrime (hP : PuncturedCurveFullTowerAtEveryPrime p) : DifferentialInjectiveAtEveryPrime p :=
+  differentialInjective_of_splitEmbedding_atEveryPrime (CrossedProductTowers.closedSurfaceTowers_Gal_atEveryPrime p) (SmoothCurveNoNode.smoothCurveGroupNoNode_holds_atEveryPrime p (MarkedGraphOfGroups.nodeGivesBranchPoint_holds₂_atEveryPrime p)) (W83.differentialInjective_holds_atEveryPrime p) hP
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.WeightOneInjectivity₂

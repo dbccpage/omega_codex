@@ -1,0 +1,36 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.Notation
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.PairSymmetries.ClosedGroupPair
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.W72
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights
+  AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.ClosedSurfaceClasses.L0 Filter Topology
+noncomputable section
+
+section
+variable {CC : Type} [NontriviallyNormedField CC] [CharZero CC] {h R : ℕ}
+variable {p : ℕ} [Fact p.Prime]
+end
+
+variable (p : ℕ) [Fact p.Prime]
+
+def StepEx_Top : Prop := ClosedGroupDataExist₂ p → EmbeddingStatement p → TransportsAndPairsExist p → StepsExist p
+
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.W72
+end
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.TransportRankOne
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.GaussFields.LogDerivativeLimits AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Stmt AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights
+  AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.FreeProPHodgeTateWeights.B AbsoluteGrothendieck.SenOperatorDepthTwo.E AbsoluteGrothendieck.ClosedSurfaceClasses.L0 Filter Topology
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+def Pair_Of : Prop := ClosedGroupDataExist₂ p → EmbeddingStatement p → ClassesOfPoint p → StepProperties p → GaussFieldAbelConverse.TateTwistH1VanishingCp → TransportPreservesMultiplicity p → TransportsAndPairsExist p
+
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.TransportRankOne
+end

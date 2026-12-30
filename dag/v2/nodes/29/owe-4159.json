@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16760. Recovered claim (low value): graceful_shedding_codebase_variable_duration_burst_audit: Multi-tick variable-duration overlap and minimum-criticality shedding law under fixed horizon ceiling `tau_h`: - When Incident 1 has duration `p1 = 2` and deadline `D1 = 2` (occupying ticks `0` and `1` with load `f1`), Incident 2 has duration Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5068. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.graceful_shedding_codebase_variable_duration_burst_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "9c5c7bf0e50d530e7fc0ef90db184c8e20fcc6fdef8e882499269d31ef2ec257",
+  "statement": "Discharged by DER-16760. Recovered claim (low value): graceful_shedding_codebase_variable_duration_burst_audit: Multi-tick variable-duration overlap and minimum-criticality shedding law under fixed horizon ceiling `tau_h`: - When Incident 1 has duration `p1 = 2` and deadline `D1 = 2` (occupying ticks `0` and `1` with load `f1`), Incident 2 has duration Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5068. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.graceful_shedding_codebase_variable_duration_burst_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "40050aa8c24fc53eb5e24163ac8588f8a17d2054029f567ebdfe8e775effd8c4",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

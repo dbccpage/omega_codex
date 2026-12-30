@@ -1,0 +1,16 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.AdmissibleRepresentations.TwistsAndTensorProducts
+
+open NumberField Filter Complex RamanujanSelberg Matrix
+open scoped Classical TensorProduct Topology
+
+noncomputable section
+namespace GeneralLinearForms.LocalBijection
+open GeneralLinearForms.SymmetricFunctions GeneralLinearForms.GodementJacquetLocalFactors
+open GeneralLinearForms.RankinSelbergDefinitions (lastRow₄ AdeleTopologyProperties)
+open GeneralLinearForms.SpinorDefinitions (kv)
+open GeneralLinearForms.LocalZetaFunction (PrincipalCongruenceSubgroup₉)
+open GeneralLinearForms.Pairs (Place)
+
+
+
+end GeneralLinearForms.LocalBijection

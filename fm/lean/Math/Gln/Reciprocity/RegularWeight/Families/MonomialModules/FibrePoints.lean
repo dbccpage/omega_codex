@@ -1,0 +1,20 @@
+import Gln.Reciprocity.RegularWeight.Families.MonomialModules.PointExistenceStatements
+import Gln.Reciprocity.RegularWeight.Families.MonomialModules.Quotients
+import Gln.Reciprocity.RegularWeight.Families.SiegelStratum.ConstantTermMap
+import Gln.Reciprocity.RegularWeight.HomologicalAlgebra.Towers.MultiplicationCone
+import Gln.Reciprocity.RegularWeight.Families.CoefficientRings.MatrixDivisibility
+import Gln.Reciprocity.RegularWeight.HomologicalAlgebra.Towers.CoefficientMaps
+import Gln.Reciprocity.RegularWeight.HomologicalAlgebra.Towers.AdditiveMaps
+import Gln.Reciprocity.RegularWeight.HomologicalAlgebra.Towers.SmallSlope
+import Gln.Reciprocity.RegularWeight.HomologicalAlgebra.Towers.KonigLemma
+import Gln.Reciprocity.RegularWeight.PadicGroups.Iwahori.LocalDatum
+import Gln.Reciprocity.RegularWeight.HomologicalAlgebra.CochainTowers.Devissage
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.TaylorWilesLevel.LevelwiseMaps
+import Gln.Reciprocity.RegularWeight.HomologicalAlgebra.Annihilators.LevelAnnihilation
+
+namespace Classicality
+theorem twMono_holds : PointExistenceSteps.TwMono := TwistedMonomialModule.twMono
+theorem fibPt_holds : PointExistenceSteps.FibPt := FibrePointRing.fibPt fibNz_holds finM_holds monoF_holds (twOf_holds towerLongExactSequence_holds twLaw_holds)
+  towerLongExactSequence_holds twLaw_holds (twFin_holds towerLongExactSequence_holds twLaw_holds twDep_holds) towerNakayama_holds twDep_holds UniformNakayamaProof.nakayamaUniform_holds brF_holds
+  IntegralDuality.generalLinearCohomologyBounds_holds (baseChange_of_levelwise_maps LevelwiseBaseChange.baseChangeLevelMap_holds)
+end Classicality

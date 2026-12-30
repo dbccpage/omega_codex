@@ -1,0 +1,23 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.CommutatorPairing.Reduction
+import Gln.AnabelianGeometry.Foundations.TraceFormula.PicardTorsion.InverseDivisor
+import Gln.AnabelianGeometry.Foundations.Curves.CommutatorPairing.RootInCover
+import Gln.AnabelianGeometry.Foundations.Curves.CommutatorPairing.KummerSubcover
+import Gln.AnabelianGeometry.Foundations.Curves.CommutatorPairing.Duality
+import Gln.AnabelianGeometry.Foundations.Curves.CommutatorPairing.Trace
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorDescent.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.TsenTheorem.NormMain
+import Gln.AnabelianGeometry.Foundations.Curves.UnramifiedCovers.DivisorOfNorm
+import Gln.AnabelianGeometry.Foundations.Curves.UnramifiedCovers.DivisorHilbert90
+
+namespace PadicSections
+namespace G
+namespace CommutatorPairingOfEvaluation
+
+theorem t3_of_ev_fam (hEv : KummerSubcoverDuality.CyclicCoverEvaluation) (hFam : KummerSubcoverDuality.PullbackFamilyCommutatorFormula) : FrobeniusTraceConstantExtension.WeilPairingTraceIdentity :=
+  CommutatorPairingComparison.t3_of KummerSubcoverDuality.root_holds KummerSubcoverDuality.sub1_holds hEv hFam KummerSubcoverDuality.dual_holds KummerSubcoverDuality.tr_holds
+    UnramifiedGaloisCover.t1_holds (CyclicCoverNormApplication.cyclicCoverNormDivisor_of_norm_of_hilbert90 UnramifiedCoverNorm.normStatement_holds UnramifiedGaloisCover.divisorOfNorm_holds UnramifiedGaloisCover.divisorHilbert90_holds)
+
+end CommutatorPairingOfEvaluation
+end G
+end PadicSections

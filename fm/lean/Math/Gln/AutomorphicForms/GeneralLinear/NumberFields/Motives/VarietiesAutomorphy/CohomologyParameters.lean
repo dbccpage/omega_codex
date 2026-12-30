@@ -1,0 +1,20 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.ApproximateTraceFormula
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.LefschetzFormula
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.ConjugateGraph
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.DoubledVariety
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.ExchangeInvolutions
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.ExchangeFixedPoints
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.IdempotentPart
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.EmbeddingComponent
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.ClassFields
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Motives.VarietiesAutomorphy.EmbeddingParameter
+
+namespace GeneralLinearForms.Link
+
+theorem VarietiesAutomorphy.lefschetz [GaussianVarieties.Ground] : VarietiesAutomorphy.Lefschetz := VarietiesAutomorphy.lefschetzOfLinearApprox_holds VarietiesAutomorphy.s_lin VarietiesAutomorphy.s_approx VarietiesAutomorphy.s_move
+
+theorem VarietiesAutomorphy.component [GaussianVarieties.Ground] : VarietiesAutomorphy.Component := VarietiesAutomorphy.s_comp VarietiesAutomorphy.lefschetz VarietiesAutomorphy.s_model VarietiesAutomorphy.s_swap VarietiesAutomorphy.s_count VarietiesAutomorphy.frobeniusPlaceSelection_holds VarietiesAutomorphy.s_split VarietiesAutomorphy.s_meet VarietiesAutomorphy.s_fix VarietiesAutomorphy.s_part
+
+theorem varietiesAreParameters : VarietiesAreParameters := VarietiesAutomorphy.s_rep VarietiesAutomorphy.s_ground VarietiesAutomorphy.s_count VarietiesAutomorphy.component
+
+end GeneralLinearForms.Link

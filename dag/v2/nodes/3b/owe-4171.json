@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16772. Recovered claim (low value): simultaneous_split_codebase_budget_starvation_and_joint_guard_audit: Simultaneous Pareto-starvation & surcharge floor law: - For any positive total Pareto deficit `d_def ≥ 4` and starved incident count `n_starv ≥ 1`, the simultaneous split surcharge `s = d_def + 2 * n_starv` satisfies `s ≥ 6` and `8 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5848. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.simultaneous_split_codebase_budget_starvation_and_joint_guard_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "bf2f716c1c602b098d04f9ddc98af2f6e18349569936efad0a17808299aff30f",
+  "statement": "Discharged by DER-16772. Recovered claim (low value): simultaneous_split_codebase_budget_starvation_and_joint_guard_audit: Simultaneous Pareto-starvation & surcharge floor law: - For any positive total Pareto deficit `d_def ≥ 4` and starved incident count `n_starv ≥ 1`, the simultaneous split surcharge `s = d_def + 2 * n_starv` satisfies `s ≥ 6` and `8 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5848. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.simultaneous_split_codebase_budget_starvation_and_joint_guard_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "13054150e07f63e3eb8d430667fde2bc61b0bd7b7b49c28147028759ff413892",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

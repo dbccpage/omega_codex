@@ -1,0 +1,47 @@
+import Gln.ZilberPink.MumfordTateComplexity.PeriodTheorem.Assembly
+import Gln.ZilberPink.MumfordTateComplexity.PeriodTheorem.Fields.Part02
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.MasserWustholzFamily
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.Tori
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.GaloisActionTorsion
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.LatticeBasisChange
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.ShortestIndependentVectors
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.LatticeReductionShortBasis
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.EvenThetaFunction
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.GaloisActionTheta
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.ThetaGroupWeilPairing
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.GaloisActionThetaValues
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.EndomorphismsFieldOfDefinition
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.FourTorsionField
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.GeneralisedInverse
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.TateModuleTheorems
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.TorusGaloisSpan
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.GaloisSpan
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.PeriodTheorem.ThetaHeightBound
+import Gln.Motives.AbelianVarieties.ClassicalResults.Heights.CanonicalThetaHeight.SymmetricTranslates
+import Gln.Motives.AbelianVarieties.ClassicalResults.Heights.CanonicalThetaHeight.Independence
+import Gln.Motives.AbelianVarieties.ClassicalResults.Heights.CanonicalThetaHeight.WeilHeights
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.FaltingsTheorems.FiniteIndex
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.FaltingsTheorems.SumOfConjugates
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.FaltingsTheorems.IsogenyPrincipallyPolarised
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.FaltingsTheorems.Specialisation
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.FaltingsTheorems.IsogenyNumberField
+
+set_option autoImplicit false
+
+namespace AbelianMotives.ClassicalResults₂.PeriodTheorem
+
+theorem values_holds : LValues :=
+  values (group (conj (SiegelFamily.onto SiegelFamily.appellHumbertInputs_holds) CanonicalThetaHeight.lSym CanonicalThetaHeight.lShift acts) acts CanonicalThetaHeight.lShift AppellHumbert₂.stCount) acts CanonicalThetaHeight.lShift AppellHumbert₂.stCount
+
+theorem core_holds : GaloisSpanPeriodTheorem := coreOf SiegelZilberPink.MumfordTateComplexityBound.d2 MumfordTateComplexity.d0 MumfordTateComplexity.D.d3 acts values_holds (comm MumfordTateComplexity.f0 acts values_holds) dict
+  (core MumfordTateComplexity.C0_holds MumfordTateComplexity.e2 (MumfordTateComplexity.e3 SiegelZilberPink.MumfordTateComplexityBound.period_theorem MumfordTateComplexity.d5) (MumfordTateComplexity.e4 MumfordTateComplexity.d5 MumfordTateComplexity.r1 MumfordTateComplexity.e1))
+
+theorem torus_holds : HTorus := torus short reduce move acts even (field (MumfordTateComplexity.f1 MumfordTateComplexity.C1_holds) acts values_holds CanonicalThetaHeight.lShift)
+  (house MumfordTateComplexity.F3_holds (CanonicalThetaHeight.hAny CanonicalThetaHeight.lHt)) core_holds (adic inverse)
+
+theorem masserWustholz (W : VersalFamily.Witness 2 3) : MasserWustholz W := masserWustholz_of torus_holds hFamily W
+
+theorem faltings : MainClauses.AbelianCuspForms.Faltings :=
+  sDown lSemi (FaltingsTheorems.bar torus_holds short acts ext (FaltingsTheorems.isog FaltingsTheorems.polar SiegelFamily.principal_torus_mem_family FaltingsTheorems.spread over_holds) FaltingsTheorems.spread)
+
+end AbelianMotives.ClassicalResults₂.PeriodTheorem

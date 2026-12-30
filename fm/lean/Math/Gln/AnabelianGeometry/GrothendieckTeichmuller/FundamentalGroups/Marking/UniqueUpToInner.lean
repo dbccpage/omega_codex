@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.Marking.Uniqueness
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.Part03
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.ProfiniteGroups.CompletionExactness.Main
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.ProfiniteGroups.CompletionLemmas.Main
+
+noncomputable section
+namespace PadicSections.GrothendieckTeichmullerTheory.MarkingUniqueness
+
+theorem profiniteBraidAction_cen_holds : ProfiniteBraidAction.Cen := ProfiniteBraidAction.artinCoxeter_centerOf P1.p1_all (FreeProfiniteGroupLemmas.all_of P1.p1_all)
+theorem markingInner_M5 : M5 := markingUnique_M5 profiniteBraidAction_cen_holds
+theorem markingsDifferByInner_holds : MarkingsDifferByInner := markingsDifferByInner_of_cen profiniteBraidAction_cen_holds
+theorem main_marked_of_main (h : Main) : Main' := main_marked_of_centralizer profiniteBraidAction_cen_holds h
+
+end PadicSections.GrothendieckTeichmullerTheory.MarkingUniqueness

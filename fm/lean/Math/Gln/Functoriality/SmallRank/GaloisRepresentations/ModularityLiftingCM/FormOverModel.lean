@@ -1,0 +1,11 @@
+import Gln.Functoriality.SmallRank.GaloisRepresentations.ModularityLiftingCM.HeckePolynomialLemmas
+import Gln.Functoriality.SmallRank.AutomorphicForms.SatoTate.Main
+import Gln.Functoriality.SmallRank.AutomorphicForms.FieldTransport.Completions
+import Gln.Functoriality.SmallRank.AutomorphicForms.Temperedness.JacquetShalikaExponents
+import Gln.Functoriality.SmallRank.EllipticCurves.TotallyRealModularity.SphericalVector
+noncomputable section
+namespace ModularityOverCMFields.ModelFieldAutomorphy
+
+theorem formOverModelExists_holds : FormOverModelExists := ComplexParameterHeckeResidue.formOverModelExists_of_inputs TotallyRealModularity.dn RamanujanSelberg.tr RamanujanSelberg.halfIntegralExponentsVanish_holds TotallyRealModularity.cc
+
+end ModularityOverCMFields.ModelFieldAutomorphy

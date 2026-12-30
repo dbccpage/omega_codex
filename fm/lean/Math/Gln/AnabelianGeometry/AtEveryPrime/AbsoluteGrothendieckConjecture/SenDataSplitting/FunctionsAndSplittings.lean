@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.FunctionsAndSplittings
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.TorsionTranslateSplitting.Conclusion
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.GaussFieldsAndJets
+
+namespace AbsoluteGrothendieck.W71
+open AbsoluteGrothendieck.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem splittingOnTorsionTranslates_holds_atEveryPrime : SplittingOnTorsionTranslatesAtEveryPrime p := TorsionTranslateSplitting.splittingOnTorsionTranslates_of_splittingProperty_atEveryPrime (leafExists_holds₂ p) (leafBaseOverGaussField_holds₂_atEveryPrime p) (senBundleRestrictionSplitsEmb_holds p) (splittingProperty_holds p)
+
+end AbsoluteGrothendieck.W71

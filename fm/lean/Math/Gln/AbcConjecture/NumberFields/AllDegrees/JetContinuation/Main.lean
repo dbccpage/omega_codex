@@ -1,0 +1,32 @@
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.CauchyLimit
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.ElementaryWords
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.FrameCompletion
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.OrbitCongruence
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.OrbitCauchy
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.OrbitPoints
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.LinePoints
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.LineRenaming
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.SystemRule
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Transport
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.FrameLaws
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.ModulusOfContinuity
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.LeafOrders
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.OrdersAgree
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.WittAction
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.CurveLaw
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.FibreLaw
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.RuleInclusion
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Existence
+
+noncomputable section
+namespace AbcNumberFields.DegreeFree.Continued
+open AbcNumberFields.DegreeFree
+
+theorem systemContinued : SystemContinued :=
+  systemContinued_of nearLimit elementaryWords frameCompletion orbitCongrAll orbitCauchyAll orbitPointsOf linePointsOf
+    lineRenaming systemRuleOf transportOf frameLawsOf modulusLawOf leafOrders ordersAgreeOf wittActionOf curveLawOf
+    fibreLawOf ruleInclusion
+
+theorem existsContinued : ExistsContinued := existsContinuedOf systemContinued
+
+end AbcNumberFields.DegreeFree.Continued

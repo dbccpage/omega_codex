@@ -1,0 +1,23 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.EqualCharacteristic
+import Gln.AnabelianGeometry.Foundations.CurvesGoodReduction.Curves.BasicProperties
+import Gln.AnabelianGeometry.Foundations.Assembly.GoodReduction.HenselAndResidue
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionDescent.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionDescent.DegreeOne
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionDescent.KummerSubfield
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionDescent.KummerCoverUnramified
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionDescent.KummerStep
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionDescent.Galois
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionDescent.ReducedPlaces
+import Gln.AnabelianGeometry.Foundations.Valuations.GaloisTransitivity.Main
+
+namespace PadicSections
+namespace G
+
+theorem towerGoodReduction_of_kummerStep (hStep : KummerStepGoodReduction) : UnramifiedLTowerHasGoodReduction :=
+  tower_descent_of_parts tower_descent_degree_one_holds exists_kummer_subfield_holds
+    (tower_descent_step_of_parts hStep reductionOfNonPowerIsNonPower_holds (kummer_cover_unramified_off_of_base PadicSections.V.CBaseT_base) F0_holds.2.1)
+    reduction_isGalois_holds (reduced_set_of_galois_transitive galois_transitive_on_valuations_holds)
+
+end G
+end PadicSections

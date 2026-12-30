@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.InducedAxis.ClassicalPointLimitForms
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.InducedAxis.FamilyStatements
+namespace ArtinSoluble.L.PatchedFamilies
+open Filter Fam Fam.Tr
+end ArtinSoluble.L.PatchedFamilies

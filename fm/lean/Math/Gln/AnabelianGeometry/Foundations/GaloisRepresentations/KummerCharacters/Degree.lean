@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.KummerCharacters.DegreeConstruction
+
+namespace PadicSections
+namespace G
+
+theorem degreeUpgradesToCompatible_holds : DegreeUpgradesToCompatible := degreeUpgradesToCompatible_holds₂
+
+end G
+end PadicSections

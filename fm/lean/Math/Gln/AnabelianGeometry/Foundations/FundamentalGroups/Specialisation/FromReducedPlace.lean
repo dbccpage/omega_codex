@@ -1,0 +1,20 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Specialisation.Main
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.ProLGroups.FreeStep
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerOnChains.UnramifiedOrder
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ChainLifting.Lift
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.KummerCombination
+
+namespace PadicSections
+namespace G
+
+theorem chainFixerCharacterKummerPrimePow_holds : ChainFixerCharacterKummerPrimePow :=
+  chainFixerCharacterKummerPrimePow_of existsKummerGeneratorModPrimePow_holds
+    (fixedPowerFactorisationPrimePow_of (chainFixedElementIsRational_of normalisedChainInTower_holds) rootMultiplicityDivisibleOffBranchSet_holds normalisedChainInTower_holds)
+
+theorem existsSpecialisationIsomorphism_of_mxA (hA : ExistsPlaceWithInertiaStableValue) : ExistsSpecialisationIsomorphism :=
+  existsSpecialisationIsomorphism_of_five foxDerivativeDecomposition_holds rootMultiplicityDivisibleOffBranchSet_holds (reducedChainMemResidueRange_of normalisedChainInTower_holds) hA
+    (inertiaTrivialCharacterDecomposition_of chainFixerCharacterKummerPrimePow_holds normalisedChainInTower_holds)
+
+end G
+end PadicSections

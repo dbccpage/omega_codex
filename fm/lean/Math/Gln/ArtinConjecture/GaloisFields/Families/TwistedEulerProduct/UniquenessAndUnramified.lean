@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Families.TwistedEulerProduct.ClassicalBasePoint
+import Gln.ArtinConjecture.GaloisFields.Families.TwistedEulerProduct.CharacterUniqueness
+import Gln.ArtinConjecture.GaloisFields.Families.TwistedEulerProduct.UnramifiedCase
+set_option autoImplicit false
+
+theorem ArtinGalois.Fam.TwistedEulerPolynomials₂.qUniq_holds : ArtinGalois.Fam.TwistedEulerPolynomials₂.TwistedEulerPolynomialUnique := ArtinGaloisProofs.AnchorClassicalPoint.qUniq
+
+theorem ArtinGalois.Fam.TwistedEulerPolynomials₂.anchorIsClassical_holds : ArtinGalois.Fam.TwistedEulerPolynomials₂.AnchorIsClassical := ArtinGaloisProofs.AnchorClassicalPoint.anchor_is_classical
+
+theorem ArtinGalois.Fam.TwistedEulerPolynomials₂.qUnr_holds : ArtinGalois.Fam.TwistedEulerPolynomials₂.UnramifiedEulerPolynomial := ArtinGaloisProofs.AnchorClassicalPoint.qUnr

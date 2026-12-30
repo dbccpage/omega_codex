@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24554. Recovered claim (low value): decode (render p) = p, decoding is sound, and render is injective (decode_render, decode_sound, render_injective). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), decode_render, render_injective. A check exists (woland/ConcretePromptRewrite.lean:render_injective) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5a25fb632a4157e45830d55ce182a51f6da4d7556ec59d36b286b800b1aab265",
+  "statement_sha256": "b31d1e7c39e64d5ab62aa25c16cc373f814728a3ba7c99665d08b26d190d2869",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -60,7 +60,7 @@
   "taxonomy_review": {
     "matching_source": "DER-24554",
     "rationale": "Inherited subject classification from discharged source DER-24554.",
-    "reviewed_statement_sha256": "5a25fb632a4157e45830d55ce182a51f6da4d7556ec59d36b286b800b1aab265",
+    "reviewed_statement_sha256": "b31d1e7c39e64d5ab62aa25c16cc373f814728a3ba7c99665d08b26d190d2869",
     "slug": "render-and-decode-roundtrip",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

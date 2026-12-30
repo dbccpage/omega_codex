@@ -10,7 +10,7 @@
       ],
       "scope": "Contract nf.wdp.wdnf, family derivation, obligation wdnf.support_size_floor. Section is levels/level_00_admitted_cut.md. This node does not discharge the obligation.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "upstream_theorem",
       "archive_refs": [
@@ -32,7 +32,7 @@
           "sha256": "782d5368037036d53600c35feced419bba886fef298b156d146fc874af7cfdec"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 070_witnessed_difference_programme_wdp. That ref is a pointer, not a proof artifact in this DAG.",
+      "notes": "OPEN: Derivations/Reasoning/AgentFour/Remainder.lean does not build at this commit (its include_str path resolves under fm/lean/dag, which is absent).",
       "contract": {
         "id": "nf.wdp.wdnf",
         "path": "omega_engine_normal_forms/nf.wdp.wdnf.yaml",
@@ -42,7 +42,15 @@
         "theory_status": "established",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "Reasoning.AgentFour.Remainder.support_size_floor"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7322"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 070_witnessed_difference_programme_wdp. That ref is a pointer, not a proof artifact in this DAG."
     },
     {
       "id": "obl.pfnf.base_retraction_invariance",
@@ -53,7 +61,7 @@
       ],
       "scope": "Contract nf.pfp.pfnf, family coda, obligation pfnf.base_retraction_invariance. Section is 0_how_to_play_the_symbol_game. This node does not discharge the obligation.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "upstream_theorem",
       "archive_refs": [
@@ -75,7 +83,7 @@
           "sha256": "2e34fb109492ac4fd8c1e68f0e11745cb3bde80467d25906f361d327c78da29c"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 030_the_symbol_game_proposal_fidelity_protocol_pfp. That ref is a pointer, not a proof artifact in this DAG.",
+      "notes": "OPEN: the identity is a field of the assumed structure.",
       "contract": {
         "id": "nf.pfp.pfnf",
         "path": "omega_engine_normal_forms/nf.pfp.pfnf.yaml",
@@ -85,7 +93,15 @@
         "theory_status": "established",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.DerivationAndRuntimeContracts.pfnf_preserves_base_identity"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7323"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 030_the_symbol_game_proposal_fidelity_protocol_pfp. That ref is a pointer, not a proof artifact in this DAG."
     },
     {
       "id": "obl.bridge.lossless_relvar_encoding",
@@ -94,10 +110,10 @@
         "The node records the contract proof_obligations item and does not discharge it.",
         "certified_implies_authorized is false on the contract."
       ],
-      "scope": "Contract nf.bridge.wir_relvar, family bridge, obligation bridge.lossless_relvar_encoding. Section is null. This node does not discharge the obligation.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "scope": "Contract nf.bridge.wir_relvar, family bridge, obligation bridge.lossless_relvar_encoding. Section is null.",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/05-representation-compilation-and-derivation.md"
@@ -118,7 +134,7 @@
           "sha256": "45e9722d08ac05925d9ff130cd7d2b91111b0f6e548aa78b68c6d9c52b713159"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is proposed. contract_status is draft. verification_status is absent. verification_status absent does not change atlas status. Declared status theorem_shaped does not mean this DAG has a proof. Atlas status is OPEN. The YAML statement is copied with whitespace collapsed and is not treated as proved. The YAML item has no ref field. The matching wiki page repeats this obligation statement. One validation_criteria line differs: the wiki says the candidate key ensures under declared assumptions that there are no duplicate directed edges, while the YAML says guarantees. That difference is not a second obligation.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.bridge.wir_relvar",
         "path": "omega_engine_normal_forms/nf.bridge.wir_relvar.yaml",
@@ -128,7 +144,16 @@
         "theory_status": "proposed",
         "contract_status": "draft",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.CochainHodgeAndFsp.wir_bridge_lossless"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7324"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is proposed. contract_status is draft. verification_status is absent. verification_status absent does not change atlas status. Declared status theorem_shaped does not mean this DAG has a proof. Atlas status is OPEN. The YAML statement is copied with whitespace collapsed and is not treated as proved. The YAML item has no ref field. The matching wiki page repeats this obligation statement. One validation_criteria line differs: the wiki says the candidate key ensures under declared assumptions that there are no duplicate directed edges, while the YAML says guarantees. That difference is not a second obligation.",
+      "historical_scope": "Contract nf.bridge.wir_relvar, family bridge, obligation bridge.lossless_relvar_encoding. Section is null. This node does not discharge the obligation."
     }
   ]
 }

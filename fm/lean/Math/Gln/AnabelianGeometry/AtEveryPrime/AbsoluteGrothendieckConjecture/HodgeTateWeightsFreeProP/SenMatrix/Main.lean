@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HodgeTateWeightsFreeProP.SenMatrix.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeightsFreeProP.SenMatrix.FiniteRankSen
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeightsFreeProP.SenMatrix.EvaluationEquivariant
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeightsFreeProP.SenMatrix.FibreDerivative
+
+namespace AbsoluteGrothendieck.FreeProPHodgeTateWeights.B
+
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem evalEquivariantAtTorsion_holds_atEveryPrime : evalEquivariantAtTorsionAtEveryPrime p := evalEquivariantAtTorsion_proof_atEveryPrime
+
+theorem finite_rank_sen_holds_atEveryPrime : finiteRankSenDerivativeAtEveryPrime p := finite_rank_sen_derivative_atEveryPrime p
+
+theorem senMatrix_at_torsion_point_atEveryPrime : senMatrixAtTorsionPointAtEveryPrime p := senMatrix_at_torsion_of_finite_rank_atEveryPrime p (finite_rank_sen_holds_atEveryPrime p) (evalEquivariantAtTorsion_holds_atEveryPrime p)
+
+end
+
+end AbsoluteGrothendieck.FreeProPHodgeTateWeights.B

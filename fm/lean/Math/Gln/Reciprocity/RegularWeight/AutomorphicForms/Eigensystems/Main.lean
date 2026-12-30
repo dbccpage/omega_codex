@@ -1,0 +1,17 @@
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.Eigensystems.DoubleCosetPushforward
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.Eigensystems.TensorCongruences
+import Gln.Reciprocity.RegularWeight.RepresentationTheory.HighestWeight.PolynomialDecomposition
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.Eigensystems.PolynomialIdentity
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.Eigensystems.Flatness
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.Eigensystems.FunctionComparison
+section
+namespace AutomorphicCohomology
+theorem eigPiOf_holds : EigPiOf := EigensystemRepresentation.eigPi_of wMod_holds devis_holds
+end AutomorphicCohomology
+end
+section
+namespace AutomorphicCohomology
+theorem eigPiJOf_holds : EigPiJOf :=
+  LocalEigenvalueStatements.asm AbstractCohomologyComparison.bridgeOf wMod_holds LocalEigenvalueOccurrenceProof.localEigenvalueOccurrenceOfInputs_holds actDesc_holds devis_holds FiniteCoefficientAlgebra.algO FiniteCoefficientAlgebra.algE finalJ_holds
+end AutomorphicCohomology
+end

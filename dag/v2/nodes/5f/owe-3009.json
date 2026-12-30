@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16306. Recovered claim (high value): Discrete path interpolation: any multi-hole separating context yields a single-hole separating context (multi-hole and single-hole separability coincide) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md (sha256 c99b784892ae), hole lemma. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "269691f1297f8e0d2d550381d4cb17feab6212b7ee2fa9d6062c9e63d0e315e8",
+  "statement_sha256": "50550c0e1a092814cd661e83ce1cb9a4979d73fab0e6b6da59050de20fb6a058",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -68,7 +68,7 @@
   ],
   "taxonomy_review": {
     "rationale": "Successively replacing hole values interpolates between the two assignments. The first changed Boolean report supplies a one-hole witness under the declared context terms.",
-    "reviewed_statement_sha256": "269691f1297f8e0d2d550381d4cb17feab6212b7ee2fa9d6062c9e63d0e315e8",
+    "reviewed_statement_sha256": "50550c0e1a092814cd661e83ce1cb9a4979d73fab0e6b6da59050de20fb6a058",
     "slug": "first-changed-plug-reduces-multiple-holes-to-one",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

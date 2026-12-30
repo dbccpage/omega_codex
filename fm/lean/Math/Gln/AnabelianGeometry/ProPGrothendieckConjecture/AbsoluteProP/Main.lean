@@ -1,0 +1,132 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.SeparationLemma
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.Twisting
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.AffinePermutations
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.RootsOfUnityProducts
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.Coinvariants
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.CocycleLemma
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.PGroupLifting
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.Valuations
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.SectionLift
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.LiftingTheorem
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.ExtensionDuality
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.RootOfUnityCharacters
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.AdditiveLemma
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.Transfer
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.CrossedHomomorphisms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.ValueGroup
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.UnramifiedValues
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.FrobeniusPower
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.WildOrbit
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.RootOfUnityDistance
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.OrbitSplitting
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.MinimalNorm
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.NormSurjective
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.Centre
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.KummerExtension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.CharacterExtension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.NormObstruction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.Powers
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.CentralEmbeddingProblems
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.InducedModule
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.CompatibleRootsOfUnity
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.NormSequences
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.Evaluation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.PairingVanishing
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.RelativeLifting
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.PencilLattice
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.FinitelyManyRoots
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.TameRootsOfUnity
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.LocalFields.NormTrace
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ConstantAction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.CurveAction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ConjugateRepresentatives
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.BaseChange
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.Lifting
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.CountableUnits
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.CosetEmbeddings
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ExistencePart01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ExistencePart02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.Existence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.FamilyOverBase
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.DenseHomomorphism
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.FamilyLemmas
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.PlaceAtPoint
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.GaussPointResidueField
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.TowerLevels
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ResidueAutomorphismLift
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.GaussPointLemmas
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.GroupQuotient
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ProperSubgroupCharacter
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.NormDerivative
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.KummerAction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.KummerBasis
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.UnitValues
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.MemberDegree
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ClosedField
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.SeparatingElement
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.OuterConjugacy
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ProPGroup
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ManyRoots
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.Sections
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.IsomorphicRings
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Families.ResiduallyPGroup
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Cubics.GenericCurve
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteProP.Cubics.RationalResidues
+
+namespace ProPGrothendieck.ForallProSigmaSurfaceQuotients
+theorem j_l2 : L2 := l2_of l1_holds
+theorem j_tr : InertiaUniformizerNormPower := tr_of l1_holds
+theorem j_l3 : L3 := l3_of l1_holds
+theorem j_l4 : L4 := l4_of l1_holds
+theorem characterKernelOpen_holds : CharacterKernelOpen := characterKernelOpen_of_coboundaries j_l2 l5_holds crossedMapsAreCoboundaries_holds
+theorem j_n2 : N2 := n2_of l1_holds j_l2 j_tr n1_holds
+theorem normSurjective_holds : NormSurjective := normSurjective_of_restrictedRamification l1_holds j_l2 j_tr l5_holds j_n2
+theorem unitFrobeniusDecomposition_holds : UnitFrobeniusDecomposition := unitFrobeniusDecomposition_of l1_holds j_l2 l5_holds
+theorem inertiaProjective_holds : InertiaProjective := inertiaProjective_of_normSurjective l1_holds normSurjective_holds
+theorem complementOverOpenSubgroup_holds : ComplementOverOpenSubgroup := complementOverOpenSubgroup_of_inertiaProjective l1_holds inertiaProjective_holds complementAveraging_holds
+theorem j_c2 : C2 := c2_of l1_holds c1_holds complementOverOpenSubgroup_holds
+theorem j_c3 : C3 := c3_of l1_holds crossedMapsAreCoboundaries_holds unitFrobeniusDecomposition_holds
+theorem j_c4 : C4 := c4_of l1_holds
+theorem j_d1 : D1 := d1_of l1_holds j_l2 j_tr j_l3 crossedMapsAreCoboundaries_holds c1_holds j_c2 j_c3 j_c4 c5_holds
+theorem localDualityComplement_holds : LocalDualityComplement := localDualityComplement_of_coboundaries l1_holds j_l3 crossedMapsAreCoboundaries_holds complementOverOpenSubgroup_holds j_d1 complementNormalizerExtension_holds
+theorem complementOfCharacterExtension_holds : ComplementOfCharacterExtension := complementOfCharacterExtension_of_localDuality j_l3 localDualityComplement_holds
+theorem j_f0 : F0 := f0_of characterKernelOpen_holds
+theorem j_f1 : F1 := f1_of l1_holds j_l4 separation_auxiliary_statement_holds
+theorem j_f4 : F4 := f4_of l1_holds j_l4 separation_auxiliary_statement_holds complementOfCharacterExtension_holds j_f0 j_f1 f3_holds
+theorem j_f5 : F5 := f5_of l1_holds j_l4 separation_auxiliary_statement_holds characterKernelOpen_holds
+theorem absoluteProP_auxiliary_statement : LF := lf_of l1_holds j_l4 separation_auxiliary_statement_holds j_f1 f2_holds j_f4 j_f5
+theorem j_rc : NormOneSymbolStatement := rc_of liftingStatement_holds complementOfCharacterExtension_holds
+theorem j_s0 : S0 := s0_of l1_holds j_l2
+theorem j_s1 : S1 := s1_of j_s0
+theorem j_o2 : O2 := o2_of l1_holds j_l4 separation_auxiliary_statement_holds tameStatement_holds j_l2 crossedMapsAreCoboundaries_holds
+theorem j_o3 : O3 := o3_of l1_holds j_l4 separation_auxiliary_statement_holds tameStatement_holds o1_holds j_o2
+theorem liftingObstruction_holds : LiftingObstruction := liftingObstruction_of l1_holds j_l4 separation_auxiliary_statement_holds tameStatement_holds j_o2 j_o3 j_rc absoluteProP_auxiliary_statement
+theorem j_s2 : S2 := s2_of l1_holds j_l4 separation_auxiliary_statement_holds tameStatement_holds
+theorem j_s3 : S3 := s3_of l1_holds j_l4 separation_auxiliary_statement_holds tameStatement_holds j_l2
+theorem j_s4 : S4 := s4_of l1_holds j_l4 separation_auxiliary_statement_holds tameStatement_holds j_s3 absoluteProP_auxiliary_statement
+theorem j_sc : ScalingAutomorphismsExist := sc_of l1_holds j_l4 separation_auxiliary_statement_holds tameStatement_holds j_l3 j_s1 j_s2 j_s4
+theorem j_fg : OpenSubgroupGeneration := fg_of separation_auxiliary_statement_holds
+theorem j_wt : TrivialOnFrattiniQuotient := wt_of separation_auxiliary_statement_holds j_fg hallAutomorphismTheorem_holds
+theorem j_rk : RingHomPreservesConstants := rk_of j_l2 l5_holds
+theorem automorphismFamilyExists_holds : AutomorphismFamilyExists := automorphismFamilyExists_of l1_holds separation_auxiliary_statement_holds j_sc j_wt fp_holds
+theorem j_a1 : A1 := a1_of family_lifting_holds auxiliary_group_statement_holds j_rk automorphismFamilyExists_holds
+theorem groupDeterminesNeitherField_holds : GroupDeterminesNeitherField := groupDeterminesNeitherField_of_family family_lifting_holds auxiliary_group_statement_holds j_rk automorphismFamilyExists_holds
+theorem j_fr : PuncturedLineFreeProP := fr_of family_proPGroup_holds
+theorem placeSectionsExist_holds : PlaceSectionsExist := placeSectionsExist_of family_proPGroup_holds
+theorem linearFactorRootsInTower_holds : LinearFactorRootsInTower := linearFactorRootsInTower_of family_proPGroup_holds j_fr
+theorem j_m1 : M1 := m1_of family_proPGroup_holds j_fr
+theorem j_g2 : G2 := g2_of family_proPGroup_holds
+theorem j_g4 : G4 := g4_of family_proPGroup_holds j_fr j_g2 g3_holds
+theorem rationalResidues_holds : FX := rationalResidues_of_proPGroup family_proPGroup_holds g1_holds j_g2 j_g4
+theorem genericCurveGroupExists_holds : GenericCurveGroupExists := genericCurveGroupExists_of family_proPGroup_holds j_m1 auxiliary_group_statement_holds family_baseChange_holds linearFactorRootsInTower_holds rationalResidues_holds
+theorem kummerAction_holds : KummerCocyclesExist := kummerAction_of_free_proP family_proPGroup_holds j_fr linearFactorRootsInTower_holds
+theorem sectionsWithEqualNorms_holds : SectionsWithEqualNorms := sectionsWithEqualNorms_of l1_holds separation_auxiliary_statement_holds j_o2 liftingObstruction_holds j_fg j_wt
+theorem curveFamilyGroupExists_holds : CurveFamilyGroupExists := curveFamilyGroupExists_of l1_holds separation_auxiliary_statement_holds family_proPGroup_holds j_m1 family_lifting_holds j_wt genericCurveGroupExists_holds
+theorem disjointFieldsAndGroups_holds : DisjointFieldsAndGroups := disjointFieldsAndGroups_of separation_auxiliary_statement_holds
+theorem j_ad : IsomorphicGroupsOfEqualNorms := ad_of j_m1 family_lifting_holds auxiliary_group_statement_holds fp_holds placeSectionsExist_holds kummerAction_holds sectionsWithEqualNorms_holds nr_holds curveFamilyGroupExists_holds disjointFieldsAndGroups_holds
+theorem j_ex : FullPointExists := ex_of e1_holds e2_holds
+theorem isomorphicPuncturedLines_holds : IsomorphicPuncturedLines := isomorphicPuncturedLines_of j_rk
+theorem uncountableFourPuncturedLines_holds : UncountableFourPuncturedLines := uncountableFourPuncturedLines_of j_ad j_ex if_holds isomorphicPuncturedLines_holds
+theorem memberDegree_holds : MM := memberDegree_of_fullPointExists j_l3 j_m1 j_ex
+theorem ap_head : A1 ∧ GroupDeterminesNeitherField ∧ IsomorphicGroupsOfEqualNorms ∧ UncountableFourPuncturedLines ∧ MM := ⟨j_a1, groupDeterminesNeitherField_holds, j_ad, uncountableFourPuncturedLines_holds, memberDegree_holds⟩
+end ProPGrothendieck.ForallProSigmaSurfaceQuotients

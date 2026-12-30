@@ -1,0 +1,43 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part29
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part27
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part21
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part40
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part41
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part24
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part20
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part36
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part37
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part30
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part28
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part23
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part25
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part33
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part19
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part39
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part38
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part22
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part34
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part35
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part01.Part06.Part14
+
+namespace ProPGrothendieck.CurveTowers.A.P
+theorem ordinaryKummerFormExists_holds : P.OrdinaryKummerFormExists := ordinaryKummerFormExists_of layersAreSmooth_holds
+theorem discs_statement_holds : P.OrdinaryDiscs := by first | exact ds_of | exact ds_of F.s0_holds
+theorem y_PT : P.OrdinaryDiscPointsLemma := pt_of discs_statement_holds
+theorem y_SH : P.SheetsOfOneRadius := sh_of discs_statement_holds y_PT
+theorem removalOfPoles_holds : P.RemovalOfPoles := removalOfPoles_of discs_statement_holds y_PT y_SH
+theorem y_EQ : P.OrdinaryDiscEquivariance := eq_of discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds
+theorem y_C2 : P.C2 := c2_of layersAreSmooth_holds ordinaryKummerFormExists_holds discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ
+theorem y_C3 : P.C3 := c3_of layersAreSmooth_holds ordinaryKummerFormExists_holds discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ
+theorem y_C4 : P.C4 := c4_of layersAreSmooth_holds ordinaryKummerFormExists_holds discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ
+theorem y_D2 : P.D2 := d2_of layersAreSmooth_holds ordinaryKummerFormExists_holds discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ y_C2
+theorem y_F : P.LeadSumsAndMeansUnramified ∧ P.LeadingTermsFormGroup ∧ P.TracesStatement := ⟨gh_of layersAreSmooth_holds ordinaryKummerFormExists_holds (ordinaryDivisionLemma_of_kummerFormExists layersAreSmooth_holds ordinaryKummerFormExists_holds), xa_of layersAreSmooth_holds ordinaryKummerFormExists_holds, tracesStatement_of layersAreSmooth_holds ordinaryKummerFormExists_holds⟩
+theorem characterBallWithTails_holds : P.CharacterBallWithTails := characterBallWithTails_of_tailsAtZeros (ordinaryDiscAuxiliaryLemma_of_zerosMoveWithClass y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ (ordinaryZerosMoveWithClass_of_kummerRootsExist y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds) (n7_of y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ)) (ordinaryTailsAtZeros_of_kummerRootsExist y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ)
+theorem y_C : P.OrdinaryDiscAuxStatement ∧ P.C7 ∧ P.OrdinaryCharacterAtRoot ∧ P.OrdinarySheetsToOrbit ∧ P.D6 ∧ P.ConjugationAuxStatement := ⟨virtuallySolubleAction_of_discEquivariance layersAreSmooth_holds ordinaryKummerFormExists_holds discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ y_C2 y_C3, c7_of layersAreSmooth_holds ordinaryKummerFormExists_holds discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ y_C2 y_C3, ordinaryCharacterAtRoot_of layersAreSmooth_holds ordinaryKummerFormExists_holds discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ y_C2 y_C3, ordinarySheetsToOrbit_of_discEquivariance layersAreSmooth_holds ordinaryKummerFormExists_holds discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ y_C2 y_C3, d6_of layersAreSmooth_holds ordinaryKummerFormExists_holds discs_statement_holds y_PT y_SH removalOfPoles_holds ordinaryKummerRootsExist_holds y_EQ y_C2 y_C3, inertiaFixedTameClass_of y_C4⟩
+end ProPGrothendieck.CurveTowers.A.P

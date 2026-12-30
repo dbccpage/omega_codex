@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.CharTwoPointCount.FixedPointSum
+import Gln.AnabelianGeometry.Foundations.Curves.CharTwoPointCount.PowerSums
+import Gln.AnabelianGeometry.Foundations.FieldTheory.CharacterSums.MinpolyPartition
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem kloostermanCount_holds : KloostermanCount :=
+  kloostermanCount_of_fixedPoint_of_primeSum kloostermanFixedPointFormula_holds (kloostermanPrimeSum_of_rootPartition FrobeniusRootPartitionProof.part)
+
+end G
+end PadicSections

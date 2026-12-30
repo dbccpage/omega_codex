@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16752. Recovered claim (low value): policy_reversal_codebase_cf_vs_neg_mass_ranking_audit: Multi-evaluator policy ranking under CF(p) vs. N_min(p) metric order reversal in concurrent code-engineering swarms: 1. General 3-module policy-ranking order-reversal and settlement surcharge law: - Whenever `pricing_policy` emits Policy A with Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4624. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.policy_reversal_codebase_cf_vs_neg_mass_ranking_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "92bfeba250bb436370f04861a1f36b98753c251bfb2a8c05ee4ec21e129031b2",
+  "statement": "Discharged by DER-16752. Recovered claim (low value): policy_reversal_codebase_cf_vs_neg_mass_ranking_audit: Multi-evaluator policy ranking under CF(p) vs. N_min(p) metric order reversal in concurrent code-engineering swarms: 1. General 3-module policy-ranking order-reversal and settlement surcharge law: - Whenever `pricing_policy` emits Policy A with Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4624. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.policy_reversal_codebase_cf_vs_neg_mass_ranking_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "08940bbf50ab0e523d5711c887d715edbed9ff409370dad074151c9bbd674744",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -1,6 +1,6 @@
 # DER-9141 · Energy compression and momentum-slope recovery
 
-[Atlas claim ledger](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9141) · [Derivation DAG](../../derivation_dag.json) · [Presentation and compression, DER-600](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-600).
+[Atlas claim ledger](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-9141) · [Derivation DAG](../../derivation_dag.json) · [Presentation and compression, DER-600](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-600).
 
 The experiment supplies the rational Hamiltonian `H(q,p) = p²/(2m) + kq²/2`, a finite grid, and an identity or clamped momentum update. In the five-state fixture, `p = -1` and `p = 1` share energy `1/2` and have slopes `-1` and `1`. Identity updates preserve the observational equivalence. One clamped shift separates the pair, and the empty word leaves their readouts equal. The generic compression theorem uses a supplied `Compression` map that preserves updates and readouts.
 

@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.DerivationExistence.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.DerivationExistence.DiscretePlaces
+import Gln.AnabelianGeometry.Foundations.Curves.DerivationExistence.PBasis
+import Gln.AnabelianGeometry.Foundations.Curves.DerivationExistence.Finiteness
+import Gln.AnabelianGeometry.Foundations.Curves.RationalModel.Main
+
+noncomputable section
+
+namespace PadicSections.G.Mv
+
+theorem derivationStatement_holds : DerivationStatement := derivationExistence_glue placesDiscrete_holds pBasisOfNotPthPower_holds derivationUnitAlmostAllPlaces_holds PadicSections.G.ThetaVarieties.gn_holds₃
+
+end PadicSections.G.Mv

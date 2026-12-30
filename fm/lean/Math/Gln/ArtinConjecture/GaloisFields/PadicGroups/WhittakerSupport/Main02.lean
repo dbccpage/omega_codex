@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.WhittakerSupport.IntegralIdentity
+set_option autoImplicit false
+
+theorem ArtinGalois.ShellSumWhittakerSupport.whittaker_support_holds : ArtinGalois.ShellSumWhittakerSupport.WhittakerSupportAndGrowth := ArtinGaloisProofs.WhittakerSupport.whittakerSupport_holds
+
+theorem ArtinGalois.ShellSumWhittakerSupport.integrableOfWhittakerSupport_holds : ArtinGalois.ShellSumWhittakerSupport.IntegrableOfWhittakerSupport := ArtinGaloisProofs.WhittakerSupport.integrableOfWhittakerSupport_aux

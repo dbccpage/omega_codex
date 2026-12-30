@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowersAndLogarithmicForms.SplitForms.SupportPoints
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowersAndLogarithmicForms.SplitForms.SupportDimension
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowersAndLogarithmicForms.SplitForms.GenericPoints
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowersAndLogarithmicForms.LimitsOfForms.BoundedFamilies
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowersAndLogarithmicForms.LimitsOfForms.Main
+
+namespace AbsoluteGrothendieck.CrossedProductTowers.SplitForms
+variable (p : ℕ) [Fact p.Prime]
+
+theorem chowForm_and_generation_and_limitSet_statements : ChowFormSupportEq p ∧ ChowFormHyperplanePoints p ∧ ChowFormSupportDimLeOne p ∧ GenericPointStatement₅ p ∧ BoundedFamilyUltralimitExists p ∧ LimitProperties p :=
+  ⟨chowFormSupportEq_holds, chowFormHyperplanePoints_holds, chowFormSupportDimLeOne_holds p, generationStatement_holds p, LimitsOfForms.cpt_main p, LimitsOfForms.lim_main p⟩
+
+end AbsoluteGrothendieck.CrossedProductTowers.SplitForms

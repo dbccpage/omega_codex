@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16780. Recovered claim (low value): closed_loop_repair_codebase_open_loop_residual_and_witness_convergence_audit: **Theorem 138 (Closed-Loop Repair Convergence vs. Open-Loop Single-Shot Drift Codebase Audit).** In a 3-module iterative boundary-repair settlement codebase (`pricing_loop.py`, `tax_loop.py`, `settlement_loop.py`) starting Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6359. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.closed_loop_repair_codebase_open_loop_residual_and_witness_convergence_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "c6f310dc9b8d63dd8120d76d0ed8e0763588cb778d48943a11309ae08d431824",
+  "statement": "Discharged by DER-16780. Recovered claim (low value): closed_loop_repair_codebase_open_loop_residual_and_witness_convergence_audit: **Theorem 138 (Closed-Loop Repair Convergence vs. Open-Loop Single-Shot Drift Codebase Audit).** In a 3-module iterative boundary-repair settlement codebase (`pricing_loop.py`, `tax_loop.py`, `settlement_loop.py`) starting Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6359. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.closed_loop_repair_codebase_open_loop_residual_and_witness_convergence_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bcc063b63c3d7a51c9cf0bf3da4646d0564e1d9370403f0b97a77c6654203bad",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -1,0 +1,19 @@
+import Gln.Functoriality.SmallRank.EllipticCurves.TwistedModularCurve.LocalConditions
+import Gln.Functoriality.SmallRank.EllipticCurves.TwistedModularCurve.Completions
+import Gln.Functoriality.SmallRank.Curves.MoretBailly.LocalFields
+import Gln.Functoriality.SmallRank.EllipticCurves.TateModule.TorsionFields
+import Gln.Functoriality.SmallRank.EllipticCurves.TateModule.GoodReduction
+import Gln.Functoriality.SmallRank.EllipticCurves.TateModule.Determinant
+import Gln.Functoriality.SmallRank.ClassFieldTheory.ArtinMap.ReciprocityStatements
+import Gln.Functoriality.SmallRank.ClassFieldTheory.Reciprocity.Chebotarev
+namespace MoretBaillyTheory
+theorem tateModuleExistence_holds : EllipticTateModule.T.TateModuleExistence := EllipticTateModule.existenceProperty EllipticTateModule.pointMap_additivity_holds localConditions_first_holds EllipticTateModule.ta
+theorem elTdet : EllipticTateModule.T.TateDeterminantCyclotomic :=
+  have hD := EllipticTateModule.deg EllipticTateModule.pointMap_additivity_holds EllipticTateModule.loc elRed
+  have h2 := EllipticTateModule.n2 EllipticTateModule.pointMap_additivity_holds EllipticTateModule.fg elRed EllipticTateModule.kernelBound_places_statement_holds hD
+  have h2s := EllipticTateModule.n2s EllipticTateModule.pointMap_additivity_holds EllipticTateModule.fg elRed EllipticTateModule.kernelBound_places_statement_holds hD
+  EllipticTateModule.tateDeterminantCyclotomic_of_chebotarev (WeilDeligneTheory.chebotarev ClassFieldsTheory.chebotarev_holds₂) tateModuleExistence_holds (EllipticTateModule.goodReductionBasics₂ EllipticTateModule.pointMap_additivity_holds elRed EllipticTateModule.fg localConditions_first_holds h2 h2s EllipticTateModule.ta tateModuleExistence_holds)
+    (EllipticTateModule.tateModuleGoodReduction₂ EllipticTateModule.pointMap_additivity_holds elRed EllipticTateModule.fg localConditions_first_holds h2 h2s EllipticTateModule.ta)
+theorem yq : T.AuxiliaryCurveOverNumberFields := twistedCurvePoint_of yn2 localCompletionsExist₂
+theorem twistedModularCurvePoint_holds : EllipticTateModule.T.TwistedModularCurvePoint := twistedModularCurvePoint_of EllipticTateModule.pointMap_additivity_holds localConditions_first_holds tateModuleExistence_holds elTdet torsionBasisReduction_holds yq
+end MoretBaillyTheory

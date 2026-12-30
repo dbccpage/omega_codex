@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.FromAnticoncentration
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.Anticoncentration
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.SmallBallTransfer
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGaloisProofs.TraceWeightEstimate
+
+theorem weightEstimate_of_haarSmall (h : HaarSmall) : ArtinGalois.BaseChangeLemmaOfInputs.JWtE := weightEstimate_of_anticoncentration (traceAnticoncentration_of_haarSmall (haarSmallW_of_haarSmall h))
+
+end ArtinGaloisProofs.TraceWeightEstimate

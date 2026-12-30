@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.SenOperator.Main
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.SenOperator.Descent
+
+
+noncomputable section
+
+namespace ProPGrothendieck.SenTheoryCharts
+open NormedSpace IntermediateField Polynomial AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal Filter
+open scoped Pointwise Topology
+
+theorem un_of_ex_dc_ev_tb_atEveryPrime : PadicExponentialAtEveryPrime → Decompletion₂ → PlaceValuesAndConjugacyAtEveryPrime → TateBound₃AtEveryPrime → SenOperatorUniqueAtEveryPrime := un_of_ld_ex_dc_ev_tb_atEveryPrime ld_holds₂
+
+end ProPGrothendieck.SenTheoryCharts

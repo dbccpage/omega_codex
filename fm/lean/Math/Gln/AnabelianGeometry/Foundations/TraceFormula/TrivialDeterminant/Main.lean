@@ -1,0 +1,24 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TrivialDeterminant.OfUnitIdeal
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TrivialDeterminant.AbstractTheorem
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TruncatedDeterminant.ReversedCharpoly
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TruncatedDeterminant.Sylvester
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TruncatedDeterminant.Multiplicative
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TruncatedDeterminant.LevelIndependence
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TruncatedDeterminant.Induction
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TrivialDeterminant.UnitIdeal
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem abstractDetTrivial_holds : AbstractDetTrivial :=
+  abstractDetTrivial_of_truncDet truncDet_reverse_holds truncDet_level_indep
+    (truncDet_deepLevel_eq_one_of truncDet_one_holds truncDet_mul_holds truncDet_sylvester_holds truncDet_level_indep)
+
+theorem detTrivial_holds : DeterminantTrivialOfNoFixedPlace :=
+  detTrivial_of_spanTop abstractDetTrivial_holds frobeniusDifferencesSpanTop_holds
+
+end G
+end PadicSections

@@ -8,9 +8,9 @@
         "the obligation text is the declaration in the contract file"
       ],
       "scope": "nf.coda.gbqnf as declared. upstream_theorem is the contract label for this obligation, not an elaborated proof in this repository.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "upstream_theorem",
       "archive_refs": [
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
@@ -25,7 +25,7 @@
           "sha256": "5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725"
         }
       ],
-      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is 19L57G1. That ref is not an edge. Contract verification_status executable does not close this row.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.coda.gbqnf",
         "path": "omega_engine_normal_forms/nf.coda.gbqnf.yaml",
@@ -35,7 +35,16 @@
         "theory_status": "established",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "BoundaryCancellation.d2_zero_general",
+        "BoundaryCancellation.d2_zero_facets"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7300"
+      ],
+      "historical_notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is 19L57G1. That ref is not an edge. Contract verification_status executable does not close this row."
     },
     {
       "id": "obl.gbqnf.coboundary_repair_soundness",
@@ -45,7 +54,7 @@
       ],
       "scope": "nf.coda.gbqnf as declared. The second sentence is the contract statement, whitespace collapsed. It is not a checked repair theorem in this repository.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "upstream_theorem",
       "archive_refs": [
@@ -61,7 +70,7 @@
           "sha256": "5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725"
         }
       ],
-      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract gives no section. The contract ref is coda_all_universe/mssn_sn_tower/lean/normal_forms_core.lean. That ref is not an edge. Contract verification_status executable does not close this row.",
+      "notes": "OPEN: the cited theorem assumes invariant preservation as a hypothesis, which is the thing to be shown.",
       "contract": {
         "id": "nf.coda.gbqnf",
         "path": "omega_engine_normal_forms/nf.coda.gbqnf.yaml",
@@ -71,7 +80,16 @@
         "theory_status": "established",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.SimplicialBoundaryHomology.gbqnf_coboundary_repair_soundness",
+        "NormalForms.SimplicialBoundaryHomology.declared_face_exact_repair"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7301"
+      ],
+      "historical_notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract gives no section. The contract ref is coda_all_universe/mssn_sn_tower/lean/normal_forms_core.lean. That ref is not an edge. Contract verification_status executable does not close this row."
     },
     {
       "id": "obl.mssn.bqnf.nilpotence",
@@ -80,9 +98,9 @@
         "the obligation text is the declaration in the contract file"
       ],
       "scope": "nf.mssn.bqnf as declared. The pinned carrier in the contract is 4 vertices, 5 edges, and 1 face. This row does not adopt a nilpotence proof.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/03-change-boundary-quotient-and-evidence.md"
@@ -97,7 +115,7 @@
           "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
         }
       ],
-      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md. That ref is not an edge. The invariant writes d1 . d0 == 0 and a validation criterion writes d1 . d2 == 0. This row does not choose between those readings. Contract verification_status executable does not close this row.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.mssn.bqnf",
         "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
@@ -107,7 +125,15 @@
         "theory_status": "proposed",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "SnfRetirement.BqnfSlice.d1_d0_of_declared_face"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7302"
+      ],
+      "historical_notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md. That ref is not an edge. The invariant writes d1 . d0 == 0 and a validation criterion writes d1 . d2 == 0. This row does not choose between those readings. Contract verification_status executable does not close this row."
     },
     {
       "id": "obl.mssn.bqnf.exactness_solvability",
@@ -117,7 +143,7 @@
       ],
       "scope": "nf.mssn.bqnf as declared. The section text keeps general exact-solver obligations separate from the finite examples. This row does not solve exactness.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
@@ -133,7 +159,7 @@
           "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
         }
       ],
-      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md. That ref is not an edge. Contract verification_status executable does not close this row.",
+      "notes": "OPEN: finite graphs only.",
       "contract": {
         "id": "nf.mssn.bqnf",
         "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
@@ -143,7 +169,15 @@
         "theory_status": "proposed",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.BqnfSpanningForestExactness.exact_iff_fundamental_cycles_zero"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7303"
+      ],
+      "historical_notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md. That ref is not an edge. Contract verification_status executable does not close this row."
     },
     {
       "id": "obl.mssn.bqnf.receipt_unverified_firewall",
@@ -153,7 +187,7 @@
       ],
       "scope": "nf.mssn.bqnf as declared. This row tracks the declared firewall obligation. It does not certify a receipt.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
@@ -169,7 +203,7 @@
           "sha256": "a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e"
         }
       ],
-      "notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is ow/omega_engine_pfp_v0.2/grammar/README.md. That ref is not an edge. Contract verification_status executable does not close this row.",
+      "notes": "OPEN: the cited theorems describe a three-state gate defined beside them; no theorem links it to the parser.",
       "contract": {
         "id": "nf.mssn.bqnf",
         "path": "omega_engine_normal_forms/nf.mssn.bqnf.yaml",
@@ -179,7 +213,17 @@
         "theory_status": "proposed",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.BqnfSpanningForestExactness.unverified_fails_closed",
+        "NormalForms.BqnfSpanningForestExactness.receipt_gate_never_authorizes",
+        "NormalForms.BqnfSpanningForestExactness.certified_does_not_authorize"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7304"
+      ],
+      "historical_notes": "Mapped slice claims do not discharge this obligation. A declared chain is not a depends_on edge. The contract ref is ow/omega_engine_pfp_v0.2/grammar/README.md. That ref is not an edge. Contract verification_status executable does not close this row."
     },
     {
       "id": "src.change.wiki_nonclaim_wording",

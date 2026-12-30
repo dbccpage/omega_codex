@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-708. One incidence is (2, 1, 1) and two incidences are (64, 7, 2). Three incidences have 15 unordered pairs, so 32768 presentations. The Rust loop link_census returns (32768, 243, 64) for three incidences. Source: dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md (sha256 66f4c7706c62), section 9.",
-  "statement_sha256": "bf4e585a25b8dd87612dc74ad5a985a74dd8ea59faa05bd252c52aad8a3135c3",
+  "statement_sha256": "be464b832af95c6ebfb42d4966e4018e642402b4dd80106e88c0523b0a2d6b8a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "e715ed23d72885c60ccd512f9593a7913de9aae6e5237935b87e290f2e6e3747"
     },
     "rationale": "The recorded counts distinguish total presentations, those preserving local separation and those with two classes. The stated three-incidence class counts are computed by the Rust loop.",
-    "reviewed_statement_sha256": "bf4e585a25b8dd87612dc74ad5a985a74dd8ea59faa05bd252c52aad8a3135c3",
+    "reviewed_statement_sha256": "be464b832af95c6ebfb42d4966e4018e642402b4dd80106e88c0523b0a2d6b8a",
     "slug": "incidence-link-counts-for-one-two-and-three-edges",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

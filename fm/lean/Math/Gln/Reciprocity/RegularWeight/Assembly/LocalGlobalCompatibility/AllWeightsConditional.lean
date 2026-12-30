@@ -1,0 +1,25 @@
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.AllWeights.LocalConditions
+import Gln.Reciprocity.RegularWeight.ClassFieldTheory.RayClassCharacters.Surjectivity
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.DegreeShifting.TaylorWilesData
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.DegreeShifting.LocalBoxes
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.TaylorWilesLevel.ScalarOnCohomology
+import Gln.Reciprocity.RegularWeight.NumberFields.Places.SplitEmbeddings
+import Gln.Reciprocity.RegularWeight.NumberFields.Places.ComplexConjugation
+import Gln.Reciprocity.RegularWeight.PadicHodgeTheory.CrystallineBox.DefiniteGroupConstituents
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.AllWeights.DiagonalTwists
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.AllWeights.HeckePolynomialReduction
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightedPoints.Statement
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.Congruences.ChainRingValuation
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.AllWeights.RingComparison
+namespace WeightedShifting.AllWeightsAssembly
+theorem kD : DeepLevelAnnihilation₂ := deepLevelAnnihilation_of_killDiv killDiv_holds
+theorem kA : ProductFamilyAnnihilation := killsProductIdeal_of killDiv_holds killPr_holds
+theorem twistedAnnihilation_holds : TwistedAnnihilation := twistedAnnihilation_of_killDiv_of_twistMap killDiv_holds twEMap_holds
+theorem gamEx : GamEx := gamEx_of_nz nz_holds
+theorem parametricDegreeShiftLocalGlobal_of (hK : IdealPowersAnnihilateCohomology) (hP : WeightedPointsKillIdeal) : ParametricDegreeShiftLocalGlobal :=
+  parametricDegreeShiftOfInputs_holds hK hP pulll_holds central_action_unitary_holds gamEx sepTh_holds thetaH_holds taylorWilesData_transfer_holds liftingTheExponentPlaces_holds goodOf_holds
+theorem degreeShiftingLocalGlobalWeight_of_killA_ptW (hK : IdealPowersAnnihilateCohomology) (hP : WeightedPointsKillIdeal) : ChangeOfWeight.T.DegreeShiftingLocalGlobalWeight :=
+  crystallineShiftOfParametric_holds (parametricDegreeShiftLocalGlobal_of hK hP) FramedDeformation.CrystallineBox.crystallineAnyWeight₂
+theorem iwahoriDegreeShifting_of_killA_ptW_autB (hK : IdealPowersAnnihilateCohomology) (hP : WeightedPointsKillIdeal) (hA : SemistableCompatibility.T.IwahoriCuspFormGaloisRep) : SemistableCompatibility.T.IwahoriDegreeShifting :=
+  semistableShiftOfParametric_holds (parametricDegreeShiftLocalGlobal_of hK hP) hA goodOf_holds
+end WeightedShifting.AllWeightsAssembly

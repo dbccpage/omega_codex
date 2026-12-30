@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.JetDeterminant.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.PlaceBelow02
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.Existence02
+import Gln.AnabelianGeometry.Foundations.Curves.JetDeterminant.ResidueRowCombination
+import Gln.AnabelianGeometry.Foundations.Curves.JetDeterminant.EffectiveDivisorsFinite
+
+namespace PadicSections
+namespace G
+
+theorem vDet : JetDeterminantClassFiniteness := vDet_of vBelowMap vPullEx residueMatrixKernelVector_holds effectiveDivisorsOnFinsetOfDegreeFinite_holds
+
+end G
+end PadicSections

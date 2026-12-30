@@ -1,0 +1,11 @@
+import Gln.ArtinConjecture.GaloisFields.Families.HidaControl.WeightComparison
+import Gln.ArtinConjecture.GaloisFields.Families.ControlTheorem.RestrictionClassicalLevel
+import Gln.ArtinConjecture.GaloisFields.Families.ControlTheorem.CoefficientChange
+import Gln.ArtinConjecture.GaloisFields.Families.ControlTheorem.WeightComparisonProductLevel
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGalois.Fam.productLevelComparisonOfWeight_holds : ArtinGalois.Fam.ProductLevelComparisonOfWeight := by
+  unfold ArtinGalois.Fam.ProductLevelComparisonOfWeight
+  intro hW
+  exact ArtinGaloisProofs.WeightLatticeComparison.productLevelComparison_of ArtinGalois.Fam.productLevelRestriction_holds (ArtinGalois.Fam.integralFormComparisonOfWeight_holds hW)

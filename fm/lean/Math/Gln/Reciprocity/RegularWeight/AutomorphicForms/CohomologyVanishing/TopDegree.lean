@@ -1,0 +1,7 @@
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.CohomologyVanishing.AboveDimension
+import Gln.Reciprocity.RegularWeight.HomologicalAlgebra.Annihilators.LevelAnnihilation
+
+noncomputable section
+namespace IntegralDuality
+theorem top_degree_vanishing : Classicality.T.VanishingAboveDimension₂ := topG_of indBd packG
+end IntegralDuality

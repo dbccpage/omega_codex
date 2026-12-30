@@ -1,0 +1,94 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.Correspondences.RigidRepresentativeStatement
+import Gln.AnabelianGeometry.Foundations.Curves.SupportRationality.UniformizerPowers
+import Gln.AnabelianGeometry.Foundations.Curves.SupportRationality.RiemannRochSpace
+
+noncomputable section
+
+open Classical
+
+namespace PadicSections.G.RigidRepresentative
+
+open PadicSections.B PadicSections.G.ThetaVarieties PadicSections.G.ZarhinThetaJacobians PadicSections.G.ThetaVarieties.RiemannRochSpaceMembership₂ PadicSections.G.ThetaVarieties.DivisorDegreeRank
+
+theorem coR_of : PadicSections.G.CorrespondenceCore.CoR := by
+  intro p K k Ω _ _ _ _ _ _ _ hp hUm h T hT C Φ d η i hMd hJd y
+  have hC := hMd.1
+  have : IsAlgClosed Ω := hUm.2.2.1
+  have hF : B.IsFunField Ω C.F := hC.1
+  have hg : B.IsGenus Ω C.F C.g := hC.2.1
+  set X : C.Dv := (i y : C.Dv) with hXdef
+  have hX0 : X.deg = 0 := (i y).2
+  have hinf : B.HDiv.deg (Finsupp.single C.inf (1 : ℤ)) = 1 := divisor_deg_single_eq_coeff hF _ 1
+  have hn : ∀ N : ℤ, (C.nInf N).deg = N := by
+    intro N
+    unfold Cv.nInf
+    rw [Finsupp.smul_single, smul_eq_mul, mul_one, divisor_deg_single_eq_coeff hF]
+  have hgS : C.ℓ (X + C.nInf ((C.g : ℕ) : ℤ)) ≠ 0 := by
+    have h := (hg.1 (X + C.nInf ((C.g : ℕ) : ℤ))).2
+    rw [divisor_deg_add₁₁, hX0, hn] at h
+    unfold Cv.ℓ; omega
+  have hrS : C.ℓ (X + C.nInf (C.rX X)) ≠ 0 :=
+    Nat.sInf_mem (⟨C.g, hgS⟩ : Set.Nonempty {r : ℕ | C.ℓ (X + C.nInf r) ≠ 0})
+  have hstep := PadicSections.K.riemann_roch_one_point_step Ω C.F hF
+  have hr1 : C.ℓ (X + C.nInf (C.rX X)) ≤ 1 := by
+    by_cases h0 : C.rX X = 0
+    · have e : X + C.nInf (C.rX X) = (X - Finsupp.single C.inf 1) + Finsupp.single C.inf 1 := by
+        rw [h0]; simp [Cv.nInf]
+      have hz : Module.finrank Ω (B.LSp (X - Finsupp.single C.inf 1)) = 0 :=
+        finrank_riemannRochSpace_eq_zero_of_deg_neg₂ hF (by rw [divisor_deg_sub₁₀, hX0, hinf]; norm_num)
+      have := hstep (X - Finsupp.single C.inf 1) C.inf
+      unfold Cv.ℓ; rw [e]; omega
+    · have hlt : C.rX X - 1 < C.rX X := by omega
+      have hz : C.ℓ (X + C.nInf ((C.rX X - 1 : ℕ) : ℤ)) = 0 := by
+        by_contra hne; exact Nat.notMem_of_lt_sInf hlt hne
+      have e : X + C.nInf (C.rX X) =
+          (X + C.nInf ((C.rX X - 1 : ℕ) : ℤ)) + Finsupp.single C.inf 1 := by
+        have : ((C.rX X : ℕ) : ℤ) = ((C.rX X - 1 : ℕ) : ℤ) + 1 := by omega
+        rw [this]; simp [Cv.nInf, add_smul, add_assoc]
+      have := hstep (X + C.nInf ((C.rX X - 1 : ℕ) : ℤ)) C.inf
+      unfold Cv.ℓ at hz ⊢; rw [e]; omega
+  have hne : B.LSp (X + C.nInf (C.rX X)) ≠ ⊥ := by
+    intro h; apply hrS; unfold Cv.ℓ; rw [h]; exact finrank_bot Ω C.F
+  obtain ⟨f, hf, hf0⟩ := Submodule.exists_mem_ne_zero_of_ne_bot hne
+  obtain ⟨Df, hDf⟩ := (PadicSections.V.CBaseT_base Ω C.F hF).2.2.1 f hf0
+  have hl1 : C.ℓ (X + C.nInf (C.rX X)) = 1 := by omega
+  have hD0 : Df.deg = 0 := PadicSections.K.deg_principal_eq_zero Ω C.F hF Df ⟨f, hf0, hDf⟩
+  set D := X + C.nInf (C.rX X) with hDdef
+  let φ : C.F ≃ₗ[Ω] C.F :=
+    { LinearMap.mulLeft Ω f with
+      invFun := fun x => f⁻¹ * x
+      left_inv := fun x => by
+        show f⁻¹ * (f * x) = x
+        rw [← mul_assoc, inv_mul_cancel₀ hf0, one_mul]
+      right_inv := fun x => by
+        show f * (f⁻¹ * x) = x
+        rw [← mul_assoc, mul_inv_cancel₀ hf0, one_mul] }
+  have hmap : (B.LSp (D + Df)).map (φ : C.F →ₗ[Ω] C.F) = B.LSp D := by
+    ext x
+    simp only [Submodule.mem_map]
+    constructor
+    · rintro ⟨g, hg', rfl⟩
+      exact mem_riemannRochSpace_iff_inL₅.2 ((inL_mul_iff_inL_add_of_isDivOf hDf g).2 (mem_riemannRochSpace_iff_inL₅.1 hg'))
+    · intro hx
+      refine ⟨f⁻¹ * x, mem_riemannRochSpace_iff_inL₅.2 ((inL_mul_iff_inL_add_of_isDivOf hDf _).1 ?_), ?_⟩
+      · rw [← mul_assoc, mul_inv_cancel₀ hf0, one_mul]; exact mem_riemannRochSpace_iff_inL₅.1 hx
+      · show f * (f⁻¹ * x) = x
+        rw [← mul_assoc, mul_inv_cancel₀ hf0, one_mul]
+  have hlE : C.ℓ (D + Df) = 1 := by
+    unfold Cv.ℓ
+    rw [← LinearEquiv.finrank_map_eq φ (B.LSp (D + Df)), hmap]
+    exact hl1
+  have hDfm : Df ∈ B.DegreeZeroDivisors Ω C.F := hD0
+  have hDfP : Df ∈ B.Prin Ω C.F := ⟨f, hf0, hDf⟩
+  refine ⟨y + i.symm ⟨Df, hDfm⟩, D + Df, C.rX X, ?_, ?_, hlE, ?_⟩
+  · apply (QuotientAddGroup.eq_iff_sub_mem).2
+    rw [add_sub_cancel_left]
+    apply (hJd.2.2.2.2.1 _).2
+    simpa using hDfP
+  · have := add_nonneg_of_mem_riemannRochSpace_of_isDivOf hF hf hDf; rwa [add_comm] at this
+  · rw [map_add, AddSubgroup.coe_add, ← hXdef]
+    simp only [AddEquiv.apply_symm_apply, hDdef]
+    abel
+
+end PadicSections.G.RigidRepresentative

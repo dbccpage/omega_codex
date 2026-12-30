@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Multivectors.Germ.UniformOverconvergence.ConvergenceDomain
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Multivectors.Construction.JetDefs
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Values.Main
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Theta.Existence
+noncomputable section
+namespace ArtinSoluble.L.Multivectors
+open Filter Topology Loc
+open Fam hiding Generic decompositionEmbedding₂
+end ArtinSoluble.L.Multivectors

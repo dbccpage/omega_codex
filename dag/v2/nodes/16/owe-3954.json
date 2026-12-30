@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Without Q in Iso, inst[0] and inst[1] are isomorphic yet separate differently on R2F Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md (sha256 857bac9b52cd), Iso section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f576e51f536c01402008b58526739221b2debbc25802f17a7e53186935dcc586",
+  "statement_sha256": "cdb37774017fe1839bbdd751bffdc690dc7b3777118d77eb33889c8b019f91c2",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The forgotten request field allows a relabeling that identifies the two displayed states, although their behavior on the marked request differs.",
-    "reviewed_statement_sha256": "f576e51f536c01402008b58526739221b2debbc25802f17a7e53186935dcc586",
+    "reviewed_statement_sha256": "cdb37774017fe1839bbdd751bffdc690dc7b3777118d77eb33889c8b019f91c2",
     "slug": "omitting-request-field-breaks-response-isomorphism",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

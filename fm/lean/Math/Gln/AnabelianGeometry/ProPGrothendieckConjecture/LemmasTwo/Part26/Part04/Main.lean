@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Lemmas.Part14
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Lemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Lemmas.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Lemmas.Part13
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Lemmas.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Lemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Lemmas.Part15
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part04.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part26.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part26.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part26.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.CurvesPositiveCharacteristic.FirstLemmas.Part02
+
+namespace ProPGrothendieck.MotivicMarkedExtensions.T1.D
+theorem discLiftsToPointField_holds : DiscLiftsToPointField := discLiftsToPointField_of_discRingIsLocalRing Z.towerLayersStatement_holds lo_holds
+theorem derivedSeries_all : DiscUnderAllSteps := discUnderAllSteps_of_lemmas Z.towerLayersStatement_holds discLiftsToPointField_holds sl_holds (solubleTameCoveringsSplit_of Z.towerLayersStatement_holds discDivisorsPrincipal_holds discLiftsToPointField_holds) stated_property_holds
+theorem d1_all : D1 := d1_of CurvesPositiveChar.d0_holds Z.towerLayersStatement_holds
+theorem th_all : TameGeneratorStatement := Z.th_of Z.df_holds Z.towerLayersStatement_holds
+end ProPGrothendieck.MotivicMarkedExtensions.T1.D

@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FirstOrderJets.InductionSteps.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.FirstOrderJets.PolynomialDifferences.Norm.LatticeExpansion
+
+
+namespace AbsoluteGrothendieck.FirstOrderJetsCompleteCurves.InductionSteps
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Arch AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.MagnusFoxCusps
+  AbsoluteGrothendieck.MagnusFoxCusps.Top AbsoluteGrothendieck.TruncatedMagnusSeries AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenOperatorOnFunctions Filter Topology
+
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem st_small_atEveryPrime : HomSmallOnLevelAtEveryPrime p := U.nrm_small_of_atEveryPrime p (MagnusCoordinates.magnusExpansion_holds₂ p)
+
+end
+
+end AbsoluteGrothendieck.FirstOrderJetsCompleteCurves.InductionSteps

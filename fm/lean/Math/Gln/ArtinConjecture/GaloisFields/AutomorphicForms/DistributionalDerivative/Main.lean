@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DistributionalDerivative.TranslateSplitting
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DistributionalDerivative.ApproximateIdentities
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.Hd.xHDer2_holds : ArtinGalois.AutomorphicHeckeAnalysis.Hd.SmoothEquivariantDerivOfUnimodular := by
+  show ArtinGalois.AutomorphicHeckeAnalysis.Hd.SmoothEquivariantDerivOfUnimodular
+  exact ArtinGaloisProofs.OneParameterDerivative.assemble2 ArtinGaloisProofs.OneParameterDerivative.testApproximateIdentities_holds

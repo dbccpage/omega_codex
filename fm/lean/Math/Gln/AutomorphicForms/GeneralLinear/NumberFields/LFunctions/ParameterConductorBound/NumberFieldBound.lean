@@ -1,0 +1,23 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.RationalCaseFromSteps
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.InverseRoots
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.PlacesAndSpectrum
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.ExplicitFormula
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.EntireFunction
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.SumsAndTwists
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.SpectraSumsTwists
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.Positivity
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.EulerProductSize
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.AnalyticConductorRatio
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.SizeOnLeftLines
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.Conductor
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.GrowthOverNumberField
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.NoPoleInduced
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.ParameterConductorBound.NumberFieldBoundFromSteps
+
+namespace GeneralLinearForms.B
+
+theorem one : One := one_of s_roots s_sig s_obeys s_xi s_closed s_spec s_zeros (s_ratio s_euler) s_pos
+theorem growsK : GrowsK := s_growthK (s_size s_euler) s_cond
+theorem overK : ConverseBoundOverNumberField := converseBoundOverNumberField_of_steps one growsK noPoleLargerDimension_holds
+
+end GeneralLinearForms.B

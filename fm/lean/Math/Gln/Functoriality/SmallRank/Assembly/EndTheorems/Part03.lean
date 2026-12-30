@@ -1,0 +1,10 @@
+import Gln.Functoriality.SmallRank.Assembly.EndTheorems.Part02
+import Gln.Functoriality.SmallRank.Assembly.CMFields.Main02
+import Gln.Functoriality.SmallRank.GaloisRepresentations.CompatibleSystemsCM.ResidualReducibility
+import Gln.Functoriality.SmallRank.Assembly.EllipticCurves.TotallyRealModularity
+import Gln.Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.WeightMonodromyVariants
+import Gln.Functoriality.SmallRank.Statements.FontaineMazur.Main
+namespace CMFieldModularityTheorems
+theorem ellipticCurvesCM : ModularityOverCMFields.Main ∧ ModularityOverCMFields.ModularityOverCMViaEndomorphismRing := ⟨ModularityOverCMFields.Final.main, ModularityOverCMFields.Final.mainEnd⟩
+theorem systemsCM : DerivedPatching.CompatibleSystemModularity.SysAll := DerivedPatching.sysAllOf ModularityOverCMFields.Final.fm
+end CMFieldModularityTheorems

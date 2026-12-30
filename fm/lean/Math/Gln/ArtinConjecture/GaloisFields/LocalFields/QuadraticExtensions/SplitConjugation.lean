@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.UnramifiedComputations.RieszHypotheses
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SpectralIdentity.ConjugateCompletions
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphicHeckeAnalysis.RieszLocalDistributionExistence
+
+theorem split_completion_conjugation_exists : ArtinGalois.AutomorphicHeckeAnalysis.RieszLocalDistributionExistence.CjS := by
+  intro k _ _ v _
+  exact ArtinGaloisProofs.MeanTestSpectralIdentity.conjCompletionEquiv_isSome v.1
+
+end ArtinGalois.AutomorphicHeckeAnalysis.RieszLocalDistributionExistence

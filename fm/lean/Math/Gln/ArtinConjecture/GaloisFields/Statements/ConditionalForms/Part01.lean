@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.Slices.UniformOrderCentralCharacter
+import Gln.ArtinConjecture.GaloisFields.Statements.AdelicMeasures.Unimodularity
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralTheory.SpectralComparison
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def SliceMeasureOfMeasurability : Prop := ArtinGalois.AdelicMeasuresSpectralDensities.PsiLoc → ArtinGalois.BaseChangeLemmaOfInputs.FormOps → ArtinGalois.AdelicMeasuresSpectralDensities.TrMeas → ArtinGalois.AdelicMeasuresSpectralDensities.IsobaricDataBorel → ArtinGalois.BaseChangeLemmaOfInputs.SliceMeasureOfUniformSlices
+end ArtinGalois.ConditionalImplications

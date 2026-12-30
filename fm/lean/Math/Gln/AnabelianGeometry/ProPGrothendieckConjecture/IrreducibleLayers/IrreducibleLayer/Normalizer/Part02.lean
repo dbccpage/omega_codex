@@ -1,0 +1,44 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.Automorphisms.FourierInversion
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.Automorphisms.FaithfulFrameMain
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.Automorphisms.FiniteOrderValues
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.Automorphisms.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.Automorphisms.TorsionFreeOnHomology
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.CommutingPowers.ContinuousHomomorphisms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.CommutingPowers.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.CommutingPowers.WeightsPermuted
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.Descent
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniLayer.RankOne
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.CyclotomicCharacter.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.Automorphisms.FunctionField
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FamiliesOfCurves.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FamiliesOfCurves.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.AbelianQuotient.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.Lemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.PowerSeriesRing
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.Lemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.Lemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.ValuesOnGenerators
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.CocycleExtension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.Lemmas.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.Invariants.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.PointExpansionMain
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.CocycleChart.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.BlockSums.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.CharacterExtension.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.CocyclePairs.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.Blocks.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.CommutingPowers.SurjectiveRationalPart
+
+namespace ProPGrothendieck.IR.SingleIrreducibleLayer
+theorem f0_z1 : ProPGrothendieck.IR.Z1 :=
+  have r1 := r1_of normalSubgroupsSpanEqually_holds b1_holds rk_holds
+  have t2 := t2_of completeDVRSeries_holds r1
+  z1_of centralizerFiniteOrderOnHomology_holds (centralizerDescentStep_of hg_holds) (irreducibleLayerChain_of torsionPointsOffHypersurfaceGenerate_holds (y1_of f2_holds f3_holds rk_holds) (y2_of f2_holds f3_holds) (g3_of f2_holds f3_holds linkedBlocks_holds sh_holds (translateGramDetNeZero_of_first r1)) (g4_of b1_holds sh_holds rk_holds r1 (translateGramDetNeZero_of_first r1)) t2 (r3_of t3_holds) (smallLayersNoCommutingPowers_of_projective projectivePGroupCommutingPowers_holds))
+theorem oneLayerGivesAllLayers_holds : OneLayerGivesAllLayers :=
+  have r1 := r1_of normalSubgroupsSpanEqually_holds b1_holds rk_holds
+  have t2 := t2_of completeDVRSeries_holds r1
+  OG_of_T2_R4_VG t2 (r4_of t3_holds rk_holds) (cofinalIrreducibilityCriterion_of_steps torsionPointsOffHypersurfaceGenerate_holds (y1_of f2_holds f3_holds rk_holds) (y2_of f2_holds f3_holds) (g3_of f2_holds f3_holds linkedBlocks_holds sh_holds (translateGramDetNeZero_of_first r1)) (g4_of b1_holds sh_holds rk_holds r1 (translateGramDetNeZero_of_first r1)) t2)
+theorem fc0_f4 : ProPGrothendieck.IR.F4 := f4_of y_IF
+theorem algClosedBaseCase_holds : ProPGrothendieck.IR.AlgClosedBaseCase := algClosedCase_of_subPadicSubfieldExists sk_holds
+end ProPGrothendieck.IR.SingleIrreducibleLayer

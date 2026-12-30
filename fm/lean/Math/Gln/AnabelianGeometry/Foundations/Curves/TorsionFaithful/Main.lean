@@ -1,0 +1,30 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FieldTheory.GaloisDescent.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.GaloisDescent.Commuting
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.UnramifiedDescent.Image
+import Gln.AnabelianGeometry.Foundations.FieldTheory.GaloisDescent.GeometricPart
+import Gln.AnabelianGeometry.Foundations.FieldTheory.GaloisDescent.FrobeniusLift
+import Gln.AnabelianGeometry.Foundations.FieldTheory.GaloisDescent.Constants
+import Gln.AnabelianGeometry.Foundations.FieldTheory.GaloisDescent.GeometricNormal
+import Gln.AnabelianGeometry.Foundations.FieldTheory.GaloisDescent.Closure
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.FilteredConjugacy.Main
+import Gln.AnabelianGeometry.Foundations.Curves.QuotientGenus.TameAndWild
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionFaithful.ManyFixedPlaces
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionFaithful.FiniteOrbit
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionFaithful.GenusBound
+import Gln.AnabelianGeometry.Foundations.Curves.QuotientGenus.FixedFunctionField
+import Gln.AnabelianGeometry.Foundations.Curves.QuotientGenus.Tame
+
+namespace PadicSections
+namespace G
+
+theorem unramifiedFieldIsoDescent_of_centralizerTrivial (hC : GeometricCentralizerTrivial) : UnramifiedOutsideFieldIsoDescent :=
+  unramifiedFieldIsoDescent_of_image_of_commutes descentImage_holds
+    (descent_commutes_of_steps descentCommutesGeometric_holds descentFrobeniusLiftExists_holds twistedFrobeniusTrivialOnConstants_holds geometricPartConjInvariant_holds hC descentCommutesOfGenerators_holds)
+
+theorem torsionTrivialAut_of_hurwitz (hH : KummerCoverHurwitzFormula) (hw : HurwitzPrimeOrderWild) : TorsionTrivialAutOverFpBar :=
+  torsionTrivialAut_of_finiteOrder_of_primeOrder (autFiniteOrderOverFpBar_of_fixed_places autFixingManyPlacesEqId_holds autPowerFixesManyPlaces_holds)
+    (primeOrderAutTrivialOverFpBar_of_hurwitz genusLeFixedFieldGenus_holds (hurwitzPrimeOrderAut_of_tame_of_wild (hurwitzPrimeOrderTame_of_kummerCoverHurwitz hH) hw) fixedFieldIsFunctionField_holds)
+
+end G
+end PadicSections

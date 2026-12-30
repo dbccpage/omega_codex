@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Families.OrdinaryComparison.LevelZeroGluing
+import Gln.ArtinConjecture.GaloisFields.Families.OrdinaryComparison.IntegralCoefficientRing
+set_option autoImplicit false
+theorem ArtinGalois.Fam.levelZeroComparisonOfFiniteModel_holds : ArtinGalois.Fam.LevelZeroComparisonOfFiniteModel := by
+  unfold ArtinGalois.Fam.LevelZeroComparisonOfFiniteModel
+  exact ArtinGaloisProofs.IntegralFiniteModelComparison.glue

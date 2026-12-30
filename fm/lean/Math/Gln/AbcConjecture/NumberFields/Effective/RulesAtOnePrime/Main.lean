@@ -1,0 +1,30 @@
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.Assembly
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.LengthAssembly
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.RealArithmetic
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.LetterLengthAtPlace
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.WordsModPrimePower
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.JoinUpperBound
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.ValuedLatticeArithmetic
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.TightWordBounds
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.LatticeWordBound
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.AdmissibleAtoms
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.WordSizes
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.TemplateWords
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.PlaceLengthBound
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.LatticeLengthsModPrime
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.LatticeLiouvilleInequality
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.DepthAndPlaceSum
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.Transfer
+import Gln.AbcConjecture.NumberFields.Effective.RulesAtOnePrime.RuleWords
+
+namespace AbcNumberFields.E.MachineQ
+
+theorem rules_of_dictionary_of_length_rule : AbcNumberFields.E.MachineQOf :=
+  machineQOf RulesAtPrimeProofs.rule_word_bounds place_depth_bound scale_parameter_pos RulesAtPrimeProofs.length_dimension_transfer place_sum_bound rule_error_bound sizes_before_prime sizes_at_prime
+
+theorem length_rule_mod_prime_of_slope_laws : PreQOf :=
+  preQOf_of wszUp ruleSize scaleWordsAdmissible_holds smallWordsAdmissible_holds movingWordsAdmissible_holds RulesAtPrimeProofs.eval_up_le_eval_M RulesAtPrimeProofs.eval_M_le_corner RulesAtPrimeProofs.eval_up_le_eval_up_K
+    RulesAtPrimeProofs.tightWord RulesAtPrimeProofs.ioLeOf conTOf placeL_of lattice_rule_of_slope_laws wordValueModPrime_eq_eval_up rep_origin_eq_zero RulesAtPrimeProofs.wordsAdmissibleReduction_holds relClose
+    RulesAtPrimeProofs.readRelOf transferAdd lengthTransferErrorBound_holds RulesAtPrimeProofs.rule_word_bounds place_depth_bound scale_parameter_pos place_sum_bound
+
+end AbcNumberFields.E.MachineQ

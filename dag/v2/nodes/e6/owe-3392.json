@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16470. Recovered claim (medium value): The hint step preserves source, fields and observations and changes the graph by exactly the declared delta (step_exact_graph_delta). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), step_preserves_*, step_exact_graph_delta. A check exists (woland/ConcretePromptRewrite.lean:step_exact_graph_delta) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "bb29c4fc73071bf7bef015346a147df972d65e17b1cd01545155378e44201a94",
+  "statement_sha256": "8dcfc881b19bdb9a2d93dbb74361a56fd6eb95d69dbeee80ae12ec91e68e7237",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -74,7 +74,7 @@
       "statement_sha256": "02a602077037705ec892f11591b5aaa1e3da59c547f050b8f89f73684351557f"
     },
     "rationale": "The original obligation and its recorded result both concern hint insertion observation preservation.",
-    "reviewed_statement_sha256": "bb29c4fc73071bf7bef015346a147df972d65e17b1cd01545155378e44201a94",
+    "reviewed_statement_sha256": "8dcfc881b19bdb9a2d93dbb74361a56fd6eb95d69dbeee80ae12ec91e68e7237",
     "slug": "hint-insertion-observation-preservation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

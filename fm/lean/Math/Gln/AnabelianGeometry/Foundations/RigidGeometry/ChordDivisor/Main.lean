@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.ChordDivisor.Gluing
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.SeriesFactorization.Main
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.SeriesFactorization.SeriesRoot
+noncomputable section
+namespace PadicSections.G.LocalCurveModels
+
+theorem chord_pullback_comparison_of_curve_side (hMx : TiltSeriesChordHypotheses₂) (hLc : ChordZerosGivePullback) : ChordMapIsPullback :=
+  chord_pullback_comparison_of_both_sides hMx (chordClassEqSumOfZeros_of_seriesRoot seriesHasRootInOpenDisc_holds) hLc
+
+theorem chordClassEqSumOfZeros_holds : ChordClassEqSumOfZeros := chordClassEqSumOfZeros_of_seriesRoot seriesHasRootInOpenDisc_holds
+end PadicSections.G.LocalCurveModels

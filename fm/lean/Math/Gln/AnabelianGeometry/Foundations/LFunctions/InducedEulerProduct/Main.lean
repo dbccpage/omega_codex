@@ -1,0 +1,5 @@
+import Gln.AnabelianGeometry.Foundations.LFunctions.InducedEulerProduct.TruncatedProduct
+import Gln.AnabelianGeometry.Foundations.Valuations.FundamentalIdentity.Main02
+namespace PadicSections.G
+theorem inducedEulerProduct_holds : PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.E2 := PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.TruncatedProduct.of_e1 fundamentalIdentity_holds
+end PadicSections.G

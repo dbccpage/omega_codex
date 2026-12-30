@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.WittVectors.Reduction
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.WittVectors.Part02
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.WittVectors.Part04
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.WittVectors.Part05
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.WittVectors.Part06
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.WittVectors.Part07
+import Gln.AnabelianGeometry.Foundations.LFunctions.ProductFormula.Part03
+noncomputable section
+open Classical Polynomial
+namespace PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory
+open HE HR
+theorem wittVector_primePowerCharacterReciprocity_holds : PrimePowerCharacterReciprocity := wittVector_reciprocity_implication_holds wittVector_lemma_two_holds wittVector_lemma_three_holds wittVector_lemma_four_holds wittVector_lemma_five_holds wittVector_lemma_six_holds wittVector_lemma_seven_holds
+theorem hMu_holds : HMu := productFormula_mu_implication_holds wittVector_lemma_seven_holds
+end PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory

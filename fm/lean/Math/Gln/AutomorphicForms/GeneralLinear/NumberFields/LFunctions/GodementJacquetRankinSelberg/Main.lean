@@ -1,0 +1,22 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.LinearChangeOfVariables
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.FourierInversion
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.GaussDecomposition
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.Support
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.FourierTransform
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.BoxZetaIntegral
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.IndependentRows
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.TestFunctionReduction
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.DualIntegral
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.InductiveStep
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.CongruenceMeans
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.LFunctions.GodementJacquetRankinSelberg.EqualityOfIntegrals
+
+namespace WeightedShifting
+theorem testFunctions_holds : TestFunctionProperties := testFunctions_of_basic s_basic
+theorem means_all : St_means := s_means s_basic testFunctions_holds
+theorem box_all : St_box := s_box s_basic s_gauss (s_support s_basic) (s_transform testFunctions_holds)
+theorem functions_all : St_functions :=
+  s_functions s_basic testFunctions_holds (s_support s_basic) (s_transform testFunctions_holds) box_all
+    (s_dual s_basic testFunctions_holds (s_transform testFunctions_holds) box_all (s_rows s_basic testFunctions_holds (s_open s_basic testFunctions_holds (s_support s_basic) box_all)))
+theorem result : Result := s_result s_basic testFunctions_holds box_all functions_all means_all
+end WeightedShifting

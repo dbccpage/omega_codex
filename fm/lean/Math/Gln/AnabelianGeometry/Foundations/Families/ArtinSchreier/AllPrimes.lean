@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierFamily.Statement
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierFamily.OddCharacteristic
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierCharTwo.FromHurwitz
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.HurwitzStatementAlgebraic
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.HurwitzDegreeOne
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.GaloisReduction
+import Gln.AnabelianGeometry.Foundations.Valuations.FunctionFieldRamification.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.KrullSeparation
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameAffineLine.InfinitePlace
+import Gln.AnabelianGeometry.Foundations.Valuations.FunctionFieldRamification.Conjugacy
+
+namespace PadicSections
+
+theorem unramifiedRankTwoRepExists_holds : G.UnramifiedRankTwoRepExists :=
+  G.of_odd_two G.hhodd_holds
+    (G.artinSchreierFamilyCharTwo_of_hurwitz (G.affineLine_tame_trivial_of_finite_cover_algebraic
+      (G.tameCoverFiniteReductionAlgebraic_of_inertia G.krullClosedSubgroupSeparation_holds G.valuationRingConjugacy_holds G.uniquePoleValuationRing_holds G.ramificationFromInertia_and_conjugacy.1)
+      G.tameCover_affineLine_hurwitz_algebraic_holds))
+
+end PadicSections

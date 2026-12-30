@@ -1,0 +1,46 @@
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part02
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part03
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part04
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part01
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part14
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part15
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part16
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part17
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part18
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part19
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part20
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part21
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part08
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part10
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part11
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part12
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part13
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part06
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part07
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part05
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FieldTheory.FixedFieldsValuations.Part09
+
+noncomputable section
+namespace PadicSections.GrothendieckTeichmullerTheory.GaloisActionOnCovers
+
+theorem fixedFieldValuation_holds : AV := ⟨fixedFieldValuationFact1_holds, fixedFieldValuationFact2_holds, fixedFieldValuationFact3_holds, fixedFieldValuationFact4_holds, fixedFieldValuationFact5_holds, fixedFieldValuationFact6_holds, fixedFieldValuationFact7_holds,
+  fun J u hu => ⟨fixedFieldValuationFact8_holds J u hu, fixedFieldValuationFact9_of_fact6 fixedFieldValuationFact6_holds J u hu, fun J' h => fixedFieldValuationTenth_holds J J' h⟩⟩
+theorem fixedElementIsPolynomialQuotient_holds : FixedElementIsPolynomialQuotient := fun h w v hw hg hv => fixedElementQuotientFact2_holds h w v hw (fixedElementQuotientFact1_holds h w v hw hg) hv
+theorem TRN_holds : GaloisAlgebraStatementA :=
+  transitivity_of_parts fixedFieldValuationFact3_holds transitivityLemmaFirst_holds b2_tensorTransferUnipotentType (ringHomsConjugateOfAgree_of fixedFieldValuationFact3_holds fixedElementQuotientFact1_holds fixedElementQuotientFact2_holds transitivityLemmaFirst_holds b2_tensorTransferUnipotentType) transitivityLemmaFourth_holds
+theorem b2h_residueFieldAtPointEqAlgClosure : ResidueFieldAtPointEqAlgClosure := residueFieldAtPointEqAlgClosure_of valuationLemmaFourth_holds valuationRingUnitDenominator_holds
+theorem VAL_holds : ValuationStatement₂ := b2_val_of b2_val1 b2_val2 b2h_residueFieldAtPointEqAlgClosure valuationLemmaFourth_holds valuationRingUnitDenominator_holds
+theorem FIX_holds : GaloisFixedStatement := b2_fix_of (b2_fix1_of b2_val2 b2h_residueFieldAtPointEqAlgClosure valuationLemmaFourth_holds)
+theorem CNJ_holds : ConjugacyStatement := conjugacyStatement_holds
+theorem belyiStep1_main : BelyiStep1 := belyiStep1_holds
+theorem belyiStep2_main : BelyiStep2 := belyiStep2_holds
+theorem galoisAlgebraStatement2_main : galoisAlgebraStatement2 := galoisAlgebraStatement2_holds
+theorem belyiStatement_holds : BelyiStatement := galoisAlgebraStatement2_holds belyiStep1_holds belyiStep2_holds
+theorem b2h_baseBelyiImplication : baseBelyiImplication := b2_baseBelyiImplication
+theorem galoisAlgebraFact15_holds : GaloisAlgebraFact15 := b2_baseBelyiImplication fixedFieldValuation_holds belyiStatement_holds FIX_holds fixedElementIsPolynomialQuotient_holds
+theorem b2h_belyiImplication : belyiImplication := b2_belyiImplication
+theorem b2h_belyiStep : BelyiStep := b2_belyiImplication galoisAlgebraFact15_holds
+theorem b2h_invarianceImplication : invarianceImplication := b2_invarianceImplication
+theorem INV_holds : GaloisAlgebraFact9 := b2_invarianceImplication fixedFieldValuation_holds
+
+end PadicSections.GrothendieckTeichmullerTheory.GaloisActionOnCovers

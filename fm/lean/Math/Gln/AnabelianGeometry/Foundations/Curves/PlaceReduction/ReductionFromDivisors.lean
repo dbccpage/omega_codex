@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.PlaceReduction.ReductionFromClauses
+import Gln.AnabelianGeometry.Foundations.Curves.PlaceReduction.Existence
+import Gln.AnabelianGeometry.Foundations.Curves.PlaceReduction.LinearDisjointness
+import Gln.AnabelianGeometry.Foundations.Curves.PlaceReduction.RiemannRochSpaces
+
+noncomputable section
+
+namespace PadicSections.G.ThetaVarieties
+
+theorem everyPlaceHasReduction_holds : EveryPlaceHasReduction := everyPlaceHasReduction_of_linearDisjoint constantExtensionLinearDisjoint_holds
+
+theorem JR_of_gaussUnitDivisorReduces (h2 : GaussUnitDivisorReduces) : CurveWithFormFifthStatement :=
+  JR_of_placeReduction_clauses everyPlaceHasReduction_holds h2 (placeReductionFibreCondition_of_gaussUnitDivisorReduces h2)
+
+end PadicSections.G.ThetaVarieties

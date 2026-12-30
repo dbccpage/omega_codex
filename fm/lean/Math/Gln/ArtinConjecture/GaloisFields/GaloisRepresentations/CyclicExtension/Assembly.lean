@@ -1,0 +1,58 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.GaloisFamilies.MainTheorems
+import Gln.ArtinConjecture.GaloisFields.Algebra.CompletedLocalRings.Functoriality
+import Gln.ArtinConjecture.GaloisFields.Algebra.CompletedLocalRings.FiniteMain
+import Gln.ArtinConjecture.GaloisFields.Algebra.CompletedLocalRings.Flat
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.PolarisedExtension.SpanningIrreducible
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.PolarisedExtension.Main
+import Gln.ArtinConjecture.GaloisFields.Algebra.PowerSeries.AlgebraicIsConstant
+import Gln.ArtinConjecture.GaloisFields.Algebra.Excellence.PowerSeriesNormalization
+import Gln.ArtinConjecture.GaloisFields.Algebra.Excellence.CompletionNormal
+import Gln.ArtinConjecture.GaloisFields.Algebra.Excellence.ReducedCharZero
+import Gln.ArtinConjecture.GaloisFields.Algebra.Excellence.ReducedCharP
+import Gln.ArtinConjecture.GaloisFields.Algebra.Excellence.ReducedFibreCriterion
+import Gln.ArtinConjecture.GaloisFields.Algebra.Excellence.FrameExistence
+import Gln.ArtinConjecture.GaloisFields.Algebra.Excellence.Main
+import Gln.ArtinConjecture.GaloisFields.Algebra.Excellence.FrameLemma
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.RayClassCharacters.Main
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.KummerExtensions.ChebotarevFixedPlaces
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.KummerExtensions.Main
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.KummerExtensions.Assembly
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.KummerExtensions.SUnitRoots
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.KummerExtensions.KernelRotation
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.FrobeniusRoots.Main02
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.FrobeniusRoots.Pullback
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.FrobeniusRoots.CompletedRepresentation
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.CyclicExtension.CoefficientEnlargement
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.CyclicExtension.ExtensionExistence
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.CyclicExtension.Multiplicity
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.CyclicExtension.LocalFactor
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.CyclicExtension.Equivariance
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.CyclicExtension.Main
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.CyclicExtension.CompletionDescent
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.RootRatios.LargeCoefficients
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.RootRatios.CoefficientDescent
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.RootRatios.PrimeChoice
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.RootRatios.Main
+set_option autoImplicit false
+open ArtinGalois.ReciprocityTheoremAssembly
+
+theorem ArtinGaloisProofs.r14_head.completedLocalRingNormal_holds : CompletedLocalRingNormal :=
+  completionNormalOfParts_holds hatBasic_holds hatFinite_holds noetherNormalisationAtPrime_holds powerSeriesCompletionNormal_holds
+    (completionReducedCharZero_holds hatBasic_holds hatFinite_holds noetherNormalisationAtPrime_holds powerSeriesCompletionNormal_holds)
+    (completionReducedCharP_holds hatBasic_holds) normalOfFlatValuation_holds
+
+theorem ArtinGaloisProofs.r14_head.cyclicExtensionInput_of_systemInputs (hS : SIn) : AuxiliaryPrimeLemma :=
+  n_R11_2_holds hS r11_2S_holds r11_2a_holds r11_2b_holds
+
+theorem ArtinGalois.ReciprocityTheoremAssembly.h_Alg_holds : ArtinGalois.ReciprocityTheoremAssembly.H_Alg := by
+  unfold ArtinGalois.ReciprocityTheoremAssembly.H_Alg
+  intro hS
+  exact ⟨hS, ArtinGaloisProofs.r14_head.completedLocalRingNormal_holds, hatBasic_holds, hatFinite_holds, hatFlat_holds, frameExC_holds,
+    r10_2_holds, r15_3alg_holds, vFacts_holds⟩
+
+theorem ArtinGalois.ReciprocityTheoremAssembly.h_R0_2_holds : ArtinGalois.ReciprocityTheoremAssembly.H_R0_2 := by
+  unfold ArtinGalois.ReciprocityTheoremAssembly.H_R0_2
+  intro hS hFs hF
+  exact n_R0_2_holds (h_Alg_holds hS) hFs hF r14_1_holds r14_2alg_holds r15_2aC_holds r15_2bC_holds
+    chebFix_holds (ArtinGaloisProofs.r14_head.cyclicExtensionInput_of_systemInputs hS) r11_rep_holds r11_3_holds r11_pull_holds r14_Eq_holds r14_0_holds
+    r14_T_holds r14_1w_holds r14_2_holds r14_3a_holds r15_1a_holds r15_1_holds r15_2_holds r15_3_holds

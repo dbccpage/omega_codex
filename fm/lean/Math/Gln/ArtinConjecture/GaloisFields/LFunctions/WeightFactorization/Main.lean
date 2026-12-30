@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WeightFactorization.FromExpansion
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WeightFactorization.Grouping
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WeightFactorization.RemainderRepresentation
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGaloisProofs.WeightFactorizationAssembly
+open ArtinGalois
+
+theorem qAsm_of_restRep (h : WeightExpansionGrouping.RestRepN) : SelectionFamilyTruncation.WeightFactorizationReduction := qAsm_of_rep (rep_of_restRep h)
+end ArtinGaloisProofs.WeightFactorizationAssembly
+
+theorem ArtinGalois.SelectionFamilyTruncation.qAsm_holds : ArtinGalois.SelectionFamilyTruncation.WeightFactorizationReduction := ArtinGaloisProofs.WeightFactorizationAssembly.qAsm_of_restRep ArtinGaloisProofs.WeightFactorizationAssembly.restRep_holds

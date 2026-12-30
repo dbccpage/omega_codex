@@ -90,7 +90,9 @@ end AnomalonReview
 namespace AnomalonReview
 
 -- A common syntactic pattern can suggest a proof obligation. The argument
--- using it is reusable precisely where a local witness can be supplied.
+-- using it is reusable wherever a local witness can be supplied. The witness
+-- is enough, not needed: `ReusablePreconditions.zeroLeft_strict` gives an
+-- involution that breaks `ZeroLeft` and still meets the conclusion of `twice`.
 def ZeroLeft (op : Nat → Nat → Nat) := ∀ n, op 0 n = n
 
 theorem add_ok : ZeroLeft Nat.add := Nat.zero_add

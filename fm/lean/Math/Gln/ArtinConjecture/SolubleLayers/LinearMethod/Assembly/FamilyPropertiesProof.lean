@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Assembly.FamilyProperties
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Assembly.Families
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.FixedPrimes.LimitForms.Hypotheses
+namespace ArtinSoluble
+end ArtinSoluble

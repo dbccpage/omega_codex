@@ -1,0 +1,8 @@
+import Gln.Reciprocity.LocalLanglands.Compatibility.FromPrerequisites
+import Gln.Reciprocity.LocalLanglands.WeilGroups.LocalMaps
+import Gln.Reciprocity.LocalLanglands.Induction.UnitaryRepresentations
+import Gln.Reciprocity.LocalLanglands.Weights.CircleInSU2
+import Gln.Reciprocity.LocalLanglands.EulerFactors.Segments
+import Gln.Reciprocity.LocalLanglands.EulerFactors.PeriodicDivisorSeparation
+
+theorem LocalLanglandsTheory.localGlobal_of (K : LocalLanglandsTheory.CompatibilityPrerequisites) : LocalLanglandsTheory.LocalGlobal := LocalLanglandsTheory.localGlobal_of' K LocalLanglandsTheory.s_weil LocalLanglandsTheory.s_reps LocalLanglandsTheory.s_circle LocalLanglandsTheory.s_seg LocalLanglandsTheory.s_sep

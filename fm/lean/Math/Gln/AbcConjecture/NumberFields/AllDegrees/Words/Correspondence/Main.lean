@@ -1,0 +1,20 @@
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.Assembly
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.CorrespondenceConstants
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.FrameReduction
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.ZeroAtoms
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.MovedLetterValue
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.HeadOfCharacters
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.ModuleOfBlocks
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.MovedStepLength
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.PreimagePoints
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.SituationsExist
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.LetterPairs
+import Gln.AbcConjecture.NumberFields.AllDegrees.Words.Correspondence.UnitFrame
+
+namespace AbcNumberFields.DegreeFree.Words.WittPointDictionary
+
+theorem dictionaryWithIntegerConstants_holds : DictionaryWithIntegerConstants :=
+  dictionaryWithIntegerConstants_of_parts numericGlue frameReduce unitFrameCoreReduction_holds situationsExistOf zeroAtoms movedValue letterPairs
+    headOfCharacters moduleOfBlocks movedLength preimageExists
+
+end AbcNumberFields.DegreeFree.Words.WittPointDictionary

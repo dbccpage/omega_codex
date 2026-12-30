@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowerOfLevels.Ramification.BranchPlaces02
+
+namespace AbsoluteGrothendieck.LevelTower.Rm
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.L0
+  AbsoluteGrothendieck.CrossedProductTowers Filter Topology Matrix
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+
+theorem branchPointsFinite_of_centresFinite (hI : In p) (hF : ramifiedPlaceCentresFinite p) : RamificationLocusFinite p :=
+  branchPointsFinite_of_everyPlaceHasCentre hI hF (rm_existsCentre hI) (finitePlacesBelowCentre_of_in₂ hI)
+
+end
+end AbsoluteGrothendieck.LevelTower.Rm

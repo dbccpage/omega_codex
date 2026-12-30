@@ -1,0 +1,46 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.Germs.Main
+import Gln.ArtinConjecture.GaloisFields.Assembly.LargeScalars.DataExistence
+import Gln.ArtinConjecture.GaloisFields.Assembly.LargeScalars.ScalarField
+import Gln.ArtinConjecture.GaloisFields.Assembly.LargeScalars.EnlargedScalarField
+import Gln.ArtinConjecture.GaloisFields.Assembly.LargeScalars.WithDescent
+import Gln.ArtinConjecture.GaloisFields.Assembly.Germs.GermProperties
+import Gln.ArtinConjecture.GaloisFields.Families.GermRepresentation.GroundField
+import Gln.ArtinConjecture.GaloisFields.Families.GermData.Existence
+import Gln.ArtinConjecture.GaloisFields.Families.GermRepresentation.ContinuousLift
+import Gln.ArtinConjecture.GaloisFields.Families.GermRepresentation.Existence
+import Gln.ArtinConjecture.GaloisFields.Families.GermRepresentation.MarkedPrimeProjector
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.JetLattices.ContinuousLimitLift
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.JetLattices.LimitFields
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.ResidueDescent.Assembly
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.ResidueDescent.ConjugateToLimit
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.ResidueDescent.Descent
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.JetLattices.ContinuousLattice
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.JetLattices.LatticeBound
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.JetLattices.Levels
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.IdempotentProjection.Assembly
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.IdempotentProjection.BasisProjection
+import Gln.ArtinConjecture.GaloisFields.Families.GermRepresentation.Polarization
+import Gln.ArtinConjecture.GaloisFields.Families.GermRepresentation.FrobeniusCharpoly
+import Gln.ArtinConjecture.GaloisFields.Families.GermRepresentation.Crystalline
+import Gln.ArtinConjecture.GaloisFields.Families.GermDescent.HeckeCompatibility
+import Gln.ArtinConjecture.GaloisFields.Families.GermData.Integrality
+import Gln.ArtinConjecture.GaloisFields.Families.GermDescent.Descent
+set_option autoImplicit false
+
+namespace ArtinGaloisProofs.jfrdb
+
+theorem latticec : ArtinGalois.JetResidueLattice.ImpAt_latticec :=
+  ArtinGalois.JetResidueLattice.continuous_limit_lift_holds ArtinGalois.JetResidueLattice.fields_holds (ArtinGalois.JetResidueLattice.resAsm_holds ArtinGalois.JetResidueLattice.residueQ_holds ArtinGalois.JetResidueLattice.residueDown_holds)
+    (ArtinGalois.JetResidueLattice.latAsmC_holds ArtinGalois.JetResidueLattice.latticeBound_holds) ArtinGalois.JetResidueLattice.levels_holds (ArtinGalois.FrobeniusProjector.projAsm_holds ArtinGalois.FrobeniusProjector.frobeniusPolynomialProjector_holds)
+
+theorem impAtC2 : ArtinGalois.IntegralGermMap.ImpAtC2 :=
+  ArtinGalois.IntegralGermMap.germ_properties_holds ArtinGalois.JG.impAt_G_holds ArtinGalois.JG.impAt_F1_holds
+    (ArtinGalois.ContinuousJetModels.integralRepOfContinuousLattice_holds ArtinGalois.JG.impAt_ex_holds ArtinGalois.InertiaProjectorUpToConjugation.marked_prime_projector_holds latticec)
+    ArtinGalois.JG.impAt_pol_holds ArtinGalois.JG.germ_frobenius_charpoly_holds ArtinGalois.JG.impAt_D_holds ArtinGalois.IntegralGermMap.germ_hecke_compatibility_holds
+    ArtinGalois.IntegralGermMap.germMapIntegral_holds ArtinGalois.IntegralGermMap.impAt_desc_holds
+
+end ArtinGaloisProofs.jfrdb
+
+theorem ArtinGalois.ContinuousJetModels₂.largeFieldHypothesesOfContinuousJets_holds : ArtinGalois.ContinuousJetModels₂.LargeFieldHypothesesOfContinuousJets := by
+  unfold ArtinGalois.ContinuousJetModels₂.LargeFieldHypothesesOfContinuousJets
+  exact ArtinGalois.LargeScalarFieldGivenDescent.largeScalarsOfDescentScalarField_holds ArtinGalois.LargeScalars.dataEx_holds ArtinGalois.LargeScalars.largeEx_holds ArtinGalois.LargeScalarFieldGivenDescent.existsLargeScalarFieldOfDescent_holds ArtinGaloisProofs.jfrdb.impAtC2

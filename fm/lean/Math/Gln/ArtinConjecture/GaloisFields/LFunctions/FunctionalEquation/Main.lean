@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.FunctionalEquation.Combined
+set_option autoImplicit false
+
+theorem ArtinGalois.FamilyConductorBounds.completedFEOfFixedDualMatch_holds : ArtinGalois.FamilyConductorBounds.CompletedFEOfFixedDualMatch := ArtinGaloisProofs.MeromorphicConjFunctionalEquation.main

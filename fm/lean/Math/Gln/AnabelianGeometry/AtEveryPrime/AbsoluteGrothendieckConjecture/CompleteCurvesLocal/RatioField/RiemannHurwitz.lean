@@ -1,0 +1,61 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.RatioField.RiemannHurwitz
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.RatioField.PlaceFibres
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.Statement
+
+namespace AbsoluteGrothendieck.ClosedSurfaceTowers.RatioFieldCharacters
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers.GA AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers.DE
+open AbsoluteGrothendieck.L0 (Qb)
+
+noncomputable section
+variable {p : ℕ} [Fact p.Prime] {X : BaseAtEveryPrime p} {A : ArithAtEveryPrime X}
+
+set_option maxSynthPendingDepth 3 in
+set_option synthInstance.maxSize 512 in
+set_option maxHeartbeats 800000 in
+set_option synthInstance.maxHeartbeats 200000 in
+theorem riemannHurwitzFormula_of_galoisTheory_atEveryPrime (hG : GaloisTheoryStatementAtEveryPrime p) : RiemannHurwitzFormulaAtEveryPrime p := by
+  intro X A T V _ _ hV
+  classical
+  have := finiteDimensional_over_M_top_atEveryPrime T.toPre0AtEveryPrime V
+  have hdeg : Module.finrank (T.M ⊤) (T.M V) = (T.D ⊓ V).relIndex T.D := by
+    have h1 := (hG X A T.toPre0AtEveryPrime ⊤ isOpen_univ).2.2.2.1 V hV le_top
+    rw [inf_top_eq, ← Module.finrank_mul_finrank (RatFunc (Qb p)) (T.M ⊤) (T.M V)] at h1
+    have hpos : 0 < Module.finrank (RatFunc (Qb p)) (T.M ⊤) := Module.finrank_pos
+    exact Nat.eq_of_mul_eq_mul_left hpos (h1.trans (mul_comm _ _))
+  obtain ⟨hπ0, hF2⟩ := FunctionFieldAdelesRiemannRoch.fundamentalEquality_holds (Qb p) (T.M ⊤) (T.M V)
+  choose π hπ using hπ0
+  choose tb htb using fun b : Place (Qb p) (T.M ⊤) => exists_isUnif_thm b
+  let e : Place (Qb p) (T.M V) → ℤ := fun V' => FunctionFieldAdelesRiemannRoch.ord V' (algebraMap (T.M ⊤) (T.M V) (tb (π V')))
+  have he : ∀ (V' : Place (Qb p) (T.M V)) (V0 : Place (Qb p) (T.M ⊤)) (s : T.M ⊤),
+      V'.1.comap (algebraMap (T.M ⊤) (T.M V)) = V0.1 → IsUnif V0 s →
+      e V' = FunctionFieldAdelesRiemannRoch.ord V' (algebraMap (T.M ⊤) (T.M V) s) := by
+    intro V' V0 s hV0 hs
+    have e0 : V0 = π V' := Subtype.ext (hV0.symm.trans (hπ V'))
+    subst e0
+    show FunctionFieldAdelesRiemannRoch.ord V' _ = _
+    rw [FunctionFieldAdelesRiemannRoch.ord_algebraMap_eq_ramification_mul hV0 (htb _) s, FunctionFieldAdelesRiemannRoch.ord_unif _ hs, mul_one]
+  obtain ⟨-, hrh⟩ := FunctionFieldAdelesRiemannRoch.riemannHurwitzFormula_holds₄ (Qb p) (T.M ⊤) (T.M V) e he
+  have hπb : ∀ b, ∀ V' ∈ fixedFieldPlacesOverAtEveryPrime T.toPre0AtEveryPrime V b, π V' = b := fun b V' hV' =>
+    Subtype.ext ((hπ V').symm.trans hV')
+  have hsum : ∀ b, (fixedFieldPlacesOverAtEveryPrime T.toPre0AtEveryPrime V b).Finite ∧ (∀ V' ∈ fixedFieldPlacesOverAtEveryPrime T.toPre0AtEveryPrime V b, 1 ≤ e V') ∧
+      ∑ᶠ V' ∈ fixedFieldPlacesOverAtEveryPrime T.toPre0AtEveryPrime V b, e V' = Module.finrank (T.M ⊤) (T.M V) := fun b => by
+    obtain ⟨h1, h2, h3⟩ := hF2 b (tb b) (htb b)
+    refine ⟨h1, fun V' hV' => ?_, ?_⟩
+    · show 1 ≤ FunctionFieldAdelesRiemannRoch.ord V' _
+      rw [hπb b V' hV']; exact h2 V' hV'
+    · rw [← h3]
+      exact finsum_mem_congr rfl fun V' hV' => by show FunctionFieldAdelesRiemannRoch.ord V' _ = _; rw [hπb b V' hV']
+  have hone : ∀ V', e V' - 1 = 0 := fun V' => by
+    obtain ⟨O, hO⟩ := exists_place_over_fixedField_place₂_atEveryPrime T ⊤ (π V')
+    have hb : placeBelowFixedField₂AtEveryPrime T.toPre0AtEveryPrime ⊤ O = π V' := Subtype.ext hO
+    have hV' : V' ∈ fixedFieldPlacesOverAtEveryPrime T.toPre0AtEveryPrime V (placeBelowFixedField₂AtEveryPrime T.toPre0AtEveryPrime ⊤ O) := by rw [hb]; exact hπ V'
+    obtain ⟨h1, h2, h3⟩ := hsum (placeBelowFixedField₂AtEveryPrime T.toPre0AtEveryPrime ⊤ O)
+    refine sub_eq_zero.mpr (AbsoluteGrothendieck.W83.TowerRiemannHurwitz₂.forall_eq_one_of_finsum_eq_ncard _ h1 e h2 ?_ V' hV')
+    rw [h3, hdeg, ncard_places_over_eq_relIndex_atEveryPrime T V hV O]
+  simp only [hone, finsum_zero, add_zero] at hrh
+  rw [hdeg] at hrh
+  linarith
+
+end
+
+end AbsoluteGrothendieck.ClosedSurfaceTowers.RatioFieldCharacters

@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.CartierOperator.CriterionFromParts
+import Gln.AnabelianGeometry.Foundations.Curves.CartierOperator.KernelAndOrders
+import Gln.AnabelianGeometry.Foundations.Curves.KummerTower.Degree
+import Gln.AnabelianGeometry.Foundations.Curves.KummerTower.Automorphism
+import Gln.AnabelianGeometry.Foundations.Curves.KummerTower.PullbackOfForms
+import Gln.AnabelianGeometry.Foundations.Curves.CartierOperator.ComponentRegularity
+import Gln.AnabelianGeometry.Foundations.Curves.CartierOperator.RegularComponents
+
+namespace PadicSections
+namespace G
+
+theorem cartierInjectivityCriterion_holds : CartierInjectivityCriterion :=
+  singleField_criterion_of_steps cartierKernelExact_holds kummerTower_degree_holds kummerTower_automorphism_holds towerPullback_injective_holds formsOneDimensional_holds component_regular_iff_order_bound
+    component_regular_of_regular_form formDivisorOrderCriterion_holds exactFormHasDivisor_holds
+
+end G
+end PadicSections

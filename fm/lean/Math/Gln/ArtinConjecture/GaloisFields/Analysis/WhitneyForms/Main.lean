@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.Analysis.WhitneyForms.KernelLiftsIdentity
+import Gln.ArtinConjecture.GaloisFields.Analysis.WhitneyForms.LocallyFiniteSums
+import Gln.ArtinConjecture.GaloisFields.Analysis.WhitneyForms.ExteriorDerivative
+set_option autoImplicit false
+namespace ArtinGalois.WhitneyFormsOnLists
+theorem whitneyOf_holds : ArtinGalois.WhitneyFormsOnLists.WhitneyOf := by
+  unfold ArtinGalois.WhitneyFormsOnLists.WhitneyOf
+  exact ArtinGaloisProofs.WhitneyFormSplit.whitneyOf_of ArtinGaloisProofs.WhitneyFormSplit.whitneyFormProperties_holds ArtinGaloisProofs.WhitneyFormSplit.locallyFiniteFormSums_holds
+end ArtinGalois.WhitneyFormsOnLists

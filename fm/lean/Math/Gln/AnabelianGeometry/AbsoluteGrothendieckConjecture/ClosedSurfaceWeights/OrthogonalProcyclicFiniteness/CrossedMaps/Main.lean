@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceWeights.OrthogonalProcyclicFiniteness.CrossedMaps.FromCompatibleLevels
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceWeights.OrthogonalProcyclicFiniteness.CrossedMaps.NonzeroClass
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceWeights.OrthogonalProcyclicFiniteness.CrossedMaps.LevelAssembly
+
+namespace AbsoluteGrothendieck.ProcyclicUniformWeights.OrthogonalProcyclicFiniteness₂
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem crossedMapsSingleClass_holds : crossedMapsSingleClass p := crossedMapsSingleClass_of_compatibleLevels p (compatibleLevelsNonzeroClass_holds p) (levelAssembly_holds p)
+
+theorem crossedMapsSpanModCoboundaries_holds : crossedMapsSpanModCoboundaries p := crossedMapsSpanModCoboundaries_of_singleClass p (crossedMapsSingleClass_holds p)
+
+end
+end AbsoluteGrothendieck.ProcyclicUniformWeights.OrthogonalProcyclicFiniteness₂

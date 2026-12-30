@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part42
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part18
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part24.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part24.Lemmas.Part02
+
+namespace ProPGrothendieck.MotivicMarkedExtensions.W
+theorem weight_statement_of_weightsFromCompletedLayers (wk : WeightsFromCompletedLayers) : SecondWeightStatement := weight_statement_of_motivesHaveWeightsZeroOne LH_holds₂ wk
+theorem auxiliary_lemma_holds₂ : LL := auxiliary_lemma_of quotientCurves_holds
+end ProPGrothendieck.MotivicMarkedExtensions.W

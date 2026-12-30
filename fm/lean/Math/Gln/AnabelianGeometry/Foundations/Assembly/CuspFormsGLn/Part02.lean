@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.Foundations.AutomorphicForms.Twists.Main
+import Gln.AnabelianGeometry.Foundations.HeckeAlgebras.Eigenforms.Main
+import Gln.AnabelianGeometry.Foundations.GroupTheory.DoubleCosetMass.Part02
+import Gln.AnabelianGeometry.Foundations.GroupTheory.DoubleCosetMass.Part05
+import Gln.AnabelianGeometry.Foundations.LinearAlgebra.SimultaneousDiagonalization.Main
+import Gln.AnabelianGeometry.Foundations.GroupTheory.DoubleCosetMass.Stabilizers
+import Gln.AnabelianGeometry.Foundations.GroupTheory.DoubleCosetMass.Part06
+import Gln.AnabelianGeometry.Foundations.AutomorphicForms.CuspFormsGLn.Part04
+import Gln.AnabelianGeometry.Foundations.AutomorphicForms.CuspFormsGLn.Part08
+import Gln.AnabelianGeometry.Foundations.Assembly.CuspFormsGLn.Part12
+import Gln.AnabelianGeometry.Foundations.Assembly.CuspFormsGLn.Part06
+import Gln.AnabelianGeometry.Foundations.HeckeAlgebras.Spherical.ZetaMoebius
+
+namespace PadicSections.G.FunctionFieldLanglands.B2
+
+theorem U2H_TW : CuspFormTwistsAndAdjoints := twist_lemma_of_parts localZetaHeckeIdentity_holds hecke_adjoint_holds U2H_T3 adelic_group_properties_holds cuspFormsGLn_auxiliary_holds finiteSupport_holds Lo.zMu_holds
+theorem U2H_CL : FiniteCuspDataOfLevel := hecke_eigenbasis_holds mass_properties_holds mass_unfolding_holds Lo.zMu_holds adelic_group_properties_holds cuspFormsGLn_auxiliary_holds cuspForm_properties_holds finiteSupport_holds doubleCosetMass_lemma_holds normal_diagonalizable_holds hecke_adjoint_holds localZetaHeckeIdentity_holds U2H_T3 U2H_TW
+
+end PadicSections.G.FunctionFieldLanglands.B2

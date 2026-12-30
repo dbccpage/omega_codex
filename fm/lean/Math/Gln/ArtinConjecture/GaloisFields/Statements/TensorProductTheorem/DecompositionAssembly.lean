@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.TensorProductTheorem.UnramifiedFactorization
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphicHeckeAnalysis.XAd2
+def DecompositionOfEulerFactors : Prop := ArtinGalois.AutomorphicHeckeAnalysis.TensorProductFactorisation.TensorProductFinitePlaceSet → ArtinGalois.AutomorphicHeckeAnalysis.TensorProductFactorisation.UnrFac → ArtinGalois.AutomorphicHeckeAnalysis.TensorDecompositionPieces.GoodVectorFactorisableSum
+end ArtinGalois.AutomorphicHeckeAnalysis.XAd2

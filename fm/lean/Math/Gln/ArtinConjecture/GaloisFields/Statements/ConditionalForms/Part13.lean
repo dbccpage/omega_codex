@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalForms.Part10
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalMeans.Uniqueness
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def NormClaimOfLocalUniqueness : Prop := ArtinGalois.AutomorphicHeckeAnalysis.LocalMeanUniqueness.LocUniq → ArtinGalois.ConditionalImplications.NormClaimOfLocalCore
+end ArtinGalois.ConditionalImplications

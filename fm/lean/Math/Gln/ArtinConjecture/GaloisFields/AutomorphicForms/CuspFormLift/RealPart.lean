@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.PairingFiniteness.LiftPieces
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CuspFormLift.InfinitesimalCharacterSum
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.CuspFormCharacterConductor.infCharacterSumImaginary_holds : ArtinGalois.AutomorphicHeckeAnalysis.CuspFormCharacterConductor.InfCharacterSumImaginary := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.CuspFormCharacterConductor.InfCharacterSumImaginary
+  intro k _ N π _ hu
+  exact ArtinGaloisProofs.ArchimedeanRealPart.main π hu

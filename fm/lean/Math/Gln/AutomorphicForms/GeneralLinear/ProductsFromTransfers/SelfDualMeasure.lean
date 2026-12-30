@@ -1,0 +1,17 @@
+import Gln.AutomorphicForms.GeneralLinear.JacquetFunctionals.WhittakerGrowth
+import Gln.AutomorphicForms.GeneralLinear.ArchimedeanParameters.OpenCellSections
+import Gln.AutomorphicForms.GeneralLinear.ArchimedeanModels.KernelAdjoints
+import Gln.AutomorphicForms.GeneralLinear.ArchimedeanRankinSelberg.BlockMeasures
+
+open Filter Complex RamanujanSelberg Matrix MeasureTheory
+open scoped Classical ComplexConjugate ENNReal Topology
+
+noncomputable section
+namespace GeneralLinearForms.ProductsFromTransfers
+open GeneralLinearForms.SatakeSystemBackground GeneralLinearForms.ConverseTheoremPreliminaries GeneralLinearForms.GodementJacquet GeneralLinearForms.ArchimedeanWhittaker
+
+variable {n : ℕ}
+
+def LebesgueMeasureSelfDual : Prop := IsSelfDualMeasure (volume : Measure ℝ)
+
+end GeneralLinearForms.ProductsFromTransfers

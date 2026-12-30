@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.Duality.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.Duality.SurfaceGroupDuality
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.Main
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Du
+variable (p : ℕ) [Fact p.Prime]
+
+theorem classDuality_of_cuspStatement_atEveryPrime (hCu : L0.CuspStatementAtEveryPrime p) : L0.ClassDualityAtEveryPrime p :=
+  classDuality_closed_surface_atEveryPrime (Up.dualityThetaCompatibility_holds_atEveryPrime p) (ProPSurfaceGroupDuality.cuspGroupConditionsImply_holds p) ProPSurfaceGroupDuality.openSubgroupFormulation_holds₃ ProPSurfaceGroupDuality.leafBaseOverGaussField_holds ProPSurfaceGroupDuality.compactSupportCohomologyCone_holds (ProPSurfaceGroupDuality.coefficientProperties_holds p) (Up.up_Ex_atEveryPrime p)
+    (AbsoluteGrothendieck.W71.discFunctionProperties_holds₃ p) (AbsoluteGrothendieck.W71.restrictionToSigmaRingHom_holds p) (Up.markedGroups_classesOfPoint_atEveryPrime p) hCu
+
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Du

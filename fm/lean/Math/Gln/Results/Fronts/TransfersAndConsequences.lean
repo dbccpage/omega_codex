@@ -1,0 +1,38 @@
+import Gln.Reciprocity.AllWeights.Assembly.MainTheorems.PeriodRingsAndGalois
+import Gln.Reciprocity.AllWeights.Assembly.MainTheorems.AllTransferTheorems
+
+set_option autoImplicit false
+
+namespace Collection.TransferMainTheorems
+
+theorem transfers_exact : GeneralLinearForms.Transfers.Exact := ReciprocityAllWeights.exact
+
+theorem transfers : GeneralLinearForms.AdelicTransferComparison.Transfers := ReciprocityAllWeights.transfers
+
+theorem transfers_along_finite_extensions : ReciprocityAllWeights.ExactInductionAndTransfers := ReciprocityAllWeights.exactInductionAndTransfers_holds
+
+theorem strong_artin_over_every_number_field : ArtinAllFields.EF.Head := ReciprocityAllWeights.everyFieldHead
+
+theorem baseChangeInduction_partH : ArtinSoluble.H.FunctorialityForClass fun _ _ => True := ReciprocityAllWeights.strongArtin_induction_baseChange_forall_numberField.2
+
+theorem geometric_representations_are_arithmetic : FontaineMazurTheory.GeometricRepresentationsAreArithmetic := ReciprocityAllWeights.MainTheorems₅.galois.2.1
+
+theorem reciprocity_everyField_and_pureOverEveryField : ReciprocityAllWeights.EveryField ∧ ReciprocityAllWeights.PureOverEveryField := ReciprocityAllWeights.MainTheorems₅.everyField
+
+theorem reciprocity_untwisted_and_goodPlaces : GeneralLinearForms.InfinitesimalCharacterComparison.Claim → ReciprocityAllWeights.GaloisAwayFromEll.Reciprocity ∧ ReciprocityAllWeights.CorrespondenceIsUnique ∧ ReciprocityAllWeights.GaloisAwayFromEll.AwayFromEll ∧
+    ReciprocityAllWeights.GaloisConjugates.AlgebraicFormsAreArithmetic ∧ ReciprocityAllWeights.LocalGlobalCompatibility.Untwisted ∧ ReciprocityAllWeights.LocalGlobalCompatibility.GoodPlaces := ReciprocityAllWeights.MainTheorems₅.reciprocity.2
+
+theorem localCorrespondence_unique : ReciprocityAllWeights.CorrespondenceIsUnique := ReciprocityAllWeights.MainTheorems₅.galois.1.2.2
+
+theorem semisimple : ReciprocityAllWeights.FrobeniusSemisimplicity₂.FrobeniusSemisimplicity ∧ ReciprocityAllWeights.FrobeniusSemisimplicity₂.ForTateTwists ∧ ReciprocityAllWeights.FrobeniusSemisimplicity₂.StrongCompatibility ∧ ReciprocityAllWeights.FrobeniusSemisimplicity₂.StrongIndependence :=
+  ReciprocityAllWeights.MainTheorems₅.semisimple
+
+theorem arithmetic_representations_are_deRham : GlobalDeRham.ArithmeticRepresentationsAreDeRham := ReciprocityAllWeights.MainTheorems₅.galois.1.1
+
+theorem deRham_definitions_agree_and_rings_agree : ReciprocityAllWeights.LocalGlobalCompatibility.FontaineLocalGlobalCompatibility ∧ ReciprocityAllWeights.LocalGlobalCompatibility.WeilDeligneDefinitionsAgree ∧ ReciprocityAllWeights.LocalGlobalCompatibility.DeRhamDefinitionsAgree ∧ ReciprocityAllWeights.LocalGlobalCompatibility.RingsAgree := ReciprocityAllWeights.MainTheorems₅.rings
+
+theorem weight_monodromy_of_pure : FontaineMazurTheory.WeightMonodromyForPureRepresentations := ReciprocityAllWeights.MainTheorems₅.galois.2.2.1
+
+theorem weight_monodromy_of_geometric : ReciprocityAllWeights.WeightMonodromy₂.WeightMonodromy := ReciprocityAllWeights.MainTheorems₅.galois.1.2.1
+
+end Collection.TransferMainTheorems

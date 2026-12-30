@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerUnit.LocalToGlobal
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerUnit.LocalUnit
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerUnit.OrderPrimeToL
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.LayerFunctionField
+
+namespace PadicSections
+namespace G
+
+theorem towerOrderUnitExists_holds : TowerOrderUnitExists :=
+  towerOrderUnitExists_ofLoc (localUnitExists_of_fix orderCoprimeOfStabilizerMovesRoot_holds) layersAreFunFields_holds
+
+end G
+end PadicSections

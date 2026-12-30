@@ -1,0 +1,24 @@
+import Gln.AlgebraicGeometry.CurvesAndAbelianSchemes.Definitions.AlgebraicCurve.DivisorClassGroup
+import Gln.AlgebraicGeometry.CurvesAndAbelianSchemes.Proofs.OpenCommand
+section
+namespace FermatProofs.S_AlgebraicCurve_Divisor_degree_eq_sum
+
+open IsDedekindDomain WithZero IsLocalRing
+
+noncomputable section
+
+end
+
+open AlgebraicCurve in
+theorem solution {K F : Type*} [Field K] [Field F] [Algebra K F] (D : Divisor K F) :
+    Divisor.degree D = ∑ v ∈ D.support, D v * (v.deg : ℤ) :=
+  Finsupp.liftAddHom_apply (fun v : Place K F => AddMonoidHom.mulRight (v.deg : ℤ)) D
+end S_AlgebraicCurve_Divisor_degree_eq_sum
+end FermatProofs
+end
+section
+
+open AlgebraicCurve
+theorem AlgebraicCurve.Divisor.degree_eq_sum {K F : Type*} [Field K] [Field F] [Algebra K F] (D : Divisor K F) :
+    Divisor.degree D = ∑ v ∈ D.support, D v * (v.deg : ℤ) := by p2m_exact_reverting @_root_.FermatProofs.S_AlgebraicCurve_Divisor_degree_eq_sum.solution
+end

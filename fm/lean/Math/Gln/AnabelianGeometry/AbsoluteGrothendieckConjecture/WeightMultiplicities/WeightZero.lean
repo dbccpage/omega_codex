@@ -1,0 +1,18 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.Assembly.WeightZero
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.Assembly.FreeGroupCharacters
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.OrderOneMatrices.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.GenusBound.GenusBound
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.GenusBound.RankAtCharacter
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.LargeGenusSubgroups.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.LargeGenusSubgroups.WeightBound
+namespace AbsoluteGrothendieck.SenWeightsSurfaceGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem analyticVanishingPositiveMeasure_holds : ZerosStatement p :=
+  Top.analyticVanishingPositiveMeasure_of_genusBound p (LargeGenusSubgroups.uniformMultiplicitiesBoundWeights_holds p) (LargeGenusSubgroups.hypothesesPassToLargeGenus_holds p) (GenusBoundByWeights.genusBoundedByWeights_of_rankBound p (OrderOneMatrices.orderOneMatrixRankBound_holds p))
+
+theorem weightTheoremNoStableClass_holds : WeightTheoremNoStableClass p := Top.u0w_of p (analyticVanishingPositiveMeasure_holds p)
+
+theorem oneRelatorIsSurfaceGroup_holds : NondegenerateOneRelatorIsSurfaceGroup p := Top.oneRelator_is_surfaceGroup p
+
+end AbsoluteGrothendieck.SenWeightsSurfaceGroups

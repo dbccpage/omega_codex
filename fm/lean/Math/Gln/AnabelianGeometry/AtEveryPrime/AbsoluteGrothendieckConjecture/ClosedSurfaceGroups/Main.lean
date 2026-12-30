@@ -1,0 +1,21 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.ModuleJets.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FromExistence
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois
+open AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem closedSurface_JN_holds_atEveryPrime : ModuleJetsOfCycleJetsAtEveryPrime p := ModuleJets.moduleJetsOfCycleJets_holds_atEveryPrime p
+
+theorem closedSurface_existence_atEveryPrime : ClosedGroupDataExistAtEveryPrime p := th_Ex_atEveryPrime p (closedSurface_JN_holds_atEveryPrime p)
+
+theorem closedSurface_transportPreservesMultiplicity_atEveryPrime : TransportPreservesMultiplicityAtEveryPrime p := transportPreservesMultiplicity_of_existence_atEveryPrime p (closedSurface_JN_holds_atEveryPrime p)
+
+theorem closedSurface_transportsAndPairsExist_atEveryPrime : TransportsAndPairsExistAtEveryPrime p := th_Pair_atEveryPrime p (closedSurface_JN_holds_atEveryPrime p)
+
+theorem closedSurface_stepsExist_atEveryPrime : StepsExistAtEveryPrime p := th_StepEx_atEveryPrime p (closedSurface_JN_holds_atEveryPrime p)
+
+theorem familyContainsLevel_holds₂_atEveryPrime : FamilyContainsLevelAtEveryPrime p := closedSurface_familyContainsLevel_atEveryPrime p (closedSurface_JN_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois

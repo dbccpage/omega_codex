@@ -1,0 +1,12 @@
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.Charts
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.Parametrizations
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.LocalInverses
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.DerivativesAlongParametrizations
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.SmoothClosure
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.Derivatives
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.Orders
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.IdentityTheorem
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.NormalForms
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.ConnectedComplement
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.LocalBumps
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Tensors.PartitionOfUnity

@@ -1,0 +1,6 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Statements.CurveModels.Part08
+import Gln.AnabelianGeometry.Foundations.Curves.ConjugateCorrespondence.Main
+namespace PadicSections.G.LocalCurveModels
+theorem correspondenceStatementC_of_hypotheses : PadicSections.G.LocalCurveModels.CorrespondenceStatementC := PadicSections.G.LocalCurveModels.conjugateCorrespondence_holds
+end PadicSections.G.LocalCurveModels

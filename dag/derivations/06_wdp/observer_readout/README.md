@@ -122,7 +122,7 @@
 
 ## Lean checks
 
-**Witnessed.** [DER-366](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-366) records the four declarations from PR #111 at revision `c4e436bb`. The [source-bound receipt](evidence/observer_readout_verification.json) records the module hash, its direct and transitive local import hashes, the Lean toolchain, and the axiom census. Verify it from the checkout root:
+**Witnessed.** [DER-366](../../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-366) records the four declarations from PR #111 at revision `c4e436bb`. The [source-bound receipt](evidence/observer_readout_verification.json) records the module hash, its direct and transitive local import hashes, the Lean toolchain, and the axiom census. Verify it from the checkout root:
 
 ```powershell
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.ObserverReadout --verify-receipt

@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16723. Recovered claim (low value): dfa_non_resetting_concatenation_vs_explicit_reset_gluing: Non-resetting tool-call DFA concatenation vs. explicit reset-token gluing audit: 1. general DFA transition monoid non-resetting concatenation vs. reset-idempotence laws: - If segment map f1 sends initial state q0 = 0 to a non-reset acceptin Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2972. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.dfa_non_resetting_concatenation_vs_explicit_reset_gluing) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "738605af17231e6c7db35b06fa5fe49e25b9711cce1f41a0fde15a29e28e22e6",
+  "statement": "Discharged by DER-16723. Recovered claim (low value): dfa_non_resetting_concatenation_vs_explicit_reset_gluing: Non-resetting tool-call DFA concatenation vs. explicit reset-token gluing audit: 1. general DFA transition monoid non-resetting concatenation vs. reset-idempotence laws: - If segment map f1 sends initial state q0 = 0 to a non-reset acceptin Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2972. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.dfa_non_resetting_concatenation_vs_explicit_reset_gluing) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c4551ebe0266c2b048515658676c6a52410d55ca91c471ab9bfa923a33c7207a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

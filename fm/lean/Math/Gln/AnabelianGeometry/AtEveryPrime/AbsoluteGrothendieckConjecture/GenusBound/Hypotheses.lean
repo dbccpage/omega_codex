@@ -1,0 +1,28 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusBound.Hypotheses
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TransportRankOne.Unconditional
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.VisiblePoints.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerOfLevels.ArbitraryGenus
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.MultiplicityOne.Preliminaries.Part01
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.MultiplicityOne.Preliminaries.Part02
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.Conclusion.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.CuspsOfOpenSubgroups.ThreeCusps
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.LocalTheoremGenusZero
+
+namespace AbsoluteGrothendieck.W83
+open AbsoluteGrothendieck.L0 AbsoluteGrothendieck.L1 AbsoluteGrothendieck.W71 AbsoluteGrothendieck.TransportRankOne
+variable (p : ℕ) [Fact p.Prime]
+
+theorem genusBound_hypotheses_atEveryPrime : InAtEveryPrime p :=
+  ⟨(l0_parts_atEveryPrime p).towerFormsPoints_hypotheses_hold, gaussFieldIsometricEmbeddings_holds₂ p, leafBaseOverGaussField_holds₂_atEveryPrime p, restrictionToSigmaRingHom_holds p, thetaEigenvalueOnJets_holds_atEveryPrime p, classDuality_holds₂_atEveryPrime p, ConstantClassPlane.BaseExistence₃.baseExistence_holds_atEveryPrime p,
+    ConstantClassPlane.Lft.lt_main_atEveryPrime p, CrossedProductTowers.cofinalFunctionField₂AtEveryPrime p, fun M => ClassGroupPTorsion.unramifiedQuotientGenusBound_holds₃ p (Qb p) M, W80.closedFormWeightSeparation_holds_atEveryPrime p,
+    W80.everyPointVisible_of_levelEtaRankOne_atEveryPrime p (transportPreservesMultiplicity_holds₃_atEveryPrime p) (transportsAndPairsExist_holds_atEveryPrime p) (noUniversalUnramifiedNorm_holds₂_atEveryPrime p) (levelEtaRankOne_holds₄_atEveryPrime p), W80.eigensectionValuesAtZero_holds_atEveryPrime p, LevelTower.abelRelationAnyGenus_of_levelEtaRankOne_atEveryPrime p (levelEtaRankOne_holds₄_atEveryPrime p)⟩
+
+theorem cuspClassesMultiplicityOne_holds_atEveryPrime : CuspClassesMultiplicityOneAtEveryPrime p := CuspMultiplicityOne.cuspClassesMultiplicityOne_of_hypotheses_atEveryPrime (genusBound_hypotheses_atEveryPrime p).w
+
+theorem hyperplaneClassEigensectionValues_holds_atEveryPrime : HyperplaneClassEigensectionValuesAtEveryPrime p := CuspMultiplicityOne.hyperplaneClassEigensectionValues_of_valuesAtZero₂_atEveryPrime (genusBound_hypotheses_atEveryPrime p).w (genusBound_hypotheses_atEveryPrime p).ptY
+
+theorem three_cusps_holds_atEveryPrime : T3_Cut_atEveryPrime p := CuspsOfOpenSubgroups₂.t3_main_atEveryPrime (genusBound_hypotheses_atEveryPrime p)
+
+theorem curveOfGenusBound_holds_atEveryPrime : CurveOfGenusBoundAtEveryPrime p := En.curveOfGenusBound_of_hypotheses_atEveryPrime (genusBound_hypotheses_atEveryPrime p)
+
+end AbsoluteGrothendieck.W83

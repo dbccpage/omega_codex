@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Rigidity.Assembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Rigidity.GeneratedFieldMap
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Rigidity.Approximation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Rigidity.CrossRatioStep
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Rigidity.CharacterStabilizer
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Rigidity.FixedPart
+
+namespace ProPGrothendieck.AbsoluteGenusZero
+theorem rigidity_of_motiveConstantFieldExtension (ly : ProPGrothendieck.AbsoluteGenusZero.LayersGenusZero) (kr : ProPGrothendieck.AbsoluteGenusZero.RootsMovedByInertia) (xa : ProPGrothendieck.AbsoluteGenusZero.FieldMapsMoveCrossRatios) (di : ProPGrothendieck.AbsoluteGenusZero.CappedLevelCompleteCurve) (bm : ProPGrothendieck.AbsoluteGenusZero.MotiveConstantFieldExtension) (he : ProPGrothendieck.AbsoluteGenusZero.LocalGroupMapsToExtension) : ProPGrothendieck.AbsoluteGenusZero.CoordinateSystemRigidity :=
+  rg_of_rigidity_parts ly bm he (rigidityConstants_of_rootsMovedByInertia kr) (rigidityRoot_of_layersGenusZero ly) (rigidityPreservedData_of_layersGenusZero ly xa) (rigidityCharacterPart_of_cappedLevel di) rigidityFixedPart_holds
+end ProPGrothendieck.AbsoluteGenusZero

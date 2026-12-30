@@ -1,0 +1,44 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.HarmonicForms.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ModelIntegralLevel
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FormTransport.AdelicIdentification
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FormTransport.CoefficientIsomorphism
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FormTransport.TangentBasis
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeterminantTwist.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FormTransport.Injective
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ComparisonSquare
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicCochains.CochainToHarmonic
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicCochains.HarmonicToCochain
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicCochains.Comparison
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CentralRepresentative.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.RepresentativeIndependence.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ComparisonInjective
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ComparisonAdditive
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FormTransport.HeckeEquivariance
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CentralContraction.KunnethMain
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TransportSurjective.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.HarmonicRepresentatives
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ClassComparison
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ClosedIntegralLevel
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.InjectiveIntegralLevel
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ImageIntegralLevel
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ClosedAllLevels
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.InjectiveAllLevels
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ImageAllLevels
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.HarmonicFormComparison
+theorem harmAll_holds : HarmAll := by
+  unfold HarmAll
+  intro c2a c2b hinv
+  have cochP : CochainIffHarmonic := cochainIffHarmonicOfParts_holds harmonicOfCochain_holds cochainOfHarmonic_holds
+  have injE : ClassTransportInjective := classInjectiveOfSurjective_holds centralInvariantRepresentative_holds classTransportWellDefined_holds formTransportInjective_holds formTransportSurjective_holds
+  have addE : ClassTransportAdditive := classAdditiveOfRepresentative_holds centralInvariantRepresentative_holds classTransportWellDefined_holds
+  have gee : ClassTransportGenEigenspace := classGenEigenOfInjective_holds centralInvariantRepresentative_holds classTransportWellDefined_holds injE addE
+  have kun : ClassTransportKunneth := classKunnethOfSurjective_holds centralInvariantRepresentative_holds classTransportWellDefined_holds cochP formTransportSurjective_holds harmonicRepIsForm_holds
+  have clP : ClassSquareEigenKunneth := classSquareOfParts_holds centralInvariantRepresentative_holds classTransportWellDefined_holds injE addE gee kun cochP harmonicRepIsForm_holds
+  have sqK := harmonicComparisonIntegralLevelOfParts_holds weightModelExistsIntegralLevel_holds standardIdentificationExists_holds coefficientIsoExists_holds basisVectorTransportExists_holds detTwistChainMap_holds formTransportInjective_holds cochP clP
+  have clK := harmClKOf_holds sqK c2a
+  have injK := harmInjKOf_holds sqK c2a clK hinv
+  have imK := harmImKOf_holds sqK c2a c2b clK hinv
+  exact ⟨harmClRed_holds clK, harmInjRed_holds injK, harmImRed_holds imK⟩
+end ArtinGalois.HarmonicFormComparison

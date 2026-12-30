@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.PicardTorsionCharZero.AlgebraicNumbersStatements
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.PicardTorsionCharZero.DivisibleGroupTorsion
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.PicardTorsionCharZero.UpperBound
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.PicardTorsionCharZero.LowerBound
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.PicardTorsionCharZero.AlgebraicFieldCountable
+
+namespace PadicSections
+namespace K
+
+theorem picZeroTorsionCardAlgebraicOverRat_holds : PicZeroTorsionCardAlgebraicOverRat :=
+  picZeroTorsionCardAlgebraicOverRat_of_bounds RC0Grp_main picZeroPrimeTorsionUpperBound_holds RC0Low_main RC0Card_main
+
+end K
+end PadicSections

@@ -1,0 +1,6 @@
+import Gln.AnabelianGeometry.HilbertianFields.AbsoluteValueStatements
+import Gln.AnabelianGeometry.HilbertianFields.Proofs.LocalDiscreteValuationCriterion
+set_option autoImplicit false
+namespace HilbertianFields.HilbertianProofs
+theorem associated_prime_discrete_valuation_ring : HilbertianFields.AssociatedPrimeDiscreteValuationRing := fun _ _ _ _ _ _ _ Q _ x0 h => AssociatedPrimeLocalization.isDiscreteValuationRing_localization_associatedPrime Q x0 h
+end HilbertianFields.HilbertianProofs

@@ -1,0 +1,3 @@
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.BlockStrata.Parabolic.EvaluationAtOne
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.BlockStrata.Parabolic.CongruenceStructure
+import Gln.ArtinConjecture.AllFieldsProofs.EveryField.BlockStrata.Parabolic.RadicalOrbits

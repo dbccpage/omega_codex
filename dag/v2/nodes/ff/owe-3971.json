@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): two_arises cited but withdrawn. Read in dag/derivations/01_pregenesis/der_333_beginning_record_first_50_steps.md (sha256 accd9dfe471c), step citing two_arises. The reader could not decide whether a node carries it (withdrawn theorem). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f423928ff08938995406799d85d978619ae38941e2c2606be009d1fa1072ba86",
+  "statement_sha256": "de02cd6971aeb69434ba94c64f529bb4591366948b2f03798797f77eebacd499",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The historical record withdraws the claimed derivation of twoness. The available involution law gives a two-cycle through a supplied element under freeness.",
-    "reviewed_statement_sha256": "f423928ff08938995406799d85d978619ae38941e2c2606be009d1fa1072ba86",
+    "reviewed_statement_sha256": "de02cd6971aeb69434ba94c64f529bb4591366948b2f03798797f77eebacd499",
     "slug": "withdrawn-two-arises-and-supplied-involution-cycle",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

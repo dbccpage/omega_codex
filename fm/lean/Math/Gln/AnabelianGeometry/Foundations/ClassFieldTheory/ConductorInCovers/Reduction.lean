@@ -1,0 +1,4 @@
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.ConductorInCovers.Main
+namespace PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory
+theorem conductorInCoversImplication_holds : ConductorInCoversImplication := conductorInCoversImplication_of_nt conductorInCovers_of_reciprocity
+end PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory

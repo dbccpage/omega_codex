@@ -157,7 +157,7 @@ theorem mertens_endpoints :
 
 open Lean Elab Term
 
-private def excerpt := include_str "../../../dag/derivations/integration/agent4_grade_one_remainder/source_excerpts.json"
+private def excerpt := include_str "../../../../dag/derivations/integration/agent4_grade_one_remainder/source_excerpts.json"
 
 elab "excerptLines% " key:str : term => do
   let value := (Json.parse excerpt).bind (·.getObjVal? key.getString)

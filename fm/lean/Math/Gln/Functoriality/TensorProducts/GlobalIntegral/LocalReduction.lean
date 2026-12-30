@@ -1,0 +1,12 @@
+import Gln.Functoriality.TensorProducts.GlobalIntegral.Reduction
+import Gln.Functoriality.TensorProducts.AnalyticContinuation.ContinuationLemmas
+import Gln.Functoriality.TensorProducts.RankInduction.Main
+import Gln.Functoriality.TensorProducts.LocalTheorem.Main
+import Gln.Functoriality.TensorProducts.GlobalIntegral.Assembly
+import Gln.Functoriality.TensorProducts.PairFamilies.Main
+import Gln.Functoriality.TensorProducts.RelationToCuspForms.Main
+import Gln.Functoriality.TensorProducts.RelationToCuspForms.Convolution
+import Gln.Functoriality.TensorProducts.RelationToCuspForms.KernelOnLine
+namespace FontaineMazurTheory.Z
+theorem towerPoleOrdersAllFields_of_local (k : LeftKFiniteKernelExists) (t : TensorKernelsAndBumps) : TowerPoleOrdersAllFields := towerPoleOrdersAllFields_of at1 at2 (auxiliaryProperty₅ whittakerFamilyProperties_holds) localTheoremImplication_holds uniformLocalImplication_holds globalIntegral_implication_holds (CuspFormCoefficients.cuspFormRelation_false k localConvolutionProperties_holds t kernelIdentityOnLine_holds)
+end FontaineMazurTheory.Z

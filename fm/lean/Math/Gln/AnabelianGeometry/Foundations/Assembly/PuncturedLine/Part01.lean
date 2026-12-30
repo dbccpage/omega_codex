@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.Foundations.Assembly.FiniteClasses.BackAndForth
+import Gln.AnabelianGeometry.Foundations.Curves.PicardTorsion.CountableClosedFields
+
+namespace PadicSections
+namespace G
+namespace PuncturedLineFrobeniusOrbits
+
+theorem frattiniSeriesIsOpen_holds : FrattiniOpenness.FrattiniSeriesIsOpen := BackAndForth.op_holds PicardCountableClosedField.picAny
+
+end PuncturedLineFrobeniusOrbits
+end G
+end PadicSections

@@ -1,0 +1,27 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HomologyCharacter.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.AxSenTate.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.NodalTheorems.Alternatives
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.NodalTheorems.InertiaSecondHomologyCharacter
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.NodalTheorems.FromWeightsAndCircles
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.MagnusBasis.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.WeightOneNotAlone.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.SecondHomologyWeight.CharacterFromWeights
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights
+variable (p : ℕ) [Fact p.Prime]
+
+theorem inertiaStableLineFixed_holds_atEveryPrime : InertiaStableLineFixedAtEveryPrime p := Adm.adm_main_atEveryPrime p
+
+theorem characterOnH2FromWeights_Nrm_atEveryPrime : Nrm_Cut_atEveryPrime p := MagnusBasis.nr_main_atEveryPrime p
+
+theorem vertexKernelSecondStep_holds₃_atEveryPrime : VertexKernelSecondStepAtEveryPrime p := AbsoluteGrothendieck.CharacterOnH2FromWeights.WeightOneNotAlone.tw_main_atEveryPrime p (freeCoverLift_holds p) (characterOnH2FromWeights_Nrm_atEveryPrime p)
+
+theorem chiOnH2IffWeightCondition_holds_atEveryPrime : H2ConditionOpenSubgroupAtEveryPrime p := SecondHomologyWeight.wt_H2_atEveryPrime p (inertiaStableLineFixed_holds_atEveryPrime p) (vertexKernelSecondStep_holds₃_atEveryPrime p)
+
+theorem inertiaChiOnH2Iff_holds_atEveryPrime : InertiaChiOnH2IffAtEveryPrime p := NodalTheorems.ex_h2i_atEveryPrime (chiOnH2IffWeightCondition_holds_atEveryPrime p)
+
+theorem treeFromWeightsAndNode_holds_atEveryPrime : TreeFromWeightsAndNodeAtEveryPrime p := NodalTheorems.ex_tree_atEveryPrime (inertiaChiOnH2Iff_holds_atEveryPrime p)
+
+theorem H2E_of_atEveryPrime (h : CompleteCurveLocalTheoremFromWeightsAtEveryPrime p) : GlobalChiOnH2FromWeightsAtEveryPrime p := NodalTheorems.ex_h2e_atEveryPrime h
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights

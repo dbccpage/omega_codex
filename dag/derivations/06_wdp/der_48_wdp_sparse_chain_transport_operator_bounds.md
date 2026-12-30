@@ -95,4 +95,4 @@ The proofs iterate natural-number recurrences and sum finite lists. `sparse_tran
 
 The recurrence and coefficient-mass hypotheses are supplied. A changed recurrence, missing mass premise, or source hash mismatch is grounds for refusing the corresponding claim.
 
-[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-48).
+[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-48).

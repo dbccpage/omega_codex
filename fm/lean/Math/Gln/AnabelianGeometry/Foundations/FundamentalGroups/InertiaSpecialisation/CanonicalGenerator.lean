@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.KummerRootOfUniformizer
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.RootsOfUnityConstant
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.RootsOfUnityResidues
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.Coordinates
+
+namespace PadicSections
+namespace G
+
+theorem canonicalGeneratorsCorrespond_holds : CanonicalGeneratorsCorrespond :=
+  canonicalGeneratorsCorrespond_of canonicalGeneratorKummerCriterion_holds towerRootOfUnityIsConstant_holds rootOfUnityResidueInjective_holds
+    (existsCompatibleKummerRoots_of existsCompatibleLocalCoordinates_holds)
+
+end G
+end PadicSections

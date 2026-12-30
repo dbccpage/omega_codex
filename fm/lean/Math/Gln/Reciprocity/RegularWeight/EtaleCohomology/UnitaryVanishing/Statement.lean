@@ -1,0 +1,14 @@
+import Gln.Reciprocity.RegularWeight.EtaleCohomology.UnitaryVanishing.GroupCohomologyStatement
+import Gln.Reciprocity.RegularWeight.EtaleCohomology.UnitaryVanishing.GeometricData02
+import Gln.Functoriality.SmallRank.Statements.VanishingBelowMiddleDegree.Statement
+set_option linter.unusedSectionVars false
+open NumberField
+open AdelicSymplecticBasics (Pl Fv)
+noncomputable section
+namespace IwahoriModel
+variable [Rank]
+open _root_.MiddleDegreeVanishing (HasImagQuadraticSplitAtTwo KillsBelow Reps SplitsCompletelyIn)
+open _root_.IwahoriModel.VH 
+open _root_.ArithmeticGroupCohomology hiding UUq UUa unitaryRationalToAdelic ix4 reindexGLFour unitaryComponent IsUnitaryLocalEmbedding UnitaryLocalEmbeddingExists unitaryProductLevel₃ siegel resSiegel
+open CategoryTheory
+end IwahoriModel

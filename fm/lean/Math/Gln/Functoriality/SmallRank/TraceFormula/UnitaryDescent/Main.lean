@@ -1,0 +1,10 @@
+import Gln.Functoriality.SmallRank.TraceFormula.UnitaryDescent.ConditionalDescent
+import Gln.Functoriality.SmallRank.TraceFormula.EigenspaceSeparation.PrincipalSeries
+import Gln.Functoriality.SmallRank.HeckeAlgebras.Projectors.ActionOnIrreducibles
+import Gln.Functoriality.SmallRank.AutomorphicForms.UnitaryDescent.IwahoriLevel
+import Gln.Functoriality.SmallRank.AutomorphicForms.UnitaryDescent.Isolation
+import Gln.Functoriality.SmallRank.TraceFormula.UnitaryDescent.IsotypicTrace
+import Gln.Functoriality.SmallRank.TraceFormula.UnitaryDescent.SmallLevels
+namespace UnitaryBaseChange
+theorem abstract_descent : AbstractDescentMultiplicity := UnitaryDescentAscent.down_of UnitaryDescentAscent.core proj UnitaryDescentAscent.lev' UnitaryDescentAscent.iso' (UnitaryDescentAscent.descentFirstClause_of UnitaryDescentAscent.smallLevelFixedVectors_holds (UnitaryDescentAscent.fixedVectors_first_clauses UnitaryDescentAscent.gi) UnitaryDescentAscent.iwahoriTraceNonvanishing_holds)
+end UnitaryBaseChange

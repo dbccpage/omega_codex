@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.UnramifiedCharacterLifting.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.DivisorOfFunction
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.ZeroDivisorConstant
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.KummerRoots
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.FixedField
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.Automorphism
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.UnramifiedCharacterLifting.GeometricGroup
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.UnramifiedCharacterLifting.OpenNormalSubgroups
+import Gln.AnabelianGeometry.Foundations.FieldTheory.TransportOfStructure.Lifting
+
+namespace PadicSections
+namespace G
+
+theorem of_unr_setup (hU : RootInertiaFixedIffDivisorDvd) (hS : ConstantsClosedAndFunctionField) : UnramifiedCharLifting :=
+  unramifiedCharLift_of_parts (kummerPicardCorrespondence_of_constantsClosed hS (kummerPicardMapExists_of_parts functionHasUniqueDivisorDegZero_holds kummer_root_of_unramified_character geomFixedRootMemField_holds hU
+    autInducesDivisorMap_holds constOfNoZerosNoPoles_holds)) geo_holds openSubgroupContainsOpenNormal_holds unramifiedCharLiftTransport_holds
+
+end G
+end PadicSections

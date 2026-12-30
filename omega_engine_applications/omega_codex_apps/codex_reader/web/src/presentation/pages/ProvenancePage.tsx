@@ -34,7 +34,7 @@ export function ProvenancePage() {
       <div>
         <h1 className="font-display text-3xl font-semibold">Atlas Source Custody & Provenance</h1>
         <p className="mt-1 text-sm" style={{ color: "var(--muted)" }}>
-          Indexed from <code className="font-mono-code">atlas/PROVENANCE.json</code> (import SHA-256
+          Indexed from <code className="font-mono-code">atlas/000-ATLAS-DAG/PROVENANCE.json</code> (import SHA-256
           hashes, destination renames, and <code className="font-mono-code">edited_after_copy</code>{" "}
           custody flags).
         </p>

@@ -1,0 +1,38 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.TreeAndCurves
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.NodalData.Stabilisers
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.Functoriality.VertexCurves
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.Functoriality.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.GraphOfGroups.Nodes
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.GraphOfGroups.NodeGraph
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.Heisenberg.FlagExponentHomology
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.Heisenberg.Marking
+
+namespace AbsoluteGrothendieck.NodalSurfaceGroup
+variable (p : ℕ) [Fact p.Prime]
+
+theorem nodal_nodes_theorem_atEveryPrime : ExistsNodeFamilyClosedSurfaceGroupAtEveryPrime p := NodalGraphOfGroups.nodes_main_atEveryPrime p
+
+theorem nodalSurfaceGroup_Pre_atEveryPrime : ExistsGraphOfNodeFamilyAtEveryPrime p := NodalGraphOfGroups.pre_main_atEveryPrime p
+
+theorem nodal_marking_theorem_atEveryPrime : ExistsMarkedNodeGraphAtEveryPrime p := HeisenbergCochains.mark_main_atEveryPrime p
+
+theorem nodal_link_theorem_atEveryPrime : FlagExponentActsOnSecondHomologyAtEveryPrime p := HeisenbergCochains.link_main_atEveryPrime p
+
+theorem nodal_rigidity_theorem_atEveryPrime : NodeGraphRigidityAtEveryPrime p := Fn.rig_main_atEveryPrime p
+
+theorem nodal_tree_functoriality_atEveryPrime : ClosedSurfaceGroupFunctorialityAtEveryPrime p := Fn.closedSurfaceGroupFunctoriality_holds_atEveryPrime p
+
+theorem nodal_vertex_curves_theorem_atEveryPrime : ExistsCurvesAtVerticesAtEveryPrime p := Fn.vertex_curves_holds_atEveryPrime p
+
+theorem treeFunctorialityCommonUnit_holds_atEveryPrime : TreeFunctorialityCommonUnitAtEveryPrime p := as_fun_atEveryPrime (nodal_tree_functoriality_atEveryPrime p)
+
+theorem nodal_stabiliser_theorem_atEveryPrime : VertexAndFlagStabilisersAtEveryPrime p := as_stab_atEveryPrime (nodal_rigidity_theorem_atEveryPrime p) (treeFunctorialityCommonUnit_holds_atEveryPrime p) (nodal_link_theorem_atEveryPrime p)
+
+theorem treeWithCharacterAction_holds_atEveryPrime : TreeWithCharacterActionAtEveryPrime p := as_tree_atEveryPrime (nodal_nodes_theorem_atEveryPrime p) (nodalSurfaceGroup_Pre_atEveryPrime p) (nodal_presentation_theorem p) (nodal_marking_theorem_atEveryPrime p) (nodal_rigidity_theorem_atEveryPrime p)
+  (treeFunctorialityCommonUnit_holds_atEveryPrime p) (nodal_link_theorem_atEveryPrime p)
+
+theorem vertexStabilisersAreCurveGroups_holds_atEveryPrime : VertexStabilisersAreCurveGroupsAtEveryPrime p := vertexStabilisersAreCurveGroups_of_stabilisers_atEveryPrime (nodal_stabiliser_theorem_atEveryPrime p) (nodal_vertex_curves_theorem_atEveryPrime p)
+
+theorem nodalTheoremClosed_holds_atEveryPrime : NodalTheoremClosedAtEveryPrime p := nodalTheoremClosed_of_tree_atEveryPrime (treeWithCharacterAction_holds_atEveryPrime p) (nodal_stabiliser_theorem_atEveryPrime p) (vertexStabilisersAreCurveGroups_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.NodalSurfaceGroup

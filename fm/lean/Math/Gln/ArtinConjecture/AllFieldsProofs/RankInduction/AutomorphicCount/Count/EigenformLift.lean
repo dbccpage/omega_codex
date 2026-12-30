@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.EigenformStatements
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.LocalDecomposition
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.Hecke
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.CompleteReducibility
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.EigenformLifting.Main
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+noncomputable section
+namespace ArtinAllFieldsProofs.EligibleFormCount.Count
+
+theorem lift_holds : LiftP := ArtinAllFieldsProofs.EigenformLifting.lift_of splitPlaceDecomposition_holds heckeD_holds constituentSpanning_holds
+
+end ArtinAllFieldsProofs.EligibleFormCount.Count

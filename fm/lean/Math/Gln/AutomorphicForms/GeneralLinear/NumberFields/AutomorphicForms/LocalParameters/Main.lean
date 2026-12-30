@@ -1,0 +1,24 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.Assembly
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.MapsToGaloisGroup
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.InertiaCosetMeans
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.Model
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.InducedCharacterMeans
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.EmbeddingsAndPlaces
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.PlaceOfEmbedding
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.PositiveDegreeCharacters
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.WellDefined
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.UnramifiedParameter
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.UnramifiedCriterion
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.BaseChange
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.Uniqueness
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.ExactLifts
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.LocalParameters.RestrictionOfScalarsLifts
+
+namespace GeneralLinearForms.Local
+
+theorem endRec (M : Model) : EndRec := endRec_of M s_rules embeddings_match_places descentParameterListMatch_holds₂ s_pos s_well s_good s_sph s_base s_uniq s_liftsRec lGroupLifts_exact_at_finite_places
+
+theorem _root_.GeneralLinearForms.Link.joinRec_of (H : FormsAsCovers.Summit.Tempered.KnownAtInfinity → FormsAsCovers.Statement.Gaussian ∧ FormsAsCovers.Statement.Rational) : Local.JoinRec :=
+  Local.joinRec_of endRec s_usual s_mean s_model H
+
+end GeneralLinearForms.Local

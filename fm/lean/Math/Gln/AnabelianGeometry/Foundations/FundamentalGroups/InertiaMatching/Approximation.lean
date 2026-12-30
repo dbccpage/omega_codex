@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.RestrictionNontrivial
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.DiscreteValuationOverring
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.TwoValuationSubrings
+
+namespace PadicSections
+namespace G
+
+theorem layerTwoPlaceApproximation_of_field (hF : LayersAreFunFields) : LayerTwoPlaceApproximation :=
+  layerTwoPlaceApproximation_of hF placeRestrictionProper_holds discreteValuationSubringMaximal_holds twoValuationsApproximation_holds
+
+end G
+end PadicSections

@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.ReconstructionThirdStep.ConditionalMain
+import Gln.AnabelianGeometry.Foundations.Curves.CorrespondenceSurjective.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InducedCharacter.KummerMain
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerRealisation.Main
+
+namespace PadicSections
+namespace G
+
+theorem blockC_holds : BlockC :=
+  blockC_of_three partnerExistsAtLevel_holds kummerInducedCharacterAtLevel_holds inducedCharactersAsKummerSums_holds
+
+end G
+end PadicSections

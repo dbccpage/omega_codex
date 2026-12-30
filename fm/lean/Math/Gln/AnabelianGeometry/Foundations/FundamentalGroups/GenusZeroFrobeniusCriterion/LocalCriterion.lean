@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZeroFrobeniusCriterion.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZeroFrobeniusCriterion.LocalCriterionReduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZero.FrobeniusData
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspInertia.CanonicalCuspElements
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZero.CuspGroupInvariance
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZero.Surjective
+
+namespace PadicSections
+namespace G
+
+theorem localCriterion_of_specialisation_of_frobenius (hS : ExistsSpecialisationIsomorphism) (hF : NumberFieldFrobeniusExists) : Fr0Loc0 :=
+  fr0Loc0_of genusZeroFrobeniusCriterion_if_holds (fr0Inst_of hS hF) exists_canonical_cusp_elements keeps_cusps_of_fixed galoisLiftsToTower_holds
+
+end G
+end PadicSections

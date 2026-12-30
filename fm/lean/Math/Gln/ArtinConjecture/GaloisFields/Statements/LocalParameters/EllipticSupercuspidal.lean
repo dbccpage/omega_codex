@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalMeans.LocalValuesSupercuspidal
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphicHeckeAnalysis.EllipticSupercuspidal
+def EllipticSupercuspidalOfLocalSpan : Prop := ArtinGalois.BaseChangeLemmaOfInputs.SpanLoc → ArtinGalois.AutomorphicHeckeAnalysis.SupercuspidalFamilyLocalValue.FamilySupercuspidalGenericAll
+end ArtinGalois.AutomorphicHeckeAnalysis.EllipticSupercuspidal

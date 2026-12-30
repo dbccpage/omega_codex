@@ -1,0 +1,24 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroupLocalTheorem.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.SmoothCurveNoNode
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroupLocalTheorem.Assembly.Levels
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroupLocalTheorem.Assembly.ConverseAndInstances
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroupLocalTheorem.Converse.ProPGroupOfCurve
+
+namespace AbsoluteGrothendieck.ProfiniteSurfaceLocalTheorem
+open AbsoluteGrothendieck.ProfiniteSurfaceGroupLocal (largest_proL_quotient_holds place_orbits_holds absoluteGalois_surjection_holds curve_group_quotient_holds larger_normal_subgroup_fixedField_holds openSubgroup_riemannHurwitz_holds towerChainUnion_holds)
+variable (p : ℕ) [Fact p.Prime]
+
+theorem levels_statement_holds_atEveryPrime : LevelsOfCompleteCurveGroupAtEveryPrime p := ChainOfTowers.levels_of_curveGroupExists_atEveryPrime p largest_proL_quotient_holds (maximal_proP_quotient_surface_group_holds p) (larger_normal_subgroup_fixedField_holds p) openSubgroup_riemannHurwitz_holds curve_group_quotient_holds (PuncturedLineGroup.Cv.curveQuotientField_QA_holds p)
+  (CurveSurfaceGroup.curveGroupExists_holds p) (ClosedSurfaceTowers.unramifiedQuotientGenusBound_holds₂_atEveryPrime p)
+
+theorem proPLocalConverse_three_conditions_atEveryPrime : ProPLocalConverseAtEveryPrime p (cS p) ∧ ProPLocalConverseAtEveryPrime p (cG p) ∧ ProPLocalConverseAtEveryPrime p (cW p) :=
+  Cv.proPLocalConverse_three_conditions_of_noNode_atEveryPrime p (ClosedSurfaceTowers.localTheoremConverse_holds_atEveryPrime p) (NodalSurfaceGroup.smoothCurveGroupNoNode_holds₂_atEveryPrime p) (SmoothCurveNoNode.smoothCurve_NS_holds p) (SmoothCurveNoNode.smoothCurve_WE_holds p)
+
+theorem converse_of_proPLocalConverse_atEveryPrime (C : ExtensionCondition p) (h : ProPLocalConverseAtEveryPrime p C) : ProfiniteLocalConverseAtAllLevelsAtEveryPrime p C :=
+  ChainOfTowers.profinite_converse_of_proP_converse_atEveryPrime p largest_proL_quotient_holds (maximal_proP_quotient_surface_group_holds p) (secondHomologyConditionTransfer_holds p) (levels_statement_holds_atEveryPrime p) CurveGroupType.curveGroup_typeTheorem_holds C h
+
+theorem converse_section_condition_atEveryPrime : ProfiniteLocalConverseAtAllLevelsAtEveryPrime p (cS p) := converse_of_proPLocalConverse_atEveryPrime p _ (proPLocalConverse_three_conditions_atEveryPrime p).1
+
+theorem instances_section_condition_atEveryPrime : CompleteCurvesSatisfyLocalHypothesesAtEveryPrime p (cS p) := ChainOfTowers.instances_of_converse_atEveryPrime p CurveGroupType.curveGroup_typeTheorem_holds (CurveGroupType.arithmeticGroupExists_holds p) (CurveGroupType.curveModels_holds p) _ (converse_section_condition_atEveryPrime p)
+
+end AbsoluteGrothendieck.ProfiniteSurfaceLocalTheorem

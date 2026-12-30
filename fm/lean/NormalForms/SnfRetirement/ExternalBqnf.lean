@@ -210,6 +210,12 @@ def balanced_defect (e : Arrow V3) : Int :=
   | .b, .c => -1
   | _, _ => 0
 
+/-- The three cycle weights of the balanced defect. -/
+theorem balanced_defect_values :
+    balanced_defect ⟨.a, .b⟩ = 1 ∧ balanced_defect ⟨.b, .c⟩ = -1 ∧
+      balanced_defect ⟨.c, .a⟩ = 0 := by
+  decide
+
 theorem balanced_defect_has_zero_circulation : circulation balanced_defect = 0 := by
   decide
 

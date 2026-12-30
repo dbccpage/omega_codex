@@ -1,0 +1,13 @@
+import Gln.Functoriality.SmallRank.Assembly.EndTheorems.ImplicationsPart01
+import Gln.Functoriality.SmallRank.Assembly.SolubleTransfers.Main
+import Gln.Functoriality.SmallRank.Assembly.EllipticCurves.MainTheorems
+import Gln.Functoriality.SmallRank.Assembly.AbelianSurfaces.Modularity
+import Gln.Functoriality.SmallRank.Assembly.Ramanujan.GL2BaseChange
+import Gln.Functoriality.SmallRank.EllipticCurves.TotallyRealJInvariant.Main
+import Gln.Functoriality.SmallRank.GaloisRepresentations.FontaineMazurCompatibleSystems.Main
+import Gln.Functoriality.SmallRank.GaloisRepresentations.FontaineMazurRegularWeights.Main
+import Gln.Functoriality.SmallRank.GaloisRepresentations.Polarisable.Main
+import Gln.Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.Main
+import Gln.Functoriality.SmallRank.GaloisRepresentations.Crystallinity.Main
+import Gln.Functoriality.SmallRank.Curves.MoretBailly.CompletionsWeakApproximation
+import Gln.Functoriality.SmallRank.Curves.MoretBailly.SimpleRoots

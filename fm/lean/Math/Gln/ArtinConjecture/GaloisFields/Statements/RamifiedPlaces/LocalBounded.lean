@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.LocalBoundedTempered
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.LocalLanglandsHypotheses
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.LocalBoundedLanglands
+def LocalBoundedOfTemperedLanglands : Prop := ArtinGalois.InducedDatumApproximation.TemperedAtUnramifiedPlaces → LocalCorrespondence.LLC → ArtinGalois.AutomorphicParameterComparison.Lent → ArtinGalois.LocalGlobalInputs.Lent2 → ArtinGalois.DeepLocalFacts.LocBddS
+end ArtinGalois.LocalBoundedLanglands

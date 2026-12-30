@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31959 (requirements_irrelevant). Recovered claim (low value): reqs does not occur in derivable or separable. Read in dag/derivations/01_pregenesis/foundation_notes_genesis_discussion.md (sha256 de24d2ad24dc), body. The reader could not decide whether a node carries it (possibly DER-136). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "9efaada79825f7d6e971a3784bc1e1c823c3d3c0a08cf764cd909e9057a87aaf",
+  "statement_sha256": "cbf855eccdab1b087baaab7e64dadcdd93361bd6ad22b4138dbffe0b8d9e2392",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
   ],
   "taxonomy_review": {
     "rationale": "Varying only the supplied requirement list leaves these two predicates equal.",
-    "reviewed_statement_sha256": "9efaada79825f7d6e971a3784bc1e1c823c3d3c0a08cf764cd909e9057a87aaf",
+    "reviewed_statement_sha256": "cbf855eccdab1b087baaab7e64dadcdd93361bd6ad22b4138dbffe0b8d9e2392",
     "slug": "derivability-and-separability-invariant-under-changing-requirements",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

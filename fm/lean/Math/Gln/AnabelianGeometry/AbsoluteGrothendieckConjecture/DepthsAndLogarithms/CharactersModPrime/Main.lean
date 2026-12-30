@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DepthsAndLogarithms.CharactersModPrime.Reduction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DepthsAndLogarithms.ProcyclicSubgroups.Main
+
+namespace AbsoluteGrothendieck.ConfigurationProductFibres.K
+open AbsoluteGrothendieck.ConfigurationProductFibres
+variable (p : ℕ) [Fact p.Prime]
+
+theorem orthogonalClosedSubgroupProcyclic_holds : OrthogonalClosedSubgroupProcyclic p := orthogonalClosedSubgroupProcyclic_of_infinite_classes p (AbsoluteGrothendieck.ConfigurationProductFibres.MaximalProcyclicClasses.infinitelyManyProcyclicClasses_holds p)
+
+end AbsoluteGrothendieck.ConfigurationProductFibres.K

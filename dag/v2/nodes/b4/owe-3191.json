@@ -37,10 +37,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Multi-hole vs single-hole separability agree: 0 mismatches over 8424 regimes Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py (sha256 56b52083909c), hole check. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "62e78fc47dbb568272e871fdc3fa0c86eba9e5f254725ccdef9e5e61ef77bd6f",
+  "statement_sha256": "7fbee5e51995990a6e953c8edfe242745c67f76f6774fec91e04446cc3fead4c",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -73,7 +73,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The 8424-regime census compares Boolean separation with single and multiple holes and reports zero mismatches.",
-    "reviewed_statement_sha256": "62e78fc47dbb568272e871fdc3fa0c86eba9e5f254725ccdef9e5e61ef77bd6f",
+    "reviewed_statement_sha256": "7fbee5e51995990a6e953c8edfe242745c67f76f6774fec91e04446cc3fead4c",
     "slug": "single-and-multiple-hole-separation-bounded-replay",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

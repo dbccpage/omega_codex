@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralMembers.ConjugateSelfDual
+import Gln.ArtinConjecture.GaloisFields.Statements.MassFormula.IntegrabilityFiniteVolume
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def PeriodClaimOfPeterssonPositivity : Prop := ArtinGalois.AutomorphicHeckeAnalysis.PiB.PhiIntB → ArtinGalois.AutomorphicHeckeAnalysis.PiB.FinVolB → ArtinGalois.AutomorphicHeckeAnalysis.PiB.PeterssonNormDefinite → ArtinGalois.AutomorphicHeckeAnalysis.Cd.ThetaComponentPeriodOfInputs
+end ArtinGalois.ConditionalImplications

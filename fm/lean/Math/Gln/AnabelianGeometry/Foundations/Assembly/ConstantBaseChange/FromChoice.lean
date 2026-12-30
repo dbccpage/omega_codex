@@ -1,0 +1,27 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FourPuncturedLine.RootStatement
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerNorm.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.CompatibleExponents.Main
+import Gln.AnabelianGeometry.Foundations.Algebra.SparseExponentFamilies.Main
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCover.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantExtension.Main04
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantExtension.RescalingIndependence
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantExtension.RescalingSeparation
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantBaseChange.Main
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace KummerReductionSourceData
+
+theorem kummerSourceExtension_proof : KummerSourceExtension := kummerSourceExtension_of rescalingKeepsIndependence_proof rescalingFarExplicitShift_proof
+
+theorem zsTop_of (hM : TameCoverOfLine.RootsMemTameExtension) (h1 : KummerClassesOfSUnits) : KummerSourceDichotomy :=
+  kummerSourceDichotomy_of_normDescent (existsKummerSourceFiniteExt_of h1 existsAdaptedBasis_proof (radicalCoverSource_of radicalCoverSourceBase_proof kummerSourceExtension_proof)) (localConclusionOfSource_of hM) conclusionNormDescent_proof
+
+theorem etaleBaseChangeTopIso_of (hP : BCPick) : GaloisSideBaseChange := baseChange_of_extension_of_choice kummerSourceExtension_proof hP
+
+end KummerReductionSourceData
+end G
+end PadicSections

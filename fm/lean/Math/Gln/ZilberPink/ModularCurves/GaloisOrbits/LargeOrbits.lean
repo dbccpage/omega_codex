@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.ZilberPink.ModularCurves.GaloisOrbits.LargeOrbitsConditional
+import Gln.ZilberPink.ModularCurves.GaloisOrbits.LevelBound
+import Gln.ZilberPink.ModularCurves.GaloisOrbits.HeightBound
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace ZilberPinkModularCurves.G
+
+theorem largeGaloisOrbits_holds : ZilberPinkModularCurves.LargeGaloisOrbits :=
+  ZilberPinkModularCurves.G.largeOrbitImplication_holds ZilberPinkModularCurves.G.levelBound_holds ZilberPinkModularCurves.G.cmOrbitBound_holds
+
+end ZilberPinkModularCurves.G

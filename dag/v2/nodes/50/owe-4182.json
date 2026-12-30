@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16783. Recovered claim (low value): evidence_preserving_rsi_invariance_bound: [DER-153 recursion_verdict_ceiling/recursion_pair_floor may cover] Formalizes the LGGR VII Evidence-Preserving Recursive Self-Improvement (RSI) Invariance and Half-Spread Ceiling Law: 1. (Recursive Update Factorization Invariance): For any coarse report map Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L913. The reader could not decide whether a node carries it (DER-153). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "afb1ad3f957fea10a79cb9f2408bc019e55e356f4a3936d34fcfea6aee30af1b",
+  "statement_sha256": "4ba6f45c98833df54590a7b530d5f2f59474f83b6f0b229cc92ac4dd011932b5",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "2cbb9df544ad215c33a00d29356e00907a47ff704dbbb50c0a67e86d8184c210"
     },
     "rationale": "Two states in the same report fiber remain indistinguishable under the supplied updates on report functions. The comparison gives the error bound for distinct target values.",
-    "reviewed_statement_sha256": "afb1ad3f957fea10a79cb9f2408bc019e55e356f4a3936d34fcfea6aee30af1b",
+    "reviewed_statement_sha256": "4ba6f45c98833df54590a7b530d5f2f59474f83b6f0b229cc92ac4dd011932b5",
     "slug": "equal-report-updates-and-half-spread-error",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

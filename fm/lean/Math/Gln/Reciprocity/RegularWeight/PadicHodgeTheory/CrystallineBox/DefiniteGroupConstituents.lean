@@ -1,0 +1,192 @@
+import Gln.Reciprocity.RegularWeight.PadicHodgeTheory.CrystallineBox.CrystallineLimit
+import Gln.Functoriality.SmallRank.GaloisRepresentations.Crystallinity.Signs
+import Gln.Reciprocity.RegularWeight.PadicHodgeTheory.CrystallineBox.SemisimpleLimit
+import Gln.Reciprocity.RegularWeight.PadicHodgeTheory.CrystallineBox.InverseFrobeniusDensity
+import Gln.Functoriality.SmallRank.GaloisRepresentations.Crystallinity.Main
+import Gln.Reciprocity.RegularWeight.PadicHodgeTheory.CrystallineBox.TwistIntoBox
+section
+open scoped NumberField Matrix Classical
+open NumberField Polynomial Filter
+open AdelicSymplecticBasics (Pl Fv)
+open UnitaryLift (cP)
+open AutomorphicRepresentationsGL (Cusp coE CP Hecke chC rhoB)
+open CharactersWithLocalConditions WeilDeligneTheory
+open AutomorphyLiftingStatement hiding Pl
+open UnitaryBaseChange UnitaryTraceFormula
+set_option linter.unusedVariables false
+set_option linter.unusedSectionVars false
+noncomputable section
+namespace FramedDeformation.CrystallineBox.CrystallineLimit₂.CrystallineWeightTwist
+open _root_.Crystallinity _root_.Crystallinity.CrystallineWeightTwist
+open PadicHodge (localPullbackRep)
+variable {k : Fld} [NumberField k] [IsCMField k] {p : ℕ} [Fact p.Prime] {ι : Ql p ≃+* ℂ}
+
+theorem side (I : SpectralInputs) (hMU : CharactersUnramifiedAtPlaces) (hEX : ExistsHeckeCharacter) (hRm : Rmf) (hCI : CrI) {E₀ : Fld} {M n : ℕ} {P : Cusp k (Fin (n + 1))}
+    {a : (k →+* ℂ) → Fin (n + 1) → ℤ} {S : Set (Pl k)} {r : Rep (n + 1) (Ol p)} (ev : Even M) (n0 : 0 < n) (nM : n ≤ M)
+    (bl : IsLargeBaseField k E₀ (M + 1) p) (coh : Coh a P) (sph : SphIn P) (fS : S.Finite)
+    (at' : AtS ι E₀ S (fun w => AutomorphicTensorProduct.sat (P.loc w)) r) (rmf : TrivialCondition (Gal k) r) {w : Pl k} (v : UnitarySimilitudeShimura.Over k w) (hw : w ∈ ovP k p)
+    (hsph : (P.loc w).Sph) (hsp : UnitarySimilitudeShimura.SplitE E₀ w) (hfree : Free ι w) (t : CP k → ℤ)
+    (ht : ∀ i, 0 ≤ a (coE i) (Fin.last n) + t i ∧ a (coE i) 0 + t i + n ≤ M) :
+    PadicHodge.cris (n + 1) p k v.P r ∧ ∀ M', PadicHodge.deRhamWithHodgeTateWeights (n + 1) p k v.P r M' → ∀ j, PadicHodge.Ind j v.P → ∀ h ∈ M' j, ∀ i,
+      (ι.toRingHom.comp (j.comp (algebraMap k Qb)) = coE i → 0 ≤ h + t i ∧ h + t i ≤ M) ∧
+      (ι.toRingHom.comp (j.comp (algebraMap k Qb)) = ComplexEmbedding.conjugate (coE i) →
+        0 ≤ h - t i + ((M : ℤ) - n) ∧ h - t i + ((M : ℤ) - n) ≤ M) := by
+  have hN : 0 < n + 1 := Nat.succ_pos n
+  have gl : BaseChangeAndInduction.Glob := AttachedGaloisRepresentation.i_gl I
+  have unr : UnitaryLift.Unr k := bl.2.1.1.1
+  obtain ⟨μ, R, hμ, hR, dj⟩ := hMU k unr {w, cP w}
+  have wR : w ∉ R := fun h => Finset.disjoint_left.1 dj h (by simp)
+  have cR : cP w ∉ R := fun h => Finset.disjoint_left.1 dj h (by simp)
+  obtain ⟨ν, aν, hν, alν, a0, a1⟩ := ex_nu' ι hμ
+  obtain ⟨P₁, P₂, -, cP₁, -, s1, -, sT⟩ := hEX k unr {w, cP w} (bt t) (bt_conjugate_eq_neg t)
+  have e1 := eq_cusp_char P₁
+  have wχ : (ch P₁).cusp.Wt (bt t) := e1 ▸ cP₁.2.2
+  obtain ⟨θ, hθ⟩ := LocalCoefficients.rChar (ch P₁) _ (LocalCoefficients.alg_of_wt wχ) ι
+  have hpv : (p : Zb) ∈ v.P := by
+    have : (p : 𝓞 k) ∈ w.asIdeal := hw
+    rw [v.ov, Ideal.mem_comap] at this
+    simpa using this
+  have coh' := coh_tw (AttachedGaloisRepresentation.strongMultiplicityOneSplit_holds I) hN coh cP₁
+  have ac := UnitarySimilitudeShimura.HeckePolynomialTransfer.weight_conjugate_eq_neg_rev coh'.2.1 coh'.2.2
+  obtain ⟨l, hl⟩ := AttachedGaloisRepresentation.exists_algebraicWeight_of_antitone I (k := k) (n := n) (fun i j => a (coE i) j + bt t (coE i) 0) (fun i => (coh'.2.2 _).1)
+  have la : l.a = fun τ j => a τ j + bt t τ 0 := AttachedGaloisRepresentation.a_eq l.cj ac fun i => congrFun hl i
+  have coh2 : Coh l.a (P.tw (ch P₁)) := by rw [la]; exact coh'
+  have uP := coh.1
+  have sph' : SphIn (P.tw (ch P₁)) := fun u hu => (tw_sph hN uP P₁ (sph u hu) (s1 u hu)).1
+  let S₁ : Set (Pl k) := S ∪ R ∪ ovP k p ∪ {u | ¬ (P.loc u).Sph} ∪ {u | ¬ (P₁.loc u).Sph}
+  have fS₁ : S₁.Finite := (((fS.union R.finite_toSet).union AttachedGaloisRepresentation.finite_placesOver₄).union (BaseChangeAndInduction.SupportCharacterSeparation.sph_ae gl P hN)).union
+    (BaseChangeAndInduction.SupportCharacterSeparation.sph_ae gl P₁ Nat.one_pos)
+  have rθ := CrystallineTwistLimits.rep_tw at'.1 (TensorProductLifting.isRep_diagonalCharacters_iff.2 fun _ => hθ.ch)
+  have at₂ : AtS ι E₀ S₁ (fun u => AutomorphicTensorProduct.sat ((P.tw (ch P₁)).loc u)) (TensorProductLifting.tw r θ) := by
+    refine ⟨rθ, AutomorphicRepresentationsGL.PotentialAutomorphyCyclicTowers.semisimple_of_scalar_multiple (fun g _ => ⟨((θ g : Ol p) : Ql p), fun h => (θ g).ne_zero (Subtype.ext h), gen_tw r θ g⟩) at'.2.1,
+      fun u v' hu hs => ?_⟩
+    have h1 : (P.loc u).Sph := not_not.1 fun h => hu (.inl (.inr h))
+    have h2 : (P₁.loc u).Sph := not_not.1 fun h => hu (.inr h)
+    have h3 : (p : Zb) ∉ v'.P := fun c => hu (.inl (.inl (.inr (by
+      show (p : 𝓞 k) ∈ u.asIdeal
+      rw [v'.ov, Ideal.mem_comap]
+      simpa using c))))
+    have h4 : u ∉ S := fun h => hu (.inl (.inl (.inl (.inl h))))
+    have ur : LocalCoefficients.BaseChangeRankOne.IsUnramifiedLocalChar ((ch P₁).loc u) := (AttachedGaloisRepresentation.sph_iff _ u).1 (e1 ▸ h2)
+    show UnitarySimilitudeShimura.HasFrobeniusCharpoly ι k v'.P (TensorProductLifting.tw r θ) (UnitaryTraceFormula.NormalizedHeckePolynomial (n + 1) u (AutomorphicTensorProduct.sat ((P.tw (ch P₁)).loc u)))
+    rw [(tw_sph hN uP P₁ h1 h2).2]
+    exact frob_tw (at'.2.2 u v' h4 hs) (CMHeckeCharacter.frob_w ι θ hθ.rc v'.max h3 v'.ov ur)
+  have rmf' : TrivialCondition (Gal k) (TensorProductLifting.tw r θ) :=
+    ((hRm p (n + 1) (Gal k) r at'.1.1).2.1 θ (TensorProductLifting.tw r θ) (fun g _ => TwistedDualForm.tw_val _ _ _)).1 rmf
+  have atν := TwistedDualForm.attached_char_inv_mul_norm_half (E₀ := E₀) hν (S := S₁) (fun x hx => .inl (.inl (.inr hx))) (fun x hx => .inl (.inl (.inl (.inr hx)))) hR
+  have wl : ∀ i j, wt l i j = a (coE i) j + t i := fun i j => by
+    have := congrFun (congrFun hl i) j
+    rwa [bt_coE_zero] at this
+  have s1w : (P₁.loc w).Sph := (sT w (by simp)).1
+  have box := hCI k p ι E₀ M n (P.tw (ch P₁)) l S₁ (TensorProductLifting.tw r θ) (TensorProductLifting.tw (TensorProductLifting.tw r θ) (ν ^ (M - n))) μ R ν ev n0 nM bl coh2 sph' fS₁
+    at₂ rmf' hμ hR atν (fun g _ => TwistedDualForm.tw_val _ _ _) w v hw wR cR (tw_sph hN uP P₁ hsph s1w).1 hsp hfree (fun i _ => by
+      have := ht i
+      rw [wl, wl]
+      omega)
+  have alη := LocalCoefficients.Det.alg_mul (LocalCoefficients.alg_of_wt wχ) (alg_pow alν ((M - n : ℕ) : ℤ))
+  obtain ⟨κ, hκ⟩ := LocalCoefficients.rChar _ _ alη ι
+  have eκ := LocalCoefficients.Gal.rc_uniq hκ.rc (LocalCoefficients.Lift.rc_mul hθ.rc (rc_pow hν.rc (M - n)))
+  have tw : IsTw (Gal k) κ r (TensorProductLifting.tw (TensorProductLifting.tw r θ) (ν ^ (M - n))) := fun g hg => by
+    rw [TwistedDualForm.tw_val, TwistedDualForm.tw_val, smul_smul]
+    congr 1
+    refine Subtype.ext ?_
+    simpa [mul_comm] using (eκ g hg).symm
+  have urw : LocalCoefficients.BaseChangeRankOne.IsUnramifiedLocalChar ((ch P₁).loc w) := (AttachedGaloisRepresentation.sph_iff _ w).1 (e1 ▸ s1w)
+  have urη : LocalCoefficients.BaseChangeRankOne.IsUnramifiedLocalChar (((ch P₁).mul ((AttachedGaloisRepresentation.kap μ).pow ((M - n : ℕ) : ℤ))).loc w) := fun x hx => by
+    rw [LocalCoefficients.Lift.mul_loc, LocalCoefficients.Lift.pow_loc, urw x hx, AttachedGaloisRepresentation.kap_unr (hR w wR) x hx, one_zpow, one_mul]
+  have U := crystalline_of_twist (c := fun j => bt t (ι.toRingHom.comp (j.comp (algebraMap k Qb))) 0 +
+    ((M - n : ℕ) : ℤ) * aν (ι.toRingHom.comp (j.comp (algebraMap k Qb)))) at'.1 (cris_r1_of_isRChar_of_Ur hκ v hpv urη)
+    (LocalCoefficients.rChar_at_l hκ v.P v.max hpv).1 tw box
+  refine ⟨U.1, fun M' hM j hj h hh i => ⟨fun e => ?_, fun e => ?_⟩⟩
+  · have := U.2 M' hM j hj h hh
+    simp only [e, bt_coE_zero, a0, mul_zero, add_zero] at this
+    exact this
+  · have := U.2 M' hM j hj h hh
+    simp only [e, bt_conjugate_coE_zero_eq_neg, a1, mul_one] at this
+    rw [Nat.cast_sub nM] at this
+    constructor <;> [have := this.1; have := this.2] <;> omega
+end FramedDeformation.CrystallineBox.CrystallineLimit₂.CrystallineWeightTwist
+namespace FramedDeformation.CrystallineBox.CrystallineLimit₂.CrystallineWeightTwist
+open _root_.Crystallinity _root_.Crystallinity.CrystallineWeightTwist
+open PadicHodge (localPullbackRep)
+theorem crystallineOverBaseFieldOf_holds : CrystallineOverBaseFieldOf := by
+  intro I hMU hEX hRm hCI k _ _ p _ ι E₀ M n P a S r ev n0 bl coh hb sph fS at' rmf w v hw hsph hsp hfree
+  have cj := UnitarySimilitudeShimura.HeckePolynomialTransfer.weight_conjugate_eq_neg_rev coh.2.1 coh.2.2
+  have nM : n ≤ M := by
+    obtain ⟨τ⟩ : Nonempty (k →+* ℂ) := inferInstance
+    have h1 := hb τ
+    have h2 := (coh.2.2 τ).1 (Fin.zero_le (Fin.last n))
+    omega
+  have s1 := side I hMU hEX hRm hCI ev n0 nM bl coh sph fS at' rmf v hw hsph hsp hfree (fun i => -a (coE i) (Fin.last n))
+    (fun i => by
+      have := hb (coE i)
+      constructor <;> omega)
+  have s2 := side I hMU hEX hRm hCI ev n0 nM bl coh sph fS at' rmf v hw hsph hsp hfree (fun i => (M : ℤ) - n - a (coE i) 0)
+    (fun i => by
+      have := hb (coE i)
+      constructor <;> omega)
+  have hL := PadicHodge.local_admissibility_laws p
+  have ex : ∀ j, ∃ Q, PadicHodge.Ind j v.P → PadicHodge.HasHT (PadicHodge.localGaloisComap j k v.P) (localPullbackRep j r) 1 Q := fun j => by
+    by_cases hj : PadicHodge.Ind j v.P
+    · obtain ⟨Q, -, hQ⟩ := (hL.hodgeTateOfDeRham _ _ _ (hL.cris_dR _ _ _ (s1.1.2 j hj))).2 1
+      exact ⟨Q, fun _ => hQ⟩
+    · exact ⟨0, fun h => (hj h).elim⟩
+  choose Q hQ using ex
+  have dR : PadicHodge.deRhamWithHodgeTateWeights (n + 1) p k v.P r Q := ⟨s1.1.1, fun j hj => ⟨hL.cris_dR _ _ _ (s1.1.2 j hj), hQ j hj⟩⟩
+  refine ⟨s1.1, Q, dR, fun j hj h hh => ?_⟩
+  obtain ⟨i, e | e⟩ := TwistInfinitesimalCharacter.emb_cases' (ι.toRingHom.comp (j.comp (algebraMap k Qb)))
+  · have A := (s1.2 Q dR j hj h hh i).1 e
+    have B := (s2.2 Q dR j hj h hh i).1 e
+    rw [e]
+    constructor <;> omega
+  · have A := (s1.2 Q dR j hj h hh i).2 e
+    have B := (s2.2 Q dR j hj h hh i).2 e
+    rw [e, cj (coE i) (Fin.last n), cj (coE i) 0, Fin.rev_last, Fin.rev_zero]
+    constructor <;> omega
+end FramedDeformation.CrystallineBox.CrystallineLimit₂.CrystallineWeightTwist
+end
+end
+section
+open UnitaryTraceFormula CharactersWithLocalConditions AutomorphyLiftingStatement
+namespace FramedDeformation.CrystallineBox
+namespace CrystallineLimit₂.MultiplicityFreeLimit
+theorem residuallyMultFree_holds : FramedDeformation.CrystallineBox.CrystallineLimit₂.Rmf := fun _ _ _ _ _ _ =>
+  ⟨fun _ => trivial, fun _ _ _ => Iff.rfl, fun _ _ _ _ => trivial, fun _ _ _ _ => ⟨0, fun _ _ => trivial⟩⟩
+theorem crystallineLimitMultFree_of_semisimpleLimit (h : CrystallineSemisimpleLimit) : FramedDeformation.CrystallineBox.CrystallineLimit₂.CrystallineLimitMultFree := fun l _ N b k _ P r hP hl _ hr hs _ hm =>
+  h l N 0 b k P r (by omega) hP hl hr hs fun m => by
+    obtain ⟨J, fJ, ρ, D, h1, h2, h3, h4⟩ := hm m
+    exact ⟨J, fJ, ρ, D, h1, h2, fun j => ⟨(h3 j).1, (h3 j).2 trivial⟩, h4⟩
+end CrystallineLimit₂.MultiplicityFreeLimit
+open CrystallineLimit₂.MultiplicityFreeLimit in
+theorem crystallineAnyWeight_of_semisimpleLimit (I : SpectralInputs) (hU : Up) (hD : Down) (hL : ConjugatePlaceComponent) (hG : GaloisRepresentationsOfCuspForms) (h11 : GaloisAlgebraicCharacter) (ex2 : _root_.Crystallinity.ExistsCharactersOfWeight)
+    (ev : _root_.Crystallinity.EvG) (fk : _root_.Crystallinity.FsK) (fe : _root_.Crystallinity.FsE) (ga : _root_.Crystallinity.CrystallineOfSupercuspidalPlace) (mu : CharactersUnramifiedAtPlaces) (ex : ExistsHeckeCharacter) (qf : QuadraticStepExistence)
+    (pl : PlaceSplittingProperties) (cs : ConjugateSelfDualPolarisation) (pe : _root_.Crystallinity.PlaceOfEmbeddingExists) (h : CrystallineSemisimpleLimit) : CrystallineAnyWeight := fun k _ _ p _ ι n P a r n0 rc wt hr ss fr =>
+  CrystallineLimit₂.CrystallineTowerWeights.crystallineTowerImplication_holds qf pl cs pe residuallyMultFree_holds (CrystallineLimit₂.CrystallineWeightTwist.crystallineOverBaseFieldOf_holds I mu ex residuallyMultFree_holds
+    (CrystallineLimit₂.CrystallineLimitInduction.cRI I hU hD hL hG h11 ex2 ev fk fe ga residuallyMultFree_holds (crystallineLimitMultFree_of_semisimpleLimit h))) k p ι n P a r n0 rc wt hr ss trivial fr
+end FramedDeformation.CrystallineBox
+end
+section
+namespace FramedDeformation.CrystallineBox
+open UnitaryTraceFormula
+namespace DefiniteGroupConstituents
+variable (s : TwistedSpectralExpansion) (ga : _root_.Crystallinity.CrystallineOfSupercuspidalPlace)
+include s ga
+theorem crystallineAnyWeight_holds : CrystallineAnyWeight := crystallineAnyWeight_of_semisimpleLimit (UnitaryTraceFormula.SpectralExpansionConsequences.in1 s) (UnitaryTraceFormula.SpectralExpansionConsequences.up s) (UnitaryTraceFormula.SpectralExpansionConsequences.down s) locc' (UnitaryTraceFormula.SpectralExpansionConsequences.galC s) galoisAlgebraicCharacter_holds _root_.Crystallinity.existsCharactersOfWeight_holds
+  (_root_.Crystallinity.CrystallinityAssembly.evG s) _root_.Crystallinity.fsK _root_.Crystallinity.fsE ga mU2 eXC qF pLC conjugateSelfDualPolarisation_holds₃ _root_.Crystallinity.placeOfEmbeddingExists_holds crLimS
+theorem crystallineDefiniteGroup_holds : CrystallineDefiniteGroup := crystallineDefiniteGroupOf_holds (UnitaryTraceFormula.SpectralExpansionConsequences.in1 s) locc' (UnitaryTraceFormula.SpectralExpansionConsequences.up s) _root_.Crystallinity.fsE (UnitaryTraceFormula.SpectralExpansionConsequences.galW s) (crystallineAnyWeight_holds s ga) crLimS
+end DefiniteGroupConstituents
+theorem crystallineAnyWeight₂ : CrystallineAnyWeight := DefiniteGroupConstituents.crystallineAnyWeight_holds _root_.Crystallinity.spec _root_.Crystallinity.crystalline_of_supercuspidal_place
+theorem crystallineDefiniteGroup₂ : CrystallineDefiniteGroup := DefiniteGroupConstituents.crystallineDefiniteGroup_holds _root_.Crystallinity.spec _root_.Crystallinity.crystalline_of_supercuspidal_place
+end FramedDeformation.CrystallineBox
+end
+section
+namespace FramedDeformation.CrystallineBox
+open UnitaryTraceFormula
+theorem crLimW : CrystallineWeightLimit := crystallineWeightLimitOf_holds mU2 eXC crLimS
+namespace DefiniteGroupConstituents
+theorem crystallineDefiniteBox_of_supercuspidalPlace (s : TwistedSpectralExpansion) (ga : _root_.Crystallinity.CrystallineOfSupercuspidalPlace) : CrystallineDefiniteBox :=
+  crystallineDefiniteBoxOf_holds (UnitaryTraceFormula.SpectralExpansionConsequences.in1 s) locc' (UnitaryTraceFormula.SpectralExpansionConsequences.up s) _root_.Crystallinity.fsE (UnitaryTraceFormula.SpectralExpansionConsequences.galW s) (crystallineAnyWeight_holds s ga) crLimW
+end DefiniteGroupConstituents
+theorem crystallineDefiniteBox_holds : CrystallineDefiniteBox := DefiniteGroupConstituents.crystallineDefiniteBox_of_supercuspidalPlace _root_.Crystallinity.spec _root_.Crystallinity.crystalline_of_supercuspidal_place
+end FramedDeformation.CrystallineBox
+end

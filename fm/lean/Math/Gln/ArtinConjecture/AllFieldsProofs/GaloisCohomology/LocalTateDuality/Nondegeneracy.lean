@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.AllFieldsProofs.Statements.LocalEulerCharacteristic.CupProductNondegeneracy
+import Gln.ArtinConjecture.AllFieldsProofs.GaloisCohomology.LocalTateDuality.FromEulerCharacteristic
+set_option autoImplicit false
+
+theorem ArtinGalois.TateLocalDuality.tateNondegenerateOfEuler_holds : ArtinGalois.TateLocalDuality.TateNondegenerateOfEuler := by
+  unfold ArtinGalois.TateLocalDuality.TateNondegenerateOfEuler
+  exact ArtinGaloisProofs.TateDualityFromEuler.tateDualityNondegenerateAllPrimes_of_euler
