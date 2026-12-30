@@ -1,7 +1,7 @@
 {
   "assignment": "FOUNDATIONS_RECOVERY_001",
-  "round": 2,
-  "branch": "codex/foundations-recovery-phase-2",
+  "round": 3,
+  "branch": "claude/foundations-recovery-phase-3",
   "sources_pinned_at": "e3109821f4",
   "done": [
     "inventory",
@@ -12,15 +12,18 @@
     "50 shared results across 104 claims in CONCORDANCE.tsv",
     "Seven priority topics, Boolean OR lower bound, H.1 repair, H.2 review, finite generation criterion",
     "Comparison with Anomalon, CODA, LGGR and Aleph in PHASE2.md",
-    "Lean 4.35.0 Recovery target with 113 original and 93 new theorems"
+    "Lean 4.35.0 Recovery target with 113 original and 93 new theorems",
+    "PR 1838 merged into the Recovery build, eight duplicate files removed",
+    "Triage of all 1506 claims without evidence, 98 of them now linked",
+    "35 proof targets ranked in PHASE3.md"
   ],
   "not_done": [
     "Exhaustive semantic deduplication outside the concordance",
-    "1506 retained, repairable or generalizable claims still lack direct evidence",
+    "35 targets in PHASE3.md covering 259 claims",
     "Historical experiment replays",
     "Discovery of generation rules from samples and the H.2 minimality conjecture"
   ],
-  "next_action": "Read PHASE2.md and PHASE2_EVIDENCE.tsv. Use check_phase2.py --ledger for joined claims. Keep partial results separate from full proofs.",
+  "next_action": "Read PHASE3.md. Prove targets in order, starting with P01. Add each result to PHASE3_EVIDENCE.tsv and TRIAGE.tsv.",
   "round1_merged": {
     "pr": 1834,
     "commit": "c98b6c54f0"
@@ -43,5 +46,12 @@
     "physical_lines": 120298,
     "ledger_claims": 2170,
     "claims_with_evidence": 67
+  },
+  "phase3_receipt": {
+    "report": "PHASE3.md",
+    "triage": "TRIAGE.tsv",
+    "evidence": "PHASE3_EVIDENCE.tsv",
+    "check": "python3 check_phase2.py",
+    "claims_with_evidence": 165
   }
 }

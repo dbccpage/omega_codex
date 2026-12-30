@@ -7,11 +7,17 @@ import «006_ComputationAndImplementation»
 import «007_QuantumRepresentation»
 import «009_RepresentationDiscovery»
 import «010_VerificationAndAuthority»
+import Recovery.Bell
 import Recovery.Budgets
 import Recovery.Controls
+import Recovery.Descent
+import Recovery.Diagonal
 import Recovery.Distances
+import Recovery.Distinction
 import Recovery.Energy
+import Recovery.Implementation
 import Recovery.Interfaces
+import Recovery.Invention
 import Recovery.LinearContext
 import Recovery.Minimal
 import Recovery.Quadratization
