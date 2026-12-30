@@ -1,0 +1,2448 @@
+{
+ "schema": "sg.contract-migration/v1",
+ "contract_authority": "Rust types in code/src; `sg` command `schema` emits JSON Schema",
+ "yaml_disposition": "227 YAML documents retained unchanged: they hold unique prose, prompt templates and data. Their Rust owners are absent from the repository, so none is consumed by the standalone engine.",
+ "twins_deleted": 181,
+ "ports": [
+  {
+   "original_path": "code/symbol_game_runtime/symbol_game_host.rs",
+   "original_sha256": "21107be01e9facdaed755c13103f8912ef4977f163f17b76f20de96410130e7f",
+   "replacement": [
+    "code/src/domain/{problem,game,exact}.rs"
+   ],
+   "migration_mechanism": "ported and repaired",
+   "preserved": [
+    "problem invariants",
+    "cut monotonicity",
+    "verify zero-obstruction and dual witness",
+    "retraction keeps history",
+    "immutable claims",
+    "parent and problem digest pinning",
+    "rationale alphabet"
+   ],
+   "deliberately_retired": [
+    "BigRational serde arrays as wire form (now canonical strings)",
+    "digest byte formats (now length framed); old digests do not carry over",
+    "problem validation skippable by deserialization",
+    "claimed_defect ignored (now checked)",
+    "identical cut accepted (now StationaryCut)",
+    "unbounded sizes",
+    "build_mub6_det_cycle helper (not ported)"
+   ],
+   "consumers": [
+    "code/symbol_game_runtime/lib.rs (crate does not build)"
+   ],
+   "deletion_status": "RETAINED: the legacy crate still names it; delete with the crate"
+  },
+  {
+   "original_path": "code/symbol_host_runtime/symbol_host.rs",
+   "original_sha256": "647634d77e9a85ba39e26e09e21da1f4ca9e06e289722047adc0589199698a54",
+   "replacement": [
+    "code/src/domain/{problem,game,exact}.rs"
+   ],
+   "migration_mechanism": "renamed copy of symbol_game_host.rs (identical after CRLF, comments, spaces and type names)",
+   "preserved": [
+    "as above"
+   ],
+   "deliberately_retired": [],
+   "consumers": [
+    "code/symbol_game_runtime/lib.rs (crate does not build)"
+   ],
+   "deletion_status": "RETAINED: delete with the crate"
+  },
+  {
+   "original_path": "code/symbol_game_runtime/strict_json.rs",
+   "original_sha256": "e6ba4dcd8bfac2475d8f4258d12ea0ccae8f22cc68b5a641fcd8c2fc55fcca91",
+   "replacement": [
+    "code/src/infrastructure/strict_json.rs"
+   ],
+   "migration_mechanism": "copied parser body",
+   "preserved": [
+    "duplicate-key refusal",
+    "size ceiling",
+    "BOM refusal"
+   ],
+   "deliberately_retired": [
+    "4 MiB default entry point"
+   ],
+   "consumers": [
+    "code/symbol_game_runtime/lib.rs (crate does not build)"
+   ],
+   "deletion_status": "RETAINED"
+  },
+  {
+   "original_path": "code/symbol_game_runtime/rewriting/reduction.rs",
+   "original_sha256": "bd06b43c01db4835b6b2e0540911a926453e973ec7956c49ff340adfbfdc104f",
+   "replacement": [
+    "code/src/domain/rewrite.rs"
+   ],
+   "migration_mechanism": "copied apply and breadth-first closure",
+   "preserved": [
+    "scalar positions",
+    "closed vs bounded distinction"
+   ],
+   "deliberately_retired": [
+    "peak evaluation, pins and critical pairs (not ported)"
+   ],
+   "consumers": [
+    "code/symbol_game_runtime/lib.rs (crate does not build)"
+   ],
+   "deletion_status": "RETAINED"
+  }
+ ],
+ "entries": [
+  {
+   "original_path": "docs/packet_antibody_entry_v2_0_0_contract.py",
+   "original_sha256": "d4e62b230851ab381bd19f1120cd5ec77af333dfaccbf84ff7ef9aa7d47db502",
+   "replacement": [
+    "docs/packet_antibody_entry_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_candidate_proposal_v2_0_0_contract.py",
+   "original_sha256": "d064e810296f3e6edcd177b01d7e94e69dcf67934a8a7b7196ee9761829ed65f",
+   "replacement": [
+    "docs/packet_candidate_proposal_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_cemetery_headstone_v2_0_0_contract.py",
+   "original_sha256": "3a3a3832b568d15e9ee2cd53a0bc194ac0e1bd1acfc3c2e7be8563c9931ea426",
+   "replacement": [
+    "docs/packet_cemetery_headstone_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_challenge_critique_v2_0_0_contract.py",
+   "original_sha256": "c05dc7324d4df87f9ef194383c16aa546a581d11baeb988f7c75e60f09d066a4",
+   "replacement": [
+    "docs/packet_challenge_critique_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_ai_llm_observer_packet_contract.py",
+   "original_sha256": "819b251ec0dbdb9e75d0dadffe530838588ed494b0c7f11bca84b5bc5a3f56b0",
+   "replacement": [
+    "docs/packet_gov_ai_llm_observer_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_api_packet_contract.py",
+   "original_sha256": "9e9d758d5ff9ecd137bf9e990fec833baab4ba73dad6dbc91b2bbf1b05d2a5a3",
+   "replacement": [
+    "docs/packet_gov_api_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_authority_packet_contract.py",
+   "original_sha256": "722c18f5447c8fc96bebd1ab3ca950f48a4210a70f8d2b72ef0cbe557c53d617",
+   "replacement": [
+    "docs/packet_gov_authority_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_base_contract_version_policy_contract.py",
+   "original_sha256": "034ea154a5dabcbf55e29e1fb18052d4e8f3f1ab569ff1d30b2d8f831d80c0df",
+   "replacement": [
+    "docs/packet_gov_base_contract_version_policy.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_certifier_loop_packet_contract.py",
+   "original_sha256": "345e690d97ffbf82659ec739f555d3108b981d314ff805dace85057913d33ae6",
+   "replacement": [
+    "docs/packet_gov_certifier_loop_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_corrigibility_packet_contract.py",
+   "original_sha256": "c9eb5a71b2c27a8c720c96e1c7e801257ea2adc8204075f0e3ec67d688b51b71",
+   "replacement": [
+    "docs/packet_gov_corrigibility_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_dda_agent_workflow_packet_contract.py",
+   "original_sha256": "939fb5ec1b94f21d633a609c07b39540eb19462c00459618658aee1759674920",
+   "replacement": [
+    "docs/packet_gov_dda_agent_workflow_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_dual_home_truth_table_contract.py",
+   "original_sha256": "710fdfe6569cb977c0c79b501c53a54180cdf2241ca89f4efdac34881015dab6",
+   "replacement": [
+    "docs/packet_gov_dual_home_truth_table.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_engine_role_inventory_contract.py",
+   "original_sha256": "72dab0c103106caf2a3ba36131fc0e6872a8b7395fddf42cbe04ecbc152816eb",
+   "replacement": [
+    "docs/packet_gov_engine_role_inventory.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_finite_lambda_ledger_packet_contract.py",
+   "original_sha256": "3a2360e10e773fa5ca5ea900eb57dc472303985dcf00fd7245af2b0898b8250a",
+   "replacement": [
+    "docs/packet_gov_finite_lambda_ledger_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_gauge_packet_contract.py",
+   "original_sha256": "b8122f3768aafe02b236074ddf45398640abac91d145067112a5c84dcb41a7ce",
+   "replacement": [
+    "docs/packet_gov_gauge_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_governance_obstruction_packet_contract.py",
+   "original_sha256": "e021f040947229be713afadafb58ba5c839f8515168c11c43a8f3ab903036f24",
+   "replacement": [
+    "docs/packet_gov_governance_obstruction_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_kernel_authority_matrix_contract.py",
+   "original_sha256": "b6693f9e905971588deab6333d04e32e5d3ba65cf9f5caddc69b8127572e9eac",
+   "replacement": [
+    "docs/packet_gov_kernel_authority_matrix.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_observer_packet_contract.py",
+   "original_sha256": "27c4382890fae0f59d410b6a396d3c43697d30d057583d0a4301856dc83fec20",
+   "replacement": [
+    "docs/packet_gov_observer_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_obstruction_packet_standard_contract.py",
+   "original_sha256": "cf3bf09eaa01cb8bc6cc409bf95760d14647b5406f8f1dff54c2179447bcf354",
+   "replacement": [
+    "docs/packet_gov_obstruction_packet_standard.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_prompt_packets_packet_contract.py",
+   "original_sha256": "e8eb6173d2480c6ef812b43842453c0bbdf211f385b29b9c2baf510722a6ea5c",
+   "replacement": [
+    "docs/packet_gov_prompt_packets_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_proof_obstruction_packet_contract.py",
+   "original_sha256": "332a96833ed550f64e0eecacb2053cb89bd442c644428a236f790b069654f3d0",
+   "replacement": [
+    "docs/packet_gov_proof_obstruction_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_q_discrete_001_deterministic_carrier_audit_packet_contract.py",
+   "original_sha256": "4c167a6dce72639bbe995a808de8a03ce2a03a6d55ad414e6f95e752dd3b6dc8",
+   "replacement": [
+    "docs/packet_gov_q_discrete_001_deterministic_carrier_audit_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_q_lp_001_observer_norm_selector_packet_contract.py",
+   "original_sha256": "ddd0ecfa3a770960a520efe7d76f54c401417ddc4a83805feba1c85e369197a5",
+   "replacement": [
+    "docs/packet_gov_q_lp_001_observer_norm_selector_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_q_real_001_representation_transport_packet_contract.py",
+   "original_sha256": "537bead2ebe5af0b961791e838ebfa515090be9f5c19a75092e4d301632e6bb0",
+   "replacement": [
+    "docs/packet_gov_q_real_001_representation_transport_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_quantum_observer_packet_contract.py",
+   "original_sha256": "615abee8a5f15adfb5da4ef709da5711d97b4c759b8440357df4c541886cb3c8",
+   "replacement": [
+    "docs/packet_gov_quantum_observer_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_release_train_policy_contract.py",
+   "original_sha256": "0d30a9b691d7328bd1551b8b17561a2115ef46a44b3cf339101b8cc77df44c96",
+   "replacement": [
+    "docs/packet_gov_release_train_policy.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_residual_families_packet_contract.py",
+   "original_sha256": "62955e252a7ca45c45c35155c375aa414f5bf84500c0fa01b49713f8c687cf99",
+   "replacement": [
+    "docs/packet_gov_residual_families_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_rip_papers_packet_contract.py",
+   "original_sha256": "209e552cdbbd223944667e09bb82afeb065afb0581aef83157125653e89095ad",
+   "replacement": [
+    "docs/packet_gov_rip_papers_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_rust_obstruction_packet_contract.py",
+   "original_sha256": "707b6ca848454bbccc3a353cd385f5b58dfd8fcc05f1da6677655b5db57ce7ae",
+   "replacement": [
+    "docs/packet_gov_rust_obstruction_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_status_vocabulary_contract.py",
+   "original_sha256": "4f0840f19897a0eb303ab1ad15fb1355cb2b1a5acaf221b21cf2c0b194620c95",
+   "replacement": [
+    "docs/packet_gov_status_vocabulary.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_sweeper_packet_contract.py",
+   "original_sha256": "c06a2c838669a5f06c684dc1e88d56c92f88b5b9676e4b48227c3728316da11f",
+   "replacement": [
+    "docs/packet_gov_sweeper_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_gov_symbol_game_packet_contract.py",
+   "original_sha256": "80e3308ea82c798e10e7812222ab4cb2aa51f81e92af8ec50c9adb97f44282c7",
+   "replacement": [
+    "docs/packet_gov_symbol_game_packet.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_intelligence_event_v2_0_0_contract.py",
+   "original_sha256": "b011155820b9520dad3cbf694c52dcdf6471fe61524ab2a1ca59254c886ae5ab",
+   "replacement": [
+    "docs/packet_intelligence_event_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_providers_model_registry_v1_v1_0_0_contract.py",
+   "original_sha256": "1ea5aaac12586d18d0785a183a1c05c3756778f789e31ff9855aa04d0d15d462",
+   "replacement": [
+    "docs/packet_providers_model_registry_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_selection_proposal_v2_0_0_contract.py",
+   "original_sha256": "40380b4de5594afcd26779474235e456352d940fa4072dc0ab97dee224751736",
+   "replacement": [
+    "docs/packet_selection_proposal_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_swarm_run_receipt_v2_0_0_contract.py",
+   "original_sha256": "b29eb37c4dce096227f0b9862407deacb4d9c69314b91b278fd5fdd696357589",
+   "replacement": [
+    "docs/packet_swarm_run_receipt_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_arm_spec_v1_v1_0_0_contract.py",
+   "original_sha256": "d29f43e24a4bd42507e398e385a836fc4410478d573b7f538391666a3419ac7d",
+   "replacement": [
+    "docs/packet_symbol_game_arm_spec_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_budget_summary_v1_v1_0_0_contract.py",
+   "original_sha256": "f982076ef9bff2efe431346c2a638344dcf731186cfbb33a0bc2a0cd2296e937",
+   "replacement": [
+    "docs/packet_symbol_game_budget_summary_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_budget_v1_0_0_contract.py",
+   "original_sha256": "aa4ab7f60001f7039042f5a6b24224434c018bee4089072b9b3430e9e82df58e",
+   "replacement": [
+    "docs/packet_symbol_game_budget_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_candidate_artifact_v1_v1_0_0_contract.py",
+   "original_sha256": "66b7e477a5518c3b26be983ffc1b389fa3908b2f333052068cb74afb4ef8a9b7",
+   "replacement": [
+    "docs/packet_symbol_game_candidate_artifact_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_candidate_binding_v1_v1_0_0_contract.py",
+   "original_sha256": "4a2b5054361cb2da31f5b5666a84bc5823f0d16f2da9245da351f1a629c13fef",
+   "replacement": [
+    "docs/packet_symbol_game_candidate_binding_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_candidate_move_packet_v1_0_0_contract.py",
+   "original_sha256": "482aa1a22df5c4cc2032e5b472dec0a4379b982c78c2e79d2a803635adca13c6",
+   "replacement": [
+    "docs/packet_symbol_game_candidate_move_packet_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_candidate_proposal_v1_0_0_contract.py",
+   "original_sha256": "022194edd18e137d9fa0f2d9ae9c4060b36b4300b37ff3d09c39c24dcf55e4df",
+   "replacement": [
+    "docs/packet_symbol_game_candidate_proposal_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_candidate_relation_v1_v1_0_0_contract.py",
+   "original_sha256": "37d613914b414f0d52753398c56ea39268f4d0d9ddca09c8663654522eccabbf",
+   "replacement": [
+    "docs/packet_symbol_game_candidate_relation_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_carrier_input_v1_v1_0_0_contract.py",
+   "original_sha256": "bf1a1d72ec72ba54d2ab2fbab76443c4a80ea8cb638c9bf114874fe22e76ecf3",
+   "replacement": [
+    "docs/packet_symbol_game_carrier_input_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_carrier_manifest_summary_v1_v1_0_0_contract.py",
+   "original_sha256": "c85388852d979e49c09874afb8b1c134abb9e1e240838bbd0dc8387b12e529c5",
+   "replacement": [
+    "docs/packet_symbol_game_carrier_manifest_summary_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_coboundary_score_result_v1_0_0_contract.py",
+   "original_sha256": "78b3a470d042c9382b47476682fb8d1d0c09a0928c9744ea68b799826c910da7",
+   "replacement": [
+    "docs/packet_symbol_game_coboundary_score_result_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_coda_evaluate_receipt_v1_v1_0_0_contract.py",
+   "original_sha256": "efa541544d23e627773ec57125ae3c447ddedf4bba1d9f2730274f334ecda0df",
+   "replacement": [
+    "docs/packet_symbol_game_coda_evaluate_receipt_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_coda_evaluate_request_v1_v1_0_0_contract.py",
+   "original_sha256": "e48696d9894d0be546f86573d5d5d86bf8addfffec9f9bee8b47c1dde8e06559",
+   "replacement": [
+    "docs/packet_symbol_game_coda_evaluate_request_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_coda_verify_request_v1_v1_0_0_contract.py",
+   "original_sha256": "a6b119826e7517e2b2117baf041c8d872302db84f8cf2f8ea31604c3565a5233",
+   "replacement": [
+    "docs/packet_symbol_game_coda_verify_request_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_code_change_patch_artifact_v1_v1_0_0_contract.py",
+   "original_sha256": "e89391fbfd0f57aa700a917f23fefa870d47351bf41d529b88f096a6e61a9a2a",
+   "replacement": [
+    "docs/packet_symbol_game_code_change_patch_artifact_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_code_change_proposal_payload_v1_v1_0_0_contract.py",
+   "original_sha256": "1b5fe2ac331902c234e1a461ad763447f6dfa48bb5a01c007727cd0d35b7a9c0",
+   "replacement": [
+    "docs/packet_symbol_game_code_change_proposal_payload_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_code_change_run_root_v1_v1_0_0_contract.py",
+   "original_sha256": "0dab148d28359dfed02351ba155980157e1d0dfeaa5c71433034319dd4af5c79",
+   "replacement": [
+    "docs/packet_symbol_game_code_change_run_root_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_commitment_check_v1_v1_0_0_contract.py",
+   "original_sha256": "ea1024a71412ea5614dba1371e3f950b09e1a009805b1aeb1d3060f552b6921f",
+   "replacement": [
+    "docs/packet_symbol_game_commitment_check_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_critical_pair_v1_0_0_contract.py",
+   "original_sha256": "e17161ef18470de80b855dc8eab3b96ad65e961e3973d5370efaa5faa7fcf78e",
+   "replacement": [
+    "docs/packet_symbol_game_critical_pair_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_critical_peak_claim_v1_0_0_contract.py",
+   "original_sha256": "18ebc711c2321277de1c0d66338f529a4c0e755f0d5eb8f00df9538ce5281bfb",
+   "replacement": [
+    "docs/packet_symbol_game_critical_peak_claim_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_ddc_tape_state_wire_v1_0_0_contract.py",
+   "original_sha256": "2e624fc8c3bacf17b45957a32e919a28b47bd5a018ce8367795b792de1ed645b",
+   "replacement": [
+    "docs/packet_symbol_game_ddc_tape_state_wire_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_ddc_tape_step_wire_v1_0_0_contract.py",
+   "original_sha256": "c619de5fe6ff57f1b21bf2fa5857e06b1185346dc1e848c0a52613e1b5d494b1",
+   "replacement": [
+    "docs/packet_symbol_game_ddc_tape_step_wire_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_ddc_tape_witness_wire_v1_0_0_contract.py",
+   "original_sha256": "b9f2a5c0a5a6ff3f5744cd1488b9960298f2530244a675561f72eae85e2e2fb3",
+   "replacement": [
+    "docs/packet_symbol_game_ddc_tape_witness_wire_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_ddc_verify_tape_outcome_v1_v1_0_0_contract.py",
+   "original_sha256": "1f0a1a8529c5196b3e187a91e5d52b49c9f2b88c438fe79700336ce4bb4af81c",
+   "replacement": [
+    "docs/packet_symbol_game_ddc_verify_tape_outcome_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_demand_item_v1_v1_0_0_contract.py",
+   "original_sha256": "d34e49044b7976926a0136f15c11cbd01fd26a4bfd8b7c0f8683bdcad239f99e",
+   "replacement": [
+    "docs/packet_symbol_game_demand_item_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_disposition_v1_0_0_contract.py",
+   "original_sha256": "5da12ff3010304266809bfd875516a256e088c92e46bd171b1d628556c348d40",
+   "replacement": [
+    "docs/packet_symbol_game_disposition_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_elimination_receipt_v1_v1_0_0_contract.py",
+   "original_sha256": "a4d34b82e7f319a027cbe70e00399589c70751346855fd0774a861a2b5235a4a",
+   "replacement": [
+    "docs/packet_symbol_game_elimination_receipt_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_exact_rational_wire_v1_v1_0_0_contract.py",
+   "original_sha256": "11cffd2a1ddb2f73b26faf099efa501a876a5795edb82377d662fe00d6d1d946",
+   "replacement": [
+    "docs/packet_symbol_game_exact_rational_wire_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_exact_stage_summary_v1_v1_0_0_contract.py",
+   "original_sha256": "ee133ac7e7364814154e2670ad687bacbb9255ddd3ead49f57ae8050aca0c79e",
+   "replacement": [
+    "docs/packet_symbol_game_exact_stage_summary_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_exhaustion_basis_v1_0_0_contract.py",
+   "original_sha256": "a8413c11468de442fdafe3909a495005484e2eb5f5a315bd4b97fdfce5269db0",
+   "replacement": [
+    "docs/packet_symbol_game_exhaustion_basis_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_f2_error_v1_0_0_contract.py",
+   "original_sha256": "f18e59472421fb838d233082d62fbee3786c99478075131d074358bbb9815fda",
+   "replacement": [
+    "docs/packet_symbol_game_f2_error_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_finding_v1_0_0_contract.py",
+   "original_sha256": "d15b98611e500d8cf221258bc949064243d6371232a9468a5558bef61ee5c4f8",
+   "replacement": [
+    "docs/packet_symbol_game_finding_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_frontier_state_v1_0_0_contract.py",
+   "original_sha256": "00624638cbb86ac67f18c4de555a88699733dab27295a042123b1296e8d097c7",
+   "replacement": [
+    "docs/packet_symbol_game_frontier_state_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_functional_evaluate_request_v1_v1_0_0_contract.py",
+   "original_sha256": "6aecc76ec4e50d5dd58023986aa9563c9918c8133443e7bd4c2e97b942ecdaf4",
+   "replacement": [
+    "docs/packet_symbol_game_functional_evaluate_request_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_functional_receipt_v1_v1_0_0_contract.py",
+   "original_sha256": "e7b49e9b17a3b7d307767d35f5e4e42ebad8d3fa8ad8c2788c0a9f8b336f6e82",
+   "replacement": [
+    "docs/packet_symbol_game_functional_receipt_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_functional_verify_request_v1_v1_0_0_contract.py",
+   "original_sha256": "fb53edd8946fcdda57562d130243a79c590e66311b8ff2e93c2359f526619293",
+   "replacement": [
+    "docs/packet_symbol_game_functional_verify_request_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_gate_receipt_v1_v1_0_0_contract.py",
+   "original_sha256": "0999039f732ff7f2c25bc9ada64e3221a962e345a7c01b12e83509c0498713fe",
+   "replacement": [
+    "docs/packet_symbol_game_gate_receipt_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_gauge_board_v1_0_0_contract.py",
+   "original_sha256": "05b3167b63d1c8e032cd4e27a4f5113415f8d45c7a010c31a47ea743f7e93a0e",
+   "replacement": [
+    "docs/packet_symbol_game_gauge_board_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_gauge_verdict_v1_0_0_contract.py",
+   "original_sha256": "d50e35938bcba17f218f63294af529609690d3d20ded795e7b01e90c48416606",
+   "replacement": [
+    "docs/packet_symbol_game_gauge_verdict_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_admission_summary_v1_0_0_contract.py",
+   "original_sha256": "a30773c672eab1d02102cf0e5e0bffd66db42f3cdde83e743ce7aefd12f202d0",
+   "replacement": [
+    "docs/packet_symbol_game_host_admission_summary_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_budgets_v1_v1_0_0_contract.py",
+   "original_sha256": "a6e13c50ea67927cfe3e2897d708808bee818ed4f0d5c59dc24273fb2699fbb1",
+   "replacement": [
+    "docs/packet_symbol_game_host_budgets_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_carrier_declaration_v1_0_0_contract.py",
+   "original_sha256": "66a119dc55514e26be11e6072e660960e2d3802e9b4fc183cb9ab9769cd50cdb",
+   "replacement": [
+    "docs/packet_symbol_game_host_carrier_declaration_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_carrier_edge_wire_v1_0_0_contract.py",
+   "original_sha256": "6517d0acd3b053fe5690a4a0b88a0dd567e9377cffbcb7d58cca85d84d50f833",
+   "replacement": [
+    "docs/packet_symbol_game_host_carrier_edge_wire_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_cochain_window_wire_v1_0_0_contract.py",
+   "original_sha256": "dd1598a175de96ca921fd517ec0ec8ec0977d841c5b8a25ff925549e1696af54",
+   "replacement": [
+    "docs/packet_symbol_game_host_cochain_window_wire_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_ddc_verify_tape_v1_0_0_contract.py",
+   "original_sha256": "242cedf5cda67617ff3514ed62bbe22fcefa10e747ec7fcf752fa80f235eccd1",
+   "replacement": [
+    "docs/packet_symbol_game_host_ddc_verify_tape_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_description_v1_v1_0_0_contract.py",
+   "original_sha256": "a69b1b4b407a51ce0715d32209dfd018a3e7750237b1ede38408878d6179784f",
+   "replacement": [
+    "docs/packet_symbol_game_host_description_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_outcome_v1_v1_0_0_contract.py",
+   "original_sha256": "0f214180f9a9b7a680e718d4a4b075250f5577945fd69adf076d6b4d39094a10",
+   "replacement": [
+    "docs/packet_symbol_game_host_outcome_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_permutation_order_evidence_v1_0_0_contract.py",
+   "original_sha256": "1665f2d93deb63b3bf0f5d884dd25e602ad31239a6a4998c47355abb0a0156c9",
+   "replacement": [
+    "docs/packet_symbol_game_host_permutation_order_evidence_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_pinned_permutation_evaluation_v1_0_0_contract.py",
+   "original_sha256": "f66b7662bfd2783a008353381f3fee8a4af43041513d7ac3866d1507ee7c2608",
+   "replacement": [
+    "docs/packet_symbol_game_host_pinned_permutation_evaluation_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_pinned_permutation_order_observation_v1_0_0_contract.py",
+   "original_sha256": "89e55db243389ebe25d87bd20cbf99a337790f330f34b48a4855835a1f85c178",
+   "replacement": [
+    "docs/packet_symbol_game_host_pinned_permutation_order_observation_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_pinned_permutation_order_request_v1_0_0_contract.py",
+   "original_sha256": "2559699f590174d7aefe9bde86f43af14c4e1f94563e9f24c05587a8f364ab8c",
+   "replacement": [
+    "docs/packet_symbol_game_host_pinned_permutation_order_request_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_prime_admit_outcome_v1_v1_0_0_contract.py",
+   "original_sha256": "1b36e254f384fb7cc3bfe926338e5247364c8dfd8dcab61defd5660b178c5cd4",
+   "replacement": [
+    "docs/packet_symbol_game_host_prime_admit_outcome_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_prime_admit_v1_0_0_contract.py",
+   "original_sha256": "90a15aefc6c4500934c76010c2f12165177a7f84fa4329312db656e4873d7922",
+   "replacement": [
+    "docs/packet_symbol_game_host_prime_admit_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_prime_replay_decide_outcome_v1_v1_0_0_contract.py",
+   "original_sha256": "a9f6d2f761b910fcf0d4d651771af0114185180519777cc4188bbfbc24bae802",
+   "replacement": [
+    "docs/packet_symbol_game_host_prime_replay_decide_outcome_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_prime_replay_decide_v1_0_0_contract.py",
+   "original_sha256": "cb2c3ff2c781a894294a5f34f65f3a68ad9414225df9f7a26965bd06b5b664a4",
+   "replacement": [
+    "docs/packet_symbol_game_host_prime_replay_decide_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_refusal_summary_v1_0_0_contract.py",
+   "original_sha256": "67e0ba86f61c7930c77a955521c240514cad122715feb8b08039e28fdc5ee622",
+   "replacement": [
+    "docs/packet_symbol_game_host_refusal_summary_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_request_v1_v1_0_0_contract.py",
+   "original_sha256": "b2b25edc29f860d18119856c27c577b8a5c9b1e66e47c8a4f716fb7a3cb68f2c",
+   "replacement": [
+    "docs/packet_symbol_game_host_request_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_runtime_outcome_v1_0_0_contract.py",
+   "original_sha256": "7da0342075a2d018e64a11646c9414fe19412220acdadca51e37ce7e054d5934",
+   "replacement": [
+    "docs/packet_symbol_game_host_runtime_outcome_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_host_runtime_request_v1_0_0_contract.py",
+   "original_sha256": "64b1c8407314a0af88e427871d7096eb354d888bbcf4be149ccd389e56b57ac8",
+   "replacement": [
+    "docs/packet_symbol_game_host_runtime_request_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_judge_packet_v1_v1_0_0_contract.py",
+   "original_sha256": "2b0e835dcfcefb412927f1a5fb20af0b77b6faeab67e61bf0b8b3068b3383a97",
+   "replacement": [
+    "docs/packet_symbol_game_judge_packet_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_lggr_classify_receipt_v1_v1_0_0_contract.py",
+   "original_sha256": "6c396d6c04c45afc011e8ddbe1a8a61d7d08a03a80b0afcf9f8f1ac04287ee3f",
+   "replacement": [
+    "docs/packet_symbol_game_lggr_classify_receipt_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_lggr_classify_request_v1_v1_0_0_contract.py",
+   "original_sha256": "a6fb5b22b11663dc827ef42127c251170d3906e1c06b132b7d7de74a33133145",
+   "replacement": [
+    "docs/packet_symbol_game_lggr_classify_request_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_lggr_soundness_receipt_v1_v1_0_0_contract.py",
+   "original_sha256": "758af58d76b9da942f1b061bd83cf497efbf67fe7a1058b651a651dab0b358ab",
+   "replacement": [
+    "docs/packet_symbol_game_lggr_soundness_receipt_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_lggr_soundness_request_v1_v1_0_0_contract.py",
+   "original_sha256": "f688f1f4fa4ea2cbb2c6bb2f44f3e8d49b2b6bba57738747d9c9e2c1700261c5",
+   "replacement": [
+    "docs/packet_symbol_game_lggr_soundness_request_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_local_replay_status_v1_0_0_contract.py",
+   "original_sha256": "d03cf9d259d70937792e6066257aa0affc1af15701c7923c3b53ab6f5f819b04",
+   "replacement": [
+    "docs/packet_symbol_game_local_replay_status_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_move_kind_v1_0_0_contract.py",
+   "original_sha256": "dcab010145e022deb99394ae08bc75204a5a2185f93d2cb0c7bbe26f68834c9e",
+   "replacement": [
+    "docs/packet_symbol_game_move_kind_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_objective_typed_v1_v1_0_0_contract.py",
+   "original_sha256": "0f61d3a33914fe308af10e1fafab7dbd7a88cc4e2d50b36dd801eda6d4bf8261",
+   "replacement": [
+    "docs/packet_symbol_game_objective_typed_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_obligation_v1_0_0_contract.py",
+   "original_sha256": "109c12484953d45e0ee75936d573413fcb0f1a04817652d8684a6de7016695dd",
+   "replacement": [
+    "docs/packet_symbol_game_obligation_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_obstruction_hint_v1_v1_0_0_contract.py",
+   "original_sha256": "2727dbe18d3b5cee3a691cd86fe3e8ee406f05704b500d709ead11a98c4ea3d0",
+   "replacement": [
+    "docs/packet_symbol_game_obstruction_hint_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_oesos_summary_v1_v1_0_0_contract.py",
+   "original_sha256": "e4d811015f4ac490b7dbe43868410aefbceeaa4031f3856bbd517056225ca2b8",
+   "replacement": [
+    "docs/packet_symbol_game_oesos_summary_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_packet_envelope_wire_v2_v1_0_0_contract.py",
+   "original_sha256": "cfc14b4ccb6f7b7c404507d4b9c616564d12b4269b65672a1a5b8527c92c6a48",
+   "replacement": [
+    "docs/packet_symbol_game_packet_envelope_wire_v2_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_parse_result_v1_0_0_contract.py",
+   "original_sha256": "063f833925dde5d6e7703fe19b261989120a56cbe4873bde7b19dd07f19844b1",
+   "replacement": [
+    "docs/packet_symbol_game_parse_result_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_participant_packet_v1_v1_0_0_contract.py",
+   "original_sha256": "d13192feeea9aaa68b87de5c2438fe16f9c213bb7ae723547c2f1d9a18569285",
+   "replacement": [
+    "docs/packet_symbol_game_participant_packet_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_peak_evaluation_v1_0_0_contract.py",
+   "original_sha256": "bf6b3fedaaa6f4cd941aec154b8a914892563a515a7f9b2ea3f9d511cad05dc8",
+   "replacement": [
+    "docs/packet_symbol_game_peak_evaluation_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_peak_verdict_v1_0_0_contract.py",
+   "original_sha256": "b5f5f797eaa6bef994829c38325a3cd46147dab393cc5928e18f0217886ab86d",
+   "replacement": [
+    "docs/packet_symbol_game_peak_verdict_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_presentation_authority_v1_0_0_contract.py",
+   "original_sha256": "b4b7047999e83bcfbcf98155a2c3a7a3758301ce66fc976ff5741b03ab129ba5",
+   "replacement": [
+    "docs/packet_symbol_game_presentation_authority_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_presentation_v1_0_0_contract.py",
+   "original_sha256": "556f0890580ca78cf3bef617b47fea68aeddf88dd58c82e0e3d40ad8c7eb1517",
+   "replacement": [
+    "docs/packet_symbol_game_presentation_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_prime000_conformance_v1_v1_0_0_contract.py",
+   "original_sha256": "ab801d61c7ae48a2de2d80dd59909e5ef7b11f4fb982df52db67c6685e34a3a2",
+   "replacement": [
+    "docs/packet_symbol_game_prime000_conformance_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_prime000_summary_v1_v1_0_0_contract.py",
+   "original_sha256": "eb8f596a094a08c1b581b63b4d3405b5e5af49cdc0fe71520f3561caacf7a7bd",
+   "replacement": [
+    "docs/packet_symbol_game_prime000_summary_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_prime001_summary_v1_v1_0_0_contract.py",
+   "original_sha256": "b7f8113751d8a6ffa6c0722b1005c95995ce8d3f83e2582b496015e6a94195d4",
+   "replacement": [
+    "docs/packet_symbol_game_prime001_summary_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_prime002_profile_v1_v1_0_0_contract.py",
+   "original_sha256": "6f60cd015d19bb7a922f6343628044804a996f891f5afe5527f271aac96b472d",
+   "replacement": [
+    "docs/packet_symbol_game_prime002_profile_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_prime002_summary_v1_v1_0_0_contract.py",
+   "original_sha256": "3e813a32f3c7993821309d15a6d4d48719ea3bceb3bb44c8d6338fdce84ac701",
+   "replacement": [
+    "docs/packet_symbol_game_prime002_summary_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_prime_profiles_v1_v1_0_0_contract.py",
+   "original_sha256": "5fbb2bf191137d177eb7568f4722157057821a2997fbc2832a258065b36ca49a",
+   "replacement": [
+    "docs/packet_symbol_game_prime_profiles_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_prime_replay_step_wire_v1_0_0_contract.py",
+   "original_sha256": "2ef081c8888d42822104ced6268382c7c8ea42994f5a7f30ecaaad04ae23a6a6",
+   "replacement": [
+    "docs/packet_symbol_game_prime_replay_step_wire_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_prompt_artifact_v1_v1_0_0_contract.py",
+   "original_sha256": "1f878fd7bb570748c4f9409935a5022ba3c63784b32d36cc37775eade3f69e6d",
+   "replacement": [
+    "docs/packet_symbol_game_prompt_artifact_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_calculus_receipt_v1_0_0_contract.py",
+   "original_sha256": "38564dfc855e6288eddce61635c84ae89899f2d2e7738646ddd76e27cc1e6feb",
+   "replacement": [
+    "docs/packet_symbol_game_py_calculus_receipt_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_carrier_authority_v1_0_0_contract.py",
+   "original_sha256": "a5ec2d9256e32d923c0f243c961a1a20a97a8de65532ba38615be0e913fef80c",
+   "replacement": [
+    "docs/packet_symbol_game_py_carrier_authority_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_carrier_member_v1_0_0_contract.py",
+   "original_sha256": "1f8305750e26432600522d24c3ebc548c51b35718638c0bc2a9cd3ebe9cd6c13",
+   "replacement": [
+    "docs/packet_symbol_game_py_carrier_member_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_carrier_v1_0_0_contract.py",
+   "original_sha256": "70c97ca26fac7882044078e203030bb635537d6720c477172a1d407151893f8a",
+   "replacement": [
+    "docs/packet_symbol_game_py_carrier_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_claim_kind_v1_0_0_contract.py",
+   "original_sha256": "1815980b61fb90b6bdfb9f406d7a0ad403eedf999698be719686f2376f11d366",
+   "replacement": [
+    "docs/packet_symbol_game_py_claim_kind_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_constraint_mode_v1_0_0_contract.py",
+   "original_sha256": "6dc6745618ea76c89b57898026fa8f5973e07e71727234bfe03b138147777392",
+   "replacement": [
+    "docs/packet_symbol_game_py_constraint_mode_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_corpus_file_ref_v1_0_0_contract.py",
+   "original_sha256": "a5d36f1cd5e22fc2f44c8425708f3311df6a0186e5f8dddc6e3a963ec0a787cb",
+   "replacement": [
+    "docs/packet_symbol_game_py_corpus_file_ref_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_decider_context_v1_0_0_contract.py",
+   "original_sha256": "55ad01ceeea40a572e468bae1dc8ea165d25d8a42df3d7febe78512bed86b687",
+   "replacement": [
+    "docs/packet_symbol_game_py_decider_context_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_decoding_receipt_v1_0_0_contract.py",
+   "original_sha256": "e12701187fd4da23f3250200b8d1b65f860e3d93a7fa4adb7d731b16605de3e8",
+   "replacement": [
+    "docs/packet_symbol_game_py_decoding_receipt_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_derivation_v1_0_0_contract.py",
+   "original_sha256": "1de4a7b9b657e8be4ad0861b2d75428e9c47ad2957d2179180bfe4fdbdcaa74f",
+   "replacement": [
+    "docs/packet_symbol_game_py_derivation_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_evidence_ceiling_v1_0_0_contract.py",
+   "original_sha256": "e44cf1b376fba4245e53d7bfa929b8cba5dbb36985134d142af9094dbc3c57ac",
+   "replacement": [
+    "docs/packet_symbol_game_py_evidence_ceiling_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_finding_v1_0_0_contract.py",
+   "original_sha256": "7110f34e2c0aacfab62f3d6ce643b1c01e178305ab9c50b3546553cc8e2a7322",
+   "replacement": [
+    "docs/packet_symbol_game_py_finding_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_frozen_corpus_v1_0_0_contract.py",
+   "original_sha256": "46a7983d3ac1ec3728d225ff704edf47fdc405b5ebbf39d92116c9a18de5e769",
+   "replacement": [
+    "docs/packet_symbol_game_py_frozen_corpus_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_functional_receipt_v1_0_0_contract.py",
+   "original_sha256": "6cb729590f9f217788af4459f0447c7cbfa15fa0a68b9acfaa8dece4d5c84692",
+   "replacement": [
+    "docs/packet_symbol_game_py_functional_receipt_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_glyph_reply_verdict_v1_0_0_contract.py",
+   "original_sha256": "91eb71467a32b0fafde59ceddc3ccb817777bd022ee60c4f024911492fdf1578",
+   "replacement": [
+    "docs/packet_symbol_game_py_glyph_reply_verdict_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_pinned_presentation_v1_0_0_contract.py",
+   "original_sha256": "281a1dd0ae5165e5f55ba6337288a3e9afcf64f7dac6bffa17a2320c4c2cfbe8",
+   "replacement": [
+    "docs/packet_symbol_game_py_pinned_presentation_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_pinned_rule_v1_0_0_contract.py",
+   "original_sha256": "36fe729d86cebf2e397b934eb596d519b26e483471c90a4a49e0f7ad783bbdf5",
+   "replacement": [
+    "docs/packet_symbol_game_py_pinned_rule_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_presentation_pins_v1_0_0_contract.py",
+   "original_sha256": "234cd3d2debd4c2196c26e9f6dae474e0118475a6ffbb5255587595dbb42c286",
+   "replacement": [
+    "docs/packet_symbol_game_py_presentation_pins_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_receipt_row_v1_0_0_contract.py",
+   "original_sha256": "c4bc9da1c791beb6470ecb3bff6db4bb934a890ba4d8851ff99b16658f0ab910",
+   "replacement": [
+    "docs/packet_symbol_game_py_receipt_row_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_replay_trace_packet_v1_0_0_contract.py",
+   "original_sha256": "d3e0414bae45cf09d688a4e7cbf4eef860da3b0e6efd807e0c5b4687b89c2842",
+   "replacement": [
+    "docs/packet_symbol_game_py_replay_trace_packet_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_research_claim_v1_0_0_contract.py",
+   "original_sha256": "2675b10f9c6c46dcd11e232b6272a06657c0b16c7887641a95ba3e3aee505a77",
+   "replacement": [
+    "docs/packet_symbol_game_py_research_claim_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_research_mode_v1_0_0_contract.py",
+   "original_sha256": "f33f7b6c10f1b35c6663d0fe400cd69f9ab87f5038ae8c6c85cb68a6a33058b4",
+   "replacement": [
+    "docs/packet_symbol_game_py_research_mode_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_research_proposal_v1_0_0_contract.py",
+   "original_sha256": "4494de14be3254a93f60eb799a3a11f4065232c92eb34f217ec2a64fb069ac43",
+   "replacement": [
+    "docs/packet_symbol_game_py_research_proposal_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_research_seed_packet_v1_0_0_contract.py",
+   "original_sha256": "e10af1d869fa028ebb6e6058fa1b53d00fbaf898f61fccdc25244f8b168bb605",
+   "replacement": [
+    "docs/packet_symbol_game_py_research_seed_packet_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_research_step_packet_v1_0_0_contract.py",
+   "original_sha256": "3b856456c7054635f0438f6c68328f7fff388854b8baf85225bace6cdb56d83a",
+   "replacement": [
+    "docs/packet_symbol_game_py_research_step_packet_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_row_outcome_v1_0_0_contract.py",
+   "original_sha256": "6e6a4997ede1156cd5f9c095362052eb5b9f4e3514cce1467df8334750ac571e",
+   "replacement": [
+    "docs/packet_symbol_game_py_row_outcome_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_step_realization_v1_0_0_contract.py",
+   "original_sha256": "034b3d8a191cf294ce7312eed430b34e8c19136b0fc093d0a3c15301d6828533",
+   "replacement": [
+    "docs/packet_symbol_game_py_step_realization_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_symbol_game_research_packet_v1_0_0_contract.py",
+   "original_sha256": "5735eeda4621b26f19b1de81cb66a9797a395c8e9398fab7877b6be65e01b575",
+   "replacement": [
+    "docs/packet_symbol_game_py_symbol_game_research_packet_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_py_terminal_v1_0_0_contract.py",
+   "original_sha256": "8dfd4471a543aece448b893f54de0483342432359e15942429ec442ead4028ba",
+   "replacement": [
+    "docs/packet_symbol_game_py_terminal_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_reduction_path_v1_0_0_contract.py",
+   "original_sha256": "96b3a1306bde535c413b14e6d7c229bd5b032f89406fef28411f4ad0def657e3",
+   "replacement": [
+    "docs/packet_symbol_game_reduction_path_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_reduction_step_v1_0_0_contract.py",
+   "original_sha256": "38e9666c78fa814ac902055b9719899ae677c749a761daecf806c5ac0ef01a9f",
+   "replacement": [
+    "docs/packet_symbol_game_reduction_step_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_residual_drop_v1_v1_0_0_contract.py",
+   "original_sha256": "8641f4c7b1f1410b92c67f2a2446663fe96db396cb47c5da2e16d0e20afdd0ab",
+   "replacement": [
+    "docs/packet_symbol_game_residual_drop_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_residual_input_v1_v1_0_0_contract.py",
+   "original_sha256": "8155be4c1cd5853592358d94bd734d5926cc85e7c5f89bb90148fafbe68a8a5b",
+   "replacement": [
+    "docs/packet_symbol_game_residual_input_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_rule_v1_0_0_contract.py",
+   "original_sha256": "e79ba05a3161608be758c8fae84b7c6eac2a2f7b157389a6f22fc5a2bc3729e6",
+   "replacement": [
+    "docs/packet_symbol_game_rule_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_run_folder_v1_v1_0_0_contract.py",
+   "original_sha256": "9bcf973277a76633fb98432b3dab711d1258c7023f54434e41d149887bc3a804",
+   "replacement": [
+    "docs/packet_symbol_game_run_folder_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_simplicial_boundary_report_v1_0_0_contract.py",
+   "original_sha256": "4cbab62906671b6899b1d8b65173b3883216a5113802c30f729f2363a25e4725",
+   "replacement": [
+    "docs/packet_symbol_game_simplicial_boundary_report_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_simplicial_composition_record_v1_0_0_contract.py",
+   "original_sha256": "a654899a85c79550b5130bffd864f7778fdf0bc22381338ac7342a1a9418a64d",
+   "replacement": [
+    "docs/packet_symbol_game_simplicial_composition_record_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_skill_operand_v1_v1_0_0_contract.py",
+   "original_sha256": "6686df3fec69ca0f1d6e503c20bd77059959bc25381c50028f25996af50546fb",
+   "replacement": [
+    "docs/packet_symbol_game_skill_operand_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_source_artifact_v1_v1_0_0_contract.py",
+   "original_sha256": "753f5b64e40cbc36a02a7607523c22e158784d85563998aea9ad5c1ffd779d73",
+   "replacement": [
+    "docs/packet_symbol_game_source_artifact_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_source_binding_checks_v1_v1_0_0_contract.py",
+   "original_sha256": "a8948044f66140db4a339a049890990192ffa5e0a4631ef73a7d7dc85c92317d",
+   "replacement": [
+    "docs/packet_symbol_game_source_binding_checks_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_source_bindings_v1_v1_0_0_contract.py",
+   "original_sha256": "7b91013fbef348421e7322b94abc99a060e6b799c5a47f315ce8a469b8de685c",
+   "replacement": [
+    "docs/packet_symbol_game_source_bindings_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_source_intake_bundle_v1_v1_0_0_contract.py",
+   "original_sha256": "8e74e7ac53b36e5da186f48eb980680877bd3dd23ee1f188ca7836357788a592",
+   "replacement": [
+    "docs/packet_symbol_game_source_intake_bundle_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_source_intake_receipt_v1_v1_0_0_contract.py",
+   "original_sha256": "a5c3f67677553df65866af2d9fe2c38a79b7d3fce20e51e9fd7cfd57fb6b749c",
+   "replacement": [
+    "docs/packet_symbol_game_source_intake_receipt_v1_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_stop_reason_v1_0_0_contract.py",
+   "original_sha256": "fe15ce8efd504a10c835c8a472727ec583447a5706ce958fd72983c6c094ef7d",
+   "replacement": [
+    "docs/packet_symbol_game_stop_reason_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_symbol_game_terminal_proposal_v1_0_0_contract.py",
+   "original_sha256": "abb3de75bb8f12cfa13b696a331b15dfdfef78607b506b10f1019b046125bf82",
+   "replacement": [
+    "docs/packet_symbol_game_terminal_proposal_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_trace_record_v2_0_0_contract.py",
+   "original_sha256": "d72cdd2a79343314a959caaf7b5aac0b5b2fb20536339493787c23e544a55e53",
+   "replacement": [
+    "docs/packet_trace_record_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/packet_work_packet_v2_0_0_contract.py",
+   "original_sha256": "a1ba53bb6fd9e5bcbeb756d31cd4878ae837fd78743482f4320afded3424af8e",
+   "replacement": [
+    "docs/packet_work_packet_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/pcc_obstruction_contract.py",
+   "original_sha256": "5abbaceaa7139d903788e59cc06bb58952ba6e3383add87c59512c8655da99c6",
+   "replacement": [
+    "docs/pcc_obstruction.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "docs/products_packetization_v1_0_0_contract.py",
+   "original_sha256": "2f1a0d5dd4b5b822048cab49fade3af1cd9cd39b5b80b39f97d201981bd11c95",
+   "replacement": [
+    "docs/products_packetization_v1_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_dialogue_session_contract.py",
+   "original_sha256": "2bfd2c16465638e58df521238e4778d20fd540f55d8fcdc555f2384c71933a6e",
+   "replacement": [
+    "prompts/prompt_dialogue_session.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_dialogue_session_v2_0_0_contract.py",
+   "original_sha256": "2bfd2c16465638e58df521238e4778d20fd540f55d8fcdc555f2384c71933a6e",
+   "replacement": [
+    "prompts/prompt_dialogue_session_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_long_horizon_campaign_contract.py",
+   "original_sha256": "e49e8e70f16a0e386f95f9296f3ee2b13ec77da94ce9115a5c2632d3bff3239f",
+   "replacement": [
+    "prompts/prompt_long_horizon_campaign.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_message_contract.py",
+   "original_sha256": "939d9f93357756e34fc39fd2aa81a1090af6617605845ec71c52f78fdcdd05ef",
+   "replacement": [
+    "prompts/prompt_message.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_message_v2_0_0_contract.py",
+   "original_sha256": "939d9f93357756e34fc39fd2aa81a1090af6617605845ec71c52f78fdcdd05ef",
+   "replacement": [
+    "prompts/prompt_message_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_prime_000_prompt_contract.py",
+   "original_sha256": "0a3442eaec5dc430241c32341d7df16c04e0c7289b794473dfd28f24a7ce4282",
+   "replacement": [
+    "prompts/prompt_prime_000_prompt.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_prime_000_prompt_v2_0_0_contract.py",
+   "original_sha256": "0a3442eaec5dc430241c32341d7df16c04e0c7289b794473dfd28f24a7ce4282",
+   "replacement": [
+    "prompts/prompt_prime_000_prompt_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_prompt_artifact_contract.py",
+   "original_sha256": "8e11727a3d09d408f9551c3cc3bac00f8d4306a173b8aa3ca23dac0f0aa3022c",
+   "replacement": [
+    "prompts/prompt_prompt_artifact.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_prompt_artifact_v2_0_0_contract.py",
+   "original_sha256": "8e11727a3d09d408f9551c3cc3bac00f8d4306a173b8aa3ca23dac0f0aa3022c",
+   "replacement": [
+    "prompts/prompt_prompt_artifact_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_role_contract.py",
+   "original_sha256": "30ff354286868575e64b2143962890f54c50e8232b0af804e7280d26b6ed9595",
+   "replacement": [
+    "prompts/prompt_role.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  },
+  {
+   "original_path": "prompts/prompt_role_v2_0_0_contract.py",
+   "original_sha256": "30ff354286868575e64b2143962890f54c50e8232b0af804e7280d26b6ed9595",
+   "replacement": [
+    "prompts/prompt_role_v2_0_0.contract.yaml",
+    "code/frontend/contracts.py::ContractDescriptor"
+   ],
+   "migration_mechanism": "no conversion: the YAML already holds the data",
+   "preserved": "all data (parsed equality with RAW_CONTRACT_JSON); open field set",
+   "consumers": [],
+   "verification": "declarations, field list, data equality, model validation",
+   "deletion_status": "DELETED"
+  }
+ ]
+}
