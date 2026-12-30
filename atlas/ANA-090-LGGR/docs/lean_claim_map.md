@@ -1,12 +1,11 @@
 # LGGR I Lean claim map
 
-[LGGRI.lean](../lean4/LGGRI.lean) combines the quotient library, the finite
-models, the aggregate bounds and the numbered claims. Run
-`lean -DwarningAsError=true lean4/LGGRI.lean` from the paper directory
-with Lean 4.35.0. [The declaration audit](lean_axioms.txt) records the
-dependencies reported by `#print axioms` for each public declaration.
-The 292 public theorems use at most `propext`, `Classical.choice` and
-`Quot.sound`. The audit excludes private helpers.
+The [evaluated path kernels](../lean4/LGGR/EvaluatedPathKernels.lean),
+[contingency tables](../lean4/LGGR/Contingency.lean) and
+[numbered claims](../lean4/LGGR/NumberedClaims.lean) are available through
+`import LGGR.NumberedClaims`. See the [corpus guide](../lean4/README.md)
+for the current build and axiom audit. The [historical declaration audit](lean_axioms.txt)
+covers the original Volume I source.
 
 The kernels sum integer contributions with multiplicity. Counts become
 rates only with a positive denominator. Real exponential weights and
