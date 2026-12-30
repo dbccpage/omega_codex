@@ -54,6 +54,29 @@ def test_string_literal_markers_do_not_corrupt_comment_depth(tmp_path: Path) -> 
     assert findings[0].line_number == 4
 
 
+def test_raw_string_backslash_does_not_hide_later_sorry(tmp_path: Path) -> None:
+    """Lean 4.35.0 reports `sorry` on lines 2 and 4 of this file."""
+    src = (
+        'def s : String := r"\\"\n'
+        "theorem bad : False := sorry\n"
+        'def u : String := r#"a " /- b"#\n'
+        "theorem bad2 : False := sorry\n"
+    )
+    findings = _scan_text(tmp_path, "raw.lean", src)
+    assert [f.line_number for f in findings] == [2, 4]
+
+
+def test_raw_string_content_and_plain_identifiers_stay_clean(tmp_path: Path) -> None:
+    src = (
+        'def s : String := r"sorry"\n'
+        'def m : String := r#"sorry\n'
+        '  "sorry" still raw"#\n'
+        "def r (r : Nat) : Nat := r\n"
+        "theorem ok : True := trivial\n"
+    )
+    assert _scan_text(tmp_path, "raw_ok.lean", src) == []
+
+
 def test_line_comment_does_not_open_block_comment(tmp_path: Path) -> None:
     src = "-- /-\ntheorem bad : True := sorry\n"
     findings = _scan_text(tmp_path, "line_comment.lean", src)
