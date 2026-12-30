@@ -324,6 +324,13 @@ fn run_project(p: &ProjectInput) -> EngineResult<ProjectRun> {
 
 pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
     fs::create_dir_all(&cfg.out_dir).map_err(|e| io(&cfg.out_dir, e))?;
+    // A failed run must not leave an earlier dossier looking current.
+    for name in ["receipt.json", "audit.json", "audit.md"] {
+        let p = cfg.out_dir.join(name);
+        if p.exists() {
+            fs::remove_file(&p).map_err(|e| io(&p, e))?;
+        }
+    }
     let replay_dir = cfg.out_dir.join("replay");
     if replay_dir.exists() {
         fs::remove_dir_all(&replay_dir).map_err(|e| io(&replay_dir, e))?;
