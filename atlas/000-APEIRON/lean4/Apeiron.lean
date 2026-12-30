@@ -1,142 +1,124 @@
-/- Run with the repository's pinned Lean. Only the implicit Init import is used. -/
+/- Apeiron I. Core Lean only: the three imports below use `Init` and nothing else.
+   They are existing Aleph modules. Section `Agree` specializes them instead of
+   restating them; see the change log for the build commands. -/
+import Aleph.«1.1.0.0.204.BehavioralQuotient»
+import Aleph.ContextualCongruence
+import Aleph.Core.«1.6.DemandRelativeElimination»
+
 namespace Apeiron
 
-/-- The parties supply the replay and the report. X can be a history log. -/
-structure Terms (X A O : Type) where
-  step : X → A → X
-  read : X → O
+open WitnessedDifference.BehavioralQuotient
+  (run BehavioralEq greatest_invariant_relation behavioralSetoid BehavioralState
+    quotient_eq_iff_behavioral_eq behavioral_eq_observation behavioral_eq_action)
 
-namespace Terms
-variable {X A O R T : Type} (m : Terms X A O)
+/-! ## Agreement after every continuation
 
-def run (x : X) : List A → X
-  | [] => x
-  | a :: w => run (m.step x a) w
+The first draft defined its own `Terms.run`, `Terms.Same`, `Terms.coarsest`,
+`Terms.Row`, `Terms.view` and `Terms.act`. They duplicate Aleph's
+`BehavioralQuotient` (and `DRE.obsEq`, `Aleph.IR.equivD`), and are removed.
+What stays is what Aleph does not already state. -/
 
-def Same (x y : X) : Prop :=
-  ∀ w, m.read (m.run x w) = m.read (m.run y w)
+namespace Agree
+variable {X A O R T : Type} (act : A → X → X) (read : X → O)
 
-def Stable (E : X → X → Prop) : Prop :=
-  ∀ ⦃x y⦄, E x y → ∀ a, E (m.step x a) (m.step y a)
+/-- Aleph itself carries three copies of finite-word execution. They agree. -/
+theorem run_copies (w : List A) (x : X) :
+    run act w x = DRE.run act w x ∧ run act w x = Aleph.IR.evalWord act w x := by
+  induction w generalizing x with
+  | nil => exact ⟨rfl, rfl⟩
+  | cons a w ih => exact ih (act a x)
 
-def Exact (E : X → X → Prop) : Prop :=
-  (∀ ⦃x y⦄, E x y → m.read x = m.read y) ∧ m.Stable E
+/-- A demand with one reading. -/
+def single : Aleph.IR.Demand X := ⟨Unit, fun _ => O, fun _ => read⟩
 
-theorem exact_same : m.Exact m.Same :=
-  ⟨fun _ _ h => h [], fun _ _ h a w => h (a :: w)⟩
+/-- The three Aleph agreement relations coincide for one reading. -/
+theorem same_copies (x y : X) :
+    (BehavioralEq act read x y ↔ DRE.obsEq act read x y) ∧
+    (BehavioralEq act read x y ↔ Aleph.IR.equivD act (single read) x y) := by
+  refine ⟨⟨fun h w => ?_, fun h w => ?_⟩, ⟨fun h _ w => ?_, fun h w => ?_⟩⟩
+  · rw [← (run_copies act w x).1, ← (run_copies act w y).1]; exact h w
+  · rw [(run_copies act w x).1, (run_copies act w y).1]; exact h w
+  · rw [← (run_copies act w x).2, ← (run_copies act w y).2]; exact h w
+  · rw [(run_copies act w x).2, (run_copies act w y).2]; exact h () w
 
-/-- Any exact relation refines agreement after all continuations. -/
-theorem coarsest {E : X → X → Prop} (h : m.Exact E) {x y} (e : E x y) :
-    m.Same x y := by
-  intro w
-  induction w generalizing x y with
-  | nil => exact h.1 e
-  | cons a w ih => exact ih (h.2 e a)
-
-def rel : Setoid X where
-  r := m.Same
-  iseqv := ⟨fun _ _ => rfl, fun h w => (h w).symm,
-    fun h k w => (h w).trans (k w)⟩
-
-abbrev Row := Quotient m.rel
-
-def row (x : X) : m.Row := Quotient.mk m.rel x
-
-theorem row_eq {x y} : m.row x = m.row y ↔ m.Same x y :=
-  ⟨fun h => Quotient.exact h, fun h => Quotient.sound (s := m.rel) h⟩
-
-/-- A proposed readout (or a proposed successor row) descends exactly on these terms. -/
-theorem descends (f : X → T) :
-    (∃ g : m.Row → T, ∀ x, g (m.row x) = f x) ↔
-    ∀ ⦃x y⦄, m.Same x y → f x = f y := by
-  constructor
-  · rintro ⟨g, hg⟩ x y h
-    exact (hg x).symm.trans ((congrArg g (m.row_eq.mpr h)).trans (hg y))
-  · intro h
-    exact ⟨Quotient.lift f (fun _ _ e => h e), fun _ => rfl⟩
-
-def view : m.Row → O :=
-  Quotient.lift m.read (fun _ _ h => m.exact_same.1 h)
-
-def act (a : A) : m.Row → m.Row :=
-  Quotient.lift (fun x => m.row (m.step x a))
-    (fun _ _ h => m.row_eq.mpr (m.exact_same.2 h a))
-
-theorem replay (x : X) (a : A) :
-    m.view (m.row x) = m.read x ∧ m.act a (m.row x) = m.row (m.step x a) :=
-  ⟨rfl, rfl⟩
-
+/-- The kernel of a proposed record. It need not be stable under `act`. -/
 def kernel (record : X → R) : Setoid X where
   r x y := record x = record y
   iseqv := ⟨fun _ => rfl, Eq.symm, Eq.trans⟩
 
-/-- Forgetting an existing record is safe for prediction iff no future is lost.
-    Updating that record in place would additionally require stability of its kernel. -/
+/-- Forgetting down to a record is safe for prediction iff its kernel lies
+    inside agreement. Unlike `comparisonMap`, no stability is assumed: the
+    record need not be updatable in place. -/
 theorem factors (record : X → R) :
-    (∃ g : Quotient (kernel record) → m.Row,
-      ∀ x, g (Quotient.mk _ x) = m.row x) ↔
-    ∀ ⦃x y⦄, record x = record y → m.Same x y := by
+    (∃ g : Quotient (kernel record) → BehavioralState act read,
+      ∀ x, g (Quotient.mk _ x) = Quotient.mk (behavioralSetoid act read) x) ↔
+    ∀ ⦃x y⦄, record x = record y → BehavioralEq act read x y := by
   constructor
   · rintro ⟨g, hg⟩ x y h
-    apply m.row_eq.mp
-    exact (hg x).symm.trans ((congrArg g (Quotient.sound h)).trans (hg y))
+    apply (quotient_eq_iff_behavioral_eq act read x y).mp
+    exact (hg x).symm.trans ((congrArg g (Quotient.sound (s := kernel record) h)).trans (hg y))
   · intro h
-    exact ⟨Quotient.lift m.row (fun _ _ e => m.row_eq.mpr (h e)), fun _ => rfl⟩
+    exact ⟨Quotient.lift (Quotient.mk _) (fun _ _ e => Quotient.sound (h e)), fun _ => rfl⟩
 
-/-- Add one operation and one readout. Unit or the identity gives a single change. -/
-def extend (b : X → X) (t : X → T) : Terms X (Option A) (O × T) where
-  step x a := match a with
-    | none => b x
-    | some i => m.step x i
-  read x := (m.read x, t x)
+/-- One added operation `b` and one added reading `t`. -/
+def extAct (b : X → X) : Option A → X → X
+  | none => b
+  | some a => act a
+
+def extRead (t : X → T) (x : X) : O × T := (read x, t x)
 
 variable (b : X → X) (t : X → T)
 
-theorem refines {x y} (h : (m.extend b t).Same x y) : m.Same x y := by
-  apply m.coarsest (E := (m.extend b t).Same) _ h
-  exact ⟨fun _ _ e => congrArg Prod.fst ((m.extend b t).exact_same.1 e),
-    fun _ _ e a => (m.extend b t).exact_same.2 e (some a)⟩
+theorem refines {x y : X} (h : BehavioralEq (extAct act b) (extRead read t) x y) :
+    BehavioralEq act read x y :=
+  greatest_invariant_relation act read (BehavioralEq (extAct act b) (extRead read t))
+    (fun _ _ e => congrArg Prod.fst (behavioral_eq_observation e))
+    (fun a _ _ e => behavioral_eq_action e (some a)) x y h
 
-/-- Two local tests on the old rows decide preservation for arbitrary mixed words. -/
+/-- Revision. `Aleph.IR.equivD_union` covers the added reading; the added
+    operation is the extra content. Two local tests decide all mixed words. -/
 theorem revision :
-    (∀ x y, (m.extend b t).Same x y ↔ m.Same x y) ↔
-    (∀ ⦃x y⦄, m.Same x y → t x = t y) ∧
-    (∀ ⦃x y⦄, m.Same x y → m.Same (b x) (b y)) := by
+    (∀ x y, BehavioralEq (extAct act b) (extRead read t) x y ↔ BehavioralEq act read x y) ↔
+    (∀ ⦃x y⦄, BehavioralEq act read x y → t x = t y) ∧
+    (∀ ⦃x y⦄, BehavioralEq act read x y → BehavioralEq act read (b x) (b y)) := by
   constructor
   · intro h
-    have k := (m.extend b t).exact_same
-    exact ⟨fun x y e => congrArg Prod.snd (k.1 ((h x y).mpr e)),
-      fun x y e => m.refines b t (k.2 ((h x y).mpr e) none)⟩
+    exact ⟨fun x y e => congrArg Prod.snd (behavioral_eq_observation ((h x y).mpr e)),
+      fun x y e => refines act read b t (behavioral_eq_action ((h x y).mpr e) none)⟩
   · rintro ⟨ht, hb⟩ x y
-    refine ⟨m.refines b t, fun e => (m.extend b t).coarsest (E := m.Same) ?_ e⟩
-    refine ⟨fun _ _ h => Prod.ext (m.exact_same.1 h) (ht h), ?_⟩
-    intro u v h a
-    cases a with
-    | none => exact hb h
-    | some i => exact m.exact_same.2 h i
+    refine ⟨refines act read b t,
+      fun e => greatest_invariant_relation _ _ (BehavioralEq act read) ?_ ?_ x y e⟩
+    · intro u v h
+      exact Prod.ext (behavioral_eq_observation (action := act) h) (ht h)
+    · intro c u v h
+      cases c with
+      | none => exact hb h
+      | some i => exact behavioral_eq_action h i
 
-/- The letters are shared experimental instructions. Each side may implement
-    a letter by a different native word, on a different raw carrier. -/
-variable {Y : Type} (n : Terms Y A O)
+/-! ### Two carriers -/
 
+variable {Y : Type} (act' : A → Y → Y) (read' : Y → O)
+
+/-- Shared instructions, each implemented on its own carrier. -/
 def Match (x : X) (y : Y) : Prop :=
-  ∀ w, m.read (m.run x w) = n.read (n.run y w)
+  ∀ w, read (run act w x) = read' (run act' w y)
 
-/-- A proposed pair of new readings and actions preserves *every old match*
-    exactly when both agree locally. The quantifier includes hidden variants. -/
+/-- Preservation of every old match is decided by two cross-carrier tests. -/
 theorem bilingual (c : Y → Y) (u : Y → T) :
-    (∀ x y, m.Match n x y → (m.extend b t).Match (n.extend c u) x y) ↔
-    (∀ ⦃x y⦄, m.Match n x y → t x = u y) ∧
-    (∀ ⦃x y⦄, m.Match n x y → m.Match n (b x) (c y)) := by
+    (∀ x y, Match act read act' read' x y →
+      Match (extAct act b) (extRead read t) (extAct act' c) (extRead read' u) x y) ↔
+    (∀ ⦃x y⦄, Match act read act' read' x y → t x = u y) ∧
+    (∀ ⦃x y⦄, Match act read act' read' x y → Match act read act' read' (b x) (c y)) := by
   constructor
   · intro h
     refine ⟨fun x y e => congrArg Prod.snd (h x y e []), ?_⟩
     intro x y e w
-    have old : ∀ z v, (m.extend b t).Match (n.extend c u) z v → m.Match n z v := by
+    have old : ∀ z v, Match (extAct act b) (extRead read t) (extAct act' c) (extRead read' u) z v →
+        Match act read act' read' z v := by
       intro z v k l
       induction l generalizing z v with
       | nil => exact congrArg Prod.fst (k [])
-      | cons a l ih => exact ih (m.step z a) (n.step v a) (fun s => k (some a :: s))
+      | cons a l ih => exact ih (act a z) (act' a v) (fun s => k (some a :: s))
     exact old (b x) (c y) (fun s => h x y e (none :: s)) w
   · rintro ⟨ht, hb⟩ x y e w
     induction w generalizing x y with
@@ -144,49 +126,57 @@ theorem bilingual (c : Y → Y) (u : Y → T) :
     | cons a w ih =>
       cases a with
       | none => exact ih _ _ (hb e)
-      | some i => exact ih (m.step x i) (n.step y i) (fun s => e (i :: s))
+      | some i => exact ih (act i x) (act' i y) (fun s => e (i :: s))
 
-end Terms
+/-- The review's finding, made exact: with no old match, `bilingual` certifies
+    any proposal whatever. A use of it must exhibit a matched pair. -/
+theorem bilingual_vacuous (none_match : ∀ x y, ¬ Match act read act' read' x y)
+    (c : Y → Y) (u : Y → T) :
+    (∀ x y, Match act read act' read' x y →
+      Match (extAct act b) (extRead read t) (extAct act' c) (extRead read' u) x y) ∧
+    (∀ ⦃x y⦄, Match act read act' read' x y → t x = u y) ∧
+    (∀ ⦃x y⦄, Match act read act' read' x y → Match act read act' read' (b x) (c y)) :=
+  ⟨fun x y e => (none_match x y e).elim, fun x y e => (none_match x y e).elim,
+    fun x y e => (none_match x y e).elim⟩
+
+end Agree
 
 namespace Words
 variable {A O : Type} (f : List A → O)
 
-def logTerms : Terms (List A) A O where
-  step h a := h ++ [a]
-  read := f
+/-- Histories as positions; an instruction appends itself. -/
+def append (a : A) (h : List A) : List A := h ++ [a]
 
-theorem append_run (h w : List A) :
-    (logTerms f).run h w = h ++ w := by
+theorem append_run (h w : List A) : run append w h = h ++ w := by
   induction w generalizing h with
   | nil => exact (List.append_nil h).symm
   | cons a w ih =>
-    change (logTerms f).run (h ++ [a]) w = _
+    change run append w (h ++ [a]) = _
     rw [ih, List.append_assoc]
     rfl
 
-/-- When can histories themselves be multiplied as rows? -/
+/-- Standard: rows multiply iff agreement is a two-sided congruence. -/
 theorem product_iff :
-    (∃ mul : (logTerms f).Row → (logTerms f).Row → (logTerms f).Row,
-      ∀ h k, mul ((logTerms f).row h) ((logTerms f).row k) =
-        (logTerms f).row (h ++ k)) ↔
-    ∀ p x y, (logTerms f).Same x y → (logTerms f).Same (p ++ x) (p ++ y) := by
-  let m := logTerms f
+    (∃ mul : BehavioralState append f → BehavioralState append f → BehavioralState append f,
+      ∀ h k, mul (Quotient.mk _ h) (Quotient.mk _ k) = Quotient.mk (behavioralSetoid append f) (h ++ k)) ↔
+    ∀ p x y, BehavioralEq append f x y → BehavioralEq append f (p ++ x) (p ++ y) := by
+  have eqv := fun x y => quotient_eq_iff_behavioral_eq (append (A := A)) f x y
   constructor
   · rintro ⟨mul, hm⟩ p x y h
-    apply m.row_eq.mp
-    rw [← hm, ← hm, m.row_eq.mpr h]
+    apply (eqv _ _).mp
+    rw [← hm, ← hm, (eqv x y).mpr h]
   · intro left
-    have right (x y : List A) (h : m.Same x y) (p : List A) :
-        m.Same (x ++ p) (y ++ p) := by
+    have right (x y : List A) (h : BehavioralEq append f x y) (p : List A) :
+        BehavioralEq append f (x ++ p) (y ++ p) := by
       intro w
       have e := h (p ++ w)
-      unfold m at *
       rw [append_run, append_run, List.append_assoc, List.append_assoc]
       rw [append_run, append_run] at e
       exact e
-    refine ⟨Quotient.lift₂ (fun x y => m.row (x ++ y)) ?_, fun _ _ => rfl⟩
+    refine ⟨Quotient.lift₂ (fun x y => Quotient.mk (behavioralSetoid append f) (x ++ y)) ?_,
+      fun _ _ => rfl⟩
     intro x y x' y' ex ey
-    apply m.row_eq.mpr
+    apply (eqv _ _).mpr
     intro w
     exact (right x x' ex y w).trans (left x' y y' ey w)
 
@@ -373,30 +363,76 @@ theorem no_shorter :
     lamp (orbit q 1) ≠ pulse 1 ∧ lamp (orbit (p ∘ p) 1) ≠ pulse 1 ∧
     lamp (orbit (q ∘ q) 1) ≠ pulse 1 := by decide
 
+
+/-! ### Fixtures for the hypotheses -/
+
+/-- `bilingual` is not vacuous on the worked example: both translations match
+    the left device at reset for every number of uses. -/
+theorem reset_match :
+    Agree.Match (fun (_ : Unit) => tick) lamp (fun _ => qp) lamp flash flash ∧
+    Agree.Match (fun (_ : Unit) => tick) lamp (fun _ => pq) lamp flash flash := by
+  have hqp : ∀ (w : List Unit) x, run (fun _ => qp) w x = run (fun _ => tick) w x := by
+    intro w
+    induction w with
+    | nil => intro _; rfl
+    | cons _ w ih => intro x; exact (congrArg _ (alignment x).2.1).trans (ih _)
+  have hpq : ∀ (w : List Unit) x, run (fun _ => pq) w (q x) = q (run (fun _ => tick) w x) := by
+    intro w
+    induction w with
+    | nil => intro _; rfl
+    | cons _ w ih => intro x; exact (congrArg (run _ w) (alignment x).1).trans (ih _)
+  refine ⟨fun w => by rw [hqp], fun w => ?_⟩
+  have e := hpq w flash
+  change run (fun _ => pq) w flash = _ at e
+  rw [e, (alignment _).2.2]
+
+def isLate : Phase → Bool
+  | late => true
+  | _ => false
+
+/-- Two learners on one device: the first may press `q` and read the lamp,
+    the second has no instruction and reads `isLate`. Neither one's
+    distinctions contain the other's. -/
+theorem learners_incomparable :
+    BehavioralEq (fun (_ : Unit) => q) lamp early late ∧
+    ¬ BehavioralEq (fun (_ : Unit) => q) lamp flash early ∧
+    BehavioralEq (fun (e : Empty) => e.elim) isLate flash early ∧
+    ¬ BehavioralEq (fun (e : Empty) => e.elim) isLate early late := by
+  refine ⟨?_, fun h => Bool.noConfusion (h []), ?_, fun h => Bool.noConfusion (h [])⟩
+  · apply greatest_invariant_relation _ lamp
+      (fun x y => (x = early ∨ x = late) ∧ (y = early ∨ y = late))
+    · rintro x y ⟨hx | hx, hy | hy⟩ <;> subst hx <;> subst hy <;> rfl
+    · rintro _ x y ⟨hx | hx, hy | hy⟩ <;> subst hx <;> subst hy <;> decide
+    · exact ⟨Or.inl rfl, Or.inr rfl⟩
+  · intro w
+    cases w with
+    | nil => rfl
+    | cons e _ => exact e.elim
+
 end Pulse
 end Apeiron
-#print axioms Apeiron.Terms.exact_same
-#print axioms Apeiron.Terms.coarsest
-#print axioms Apeiron.Terms.row_eq
-#print axioms Apeiron.Terms.descends
-#print axioms Apeiron.Terms.replay
-#print axioms Apeiron.Terms.factors
-#print axioms Apeiron.Terms.refines
-#print axioms Apeiron.Terms.revision
-#print axioms Apeiron.Terms.bilingual
+#print axioms Apeiron.Agree.run_copies
+#print axioms Apeiron.Agree.same_copies
+#print axioms Apeiron.Agree.factors
+#print axioms Apeiron.Agree.refines
+#print axioms Apeiron.Agree.revision
+#print axioms Apeiron.Agree.bilingual
+#print axioms Apeiron.Agree.bilingual_vacuous
 #print axioms Apeiron.Words.append_run
 #print axioms Apeiron.Words.product_iff
 #print axioms Apeiron.Pulse.three
 #print axioms Apeiron.Pulse.forced
 #print axioms Apeiron.Pulse.attained
 #print axioms Apeiron.Pulse.finite_ambiguity
+#print axioms Apeiron.Pulse.Tracks.shift
+#print axioms Apeiron.Pulse.first_failure
+#print axioms Apeiron.Pulse.pulse_law
+#print axioms Apeiron.Pulse.dissent
+#print axioms Apeiron.Pulse.freeze
+#print axioms Apeiron.Pulse.five
 #print axioms Apeiron.Pulse.alignment
 #print axioms Apeiron.Pulse.translations
 #print axioms Apeiron.Pulse.separator
 #print axioms Apeiron.Pulse.no_shorter
-#print axioms Apeiron.Pulse.Tracks.shift
-#print axioms Apeiron.Pulse.first_failure
-#print axioms Apeiron.Pulse.five
-#print axioms Apeiron.Pulse.pulse_law
-#print axioms Apeiron.Pulse.dissent
-#print axioms Apeiron.Pulse.freeze
+#print axioms Apeiron.Pulse.reset_match
+#print axioms Apeiron.Pulse.learners_incomparable
