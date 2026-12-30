@@ -201,7 +201,7 @@ def replay_theorem_3_three_patch(R: float) -> Tuple[bool, float, Dict[str, float
 def replay_theorem_4_no_recovery_modulus(f: Callable[[float], float]) -> Tuple[bool, float, float]:
     """Theorem 4 (No Recovery Modulus Replay): For any candidate recovery function f, I(s) > f(max_alpha J^alpha(s)).
 
-    The exact unbounded mathematical witness is defined over Fractions in code/lgr_replay.py (defeat_recovery).
+    The exact unbounded mathematical witness is defined over Fractions in code/python/lgr_replay.py (defeat_recovery).
     This floating-point demonstration uses a proportional margin 2 * max(1.0, f(0)) to ensure strict inequality
     within the representable floating-point range. If f(0) is non-finite or overflows float representation,
     an OverflowError is raised directing the caller to the exact Fraction replay.
@@ -215,7 +215,7 @@ def replay_theorem_4_no_recovery_modulus(f: Callable[[float], float]) -> Tuple[b
     if not np.isfinite(target_I) or target_I <= f_zero:
         raise OverflowError(
             f"Candidate recovery bound f(0)={f_zero} exceeds floating-point range for proportional margin. "
-            "Refer to the exact Fraction replay in code/lgr_replay.py (defeat_recovery)."
+            "Refer to the exact Fraction replay in code/python/lgr_replay.py (defeat_recovery)."
         )
 
     tp = ThreePatchSystem()

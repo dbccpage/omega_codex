@@ -38,7 +38,7 @@ and `Classical.choice`.
 | [VI](../paper.md#volume-vi) | [GramProbes](LGGR/GramProbes.lean), [MathlibBridge](LGGR/MathlibBridge.lean) | Gram kernels, exact centered differences for a quadratic, and sign-cube orthogonality | Exact rational queries at nonzero step size recover the Gram response. The bridge identifies the rational operator with Mathlib matrix multiplication by the transpose and proves their kernels agree. |
 | [VII](../paper.md#volume-vii) | [FiberBounds](LGGR/FiberBounds.lean) | Chebyshev radius on an integer interval, cycle dual certificates, and retractions | Total decoding uses a fallback for unrealized reports. The arithmetic checks about contextual fraction use supplied values. |
 | [VIII](../paper.md#volume-viii) | [Streaming](LGGR/Streaming.lean) | Telescoping, hereditary witnesses under list inclusion, and graph cochains | Collision and prefix witnesses persist under the stated extensions. Endpoint bounds and prefix bounds pose different queries. Repair reflection requires the commuting backward map and left inverse stated in Lean. |
-| [IX](../paper.md#volume-ix) | [ChordSquare](LGGR/ChordSquare.lean), [CheckChordSquare](CheckChordSquare.lean) | Cycle parities over two elements, constrained Hamming weight and finite decision trees | Separate face repairs can fail globally. A successful two-flip repair can pass through a broken face. Two completions can share the minimum cost while their edit sets are disjoint. In the three-instrument model, any cheapest read attains the worst-case cost when both completions can be repaired and successful edits are disjoint. |
+| [IX](../paper.md#volume-ix) | [ChordSquare](LGGR/ChordSquare.lean), [CheckChordSquare](LGGR/CheckChordSquare.lean) | Cycle parities over two elements, constrained Hamming weight and finite decision trees | Separate face repairs can fail globally. A successful two-flip repair can pass through a broken face. Two completions can share the minimum cost while their edit sets are disjoint. In the three-instrument model, any cheapest read attains the worst-case cost when both completions can be repaired and successful edits are disjoint. |
 
 [Report](LGGR/Report.lean) owns the signed Boolean defect, report collisions,
 and the common repair pullback. [ResidualQuotient](LGGR/ResidualQuotient.lean)
@@ -59,10 +59,10 @@ answers on every label and mask:
 
 ```sh
 mkdir -p .lake
-rustc --edition=2021 -D warnings ../code/chord_square_census.rs -o .lake/chord-square
+rustc --edition=2021 -D warnings ../code/rust/chord_square_census.rs -o .lake/chord-square
 .lake/chord-square
 .lake/chord-square --rows > .lake/chord-square.rust.rows
-lake env lean --run CheckChordSquare.lean > .lake/chord-square.lean.rows
+lake env lean --run LGGR/CheckChordSquare.lean > .lake/chord-square.lean.rows
 diff -u .lake/chord-square.lean.rows .lake/chord-square.rust.rows
 ```
 

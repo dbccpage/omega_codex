@@ -6,6 +6,10 @@ description = "Exact rational and integer derivation kernels for the LGGR claim 
 license = "Apache-2.0"
 publish = false
 
+# Own workspace: the flat crate one level up cannot be loaded as a workspace root.
+[workspace]
+exclude = ["evaluation"]
+
 [lib]
 name = "lggr_derivations"
 path = "lib.rs"
@@ -39,52 +43,52 @@ path = "bin/volume_i_audit.rs"
 
 [[test]]
 name = "archive_review"
-path = "../tests/lggr/archive_review.rs"
+path = "../tests/archive_review.rs"
 
 [[test]]
 name = "boundary"
-path = "../tests/lggr/boundary.rs"
+path = "../tests/boundary.rs"
 
 [[test]]
 name = "dag"
-path = "../tests/lggr/dag.rs"
+path = "../tests/dag.rs"
 
 [[test]]
 name = "derivations"
-path = "../tests/lggr/derivations.rs"
+path = "../tests/derivations.rs"
 
 [[test]]
 name = "evidence_relocation"
-path = "../tests/lggr/evidence_relocation.rs"
+path = "../tests/evidence_relocation.rs"
 
 [[test]]
 name = "examples"
-path = "../tests/lggr/examples.rs"
+path = "../tests/examples.rs"
 
 [[test]]
 name = "finite_cases"
-path = "../tests/lggr/finite_cases.rs"
+path = "../tests/finite_cases.rs"
 
 [[test]]
 name = "python_retirement"
-path = "../tests/lggr/python_retirement.rs"
+path = "../tests/python_retirement.rs"
 
 [[test]]
 name = "retained_boundaries"
-path = "../tests/lggr/retained_boundaries.rs"
+path = "../tests/retained_boundaries.rs"
 
 [[test]]
 name = "rounding_witness"
-path = "../tests/lggr/rounding_witness.rs"
+path = "../tests/rounding_witness.rs"
 
 [[test]]
 name = "stopped_tree"
-path = "../tests/lggr/stopped_tree.rs"
+path = "../tests/stopped_tree.rs"
 
 [[test]]
 name = "volume_i_review"
-path = "../tests/lggr/volume_i_review.rs"
+path = "../tests/volume_i_review.rs"
 
 [[test]]
 name = "volume_i"
-path = "../tests/lggr/volume_i.rs"
+path = "../tests/volume_i.rs"

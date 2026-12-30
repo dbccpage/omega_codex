@@ -14,7 +14,7 @@ import epk_gtla_overlay_core as core
 import pytest
 import verify_deposit
 
-PAPER_ROOT = Path(__file__).resolve().parents[2]
+PAPER_ROOT = Path(__file__).resolve().parents[3]
 
 
 def _sha256(path: Path) -> str:

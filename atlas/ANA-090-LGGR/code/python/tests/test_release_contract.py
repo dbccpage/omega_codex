@@ -10,7 +10,7 @@ import pytest
 import verify_deposit
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 BUILD_SCRIPT = ROOT / "scripts" / "build_paper_artifacts.py"
 
 

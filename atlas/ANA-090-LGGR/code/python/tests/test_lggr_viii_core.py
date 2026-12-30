@@ -18,7 +18,7 @@ import sys
 import unittest
 
 CODE_DIR = pathlib.Path(__file__).resolve().parents[1]
-PKG_DIR = CODE_DIR.parent
+PKG_DIR = CODE_DIR.parents[1]
 RECEIPTS_DIR = PKG_DIR / "receipts"
 
 if str(CODE_DIR) not in sys.path:

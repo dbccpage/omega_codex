@@ -19,7 +19,7 @@ _FALLBACK_PNG = (
 
 def generate_fig1() -> Path:
     """Generate pedagogical figure illustrating the structural architecture."""
-    export_dir = Path(__file__).resolve().parents[1] / "public_export"
+    export_dir = Path(__file__).resolve().parents[2] / "public_export"
     export_dir.mkdir(parents=True, exist_ok=True)
     out_path = export_dir / "fig1_overview.png"
 

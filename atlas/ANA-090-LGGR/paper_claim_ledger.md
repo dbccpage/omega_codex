@@ -100,7 +100,7 @@ size.
 |---|---|---|---|
 | P1 | Empirical program | Multi-step agent benchmarks can be instrumented with a declared local/global evaluator split. | Section 9. The cited benchmarks do not supply that split automatically. The P prefix avoids collision with structural hypotheses G1–G4. |
 | P2 | Computed fixture | Synthetic tables and plots satisfy the finite identities. | generate_figures.py and Python tests. Not sampled deployment data. |
-| P3 | Implementation fact | The reference engine implements states, paths, boundaries, defects, metrics, weights, and observed degeneracy warnings. | code/epk_core.py and code/tests. |
+| P3 | Implementation fact | The reference engine implements states, paths, boundaries, defects, metrics, weights, and observed degeneracy warnings. | code/python/epk_core.py and code/python/tests. |
 | P4 | Scope | Design implications and falsification criteria do not establish deployment reliability. | Sections 5, 9, and 10. |
 | P5 | Conditional theorem | Proposal-weighted kernels compose under G1–G4. Recorded proposal mass may be zero. Zero mass is not the absence of an admitted path. | Lean P5_proposal_weighted_composition_under_G1_G2_G3_G4; Python proposal/hybrid tests, including a segment with `proposal_prob=0.0`. |
 | P6 | Positioning | Cellular-sheaf gluing is adjacent language, not an identification with this defect. | Hansen and Ghrist (2019). No sheaf or cohomology class is constructed here. |
@@ -384,15 +384,15 @@ Scope: This ledger classifies claims and maps each statement to its formal or co
 Claim types used here, in plain words: **PROVEN-MECHANIZED** means the
 statement, at the stated generality, is a Lean 4 theorem whose axiom report
 is within `{propext, Classical.choice, Quot.sound}`; **FINITE COMPUTATION**
-means an exact finite-instance arithmetic replay exists in `code/` and is
-pinned by exact rational equality in `code/test_lgr_replay.py`.
+means an exact finite-instance arithmetic replay exists in `code/python/` and is
+pinned by exact rational equality in `code/python/tests/test_lgr_replay.py`.
 
-**Python evidence ceiling.** We distinguish two Python suites in `code/`:
-(1) The exact finite-instance replays (`code/lgr_replay.py` and
-`code/test_lgr_replay.py`), which compute strictly with standard-library
+**Python evidence ceiling.** We distinguish two Python suites in `code/python/`:
+(1) The exact finite-instance replays (`code/python/lgr_replay.py` and
+`code/python/tests/test_lgr_replay.py`), which compute strictly with standard-library
 `fractions.Fraction` and integers (zero floats, zero numerical tolerances) to pin
 every constant the note names.
-(2) The numerical verification harness (`code/code_*.py` and `code/test_*.py`),
+(2) The numerical verification harness (`code/python/code_*.py` and `code/python/tests/test_*.py`),
 which implements linear programming and duality certification in floating-point
 arithmetic under declared tolerances.
 Neither suite establishes for-all quantified theorems — no finite run can. The
@@ -414,8 +414,8 @@ Volume V proofs. From the research program directory, run:
 ### Claim matrix
 
 Lean names below are fully qualified in `ObserverVisibility` or `MinkowskiRepair`. The repair section highlights 19 rational results. Cycle, holonomy, redundancy, non-linear, and zero-repair norm-chain developments in the observer source are supplementary, not additional numbered theorems in the current manuscript.
-Python names refer to `code/lgr_replay.py`, `code/test_lgr_replay.py`,
-and the numerical suite under `code/`.
+Python names refer to `code/python/lgr_replay.py`, `code/python/tests/test_lgr_replay.py`,
+and the numerical suite under `code/python/`.
 
 | ID | Claim | Type | Hypotheses / scope | Lean source file | Lean declaration | Python replay |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -584,7 +584,7 @@ model, or a topological construction.
 **Date:** 2026-10-23  
 **Lean 4 Toolchain:** `leanprover/lean4:v4.35.0`
 
-| Claim ID | Section | Claim Summary | Claim Type | Lean 4 Binding (`lean4/LGGR/FiberBounds.lean`) | Python Binding (`code/tests/test_lggr_vii_core.py`) | Status |
+| Claim ID | Section | Claim Summary | Claim Type | Lean 4 Binding (`lean4/LGGR/FiberBounds.lean`) | Python Binding (`code/python/tests/test_lggr_vii_core.py`) | Status |
 |---|---|---|---|---|---|---|
 | `C-01` | §2 | Report collision $(x, y)$ with $p(x)=p(y)$ and $q(x)\ne q(y)$ refutes any decoder $D \circ p = q$. | `LEAN4_PROOF` | `LggrVII.collision_blocks_factorization` | Retired historical root bridge; Lean declaration only | Verified |
 | `C-02` | §2 | Deterministic postprocessing $f : A \to A'$ preserves report collisions. | `LEAN4_PROOF` | `LggrVII.postprocessing_preserves_collision` | `test_observer_minimax_and_evidence_preserving_predictor` | Verified |
@@ -628,7 +628,7 @@ C-13's Lean declaration assumes the packing mass inequality; the Python construc
 **Date:** 2026-10-24  
 **Lean 4 Toolchain:** `leanprover/lean4:v4.35.0`
 
-| Claim ID | Section | Formal Statement / Summary | Claim Type | Bound Artifact / Proof | Python Binding (`code/tests/test_lggr_viii_core.py`) | Verification Status |
+| Claim ID | Section | Formal Statement / Summary | Claim Type | Bound Artifact / Proof | Python Binding (`code/python/tests/test_lggr_viii_core.py`) | Verification Status |
 |---|---|---|---|---|---|---|
 | `C-01` | §2 | Monotonicity of report-fiber collisions under streaming trace extensions: `HasCollision p q T → (∀ z, z ∈ T → z ∈ T') → HasCollision p q T'`. | `LEAN4_PROOF` | `lean4/LGGR/Streaming.lean` (`LggrVIII.collision_monotonicity`) | `test_online_fiber_collision_detector` | Verified |
 | `C-02` | §2 | Deterministic postprocessing preserves streaming report collisions: `HasCollision p q T → HasCollision (f ∘ p) q T`. | `LEAN4_PROOF` | `lean4/LGGR/Streaming.lean` (`LggrVIII.postprocessing_preserves_streaming_collision`) | `test_postprocessing_preserves_streaming_collision` | Verified |
