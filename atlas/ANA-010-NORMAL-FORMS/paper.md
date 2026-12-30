@@ -184,7 +184,9 @@ The local DAG is not synchronized with [`dag/derivation_dag.json`](../../dag/der
 
 Still owed: register the `NormalForms` modules as main DAG nodes and close the matching `OWE-7xxx` rows; repair the old DAG checker workspace in `src/_archive_rust_files`, whose `core/` crates are missing; recover a Lean proof of `equal_history_replay`, which has none in this repository.
 
-The `include_str` path in `Derivations/Reasoning/AgentFour/Remainder.lean` is repaired. The older receipt `dag/derivations/integration/agent4_grade_one_remainder/Remainder.json` pins the hash of the file before that repair and was left as written.
+The `include_str` path in `Derivations/Reasoning/AgentFour/Remainder.lean` is repaired. The file was elaborated again on Lean `v4.33.0`, the toolchain of `dag/derivations/integration/agent4_grade_one_remainder/Remainder.json`: the 18 recorded theorems have the recorded axioms, and the source hash in that file is updated. `dag/taxonomy/lean_source_bindings.tsv` and 13 `dag/v2` nodes still record the old hash.
+
+The receipt's `unresolved` block lists the rows that are `PROVED_LEAN` here and `OWED` in the main DAG, and the rows with no main row.
 
 ### 10.4 Historical references in the recovered contracts
 
@@ -205,7 +207,13 @@ Lean `v4.35.0`. The exact Aleph module list and the export command are in the re
 | Command | Result |
 |---|---|
 | `cd fm/lean && lake build NormalForms` | exit 0, 41 jobs; deprecation warnings in `SwitchingNormalForm.lean` and `SnfRetirement/ExternalBqnf.lean`, one unused-name warning in `Aleph/0.0.0.0.1.Mark.lean` |
-| `cargo test --manifest-path src/normal_forms/Cargo.toml --locked` | 62 passed, 0 failed |
+| `cargo test --manifest-path src/normal_forms/Cargo.toml --locked` | 66 passed, 0 failed, 1 ignored (the extraction comparison) |
 | `cargo clippy --manifest-path src/normal_forms/Cargo.toml --locked --all-targets -- -D warnings` | exit 0 |
 | Pydantic `NormalFormContract` validation of the YAML files | 74 files, 0 failures (run outside the repository) |
 | SHA-256 of each indexed YAML against `root_normal_forms_index.yaml` | 121 rows: 74 match, 0 differ, 47 have no file |
+| `cd fm/lean && lake env leanchecker <18 modules in the receipt>` | exit 0 |
+| `ALEPH_EXPORT_JSONL=... cargo test ... --test dag_correspondence_tests -- --ignored` | 1 passed: 147 declarations match a fresh `aleph-export-ir` run |
+
+### 10.6 What the check refuses
+
+The check refuses a missing or mistyped axiom census, a `PROVED_LEAN` row without a theorem and its declaration, a repeated identifier or declaration, a main-row match on a short name alone, and a receipt whose `main_dag_ids` differ from the row's. It does not decide that a theorem says what an obligation says, and passing it promotes nothing.

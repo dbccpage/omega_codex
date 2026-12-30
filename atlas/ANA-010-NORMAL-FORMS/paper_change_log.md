@@ -11,6 +11,8 @@
 - `nf.change.bqnf`: `obstruction_class_required` false to true, route evidence recorded.
 - Repaired the `include_str` path in `AgentFour/Remainder.lean`.
 - The main DAG is unchanged and not synchronized.
+- After a second review: the correspondence check reads typed records, refuses missing or malformed censuses, empty proof lists, repeated identifiers, short-name matches and differing main-row mappings, with a failing case for each. A fresh AlephIR export matches the receipt, and `leanchecker` replays the cited modules.
+- Updated the `Remainder.lean` hash in `Remainder.json` after elaborating the file on Lean `v4.33.0`.
 
 ## v0.4.0 — 2026-12-26
 

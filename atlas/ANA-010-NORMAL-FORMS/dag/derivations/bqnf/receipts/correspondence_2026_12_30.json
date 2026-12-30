@@ -5,7 +5,10 @@
  "correspondence_basis": "reviewed by the author of the change; no independent review; a successful build is not correspondence",
  "commands": [
   "cd fm/lean && lake build NormalForms aleph-export-ir 'Aleph.«0.0.1.2.0.Apartness»' 'Aleph.«0.0.2.1.3.NineReadings»' 'Aleph.«0.0.2.3.0.PrimDiff»' 'Aleph.«0.0.2.3.1.PrimitiveCore»' 'Aleph.«0.3.3.0.0.Passage»' 'Aleph.«0.4.4.0.7.BoundaryCancellation»' 'Aleph.«0.4.5.0.82.Paper»' 'Aleph.«1.1.0.0.137.PrimitivePassage»'",
-  "cd fm/lean && lake env .lake/build/bin/aleph-export-ir --pairs 'Aleph.«0.0.1.2.0.Apartness»' '.lake/build/lib/lean/Aleph/0.0.1.2.0.Apartness.olean' 'Aleph.«0.0.2.1.3.NineReadings»' '.lake/build/lib/lean/Aleph/0.0.2.1.3.NineReadings.olean' 'Aleph.«0.0.2.3.0.PrimDiff»' '.lake/build/lib/lean/Aleph/0.0.2.3.0.PrimDiff.olean' 'Aleph.«0.0.2.3.1.PrimitiveCore»' '.lake/build/lib/lean/Aleph/0.0.2.3.1.PrimitiveCore.olean' 'Aleph.«0.3.3.0.0.Passage»' '.lake/build/lib/lean/Aleph/0.3.3.0.0.Passage.olean' 'Aleph.«0.4.4.0.7.BoundaryCancellation»' '.lake/build/lib/lean/Aleph/0.4.4.0.7.BoundaryCancellation.olean' 'Aleph.«0.4.5.0.82.Paper»' '.lake/build/lib/lean/Aleph/0.4.5.0.82.Paper.olean' 'Aleph.«1.1.0.0.137.PrimitivePassage»' '.lake/build/lib/lean/Aleph/1.1.0.0.137.PrimitivePassage.olean' 'AlephObligationBridges' '.lake/build/lib/lean/AlephObligationBridges.olean' 'BqnfReturnRouting' '.lake/build/lib/lean/BqnfReturnRouting.olean' 'BqnfSpanningForestExactness' '.lake/build/lib/lean/BqnfSpanningForestExactness.olean' 'ClassicalRelationalClosure' '.lake/build/lib/lean/ClassicalRelationalClosure.olean' 'ClassicalThreeNf' '.lake/build/lib/lean/ClassicalThreeNf.olean' 'CochainHodgeAndFsp' '.lake/build/lib/lean/CochainHodgeAndFsp.olean' 'DerivationAndRuntimeContracts' '.lake/build/lib/lean/DerivationAndRuntimeContracts.olean' 'Reasoning.AgentFour.Remainder' '.lake/build/lib/lean/Reasoning/AgentFour/Remainder.olean' 'RuntimeSecurityAndMotionLaws' '.lake/build/lib/lean/RuntimeSecurityAndMotionLaws.olean' 'SimplicialBoundaryHomology' '.lake/build/lib/lean/SimplicialBoundaryHomology.olean' 'SnfRetirement.BqnfSlice' '.lake/build/lib/lean/SnfRetirement/BqnfSlice.olean' 'SnfRetirement.ExternalBqnf' '.lake/build/lib/lean/SnfRetirement/ExternalBqnf.olean' 'SnfRetirement.SixNf' '.lake/build/lib/lean/SnfRetirement/SixNf.olean'"
+  "cd fm/lean && lake env .lake/build/bin/aleph-export-ir --pairs 'Aleph.«0.0.1.2.0.Apartness»' '.lake/build/lib/lean/Aleph/0.0.1.2.0.Apartness.olean' 'Aleph.«0.0.2.1.3.NineReadings»' '.lake/build/lib/lean/Aleph/0.0.2.1.3.NineReadings.olean' 'Aleph.«0.0.2.3.0.PrimDiff»' '.lake/build/lib/lean/Aleph/0.0.2.3.0.PrimDiff.olean' 'Aleph.«0.0.2.3.1.PrimitiveCore»' '.lake/build/lib/lean/Aleph/0.0.2.3.1.PrimitiveCore.olean' 'Aleph.«0.3.3.0.0.Passage»' '.lake/build/lib/lean/Aleph/0.3.3.0.0.Passage.olean' 'Aleph.«0.4.4.0.7.BoundaryCancellation»' '.lake/build/lib/lean/Aleph/0.4.4.0.7.BoundaryCancellation.olean' 'Aleph.«0.4.5.0.82.Paper»' '.lake/build/lib/lean/Aleph/0.4.5.0.82.Paper.olean' 'Aleph.«1.1.0.0.137.PrimitivePassage»' '.lake/build/lib/lean/Aleph/1.1.0.0.137.PrimitivePassage.olean' 'AlephObligationBridges' '.lake/build/lib/lean/AlephObligationBridges.olean' 'BqnfReturnRouting' '.lake/build/lib/lean/BqnfReturnRouting.olean' 'BqnfSpanningForestExactness' '.lake/build/lib/lean/BqnfSpanningForestExactness.olean' 'ClassicalRelationalClosure' '.lake/build/lib/lean/ClassicalRelationalClosure.olean' 'ClassicalThreeNf' '.lake/build/lib/lean/ClassicalThreeNf.olean' 'CochainHodgeAndFsp' '.lake/build/lib/lean/CochainHodgeAndFsp.olean' 'DerivationAndRuntimeContracts' '.lake/build/lib/lean/DerivationAndRuntimeContracts.olean' 'Reasoning.AgentFour.Remainder' '.lake/build/lib/lean/Reasoning/AgentFour/Remainder.olean' 'RuntimeSecurityAndMotionLaws' '.lake/build/lib/lean/RuntimeSecurityAndMotionLaws.olean' 'SimplicialBoundaryHomology' '.lake/build/lib/lean/SimplicialBoundaryHomology.olean' 'SnfRetirement.BqnfSlice' '.lake/build/lib/lean/SnfRetirement/BqnfSlice.olean' 'SnfRetirement.ExternalBqnf' '.lake/build/lib/lean/SnfRetirement/ExternalBqnf.olean' 'SnfRetirement.SixNf' '.lake/build/lib/lean/SnfRetirement/SixNf.olean'",
+  "cd fm/lean && lake env leanchecker 'Aleph.«0.0.1.2.0.Apartness»' 'Aleph.«0.0.2.3.0.PrimDiff»' 'Aleph.«0.4.4.0.7.BoundaryCancellation»' 'Aleph.«0.4.5.0.82.Paper»' 'Aleph.«1.1.0.0.137.PrimitivePassage»' 'AlephObligationBridges' 'BqnfReturnRouting' 'BqnfSpanningForestExactness' 'ClassicalRelationalClosure' 'ClassicalThreeNf' 'CochainHodgeAndFsp' 'DerivationAndRuntimeContracts' 'Reasoning.AgentFour.Remainder' 'RuntimeSecurityAndMotionLaws' 'SimplicialBoundaryHomology' 'SnfRetirement.BqnfSlice' 'SnfRetirement.ExternalBqnf' 'SnfRetirement.SixNf'",
+  "cd fm/lean && lake env .lake/build/bin/aleph-export-ir --pairs 'Aleph.«0.0.1.2.0.Apartness»' '.lake/build/lib/lean/Aleph/0.0.1.2.0.Apartness.olean' 'Aleph.«0.0.2.1.3.NineReadings»' '.lake/build/lib/lean/Aleph/0.0.2.1.3.NineReadings.olean' 'Aleph.«0.0.2.3.0.PrimDiff»' '.lake/build/lib/lean/Aleph/0.0.2.3.0.PrimDiff.olean' 'Aleph.«0.0.2.3.1.PrimitiveCore»' '.lake/build/lib/lean/Aleph/0.0.2.3.1.PrimitiveCore.olean' 'Aleph.«0.3.3.0.0.Passage»' '.lake/build/lib/lean/Aleph/0.3.3.0.0.Passage.olean' 'Aleph.«0.4.4.0.7.BoundaryCancellation»' '.lake/build/lib/lean/Aleph/0.4.4.0.7.BoundaryCancellation.olean' 'Aleph.«0.4.5.0.82.Paper»' '.lake/build/lib/lean/Aleph/0.4.5.0.82.Paper.olean' 'Aleph.«1.1.0.0.137.PrimitivePassage»' '.lake/build/lib/lean/Aleph/1.1.0.0.137.PrimitivePassage.olean' 'AlephObligationBridges' '.lake/build/lib/lean/AlephObligationBridges.olean' 'BqnfReturnRouting' '.lake/build/lib/lean/BqnfReturnRouting.olean' 'BqnfSpanningForestExactness' '.lake/build/lib/lean/BqnfSpanningForestExactness.olean' 'ClassicalRelationalClosure' '.lake/build/lib/lean/ClassicalRelationalClosure.olean' 'ClassicalThreeNf' '.lake/build/lib/lean/ClassicalThreeNf.olean' 'CochainHodgeAndFsp' '.lake/build/lib/lean/CochainHodgeAndFsp.olean' 'DerivationAndRuntimeContracts' '.lake/build/lib/lean/DerivationAndRuntimeContracts.olean' 'Reasoning.AgentFour.Remainder' '.lake/build/lib/lean/Reasoning/AgentFour/Remainder.olean' 'RuntimeSecurityAndMotionLaws' '.lake/build/lib/lean/RuntimeSecurityAndMotionLaws.olean' 'SimplicialBoundaryHomology' '.lake/build/lib/lean/SimplicialBoundaryHomology.olean' 'SnfRetirement.BqnfSlice' '.lake/build/lib/lean/SnfRetirement/BqnfSlice.olean' 'SnfRetirement.ExternalBqnf' '.lake/build/lib/lean/SnfRetirement/ExternalBqnf.olean' 'SnfRetirement.SixNf' '.lake/build/lib/lean/SnfRetirement/SixNf.olean' > export.jsonl",
+  "ALEPH_EXPORT_JSONL=\"$PWD/fm/lean/export.jsonl\" cargo test --manifest-path src/normal_forms/Cargo.toml --locked --test dag_correspondence_tests -- --ignored"
  ],
  "allowed_axioms": [
   "propext",
@@ -3011,5 +3014,91 @@
    "reason": "weak duality and certificates only.",
    "reviewed": "not re-audited in this pass; stays OPEN"
   }
- ]
+ ],
+ "verification_levels": {
+  "source_integrity": "the cargo test hashes each named source file",
+  "declaration_extraction": "aleph-export-ir; all declarations matched on module, kind, type hash and axiom list by the ignored cargo test, 2026-12-30",
+  "kernel_verification": "lake build, then leanchecker over the listed modules (their imports are trusted, not replayed), exit 0, 2026-12-30",
+  "semantic_correspondence": "author review only; no independent review"
+ },
+ "unresolved": {
+  "local_rows_without_main_dag_row": [
+   "bqnf.rust_exactness_checker",
+   "bqnf.simulator_replay",
+   "ext.bqnf.witnessed_difference"
+  ],
+  "proved_here_owed_in_main_dag": {
+   "obl.1nf.set_semantics_and_domain_admissibility": [
+    "OWE-7000"
+   ],
+   "obl.2nf.partial_dependency_elimination": [
+    "OWE-7001"
+   ],
+   "obl.3nf.zaniolo_membership": [
+    "OWE-7002"
+   ],
+   "obl.4nf.fagin_multivalued_dependency_theorem": [
+    "OWE-7003"
+   ],
+   "obl.aonf.extension_resolves": [
+    "OWE-7102"
+   ],
+   "obl.aonf.proposal_is_not_execution": [
+    "OWE-7101"
+   ],
+   "obl.aonf.refusal_inert_terminal_absorbing": [
+    "OWE-7103"
+   ],
+   "obl.aonf.two_rule_at_an_active_obstruction": [
+    "OWE-7100"
+   ],
+   "obl.apnf.indist_equivalence_theorem": [
+    "OWE-7105"
+   ],
+   "obl.bcnf.functional_dependency_superkey_condition": [
+    "OWE-7006"
+   ],
+   "obl.bridge.lossless_relvar_encoding": [
+    "OWE-7324"
+   ],
+   "obl.bssnf.holonomy_soundness": [
+    "OWE-7312"
+   ],
+   "obl.eknf.subsumption_of_3nf": [
+    "OWE-7008"
+   ],
+   "obl.gbqnf.stokes_nilpotence_identity": [
+    "OWE-7300"
+   ],
+   "obl.micnf.involution_cancellation_soundness": [
+    "OWE-7313"
+   ],
+   "obl.mssn.bqnf.nilpotence": [
+    "OWE-7302"
+   ],
+   "obl.mssn.split_extension_retraction": [
+    "OWE-7314"
+   ],
+   "obl.obnf.collision_becomes_obstruction_under_irreflexivity": [
+    "OWE-7108"
+   ],
+   "obl.pdnf.irreflexivity_forces_distinctness": [
+    "OWE-7109"
+   ],
+   "obl.pdnf.no_witness_on_subsingleton": [
+    "OWE-7110"
+   ],
+   "obl.sernf.split_retraction_identity": [
+    "OWE-7122"
+   ],
+   "obl.tsnf.boundary_nilpotence_identity": [
+    "OWE-7309"
+   ]
+  },
+  "no_lean_source_in_repository": [
+   "equal_history_replay"
+  ],
+  "historical_references": "paper.md section 10.4",
+  "stale_pins_of_Remainder_lean": "dag/taxonomy/lean_source_bindings.tsv and 13 dag/v2 nodes still record source sha256 84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d"
+ }
 }
