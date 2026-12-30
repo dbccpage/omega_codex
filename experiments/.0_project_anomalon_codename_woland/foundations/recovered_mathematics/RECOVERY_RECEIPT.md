@@ -42,18 +42,18 @@ checks were rerun (listed in [READER_NOTES.md](READER_NOTES.md)). Other historic
 
 ## Sources retired on this branch
 
-21 tracked files: `foundations_v0.1`, `v1`, `v2`, `v3`, `v3.1`, `v4`;
-`extracted_mathematics.lean`; the six `aleph_38` prompt and response files;
-`aleph_and_witnessed_choice.md`; anhypostatic `v000`–`v006`.
-All are readable with `git show 8d9edde4d3:<path>` (a commit on `main`).
+24 files: `foundations_v0.1`, `v1`, `v2`, `v3`, `v3.1`, `v4`; `extracted_mathematics.lean`;
+the six `aleph_38` prompt and response files; `aleph_and_witnessed_choice.md`;
+anhypostatic `v000`–`v006`; `foundations_review_0.md`, `alephir_discussion.md`,
+`convergence_001.md`. All are readable with `git show e3109821f4:<path>` (a commit on `main`).
 
-Kept: `foundations_v0/AnomalonTransfer.lean` (compiled Lean, not yet ported).
-Never in Git, copied to the project folder `recovery_round1_sources/`:
-`foundations_review_0.md`, `alephir_discussion.md`, `convergence_001.md`.
+The last three reached `main` while this round ran; their content matches what was read.
 
-Older documents that cite the retired files by name were left as they are:
-`anomalon_v000/paper.md`, `anomalon_v000/docs/coverage_ledger.md`,
-`foundations_v0/claim_review.md`, its source manifest, and `atlas/ANA-000-ALEPH`.
+Kept: `AnomalonTransfer.lean` (compiled Lean, not yet ported).
+
+Older documents that cite retired files by name were left as they are:
+`anomalon_v000/paper.md`, `anomalon_v000/docs/coverage_ledger.md`, `atlas/ANA-000-ALEPH`.
+The Lean added under `anomalon_v000/lean` on `main` was not compared with this batch.
 
 ## Reused from `fm/lean`
 

@@ -2,7 +2,7 @@
   "assignment": "FOUNDATIONS_RECOVERY_001",
   "round": 1,
   "branch": "claude/foundations-mathematical-recovery-001",
-  "sources_pinned_at": "8d9edde4d3af9e88febbc6dd84afb68823246a5a",
+  "sources_pinned_at": "e3109821f4",
   "done": ["inventory", "line coverage 25/25", "claim extraction 2170", "Lean: 001-007, 009, 010"],
   "not_done": ["cross-document adjudication", "semantic deduplication", "most retained claims in Lean", "replay of historical experiments"],
   "next_action": "Adjudicate the rows marked has-later-correction, then formalize the items under 'Worth building next' in RECOVERY_REPORT.md"

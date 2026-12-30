@@ -17,7 +17,7 @@ All verified mathematics, countermodels, operadic boundaries, and foundational n
 The Anhypostatic Calculus transcripts (`anhypostatic_calculus/v000.md` to `v006.md`) were retired after
 their mathematics was extracted into [`../recovered_mathematics/`](../recovered_mathematics/RECOVERY_REPORT.md).
 `AC-0` representation and `AC-1` recognition remain unresolved. The transcripts are readable at commit
-`8d9edde4` with `git show 8d9edde4:<path>`.
+`e3109821f4` with `git show e3109821f4:<path>`.
 
 All 33 retired files remain recoverable from Git history.
 
