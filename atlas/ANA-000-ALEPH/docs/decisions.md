@@ -175,3 +175,18 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
   as-was paths and are bannered or logged as historical.
 - **Evidence:** `omega_engine/alephir/cleanup_ledger_2026_12_25.md`
   (census, rename ledger, verification receipts on the renamed tree).
+
+## D028 — Sound layered normal forms, `coercion-stripped-v2`, retired name-prefix `basis_hint` (2026-12-30, Phase 07)
+
+- **Decision:** Partly supersedes D020. `coercion_stripped_key` no longer
+  collapses `proj` nodes or constants named `inst*`/`to[A-Z]*` into
+  `tc_slot` (that merged `Prod.fst`/`Prod.snd`, `Int.toNat`/`List.toArray`);
+  the key is hashed with the tag `coercion-stripped-v2`, so v1 keys in an
+  existing database never coincide with v2 keys (re-ingest to recompute).
+  `basis_hint` (constant-name prefix tiers) is replaced in the same column by
+  a name-free bucket `structural:binders=<n>:head=<shape>`. Sound statement
+  normal forms live in `src/alephir/src/domain/normalize.rs` (L2a: level
+  algebra + universe relabelling; L2b: `syntactic-lead`), the transitive axiom
+  census in `src/alephir/src/domain/axiom_census.rs`; CLI `aleph-ir
+  normal-forms` and `aleph-ir axiom-census`.
+- **Evidence:** `ALEPHIR_REFACTOR_007_RECEIPT.md`.

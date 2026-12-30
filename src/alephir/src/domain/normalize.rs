@@ -23,7 +23,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use serde_json::{json, Value};
 
 use crate::domain::accounting::sha256_hex;
-use crate::domain::expr::{canonical_json, conclusion_head, ir_name_str};
+use crate::domain::expr::{canonical_json, conclusion_head};
 use crate::outcome::EngineError;
 
 pub const L2A_VERSION: &str = "l2a-v1";
@@ -44,6 +44,47 @@ fn refuse(code: &'static str, detail: impl Into<String>) -> NormalizeRefusal {
         code,
         detail: detail.into(),
     }
+}
+
+// ---------------------------------------------------------------- names
+
+/// Injective encoding of an ExportIR name (`[parent, leaf]` nesting, leaf a
+/// string or a number) as a flat component list `[["s",..] | ["n",..], ...]`.
+/// `ir_name_str` is not injective (`a.«b.c»` vs `a.b.c`, `.str a "1"` vs
+/// `.num a 1`), so L2a never compares display strings. A bare JSON string
+/// (not produced by ExportIR) is kept as `["raw", s]`, distinct from all
+/// structured names.
+pub fn name_key(name: &Value) -> Value {
+    let mut comps = Vec::new();
+    let mut cur = name;
+    loop {
+        match cur {
+            Value::Null => break,
+            Value::Array(arr) if arr.len() == 2 => {
+                let leaf = match &arr[1] {
+                    Value::String(s) => json!(["s", s]),
+                    Value::Number(n) => json!(["n", n]),
+                    other => json!(["x", other]),
+                };
+                comps.push(leaf);
+                cur = &arr[0];
+            }
+            Value::String(s) => {
+                comps.push(json!(["raw", s]));
+                break;
+            }
+            other => {
+                comps.push(json!(["x", other]));
+                break;
+            }
+        }
+    }
+    comps.reverse();
+    Value::Array(comps)
+}
+
+fn name_id(name: &Value) -> String {
+    name_key(name).to_string()
 }
 
 // ---------------------------------------------------------------- levels
@@ -247,7 +288,7 @@ pub fn level_nf(level: &Value, depth: usize) -> Result<LevelNf, NormalizeRefusal
             .as_u64()
             .map(|i| LevelNf::atom(Atom::Param(i)))
             .ok_or_else(|| refuse("malformed-level", "universe index is not a natural")),
-        (Some("param"), 2) => Ok(LevelNf::atom(Atom::Named(ir_name_str(&arr[1])))),
+        (Some("param"), 2) => Ok(LevelNf::atom(Atom::Named(name_id(&arr[1])))),
         (Some("invalid"), _) => Err(refuse("level-mvar", "level metavariable in tree")),
         _ => Err(refuse("malformed-level", format!("unknown level shape: {level}"))),
     }
@@ -299,7 +340,7 @@ fn l2a_tree(tree: &Value, depth: usize, n_levels: u64) -> Result<Value, Normaliz
                 Some(Value::Array(ls)) => ls.iter().map(lvl).collect::<Result<_, _>>()?,
                 Some(_) => return Err(refuse("malformed-tree", "constant levels not a list")),
             };
-            Ok(json!(["c", ir_name_str(&arr[1]), levels]))
+            Ok(json!(["c", name_key(&arr[1]), levels]))
         }
         (Some("@"), 3) => Ok(json!([
             "@",
@@ -323,7 +364,7 @@ fn l2a_tree(tree: &Value, depth: usize, n_levels: u64) -> Result<Value, Normaliz
         (Some("str"), 2) => Ok(json!(["str", arr[1]])),
         (Some("proj"), 4) => Ok(json!([
             "proj",
-            ir_name_str(&arr[1]),
+            name_key(&arr[1]),
             arr[2].as_u64().ok_or_else(|| refuse("malformed-tree", "proj index"))?,
             l2a_tree(&arr[3], depth + 1, n_levels)?
         ])),
@@ -470,10 +511,28 @@ fn head_const_name(tree: &Value) -> Option<String> {
         let arr = t.as_array()?;
         match tag_of(arr)? {
             "@" if arr.len() == 3 => t = &arr[1],
-            "c" if arr.len() >= 2 => return arr[1].as_str().map(str::to_owned),
+            "c" if arr.len() >= 2 => return Some(display_of_key(&arr[1])),
             _ => return None,
         }
     }
+}
+
+/// Display string of an L2a name key (inverse of the display, for matching
+/// against `Name.toString` names; L2b is a lead, so display collisions only
+/// widen a lead and never reach L2a).
+fn display_of_key(key: &Value) -> String {
+    let Some(comps) = key.as_array() else {
+        return key.to_string();
+    };
+    comps
+        .iter()
+        .map(|c| match c.as_array().map(|a| (a.first().and_then(Value::as_str), a.get(1))) {
+            Some((Some("s" | "raw"), Some(Value::String(s)))) => s.clone(),
+            Some((_, Some(v))) => v.to_string(),
+            _ => c.to_string(),
+        })
+        .collect::<Vec<_>>()
+        .join(".")
 }
 
 /// `stack[pos]` is `Some(class)` for a removed instance binder, `None` if kept.
@@ -546,7 +605,7 @@ fn l2b_tree(tree: &Value, ev: &ClassEvidence, stack: &mut Vec<Option<String>>) -
             }
             json!(["@", l2b_tree(&arr[1], ev, stack), l2b_tree(&arr[2], ev, stack)])
         }
-        (Some("c"), _) => match arr[1].as_str().and_then(|n| ev.instances.get(n)) {
+        (Some("c"), _) => match ev.instances.get(&display_of_key(&arr[1])) {
             Some(class) => json!(["inst", class]),
             None => tree.clone(),
         },
@@ -845,7 +904,7 @@ mod tests {
         assert_eq!(
             out,
             json!(["pi",0,["sort",["lv",1,[]]],["pi",0,["v",0],
-              ["@",["@",["c","Eq",[]],["@",["@",["@",["c","op",[]],["v",1]],["inst","Mul"]],["v",0]]],["v",0]]]])
+              ["@",["@",["c",[["raw","Eq"]],[]],["@",["@",["@",["c",[["raw","op"]],[]],["v",1]],["inst","Mul"]],["v",0]]],["v",0]]]])
         );
         // a class without evidence keeps its binder; different classes never merge
         let l_add = l2a_normalize(&body("Add"), 0).unwrap();
@@ -855,6 +914,19 @@ mod tests {
         ev2.observe(&json!({"name": "i", "type_tree": c("Mul", vec![]),
             "attributes": {"status": "not-queried", "instance": null}}));
         assert!(ev2.classes.is_empty());
+    }
+
+    /// `ir_name_str` maps `a."1"` and `a.1`, and `a.«b.c»` and `a.b.c`, to
+    /// the same string; L2a keys keep them apart.
+    #[test]
+    fn names_are_compared_structurally() {
+        let k = |n: Value| key(&json!(["c", n, []]), 0);
+        assert_ne!(k(json!([[null, "a"], "1"])), k(json!([[null, "a"], 1])));
+        assert_ne!(k(json!([[null, "a"], "b.c"])), k(json!([[[null, "a"], "b"], "c"])));
+        assert_ne!(
+            key(&json!(["proj", [[null, "a"], "b.c"], 0, ["v", 0]]), 0),
+            key(&json!(["proj", [[[null, "a"], "b"], "c"], 0, ["v", 0]]), 0)
+        );
     }
 
     #[test]

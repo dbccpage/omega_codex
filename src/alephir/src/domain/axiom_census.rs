@@ -30,6 +30,11 @@ pub fn axiom_category(name: &str) -> &'static str {
     match name {
         "sorryAx" => "sorry",
         "Lean.ofReduceBool" | "Lean.ofReduceNat" => "native-decide",
+        // Lean 4.35 `native_decide` adds an auxiliary axiom per use,
+        // `<decl>._native.native_decide.ax_<i>_<j>`, instead of citing
+        // `Lean.ofReduceBool`. The label is cosmetic: every non-standard
+        // axiom is flagged whatever its category.
+        n if n.contains("._native.native_decide.") => "native-decide",
         "Lean.trustCompiler" => "trust-compiler",
         n if STANDARD_AXIOMS.contains(&n) => "standard",
         _ => "custom",
@@ -56,6 +61,13 @@ fn str_list(v: Option<&Value>) -> Option<Vec<String>> {
         .iter()
         .map(|x| x.as_str().filter(|s| !s.is_empty()).map(str::to_owned))
         .collect()
+}
+
+fn collected_of(record: &Value) -> Option<Vec<String>> {
+    record
+        .get("axiom_census")
+        .filter(|c| c.get("transitive_status").and_then(Value::as_str) == Some("collected"))
+        .and_then(|c| str_list(c.get("transitive_axioms")))
 }
 
 impl CensusInput {
@@ -87,7 +99,28 @@ impl CensusInput {
         } else {
             let vstat = record.get("deps_value_status").and_then(Value::as_str);
             match (vstat, str_list(record.get("deps_direct"))) {
-                (Some("complete" | "not-applicable"), Some(d)) => (Some(d), None),
+                (Some("complete" | "not-applicable"), Some(mut d)) => {
+                    // Lean's collectAxioms follows an inductive's constructors.
+                    if kind == "inductive" {
+                        match str_list(record.get("extra").and_then(|e| e.get("ctors"))) {
+                            Some(ctors) => d.extend(ctors),
+                            None => {
+                                return Some(Self {
+                                    name,
+                                    module,
+                                    is_axiom,
+                                    safety,
+                                    deps: None,
+                                    deps_incomplete_reason: Some(
+                                        "inductive-without-extra.ctors".to_owned(),
+                                    ),
+                                    collected: collected_of(record),
+                                })
+                            }
+                        }
+                    }
+                    (Some(d), None)
+                }
                 (_, None) => (None, Some("deps_direct-missing-or-malformed".to_owned())),
                 (other, Some(_)) => (
                     None,
@@ -95,10 +128,7 @@ impl CensusInput {
                 ),
             }
         };
-        let census = record.get("axiom_census");
-        let collected = census
-            .filter(|c| c.get("transitive_status").and_then(Value::as_str) == Some("collected"))
-            .and_then(|c| str_list(c.get("transitive_axioms")));
+        let collected = collected_of(record);
         Some(Self {
             name,
             module,
@@ -115,9 +145,10 @@ impl CensusInput {
 pub struct WitnessPath {
     pub axiom: String,
     pub category: String,
-    /// Declaration names from the tainted declaration to the axiom; when the
-    /// last hop is Lean's collected census of a declaration, `via_collected`
-    /// names that declaration.
+    /// Declaration names from the tainted declaration to the axiom's origin.
+    /// When the origin is not the axiom declaration itself (the axiom lies
+    /// outside the corpus and is known from Lean's collected census, or a
+    /// cycle bound was hit), `via_collected` names the last declaration.
     pub path: Vec<String>,
     pub via_collected: Option<String>,
 }
@@ -465,7 +496,7 @@ fn entry(
     let cats: BTreeSet<String> = nonstd.iter().map(|a| axiom_category(a).to_owned()).collect();
     let witnesses = nonstd
         .iter()
-        .map(|a| witness(i, a, inputs, nodes, witness_max_nodes))
+        .map(|a| witness(i, a, inputs, nodes, comp, witness_max_nodes))
         .collect();
     CensusEntry {
         name: inputs[i].name.clone(),
@@ -483,68 +514,58 @@ fn entry(
     }
 }
 
-/// Shortest dependency path from `start` to a declaration that is `axiom` or
-/// whose collected census lists it. Bounded BFS.
+/// Shortest dependency path from `start` to an *origin* of `axiom`: a
+/// declaration whose computed set contains `axiom` while none of its
+/// resolved dependencies' sets do (the axiom itself, or the deepest corpus
+/// declaration whose collected census or unresolved dependency carries it).
+/// The search only walks declarations whose set contains `axiom`, so it is
+/// bounded by the tainted region (and by `max_nodes`).
 fn witness(
     start: usize,
     axiom: &str,
     inputs: &[CensusInput],
     nodes: &[Node],
+    comp: &[Option<Computed>],
     max_nodes: usize,
 ) -> WitnessPath {
+    let has = |v: usize| comp[v].as_ref().is_some_and(|c| c.axioms.contains(axiom));
     let mut parent: BTreeMap<usize, usize> = BTreeMap::new();
     let mut seen: BTreeSet<usize> = BTreeSet::new();
     let mut q = VecDeque::new();
     q.push_back(start);
     seen.insert(start);
-    let mut hit: Option<(usize, bool)> = None;
+    let mut hit = start;
     while let Some(v) = q.pop_front() {
-        let d = &inputs[v];
-        if d.name == axiom && d.is_axiom == Some(true) {
-            hit = Some((v, false));
-            break;
-        }
-        if d.collected.as_ref().is_some_and(|c| c.iter().any(|a| a == axiom)) && v != start {
-            hit = Some((v, true));
-            // keep searching only for a direct axiom hit at the same depth? no:
-            // shortest path to any evidence is enough.
+        let next: Vec<usize> = nodes[v].deps.iter().copied().filter(|&w| has(w)).collect();
+        if next.is_empty() {
+            hit = v;
             break;
         }
         if seen.len() >= max_nodes {
+            hit = v;
             break;
         }
-        for &w in &nodes[v].deps {
+        for w in next {
             if seen.insert(w) {
                 parent.insert(w, v);
                 q.push_back(w);
             }
         }
     }
-    let category = axiom_category(axiom).to_owned();
-    let Some((end, via)) = hit else {
-        let own = inputs[start]
-            .collected
-            .as_ref()
-            .is_some_and(|c| c.iter().any(|a| a == axiom));
-        return WitnessPath {
-            axiom: axiom.to_owned(),
-            category,
-            path: vec![inputs[start].name.clone()],
-            via_collected: own.then(|| inputs[start].name.clone()),
-        };
-    };
-    let mut path = vec![end];
-    let mut cur = end;
+    let mut path = vec![hit];
+    let mut cur = hit;
     while let Some(&p) = parent.get(&cur) {
         path.push(p);
         cur = p;
     }
     path.reverse();
+    let end = &inputs[hit];
+    let is_axiom_node = end.name == axiom && end.is_axiom == Some(true);
     WitnessPath {
         axiom: axiom.to_owned(),
-        category,
+        category: axiom_category(axiom).to_owned(),
         path: path.iter().map(|&k| inputs[k].name.clone()).collect(),
-        via_collected: via.then(|| inputs[end].name.clone()),
+        via_collected: (!is_axiom_node).then(|| end.name.clone()),
     }
 }
 
@@ -733,6 +754,27 @@ mod tests {
         assert_eq!(find(&r, "user").unwrap().safety_status, "unsafe-reachable");
         assert_eq!(r.ambiguous_names, vec!["dup"]);
         assert_eq!(r.axiom_status_counts["incomplete"], 1); // x
+    }
+
+    /// collectAxioms follows inductive constructors; so must the closure.
+    #[test]
+    fn inductive_reaches_axioms_through_constructors() {
+        let mut ind = rec("Foo", "inductive", &[]);
+        ind["extra"] = json!({"ctors": ["Foo.mk"]});
+        let mut ind_no_ctors = rec("Bar", "inductive", &[]);
+        ind_no_ctors["extra"] = json!({});
+        let rs = vec![
+            rec("sorryAx", "axiom", &[]),
+            rec("Tainted", "def", &["sorryAx"]),
+            ind,
+            rec("Foo.mk", "ctor", &["Tainted", "Foo"]),
+            rec("useFoo", "theorem", &["Foo"]),
+            ind_no_ctors,
+        ];
+        let r = run_census(&inputs(&rs), &opts());
+        let u = find(&r, "useFoo").expect("taint through ctor");
+        assert_eq!(u.witnesses[0].path, vec!["useFoo", "Foo", "Foo.mk", "Tainted", "sorryAx"]);
+        assert_eq!(r.axiom_status_counts["incomplete"], 1); // Bar
     }
 
     #[test]
