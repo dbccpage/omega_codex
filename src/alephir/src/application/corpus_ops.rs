@@ -74,6 +74,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         }
     }
 
+    let generation = store.open_generation()?;
     let db = store.db();
     let mut stmts = IngestStmts::prepare(db)?;
     let mut key_row_cache: BoundedLru<String, i64> = BoundedLru::new(KEY_CACHE_LIMIT);
@@ -397,6 +398,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         stmts.ins_decl.bind_opt_i64(12, body_root)?;
         stmts.ins_decl.bind_text(13, &rec_json)?;
         stmts.ins_decl.bind_i64(14, mod_build_id)?;
+        stmts.ins_decl.bind_i64(15, generation)?;
         let _ = stmts.ins_decl.step()?;
         let mut deps = record_dep_pairs(&row);
         let decl_id_opt = if db.changes() > 0 {
@@ -414,6 +416,12 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                 let id = stmts.sel_existing_decl.col_i64(0);
                 let previous_deps = recorded_dep_pairs(&stmts.sel_existing_decl.col_text(1));
                 stmts.sel_existing_decl.reset()?;
+                // a row left unpublished by an interrupted generation joins
+                // this one, so it is published only if this run completes
+                stmts.adopt_pending.reset()?;
+                stmts.adopt_pending.bind_i64(1, generation)?;
+                stmts.adopt_pending.bind_i64(2, id)?;
+                let _ = stmts.adopt_pending.step()?;
                 if let Some(previous_deps) = previous_deps {
                     if deps
                         .as_ref()
@@ -499,7 +507,9 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     }
 
     let snapshot_digest = format!("sha256:{}", sha256_hex(&hasher.finalize()));
-    store.record_snapshot(
+    drop(stmts);
+    store.publish_generation(
+        generation,
         &snapshot_digest,
         &cfg.compiler_identity,
         &cfg.exporter_identity,
@@ -806,7 +816,7 @@ pub fn query_deps_scoped(
 }
 
 /// Idempotently ensure `decl_dep` and `decl_structural_sig` tables exist on a
-/// `user_version = 4` database and backfill missing signatures and dependency sets.
+/// `user_version = 5` (`SCHEMA_VERSION`) database and backfill missing signatures and dependency sets.
 pub fn backfill_deps_and_sigs(db_path: &Path) -> EngineResult<BackfillReport> {
     let store = CorpusStore::open(db_path)?;
     if let Err(stop) = store.init_schema() {
@@ -1153,7 +1163,7 @@ mod tests {
             let store = CorpusStore::open(&db_path).unwrap();
             store.exec(SCHEMA_SQL).unwrap();
             store
-                .exec("DROP TABLE decl_dep; DROP TABLE decl_structural_sig; PRAGMA user_version=4;")
+                .exec("DROP TABLE decl_dep; DROP TABLE decl_structural_sig; PRAGMA user_version=5;")
                 .unwrap();
             let mut ins = store
                 .db()
@@ -1168,7 +1178,7 @@ mod tests {
         let first = backfill_deps_and_sigs(&db_path).expect("no engine error");
         match first {
             MathematicalOutcome::Accepted(r) => {
-                assert_eq!(r.schema_version, 4);
+                assert_eq!(r.schema_version, 5);
                 assert_eq!(r.declarations_scanned, 1);
                 assert_eq!(r.sigs_inserted, 1);
                 assert_eq!(r.deps_inserted, 2);
@@ -1267,7 +1277,7 @@ mod tests {
             let store = CorpusStore::open(&db_path).unwrap();
             store.exec(SCHEMA_SQL).unwrap();
             store
-                .exec("DROP TABLE decl_dep; DROP TABLE decl_structural_sig; PRAGMA user_version=4;")
+                .exec("DROP TABLE decl_dep; DROP TABLE decl_structural_sig; PRAGMA user_version=5;")
                 .unwrap();
             let mut ins = store
                 .db()

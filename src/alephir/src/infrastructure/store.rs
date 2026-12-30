@@ -26,7 +26,7 @@ use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::path::Path;
 
 /// SQLite `user_version` of the corpus store (moved from `domain::ir_keys`).
-pub const SCHEMA_VERSION: i32 = 4;
+pub const SCHEMA_VERSION: i32 = 5;
 
 /// One active declaration row with its parsed export record.
 pub(crate) struct ActiveRecord {
@@ -61,6 +61,10 @@ CREATE TABLE IF NOT EXISTS expr_node(
   id INTEGER PRIMARY KEY, node_key TEXT NOT NULL UNIQUE,
   tag TEXT, scalars_json TEXT, child_ids_json TEXT,
   child_keys_json TEXT, child_pos_json TEXT);
+CREATE TABLE IF NOT EXISTS ingest_generation(
+  id INTEGER PRIMARY KEY,
+  status TEXT NOT NULL CHECK(status IN ('open','published')),
+  snapshot_digest TEXT);
 CREATE TABLE IF NOT EXISTS declaration(
   id INTEGER PRIMARY KEY, module TEXT NOT NULL, name TEXT NOT NULL,
   kind TEXT, owner TEXT NOT NULL DEFAULT '',
@@ -70,7 +74,10 @@ CREATE TABLE IF NOT EXISTS declaration(
   body_root INTEGER REFERENCES expr_node(id),
   record_json TEXT, module_build_id INTEGER REFERENCES module_build(id),
   evidence_version INTEGER NOT NULL DEFAULT 1, superseded_by INTEGER,
-  stale INTEGER NOT NULL DEFAULT 0);
+  stale INTEGER NOT NULL DEFAULT 0,
+  pending_generation INTEGER REFERENCES ingest_generation(id));
+CREATE INDEX IF NOT EXISTS decl_pending ON declaration(pending_generation)
+  WHERE pending_generation IS NOT NULL;
 CREATE UNIQUE INDEX IF NOT EXISTS decl_identity_active ON declaration(
   module, name, owner, exact_key, COALESCE(module_build_id, 0),
   evidence_version) WHERE stale=0 AND superseded_by IS NULL;
@@ -446,18 +453,18 @@ impl CorpusStore {
         }
         let total_active = self
             .scalar_count(
-                "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL",
+                "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL",
             )
             .map_err(RefusalOrError::Err)?;
         let indexed_sig = self
             .scalar_count(
-                "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL",
+                "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL",
             )
             .map_err(RefusalOrError::Err)?;
         let missing_sig = total_active.saturating_sub(indexed_sig);
         let unflagged = self
             .scalar_count(
-                "SELECT COUNT(*) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND NOT EXISTS (SELECT 1 FROM decl_index_coverage c WHERE c.decl_id=d.id)",
+                "SELECT COUNT(*) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND NOT EXISTS (SELECT 1 FROM decl_index_coverage c WHERE c.decl_id=d.id)",
             )
             .map_err(RefusalOrError::Err)?;
         if missing_sig > 0 || unflagged > 0 {
@@ -500,12 +507,12 @@ impl CorpusStore {
         }
         let total_active = self
             .scalar_count(
-                "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL",
+                "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL",
             )
             .map_err(RefusalOrError::Err)?;
         let indexed_sig = self
             .scalar_count(
-                "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL",
+                "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL",
             )
             .map_err(RefusalOrError::Err)?;
         let missing_sig = total_active.saturating_sub(indexed_sig);
@@ -516,7 +523,7 @@ impl CorpusStore {
             let mut st = self
                 .db
                 .prepare(
-                    "SELECT d.id, d.record_json FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL",
+                    "SELECT d.id, d.record_json FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL",
                 )
                 .map_err(RefusalOrError::Err)?;
             while st.step().map_err(RefusalOrError::Err)? {
@@ -585,6 +592,59 @@ impl CorpusStore {
         Ok(self.db.last_insert_rowid())
     }
 
+    /// Materialize the database as it stands in one read transaction
+    /// (committed WAL contents included) into a new file with `VACUUM INTO`
+    /// (review 1872 F4). The copy is the audit's input; its SHA-256 binds the
+    /// logical snapshot, which a hash of the main file does not.
+    pub(crate) fn snapshot_into(&self, dest: &Path) -> Result<(), EngineError> {
+        let mut st = self.db.prepare("VACUUM INTO ?")?;
+        st.bind_text(1, &dest.to_string_lossy())?;
+        let _ = st.step()?;
+        Ok(())
+    }
+
+    /// Open an ingest generation (review 1872 F3). Its declarations carry
+    /// `pending_generation` and no default reader sees them until
+    /// [`Self::publish_generation`] runs.
+    pub(crate) fn open_generation(&self) -> Result<i64, EngineError> {
+        let tx = self.db.begin_immediate()?;
+        self.db.exec("INSERT INTO ingest_generation(status) VALUES('open')")?;
+        let id = self.db.last_insert_rowid();
+        tx.commit()?;
+        Ok(id)
+    }
+
+    /// Publish a completed generation together with its snapshot row, in
+    /// one transaction: its declarations become active, and declarations of
+    /// generations that never completed stay unpublished.
+    #[allow(clippy::too_many_arguments)]
+    pub(crate) fn publish_generation(
+        &self,
+        generation: i64,
+        snapshot_digest: &str,
+        compiler_identity: &str,
+        exporter_identity: &str,
+        proof_body_policy: &str,
+        seen: usize,
+        inserted: usize,
+    ) -> Result<(), EngineError> {
+        let tx = self.db.begin_immediate()?;
+        self.record_snapshot(snapshot_digest, compiler_identity, exporter_identity, proof_body_policy, seen, inserted)?;
+        let mut up = self.db.prepare("UPDATE declaration SET pending_generation=NULL WHERE pending_generation=?")?;
+        up.bind_i64(1, generation)?;
+        let _ = up.step()?;
+        drop(up);
+        let mut g = self.db.prepare("UPDATE ingest_generation SET status='published', snapshot_digest=? WHERE id=? AND status='open'")?;
+        g.bind_text(1, snapshot_digest)?;
+        g.bind_i64(2, generation)?;
+        let _ = g.step()?;
+        drop(g);
+        if self.db.changes() != 1 {
+            return Err(EngineError::new("generation-not-open", format!("ingest generation {generation} is not open")));
+        }
+        tx.commit()
+    }
+
     pub(crate) fn record_snapshot(
         &self,
         snapshot_digest: &str,
@@ -617,7 +677,7 @@ impl CorpusStore {
         F: FnMut(ActiveRecord) -> Result<(), EngineError>,
     {
         let mut st = self.db.prepare(
-            "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),COALESCE(d.universe_count,0),COALESCE(d.record_json,'') FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC",
+            "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),COALESCE(d.universe_count,0),COALESCE(d.record_json,'') FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL ORDER BY d.id ASC",
         )?;
         while st.step()? {
             let id = st.col_i64(0);
@@ -648,7 +708,7 @@ impl CorpusStore {
         &self,
         filter: &QueryFilter,
     ) -> Result<Vec<DeclarationSummary>, EngineError> {
-        let mut clauses = vec!["d.stale=0", "d.superseded_by IS NULL"];
+        let mut clauses = vec!["d.stale=0", "d.superseded_by IS NULL", "d.pending_generation IS NULL"];
         let mut binds: Vec<String> = Vec::new();
         if let Some(ref v) = filter.name {
             clauses.push("d.name = ?");
@@ -724,14 +784,14 @@ impl CorpusStore {
         } else if let Some(target_name) = name {
             if let Some(target_mod) = module {
                 let mut s = self.db.prepare(
-                    "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}'),m.id,COALESCE(m.import_closure_digest,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? AND d.module=? ORDER BY d.id ASC LIMIT 2",
+                    "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}'),m.id,COALESCE(m.import_closure_digest,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.name=? AND d.module=? ORDER BY d.id ASC LIMIT 2",
                 )?;
                 s.bind_text(1, target_name)?;
                 s.bind_text(2, target_mod)?;
                 s
             } else {
                 let mut s = self.db.prepare(
-                    "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}'),m.id,COALESCE(m.import_closure_digest,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? ORDER BY d.id ASC LIMIT 2",
+                    "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}'),m.id,COALESCE(m.import_closure_digest,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.name=? ORDER BY d.id ASC LIMIT 2",
                 )?;
                 s.bind_text(1, target_name)?;
                 s
@@ -815,7 +875,7 @@ impl CorpusStore {
         toolchain: Option<&str>,
         decl_id: Option<i64>,
     ) -> Result<Result<Vec<DepNodeInfo>, RefusalReason>, EngineError> {
-        let active = "d.stale=0 AND d.superseded_by IS NULL";
+        let active = "d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL";
         let stale = "(d.stale!=0 OR d.superseded_by IS NOT NULL)";
         let declarations = "declaration d LEFT JOIN module_build m ON m.id=d.module_build_id";
         let mut roots = Vec::new();
@@ -873,7 +933,7 @@ impl CorpusStore {
     }
 
     pub(crate) fn prepare_dep_cursor(&self) -> Result<DepCursor<'_>, EngineError> {
-        let active = "d.stale=0 AND d.superseded_by IS NULL";
+        let active = "d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL";
         let stale = "(d.stale!=0 OR d.superseded_by IS NOT NULL)";
         let declarations = "declaration d LEFT JOIN module_build m ON m.id=d.module_build_id";
         let callers = "decl_dep dd JOIN declaration d ON d.id=dd.decl_id LEFT JOIN module_build m ON m.id=d.module_build_id";
@@ -917,7 +977,7 @@ impl CorpusStore {
         F: FnMut(&Value) -> Result<StructuralSig, EngineError>,
     {
         let mut scan = self.db.prepare(
-            "SELECT d.id,s.decl_id IS NULL FROM declaration d LEFT JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.id>? AND NOT EXISTS (SELECT 1 FROM decl_index_coverage c WHERE c.decl_id=d.id) ORDER BY d.id LIMIT 512",
+            "SELECT d.id,s.decl_id IS NULL FROM declaration d LEFT JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.id>? AND NOT EXISTS (SELECT 1 FROM decl_index_coverage c WHERE c.decl_id=d.id) ORDER BY d.id LIMIT 512",
         )?;
         let mut mark_covered = self.db.prepare(MARK_COVERED_SQL)?;
         let mut indexed_deps = prepare_indexed_deps(&self.db)?;
@@ -993,10 +1053,10 @@ impl CorpusStore {
 
         let _snapshot = self.db.begin_read()?;
         let total_active_decls = self.scalar_count(
-            "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL",
+            "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL",
         )?;
         let indexed_sig_decls = self.scalar_count(
-            "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL",
+            "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL",
         )?;
         let missing_sig_decls = total_active_decls.saturating_sub(indexed_sig_decls);
         let index_coverage_complete = match self.check_index_coverage() {
@@ -1029,7 +1089,7 @@ impl CorpusStore {
         let mut rows: Vec<(i64, String, i64, String, String)> = Vec::new();
         {
             let mut st = self.db.prepare(
-                "SELECT id, COALESCE(kind,''), COALESCE(universe_count,0), COALESCE(skeleton_key,''), COALESCE(record_json,'{}') FROM declaration WHERE stale=0 AND superseded_by IS NULL ORDER BY id ASC",
+                "SELECT id, COALESCE(kind,''), COALESCE(universe_count,0), COALESCE(skeleton_key,''), COALESCE(record_json,'{}') FROM declaration WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL ORDER BY id ASC",
             )?;
             while st.step()? {
                 rows.push((
@@ -1065,7 +1125,7 @@ impl CorpusStore {
                 "INSERT OR REPLACE INTO worker_normal(decl_id, bucket, normal, mapping, residual) VALUES(?,?,?,?,?)",
             )?,
             sel_match: self.db.prepare(
-                "SELECT d.id, d.record_json, COALESCE(d.universe_count,0) FROM worker_normal n JOIN declaration d ON d.id=n.decl_id WHERE n.bucket=? AND n.normal=? AND d.id!=? AND d.id<? AND d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC LIMIT 1",
+                "SELECT d.id, d.record_json, COALESCE(d.universe_count,0) FROM worker_normal n JOIN declaration d ON d.id=n.decl_id WHERE n.bucket=? AND n.normal=? AND d.id!=? AND d.id<? AND d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL ORDER BY d.id ASC LIMIT 1",
             )?,
             ins_pair: self.db.prepare(
                 "INSERT OR REPLACE INTO worker_pair(lhs, rhs, kind, evidence) VALUES(?,?,?,?)",
@@ -1090,9 +1150,9 @@ impl CorpusStore {
         kind: &str,
         name: &str,
     ) -> Result<Result<Vec<ConditionQueryHit>, RefusalReason>, EngineError> {
-        let active_a = "a.stale=0 AND a.superseded_by IS NULL";
-        let active_b = "b.stale=0 AND b.superseded_by IS NULL";
-        let active_d = "d.stale=0 AND d.superseded_by IS NULL";
+        let active_a = "a.stale=0 AND a.superseded_by IS NULL AND a.pending_generation IS NULL";
+        let active_b = "b.stale=0 AND b.superseded_by IS NULL AND b.pending_generation IS NULL";
+        let active_d = "d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL";
         let has_table = |tbl: &str| -> Result<bool, EngineError> {
             let mut st = self
                 .db
@@ -1410,6 +1470,7 @@ pub(crate) struct IngestStmts<'a> {
     pub sel_indexed_deps: Stmt<'a>,
     pub del_dep: Stmt<'a>,
     pub repair_record: Stmt<'a>,
+    pub adopt_pending: Stmt<'a>,
     pub ins_export: Stmt<'a>,
     pub mark_covered: Stmt<'a>,
 }
@@ -1424,7 +1485,7 @@ impl<'a> IngestStmts<'a> {
                 "SELECT id,tag,scalars_json,child_ids_json,child_keys_json,child_pos_json FROM expr_node WHERE node_key=?",
             )?,
             ins_decl: db.prepare(
-                "INSERT OR IGNORE INTO declaration(module,name,kind,owner,universe_count,level_params_json,exact_key,type_key,skeleton_key,head_constant,type_root,body_root,record_json,module_build_id,evidence_version,stale) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0)",
+                "INSERT OR IGNORE INTO declaration(module,name,kind,owner,universe_count,level_params_json,exact_key,type_key,skeleton_key,head_constant,type_root,body_root,record_json,module_build_id,evidence_version,stale,pending_generation) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0,?)",
             )?,
             sel_existing_decl: db.prepare(
                 "SELECT id, record_json FROM declaration WHERE module=? AND name=? AND owner=? AND exact_key=? AND COALESCE(module_build_id,0)=? AND evidence_version=1 AND stale=0 AND superseded_by IS NULL LIMIT 1",
@@ -1438,6 +1499,9 @@ impl<'a> IngestStmts<'a> {
             sel_indexed_deps: prepare_indexed_deps(db)?,
             del_dep: db.prepare("DELETE FROM decl_dep WHERE decl_id=?")?,
             repair_record: db.prepare("UPDATE declaration SET record_json=? WHERE id=?")?,
+            adopt_pending: db.prepare(
+                "UPDATE declaration SET pending_generation=? WHERE id=? AND pending_generation IS NOT NULL",
+            )?,
             ins_export: db.prepare(
                 "INSERT OR IGNORE INTO corpus_declaration_export(decl_id,policy_sha256) VALUES(?,?)",
             )?,
@@ -2226,13 +2290,13 @@ impl SqlFamilyRepository<'_> {
 impl FamilyRepository for SqlFamilyRepository<'_> {
     fn metric(&mut self, metric: FamilyMetric) -> Result<usize, EngineError> {
         let sql = match metric {
-            FamilyMetric::ThmDefCount => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def')",
-            FamilyMetric::OldHeadConstantNonNull => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def') AND head_constant IS NOT NULL AND head_constant != ''",
-            FamilyMetric::ConclusionHeadNonNull => "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.conclusion_head IS NOT NULL AND s.conclusion_head != ''",
-            FamilyMetric::WithBody => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND body_root IS NOT NULL",
-            FamilyMetric::TheoremWithBody => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind='theorem' AND body_root IS NOT NULL",
-            FamilyMetric::TotalDepEdges => "SELECT COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
-            FamilyMetric::MaxCoercionDepth => "SELECT COALESCE(MAX(s.coercion_depth),0) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
+            FamilyMetric::ThmDefCount => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL AND kind IN ('theorem','def')",
+            FamilyMetric::OldHeadConstantNonNull => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL AND kind IN ('theorem','def') AND head_constant IS NOT NULL AND head_constant != ''",
+            FamilyMetric::ConclusionHeadNonNull => "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.kind IN ('theorem','def') AND s.conclusion_head IS NOT NULL AND s.conclusion_head != ''",
+            FamilyMetric::WithBody => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL AND body_root IS NOT NULL",
+            FamilyMetric::TheoremWithBody => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL AND kind='theorem' AND body_root IS NOT NULL",
+            FamilyMetric::TotalDepEdges => "SELECT COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL",
+            FamilyMetric::MaxCoercionDepth => "SELECT COALESCE(MAX(s.coercion_depth),0) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL",
         };
         let mut st = self.db.prepare(sql)?;
         Ok(if st.step()? {
@@ -2244,14 +2308,14 @@ impl FamilyRepository for SqlFamilyRepository<'_> {
 
     fn basis_hint_counts(&mut self) -> Result<BTreeMap<String, usize>, EngineError> {
         self.grouped_counts(
-            "SELECT s.basis_hint, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.basis_hint",
+            "SELECT s.basis_hint, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL GROUP BY s.basis_hint",
         )
     }
 
     fn coercion_depth_histogram(&mut self) -> Result<BTreeMap<String, usize>, EngineError> {
         // Integer depth rendered as its decimal string key.
         self.grouped_counts(
-            "SELECT s.coercion_depth, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.coercion_depth ORDER BY s.coercion_depth ASC",
+            "SELECT s.coercion_depth, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL GROUP BY s.coercion_depth ORDER BY s.coercion_depth ASC",
         )
     }
 
@@ -2264,24 +2328,24 @@ impl FamilyRepository for SqlFamilyRepository<'_> {
     ) -> Result<Vec<FamilyCluster>, EngineError> {
         let (group_sql, sample_sql) = match key {
             FamilyKey::ExactExpression => (
-                "SELECT d.exact_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.body_root IS NOT NULL GROUP BY d.exact_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.exact_key LIMIT ?",
-                "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.body_root IS NOT NULL AND d.exact_key=? ORDER BY d.name,d.id LIMIT 5",
+                "SELECT d.exact_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.body_root IS NOT NULL GROUP BY d.exact_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.exact_key LIMIT ?",
+                "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.body_root IS NOT NULL AND d.exact_key=? ORDER BY d.name,d.id LIMIT 5",
             ),
             FamilyKey::SharedBody => (
-                "SELECT n.node_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY n.node_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, n.node_key LIMIT ?",
-                "SELECT d.name,d.id FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL AND n.node_key=? ORDER BY d.name,d.id LIMIT 5",
+                "SELECT n.node_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL GROUP BY n.node_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, n.node_key LIMIT ?",
+                "SELECT d.name,d.id FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND n.node_key=? ORDER BY d.name,d.id LIMIT 5",
             ),
             FamilyKey::ExactType => (
-                "SELECT d.type_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY d.type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.type_key ASC LIMIT ?",
-                "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND d.type_key=? ORDER BY d.name,d.id LIMIT 5",
+                "SELECT d.type_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.kind IN ('theorem','def') GROUP BY d.type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.type_key ASC LIMIT ?",
+                "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.kind IN ('theorem','def') AND d.type_key=? ORDER BY d.name,d.id LIMIT 5",
             ),
             FamilyKey::StrippedType => (
-                "SELECT s.stripped_type_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.stripped_type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.stripped_type_key ASC LIMIT ?",
-                "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.stripped_type_key=? ORDER BY d.name,d.id LIMIT 5",
+                "SELECT s.stripped_type_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.kind IN ('theorem','def') GROUP BY s.stripped_type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.stripped_type_key ASC LIMIT ?",
+                "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.kind IN ('theorem','def') AND s.stripped_type_key=? ORDER BY d.name,d.id LIMIT 5",
             ),
             FamilyKey::CoercionStripped => (
-                "SELECT s.coercion_stripped_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.coercion_stripped_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.coercion_stripped_key ASC LIMIT ?",
-                "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.coercion_stripped_key=? ORDER BY d.name,d.id LIMIT 5",
+                "SELECT s.coercion_stripped_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.kind IN ('theorem','def') GROUP BY s.coercion_stripped_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.coercion_stripped_key ASC LIMIT ?",
+                "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL AND d.kind IN ('theorem','def') AND s.coercion_stripped_key=? ORDER BY d.name,d.id LIMIT 5",
             ),
         };
         collect_clusters(
@@ -2297,7 +2361,7 @@ impl FamilyRepository for SqlFamilyRepository<'_> {
     fn top_dep_hubs(&mut self, limit: usize) -> Result<Vec<DepHub>, EngineError> {
         let mut out = Vec::new();
         let mut st = self.db.prepare(
-            "SELECT dd.target_name, COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY dd.target_name ORDER BY COUNT(*) DESC, dd.target_name ASC LIMIT ?",
+            "SELECT dd.target_name, COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL GROUP BY dd.target_name ORDER BY COUNT(*) DESC, dd.target_name ASC LIMIT ?",
         )?;
         st.bind_i64(1, limit as i64)?;
         while st.step()? {

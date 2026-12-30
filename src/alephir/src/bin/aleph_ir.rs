@@ -1787,7 +1787,7 @@ fn run_axiom_census(args: &[String]) -> ExitCode {
 fn run_audit_cmd(args: &[String]) -> ExitCode {
     use aleph_ir::application::audit_op::{run_audit, AuditConfig, AuditInput, ProjectInput, VerifyOptions};
     use aleph_ir::application::normal_forms_op::CorpusSource;
-    let usage = "usage: aleph-ir audit --out <dir> (--project <lean root> --olean-root <dir> --exporter <aleph-export-ir> [--sync-db P] [--export-dir D] [--prefix P] [--toolchain-libdir D] [--export-timeout-s S] | --db <corpus.sqlite> [--whole-project] [--single-environment] | --jsonl <file>... [--whole-project] [--single-environment]) [--exporter <aleph-export-ir>] [--verify-top K] [--verify-max-members N] [--python BIN] [--verifier-root DIR] [--lean BIN] [--import M]... [--lean-path DIR]... [--verify-timeout-s S] [--jobs N] [--cluster-limit N] [--census-limit N] [--hub-limit N] [--unreferenced-limit N]";
+    let usage = "usage: aleph-ir audit --out <dir> (--project <lean root> --olean-root <dir> --exporter <aleph-export-ir> [--sync-db P] [--export-dir D] [--prefix P] [--toolchain-libdir D] [--export-timeout-s S] [--lake BIN] | --db <corpus.sqlite> [--whole-project] [--single-environment] | --jsonl <file>... [--whole-project] [--single-environment]) [--exporter <aleph-export-ir>] [--verify-top K] [--verify-max-members N] [--python BIN] [--verifier-root DIR] [--lean BIN] [--import M]... [--lean-path DIR]... [--verify-timeout-s S] [--jobs N] [--cluster-limit N] [--census-limit N] [--hub-limit N] [--unreferenced-limit N]";
     let mut out: Option<PathBuf> = None;
     let mut db: Option<PathBuf> = None;
     let mut jsonl: Vec<PathBuf> = Vec::new();
@@ -1798,6 +1798,7 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
     let mut export_dir: Option<PathBuf> = None;
     let mut prefix: Option<String> = None;
     let mut toolchain_libdir: Option<PathBuf> = None;
+    let mut lake = PathBuf::from("lake");
     let mut export_timeout_s: u64 = 600;
     let mut whole = false;
     let mut single_env = false;
@@ -1852,6 +1853,7 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
                         "--export-dir" => export_dir = Some(PathBuf::from(v)),
                         "--prefix" => prefix = Some(v),
                         "--toolchain-libdir" => toolchain_libdir = Some(PathBuf::from(v)),
+                        "--lake" => lake = PathBuf::from(v),
                         "--python" => python = PathBuf::from(v),
                         "--verifier-root" => verifier_root = Some(PathBuf::from(v)),
                         "--lean" => lean = Some(PathBuf::from(v)),
@@ -1890,6 +1892,7 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
                 prefix,
                 toolchain_libdir,
                 timeout_s: export_timeout_s,
+                lake,
             })
         }
         (None, Some(d), true) => AuditInput::Corpus { source: CorpusSource::Db(d), whole_project: whole, single_environment: single_env },

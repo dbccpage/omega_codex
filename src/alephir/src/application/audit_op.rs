@@ -56,6 +56,8 @@ pub struct ProjectInput {
     pub prefix: Option<String>,
     pub toolchain_libdir: Option<PathBuf>,
     pub timeout_s: u64,
+    /// `lake` of the project's toolchain (review 1872 F6: the build check).
+    pub lake: PathBuf,
 }
 
 #[derive(Clone, Debug)]
@@ -98,9 +100,15 @@ pub struct AuditConfig {
 
 #[derive(Clone, Debug, Serialize)]
 pub struct InputFile {
+    /// `file` (bytes as read) or `sqlite-snapshot` (review 1872 F4: the
+    /// database materialized in one read transaction; `sha256` and `bytes`
+    /// are the snapshot's, `snapshot` is where it was written).
+    pub kind: String,
     pub path: String,
     pub sha256: String,
     pub bytes: u64,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub snapshot: Option<String>,
 }
 
 #[derive(Clone, Debug, Serialize)]
@@ -221,7 +229,13 @@ fn io(path: &Path, e: std::io::Error) -> EngineError {
 
 fn hash_file(path: &Path) -> Result<InputFile, EngineError> {
     let bytes = fs::read(path).map_err(|e| io(path, e))?;
-    Ok(InputFile { path: path.display().to_string(), sha256: sha256_hex(&bytes), bytes: bytes.len() as u64 })
+    Ok(InputFile {
+        kind: "file".into(),
+        path: path.display().to_string(),
+        sha256: sha256_hex(&bytes),
+        bytes: bytes.len() as u64,
+        snapshot: None,
+    })
 }
 
 fn write_atomic(path: &Path, bytes: &[u8]) -> Result<String, EngineError> {
@@ -258,6 +272,48 @@ struct ProjectRun {
     detail: String,
     /// `(module, .olean)` of every exported module.
     pairs: Vec<(String, PathBuf)>,
+}
+
+enum BuildCheck {
+    Stale(String),
+    Unavailable(String),
+}
+
+/// `lake build --no-build +M1 +M2 ...` in the project root: exit 0 means Lake
+/// found every listed module's build current for its source closure,
+/// toolchain and options; exit 3 means some module needs a rebuild. Returns
+/// the check record with the SHA-256 of each module's `.trace`.
+fn lake_up_to_date(p: &ProjectInput, pairs: &[(String, PathBuf)]) -> Result<Value, BuildCheck> {
+    if !["lakefile.toml", "lakefile.lean"].iter().any(|f| p.root.join(f).is_file()) {
+        return Err(BuildCheck::Unavailable(format!(
+            "{}: no lakefile, so no build trace binds the .olean files to the sources",
+            p.root.display()
+        )));
+    }
+    let mut cmd = std::process::Command::new(&p.lake);
+    cmd.current_dir(&p.root).arg("build").arg("--no-build");
+    for (m, _) in pairs {
+        cmd.arg(format!("+{m}"));
+    }
+    cmd.env_remove("LEAN_PATH");
+    let out = cmd
+        .output()
+        .map_err(|e| BuildCheck::Unavailable(format!("{} build --no-build: {e}", p.lake.display())))?;
+    let text = format!("{}{}", String::from_utf8_lossy(&out.stdout), String::from_utf8_lossy(&out.stderr));
+    let tail: String = text.chars().rev().take(1200).collect::<Vec<_>>().into_iter().rev().collect();
+    match out.status.code() {
+        Some(0) => {}
+        Some(3) => return Err(BuildCheck::Stale(format!("lake reports targets out of date: {tail}"))),
+        _ => return Err(BuildCheck::Unavailable(format!("lake build --no-build exited with {}: {tail}", out.status))),
+    }
+    let mut traces = BTreeMap::new();
+    for (m, olean) in pairs {
+        let trace = olean.with_extension("trace");
+        let digest = hash_file(&trace).map(|f| f.sha256).unwrap_or_else(|_| "absent".into());
+        traces.insert(m.clone(), digest);
+    }
+    Ok(json!({"tool": "lake build --no-build", "lake": p.lake.display().to_string(),
+              "modules": pairs.len(), "status": "current", "trace_sha256": traces}))
 }
 
 fn run_project(p: &ProjectInput) -> EngineResult<ProjectRun> {
@@ -320,6 +376,35 @@ fn run_project(p: &ProjectInput) -> EngineResult<ProjectRun> {
         shards.push(shard);
         pairs.push((row.module.clone(), crate::application::export_pool_op::olean_path(&p.olean_root, &row.module)));
     }
+    // Review 1872 F6: the exported artifacts must be the current build of
+    // the current sources. (1) Every exported module's `.olean` still has the
+    // digest it had when its shard was exported. (2) Lake's own trace check
+    // (`lake build --no-build +M...`: source hash, transitive imports,
+    // toolchain, options) reports every exported module up to date.
+    let mut stale: Vec<String> = Vec::new();
+    for (path, row) in &jobs {
+        if row.state != "done" || Path::new(&row.out_dir) != out_dir {
+            continue;
+        }
+        if let Some(prefix) = &p.prefix {
+            if !path.starts_with(prefix.as_str()) {
+                continue;
+            }
+        }
+        let olean = crate::application::export_pool_op::olean_path(&p.olean_root, &row.module);
+        let now = hash_file(&olean).map(|f| f.sha256).unwrap_or_default();
+        if row.olean_sha256.as_deref() != Some(now.as_str()) {
+            stale.push(format!("{}: .olean differs from the one its shard was exported from", row.module));
+        }
+    }
+    if !stale.is_empty() {
+        return refused("build-not-current", stale.join("; "));
+    }
+    let build_check = match lake_up_to_date(p, &pairs) {
+        Ok(v) => v,
+        Err(BuildCheck::Stale(why)) => return refused("build-not-current", why),
+        Err(BuildCheck::Unavailable(why)) => return refused("build-check-unavailable", why),
+    };
     let failed: usize = pool.failed.values().sum();
     let mut gaps = Vec::new();
     if failed > 0 {
@@ -358,6 +443,7 @@ fn run_project(p: &ProjectInput) -> EngineResult<ProjectRun> {
         "settings": pool.settings,
         "export_dir": pool.out_dir,
         "shards": shards.len(),
+        "build_check": build_check,
     });
     Ok(MathematicalOutcome::Accepted(ProjectRun { shards, summary, whole, detail, pairs }))
 }
@@ -629,11 +715,37 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
                 other => return Ok(non_accepted(other)),
             },
         };
+    // Review 1872 F4: a database is audited through a snapshot materialized
+    // in one read transaction; the scan reads that copy, and the receipt
+    // binds its digest.
+    let (source, db_input) = match source {
+        CorpusSource::Db(p) => {
+            let snap = cfg.out_dir.join("input.snapshot.sqlite");
+            for suffix in ["", "-wal", "-shm", "-journal"] {
+                let q = PathBuf::from(format!("{}{suffix}", snap.display()));
+                if q.exists() {
+                    fs::remove_file(&q).map_err(|e| io(&q, e))?;
+                }
+            }
+            let store = crate::infrastructure::store::CorpusStore::open_readonly(&p)?;
+            store.snapshot_into(&snap)?;
+            drop(store);
+            let mut f = hash_file(&snap)?;
+            f.kind = "sqlite-snapshot".into();
+            f.path = p.display().to_string();
+            f.snapshot = Some(snap.display().to_string());
+            (CorpusSource::Db(snap), Some(f))
+        }
+        other => (other, None),
+    };
     let input_paths: Vec<PathBuf> = match &source {
         CorpusSource::Db(p) => vec![p.clone()],
         CorpusSource::Jsonl(v) => v.clone(),
     };
-    let inputs: Vec<InputFile> = input_paths.iter().map(|p| hash_file(p)).collect::<Result<_, _>>()?;
+    let inputs: Vec<InputFile> = match &db_input {
+        Some(f) => vec![f.clone()],
+        None => input_paths.iter().map(|p| hash_file(p)).collect::<Result<_, _>>()?,
+    };
 
     let scan = match audit_scan(
         &source,
