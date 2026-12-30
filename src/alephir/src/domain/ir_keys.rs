@@ -58,7 +58,12 @@ pub fn skeleton(tree: &Value) -> Value {
             json!([tag, arr[1], skeleton(&arr[2]), skeleton(&arr[3])])
         }
         "let" if arr.len() >= 5 => {
-            json!(["let", skeleton(&arr[2]), skeleton(&arr[3]), skeleton(&arr[4])])
+            json!([
+                "let",
+                skeleton(&arr[2]),
+                skeleton(&arr[3]),
+                skeleton(&arr[4])
+            ])
         }
         "proj" if arr.len() >= 4 => json!(["proj", name_str(&arr[1]), arr[2], skeleton(&arr[3])]),
         "v" if arr.len() >= 2 => json!(["v", arr[1]]),
@@ -304,4 +309,3 @@ pub struct DeclarationDetail {
     pub record_json: String,
     pub verified_round_trip: bool,
 }
-

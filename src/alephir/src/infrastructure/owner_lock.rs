@@ -71,6 +71,25 @@ impl Drop for OwnerLock {
     }
 }
 
+/// The database path every operation uses: symlinks and `..` resolved, so
+/// a second name for the same database derives the same lock (review of
+/// 2abc14bf, P2). A database not yet created resolves through its parent.
+pub fn resolve_db_path(db: &Path) -> Result<PathBuf, EngineError> {
+    let io = |e: std::io::Error| EngineError::new("io-error", format!("{}: {e}", db.display()));
+    if db.exists() {
+        return std::fs::canonicalize(db).map_err(io);
+    }
+    let name = db
+        .file_name()
+        .ok_or_else(|| EngineError::new("usage", format!("{} names no file", db.display())))?;
+    let parent = match db.parent() {
+        Some(p) if !p.as_os_str().is_empty() => p.to_path_buf(),
+        _ => PathBuf::from("."),
+    };
+    std::fs::create_dir_all(&parent).map_err(io)?;
+    Ok(std::fs::canonicalize(&parent).map_err(io)?.join(name))
+}
+
 /// `<db>.owner.lock`: one owner per sync database, shared by `sync` and
 /// `export-pool` (both write the database).
 pub fn db_lock_path(db: &Path) -> PathBuf {

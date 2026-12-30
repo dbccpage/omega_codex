@@ -65,4 +65,3 @@ pub fn scan_git_tree(
         .map_err(|e| EngineError::new("io-error", format!("{}: {e}", out.display())))?;
     Ok(summary)
 }
-

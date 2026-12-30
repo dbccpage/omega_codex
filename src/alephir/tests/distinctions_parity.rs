@@ -7,9 +7,7 @@
 //!
 //! `AuthorityEffect: None`.
 
-use aleph_ir::domain::compress::{
-    compress_under_demand, refine_partition_indexed, CompressInput,
-};
+use aleph_ir::domain::compress::{compress_under_demand, refine_partition_indexed, CompressInput};
 use serde_json::{json, Value};
 use std::collections::{BTreeMap, BTreeSet};
 

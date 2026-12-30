@@ -11,4 +11,3 @@ pub mod sqlite_ffi;
 pub mod store;
 pub mod sync_store;
 pub mod tree_scanner;
-

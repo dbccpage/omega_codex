@@ -17,13 +17,13 @@ use aleph_ir::application::corpus_ops::{
 };
 use aleph_ir::application::dag_ops::{analyze_jsonl, verify_witness};
 use aleph_ir::application::detect_op::{run_detect, DetectOptions};
+use aleph_ir::application::export_pool_op::{run_export_pool, ExportPoolConfig};
 use aleph_ir::application::generalize_op::{
     extract_pair, run_anti_unify, run_anti_unify_batch, run_canonical_condition,
     run_index_conditions, run_query_conditions, run_transport_cert_with_universes,
 };
 use aleph_ir::application::inventory_ops::inventory_tree;
 use aleph_ir::application::sync_op::{run_sync, SyncConfig};
-use aleph_ir::application::export_pool_op::{run_export_pool, ExportPoolConfig};
 use aleph_ir::domain::compress::CompressInput;
 use aleph_ir::domain::expr::Budget;
 use aleph_ir::domain::generalize::{
@@ -680,7 +680,11 @@ fn run_analyze_families(args: &[String]) -> ExitCode {
             "usage: aleph-ir analyze-families --db <path.sqlite> [--min-cluster N] [--limit N]",
         );
     };
-    emit_result(analyze_families(&PathBuf::from(db_path), min_cluster, limit))
+    emit_result(analyze_families(
+        &PathBuf::from(db_path),
+        min_cluster,
+        limit,
+    ))
 }
 
 fn run_backfill(args: &[String]) -> ExitCode {
@@ -700,10 +704,7 @@ fn run_backfill(args: &[String]) -> ExitCode {
         }
     }
     let Some(db_path) = db else {
-        return emit_error(
-            "usage",
-            "usage: aleph-ir backfill --db <path.sqlite>",
-        );
+        return emit_error("usage", "usage: aleph-ir backfill --db <path.sqlite>");
     };
     emit_result(backfill_deps_and_sigs(&PathBuf::from(db_path)))
 }
@@ -938,7 +939,10 @@ fn run_inventory(args: &[String]) -> ExitCode {
                     "usage: aleph-ir inventory tree [--repo <path>] [--revision <rev>] [--prefix <path>]... --out <manifest.jsonl>",
                 );
             };
-            emit_result(inventory_tree(&repo, &revision, &out, &prefixes).map(MathematicalOutcome::Accepted))
+            emit_result(
+                inventory_tree(&repo, &revision, &out, &prefixes)
+                    .map(MathematicalOutcome::Accepted),
+            )
         }
         _ => emit_error(
             "usage",
@@ -1075,7 +1079,9 @@ fn run_generalize(args: &[String]) -> ExitCode {
                     run_anti_unify_batch(BufReader::new(stdin.lock()), bijective_holes, max_holes)
                 } else {
                     match File::open(&batch_path) {
-                        Ok(f) => run_anti_unify_batch(BufReader::new(f), bijective_holes, max_holes),
+                        Ok(f) => {
+                            run_anti_unify_batch(BufReader::new(f), bijective_holes, max_holes)
+                        }
                         Err(e) => Err(EngineError::new("io-error", format!("{batch_path}: {e}"))),
                     }
                 };
@@ -1106,11 +1112,15 @@ fn run_generalize(args: &[String]) -> ExitCode {
             } else if let (Some(l_raw), Some(r_raw)) = (left_json, right_json) {
                 let l = match parse_json_bounded(&l_raw, MAX_JSON_DEPTH) {
                     Ok(v) => v,
-                    Err(e) => return emit_error("malformed-json", format!("--left-json: {}", e.detail)),
+                    Err(e) => {
+                        return emit_error("malformed-json", format!("--left-json: {}", e.detail))
+                    }
                 };
                 let r = match parse_json_bounded(&r_raw, MAX_JSON_DEPTH) {
                     Ok(v) => v,
-                    Err(e) => return emit_error("malformed-json", format!("--right-json: {}", e.detail)),
+                    Err(e) => {
+                        return emit_error("malformed-json", format!("--right-json: {}", e.detail))
+                    }
                 };
                 (l, r)
             } else {
@@ -1243,7 +1253,11 @@ fn run_generalize(args: &[String]) -> ExitCode {
                     "usage: aleph-ir generalize --mode query-conditions --db <path.sqlite> --kind <KIND> --name <NAME>",
                 );
             };
-            emit_result(run_query_conditions(&PathBuf::from(db_path), &qkind, &qname))
+            emit_result(run_query_conditions(
+                &PathBuf::from(db_path),
+                &qkind,
+                &qname,
+            ))
         }
         other => emit_error("usage", format!("unknown generalize --mode: {other}")),
     }
@@ -1523,14 +1537,17 @@ fn run_account(args: &[String]) -> ExitCode {
         }
     }
     let Some(manifest) = manifest else {
-        return emit_error("usage", "usage: aleph-ir account --manifest M.json [--lean BIN]");
+        return emit_error(
+            "usage",
+            "usage: aleph-ir account --manifest M.json [--lean BIN]",
+        );
     };
     let lean_path = lean.map(PathBuf::from);
     match load_account_input(&PathBuf::from(manifest), lean_path.as_deref()) {
         Ok(input) => emit_result(Ok(aleph_ir::domain::accounting::account(input))),
-        Err(ManifestProblem::Refused(reason)) => emit_result::<()>(Ok(
-            aleph_ir::outcome::MathematicalOutcome::Refused(reason),
-        )),
+        Err(ManifestProblem::Refused(reason)) => {
+            emit_result::<()>(Ok(aleph_ir::outcome::MathematicalOutcome::Refused(reason)))
+        }
         Err(ManifestProblem::Error(err)) => emit_error(&err.code, err.detail),
     }
 }

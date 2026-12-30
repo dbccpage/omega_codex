@@ -21,7 +21,7 @@ use sha2::{Digest, Sha256};
 use std::collections::HashMap;
 use std::path::Path;
 
-pub const SYNC_STORE_SCHEMA: &str = "aleph_ir.sync-store/v2";
+pub const SYNC_STORE_SCHEMA: &str = "aleph_ir.sync-store/v3";
 /// State digest framing: SHA-256 over rows, each field written as its
 /// byte length (u64 big-endian) then its bytes, each row preceded by its
 /// field count (F09: no delimiter ambiguity).
@@ -62,6 +62,7 @@ CREATE TABLE IF NOT EXISTS export_job(
   settings TEXT NOT NULL,
   timeout_s INTEGER NOT NULL,
   artifact_root TEXT NOT NULL,
+  out_dir TEXT NOT NULL,
   olean_sha256 TEXT,
   artifact_set_digest TEXT,
   env_digest TEXT,
@@ -457,7 +458,7 @@ impl SyncStore {
         })
     }
 
-    const JOB_COLS: &'static str = "path,module,fingerprint,exporter_sha256,settings,timeout_s,artifact_root,\
+    const JOB_COLS: &'static str = "path,module,fingerprint,exporter_sha256,settings,timeout_s,artifact_root,out_dir,\
         olean_sha256,artifact_set_digest,env_digest,env_modules_json,state,reason,exit_code,records,receipts,\
         shard,shard_sha256,shard_bytes,receipt_file,receipt_sha256,receipt_bytes,\
         receipt_json,stderr_tail,elapsed_ms,attempts,finished_ns";
@@ -467,7 +468,7 @@ impl SyncStore {
         let mut st = self.db.prepare(
             "SELECT path,module,fingerprint,exporter_sha256,settings,timeout_s,artifact_root,olean_sha256,\
              artifact_set_digest,env_digest,env_modules_json,state,shard,shard_sha256,shard_bytes,\
-             receipt_file,receipt_sha256,receipt_bytes,attempts,records FROM export_job",
+             receipt_file,receipt_sha256,receipt_bytes,attempts,records,out_dir,reason FROM export_job",
         )?;
         let mut out = HashMap::new();
         while st.step()? {
@@ -495,6 +496,8 @@ impl SyncStore {
                     receipt_bytes: st.col_opt_i64(17),
                     attempts: st.col_i64(18),
                     records: usize::try_from(st.col_i64(19)).unwrap_or(0),
+                    out_dir: st.col_text(20),
+                    reason: st.col_text(21),
                 },
             );
         }
@@ -584,26 +587,27 @@ impl SyncStore {
         st.bind_text(5, row.settings)?;
         st.bind_i64(6, row.timeout_s)?;
         st.bind_text(7, row.artifact_root)?;
-        st.bind_opt_text(8, row.olean_sha256)?;
-        st.bind_opt_text(9, row.artifact_set_digest)?;
-        st.bind_opt_text(10, row.env_digest)?;
-        st.bind_text(11, &json_str(&row.env_modules)?)?;
-        st.bind_text(12, row.state)?;
-        st.bind_text(13, row.reason)?;
-        st.bind_opt_i64(14, row.exit_code.map(i64::from))?;
-        st.bind_i64(15, row.records as i64)?;
-        st.bind_i64(16, row.receipts as i64)?;
-        st.bind_opt_text(17, row.shard.map(|s| s.rel))?;
-        st.bind_opt_text(18, row.shard.map(|s| s.sha256))?;
-        st.bind_i64(19, row.shard.map_or(0, |s| s.bytes))?;
-        st.bind_opt_text(20, row.receipt.map(|s| s.rel))?;
-        st.bind_opt_text(21, row.receipt.map(|s| s.sha256))?;
-        st.bind_opt_i64(22, row.receipt.map(|s| s.bytes))?;
-        st.bind_opt_text(23, row.receipt_json)?;
-        st.bind_text(24, row.stderr_tail)?;
-        st.bind_i64(25, row.elapsed_ms as i64)?;
-        st.bind_i64(26, row.attempts)?;
-        st.bind_i64(27, row.finished_ns)?;
+        st.bind_text(8, row.out_dir)?;
+        st.bind_opt_text(9, row.olean_sha256)?;
+        st.bind_opt_text(10, row.artifact_set_digest)?;
+        st.bind_opt_text(11, row.env_digest)?;
+        st.bind_text(12, &json_str(&row.env_modules)?)?;
+        st.bind_text(13, row.state)?;
+        st.bind_text(14, row.reason)?;
+        st.bind_opt_i64(15, row.exit_code.map(i64::from))?;
+        st.bind_i64(16, row.records as i64)?;
+        st.bind_i64(17, row.receipts as i64)?;
+        st.bind_opt_text(18, row.shard.map(|s| s.rel))?;
+        st.bind_opt_text(19, row.shard.map(|s| s.sha256))?;
+        st.bind_i64(20, row.shard.map_or(0, |s| s.bytes))?;
+        st.bind_opt_text(21, row.receipt.map(|s| s.rel))?;
+        st.bind_opt_text(22, row.receipt.map(|s| s.sha256))?;
+        st.bind_opt_i64(23, row.receipt.map(|s| s.bytes))?;
+        st.bind_opt_text(24, row.receipt_json)?;
+        st.bind_text(25, row.stderr_tail)?;
+        st.bind_i64(26, row.elapsed_ms as i64)?;
+        st.bind_i64(27, row.attempts)?;
+        st.bind_i64(28, row.finished_ns)?;
         st.step()?;
         Ok(())
     }
@@ -642,11 +646,13 @@ pub struct ExportJobRow {
     pub settings: String,
     pub timeout_s: i64,
     pub artifact_root: String,
+    pub out_dir: String,
     pub olean_sha256: Option<String>,
     pub artifact_set_digest: Option<String>,
     pub env_digest: Option<String>,
     pub env_modules: Vec<String>,
     pub state: String,
+    pub reason: String,
     pub shard: Option<String>,
     pub shard_sha256: Option<String>,
     pub shard_bytes: i64,
@@ -665,6 +671,7 @@ pub struct ExportJobWrite<'a> {
     pub settings: &'a str,
     pub timeout_s: i64,
     pub artifact_root: &'a str,
+    pub out_dir: &'a str,
     pub olean_sha256: Option<&'a str>,
     pub artifact_set_digest: Option<&'a str>,
     pub env_digest: Option<&'a str>,

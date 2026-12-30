@@ -5,9 +5,7 @@
 use aleph_ir::application::corpus_ops::query_declarations;
 use aleph_ir::domain::compress::{compress_under_demand, CompressInput};
 use aleph_ir::domain::detect::{detect_cli_payload, DetectRecord, ExactRational};
-use aleph_ir::domain::generalize::{
-    anti_unify, canonical_condition, AntiUnifyOutcome,
-};
+use aleph_ir::domain::generalize::{anti_unify, canonical_condition, AntiUnifyOutcome};
 use aleph_ir::domain::inventory::{
     canon_module, decide_artifact_reuse, fingerprint_dependencies, parse_git_tree_records,
     DependencyBuild, FingerprintNode, ReuseInputs,
@@ -75,8 +73,18 @@ fn generalize_adversarial_bool_v_binder_escape_bijective_and_budget_boundaries()
     assert_eq!(res_huge.refusal.as_deref(), Some("out-of-scope"));
 
     // 3. Binder escape (`capture`) inside `let` value and `let` body
-    let let_val_capture_l = json!(["lam", 0, nat.clone(), ["let", false, nat.clone(), ["v", 0], c("a")]]);
-    let let_val_capture_r = json!(["lam", 0, nat.clone(), ["let", false, nat.clone(), c("b"), c("a")]]);
+    let let_val_capture_l = json!([
+        "lam",
+        0,
+        nat.clone(),
+        ["let", false, nat.clone(), ["v", 0], c("a")]
+    ]);
+    let let_val_capture_r = json!([
+        "lam",
+        0,
+        nat.clone(),
+        ["let", false, nat.clone(), c("b"), c("a")]
+    ]);
     let AntiUnifyOutcome::Complete(res_lvc) =
         anti_unify(&let_val_capture_l, &let_val_capture_r, false, None).unwrap()
     else {
@@ -88,8 +96,7 @@ fn generalize_adversarial_bool_v_binder_escape_bijective_and_budget_boundaries()
     // 4. Symmetric `--bijective-holes` direction (`f(a, b)` vs `f(c, c)`) must also refuse
     let f_ab = app(app(c("f"), c("a")), c("b"));
     let f_cc = app(app(c("f"), c("c")), c("c"));
-    let AntiUnifyOutcome::Complete(res_sym_bij) =
-        anti_unify(&f_ab, &f_cc, true, None).unwrap()
+    let AntiUnifyOutcome::Complete(res_sym_bij) = anti_unify(&f_ab, &f_cc, true, None).unwrap()
     else {
         panic!("expected refusal on reverse non-bijective holes");
     };
@@ -100,8 +107,7 @@ fn generalize_adversarial_bool_v_binder_escape_bijective_and_budget_boundaries()
     );
 
     // 5. `--max-holes 0`: identical trees succeed with 0 holes; differing trees hit budget (exit 13)
-    let AntiUnifyOutcome::Complete(same_0) =
-        anti_unify(&f_ab, &f_ab, false, Some(0)).unwrap()
+    let AntiUnifyOutcome::Complete(same_0) = anti_unify(&f_ab, &f_ab, false, Some(0)).unwrap()
     else {
         panic!("identical trees should succeed under max_holes=0");
     };
@@ -124,12 +130,17 @@ fn generalize_adversarial_bool_v_binder_escape_bijective_and_budget_boundaries()
 
     // Dependent `True` hypothesis referenced by a later binder must NOT be dropped
     let dep_true = json!([
-        "pi", 0, c("True"),
+        "pi",
+        0,
+        c("True"),
         ["pi", 0, ["@", c("P"), ["v", 0]], ["@", c("Q"), ["v", 1]]]
     ]);
     let canon = canonical_condition(&dep_true, 0).expect("dependent True stays well-scoped");
     assert_eq!(canon.mapping.len(), 2);
-    assert!(canon.mapping[0].is_some(), "referenced True binder must not be dropped");
+    assert!(
+        canon.mapping[0].is_some(),
+        "referenced True binder must not be dropped"
+    );
 }
 
 #[test]
@@ -145,7 +156,12 @@ fn detect_exact_fraction_3_over_2_and_truncation_recall_invariants() {
     let s1 = app(c("A.rare1"), c("A.k1"));
     let s2 = app(c("A.rare2"), c("A.k2"));
     let s3 = app(c("A.rare3"), c("A.k3"));
-    let body_l = json!(["lam", 0, c("X"), app(app(s1.clone(), s2.clone()), s3.clone())]);
+    let body_l = json!([
+        "lam",
+        0,
+        c("X"),
+        app(app(s1.clone(), s2.clone()), s3.clone())
+    ]);
     let body_r = json!(["lam", 0, c("X"), app(app(s3, s2), s1)]);
 
     let recs = vec![

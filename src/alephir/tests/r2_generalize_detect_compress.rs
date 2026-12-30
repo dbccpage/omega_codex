@@ -138,15 +138,31 @@ fn generalize_supplied_control_and_conditions_db_roundtrip() {
 
     let eq0 = json!(["c", [null, "Eq"], [["0"]]]);
     let t_left = json!([
-        "pi", 0, c("Nat"),
-        ["pi", 0, c("Bool"),
-            ["@", ["@", ["@", eq0, c("Bool")], ["v", 0]], ["v", 0]]]
+        "pi",
+        0,
+        c("Nat"),
+        [
+            "pi",
+            0,
+            c("Bool"),
+            ["@", ["@", ["@", eq0, c("Bool")], ["v", 0]], ["v", 0]]
+        ]
     ]);
     let t_right = json!([
-        "pi", 0, c("Bool"),
-        ["pi", 0, c("True"),
-            ["pi", 0, c("Nat"),
-                ["@", ["@", ["@", eq0, c("Bool")], ["v", 2]], ["v", 2]]]]
+        "pi",
+        0,
+        c("Bool"),
+        [
+            "pi",
+            0,
+            c("True"),
+            [
+                "pi",
+                0,
+                c("Nat"),
+                ["@", ["@", ["@", eq0, c("Bool")], ["v", 2]], ["v", 2]]
+            ]
+        ]
     ]);
     assert!(canonical_condition(&t_left, 0).is_ok());
     assert!(transport_certificate(&t_left, &t_right).is_ok());
@@ -243,7 +259,12 @@ fn detect_cli_indexed_budget_and_alias_parity() {
                 "def",
                 0,
                 ty,
-                ["lam", 0, c("X"), ["@", ["@", c("A.alias"), c(&format!("A.tag{i}"))], ["v", 0]]]
+                [
+                    "lam",
+                    0,
+                    c("X"),
+                    ["@", ["@", c("A.alias"), c(&format!("A.tag{i}"))], ["v", 0]]
+                ]
             ])
             .to_string(),
         );
@@ -254,7 +275,12 @@ fn detect_cli_indexed_budget_and_alias_parity() {
                 "def",
                 0,
                 ty,
-                ["lam", 0, c("X"), ["@", ["@", c("A.real"), c(&format!("A.tag{i}"))], ["v", 0]]]
+                [
+                    "lam",
+                    0,
+                    c("X"),
+                    ["@", ["@", c("A.real"), c(&format!("A.tag{i}"))], ["v", 0]]
+                ]
             ])
             .to_string(),
         );
@@ -275,7 +301,10 @@ fn detect_cli_indexed_budget_and_alias_parity() {
     assert!(direct.incomplete);
     assert!(direct.incomplete_recall);
     assert!(!direct.omitted_establishes_inequivalence);
-    assert!(direct.candidate_pairs.iter().any(|p| p.same_body_after_alias));
+    assert!(direct
+        .candidate_pairs
+        .iter()
+        .any(|p| p.same_body_after_alias));
 
     let out_file = dir.join("detect_out.json");
     let cli = Command::new(aleph_ir_bin())
@@ -295,7 +324,8 @@ fn detect_cli_indexed_budget_and_alias_parity() {
         .output()
         .unwrap();
     assert_eq!(cli.status.code(), Some(0));
-    let written: Value = serde_json::from_str(&std::fs::read_to_string(&out_file).unwrap()).unwrap();
+    let written: Value =
+        serde_json::from_str(&std::fs::read_to_string(&out_file).unwrap()).unwrap();
     assert_eq!(written["total_pairs"], 9);
     // Alias-expanded same-body postings retrieve the three alias-equal pairs
     // first; the fourth score unit is charged to a duplicate rare-subterm hit.
@@ -380,8 +410,7 @@ fn compress_cli_raw_envelope_and_strict_budget_exit_codes() {
     assert_eq!(ok_env["payload"]["outcome"], "REPAIRED_WITH_RESIDUAL");
 
     // Also verify library anti_unify sanity
-    let AntiUnifyOutcome::Complete(au) =
-        anti_unify(&c("Nat"), &c("Int"), false, None).unwrap()
+    let AntiUnifyOutcome::Complete(au) = anti_unify(&c("Nat"), &c("Int"), false, None).unwrap()
     else {
         panic!("expected complete");
     };
@@ -392,10 +421,7 @@ fn compress_cli_raw_envelope_and_strict_budget_exit_codes() {
         carrier: vec![json!("a"), json!("b")],
         report: json!({"a": 0, "b": 0}),
         demands: BTreeMap::new(),
-        transitions: Some(BTreeMap::from([(
-            "step".to_owned(),
-            json!({"a": "b"}),
-        )])),
+        transitions: Some(BTreeMap::from([("step".to_owned(), json!({"a": "b"}))])),
         allow_repair: true,
         cost_budget: None,
         missing_policy: "unresolved".to_owned(),
@@ -455,7 +481,10 @@ fn r2_cli_exit_codes_unresolved_envelope_and_errors() {
 
     // 3. detect CLI default EngineEnvelope (exit 0) and malformed JSONL (exit 2)
     let det_row = json!([
-        "out/Aleph/F.lean", "Aleph.f", "def", 0,
+        "out/Aleph/F.lean",
+        "Aleph.f",
+        "def",
+        0,
         ["pi", 0, c("X"), c("X")],
         ["lam", 0, c("X"), ["v", 0]]
     ])
@@ -473,8 +502,18 @@ fn r2_cli_exit_codes_unresolved_envelope_and_errors() {
 
     // 4. generalize transport-cert refusal (exit 11) and unknown --mode (exit 2)
     let eq0 = json!(["c", [null, "Eq"], [["0"]]]);
-    let t_left = json!(["pi", 0, c("Nat"), ["@", ["@", ["@", eq0, c("Nat")], ["v", 0]], ["v", 0]]]);
-    let t_right = json!(["pi", 0, c("Bool"), ["@", ["@", ["@", eq0, c("Bool")], ["v", 0]], ["v", 0]]]);
+    let t_left = json!([
+        "pi",
+        0,
+        c("Nat"),
+        ["@", ["@", ["@", eq0, c("Nat")], ["v", 0]], ["v", 0]]
+    ]);
+    let t_right = json!([
+        "pi",
+        0,
+        c("Bool"),
+        ["@", ["@", ["@", eq0, c("Bool")], ["v", 0]], ["v", 0]]
+    ]);
     let (code, env) = run_stdin(
         &[
             "generalize",

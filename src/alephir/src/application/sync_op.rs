@@ -37,7 +37,7 @@ use crate::domain::inventory::{
     canon_module, fingerprint_dependencies, module_components, FingerprintNode,
     DEPENDENCY_FINGERPRINT_VERSION,
 };
-use crate::infrastructure::owner_lock::{db_lock_path, OwnerLock};
+use crate::infrastructure::owner_lock::{db_lock_path, resolve_db_path, OwnerLock};
 use crate::infrastructure::source_scan::{is_lean_path, read_facts, walk_tree, FileFacts};
 use crate::infrastructure::sync_store::{
     StoredClosure, SyncStore, STATE_DIGEST_ENCODING, SYNC_STORE_SCHEMA,
@@ -231,7 +231,8 @@ pub fn run_sync(cfg: &SyncConfig) -> EngineResult<SyncReport> {
                 .map_err(|e| EngineError::new("io-error", format!("{}: {e}", parent.display())))?;
         }
     }
-    let lock_path = db_lock_path(&cfg.db);
+    let db_path = resolve_db_path(&cfg.db)?;
+    let lock_path = db_lock_path(&db_path);
     let _owner = match OwnerLock::try_acquire(&lock_path, "sync")? {
         Ok(lock) => lock,
         Err(holder) => {
@@ -244,8 +245,8 @@ pub fn run_sync(cfg: &SyncConfig) -> EngineResult<SyncReport> {
             )))
         }
     };
-    let store = SyncStore::open(&cfg.db)?;
-    let db_real = realpath(&cfg.db)?;
+    let store = SyncStore::open(&db_path)?;
+    let db_real = db_path.clone();
     let mut exclude = vec![db_real.clone()];
     for suffix in ["-wal", "-shm", "-journal", ".owner.lock"] {
         let mut s = db_real.clone().into_os_string();

@@ -92,7 +92,10 @@ impl ExactRational {
 
     pub fn new(num: i128, den: i128) -> Result<Self, EngineError> {
         if den == 0 {
-            return Err(EngineError::new("division-by-zero", "rational denominator is zero"));
+            return Err(EngineError::new(
+                "division-by-zero",
+                "rational denominator is zero",
+            ));
         }
         if num == 0 {
             return Ok(Self::zero());
@@ -103,8 +106,9 @@ impl ExactRational {
         let g = gcd_u128(abs_n, abs_d);
         let rn = i128::try_from(abs_n / g)
             .map_err(|_| EngineError::new("arithmetic-overflow", "rational numerator overflow"))?;
-        let rd = i128::try_from(abs_d / g)
-            .map_err(|_| EngineError::new("arithmetic-overflow", "rational denominator overflow"))?;
+        let rd = i128::try_from(abs_d / g).map_err(|_| {
+            EngineError::new("arithmetic-overflow", "rational denominator overflow")
+        })?;
         Ok(Self {
             num: sign * rn,
             den: rd,
@@ -246,7 +250,10 @@ impl DetectRecord {
             });
         }
         let obj = val.as_object().ok_or_else(|| {
-            EngineError::new("malformed-record", "detection record must be object or 6-array")
+            EngineError::new(
+                "malformed-record",
+                "detection record must be object or 6-array",
+            )
         })?;
         let name = obj
             .get("name")
@@ -274,10 +281,7 @@ impl DetectRecord {
                 .and_then(Value::as_i64)
                 .unwrap_or(lp_len);
             let type_tree = obj.get("type_tree").cloned().unwrap_or(Value::Null);
-            let body = obj
-                .get("body_tree")
-                .filter(|v| !v.is_null())
-                .cloned();
+            let body = obj.get("body_tree").filter(|v| !v.is_null()).cloned();
             return Ok(Self {
                 file: obj
                     .get("source_file")
@@ -318,10 +322,7 @@ impl DetectRecord {
             universe_count,
             type_tree,
             body,
-            group: obj
-                .get("group")
-                .and_then(Value::as_str)
-                .map(str::to_owned),
+            group: obj.get("group").and_then(Value::as_str).map(str::to_owned),
             module: obj
                 .get("module")
                 .and_then(Value::as_str)
@@ -551,10 +552,17 @@ fn contains_loose_var(tree: &Value, depth: i64) -> bool {
         };
     }
     let binder_slot = binder_body_position(tag);
-    crate::domain::expr::child_positions(tag).iter().any(|&pos| {
-        let inner = if Some(pos) == binder_slot { depth + 1 } else { depth };
-        arr.get(pos).is_some_and(|child| contains_loose_var(child, inner))
-    })
+    crate::domain::expr::child_positions(tag)
+        .iter()
+        .any(|&pos| {
+            let inner = if Some(pos) == binder_slot {
+                depth + 1
+            } else {
+                depth
+            };
+            arr.get(pos)
+                .is_some_and(|child| contains_loose_var(child, inner))
+        })
 }
 
 /// Child position that sits under one extra binder, if any.
@@ -599,7 +607,9 @@ pub struct HypothesisEntry {
     pub classification: String,
 }
 
-fn binder_summary(binders: &[Binder]) -> Result<(Vec<HypothesisEntry>, Vec<HypothesisEntry>), EngineError> {
+fn binder_summary(
+    binders: &[Binder],
+) -> Result<(Vec<HypothesisEntry>, Vec<HypothesisEntry>), EngineError> {
     let mut hyps = Vec::new();
     let mut restrictions = Vec::new();
     for b in binders {
@@ -652,7 +662,10 @@ pub fn alias_whitelist_from_text(text: &str) -> Result<AliasWhitelist, EngineErr
         let data: Value = serde_json::from_str(stripped)
             .map_err(|e| EngineError::new("invalid-alias-whitelist", e.to_string()))?;
         let obj = data.as_object().ok_or_else(|| {
-            EngineError::new("invalid-alias-whitelist", "whitelist JSON must be an object")
+            EngineError::new(
+                "invalid-alias-whitelist",
+                "whitelist JSON must be an object",
+            )
         })?;
         if let Some(aliases_val) = obj.get("aliases") {
             let aliases_obj = aliases_val.as_object().ok_or_else(|| {
@@ -814,7 +827,11 @@ fn levels_are_empty(levels: Option<&Value>) -> bool {
     }
 }
 
-fn alias_tree_with_levels(alias: &str, target: &Value, occ_levels: &Value) -> Result<Value, EngineError> {
+fn alias_tree_with_levels(
+    alias: &str,
+    target: &Value,
+    occ_levels: &Value,
+) -> Result<Value, EngineError> {
     if levels_are_empty(Some(occ_levels)) {
         return Ok(target.clone());
     }
@@ -894,7 +911,11 @@ fn own_root_subterms(tree: &Value, out: &mut Vec<(Value, usize)>) -> (Value, usi
             let (n2, s2, l2) = own_root_subterms(&arr[2], out);
             let (n3, s3, l3) = own_root_subterms(&arr[3], out);
             let (n4, s4, l4) = under_binder(&arr[4], out);
-            (json!(["let", arr[1], n2, n3, n4]), 1 + s2 + s3 + s4, l2 || l3 || l4)
+            (
+                json!(["let", arr[1], n2, n3, n4]),
+                1 + s2 + s3 + s4,
+                l2 || l3 || l4,
+            )
         }
         "@" if arr.len() >= 3 => {
             let (n1, s1, l1) = own_root_subterms(&arr[1], out);
@@ -944,7 +965,11 @@ fn rebind_one_binder(norm: &Value, local: i64) -> (Value, bool) {
     let mut loose = false;
     for &pos in positions {
         if let Some(child) = arr.get(pos) {
-            let depth = if Some(pos) == binder_slot { local + 1 } else { local };
+            let depth = if Some(pos) == binder_slot {
+                local + 1
+            } else {
+                local
+            };
             let (rebound, l) = rebind_one_binder(child, depth);
             items[pos] = rebound;
             loose |= l;
@@ -1113,7 +1138,8 @@ pub fn subterm_candidate_pairs(
         for a_idx in 0..recs.len() {
             for b_idx in (a_idx + 1)..recs.len() {
                 let pair = (recs[a_idx], recs[b_idx]);
-                if max_pair_budget.is_some_and(|cap| !pair_shared.contains_key(&pair) && pair_shared.len() >= cap)
+                if max_pair_budget
+                    .is_some_and(|cap| !pair_shared.contains_key(&pair) && pair_shared.len() >= cap)
                 {
                     budget_hit = true;
                     break;
@@ -1218,66 +1244,71 @@ fn sequence_matcher_ratio(a_str: &str, b_str: &str) -> f64 {
         }
     }
 
-    let find_longest_match = |alo: usize, ahi: usize, blo: usize, bhi: usize| -> (usize, usize, usize) {
-        let mut besti = alo;
-        let mut bestj = blo;
-        let mut bestsize = 0usize;
-        let mut j2len: HashMap<usize, usize> = HashMap::new();
-        for (i, &ch) in a.iter().enumerate().take(ahi).skip(alo) {
-            let mut newj2len: HashMap<usize, usize> = HashMap::new();
-            if let Some(js) = b2j.get(&ch) {
-                for &j in js {
-                    if j < blo {
-                        continue;
-                    }
-                    if j >= bhi {
-                        break;
-                    }
-                    let k = if j > 0 {
-                        j2len.get(&(j - 1)).copied().unwrap_or(0) + 1
-                    } else {
-                        1
-                    };
-                    newj2len.insert(j, k);
-                    if k > bestsize {
-                        besti = i + 1 - k;
-                        bestj = j + 1 - k;
-                        bestsize = k;
+    let find_longest_match =
+        |alo: usize, ahi: usize, blo: usize, bhi: usize| -> (usize, usize, usize) {
+            let mut besti = alo;
+            let mut bestj = blo;
+            let mut bestsize = 0usize;
+            let mut j2len: HashMap<usize, usize> = HashMap::new();
+            for (i, &ch) in a.iter().enumerate().take(ahi).skip(alo) {
+                let mut newj2len: HashMap<usize, usize> = HashMap::new();
+                if let Some(js) = b2j.get(&ch) {
+                    for &j in js {
+                        if j < blo {
+                            continue;
+                        }
+                        if j >= bhi {
+                            break;
+                        }
+                        let k = if j > 0 {
+                            j2len.get(&(j - 1)).copied().unwrap_or(0) + 1
+                        } else {
+                            1
+                        };
+                        newj2len.insert(j, k);
+                        if k > bestsize {
+                            besti = i + 1 - k;
+                            bestj = j + 1 - k;
+                            bestsize = k;
+                        }
                     }
                 }
+                j2len = newj2len;
             }
-            j2len = newj2len;
-        }
-        while besti > alo
-            && bestj > blo
-            && !popular.contains(&b[bestj - 1])
-            && a[besti - 1] == b[bestj - 1]
-        {
-            besti -= 1;
-            bestj -= 1;
-            bestsize += 1;
-        }
-        while besti + bestsize < ahi
-            && bestj + bestsize < bhi
-            && !popular.contains(&b[bestj + bestsize])
-            && a[besti + bestsize] == b[bestj + bestsize]
-        {
-            bestsize += 1;
-        }
-        while besti > alo && bestj > blo && popular.contains(&b[bestj - 1]) && a[besti - 1] == b[bestj - 1] {
-            besti -= 1;
-            bestj -= 1;
-            bestsize += 1;
-        }
-        while besti + bestsize < ahi
-            && bestj + bestsize < bhi
-            && popular.contains(&b[bestj + bestsize])
-            && a[besti + bestsize] == b[bestj + bestsize]
-        {
-            bestsize += 1;
-        }
-        (besti, bestj, bestsize)
-    };
+            while besti > alo
+                && bestj > blo
+                && !popular.contains(&b[bestj - 1])
+                && a[besti - 1] == b[bestj - 1]
+            {
+                besti -= 1;
+                bestj -= 1;
+                bestsize += 1;
+            }
+            while besti + bestsize < ahi
+                && bestj + bestsize < bhi
+                && !popular.contains(&b[bestj + bestsize])
+                && a[besti + bestsize] == b[bestj + bestsize]
+            {
+                bestsize += 1;
+            }
+            while besti > alo
+                && bestj > blo
+                && popular.contains(&b[bestj - 1])
+                && a[besti - 1] == b[bestj - 1]
+            {
+                besti -= 1;
+                bestj -= 1;
+                bestsize += 1;
+            }
+            while besti + bestsize < ahi
+                && bestj + bestsize < bhi
+                && popular.contains(&b[bestj + bestsize])
+                && a[besti + bestsize] == b[bestj + bestsize]
+            {
+                bestsize += 1;
+            }
+            (besti, bestj, bestsize)
+        };
 
     let mut queue = vec![(0usize, a.len(), 0usize, b.len())];
     let mut matches = 0usize;
@@ -1352,7 +1383,10 @@ pub fn eligible_pair_count(
     mode: &str,
 ) -> Result<usize, EngineError> {
     if !matches!(mode, "cross" | "within" | "all") {
-        return Err(EngineError::new("invalid-mode", format!("unknown mode {mode:?}")));
+        return Err(EngineError::new(
+            "invalid-mode",
+            format!("unknown mode {mode:?}"),
+        ));
     }
     if group_sizes.iter().sum::<usize>() != n {
         return Err(EngineError::new(
@@ -1411,7 +1445,11 @@ impl<'a> CandidateInternal<'a> {
         let sb_self = if self.same_body { 0u8 } else { 1u8 };
         let sb_other = if other.same_body { 0u8 } else { 1u8 };
         let sba_self = if self.same_body_after_alias { 0u8 } else { 1u8 };
-        let sba_other = if other.same_body_after_alias { 0u8 } else { 1u8 };
+        let sba_other = if other.same_body_after_alias {
+            0u8
+        } else {
+            1u8
+        };
         sb_self
             .cmp(&sb_other)
             .then_with(|| sba_self.cmp(&sba_other))
@@ -1502,11 +1540,12 @@ fn candidate_from_pair<'a>(
     if ctx.mode == "within" && ga != gb {
         return Ok(None);
     }
-    let ((left, il), (right, ir)) = if (a.name.as_str(), a.file.as_str()) <= (b.name.as_str(), b.file.as_str()) {
-        ((a, idx_a), (b, idx_b))
-    } else {
-        ((b, idx_b), (a, idx_a))
-    };
+    let ((left, il), (right, ir)) =
+        if (a.name.as_str(), a.file.as_str()) <= (b.name.as_str(), b.file.as_str()) {
+            ((a, idx_a), (b, idx_b))
+        } else {
+            ((b, idx_b), (a, idx_a))
+        };
     let same_body = matches!((&left.body, &right.body), (Some(lb), Some(rb)) if lb == rb);
     let same_alias = matches!(
         (&ctx.expanded_body[il], &ctx.expanded_body[ir]),
@@ -1660,10 +1699,8 @@ fn indexed_bucket_pairs<'a>(
             by_body.entry(tree_key(b)?).or_default().push((idx, rec));
         }
     }
-    let mut body_groups: Vec<(String, Vec<(usize, &'a DetectRecord)>)> = by_body
-        .into_iter()
-        .filter(|(_, v)| v.len() >= 2)
-        .collect();
+    let mut body_groups: Vec<(String, Vec<(usize, &'a DetectRecord)>)> =
+        by_body.into_iter().filter(|(_, v)| v.len() >= 2).collect();
     body_groups.sort_by(|a, b| a.1.len().cmp(&b.1.len()).then_with(|| a.0.cmp(&b.0)));
     for (_, mut members) in body_groups {
         if !state.room() || state.postings >= posting_cap {
@@ -1697,10 +1734,8 @@ fn indexed_bucket_pairs<'a>(
                 }
             }
         }
-        let mut rare_groups: Vec<(String, Vec<(usize, &'a DetectRecord)>)> = posting
-            .into_iter()
-            .filter(|(_, v)| v.len() >= 2)
-            .collect();
+        let mut rare_groups: Vec<(String, Vec<(usize, &'a DetectRecord)>)> =
+            posting.into_iter().filter(|(_, v)| v.len() >= 2).collect();
         rare_groups.sort_by(|a, b| a.1.len().cmp(&b.1.len()).then_with(|| a.0.cmp(&b.0)));
         for (_, mut members) in rare_groups {
             if !state.room() || state.postings >= posting_cap {
@@ -1833,7 +1868,10 @@ fn bucket_pairs<'a>(
     max_postings: Option<usize>,
 ) -> Result<BucketPairsResult<'a>, EngineError> {
     if !matches!(mode, "cross" | "within" | "all") {
-        return Err(EngineError::new("invalid-mode", format!("unknown mode {mode:?}")));
+        return Err(EngineError::new(
+            "invalid-mode",
+            format!("unknown mode {mode:?}"),
+        ));
     }
     let eligible: Vec<&DetectRecord> = records
         .iter()
@@ -1975,7 +2013,8 @@ fn bucket_pairs<'a>(
                 continue;
             }
 
-            let posting_cap = max_postings.unwrap_or_else(|| 64usize.max(score_cap.unwrap_or(0) * 8));
+            let posting_cap =
+                max_postings.unwrap_or_else(|| 64usize.max(score_cap.unwrap_or(0) * 8));
             let (mut built, accounting) = indexed_bucket_pairs(
                 &group,
                 &grouped,
@@ -2157,8 +2196,10 @@ fn relation_info(
     }
     let mut shape = "other";
     if args.len() >= 2 {
-        if let (Some(a1), Some(a2)) = (args[args.len() - 2].as_array(), args[args.len() - 1].as_array())
-        {
+        if let (Some(a1), Some(a2)) = (
+            args[args.len() - 2].as_array(),
+            args[args.len() - 1].as_array(),
+        ) {
             if a1.first().and_then(Value::as_str) == Some("v")
                 && a2.first().and_then(Value::as_str) == Some("v")
                 && a1.len() >= 2
@@ -2214,15 +2255,20 @@ fn classifier_from_iff(
             law: "classification",
             operation: a.head.clone(),
             subject: a.head,
-            direction: format!("{direction_prefix}_eq_{}", if idx == 0 { "left" } else { "right" }),
+            direction: format!(
+                "{direction_prefix}_eq_{}",
+                if idx == 0 { "left" } else { "right" }
+            ),
             substitution: sub,
             signature: a.signature,
         }
         .build()?;
         hit.relation = rel_name;
         hit.relation_signature = rel_sig;
-        hit.extra
-            .insert("relation_shape".to_owned(), Value::String(rel_shape.to_owned()));
+        hit.extra.insert(
+            "relation_shape".to_owned(),
+            Value::String(rel_shape.to_owned()),
+        );
         hits.push(hit);
     }
     Ok(hits)
@@ -2347,9 +2393,15 @@ fn eq_laws(
                                 let ia1 = inner_args[inner_args.len() - 1];
                                 if is_tag(ia2, "v")
                                     && is_tag(ia1, "v")
-                                    && ia2.as_array().and_then(|a| a.get(1)).and_then(Value::as_i64)
+                                    && ia2
+                                        .as_array()
+                                        .and_then(|a| a.get(1))
+                                        .and_then(Value::as_i64)
                                         == Some(u_prev.var)
-                                    && ia1.as_array().and_then(|a| a.get(1)).and_then(Value::as_i64)
+                                    && ia1
+                                        .as_array()
+                                        .and_then(|a| a.get(1))
+                                        .and_then(Value::as_i64)
                                         == Some(u_last.var)
                                 {
                                     let mut sub = BTreeMap::new();
@@ -2440,7 +2492,10 @@ fn eq_laws(
                     if let Some(inner) = unary_var_app(&a_arr[2])? {
                         let decoder_sig = tree_key(&a_arr[1])?;
                         if is_tag(b_tree, "v")
-                            && b_tree.as_array().and_then(|a| a.get(1)).and_then(Value::as_i64)
+                            && b_tree
+                                .as_array()
+                                .and_then(|a| a.get(1))
+                                .and_then(Value::as_i64)
                                 == Some(inner.var)
                         {
                             let mut sub = BTreeMap::new();
@@ -2459,8 +2514,10 @@ fn eq_laws(
                             hit.decoder = Some(dec_head);
                             hit.extra
                                 .insert("decoder_signature".to_owned(), Value::String(decoder_sig));
-                            hit.extra
-                                .insert("recovered".to_owned(), Value::String("identity".to_owned()));
+                            hit.extra.insert(
+                                "recovered".to_owned(),
+                                Value::String("identity".to_owned()),
+                            );
                             hits.push(hit);
                         } else if let Some(q) = unary_var_app(b_tree)? {
                             if q.var == inner.var && q.signature != decoder_sig {
@@ -2487,8 +2544,10 @@ fn eq_laws(
                                     "readout_signature".to_owned(),
                                     Value::String(q.signature),
                                 );
-                                hit.extra
-                                    .insert("recovered".to_owned(), Value::String("readout".to_owned()));
+                                hit.extra.insert(
+                                    "recovered".to_owned(),
+                                    Value::String("readout".to_owned()),
+                                );
                                 hits.push(hit);
                             }
                         }
@@ -3019,7 +3078,11 @@ mod tests {
                     x.clone(),
                     app2(
                         c("Iff"),
-                        json!(["@", ["@", ["@", c("Eq"), x.clone()], ["@", c("A.N"), ["v", 1]]], ["@", c("A.N"), ["v", 0]]]),
+                        json!([
+                            "@",
+                            ["@", ["@", c("Eq"), x.clone()], ["@", c("A.N"), ["v", 1]]],
+                            ["@", c("A.N"), ["v", 0]]
+                        ]),
                         app2(c("A.E"), json!(["v", 1]), json!(["v", 0])),
                     ),
                 ),
@@ -3061,7 +3124,16 @@ mod tests {
             group: None,
             module: String::new(),
         };
-        let payload = detect_cli_payload(&[clf, step, def_a, def_b], "cross", None, None, 4, None, None).unwrap();
+        let payload = detect_cli_payload(
+            &[clf, step, def_a, def_b],
+            "cross",
+            None,
+            None,
+            4,
+            None,
+            None,
+        )
+        .unwrap();
         assert_eq!(payload.total_pairs, 1);
         assert!(!payload.omitted_establishes_inequivalence);
         assert_eq!(payload.law_counts.get("classification"), Some(&1));
@@ -3089,7 +3161,10 @@ mod phase03_domain_tests {
         let a = rat(n, n + 1);
         let b = rat(n + 1, n + 2);
         let d = rat(n + 2, n + 3);
-        assert_eq!((a.num as f64) / (a.den as f64), (b.num as f64) / (b.den as f64));
+        assert_eq!(
+            (a.num as f64) / (a.den as f64),
+            (b.num as f64) / (b.den as f64)
+        );
         assert_ne!(a, b);
         assert_eq!(a.cmp(&b), std::cmp::Ordering::Less);
         assert_eq!(b.cmp(&a), std::cmp::Ordering::Greater);
@@ -3108,7 +3183,10 @@ mod phase03_domain_tests {
         let min = rat(-i128::MAX, 1);
         assert_eq!(big.cmp(&tiny), std::cmp::Ordering::Greater);
         assert_eq!(min.cmp(&tiny), std::cmp::Ordering::Less);
-        assert_eq!(rat(i128::MAX, i128::MAX - 1).cmp(&rat(i128::MAX - 1, i128::MAX - 2)), std::cmp::Ordering::Less);
+        assert_eq!(
+            rat(i128::MAX, i128::MAX - 1).cmp(&rat(i128::MAX - 1, i128::MAX - 2)),
+            std::cmp::Ordering::Less
+        );
         let all = [a, b, d, a2, na, nb, big, tiny, min, ExactRational::zero()];
         for x in &all {
             for y in &all {
@@ -3145,14 +3223,23 @@ mod phase03_domain_tests {
         let (whole2, _) = normalized_subterms_fast(&nested, &mut out2);
         assert_eq!(whole2, nested);
         let norms2: Vec<Value> = out2.iter().map(|(n, _)| n.clone()).collect();
-        assert!(norms2.contains(&json!(["lam", 0, x, ["@", ["v", 0], ["v_free", 0]]])), "{norms2:?}");
-        assert!(norms2.contains(&json!(["@", ["v_free", 0], ["v_free", 1]])), "{norms2:?}");
+        assert!(
+            norms2.contains(&json!(["lam", 0, x, ["@", ["v", 0], ["v_free", 0]]])),
+            "{norms2:?}"
+        );
+        assert!(
+            norms2.contains(&json!(["@", ["v_free", 0], ["v_free", 1]])),
+            "{norms2:?}"
+        );
 
         // let body binds one variable.
         let lt = json!(["let", 0, x, f, ["@", ["v", 0], ["v", 1]]]);
         let mut out3 = Vec::new();
         let (whole3, _) = normalized_subterms_fast(&lt, &mut out3);
-        assert_eq!(whole3, json!(["let", 0, x, f, ["@", ["v", 0], ["v_free", 0]]]));
+        assert_eq!(
+            whole3,
+            json!(["let", 0, x, f, ["@", ["v", 0], ["v_free", 0]]])
+        );
 
         // The same loose subterm at different depths gets one norm; a closed
         // subterm with the same body text gets a different one.
@@ -3167,8 +3254,12 @@ mod phase03_domain_tests {
     // E4: metadata positions are not walked; levels survive tree targets.
     #[test]
     fn e4_expand_aliases_walks_only_expression_children_and_keeps_levels() {
-        let mut wl = AliasWhitelist { mapping: BTreeMap::new(), max_expansions: 32 };
-        wl.mapping.insert("A.alias".to_owned(), json!(["c", name_tree("A.real"), []]));
+        let mut wl = AliasWhitelist {
+            mapping: BTreeMap::new(),
+            max_expansions: 32,
+        };
+        wl.mapping
+            .insert("A.alias".to_owned(), json!(["c", name_tree("A.real"), []]));
         let lv = json!([["param", "u"]]);
         let occ = json!(["c", name_tree("A.alias"), lv]);
         let out = expand_aliases(Some(&occ), &wl, None).unwrap();
@@ -3189,17 +3280,31 @@ mod phase03_domain_tests {
         let lv = json!([["param", "u"]]);
         let other = json!([["zero"]]);
         let occ = json!(["c", name_tree("A.alias"), lv]);
-        let mut wl = AliasWhitelist { mapping: BTreeMap::new(), max_expansions: 32 };
-        wl.mapping.insert("A.alias".to_owned(), json!(["@", ["c", name_tree("A.real"), []], c("K")]));
+        let mut wl = AliasWhitelist {
+            mapping: BTreeMap::new(),
+            max_expansions: 32,
+        };
+        wl.mapping.insert(
+            "A.alias".to_owned(),
+            json!(["@", ["c", name_tree("A.real"), []], c("K")]),
+        );
         let out = expand_aliases(Some(&occ), &wl, None).unwrap();
-        assert_eq!(out.expanded, Some(json!(["@", ["c", name_tree("A.real"), lv], c("K")])));
-        wl.mapping.insert("A.alias".to_owned(), json!(["c", name_tree("A.real"), lv]));
+        assert_eq!(
+            out.expanded,
+            Some(json!(["@", ["c", name_tree("A.real"), lv], c("K")]))
+        );
+        wl.mapping
+            .insert("A.alias".to_owned(), json!(["c", name_tree("A.real"), lv]));
         let same = expand_aliases(Some(&occ), &wl, None).unwrap();
         assert_eq!(same.expanded, Some(json!(["c", name_tree("A.real"), lv])));
-        wl.mapping.insert("A.alias".to_owned(), json!(["c", name_tree("A.real"), other]));
+        wl.mapping.insert(
+            "A.alias".to_owned(),
+            json!(["c", name_tree("A.real"), other]),
+        );
         let err = expand_aliases(Some(&occ), &wl, None).unwrap_err();
         assert_eq!(err.code, "alias-level-conflict");
-        wl.mapping.insert("A.alias".to_owned(), json!(["lam", 0, c("X"), ["v", 0]]));
+        wl.mapping
+            .insert("A.alias".to_owned(), json!(["lam", 0, c("X"), ["v", 0]]));
         let err = expand_aliases(Some(&occ), &wl, None).unwrap_err();
         assert_eq!(err.code, "alias-level-loss");
         let bare = json!(["c", name_tree("A.alias"), []]);
@@ -3220,7 +3325,11 @@ mod phase03_domain_tests {
         assert!(!contains_var(&let_closed));
         let let_open = json!(["let", 0, nat, ["v", 0], ["v", 0]]);
         assert!(contains_var(&let_open));
-        let binders = vec![Binder { position: 0, binder_kind: json!(0), domain: closed }];
+        let binders = vec![Binder {
+            position: 0,
+            binder_kind: json!(0),
+            domain: closed,
+        }];
         let (hyps, restrictions) = binder_summary(&binders).unwrap();
         assert_eq!(hyps[0].classification, "value_or_hypothesis");
         assert!(restrictions.is_empty());
@@ -3245,16 +3354,34 @@ mod phase03_domain_tests {
     fn e3_alias_expansion_participates_in_indexed_bucketing() {
         let x = c("X");
         let recs = vec![
-            def("out/Aleph/F.lean", "Aleph.f", json!(["lam", 0, x, ["@", ["@", c("A.alias"), c("K")], ["v", 0]]])),
-            def("out/Math/G.lean", "Math.g", json!(["lam", 0, x, ["@", ["@", c("A.real"), c("K")], ["v", 0]]])),
-            def("out/Math/A.lean", "Math.a", json!(["lam", 0, x, ["@", ["@", c("B.other"), c("J")], ["v", 0]]])),
+            def(
+                "out/Aleph/F.lean",
+                "Aleph.f",
+                json!(["lam", 0, x, ["@", ["@", c("A.alias"), c("K")], ["v", 0]]]),
+            ),
+            def(
+                "out/Math/G.lean",
+                "Math.g",
+                json!(["lam", 0, x, ["@", ["@", c("A.real"), c("K")], ["v", 0]]]),
+            ),
+            def(
+                "out/Math/A.lean",
+                "Math.a",
+                json!(["lam", 0, x, ["@", ["@", c("B.other"), c("J")], ["v", 0]]]),
+            ),
         ];
-        let mut wl = AliasWhitelist { mapping: BTreeMap::new(), max_expansions: 32 };
+        let mut wl = AliasWhitelist {
+            mapping: BTreeMap::new(),
+            max_expansions: 32,
+        };
         wl.mapping.insert("A.alias".to_owned(), json!("A.real"));
         let res = bucket_pairs(&recs, "cross", Some(1), Some(&wl), 4, None, None).unwrap();
         assert_eq!(res.pairs.len(), 1);
         let p = &res.pairs[0];
-        assert_eq!((p.left.name.as_str(), p.right.name.as_str()), ("Aleph.f", "Math.g"));
+        assert_eq!(
+            (p.left.name.as_str(), p.right.name.as_str()),
+            ("Aleph.f", "Math.g")
+        );
         assert!(p.same_body_after_alias);
         assert!(!p.shared_rare_subterms.is_empty());
     }

@@ -50,8 +50,7 @@ pub fn expected_arity(tag: &str) -> Option<usize> {
 /// `serde_json::Map` uses `BTreeMap` by default (keys sorted lexicographically),
 /// and `arbitrary_precision` keeps big Lean `nat` literals verbatim.
 pub fn canonical_json(value: &Value) -> Result<String, EngineError> {
-    serde_json::to_string(value)
-        .map_err(|e| EngineError::new("serialization-error", e.to_string()))
+    serde_json::to_string(value).map_err(|e| EngineError::new("serialization-error", e.to_string()))
 }
 
 pub(crate) fn sha256_hex(bytes: &[u8]) -> String {
@@ -127,9 +126,7 @@ pub fn conclusion_head(tree: &Value) -> Option<String> {
 fn is_coercion_leaf(name: &str) -> bool {
     let leaf = name.rsplit('.').next().unwrap_or(name);
     leaf.starts_with("inst")
-        || (leaf.starts_with("to")
-            && leaf.len() > 2
-            && leaf.as_bytes()[2].is_ascii_uppercase())
+        || (leaf.starts_with("to") && leaf.len() > 2 && leaf.as_bytes()[2].is_ascii_uppercase())
 }
 
 /// Measure Lean typeclass projection / coercion chain depth (`proj` nesting and `inst*`/`to[A-Z]*` apps).
@@ -144,7 +141,11 @@ pub fn coercion_depth(tree: &Value) -> usize {
             let bonus = match head.as_array() {
                 Some(ha) if ha.first().and_then(Value::as_str) == Some("c") && ha.len() >= 2 => {
                     let n = ir_name_str(&ha[1]);
-                    if is_coercion_leaf(&n) { 1 } else { 0 }
+                    if is_coercion_leaf(&n) {
+                        1
+                    } else {
+                        0
+                    }
                 }
                 _ => 0,
             };
@@ -157,11 +158,9 @@ pub fn coercion_depth(tree: &Value) -> usize {
         Some("lam" | "pi") if arr.len() >= 4 => {
             coercion_depth(&arr[2]).max(coercion_depth(&arr[3]))
         }
-        Some("let") if arr.len() >= 5 => {
-            coercion_depth(&arr[2])
-                .max(coercion_depth(&arr[3]))
-                .max(coercion_depth(&arr[4]))
-        }
+        Some("let") if arr.len() >= 5 => coercion_depth(&arr[2])
+            .max(coercion_depth(&arr[3]))
+            .max(coercion_depth(&arr[4])),
         Some("mdata") if arr.len() >= 2 => coercion_depth(&arr[1]),
         _ => 0,
     }
@@ -540,11 +539,7 @@ fn observe_view(
             if !is_nonneg_int_token(&idx) {
                 return Ok(None);
             }
-            canonical_json(&Value::Array(vec![
-                Value::String("bvar".to_owned()),
-                idx,
-            ]))
-            .map(Some)
+            canonical_json(&Value::Array(vec![Value::String("bvar".to_owned()), idx])).map(Some)
         }
         "c" => {
             let Some(name_raw) = shape.scalars.first() else {
@@ -738,11 +733,12 @@ impl ExprInterner {
         started: Option<Instant>,
         depth: usize,
     ) -> Result<usize, InternStop> {
-        let mut stack: Vec<InternFrame<'_>> = vec![self.intern_enter(tree, budget, started, depth)?];
+        let mut stack: Vec<InternFrame<'_>> =
+            vec![self.intern_enter(tree, budget, started, depth)?];
         loop {
-            let top = stack
-                .last_mut()
-                .ok_or_else(|| InternStop::Error(EngineError::new("corrupt-dag", "empty intern stack")))?;
+            let top = stack.last_mut().ok_or_else(|| {
+                InternStop::Error(EngineError::new("corrupt-dag", "empty intern stack"))
+            })?;
             if top.next < top.child_pos.len() {
                 let pos = top.child_pos[top.next];
                 if pos >= top.arr.len() {
@@ -758,9 +754,9 @@ impl ExprInterner {
                 stack.push(frame);
                 continue;
             }
-            let frame = stack
-                .pop()
-                .ok_or_else(|| InternStop::Error(EngineError::new("corrupt-dag", "empty intern stack")))?;
+            let frame = stack.pop().ok_or_else(|| {
+                InternStop::Error(EngineError::new("corrupt-dag", "empty intern stack"))
+            })?;
             let nid = self.intern_finish(frame, budget)?;
             match stack.last_mut() {
                 Some(parent) => parent.children.push(nid),
@@ -848,7 +844,11 @@ impl ExprInterner {
         })
     }
 
-    fn intern_finish(&mut self, frame: InternFrame<'_>, budget: &Budget) -> Result<usize, InternStop> {
+    fn intern_finish(
+        &mut self,
+        frame: InternFrame<'_>,
+        budget: &Budget,
+    ) -> Result<usize, InternStop> {
         let shape = NodeShape {
             tag: frame.tag.to_owned(),
             scalars: frame.scalars,
@@ -955,7 +955,10 @@ impl ExprInterner {
                         EngineError::new("corrupt-dag", format!("missing child slot at node {id}"))
                     })?;
                     let child = memo.get(&cid).cloned().ok_or_else(|| {
-                        EngineError::new("corrupt-dag", format!("child {cid} not rebuilt before {id}"))
+                        EngineError::new(
+                            "corrupt-dag",
+                            format!("child {cid} not rebuilt before {id}"),
+                        )
                     })?;
                     out.push(child);
                 } else {
@@ -1102,10 +1105,8 @@ mod tests {
         assert_ne!(sg.stripped_type_key, scg.stripped_type_key);
         assert_eq!(sg.coercion_stripped_key, scg.coercion_stripped_key);
 
-        let under: Value = serde_json::from_str(
-            r#"["@",["c",[[null,"HMul"],"hMul"],[]],["v",0]]"#,
-        )
-        .unwrap();
+        let under: Value =
+            serde_json::from_str(r#"["@",["c",[[null,"HMul"],"hMul"],[]],["v",0]]"#).unwrap();
         assert_eq!(
             coercion_stripped_type(&under),
             json!(["@", ["op_bin"], ["v", 0]])
@@ -1121,4 +1122,3 @@ mod tests {
         assert_eq!(coercion_depth(&tree), 2);
     }
 }
-

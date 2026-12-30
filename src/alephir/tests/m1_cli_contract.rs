@@ -9,9 +9,7 @@ fn aleph_ir_bin() -> PathBuf {
 
 fn run_cli(args: &[&str], stdin_data: Option<&str>) -> (i32, Value, String) {
     let mut cmd = Command::new(aleph_ir_bin());
-    cmd.args(args)
-        .stdout(Stdio::piped())
-        .stderr(Stdio::piped());
+    cmd.args(args).stdout(Stdio::piped()).stderr(Stdio::piped());
     if stdin_data.is_some() {
         cmd.stdin(Stdio::piped());
     } else {
@@ -31,8 +29,9 @@ fn run_cli(args: &[&str], stdin_data: Option<&str>) -> (i32, Value, String) {
         let code = output.status.code().expect("exit code");
         let stdout = String::from_utf8(output.stdout).expect("utf8 stdout");
         let stderr = String::from_utf8(output.stderr).expect("utf8 stderr");
-        let parsed: Value = serde_json::from_str(stdout.trim())
-            .unwrap_or_else(|e| panic!("invalid stdout JSON: {e}\nstdout={stdout}\nstderr={stderr}"));
+        let parsed: Value = serde_json::from_str(stdout.trim()).unwrap_or_else(|e| {
+            panic!("invalid stdout JSON: {e}\nstdout={stdout}\nstderr={stderr}")
+        });
         return (code, parsed, stderr);
     }
 
@@ -84,7 +83,12 @@ fn cli_preserves_engine_envelope_and_exit_codes() {
 
     // Exit 2: EngineError on malformed JSON and CLI usage errors
     for (label, args, stdin_data, expected_err) in [
-        ("malformed-json", vec!["dag-stats", "-"], Some("{not-json\n"), "malformed-json"),
+        (
+            "malformed-json",
+            vec!["dag-stats", "-"],
+            Some("{not-json\n"),
+            "malformed-json",
+        ),
         ("unknown-subcmd", vec!["no-such-command"], None, "usage"),
         ("missing-flag", vec!["dag-stats"], None, "usage"),
     ] {
@@ -92,7 +96,10 @@ fn cli_preserves_engine_envelope_and_exit_codes() {
         assert_eq!(code, 2, "expected exit 2 for {label}, got {v}");
         assert_eq!(v["schema"], "aleph_ir.engine_result/v1");
         assert_eq!(v["authority_effect"], "None");
-        assert!(v.get("outcome").is_none(), "EngineError should not carry outcome: {v}");
+        assert!(
+            v.get("outcome").is_none(),
+            "EngineError should not carry outcome: {v}"
+        );
         assert_eq!(v["error"]["code"], expected_err);
     }
 }
@@ -184,7 +191,10 @@ fn cli_ingest_and_query_roundtrip_via_sqlite_ffi() {
     // ALEPHIR_REFACTOR_002 F05: a malformed (string) schema_version is
     // refused, never defaulted to v1 as this fixture used to rely on.
     let bad_version = decl_jsonl.replace("\"schema_version\":1,", "\"schema_version\":\"1.0\",");
-    let (code, v, _) = run_cli(&["ingest", "--db", db_str, "--input", "-"], Some(&bad_version));
+    let (code, v, _) = run_cli(
+        &["ingest", "--db", db_str, "--input", "-"],
+        Some(&bad_version),
+    );
     assert_eq!(code, 2, "string schema_version must be refused: {v}");
     assert_eq!(v["error"]["code"], "unsupported-record-schema");
 

@@ -133,7 +133,9 @@ fn parse_table(
         }
         return Ok(out);
     }
-    Err(format!("{what} must be a JSON object or [key, value] pair array"))
+    Err(format!(
+        "{what} must be a JSON object or [key, value] pair array"
+    ))
 }
 
 fn parse_transition_table(
@@ -562,7 +564,9 @@ pub fn refine_partition_indexed(
                     .ok_or_else(|| {
                         EngineError::new(
                             "refinement-invariant",
-                            format!("split has no distinguishing word for {left_rep} vs {right_rep}"),
+                            format!(
+                                "split has no distinguishing word for {left_rep} vs {right_rep}"
+                            ),
                         )
                     })?;
                     word_cache.insert(pair_key, computed.clone());
@@ -734,7 +738,12 @@ pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt
 
     let mut dem_tbls: Vec<(String, Vec<Value>)> = Vec::with_capacity(input.demands.len());
     for (dname, dval) in &input.demands {
-        match parse_table(&input.carrier, &carrier_keys, dval, &format!("demand {dname:?}")) {
+        match parse_table(
+            &input.carrier,
+            &carrier_keys,
+            dval,
+            &format!("demand {dname:?}"),
+        ) {
             Ok(t) => dem_tbls.push((dname.clone(), t)),
             Err(detail) => {
                 return Ok(CompressionReceipt {
@@ -769,7 +778,10 @@ pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt
     let mut trans_tbls: Vec<(String, Vec<usize>)> = Vec::new();
     let mut missing_filled: BTreeMap<String, usize> = BTreeMap::new();
     if let Some(ref trans_map) = input.transitions {
-        if !matches!(input.missing_policy.as_str(), "reject" | "self_loop" | "unresolved") {
+        if !matches!(
+            input.missing_policy.as_str(),
+            "reject" | "self_loop" | "unresolved"
+        ) {
             let detail = format!("unknown missing_policy: {:?}", input.missing_policy);
             return Ok(CompressionReceipt {
                 schema: COMPRESSION_RECEIPT_SCHEMA.to_owned(),
@@ -800,7 +812,8 @@ pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt
             "reject"
         };
         for (tname, tval) in trans_map {
-            match parse_transition_table(&input.carrier, &carrier_keys, tval, tname, refine_policy) {
+            match parse_transition_table(&input.carrier, &carrier_keys, tval, tname, refine_policy)
+            {
                 Ok((tbl, filled)) => {
                     if filled > 0 {
                         missing_filled.insert(tname.clone(), filled);
@@ -809,7 +822,10 @@ pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt
                 }
                 Err(detail) => {
                     let is_outside = detail.contains("lies outside the carrier");
-                    if input.missing_policy == "unresolved" && !is_outside && detail.contains("partial") {
+                    if input.missing_policy == "unresolved"
+                        && !is_outside
+                        && detail.contains("partial")
+                    {
                         return Ok(CompressionReceipt {
                             schema: COMPRESSION_RECEIPT_SCHEMA.to_owned(),
                             authority_effect: "None".to_owned(),
@@ -998,7 +1014,8 @@ pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt
         }
     }
 
-    let recheck = find_obstructions_indexed(&input.carrier, &repaired_report, &dem_tbls, &trans_tbls)?;
+    let recheck =
+        find_obstructions_indexed(&input.carrier, &repaired_report, &dem_tbls, &trans_tbls)?;
     if !recheck.counterexamples.is_empty() {
         let re_w = serde_json::to_value(&recheck.counterexamples[0])
             .map_err(|e| EngineError::new("serialization-error", e.to_string()))?;
@@ -1208,7 +1225,11 @@ mod phase03_compress_tests {
         for bad in [f64::NAN, f64::INFINITY, f64::NEG_INFINITY] {
             let r = compress_under_demand(&obstructed(Some(bad))).unwrap();
             assert_eq!(r.outcome, "REFUSED", "budget {bad}");
-            assert_eq!(witness_code(&r).as_deref(), Some("invalid-cost-budget"), "budget {bad}");
+            assert_eq!(
+                witness_code(&r).as_deref(),
+                Some("invalid-cost-budget"),
+                "budget {bad}"
+            );
             assert_eq!(r.repair_cost, None);
         }
         let r = compress_under_demand(&obstructed(Some(-1.0))).unwrap();

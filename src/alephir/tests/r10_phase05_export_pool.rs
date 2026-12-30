@@ -72,6 +72,8 @@ while [ $# -gt 2 ]; do shift; done
 MOD="$1"; FILE="$2"
 [ -n "$FAKE_LOG" ] && echo "$MOD" >> "$FAKE_LOG"
 [ -n "$FAKE_SLEEP" ] && sleep "$FAKE_SLEEP"
+# Review P1: rebuild a dependency after the exporter has read it.
+[ -n "$FAKE_MUTATE" ] && [ "$MOD" = "$FAKE_MUTATE_MOD" ] && echo "rebuilt during export" > "$FAKE_MUTATE"
 [ -n "$FAKE_FAIL_ALL" ] && { echo "forced failure" >&2; exit 1; }
 case "$MOD" in
   *Bad*) echo "boom" >&2; exit 1 ;;
@@ -373,7 +375,7 @@ fn rebuilt_olean_with_same_bytes_is_rehashed_not_reexported() {
     assert_eq!(num(&v, "current_skipped"), 2, "{v}");
     assert_eq!(calls(&fx), base);
     // Different bytes: M0 and its loader M1 re-exported.
-    fs::write(&olean, b"olean M0 rebuilt").unwrap();
+    write_old(&olean, "olean M0 rebuilt");
     let (_, v) = pool(&fx, &[], "");
     assert_eq!(num(&v, "exported"), 2, "{v}");
     assert_eq!(calls(&fx), base + 2);
@@ -795,7 +797,7 @@ fn f05_simultaneous_pools_never_interleave_and_killed_owner_recovers() {
     assert_eq!(calls(&fx), 8, "each module exported exactly once");
 
     // Kill the owner mid-run; the next invocation takes over.
-    fs::write(fx.oleans.join("Forest/M0.olean"), "olean M0 v2").unwrap();
+    write_old(&fx.oleans.join("Forest/M0.olean"), "olean M0 v2");
     let mut child = command(&fx, &refs, &[("FAKE_SLEEP", "2")])
         .stdout(Stdio::null())
         .spawn()
@@ -855,4 +857,148 @@ fn f08_changed_timeout_retries_failed_jobs() {
     let (_, v) = pool(&fx, &["--timeout-s", "900"], "");
     assert_eq!(p(&v)["reexport_reasons"]["timeout-changed"], 1, "{v}");
     assert_eq!(calls(&fx), base + 1);
+}
+
+// Second review of 2abc14bf (four findings). Each control fails on
+// 2abc14bf and passes after the repair.
+
+/// P1: a dependency rebuilt while the exporter runs leaves no `done` row:
+/// the job fails `artifact-changed-during-export` and the next run
+/// re-exports it, also in strict mode.
+#[test]
+fn r2_p1_dependency_rebuilt_during_export_is_not_marked_current() {
+    let fx = fixture(&["M0", "M1"]);
+    sync(&fx);
+    let dep = fx.oleans.join("Forest/M0.olean");
+    let (code, v) = pool_env(
+        &fx,
+        &["--prefix", "Forest/M1"],
+        &[
+            ("FAKE_MUTATE", dep.to_str().unwrap()),
+            ("FAKE_MUTATE_MOD", "Forest.M1"),
+        ],
+    );
+    assert_eq!(code, 0, "{v}");
+    assert_eq!(p(&v)["failed"]["artifact-changed-during-export"], 1, "{v}");
+    assert_eq!(shard_files(&fx.out), 0, "no shard from the old bytes");
+    // Time passes: the rebuilt dependency is now older than any new export.
+    set_old(&dep);
+    let base = calls(&fx);
+    let (code, v) = pool(&fx, &["--prefix", "Forest/M1", "--verify-artifacts"], "");
+    assert_eq!(code, 0, "{v}");
+    assert_eq!(num(&v, "exported"), 1, "{v}");
+    assert_eq!(
+        p(&v)["reexport_reasons"]["previous-artifact-changed-during-export"],
+        1,
+        "{v}"
+    );
+    assert_eq!(calls(&fx), base + 1);
+    let (_, v) = pool(&fx, &["--prefix", "Forest/M1", "--verify-artifacts"], "");
+    assert_eq!(num(&v, "current_skipped"), 1, "{v}");
+}
+
+/// P2: a symlink to the database derives the same owner lock.
+#[test]
+fn r2_p2_symlinked_database_shares_the_owner_lock() {
+    let fx = fixture(&EIGHT);
+    sync(&fx);
+    let link = fx.root.join("alias.db");
+    std::os::unix::fs::symlink(&fx.db, &link).unwrap();
+    let args = pool_args(&fx, &fx.out, &[]);
+    let refs: Vec<&str> = args.iter().map(String::as_str).collect();
+    let mut owner = command(&fx, &refs, &[("FAKE_SLEEP", "1")])
+        .stdout(Stdio::null())
+        .spawn()
+        .unwrap();
+    std::thread::sleep(Duration::from_millis(400));
+    let via_link = [
+        "sync",
+        "--root",
+        fx.src.to_str().unwrap(),
+        "--db",
+        link.to_str().unwrap(),
+    ];
+    let (code, v) = run_env(&via_link, &fx, &[]);
+    let _ = owner.wait();
+    assert_eq!(code, 11, "sync through the symlink must refuse: {v}");
+    assert_eq!(p(&v)["code"], "store-busy", "{v}");
+    // Once free, the alias works and is the same database.
+    let (code, v) = run_env(&via_link, &fx, &[]);
+    assert_eq!(code, 0, "{v}");
+    assert_eq!(num(&v, "files_read"), 0, "{v}");
+}
+
+/// P2: job rows are bound to the output directory that owns their files,
+/// so switching `--out` and back leaves no shard of a deleted module.
+#[test]
+fn r2_p2_switching_output_directories_leaves_no_stale_shards() {
+    let fx = fixture(&["M0", "M1"]);
+    sync(&fx);
+    let a = fx.out.clone();
+    let b = fx.root.join("out_b");
+    assert_eq!(pool(&fx, &[], "").0, 0);
+    assert_eq!(shard_files(&a), 2);
+    fs::remove_file(fx.src.join("Forest/M1.lean")).unwrap();
+    sync(&fx);
+    let args = pool_args(&fx, &b, &[]);
+    let refs: Vec<&str> = args.iter().map(String::as_str).collect();
+    let (code, v) = run_env(&refs, &fx, &[]);
+    assert_eq!(code, 0, "{v}");
+    assert_eq!(num(&v, "stale_jobs_removed"), 1, "{v}");
+    assert_eq!(p(&v)["reexport_reasons"]["out-dir-changed"], 1, "{v}");
+    assert_eq!(shard_files(&b), 1);
+    let (code, v) = pool(&fx, &[], "");
+    assert_eq!(code, 0, "{v}");
+    assert_eq!(shard_files(&a), 1, "only M0 in A: {v}");
+    assert_eq!(shard_files(&b), 0, "M0 moved back to A: {v}");
+    assert_eq!(
+        files_with(&a, &|p| p.to_string_lossy().ends_with(".receipt.json")),
+        1
+    );
+}
+
+/// P2: a shard and receipt published by a run that died before its job
+/// row was written are removed on recovery once nothing names them. The
+/// crash state is planted: final files under `shards/` with no row.
+#[test]
+fn r2_p2_files_orphaned_by_a_crash_are_reconciled() {
+    let fx = fixture(&["M0", "M1"]);
+    sync(&fx);
+    assert_eq!(pool(&fx, &["--prefix", "Forest/M0"], "").0, 0);
+    let shard = shard_of(&fx, "Forest/M1.lean");
+    fs::create_dir_all(shard.parent().unwrap()).unwrap();
+    fs::write(&shard, "{\"module\":\"Forest.M1\"}\n").unwrap();
+    fs::write(receipt_of(&fx, "Forest/M1.lean"), "{}\n").unwrap();
+    fs::remove_file(fx.src.join("Forest/M1.lean")).unwrap();
+    sync(&fx);
+    let (code, v) = pool(&fx, &[], "");
+    assert_eq!(code, 0, "{v}");
+    assert_eq!(num(&v, "orphan_files_removed"), 2, "{v}");
+    assert!(!shard.exists() && !receipt_of(&fx, "Forest/M1.lean").exists());
+    assert_eq!(shard_files(&fx.out), 1);
+}
+
+/// The orphan sweep is safe only if one database owns an output
+/// directory: a second database refuses it.
+#[test]
+fn r2_output_directory_belongs_to_one_database() {
+    let fx = fixture(&["M0"]);
+    sync(&fx);
+    assert_eq!(pool(&fx, &[], "").0, 0);
+    let other = fx.root.join("other.db");
+    let s = [
+        "sync",
+        "--root",
+        fx.src.to_str().unwrap(),
+        "--db",
+        other.to_str().unwrap(),
+    ];
+    assert_eq!(run_env(&s, &fx, &[]).0, 0);
+    let mut args = pool_args(&fx, &fx.out, &[]);
+    args[2] = other.to_str().unwrap().into();
+    let refs: Vec<&str> = args.iter().map(String::as_str).collect();
+    let (code, v) = run_env(&refs, &fx, &[]);
+    assert_eq!(code, 11, "{v}");
+    assert_eq!(p(&v)["code"], "export-out-foreign", "{v}");
+    assert_eq!(shard_files(&fx.out), 1, "nothing removed");
 }

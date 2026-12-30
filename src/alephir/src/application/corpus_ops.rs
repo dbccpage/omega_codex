@@ -8,12 +8,14 @@ use crate::domain::expr::{
     REPRESENTATION_VERSION,
 };
 use crate::domain::ir_keys::{
-    exact_key, head_constant, is_sha256, record_dep_pairs, skeleton_key, type_key,
-    BackfillReport, DeclarationDetail, DeclarationSummary, DepEdge, DepNodeInfo, DepQueryReport,
+    exact_key, head_constant, is_sha256, record_dep_pairs, skeleton_key, type_key, BackfillReport,
+    DeclarationDetail, DeclarationSummary, DepEdge, DepNodeInfo, DepQueryReport,
     FamilyAnalysisReport, IngestConfig, IngestReport, QueryFilter, BUILD_SCOPE_PREFIX,
     CORPUS_CONTRACT_VERSION, SCHEMA_VERSION,
 };
-use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH, read_bounded_line, LineRead};
+use crate::infrastructure::jsonl::{
+    parse_json_bounded, read_bounded_line, LineRead, MAX_JSON_DEPTH,
+};
 use crate::infrastructure::sqlite_ffi::TxGuard;
 use crate::infrastructure::store::{
     indexed_dep_pairs, persist_interned_subtree, reconcile_deps, recorded_dep_pairs, BoundedLru,
@@ -113,7 +115,12 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         match read_res {
             LineRead::Eof => break,
             LineRead::TooLong(n) => {
-                budget_stop!("max_record_bytes", cfg.budget.max_record_bytes.unwrap_or(0) as u64, total_expr_visits, input_bytes_read.saturating_add(n));
+                budget_stop!(
+                    "max_record_bytes",
+                    cfg.budget.max_record_bytes.unwrap_or(0) as u64,
+                    total_expr_visits,
+                    input_bytes_read.saturating_add(n)
+                );
             }
             LineRead::Line(()) => {}
         }
@@ -121,7 +128,12 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         hasher.update(&line_buf);
         if let Some(limit) = cfg.budget.max_input_bytes {
             if input_bytes_read > limit {
-                budget_stop!("max_input_bytes", limit as u64, total_expr_visits, input_bytes_read);
+                budget_stop!(
+                    "max_input_bytes",
+                    limit as u64,
+                    total_expr_visits,
+                    input_bytes_read
+                );
             }
         }
         let line = std::str::from_utf8(&line_buf)
@@ -132,7 +144,12 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         }
         if let Some(limit) = cfg.budget.max_decls {
             if seen >= limit {
-                budget_stop!("max_decls", limit as u64, total_expr_visits, input_bytes_read);
+                budget_stop!(
+                    "max_decls",
+                    limit as u64,
+                    total_expr_visits,
+                    input_bytes_read
+                );
             }
         }
         let json_limit = cfg
@@ -140,8 +157,9 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             .max_expr_depth
             .map(|d| d.saturating_add(16))
             .unwrap_or(MAX_JSON_DEPTH);
-        let row: Value = parse_json_bounded(trimmed, json_limit)
-            .map_err(|e| EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail)))?;
+        let row: Value = parse_json_bounded(trimmed, json_limit).map_err(|e| {
+            EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail))
+        })?;
         let obj = row.as_object().ok_or_else(|| {
             EngineError::new(
                 "malformed-record",
@@ -159,8 +177,10 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         // engine does not know; a public-stub record is stored as kind
         // "unresolved", never as the "axiom" its stub claims.
         // Same contract as Python `check_record_schema` (shared cases file).
-        let schema_version = crate::domain::export_record::check_record_schema(obj)
-            .map_err(|e| EngineError::new("unsupported-record-schema", format!("line {line_idx}: {e}")))?;
+        let schema_version =
+            crate::domain::export_record::check_record_schema(obj).map_err(|e| {
+                EngineError::new("unsupported-record-schema", format!("line {line_idx}: {e}"))
+            })?;
         let kind_status = obj.get("kind_status").and_then(Value::as_str);
         let kind = if schema_version == 2 && kind_status != Some("extracted") {
             "unresolved"
@@ -170,7 +190,12 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         let level_params: Vec<String> = obj
             .get("level_params")
             .and_then(Value::as_array)
-            .map(|a| a.iter().filter_map(Value::as_str).map(str::to_owned).collect())
+            .map(|a| {
+                a.iter()
+                    .filter_map(Value::as_str)
+                    .map(str::to_owned)
+                    .collect()
+            })
             .unwrap_or_default();
         let universe_count = obj
             .get("universe_count")
@@ -208,7 +233,12 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             Ok(id) => id,
             Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
             Err(InternStop::BudgetHit(bk, lim)) => {
-                budget_stop!(bk, lim, total_expr_visits + decl_interner.total_visits(), input_bytes_read);
+                budget_stop!(
+                    bk,
+                    lim,
+                    total_expr_visits + decl_interner.total_visits(),
+                    input_bytes_read
+                );
             }
             Err(InternStop::Error(e)) => return Err(e),
         };
@@ -217,7 +247,12 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                 Ok(id) => Some(id),
                 Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
                 Err(InternStop::BudgetHit(bk, lim)) => {
-                    budget_stop!(bk, lim, total_expr_visits + decl_interner.total_visits(), input_bytes_read);
+                    budget_stop!(
+                        bk,
+                        lim,
+                        total_expr_visits + decl_interner.total_visits(),
+                        input_bytes_read
+                    );
                 }
                 Err(InternStop::Error(e)) => return Err(e),
             }
@@ -364,10 +399,15 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                 let previous_deps = recorded_dep_pairs(&stmts.sel_existing_decl.col_text(1));
                 stmts.sel_existing_decl.reset()?;
                 if let Some(previous_deps) = previous_deps {
-                    if deps.as_ref().is_some_and(|incoming| incoming != &previous_deps) {
+                    if deps
+                        .as_ref()
+                        .is_some_and(|incoming| incoming != &previous_deps)
+                    {
                         return Err(EngineError::new(
                             "conflicting-dependency-record",
-                            format!("line {line_idx}: dependency record changed for {module}::{name}"),
+                            format!(
+                                "line {line_idx}: dependency record changed for {module}::{name}"
+                            ),
                         ));
                     }
                     deps = Some(previous_deps);
@@ -392,7 +432,9 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             let sig = compute_structural_sig(type_tree)?;
             stmts.ins_sig.reset()?;
             stmts.ins_sig.bind_i64(1, decl_id)?;
-            stmts.ins_sig.bind_opt_text(2, sig.conclusion_head.as_deref())?;
+            stmts
+                .ins_sig
+                .bind_opt_text(2, sig.conclusion_head.as_deref())?;
             stmts.ins_sig.bind_i64(3, sig.pi_depth as i64)?;
             stmts.ins_sig.bind_i64(4, sig.coercion_depth as i64)?;
             stmts.ins_sig.bind_text(5, &sig.stripped_type_key)?;
@@ -509,11 +551,7 @@ pub fn inspect_declaration(
         Some(bid) => Some(store.resolve_expr(bid)?),
         None => None,
     };
-    let recomputed_exact = exact_key(
-        row.summary.universe_count,
-        &type_tree,
-        body_tree.as_ref(),
-    )?;
+    let recomputed_exact = exact_key(row.summary.universe_count, &type_tree, body_tree.as_ref())?;
     let verified_round_trip = recomputed_exact == row.summary.exact_key;
 
     Ok(MathematicalOutcome::Accepted(DeclarationDetail {
@@ -565,7 +603,9 @@ pub fn query_deps(
     max_depth: usize,
     max_nodes: usize,
 ) -> EngineResult<DepQueryReport> {
-    query_deps_scoped(db_path, name, direction, max_depth, max_nodes, None, None, None)
+    query_deps_scoped(
+        db_path, name, direction, max_depth, max_nodes, None, None, None,
+    )
 }
 
 struct DepGraphState {
@@ -592,7 +632,9 @@ fn admit_edge(
             state.boundary_edges_omitted += 1;
             return;
         }
-        state.visited.insert(neighbor.node_id.clone(), neighbor.clone());
+        state
+            .visited
+            .insert(neighbor.node_id.clone(), neighbor.clone());
         state.frontier.push_back((neighbor.clone(), depth + 1));
     }
     let (from_name, to_name) = if direction == "forward" {
@@ -687,7 +729,15 @@ pub fn query_deps_scoped(
         }
         if direction == "forward" {
             for (neighbor, slot) in cursor.forward_neighbors(&cur)? {
-                admit_edge(direction, bound_nodes, &mut state, &cur, neighbor, slot, depth);
+                admit_edge(
+                    direction,
+                    bound_nodes,
+                    &mut state,
+                    &cur,
+                    neighbor,
+                    slot,
+                    depth,
+                );
             }
         } else {
             let (neighbors, ambiguous) = cursor.reverse_neighbors(&cur, package, toolchain)?;
@@ -696,7 +746,15 @@ pub fn query_deps_scoped(
                 continue;
             }
             for (neighbor, slot) in neighbors {
-                admit_edge(direction, bound_nodes, &mut state, &cur, neighbor, slot, depth);
+                admit_edge(
+                    direction,
+                    bound_nodes,
+                    &mut state,
+                    &cur,
+                    neighbor,
+                    slot,
+                    depth,
+                );
             }
         }
     }
@@ -887,14 +945,22 @@ mod tests {
         let corpus = format!("{stub}\n{real_ax}\n");
         let out = ingest_jsonl(Cursor::new(corpus), &cfg(&db_path)).expect("no engine error");
         assert!(matches!(out, MathematicalOutcome::Accepted(_)), "{out:?}");
-        let kind_hits = |kind: &str| {
-            match query_declarations(&db_path, &QueryFilter {
-                name: None, module: Some("M".to_owned()), contains: None,
-                exact_key: None, type_key: None, kind: Some(kind.to_owned()), limit: 10,
-            }).expect("no engine error") {
-                MathematicalOutcome::Accepted(h) => h.into_iter().map(|h| h.name).collect::<Vec<_>>(),
-                other => panic!("expected hits, got {other:?}"),
-            }
+        let kind_hits = |kind: &str| match query_declarations(
+            &db_path,
+            &QueryFilter {
+                name: None,
+                module: Some("M".to_owned()),
+                contains: None,
+                exact_key: None,
+                type_key: None,
+                kind: Some(kind.to_owned()),
+                limit: 10,
+            },
+        )
+        .expect("no engine error")
+        {
+            MathematicalOutcome::Accepted(h) => h.into_iter().map(|h| h.name).collect::<Vec<_>>(),
+            other => panic!("expected hits, got {other:?}"),
         };
         assert_eq!(kind_hits("unresolved"), vec!["M.pubThm".to_owned()]);
         assert_eq!(kind_hits("axiom"), vec!["M.realAx".to_owned()]);
@@ -907,10 +973,14 @@ mod tests {
         let mut odd = real_ax.clone();
         odd["kind_status"] = json!("guessed");
         let odd = odd.to_string();
-        let err = ingest_jsonl(Cursor::new(odd), &cfg(&db_path)).expect_err("unknown kind_status refused");
+        let err = ingest_jsonl(Cursor::new(odd), &cfg(&db_path))
+            .expect_err("unknown kind_status refused");
         assert_eq!(err.code, "unsupported-record-schema");
         let mut unversioned = real_ax.clone();
-        unversioned.as_object_mut().unwrap().remove("schema_version");
+        unversioned
+            .as_object_mut()
+            .unwrap()
+            .remove("schema_version");
         let err = ingest_jsonl(Cursor::new(unversioned.to_string()), &cfg(&db_path))
             .expect_err("v2-shaped record without schema_version refused, not defaulted to v1");
         assert_eq!(err.code, "unsupported-record-schema");
@@ -956,10 +1026,8 @@ mod tests {
 
     #[test]
     fn decl_dep_structural_sig_analyze_families_and_query_deps() {
-        let dir = std::env::temp_dir().join(format!(
-            "aleph_ir_families_test_{}",
-            std::process::id()
-        ));
+        let dir =
+            std::env::temp_dir().join(format!("aleph_ir_families_test_{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&dir);
         std::fs::create_dir_all(&dir).unwrap();
         let db_path = dir.join("fam.sqlite");
@@ -1059,10 +1127,8 @@ mod tests {
 
     #[test]
     fn legacy_v4_db_migration_and_backfill_is_idempotent() {
-        let dir = std::env::temp_dir().join(format!(
-            "aleph_ir_backfill_test_{}",
-            std::process::id()
-        ));
+        let dir =
+            std::env::temp_dir().join(format!("aleph_ir_backfill_test_{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&dir);
         std::fs::create_dir_all(&dir).unwrap();
         let db_path = dir.join("legacy_v4.sqlite");
@@ -1114,10 +1180,8 @@ mod tests {
 
     #[test]
     fn query_deps_distinguishes_resolved_stale_and_external_missing() {
-        let dir = std::env::temp_dir().join(format!(
-            "aleph_ir_dep_status_test_{}",
-            std::process::id()
-        ));
+        let dir =
+            std::env::temp_dir().join(format!("aleph_ir_dep_status_test_{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&dir);
         std::fs::create_dir_all(&dir).unwrap();
         let db_path = dir.join("statuses.sqlite");
@@ -1682,4 +1746,3 @@ mod tests {
         let _ = std::fs::remove_dir_all(&dir);
     }
 }
-

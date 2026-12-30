@@ -48,7 +48,7 @@ use crate::domain::inventory::module_components;
 use crate::infrastructure::export_runner::{
     receipt_path_of, run_export_job, ExportJob, ExportSettings, JobResult, JobState,
 };
-use crate::infrastructure::owner_lock::{db_lock_path, out_lock_path, OwnerLock};
+use crate::infrastructure::owner_lock::{db_lock_path, out_lock_path, resolve_db_path, OwnerLock};
 use crate::infrastructure::source_scan::mtime_ns;
 use crate::infrastructure::sync_store::{
     CachedArtifact, ExportJobRow, ExportJobWrite, Publication, PublishedFile, SyncStore,
@@ -118,6 +118,9 @@ pub struct ExportPoolReport {
     pub stale_tmp_removed: usize,
     pub stale_jobs_removed: usize,
     pub stale_files_removed: usize,
+    pub stale_jobs_deferred: usize,
+    pub orphan_files_removed: usize,
+    pub out_dir: String,
     pub pending_remaining: usize,
     pub elapsed_ms: u64,
     pub phase_ms: BTreeMap<String, u64>,
@@ -223,6 +226,8 @@ impl Ident {
 struct Identities {
     cache: HashMap<String, CachedArtifact>,
     now: HashMap<PathBuf, Ident>,
+    /// (size, mtime_ns) each present file had when its identity was taken.
+    stat: HashMap<PathBuf, (i64, i64)>,
     strict: bool,
     dirty: Vec<(String, CachedArtifact)>,
     checked: usize,
@@ -233,7 +238,7 @@ struct Identities {
 enum Probe {
     Absent,
     Unreadable(String),
-    Cached(String),
+    Cached(String, (i64, i64)),
     Hashed(String, CachedArtifact, u64),
 }
 
@@ -253,7 +258,7 @@ impl Identities {
                 && c.mtime_ns == mtime
                 && mtime.saturating_add(RACY_WINDOW_NS) < c.checked_ns
             {
-                return Probe::Cached(c.sha256.clone());
+                return Probe::Cached(c.sha256.clone(), (size, mtime));
             }
         }
         let checked_ns = now_ns();
@@ -277,11 +282,17 @@ impl Identities {
         let ident = match probe {
             Probe::Absent => Ident::Absent,
             Probe::Unreadable(e) => Ident::Unreadable(e),
-            Probe::Cached(s) => Ident::Present(s),
+            Probe::Cached(s, st) => {
+                self.stat.insert(path.clone(), st);
+                Ident::Present(s)
+            }
             Probe::Hashed(s, row, n) => {
                 self.hashed += 1;
                 self.bytes_hashed += n;
-                self.dirty.push((path.to_string_lossy().into_owned(), row));
+                self.stat.insert(path.clone(), (row.size, row.mtime_ns));
+                let key = path.to_string_lossy().into_owned();
+                self.cache.insert(key.clone(), row.clone());
+                self.dirty.push((key, row));
                 Ident::Present(s)
             }
         };
@@ -323,6 +334,48 @@ impl Identities {
         self.absorb(path.to_path_buf(), probe)
     }
 
+    /// Input fence for one file the exporter read (review of 2abc14bf, P1).
+    /// The file must not have been modified at or after `started` (less
+    /// the racy window), and its identity now must equal the identity
+    /// this run took before the job, if it took one. A file first hashed
+    /// after the job is bound by the first condition alone.
+    fn fence(&mut self, path: &Path, started: i64) -> Result<(), String> {
+        let stat_now = match fs::metadata(path) {
+            Ok(m) => Some((i64::try_from(m.len()).unwrap_or(i64::MAX), mtime_ns(&m))),
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => None,
+            Err(e) => return Err(format!("{}: {e}", path.display())),
+        };
+        if let Some((_, mtime)) = stat_now {
+            if mtime.saturating_add(RACY_WINDOW_NS) >= started {
+                return Err(format!(
+                    "{} was modified at or after the export started",
+                    path.display()
+                ));
+            }
+        }
+        let before = self.now.get(path).cloned();
+        let same_stat = match (stat_now, self.stat.get(path)) {
+            (Some(a), Some(b)) => a == *b,
+            (None, None) => before.as_ref().is_none_or(|b| *b == Ident::Absent),
+            _ => false,
+        };
+        if same_stat && before.is_some() {
+            return Ok(());
+        }
+        self.now.remove(path);
+        self.stat.remove(path);
+        let after = self.get(path);
+        match before {
+            Some(b) if b != after => Err(format!(
+                "{} changed while the export ran ({} -> {})",
+                path.display(),
+                b.token(),
+                after.token()
+            )),
+            _ => Ok(()),
+        }
+    }
+
     /// Record a file this run just wrote and hashed.
     fn put_fresh(&mut self, path: &Path, sha: &str, size: u64, mtime: i64) {
         let row = CachedArtifact {
@@ -331,6 +384,9 @@ impl Identities {
             sha256: sha.to_owned(),
             checked_ns: now_ns(),
         };
+        self.stat.insert(path.to_path_buf(), (row.size, mtime));
+        self.cache
+            .insert(path.to_string_lossy().into_owned(), row.clone());
         self.dirty.push((path.to_string_lossy().into_owned(), row));
         self.now
             .insert(path.to_path_buf(), Ident::Present(sha.to_owned()));
@@ -474,17 +530,76 @@ fn published_ok(
     }
 }
 
-fn remove_published(out_dir: &Path, prior: &ExportJobRow) -> usize {
+/// Remove a row's shard and receipt from the output directory that owns
+/// them (review of 2abc14bf, P2). Another directory is touched only while
+/// this process holds its lock; `None` means it is busy and nothing was
+/// removed. A directory that no longer exists has nothing to remove.
+fn remove_published(out_dir: &Path, prior: &ExportJobRow) -> Option<usize> {
+    let owner = Path::new(&prior.out_dir);
+    let _foreign = if owner == out_dir || !owner.is_dir() {
+        None
+    } else {
+        match OwnerLock::try_acquire(&out_lock_path(owner), "export-pool cleanup") {
+            Ok(Ok(l)) => Some(l),
+            _ => return None,
+        }
+    };
     let mut n = 0;
     for rel in [prior.shard.as_deref(), prior.receipt_file.as_deref()]
         .into_iter()
         .flatten()
     {
-        if fs::remove_file(out_dir.join(rel)).is_ok() {
+        if fs::remove_file(owner.join(rel)).is_ok() {
             n += 1;
         }
     }
-    n
+    Some(n)
+}
+
+/// Owner marker of an output directory: the sync database whose rows name
+/// its files. Another database's run refuses, so the orphan sweep never
+/// removes files that only another database's rows name.
+fn claim_out_dir(out_dir: &Path, db: &Path) -> Result<Result<(), String>, EngineError> {
+    let marker = out_dir.join(".export-pool.owner");
+    let want = db.to_string_lossy().into_owned();
+    match fs::read_to_string(&marker) {
+        Ok(have) if have.trim_end() == want => Ok(Ok(())),
+        Ok(have) => Ok(Err(have.trim_end().to_owned())),
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => {
+            fs::write(&marker, format!("{want}\n"))
+                .map_err(|e| EngineError::new("io-error", format!("{}: {e}", marker.display())))?;
+            Ok(Ok(()))
+        }
+        Err(e) => Err(EngineError::new(
+            "io-error",
+            format!("{}: {e}", marker.display()),
+        )),
+    }
+}
+
+/// Crash recovery (review of 2abc14bf, P2): a final shard or receipt
+/// under `shards/` that no row of this output directory names was
+/// published by a run that died before its job row was written. Remove it.
+fn sweep_orphans(dir: &Path, out_dir: &Path, named: &HashSet<PathBuf>) -> usize {
+    let mut removed = 0;
+    let Ok(entries) = fs::read_dir(dir) else {
+        return 0;
+    };
+    for e in entries.flatten() {
+        let p = e.path();
+        if p.is_dir() {
+            removed += sweep_orphans(&p, out_dir, named);
+            continue;
+        }
+        let name = e.file_name();
+        let name = name.to_string_lossy();
+        let ours = name.ends_with(".jsonl") || name.ends_with(".receipt.json");
+        let rel = p.strip_prefix(out_dir).map(Path::to_path_buf);
+        if ours && rel.is_ok_and(|r| !named.contains(&r)) && fs::remove_file(&p).is_ok() {
+            removed += 1;
+        }
+    }
+    removed
 }
 
 struct Pending {
@@ -506,7 +621,8 @@ fn refused(code: &str, detail: String) -> EngineResult<ExportPoolReport> {
 pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport> {
     let t0 = Instant::now();
     let mut phase_ms = BTreeMap::new();
-    let db_lock = db_lock_path(&cfg.sync_db);
+    let db_path = resolve_db_path(&cfg.sync_db)?;
+    let db_lock = db_lock_path(&db_path);
     let _db_owner = match OwnerLock::try_acquire(&db_lock, "export-pool")? {
         Ok(l) => l,
         Err(holder) => {
@@ -520,7 +636,9 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
         }
     };
     fs::create_dir_all(&cfg.out_dir).map_err(|e| EngineError::new("io-error", e.to_string()))?;
-    let out_lock = out_lock_path(&cfg.out_dir);
+    let out_dir = fs::canonicalize(&cfg.out_dir)
+        .map_err(|e| EngineError::new("io-error", format!("{}: {e}", cfg.out_dir.display())))?;
+    let out_lock = out_lock_path(&out_dir);
     let _out_owner = match OwnerLock::try_acquire(&out_lock, "export-pool")? {
         Ok(l) => l,
         Err(holder) => {
@@ -533,7 +651,17 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
             )
         }
     };
-    let store = SyncStore::open(&cfg.sync_db)?;
+    if let Err(other) = claim_out_dir(&out_dir, &db_path)? {
+        return refused(
+            "export-out-foreign",
+            format!(
+                "{} holds the shards of sync database {other}, not {}",
+                out_dir.display(),
+                db_path.display()
+            ),
+        );
+    }
+    let store = SyncStore::open(&db_path)?;
     match store.publication()? {
         Publication::Published { .. } => {}
         Publication::NeverSynced => {
@@ -581,6 +709,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
         settings: settings.clone(),
         timeout_s,
         artifact_root: artifact_root.to_string_lossy().into_owned(),
+        out_dir: out_dir.to_string_lossy().into_owned(),
         toolchain_libdir: toolchain.to_string_lossy().into_owned(),
         env_digest_version: EXPORT_ENV_DIGEST_VERSION.to_owned(),
         verify_artifacts: cfg.verify_artifacts,
@@ -594,7 +723,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
         },
         parallel_jobs: cfg.jobs.max(1),
         // Safe: this process owns the output directory (F05).
-        stale_tmp_removed: remove_stale_tmp(&cfg.out_dir.join("shards")),
+        stale_tmp_removed: remove_stale_tmp(&out_dir.join("shards")),
         non_claims: vec![
             "done = exit 0, well-formed records of the module, one receipt naming this module and \
              artifact digest, shard and receipt in place"
@@ -616,13 +745,30 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
         .cloned()
         .collect();
     for path in stale {
-        if let Some(prior) = jobs_known.remove(&path) {
-            report.stale_files_removed += remove_published(&cfg.out_dir, &prior);
+        if let Some(prior) = jobs_known.get(&path) {
+            match remove_published(&out_dir, prior) {
+                Some(n) => report.stale_files_removed += n,
+                None => {
+                    // Its output directory is busy: keep the row so a later
+                    // run there (or its orphan sweep) removes the files.
+                    report.stale_jobs_deferred += 1;
+                    continue;
+                }
+            }
         }
+        jobs_known.remove(&path);
         store.delete_export_job(&path)?;
         report.stale_jobs_removed += 1;
     }
     drop(live);
+    let named: HashSet<PathBuf> = jobs_known
+        .values()
+        .filter(|r| Path::new(&r.out_dir) == out_dir)
+        .flat_map(|r| [r.shard.clone(), r.receipt_file.clone()])
+        .flatten()
+        .map(PathBuf::from)
+        .collect();
+    report.orphan_files_removed = sweep_orphans(&out_dir.join("shards"), &out_dir, &named);
 
     let selected: Vec<&(String, String, String)> = modules
         .iter()
@@ -637,6 +783,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
     let mut ids = Identities {
         cache: store.artifact_cache()?,
         now: HashMap::new(),
+        stat: HashMap::new(),
         strict: cfg.verify_artifacts,
         dirty: Vec::new(),
         checked: 0,
@@ -662,7 +809,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                 .into_iter()
                 .flatten()
             {
-                universe.push(cfg.out_dir.join(rel));
+                universe.push(out_dir.join(rel));
             }
         }
     }
@@ -695,7 +842,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                 .is_some_and(|p| p.state == "artifact-missing" && &p.fingerprint == fingerprint);
             if !unchanged {
                 if let Some(p) = &prior {
-                    report.stale_files_removed += remove_published(&cfg.out_dir, p);
+                    report.stale_files_removed += remove_published(&out_dir, p).unwrap_or(0);
                 }
                 store.record_export_job(&ExportJobWrite {
                     path,
@@ -705,6 +852,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                     settings: &settings,
                     timeout_s: timeout_s as i64,
                     artifact_root: &report.artifact_root,
+                    out_dir: &report.out_dir,
                     olean_sha256: None,
                     artifact_set_digest: None,
                     env_digest: None,
@@ -732,6 +880,12 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
             Some(p) if p.exporter_sha256 != exporter_sha => "exporter-changed".into(),
             Some(p) if p.settings != settings => "settings-changed".into(),
             Some(p) if p.artifact_root != report.artifact_root => "artifact-root-changed".into(),
+            Some(p) if p.out_dir != report.out_dir => {
+                // Its files live in another output directory: remove them
+                // there (when not busy) and export here.
+                report.stale_files_removed += remove_published(&out_dir, p).unwrap_or(0);
+                "out-dir-changed".into()
+            }
             Some(p) => {
                 let env = ctx.digest(&mut ids, module, &p.env_modules);
                 if p.env_digest.as_deref() != Some(env.as_str()) {
@@ -739,7 +893,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                 } else if p.state == "done" {
                     match published_ok(
                         &ids,
-                        &cfg.out_dir,
+                        &out_dir,
                         p.shard.as_deref(),
                         p.shard_sha256.as_deref(),
                     )
@@ -747,7 +901,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                     .and_then(|()| {
                         published_ok(
                             &ids,
-                            &cfg.out_dir,
+                            &out_dir,
                             p.receipt_file.as_deref(),
                             p.receipt_sha256.as_deref(),
                         )
@@ -760,7 +914,9 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                         Err(r) => r,
                     }
                 } else if p.state == "failed" {
-                    if p.timeout_s != timeout_s as i64 {
+                    if p.reason == "artifact-changed-during-export" {
+                        "previous-artifact-changed-during-export".into()
+                    } else if p.timeout_s != timeout_s as i64 {
                         "timeout-changed".into()
                     } else if cfg.retry_failed {
                         "retry-failed".into()
@@ -782,7 +938,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                     .entry("artifact-unreadable".into())
                     .or_default() += 1;
                 if let Some(p) = &prior {
-                    report.stale_files_removed += remove_published(&cfg.out_dir, p);
+                    report.stale_files_removed += remove_published(&out_dir, p).unwrap_or(0);
                 }
                 let env = ctx.digest(&mut ids, module, &[]);
                 store.record_export_job(&ExportJobWrite {
@@ -793,6 +949,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                     settings: &settings,
                     timeout_s: timeout_s as i64,
                     artifact_root: &report.artifact_root,
+                    out_dir: &report.out_dir,
                     olean_sha256: None,
                     artifact_set_digest: None,
                     env_digest: Some(&env),
@@ -845,8 +1002,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
         timeout: Duration::from_secs(timeout_s),
     };
     let queue = Arc::new(Mutex::new(pending.into_iter().rev().collect::<Vec<_>>()));
-    let (tx, rx) = mpsc::channel::<(Pending, JobResult)>();
-    let out_dir = cfg.out_dir.clone();
+    let (tx, rx) = mpsc::channel::<(Pending, i64, JobResult)>();
     std::thread::scope(|scope| -> Result<(), EngineError> {
         for _ in 0..cfg.jobs.max(1) {
             let queue = Arc::clone(&queue);
@@ -863,15 +1019,16 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                     olean_sha256: p.olean_sha.clone(),
                     shard: out_dir.join(&p.shard_rel),
                 };
+                let started = now_ns();
                 let res = run_export_job(&job, &run_cfg);
-                if tx.send((p, res)).is_err() {
+                if tx.send((p, started, res)).is_err() {
                     break;
                 }
             });
         }
         drop(tx);
         // Single writer: one row per finished job.
-        for (p, mut r) in rx {
+        for (p, started, mut r) in rx {
             let finished = now_ns();
             report.sum_job_ms += r.elapsed_ms;
             report.max_job_ms = report.max_job_ms.max(r.elapsed_ms);
@@ -892,6 +1049,18 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                 }
                 if unresolved.is_empty() {
                     env_modules = deps.into_iter().collect();
+                    // P1: bind the row to the bytes the exporter read.
+                    let fence = ctx
+                        .paths(&p.module, &env_modules)
+                        .iter()
+                        .try_for_each(|f| ids.fence(f, started));
+                    if let Err(why) = fence {
+                        let _ = fs::remove_file(out_dir.join(&p.shard_rel));
+                        let _ = fs::remove_file(out_dir.join(receipt_rel(&p.shard_rel)));
+                        r.state = JobState::Failed("artifact-changed-during-export".into());
+                        r.stderr_tail = why;
+                        env_modules.clear();
+                    }
                 } else {
                     let _ = fs::remove_file(out_dir.join(&p.shard_rel));
                     let _ = fs::remove_file(out_dir.join(receipt_rel(&p.shard_rel)));
@@ -928,7 +1097,8 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                 JobState::Failed(code) => {
                     *report.failed.entry(code.clone()).or_default() += 1;
                     if let Some(prior) = &p.prior {
-                        report.stale_files_removed += remove_published(&out_dir, prior);
+                        report.stale_files_removed +=
+                            remove_published(&out_dir, prior).unwrap_or(0);
                     }
                     ("failed", code.clone())
                 }
@@ -941,6 +1111,7 @@ pub fn run_export_pool(cfg: &ExportPoolConfig) -> EngineResult<ExportPoolReport>
                 settings: &settings,
                 timeout_s: timeout_s as i64,
                 artifact_root: &report.artifact_root,
+                out_dir: &report.out_dir,
                 olean_sha256: Some(&p.olean_sha),
                 artifact_set_digest: set_digest.as_deref(),
                 env_digest: Some(&env),
