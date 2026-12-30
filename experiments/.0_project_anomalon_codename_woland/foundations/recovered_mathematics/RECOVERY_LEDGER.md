@@ -1,5 +1,7 @@
 # Anomalon Foundations — Recovery Ledger
 
+> Merged in Phase 3. The files 000 to 007 described here were folded into `Recovery/`. See [PHASE3.md](PHASE3.md) for where each result went. The text below is the original record.
+
 Branch: `glm/foundations-mathematical-recovery-001` (from `origin/main` @ `e310982`).
 Toolchain: `leanprover/lean4:v4.35.0` (core only; no Mathlib; no `sorry`; no `native_decide`; no new axioms).
 Output dir: `experiments/.0_project_anomalon_codename_woland/foundations/recovered_mathematics/`.

@@ -1,4 +1,4 @@
-"""Replay the Phase 2 audit or emit a joined view of the immutable claim ledger."""
+"""Replay the Phase 2 and 3 audit or emit a joined view of the immutable claim ledger."""
 
 import argparse
 import csv
@@ -108,22 +108,45 @@ def join_reviews(claims):
 
     names = set()
     scopes = Counter()
-    for row in table("PHASE2_EVIDENCE.tsv"):
+    tables = [(n, r) for n in (2, 3) for r in table(f"PHASE{n}_EVIDENCE.tsv")]
+    for phase, row in tables:
         key = row["claim"]
-        require("phase2_evidence" not in claims[key], f"duplicate evidence {key}")
+        require(not any(f"phase{n}_evidence" in claims[key] for n in (2, 3)), f"duplicate evidence {key}")
         require(row["scope"] in {"proof", "partial", "countermodel"}, key)
-        scopes[row["scope"]] += 1
-        claims[key]["phase2_evidence"] = row
+        scopes[phase, row["scope"]] += 1
+        claims[key][f"phase{phase}_evidence"] = row
         names.update("Recovered." + n for n in row["declarations"].split())
-    require(scopes == {"proof": 20, "partial": 5, "countermodel": 7}, "evidence coverage mismatch")
+    require(scopes == {(2, "proof"): 20, (2, "partial"): 5, (2, "countermodel"): 7,
+                       (3, "proof"): 73, (3, "partial"): 25}, "evidence coverage mismatch")
     active = {"RETAIN", "RETAIN_HYP", "REPAIR", "GENERALIZE"}
     missing = [r for r in claims.values() if not r["checked"] and "phase2_evidence" not in r]
     backlog = sum(r["disposition"] in active for r in missing)
     linked = len(claims) - len(missing)
     require((linked, backlog) == (67, 1506), "reconcile claim counts with the Phase 2 receipt")
-    print(f"{linked} claims with evidence, {backlog} active claims without links", file=sys.stderr)
+    triage(claims, {r["key"] for r in missing if r["disposition"] in active}, names)
+    found = sum("phase3_evidence" in r for r in claims.values())
+    print(f"{linked + found} claims with evidence, {backlog - found} active claims without links",
+          file=sys.stderr)
     print(f"Evidence by scope {dict(scopes)}", file=sys.stderr)
     return names
+
+
+def triage(claims, backlog, names):
+    targets = set(re.findall(r"^\| \*\*(P\d\d) ", (HERE / "PHASE3.md").read_text(encoding="utf8"), re.M))
+    used, seen, counts = set(), set(), Counter()
+    for row in table("TRIAGE.tsv"):
+        key = row["claim"]
+        require(key in backlog and key not in seen, f"unexpected triage row {key}")
+        seen.add(key)
+        counts[row["decision"]] += 1
+        require((row["decision"] == "covered") == ("phase3_evidence" in claims[key]), key)
+        if row["decision"] == "prove":
+            used.add(row["pointer"])
+        elif "." in row["pointer"]:
+            names.update("Recovered." + n for n in row["pointer"].split())
+        claims[key]["triage"] = row
+    require(seen == backlog and used == targets and len(targets) == 35, "triage coverage mismatch")
+    print(f"Triage {dict(counts)}", file=sys.stderr)
 
 
 def audit_lean(names, statements):
@@ -137,7 +160,10 @@ def audit_lean(names, statements):
         ns = re.search(r"^namespace (\S+)", source, re.M)[1]
         for name in re.findall(r"^theorem ([\w.]+)", source, re.M):
             new.add(ns + "." + name)
-    require(len(new) == 93, "reconcile theorem count with the Phase 2 receipt")
+    require(len(new) == 133, "reconcile theorem count with the phase receipts")
+    for name in ("check_duplicates.lean", "check_claims.lean"):
+        out = run("lake", "env", "lean", name).decode()
+        require("sorryAx" not in out and "warning:" not in out, f"inspect {name}")
     # Include the nine original files' own audits, including their private helpers.
     query = "import Recovery\n" + "".join(
         f"#check {n}\n#print axioms {n}\n" for n in sorted(new | names)
