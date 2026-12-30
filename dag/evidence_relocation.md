@@ -20,7 +20,7 @@ The active L1-to-L2, finite-QM structure, Majorana, and computation derivations 
 `08_l1_to_l2`, `16_finite_qm_structure`, `28_majorana`, and `29_computation`.
 The [path table](derivation_layout.tsv) maps names from Omega revision
 `714354738eb95173dda0672fcc150c34e061dfdf` to the current files and records their original Git blob IDs.
-The [path table](derivation_layout.tsv) gives the destination for each retired path on this branch. The [file index](../atlas/documentation/claims_and_dag/derivation_files.html) is tied to its published revision. To generate the index and offline ZIP for the checked-out revision, run `python -B omega_engine_applications/omega_codex_apps/codex_search/atlas/refresh_wall_atlas.py --revision HEAD --zip omega-codex-wall-atlas.zip`.
+The [path table](derivation_layout.tsv) gives the destination for each retired path on this branch. The [file index](../atlas/000-ATLAS-DAG/derivation_files.html) is tied to its published revision. To generate the index and offline ZIP for the checked-out revision, run `python -B omega_engine_applications/omega_codex_apps/codex_search/atlas/refresh_wall_atlas.py --revision HEAD --zip omega-codex-wall-atlas.zip`.
 
 The 43 Majorana entries with identical content share a current path. In four other Majorana entries the
 two versions differ. One finite-QM pair differs in its line endings. For each of those five pairs, the table
@@ -36,7 +36,7 @@ their original relative paths. The file index includes the contents of all of th
 The [live receipt table](derivations/FILE_RECEIPTS.tsv) checks paths and LF-normalized SHA-256.
 At the starting revision, 5,023 tracked files had no row and 63 included rows had a different digest.
 New inventory entries record a file hash only. Where a prior digest changed, its original review can
-be read at the revision and path named in the finding. The [file TSV](../atlas/documentation/claims_and_dag/derivation_files.tsv)
+be read at the revision and path named in the finding. The [file TSV](../atlas/000-ATLAS-DAG/derivation_files.tsv)
 also records byte-exact Git blob IDs, modes, current aliases, earlier names, and explicit native DAG artifact owners.
 
 
@@ -57,7 +57,7 @@ The inventory and planning notes below describe the earlier consolidation. The s
 The M1 audit validates all 58 historical digests against the Git blobs at
 `87d5cd2a9510235793ad9b21ff037ab2d763bd36`. It also compares the relocated receipt
 with that commit's receipt and checks the relocated source notes at their
-current paths. The live DAG check follows [DER-9140](../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9140)
+current paths. The live DAG check follows [DER-9140](../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-9140)
 through its Lean receipt and Rust check. The clock-comparison note and Rust
 receipt retain their recorded LF bytes on checkout.
 Replaying M1 requires the pinned snapshot in local Git history.

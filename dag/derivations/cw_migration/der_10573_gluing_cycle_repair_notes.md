@@ -105,7 +105,7 @@ in this table cite the shared probabilistic suite.
 ## Rust test partition
 
 Root: `code/rust/cognitive_warfare/tests/`. All 11 cited files are present.
-`atlas/documentation/claims_and_dag/atlas_claim_ledger.md` (DER-10573) reports that these suites passed on
+`atlas/000-ATLAS-DAG/atlas_claim_ledger.md` (DER-10573) reports that these suites passed on
 2026-11-17. The count in the last column is added once per file, not multiplied
 by the number of notes.
 

@@ -60033,7 +60033,7 @@ The [consolidated claim ledger](papers/000_genesis/claim_ledger.md) retains the 
 
 ## ANA-010 Normal Forms claims
 
-One row per node of the [ANA-010 DAG](../../ANA-010-NORMAL-FORMS/dag/derivation_dag.json), as of 2026-12-30. Statements are shortened; the DAG holds the full text, scope and notes. Paper claims `NF-01`..`NF-48` are in the [paper claim ledger](../../ANA-010-NORMAL-FORMS/paper_claim_ledger.md).
+One row per node of the [ANA-010 DAG](../ANA-010-NORMAL-FORMS/dag/derivation_dag.json), as of 2026-12-30. Statements are shortened. The full text, scope, notes and edges are in the [atlas claim map](atlas_claim_map.yaml) under `ana_010_normal_forms`. Paper claims `NF-01`..`NF-48` are in the [paper claim ledger](../ANA-010-NORMAL-FORMS/paper_claim_ledger.md).
 
 | Node | Status | Statement | Lean theorems cited |
 |---|---|---|---|

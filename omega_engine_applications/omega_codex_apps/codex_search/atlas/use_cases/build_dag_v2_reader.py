@@ -14,6 +14,8 @@ from typing import Any, Mapping, Sequence
 
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+    ATLAS_HOMES,
+    ATLAS_MAINTENANCE_FILES,
     Atlas25CustodyReport,
     build_thin_heatmap_model,
     render_thin_heatmap_html,
@@ -26,16 +28,16 @@ def _sha256_bytes(data: bytes) -> str:
 
 
 def resolve_atlas_25_dir(atlas_dir: Path) -> Path:
-    """Resolve active Atlas 25-file folder (`atlas/documentation/` or legacy `atlas/`)."""
-    if atlas_dir.is_dir():
-        has_files = any(entry.is_file() for entry in atlas_dir.iterdir())
-        if not has_files and (atlas_dir / "documentation").is_dir():
-            return atlas_dir / "documentation"
+    """Resolve the active Atlas 25-file folder: the newest home in `ATLAS_HOMES` that holds `atlas.md`."""
+    for home in ATLAS_HOMES:
+        candidate = atlas_dir.joinpath(*home.split("/")[1:])
+        if (candidate / "atlas.md").is_file():
+            return candidate
     return atlas_dir
 
 
 class VerifyAtlas25CustodyUseCase:
-    """Verify byte custody of all 25 immediate files under `atlas/` or `atlas/documentation/` without altering them."""
+    """Verify byte custody of all 25 immediate files under the Atlas home without altering them."""
 
     def execute(self, atlas_dir: Path, edition_revision: str) -> Result[Atlas25CustodyReport, Refusal]:
         resolved = resolve_atlas_25_dir(atlas_dir)
@@ -43,7 +45,7 @@ class VerifyAtlas25CustodyUseCase:
             return Err(Refusal(AtlasErrorCode.VALIDATION_ERROR, f"Atlas directory not found: {resolved}"))
         observed: dict[str, tuple[int, str]] = {}
         for entry in sorted(resolved.iterdir(), key=lambda p: p.name):
-            if not entry.is_file():
+            if not entry.is_file() or entry.name in ATLAS_MAINTENANCE_FILES:
                 continue
             raw = entry.read_bytes()
             observed[entry.name] = (len(raw), _sha256_bytes(raw))

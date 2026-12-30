@@ -13,7 +13,11 @@ import tarfile
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import render_thin_heatmap_html
+from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
+    ATLAS_HOMES,
+    render_thin_heatmap_html,
+    select_atlas_files,
+)
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.pinned_sources import pilot_reader_links
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
     BuildDagV2ThinReaderUseCase,
@@ -99,24 +103,9 @@ def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool =
         raise FileExistsError(f"Edition already exists: {target}")
     target.parent.mkdir(parents=True, exist_ok=True)
 
-    atlas_files: list[str] = []
-    atlas_source_subpath = Path("atlas")
-    try:
-        doc_entries = _git(repo, "ls-tree", "-z", f"{commit}:atlas/documentation").decode().split("\0")
-    except subprocess.CalledProcessError:
-        doc_entries = []
-    for entry in doc_entries:
-        mode, _, name = entry.partition("\t")
-        if mode.startswith("100"):
-            atlas_files.append(f"atlas/documentation/{name}")
-    if atlas_files:
-        atlas_source_subpath = Path("atlas") / "documentation"
-    else:
-        atlas_entries = _git(repo, "ls-tree", "-z", f"{commit}:atlas").decode().split("\0")
-        for entry in atlas_entries:
-            mode, _, name = entry.partition("\t")
-            if mode.startswith("100"):
-                atlas_files.append(f"atlas/{name}")
+    tree = _git(repo, "ls-tree", "-rz", commit, "--", *(f"{home}/" for home in ATLAS_HOMES)).decode().split("\0")
+    rows = (entry.partition("\t") for entry in tree)
+    atlas_home, atlas_files = select_atlas_files(name for mode, _, name in rows if mode.startswith("100"))
     pilot_manifest = next(
         (candidate for candidate in PILOT_MANIFEST_CANDIDATES if _git(repo, "ls-tree", commit, "--", candidate)),
         None,
@@ -164,7 +153,7 @@ def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool =
         model["reading_guides"] = _load_reading_guides(repo, commit, model["nodes"])
         model["source_base_href"] = f"https://github.com/dbccpage/omega_codex/blob/{commit}/"
         model["pilot_pages"] = [pilot_reader_links(commit, claim) for claim in pilot.pages]
-        shutil.move(snapshot / atlas_source_subpath, publish / "atlas")
+        shutil.move(snapshot / atlas_home, publish / "atlas")
         (publish / "edition.json").write_text(
             json.dumps({"commit": commit, "source_base": model["source_base_href"]}, indent=2) + "\n",
             encoding="utf-8",
