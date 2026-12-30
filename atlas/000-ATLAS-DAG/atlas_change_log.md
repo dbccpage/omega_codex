@@ -1695,4 +1695,4 @@ The files of `atlas/documentation/claims_and_dag/` now sit in `atlas/000-ATLAS-D
 
 The main DAG keeps all 4,802 nodes and 11,231 edges. Its ids, statements, statuses, terms and edges are equal to those before the move; only Atlas file paths changed. `python3 -m omega_engine_applications.omega_codex_apps.codex_search.atlas.check_atlas_dag_move --base c4042e57f4d070287c7c79d45b4bf8c634b3b55b` compares every record and passes. It does not judge whether a statement is true.
 
-Older disagreement, not caused by the move: 471 nodes have different statement text in `dag/derivation_dag.json` and `dag/v2`, and the `dag/v2` manifest is bound to an earlier `dag/derivation_dag.json`. The PostgreSQL sync refuses the DAG until these are reconciled.
+Older disagreement, not caused by the move: 471 nodes have different statement text in `dag/derivation_dag.json` and `dag/v2` (470 differ only in file paths they quote; OWE-3350 differs in one term), and the `dag/v2` manifest is bound to an earlier `dag/derivation_dag.json`. The PostgreSQL sync refuses the DAG until these are reconciled.
