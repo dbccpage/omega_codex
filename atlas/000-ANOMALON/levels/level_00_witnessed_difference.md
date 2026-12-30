@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 00: Witnessed Difference & Primitive Distinction](../../_images/coda_00_witnessed_difference.svg)
+![Level 00: Witnessed Difference & Primitive Distinction](../../ANA-100-CODA/images/coda_00_witnessed_difference.svg)
 
 CODA begins with the weakest possible starting point: a **witnessed irreflexive relation**. Before any notion of measurement, algebra, repair, cost, or authority, the system admits a single exhibited distinction between two elements of a carrier.
 

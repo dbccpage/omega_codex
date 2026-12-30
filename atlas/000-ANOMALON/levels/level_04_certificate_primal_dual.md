@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 04: Certificate Verification & Primal-Dual Bounds](../../_images/coda_04_certificate_primal_dual.svg)
+![Level 04: Certificate Verification & Primal-Dual Bounds](../../ANA-100-CODA/images/coda_04_certificate_primal_dual.svg)
 
 FOC outcomes can be independently verified by supplying a matching **dual witness** that certifies the primal repair is optimal.
 
