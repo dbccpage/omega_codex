@@ -60158,3 +60158,17 @@ One row per node of the [ANA-010 DAG](../../ANA-010-NORMAL-FORMS/dag/derivation_
 | `src.wiki.home_contract_count` | `PROSE_ONLY` | wiki/Home.md says the total of canonical normal form contracts is 112, each with a wiki treatise and an SVG diagram. It says contract pages describe ... |  |
 | `src.wiki.home_name_mismatches` | `PROSE_ONLY` | Confirmed name and label mismatches, and no others of this kind. The regime table in wiki/Home.md links nf.physics.schlafli_regge, nf.physics.wdw, and ... |  |
 | `src.wiki.project_status_agrees_or_not` | `PROSE_ONLY` | wiki/Project-Status.md and docs/PROJECT_STATUS.md agree on the requested counts. Both state 24 active, 87 draft, and 1 deprecated, and both state 35 ... |  |
+
+### Retained verification debt after PR #1870 (2026-12-30)
+
+Kept open at merge. F14 and F15 block any use of the receipt to authorize training data. Nothing here grants that use.
+
+| Item | Issue | Priority |
+|---|---|---|
+| `F14` | The AlephIR extraction comparison is ignored in an ordinary test run, and it trusts the supplied JSONL file to be fresh. | P2 |
+| `F15` | Some obligation mappings match an identifier in text, not a proposition. | P2 |
+| `F16` | The main derivation DAG is not synchronized. | P2 |
+| `F17` | Thirteen `dag/v2` nodes and `dag/taxonomy/lean_source_bindings.tsv` keep the old `Remainder.lean` hash. | P2 |
+| `F18` | Historical `coda_all_universe` references are unresolved. | P2 |
+| `F19` | The archived DAG checker workspace does not build. | P3 |
+| `F20` | The extraction comparison uses a 512 MiB thread stack and no JSON recursion limit. Fit for controlled testing, not for ingestion. | P3 |
