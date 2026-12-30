@@ -30,7 +30,7 @@ Run spine `init` once for a new manuscript that uses the kit's canonical spine. 
 
 ### Build a copy
 
-`edition build-copy --paper-path "paper directory" --build-dir "new directory"` copies the package, rebuilds the copy, and prints a receipt with the SHA-256 of each root file it wrote. The source package is only read. This is the command behind `/woland paper`; see the [paper build reference](../../../.claude/skills/woland/references/paper_build.md) for its requirements and observed limits.
+`edition build-copy --paper-path "paper directory" --build-dir "new directory"` copies the package, rebuilds the copy, and prints a receipt with the SHA-256 of each root file it wrote, including files rebuilt to the same bytes. The source package is only read: an earlier release ZIP is left out of the copy, and links that lead out of the package are refused. This is the command behind `/woland paper`; see the [paper build reference](../../../.claude/skills/woland/references/paper_build.md) for its requirements and observed limits.
 
 ### Woland paper review
 

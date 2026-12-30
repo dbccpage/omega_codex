@@ -112,7 +112,7 @@ claims:
   claim: Two refinements of one CHSH-compatible table, each feasible alone and jointly infeasible, with a
     matching control
   evidence: Written proof in Section 7.4; exact rational measures and a replayed infeasibility certificate from
-    the ANA-011/001 checker. No Lean declaration.
+    the ANA-011/001 checker, included as code/contextuality_lp.py. No Lean declaration.
   scope: One finite instance under the stated transport rule. An ordinary marginal problem; no novelty claim.
 census: axiom_census.json
 formalized_subset: docs/formalization.md

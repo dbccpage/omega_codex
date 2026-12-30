@@ -18,6 +18,7 @@
       "declarations": [],
       "checks": [
         "code/refinement_extension.py",
+        "code/contextuality_lp.py",
         "code/tests/test_refinement_extension.py"
       ]
     },

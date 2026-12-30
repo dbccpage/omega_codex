@@ -1,11 +1,15 @@
 """Exact checks on the finite refinement instance of Section 7.4."""
+import hashlib
+import shutil
+import subprocess
 import sys
 from fractions import Fraction as Q
 from pathlib import Path
 
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+CODE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(CODE))
 import refinement_extension as m
 
 
@@ -52,6 +56,25 @@ def test_a_single_refinement_never_obstructs():
     for pair in m.PAIRS:
         index = [m.ROOT.index(v) for v in pair]
         assert m.marginal(measure, index) == m.root_tables()[pair]
+
+
+def test_the_included_checker_is_the_pinned_copy():
+    included = (CODE / "contextuality_lp.py").read_bytes()
+    assert hashlib.sha256(included).hexdigest() == m.CHECKER_SHA256
+    original = CODE.parents[1] / "001_contextual_prediction_and_self_certification/code/contextuality_lp.py"
+    if original.is_file():
+        assert original.read_bytes() == included
+
+
+def test_the_certificate_replays_from_an_isolated_package(tmp_path):
+    package = tmp_path / "package/code"
+    package.mkdir(parents=True)
+    for name in ("refinement_extension.py", "contextuality_lp.py"):
+        shutil.copyfile(CODE / name, package / name)
+    run = subprocess.run([sys.executable, "-E", "-s", str(package / "refinement_extension.py")],
+                         cwd=tmp_path, capture_output=True, text=True)
+    assert run.returncode == 0, run.stderr
+    assert "INFEASIBLE" in run.stdout
 
 
 def test_tampered_table_is_caught():

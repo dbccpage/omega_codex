@@ -24,18 +24,19 @@ all stated tables as marginals: glue the two refined measures over the shared
 root measure as conditionally independent given the root assignment.
 
 Infeasibility uses the exact simplex and independent checker of ANA-011/001.
+``contextuality_lp.py`` beside this file is a byte-for-byte copy of that paper's
+module, so the certificate replays from this package alone. ``CHECKER_SHA256``
+pins the copy.
 """
 from __future__ import annotations
 
-import sys
 from fractions import Fraction as Q
 from itertools import product
-from pathlib import Path
 
-CHECKER = Path(__file__).resolve().parents[2] / "001_contextual_prediction_and_self_certification" / "code"
-sys.path.insert(0, str(CHECKER))
-from contextuality_lp import CertifiedInfeasible, solve_standard, verify_infeasible, verify_standard  # noqa: E402
+from contextuality_lp import CertifiedInfeasible, solve_standard, verify_infeasible, verify_standard
 
+CHECKER_SOURCE = "ANA-011/001 code/contextuality_lp.py"
+CHECKER_SHA256 = "75748fabf04ff764d666be25e2eafe1b7f330c6fb03986632640f32a647ba9cc"
 SIGNS = (-1, 1)
 ROOT = ("A0", "A1", "B0", "B1")
 PAIRS = tuple((a, b) for a in ("A0", "A1") for b in ("B0", "B1"))
