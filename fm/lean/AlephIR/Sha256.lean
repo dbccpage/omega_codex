@@ -5,10 +5,12 @@ import Lean
 
 AuthorityEffect: None.
 
-Shared by `aleph-export-ir` (artifact digests) and `aleph-blind-replay`
-(the oracle's import-closure artifact manifest, review 1872 F2).  Moved
-unchanged out of `AlephIR/ExportIR.lean`; checked against Python `hashlib`
-in tests.
+Used by `aleph-blind-replay` (the oracle's import-closure artifact
+manifest, review 1872 F2).  `AlephIR/ExportIR.lean` keeps its own copy of the
+same SHA-256 block, because the exporter must stay one
+self-contained file for `lean --run` (interpreted parity, other toolchains);
+`test_review_1872_controls.F2ShaBlockIsOneText` requires the two blocks to be
+byte-identical.  Checked against Python `hashlib` in tests.
 -/
 
 namespace ExportIR

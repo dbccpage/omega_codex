@@ -161,7 +161,7 @@ def _load_corpus(db_path: Path) -> list[dict[str, Any]]:
         rows = conn.execute(
             "SELECT id, module, name, kind, universe_count, exact_key, type_key, "
             "skeleton_key, head_constant, record_json FROM declaration "
-            "WHERE stale=0 AND superseded_by IS NULL ORDER BY id ASC"
+            "WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL ORDER BY id ASC"
         ).fetchall()
     finally:
         conn.close()

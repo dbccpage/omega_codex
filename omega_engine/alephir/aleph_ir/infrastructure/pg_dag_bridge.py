@@ -93,7 +93,7 @@ def export_staging_bundle(db_path: Path | str, *, limit: int = 5000) -> dict[str
             "d.exact_key, d.type_key, d.skeleton_key, d.head_constant, "
             "m.checked_toolchain, m.package, m.source_sha256 "
             "FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id "
-            "WHERE d.stale=0 AND d.superseded_by IS NULL "
+            "WHERE d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL "
             "ORDER BY d.id ASC LIMIT ?",
             (int(limit),),
         ).fetchall():

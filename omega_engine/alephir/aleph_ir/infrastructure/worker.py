@@ -374,7 +374,7 @@ def finish(db, job, result, error, retries):
                 JOIN module_build m ON m.id=d.module_build_id
                 JOIN corpus_declaration_export e ON e.decl_id=d.id
                 WHERE d.module=? AND m.package=? AND m.source_sha256=? AND m.import_closure_digest=?
-                AND e.policy_sha256=? AND d.stale=0 AND d.superseded_by IS NULL""",
+                AND e.policy_sha256=? AND d.stale=0 AND d.superseded_by IS NULL AND d.pending_generation IS NULL""",
                 (fp, job["module"], spec["package"], job["source"], closure, result["policy"]),
             ).rowcount
             if inserted != result["export"]["accepted_records"]:

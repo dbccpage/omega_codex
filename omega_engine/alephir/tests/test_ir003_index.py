@@ -164,9 +164,9 @@ class TestCheckedEdgePropositionIdentity(SliceCCase):
                          ["evidence_complete"])
 
     def test_schema_v4_and_v2_refused_not_migrated(self):
-        self.assertEqual(_ixs.SCHEMA_VERSION, 4)
+        self.assertEqual(_ixs.SCHEMA_VERSION, 5)
         self.assertEqual(
-            self.conn.execute("PRAGMA user_version").fetchone()[0], 4)
+            self.conn.execute("PRAGMA user_version").fetchone()[0], 5)
         old = sqlite3.connect(os.path.join(self.tmp, "v2.db"))
         old.execute("CREATE TABLE expr_node(id INTEGER PRIMARY KEY,"
                     " node_key TEXT UNIQUE)")

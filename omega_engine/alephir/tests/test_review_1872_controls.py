@@ -427,6 +427,22 @@ class F8SplitAndArchiveBoundaries(_Base):
         self.assertFalse(dest.exists(), "a failed decode must not leave an earlier output at the path")
 
 
+class F2ShaBlockIsOneText(unittest.TestCase):
+    """ExportIR.lean stays one self-contained file (interpreted runs, other
+    toolchains), so it keeps a copy of the SHA-256 block BlindReplay imports;
+    the two copies must be the same text."""
+
+    def test_sha_blocks_identical(self) -> None:
+        lean = REPO / "fm" / "lean" / "AlephIR"
+
+        def block(path: Path) -> str:
+            text = path.read_text()
+            return text[text.index("namespace Sha256"):text.index("end Sha256")]
+
+        self.assertEqual(block(lean / "ExportIR.lean"), block(lean / "Sha256.lean"))
+        self.assertNotIn("import AlephIR", (lean / "ExportIR.lean").read_text())
+
+
 class F9EgraphRulesAreCandidates(unittest.TestCase):
     def test_no_kernel_checked_claim(self) -> None:
         src = (REPO / "src" / "alephir" / "src" / "domain" / "egraph.rs").read_text()

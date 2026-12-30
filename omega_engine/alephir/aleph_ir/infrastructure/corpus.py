@@ -163,7 +163,7 @@ def mine(conn, limit=20):
     with conn:
         conn.execute("BEGIN")
         rows = conn.execute("""SELECT min(id),record_json FROM declaration
-            WHERE stale=0 AND superseded_by IS NULL GROUP BY type_key""")
+            WHERE stale=0 AND superseded_by IS NULL AND pending_generation IS NULL GROUP BY type_key""")
         for decl_id, data in rows:
             scanned += 1
             try:
@@ -203,7 +203,7 @@ def main():
         _index_schema.init_db(conn)
         if args.inspect is not None:
             row = conn.execute("""SELECT record_json FROM declaration
-                WHERE id=? AND stale=0 AND superseded_by IS NULL""", (args.inspect,)).fetchone()
+                WHERE id=? AND stale=0 AND superseded_by IS NULL AND pending_generation IS NULL""", (args.inspect,)).fetchone()
             if not row:
                 parser.error("no active declaration with that ID")
             record = ir.DeclRecord.from_json(json.loads(row[0]))

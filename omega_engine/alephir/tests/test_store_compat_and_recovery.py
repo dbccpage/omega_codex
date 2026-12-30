@@ -104,7 +104,7 @@ class TestStoreCompatAndRecovery(unittest.TestCase):
         self.assertEqual(ing.outcome, "accepted")
         self.assertEqual(ing.payload["declarations_inserted"], 1)
         self.assertEqual(ing.payload["declarations_duplicate"], 1)
-        self.assertEqual(ing.payload["schema_version"], 4)
+        self.assertEqual(ing.payload["schema_version"], 5)
         self.assertEqual(ing.payload["representation_version"], "expr-node-v2")
         self.assertEqual(ing.payload["corpus_contract_version"], "export-ir-v1")
 
