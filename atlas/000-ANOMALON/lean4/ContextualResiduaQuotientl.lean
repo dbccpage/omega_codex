@@ -470,6 +470,46 @@ theorem finite_distinguishing_word_bound
   rcases hex with ⟨word, hlen, hneq⟩
   exact ⟨word, Nat.le_trans hlen hn, hneq⟩
 
+/-- Sharper count: the rounds needed and the classes of the first observation together never
+exceed the number of states. -/
+theorem refinement_rounds_add_classes_le
+    (step : X → A → X) (p : X → Y) [Fintype X] :
+    ∃ n, n + partitionCount step p 0 ≤ Fintype.card X ∧
+      ∀ x y, refineAt step p n x y ↔ ContextEq step p x y := by
+  classical
+  have hstable : ∃ n, n + partitionCount step p 0 ≤ Fintype.card X ∧
+      ∀ x y, refineAt step p n x y ↔ refineAt step p (Nat.succ n) x y := by
+    by_contra hno
+    have h0 := partitionCount_le_states step p 0
+    let k := Fintype.card X - partitionCount step p 0 + 1
+    have hstrict : ∀ i, i < k → partitionCount step p i < partitionCount step p (Nat.succ i) :=
+      fun i hi => partitionCount_strict step p i fun hst => hno ⟨i, by omega, hst⟩
+    have hlow := strictSequenceBound (partitionCount step p) k hstrict
+    have hup := partitionCount_le_states step p k
+    omega
+  rcases hstable with ⟨n, hn, hst⟩
+  refine ⟨n, hn, fun x y => ⟨fun hxy => ?_, fun h => (contextEq_iff_all_refinements step p x y).mp h n⟩⟩
+  exact contextEq_greatest step p (refineAt step p n)
+    (fun u v huv => ((hst u v).mp huv).1) (fun u v a huv => ((hst u v).mp huv).2 a) hxy
+
+/-- Fewer rounds than states, and a separating word shorter than the number of states. -/
+theorem refinement_rounds_lt_states
+    (step : X → A → X) (p : X → Y) [Fintype X] [Nonempty X] :
+    ∃ n, n < Fintype.card X ∧
+      (∀ x y, refineAt step p n x y ↔ ContextEq step p x y) ∧
+      ∀ x y, ¬ ContextEq step p x y →
+        ∃ word : List A, word.length ≤ n ∧ p (run step x word) ≠ p (run step y word) := by
+  classical
+  obtain ⟨n, hn, h⟩ := refinement_rounds_add_classes_le step p
+  have hpos : 0 < partitionCount step p 0 := by
+    letI : Fintype (Quotient (refinementSetoid step p 0)) := quotientFintype (refinementSetoid step p 0)
+    exact Fintype.card_pos_iff.mpr ⟨Quotient.mk _ (Classical.arbitrary X)⟩
+  refine ⟨n, by omega, h, fun x y hxy => ?_⟩
+  by_contra hno
+  refine hxy ((h x y).mp ((refineAt_iff_bounded step p n x y).2 fun word hw => ?_))
+  by_contra hne
+  exact hno ⟨word, hw, hne⟩
+
 def runPartial (step : X → A → Option X) (x : X) : List A → Option X
   | [] => some x
   | a :: rest =>
