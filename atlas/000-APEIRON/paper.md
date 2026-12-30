@@ -1,26 +1,33 @@
-# Apeiron I · When does a distinction become necessary?
+# Apeiron I · Comparison without a direction
 
-*First working paper · Omega Codex*
+*Second working draft, corrected after review · Omega Codex*
 
 ## Abstract
 
-A lamp is dark after one press and dark after two. Press once more from each position and the answers differ. What must a record keep if it is to stand in for the history of the experiment?
+A lamp is dark after one press and dark after two. Press once more and the answers differ. One witnessed disagreement forbids treating the two histories as one. No finite run of agreements licenses treating them as one without a further choice.
 
-We begin with instructions that two parties can repeat and reports they can compare. We construct a predictive object as the answers that survive every permitted continuation. We give exact conditions for forgetting a distinction, adding a test or operation, and multiplying the resulting objects. For a lamp that flashes every third press we quantify how much memory it takes to imitate the pattern and then depart from it. If the first disagreement is a missed flash at index $N\ge 3$, the smallest deterministic rival has exactly $N-1$ reachable records. Finally, two different translations of a single instruction agree on the entire infinite trace. A further test distinguishes them after one use.
+The first draft built a predictive object from this asymmetry. An independent review found that most of that construction already exists in Aleph. We verified the review against the Lean sources, rebased the formalization on Aleph's `BehavioralQuotient`, and kept six results that Aleph does not state. We then dropped the draft's working picture, in which representation moves toward something more basic. Five competing hypotheses take its place: learning is compression; human mathematics is the accessible part of something larger; the world constrains mathematics; there is no privileged global presentation; mathematics begins when substitution fails. Each gets its strongest form, an attack and a verdict.
 
-The construction uses classical ideas from automata theory. Its purpose in Apeiron is to locate the point at which a representation becomes necessary **on stated terms**, and to tell that point apart from the choice of a name, a language or a foundation.
+All five hypotheses remain open. The theorems constrain them without choosing between them. Learning that a pulse misses one flash raises the least deterministic record count from three to $N-1$, while a program for the new sequence grows only by an encoding of $N$. Measures of compression therefore diverge, and none of them can stand in for "compression" as such. On one carrier with jointly performable tests, a common agreement relation and its quotient always exist. A canonical encoding or language does not follow. Failed substitution is exactly the condition for being forced to refine a supplied deterministic system. Whether it governs how concepts are acquired in general is a separate question. A theorem that constrains a hypothesis is not a theorem that refutes it. Everything philosophical in what follows is labelled as such.
 
-## 1. A mark, a return, a demand
+## 1. The questions
 
-One party presses. Another writes down whether the lamp lights. They agree where to start, what counts as another press, and how to compare two reports. They can repeat a history from the start. Here is their log, with the initial report at position zero.
+Apeiron now asks eight questions about comparison.
 
-$$
-1\quad 0\quad 0\quad 1\quad 0\quad 0
-$$
+1. When is a comparison made?
+2. What makes a comparison relevant?
+3. When is another comparison required?
+4. Which distinctions must survive it?
+5. Which may be forgotten?
+6. When may the comparison itself be forgotten?
+7. Can the criteria governing comparison change?
+8. Can learning find a comparison that was not available before?
 
-Suppose the writer hands over just the latest mark. For the task “report the lamp now”, that is enough. For “report the lamp after one more press without consulting the device”, a handover of $0$ can demand either answer. Nothing about the mark has changed. The demand has.
+Aleph already answers many questions about preserving **supplied demands**. A demand there is a fixed family of readings, and the theory asks what survives it. Apeiron asks what remains when the demand itself is under examination. Section 6 records how far the present material reaches on each question.
 
-Write $a$ for a press and $\epsilon$ for the empty history. Rearrange the same six readings into overlapping windows.
+### The running example
+
+One party presses. Another records whether the lamp lights. They start from an agreed reset and can repeat a history. Write $a$ for a press.
 
 | History | Now | After $a$ | After $aa$ |
 |---|---:|---:|---:|
@@ -29,207 +36,248 @@ Write $a$ for a press and $\epsilon$ for the empty history. Rearrange the same s
 | $aa$ | 0 | 1 | 0 |
 | $aaa$ | 1 | 0 | 0 |
 
-The middle two rows give a **witness against a merger**. A receiver given the same record for both histories must answer the same way on the same instruction. One answer will be wrong. In contrast, equality of the first and fourth rows on this page gives permission to merge them only for the displayed questions. Their unprinted columns may differ.
+Rows $a$ and $aa$ differ in a printed column. That is a witness against merging them. Rows $\epsilon$ and $aaa$ agree on the page. That permits merging them only for the printed questions.
 
-This asymmetry is the starting point of Apeiron. One witnessed disagreement can rule out an identification. To license one, we must say which further questions count and why the agreement covers them.
+## 2. What the instruments bring with them
 
-### In what sense is this before types?
+The first draft opened with
 
-Before we introduce a mathematical object called a *phase*, the parties can already expose the failure of a one-mark handover. Neither party has to name a state space, an identity type, a morphism or a higher cell to perform that comparison. They do need registration, a way of comparing marks, repeatable instructions, an order of performance and enough retention to put two trials side by side. Even the distinction between a press and a report costs something here.
+```lean
+structure Terms (X A O : Type) where
+  step : X → A → X
+  read : X → O
+```
 
-“Before” designates this order of justification. Our account of the trials uses ordinary mathematics. Lean uses types, equality, induction and, in some proofs, quotients to check that account. We have supplied a language in which to discuss the formation of another language. The origin of comparison and the ability to repeat an instruction remain open.
+This brings a carrier, a set of operations, a set of readings, total deterministic dynamics and equality of readings before any question is asked. These are good instruments for a bounded question. None of them is derived, and the revised Lean file no longer gives them a name of their own. It uses Aleph's signature `action : Context → State → State` and `observe : State → Readout` and says so.
 
-The working thought behind Apeiron is that mathematical necessity arises where our distinctions prove insufficient for further distinction. The lamp gives that thought a precise limit. If the parties give up prediction, the need for a third record disappears. If they keep prediction, no change of notation makes two records enough. The necessity belongs to what they have undertaken to do together.
+The draft also carried a direction. It called Apeiron "Pre-Aleph" and read compression as descent toward something more basic. We drop that picture, and we keep none of the following as silent terms.
 
-## 2. From a history to an object
+- Mathematics advances toward more basic structures.
+- Compression moves down a hierarchy.
+- Smaller physical scale explains more.
+- A complete description exists.
+- Every comparison sits inside one global presentation.
+- Everything is described by objects, relations, types or categories.
 
-Let $A$ be the permitted instructions. In the simplest presentation a history is a finite word $h$ over $A$, and $o(h)$ is the report. We assume a definite answer after every permitted finite word. Several tests can be packaged as a tuple of reports. The six marks in Section 1 alone do not supply such a total rule.
-
-A **row** records the answers to all future questions. Put
-
-$$
-R_h(w)=o(hw),\qquad
-h\sim k \quad\Longleftrightarrow\quad
-\forall w\in A^*,\ R_h(w)=R_k(w).
-$$
-
-We call the row an object for this task and write $[h]$ for the class of histories with row $R_h$. The two entries in the log at $h$ and $k$ remain separately addressable even when their rows coincide. This respects the distinction between an index and an observation profile in [TFQ-0452](../../dag/derivations/02_genesis/tfq_0452_identity_is_index_not_profile.md#L9-L14).
-
-**Proposition 1 (formation and elimination).** Equality of rows is the coarsest equivalence that preserves the current report and survives each instruction. A handover $c(h)$ suffices to recover every future answer exactly if and only if
+Consider
 
 $$
-c(h)=c(k)\ \Longrightarrow\ h\sim k.
+1+1+1+1+1+1+1+1 = 8 = 2^3 .
 $$
 
-**Proof.** Equality of functions is an equivalence. The column $\epsilon$ gives the current report. Reading column $aw$ gives $R_{ha}(w)$, so equal rows have equal successors. Conversely, take any relation preserving the current report and surviving each instruction. Induction along $w$ leaves the two final histories related, hence their reports agree. For the handover, a decoder gives a single answer for a given record and continuation. Conversely, assign to each attained record the row of any history producing it. The implication makes the assignment independent of the history. This also proves uniqueness on attained records. $\square$
+The second expression is shorter because it uses an operation the first lacks. Compression has added structure, not removed it. In the formal setting below this is a **revision**: a new operation is offered, and the question is whether the old agreement relation carries it (Theorem R2). Adding an operation, forgetting a distinction and changing language are three different moves. Agreement relations on a carrier are ordered by inclusion, and both refinement and coarsening are moves in that order. The order is not a direction of travel.
 
-The operation induced by $a$ is now forced on the rows.
+## 3. Relation to existing Aleph mathematics
 
-$$
-D_a(R_h)=R_{ha},\qquad (D_aR_h)(w)=R_h(aw).
-$$
+The review compared the draft with three Aleph files at base `8d51e6fb322d66c9c7d160bf23e14cc653405d6e`. None of the three has changed since that commit. The current equivalents are the same paths: [BehavioralQuotient](../../fm/lean/Aleph/1.1.0.0.204.BehavioralQuotient.lean), [ContextualCongruence](../../fm/lean/Aleph/ContextualCongruence.lean) and [DemandRelativeElimination](../../fm/lean/Aleph/Core/1.6.DemandRelativeElimination.lean). We checked every row against the Lean source. Two further Aleph sources turned out to be relevant: [ObservationalAdequacy](../../fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean) and [SeparatedWordsStateBound](../../fm/lean/Math/Computation/SeparatedWordsStateBound.lean).
 
-The raw press was supplied. Its action on predictive objects has been derived. Counting attained records, every exact handover needs at least as many values as there are distinct rows. The rows attain this bound. We have priced neither the work of finding a row nor the length of a proof of row equality.
+| Draft construction | Existing mathematics | Review | Our verdict | Action |
+|---|---|---|---|---|
+| `Terms.run` | `BehavioralQuotient.run`, `DRE.run`, `Aleph.IR.evalWord` | Duplicate | Duplicate. Aleph itself has three copies | Removed. `Agree.run_copies` proves the three agree |
+| `Terms.Same` | `BehavioralEq`, `DRE.obsEq`, `equivD` | Duplicate | Duplicate | Removed. `Agree.same_copies` proves the three coincide for one reading |
+| `Terms.coarsest` | `greatest_invariant_relation`, `equivD_maximal` | Duplicate | Duplicate | Removed, used directly |
+| `Terms.Row`, `row_eq` | `BehavioralState`, `quotient_eq_iff_behavioral_eq` | Duplicate | Duplicate | Removed |
+| `Terms.view`, `Terms.act`, `replay` | `quotientObserve`, `quotientAction`, `quotient_word_observation` | Duplicate | Duplicate | Removed |
+| `Terms.descends` | `Quotient.lift`; `ObservationalAdequacy.induced_iff_factors` | Not listed | Standard | Removed |
+| `Terms.factors` | `comparisonMap` (stable case) | Overlap with demand-relative factorization | Partial overlap with `comparisonMap`. DRE factorizes *instructions* by translations $\rho$, not *records*, so there is no overlap with DRE | Kept as `Agree.factors`, which drops the stability hypothesis |
+| `Terms.revision` | `equivD_union` (added reading); `induced_iff_factors` (one map) | Overlap | The reading half is `equivD_union`. The two-condition iff for an added operation under all mixed words is not stated in the files checked | Kept as `Agree.revision`, rebased |
+| `Terms.bilingual` | `DRE.Safe` (one carrier, a translation certificate) | Possible extension | Two-carrier analogue of `Safe` with an iff. Vacuous without a matched pair | Kept, with `bilingual_vacuous` and the non-vacuous fixture `Pulse.reset_match` |
+| `Words.product_iff` | Two-sided syntactic congruence (Słomiński, noted in `ContextualCongruence`) | Standard | Standard | Kept as a short check for the suffix countermodel |
+| `Pulse.first_failure` | `SeparatedWordsStateBound` (separated words force distinct states) | Investigate | Uses the same counting step. New part: a failed fixed-width predictor *produces* the separated family on a unary trace | Kept |
+| `Pulse.translations` | none found | AlephIR fixture | Two shortest translations with a separator | Kept, recommended as an AlephIR fixture |
 
-There is a subtlety if the receiver must **update the very same encoding**. Then $c(h)=c(k)$ must also imply $c(ha)=c(ka)$ for each $a$. For a constant lamp, a record that singles out exactly length two decodes every answer. Lengths zero and one share a record but their successors do not. Dropping the length flag entirely gives an updatable one-record system. Thus a redundant distinction can itself make updating harder.
+Three other review findings were checked.
 
-### When can two objects be composed?
+- **Vacuity.** Theorem 7 of the first draft holds when no old pair matches, so it then certifies anything. `Agree.bilingual_vacuous` proves this. The worked example is not vacuous, because `Pulse.reset_match` exhibits the matched reset pair for both translations.
+- **Cost.** The least record count is not the least description, computation or proof. The draft said so, and Section 7 now separates these quantities.
+- **Learning baseline.** Angluin's $L^*$ ([Angluin 1987](https://doi.org/10.1016/0890-5401(87)90052-6)) identifies the minimal automaton of a regular language in polynomially many queries, given a teacher that answers membership and equivalence queries exactly. That is a result about one protocol, not about learning in general. Any Apeiron learning experiment must beat or differ from it. The next experiment (Section 9) uses it as the control.
 
-Appending a given word acts on rows. It takes a further argument to use a *row* in place of that word.
+The review also reported independent reproduction of the finite tables and matching source hashes. Our own runs are in the [change log](paper_change_log.md).
 
-**Proposition 2 (product).** The rule $[h]\cdot[k]=[hk]$ is well defined precisely when
+## 4. Retained formal results
 
-$$
-x\sim y\ \Longrightarrow\ px\sim py \quad\text{for every prefix }p.
-$$
+All are **PROVED** in [Apeiron.lean](lean4/Apeiron.lean) with core Lean 4.35 and no `Classical.choice`. They are statements about stated instruments. None of them settles a philosophical question.
 
-**Proof.** A product permits substitution in its second argument, giving the condition. For sufficiency, replacing $h$ by an equivalent history preserves the row after $k$ by Proposition 1. Replacing $k$ then uses the prefix condition. Associativity and the unit $[\epsilon]$ follow from concatenation. $\square$
+**R1 (forgetting).** For any record $c$ on positions, a map from records to agreement classes compatible with $c$ exists iff $c(x)=c(y)$ implies agreement after every continuation (`Agree.factors`). The record need not be updatable in place. On a constant lamp the flag "length is two" decodes every answer, yet lengths $0$ and $1$ share a flag while their successors do not.
 
-For a report that says whether a word ends in $ab$, the histories $\epsilon$ and $b$ have identical futures. A one-letter continuation cannot complete $ab$ from either, and a longer continuation supplies its own last two letters. Yet prefixing $a$ gives $a$ and $ab$, with different reports. Prediction has given us objects and actions, while the proposed product fails. This is a concrete reason to justify composition separately. There is no claim here that higher coherence follows from observation.
+**R2 (revision).** Add one operation $b$ and one reading $t$. The agreement relation is unchanged under all mixed words iff, for every old agreeing pair, $t$ agrees and $b$ sends the pair to an agreeing pair (`Agree.revision`). In the contrapositive, which needs classical logic and is stated in prose, the relation is strictly refined iff some old agreeing pair is separated by $t$ or broken by $b$.
 
-## 3. Revision of the terms
+**R3 (two carriers).** Let two devices implement shared instructions on their own positions. Every old match survives the added pair $(b,c)$ and readings $(t,u)$ iff matches send $t,u$ to equal values and $(b,c)$ to matches (`Agree.bilingual`). The statement is empty without a matched pair (`Agree.bilingual_vacuous`). The lamp example has one (`Pulse.reset_match`).
 
-Use a more general presentation for this section. A raw position $x$ can be a history, a log entry with private notes, or a state of a supplied machine. Write $x\cdot w$ for the result of executing $w$ from it. The same proof as in Proposition 1 works with $R_x(w)=o(x\cdot w)$.
+**R4 (products, standard).** Classes of histories multiply by concatenation iff agreement is preserved by every prefix (`Words.product_iff`). For the report "the word ends in $ab$", the histories $\epsilon$ and $b$ agree after every continuation, while $a$ and $ab$ do not. The quotient exists and the product does not.
 
-Keep the old instructions and report. Offer a new instruction $b$ and a further reading $t$. Let $\sim_+$ compare the paired report $(o,t)$ after every finite mixture of old and new instructions.
+**R5 (three records).** Any deterministic realization of the prefix $1001$ has three distinct initial records. With at most three records it repeats with period three (`Pulse.three`, `Pulse.forced`). Without the bound, a device that copies $100100$ and stays dark agrees through index five and differs at six (`Pulse.finite_ambiguity`).
 
-**Theorem 3 (revision).** If $x\sim_+ y$ then $x\sim y$. The two relations coincide exactly when both conditions below hold for every old pair $x\sim y$.
+**R6 (cost of departure).** If a rival agrees with the pulse below index $N\ge 3$ and differs at $N$, it needs $N-1$ distinct reachable records, and a missed flash attains this (`Pulse.dissent`, `Pulse.freeze`, `Pulse.first_failure`). Enumeration for one through five records reproduces the finite table (**CHECKED** in [Rust](code/rust/src/main.rs)).
 
-1. The readings agree, $t(x)=t(y)$.
-2. The proposed successors agree on the old terms, $b(x)\sim b(y)$.
+**R7 (two translations).** A right-hand device with involutions $p,q$ implements the left press by $pq$ and by $qp$. Both agree with the left lamp forever, no shorter fixed word does, and the probe "apply $p$, then read" separates them after one use (`Pulse.translations`, `no_shorter`, `separator`). Which one is correct depends on what the parties mean by that probe.
 
-**Proof.** Restrict to old words and project to $o$ to get the inclusion. If the relations coincide, the empty word forces the first condition and the word $b$ followed by any old word forces the second. Conversely, the old relation already survives old steps. The two conditions make it exact for the paired report and stable under the new step. Proposition 1 applies to every mixed word. $\square$
+**R8 (incomparable learners).** On the same three-position device, a learner who may press $q$ and reads the lamp cannot tell *early* from *late* but can tell *flash* from *early*. A learner with no instruction who reads "is late" has the opposite pattern (`Pulse.learners_incomparable`). Neither learner's distinctions contain the other's.
 
-A failure tells us what to do. If a test disagrees, keep the two records apart or withdraw the test. If two successors disagree on an old column $w$, the new column $bw$ exposes the defect. When neither fails, both additions can be implemented on the old rows. Reading the theorem backwards gives a deletion test. Compute sameness using the reduced vocabulary and check the removed operations and tests against that relation.
+## 5. Five hypotheses
 
-For example, suppose the lamp also has a concealed switch. Ordinary presses leave the switch untouched and the visible cycle ignores it. A new instruction sets the phase to a flash or to darkness according to that switch. Two copies of the same old phase now demand different answers. A name for the switch is optional. Some way of carrying its effect is compulsory if the instruction stays.
+Each hypothesis gets three passes. The researcher builds the strongest version, the adversary attacks it and the adjudicator keeps what survives. The labels are **ESTABLISHED** (published mathematics), **PROVED** (Lean here), **CHECKED** (finite computation here), **ASSUMED**, **CONJECTURE**, **REFUTED** and **OPEN**. The hypotheses are not merged into one theory. A theorem that constrains a hypothesis is not taken to refute it: each verdict below is attached to a narrow, stated claim, and the broad hypothesis is judged separately at the end of the section.
 
-For a finite, completely given transition table, one can start with blocks of equal reports and repeatedly split a block when successors under a letter lie in different blocks. Every strict split increases the block count, bounded by the number of positions. At stability Proposition 1 certifies the result, since no split ever separates equal full rows. On a partial log a missing successor is a missing measurement. Treating it as an ordinary output would change the experiment.
+### Hypothesis I · Learning and compression are the same thing
 
-## 4. How long can a rival agree?
+**Researcher.** A system learns when it finds a more economical organization of the distinctions that matter. In the lamp setting the most economical exact organization is the coarsest relation preserving the reading under all continuations. Aleph proves it is coarsest (`greatest_invariant_relation`). Under the $L^*$ protocol, a regular target is identified from queries. Compression comes in at least five kinds: of a representation (records), of a computation (native letters per use, R7), of a proof (statement against proof length), of future effort ([prospective compression](docs/papers/full_2605.09985.txt#L36-L50)), and compression that permits new constructions (R4). On this view learning is movement in any of these that keeps the demanded distinctions.
 
-Let $f_n$ be the lamp after $n$ presses and $r_n$ the record at that point. Our comparison class consists of deterministic devices started once, with one input letter, a fixed report for each record and a fixed successor for each record. Equivalently,
+**Adversary.**
 
-$$
-r_i=r_j\quad\Longrightarrow\quad
-f_i=f_j\ \text{ and }\ r_{i+1}=r_{j+1}.
-$$
+- *Learning a fact can enlarge one representation and not another.* Let $P(n)=[n\bmod 3=0]$ and, for $N$ divisible by three, $Q_N(n)=[n<N]\,[n\bmod 3=0]$. Before index $N$ the pulse needs three records. Every deterministic unary realization of $Q_N$ needs $N-1$ reachable records, and one attains it (R6). Yet $Q_N$ has a program made of a fixed expression plus a binary encoding of $N$, so its length is $c+\lceil\log_2(N+1)\rceil$ for a constant $c$ that depends on the programming language. Record count grows linearly while this available description grows logarithmically. This is an upper bound on one description. No lower bound on minimum description length for every $N$ is claimed: for special $N$ the shortest program can be much shorter.
+- *Two-part codes do not decide.* Charge the data as well as the model, and both the pulse and the foil code the six observed bits. The data cannot choose between them (R5). Preferring the shorter model is a further choice.
+- *Overfitting.* With five records three devices fit $100100$, and two of them predict darkness next (R6 table).
+- *Lossy compression is not learning.* Merging $a$ with $aa$ shortens the record and destroys prediction (R1 fails).
+- *Short is not tractable.* $2\uparrow\uparrow n$ is a short expression whose expansion is infeasible. [Aksenov et al.](docs/papers/2603.20396.txt#L9-L22) find unwrapped length exponential in definitional depth in Mathlib. [Maruyama and Seya](docs/papers/2612.14016.txt#L16-L30) construct short provable propositions whose every proof exceeds any computable bound in the budget, and a second kind computable with $H$ bits whose certificate is still long.
 
-We count **distinct reachable records**. An external clock that can change the answer would have to be included in the record.
+**Adjudicator.**
 
-**Proposition 4 (the four-mark constraint).** The prefix $1001$ requires at least three records. With at most three, it forces $r_{n+3}=r_n$ for all $n$.
+- "Every learning event reduces the minimum deterministic record count": **REFUTED** (R6, PROVED).
+- "Measures of compression can diverge": **PROVED** for record count against an available program ($Q_N$ above, with R6). Records against proof length: **ESTABLISHED** (Maruyama–Seya).
+- "Every learning event reduces description length": **OPEN** as formulated. It needs a fixed description language and a definition of the learning event.
+- Myhill–Nerode says when a minimal deterministic representation *exists* and what it is: **ESTABLISHED**. Identifying it from finite data, whether that is computable, what it costs, and whether a given learner terminates are separate questions. $L^*$ answers them for one query protocol on regular targets. Without such terms finite observations do not certify the infinite continuation (R5).
+- "Learning and compression are one phenomenon": **OPEN**. The results above rule out identifying compression with any single one of these quantities.
 
-**Proof.** The first report separates $r_0$ from $r_1$ and $r_2$. If $r_1=r_2$, then $r_2=r_3$, contradicting the last two reports. The fourth report is bright, so the only possible return among these three records is $r_3=r_0$. Repeating the same instruction propagates this equality. $\square$
+### Hypothesis II · Human mathematics is the accessible part of a larger mathematics
 
-Let $P$ denote the resulting pulse $100100100\ldots$. The three rows are realised by a cycle with one bright position. For a one-letter alphabet every prefix can be moved to the end, so Proposition 2 applies. The row product is addition of press counts modulo three. This is where $\mathbb Z/3\mathbb Z$ enters the construction. The record bound, or another justification of periodicity, does real work.
+**Researcher.** Model a learner by what it can do: its instructions, its readings, and what it can keep. Its accessible distinctions form its agreement relation. Its accessible constructions are those its quotient supports, such as R4 products. Two learners can reach the same results on shared comparisons with different internal organizations. The two translations of R7 run opposite cycles inside and match outside (`reset_match`). An automated search such as AlephIR could in principle find a representation that is checkable and useful while being long or unstructured to a human reader.
 
-For the log in Section 1, keeping “now” and either future column preserves all three displayed distinctions. Keeping “now” alone loses one. Without a bound on memory, even all three columns together permit a lamp that never lights again after the second flash. How much extra memory would that explanation cost?
+**Adversary.**
 
-### A bound from the first failed prediction
+- *Inclusion needs an ambient.* "Accessible portion of" assumes one collection that contains every learner's distinctions. R8 gives two learners whose distinctions are incomparable. They have a common refinement only because both act on a carrier we built for them. Without a shared carrier, inclusion between their mathematics is undefined, not false.
+- *"Hard to comprehend" has no measure here.* Proof length is a measure (Maruyama–Seya), but proof length is not comprehension. A long but regular proof can be easy and a short one opaque.
+- *Equal results are relative to the chosen comparisons.* R7's learners agree until someone applies the probe $p$.
 
-**Lemma 5.** Fix a rule $F$ predicting a bit from the preceding $d$ bits. Write $W_i=(f_i,\ldots,f_{i+d-1})$. Suppose $F(W_i)=f_{i+d}$ for every $i<k$, and $F(W_k)\ne f_{k+d}$. Then $r_0,\ldots,r_k$ are pairwise distinct.
+**Adjudicator.**
 
-**Proof.** Suppose $r_i=r_j$ with $i<j\le k$. Advance both copies by $k-j$ steps. The record at $s=i+k-j<k$ now equals the record at $k$. Determinism makes the next $d$ reports equal in pairs and also equates the reports at offset $d$. Hence $W_s=W_k$ and $f_{s+d}=f_{k+d}$. The same prediction would have to succeed and fail on the same input and target. $\square$
+- "Different learners may have incomparable accessible distinctions": **PROVED** (R8).
+- "Different internal representations, identical results on all shared comparisons": **PROVED** (R7, `reset_match`).
+- "These are parts of one universal mathematics": **ASSUMED** wherever it is used. It becomes a statement only once a joint instrument is given, and then the "universal" collection is the join of those instruments.
+- "AlephIR can find mathematically useful representations that humans find hard": **CONJECTURE**. To become testable it needs a comprehension proxy fixed in advance, for example proof size together with reuse by human-written proofs, on AlephIR's blind-replay outputs.
 
-**Theorem 6 (cost of missing a flash).** Suppose a rival agrees with $P$ at every index below $N\ge 3$ and disagrees at $N$. It needs at least $N-1$ reachable records. If $P_N=1$, the minimum is exactly $N-1$.
+### Hypothesis III · Regularities in the world constrain mathematics
 
-**Proof.** The pulse obeys the two-bit rule
+**Researcher.** Once the parties undertake to predict the lamp, the prefix $1001$ forces three distinct records in *every* notation (R5). Clocks compared after different journeys disagree whatever coordinates are used. Constraints of this kind act on all representations at once.
 
-$$
-F(u,v)=\neg(u\lor v).
-$$
+**Adversary.**
 
-Indeed its successive input pairs are $10,00,01$, with outputs $0,1,0$. The first failed window of the rival starts at $k=N-2$. Lemma 5 forces $k+1=N-1$ records.
+- *A constraint gives lower bounds, not identifications.* The data force at least three records. They never force the cycle: the foil agrees through index five (R5), and any finite run has rivals (R6). The cycle needs a memory bound, which is an economy choice.
+- *Which comparisons count is chosen.* A change of language preserves every shared comparison: R7's two translations match on every word of the shared instruction. A different prediction is a word on which they differ. The probe "apply $p$, then read" is such a word only after the parties decide it is a shared comparison.
+- *A successful model need not fix what its terms mean.* Heisenberg and Schrödinger pictures, or Lagrangian and Hamiltonian mechanics, agree on predictions and differ in what they make primary. This is **ESTABLISHED** physics and outside our formal reach.
 
-For sharpness, a flash at $N$ has two dark predecessors. Take records $0,\ldots,k$, report $P_i$ at record $i$, advance by one until $k$, then stay there. The record at time $n$ is $\min(n,k)$. It reports both dark predecessors correctly and stays dark at $N$. All $k+1$ records are reached. $\square$
+**Adjudicator.**
 
-At $N=6$ the rival can use the path $0\to1\to2\to3\to4\to4$ with labels $1,0,0,1,0$. This gives a finer answer than fitting the shortest cycle. **Every fitting device with at most four reachable records must flash next. With five, both answers are possible.**
+- "Within a fixed set of shared comparisons, a change of language is a match from the reset pair, and a different prediction is a separating word": **PROVED** (definition of `Match` with R3 and R7).
+- "Comparisons supply lower bounds and witnesses against merging. Identifications need an added economy term": **PROVED** in the lamp setting (R5, R6).
+- "In the lamp setting, the necessity of the cycle uses both a comparison and a record bound" (R5): **PROVED**. This constrains any account that credits necessity to world constraints *alone*. Whether such an account survives elsewhere is **OPEN**.
+- "The set of shared comparisons is fixed by the world": **ASSUMED** in every physical use, **OPEN** as a question.
 
-As an independent finite check, name records in order of first visit. With $n$ reachable records the first repeat must return from $n-1$ to some $j<n$. For the sizes below, the sample fixes the label of every visited record. Enumerating these return points exhausts the class up to renaming.
+### Hypothesis IV · There is no privileged global presentation
 
-| Reachable records | Return points fitting $100100$ | Corresponding bit at index 6 |
-|---:|---|---|
-| 1 or 2 | None | — |
-| 3 | 0 | 1 |
-| 4 | 1 | 1 |
-| 5 | 1, 2, 4 | 0, 1, 0 |
+**Researcher.** R7 gives two equally short translations with no internal reason to prefer either. Aleph's [PairwiseGlobalObstruction](../../fm/lean/Aleph/0.4.1.13.9.PairwiseGlobalObstruction.lean) gives three Boolean constraints that are pairwise satisfiable and jointly unsatisfiable. [Abramsky and Brandenburger](docs/papers/10.1088_1367-2630_13_11_113036.txt#L7-L20) show that contextual empirical models have no global section. So local agreement need not glue.
 
-The bound measures the memory needed for a late departure from an observed regularity. It places no probability on the next flash. A preference for fewer records is an additional choice.
+**Adversary.**
 
-## 5. One instruction in two languages
+- *Inside the Aleph instrument a common quotient is free.* For any family of readings on one carrier with deterministic dynamics, agreement under the joint demand is the intersection of the agreements, $E_{D_1\cup D_2}=E_{D_1}\cap E_{D_2}$ (`ContextualCongruence.equivD_union`). It is the coarsest relation preserving all of them at once. Its quotient is canonical up to isomorphism. The two translations also live together on the product carrier.
+- *R7 uses copies.* The separating probe acts on "a copy of the right position". If a test consumed or altered the device, "continue" and "probe" could not both be performed from the same position. That is exactly the setting in which contextuality arises.
+- *A canonical quotient is not a canonical presentation.* Five claims need to be kept apart: a canonical equivalence, a canonical quotient up to isomorphism, a canonical encoding, a canonical generative language, and a universally optimal representation. `equivD_union` gives the first two under supplied joint terms. It says nothing about the last three.
+- *Ties are not obstructions.* Two minimal translations show that minimality does not select. They do not show that no optimum or no global presentation exists.
 
-Now let the spelling of the instruction vary. A left device accepts $a$. A right device accepts only $p$ and $q$. The parties seek a common instruction $s$ that the left will implement by $a$ and the right by a fixed word. A successful translation must agree on the lamp after every number of uses from reset. Each use begins where the previous one ended.
+**Adjudicator.**
 
-The parties have already agreed to seek one repeatable instruction, to start from reset and to compare lamps. What they have yet to discover is whether a sequence of right-hand instructions can play that role, and whether the observations select just one sequence.
+- "No common demand-preserving quotient exists" on one deterministic carrier with jointly performable comparisons: **REFUTED** (`equivD_union`, ESTABLISHED in Aleph).
+- "No global section when comparisons are performable only in contexts": **ESTABLISHED** (Abramsky–Brandenburger; Aleph's Boolean instance).
+- "Minimum length does not uniquely identify a translation": **PROVED** (R7). This shows the set of minimizers has at least two elements. It does not show that the set is empty, or that no translation is optimal across several demands.
+- Whether a canonical encoding, generative language or universally optimal representation exists, even where the common quotient does: **OPEN**.
+- What licenses *requiring* a global presentation? A common quotient is free when all comparisons can be performed jointly on one carrier, and is an extra term otherwise. Whether joint performance is the *only* route to it in this setting is **OPEN**. This is narrower than rediscovering [LGGR](../ANA-090-LGGR/paper.md), [CODA](../ANA-100-CODA/paper.md) or the [projection obstruction](../ANA-021-PROJ-OBS/README.md) programmes, and it points at them.
 
-### An exact condition for revising a translation
+### Hypothesis V · Mathematics begins when substitution fails
 
-For arbitrary raw positions $x$ on the left and $y$ on the right, write $x\,M\,y$ if their reports agree after every word of the shared instructions, each interpreted on its own side. The native alphabets and positions may differ.
+**Researcher.** Two histories are treated as interchangeable until a comparison exposes a difference that matters. Then the criterion, the representation, the permitted operations or the question must change. R2 makes this exact for one kind of change: a fixed agreement relation must be refined iff some added reading or operation breaks an old substitution. The lamp's third record is forced by the failure of the substitution $a\leftrightarrow aa$. The same pattern repeats elsewhere: a new test, the concealed switch of the first draft, a new operation.
 
-**Theorem 7 (bilingual extension).** Add a shared instruction implemented by $b$ on the left and $c$ on the right, and a shared test read as $t$ and $u$. Every old match survives every mixed word exactly when
+**Adversary.**
 
-$$
-x\,M\,y\quad\Longrightarrow\quad
-t(x)=u(y)\ \text{ and }\ b(x)\,M\,c(y).
-$$
+- *Coarsening needs no failure.* Forgetting a distinction is licensed by agreement (R1). Compression of this kind starts from success.
+- *New constructions need no failure.* The product of R4 depends on a two-sided condition, which is an existence question. The symmetry that makes $pq$ and $qp$ equally good (`alignment`) was found by noticing a conjugacy, not by a failure. In $8=2^3$ the exponent records a pattern that held. Anti-unification ([Antić](docs/papers/2407.15510.txt#L189-L216)) builds generalizations from agreements among instances.
+- *Failure needs a criterion.* A substitution can fail only against an interchangeability criterion already in force. Failure cannot be the beginning, only a step.
 
-**Proof.** For necessity, read the new test immediately. Then issue the new instruction and compare the old reports on every old continuation. For sufficiency, matching already survives each old instruction by the definition of $M$. The second condition preserves it across the new instruction. Induction leaves a match after any mixed word, where both reports agree. $\square$
+**Adjudicator.**
 
-One can require less by protecting only a chosen start pair and the pairs reached from it. A reset trace alone gives no assurance about unused positions. The quantified theorem protects all old matches.
+- "When a supplied deterministic system is extended by a reading and an operation, failed substitution is necessary and sufficient for its agreement relation to be refined": **PROVED** (R2 with its classical contrapositive). The theorem is about extending a supplied system and nothing wider.
+- "Inside an already supplied language, coarsening, products and symmetries can be found without a prior failure" (R1, R4, `alignment`): **PROVED** for these instances. These are constructions within a language. They do not say how that language was acquired, so they do not settle whether failed substitution is necessary or sufficient for acquiring concepts in general.
+- "Failed substitution is necessary, sufficient, both or neither for mathematical concept acquisition": **OPEN**.
+- "Failures drive most concept acquisition in practice": **CONJECTURE**, empirical and untested here.
 
-### A search with two winners
+Hypotheses I and V act on opposite moves in the same order of agreement relations: agreements license coarsening, and failures force refinement. This is an observation about the two hypotheses, not a synthesis. In the formal setting here, Hypothesis V gives the exact account of when a distinction becomes *compulsory*, and agreement (R1) gives the account of when one becomes *dispensable*. Neither account yet covers how new operations are found.
 
-For this example the two devices have separately labelled positions $0,1,2$, each starting at its own $0$. The lamp is bright only at $0$. The entries in the table are successor positions. On the right each individual instruction is an involution.
+### Where the five stand
 
-| Position | Left $a$ | Right $p$ | Right $q$ |
-|---:|---:|---:|---:|
-| 0 | 1 | 1 | 0 |
-| 1 | 2 | 0 | 2 |
-| 2 | 0 | 2 | 1 |
+| Hypothesis | Assessment | What the mathematics did |
+|---|---|---|
+| I. Learning and compression are connected | OPEN | Compression measures diverge (R6 against $Q_N$'s program) |
+| II. Accessible part of a larger mathematics | OPEN | Finite model of incomparable learners (R8) |
+| III. Encountered regularities constrain mathematics | OPEN | Comparison necessity shown in restricted settings (R5, R6) |
+| IV. No privileged global presentation | OPEN | Common quotients exist under joint terms and do not settle it |
+| V. Mathematics begins when substitution fails | OPEN | Exact local refinement criterion (R2) |
 
-Execute words left to right. Measure the cost of a translation by its number of native letters per use. The search tries the empty word and every word of length one or two.
+All five remaining open is the expected outcome at this stage. The mathematics constrains the hypotheses without yet choosing between them.
 
-| Right word | Lamp comparison with the left from reset |
-|---|---|
-| $\epsilon,q,pp,qq$ | First disagreement after one use |
-| $p$ | First disagreement after two uses |
-| $pq$ | Agreement forever via $0\to2\to1\to0$ |
-| $qp$ | Agreement forever via $0\to1\to2\to0$ |
+## 6. The eight questions, answered as far as the material goes
 
-The last two claims can be proved without sampling a long trace. In the table's numbering $qp$ acts exactly as $a$. The permutation exchanging 1 and 2 fixes reset, preserves the lamp and takes each $a$ step to a $pq$ step. Induction gives the result for every number of uses. Thus length two is minimal among all fixed native words, and there are two minimizers.
+| Question | What is now known | Status |
+|---|---|---|
+| 1. When is a comparison made | A comparison is a word followed by a reading. When it is performed is supplied | ASSUMED |
+| 2. What makes it relevant | Relevant to a proposed merger iff it separates the pair | PROVED (definition of agreement) |
+| 3. When is another required | An added reading or operation changes the relation iff it breaks an old agreeing pair (R2) | PROVED |
+| 4. What must survive | Exactly the kernel condition of R1 | PROVED |
+| 5. What may be forgotten | Any distinction inside agreement, if the record need not update. Updating adds stability | PROVED |
+| 6. When may the comparison itself be forgotten | Read R2 backwards: a reading or operation can be dropped iff the reduced relation already carries it | PROVED |
+| 7. Can the criteria change | Observations separate R7's translations but cannot choose which probe the parties mean. Aleph's demands are fixed inputs | OPEN |
+| 8. Can learning find an unavailable comparison | In this instrument every comparison is a word over a supplied alphabet. A new letter enters only by revision (R2). Discovering a letter not in the alphabet cannot be stated | OPEN |
 
-How can we tell the proposals apart? After one use, apply $p$ to a copy of the right position and read. For $pq$ the position is $2$ and stays dark. For $qp$ it is $1$ and lights. The familiar lamp has become a new test by changing what precedes it. The empty probe cannot separate the proposals, and the other one-letter probe $q$ preserves the lamp everywhere.
+## 7. Six properties, separated where possible
 
-This distinguishes the proposals. **Which one should be retained still depends on what the parties mean by the extra test.** If the left asks for a test bright at position 1, the right test “apply $p$ and read” respects the $qp$ alignment. If the left instead asks for brightness at position 2, the same right test respects the $pq$ alignment. More observations can settle a stated comparison. They cannot choose the comparison for us.
+[Aksenov et al.](docs/papers/2603.20396.txt#L9-L22) propose that human mathematics is the compressible part of formal mathematics. An alternative reading is that it is what humans can comprehend, and compressibility is one sign of that. We separate six properties. "Comprehensible" has no formal definition here, so every claim involving it is labelled.
 
-## 6. What the construction buys
+| Separation | Example | Status |
+|---|---|---|
+| Compressible, not computable | Prefixes of the halting set's characteristic sequence have complexity $O(\log n)$ (Barzdin), yet the set is not computable | ESTABLISHED |
+| Computable, not compressible | A fixed random finite string. For infinite computable sequences the prefixes compress, so this separation holds only for finite objects | ESTABLISHED |
+| Short statement, every proof long | Maruyama–Seya, first construction | ESTABLISHED |
+| Short program, long certificate | Maruyama–Seya, second construction: provability cost exceeds computation cost | ESTABLISHED |
+| Short expression, infeasible evaluation | $2\uparrow\uparrow n$; unwrapped Mathlib length (Aksenov et al.) | ESTABLISHED |
+| Many records, short program | $Q_N$: $N-1$ reachable records (R6), program length at most $c+\lceil\log_2(N+1)\rceil$ in a fixed language. Upper bound only | PROVED (records) / ESTABLISHED (program bound) |
+| Exact and minimal, not generative | The suffix-$ab$ quotient is the least exact presentation and supports no product (R4) | PROVED |
+| Discoverable only with a new choice | The flash at index 6 is not determined by $100100$ (R5). The intended translation is not determined by any original observation (R7) | PROVED |
+| Equal results, different organization | R7, `reset_match` | PROVED |
+| Distinguishable by one learner, not another | R8 | PROVED |
+| Comprehensible ≠ compressible | Regular long proofs can be easy and short ones opaque | ASSUMED (no measure) |
 
-The experiment gives three different answers to the question “must we add something?”
+Comprehensibility and discoverability are relational. Each is relative to a learner's instruments, as R8 shows for distinguishing. Compressibility, computability and provability can be defined without a learner. This is the clearest difference we found between the Aksenov et al. hypothesis and the alternative reading. Testing it needs a learner-relative measure, which is open question O3.
 
-- **A distinction can be compulsory.** For the predictive handover, histories $a$ and $aa$ must receive different records. Any encoding that works has paid for that difference.
-- **A primitive symbol can be dispensable.** The right device needs no new native instruction to implement the shared step. It can expand $s$ into two old instructions. A shorter inscription leaves the execution cost untouched.
-- **A choice can remain open.** The two expansions tie on cost and all original observations. A convention favoring the first spelling in a search would settle a software decision without finding any further fact about the lamp.
+The bundle's [bounded-interaction Myhill–Nerode](docs/papers/2603.21399.txt#L9-L25) makes the agreement relation depend on a probe family. That is a learner-relative version of agreement in a stochastic setting. [Giacobazzi, Ranzato and Scozzari](docs/papers/10.1145_333979.333989.txt) give the abstract-domain version of R2's operation condition. [Morita equivalence](docs/papers/10.1017_jsl.2017.59.txt) is a theory-level equivalence. A match of experiments in R3 does not establish it.
 
-In the vocabulary of this project, **Apeiron** asks what compels a formation. **Aleph** can study the structure available once its terms have been supplied. **AlephIR** can seek other encodings and check what they preserve. The example gives the three investigations a shared test case.
+## 8. Unresolved questions
 
-### Relation to the literature
+We keep six.
 
-The [representation-discovery review](docs/mathematical-foundations-representation-discovery.md#L9-L21) distinguishes discovering definitions in a host language from changing the available representation. We take up its [hide-and-reconstruct proposal](docs/mathematical-foundations-representation-discovery.md#L621-L627) on a scale where the entire candidate set and the counterexamples fit on a page.
+- **O1. Examining a demand.** Give a formal account of when a demand should change, beyond preservation of supplied demands. R7 shows that observations alone cannot choose it.
+- **O2. Joint performance and canonical presentation.** In a deterministic setting, is joint performance of comparisons on one carrier the exact condition under which a common quotient exists? Where it exists, is there ever a canonical encoding or language beyond the quotient up to isomorphism?
+- **O3. A learner-relative cost.** Fix one proxy for comprehension before testing. Does it separate from record count, letters per use and proof length on AlephIR outputs?
+- **O4. Learning and description length.** Fix a description language and a definition of a learning event. Does every learning event reduce two-part description length? Record count has already been separated from description length.
+- **O5. New letters.** Can the discovery of an instruction outside the alphabet be stated without supplying the alphabet in advance?
+- **O6. Beyond $L^*$.** On families with tied translations such as R7, where do query learners report a unique answer that the data do not support?
 
-1. **Observation.** Proposition 1 is the deterministic residual construction behind Myhill–Nerode minimization and Moore machines. [Nixon, *The Myhill–Nerode Theorem for Bounded Interaction*](docs/papers/2603.21399.txt#L9-L25) studies finite partially observable stochastic systems with bounded controllers and a clock-aware exact result. Our continuations are finite words. We use none of the probabilistic sufficiency conclusions.
-2. **Repair.** [Giacobazzi, Ranzato and Scozzari, *Making Abstract Interpretations Complete*](https://doi.org/10.1145/333979.333989), discussed in [the review](docs/mathematical-foundations-representation-discovery.md#L237-L253), ask when an abstraction preserves an operation exactly and how changing a domain can restore completeness. Our condition $[b(x)]=\bar b([x])$ is the elementary quotient case. We make no transfer of their fixed-point results.
-3. **Different languages.** [Antić, *Algebraic Anti-Unification*, Definition 4](docs/papers/2407.15510.txt#L189-L216) orders terms by inclusion of their instance sets in both algebras. The [conclusion](docs/papers/2407.15510.txt#L1405-L1415) explicitly proposes extending the framework to different languages. Our common instruction is a restricted interpretation problem. We supply its arity, compare behavior, and minimize word length. This leaves the bilingual generalization order and the discovery of the shared signature open.
-4. **Equivalence.** The [review's discussion of Morita equivalence](docs/mathematical-foundations-representation-discovery.md#L214-L220) needs care. [Barrett and Halvorson](https://arxiv.org/abs/1506.04675) distinguish Morita equivalence from ordinary categorical equivalence. [Tsementzis](https://doi.org/10.1017/jsl.2017.59) treats a qualified correspondence involving extensions and models in Grothendieck topoi. A match of experiments establishes neither a common definitional extension nor an equivalence of whole theories.
-5. **Cost and reuse.** [Aksenov et al.](docs/papers/2603.20396.txt#L9-L22) distinguish wrapped from expanded length. [Maruyama and Seya](docs/papers/2612.14016.txt#L16-L30) separate statement, program and proof size in their type-theoretic setting. [Hernandez Cano et al.](docs/papers/full_2605.09985.txt#L36-L50) study prospective reuse in a visual programming task. Our counts concern records and native letters. They do not measure proof length or demonstrate learning on unseen tasks.
+## 9. The next experiment
 
-### The next experiment
+Give two parties several devices with different native instruction sets, and withhold the names and number of the shared operations. Run $L^*$ as the control. Let a search propose a small shared vocabulary and implementations, with the option to decline a match. Before revealing more probes, record the surviving alternatives and which experiments would separate them. Then reveal a separately chosen family of comparisons. Record false mergers, missed matches, native execution length and verification effort separately. R7 is a control case: a method that reports a unique translation from the original lamp alone has failed. R8 is a second control: a method that places two learners in one ambient without a joint instrument has assumed what Hypothesis II asks.
 
-Give two parties several devices with different native instruction sets. Withhold the names and number of shared operations. Let a search propose a small vocabulary and implementations, including the option to decline a match. Before revealing any additional probes, record the surviving alternatives and which new experiments would distinguish them. Then reveal a separately chosen family of comparisons. Record false mergers, missed matches, native execution length and verification effort separately. The two tied translations above are a control case. A method reporting unique recovery on the original lamp alone has already failed.
+## 10. Apeiron, Aleph and AlephIR
 
-What remains open is how the parties come to demand a further distinction at all. The lamp shows something narrower and usable. Once they undertake to answer a further question, an old way of treating two histories as one can become untenable. That is a reason to build an object, and a way to say when it may be given up.
+Aleph studies what is preserved once the demands are supplied. AlephIR searches for other encodings and checks what they preserve. Apeiron asks how the demands and instruments themselves come to be supplied or changed. The first draft claimed more distance from Aleph than it had, and the revision removes the duplicate layer. Much of the mathematics needed is already in Aleph. What was missing was the questions about the demand itself.
 
 ---
 
 ### Formal and computational record
 
-The [Lean development](lean4/Apeiron.lean) checks the stated relation and quotient criteria, the memory bounds and the translation example. The [Rust experiment](code/rust/src/main.rs) independently enumerates small predictors and native words. The [claim ledger](paper_claim_ledger.md) separates theorems, finite checks and interpretation. The [change log](paper_change_log.md) gives the source revision, commands and evidence limits.
+The [Lean file](lean4/Apeiron.lean) imports three Aleph modules and proves R1–R8. The [Rust experiment](code/rust/src/main.rs) enumerates small predictors and native words, and is unchanged. The [claim ledger](paper_claim_ledger.md) gives the status of every claim. The [change log](paper_change_log.md) gives commands, toolchains, results and hashes. A Lean proof here establishes a statement about stated instruments. It does not establish any of the philosophical readings in Section 5.
