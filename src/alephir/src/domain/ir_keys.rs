@@ -5,14 +5,12 @@
 //! Extracted from `store.rs` so key computation and domain contracts carry
 //! zero SQLite or filesystem dependencies.
 
-use crate::domain::expr::{canonical_json, extract_dep_names, sha256_hex, Budget};
+use crate::domain::expr::{canonical_json, extract_dep_names, sha256_hex};
 use crate::outcome::EngineError;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use std::collections::BTreeSet;
-use std::path::PathBuf;
 
-pub const SCHEMA_VERSION: i32 = 4;
 pub const CORPUS_CONTRACT_VERSION: &str = "export-ir-v1";
 
 /// Version the scope encoding so existing import-closure values cannot be mistaken for it.
@@ -134,20 +132,6 @@ pub fn record_dep_pairs(row: &Value) -> Option<DependencyPairs> {
         }
     }
     Some(set)
-}
-
-#[derive(Clone, Debug)]
-pub struct IngestConfig {
-    pub db_path: PathBuf,
-    pub compiler_identity: String,
-    pub exporter_identity: String,
-    pub proof_body_policy: String,
-    pub package: String,
-    pub source_sha256: String,
-    pub owner: String,
-    pub batch_size: usize,
-    pub resume: bool,
-    pub budget: Budget,
 }
 
 #[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]

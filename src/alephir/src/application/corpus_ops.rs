@@ -10,13 +10,13 @@ use crate::domain::expr::{
 use crate::domain::ir_keys::{
     exact_key, head_constant, is_sha256, record_dep_pairs, skeleton_key, type_key, BackfillReport,
     DeclarationDetail, DeclarationSummary, DepEdge, DepNodeInfo, DepQueryReport,
-    FamilyAnalysisReport, IngestConfig, IngestReport, QueryFilter, BUILD_SCOPE_PREFIX,
-    CORPUS_CONTRACT_VERSION, SCHEMA_VERSION,
+    FamilyAnalysisReport, IngestReport, QueryFilter, BUILD_SCOPE_PREFIX, CORPUS_CONTRACT_VERSION,
 };
 use crate::infrastructure::jsonl::{
     parse_json_bounded, read_bounded_line, LineRead, MAX_JSON_DEPTH,
 };
 use crate::infrastructure::sqlite_ffi::TxGuard;
+use crate::infrastructure::store::SCHEMA_VERSION;
 use crate::infrastructure::store::{
     indexed_dep_pairs, persist_interned_subtree, reconcile_deps, recorded_dep_pairs, BoundedLru,
     CorpusStore, IngestStmts, PersistCaches, RefusalOrError, KEY_CACHE_LIMIT,
@@ -32,6 +32,22 @@ use std::path::Path;
 use std::time::Instant;
 
 const MODULE_CACHE_LIMIT: usize = 32_768;
+
+/// The ingest command (application input; moved from `domain::ir_keys` in
+/// ALEPHIR_REFACTOR_006 because it names the database path).
+#[derive(Clone, Debug)]
+pub struct IngestConfig {
+    pub db_path: std::path::PathBuf,
+    pub compiler_identity: String,
+    pub exporter_identity: String,
+    pub proof_body_policy: String,
+    pub package: String,
+    pub source_sha256: String,
+    pub owner: String,
+    pub batch_size: usize,
+    pub resume: bool,
+    pub budget: Budget,
+}
 
 /// Stream ExportIR JSONL into SQLite with batched transactions, duplicate handling,
 /// bounded per-declaration interning + bounded key cache, prepared-statement reuse,
@@ -228,7 +244,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             ..cfg.budget
         };
 
-        let tid = match decl_interner.intern_with_budget(type_tree, &decl_budget, Some(started), 0)
+        let tid = match decl_interner.intern_with_budget(type_tree, &decl_budget, Some(&started), 0)
         {
             Ok(id) => id,
             Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
@@ -243,7 +259,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             Err(InternStop::Error(e)) => return Err(e),
         };
         let bid = if let Some(bt) = body_tree {
-            match decl_interner.intern_with_budget(bt, &decl_budget, Some(started), 0) {
+            match decl_interner.intern_with_budget(bt, &decl_budget, Some(&started), 0) {
                 Ok(id) => Some(id),
                 Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
                 Err(InternStop::BudgetHit(bk, lim)) => {

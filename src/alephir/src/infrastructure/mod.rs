@@ -3,6 +3,7 @@
 //! AuthorityEffect: None.
 
 pub mod account_io;
+pub mod clock;
 pub mod export_runner;
 pub mod jsonl;
 pub mod owner_lock;

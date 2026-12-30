@@ -521,6 +521,19 @@ fn subst_verify_budget_counts_exact_expansion() {
 
 #[test]
 fn subst_verify_default_budget_refuses_wide_blowup() {
+    // The 1900-deep fixture is built, serialized and dropped recursively by
+    // serde_json; a debug build overflows the 2 MiB test-thread stack
+    // (ALEPHIR_REFACTOR_006: `cargo test -j 1` aborted here on main too).
+    let stack = if cfg!(debug_assertions) { 64 << 20 } else { 8 << 20 };
+    std::thread::Builder::new()
+        .stack_size(stack)
+        .spawn(subst_verify_default_budget_refuses_wide_blowup_body)
+        .expect("spawn")
+        .join()
+        .expect("test body");
+}
+
+fn subst_verify_default_budget_refuses_wide_blowup_body() {
     // 329 KB archive whose expansion is ~197M nodes (> the 100M default).
     // Before the repair the decoder built the expansion first; under a
     // 4 GB address-space cap it aborted on allocation (receipt).

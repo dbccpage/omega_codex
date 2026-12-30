@@ -180,7 +180,7 @@ pub fn analyze_jsonl<R: BufRead>(
             duplicate_identities.push(format!("{module}::{name}"));
         }
 
-        let tid = match interner.intern_with_budget(type_tree, &budget, Some(started), 0) {
+        let tid = match interner.intern_with_budget(type_tree, &budget, Some(&started), 0) {
             Ok(id) => id,
             Err(InternStop::Refused(reason)) => return Ok(MathematicalOutcome::Refused(reason)),
             Err(InternStop::BudgetHit(kind, limit)) => {
@@ -204,7 +204,7 @@ pub fn analyze_jsonl<R: BufRead>(
         let type_key = interner.node_key(tid).map(str::to_owned);
 
         let body_key = if let Some(bt) = body_tree {
-            let bid = match interner.intern_with_budget(bt, &budget, Some(started), 0) {
+            let bid = match interner.intern_with_budget(bt, &budget, Some(&started), 0) {
                 Ok(id) => id,
                 Err(InternStop::Refused(reason)) => {
                     return Ok(MathematicalOutcome::Refused(reason))
@@ -422,7 +422,7 @@ pub fn verify_witness<R: BufRead>(
         let type_tree = obj
             .get("type_tree")
             .ok_or_else(|| EngineError::new("malformed-record", "missing type_tree"))?;
-        match interner.intern_with_budget(type_tree, &budget, Some(started), 0) {
+        match interner.intern_with_budget(type_tree, &budget, Some(&started), 0) {
             Ok(_) => {}
             Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
             Err(InternStop::BudgetHit(kind, limit)) => {
@@ -440,7 +440,7 @@ pub fn verify_witness<R: BufRead>(
             Err(InternStop::Error(e)) => return Err(e),
         }
         if let Some(bt) = obj.get("body_tree").filter(|v| !v.is_null()) {
-            match interner.intern_with_budget(bt, &budget, Some(started), 0) {
+            match interner.intern_with_budget(bt, &budget, Some(&started), 0) {
                 Ok(_) => {}
                 Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
                 Err(InternStop::BudgetHit(kind, limit)) => {
