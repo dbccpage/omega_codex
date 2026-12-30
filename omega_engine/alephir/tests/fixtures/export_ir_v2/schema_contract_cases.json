@@ -657,6 +657,67 @@
      "propext"
     ]
    }
+  },
+  {
+   "base": "theorem",
+   "expect": "refuse",
+   "name": "v2-record-relabelled-v1",
+   "set": {
+    "schema_version": 1
+   }
+  },
+  {
+   "base": "theorem",
+   "expect": "refuse",
+   "name": "v2-record-relabelled-v0",
+   "set": {
+    "schema_version": 0
+   }
+  },
+  {
+   "base": "stub",
+   "expect": "refuse",
+   "name": "stub-relabelled-v1",
+   "set": {
+    "schema_version": 1
+   }
+  },
+  {
+   "base": "v1",
+   "expect": "refuse",
+   "name": "v1-with-schema-identifier",
+   "set": {
+    "schema": "export-ir-v2",
+    "schema_version": 1
+   }
+  },
+  {
+   "base": "v1",
+   "expect": "refuse",
+   "name": "v1-with-kind-status",
+   "set": {
+    "kind_status": "extracted"
+   }
+  },
+  {
+   "base": "v1",
+   "expect": "refuse",
+   "name": "v0-with-axiom-census",
+   "set": {
+    "axiom_census": {
+     "transitive_axioms": [],
+     "transitive_status": "collected"
+    },
+    "schema_version": 0
+   }
+  },
+  {
+   "base": "v1",
+   "expect": "accept",
+   "name": "v1-explicit-valid",
+   "set": {
+    "schema_version": 1
+   }
   }
  ],
  "description": "Shared export-ir-v2 schema contract cases (ALEPHIR_REFACTOR_002 F05). Read by tests/test_export_ir_v2_schema_contract.py and by src/alephir/src/domain/export_record.rs. 'set' keys use 'a.b' for a nested field; the value \"__delete__\" removes the field."

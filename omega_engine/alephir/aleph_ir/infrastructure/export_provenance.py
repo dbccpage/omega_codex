@@ -105,7 +105,14 @@ def _module_shards(arts, module, olean, problems, cache, label):
     olean_path = olean or base.get("path")
     for role in SHARD_ROLES:
         art = mine.get(role)
-        on_disk = bool(olean_path) and Path(str(olean_path) + role[len("olean"):]).is_file()
+        expected = Path(str(olean_path) + role[len("olean"):]) if olean_path else None
+        on_disk = expected is not None and expected.is_file()
+        # shard identity: each entry must name its own file next to the
+        # module's .olean, not any file holding the recorded bytes
+        if art is not None and (expected is None or not _same_path(art.get("path"), expected)):
+            problems.append(f"{label}: {role} of {module} recorded at {art.get('path')}, "
+                            f"expected {expected}")
+            continue
         if art is None:
             if on_disk:
                 problems.append(f"{label}: existing {role} of {module} omitted from provenance")

@@ -62,8 +62,13 @@ class UnsupportedRecordAuthority(ValueError):
     """The record does not carry the authority the consumer asked for."""
 
 
+# fields only an export-ir-v2 record carries; on a v0/v1 record they are refused
+V2_ONLY_FIELDS = ("schema", "kind_status", "axiom_census", "attributes",
+                  "deps_value_status", "is_private_name")
+
+
 def _looks_v2(record: dict) -> bool:
-    return "schema" in record or "kind_status" in record or "axiom_census" in record
+    return any(f in record for f in V2_ONLY_FIELDS)
 
 
 def record_version(record: dict) -> int:
@@ -132,6 +137,12 @@ def check_record_schema(record: dict) -> int:
             f"(supported: {SUPPORTED_RECORD_VERSIONS})")
     if version == 2:
         _check_v2(record)
+    elif _looks_v2(record):
+        # a v0/v1 label on a record carrying v2 identifiers or v2-only
+        # authority fields is a contradiction, not a downgrade
+        raise UnsupportedRecordAuthority(
+            f"schema_version {version} contradicts v2 fields "
+            f"{[f for f in V2_ONLY_FIELDS if f in record]}")
     return version
 
 

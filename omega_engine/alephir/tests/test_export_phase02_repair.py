@@ -163,6 +163,39 @@ class RepairFixtures(unittest.TestCase):
         # the .olean alone is unchanged: an olean-only digest would reuse it
         self.assertEqual(rc["artifact_digest"], hashlib.sha256(olean.read_bytes()).hexdigest())
 
+    def test_changed_shard_redirected_to_backup_refused(self):
+        # Review of 2d559ba8: change M.olean.private, then point its receipt
+        # entry at an unrelated backup holding the original bytes.
+        root = self.out / "backup_case"
+        root.mkdir(exist_ok=True)
+        for suffix in ("", ".server", ".private"):
+            shutil.copyfile(str(self.olean("ExpV2Module")) + suffix,
+                            str(self.olean("ExpV2Module", root)) + suffix)
+        env = {**os.environ, "LEAN_PATH": os.pathsep.join([str(root), str(self.out)])}
+        olean = self.olean("ExpV2Module", root)
+        for flags in ((), ("--hash-all-loaded",)):
+            with self.subTest(flags=flags):
+                _, rc = self.export("--pairs", *flags, "ExpV2Module", str(olean), env=env)
+                good = self.check(rc, artifact=olean)
+                self.assertEqual(good.problems, [])
+                self.assertEqual(good.authenticated, bool(flags))
+                private = Path(str(olean) + ".private")
+                backup = root / f"unrelated-backup{len(flags)}.bin"
+                shutil.copyfile(private, backup)
+                original = private.read_bytes()
+                private.write_bytes(original + b"\0")
+                try:
+                    forged = copy.deepcopy(rc)
+                    for art in forged["provenance"]["artifacts"]:
+                        if art["module"] == "ExpV2Module" and art["role"] == "olean.private":
+                            art["path"] = str(backup)
+                    result = self.check(forged, artifact=olean)
+                    self.assertTrue(any("expected" in p and "olean.private" in p
+                                        for p in result.problems), result.problems)
+                    self.assertFalse(result.authenticated)
+                finally:
+                    private.write_bytes(original)
+
     def test_environment_authenticated_requires_validated_coverage(self):
         _, rc = self.module_receipt("--hash-all-loaded")
         self.assertTrue(rc["provenance"]["environment_authenticated"])

@@ -51,8 +51,13 @@ fn type_ok(v: &Value, ty: Ty) -> bool {
     }
 }
 
+/// Fields only an export-ir-v2 record carries (same list as Python
+/// `V2_ONLY_FIELDS`); on a v0/v1 record they are a contradiction.
+const V2_ONLY_FIELDS: &[&str] = &["schema", "kind_status", "axiom_census", "attributes",
+    "deps_value_status", "is_private_name"];
+
 fn looks_v2(obj: &Map<String, Value>) -> bool {
-    obj.contains_key("schema") || obj.contains_key("kind_status") || obj.contains_key("axiom_census")
+    V2_ONLY_FIELDS.iter().any(|f| obj.contains_key(*f))
 }
 
 /// Record version; a record without `schema_version` is v1 only when it has
@@ -79,6 +84,9 @@ pub fn check_record_schema(obj: &Map<String, Value>) -> Result<i64, String> {
         return Err(format!("schema_version {version} not supported (0..=2)"));
     }
     if version != 2 {
+        if looks_v2(obj) {
+            return Err(format!("schema_version {version} contradicts v2 fields"));
+        }
         return Ok(version);
     }
     let missing: Vec<&str> = FIELDS.iter().map(|(f, _)| *f).filter(|f| !obj.contains_key(*f)).collect();

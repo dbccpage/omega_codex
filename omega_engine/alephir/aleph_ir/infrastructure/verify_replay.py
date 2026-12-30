@@ -379,6 +379,25 @@ def _export_elaborated(env, workdir, names):
         check = validate_receipt(receipts[0], module="Checked",
                                  artifact=Path(workdir).resolve() / "Checked.olean")
         evidence.update(receipt_ok=check.ok, problems=check.problems)
+    if evidence["legacy"]:
+        # explicit Phase 01 override (`export_ir_path`): v1 behaviour, labelled
+        return records, "ok", "", evidence
+    # Current exporter (F04 closure): unvalidated evidence never supports
+    # elaborated-contract promotion; the caller demotes on a non-ok status.
+    if not evidence["receipt_ok"]:
+        return {}, "failed", ("export receipt not validated: "
+                              + "; ".join(evidence["problems"])[:500]), evidence
+    for name, record in records.items():
+        if record is None:
+            continue
+        try:
+            if check_record_schema(record) != 2:
+                raise UnsupportedRecordAuthority("current exporter emitted a non-v2 record")
+        except UnsupportedRecordAuthority as exc:
+            return {}, "failed", f"export record for {name} malformed: {exc}", evidence
+        if record.get("name") != name:
+            return {}, "failed", (f"export record names {record.get('name')!r}, "
+                                  f"not {name!r}"), evidence
     return records, "ok", "", evidence
 
 

@@ -180,3 +180,15 @@ Each finding: reproduced on the reviewed head (CHECKED, old code from `git archi
 - The 201-module corpus run was not repeated after the scan-census change (environment-mode records are unchanged by it).
 - Bytes can still change between validation and use (time-of-check); stated, not solved.
 - Windows: still not live-tested.
+
+## Final closure (review of `2d559ba8f8574f92c912a043b71ab84744d511af`)
+
+| Item | Before (2d559ba8, CHECKED) | After | Tests |
+|---|---|---|---|
+| 1 shard identity | `M.olean.private` changed, its receipt entry pointed at an unrelated backup with the original bytes: 0 problems and `authenticated: true` | Every listed shard must sit at the path derived from its module's `.olean` and role (`_same_path`); the forged receipt is refused in inventory and authenticated mode | `test_changed_shard_redirected_to_backup_refused` (both modes) |
+| 2 schema downgrade | a complete v2 record relabelled `schema_version` 0 or 1 passed `check_record_schema` (v2 rules skipped) | v0/v1 records carrying any v2-only field (`schema`, `kind_status`, `axiom_census`, `attributes`, `deps_value_status`, `is_private_name`) are refused in Python and Rust | 7 new cases in `schema_contract_cases.json` (37 total: 5 accept, 32 refuse), run by both `test_export_ir_v2_schema_contract` and Rust `shared_schema_contract_cases` |
+| 3 replay promotion | with the env-query receipt invalid, or a check record malformed, `verify_pairs` still returned `edge_promoted: true` (`proved-logical-iff`) while saying `two-census` | For the current exporter, an invalid receipt, a malformed or non-v2 record, or a record with the wrong name makes the elaborated export `failed`, so the caller demotes: kernel-checked and policy-checked evidence is kept, nothing is promoted. The explicit `export_ir_path` legacy override keeps Phase 01 behaviour, labelled `two-census-phase01-legacy` | `test_verify_replay_export_gate_phase02` (end-to-end `verify_pairs`: positive control promotes with three censuses; invalid receipt and malformed record keep `kernel_checked`, `policy_checked`, and refuse promotion). On 2d559ba8 the two negative tests fail (promoted) |
+
+Tests (CHECKED): targeted Phase 02 + Phase 01 replay modules 274 run OK (1 skipped); full `discover` 739 run, the same 8 baseline failures, no new one; `cargo test --release` 64 passed.
+
+OPEN, unchanged: authenticated mode checks shard paths relative to each loaded module's recorded `.olean`, not against an independent search-path resolution of every import; 4.33/4.36 toolchains; Windows.
