@@ -1,0 +1,70 @@
+{
+ "distinct_types": 122,
+ "refused": 0,
+ "candidates": [
+  {
+   "types": 3,
+   "examples": [
+    "addCarried",
+    "maxCarried"
+   ],
+   "saved_bytes": 806
+  },
+  {
+   "types": 2,
+   "examples": [
+    "mulNotLeftId",
+    "opINotLaw"
+   ],
+   "saved_bytes": 201
+  },
+  {
+   "types": 2,
+   "examples": [
+    "addLaw",
+    "maxLaw"
+   ],
+   "saved_bytes": 191
+  },
+  {
+   "types": 2,
+   "examples": [
+    "pilot#95",
+    "pilot#112"
+   ],
+   "saved_bytes": 165
+  },
+  {
+   "types": 2,
+   "examples": [
+    "pilot#36",
+    "pilot#76"
+   ],
+   "saved_bytes": 155
+  },
+  {
+   "types": 2,
+   "examples": [
+    "pilot#35",
+    "opI"
+   ],
+   "saved_bytes": 134
+  },
+  {
+   "types": 2,
+   "examples": [
+    "pilot#2",
+    "pilot#17"
+   ],
+   "saved_bytes": 132
+  },
+  {
+   "types": 2,
+   "examples": [
+    "pilot#96",
+    "pilot#119"
+   ],
+   "saved_bytes": 13
+  }
+ ]
+}
