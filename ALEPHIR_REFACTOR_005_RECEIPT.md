@@ -133,7 +133,7 @@ dep-fp/v1 and Tarjan parity on the graph cases of `inventory_parity.py`: 20/20.
 | `cargo test --release --no-fail-fast`, first pass | 127 passed (debug: 127) |
 | `python3 src/alephir/tests/inventory_parity.py --bin target/debug/aleph-ir` | 20/20 |
 | `python3 -m unittest tests.test_phase05_rust_corpus` | 6/6 (adds the live `validate_receipt` check) |
-| `python3 -m unittest discover -s tests -t .` (Lean 4.35 + `aleph-export-ir` + `aleph-demand-check` built) | 766 run; failures 3, errors 5, skipped 7: the same 8 Phase 01-04 baseline tests, no new failure (761 in Phase 04 + 5 new) |
+| `python3 -m unittest discover -s tests -t .` (Lean 4.35 + `aleph-export-ir` + `aleph-demand-check` built) | corrective pass: 767 run (233.7 s); failures 3, errors 5, skipped 7. First pass: 766 run, same counts. Both: the same 8 Phase 01-04 baseline tests, no new failure (761 in Phase 04 + 5 new) |
 | `r9` concurrency test, 6 consecutive runs after repair f | 6/6 |
 
 ## Remaining trust assumptions
