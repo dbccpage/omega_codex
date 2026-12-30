@@ -377,7 +377,11 @@ claims:
       - src/normal_forms/tests/cochain_relational_ext_tests.rs::gyo_and_temporal_intervals
       - src/normal_forms/tests/relational_membership_tests.rs::every_form_requires_bcnf
       - src/normal_forms/tests/relational_membership_tests.rs::etnf_needs_one_superkey_component_and_rfnf_a_superkey_cover
+      - src/normal_forms/tests/relational_membership_tests.rs::bcnf_is_read_from_the_fds_and_jds_together
+      - src/normal_forms/tests/relational_membership_tests.rs::etnf_and_rfnf_match_brute_force_on_three_attributes
+      - src/normal_forms/tests/relational_membership_tests.rs::a_combined_theory_beyond_the_attribute_bound_is_undecided
       - src/normal_forms/tests/relational_membership_tests.rs::undeclared_theories_are_not_decisions
+      - src/normal_forms/tests/relational_membership_tests.rs::bcnf_leaves_keep_the_domains_of_their_attributes
       - src/normal_forms/tests/relational_membership_tests.rs::bcnf_leaves_see_dependencies_implied_through_removed_attributes
       - src/normal_forms/tests/relational_membership_tests.rs::bcnf_decomposition_is_bcnf_and_lossless_on_every_small_schema
 
@@ -392,6 +396,7 @@ claims:
     implemented_tests:
       - src/normal_forms/tests/tower_grammar_tests.rs::golden_corpus_replays_python_outcomes
       - src/normal_forms/tests/tower_grammar_tests.rs::corpus_sets_have_the_documented_relationships
+      - src/normal_forms/tests/tower_grammar_tests.rs::nested_graph_containers_validate_in_linear_time
 
   - claim_id: NF-34
     existing_rust_files:

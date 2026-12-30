@@ -9,6 +9,7 @@
 
 pub mod golden_corpus;
 pub mod grammar;
+mod nonprintable;
 pub mod parser;
 pub mod support;
 

@@ -24,7 +24,7 @@ fn check_active(
 #[test]
 fn golden_corpus_replays_python_outcomes() {
     let cases: Vec<Value> = serde_json::from_str(PINNED).expect("pinned JSON");
-    assert_eq!(cases.len(), 114);
+    assert_eq!(cases.len(), 125);
     for case in &cases {
         let text = case["text"].as_str().unwrap();
         // grammar.py
@@ -282,6 +282,27 @@ fn individual_validators_refuse_wrong_opcodes() {
     parser::validate_level5_regge(&app("op<<1>>")).unwrap();
     parser::validate_level7_orbit(&app("op<<1>>")).unwrap();
     parser::validate_level8_harmonic(&app("op<<1>>")).unwrap();
+}
+
+/// Validation visits each node once. Two visits per container level would need
+/// 2^60 steps here.
+#[test]
+fn nested_graph_containers_validate_in_linear_time() {
+    let cert = "op<<10001>op<<10010><0><1><1>>op<<10010><0><1><1>>op<<11>op<<10011><0><1>op<<10010><0><1><1>>>op<<10011><1><0>op<<10010><0><1><1>>>>>";
+    let mut graph = "op<<1><0>>".to_string();
+    let mut harmonic = graph.clone();
+    for _ in 0..60 {
+        graph = format!("op<<11>{graph}>");
+        harmonic = format!("op<<10000><1>op<<11>{harmonic}>{cert}>");
+    }
+    for text in [graph, harmonic] {
+        let packet = parser::parse_packet(&text).unwrap();
+        parser::validate_packet_semantics(&packet).unwrap();
+        // The innermost vertex is still reached.
+        let broken = text.replace("op<<1><0>>", "op<<1>>");
+        let packet = parser::parse_packet(&broken).unwrap();
+        assert!(parser::validate_packet_semantics(&packet).is_err());
+    }
 }
 
 const PINNED: &str = include_str!("data/tower_python_reference.json");

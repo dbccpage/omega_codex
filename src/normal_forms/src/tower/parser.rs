@@ -296,7 +296,17 @@ pub fn validate_level1_uplift(app: &App) -> TowerResult<()> {
 }
 
 /// Level 2 graph opcodes: vertex `<1>`, directed arrow `<10>`, container `<11>`, obstruction `<100>`.
+/// The children of a container are validated recursively.
 pub fn validate_level2_graph_element(app: &App) -> TowerResult<()> {
+    validate_level2_node(app)?;
+    if app.opcode() == Some("11") {
+        validate_children(&app.children[1..])?;
+    }
+    Ok(())
+}
+
+/// The level 2 checks on one node, without the children of a container.
+fn validate_level2_node(app: &App) -> TowerResult<()> {
     match app.opcode() {
         Some("1") => {
             if app.children.len() != 2 {
@@ -338,13 +348,6 @@ pub fn validate_level2_graph_element(app: &App) -> TowerResult<()> {
                 return Err(TowerError::Validation(
                     "ObstructionWitness child 1 must be Diff '<>'".to_string(),
                 ));
-            }
-        }
-        Some("11") => {
-            for child in &app.children[1..] {
-                if let Packet::App(_) = child {
-                    validate_packet_semantics(child)?;
-                }
             }
         }
         _ => {}
@@ -746,7 +749,12 @@ pub fn validate_level8_harmonic(app: &App) -> TowerResult<()> {
     Ok(())
 }
 
+fn validate_children(children: &[Packet]) -> TowerResult<()> {
+    children.iter().try_for_each(validate_packet_semantics)
+}
+
 /// Recursively validate every recognized semantic opcode across levels 0-8.
+/// Each node is visited once, so the time does not double per nesting level.
 pub fn validate_packet_semantics(packet: &Packet) -> TowerResult<()> {
     let app = match packet {
         Packet::App(app) => app,
@@ -754,7 +762,7 @@ pub fn validate_packet_semantics(packet: &Packet) -> TowerResult<()> {
     };
     match app.opcode() {
         Some("0") => validate_level1_uplift(app)?,
-        Some("1" | "10" | "11" | "100") => validate_level2_graph_element(app)?,
+        Some("1" | "10" | "11" | "100") => validate_level2_node(app)?,
         Some("101") => validate_level3_simplex(app)?,
         Some("110" | "111" | "1010") => validate_level5_regge(app)?,
         Some("1101" | "11010" | "1110") => validate_level7_orbit(app)?,
@@ -762,7 +770,16 @@ pub fn validate_packet_semantics(packet: &Packet) -> TowerResult<()> {
             validate_rational(app)?;
         }
         Some("10001") => validate_dual_cert(app)?,
-        Some("1111" | "10000") => validate_level8_harmonic(app)?,
+        Some("1111") => validate_level8_harmonic(app)?,
+        Some("10000") => {
+            validate_level8_harmonic(app)?;
+            // The edge vector, child 2, was validated with its descendants
+            // when it is a container.
+            let edges_done =
+                matches!(&app.children[2], Packet::App(edges) if edges.opcode() == Some("11"));
+            validate_children(&app.children[..2])?;
+            return validate_children(&app.children[if edges_done { 3 } else { 2 }..]);
+        }
         Some("1100") => {
             if app.children.len() != 2 {
                 return Err(TowerError::Arity(
@@ -778,10 +795,5 @@ pub fn validate_packet_semantics(packet: &Packet) -> TowerResult<()> {
         }
         _ => {}
     }
-    for child in &app.children {
-        if let Packet::App(_) = child {
-            validate_packet_semantics(child)?;
-        }
-    }
-    Ok(())
+    validate_children(&app.children)
 }

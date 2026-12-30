@@ -13,7 +13,7 @@
 pub use crate::relational::schema::{attr_set, AttrSet};
 use crate::relational::decomposition::project_functional_dependencies;
 use crate::relational::schema::{
-    check_bcnf, union_all, JoinDependency, RelationalError, RelationalSchema,
+    check_1nf, check_bcnf, union_all, JoinDependency, RelationalError, RelationalSchema,
 };
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -86,19 +86,184 @@ fn bcnf_violation(schema: &RelationalSchema, form: &str) -> Option<NfDecision> {
     })
 }
 
-/// ETNF (Darwen, Date, Fagin 2012): BCNF, and every declared non-trivial JD
-/// has at least one superkey component (`nf.classical.etnf`).
+/// Largest heading for which every determinant is chased.
+const MAX_THEORY_ATTRIBUTES: usize = 12;
+
+/// FDs and non-trivial JDs of one heading, with attributes as bits.
+///
+/// An FD and a JD can imply an FD that the FDs alone do not: with
+/// `AB -> CD` and `*(ABC, CD)`, two tuples that share C must share D.
+struct CombinedTheory {
+    names: Vec<String>,
+    fds: Vec<(u32, u32)>,
+    jds: Vec<Vec<u32>>,
+}
+
+impl CombinedTheory {
+    fn new(schema: &RelationalSchema, jds: &[&JoinDependency]) -> Result<Self, RelationalError> {
+        let names: Vec<String> = schema.attributes.iter().cloned().collect();
+        let mask = |set: &AttrSet| {
+            names
+                .iter()
+                .enumerate()
+                .filter(|(_, n)| set.contains(*n))
+                .fold(0, |acc, (i, _)| acc | 1 << i)
+        };
+        let mut fds = Vec::new();
+        for fd in &schema.dependencies {
+            let used = union_all([&fd.determinant, &fd.dependent]);
+            if !used.is_subset(&schema.attributes) {
+                return Err(RelationalError::OutOfHeadingAttributes {
+                    attrs: used.difference(&schema.attributes).cloned().collect(),
+                    heading: schema.attributes.clone(),
+                });
+            }
+            fds.push((mask(&fd.determinant), mask(&fd.dependent)));
+        }
+        let jds = jds
+            .iter()
+            .map(|jd| jd.components.iter().map(mask).collect())
+            .collect();
+        Ok(Self { names, fds, jds })
+    }
+
+    fn heading(&self) -> u32 {
+        (1 << self.names.len()) - 1
+    }
+
+    fn describe(&self, mask: u32) -> AttrSet {
+        self.names
+            .iter()
+            .enumerate()
+            .filter(|(i, _)| mask >> i & 1 == 1)
+            .map(|(_, n)| n.clone())
+            .collect()
+    }
+
+    /// Every attribute on which two tuples that agree on `start` must agree.
+    ///
+    /// Chases two rows. A row is the set of columns taken from the second
+    /// tuple; a column on which the tuples agree is cleared in every row. At
+    /// most `2^n` rows exist, so the chase stops, and for FDs and JDs it
+    /// decides FD implication (Maier, Mendelzon and Sagiv 1979).
+    fn closure(&self, start: u32) -> u32 {
+        let mut agree = start;
+        let mut rows = BTreeSet::from([0, self.heading() & !agree]);
+        loop {
+            let mut merged = 0;
+            for (determinant, dependent) in &self.fds {
+                let mut first: BTreeMap<u32, u32> = BTreeMap::new();
+                for row in &rows {
+                    let other = *first.entry(row & determinant).or_insert(*row);
+                    merged |= (row ^ other) & dependent;
+                }
+            }
+            if merged != 0 {
+                agree |= merged;
+                rows = rows.into_iter().map(|row| row & !agree).collect();
+                continue;
+            }
+            let before = rows.len();
+            for components in &self.jds {
+                let parts: Vec<(u32, BTreeSet<u32>)> = components
+                    .iter()
+                    .map(|c| (*c, rows.iter().map(|row| row & c).collect()))
+                    .collect();
+                rows.extend((0..=self.heading()).filter(|row| {
+                    row & agree == 0 && parts.iter().all(|(c, seen)| seen.contains(&(row & c)))
+                }));
+            }
+            if rows.len() == before {
+                return agree;
+            }
+        }
+    }
+
+    fn is_superkey(&self, attributes: &AttrSet) -> bool {
+        let start = self
+            .names
+            .iter()
+            .enumerate()
+            .filter(|(_, n)| attributes.contains(*n))
+            .fold(0, |acc, (i, _)| acc | 1 << i);
+        self.closure(start) == self.heading()
+    }
+
+    /// A determinant of a non-trivial implied FD that is not a superkey.
+    fn bcnf_violation(&self, form: &str) -> Option<NfDecision> {
+        (0..=self.heading()).find_map(|x| {
+            let closure = self.closure(x);
+            (closure != x && closure != self.heading()).then(|| {
+                NfDecision::Violated(format!(
+                    "{form} requires BCNF: the declared dependencies together imply {:?} -> {:?}, \
+                     and the determinant is not a superkey",
+                    self.describe(x),
+                    self.describe(closure & !x)
+                ))
+            })
+        })
+    }
+}
+
+/// What the BCNF part of a form leaves to check.
+enum BcnfPart {
+    Settled(NfDecision),
+    /// BCNF holds and no non-trivial JD is declared.
+    NoJds,
+    /// BCNF holds under the FDs and JDs together.
+    Combined(CombinedTheory),
+}
+
+fn bcnf_part(
+    schema: &RelationalSchema,
+    jds: &[JoinDependency],
+    form: &str,
+) -> Result<BcnfPart, RelationalError> {
+    require_heading(schema, jds)?;
+    let jds: Vec<&JoinDependency> = jds.iter().filter(|jd| !jd.is_trivial()).collect();
+    if jds.is_empty() {
+        return Ok(bcnf_violation(schema, form).map_or(BcnfPart::NoJds, BcnfPart::Settled));
+    }
+    let first = check_1nf(schema, None);
+    if !first.holds {
+        return Ok(BcnfPart::Settled(NfDecision::Violated(format!(
+            "{form} requires BCNF: {}",
+            first.reason.unwrap_or_default()
+        ))));
+    }
+    if schema.attributes.len() > MAX_THEORY_ATTRIBUTES {
+        return Ok(BcnfPart::Settled(NfDecision::Undecided(format!(
+            "BCNF under the declared FDs and join dependencies is checked up to \
+             {MAX_THEORY_ATTRIBUTES} attributes, and the heading has {}",
+            schema.attributes.len()
+        ))));
+    }
+    let theory = CombinedTheory::new(schema, &jds)?;
+    Ok(match theory.bcnf_violation(form) {
+        Some(violation) => BcnfPart::Settled(violation),
+        None => BcnfPart::Combined(theory),
+    })
+}
+
+/// ETNF (Darwen, Date, Fagin 2012): BCNF, and every non-trivial implied JD
+/// has at least one superkey component (`nf.classical.etnf`). BCNF and
+/// superkeys are read from the FDs and JDs together.
+///
+/// Checking the declared JDs is enough. If each has a superkey component, a
+/// tuple it generates inside a legal relation agrees with an existing tuple
+/// on a superkey, so it is that tuple, and no tuple is redundant.
 pub fn check_etnf(
     schema: &RelationalSchema,
     jds: &[JoinDependency],
 ) -> Result<NfDecision, RelationalError> {
-    require_heading(schema, jds)?;
-    if let Some(violation) = bcnf_violation(schema, "ETNF") {
-        return Ok(violation);
-    }
+    let theory = match bcnf_part(schema, jds, "ETNF")? {
+        BcnfPart::Settled(decision) => return Ok(decision),
+        BcnfPart::NoJds => return Ok(NfDecision::Holds),
+        BcnfPart::Combined(theory) => theory,
+    };
     Ok(jds
         .iter()
-        .find(|jd| !jd.is_trivial() && !jd.components.iter().any(|c| schema.is_superkey(c)))
+        .find(|jd| !jd.is_trivial() && !jd.components.iter().any(|c| theory.is_superkey(c)))
         .map_or(NfDecision::Holds, |jd| {
             NfDecision::Violated(format!(
                 "join dependency {:?} has no superkey component",
@@ -107,29 +272,35 @@ pub fn check_etnf(
         }))
 }
 
-/// RFNF: BCNF, and the superkey components of every declared JD cover the
-/// heading (`nf.classical.rfnf`). `None` declares no JD theory, so it is not
-/// a decision; `Some(&[])` declares that there are no JDs.
+/// RFNF: BCNF, and the superkey components of every implied JD cover the
+/// heading (`nf.classical.rfnf`). BCNF and superkeys are read from the FDs
+/// and JDs together. `None` declares no JD theory, so it is not a decision
+/// beyond BCNF of the FDs; `Some(&[])` declares that there are no JDs.
+///
+/// Checking the declared JDs is enough. If the superkey components of each
+/// cover the heading, replacing one value of a legal relation by a new value
+/// keeps every dependency, so no value is redundant.
 pub fn check_rfnf(
     schema: &RelationalSchema,
     jds: Option<&[JoinDependency]>,
 ) -> Result<NfDecision, RelationalError> {
     let declared = jds.unwrap_or_default();
-    require_heading(schema, declared)?;
-    if let Some(violation) = bcnf_violation(schema, "RFNF") {
-        return Ok(violation);
-    }
-    if jds.is_none() {
-        return Ok(NfDecision::Undecided(
-            "no join dependency theory was declared".to_string(),
-        ));
-    }
+    let theory = match bcnf_part(schema, declared, "RFNF")? {
+        BcnfPart::Settled(decision) => return Ok(decision),
+        BcnfPart::NoJds if jds.is_none() => {
+            return Ok(NfDecision::Undecided(
+                "no join dependency theory was declared".to_string(),
+            ))
+        }
+        BcnfPart::NoJds => return Ok(NfDecision::Holds),
+        BcnfPart::Combined(theory) => theory,
+    };
     let covers = |jd: &JoinDependency| {
-        union_all(jd.components.iter().filter(|c| schema.is_superkey(*c))) == schema.attributes
+        union_all(jd.components.iter().filter(|c| theory.is_superkey(c))) == schema.attributes
     };
     Ok(declared
         .iter()
-        .find(|jd| !covers(jd))
+        .find(|jd| !jd.is_trivial() && !covers(jd))
         .map_or(NfDecision::Holds, |jd| {
             NfDecision::Violated(format!(
                 "superkey components of {:?} do not cover the heading",
@@ -144,42 +315,41 @@ pub fn check_rfnf(
 /// `None` declares the FDs to be the whole theory. Then BCNF decides: a chase
 /// row whose component is not a superkey never takes part in a substitution,
 /// so its component can be dropped and the JD was reducible. With declared
-/// JDs, a component that is not a superkey refutes SKNF only when the JD is
+/// JDs, BCNF is read from the FDs and JDs together. A component that is not a superkey refutes SKNF only when the JD is
 /// irreducible, which is not checked here, so the result is `Undecided`.
 pub fn check_sknf(
     schema: &RelationalSchema,
     jds: Option<&[JoinDependency]>,
 ) -> Result<NfDecision, RelationalError> {
-    require_heading(schema, jds.unwrap_or_default())?;
-    if let Some(violation) = bcnf_violation(schema, "SKNF") {
-        return Ok(violation);
-    }
-    Ok(match jds {
-        None => NfDecision::Holds,
-        Some(_) => NfDecision::Undecided(
+    Ok(match bcnf_part(schema, jds.unwrap_or_default(), "SKNF")? {
+        BcnfPart::Settled(decision) => decision,
+        BcnfPart::NoJds => NfDecision::Holds,
+        BcnfPart::Combined(_) => NfDecision::Undecided(
             "declared join dependencies need implication closure and irreducibility checks"
                 .to_string(),
         ),
     })
 }
 
-/// Keywords that mark a declared constraint as outside domains and keys.
+/// Keywords that suggest a constraint is outside domains and keys. A hit is
+/// not evidence: `aggregate_count >= 0` can restate a declared domain.
 const DKNF_SCREENED_TERMS: [&str; 5] =
     ["cross_table", "inter_row", "aggregate", "cyclic", "non_key"];
 
-/// DKNF screen (`nf.classical.dknf`). It can refute membership and never
-/// returns `Holds`: DKNF membership has no general decision procedure.
+/// DKNF screen (`nf.classical.dknf`). Only a BCNF violation refutes
+/// membership. A keyword hit names a constraint to review, and the screen
+/// never returns `Holds`: DKNF membership has no general decision procedure.
 pub fn screen_dknf(schema: &RelationalSchema, general_constraints: &[&str]) -> NfDecision {
-    if let Some(c) = general_constraints.iter().find(|c| {
+    if let Some(violation) = bcnf_violation(schema, "DKNF") {
+        return violation;
+    }
+    let flagged = general_constraints.iter().find(|c| {
         let lowered = c.to_lowercase();
         DKNF_SCREENED_TERMS.iter().any(|t| lowered.contains(t))
-    }) {
-        return NfDecision::Violated(format!(
-            "general constraint {c:?} exceeds domain and key constraints"
-        ));
-    }
-    bcnf_violation(schema, "DKNF").unwrap_or_else(|| {
-        NfDecision::Undecided("the screen found no violation and is not a decision".to_string())
+    });
+    NfDecision::Undecided(match flagged {
+        Some(c) => format!("general constraint {c:?} needs a proof from domains and keys"),
+        None => "the screen found no violation and is not a decision".to_string(),
     })
 }
 
@@ -314,7 +484,7 @@ pub fn temporal_6nf_ok(intervals: &[Interval]) -> bool {
 
 /// BCNF decomposition (Tsou and Fischer 1982): split on the first violating
 /// FD `X -> Y` into `X+` and `heading - (X+ - X)`, project the FDs onto each
-/// part through attribute closure, and recurse. Returns the leaves.
+/// part through attribute closure, keep the declared domains, and recurse. Returns the leaves.
 pub fn decompose_bcnf_tree(schema: &RelationalSchema) -> Vec<RelationalSchema> {
     let Some(fd) = schema
         .dependencies
@@ -339,7 +509,18 @@ pub fn decompose_bcnf_tree(schema: &RelationalSchema) -> Vec<RelationalSchema> {
         .into_iter()
         .flat_map(|part| {
             let fds = project_functional_dependencies(&deps, &part);
-            decompose_bcnf_tree(&RelationalSchema::new(part, fds.into_iter().collect()))
+            let attribute_domains = schema.attribute_domains.as_ref().map(|domains| {
+                domains
+                    .iter()
+                    .filter(|(attribute, _)| part.contains(*attribute))
+                    .map(|(attribute, domain)| (attribute.clone(), domain.clone()))
+                    .collect()
+            });
+            decompose_bcnf_tree(&RelationalSchema {
+                attributes: part,
+                dependencies: fds.into_iter().collect(),
+                attribute_domains,
+            })
         })
         .collect()
 }

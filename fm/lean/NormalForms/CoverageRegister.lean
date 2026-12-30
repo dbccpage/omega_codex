@@ -66,6 +66,7 @@ def register : List CoverageEntry := [
   ⟨"src/normal_forms/src/tower/grammar.rs", "src/normal_forms/src/tower/grammar.rs", .testedRustOnly, "Grammar-000 recursive-descent parser"⟩,
   ⟨"src/normal_forms/src/tower/parser.rs", "src/normal_forms/src/tower/parser.rs", .testedRustOnly, "levels 0-8 parser, serializer and semantic validator"⟩,
   ⟨"src/normal_forms/src/tower/support.rs", "src/normal_forms/src/tower/support.rs", .testedRustOnly, "error type and message rendering for the tower modules"⟩,
+  ⟨"src/normal_forms/src/tower/nonprintable.rs", "src/normal_forms/src/tower/nonprintable.rs", .testedRustOnly, "generated table of the code points Python does not print"⟩,
   ⟨"src/normal_forms/src/ir/mod.rs", "src/normal_forms/src/ir/mod.rs", .testedRustOnly, "full 7-file modular NF-IR module root; AlephIR.decodeFromFinite_correct owns NF-16 and FinitePipelineLaws owns reach_trans and join_*"⟩,
   ⟨"src/normal_forms/src/ir/value.rs", "src/normal_forms/src/ir/value.rs", .testedRustOnly, "exact Python-compatible JSON value equality and rendering (zero floats)"⟩,
   ⟨"src/normal_forms/src/ir/prng.rs", "src/normal_forms/src/ir/prng.rs", .testedRustOnly, "pure-integer SeededMt19937 PRNG matching CPython random.Random(int)"⟩,
@@ -264,9 +265,9 @@ def register : List CoverageEntry := [
 ]
 
 set_option maxRecDepth 8192 in
-/-- Register size, generated from the current tree: 42 Rust
+/-- Register size, generated from the current tree: 43 Rust
 modules + 121 index contracts + 62 obligation rows. -/
-theorem register_length : register.length = 225 := rfl
+theorem register_length : register.length = 226 := rfl
 
 #print axioms register_length
 
