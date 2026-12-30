@@ -310,6 +310,31 @@ fn verify_archive(bytes: &[u8], stmts: &[Stmt]) -> Result<usize, RefusalReason> 
     Ok(stmts.len())
 }
 
+/// ALEPHIR_REFACTOR_010: every statement an archive rebuilds, in entry order,
+/// as `{"name", "level_count", "type_tree"}` lines for `aleph-blind-replay
+/// replay --statement-from`. The archive carries no binder or universe
+/// names; the blind replay compares the rebuilt statement with the oracle
+/// modulo those names. Decoding is the Phase 09 decoder (fail closed).
+pub fn archive_statements(bytes: &[u8]) -> Result<Vec<Value>, RefusalReason> {
+    let a = schema_codec::decode(bytes).map_err(|e| RefusalReason::new("archive-decode", e))?;
+    let mut out = Vec::with_capacity(a.entries.len());
+    for (i, e) in a.entries.iter().enumerate() {
+        let tree = match &e.body {
+            EntryBody::Literal(t) => t.clone(),
+            EntryBody::Instance { schema, subst } => {
+                let s = a.schemas.get(*schema).ok_or_else(|| {
+                    RefusalReason::new("archive-decode", format!("entry {i}: schema {schema} out of range"))
+                })?;
+                instantiate(s, subst, e.level_count).map_err(|r| {
+                    RefusalReason::new("reconstruction-refused", format!("entry {i}: {} {}", r.code, r.detail))
+                })?
+            }
+        };
+        out.push(serde_json::json!({"name": e.name, "level_count": e.level_count, "type_tree": tree}));
+    }
+    Ok(out)
+}
+
 fn lean_bytes(paths: &[PathBuf]) -> Result<Option<Bytes>, EngineError> {
     if paths.is_empty() {
         return Ok(None);

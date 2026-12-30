@@ -114,9 +114,9 @@ theorem permission_matters : ¬ paid (⟨id, fun _ => False⟩ : Context Bool Bo
 -- A matching label now can split after a permitted continuation.
 def step (x : Bool) (_ : Unit) := if x then some true else none
 theorem future_split :
-    ¬ (AlephIR.SymbolGame.partialAutomaton step (fun _ => ())).Equiv
+    ¬ (AlephCore.IR.SymbolGame.partialAutomaton step (fun _ => ())).Equiv
         (some false) (some true) :=
-  AlephIR.SymbolGame.refusal_blocks_merge step (fun _ => ()) false true true () rfl rfl
+  AlephCore.IR.SymbolGame.refusal_blocks_merge step (fun _ => ()) false true true () rfl rfl
 
 -- Two paths of ticks between the same endpoints. All tick counts are supplied.
 def fits (a b : Int) := ∃ start finish : Int, finish-start = a ∧ finish-start = b

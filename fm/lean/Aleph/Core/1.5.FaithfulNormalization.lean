@@ -11,12 +11,12 @@ Future reports include endpoint readouts, refusal, labels, and word costs.
 The local table and refinement operations follow `Aleph.Discovery.Pfp`;
 finite class counting follows `Aleph.Discovery.ObservationalAdequacy`.
 The pullbacks to `Aleph.Dynamics.Future` and
-`AlephIR.SymbolGame.partialAutomaton` state the preserved fields explicitly.
+`AlephCore.IR.SymbolGame.partialAutomaton` state the preserved fields explicitly.
 -/
 
 /-! Joint protected observations for ONE's partial-action interface.
 The finite rational-cost decision procedure remains in FutureFaithfulness. -/
-namespace AlephIR.SymbolGame
+namespace AlephCore.IR.SymbolGame
 
 variable {X Act P Q : Type}
 
@@ -44,7 +44,7 @@ theorem joint_future (step : X → Act → Option X) (p : X → P) (q : X → Q)
       simp_all
 
 #print axioms joint_future
-end AlephIR.SymbolGame
+end AlephCore.IR.SymbolGame
 
 namespace AlephCore.FaithfulNormalization
 
@@ -2191,7 +2191,7 @@ theorem admitted_id_iff_paid {X R : Type}
 /-- Joint-demand profile transport: profile agreement for the joint
 demand is conjunction of profile agreements (same cost component).
 The all-words, cost-free form is the owner's
-`AlephIR.SymbolGame.joint_future` in `One/Future.lean`. -/
+`AlephCore.IR.SymbolGame.joint_future` in `One/Future.lean`. -/
 theorem profile_joint_eq_iff {X A L W V : Type}
     (T : FutureTable X A L) (q : X → W) (p : X → V) (x y : X)
     (w : List A) :
@@ -2233,7 +2233,7 @@ theorem profile_joint_eq_iff {X A L W V : Type}
         exact Prod.ext hj h3
 
 /-- The partial-automaton run (owner: `Aleph.Dynamics.run` on
-`Option X`, via `AlephIR.SymbolGame.partialAutomaton`) is `runWord`. -/
+`Option X`, via `AlephCore.IR.SymbolGame.partialAutomaton`) is `runWord`. -/
 theorem dynamics_run_option_eq_runWord {X A L : Type}
     (T : FutureTable X A L) :
     ∀ (w : List A) (x : X),
@@ -2260,19 +2260,19 @@ theorem dynamics_run_option_eq_runWord {X A L : Type}
       simp only [hx, Option.bind_some, runWord]
       exact ih u
 
-/-- Transport to `AlephIR.SymbolGame.partialAutomaton`: its
+/-- Transport to `AlephCore.IR.SymbolGame.partialAutomaton`: its
 equivalence is endpoint-report agreement for all words — no cost, no
 label. Profile agreement implies it; the converse fails by cost
 (`partialAutomaton_equiv_not_profile`). -/
 theorem partialAutomaton_equiv_iff {X A L W : Type}
     (T : FutureTable X A L) (q : X → W) (x y : X) :
-    (AlephIR.SymbolGame.partialAutomaton (fun s a => T.step a s) q).Equiv
+    (AlephCore.IR.SymbolGame.partialAutomaton (fun s a => T.step a s) q).Equiv
         (some x) (some y) ↔
       ∀ w : List A, (runWord T w x).map q = (runWord T w y).map q := by
   constructor
   · intro h w
     have hw := h w
-    simp only [AlephIR.SymbolGame.partialAutomaton] at hw
+    simp only [AlephCore.IR.SymbolGame.partialAutomaton] at hw
     rw [dynamics_run_option_eq_runWord, dynamics_run_option_eq_runWord]
       at hw
     exact hw
@@ -2299,7 +2299,7 @@ theorem runWord_costOnlyTable (w : List (Fin 1)) (i : Fin 2) :
 /-- Cost separation from the partial-automaton owner: equivalent
 there, separated here. The difference is real, not notational. -/
 theorem partialAutomaton_equiv_not_profile :
-    (AlephIR.SymbolGame.partialAutomaton
+    (AlephCore.IR.SymbolGame.partialAutomaton
         (fun s a => costOnlyTable.step a s) (fun _ => ())).Equiv
         (some 0) (some 1) ∧
     profile costOnlyTable (fun _ => ()) 0 [0] ≠

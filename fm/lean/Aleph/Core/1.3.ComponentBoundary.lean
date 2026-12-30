@@ -7,7 +7,7 @@ Flattening module components loses the distinction between quoted dots and
 component separators. Parent selection exposes that loss.
 -/
 
-namespace AlephIR.ComponentBoundary
+namespace AlephCore.IR.ComponentBoundary
 
 inductive Path where
   | nil
@@ -77,4 +77,4 @@ def stableBit (p q : Path) : Bool :=
 theorem stableBit_iff_eq (p q : Path) : stableBit p q = decide (p = q) := by
   cases p <;> cases q <;> rfl
 
-end AlephIR.ComponentBoundary
+end AlephCore.IR.ComponentBoundary

@@ -28,7 +28,7 @@ Uses Lean's standard library only. No Mathlib import, choice operator, or
 noncomputable definition is used.
 -/
 
-namespace AlephIR
+namespace NormalForms.AlephIR
 
 /-! ## 1. Constructive finite helpers -/
 
@@ -542,5 +542,5 @@ theorem all_sql_contracts_have_no_authority :
 #print axioms proposed_extensions_are_explicitly_marked
 #print axioms all_sql_contracts_have_no_authority
 
-end AlephIR
+end NormalForms.AlephIR
 end

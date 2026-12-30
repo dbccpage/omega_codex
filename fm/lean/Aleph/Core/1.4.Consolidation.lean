@@ -166,7 +166,7 @@ theorem flipFixture : flips 2 1 false = [4,3,2,1] ∧ flips 2 1 true = [3,2,2,1]
 
 end Aleph.Finite
 
-namespace AlephIR.ComponentBoundary
+namespace AlephCore.IR.ComponentBoundary
 
 -- T03. Use atomic strings. In particular "B.C" occupies a single slot.
 def components : Path → List String
@@ -198,7 +198,7 @@ theorem parentStable (R : Path → Path → Prop)
     ∀ x y, R x y → x = y :=
   fun x y h => (distinctions x y (reads x y h)).1.mp (reads _ _ (step x y h))
 
-end AlephIR.ComponentBoundary
+end AlephCore.IR.ComponentBoundary
 
 namespace Aleph.Models
 

@@ -19,6 +19,7 @@ import json
 import shutil
 import subprocess
 import tempfile
+import time
 import unittest
 from pathlib import Path
 
@@ -50,6 +51,11 @@ class TestPhase08AuditLive(unittest.TestCase):
         proj = work / "project"
         shutil.copytree(FIXTURE, proj, ignore=shutil.ignore_patterns(".lake"))
         subprocess.run([LAKE, "build"], cwd=proj, check=True, capture_output=True)
+        # The export-pool input fence (Phase 05) fails any job whose inputs were
+        # written within RACY_WINDOW_NS (2 s) of its start; a fresh build must age
+        # first, or the run is refused `artifact-changed-during-export` (found in
+        # ALEPHIR_REFACTOR_010: this test was timing-dependent).
+        time.sleep(2.5)
         cls.out = work / "dossier"
         res = subprocess.run(
             [str(engine), "audit", "--out", str(cls.out), "--project", str(proj),

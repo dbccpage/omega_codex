@@ -285,6 +285,25 @@ def binders (e0 : Expr) : Array Json := Id.run do
     | _ => pure ()
   return out
 
+/-- Binder names in the same pre-order as `binders`, as structured `nm` names
+(ALEPHIR_REFACTOR_010, `--structured-names`): `Name.toString` is not injective
+on macro-scoped names, so a faithful rebuild needs these. -/
+def binderNames (e0 : Expr) : Array Json := Id.run do
+  let mut work : Array Expr := #[e0]
+  let mut out : Array Json := #[]
+  while true do
+    let some e := work.back? | break
+    work := work.pop
+    match e with
+    | .lam n d b _ => out := out.push (nm n); work := work.push b |>.push d
+    | .forallE n d b _ => out := out.push (nm n); work := work.push b |>.push d
+    | .letE n d v b _ => out := out.push (nm n); work := work.push b |>.push v |>.push d
+    | .app f x => work := work.push x |>.push f
+    | .proj _ _ v => work := work.push v
+    | .mdata _ i => work := work.push i
+    | _ => pure ()
+  return out
+
 /-- Direct constant dependencies (constants and projection structures). -/
 def depsInto (acc0 : NameSet) (e0 : Expr) : NameSet := Id.run do
   let mut acc := acc0
@@ -343,6 +362,7 @@ structure Opts where
   envOrScan : Bool := false
   hashAllLoaded : Bool := false
   timings : Bool := false
+  structuredNames : Bool := false
   sysroot : Option String := none
   decls : List String := []
 
@@ -355,6 +375,7 @@ partial def parse : List String → Opts → List String → Except String (Opts
   | "--env-or-scan" :: rest, o, files => parse rest { o with envOrScan := true } files
   | "--hash-all-loaded" :: rest, o, files => parse rest { o with hashAllLoaded := true } files
   | "--timings" :: rest, o, files => parse rest { o with timings := true } files
+  | "--structured-names" :: rest, o, files => parse rest { o with structuredNames := true } files
   | "--max" :: n :: rest, o, files =>
     match n.toNat? with
     | some v => parse rest { o with maxDecls := v } files
@@ -736,7 +757,7 @@ def record (cx : Ctx) (ci : ConstantInfo) (ks : KindStatus := .extracted)
   let safety := match ci with
     | .defnInfo d => safetyStr d.safety
     | _ => if ci.isUnsafe then "unsafe" else "safe"
-  return Json.mkObj [
+  return Json.mkObj <| [
     ("schema_version", toJson 2),
     ("schema", toJson "export-ir-v2"),
     ("module", toJson cx.module),
@@ -764,7 +785,11 @@ def record (cx : Ctx) (ci : ConstantInfo) (ks : KindStatus := .extracted)
     ("axiom_census", censusJson cx.census ci direct directComplete),
     ("attributes", attributesJson cx.census.env? cx.attrs? ci.name),
     ("tree_stats", Json.mkObj [("type", typeStats.json), ("body", bodyStats)]),
-    ("extra", extra)]
+    ("extra", extra)] ++ (if o.structuredNames then [("structured_names", Json.mkObj [
+      ("name", nm ci.name),
+      ("level_params", .arr (us.map nm).toArray),
+      ("type_binders", .arr (binderNames ci.type)),
+      ("body_binders", .arr (match body with | some b => binderNames b | none => #[]))])] else [])
 
 /-! ## Provenance -/
 

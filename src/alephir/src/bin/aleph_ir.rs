@@ -1966,6 +1966,47 @@ fn run_mine_schemas(args: &[String]) -> ExitCode {
     }
 }
 
+fn run_archive_statements(args: &[String]) -> ExitCode {
+    use aleph_ir::application::schema_mine_op::archive_statements;
+    let usage = "usage: aleph-ir archive-statements --archive <file> --out <jsonl>";
+    let (mut archive, mut out) = (None, None);
+    let mut i = 0;
+    while i < args.len() {
+        match (args[i].as_str(), args.get(i + 1)) {
+            ("--archive", Some(v)) => archive = Some(std::path::PathBuf::from(v)),
+            ("--out", Some(v)) => out = Some(std::path::PathBuf::from(v)),
+            _ => return emit_error("usage", usage),
+        }
+        i += 2;
+    }
+    let (Some(archive), Some(out)) = (archive, out) else { return emit_error("usage", usage) };
+    let bytes = match std::fs::read(&archive) {
+        Ok(b) => b,
+        Err(e) => return emit_error("io", format!("{}: {e}", archive.display())),
+    };
+    let res = std::thread::Builder::new()
+        .stack_size(512 << 20)
+        .spawn(move || archive_statements(&bytes))
+        .map(|h| h.join());
+    use aleph_ir::outcome::MathematicalOutcome;
+    let lines = match res {
+        Ok(Ok(Ok(v))) => v,
+        Ok(Ok(Err(r))) => return emit_result::<serde_json::Value>(Ok(MathematicalOutcome::Refused(r))),
+        _ => return emit_error("internal", "decode thread failed"),
+    };
+    let mut text = String::new();
+    for l in &lines {
+        text.push_str(&l.to_string());
+        text.push('\n');
+    }
+    if let Err(e) = std::fs::write(&out, text) {
+        return emit_error("io", format!("{}: {e}", out.display()));
+    }
+    emit_result(Ok(MathematicalOutcome::Accepted(
+        serde_json::json!({"entries": lines.len(), "out": out.display().to_string()}),
+    )))
+}
+
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match args.first().map(String::as_str) {
@@ -1989,6 +2030,7 @@ fn main() -> ExitCode {
         Some("axiom-census") => run_axiom_census(&args[1..]),
         Some("audit") => run_audit_cmd(&args[1..]),
         Some("mine-schemas") => run_mine_schemas(&args[1..]),
+        Some("archive-statements") => run_archive_statements(&args[1..]),
         _ => emit_error(
             "usage",
             "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit|mine-schemas> [args...]",

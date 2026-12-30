@@ -15,7 +15,7 @@ calculus and corpus absorption live in `omega_engine/alephir/`
 (reference only here; see paper Part XI).
 -/
 
-namespace AlephIR
+namespace AlephCore.IR
 
 open AlephCore.Kernel AlephCore.Dual
 
@@ -171,7 +171,7 @@ theorem cycle_exactness_absorbed (g : Cycle.C1) :
   (Cycle.globallyGreen_iff_exact g).symm
 
 end Bridges
-end AlephIR
+end AlephCore.IR
 
 /-! ## 4. Symbol Game bridge: typed partial rewrites and observed refusal
 The Symbol Game's grammar only admits syntax. Its section down-map may
@@ -179,7 +179,7 @@ refuse outside its image; representing refusal as an ordinary output
 would conflate distinct futures. Here the existing IR-3 criterion applies
 to a partial action by adjoining an explicit absorbing failure state.
 -/
-namespace AlephIR.SymbolGame
+namespace AlephCore.IR.SymbolGame
 
 variable {X Act Obs : Type}
 
@@ -244,4 +244,4 @@ theorem PartialSection.refuses_iff {A B : Type} (s : PartialSection A B) (b : B)
     | none => rfl
     | some a => exact False.elim (h a ((s.image a b).mp e))
 
-end AlephIR.SymbolGame
+end AlephCore.IR.SymbolGame
