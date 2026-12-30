@@ -156,6 +156,34 @@ class BlindReplayPhase10(unittest.TestCase):
         self.assertEqual((rc, j["refusal"]), (2, "target-rejected"), j)
         self.assertIn("replacement-proof-elab-error", j["detail"])
 
+    def test_target_named_by_its_record_string(self) -> None:
+        # a macro-scoped name's string does not read back (the module
+        # component `0.0.0.0.1.Mark` prints like five numeric components);
+        # the exact record string picks the record and its structured name
+        hyg = "Aleph.Mark.only_read._@.Aleph.0.0.0.0.1.Mark._hyg.3"
+
+        def nm(cs):
+            n = None
+            for c in cs:
+                n = [n, c]
+            return n
+        a = nm(["Aleph", "Mark", "only_read", "_@", "Aleph", "0.0.0.0.1.Mark", "_hyg", 3])
+        b = nm(["Aleph", "Mark", "only_read", "_@", "Aleph", 0, 0, 0, 0, 1, "Mark", "_hyg", 3])
+
+        def rename(r):
+            r["name"] = hyg
+            r["structured_names"]["name"] = a
+        recs = self.mutated(TARGET, rename)
+        rc, j = self.replay(records=recs, target=hyg, proof="archive", oracle=False)
+        self.assertEqual((rc, j["verdict"]), (3, "blind-replay-kernel-checked-no-oracle"), j)
+        # two records, two names, one string: refused, never guessed
+        both = [json.loads(line) for line in recs.read_text().splitlines()]
+        twin = copy.deepcopy(next(r for r in both if r["name"] == hyg))
+        twin["structured_names"]["name"] = b
+        dup = _write(self.tmp / "twin.jsonl", both + [twin])
+        rc, j = self.replay(records=dup, target=hyg, proof="archive", oracle=False)
+        self.assertEqual((rc, j["refusal"]), (2, "target-name-ambiguous"), j)
+
     def test_batch_receipts_equal_single_receipts(self) -> None:
         names = [r["name"] for r in self.full][:25] + [TARGET, "Aleph.Mark.no_such_constant"]
         tf = self.tmp / "targets.txt"

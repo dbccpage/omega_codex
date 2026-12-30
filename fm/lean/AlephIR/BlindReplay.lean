@@ -483,6 +483,8 @@ def oracleMain (module : Name) (olean : String) (records : String) (out : String
       if (toAbsorbed FName.dotted FName.ofDotted fty).isSome then absorbed := absorbed + 1
       let mut fields : List (String × Json) := [
         ("level_params", toJson (ci.levelParams.map Name.toString)),
+        -- `Name.toString` is ambiguous on hygienic universe names
+        ("level_params_structured", toJson (ci.levelParams.toArray.map fun u => (FName.ofName u).json)),
         ("type", fty.json)]
       if let some v := ci.value? (allowOpaque := true) then
         if let .ok fv := FaithfulExpr.ofExpr v then fields := fields ++ [("value", fv.json)]
@@ -788,13 +790,23 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
   unless errs.isEmpty do return ← refuse o "record-errors" (", ".intercalate errs.toList)
   let mut byName : Std.HashMap Name Rec := {}
   let mut byStr : Std.HashMap String Rec := {}
+  let mut strCount : Std.HashMap String Nat := {}
   for r in recs do
     if byName.contains r.name then return ← refuse o "duplicate-record" r.name.toString
     byName := byName.insert r.name r
-    byStr := byStr.insert (jstr r.json "name").get! r
-  let targetName ← match decodeBinderName o.target with
-    | .ok f => pure (FName.toName f)
-    | .error e => return ← refuse o "target-name-undecodable" e
+    let str := (jstr r.json "name").get!
+    byStr := byStr.insert str r
+    strCount := strCount.insert str (strCount.getD str 0 + 1)
+  -- the target is named by its record's `name` string: an exact match picks
+  -- the record (and so its structured name); a string two records share is
+  -- refused; otherwise the string must decode unambiguously
+  let targetName ← match strCount.getD o.target 0 with
+    | 1 => pure byStr[o.target]!.name
+    | 0 =>
+      match decodeBinderName o.target with
+      | .ok f => pure (FName.toName f)
+      | .error e => return ← refuse o "target-name-undecodable" e
+    | _ => return ← refuse o "target-name-ambiguous" o.target
   let some tr := byName[targetName]? | return ← refuse o "target-not-in-records" o.target
   -- inductives, constructors and recursors are added by the kernel from their
   -- inductive block: the block is replayed and the stored type is compared
@@ -984,10 +996,17 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
           oracleMismatch := oracleMismatch.push s!"{targetName}: universe count {us.length} vs {ols.size}"
         else
           let mut olsN : Array Name := #[]
-          for u in ols do
-            match decodeBinderName u with
-            | .ok f => olsN := olsN.push (FName.toName f)
-            | .error e => oracleMismatch := oracleMismatch.push e
+          match (ent.getObjVal? "level_params_structured").toOption with
+          | some (.arr js) =>
+            for u in js do
+              match decodeFName u with
+              | .ok f => olsN := olsN.push (FName.toName f)
+              | .error e => oracleMismatch := oracleMismatch.push e
+          | _ =>
+            for u in ols do
+              match decodeBinderName u with
+              | .ok f => olsN := olsN.push (FName.toName f)
+              | .error e => oracleMismatch := oracleMismatch.push e
           let renamed := ty.instantiateLevelParams us (olsN.toList.map Level.param)
           match FaithfulExpr.ofExpr renamed, (ent.getObjVal? "type").toOption with
           | .ok f, some oj =>
