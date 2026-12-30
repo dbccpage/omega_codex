@@ -615,7 +615,8 @@ class TestExportReceipt(unittest.TestCase):
         self.assertFalse(receipt["records_omitted_known"])
         self.assertFalse(receipt["theorem_body_is_extracted_proof"])
         self.assertFalse(receipt["omitted_theorem_body_is_extracted_proof"])
-        self.assertEqual(receipt["schema"], "aleph_ir.export_receipt/v1")
+        self.assertEqual(receipt["schema"], "aleph_ir.export_receipt/v2")
+        self.assertEqual(receipt["artifact_digest_alg"], "sha256")
 
         named = build_export_receipt(
             requested_artifact="A.olean", artifact_bytes=payload,

@@ -1102,6 +1102,13 @@ name = "aleph-demand-check"
 srcDir = "."
 root = "AlephIR.DemandCheck"
 
+# ALEPHIR_REFACTOR_002: compiled declaration exporter (production extraction path).
+# `lean --run AlephIR/ExportIR.lean` runs the same source interpreted (parity only).
+[[lean_exe]]
+name = "aleph-export-ir"
+srcDir = "."
+root = "AlephIR.ExportIR"
+
 [[lean_lib]]
 name = "NormalForms"
 srcDir = "NormalForms"

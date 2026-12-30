@@ -13,6 +13,7 @@ Slow control (skipped when the Lean toolchain or the built Rust binary
 is unavailable): the full single-command replay, including the
 broken-dependency negative control.
 """
+import hashlib
 import json
 import os
 import sqlite3
@@ -148,13 +149,19 @@ class TestVerifyIndex(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "A.olean"
             path.write_bytes(b"hello")
+            digest = hashlib.sha256(b"hello").hexdigest()  # independent of the exporter
             receipt = dict(RECEIPT, requested_artifact=str(path),
-                           artifact_digest_alg="fnv-1a-64",
-                           artifact_digest="a430d84680aabd0b")
+                           artifact_digest_alg="sha256", artifact_digest=digest,
+                           provenance={"hash_alg": "sha256", "artifacts": [{
+                               "module": RECEIPT["module_identity"], "role": "olean",
+                               "path": str(path), "loaded": True,
+                               "hash_status": "hashed", "sha256": digest}]})
             wdp._check_artifact(receipt, path, "4.35.0")
             for change in ({"compiler_identity": "4.34.0"},
                            {"requested_artifact": "old.olean"},
-                           {"records_emitted": True}):
+                           {"records_emitted": True},
+                           {"artifact_digest_alg": "fnv-1a-64"},
+                           {"provenance": None}):
                 with self.subTest(change=change), self.assertRaises(wdp.PipelineError):
                     wdp._check_artifact(receipt | change, path, "4.35.0")
             path.write_bytes(b"changed")

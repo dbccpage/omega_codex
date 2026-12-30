@@ -17,7 +17,7 @@ Pipeline, all under one pin (the checkout this file lives in):
    countermodel for goal 3 accepted, on both checkers — are exactly
    what this step checks; a wrong verdict fails the file and the run.
 3. Export the five modules WITH proof bodies via
-   ``ExportIR --pairs --include-proofs`` and reconcile the receipts
+   the native ``aleph-export-ir --pairs --include-proofs`` and reconcile the receipts
    (exactly one per module, canonical schema, counts per module).
 4. Ingest the records into a FRESH SQLite database through the Rust
    ``aleph-ir`` binary and reconcile exported vs inserted per module.
@@ -50,6 +50,7 @@ from pathlib import Path
 
 from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA
 from ..domain.export_receipt import parse_export_receipts
+from ..infrastructure.export_ir_exe import default_exe_path, provenance_problems, sha256_file
 
 # (module identity, olean path relative to fm/lean/.lake/build/lib/lean)
 MODULES = [
@@ -171,23 +172,20 @@ def engine(bin_path: Path, args: list[str]) -> dict:
     return envelope["payload"]
 
 
-def _artifact_digest(path: Path) -> str:
-    """Match ExportIR.lean's FNV-1a-64 checksum of the compiled file."""
-    value = 0xcbf29ce484222325
-    for byte in path.read_bytes():
-        value = ((value ^ byte) * 0x100000001b3) & 0xffffffffffffffff
-    return f"{value:016x}"
-
-
 def _check_artifact(receipt: dict, path: Path, version: str) -> None:
+    """The receipt must name `path`, carry its SHA-256 (recomputed here, not
+    trusted), and its provenance must agree with the files on disk."""
     if (receipt.get("requested_artifact") != str(path)
-            or receipt.get("artifact_digest_alg") != "fnv-1a-64"
-            or receipt.get("artifact_digest") != _artifact_digest(path)
+            or receipt.get("artifact_digest_alg") != "sha256"
+            or receipt.get("artifact_digest") != sha256_file(path)
             or receipt.get("compiler_identity") != version
             or receipt.get("filtering_policy") != "skip-internal-and-private"
             or receipt.get("omitted_theorem_body_is_extracted_proof") is not False
             or type(receipt.get("records_emitted")) is not int):
         raise PipelineError(f"receipt does not match pinned artifact {path}")
+    problems = provenance_problems(receipt, receipt.get("module_identity"))
+    if problems:
+        raise PipelineError(f"provenance of {path} disagrees: {problems}")
 
 
 # Expected owners of the direct dependencies, independent of the index.
@@ -293,7 +291,6 @@ def main(argv: list[str] | None = None) -> int:
                      "authority_effect": "None"}
     try:
         bindir = lean_bindir()
-        lean = str(bindir / "lean")
         lake = str(bindir / "lake")
         path_extra = {"PATH": f"{bindir}{os.pathsep}{os.environ.get('PATH', '')}"}
         bin_path = aleph_ir_binary(root)
@@ -305,7 +302,7 @@ def main(argv: list[str] | None = None) -> int:
         with work_ctx as work:
             work = Path(work)
             # 1. Build the bridge and its four dependencies, one pin.
-            run_step("lake_build", [lake, "build", "@Eschaton/AlephIR"],
+            run_step("lake_build", [lake, "build", "@Eschaton/AlephIR", "aleph-export-ir"],
                      fm_lean, summary, path_extra)
             build_lib = fm_lean / ".lake" / "build" / "lib" / "lean"
             pairs: list[tuple[str, Path]] = []
@@ -329,8 +326,8 @@ def main(argv: list[str] | None = None) -> int:
             # 3. Export with proof bodies; reconcile receipts per module.
             records_path = work / "records.jsonl"
             stderr_path = work / "export.stderr"
-            cmd = [lean, "--run", str(fm_lean / "AlephIR" / "ExportIR.lean"),
-                   "--pairs", "--include-proofs"]
+            # Native exporter built by the lake step above (ALEPHIR_REFACTOR_002).
+            cmd = [str(default_exe_path(fm_lean)), "--pairs", "--include-proofs"]
             for module, olean in pairs:
                 cmd += [module, str(olean)]
             with open(records_path, "w") as out, \
@@ -340,7 +337,7 @@ def main(argv: list[str] | None = None) -> int:
                                           env={**os.environ, **path_extra},
                                           stdout=out, stderr=err, text=True)
                 except OSError as exc:
-                    raise PipelineError(f"export: cannot run lean: {exc}") from exc
+                    raise PipelineError(f"export: cannot run exporter: {exc}") from exc
             summary.setdefault("steps", []).append(
                 {"step": "export", "exit_code": proc.returncode,
                  "command": " ".join(cmd)})

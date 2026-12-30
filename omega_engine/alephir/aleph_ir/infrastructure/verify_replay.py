@@ -19,6 +19,8 @@ from ..domain import schemas as _schemas
 
 
 from .verify_common import REPLAY_LEAN_OPTIONS, STANDARD_AXIOM_POLICY, STANDARD_AXIOM_POLICY_NAME, CHECK_KINDS, CandidatePair, CleanRecompileFailure, ENV_FINGERPRINT_KIND, ENV_PROVENANCE_BINDING_USE, LeanEnv, NAMESPACE, VerifyResult, _BUDGET_NOTE, _FORBIDDEN_TOKENS, _ISOLATED_NOTE, _NAME_RE, _NEVER_REPLAYED_NOTE, _SCOPE_RANK, _TIMEOUT_NOTE
+from ..domain.export_ir_v2 import UnsupportedRecordAuthority, record_version, transitive_axioms
+from .export_ir_exe import EXPORT_IR_LEAN, ExporterUnavailable, exporter_command, native_toolchain
 from .verify_elaborated import classify_elaborated_contract
 from .verify_env import _run_lean, compute_env_digest, toolchain_string
 from .verify_names import _validate_code_fragment, explicit_ref, universe_names, validate_name
@@ -216,7 +218,9 @@ def _structured_census(env, workdir, theorems):
 AXIOM_CENSUS_METHOD = {
     "textual": "#print axioms, bound to its own command line (lean --json)",
     "structured": "collectAxioms over Checked.olean (AxiomCensus.lean)",
-    "rule": "both must agree as sets, else nothing is recorded",
+    "export": "axiom_census.transitive_axioms of the elaborated export-ir-v2 "
+              "record (aleph-export-ir --env-query, collectAxioms)",
+    "rule": "all present censuses must agree as sets, else nothing is recorded",
     "trusted": ["pinned Lean toolchain (kernel, elaborator, collectAxioms)",
                 "configured imports and preamble, and their .olean axiom "
                 "summaries"],
@@ -226,6 +230,56 @@ AXIOM_CENSUS_METHOD = {
 def unauthorized_axioms(axioms, policy=STANDARD_AXIOM_POLICY):
     """Axioms outside ``policy``, in census order."""
     return [a for a in axioms if a not in policy]
+
+
+def _corroborate_export_census(attempt, record):
+    """Third census (ALEPHIR_REFACTOR_002): the export record's collected
+    transitive axioms must equal the replay census already recorded on
+    `attempt`.  A v1 record (old exporter via `export_ir_path`) carries no
+    census and is skipped; a v2 record whose census is not collected, or that
+    disagrees, raises: nothing is recorded."""
+    if record is None or record_version(record) < 2:
+        return
+    try:
+        exported = transitive_axioms(record)
+    except UnsupportedRecordAuthority as exc:
+        raise RuntimeError(f"export axiom census unusable for "
+                           f"{attempt['theorem']}: {exc}; nothing recorded") from exc
+    if sorted(exported) != sorted(attempt["axioms"]):
+        raise RuntimeError(
+            f"axiom census disagreement for {attempt['theorem']}: replay "
+            f"{sorted(attempt['axioms'])} vs export {sorted(exported)}; "
+            "nothing recorded")
+
+
+def _exporter_for(env):
+    """Command prefix for the env-query exporter, or (None, reason).
+
+    `env.export_ir_path` (an override, as before) runs interpreted under the
+    configured `lean`.  Otherwise the native `aleph-export-ir`, but only when
+    the configured `lean` is the toolchain it was built with (an `.olean` is
+    readable only by its own toolchain); a different toolchain runs the
+    interpreted source of the same exporter.
+    """
+    lean_bin = env.resolved_lean()
+    if env.export_ir_path is not None:
+        path = Path(env.export_ir_path)
+        if not path.is_file():
+            return None, f"ExportIR exporter not found at {path}"
+        return [lean_bin, "--run", str(path)], ""
+    if _toolchain_tag(toolchain_string(env)) == _toolchain_tag(native_toolchain()):
+        try:
+            return exporter_command(), ""
+        except ExporterUnavailable as exc:
+            return None, str(exc)
+    if not EXPORT_IR_LEAN.is_file():
+        return None, f"ExportIR exporter not found at {EXPORT_IR_LEAN}"
+    return exporter_command(interpreted=True, lean_bin=lean_bin), ""
+
+
+def _toolchain_tag(text):
+    m = re.search(r"(\d+\.\d+\.\d+(?:-rc\d+)?)", str(text))
+    return m.group(1) if m else str(text)
 
 
 def _export_elaborated(env, workdir, names):
@@ -240,13 +294,9 @@ def _export_elaborated(env, workdir, names):
     Artifacts: ``elaborated_export.jsonl`` / ``elaborated_export.log`` in
     the workdir.
     """
-    if env.export_ir_path is not None:
-        export_path = Path(env.export_ir_path)
-    else:
-        export_path = Path(__file__).resolve().parents[4] \
-            / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
-    if not export_path.is_file():
-        return {}, "unavailable", f"ExportIR exporter not found at {export_path}"
+    exporter, why = _exporter_for(env)
+    if exporter is None:
+        return {}, "unavailable", why
     lean_bin = env.resolved_lean()
     sub_env = env.subprocess_env()
     lean_path = [str(Path(workdir).resolve())] \
@@ -257,8 +307,7 @@ def _export_elaborated(env, workdir, names):
     if (sysroot / "lib" / "lean").is_dir():
         sub_env["LEAN_SYSROOT"] = str(sysroot)
     sub_env["PATH"] = str(lean_dir) + os.pathsep + sub_env.get("PATH", "")
-    cmd = [lean_bin, "--run", str(export_path), "--env-query",
-           "--module", "Checked"]
+    cmd = [*exporter, "--env-query", "--module", "Checked"]
     for name in names:
         cmd += ["--decl", name]
     try:
@@ -446,6 +495,7 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
                 export_detail=export_detail
                 if export_status != "ok" else "")
             check_record = records.get(f"{NAMESPACE}.{attempt['theorem']}")
+            _corroborate_export_census(attempt, check_record)
             if check_record is not None:
                 attempt["verdict"].proposition_tree = \
                     check_record.get("type_tree")

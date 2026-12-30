@@ -1,42 +1,208 @@
 import Lean
 open Lean
-/- Extended typed-IR exporter (MUSE-IR-001 slice 2). Extends pilot Export.lean.
-   Trusted, same-version .olean shards only; bounded args.
-   Usage: lean --run ExportIR.lean [--include-proofs] [--include-internal]
-          [--max N] [--module NAME] file.olean ...
-   Env-query mode (MUSE-IR-003 slice A, elaborated-proposition contract):
-          lean --run ExportIR.lean --env-query --module Checked
-               --decl AlephIRCheck.check0 --decl Synth.P ...
-   imports the named module (found via LEAN_PATH; LEAN_SYSROOT or a `lean`
-   on PATH locates the toolchain) and emits one JSON object per requested
-   declaration: {"requested_name":..., "found":bool, "record":<record|null>}
-   where <record> is exactly the per-declaration record of the .olean mode
-   (same typed-IR tree encoding), so a verification theorem's elaborated
-   type and the candidate declarations' types/telescopes can be validated
-   on elaborated Expr trees rather than surface syntax.  A missing or
-   undecodable name yields found=false, never a guessed record.
-   One JSON object per declaration (JSONL) on stdout. A receipt JSON
-   object is written to stderr. Normalized trees erase binder
-   names/metadata and number universe params (pilot-compatible encoding);
-   binder names+kinds are retained in separate type_binders/body_binders.
-   Toolchain label: checked under Lean 4.35.0 (toolchain-upgraded vs the
-   pilot's pinned 4.33.0); do not mix .olean versions. -/
+
+/-!
+# ExportIR — typed-IR declaration exporter, `export-ir-v2` (ALEPHIR_REFACTOR_002)
+
+AuthorityEffect: None.
+
+One source, two ways to run it:
+
+* production: the compiled Lake executable `aleph-export-ir`
+  (`lake build aleph-export-ir`, root `AlephIR.ExportIR`);
+* compatibility / parity: `lean --run fm/lean/AlephIR/ExportIR.lean` (same file,
+  interpreted).  There is no second extraction implementation.
+
+The file is self-contained (it imports only `Lean`), so the interpreted run needs
+no extra `LEAN_PATH` entry.
+
+## Modes
+
+    aleph-export-ir --pairs [flags] MODULE FILE [MODULE FILE ...]
+    aleph-export-ir [flags] [--module M] FILE.olean ...
+    aleph-export-ir --env-query --module M --decl NAME [--decl NAME ...] [flags]
+
+`--pairs` and the file mode extract the constants of each requested module.
+
+* **environment mode** (default for `--pairs` and `--env-query`): the requested
+  modules are imported together with `importModules` at `OLeanLevel.private`
+  (`loadExts := false`, so no environment-extension initializer runs), with
+  `setExporting false`.  The search path is the toolchain sysroot, `LEAN_PATH`,
+  and the library root derived from each `MODULE FILE` pair.  The loaded `.olean`
+  of each module must be the given FILE (same real path), else the pair is refused.
+  This mode carries the transitive axiom census (`Lean.collectAxioms`) and the
+  declaration attributes.
+* **scan mode** (`--scan-only`, and the file mode without `--pairs`): reads the
+  given `.olean` (+ `.olean.server` + `.olean.private`) with
+  `readModuleDataParts` and no environment.  Census and attributes are then
+  marked `not-collected` / `not-queried`; nothing is guessed.
+
+Flags: `--include-proofs`, `--env-or-scan` (environment mode; a module whose import fails is scanned instead and its receipt says so in `environment_error`), `--include-internal` (auxiliary `_` names and private
+names), `--include-private` (private names only), `--max N`,
+`--max-body-nodes N`, `--hash-all-loaded` (SHA-256 every loaded declaration
+shard, not only the requested modules'), `--timings`, `--sysroot DIR`.
+
+## Output
+
+One JSON record per declaration on stdout (JSONL); one receipt
+(`aleph_ir.export_receipt/v2`) per requested artifact on stderr.  The record and
+receipt contracts are specified in `omega_engine/alephir/docs/EXPORT_IR_V2.md`.
+
+## Tree encoding (unchanged from v1)
+
+`type_tree`/`body_tree` use de Bruijn indices, positional universe parameters
+(`["u", i]`), binder kind and `let` non-dependency flag inline.  Binder names are
+erased from trees and kept in `type_binders`/`body_binders`.  `Expr.mdata` is
+erased (each record counts the erased nodes in `tree_stats`).  `fvar`/`mvar`
+never occur in a kernel constant; if they did they are counted, not hidden.
+Shared subterms are expanded (tree, not DAG).
+
+Every traversal of `Expr`, `Level` and `Name` here uses an explicit work stack:
+no recursion depth follows expression depth.
+
+Toolchain: written for Lean 4.35.0.  Do not mix `.olean` versions.
+-/
+
 namespace ExportIR
 
-def nm : Name → Json
-  | .anonymous => .null
-  | .str p s => .arr #[nm p, toJson s]
-  | .num p i => .arr #[nm p, toJson i]
+/-! ## SHA-256 (FIPS 180-4), core Lean.  Checked against Python `hashlib` in tests. -/
+
+namespace Sha256
+
+private def k : Array UInt32 := #[
+  0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+  0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+  0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+  0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+  0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+  0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+  0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+  0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2]
+
+@[inline] private def rotr (x : UInt32) (n : UInt32) : UInt32 := (x >>> n) ||| (x <<< (32 - n))
+
+/-- Message padded to a multiple of 64 bytes (FIPS 180-4 §5.1.1). -/
+private def pad (msg : ByteArray) : ByteArray := Id.run do
+  let len := msg.size
+  let mut out := msg.push 0x80
+  while out.size % 64 != 56 do
+    out := out.push 0
+  let bits : UInt64 := len.toUInt64 * 8
+  for i in [0:8] do
+    out := out.push ((bits >>> (8 * (7 - i)).toUInt64).toUInt8)
+  return out
+
+private def compress (h : Array UInt32) (m : ByteArray) (off : Nat) : Array UInt32 := Id.run do
+  let mut w : Array UInt32 := Array.replicate 64 0
+  for t in [0:16] do
+    let b0 := (m.get! (off + 4*t)).toUInt32
+    let b1 := (m.get! (off + 4*t + 1)).toUInt32
+    let b2 := (m.get! (off + 4*t + 2)).toUInt32
+    let b3 := (m.get! (off + 4*t + 3)).toUInt32
+    w := w.set! t ((b0 <<< 24) ||| (b1 <<< 16) ||| (b2 <<< 8) ||| b3)
+  for t in [16:64] do
+    let x := w[t-15]!
+    let y := w[t-2]!
+    let s0 := rotr x 7 ^^^ rotr x 18 ^^^ (x >>> 3)
+    let s1 := rotr y 17 ^^^ rotr y 19 ^^^ (y >>> 10)
+    w := w.set! t (w[t-16]! + s0 + w[t-7]! + s1)
+  let mut a := h[0]!
+  let mut b := h[1]!
+  let mut c := h[2]!
+  let mut d := h[3]!
+  let mut e := h[4]!
+  let mut f := h[5]!
+  let mut g := h[6]!
+  let mut hh := h[7]!
+  for t in [0:64] do
+    let s1 := rotr e 6 ^^^ rotr e 11 ^^^ rotr e 25
+    let ch := (e &&& f) ^^^ ((~~~ e) &&& g)
+    let t1 := hh + s1 + ch + k[t]! + w[t]!
+    let s0 := rotr a 2 ^^^ rotr a 13 ^^^ rotr a 22
+    let maj := (a &&& b) ^^^ (a &&& c) ^^^ (b &&& c)
+    let t2 := s0 + maj
+    hh := g
+    g := f
+    f := e
+    e := d + t1
+    d := c
+    c := b
+    b := a
+    a := t1 + t2
+  return #[h[0]! + a, h[1]! + b, h[2]! + c, h[3]! + d,
+           h[4]! + e, h[5]! + f, h[6]! + g, h[7]! + hh]
+
+def digest (msg : ByteArray) : Array UInt32 := Id.run do
+  let p := pad msg
+  let mut h : Array UInt32 := #[0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a,
+                                0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19]
+  let mut off := 0
+  while off < p.size do
+    h := compress h p off
+    off := off + 64
+  return h
+
+private def hexWord (x : UInt32) : String :=
+  let raw := String.ofList (Nat.toDigits 16 x.toNat)
+  String.ofList (List.replicate (8 - raw.length) '0') ++ raw
+
+/-- Lower-case hexadecimal SHA-256. -/
+def hex (msg : ByteArray) : String :=
+  (digest msg).foldl (fun acc w => acc ++ hexWord w) ""
+
+#guard hex "".toUTF8 == "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+#guard hex "abc".toUTF8 == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+#guard hex "abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq".toUTF8 ==
+  "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1"
+
+end Sha256
+
+/-! ## Tree encoding (iterative) -/
+
+/-- Name as left-nested `[prefix, component]` arrays (`null` = anonymous). -/
+def nm (n : Name) : Json := Id.run do
+  let mut comps : Array Json := #[]
+  let mut cur := n
+  while true do
+    match cur with
+    | .anonymous => break
+    | .str p s => comps := comps.push (toJson s); cur := p
+    | .num p i => comps := comps.push (toJson i); cur := p
+  let mut acc := Json.null
+  for c in comps.reverse do
+    acc := .arr #[acc, c]
+  return acc
 
 def tag (s : String) (a : Array Json := #[]) := Json.arr (#[toJson s] ++ a)
 
-def level (us : List Name) : Level → Json
-  | .zero => tag "0"
-  | .succ l => tag "s" #[level us l]
-  | .max l r => tag "max" #[level us l, level us r]
-  | .imax l r => tag "imax" #[level us l, level us r]
-  | .param n => if us.contains n then tag "u" #[toJson (us.idxOf n)] else tag "param" #[nm n]
-  | .mvar _ => tag "invalid"
+/-- Pop the last `n` results, oldest first. -/
+@[inline] def popN (out : Array Json) (n : Nat) : Array Json × Array Json :=
+  (out.shrink (out.size - n), out.extract (out.size - n) out.size)
+
+inductive LWork where
+  | visit (l : Level)
+  | mk (t : String) (n : Nat)
+
+def level (us : List Name) (l0 : Level) : Json := Id.run do
+  let mut work : Array LWork := #[.visit l0]
+  let mut out : Array Json := #[]
+  while true do
+    let some w := work.back? | break
+    work := work.pop
+    match w with
+    | .mk t n =>
+      let (rest, args) := popN out n
+      out := rest.push (tag t args)
+    | .visit l =>
+      match l with
+      | .zero => out := out.push (tag "0")
+      | .succ a => work := work.push (.mk "s" 1) |>.push (.visit a)
+      | .max a b => work := work.push (.mk "max" 2) |>.push (.visit b) |>.push (.visit a)
+      | .imax a b => work := work.push (.mk "imax" 2) |>.push (.visit b) |>.push (.visit a)
+      | .param n =>
+        out := out.push (if us.contains n then tag "u" #[toJson (us.idxOf n)] else tag "param" #[nm n])
+      | .mvar _ => out := out.push (tag "invalid")
+  return out.back?.getD Json.null
 
 def bi : BinderInfo → Json
   | .default => toJson 0
@@ -44,319 +210,984 @@ def bi : BinderInfo → Json
   | .strictImplicit => toJson 2
   | .instImplicit => toJson 3
 
-def tree (us : List Name) : Expr → Json
-  | .bvar i => tag "v" #[toJson i]
-  | .fvar id => tag "fvar" #[toJson id.name.toString]
-  | .mvar _ => tag "mvar"
-  | .sort l => tag "sort" #[level us l]
-  | .const n ls => tag "c" #[nm n, .arr (ls.map (level us)).toArray]
-  | .app f x => tag "@" #[tree us f, tree us x]
-  | .lam _ d b k => tag "lam" #[bi k, tree us d, tree us b]
-  | .forallE _ d b k => tag "pi" #[bi k, tree us d, tree us b]
-  | .letE _ d v b nd => tag "let" #[toJson nd, tree us d, tree us v, tree us b]
-  | .lit (.natVal i) => tag "nat" #[toJson i]
-  | .lit (.strVal s) => tag "str" #[toJson s]
-  | .proj n i v => tag "proj" #[nm n, toJson i, tree us v]
-  | .mdata _ e => tree us e
+structure TreeStats where
+  nodes : Nat := 0
+  maxDepth : Nat := 0
+  mdataErased : Nat := 0
+  fvars : Nat := 0
+  mvars : Nat := 0
 
-/-- Binder [name, kind] pairs in traversal order (separate from tree). -/
-partial def binders : Expr → Array Json
-  | .lam n d b k => #[Json.arr #[toJson n.toString, bi k]] ++ binders d ++ binders b
-  | .forallE n d b k => #[Json.arr #[toJson n.toString, bi k]] ++ binders d ++ binders b
-  | .letE n d v b _ => #[Json.arr #[toJson n.toString, toJson 0]] ++ binders d ++ binders v ++ binders b
-  | .app f x => binders f ++ binders x
-  | .proj _ _ v => binders v
-  | .mdata _ e => binders e
-  | _ => #[]
+def TreeStats.json (s : TreeStats) : Json := Json.mkObj [
+  ("nodes", toJson s.nodes), ("max_depth", toJson s.maxDepth),
+  ("mdata_erased", toJson s.mdataErased), ("fvar_nodes", toJson s.fvars),
+  ("mvar_nodes", toJson s.mvars)]
 
-/-- Direct constant dependencies, sorted unique. -/
-partial def deps : Expr → List Name
-  | .const n _ => [n]
-  | .app f x => deps f ++ deps x
-  | .lam _ d b _ => deps d ++ deps b
-  | .forallE _ d b _ => deps d ++ deps b
-  | .letE _ d v b _ => deps d ++ deps v ++ deps b
-  | .proj n _ v => n :: deps v
-  | .mdata _ e => deps e
-  | _ => []
+inductive EWork where
+  | visit (e : Expr) (depth : Nat)
+  | mk (t : String) (pre : Array Json) (n : Nat)
 
-def depsJson (e : Expr) : Json :=
-  let ns := (deps e).eraseDups
-  let sorted := ns.toArray.qsort (fun a b => a.toString < b.toString)
-  .arr (sorted.map fun n => toJson n.toString)
+/-- Typed-IR tree of `e` plus traversal statistics.  Explicit stack. -/
+def treeWithStats (us : List Name) (e0 : Expr) : Json × TreeStats := Id.run do
+  let mut work : Array EWork := #[.visit e0 1]
+  let mut out : Array Json := #[]
+  let mut st : TreeStats := {}
+  while true do
+    let some w := work.back? | break
+    work := work.pop
+    match w with
+    | .mk t pre n =>
+      let (rest, args) := popN out n
+      out := rest.push (tag t (pre ++ args))
+    | .visit e d =>
+      if let .mdata _ inner := e then
+        st := { st with mdataErased := st.mdataErased + 1 }
+        work := work.push (.visit inner d)
+        continue
+      st := { st with nodes := st.nodes + 1, maxDepth := max st.maxDepth d }
+      match e with
+      | .bvar i => out := out.push (tag "v" #[toJson i])
+      | .fvar id =>
+        st := { st with fvars := st.fvars + 1 }
+        out := out.push (tag "fvar" #[toJson id.name.toString])
+      | .mvar _ =>
+        st := { st with mvars := st.mvars + 1 }
+        out := out.push (tag "mvar")
+      | .sort l => out := out.push (tag "sort" #[level us l])
+      | .const n ls => out := out.push (tag "c" #[nm n, .arr (ls.map (level us)).toArray])
+      | .app f x => work := work.push (.mk "@" #[] 2) |>.push (.visit x (d+1)) |>.push (.visit f (d+1))
+      | .lam _ t b k => work := work.push (.mk "lam" #[bi k] 2) |>.push (.visit b (d+1)) |>.push (.visit t (d+1))
+      | .forallE _ t b k => work := work.push (.mk "pi" #[bi k] 2) |>.push (.visit b (d+1)) |>.push (.visit t (d+1))
+      | .letE _ t v b nd =>
+        work := work.push (.mk "let" #[toJson nd] 3) |>.push (.visit b (d+1)) |>.push (.visit v (d+1))
+          |>.push (.visit t (d+1))
+      | .lit (.natVal i) => out := out.push (tag "nat" #[toJson i])
+      | .lit (.strVal s) => out := out.push (tag "str" #[toJson s])
+      | .proj n i v => work := work.push (.mk "proj" #[nm n, toJson i] 1) |>.push (.visit v (d+1))
+      | .mdata _ _ => pure ()
+  return (out.back?.getD Json.null, st)
+
+def tree (us : List Name) (e : Expr) : Json := (treeWithStats us e).1
+
+/-- Binder `[name, kind]` pairs in pre-order (v1 order: binder, domain, body). -/
+def binders (e0 : Expr) : Array Json := Id.run do
+  let mut work : Array Expr := #[e0]
+  let mut out : Array Json := #[]
+  while true do
+    let some e := work.back? | break
+    work := work.pop
+    match e with
+    | .lam n d b k => out := out.push (Json.arr #[toJson n.toString, bi k]); work := work.push b |>.push d
+    | .forallE n d b k => out := out.push (Json.arr #[toJson n.toString, bi k]); work := work.push b |>.push d
+    | .letE n d v b _ => out := out.push (Json.arr #[toJson n.toString, toJson 0]); work := work.push b |>.push v |>.push d
+    | .app f x => work := work.push x |>.push f
+    | .proj _ _ v => work := work.push v
+    | .mdata _ i => work := work.push i
+    | _ => pure ()
+  return out
+
+/-- Direct constant dependencies (constants and projection structures). -/
+def depsInto (acc0 : NameSet) (e0 : Expr) : NameSet := Id.run do
+  let mut acc := acc0
+  let mut work : Array Expr := #[e0]
+  while true do
+    let some e := work.back? | break
+    work := work.pop
+    match e with
+    | .const n _ => acc := acc.insert n
+    | .app f x => work := work.push x |>.push f
+    | .lam _ d b _ => work := work.push b |>.push d
+    | .forallE _ d b _ => work := work.push b |>.push d
+    | .letE _ d v b _ => work := work.push b |>.push v |>.push d
+    | .proj n _ v => acc := acc.insert n; work := work.push v
+    | .mdata _ i => work := work.push i
+    | _ => pure ()
+  return acc
+
+def sortedNames (s : NameSet) : Array Name :=
+  s.toArray.qsort (fun a b => a.toString < b.toString)
+
+def namesJson (ns : Array Name) : Json := .arr (ns.map fun n => toJson n.toString)
+
+def depsJson (e : Expr) : Json := namesJson (sortedNames (depsInto {} e))
 
 def quotKind : QuotKind → String
   | .type => "type" | .ctor => "ctor" | .lift => "lift" | .ind => "ind"
 
+/-- Expression node count up to `limit + 1` (explicit stack). -/
+def exprNodeCountBounded (e0 : Expr) (limit : Nat) : Nat := Id.run do
+  let mut work : Array Expr := #[e0]
+  let mut n := 0
+  while n ≤ limit do
+    let some e := work.back? | break
+    work := work.pop
+    match e with
+    | .mdata _ i => work := work.push i
+    | .app f x => n := n + 1; work := work.push x |>.push f
+    | .lam _ d b _ | .forallE _ d b _ => n := n + 1; work := work.push b |>.push d
+    | .letE _ d v b _ => n := n + 1; work := work.push b |>.push v |>.push d
+    | .proj _ _ v => n := n + 1; work := work.push v
+    | _ => n := n + 1
+  return n
+
+/-! ## Options -/
+
 structure Opts where
   includeProofs : Bool := false
   includeInternal : Bool := false
+  includePrivate : Bool := false
   maxDecls : Nat := 100000
   maxBodyNodes : Nat := 0
   moduleOverride : Option String := none
   envQuery : Bool := false
+  scanOnly : Bool := false
+  envOrScan : Bool := false
+  hashAllLoaded : Bool := false
+  timings : Bool := false
+  sysroot : Option String := none
   decls : List String := []
 
-/-- Count expression AST nodes up to `limit + 1` (short-circuiting once limit is exceeded). -/
-partial def exprNodeCountBounded (e : Expr) (limit : Nat) : Nat :=
-  let rec go (fuel : Nat) (cur : Expr) (acc : Nat) : Nat :=
-    if acc > limit || fuel == 0 then acc
-    else
-      let f := fuel - 1
-      match cur with
-      | .app fn arg => go f arg (go f fn (acc + 1))
-      | .lam _ d b _ => go f b (go f d (acc + 1))
-      | .forallE _ d b _ => go f b (go f d (acc + 1))
-      | .letE _ d v b _ => go f b (go f v (go f d (acc + 1)))
-      | .proj _ _ v => go f v (acc + 1)
-      | .mdata _ inner => go f inner acc
-      | _ => acc + 1
-  go (limit * 4 + 64) e 0
+partial def parse : List String → Opts → List String → Except String (Opts × List String)
+  | [], o, files => .ok (o, files.reverse)
+  | "--include-proofs" :: rest, o, files => parse rest { o with includeProofs := true } files
+  | "--include-internal" :: rest, o, files => parse rest { o with includeInternal := true } files
+  | "--include-private" :: rest, o, files => parse rest { o with includePrivate := true } files
+  | "--scan-only" :: rest, o, files => parse rest { o with scanOnly := true } files
+  | "--env-or-scan" :: rest, o, files => parse rest { o with envOrScan := true } files
+  | "--hash-all-loaded" :: rest, o, files => parse rest { o with hashAllLoaded := true } files
+  | "--timings" :: rest, o, files => parse rest { o with timings := true } files
+  | "--max" :: n :: rest, o, files =>
+    match n.toNat? with
+    | some v => parse rest { o with maxDecls := v } files
+    | none => .error s!"--max expects a natural number, got {n}"
+  | "--max-body-nodes" :: n :: rest, o, files =>
+    match n.toNat? with
+    | some v => parse rest { o with maxBodyNodes := v } files
+    | none => .error s!"--max-body-nodes expects a natural number, got {n}"
+  | "--module" :: m :: rest, o, files => parse rest { o with moduleOverride := some m } files
+  | "--sysroot" :: d :: rest, o, files => parse rest { o with sysroot := some d } files
+  | "--env-query" :: rest, o, files => parse rest { o with envQuery := true } files
+  | "--decl" :: d :: rest, o, files => parse rest { o with decls := o.decls ++ [d] } files
+  | f :: rest, o, files =>
+    if f.startsWith "--" then .error s!"unknown flag {f}" else parse rest o (f :: files)
 
-/-- Merge a key-value pair into a JSON object. -/
-def jsonObjMerge (base : Json) (k : String) (v : Json) : Json :=
-  match base with
-  | .obj kv => .obj (kv.insert k v)
-  | other => other
+def filteringPolicy (o : Opts) : String :=
+  if o.includeInternal then "all-constants"
+  else if o.includePrivate then "skip-internal"
+  else "skip-internal-and-private"
+
+/-- Whether the filter policy skips `n`.  Private names are internal names in
+    Lean, so they are tested first. -/
+def skipped (o : Opts) (n : Name) : Bool :=
+  if o.includeInternal then false
+  else if isPrivateName n then !o.includePrivate
+  else n.isInternal
+
+/-! ## Paths (Windows and POSIX separators) -/
+
+def normSep (s : String) : String := s.replace "\\" "/"
+
+def baseName (s : String) : String := ((normSep s).splitOn "/").getLast?.getD s
 
 def moduleOf (file : String) (o : Opts) : String :=
   match o.moduleOverride with
   | some m => m
   | none =>
-    let base := (file.splitOn "/").getLast?.getD file
-    if base.endsWith ".olean" then String.ofList (base.toList.take (base.length - 6)) else base
+    let b := baseName file
+    if b.endsWith ".olean" then String.ofList (b.toList.take (b.length - 6)) else b
 
-def record (o : Opts) (file : String) (ci : ConstantInfo) (modulePrivateChecked : Bool := false) : Option Json := do
+def decodeName (s : String) : Option Name :=
+  Syntax.decodeNameLit ("`" ++ s)
+
+/-- `A.B.«c.d»` ↦ `A/B/c.d.olean` (Lean's module-to-file mapping). -/
+def modRelPath (mod : Name) : String :=
+  let comps := mod.components.map fun c => match c with
+    | .str _ s => s
+    | .num _ i => toString i
+    | .anonymous => ""
+  "/".intercalate comps ++ ".olean"
+
+/-- Library root of `file` for module `mod`, if `file` ends with the module's
+    relative path (after separator normalization). -/
+def libRootOf (file : String) (mod : Name) : Option String :=
+  let f := normSep file
+  let rel := modRelPath mod
+  if f == rel then some "."
+  else if f.endsWith ("/" ++ rel) then
+    some (String.ofList (f.toList.take (f.length - rel.length - 1)))
+  else none
+
+def realPathStr (p : String) : IO (Option String) := do
+  try return some (normSep (← IO.FS.realPath (System.FilePath.mk p)).toString)
+  catch _ => return none
+
+/-! ## Attributes (environment mode) -/
+
+structure AttrIndex where
+  simp : Std.HashMap Name (Array Json) := {}
+  inst : Std.HashMap Name (Array Json) := {}
+  coe : Std.HashMap Name (Array Json) := {}
+  ext : Std.HashMap Name (Array Json) := {}
+  red : Std.HashMap Name (Array Json) := {}
+  simpSets : Array String := #[]
+  coeQueried : Bool := false
+
+def AttrIndex.add (m : Std.HashMap Name (Array Json)) (n : Name) (j : Json) :
+    Std.HashMap Name (Array Json) :=
+  m.insert n ((m.getD n #[]).push j)
+
+def scopeJson {α} : ScopedEnvExtension.Entry α → Json × α
+  | .global a => (toJson "global", a)
+  | .scoped ns a => (toJson s!"scoped:{ns}", a)
+
+def attrKindStr : AttributeKind → String
+  | .global => "global" | .local => "local" | .scoped => "scoped"
+
+def redStr : ReducibilityStatus → String
+  | .reducible => "reducible" | .semireducible => "semireducible"
+  | .irreducible => "irreducible" | .implicitReducible => "implicit_reducible"
+  | .instanceReducible => "instance_reducible"
+
+def coeTypeStr : Meta.CoeFnType → String
+  | .coe => "coe" | .coeFun => "coeFun" | .coeSort => "coeSort"
+
+/-- Index every attribute entry recorded in any loaded module, by target name.
+    Covers: every simp set registered in this executable (`@[simp]` and the
+    builtin simp sets), `@[instance]`, `@[coe]`, `@[ext]`, reducibility entries.
+    `loadExts := false` does not affect this: imported entries are set by
+    `finalizeImport` regardless. -/
+def buildAttrIndex (env : Environment) : IO AttrIndex := do
+  let mods := env.header.moduleNames
+  let mut ix : AttrIndex := {}
+  let simpMap ← Meta.simpExtensionMapRef.get
+  let simpSets := (simpMap.toArray.map (·.1)).qsort (fun a b => a.toString < b.toString)
+  ix := { ix with simpSets := simpSets.map toString }
+  for attr in simpSets do
+    let some ext := simpMap[attr]? | continue
+    for i in [0:mods.size] do
+      let recIn := toJson (mods[i]!).toString
+      for e in ext.ext.getModuleEntries env (i : ModuleIdx) do
+        let (scope, se) := scopeJson e
+        match se with
+        | .thm t =>
+          if let .decl n post inv := t.origin then
+            ix := { ix with simp := AttrIndex.add ix.simp n (Json.mkObj [
+              ("simp_set", toJson attr.toString), ("entry", toJson "theorem"),
+              ("priority", toJson t.priority), ("post", toJson post), ("inv", toJson inv),
+              ("perm", toJson t.perm), ("rfl", toJson t.rfl), ("scope", scope),
+              ("recorded_in", recIn)]) }
+        | .toUnfold n =>
+          ix := { ix with simp := AttrIndex.add ix.simp n (Json.mkObj [
+            ("simp_set", toJson attr.toString), ("entry", toJson "unfold"),
+            ("scope", scope), ("recorded_in", recIn)]) }
+        | .toUnfoldThms n thms =>
+          ix := { ix with simp := AttrIndex.add ix.simp n (Json.mkObj [
+            ("simp_set", toJson attr.toString), ("entry", toJson "unfold-equations"),
+            ("equations", namesJson thms), ("scope", scope), ("recorded_in", recIn)]) }
+  for i in [0:mods.size] do
+    let recIn := toJson (mods[i]!).toString
+    for e in Meta.instanceExtension.ext.getModuleEntries env (i : ModuleIdx) do
+      let (scope, ie) := scopeJson e
+      if let some n := ie.globalName? then
+        ix := { ix with inst := AttrIndex.add ix.inst n (Json.mkObj [
+          ("priority", toJson ie.priority), ("attr_kind", toJson (attrKindStr ie.attrKind)),
+          ("synth_order", toJson ie.synthOrder), ("scope", scope), ("recorded_in", recIn)]) }
+    for e in Meta.coeExt.ext.getModuleEntries env (i : ModuleIdx) do
+      let (scope, (n, info)) := scopeJson e
+      ix := { ix with coe := AttrIndex.add ix.coe n (Json.mkObj [
+        ("num_args", toJson info.numArgs), ("coercee", toJson info.coercee),
+        ("type", toJson (coeTypeStr info.type)), ("scope", scope), ("recorded_in", recIn)]) }
+    for e in Meta.Ext.extExtension.ext.getModuleEntries env (i : ModuleIdx) do
+      let (scope, et) := scopeJson e
+      ix := { ix with ext := AttrIndex.add ix.ext et.declName (Json.mkObj [
+        ("priority", toJson et.priority), ("scope", scope), ("recorded_in", recIn)]) }
+    for (n, st) in reducibilityCoreExt.getModuleEntries env (i : ModuleIdx) do
+      ix := { ix with red := AttrIndex.add ix.red n (Json.mkObj [
+        ("status", toJson (redStr st)), ("source", toJson "core"), ("recorded_in", recIn)]) }
+    for e in reducibilityExtraExt.ext.getModuleEntries env (i : ModuleIdx) do
+      let (scope, (n, st)) := scopeJson e
+      ix := { ix with red := AttrIndex.add ix.red n (Json.mkObj [
+        ("status", toJson (redStr st)), ("source", toJson "extra"), ("scope", scope),
+        ("recorded_in", recIn)]) }
+  ix := { ix with coeQueried := true }
+  return ix
+
+def attributesJson (env? : Option Environment) (ix? : Option AttrIndex) (n : Name) : Json :=
+  match env?, ix? with
+  | some env, some ix =>
+    let red := redStr (getReducibilityStatusCore env n)
+    Json.mkObj [
+      ("status", toJson "queried"),
+      ("scope", toJson "all-loaded-modules"),
+      ("simp_sets_queried", toJson ix.simpSets),
+      ("simp", .arr (ix.simp.getD n #[])),
+      ("instance", .arr (ix.inst.getD n #[])),
+      ("coe", .arr (ix.coe.getD n #[])),
+      ("coe_decl", toJson (Meta.coeDeclAttr.hasTag env n)),
+      ("ext", .arr (ix.ext.getD n #[])),
+      ("reducibility", toJson red),
+      ("reducible", toJson (red == "reducible")),
+      ("irreducible", toJson (red == "irreducible")),
+      ("reducibility_entries", .arr (ix.red.getD n #[])),
+      ("not_queried", toJson #["user-defined attributes not registered in this executable",
+        "simp sets not registered in this executable", "local attributes (never stored)"])]
+  | _, _ => Json.mkObj [
+      ("status", toJson "not-queried"),
+      ("reason", toJson "scan mode: no imported environment"),
+      ("simp", .null), ("instance", .null), ("coe", .null), ("coe_decl", .null),
+      ("ext", .null), ("reducibility", .null), ("reducible", .null), ("irreducible", .null)]
+
+/-! ## Axiom census -/
+
+instance : MonadEnv (StateM Environment) where
+  getEnv := get
+  modifyEnv := modify
+
+/-- Constants reachable from `roots` (types, values, inductive constructors)
+    that are absent from `env`.  Explicit worklist; `visited` is shared. -/
+def missingReachable (env : Environment) (roots : Array Name) (visited0 : NameSet) :
+    NameSet × NameSet := Id.run do
+  let mut visited := visited0
+  let mut missing : NameSet := {}
+  let mut work := roots
+  while true do
+    let some c := work.back? | break
+    work := work.pop
+    if visited.contains c then continue
+    visited := visited.insert c
+    match env.find? c with
+    | none => missing := missing.insert c
+    | some ci =>
+      let mut s := depsInto {} ci.type
+      if let some v := ci.value? (allowOpaque := true) then s := depsInto s v
+      if let .inductInfo d := ci then
+        for ctor in d.ctors do s := s.insert ctor
+      for n in s do work := work.push n
+  return (visited, missing)
+
+structure Census where
+  env? : Option Environment
+  /-- constants of the module being scanned (scan mode only) -/
+  local? : Option (Std.HashMap Name ConstantInfo)
+  /-- whether every constant reachable from this module is present -/
+  closureComplete : Option Bool
+
+def censusJson (cx : Census) (ci : ConstantInfo) (direct : Array Name) (directComplete : Bool) : Json :=
+  match cx.env? with
+  | some env => Id.run do
+    let mut ax : Array Name := #[]
+    let mut miss : Array Name := #[]
+    for d in direct do
+      match env.find? d with
+      | some (.axiomInfo _) => ax := ax.push d
+      | some _ => pure ()
+      | none => miss := miss.push d
+    let directStatus :=
+      if !miss.isEmpty then "incomplete-missing-constants"
+      else if directComplete then "complete" else "incomplete-value-unavailable"
+    let closureOk := cx.closureComplete.getD false
+    let (missingT, transStatus) : Array Name × String :=
+      if closureOk then (#[], "collected")
+      else
+        let (_, m) := missingReachable env #[ci.name] {}
+        if m.isEmpty then (#[], "collected")
+        else (sortedNames m, "incomplete-missing-constants")
+    let axs := (collectAxioms (m := StateM Environment) ci.name).run' env
+    let axs := axs.qsort (fun a b => a.toString < b.toString)
+    Json.mkObj [
+      ("direct_syntactic_deps", namesJson direct),
+      ("direct_syntactic_deps_status", toJson (if directComplete then "complete" else "incomplete-value-unavailable")),
+      ("direct_axiom_deps", namesJson ax),
+      ("direct_axiom_deps_status", toJson directStatus),
+      ("missing_direct_deps", namesJson miss),
+      ("transitive_axioms", namesJson axs),
+      ("transitive_status", toJson transStatus),
+      ("missing_transitive_constants", namesJson (missingT.extract 0 50)),
+      ("transitive_method", toJson "Lean.collectAxioms over importModules(level := private, loadExts := false), setExporting false")]
+  | none => Id.run do
+    let loc := cx.local?.getD {}
+    let mut ax : Array Name := #[]
+    let mut unknown : Nat := 0
+    for d in direct do
+      match loc[d]? with
+      | some (.axiomInfo _) => ax := ax.push d
+      | some _ => pure ()
+      | none => unknown := unknown + 1
+    Json.mkObj [
+      ("direct_syntactic_deps", namesJson direct),
+      ("direct_syntactic_deps_status", toJson (if directComplete then "complete" else "incomplete-value-unavailable")),
+      ("direct_axiom_deps", namesJson ax),
+      ("direct_axiom_deps_status", toJson (if unknown == 0 then "module-local-complete" else "module-local-only")),
+      ("direct_deps_outside_module", toJson unknown),
+      ("transitive_axioms", .null),
+      ("transitive_status", toJson "not-collected-scan-mode"),
+      ("transitive_method", .null)]
+
+/-! ## Records -/
+
+/-- How the declaration kind was established. -/
+inductive KindStatus where
+  /-- from an environment or a complete set of shards -/
+  | extracted
+  /-- `axiomInfo` read from the public shard of a module-system file with no
+      private shard: it may be a theorem or definition whose body was not exported -/
+  | publicStubPossible
+
+def KindStatus.str : KindStatus → String
+  | .extracted => "extracted"
+  | .publicStubPossible => "public-stub-unresolved"
+
+structure Ctx where
+  opts : Opts
+  module : String
+  sourceFile : String
+  census : Census
+  attrs? : Option AttrIndex
+
+def namesOf (l : List Name) : Json := .arr (l.map fun n => toJson n.toString).toArray
+
+def safetyStr : DefinitionSafety → String
+  | .safe => "safe" | .unsafe => "unsafe" | .partial => "partial"
+
+def hintsJson : ReducibilityHints → Json
+  | .opaque => Json.mkObj [("kind", toJson "opaque")]
+  | .abbrev => Json.mkObj [("kind", toJson "abbrev")]
+  | .regular h => Json.mkObj [("kind", toJson "regular"), ("height", toJson h.toNat)]
+
+def record (cx : Ctx) (ci : ConstantInfo) (ks : KindStatus := .extracted)
+    (modulePrivateChecked : Bool := false) : Json := Id.run do
+  let o := cx.opts
   let us := ci.levelParams
-  let (kind, body, mutExtra) : String × Option Expr × Json ← match ci with
-    | .defnInfo d => pure ("def", some d.value, Json.mkObj [
-        ("safety", toJson (match d.safety with | .safe => "safe" | .unsafe => "unsafe" | .partial => "partial")), ("all", .arr (d.all.map fun n => toJson n.toString).toArray)])
-    | .thmInfo d => pure ("theorem", if o.includeProofs then some d.value else none, Json.mkObj [])
-    | .axiomInfo d => pure ("axiom", none, Json.mkObj [("is_unsafe", toJson d.isUnsafe)])
-    | .opaqueInfo d => pure ("opaque", some d.value, Json.mkObj [("is_unsafe", toJson d.isUnsafe)])
-    | .inductInfo d => pure ("inductive", none, Json.mkObj [
-        ("num_params", toJson d.numParams), ("num_indices", toJson d.numIndices),
-        ("all", .arr (d.all.map fun n => toJson n.toString).toArray),
-        ("ctors", .arr (d.ctors.map fun n => toJson n.toString).toArray),
-        ("is_rec", toJson d.isRec), ("is_unsafe", toJson d.isUnsafe)])
-    | .ctorInfo d => pure ("ctor", none, Json.mkObj [
-        ("induct", toJson d.induct.toString), ("cidx", toJson d.cidx),
-        ("num_params", toJson d.numParams), ("num_fields", toJson d.numFields)])
-    | .recInfo d => pure ("recursor", none, Json.mkObj [
-        ("all", .arr (d.all.map fun n => toJson n.toString).toArray),
-        ("num_params", toJson d.numParams), ("num_indices", toJson d.numIndices),
-        ("num_motives", toJson d.numMotives), ("num_minors", toJson d.numMinors),
-        ("k", toJson d.k),
-        ("rules", .arr (d.rules.map fun r => Json.mkObj [
-          ("ctor", toJson r.ctor.toString), ("nfields", toJson r.nfields),
-          ("rhs", tree us r.rhs)]).toArray)])
-    | .quotInfo d => pure ("quot", none, Json.mkObj [("quot_kind", toJson (quotKind d.kind))])
-  let (body, extra) :=
+  let kind : String := match ci with
+    | .defnInfo _ => "def" | .thmInfo _ => "theorem" | .axiomInfo _ => "axiom"
+    | .opaqueInfo _ => "opaque" | .inductInfo _ => "inductive" | .ctorInfo _ => "ctor"
+    | .recInfo _ => "recursor" | .quotInfo _ => "quot"
+  let value? : Option Expr := match ci with
+    | .defnInfo d => some d.value | .thmInfo d => some d.value | .opaqueInfo d => some d.value
+    | _ => none
+  -- body emission policy
+  let (body, bodyStatus) : Option Expr × String := match ci, value? with
+    | .thmInfo _, some v => if o.includeProofs then (some v, "extracted") else (none, "omitted-policy")
+    | _, some v => (some v, "extracted")
+    | .axiomInfo _, none =>
+      match ks with
+      | .publicStubPossible => (none, "unavailable")
+      | .extracted => (none, "not-applicable")
+    | _, none => (none, "not-applicable")
+  let (body, bodyStatus) :=
     if o.maxBodyNodes > 0 then
       match body with
-      | some b =>
-        if exprNodeCountBounded b o.maxBodyNodes > o.maxBodyNodes then
-          (none, jsonObjMerge mutExtra "body_omitted_reason" (toJson "body-node-budget"))
-        else
-          (some b, mutExtra)
-      | none => (none, mutExtra)
-    else (body, mutExtra)
-  let extra := jsonObjMerge extra "module_private_checked" (toJson modulePrivateChecked)
-  pure <| Json.mkObj [
-    ("schema_version", toJson 1),
-    ("module", toJson (moduleOf file o)),
-    ("source_file", toJson file),
+      | some b => if exprNodeCountBounded b o.maxBodyNodes > o.maxBodyNodes
+                  then (none, "omitted-budget") else (some b, bodyStatus)
+      | none => (none, bodyStatus)
+    else (body, bodyStatus)
+  -- mutual groups and kind-specific metadata
+  let (mutualGroup, extra) : Json × Json := match ci with
+    | .defnInfo d => (namesOf d.all, Json.mkObj [
+        ("safety", toJson (safetyStr d.safety)), ("all", namesOf d.all)])
+    | .thmInfo d => (namesOf d.all, Json.mkObj [("all", namesOf d.all)])
+    | .axiomInfo d => (.null, Json.mkObj [("is_unsafe", toJson d.isUnsafe)])
+    | .opaqueInfo d => (namesOf d.all, Json.mkObj [("is_unsafe", toJson d.isUnsafe), ("all", namesOf d.all)])
+    | .inductInfo d => (namesOf d.all, Json.mkObj [
+        ("num_params", toJson d.numParams), ("num_indices", toJson d.numIndices),
+        ("all", namesOf d.all), ("ctors", namesOf d.ctors),
+        ("num_nested", toJson d.numNested), ("is_rec", toJson d.isRec),
+        ("is_reflexive", toJson d.isReflexive), ("is_unsafe", toJson d.isUnsafe)])
+    | .ctorInfo d => (.null, Json.mkObj [
+        ("induct", toJson d.induct.toString), ("cidx", toJson d.cidx),
+        ("num_params", toJson d.numParams), ("num_fields", toJson d.numFields),
+        ("is_unsafe", toJson d.isUnsafe)])
+    | .recInfo d => (namesOf d.all, Json.mkObj [
+        ("all", namesOf d.all),
+        ("num_params", toJson d.numParams), ("num_indices", toJson d.numIndices),
+        ("num_motives", toJson d.numMotives), ("num_minors", toJson d.numMinors),
+        ("k", toJson d.k), ("is_unsafe", toJson d.isUnsafe),
+        ("rules", .arr (d.rules.map fun r => Json.mkObj [
+          ("ctor", toJson r.ctor.toString), ("nfields", toJson r.nfields),
+          ("rhs", tree us r.rhs), ("rhs_binders", .arr (binders r.rhs)),
+          ("rhs_deps", depsJson r.rhs)]).toArray)])
+    | .quotInfo d => (.null, Json.mkObj [("quot_kind", toJson (quotKind d.kind))])
+  let extra := match extra with
+    | .obj kv => Json.obj ((kv.insert "module_private_checked" (toJson modulePrivateChecked)).insert
+        "body_omitted_reason" (if bodyStatus == "omitted-budget" then toJson "body-node-budget" else .null))
+    | j => j
+  let ruleDeps : NameSet := match ci with
+    | .recInfo d => d.rules.foldl (fun s r => depsInto s r.rhs) {}
+    | _ => {}
+  let valueDeps : NameSet := match value? with
+    | some v => depsInto {} v
+    | none => {}
+  let typeDeps := depsInto {} ci.type
+  let direct := sortedNames ((typeDeps.foldl (·.insert ·) valueDeps).foldl (·.insert ·) ruleDeps)
+  let valueStatus := match ci, ks with
+    | .axiomInfo _, .publicStubPossible => "unavailable"
+    | _, _ => if value?.isSome then "complete" else "not-applicable"
+  let directComplete := valueStatus != "unavailable"
+  let (typeTree, typeStats) := treeWithStats us ci.type
+  let (bodyTree, bodyStats) : Json × Json := match body with
+    | some b => let (t, s) := treeWithStats us b; (t, s.json)
+    | none => (.null, .null)
+  let safety := match ci with
+    | .defnInfo d => safetyStr d.safety
+    | _ => if ci.isUnsafe then "unsafe" else "safe"
+  return Json.mkObj [
+    ("schema_version", toJson 2),
+    ("schema", toJson "export-ir-v2"),
+    ("module", toJson cx.module),
+    ("source_file", toJson cx.sourceFile),
     ("name", toJson ci.name.toString),
     ("kind", toJson kind),
-    ("level_params", .arr (us.map fun n => toJson n.toString).toArray),
-    ("type_tree", tree us ci.type),
-    ("body_tree", match body with | some b => tree us b | none => Json.null),
+    ("kind_status", toJson ks.str),
+    ("is_private_name", toJson (isPrivateName ci.name)),
+    ("level_params", namesOf us),
+    ("type_tree", typeTree),
+    ("body_tree", bodyTree),
+    ("body_status", toJson bodyStatus),
     ("type_binders", .arr (binders ci.type)),
     ("body_binders", .arr (match body with | some b => binders b | none => #[])),
-    ("deps_type", depsJson ci.type),
+    ("deps_type", namesJson (sortedNames typeDeps)),
     ("deps_body", match body with | some b => depsJson b | none => Json.arr #[]),
+    ("deps_value", namesJson (sortedNames valueDeps)),
+    ("deps_value_status", toJson valueStatus),
+    ("deps_rules", namesJson (sortedNames ruleDeps)),
+    ("deps_direct", namesJson direct),
+    ("is_unsafe", toJson ci.isUnsafe),
+    ("safety", toJson safety),
+    ("reducibility_hints", match ci with | .defnInfo d => hintsJson d.hints | _ => .null),
+    ("mutual_group", mutualGroup),
+    ("axiom_census", censusJson cx.census ci direct directComplete),
+    ("attributes", attributesJson cx.census.env? cx.attrs? ci.name),
+    ("tree_stats", Json.mkObj [("type", typeStats.json), ("body", bodyStats)]),
     ("extra", extra)]
 
-def fnv1a64 (bytes : ByteArray) : UInt64 := Id.run do
-  let mut hash : UInt64 := 0xCBF29CE484222325
-  let mut index : Nat := 0
-  while index < bytes.size do
-    let byte := bytes.get! index
-    hash := hash ^^^ byte.toUInt64
-    hash := hash * 0x100000001B3
-    index := index + 1
-  return hash
+/-! ## Provenance -/
 
-def hex64 (value : UInt64) : String :=
-  let digits := Nat.toDigits 16 value.toNat
-  let raw := String.ofList digits
-  if raw.length ≥ 16 then raw
-  else String.ofList (List.replicate (16 - raw.length) '0') ++ raw
+structure Shard where
+  module : String
+  role : String
+  path : String
+  present : Bool
+  loaded : Bool
+  hash : Bool
 
-/-- FNV-1a 64 of the requested file, or null when those bytes cannot be read.
-    This is not SHA-256. A module name that is not a file stays unavailable. -/
-def artifactDigestFields (requested : String) : IO (Json × Json) := do
-  try
-    let bytes ← IO.FS.readBinFile requested
-    return (toJson (hex64 (fnv1a64 bytes)), toJson "fnv-1a-64")
-  catch _ =>
-    return (Json.null, toJson "unavailable")
+def shardJson (s : Shard) : IO Json := do
+  let (digest, bytes, hstatus) ← if s.present && s.hash then
+      try
+        let b ← IO.FS.readBinFile s.path
+        pure (toJson (Sha256.hex b), toJson b.size, "hashed")
+      catch e => pure (Json.null, Json.null, s!"read-failed: {e}")
+    else pure (Json.null, Json.null,
+      if !s.present then "absent" else if s.loaded then "loaded-not-hashed" else "discovered-not-loaded")
+  return Json.mkObj [
+    ("module", toJson s.module), ("role", toJson s.role), ("path", toJson s.path),
+    ("exists", toJson s.present), ("loaded", toJson s.loaded),
+    ("sha256", digest), ("bytes", bytes), ("hash_status", toJson hstatus)]
 
-def emitReceipt (o : Opts) (requested : String) (emitted filtered : Nat)
-    (truncated : Bool) (outcome : String) (moduleComplete : Bool) : IO Unit := do
-  let moduleField :=
-    if moduleComplete then
-      match o.moduleOverride with
-      | some m => toJson m
-      | none => Json.null
-    else
-      Json.null
-  let omittedKnown := !truncated
-  let omittedField := if omittedKnown then toJson filtered else Json.null
-  let proofIncluded := o.includeProofs
-  let (digestField, digestAlg) ← artifactDigestFields requested
-  let receipt := Json.mkObj [
-    ("schema", toJson "aleph_ir.export_receipt/v1"),
+/-- The three declaration shards of a module next to `olean`; `loaded` per role. -/
+def shardsOf (module olean : String) (loadedServer loadedPriv hash : Bool) : IO (Array Shard) := do
+  let mut out := #[]
+  for (role, path, loaded) in [("olean", olean, true),
+      ("olean.server", olean ++ ".server", loadedServer),
+      ("olean.private", olean ++ ".private", loadedPriv)] do
+    let ex ← System.FilePath.pathExists path
+    out := out.push { module, role, path, present := ex, loaded := loaded && ex, hash := hash && ex }
+  return out
+
+def exporterMode : IO String := do
+  let app ← IO.appPath
+  let b := baseName app.toString
+  return if b == "lean" || b == "lean.exe" then "interpreted" else "native"
+
+def toolchainJson : Json := Json.mkObj [
+  ("lean_version", toJson Lean.versionString), ("lean_githash", toJson Lean.githash)]
+
+def provenanceJson (shards : Array Shard) (coverage : String) (envAuth : Bool) : IO Json := do
+  let mut arts := #[]
+  for s in shards do arts := arts.push (← shardJson s)
+  return Json.mkObj [
+    ("hash_alg", toJson "sha256"),
+    ("toolchain", toolchainJson),
+    ("exporter_mode", toJson (← exporterMode)),
+    ("artifacts", .arr arts),
+    ("coverage", toJson coverage),
+    ("environment_authenticated", toJson envAuth),
+    ("excluded", toJson #[".ir / .ir.sig compiled-code artifacts",
+      "toolchain binaries", "bytes changed between hashing and mapping (read separately)"])]
+
+/-! ## Receipts -/
+
+structure Timings where
+  importNs : Nat := 0
+  extractNs : Nat := 0
+  serializeNs : Nat := 0
+  provenanceNs : Nat := 0
+
+def Timings.json (t : Timings) : Json := Json.mkObj [
+  ("import_ms", toJson (t.importNs / 1000000)), ("extract_ms", toJson (t.extractNs / 1000000)),
+  ("serialize_ms", toJson (t.serializeNs / 1000000)),
+  ("provenance_ms", toJson (t.provenanceNs / 1000000)),
+  ("import_us", toJson (t.importNs / 1000)), ("extract_us", toJson (t.extractNs / 1000)),
+  ("serialize_us", toJson (t.serializeNs / 1000)), ("provenance_us", toJson (t.provenanceNs / 1000))]
+
+structure ReceiptIn where
+  requested : String
+  module? : Option String
+  moduleComplete : Bool
+  emitted : Nat := 0
+  filtered : Nat := 0
+  truncated : Bool := false
+  outcome : String
+  error? : Option String := none
+  environmentError? : Option String := none
+  extractionMode : String
+  provenance : Json := .null
+  timings : Timings := {}
+  kindCounts : Std.HashMap String Nat := {}
+  bodyCounts : Std.HashMap String Nat := {}
+  /-- `ModuleData.imports` of the requested module (null when not read). -/
+  imports : Json := .null
+
+def importsJson (md : ModuleData) : Json :=
+  .arr (md.imports.map fun i => Json.mkObj [
+    ("module", toJson i.module.toString), ("import_all", toJson i.importAll),
+    ("is_exported", toJson i.isExported), ("is_meta", toJson i.isMeta)])
+
+def countsJson (m : Std.HashMap String Nat) : Json :=
+  Json.mkObj ((m.toArray.qsort (fun a b => a.1 < b.1)).toList.map fun (k, v) => (k, toJson v))
+
+def jsonStr (j : Json) (k : String) : String :=
+  match j.getObjValD k with
+  | .str s => s
+  | _ => ""
+
+/-- SHA-256 of the requested module's loaded `.olean`, read back from the
+provenance block (null when it was not hashed). -/
+def requestedDigest (r : ReceiptIn) : Json :=
+  match r.provenance.getObjValD "artifacts" with
+  | .arr xs =>
+    match xs.find? (fun a => jsonStr a "role" == "olean" && some (jsonStr a "module") == r.module?) with
+    | some a => a.getObjValD "sha256"
+    | none => .null
+  | _ => .null
+
+def emitReceipt (o : Opts) (r : ReceiptIn) : IO Unit := do
+  let moduleField := if r.moduleComplete then (match r.module? with | some m => toJson m | none => .null) else .null
+  let omittedKnown := !r.truncated && r.outcome == "emitted"
+  let mut fields : List (String × Json) := [
+    ("schema", toJson "aleph_ir.export_receipt/v2"),
     ("kind", toJson "export_receipt"),
-    ("requested_artifact", toJson requested),
-    ("artifact_digest", digestField),
-    ("artifact_digest_alg", digestAlg),
+    ("record_schema", toJson "export-ir-v2"),
+    ("requested_artifact", toJson r.requested),
+    ("artifact_digest", requestedDigest r),
+    ("artifact_digest_alg", toJson "sha256"),
     ("compiler_identity", toJson Lean.versionString),
     ("module_identity", moduleField),
-    ("module_identity_complete", toJson moduleComplete),
-    ("records_emitted", toJson emitted),
-    ("records_omitted", omittedField),
+    ("module_identity_complete", toJson r.moduleComplete),
+    ("extraction_mode", toJson r.extractionMode),
+    ("records_emitted", toJson r.emitted),
+    ("records_omitted", if omittedKnown then toJson r.filtered else .null),
     ("records_omitted_known", toJson omittedKnown),
-    ("filtering_policy", toJson (if o.includeInternal then "all-constants" else "skip-internal-and-private")),
-    ("truncation", toJson truncated),
-    ("proof_body_policy", toJson (if proofIncluded then "included" else "omitted")),
-    ("theorem_body_is_extracted_proof", toJson proofIncluded),
+    ("filtering_policy", toJson (filteringPolicy o)),
+    ("truncation", toJson r.truncated),
+    ("proof_body_policy", toJson (if o.includeProofs then "included" else "omitted")),
+    ("theorem_body_is_extracted_proof", toJson o.includeProofs),
     ("omitted_theorem_body_is_extracted_proof", toJson false),
-    ("process_outcome", toJson outcome)]
-  IO.eprintln receipt.compress
+    ("kind_counts", countsJson r.kindCounts),
+    ("body_status_counts", countsJson r.bodyCounts),
+    ("provenance", r.provenance),
+    ("module_imports", r.imports),
+    ("process_outcome", toJson r.outcome)]
+  if let some e := r.error? then fields := fields ++ [("error", toJson e)]
+  if let some e := r.environmentError? then
+    fields := fields ++ [("environment_error", toJson e),
+      ("environment_fallback", toJson "scan: census not collected, attributes not queried")]
+  if o.timings then fields := fields ++ [("timings", r.timings.json)]
+  IO.eprintln (Json.mkObj fields).compress
 
-def scan (o : Opts) (file : String) : IO (Nat × Nat × Bool) := do
-  let basePath := System.FilePath.mk file
-  let serverPath := System.FilePath.mk (file ++ ".server")
-  let privPath := System.FilePath.mk (file ++ ".private")
-  let hasServer ← serverPath.pathExists
-  let hasPriv ← privPath.pathExists
-  let mut privMap : Std.HashMap Name ConstantInfo := {}
-  let mut modulePrivateChecked : Bool := false
-  let md ←
-    if hasPriv then
-      let parts :=
-        if hasServer then #[basePath, serverPath, privPath]
-        else #[basePath, privPath]
-      let loaded ← readModuleDataParts parts
-      if h0 : 0 < loaded.size then
-        let (baseMd, _) := loaded[0]
-        if hLast : loaded.size - 1 < loaded.size then
-          let (privMd, _) := loaded[loaded.size - 1]
-          for pci in privMd.constants do
-            privMap := privMap.insert pci.name pci
-          modulePrivateChecked := true
-        pure baseMd
-      else
-        throw <| IO.userError s!"readModuleDataParts returned empty array for {file}"
-    else
-      let (baseMd, _) ← readModuleData file
-      pure baseMd
-  let mut emitted : Nat := 0
-  let mut filtered : Nat := 0
-  let mut truncated : Bool := false
-  for ci in md.constants do
-    if emitted ≥ o.maxDecls then
-      truncated := true
+def failReceipt (o : Opts) (file modStr outcome err mode : String) : IO Unit :=
+  emitReceipt o { requested := file, module? := some modStr, moduleComplete := true,
+                  outcome := outcome, error? := some err, extractionMode := mode }
+
+def bump (m : Std.HashMap String Nat) (k : String) : Std.HashMap String Nat :=
+  m.insert k (m.getD k 0 + 1)
+
+/-- Emit the records of one module's constants; returns the updated receipt. -/
+def emitConstants (cx : Ctx) (consts : Array ConstantInfo)
+    (resolve : ConstantInfo → ConstantInfo × KindStatus) (privChecked : Bool)
+    (r0 : ReceiptIn) : IO ReceiptIn := do
+  let mut r := r0
+  for ci0 in consts do
+    if r.emitted ≥ cx.opts.maxDecls then
+      r := { r with truncated := true }
       break
-    if !o.includeInternal && (ci.name.isInternal || isPrivateName ci.name) then
-      filtered := filtered + 1
+    if skipped cx.opts ci0.name then
+      r := { r with filtered := r.filtered + 1 }
       continue
-    let effectiveCi : ConstantInfo :=
-      if modulePrivateChecked then
-        match ci with
-        | .axiomInfo _ =>
-          match privMap[ci.name]? with
-          | some (.thmInfo d) => .thmInfo d
-          | some (.defnInfo d) => .defnInfo d
-          | _ => ci
-        | _ => ci
-      else ci
-    if let some row := record o file effectiveCi modulePrivateChecked then
-      IO.println row.compress
-      emitted := emitted + 1
+    let t0 ← IO.monoNanosNow
+    let (ci, ks) := resolve ci0
+    let row := record cx ci ks privChecked
+    let kindS := jsonStr row "kind"
+    let bodyS := jsonStr row "body_status"
+    let t1 ← IO.monoNanosNow
+    IO.println row.compress
+    let t2 ← IO.monoNanosNow
+    r := { r with emitted := r.emitted + 1, kindCounts := bump r.kindCounts kindS,
+                  bodyCounts := bump r.bodyCounts bodyS,
+                  timings := { r.timings with extractNs := r.timings.extractNs + (t1 - t0),
+                                              serializeNs := r.timings.serializeNs + (t2 - t1) } }
+  return r
+
+/-! ## Scan mode -/
+
+@[noinline] def scanLoaded (o : Opts) (module file : String) (hasPriv hasServer : Bool)
+    (r0 : ReceiptIn) (t0 : Nat) (loaded : Array (ModuleData × CompactedRegion)) : IO Unit := do
+  let some (baseMd, _) := loaded[0]? | emitReceipt o { r0 with outcome := "failed", error? := some "no module data" }
+  let mut privMap : Std.HashMap Name ConstantInfo := {}
+  if hasPriv then
+    if let some (privMd, _) := loaded.back? then
+      for pci in privMd.constants do privMap := privMap.insert pci.name pci
+  let localMap := baseMd.constants.foldl (fun m ci => m.insert ci.name ci) privMap
+  let cx : Ctx := { opts := o, module, sourceFile := file,
+                    census := { env? := none, local? := some localMap, closureComplete := none },
+                    attrs? := none }
+  let t1 ← IO.monoNanosNow
+  let isModuleFile := baseMd.isModule
+  let resolve (ci : ConstantInfo) : ConstantInfo × KindStatus :=
+    match ci with
+    | .axiomInfo _ =>
+      if hasPriv then
+        match privMap[ci.name]? with
+        | some (.axiomInfo _) => (ci, .extracted)
+        | some other => (other, .extracted)
+        | none => (ci, if isModuleFile then .publicStubPossible else .extracted)
+      else (ci, if isModuleFile then .publicStubPossible else .extracted)
+    | _ => (ci, .extracted)
+  -- constants only present in the private shard (private declarations)
+  let baseNames := baseMd.constants.foldl (fun s ci => s.insert ci.name) ({} : NameSet)
+  let privOnly := (privMap.toArray.map (·.2)).filter (fun ci => !baseNames.contains ci.name)
+    |>.qsort (fun a b => a.name.toString < b.name.toString)
+  let r ← emitConstants cx (baseMd.constants ++ privOnly) resolve hasPriv
+    { r0 with timings := { importNs := t1 - t0 } }
+  let t2 ← IO.monoNanosNow
+  let shards ← shardsOf module file (hasPriv && hasServer) hasPriv true
+  let prov ← provenanceJson shards "requested-module-shards" false
+  let t3 ← IO.monoNanosNow
+  emitReceipt o { r with provenance := prov, imports := importsJson baseMd,
+                         timings := { r.timings with provenanceNs := t3 - t2 } }
+
+def scanFile (o : Opts) (module : String) (moduleComplete : Bool) (file : String)
+    (envError? : Option String := none) : IO Unit := do
+  let t0 ← IO.monoNanosNow
+  let basePath := System.FilePath.mk file
+  let serverPath := file ++ ".server"
+  let privPath := file ++ ".private"
+  let hasServer ← System.FilePath.pathExists serverPath
+  let hasPriv ← System.FilePath.pathExists privPath
+  let parts : Array System.FilePath :=
+    if hasPriv then (if hasServer then #[basePath, serverPath, privPath] else #[basePath, privPath])
+    else #[basePath]
+  let r0 : ReceiptIn := { requested := file, module? := some module, moduleComplete,
+                          outcome := "emitted", extractionMode := "scan",
+                          environmentError? := envError? }
+  let loaded ← try pure (Except.ok (← readModuleDataParts parts))
+    catch e => pure (Except.error (toString e))
+  match loaded with
+  | .error e =>
+    emitReceipt o { r0 with outcome := "failed", error? := some e }
+  | .ok loaded =>
+    let regions : Array CompactedRegion := loaded.map (·.2)
+    -- `loaded` is consumed here; every object of the regions is dead when it returns
+    scanLoaded o module file hasPriv hasServer r0 t0 loaded
+    (← IO.getStdout).flush
+    for region in regions do
+      unsafe CompactedRegion.free region
+
+/-! ## Environment mode -/
+
+structure PairIn where
+  moduleStr : String
+  file : String
+
+def sysrootOf (o : Opts) : IO System.FilePath := do
+  match o.sysroot with
+  | some d => pure (System.FilePath.mk d)
+  | none => findSysroot
+
+/-- Shards Lean read for each loaded module (`readModuleDataPartsOfMod`: `.olean`,
+    plus `.server` and `.private` for module-system files). -/
+def loadedShards (env : Environment) (hashMods : NameSet) (hashAll : Bool) : IO (Array Shard) := do
+  let mut out := #[]
+  for i in [0:env.header.modules.size] do
+    let mod := env.header.modules[i]!.module
+    let isMod := (env.header.moduleData[i]?.map (·.isModule)).getD false
+    let path ← try pure (some (← findOLean mod)) catch _ => pure none
+    match path with
+    | none => out := out.push { module := mod.toString, role := "olean", path := "",
+                                present := false, loaded := true, hash := false }
+    | some p =>
+      out := out ++ (← shardsOf mod.toString p.toString isMod isMod (hashAll || hashMods.contains mod))
+  return out
+
+partial def exportEnvPairs (o : Opts) (pairs : Array PairIn) : IO Unit := do
+  let t0 ← IO.monoNanosNow
+  -- validate pairs: module name decodes and the file ends in the module's path
+  let mut good : Array (PairIn × Name) := #[]
+  let mut roots : Array System.FilePath := #[]
+  for p in pairs do
+    let r0 : ReceiptIn := { requested := p.file, module? := some p.moduleStr, moduleComplete := true,
+                            outcome := "failed", extractionMode := "environment" }
+    match decodeName p.moduleStr with
+    | none => emitReceipt o { r0 with error? := some s!"undecodable module name {p.moduleStr}" }
+    | some mod =>
+      match libRootOf p.file mod with
+      | none =>
+        let msg := s!"file does not end with {modRelPath mod}"
+        emitReceipt o { r0 with outcome := "failed-module-path-mismatch", error? := some msg }
+      | some root =>
+        good := good.push (p, mod)
+        unless roots.contains (System.FilePath.mk root) do roots := roots.push (System.FilePath.mk root)
+  if good.isEmpty then return
+  initSearchPath (← sysrootOf o) roots.toList
+  -- every module must resolve to the given file
+  let mut ok : Array (PairIn × Name) := #[]
+  for (p, mod) in good do
+    let r0 : ReceiptIn := { requested := p.file, module? := some p.moduleStr, moduleComplete := true,
+                            outcome := "failed-module-path-mismatch", extractionMode := "environment" }
+    let found ← try pure (some (← findOLean mod)) catch _ => pure none
+    let a ← realPathStr p.file
+    let b ← match found with | some f => realPathStr f.toString | none => pure none
+    if a.isSome && a == b then ok := ok.push (p, mod)
+    else emitReceipt o { r0 with error? := some s!"search path resolves {mod} to {found.map (·.toString)}, not {p.file}" }
+  if ok.isEmpty then return
+  let imports := ok.map fun (_, mod) => ({ module := mod } : Import)
+  let envE ← try pure (Except.ok (← importModules imports {} (loadExts := false) (level := .private)))
+    catch e => pure (Except.error (toString e))
+  match envE with
+  | .error e =>
+    if ok.size > 1 then
+      -- isolate the failing module(s): one import per module
+      for (p, _) in ok do exportEnvPairs o #[p]
     else
-      filtered := filtered + 1
-  return (emitted, filtered, truncated)
+      for (p, _) in ok do
+        if o.envOrScan then scanFile o p.moduleStr true p.file (some e)
+        else failReceipt o p.file p.moduleStr "failed-import" e "environment"
+  | .ok env0 =>
+    let env := env0.setExporting false
+    let t1 ← IO.monoNanosNow
+    let ix ← buildAttrIndex env
+    let hashMods := ok.foldl (fun s (_, m) => s.insert m) ({} : NameSet)
+    let shards ← loadedShards env hashMods o.hashAllLoaded
+    let shardJsons ← shards.mapM shardJson
+    let coverage := if o.hashAllLoaded then "all-loaded-declaration-shards" else "requested-module-shards"
+    let t2 ← IO.monoNanosNow
+    for (p, mod) in ok do
+      let some idx := env.getModuleIdx? mod
+        | failReceipt o p.file p.moduleStr "failed" "module missing after import" "environment"
+      let consts := (env.header.moduleData[idx.toNat]?.map (·.constants)).getD #[]
+      -- closure completeness, once per module
+      let (_, missing) := missingReachable env (consts.map (·.name)) {}
+      let cx : Ctx := { opts := o, module := p.moduleStr, sourceFile := p.file,
+                        census := { env? := some env, local? := none, closureComplete := some missing.isEmpty },
+                        attrs? := some ix }
+      -- take each constant from the environment (private view), never from a shard stub
+      let resolve (ci : ConstantInfo) : ConstantInfo × KindStatus :=
+        ((env.find? ci.name).getD ci, .extracted)
+      let r0 : ReceiptIn := { requested := p.file, module? := some p.moduleStr, moduleComplete := true,
+                              outcome := "emitted", extractionMode := "environment",
+                              timings := { importNs := t1 - t0, provenanceNs := t2 - t1 } }
+      let r ← emitConstants cx consts resolve true r0
+      let mine := (shards.zip shardJsons).filter (fun (s, _) => s.module == mod.toString || o.hashAllLoaded)
+      let prov := Json.mkObj [
+        ("hash_alg", toJson "sha256"), ("toolchain", toolchainJson),
+        ("exporter_mode", toJson (← exporterMode)),
+        ("artifacts", .arr (mine.map (·.2))),
+        ("loaded_modules", toJson (env.header.moduleNames.map toString)),
+        ("loaded_module_count", toJson env.header.modules.size),
+        ("coverage", toJson coverage),
+        ("environment_authenticated", toJson o.hashAllLoaded),
+        ("excluded", toJson #[".ir / .ir.sig compiled-code artifacts", "toolchain binaries",
+          "bytes changed between hashing and mapping (read separately)"])]
+      emitReceipt o { r with provenance := prov,
+                             imports := ((env.header.moduleData[idx.toNat]?).map importsJson).getD .null }
+    -- release the imported regions; `env` is not used after this point
+    (← IO.getStdout).flush
+    unsafe env0.freeRegions
 
-partial def parse : List String → Opts → List String → IO (Opts × List String)
-  | [], o, files => pure (o, files.reverse)
-  | "--include-proofs" :: rest, o, files => parse rest { o with includeProofs := true } files
-  | "--include-internal" :: rest, o, files => parse rest { o with includeInternal := true } files
-  | "--max" :: n :: rest, o, files => parse rest { o with maxDecls := n.toNat! } files
-  | "--max-body-nodes" :: n :: rest, o, files => parse rest { o with maxBodyNodes := n.toNat! } files
-  | "--module" :: m :: rest, o, files => parse rest { o with moduleOverride := some m } files
-  | "--env-query" :: rest, o, files => parse rest { o with envQuery := true } files
-  | "--decl" :: d :: rest, o, files => parse rest { o with decls := o.decls ++ [d] } files
-  | f :: rest, o, files => parse rest o (f :: files)
-
-/-- Env-query mode: import one module and export the elaborated records of
-    the named declarations (verification theorems and candidate
-    declarations alike) in the same record/tree encoding as `scan`. -/
 def envQuery (o : Opts) : IO Unit := do
   let some modName := o.moduleOverride
     | throw <| IO.userError "--env-query requires --module NAME"
-  let some mod := Syntax.decodeNameLit ("`" ++ modName)
+  let some mod := decodeName modName
     | throw <| IO.userError s!"undecodable module name {modName}"
-  initSearchPath (← findSysroot)
-  let env ← importModules #[{ module := mod }] {}
+  let t0 ← IO.monoNanosNow
+  initSearchPath (← sysrootOf o)
+  let env0 ← importModules #[{ module := mod }] {} (loadExts := false) (level := .private)
+  let env := env0.setExporting false
+  let t1 ← IO.monoNanosNow
+  let ix ← buildAttrIndex env
+  let cx : Ctx := { opts := o, module := modName, sourceFile := modName,
+                    census := { env? := some env, local? := none, closureComplete := none },
+                    attrs? := some ix }
   let mut emitted : Nat := 0
   let mut omitted : Nat := 0
+  let mut kinds : Std.HashMap String Nat := {}
+  let mut bodies : Std.HashMap String Nat := {}
   for d in o.decls do
-    let decoded := Syntax.decodeNameLit ("`" ++ d)
-    let found : Bool := match decoded with
-      | none => false
-      | some n => (env.find? n).isSome
-    let row : Json := match decoded with
-      | none => Json.mkObj [("requested_name", toJson d),
-          ("found", toJson false), ("record", Json.null),
-          ("error", toJson "undecodable declaration name")]
+    let row : Json := match decodeName d with
+      | none => Json.mkObj [("requested_name", toJson d), ("found", toJson false),
+          ("record", .null), ("error", toJson "undecodable declaration name")]
       | some n => match env.find? n with
-        | none => Json.mkObj [("requested_name", toJson d),
-            ("found", toJson false), ("record", Json.null),
-            ("error", toJson "declaration not found in imported environment")]
-        | some ci => Json.mkObj [("requested_name", toJson d),
-            ("found", toJson true),
-            ("record", (record o modName ci).getD Json.null)]
+        | none => Json.mkObj [("requested_name", toJson d), ("found", toJson false),
+            ("record", .null), ("error", toJson "declaration not found in imported environment")]
+        | some ci => Json.mkObj [("requested_name", toJson d), ("found", toJson true),
+            ("record", record cx ci .extracted true)]
     IO.println row.compress
-    if found then emitted := emitted + 1 else omitted := omitted + 1
-  emitReceipt o modName emitted omitted false "emitted" true
+    match row.getObjValD "record" with
+    | .null => omitted := omitted + 1
+    | r => emitted := emitted + 1; kinds := bump kinds (jsonStr r "kind"); bodies := bump bodies (jsonStr r "body_status")
+  let shards ← loadedShards env {mod} o.hashAllLoaded
+  let mine := shards.filter (fun s => s.module == modName || s.module == mod.toString || o.hashAllLoaded)
+  let prov ← provenanceJson mine (if o.hashAllLoaded then "all-loaded-declaration-shards" else "requested-module-shards") o.hashAllLoaded
+  emitReceipt o { requested := modName, module? := some modName, moduleComplete := true,
+                  emitted, filtered := omitted, outcome := "emitted", extractionMode := "environment",
+                  provenance := prov, kindCounts := kinds, bodyCounts := bodies,
+                  imports := ((env.getModuleIdx? mod).bind (fun i => env.header.moduleData[i.toNat]?)
+                              |>.map importsJson).getD .null,
+                  timings := { importNs := t1 - t0 } }
+  (← IO.getStdout).flush
+  unsafe env0.freeRegions
 
 end ExportIR
 
-def main (args : List String) : IO Unit := do
-  -- A batch uses one Lean process but a separate identity and receipt per artifact.
-  if let "--pairs" :: rest := args then
-    let (o, items) ← ExportIR.parse rest {} []
+def main (args : List String) : IO UInt32 := do
+  let usage := "usage: aleph-export-ir --pairs [flags] MODULE FILE ... | [flags] [--module M] FILE.olean ... | --env-query --module M --decl NAME ..."
+  match args with
+  | "--pairs" :: rest =>
+    let (o, items) ← match ExportIR.parse rest {} [] with
+      | .ok v => pure v
+      | .error e => IO.eprintln e; return 2
     if items.isEmpty || items.length % 2 != 0 || o.envQuery || o.moduleOverride.isSome then
-      throw <| IO.userError "expected --pairs [flags] MODULE FILE [MODULE FILE ...]"
-    let pairs := items.toArray
-    for i in [:pairs.size / 2] do
-      let file := pairs[2*i+1]!
-      let opts := { o with moduleOverride := some pairs[2*i]! }
-      let (emitted, filtered, truncated) ← ExportIR.scan opts file
-      ExportIR.emitReceipt opts file emitted filtered truncated "emitted" true
-    return
-  let (o, files) ← ExportIR.parse args {} []
-  if o.envQuery then
-    if o.decls.isEmpty then
-      IO.eprintln "usage: ExportIR --env-query --module M --decl NAME [--decl NAME ...]"
-      IO.Process.exit 2
-    ExportIR.envQuery o
-    return
-  if files.isEmpty then
-    IO.eprintln "usage: ExportIR [--include-proofs] [--include-internal] [--max N] [--module M] file.olean ..."
-    IO.Process.exit 2
-  for f in files do
-    let (emitted, filtered, truncated) ← ExportIR.scan o f
-    ExportIR.emitReceipt o f emitted filtered truncated "emitted" o.moduleOverride.isSome
+      IO.eprintln "expected --pairs [flags] MODULE FILE [MODULE FILE ...]"
+      return 2
+    let arr := items.toArray
+    let pairs := (List.range (arr.size / 2)).toArray.map fun i =>
+      ({ moduleStr := arr[2*i]!, file := arr[2*i+1]! } : ExportIR.PairIn)
+    if o.scanOnly then
+      for p in pairs do ExportIR.scanFile o p.moduleStr true p.file
+    else
+      ExportIR.exportEnvPairs o pairs
+    return 0
+  | _ =>
+    let (o, files) ← match ExportIR.parse args {} [] with
+      | .ok v => pure v
+      | .error e => IO.eprintln e; return 2
+    if o.envQuery then
+      if o.decls.isEmpty then
+        IO.eprintln "usage: aleph-export-ir --env-query --module M --decl NAME [--decl NAME ...]"
+        return 2
+      ExportIR.envQuery o
+      return 0
+    if files.isEmpty then
+      IO.eprintln usage
+      return 2
+    for f in files do
+      ExportIR.scanFile o (ExportIR.moduleOf f o) o.moduleOverride.isSome f
+    return 0

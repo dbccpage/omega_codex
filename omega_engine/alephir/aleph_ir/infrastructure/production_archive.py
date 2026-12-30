@@ -18,6 +18,7 @@ import zlib
 from pathlib import Path
 
 from ..domain.detect_pairs import bucket_pairs
+from ..domain.export_ir_v2 import V2_REQUIRED_FIELDS, check_record_schema, consumer_kind
 from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA
 from ..domain.generalize import anti_unify
 from ..infrastructure.index_builds import ingest_records, upsert_module_build
@@ -43,7 +44,7 @@ NORMAL_FORM = "AlephIR.BallNormalForm"
 TOOLCHAIN = "4.33.0"
 
 
-EXPORTER = "fm/lean/AlephIR/ExportIR.lean"
+EXPORTER = "fm/lean/AlephIR/ExportIR.lean"  # source of both exporter forms
 
 
 BUILD_LABEL = "direct-lean-4.33.0"
@@ -291,7 +292,13 @@ def dumps(obj) -> str:
 
 
 def canon_record(row: dict) -> dict:
-    return {key: row.get(key) for key in FIELDS}
+    """Archived projection.  export-ir-v2 fields outside `FIELDS` are not
+    archived; the envelope lists them under `not_archived_v2_fields`.  A
+    public-stub record's kind is archived as "unresolved", never "axiom"."""
+    check_record_schema(row)
+    out = {key: row.get(key) for key in FIELDS}
+    out["kind"] = consumer_kind(row)
+    return out
 
 
 def is_demo_record(row: dict) -> bool:
@@ -497,6 +504,7 @@ def _envelope(body, records):
         "toolchain": TOOLCHAIN,
         "exporter": EXPORTER,
         "erased_by_export": list(ERASED_BY_EXPORT),
+        "not_archived_v2_fields": [f for f in V2_REQUIRED_FIELDS if f not in FIELDS],
         "declaration_count": len(records),
         **body,
     }
@@ -581,7 +589,8 @@ def pack_records(records: list) -> tuple:
         strung = _envelope({k: v for k, v in strung.items()
                             if k not in ("schema", "normal_form", "format_version",
                                          "authority_effect", "toolchain", "exporter",
-                                         "erased_by_export", "declaration_count")},
+                                         "erased_by_export", "not_archived_v2_fields",
+                                         "declaration_count")},
                            records)
         if _round_trips(records, strung):
             candidates.append(("dag-strings", strung))

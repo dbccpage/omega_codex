@@ -16,6 +16,7 @@ from pathlib import Path
 
 from ..domain.detect_pairs import bucket_pairs
 from ..domain.export_receipt import parse_export_receipts
+from .export_ir_exe import exporter_command, exporter_identity, native_toolchain
 from ..domain.generalize import anti_unify
 from ..infrastructure.index_builds import ingest_records, upsert_module_build
 from ..infrastructure.index_schema import connect, init_db
@@ -29,7 +30,7 @@ from ..domain.module_identity import (
 from ..domain.ir import CHILD_POS, DeclRecord
 
 
-from .production_archive import BUILD_LABEL, DEFAULT_RUNTIME_BUDGET_S, DISK_FLOOR, INDEX_BYTE_CAP, NORMAL_FORM, PACK_BYTE_CAP, PRIORITY, ProductionRefusal, SCHEMA, budget_exhausted, canon_record, digest_only_refusal, dumps, environment_digest, exceeds_pack_budget, is_demo_record, load_jsonl, module_export_identity, pack_records, package_ownership, receipt_problem, resume_reuse_decision, unpack_records, verify_archive
+from .production_archive import TOOLCHAIN, BUILD_LABEL, DEFAULT_RUNTIME_BUDGET_S, DISK_FLOOR, INDEX_BYTE_CAP, NORMAL_FORM, PACK_BYTE_CAP, PRIORITY, ProductionRefusal, SCHEMA, budget_exhausted, canon_record, digest_only_refusal, dumps, environment_digest, exceeds_pack_budget, is_demo_record, load_jsonl, module_export_identity, pack_records, package_ownership, receipt_problem, resume_reuse_decision, unpack_records, verify_archive
 from .production_discovery import _compile, _discover, _duplicate_names, _export, _fingerprints, _lean_version, _select, _theorem_holes, _topo
 from .production_state import _blocked, _counts, _exported_byte_count, _finish_sharded, _hash_file, _ingest, _investigate, _load_state, _premise_check, _requeue_resolved_prefix, _reuse_key, _save_state, _search, _write_reference
 
@@ -78,7 +79,6 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
     if extra_sources.is_dir():
         lean_path.append(str(extra_sources))
     env["LEAN_PATH"] = os.pathsep.join(lean_path)
-    export_lean = repo / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
     files = {}
     fingerprints = {}
     order = []
@@ -86,6 +86,11 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
         if shutil.disk_usage(out).free < DISK_FLOOR:
             raise ProductionRefusal("disk-pressure", str(shutil.disk_usage(out).free))
         lean_version = _lean_version(module_root_path)
+        # Native aleph-export-ir when this pipeline's toolchain is the one it is
+        # built with; otherwise the interpreted source under the PATH `lean`
+        # (an .olean is readable only by its own toolchain).
+        exporter = (exporter_command() if TOOLCHAIN in native_toolchain()
+                    else exporter_command(interpreted=True))
         discovered = _discover(repo, module_root_path, list(roots))
         files = _select(discovered, only)
         fingerprints = _fingerprints(files)
@@ -109,7 +114,7 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
         _requeue_resolved_prefix(state, out)
         failed = {name for name, row in state["modules"].items() if row.get("status") == "failed"}
         processed = 0
-        exporter_digest = _hash_file(export_lean) if export_lean.is_file() else "missing"
+        exporter_digest = exporter_identity(exporter)["sha256"] or "missing"
         env_digest = environment_digest(env)
         state["exporter_digest"] = exporter_digest
         state["environment_digest"] = env_digest
@@ -180,11 +185,11 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
             jsonl_path = out / jsonl_rel
             export_log = log.with_suffix(".export.log")
             text, receipt, export_error = _export(
-                module_root_path, export_lean, module, olean, jsonl_path, export_log, env, True)
+                module_root_path, exporter, module, olean, jsonl_path, export_log, env, True)
             proof_policy = "included"
             if text is None:
                 text, receipt, export_error = _export(
-                    module_root_path, export_lean, module, olean, jsonl_path, export_log, env, False)
+                    module_root_path, exporter, module, olean, jsonl_path, export_log, env, False)
                 proof_policy = "omitted"
             problem = receipt_problem(receipt) if text is not None else "export-failed"
             if text is None or problem:

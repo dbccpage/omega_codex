@@ -89,10 +89,11 @@ class ExprDagTests(unittest.TestCase):
                      requested_artifact=str(f), compiler_identity="4", records_emitted=1,
                      module_identity_complete=True, process_outcome="emitted",
                      truncation=False, filtering_policy="skip-internal-and-private",
-                     proof_body_policy="omitted")
+                     proof_body_policy="omitted", artifact_digest=sha(f))
             data = json.dumps(dict(record(), source_file=str(f))).encode() + b"\n"
             for receipt, buf in [(dict(r, truncation=True), data), (r, data*2),
-                                 (dict(r, records_emitted=2), data)]:
+                                 (dict(r, records_emitted=2), data),
+                                 (dict(r, artifact_digest="0" * 64), data)]:
                 with self.assertRaises(ValueError):
                     consume(self.a, group, io.BytesIO(buf), [receipt], "4", False)
                 self.assertEqual(self.a.summary()["nodes"], 0)

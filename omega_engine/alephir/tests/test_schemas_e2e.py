@@ -41,7 +41,7 @@ from aleph_ir.domain.evaluate_scoring import evaluate  # noqa: E402
 from aleph_ir.infrastructure.corpus_files import load_edges, load_ir
 
 PINNED_LEAN = Path.home() / ".elan/toolchains/leanprover--lean4---v4.35.0/bin/lean"
-EXPORT_IR = ROOT.parent / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
+EXPORT_IR = ROOT.parent.parent / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 FULL_TOOLCHAIN = ("Lean (version 4.35.0, x86_64-unknown-linux-gnu, "
                   "commit 9a1e2b3, Release) [toolchain-upgraded]")
 
@@ -258,7 +258,7 @@ class TestEndToEnd(unittest.TestCase):
             "SELECT id, name FROM declaration")}
 
         # --- detect candidates from the same file, unchanged -----------
-        records = load_records(self.decl_jsonl)
+        records = load_records(Path(self.decl_jsonl).read_text().splitlines())
         detected = bucket_pairs(records, mode="cross")["pairs"]
         pairs = {frozenset((p.left.name, p.right.name)): p for p in detected}
         wrapper_key = frozenset(("Aleph.FibreConstant",

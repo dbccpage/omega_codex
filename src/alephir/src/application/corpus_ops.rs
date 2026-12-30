@@ -159,7 +159,28 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             )
         })?;
         let module = obj.get("module").and_then(Value::as_str).unwrap_or("");
-        let kind = obj.get("kind").and_then(Value::as_str).unwrap_or("unknown");
+        // export-ir-v2 (ALEPHIR_REFACTOR_002): refuse record versions this
+        // engine does not know; a public-stub record is stored as kind
+        // "unresolved", never as the "axiom" its stub claims.
+        let schema_version = obj.get("schema_version").and_then(Value::as_i64).unwrap_or(1);
+        if !(0..=2).contains(&schema_version) {
+            return Err(EngineError::new(
+                "unsupported-record-schema",
+                format!("line {line_idx}: schema_version {schema_version} not supported (0..=2)"),
+            ));
+        }
+        let kind_status = obj.get("kind_status").and_then(Value::as_str);
+        if schema_version == 2 && !matches!(kind_status, Some("extracted") | Some("public-stub-unresolved")) {
+            return Err(EngineError::new(
+                "unsupported-record-schema",
+                format!("line {line_idx}: export-ir-v2 record has unknown kind_status {kind_status:?}"),
+            ));
+        }
+        let kind = if schema_version == 2 && kind_status != Some("extracted") {
+            "unresolved"
+        } else {
+            obj.get("kind").and_then(Value::as_str).unwrap_or("unknown")
+        };
         let level_params: Vec<String> = obj
             .get("level_params")
             .and_then(Value::as_array)
@@ -852,6 +873,53 @@ mod tests {
             other => panic!("expected detail, got {other:?}"),
         }
 
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn export_ir_v2_stub_is_unresolved_and_unknown_version_refused() {
+        let dir = std::env::temp_dir().join(format!("aleph_ir_v2_test_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("corpus.sqlite");
+        let cfg = |db: &std::path::Path| IngestConfig {
+            db_path: db.to_path_buf(),
+            compiler_identity: "Lean 4.35.0".to_owned(),
+            exporter_identity: "aleph-export-ir".to_owned(),
+            proof_body_policy: "omitted".to_owned(),
+            package: "aleph".to_owned(),
+            source_sha256: "abc".to_owned(),
+            owner: String::new(),
+            batch_size: 8,
+            resume: true,
+            budget: Budget::unbounded(),
+        };
+        let corpus = concat!(
+            r#"{"schema_version":2,"kind_status":"public-stub-unresolved","module":"M","name":"M.pubThm","kind":"axiom","level_params":[],"type_tree":["c",[null,"True"],[]],"body_tree":null}"#,
+            "\n",
+            r#"{"schema_version":2,"kind_status":"extracted","module":"M","name":"M.realAx","kind":"axiom","level_params":[],"type_tree":["c",[null,"False"],[]],"body_tree":null}"#,
+            "\n"
+        );
+        let out = ingest_jsonl(Cursor::new(corpus), &cfg(&db_path)).expect("no engine error");
+        assert!(matches!(out, MathematicalOutcome::Accepted(_)), "{out:?}");
+        let kind_hits = |kind: &str| {
+            match query_declarations(&db_path, &QueryFilter {
+                name: None, module: Some("M".to_owned()), contains: None,
+                exact_key: None, type_key: None, kind: Some(kind.to_owned()), limit: 10,
+            }).expect("no engine error") {
+                MathematicalOutcome::Accepted(h) => h.into_iter().map(|h| h.name).collect::<Vec<_>>(),
+                other => panic!("expected hits, got {other:?}"),
+            }
+        };
+        assert_eq!(kind_hits("unresolved"), vec!["M.pubThm".to_owned()]);
+        assert_eq!(kind_hits("axiom"), vec!["M.realAx".to_owned()]);
+
+        let future = r#"{"schema_version":3,"kind_status":"extracted","module":"M","name":"M.x","kind":"def","level_params":[],"type_tree":["sort",["0"]],"body_tree":null}"#;
+        let err = ingest_jsonl(Cursor::new(future), &cfg(&db_path)).expect_err("v3 refused");
+        assert_eq!(err.code, "unsupported-record-schema");
+        let odd = r#"{"schema_version":2,"kind_status":"guessed","module":"M","name":"M.y","kind":"def","level_params":[],"type_tree":["sort",["0"]],"body_tree":null}"#;
+        let err = ingest_jsonl(Cursor::new(odd), &cfg(&db_path)).expect_err("unknown kind_status refused");
+        assert_eq!(err.code, "unsupported-record-schema");
         let _ = std::fs::remove_dir_all(&dir);
     }
 

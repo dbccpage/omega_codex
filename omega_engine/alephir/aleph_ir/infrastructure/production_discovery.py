@@ -15,6 +15,7 @@ import zlib
 from pathlib import Path
 
 from ..domain.detect_pairs import bucket_pairs
+from ..domain.export_ir_v2 import UNRESOLVED_KIND, consumer_kind
 from ..domain.export_receipt import parse_export_receipts
 from ..domain.generalize import anti_unify
 from ..infrastructure.index_builds import ingest_records, upsert_module_build
@@ -200,8 +201,9 @@ def _compile(module_root, info, olean_root, log_path, env):
     return False, olean, _first_error(out + b"\n" + err)
 
 
-def _export(module_root, export_lean, module, olean, jsonl_path, log_path, env, proofs):
-    cmd = ["lean", "--run", str(export_lean)]
+def _export(module_root, exporter, module, olean, jsonl_path, log_path, env, proofs):
+    """`exporter` is a command prefix from `export_ir_exe.exporter_command`."""
+    cmd = list(exporter)
     if proofs:
         cmd.append("--include-proofs")
     cmd.extend(["--module", module, str(olean)])
@@ -225,7 +227,9 @@ def _export(module_root, export_lean, module, olean, jsonl_path, log_path, env, 
 def _theorem_holes(rows):
     missing = []
     for row in rows:
-        if row.get("kind") == "theorem" and row.get("body_tree") is None:
+        # A public-stub record (kind "unresolved") may be a theorem whose body
+        # was not exported: it is a hole, never an axiom.
+        if consumer_kind(row) in ("theorem", UNRESOLVED_KIND) and row.get("body_tree") is None:
             missing.append(row.get("name"))
     return missing
 

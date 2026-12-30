@@ -16,6 +16,7 @@ from fractions import Fraction
 from pathlib import Path
 from typing import Any, Callable, Iterable, Optional
 
+from ..domain.export_ir_v2 import check_record_schema, consumer_kind
 from ..domain.ir import DeclRecord
 
 Tree = Any
@@ -97,9 +98,10 @@ def as_record(obj: Any) -> Record:
     if isinstance(obj, dict):
         if "type_tree" in obj or "body_tree" in obj:  # DeclRecord dict
             extra = obj.get("extra") or {}
+            check_record_schema(obj)
             return Record(
                 file=str(obj.get("source_file") or ""),
-                name=str(obj["name"]), kind=str(obj["kind"]),
+                name=str(obj["name"]), kind=consumer_kind(obj),
                 universe_count=len(obj.get("level_params") or []),
                 type_tree=obj.get("type_tree"), body=obj.get("body_tree"),
                 group=extra.get("group"), module=str(obj.get("module") or ""))
