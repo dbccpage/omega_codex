@@ -1703,6 +1703,87 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
     }))
 }
 
+fn parse_corpus_source(
+    args: &[String],
+    usage: &str,
+    extra: &mut dyn FnMut(&str, Option<&String>) -> Option<Result<(), ExitCode>>,
+) -> Result<aleph_ir::application::normal_forms_op::CorpusSource, ExitCode> {
+    use aleph_ir::application::normal_forms_op::CorpusSource;
+    let mut db: Option<String> = None;
+    let mut jsonl: Vec<PathBuf> = Vec::new();
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--db" => {
+                db = Some(parse_str_flag("--db", args.get(i + 1))?);
+                i += 2;
+            }
+            "--jsonl" => {
+                jsonl.push(PathBuf::from(parse_str_flag("--jsonl", args.get(i + 1))?));
+                i += 2;
+            }
+            other => match extra(other, args.get(i + 1)) {
+                Some(Ok(())) => i += 2,
+                Some(Err(c)) => return Err(c),
+                None => return Err(emit_error("usage", format!("unknown flag: {other}"))),
+            },
+        }
+    }
+    match (db, jsonl.is_empty()) {
+        (Some(d), true) => Ok(CorpusSource::Db(PathBuf::from(d))),
+        (None, false) => Ok(CorpusSource::Jsonl(jsonl)),
+        _ => Err(emit_error("usage", usage.to_owned())),
+    }
+}
+
+fn run_normal_forms(args: &[String]) -> ExitCode {
+    let usage = "usage: aleph-ir normal-forms (--db <path.sqlite> | --jsonl <file>...) [--min-cluster N] [--limit N] [--member-limit N]";
+    let mut opts = aleph_ir::application::normal_forms_op::NormalFormsOptions {
+        min_cluster: 2,
+        limit: 50,
+        member_limit: 20,
+    };
+    let source = {
+        let mut extra = |flag: &str, val: Option<&String>| -> Option<Result<(), ExitCode>> {
+            let slot = match flag {
+                "--min-cluster" => &mut opts.min_cluster,
+                "--limit" => &mut opts.limit,
+                "--member-limit" => &mut opts.member_limit,
+                _ => return None,
+            };
+            Some(parse_usize_flag(flag, val).map(|v| *slot = v))
+        };
+        match parse_corpus_source(args, usage, &mut extra) {
+            Ok(s) => s,
+            Err(c) => return c,
+        }
+    };
+    emit_result(aleph_ir::application::normal_forms_op::normal_forms(&source, &opts))
+}
+
+fn run_axiom_census(args: &[String]) -> ExitCode {
+    let usage = "usage: aleph-ir axiom-census (--db <path.sqlite> | --jsonl <file>...) [--limit N] [--witness-max-nodes N]";
+    let mut opts = aleph_ir::domain::axiom_census::CensusOptions {
+        limit: 200,
+        witness_max_nodes: 100_000,
+    };
+    let source = {
+        let mut extra = |flag: &str, val: Option<&String>| -> Option<Result<(), ExitCode>> {
+            let slot = match flag {
+                "--limit" => &mut opts.limit,
+                "--witness-max-nodes" => &mut opts.witness_max_nodes,
+                _ => return None,
+            };
+            Some(parse_usize_flag(flag, val).map(|v| *slot = v))
+        };
+        match parse_corpus_source(args, usage, &mut extra) {
+            Ok(s) => s,
+            Err(c) => return c,
+        }
+    };
+    emit_result(aleph_ir::application::normal_forms_op::axiom_census(&source, &opts))
+}
+
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match args.first().map(String::as_str) {
@@ -1722,9 +1803,11 @@ fn main() -> ExitCode {
         Some("account") => run_account(&args[1..]),
         Some("sync") => run_sync_cmd(&args[1..]),
         Some("export-pool") => run_export_pool_cmd(&args[1..]),
+        Some("normal-forms") => run_normal_forms(&args[1..]),
+        Some("axiom-census") => run_axiom_census(&args[1..]),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census> [args...]",
         ),
     }
 }
