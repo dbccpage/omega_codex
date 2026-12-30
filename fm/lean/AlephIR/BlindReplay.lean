@@ -40,16 +40,21 @@ Two subcommands.
   `--oracle`, every replayed constant's faithful encoding equals the oracle's.
 
 The receipt (`aleph_ir.blind-replay-receipt/v1`, one JSON line on stdout) says
-`verdict = "blind-replay-verified"` only when every check passed *and* an
-oracle was given and matched.  Exit 0 on that verdict, 3 on
-`blind-replay-kernel-checked-no-oracle`, 2 on any refusal.
+`verdict = "blind-replay-verified"` only when every check passed, an oracle
+was given and matched, *and* a proof of the target was kernel-checked (proof
+mode `archive` or `term-file:P`, or a constant the kernel generated from a
+replayed inductive block).  Proof mode `statement` checks no proof: its
+verdict is `blind-statement-verified`.  `target_proof` names which it was.
+Exit 0 on either verdict, 3 on `blind-replay-kernel-checked-no-oracle`, 2 on
+any refusal.
 
 Refused decodings (never approximated): `fvar`/`mvar` nodes, erased `mdata`
 (`tree_stats.*.mdata_erased > 0`), universe index out of range, undeclared
 universe parameter, binder list length mismatch, binder names that do not
-read back to the same string, unknown tags.  In-module kinds other than
-`def`/`theorem` (inductives, constructors, recursors, axioms, opaque, quot)
-are refused in the replay closure.
+read back to the same string, unknown tags.  Inductive types, constructors
+and recursors are replayed as their whole inductive block (`inductDecl`);
+in-module axioms, opaque constants, `quot` and unsafe or partial definitions
+are refused (`kind-not-replayable`, `unsafe-definition`).
 -/
 
 open Lean Elab Meta
@@ -829,8 +834,6 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
   let fromArchive := o.statementFrom.isSome
   if tr.kind == "def" && jstr tr.json "safety" != some "safe" then
     return ← refuse o "unsafe-definition" s!"{targetName} is {(jstr tr.json "safety").getD "?"}"
-  if fromArchive && o.proof == "archive" then
-    return ← refuse o "archive-statement-needs-statement-or-replacement-proof" o.proof
   let (tyF, us) ← match o.statementFrom with
     | none =>
       match tr.typeF with
@@ -877,7 +880,24 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
   let addTarget : CoreM Name := do
     if isBlock then return targetName
     match o.proof, archiveProof with
-    | "archive", some _ =>
+    | "archive", some body =>
+      if fromArchive then
+        -- the archive's statement, proved by the record's proof term: the
+        -- proof's universe parameters are renamed positionally to the
+        -- archive's `u_1 .. u_k`, and the kernel checks it against the
+        -- archive statement, not against the record's
+        unless tr.levelParams.size == us.length do
+          throwError "archive-universe-count-differs: record {tr.levelParams.size}, archive {us.length}"
+        let v := body.instantiateLevelParams tr.levelParams.toList (us.map Level.param)
+        match tr.kind with
+        | "theorem" =>
+          addDecl (.thmDecl { name := targetName, levelParams := us, type := ty, value := v, all := [targetName] })
+        | "def" =>
+          addDecl (.defnDecl { name := targetName, levelParams := us, type := ty, value := v,
+                               hints := hintsOf tr, safety := .safe, all := [targetName] })
+        | k => throwError "kind-not-replayable: {targetName} is {k}"
+        return targetName
+      else
       -- the target's own kind decides the declaration (definition or theorem)
       match declOf tr with
       | .ok d => addDecl d
@@ -975,6 +995,17 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
               oracleMismatch := oracleMismatch.push s!"{targetName}: statement (modulo binder and universe names)"
           | .error e, _ => oracleMismatch := oracleMismatch.push e
           | _, none => oracleMismatch := oracleMismatch.push s!"{targetName}: oracle without type"
+          -- archive proof: the proof term itself, with universes renamed back
+          if o.proof == "archive" then
+            match env.find? targetName |>.bind (·.value? (allowOpaque := true)) with
+            | none => oracleMismatch := oracleMismatch.push s!"{targetName}: no value"
+            | some v =>
+              match FaithfulExpr.ofExpr (v.instantiateLevelParams us (olsN.toList.map Level.param)),
+                    (ent.getObjVal? "value").toOption with
+              | .ok fv, some ov =>
+                unless fv.json == ov do oracleMismatch := oracleMismatch.push s!"{targetName}: value"
+              | .error e, _ => oracleMismatch := oracleMismatch.push e
+              | _, none => oracleMismatch := oracleMismatch.push s!"{targetName}: oracle without value"
     else if o.proof == "statement" && !isBlock then
       match FaithfulExpr.ofExpr ty, (consts.getObjVal? targetName.toString).toOption with
       | .ok f, some ent =>
@@ -1013,12 +1044,19 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
       -- every replayed definition and theorem came from an archive body: compare it too
       else if let .error e := check n true then oracleMismatch := oracleMismatch.push e
     oracleStatus := if oracleMismatch.isEmpty then "matched" else "mismatch"
+  let targetProof : String :=
+    if isBlock then "kernel-generated-from-block"
+    else if o.proof == "archive" then "archive-term"
+    else if o.proof == "statement" then "none"
+    else "replacement-term"
   let verdict :=
-    if oracleStatus == "matched" then "blind-replay-verified"
+    if oracleStatus == "matched" then
+      (if targetProof == "none" then "blind-statement-verified" else "blind-replay-verified")
     else if oracleStatus == "not-checked" then "blind-replay-kernel-checked-no-oracle"
     else "refused"
   let fields : List (String × Json) := [
     ("verdict", toJson verdict),
+    ("target_proof", toJson targetProof),
     ("target_module", toJson targetModule.toString),
     ("target_olean_reachable", toJson false),
     ("target_module_loaded", toJson false),
@@ -1035,7 +1073,7 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
     ("statement_correspondence", toJson (if fromArchive then "modulo binder and universe names" else "exact"))] ++
     (if verdict == "refused" then [("refusal", toJson "oracle-mismatch")] else [])
   IO.println (receipt o fields).compress
-  return if verdict == "blind-replay-verified" then 0 else if verdict == "refused" then 2 else 3
+  return if verdict == "blind-replay-verified" || verdict == "blind-statement-verified" then 0 else if verdict == "refused" then 2 else 3
 
 partial def parseReplay (o : Opts) : List String → Except String Opts
   | [] => pure o

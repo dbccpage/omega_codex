@@ -143,6 +143,9 @@ def replay_batch(records: Path, targets: list[str], imports: list[str], spath: P
     return out + [replay(records, t, imports, spath, proof, oracle, statement_from) for t in targets[len(out):]]
 
 
+VERIFIED = ("blind-replay-verified", "blind-statement-verified")
+
+
 def key(j: dict) -> str:
     return j["verdict"] if j["verdict"] != "refused" else "refused:" + j.get("refusal", "?")
 
@@ -192,6 +195,7 @@ def main() -> int:
                "oracle_mismatches": len(osum["mismatches"]), "imports": imports,
                "archive_entries": len(mine_entries)}
         for label, items in (("archive_statement", [(e["name"], "statement", stmts) for e in mine_entries]),
+                             ("archive_statement_archive_proof", [(e["name"], "archive", stmts) for e in mine_entries]),
                              ("record_statement", [(n, "statement", None) for n in sorted(names)]),
                              ("record_archive_proof", [(n, "archive", None) for n in sorted(names)])):
             c, ex = collections.Counter(), {}
@@ -205,10 +209,10 @@ def main() -> int:
             for (n, _, _), j in zip(items, results):
                 k = key(j)
                 c[k] += 1
-                if k != "blind-replay-verified":
+                if k not in VERIFIED:
                     ex.setdefault(k, [n, str(j.get("detail") or j.get("oracle_mismatches"))[:200]])
             per[label] = {"counts": dict(c), "examples": ex}
-            totals[label + ":" + "verified"] += c["blind-replay-verified"]
+            totals[label + ":" + "verified"] += sum(c[v] for v in VERIFIED)
             totals[label + ":" + "total"] += len(items)
         report["modules"][m] = per
         print(m, json.dumps({k: v["counts"] for k, v in per.items() if isinstance(v, dict) and "counts" in v}), flush=True)

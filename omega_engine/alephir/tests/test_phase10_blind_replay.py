@@ -118,7 +118,8 @@ class BlindReplayPhase10(unittest.TestCase):
     def test_only_read_statement_blind(self) -> None:
         rc, j = self.replay()
         self.assertEqual(rc, 0, j)
-        self.assertEqual(j["verdict"], "blind-replay-verified")
+        self.assertEqual(j["verdict"], "blind-statement-verified")
+        self.assertEqual(j["target_proof"], "none", "statement mode checks no proof")
         self.assertFalse(j["target_olean_reachable"])
         self.assertFalse(j["target_module_loaded"])
         self.assertEqual(j["oracle"], "matched")
@@ -261,17 +262,29 @@ class BlindReplayPhase10(unittest.TestCase):
         good = self.tmp / "stmts.jsonl"
         good.write_text(json.dumps({"name": TARGET, "level_count": 0, "type_tree": rec["type_tree"]}) + "\n")
         rc, j = self.replay(extra=["--statement-from", str(good)])
-        self.assertEqual((rc, j["verdict"]), (0, "blind-replay-verified"), j)
+        self.assertEqual((rc, j["verdict"]), (0, "blind-statement-verified"), j)
         self.assertEqual(j["statement_source"], "archive-entry")
         self.assertEqual(j["statement_correspondence"], "modulo binder and universe names")
+        # the archive statement with a proof written blind: the full M3 path
+        proof = self.tmp / "m3.lean"
+        proof.write_text("fun r h X a => h _ X a id\n")
+        rc, j = self.replay(extra=["--statement-from", str(good)], proof=f"term-file:{proof}")
+        self.assertEqual((rc, j["verdict"], j["target_proof"]), (0, "blind-replay-verified", "replacement-term"), j)
         tree = copy.deepcopy(rec["type_tree"])
         tree[1] = 1
         bad = self.tmp / "stmts_bad.jsonl"
         bad.write_text(json.dumps({"name": TARGET, "level_count": 0, "type_tree": tree}) + "\n")
         rc, j = self.replay(extra=["--statement-from", str(bad)])
         self.assertEqual((rc, j["refusal"]), (2, "oracle-mismatch"))
+        # the archive statement proved by the record's proof term
         rc, j = self.replay(extra=["--statement-from", str(good)], proof="archive")
-        self.assertEqual(j["refusal"], "archive-statement-needs-statement-or-replacement-proof")
+        self.assertEqual((rc, j["verdict"], j["target_proof"]), (0, "blind-replay-verified", "archive-term"), j)
+        # a flipped binder annotation: the kernel ignores binder info, so the
+        # same proof term still checks; only the oracle comparison refuses it
+        rc, j = self.replay(extra=["--statement-from", str(bad)], proof="archive", oracle=False)
+        self.assertEqual((rc, j["verdict"]), (3, "blind-replay-kernel-checked-no-oracle"), j)
+        rc, j = self.replay(extra=["--statement-from", str(bad)], proof="archive")
+        self.assertEqual((rc, j["refusal"]), (2, "oracle-mismatch"), j)
 
 
 if __name__ == "__main__":
