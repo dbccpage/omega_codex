@@ -11,7 +11,7 @@ from pathlib import Path
 
 from aleph_ir.domain import component_boundary, ir
 from aleph_ir.infrastructure import engine_client
-from aleph_ir import one
+from aleph_ir.infrastructure import expr_dag as one
 
 FIXTURE = Path(__file__).parent / "fixtures" / "dag_parity_sample.jsonl"
 
