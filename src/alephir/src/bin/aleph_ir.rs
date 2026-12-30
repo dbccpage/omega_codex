@@ -1918,6 +1918,54 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
     }))
 }
 
+fn run_mine_schemas(args: &[String]) -> ExitCode {
+    use aleph_ir::application::schema_mine_op::{mine_schemas, MineOptions};
+    let usage = "usage: aleph-ir mine-schemas --train <jsonl>... --heldout <jsonl>... [--rules <jsonl>] [--train-source <.lean>] [--heldout-source <.lean>] [--out <dir>] [--pair-window N] [--min-weight N] [--max-candidates N] [--egraph-node-budget N] [--egraph-iterations N] [--limit N]";
+    let mut o = MineOptions::default();
+    let mut i = 0;
+    while i < args.len() {
+        let flag = args[i].as_str();
+        let val = args.get(i + 1);
+        let path = || val.map(std::path::PathBuf::from);
+        let r: Result<(), ExitCode> = match flag {
+            "--train" | "--heldout" | "--rules" | "--train-source" | "--heldout-source" | "--out" => match path() {
+                None => Err(emit_error("usage", usage)),
+                Some(p) => {
+                    match flag {
+                        "--train" => o.train.push(p),
+                        "--heldout" => o.heldout.push(p),
+                        "--rules" => o.rules.push(p),
+                        "--train-source" => o.train_sources.push(p),
+                        "--heldout-source" => o.heldout_sources.push(p),
+                        _ => o.out_dir = Some(p),
+                    }
+                    Ok(())
+                }
+            },
+            "--pair-window" => parse_usize_flag(flag, val).map(|v| o.pair_window = v),
+            "--min-weight" => parse_usize_flag(flag, val).map(|v| o.min_weight = v),
+            "--max-candidates" => parse_usize_flag(flag, val).map(|v| o.max_candidates = v),
+            "--egraph-node-budget" => parse_usize_flag(flag, val).map(|v| o.egraph_node_budget = v),
+            "--egraph-iterations" => parse_usize_flag(flag, val).map(|v| o.egraph_iterations = v),
+            "--limit" => parse_usize_flag(flag, val).map(|v| o.limit = v),
+            _ => Err(emit_error("usage", usage)),
+        };
+        if let Err(c) = r {
+            return c;
+        }
+        i += 2;
+    }
+    // Deep ExportIR trees recurse; run on a large stack.
+    match std::thread::Builder::new()
+        .stack_size(512 << 20)
+        .spawn(move || mine_schemas(&o))
+        .map(|h| h.join())
+    {
+        Ok(Ok(result)) => emit_result(result),
+        _ => emit_error("internal", "mining thread failed"),
+    }
+}
+
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match args.first().map(String::as_str) {
@@ -1940,9 +1988,10 @@ fn main() -> ExitCode {
         Some("normal-forms") => run_normal_forms(&args[1..]),
         Some("axiom-census") => run_axiom_census(&args[1..]),
         Some("audit") => run_audit_cmd(&args[1..]),
+        Some("mine-schemas") => run_mine_schemas(&args[1..]),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit|mine-schemas> [args...]",
         ),
     }
 }
