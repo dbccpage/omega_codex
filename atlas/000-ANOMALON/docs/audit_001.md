@@ -19,6 +19,9 @@ declaration it cites. This page lists what was wrong, what was repaired and what
 Repairs were made against the base, not against the named revisions. Toolchain: Lean 4.35.0, Mathlib v4.35.0,
 Cargo 1.100.1, Python 3.13.18, Linux x86-64.
 
+The ten notes in [levels](../levels) were moved here from CODA by another change (#1886) while this audit ran. They are not
+covered: no ledger claim cites them.
+
 ## Before and after
 
 | | Before | After |
@@ -517,7 +520,7 @@ maintenance requests and was not run.
 | Missing mathematics | Targets 029 to 043. ANM-112, ANM-115, ANM-116 |
 | Missing formalization | Four bridge theorems. Computability of the start word in Aleph (AUD-031) |
 | Missing implementation | None that a claim relies on |
-| Missing verification | Six fragments whose definitions are lost |
+| Missing verification | Six fragments whose definitions are lost. The ten notes in `levels` |
 | Missing external evidence | GAP-08: acceptance rates of real models |
 | Failing before this work | Aleph's default target (AUD-030). `capability_catalog_compiler --check` stops on a missing file. `test_defect_2_sealed_records_immutability` and collection of `test_cull_candidates.py` fail on the base |
 | Tools | No tool here compares an English sentence with a theorem |
