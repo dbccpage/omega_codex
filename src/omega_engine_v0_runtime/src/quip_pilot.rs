@@ -17,9 +17,38 @@ pub const SAMPLER: &str = "quip-reading-v1;temperature=1";
 pub const PAIR_CHECKER: &str = "quip-pairs-v1;temperature=0";
 pub const FEATURE_MAP: &str = "mean-similarity-to-group-v1";
 
-/// A model port whose sampling temperature can be set between calls.
+/// Calls made with the model's hidden reasoning switched off. A reasoning model
+/// can spend its whole reply limit comparing readings that differ, which loses
+/// the ambiguous items first.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum ReasoningOff {
+    None,
+    Judge,
+    All,
+}
+
+impl ReasoningOff {
+    pub fn parse(s: &str) -> Result<Self, String> {
+        match s {
+            "none" => Ok(Self::None),
+            "judge" => Ok(Self::Judge),
+            "all" => Ok(Self::All),
+            _ => Err(format!("--reasoning-off must be none, judge or all, not {s:?}")),
+        }
+    }
+    fn name(self) -> &'static str {
+        match self {
+            Self::None => "none",
+            Self::Judge => "judge",
+            Self::All => "all",
+        }
+    }
+}
+
+/// A model port whose temperature and reasoning can be set between calls.
 pub trait Tempered: ModelPort {
     fn set_temperature_milli(&mut self, t: u64);
+    fn set_reasoning_off(&mut self, off: bool);
     fn spent_microusd(&self) -> u64;
 }
 
@@ -190,27 +219,28 @@ pub fn measure(readings: &[String], pairs: &[(usize, usize, PairVerdict)], sampl
     })
 }
 
-fn run_item<P: Tempered>(port: &mut P, model: &str, item: &Item, k: usize) -> Result<(Vec<String>, Measured, u32), String> {
+fn run_item<P: Tempered>(port: &mut P, model: &str, item: &Item, k: usize, off: ReasoningOff) -> Result<(Vec<String>, Measured, u32), String> {
     let seat = Seat::new("quip", model);
-    let mut ask = |t: u64, prompt: &str| -> Result<String, String> {
+    let mut ask = |stage: &str, t: u64, prompt: &str| -> Result<String, String> {
         port.set_temperature_milli(t);
-        let r = port.call(&seat, prompt).map_err(|e| e.to_string())?;
+        port.set_reasoning_off(off == ReasoningOff::All || (off == ReasoningOff::Judge && stage == "judge"));
+        let r = port.call(&seat, prompt).map_err(|e| format!("{stage}: {e}"))?;
         if r.finish_reason == "length" {
-            return Err("reply cut off by the token limit".into());
+            return Err(format!("{stage}: reply cut off by the token limit"));
         }
         Ok(r.text.split_whitespace().collect::<Vec<_>>().join(" ")).map(|one| if t == 0 { r.text.clone() } else { one })
     };
     let mut readings = Vec::with_capacity(k);
     for _ in 0..k {
-        readings.push(ask(1000, &reading_prompt(item))?);
+        readings.push(ask("reading", 1000, &reading_prompt(item))?);
     }
     // Identical wording needs no judge.
     let pairs = if readings.iter().all(|r| *r == readings[0]) {
         (0..k).flat_map(|i| (i + 1..k).map(move |j| (i, j, PairVerdict::Agree))).collect()
     } else {
-        parse_pairs(&ask(0, &pairs_prompt(&readings))?, k)?
+        parse_pairs(&ask("judge", 0, &pairs_prompt(&readings))?, k)?
     };
-    let rating = parse_rating(&ask(0, &direct_prompt(item))?)?;
+    let rating = parse_rating(&ask("rating", 0, &direct_prompt(item))?)?;
     let m = measure(&readings, &pairs, SAMPLER)?;
     Ok((readings, m, rating))
 }
@@ -218,7 +248,7 @@ fn run_item<P: Tempered>(port: &mut P, model: &str, item: &Item, k: usize) -> Re
 /// Runs every item in order and writes one JSON line each. A refused or failed
 /// item gets an `error` line. Stops at the first spending refusal. The output
 /// must be a new file, so that a rerun cannot add a second row for an item.
-pub fn run<P: Tempered>(port: &mut P, model: &str, items: &[Item], k: usize, out: &Path) -> Result<(usize, usize), String> {
+pub fn run<P: Tempered>(port: &mut P, model: &str, items: &[Item], k: usize, off: ReasoningOff, out: &Path) -> Result<(usize, usize), String> {
     if k < 2 {
         return Err("need at least 2 readings".into());
     }
@@ -230,14 +260,15 @@ pub fn run<P: Tempered>(port: &mut P, model: &str, items: &[Item], k: usize, out
     let (mut ok, mut failed) = (0, 0);
     for item in items {
         let head = format!(
-            "{{\"index\":{},\"label\":{},\"subclass\":{},\"item_sha256\":{},\"model\":{},\"k\":{k}",
+            "{{\"index\":{},\"label\":{},\"subclass\":{},\"item_sha256\":{},\"model\":{},\"k\":{k},\"reasoning_off\":\"{}\"",
             item.index,
             item.label,
             json_escape(&item.subclass),
             json_escape(&sha256_hex(block(item).as_bytes())),
             json_escape(model),
+            off.name(),
         );
-        let (tail, stop) = match run_item(port, model, item, k) {
+        let (tail, stop) = match run_item(port, model, item, k, off) {
             Ok((readings, m, rating)) => {
                 ok += 1;
                 let mut distinct = readings.clone();
@@ -275,6 +306,7 @@ mod tests {
     /// Reads "bank" as a river bank or a money bank, alternating.
     struct Fake {
         temperature: u64,
+        reasoning_off: bool,
         n: usize,
     }
     impl ModelPort for Fake {
@@ -284,11 +316,11 @@ mod tests {
         fn call(&mut self, seat: &Seat, prompt: &str) -> Result<ModelReply, ProviderFailure> {
             let ambiguous = prompt.contains("bank");
             let text = if prompt.starts_with("A person sent") {
-                assert_eq!(self.temperature, 1000);
+                assert_eq!((self.temperature, self.reasoning_off), (1000, false));
                 self.n += 1;
                 if ambiguous && self.n % 2 == 0 { "the river bank" } else { "the money bank" }.to_string()
             } else if prompt.starts_with("Below are") {
-                assert_eq!(self.temperature, 0);
+                assert_eq!((self.temperature, self.reasoning_off), (0, true));
                 let kinds: Vec<bool> = prompt.lines().filter(|l| l.contains(". the ")).map(|l| l.contains("river")).collect();
                 let mut s = String::new();
                 for i in 0..kinds.len() {
@@ -307,6 +339,9 @@ mod tests {
         fn set_temperature_milli(&mut self, t: u64) {
             self.temperature = t;
         }
+        fn set_reasoning_off(&mut self, off: bool) {
+            self.reasoning_off = off;
+        }
         fn spent_microusd(&self) -> u64 {
             0
         }
@@ -317,14 +352,15 @@ mod tests {
         let items = parse_items("0\t1\tpolysemy\tWhere is the bank?\t\n1\t0\tnone\tWhat is 2+2?\t\n").unwrap();
         let out = std::env::temp_dir().join(format!("quip_pilot_{}.jsonl", std::process::id()));
         let _ = std::fs::remove_file(&out);
-        let counts = run(&mut Fake { temperature: 0, n: 0 }, "fake", &items, 4, &out).unwrap();
+        let counts = run(&mut Fake { temperature: 0, reasoning_off: false, n: 0 }, "fake", &items, 4, ReasoningOff::Judge, &out).unwrap();
         let text = std::fs::read_to_string(&out).unwrap();
-        assert!(run(&mut Fake { temperature: 0, n: 0 }, "fake", &items, 4, &out).is_err());
+        assert!(run(&mut Fake { temperature: 0, reasoning_off: false, n: 0 }, "fake", &items, 4, ReasoningOff::Judge, &out).is_err());
         assert_eq!(std::fs::read_to_string(&out).unwrap(), text);
         let _ = std::fs::remove_file(&out);
         assert_eq!(counts, (2, 0));
         let lines: Vec<&str> = text.lines().collect();
         assert!(lines[0].contains("\"cluster_bits\":1.000000") && lines[0].contains("\"state_bits\":1.000000"));
+        assert!(text.matches("\"reasoning_off\":\"judge\"").count() == 2);
         assert!(lines[1].contains("\"cluster_bits\":0.000000") && lines[1].contains("\"direct_rating\":5"));
     }
 

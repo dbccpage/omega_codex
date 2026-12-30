@@ -55,8 +55,8 @@ def check(rows):
         if r["index"] in seen:
             raise SystemExit(f"item {r['index']} has more than one row; keep one run per item")
         seen.add(r["index"])
-    if len({(r["model"], r["k"]) for r in rows}) > 1:
-        raise SystemExit("rows differ in model or number of readings")
+    if len({(r["model"], r["k"], r.get("reasoning_off", "none")) for r in rows}) > 1:
+        raise SystemExit("rows differ in model, number of readings or reasoning setting")
 
 
 def report(rows):

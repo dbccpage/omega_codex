@@ -1,12 +1,12 @@
 # QUIP: a density-state measure of prompt ambiguity, and what it cannot do
 
-**AuthorityEffect:** None. **Version:** 0.1.2 (draft). **Date:** 2026-12-30.
+**AuthorityEffect:** None. **Version:** 0.1.3 (draft). **Date:** 2026-12-30.
 
 Claims are labelled in [paper_claim_ledger.md](paper_claim_ledger.md). Edits are recorded in [paper_change_log.md](paper_change_log.md).
 
 ## Abstract
 
-One prompt can be read in several ways. We collect a weighted set of sampled readings, build a small density matrix from them, and use its entropy to measure how far the readings spread. We then ask what quantum methods can and cannot do with that state. Rotations and sign flips cannot reduce its entropy. A pure state can be wrong. What does reduce expected entropy is a reply to a question, so the state can rank clarifying questions. Contradictions between claims need two different tests, one for yes/no claims and one for open answers. Compression keeps a fact only if no two texts with the same compression differ in that fact. Twelve finite statements are proved in Lean 4, and the procedures are implemented and tested in Rust. No result on a live model is reported in this version. Whether the density state beats ordinary probability on real prompts is open.
+One prompt can be read in several ways. We collect a weighted set of sampled readings, build a small density matrix from them, and use its entropy to measure how far the readings spread. We then ask what quantum methods can and cannot do with that state. Rotations and sign flips cannot reduce its entropy. A pure state can be wrong. What does reduce expected entropy is a reply to a question, so the state can rank clarifying questions. Contradictions between claims need two different tests, one for yes/no claims and one for open answers. Compression keeps a fact only if no two texts with the same compression differ in that fact. Twelve finite statements are proved in Lean 4, and the procedures are implemented and tested in Rust. A pilot on 48 prompts with one live model found no gain: on the 44 measured, density entropy scored 0.575 AUROC, its two ordinary twins 0.585 and 0.584, and a direct rating 0.708. The pilot is too small to settle the question, which stays open.
 
 Nothing here claims that language or a language model is physically quantum. The mathematics is finite linear algebra on an ordinary computer.
 
@@ -169,7 +169,7 @@ The route "proceed" accepts nothing. It means only that this stage has no questi
 
 Leave-one-out ablation has a known blind spot: two parts that say the same thing each score zero, because either covers for the other.
 
-## 9. Experiment: planned, not yet run
+## 9. Experiment: pilot run, full test not run
 
 **Pilot.** The pilot takes 48 items from CLAMBER [14], 24 marked ambiguous and 24 clear. The published file has 3,202 rows. For each item it draws five readings at temperature 1, makes one pairwise judgement and one direct rating of ambiguity at temperature 0. Same, partly overlapping and different pairs get similarity 1, 1/2 and 0. A reading's features are its mean similarities to each group. Four measures are scored by AUROC: density entropy, diagonal entropy, cluster entropy and the direct rating. Question length is scored beside them, because short questions are more often marked ambiguous in this set (Section 3.1).
 
@@ -178,6 +178,22 @@ If the pairwise verdicts contradict each other (Section 6), the item is recorded
 Before each paid call the runner reserves the most that call can cost, and it refuses the call if that does not fit under the cap. The reported cost then replaces the reservation.
 
 The pilot answers two questions: do outputs vary enough to measure, and how many items would a real test need? With 48 items it cannot settle the main question.
+
+**What was run (2026-12-30).** Model `deepseek/deepseek-v4.1-flash-1214` on OpenRouter, five readings, at most 3,000 output tokens per call. Total spend was about $0.10, including the diagnostic calls.
+
+In the first run, 23 of 48 items failed, 14 ambiguous and 9 clear. Probes showed the judge spending its whole token limit on hidden reasoning when the readings differed, so the failures removed the items the measure is meant to find. For the second run, hidden reasoning was switched off for the judge call only. This change was made after seeing the first run; the rules below were not changed.
+
+| Measure, AUROC | First run, 25 items | Second run, 44 items |
+| --- | --- | --- |
+| Density entropy | 0.563 | 0.575 |
+| Diagonal entropy | 0.563 | 0.585 |
+| Cluster entropy | 0.563 | 0.584 |
+| Direct rating | 0.593 | 0.708 |
+| Fewer words in the question | 0.630 | 0.560 |
+
+In the second run, density entropy minus diagonal entropy had a 95% interval of -0.054 to +0.021, minus cluster entropy -0.040 to +0.010, and minus the direct rating -0.287 to +0.022. All five readings fell in one group for 30 of 44 items, so the three entropies were zero for most items. No two sets of readings were identical in wording. Four items failed at the token limit (three on a reading, one on the rating), three of them ambiguous.
+
+**Size of a full test.** Scaling the pilot's interval widths, detecting a true gain of 2 AUROC points with 80% power would take roughly 150 to 350 items. This is a rough estimate from 44 items.
 
 **Rules fixed before the data.**
 

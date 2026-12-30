@@ -22,7 +22,7 @@ Labels: **PROVED** (Lean 4.35.0 with Mathlib v4.35.0, no `sorry`), **TESTED** (R
 | QUIP-13 | 7 | PROVED | A dropped negation cannot be recovered | `dropped_negation_unreadable`, `propext` and `Quot.sound` | Two-field model of a text |
 | QUIP-14 | 8 | TESTED | The Rust procedures behave as described | `cargo test` in `omega_engine_v0` | The literal fact reader protects statements word for word and does not understand paraphrase |
 | QUIP-15 | 4 | TESTED | The archived 28-dimensional state does not see a change of digits; 54 saved runs show no variation | Check script run on 2026-12-30, kept outside the repository | Archived code, not current code |
-| QUIP-16 | 9 | OPEN | Density entropy beats cluster and diagonal entropy at spotting ambiguous prompts | Not run | The rule in Section 9 decides |
+| QUIP-16 | 9 | OPEN | Density entropy beats cluster and diagonal entropy at spotting ambiguous prompts | Pilot only (QUIP-24) | The rule in Section 9 decides |
 | QUIP-17 | 9 | OPEN | The full loop finds verified solutions with fewer tokens | Not run | None |
 | QUIP-18 | 2 | OPEN | The combined loop is new | Several sources read only in part | No novelty is claimed |
 | QUIP-19 | 3.1 | TESTED | The stated recipe reproduces purity and coherence of the saved 364-dimensional runs | `code/letter_pair_state.py`: largest gap 0.00004 | Eight distinct prompts; the hash was fitted to these runs, and the source was not found |
@@ -30,3 +30,4 @@ Labels: **PROVED** (Lean 4.35.0 with Mathlib v4.35.0, no `sorry`), **TESTED** (R
 | QUIP-21 | 3.1 | TESTED | Two instructions with opposite roles can have the same letter-pair state | Same script: trace distance 0 | One example pair |
 | QUIP-22 | 3.1 | TESTED | Letter-pair purity of Rust files depends mostly on indentation | Same script: median 0.832 as written, 0.210 without | 49 files of one crate, at this commit |
 | QUIP-23 | 3.1 | TESTED | Letter-pair entropy and purity are near chance at spotting ambiguous CLAMBER questions | Same script: AUROC 0.466 to 0.510 over 3,202 questions | Question text only; single features, no fitted model |
+| QUIP-24 | 9 | TESTED | In the pilot, density entropy did not score above its ordinary twins or the direct rating on AUROC | `quip-pilot`, `code/analyse_pilot.py`: 0.575 against 0.585, 0.584 and 0.708 | 44 of 48 items, one model, one run; the judge setting was changed after a first run; raw rows are kept outside the repository |

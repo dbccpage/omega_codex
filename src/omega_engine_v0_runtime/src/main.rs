@@ -305,10 +305,12 @@ fn quip_pilot_command(args: &[String], loaded: &config::LoadedRoster) -> Result<
         spent_microusd: 0,
         timeout_secs: 90,
         temperature_milli: 0,
+        reasoning_off: false,
         save_partial: false,
     };
     let readings = number("--readings", 5)? as usize;
-    let (ok, failed) = quip_pilot::run(&mut port, &model, &items, readings, &PathBuf::from(need("--out")?))?;
+    let off = quip_pilot::ReasoningOff::parse(&arg_val(args, "--reasoning-off").unwrap_or_else(|| "judge".into()))?;
+    let (ok, failed) = quip_pilot::run(&mut port, &model, &items, readings, off, &PathBuf::from(need("--out")?))?;
     println!("measured {ok}, failed {failed}, spent {} micro-USD", port.spent_microusd);
     Ok(())
 }
@@ -413,6 +415,7 @@ fn main() {
                     spent_microusd: 0,
                     timeout_secs: 90,
                     temperature_milli: 0,
+                    reasoning_off: false,
                     save_partial: true,
                 };
                 let redact_refs: Vec<&SecretString> = redact_keys.iter().collect();

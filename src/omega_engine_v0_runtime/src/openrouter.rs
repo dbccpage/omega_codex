@@ -40,6 +40,8 @@ pub struct LiveHttpModelPort {
     pub timeout_secs: u64,
     /// Sampling temperature in thousandths. 0 repeats itself.
     pub temperature_milli: u64,
+    /// Ask OpenRouter to switch the model's hidden reasoning off.
+    pub reasoning_off: bool,
     /// Keep each reply under `runs/_partial_replies`, one file per seat.
     pub save_partial: bool,
 }
@@ -49,8 +51,13 @@ impl LiveHttpModelPort {
         self.keys_by_provider.values().collect()
     }
 
-    fn build_request_body(meta: &ModelMeta, prompt: &str, temperature_milli: u64) -> String {
-        // Only OpenRouter knows this field.
+    fn build_request_body(meta: &ModelMeta, prompt: &str, temperature_milli: u64, reasoning_off: bool) -> String {
+        // Only OpenRouter knows these two fields.
+        let reasoning = if reasoning_off && meta.provider == "openrouter" {
+            ",\"reasoning\":{\"effort\":\"none\"}"
+        } else {
+            ""
+        };
         let price = if meta.provider == "openrouter" && meta.cost_class != CostClass::Free {
             let usd = |milli: u64| format!("{}.{:03}", milli / 1000, milli % 1000);
             format!(
@@ -62,7 +69,7 @@ impl LiveHttpModelPort {
             String::new()
         };
         format!(
-            "{{\"model\":{},\"messages\":[{{\"role\":\"user\",\"content\":{}}}],\"temperature\":{}.{:03},\"max_tokens\":{}{price}}}",
+            "{{\"model\":{},\"messages\":[{{\"role\":\"user\",\"content\":{}}}],\"temperature\":{}.{:03},\"max_tokens\":{}{reasoning}{price}}}",
             json_escape(&meta.slug),
             json_escape(prompt),
             temperature_milli / 1000,
@@ -183,7 +190,7 @@ impl ModelPort for LiveHttpModelPort {
                 )
             })?)
         };
-        let body = Self::build_request_body(&meta, prompt, self.temperature_milli);
+        let body = Self::build_request_body(&meta, prompt, self.temperature_milli, self.reasoning_off);
         // Write request JSON to a temp file so large prompts never hit Windows argv limits.
         // The API key stays exclusively on stdin via `curl --config -`.
         let body_path = std::env::temp_dir().join(format!(
@@ -296,14 +303,14 @@ impl ModelPort for LiveHttpModelPort {
         }
         let tokens = Self::parse_json_u64_after(resp_body, "total_tokens").unwrap_or(0);
         let text = Self::parse_json_str_after(resp_body, "content").unwrap_or_default();
+        let finish = Self::parse_json_str_after(resp_body, "finish_reason")
+            .unwrap_or_else(|| "unknown".to_string());
         if text.trim().is_empty() {
             return Err(ProviderFailure::new(
                 ProviderErrorKind::EmptyContent,
-                format!("empty content from {}", seat.model_id),
+                format!("empty content from {}, finish={finish}, tokens={tokens}", seat.model_id),
             ));
         }
-        let finish = Self::parse_json_str_after(resp_body, "finish_reason")
-            .unwrap_or_else(|| "unknown".to_string());
         eprintln!(
             "[omega-v0] OK seat={} model={} tokens={} finish={} elapsed={}s",
             seat.name,
@@ -334,6 +341,9 @@ impl crate::quip_pilot::Tempered for LiveHttpModelPort {
     fn set_temperature_milli(&mut self, t: u64) {
         self.temperature_milli = t;
     }
+    fn set_reasoning_off(&mut self, off: bool) {
+        self.reasoning_off = off;
+    }
     fn spent_microusd(&self) -> u64 {
         self.spent_microusd
     }
@@ -355,10 +365,12 @@ mod tests {
     #[test]
     fn temperature_reaches_the_request() {
         let mut meta = paid_meta("http://unused".into());
-        let body = LiveHttpModelPort::build_request_body(&meta, "p", 1000);
-        assert!(body.contains("\"temperature\":1.000") && !body.contains("max_price"));
+        let body = LiveHttpModelPort::build_request_body(&meta, "p", 1000, true);
+        assert!(body.contains("\"temperature\":1.000") && !body.contains("reasoning") && !body.contains("max_price"));
         meta.provider = "openrouter".into();
-        let body = LiveHttpModelPort::build_request_body(&meta, "p", 0);
+        let body = LiveHttpModelPort::build_request_body(&meta, "p", 0, false);
+        assert!(!body.contains("reasoning"));
+        assert!(LiveHttpModelPort::build_request_body(&meta, "p", 0, true).contains("\"reasoning\":{\"effort\":\"none\"}"));
         assert!(body.contains("\"temperature\":0.000"));
         assert!(body.ends_with("\"provider\":{\"max_price\":{\"prompt\":0.500,\"completion\":2.000,\"request\":0}}}"));
     }
@@ -382,6 +394,7 @@ mod tests {
             spent_microusd: 0,
             timeout_secs: 5,
             temperature_milli: 0,
+            reasoning_off: false,
             save_partial: false,
         }
     }
@@ -466,6 +479,7 @@ mod tests {
             spent_microusd: 0,
             timeout_secs: 5,
             temperature_milli: 0,
+            reasoning_off: false,
             save_partial: false,
         };
         let seat = Seat::new("koroviev", "openrouter:paid-1");
