@@ -1,0 +1,3401 @@
+{
+  "003": {
+    "catalog_version": "omega.paper-republication-checklist.v1",
+    "catalog_origin": "new enumeration derived from canonical A-I obligations",
+    "snapshot_sha256": "c2aaa705baa36958b90f76df2bc125b8a792122005e82c37006576ab286e16f6",
+    "files": [
+      {
+        "path": "003_representation_abundance_is_not_physical_authority_2026-10-16.zip",
+        "bytes": 789742,
+        "sha256": "5ce76006fa6a1f4e08eccedf90fabbd42308a2f9d1ece22d9e1a8319762cff76"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 18656,
+        "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+      },
+      {
+        "path": "LICENSE-CODE",
+        "bytes": 4644,
+        "sha256": "fdc1b580085fb2812b93559cd3d5568149dc027d2616b6c636eaee6126a82bb4"
+      },
+      {
+        "path": "MANIFEST.sha256",
+        "bytes": 4171,
+        "sha256": "24ffb7d513d42dff5a3a3702f454c6fed1ff6cfd4e2e5685761f60239723c08b"
+      },
+      {
+        "path": "README.md",
+        "bytes": 4065,
+        "sha256": "6bbb327fca80512a0b563cbef700cba1b2c87d1261618d53c523898a47a45264"
+      },
+      {
+        "path": "SHA256SUMS",
+        "bytes": 4253,
+        "sha256": "177fd16ba33cfcf289a3092c74509b5b743f99741d258d65a673b148f1c4c103"
+      },
+      {
+        "path": "code/__init__.py",
+        "bytes": 84,
+        "sha256": "00e45ee52ef3bc42d1a2a68ca122b08762857772c7b8df17a03526058eb38e98"
+      },
+      {
+        "path": "code/deposit_paths.py",
+        "bytes": 4727,
+        "sha256": "d25f89869ba386966b6c3dd425a40962446763bf08d6129ced3c75c79d707939"
+      },
+      {
+        "path": "code/mod_representation_abundance_core.py",
+        "bytes": 31679,
+        "sha256": "6cea299bc3ca21c5209b13bde29a4dfb51bce79a248715bebdea0d4c3e31d80c"
+      },
+      {
+        "path": "code/tests/test_release_integrity.py",
+        "bytes": 6231,
+        "sha256": "b91dd0fb8f1d733f73dfedb5335b5198fce038bd5addd1752a24df5e589edc61"
+      },
+      {
+        "path": "code/tests/test_representation_abundance.py",
+        "bytes": 25417,
+        "sha256": "cafe29cf957ffcbfa80ad1c8c7b398b1a6d6b9f0c512c644d945794e975bf5ba"
+      },
+      {
+        "path": "code/verify_witnesses.py",
+        "bytes": 1476,
+        "sha256": "958eadfc92ac856bd389dfcd61a63a2bbe72c9bdc7be9049be6c045f68261cbc"
+      },
+      {
+        "path": "docs/descriptions.md",
+        "bytes": 2102,
+        "sha256": "7e80770d3650c7c625a19503b38dc204a4766f5bb964608f142a6b4048c17fc3"
+      },
+      {
+        "path": "docs/equation_locations.json",
+        "bytes": 91127,
+        "sha256": "c51759c9f80af35ea89d4a86133b90f542f5ba9c3a9351e2a33e9dfb252a7b71"
+      },
+      {
+        "path": "docs/keywords.md",
+        "bytes": 238,
+        "sha256": "1f93f739f84619aad90d393c866f4afc321b4b4f29420be9e59ff4ad1c5051cf"
+      },
+      {
+        "path": "docs/paper_inventory.json",
+        "bytes": 2690706,
+        "sha256": "3a6565fd2608463fc35df1d2ff6591a17dadd3244d7519bd6db3ad9f58a8eedb"
+      },
+      {
+        "path": "docs/quick_start.md",
+        "bytes": 228,
+        "sha256": "83ee365eca9292ed0ad7a82b414f12e0bf6ba554ffba65378c34ff68ff34099e"
+      },
+      {
+        "path": "docs/references.md",
+        "bytes": 1290,
+        "sha256": "a098ec95c85ffc4e01b2f484722b7156479bbd13f3ef2eb581c693a0b8845d0e"
+      },
+      {
+        "path": "docs/render_receipt.json",
+        "bytes": 1408,
+        "sha256": "a1b9f5d57ac79047d495c3b853421c6160b2d551da159d2de3ce5f2da719e906"
+      },
+      {
+        "path": "docs/rendered_text.txt",
+        "bytes": 40889,
+        "sha256": "b0c9c5674956796ecf4c80d90810eaa101f22f7d7a899e1cfe2820ac47954ed5"
+      },
+      {
+        "path": "docs/republication_review.md",
+        "bytes": 4740,
+        "sha256": "4df50688c91226912d8799ba3452b040486f22295901f6df020fb5d7dc349cbe"
+      },
+      {
+        "path": "docs/witnesses/check_receipt.json",
+        "bytes": 623,
+        "sha256": "fdb02ffe291d11c09522cc819da9b78033ea080d54b2659399908a1f2fbd59b0"
+      },
+      {
+        "path": "docs/witnesses/cycle_certificates.json",
+        "bytes": 792,
+        "sha256": "30d55de5be49ba98bac422762250c1820712a200523ea2a411bca0f4cb3f1622"
+      },
+      {
+        "path": "lean4/Census.lean",
+        "bytes": 317,
+        "sha256": "1304776c8ca133daf5fb9399a02a3f81f32ce9243d837a98a740f7b7809fc741"
+      },
+      {
+        "path": "lean4/Representation.lean",
+        "bytes": 4317,
+        "sha256": "f7e513883be1f5a7f2b64da2ec35b4ad4fc0fe406abf5c1e35c743c0be32cf85"
+      },
+      {
+        "path": "lean4/axiom_report.txt",
+        "bytes": 480,
+        "sha256": "4d44ced093bfaa16b282796b30a2d464908181dd2afc079cf733b7295710e1c4"
+      },
+      {
+        "path": "lean4/lake-manifest.json",
+        "bytes": 156,
+        "sha256": "c9bc205d7c3350c88d98043c6369e81f1664d452edd3937d6d73c475a0690840"
+      },
+      {
+        "path": "lean4/lakefile.lean",
+        "bytes": 210,
+        "sha256": "b6c80f0a11bbf5658ec7420325f06dc0db07e98e004675991608fa9dc8919727"
+      },
+      {
+        "path": "lean4/lean-toolchain",
+        "bytes": 25,
+        "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 889,
+        "sha256": "3745f39d958534d47e9eadbd809c1c4e34f65b1eb7b791c54dd06f3b5b177fd6"
+      },
+      {
+        "path": "representation_abundance_is_not_physical_authority.md",
+        "bytes": 37521,
+        "sha256": "d3975d23c23aaf3adbadd702eb85459a04b3b0b0e22bbe92cb90ce8a4ea202b6"
+      },
+      {
+        "path": "representation_abundance_is_not_physical_authority.pdf",
+        "bytes": 127462,
+        "sha256": "4ef78c52607b496c9d1754fbb40d93e877f1d601461382a32aa066e084688941"
+      },
+      {
+        "path": "representation_abundance_is_not_physical_authority.tex",
+        "bytes": 57311,
+        "sha256": "890f6a5e5f765e9332fbae4bc5b42959e96c09ebd40fb936d1147adf4b5d2b13"
+      },
+      {
+        "path": "representation_abundance_is_not_physical_authority.txt",
+        "bytes": 38089,
+        "sha256": "f860740a037bc1d0c00d378b7aa459a3bb56e1a930c952a16bae4659c9fbf151"
+      },
+      {
+        "path": "representation_abundance_is_not_physical_authority_change_log.md",
+        "bytes": 6725,
+        "sha256": "c6b3fc289faa8cc9c9ddd16713d05a23bfdf511e0e18ef338e2ad03fcd993c88"
+      },
+      {
+        "path": "representation_abundance_is_not_physical_authority_claim_ledger.md",
+        "bytes": 4946,
+        "sha256": "f7b7e374a9464972de1ed32209665669dbabd729e608a25ac6a7d397920ab8b7"
+      },
+      {
+        "path": "representation_abundance_is_not_physical_authority_math_spine.json",
+        "bytes": 28776,
+        "sha256": "2f1c3d50bf4fe6bd993d50ec4ffc71a704948704d0f1d2ffbb186f9fa1fc0bd8"
+      },
+      {
+        "path": "representation_abundance_is_not_physical_authority_math_spine.md",
+        "bytes": 20174,
+        "sha256": "b635c8dddda7be06f68a4a756454037a6c6b39265221849c12ab475a2ae4db22"
+      },
+      {
+        "path": "scripts/build_paper_artifacts.py",
+        "bytes": 464,
+        "sha256": "e12376c9084b79d342b7e16897de5495c4842a74174d1e2e3ebfb97850c248b7"
+      },
+      {
+        "path": "scripts/build_pdf.py",
+        "bytes": 236,
+        "sha256": "91e390fcd15c1617e7940c744ed37e10b817a243a25daf75ab86e208c2e49c27"
+      },
+      {
+        "path": "scripts/obstruction-preamble.tex",
+        "bytes": 1222,
+        "sha256": "ed5d87bba8765044eac64fd0c67cbc510f595320f2805134ed1d50b305aec3f6"
+      },
+      {
+        "path": "scripts/paper_spine.py",
+        "bytes": 22665,
+        "sha256": "d3928c3be21b8b92439a3070a7346ea8916e16dbd15966022249776c9d37f33f"
+      },
+      {
+        "path": "scripts/regen_sha256sums.py",
+        "bytes": 3108,
+        "sha256": "954fb289ae8d1d630d374a19db8fd21d8c9937c94684c11456181bc29ed2a462"
+      },
+      {
+        "path": "tools/rebuild_release.py",
+        "bytes": 14218,
+        "sha256": "82fb7330636940bb69a87a3113b55a72b3fc9d032d7f9d964f33357ddfda3e7c"
+      },
+      {
+        "path": "verify_deposit.py",
+        "bytes": 13344,
+        "sha256": "00af975cd9ff3df32a513d6124b0583f357f2f1a7c4f577e5f2d9863a07b0ced"
+      },
+      {
+        "path": "zenodo_metadata.json",
+        "bytes": 2038,
+        "sha256": "957572d93ca97ddf74db6cfc868af84cedfb8de9adff3b419deb66c91b27adc7"
+      }
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Regular files and safe relative paths",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Snapshot contains only regular files with canonical relative names; cache directories were pruned before descent."
+      },
+      {
+        "id": "A02",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Paths fit the declared Windows depth limit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "All audited absolute paths must fit 250 characters."
+      },
+      {
+        "id": "A03",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Canonical manuscript and release companions exist",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Missing/empty required files: []; scoped inventory: False; legacy claim ledgers: 1; change log required."
+      },
+      {
+        "id": "A04",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Two-way manifest file sets agree",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared both complete file sets with the actual snapshot."
+      },
+      {
+        "id": "A05",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Every manifest digest matches current bytes",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Checksum mismatches or missing files: []"
+      },
+      {
+        "id": "A06",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Checksum manifests exclude themselves and outer archives",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "No self-reference or release ZIP is checksum payload."
+      },
+      {
+        "id": "A07",
+        "channel": "A",
+        "method": "static",
+        "requirement": "ZIP members are unique regular files matching the payload",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared unique regular ZIP member names, sizes and every byte with current payload."
+      },
+      {
+        "id": "A08",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Declared release version and date agree across available metadata",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared metadata version/date with manuscript, README and available citation/project versions."
+      },
+      {
+        "id": "B01",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Definitions, domains and hypotheses are mathematically adequate",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B02",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Proof steps establish the stated conclusions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B03",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Degenerate and adversarial mathematical cases were examined",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B04",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Evidence ceilings match all substantive claims",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B05",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Citations resolve to the claimed external works and support their use",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B06",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Limitations and open obligations remain explicit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "C01",
+        "channel": "C",
+        "method": "static",
+        "requirement": "Deposited PDF parses and contains pages",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Parsed 13 PDF pages; no visual judgment inferred."
+      },
+      {
+        "id": "C02",
+        "channel": "C",
+        "method": "static",
+        "requirement": "PDF text includes the declared title, version and date",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared normalized title/version/date with extracted PDF text; layout remains a review obligation."
+      },
+      {
+        "id": "C03",
+        "channel": "C",
+        "method": "static",
+        "requirement": "TeX source exists and avoids a generated maketitle block",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "TeX presence, title-command, missing-glyph log, and Markdown MD004/MD034 checks passed."
+      },
+      {
+        "id": "C04",
+        "channel": "C",
+        "method": "execution",
+        "requirement": "Current source regenerates the deposited publication content",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "C04",
+            "path": "/workspace/republication-2026-10-16/checks/003-render-final.txt",
+            "sha256": "3637dcd111c331504d7d8f278ca9608b8811f819d3734279fce9e70bf451cb25",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "C05",
+        "channel": "C",
+        "method": "review",
+        "requirement": "Every PDF page was visually inspected",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "C05",
+            "path": "/workspace/republication-2026-10-16/checks/003-visual.json",
+            "sha256": "a2d3eb469bcb7e2a7216564bb695b67a21854fd90a1ade420c7b2d55c8c26d5d",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "D01",
+        "channel": "D",
+        "method": "static",
+        "requirement": "Claim ledger has nonempty unique identifiers",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "14 ledger identifiers; checked nonempty uniqueness."
+      },
+      {
+        "id": "D02",
+        "channel": "D",
+        "method": "review",
+        "requirement": "Material claims and evidence map in both directions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "D03",
+        "channel": "D",
+        "method": "static",
+        "requirement": "Explicit pytest references resolve to local functions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Unresolved pytest references: []; inspected 2 references."
+      },
+      {
+        "id": "D04",
+        "channel": "D",
+        "method": "review",
+        "requirement": "Formal statements match prose and ledger scope",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "D05",
+        "channel": "D",
+        "method": "execution",
+        "requirement": "Advertised numerical metrics match actual collection and results",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E01",
+        "channel": "E",
+        "method": "static",
+        "requirement": "Python tests use the package code/tests location",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "2 named test files under code/tests; no execution inferred."
+      },
+      {
+        "id": "E02",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Named tests pass within bounded subprocess runs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "E02",
+            "path": "/workspace/republication-2026-10-16/checks/003-tests-final.txt",
+            "sha256": "683ee52bf6cdf7373ccbb30dcf7658b3419d5ed5f1b9514a8bfdad1cda82ad30",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "E03",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Runtime line and branch coverage meet the declared threshold",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E04",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Exact arithmetic and malformed inputs pass adversarial checks",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "E04",
+            "path": "/workspace/republication-2026-10-16/checks/003-witness-final.txt",
+            "sha256": "d7e3297fd837f71579dcb2fb64cb9efb146619c18520f54b36f22ad91d08632f",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "E05",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Certificate and verifier tamper attacks fail for intended reasons",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E06",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Declared lint and type gates pass",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E07",
+        "channel": "E",
+        "method": "static",
+        "requirement": "Pytest sources do not directly import notebook execution clients",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Direct notebook-client imports in test sources: []; dynamic imports require review."
+      },
+      {
+        "id": "E08",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Documented installation and imports work in isolation",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "F01",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Notebook JSON has supported cell structure",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F02",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Stored code cells have execution counts and no error outputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F03",
+        "channel": "F",
+        "method": "execution",
+        "requirement": "Fresh replay matches deposited notebook outputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F04",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Notebook code has no machine-specific absolute user paths",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F05",
+        "channel": "F",
+        "method": "execution",
+        "requirement": "Notebooks execute independently with the declared interpreter",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "G01",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Claimed Lean project has one local top-level Lake configuration",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Local Lake configurations: ['lean4/lakefile.lean']"
+      },
+      {
+        "id": "G02",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Lean toolchain is pinned to a version or commit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Pinned toolchain: 'leanprover/lean4:v4.33.1'"
+      },
+      {
+        "id": "G03",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Lean source scan finds no unresolved proof escape hatches",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Potential proof escape hatches: []; lexical scan is not a kernel check."
+      },
+      {
+        "id": "G04",
+        "channel": "G",
+        "method": "execution",
+        "requirement": "The pinned Lean project actually builds",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "G04",
+            "path": "/workspace/republication-2026-10-16/checks/003-deposit-final.txt",
+            "sha256": "1e5409f656ff64281b7f76c19c6a2d894988bf94c255d07b26f863aadcf559b5",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "G05",
+        "channel": "G",
+        "method": "static",
+        "requirement": "A nonempty axiom report excludes platform target triples",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Checked report presence and absence of target triples; actual build/census provenance remains a separate obligation."
+      },
+      {
+        "id": "G06",
+        "channel": "G",
+        "method": "review",
+        "requirement": "Actual theorem census and imported axioms match supported claims",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "G06",
+            "path": "/workspace/republication-2026-10-16/checks/003-lean-final.txt",
+            "sha256": "4d61ee9a588dffac5c278ce1c0a71815e42128469b6f263353b953fc37cf1a06",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "H01",
+        "channel": "H",
+        "method": "static",
+        "requirement": "README supplies local verification instructions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "README contains a local verification command; execution and completeness require replay."
+      },
+      {
+        "id": "H02",
+        "channel": "H",
+        "method": "review",
+        "requirement": "Command evidence is current and bound to exact reviewed inputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "H03",
+        "channel": "H",
+        "method": "execution",
+        "requirement": "Clean archive extraction reproduces the claimed workflow",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "H03",
+            "path": "/workspace/republication-2026-10-16/checks/003-extracted-release.txt",
+            "sha256": "5f970cb2289290dc3af17c7b6922ee5f3dfbe75d5ba709677777e10c2a8296d6",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "H04",
+        "channel": "H",
+        "method": "static",
+        "requirement": "Release bytes remain unchanged throughout this audit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Recomputed complete snapshot after inspection; compared path/size/digest identity."
+      },
+      {
+        "id": "H05",
+        "channel": "H",
+        "method": "static",
+        "requirement": "Payload excludes empty placeholders and internal review dossiers",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Internal dossier/placeholder/forbidden envelope paths: []"
+      },
+      {
+        "id": "I01",
+        "channel": "I",
+        "method": "static",
+        "requirement": "Publication metadata has the required identity fields",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Required identity fields and named creators exist; external record identity is not inferred."
+      },
+      {
+        "id": "I02",
+        "channel": "I",
+        "method": "static",
+        "requirement": "License artifacts exist for the declared distribution",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "License artifacts exist; no legal or external authorization judgment is inferred."
+      },
+      {
+        "id": "I03",
+        "channel": "I",
+        "method": "review",
+        "requirement": "Actual DOI and version/concept relationships are established",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "I04",
+        "channel": "I",
+        "method": "authorization",
+        "requirement": "Explicit author publication authorization is present",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent authorization evidence; file presence or a claimed PASS is insufficient."
+      }
+    ],
+    "counts": {
+      "PASS": 24,
+      "NOT_VERIFIED": 23,
+      "NOT_APPLICABLE": 5
+    },
+    "recorded_evidence": [
+      {
+        "check_id": "C04",
+        "path": "/workspace/republication-2026-10-16/checks/003-render-final.txt",
+        "sha256": "3637dcd111c331504d7d8f278ca9608b8811f819d3734279fce9e70bf451cb25",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "C05",
+        "path": "/workspace/republication-2026-10-16/checks/003-visual.json",
+        "sha256": "a2d3eb469bcb7e2a7216564bb695b67a21854fd90a1ade420c7b2d55c8c26d5d",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "E02",
+        "path": "/workspace/republication-2026-10-16/checks/003-tests-final.txt",
+        "sha256": "683ee52bf6cdf7373ccbb30dcf7658b3419d5ed5f1b9514a8bfdad1cda82ad30",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "E04",
+        "path": "/workspace/republication-2026-10-16/checks/003-witness-final.txt",
+        "sha256": "d7e3297fd837f71579dcb2fb64cb9efb146619c18520f54b36f22ad91d08632f",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "G04",
+        "path": "/workspace/republication-2026-10-16/checks/003-deposit-final.txt",
+        "sha256": "1e5409f656ff64281b7f76c19c6a2d894988bf94c255d07b26f863aadcf559b5",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "G06",
+        "path": "/workspace/republication-2026-10-16/checks/003-lean-final.txt",
+        "sha256": "4d61ee9a588dffac5c278ce1c0a71815e42128469b6f263353b953fc37cf1a06",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "H03",
+        "path": "/workspace/republication-2026-10-16/checks/003-extracted-release.txt",
+        "sha256": "5f970cb2289290dc3af17c7b6922ee5f3dfbe75d5ba709677777e10c2a8296d6",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      }
+    ],
+    "errors": [],
+    "status": "BLOCKED",
+    "verdict": "NOT READY FOR ZENODO REPUBLICATION",
+    "authority_effect": "None",
+    "limitations": [
+      "Static PASS establishes only its named predicate.",
+      "Imported reports and PASS fields are provenance, never independently verified execution or proof.",
+      "Semantic, execution and authorization obligations need separate independent assessment."
+    ]
+  },
+  "004": {
+    "catalog_version": "omega.paper-republication-checklist.v1",
+    "catalog_origin": "new enumeration derived from canonical A-I obligations",
+    "snapshot_sha256": "0a5526bf5ea98d75edffb6e19ceb5eccb8b7f3f78dee776fa0a0da6ab0dee8e0",
+    "files": [
+      {
+        "path": "004_role_non_impersonation_and_authority_preservation_2026-10-16.zip",
+        "bytes": 775131,
+        "sha256": "ee22220ad6784da939ebaf64030c1e4e4603ba5effb9dcb78d8866bb6106a7c8"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 18656,
+        "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+      },
+      {
+        "path": "LICENSE-CODE",
+        "bytes": 11365,
+        "sha256": "f086d8b497436fdabed578da37f2cfc4a014ed5d2f06f28f8f4ca2aa86d6dccd"
+      },
+      {
+        "path": "MANIFEST.sha256",
+        "bytes": 5636,
+        "sha256": "9baca89da6cc398f029894a600ced5391ee336cc878819867cc04c92a9959bd1"
+      },
+      {
+        "path": "README.md",
+        "bytes": 4438,
+        "sha256": "15a9c34fd3a6598d535e2eef87f262061ef6ba9462c686d5f7a92c2ee80a8ef3"
+      },
+      {
+        "path": "REVIEW_SCOPE.md",
+        "bytes": 2122,
+        "sha256": "a5a3d9c02f4fe4aefc425e3270723e4ba5c71086108227cd8e368651d10b0e45"
+      },
+      {
+        "path": "SHA256SUMS",
+        "bytes": 5718,
+        "sha256": "873c2b7c386164bb6dc85020bd6769994f28c566082d75b87c8594eab7e613c5"
+      },
+      {
+        "path": "code/adversarial_benchmark.py",
+        "bytes": 23049,
+        "sha256": "2c3d1ac3c47e28c6b9bd981dc1f8b07d5672735dd7ccc012e79c3185c526efc3"
+      },
+      {
+        "path": "code/classifier.py",
+        "bytes": 16777,
+        "sha256": "2e8a0850ca4f266873bbfd5ffa3f9df1964a289a50479165460abf1bcd7002a3"
+      },
+      {
+        "path": "code/cochain_example.py",
+        "bytes": 5231,
+        "sha256": "be58b517aa2db856ee9954ca021899bf08a3001cd6fe8d4ce6a70d53a1b38769"
+      },
+      {
+        "path": "code/deposit_paths.py",
+        "bytes": 4093,
+        "sha256": "671093a88a2d8e99d6666b3dfce1c52a896fd952afe5595007a3234bf3afc3c8"
+      },
+      {
+        "path": "code/models.py",
+        "bytes": 7328,
+        "sha256": "65ceceefd7343d990afd85d740d7671f67d20b8e1b10e50c2f35b3be5a0fc79d"
+      },
+      {
+        "path": "code/pipeline.py",
+        "bytes": 2886,
+        "sha256": "25bb097531546501b25e0a47c3085ca31fa9aa83cf82b40b107ea72413f12db2"
+      },
+      {
+        "path": "code/proved_rows.py",
+        "bytes": 5710,
+        "sha256": "750d235d8e5e0ed4e9d75da90196ec3d22fdd556512d6241e629982bb923de8f"
+      },
+      {
+        "path": "code/reproduce_proved.py",
+        "bytes": 247,
+        "sha256": "05e61305f296707c1f85b5f03a3b90522f8cc75943b725b1880888f2779a1bbe"
+      },
+      {
+        "path": "code/shadow.py",
+        "bytes": 3825,
+        "sha256": "42fff208d6392e7c5852720db0ed50697631e01f293c0ca92988b72a21921c8c"
+      },
+      {
+        "path": "code/tests/test_adversarial_benchmark.py",
+        "bytes": 7492,
+        "sha256": "46ac4a72559d3bf2ee6c64cdf1f63ad86a133aeff0af0afc11c277b507d4677f"
+      },
+      {
+        "path": "code/tests/test_cochain_worked_example.py",
+        "bytes": 4520,
+        "sha256": "6d7cc2963b3264a5828872fe540e8b705cb468b24ddb0dce614927adb401bab7"
+      },
+      {
+        "path": "code/tests/test_finite_shadow.py",
+        "bytes": 3462,
+        "sha256": "9957b03b132d5b85f8a59b24525ec90a684bae905e5863f4bc52e5d9375fb492"
+      },
+      {
+        "path": "code/tests/test_pipeline.py",
+        "bytes": 5089,
+        "sha256": "31f5187e781f0a322a096743fbbba3612de225be693cc65b4ad14bef9fdab4d2"
+      },
+      {
+        "path": "code/tests/test_proved_rows.py",
+        "bytes": 1058,
+        "sha256": "b0f7af0fc4e59975ae96a7b6a961f854b9dc65f4d077541e123b7e243cf9fa96"
+      },
+      {
+        "path": "code/tests/test_residual_honesty.py",
+        "bytes": 6495,
+        "sha256": "f62278d39aa45eaf702c719ca1c2b0d72b6617a65ba01c4cc34f5b013efe69d0"
+      },
+      {
+        "path": "code/tests/test_reviewer_authority_regressions.py",
+        "bytes": 10218,
+        "sha256": "9ec5555ed375c86ac9ac69cc305b753620b6cf1854af68703fd56135c92ab7c3"
+      },
+      {
+        "path": "code/tests/test_role_collapse.py",
+        "bytes": 2579,
+        "sha256": "5b1f97b191c8141f209b1c6a9ae4322e1a2187c9fc3552b5efdb74d857b0e071"
+      },
+      {
+        "path": "code/verify_witnesses.py",
+        "bytes": 1476,
+        "sha256": "958eadfc92ac856bd389dfcd61a63a2bbe72c9bdc7be9049be6c045f68261cbc"
+      },
+      {
+        "path": "docs/descriptions.md",
+        "bytes": 2478,
+        "sha256": "f2dc8dc7067609bb9b50d573fa6baee3c88019bd3092343ca1fcd91f0776301e"
+      },
+      {
+        "path": "docs/equation_locations.json",
+        "bytes": 56364,
+        "sha256": "a8eb14e830a13974fd037891018074c11f56a1acea9fdfdc5b4e12e6b77de571"
+      },
+      {
+        "path": "docs/keywords.md",
+        "bytes": 261,
+        "sha256": "c59a6b22192eb8460daf1ed403cab23c43311eb24fbade67618525f6133674e6"
+      },
+      {
+        "path": "docs/paper_inventory.json",
+        "bytes": 2440547,
+        "sha256": "6353fd676548bd3875688ed9cd9d8e1a3bd6dbae622d87129fd36cbbfecc7269"
+      },
+      {
+        "path": "docs/quick_start.md",
+        "bytes": 228,
+        "sha256": "83ee365eca9292ed0ad7a82b414f12e0bf6ba554ffba65378c34ff68ff34099e"
+      },
+      {
+        "path": "docs/references.md",
+        "bytes": 1794,
+        "sha256": "4987297eca04e79148108118b9e3406138811976b1acf82225d451e10ee91a38"
+      },
+      {
+        "path": "docs/render_receipt.json",
+        "bytes": 1404,
+        "sha256": "946573b6ae415638056d69634f36eed808bc0a3d0c4175f210e3ae9ac828ed91"
+      },
+      {
+        "path": "docs/rendered_text.txt",
+        "bytes": 39372,
+        "sha256": "41016199ec25f3d9f02e3b19e92e5f796a871ae66a80f66345169b187888ed7b"
+      },
+      {
+        "path": "docs/witnesses/check_receipt.json",
+        "bytes": 623,
+        "sha256": "fdb02ffe291d11c09522cc819da9b78033ea080d54b2659399908a1f2fbd59b0"
+      },
+      {
+        "path": "docs/witnesses/cycle_certificates.json",
+        "bytes": 792,
+        "sha256": "30d55de5be49ba98bac422762250c1820712a200523ea2a411bca0f4cb3f1622"
+      },
+      {
+        "path": "lean4/AuthorityDescent.lean",
+        "bytes": 4912,
+        "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5"
+      },
+      {
+        "path": "lean4/AuthorityResidual.lean",
+        "bytes": 5591,
+        "sha256": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278"
+      },
+      {
+        "path": "lean4/Census.lean",
+        "bytes": 1264,
+        "sha256": "a9626b995bde7770e2239dfe21a5f8e8a62773593321a0297da3819cbe6ef529"
+      },
+      {
+        "path": "lean4/ExceptionPipeline.lean",
+        "bytes": 5734,
+        "sha256": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0"
+      },
+      {
+        "path": "lean4/QuotientBoundary.lean",
+        "bytes": 5201,
+        "sha256": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5"
+      },
+      {
+        "path": "lean4/RoleFailure.lean",
+        "bytes": 5376,
+        "sha256": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26"
+      },
+      {
+        "path": "lean4/axiom_report.txt",
+        "bytes": 1473,
+        "sha256": "23a0945b4708b16bad371a316b2d301e47df541a426909f232456cf6e862dc45"
+      },
+      {
+        "path": "lean4/lake-manifest.json",
+        "bytes": 154,
+        "sha256": "c0bc5f373741931f089bd68b1037aa1e3421cb05c6fd5ff1c6d2e01d47868085"
+      },
+      {
+        "path": "lean4/lakefile.lean",
+        "bytes": 295,
+        "sha256": "bfdd8609a6943ae5b81c0c5f35eff1c092fbef8af18384d35939ac1de13db382"
+      },
+      {
+        "path": "lean4/lean-toolchain",
+        "bytes": 25,
+        "sha256": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 846,
+        "sha256": "0eaf47696ba04d18fa5cca04ea64bc1dfdaf03f5599f868db24073e89723b02b"
+      },
+      {
+        "path": "role_non_impersonation_and_authority_preservation.md",
+        "bytes": 35435,
+        "sha256": "4958c0cf55c9408e182ff2530d221b641a86bb06eae59b00b9735f2623dc1275"
+      },
+      {
+        "path": "role_non_impersonation_and_authority_preservation.pdf",
+        "bytes": 131767,
+        "sha256": "0456399a6b414fb45183e6cfc2a3c45e1836a9547e66b8837d2e15160936a83f"
+      },
+      {
+        "path": "role_non_impersonation_and_authority_preservation.tex",
+        "bytes": 57023,
+        "sha256": "bd9ae4d428d6e0ebd3fc3fa249ed27b18a37ba52039c23ce8753ff8cda5a824d"
+      },
+      {
+        "path": "role_non_impersonation_and_authority_preservation.txt",
+        "bytes": 39106,
+        "sha256": "05876734bb35e5276c85dbdc1df846837cf84ace9baaa1dcd765b45fc006d88f"
+      },
+      {
+        "path": "role_non_impersonation_and_authority_preservation_change_log.md",
+        "bytes": 9664,
+        "sha256": "77955accc170e3c1451721730064e7d5d99656bd9ac689dfcf63f80f4e28e312"
+      },
+      {
+        "path": "role_non_impersonation_and_authority_preservation_claim_ledger.md",
+        "bytes": 7628,
+        "sha256": "56109ad2c9e2b2ff81555b394739eafef1b5e9e85ef6f148f51e89010baa4e88"
+      },
+      {
+        "path": "role_non_impersonation_and_authority_preservation_math_spine.json",
+        "bytes": 18064,
+        "sha256": "f6f5ab018844532ba6a753ffa488967de0372ed984e0117b49dcaf4a26233940"
+      },
+      {
+        "path": "role_non_impersonation_and_authority_preservation_math_spine.md",
+        "bytes": 14221,
+        "sha256": "5c5a143f669ab1b7337ef04d72d4d7b30f8b9a558a0c0c0ad413cdaf39cff857"
+      },
+      {
+        "path": "scripts/build_paper_artifacts.py",
+        "bytes": 464,
+        "sha256": "e12376c9084b79d342b7e16897de5495c4842a74174d1e2e3ebfb97850c248b7"
+      },
+      {
+        "path": "scripts/build_pdf.py",
+        "bytes": 236,
+        "sha256": "91e390fcd15c1617e7940c744ed37e10b817a243a25daf75ab86e208c2e49c27"
+      },
+      {
+        "path": "scripts/obstruction-preamble.tex",
+        "bytes": 1225,
+        "sha256": "3b9f69b91e9cc5d080243e0efdffddd2a0e8630cc1cf8b34fa4cf739ab9e545e"
+      },
+      {
+        "path": "scripts/paper_spine.py",
+        "bytes": 22665,
+        "sha256": "d3928c3be21b8b92439a3070a7346ea8916e16dbd15966022249776c9d37f33f"
+      },
+      {
+        "path": "scripts/regen_sha256sums.py",
+        "bytes": 3108,
+        "sha256": "954fb289ae8d1d630d374a19db8fd21d8c9937c94684c11456181bc29ed2a462"
+      },
+      {
+        "path": "tools/rebuild_release.py",
+        "bytes": 14370,
+        "sha256": "fa455e5e823f2119ec970eab821537357af66864b813b81abc8ce1c352d32054"
+      },
+      {
+        "path": "verify_deposit.py",
+        "bytes": 13340,
+        "sha256": "a79e6cfaa842ff71f2eb2b785cd2cd22c81f3eeea9184c8f4bbf07303a7a2c61"
+      },
+      {
+        "path": "zenodo_metadata.json",
+        "bytes": 2178,
+        "sha256": "6ba5b421afa63f318dfc25cfbea593537167e55778629d2ab8f02401d4e375c5"
+      }
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Regular files and safe relative paths",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Snapshot contains only regular files with canonical relative names; cache directories were pruned before descent."
+      },
+      {
+        "id": "A02",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Paths fit the declared Windows depth limit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "All audited absolute paths must fit 250 characters."
+      },
+      {
+        "id": "A03",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Canonical manuscript and release companions exist",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Missing/empty required files: []; scoped inventory: False; legacy claim ledgers: 1; change log required."
+      },
+      {
+        "id": "A04",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Two-way manifest file sets agree",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared both complete file sets with the actual snapshot."
+      },
+      {
+        "id": "A05",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Every manifest digest matches current bytes",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Checksum mismatches or missing files: []"
+      },
+      {
+        "id": "A06",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Checksum manifests exclude themselves and outer archives",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "No self-reference or release ZIP is checksum payload."
+      },
+      {
+        "id": "A07",
+        "channel": "A",
+        "method": "static",
+        "requirement": "ZIP members are unique regular files matching the payload",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared unique regular ZIP member names, sizes and every byte with current payload."
+      },
+      {
+        "id": "A08",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Declared release version and date agree across available metadata",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared metadata version/date with manuscript, README and available citation/project versions."
+      },
+      {
+        "id": "B01",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Definitions, domains and hypotheses are mathematically adequate",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B02",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Proof steps establish the stated conclusions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B03",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Degenerate and adversarial mathematical cases were examined",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B04",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Evidence ceilings match all substantive claims",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B05",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Citations resolve to the claimed external works and support their use",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B06",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Limitations and open obligations remain explicit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "C01",
+        "channel": "C",
+        "method": "static",
+        "requirement": "Deposited PDF parses and contains pages",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Parsed 12 PDF pages; no visual judgment inferred."
+      },
+      {
+        "id": "C02",
+        "channel": "C",
+        "method": "static",
+        "requirement": "PDF text includes the declared title, version and date",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared normalized title/version/date with extracted PDF text; layout remains a review obligation."
+      },
+      {
+        "id": "C03",
+        "channel": "C",
+        "method": "static",
+        "requirement": "TeX source exists and avoids a generated maketitle block",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "TeX presence, title-command, missing-glyph log, and Markdown MD004/MD034 checks passed."
+      },
+      {
+        "id": "C04",
+        "channel": "C",
+        "method": "execution",
+        "requirement": "Current source regenerates the deposited publication content",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "C04",
+            "path": "/workspace/republication-2026-10-16/checks/004-render-final.txt",
+            "sha256": "43f3233b91c6370c4cd22a4502442c47904921626627864c04383a2ab5ed4aa2",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "C05",
+        "channel": "C",
+        "method": "review",
+        "requirement": "Every PDF page was visually inspected",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "C05",
+            "path": "/workspace/republication-2026-10-16/checks/004-visual.json",
+            "sha256": "cc0a20206bd7de1bf846e7de884f68c73364ab1493e0d9815c9798269c58a62d",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "D01",
+        "channel": "D",
+        "method": "static",
+        "requirement": "Claim ledger has nonempty unique identifiers",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "14 ledger identifiers; checked nonempty uniqueness."
+      },
+      {
+        "id": "D02",
+        "channel": "D",
+        "method": "review",
+        "requirement": "Material claims and evidence map in both directions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "D03",
+        "channel": "D",
+        "method": "static",
+        "requirement": "Explicit pytest references resolve to local functions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Unresolved pytest references: []; inspected 3 references."
+      },
+      {
+        "id": "D04",
+        "channel": "D",
+        "method": "review",
+        "requirement": "Formal statements match prose and ledger scope",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "D05",
+        "channel": "D",
+        "method": "execution",
+        "requirement": "Advertised numerical metrics match actual collection and results",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E01",
+        "channel": "E",
+        "method": "static",
+        "requirement": "Python tests use the package code/tests location",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "8 named test files under code/tests; no execution inferred."
+      },
+      {
+        "id": "E02",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Named tests pass within bounded subprocess runs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "E02",
+            "path": "/workspace/republication-2026-10-16/checks/004-tests-final.txt",
+            "sha256": "585ba7ebdbb34ac2308bbe942037209cdbff5bcf24a135baf012190c3def4f75",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "E03",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Runtime line and branch coverage meet the declared threshold",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E04",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Exact arithmetic and malformed inputs pass adversarial checks",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "E04",
+            "path": "/workspace/republication-2026-10-16/checks/004-witness-final.txt",
+            "sha256": "d7e3297fd837f71579dcb2fb64cb9efb146619c18520f54b36f22ad91d08632f",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "E05",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Certificate and verifier tamper attacks fail for intended reasons",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E06",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Declared lint and type gates pass",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E07",
+        "channel": "E",
+        "method": "static",
+        "requirement": "Pytest sources do not directly import notebook execution clients",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Direct notebook-client imports in test sources: []; dynamic imports require review."
+      },
+      {
+        "id": "E08",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Documented installation and imports work in isolation",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "F01",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Notebook JSON has supported cell structure",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F02",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Stored code cells have execution counts and no error outputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F03",
+        "channel": "F",
+        "method": "execution",
+        "requirement": "Fresh replay matches deposited notebook outputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F04",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Notebook code has no machine-specific absolute user paths",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F05",
+        "channel": "F",
+        "method": "execution",
+        "requirement": "Notebooks execute independently with the declared interpreter",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "G01",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Claimed Lean project has one local top-level Lake configuration",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Local Lake configurations: ['lean4/lakefile.lean']"
+      },
+      {
+        "id": "G02",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Lean toolchain is pinned to a version or commit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Pinned toolchain: 'leanprover/lean4:v4.34.0'"
+      },
+      {
+        "id": "G03",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Lean source scan finds no unresolved proof escape hatches",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Potential proof escape hatches: []; lexical scan is not a kernel check."
+      },
+      {
+        "id": "G04",
+        "channel": "G",
+        "method": "execution",
+        "requirement": "The pinned Lean project actually builds",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "G04",
+            "path": "/workspace/republication-2026-10-16/checks/004-deposit-final.txt",
+            "sha256": "0595e6b741e27d84c44deeb3f3f49185441366cc7adf2c074bb175e6cbccb832",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "G05",
+        "channel": "G",
+        "method": "static",
+        "requirement": "A nonempty axiom report excludes platform target triples",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Checked report presence and absence of target triples; actual build/census provenance remains a separate obligation."
+      },
+      {
+        "id": "G06",
+        "channel": "G",
+        "method": "review",
+        "requirement": "Actual theorem census and imported axioms match supported claims",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "G06",
+            "path": "/workspace/republication-2026-10-16/checks/004-lean-final.txt",
+            "sha256": "22ab47afd03f009180e112207e01cd07266729870dcca6227d7d3792edfe80a2",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "H01",
+        "channel": "H",
+        "method": "static",
+        "requirement": "README supplies local verification instructions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "README contains a local verification command; execution and completeness require replay."
+      },
+      {
+        "id": "H02",
+        "channel": "H",
+        "method": "review",
+        "requirement": "Command evidence is current and bound to exact reviewed inputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "H03",
+        "channel": "H",
+        "method": "execution",
+        "requirement": "Clean archive extraction reproduces the claimed workflow",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "H03",
+            "path": "/workspace/republication-2026-10-16/checks/004-extracted-release.txt",
+            "sha256": "7e667fc71f6345cbc0b25a784afd2324f7fc5a2416677115bae732bcb1a46300",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "H04",
+        "channel": "H",
+        "method": "static",
+        "requirement": "Release bytes remain unchanged throughout this audit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Recomputed complete snapshot after inspection; compared path/size/digest identity."
+      },
+      {
+        "id": "H05",
+        "channel": "H",
+        "method": "static",
+        "requirement": "Payload excludes empty placeholders and internal review dossiers",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Internal dossier/placeholder/forbidden envelope paths: []"
+      },
+      {
+        "id": "I01",
+        "channel": "I",
+        "method": "static",
+        "requirement": "Publication metadata has the required identity fields",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Required identity fields and named creators exist; external record identity is not inferred."
+      },
+      {
+        "id": "I02",
+        "channel": "I",
+        "method": "static",
+        "requirement": "License artifacts exist for the declared distribution",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "License artifacts exist; no legal or external authorization judgment is inferred."
+      },
+      {
+        "id": "I03",
+        "channel": "I",
+        "method": "review",
+        "requirement": "Actual DOI and version/concept relationships are established",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "I04",
+        "channel": "I",
+        "method": "authorization",
+        "requirement": "Explicit author publication authorization is present",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent authorization evidence; file presence or a claimed PASS is insufficient."
+      }
+    ],
+    "counts": {
+      "PASS": 24,
+      "NOT_VERIFIED": 23,
+      "NOT_APPLICABLE": 5
+    },
+    "recorded_evidence": [
+      {
+        "check_id": "C04",
+        "path": "/workspace/republication-2026-10-16/checks/004-render-final.txt",
+        "sha256": "43f3233b91c6370c4cd22a4502442c47904921626627864c04383a2ab5ed4aa2",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "C05",
+        "path": "/workspace/republication-2026-10-16/checks/004-visual.json",
+        "sha256": "cc0a20206bd7de1bf846e7de884f68c73364ab1493e0d9815c9798269c58a62d",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "E02",
+        "path": "/workspace/republication-2026-10-16/checks/004-tests-final.txt",
+        "sha256": "585ba7ebdbb34ac2308bbe942037209cdbff5bcf24a135baf012190c3def4f75",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "E04",
+        "path": "/workspace/republication-2026-10-16/checks/004-witness-final.txt",
+        "sha256": "d7e3297fd837f71579dcb2fb64cb9efb146619c18520f54b36f22ad91d08632f",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "G04",
+        "path": "/workspace/republication-2026-10-16/checks/004-deposit-final.txt",
+        "sha256": "0595e6b741e27d84c44deeb3f3f49185441366cc7adf2c074bb175e6cbccb832",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "G06",
+        "path": "/workspace/republication-2026-10-16/checks/004-lean-final.txt",
+        "sha256": "22ab47afd03f009180e112207e01cd07266729870dcca6227d7d3792edfe80a2",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "H03",
+        "path": "/workspace/republication-2026-10-16/checks/004-extracted-release.txt",
+        "sha256": "7e667fc71f6345cbc0b25a784afd2324f7fc5a2416677115bae732bcb1a46300",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      }
+    ],
+    "errors": [],
+    "status": "BLOCKED",
+    "verdict": "NOT READY FOR ZENODO REPUBLICATION",
+    "authority_effect": "None",
+    "limitations": [
+      "Static PASS establishes only its named predicate.",
+      "Imported reports and PASS fields are provenance, never independently verified execution or proof.",
+      "Semantic, execution and authorization obligations need separate independent assessment."
+    ]
+  },
+  "005": {
+    "catalog_version": "omega.paper-republication-checklist.v1",
+    "catalog_origin": "new enumeration derived from canonical A-I obligations",
+    "snapshot_sha256": "1445df3a07b48e7b880641ca782084472bb07db073d8634e20bf0ad62565e2b3",
+    "files": [
+      {
+        "path": "005_the_authority_gap_2026-10-16.zip",
+        "bytes": 427669,
+        "sha256": "f19700b12b65a80a48721c488d10ab2bd69dea4929a668a933847296422476cb"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 18656,
+        "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+      },
+      {
+        "path": "LICENSE-CODE",
+        "bytes": 11347,
+        "sha256": "dd34e7cd31897051ac37dc4f90708b1f120c778c6261c057122a47c9c050f338"
+      },
+      {
+        "path": "MANIFEST.sha256",
+        "bytes": 4613,
+        "sha256": "3e6aac25c671431a0ea3baa7034e9f87c6539fc7436a156a391c431d64e60675"
+      },
+      {
+        "path": "README.md",
+        "bytes": 4819,
+        "sha256": "01a8da5966984614c5d4774c15eb7873fe5a26479fccb8c9cd70bc8bf1ea4025"
+      },
+      {
+        "path": "SHA256SUMS",
+        "bytes": 4695,
+        "sha256": "78f5be298779e3802a68dbe885b9b738824bae01165c629f784cd158258bac37"
+      },
+      {
+        "path": "code/__init__.py",
+        "bytes": 30,
+        "sha256": "d80892e8b6ee792b63cfb437f32776d144aaf229173e79f6c0a7c53a9cb1c0cd"
+      },
+      {
+        "path": "code/deposit_paths.py",
+        "bytes": 4029,
+        "sha256": "37c4f3b5da608d38bffd5315ef73a79e066d2fd96b219325e818941e1b3dac62"
+      },
+      {
+        "path": "code/mod_authority_gap_core.py",
+        "bytes": 22351,
+        "sha256": "be5e7f467a52daf50091b9b2a57944c83473233214fe090d8ba228e99dd06e37"
+      },
+      {
+        "path": "code/proved_rows.py",
+        "bytes": 3667,
+        "sha256": "9e658687b5e8b510813b5f22091112e33595804fe24da352436d8156bd951f37"
+      },
+      {
+        "path": "code/reproduce_proved.py",
+        "bytes": 247,
+        "sha256": "05e61305f296707c1f85b5f03a3b90522f8cc75943b725b1880888f2779a1bbe"
+      },
+      {
+        "path": "code/tests/__init__.py",
+        "bytes": 31,
+        "sha256": "2955b67ebdd6a894482f8bf3b0c7583add42e31131ab3ca20794d6670074ad0e"
+      },
+      {
+        "path": "code/tests/test_authority_gap.py",
+        "bytes": 22300,
+        "sha256": "a58fd050a0e77f438c1ca7c0be0b03808aafa4bcbe2206fe6819132f3162f3f8"
+      },
+      {
+        "path": "code/tests/test_composition_boundary.py",
+        "bytes": 759,
+        "sha256": "e9e6c3677ce811530a63109c4912dd54d6af4d8201ddabcf26f64684b6deb73f"
+      },
+      {
+        "path": "code/tests/test_proved_rows.py",
+        "bytes": 979,
+        "sha256": "aa8fce3ba6f64809a8d98d66d0d8b9799c9f894233642006fce3da9b1bc7ec92"
+      },
+      {
+        "path": "code/verify_witnesses.py",
+        "bytes": 1476,
+        "sha256": "958eadfc92ac856bd389dfcd61a63a2bbe72c9bdc7be9049be6c045f68261cbc"
+      },
+      {
+        "path": "docs/claim_review_summary.json",
+        "bytes": 529,
+        "sha256": "933b0c4939bc3b7e6aef52f7003ae0943149401ec51c28719348b7dfe280937f"
+      },
+      {
+        "path": "docs/claim_reviews.json",
+        "bytes": 1724,
+        "sha256": "a6c3d6a0982d3bf3a970e68523c1a260391af71e46265e2e6a1e2cfcd7e5f0a4"
+      },
+      {
+        "path": "docs/descriptions.md",
+        "bytes": 2690,
+        "sha256": "179d42ddaf1b7095f6b77f26f87215f1ea0fd48b381d488c94eb56a50b53e854"
+      },
+      {
+        "path": "docs/equation_locations.json",
+        "bytes": 19496,
+        "sha256": "79ead6bc8aabb73b8afadf233feb3f17a54fbf11ee91052ee4f3d38c4dabdfc9"
+      },
+      {
+        "path": "docs/formalization_map.json",
+        "bytes": 2068,
+        "sha256": "22bd36c4a5ba5bfbc970dffb202011e151d678b28a584931021982b5820c945f"
+      },
+      {
+        "path": "docs/keywords.md",
+        "bytes": 477,
+        "sha256": "e490878f2765199fe14d7d07e092056f0e0a9a26119604eb080130dc72bf70b9"
+      },
+      {
+        "path": "docs/lean_claim_map.md",
+        "bytes": 3187,
+        "sha256": "77bb4ea52f96f53f3cab51396f938a197daeb7bc7f0735182fde3c8447cd18be"
+      },
+      {
+        "path": "docs/paper_inventory.json",
+        "bytes": 1314584,
+        "sha256": "cfb4e4b4d0fc027efba888486d6e85dd97c7343a2f0b1544a8c80b3ad3ff09f5"
+      },
+      {
+        "path": "docs/quick_start.md",
+        "bytes": 228,
+        "sha256": "83ee365eca9292ed0ad7a82b414f12e0bf6ba554ffba65378c34ff68ff34099e"
+      },
+      {
+        "path": "docs/references.md",
+        "bytes": 941,
+        "sha256": "37817af4b0fe92f11a4647b6c99237d0184b33ff859fce57f53bd36c061c9af0"
+      },
+      {
+        "path": "docs/render_receipt.json",
+        "bytes": 1275,
+        "sha256": "1bb1f5619492f47ff3b5f881cb69ea9ce6539fefeccd0272913b87051756480f"
+      },
+      {
+        "path": "docs/rendered_text.txt",
+        "bytes": 18730,
+        "sha256": "3ff4524d8e60636e22166e9d0e09511a76dfa66e1c521b1cf622c8f79aee390e"
+      },
+      {
+        "path": "docs/typed_claims.json",
+        "bytes": 924,
+        "sha256": "3d096d2e14c2d341bae1103fa1ab905343f79f98e0b6dd69b12cd820880e6bbf"
+      },
+      {
+        "path": "docs/witnesses/check_receipt.json",
+        "bytes": 623,
+        "sha256": "fdb02ffe291d11c09522cc819da9b78033ea080d54b2659399908a1f2fbd59b0"
+      },
+      {
+        "path": "docs/witnesses/cycle_certificates.json",
+        "bytes": 792,
+        "sha256": "30d55de5be49ba98bac422762250c1820712a200523ea2a411bca0f4cb3f1622"
+      },
+      {
+        "path": "lean4/AuthorityGap.lean",
+        "bytes": 4823,
+        "sha256": "94982201338429c18df28d814b25b2e31148d8a6cb41b5f9a483e71ef1630533"
+      },
+      {
+        "path": "lean4/Census.lean",
+        "bytes": 561,
+        "sha256": "60472badaa617cc21d39ee8ccdba0807fa56700d04efb74d5bf484884f721d44"
+      },
+      {
+        "path": "lean4/axiom_report.txt",
+        "bytes": 790,
+        "sha256": "8c45d0d040d4f612c1c8036749d0d908ba5d48bba61962c7441fd62b04725d2b"
+      },
+      {
+        "path": "lean4/lake-manifest.json",
+        "bytes": 145,
+        "sha256": "ac4b5bccd7d32bafb9aff88b3fa69f174eade3c61ef0805386053c333daaa432"
+      },
+      {
+        "path": "lean4/lakefile.lean",
+        "bytes": 177,
+        "sha256": "86b6c66e25ef1e2cfad9653dcd298f17424f618fdc77e4d5dd28e7738912dee7"
+      },
+      {
+        "path": "lean4/lean-toolchain",
+        "bytes": 25,
+        "sha256": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 747,
+        "sha256": "5b690d28852f034861a72cbd92214279c5b5f8f86e200427e36a8ee173f054e3"
+      },
+      {
+        "path": "scripts/build_paper_artifacts.py",
+        "bytes": 464,
+        "sha256": "e12376c9084b79d342b7e16897de5495c4842a74174d1e2e3ebfb97850c248b7"
+      },
+      {
+        "path": "scripts/build_pdf.py",
+        "bytes": 236,
+        "sha256": "91e390fcd15c1617e7940c744ed37e10b817a243a25daf75ab86e208c2e49c27"
+      },
+      {
+        "path": "scripts/obstruction-preamble.tex",
+        "bytes": 1203,
+        "sha256": "2c1270b5dd26ca0a7b61fbc1fb7a510c7103e31351d446ec87636ad0b750c5c1"
+      },
+      {
+        "path": "scripts/paper_spine.py",
+        "bytes": 22665,
+        "sha256": "d3928c3be21b8b92439a3070a7346ea8916e16dbd15966022249776c9d37f33f"
+      },
+      {
+        "path": "scripts/regen_sha256sums.py",
+        "bytes": 3116,
+        "sha256": "2ec060492be0f7af01f4bf2b719da5076af7e3a0858182282c274fbaefb0731f"
+      },
+      {
+        "path": "the_authority_gap.md",
+        "bytes": 17409,
+        "sha256": "af5e5afd4c70c6cc4588462ec5634fda11fe46345933cf45ecb651df2c6813b1"
+      },
+      {
+        "path": "the_authority_gap.pdf",
+        "bytes": 63099,
+        "sha256": "d89429c407f9d7a97bcca518af869e4bef23fd3ea3af42f3a6db8ad25a330359"
+      },
+      {
+        "path": "the_authority_gap.tex",
+        "bytes": 23937,
+        "sha256": "d5a042d9412766766ff88f43751a58ba0e2b9596b22217ecc3fd52fe52494a9c"
+      },
+      {
+        "path": "the_authority_gap.txt",
+        "bytes": 17311,
+        "sha256": "23b2297f9dc317852b1a2498e2f084c83317913c730398b653b9a50007f13653"
+      },
+      {
+        "path": "the_authority_gap_change_log.md",
+        "bytes": 9565,
+        "sha256": "fc9386d6878e82928f32da07d227811b535f38b684dffcf2ad5b6fd4d4a7399a"
+      },
+      {
+        "path": "the_authority_gap_claim_ledger.md",
+        "bytes": 4768,
+        "sha256": "ccf093f2c0ea13813ce4a3f9cff0492f5dc3ec44ed1a23cca091163cb203741b"
+      },
+      {
+        "path": "the_authority_gap_math_spine.json",
+        "bytes": 5944,
+        "sha256": "ad05e5c4af0cc772bf6afe1ead02ba9120e60c4b43bc103f926df33885218eb5"
+      },
+      {
+        "path": "the_authority_gap_math_spine.md",
+        "bytes": 5647,
+        "sha256": "3753be2234818b86daf4e89d28735d8cb942155c189f22bd9dd39f06bcec3677"
+      },
+      {
+        "path": "tools/rebuild_release.py",
+        "bytes": 14427,
+        "sha256": "564e80cb1e693826d48bec7c0568b3bad7bb2b8c3546d3f20f34c5404e6b4771"
+      },
+      {
+        "path": "verify_deposit.py",
+        "bytes": 10808,
+        "sha256": "c7b4f0f7c3365fba678089b0ddc14ae149dbb17611cd67f4d8c5d58a1d61d623"
+      },
+      {
+        "path": "zenodo_metadata.json",
+        "bytes": 2715,
+        "sha256": "376f30d420fa589c8ec520755751f8bd28727df5ba0d698f6a71b2c8be7b2ff8"
+      }
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Regular files and safe relative paths",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Snapshot contains only regular files with canonical relative names; cache directories were pruned before descent."
+      },
+      {
+        "id": "A02",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Paths fit the declared Windows depth limit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "All audited absolute paths must fit 250 characters."
+      },
+      {
+        "id": "A03",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Canonical manuscript and release companions exist",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Missing/empty required files: []; scoped inventory: False; legacy claim ledgers: 1; change log required."
+      },
+      {
+        "id": "A04",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Two-way manifest file sets agree",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared both complete file sets with the actual snapshot."
+      },
+      {
+        "id": "A05",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Every manifest digest matches current bytes",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Checksum mismatches or missing files: []"
+      },
+      {
+        "id": "A06",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Checksum manifests exclude themselves and outer archives",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "No self-reference or release ZIP is checksum payload."
+      },
+      {
+        "id": "A07",
+        "channel": "A",
+        "method": "static",
+        "requirement": "ZIP members are unique regular files matching the payload",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared unique regular ZIP member names, sizes and every byte with current payload."
+      },
+      {
+        "id": "A08",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Declared release version and date agree across available metadata",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared metadata version/date with manuscript, README and available citation/project versions."
+      },
+      {
+        "id": "B01",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Definitions, domains and hypotheses are mathematically adequate",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B02",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Proof steps establish the stated conclusions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B03",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Degenerate and adversarial mathematical cases were examined",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B04",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Evidence ceilings match all substantive claims",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B05",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Citations resolve to the claimed external works and support their use",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B06",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Limitations and open obligations remain explicit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "C01",
+        "channel": "C",
+        "method": "static",
+        "requirement": "Deposited PDF parses and contains pages",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Parsed 6 PDF pages; no visual judgment inferred."
+      },
+      {
+        "id": "C02",
+        "channel": "C",
+        "method": "static",
+        "requirement": "PDF text includes the declared title, version and date",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared normalized title/version/date with extracted PDF text; layout remains a review obligation."
+      },
+      {
+        "id": "C03",
+        "channel": "C",
+        "method": "static",
+        "requirement": "TeX source exists and avoids a generated maketitle block",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "TeX presence, title-command, missing-glyph log, and Markdown MD004/MD034 checks passed."
+      },
+      {
+        "id": "C04",
+        "channel": "C",
+        "method": "execution",
+        "requirement": "Current source regenerates the deposited publication content",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "C04",
+            "path": "/workspace/republication-2026-10-16/checks/005-render-final.txt",
+            "sha256": "83e34ee7bbed02cff7f18f940a0b79e12f54ee8210be86326d7dba1774782c46",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "C05",
+        "channel": "C",
+        "method": "review",
+        "requirement": "Every PDF page was visually inspected",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "C05",
+            "path": "/workspace/republication-2026-10-16/checks/005-visual.json",
+            "sha256": "f0702542c87c99cb92a3303aef89f1f4016c08d77034930bd5e5120b7a7f7211",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "D01",
+        "channel": "D",
+        "method": "static",
+        "requirement": "Claim ledger has nonempty unique identifiers",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "18 ledger identifiers; checked nonempty uniqueness."
+      },
+      {
+        "id": "D02",
+        "channel": "D",
+        "method": "review",
+        "requirement": "Material claims and evidence map in both directions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "D03",
+        "channel": "D",
+        "method": "static",
+        "requirement": "Explicit pytest references resolve to local functions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Unresolved pytest references: []; inspected 2 references."
+      },
+      {
+        "id": "D04",
+        "channel": "D",
+        "method": "review",
+        "requirement": "Formal statements match prose and ledger scope",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "D05",
+        "channel": "D",
+        "method": "execution",
+        "requirement": "Advertised numerical metrics match actual collection and results",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E01",
+        "channel": "E",
+        "method": "static",
+        "requirement": "Python tests use the package code/tests location",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "3 named test files under code/tests; no execution inferred."
+      },
+      {
+        "id": "E02",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Named tests pass within bounded subprocess runs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "E02",
+            "path": "/workspace/republication-2026-10-16/checks/005-tests-final.txt",
+            "sha256": "26ca6812d0ab770786368b6f0d55349a5cbf0c995e0041de3f37831f3f0f9cdb",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "E03",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Runtime line and branch coverage meet the declared threshold",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E04",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Exact arithmetic and malformed inputs pass adversarial checks",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "E04",
+            "path": "/workspace/republication-2026-10-16/checks/005-witness-final.txt",
+            "sha256": "d7e3297fd837f71579dcb2fb64cb9efb146619c18520f54b36f22ad91d08632f",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "E05",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Certificate and verifier tamper attacks fail for intended reasons",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E06",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Declared lint and type gates pass",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E07",
+        "channel": "E",
+        "method": "static",
+        "requirement": "Pytest sources do not directly import notebook execution clients",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Direct notebook-client imports in test sources: []; dynamic imports require review."
+      },
+      {
+        "id": "E08",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Documented installation and imports work in isolation",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "F01",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Notebook JSON has supported cell structure",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F02",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Stored code cells have execution counts and no error outputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F03",
+        "channel": "F",
+        "method": "execution",
+        "requirement": "Fresh replay matches deposited notebook outputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F04",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Notebook code has no machine-specific absolute user paths",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F05",
+        "channel": "F",
+        "method": "execution",
+        "requirement": "Notebooks execute independently with the declared interpreter",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "G01",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Claimed Lean project has one local top-level Lake configuration",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Local Lake configurations: ['lean4/lakefile.lean']"
+      },
+      {
+        "id": "G02",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Lean toolchain is pinned to a version or commit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Pinned toolchain: 'leanprover/lean4:v4.34.0'"
+      },
+      {
+        "id": "G03",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Lean source scan finds no unresolved proof escape hatches",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Potential proof escape hatches: []; lexical scan is not a kernel check."
+      },
+      {
+        "id": "G04",
+        "channel": "G",
+        "method": "execution",
+        "requirement": "The pinned Lean project actually builds",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "G04",
+            "path": "/workspace/republication-2026-10-16/checks/005-deposit-final.txt",
+            "sha256": "ac511461b02378fa8154be88c8ba0ada906bc1669e110577459b8f10138a05e9",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "G05",
+        "channel": "G",
+        "method": "static",
+        "requirement": "A nonempty axiom report excludes platform target triples",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Checked report presence and absence of target triples; actual build/census provenance remains a separate obligation."
+      },
+      {
+        "id": "G06",
+        "channel": "G",
+        "method": "review",
+        "requirement": "Actual theorem census and imported axioms match supported claims",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "G06",
+            "path": "/workspace/republication-2026-10-16/checks/005-lean-final.txt",
+            "sha256": "2ec4ecc1465a4148968b44e7a3ebbdcc76a9b6780cc1c6e3043ee8e35b5d56c4",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "H01",
+        "channel": "H",
+        "method": "static",
+        "requirement": "README supplies local verification instructions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "README contains a local verification command; execution and completeness require replay."
+      },
+      {
+        "id": "H02",
+        "channel": "H",
+        "method": "review",
+        "requirement": "Command evidence is current and bound to exact reviewed inputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "H03",
+        "channel": "H",
+        "method": "execution",
+        "requirement": "Clean archive extraction reproduces the claimed workflow",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "H03",
+            "path": "/workspace/republication-2026-10-16/checks/005-extracted-release.txt",
+            "sha256": "dfe1def20436a68005b0e15c2c1aca1d9b5d02a3f54b71ea9ad2554b713353a9",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "H04",
+        "channel": "H",
+        "method": "static",
+        "requirement": "Release bytes remain unchanged throughout this audit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Recomputed complete snapshot after inspection; compared path/size/digest identity."
+      },
+      {
+        "id": "H05",
+        "channel": "H",
+        "method": "static",
+        "requirement": "Payload excludes empty placeholders and internal review dossiers",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Internal dossier/placeholder/forbidden envelope paths: []"
+      },
+      {
+        "id": "I01",
+        "channel": "I",
+        "method": "static",
+        "requirement": "Publication metadata has the required identity fields",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Required identity fields and named creators exist; external record identity is not inferred."
+      },
+      {
+        "id": "I02",
+        "channel": "I",
+        "method": "static",
+        "requirement": "License artifacts exist for the declared distribution",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "License artifacts exist; no legal or external authorization judgment is inferred."
+      },
+      {
+        "id": "I03",
+        "channel": "I",
+        "method": "review",
+        "requirement": "Actual DOI and version/concept relationships are established",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "I04",
+        "channel": "I",
+        "method": "authorization",
+        "requirement": "Explicit author publication authorization is present",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent authorization evidence; file presence or a claimed PASS is insufficient."
+      }
+    ],
+    "counts": {
+      "PASS": 24,
+      "NOT_VERIFIED": 23,
+      "NOT_APPLICABLE": 5
+    },
+    "recorded_evidence": [
+      {
+        "check_id": "C04",
+        "path": "/workspace/republication-2026-10-16/checks/005-render-final.txt",
+        "sha256": "83e34ee7bbed02cff7f18f940a0b79e12f54ee8210be86326d7dba1774782c46",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "C05",
+        "path": "/workspace/republication-2026-10-16/checks/005-visual.json",
+        "sha256": "f0702542c87c99cb92a3303aef89f1f4016c08d77034930bd5e5120b7a7f7211",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "E02",
+        "path": "/workspace/republication-2026-10-16/checks/005-tests-final.txt",
+        "sha256": "26ca6812d0ab770786368b6f0d55349a5cbf0c995e0041de3f37831f3f0f9cdb",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "E04",
+        "path": "/workspace/republication-2026-10-16/checks/005-witness-final.txt",
+        "sha256": "d7e3297fd837f71579dcb2fb64cb9efb146619c18520f54b36f22ad91d08632f",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "G04",
+        "path": "/workspace/republication-2026-10-16/checks/005-deposit-final.txt",
+        "sha256": "ac511461b02378fa8154be88c8ba0ada906bc1669e110577459b8f10138a05e9",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "G06",
+        "path": "/workspace/republication-2026-10-16/checks/005-lean-final.txt",
+        "sha256": "2ec4ecc1465a4148968b44e7a3ebbdcc76a9b6780cc1c6e3043ee8e35b5d56c4",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "H03",
+        "path": "/workspace/republication-2026-10-16/checks/005-extracted-release.txt",
+        "sha256": "dfe1def20436a68005b0e15c2c1aca1d9b5d02a3f54b71ea9ad2554b713353a9",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      }
+    ],
+    "errors": [],
+    "status": "BLOCKED",
+    "verdict": "NOT READY FOR ZENODO REPUBLICATION",
+    "authority_effect": "None",
+    "limitations": [
+      "Static PASS establishes only its named predicate.",
+      "Imported reports and PASS fields are provenance, never independently verified execution or proof.",
+      "Semantic, execution and authorization obligations need separate independent assessment."
+    ]
+  },
+  "013": {
+    "catalog_version": "omega.paper-republication-checklist.v1",
+    "catalog_origin": "new enumeration derived from canonical A-I obligations",
+    "snapshot_sha256": "6e2818c6e98cbaf551b3a071f35adb48c847780560d1a54c055f1dff6101d805",
+    "files": [
+      {
+        "path": "013_operator_lifts_trace_metrics_and_representation_limits_2026-10-16.zip",
+        "bytes": 481229,
+        "sha256": "f18459074fb16e8cb163cbad8bb2f71f967711babead6bfcb94f7bf26143b2ca"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 18656,
+        "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+      },
+      {
+        "path": "LICENSE-CODE",
+        "bytes": 12462,
+        "sha256": "78647c2ac9815784cf2fa31fb4cd6aa75b65fdabe0ba44f32ad39c4ac71d0077"
+      },
+      {
+        "path": "MANIFEST.sha256",
+        "bytes": 4119,
+        "sha256": "48a428b72970e4c287c9fd289a6a6ecb9106f35b15cdbf8fca702e0a68509f0a"
+      },
+      {
+        "path": "README.md",
+        "bytes": 4318,
+        "sha256": "c5f24ef1156953cfcacd6ad8363c0d40bcf6c2f06eeb90f2c21bd44b17f88906"
+      },
+      {
+        "path": "SHA256SUMS",
+        "bytes": 4201,
+        "sha256": "714ddc9e60e2710138ebdc355b97c502f8b685422affc08e648e492f09c5833b"
+      },
+      {
+        "path": "code/__init__.py",
+        "bytes": 61,
+        "sha256": "3e3370fd70850164db3e0042c912524cf13d30e54baebd0925a7493afc74a36c"
+      },
+      {
+        "path": "code/deposit_paths.py",
+        "bytes": 4029,
+        "sha256": "37c4f3b5da608d38bffd5315ef73a79e066d2fd96b219325e818941e1b3dac62"
+      },
+      {
+        "path": "code/mod_operator_lifts_core.py",
+        "bytes": 30143,
+        "sha256": "6a6696ad9132aae08411caf41cedf7a7d4daee4604ac538694262607605941f3"
+      },
+      {
+        "path": "code/tests/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/tests/test_guarded_descent_integration.py",
+        "bytes": 24406,
+        "sha256": "2c5e617463808292a99278a7f6a4a5e4457ed7065d640ad3dc5edb99a247172c"
+      },
+      {
+        "path": "code/tests/test_operator_lifts.py",
+        "bytes": 17140,
+        "sha256": "7eed07abfcf1558c4cffda35858dc73f8491f4515b1c2bf41ce692d82cd202b2"
+      },
+      {
+        "path": "code/verify_witnesses.py",
+        "bytes": 1476,
+        "sha256": "958eadfc92ac856bd389dfcd61a63a2bbe72c9bdc7be9049be6c045f68261cbc"
+      },
+      {
+        "path": "docs/descriptions.md",
+        "bytes": 2333,
+        "sha256": "f0fbecf67bf533f2344b75384b590f608d221fdc3ed642daf5d50a80bfa4ca6c"
+      },
+      {
+        "path": "docs/equation_locations.json",
+        "bytes": 53775,
+        "sha256": "fa1d7125be3d84d281b0cf96a3583c9c8c7570a404f0c4e7a2b3cf86b5cad430"
+      },
+      {
+        "path": "docs/keywords.md",
+        "bytes": 204,
+        "sha256": "8ee8a51288f79d06af46c89549a6fa52a37b5e5bf780698a16a4e791571643cd"
+      },
+      {
+        "path": "docs/paper_inventory.json",
+        "bytes": 1391223,
+        "sha256": "c99c027937865c2ac2ac568dc91f8d1a8bf8f2ed45e1f77cf7f2a0f1dccdc9c4"
+      },
+      {
+        "path": "docs/quick_start.md",
+        "bytes": 228,
+        "sha256": "83ee365eca9292ed0ad7a82b414f12e0bf6ba554ffba65378c34ff68ff34099e"
+      },
+      {
+        "path": "docs/references.md",
+        "bytes": 723,
+        "sha256": "3a5f509c84a6c5265d47fdfe39b8c6c094694456a8ecc986db2b584b0f8711e4"
+      },
+      {
+        "path": "docs/render_receipt.json",
+        "bytes": 1464,
+        "sha256": "1e87fdc99404d8cab25f30afb7d06f7aff2d56f9b38518ff9c3f819235a77dcc"
+      },
+      {
+        "path": "docs/rendered_text.txt",
+        "bytes": 23484,
+        "sha256": "0742ee70b1602ee000b33051b62d89113f0697dae5018a826e16a89c8b00de27"
+      },
+      {
+        "path": "docs/witnesses/check_receipt.json",
+        "bytes": 623,
+        "sha256": "fdb02ffe291d11c09522cc819da9b78033ea080d54b2659399908a1f2fbd59b0"
+      },
+      {
+        "path": "docs/witnesses/cycle_certificates.json",
+        "bytes": 792,
+        "sha256": "30d55de5be49ba98bac422762250c1820712a200523ea2a411bca0f4cb3f1622"
+      },
+      {
+        "path": "lean4/Census.lean",
+        "bytes": 462,
+        "sha256": "893c8e2434f55cce06a14d8eb4ce6443b9f97e9129f636f57a7d727e62626757"
+      },
+      {
+        "path": "lean4/Lifts.lean",
+        "bytes": 7875,
+        "sha256": "f88694fc02e8592bf0320db84e63176b8ecefbf3eae0cd34c17aeb16004768a0"
+      },
+      {
+        "path": "lean4/axiom_report.txt",
+        "bytes": 831,
+        "sha256": "75e866944fe21a33d6f43f7b0bdaf69f560c320ef0fb4a9a42ab0c32408c98c1"
+      },
+      {
+        "path": "lean4/lake-manifest.json",
+        "bytes": 146,
+        "sha256": "642d3c2e5dc42a62db013216e8548c1cab37f7da0c8b9688bcaa8804417e1a18"
+      },
+      {
+        "path": "lean4/lakefile.lean",
+        "bytes": 181,
+        "sha256": "5e1ba8409f1e1b916c67cc7ffb43ac8ce6c7dbadc5b0581b4e6d092ab0b74e4c"
+      },
+      {
+        "path": "lean4/lean-toolchain",
+        "bytes": 25,
+        "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+      },
+      {
+        "path": "operator_lifts_trace_metrics_and_representation_limits_change_log.md",
+        "bytes": 11197,
+        "sha256": "30eae39aefad048d0eb8073fc41da1223168e135a0acc662d534b7300d79090a"
+      },
+      {
+        "path": "operator_lifts_trace_metrics_and_representation_limits_claim_ledger.md",
+        "bytes": 4634,
+        "sha256": "53028d1072c54c0f995d63c30ba71f67c83c441bcc0fc5a399b7c742505d6f0a"
+      },
+      {
+        "path": "operator_lifts_trace_metrics_and_representation_limits_math_spine.json",
+        "bytes": 16511,
+        "sha256": "cdf384a2de3af17f6c4254c0e824d4b76567886c2ff1682a7c5dcc506180d379"
+      },
+      {
+        "path": "operator_lifts_trace_metrics_and_representation_limits_math_spine.md",
+        "bytes": 15111,
+        "sha256": "6d4dd33e5426d1dcc34356109b1677278f86a5ec3cee119380c36e880aac29a0"
+      },
+      {
+        "path": "operator_lifts_trace_metrics_and_representation_limits_monograph.md",
+        "bytes": 21181,
+        "sha256": "8379aa916999651c791c3c8a63c6ca8674c716e59f78eb012fdb2a4959ce6b36"
+      },
+      {
+        "path": "operator_lifts_trace_metrics_and_representation_limits_monograph.pdf",
+        "bytes": 84432,
+        "sha256": "3a053a4b226d3c246591ab34779b93848c1d60cb54dd08c00bb073abd4723876"
+      },
+      {
+        "path": "operator_lifts_trace_metrics_and_representation_limits_monograph.tex",
+        "bytes": 33878,
+        "sha256": "5122c0ae6c474d6222ab3caf427ef9d6ea2931f1ea53d4a8c2c1c267c9a8a56c"
+      },
+      {
+        "path": "operator_lifts_trace_metrics_and_representation_limits_monograph.txt",
+        "bytes": 21500,
+        "sha256": "bb65cca5530f9874ba83ea788ae52565b98106856ef4c23f71e4ed2aa83287a8"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 459,
+        "sha256": "80cb5b246963ef11ad12a9dbba7ad60d670736634eba8ea5092bde9ea4e5c433"
+      },
+      {
+        "path": "scripts/build_pdf.py",
+        "bytes": 236,
+        "sha256": "91e390fcd15c1617e7940c744ed37e10b817a243a25daf75ab86e208c2e49c27"
+      },
+      {
+        "path": "scripts/obstruction-preamble.tex",
+        "bytes": 1222,
+        "sha256": "ed5d87bba8765044eac64fd0c67cbc510f595320f2805134ed1d50b305aec3f6"
+      },
+      {
+        "path": "scripts/paper_spine.py",
+        "bytes": 22665,
+        "sha256": "d3928c3be21b8b92439a3070a7346ea8916e16dbd15966022249776c9d37f33f"
+      },
+      {
+        "path": "scripts/regen_sha256sums.py",
+        "bytes": 3116,
+        "sha256": "2ec060492be0f7af01f4bf2b719da5076af7e3a0858182282c274fbaefb0731f"
+      },
+      {
+        "path": "tools/rebuild_release.py",
+        "bytes": 14427,
+        "sha256": "564e80cb1e693826d48bec7c0568b3bad7bb2b8c3546d3f20f34c5404e6b4771"
+      },
+      {
+        "path": "verify_deposit.py",
+        "bytes": 9920,
+        "sha256": "1b42c3ddadc61b2fcbd177d9dcd8b9a25c1971b6b670fe65f83d6ee3e6cc860b"
+      },
+      {
+        "path": "zenodo_metadata.json",
+        "bytes": 2079,
+        "sha256": "85977c1ee079479b55d8fe2d5b169aaeb2645fe06931b9bea0ba87d93db5ef9b"
+      }
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Regular files and safe relative paths",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Snapshot contains only regular files with canonical relative names; cache directories were pruned before descent."
+      },
+      {
+        "id": "A02",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Paths fit the declared Windows depth limit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "All audited absolute paths must fit 250 characters."
+      },
+      {
+        "id": "A03",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Canonical manuscript and release companions exist",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Missing/empty required files: []; scoped inventory: False; legacy claim ledgers: 1; change log required."
+      },
+      {
+        "id": "A04",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Two-way manifest file sets agree",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared both complete file sets with the actual snapshot."
+      },
+      {
+        "id": "A05",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Every manifest digest matches current bytes",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Checksum mismatches or missing files: []"
+      },
+      {
+        "id": "A06",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Checksum manifests exclude themselves and outer archives",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "No self-reference or release ZIP is checksum payload."
+      },
+      {
+        "id": "A07",
+        "channel": "A",
+        "method": "static",
+        "requirement": "ZIP members are unique regular files matching the payload",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared unique regular ZIP member names, sizes and every byte with current payload."
+      },
+      {
+        "id": "A08",
+        "channel": "A",
+        "method": "static",
+        "requirement": "Declared release version and date agree across available metadata",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared metadata version/date with manuscript, README and available citation/project versions."
+      },
+      {
+        "id": "B01",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Definitions, domains and hypotheses are mathematically adequate",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B02",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Proof steps establish the stated conclusions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B03",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Degenerate and adversarial mathematical cases were examined",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B04",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Evidence ceilings match all substantive claims",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B05",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Citations resolve to the claimed external works and support their use",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "B06",
+        "channel": "B",
+        "method": "review",
+        "requirement": "Limitations and open obligations remain explicit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "C01",
+        "channel": "C",
+        "method": "static",
+        "requirement": "Deposited PDF parses and contains pages",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Parsed 7 PDF pages; no visual judgment inferred."
+      },
+      {
+        "id": "C02",
+        "channel": "C",
+        "method": "static",
+        "requirement": "PDF text includes the declared title, version and date",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Compared normalized title/version/date with extracted PDF text; layout remains a review obligation."
+      },
+      {
+        "id": "C03",
+        "channel": "C",
+        "method": "static",
+        "requirement": "TeX source exists and avoids a generated maketitle block",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "TeX presence, title-command, missing-glyph log, and Markdown MD004/MD034 checks passed."
+      },
+      {
+        "id": "C04",
+        "channel": "C",
+        "method": "execution",
+        "requirement": "Current source regenerates the deposited publication content",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "C04",
+            "path": "/workspace/republication-2026-10-16/checks/013-render-final.txt",
+            "sha256": "a40dd8141df5c7fb3717ef33027e71c8eb4942073b14723bfa9cc6cd1009faff",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "C05",
+        "channel": "C",
+        "method": "review",
+        "requirement": "Every PDF page was visually inspected",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "C05",
+            "path": "/workspace/republication-2026-10-16/checks/013-visual.json",
+            "sha256": "805913e8dc7c3fe194e599df5e900e2a7797426a9f92507c611d35f0e5174765",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "D01",
+        "channel": "D",
+        "method": "static",
+        "requirement": "Claim ledger has nonempty unique identifiers",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "7 ledger identifiers; checked nonempty uniqueness."
+      },
+      {
+        "id": "D02",
+        "channel": "D",
+        "method": "review",
+        "requirement": "Material claims and evidence map in both directions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "D03",
+        "channel": "D",
+        "method": "static",
+        "requirement": "Explicit pytest references resolve to local functions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Unresolved pytest references: []; inspected 2 references."
+      },
+      {
+        "id": "D04",
+        "channel": "D",
+        "method": "review",
+        "requirement": "Formal statements match prose and ledger scope",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "D05",
+        "channel": "D",
+        "method": "execution",
+        "requirement": "Advertised numerical metrics match actual collection and results",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E01",
+        "channel": "E",
+        "method": "static",
+        "requirement": "Python tests use the package code/tests location",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "2 named test files under code/tests; no execution inferred."
+      },
+      {
+        "id": "E02",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Named tests pass within bounded subprocess runs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "E02",
+            "path": "/workspace/republication-2026-10-16/checks/013-tests-final.txt",
+            "sha256": "3e06c6ae2581746db2b85ad74b996242b5ef23cf0ba470afe1b3786f52261cf9",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "E03",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Runtime line and branch coverage meet the declared threshold",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E04",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Exact arithmetic and malformed inputs pass adversarial checks",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "E04",
+            "path": "/workspace/republication-2026-10-16/checks/013-witness-final.txt",
+            "sha256": "d7e3297fd837f71579dcb2fb64cb9efb146619c18520f54b36f22ad91d08632f",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "E05",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Certificate and verifier tamper attacks fail for intended reasons",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E06",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Declared lint and type gates pass",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "E07",
+        "channel": "E",
+        "method": "static",
+        "requirement": "Pytest sources do not directly import notebook execution clients",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Direct notebook-client imports in test sources: []; dynamic imports require review."
+      },
+      {
+        "id": "E08",
+        "channel": "E",
+        "method": "execution",
+        "requirement": "Documented installation and imports work in isolation",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "F01",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Notebook JSON has supported cell structure",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F02",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Stored code cells have execution counts and no error outputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F03",
+        "channel": "F",
+        "method": "execution",
+        "requirement": "Fresh replay matches deposited notebook outputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F04",
+        "channel": "F",
+        "method": "static",
+        "requirement": "Notebook code has no machine-specific absolute user paths",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "F05",
+        "channel": "F",
+        "method": "execution",
+        "requirement": "Notebooks execute independently with the declared interpreter",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_APPLICABLE",
+        "detail": "No corresponding artifacts or explicit claims were found; this is a scoped applicability decision."
+      },
+      {
+        "id": "G01",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Claimed Lean project has one local top-level Lake configuration",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Local Lake configurations: ['lean4/lakefile.lean']"
+      },
+      {
+        "id": "G02",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Lean toolchain is pinned to a version or commit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Pinned toolchain: 'leanprover/lean4:v4.33.1'"
+      },
+      {
+        "id": "G03",
+        "channel": "G",
+        "method": "static",
+        "requirement": "Lean source scan finds no unresolved proof escape hatches",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Potential proof escape hatches: []; lexical scan is not a kernel check."
+      },
+      {
+        "id": "G04",
+        "channel": "G",
+        "method": "execution",
+        "requirement": "The pinned Lean project actually builds",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "G04",
+            "path": "/workspace/republication-2026-10-16/checks/013-deposit-final.txt",
+            "sha256": "9424b9b26df405b0e5f0b70f8838a9ca23b2688b3ec8ea035ec0b12d697df236",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "G05",
+        "channel": "G",
+        "method": "static",
+        "requirement": "A nonempty axiom report excludes platform target triples",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Checked report presence and absence of target triples; actual build/census provenance remains a separate obligation."
+      },
+      {
+        "id": "G06",
+        "channel": "G",
+        "method": "review",
+        "requirement": "Actual theorem census and imported axioms match supported claims",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "G06",
+            "path": "/workspace/republication-2026-10-16/checks/013-lean-final.txt",
+            "sha256": "54e082298dcfd895364e061b1b64ce5fd18e141fe4a70a2bdcbb001416739d84",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "H01",
+        "channel": "H",
+        "method": "static",
+        "requirement": "README supplies local verification instructions",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "README contains a local verification command; execution and completeness require replay."
+      },
+      {
+        "id": "H02",
+        "channel": "H",
+        "method": "review",
+        "requirement": "Command evidence is current and bound to exact reviewed inputs",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "H03",
+        "channel": "H",
+        "method": "execution",
+        "requirement": "Clean archive extraction reproduces the claimed workflow",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent execution evidence; file presence or a claimed PASS is insufficient.",
+        "recorded_evidence": [
+          {
+            "check_id": "H03",
+            "path": "/workspace/republication-2026-10-16/checks/013-extracted-release.txt",
+            "sha256": "dfe1def20436a68005b0e15c2c1aca1d9b5d02a3f54b71ea9ad2554b713353a9",
+            "status": "RECORDED_PROVENANCE_ONLY"
+          }
+        ]
+      },
+      {
+        "id": "H04",
+        "channel": "H",
+        "method": "static",
+        "requirement": "Release bytes remain unchanged throughout this audit",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Recomputed complete snapshot after inspection; compared path/size/digest identity."
+      },
+      {
+        "id": "H05",
+        "channel": "H",
+        "method": "static",
+        "requirement": "Payload excludes empty placeholders and internal review dossiers",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Internal dossier/placeholder/forbidden envelope paths: []"
+      },
+      {
+        "id": "I01",
+        "channel": "I",
+        "method": "static",
+        "requirement": "Publication metadata has the required identity fields",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "Required identity fields and named creators exist; external record identity is not inferred."
+      },
+      {
+        "id": "I02",
+        "channel": "I",
+        "method": "static",
+        "requirement": "License artifacts exist for the declared distribution",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "PASS",
+        "detail": "License artifacts exist; no legal or external authorization judgment is inferred."
+      },
+      {
+        "id": "I03",
+        "channel": "I",
+        "method": "review",
+        "requirement": "Actual DOI and version/concept relationships are established",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+      },
+      {
+        "id": "I04",
+        "channel": "I",
+        "method": "authorization",
+        "requirement": "Explicit author publication authorization is present",
+        "source": ".agents/skills/omega-paper-review-swarm/references/canonical_zenodo_republication_gate_prompt.md#required-evidence-channels",
+        "status": "NOT_VERIFIED",
+        "detail": "Requires independent authorization evidence; file presence or a claimed PASS is insufficient."
+      }
+    ],
+    "counts": {
+      "PASS": 24,
+      "NOT_VERIFIED": 23,
+      "NOT_APPLICABLE": 5
+    },
+    "recorded_evidence": [
+      {
+        "check_id": "C04",
+        "path": "/workspace/republication-2026-10-16/checks/013-render-final.txt",
+        "sha256": "a40dd8141df5c7fb3717ef33027e71c8eb4942073b14723bfa9cc6cd1009faff",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "C05",
+        "path": "/workspace/republication-2026-10-16/checks/013-visual.json",
+        "sha256": "805913e8dc7c3fe194e599df5e900e2a7797426a9f92507c611d35f0e5174765",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "E02",
+        "path": "/workspace/republication-2026-10-16/checks/013-tests-final.txt",
+        "sha256": "3e06c6ae2581746db2b85ad74b996242b5ef23cf0ba470afe1b3786f52261cf9",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "E04",
+        "path": "/workspace/republication-2026-10-16/checks/013-witness-final.txt",
+        "sha256": "d7e3297fd837f71579dcb2fb64cb9efb146619c18520f54b36f22ad91d08632f",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "G04",
+        "path": "/workspace/republication-2026-10-16/checks/013-deposit-final.txt",
+        "sha256": "9424b9b26df405b0e5f0b70f8838a9ca23b2688b3ec8ea035ec0b12d697df236",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "G06",
+        "path": "/workspace/republication-2026-10-16/checks/013-lean-final.txt",
+        "sha256": "54e082298dcfd895364e061b1b64ce5fd18e141fe4a70a2bdcbb001416739d84",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      },
+      {
+        "check_id": "H03",
+        "path": "/workspace/republication-2026-10-16/checks/013-extracted-release.txt",
+        "sha256": "dfe1def20436a68005b0e15c2c1aca1d9b5d02a3f54b71ea9ad2554b713353a9",
+        "status": "RECORDED_PROVENANCE_ONLY"
+      }
+    ],
+    "errors": [],
+    "status": "BLOCKED",
+    "verdict": "NOT READY FOR ZENODO REPUBLICATION",
+    "authority_effect": "None",
+    "limitations": [
+      "Static PASS establishes only its named predicate.",
+      "Imported reports and PASS fields are provenance, never independently verified execution or proof.",
+      "Semantic, execution and authorization obligations need separate independent assessment."
+    ]
+  }
+}
