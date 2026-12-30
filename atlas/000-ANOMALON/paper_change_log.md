@@ -2,6 +2,16 @@
 
 **AuthorityEffect:** None.
 
+## 1.4 (2026-12-30)
+
+**Moved.** `foundations/AnomalonTransfer.lean` is now
+[lean4/AnomalonTransfer.lean](lean4/AnomalonTransfer.lean) and part of
+`lake build`. It was kept because it holds the only copy of `tagged_iff`
+(ANM-050). The content is unchanged.
+
+**Removed.** `hidden_chord_square.md`, a redirect note. Its material is in
+[ANA-090-LGGR](../ANA-090-LGGR/paper.md), Volume IX, Stages A to D.
+
 ## 1.3 (2026-12-30)
 
 **Moved.** The 31 Lean files of `foundations/recovered_mathematics` are flat in
