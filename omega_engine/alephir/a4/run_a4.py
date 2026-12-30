@@ -126,7 +126,10 @@ proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
 try:
     stdout, stderr = proc.communicate(timeout=900)
 except subprocess.TimeoutExpired:
-    if os.name == "nt":
+    if os.name == "nt":  # kill the whole tree (lake starts lean children)
+        subprocess.run(["taskkill", "/F", "/T", "/PID", str(proc.pid)],
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                       check=False)
         proc.kill()
     else:
         os.killpg(proc.pid, signal.SIGKILL)
@@ -177,8 +180,9 @@ def arm_file(arm: str, lines: list[str], certs: dict) -> str:
 
 
 def score(m: dict, accepted: str) -> str:
+    peak = m["peak_child_rss_kb"]  # None where not measured (Windows)
     if (m["exit_code"] == 124 or m["wall_seconds"] > 900
-            or m["peak_child_rss_kb"] > 4 * 1024**2):
+            or (peak is not None and peak > 4 * 1024**2)):
         return "timeout"
     return "refusal" if m["exit_code"] else "accepted " + accepted
 

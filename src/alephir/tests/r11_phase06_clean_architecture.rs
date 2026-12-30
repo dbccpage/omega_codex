@@ -22,6 +22,8 @@ const DOMAIN_FORBIDDEN: &[&str] = &[
     "sqlite",
     "crate::infrastructure",
     "crate::application",
+    "super::infrastructure",
+    "super::application",
     "rusqlite",
     "File::",
 ];
@@ -30,10 +32,38 @@ fn crate_dir() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
 }
 
-/// Source text before the first `#[cfg(test)]` (test modules may read
-/// shared fixture files).
+/// Source text before the first `#[cfg(test)]` that opens a test module
+/// (test modules may read shared fixture files). A `#[cfg(test)]` on a
+/// single item does not hide the code after it.
 fn production_part(text: &str) -> &str {
-    text.split("#[cfg(test)]").next().unwrap_or(text)
+    let mut at = 0;
+    while let Some(i) = text[at..].find("#[cfg(test)]") {
+        let start = at + i;
+        let rest = text[start + "#[cfg(test)]".len()..].trim_start();
+        if rest.starts_with("mod ") || rest.starts_with("pub mod ") {
+            return &text[..start];
+        }
+        at = start + 1;
+    }
+    text
+}
+
+/// Grouped imports (`use std::{fs, time::Instant}`) name the module
+/// without the `std::` prefix; expand them so the token scan sees them.
+fn expand_grouped_std(line: &str) -> String {
+    match line.find("std::{") {
+        Some(i) => {
+            let inner = &line[i + "std::{".len()..];
+            let inner = inner.split('}').next().unwrap_or(inner);
+            let mut out = line.to_owned();
+            for part in inner.split(',') {
+                out.push_str(" std::");
+                out.push_str(part.trim());
+            }
+            out
+        }
+        None => line.to_owned(),
+    }
 }
 
 fn code_lines(text: &str) -> impl Iterator<Item = (usize, &str)> {
@@ -46,6 +76,7 @@ fn code_lines(text: &str) -> impl Iterator<Item = (usize, &str)> {
 fn violations_in(path: &Path, text: &str, forbidden: &[&str]) -> Vec<String> {
     let mut out = Vec::new();
     for (n, line) in code_lines(production_part(text)) {
+        let line = expand_grouped_std(line);
         for token in forbidden {
             if line.contains(token) {
                 out.push(format!("{}:{n} {token}", path.display()));
@@ -55,12 +86,20 @@ fn violations_in(path: &Path, text: &str, forbidden: &[&str]) -> Vec<String> {
     out
 }
 
+/// Every `.rs` file under `dir`, recursively (sub-modules included).
 fn rs_files(dir: &Path) -> Vec<PathBuf> {
-    let mut v: Vec<PathBuf> = fs::read_dir(dir)
-        .expect("read dir")
-        .map(|e| e.expect("entry").path())
-        .filter(|p| p.extension().is_some_and(|e| e == "rs"))
-        .collect();
+    let mut v = Vec::new();
+    let mut stack = vec![dir.to_path_buf()];
+    while let Some(d) = stack.pop() {
+        for e in fs::read_dir(&d).expect("read dir") {
+            let p = e.expect("entry").path();
+            if p.is_dir() {
+                stack.push(p);
+            } else if p.extension().is_some_and(|e| e == "rs") {
+                v.push(p);
+            }
+        }
+    }
     v.sort();
     v
 }
@@ -97,6 +136,10 @@ fn scanner_catches_each_leak_and_ignores_comments_and_tests() {
         "let t = std::time::Instant::now();",
         "use crate::infrastructure::store::CorpusStore;",
         "let v = std::env::var(\"X\");",
+        "use std::{collections::HashMap, fs};",
+        "use std::{time::Instant};",
+        "use super::super::infrastructure::clock;",
+        "#[cfg(test)]\nfn helper() {}\nuse std::fs;",
     ] {
         assert!(
             !violations_in(p, leak, DOMAIN_FORBIDDEN).is_empty(),

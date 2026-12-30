@@ -366,7 +366,7 @@ claims:
 - claim_id: NF-16
   regime: data_in_representation
   status: MECHANIZED_CANONICAL
-  canonical_file: fm/lean/NormalForms/AlephIR.lean
+  canonical_file: fm/lean/NormalForms/NormalFormsAlephIR.lean
   staging_file: null
   declarations:
   - AlephIR.Canonicalizer
@@ -409,7 +409,8 @@ claims:
     AlephIR.proposed_extensions_are_explicitly_marked: does not depend on any axioms
     AlephIR.all_sql_contracts_have_no_authority: does not depend on any axioms
   scope_note: 'Promoted to canonical fm/lean/NormalForms/AlephIR.lean (import Init only; zero sorry/admit/custom axioms/Classical.choice;
-    all 17 public theorems carry #print axioms). Retired staging folder removed.'
+    all 17 public theorems carry #print axioms). Retired staging folder removed. File and Lake module renamed NormalFormsAlephIR
+    (ALEPHIR_REFACTOR_006) to end the module-name clash with the AlephIR library; namespace unchanged.'
 - claim_id: NF-17
   regime: data_under_observation
   status: MECHANIZED_CANONICAL

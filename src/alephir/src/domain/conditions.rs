@@ -211,6 +211,7 @@ mod tests {
         conditions: Vec<(i64, i64, String)>,
         normals: Vec<(i64, Option<String>, Option<String>)>,
         pairs: Vec<(i64, i64, String)>,
+        evidence: Vec<String>,
     }
 
     impl ConditionRepository for MemRepo {
@@ -257,8 +258,9 @@ mod tests {
                     universe_count: 0,
                 }))
         }
-        fn insert_pair(&mut self, l: i64, r: i64, k: &str, _e: &str) -> Result<(), EngineError> {
+        fn insert_pair(&mut self, l: i64, r: i64, k: &str, e: &str) -> Result<(), EngineError> {
             self.pairs.push((l, r, k.to_owned()));
+            self.evidence.push(e.to_owned());
             Ok(())
         }
     }
@@ -297,9 +299,39 @@ mod tests {
         // Same normal: one transport pair 1 -> 2; same skeleton: LGG pairs.
         assert!(repo.pairs.contains(&(1, 2, "transport".to_owned())));
         assert_eq!(counts.transport_pairs_inserted, 1);
-        assert_eq!(
-            counts.lgg_pairs_inserted,
-            repo.pairs.iter().filter(|p| p.2 == "LGG").count()
-        );
+        // Defs skip the skeleton buckets, so the only LGG pair is 1 -> 2.
+        assert_eq!(counts.lgg_pairs_inserted, 1);
+        assert!(repo.pairs.contains(&(1, 2, "LGG".to_owned())));
+        assert_eq!(repo.pairs.len(), 2);
+        // Identical types: the transport certificate is SUPPORTED.
+        let t = repo.pairs.iter().position(|p| p.2 == "transport").unwrap();
+        let ev: Value = serde_json::from_str(&repo.evidence[t]).unwrap();
+        assert_eq!(ev["status"], "SUPPORTED", "{ev}");
+    }
+
+    #[test]
+    fn transport_certificates_stop_at_the_cap_with_budget_status() {
+        let mut repo = MemRepo::default();
+        let n = TRANSPORT_CERT_CAP as i64 + 3;
+        let counts =
+            index_conditions(&mut repo, (1..=n + 1).map(|i| decl(i, "theorem"))).expect("index");
+        // Every later theorem matches decl 1: n transport pairs.
+        assert_eq!(counts.transport_pairs_inserted, n as usize);
+        let statuses: Vec<String> = repo
+            .pairs
+            .iter()
+            .zip(&repo.evidence)
+            .filter(|(p, _)| p.2 == "transport")
+            .map(|(_, e)| {
+                serde_json::from_str::<Value>(e).unwrap()["status"]
+                    .as_str()
+                    .unwrap()
+                    .to_owned()
+            })
+            .collect();
+        assert!(statuses[..TRANSPORT_CERT_CAP]
+            .iter()
+            .all(|s| s == "SUPPORTED"));
+        assert!(statuses[TRANSPORT_CERT_CAP..].iter().all(|s| s == "budget"));
     }
 }

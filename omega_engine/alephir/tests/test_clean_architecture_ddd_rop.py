@@ -132,6 +132,8 @@ PURE_FORBIDDEN_MODULES = {
     "os", "sys", "io", "time", "datetime", "subprocess", "sqlite3", "shutil",
     "tempfile", "glob", "resource", "socket", "argparse", "httpx", "psycopg",
     "psycopg2", "threading", "multiprocessing", "signal", "logging",
+    "importlib", "urllib", "requests", "http", "ctypes", "platform", "mmap",
+    "fcntl", "msvcrt", "select", "asyncio", "concurrent", "getpass", "pty",
 }
 # pathlib may be imported only for pure path arithmetic.
 PATHLIB_PURE = {"PurePath", "PurePosixPath", "PureWindowsPath"}
@@ -142,7 +144,7 @@ FS_METHODS = {
     "touch", "rmdir", "stat", "lstat", "resolve", "readlink", "chmod",
     "rename", "samefile", "expanduser", "home", "cwd",
 }
-IO_BUILTINS = {"open", "print", "input", "exit", "quit"}
+IO_BUILTINS = {"open", "print", "input", "exit", "quit", "__import__", "breakpoint"}
 
 
 def _pure_layer_files():
@@ -207,6 +209,9 @@ class TestPureLayerIoFitness(unittest.TestCase):
             "assert": "def f(x):\n    assert x\n",
             "main": "if __name__ == '__main__':\n    pass\n",
             "sys": "import sys\n",
+            "dynamic": "def f(n):\n    return __import__(n)\n",
+            "importlib": "import importlib\n",
+            "url": "from urllib.request import urlopen\n",
         }
         import tempfile
         with tempfile.TemporaryDirectory() as tmp:

@@ -983,29 +983,38 @@ impl CorpusStore {
         self.db.exec(CONDITIONS_SCHEMA_SQL)?;
         let tx = self.db.begin_immediate()?;
 
-        let mut decls: Vec<ConditionInput> = Vec::new();
+        // Raw rows first (as before the move); records are parsed one at a
+        // time while the policy runs, so only one type tree per row is live.
+        let mut rows: Vec<(i64, String, i64, String, String)> = Vec::new();
         {
             let mut st = self.db.prepare(
                 "SELECT id, COALESCE(kind,''), COALESCE(universe_count,0), COALESCE(skeleton_key,''), COALESCE(record_json,'{}') FROM declaration WHERE stale=0 AND superseded_by IS NULL ORDER BY id ASC",
             )?;
             while st.step()? {
-                // Rows whose record does not parse or has no type are skipped
-                // (not indexed), as before the policy moved to the domain.
-                let Ok(rec) = parse_json_bounded(&st.col_text(4), MAX_JSON_DEPTH) else {
-                    continue;
-                };
-                let Some(type_tree) = rec.get("type_tree").cloned() else {
-                    continue;
-                };
-                decls.push(ConditionInput {
-                    decl_id: st.col_i64(0),
-                    kind: st.col_text(1),
-                    universe_count: st.col_i64(2),
-                    skeleton_key: st.col_text(3),
-                    type_tree,
-                });
+                rows.push((
+                    st.col_i64(0),
+                    st.col_text(1),
+                    st.col_i64(2),
+                    st.col_text(3),
+                    st.col_text(4),
+                ));
             }
         }
+        // Rows whose record does not parse or has no type are skipped (not
+        // indexed), as before the policy moved to the domain.
+        let decls = rows.into_iter().filter_map(
+            |(decl_id, kind, universe_count, skeleton_key, rec_json)| {
+                let rec = parse_json_bounded(&rec_json, MAX_JSON_DEPTH).ok()?;
+                let type_tree = rec.get("type_tree").cloned()?;
+                Some(ConditionInput {
+                    decl_id,
+                    kind,
+                    universe_count,
+                    skeleton_key,
+                    type_tree,
+                })
+            },
+        );
 
         let mut repo = SqlConditionRepository {
             ins_cond: self.db.prepare(

@@ -52,7 +52,7 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 ## 4. Regime 3 — Data in Representation: Canonicalizers and IR (`NF-15`, `NF-16`)
 
 - **`NF-15` (Hitting-Profile Normal Form):** Sibling canonical module `fm/lean/Aleph/NormalForm.lean` (`A04`–`A07`) formalizes restricted-context observational equivalence (`equivL`), the complete hitting-profile invariant (`profile_complete_invariant`), the unique maximal saturated representative (`satL`, `sat_idem`, `sat_unique_maximal`), and the unrestricted observable-region recovery criterion (`full_recovery_iff`). Cross-referenced without copying.
-- **`NF-16` (`MECHANIZED_CANONICAL` — AlephIR):** Promoted to `fm/lean/NormalForms/AlephIR.lean` with `import Init` only and `#print axioms` recorded for every public theorem: constructive `Canonicalizer`, `MasterNormalForm`, finite kernel-refinement decoder (`decodeFromFinite_correct`), BQNF update congruence, and certificate/authority separation (`mintAuthority`). Retired staging folder removed in `v0.7.0`.
+- **`NF-16` (`MECHANIZED_CANONICAL` — AlephIR):** Promoted to `fm/lean/NormalForms/NormalFormsAlephIR.lean` with `import Init` only and `#print axioms` recorded for every public theorem: constructive `Canonicalizer`, `MasterNormalForm`, finite kernel-refinement decoder (`decodeFromFinite_correct`), BQNF update congruence, and certificate/authority separation (`mintAuthority`). Retired staging folder removed in `v0.7.0`.
 
 ## 5. Regime 4 — Data Under Observation: Epistemic, AONF, and EQNF (`NF-17`–`NF-19`)
 

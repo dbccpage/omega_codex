@@ -3,7 +3,8 @@
 AuthorityEffect: None.
 
 Use cases that inspect repository sources (`use_cases.experiments`) take
-this port instead of opening files; tests pass an in-memory mapping.
+this port instead of opening files; a test can pass any object with
+the same two methods.
 """
 from __future__ import annotations
 

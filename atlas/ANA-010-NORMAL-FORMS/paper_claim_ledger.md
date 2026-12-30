@@ -55,7 +55,7 @@
 | ID | Regime | Status | Statement | Canonical Owner / Reference |
 | --- | --- | --- | --- | --- |
 | `NF-15` | Representation | `MECHANIZED_SIBLING_ALEPH` | Restricted-context observational equivalence (`equivL`), complete hitting-profile invariant (`profile`), unique maximal saturated representative (`satL`), and unrestricted observable-region recovery (`A04`–`A07`). Cross-referenced without copying; finite mirror tested in `src/normal_forms/`. | `fm/lean/Aleph/NormalForm.lean`; `src/normal_forms/src/domain/hitting_profile.rs` |
-| `NF-16` | Representation | `MECHANIZED_CANONICAL` | Constructive `Canonicalizer`, `MasterNormalForm`, finite kernel-refinement decoder (`decodeFromFinite_correct`), BQNF update congruence, extremum/quantile routing, and certificate/authority separation (`mintAuthority`), promoted to canonical home with `import Init` only and `#print axioms` recorded for all 17 public theorems (zero `Classical.choice`). Retired staging folder removed in `v0.7.0`. | `fm/lean/NormalForms/AlephIR.lean` |
+| `NF-16` | Representation | `MECHANIZED_CANONICAL` | Constructive `Canonicalizer`, `MasterNormalForm`, finite kernel-refinement decoder (`decodeFromFinite_correct`), BQNF update congruence, extremum/quantile routing, and certificate/authority separation (`mintAuthority`), promoted to canonical home with `import Init` only and `#print axioms` recorded for all 17 public theorems (zero `Classical.choice`). Retired staging folder removed in `v0.7.0`. | `fm/lean/NormalForms/NormalFormsAlephIR.lean` |
 
 ### Regime 4 — Data Under Observation (Epistemic, AONF & EQNF)
 
