@@ -1,0 +1,78 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.HomTheorem.Statement
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Automorphisms.CommutingModuloNormal
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Forms.UnramifiedParameter
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Automorphisms.CountingHomomorphisms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Transfer.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Genericity.GenericDeterminant
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.CharacterFamilies.ScalarDichotomy
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Pairing.Duality
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Weights.Determinant
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Weights.Characters
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Genericity.ValuesOfFamily
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Automorphisms.ActionOnPlaces
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Genericity.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Forms.BasePointsAssembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Pairing.CornerOfHomomorphisms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.CharacterFamilies.SemilinearAction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.CharacterFamilies.LineRestriction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.CharacterFamilies.VanishingGerm
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Kummer.Cocycle
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Forms.ZerosAssembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Kummer.InertiaOnRoots
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Automorphisms.CountingCusps
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Kummer.LineExamples
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Weights.Strictness
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.ScalarCommutators.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Pairing.Adjoint
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Pairing.CommutatorCocycle
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Forms.FourIndependentForms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.CharacterFamilies.FunctionRing
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Forms.PointsAndLines
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Automorphisms.FixedTower
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AffineCurves.Forms.PolesAtCusps
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.Lemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.Leaf
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.EigenvectorsOnLine
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.LeadingTerm
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.TopDigit
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.NearKernel
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.TwistedConjugation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.ExponentialLogarithm
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.DominantCoefficient
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.ExponentialLocus
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.Lemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.Lemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.ExponentialSums
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.Lemmas.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.Lemmas.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.Lemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.AnalyticCharacterSums
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.AnalyticCharacters.LinePoints
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.NormalizedGraphs.TrivialOnHomomorphisms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.NormalizedGraphs.ConjugationGraph.Main
+
+namespace ProPGrothendieck.HyperbolicCurves
+theorem ringLawsAndGerms_holds : RingLawsAndGerms := ringLawsAndGerms_of exponentialLogarithm_ec_holds
+theorem smallGrowthVanishing_holds : SmallGrowthVanishing := smallGrowthVanishing_of_ringLawsAndGerms exponentialLogarithm_ec_holds ringLawsAndGerms_holds
+theorem proTwoSectionsEllipticCurve_holds : FreeLineConnected := proTwoSectionsEllipticCurve_of_smallGrowthVanishing exponentialLogarithm_ec_holds ringLawsAndGerms_holds smallGrowthVanishing_holds exponentialRelationSplits_holds
+theorem j_sl : SL := sl_of tt_holds kl_holds
+theorem j_l1 : L1 := l1_of tt_holds exponentialRelationSplits_holds
+theorem stableSubalgebraDichotomy_holds : StableSubalgebraDichotomy := stableSubalgebraDichotomy_of analyticCharAux_holds (c1_of c0_holds) (c2_of analyticCharAux_holds c0_holds)
+theorem galoisActionAndLayers_holds : GaloisActionAndLayers := galoisActionAndLayers_of co_holds existsUnramifiedContinuousMap_holds
+theorem j_P : CharactersCocyclesFromValues ∧ RingLawsAndGerms ∧ FX ∧ SmallGrowthVanishing ∧ FreeLineConnected ∧ TT ∧ SL ∧ RestrictionCompositionFormRules ∧ InfiniteZerosVanishing ∧ OrderOfZeroOfForms ∧ F1 ∧ F3 ∧ FZ ∧ ExistsUnramifiedContinuousMap ∧ GaloisActionAndLayers :=
+  ⟨exponentialLogarithm_ec_holds, ringLawsAndGerms_holds, exponentialLocus_of_charactersFromValues exponentialLogarithm_ec_holds, smallGrowthVanishing_holds, proTwoSectionsEllipticCurve_holds, tt_holds, j_sl, co_holds, zeros_lemma_holds, orderOfZeroOfForms_holds, f1_holds, f3_of f1_holds f2_holds, fz_of co_holds f1_holds (f3_of f1_holds f2_holds), existsUnramifiedContinuousMap_holds, galoisActionAndLayers_holds⟩
+theorem j_Q : CharactersCocyclesFromValues ∧ FreeLineConnected ∧ RestrictionCompositionFormRules ∧ ExistsUnramifiedContinuousMap ∧ GaloisActionAndLayers := ⟨exponentialLogarithm_ec_holds, proTwoSectionsEllipticCurve_holds, co_holds, existsUnramifiedContinuousMap_holds, galoisActionAndLayers_holds⟩
+theorem rowsStatement_holds : RowsStatement := rowsStatement_of j_P
+theorem unramifiedParameter_statement_holds : BB := unramifiedParameter_statement_of_base_facts j_P
+theorem j_mk : MarkingStatement := mk_of j_P
+theorem weightsZeroAndOne_holds : WeightsZeroAndOne₂ := weightsZeroAndOne_of j_P t2_holds
+theorem j_i4 : I4 := i4_of j_P j_mk
+theorem kernelDimension_holds : KernelDimension := kernelDimension_of j_P weightsZeroAndOne_holds
+theorem j_dp : PointwiseDichotomy := dp_of j_P rowsStatement_holds (k1_of j_P rowsStatement_holds) (k3_of j_P rowsStatement_holds j_mk kernelDimension_holds (k2_of j_P rowsStatement_holds j_l1 kl_holds)) stableSubalgebraDichotomy_holds
+theorem deepLayersGood_holds : DeepLayersGood := deepLayersGood_of j_P j_mk kernelDimension_holds topDigitManyTranslates_holds (e1_of j_P weightsZeroAndOne_holds compactMatrixGroupHoms_holds)
+theorem independentForms_statement_holds : PP := independentForms_statement_of_curveDuality j_P rowsStatement_holds weightsZeroAndOne_holds j_i4 (curveDuality_of j_P rowsStatement_holds j_mk kernelDimension_holds (is_of j_P weightsZeroAndOne_holds) (pairingInverse_of j_P rowsStatement_holds)) (freeLinesZeroAndDoubleZero_of j_P countableConstantsSpecialise_holds placesOfLargeDegree_holds)
+theorem j_n0k : N0k := n0k_of j_Q j_mk kernelDimension_holds j_dp (pairing_commutator_cocycle_of_lemmas j_P rowsStatement_holds em_holds gr_holds) (n5_of j_P weightsZeroAndOne_holds) (badLayerStatement_of j_P rowsStatement_holds weightsZeroAndOne_holds j_mk kernelDimension_holds j_dp deepLayersGood_holds) (mapOfEqualKernels_of j_P j_mk kernelDimension_holds independentForms_statement_holds th_head.1) (commuting_modulo_normal_of_lemmas j_P decompositionGroups_statement_holds)
+theorem j_n0 : N0 := n0_of j_n0k (formZerosStatement_of_genericForm j_P rowsStatement_holds unramifiedParameter_statement_holds weightsZeroAndOne_holds (genericForm_of j_P j_i4) (affine_kummer_cocycle_of_lemmas j_P))
+theorem conjugation_graph_holds : NZg := conjugation_graph_of_lemmas j_Q fixed_tower_holds
+theorem nz_head : CentralizerGeometricOfUnit ∧ NonconstantUnitExamples ∧ MC' := ⟨fun p _ Ω Q _ _ _ _ _ _ _ _ _ M C h N y S a b c d e f g i o => conjugation_graph_holds p Ω Q M C h N y S a b c d e f g i (.inl ⟨j_n0, o⟩), nonconstantUnitExamples_holds, inertia_on_roots_holds⟩
+end ProPGrothendieck.HyperbolicCurves

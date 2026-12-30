@@ -1,0 +1,47 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.StatementsWithoutReduction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Assembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Centralisers
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Roots
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.CommutatorInKernel
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.AbelianQuotient
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.NoncommutingSquares
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Eigenvalues.EigenvaluesNearOne
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.MainReduction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.CentralisingLifts
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.AffineAction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.SubgroupSection
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.CuspCentraliserFixesRoots
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Rationality
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.SectionExtension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.TowerExistence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.OneCoordinate
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.PointInLayer
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.CuspPermutationLift
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.CentraliserLift
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.MarkingByRoots
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.ConstantExtension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.CentralLift
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.CuspFillingMain
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.ValuationRingLocalisation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.LiftedMap
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.Tower.LiftingKeyLemma
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.KummerCovering.CoveringLemma
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.KummerCovering.KummerKernel
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.PlaneRepresentation.Basis
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.PlaneRepresentation.Lattice
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.PlaneRepresentation.StableSpan
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.PlaneRepresentation.FunctionalCoordinates
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.PlaneRepresentation.SimpleModule
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FourPuncturedLine.PlaneRepresentation.IntegralityCriterion
+
+namespace ProPGrothendieck.FourPuncturedLine
+open G in
+theorem statementsWithoutReductionTheory_of (b0 : FourPuncturedTowerExistence → LF → G.A1 → DiagonalPointTowerInclusion → B0) (nr : P0 → K.LiftsCommutingWithInvolution) : StatementsWithoutReductionTheory :=
+  have g0 := g0_of coordinateRootsInTower_holds
+  have lf := cusp_permutation_lift_of_coordinateRoots coordinateRootsInTower_holds
+  have cz := inertiaLiftsToCentraliser_of g0 lf
+  have b0 := b0 fourPuncturedTowerExistence_holds lf (G.a1_of lf cz) auxiliaryStatement_holds₂
+  ⟨⟨gm_join b0 (b6_of cz inertiaLiftsToGaussPoint_holds) (b7_of lf (towerReduces_of_coordinateRoots coordinateRootsInTower_holds g0) towerOverMoreConstants_holds), p0_holds, scalarsOnManyMembers_holds, cuspMovingPairOnSlopeCharacters_holds, finiteIndexPartNonscalar_of p0_holds, tw_holds, section_extension_statement_holds⟩,
+    ⟨A.a1_of A.a0_holds, A.a2_of A.kf_holds A.a0_holds, A.a4_holds, A.tt_holds, nr p0_holds, K.fibreKummerCovering_holds, K.kummerCoveringGroupStatement_holds⟩,
+    fun p _ => ⟨⟨existsLocalCuspMovingPair_holds p, frequentSlopeSolutions_holds p, rationalPointsAreMembers_of_rationalPointSection p (pt_of' p b0 cz)⟩, algebraicPointRationality_holds p, pt_of' p b0 cz, nearSectionsComparison_of p final_statement_holds⟩⟩
+end ProPGrothendieck.FourPuncturedLine

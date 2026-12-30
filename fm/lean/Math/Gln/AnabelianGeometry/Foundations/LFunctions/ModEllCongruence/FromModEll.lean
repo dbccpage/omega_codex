@@ -1,0 +1,34 @@
+import Gln.AnabelianGeometry.Foundations.LFunctions.LPolynomialDivisibility.ExceptionalSet
+import Gln.AnabelianGeometry.Foundations.LFunctions.LPolynomialDegree.DegreeOfPlaces
+import Gln.AnabelianGeometry.Foundations.LFunctions.LPolynomialDegree.PlaceOrbits
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerIndependence.Main
+import Gln.AnabelianGeometry.Foundations.LFunctions.LPolynomialDivisibility.UnitOffPlaces
+import Gln.AnabelianGeometry.Foundations.LFunctions.ModEllCongruence.Part01
+import Gln.AnabelianGeometry.Foundations.LFunctions.LPolynomialDivisibility.LiftFromPrimes
+import Gln.AnabelianGeometry.Foundations.LFunctions.ModEllCongruence.RootValuation
+import Gln.AnabelianGeometry.Foundations.Curves.GenusExistence.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ProjectiveLine.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantExtension.Existence
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantExtension.Main
+import Gln.AnabelianGeometry.Foundations.LFunctions.EffectiveDivisorSums.NewtonIdentity
+import Gln.AnabelianGeometry.Foundations.LFunctions.EffectiveDivisorSums.OrbitMain
+import Gln.AnabelianGeometry.Foundations.LFunctions.CharacterSumVanishing.Main
+import Gln.AnabelianGeometry.Foundations.LFunctions.LPolynomialDegree.Integrality
+import Gln.AnabelianGeometry.Foundations.LFunctions.LPolynomialDegree.Assembly
+
+namespace PadicSections
+namespace G
+namespace LPolynomialComparison
+
+theorem ramifiedSUnitLPolynomialBound_holds : CharacterLPolynomial.RamifiedSUnitLPolynomialBound :=
+  FrobeniusOrbitSums.glue_holds ConstantBaseChange.constantFieldExtension_properties_holds ConstantBaseChange.constantBaseChangeExists_holds EffectiveDivisorNewtonIdentity.newton_holds
+    (FrobeniusOrbitSums.orb_holds ConstantBaseChange.constantFieldExtension_properties_holds) (FrobeniusOrbitSums.van_holds ConstantBaseChange.constantFieldExtension_properties_holds) FrobeniusOrbitSums.effectiveDivisorSumIntegral_holds
+
+theorem reductionHypothesisOfKummer_of_modL (hM : SUnitExceptionalSet.LPolynomialComparisonModPrime) : KummerReductionSourceData.ReductionHypothesisOfKummer :=
+  SUnitExceptionalSet.reductionHypothesisOfKummer_of SUnitExceptionalSet.h0_holds (CharacterLPolynomial.h1_of ramifiedSUnitLPolynomialBound_holds CharacterLPolynomial.genusEx_holds)
+    (CharacterLPolynomial.lineLPolynomialDegreeLeTwo_of ramifiedSUnitLPolynomialBound_holds CharacterLPolynomial.line_holds) SUnitExceptionalSet.baUnit_holds SUnitExceptionalSet.teichmullerRingFiniteIntegral_holds hM LPolynomialDvdAlgebra.lift_holds
+    ValuationStatement.val_holds
+
+end LPolynomialComparison
+end G
+end PadicSections

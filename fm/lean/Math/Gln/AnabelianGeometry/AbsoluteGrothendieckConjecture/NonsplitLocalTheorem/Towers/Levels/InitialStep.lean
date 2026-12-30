@@ -1,0 +1,15 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitLocalTheorem.Notation
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitLocalTheorem.Towers.GaussFields.GaussPointClasses
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitLocalTheorem.Towers.GaussFields.InertiaRestriction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitLocalTheorem.Towers.GaussFields.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitLocalTheorem.Towers.Levels.QuotientLatticePoint
+
+section
+namespace AbsoluteGrothendieck.CrossedProductExtension.W80
+open AbsoluteGrothendieck.CrossedProductExtension.L0 AbsoluteGrothendieck.CrossedProductExtension.W71
+variable (p : ℕ) [Fact p.Prime]
+
+theorem oneStepClusters_holds₄ : StepZeroStatement p := Mult.step0_main p (w71_Ex p) (gaussFieldIsometricEmbeddings_holds₂ p)
+
+end AbsoluteGrothendieck.CrossedProductExtension.W80
+end

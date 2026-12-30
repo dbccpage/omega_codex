@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16777. Recovered claim (low value): bell_polytope_codebase_chsh_violation_and_lhv_audit: **Theorem 135 (Bell Polytope CHSH Non-Signalling PR-Box Violation vs. Classical LHV Factorization Codebase Audit).** In a 3-module Bell polytope settlement codebase (`pricing_bell.py`, `tax_bell.py`, `settlement_bell.py`) auditing 4-context CHSH c Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6166. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.bell_polytope_codebase_chsh_violation_and_lhv_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "1e9af7f02337a17fed04d76aca05becdd9103f71e1d3c6b30f51bd59e0d5cb1f",
+  "statement": "Discharged by DER-16777. Recovered claim (low value): bell_polytope_codebase_chsh_violation_and_lhv_audit: **Theorem 135 (Bell Polytope CHSH Non-Signalling PR-Box Violation vs. Classical LHV Factorization Codebase Audit).** In a 3-module Bell polytope settlement codebase (`pricing_bell.py`, `tax_bell.py`, `settlement_bell.py`) auditing 4-context CHSH c Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6166. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.bell_polytope_codebase_chsh_violation_and_lhv_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "939e80db151c80c4288b707ac1d0aaec64213a661b271b64f2f7396ca941da15",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

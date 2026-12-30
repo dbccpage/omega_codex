@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): o_excludes_bs: O excludes Bs. Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N12. Discharged by DER-705.",
-  "statement_sha256": "cb139e40b5539a2acee1f05ace4428ba0ae5bbe5925ebbb978ba6d042feb1ce4",
+  "statement_sha256": "a277e358ee738e1eff8cfe5ba230fd42ad3c621113213f5bcd4b6a5bb05a3982",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "For every setting, symmetry would supply the reverse edge refuted by the one-way reading.",
-    "reviewed_statement_sha256": "cb139e40b5539a2acee1f05ace4428ba0ae5bbe5925ebbb978ba6d042feb1ce4",
+    "reviewed_statement_sha256": "a277e358ee738e1eff8cfe5ba230fd42ad3c621113213f5bcd4b6a5bb05a3982",
     "slug": "one-way-designated-edge-excludes-symmetry",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

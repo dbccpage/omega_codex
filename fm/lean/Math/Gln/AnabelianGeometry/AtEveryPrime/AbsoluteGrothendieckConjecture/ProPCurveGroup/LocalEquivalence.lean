@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPCurveGroup.LocalEquivalence
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.CurveEigensectionCount
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPCurveGroup.Main
+
+namespace AbsoluteGrothendieck.CurveSurfaceGroup
+variable (p : ℕ) [Fact p.Prime]
+
+theorem curveGroupMarkedType_holds_atEveryPrime : CurveGroupMarkedTypeAtEveryPrime p := curveGroupMarkedType_of_coreStatement₂_atEveryPrime p (CurveHodgeTateWeights.curve_eigensection_count_holds_atEveryPrime p)
+
+theorem homologyHodgeTateWeightsLeOne_holds_atEveryPrime : HomologyHodgeTateWeightsLeOneAtEveryPrime p := homologyHodgeTateWeightsLeOne_of_coreStatement_atEveryPrime p (CurveHodgeTateWeights.curve_eigensection_count_holds_atEveryPrime p)
+
+theorem localTheoremConverse_holds₄_atEveryPrime : CurveGroupLocalTheoremConverseAtEveryPrime p := localTheoremConverse_of_coreStatement_atEveryPrime p (CurveHodgeTateWeights.curve_eigensection_count_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.CurveSurfaceGroup

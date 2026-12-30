@@ -1,0 +1,14 @@
+import Gln.Results.Clauses.LFunctions.DualFunctionalEquation.Assembly
+import Gln.Results.Clauses.GaloisRepresentations.PureRepresentations.Main
+import Gln.Results.Clauses.LFunctions.SerreFactors.PolesConductorMain
+
+set_option autoImplicit false
+
+namespace MainClauses.ArithmeticGeometry
+
+theorem functionalEquation : FunctionalEquation :=
+  DualFunctionalEquation.functionalEquation_of pureMotives isobaricReciprocity serreFactorsAreAutomorphic artinConductor serrePolesOfExact poles_main
+
+theorem pureWeilDeligne : PureWeilDeligne := DualFunctionalEquation.pureWeilDeligne_of pureMotives ReciprocityAllWeights.WeightMonodromy₂.weightMonodromy
+
+end MainClauses.ArithmeticGeometry

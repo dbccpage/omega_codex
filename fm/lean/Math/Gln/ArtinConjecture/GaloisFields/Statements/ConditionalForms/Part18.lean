@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.MassFormula.NormalizedMassChain
+import Gln.ArtinConjecture.GaloisFields.Statements.TensorProductTheorem.Pieces
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def TensorFormOfWhittakerInjective : Prop := ArtinGalois.AutomorphicHeckeAnalysis.TensorDecompositionPieces.WhittakerCoefficientInjective₂ → ArtinGalois.AutomorphicHeckeAnalysis.TensorDecompositionPieces.GoodVectorFactorisableSum → ArtinGalois.AutomorphicHeckeAnalysis.TensorDecompositionPieces.TransY → ArtinGalois.AutomorphicHeckeAnalysis.Mz.XTensorY
+end ArtinGalois.ConditionalImplications

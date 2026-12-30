@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalForms.Part08
+import Gln.ArtinConjecture.GaloisFields.Statements.ThetaSystems.CentralCharacterLocalLaws
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def CentralCharacterOfLocalLaws : Prop := ArtinGalois.AutomorphicHeckeAnalysis.Cen2.SplitCentralLawUnramified → ArtinGalois.AutomorphicHeckeAnalysis.Cen2.InertCentralLawUnramified → ArtinGalois.AutomorphicHeckeAnalysis.Cen2.GlobLaw → ArtinGalois.ConditionalImplications.CentralCharacterOfArchRegularity
+end ArtinGalois.ConditionalImplications

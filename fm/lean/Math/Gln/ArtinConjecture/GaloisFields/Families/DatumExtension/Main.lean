@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.GaloisFields.Families.SystemOverGroundFields.TransportStatement
+import Gln.ArtinConjecture.GaloisFields.Families.DatumTransport.CyclicCompositum
+import Gln.ArtinConjecture.GaloisFields.Families.DatumExtension.Places
+import Gln.ArtinConjecture.GaloisFields.Families.DatumExtension.NeatLevel
+import Gln.ArtinConjecture.GaloisFields.Families.DatumExtension.SplitFrobeniusReindexing
+import Gln.ArtinConjecture.GaloisFields.Families.DatumExtension.Conclusion
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGaloisProofs.rk_sk.oneDatumEv_holds : ArtinGaloisProofs.rk_sk.OneDatumEv :=
+  ArtinGaloisProofs.rks_one.join_holds ArtinGaloisProofs.rks_one.split_holds ArtinGaloisProofs.rks_one.places_holds ArtinGaloisProofs.rks_one.levelUp_holds
+    ArtinGaloisProofs.rks_one.frobEx_holds ArtinGaloisProofs.rks_one.reidx_holds ArtinGaloisProofs.rk_sk.pEx_holds

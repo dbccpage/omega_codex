@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.UnramifiedArtinSchreier.FromZeta
+import Gln.AnabelianGeometry.Foundations.LFunctions.UnitRootZeta.Comparison
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldLFunctionRoots
+
+theorem p1_holds_of_set (hS : ConstantExtensionFrobeniusData) : ArtinSchreierClassesFiniteTorsion := artinSchreierClassesFiniteTorsion_of_unitRootCount stableRankEqUnitRootCount_holds hS
+
+end FunctionFieldLFunctionRoots
+end G
+end PadicSections

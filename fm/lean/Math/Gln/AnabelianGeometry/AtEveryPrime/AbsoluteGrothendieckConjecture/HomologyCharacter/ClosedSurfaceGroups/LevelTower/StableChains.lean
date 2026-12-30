@@ -1,0 +1,1132 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.LevelTower.StableChains
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.LevelTower.FormDetection
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.LevelTower.StableChainInduction
+
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Du.dc_Dat_atEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Du.dc_Dat
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Du.dc_Dat_atEveryPrime (N hN hu hρ inv s)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Du.dc_Dat_atEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.BaseAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.Base
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.BaseAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.BaseAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.CapAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.Cap
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.CapAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.CapAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.CtxAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.Ctx
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.CtxAtEveryPrime (P toBaseAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.CtxAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.ModAtEveryPrime (C IsFull IsModPowerKernel V FormHasWeight₂ ab d e ex h hV)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime (C G P c c_ind c_wt)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime (N a ha map y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Pd.PDcAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Pd.PDc
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Pd.PDcAtEveryPrime (U d x κ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Pd.PDcAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.St
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.ClosedGroupSteps (sc_cl_atEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.St
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.CtxAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.Ctx
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.CtxAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.CtxAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime (IsModPowerKernel V MarkedFormHasWeight ab b d e ex h)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.PtAtEveryPrime (G P c c_ind c_wt)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime (N a ha y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.LocalPropertyBAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.LocalPropertyB
+export _root_.AbsoluteGrothendieck.ConstantClassPlane.PBAtEveryPrime (A F r χ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.LocalPropertyBAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.LocalPropertyDAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.LocalPropertyD
+export _root_.AbsoluteGrothendieck.ConstantClassPlane.PlaneClassDataAtEveryPrime (U d x κ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.LocalPropertyDAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.SrcAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Src
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.SrcAtEveryPrime (G U c hM hN pair φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.SrcAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InCAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InC
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InCAtEveryPrime (ex hy)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InCAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InGAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InG
+export _root_.AbsoluteGrothendieck.PointsSpecialisationsForms.GaussFieldCocycleHypothesesAtEveryPrime (d det ext res)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InGAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem (exists_pair_foxDerivationMatrix_atEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0 (ArithAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.ArithAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.Arith
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.ArithAtEveryPrime (G1 G1_open cont mem res ρ1)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.ArithAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.ModAtEveryPrime (IsFull IsModPowerKernel V FormHasWeight₂ ab d e h)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime (G P c c_ind c_wt)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime (N a ha map y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerCAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerC
+export _root_.AbsoluteGrothendieck.ConstantClassPlane.PBAtEveryPrime (A F r χ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerCAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerDAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerD
+export _root_.AbsoluteGrothendieck.ConstantClassPlane.PlaneClassDataAtEveryPrime (U d x κ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerDAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.PointsSpecialisationsForms.InGAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.PointsSpecialisationsForms.InG
+export _root_.AbsoluteGrothendieck.PointsSpecialisationsForms.GaussFieldCocycleHypothesesAtEveryPrime (d det ext res)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.PointsSpecialisationsForms.InGAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.CrossedProductTowers
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.CrossedProductTowers (GaloisSemidirectProductAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.CrossedProductTowers
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.CrossedProductTowers.Pre0AtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.CrossedProductTowers.Pre0
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.CrossedProductTowers.Pre0AtEveryPrime (M a cont x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem.CrossedProductTowers.Pre0AtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0 (ArithAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Du.dc_Dat_atEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Du.dc_Dat
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Du.dc_Dat_atEveryPrime (N hN hu hρ inv s)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Du.dc_Dat_atEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.BaseAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.Base
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.BaseAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.BaseAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.CapAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.Cap
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.CapAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.CapAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.CtxAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.Ctx
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.CtxAtEveryPrime (P toBaseAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.CtxAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.ModAtEveryPrime (C IsFull IsModPowerKernel V FormHasWeight₂ ab d e ex h hV)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime (C G P c c_ind c_wt)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime (N a ha map y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Pd.PDcAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Pd.PDc
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Pd.PDcAtEveryPrime (U d x κ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Pd.PDcAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.St
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.ClosedGroupSteps (sc_cl_atEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.St
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.CtxAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.Ctx
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.CtxAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.CtxAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime (IsModPowerKernel V MarkedFormHasWeight ab b d e ex h)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.PtAtEveryPrime (G P c c_ind c_wt)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime (N a ha y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.SrcAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Src
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.SrcAtEveryPrime (G U c hM hN pair φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.SrcAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InCAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InC
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InCAtEveryPrime (ex hy)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.Up.PointsSpecialisationsForms.InCAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0 (ArithAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0 (ArithAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.CtxAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.Ctx
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.CtxAtEveryPrime (P toBaseAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.CtxAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.ModAtEveryPrime (C IsFull IsModPowerKernel V ClosedFormHasWeight ab d e ex h hV)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.PtAtEveryPrime (C G P c c_ind c_wt)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.TrAtEveryPrime (N a ha map y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.CtxAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.Ctx
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.CtxAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.CtxAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.ModAtEveryPrime (IsModPowerKernel V MarkedFormHasWeight₂ ab b d e ex h)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.PtAtEveryPrime (G P c c_ind c_wt)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.TrAtEveryPrime (N a ha y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q (exists_pair_foxDerivationMatrix₂_atEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0 (ArithAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.ArithAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.Arith
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.ArithAtEveryPrime (G1 G1_open cont mem res ρ1)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.ArithAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.ModAtEveryPrime (IsFull IsModPowerKernel V ClosedFormHasWeight ab d e h)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.PtAtEveryPrime (G P c c_ind c_wt)
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.PtAtEveryPrime (AlgAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.TrAtEveryPrime (N a ha map y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.ConstantClassPlane.AbelRelationPartDAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.ConstantClassPlane.AbelRelationPartD
+export _root_.AbsoluteGrothendieck.ConstantClassPlane.PBAtEveryPrime (A F r χ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.ConstantClassPlane.AbelRelationPartDAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.ConstantClassPlane.AbelRelationPartEAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.ConstantClassPlane.AbelRelationPartE
+export _root_.AbsoluteGrothendieck.ConstantClassPlane.PlaneClassDataAtEveryPrime (U d x κ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.ConstantClassPlane.AbelRelationPartEAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.InGAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.InG
+export _root_.AbsoluteGrothendieck.PointsSpecialisationsForms.GaussFieldCocycleHypothesesAtEveryPrime (d det ext res)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.InGAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.CrossedProductTowers (GaloisSemidirectProductAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers.Pre0AtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers.Pre0
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.CrossedProductTowers.Pre0AtEveryPrime (M a cont x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers.Pre0AtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.W80.Ps.ps_D_atEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.W80.Ps.ps_D
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.W80.Ps.ps_D_atEveryPrime (N a ha hu y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.W80.Ps.ps_D_atEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.LevelTower.Nl
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.Nl (ab_conj_of_mem₂_atEveryPrime coeff_eq_of_sum_smul_form_eq₂_atEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.LevelTower.Nl
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.LevelTower.ScAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.LevelTower.Sc
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.ScAtEveryPrime (sc_form_hom sc_twist)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.LevelTower.ScAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0 (ArithAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.BaseAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.Base
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.BaseAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.BaseAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.CapAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.Cap
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.CapAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.CapAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.CtxAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.Ctx
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.CtxAtEveryPrime (P toBaseAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.CtxAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.ModAtEveryPrime (C IsFull IsModPowerKernel V ClosedFormHasWeight ab d e ex h hV)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.PtAtEveryPrime (C G P c c_ind c_wt)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.TrAtEveryPrime (N a ha map y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.CtxAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.Ctx
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.CtxAtEveryPrime (F g x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.CtxAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.ModAtEveryPrime (IsModPowerKernel V MarkedFormHasWeight₂ ab b d e ex h)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.PtAtEveryPrime (G P c c_ind c_wt)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.TrAtEveryPrime (N a ha y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q (exists_pair_foxDerivationMatrix₂_atEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0 (CtxAtEveryPrime ModAtEveryPrime PtAtEveryPrime StepAtEveryPrime SymAtEveryPrime)
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0 (ArithAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.ArithAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.Arith
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.ArithAtEveryPrime (G1 G1_open cont mem res ρ1)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.ArithAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.ModAtEveryPrime (IsFull IsModPowerKernel V ClosedFormHasWeight ab d e h)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.PtAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.Pt
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.PtAtEveryPrime (G P c c_ind c_wt)
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.ClosedSurfaceGroupGalois.L0.PtAtEveryPrime (AlgAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.PtAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.StepAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.Step
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.StepAtEveryPrime (hV hc hπ k ι π φ mapCompEmbedding φ_norm φ_θ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.StepAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.SymAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.Sym
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.SymAtEveryPrime (cont hq mul q u σ φ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.SymAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.TrAtEveryPrime (N a ha map y)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerVAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerV
+export _root_.AbsoluteGrothendieck.ConstantClassPlane.PBAtEveryPrime (A F r χ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerVAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerWAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerW
+export _root_.AbsoluteGrothendieck.ConstantClassPlane.PlaneClassDataAtEveryPrime (U d x κ)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.ConstantClassPlane.CrossedProductTowerWAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.PointsSpecialisationsForms.InGAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.PointsSpecialisationsForms.InG
+export _root_.AbsoluteGrothendieck.PointsSpecialisationsForms.GaussFieldCocycleHypothesesAtEveryPrime (d det ext res)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.PointsSpecialisationsForms.InGAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers (GaloisCrossedProductAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers.Pre0AtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers.Pre0
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.Pre0AtEveryPrime (M a cont x)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers.Pre0AtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.TowerGaussPointClasses (cjAtEveryPrime glAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.FormDetection₃
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.Nl (ab_conj_of_mem₂_atEveryPrime coeff_eq_of_sum_smul_form_eq₂_atEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.FormDetection₃
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.Sc
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.ScAtEveryPrime (sc_form_hom sc_twist)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+
+section
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.Sc
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0
+  AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers Filter Topology Matrix
+
+noncomputable section
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.LevelDecomposition₂ AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.FormDetection₃
+variable {p : ℕ} [Fact p.Prime]
+
+theorem sc_U2 {X : CtxAtEveryPrime p} (A : ArithAtEveryPrime X.toBaseAtEveryPrime) (V0 V' : Subgroup X.F) (hV0 : IsOpen (V0 : Set X.F))
+    (hV' : IsOpen (V' : Set X.F)) (W : Subgroup (padicAbsGaloisGroup p)) (hW : IsOpen (W : Set (padicAbsGaloisGroup p))) :
+    ∃ U2 : Subgroup (padicAbsGaloisGroup p), IsOpen (U2 : Set (padicAbsGaloisGroup p)) ∧ U2.Normal ∧ U2 ≤ W ∧
+      ∀ τ : A.G1, (τ : padicAbsGaloisGroup p) ∈ U2 → ∀ g ∈ V0, A.ρ1 τ g * g⁻¹ ∈ V' := by
+  have hK : IsCompact (V0 : Set X.F) := (V0.isClosed_of_isOpen hV0).isCompact
+  have hΦ : Continuous fun q : A.G1 × X.F => A.ρ1 q.1 q.2 * q.2⁻¹ := A.cont.mul continuous_snd.inv
+  have hev : ∀ᶠ τ in 𝓝 (1 : A.G1), ∀ g ∈ (V0 : Set X.F), A.ρ1 τ g * g⁻¹ ∈ V' :=
+    hK.eventually_forall_of_forall_eventually fun g _ => by
+      have h1 : (fun q : A.G1 × X.F => A.ρ1 q.1 q.2 * q.2⁻¹) (1, g) ∈ (V' : Set X.F) := by
+        simp only [AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.ArithAtEveryPrime.ρ_one, MulAut.one_apply, mul_inv_cancel]
+        exact one_mem V'
+      exact hΦ.continuousAt.preimage_mem_nhds (hV'.mem_nhds h1)
+  obtain ⟨t, hts, hto, h1t⟩ := mem_nhds_iff.1 hev
+  have hto' : IsOpen (Subtype.val '' t : Set (padicAbsGaloisGroup p)) := A.G1_open.isOpenMap_subtype_val t hto
+  obtain ⟨H, hH⟩ := ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one (hto'.inter hW)
+    ⟨⟨1, h1t, rfl⟩, one_mem W⟩
+  refine ⟨H.toSubgroup, H.isOpen, inferInstance, fun x hx => (hH hx).2, fun τ hτ g hg => ?_⟩
+  obtain ⟨τ', hτ't, hτ'⟩ := (hH hτ).1
+  rw [Subtype.ext hτ'] at hτ't
+  exact hts hτ't g hg
+
+theorem sc_unif {X : CtxAtEveryPrime p} (A : ArithAtEveryPrime X.toBaseAtEveryPrime) (V' : Subgroup X.F) (hV' : IsOpen (V' : Set X.F)) :
+    ∃ U : Subgroup (padicAbsGaloisGroup p), IsOpen (U : Set (padicAbsGaloisGroup p)) ∧
+      ∀ σ τ : A.G1, (τ : padicAbsGaloisGroup p) ∈ U → A.co σ τ * (A.co (σ * τ * σ⁻¹) σ)⁻¹ ∈ V' := by
+  have hc : CompactSpace A.G1 :=
+    isCompact_iff_compactSpace.mp (A.G1.isClosed_of_isOpen A.G1_open).isCompact
+  have hΦ : Continuous fun q : A.G1 × A.G1 => A.co q.2 q.1 * (A.co (q.2 * q.1 * q.2⁻¹) q.2)⁻¹ :=
+    (A.co_cont.comp (continuous_snd.prodMk continuous_fst)).mul
+      (A.co_cont.comp (((continuous_snd.mul continuous_fst).mul continuous_snd.inv).prodMk continuous_snd)).inv
+  have hev : ∀ᶠ τ in 𝓝 (1 : A.G1), ∀ σ ∈ (Set.univ : Set A.G1), A.co σ τ * (A.co (σ * τ * σ⁻¹) σ)⁻¹ ∈ V' :=
+    isCompact_univ.eventually_forall_of_forall_eventually fun σ _ => by
+      have h1 : (fun q : A.G1 × A.G1 => A.co q.2 q.1 * (A.co (q.2 * q.1 * q.2⁻¹) q.2)⁻¹) (1, σ) ∈
+          (V' : Set X.F) := by
+        simp only [mul_one, mul_inv_cancel, AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.ArithAtEveryPrime.co_one_left, AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceGroupGalois.L0.ArithAtEveryPrime.co_one_right, inv_one]
+        exact one_mem V'
+      exact hΦ.continuousAt.preimage_mem_nhds (hV'.mem_nhds h1)
+  obtain ⟨t, hts, hto, h1t⟩ := mem_nhds_iff.1 hev
+  have hto' : IsOpen (Subtype.val '' t : Set (padicAbsGaloisGroup p)) := A.G1_open.isOpenMap_subtype_val t hto
+  obtain ⟨H, hH⟩ := ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one hto' ⟨1, h1t, rfl⟩
+  refine ⟨H.toSubgroup, H.isOpen, fun σ τ hτ => ?_⟩
+  obtain ⟨τ', hτ't, hτ'⟩ := hH hτ
+  rw [Subtype.ext hτ'] at hτ't
+  exact hts hτ't σ (Set.mem_univ _)
+
+theorem sc_inr_conj {X : CtxAtEveryPrime p} {A : ArithAtEveryPrime X.toBaseAtEveryPrime} (σ τ : A.G1) :
+    (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr σ * AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr τ * (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr σ)⁻¹ : GaloisCrossedProductAtEveryPrime A).left = A.co σ τ * (A.co (σ * τ * σ⁻¹) σ)⁻¹ := by
+  have h2 : (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr (σ * τ * σ⁻¹) * AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr σ : GaloisCrossedProductAtEveryPrime A) =
+      AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl (A.co (σ * τ * σ⁻¹) σ) * AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr (σ * τ) := by
+    rw [AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr_mul_inr, inv_mul_cancel_right]
+  have h3 : ∀ a b c d : GaloisCrossedProductAtEveryPrime A, a * (b * (c * d)) * d⁻¹ = a * b * c := fun _ _ _ _ => by group
+  rw [AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr_mul_inr, eq_inv_mul_of_mul_eq h2.symm, h3, ← map_inv, ← map_mul]
+  simp
+
+theorem sc_cl {X : CtxAtEveryPrime p} {A : ArithAtEveryPrime X.toBaseAtEveryPrime} (e u : GaloisCrossedProductAtEveryPrime A) (el ul : X.F) (er ur : A.G1)
+    (he : AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl el * AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr er = e) (hu : AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl ul * AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr ur = u) :
+    (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl ((e * u * e⁻¹).left) : GaloisCrossedProductAtEveryPrime A) = AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl (cjAtEveryPrime e ul) * AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl el *
+      AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl ((AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr er * AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr ur * (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr er)⁻¹ : GaloisCrossedProductAtEveryPrime A).left) *
+      AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl (A.ρ1 (er * ur * er⁻¹) el⁻¹) := by
+  have hl : ∀ a : GaloisCrossedProductAtEveryPrime A, (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl a.left : GaloisCrossedProductAtEveryPrime A) = a * (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr a.right)⁻¹ := fun a =>
+    eq_mul_inv_of_mul_eq (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl_left_mul_inr_right a)
+  have her : e.right = er := by rw [← he]; simp
+  have hur : u.right = ur := by rw [← hu]; simp
+  rw [hl (e * u * e⁻¹), hl (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr er * AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr ur * (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr er)⁻¹), AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl_aut, cjAtEveryPrime,
+    ← AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.conj_inl, map_inv (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl (A := A)) el]
+  simp only [AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.mul_right, AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inv_right, AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.right_inr, her, hur]
+  rw [← he, ← hu]
+  group
+
+theorem sc_gam {X : CtxAtEveryPrime p} {A : ArithAtEveryPrime X.toBaseAtEveryPrime} (b : sc_B0 A) (V' : Subgroup X.F) (hV' : IsOpen (V' : Set X.F))
+    (hk : ∀ e ∈ b.E0, ∀ w ∈ V', cjAtEveryPrime e w ∈ V') (W : Subgroup (padicAbsGaloisGroup p)) (hW : IsOpen (W : Set (padicAbsGaloisGroup p))) :
+    ∃ (U2 : Subgroup (padicAbsGaloisGroup p)) (Γ' : Subgroup b.E0), IsOpen (U2 : Set (padicAbsGaloisGroup p)) ∧ U2 ≤ W ∧ U2 ≤ b.U0 ∧
+      Γ'.Normal ∧ Γ'.FiniteIndex ∧ ∀ e : b.E0, e ∈ Γ' ↔ (e : GaloisCrossedProductAtEveryPrime A).left ∈ V' ∧ glAtEveryPrime (e : GaloisCrossedProductAtEveryPrime A) ∈ U2 := by
+  obtain ⟨U'', hU'', -, hco⟩ := A.co_small V' hV'
+  obtain ⟨U3, hU3o, hU3⟩ := sc_unif A V' hV'
+  obtain ⟨U2, ho, hn, hle, hmv⟩ := sc_U2 A b.M.V V' (exists_pair_foxDerivationMatrix₂_atEveryPrime b.M).1 hV' (W ⊓ b.U0 ⊓ U'' ⊓ U3)
+    (((hW.inter b.U0_open).inter hU'').inter hU3o)
+  have hρ : ∀ e ∈ b.E0, ∀ w ∈ V', A.ρ1 e.right w ∈ V' := fun e he w hw => by
+    have h := hk (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr e.right) ((b.mem0 _).2 ⟨one_mem _, ((b.mem0 e).1 he).2⟩) w hw
+    simpa [cjAtEveryPrime] using h
+  let Γ' : Subgroup b.E0 :=
+    { carrier := {e | (e : GaloisCrossedProductAtEveryPrime A).left ∈ V' ∧ glAtEveryPrime (e : GaloisCrossedProductAtEveryPrime A) ∈ U2}
+      mul_mem' := fun {a c} ha hc => ⟨mul_mem (mul_mem ha.1 (hρ a a.2 _ hc.1))
+        (hco _ _ (hle ha.2).1.2 (hle hc.2).1.2), mul_mem ha.2 hc.2⟩
+      one_mem' := ⟨one_mem _, one_mem _⟩
+      inv_mem' := fun {a} ha => by
+        have hai : (((a : GaloisCrossedProductAtEveryPrime A).right⁻¹ : A.G1) : padicAbsGaloisGroup p) ∈ U'' := by
+          rw [Subgroup.coe_inv]; exact inv_mem (hle ha.2).1.2
+        refine ⟨?_, inv_mem ha.2⟩
+        show ((a : GaloisCrossedProductAtEveryPrime A)⁻¹).left ∈ V'
+        rw [AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inv_left]
+        exact mul_mem (inv_mem (hco _ _ hai (hle ha.2).1.2)) (hρ _ (inv_mem a.2) _ (inv_mem ha.1)) }
+  have hl : ∀ a c : b.E0, glAtEveryPrime (a : GaloisCrossedProductAtEveryPrime A) ∈ U2 → glAtEveryPrime (c : GaloisCrossedProductAtEveryPrime A) ∈ U2 →
+      (a : GaloisCrossedProductAtEveryPrime A).left⁻¹ * (c : GaloisCrossedProductAtEveryPrime A).left ∈ V' → a⁻¹ * c ∈ Γ' := fun a c ha hc hac => by
+    have ha' : (((a : GaloisCrossedProductAtEveryPrime A).right : A.G1) : padicAbsGaloisGroup p) ∈ U'' := (hle ha).1.2
+    have hc' : (((c : GaloisCrossedProductAtEveryPrime A).right : A.G1) : padicAbsGaloisGroup p) ∈ U'' := (hle hc).1.2
+    have hai : (((a : GaloisCrossedProductAtEveryPrime A).right⁻¹ : A.G1) : padicAbsGaloisGroup p) ∈ U'' := by
+      rw [Subgroup.coe_inv]; exact inv_mem ha'
+    refine ⟨?_, mul_mem (inv_mem ha) hc⟩
+    show ((a : GaloisCrossedProductAtEveryPrime A)⁻¹ * c).left ∈ V'
+    have e1 : ((a : GaloisCrossedProductAtEveryPrime A)⁻¹ * c).left = (A.co (a : GaloisCrossedProductAtEveryPrime A).right⁻¹ (a : GaloisCrossedProductAtEveryPrime A).right)⁻¹ *
+        A.ρ1 (a : GaloisCrossedProductAtEveryPrime A).right⁻¹ ((a : GaloisCrossedProductAtEveryPrime A).left⁻¹ * (c : GaloisCrossedProductAtEveryPrime A).left) *
+          A.co (a : GaloisCrossedProductAtEveryPrime A).right⁻¹ (c : GaloisCrossedProductAtEveryPrime A).right := by
+      simp only [AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.mul_left, AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inv_left, AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inv_right, map_mul, mul_assoc]
+    rw [e1]
+    exact mul_mem (mul_mem (inv_mem (hco _ _ hai ha')) (hρ _ (inv_mem a.2) _ hac)) (hco _ _ hai hc')
+  refine ⟨U2, Γ', ho, fun x hx => (hle hx).1.1.1, fun x hx => (hle hx).1.1.2, ⟨fun u hu e => ?_⟩, ?_,
+    fun e => Iff.rfl⟩
+  · have h2 : glAtEveryPrime ((e : GaloisCrossedProductAtEveryPrime A) * (u : GaloisCrossedProductAtEveryPrime A) * (e : GaloisCrossedProductAtEveryPrime A)⁻¹) ∈ U2 := hn.conj_mem _ hu.2 (glAtEveryPrime (e : GaloisCrossedProductAtEveryPrime A))
+    refine ⟨?_, h2⟩
+    have hel : (e : GaloisCrossedProductAtEveryPrime A).left ∈ b.M.V := ((b.mem0 _).1 e.2).1
+    have hinl : (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl (e : GaloisCrossedProductAtEveryPrime A).left : GaloisCrossedProductAtEveryPrime A) ∈ b.E0 := (b.mem0 _).2 ⟨hel, one_mem _⟩
+    have k := sc_cl (e : GaloisCrossedProductAtEveryPrime A) (u : GaloisCrossedProductAtEveryPrime A) _ _ _ _ (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl_left_mul_inr_right _)
+      (AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl_left_mul_inr_right _)
+    rw [← map_mul, ← map_mul, ← map_mul, AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inl_inj, sc_inr_conj] at k
+    show ((e : GaloisCrossedProductAtEveryPrime A) * u * (e : GaloisCrossedProductAtEveryPrime A)⁻¹).left ∈ V'
+    rw [k]
+    have e2 : ∀ a b' c d : X.F, a * b' * c * d = a * (b' * c * b'⁻¹) * (b' * (d * b') * b'⁻¹) :=
+      fun _ _ _ _ => by group
+    rw [e2 (cjAtEveryPrime (e : GaloisCrossedProductAtEveryPrime A) (u : GaloisCrossedProductAtEveryPrime A).left) (e : GaloisCrossedProductAtEveryPrime A).left]
+    refine mul_mem (mul_mem (hk e e.2 _ hu.1) ?_) ?_
+    · have := hk _ hinl _ (hU3 (e : GaloisCrossedProductAtEveryPrime A).right (u : GaloisCrossedProductAtEveryPrime A).right (hle hu.2).2)
+      simpa [cjAtEveryPrime] using this
+    · have h4 := hmv ((e : GaloisCrossedProductAtEveryPrime A) * u * (e : GaloisCrossedProductAtEveryPrime A)⁻¹).right h2 _ (inv_mem hel)
+      rw [inv_inv] at h4
+      have := hk _ hinl _ h4
+      simpa [cjAtEveryPrime] using this
+  · have := Subgroup.quotient_finite_of_isOpen V' hV'
+    have := Subgroup.quotient_finite_of_isOpen U2 ho
+    classical
+    obtain ⟨κ, hκ⟩ : ∃ κ : b.E0 → padicAbsGaloisGroup p ⧸ U2, ∀ e, κ e = (glAtEveryPrime (e : GaloisCrossedProductAtEveryPrime A) : padicAbsGaloisGroup p ⧸ U2) :=
+      ⟨_, fun _ => rfl⟩
+    obtain ⟨r, hr⟩ : ∃ r : padicAbsGaloisGroup p ⧸ U2 → b.E0, ∀ e : b.E0, κ (r (κ e)) = κ e :=
+      ⟨fun k => if h : ∃ e : b.E0, κ e = k then h.choose else 1, fun e => by
+        have h : ∃ e' : b.E0, κ e' = κ e := ⟨e, rfl⟩
+        simp only [dif_pos h]
+        exact h.choose_spec⟩
+    have hU : ∀ e : b.E0, glAtEveryPrime ((((r (κ e))⁻¹ * e : b.E0) : GaloisCrossedProductAtEveryPrime A)) ∈ U2 := fun e => by
+      have h : ((glAtEveryPrime ((r (κ e) : b.E0) : GaloisCrossedProductAtEveryPrime A) : padicAbsGaloisGroup p) : padicAbsGaloisGroup p ⧸ U2) =
+          (glAtEveryPrime (e : GaloisCrossedProductAtEveryPrime A) : padicAbsGaloisGroup p ⧸ U2) := by
+        rw [← hκ, ← hκ]; exact hr e
+      exact QuotientGroup.eq.1 h
+    have : Finite (b.E0 ⧸ Γ') := Finite.of_injective
+      (fun q : b.E0 ⧸ Γ' => (κ q.out, ((((r (κ q.out))⁻¹ * q.out : b.E0) : GaloisCrossedProductAtEveryPrime A).left : X.F ⧸ V')))
+      fun q q' h => by
+        obtain ⟨h1, h2⟩ := Prod.ext_iff.1 h
+        have h1' : κ q.out = κ q'.out := h1
+        have k := QuotientGroup.eq.1 h2
+        have ha := hU q.out
+        rw [h1'] at k ha
+        rw [← q.out_eq', ← q'.out_eq']
+        refine QuotientGroup.eq.2 ?_
+        have e1 : q.out⁻¹ * q'.out = ((r (κ q'.out))⁻¹ * q.out)⁻¹ * ((r (κ q'.out))⁻¹ * q'.out) := by
+          group
+        rw [e1]
+        exact hl _ _ ha (hU q'.out) k
+    exact Subgroup.finiteIndex_of_finite_quotient
+
+end
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+
+end
+
+section
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.Sc
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0
+  AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers Filter Topology Matrix
+
+noncomputable section
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.LevelDecomposition₂ AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.FormDetection₃
+variable {p : ℕ} [Fact p.Prime]
+variable {X : CtxAtEveryPrime p} {A : ArithAtEveryPrime X.toBaseAtEveryPrime}
+
+theorem sc_wt_of {M : ModAtEveryPrime X} (c : Fin M.h → ℂ_[p]) (U : Subgroup (padicAbsGaloisGroup p)) (hU : IsOpen (U : Set (padicAbsGaloisGroup p)))
+    (h : ∀ u : A.G1, (u : padicAbsGaloisGroup p) ∈ U → ∀ v ∈ M.V,
+      form c (M.ab (A.ρ1 u v)) = chi p u * (u : padicAbsGaloisGroup p) • form c (M.ab v)) : M.ClosedFormHasWeight 1 c := by
+  refine ⟨(U ⊓ A.G1).comap (padicInertiaSubgroup p).subtype, (hU.inter A.G1_open).preimage continuous_subtype_val,
+    fun τ hτ => (A.mem τ).2 hτ.2, AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.ScAtEveryPrime.sc_form_hom M c, fun τ hτ u hu => ?_⟩
+  have h1 := h ⟨((τ : padicInertiaSubgroup p) : padicAbsGaloisGroup p), hτ.2⟩ hτ.1 u u.2
+  rw [A.res τ _ rfl] at h1
+  rw [zpow_one]
+  exact h1
+
+theorem sc_change {M : ModAtEveryPrime X} (z : PtAtEveryPrime M) (hz : (ClosedSurfaceGroupGalois.L0.PtAtEveryPrime.AlgAtEveryPrime z) A) (P : Matrix (Fin (M.d + 1)) (Fin (M.d + 1)) ℂ_[p])
+    (hP : IsUnit P.det) (U : Subgroup (padicAbsGaloisGroup p)) (hU : IsOpen (U : Set (padicAbsGaloisGroup p)))
+    (hfix : ∀ u ∈ U, ∀ i j, u • P i j = P i j) :
+    ∃ (c : Fin (M.d + 1) → Fin M.h → ℂ_[p]) (h1 : ∀ j, M.ClosedFormHasWeight 1 (c j)) (h2 : LinearIndependent ℂ_[p] c),
+      (∀ i, c i = ∑ j, P i j • z.c j) ∧ (ClosedSurfaceGroupGalois.L0.PtAtEveryPrime.AlgAtEveryPrime (⟨c, h1, h2, z.G⟩ : PtAtEveryPrime M)) A := by
+  obtain ⟨U', hU', hl⟩ := hz
+  have key : ∀ i, ∀ u : A.G1, (u : padicAbsGaloisGroup p) ∈ U ⊓ U' → ∀ v ∈ M.V,
+      form (∑ j, P i j • z.c j) (M.ab (A.ρ1 u v)) =
+        chi p u * (u : padicAbsGaloisGroup p) • form (∑ j, P i j • z.c j) (M.ab v) := fun i u hu v hv => by
+    simp only [form_sum_smul₅, (hl u hu.2 v hv).2, padicAbsGalois_smul_sum, padicAbsGalois_smul_mul₂, hfix _ hu.1, Finset.mul_sum]
+    exact Finset.sum_congr rfl fun j _ => by ring
+  refine ⟨fun i => ∑ j, P i j • z.c j, fun i => sc_wt_of _ (U ⊓ U') (hU.inter hU') (key i), ?_, fun i => rfl,
+    U ⊓ U', hU.inter hU', fun u hu v hv => ⟨(hl u hu.2 v hv).1, fun i => key i u hu v hv⟩⟩
+  refine Fintype.linearIndependent_iff.2 fun g hg => ?_
+  have h3 : g ᵥ* P = 0 := funext (Fintype.linearIndependent_iff.1 z.c_ind (g ᵥ* P) (by
+    rw [← hg]
+    simp only [Matrix.vecMul, dotProduct, Finset.sum_smul, Finset.smul_sum, mul_smul]
+    exact Finset.sum_comm))
+  have h4 := congrArg (· ᵥ* P⁻¹) h3
+  simp only [Matrix.vecMul_vecMul, Matrix.mul_nonsing_inv P hP, Matrix.vecMul_one, Matrix.zero_vecMul] at h4
+  exact congrFun h4
+
+end
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+
+end
+
+section
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.Sc
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0
+  AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers Filter Topology Matrix
+
+noncomputable section
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.LevelDecomposition₂ AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.FormDetection₃
+variable {p : ℕ} [Fact p.Prime]
+variable {X : CtxAtEveryPrime p} {A : ArithAtEveryPrime X.toBaseAtEveryPrime} {b : sc_B0 A}
+
+theorem conj_one_apply₃ (v : X.F) : cjAtEveryPrime (1 : GaloisCrossedProductAtEveryPrime A) v = v := by simp [cjAtEveryPrime]
+
+theorem conj_inv_conj_apply₂ (e : GaloisCrossedProductAtEveryPrime A) (v : X.F) : cjAtEveryPrime e⁻¹ (cjAtEveryPrime e v) = v := by
+  rw [← conj_mul_apply_atEveryPrime, inv_mul_cancel, conj_one_apply₃]
+
+theorem mem_iff_conj_mem (L : sc_St b) {e : GaloisCrossedProductAtEveryPrime A} (he : e ∈ b.E0) (w : X.F) : w ∈ L.M.V ↔ cjAtEveryPrime e w ∈ L.M.V :=
+  ⟨fun hw => (L.N_eq e he w hw).1, fun hw => by
+    have := (L.N_eq e⁻¹ (inv_mem he) _ hw).1
+    rwa [conj_inv_conj_apply₂] at this⟩
+
+theorem sc_sym (hI : InAtEveryPrime p) {M : ModAtEveryPrime X} (hM : M.IsFull) {e : GaloisCrossedProductAtEveryPrime A} (hk : ∀ w, w ∈ M.V ↔ cjAtEveryPrime e w ∈ M.V) :
+    ∃ y : SymAtEveryPrime M M, y.σ = glAtEveryPrime e ∧ ∀ w ∈ M.V, y.φ w = cjAtEveryPrime e w :=
+  (hI.pair.2 X M).2.1 A e.left e.right hM hk
+
+theorem conj_mem_modPowerKernel₂ (hI : InAtEveryPrime p) (L : sc_St b) {M' : ModAtEveryPrime X} {k : ℕ} (hV : L.M.IsModPowerKernel k M'.V) {e : GaloisCrossedProductAtEveryPrime A}
+    (he : e ∈ b.E0) {w : X.F} (hw : w ∈ M'.V) : cjAtEveryPrime e w ∈ M'.V := by
+  obtain ⟨y, -, hy⟩ := sc_sym hI L.full (mem_iff_conj_mem L he)
+  obtain ⟨hwV, hd⟩ := (hV w).1 hw
+  refine (hV (cjAtEveryPrime e w)).2 ⟨(mem_iff_conj_mem L he w).1 hwV, fun i => ?_⟩
+  choose a ha using hd
+  have h1 : L.M.ab w = (p : ℤ_[p]) ^ k • a := funext fun j => by
+    rw [Pi.smul_apply, smul_eq_mul]
+    exact ha j
+  rw [← hy w hwV, y.hq w hwV, h1, map_smul, Pi.smul_apply, smul_eq_mul]
+  exact Dvd.intro _ rfl
+
+theorem sc_keep' (hI : InAtEveryPrime p) (L : sc_St b) {M' : ModAtEveryPrime X} {k : ℕ} (hV : L.M.IsModPowerKernel k M'.V) {e : GaloisCrossedProductAtEveryPrime A}
+    (he : e ∈ b.E0) (w : X.F) : w ∈ M'.V ↔ cjAtEveryPrime e w ∈ M'.V :=
+  ⟨conj_mem_modPowerKernel₂ hI L hV he, fun hw => by
+    have := conj_mem_modPowerKernel₂ hI L hV (inv_mem he) hw
+    rwa [conj_inv_conj_apply₂] at this⟩
+
+theorem exists_semilinear_matrix_on_forms₄ (hI : InAtEveryPrime p) {M : ModAtEveryPrime X} (z : PtAtEveryPrime M) (y : SymAtEveryPrime M M) :
+    ∃ N1 : Matrix (Fin (M.d + 1)) (Fin (M.d + 1)) ℂ_[p], ∀ v ∈ M.V, ∀ i,
+      form (z.c i) (M.ab (y.φ v)) = chi p y.σ * ∑ j, N1 i j * y.σ • form (z.c j) (M.ab v) := by
+  have h : ∀ i, ∃ μ : Fin (M.d + 1) → ℂ_[p], ∑ j, μ j • z.c j = sc_tw y.σ y.q.toLinearMap (z.c i) := fun i =>
+    (Submodule.mem_span_range_iff_exists_fun ℂ_[p]).mp
+      ((((hI.ex.2.2.2 X).2.2 M).2.2.2.2 z).1 _ (AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.ScAtEveryPrime.sc_twist y (z.c i) (z.c_wt i)).1)
+  choose μ hμ using h
+  refine ⟨fun i j => y.σ • μ i j, fun v hv i => ?_⟩
+  rw [(AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.ScAtEveryPrime.sc_twist y (z.c i) (z.c_wt i)).2 v hv, ← hμ i, form_sum_smul₅, padicAbsGalois_smul_sum]
+  simp only [padicAbsGalois_smul_mul₂]
+
+end
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+
+end
+
+section
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.Sc
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0
+  AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers Filter Topology Matrix
+
+noncomputable section
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.LevelDecomposition₂ AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.FormDetection₃
+variable {p : ℕ} [Fact p.Prime]
+variable {X : CtxAtEveryPrime p} {A : ArithAtEveryPrime X.toBaseAtEveryPrime}
+
+def sc_Law {M : ModAtEveryPrime X} (z : PtAtEveryPrime M) (e : GaloisCrossedProductAtEveryPrime A) (N : Matrix (Fin (M.d + 1)) (Fin (M.d + 1)) ℂ_[p]) : Prop :=
+  ∀ v ∈ M.V, ∀ i, form (z.c i) (M.ab (cjAtEveryPrime e v)) = chi p (glAtEveryPrime e) * ∑ j, N i j * glAtEveryPrime e • form (z.c j) (M.ab v)
+
+theorem sc_law_row {M : ModAtEveryPrime X} {z : PtAtEveryPrime M} {e : GaloisCrossedProductAtEveryPrime A} {N : Matrix (Fin (M.d + 1)) (Fin (M.d + 1)) ℂ_[p]}
+    (h : sc_Law z e N) (i : Fin (M.d + 1)) (r : Fin (M.d + 1) → ℂ_[p])
+    (hr : ∀ v ∈ M.V, form (z.c i) (M.ab (cjAtEveryPrime e v)) = chi p (glAtEveryPrime e) * ∑ j, r j * glAtEveryPrime e • form (z.c j) (M.ab v)) :
+    N i = r :=
+  coeff_eq_of_sum_smul_form_eq₂_atEveryPrime z (glAtEveryPrime e) (N i) r fun v hv => mul_left_cancel₀ (chi_absGalois_ne_zero _) ((h v hv i).symm.trans (hr v hv))
+
+theorem sc_law_mul {M : ModAtEveryPrime X} {z : PtAtEveryPrime M} {e e' : GaloisCrossedProductAtEveryPrime A} {N N' N'' : Matrix (Fin (M.d + 1)) (Fin (M.d + 1)) ℂ_[p]}
+    (h : sc_Law z e N) (h' : sc_Law z e' N') (h'' : sc_Law z (e * e') N'') (hk : ∀ v ∈ M.V, cjAtEveryPrime e' v ∈ M.V) :
+    N'' = N * N'.map (glAtEveryPrime e • ·) := by
+  funext i
+  refine sc_law_row h'' i _ fun v hv => ?_
+  rw [conj_mul_apply_atEveryPrime, h _ (hk v hv) i, galoisPart_mul₃_atEveryPrime, chi_mul_absGalois]
+  simp only [h' v hv, padicAbsGalois_smul_mul₂, absGalois_smul_chi₂, padicAbsGalois_smul_sum, Matrix.mul_apply, Matrix.map_apply, padicAbsGalois_mul_smul₂,
+    Finset.mul_sum, Finset.sum_mul]
+  rw [Finset.sum_comm]
+  exact Finset.sum_congr rfl fun j _ => Finset.sum_congr rfl fun i _ => by ring
+
+theorem sc_law_one {M : ModAtEveryPrime X} {z : PtAtEveryPrime M} {e : GaloisCrossedProductAtEveryPrime A} {N : Matrix (Fin (M.d + 1)) (Fin (M.d + 1)) ℂ_[p]}
+    (h : sc_Law z e N) (hl : e.left ∈ M.V) (hr : ∀ v ∈ M.V, A.ρ1 e.right v ∈ M.V ∧
+      ∀ j, form (z.c j) (M.ab (A.ρ1 e.right v)) = chi p (glAtEveryPrime e) * glAtEveryPrime e • form (z.c j) (M.ab v)) : N = 1 := by
+  funext i
+  refine sc_law_row h i _ fun v hv => ?_
+  simp only [cjAtEveryPrime]
+  rw [ab_conj_of_mem₂_atEveryPrime M hl (hr v hv).1, (hr v hv).2 i]
+  simp [Matrix.one_apply]
+
+theorem sc_law_conj {M : ModAtEveryPrime X} {z z' : PtAtEveryPrime M} {e : GaloisCrossedProductAtEveryPrime A} {N N' P : Matrix (Fin (M.d + 1)) (Fin (M.d + 1)) ℂ_[p]}
+    (h : sc_Law z e N) (hc : ∀ i, z'.c i = ∑ j, P i j • z.c j) (hP : P * N = N' * P.map (glAtEveryPrime e • ·)) :
+    sc_Law z' e N' := by
+  intro v hv i
+  have h1 := congrFun (congrArg (fun Q => Q *ᵥ fun j => glAtEveryPrime e • form (z.c j) (M.ab v)) hP) i
+  simp only [← Matrix.mulVec_mulVec] at h1
+  simp only [Matrix.mulVec, dotProduct, Matrix.map_apply] at h1
+  simp only [hc, form_sum_smul₅, h v hv, padicAbsGalois_smul_sum, padicAbsGalois_smul_mul₂]
+  rw [← h1, Finset.mul_sum]
+  exact Finset.sum_congr rfl fun j _ => by ring
+
+theorem step_matrix_rows_eq {M M' : ModAtEveryPrime X} {z : PtAtEveryPrime M} {z' : PtAtEveryPrime M'} (s : StepAtEveryPrime z z') {e : GaloisCrossedProductAtEveryPrime A}
+    {N : Matrix (Fin (M.d + 1)) (Fin (M.d + 1)) ℂ_[p]} {N' : Matrix (Fin (M'.d + 1)) (Fin (M'.d + 1)) ℂ_[p]}
+    (h : sc_Law z e N) (h' : sc_Law z' e N') (hk : ∀ v ∈ M'.V, cjAtEveryPrime e v ∈ M'.V) (a : Fin (M.d + 1)) :
+    (∀ a', N' (s.ι a) (s.ι a') = N a a') ∧ ∀ j, j ∉ Set.range s.ι → N' (s.ι a) j = 0 := by
+  have h1 : N' (s.ι a) = Function.extend s.ι (N a) 0 := sc_law_row h' _ _ fun v hv => by
+    rw [sc_sum_emb]
+    simp only [s.hc, ← s.hπ v hv, ← s.hπ _ (hk v hv)]
+    exact h v ((s.hV v).1 hv).1 a
+  rw [h1]
+  exact ⟨fun a' => s.ι.injective.extend_apply _ _ _, fun j hj => Function.extend_apply' _ _ _ hj⟩
+
+theorem sc_law_ex (hI : InAtEveryPrime p) {b : sc_B0 A} (L : sc_St b) {M' : ModAtEveryPrime X} {z' : PtAtEveryPrime M'} (s : StepAtEveryPrime L.z z')
+    (hM' : M'.IsFull) (e : b.E0) : ∃ N, sc_Law z' (e : GaloisCrossedProductAtEveryPrime A) N := by
+  obtain ⟨y, hσ, hy⟩ := sc_sym hI hM' (sc_keep' hI L s.hV e.2)
+  obtain ⟨N, hN⟩ := exists_semilinear_matrix_on_forms₄ hI z' y
+  exact ⟨N, fun v hv i => by rw [← hy v hv, ← hσ]; exact hN v hv i⟩
+
+end
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+
+end
+
+section
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.Sc
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0
+  AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers Filter Topology Matrix
+
+noncomputable section
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.LevelDecomposition₂ AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.FormDetection₃
+variable {p : ℕ} [Fact p.Prime]
+
+theorem sc_core (hI : InAtEveryPrime p) (X : CtxAtEveryPrime p) (A : ArithAtEveryPrime X.toBaseAtEveryPrime) (b : sc_B0 A) : hasStableStepOfAnyDepth b := by
+  classical
+  intro L k _
+  obtain ⟨M', z', s, hk, hM', hz', -⟩ := hI.stepEx X A L.M L.z L.alg k
+  have hkeep : ∀ e ∈ b.E0, ∀ w ∈ M'.V, cjAtEveryPrime e w ∈ M'.V := fun e he w hw => conj_mem_modPowerKernel₂ hI L s.hV he hw
+  choose N1 hN1 using sc_law_ex hI L s hM'
+  obtain ⟨U', hU', hl⟩ := id hz'
+  obtain ⟨U2, Γ', hU2, hle, hle0, hn, hf, hmem⟩ := sc_gam b M'.V (exists_pair_foxDerivationMatrix₂_atEveryPrime M').1 hkeep U' hU'
+  let σ : b.E0 →* padicAbsGaloisGroup p :=
+    { toFun := fun e => glAtEveryPrime (e : GaloisCrossedProductAtEveryPrime A), map_one' := rfl, map_mul' := fun _ _ => rfl }
+  have hold := fun (e : b.E0) a =>
+    step_matrix_rows_eq s (fun v hv => (L.N_eq e e.2 v hv).2) (hN1 e) (hkeep e e.2) a
+  obtain ⟨P, N, hP, hPι, hfix, hint, hblk, hrel⟩ := sc_blocks s.ι σ Γ' N1
+    (fun e e' => sc_law_mul (hN1 e) (hN1 e') (hN1 (e * e')) (hkeep e' e'.2))
+    (fun e he => sc_law_one (hN1 e) ((hmem e).1 he).1 (hl _ (hle ((hmem e).1 he).2)))
+    (fun e a => (hold e a).2) (fun e a a' => by rw [(hold e a).1]; exact L.N_int e e.2 a a')
+  obtain ⟨c, h1, h2, hc, halg⟩ := sc_change z' hz' P hP U2 hU2 fun u hu =>
+    hfix ⟨AbsoluteGrothendieck.CharacterOnH2FromWeights.T.SurfaceGroupCrossedProduct.ClosedSurfaceTowers.CrossedProductTowers.GaloisCrossedProductAtEveryPrime.inr ⟨u, b.U0_le (hle0 hu)⟩, (b.mem0 _).2 ⟨one_mem _, hle0 hu⟩⟩
+      ((hmem _).2 ⟨one_mem _, hu⟩)
+  have hcι : ∀ a, c (s.ι a) = z'.c (s.ι a) := fun a => by simp [hc, hPι]
+  refine ⟨⟨M', ⟨c, h1, h2, z'.G⟩, hM', halg, fun e => if h : e ∈ b.E0 then N ⟨e, h⟩ else 0,
+    fun e he i j => ?_, fun e he v hv => ⟨hkeep e he v hv, ?_⟩⟩,
+    ⟨s.k, s.hV, s.π, s.hπ, s.ι, fun j a => ?_, s.φ, s.φ_norm, s.mapCompEmbedding, s.φ_θ⟩, hk, fun e he l j h => ?_⟩
+  · rw [dif_pos he]
+    exact hint _ i j
+  · rw [dif_pos he]
+    exact sc_law_conj (z' := ⟨c, h1, h2, z'.G⟩) (hN1 ⟨e, he⟩) hc (hrel ⟨e, he⟩) v hv
+  · change form (c (s.ι j)) a = _
+    rw [hcι]
+    exact s.hc j a
+  · change (if h : e ∈ b.E0 then N ⟨e, h⟩ else 0) l j = 0
+    rw [dif_pos he]
+    exact hblk _ l j h
+
+theorem sc_ScEx (hI : InAtEveryPrime p) : StableStepChainsExistAtEveryPrime p := sc_ScEx_of_core (sc_core hI)
+
+end
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.ScAtEveryPrime
+
+end

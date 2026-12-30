@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.LinesAssembly
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.OrderCondition
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.KummerOrder
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.Compactness
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.CharacterProducts
+
+namespace PadicSections
+namespace Y
+
+theorem wildDataFromFourIndependence_holds : WildDataFromFourIndependence :=
+  wildDataFromFourIndependence_of_characterConditions primitiveCombinationLowerBound_holds independentAtMostFourOfFour_holds kummer_character_order_lower_bound secondCharacterConditionOfNontrivial_holds characterValueOrderCondition_holds orderModPrimePowerGeThree_holds
+
+end Y
+end PadicSections

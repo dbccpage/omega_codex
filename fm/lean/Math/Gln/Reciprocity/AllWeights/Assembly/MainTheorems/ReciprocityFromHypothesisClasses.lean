@@ -1,0 +1,21 @@
+import Gln.Reciprocity.AllWeights.GaloisRepresentations.AutomorphicToGalois.ReciprocityOfExistence
+import Gln.Reciprocity.AllWeights.GaloisRepresentations.AutomorphicToGalois.LocalLanglandsUniqueness
+import Gln.Reciprocity.AllWeights.GaloisRepresentations.WeightMonodromy.Main
+import Gln.Reciprocity.AllWeights.AutomorphicForms.GaloisConjugates.Main
+import Gln.Reciprocity.AllWeights.PadicHodgeTheory.LocalGlobalCompatibility.Main
+import Gln.PadicHodgeTheory.DeRham.Global.Main
+
+open FontaineMazurTheory FontaineMazurTheory.Automorphy FontaineMazurTheory.Automorphy.Parameters
+
+theorem ReciprocityAllWeights.ClosingPre.galois : GlobalDeRham.ArithmeticRepresentationsAreDeRham ∧ ReciprocityAllWeights.WeightMonodromy₂.WeightMonodromy ∧ ReciprocityAllWeights.CorrespondenceIsUnique :=
+  ⟨GlobalDeRham.arithmeticRepresentationsAreDeRham, ReciprocityAllWeights.WeightMonodromy₂.weightMonodromy, ReciprocityAllWeights.correspondenceIsUnique⟩
+
+variable [Borrowed] [Inputs.EllipticCurves] [Correspondence] [Modularity]
+
+theorem ReciprocityAllWeights.ClosingPre.reciprocity (seam : ReciprocityAllWeights.ExactInductionAndTransfers) (claim : GeneralLinearForms.InfinitesimalCharacterComparison.Claim) : ReciprocityAllWeights.GaloisAwayFromEll.Reciprocity ∧ ReciprocityAllWeights.GaloisAwayFromEll.AwayFromEll :=
+  ⟨ReciprocityAllWeights.GaloisAwayFromEll.reciprocity_of_claim seam claim GlobalDeRham.arithmeticRepresentationsAreDeRham, ReciprocityAllWeights.GaloisAwayFromEll.awayFromEll_of_claim seam claim⟩
+
+theorem ReciprocityAllWeights.ClosingPre.everyField : ReciprocityAllWeights.ExactInductionAndTransfers → ReciprocityAllWeights.EveryField ∧ ReciprocityAllWeights.PureOverEveryField := ReciprocityAllWeights.everyField_and_pure_of_fromTransfers ReciprocityAllWeights.fromTransfers_of
+
+theorem ReciprocityAllWeights.ClosingPre.fromReciprocity_and_untwisted : ReciprocityAllWeights.GaloisConjugates.FromReciprocity ∧ ReciprocityAllWeights.LocalGlobalCompatibility.Untwisted :=
+  ⟨ReciprocityAllWeights.GaloisConjugates.fromReciprocity_of, ReciprocityAllWeights.LocalGlobalCompatibility.untwisted_of Correspondence.supercuspidal⟩

@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Lemmas
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.LevelQuotients.Assembly.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.LevelQuotients.Steps.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.LevelQuotients.Steps.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.LevelQuotients.Steps.Part05
+
+namespace ProPGrothendieck.SO.M
+theorem p0_and_mz_holds : M.P0 ∧ MarkedSetCurveCriterion :=
+  have p0 := p0_of A.law_head.1 lp_cor.2
+  ⟨p0, markedSetCurveCriterion_of_familyOfFiniteOrbit p0 (IR.SingleIrreducibleLayer.ab_of (IR.SingleIrreducibleLayer.oneVariableCharacterStatement_of (IR.SingleIrreducibleLayer.rc_of IR.SingleIrreducibleLayer.fg_holds IR.SingleIrreducibleLayer.specializationOfConstantField_holds IR.SingleIrreducibleLayer.discHasNoDegreePCover_holds (IR.SingleIrreducibleLayer.sd_of ProPGrothendieck.MarkedExtensions₂.L.markedExtension_head.1))) IR.SingleIrreducibleLayer.freeFieldsLinearlyDisjoint_holds) (ex_of existsDeepLevels_holds levelQuotients_step_holds) (nf_of C.intersection_numbers_exist nodeGivesOrthogonalClass_holds) existsDeepLevels_holds levelQuotients_step_holds to_of
+    (b0_of existsDeepLevels_holds treeOfFamily_holds edgeGroupNotDeep_holds (levelProjectionFormula_of_hypothesis levelQuotients_step_holds) (orthogonalLinesFiniteClasses_of_existsDeepLevels existsDeepLevels_holds pairingOnDouble_holds)) a1_of (a3_of (U.v1_of C.intersection_numbers_exist y_fn U.exponentFiniteWithMultiplier_holds) a2_of)⟩
+end ProPGrothendieck.SO.M

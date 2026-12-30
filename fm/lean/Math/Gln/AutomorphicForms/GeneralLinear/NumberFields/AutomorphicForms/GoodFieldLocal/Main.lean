@@ -1,0 +1,14 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLocal.RankOneSystems
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLifts.ExponentsAtInfinity
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLocal.Model
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLocal.HeckeCharacters
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLocal.InfinitePlaces
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLocal.ModelProperties
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLocal.ArchimedeanParameters
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLifts.Lifts
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLocal.ArtinSchreierPlace
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLocal.Uniqueness
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLocal.Assembly
+
+theorem GeneralLinearForms.GoodFieldModel.endLocal : GeneralLinearForms.GoodFieldModel.EndLocal :=
+  s_end s_member s_hecke s_lrInd s_name s_model localParametersOfInduction_holds s_arch s_infty s_lifts s_fits s_cut s_unique

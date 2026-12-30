@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.SectionOne.Part32
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part43
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part17
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part21
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part44
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part20
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part31
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Part37
+
+namespace ProPGrothendieck.MotivicMarkedExtensions.W
+theorem WK_of_VT (vt : SingleCurveClaim) : WeightsFromCompletedLayers := weightsFromCompletedLayers_of_weightAverages (le_of hf_of) g1_of (g2_of (aux_weight_implication sh_holds) exists_fixed_vertex vt) (o1_of sh_holds (d1_of sh_holds hf_of weight_one_classes_are_coboundaries) (torsionCentralizers_of sh_holds)) wp_holds
+end ProPGrothendieck.MotivicMarkedExtensions.W

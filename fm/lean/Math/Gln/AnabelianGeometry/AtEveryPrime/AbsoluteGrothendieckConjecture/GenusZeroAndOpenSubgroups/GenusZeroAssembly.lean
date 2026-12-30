@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.GenusZeroAssembly
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.GenusZeroWeights.Main
+
+namespace AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.TopA
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Stmt AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SecondMomentModules AbsoluteGrothendieck.ScaledProcyclicMoments AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.SenOperatorClosedSurface AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights
+
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem genusZeroWeightsZeroOne_of_support_of_laminar_atEveryPrime (hZ : GenusZeroSupportStructureAtEveryPrime p) (hBUN : LaminarFamilySingletons p) : GenusZeroStatementAtEveryPrime p :=
+  LaminarFamilyFunctions.fin0_main_atEveryPrime p hZ hBUN
+
+theorem genusZeroWeightsZeroOne_of_supportStructure_atEveryPrime (hZ : GenusZeroSupportStructureAtEveryPrime p) : GenusZeroStatementAtEveryPrime p := genusZeroWeightsZeroOne_of_support_of_laminar_atEveryPrime p hZ (GraphFlows.laminarFamilySingletons_holds p)
+
+end
+
+end AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.TopA

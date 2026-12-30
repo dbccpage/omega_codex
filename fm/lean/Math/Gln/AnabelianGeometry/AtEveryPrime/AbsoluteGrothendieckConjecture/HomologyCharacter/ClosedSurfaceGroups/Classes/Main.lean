@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.Classes.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.AllJets.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.Classes.ModuloCusps
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0 (MarkedGroupDataExistAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0 (MarkedGroupDataExist₂AtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses
+variable (p : ℕ) [Fact p.Prime]
+
+theorem closedModCusps_Ex_atEveryPrime : L0.BasicObjectsExist₂AtEveryPrime p := closedSurfaceClasses_Ex_atEveryPrime p (AbsoluteGrothendieck.DepthThreeToAllJets.oneCuspSectionProperties_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses

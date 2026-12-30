@@ -1,0 +1,25 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.FrobeniusModels.FromHypotheses
+import Gln.AnabelianGeometry.Foundations.Algebra.TruncatedWittVectors.LocalRing
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.DworkTrace.Main
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.DworkTraceBaseChange.Main
+import Gln.AnabelianGeometry.Foundations.Algebra.TruncatedWittLifts.Reduction
+import Gln.AnabelianGeometry.Foundations.LocalFields.TeichmullerRing.Extension
+import Gln.AnabelianGeometry.Foundations.Algebra.FrobeniusCongruence.Main
+import Gln.AnabelianGeometry.Foundations.FormalGeometry.LiftedGaloisAction.Existence
+import Gln.AnabelianGeometry.Foundations.FormalGeometry.WittLiftFunctoriality.Inclusion
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace ModelFactsAllLevels
+
+theorem modelsAfterBaseChange'_of_fib (hFib : GeoOfTrT.FibPts) (hK : Hzk.DigitWordLemmaGaloisCover) : KummerReductionSourceData.ModelsWithoutBaseChange :=
+  modelsAfterBaseChange'_from PadicSections.G.TruncatedWittLocalRing.truncatedWittLocal_holds PadicSections.G.DworkTraceMain.dworkTrace_main_holds PadicSections.G.BaseChangeMain.base_holds hFib
+    PadicSections.G.TruncatedWittReduction.truncatedWitt_reduction_holds PadicSections.G.TeichmullerRingExtensionProof.teichmullerRingExtension_holds PadicSections.G.FrobeniusLiftPowerCongruence.sicong_holds PadicSections.G.ActionExistence.action_exists
+    PadicSections.G.ModelInclusionProof.functionFieldModelInclusion_holds hK
+
+end ModelFactsAllLevels
+end G
+end PadicSections

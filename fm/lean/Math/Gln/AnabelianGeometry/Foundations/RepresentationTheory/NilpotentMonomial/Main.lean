@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.NilpotentMonomial.AlgebraicallyClosed
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.NilpotentMonomial.InducedCharpoly
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.NilpotentMonomial.Reduction
+noncomputable section
+open Classical Polynomial Kronecker
+namespace PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory
+theorem nilpotentMonomial_holds : PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory.Monomiality := monomialityImplication_holds nilpotentMonomial_algClosed_holds inducedCharpoly_holds
+end PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory

@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusOneOnePuncture.Assembly.SecondReduction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusOneOnePuncture.PowerSeries.GradingNonvanishing
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusOneOnePuncture.LeadingTerms.FormNonzero
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusOneOnePuncture.PowerSeries.CocyclePart01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusOneOnePuncture.PowerSeries.CocyclePart02
+
+namespace ProPGrothendieck.SurfaceGroupOuterActions.K.E
+theorem le_ofE : OfE := ⟨le_N0, le_N1, le_C5, fun s => ⟨twoMinorsCriterion_of_leadingTermCalculus s, fun g => ⟨markedLeadingTerms_of_twoMinorsCriterion s g, le_ID s g⟩⟩, movedGeneratorFamilyGood_of_identityPrinciple, onePunctureCommutingDerivation_of_good, markedLargeOrbits_of_inducedFamilyExtraLine, form_nonzero_of_leadingTermCalculus, independentFormsCriterion_of_leadingTermCalculus, markedSubgroupExists_of_independentFormsCriterion, le_I1, markedIntegralWeights_of_markedSubgroupExists, markedWeightsZeroOne_of_markedIntegralWeights, weightsAtPoint_of_markedWeightsZeroOne, nodesAtAllPoints_of_nonSplitPoint, le_P2, le_FLe⟩
+theorem le_head : SurfaceActionLimitTower.FLe ∧ SurfaceActionLimitTower.OncePuncturedGenusOneExamples :=
+  have n0 := le_N0 leadingTermCalculus_holds le_LE power_series_divisibility_holds
+  ⟨le_four n0 (form_nonzero_of_leadingTermCalculus leadingTermCalculus_holds changeOfCentre_holds power_series_divisibility_holds (le_N1 leadingTermCalculus_holds n0)) le_P1 (le_P2 power_series_divisibility_holds), le_MLe⟩
+end ProPGrothendieck.SurfaceGroupOuterActions.K.E

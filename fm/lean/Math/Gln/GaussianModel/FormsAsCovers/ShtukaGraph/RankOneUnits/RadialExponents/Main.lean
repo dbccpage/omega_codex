@@ -1,0 +1,2 @@
+import Gln.GaussianModel.FormsAsCovers.ShtukaGraph.RankOneUnits.RadialExponents.SplitPrimeProduct
+import Gln.GaussianModel.FormsAsCovers.ShtukaGraph.RankOneUnits.RadialExponents.FrobeniusSplitPrimes

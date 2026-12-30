@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16727. Recovered claim (low value): sliding_window_truncation_vs_horizon_rebalancing_audit: Sliding-window local green vs. full-horizon cumulative drift and rebalancing audit: 1. general 3-block disjoint window partition and ceiling law: - For any 6-step drift sequence (d1, d2, d3, d4, d5, d6) and window budget b_w, if d1 + d2 ≤ b_w Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3152. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.sliding_window_truncation_vs_horizon_rebalancing_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "62a7f5af40b7d3e4f7899d1a0d15efc4edae8d0bbf3856cc8e95c05c90f777b2",
+  "statement": "Discharged by DER-16727. Recovered claim (low value): sliding_window_truncation_vs_horizon_rebalancing_audit: Sliding-window local green vs. full-horizon cumulative drift and rebalancing audit: 1. general 3-block disjoint window partition and ceiling law: - For any 6-step drift sequence (d1, d2, d3, d4, d5, d6) and window budget b_w, if d1 + d2 ≤ b_w Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3152. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.sliding_window_truncation_vs_horizon_rebalancing_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ddc0866e443b76223b5f4f12c378da1a38fbb3ff55007d1542b2a928515bb326",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

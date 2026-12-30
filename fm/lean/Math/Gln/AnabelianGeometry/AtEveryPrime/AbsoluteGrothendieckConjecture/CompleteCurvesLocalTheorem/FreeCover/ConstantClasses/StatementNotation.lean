@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.FreeCover.ConstantClasses.StatementNotation
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.SurfaceGroupClasses.PlaneLattice
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Up.ConstantClassPlane
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.ConstantClassPlane (SrcAtEveryPrime)
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Up.ConstantClassPlane
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Up.ConstantClassPlane.SrcAtEveryPrime
+open AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Up.ConstantClassPlane.Src
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.ConstantClassPlane.SrcAtEveryPrime (β γ onP iwasawaToPlane ck a2 δ T TateCharacterPowerBound IsPlaneBase pb OnP CorrectedPlaneSenMatrix mk)
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Up.ConstantClassPlane.SrcAtEveryPrime

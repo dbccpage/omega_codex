@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16430. Recovered claim (medium value): The constant-pass detector is total but admits no adequacy certificate; full eight-clause fidelity does not supply one; finite Bool witness of the separation (constant_pass_detector_not_adequate, eight_clause_fidelity_does_not_certify_constant_detector, finite_bool_fidelity_adequacy_separation) Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 194-255. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "dca2b6ebf0be993ec4fef27c8e0fbc8eec0c885dc1de9c8b935e28d026161112",
+  "statement_sha256": "724b1b61f7de1f9988e05532abfc4482a04c163eda9c0aac68f0d0550d012fcb",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "30f7cc4cb3af74769d9c8fc64f5a72195e440077a874d614ee95a9f0dc70488f"
     },
     "rationale": "The original obligation and its recorded result both concern constant pass totality fidelity adequacy gap.",
-    "reviewed_statement_sha256": "dca2b6ebf0be993ec4fef27c8e0fbc8eec0c885dc1de9c8b935e28d026161112",
+    "reviewed_statement_sha256": "724b1b61f7de1f9988e05532abfc4482a04c163eda9c0aac68f0d0550d012fcb",
     "slug": "constant-pass-totality-fidelity-adequacy-gap",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

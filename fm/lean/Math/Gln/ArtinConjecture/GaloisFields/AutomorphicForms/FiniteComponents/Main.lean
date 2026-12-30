@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalConstants.BrauerOrthogonality
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FiniteComponents.Uniqueness
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FiniteComponents.SatakeParametersOfVectors
+set_option autoImplicit false
+
+theorem ArtinGalois.ComparisonReductions.finitePlaceComparisonOfLocalGlobal_holds : ArtinGalois.ComparisonReductions.FinitePlaceComparisonOfLocalGlobal := by
+  unfold ArtinGalois.ComparisonReductions.FinitePlaceComparisonOfLocalGlobal ArtinGalois.EN.FinitePlaceComparisonReduction
+  exact fun L2 L => ArtinGaloisProofs.FormLocalComponentsFinite.brFin L (ArtinGaloisProofs.FormLocalComponentsFinite.vecSat L2) ArtinGaloisProofs.FormLocalComponentsFinite.localComponentUnique_holds

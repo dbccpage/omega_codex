@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.Foundations.TraceFormula.CocycleTrace.Conditional
+import Gln.AnabelianGeometry.Foundations.Valuations.FundamentalIdentity.Main02
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.CompactMatrixGroups.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InvariantCharacters.Main
+import Gln.AnabelianGeometry.Foundations.TraceFormula.FrobeniusTrace.FrobeniusOnTower
+namespace PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory
+theorem cocycleTrace_holds : TM := cocycleTrace_of_invariantCharacters fundamentalIdentity_holds compactMatrixGroup_lemma_holds (invariantCharacters_of_frobeniusOnTower frobeniusOnTower_holds)
+end PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory

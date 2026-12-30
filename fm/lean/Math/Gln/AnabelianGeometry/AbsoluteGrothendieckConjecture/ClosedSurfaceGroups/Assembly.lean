@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.VertexReduction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.Assembly.Main
+namespace AbsoluteGrothendieck.ClosedSurfaceGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem stableClassGraphOfGroups_holds : StableClassGraphOfGroups p := stableClassGraphOfGroups_of_vertexGroups p (AbsoluteGrothendieck.ProPTreeDecomposition.Top.vertexGroupsMarkedByEdges_holds p)
+theorem stableClassCyclotomic_holds : StableClassCyclotomic p := stableClassCyclotomic_of_graphOfGroups p (stableClassGraphOfGroups_holds p)
+theorem closedGraphOfGroupsTheorem_holds : ClosedGraphOfGroupsTheorem p := closedGraphOfGroupsTheorem_of_vertexGroups p (AbsoluteGrothendieck.ProPTreeDecomposition.Top.vertexGroupsMarkedByEdges_holds p)
+theorem conditionDAtNode_holds : ConditionDOfWAtNode p := conditionDAtNode_of_vertexGroups p (AbsoluteGrothendieck.ProPTreeDecomposition.Top.vertexGroupsMarkedByEdges_holds p)
+theorem conditionDAtCuspsGaloisExtension_holds : ConditionDOfWAtCuspsGaloisGroupExtension p := conditionDAtCuspsGaloisExtension_of_vertexGroups p (AbsoluteGrothendieck.ProPTreeDecomposition.Top.vertexGroupsMarkedByEdges_holds p)
+
+end AbsoluteGrothendieck.ClosedSurfaceGroups

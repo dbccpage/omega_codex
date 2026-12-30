@@ -1,0 +1,5 @@
+import Gln.Reciprocity.RegularWeight.Assembly.Reciprocity.GaloisRepresentationExistence
+import Gln.Reciprocity.RegularWeight.Assembly.Reciprocity.OddnessAndSigns
+namespace ReciprocityAssembly
+theorem lgZero : RegularReciprocity.St.LocalGlobalMonodromyZero := RegularReciprocity.ReciprocityAssembly₂.lgZero galoisRepExistsConjUnramified_holds
+end ReciprocityAssembly

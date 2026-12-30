@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.ProPReciprocityLaw.ReciprocityAtEveryPrime.Nodes.GluingUnramifiedCovers
+import Gln.AnabelianGeometry.ProPReciprocityLaw.ReciprocityAtEveryPrime.Nodes.FillingInCusps
+import Gln.AnabelianGeometry.ProPReciprocityLaw.ReciprocityAtEveryPrime.Nodes.GenericCharacters
+import Gln.AnabelianGeometry.ProPReciprocityLaw.ReciprocityAtEveryPrime.Nodes.MagnusInvariants
+import Gln.AnabelianGeometry.ProPReciprocityLaw.ReciprocityAtEveryPrime.Nodes.MayerVietorisSplitting
+import Gln.AnabelianGeometry.ProPReciprocityLaw.ReciprocityAtEveryPrime.Nodes.StableLines
+import Gln.AnabelianGeometry.ProPReciprocityLaw.ReciprocityAtEveryPrime.Nodes.MayerVietoris
+import Gln.AnabelianGeometry.ProPReciprocityLaw.ReciprocityAtEveryPrime.Nodes.HodgeTateWeights
+
+set_option autoImplicit false
+
+namespace MainClauses.AnabelianReciprocity.ProP.Dyadic.Nodes
+
+theorem nodeSplitsMembers [Forms.Rigidity.RiemannExistence] (tate : AnabelianReciprocityLaw.DeRham.AxSenTate 2) (graph : NodeGivesGraphOfPuncturedCurves₂ 2) :
+    NodeSplitsMembers 2 :=
+  nodeSplitsMembers_of graph mayerVietoris generic_character_ramified_at_nodes_and_generic_on_pieces exists_unramified_cover_dominating_covers_of_pieces
+    (membersHaveBothWeights tate (deep_level_has_completion_of_genus_ge_two 2)) (membersHaveNoLine tate (deep_level_has_completion_of_genus_ge_two 2) smallMagnusInvariantsVanishGenerically)
+
+end MainClauses.AnabelianReciprocity.ProP.Dyadic.Nodes

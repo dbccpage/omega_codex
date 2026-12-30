@@ -1,0 +1,22 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceOneClass.FromParts
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceOneClass.PositiveIntegerDegree
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceOneClass.LevelLemmas
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelZeroDatum.AutomorphismGroupCompact
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.ProfiniteInteger
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.Uniqueness
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FixedRootCount.EqualDegree
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem levelClause_of_cyclicClassLocallyConstant (hC1 : CyclicClassLocallyConstant) : FrobeniusCorrespondenceLevelClause :=
+  partnerOneClass_of_parts absoluteGaloisCompact_holds constantDegreeExists_holds constantDegreeUnique_holds c3DegEq_holds hC1 levels_roots
+    partnerLevelGroup_shrinks geometricPartInEveryLevelGroup_holds cHDegNat_holds
+
+end G
+end PadicSections
+
+end

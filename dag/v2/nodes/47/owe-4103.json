@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16704. Recovered claim (low value): concurrent_lease_overlap_horizon_breach_vs_overlap_accounting: Concurrent overlapping incident leases vs. lease-overlap accounting: 1. For any two lease intervals [s1, e1) and [s2, e2) with s1 ≤ s2 < e1 and s2 < e2, the arrival tick t = s2 lies in both active intervals (s1 ≤ s2 ∧ s2 < e1 ∧ s2 ≤ s2 ∧ Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1899. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.concurrent_lease_overlap_horizon_breach_vs_overlap_accounting) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "930ee53bb168d74e9dbf0c45eb350a1c29d0ebcc1a42cac47c5e3f504a27dae7",
+  "statement": "Discharged by DER-16704. Recovered claim (low value): concurrent_lease_overlap_horizon_breach_vs_overlap_accounting: Concurrent overlapping incident leases vs. lease-overlap accounting: 1. For any two lease intervals [s1, e1) and [s2, e2) with s1 ≤ s2 < e1 and s2 < e2, the arrival tick t = s2 lies in both active intervals (s1 ≤ s2 ∧ s2 < e1 ∧ s2 ≤ s2 ∧ Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1899. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.concurrent_lease_overlap_horizon_breach_vs_overlap_accounting) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d32599c91d1b7ca3566a4f93f2a52321ae2029fe40089f373f2f9899090ca9f6",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

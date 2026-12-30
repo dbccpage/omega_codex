@@ -1,0 +1,18 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.BlocksAndHolonomy.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MetabelianJets.Holonomy.Tower.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MetabelianJets.Holonomy.GradedLattices.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MetabelianJets.Holonomy.BoundedPrimitives.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MetabelianJets.Holonomy.Conclusion.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MetabelianJets.Holonomy.Levels.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MetabelianJets.Holonomy.Automorphisms.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MetabelianJets.Holonomy.SingleLevel.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MetabelianJets.Holonomy.ChoiceOfRadii.Main
+
+namespace AbsoluteGrothendieck.TM.HolonomyTower
+variable (p : ℕ) [Fact p.Prime]
+
+theorem holonomyAssembly_of_weightOneOccurs : WeightOneOccurs p → HolonomyAssembly p :=
+  ChoiceOfRadii.holonomyArgumentAssembly_of_holonomyAtOneLevel SingleLevelForms.hc_main AbsoluteGrothendieck.HolonomyTower.classOrbitHolonomy_holds AbsoluteGrothendieck.HolonomyTower.invariantBlockHolonomy_holds (Tow.tw_main p) (Lat.lt_main p) (BoundedPrimitives.boundedPrimitivesSeparation_holds₂ p) End.notFiniteExponentAction_holds₂
+    (HolonomyLevels.classesNearLevelFields_holds₂ p) Iso.is_main
+
+end AbsoluteGrothendieck.TM.HolonomyTower

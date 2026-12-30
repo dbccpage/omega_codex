@@ -2,6 +2,7 @@
 
 import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
 
 import refresh_math_repos as refresh
@@ -262,3 +263,115 @@ class RefreshMathReposTests(unittest.TestCase):
         lines = refresh.refresh_and_sync(self.repos, self.math, git, dry_run=True, repos=(repo,))
         self.assertIn("added=1", lines[0])
         self.assertFalse((self.math / "New.lean").exists())
+
+
+def _clean_git(args, cwd):
+    answers = {
+        ("status", "--porcelain"): (0, "", ""),
+        ("rev-parse", "--abbrev-ref", "origin/HEAD"): (0, "origin/main\n", ""),
+        ("rev-parse", "--abbrev-ref", "HEAD"): (0, "main\n", ""),
+        ("rev-parse", "HEAD"): (0, "c0ffee\n", ""),
+        ("rev-parse", "refs/remotes/origin/main"): (0, "c0ffee\n", ""),
+    }
+    return answers.get(tuple(args), (0, "", ""))
+
+
+class NamespaceAndHistoryTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        self.repos = self.root / "repos"
+        self.math = self.root / "Math"
+        self.checkout = self.repos / "math-constantterm" / "gln"
+        (self.checkout / ".git").mkdir(parents=True)
+        (self.checkout / "Results").mkdir()
+        self.math.mkdir()
+        self.repo = refresh.Repo(
+            "math-constantterm", "https://example.invalid/gln.git", "math-constantterm/gln",
+            (refresh.SourceRoot(".", ""),), "", "Gln",
+        )
+
+    def _write(self, rel, text):
+        path = self.checkout / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8", newline="\n")
+
+    def _run(self, today):
+        history = refresh.History.load(self.math / "history", ("Gln",))
+        lines = refresh.refresh_and_sync(self.repos, self.math, _clean_git, repos=(self.repo,), history=history, today=today)
+        history.save()
+        return lines, refresh.History.load(self.math / "history", ("Gln",))
+
+    def test_translate_namespaces_only_local_imports(self):
+        text = "module\npublic import Mathlib\npublic import Results.Clauses\nimport all Challenge -- note\nimport Lean.Elab\n"
+        out = refresh.translate(text, "", "Gln", frozenset({"Results", "Challenge"}))
+        self.assertEqual(
+            out,
+            "module\npublic import Mathlib\npublic import Gln.Results.Clauses\nimport all Gln.Challenge -- note\nimport Lean.Elab\n",
+        )
+
+    def test_namespaced_source_lands_under_its_folder_with_rewritten_imports(self):
+        self._write("Challenge.lean", "import Mathlib\n")
+        self._write("Results/All.lean", "import Challenge\n")
+        lines, _history = self._run("2026-12-30")
+        self.assertIn("added=2", lines[0])
+        self.assertEqual((self.math / "Gln" / "Results" / "All.lean").read_text(encoding="utf-8"), "import Gln.Challenge\n")
+        self.assertFalse((self.math / "Challenge.lean").exists())
+
+    def test_history_dates_move_only_when_bytes_change(self):
+        self._write("Results/A.lean", "theorem a : True := trivial\n")
+        self._write("Results/B.lean", "theorem b : True := trivial\n")
+        _lines, history = self._run("2026-12-01")
+        entry = history.files["Gln/Results/A.lean"]
+        self.assertEqual(entry["first_seen_date"], "2026-12-01")
+        self.assertEqual(entry["source"], "math-constantterm")
+        self.assertEqual(entry["upstream_commit"], "c0ffee")
+        self._write("Results/A.lean", "theorem a : 1 = 1 := rfl\n")
+        lines, history = self._run("2026-12-30")
+        self.assertIn("updated=1", lines[0])
+        self.assertIn("unchanged=1", lines[0])
+        self.assertEqual(history.files["Gln/Results/A.lean"]["last_updated_date"], "2026-12-30")
+        self.assertEqual(history.files["Gln/Results/A.lean"]["first_seen_date"], "2026-12-01")
+        self.assertEqual(history.files["Gln/Results/B.lean"]["last_updated_date"], "2026-12-01")
+        self.assertEqual(history.changed_since("2026-12-15"), ["Gln/Results/A.lean"])
+        self.assertTrue((self.math / "history" / "Gln" / "Results.json").is_file())
+
+    def test_file_dropped_upstream_is_marked_and_kept(self):
+        self._write("Results/A.lean", "theorem a : True := trivial\n")
+        self._run("2026-12-01")
+        (self.checkout / "Results" / "A.lean").unlink()
+        self._write("Results/B.lean", "theorem b : True := trivial\n")
+        lines, history = self._run("2026-12-30")
+        self.assertIn("removed_upstream=1", lines[0])
+        self.assertEqual(history.files["Gln/Results/A.lean"]["upstream_removed_date"], "2026-12-30")
+        self.assertTrue((self.math / "Gln" / "Results" / "A.lean").is_file())
+
+    def test_cli_switch_selects_one_source_and_scan_records_local_files(self):
+        self._write("Results/A.lean", "theorem a : True := trivial\n")
+        (self.math / "Local.lean").write_text("theorem l : True := trivial\n", encoding="utf-8", newline="\n")
+        argv = ["-math-constantterm", "-scan", "-repos-root", str(self.repos), "-math-root", str(self.math), "-today", "2026-12-30"]
+        original = refresh.REPOS
+        refresh.REPOS = (self.repo,)
+        try:
+            self.assertEqual(refresh.main(argv, git=_clean_git), 0)
+        finally:
+            refresh.REPOS = original
+        history = refresh.History.load(self.math / "history", ("Gln",))
+        self.assertEqual(history.files["Local.lean"]["source"], refresh.LOCAL_SOURCE)
+        self.assertEqual(history.files["Gln/Results/A.lean"]["source"], "math-constantterm")
+
+    def test_cli_without_a_switch_prints_help_and_writes_nothing(self):
+        with unittest.mock.patch("sys.stdout"):
+            self.assertEqual(refresh.main(["-math-root", str(self.math)], git=_clean_git), 2)
+        self.assertFalse((self.math / "history").exists())
+
+    def test_lakefile_lean_is_never_copied_or_recorded(self):
+        self._write("lakefile.lean", "import Lake\n")
+        self._write("Results/A.lean", "theorem a : True := trivial\n")
+        (self.math / "lakefile.lean").write_text("-- ours\n", encoding="utf-8", newline="\n")
+        lines, history = self._run("2026-12-30")
+        self.assertIn("added=1", lines[0])
+        self.assertEqual((self.math / "lakefile.lean").read_text(encoding="utf-8"), "-- ours\n")
+        refresh.scan_math(self.math, history, "2026-12-30")
+        self.assertNotIn("lakefile.lean", history.files)

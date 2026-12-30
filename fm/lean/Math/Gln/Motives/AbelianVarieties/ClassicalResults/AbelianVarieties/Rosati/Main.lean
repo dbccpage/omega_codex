@@ -1,0 +1,22 @@
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.WeilPairingPullback
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.RiemannFormPullback
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.AmpleConjugate
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.AmpleInvariant
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.RiemannFormDeterminant
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.KernelIdentityComponent
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.MumfordBundleTriple
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.Isogeny
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.Adjoint
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.TraceNonnegative
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.WeilPairingGaloisEquivariance
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.WeilPairingWeakInequality
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.TraceForm
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.Rosati.StrictPositivity
+
+namespace AbelianMotives.ClassicalResults₂
+
+theorem rosati : StRosati :=
+  Rosati.join Rosati.pull Rosati.formPull Rosati.ampleConj Rosati.ampleInvariant Rosati.formSize Rosati.radical
+    Rosati.triple Rosati.isogeny Rosati.adjoint Rosati.positive Rosati.polarised Rosati.weak Rosati.traceForm Rosati.strict
+
+end AbelianMotives.ClassicalResults₂

@@ -1,0 +1,70 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TransportRankOne.TransportsAndPairs.ShiftsBounded
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TransportRankOne.TransportsAndPairs.TransportLatticeError
+
+namespace AbsoluteGrothendieck.TransportRankOne.Pair
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.GaussFields.LogDerivativeLimits AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Stmt AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights
+  AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.FreeProPHodgeTateWeights.B AbsoluteGrothendieck.SenOperatorDepthTwo.E AbsoluteGrothendieck.L0 Filter Topology
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+
+theorem exists_near_add_beta_of_norm_sub_le (hCL : ClassesOfPoint p) {X : Ctx p} {M M' : Mod X} {z : Pt M} {z' : Pt M'} (s : Step z z')
+    (μ : ℝ) (hS : z.Sep s.k μ) (y : z'.G.CC) (c : z.G.CC) (hc : z.Cl c) (hy : ‖y - s.φ c‖ ≤ μ) :
+    ∃ a : M.B, s.Near y (c + z.β ((p : ℤ_[p]) ^ s.k • a)) := by
+  have hφ : Continuous s.φ := (AddMonoidHomClass.isometry_of_norm s.φ s.φ_norm).continuous
+  have hf : Continuous fun a : M.B => ‖y - s.φ (c + z.β ((p : ℤ_[p]) ^ s.k • a))‖ :=
+    (continuous_const.sub (hφ.comp (continuous_const.add
+      ((continuous_point_beta₂ z).comp (continuous_const_smul _))))).norm
+  obtain ⟨a, -, ha⟩ := isCompact_univ.exists_isMinOn Set.univ_nonempty hf.continuousOn
+  have ha' : ∀ b : M.B, ‖y - s.φ (c + z.β ((p : ℤ_[p]) ^ s.k • a))‖ ≤
+      ‖y - s.φ (c + z.β ((p : ℤ_[p]) ^ s.k • b))‖ := fun b => ha (Set.mem_univ b)
+  refine ⟨a, ?_, fun κ hκ => ?_⟩
+  · have h := (((hCL X M z).2.2.2.2.2.2.1 c).2.2.2.1 (c + z.β ((p : ℤ_[p]) ^ s.k • a)) ⟨_, rfl⟩).1
+    unfold Pt.Cl at hc ⊢
+    rwa [h]
+  · by_cases h : ‖y - s.φ κ‖ ≤ μ
+    · have h1 : ‖c - κ‖ ≤ μ := by
+        rw [← s.φ_norm, map_sub, show s.φ c - s.φ κ = -(y - s.φ c) + (y - s.φ κ) by ring]
+        exact (IsUltrametricDist.norm_add_le_max _ _).trans (max_le (by rwa [norm_neg]) h)
+      obtain ⟨b, rfl⟩ := hS c κ hc hκ h1
+      exact ha' b
+    · have h0 := ha' 0
+      rw [smul_zero, point_beta_zero₅, add_zero] at h0
+      exact h0.trans (hy.trans (not_le.1 h).le)
+
+theorem exists_symmetry_q_pow_smul_eq {X : Ctx p} {M M' M1 M1' : Mod X} {z : Pt M} {z' : Pt M'} {z1 : Pt M1} {z1' : Pt M1'}
+    (s : Step z z') (s1 : Step z1 z1') (y : Sym M M1) (y' : Sym M' M1') (hφ : ∀ v ∈ M'.V, y'.φ v = y.φ v)
+    (a : M.B) : ∃ b : M1.B, y.q ((p : ℤ_[p]) ^ s.k • a) = (p : ℤ_[p]) ^ s1.k • b := by
+  obtain ⟨-, -, act, c, up, U, hP, -, -⟩ := M.ex
+  obtain ⟨w, hw, e⟩ := hP.2.2.2.1 ((p : ℤ_[p]) ^ s.k • a)
+  have hw' : w ∈ M'.V := (s.hV w).2 ⟨hw, fun i => ⟨a i, by rw [e]; rfl⟩⟩
+  choose b hb using ((s1.hV _).1 (y'.bij.mapsTo hw')).2
+  refine ⟨b, funext fun i => ?_⟩
+  rw [← e, ← y.hq w hw, ← hφ w hw', hb i]
+  rfl
+
+theorem transport_map_cluster_of_compat (hEx : GenusZeroDataExist p) (hCL : ClassesOfPoint p) (hSt : StepProperties p) (hTR : TransportPreservesMultiplicity p) {X : Ctx p}
+    {M M' M1 M1' : Mod X} {z : Pt M} {z' : Pt M'} {z1 : Pt M1} {z1' : Pt M1'} (s : Step z z')
+    (s1 : Step z1 z1') : ∀ᶠ n in atTop, ∀ (t : Tr z z1) (t' : Tr (s.pt n) (s1.pt n)) (v : X.F),
+      t'.y.Conj v → (s.scale n).Compat (s1.scale n) t t' → ∀ x' κ, (s.pt n).Cl x' →
+      (s.scale n).Clu x' κ → (s1.scale n).Clu (t'.map x') (t.map κ) := by
+  obtain ⟨⟨μ0, hμ0, hS0⟩, ⟨C, hF⟩, -⟩ := hSt X M M' z z' s
+  obtain ⟨⟨μ1, hμ1, hS1⟩, -⟩ := hSt X M1 M1' z1 z1' s1
+  have hμ : 0 < min μ0 μ1 := lt_min hμ0 hμ1
+  have hS0' : z.Sep s.k (min μ0 μ1) := fun a b ha hb h => hS0 a b ha hb (h.trans (min_le_left _ _))
+  have hS1' : z1.Sep s1.k (min μ0 μ1) := fun a b ha hb h => hS1 a b ha hb (h.trans (min_le_right _ _))
+  filter_upwards [hF _ hμ hS0', eventually_norm_shift_le_of_notMem_range (M1' := M1') hEx s _ hμ] with n hn hsm t t' v hv hC x' κ hx' hκ
+  obtain ⟨κ0, a, hN, rfl⟩ := hκ
+  obtain ⟨κ2, hN2, hd⟩ := hn.2.2.2.1 x' hx'
+  have herr := norm_transport_map_sub_step_le₂ (s.scale n) (s1.scale n) t t' hC hv.1 _ hμ.le x' κ0 ((hN.2 κ2 hN2.1).trans hd)
+    (hsm _ t' v hv)
+  have hcl : z1.Cl (t.map κ0) := by
+    have h := hN.1
+    unfold Pt.Cl at h ⊢
+    rwa [(hTR X X M M1 z z1 t κ0).1]
+  obtain ⟨a1, ha1⟩ := exists_near_add_beta_of_norm_sub_le hCL (s1.scale n) _ hS1' _ _ hcl herr
+  obtain ⟨b, hb⟩ := exists_symmetry_q_pow_smul_eq (s.scale n) (s1.scale n) t.y t'.y hC.2.1 a
+  refine ⟨_, b - a1, ha1, ?_⟩
+  rw [transport_map_add_beta₅, hb, add_assoc, ← point_beta_add₇, ← smul_add, add_sub_cancel]
+
+end
+end AbsoluteGrothendieck.TransportRankOne.Pair

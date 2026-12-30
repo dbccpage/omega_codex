@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureExistence.TransportAtP
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureExistence.SigmaAtP
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+theorem ArtinAllFieldsProofs.C.KatzMeasureRankOne.katzPT_holds : ArtinAllFieldsProofs.C.KatzMeasureRankOne.KatzPT :=
+  ArtinAllFieldsLemmas.KatzMeasureTransportAtP.of_isKatzAtPrimesOverP ArtinAllFieldsProofs.C.KatzMeasureRankOne.isKatzAtPrimesOverP_holds

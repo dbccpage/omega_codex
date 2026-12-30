@@ -1,0 +1,56 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.MarkedExtensions.GluingAtInfinity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.MarkedExtensions.Gluing
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.MarkedExtensions.FreeExtensionGluing
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.MarkedExtensions.GeneratorsAtInfinity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.MarkedExtensions.CyclotomicInfiniteOrder
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.MarkedExtensions.DenseDecompositionGroups
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.DecompositionGroups.FrobeniusElementKey
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.AutomorphismFiltration.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.NormalisedAutomorphisms.JointContinuity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.FreeProLGroups.Hopfian
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.FreeProLGroups.Freeness
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.FreeProLGroups.Separation
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.LineGroup.MaximalRankQuotient
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.LineGroup.Existence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroGluing.ConstantExtension.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MarkedLineExtensions.Main
+
+namespace AbsoluteGrothendieck.GenusZeroProLGluing
+
+theorem extensionStatement_holds : ExtensionStatement := co_ext
+theorem canonical_generators_holds : Can_Cut := canonical_generators_exist_conj
+theorem generatorsAtInfinityConjugate_holds : GeneratorsAtInfinityConjugate := generators_at_infinity_conj
+theorem genusZeroProLGluing_embeddingDecompositionGroup : Dcp_Cut := decompositionGroup_eq_closure_group_image
+theorem genusZeroGluing_BC_holds : ConstantExtensionAffine := constantExtensionAffine_holds
+theorem constantExtensionAtInfinity_holds : ConstantExtensionAtInfinity := constantExtensionAtInfinity_holds₂
+
+section
+variable (l : ℕ) [Fact l.Prime]
+theorem separation_holds₂ : Sep_Cut l := free_pro_l_separation l
+theorem genusZeroProLGluing_Core : Core_Cut l := co_core l
+theorem centralisers_holds : Cen_Cut l := free_centralisers_centre_dual_basis
+theorem genusZeroProLGluing_Bel : Bel_Cut l := normalisedAutomorphisms_holds
+theorem freeness_holds : Fr_Cut l := pro_l_freeness l
+theorem hopfian_holds : Hopf_Cut l := free_pro_l_hopfian l
+theorem largest_pro_l_quotient_holds : Quo_Cut l := co_quo l
+theorem unramified_kernel_holds : Ker_Cut l := ge_ker l (hopfian_holds l)
+theorem line_group_exists_holds : Ex_Cut l := line_group_exists l
+theorem genusZeroProLGluing_Loc : Loc_Cut l := co_loc l (hopfian_holds l) (unramified_kernel_holds l) canonical_generators_holds genusZeroProLGluing_embeddingDecompositionGroup
+theorem scalarAutFiltration_holds : ScalarAutFiltration l := scalarAutFiltration_of_separation l (separation_holds₂ l)
+theorem freeGroupLocalToGlobal_holds : FreeGroupLocalToGlobal l := freeGroupLocalToGlobal_of_filtration l (scalarAutFiltration_holds l) (genusZeroProLGluing_Bel l)
+theorem genusZeroProLTheorem_holds : GenusZeroProLTheorem l := co_n l (freeGroupLocalToGlobal_holds l) (freeness_holds l)
+theorem genusZeroGluingMarkedExtension_holds : AuxiliaryStatement l := co_nE l (freeGroupLocalToGlobal_holds l) (centralisers_holds l)
+theorem decompositionGroupsDensityOne_holds : DecompositionGroupsDensityOne l := dn_dens_of l (co_inf l dn_key)
+  (dense_decomposition_groups_of_frobeniusTheoremCyclic l DegreeOnePrimeRigidity.DirichletDensity₂.th_zero (DegreeOnePrimeRigidity.DirichletDensity₂.th_den DegreeOnePrimeRigidity.Z.z_main) DegreeOnePrimeRigidity.frobeniusTheoremCyclic_holds dn_key)
+theorem freeProLExtensionGluing_holds : FreeProLExtensionGluing l := freeProLExtensionGluing_of_hyps l (DegreeOnePrimeRigidity.DirichletDensity₂.th_den DegreeOnePrimeRigidity.Z.z_main) LocalLinesDensityOne.completionIsImmediate_holds₂ genusZeroGluing_BC_holds (genusZeroGluingMarkedExtension_holds l) (decompositionGroupsDensityOne_holds l)
+  (line_group_exists_holds l) (genusZeroProLGluing_Loc l)
+theorem freeProLExtensionGluingInstance_holds : FreeProLExtensionGluingInstance l := freeProLExtensionGluingInstance_of_hyps l genusZeroGluing_BC_holds (line_group_exists_holds l)
+end
+
+theorem proLLineOfDensityOne_holds : ProLLineOfDensityOne := co_gl (DegreeOnePrimeRigidity.DirichletDensity₂.th_den DegreeOnePrimeRigidity.Z.z_main) LocalLinesDensityOne.completionIsImmediate_holds₂ canonical_generators_holds genusZeroGluing_BC_holds
+  fun l _ => ⟨genusZeroGluingMarkedExtension_holds l, decompositionGroupsDensityOne_holds l, largest_pro_l_quotient_holds l, line_group_exists_holds l, genusZeroProLGluing_Loc l⟩
+theorem globalLineOfDensityOne_holds : GlobalLineOfDensityOne := co_dn LocalLinesDensityOne.densityOneLinesFirstHalf_holds proLLineOfDensityOne_holds
+theorem globalLineOfDensityOneAllMarks_holds : GlobalLineOfDensityOneAllMarks := globalLineOfDensityOneAllMarks_of_hyps LocalLinesDensityOne.densityOneLinesFirstHalf_holds (DegreeOnePrimeRigidity.DirichletDensity₂.th_den DegreeOnePrimeRigidity.Z.z_main) LocalLinesDensityOne.completionIsImmediate_holds₂ canonical_generators_holds generatorsAtInfinityConjugate_holds constantExtensionAtInfinity_holds
+  genusZeroProLGluing_embeddingDecompositionGroup fun l _ => ⟨freeGroupLocalToGlobal_holds l, centralisers_holds l, decompositionGroupsDensityOne_holds l, largest_pro_l_quotient_holds l, line_group_exists_holds l, hopfian_holds l, unramified_kernel_holds l⟩
+
+end AbsoluteGrothendieck.GenusZeroProLGluing

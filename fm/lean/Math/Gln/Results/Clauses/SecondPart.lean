@@ -1,0 +1,18 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Statement.EveryNumberField
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.GaloisRepresentations.Reciprocity.Existence
+
+set_option autoImplicit false
+
+namespace Collection.AutomorphicMainTheorems
+
+theorem everything : GeneralLinearForms.AdelicTransferComparison.Transfers → GeneralLinearForms.MainTheorems₃.Extras ∧ GeneralLinearForms.MainTheorems₃.Varieties ∧ GeneralLinearForms.Reciprocity.AlmostEverywhere := GeneralLinearForms.MainTheorems₃.everything
+
+theorem reciprocity_almostEverywhere_of_transfers : GeneralLinearForms.AdelicTransferComparison.Transfers → GeneralLinearForms.Reciprocity.AlmostEverywhere := GeneralLinearForms.Reciprocity.almostEverywhere
+
+theorem reciprocity_existence_of_transfers : GeneralLinearForms.AdelicTransferComparison.Transfers → GeneralLinearForms.InfinitesimalCharacterComparison.Claim := GeneralLinearForms.Reciprocity.infinitesimalCharacterClaim_of_transfers
+
+theorem extras : GeneralLinearForms.AdelicTransferComparison.Transfers → GeneralLinearForms.MainTheorems₃.Extras := GeneralLinearForms.MainTheorems₃.extras
+
+theorem varieties_of_transfers : GeneralLinearForms.AdelicTransferComparison.Transfers → GeneralLinearForms.MainTheorems₃.Varieties := GeneralLinearForms.MainTheorems₃.varieties
+
+end Collection.AutomorphicMainTheorems

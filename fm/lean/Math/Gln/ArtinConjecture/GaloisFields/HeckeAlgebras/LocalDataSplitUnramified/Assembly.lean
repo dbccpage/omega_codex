@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.LocalDataSplitUnramified.HeckeMean
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.SplitPlaceTestFunctions.Reduction
+set_option autoImplicit false
+namespace ArtinGaloisProofs.SplitUnramifiedTestFunctions
+open ArtinGalois.AutomorphicHeckeAnalysis.HeckeMeanIdentity
+
+theorem unramifiedSplitLocalData_of_satake_family_mean (hS : ArtinGalois.AutomorphicHeckeAnalysis.SatM.SatakeExpansionSymmetricMonomial) (hF : ArtinGalois.AutomorphicHeckeAnalysis.UnramifiedFamilySplitPlace.UnramifiedWhittakerFamily) (h0 : KMean0T) : ArtinGalois.AutomorphicHeckeAnalysis.Sx.LocalOutsideSplitNormalisedClaim :=
+  unramifiedSplitLocalData_of_basicFunction kOmega hS hF (kMeanT h0) kPhi
+end ArtinGaloisProofs.SplitUnramifiedTestFunctions

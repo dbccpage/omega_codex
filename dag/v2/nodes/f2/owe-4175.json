@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16776. Recovered claim (low value): projective_tower_codebase_r1_limit_and_integral_lift_audit: Whenever `2 * stage_mismatches + 4 * r1_obstruction ≥ 4`, the net settlement payout `873 - (2 * stage_mismatches + 4 * r1_obstruction)` is at most `869 < 873`. 2. Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6110. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.projective_tower_codebase_r1_limit_and_integral_lift_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "81c084e36d96e6113bd3d58fe5a2ba8b4592182ee375c357e1ac1b491777199c",
+  "statement": "Discharged by DER-16776. Recovered claim (low value): projective_tower_codebase_r1_limit_and_integral_lift_audit: Whenever `2 * stage_mismatches + 4 * r1_obstruction ≥ 4`, the net settlement payout `873 - (2 * stage_mismatches + 4 * r1_obstruction)` is at most `869 < 873`. 2. Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6110. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.projective_tower_codebase_r1_limit_and_integral_lift_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ff72114250d36a2d0825ecf7da6045af66764298c01365df92e5d8b53854d85f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

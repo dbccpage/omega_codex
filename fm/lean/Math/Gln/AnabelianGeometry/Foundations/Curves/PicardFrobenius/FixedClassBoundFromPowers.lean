@@ -1,0 +1,18 @@
+import Gln.AnabelianGeometry.Foundations.Curves.PicardFrobenius.FixedTorsionCount
+import Gln.AnabelianGeometry.Foundations.Curves.PicardFrobenius.FixedClassBound
+import Gln.AnabelianGeometry.Foundations.Curves.PicardFrobenius.ExponentCongruence
+import Gln.AnabelianGeometry.Foundations.Curves.PicardFrobenius.FrobeniusRestriction
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.KummerCharacters.Frobenius
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.FromFunctionField
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldExtension.FunctionField
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.Main
+
+namespace PadicSections
+namespace G
+
+theorem twistedFixedPicardTorsionBound_of_power (hP : PowerAgreesWithFrobeniusOnTorsion) : TwistedFixedPicardTorsionBound :=
+  fixB_of_parts (kummerPicardCorrespondence_of_functionField functionFieldOverClosureConstants_holds kummerPicardMapExists_holds)
+    (fxM_of_parts (frobeniusOverConstantsExists_of_fixingFiniteExtension frobeniusFixingFiniteExtension_holds) hP) frobeniusPowerPicardFixedCount_holds
+
+end G
+end PadicSections

@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.TraceFormula.SpectralMeasure.UnconditionalTransfer
+set_option autoImplicit false
+theorem ArtinGalois.AutomorphicHeckeAnalysis.SliceMeasureTransport.xOm_holds : ArtinGalois.AutomorphicHeckeAnalysis.SliceMeasureTransport.XOm := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.SliceMeasureTransport.XOm
+  intro hTN _
+  exact ArtinGaloisProofs.SpectralMeasureExistence.omEx_of_sliceMeasureTransfer_of_glueL (ArtinGaloisProofs.SpectralMeasureExistence.sliceMeasureTransfer_of_formOperations hTN) ArtinGaloisProofs.SpectralMeasureExistence.sliceMeasureSum_holds

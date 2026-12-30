@@ -1,0 +1,45 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Reduction.Part22
+
+noncomputable section
+namespace ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames
+open Filter IntermediateField ProPGrothendieck.CurveTowers ProPGrothendieck.CurveTowers.F ProPGrothendieck.CurveTowers.G Multiplicative
+open ProPGrothendieck.MotivicMarkedExtensions.T1.B (ProPQuotientKernel SetSubgroupPairCondition)
+open ProPGrothendieck.CurveTowers.T.K (ClassKillsSubgroup EveryKillingClassIsNorm KillingClassForms)
+open ProPGrothendieck.CurveTowers.X.E (LevelSubgroupAt)
+open AbsoluteGrothendieck.L0 (Qb)
+def DD : Prop := CurveTowers.F.ForAllDerivationFields fun p _ F _ _ v D L => ∀ x (k E : Type) [Field k] [Field E] [Algebra k E] (ρ : Qb p → k) (d : Derivation k E E) (r : F → E) (a q : ℕ) (u f : F) (σ : F ≃ₐ[L] F) (z : Qb p) g, IsSmoothWithCoordinate v D L x → D x = 1 → CurvesPositiveChar.IsConstantResidueMap ρ → CurvesPositiveChar.IsResidueFieldOf v D L ρ d r →
+  q = p ^ a → u ^ q = f → f ∈ L → v (D f / f) = 1 → σ u = z • u → g ∈ L → v g ≤ 1 → ∀ G ∈ L⟮u⟯, v (G ^ q - g) < 1 → (z ≠ 1 → v ((σ G - G) ^ q - (z - 1) ^ q • (D g / (D f / f))) < ‖z - 1‖ ^ q) ∧
+  ∀ (j : ℕ) (κ : Qb p) (t : E →ₐ[k] PowerSeries E), κ = (Matrix.vandermonde fun i : Fin (j + 1) => z ^ i.1).det → (p : ℝ)⁻¹ < ‖κ‖ → CurvesPositiveChar.IsDiagonalExpansion (r g) t → ∀ H ∈ L⟮u⟯, ∀ h ∈ L, ∀ w ∈ L, v h ≤ 1 → v w ≤ 1 → v (H ^ q - h) < 1 →
+    r w = PowerSeries.coeff j (t (r h)) → v ((Matrix.of fun i n : Fin (j + 1) => (σ ^ i.1) (if n = Fin.last j then H else G ^ n.1)).det ^ q - κ ^ q • ((D g / (D f / f)) ^ (j + 1).choose 2 * w)) < ‖κ‖ ^ q
+def ForallFrameAtFinitelyManyValues (R : ∀ (p : ℕ) [Fact p.Prime] (X : Fr p) (J : Type), (J → AbsoluteValue X.T.KK ℝ) → (ℕ → Qb p) → (J → ℝ) → (_ _ : Subgroup X.P) → Prop) : Prop :=
+  T1.ForallSurfaceTower fun p _ X => ∀ (J : Type) [Finite J] (v : J → AbsoluteValue X.T.KK ℝ) (ζ : ℕ → Qb p) (r : J → ℝ) (N : Subgroup X.P) (U : OpenSubgroup X.P), (∀ m, IsPrimitiveRoot (ζ m) (p ^ m) ∧ ζ (m + 1) ^ p = ζ m) → ProPQuotientKernel p U.toSubgroup ≤ N → N ≤ U →
+    (N.subgroupOf U.toSubgroup).Normal → EveryKillingClassIsNorm p N U.toSubgroup → (∀ j, H.NormalizedValueCondition p (v j) ∧ 0 < r j ∧ (∃ s, IsSmoothWithCoordinate (v j) X.D (fx _ X.T.af U) s) ∧ SetSubgroupPairCondition (X.TowerInertiaSet (v j)) N U) → R p X J v ζ r N U.toSubgroup
+def FrameAuxiliaryStatement : Prop := ForallFrameAtFinitelyManyValues fun _ _ X _ v ζ r N U => ∀ c > 0, ∀ S, S = KillingClassForms X.T v X.D ζ r N N U c → 0 ∈ S ∧ ∀ ξ ∈ S, (∀ μ, (∀ j, v j μ ≤ r j ∧ v j (μ - ξ) < c * r j) → μ ∈ S) ∧ (∀ ξ' ∈ S, ξ - ξ' ∈ S) ∧ (∀ d ∈ U, (∀ j, d ∈ X.DecompositionSet₂ (v j)) → X.T.af d ξ ∈ S) ∧
+  (c ≤ 1 → ∀ c' > 0, ∃ μ ∈ KillingClassForms X.T v X.D ζ r N N U c', ∀ j, v j (μ - ξ) < c * r j)
+def SectionAuxiliaryStatement : Prop := ∀ (q a : ℕ), ∀ c₀ < (1 : ℝ), ∃ c < (1 : ℝ), ForallFrameAtFinitelyManyValues fun p _ X _ v ζ r N U => p = q → (∀ j, v j p ≤ c) ∧ ∀ n (ξ : Fin n → Fin (p ^ a) → X.T.KK), (∀ i k, ξ i k ∈ KillingClassForms X.T v X.D ζ r N N U c₀) →
+  ∃ μ ∈ KillingClassForms X.T v X.D ζ r N N U c, ∀ j, v j (μ ^ p ^ a - ∑ i, ∏ k, ξ i k) ≤ (c * r j) ^ p ^ a
+def ForallFrameOverLattice (R : ∀ (p : ℕ) [Fact p.Prime] (X : Fr p) (k : Type) [Field k], (Qb p → k) → (ℕ → Qb p) → ∀ V : Subgroup X.P, Submodule ℤ_[p] (V → ℤ_[p]) → Subgroup X.P → Prop) : Prop :=
+  ForallTowerResidueData fun p _ X k _ ρ z V => ∀ (ζ : ℕ → Qb p) K N₁ Λ N, (∀ m, IsPrimitiveRoot (ζ m) (p ^ m) ∧ ζ (m + 1) ^ p = ζ m) → z = ζ 1 → IsLogarithmicClassLattice X z K N₁ V.toSubgroup Λ → N ≤ V.toSubgroup → QuotientIsFreeProP p (N.subgroupOf V.toSubgroup) → IsClassesKilling (N.subgroupOf V.toSubgroup) Λ →
+    SetSubgroupPairCondition (X.TowerInertiaSet X.v) N V.toSubgroup → R p X k ρ ζ V.toSubgroup Λ N
+def TowersOfRatios : Prop := ∀ q : ℕ, ∃ c < (1 : ℝ), ForallFrameOverLattice fun p _ X _ _ _ ζ V Λ N => p = q → ∀ (τ : V →* Multiplicative ℤ_[p]) m, toAdd ∘ τ ∈ Λ → IsFormOfClassModP X (ζ 1) V (toAdd ∘ τ) m → X.v m = 1 → IsLeadApproximation X.T X.v X.D ζ τ m c ∧ (∃ t, t.1 ∈ X.TowerInertiaSet X.v ∧ τ t = ofAdd 1) ∧
+  ∀ E ∈ Λ, ∀ m' t, IsFormOfClassModP X (ζ 1) V E m' → τ t = ofAdd 1 → ∃ (e : ℕ → V → ℤ_[p]) (g : ℕ → X.T.KK), H.IsNormCompatibleClasses τ t e ∧ e 0 = E ∧ g 0 = m' / m ∧ ∀ a W, W = (LevelSubgroupAt τ a).map V.subtype → (∀ d, d.1 ∈ N → e a d = 0) ∧ g a ∈ fx (Qb p) X.T.af W ∧
+    X.v (g a) ≤ 1 ∧ X.v (g (a + 1) ^ p - g a) ≤ c ∧ ∃ l : W →* Multiplicative ℤ_[p], (∀ (d : V) (d' : W), d'.1 = d → (l d').toAdd = p ^ a * e a d) ∧ IsLeadApproximation X.T X.v X.D ζ l (m * g a) c
+section
+variable {p : ℕ} [Fact p.Prime] (X : Fr p) (ζ : ℕ → Qb p) (V N : Subgroup X.P)
+def ScaledRootLeadingTerm (κ : Qb p) (j : ℕ) (h : X.T.KK) : Prop := ∃ μ ∈ KillingClassForms X.T (fun _ : Unit => X.v) X.D ζ (fun _ => ‖κ‖) N N V 1, X.v (μ ^ p ^ j - κ ^ p ^ j • h) < ‖κ‖ ^ p ^ j
+def IsSectionOfDegree (n : ℕ) (h : X.T.KK) : Prop := h ∈ fx (Qb p) X.T.af V ∧ ∀ W s, IsSpecialFibrePoint₂ p X.v W → IsParameterAt (fx (Qb p) X.T.af V) W s → h / X.D s ^ n ∈ W
+end
+def MM : Prop := ForallFrameOverLattice fun p _ X _ _ ρ ζ V Λ N => HoldsOnReduction X ρ V fun Y d r _ => ∀ M : AddSubgroup Y.F, M = r '' LatticeFormSet X (ζ 1) V Λ → ∀ J, ∃ b, ∀ᶠ A in atTop, ∀ᶠ a in atTop, ∃ κ : Qb p, ‖κ‖ = ‖ζ a - 1‖ ^ (A + b) ∧
+  ∀ h ∈ fx (Qb p) X.T.af V, X.v h ≤ 1 → r h ∈ CurvesPositiveChar.MembersFromJets d M J A (p ^ a) → ScaledRootLeadingTerm X ζ V N κ a h
+def SectionsAreLeadsThreeStepsUp : Prop := ForallTowerWithNormalLayer fun p _ X z U => ∀ (ζ : ℕ → Qb p) K N₁ Λ₀ (S : Finset X.T.KK) j, ResidueConstantsCondition X K → (∀ m, IsPrimitiveRoot (ζ m) (p ^ m) ∧ ζ (m + 1) ^ p = ζ m) → z = ζ 1 → IsLogarithmicClassLattice X z K N₁ U.toSubgroup Λ₀ → (∀ h ∈ S, IsSectionOfDegree X U.toSubgroup (p ^ j) h) →
+  ∃ (V : OpenNormalSubgroup X.P) (i : V.toSubgroup ≤ U.toSubgroup) (Λ : _), ¬ p ∣ V.toSubgroup.index ∧ IsLogarithmicClassLattice X z K N₁ V.toSubgroup Λ ∧ (∀ E ∈ Λ₀, E ∘ Subgroup.inclusion i ∈ Λ) ∧ ∀ N ≤ V.toSubgroup, QuotientIsFreeProP p (N.subgroupOf V.toSubgroup) →
+    IsClassesKilling (N.subgroupOf V.toSubgroup) Λ → SetSubgroupPairCondition (X.TowerInertiaSet X.v) N V.toSubgroup → ∀ᶠ B in atTop, ∀ᶠ a in atTop, ∃ κ : Qb p, ‖κ‖ = ‖ζ a - 1‖ ^ B ∧ ∀ h ∈ S, ScaledRootLeadingTerm X ζ V.toSubgroup N κ j h
+def PointFormsAndSystems : Prop := ForallTowerResidueData fun p _ X _ _ ρ ζ V => ¬ p ∣ X.g - 1 → ∀ Λ M L, FormsEmbedSpecialFibre X ρ ζ V.toSubgroup Λ → M = LatticeFormSet X ζ V.toSubgroup Λ → L = fx (Qb p) X.T.af V.toSubgroup → (∀ m ∈ M, IsSectionOfDegree X V.toSubgroup 1 m) ∧ ∃ (W s : _) (n : ℕ), IsSpecialFibrePoint₂ p X.v W ∧ IsParameterAt L W s ∧ ¬ p ∣ n ∧
+  (∃ m ∈ M, W.valuation (m / X.D s) = W.valuation s ^ n) ∧ ∀ W' s', IsSpecialFibrePoint₂ p X.v W' → IsParameterAt L W' s' → ∃ m ∈ M, ∃ m' ∈ M, W.valuation (m / X.D s) = 1 ∧ W'.valuation (m / X.D s') = 1 ∧ W'.valuation (X.D (m' / m) / X.D s') = 1
+def SectionZerosOverOnePoint : Prop := ForallTowerWithNormalLayer fun p _ X _ U => ∀ W s L, L = fx (Qb p) X.T.af U.toSubgroup → IsSpecialFibrePoint₂ p X.v W → IsParameterAt L W s → ∃ (χ : U.toSubgroup →* Qb p) (a : ℕ), IsLocallyConstant χ ∧ ¬ p ∣ χ.ker.index ∧ ∃ y, (∀ d : U.toSubgroup, X.T.af d y = χ d • y) ∧
+  ∀ W' s', IsSpecialFibrePoint₂ p X.v W' → IsParameterAt L W' s' → ((∀ b ∈ L, b ∈ W' ↔ b ∈ W) → W'.valuation (y / X.D s' ^ p ^ a) = W'.valuation s' ^ (p ^ a * (U.toSubgroup.index * (2 * X.g - 2)))) ∧ ((¬ ∀ b ∈ L, b ∈ W' ↔ b ∈ W) → W'.valuation (y / X.D s' ^ p ^ a) = 1)
+def N9 : Prop := ForallTowerWithNormalLayer fun p _ X _ V => ∀ (a : ℕ) (S : Finset X.T.KK), (∀ h ∈ S, IsSectionOfDegree X V.toSubgroup (p ^ a) h) → (∀ W s, IsSpecialFibrePoint₂ p X.v W → IsParameterAt (fx (Qb p) X.T.af V.toSubgroup) W s → ∃ h ∈ S, W.valuation (h / X.D s ^ p ^ a) = 1) → ∀ᶠ z in atTop,
+  ∀ y, IsSectionOfDegree X V.toSubgroup (p ^ (a + z + 1)) y → ∃ (n : ℕ) (h : Fin n → S) (b : Fin n → Fin (p - 1) → X.T.KK), (∀ i j, IsSectionOfDegree X V.toSubgroup (p ^ (a + z)) (b i j)) ∧ X.v (y - ∑ i, (h i).1 ^ p ^ z * ∏ j, b i j) < 1
+def OfY : Prop := (B.ST → FrameAuxiliaryStatement ∧ SectionAuxiliaryStatement) ∧ (Z.TowerLayersStatement → LayersOverTameLayer → (B.ST → NormsInFreeQuotient → TowersOfRatios ∧ (TowersOfRatios → DD → FrameAuxiliaryStatement → SectionAuxiliaryStatement → MM)) ∧ (LayerLevelsStatement → CurvesPositiveChar.ReductionBasicStatement → CurvesPositiveChar.ReductionExists → CurvesPositiveChar.HS → CurvesPositiveChar.RiemannRochWithForms → CurvesPositiveChar.ReductionPointsAndForms → CurvesPositiveChar.ReductionDivisorsAndGenus → CurvesPositiveChar.DeckGroupsReduce → (CurvesPositiveChar.RatiosAndCoordinates → PointFormsAndSystems) ∧ (CurvesPositiveChar.F9 → N9) ∧
+  (CurvesPositiveChar.LevelCoveringReduces → CurvesPositiveChar.LevelCoveringStatement → (CurvesPositiveChar.F8 → SectionZerosOverOnePoint) ∧ (CurvesPositiveChar.FX → CurvesPositiveChar.FixedSectionPowerIsForm → RestrictionOfForms → NextLayerLatticeEmbeds → NormsInFreeQuotient → MM → FrameAuxiliaryStatement → SectionAuxiliaryStatement → SectionsAreLeadsThreeStepsUp))))
+end ProPGrothendieck.MotivicMarkedExtensions.T1.GoodReductionTowerFrames

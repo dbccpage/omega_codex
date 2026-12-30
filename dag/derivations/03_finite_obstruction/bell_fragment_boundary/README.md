@@ -18,7 +18,7 @@ At c=3/5 the intervals [1/5,1] and [-1,-1/5] are disjoint even though both tripl
 
 ## Exact formal and executable links
 
-[Atlas claim](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9161) · [DAG DER-9161](../../../derivation_dag.json) · [Lean module](../../../../fm/lean/Math/WitnessedDifference/BellFragmentBoundary.lean) · [Source-bound receipt](evidence/lean.json).
+[Atlas claim](../../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-9161) · [DAG DER-9161](../../../derivation_dag.json) · [Lean module](../../../../fm/lean/Math/WitnessedDifference/BellFragmentBoundary.lean) · [Source-bound receipt](evidence/lean.json).
 
 The namespace is WitnessedDifference.BellFragmentBoundary. Its five checked statements are:
 

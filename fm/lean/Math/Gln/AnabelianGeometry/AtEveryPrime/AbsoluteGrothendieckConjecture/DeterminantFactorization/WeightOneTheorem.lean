@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DeterminantFactorization.WeightOneTheorem
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.DeterminantFactorization.SurfaceGroups.WeightOneMarked
+
+
+namespace AbsoluteGrothendieck.DeterminantFactorization
+variable (p : ℕ) [Fact p.Prime]
+
+theorem weightOneHomWithCusps_holds_atEveryPrime : WeightOneHomWithCuspsAtEveryPrime p := ProPSurfaceGroups.gr_W1_atEveryPrime p (surfaceGroupKernelWithCusps_holds p)
+
+end AbsoluteGrothendieck.DeterminantFactorization

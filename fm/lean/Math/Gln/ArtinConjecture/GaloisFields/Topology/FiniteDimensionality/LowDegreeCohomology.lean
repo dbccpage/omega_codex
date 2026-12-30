@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.DeRhamDuality.PoincareDuality
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.ArithmeticFiniteness.Main
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.ArithmeticFiniteness.OfResolution
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.FiniteResolution.Main
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.CellResolutions.ArithmeticGroups
+set_option autoImplicit false
+
+theorem ArtinGalois.PoincareDualCycles.finDimH_holds : ArtinGalois.PoincareDualCycles.FinDimH :=
+  ArtinGalois.ArithmeticCohomologyFiniteness.arithJ_holds (ArtinGalois.ArithmeticFiniteResolution.arithResJ_holds (ArtinGalois.ArithmeticCellResolution.arithCellsJ_holds ArtinGalois.ArithmeticCellResolution.arithCells_holds))

@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_bc_o: BC does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "e5f7f101d4458e7f5e7a818b5f61dd2565a03caac99a73169ba2002ff32e952d",
+  "statement_sha256": "6d55cce0f9503c6b83cf5e6874e813664210bcb845c71c1ac475bf7e3adfa11c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The symmetric two-point example satisfies cotransitivity and irreflexivity but has the reverse edge.",
-    "reviewed_statement_sha256": "e5f7f101d4458e7f5e7a818b5f61dd2565a03caac99a73169ba2002ff32e952d",
+    "reviewed_statement_sha256": "6d55cce0f9503c6b83cf5e6874e813664210bcb845c71c1ac475bf7e3adfa11c",
     "slug": "cotransitive-irreflexivity-does-not-force-one-way-reading",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

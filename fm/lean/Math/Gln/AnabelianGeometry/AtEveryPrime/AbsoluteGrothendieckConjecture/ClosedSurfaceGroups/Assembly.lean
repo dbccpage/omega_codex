@@ -1,0 +1,15 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.Assembly
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPTrees.Assembly.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.VertexReduction
+
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem stableClassGraphOfGroups_holds_atEveryPrime : StableClassGraphOfGroupsAtEveryPrime p := stableClassGraphOfGroups_of_vertexGroups_atEveryPrime p (AbsoluteGrothendieck.ProPTreeDecomposition.Top.vertexGroupsMarkedByEdges_holds_atEveryPrime p)
+
+theorem stableClassCyclotomic_holds_atEveryPrime : StableClassCyclotomicAtEveryPrime p := stableClassCyclotomic_of_graphOfGroups_atEveryPrime p (stableClassGraphOfGroups_holds_atEveryPrime p)
+
+theorem conditionDAtCuspsGaloisExtension_holds_atEveryPrime : ConditionDOfWAtCuspsGaloisGroupExtensionAtEveryPrime p := conditionDAtCuspsGaloisExtension_of_vertexGroups_atEveryPrime p (AbsoluteGrothendieck.ProPTreeDecomposition.Top.vertexGroupsMarkedByEdges_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.ClosedSurfaceGroups

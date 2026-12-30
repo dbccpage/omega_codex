@@ -1,0 +1,36 @@
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureConstruction.Main
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureConstruction.MeasureOfBoundedForm
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureConstruction.LinearFormBound
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureConstruction.TestFunctionSplitting
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureConstruction.FundamentalCycle
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureConstruction.LinearFormValue
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureConstruction.TestFunctionInvariance
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.ThetaIntegral.EntireDirichletSeries
+import Gln.ArtinConjecture.AllFieldsProofs.NumberFields.SignedFundamentalDomain.Main
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.ThetaIntegral.DeformedSumEntire
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.ThetaIntegral.DirichletSeries
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.TateZetaIntegral.Global
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.TateZetaIntegral.Unfolding
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.TateZetaIntegral.LocalOutsideS
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.TateZetaIntegral.LocalInsideS
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.TateZetaIntegral.LocalAboveP
+import Gln.ArtinConjecture.AllFieldsProofs.HarmonicAnalysis.LocalFourierInversion.Main
+import Gln.ArtinConjecture.AllFieldsProofs.Adeles.IdeleClassRepresentatives.Main
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureConstruction.PeriodConstant
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzUniqueness.Profiniteness
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.TateLocalTheory.FunctionalEquation
+import Gln.ArtinConjecture.AllFieldsProofs.Statements.KatzMeasureConstruction.Assembly
+import Gln.ArtinConjecture.AllFieldsProofs.Statements.KatzMeasureConstruction.SignedFundamentalDomain
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+namespace ArtinAllFieldsProofs.Z.Final
+open ArtinAllFieldsProofs.Z
+
+theorem interpolatingMeasureOfCocycle_holds : X.InterpolatingMeasureOfCocycle :=
+  ArtinAllFieldsProofs.Z.X.thetaMeasureAssembly_holds ArtinAllFieldsProofs.Z.X.headMeasOf_holds ArtinAllFieldsProofs.Z.U.headProfinite_holds ArtinAllFieldsProofs.Z.X.headFormBound_holds ArtinAllFieldsProofs.Z.X.headTestSplit_holds
+    ArtinAllFieldsProofs.Z.X.headCycle_holds ArtinAllFieldsProofs.Z.X.headFormValue_holds ArtinAllFieldsProofs.Z.X.headTestInv_holds
+    (ArtinAllFieldsProofs.Z.X.headSteps12Of_holds ArtinAllFieldsProofs.Z.X.headSignedDomain_holds ArtinAllFieldsProofs.Z.X.headSteps1_holds ArtinAllFieldsProofs.Z.X.headSteps2_holds)
+    (ArtinAllFieldsProofs.Z.X.headTateGlobalOf_holds ArtinAllFieldsProofs.Z.X.headUnfold_holds ArtinAllFieldsProofs.Z.X.headTateFE_holds ArtinAllFieldsProofs.Z.X.headTateOut_holds ArtinAllFieldsProofs.Z.X.headTateMid_holds
+      ArtinAllFieldsProofs.Z.X.headTateP_holds ArtinAllFieldsProofs.Z.X.headFourierInv_holds)
+    ArtinAllFieldsProofs.Z.X.headData_holds ArtinAllFieldsProofs.Z.X.headPerConst_holds
+end ArtinAllFieldsProofs.Z.Final

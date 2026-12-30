@@ -1,0 +1,11 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerCharacters.CompatibleSystemReduction
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.CompatibleCharacters.FirstClause
+
+namespace PadicSections
+namespace G
+
+theorem cK3Leaf_holds : FunctionFieldPlaceCondition := placeCorrespondence_of_equivariantCharSystemTrivial equivariantCharSystemTrivial_holds
+
+end G
+end PadicSections

@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.Families.LimitComparison.FromFiniteModel
+set_option autoImplicit false
+noncomputable section
+theorem ArtinGalois.Fam.leviComparisonOfFiniteModel_holds : ArtinGalois.Fam.LeviComparisonOfFiniteModel := ArtinGaloisProofs.RationalComparisonLimit.head

@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.WeightZero
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.MayerVietorisTheorem
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.CharacterPartWeights.Main
+namespace AbsoluteGrothendieck.SenWeightsSurfaceGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem nonzeroWeightsThreeCusps_holds : NonzeroWeightsAtLeastThreeCusps p := U1.nonzero_weights_at_least_three_cusps p
+
+end AbsoluteGrothendieck.SenWeightsSurfaceGroups

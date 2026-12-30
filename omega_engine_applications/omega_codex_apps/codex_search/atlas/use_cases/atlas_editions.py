@@ -19,6 +19,7 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.ports 
     YamlParserPort,
 )
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
+from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOME, atlas_paths_at
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
     build_dag_inventory_rows,
     build_edition_html,
@@ -66,7 +67,10 @@ class BuildReconstructionEditionUseCase:
             return Err(spine_res.unwrap_err())
 
         def read_path(path: str) -> bytes:
-            res = self._git.read_blob(rev, path)
+            for candidate in atlas_paths_at(path):
+                res = self._git.read_blob(rev, candidate)
+                if res.is_ok:
+                    break
             if res.is_err:
                 raise ValueError(res.unwrap_err().message)
             return res.unwrap()
@@ -91,13 +95,20 @@ class BuildReconstructionMapUseCase:
         self._git = git
         self._yaml = yaml_parser
 
+    def _read_atlas_blob(self, revision: str, path: str) -> Result[bytes, Refusal]:
+        for candidate in atlas_paths_at(path):
+            res = self._git.read_blob(revision, candidate)
+            if res.is_ok:
+                break
+        return res
+
     def execute(self, root: Path, page_path: Path) -> Result[dict[str, int | str], Refusal]:
         files = (
             "dag/derivation_dag.json",
             "dag/codex_spine.json",
-            "atlas/atlas_claim_map.yaml",
-            "atlas/atlas.md",
-            "atlas/atlas_claim_ledger.md",
+            f"{ATLAS_HOME}/atlas_claim_map.yaml",
+            f"{ATLAS_HOME}/atlas.md",
+            f"{ATLAS_HOME}/atlas_claim_ledger.md",
         )
         contents: dict[str, bytes] = {}
         for name in files:
@@ -117,7 +128,7 @@ class BuildReconstructionMapUseCase:
         data_res = build_snapshot_crosswalk_data(
             contents=contents,
             ledger=ledger_res.unwrap(),
-            read_at_revision=self._git.read_blob,
+            read_at_revision=self._read_atlas_blob,
             path_exists=path_exists,
         )
         if data_res.is_err:
@@ -280,9 +291,9 @@ class BuildWallMapUseCase:
 
 class PackageWallAtlasUseCase:
     READ_ME = (
-        "Open atlas/reconstruction_wall.svg for the 36 × 24 inch overview.\n"
-        "Open atlas/reconstruction_map.html for the interactive graph and priced steps.\n"
-        "Open atlas/derivation_files.html to search the complete DAG by current or earlier path.\n"
+        f"Open {ATLAS_HOME}/reconstruction_wall.svg for the 36 × 24 inch overview.\n"
+        f"Open {ATLAS_HOME}/reconstruction_map.html for the interactive graph and priced steps.\n"
+        f"Open {ATLAS_HOME}/derivation_files.html to search the complete DAG by current or earlier path.\n"
         "The PDF files print at their native page size. Extract the whole ZIP before opening it.\n"
         "Every DAG file is included. GitHub links open the pinned repository sources.\n"
     )
@@ -355,7 +366,7 @@ class PackageWallAtlasUseCase:
                 b_res = self._fs.read_bytes(file)
                 if b_res.is_err:
                     return Err(b_res.unwrap_err())
-                static_entries.append(("atlas/" + file.name, b_res.unwrap(), 0o100644))
+                static_entries.append((f"{ATLAS_HOME}/{file.name}", b_res.unwrap(), 0o100644))
         static_entries.append(("Open the wall map.txt", readme.encode("utf-8"), 0o100644))
 
         git_blob_entries = [(path, oid, int(mode, 8)) for path, (mode, oid) in entries.items()]

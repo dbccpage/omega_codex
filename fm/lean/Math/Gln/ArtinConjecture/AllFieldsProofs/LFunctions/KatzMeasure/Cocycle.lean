@@ -1,0 +1,25 @@
+import Gln.ArtinConjecture.AllFieldsProofs.Adeles.SubfieldCoordinates.Bases
+import Gln.ArtinConjecture.AllFieldsProofs.Adeles.SubfieldCoordinates.FourierVariablePoint
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzCocycleTransfer.WittMeasurePushforward
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticePairConfiguration.Main
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzCocycleTransfer.HermitianMetric
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzCocycleTransfer.UnitActionInCoordinates
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.ThetaIntegral.GaussCocycleInCoordinates
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.ThetaIntegral.GaussAdditivity
+import Gln.ArtinConjecture.AllFieldsProofs.HarmonicAnalysis.SchwartzBoxes.Decomposition
+import Gln.ArtinConjecture.AllFieldsProofs.HarmonicAnalysis.SchwartzBoxes.FourierTransform
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzCocycleTransfer.MonomialExpansion
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.SelfDualVolume.WittUnit
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzCocycleTransfer.Main
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasure.ImaginaryQuadraticField
+import Gln.ArtinConjecture.AllFieldsProofs.Statements.KatzCocycleTransfer.Transfer
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+namespace ArtinAllFieldsProofs.Z.Final
+open ArtinAllFieldsProofs.Z
+
+theorem cocycle1 : X.HeadCocycle1 :=
+  ArtinAllFieldsProofs.Z.X.headTransfer_holds ArtinAllFieldsProofs.Z.X.headFacts_holds ArtinAllFieldsProofs.Z.X.headBases_holds ArtinAllFieldsProofs.Z.X.headPt_holds ArtinAllFieldsProofs.Z.X.headDistPush_holds ArtinAllFieldsProofs.Z.X.headCfg_holds
+    ArtinAllFieldsProofs.Z.X.headMetricE_holds ArtinAllFieldsProofs.Z.X.headConvMove_holds ArtinAllFieldsProofs.Z.X.gaussThetaCocycleInCoordinates_holds ArtinAllFieldsProofs.Z.X.headGaussLinE_holds ArtinAllFieldsProofs.Z.X.headBoxes_holds
+    ArtinAllFieldsProofs.Z.X.fourierTransformOfBoxes_holds ArtinAllFieldsProofs.Z.X.headPolyExp_holds ArtinAllFieldsProofs.Z.X.headUnit_holds
+end ArtinAllFieldsProofs.Z.Final

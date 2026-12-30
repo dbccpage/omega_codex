@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.ConverseAndClassification
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.VertexKernelTriviality.Main02
+
+namespace AbsoluteGrothendieck.ClosedProfiniteNodalTheorem
+variable (p : ℕ) [Fact p.Prime]
+theorem closedProfiniteNodalTheorem_In : In p := NodalAlternative.as_in (levelProperties_of_closedGroupLevels p (LeglessGraphSystems.closedGroup_withNodes_graphSystem_holds p))
+theorem closedNodalTheoremCofinalNodes_holds : ClosedNodalTheoremCofinalNodes p := closedNodalTheoremCofinalNodes_of_closedGroupLevels p (LeglessGraphSystems.closedGroup_withNodes_graphSystem_holds p)
+theorem closedNodalTheoremWithLevels_holds : ClosedNodalTheoremWithLevels p := closedNodalTheoremWithLevels_of_closedGroupLevels p (LeglessGraphSystems.closedGroup_withNodes_graphSystem_holds p)
+theorem closedNodalTheorem_holds : ClosedNodalTheorem p := closedNodalTheorem_of_closedGroupLevels p (LeglessGraphSystems.closedGroup_withNodes_graphSystem_holds p)
+theorem closed_localTheoremEquivalence_holds : ClosedTheoremAsEquivalence p := localTheoremEquivalence_of_closedGroupLevels p (LeglessGraphSystems.closedGroup_withNodes_graphSystem_holds p)
+theorem smoothCurveOrGraphOfGroups_holds : SmoothCurveOrGraphOfGroups p := smoothCurveOrGraphOfGroups_of_closedGroupLevels p (LeglessGraphSystems.closedGroup_withNodes_graphSystem_holds p)
+end AbsoluteGrothendieck.ClosedProfiniteNodalTheorem

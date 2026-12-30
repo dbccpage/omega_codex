@@ -1,0 +1,21 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part13
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart02.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.FiniteOrderPoints.TangentFormSimilitude
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.FiniteOrderPoints.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart05.Part01
+
+namespace ProPGrothendieck.MonodromyTensorLemmas.P
+open ProPGrothendieck.MonodromyTensorLemmas.D
+theorem sp_of_ls (ls : M.SimpleAtGeneralPoints) : WeightsGiveSimpleParts := have ta := auxiliary_claim_of_inputs saturatedLatticeQuotients_holds; have fu := M.layerFrames_of D.framesExist_holds; have fl := nonsimplePoints_of D.flatsOfSet_holds D.fs_holds D.coneFrameCocycles_holds fu
+  weightsGiveSimpleParts_of_lemmas ge_holds ta fu ls fl (planeOfSimplePoints_of fu saturatedLatticeQuotients_holds monodromyLine_holds ta ls (S.w6_of D.coneFrameCocycles_holds D.cl_holds S.decomposableVectorStatement_holds) fl) (lattice_statement_of_formsOnDisc formsOnDisc_holds ta) (rk_of formsOnDisc_holds ta sh_holds D.proTwoSectionsEllipticCurve_holds₅) (discFormAuxiliaryStatement_of ta deckMapsPreserveForm_holds sh_holds) (sd_of formsOnDisc_holds ta)
+    (point_statement_of_formsOnDisc formsOnDisc_holds D.coneFrameCocycles_holds D.cl_holds S.decomposableVectorStatement_holds)
+end ProPGrothendieck.MonodromyTensorLemmas.P

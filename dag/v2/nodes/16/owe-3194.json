@@ -38,10 +38,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16377. Recovered claim (medium value): In the R5 C7 construction, axioms d(a)=0, d(p)=1, 0!=1 are inclusion-minimal for deriving d(a)!=d(p) and a!=p (each deletion has a countermodel, signature and logic fixed). Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_audit.md (sha256 92cd6e5cc340), Removal tests. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "ca5198ff16899b4681cbe57f37963f2f3092284688ad62cebe41a5854b150a11",
+  "statement_sha256": "7c4389ffa8436255f9523065a8220a092c1392c6245aa90d938efd9db61fef49",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -71,7 +71,7 @@
       "statement_sha256": "c335ab4b3aaa45181400f26890edabdad1158a7ea2f1f1a7ebbdb541a71ad569"
     },
     "rationale": "Each deletion restores an equality model in the stated signature. The two readout equations and unequal values suffice together.",
-    "reviewed_statement_sha256": "ca5198ff16899b4681cbe57f37963f2f3092284688ad62cebe41a5854b150a11",
+    "reviewed_statement_sha256": "7c4389ffa8436255f9523065a8220a092c1392c6245aa90d938efd9db61fef49",
     "slug": "deletion-models-for-the-two-readout-separation-terms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

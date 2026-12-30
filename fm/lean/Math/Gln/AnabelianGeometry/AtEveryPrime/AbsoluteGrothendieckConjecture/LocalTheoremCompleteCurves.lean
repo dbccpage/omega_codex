@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LocalTheoremCompleteCurves
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.UnconditionalResults
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.NoNodeTheorems
+
+namespace AbsoluteGrothendieck.LocalTheoremCompleteCurves₂
+variable (p : ℕ) [Fact p.Prime]
+
+theorem completeCurve_InN_atEveryPrime : ClosedSurfaceTowers.N.InAtEveryPrime p := ⟨ClosedSurfaceGroupGalois.closedSurface_existence_atEveryPrime p, ClosedSurfaceGroupGalois.closedSurface_classesOfPoint_atEveryPrime p, CompleteCurveLocalTheorem.closed_surface_point_statement_holds_atEveryPrime p⟩
+
+theorem smoothCurveGroupNoNode_of_nodeGivesBranchPoint_atEveryPrime (h : ClosedSurfaceTowers.N.NodalStatementAtEveryPrime p) : ClosedSurfaceTowers.N.SmoothCurveGroupNoNodeAtEveryPrime p := ClosedSurfaceTowers.N.complete_curve_noNode_atEveryPrime p (completeCurve_InN_atEveryPrime p) h
+
+end AbsoluteGrothendieck.LocalTheoremCompleteCurves₂

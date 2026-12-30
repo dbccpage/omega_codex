@@ -16,7 +16,7 @@
   `code/tests/test_gaussian_covariance.py`.
 
   Scope differences, per the Omega Codex intake policy
-  (atlas/documentation/external_lean_sources.md, Track A): this module
+  (atlas/000-ATLAS-DAG/external_lean_sources.md, Track A): this module
   reconstructs the one-mode, two-mode, and three-mode Jordan-Wigner operator
   lists on explicit list matrices over the Gaussian integers `a + bi` with
   `Int` coordinates; the covariance clears the `i/2` prefactor to

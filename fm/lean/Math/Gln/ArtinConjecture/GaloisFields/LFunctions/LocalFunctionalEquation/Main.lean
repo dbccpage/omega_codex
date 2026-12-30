@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LocalFunctionalEquation.ShiftAndSign
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGalois.EllipticWhittakerLocal.rankinSelbergEquationOfShift_holds : ArtinGalois.EllipticWhittakerLocal.RankinSelbergEquationOfShift := by
+  unfold ArtinGalois.EllipticWhittakerLocal.RankinSelbergEquationOfShift
+  exact ArtinGaloisProofs.LocalRankinSelbergIntegrals.rankinSelbergFunctionalEquationOddRank_of

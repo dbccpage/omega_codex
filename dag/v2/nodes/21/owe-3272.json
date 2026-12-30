@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16384. Recovered claim (medium value): incremental_cycle_closure_obstruction: Claim C-10: nonzero integer forward circulation forces residual at least one. The dual witness (1,1,1) annihilates every coboundary. Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L264. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.incremental_cycle_closure_obstruction) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5e2d87e6341dab65759a4eabc4277c31608e9abf3842341a7f4a27e79746616d",
+  "statement": "Discharged by DER-16384. Recovered claim (medium value): incremental_cycle_closure_obstruction: Claim C-10: nonzero integer forward circulation forces residual at least one. The dual witness (1,1,1) annihilates every coboundary. Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L264. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.incremental_cycle_closure_obstruction) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "621136db53e303516c790b1166193f21409b3b318afc9ee15e379d0ffbdcc502",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

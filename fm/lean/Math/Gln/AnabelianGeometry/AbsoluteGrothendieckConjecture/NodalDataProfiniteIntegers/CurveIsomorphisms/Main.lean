@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.CurveIsomorphisms.TowerIsomorphisms
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.CurveIsomorphisms.Gluing
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CurveGroupIsomorphisms.Main
+
+namespace AbsoluteGrothendieck.NodalCurveGraphOfGroups
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.ClassGroupPTorsion AbsoluteGrothendieck.CuspedSurfaceGroupWeights.CuspGroups₂
+open AbsoluteGrothendieck.MarkedGraphOfGroups (GraphFlag flip CuspidalGraphOfGroups ExtensionNormaliser E1 VertexStabiliser₂ St inc prj Legs Cv Cvs FlagAtVertex yAt)
+open AbsoluteGrothendieck.ProfiniteSurfaceGroupLocal (PreAll InAll IsCompatiblePrimitiveRootSystem₃ NuA IsQuotW IsQuotE)
+open AbsoluteGrothendieck.ProfiniteNodalTheorem (MarkedSurfaceExtensionHypotheses Nod)
+open AbsoluteGrothendieck.L0 (Qb)
+open AbsoluteGrothendieck.CrossedProductExtension (Fx)
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+
+theorem extension_isom_of_cusp_groups (hK : Cusp_Cut p) : ExtensionIsoFromTowers p := extension_isom_of_curveGroup_isom (CurveGroupIsomorphisms.isomOfNoFurtherPExtension_holds p) hK
+theorem curve_extension_lift : CurveIsoLiftsToExtensions p := extension_lift_of_curveGroup_lift (CurveGroupIsomorphisms.curve_isom_lift_profinite p)
+
+end
+end AbsoluteGrothendieck.NodalCurveGraphOfGroups

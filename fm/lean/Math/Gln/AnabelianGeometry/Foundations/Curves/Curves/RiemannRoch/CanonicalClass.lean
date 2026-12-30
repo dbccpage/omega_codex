@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.CurvesGoodReduction.Curves.Defs
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRoch.FormsResiduesStatements
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRoch.RationalFunctionSubfield
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRoch.ComparisonOfDefinitions
+import Gln.AnabelianGeometry.Foundations.Ordinarity.OrdinaryCover.FormsCartierOperator
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.WeilDifferentials.RiemannRochForm
+
+namespace PadicSections
+namespace V
+
+theorem canonicalRiemannRochOfResidues_holds : CanonicalRiemannRochOfResidues := PadicSections.K.riemannRoch_with_form_divisor
+
+end V
+end PadicSections

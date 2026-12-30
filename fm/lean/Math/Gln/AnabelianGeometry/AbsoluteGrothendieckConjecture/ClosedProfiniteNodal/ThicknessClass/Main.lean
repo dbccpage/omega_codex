@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.NodalDataIntermediateStatements
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.KummerCocycles.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.ThicknessClass.Basic
+
+namespace AbsoluteGrothendieck.ClosedProfiniteNodalTheorem
+open AbsoluteGrothendieck.NodalCurveGraphOfGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem edgeThicknessClassStatement_of_stabilisers (hS : Stab_Cut p) : EdgeThicknessClassStatement p := edgeThicknessClassStatement_of_kummerCocycle (parameterKummerCocycle_holds p) hS
+
+end AbsoluteGrothendieck.ClosedProfiniteNodalTheorem

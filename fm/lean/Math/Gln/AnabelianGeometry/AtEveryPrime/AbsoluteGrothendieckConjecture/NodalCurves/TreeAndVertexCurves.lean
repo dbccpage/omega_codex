@@ -1,0 +1,33 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalCurves.TreeAndVertexCurves
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.InducedIsomorphisms.Hypotheses
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.InducedIsomorphisms.Stabilisers
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.GraphBijection.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.DoubleFunctoriality.GroupFunctoriality
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.VertexCurves.Curves
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.VertexCurves.Nodes
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.NodeGraph.NodeGraph
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.ProPTree.Rigidity
+
+namespace AbsoluteGrothendieck.MarkedGraphOfGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem graphOfGroupsRigidity_holds_atEveryPrime : GraphOfGroupsRigidityAtEveryPrime p := Pt.rig_main_atEveryPrime p
+
+theorem nodeGraph_holds_atEveryPrime : GraphOfNodeFamilyExistsAtEveryPrime p := pre_main_atEveryPrime p
+
+theorem w89_Nodes_atEveryPrime : MarkedExtensionNodesExistAtEveryPrime p := nodes_main_atEveryPrime p
+
+theorem graphOfGroupsFunctoriality_holds_atEveryPrime : GraphOfGroupsFunctorialityAtEveryPrime p := Fn.graphOfGroupsFunctoriality_of_graphBijection_atEveryPrime p (proPTree_holds p) (w89_RN p) (graphOfGroupsRigidity_holds_atEveryPrime p) (inducedGraphBijection_proof_atEveryPrime p)
+
+theorem discFunctionProperties_holds₄_atEveryPrime : TreeFunctorialityAtEveryPrime p := as_fun_atEveryPrime (graphOfGroupsFunctoriality_holds_atEveryPrime p)
+
+theorem vertexStabiliserProperties_holds_atEveryPrime : VertexAndFlagStabilisersAtEveryPrime₂ p := as_stab_atEveryPrime (graphOfGroupsRigidity_holds_atEveryPrime p) (discFunctionProperties_holds₄_atEveryPrime p)
+
+theorem markedTreeAction_holds_atEveryPrime : MarkedTreeActionAtEveryPrime p := as_tree_atEveryPrime (w89_Nodes_atEveryPrime p) (nodeGraph_holds_atEveryPrime p) (proPTree_holds p) (edgeClassIsoMapsStabilisers_holds p) (graphPresentation_holds p) (w89_Lim p)
+  (w89_Mark p) (vertexStabiliserProperties_holds_atEveryPrime p)
+
+theorem graphRigidityAndAction_holds₂_atEveryPrime : GraphVertexPropertiesAtEveryPrime p := graphRigidityAndAction_of_atEveryPrime (induced_isomorphism_inputs_hold_atEveryPrime p) (vertexStabiliserProperties_holds_atEveryPrime p) (vertexCurves_holds_atEveryPrime p) (w89_Zero p)
+
+theorem nodeGivesBranchPoint_holds₂_atEveryPrime : NodalStatementAtEveryPrime p := nodeGivesBranchPoint_of_atEveryPrime (markedTreeAction_holds_atEveryPrime p) (graphRigidityAndAction_holds₂_atEveryPrime p)
+
+end AbsoluteGrothendieck.MarkedGraphOfGroups

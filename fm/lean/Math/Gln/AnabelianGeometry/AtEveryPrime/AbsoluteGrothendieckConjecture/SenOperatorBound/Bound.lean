@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.Bound
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.NormBounds.EntryBound
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.Cocycle.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.Cocycle.TiltComparison
+
+
+namespace AbsoluteGrothendieck.SenOperatorTraceBound
+variable (p : ℕ) [Fact p.Prime]
+
+theorem senBound_wordMatrixIntegralCocycle_holds_atEveryPrime : WordMatrixIntegralCocycleAtEveryPrime p := SenBoundCocycle.wordMatrixIntegralCocycle_holds_atEveryPrime p
+
+theorem wordDerivativeNormBound_holds_atEveryPrime : WordDerivativeNormBoundAtEveryPrime p := SenBoundCocycle.wordDerivativeNormBound_holds₂_atEveryPrime p
+
+theorem senOperator_traceBound_holds_atEveryPrime : BoundStatementAtEveryPrime p :=
+  Ba.boundFromParts_holds_atEveryPrime p (polynomialFunctionsSpan_holds p) (senBound_magnusExpansion_holds p) (derivativeNaturality_holds₂ p) (senBound_wordMatrixIntegralCocycle_holds_atEveryPrime p) (wordDerivativeNormBound_holds_atEveryPrime p) (augmentationPowerInclusion₂ p) (coordinatesContinuousSmallSpan_holds₂ p)
+
+end AbsoluteGrothendieck.SenOperatorTraceBound

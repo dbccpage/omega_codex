@@ -1,0 +1,14 @@
+import Gln.Functoriality.SmallRank.PadicGroups.LocalMatching.NormEquivalence
+import Gln.Functoriality.SmallRank.PadicGroups.LocalMatching.IwahoriSubgroup
+import Gln.Functoriality.SmallRank.PadicGroups.LocalMatching.Reduction
+section
+namespace UnitaryBaseChange
+theorem LocalDoubleCosetMatching.main : LocalDoubleCosetMatching.LocalMatchingReduction := LocalDoubleCosetMatching.main_of core_equivalence_forward
+theorem lnD : LocalMatchingReduction₂.LocalMatchingNonidentity := LocalMatchingReduction₂.localMatchingNonidentity_of_reduction LocalDoubleCosetMatching.main
+end UnitaryBaseChange
+end
+section
+namespace UnitaryBaseChange
+theorem LocalDoubleCosetMatching.lm_all : InertPointwiseMatching := LocalMatchingReduction₂.lm_of lnD
+end UnitaryBaseChange
+end

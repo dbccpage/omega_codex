@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerKernel.FromUnramifiedLayers
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerKernel.UnramifiedLayer
+
+namespace PadicSections
+namespace G
+namespace TowerKernelAdmissible
+
+theorem pKer_holds : ConstantCompositumTower.TowerRestrictionKernel₃ := towerRestrictionKernel_of_admissibleLayerUnramified admissibleLayerUnramified_holds
+
+end TowerKernelAdmissible
+end G
+end PadicSections

@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.ConductorBound
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.ConductorLocalLanglands
+def ConductorBoundOfLocalLanglands : Prop := LocalCorrespondence.LLC → ArtinGalois.LevelConductorBound.ConductorBoundOfLevel
+end ArtinGalois.ConductorLocalLanglands

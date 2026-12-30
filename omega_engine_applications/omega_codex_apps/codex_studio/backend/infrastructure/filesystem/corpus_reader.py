@@ -7,6 +7,7 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
+from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOMES, ATLAS_MAINTENANCE_FILES
 from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import AtlasFileDescriptor, Sha256Digest
 from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.rop import (
     Err,
@@ -67,9 +68,11 @@ class LocalRepoCorpusSource:
         return Ok(parsed)
 
     def list_atlas_files(self) -> Result[tuple[AtlasFileDescriptor, ...], Refusal]:
-        """Scan and SHA-256 hash all top-level files inside atlas/."""
-        atlas_dir = self.repo_root / "atlas"
-        if not atlas_dir.is_dir():
+        """Scan and SHA-256 hash all immediate files of the Atlas home."""
+        atlas_root = self.repo_root / "atlas"
+        home = next((h for h in ATLAS_HOMES if (self.repo_root / h / "atlas.md").is_file()), "atlas")
+        atlas_dir = self.repo_root / home
+        if not atlas_root.is_dir() or not atlas_dir.is_dir():
             return Err(
                 Refusal(
                     StudioErrorCode.ATLAS_READ_ERROR,
@@ -80,14 +83,14 @@ class LocalRepoCorpusSource:
         descriptors: list[AtlasFileDescriptor] = []
         try:
             for entry in sorted(atlas_dir.iterdir(), key=lambda p: p.name):
-                if not entry.is_file():
+                if not entry.is_file() or entry.name in ATLAS_MAINTENANCE_FILES:
                     continue
                 payload = entry.read_bytes()
                 digest = Sha256Digest(hashlib.sha256(payload).hexdigest())
                 media_kind = _EXT_TO_MEDIA.get(entry.suffix.lower(), "binary")
                 descriptors.append(
                     AtlasFileDescriptor(
-                        rel_path=f"atlas/{entry.name}",
+                        rel_path=f"{home}/{entry.name}",
                         media_kind=media_kind,
                         byte_size=len(payload),
                         content_sha256=digest,

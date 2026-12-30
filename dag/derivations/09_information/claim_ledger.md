@@ -1010,7 +1010,7 @@ Every claim assigned primarily to `dag/derivations/09_information/` is documente
   - **Lean verification receipt**: `dag/derivations/09_information/evidence/lean_receipts/common_action_bellman_verification.json`
   - **Executable Rust checks (1)**: `code/rust/checks/checks_g06/bin/check_acquisition_minimax.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, `dag/derivations/09_information/der_9135_common_action_bellman.md`, `dag/derivations/09_information/der_9135/evidence/rust_replay.json`
+  - **Dossier / source references**: `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`, `dag/derivations/09_information/der_9135_common_action_bellman.md`, `dag/derivations/09_information/der_9135/evidence/rust_replay.json`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`, `OWE-03`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/WitnessedDifference/CommonActionBellman.lean`; no unconstructed continuum or external physical closure is claimed.
 

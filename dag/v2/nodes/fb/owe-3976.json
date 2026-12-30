@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-706. The reading O holds of the least relation on a supplied pair exactly when the endpoints differ, because O is the predicate OneWay of DER-331 (o_iff_oneway, rebuild_o_iff). Source: dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N8.",
-  "statement_sha256": "f8c32a4eecf609e8c1f0c86e5426f3b102152488bdcce696f89aadce6e1cf379",
+  "statement_sha256": "1fe6f0cef674f543a022c85e4daa8559cc795663dd56f54c3a7e2dcf1a2b1267",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "8c78c033ddacae23ce3e8d054daf47ab48993c26fb8fab0a83456c0722d37651"
     },
     "rationale": "The claim concerns the least relation containing the supplied pair, where the one-way predicate is equivalent to endpoint inequality.",
-    "reviewed_statement_sha256": "f8c32a4eecf609e8c1f0c86e5426f3b102152488bdcce696f89aadce6e1cf379",
+    "reviewed_statement_sha256": "1fe6f0cef674f543a022c85e4daa8559cc795663dd56f54c3a7e2dcf1a2b1267",
     "slug": "least-relation-one-way-iff-distinct-pair",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

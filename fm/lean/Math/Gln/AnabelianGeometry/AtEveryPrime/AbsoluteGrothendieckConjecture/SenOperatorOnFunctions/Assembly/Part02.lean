@@ -1,0 +1,39 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorOnFunctions.Assembly.Part02
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorOnFunctions.LeibnizRule.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorOnFunctions.OrderOne.FirstOrder
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorOnFunctions.OrderOne.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorOnFunctions.Assembly.Part01
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorOnFunctions.Assembly.SecondOrder
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorOnFunctions.Assembly.BidegreeInduction
+
+
+namespace AbsoluteGrothendieck.SenOperatorOnFunctions.Top
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Arch AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.MagnusFoxCusps
+  AbsoluteGrothendieck.MagnusFoxCusps.Top AbsoluteGrothendieck.TruncatedMagnusSeries AbsoluteGrothendieck.SenOperatorTraceBound Filter Topology
+
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem directionalLeibnizRule_holds₂_atEveryPrime : DirectionalLeibnizRuleAtEveryPrime p := SenLeibnizRule.directional_leibniz_rule_of_atEveryPrime p (SenOperatorExistence.ext_main_atEveryPrime p) (senFunctions_innerNilpotentAlgebraStep_holds_atEveryPrime p) (weightVectorIsEigenvector_holds_atEveryPrime p) (FiniteFunctionAlgebra.senOperatorEquivariance_holds_atEveryPrime p)
+  (polyDifferenceFiniteDim_holds_atEveryPrime p) (frameExists_holds₂_atEveryPrime p) (bidegreeSpaceBasicProperties_holds_atEveryPrime p)
+
+theorem orderTwoFirstStep_holds_atEveryPrime : OrderTwoFirstStepAtEveryPrime p := OrderOneCase.orderTwoFirstStep_of_frameExists_atEveryPrime p (cubeQuotientHodgeTate_holds_atEveryPrime p) (directionalLeibnizRule_holds₂_atEveryPrime p) (bidegreeSpaceBasicProperties_holds_atEveryPrime p) (polyDifferenceFiniteDim_holds_atEveryPrime p)
+  (frameExists_holds₂_atEveryPrime p) (senFunctions_innerNilpotentAlgebraStep_holds_atEveryPrime p) (weightVectorIsEigenvector_holds_atEveryPrime p) (killsQuotientFunctions_holds₂_atEveryPrime p)
+
+theorem allOrdersOfFirstOrder_holds_atEveryPrime : DerivativeOnTargetAtEveryPrime p := OrderOneCase.tgt_of_atEveryPrime p (orderTwoFirstStep_holds_atEveryPrime p) (killsQuotientFunctions_holds₂_atEveryPrime p) (polyDifferenceFiniteDim_holds_atEveryPrime p) (senFunctions_innerNilpotentAlgebraStep_holds_atEveryPrime p) (weightVectorIsEigenvector_holds_atEveryPrime p)
+  (FiniteFunctionAlgebra.senOperatorEquivariance_holds_atEveryPrime p) (SenOperatorExistence.ext_main_atEveryPrime p) (bidegreeSpaceBasicProperties_holds_atEveryPrime p)
+
+theorem orderTwoSecondStep_holds_atEveryPrime : OrderTwoSecondStepAtEveryPrime p := orderTwoSecondStep_of_allOrdersOfFirstOrder_atEveryPrime p (SenOperatorExistence.ext_main_atEveryPrime p) (FiniteFunctionAlgebra.senOperatorEquivariance_holds_atEveryPrime p) (weightVectorIsEigenvector_holds_atEveryPrime p) (polyDifferenceFiniteDim_holds_atEveryPrime p)
+  (freeOnDifferentials_holds₂_atEveryPrime p) (bidegreeSpaceBasicProperties_holds_atEveryPrime p) (directionalLeibnizRule_holds₂_atEveryPrime p) (allOrdersOfFirstOrder_holds_atEveryPrime p)
+
+theorem w60_P1_of_atEveryPrime (hB : BoundStatementAtEveryPrime p) : P1_Cut_atEveryPrime p := top_p1_of_atEveryPrime p hB (levelGainExceedsBound_holds₂_atEveryPrime p) (orderTwoFirstStep_holds_atEveryPrime p) (allOrdersOfFirstOrder_holds_atEveryPrime p)
+
+theorem w60_P2_of_atEveryPrime (hB : BoundStatementAtEveryPrime p) (hD : DepthFourStatementAtEveryPrime p) : P2_Cut_atEveryPrime p :=
+  top_p2_of_atEveryPrime p hB hD (levelGainExceedsBound_holds₂_atEveryPrime p) (w60_P1_of_atEveryPrime p hB) (orderTwoSecondStep_holds_atEveryPrime p) (allOrdersOfFirstOrder_holds_atEveryPrime p)
+
+theorem w60_P3_of_atEveryPrime (hB : BoundStatementAtEveryPrime p) (hD : DepthFourStatementAtEveryPrime p) : P3_Cut_atEveryPrime p :=
+  top_p3_of_atEveryPrime p (w60_P1_of_atEveryPrime p hB) (w60_P2_of_atEveryPrime p hB hD) (directionalLeibnizRule_holds₂_atEveryPrime p) (bidegreeSpaceBasicProperties_holds_atEveryPrime p)
+
+end
+
+end AbsoluteGrothendieck.SenOperatorOnFunctions.Top

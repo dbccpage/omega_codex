@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16702. Recovered claim (low value): asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack: Formalizes Asymmetric Risk-Weighted (ℓ¹_w) Policy-Relaxation Trade-Offs on Equal-Unweighted-Slack Ties: 1. (Equal Unweighted ℓ¹ Slack vs. Strict Weighted ℓ¹_w Separation Over ℤ): For any positive integer relaxation step d > 0 an Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1797. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "b0522c0cbb2308bb48ccd18546381e70ae138fcccd839070f687c865a68fda1a",
+  "statement": "Discharged by DER-16702. Recovered claim (low value): asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack: Formalizes Asymmetric Risk-Weighted (ℓ¹_w) Policy-Relaxation Trade-Offs on Equal-Unweighted-Slack Ties: 1. (Equal Unweighted ℓ¹ Slack vs. Strict Weighted ℓ¹_w Separation Over ℤ): For any positive integer relaxation step d > 0 an Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1797. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6cd54fe4b6b311538b84129dfd3d12471d2ad4b8b1d5001021431edd0c8f5757",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

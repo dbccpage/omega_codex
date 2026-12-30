@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.PairingFiniteness.LiftPieces
+set_option autoImplicit false
+open NumberField
+open scoped Classical
+noncomputable section
+namespace ArtinGalois.AutomorphicHeckeAnalysis.CuspFormLiftPremises
+def CuspFormLiftOfPremises : Prop := ArtinGalois.BaseChangeLemmaOfInputs.In → ArtinGalois.AutomorphicParameterComparison.Lent → ArtinGalois.AutomorphicParameterComparison.FinitePlaceComparison → ArtinGalois.BaseChangeLemmaOfInputs.IsArtinConductorExponent → AutomorphicRepresentation.InfLink → ArtinGalois.BaseChangeLemmaOfInputs.Cmp →
+  ArtinGalois.AutomorphicHeckeAnalysis.PairingFinitenessInputs.ProjectionTwistConductorBound
+end ArtinGalois.AutomorphicHeckeAnalysis.CuspFormLiftPremises

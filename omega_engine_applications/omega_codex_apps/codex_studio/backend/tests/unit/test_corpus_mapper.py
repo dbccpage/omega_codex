@@ -8,6 +8,7 @@ from pathlib import Path
 
 import pytest
 
+from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_MAINTENANCE_FILES
 from omega_engine_applications.omega_codex_apps.codex_studio.backend.domain.models import (
     AtlasFileDescriptor,
     DagId,
@@ -62,7 +63,7 @@ def _minimal_valid_raw() -> dict[str, object]:
 def test_corpus_mapper_validates_negative_controls() -> None:
     atlas = (
         AtlasFileDescriptor(
-            rel_path="atlas/external_lean_sources.md",
+            rel_path="atlas/000-ATLAS-DAG/external_lean_sources.md",
             media_kind="markdown",
             byte_size=12,
             content_sha256=Sha256Digest(hashlib.sha256(b"# test").hexdigest()),
@@ -116,9 +117,12 @@ def test_live_repo_corpus_mapping_determinism_and_counts() -> None:
     raw = source.load_raw_dag().unwrap()
     atlas = source.list_atlas_files().unwrap()
 
-    expected_atlas = sorted(p.name for p in (REPO_ROOT / "atlas").iterdir() if p.is_file())
-    assert sorted(doc.rel_path.removeprefix("atlas/") for doc in atlas) == expected_atlas
-    assert any(doc.rel_path == "atlas/external_lean_sources.md" for doc in atlas)
+    home = "atlas/000-ATLAS-DAG"
+    expected_atlas = sorted(
+        p.name for p in (REPO_ROOT / home).iterdir() if p.is_file() and p.name not in ATLAS_MAINTENANCE_FILES
+    )
+    assert sorted(doc.rel_path.removeprefix(home + "/") for doc in atlas) == expected_atlas
+    assert any(doc.rel_path == "atlas/000-ATLAS-DAG/external_lean_sources.md" for doc in atlas)
 
     raw_nodes = raw["nodes"]
     raw_edges = raw["edges"]

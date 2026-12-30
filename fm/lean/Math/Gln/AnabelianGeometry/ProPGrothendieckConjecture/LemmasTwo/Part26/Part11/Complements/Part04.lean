@@ -1,0 +1,61 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part11.Reduction.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part23.Lemmas.Part25
+
+noncomputable section
+namespace ProPGrothendieck.MotivicMarkedExtensions.T1.K.M
+open Multiplicative Filter Topology Function AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal ProPGrothendieck.MotivicMarkedExtensions.W
+open ProPGrothendieck.MeasureValuedCocycles (Pf cy)
+open AbsoluteGrothendieck.ProcyclicUniformWeights (Cyc)
+theorem curveAtPlace_of_noFiniteOrbit (nx : NoFiniteOrbit₂) (g1 : G1) (gc : CurveAtEachPlace.GraphOfClosedGroup) (ne : IrreducibleMotivesCurve.SecondReductionStatement₃) : CurveAtPlace := by
+  rintro p _ g _ K Ω P E _ _ _ _ _ _ _ _ _ _ _ X p2 hg rfl ab H ι wi
+  let Y : SurfaceActionWeightCriterion.ClosedProPSurfaceGroup p := { Q := P, g := g, a := X.S.a, b := X.S.b, odd := p2, pro := X.S.pro, sf := ⟨by omega, by simpa [CuspidalExtension.rel, ProPGrothendieck.rel] using X.S.one, fun D _ _ d u v e => by
+    simpa [funext_iff] using X.S.univ D d u v 1 (by simpa [CuspidalExtension.rel, ProPGrothendieck.rel] using e)⟩ }
+  have ik : CuspGroups₄ X.S = {{1}} := by simp [CuspGroups₄]
+  have := IsAlgClosure.isAlgClosed K (K := Ω)
+  have : CharZero Ω := ι.charZero
+  have ex : X.π.toMonoidHom.ker = X.j.toMonoidHom.range := Subgroup.ext X.ex
+  have : X.j.toMonoidHom.range.Normal := ex ▸ inferInstance
+  obtain ⟨κ, k⟩ : ∃ κ : E →* MulAut P, ∀ e q, X.j (κ e q) = e * X.j q * e⁻¹ :=
+    ⟨(MulAut.congr (MonoidHom.ofInjective (f := X.j.toMonoidHom) X.inj).symm).toMonoidHom.comp (MulAut.conjNormal (H := X.j.toMonoidHom.range)), fun e q => MonoidHom.apply_ofInjective_symm (f := X.j.toMonoidHom) X.inj _⟩
+  let N := pairsOverEmbedding X.π.toMonoidHom ι
+  have : CompactSpace N := isCompact_iff_compactSpace.1 (isClosed_pairsOverEmbedding ι X.π.continuous).isCompact
+  have : Pf N := {}
+  let j : P →* N := ((MonoidHom.inl _ _).comp X.j.toMonoidHom).codRestrict _ fun q y => congrArg (fun s : Ω ≃ₐ[K] Ω => ι (s y)) ((X.ex _).2 ⟨q, rfl⟩)
+  let κ' : N →* MulAut P := κ.comp ((MonoidHom.fst _ _).comp N.subtype)
+  let r : N →* padicAbsGaloisGroup p := (MonoidHom.snd _ _).comp N.subtype
+  have kr : ∀ z, r z = 1 → z ∈ j.range := fun z o => ((X.ex z.1.1).1 (AlgEquiv.ext fun y => ι.injective ((z.2 y).trans (DFunLike.congr_fun o _)))).imp fun q e => Subtype.ext (Prod.ext e (Eq.symm o))
+  have ax : IsFiniteIndexLocalAction j κ' r := ⟨p2, fun U o _ => X.S.pro ⟨U, o⟩, (X.j.continuous.prodMk continuous_const).subtype_mk _, fun a b e => X.inj (congrArg (·.1.1) e), continuous_snd.comp continuous_subtype_val,
+    by rw [MonoidHom.range_comp, Subgroup.range_subtype]; exact isOpen_snd_image_pairsOverEmbedding ι X.surj, rfl, fun e q => Subtype.ext (Prod.ext (k e.1.1 q) (show 1 = e.1.2 * 1 * e.1.2⁻¹ by simp)), .of_forall kr, fun e o => ⟨0, by simpa using kr e o⟩⟩
+  obtain ⟨κ₀, k₀, w₀⟩ := id wi
+  obtain rfl : κ₀ = fun e => ⇑(κ e) := funext₂ fun e q => X.inj ((k₀ e q).trans (k e q).symm)
+  obtain ⟨-, U, L, fd, F, _, _, _, M, C, θ, h, mc, cm⟩ | ⟨m, G, -, gd, -, nb, -⟩ := g1 p Y N j κ' r ax (fun O l u => Submodule.span_mono (by
+    rintro ψ ⟨a, b, m, d, e⟩
+    exact ⟨a, b, m, d, (continuous_subtype_val.continuousAt.eventually e).mono fun z w _ => w z.2⟩) (w₀ O l u)) (.of_forall fun e => (SurfaceActionWeightCriterion.h2_action_iff_forall_om_comp_eq_mul _ _ _ _).2 fun l m a b => by
+    rw [← show cy p K Ω (X.π e.1.1) = padicCyclotomicChar (r e) from (CurvesBelowTowersStatements.chi_eq p ι (MulSemiringAction.toRingAut _ Ω (X.π e.1.1)) e.1.2.toRingEquiv fun y => e.2 y).symm]
+    exact (X.mark e.1.1 _ (k _)).2 ⟨l, a⟩ ⟨m, b⟩ (·.elim0) (·.elim0))
+  · have : j.range.Normal := ⟨by rintro _ ⟨q, rfl⟩ e; exact ⟨_, ax.2.2.2.2.2.2.2.1 e q⟩⟩
+    have o : IsOpen ((j.range ⊔ U.toSubgroup : Subgroup N) : Set N) := Subgroup.isOpen_mono le_sup_right U.isOpen
+    have cr : Continuous r.rangeRestrict := ax.2.2.2.2.1.subtype_mk _
+    refine ⟨(j.range ⊔ U.toSubgroup).map N.subtype, κ.comp ((MonoidHom.fst _ _).comp (Subgroup.subtype _)), (isClosed_pairsOverEmbedding ι X.π.continuous).isClosedMap_subtype_val _ (Subgroup.isClosed_of_isOpen _ o), Subgroup.map_subtype_le _, ?_,
+      fun z => ⟨fun ⟨⟨y, _, a⟩, b⟩ => (kr y (a ▸ b :)).imp fun q e => a ▸ (congrArg Subtype.val e).symm, by rintro ⟨d, rfl⟩; exact ⟨⟨j d, Subgroup.mem_sup_left ⟨d, rfl⟩, rfl⟩, rfl⟩⟩, fun z d => k _ _, L, fd, F, _, _, ‹_›, M, C, θ, h, ik ▸ mc, ?_⟩
+    · have := ax.2.2.2.2.2.1.isOpenMap_subtype_val _ ((MonoidHom.isOpenQuotientMap_of_isQuotientMap (cr.isClosedMap.isQuotientMap cr r.rangeRestrict_surjective)).isOpenMap _ o)
+      rw [Set.image_image] at this
+      rwa [Subgroup.coe_map, Set.image_image]
+    rintro s σ _ t ⟨⟨_, z, a, rfl⟩, -, b, rfl⟩
+    obtain ⟨_, ⟨d, rfl⟩, e, a', rfl⟩ := Subgroup.mem_sup_of_normal_left.1 a
+    obtain ⟨q, w⟩ := cm s σ _ t ⟨e, a', b.trans (congrArg _ (one_mul _)), rfl⟩
+    exact ⟨q * d⁻¹, fun u v x => (w u v x).trans (X.inj (show X.j (q * κ e.1.1 (h u) * q⁻¹) = X.j (q * d⁻¹ * κ (X.j d * e.1.1) (h u) * (q * d⁻¹)⁻¹) by rw [map_mul X.j, map_mul X.j, map_mul X.j, map_mul X.j, k, k]; simp [mul_assoc]))⟩
+  have mx := (gd.2.1.1 0).1
+  have cκ := OpenSubgroupCriterionFirstCase.continuous_action_of_conj_embedding ax.2.2.1 ax.2.2.2.1 ax.2.2.2.2.2.2.2.1
+  have ev : ∀ b, ∀ᶠ e in 𝓝 (1 : N), (∃ q, q⁻¹ * κ' e (G.c 0) * q ∈ Cyc (G.y b)) → ∃ q, κ' e (G.c 0) ∈ Cyc (q * G.c 0 * q⁻¹) := fun b => by
+    by_cases h : ∃ q, q⁻¹ * G.c 0 * q ∈ Cyc (G.y b)
+    · obtain ⟨t, h⟩ := h
+      have := mx.2 _ (Subgroup.topologicalClosure_minimal _ (Subgroup.zpowers_le.2 (SO.M.mem_cyc_conj_iff₅.2 h)) (Subgroup.isClosed_topologicalClosure _))
+      exact .of_forall fun e ⟨q, w⟩ => ⟨q * t⁻¹, SO.M.mem_cyc_conj_iff₅.2 (this (SO.M.mem_cyc_conj_iff₅.2 (by simpa [mul_assoc] using w)))⟩
+    · exact mem_of_superset (((SO.M.mk_cl (G.y b) (O := ⊤) isClosed_univ 1).preimage (cκ.comp (.prodMk_left (G.c 0)))).isOpen_compl.mem_nhds fun ⟨q, _, a⟩ => h ⟨q, by simpa using a⟩) fun e o ⟨q, w⟩ => (o ⟨q, trivial, by simpa using w⟩).elim
+  have ke := (eventually_all.2 ev).mono fun e w => let ⟨_, _, _, _, b⟩ := nb e; let ⟨_, _, o⟩ := b (.inl (0, true)); w _ ⟨_, AbsoluteGrothendieck.MarkedGraphOfGroups.power_mem_aux o⟩
+  rw [nhds_subtype_eq_comap, eventually_comap] at ke
+  obtain ⟨m', G', α, m0, gd', rg, hα, lc⟩ := gc p Y K Ω E X ι rfl rfl wi _ mx.1 (ke.mono fun z w o => (w ⟨z, o⟩ rfl).imp fun q a => ⟨_, a, k _ _⟩)
+  exact (ne p Y m' G' m0 gd' rg K Ω E X ι α rfl rfl hα lc (fun O ψ Γ V η a b c => H O ψ Γ V η a b fun l => (c l).trans (and_congr_left' ⟨fun w => ⟨w.1, w.2.1, nofun⟩, fun w => ⟨w.1, w.2.1, fun y v => by
+    rw [show y = 1 by simpa [ik] using v]; simpa using w.2.1 1 1⟩⟩)) fun z o => by simp [ik, nx p g 0 K Ω P E X p2 hg rfl ab z o]).elim
+end ProPGrothendieck.MotivicMarkedExtensions.T1.K.M

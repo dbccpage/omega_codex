@@ -1,0 +1,32 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.WeilBound.Reformulation
+import Gln.AnabelianGeometry.Foundations.Curves.ZetaFunction.Counts
+import Gln.AnabelianGeometry.Foundations.Curves.ZetaFunction.ClassCounts
+import Gln.AnabelianGeometry.Foundations.Curves.ZetaFunction.Main
+import Gln.AnabelianGeometry.Foundations.Curves.WeilBound.UpperBound
+import Gln.AnabelianGeometry.Foundations.Curves.WeilBound.RootBound
+import Gln.AnabelianGeometry.Foundations.Curves.WeilBound.Equality
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTwists.Main
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTwists.SeparatingElement
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTwists.Twist
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTwists.GaloisCount
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTorsion.Main
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTorsion.BasisLifting
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTorsion.Divisibility
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTorsion.TraceFormula
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTwists.GaloisClosure
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTorsion.ReciprocalMatrix
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTorsion.NewtonCongruence
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTorsion.PolynomialNewtonIdentities
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusTwists.RationalFunctionField
+
+namespace PadicSections
+namespace G
+
+theorem w1_fin (hTF : FrobeniusTraceFormula.TraceFormulaModPrimePower) : HR.WeilSchmidtFrobenius :=
+  weilSchmidtFrobenius_of_coordinateFunctionsExist (w1_of (w1_count_of zetaClassCounts_holds curveZetaFunction_holds) fixed_place_upper_bound
+    (FixedPlaceAsymptotics.fixedPlaceTwoSidedBound_of_twists FixedPlaceAsymptotics.coordinatesSeparatePoints_holds exists_galois_closure_frobenius galois_fixed_place_count_of_finite ratFunc_fixed_place_count FixedPlaceAsymptotics.twistIsFrobenius_holds) root_bound_of_power_sum_bound norm_sq_eq_of_norm_prod_eq
+    (charpoly_on_picZero_torsion_of_parts polynomial_newton_identities_holds weil_polynomial_reciprocity_holds charpoly_mod_of_power_sums_holds CharpolyReciprocalMatrix.charpolyOfReciprocalMatrix_holds torsionBasisLifts_holds picZeroDivisibleByPrime_holds traceFormulaOnTorsionBasis_holds) hTF)
+
+end G
+end PadicSections

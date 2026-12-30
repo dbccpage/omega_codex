@@ -1,0 +1,23 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.StandardSetCase
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.Conjugates
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.GaussLemma
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.PrimitivePolynomial
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.Powers
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.FixedElements
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.DegreeValuation
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.ReductionToStandardSet
+
+noncomputable section
+
+namespace PadicSections.G.NorthcottRational
+
+open PadicSections.G.NorthcottReduction
+
+theorem northcottRationalFunctionField_holds : NorthcottRationalFunctionField :=
+  PadicSections.G.StandardBoundingSetNorthcott.northcottRationalFunctionField_of_boundingSet PadicSections.G.ReductionToStandardSet.scalingToStandardBoundingSet_holds
+    (PadicSections.G.MinpolyDegreeBoundAssembly.standardBoundingSetBound_of_gauss PadicSections.G.ConjugateValuationBound.boundedUnderConjugation_holds PadicSections.G.TotalDegreeValuation.boundedPolynomialTotalDegree_holds
+      PadicSections.G.FixedStepMinpolyBound.fixedElementPowerInBase_holds PadicSections.G.PowerStepMinpolyBound.polynomialIsPowerOfMinpoly_holds PadicSections.G.PrimitivePolynomialMultiple.existsPrimitiveMultiple_holds
+      PadicSections.G.GaussLemmaMvPolynomial.gaussLemma_holds)
+
+end PadicSections.G.NorthcottRational

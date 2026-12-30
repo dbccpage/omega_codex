@@ -1,0 +1,2 @@
+import Gln.GaussianModel.Foundations.Motives.ArtinInduction.Artin
+import Gln.GaussianModel.Foundations.Motives.ArtinInduction.CurveLFunctions

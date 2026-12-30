@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CurveGroupPresentation.Theorems
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.PuncturedLine.Curves.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CurveGroupPresentation.SurfaceGroupStructure.ArithmeticGroup
+
+namespace AbsoluteGrothendieck.CurveGroupType
+
+section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem curvePadicInstance_holds_atEveryPrime : PadicInstanceOfLocalHypothesesAtEveryPrime p :=
+  SurfaceGroupStructure.as_instP_atEveryPrime p curveGroup_typeTheorem_holds (arithmeticGroupExists_holds p) (branchCycleArgument_holds p) (PuncturedLineGroup.Cv.curveQuotientField_QA_holds p) (PuncturedLineGroup.Cv.localTheoremConverse_of_prime_atEveryPrime p)
+
+theorem existsGraphMovingExtension_holds_atEveryPrime : ExistsMarkedExtensionInstanceAtEveryPrime p := SurfaceGroupStructure.existsGraphMovingExtension_of_padicInstance_atEveryPrime p (curvePadicInstance_holds_atEveryPrime p) (curveModels_holds p)
+
+end
+
+end AbsoluteGrothendieck.CurveGroupType

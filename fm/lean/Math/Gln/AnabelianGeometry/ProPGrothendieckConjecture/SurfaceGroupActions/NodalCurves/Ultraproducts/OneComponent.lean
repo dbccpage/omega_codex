@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.BoundedDegree
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.PoleCount
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.Orders
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.Genus
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.DegreeSum
+
+namespace ProPGrothendieck.NodalCurveReduction
+theorem ul1_of_nrm : FunctionAndNormValues₂ → UltraproductFirstStatement := fun h => ultraproductFirstStatement_of_parts (ula_of_nrm_ulr h (ulr_of_nrm h)) (ulb_of_nrm h) (ulc_of_nrm h) (uld_of_nrm h)
+end ProPGrothendieck.NodalCurveReduction

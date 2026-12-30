@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.RankinSelberg.Unramified.TranslatedUnit
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.RankinSelberg.Unramified.SplitWeightsCM
+import Gln.ArtinConjecture.GaloisFields.TraceFormula.SplitTestFunctions.ConstantNonvanishing
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.Contragredient.Existence
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.LocalComponents.Existence
+open ArtinGalois.AutomorphicHeckeAnalysis in
+theorem ArtinSoluble.X.splitWeights_holds : UnramifiedLocalWeights.SplitLocalWeightFormula :=
+  A12.Unr.CMFieldSatakeBound.splitWeight_of_kirillovBoundCM SplitWeightDensity.surjS_holds (A12.Unr.CMFieldSatakeBound.bvOut SplitDistributionPieces.kappaNe_holds SplitDistributionPieces.dualEx_holds heckeUnitDistributionFormula_holds) Uw.locExM_holds

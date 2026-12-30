@@ -1,0 +1,5 @@
+import Gln.Reciprocity.LocalLanglands.Compatibility.PrerequisitesReduction
+import Gln.Functoriality.SmallRank.PadicGroups.LocalLanglands.MainTheorems
+import Gln.Functoriality.SmallRank.AutomorphicForms.SatakeForm.UnramifiedParameters
+
+theorem LocalLanglandsTheory.compatibilityPrerequisites_holds : LocalLanglandsTheory.CompatibilityPrerequisites := LocalLanglandsTheory.compatibilityPrerequisites_of LocalLanglandsCorrespondence.Top.localLanglands_supercuspidal (LocalLanglandsCorrespondence.LocalLanglandsMain.op LocalLanglandsCorrespondence.Top.coh).core.gl RamanujanSelberg.parU

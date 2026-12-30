@@ -1,0 +1,42 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.ProLGroups.TrivialIntersection
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.ProLGroups.FiniteDegreeFunctions
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.ProLGroups.MembershipCriterion
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ChainFixers.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerOnChains.PrimePowerStatement
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerOnChains.PowerFactorisation
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerOnChains.FixedField
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerOnChains.KummerGenerator
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.DecompositionGroup.FromKummerCharacters
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ChainLifting.NormalisedPoints
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ChainLifting.Closure
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ChainLifting.Subfield
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Specialisation.Surjection
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Specialisation.SurjectionIsIsomorphism
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.GroupCriterion
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.Transitivity
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaSpecialisation.CommutatorIntersection
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerReduction.Main02
+import Gln.AnabelianGeometry.Foundations.Curves.KummerChains.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ChainFixers.FreeRank
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ChainFixers.Galois
+
+namespace PadicSections
+namespace G
+
+theorem existsSpecialisationIsomorphism_of_five (hSt : FoxDerivativeDecomposition) (hU : RootMultiplicityDivisibleOffBranchSet) (hL : ReducedChainMemResidueRange)
+    (hA : ExistsPlaceWithInertiaStableValue) (hK : InertiaTrivialCharacterDecomposition) : ExistsSpecialisationIsomorphism := by
+  have hG : FreeOpenSubgroupsMeet := freeOpenSubgroupsMeet_of_cut hSt finiteDegree_on_lGroup_holds
+  have hAI : TowerLeChainFieldNormalised := towerLeChainFieldNormalised_of_freeOpen_rootMult hG hU
+  have hKu : ChainFixerCharacterIsKummer := chainFixerCharacterIsKummer_of_b (chainFixerCharacterKummerPrimePow_of existsKummerGeneratorModPrimePow_holds
+    (fixedPowerFactorisationPrimePow_of (chainFixedElementIsRational_of normalisedChainInTower_holds) hU normalisedChainInTower_holds))
+  exact existsSpecialisationIsomorphism_of
+    (existsSpecialisationDatum_of_kuC hKu (reducedTowerLeResidueRange_ofN hAI closureResidueFieldIsAlgClosed_holds ratFuncMemResidueRange_holds hL)
+      reductionContinuousSurjective_holds surjectiveReductionIsIsomorphism_holds)
+    (specialisationRespectsInertia_of_leaves hA (chainTraceStableMemInertia_of hAI (chainMemTower_of normalisedChainInTower_holds) deckIsProL_holds
+      chainFixerFreeProL_holds proLClosedSubgroupMembership_holds traceStableMemInertiaMulFixer_holds inertiaClosedDisjointCommutator_holds hK) normalisedChainInTower_holds)
+    specialisationRespectsReduction_holds
+
+end G
+end PadicSections

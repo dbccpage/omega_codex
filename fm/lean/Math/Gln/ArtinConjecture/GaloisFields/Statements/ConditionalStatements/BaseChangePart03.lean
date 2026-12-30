@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalConstants.InducedCharacterStatements
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.AbelianCharacters
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalReductions
+def AuxiliaryLemmaOfWeilDeligne : Prop := ArtinGalois.EL.WDb → ArtinGalois.EL.WDc → ArtinGalois.AbelianExtensionCharacters.StepChars → ArtinGalois.AbelianExtensionCharacters.Conj → ArtinGalois.LocalConstantInductionReductions.AuxiliaryLemmaOfLocalConstants
+end ArtinGalois.ConditionalReductions

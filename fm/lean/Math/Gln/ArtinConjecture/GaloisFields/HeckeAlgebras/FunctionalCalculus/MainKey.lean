@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.FunctionalCalculus.SpectralCalculusKey
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.HeckeFunctionalCalculus.xCalc_holds : ArtinGalois.AutomorphicHeckeAnalysis.HeckeFunctionalCalculus.HeckeCalculusInput := ArtinGaloisProofs.ClosedSpanOperatorsKey.xCalc_direct
+
+theorem ArtinGalois.ConditionalImplications.xCalc2_holds : ArtinGalois.ConditionalImplications.XCalc2 := ArtinGaloisProofs.ClosedSpanOperatorsKey.xCalc_direct
+
+theorem ArtinGalois.ConditionalImplications.xInv_holds : ArtinGalois.ConditionalImplications.SphericalClosureInvarianceClaim := ArtinGaloisProofs.ClosedSpanOperatorsKey.xInv_direct

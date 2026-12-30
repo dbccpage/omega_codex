@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LocalTheoremFromWeights
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.PlaneTheorems
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.ExistenceTheorems
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.NonsplitExtension
+
+namespace AbsoluteGrothendieck.LocalTheoremFromWeights₂
+open AbsoluteGrothendieck.ClosedSurfaceClasses AbsoluteGrothendieck.CompleteCurveLocalTheorem₂
+variable (p : ℕ) [Fact p.Prime]
+
+theorem wf_In_atEveryPrime : InAtEveryPrime p :=
+  ⟨closedModCusps_Ex_atEveryPrime p, classesOfPoint_holds_atEveryPrime p, cuspStatement_holds₃_atEveryPrime p, kernelClassesInvariant_holds₂_atEveryPrime p, stepProperties_holds₃_atEveryPrime p, closedModCusps_one_atEveryPrime p, eigensectionDictionary_holds_atEveryPrime p, up_existence_statement_holds_atEveryPrime p, up_classesOfPoint_holds_atEveryPrime p,
+    up_kernelClassesInvariant_holds_atEveryPrime p, up_gradedSenMatrixExists_holds_atEveryPrime p, translate_classes_holds_atEveryPrime p, moduloCusps_planeSplitting_holds_atEveryPrime p⟩
+
+theorem localTheoremNonsplitExtension_holds₂_atEveryPrime : LocalTheoremForExtensionAtEveryPrime p := localTheoremNonsplitExtension_holds_atEveryPrime (wf_In_atEveryPrime p)
+
+end AbsoluteGrothendieck.LocalTheoremFromWeights₂

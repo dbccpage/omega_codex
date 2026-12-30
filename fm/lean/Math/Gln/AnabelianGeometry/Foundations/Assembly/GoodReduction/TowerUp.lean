@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.GoodReduction.KummerTowerDown
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionLifting.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionLifting.DatumTransport
+
+namespace PadicSections
+namespace G
+
+theorem unramifiedTowerLifts_of_functionLifting (hL : DivisibleDivisorFunctionLifting) : UnramifiedLTowerLifts :=
+  tower_lift_of_parts hL kummerReductionStep_holds reductionOfNonPowerIsNonPower_holds unramifiedTowerHasGoodReduction_holds reduction_datum_transport_holds
+
+end G
+end PadicSections

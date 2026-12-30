@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31772 (separation_extends, three_separations). Recovered claim (low value): Monotone separation: adding a predicate preserves separated pairs; n=3 trace [] -> {(0,1),(0,2)} -> all 3 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py (sha256 0313bc57a09e), check_4. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "87c25e798bdf2b909dd3316309740cfc047b89caf29092b95864b502b2769b9b",
+  "statement_sha256": "4d0f386619d22f6aa0a370478762c167b76a4ca36001287809e513ea09be6f1f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
   ],
   "taxonomy_review": {
     "rationale": "A witness predicate in the old list stays in the new list. The three-point instance evaluates the stated growth.",
-    "reviewed_statement_sha256": "87c25e798bdf2b909dd3316309740cfc047b89caf29092b95864b502b2769b9b",
+    "reviewed_statement_sha256": "4d0f386619d22f6aa0a370478762c167b76a4ca36001287809e513ea09be6f1f",
     "slug": "separation-persists-under-prepending-a-predicate",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

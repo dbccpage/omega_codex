@@ -10,7 +10,7 @@
 ## 1. Source Corpus Coverage
 
 | Source Document | Size | Inspected Scope | Mapping / Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [Foundation question](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v0.1.md) | 380 lines | Full framing and question constraints | Scoped into `paper.md` §1 and §13; philosophical questions excluded from proof budget per task instructions. |
 | [Foundations v2](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v2.md) | 33,034 lines | Headings indexed; Investigations 000–001, 016–017 (`F305`–`F322`) read directly | Finite acquisition, directed/protected/adversarial repair formalized in `Acquisition.lean` and `DirectedAdversarialRepair.lean`. |
 | [Foundations v3](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v3.md) | 14,094 lines | Key sections across Investigations 017–023 (`F313`–`F507`, `CM22`–`CM33`, `CM43`) | Formalized across 7 extension modules; `CM33`(a) repaired in `OperadsAndAntibodies.lean`; `CM33`(b)–(d) are tracked in `GAP-05`. |
@@ -21,7 +21,7 @@
 ## 2. Coverage of the 12 Required Extension Topics
 
 | # | Required Topic | Lean Module | Key Declarations & Executable Pieces | Countermodels Included | Status |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 1 | Directed and protected repair | `DirectedAdversarialRepair.lean` | `DiGraph`, `reachProtected`, `backReachProtected`, `protected_reach_certificate_iff` (`F313`), `protCert_bracket`/`protCert_union_closed`/`protCert_inter_closed` (`F320`/`F340`), `protected_acquisition_iff_hits_cuts` (`F315`/`F316`) | `f340_interval_not_all_certs` | `CHECKED_LEAN4` |
 | 2 | Adversarial repair | `DirectedAdversarialRepair.lean` | `AdvGame`, `cpre`, `winSure`, `winRank`, `extractActionFrom`, `not_winSure_iff_advTrap`, `winning_step_has_action`, `adv_cap_mono` (`F322`) | `existential_not_sure_winning`, `blind_partial_obs_obstruction` (`F358`) | `CHECKED_LEAN4` |
 | 3 | Resource-bounded acquisition | `Acquisition.lean`, `DirectedAdversarialRepair.lean` | `execMinCostHittingSet`, `execCegarHS`, `min_weight_upward_iff`/`pos_weight_argmin_iff` (`F369`), `boundedPath_iff_liftedPath` (`F314`), `bottleneck_iff_threshold_reach` (`F321`) | `zero_weight_argmin_countermodel` (`F369`), `zero_cost_lift_nonminimal` (`F341`) | `CHECKED_LEAN4` |
@@ -40,6 +40,7 @@
 ## 3. Pass-1 Audit: `001_monotone_acquisition.lean` Defects & Mathlib Duplications
 
 ### Elaboration Defects Repaired in `AnomalonV000/Acquisition.lean`
+
 1. Line 337 (`maximal_infeasible_hit_iff_minimal_edge_complement`): `x ∉ Finset.univ \ E` used where `x ∈ E` expected.
 2. Line 366 (`minimal_edges_of_hitting_representation`): `.2` used instead of `.1` on `hRep`.
 3. Line 368 (`minimal_edges_of_hitting_representation`): `.1` used instead of `.2` on `hRep`.
@@ -47,8 +48,9 @@
 5. Line 468 (`blocker_involution`): missing `False.elim` turning `False` into `H E`.
 
 ### Mathlib Duplications Removed (Pass-1 Used Monolithic `import Mathlib`)
+
 | Pass-1 Symbol (`001_monotone_acquisition.lean`) | Existing Mathlib Equivalent | Disposition in `AnomalonV000` |
-|---|---|---|
+| --- | --- | --- |
 | `ProperSubset` | `SSubset` (`⊂`) | Replaced by `BitSet.ssubset` in `Init`-only `Core.lean`. |
 | `UpwardClosed` | `IsUpperSet` / `Monotone` | Kept as lightweight `BitSet` predicate without Mathlib dependency. |
 | `Intersects` | `(A ∩ B).Nonempty` | Replaced by Boolean-backed `BitSet.intersects` + `intersectsb`. |
@@ -64,7 +66,7 @@
 Existing repository owners under `fm/lean/Aleph/` were verified on disk and cross-referenced rather than duplicated inside `AnomalonV000`:
 
 | Canonical Aleph Module (Existing Path) | Role Owned Upstream | Relationship to `AnomalonV000` |
-|---|---|---|
+| --- | --- | --- |
 | `fm/lean/Aleph/0.0.0.0.3.Obstruction.lean` | Report-collision obstruction `O`, `Factors`, `O_blocks_factors`, `realized_fiber_decode_iff` | Upstream owner; `StructuralRecognition.f489_embedding_collision_blocks` instantiates the Boolean applicability corollary. |
 | `fm/lean/Aleph/0.0.0.0.4.Refinement.lean` | `Joint`, `joint_adequate`, `joint_least` | Upstream owner; not duplicated. |
 | `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean` | Partial-table `Stable`, `FutureEq`, `futureProfile`, `refineStep`, `HorizonEq` | Upstream owner; `ContextualRewritingAndTapes` adds `FutureObsEq` over combined `(obs, step)` with Myhill–Nerode coarseness proof. |
@@ -81,7 +83,7 @@ Existing repository owners under `fm/lean/Aleph/` were verified on disk and cros
 ## 5. Coverage and Open Gaps
 
 | Gap ID | Verified coverage | Remaining scope | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `GAP-01` | — | Offline Rust parity crate. | `DEFERRED_USER_INSTRUCTION` |
 | `GAP-02` | `InfiniteFixedPoints` proves least and greatest fixed points for monotone powerset operators and a countable Kleene theorem under continuity. | The omega-iteration countermodel separates monotonicity from countable continuity. | `CHECKED_LEAN4` |
 | `GAP-03` | `BeliefSynthesis.beliefWinSure_ranked_reaches_goal` bounds all feasible observation paths by the initial rank in a finite sure-winning game. | Probabilistic winning criteria. | `CHECKED_LEAN4` |
@@ -96,7 +98,7 @@ Existing repository owners under `fm/lean/Aleph/` were verified on disk and cros
 The seven JSON files in the [pinned Anomalon source tree](https://github.com/dbccpage/anomalon/tree/c1960e8cd5256aed9303aa5979f33b69a45f313f/omega_engine_atlas/coda_atlas/prompts/pilots) match all seven SHA-256 digests in [the metric summary](../../../atlas/ANA-004-SYMBOLGAME/prompts/template_operad_compressed.yaml). Recomputing from the source files gives the following.
 
 | Pilot | Baseline input | Compressed input | Baseline lexical result | Compressed lexical result |
-|---|---:|---:|---|---|
+| --- | ---: | ---: | --- | --- |
 | 004 | 2660 | 349 | Pass | Pass |
 | 005 | 2578 | 168 | Pass | Pass |
 | 006 | 2582 | 163 | Pass | Pass |

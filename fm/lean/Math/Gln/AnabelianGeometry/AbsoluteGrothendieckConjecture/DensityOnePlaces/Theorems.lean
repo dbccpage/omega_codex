@@ -1,0 +1,33 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.LocalToGlobal.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.LocalToGlobal.CoprimeLevels
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.FrobeniusDensity.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.MarkedRestriction.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.RootsOfUnitySystem.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.Gluing.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.WeightOneForms.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.Eigenforms.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.RestrictionField.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.MarkedLineExtensions.LocalStep
+
+namespace AbsoluteGrothendieck.ProLQuotientsDensityOne
+
+theorem uniformRootsOfUnitySystem_holds : Uni_Cut := RootsOfUnitySystem.uniform_rootsOfUnitySystem
+theorem exactPointFromLevels_holds : ExactPointFromLevels := DensityOneLocalToGlobal.exactPointFromLevels_of_coprime
+section
+variable (p : ℕ) [Fact p.Prime]
+theorem proLQuotientsDensityOne_Gm : Gm_Cut p := MarkedRestriction.gm_main p
+theorem proLQuotientsDensityOne_Q : Q_Cut p := RestrictionField.qc_q p (LocalLinesDensityOne.curve_quotient_is_line_holds p)
+theorem weightOneForms_holds : Forms_Cut p := SectionWeightOneForms.weightOneForms_without_poles p
+theorem densityOnePlaces_TB_holds : EigenformsInRestrictionField p := DensityOneEigenforms.eigenformsInRestrictionField_of_inputs p (weightOneForms_holds p) (ProfiniteSurfaceGroupLocal.openSubgroupProPQuotientType_holds p) ProfiniteSurfaceGroupLocal.largest_proL_quotient_holds (ProfiniteSurfaceGroupLocal.malnormality_holds p)
+  (ProfiniteSurfaceGroupLocal.larger_normal_subgroup_fixedField_holds p) ProfiniteSurfaceGroupLocal.openSubgroup_riemannHurwitz_holds
+theorem localStepAtPlace_holds : LocalStepStatement p := DensityOneLocalToGlobal.localStepAtPlace_of_parts p (ProfiniteSurfaceGroupLocal.localTheoremAlgebraicForm_holds p) LocalLinesDensityOne.markedExtensionProperties_holds (LocalLinesDensityOne.lineGroupFromField_holds p) uniformRootsOfUnitySystem_holds (proLQuotientsDensityOne_Gm p)
+  (proLQuotientsDensityOne_Q p) (densityOnePlaces_TB_holds p)
+theorem decompositionElementsDense_holds : DecompositionElementsDense p := FrobeniusDensity₂.dn_main p
+theorem twistByClosedCyclicGroup_holds : TwistByClosedCyclicGroup p := CanonicalGeneratorTwist.twist_by_closedCyclicGroup p
+theorem canonicalGeneratorPowers_holds : Pwr_Cut p := CanonicalGeneratorTwist.canonicalGenerator_powers p
+end
+theorem gluingLocalExponents_holds : GluingLocalExponents := MarkedGluing.gl_main decompositionElementsDense_holds
+theorem densityOneProLTheorem_holds : DensityOneProLTheorem := DensityOneLocalToGlobal.as_row LocalLinesDensityOne.markedExtensionProperties_holds LocalLinesDensityOne.linesAtDensityOne_holds localStepAtPlace_holds exactPointFromLevels_holds gluingLocalExponents_holds
+
+end AbsoluteGrothendieck.ProLQuotientsDensityOne

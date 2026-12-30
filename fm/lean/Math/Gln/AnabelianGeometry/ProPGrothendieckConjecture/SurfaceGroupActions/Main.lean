@@ -1,0 +1,153 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.FunctionFields.AffinePoints
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Sections.AllSections
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Graphs.LargeOrbits
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.ChowForm.OneComponent
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Counting.PlacesOverPoint
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.ChowForm.Pullback
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.ChowForm.Existence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Counting.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.Connectedness
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Graphs.Coverings
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Graphs.CutEdge
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Graphs.DeepCovers
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Graphs.Flows
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.EdgeForms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.GaussValuation.ResidueFunctionField
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.GaussValuation.Extensions
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.GaussValuation.NormSplitting
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.GaussValuation.Basis
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.GaussValuation.PrimitivePolynomials
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.GaussValuation.Separation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.GaussValuation.Prolongation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Genericity.Determinant
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Sections.GenusNodes
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Genericity.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Genericity.SpecialFibre
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Sections.Lagrangian
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.GaussValuation.Lattice
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.ChowForm.LinearForms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.FixedFields.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.LogarithmicResidues
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.ChowForm.GeneralPosition
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Sections.BasePointFree
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Sections.NoLine
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.FunctionFields.Norm
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.FunctionFields.OverconvergentSections
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Sections.Pencils
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Sections.Finiteness
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Quotients.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.Action
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.Gluing
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.EulerCharacteristic
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.Differentials
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Regions.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Regions.Linear
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Regions.Residues
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Regions.Nodes
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Regions.Additivity
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Sections.Scaling
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.Shrinking
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Graphs.Shape
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Graphs.GenusSum
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Reduction.DiscTree
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.FiniteElements
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.OneComponent
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.ChowForm.Uniqueness
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.InertiaGenerators
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.ChowFormExistence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.Comparison.Part00
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.Comparison.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.Comparison.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.Comparison.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.Comparison.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.Comparison.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.VertexUnitConstant
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.Comparison.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.LinearConstancy
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.LocalSwap
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.CurveConstruction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.PointsByRegularFunctions
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.RiemannHurwitz
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.LineEdges
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.FixedFieldDegree
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.OpenKernelField
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.TangentCharacter
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CoverCurves.IntegralFunctionValue
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.CommonZeros
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.ClassModulo
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.Integrality
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.Injectivity
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.NonzeroFunctionCase
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.KodairaSpencerMap
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.LocalConstancy
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.Places
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.Span
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.KodairaSpencer.TateVanishing
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.FibreSums.InertiaKilled
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.FibreSums.Limit
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.FibreSums.OrbitDegreeBound
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.FibreSums.CosetCount
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.FibreSums.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.WeightCriterion.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.Assembly.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.LimitTower.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SeriesGrowth.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SmoothFibreTowers.Main
+
+namespace ProPGrothendieck.SurfaceActionLimitTower
+section
+open ProPGrothendieck.NodalCurveReduction
+theorem surfaceGroupActions_kw_holds : SurfaceActionWeightCriterion.SurfaceActionCore := by
+  have ev := SenTheoryCharts.ev_holds₂
+  have n := functionAndNormValues
+  have flo := flowExistence_proof
+  have sum := graphSumStatement_of_flowExistence flo
+  have cov := cov_of_flowExistence flo
+  have gen := dualisingSheafSections_of_flowExistence flo
+  have cpl := cpl_of_flowExistence_cov flo cov
+  have quo := quo_of_loc loc_holds₂
+  have deep := deep_of_quo_cov_sharpCount_cpl_big quo cov (sharpCount_of_flowExistence_cov flo cov) cpl (big_of_sum_cov sum cov)
+  have all := all_sections_of_dualisingSheafSections gen
+  have nbp := noBasePoint_of_flowExistence n flo gen
+  have lag := lagrangianStatement_of_noBasePoint n flo sum gen nbp
+  have pen := pencilStatement_of_noBasePoint n flo sum gen nbp
+  have chx := chx_of_noBasePoint_ch1 n flo sum gen nbp (ch1_of_nrm n)
+  have g1 := ga1_of_gb1_gb2 gb1_holds gb2_holds
+  have g2 := ga2_of_ga1_gb3 g1 (gb3_of_ga1 g1)
+  have g3 := ga3_of_ga1_ga2 g1 g2
+  have lat := lat_of_ga1_ga2 g1 g2
+  have reg := reg_of_rg0_rg1_rg2_rg3 rg0_holds (rg1_of_rg0 rg0_holds) rg2_holds (rg3_of_rg2 rg2_holds)
+  have chr := chr_of_nrm_ga1_ga2_reg n g1 g2 reg
+  have cnt := cnt_of_nrm_ga1_ga2_lat_reg_chr n g1 g2 lat reg chr
+  have lrs := lrs_of_nrm_ga1_ga2_ga3_reg_chr n g1 g2 g3 reg chr
+  have rdn := reductionNodesStatement_of_nrm_ga1_reg_chr_cnt_con n g1 reg chr cnt (con_of_nrm_ga1_reg_chr_lrs n g1 reg chr lrs)
+  have red := red_of_reduction_statements n (ga0_of_gb1_gb2 gb1_holds gb2_holds) g3 tre_holds reg chr (sheetsStatement_of_lrs n g1 g3 reg chr cnt lrs) (reductionGraphStatement_of_nrm_ga1_reg_chr_cnt n g1 reg chr cnt) rdn (reductionActionStatement_of_nrm_ga1_reg_chr_cnt n g1 reg chr cnt)
+    (reductionDifferentialsStatement_of_reductionNodes n reg chr cnt gen lat (frm_of_nrm_ga1_reg_chr_cnt n g1 reg chr cnt) rdn)
+  have per := per_of_nrm_gen n gen
+  have ges := nodalCurveLimits_of_residueCurvesAndSheets n gen SeriesGrowthTranscendence.t_head.2.2.2.1 uk_holds₂ (ult_of_nrm_gen_ul1 n gen (ul1_of_nrm n)) overValuationSubring changeOfScale_holds₂ per (residueCurvesAndSheets_of_genericityStatement n gen all red deep (genericityStatement_of_affineModelExists n flo sum gen nbp lag pen (nodalLimitStatement_of_lagrangian_pencil lag pen multiplicityFromSet₂) (affineModelExists_of_functionAndNormValues n)))
+  have a := embeddedFunctionFieldPlaces_holds
+  have b := vertexFunctionFields_holds
+  have c := ramificationIndexEqStabilizerIndex_of_places a
+  have d0 := dc0_of_vertexFunctionFields_sd0_sd1 ine b (existsUnnodedCoverLayer_of_vertexFunctionFields a b) (coverLayerPointsFromPlaces_of_vertexFunctionFields a b)
+  have d1 := dc1_of_vertexFunctionFields_sd1 a b (coverLayerPointsFromPlaces_of_vertexFunctionFields a b)
+  have d2 := dc2_of_dc1_sd2 n a b c d1 (coverComponentDegrees_of_ramificationIndex n a b c d1)
+  have d3 := dc3_of_dc1_sd3 n a b c (ordResidueByLogDeriv_of_functionAndNormValues n) d1 (coverLayerFormsCriterion_of_ordResidueByLogDeriv n ine gen a b c (ordResidueByLogDeriv_of_functionAndNormValues n) d1)
+  have d6 := nodalLayerChowForm_of_layerForms ev n gen all unq_holds₂ pen sum chx deep d1 d2 d3
+  have lcs := lcs_of_nodalCurveLimits_chowFormLinearFactors A.a_head.2.2.2.2.1 SeriesGrowthTranscendence.t_head.2.2.2.2.2.1 SeriesGrowthTranscendence.t_head.2.2.2.2.2.2.2.1 ges (chowFormLinearFactors_of_multiplicityFromSet_unq multiplicityFromSet₂ unq_holds₂) d0 d2
+    (dc5_of_dc1_dc2_dc3_dc4 ev n PadicSimpsonCocycles.padicSimpson_ht PadicSimpsonCocycles.ub_holds PadicSimpsonCocycles.fb_holds₃ PadicSimpsonCocycles.padicSimpson_r1 PadicSimpsonCocycles.padicSimpson_r2 changeOfScale_holds₂ d1 d2 d3 (dc4_of_dc1 n a b d1)) (dc7_of_dc1_dc2_dc6 n gen per (chu_of_pencilStatement_unq n sum gen all pen unq_holds₂) deep d1 d2 d6)
+  exact J.j_head PadicSimpsonCocycles.padicSimpson_ht PadicSimpsonCocycles.fb_holds₃ (SurfaceActionWeightCriterion.weightCriterion_hc_of_hf PadicSimpsonCocycles.fieldNaturality_holds) SurfaceActionWeightCriterion.weightCriterion_sy_holds SurfaceActionWeightCriterion.weightCriterion_wk_holds SurfaceActionWeightCriterion.weightCriterion_kt_holds (SurfaceActionWeightCriterion.weightCriterion_ts_of_hf PadicSimpsonCocycles.fieldNaturality_holds) SurfaceActionWeightCriterion.weightCriterion_tw_holds SurfaceActionWeightCriterion.weightCriterion_lo_holds SurfaceActionWeightCriterion.weightCriterion_ro_holds SurfaceActionWeightCriterion.weightCriterion_se_holds SurfaceActionWeightCriterion.base_coordinate_statement_holds (SurfaceActionWeightCriterion.weightCriterion_br_of_ht_fb_hf PadicSimpsonCocycles.padicSimpson_ht PadicSimpsonCocycles.fb_holds₃ PadicSimpsonCocycles.fieldNaturality_holds)
+    C.tower_gridRelationsBaseChange C.nrm_holds₂ C.allTowerConclusion_holds flo sum cov cpl quo deep n gen ine d0 d1 d2 d6 (chx_of_gen_deep_chx_rad_dc0_dc2_dc6 gen deep chx (rad_of_nrm_gen n gen) d0 d2 d6) lcs
+end
+section
+open ProPGrothendieck.PadicSimpsonCocycles ProPGrothendieck.SurfaceActionWeightCriterion ProPGrothendieck.FibreSums
+theorem surfaceGroupAction_ho : FibreSums.H2CharacterPointIndependent :=
+  have w := padicSimpson_w0
+  h2CharacterPointIndependent_of_fibre_sums (kodairaSpencer_ET w weightCriterion_sh_holds) (lo_O5 (lo_O1 (kodairaSpencer_LC w SenTheoryCharts.senTheory_pt padicSimpson_areEdgeRepresentatives (sp_of_w0_sg_fx_z0_ks w sg_holds₂ fx_holds₃ (kodairaSpencer_Z0 w fieldNaturality_holds)
+    (ks_of_w0_re_sg_cz_ig_k1_k2 w padicSimpson_areEdgeRepresentatives sg_holds₂ (cz_of_w0_re_he_hu w padicSimpson_areEdgeRepresentatives he_holds₂ hu_holds) kodairaSpencer_ig_holds (kodairaSpencer_K1 w padicSimpson_areEdgeRepresentatives sg_holds₂ fx_holds₃ (lp_GE w fx_holds₃ sg_holds₂)) (kodairaSpencer_K2 w dl_holds₂))) (pl_of_w0_kt w weightCriterion_kt_holds))) (lo_O2 (lp_cg w)) lo_O3 lo_O4)
+theorem surfaceGroupActions_fu_holds : SurfaceActionLimitTower.OneFibreCurveCriterion := fibre_sum_tower_statement_of_weight_criteria weightCriterion_n0_holds weightCriterion_n1_holds weightCriterion_lo_holds weightCriterion_cw_holds weightCriterion_we_holds surfaceGroupAction_ho surfaceGroupActions_kw_holds
+theorem weights_fibres_criteria_and_nonInner_examples : SurfaceActionLimitTower.OneFibreCurveCriterion ∧ SurfaceActionLimitTower.DenseFibresCriterion ∧ SurfaceActionLimitTower.OneFibreCriterion ∧ SurfaceActionLimitTower.WeightsNoFiniteOrbitCriterion ∧ SurfaceActionLimitTower.AllFibresCurvesCriterion ∧ SurfaceActionLimitTower.NonInnerSurfaceExtensionExamples :=
+  ⟨surfaceGroupActions_fu_holds, (fw_fo_fa_fd_of_kw surfaceGroupActions_kw_holds).2.2.2 (weight_criterion_of_h2CharacterPointIndependent surfaceGroupAction_ho), (fw_fo_fa_fd_of_kw surfaceGroupActions_kw_holds).2.1, (fw_fo_fa_fd_of_kw surfaceGroupActions_kw_holds).1, (fw_fo_fa_fd_of_kw surfaceGroupActions_kw_holds).2.2.1, weightCriterion_mw_holds⟩
+end
+end ProPGrothendieck.SurfaceActionLimitTower

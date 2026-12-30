@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RankOneSenTheory.AbelRelation.CoboundaryVanishing
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RankOneSenTheory.AbelRelation.CoboundaryVanishing.SenFiniteness
+
+namespace AbsoluteGrothendieck.AbelRelationTateTwists.AbelRelation₅
+
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.PadicPeriodAnalysis.Stmt AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Stmt AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt
+  MvPowerSeries Filter Topology
+
+noncomputable section
+
+variable (p : ℕ) [Fact p.Prime]
+
+theorem SenFin1_thm : senFinitenessRankOne p := senFinitenessRankOne_holds
+
+end
+
+end AbsoluteGrothendieck.AbelRelationTateTwists.AbelRelation₅

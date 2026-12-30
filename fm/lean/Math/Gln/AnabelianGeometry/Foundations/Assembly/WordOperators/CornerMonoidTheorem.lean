@@ -1,0 +1,23 @@
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.CornerMonoid.Main
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.FiniteLevel.Main
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.CornerDescent.Main
+import Gln.AnabelianGeometry.Foundations.Assembly.WordOperators.WittCommutatorTheorem
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.CornerMonoid.ContinuousStatement
+import Gln.AnabelianGeometry.Foundations.Curves.GaloisSymmetry.Main
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TraceDifference.Main
+import Gln.AnabelianGeometry.Foundations.Assembly.FrobeniusModels.Inclusion
+import Gln.AnabelianGeometry.Foundations.Assembly.FrobeniusModels.WittArtinian
+import Gln.AnabelianGeometry.Foundations.FormalGeometry.FilteredWittModules.Main
+
+namespace PadicSections
+namespace G
+namespace Hzk
+
+theorem digitWordLemmaModelPart_holds : DigitWordLemmaModelPart := model_statement_of_level_descent_variant cornerMonoidDataExists_holds continuousCornerLevelCondition_holds BBack2_holds wittRingAlgebraicStatement_holds
+
+theorem LemK2_holds : DigitWordLemmaGaloisCover :=
+  digitWordLemmaGaloisCover_of digitWordLemmaFieldPart_holds traceFormulaDifference_holds digitWordLemmaModelPart_holds inclusionInducesModelMap_holds GeoAxPf.geoax_holds wittQuotientArtinian_holds QTwo_holds
+
+end Hzk
+end G
+end PadicSections

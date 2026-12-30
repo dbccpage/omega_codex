@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16782. Recovered claim (low value): chsh_local_polytope_bound_and_negative_mass: [DER-200 ChshRepairFloor covers deterministic CHSH<=2 and PR box; scaled fixture form differs] Formalizes the LGGR VII 4-Context CHSH Local Polytope Bound and Signed-Extension Negative Mass / Contextual Fraction Law: 1. (Exhaustive 16-Vertex Deterministic Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L836. The reader could not decide whether a node carries it (DER-200). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a80857c197189b6485c11d17f67fc3ab0c9c48c8a3bffacdacd3fe8c3cb520e7",
+  "statement_sha256": "a70b594bd7e8161a4a371d1c98d85c3be2ee93529aeb49a1a4c2de82ef87e71b",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "5554456850478d2b5a295cc18496d30bcee043aecda0a5c7bd38018442473353"
     },
     "rationale": "Each deterministic sign assignment has absolute CHSH value two, and the supplied PR signs give four. In the last conjunct the contextual fraction symbol is defined as twice the declared negative mass.",
-    "reviewed_statement_sha256": "a80857c197189b6485c11d17f67fc3ab0c9c48c8a3bffacdacd3fe8c3cb520e7",
+    "reviewed_statement_sha256": "a70b594bd7e8161a4a371d1c98d85c3be2ee93529aeb49a1a4c2de82ef87e71b",
     "slug": "deterministic-chsh-value-and-defined-mass-relation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

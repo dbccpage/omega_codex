@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.PicardTorsion.ReductionToSpecialization
+import Gln.AnabelianGeometry.Foundations.Curves.Specialization.PicardMain
+import Gln.AnabelianGeometry.Foundations.Curves.Specialization.CountableField
+import Gln.AnabelianGeometry.Foundations.Curves.Specialization.PlaneCurve
+import Gln.AnabelianGeometry.Foundations.Curves.Specialization.LimitPolynomial
+
+namespace PadicSections
+namespace G
+namespace PicardCountableClosedField
+
+theorem picAny : UltralimitFunctionField.PicAny :=
+  PicardReductionToSpecialisation.reduce (PicardSpecialisationAssembly.spec_of ClosedFieldSpecialisationHom.approximateSpecialisationsExist_holds PlaneCurveFunctionField.planeCurveFunctionFieldStatement_holds LimitPlaneEquation.limitPolynomialStatement_holds)
+
+end PicardCountableClosedField
+end G
+end PadicSections

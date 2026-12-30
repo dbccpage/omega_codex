@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SignLemma.FromHypotheses
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TensorDecomposition.HypothesesHold
+import Gln.ArtinConjecture.GaloisFields.RealGroups.KTypes.Injectivity
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CochainModel.LowDegreeVanishing
+set_option autoImplicit false
+
+theorem ArtinGalois.ConsequencesOfLocalLanglands.galoisSignOfLocalLanglands_holds : ArtinGalois.ConsequencesOfLocalLanglands.GaloisSignOfLocalLanglands :=
+  ArtinGaloisProofs.FromHypotheses.join ArtinGalois.HarmonicFormComparison.harmAll_holds (fun _ => ArtinGalois.HarmonicFormComparison.kTypeInjectiveStatement_holds) (fun _ => ArtinGalois.HarmonicFormComparison.cochLowB_holds)
+    ArtinGalois.CuspidalCohomologyInputs.cuspidalCohomologyInputsAll_holds

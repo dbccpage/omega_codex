@@ -1,0 +1,15 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ConstantClasses.Nonpersistence.NoPersistentClass
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.LagrangianKernel.FormalSolutions
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.LagrangianKernel.Freeness.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.LagrangianKernel.InvariantFrame.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.LagrangianKernel.BoundedBasis.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.LagrangianKernel.HalfDimension
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.LagrangianKernel
+open AbsoluteGrothendieck.ConstantClassPlane
+
+theorem lagrangianKernel_holds (p : ℕ) [Fact p.Prime] : kernelIsLagrangian p :=
+  lagrangianKernel_of_inv_bk p (invariantFrame_of_freeness_of_jetTrivial p Orth.or_main AlmostOrthonormalBasisLattice.tateModuleAlmostOrthonormalBasis_holds BoundedCocycles.cc_main BoundedCocycles.cc_lam (twistedCocycleJetTrivial_holds p) (lagrangianKernel_freeness_holds p))
+    (boundedBasis_of_orth_of_RR p Orth.or_main (AlmostInvariantSmall₂.almostInvariantSmall_holds p))
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.LagrangianKernel

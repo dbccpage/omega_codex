@@ -1,0 +1,112 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.MarkedCuspVector.PlanePairing
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ConstantClasses.TwoVariableSeries.CoefficientOperations
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.MarkedCuspVector
+open AbsoluteGrothendieck.ClosedSurfaceClasses.L0 AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.ProcyclicUniformWeights.UniformWeights₂
+  AbsoluteGrothendieck.ConstantClassPlane AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.OneCuspConstantClasses AbsoluteGrothendieck.SenSplittingMarkedGroup.OpenGroupFoxCalculus
+open AbsoluteGrothendieck.L0 (form toV beta)
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem markedCuspVector_of_cuspStatement (hE : ClosedGroupDataExist₂ p) (hC : CuspStatement p) : CuspVectorLinearTermPairing p := by
+  classical
+  intro X M z s H bp hOn g α β y hM
+  obtain ⟨e, he⟩ := hM.bas
+  obtain ⟨-, -, -, hS, -⟩ := (hC X M).2 g 1 α β y hM.mark hM.cusp
+  have hP := Q.pair_of_pair_cover M s.act s.pair
+  have hab := s.pair.2.2.1
+  let A : Fin g → M.B := fun i => M.up.ab (α i)
+  let B : Fin g → M.B := fun i => M.up.ab (β i)
+  let ε : Fin M.FreeModuleRank₂ → ℤ_[p] := fun r => Sum.elim (fun _ => 1) (fun _ => -1) (e r)
+  let δ' : Fin M.FreeModuleRank₂ → M.B := fun r => Sum.elim B A (e r)
+  have hb : ∀ k, M.D (Sum.elim α β k : M.up.V) = Pi.single (e.symm k) 1 := fun k => by
+    have := s.fox.2.1 (e.symm k)
+    rwa [he, e.apply_symm_apply, TransportRankOne.Cof.fin_castAdd_zero_eq] at this
+  have hDy : ∀ r, M.D (y 0) r = MvPowerSeries.C (ε r) * (th p (δ' r) - th p 0) := fun r => by
+    have h1 : M.D (y 0) = _ := foxDerivation_cusp_eq_sum_of_rel hab s.fox.1 hM.mark.2.2.1
+    have h2 : ∀ i, M.D (α i) = Pi.single (e.symm (.inl i)) 1 := fun i => hb (.inl i)
+    have h3 : ∀ i, M.D (β i) = Pi.single (e.symm (.inr i)) 1 := fun i => hb (.inr i)
+    obtain ⟨k, rfl⟩ := e.symm.surjective r
+    rw [h1, Finset.sum_apply, binomialMonomial_zero]
+    refine (Finset.sum_congr rfl fun i _ => congrFun (congrArg₂ (fun u v => _ • u + _ • v) (h2 i) (h3 i)) _).trans ?_
+    rcases k with k | k <;> simp [ε, δ', A, B, Pi.single_apply]
+  obtain ⟨⟨J, hJ, hJC⟩, hth, -⟩ := hOn
+  have hcu : ∀ r, cuP s (y 0) r = kC (s.G.io (GaussFieldAbelConverse.zc p (ε r))) * (ex (s.β (δ' r)) (s.γ (δ' r)) -
+      ex (s.β 0) (s.γ 0)) := fun r => by
+    rw [← hth, ← hth, ← hJC]
+    show s.iwasawaToPlane (M.D (y 0) r) = _
+    rw [hDy]
+    simp only [ClosedSurfaceClasses.Up.ConstantClassPlane.Src.iwasawaToPlane, ← hJ, map_mul, map_sub, MvPowerSeries.map_C]
+  have hβ0 : s.β 0 = 0 := by rw [bp.β_lin]; simp
+  have hγ0 : s.γ 0 = 0 := by rw [bp.γ_lin]; simp
+  have c01 : ∀ r, co (cuP s (y 0) r) 0 1 = s.G.io (GaussFieldAbelConverse.zc p (ε r)) * s.γ (δ' r) := fun r => by
+    rw [hcu, doubleCoeff_const_mul, co, map_sub, map_sub]
+    change _ * (co _ 0 1 - co _ 0 1) = _
+    rw [co_ex, co_ex, hγ0]
+    simp
+  have c10 : ∀ r, co (cuP s (y 0) r) 1 0 = s.G.io (GaussFieldAbelConverse.zc p (ε r)) * s.β (δ' r) := fun r => by
+    rw [hcu, doubleCoeff_const_mul, co, map_sub, map_sub]
+    change _ * (co _ 1 0 - co _ 1 0) = _
+    rw [co_ex, co_ex, hβ0]
+    simp
+  have hom : ∀ (K : Type) [CommRing K] (φ : ℤ_[p] →+* K) (u v : M.B → K),
+      ∑ r, u (s.δ r) * (φ (ε r) * v (δ' r)) = ∑ i, (u (A i) * v (B i) - u (B i) * v (A i)) := by
+    intro K _ φ u v
+    rw [← e.symm.sum_comp, Fintype.sum_sum_type, ← Finset.sum_add_distrib]
+    refine Finset.sum_congr rfl fun i _ => ?_
+    have hδ : ∀ k, s.δ (e.symm k) = M.up.ab (Sum.elim α β k : M.up.V) := fun k => by
+      rw [ClosedSurfaceClasses.Up.ConstantClassPlane.Src.δ, he, e.apply_symm_apply]
+    simp only [hδ, ε, δ', e.apply_symm_apply, Sum.elim_inl, Sum.elim_inr, map_one, map_neg, A, B]
+    ring
+  have h2 : s.γ = 0 ∨ ∑ r : Fin M.FreeModuleRank₂, s.β (s.δ r) * co (cuP s (y 0) r) 0 1 ≠ 0 := by
+    refine or_iff_not_imp_right.2 fun h => gamma_eq_zero_of_plane_pairing_eq_zero hE s hM.full hS ?_
+    simp only [c01, not_not] at h
+    have h3 := (hom _ (s.G.io.comp (GaussFieldAbelConverse.zc p)) s.β s.γ).symm.trans h
+    simp only [A, B, M.hab _ (α _).2, M.hab _ (β _).2] at h3
+    exact h3
+  have hlin : ∀ r i, ∑ a ∈ insert 0 (Finset.univ.image δ'),
+      ε r * ((if a = δ' r then 1 else 0) - if a = 0 then 1 else 0) * a i = ε r * δ' r i := fun r i =>
+    (sum_insert_zero_indicator_sub_mul (ε r) δ' r (RingHom.id _) fun a => a i).trans (by simp)
+  refine ⟨⟨insert 0 (Finset.univ.image δ'),
+    fun r a => ε r * ((if a = δ' r then 1 else 0) - if a = 0 then 1 else 0), fun r => ?_, fun r => ?_, ?_,
+    fun i j => ?_⟩, h2, fun h r => ?_⟩
+  · exact (hcu r).trans (sum_insert_zero_indicator_sub_mul (ε r) δ' r ((kC.comp s.G.io).comp (GaussFieldAbelConverse.zc p)) fun a => ex (s.β a) (s.γ a)).symm
+  · simpa using sum_insert_zero_indicator_sub_mul (ε r) δ' r (RingHom.id _) fun _ => 1
+  · simp only [hlin]
+    refine Fintype.linearIndependent_iff.2 fun c hc i => ?_
+    have h3 : ∀ k, form (fun i => GaussFieldAbelConverse.zc p (c i)) (Sum.elim B A k) = 0 := fun k => by
+      have h4 := congrFun hc (e.symm k)
+      simp only [Finset.sum_apply, Pi.smul_apply, smul_eq_mul, mul_left_comm (c _), ← Finset.mul_sum, δ', ε,
+        e.apply_symm_apply, Pi.zero_apply] at h4
+      have h5 := (mul_eq_zero.1 h4).resolve_left (by rcases k with k | k <;> simp)
+      simp only [form, ← map_mul, ← map_sum, mul_comm _ (c _), h5, map_zero]
+    have h4 := AbsoluteGrothendieck.SenOperatorClosedSurface.SurfaceSenOperatorExistence.th_zero_of_surf M.V (Q.isOpen_moduleSubgroup M) _ _ hS _
+      (OpenSubgroupModule.OpenSubgroupAbelianisation.ab_form_hom hP.2.2.1 fun i => GaussFieldAbelConverse.zc p (c i))
+      (fun i => (congrArg _ (M.hab _ (α i).2).symm).trans (h3 (.inr i)))
+      (fun i => (congrArg _ (M.hab _ (β i).2).symm).trans (h3 (.inl i)))
+    obtain ⟨u, hu, h5⟩ := hP.2.2.2.1 (Pi.single i 1)
+    have h6 : form (fun i => GaussFieldAbelConverse.zc p (c i)) (M.ab u) = 0 := congrFun h4 ⟨u, hu⟩
+    rw [h5, W71.Ex.form_single_one, ← W71.Ch.rankOneBaseCp_iota_eq_zc] at h6
+    exact u0_h2_iota_inj p h6
+  · simp only [hlin]
+    have h3 := hom _ (RingHom.id _) (fun a => a i) fun a => a j
+    have h4 := hom _ (RingHom.id _) (fun a => a j) fun a => a i
+    simp only [RingHom.id_apply] at h3 h4
+    rw [Finset.sum_add_distrib, h3, h4, ← Finset.sum_add_distrib]
+    exact Finset.sum_eq_zero fun _ _ => by ring
+  · rcases h2 with h2 | h2
+    · rw [c01, h2, Pi.zero_apply, mul_zero]
+    · refine absurd ?_ h2
+      have h3 : ∑ r, s.γ (s.δ r) * co (cuP s (y 0) r) 1 0 = 0 := by
+        simp only [fun r => bp.γ_lin (s.δ r), Finset.sum_mul]
+        rw [Finset.sum_comm]
+        refine Finset.sum_eq_zero fun i _ => ?_
+        simp only [mul_right_comm _ (s.γ _), ← Finset.sum_mul]
+        exact mul_eq_zero_of_left (h i) _
+      simp only [c01, c10] at h3 ⊢
+      refine (hom _ (s.G.io.comp (GaussFieldAbelConverse.zc p)) s.β s.γ).trans ?_
+      rw [← neg_eq_zero, ← Finset.sum_neg_distrib, ← h3]
+      exact (Finset.sum_congr rfl fun _ _ => by ring).trans (hom _ (s.G.io.comp (GaussFieldAbelConverse.zc p)) s.γ s.β).symm
+
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.MarkedCuspVector

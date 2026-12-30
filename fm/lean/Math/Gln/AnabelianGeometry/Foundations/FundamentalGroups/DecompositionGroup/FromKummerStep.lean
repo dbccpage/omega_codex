@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.DecompositionGroup.Frattini
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.DecompositionGroup.Closed
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.DecompositionGroup.KummerUniqueness
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.DecompositionGroup.KummerTransitivity
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem decompositionGroupEqTop_of_step (hS : ExistsKummerGeneratorIrreducible) : DecompositionGroupEqTop :=
+  decompositionGroupEqTop_of closedSubgroupEqTopOfIndex_holds decompositionGroupClosed_holds
+    (kummerDecompositionNotLeIndexPrime_of hS kummerValuationExtensionUnique_holds valuationRingsConjugateOverKummer_holds)
+
+end G
+end PadicSections

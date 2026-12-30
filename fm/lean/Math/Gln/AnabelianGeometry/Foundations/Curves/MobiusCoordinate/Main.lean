@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.FiniteFibres.Statements
+import Gln.AnabelianGeometry.Foundations.Valuations.FiniteFibres.CoordinateStatements
+import Gln.AnabelianGeometry.Foundations.Curves.MobiusCoordinate.SeparatingCoordinate
+import Gln.AnabelianGeometry.Foundations.Valuations.FiniteFibres.Embedding
+import Gln.AnabelianGeometry.Foundations.Curves.MobiusCoordinate.InertiaTransport
+import Gln.AnabelianGeometry.Foundations.Curves.MobiusCoordinate.Frobenius
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FiniteFibres.PowerIntegrality
+
+namespace PadicSections
+namespace G
+
+theorem twoPointSeparatingRepresentation_holds : TwoPointSeparatingRepresentation :=
+  twoPointSeparatingRepresentation_of_transport moebiusCoordinateSeparatesPoints_holds finiteExtensionEmbedsInClosure_holds inertiaAndPositiveDegreeTransport_holds positiveDegreePowerIsFrobeniusPower_holds traceSqDivDetIntegralIffOfPowEq_holds
+
+end G
+end PadicSections

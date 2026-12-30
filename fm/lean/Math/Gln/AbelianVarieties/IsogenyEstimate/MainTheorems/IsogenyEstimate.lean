@@ -1,0 +1,23 @@
+import Mathlib
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimateStatement
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimate.Assembly
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimate.AuxiliaryFunction.Main
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimate.ZeroEstimate.Main
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimate.Uniformisation.ComplexMultiplication
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimate.LatticeOfCyclicSubgroup
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimate.HeightUnderFieldMap
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimate.RootHeights
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimate.LogBoundStep
+import Gln.AbelianVarieties.IsogenyEstimate.IsogenyEstimate.LegendreParameterHeight
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace IsogenyEstimate.MainTheorems₂
+
+theorem explicitIsogenyEstimate_holds : IsogenyEstimate.ExplicitIsogenyEstimate :=
+  IsogenyEstimate.TranscendenceArgument.IsogenyAssembly.asmTop IsogenyEstimate.TranscendenceArgument.auxiliaryFunction_holds IsogenyEstimate.TranscendenceArgument.zeroEstimate_holds IsogenyEstimate.TranscendenceArgument.U4_holds IsogenyEstimate.TranscendenceArgument.existsLatticeOfCyclicSubgroup_holds
+    IsogenyEstimate.TranscendenceArgument.heightMapInvariant_holds IsogenyEstimate.TranscendenceArgument.htRoots_holds IsogenyEstimate.TranscendenceArgument.step_holds IsogenyEstimate.TranscendenceArgument.boundL_holds
+    IsogenyEstimate.TranscendenceArgument.boundLog_holds
+
+end IsogenyEstimate.MainTheorems₂

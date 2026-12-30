@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.ReciprocityGlobal.ProductFormula
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.ReciprocityGlobal.ConstantExtensionDivisor
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldLFunctionRoots
+
+theorem frobeniusQuotientWeilReciprocity_holds : FrobeniusQuotientWeilReciprocity :=
+  frobeniusQuotientWeilReciprocity_of constantExtensionDivisorMultiplicity_holds frobeniusQuotientIsUnit_holds frobeniusQuotientDivisorValueOne_holds
+
+end FunctionFieldLFunctionRoots
+end G
+end PadicSections

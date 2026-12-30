@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.BasePointWeights.CosetRepresentatives
+
+set_option autoImplicit false
+
+theorem ArtinGalois.BNodes13.spreadWeightsExist_holds : ArtinGalois.BNodes13.SpreadWeightsExist :=
+  ArtinGaloisProofs.VertexLabelsAndWeights.of_cos ArtinGaloisProofs.VertexLabelsAndWeights.cos_holds

@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.GenusZeroStructure.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.CuspidalElements.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.CuspidalElements.MirrorDouble
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.GraphFlows.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.CrossingHomomorphism.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.GenusZeroTree.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.EquivariantQuotient.QuotientWeights
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.EquivariantQuotient.FillingCusps
+
+namespace AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.GenusZeroStructure
+variable (p : ℕ) [Fact p.Prime]
+
+theorem z0_main : GenusZeroSupportStructure p :=
+  z0_of p (CuspidalElements.noncuspidalNotConjIntoMirror_holds p) (CuspidalElements.mirrorSide_holds p) (GraphFlows.graph_main p) (CrossingHomomorphism.unit_cut p) (OrthogonalTreeFlows.genusZeroTreeStatement_holds p)
+    EquivariantQuotient.g1q_main EquivariantQuotient.quo_main
+end AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.GenusZeroStructure

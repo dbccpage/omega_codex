@@ -36,8 +36,8 @@ This node records the comprehensive integration and consolidation of the Local G
 2. **Atlas Consolidation**:
    - The separate sub-folder `dag/derivations/lggr/` was decommissioned and removed.
    - Core repository custody documents (`MANIFEST.sha256`, `provenance.json`, `LGGR_README.md`, `LICENSE`, `README.md`) were relocated to `dag/derivations/lggr/`.
-   - All 662 claim rows from `atlas/lggr/atlas_claim_ledger.md` were unified into `atlas/documentation/claims_and_dag/atlas_claim_ledger.md` alongside individual node entries.
-   - Narrative synthesis and layout entries were merged into `atlas/documentation/claims_and_dag/atlas.md`, and dated records were merged into `atlas/documentation/claims_and_dag/atlas_change_log.md`.
+   - All 662 claim rows from `atlas/lggr/atlas_claim_ledger.md` were unified into `atlas/000-ATLAS-DAG/atlas_claim_ledger.md` alongside individual node entries.
+   - Narrative synthesis and layout entries were merged into `atlas/000-ATLAS-DAG/atlas.md`, and dated records were merged into `atlas/000-ATLAS-DAG/atlas_change_log.md`.
 
 3. **Sub-DAG Node Allocations**:
    - `DER-16001` .. `DER-16037`: Core LGGR mathematical claims (`LGGR-C01` through `LGGR-C37`), backed by constructive Lean theorems in `lean4/LGGR/` and exact finite tests in `code/rust/lggr/`.

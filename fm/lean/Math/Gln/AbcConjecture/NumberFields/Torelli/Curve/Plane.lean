@@ -1,0 +1,12 @@
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.Wirtinger
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.Laplacian
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.Residues
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.LogDerivative
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.ResidueTheorem
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.InjectiveGerm
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.DerivativeIntegrals
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.PolarCoordinates
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.RadialCutoff
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.StokesAnnulus
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.StokesDisc
+import Gln.AbcConjecture.NumberFields.Torelli.Curve.Plane.StokesPole

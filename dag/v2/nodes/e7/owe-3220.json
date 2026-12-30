@@ -44,10 +44,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16803. Recovered claim (medium value): Triangle A1~B0, B1~C0, C1~A0 passes no-collapse but has no complementary Boolean colouring of the quotient (no global orientation). Read in dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "c7b0999306a35a5a5082deb9163476e6f4fb8525225fa86d8dcd07e50202e9eb",
+  "statement_sha256": "792d4c504be1387945d7877b9f6eb0bc36e9296e900cfc9e2c4e8896b3e532da",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -77,7 +77,7 @@
       "statement_sha256": "41a1adbbb7867008bdd6abec53ffc6925144d3cd9fa91f49755d6ae5cdac2d91"
     },
     "rationale": "The named links produce an odd triangle of site constraints on three quotient classes.",
-    "reviewed_statement_sha256": "c7b0999306a35a5a5082deb9163476e6f4fb8525225fa86d8dcd07e50202e9eb",
+    "reviewed_statement_sha256": "792d4c504be1387945d7877b9f6eb0bc36e9296e900cfc9e2c4e8896b3e532da",
     "slug": "locally-distinct-linked-poles-obstruct-a-boolean-orientation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

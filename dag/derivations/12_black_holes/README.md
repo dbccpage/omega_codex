@@ -77,7 +77,7 @@ This folder is the primary home for **4** DAG claims (`DERIVED`: 3, `OWED`: 1; s
   - **Lean verification receipt**: `see discharging node(s) `DER-12802``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-12802`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/12_black_holes/der_12800_report_fibre.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/12_black_holes/der_12800_report_fibre.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-12802`. Retrieve `DER-12802` for its exact statement, terms, and evidence.
 

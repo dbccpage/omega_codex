@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.AllFieldsProofs.Operators.GammaKernel.Assembly
+import Gln.ArtinConjecture.AllFieldsProofs.Operators.GammaKernelSeparation.Separation
+import Gln.ArtinConjecture.AllFieldsProofs.Operators.GammaKernelExtension.Extension
+import Gln.ArtinConjecture.AllFieldsProofs.Operators.GammaKernelRetraction.Retraction
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3

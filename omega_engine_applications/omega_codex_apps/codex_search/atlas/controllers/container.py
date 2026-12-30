@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOME
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure import (
     FastEmbedProvider,
     FileSystemExportBundleReader,
@@ -64,7 +65,7 @@ class AtlasContainer:
     ) -> None:
         self.repo_root = Path(repo_root).resolve()
         self.ops_dir = Path(__file__).resolve().parents[1]
-        self.atlas_dir = self.repo_root / "atlas"
+        self.atlas_dir = self.repo_root / ATLAS_HOME
         self.db_path = (
             Path(db_path).resolve()
             if db_path is not None

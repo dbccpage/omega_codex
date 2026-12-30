@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.TameConductor.InertiaFrobenius
+
+namespace PadicSections
+namespace G
+namespace PuncturedLineFrobeniusOrbits
+
+theorem primGNoRat_of_deg1 (hD : ConstantExtensionPlaceDegreeOne) : TameConductorNoRationalPlace :=
+  tameConductorNoRationalPlace_of_inertia_frobenius inertiaFixesClosureConstants_holds frobeniusOfFiniteExtension_holds hD
+
+end PuncturedLineFrobeniusOrbits
+end G
+end PadicSections

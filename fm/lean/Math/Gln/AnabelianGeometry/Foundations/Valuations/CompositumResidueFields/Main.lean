@@ -1,0 +1,23 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.CompositumResidueFields.RationalPlaces
+import Gln.AnabelianGeometry.Foundations.Valuations.CompositumResidueFields.BaseField
+import Gln.AnabelianGeometry.Foundations.Valuations.CompositumResidueFields.FrobeniusLift
+import Gln.AnabelianGeometry.Foundations.Valuations.CompositumResidueFields.Cardinality
+import Gln.AnabelianGeometry.Foundations.Valuations.CompositumResidueFields.BoundedDegree
+import Gln.AnabelianGeometry.Foundations.Valuations.CompositumResidueFields.ConstantsInCompositum
+import Gln.AnabelianGeometry.Foundations.Valuations.CompositumResidueFields.ConstantsCard
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace KummerReductionSourceData
+
+theorem compositumRationalPlaces_proof : CompositumRationalPlaces :=
+  compositumRationalPlaces_of_generatedByRoots residuePowFixedOfGenerated_proof residueFieldCardOfPowFixed_proof
+    adjoinResiduesAtRoots_holds galoisClosureBoundedDegree_proof placeOverZeroPoleOrRoot_proof
+    compositumGeneratedByRoots_proof
+
+end KummerReductionSourceData
+end G
+end PadicSections

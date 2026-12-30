@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.PlaceMatching
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.SeparationOfPlaces
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.TrivialResidueAction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.Kummer
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.Approximation
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.LayerFunctionField
+
+namespace PadicSections
+namespace G
+
+theorem placesMatchedByInertia_holds : PlacesMatchedByInertia :=
+  placesMatchedByInertia_of_leaves stabilizerTrivialOnResidue_holds placesSeparatedByLayer_holds
+    (kummerStabilizerNonInertiaElement_of_ap (layerTwoPlaceApproximation_of_field layersAreFunFields_holds)) placeMatchingOfInertia_holds
+
+end G
+end PadicSections

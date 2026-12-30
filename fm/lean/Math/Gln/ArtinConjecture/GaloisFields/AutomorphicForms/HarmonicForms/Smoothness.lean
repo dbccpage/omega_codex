@@ -1,0 +1,11 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.KTypes.WithMultiplicityOne
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.SmoothCoefficients
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.TorusWeights.DualSpannedByWeights
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.KFiniteSmoothness.Main
+import Gln.ArtinConjecture.GaloisFields.RealGroups.CohomologicalWeights.UnitaryModel
+set_option autoImplicit false
+namespace ArtinGalois.HarmonicFormComparison
+theorem harmonicSmoothStatement_holds : ArtinGalois.HarmonicFormComparison.HarmonicSmoothStatement := by
+  unfold ArtinGalois.HarmonicFormComparison.HarmonicSmoothStatement
+  exact harmonicSmoothOfKFinite_holds (kFiniteSmoothOfModule_holds piMod_holds) dualSpannedByWeights_holds
+end ArtinGalois.HarmonicFormComparison

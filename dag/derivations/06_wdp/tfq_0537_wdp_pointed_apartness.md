@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0537 · Relatedness and distinctness of a pointed pair
 
-The [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#tfq-0537) corresponds
+The [Atlas claim](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#tfq-0537) corresponds
 to node TFQ-0537 in the [DAG JSON](../../derivation_dag.json). The archived
 source is WDP-CH01-P02 in the [claim ledger](../../../atlas/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md)
 and [Chapter 1, §1.4](../../../atlas/ANA-004-WDP/paper.md#chapter-01)

@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.Families.SystemOverGroundFields.OfBaseChange
+import Gln.ArtinConjecture.GaloisFields.Families.HeckeRingBaseChange.Main
+set_option autoImplicit false
+theorem ArtinGalois.ReciprocityTheoremAssembly.familySystemExistsAll_holds : ArtinGalois.ReciprocityTheoremAssembly.FamilySystemExistsAll := ArtinGaloisProofs.CoherentFamilySystem.familySystemExistsAll_of_baseChange ArtinGalois.ReciprocityTheoremAssembly.heckeRingBaseChange_holds

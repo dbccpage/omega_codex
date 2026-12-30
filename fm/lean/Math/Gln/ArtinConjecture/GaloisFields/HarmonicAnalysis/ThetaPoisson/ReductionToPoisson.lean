@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.ThetaPoisson.ReductionToMonomials
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.ThetaPoisson.MonomialSummable
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.ThetaPoisson.LatticeSumIntegral
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGaloisProofs.ThetaPoissonAsymptotics
+
+theorem t1b_of_monomialPoisson (h : MonomialPoisson) : ArtinGalois.Z.ThetaDecayAtZero := theta_decay_at_zero_of_monomials monoSum (monoDec h)
+
+end ArtinGaloisProofs.ThetaPoissonAsymptotics

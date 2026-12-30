@@ -1,0 +1,30 @@
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Theorems.RationalField
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Statement.TowersConclusion
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.DirichletMeans
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.DegreeOnePlaces
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.IdeleClassCharacters
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.CuspidalSums
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.InducedMeans
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.DistinctTwists
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.Averaging
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.FundamentalUnits
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.Family
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.PowerSums
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.Uniqueness
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.GaloisConjugates
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.Matching
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.GaloisFields
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.Decomposition
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.Adjoint
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.AbelMeans
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.SplitPlaces
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.RationalRepresentations
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.RootProducts
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.Eigenforms
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.GaussianField
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.SolubleExtensions
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Towers.Conclusion
+
+theorem GeneralLinearForms.LanglandsGroupStatements.endTower : GeneralLinearForms.LanglandsGroupStatements.EndTower :=
+  open GeneralLinearForms.LanglandsGroupStatements GeneralLinearForms.Main.Top in tower_conclusion_of_steps rationalFieldConclusion_holds eigenformOfFormStatement_holds (formOfEigenformImplication_holds (s_cen s_den) cuspConstantTermsVanish_holds) s_uni s_ExactTransfers_St_addG s_ExactTransfers_St_c16 s_RecurrencesAndSeparation_St_cs
+    dirichletMeanRulesImplication_holds s_deg s_chr cuspidalSumRulesImplication_holds inducedMeansImplication_holds distinctTwistsImplication_holds s_avg s_fg s_fam s_sep systemUniquenessImplication_holds s_chi s_match s_gal s_dec s_ad s_abel s_split rationalParametersImplication_holds s_ring s_eig s_gauss s_tow towerFieldConclusionImplication_holds

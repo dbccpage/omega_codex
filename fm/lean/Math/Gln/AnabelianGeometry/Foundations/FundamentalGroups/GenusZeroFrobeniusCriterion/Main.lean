@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZero.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZeroFiniteness.Part01
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZeroFrobeniusCriterion.HypothesisTransfer
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZeroFrobeniusCriterion.ThreePointUniqueness
+
+namespace PadicSections
+namespace G
+
+theorem genusZeroFrobeniusCriterion_if_holds : FrobeniusCriterionSufficiency := fr0GlueL_holds genusZeroEach_holds offFinitePlaces_holds genusZero_hypothesisTransfer_holds
+
+theorem genusZeroFrobeniusCriterion_ih_holds : ThreePointGroupUniqueness := threePointUniqueness_of_sufficiency genusZeroFrobeniusCriterion_if_holds
+
+end G
+end PadicSections

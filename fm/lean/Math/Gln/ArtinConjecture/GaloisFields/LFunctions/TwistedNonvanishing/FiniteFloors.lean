@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.TwistedNonvanishing.OftenGood
+import Gln.ArtinConjecture.GaloisFields.Statements.Deformations.IntermediateStatements
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.OftenGoodFiniteFloors
+def OftenGoodOfFloorFinite : Prop := ArtinGalois.AutomorphyLiftingGlobalData.FloorFin → ArtinGalois.TwistedNonvanishingTowers₂.TowerMembersOftenGood → ArtinGalois.TwistedNonvanishingTowers₂.InducedOftenGoodPrimeRank
+end ArtinGalois.OftenGoodFiniteFloors

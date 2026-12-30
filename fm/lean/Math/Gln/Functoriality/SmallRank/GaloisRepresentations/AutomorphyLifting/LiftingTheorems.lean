@@ -1,0 +1,84 @@
+import Gln.Functoriality.SmallRank.PadicGroups.LocalLanglands.MainTheorems
+import Gln.Functoriality.SmallRank.GaloisRepresentations.TaylorWilesSystems.Main
+import Gln.Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.SmoothPoints
+import Gln.Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.PotentiallyIwahori
+import Gln.Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.HarrisIrreducibility
+import Gln.Functoriality.SmallRank.AutomorphicForms.InductionCuspidality.CyclicInduction
+import Gln.Functoriality.SmallRank.AutomorphicForms.InductionCuspidality.InductionImage
+import Gln.Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.TowerDescent
+import Gln.Functoriality.SmallRank.AutomorphicForms.DefiniteUnitary.AutomorphicModule
+import Gln.Functoriality.SmallRank.AutomorphicForms.DefiniteUnitary.SmallLevel
+import Gln.Functoriality.SmallRank.AutomorphicForms.DefiniteUnitary.PairedSystems
+import Gln.Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.ChangeOfWeight
+import Gln.Functoriality.SmallRank.AutomorphicForms.DefiniteUnitary.WeightCongruence
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LiftingTheorems.FrobeniusRatioPlaces
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LiftingTheorems.TowerPrescribedCompletion
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LiftingTheorems.CrystallineWeights
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LiftingTheorems.LiftingTheoremA
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LiftingTheorems.LiftingTheoremB
+import Gln.Functoriality.SmallRank.NumberFields.Towers.OddDegreeAbelian
+import Gln.Functoriality.SmallRank.AutomorphicForms.InductionCuspidality.OddDegreeImage
+import Gln.Functoriality.SmallRank.GaloisRepresentations.AutomorphyLifting.HarrisCrystallineWeights
+import Gln.Functoriality.SmallRank.AutomorphicForms.InductionCuspidality.DistinctWeights
+import Gln.Functoriality.SmallRank.AutomorphicForms.DworkAutomorphy.GrothendieckQuasiUnipotence
+section
+
+namespace AutomorphyLifting
+open AutomorphicTensorProduct.TensorProductFromCohomology
+structure LiftingTheoremHypotheses : Prop where
+  u : UnitaryFormsExistOddRank
+  g : GaloisRepresentationExistsOddRank
+  c : CrystallineWeightZeroOddRank
+theorem attachedProperties_holds : PolarisedDeformation.K.At := lifting_auxiliary_second_of LocalLanglandsCorrespondence.Top.coh
+theorem bf : T.BfF := T.bfF fieldConstructions_unconditional
+theorem tw : T.Tow := T.tow fieldConstructions_unconditional PolarisedDeformation.H.imUp
+theorem potentiallyIwahoriLevel_holds : T.PotentiallyIwahoriLevel := T.iwPot LocalLanglandsCorrespondence.Top.localLanglands_supercuspidal (LocalLanglandsCorrespondence.M.bt (LocalLanglandsCorrespondence.LocalLanglandsMain.inp LocalLanglandsCorrespondence.Top.coh)) LocalLanglandsCorrespondence.M.rs LocalLanglandsCorrespondence.M.rf LocalLanglandsCorrespondence.M.ri LocalLanglandsCorrespondence.M.rt LocalLanglandsCorrespondence.M.is
+  lifting_first_hypotheses_hold.sp lifting_auxiliary_first_holds lifting_auxiliary_third_holds
+theorem fi : T.HarrisInducedUnramifiedExists := T.harrisInducedUnramifiedExists_of_lo_fl lifting_auxiliary_first_holds fieldConstructions_unconditional
+theorem ind : T.CyclicStepInduction := T.cyclicStepInduction_of_baseChange_exists lifting_first_hypotheses_hold attachedProperties_holds lifting_auxiliary_third_holds lifting_auxiliary_first_holds baseChange_existence_holds
+theorem out : T.Out0 := T.out0_of_glob global_property_holds
+theorem cgB : T.CongB0 := T.congB0 _root_.TameTaylorWilesSystems.T.formsFreeBaseChange_holds
+namespace LiftingTheoremHypotheses
+variable (I : LiftingTheoremHypotheses)
+include I
+theorem aut : T.AutOf0 := T.autOf0 I.g _root_.TameTaylorWilesSystems.finIdx (_root_.TameTaylorWilesSystems.uComm _root_.TameTaylorWilesSystems.finIdx) _root_.TameTaylorWilesSystems.jac
+  _root_.TameTaylorWilesSystems.T.psi _root_.TameTaylorWilesSystems.T.principalSeriesOfTraces_holds global_property_holds
+theorem sys1 : SystemSmallAuxiliaryLevel := systemSmallAuxiliaryLevel_of_weightZero I.u I.aut LR.sysTMain out I.c _root_.TameTaylorWilesSystems.finIdx attachedProperties_holds lifting_auxiliary_first_holds global_property_holds
+theorem g4 : CuspFormLocalPropertyOddRank := cuspFormLocalPropertyOddRank_of_baseChange_exists I.u I.aut LR.interpolation_holds bf attachedProperties_holds lifting_auxiliary_first_holds global_property_holds fieldConstructions_unconditional baseChange_existence_holds lifting_auxiliary_third_holds
+theorem systemLargePrime_holds₂ : SystemLargePrime := IharaSystemOccurrence.systemLargePrime_of_iwahoriBlockCharacter₂ I.u I.aut LR.sysTMain I.c I.g4 _root_.TameTaylorWilesSystems.finIdx
+  (_root_.TameTaylorWilesSystems.uComm _root_.TameTaylorWilesSystems.finIdx) _root_.TameTaylorWilesSystems.jac _root_.TameTaylorWilesSystems.T.psi attachedProperties_holds global_property_holds unitaryCuspSmallCentres_holds _root_.TameTaylorWilesSystems.T.formsFreeBaseChange_holds
+  _root_.TameTaylorWilesSystems.h1 _root_.TameTaylorWilesSystems.ParahoricCharacters.blkIw
+theorem w2 : JacobiSumWeightsMetabelianRigidity := jacobiWeightsMetabelianRigidity_of_torsionFree I.u cgB out fieldConstructions_unconditional lifting_auxiliary_first_holds attachedProperties_holds (_root_.TameTaylorWilesSystems.SphericalHeckeEigenvalues₂.psuIw unitaryCuspSmallCentres_holds global_property_holds)
+  (_root_.TameTaylorWilesSystems.SphericalHeckeEigenvalues₂.principalSeriesOfType_of_segG_glob unitaryCuspSmallCentres_holds global_property_holds) _root_.TameTaylorWilesSystems.SphericalHeckeEigenvalues₂.congruenceSubgroupTorsionFree_holds global_property_holds
+theorem congruenceWeightZero_holds₂ : CongruenceWeightZero := cong10_of I.u cgB out fieldConstructions_unconditional lifting_auxiliary_first_holds attachedProperties_holds (_root_.TameTaylorWilesSystems.SphericalHeckeEigenvalues₂.psuIw unitaryCuspSmallCentres_holds global_property_holds)
+  (_root_.TameTaylorWilesSystems.SphericalHeckeEigenvalues₂.principalSeriesOfType_of_segG_glob unitaryCuspSmallCentres_holds global_property_holds) _root_.TameTaylorWilesSystems.SphericalHeckeEigenvalues₂.congruenceSubgroupTorsionFree_holds global_property_holds
+theorem l1 : MinimalLiftingOddRank := minimalLiftingOddRank_of PolarisedDeformation.patchMain I.sys1 (T.suppV_of_copIrr PolarisedDeformation.C.copIrr) (T.smoothUnramifiedPoint_of_tameGalois _root_.TameTaylorWilesSystems.tameGal) PolarisedDeformation.C.copIrr
+  PerfectRingCohomology.boxCrystallineQuotientExists_holds PerfectRingCohomology.boxEta PerfectRingCohomology.dimLe attachedProperties_holds exponent_finite_place_holds global_property_holds
+theorem l2 : IharaAvoidanceParahoricOddRank := iharaAvoidanceParahoricOddRank_of PolarisedDeformation.patchMain I.systemLargePrime_holds₂ PolarisedDeformation.C.copIrr PolarisedDeformation.C.copFlat LR_T_Rw LR_T_fontaineLaffailleIrreducible _root_.TameTaylorWilesSystems.TameRingJordanTypes.tDim
+  _root_.TameTaylorWilesSystems.chi _root_.TameTaylorWilesSystems.L.iA _root_.TameTaylorWilesSystems.tameGal PerfectRingCohomology.boxCrystallineQuotientExists_holds PerfectRingCohomology.dimLe PerfectRingCohomology.dimEq
+theorem de : TowerDescentOddRank := towerDescentOddRank_of_galoisRepresentationExists lifting_first_hypotheses_hold I.g attachedProperties_holds lifting_auxiliary_third_holds
+theorem htw : T.CrystallineWeightsPrimeRank := T.crystallineWeightsPrimeRank_of I.l1 fi ind T.adT bf I.g attachedProperties_holds lifting_auxiliary_third_holds lifting_auxiliary_first_holds baseChange_existence_holds PolarisedDeformation.K.sim PolarisedDeformation.H.imUp fieldConstructions_unconditional
+theorem hs : T.HarrisStepPrimeRank := T.hs0 I.l1 I.htw (T.hsB0 fieldConstructions_unconditional PolarisedDeformation.K.sim fi T.adT PolarisedDeformation.H.imUp) ind
+  (T.uninduceCyclicStep_of_InS lifting_first_hypotheses_hold I.g attachedProperties_holds lifting_auxiliary_third_holds lifting_auxiliary_first_holds) bf I.g attachedProperties_holds lifting_auxiliary_third_holds lifting_auxiliary_first_holds baseChange_existence_holds
+end LiftingTheoremHypotheses
+end AutomorphyLifting
+end
+section
+
+namespace AutomorphyLifting
+open AutomorphicTensorProduct.TensorProductFromCohomology
+theorem fiG : T.HarrisInducedUnramifiedOddRank := T.harrisInducedUnramifiedOddRank_of_abelianExtension lifting_auxiliary_first_holds fieldConstructions_unconditional T.abelianExtensionOddDegreeExists_holds
+theorem inG : T.OddAbelianInduction := T.oddAbelianInduction_of_baseChange_exists lifting_first_hypotheses_hold attachedProperties_holds lifting_auxiliary_third_holds baseChange_existence_holds
+namespace LiftingTheoremHypotheses
+variable (I : LiftingTheoremHypotheses)
+include I
+theorem liftA : AutomorphyLiftingOddPrimeRank := liftA_of I.w2 I.hs I.de potentiallyIwahoriLevel_holds bf tw attachedProperties_holds lifting_auxiliary_third_holds lifting_auxiliary_first_holds baseChange_existence_holds lifting_first_hypotheses_hold.kill fieldConstructions_unconditional PolarisedDeformation.H.imUp
+theorem liftB : LiftB := liftB_of I.l2 I.congruenceWeightZero_holds₂ I.de I.g potentiallyIwahoriLevel_holds bf tw DworkFamily.T.grothendieckQuasiUnipotence_holds DworkFamily.T.ju _root_.TameTaylorWilesSystems.tameGal attachedProperties_holds lifting_auxiliary_third_holds
+  lifting_auxiliary_first_holds baseChange_existence_holds lifting_first_hypotheses_hold.kill fieldConstructions_unconditional PolarisedDeformation.H.imUp
+theorem hsG : T.HsG := T.hsG I.l1
+  (T.crystallineExpectedWeightsOddRank_of_baseChange_exists I.l1 fiG inG T.adT bf I.g attachedProperties_holds lifting_auxiliary_third_holds lifting_auxiliary_first_holds baseChange_existence_holds PolarisedDeformation.K.sim PolarisedDeformation.H.imUp fieldConstructions_unconditional)
+  (T.harrisInducedPairOddRank_of_adequateTensorInduced fieldConstructions_unconditional PolarisedDeformation.K.sim fiG T.adT PolarisedDeformation.H.imUp) inG (T.unindG lifting_first_hypotheses_hold I.g) bf I.g attachedProperties_holds lifting_auxiliary_third_holds lifting_auxiliary_first_holds baseChange_existence_holds
+theorem liftG : LiftG := liftG_of_baseChange_exists I.w2 I.hsG I.de potentiallyIwahoriLevel_holds bf tw attachedProperties_holds lifting_auxiliary_third_holds lifting_auxiliary_first_holds baseChange_existence_holds lifting_first_hypotheses_hold.kill fieldConstructions_unconditional PolarisedDeformation.H.imUp
+end LiftingTheoremHypotheses
+end AutomorphyLifting
+end

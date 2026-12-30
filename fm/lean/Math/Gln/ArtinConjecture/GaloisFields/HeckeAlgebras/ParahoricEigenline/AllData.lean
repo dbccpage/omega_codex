@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.Main
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.ParahoricEigenline.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.JacquetLifting.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.JacquetModules.Admissibility
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.SmoothRepresentations.Admissibility
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.JacquetEigenspace.Main
+set_option autoImplicit false
+
+theorem ArtinGalois.ConsequencesOfLocalLanglands.twoBlockLineOfLocalLanglands_holds : ArtinGalois.ConsequencesOfLocalLanglands.TwoBlockLineOfLocalLanglands := by
+  unfold ArtinGalois.ConsequencesOfLocalLanglands.TwoBlockLineOfLocalLanglands
+  intro _ _
+  exact ArtinGalois.ParahoricJacquetModule.twoBlockEigenspaceLineOfJacquet_holds ArtinGalois.PrincipalSeriesJacquet.l4Done_holds
+    (ArtinGalois.ParahoricJacquetModule.invertiblePartIsoJacquetOfAdmissible_holds ArtinGalois.ParahoricJacquetModule.jacAdm_holds ArtinGalois.ParahoricJacquetModule.parahoricEigenspaceFinite_holds)

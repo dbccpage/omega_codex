@@ -1,0 +1,7 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionNine.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionNine.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasOne.SectionNine.Part05
+
+namespace ProPGrothendieck.ProPGrothendieckLemmas.L
+theorem l8_all : ProPGrothendieck.MotivicMarkedExtensions.CurveAtEachPlace.S.L8 := l8_pre (few_logarithms_of_nl_p0_up torsionRankAndQuaternionAction_holds p0_all up_holds) (targetLatticeFillsBound_of torsionRankAndQuaternionAction_holds p0_all up_holds cover_logarithm_takes_small_values)
+end ProPGrothendieck.ProPGrothendieckLemmas.L

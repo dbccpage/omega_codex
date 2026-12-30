@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.Hypercontractivity.GradedBound
+set_option autoImplicit false
+
+theorem ArtinGalois.PW.fourthMomentBound_holds : ArtinGalois.PW.FirstCompactGroupLemmaClause := ArtinGaloisProofs.FourthMomentBound.fourthMomentBound_of_core ArtinGaloisProofs.FourthMomentBound.core_holds

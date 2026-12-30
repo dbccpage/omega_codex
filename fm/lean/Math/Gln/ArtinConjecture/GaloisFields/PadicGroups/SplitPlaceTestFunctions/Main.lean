@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalForms.Part27
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.LocalDataSplitUnramified.Assembly
+set_option autoImplicit false
+
+theorem ArtinGalois.ConditionalImplications.localOutsideSplitOfSatake_holds : ArtinGalois.ConditionalImplications.LocalOutsideSplitOfSatake := by
+  unfold ArtinGalois.ConditionalImplications.LocalOutsideSplitOfSatake
+  exact fun hS hF h0 => ArtinGaloisProofs.SplitUnramifiedTestFunctions.unramifiedSplitLocalData_of_satake_family_mean hS hF h0

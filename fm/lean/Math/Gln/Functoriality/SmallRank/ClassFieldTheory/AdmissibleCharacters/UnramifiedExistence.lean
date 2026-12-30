@@ -1,0 +1,14 @@
+import Gln.Functoriality.SmallRank.ClassFieldTheory.AdmissibleCharacters.UnramifiedTheta
+import Gln.Functoriality.SmallRank.ClassFieldTheory.AdmissibleCharacters.UnramifiedGeneric
+import Gln.Functoriality.SmallRank.ClassFieldTheory.AdmissibleCharacters.UnramifiedPart03
+import Gln.Functoriality.SmallRank.NumberFields.CMFields.SplitDegreeOnePlaces
+
+namespace LocalGlobalTorsion
+namespace T
+
+theorem admExU_of_chr (hchr : Chr) : AdmExU :=
+  UnramifiedAdmissibleExistence.admExU_of (UnramifiedAdmissibleExistence.thetaExU_of_chr_of_splitDeg1_of_primeEx hchr AdmissibleCharacterExistence.splitDeg1_holds AdmissibleCharacterExistence.primeEx_holds AdmissibleCharacterExistence.splitPlace_localStatement_holds)
+    UnramifiedAdmissibleExistence.genExU_holds UnramifiedAdmissibleExistence.nocExU_holds
+
+end T
+end LocalGlobalTorsion

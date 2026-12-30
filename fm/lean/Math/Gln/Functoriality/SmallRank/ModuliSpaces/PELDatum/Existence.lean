@@ -1,0 +1,4 @@
+import Gln.Functoriality.SmallRank.ModuliSpaces.PELDatum.Form
+import Gln.Functoriality.SmallRank.ModuliSpaces.PELDatum.UnitAction
+theorem UnitaryShimuraModels.divisionAlgebraDatumExists_holds : UnitaryShimuraModels.DivisionAlgebraDatumExists :=
+  UnitaryShimuraModels.divisionAlgebraDatumExists_of_properties (UnitaryShimuraModels.pelDatumProperty_of_gFullP UnitaryShimuraModels.PELDatumExistence.gFullP_holds) UnitaryShimuraModels.PELDatumExistence.divisionPlaceProperty_holds UnitaryShimuraModels.PELDatumExistence.localDatumProperty_holds

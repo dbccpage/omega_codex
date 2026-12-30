@@ -37,10 +37,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): markK family gives infinitely many mu1 ties Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md (sha256 857bac9b52cd), markK. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "bd9eb036b5d7d90b5a19796f6f8e2be59c64e2dd992685f591eff80a30d55b4f",
+  "statement_sha256": "2d764d79119d8da6a30c920b552750fd023ff31cffee75376e42f4b995a162e9",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -73,7 +73,7 @@
   ],
   "taxonomy_review": {
     "rationale": "For each positive arity the new form and its supported instance use two items and separate the stated pair. Different form arities distinguish the resulting regimes.",
-    "reviewed_statement_sha256": "bd9eb036b5d7d90b5a19796f6f8e2be59c64e2dd992685f591eff80a30d55b4f",
+    "reviewed_statement_sha256": "2d764d79119d8da6a30c920b552750fd023ff31cffee75376e42f4b995a162e9",
     "slug": "arbitrary-arity-two-item-marking-ties",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

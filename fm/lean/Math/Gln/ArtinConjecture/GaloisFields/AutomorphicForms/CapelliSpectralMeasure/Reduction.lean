@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CapelliSpectralMeasure.ConvolutionSmooth
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralDecomposition.ApproximateIdentities
+set_option autoImplicit false
+set_option linter.unusedVariables false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.approximateIdentity_of_central : ArtinGalois.AutomorphicHeckeAnalysis.GoodApproximateIdentity.ApproximateIdentityGoodVectors → ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.ApproximateIdentityWithVectors := fun h => h
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.thirdSpectralMeasureComparison_of_inputs : ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.InHLin → ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.TDL → ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.ConvolutionIsTestFunction → ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureComparison.XBr →
+    ArtinGalois.AutomorphicHeckeAnalysis.GoodApproximateIdentity.XApprG2 → ArtinGalois.BaseChangeLemmaOfInputs.ThirdSpectralMeasureComparison := by
+  intro hL hT hC hBr hAG
+  exact ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.j_holds (ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.capReg_of hL) (ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.integrationByParts_of_single_of_testDerivatives ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.integrationByPartsSingle_holds hT)
+    (ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.comp_of hC) (fun hA hS hSp hS3 => ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.approximateIdentity_of_central (hAG hBr hA hS hSp hS3))

@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HodgeTateWeights.CurveEigensectionCount
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.FixedFieldTower.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.EigensectionCount
+
+namespace AbsoluteGrothendieck.CurveHodgeTateWeights
+variable (p : ℕ) [Fact p.Prime]
+
+theorem coreImpliesCurveStatement_holds_atEveryPrime : CoreImpliesCurveStatementAtEveryPrime p := FixedFieldTower.fixedFieldTower_holds_atEveryPrime (p := p)
+
+theorem curve_eigensection_count_holds_atEveryPrime : CurveSurfaceGroup.EigensectionCountBoundAtEveryPrime p := coreImpliesCurveStatement_holds_atEveryPrime p (eigensection_count_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.CurveHodgeTateWeights

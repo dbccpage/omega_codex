@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16485. Recovered claim (medium value): Reachable normal forms are unique, and admitted normal forms are unique with the boundary kept (admitted_normal_forms_unique_with_boundary). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean (sha256 2ed294751b42), reachable_normal_forms_unique, admitted_normal_forms_unique_with_boundary. A check exists (woland/ProtectedRewrite.lean:admitted_normal_forms_unique_with_boundary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "b5859f73203daa18501b5c5064fb7d12cca6769cf03b1d4d6115f8448876a247",
+  "statement_sha256": "9238c3b12941199abb233de5083f2baebecce9be2f77aef72328e6ad1dd05e64",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "2ce9d07c65cff4d67c94495447021ae912d69ca9c207a29cc8f4a1fdca6c45e6"
     },
     "rationale": "The original obligation and its recorded result both concern confluence and unique normal forms.",
-    "reviewed_statement_sha256": "b5859f73203daa18501b5c5064fb7d12cca6769cf03b1d4d6115f8448876a247",
+    "reviewed_statement_sha256": "9238c3b12941199abb233de5083f2baebecce9be2f77aef72328e6ad1dd05e64",
     "slug": "confluence-and-unique-normal-forms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

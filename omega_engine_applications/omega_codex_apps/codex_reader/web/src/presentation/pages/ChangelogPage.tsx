@@ -34,7 +34,7 @@ export function ChangelogPage() {
       <div>
         <h1 className="font-display text-3xl font-semibold">Atlas Change Log</h1>
         <p className="mt-1 text-sm" style={{ color: "var(--muted)" }}>
-          Parsed from <code className="font-mono-code">atlas/atlas_change_log.md</code> (
+          Parsed from <code className="font-mono-code">atlas/000-ATLAS-DAG/atlas_change_log.md</code> (
           {entries.length} recorded entries).
         </p>
       </div>

@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_o_c: O does not imply C (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "03730d23d77d20522f962aa42a56d464c588fb9332a3397aad264a709dbd27fa",
+  "statement_sha256": "7204f8dc1028efb10fa2563b18519b11ca611201da7a08d73e46563084f08e53",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The bare one-way model asserts the edge without a protected demand on its endpoints.",
-    "reviewed_statement_sha256": "03730d23d77d20522f962aa42a56d464c588fb9332a3397aad264a709dbd27fa",
+    "reviewed_statement_sha256": "7204f8dc1028efb10fa2563b18519b11ca611201da7a08d73e46563084f08e53",
     "slug": "one-way-edge-does-not-force-protected-demand",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerIndependence.Assembly
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerIndependence.Independence
+import Gln.AnabelianGeometry.Foundations.Curves.PicardGroup.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerIndependence.FixingSubgroupIndex
+
+namespace PadicSections
+namespace G
+namespace SUnitExceptionalSet
+
+theorem exceptionalSet_bounded_of_roots_mem (hR : TameCoverOfLine.RootsMemTameExtension) : ExceptionalSetUniformlyBounded :=
+  exceptionalSetUniformlyBounded_of sUnitPowerIsConstantMulPower_holds idx_holds kummerRootsIndependent_holds hR
+
+end SUnitExceptionalSet
+end G
+end PadicSections

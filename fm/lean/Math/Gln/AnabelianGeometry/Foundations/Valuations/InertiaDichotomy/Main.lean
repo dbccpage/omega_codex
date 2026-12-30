@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaDichotomy.OfParts
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FiniteConstants.Main
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaDichotomy.Level
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaDichotomy.ProL
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaDichotomy.Degree
+
+namespace PadicSections
+namespace G
+
+theorem inertiaPartnerDichotomy_holds : PadicSections.G.InertiaPartnerDichotomy :=
+  InertiaDichotomyDerivation.inertiaPartnerDichotomy_of ConjugationAuxiliaryProofs.algebraicConstantsFinite_holds conjugatePartnerAllLevels_holds partnerIsProL_holds partnerFixesConstants_holds
+
+end G
+end PadicSections

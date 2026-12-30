@@ -1,0 +1,11 @@
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.RankinSelberg.PairCounting
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.RankinSelberg.BrumleyBound
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.RankinSelberg.IsobaricSeries
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.RankinSelberg.EstermannLowerBound
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.RankinSelberg.CollectedStatements
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.RankinSelberg.ConjugatesAndTwists
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.RankinSelberg.ConjugateLFunction
+namespace ArtinSoluble.X.A12
+theorem brumleyThornerZamanReduction_holds : ArtinGalois.BaseChangeLemmaOfInputs.BrumleyThornerZamanReduction := fun T a b =>
+  brumleyThornerZaman_of_brumley T a b (brumley_lower_bound T a b (isobaricSeries_properties InAll_holds T CFormOps_holds) (rankinSelberg_lFunction_conj T CFormOps_holds) estermann_lower_bound)
+end ArtinSoluble.X.A12

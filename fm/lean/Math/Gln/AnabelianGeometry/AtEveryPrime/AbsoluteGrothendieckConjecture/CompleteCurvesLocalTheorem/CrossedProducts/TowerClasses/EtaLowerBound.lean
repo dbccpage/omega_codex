@@ -1,0 +1,36 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.CrossedProducts.TowerClasses.EtaLowerBound
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.CrossedProducts.Statements.Tower
+
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.CrossedEtaLowerBound
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.L0
+  AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.CrossedProductTowers Filter Topology Matrix
+
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+open AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.Dc AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.Nl AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.Cl
+variable {X : CtxAtEveryPrime p} {A : ArithAtEveryPrime X.toBaseAtEveryPrime}
+
+theorem le_norm_diagonal_eta_of_ne_zero_atEveryPrime (hI : InAtEveryPrime p) {M : L0.ModAtEveryPrime X} (z : PtAtEveryPrime M) :
+    ∃ s : ℝ, ∀ x, z.Cl x → ∀ a, z.E x a a ≠ 0 → (p : ℝ) ^ (-s) ≤ ‖z.E x a a‖ := by
+  obtain ⟨XX, hX⟩ := (hI.cl X M z).2.2.2.1
+  have hp1 : (1 : ℝ) < p := by exact_mod_cast (Fact.out : p.Prime).one_lt
+  have h1 : ∀ u : XX × Fin (M.d + 1), ∀ᶠ s : ℝ in atTop, z.E u.1 u.2 u.2 ≠ 0 → (p : ℝ) ^ (-s) ≤ ‖z.E u.1 u.2 u.2‖ :=
+    fun u => by
+      by_cases h : z.E u.1 u.2 u.2 = 0
+      · exact Eventually.of_forall fun _ h' => absurd h h'
+      · exact (((tendsto_rpow_atBot_of_base_gt_one _ hp1).comp tendsto_neg_atTop_atBot).eventually
+          (ge_mem_nhds (norm_pos_iff.2 h))).mono fun _ h _ => h
+  obtain ⟨s, hs⟩ := (eventually_all.2 h1).exists
+  refine ⟨s, fun x hx a => ?_⟩
+  obtain ⟨u, hu, e⟩ := hX.2.2 x hx
+  have := hs (⟨u, hu⟩, a)
+  simpa only [PtAtEveryPrime.E, (((hI.cl X M z).2.2.2.2.2.2.1 u).2.2.2.1 x e).2] using this
+
+end
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.X.CompleteCurveLocalTheorem.LevelTower.CrossedEtaLowerBound
+
+end

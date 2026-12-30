@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.Induction
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.TrivialValuation
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.Coarsening
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.ResidueFieldAlgebraic
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.RefinementToOverring
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.Composition
+
+namespace PadicSections
+namespace G
+
+theorem towerGoodReductionOfRankOne_holds : TowerGoodReductionOfRankOne :=
+  towerGoodReductionOfRankOne_of_coarsening goodReductionTrivialValuation_holds existsRankOneCoarsening_holds residueFieldClosedSmallerTrdeg_holds inertiaConditionCoarsening_holds
+    goodReductionCompositionWithCounts_holds
+
+end G
+end PadicSections

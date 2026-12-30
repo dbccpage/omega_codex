@@ -1,0 +1,23 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.CyclicMultiplicity
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.LayerMultiplicity.Gluing
+import Gln.ArtinConjecture.GaloisFields.LocalFields.Extensions.MiddleField
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.DegreeOneExtension.Main
+import Gln.ArtinConjecture.GaloisFields.NumberFields.DecompositionGroups.Layer
+import Gln.ArtinConjecture.GaloisFields.LocalFields.Completions.Lift
+import Gln.ArtinConjecture.GaloisFields.FieldTheory.Embeddings.Conjugacy
+import Gln.ArtinConjecture.GaloisFields.LocalFields.WeilParameters.RankEquality
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ConjugateMultiplicity.Main
+import Gln.ArtinConjecture.GaloisFields.LocalFields.WeilParameters.CharacterRestriction
+import Gln.ArtinConjecture.GaloisFields.NumberFields.DecompositionGroups.Commutativity
+import Gln.ArtinConjecture.GaloisFields.LocalFields.CharacterExtension.Main
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LayerMultiplicities.PlaceOfEmbedding
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.StrongMultiplicityOne.Families
+set_option autoImplicit false
+
+theorem ArtinGalois.CyclicLayerMultiplicity.nLayerMult_holds : ArtinGalois.CyclicLayerMultiplicity.NLayerMult := by
+  unfold ArtinGalois.CyclicLayerMultiplicity.NLayerMult
+  intro hT hM hO hCyc hR
+  exact ArtinGaloisProofs.CyclicLayerMultiplicity₂.glue' ArtinGalois.CharacterRestrictionTraces.extMid_holds ArtinGalois.CharacterRestrictionTraces.deg1_holds ArtinGalois.CharacterRestrictionTraces.decLayer_holds ArtinGalois.CharacterRestrictionTraces.lift_holds
+    ArtinGalois.CharacterRestrictionTraces.embConj_holds ArtinGalois.CharacterRestrictionTraces.rankEq_holds (ArtinGalois.CharacterRestrictionTraces.conjMultN_holds hT hM hO) ArtinGalois.CharacterRestrictionTraces.resChar_holds
+    ArtinGalois.CharacterRestrictionTraces.decComm_holds (ArtinGalois.CharacterRestrictionTraces.charExtD_holds ArtinGalois.CharacterRestrictionTraces.decComm_holds) ArtinGalois.CharacterRestrictionTraces.placeEq_holds
+    (ArtinGalois.CharacterRestrictionTraces.sameFamN_holds hT hM) hT hM hO hCyc hR

@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.TraceFormula.SplitOrbitalConvergence.JointIntegrability
+set_option autoImplicit false
+
+theorem ArtinGalois.EllipticWhittakerLocal.splitJointIntegrableOfProperOrbit_holds : ArtinGalois.EllipticWhittakerLocal.SplitJointIntegrableOfProperOrbit := ArtinGaloisProofs.SplitOrbitalJointIntegrability.main

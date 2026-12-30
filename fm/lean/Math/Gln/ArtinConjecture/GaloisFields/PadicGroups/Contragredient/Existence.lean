@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.UnramifiedComputations.SplitFunctionalPieces
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.SmoothDual.TransposeInverse
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.SplitDistributionPieces.dualEx_holds : ArtinGalois.AutomorphicHeckeAnalysis.SplitDistributionPieces.DualEx := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.SplitDistributionPieces.DualEx
+  intros
+  exact ArtinGaloisProofs.InverseTransposeDual.exists_dual _

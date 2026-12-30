@@ -1,0 +1,23 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.AutomorphyLifting.Main
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.KisinCrystallineRing.Main
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.ExteriorPowers.Main
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.ExteriorPowers.Crystalline
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.ExteriorPowers.WeilDeligneExistence
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.Slopes.Uniqueness
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.SlopesInExtensions.Main
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.InertiaCoinvariants.Main
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.UnramifiedQuotient.ConstantOnComponents
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.BreakCriterion.Main
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.PotentialDiagonalizability.LatticeApproximation
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.CrystallineConnection.Main
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.SameBreaks.Main
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphyLiftingGlobalData.slopeBreakOfCharacterSums_holds : ArtinGalois.AutomorphyLiftingGlobalData.SlopeBreakOfCharacterSums := by
+  intro h14 hs h10
+  have hu := ArtinGalois.AutomorphyLiftingGlobalData.slopesUniq_holds
+  have hw := ArtinGalois.AutomorphyLiftingGlobalData.potCrystallineHasWeilDeligne_holds
+  have hc := ArtinGalois.AutomorphyLiftingGlobalData.unramifiedOnComponentOfKisin_holds ArtinGalois.Loc.kisinCrystallineLiftingRings_holds ArtinGalois.AutomorphyLiftingGlobalData.exteriorTwistWeilDeligne_holds ArtinGalois.AutomorphyLiftingGlobalData.exteriorTwistCrystallineAlgebra_holds
+    (ArtinGalois.AutomorphyLiftingGlobalData.coinvariantsFreeOfSlopesAdditive_holds h14 hu hw (ArtinGalois.AutomorphyLiftingGlobalData.slopesAdditiveOfSlopesUnique_holds hu hw))
+  have h52 := ArtinGalois.AutomorphyLiftingGlobalData.componentBreakOfUnramifiedOnComponent_holds h14 hs hu hw ArtinGalois.AutomorphyLiftingGlobalData.exteriorTwistWeilDeligne_holds hc
+  exact ⟨h52, ArtinGalois.AutomorphyLiftingGlobalData.slopeBreakOfCharacterSumsConnected_holds ArtinGalois.Loc.potentialDiagonalisability_holds ArtinGalois.Loc.approxFacts_holds h52 h10 hs⟩

@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16758. Recovered claim (low value): dynamic_schema_codebase_online_collision_and_refinement_audit: All-assignment XNOR parity 0-feature and 1-feature collision error lower bounds on the 4-state settlement stream `X = {s00, s01, s10, s11}` with binary regime features `(k1, k2) ∈ {0, 1}^2`, constant distractor `k_noise = 1`, and XNOR ta Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4934. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.dynamic_schema_codebase_online_collision_and_refinement_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "92db826da39aaa6e92acbac6d5d9720a1d68c969203aeb51084cffb1c808cd71",
+  "statement": "Discharged by DER-16758. Recovered claim (low value): dynamic_schema_codebase_online_collision_and_refinement_audit: All-assignment XNOR parity 0-feature and 1-feature collision error lower bounds on the 4-state settlement stream `X = {s00, s01, s10, s11}` with binary regime features `(k1, k2) ∈ {0, 1}^2`, constant distractor `k_noise = 1`, and XNOR ta Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4934. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.dynamic_schema_codebase_online_collision_and_refinement_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9215ce0c755b8c10696806e014baebcfd0b981e664a8050f8aa60d3bf341a441",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

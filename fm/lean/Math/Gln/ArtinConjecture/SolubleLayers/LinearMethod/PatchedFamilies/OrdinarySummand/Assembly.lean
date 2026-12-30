@@ -1,0 +1,40 @@
+import Gln.ArtinConjecture.GaloisFields.Families.CochainModel.Main
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyFiniteness.DoubleCosetDecomposition
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyFiniteness.StabilizerResolution
+import Gln.ArtinConjecture.GaloisFields.Families.LevelSubgroups.OpenCompact
+import Gln.ArtinConjecture.GaloisFields.Families.LevelSubgroups.CongruenceBound
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyComparison.Part03
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.OperatorExistence.UnramifiedPlaces
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.OperatorsAtP.Existence
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.OperatorExistence.RamifiedPlaces
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyComparison.Part04
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyComparison.Part05
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.DisjointSupport.Main
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.SphericalCommutativity.Main
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyComparison.Part01
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.OperatorsAtP.Commutativity
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyComparison.Part02
+import Gln.ArtinConjecture.GaloisFields.Families.CoefficientLattice.FinitelyGenerated
+import Gln.ArtinConjecture.GaloisFields.Families.LevelChange.LevelInclusion
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyFiniteness.QuotientCoefficients
+import Gln.ArtinConjecture.GaloisFields.Families.OrdinaryOperators.DistinctPlacesCommute
+import Gln.ArtinConjecture.GaloisFields.Families.HeckeOperators.UniformLevel
+import Gln.ArtinConjecture.GaloisFields.Families.CoefficientRings.Openness
+import Gln.ArtinConjecture.GaloisFields.Families.GaloisAction.LevelStability02
+import Gln.ArtinConjecture.GaloisFields.Families.CoefficientRings.GroupRingAugmentation
+import Gln.ArtinConjecture.GaloisFields.Families.HeckeOperators.OpenIdeals
+import Gln.ArtinConjecture.GaloisFields.Families.FiniteModel.TwistLimit
+import Gln.ArtinConjecture.GaloisFields.Families.InverseLimits.KrullIntersection
+import Gln.ArtinConjecture.GaloisFields.Families.InverseLimits.CoefficientRing
+import Gln.ArtinConjecture.GaloisFields.Families.Cochains.UniformiserScalarRelation
+import Gln.ArtinConjecture.GaloisFields.Families.LevelChange.LevelLowering
+import Gln.ArtinConjecture.GaloisFields.Families.Matching.HeckeMatching
+namespace ArtinSoluble.L.PatchedFamilies.OrdinarySummand
+open ArtinGalois.Fam
+theorem opsIn2 : OpsIn2 := ⟨levelSubgroupOpenCompactAllBases_holds, fun _ => levelHasTorsionFreeFactor_holds, levelActionOnCoefficientsExistsAllBases_holds, sphericalHeckeOperatorsExistAllBases_holds, upOperatorsExistAllBases_holds, heckeAlgebraOperatorsExistAllBases_holds, positiveOperatorsExistAllBases_holds,
+  galoisActsAtLargeLevel_holds, distinctPlacesCommuteAllBases_holds, sphericalHeckeOperatorsCommute_holds, positiveOperatorsCommute_holds, upOperatorsCommuteForUniformisers_holds, lem5A_holds⟩
+theorem ccModelIn : CcModelIn := ccModelInN_holds opsIn2 double_coset_decomposition_holds levelStabiliserTypeFPInfinity_holds
+theorem heckeMatchingAtPowerIdeals_holds : HeckeMatchingAtPowerIdeals := heckeMatchingOfLevelLowering_holds (levelLoweringOfInclusion_holds levIncl_holds finCc_holds uCommP_holds) opUnif_holds
+  aKOpen_holds opsIn2 galStabIn_holds iwasawaCompleteForOpenIdeals_holds openFin_holds
+theorem twLim : TwLim := twLimN_holds limInter_holds limRing_holds
+end ArtinSoluble.L.PatchedFamilies.OrdinarySummand

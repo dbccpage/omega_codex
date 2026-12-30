@@ -1,0 +1,18 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CochainOperators.GaloisOperatorsLargeLevel
+import Gln.ArtinConjecture.GaloisFields.Statements.CochainOperators.DoubleCosetRepresentatives
+import Gln.ArtinConjecture.GaloisFields.Families.GaloisAction.OperatorExistence
+import Gln.ArtinConjecture.GaloisFields.Families.GaloisNebentypus.Invariance
+import Gln.ArtinConjecture.GaloisFields.Families.GaloisNebentypus.AdelicAutomorphismLocal
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyComparison.AdelicExtension
+import Gln.ArtinConjecture.GaloisFields.Families.FactorPermutation.Main
+import Gln.ArtinConjecture.GaloisFields.Families.GaloisAction.LevelStability
+import Gln.ArtinConjecture.GaloisFields.Families.GaloisAction.PlaceTransport
+import Gln.ArtinConjecture.GaloisFields.LocalFields.LocalNorm.Main
+import Gln.ArtinConjecture.GaloisFields.Families.GaloisAction.PermutationIntertwines
+set_option autoImplicit false
+open scoped Classical
+noncomputable section
+theorem ArtinGalois.Fam.galoisActsAtLargeLevel_holds : ArtinGalois.Fam.GaloisActsAtLargeLevel :=
+  ArtinGalois.Fam.galoisActsAtLargeLevelOfInvariance_holds ArtinGalois.Fam.galCore_holds ArtinGalois.Fam.adUniqEx_holds ArtinGalois.Fam.permUniqEx_holds
+    ArtinGalois.Fam.galStab_holds (ArtinGalois.Fam.galoisNebentypusOfLocalNorm_holds ArtinGalois.Fam.adLoc_holds ArtinGalois.Fam.strSwap_holds ArtinGalois.Fam.locNorm_holds)
+    ArtinGalois.Fam.galVRep_holds

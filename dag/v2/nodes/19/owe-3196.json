@@ -44,10 +44,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16819. Recovered claim (medium value): D2 and S2 have the same collapse-collision profile for maps from Bool (D2_S2_collapse_equiv). Read in dag/derivations/01_pregenesis/foundation_notes_zero_equivalence.md (sha256 de0bdcc7466a), legacy anchors. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean:299 D2_S2_collapse_equiv) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "854b13c3e0a070e567bb902b269b31d1bd45ae9740d7dd9ba343ff202e37119f",
+  "statement_sha256": "b5d9cca0b1068b83747a761ce251b656ef3383e390189832d8da635ce767ffe5",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -77,7 +77,7 @@
       "statement_sha256": "3cdf5db7ff2dd0d3099f31be47a74f188b27bd61740328f902a3da1b0ffda95e"
     },
     "rationale": "Each map out of Bool collapses the chosen oriented edge exactly when it collapses an edge in the symmetric closure.",
-    "reviewed_statement_sha256": "854b13c3e0a070e567bb902b269b31d1bd45ae9740d7dd9ba343ff202e37119f",
+    "reviewed_statement_sha256": "b5d9cca0b1068b83747a761ce251b656ef3383e390189832d8da635ce767ffe5",
     "slug": "oriented-and-symmetric-boolean-collision-profiles",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

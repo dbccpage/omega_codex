@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceConjugation.FromParts
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FiniteConstants.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceConjugation.RootsFixed
+import Gln.AnabelianGeometry.Foundations.FrobeniusConjugacy.FrobeniusOnConstants
+import Gln.AnabelianGeometry.Foundations.FrobeniusConjugacy.FiniteFieldEmbeddingPowers
+import Gln.AnabelianGeometry.Foundations.FrobeniusConjugacy.TopologicalCore
+
+namespace PadicSections
+namespace G
+
+theorem levelZeroConjugation_holds : PadicSections.G.LevelZeroFibreConjugates :=
+  LevelZeroConjugation.levelZeroConjugation_of_parts ConjugationAuxiliaryProofs.algebraicConstantsFinite_holds LevelFieldFixedOffFinite.rootsFix_holds
+    ConjugationAuxiliaryProofs.frobeniusOnConstantsExists_holds ConjugationAuxiliaryProofs.finiteFieldEmbeddingsFrobenius_holds ConjugationAuxiliaryProofs.compactConjugateLimit_holds
+
+end G
+end PadicSections

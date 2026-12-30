@@ -21,6 +21,7 @@ from sqlalchemy.pool import NullPool
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.models import EdgeTransitionV2
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
     compute_claim_content_sha256,
+    select_atlas_files,
     split_section_into_bounded_chunks,
 )
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure.git_dag_projection import (
@@ -494,14 +495,7 @@ def _locator_rows(projection: Any) -> Iterable[dict]:
 
 
 def _studio_snapshot(projection: Any) -> Any:
-    doc_paths = [
-        path for path in sorted(projection.entries)
-        if path.startswith("atlas/documentation/") and path.count("/") == 2
-    ]
-    atlas_paths = doc_paths or [
-        path for path in sorted(projection.entries)
-        if path.startswith("atlas/") and path.count("/") == 1
-    ]
+    _, atlas_paths = select_atlas_files(projection.entries)
     descriptors = []
     for path in atlas_paths:
         raw = projection.read(path)

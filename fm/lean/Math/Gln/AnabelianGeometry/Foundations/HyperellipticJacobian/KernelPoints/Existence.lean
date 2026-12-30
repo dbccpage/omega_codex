@@ -1,0 +1,35 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.HyperellipticJacobian.KernelPoints.Reduction
+import Gln.AnabelianGeometry.Foundations.FunctionFields.LocalDisc.CoordinateDifference
+import Gln.AnabelianGeometry.Foundations.FunctionFields.LocalDisc.BasePointExistence
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticDivisors.Main
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticRiemannRoch.LowerBound
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticConstantFunctions.GenusManySimplePoles
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticConstantFunctions.OneSimplePole
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticPlaces.PointOfPlace
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticUniformizers.Main
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticPlaces.PlaceAtPointExists
+
+noncomputable section
+
+namespace PadicSections
+namespace J
+
+universe u
+
+open PadicSections.K
+
+theorem kernelPoints_exist_of_riemannInequality (hDiv : HyperellipticDivisorExistsUnique.{u}) (hDeg0 : HyperellipticPrincipalDegreeZero.{u}) (hRR : HyperellipticRiemannRochLowerBound.{u}) (hF1 : ConstantOfOneSimplePole.{u})
+    (hFG : ConstantOfGenericSimplePoles.{u}) : S1Exist.{u} :=
+  S1Exist_of hDiv hDeg0 hRR hF1 hFG PadicSections.H.S1ExistSDel_holds PadicSections.H.GExBAt_holds
+
+theorem S1Exist_holds : S1Exist.{u} :=
+  kernelPoints_exist_of_riemannInequality hyperellipticDivisorExistsUnique_holds hyperellipticPrincipalDegreeZero_holds
+    (PadicSections.K.HyperellipticRiemannBound.hyperellipticRiemannRochLowerBound_of placeAtSomeChartPoint_holds placePointOnCurve_holds curvePointPlaceUnique_holds hyperellipticUniformizers_holds hyperellipticPlaceDegreeOne_holds hyperellipticDivisorExistsUnique_holds hyperellipticPrincipalDegreeZero_holds)
+    (constantOfOneSimplePole_of placeAtSomeChartPoint_holds hyperellipticUniformizers_holds curvePointHasPlace_holds curvePointPlaceUnique_holds hyperellipticPlaceDegreeOne_holds hyperellipticDivisorExistsUnique_holds hyperellipticPrincipalDegreeZero_holds)
+    (constantOfGenericSimplePoles_of placeAtSomeChartPoint_holds hyperellipticUniformizers_holds curvePointHasPlace_holds curvePointPlaceUnique_holds hyperellipticPlaceDegreeOne_holds hyperellipticDivisorExistsUnique_holds hyperellipticPrincipalDegreeZero_holds)
+
+end J
+end PadicSections
+
+end

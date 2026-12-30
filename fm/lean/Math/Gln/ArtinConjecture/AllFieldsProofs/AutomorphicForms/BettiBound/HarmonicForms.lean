@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.BettiBound.SphericalModelTransfer
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.HarmonicEigenclasses.Main
+set_option autoImplicit false
+theorem ThetaMeasures.bettiHarmonicHecke_holds : ThetaMeasures.BettiHarmonicHecke := by
+  exact ArtinAllFieldsLemmas.BettiHarmonicTwistedHecke.main ThetaMeasures.Z.harmonicClassComparison_holds

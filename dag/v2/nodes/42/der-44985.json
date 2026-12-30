@@ -78,10 +78,10 @@
     "N01",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In ../../../../fm/lean/Math/Computation/WitnessedOccurrenceCost.lean (core-only Lean 4.33.0, 22 public theorems, 11 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) zero-axiom equivalence pequalsnp_iff_second_end_erasure between PEqualsNP and polynomial decidability under bounded second-end erasure; (2) grammar_vs_output_length_charge_separation holding run charge fixed at output length while fnModel satisfies PEqualsNP and oOutLenModel diagOracle refutes it; and (3) three-target symmetry separation (FibreDecision, IsSection, IsEquivariantSection) distinguishing forgotten-base Bool -> Unit (2 sections, 0 swap-equivariant) from the actual punctured-Fano boundary projection (10 colorings -> {000, 111}, 0 fixed colorings, 25 sections, 5 global-flip-equivariant sections, fano_boundary_projection_equivariant_sections). Scope: leaves OWE-51 OPEN.",
-  "statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",
+  "statement_sha256": "e305a05f1d446e8c49bb85ca40cd2a59dcb64a23e971e85aafc9577eb5574374",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [
     {
@@ -114,7 +114,7 @@
   ],
   "taxonomy_review": {
     "rationale": "Polynomial second-end erasure is equivalent to class equality in the declared calculus. Holding run charge equal to output length separates the two grammars, and boundary projection distinguishes decision, ordinary sections, and equivariant sections.",
-    "reviewed_statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",
+    "reviewed_statement_sha256": "e305a05f1d446e8c49bb85ca40cd2a59dcb64a23e971e85aafc9577eb5574374",
     "slug": "bounded-witness-projection-equivalence-and-program-grammar-charge-separation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

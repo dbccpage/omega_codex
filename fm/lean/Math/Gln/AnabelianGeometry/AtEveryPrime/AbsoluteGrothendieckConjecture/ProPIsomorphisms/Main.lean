@@ -1,0 +1,29 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPIsomorphisms.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPCurveGroup.LocalEquivalence
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPIsomorphisms.HypothesesFromConverse
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPIsomorphisms.Deductions
+
+namespace AbsoluteGrothendieck.ProPCurveIsomorphisms
+variable (p : ℕ) [Fact p.Prime]
+
+theorem isomorphism_hypotheses_hold_atEveryPrime : InAtEveryPrime p := hypotheses_of_localTheoremConverse_atEveryPrime p (CurveSurfaceGroup.localTheoremConverse_holds₄_atEveryPrime p)
+
+theorem towerProperty_holds₅_atEveryPrime : TowerPropertyAtEveryPrime p := towerProperty_deduced_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p)
+
+theorem curveGivesTower_holds₄_atEveryPrime : CurveStatementAtEveryPrime p := curveGivesTower_deduced_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p)
+
+theorem groupIsoFromFieldIsoPosCusps_holds_atEveryPrime : GroupIsoFromFieldIsoPosCuspsAtEveryPrime p := groupIsoFromFieldIsoPosCusps_deduced_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p)
+
+theorem curveDescentPosCusps_holds_atEveryPrime : CurveDescentPosCuspsAtEveryPrime p := curveDescentPosCusps_deduced_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p)
+
+theorem localTheoremPositiveCusps_holds_atEveryPrime : LocalTheoremPositiveCuspsAtEveryPrime p := localTheoremPositiveCusps_deduced_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p) (anyGenus_localTheorem_atEveryPrime p)
+
+theorem centralisers_torsion_holds_atEveryPrime : Zen_Cut_atEveryPrime p := centralisers_torsion_deduced_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p)
+
+theorem cuspSectionOpenSubgroup_holds_atEveryPrime : CuspSectionOpenSubgroupAtEveryPrime p := cuspSectionOpenSubgroup_of_hypotheses_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p)
+
+theorem stableOpenNormalSubgroups_holds_atEveryPrime : StableOpenNormalSubgroups₂AtEveryPrime p := stableOpenNormalSubgroups_deduced_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p)
+
+theorem tower_restriction_holds_atEveryPrime : Res_Cut_atEveryPrime p := tower_restriction_deduced_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p)
+
+end AbsoluteGrothendieck.ProPCurveIsomorphisms

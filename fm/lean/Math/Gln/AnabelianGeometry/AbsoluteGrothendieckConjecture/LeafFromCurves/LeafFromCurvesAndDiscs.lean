@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.Reductions
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.CoordinateInverse
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.LogarithmOverBase.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.LogarithmCoordinates.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.GaloisActionOnSeries.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.FormalGroupLawTaylor.Currying
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.FormalGroupLawTaylor.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.RestrictionNormBounds.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.TaylorCoefficients.TaylorMaps
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafFromCurves.LeafAssembly.Main
+
+namespace AbsoluteGrothendieck.TiltCurvesLeaf
+
+open AbsoluteGrothendieck.UltrametricPolydiscs
+
+theorem leafExists_of_curveLogarithm_of_residueDiscPlaces (p : ℕ) [Fact p.Prime] (hC : CurveLogarithmExistence p) (hD : DiscStatement p) : LeafExists p :=
+  leaf_of p openSubgroupInheritsHypotheses_holds coordinateSystemHasInverse_holds curveGivesTower_holds₃ (logarithmOverBase_holds p) (curveUnitsProperty_holds p) (curveDerivationProperty_holds p) (restrictionMapIdentitiesTheorem_holds p) (actionOnCurveDatum_holds₃ p)
+    (curveTaylorMapProperty_holds p) (curveRestrictionNormProperty_holds p) (curveSectionProperty_holds p) (curveTaylorBoundProperty_holds p) (curveLevelTaylorProperty_holds p) (invariantCentralSubgroupOfLeadingForms_holds₂ p) hC hD
+
+end AbsoluteGrothendieck.TiltCurvesLeaf

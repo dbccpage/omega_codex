@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.AutomorphyLifting.SphericalCuspForm
+import Gln.Reciprocity.RegularWeight.PadicGroups.LocalLanglands.SatakeNormalisation
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphyLiftingGlobalData
+def LocalReciprocityOfSphericalSpace : Prop := AutomorphicFormsCorrespondence → SphericalVectorCuspForm → WeilDeligneDictionary.Checks → RecLoc
+end ArtinGalois.AutomorphyLiftingGlobalData

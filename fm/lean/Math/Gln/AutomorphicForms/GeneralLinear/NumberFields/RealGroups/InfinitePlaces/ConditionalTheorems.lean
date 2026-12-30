@@ -1,0 +1,22 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.Composition
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.HalfIntegralRealParts
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.DenseTranslates
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.HarishChandraFunction
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.BoundedMatrixCoefficient
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.CowlingHaagerupHowe
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.SmoothCuspForm
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.ImaginaryQuadraticPlace
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.EigenformInClass
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.MatrixKernel
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.PairingBound
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.HarishChandraBound
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.RealGroups.InfinitePlaces.InducedTraces
+
+namespace GeneralLinearForms.Link
+open A
+
+theorem allowedExponents_of_halfIntegral_exponents : A.Alw := s_allowed (cowling_haagerup_howe_bound s_space s_theta s_one (s_dense s_space)) s_smooth s_place s_cls s_ker s_pair
+
+theorem withoutList_of (hG : A.Geo) : WithoutList := A.glue hG allowedExponents_of_halfIntegral_exponents transferAtInfinityRational_holds₂ s_ind
+
+end GeneralLinearForms.Link

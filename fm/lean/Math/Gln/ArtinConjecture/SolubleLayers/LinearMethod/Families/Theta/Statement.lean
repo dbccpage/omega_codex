@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Primitivity.Main
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Comparison.PrimitivityAscent
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Galois.UniformBoundaryCondition
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.RankOne.CoefficientExtension
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Values.Standard
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Values.Main
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Theta.Slice
+namespace ArtinSoluble.L.Fam
+end ArtinSoluble.L.Fam

@@ -50,7 +50,7 @@ Rust target: `code/rust/cognitive_warfare/tests/unit_catalogue.rs`.
 The DER-10535 atlas-spine series uses 27,109 as the reviewed-node numeral.
 Specifically, DER-10538 carries the ledger arithmetic in
 `CognitiveWarfare.AtlasSpineLinks`; individual ledger rows remain separate
-at OWE-8022 (`atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, file_id
+at OWE-8022 (`atlas/000-ATLAS-DAG/atlas_claim_ledger.md`, file_id
 `file-RuFRCgPM5xSJwqBmrAAsDw`). This catalogue counts 27,073 distinct
 listed member IDs. The difference in cardinality is 36:
 `27073 + 36 = 27109`. No reviewed-node ID list is joined to the catalogue.

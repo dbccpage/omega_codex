@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16701. Recovered claim (low value): minimum_slack_pareto_policy_relaxation_vs_over_permissive_grant: Formalizes Minimum-Cost (ℓ¹ Minimum-Slack) Pareto Policy Relaxation vs. Over-Permissive Budget Grants: 1. (ℓ¹ Policy-Slack Lower Bound Across All Pareto-Restoring Relaxations Over ℤ): Starting from initial budget b_0 = 2 with query dem Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1754. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.minimum_slack_pareto_policy_relaxation_vs_over_permissive_grant) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f9af84c6dfaa641f91d8ad25cd223b447a449006ebe60f45ade759cdeb6dcce0",
+  "statement": "Discharged by DER-16701. Recovered claim (low value): minimum_slack_pareto_policy_relaxation_vs_over_permissive_grant: Formalizes Minimum-Cost (ℓ¹ Minimum-Slack) Pareto Policy Relaxation vs. Over-Permissive Budget Grants: 1. (ℓ¹ Policy-Slack Lower Bound Across All Pareto-Restoring Relaxations Over ℤ): Starting from initial budget b_0 = 2 with query dem Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1754. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.minimum_slack_pareto_policy_relaxation_vs_over_permissive_grant) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8dab0f2f208c772e0002eb083685c1ac0ed767b17feb9ffb8cfccb660e3fd6bb",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

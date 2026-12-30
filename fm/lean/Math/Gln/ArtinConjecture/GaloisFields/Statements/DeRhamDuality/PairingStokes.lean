@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.DeRhamDuality.DualCycles
+import Gln.ArtinConjecture.GaloisFields.Statements.ZetaCocycle.QuotientStokes
+set_option autoImplicit false
+namespace ArtinGalois.PairStokesFromDivergence
+def PairStokesJ : Prop := ArtinGalois.QuotientStokesForms.QuotientStokesVanishing → ArtinGalois.CyclePoincareDualitySplit.PairStokes
+end ArtinGalois.PairStokesFromDivergence

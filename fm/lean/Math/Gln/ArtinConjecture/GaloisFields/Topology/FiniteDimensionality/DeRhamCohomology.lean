@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.DeRhamDuality.DualCycles
+import Gln.ArtinConjecture.GaloisFields.Topology.FiniteDimensionality.InvariantCochains
+import Gln.ArtinConjecture.GaloisFields.Topology.DeRhamTheorem.Surjectivity
+import Gln.ArtinConjecture.GaloisFields.Topology.DeRhamTheorem.Injectivity
+import Gln.ArtinConjecture.GaloisFields.Topology.FiniteDimensionality.FiniteTypeOnLists
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.FiniteResolution.Main
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.CellResolutions.ArithmeticGroups
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGalois.CyclePoincareDualitySplit.finDimQ_holds : ArtinGalois.CyclePoincareDualitySplit.FinDimQ :=
+  ArtinGalois.DeRhamListComparison.finiteDimOfDeRhamBijective_holds (ArtinGalois.ListCohomologyFiniteness.listFinitenessOfArithResolution_holds (ArtinGalois.ArithmeticCellResolution.arithCellsJ_holds ArtinGalois.ArithmeticCellResolution.arithCells_holds))
+    ArtinGalois.DeRhamListComparison.dRSurjG_holds ArtinGalois.DeRhamListComparison.dRInjG_holds

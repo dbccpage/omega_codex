@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.UnramifiedCharacterLifting.FromKummer
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenericTower.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerLayers.Main
+
+namespace PadicSections
+namespace G
+
+theorem unramified_char_lifting : UnramifiedCharLifting₂ := unramified_char_lifting_of_kummer (towerKummerTheory_of_layerTowerEqTower twLayer)
+
+end G
+end PadicSections

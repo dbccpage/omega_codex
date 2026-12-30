@@ -1,0 +1,6 @@
+import Gln.AnabelianGeometry.Foundations.Statements.BaseChange.SumsInFreeVariables
+import Gln.AnabelianGeometry.Foundations.Statements.CuspFormsGLn.HoweMean
+namespace PadicSections.G.FunctionFieldLanglands.B2
+def HeckeRelationImplications : Prop := (Lo.ZMu → OrbitSumCombinatorics.SubspaceSumOverFiniteField → G1 → LocalZetaHeckeIdentity → ConstantExtensionBaseChange.TwoPlaceOperatorRelation) ∧ (Lo.ZMu → OrbitSumCombinatorics.SubspaceSumOverFiniteField → G1 → B0 → C0 → F1 → ConstantTermHeckeFormula → ConstantExtensionBaseChange.TwoPlaceOperatorRelation → ConstantExtensionBaseChange.LegRelationFirstReduction) ∧ (DoubleCosetMass.MassHeckeAdjoint → G0 → FiniteCuspDataOfLevel → CuspFormDualInvolution → CuspFormTwistsAndAdjoints → ConstantExtensionBaseChange.TwoPlaceOperatorRelation → ConstantExtensionBaseChange.LegRelationSecondReduction) ∧
+  (G0 → RiemannRochForAdelicFamily → ConstantExtensionBaseChange.RiemannRochDualLattice) ∧ (G1 → ScL → HoweMeanOnPartOfBadSet → ConstantExtensionBaseChange.HoweIwahoriTypeLine) ∧ (RankinSelbergForAll → HOrth2 → ChartPointsAndPlaces → ConstantExtensionBaseChange.CuspidalStrongMultiplicityOne) ∧ (G1 → ConstantExtensionBaseChange.E0 → ConstantExtensionBaseChange.ClosureApproximationDescent → ConstantExtensionBaseChange.WeightDataExistence)
+end PadicSections.G.FunctionFieldLanglands.B2

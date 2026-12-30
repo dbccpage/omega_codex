@@ -1,0 +1,3 @@
+import Gln.Functoriality.SmallRank.ClassFieldTheory.Reciprocity.Chebotarev
+import Gln.Functoriality.SmallRank.ClassFieldTheory.Reciprocity.HasseNormTensor
+theorem ClassFieldsTheory.hasseNorm : DefiniteUnitaryGroup.HasseNorm := ClassFieldsTheory.hasseNormI ClassFieldsTheory.secondInequality_holds

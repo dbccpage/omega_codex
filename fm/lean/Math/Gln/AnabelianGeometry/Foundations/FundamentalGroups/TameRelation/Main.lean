@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameRelation.FromKummerGenerator
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameRelation.ValuationInvariance
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameRelation.KummerResolvent
+
+namespace PadicSections
+namespace G
+
+theorem kummerTameRelation_holds : KummerTameRelation :=
+  kummerTameRelation_of_kummerGenerator constantCharacterHasKummerGenerator_holds decompositionPreservesValuation_holds
+
+end G
+end PadicSections

@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.UniformAction.BasePoint
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.UniformAction.PointOperator
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.UniformAction.HomomorphismExtensionTrace
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.UniformAction.BasisExpansion
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.UniformAction.TransformationFormula
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.Eigenfunctions.EigenvalueSum
+
+namespace ProPGrothendieck.SurfaceGroupOuterActions
+theorem C.layerCohomology_holds : C.LayerCohomology := C.layerCohomology_of_basisDualToPoints C.basisDualToPoints_holds
+theorem fh_of_wh_of_se_of_ww_of_nf : RelativeSenInput → SenTheoryOnInertia → WW → NoFixedCyclicClass → SurfaceActionLimitTower.OpenImageImpliesWeights := fun wh se ww nf => C.limit_tower_property_of_base_point (C.fp_of wh) C.layerCohomology_holds C.invariantHomomorphismsExtend_holds (C.senEigenvectors_of_senTheoryOnInertia se) se ww nf
+end ProPGrothendieck.SurfaceGroupOuterActions

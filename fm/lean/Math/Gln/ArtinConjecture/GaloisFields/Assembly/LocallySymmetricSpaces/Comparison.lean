@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.FundamentalChain.EigenclassDecomposition
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.ShuffleComparison.Main
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.CoefficientSystems.PolynomialMatching
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianCocycle.Convergence
+import Gln.ArtinConjecture.GaloisFields.Assembly.LocallySymmetricSpaces.ComparisonHomotopy
+set_option autoImplicit false
+
+theorem ArtinGalois.FundamentalChainEigenclass.comp_holds : ArtinGalois.FundamentalChainEigenclass.Comp :=
+  ArtinGalois.GaussianShuffleComparison.shuffleComparison_holds ArtinGalois.GaussianShuffleComparison.repMatch_holds ArtinGalois.GaussianShuffleComparison.gaussConv_holds ArtinGalois.GaussianShuffleComparison.compHom_holds

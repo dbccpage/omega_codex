@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MetabelianQuotients.Assembly.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MetabelianQuotients.GluingLevelMaps
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MetabelianQuotients.Assembly.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MetabelianQuotients.CurveModuloSecondDerived
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MetabelianQuotients.Lemmas.Part05
+
+namespace ProPGrothendieck.MetabelianQuotients
+theorem closedFieldGroupFirstProperty_holds : closedFieldGroupFirstProperty := closedFieldGroupFirstProperty_of_properties twoClosedFieldsFirstProperty_holds compactGroupSeventhProperty_holds
+theorem closedFieldGroupThirdProperty_holds : closedFieldGroupThirdProperty := ex_of compactGroupEighthProperty_holds tw_main closedFieldGroupFirstProperty_holds closedFieldGroupSecondProperty_holds twoClosedFieldsFirstProperty_holds towerGroupProPFinitelyGenerated_holds
+theorem metabelian_M3 : M3 := m3_of sourceTargetTowersExist_holds closedFieldGroupThirdProperty_holds closedFieldGroupFirstProperty_holds towerGroupProPFinitelyGenerated_holds
+theorem all_field_and_group_properties : metabelianPropertyAllPrimes ∧ allCocycleModuloGivesClass ∧ allMetabelianClasses ∧ padicFunctionFieldFirstProperty ∧ aFE ∧ padicFunctionFieldSecondProperty ∧ aFF ∧ aRG ∧ compactGroupSixthProperty ∧ compactGroupSeventhProperty ∧ compactGroupEighthProperty ∧ aTW ∧ closedFieldGroupFirstProperty ∧ twoClosedFieldsFirstProperty ∧ twoClosedFieldsSecondProperty ∧ closedFieldGroupSecondProperty ∧ closedFieldGroupThirdProperty :=
+  ⟨fun p _ => profiniteGroupLemma_holds p, fun p _ => cocycleModuloGivesClass_holds p, aMAT_holds, padicFunctionFieldFirstProperty_holds, aFE_holds, padicFunctionFieldSecondProperty_holds, metabelianLemma_main, weight_one_forms_give_regular_forms, compactGroupSixthProperty_holds, compactGroupSeventhProperty_holds, compactGroupEighthProperty_holds, tw_main, closedFieldGroupFirstProperty_holds,
+    twoClosedFieldsFirstProperty_holds, sz_main, closedFieldGroupSecondProperty_holds, closedFieldGroupThirdProperty_holds⟩
+theorem metabelian_quotients_three_statements : M1 ∧ M2 ∧ M3 := ⟨m1_holds₂, m2_holds₂, metabelian_M3⟩
+theorem metabelian_member : Mem := mem_holds₂
+end ProPGrothendieck.MetabelianQuotients

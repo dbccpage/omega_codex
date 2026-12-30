@@ -1,0 +1,24 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.UnramifiedEigencharacters.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspidalInertia.Conjugation
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspidalInertia.Finiteness
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspidalInertia.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspidalInertia.InertiaUnionClosed
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.UnramifiedCharacterLifting.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenericTower.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerLayers.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerLayers.FrobeniusOnCanonicalGenerator
+
+namespace PadicSections
+namespace G
+
+theorem twCuspCor_close : FrobeniusEigenMemInertia :=
+  cusp_corollary_of_unramified_chars (unramified_chars_finite_of_kummer (towerKummerTheory_of_layerTowerEqTower twLayer)) unramified_eigenchar_card_dvd frobenius_conj_homeomorph unramified_char_lifting
+    inertia_union_outside_closed
+
+theorem twCusp_close (hSep : InertiaGroupsSeparated) : MatchPreservesCuspInertia :=
+  cusp_lemma_of_unramified_chars (twFrobCan canonical_inertia_generators) hSep (unramified_chars_finite_of_kummer (towerKummerTheory_of_layerTowerEqTower twLayer)) unramified_eigenchar_card_dvd
+    frobenius_conj_homeomorph unramified_char_lifting inertia_union_outside_closed
+
+end G
+end PadicSections

@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16767. Recovered claim (low value): non_abelian_braid_codebase_word_ordering_and_yang_baxter_audit: Non-abelian SL(2, Z) braid representation, Yang-Baxter invariance & surcharge floor law: - Under the 3-strand braid generators `σ1 = [[1, 1], [0, 1]]` and `σ2 = [[1, 0], [-1, 1]]`, the Yang-Baxter words `σ1 σ2 σ1` and `σ2 σ1 σ2` both ev Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5538. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.non_abelian_braid_codebase_word_ordering_and_yang_baxter_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "954f67b3940479ca8181cc287c5b193e1b84300a43322da1299a8f313c89aa9c",
+  "statement": "Discharged by DER-16767. Recovered claim (low value): non_abelian_braid_codebase_word_ordering_and_yang_baxter_audit: Non-abelian SL(2, Z) braid representation, Yang-Baxter invariance & surcharge floor law: - Under the 3-strand braid generators `σ1 = [[1, 1], [0, 1]]` and `σ2 = [[1, 0], [-1, 1]]`, the Yang-Baxter words `σ1 σ2 σ1` and `σ2 σ1 σ2` both ev Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5538. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.non_abelian_braid_codebase_word_ordering_and_yang_baxter_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "210fbcae6b8c4bfc371d54afc62f343d34504196a74c2f19d0acbe6f66ccfe45",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

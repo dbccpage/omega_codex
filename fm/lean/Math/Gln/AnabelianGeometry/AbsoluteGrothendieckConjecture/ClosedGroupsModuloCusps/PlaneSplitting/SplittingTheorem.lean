@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.PlaneSplitting.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.SkewSaturation.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.SkewSaturation.EigenvectorDescent
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.SmallPolynomials.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.NoPole.Main
+
+namespace AbsoluteGrothendieck.ClosedSurfaceClasses.PlaneSplitting
+variable (p : ℕ) [Fact p.Prime]
+
+theorem planeSplittingImplication_holds : PlaneSplittingImplication p := planeSplittingImplication_of (SkewSaturation.skew_saturation_holds p) (NoPoleWeightFiltration.no_pole_implication_holds p) (SmallPolynomials.pa2_main p) (SkewSaturation.sa_Diag p)
+
+end AbsoluteGrothendieck.ClosedSurfaceClasses.PlaneSplitting

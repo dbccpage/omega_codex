@@ -121,10 +121,10 @@
     "N20",
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In ../../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean, discharges OWE-9504 in Lean 4.33 core: constructs n x n matrices over Q(i) with conjugate transpose meeting the StarAlg terms of DER-11507, establishes trivial kernel of I + i s H for every self-adjoint H and rational half-step s via v* v + i s v* H v = 0, builds a constructive Gauss-Jordan two-sided inverse over Q(i), and checks unitary Cayley evolution U = (I - i s H)(I + i s H)^(-1) against first-order Euler norm growth.",
-  "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",
+  "statement_sha256": "ac3e25f42253626b0a40e55cef4afdb526a6bd62014d083f8ac643d2e647f535",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {
@@ -157,7 +157,7 @@
   ],
   "taxonomy_review": {
     "rationale": "Self-adjointness gives a trivial resolvent kernel. Gauss-Jordan yields the two-sided inverse and the Cayley transform satisfies the required unitary identities.",
-    "reviewed_statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",
+    "reviewed_statement_sha256": "ac3e25f42253626b0a40e55cef4afdb526a6bd62014d083f8ac643d2e647f535",
     "slug": "constructive-rational-complex-resolvent-inverse-and-unitary-cayley-step",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

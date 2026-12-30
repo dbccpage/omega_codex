@@ -1,0 +1,23 @@
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.GoodReductionIsogeny
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.CompletionIntegralClosure
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.UnramifiedExtension
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.DivisionField
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.TorsionInjectivity
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.HenselianCase
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.AmpleLineBundle
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.AmplenessSpecialisation
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.GlobalGeneration
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.FiniteMapOfSections
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.RationalSections
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.NormalisationBaseChange
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.Patching
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.NeronOggShafarevich.AbelianSchemeDescent
+
+set_option autoImplicit false
+
+namespace AbelianMotives.ClassicalResults₂.NeronOggShafarevich₂
+
+theorem result : Result :=
+  result_of (hard_of complete (split etale) (hensel inject) ample special generate finite rational (patch (normal integral)) group)
+
+end AbelianMotives.ClassicalResults₂.NeronOggShafarevich₂

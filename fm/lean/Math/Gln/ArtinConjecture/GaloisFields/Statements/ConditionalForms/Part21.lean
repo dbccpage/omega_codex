@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralMembers.ConjugateSelfDual
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FlickerPeriods.Statement
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def PeriodConjSelfDualOfSmoothness : Prop := ArtinGalois.AutomorphicHeckeAnalysis.FlickerPeriodPieces.XBr → ArtinGalois.AutomorphicHeckeAnalysis.FlickerPeriodPieces.XSm → ArtinGalois.AutomorphicHeckeAnalysis.Cd.ConjugateSelfDualOfPeriodOfInputs
+end ArtinGalois.ConditionalImplications

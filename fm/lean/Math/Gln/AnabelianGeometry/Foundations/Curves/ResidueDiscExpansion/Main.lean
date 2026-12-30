@@ -1,0 +1,30 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.EqualCharacteristicStatements
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.UniformizerZero
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.Constants
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.DifferenceQuotient
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.TaylorExpansion
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.DivisibilityByConstants
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.CoefficientReduction
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.ValueAsSum
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.PointWithValue
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace K
+
+open PadicSections.K
+
+open PadicSections.B PadicSections.V
+
+theorem residueDiscExpansion_of_places_of_units (hRP : Api_RedPlace5G.{0}) (hRU : Api_RedUnit5G.{0}) : Api_Disc5G.{0} :=
+  residueDiscExpansion_of_clauses hRP (discUnitReductionVanishing_of_reductionOfUnits hRU) constantsMemDiscRing_holds (discRingDivisionByParameter_of_unitReductionVanishing (discUnitReductionVanishing_of_reductionOfUnits hRU))
+    uniformizerExpansionIntegral_holds (discExpansionIsometry_of_unitReductionVanishing (discUnitReductionVanishing_of_reductionOfUnits hRU) constantsMemDiscRing_holds) discExpansionReduction_holds
+    (discExpansionValues_of_unitReductionVanishing (discUnitReductionVanishing_of_reductionOfUnits hRU)) (discPointsBijMaximalIdeal_of_unitReductionVanishing (discUnitReductionVanishing_of_reductionOfUnits hRU))
+
+end K
+end G
+end PadicSections

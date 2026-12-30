@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceWeights.OrthogonalProcyclicFiniteness.SymmetricForm.Existence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceWeights.OrthogonalProcyclicFiniteness.FreeActions.TransferVanishing
+
+namespace AbsoluteGrothendieck.ProcyclicUniformWeights.OrthogonalProcyclicFiniteness₂
+variable (p : ℕ) [Fact p.Prime]
+
+theorem existsSymmetricSplittingForm_holds : existsSymmetricSplittingForm p := existsSymmetricSplittingForm_of_V0 p (AbsoluteGrothendieck.ProcyclicUniformWeights.FreeActionCrossedMaps.fr_V0s p)
+
+theorem symmetricSplitting_holds : existsEquivariantProduct p := productSplitting_of_existsSymmetricSplittingForm p (existsSymmetricSplittingForm_holds p)
+end AbsoluteGrothendieck.ProcyclicUniformWeights.OrthogonalProcyclicFiniteness₂

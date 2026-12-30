@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.VerticalStripBounds.RamifiedPlacesSupport
+import Gln.ArtinConjecture.GaloisFields.LocalFields.WeilDeligneConductors.FiniteInertialTypes
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGalois.RamifiedPlacesTop.ramifiedPlacesAssembly_holds : ArtinGalois.RamifiedPlacesTop.RamifiedPlacesAssembly :=
+  ArtinGaloisProofs.ConductorSupportAssembly.top ArtinGalois.InertialTypesFiniteConductor.inertFinC_holds

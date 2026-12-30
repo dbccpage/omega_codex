@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.Foundations.Curves.GenericPoints.NoBasePoint
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldLFunctionRoots₂
+
+theorem picZeroDivisibleReduction_holds : PicardDivisibilityImplication := picardDivisibilityImplication_of_avoidsBaseLocus independentPointAvoidsBaseLocus_holds
+
+end FunctionFieldLFunctionRoots₂
+end G
+end PadicSections

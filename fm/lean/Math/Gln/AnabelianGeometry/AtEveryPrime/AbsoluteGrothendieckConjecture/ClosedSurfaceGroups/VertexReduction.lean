@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.VertexReduction
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPTrees.Assembly.Reduction
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CuspSections.Assembly.VertexStep
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.InertiaReduction
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.GraphOfGroupsReduction
+
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroups
+open AbsoluteGrothendieck.ProPTreeDecomposition AbsoluteGrothendieck.ProPTreeDecomposition.Top
+variable (p : ℕ) [Fact p.Prime]
+
+theorem stableClassGraphOfGroups_of_vertexGroups_atEveryPrime (hV : VertexGroupsMarkedByEdgesAtEveryPrime p) : StableClassGraphOfGroupsAtEveryPrime p :=
+  stableClassGraphOfGroups_of_tree_properties_atEveryPrime p (existsTreeNoPartCoboundary_holds p) (EffectiveTreeProperty.tr_reps_main p) hV (EffectiveTreeProperty.tr_conn_main p) (EffectiveTreeProperty.tr_pert_main p)
+    (fixesTwoVerticesFixesEdge_holds p) (nearOneKeepsStabilisers_holds p) (crossingHomNeZero_holds p)
+
+theorem conditionDAtCuspsGaloisExtension_of_vertexGroups_atEveryPrime (hV : VertexGroupsMarkedByEdgesAtEveryPrime p) : ConditionDOfWAtCuspsGaloisGroupExtensionAtEveryPrime p :=
+  conditionDAtCuspsGaloisExtension_of_cusps_atEveryPrime p (AbsoluteGrothendieck.TruncatedMagnusSeries.Top.conditionDOfWAtCusps_of_vertexTheorem_atEveryPrime p (z1v_of_atEveryPrime p (graphOfGroupsPairedFlags_of_vertexGroupsMarkedByEdges_atEveryPrime p hV)))
+
+end AbsoluteGrothendieck.ClosedSurfaceGroups

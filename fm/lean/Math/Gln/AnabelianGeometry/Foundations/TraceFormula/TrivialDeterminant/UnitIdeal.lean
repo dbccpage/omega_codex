@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TrivialDeterminant.UnitIdealReduction
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TrivialDeterminant.PlaceSeparation
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TrivialDeterminant.MaximalIdealCentre
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem frobeniusDifferencesSpanTop_holds : FrobeniusDifferencesSpanTop :=
+  frobeniusDifferencesSpanTop_of_separation regularOff_separates_places (maximalIdeal_le_place_of_separation regularOff_separates_places)
+
+end G
+end PadicSections
