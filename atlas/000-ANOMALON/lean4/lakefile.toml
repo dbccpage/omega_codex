@@ -1,0 +1,12 @@
+name = "AnomalonV000"
+version = "0.1.0"
+defaultTargets = ["AnomalonV000"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "AnomalonV000"
+srcDir = "."
+roots = ["AnomalonV000", "Core", "Acquisition", "DirectedAdversarialRepair", "GenerativeAndConservative", "ContextualRewritingAndTapes", "CertifiedLearning", "OperadsAndAntibodies", "StructuralRecognition", "CompositionalGeneration", "TreewidthGluing", "SeparatorPruning", "InfiniteFixedPoints", "BeliefSynthesis", "SequentialTreg", "CorpusTailAndChannel", "SemiThueCM28", "GeneralRepairAndGames", "GeneralGlobalization", "ObstructionRealization", "CrossDerivationSynthesis"]
+globs = ["AnomalonV000", "Core", "Acquisition", "DirectedAdversarialRepair", "GenerativeAndConservative", "ContextualRewritingAndTapes", "CertifiedLearning", "OperadsAndAntibodies", "StructuralRecognition", "CompositionalGeneration", "TreewidthGluing", "SeparatorPruning", "InfiniteFixedPoints", "BeliefSynthesis", "SequentialTreg", "CorpusTailAndChannel", "SemiThueCM28", "GeneralRepairAndGames", "GeneralGlobalization", "ObstructionRealization", "CrossDerivationSynthesis"]

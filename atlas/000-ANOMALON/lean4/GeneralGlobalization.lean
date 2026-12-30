@@ -1,5 +1,5 @@
-import AnomalonV000.Core
-import AnomalonV000.TreewidthGluing
+import Core
+import TreewidthGluing
 
 set_option autoImplicit false
 

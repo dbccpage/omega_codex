@@ -1,8 +1,8 @@
-import AnomalonV000.Core
-import AnomalonV000.Acquisition
-import AnomalonV000.GeneralRepairAndGames
-import AnomalonV000.GeneralGlobalization
-import AnomalonV000.ObstructionRealization
+import Core
+import Acquisition
+import GeneralRepairAndGames
+import GeneralGlobalization
+import ObstructionRealization
 
 set_option autoImplicit false
 

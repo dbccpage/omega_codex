@@ -1,23 +1,23 @@
-import AnomalonV000.Core
-import AnomalonV000.Acquisition
-import AnomalonV000.DirectedAdversarialRepair
-import AnomalonV000.GenerativeAndConservative
-import AnomalonV000.ContextualRewritingAndTapes
-import AnomalonV000.CertifiedLearning
-import AnomalonV000.OperadsAndAntibodies
-import AnomalonV000.StructuralRecognition
-import AnomalonV000.CompositionalGeneration
-import AnomalonV000.TreewidthGluing
-import AnomalonV000.SeparatorPruning
-import AnomalonV000.InfiniteFixedPoints
-import AnomalonV000.BeliefSynthesis
-import AnomalonV000.SequentialTreg
-import AnomalonV000.CorpusTailAndChannel
-import AnomalonV000.SemiThueCM28
-import AnomalonV000.GeneralRepairAndGames
-import AnomalonV000.GeneralGlobalization
-import AnomalonV000.ObstructionRealization
-import AnomalonV000.CrossDerivationSynthesis
+import Core
+import Acquisition
+import DirectedAdversarialRepair
+import GenerativeAndConservative
+import ContextualRewritingAndTapes
+import CertifiedLearning
+import OperadsAndAntibodies
+import StructuralRecognition
+import CompositionalGeneration
+import TreewidthGluing
+import SeparatorPruning
+import InfiniteFixedPoints
+import BeliefSynthesis
+import SequentialTreg
+import CorpusTailAndChannel
+import SemiThueCM28
+import GeneralRepairAndGames
+import GeneralGlobalization
+import ObstructionRealization
+import CrossDerivationSynthesis
 
 /-!
 # AnomalonV000 Axiom Audit (v0.2.0)

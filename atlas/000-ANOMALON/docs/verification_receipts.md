@@ -1,7 +1,7 @@
 # Anomalon v000 Verification Receipts
 
 **AuthorityEffect:** None.
-**Package:** `atlas/000-ANOMALON/anomalon_v000/` (recorded runs used `experiments/.0_project_anomalon_codename_woland/anomalon_v000/`)
+**Package:** now `atlas/000-ANOMALON/lean4/`, modules without the `AnomalonV000.` prefix. Recorded runs below use the paths of their time, first `atlas/000-ANOMALON/anomalon_v000/` (recorded runs used `experiments/.0_project_anomalon_codename_woland/anomalon_v000/`)
 **Branch:** `anomalon/v000-formalization`
 **Base pass-1 commit:** `cadf195c021cbc5bb5897ba9043978b64ba6c294` (2026-12-28)
 **Rust companion crate:** Deferred per user instruction (`skip rust code for now`); no `code/` crate created or executed in this pass.

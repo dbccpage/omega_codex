@@ -1,6 +1,6 @@
-import AnomalonV000.Core
-import AnomalonV000.DirectedAdversarialRepair
-import AnomalonV000.InfiniteFixedPoints
+import Core
+import DirectedAdversarialRepair
+import InfiniteFixedPoints
 
 set_option autoImplicit false
 

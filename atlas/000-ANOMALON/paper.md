@@ -99,9 +99,9 @@ being given it, is open ([ANM-112](paper_claim_ledger.md#anm-112) ‡).
 | Draft or open | 2 |
 | Claims linked to the atlas and DAG | 45 |
 
-19 Lean files in [anomalon_v000/lean](anomalon_v000/lean) do not compile: all 18
+19 Lean files in [lean4](lean4) do not compile: all 18
 that import Mathlib, against Mathlib v4.35.0, and
-[OnlineMemory.lean](anomalon_v000/lean/OnlineMemory.lean). Some have pasted
+[OnlineMemory.lean](lean4/OnlineMemory.lean). Some have pasted
 copies or end mid-statement. Their theorem counts are not evidence.
 
 ## Open work
@@ -118,9 +118,9 @@ Its section numbers are kept, and its build counts are those recorded at the tim
 
 ### 1. Terms, Scope, and Summary
 
-Results in this document hold only on explicit **terms**: the carrier types, predicate assumptions, transition signatures, and exact rational arithmetic declared in `anomalon_v000/lean/AnomalonV000/`. No claim extends beyond its Lean 4.35.0 statement or implies empirical properties of physical systems or trained language models.
+Results in this document hold only on explicit **terms**: the carrier types, predicate assumptions, transition signatures, and exact rational arithmetic declared in `lean4/`. No claim extends beyond its Lean 4.35.0 statement or implies empirical properties of physical systems or trained language models.
 
-The initial formalization performed four operations on the Anomalon Foundations corpus ([foundation question](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v0.1.md), [foundations v2](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v2.md), [foundations v3](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v3.md)) and the committed pass-1 artifact (`anomalon_v000/lean/001_monotone_acquisition.lean`, commit `cadf195c02`):
+The initial formalization performed four operations on the Anomalon Foundations corpus ([foundation question](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v0.1.md), [foundations v2](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v2.md), [foundations v3](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v3.md)) and the committed pass-1 artifact (`lean4/001_monotone_acquisition.lean`, commit `cadf195c02`):
 
 1. **Audits pass-1 independently**, recording 5 elaboration errors, 4 `sorryAx`-polluted theorems, and 7 Mathlib duplications without mutating the historical pass-1 files.
 2. **Deduplicates against canonical Aleph owners** in `fm/lean/Aleph/` instead of re-formalizing existing obstruction, refinement, and custody lemmas.
@@ -139,7 +139,7 @@ The initial formalization performed four operations on the Anomalon Foundations 
 
 #### 2.1 Committed Pass-1 Retrieval and Audit (`task-117`)
 
-No standalone "Antigravity" branch existed locally or on `origin`. The committed pass-1 work resides in commit `cadf195c021cbc5bb5897ba9043978b64ba6c294` (ancestor of `3530d12362`) as `001_monotone_acquisition.{lean,md}`, preserved untouched under `anomalon_v000/lean/`.
+No standalone "Antigravity" branch existed locally or on `origin`. The committed pass-1 work resides in commit `cadf195c021cbc5bb5897ba9043978b64ba6c294` (ancestor of `3530d12362`) as `001_monotone_acquisition.{lean,md}`, preserved untouched under `lean4/`.
 
 Evaluating the untouched file with monolithic `import Mathlib` timed out past 60s (`task-64`). Checking a scratch copy with narrowed imports (`Mathlib.Data.Finset.Powerset`, `Mathlib.Data.Fintype.Basic`, `Mathlib.Tactic.ByContra`) against cached Mathlib `v4.36.0` exited `1` with 5 elaboration errors:
 
@@ -155,12 +155,12 @@ Those 5 errors caused `sorryAx` to appear on `minimal_edges_of_hitting_represent
 
 Pass-1 redefined 7 items already present in Mathlib (`ProperSubset`, `UpwardClosed`, `Intersects`, `AreDisjoint`, `IsClutter`, copy-pasted `exists_max_card`/`exists_min_card`, and `univ_sdiff_sdiff_cancel`). Rather than pulling monolithic Mathlib into `AnomalonV000`, `Core.lean` implements a compact, executable `Init`-only `BitSet n` library with one parametric `exists_extremal_list`.
 
-Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, `Aleph.Refinement`, `Aleph.Discovery.Pfp.{FutureTable,OperadicInterface,DetectorCustody}`, `AlephCore.{TwoRulesObstructionAlgebra,RepairMinimality,OperadAndLocalBounds,ExecutableObstructionSearch}`, `Anomalon.Interaction`) are cross-referenced in `anomalon_v000/docs/coverage_ledger.md` §4 rather than duplicated.
+Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, `Aleph.Refinement`, `Aleph.Discovery.Pfp.{FutureTable,OperadicInterface,DetectorCustody}`, `AlephCore.{TwoRulesObstructionAlgebra,RepairMinimality,OperadAndLocalBounds,ExecutableObstructionSearch}`, `Anomalon.Interaction`) are cross-referenced in `docs/coverage_ledger.md` §4 rather than duplicated.
 
 
 ### 3. Compressed Shared Core (`AnomalonV000.Core`)
 
-`anomalon_v000/lean/AnomalonV000/Core.lean` (558 lines) supplies four shared primitives reused across the remaining eight modules:
+`lean4/Core.lean` (558 lines) supplies four shared primitives reused across the remaining eight modules:
 
 - **Finite subsets (`BitSet n := Fin n → Bool`):** Boolean operations, `card`, `weight`, exhaustive `allSubsets` with `mem_allSubsets`, decidable predicates (`eqb`, `subsetb`, `disjointb`, `intersectsb`), and strict cardinality/weight descent lemmas (`card_lt_of_ssubset`, `weight_lt_of_ssubset_pos`).
 - **Parametric extrema:** `exists_extremal_list`, specialized to `exists_max_key` and `exists_min_key`, replacing duplicate cardinality maximization/minimization proofs.
@@ -170,7 +170,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 4. Acquisition, Hitting-Set Duality, and Bipolar Envelopes (`AnomalonV000.Acquisition`)
 
-`anomalon_v000/lean/AnomalonV000/Acquisition.lean` (841 lines) repairs all pass-1 `F305` theorems with zero `sorryAx` and adds:
+`lean4/Acquisition.lean` (841 lines) repairs all pass-1 `F305` theorems with zero `sorryAx` and adds:
 
 - **Constructive existence:** `exists_maximal_infeasible_superset_dec` removes `Classical.choice` (`[propext, Quot.sound]`).
 - **Executable obstruction and CEGAR-HS routines (`F306`):** `execObstructions` (`execObstructions_iff`), `execMinCostHittingSet` (`execMinCostHittingSet_some_optimal`, `execMinCostHittingSet_none_iff`), `execCegarHS` (`execCegarHS_some_optimal`), and `cegar_strict_progress`.
@@ -180,7 +180,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 5. Directed, Protected, Resource-Bounded, and Adversarial Repair (`AnomalonV000.DirectedAdversarialRepair`)
 
-`anomalon_v000/lean/AnomalonV000/DirectedAdversarialRepair.lean` (594 lines) instantiates `lfpFin` on finite directed graphs and two-player games:
+`lean4/DirectedAdversarialRepair.lean` (594 lines) instantiates `lfpFin` on finite directed graphs and two-player games:
 
 - **Protected reachability lattice (`F313`, `F320`, `F340`):** `reachProtected` and `backReachProtected` yield `protected_reach_certificate_iff`, interval bracketing `protCert_bracket`, union/intersection closure, and countermodel `f340_interval_not_all_certs` (not every set inside `[I_min, I_max]` is a valid certificate).
 - **Protected capability acquisition (`F315`, `F316`):** `capReachable_upward` and `protected_acquisition_iff_hits_cuts`.
@@ -190,7 +190,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 6. Generative Closure and Conservative Extension (`AnomalonV000.GenerativeAndConservative`)
 
-`anomalon_v000/lean/AnomalonV000/GenerativeAndConservative.lean` (343 lines) models finite hypergraph operator closure and conservative lifting:
+`lean4/GenerativeAndConservative.lean` (343 lines) models finite hypergraph operator closure and conservative lifting:
 
 - **Generative closure (`F353`, `F365`–`F367`, `CM43`):** `FinOp`, `genClosure` (via `lfpFin`), `invariant_escape_iff`, `maximal_invariant_reduction`, `protected_gen_orderConvex`, plus countermodels `cm43_binary_escape_not_antitone` and `f366_reachable_protection_not_universal`.
 - **Conservative extension (`F355`, `F371`, `F383`, `F386`, `F387`, `F392`):** `strong_conservative_lift_word`, zero-axiom `conservative_exactness_obstruction`, exact `QFrac` lower bound `quantitative_conservative_lift_bound`, zero-axiom `model_conservative_obstruction_persists`, `forward_only_lift_phantom_countermodel`, and `atomic_macro_bypass_countermodel`.
@@ -198,7 +198,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 7. Contextual Rewriting and DDC Tape Semantics (`AnomalonV000.ContextualRewritingAndTapes`)
 
-`anomalon_v000/lean/AnomalonV000/ContextualRewritingAndTapes.lean` (376 lines) separates local observation equality from context-stable tape equivalence:
+`lean4/ContextualRewritingAndTapes.lean` (376 lines) separates local observation equality from context-stable tape equivalence:
 
 - **Congruence adjunction (`F318-S6`, `F336`, `F337`, `F346`, `F360`, `F361`):** zero-axiom `lemma_s6_contradiction`, `congInterior` and `congClosure` adjunctions (`congClosure_left_adjoint`, `congInterior_right_adjoint`, `cong_fixed_iff`), `restrictedKernel_isCong_iff`, `f361_non_concat_closed_still_cong`, and `f337_witness_refinement_nonunique`.
 - **Future observation equivalence (`F388`, `F389`):** `f388_future_observation_obstruction`, `futureObsEq_equiv`, `futureObsEq_step_preserved`, and the strengthened Myhill–Nerode coarseness theorem `futureObsEq_coarsest` (via `runObs_factor`).
@@ -207,7 +207,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 8. Certified Learning and Grounded Revision (`AnomalonV000.CertifiedLearning`)
 
-`anomalon_v000/lean/AnomalonV000/CertifiedLearning.lean` (270 lines) models monotone knowledge accumulation and non-circular justification withdrawal:
+`lean4/CertifiedLearning.lean` (270 lines) models monotone knowledge accumulation and non-circular justification withdrawal:
 
 - **Knowledge lattice and bounds (`F424`–`F426`, `F431`, `F445`, `F452`):** `SoundKnowledge` bijection (`toClassified_ofClassified`, `ofClassified_toClassified`), `unknown_shrinks`, `unknown_empty_iff_complete`, `finite_learning_bound` (`card(known_0) + k ≤ n`), and zero-axiom `uncommitted_join_exists_iff`.
 - **Certified invariants and transfer separations (`F427`, `F449`, `F450`, `F453`, `F454`):** strengthened `certified_transition_invariant` over inductive reflexive-transitive closure `RStar` (zero axioms), `particular_transfer_sound_iff`, `particular_succeeds_universal_fails`, `transport_nonunique_not_conflict`, and `structural_validity_not_historical_fidelity`.
@@ -216,7 +216,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 9. Operad Applicability and Antibody Scope (`AnomalonV000.OperadsAndAntibodies`)
 
-`anomalon_v000/lean/AnomalonV000/OperadsAndAntibodies.lean` (252 lines) formalizes precondition non-uniqueness, type-guarded grafting, and scoped antibodies:
+`lean4/OperadsAndAntibodies.lean` (252 lines) formalizes precondition non-uniqueness, type-guarded grafting, and scoped antibodies:
 
 - **Weakest preconditions (`F420`):** zero-axiom `unique_weakest_pre_iff` and `Fin 3` countermodel `f420_no_unique_weakest_pre`.
 - **Type-guarded coloured multicategories (`F501`, `CM33`(a)):** `ColouredMulticat` guards slot colour matching via `cs[i]? = some c` (addressing the `CM33`(a) defect noted in foundations v3). Extending with `WithNull` and two-sided ideals yields `quot_left_ideal_absorbs`, `quot_right_ideal_absorbs`, executable `quotExec_graft_comm_left`, and `concrete_taint_absorbs`.
@@ -225,7 +225,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 10. Structural Recognition (`AnomalonV000.StructuralRecognition`)
 
-`anomalon_v000/lean/AnomalonV000/StructuralRecognition.lean` (299 lines) treats symmetry hierarchies, query complexity, dispatch adequacy, and exact channel break-even arithmetic:
+`lean4/StructuralRecognition.lean` (299 lines) treats symmetry hierarchies, query complexity, dispatch adequacy, and exact channel break-even arithmetic:
 
 - **Solution shapes and symmetry (`F482`, `F493`, `F494`, `CM22`):** `SolutionShape`, `transportShape`, `transitive_aut_preserves_invariant`, and `cm22_cyclic_transitive_not_full_sym` on `Fin 3`.
 - **Query lower bound (`F485`):** `f485_query_lower_bound` shows in this model that any exact deterministic `BitQueryTree n` for `OR_n` inspects at least `n` bits on the all-zero input.
@@ -235,7 +235,7 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 11. Compositional Solution Generation (`AnomalonV000.CompositionalGeneration`)
 
-`anomalon_v000/lean/AnomalonV000/CompositionalGeneration.lean` (311 lines) covers bilateral reductions, tree gluing, summary insufficiency, and generator divergence:
+`lean4/CompositionalGeneration.lean` (311 lines) covers bilateral reductions, tree gluing, summary insufficiency, and generator divergence:
 
 - **Bilateral reductions (`F488`, `F500`):** `BilateralReduction.comp` preserves both solutions and obstructions; `forward_only_fails_obs_reflection` separates forward-only transfer.
 - **Acyclic tree gluing (`F503`, `F492`, `CM29`):** mutually inductive `ValidAssign`/`ValidChildren`, executable `glueTree`, soundness theorem `arcConsistent_glueTree_valid`, and 3-cycle pairwise-consistent countermodel `cm29_three_cycle_h1_obstruction`.
@@ -245,18 +245,18 @@ Canonical upstream owners verified under `fm/lean/Aleph/` (`Aleph.Obstruction`, 
 
 ### 12. Verification Receipts and Deferred Rust Note
 
-The [verification receipts](anomalon_v000/docs/verification_receipts.md) preserve the v0.1.0 transcripts and record the current v0.2.0 verification. The original pass used the following commands and results.
+The [verification receipts](docs/verification_receipts.md) preserve the v0.1.0 transcripts and record the current v0.2.0 verification. The original pass used the following commands and results.
 
 - `lean --version`: `Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)`.
 - `lake build`: exit `0`, `12` jobs, zero errors, zero warnings.
-- `lake env lean AnomalonV000/AxiomAudit.lean`: exit `0`, `141` declarations audited (`35` zero-axiom, `25` `[propext]`, `49` `[propext, Quot.sound]`, `32` `[propext, Classical.choice, Quot.sound]`, `0` `sorryAx`, `0` custom axioms).
+- `lake env lean AxiomAudit.lean`: exit `0`, `141` declarations audited (`35` zero-axiom, `25` `[propext]`, `49` `[propext, Quot.sound]`, `32` `[propext, Classical.choice, Quot.sound]`, `0` `sorryAx`, `0` custom axioms).
 - Forbidden-construct scan over `AnomalonV000.lean` and the 9 library modules: `0` code hits (`7` docstring/comment lines).
-- Companion offline Rust crate (`anomalon_v000/code/`, never created): **deferred** per user instruction (`skip rust code for now`).
+- Companion offline Rust crate (`code/` of the v000 package, never created): **deferred** per user instruction (`skip rust code for now`).
 
 
 ### 13. Coverage and Remaining Work
 
-The [coverage ledger](anomalon_v000/docs/coverage_ledger.md#5-coverage-and-open-gaps) records the proof, code, and evidence supporting each gap.
+The [coverage ledger](docs/coverage_ledger.md#5-coverage-and-open-gaps) records the proof, code, and evidence supporting each gap.
 
 - **GAP-01.** The offline Rust parity crate remains deferred.
 - **GAP-02.** Monotone operators on arbitrary powersets have least and greatest fixed points. The Kleene theorem requires preservation of ascending countable unions. The omega-iteration countermodel exhibits why that term is needed.
@@ -271,9 +271,8 @@ The [coverage ledger](anomalon_v000/docs/coverage_ledger.md#5-coverage-and-open-
 
 | Folder | Holds |
 |---|---|
-| [lean4](lean4/README.md) | New home for the Lean files, filled as claims are worked through |
 | [code](code/README.md), [docs](docs/README.md) | Code with its tests, and supporting documents |
-| [anomalon_v000](anomalon_v000/lean/AnomalonV000) | The first formalization: its Lean, [coverage ledger](anomalon_v000/docs/coverage_ledger.md) and [receipts](anomalon_v000/docs/verification_receipts.md) |
+| [lean4](lean4/README.md) | All Lean, including the first formalization; see its [coverage ledger](docs/coverage_ledger.md) and [receipts](docs/verification_receipts.md) |
 | [foundations/recovered_mathematics](foundations/recovered_mathematics/RECOVERY_REPORT.md) | Claims recovered from the discussions, with Lean |
 | [foundations/anomalon_aleph_alephir_lean](foundations/anomalon_aleph_alephir_lean) | Essays and merged source dumps, not audited here |
 | [foundations/to_review](foundations/to_review) | Drafts on carrying a correction |

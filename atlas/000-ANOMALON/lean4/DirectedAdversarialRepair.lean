@@ -1,5 +1,5 @@
-import AnomalonV000.Core
-import AnomalonV000.Acquisition
+import Core
+import Acquisition
 
 set_option autoImplicit false
 

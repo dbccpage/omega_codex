@@ -1,4 +1,4 @@
-import AnomalonV000.Core
+import Core
 
 set_option autoImplicit false
 

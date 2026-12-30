@@ -1,4 +1,4 @@
-import AnomalonV000.TreewidthGluing
+import TreewidthGluing
 
 /-! F503. Bottom-up separator support before top-down gluing.
 Tables can include dead rows. Failure concerns the supplied tables, so using it

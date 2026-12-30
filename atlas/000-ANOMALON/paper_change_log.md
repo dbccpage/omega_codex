@@ -2,6 +2,14 @@
 
 **AuthorityEffect:** None.
 
+## 1.2 (2026-12-30)
+
+**Moved.** All v000 Lean is now flat in [lean4](lean4/README.md), and the two
+v000 documents are in [docs](docs/README.md). `anomalon_v000/` is gone.
+Module imports lost the `AnomalonV000.` prefix; declaration names are unchanged.
+`lake build` passes (23 jobs) and the axiom audit shows no `sorryAx`. The 18
+Mathlib files and `OnlineMemory.lean` still do not compile.
+
 ## 1.1 (2026-12-30)
 
 **Merged.** The v000 paper, claim ledger and change log are folded into
