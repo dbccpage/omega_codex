@@ -15,6 +15,7 @@ families: [governance, cognitive-architecture, rop-monad, dialectic, woland, mim
 
 Woland handles software, research, cognitive work and teamwork. The paper
 review entrypoint (`omega-paper-review-swarm` / `rip-papers`) keeps its exception.
+`/woland paper <directory>` builds a [paper package](references/paper_build.md).
 
 Use `/woland <request>` in the current host. All 22 Retinue operators contribute
 with available tools. A persona selects a perspective; actual worker identity
@@ -29,7 +30,7 @@ Report missing roles honestly. Briefs and optional tools vary within this workfl
 Before starting work and before every worker spawn, read
 [/auto-learn](../auto-learn/SKILL.md), find relevant existing lessons and include
 their paths and limits in the worker brief. The actual worker reads them before
-acting; shared context is enough, with no new startup framework.
+acting; shared context is enough.
 
 After every outer run, including partial or failed work, invoke
 [/auto-oe-autop](../auto-oe-autop/SKILL.md) and `auto-learn` once: deduplicate
@@ -45,7 +46,7 @@ and applicable custody. The nine-stage maintenance runner is explicit.
 
 For substantive work, `/woland` and Python use the same coordinator in
 `omega_engine_woland.use_cases.teamwork`. The skill supplies the current IDE
-session's tools and judgment; it does not reimplement the stage sequence.
+session's tools and judgment; it does not reimplement the stages.
 
 1. Write the brief first ([brief guide](../../../omega_engine_woland/documentation/shared_teamwork.md#writing-the-brief-carried-over-from-teamwork-preview)):
    what, not how; every `--acceptance` checked; ask only on consequential ambiguity;
@@ -134,8 +135,8 @@ For arbitrary old repository files or intelligence, use
 [/woland-digests](../woland-digests/SKILL.md): read the actual sources, apply
 useful learning to existing owners and carry unresolved work into the next brief.
 The same coordinator and optional typed `intake`/`learn`/`start --brief` path remain
-available when explicit source-bound interchange is useful. Routine learning
-requires no new packet; detector activation retains its existing admission rules.
+available for explicit source-bound interchange. Routine learning requires no
+new packet; detector activation retains its existing admission rules.
 ## Original Challenge Work Through PFP
 
 For an original demo problem, use the shared `challenge` adapter instead of
@@ -293,8 +294,7 @@ checked against its own checker is `REFERENCE_SELF_CONSISTENT` or
 | Inspecting carrier, observer and operator architecture | [Four-layer operator architecture](references/four_layer_operator_architecture.md) |
 | Connecting the existing Blackrod or Panopticon interfaces | [Blackrod and Panopticon](references/blackrod_and_panopticon_interface.md) |
 
-Mathematical invariants in specialist references apply to their stated domain;
-they are not additional completion requirements for unrelated IDE tasks.
+Mathematical invariants in specialist references bind only their stated domain.
 
-Keep this file within 300 lines and 20 KB, UTF-8 without BOM. Detailed domain
-contracts stay in the existing references and executable implementations.
+Keep this file within 300 lines and 20 KB, UTF-8 without BOM. Detailed
+contracts stay in the references.

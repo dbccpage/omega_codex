@@ -1,3 +1,13 @@
+<!-- Working additions, 2026-12-30. Not a release. The version stays 0.13.0. The PDF, TeX, census, manifests and archive were not regenerated. -->
+
+# Working additions — 30 December 2026 (non-release)
+
+- Section 6.4: CHSH with a discarded and a retained error syndrome, with closed forms, a written optimality argument, branch enumeration and a receipt.
+- Section 7.4: one finite refinement instance, separately feasible and jointly infeasible, with a matching control and exact certificates. The checker module of ANA-011/001 is included with a pinned SHA-256, so the certificates replay from this package alone.
+- Section 13.2: the December 2026 many-copy results, with their premises and the reason each positive extension stays tied to its own behavior.
+- References [25] to [29]. Reference [25] was not read directly.
+- No Lean theorem was added and the theorem count is unchanged.
+
 # Version 0.13.0 — 24 October 2026
 
 - End-to-end Lean quantum unboundedness, including cyclic-profile assembly and general finite Clifford/Born realization.

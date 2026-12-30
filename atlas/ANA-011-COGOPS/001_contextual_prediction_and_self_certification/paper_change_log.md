@@ -1,3 +1,9 @@
+<!-- Working additions, 2026-12-30. Not a release. The PDF, TeX, censuses, manifests and archive were not regenerated. -->
+
+## Working additions — 2026-12-30 (non-release)
+
+Added Section 3.4 on what a causal report determines, with an exact replay of two finite pairs. Section 5.2 now points to the retained-syndrome CHSH receipt in ANA-011/003. Added reference 14. No Lean theorem, solver behavior or existing test changed.
+
 # Version 1.6.1 — 2026-10-22
 
 ## 1.7.0 — 2026-10-23

@@ -9,6 +9,13 @@
 **Status:** Canonical repository changelog
 **Date:** 2026-11-15
 
+## Deposit comparison and Lean scope (2026-12-30)
+
+Not a release. The manuscript, ledgers, manifests, receipts, PDF and TeX were not changed.
+
+- Add `docs/candidate_to_deposit_comparison.md`. It separates the Zenodo v6.4 deposit, the v6.9.26 candidate recovered from git history, and the working tree with the December additions, and lists the files that belong to each.
+- Add `docs/general_order_lean_scope.md`. It traces the general-order proof behind E3-general and E4-general, names the missing matrix, locality and calculus lemmas, and records what Lean covers now.
+
 ## Optimal observable coefficient (2026-12-15)
 
 Not a release. Deposit hashes, the PDF, the TeX, and the YAML ledger were not regenerated.

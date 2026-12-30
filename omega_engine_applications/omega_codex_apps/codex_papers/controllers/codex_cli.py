@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -30,6 +31,10 @@ def main(argv: list[str] | None = None) -> int:
     rebuild = editions.add_parser("rebuild", help="Regenerate figures, Lean census, PDF, and deposit artifacts")
     rebuild.add_argument("--paper-path", type=Path, required=True)
     rebuild.add_argument("--verbose", action="store_true")
+    build = editions.add_parser("build-copy", help="Rebuild a copy of a paper package and hash its outputs")
+    build.add_argument("--paper-path", type=Path, required=True)
+    build.add_argument("--build-dir", type=Path, required=True, help="New directory outside the paper package")
+    build.add_argument("--verbose", action="store_true")
     for name, description in (
         ("verify", "Run the seven-stage local paper review"),
         ("republication-gate", "Run the 52-point republication checklist"),
@@ -73,6 +78,12 @@ def main(argv: list[str] | None = None) -> int:
             for change in changes:
                 print(change)
             print(f"Added {len(changes)} files in {args.paper_path}")
+        elif args.edition == "build-copy":
+            from ..use_cases.paper_edition.build_copy import build_copy
+
+            receipt = build_copy(args.paper_path, args.build_dir, args.verbose)
+            print(json.dumps(receipt, indent=2))
+            return 0 if receipt["success"] else 1
         else:
             from ..use_cases.paper_edition.cli import run_lifecycle
 

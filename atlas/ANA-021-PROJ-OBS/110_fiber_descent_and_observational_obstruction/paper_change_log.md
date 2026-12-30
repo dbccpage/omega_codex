@@ -4,6 +4,10 @@
 
 AuthorityEffect: None. GenesisEffect: None.
 
+## 2026-12-30 — Two reduced-description boundaries
+
+Added sections 3.1 (attained inverse and allowed decoder) and 3.2 (preparation, one-step kernel and Markov closure), claims C40 to C43, `code/reduced_description_boundaries.py` and its tests. The existing statements, Lean examples and receipts are unchanged.
+
 ## 2026-12-15 — Consolidation
 
 Source commit `bc514db18c3e89eb996f310830e5a048451e6eeb`.
