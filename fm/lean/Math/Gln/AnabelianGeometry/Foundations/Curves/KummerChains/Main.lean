@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.KummerChains.Induction
+import Gln.AnabelianGeometry.Foundations.Curves.KummerChains.Places
+import Gln.AnabelianGeometry.Foundations.Curves.KummerChains.RationalityAndFiniteness
+import Gln.AnabelianGeometry.Foundations.Curves.KummerChains.CoordinateInTower
+
+namespace PadicSections
+namespace G
+
+theorem normalisedChainInTower_holds : NormalisedChainInTower :=
+  normalisedChainInTower_of placesOverPointsByValue_holds chainStepPointsFinite_holds chainStepRationalCoordinate_holds chainStepMemTower_holds chainStepPlaces_holds
+
+end G
+end PadicSections

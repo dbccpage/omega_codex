@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.IntegrandExpansion.ExpansionTheorem
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.RegularityAndShear
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.AbsoluteBounds
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Continuation.Symmetries
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.SameGroupMeasurability
+set_option autoImplicit false
+namespace ArtinGalois.MeanValueTheory
+
+theorem expandA_holds : ArtinGalois.MeanValueTheory.ExpandA := fun hT =>
+  ArtinGaloisProofs.GroupExpansionBounds.expand_main (choiceEx_holds hT) ArtinGalois.FactorConvergenceClaims.fReg_holds ArtinGalois.FactorConvergenceClaims.fAbs_holds ArtinGalois.FactorConvergenceClaims.fSame_holds ArtinGalois.FactorConvergenceClaims.fLeg_holds
+    ArtinGalois.FactorConvergenceClaims.fMeasN_holds hT
+
+end ArtinGalois.MeanValueTheory

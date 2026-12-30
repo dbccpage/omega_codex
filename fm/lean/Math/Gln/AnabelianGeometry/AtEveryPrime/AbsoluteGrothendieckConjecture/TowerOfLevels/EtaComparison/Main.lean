@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowerOfLevels.EtaComparison.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerOfLevels.EtaComparison.Assembly
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerOfLevels.EtaComparison.FormsAtEveryLevel
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerOfLevels.EtaComparison.LevelBound
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerOfLevels.EtaEquivariance.Main
+
+namespace AbsoluteGrothendieck.LevelTower.Pp
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.L0
+  AbsoluteGrothendieck.CrossedProductTowers Filter Topology Matrix
+
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+
+theorem levelTowerEtaComparison_of_limitPointProperties_atEveryPrime (hI : InAtEveryPrime p) (hdec : WeightZeroOneDecompositionAtEveryPrime p) (hnl : LevelMatricesCocycleAtEveryPrime p) (hpr : PairsPermuteClassesAtEveryPrime p) (hb0 : AncestorLimitsBaseLevelAtEveryPrime p)
+    (hyy : LimitPointPropertiesAtEveryPrime p) (hcnt : OrbitCountBoundAtEveryPrime p) (hqw : TowerStabiliserGroupAtEveryPrime p) : LevelTowerEtaComparisonAtEveryPrime p :=
+  levelTowerEtaComparison_of_etaFormsFromLevelLimit_atEveryPrime hI hdec hb0 hqw (Xx.weightZeroFormsKillEta_of_limitPointProperties₂_atEveryPrime hI hyy hcnt hqw) (etaFormsFromLevelLimit_of_ancestorEtaLevelBound_atEveryPrime hI hqw hb0 (ancestorEtaLevelBound_of_orbitCountBound_atEveryPrime hI hnl hpr hb0 hcnt hqw))
+
+end
+
+end AbsoluteGrothendieck.LevelTower.Pp

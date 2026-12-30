@@ -1,0 +1,34 @@
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.LowFiltrations.Descent
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.LowFiltrations.Main
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.JetLines.JetsOnLine
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.JetLines.LinesToModules
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.JetSums.Laws
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.JetLines.Values
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.JetHull.Basic
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.JetInduction.Main
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.GhostLifts.Main
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.ShortVariables.Main
+
+
+open Filter Matrix Fintype
+open scoped NNReal Kronecker
+noncomputable section
+namespace JetModuleSystems.U
+open AbcFoundations HCone HeightLimitLattices HeightLimitLattices.Gr FiniteLengthSystem JetTheory Classical
+open PeriodBoundJetGap.Gap (WOn)
+theorem oneLevelLaws_holds : OneLevelLawsStatement := oneLevelLaws_conditional basicLawsStatement_holds
+theorem jetLines_holds : JetLineStatement := jetLineStatement_holds basicLawsStatement_holds depthJetSum_laws_all
+theorem moduleCurveBound_holds : JetModuloSmallSubspaceStatement := moduleCurveBound_of_lines basicLawsStatement_holds depthJetSum_laws_all jetLines_holds
+theorem curveBound_holds : JetWindowStatement := moduleCurveBound_holds.cv
+theorem lowPointNearlyNearest_holds : LowPointNearlyNearest := lowPointNearlyNearest_of_oneLevelLaws oneLevelLaws_holds
+theorem curveLimit_holds : JetWindowLimitStatement := curveLimit_of_moduleCurveBound depthJetSum_laws_all moduleCurveBound_holds
+theorem shortJetLift_holds : ShortJetLiftStatement := shortJetLift basicLawsStatement_holds oneLevelLaws_holds depthJetSum_laws_all variableFil_laws jetLines_holds lowPointNearlyNearest_holds
+theorem jetInduction_holds : HZeroStatement := jetInduction_of_shortJetLift basicLawsStatement_holds oneLevelLaws_holds depthJetSum_laws_all curveBound_holds shortJetLift_holds
+theorem jetValues_holds : JetWindowLiftStatement := jetValues_of_oneLevelLaws basicLawsStatement_holds oneLevelLaws_holds depthJetSum_laws_all curveBound_holds lowPointNearlyNearest_holds jetInduction_holds
+theorem ghostLift_holds : GhostComponentStatement := ghostStatement_holds basicLawsStatement_holds oneLevelLaws_holds depthJetSum_laws_all variableFil_laws curveBound_holds jetValues_holds (jetProductMass_of_jetSumLaws depthJetSum_laws_all variableFil_laws)
+  (shortVariables_inductionStep basicLawsStatement_holds oneLevelLaws_holds depthJetSum_laws_all variableFil_laws jetLines_holds lowPointNearlyNearest_holds)
+theorem atomStatement_holds : AtomStatement := atomStatement_of_atomSums atomSumsOnJointHats_holds oneLevelLaws_holds jetInduction_holds
+theorem registerStatement_unconditional : RegisterStatement := registerStatement_holds atomSumsOnJointHats_holds oneLevelLaws_holds jetValues_holds ghostLift_holds
+theorem hull : SyStmt ∧ JetSumStatement ∧ AtomSumsOnJointHats ∧ JetLimitLawsStatement ∧ JetWindowLimitStatement ∧ AtomStatement ∧ RegisterStatement := ⟨jetSystems_holds, depthJetSum_laws_all, atomSumsOnJointHats_holds, variableFil_laws, curveLimit_holds, atomStatement_holds, registerStatement_unconditional⟩
+
+end JetModuleSystems.U

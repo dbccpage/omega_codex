@@ -1,0 +1,89 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SignLemma.FromCochainModel
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamResolution.CochainComparison
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamResolution.Acyclicity
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamDifferential.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamSquareZero.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamSquareZero.RightDerivatives
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamSquareZero.RepresentationDerivative
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamAugmentation.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamExactness.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.Untwisting.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ClosedFormPrimitive.Main
+import Gln.ArtinConjecture.GaloisFields.Adeles.Charts.Surjectivity
+import Gln.ArtinConjecture.GaloisFields.RealGroups.Smoothness.Main
+import Gln.ArtinConjecture.GaloisFields.LinearAlgebra.Minors.AlternatingExpansion
+import Gln.ArtinConjecture.GaloisFields.LieTheory.ChevalleyEilenberg.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamCutoff.Main
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.CoefficientSystems.AcyclicResolution
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.GaloisChainMap.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HeckeChainMap.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.LeftInvariance
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.Smoothness
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicCochains.ClassMap
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.Spherical.HarmonicCochainEigenvectors
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicCochains.Surjectivity
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicCochains.RepresentingMapUnique
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicCochains.Eigenclasses
+import Gln.ArtinConjecture.GaloisFields.Families.Matching.NonEisenstein
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CompactEigenclasses.EigenRepresentatives
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicEigenvectors.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CompactEigenclasses.CompactRepresentatives
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicPairing.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.RightTranslationAdjoint
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.AdjointHeckeScalars
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FiniteDimensionality.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CochainModel.Cochains
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.Spherical.GammaPart02
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.Spherical.GammaPart01
+import Gln.ArtinConjecture.GaloisFields.NumberFields.Places.MovedFinitePlaces
+import Gln.ArtinConjecture.GaloisFields.Adeles.RingAutomorphisms.PlacePermutation
+import Gln.ArtinConjecture.GaloisFields.Adeles.RingAutomorphisms.Homeomorphism
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.Spherical.SatakeTransport
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.Cuspidality.AdelicTransport
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.StrongMultiplicityOne.SatakeUniqueness
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.CoefficientSystems.EmbeddingTwist
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicForms.ArchimedeanAutomorphism
+import Gln.ArtinConjecture.GaloisFields.RealGroups.CohomologicalWeights.EmbeddingRestriction
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CochainModel.HeckeOnCochains
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.BottomDegree.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.Duality.Sign
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.BottomDegree.NoInvariants
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.BottomDegree.CochainMap
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CochainModel.HeckeStability
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.CoefficientSystems.EmbeddingPermutation
+import Gln.ArtinConjecture.GaloisFields.RealGroups.AlgebraicExtension.Existence
+import Gln.ArtinConjecture.GaloisFields.Adeles.GaloisAction.InfiniteAdeleMap
+import Gln.ArtinConjecture.GaloisFields.RealGroups.KTypes.Surjectivity
+import Gln.ArtinConjecture.GaloisFields.Statements.HarmonicForms.Main
+import Gln.ArtinConjecture.GaloisFields.Statements.KTypes.WithMultiplicityOne
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.HypothesesConjunction
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.Main
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGaloisProofs.FromHypotheses
+open ArtinGalois.Fam ArtinGalois.HarmonicFormComparison ArtinGalois.HarmonicCochainModel ArtinGalois.CuspidalCohomologyInputs
+
+theorem join (hAll : HarmAll) (hKI : KTypeInjectiveOfMultiplicityOne) (hCL : CochLowA) (hP : CuspidalCohomologyInputsAll) : ArtinGalois.ConsequencesOfLocalLanglands.GaloisSignOfLocalLanglands := by
+  unfold ArtinGalois.ConsequencesOfLocalLanglands.GaloisSignOfLocalLanglands
+  intro hLLC hSMO B D
+  have hP3 : CuspidalCohomologyHypothesesFlath := hP
+  have c2a : C2a := classMapOfSphericalEigenAnyLevel_holds harmonicCochain_eigenvectors_holds
+  have c2b : C2b := harmonicSurjectiveOfParts_holds classMapClausesForAll_holds
+    (eigenclassHarmonicOfParts_holds nonEisM_holds cptEigRep_holds eigX3_holds)
+    (cptRepOf_holds nonEisM_holds)
+    (pairNOf_holds pairingNonHeckeClauses_holds heckeAdjointHarmonic_holds heckeAdjointActsByEigenvalue_holds) modelPart_finiteDimensional_holds
+  obtain ⟨hCl, hInj, hIm⟩ := hAll c2a c2b harmInv_holds
+  have harmP : HarmonicCochainsAreClosedForms := harmPOf_holds harmonicSmoothStatement_holds hCl harmInv_holds hInj hIm
+  have spGam : CuspSpaceGaloisStable := cuspSpaceStableOfMultiplicityOne_holds
+    (cuspSpaceStableOfTransport_holds mvFn_holds adPerm_holds adHomeo_holds satMv_holds cuspMv_holds) (satUOf_holds hLLC hSMO)
+  have cochG : CochainsGaloisStable := cochGOf_holds spGam rhoGam_holds infGam_holds phiGam_holds
+  have exBot : ExBot := exBotOf2_holds chartP_holds smoothP_holds linAlgP_holds chevalleyEilenbergMinorFormula_holds poincareSymmetricSpaceChartStarShaped_holds
+  have dRex : DeRhamPoincareLemma := poincareLemmaOfUntwisting_holds untwistByCoefficients_holds exBot exUp_holds
+  have dRsq : DeRhamSqZero := deRhamSqZeroOfLinearBracket_holds lieDerivativeLinearCommutator_holds derivedRepBilinearBracket_holds chevalleyEilenbergSqZeroLinear_holds
+  have dRres : DeRhamResolution := deRhamResolutionOfExactAcyclic_holds dRd_holds dRsq deRhamAugmentation_holds dRex (formsAcyclicOfCutoff_holds smoothCutoffExists_holds)
+  have dRG : DeRhamGaloisHeckeComparison := deRhamComparisonOfHeckeCochains_holds resN_holds dRres chainG_holds chainH_holds harmP cochG (hCL hSMO) cochH_holds
+  have cBm : CBm := cochainModelOfHeckeStable_holds (hKI hSMO) kTypeSurjectiveStatement_holds cochG cochainModelHeckeStable_holds resGam_holds
+  have cB1 : CochB1 := cochainBasisOfTorusAndRootParts_holds ArtinGalois.TorusSignCoordinates.signT0_holds cBa_holds cBm
+  exact galoisSignOfDeRham_holds hP3 dRG cB1 extEx_holds gamEx_holds D
+
+end ArtinGaloisProofs.FromHypotheses

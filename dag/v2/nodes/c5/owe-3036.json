@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16322. Recovered claim (high value): A term projects to bottom iff it is rejected, and two unrejected terms are identified iff equal (project_eq_bottom_iff, project_eq_project_iff). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), project_eq_bottom_iff, project_eq_project_iff. A check exists (woland/GateIdeal.lean:project_eq_project_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "ebf258aeb043ac32abd1cd0089f7671e62d083e7ebb563af6cac5164425ce247",
+  "statement_sha256": "a99d5f453826c28f6e1f81b780d14e9a0b5bdbb77ecf266ddeb545e6a62195bf",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The Rees projection sends rejected operations to bottom and identifies surviving operations exactly when they are equal.",
-    "reviewed_statement_sha256": "ebf258aeb043ac32abd1cd0089f7671e62d083e7ebb563af6cac5164425ce247",
+    "reviewed_statement_sha256": "a99d5f453826c28f6e1f81b780d14e9a0b5bdbb77ecf266ddeb545e6a62195bf",
     "slug": "rees-projection-kernel",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

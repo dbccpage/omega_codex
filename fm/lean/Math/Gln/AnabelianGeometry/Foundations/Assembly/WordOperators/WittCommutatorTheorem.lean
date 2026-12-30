@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.Foundations.LocalFields.WittCoefficients.Specialization
+import Gln.AnabelianGeometry.Foundations.LocalFields.WittRing.Main
+import Gln.AnabelianGeometry.Foundations.LocalFields.WittRing.Completeness
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.CommutatorSubmodule.Main
+
+namespace PadicSections
+namespace G
+namespace Hzk
+
+theorem wittRingAlgebraicStatement_holds : WittRingAlgebraicStatement := wittRingAlgebraicStatement_of_general R1_holds R1c_holds groupAlgebraTraceStatement_holds
+
+end Hzk
+end G
+end PadicSections

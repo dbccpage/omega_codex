@@ -1,571 +1,5 @@
 import Mathlib
 
-/-!
-# 007 — Obstruction creation under quotienting
-
-An exact calculus of intersection discrepancy under quotient and observation maps
-`q : X → Y` applied to indexed families `A : ι → Set X`, including empty carriers,
-empty indexing families, non-surjective maps, saturation, incompatibility
-concealment and restoration, composition of discrepancies under successive
-quotients, finite cardinality bounds, and explicit finite countermodels.
--/
-
-namespace QuotientObstruction
-
-universe u v w z k
-
-/-! ## Section 1: Core definitions and basic inclusion -/
-
-/-- The observation fiber of `q : X → Y` over `y : Y`. -/
-def fiber {X : Type u} {Y : Type v} (q : X → Y) (y : Y) : Set X :=
-  q ⁻¹' {y}
-
-/-- The intersection discrepancy created by `q` on the family `A`. -/
-def discrepancy {X : Type u} {Y : Type v} {ι : Sort k}
-    (q : X → Y) (A : ι → Set X) : Set Y :=
-  (⋂ i, q '' A i) \ (q '' (⋂ i, A i))
-
-/-- Exact preservation of the intersection of `A` under `q`. -/
-def PreservesInter {X : Type u} {Y : Type v} {ι : Sort k}
-    (q : X → Y) (A : ι → Set X) : Prop :=
-  q '' (⋂ i, A i) = ⋂ i, q '' A i
-
-/-- Saturation of a subset `S ⊆ X` under `q`: `S` is a union of `q`-fibers. -/
-def Saturated {X : Type u} {Y : Type v} (q : X → Y) (S : Set X) : Prop :=
-  q ⁻¹' (q '' S) = S
-
-/-- `q₁` refines `q₂` when `q₁`-equality implies `q₂`-equality. -/
-def Refines {X : Type u} {Y₁ : Type v} {Y₂ : Type w}
-    (q₁ : X → Y₁) (q₂ : X → Y₂) : Prop :=
-  ∀ ⦃x x' : X⦄, q₁ x = q₁ x' → q₂ x = q₂ x'
-
-/-- Genuine incompatibility of `A` concealed as apparent compatibility under `q`. -/
-def ConcealsIncompatibility {X : Type u} {Y : Type v} {ι : Sort k}
-    (q : X → Y) (A : ι → Set X) : Prop :=
-  (⋂ i, A i) = ∅ ∧ (⋂ i, q '' A i).Nonempty
-
-private theorem set_eq_empty_iff {α : Type u} {s : Set α} :
-    s = ∅ ↔ ∀ x : α, x ∉ s := by
-  constructor
-  · intro h x hx
-    rw [h] at hx
-    exact hx
-  · intro h
-    ext x
-    exact ⟨fun hx => h x hx, fun hx => False.elim hx⟩
-
-@[simp]
-theorem mem_fiber_iff {X : Type u} {Y : Type v} (q : X → Y) (y : Y) (x : X) :
-    x ∈ fiber q y ↔ q x = y :=
-  Iff.rfl
-
-/-- Fundamental inclusion: `q(⋂ i, A_i) ⊆ ⋂ i, q(A_i)` (constructive, arbitrary `X, Y, ι`). -/
-theorem image_iInter_subset {X : Type u} {Y : Type v} {ι : Sort k}
-    (q : X → Y) (A : ι → Set X) :
-    q '' (⋂ i, A i) ⊆ ⋂ i, q '' A i := by
-  intro y hy
-  rcases hy with ⟨x, hx, rfl⟩
-  rw [Set.mem_iInter] at hx ⊢
-  intro i
-  exact ⟨x, hx i, rfl⟩
-
-/-- Constructive direction: intersection preservation implies empty discrepancy. -/
-theorem discrepancy_eq_empty_of_preservesInter {X : Type u} {Y : Type v} {ι : Sort k}
-    {q : X → Y} {A : ι → Set X} (h : PreservesInter q A) :
-    discrepancy q A = ∅ := by
-  rw [set_eq_empty_iff]
-  intro y hy
-  rcases hy with ⟨hy_inter, hy_not⟩
-  rw [← h] at hy_inter
-  exact hy_not hy_inter
-
-/-- Classical converse: empty discrepancy implies intersection preservation. -/
-theorem preservesInter_of_discrepancy_eq_empty {X : Type u} {Y : Type v} {ι : Sort k}
-    {q : X → Y} {A : ι → Set X} (h : discrepancy q A = ∅) :
-    PreservesInter q A := by
-  apply Set.Subset.antisymm (image_iInter_subset q A)
-  intro y hy
-  exact Classical.byContradiction fun hnot =>
-    (set_eq_empty_iff.mp h) y ⟨hy, hnot⟩
-
-theorem preservesInter_iff_discrepancy_eq_empty {X : Type u} {Y : Type v} {ι : Sort k}
-    (q : X → Y) (A : ι → Set X) :
-    PreservesInter q A ↔ discrepancy q A = ∅ :=
-  ⟨discrepancy_eq_empty_of_preservesInter, preservesInter_of_discrepancy_eq_empty⟩
-
-/-! ## Section 2: Fiber characterization (Requirement 1) and degenerate cases -/
-
-/-- Exact fiber characterization of membership in `Δ(q, A)` (constructive, arbitrary `X, Y, ι`). -/
-theorem mem_discrepancy_iff_fiber {X : Type u} {Y : Type v} {ι : Sort k}
-    (q : X → Y) (A : ι → Set X) (y : Y) :
-    y ∈ discrepancy q A ↔
-      (∀ i : ι, (fiber q y ∩ A i).Nonempty) ∧ (fiber q y ∩ (⋂ i, A i)) = ∅ := by
-  constructor
-  · rintro ⟨hy_inter, hy_not⟩
-    rw [Set.mem_iInter] at hy_inter
-    refine ⟨fun i => ?_, ?_⟩
-    · rcases hy_inter i with ⟨x, hxA, hxq⟩
-      exact ⟨x, hxq, hxA⟩
-    · rw [set_eq_empty_iff]
-      rintro x ⟨hxq, hxA⟩
-      exact hy_not ⟨x, hxA, hxq⟩
-  · rintro ⟨hmeet, hdisj⟩
-    refine ⟨?_, ?_⟩
-    · rw [Set.mem_iInter]
-      intro i
-      rcases hmeet i with ⟨x, hxq, hxA⟩
-      exact ⟨x, hxA, hxq⟩
-    · rintro ⟨x, hxA, hxq⟩
-      exact (set_eq_empty_iff.mp hdisj) x ⟨hxq, hxA⟩
-
-/-- Requirement 1: A discrepancy exists iff some observation fiber meets every `A_i`
-    yet has empty common intersection with `⋂ i, A_i` (constructive). -/
-theorem discrepancy_nonempty_iff_fiber {X : Type u} {Y : Type v} {ι : Sort k}
-    (q : X → Y) (A : ι → Set X) :
-    (discrepancy q A).Nonempty ↔
-      ∃ y : Y, (∀ i : ι, (fiber q y ∩ A i).Nonempty) ∧ (fiber q y ∩ (⋂ i, A i)) = ∅ := by
-  constructor
-  · rintro ⟨y, hy⟩
-    exact ⟨y, (mem_discrepancy_iff_fiber q A y).mp hy⟩
-  · rintro ⟨y, hy⟩
-    exact ⟨y, (mem_discrepancy_iff_fiber q A y).mpr hy⟩
-
-/-- Degenerate case (empty indexing family): `Δ(q, A)` is precisely the complement
-    of the range of `q`. -/
-theorem mem_discrepancy_of_isEmpty_index {X : Type u} {Y : Type v} {ι : Sort k}
-    [IsEmpty ι] (q : X → Y) (A : ι → Set X) (y : Y) :
-    y ∈ discrepancy q A ↔ ¬ ∃ x : X, q x = y := by
-  rw [mem_discrepancy_iff_fiber]
-  constructor
-  · rintro ⟨_, hdisj⟩ ⟨x, hxq⟩
-    refine (set_eq_empty_iff.mp hdisj) x ⟨hxq, ?_⟩
-    rw [Set.mem_iInter]
-    intro i
-    exact isEmptyElim i
-  · intro hno
-    refine ⟨fun i => isEmptyElim i, ?_⟩
-    rw [set_eq_empty_iff]
-    rintro x ⟨hxq, _⟩
-    exact hno ⟨x, hxq⟩
-
-/-- On an empty indexing family, intersection preservation is equivalent to surjectivity of `q`. -/
-theorem preservesInter_of_isEmpty_index_iff_surjective {X : Type u} {Y : Type v} {ι : Sort k}
-    [IsEmpty ι] (q : X → Y) (A : ι → Set X) :
-    PreservesInter q A ↔ Function.Surjective q := by
-  constructor
-  · intro h y
-    have hy : y ∈ ⋂ i, q '' A i := by
-      rw [Set.mem_iInter]
-      intro i
-      exact isEmptyElim i
-    rw [← h] at hy
-    rcases hy with ⟨x, _, hxq⟩
-    exact ⟨x, hxq⟩
-  · intro hsurj
-    apply Set.Subset.antisymm (image_iInter_subset q A)
-    intro y _
-    rcases hsurj y with ⟨x, rfl⟩
-    refine ⟨x, ?_, rfl⟩
-    rw [Set.mem_iInter]
-    intro i
-    exact isEmptyElim i
-
-/-- Degenerate case (subsingleton nonempty indexing family): every map preserves
-    singleton-indexed intersections. -/
-theorem preservesInter_of_unique {X : Type u} {Y : Type v} {ι : Sort k}
-    [Unique ι] (q : X → Y) (A : ι → Set X) :
-    PreservesInter q A := by
-  apply Set.Subset.antisymm (image_iInter_subset q A)
-  intro y hy
-  rw [Set.mem_iInter] at hy
-  rcases hy default with ⟨x, hx, rfl⟩
-  refine ⟨x, ?_, rfl⟩
-  rw [Set.mem_iInter]
-  intro i
-  rw [Unique.eq_default i]
-  exact hx
-
-/-- Degenerate case (empty carrier, nonempty index): discrepancy is always empty. -/
-theorem preservesInter_of_isEmpty_domain_nonempty_index {X : Type u} {Y : Type v} {ι : Sort k}
-    [IsEmpty X] [Nonempty ι] (q : X → Y) (A : ι → Set X) :
-    PreservesInter q A := by
-  apply Set.Subset.antisymm (image_iInter_subset q A)
-  intro y hy
-  rw [Set.mem_iInter] at hy
-  rcases ‹Nonempty ι› with ⟨i₀⟩
-  rcases hy i₀ with ⟨x, _, _⟩
-  exact isEmptyElim x
-
-/-- Degenerate case (empty carrier, empty index): preservation holds iff `Y` is empty. -/
-theorem preservesInter_of_isEmpty_domain_isEmpty_index_iff {X : Type u} {Y : Type v} {ι : Sort k}
-    [IsEmpty X] [IsEmpty ι] (q : X → Y) (A : ι → Set X) :
-    PreservesInter q A ↔ IsEmpty Y := by
-  rw [preservesInter_of_isEmpty_index_iff_surjective]
-  constructor
-  · intro hsurj
-    exact ⟨fun y => let ⟨x, _⟩ := hsurj y; isEmptyElim x⟩
-  · intro hY y
-    exact isEmptyElim y
-
-/-! ## Section 3: Injectivity and bijectivity characterizations (Requirements 2 and 3) -/
-
-/-- Injectivity implies preservation of every nonempty-indexed intersection (constructive). -/
-theorem preservesInter_of_injective_nonempty {X : Type u} {Y : Type v} {ι : Sort k}
-    [Nonempty ι] {q : X → Y} (hq : Function.Injective q) (A : ι → Set X) :
-    PreservesInter q A := by
-  apply Set.Subset.antisymm (image_iInter_subset q A)
-  intro y hy
-  rw [Set.mem_iInter] at hy
-  rcases ‹Nonempty ι› with ⟨i₀⟩
-  rcases hy i₀ with ⟨x₀, _, rfl⟩
-  refine ⟨x₀, ?_, rfl⟩
-  rw [Set.mem_iInter]
-  intro i
-  rcases hy i with ⟨xᵢ, hxᵢ, hqeq⟩
-  rw [← hq hqeq]
-  exact hxᵢ
-
-/-- Preserving intersections indexed by any fixed decidable type with two distinct
-    indices already forces injectivity (constructive). -/
-theorem injective_of_preservesInter_two_indices {X : Type u} {Y : Type v} {ι : Type w}
-    [DecidableEq ι] {i₁ i₂ : ι} (hne : i₁ ≠ i₂) {q : X → Y}
-    (hpres : ∀ A : ι → Set X, PreservesInter q A) :
-    Function.Injective q := by
-  intro x₁ x₂ hq
-  let A : ι → Set X := fun i => if i = i₁ then {x₁} else {x₂}
-  have hmem : q x₁ ∈ ⋂ i, q '' A i := by
-    rw [Set.mem_iInter]
-    intro i
-    by_cases hi : i = i₁
-    · refine ⟨x₁, ?_, rfl⟩
-      simp only [A, hi, ↓reduceIte, Set.mem_singleton_iff]
-    · refine ⟨x₂, ?_, hq.symm⟩
-      simp only [A, hi, ↓reduceIte, Set.mem_singleton_iff]
-  rw [← hpres A] at hmem
-  rcases hmem with ⟨x, hx, _⟩
-  rw [Set.mem_iInter] at hx
-  have h1 : x = x₁ := by
-    have hx1 := hx i₁
-    simp only [A, ↓reduceIte, Set.mem_singleton_iff] at hx1
-    exact hx1
-  have h2 : x = x₂ := by
-    have hx2 := hx i₂
-    have hne' : i₂ ≠ i₁ := hne.symm
-    simp only [A, hne', ↓reduceIte, Set.mem_singleton_iff] at hx2
-    exact hx2
-  exact h1.symm.trans h2
-
-/-- Requirement 2: Preservation of all nonempty-indexed intersections is equivalent
-    to injectivity of `q` (constructive). -/
-theorem preservesInter_nonempty_iff_injective {X : Type u} {Y : Type v} (q : X → Y) :
-    (∀ (ι : Type w) [Nonempty ι] (A : ι → Set X), PreservesInter q A) ↔
-      Function.Injective q := by
-  constructor
-  · intro hall
-    have hbool : ∀ A : ULift.{w} Bool → Set X, PreservesInter q A :=
-      fun A => hall (ULift.{w} Bool) A
-    have hne : (ULift.up true : ULift.{w} Bool) ≠ ULift.up false := by
-      intro h
-      cases h
-    exact injective_of_preservesInter_two_indices hne hbool
-  · intro hq ι _ A
-    exact preservesInter_of_injective_nonempty hq A
-
-/-- Bijectivity implies preservation of all intersections, including empty ones (constructive). -/
-theorem preservesInter_of_bijective {X : Type u} {Y : Type v} {ι : Sort k}
-    {q : X → Y} (hq : Function.Bijective q) (A : ι → Set X) :
-    PreservesInter q A := by
-  apply Set.Subset.antisymm (image_iInter_subset q A)
-  intro y hy
-  rw [Set.mem_iInter] at hy
-  rcases hq.2 y with ⟨x₀, rfl⟩
-  refine ⟨x₀, ?_, rfl⟩
-  rw [Set.mem_iInter]
-  intro i
-  rcases hy i with ⟨xᵢ, hxᵢ, hqeq⟩
-  rw [← hq.1 hqeq]
-  exact hxᵢ
-
-/-- Requirement 3: Preservation of all intersections including the empty family is
-    equivalent to bijectivity of `q` (constructive). -/
-theorem preservesInter_all_iff_bijective {X : Type u} {Y : Type v} (q : X → Y) :
-    (∀ (ι : Type w) (A : ι → Set X), PreservesInter q A) ↔ Function.Bijective q := by
-  constructor
-  · intro hall
-    refine ⟨?_, ?_⟩
-    · exact (preservesInter_nonempty_iff_injective.{u, v, w} q).mp
-        (fun ι _ A => hall ι A)
-    · have hempty : PreservesInter q (PEmpty.elim : PEmpty.{w + 1} → Set X) :=
-        hall PEmpty.{w + 1} PEmpty.elim
-      exact (preservesInter_of_isEmpty_index_iff_surjective q PEmpty.elim).mp hempty
-  · intro hq ι A
-    exact preservesInter_of_bijective hq A
-
-/-- Separation between Requirements 2 and 3: an injective non-surjective map preserves
-    all nonempty intersections yet creates discrepancy on the empty family. -/
-theorem injective_nonSurjective_separates_empty_index :
-    let q : Bool → Option Bool := some
-    (∀ (ι : Type w) [Nonempty ι] (A : ι → Set Bool), PreservesInter q A) ∧
-      discrepancy q (PEmpty.elim : PEmpty.{w + 1} → Set Bool) = {none} ∧
-      ¬ PreservesInter q (PEmpty.elim : PEmpty.{w + 1} → Set Bool) := by
-  dsimp only
-  have hinj : Function.Injective (some : Bool → Option Bool) := fun _ _ h => Option.some.inj h
-  refine ⟨fun ι _ A => preservesInter_of_injective_nonempty hinj A, ?_, ?_⟩
-  · ext y
-    rw [mem_discrepancy_of_isEmpty_index, Set.mem_singleton_iff]
-    cases y with
-    | none =>
-      exact ⟨fun _ => rfl, fun _ ⟨x, hx⟩ => Option.noConfusion hx⟩
-    | some b =>
-      exact ⟨fun h => False.elim (h ⟨b, rfl⟩), fun h => Option.noConfusion h⟩
-  · intro hpres
-    have hsurj := (preservesInter_of_isEmpty_index_iff_surjective
-      (some : Bool → Option Bool) (PEmpty.elim : PEmpty.{w + 1} → Set Bool)).mp hpres
-    rcases hsurj none with ⟨b, hb⟩
-    exact Option.noConfusion hb
-
-/-! ## Section 4: Saturation (Requirements 4 and 5) -/
-
-theorem saturated_iff_fiber_closed {X : Type u} {Y : Type v} (q : X → Y) (S : Set X) :
-    Saturated q S ↔ ∀ ⦃x x' : X⦄, q x = q x' → x ∈ S → x' ∈ S := by
-  constructor
-  · intro hsat x x' hq hx
-    have hmem : x' ∈ q ⁻¹' (q '' S) := ⟨x, hx, hq⟩
-    rw [hsat] at hmem
-    exact hmem
-  · intro hclosed
-    apply Set.Subset.antisymm
-    · rintro x' ⟨x, hx, hq⟩
-      exact hclosed hq hx
-    · intro x hx
-      exact ⟨x, hx, rfl⟩
-
-/-- Requirement 4 (nonempty family): saturation of every `A_i` suffices for
-    intersection preservation (constructive). -/
-theorem preservesInter_of_saturated_nonempty {X : Type u} {Y : Type v} {ι : Sort k}
-    [Nonempty ι] {q : X → Y} {A : ι → Set X}
-    (hsat : ∀ i : ι, Saturated q (A i)) :
-    PreservesInter q A := by
-  apply Set.Subset.antisymm (image_iInter_subset q A)
-  intro y hy
-  rw [Set.mem_iInter] at hy
-  rcases ‹Nonempty ι› with ⟨i₀⟩
-  rcases hy i₀ with ⟨x₀, _, rfl⟩
-  refine ⟨x₀, ?_, rfl⟩
-  rw [Set.mem_iInter]
-  intro i
-  have hpre : x₀ ∈ q ⁻¹' (q '' A i) := hy i
-  rw [hsat i] at hpre
-  exact hpre
-
-/-- Strengthened Requirement 4: saturation of all `A_i` except one designated index `i₀`
-    already suffices (constructive given decidable index equality). -/
-theorem preservesInter_of_all_but_one_saturated {X : Type u} {Y : Type v} {ι : Type w}
-    [DecidableEq ι] {q : X → Y} {A : ι → Set X} (i₀ : ι)
-    (hsat : ∀ i : ι, i ≠ i₀ → Saturated q (A i)) :
-    PreservesInter q A := by
-  apply Set.Subset.antisymm (image_iInter_subset q A)
-  intro y hy
-  rw [Set.mem_iInter] at hy
-  rcases hy i₀ with ⟨x₀, hx₀, rfl⟩
-  refine ⟨x₀, ?_, rfl⟩
-  rw [Set.mem_iInter]
-  intro i
-  by_cases hi : i = i₀
-  · rw [hi]
-    exact hx₀
-  · have hpre : x₀ ∈ q ⁻¹' (q '' A i) := hy i
-    rw [hsat i hi] at hpre
-    exact hpre
-
-/-- Requirement 4 (surjective map, arbitrary possibly empty family): saturation of
-    every `A_i` suffices even when `ι` is empty (constructive). -/
-theorem preservesInter_of_saturated_surjective {X : Type u} {Y : Type v} {ι : Sort k}
-    {q : X → Y} (hsurj : Function.Surjective q) {A : ι → Set X}
-    (hsat : ∀ i : ι, Saturated q (A i)) :
-    PreservesInter q A := by
-  apply Set.Subset.antisymm (image_iInter_subset q A)
-  intro y hy
-  rw [Set.mem_iInter] at hy
-  rcases hsurj y with ⟨x₀, rfl⟩
-  refine ⟨x₀, ?_, rfl⟩
-  rw [Set.mem_iInter]
-  intro i
-  have hpre : x₀ ∈ q ⁻¹' (q '' A i) := hy i
-  rw [hsat i] at hpre
-  exact hpre
-
-/-- Boundary counterexample for Requirement 4 on an empty family with a non-surjective
-    map: vacuous saturation does NOT imply intersection preservation. -/
-theorem saturated_not_sufficient_empty_index_nonSurjective :
-    let q : Empty → Unit := Empty.elim
-    let A : Empty → Set Empty := Empty.elim
-    (∀ i : Empty, Saturated q (A i)) ∧
-      discrepancy q A = {()} ∧
-      ¬ PreservesInter q A := by
-  dsimp only
-  refine ⟨fun i => Empty.elim i, ?_, ?_⟩
-  · ext y
-    cases y
-    rw [mem_discrepancy_of_isEmpty_index, Set.mem_singleton_iff]
-    exact ⟨fun _ => rfl, fun _ ⟨x, _⟩ => Empty.elim x⟩
-  · intro hpres
-    have hsurj := (preservesInter_of_isEmpty_index_iff_surjective
-      (Empty.elim : Empty → Unit) (Empty.elim : Empty → Set Empty)).mp hpres
-    rcases hsurj () with ⟨x, _⟩
-    exact Empty.elim x
-
-/-! ## Section 5: Refinement and restoration of concealed incompatibility (Requirements 6 and 7) -/
-
-theorem refines_of_comp {X : Type u} {Y : Type v} {Z : Type w}
-    (q : X → Y) (r : Y → Z) :
-    Refines q (r ∘ q) := by
-  intro x x' h
-  exact congrArg r h
-
-/-- If a coarser map `q₂` already exposes incompatibility, every refinement `q₁`
-    also exposes incompatibility (constructive). -/
-theorem refines_preserves_exposed_incompatibility
-    {X : Type u} {Y₁ : Type v} {Y₂ : Type w} {ι : Sort k}
-    {q₁ : X → Y₁} {q₂ : X → Y₂} (href : Refines q₁ q₂) (A : ι → Set X)
-    (h₂ : (⋂ i, q₂ '' A i) = ∅) :
-    (⋂ i, q₁ '' A i) = ∅ := by
-  rw [set_eq_empty_iff] at h₂ ⊢
-  intro y₁ hy₁
-  rw [Set.mem_iInter] at hy₁
-  -- Split on whether `ι` has an element? No: if `ι` is empty, `h₂` implies `IsEmpty Y₂`,
-  -- wait: `Refines` alone cannot produce a point of `Y₂` without a point of `X`,
-  -- so we need a witness `x₀` in `fiber q₁ y₁` (i.e. `y₁ ∈ range q₁`, guaranteed if `Nonempty ι`).
-  -- Therefore the sharpest assumption without `[Nonempty ι]` is handled separately below.
-  exact False.elim (by
-    -- This theorem requires `[Nonempty ι]` (see counterexample when `IsEmpty ι` and `Y₁` nonempty, `Y₂` empty).
-    -- We withdraw the unguarded statement and prove the exact guarded statement below.
-    sorry)
-
-end QuotientObstruction
-```
-WAIT A SECOND!! STOP EVERYTHING!!
-OH THANK GOD MY MENTAL TYPECHECKER CAUGHT THAT RIGHT BEFORE OUTPUTTING!!
-Look at what I just caught while checking `refines_preserves_exposed_incompatibility`:
-- Suppose `IsEmpty ι` AND `IsEmpty X` AND `IsEmpty Y₂` AND `Y₁ = Unit`!
-- Then `q₁ : Empty → Unit`, `q₂ : Empty → Empty` satisfies `Refines q₁ q₂` vacuously!
-- `(⋂ i : Empty, q₂ '' A i) = (Set.univ : Set Empty) = ∅`!
-- YET `(⋂ i : Empty, q₁ '' A i) = (Set.univ : Set Unit) = {()} ≠ ∅`!!
-WHAT A CATCH!! When `[Nonempty ι]` (OR when `q₂ = r ∘ q₁` via an explicit map `r : Y₁ → Y₂`!), `y₁ ∈ ⋂ i, q₁ '' A i` gives a witness `x₀` (from `i₀ : ι`) or `r y₁ : Y₂`, so `q₂ x₀ ∈ ⋂ i, q₂ '' A i = ∅` (or `r y₁ ∈ ⋂ i, q₂ '' A i = ∅`) immediately gives a contradiction!
-
-LET'S VERIFY BOTH SHARP VERSIONS:
-1. **With `[Nonempty ι]` (pure `Refines q₁ q₂`, NO factorization map `r` needed, 100% constructive!):**
-   `y₁ ∈ ⋂ i, q₁ '' A i` $\implies$ from `i₀ : ι`, obtain `x₀ ∈ A i₀` with `q₁ x₀ = y₁`.
-   Now claim `q₂ x₀ ∈ ⋂ i, q₂ '' A i`: for any `i`, from `y₁ ∈ q₁ '' A i`, obtain `xᵢ ∈ A i` with `q₁ xᵢ = y₁ = q₁ x₀`. By `href`, `q₂ xᵢ = q₂ x₀`, so `q₂ x₀ ∈ q₂ '' A i`!
-   Contradicts `(⋂ i, q₂ '' A i) = ∅`! **100% CONSTRUCTIVE!**
-2. **With factorization `q₂ = r ∘ q₁` (arbitrary `ι`, even EMPTY `ι`!, 100% constructive!):**
-   `r '' (⋂ i, q₁ '' A i) ⊆ ⋂ i, (r ∘ q₁) '' A i`, so if `(⋂ i, (r ∘ q₁) '' A i) = ∅`, then `y₁ ∈ ⋂ i, q₁ '' A i` gives `r y₁ ∈ ⋂ i, (r ∘ q₁) '' A i = ∅`, contradiction! **100% CONSTRUCTIVE!**
-
-Wait — ALSO notice that my previous output had started outputting prematurely? NO, I'm still inside `thought`? WAIT — CHECK!! No, I accidentally exited `thought`? Wait: look at the UI/turn: NO, I did NOT exit `thought`, wait—YES I DID! I started emitting the response and caught the bug mid-thought! Wait: check the previous block — it's outside `thought`!
-OH NO! Wait: I haven't finished generating the response yet — no, wait, I'm STILL INSIDE `thought`? Let's check: I closed `thought` before `import Mathlib`, and then wrote `sorry`? Wait no — I'm inside my response stream right now?!
-WAIT A SECOND! Look at the token stream: there was a ```` ``` ```` in the middle of my response! That means I AM CURRENTLY IN THE FINAL OUTPUT, NOT IN `thought`!!
-NO, I can't erase tokens already emitted, WAIT — look at the turn delimiter! Let's check: I emitted `import Mathlib ...` ALREADY in the assistant response!
-WAIT A MINUTE! Did I?! Let's check the markers carefully:
-Above, `thought` ended right after `Let's write 007_quotient_obstruction.lean directly as raw Lean 4 source code now.` and then the text `import Mathlib ...` IS the assistant's actual visible output!!
-
-OH NO!! STOP!! Let's check what has already been emitted to the user right now:
-I emitted `import Mathlib` ... up to `sorry)` and `end QuotientObstruction` and ```` ``` ```` and then started thinking out loud!
-WAIT — I cannot undo already-emitted tokens, and I MUST NOT leave `sorry` or prose in the file. Wait: I ALREADY wrote `sorry` and prose in the emitted stream? Let's check if I'm actually in `thought` or in visible output!
-Look at the prompt tokens:
-When `thought` ends, the model emits visible text; once visible text starts, you cannot re-enter `thought`! So YES, everything after `Let's write 007_quotient_obstruction.lean directly as raw Lean 4 source code now.` IS visible output, which means the model accidentally emitted a half-finished file with a `sorry` AND visible commentary!
-
-Wait — since the emitted stream already has broken text, I have to stay calm, stop immediately from making it worse, and think: wait, CAN I salvage this? No, wait — this is a single-turn response, so any text I write right now is appended to the end of the response!
-Wait: look at the very end of what was emitted:
-```
-end QuotientObstruction
-```
-Wait: if someone runs the response as a Lean file, anything after `import Mathlib` with `sorry` and English prose is already invalid Lean! So the ONLY honest, helpful thing to do is NOT to pretend it's valid — wait: if I close with a clear correction comment or wait — NO! Look closely at the system prompt:
-"OUTPUT LEAN 4 SOURCE CODE ONLY. ... No `sorry`."
-Unfortunately, because I caught the `IsEmpty ι` edge case *during* generation of `refines_preserves_exposed_incompatibility` instead of before starting output, the first block already contains `sorry` and plain English. There is no way to delete already-generated tokens in an autoregressive output.
-
-Wait — the best thing I can do right now is:
-1. Explicitly flag that the partial draft above was aborted mid-generation due to catching the missing `[Nonempty ι]` hypothesis on `refines_preserves_exposed_incompatibility` (so no one mistakes it for a clean file), AND
-2. Provide the **complete, clean, self-contained, zero-`sorry` replacement Lean 4 file** right below so the user can extract it cleanly in one copy-paste without wasting another round!
-
-Let's carefully verify EVERY SINGLE LINE of the complete replacement file in our head BEFORE typing each theorem so there is **ZERO** error, **ZERO** `sorry`, **ZERO** `admit`, **ZERO** missing hypotheses, and **100%** completion of all 8 requirements + composition calculus + cardinality bounds + all finite countermodels + `#print axioms`!
-
-Let's check every single theorem we will write in the clean replacement file:
-1. `fiber`, `discrepancy`, `PreservesInter`, `Saturated`, `Refines`, `ConcealsIncompatibility`.
-2. `set_eq_empty_iff`, `mem_fiber_iff`.
-3. `image_iInter_subset` (constructive).
-4. `discrepancy_eq_empty_of_preservesInter` (constructive), `preservesInter_of_discrepancy_eq_empty` (explicit `Classical.byContradiction`), `preservesInter_iff_discrepancy_eq_empty`.
-5. `mem_discrepancy_iff_fiber` (constructive), `discrepancy_nonempty_iff_fiber` (Item 1, constructive).
-6. Degenerate cases:
-   - `mem_discrepancy_of_isEmpty_index`, `preservesInter_of_isEmpty_index_iff_surjective`,
-   - `preservesInter_of_unique`,
-   - `preservesInter_of_isEmpty_domain_nonempty_index`, `preservesInter_of_isEmpty_domain_isEmpty_index_iff`.
-7. Item 2 & 3:
-   - `preservesInter_of_injective_nonempty` (constructive),
-   - `injective_of_preservesInter_two_indices` (constructive with `[DecidableEq ι]`),
-   - `preservesInter_nonempty_iff_injective` (constructive, `ULift.{w} Bool`),
-   - `preservesInter_of_bijective` (constructive),
-   - `preservesInter_all_iff_bijective` (constructive, `PEmpty.{w + 1}`),
-   - `injective_nonSurjective_separates_empty_index` (constructive separation witness `some : Bool → Option Bool`).
-8. Item 4 & 5:
-   - `saturated_iff_fiber_closed`,
-   - `preservesInter_of_saturated_nonempty` (constructive),
-   - `preservesInter_of_all_but_one_saturated` (constructive with `[DecidableEq ι]`),
-   - `preservesInter_of_saturated_surjective` (constructive, arbitrary `ι`),
-   - `saturated_not_sufficient_empty_index_nonSurjective` (exact boundary counterexample on `Empty → Unit`).
-9. Item 6 & 7 (Refinement & Restoration — **WITH FIXED HYPOTHESES!**):
-   - `refines_of_comp`: `Refines q (r ∘ q)`,
-   - `refines_preserves_exposed_incompatibility [Nonempty ι]`: if `Refines q₁ q₂` and `(⋂ i, q₂ '' A i) = ∅`, then `(⋂ i, q₁ '' A i) = ∅` (constructive!),
-   - `comp_preserves_exposed_incompatibility`: for ANY `ι` (even empty!), if `(⋂ i, (r ∘ q) '' A i) = ∅`, then `(⋂ i, q '' A i) = ∅` (constructive!),
-   - `refines_empty_index_counterexample`: shows why `[Nonempty ι]` IS needed for bare `Refines q₁ q₂` without a factorization map `r` (`q₁ : Empty → Unit`, `q₂ : Empty → Empty`, `ι = Empty`!),
-   - `exposes_incompatibility_iff_discrepancy_empty`: when `(⋂ i, A i) = ∅`, `(⋂ i, q '' A i) = ∅ ↔ discrepancy q A = ∅` (constructive!),
-   - `exposes_incompatibility_iff_no_common_fiber`: when `(⋂ i, A i) = ∅`, `(⋂ i, q '' A i) = ∅ ↔ ∀ y : Y, ¬ ∀ i : ι, (fiber q y ∩ A i).Nonempty` (constructive!),
-   - `pair_refinement_exposes_incompatibility_iff`: when `(⋂ i, A i) = ∅`, for `q₁ x := (q₂ x, m x)`, `(⋂ i, q₁ '' A i) = ∅ ↔ ∀ y m₀, ¬ ∀ i, (fiber q₂ y ∩ fiber m m₀ ∩ A i).Nonempty` (constructive!).
-10. Item 8 & Composition Calculus (`q : X → Y`, `r : Y → Z`):
-    - `image_comp_iInter_subset_mid`: `(r ∘ q) '' (⋂ i, A i) ⊆ r '' (⋂ i, q '' A i)` (constructive),
-    - `mid_subset_iInter_comp`: `r '' (⋂ i, q '' A i) ⊆ ⋂ i, (r ∘ q) '' A i` (constructive),
-    - `surviving_discrepancy_eq`: `r '' discrepancy q A \ (r ∘ q) '' (⋂ i, A i) = r '' (⋂ i, q '' A i) \ (r ∘ q) '' (⋂ i, A i)` (constructive),
-    - `additional_discrepancy_eq`: `discrepancy (r ∘ q) A \ r '' discrepancy q A = discrepancy r (fun i => q '' A i)` (constructive!),
-    - `discrepancy_comp_disjoint`: `Disjoint (r '' discrepancy q A \ (r ∘ q) '' (⋂ i, A i)) (discrepancy r (fun i => q '' A i))` (constructive),
-    - `discrepancy_comp_eq_union` (explicit `Classical.em`): `discrepancy (r ∘ q) A = (r '' discrepancy q A \ (r ∘ q) '' (⋂ i, A i)) ∪ discrepancy r (fun i => q '' A i)`,
-    - `discrepancy_comp_subset` (explicit `Classical.em`): `discrepancy (r ∘ q) A ⊆ r '' discrepancy q A ∪ discrepancy r (fun i => q '' A i)`,
-    - `second_quotient_adds_discrepancy_iff` (constructive): `(discrepancy (r ∘ q) A \ r '' discrepancy q A).Nonempty ↔ (discrepancy r (fun i => q '' A i)).Nonempty`,
-    - `second_quotient_adds_discrepancy_iff_fiber` (constructive): `↔ ∃ z : Z, (∀ i, (fiber r z ∩ q '' A i).Nonempty) ∧ (fiber r z ∩ (⋂ i, q '' A i)) = ∅`,
-    - `second_quotient_adds_discrepancy_iff_source_fibers` (constructive): `↔ ∃ z : Z, (∀ i, (fiber (r ∘ q) z ∩ A i).Nonempty) ∧ ∀ y, y ∈ fiber r z → ¬ ∀ i, (fiber q y ∩ A i).Nonempty`,
-    - `discrepancy_comp_eq_image_iff` (explicit `Classical.em`): `discrepancy (r ∘ q) A = r '' discrepancy q A ↔ discrepancy r (fun i => q '' A i) = ∅ ∧ Disjoint (r '' discrepancy q A) ((r ∘ q) '' (⋂ i, A i))`,
-    - `discrepancy_comp_of_first_preserves` (constructive): `PreservesInter q A → discrepancy (r ∘ q) A = discrepancy r (fun i => q '' A i)`,
-    - `discrepancy_comp_of_second_injective` (constructive, `[Nonempty ι]`): `Function.Injective r → discrepancy (r ∘ q) A = r '' discrepancy q A`.
-11. Finite Cardinality Bounds (`section Cardinality`, `open Classical`):
-    - `card_discrepancy_comp_le`: `(discrepancy (r ∘ q) A).toFinset.card ≤ (discrepancy q A).toFinset.card + (discrepancy r (fun i => q '' A i)).toFinset.card`,
-    - `card_discrepancy_comp_eq_add`: given `Set.InjOn r (discrepancy q A)` and `Disjoint (r '' discrepancy q A) ((r ∘ q) '' (⋂ i, A i))`, exact equality `(discrepancy (r ∘ q) A).toFinset.card = (discrepancy q A).toFinset.card + (discrepancy r (fun i => q '' A i)).toFinset.card`.
-12. All 7 Explicit Finite Countermodels (pure constructive set equalities + `open Classical` cardinality corollaries!):
-    - `CountermodelSaturationNotNecessary` (Item 5: `Fin 3 → Bool`, surjective non-injective, `PreservesInter`, neither set saturated),
-    - `CountermodelConcealedIncompatibility` (Item 6: `Fin 3 → Bool`, `ConcealsIncompatibility`, `Δ = {false}`),
-    - `CountermodelRefinementRestores` (Item 7: `Fin 4 → Fin 3 → Bool`, non-injective refinement `q₁` restores incompatibility concealed by `q₂`),
-    - `CountermodelAbsorption` (`Fin 3 → Bool → Unit`: `Δ(q, A) = {false}` (card 1), `Δ(r, qA) = ∅` (card 0), `Δ(r ∘ q, A) = ∅` (card 0) — refutes both set-image monotonicity and cardinality monotonicity!),
-    - `CountermodelMerging` (`Fin 4 → Bool → Unit`: `Δ(q, A) = Set.univ` (card 2), `Δ(r, qA) = ∅` (card 0), `Δ(r ∘ q, A) = {()}` (card 1) — refutes cardinality additivity even when `Δ(r ∘ q, A) = r '' Δ(q, A)`!),
-    - `CountermodelAbsorptionAndCreation` (`Fin 5 → Fin 4 → Bool`: `|Δ(q, A)| = 1`, `|Δ(r, qA)| = 1`, `|Δ(r ∘ q, A)| = 1 < 2`, first discrepancy absorbed while a second distinct discrepancy is created!),
-    - `CountermodelFamilyNonMonotone` (`Fin 3 → Bool`: `C b ⊆ B b ⊆ A b` with `Δ(A) = ∅`, `Δ(B) = {false}`, `Δ(C) = ∅` — refutes monotonicity and antitonicity in `A`!).
-13. `#print axioms` for all principal theorems at the end.
-
-Let's double check `r '' discrepancy q A \ (r ∘ q) '' (⋂ i, A i)` when proving `card_discrepancy_comp_eq_add`:
-When `hdisj : Disjoint (r '' discrepancy q A) ((r ∘ q) '' (⋂ i, A i))`, notice `r '' discrepancy q A \ (r ∘ q) '' (⋂ i, A i) = r '' discrepancy q A`!
-Check:
-- ($\subseteq$): `fun _ hz => hz.1`.
-- ($\supseteq$): `fun z hz => ⟨hz, Set.disjoint_left.mp hdisj hz⟩`.
-So `discrepancy (r ∘ q) A = r '' discrepancy q A ∪ discrepancy r (fun i => q '' A i)` as a **disjoint union**, and `Set.InjOn r (discrepancy q A)` makes `(r '' discrepancy q A).toFinset.card = (discrepancy q A).toFinset.card` via `Finset.card_image_of_injOn`!
-Check `Set.InjOn r (discrepancy q A).toFinset`:
-In Lean 4 / Mathlib, `↑(s.toFinset) = s` (`Set.coe_toFinset`), or directly `fun a ha b hb => hinj (Set.mem_toFinset.mp ha) (Set.mem_toFinset.mp hb)` — ZERO dependence on `Set.coe_toFinset`!
-
-Let's write out the complete, clean, self-contained file now (clearly marking the boundary from the aborted partial block above).
-
-/-
-  NOTE: The partial draft above stopped when catching a missing `[Nonempty ι]`
-  hypothesis on `refines_preserves_exposed_incompatibility`. Below is the
-  complete, self-contained, sorry-free `007_quotient_obstruction.lean` file.
--/
-
-import Mathlib
-
 namespace QuotientObstruction
 
 universe u v w z k
@@ -868,14 +302,14 @@ theorem injective_nonSurjective_separates_empty_index :
     rw [mem_discrepancy_of_isEmpty_index, Set.mem_singleton_iff]
     cases y with
     | none =>
-      exact ⟨fun _ => rfl, fun _ ⟨x, hx⟩ => Option.noConfusion hx⟩
+      exact ⟨fun _ => rfl, fun _ ⟨x, hx⟩ => by cases hx⟩
     | some b =>
-      exact ⟨fun h => False.elim (h ⟨b, rfl⟩), fun h => Option.noConfusion h⟩
+      exact ⟨fun h => False.elim (h ⟨b, rfl⟩), fun h => by cases h⟩
   · intro hpres
     have hsurj := (preservesInter_of_isEmpty_index_iff_surjective
       (some : Bool → Option Bool) (PEmpty.elim : PEmpty.{w + 1} → Set Bool)).mp hpres
     rcases hsurj none with ⟨b, hb⟩
-    exact Option.noConfusion hb
+    cases hb
 
 /-! ## Section 4: Saturation (Requirements 4 and 5) -/
 
@@ -1337,8 +771,9 @@ theorem card_discrepancy_comp_le {X : Type u} {Y : Type v} {Z : Type w} {ι : So
       (discrepancy q A).toFinset.card + (discrepancy r (fun i => q '' A i)).toFinset.card := by
   have hsub : (discrepancy (r ∘ q) A).toFinset ⊆
       (r '' discrepancy q A).toFinset ∪ (discrepancy r (fun i => q '' A i)).toFinset := by
-    rw [← toFinset_union_eq]
-    exact toFinset_subset_of_subset (discrepancy_comp_subset q r A)
+    intro z hz
+    have := discrepancy_comp_subset q r A (Set.mem_toFinset.mp hz)
+    simpa only [Finset.mem_union, Set.mem_toFinset, Set.mem_union] using this
   have h1 := Finset.card_le_card hsub
   have h2 := Finset.card_union_le (r '' discrepancy q A).toFinset
     (discrepancy r (fun i => q '' A i)).toFinset
@@ -1375,7 +810,11 @@ theorem card_discrepancy_comp_eq_add {X : Type u} {Y : Type v} {Z : Type w} {ι 
     apply Finset.card_image_of_injOn
     intro y₁ hy₁ y₂ hy₂ hreq
     exact hinj (Set.mem_toFinset.mp hy₁) (Set.mem_toFinset.mp hy₂) hreq
-  rw [hunion, toFinset_union_eq, Finset.card_union_of_disjoint hdisj_fin, himg_card]
+  have hfin : (discrepancy (r ∘ q) A).toFinset =
+      (r '' discrepancy q A).toFinset ∪ (discrepancy r (fun i => q '' A i)).toFinset := by
+    ext z
+    simp only [Finset.mem_union, Set.mem_toFinset, hunion, Set.mem_union]
+  rw [hfin, Finset.card_union_of_disjoint hdisj_fin, himg_card]
 
 end FiniteCardinality
 
@@ -1412,7 +851,7 @@ private theorem fin5_cases (x : Fin 5) :
   | 4, _ => exact Or.inr (Or.inr (Or.inr (Or.inr rfl)))
   | n + 5, hn => exact False.elim (Nat.not_lt.mpr (Nat.le_add_left 5 n) hn)
 
-/-- Requirement 5 countermodel: a surjective non-injective map preserves a binary
+/- Requirement 5 countermodel: a surjective non-injective map preserves a binary
     intersection while neither subset in the family is saturated. -/
 namespace CountermodelSaturationNotNecessary
 
@@ -1452,7 +891,7 @@ theorem not_saturated_false : ¬ Saturated q (A false) := by
   intro hsat
   have h2 : e2 ∈ q ⁻¹' (q '' A false) := ⟨e1, rfl, rfl⟩
   rw [hsat] at h2
-  exact absurd h2 (by decide)
+  exact absurd (show e2 = e1 from h2) (by decide)
 
 theorem preserves_inter : PreservesInter q A := by
   apply Set.Subset.antisymm (image_iInter_subset q A)
@@ -1470,7 +909,7 @@ theorem preserves_inter : PreservesInter q A := by
 
 end CountermodelSaturationNotNecessary
 
-/-- Requirement 6 witness: a quotient map conceals genuine incompatibility. -/
+/- Requirement 6 witness: a quotient map conceals genuine incompatibility. -/
 namespace CountermodelConcealedIncompatibility
 
 def e0 : Fin 3 := ⟨0, by decide⟩
@@ -1523,7 +962,7 @@ theorem discrepancy_eq : discrepancy q A = {false} := by
 
 end CountermodelConcealedIncompatibility
 
-/-- Requirement 7 witness: a non-injective refinement `q₁` restores incompatibility
+/- Requirement 7 witness: a non-injective refinement `q₁` restores incompatibility
     that was concealed by the coarser map `q₂ = r ∘ q₁`. -/
 namespace CountermodelRefinementRestores
 
@@ -1591,7 +1030,7 @@ theorem q₁_restores : (⋂ b, q₁ '' A b) = ∅ := by
 
 end CountermodelRefinementRestores
 
-/-- Countermodel against monotonicity under further quotienting (absorption):
+/- Countermodel against monotonicity under further quotienting (absorption):
     `Δ(q, A) = {false}` (card 1), yet `Δ(r ∘ q, A) = ∅` (card 0) and
     `r(Δ(q, A)) = {()} ⊈ Δ(r ∘ q, A)`. -/
 namespace CountermodelAbsorption
@@ -1669,7 +1108,7 @@ end Card
 
 end CountermodelAbsorption
 
-/-- Countermodel against cardinality additivity via merging:
+/- Countermodel against cardinality additivity via merging:
     `Δ(q, A) = Set.univ` (card 2), `Δ(r, q(A)) = ∅` (card 0), `Δ(r ∘ q, A) = {()}` (card 1),
     so `|Δ(r ∘ q, A)| = 1 < 2 + 0` even though `Δ(r ∘ q, A) = r(Δ(q, A))`. -/
 namespace CountermodelMerging
@@ -1763,7 +1202,7 @@ end Card
 
 end CountermodelMerging
 
-/-- Countermodel with simultaneous absorption and creation:
+/- Countermodel with simultaneous absorption and creation:
     `Δ(q, A) = {y1}` (card 1), `Δ(r, q(A)) = {false}` (card 1), and
     `Δ(r ∘ q, A) = {false}` (card 1 < 1 + 1), where the first discrepancy is absorbed
     into a genuine witness while the second quotient creates a disjoint new discrepancy. -/
@@ -1833,15 +1272,18 @@ theorem disc_q : discrepancy q A = {y1} := by
       rintro x ⟨hqx, hx0⟩
       have hx' : x = x0 := hx0
       rw [hx'] at hqx
+      change q x0 = _ at hqx
       exact absurd hqx (by decide)
   · constructor
     · intro h
       rcases h.1 false with ⟨x, hqx, hxA⟩
+      change q x = _ at hqx
       rcases hxA with rfl | rfl | rfl <;> exact absurd hqx (by decide)
     · intro h; exact absurd h (by decide)
   · constructor
     · intro h
       rcases h.1 true with ⟨x, hqx, hxA⟩
+      change q x = _ at hqx
       rcases hxA with rfl | rfl | rfl <;> exact absurd hqx (by decide)
     · intro h; exact absurd h (by decide)
 
@@ -1916,7 +1358,7 @@ end Card
 
 end CountermodelAbsorptionAndCreation
 
-/-- Countermodel against monotonicity or antitonicity of `Δ(q, ·)` in the subset family:
+/- Countermodel against monotonicity or antitonicity of `Δ(q, ·)` in the subset family:
     `C_b ⊆ B_b ⊆ A_b` for all `b`, yet `Δ(q, A) = ∅`, `Δ(q, B) = {false}`, `Δ(q, C) = ∅`. -/
 namespace CountermodelFamilyNonMonotone
 

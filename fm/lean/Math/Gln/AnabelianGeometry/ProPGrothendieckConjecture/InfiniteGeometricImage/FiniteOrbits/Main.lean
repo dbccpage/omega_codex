@@ -1,0 +1,30 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.GraphsOfSurfaceGroups.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.AutomorphismPowers
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Members
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Steps.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Steps.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.CellsAreClasses
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Steps.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Steps.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Steps.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Steps.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Steps.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.FiniteOrbitOfLines
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.FixedVertex
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Lemmas
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.FixedEdge
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Steps.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.OneVertex
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Steps.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.FiniteOrbits.Gluing
+
+namespace ProPGrothendieck.SO.FiniteOrbits₃
+theorem z_s1 : N.S1 :=
+  have f0 := f0_of N.s0_holds
+  s1_of intersectionMeasure_holds (at_of (fewFixedPointsSmallMass_of_hypothesis f0) auxiliary_assertion_holds) (noAtomAtOne_of intersectionMeasure_holds f0 (fewFixedPointsSmallMass_of_hypothesis f0) auxiliary_assertion_holds (freePairHeisenbergQuotient_of_hypothesis D.ci_holds))
+theorem finiteOrbitGraph_holds : FiniteOrbits₃.FiniteOrbitGraph :=
+  have cc := cc_of M.nodeGivesOrthogonalClass_holds y_fn
+  finiteOrbitGraph_of (N.finiteOrbits_s1_holds (N.exists_pow_small_automorphism A.affine_first_preliminary) z_s1) cc graphOfOrthogonalFamily_holds fixes_vertex_of_orthogonal_edges (pairingAtVertex_of_levels M.existsDeepLevels_holds) (auxiliary_property_of vertexGroupMalnormalOffEdges_holds)
+    (cm_if M.existsDeepLevels_holds M.treeOfFamily_holds M.edgeGroupNotDeep_holds (M.levelProjectionFormula_of_hypothesis M.levelQuotients_step_holds) (M.orthogonalLinesFiniteClasses_of_existsDeepLevels M.existsDeepLevels_holds M.pairingOnDouble_holds) M.levelQuotients_step_holds M.to_of M.a1_of (M.a3_of (U.v1_of C.intersection_numbers_exist y_fn U.exponentFiniteWithMultiplier_holds) M.a2_of) cc)
+theorem n_head : N.SL ∧ N.CompactGroupGraph ∧ N.ActionsDifferByEdgeTwists ∧ N.SimpleLinesExample ∧ FiniteOrbits₃.ConstantVertexExample := ⟨N.sl_of (N.exists_pow_small_automorphism A.affine_first_preliminary) z_s1, compactGroupGraph_of_finiteOrbitGraph finiteOrbitGraph_holds, N.gl_of SurfaceGraphMultiplier.graph_centralizer_statement_holds, N.simpleLinesExample_of_functionFieldQuotients A.y_am SurfaceGraphMultiplier.as_head.1, FiniteOrbits₃.constantVertexExample_holds MarkedSurfaceGroups.existsMemberAllMovingTypes_holds⟩
+end ProPGrothendieck.SO.FiniteOrbits₃

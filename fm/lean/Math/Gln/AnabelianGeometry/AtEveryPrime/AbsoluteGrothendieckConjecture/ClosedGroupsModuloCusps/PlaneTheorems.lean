@@ -1,0 +1,29 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.PlaneTheorems
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.GradedMatrixComparison.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.PlaneSplitting.SplittingTheorem
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.InductiveStep.ClosedGroupStep
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.InductiveStep.TranslateClasses
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.ClassTheorems
+
+namespace AbsoluteGrothendieck.ClosedSurfaceClasses
+variable (p : ℕ) [Fact p.Prime]
+
+theorem comparison_holds_atEveryPrime : Cmp_Cut_atEveryPrime p := GradedMatrixComparison.cm_main_atEveryPrime p
+
+theorem up_kernelClassesInvariant_holds_atEveryPrime : Up.L0.KernelClassesInvariantAtEveryPrime p :=
+  EigensectionInduction.kernelClassesInvariant_of_gradedSenMatrixExists_atEveryPrime p (up_existence_statement_holds_atEveryPrime p) (up_gradedSenMatrixExists_holds_atEveryPrime p) (up_classesOfPoint_holds_atEveryPrime p) (marking_statement_holds_atEveryPrime p) (UnconditionalSenOperator.senEigenvalueOfCoboundaryTwist_holds_atEveryPrime p)
+
+theorem kernelClassesInvariant_holds₂_atEveryPrime : L0.KernelClassesInvariantAtEveryPrime p :=
+  EigensectionInduction.kernelClassesInvariant_of_eig0_atEveryPrime p (up_existence_statement_holds_atEveryPrime p) (up_gradedSenMatrixExists_holds_atEveryPrime p) (up_classesOfPoint_holds_atEveryPrime p) (marking_statement_holds_atEveryPrime p) (UnconditionalSenOperator.senEigenvalueOfCoboundaryTwist_holds_atEveryPrime p)
+
+theorem stepProperties_holds₃_atEveryPrime : L0.StepPropertiesAtEveryPrime p := EigensectionInduction.closed_group_step_atEveryPrime p (up_existence_statement_holds_atEveryPrime p) (up_gradedSenMatrixExists_holds_atEveryPrime p) (up_classesOfPoint_holds_atEveryPrime p) (marking_statement_holds_atEveryPrime p)
+  (data_statement_holds_atEveryPrime p) (comparison_holds_atEveryPrime p) (UnconditionalSenOperator.senEigenvalueOfCoboundaryTwist_holds_atEveryPrime p) (classesOfPoint_holds_atEveryPrime p) (cuspStatement_holds₃_atEveryPrime p) (eigensectionDictionary_holds_atEveryPrime p)
+
+theorem translate_classes_holds_atEveryPrime : Up.L0.TranslatesHaveSameClassesAtEveryPrime p := by
+  apply EigensectionInduction.classes_on_translates_eq_atEveryPrime
+  exacts [up_existence_statement_holds_atEveryPrime p, up_gradedSenMatrixExists_holds_atEveryPrime p, marking_statement_holds_atEveryPrime p, data_statement_holds_atEveryPrime p, comparison_holds_atEveryPrime p, UnconditionalSenOperator.senEigenvalueOfCoboundaryTwist_holds_atEveryPrime p]
+
+theorem moduloCusps_planeSplitting_holds_atEveryPrime : Up.ConstantClassPlane.PlaneSplittingModCuspVectorAtEveryPrime p := PlaneSplitting.planeSplittingImplication_holds_atEveryPrime p (data_statement_holds_atEveryPrime p) (generic_statement_holds_atEveryPrime p) (closedSurfaceClasses_L1_atEveryPrime p) (closedSurfaceClasses_S_atEveryPrime p) (moduloCusps_boundedConnection_holds p)
+  (closedSurfaceClasses_E0 p) (moduloCusps_Ln_holds_atEveryPrime p) (bound_statement_holds p)
+
+end AbsoluteGrothendieck.ClosedSurfaceClasses

@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.RankinSelbergBounds.FiniteFunctionReduction
+import Gln.ArtinConjecture.GaloisFields.Assembly.LocalTheory.ConductorBoundReduction
+set_option autoImplicit false
+
+theorem ArtinGalois.PW.continuationComparisonOfBridge_holds : ArtinGalois.PW.ContinuationComparisonOfBridge := by
+  unfold ArtinGalois.PW.ContinuationComparisonOfBridge
+  exact ArtinGaloisProofs.RankinSelbergReduction.reduce

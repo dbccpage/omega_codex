@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.TraceFormula.PicardTorsion.ReductionPart02
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueDiscs.Main
+
+namespace PadicSections
+namespace G
+namespace FrobeniusTraceFormula
+
+theorem traceFormulaModPrimePower_holds : PadicSections.G.FrobeniusTraceFormula.TraceFormulaModPrimePower :=
+  TraceFormulaOfKummerIdentity.traceFormulaModPrimePower_of_kummerElementIdentity FrobeniusTraceConstantExtension.t5_holds
+
+end FrobeniusTraceFormula
+end G
+end PadicSections

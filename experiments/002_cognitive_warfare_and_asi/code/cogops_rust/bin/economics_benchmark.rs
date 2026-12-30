@@ -10,7 +10,7 @@ const USAGE: &str =
 
 fn execute(args: &[String]) -> Result<Option<Value>, Box<dyn Error>> {
     let root = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../..")
+        .join("../../../..")
         .canonicalize()?;
     let mut repetitions = 1;
     let mut seed = Number::from(731);

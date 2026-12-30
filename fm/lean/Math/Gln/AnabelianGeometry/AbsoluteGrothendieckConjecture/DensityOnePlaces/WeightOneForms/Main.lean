@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DensityOnePlaces.WeightOneForms.FormOnCurve
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.CompactGroupGalois.CurveGroupQuotient
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalCurves.TreeAndVertexCurves
+
+namespace AbsoluteGrothendieck.ProLQuotientsDensityOne.SectionWeightOneForms
+
+theorem weightOneForms_without_poles (p : ℕ) [Fact p.Prime] : Forms_Cut p :=
+  weightOneForms_of_towerProperty (ProPCurveIsomorphisms.isomorphism_hypotheses_hold p) ProfiniteSurfaceGroupLocal.CompactGroupGalois.faithful_tower_eq_curve_group_quotient (W83.differentialInjective_holds p) (ProPCurveIsomorphisms.place_stabilisers_holds p) (ProPCurveIsomorphisms.towerProperty_holds₅ p) (ProPCurveIsomorphisms.centralisers_torsion_holds p)
+    (ProPCurveIsomorphisms.cuspSectionOpenSubgroup_holds p) (SmoothCurveNoNode.coreStatement_holds₂ p (MarkedGraphOfGroups.nodeGivesBranchPoint_holds₂ p))
+
+end AbsoluteGrothendieck.ProLQuotientsDensityOne.SectionWeightOneForms

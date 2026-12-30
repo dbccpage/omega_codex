@@ -1,0 +1,44 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.TowerChain.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.TowerChain.MaximalFreeQuotient
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.ProLQuotients.Freeness
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.ProLQuotients.OpenSubgroupQuotient
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.CompactGroupGalois.PlaceOrbits
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.CompactGroupGalois.AbsoluteGaloisSurjection
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.CompactGroupGalois.CurveGroupQuotient
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.CompactGroupGalois.LargerFixedField
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.RiemannHurwitz.UnramifiedOutside
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.Malnormality.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.SufficientConditions.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.RootsOfUnityAtCusps.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.TowerColimit.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.FieldAction.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.FieldAction.CurveField
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.PerfectKernel.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.FaithfulAction.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.ProPQuotientSignature.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.Transport.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPIsomorphisms.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitLocalTheorem.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FundamentalGroupGenerators.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClassGroupPTorsion
+
+namespace AbsoluteGrothendieck.ProfiniteSurfaceGroupLocal
+variable (p : ℕ) [Fact p.Prime]
+
+theorem profiniteSurfaceGroupLocal_Fr : Fr_Cut := ProLQuotients.gr_fr
+theorem largest_proL_quotient_holds : Up_Cut := ProLQuotients.gr_up
+theorem place_orbits_holds : Orb_Cut := CompactGroupGalois.compact_group_place_orbits
+theorem absoluteGalois_surjection_holds : Gal_Cut := CompactGroupGalois.absoluteGalois_surjective_onto_group
+theorem curve_group_quotient_holds : Cur_Cut := CompactGroupGalois.faithful_tower_eq_curve_group_quotient
+theorem riemannHurwitzOpenSubgroup_holds : RiemannHurwitzOpenSubgroup := RiemannHurwitz₂.riemannHurwitzOpenSubgroup_of_place_orbits place_orbits_holds
+theorem profiniteSurfaceGroupLocal_Nu : Nu_Cut := RootsOfUnityAtCusps.nu_main
+theorem larger_normal_subgroup_fixedField_holds : Step_Cut p := CompactGroupGalois.fixedField_larger_normal_subgroup p
+theorem malnormality_holds : Mal_Cut p := Malnormality.malnormality_of_proL_quotient p largest_proL_quotient_holds
+theorem malnormality_statement_closed : MarkedExtensionKeepsCuspClasses p := Malnormality.malnormality_statement_holds p
+theorem towerChainUnion_holds : TowerChainUnion p := TowerColimit.co_main p place_orbits_holds
+theorem transportStatement_holds : Tr_Cut p := Tr.tr_tr p curve_group_quotient_holds (CurveSurfaceGroup.curveGroupExists_holds p) (CurveSurfaceGroup.w86_Sec p) (CurveSurfaceGroup.w86_Rho p) (ProPCurveIsomorphisms.place_stabilisers_holds p)
+  (fun M _ _ _ _ _ => ClassGroupPTorsion.unramifiedQuotientGenusBound_holds₃ p (L0.Qb p) M) (ProPCurveIsomorphisms.groupIsoFromFieldIsoPosCusps_holds p)
+theorem field_action_holds : Act_Cut p := FieldAction₂.ac_act p largest_proL_quotient_holds (malnormality_holds p) (ProPCurveIsomorphisms.place_stabilisers_holds p) (transportStatement_holds p)
+theorem profiniteSurfaceGroupLocal_Full : Full_Cut p := TowerChain.as_full p CurveFundamentalGroupGenerators.fundamental_group_generation_holds CurveFundamentalGroupGenerators.padicAlgClCardContinuum_holds
+
+end AbsoluteGrothendieck.ProfiniteSurfaceGroupLocal

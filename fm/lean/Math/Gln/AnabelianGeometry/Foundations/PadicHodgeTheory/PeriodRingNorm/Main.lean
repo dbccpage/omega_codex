@@ -1,0 +1,10 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.PadicHodgeTheory.PeriodRingNorm.Reduction
+import Gln.AnabelianGeometry.Foundations.PadicHodgeTheory.PeriodRingNorm.Closedness
+import Gln.AnabelianGeometry.Foundations.PadicHodgeTheory.PeriodRingNorm.TeichmullerNorm
+import Gln.AnabelianGeometry.Foundations.PadicHodgeTheory.TeichmullerDigits.Main
+noncomputable section
+namespace PadicSections.G.LocalCurveModels
+
+theorem p1_holds : P1 := p1_of integralSubringIsClosed_holds powerNormLossBound_holds teichmullerPowerNorm_holds
+end PadicSections.G.LocalCurveModels

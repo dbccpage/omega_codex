@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.DeRhamResolution.LinearLeftInverse
+set_option autoImplicit false
+
+theorem ArtinGalois.HarmonicFormComparison.deRhamComparisonOfHeckeCochains_holds : ArtinGalois.HarmonicFormComparison.DeRhamComparisonOfHeckeCochains := by
+  unfold ArtinGalois.HarmonicFormComparison.DeRhamComparisonOfHeckeCochains
+  exact ArtinGaloisProofs.DeRhamCochainLeftInverse.main

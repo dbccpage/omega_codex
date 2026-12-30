@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.ReciprocityPrimePower.ReductionToCover
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.ReciprocityCover.Existence
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.ReciprocityCover.RamificationIndexOne
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldLFunctionRoots
+
+theorem reciprocity_holds₂ : GaloisCharacterReciprocity := reciprocity_of_separableCover separableCoverExists_holds separableCoverNormOrder_holds
+
+end FunctionFieldLFunctionRoots
+end G
+end PadicSections

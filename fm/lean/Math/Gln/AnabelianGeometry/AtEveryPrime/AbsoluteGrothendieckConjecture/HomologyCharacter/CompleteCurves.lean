@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HomologyCharacter.CompleteCurves
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.InertiaLocalTheorem.SectionOverOpenSubgroup
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights
+variable (p : ℕ) [Fact p.Prime]
+
+theorem completeCurveLocalTheorem_holds_atEveryPrime : CompleteCurveLocalTheoremFromWeightsAtEveryPrime p := InertiaLocalTheorem.completeCurveLocalTheorem_of_inertiaChiOnH2Iff_atEveryPrime (inertiaChiOnH2Iff_holds_atEveryPrime p)
+
+theorem globalChiOnH2FromWeights_holds_atEveryPrime : GlobalChiOnH2FromWeightsAtEveryPrime p := H2E_of_atEveryPrime p (completeCurveLocalTheorem_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights

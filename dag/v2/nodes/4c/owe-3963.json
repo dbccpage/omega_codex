@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16788. Recovered claim (low value): Binary receipt: a full reset merges histories (distinct histories become indistinguishable). Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_audit.md (sha256 92cd6e5cc340), binary receipt section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a2165160b716cd19eb8cfc61eb4b0ae7fa9ad9c370699c59de22b3d3cbb1adfc",
+  "statement_sha256": "6fe4794bad2cfce538b4a92352f4e8bae58d7ebc407ad06a9074b1e89a9f44bf",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "a19cd17a0350b0f9ebcf8dbcc58b3f6a9772cfc31ef7e02b2b8b8c5852b212e3"
     },
     "rationale": "The recovered obligation concerns the indistinguishability of distinct input histories after a constant reset.",
-    "reviewed_statement_sha256": "a2165160b716cd19eb8cfc61eb4b0ae7fa9ad9c370699c59de22b3d3cbb1adfc",
+    "reviewed_statement_sha256": "6fe4794bad2cfce538b4a92352f4e8bae58d7ebc407ad06a9074b1e89a9f44bf",
     "slug": "constant-reset-merges-binary-histories",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

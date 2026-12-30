@@ -1,0 +1,22 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalTheorem.Theorems
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalTheorem.GraphOfGroupsAssembly.GraphOfGroupsLevels
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalTheorem.EdgelessCase.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalTheorem.EdgelessLevel.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PuncturedLine.FundamentalGroup.PadicRestriction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalCurves.TreeAndVertexCurves
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LevelComparison.TreeComparison
+
+namespace AbsoluteGrothendieck.ProfiniteNodalTheorem
+variable (p : ℕ) [Fact p.Prime]
+theorem edgelessGraphOfGroupsCase_holds : EdgelessGraphOfGroupsCase p :=
+  EdgelessGraphOfGroups.edgelessCase_of_localTheoremEquivalence p (PuncturedLineGroup.LineFundamentalGroup.as_iff (ProfiniteSurfaceGroupLocal.isGaloisGroupUnramifiedOutside_holds p) (PuncturedLineGroup.Cv.localTheoremConverse_of_prime p) (PuncturedLineGroup.Cv.curveQuotientField_QA_holds p)) (ProfiniteSurfaceGroupLocal.malnormality_statement_closed p)
+theorem noNodeLevelHasNoEdge_holds : NoNodeLevelHasNoEdge p := EdgelessLevel.noNodeLevelHasNoEdge_of_nodeGivesBranchPoint p (ProfiniteSurfaceGroupLocal.weakHypothesesSuffice_holds p) (MarkedGraphOfGroups.nodeGivesBranchPoint_holds₂ p)
+theorem profiniteNodalTheorem_F : LevelTreeComparison.LevelVertexKernelProperty p := VertexKernelTriviality.vertexKernelsTrivial_of_levelComparison p (LevelTreeComparison.levelTrees_holds p) (LevelTreeComparison.oneCuspOpenSubgroup_holds p) (LevelTreeComparison.levelKernelGroupsProperty_holds p) (LevelTreeComparison.treeComparison_holds p)
+  (LevelTreeComparison.riemannHurwitzFormula_holds p) (LevelTreeComparison.unramifiedOfTrivialVertexKernels_holds p)
+theorem levelStatements_hold : In p := ⟨LevelTreeComparison.levelTrees_holds p, LevelTreeComparison.oneCuspOpenSubgroup_holds p, LevelTreeComparison.twistedConjugationAction_holds₂ p, LevelTreeComparison.treeComparison_holds p, LevelTreeComparison.towerComparison_holds p,
+  LevelTreeComparison.riemannHurwitzFormula_holds p, LevelTreeComparison.unramifiedOfTrivialVertexKernels_holds p, profiniteNodalTheorem_F p⟩
+theorem nodalTheoremProfinite_holds : NodalTheoremProfinite p := nodalTheoremProfinite_of_chainOfLevels p (chainOfLevels_of_levelStatements p (levelStatements_hold p))
+theorem nodalTheoremWithLevels_holds : NodalTheoremWithLevels p :=
+  GraphOfGroupsLevels.nodalTheoremWithLevels_of_graphOfGroups (levelStatements_hold p) (ProfiniteSurfaceGroupLocal.malnormality_holds p) (ProfiniteSurfaceGroupLocal.towerChainUnion_holds p) (nodal_typeTheorem_holds p) ProfiniteSurfaceGroupLocal.curve_group_quotient_holds ProfiniteSurfaceGroupLocal.profiniteSurfaceGroupLocal_Fr (rootedMaximalTree_holds p)
+    (treeMatching_holds p) (homomorphismCount_holds p) (treeRelations_holds p) surfaceVertexGroups_holds (graphFixingElements_holds p) (vertexCurve_holds p) (edgelessGraphOfGroupsCase_holds p) (noNodeLevelHasNoEdge_holds p)
+end AbsoluteGrothendieck.ProfiniteNodalTheorem

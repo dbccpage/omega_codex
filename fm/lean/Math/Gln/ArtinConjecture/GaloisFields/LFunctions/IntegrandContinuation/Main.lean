@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.IntegrandContinuation.IdentityTheorem
+set_option autoImplicit false
+set_option linter.unusedVariables false
+noncomputable section
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.Pl.xCont2_holds : ArtinGalois.AutomorphicHeckeAnalysis.Pl.XCont2 :=
+  ArtinGalois.AutomorphicHeckeAnalysis.xCont2_of ArtinGaloisProofs.PsiContinuation.continuation_base ArtinGaloisProofs.PsiContinuation.continuation_mean ArtinGaloisProofs.PsiContinuation.inv_pairFactor_holomorphic_bound
+    ArtinGaloisProofs.PsiContinuation.pairFactor_entire_continuation ArtinGaloisProofs.PsiContinuation.continuation_asai ArtinGaloisProofs.PsiContinuation.continuation_epsilon ArtinGaloisProofs.PsiContinuation.continuation_line
+    ArtinGaloisProofs.PsiContinuation.continuation_line_second_form ArtinGaloisProofs.PsiContinuation.continuation_gauss

@@ -37,7 +37,7 @@ fn reserve(scope: Scope, value: i64) -> Observation {
 #[test]
 fn frozen_cases_replay_and_witnesses_match_the_model() {
     let root = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../..")
+        .join("../../../..")
         .canonicalize()
         .unwrap();
     let base = fixture();

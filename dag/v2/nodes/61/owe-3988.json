@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16787. Recovered claim (low value): Possibility is not closed under conjunction: two incidences, no links, 0L=1L and 0L=1R are each possible but jointly not possible. Read in dag/derivations/01_pregenesis/owe_05_evidence_fable_extension.md (sha256 c23996010254), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "fca796f6c85b4f7c539af7b408d2cea191a184e7517b04a8b8cf352b60f188ef",
+  "statement_sha256": "2d52cfcf3e9aabff6e193eea114439ca75901312a032a17983cdbc8b9e54a297",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "d8e552d66a46a8462410711ffacbb86899eb1fc78bfca61a5e9606c8f84511f1"
     },
     "rationale": "Each equation holds in some locally distinct filling. Their conjunction identifies the two ends of the second incidence for any occupant type.",
-    "reviewed_statement_sha256": "fca796f6c85b4f7c539af7b408d2cea191a184e7517b04a8b8cf352b60f188ef",
+    "reviewed_statement_sha256": "2d52cfcf3e9aabff6e193eea114439ca75901312a032a17983cdbc8b9e54a297",
     "slug": "individually-realizable-incidence-equalities-with-impossible-conjunction",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

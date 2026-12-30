@@ -1,0 +1,95 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.TowerOfLevels.Stabilisers.ConjugationWeight
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.TowerOfLevels.TowerClasses.FormRelations
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.TowerOfLevels.Persistence.WeightZeroForms
+
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.Ee
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0
+  AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower Filter Topology Matrix
+
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+open AbsoluteGrothendieck.DeterminantFactorization AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.Dc
+variable {X : CtxAtEveryPrime p}
+
+theorem abelianHom_ab_coord_of_isFull_atEveryPrime (M : L0.ModAtEveryPrime X) (hM : M.IsFull) (i : Fin M.h) : AbH p X.ρ M.V fun v => M.ab v i :=
+  ⟨isHom_ab_coord₇_atEveryPrime M i, fun v hv => congrFun ((hM v).2 hv) i⟩
+
+theorem exists_eq_sum_ab_mul_of_isFull_atEveryPrime (M : L0.ModAtEveryPrime X) (hM : M.IsFull) {l : X.F → ℤ_[p]} (hl : AbH p X.ρ M.V l) :
+    ∃ a : Fin M.h → ℤ_[p], ∀ v ∈ M.V, l v = ∑ i, M.ab v i * a i := by
+  classical
+  obtain ⟨c, hc⟩ := HodgeTateAction.ht_factor (exists_pair_foxDerivationMatrix₂_atEveryPrime M).1 (isHom_ab_coord₇_atEveryPrime M) (exists_mem_ab_eq₃_atEveryPrime M) (Xx.zc_comp_mem_homSpace_atEveryPrime hl.1) fun v hv => by
+    rw [hl.2 v ((hM v).1 hv), map_zero]
+  choose w hw hw' using fun i => exists_mem_ab_eq₃_atEveryPrime M (Pi.single i 1)
+  have e : ∀ v : M.V, GaussFieldAbelConverse.zc p (l v) = form c (M.ab v) := fun v =>
+    (hc v).trans (Finset.sum_congr rfl fun i _ => mul_comm _ _)
+  have hinj : Function.Injective (GaussFieldAbelConverse.zc p) := (algebraMap ℚ_[p] ℂ_[p]).injective.comp Subtype.val_injective
+  refine ⟨fun i => l (w i), fun v hv => hinj ?_⟩
+  rw [e ⟨v, hv⟩, map_sum]
+  refine Finset.sum_congr rfl fun i _ => ?_
+  rw [map_mul, e ⟨w i, hw i⟩, hw', form_single_one₇]
+
+theorem norm_apply_le_mul_of_eq_form_atEveryPrime {V : Subgroup X.F} {Ω : Type} [NormedField Ω] [NormedAlgebra ℂ_[p] Ω] [IsUltrametricDist Ω]
+    (Y : ContinuousPadicComplexHoms p V →ₗ[ℂ_[p]] Ω) {h : ℕ} (L : X.F → Fin h → ℤ_[p]) (hL : ∀ i, IsHom p V fun v => L v i) (B D : ℝ)
+    (hB : 0 ≤ B) (hD : 0 ≤ D) (hY : ∀ i (φ : ContinuousPadicComplexHoms p V), (∀ v : V, (φ : V → ℂ_[p]) v = GaussFieldAbelConverse.zc p (L v i)) → ‖Y φ‖ ≤ B)
+    (c : Fin h → ℂ_[p]) (hc : ∀ i, ‖c i‖ ≤ D) (φ : ContinuousPadicComplexHoms p V) (hφ : ∀ v : V, (φ : V → ℂ_[p]) v = form c (L v)) :
+    ‖Y φ‖ ≤ D * B := by
+  let ψ : Fin h → ContinuousPadicComplexHoms p V := fun i => ⟨_, Xx.zc_comp_mem_homSpace_atEveryPrime (hL i)⟩
+  have e : φ = ∑ i, c i • ψ i := Subtype.ext (funext fun v => by simp [ψ, hφ v, form, mul_comm])
+  rw [e, map_sum]
+  refine IsUltrametricDist.norm_sum_le_of_forall_le_of_nonneg (by positivity) fun j _ => ?_
+  rw [map_smul, norm_smul]
+  exact mul_le_mul (hc j) (hY j _ fun _ => rfl) (norm_nonneg _) hD
+
+end
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.Ee
+
+end
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.Ee
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0
+  AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower Filter Topology Matrix
+
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+
+theorem comp_conj_mem_weightSpace_atEveryPrime (X : CtxAtEveryPrime p) {V : Subgroup X.F} (hV : IsOpen (V : Set X.F)) (s : X.F)
+    (hs : ∀ u ∈ V, s * u * s⁻¹ ∈ V) {k : ℤ} {φ : V → ℂ_[p]} (h : φ ∈ HomsOfWeight₂ p X.ρ V k) :
+    (fun u : V => φ ⟨s * u * s⁻¹, hs u u.2⟩) ∈ HomsOfWeight₂ p X.ρ V k := by
+  obtain ⟨H, h1, h2, h3⟩ := h
+  obtain ⟨H', g1, g2, hK, -⟩ := X.hyp.1.2.2.2.2.2 V hV
+  let K : Subgroup X.H0 :=
+    { carrier := {σ | (σ : padicInertiaSubgroup p) ∈ H' ∧ X.ρ σ s * s⁻¹ ∈ V}
+      one_mem' := ⟨H'.one_mem, by simp⟩
+      mul_mem' := fun {a b} ha hb => ⟨H'.mul_mem ha.1 hb.1, by
+        have := V.mul_mem ((hK a ha.1 _).2 hb.2) ha.2
+        simpa [mul_assoc] using this⟩
+      inv_mem' := fun {a} ha => ⟨H'.inv_mem ha.1, by
+        have := V.inv_mem ((hK a⁻¹ (H'.inv_mem ha.1) _).2 ha.2)
+        simpa [mul_assoc] using this⟩ }
+  have hc : Continuous fun σ : X.H0 => X.ρ σ s * s⁻¹ :=
+    (X.hyp.1.2.2.2.2.1.comp (continuous_id.prodMk continuous_const)).mul continuous_const
+  have hKo : IsOpen (K : Set X.H0) := (g1.preimage continuous_subtype_val).inter (hV.preimage hc)
+  have hK2 : IsOpen ((K.map X.H0.subtype : Subgroup (padicInertiaSubgroup p)) : Set (padicInertiaSubgroup p)) := by
+    rw [Subgroup.coe_map]
+    exact X.hyp.1.2.1.isOpenMap_subtype_val _ hKo
+  refine ⟨H ⊓ K.map X.H0.subtype, by rw [Subgroup.coe_inf]; exact h1.inter hK2, inf_le_left.trans h2,
+    ⟨h3.1.1.comp (((continuous_const.mul continuous_subtype_val).mul continuous_const).subtype_mk _),
+      fun u v => ?_⟩, fun σ hσ u hu => ?_⟩
+  · rw [← h3.1.2]
+    exact congrArg φ (Subtype.ext (by simp [mul_assoc]))
+  · have hσK : σ ∈ K := (Subgroup.mem_map_iff_mem X.H0.subtype_injective).1 hσ.2
+    have hm : X.ρ σ (s * u * s⁻¹) ∈ V := (hK σ hσK.1 _).2 (hs u u.2)
+    refine Eq.trans ?_ (h3.2 σ hσ.1 ⟨s * u * s⁻¹, hs u u.2⟩ hm)
+    exact (Xx.homSpace_apply_conj_atEveryPrime (φ := φ) h3.1 ⟨_, hσK.2⟩ _).symm.trans (congrArg φ (Subtype.ext (by simp [mul_assoc])))
+
+end
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.LevelTower.Ee
+
+end

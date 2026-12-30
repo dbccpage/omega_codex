@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16708. Recovered claim (low value): variable_duration_burst_and_graceful_degradation_shedding: Multi-tick variable-duration incidents and graceful-degradation shedding under denied horizon expansion: 1. general multi-tick variable-duration overlap law: when Incident 1 has duration p1 = 2 and tight SLA deadline D1 = s0 + 2 (so non-pr Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2126. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.variable_duration_burst_and_graceful_degradation_shedding) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "d1c34cb1cbec6517bcf275e72cc2475f3c234a660c22d7f41f2800e531d7ca10",
+  "statement": "Discharged by DER-16708. Recovered claim (low value): variable_duration_burst_and_graceful_degradation_shedding: Multi-tick variable-duration incidents and graceful-degradation shedding under denied horizon expansion: 1. general multi-tick variable-duration overlap law: when Incident 1 has duration p1 = 2 and tight SLA deadline D1 = s0 + 2 (so non-pr Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2126. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.variable_duration_burst_and_graceful_degradation_shedding) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8fa77ee76f92fde1f5275b601fdcbeea134f45769765f320b62631db96285980",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

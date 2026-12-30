@@ -1,0 +1,21 @@
+import Gln.ArtinConjecture.AllFieldsProofs.HeckeAlgebras.OrdinaryLine.Main
+import Gln.ArtinConjecture.AllFieldsProofs.HeckeAlgebras.OrdinaryLine.CommonEigenvector
+import Gln.ArtinConjecture.AllFieldsProofs.HeckeAlgebras.OrdinaryLine.StableSpan
+import Gln.ArtinConjecture.AllFieldsProofs.HeckeAlgebras.OrdinaryLine.Contraction
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.BettiBound.Reduction
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.BettiBound.WeightModel
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.BettiBound.GeneralisedEigenspaceDoubling
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.BettiBound.HarmonicForms
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.HarmonicCochains.Main
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.HarmonicCochains.IntertwinerExpansion
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.HarmonicCochains.CoefficientCochains
+import Gln.ArtinConjecture.AllFieldsProofs.AutomorphicForms.HarmonicCochains.OrdinaryMultiplicityOne
+set_option autoImplicit false
+namespace ThetaMeasures
+
+theorem line_holds : Line := lineOf_holds lineEig_holds lineSpan_holds lineContract_holds
+
+theorem betti_holds : Betti :=
+  bettiOf_holds bettiModelExists_holds bettiEigenspaceDoubling_holds bettiHarmonicHecke_holds (classOf2_holds classExp2_holds classCo_holds classLine2_holds)
+
+end ThetaMeasures

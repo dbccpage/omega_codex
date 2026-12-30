@@ -1,0 +1,12 @@
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.BreuilKisinModules.Main
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.PotentialDiagonalisability.LocalToGlobal
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.AdmissibleRepresentations.UnramifiedCrystalline
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.CharacterSumConnection.Main
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+noncomputable section
+namespace ArtinAllFieldsProofs.ClosedDeRhamCriterion
+
+theorem crit : LocalLiftingRing.T.Crit PadicHodge.D := PadicHodge.T.ConnectsRelationProperties.crit (PadicHodge.local_connectedness_laws PadicHodge.local_admissibility_laws BreuilKisin.kisin_potentially_crystalline_lifting_rings)
+
+end ArtinAllFieldsProofs.ClosedDeRhamCriterion

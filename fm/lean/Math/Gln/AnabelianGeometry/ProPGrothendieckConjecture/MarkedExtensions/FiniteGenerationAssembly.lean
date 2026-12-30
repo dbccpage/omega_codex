@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedExtensions.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedExtensions.FieldTheory.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedExtensions.FieldTheory.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedExtensions.FieldTheory.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedExtensions.FieldTheory.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedExtensions.FieldTheory.Resolvent.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedExtensions.FieldTheory.RestrictScalarsAutomorphisms
+
+noncomputable section
+namespace ProPGrothendieck.MarkedExtensions₂
+open Multiplicative ProPGrothendieck.MeasureValuedCocycles ProPGrothendieck.CuspidalExtension
+theorem fg_holds : GeometricPartFinitelyGenerated := fg_of (unramifiedCharacters_of_hypotheses kf_holds (statement_of_riemann_inequality (riemannInequality_of_subspaceExtensionStatement subspaceExtensionStatement_holds) (powerValuesAtPlaces_of (pt_of r2_holds is_holds)))) (smallActionsFinitelyGenerated_of_hypothesis hallSubgroup_holds)
+theorem FG_and_CK : GeometricPartFinitelyGenerated ∧ TowersExtendOverAnyField := ⟨fg_holds, CK_of_EXT_of_DEN_of_FG frameExtendsToAllLevels_holds den_holds fg_holds⟩
+end ProPGrothendieck.MarkedExtensions₂

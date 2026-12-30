@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.InertialTypes
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.BoundedConductorFiniteness
+import Gln.Functoriality.Statements.Statements.LocalLanglands.Conductors
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.InertialTypesFiniteConductor
+def InertFinC : Prop := LocalCorrespondence.LLC → WeilDeligneDictionary.Conductors → ArtinGalois.WeilRepBoundedConductorFiniteness.FinCond → ArtinGalois.InertialFinitenessGaloisExt.InertFin
+end ArtinGalois.InertialTypesFiniteConductor

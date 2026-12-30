@@ -724,7 +724,7 @@ export function ClaimPage() {
           Atlas Claim Map & Monograph Passages
         </h2>
         <p className="mt-1 text-xs" style={{ color: "var(--muted)" }}>
-          From <code className="font-mono-code">atlas/atlas_claim_map.yaml</code> (source
+          From <code className="font-mono-code">atlas/000-ATLAS-DAG/atlas_claim_map.yaml</code> (source
           crosswalk only; DAG status governs).
         </p>
 

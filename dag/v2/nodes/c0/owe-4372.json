@@ -32,9 +32,9 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24372. Recovered claim (low value): On the directed 4-cycle, <d0 alpha, constant k cochain> = 0 (hodge_orthogonal_decomposition; docstring says no decomposition shown) Read in atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 427-460. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24372. Recovered claim (low value): On the directed 4-cycle, <d0 alpha, constant k cochain> = 0 (hodge_orthogonal_decomposition; docstring says no decomposition shown) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 427-460. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "73c107ddb157a8c83ecc41e448b594e8be778e9260a6dd4183ec89362e8685e2",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

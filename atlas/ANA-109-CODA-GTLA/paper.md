@@ -160,6 +160,15 @@ only if they differ by a vector in $\operatorname{im}C$. A leftover is not
 a decision and not an origin story. See A Theorems A-T1–T7 and Proposition
 A-P1.
 
+| Job | Home paper | What this package does |
+|---|---|---|
+| Obstruction leftover $\Phi_1,\Gamma_2$ | FOC | Reads declared numbers; Python may call the FOC solver |
+| Standing pair | FDA | Reads a licence flag; does not inhabit FDA `Standing` |
+| Transport square | MUR | Not re-proved |
+| Overlap glue | OR | Boolean `gluingSucceeded`; not OR-T1 |
+| Coarse/fine look | CS | Boolean `refinementConsistent`; not CS-T3 |
+| Leftover vector $x-Cx$ | A | Leftover constructor; the Lean file carries `Coda.A` |
+
 Those six jobs remain six jobs. Composing them in a finite evaluator does
 not identify leftover with standing, glue with a grant, or a shadow with
 the original.
@@ -442,19 +451,21 @@ the standing branch on leftover zero without the licence flag, or routing
 a closed leftover to the standing branch, is a fault the tests are
 written to kill.
 
-Lean files in `lean4/`:
+The Lean is one file, `lean4/CODAGTLA.lean`, with no imports beyond the
+prelude. In order it holds:
 
-- `D01D02Records.lean` — presentations, spans, traces, the
-  three terminal constructors;
-- `T01SpanPullback.lean` — Theorems GTLA-T1–T5;
-- `T02MasterNormalForm.lean` — the finite evaluator and
-  Theorems GTLA-T6–T7;
-- `T03AuthorityFirewall.lean` — Theorems GTLA-T8–T10;
-- `Algebra.lean` — wraps reconstruction leftover identities
-  from A, so this package can *cite* them; it does not re-prove them;
-- `Core.lean` — re-exports the files above.
+- the reconstruction foundations and the vendored `Coda.A` residual algebra,
+  so this package can *cite* those identities; it does not re-prove them;
+- presentations, spans, traces and the three terminal constructors
+  (Definitions GTLA-D1–D4);
+- Theorems GTLA-T1–T5;
+- the finite evaluator (Definition GTLA-D5) and Theorems GTLA-T6–T7;
+- Theorems GTLA-T8–T10;
+- axiom audits for the declarations above.
 
-There are no `sorry` stubs in those files. The local theorems use the
+Its header maps each GTLA identifier to its Lean declaration.
+
+There are no `sorry` stubs in that file. The local theorems use the
 ordinary Lean kernel. Bicategories, H3'' glue of overlapping shadows, and
 a general linear-programming duality theorem are not proved here.
 

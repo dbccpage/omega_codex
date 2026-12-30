@@ -50,10 +50,10 @@
     "N20",
     "N23"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Every supplied Unpointed admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.",
-  "statement_sha256": "9b33380443c61e4c3225d3e3a56a36a0fae6d30a4c8da399ffbd17ad9968a7d8",
+  "statement_sha256": "802b53927fedff4c26e374168d69c714582b4e3430d1f256e77dd04dd51d4597",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [
     {
@@ -88,7 +88,7 @@
     "rationale": "The extension attains the four-place set-map bound for a supplied orbit. The separate finite matrix retraction loses a distinction in imaginary coherence.",
     "reviewed_statement_sha256": "9b33380443c61e4c3225d3e3a56a36a0fae6d30a4c8da399ffbd17ad9968a7d8",
     "slug": "four-place-half-exchange-and-coherence-loss",
-    "status": "CURRENT",
+    "status": "NEEDS_RE_REVIEW",
     "topic_review": "statement-reviewed"
   },
   "title": "Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence"

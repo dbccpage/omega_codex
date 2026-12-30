@@ -1,0 +1,11 @@
+import Gln.Reciprocity.RegularWeight.Assembly.Reciprocity.PadicHodgeProperties
+import Gln.Reciprocity.RegularWeight.Assembly.LocalGlobalCompatibility.SemistableAllWeights
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.RefinementsAtP.LocalDataOverP
+namespace ReciprocityAssembly
+open RegularReciprocity RegularReciprocity.St WeightedShifting
+theorem degreeShiftingLocalGlobalCharpoly_holds : NormFunctor.DegreeShiftingLocalGlobalCharpoly := degreeShiftingLocalGlobalCharpoly_of_van van
+theorem iwahoriSemistableGaloisRep_holds : SemistableCompatibility.T.IwahoriSemistableGaloisRep := iwahoriSemistableGaloisRep_of_van_autB van SemistableCompatibility.BlockE.autB
+theorem degreeShiftingLocalGlobalWeight_holds : ChangeOfWeight.T.DegreeShiftingLocalGlobalWeight := degreeShiftingLocalGlobalWeight_of_van van
+theorem iwahoriDegreeShifting_holds : SemistableCompatibility.T.IwahoriDegreeShifting := iwahoriDegreeShifting_of_van_autB van SemistableCompatibility.BlockE.autB
+theorem l4pureD : FontaineMazurPureWeights .pcr ∧ FontaineMazurSymmetricMonodromy := ⟨l4pure degreeShiftingLocalGlobalCharpoly_holds, l4sym_of_degreeShifting degreeShiftingLocalGlobalCharpoly_holds⟩
+end ReciprocityAssembly

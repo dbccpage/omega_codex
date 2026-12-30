@@ -1,0 +1,22 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.IrreducibleRepresentations
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.PadicEmbeddings
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.WeilGroups
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.SymmetricPowerTerm
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.ParameterFamily
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.GlobalCorrespondence
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.LocalComponent
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.CuspidalComponents
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.IrreducibleCharacter
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.ParabolicInduction
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.LeastSlope
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.LanglandsClassification
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.ArtinMap
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.PadicGroups.LocalLanglandsComparison.Composition
+
+namespace GeneralLinearForms.LocalLanglandsComparisonSteps
+
+theorem result (G : Given) : Result :=
+  have := Footing.second G.transfers
+  result_of s_good s_prime s_weil s_term s_family s_canon s_component s_global s_single s_embeds s_split s_local s_artin G
+
+end GeneralLinearForms.LocalLanglandsComparisonSteps

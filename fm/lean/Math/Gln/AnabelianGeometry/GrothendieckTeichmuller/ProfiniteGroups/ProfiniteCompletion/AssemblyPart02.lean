@@ -1,0 +1,22 @@
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.ProfiniteGroups.ProfiniteCompletion.AssemblyPart01
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.Assembly.LemmasPhi.Part01
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part01
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part02
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part03
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part04
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part06
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part07
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part09
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part10
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part11
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part12
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part13
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.Assembly.LemmasPhi.Part12
+namespace PadicSections.GrothendieckTeichmullerTheory
+open EquivariantTuples
+theorem profiniteCompletionAssembly_holds : EquivarianceFacts := ⟨fundamentalGroupAction_ninth_holds, fundamentalGroupAction_fifth_holds, fundamentalGroupAction_sixth_holds, fundamentalGroupAction_tenth_holds, fundamentalGroupAction_fourth_holds⟩
+theorem qd_of_lib (l : BaseFacts) : TeichmullerClauseB := equivarianceConclusion_holds l.b profiniteCompletionAssembly_holds fundamentalGroupAction_first_holds fundamentalGroupAction_third_holds fundamentalGroupAction_eleventh_holds l.ge l.lim fundamentalGroupAction_seventh_holds fundamentalGroupAction_eighth_holds
+theorem el_of_lib (l : BaseFacts) : InverseLimitImplication := galoisActionAuxStatement_holds l.b profiniteCompletionAssembly_holds fundamentalGroupAction_first_holds fundamentalGroupAction_third_holds fundamentalGroupAction_eleventh_holds l.ge l.lim fundamentalGroupAction_second_holds fundamentalGroupAction_eighth_holds
+theorem step_closed2 (l : BaseFacts) (evf : Y.AssemblyPremises → Y.EVf) (auxEvaluation : Y.AssemblyPremises → Y.EVo) (t4 : Y.AssemblyPremises → Y.T4) : InductionStep₂ :=
+  step_closed l (el_of_lib l) (qd_of_lib l) profiniteCompletionAssembly_holds X.pushImplication_holds X.cyc_holds₃ evf auxEvaluation t4
+end PadicSections.GrothendieckTeichmullerTheory

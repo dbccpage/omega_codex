@@ -1,0 +1,15 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.CrossedProducts.LocalTheorem.NonsplitExtension
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.CrossedProducts.LocalTheorem.CrossedProductTower
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.X
+variable {p : ℕ} [Fact p.Prime] (h : Q.ClassHypotheses₂AtEveryPrime p)
+include h
+
+theorem x_Out_atEveryPrime : OutAtEveryPrime p :=
+  ⟨Q.completeCurveLocalTheorem₂_Cof_atEveryPrime h, Q.completeCurveLocalTheorem₂_R1_atEveryPrime h, Q.completeCurveLocalTheorem₂_ABg_atEveryPrime h, Q.completeCurveLocalTheorem₂_ChowG_atEveryPrime h, Q.completeCurveLocalTheorem₂_Vis_atEveryPrime h, Q.surface_smallSubgroupCleanQuotientRankThree_atEveryPrime p, Q.surface_rankFormula_atEveryPrime p, Q.completeCurveLocalTheorem₂_Pt_atEveryPrime h,
+    Q.surfaceWeightOneVector_holds_atEveryPrime p⟩
+
+theorem localTheoremForExtension_holds_atEveryPrime : LocalTheoremForExtensionAtEveryPrime p := localTheoremForExtension_of_towers_atEveryPrime h (x_Out_atEveryPrime h)
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.X

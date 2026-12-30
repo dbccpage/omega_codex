@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.Regularity
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.CauchyRectangle
+set_option autoImplicit false
+namespace ArtinGalois.FactorConvergenceClaims
+
+theorem fReg_holds : ArtinGalois.FactorConvergenceClaims.IntegrandFactorsEntire := ArtinGaloisProofs.FactorRegularityProof.factorRegularity_holds
+
+theorem shear_holds : ArtinGalois.FactorConvergenceClaims.Shear := ArtinGaloisProofs.FactorRegularityProof.shear
+
+end ArtinGalois.FactorConvergenceClaims

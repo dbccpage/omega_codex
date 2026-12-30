@@ -1,0 +1,18 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HodgeTateWeights.EigensectionCount
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HodgeTateWeights.EigensectionCount.LineCase
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HodgeTateWeights.EigensectionCount.LineField
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HodgeTateWeights.OpenSubgroupCurve.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PuncturedLine.GenusZeroConverse
+
+namespace AbsoluteGrothendieck.CurveHodgeTateWeights
+variable (p : ℕ) [Fact p.Prime]
+
+theorem w85_LT : LT_Cut p := EigensectionCount.dec_lt
+theorem openSubgroupIsCurveGroup_holds : OpenSubgroupIsCurveGroup p := Lc.lineCover_lc p
+theorem puncturedLineHomologyHodgeTate_holds : PuncturedLineInertia.PuncturedLineHomologyHodgeTate p :=
+  EigensectionCount.puncturedLineHomologyHodgeTate_of_exists_of_quotient (eigensection_count_holds p) (w85_LT p) (openSubgroupIsCurveGroup_holds p) (PuncturedLineInertia.puncturedLineGroupType_holds p) (PuncturedLineInertia.puncturedLineGroupExists_holds p) (PuncturedLineInertia.puncturedLineGroupQuotient_holds p)
+theorem localTheoremConverse_holds₃ : PuncturedLineInertia.LocalTheoremConverse p := PuncturedLineInertia.localTheoremConverse_of_homologyHodgeTate p (puncturedLineHomologyHodgeTate_holds p)
+theorem localTheoremEquivalence_holds₃ : PuncturedLineInertia.LocalTheoremEquivalence p := PuncturedLineInertia.localTheoremEquivalence_of_homologyHodgeTate p (puncturedLineHomologyHodgeTate_holds p)
+theorem existsCompleteCurveInstance_holds₁₁ : PuncturedLineInertia.ExistsCompleteCurveInstance p := PuncturedLineInertia.existsCompleteCurveInstance_of_homologyHodgeTate p (puncturedLineHomologyHodgeTate_holds p)
+
+end AbsoluteGrothendieck.CurveHodgeTateWeights

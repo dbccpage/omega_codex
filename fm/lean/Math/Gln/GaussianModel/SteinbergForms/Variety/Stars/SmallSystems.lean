@@ -1,0 +1,8 @@
+import Gln.GaussianModel.SteinbergRankThree.Surface.Polarisation.SmallSystems
+import Gln.GaussianModel.SteinbergRankThree.Surface.Polarisation.MatrixApproximation
+namespace SteinbergForms
+export SteinbergRankThree (HasSubexponentialMultiplicity₂ exists_relations)
+namespace Stars
+export SteinbergRankThree.Stars (Layer exists_layer exists_mimics exists_matrices flatExt_of_le_adjoin)
+end Stars
+end SteinbergForms

@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.StatementWithoutWeilPairing
+import Gln.AnabelianGeometry.Foundations.WildCovers.WildGroup.WeakScalarAction
+import Gln.AnabelianGeometry.Foundations.WildCovers.PadicLogarithm.Series
+import Gln.AnabelianGeometry.Foundations.WildCovers.PadicLogarithm.Equality
+import Gln.AnabelianGeometry.Foundations.WildCovers.PadicLogarithm.Bound
+import Gln.AnabelianGeometry.Foundations.WildCovers.PadicLogarithm.NormOfNaturals
+
+namespace PadicSections
+namespace Y
+
+def WildDataOfConditionsNoWeilPairing := wildData_of_wildCurveConditionsNoWeilPairing primitiveScalarLogOfScalar_holds padicLogConvergesAdditive_holds isometryCommutesWithPadicLog_holds padicLogBoundedOnDiscreteSubfield_holds natNormIsPrimeInvPower_holds
+
+end Y
+end PadicSections

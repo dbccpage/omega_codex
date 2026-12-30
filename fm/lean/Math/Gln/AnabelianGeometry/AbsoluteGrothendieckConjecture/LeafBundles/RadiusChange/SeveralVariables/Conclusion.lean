@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafBundles.RadiusChange.SeveralVariables.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafBundles.RadiusChange.SeveralVariables.ArbitraryCoordinate
+
+namespace AbsoluteGrothendieck.LeafBundles.RadiusChange
+
+open AbsoluteGrothendieck.PadicPeriodAnalysis.CharacteristicPolynomial
+
+theorem charpoly_radius_change_of_first_variable (hmid : intermediatePolyradiusData) (h0 : radiusChangeFirstVariable) : radiusChangeSameOperator :=
+  charpoly_radius_change_of_coordinate hmid (radiusChangeCoordinate_of h0)
+
+end AbsoluteGrothendieck.LeafBundles.RadiusChange

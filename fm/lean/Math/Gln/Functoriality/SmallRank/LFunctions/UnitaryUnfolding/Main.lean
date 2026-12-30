@@ -1,0 +1,6 @@
+import Gln.Functoriality.SmallRank.LFunctions.UnitaryUnfolding.ReductionToPureSections
+import Gln.Functoriality.SmallRank.LFunctions.UnitaryUnfolding.PureSection
+noncomputable section
+namespace UnitaryWhittaker
+theorem tII : PlaceByPlaceStatementAll := placeByPlaceAll_of_pureSectionUnfoldingIdentityAll UnramifiedFixedVectorUnique.pureSectionUnfoldingIdentityAll₂
+end UnitaryWhittaker

@@ -6,6 +6,7 @@ import argparse
 from pathlib import Path
 from typing import Sequence
 
+from ..domain.services.dag_v2_reader import ATLAS_HOME
 from .container import AtlasContainer
 from .presenters import unwrap_or_value_error
 
@@ -31,7 +32,7 @@ def run_build_reconstruction_edition(argv: Sequence[str] | None = None, page_pat
     parser.add_argument("--revision", help="Git commit to publish; defaults to the current map edition")
     args = parser.parse_args(list(argv) if argv is not None else None)
     root = args.root.resolve()
-    target_page = page_path or (_repo_root() / "atlas/reconstruction_map.html")
+    target_page = page_path or (_repo_root() / ATLAS_HOME / "reconstruction_map.html")
     container = AtlasContainer(repo_root=root)
     summary = unwrap_or_value_error(
         container.build_reconstruction_edition().execute(page_path=target_page, revision=args.revision)
@@ -44,12 +45,12 @@ def run_build_reconstruction_edition(argv: Sequence[str] | None = None, page_pat
 
 
 def run_build_reconstruction_map(argv: Sequence[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Refresh the embedded snapshot in atlas/reconstruction_map.html from the working tree.")
+    parser = argparse.ArgumentParser(description="Refresh the embedded snapshot in the Atlas reconstruction_map.html from the working tree.")
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--page", type=Path)
     args = parser.parse_args(list(argv) if argv is not None else None)
     root = args.root.resolve()
-    page = args.page or (root / "atlas/reconstruction_map.html")
+    page = args.page or (root / ATLAS_HOME / "reconstruction_map.html")
     container = AtlasContainer(repo_root=root)
     info = unwrap_or_value_error(container.build_reconstruction_map().execute(root=root, page_path=page))
     print(f"{info['page_name']}: {info['nodes']} nodes, {info['claims']} claims, {info['edges']} edges")
@@ -65,7 +66,7 @@ def run_build_dag_file_index(argv: Sequence[str] | None = None) -> int:
     ops_dir = Path(__file__).resolve().parents[1]
     container = AtlasContainer(repo_root=root)
     result = container.build_dag_file_index().execute(
-        atlas_dir=root / "atlas",
+        atlas_dir=root / ATLAS_HOME,
         template_path=ops_dir / "dag_file_index.html",
         revision=args.revision,
         check=args.check,
@@ -85,7 +86,7 @@ def run_export_reconstruction(argv: Sequence[str] | None = None) -> int:
     container = AtlasContainer(repo_root=root)
     exported = unwrap_or_value_error(
         container.export_reconstruction().execute(
-            atlas_dir=root / "atlas", button_to_filename=EXPORTS, check=args.check
+            atlas_dir=root / ATLAS_HOME, button_to_filename=EXPORTS, check=args.check
         )
     )
     for filename in exported:
@@ -97,7 +98,7 @@ def run_build_wall_map(argv: Sequence[str] | None = None) -> int:
     del argv
     root = _repo_root()
     container = AtlasContainer(repo_root=root)
-    unwrap_or_value_error(container.build_wall_map().execute(atlas_dir=root / "atlas"))
+    unwrap_or_value_error(container.build_wall_map().execute(atlas_dir=root / ATLAS_HOME))
     return 0
 
 
@@ -108,7 +109,7 @@ def run_package_wall_atlas(argv: Sequence[str] | None = None) -> int:
     root = _repo_root()
     container = AtlasContainer(repo_root=root)
     count, edition = unwrap_or_value_error(
-        container.package_wall_atlas().execute(root=root, atlas_dir=root / "atlas", output_path=args.output)
+        container.package_wall_atlas().execute(root=root, atlas_dir=root / ATLAS_HOME, output_path=args.output)
     )
     print(f"{count:,} DAG files from {edition[:12]} included in {args.output}")
     return 0
@@ -122,7 +123,7 @@ def run_refresh_wall_atlas(argv: Sequence[str] | None = None) -> int:
     root = _repo_root()
     container = AtlasContainer(repo_root=root)
     unwrap_or_value_error(
-        container.refresh_wall_atlas().execute(atlas_dir=root / "atlas", revision=args.revision, zip_path=args.zip)
+        container.refresh_wall_atlas().execute(atlas_dir=root / ATLAS_HOME, revision=args.revision, zip_path=args.zip)
     )
     return 0
 

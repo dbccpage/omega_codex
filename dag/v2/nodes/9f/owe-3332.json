@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16429. Recovered claim (medium value): Any DetectorAdequacy certificate (positive control passes, negative control fails) rules out both constant detectors (detector_adequacy_rejects_constant_detectors) Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 175-192. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "dd397e5f6025c7dacacdc1acdb29ea73c3cc5e136009d3214c012b65192d7685",
+  "statement_sha256": "49b304365be455489b0a87d1516c935fe56ec5aaa50beed5615ca38d69623647",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "e0c6c834a9010ca53f5401d37f6655f395af37fb3a3dc97c33ef401dd7ade351"
     },
     "rationale": "The original obligation and its recorded result both concern detector controls exclude constant classifiers.",
-    "reviewed_statement_sha256": "dd397e5f6025c7dacacdc1acdb29ea73c3cc5e136009d3214c012b65192d7685",
+    "reviewed_statement_sha256": "49b304365be455489b0a87d1516c935fe56ec5aaa50beed5615ca38d69623647",
     "slug": "detector-controls-exclude-constant-classifiers",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

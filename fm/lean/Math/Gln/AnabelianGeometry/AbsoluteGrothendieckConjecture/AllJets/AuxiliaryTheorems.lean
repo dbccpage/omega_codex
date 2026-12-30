@@ -1,0 +1,57 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.SemisimplePart
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.FunctionalWeights.WeightProperties
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.Generators.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.Generators.LevelBound
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.Conjugation.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.DirectionExistence.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.Curl.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.KoszulHomology.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.KoszulHomology.KernelToModule
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.Semisimplicity.CubicForm
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.LevelVanishing.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.LevelOperators.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.TensorRelations.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.QuadraticFormVanishing.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.LeadingFormRealization.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.NilpotentDerivation.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.FiltrationInduction.AllOrders
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.DirectionInvariance.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.JetCoordinates.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.SenExponential.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.IntegralWeights.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.VanishingOrder.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AllJets.TorsionPointJets.Main
+
+namespace AbsoluteGrothendieck.DepthThreeToAllJets
+variable (p : ℕ) [Fact p.Prime]
+
+theorem allJets_semisimplePartExists_holds : SemisimplePartExists := SemisimplePart₂.semisimplePartExists_holds
+theorem senOperatorBasicFacts_holds : SenOperatorBasicFacts p := by apply FunctionalWeights.senOperatorBasicFacts_of_prime
+theorem senOperatorWeightFacts_holds : SenOperatorWeightFacts p := by apply FunctionalWeights.senOperatorWeightFacts_of_prime; exact allJets_semisimplePartExists_holds
+theorem generatorsExist_holds₂ : GenericOrGeneratorStatement p := by apply GeneratorDifferences.generatorsExist_holds
+theorem functionNormBound_holds₂ : FunctionNormBound p := by apply GeneratorDifferences.functionNormBound_allJets_holds
+theorem conjugationShiftsByDirection_holds₂ : ConjugationShiftsByDirection p := by apply ConjugationDerivative.conjugationShiftsByDirection_holds
+theorem directionExistsInnerModSquare_holds : DirectionExistsInnerModSquare p := by apply DirectionExistence.directionExistsInnerModSquare_of_senOperatorWeightFacts; exacts [allJets_semisimplePartExists_holds, senOperatorWeightFacts_holds p]
+theorem relatorKillerIsCurl_holds : RelatorKillerIsCurl p := by apply Curl₂.relatorKillerIsCurl_holds₂
+theorem koszul_closedFamiliesAreBoundaries_holds : KoszulClosedFamiliesAreBoundaries p := by apply KoszulHomologyDirections.closedFamiliesAreBoundaries_holds₂
+theorem depthThreeToAllJets_HP : HP_Cut p := by apply KoszulHomologyDirections.kernel_to_module_of_closedFamiliesAreBoundaries; exacts [generatorsExist_holds₂ p, senOperatorWeightFacts_holds p, koszul_closedFamiliesAreBoundaries_holds p]
+theorem descentFromSubgroup_holds : DescentStep₂ p := JetSemisimplicity.descentFromSubgroup_of_senOperatorWeightFacts p (senOperatorWeightFacts_holds p)
+theorem squarefreeAnnihilatorOnKernel_holds : SquarefreeAnnihilatorOnKernel p := JetSemisimplicity.squarefreeAnnihilatorOnKernel_of_senOperatorWeightFacts p allJets_semisimplePartExists_holds (senOperatorWeightFacts_holds p)
+theorem vanishingOnLevels_holds : VanishingOnLevels p := by apply LevelVanishing.vanishingOnLevels_of_senOperatorWeightFacts; exacts [allJets_semisimplePartExists_holds, senOperatorWeightFacts_holds p]
+theorem twoOperatorsOfFiniteOrder_holds : TwoOperatorsStep p := by apply LevelOperators.twoOperatorsOfFiniteOrder_of_weightFacts; exact senOperatorWeightFacts_holds p
+theorem lowDegreeFormRelations_holds : TensorStep := TensorRelations.lowDegreeFormRelations_holds₂
+theorem formUniqueness_holds : AuxiliaryLinearStatement p := by apply QuadraticFormVanishing.formUniqueness_of_generatorsExist; exact generatorsExist_holds₂ p
+theorem degreeTwoFormVanishes_holds : DegreeTwoFormVanishes p := by
+  apply QuadraticFormVanishing.degreeTwoFormVanishes_of_generatorsExist; exacts [senOperatorBasicFacts_holds p, generatorsExist_holds₂ p, functionNormBound_holds₂ p, conjugationShiftsByDirection_holds₂ p]
+theorem degreeThreeFormVanishes_holds : DegreeThreeFormVanishes p := JetSemisimplicity.degreeThreeFormVanishes_of_senOperatorWeightFacts p (senOperatorWeightFacts_holds p) (formUniqueness_holds p)
+theorem leadingFormRealization_holds₂ : LeadingFormRealization p := by apply LeadingFormRealization₂.leadingFormRealization_holds
+theorem nilpotentPartIsDerivation_holds : DerivationStep p := NilpotentDerivation.nilpotentPartIsDerivation_of_ts p allJets_semisimplePartExists_holds
+theorem filtrationToAllJets_holds : AuxiliaryFinalStatement p := FiltrationInduction.filtrationToAllJets_of_closedFamiliesAreBoundaries allJets_semisimplePartExists_holds (senOperatorWeightFacts_holds p) (generatorsExist_holds₂ p) (koszul_closedFamiliesAreBoundaries_holds p)
+theorem directionFixedByOpenGroup_holds : DirectionFixedByOpenGroup p := by apply DirectionInvariance.directionFixedByOpenGroup_of_senOperatorWeightFacts; exacts [allJets_semisimplePartExists_holds, senOperatorWeightFacts_holds p, formUniqueness_holds p]
+theorem coordinatesExist_holds₂ : MatrixStep p := by apply JetCoordinates₂.coordinatesExist_holds
+theorem senExponentialVectorsSpan_holds : SenExponentialVectorsSpan p := by apply SenExponential.senExponentialVectorsSpan_holds₂
+theorem freeJetWeightsIntegral_holds₂ : FreeJetWeightsIntegral p := by apply IntegralWeights.freeJetWeightsIntegral_holds
+theorem functionsToModulesAssembly_holds₂ : FunctionsToModulesAssembly p := by apply VanishingOrder.functionsToModulesAssembly_holds
+theorem allJets_JS_holds : JetNilpotentPartFromFunctions p := by apply JetsAtTorsionPoint.torsionPointJets_of_directionFixedByOpenGroup; exacts [allJets_semisimplePartExists_holds, senOperatorWeightFacts_holds p, directionFixedByOpenGroup_holds p]
+
+end AbsoluteGrothendieck.DepthThreeToAllJets

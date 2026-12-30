@@ -1,0 +1,2 @@
+import Gln.Reciprocity.AllWeights.Assembly.MainTheorems.TransferTheorems
+import Gln.Reciprocity.AllWeights.AutomorphicForms.Transfers.StrongArtin

@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): R2L has 6 valid responses in 3 iso classes; R2F has 10 in 5 (|delta|<=2, arity<=2) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_frozen_checks.py (sha256 59d7c5d8ea93), enumeration. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "9fd9cff4b64370a7fb04d28379a96202e4dc16f90d647eb71df0f7e50811e0bb",
+  "statement_sha256": "457f8539553b51f0fe79b1a3e3bf4403df25e1c0c9196b2955183f5f544e3a8d",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The legacy enumeration bounds response length and form arity at two. It records six and ten valid responses and three and five quotient classes respectively.",
-    "reviewed_statement_sha256": "9fd9cff4b64370a7fb04d28379a96202e4dc16f90d647eb71df0f7e50811e0bb",
+    "reviewed_statement_sha256": "457f8539553b51f0fe79b1a3e3bf4403df25e1c0c9196b2955183f5f544e3a8d",
     "slug": "bounded-r2l-r2f-response-and-isomorphism-counts",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

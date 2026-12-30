@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.Assembly
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.RamifiedAssemblyDischarged
+def RamifiedPlacesReducedAssembly : Prop := ArtinGalois.AutomorphicAnalyticInputs.LocalComponentsExistUnique₂ → ArtinGalois.AutomorphicAnalyticInputs.LevCond → ArtinGalois.BaseChangeLemmaOfInputs.SpanLoc → ArtinGalois.InducedDatumApproximation.TemperedAtUnramifiedPlaces → ArtinGalois.E.SmallParameterNoCommonPole → ArtinGalois.E.PolesDetermineSmallParameter →
+  ArtinGalois.WeilRepBoundedConductorFiniteness.Jordan → ArtinGalois.AutomorphicParameterComparison.FinitePlaceComparison → ArtinGalois.AutomorphicParameterComparison.FamilyExistenceComparison → ArtinGalois.E.ArtinFamiliesStable → ArtinGalois.LocalGlobalCompatibilityInputs.TensorConductorBound → ArtinGalois.EllipticWhittakerLocal.EllipticEpsilonConductor →
+  ArtinGalois.RamifiedPlaceBounds.LocBdW ∧ ArtinGalois.RamifiedPlaceBounds.RamifiedConductorPartBound ∧ ArtinGalois.RamifiedPlaceBounds.MemCondW
+end ArtinGalois.RamifiedAssemblyDischarged

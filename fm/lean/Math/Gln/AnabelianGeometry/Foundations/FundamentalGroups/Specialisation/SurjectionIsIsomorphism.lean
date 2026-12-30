@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Specialisation.FreeAndGenerated
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Specialisation.Free
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Specialisation.Generators
+
+namespace PadicSections
+namespace G
+
+theorem surjectiveReductionIsIsomorphism_holds : SurjectiveReductionIsIsomorphism := surjectiveReductionIsIsomorphism_of reducedTowerGroupFreeProl_holds towerGroupProlGenerated_holds
+
+end G
+end PadicSections

@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.WideLevelSite
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.RepresentationExistence
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.Jets.Application
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.Kurihara
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Multivectors.Construction.InitialPoint
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Multivectors.InitialGaloisForm.FamilyComparison
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.FixedPrimes.FamilyExistence
+namespace ArtinSoluble.L
+open Main
+set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 200000
+end ArtinSoluble.L

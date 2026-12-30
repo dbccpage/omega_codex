@@ -1,0 +1,24 @@
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.SixExponentials
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.WhittakerBounds
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.SimpleSupercuspidalType
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.TelescopingIntegrals
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.MaximumModulus
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.RealZeros
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.ContinuationBounds
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.SpectralExpansion
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.PureTensorDivisibility
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.UniformBounds
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.AdjointOperators
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.AdjointLFunction
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.ProductHaarIntegral
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.Comparison
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.TestFunctions
+import Gln.Functoriality.SmallRank.LFunctions.DedekindConjecture.LocalStatements
+namespace DedekindConjecture
+theorem gauge : GaugeL := gaugeL gaugeA gaugeO
+theorem spectral : Spec := spec (van (pureTensorZetaDivisibility_of unfoldingPureTensors_holds finiteIntegralsEntireMultiple_holds (archimedeanIntegralHolomorphic_of_convergence convT) (gaugeG gauge) smoothVectorsInfinitesimalChar_holds) smoothedPureTensorsDense_holds boundedContinuation_holds smB zLim) (diagonalSpectralExpansion smB) boundedContinuation_holds smB zLim
+  typ sphericalImaginaryInfinitesimalChar_holds (adL deg1) deg1
+theorem compare : Cmp := cmp spectral (arch (archimedeanOrbitalIntegral_of_normalConjugate archimedeanNormalConjugate_holds) archimedeanTestFunctions_holds) convolutionStatement_holds geoI geoU geoF (locP locR) localOtherBadPlaces_holds (goodPlacesPartialZeta_of_classNumberOne cN1) deg1 theta boundedContinuation_holds primePow
+theorem dedekind : Dedekind := dedekind_of compare dedekindZetaContinuationExists_holds entireQuotientOfZetaDivisible_holds zReal deg1
+theorem dedekindB : DedekindStatement.Dedekind := dedekindStatement_of_dedekind dedekind
+end DedekindConjecture

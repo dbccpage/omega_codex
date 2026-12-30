@@ -8,7 +8,7 @@
 //! non-zero exit, missing or malformed rows) is reported as
 //! `ReplayRun::Unavailable`: the caller then promotes nothing.
 
-use crate::infrastructure::export_runner::{kill_tree, own_process_group};
+use crate::infrastructure::export_runner::{own_process_group, read_tail, wait_capped};
 use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
 use serde_json::Value;
 use sha2::{Digest, Sha256};
@@ -94,24 +94,28 @@ fn run_inner(cfg: &ReplayConfig, candidates: &Value) -> Result<ReplayRun, String
     let log2 = log.try_clone().map_err(|e| e.to_string())?;
     cmd.stdin(Stdio::null()).stdout(log).stderr(log2);
     own_process_group(&mut cmd);
+    // The Python verifier enforces the same cap on itself (its watchdog
+    // reads this variable); the watch below bounds it from outside too.
+    if let Some(cap) = crate::infrastructure::memory_cap::cap_bytes() {
+        cmd.env(crate::infrastructure::memory_cap::ENV_VAR, format!("{}K", cap >> 10));
+    }
+    crate::infrastructure::memory_cap::wait_for_child_headroom(cfg.timeout);
     let mut child = cmd
         .spawn()
         .map_err(|e| format!("verifier spawn failed ({}): {e}", cfg.python.display()))?;
     let deadline = Instant::now() + cfg.timeout;
-    let status = loop {
-        match child.try_wait().map_err(|e| e.to_string())? {
-            Some(st) => break st,
-            None if Instant::now() >= deadline => {
-                kill_tree(&mut child);
-                return Err(format!("verifier timed out after {} s", cfg.timeout.as_secs()));
-            }
-            None => std::thread::sleep(Duration::from_millis(50)),
-        }
+    let status = match wait_capped(&mut child, deadline, Duration::from_millis(50)).map_err(|e| e.to_string())? {
+        Ok(Some(st)) => st,
+        Ok(None) => return Err(format!("verifier timed out after {} s", cfg.timeout.as_secs())),
+        Err(rss) => return Err(crate::infrastructure::memory_cap::child_kill_detail("replay verifier", rss)),
     };
-    let log_text = fs::read_to_string(&log_path).unwrap_or_default();
+    let log_text = read_tail(&log_path, 16 << 20);
     if !status.success() {
         let tail: String = log_text.chars().rev().take(800).collect::<Vec<_>>().into_iter().rev().collect();
         return Err(format!("verifier exited with {status}: {tail}"));
+    }
+    if let Ok(m) = fs::metadata(&rows_path) {
+        crate::infrastructure::memory_cap::admit_bytes("replay rows", m.len(), 8).map_err(|e| e.detail)?;
     }
     let bytes = fs::read(&rows_path).map_err(|e| format!("verifier wrote no rows: {e}"))?;
     let text = std::str::from_utf8(&bytes).map_err(|_| "rows not UTF-8".to_owned())?;

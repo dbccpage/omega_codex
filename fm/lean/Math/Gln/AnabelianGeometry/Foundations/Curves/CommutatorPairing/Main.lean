@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.CommutatorPairing.FromEvaluationAndFamily
+import Gln.AnabelianGeometry.Foundations.Curves.CommutatorPairing.PairingEvaluation
+import Gln.AnabelianGeometry.Foundations.Curves.CommutatorPairing.FamilyExistence
+
+namespace PadicSections
+namespace G
+namespace FrobeniusTraceConstantExtension
+
+theorem t3_holds : WeilPairingTraceIdentity := CommutatorPairingOfEvaluation.t3_of_ev_fam KummerSubcoverDuality.ev_holds KummerSubcoverDuality.fam_holds
+
+end FrobeniusTraceConstantExtension
+end G
+end PadicSections

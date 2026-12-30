@@ -9,7 +9,7 @@ temp_testing_ground: null
 toolchain: leanprover/lean4:v4.35.0
 last_build_command: 'lake build NormalForms (cwd: fm/lean)'
 last_build_exit_code: 0
-last_build_jobs: 40
+last_build_jobs: 42
 claims:
 - claim_id: NF-03
   regime: data_at_rest
@@ -670,7 +670,7 @@ claims:
   regime: data_at_rest
   status: TESTED_RUST_ONLY
   canonical_file: null
-  scope_note: Relational extension checkers (MVD/ETNF/RFNF/SKNF/DKNF/NF2/GYO/temporal 6NF/Tsou-Fischer) are Rust-tested; general
+  scope_note: Relational extension checkers (MVD/ETNF/RFNF/SKNF/DKNF/NF2/GYO/temporal 6NF/BCNF decomposition) are Rust-tested; general
     Lean theorems stay OPEN under NF-27.
   staging_file: null
 - claim_id: NF-32
@@ -695,7 +695,7 @@ claims:
   regime: data_in_representation
   status: TESTED_RUST_ONLY
   canonical_file: null
-  scope_note: Bounded level-sequence tower parser and golden corpus are Rust-tested only (full MSS-N Grammar-000 not yet ported).
+  scope_note: Grammar-000 tower parser, golden corpus and levels 0-8 validator are Rust-tested only.
   staging_file: null
 - claim_id: NF-34
   regime: data_in_representation
@@ -1651,10 +1651,33 @@ claims:
     names a proved upstream theorem. Mechanized here: a model of both laws, one violation of each law, independence of the
     two laws as stated, the consequences no_unresolved_no_growth and realization_alone_refused from the laws as hypotheses,
     and provenance_boxed_law_one_iff showing the NF-46 provenance-list form is a Law-1 instance.'
+- claim_id: NF-49
+  regime: data_under_observation
+  status: MECHANIZED_CANONICAL
+  canonical_file: fm/lean/NormalForms/PermissionSoundnessStatement.lean
+  staging_file: null
+  declarations:
+  - NormalForms.PermissionSoundnessStatement.masked_view_permission_sound
+  - NormalForms.PermissionSoundnessStatement.identity_view_not_redacting
+  - NormalForms.PermissionSoundnessStatement.constant_view_redacts_not_retains
+  - NormalForms.PermissionSoundnessStatement.data_time_policy_not_redacting
+  - NormalForms.PermissionSoundnessStatement.commutation_without_permission_soundness
+  - NormalForms.PermissionSoundnessStatement.permission_soundness_without_commutation
+  owe_ids:
+  - OWE-7306
+  axioms_observed:
+    NormalForms.PermissionSoundnessStatement.masked_view_permission_sound: '[propext, Quot.sound]'
+    NormalForms.PermissionSoundnessStatement.identity_view_not_redacting: does not depend on any axioms
+    NormalForms.PermissionSoundnessStatement.constant_view_redacts_not_retains: does not depend on any axioms
+    NormalForms.PermissionSoundnessStatement.data_time_policy_not_redacting: '[propext]'
+    NormalForms.PermissionSoundnessStatement.commutation_without_permission_soundness: does not depend on any axioms
+    NormalForms.PermissionSoundnessStatement.permission_soundness_without_commutation: '[propext, Quot.sound]'
+  scope_note: 'Statement for obl.efnf.permission_soundness_precondition, one instance (the masked view) and refused adapters.
+    The obligation stays OPEN: it is a precondition on each adapter and the identity adapter refutes the general form.'
 docs_normal_forms_accounting:
   register_file: fm/lean/NormalForms/CoverageRegister.lean
-  register_entries: 221
-  rust_modules_accounted: 38
+  register_entries: 226
+  rust_modules_accounted: 43
   index_contracts_accounted: 121
   open_obligation_rows_accounted: 62
   open_obligation_note: '62 rows in docs/normal_forms/atlas_claim_ledger.md (60 obl.* rows plus 2 bqnf.obligation.* rows):
@@ -1666,7 +1689,7 @@ docs_normal_forms_accounting:
   status_counts:
     MECHANIZED_CANONICAL: 117
     MECHANIZED_SIBLING_ALEPH: 1
-    TESTED_RUST_ONLY: 33
+    TESTED_RUST_ONLY: 38
     OPEN: 70
   flat_normal_forms_yaml_estate:
     directory: atlas/ANA-010-NORMAL-FORMS/normal_forms

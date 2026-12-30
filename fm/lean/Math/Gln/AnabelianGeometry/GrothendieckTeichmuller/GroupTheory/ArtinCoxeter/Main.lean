@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.Part03
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.Part02
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.Part01
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.Cosets
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.Coxeter
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.ArtinPart01
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.ArtinPart02
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.Artin
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.GroupTheory.ArtinCoxeter.Coxeter4
+
+namespace PadicSections.GrothendieckTeichmullerTheory.ProfiniteBraidAction
+
+theorem LvC_holds : ArtinCoxeterFacts := ⟨artinCoxeter_hopfOf, artinCoxeter_centerOf, groupUniquenessImplication_holds, artinCoxeter_cos, coxeterOf_holds, firstProfiniteImplication_holds, secondProfiniteImplication_holds, artinOf_holds,
+  artinCoxeter_texof, fourthProfiniteImplication_holds, SAOf_holds, laminarCherry_holds, baseStarImplication_holds, STOf_holds⟩
+
+end PadicSections.GrothendieckTeichmullerTheory.ProfiniteBraidAction

@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.FreeCover.DualityAndTransport.CycleFormTheta
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.SenOperator
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SurfaceGroupDuality.Main
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.FormLeibnizRule₂
+
+theorem dualityThetaCompatibility_holds₂ (p : ℕ) [Fact p.Prime] : ClosedSurfaceClasses.Up.L0.DualityThetaCompatibility p :=
+  Up.W71.Du.dualityThetaCompatibility_of_sen ProPSurfaceGroupDuality.openSubgroupFormulation_holds₃ ProPSurfaceGroupDuality.leafBaseOverGaussField_holds (ProPSurfaceGroupDuality.cuspGroupConditionsImply_holds p) (ProPSurfaceGroupDuality.surfaceDuality_naturality p) (ProPSurfaceGroupDuality.coefficientProperties_holds p)
+    (senOperatorHypotheses_holds p).sen (senOperatorHypotheses_holds p).dh
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.FormLeibnizRule₂

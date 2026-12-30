@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.Assembly.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.MetabelianUnipotent.DoubleZero.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.MetabelianUnipotent.Intertwining.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.MetabelianUnipotent.ExponentialGerms.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.MetabelianUnipotent.TangentLines.Conclusion
+
+namespace ProPGrothendieck.HyperbolicCurves
+theorem j_uni : IsomorphismGeometricOnHomology ∧ UnipotentCompletionExamples ∧ (J3 → SurjectionGeometricOnForms) := isomorphismGeometricOnHomology_and_of (f9_of subdiscAnalyticVanishing_holds b9_holds) (m4_of subdiscAnalyticVanishing_holds j_bd r9_holds j1_holds y6_holds) g3_holds (g6_of rowDerivativeAnalytic_holds d2p_holds)
+theorem isomorphismGeometricOnHomology_and : IsomorphismGeometricOnHomology ∧ UnipotentCompletionExamples := ⟨j_uni.1, j_uni.2.1⟩
+end ProPGrothendieck.HyperbolicCurves

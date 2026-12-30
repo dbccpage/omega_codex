@@ -1,0 +1,25 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.InertiaExtension.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.InertiaExtension.Descent
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.StableClasses.Finiteness
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.CappedGroup.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.Assembly.MayerVietoris
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.Assembly.OpenSubgroups
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.VertexGroupAction.ConjugatorsNearOne
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.WeightZero
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CuspSections.Sections.CocycleTwist
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CuspSections.Sections.TwistedAction
+namespace AbsoluteGrothendieck.ClosedSurfaceGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem existsSectionGaloisExtension_holds : ExistsSectionGaloisGroupExtension p := InertiaExtension.exists_section_galois_extension p
+theorem noStableClassPassesToInertia_holds : NoStableClassPassesToInertia p :=
+  InertiaExtension.noStableClassPassesToInertia_of_finite p (AbsoluteGrothendieck.ProPTreeDecomposition.VertexGroupAction.stab_main p) (StableClasses.finitelyManyStableClasses_holds p) (StableClasses.stableClassMemClosed_holds p)
+theorem weightTheoremGaloisExtension_holds : WeightTheoremGaloisGroupExtension p := InertiaExtension.u0k_of p (noStableClassPassesToInertia_holds p) (AbsoluteGrothendieck.SenWeightsSurfaceGroups.weightTheoremNoStableClass_holds p)
+theorem weightOccurrenceGaloisExtension_holds : WeightOccurrenceGaloisGroupExtension p := InertiaExtension.u1k_of p (noStableClassPassesToInertia_holds p)
+theorem genusZeroGaloisExtension_holds : GenusZeroGaloisGroupExtension p := InertiaExtension.genus_zero_galois_extension p
+theorem cappedGroupWeights_holds : CappedGroupWeightsZeroOne p := CappedGroupWeights₂.capped_group_weights p
+theorem mayerVietorisClosed_holds : MayerVietorisClosed p := Top.mayer_vietoris_closed_group p
+theorem conditionDAtCuspsGaloisExtension_of_cusps (hD : AbsoluteGrothendieck.TruncatedMagnusSeries.ConditionDOfWAtCusps p) : ConditionDOfWAtCuspsGaloisGroupExtension p :=
+  InertiaExtension.conditionDAtCuspsGaloisExtension_of_twist p (AbsoluteGrothendieck.TruncatedMagnusSeries.CuspSections₃.sectionAtConjugateCusp_holds p) (AbsoluteGrothendieck.TruncatedMagnusSeries.CuspSections₃.hypothesesPassToTwist_holds p) hD
+
+end AbsoluteGrothendieck.ClosedSurfaceGroups

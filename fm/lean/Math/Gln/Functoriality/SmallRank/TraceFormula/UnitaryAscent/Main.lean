@@ -1,0 +1,8 @@
+import Gln.Functoriality.SmallRank.TraceFormula.UnitaryAscent.Lemmas
+import Gln.Functoriality.SmallRank.TraceFormula.UnitaryDescent.LevelsAndSemigroups
+import Gln.Functoriality.SmallRank.TraceFormula.UnitaryDescent.UnitaryTrace
+import Gln.Functoriality.SmallRank.TraceFormula.UnitaryDescent.FixedVectors
+import Gln.Functoriality.SmallRank.TraceFormula.UnitaryDescent.SmallLevels
+namespace UnitaryBaseChange
+theorem abstract_ascent : AbstractAscent := Up.abstract_ascent_of UnitaryDescentAscent.gi UnitaryDescentAscent.gt (UnitaryDescentAscent.fixedVectors_first_clauses UnitaryDescentAscent.gi) UnitaryDescentAscent.smallLevelFixedVectors_holds Up.inertCongruenceLevelEigenspace_holds
+end UnitaryBaseChange

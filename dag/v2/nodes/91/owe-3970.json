@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31959 (genesis_inertia). Recovered claim (low value): Genesis inertia: nothing derivable at genesis; supply is a no-op (genesis_underivable, supply_no_op, underivable_of_empty). Read in dag/derivations/01_pregenesis/der_333_beginning_record_first_50_steps.md (sha256 accd9dfe471c), genesis steps. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean:genesis_underivable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5c5ef76828021d4843c66df7e52abc2ea676b79a740beebb589c3aa16b6f220c",
+  "statement_sha256": "3f9645844b12d804a6c161542b724657e7e6d754c4ba3d56e0e9d7c8acc9fb5a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The empty-instance result accompanies a presented supply step that returns the same named empty regime.",
-    "reviewed_statement_sha256": "5c5ef76828021d4843c66df7e52abc2ea676b79a740beebb589c3aa16b6f220c",
+    "reviewed_statement_sha256": "3f9645844b12d804a6c161542b724657e7e6d754c4ba3d56e0e9d7c8acc9fb5a",
     "slug": "empty-genesis-underivability-and-no-op-supply-step",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

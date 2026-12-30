@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24555. Recovered claim (low value): Every hint rewrite sequence preserves the protected boundary (hint_sequences_preserve_boundary). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), hint_sequences_preserve_boundary. A check exists (woland/ConcretePromptRewrite.lean:hint_sequences_preserve_boundary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "777c92107faee2e62305f4bcd964b1ea7a1ea8f2c20ac9a96831e3dd3fe9994f",
+  "statement_sha256": "2e0aaebbda2f85879e406e191360e1b3f6b685708f09089c82e1620e1ce8d1a0",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -60,7 +60,7 @@
   "taxonomy_review": {
     "matching_source": "DER-24555",
     "rationale": "Inherited subject classification from discharged source DER-24555.",
-    "reviewed_statement_sha256": "777c92107faee2e62305f4bcd964b1ea7a1ea8f2c20ac9a96831e3dd3fe9994f",
+    "reviewed_statement_sha256": "2e0aaebbda2f85879e406e191360e1b3f6b685708f09089c82e1620e1ce8d1a0",
     "slug": "hint-rewrite-boundary-invariance",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

@@ -1,0 +1,30 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.GluingAndThickness
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.GraphOfGroups.ClosedSurfaceGroup
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.GraphOfGroups.GraphOfImages
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.VertexGroupInjectivity.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.Weights.WeightsZeroOne
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.Weights.GluedExtension
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.Nodes.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.GluedExtension.Datum
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.GluedExtension.Converse
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.Examples.CircleWithSection
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.Examples.ExistenceEveryGenus
+
+namespace AbsoluteGrothendieck.ClosedProPSurfaceNodal
+open AbsoluteGrothendieck.MarkedGraphOfGroups AbsoluteGrothendieck.NodalSurfaceGroup
+variable (p : ℕ) [Fact p.Prime]
+
+theorem closedProPSurfaceNodal_Typ : Typ_Cut p := fundamentalGroup_closedSurface_holds
+theorem vertexGroupInjectivity_holds : ClosedProPSurfaceNodal.Inj_Cut p := VertexGroupInjectivity₂.vertexGroups_injective p
+theorem leglessGraphFundamentalGroup_holds : LeglessGraphFundamentalGroup p := leglessGraphFundamentalGroup_of_injective (closedProPSurfaceNodal_Typ p) (vertexGroupInjectivity_holds p)
+theorem hodgeTateWeights_holds : HT_Cut p := hodgeTateWeights_zero_one_of_subgroups p
+theorem converseFixedGraph_WE_holds : GluedExtensionWeights p := gluedExtensionWeights_of_link p (nodal_link_theorem p)
+theorem noOtherNodes_holds : Nod_Cut p := no_other_nodes_of_treeAction p (treeWithCharacterAction_holds p)
+theorem gluedExtensionDatum_holds : Re_Cut p := gluedExtension_datum_of_hypotheses (induced_isomorphism_inputs_hold p) (extensionIsoFromTowers_holds p) (nodal_stabiliser_theorem p) (vertexStabilisersAreCurveGroups_holds p) (NodalDataConverse.gluedExtension_fixes_graph p)
+theorem nodalExtensionExistsOfDatum_holds : NodalExtensionExistsOfDatum p := nodalExtensionExistsOfDatum_of_hypotheses (leglessGraphFundamentalGroup_holds p) (NodalDataConverse.graph_group_limit_property_holds p) (NodalDataConverse.amalgamation_holds p) (hodgeTateWeights_holds p) (converseFixedGraph_WE_holds p)
+  (noOtherNodes_holds p) (NodalDataConverse.reMarking_holds p) (NodalDataConverse.vertex_curve_local_property_holds p) (NodalDataConverse.edge_group_property_holds p) (NodalDataConverse.gluedExtension_fixes_graph p) (gluedExtensionDatum_holds p)
+theorem nodeGivesCircleWithSection_holds : NodeGivesCircleWithSection p := nodeGivesCircleWithSection_of_hypotheses p (nodalTheoremClosed_holds p) (nodal_stabiliser_theorem p) (parameterKummerCocycle_holds₂ p)
+theorem closedNodalExtensionsExist_holds : ClosedNodalExtensionsExist p := closedNodalExtensionsExist_of_datum p (nodalExtensionExistsOfDatum_holds p) (nodeGivesCircleWithSection_holds p)
+
+end AbsoluteGrothendieck.ClosedProPSurfaceNodal

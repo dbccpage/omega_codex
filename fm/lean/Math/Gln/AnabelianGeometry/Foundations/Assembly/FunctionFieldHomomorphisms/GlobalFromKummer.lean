@@ -1,0 +1,25 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.FunctionFieldHomomorphisms.GlobalFromParts
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerMatching.RootsMovedStatement
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantAutomorphismLimits.FrobeniusFixedPoints
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerMatching.RootsMoved
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerMatching.Statements
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerMatching.RootsConstant
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerMatching.ExponentBound
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerMatching.Extension
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerMatching.Compactness
+import Gln.AnabelianGeometry.Foundations.FieldTheory.KummerMatching.DegreeZero
+
+namespace PadicSections
+namespace G
+
+theorem outer_automorphism_off_closed_subgroup : OuterAutomorphismOffClosedSubgroup := outerAutomorphismOffClosedSubgroup_of rootsOfUnityAgreementExtends_holds geometric_elements_move_roots
+
+theorem pointwiseAutomorphismExists_of_kummerClasses (hK : KummerClassesOfLinearFactors) : PointwiseAutomorphismExists :=
+  pointwiseAutomorphismExists_of_compactness polynomial_ne_zero_at_nonconstant poly_over_constants_ne_zero_at_nonconstant variable_not_constant field_size_pred_coprime constantEmbeddingsConjugate_holds uniform_conjugator_compactness
+    same_degree_trivial_on_constants hK
+
+theorem blockG_of_kummerClasses (hK : KummerClassesOfLinearFactors) : BlockG := of_12 (pointwiseAutomorphismExists_of_kummerClasses hK) outer_automorphism_off_closed_subgroup
+
+end G
+end PadicSections

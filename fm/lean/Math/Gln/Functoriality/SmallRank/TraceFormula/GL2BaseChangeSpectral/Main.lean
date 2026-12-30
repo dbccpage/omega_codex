@@ -1,0 +1,23 @@
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.KernelSpectralExpansion
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.WhittakerL1Bound
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.TermwiseIntegration
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.SumIntegralInterchange
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.HomogeneousReduction
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.SharpGaugeVectors
+import Gln.Functoriality.SmallRank.LFunctions.TripleProduct.Main
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.MellinInversion
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.FinitePlaces
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.ArchimedeanFunctionalEquation
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.GoodPairs
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.TransposedKernel
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.FibrewiseSums
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.LocalFactorisation
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.KernelLinearity
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.WhittakerRankOne
+import Gln.Functoriality.SmallRank.TraceFormula.GL2BaseChangeSpectral.BadPairsStatement
+namespace CyclicBaseChange.E
+open S
+theorem S.quad' : GoodPairsStatement := quad (foldingMellinInversion_of_whittakerL1Bound wl1) flip (selfDualEulerProduct_of_whittakerL1Bound wl1) fin conv (arch conv (selfDualEulerProduct_of_whittakerL1Bound wl1) fin) shift tri
+theorem S.bad' : OtherPairsVanish := bad_of (termwiseIntegration_of_whittaker_L1 wl1) (fold wl1 (termwiseIntegration_of_whittaker_L1 wl1)) fact (kernelLocalLinearity_of_expansion kex) WhittakerFiniteRank.finiteRankAwayFromPlace (localPairVanishing_of_localMonomialRelation localMonomialRelation_holds₂)
+theorem spec : SpectralSidesAgree₂ := spec_of hom tok kex (termwiseIntegration_of_whittaker_L1 wl1) sharpGaugeDensity_holds (lim wl1) tmp S.quad' S.bad'
+end CyclicBaseChange.E

@@ -1,0 +1,24 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.DivisiblePicard
+import Gln.AnabelianGeometry.Foundations.Curves.JetDeterminant.Main
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.DeterminantReduction
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.DegreeZeroStatement
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Statement
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.Degree
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.Existence
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.PlaceBelow
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.AdditiveUnique
+import Gln.AnabelianGeometry.Foundations.Curves.JetDeterminant.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.PlaceBelow02
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.Existence02
+import Gln.AnabelianGeometry.Foundations.Curves.JetDeterminant.ResidueRowCombination
+import Gln.AnabelianGeometry.Foundations.Curves.JetDeterminant.EffectiveDivisorsFinite
+
+namespace PadicSections
+namespace G
+
+theorem sa_vDet : JetDeterminantFiniteness := sa_vDet_of sa_vBelowMap sa_vPullEx residueMatrixKernelVector_holds effectiveDivisorsOnFinsetOfDegreeFinite_holds
+
+end G
+end PadicSections

@@ -1,0 +1,31 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.HypothesesConjunction
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.HighestWeight
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.LatticeDatum.TotallyComplexExistence
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.Cuspidality.TotallyComplexField
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ParabolicCohomology.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicModule.Weight
+import Gln.ArtinConjecture.GaloisFields.RealGroups.LocalParameters.ArchimedeanPlace
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicModule.VectorExistence
+import Gln.ArtinConjecture.GaloisFields.Assembly.ZetaTower.Step
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.HarmonicModule.Wigner
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ModerateGrowth.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.TopCase
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.IsobaricParameters
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.InductiveStep
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.TotallyComplexCohomology.Parameters
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.IsobaricEigensystems.CuspidalNotSum
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.FlathDecomposition.LocalFixedSpaces
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.Spherical.Existence
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGalois.CuspidalCohomologyInputs.cuspidalCohomologyInputsAll_holds : ArtinGalois.CuspidalCohomologyInputs.CuspidalCohomologyInputsAll := by
+  have hW := ArtinGalois.RCt.hWD_holds
+  have hI : ArtinGalois.ArchimedeanStandardDatum.InGt := ⟨hW, ArtinGalois.ArchimedeanStandardDatum.gNEx_holds, ArtinGalois.ArchimedeanStandardDatum.cuspN_holds, ArtinGalois.ArchimedeanStandardDatum.cohN_holds,
+    ArtinGalois.ArchimedeanStandardDatum.wtN_holds, ArtinGalois.ArchimedeanStandardDatum.archN_holds, ArtinGalois.ArchimedeanStandardDatum.vecN_holds, ArtinGalois.ArchimedeanStandardDatum.zStep_holds⟩
+  have hT := ArtinGalois.ArchimedeanStandardDatum.topOfOf_holds hI ArtinGalois.ArchimedeanStandardDatum.wignerLemmaHarmonicForms_holds ArtinGalois.ArchimedeanStandardDatum.psiN_holds
+  have hS := ArtinGalois.RCt.step_holds
+  obtain ⟨hA, hF⟩ := ArtinGalois.ArchimedeanStandardDatum.isobaric_parameters_holds hW ArtinGalois.CuspidalCohomologyInputs.sphEx2_holds hS hT
+  exact ⟨⟨⟨hA, hF, ArtinGalois.RCt.ParDOf_holds hW hS hT, ArtinGalois.CuspidalCohomologyInputs.cuspidal_eigensystem_not_sum, ArtinGalois.ArchimedeanStandardDatum.gNEx_holds,
+    ArtinGalois.ArchimedeanStandardDatum.cohN_holds, ArtinGalois.ArchimedeanStandardDatum.archN_holds, ArtinGalois.ArchimedeanStandardDatum.wignerLemmaHarmonicForms_holds, ArtinGalois.ArchimedeanStandardDatum.psiN_holds⟩, hW,
+    ArtinGalois.ArchimedeanStandardDatum.cuspN_holds, ArtinGalois.ArchimedeanStandardDatum.vecN_holds, ArtinGalois.ArchimedeanStandardDatum.wtN_holds, ArtinGalois.CuspidalCohomologyInputs.sphEx2_holds⟩, ArtinGalois.CuspidalCohomologyInputs.flathOpenLevel_holds⟩

@@ -1,0 +1,11 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusDegree.DegreeAlignmentReduction
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusDegree.StabilizerAtLevel
+
+namespace PadicSections
+namespace G
+
+theorem frobeniiEqualDegree_holds : FrobeniiEqualDegree := frobeniiEqualDegree_of_frobeniusPartnerAtLevel frobeniusPartnerAtLevel_holds
+
+end G
+end PadicSections

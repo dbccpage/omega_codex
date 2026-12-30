@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16714. Recovered claim (low value): bounded_depth_k_induction_tower_and_carrier_completion: Bounded-depth symbolic execution & k-induction projective tower vs. reachable finite-state carrier: 1. general carrier-completion separation: for any non-negative reachable carrier X_reach = [0, M_reach] with M_reach ≥ 0: - No integer x ∈ ℤ s Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2482. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.bounded_depth_k_induction_tower_and_carrier_completion) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "cf77d873800abb25d00b9209ecdade0c39dacda52c9f4b1ca37b419c43a62e1e",
+  "statement": "Discharged by DER-16714. Recovered claim (low value): bounded_depth_k_induction_tower_and_carrier_completion: Bounded-depth symbolic execution & k-induction projective tower vs. reachable finite-state carrier: 1. general carrier-completion separation: for any non-negative reachable carrier X_reach = [0, M_reach] with M_reach ≥ 0: - No integer x ∈ ℤ s Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2482. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.bounded_depth_k_induction_tower_and_carrier_completion) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5c2dd17a5eee410a0b1f7a0a9dc5356bfa5998c43496ade69752767593573bfb",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

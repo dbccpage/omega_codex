@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part03.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part24.Part02.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part08
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part05.Lemmas.Part10
+
+namespace ProPGrothendieck.MotivicMarkedExtensions.T1
+open ProPGrothendieck.CurveTowers
+theorem ramifiedLayerConclusion_holds : RamifiedLayerConclusion :=
+  have ui := UI_of_UG2 ProPGrothendieck.HyperbolicCurves.isomorphismGeometricOverBase_and_examples.2.2
+  have sv := smoothVectorsLemma_of IR.projectivePGroupCommutingPowers_holds
+  ProPGrothendieck.MotivicMarkedExtensions.T1.E.ey_of_l1_l2_gy_e2_e3_sq_lu (l1_of (l0_of IR.normalSubgroupsSpanEqually_holds IR.b1_holds IR.t3_holds (smoothCharacterLemma_of_smoothVectorsLemma dn_holds sv))) X.E.l2_of (layerAuxiliaryLemma_of_layerIndependenceLemma ui (group_statement_of_layer_independence ProPGrothendieck.HyperbolicCurves.nonhyperellipticGenusSixCondition_holds ProPGrothendieck.HyperbolicCurves.t9_holds ProPGrothendieck.HyperbolicCurves.twistedCanonical_holds IR.normalSubgroupsSpanEqually_holds ui) group_auxiliary_statement_holds) (e2_of ProPGrothendieck.HyperbolicCurves.th_head.1) e3_holds t1e_sq_holds
+    (layerFromLayer_of (smoothVectorsAlongTorus_of_previous sv) (analyticQuotientKernelDetects_of IR.normalSubgroupsSpanEqually_holds IR.b1_holds IR.t3_holds) proPQuotientCocyclesPass_holds)
+end ProPGrothendieck.MotivicMarkedExtensions.T1

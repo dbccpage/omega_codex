@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureRankOne.UniquenessTransport
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureExistence.SigmaAtP
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureRankOne.UniquenessSigma
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+theorem ArtinAllFieldsProofs.C.KatzMeasureRankOne.uniqueT_holds : ArtinAllFieldsProofs.C.KatzMeasureRankOne.UniqueT :=
+  ArtinAllFieldsLemmas.KatzUniquenessTransport.uniqueT_of ArtinAllFieldsProofs.C.KatzMeasureRankOne.isKatzAtPrimesOverP_holds ArtinAllFieldsProofs.C.KatzMeasureRankOne.uniqueF_holds

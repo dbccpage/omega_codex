@@ -1,0 +1,44 @@
+import Gln.Functoriality.SmallRank.GaloisRepresentations.IwahoriInertia.Main
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.Statements
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.Gluing
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.RankTwoFactor
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.IharaPlaces
+import Gln.Functoriality.SmallRank.ClassFieldTheory.AdmissibleCharacters.Existence
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.FrobeniusDensity
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.HeckeData
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.AugmentationLemmas
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.CoefficientExtension
+import Gln.Functoriality.SmallRank.LinearAlgebra.CharacteristicPolynomial.TracesOfPowers
+import Gln.Functoriality.SmallRank.LinearAlgebra.CharacteristicPolynomial.CayleyHamiltonRankFour
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.SurjectivityAndQuotient
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.TaylorWilesPlaces
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.FontaineLaffailleQuotients.TraceCriterion
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.FontaineLaffailleQuotients.Untwisting
+import Gln.Functoriality.SmallRank.GaloisRepresentations.IwahoriInertia.CyclotomicCharacter
+import Gln.Functoriality.SmallRank.ClassFieldTheory.Chebotarev.DegreeOnePlaces
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalCM.TameCharacterRoots
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.TameCharacters
+import Gln.Functoriality.SmallRank.GaloisRepresentations.Crystallinity.WeightCombinatorics
+import Gln.Functoriality.SmallRank.GaloisRepresentations.ResidualHypotheses.DeterminantHodgeTateWeights
+import Gln.Functoriality.SmallRank.GaloisRepresentations.ResidualHypotheses.ImageIrreducibility
+import Gln.Functoriality.SmallRank.AutomorphicForms.PGL2Cohomology.SystemExistence
+import Gln.Functoriality.SmallRank.AutomorphicForms.PGL2Cohomology.CoefficientHeckeAction
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalCM.PowerSeriesFramings
+import Gln.Functoriality.SmallRank.ClassFieldTheory.ArtinMap.ReciprocityStatements
+import Gln.Functoriality.SmallRank.ClassFieldTheory.Reciprocity.Chebotarev
+import Gln.Functoriality.SmallRank.GaloisRepresentations.Crystallinity.Main
+import Gln.Functoriality.SmallRank.GaloisRepresentations.Polarisable.Main
+
+namespace LocalGlobalTorsion.Final
+theorem core : T.Core := T.core_of T.coefficient_extension_holds T.sep_holds₂ T.splitting_statement_holds T.surjectiveOfResidualTraceNe_holds₂
+  (T.galoisFamilyExists_of_ext_of_cft_of_galW T.coefficient_extension_holds T.cft_holds UnitaryTraceFormula.Top.galW) (T.admEx_of_chr T.chebotarev_degree_one_places_holds T.cft_holds (WeilDeligneTheory.chebotarev ClassFieldsTheory.chebotarev_holds₂)) T.cft_holds
+theorem lg1 : DistinctConjugateCharacters := T.distinctConjugateCharacters_of_galoisFamilyExists core (T.galoisFamilyExists_of_ext_of_cft_of_galW T.coefficient_extension_holds T.cft_holds UnitaryTraceFormula.Top.galW)
+  (T.admEx_of_chr T.chebotarev_degree_one_places_holds T.cft_holds (WeilDeligneTheory.chebotarev ClassFieldsTheory.chebotarev_holds₂)) T.galoisIwahoriU1EigenvectorWeilRep_holds T.cft_holds T.quoOf_holds
+theorem piece : T.Piece := T.piece_of core (T.galoisFamilyExists_of_ext_of_cft_of_galW T.coefficient_extension_holds T.cft_holds UnitaryTraceFormula.Top.galW)
+  (T.admEx_of_chr T.chebotarev_degree_one_places_holds T.cft_holds (WeilDeligneTheory.chebotarev ClassFieldsTheory.chebotarev_holds₂)) T.quoOf_holds (T.tWof_of_quoOf T.quoOf_holds) T.ihOf_holds T.fLt_holds T.fontaineLaffailleUntwist_holds
+  (T.psiL_of_cyc T.cyc_holds₂) T.galois_eigenvector_statement_holds T.galoisInertiaSeparatedBlocks_main Crystallinity.crW Crystallinity.residually_multiplicity_free_statement
+theorem main2 : Main2 := T.main_of_glue_of_piece T.gluing_holds₂ piece
+theorem th2 (hds : DegreeShiftingUniform) : DerivedPatching.LocalGlobalTorsionTheorem := th2_of main2 hds (ModularityOverCMFields.resOf ModularityOverCMFields.imIrr) DerivedPatching.pglTwo_system_exists DerivedPatching.B.cohomology_base_change
+theorem th2p (hds : DegreeShiftingUniform) : DerivedPatching.LocalGlobalModUniformizer := T.th2p_of_pglTwoSystemExists lg1 hds (ModularityOverCMFields.resOf ModularityOverCMFields.imIrr) DerivedPatching.pglTwo_system_exists
+  (DerivedPatching.B.congruent_characters_same_cohomology DerivedPatching.B.cohomology_base_change DerivedPatching.pglTwo_system_exists) DerivedPatching.B.uOperator_invertible DerivedPatching.B.cohomology_base_change
+end LocalGlobalTorsion.Final

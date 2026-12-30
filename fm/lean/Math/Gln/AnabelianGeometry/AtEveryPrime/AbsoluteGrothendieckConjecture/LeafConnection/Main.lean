@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafConnection.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.LeafConnection.CoordinateChange.Main
+
+namespace AbsoluteGrothendieck.LeafAlmostInvariantDescent
+variable (p : ℕ) [Fact p.Prime]
+
+theorem coordinateChangeSplitting_holds_atEveryPrime : CoordinateChangeSplittingAtEveryPrime p := by apply CoordinateChange₂.coordinateChangeSplitting_of_normProperties_atEveryPrime; exacts [coordinateNormProperties_holds p, functionsDirectSumDecomposition_holds₂ p]
+
+end AbsoluteGrothendieck.LeafAlmostInvariantDescent

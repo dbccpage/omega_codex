@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerRelation.RootsOfUnity
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerRelation.TowerDivisible
+
+namespace PadicSections
+namespace G
+
+theorem towerKummerRelationExists_holds : TowerKummerRelationExists :=
+  towerKummerRelationExists_of compatibleRootsOfUnity_holds towerIntegral_holds towerPrimeDivisible_holds galoisFixesRootsOfUnity_holds
+
+end G
+end PadicSections

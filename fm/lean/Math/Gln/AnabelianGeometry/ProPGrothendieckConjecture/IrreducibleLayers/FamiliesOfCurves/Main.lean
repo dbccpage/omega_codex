@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FrattiniDescent.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FamiliesOfCurves.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FamiliesOfCurves.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FamiliesOfCurves.ConstantField
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.FamiliesOfCurves.GeometricPart
+
+namespace ProPGrothendieck.IR
+theorem finitelyFixedComplexBases_holds : FinitelyFixedComplexBases := finitelyFixedComplexBases_of sk_holds (algClosedCase_of_subPadicSubfieldExists sk_holds) e1_head.2.2
+theorem finitelyFixedComplexBases_and_example : FinitelyFixedComplexBases ∧ FinitelyFixedExample := ⟨finitelyFixedComplexBases_holds, finitelyFixedExample_of_irreducible y_IF if_head.2 finitelyFixedComplexBases_holds⟩
+end ProPGrothendieck.IR

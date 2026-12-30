@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.QuadraticRankTwo.FromLocalUnits
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.QuadraticRankTwo.UnitsAwayFromP
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.QuadraticRankTwo.LocalDimension
+
+set_option autoImplicit false
+
+theorem ArtinGalois.BNodes21.quadraticRankTwo_holds : ArtinGalois.BNodes21.Rank2 :=
+  ArtinGaloisProofs.b1_rank2.quadraticRankTwo_of_local_units ArtinGaloisProofs.b1_rank2.unitsOff (ArtinGaloisProofs.b1_rank2.unitsAt_of ArtinGaloisProofs.b1_rank2.locDim)

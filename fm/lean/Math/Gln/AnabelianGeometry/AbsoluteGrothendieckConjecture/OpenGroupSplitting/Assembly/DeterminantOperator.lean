@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.OpenGroupSplitting.SenTransport.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.OpenGroupSplitting.BaseChange.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.OpenGroupSplitting.BaseChange.InertiaConjugation
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.OpenGroupSplitting.SenDeterminant.Main
+namespace AbsoluteGrothendieck.SenSplittingMarkedGroup
+variable (p : ℕ) [Fact p.Prime]
+
+theorem conjugationExists_holds : ConjugationExists p := SenConjugationTransport.conjugationExists_inertia p
+theorem derivationBaseChangeCompat_holds : DerivationBaseChangeCompat p := SenConjugationTransport.ps_E
+theorem senCommutesTwistedEquivariantMap_holds : SenCommutesTwistedEquivariantMap p := SenEquivariantTransport.senCommutes_of_derivationBaseChangeCompat p (SenConjugationTransport.ps_E)
+theorem senOperator_determinant : DeterminantStatement p := SenDeterminant.polynomial_family_determinant p
+
+end AbsoluteGrothendieck.SenSplittingMarkedGroup

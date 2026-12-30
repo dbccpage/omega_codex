@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.ReductionToRationalFunctionField
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.FiniteExtensionCase
+import Gln.AnabelianGeometry.Foundations.Valuations.BoundedElements.RationalFunctionFieldCase
+
+noncomputable section
+
+namespace PadicSections.G.NorthcottFunctionField
+
+open PadicSections.G.ThetaVarieties
+
+theorem compatibleSystemConstruction_holds₂ : BoundedElementsStatement₂ :=
+  PadicSections.G.NorthcottReduction.Nc_of_northcottRationalFunctionField PadicSections.G.FiniteOverRationalField.finiteOverRationalFunctionField_holds PadicSections.G.NorthcottRational.northcottRationalFunctionField_holds
+
+end PadicSections.G.NorthcottFunctionField

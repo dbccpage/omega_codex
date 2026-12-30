@@ -93,6 +93,52 @@ Equality for one inner map does not force the fiber law. Section 4 records the c
 
 A quotient can exist when no section exists. A section can exist when the descended map does not. Selecting one section does not make the selected map independent of that selection. Independence is the fiber law.
 
+### 3.1 An inverse on attained codes need not extend to an allowed decoder
+
+Section 2 separates a decoder on realized marks from a total map on \(M\). A second question appears when only some maps count as decoders. Nero [A0 v3, Section 5.2](https://doi.org/10.5281/zenodo.25503611) (Definitions 1.4 to 1.6 and Proposition 5.6) is a source for this distinction in the setting of reduced descriptions.
+
+**Statement.** There are an injective encoding and a class of allowed maps such that the inverse on the attained codes is allowed and no allowed map on the full code space extends it.
+
+**Holds on (terms).** Two states `left` and `right`; codes \(\{0,1,2\}\) with \(0\) next to \(1\) and \(1\) next to \(2\); encoding `left` \(\mapsto0\), `right` \(\mapsto2\); allowed maps send neighbouring codes to equal states.
+
+**Discharges / extends.** Adds an allowed class to the unrealized-mark discussion of section 2.
+
+**Counterexamples / excluded scope.**
+
+- countermodel: the attained codes \(0\) and \(2\) are not neighbours, so the inverse is allowed on them. A total allowed map is constant on the path \(0,1,2\) and cannot send \(0\) and \(2\) to different states.
+- obstructs: inferring an allowed decoder on the code space from injectivity of the encoding and an allowed inverse on its image.
+- Without the neighbour condition two total decoders exist. The failure therefore comes from the allowed class, not from a fiber collision.
+
+**Lean / Rust / receipt pointers.** Not in Lean. `code/reduced_description_boundaries.py` enumerates all eight total maps.
+
+### 3.2 A one-step kernel does not give Markov closure
+
+A stochastic reduction needs one more supplied term, the preparation of the upper states. Nero's [microdynamics v5](https://doi.org/10.5281/zenodo.25500375) is the pointer for the stochastic setting; only its public record was consulted. Let \(\mu\) be a probability on \(X\) with every reported value occurring. The one-step kernel is
+\[
+K_\mu(m,m')=\mu\bigl(p(T(x))=m'\mid p(x)=m\bigr).
+\]
+Markov closure is a separate statement about the whole reported process \(p(x),p(T(x)),p(T^2(x)),\dots\) started from \(\mu\).
+
+**Statement.** Take the maps of section 4 with \(p(a,b)=a\), a fair reported bit, and an independent hidden bit equal to \(1\) with probability \(\theta\).
+
+1. For \(T_2(a,b)=(a\oplus b,b)\) the kernel flips the report with probability \(\theta\), at the first step and at the second. Two steps return the report to its start with probability one. For \(0<\theta<1\) the kernel composed with itself is different, so the reported process is not Markov.
+2. At \(\theta\in\{0,1\}\) the kernel is deterministic and the process is Markov, while the fiber law still fails for \(T_2\).
+3. If \(T\) obeys the fiber law, then \(K_\mu\) is deterministic, does not depend on \(\mu\), and composes.
+
+**Holds on (terms).** The carriers, report and maps of section 4, and the preparation \(\mu\) as a supplied term.
+
+**Discharges / extends.** Extends the fiber law of section 2 to prepared reports. Item 3 follows because \(p\circ T=\bar T\circ p\) on realized marks, hence \(p\circ T^n=\bar T^n\circ p\).
+
+**Counterexamples / excluded scope.**
+
+- countermodel: \(T_2\) with \(\theta=1/2\). Its one-step kernel is the same at both steps, and its two-step law is the identity.
+- obstructs: inferring a Markov process from a well-defined one-step kernel, even one that does not change with time.
+- countermodel: \(T_2\) with \(\theta=0\).
+- obstructs: inferring the fiber law on \(X\) from a deterministic kernel. The preparation may put no weight on the state that separates.
+- Different \(\theta\) give different kernels for the same \(T\) and \(p\), so "the reduced kernel" needs its preparation stated.
+
+**Lean / Rust / receipt pointers.** The obstruction pair for \(T_2\) is `hiddenLeak_obstruction`. The kernel statements are not in Lean. `code/reduced_description_boundaries.py` computes them in exact fractions at sampled values of \(\theta\), and the general case is the calculation above.
+
 ## 4. Four finite dynamical countermodels
 
 Throughout,

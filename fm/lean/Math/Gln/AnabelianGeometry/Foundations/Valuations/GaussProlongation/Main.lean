@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussProlongation.UnitBall
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussProlongation.ResidueCharacteristic
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussProlongation.AutomorphismRestriction
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussProlongation.Existence
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussProlongation.ResidueField
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussProlongation.Finiteness
+noncomputable section
+namespace PadicSections.G.LocalCurveModels
+open PadicSections.B PadicSections.G.SectionDatumSenTheory
+
+theorem gaussProlongation_of_ax (hAx : AxLemma₄) : M0 :=
+  M0_of_parts (constantsResidueDatumExists_of_ax hAx) galoisFixedTranscendentalExists_holds residueFieldCharAlgebraic_holds
+    (transcendentalGivesGaussModel_of_finite gaussProlongation_exists gaussProlongation_finite gaussProlongation_residueField)
+end PadicSections.G.LocalCurveModels

@@ -1,0 +1,32 @@
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.ChartAndCompletion
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.LocalExistence
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.Equivalence
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.FiniteEtaleLocalisation
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.PointsOfLocalisation
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.UnitDiscriminant
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.SmoothLocalisation
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.OneVariable.Main
+import Gln.AnabelianGeometry.RiemannExistence.IntegralFunctions.TwoDiscriminants.Main
+import Gln.AnabelianGeometry.RiemannExistence.IntegralFunctions.Converse.Main
+import Gln.AnabelianGeometry.RiemannExistence.FiniteEtale.Localisation
+import Gln.AnabelianGeometry.RiemannExistence.FiniteEtale.Composition
+import Gln.AnabelianGeometry.RiemannExistence.FiniteEtale.Tower
+import Gln.AnabelianGeometry.RiemannExistence.FiniteEtale.PrimitiveElement
+import Gln.AnabelianGeometry.RiemannExistence.FiniteEtale.Part02
+import Gln.AnabelianGeometry.RiemannExistence.FiniteEtale.Part01
+import Gln.AnabelianGeometry.RiemannExistence.FiniteEtale.ReducedFibres
+
+noncomputable section
+
+namespace NonPolarizableAndCovers
+
+theorem riemannExistence_of_trivialisationReduction (H5 : GenericLineReduction) : RiemannExistenceTheorem := by
+  have f1r : F1r := coprimePairReduction_proof characteristic_polynomial_lemma_holds (H5 one_variable_case_holds)
+  have b1 : B1 := localExistence_holds₂ chart_holds loc_proof converse (compositionOfConverse_proof converse) tow_proof
+    (primitiveElementReduction_proof characteristic_polynomial_lemma_holds finiteEtale_lemma1 brInt_proof) finiteEtale_lemma1 brInt_proof characteristic_polynomial_lemma_holds a7P_holds f1r coprimePairSeparatesFibres_holds
+    finiteEtale_localization_away points_localization_away_homeomorph finiteEtale_adjoinRoot_of_isUnit_discr smooth_localization_away_mvPolynomial
+  exact riemannExistence_lemma1 b1 converse riemannExistenceEquivalence_holds inv1_proof
+
+end NonPolarizableAndCovers
+
+end

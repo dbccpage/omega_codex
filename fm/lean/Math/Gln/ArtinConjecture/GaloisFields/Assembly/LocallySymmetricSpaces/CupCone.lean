@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.DeRhamDuality.StraightSimplexDeRhamMap
+import Gln.ArtinConjecture.GaloisFields.Topology.CupProduct.ConeFormula
+import Gln.ArtinConjecture.GaloisFields.Topology.CupProduct.FundamentalChainIntegral
+import Gln.ArtinConjecture.GaloisFields.Analysis.ConeRadialIntegration.Main
+import Gln.ArtinConjecture.GaloisFields.Assembly.LocallySymmetricSpaces.ConeHomotopy
+set_option autoImplicit false
+
+theorem ArtinGalois.Z.cupCone_holds : ArtinGalois.Z.CupCone :=
+  ArtinGalois.CupProductOnCone.cupConeJ_holds ArtinGalois.CupProductOnCone.cupFund_holds ArtinGalois.CupProductOnCone.coneRad_holds ArtinGalois.CupProductOnCone.alexanderWhitneyHomotopy_holds

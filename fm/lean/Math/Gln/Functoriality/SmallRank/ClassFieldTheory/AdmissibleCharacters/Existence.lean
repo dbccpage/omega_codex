@@ -1,0 +1,14 @@
+import Gln.Functoriality.SmallRank.ClassFieldTheory.AdmissibleCharacters.Places
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalCM.GenericElement
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalCM.FrobeniusApproximation
+import Gln.Functoriality.SmallRank.NumberFields.CMFields.SplitDegreeOnePlaces
+
+namespace LocalGlobalTorsion
+namespace T
+
+theorem admEx_of_chr (hchr : Chr) (_hcft : RayClassGaloisCharacters) (_hcheb : CharactersWithLocalConditions.Chebotarev) : AdmEx :=
+  AdmissibleCharacterExistence.admEx_of (AdmissibleCharacterExistence.thetaEx_of_chr_of_splitDeg1_of_primeEx hchr AdmissibleCharacterExistence.splitDeg1_holds AdmissibleCharacterExistence.primeEx_holds AdmissibleCharacterExistence.splitPlace_localStatement_holds)
+    AdmissibleCharacterExistence.genEx_holds AdmissibleCharacterExistence.noncongruenceExists_holds
+
+end T
+end LocalGlobalTorsion

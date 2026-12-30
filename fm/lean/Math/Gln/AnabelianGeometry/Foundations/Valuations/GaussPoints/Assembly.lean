@@ -1,0 +1,24 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussPoints.ChoiceOfParameter
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussPoints.Bound
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussPoints.ClassBound
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussPoints.PointConnectedness
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussPoints.SeparatingElement
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussPoints.SeparatingFunctions
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussPoints.Restriction
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussPoints.GaloisInvariance
+import Gln.AnabelianGeometry.Foundations.Valuations.GaussPoints.SeparatingDescent
+
+namespace PadicSections
+namespace G
+
+theorem freeActionTwoFieldBound_of_extension_of_equivalence (hExt : GaussRingAndPointExtension) (hEq : PointClassEquivalenceOnPoints) :
+    FreeActionTwoFieldBound :=
+  freeActionTwoFieldBound_of_separatingElement
+    (separatingElementExists_of_descent separatingChoiceOnPoints_holds finiteFunctionsSeparateConjugates_holds gaussRingAndPointRestriction_holds
+      gaussRingAndPointGaloisInvariance_holds separatingElementDescent_holds)
+    (separatingElementBound_of_pointEquivalence genusBoundOnPoints_holds gaussRingsConnected_holds hEq gaussRingAndPointRestriction_holds hExt
+      gaussRingAndPointGaloisInvariance_holds)
+
+end G
+end PadicSections

@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Adeles.UnipotentDecomposition.UnfoldingByTiling
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphicHeckeAnalysis.UnfoldingTilingPieces
+
+theorem unfoldingOfTilingHaarFibre_holds : ArtinGalois.AutomorphicHeckeAnalysis.UnfoldingTilingPieces.UnfoldingOfTilingHaarFibre := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.UnfoldingTilingPieces.UnfoldingOfTilingHaarFibre
+  intro h1 h2 h3
+  exact ArtinGaloisProofs.RationalBoxUnfolding.stabiliserUnfoldingENNReal_of_L (ArtinGaloisProofs.RationalBoxUnfolding.boxUnfoldingLintegral_of h1 h2 h3)
+
+end ArtinGalois.AutomorphicHeckeAnalysis.UnfoldingTilingPieces

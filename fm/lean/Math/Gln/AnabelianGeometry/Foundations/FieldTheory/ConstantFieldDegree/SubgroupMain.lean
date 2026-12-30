@@ -1,0 +1,22 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.SubgroupFromParts
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.ConstantsFinite
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.FrobeniusExtension
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.Limit
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.Neighbourhood
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelZeroDatum.AutomorphismGroupCompact
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.ProfiniteInteger
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem degreesMultiplesDense_holds : PadicSections.G.DegreesMultiplesDense :=
+  degreesMultiplesDense_of_parts constantsAreFrobeniusRoots_holds frobeniusPowerLifts_holds profiniteDegreeOfLevels_holds krullNhdsContainsCoset_holds
+    absoluteGaloisCompact_holds constantDegreeExists_holds
+
+end G
+end PadicSections
+
+end

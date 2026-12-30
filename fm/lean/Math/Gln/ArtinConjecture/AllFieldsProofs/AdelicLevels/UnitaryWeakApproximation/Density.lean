@@ -1,0 +1,15 @@
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.UnitaryWeakApproximation.Defs
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.WeakApproximation.Main
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+noncomputable section
+namespace ThetaMeasures.UnitaryWeakApproximationAtP
+open NumberField
+open AdelicSymplecticBasics (Pl)
+open UnitaryLift (cP)
+open UnitaryBaseChange
+attribute [local instance] UnitaryBaseChange.DefiniteFrameBoxes.dS UnitaryBaseChange.DefiniteFrameBoxes.starModule_matrixAlgebra
+
+theorem rationalPointsDenseAtP_holds : RationalPointsDenseAtP := ThetaMeasures.WeakApproximationDensity.rationalPointsDenseAtP_main
+
+end ThetaMeasures.UnitaryWeakApproximationAtP

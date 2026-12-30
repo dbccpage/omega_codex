@@ -1152,6 +1152,7 @@ roots = [
   "CoverageRegister",
   "AlephObligationBridges",
   "BoxedLawsStatement",
+  "PermissionSoundnessStatement",
 ]
 
 # EPIC000 A1: WDP and Aleph executable-reasoning sources for AlephIR.WdpReasoning.

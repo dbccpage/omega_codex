@@ -1,0 +1,23 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.BracketSymbolStatements
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.Steps.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.SubFrame
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.Existence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.EdgeHalves
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.Steps.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.Weights
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.Steps.Part13
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.RationalPoints
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.Assembly.CurveReduction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.FrameWeights
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.FramedElements
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.WeightSpan
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.OnePuncture.Curves.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.UnipotentFunctions.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.CurveTowers.Main
+
+namespace ProPGrothendieck.SurfaceGroupOuterActions.K
+theorem framesAndWeightsAtPoint_of_sectionOperators : StableNormalLevels → LayerCohomologyBasis → SectionOperators → MarkedLineWeightsZeroOne → FramesAndWeightsAtPoint := fun dc ha => WF_of_ZF_ZW1_PT_WZ genusZero_ZF_holds (ZW1_of_DC_HA dc ha)
+theorem genusZero_FL0 : BasePointsGroupTheoretic → FramesAndWeightsAtPoint → NodeFourPointClassSplits → NonsplittingPointExists → LocalCurveComparison → SurfaceActionLimitTower.HyperbolicOneFibreCriterion → SurfaceActionLimitTower.GenusZeroDenseImageCriterion := genusZero_FLm (ZL2_of_LQ onePunctureCurves_LQ_holds)
+theorem FL0_of_TZ_NZ_TT_OZ (tz : OperatorKillsTraces) (nz : TraceKillingKillsHoms) (tt : TT) (oz : MarkedLoopsGood) : SurfaceActionLimitTower.GenusZeroDenseImageCriterion :=
+  genusZero_FL0 genusZero_FA_holds (framesAndWeightsAtPoint_of_sectionOperators unipotent_dc_holds unipotent_ha_holds genusZero_PT_holds (WZ_of_RP_OP_JD_HA_UU_TZ_NZ_TT_OZ_RZ unipotent_rp_holds unipotent_op_holds unipotent_jd_holds unipotent_ha_holds unipotent_uu_holds tz nz tt oz (RZ_of_OP_DC_HA_AV_CL unipotent_op_holds unipotent_dc_holds unipotent_ha_holds unipotent_av_holds (CL_of_HA unipotent_ha_holds)))) genusZero_NK_holds genusZero_KV_holds genusZero_CV_holds TowerLevels₃.curveTower_head.1
+end ProPGrothendieck.SurfaceGroupOuterActions.K

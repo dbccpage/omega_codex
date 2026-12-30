@@ -32,9 +32,9 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24370. Recovered claim (low value): Quantile sketch routing: Repair iff count>0 and error<=tolerance, else Recompute (quantile_* theorems) Read in atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 264-287. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24370. Recovered claim (low value): Quantile sketch routing: Repair iff count>0 and error<=tolerance, else Recompute (quantile_* theorems) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 264-287. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f2be5d493a60c31e0820207b1a9600c137983086afa407aff3f02f847c571114",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

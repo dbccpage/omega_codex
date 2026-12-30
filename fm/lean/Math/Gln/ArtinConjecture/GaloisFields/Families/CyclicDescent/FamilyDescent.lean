@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.GaloisFields.Families.CyclicDescent.Descent
+import Gln.ArtinConjecture.GaloisFields.Families.LargeCoefficients.Main
+import Gln.ArtinConjecture.GaloisFields.Families.RamificationAndTwists.RamificationAndLevelReading
+import Gln.ArtinConjecture.GaloisFields.Families.RamificationAndTwists.TwistReading
+import Gln.ArtinConjecture.GaloisFields.Families.HeckeRingBaseChange.Main
+import Gln.ArtinConjecture.GaloisFields.Families.RamificationAndTwists.Gluing
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGaloisProofs.rk_l5.forallFamilyDescent_holds : ArtinGaloisProofs.rk_l5.ForallFamilyDescent :=
+  ArtinGaloisProofs.rk5_d.n_Glue_holds ArtinGaloisProofs.rk5_d.inertiaFixesSplitExtension_holds ArtinGaloisProofs.rk5_d.n_LargeO_holds ArtinGaloisProofs.rk5_d.forallRamifiedSetFiniteDisjoint_holds
+    ArtinGaloisProofs.rk5_d.n_ReadLev_holds ArtinGaloisProofs.rk5_d.n_ReadTw_holds ArtinGalois.ReciprocityTheoremAssembly.heckeRingBaseChange_holds

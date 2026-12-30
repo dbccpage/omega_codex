@@ -298,7 +298,7 @@ fn run() -> Result<(), Box<dyn Error>> {
     }
 
     let root = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../..")
+        .join("../../../..")
         .canonicalize()?;
     let fixtures = root.join(FIXTURES);
     let baseline = serde_json::from_slice(&fs::read(fixtures.join("total_only.json"))?)?;

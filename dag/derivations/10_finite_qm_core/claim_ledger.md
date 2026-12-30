@@ -780,7 +780,7 @@ Every claim assigned primarily to `dag/derivations/10_finite_qm_core/` is docume
   - **Lean verification receipt**: `see discharging node(s) `DER-11510``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-11510`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-11510`. Retrieve `DER-11510` for its exact statement, terms, and evidence.
 
@@ -827,7 +827,7 @@ Every claim assigned primarily to `dag/derivations/10_finite_qm_core/` is docume
   - **Lean verification receipt**: `see discharging node(s) `DER-11512``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-11512`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-11512`. Retrieve `DER-11512` for its exact statement, terms, and evidence.
 
@@ -895,7 +895,7 @@ Every claim assigned primarily to `dag/derivations/10_finite_qm_core/` is docume
   - **Lean verification receipt**: `see discharging node(s) `DER-11513``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-11513`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-11513`. Retrieve `DER-11513` for its exact statement, terms, and evidence.
 

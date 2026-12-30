@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.UnitaryStatements
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.SphericalComponents.Main
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+noncomputable section
+namespace ArtinAllFieldsProofs.EligibleFormCount.Count
+
+theorem eigensystemSeparation_holds : EigensystemSeparation := ArtinAllFieldsProofs.SphericalFixedVector.main
+
+end ArtinAllFieldsProofs.EligibleFormCount.Count

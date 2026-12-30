@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.CyclotomicCharacter
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.KummerCocycles.ParameterCocycle
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.KummerCocycles.ThicknessClass
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.KummerCocycles.EdgeGroupExistence
+
+namespace AbsoluteGrothendieck.NodalCurveGraphOfGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem parameterKummerCocycle_holds : KummerCocycleProperties p := parameterKummerCocycle_of_cyclotomicCharacterLaws cyclotomicCharacterLaws_holds
+theorem edgeThicknessClass_of_stabilizers (hS : Stab_Cut p) : EdgeThicknessClass₂ p := edgeThicknessClass_of_parameterKummerCocycle (parameterKummerCocycle_holds p) hS
+theorem edge_group_of_cusp_groups (hC : Cusp_Cut p) : Edge_Cut p := edge_group_of_kummerCocycle_of_cusp_groups cyclotomicCharacterLaws_holds (parameterKummerCocycle_holds p) hC
+
+end AbsoluteGrothendieck.NodalCurveGraphOfGroups

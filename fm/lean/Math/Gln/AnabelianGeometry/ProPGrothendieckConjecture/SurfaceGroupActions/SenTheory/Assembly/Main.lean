@@ -1,0 +1,65 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.AlmostPurity.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.AlmostPurity.TameCovers
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.NormalizedTrace
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Towers.KummerCocycle
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.ChartConditions
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.CompactGroup
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Charts.Covering
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.Decompletion
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.Descent
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Basic.Evaluation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.Exponential
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Gluing.PolynomialGrowth
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Charts.ConjugateValuations
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Towers.Kummer
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.SenOperator.LinearAlgebra
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Charts.LaurentPolynomials
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Gluing.OneHole
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Gluing.ConnectedLine
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Towers.RootsExistence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Assembly.KummerExtension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.MatrixNorm
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Charts.Places
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Gluing.FinitelyManyValues
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Gluing.PolynomialValues
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.SenOperator.Pointwise
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.FiniteExtension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.CompletedRing
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.TateSen.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.AlmostPurity.TraceOne
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.SenOperator.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.SenOperator.BlockDiagonal
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Gluing.Approximation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Assembly.Weights
+
+namespace ProPGrothendieck.SenTheoryCharts
+theorem ku_holds₂ : KummerTowerGroup := ku_of_ev_cy ev_holds₂ cy_holds₂
+theorem cv_holds₂ : ChartCoverExists := cv_of_ev_cy ev_holds₂ cy_holds₂
+theorem padicSimpsonCocycles_holds : LaurentPolynomialChartBound := lp_of_ev ev_holds₂
+theorem senTheory_pt : UnramifiedCoordinateExists := pt_of_ev ev_holds₂
+theorem chart_maximumPrinciple_holds : MaximumPrinciple₂ := gm_of_ev_ku_lp ev_holds₂ ku_holds₂ padicSimpsonCocycles_holds
+theorem senTheory_ab : AbhyankarTameRoots := tameCover_ab ev_holds₂ ku_holds₂ padicSimpsonCocycles_holds chart_maximumPrinciple_holds
+theorem uc_holds₂ : UnramifiedContinuity := uc_of_ev_ku_lp_gm ev_holds₂ ku_holds₂ padicSimpsonCocycles_holds chart_maximumPrinciple_holds
+theorem mo_holds₂ : CompletedChartRingExists := mo_of_ev_ku_lp_gm ev_holds₂ ku_holds₂ padicSimpsonCocycles_holds chart_maximumPrinciple_holds
+theorem ga_holds₃ : GeometricTowerGroupStatement := ga_of_ev_ku_lp_gm ev_holds₂ ku_holds₂ padicSimpsonCocycles_holds chart_maximumPrinciple_holds
+theorem be_holds : KummerCocyclesCoboundary := kummerCocycle_of_EV_KU_LP ev_holds₂ ku_holds₂ padicSimpsonCocycles_holds
+theorem rr_holds₂ : ChartRingProperties := rr_of_ev_cy_ku_lp_gm ev_holds₂ cy_holds₂ ku_holds₂ padicSimpsonCocycles_holds chart_maximumPrinciple_holds
+theorem senTheory_p0 : P0 := p0_of_ev_cy_ku_lp_gm ev_holds₂ cy_holds₂ ku_holds₂ padicSimpsonCocycles_holds chart_maximumPrinciple_holds
+theorem gb_holds₂ : TowerGroupStatement := gb_of_ev_ku_ga ev_holds₂ ku_holds₂ ga_holds₃
+theorem senTheory_ap : ChartAlmostPurity := almostPurity_of_towerGroupStatement ev_holds₂ cy_holds₂ ku_holds₂ chart_maximumPrinciple_holds rr_holds₂ integralClosureProjective_holds du_holds₂ li_holds₃ gb_holds₂
+theorem traceOneElementsExist_holds : TraceOneElementsExist := traceOneElementsExist_of_almostPurity senTheory_ap senTheory_ab
+theorem ti_holds₃ : ChartRingLevels := ti_of_ev_ku_gm_ap_to_p0 ev_holds₂ ku_holds₂ chart_maximumPrinciple_holds senTheory_ap traceOneElementsExist_holds senTheory_p0
+theorem tm_holds₃ : TM := tm_of_ex_ds_dc ex_holds₂ ds_holds₂ dc_holds₂
+theorem tx_holds₂ : TateSenMatrices := tx_of_tm tm_holds₃
+theorem uq_holds₃ : OperatorsCanonical := uq_of_ex_dc ex_holds₂ dc_holds₂
+theorem ch_holds₂ : ChartBasisAndOperators := ch_of_ku_cp_tx_ab_ti_uc ku_holds₂ cp_holds₂ tx_holds₂ senTheory_ab ti_holds₃ uc_holds₂
+theorem un_holds₂ : SenOperatorUnique := un_of_ex_dc_ev_tb ex_holds₂ dc_holds₂ ev_holds₂ tb_holds₃
+theorem sn_holds₂ : SenOperatorsOnChart := sn_of_ex_la_ev_ku_mo_be_cp_ch ex_holds₂ la_holds₂ ev_holds₂ ku_holds₂ mo_holds₂ be_holds cp_holds₂ ch_holds₂
+theorem ml_holds₃ : RationalFunctionGluing := ml_of_m1 m1_holds₃
+theorem chartCoverGluing_holds : ChartCoverGluing := gl0_of_ev_gm_ml ev_holds₂ chart_maximumPrinciple_holds ml_holds₃
+theorem senTheory_s2 : S2 := s2_of_ev_gl0 ev_holds₂ chartCoverGluing_holds
+theorem senTheory_s1 : S1 := s1_of_ev_gm_gl0_s2 ev_holds₂ chart_maximumPrinciple_holds chartCoverGluing_holds senTheory_s2
+theorem wi_holds₂ : ShiftInvarianceOverLine := wi_of_ev_la_un_sn_cv_s1 ev_holds₂ la_holds₂ un_holds₂ sn_holds₂ cv_holds₂ senTheory_s1
+theorem wr_holds₂ : ShiftInvariantConstant := (ws_and_wr_of_ev_pt_wi ev_holds₂ senTheory_pt wi_holds₂).2
+theorem senTheorem_head : ProPGrothendieck.SenPolynomialConstant ∧ ProPGrothendieck.MWs := ⟨(ws_and_wr_of_ev_pt_wi ev_holds₂ senTheory_pt wi_holds₂).1, mws_holds⟩
+end ProPGrothendieck.SenTheoryCharts

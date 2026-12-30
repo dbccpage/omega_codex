@@ -1,0 +1,6 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SmoothFibreTowers.MaximalFamilyReduction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SmoothFibreTowers.Pullback
+
+namespace ProPGrothendieck.SurfaceActionLimitTower.J
+theorem periodMatrixExists_of : SenTheoryCharts.PlaceValuesAndConjugacy → PadicSimpsonCocycles.CornerIsLinearForm → PadicSimpsonCocycles.CocycleSpanRankAndBound → SurfaceActionWeightCriterion.CornerGermSemilinear → SurfaceActionWeightCriterion.SystemsCocyclesSecondHomology → PeriodMatrixExists := periodMatrixExists_of_pullbacks normalisedPullbacksExist_holds
+end ProPGrothendieck.SurfaceActionLimitTower.J

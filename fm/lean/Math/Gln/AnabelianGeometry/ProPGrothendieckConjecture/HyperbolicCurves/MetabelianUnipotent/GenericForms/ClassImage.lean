@@ -1,0 +1,5 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.MetabelianUnipotent.GenericForms.Pullback
+
+namespace ProPGrothendieck.HyperbolicCurves
+theorem frequentParallelPair_of_genericZerosParallelPair (kp : ProPGrothendieck.HyperbolicCurves.DiscClassesNotFinitelyGenerated) (gp2 : ProPGrothendieck.HyperbolicCurves.GenericZerosParallelPair) : ProPGrothendieck.HyperbolicCurves.FrequentParallelPair := frequentParallelPair_of_linkedClassLineCondition (linkedClassLineCondition_of_genericZerosParallelPair kp gp2)
+end ProPGrothendieck.HyperbolicCurves

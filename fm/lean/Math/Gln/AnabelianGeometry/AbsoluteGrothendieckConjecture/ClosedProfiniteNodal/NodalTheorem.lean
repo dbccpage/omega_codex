@@ -1,0 +1,34 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Assembly.OpenSubgroupLevels
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Assembly.GraphOfGroupsLevels
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.EdgeMatching.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.SurfaceGroups.UnitExponents
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.SurfaceGroups.FlagGenerators
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.SurfaceGroups.VertexGroups
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.FundamentalGroup.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceLevels.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalTheorem.Theorems
+
+namespace AbsoluteGrothendieck.ClosedProfiniteNodalTheorem
+theorem surface_system_cusps_pow_unit_holds : Rem_Cut := ProfiniteSurfaceGroups.surface_system_cusps_pow_unit
+theorem vertexGroups_surfaceGroup_holds : Pre_Cut := ProfiniteSurfaceGroups.vertexGroups_surfaceGroup_of_unit_exponents
+theorem graph_fundamentalGroup_exists_holds : GraphFundamentalGroupExists₂ := graph_fundamentalGroup_exists₂
+theorem graph_fundamentalGroup_signature_holds : Type_Cut := graph_fundamentalGroup_signature
+theorem vertexGroup_injective_fundamentalGroup_holds : VertexGroupsInject₂ := vertexGroup_injective_fundamentalGroup
+theorem nodalTheorem_gd_holds : ImageGraphOfGroupsStatement := fundamentalGroup_gd_holds
+variable (p : ℕ) [Fact p.Prime]
+theorem closedProfiniteNodalTheorem_Mat : Mat_Cut p := EdgeMatching.matching_systems_holds p
+theorem closedProfiniteNodalTheorem_Mrk : Mrk_Cut p := ProfiniteSurfaceGroups.flagGenerators_mrk_holds p
+theorem closedProfiniteNodalTheorem_Uni : Uni_Cut p := graph_fundamental_group_property p
+theorem closedProfiniteNodalTheorem_Base : Base_Cut p := NodalLevelChain₂.base_level_holds
+theorem closedProfiniteNodalTheorem_Up : Up_Cut p := NodalLevelChain₂.deeper_level_holds
+theorem closedProfiniteNodalTheorem_LevF : LevelFieldsStatement₂ p := NodalLevelChain₂.levelFieldsStatement_holds
+theorem closedProfiniteNodalTheorem_LevG : LevelGroupsStatement₂ p := NodalLevelChain₂.levelGroupsStatement_holds p
+theorem levelProperties_of_closedGroupLevels (hF : ClosedGroupLevels.AuxiliaryLevelStatement p) : LevelProperties₂ p :=
+  ⟨ClosedGroupLevels.levelTrees_holds₂ p, ClosedGroupLevels.oneCuspOpenSubgroup_holds₂ p, ClosedGroupLevels.twistedConjugationAction_holds₃ p, ClosedGroupLevels.treeComparison_holds₂ p, ClosedGroupLevels.towerComparison_holds₂ p, ClosedGroupLevels.riemannHurwitzFormula_holds₂ p, ClosedGroupLevels.unramifiedOfTrivialVertexKernels_holds₄ p,
+    ClosedGroupLevels.levelNodeIffTree_holds p, ClosedGroupLevels.nodeBelowLevel_holds p, ClosedGroupLevels.nodeAboveLevel_holds p, hF⟩
+theorem closedNodalTheoremCofinalNodes_of_closedGroupLevels (hF : ClosedGroupLevels.AuxiliaryLevelStatement p) : ClosedNodalTheoremCofinalNodes p :=
+  NodalLevelChain₂.closedNodalTheoremCofinalNodes_of_intermediate (NodalAlternative.as_in (levelProperties_of_closedGroupLevels p hF)) (ProfiniteSurfaceGroupLocal.towerChainUnion_holds p) (ProfiniteNodalTheorem.nodal_typeTheorem_holds p) ProfiniteSurfaceGroupLocal.curve_group_quotient_holds (closedProfiniteNodalTheorem_Mat p) surface_system_cusps_pow_unit_holds
+    (closedProfiniteNodalTheorem_Mrk p) (closedProfiniteNodalTheorem_Uni p) vertexGroups_surfaceGroup_holds (ProfiniteNodalTheorem.graphFixingElements_holds p) (ProfiniteNodalTheorem.vertexCurve_holds p)
+theorem closedNodalTheoremWithLevels_of_closedGroupLevels (hF : ClosedGroupLevels.AuxiliaryLevelStatement p) : ClosedNodalTheoremWithLevels p := NodalLevelChain₂.closedNodalTheoremWithLevels_of_cofinalNodes (ClosedGroupLevels.inertiaChiOnH2CofinalCircles_holds p) (closedNodalTheoremCofinalNodes_of_closedGroupLevels p hF)
+theorem closedNodalTheorem_of_closedGroupLevels (hF : ClosedGroupLevels.AuxiliaryLevelStatement p) : ClosedNodalTheorem p := NodalLevelChain₂.closedNodalTheorem_of_withLevels (closedNodalTheoremWithLevels_of_closedGroupLevels p hF)
+end AbsoluteGrothendieck.ClosedProfiniteNodalTheorem

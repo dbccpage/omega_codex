@@ -1,5 +1,7 @@
 #![forbid(unsafe_code)]
 
+mod common;
+
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
@@ -88,7 +90,7 @@ fn crate_dir() -> &'static Path {
 
 fn read_note(r: Row) -> Vec<u8> {
     let p = crate_dir()
-        .join("../../../dag/derivations/cw_migration/source")
+        .join("../../../../dag/derivations/cw_migration/source")
         .join(r.dir)
         .join("README.md");
     fs::read(&p).unwrap_or_else(|e| panic!("{}: {e}", p.display()))
@@ -191,7 +193,6 @@ fn check_hist(m: &BTreeMap<String, usize>, distinct: usize, repeated: &[(&str, u
 #[test]
 fn all_m19_note_bytes_links_and_ported_files() {
     let roots = [
-        crate_dir().join("../../../lean4/CognitiveWarfare/Source"),
         crate_dir().join("."),
         crate_dir().join("tests"),
     ];
@@ -216,7 +217,11 @@ fn all_m19_note_bytes_links_and_ported_files() {
         }
 
         for i in 0..3 {
-            let p = roots[i].join(got[i]);
+            let p = match i {
+                0 => common::ported_lean(&crate_dir().join("../../../.."), got[0])
+                    .unwrap_or_else(|| panic!("{}: not placed {}", r.dir, got[0])),
+                _ => roots[i - 1].join(got[i]),
+            };
             assert!(p.is_file(), "{}: missing port {}", r.dir, p.display());
             *hist[i].entry(got[i].to_owned()).or_default() += 1;
         }

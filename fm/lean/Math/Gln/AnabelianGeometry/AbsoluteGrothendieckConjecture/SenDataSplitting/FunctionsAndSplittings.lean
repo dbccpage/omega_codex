@@ -1,0 +1,23 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.GaussFieldsAndJets
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.OpenGroupSplitting.Assembly.Splitting
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.HolomorphicFunctions.TorsionValues
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.HolomorphicFunctions.MaximalIdealPowerBound
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.RestrictionSplitting.Splitting
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.TorsionTranslateSplitting.Conclusion
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.EigensectionClasses.FieldExtension
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.EigensectionClasses.GluingToSplitting
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.EigensectionClasses.PointEigensection
+
+namespace AbsoluteGrothendieck.W71
+open AbsoluteGrothendieck.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem discFunctionProperties_holds₃ : FunAuxiliaryStatement p := Fn.fn_fun
+theorem splittingProperty_holds : SplittingProperty p := Ch.splittingProperty_of_discFunctionProperties (discFunctionProperties_holds₃ p)
+theorem eigenbasisBaseChange_holds : BaseChangeStatement p := Ch.eigenbasisBaseChange_of_splittingProperty (discFunctionProperties_holds₃ p) (splittingProperty_holds p)
+theorem gluing_holds : Glue_Cut p := Ch.gluing_of_discFunctionProperties (discFunctionProperties_holds₃ p)
+theorem w71_Cont : Ch.maximalIdealPowSmallOnSigma p := Fn.fn_cont
+theorem senBundleRestrictionSplitsEmb_holds : SenBundleRestrictionSplitsEmb p := Ti.senBundleRestrictionSplitsEmb_of_discFunctionProperties (discFunctionProperties_holds₃ p)
+theorem splittingOnTorsionTranslates_holds : SplittingOnTorsionTranslates p := TorsionTranslateSplitting.splittingOnTorsionTranslates_of_splittingProperty (leafExists_holds₂ p) (leafBaseOverGaussField_holds₂ p) (senBundleRestrictionSplitsEmb_holds p) (splittingProperty_holds p)
+
+end AbsoluteGrothendieck.W71

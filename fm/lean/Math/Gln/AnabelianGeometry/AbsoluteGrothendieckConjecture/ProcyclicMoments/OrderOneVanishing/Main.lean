@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProcyclicMoments.OrderOneVanishing.ConditionalVanishing
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProcyclicMoments.OrderOneVanishing.LatticeParametrisation
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProcyclicMoments.GrowthDescent.LocalConstruction
+
+namespace AbsoluteGrothendieck.ScaledProcyclicMoments.S
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem s_main : AbsoluteGrothendieck.ScaledProcyclicMoments.GrowthDescent.S_Cut p :=
+  s_main_of (AbsoluteGrothendieck.ScaledProcyclicMoments.GrowthDescent.localConstruction_of_lineLatticeParametrization p (lineLatticeParametrization_holds p))
+
+end
+end AbsoluteGrothendieck.ScaledProcyclicMoments.S

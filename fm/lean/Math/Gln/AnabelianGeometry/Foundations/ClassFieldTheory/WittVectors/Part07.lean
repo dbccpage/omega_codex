@@ -1,0 +1,7 @@
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.WittVectors.Part07Reduction
+noncomputable section
+open Classical Polynomial
+namespace PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory
+open HE HR
+theorem wittVector_lemma_seven_holds : W7 := wittVector_lemma_seven_implication_holds wittVector_lemma_one_holds wittVector_lemma_three_holds
+end PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory

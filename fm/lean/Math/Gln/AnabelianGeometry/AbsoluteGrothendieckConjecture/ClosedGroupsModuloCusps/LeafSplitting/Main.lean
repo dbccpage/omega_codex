@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.LeafSplitting.ConnectionMatrixBound
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.LeafSplitting.DirectImageGrowth
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.LeafSplitting.LevelZeroComparison
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.LeafLattices.DiscLatticeBasis
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.LeafLattices.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LeafConnection.Main
+
+namespace AbsoluteGrothendieck.ClosedSurfaceClasses.S
+open AbsoluteGrothendieck.LeafAlmostInvariantDescent
+variable (p : ℕ) [Fact p.Prime]
+
+theorem s_main : S_Cut p :=
+  s_of p (LeafLattices.leafSplittingAssembly_holds p) (productCoordinatesExist_holds₂ p) (galoisTheoryStatement_holds₂ p) (levelZeroModuleExists_holds (coordinateNormProperties_holds p)) directImageModuleExists_holds (directImageBound_of_comparison_of_coordinateNorm (comparisonStatement_holds₂ p) (coordinateNormProperties_holds p))
+    (LeafLattices.directImageBasis_of_comparisonStatement p (comparisonStatement_holds₂ p)) (leafAlmostInvariantFromLowLevel_holds₂ p) (coordinateChangeSplitting_holds p) (returnToLevelZero_of_comparison (comparisonStatement_holds₂ p) (coordinateNormProperties_holds p)) (AbsoluteGrothendieck.DifferentialModuleFamily.productGroupConnectionSplitting_holds p)
+
+end AbsoluteGrothendieck.ClosedSurfaceClasses.S

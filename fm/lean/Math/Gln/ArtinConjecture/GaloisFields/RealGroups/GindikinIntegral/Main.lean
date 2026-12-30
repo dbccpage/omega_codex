@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.RealGroups.GindikinIntegral.Reduction
+import Gln.ArtinConjecture.GaloisFields.RealGroups.GindikinIntegral.HighestWeightCoefficient
+import Gln.ArtinConjecture.GaloisFields.RealGroups.GindikinIntegral.HermitianCoordinates
+import Gln.ArtinConjecture.GaloisFields.RealGroups.GindikinIntegral.IntegrabilityAtIdentity
+set_option autoImplicit false
+
+theorem ArtinGalois.Z.gindikinIntegral_holds : ArtinGalois.Z.SchurLemmaGindikinIntegral :=
+  ArtinGaloisProofs.GindikinIntegralSplit.gindikinIntegral_of_highestWeightCoefficient ArtinGaloisProofs.GindikinIntegralSplit.intOne_holds ArtinGaloisProofs.GindikinIntegralSplit.hermitianCoordJacobian_holds ArtinGaloisProofs.GindikinIntegralSplit.highestWeightCoefficient_holds

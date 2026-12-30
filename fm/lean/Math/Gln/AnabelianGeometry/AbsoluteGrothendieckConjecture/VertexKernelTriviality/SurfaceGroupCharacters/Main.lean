@@ -1,0 +1,24 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.VertexKernelTriviality.SurfaceGroupCharacters.MainReduction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.VertexKernelTriviality.SurfaceGroupCharacters.TwistedCocycleModule
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroupLocalTheorem.OpenSubgroupType.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CurveGroupPresentation.SurfaceGroupStructure.OpenSubgroupSignature
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CurveGroupPresentation.SurfaceGroupStructure.CuspCharacters
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CurveGroupPresentation.SurfaceGroupStructure.CuspWords
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CurveGroupPresentation.QuadraticWordNormalForm.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CurveGroupPresentation.Schreier.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CurveGroupPresentation.WordLifting.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.CuspValues.Main
+
+namespace AbsoluteGrothendieck.LeglessGraphSystems.SurfaceGroupCharacters
+
+theorem openSubgroupsAreSurfaceGroups_holds₂ : OpenSubgroupsAreSurfaceGroups := fun F _ _ _ _ _ _ g α β U hg h hU => by
+  obtain ⟨α1, β1, h1, -⟩ := ProfiniteSurfaceLocalTheorem.OpenSubgroupType.openSubgroupIsSurfaceGroup_of_hasType (CurveGroupType.SurfaceGroupStructure.openSubgroupHasType_of_wordNormalForm CurveGroupType.QuadraticWordNormalForm₂.nf_main CurveGroupType.SurfaceGroupStructure.as_bas CurveGroupType.SurfaceGroupStructure.as_word
+    CurveGroupType.SchreierSpanningTrees.schreierBasis_statement CurveGroupType.WordLifting.cuspWordLifting_statement CurveGroupType.SurfaceGroupStructure.as_cnt (CurveGroupType.SurfaceGroupStructure.as_con ProfiniteSurfaceGroupLocal.CuspValues.character_values_on_cusp_elements) (CurveGroupType.SurfaceGroupStructure.as_zero ProfiniteSurfaceGroupLocal.CuspValues.character_values_on_cusp_elements))
+    F g α β U (by omega) h hU
+  exact ⟨α1, β1, h1⟩
+
+theorem surfaceGroupSetup_holds (p : ℕ) [Fact p.Prime] : InvariantOpenTripleExists p := surfaceGroupSetup_of_openSubgroups openSubgroupsAreSurfaceGroups_holds₂ p
+theorem largeOrderCharacters_surface : Chr_Cut := largeOrderCharacters_of_openSubgroups openSubgroupsAreSurfaceGroups_holds₂
+theorem twistedCocycles_surface (p : ℕ) [Fact p.Prime] : Z_Cut p := twistedCocycles_of_openSubgroups openSubgroupsAreSurfaceGroups_holds₂ p
+
+end AbsoluteGrothendieck.LeglessGraphSystems.SurfaceGroupCharacters

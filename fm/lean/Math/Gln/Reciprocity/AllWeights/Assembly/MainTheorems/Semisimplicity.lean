@@ -1,0 +1,6 @@
+import Gln.Reciprocity.AllWeights.Assembly.MainTheorems.Reciprocity
+import Gln.Reciprocity.AllWeights.Assembly.MainTheorems.ConditionalSemisimplicity
+
+theorem ReciprocityAllWeights.MainTheorems₅.semisimple :
+    ReciprocityAllWeights.FrobeniusSemisimplicity₂.FrobeniusSemisimplicity ∧ ReciprocityAllWeights.FrobeniusSemisimplicity₂.ForTateTwists ∧ ReciprocityAllWeights.FrobeniusSemisimplicity₂.StrongCompatibility ∧ ReciprocityAllWeights.FrobeniusSemisimplicity₂.StrongIndependence :=
+  ReciprocityAllWeights.ClosingAll.semisimple ReciprocityAllWeights.base ReciprocityAllWeights.exactInductionAndTransfers_holds

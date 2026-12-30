@@ -7,10 +7,10 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.1nf as declared. Atlas status stays OPEN.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "scope": "nf.classical.1nf as declared.",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/02-classical-relational-normal-forms.md"
@@ -25,7 +25,7 @@
           "sha256": "69eb5a893fac9cc95b4a775e4977df6a3cba3e7083052187102ac040c2a1a170"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain implied_by 2NF, 3NF, EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.classical.1nf",
         "path": "omega_engine_normal_forms/nf.classical.1nf.yaml",
@@ -35,7 +35,18 @@
         "theory_status": "established",
         "contract_status": "active",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalRelationalClosure.oneNF_scalar_domain_terms",
+        "NormalForms.ClassicalRelationalClosure.oneNF_candidate_key_identity",
+        "NormalForms.ClassicalRelationalClosure.oneNF_set_semantics_fd",
+        "NormalForms.ClassicalRelationalClosure.oneNF_key_identity_filter"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7000"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain implied_by 2NF, 3NF, EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge."
     },
     {
       "id": "obl.2nf.partial_dependency_elimination",
@@ -43,10 +54,10 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.2nf as declared. Atlas status stays OPEN.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "scope": "nf.classical.2nf as declared.",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/02-classical-relational-normal-forms.md"
@@ -61,7 +72,7 @@
           "sha256": "14645ca2ef5a5fc70befd0736c15ffffa5ecf25c467545bde2097665dc8a8c93"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain requires 1NF and implied_by 3NF, EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.classical.2nf",
         "path": "omega_engine_normal_forms/nf.classical.2nf.yaml",
@@ -71,7 +82,16 @@
         "theory_status": "established",
         "contract_status": "active",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalRelationalClosure.twoNF_partial_dep_absurd",
+        "NormalForms.ClassicalRelationalClosure.partial_dep_heath_lossless"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7001"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain requires 1NF and implied_by 3NF, EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge."
     },
     {
       "id": "obl.3nf.zaniolo_membership",
@@ -79,10 +99,10 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.3nf as declared. Atlas status stays OPEN.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "scope": "nf.classical.3nf as declared.",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/02-classical-relational-normal-forms.md"
@@ -97,7 +117,7 @@
           "sha256": "ac77c49bb812ab75af1a64b3a1bba7ef9af41055ac2ccd2c0212a188040be866"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain requires 1NF, 2NF and implied_by EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge. identity.verification_status is executable and stays on contract.verification_status. It does not discharge the obligation. A checker or theorem named inside the declared text is not a lean_theorems entry and does not discharge the obligation.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.classical.3nf",
         "path": "omega_engine_normal_forms/nf.classical.3nf.yaml",
@@ -107,7 +127,17 @@
         "theory_status": "established",
         "contract_status": "active",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalThreeNf.codd_iff_zaniolo_3nf",
+        "NormalForms.ClassicalThreeNf.codd_literal_iff_zaniolo_3nf",
+        "NormalForms.ClassicalThreeNf.codd_literal_iff_zaniolo_3nf_semantic"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7002"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain requires 1NF, 2NF and implied_by EKNF, BCNF, 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge. identity.verification_status is executable and stays on contract.verification_status. It does not discharge the obligation. A checker or theorem named inside the declared text is not a lean_theorems entry and does not discharge the obligation."
     },
     {
       "id": "obl.4nf.fagin_multivalued_dependency_theorem",
@@ -115,10 +145,10 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.4nf as declared. Atlas status stays OPEN.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "scope": "nf.classical.4nf as declared.",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/02-classical-relational-normal-forms.md"
@@ -133,7 +163,7 @@
           "sha256": "6a8c48bbc0fc838860a6c4e0f5414a29650f6adbcb0e57dd4f3221bf60ce5496"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain requires BCNF and implied_by ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.classical.4nf",
         "path": "omega_engine_normal_forms/nf.classical.4nf.yaml",
@@ -143,7 +173,17 @@
         "theory_status": "established",
         "contract_status": "active",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalRelationalClosure.fourNF_mvd_superkey_condition",
+        "NormalForms.ClassicalRelationalClosure.fourNF_bcnf_sem_of_complete_keys",
+        "NormalForms.ClassicalRelationalClosure.mvd_fagin_lossless_split"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7003"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain requires BCNF and implied_by ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge."
     },
     {
       "id": "obl.5nf.fagin_project_join_theorem",
@@ -151,9 +191,9 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.5nf as declared. Atlas status stays OPEN.",
+      "scope": "nf.classical.5nf as declared.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
@@ -169,7 +209,7 @@
           "sha256": "4228db4a7081412018f5d1048afa6e5973d31643d0a8ba732d4c842a10c3764f"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain requires SKNF, RFNF, ETNF, 4NF, BCNF and implied_by 6NF. That is a declared chain, not a depends_on edge.",
+      "notes": "OPEN: strictness against the superkey screen is shown on an instance only.",
       "contract": {
         "id": "nf.classical.5nf",
         "path": "omega_engine_normal_forms/nf.classical.5nf.yaml",
@@ -179,7 +219,18 @@
         "theory_status": "established",
         "contract_status": "active",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalRelationalClosure.fiveNF_jd_implied_by_keys",
+        "NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_is5nf",
+        "NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_not_dknf",
+        "NormalForms.ClassicalRelationalClosure.sknf_screen_strictly_weaker_parity"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7004"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain requires SKNF, RFNF, ETNF, 4NF, BCNF and implied_by 6NF. That is a declared chain, not a depends_on edge."
     },
     {
       "id": "obl.6nf.trivial_jd_characterization",
@@ -187,9 +238,9 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.6nf as declared. Atlas status stays OPEN.",
+      "scope": "nf.classical.6nf as declared.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
@@ -205,7 +256,7 @@
           "sha256": "b2b99b3891e0cd9363fddc4a7e7e23c9403f3f88478a1e6cf5cd856160ee62d8"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain requires 5NF and implied_by an empty list. That is a declared chain, not a depends_on edge. identity.verification_status is executable and stays on contract.verification_status. It does not discharge the obligation.",
+      "notes": "OPEN: the cited theorem uses Classical.choice, which the project does not allow.",
       "contract": {
         "id": "nf.classical.6nf",
         "path": "omega_engine_normal_forms/nf.classical.6nf.yaml",
@@ -215,7 +266,15 @@
         "theory_status": "established",
         "contract_status": "active",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "SnfRetirement.SixNf.trivial_jd_characterization"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7005"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain requires 5NF and implied_by an empty list. That is a declared chain, not a depends_on edge. identity.verification_status is executable and stays on contract.verification_status. It does not discharge the obligation."
     },
     {
       "id": "obl.bcnf.functional_dependency_superkey_condition",
@@ -223,10 +282,10 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.bcnf as declared. Atlas status stays OPEN.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "scope": "nf.classical.bcnf as declared.",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/02-classical-relational-normal-forms.md"
@@ -241,7 +300,7 @@
           "sha256": "21af08d54b5ffbfe8cc133d3b5c77cc449a1a5fbb0bdf11297b9f258459d9912"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain requires 1NF, 2NF, 3NF, EKNF and implied_by 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge. A checker or theorem named inside the declared text is not a lean_theorems entry and does not discharge the obligation.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.classical.bcnf",
         "path": "omega_engine_normal_forms/nf.classical.bcnf.yaml",
@@ -251,7 +310,18 @@
         "theory_status": "established",
         "contract_status": "active",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalRelationalClosure.bcnf_superkey_condition_3nf",
+        "NormalForms.ClassicalRelationalClosure.bcnf_dep_heath_lossless",
+        "NormalForms.ClassicalRelationalClosure.sci_heath_split_lossless",
+        "NormalForms.ClassicalRelationalClosure.sci_heath_split_drops_fd"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7006"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain requires 1NF, 2NF, 3NF, EKNF and implied_by 4NF, ETNF, 5NF, 6NF. That is a declared chain, not a depends_on edge. A checker or theorem named inside the declared text is not a lean_theorems entry and does not discharge the obligation."
     },
     {
       "id": "obl.dknf.fagin_ultimate_normal_form",
@@ -259,9 +329,9 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.dknf as declared. Atlas status stays OPEN.",
+      "scope": "nf.classical.dknf as declared.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
@@ -277,7 +347,7 @@
           "sha256": "d64ff4d2511da923a7803046d0b178d0884ad8eb249c8c24988536ad2d53b55e"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain has no requires and no implied_by. Its keys (implies_when_join_dependencies_are_constraints, does_not_imply, not_implied_by) are not a depends_on edge.",
+      "notes": "OPEN: declared constraint family over list instances only.",
       "contract": {
         "id": "nf.classical.dknf",
         "path": "omega_engine_normal_forms/nf.classical.dknf.yaml",
@@ -287,7 +357,17 @@
         "theory_status": "established",
         "contract_status": "active",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalRelationalClosure.dknf_constraint_preservation",
+        "NormalForms.ClassicalRelationalClosure.dknf_insertion_preservation",
+        "NormalForms.ClassicalRelationalClosure.dknf_deletion_preservation"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7007"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain has no requires and no implied_by. Its keys (implies_when_join_dependencies_are_constraints, does_not_imply, not_implied_by) are not a depends_on edge."
     },
     {
       "id": "obl.eknf.subsumption_of_3nf",
@@ -295,10 +375,10 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.eknf as declared. Atlas status stays OPEN.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "scope": "nf.classical.eknf as declared.",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/02-classical-relational-normal-forms.md"
@@ -313,7 +393,7 @@
           "sha256": "36500f1d58decebb533532a94ed87abafdc756830b7e128b1cb3fac4e6dad808"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain requires 3NF and implied_by BCNF, 4NF, ETNF, 5NF, 6NF, with strict_gap_below BCNF and strict_gap_above 3NF. That is a declared chain, not a depends_on edge.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.classical.eknf",
         "path": "omega_engine_normal_forms/nf.classical.eknf.yaml",
@@ -323,7 +403,17 @@
         "theory_status": "established",
         "contract_status": "draft",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalThreeNf.bcnf_implies_eknf",
+        "NormalForms.ClassicalThreeNf.eknf_implies_3nf",
+        "NormalForms.ClassicalThreeNf.bcnf_implies_3nf_schema"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7008"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain requires 3NF and implied_by BCNF, 4NF, ETNF, 5NF, 6NF, with strict_gap_below BCNF and strict_gap_above 3NF. That is a declared chain, not a depends_on edge."
     },
     {
       "id": "obl.etnf.between_4nf_and_5nf",
@@ -331,9 +421,9 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.etnf as declared. Atlas status stays OPEN.",
+      "scope": "nf.classical.etnf as declared.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
@@ -349,7 +439,7 @@
           "sha256": "4f781fac968f2da49961ac589470adddf68b3b5bbc64aa78b789fbb58ea06609"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain requires 4NF, BCNF and implied_by RFNF, SKNF, 5NF, 6NF, with strict_gap_below 5NF and strict_gap_above 4NF. That is a declared chain, not a depends_on edge.",
+      "notes": "OPEN: needs an explicit DomainCardWitness.",
       "contract": {
         "id": "nf.classical.etnf",
         "path": "omega_engine_normal_forms/nf.classical.etnf.yaml",
@@ -359,7 +449,20 @@
         "theory_status": "established",
         "contract_status": "active",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalRelationalClosure.fiveNF_implies_etnf_of_domain_card",
+        "NormalForms.ClassicalRelationalClosure.fiveNF_to_etnf_of_domain_card",
+        "NormalForms.ClassicalRelationalClosure.cyclicSchema_is4nf",
+        "NormalForms.ClassicalRelationalClosure.cyclicSchema_not_etnf",
+        "NormalForms.ClassicalRelationalClosure.paritySchema_is_etnf",
+        "NormalForms.ClassicalRelationalClosure.paritySchema_not_5nf"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7009"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain requires 4NF, BCNF and implied_by RFNF, SKNF, 5NF, 6NF, with strict_gap_below 5NF and strict_gap_above 4NF. That is a declared chain, not a depends_on edge."
     },
     {
       "id": "obl.nf2.nest_unnest_algebraic_isomorphism",
@@ -367,9 +470,9 @@
       "assumptions": [
         "the obligation text is the declaration in the contract file"
       ],
-      "scope": "nf.classical.nf2 as declared. Atlas status stays OPEN.",
+      "scope": "nf.classical.nf2 as declared.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
@@ -385,7 +488,7 @@
           "sha256": "841ed95a49d2038f0f1c2d0420e4545b6a9a2a57c37acbbd91fa2862a124ba4b"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. definition.chain has no requires and no implied_by. Its keys (orthogonal_to) are not a depends_on edge.",
+      "notes": "OPEN: proved for the three-column shape only.",
       "contract": {
         "id": "nf.classical.nf2",
         "path": "omega_engine_normal_forms/nf.classical.nf2.yaml",
@@ -395,7 +498,15 @@
         "theory_status": "proposed",
         "contract_status": "draft",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.ClassicalRelationalClosure.unnest_nest_grouped_flat"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7010"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. definition.chain has no requires and no implied_by. Its keys (orthogonal_to) are not a depends_on edge."
     },
     {
       "id": "src.classical.etnf_inclusion_verb",

@@ -1,0 +1,3104 @@
+{
+ "schema": "ana010.correspondence/v1",
+ "authority_effect": "None",
+ "toolchain": "leanprover/lean4:v4.35.0",
+ "correspondence_basis": "reviewed by the author of the change; no independent review; a successful build is not correspondence",
+ "commands": [
+  "cd fm/lean && lake build NormalForms aleph-export-ir 'Aleph.«0.0.1.2.0.Apartness»' 'Aleph.«0.0.2.1.3.NineReadings»' 'Aleph.«0.0.2.3.0.PrimDiff»' 'Aleph.«0.0.2.3.1.PrimitiveCore»' 'Aleph.«0.3.3.0.0.Passage»' 'Aleph.«0.4.4.0.7.BoundaryCancellation»' 'Aleph.«0.4.5.0.82.Paper»' 'Aleph.«1.1.0.0.137.PrimitivePassage»'",
+  "cd fm/lean && lake env .lake/build/bin/aleph-export-ir --pairs 'Aleph.«0.0.1.2.0.Apartness»' '.lake/build/lib/lean/Aleph/0.0.1.2.0.Apartness.olean' 'Aleph.«0.0.2.1.3.NineReadings»' '.lake/build/lib/lean/Aleph/0.0.2.1.3.NineReadings.olean' 'Aleph.«0.0.2.3.0.PrimDiff»' '.lake/build/lib/lean/Aleph/0.0.2.3.0.PrimDiff.olean' 'Aleph.«0.0.2.3.1.PrimitiveCore»' '.lake/build/lib/lean/Aleph/0.0.2.3.1.PrimitiveCore.olean' 'Aleph.«0.3.3.0.0.Passage»' '.lake/build/lib/lean/Aleph/0.3.3.0.0.Passage.olean' 'Aleph.«0.4.4.0.7.BoundaryCancellation»' '.lake/build/lib/lean/Aleph/0.4.4.0.7.BoundaryCancellation.olean' 'Aleph.«0.4.5.0.82.Paper»' '.lake/build/lib/lean/Aleph/0.4.5.0.82.Paper.olean' 'Aleph.«1.1.0.0.137.PrimitivePassage»' '.lake/build/lib/lean/Aleph/1.1.0.0.137.PrimitivePassage.olean' 'AlephObligationBridges' '.lake/build/lib/lean/AlephObligationBridges.olean' 'BqnfReturnRouting' '.lake/build/lib/lean/BqnfReturnRouting.olean' 'BqnfSpanningForestExactness' '.lake/build/lib/lean/BqnfSpanningForestExactness.olean' 'ClassicalRelationalClosure' '.lake/build/lib/lean/ClassicalRelationalClosure.olean' 'ClassicalThreeNf' '.lake/build/lib/lean/ClassicalThreeNf.olean' 'CochainHodgeAndFsp' '.lake/build/lib/lean/CochainHodgeAndFsp.olean' 'DerivationAndRuntimeContracts' '.lake/build/lib/lean/DerivationAndRuntimeContracts.olean' 'Reasoning.AgentFour.Remainder' '.lake/build/lib/lean/Reasoning/AgentFour/Remainder.olean' 'RuntimeSecurityAndMotionLaws' '.lake/build/lib/lean/RuntimeSecurityAndMotionLaws.olean' 'SimplicialBoundaryHomology' '.lake/build/lib/lean/SimplicialBoundaryHomology.olean' 'SnfRetirement.BqnfSlice' '.lake/build/lib/lean/SnfRetirement/BqnfSlice.olean' 'SnfRetirement.ExternalBqnf' '.lake/build/lib/lean/SnfRetirement/ExternalBqnf.olean' 'SnfRetirement.SixNf' '.lake/build/lib/lean/SnfRetirement/SixNf.olean'",
+  "cd fm/lean && lake env leanchecker 'Aleph.«0.0.1.2.0.Apartness»' 'Aleph.«0.0.2.3.0.PrimDiff»' 'Aleph.«0.4.4.0.7.BoundaryCancellation»' 'Aleph.«0.4.5.0.82.Paper»' 'Aleph.«1.1.0.0.137.PrimitivePassage»' 'AlephObligationBridges' 'BqnfReturnRouting' 'BqnfSpanningForestExactness' 'ClassicalRelationalClosure' 'ClassicalThreeNf' 'CochainHodgeAndFsp' 'DerivationAndRuntimeContracts' 'Reasoning.AgentFour.Remainder' 'RuntimeSecurityAndMotionLaws' 'SimplicialBoundaryHomology' 'SnfRetirement.BqnfSlice' 'SnfRetirement.ExternalBqnf' 'SnfRetirement.SixNf'",
+  "cd fm/lean && lake env .lake/build/bin/aleph-export-ir --pairs 'Aleph.«0.0.1.2.0.Apartness»' '.lake/build/lib/lean/Aleph/0.0.1.2.0.Apartness.olean' 'Aleph.«0.0.2.1.3.NineReadings»' '.lake/build/lib/lean/Aleph/0.0.2.1.3.NineReadings.olean' 'Aleph.«0.0.2.3.0.PrimDiff»' '.lake/build/lib/lean/Aleph/0.0.2.3.0.PrimDiff.olean' 'Aleph.«0.0.2.3.1.PrimitiveCore»' '.lake/build/lib/lean/Aleph/0.0.2.3.1.PrimitiveCore.olean' 'Aleph.«0.3.3.0.0.Passage»' '.lake/build/lib/lean/Aleph/0.3.3.0.0.Passage.olean' 'Aleph.«0.4.4.0.7.BoundaryCancellation»' '.lake/build/lib/lean/Aleph/0.4.4.0.7.BoundaryCancellation.olean' 'Aleph.«0.4.5.0.82.Paper»' '.lake/build/lib/lean/Aleph/0.4.5.0.82.Paper.olean' 'Aleph.«1.1.0.0.137.PrimitivePassage»' '.lake/build/lib/lean/Aleph/1.1.0.0.137.PrimitivePassage.olean' 'AlephObligationBridges' '.lake/build/lib/lean/AlephObligationBridges.olean' 'BqnfReturnRouting' '.lake/build/lib/lean/BqnfReturnRouting.olean' 'BqnfSpanningForestExactness' '.lake/build/lib/lean/BqnfSpanningForestExactness.olean' 'ClassicalRelationalClosure' '.lake/build/lib/lean/ClassicalRelationalClosure.olean' 'ClassicalThreeNf' '.lake/build/lib/lean/ClassicalThreeNf.olean' 'CochainHodgeAndFsp' '.lake/build/lib/lean/CochainHodgeAndFsp.olean' 'DerivationAndRuntimeContracts' '.lake/build/lib/lean/DerivationAndRuntimeContracts.olean' 'Reasoning.AgentFour.Remainder' '.lake/build/lib/lean/Reasoning/AgentFour/Remainder.olean' 'RuntimeSecurityAndMotionLaws' '.lake/build/lib/lean/RuntimeSecurityAndMotionLaws.olean' 'SimplicialBoundaryHomology' '.lake/build/lib/lean/SimplicialBoundaryHomology.olean' 'SnfRetirement.BqnfSlice' '.lake/build/lib/lean/SnfRetirement/BqnfSlice.olean' 'SnfRetirement.ExternalBqnf' '.lake/build/lib/lean/SnfRetirement/ExternalBqnf.olean' 'SnfRetirement.SixNf' '.lake/build/lib/lean/SnfRetirement/SixNf.olean' > export.jsonl",
+  "ALEPH_EXPORT_JSONL=\"$PWD/fm/lean/export.jsonl\" cargo test --manifest-path src/normal_forms/Cargo.toml --locked --test dag_correspondence_tests -- --ignored"
+ ],
+ "allowed_axioms": [
+  "propext",
+  "Quot.sound"
+ ],
+ "declarations": {
+  "Aleph.Apartness.indist_equivalence": {
+   "module": "Aleph.«0.0.1.2.0.Apartness»",
+   "kind": "theorem",
+   "type_tree_sha256": "ee239ad6d6d719779b39fc6ee611b18ff7ccb8a9a2e9f8243c278972445428f0",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/0.0.1.2.0.Apartness.lean",
+   "source_sha256": "361415b7ac2e6e15ccc59392e859c03e2c61856aeb740e6293e5bc104f5e7030",
+   "signature": "@Aleph.Apartness.indist_equivalence : ∀ {X : Type u_1} {r : X → X → Prop},\n  Aleph.Apartness.IsApart r →\n    (∀ (x : X), Aleph.Apartness.Indist r x x) ∧\n      (∀ (x y : X), Aleph.Apartness.Indist r x y → Aleph.Apartness.Indist r y x) ∧\n        ∀ (x y z : X), Aleph.Apartness.Indist r x y → Aleph.Apartness.Indist r y z → Aleph.Apartness.Indist r x z"
+  },
+  "PrimDiff.irrefl_witness_ne": {
+   "module": "Aleph.«0.0.2.3.0.PrimDiff»",
+   "kind": "theorem",
+   "type_tree_sha256": "8f3bf1ce2de8ab7a2b4dc6151de077360f740d8a54eb9c38e123ea7666819e9c",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean",
+   "source_sha256": "dfd6dd05114080fc2af9ad3851b446df7140ff054e6ad4f7558f31fb94512395",
+   "signature": "@PrimDiff.irrefl_witness_ne : ∀ {α : Type} {r : α → α → Prop}, PrimDiff.Irrefl r → ∀ {a b : α}, r a b → a ≠ b"
+  },
+  "PrimDiff.obstruction_under_irrefl": {
+   "module": "Aleph.«0.0.2.3.0.PrimDiff»",
+   "kind": "theorem",
+   "type_tree_sha256": "d996c3fb4e9421ccb5987b80e668a9827fc72983d89a3075d31f9e054ee761bf",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean",
+   "source_sha256": "dfd6dd05114080fc2af9ad3851b446df7140ff054e6ad4f7558f31fb94512395",
+   "signature": "@PrimDiff.obstruction_under_irrefl : ∀ {α β : Type} {r : α → α → Prop} {a b : α},\n  r a b → ∀ {c : α → β}, c a = c b → PrimDiff.FidelityObstruction PrimDiff.Irrefl r c"
+  },
+  "PrimDiff.no_witness_on_subsingleton": {
+   "module": "Aleph.«0.0.2.3.0.PrimDiff»",
+   "kind": "theorem",
+   "type_tree_sha256": "3af9e17b128758e45d19477b50ffcf0d11705113507e1be919badb6313450eec",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean",
+   "source_sha256": "dfd6dd05114080fc2af9ad3851b446df7140ff054e6ad4f7558f31fb94512395",
+   "signature": "@PrimDiff.no_witness_on_subsingleton : ∀ {α : Type} [Subsingleton α] {r : α → α → Prop},\n  PrimDiff.Irrefl r → ∀ (a b : α), ¬r a b"
+  },
+  "BoundaryCancellation.d2_zero_facets": {
+   "module": "Aleph.«0.4.4.0.7.BoundaryCancellation»",
+   "kind": "theorem",
+   "type_tree_sha256": "2e4d19e502c16e678f1b62bce45f8919375c0ce8c40e5b5749c3cc8b61c697b4",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/0.4.4.0.7.BoundaryCancellation.lean",
+   "source_sha256": "0e0d5da9cef50fc586f4836c28cfc089dbd3c5a39a5291f7ae24dbd1b547cf41",
+   "signature": "BoundaryCancellation.d2_zero_facets : ∀ (σ : List Nat),\n  LadderGeneral.ascB σ = Bool.true →\n    2 ≤ σ.length →\n      ∀ (τ : List Nat),\n        τ ∈ LadderGeneral.facets σ → LadderGeneral.coeffN τ (LadderGeneral.pushN (LadderGeneral.bdN σ)) = 0"
+  },
+  "BoundaryCancellation.d2_zero_general": {
+   "module": "Aleph.«0.4.4.0.7.BoundaryCancellation»",
+   "kind": "theorem",
+   "type_tree_sha256": "f9684b68acde61a5412880384b8568d2f0dadd364f5390978f6ac06dc8c1af6d",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/0.4.4.0.7.BoundaryCancellation.lean",
+   "source_sha256": "0e0d5da9cef50fc586f4836c28cfc089dbd3c5a39a5291f7ae24dbd1b547cf41",
+   "signature": "BoundaryCancellation.d2_zero_general : ∀ (σ : List Nat),\n  LadderGeneral.ascB σ = Bool.true →\n    2 ≤ σ.length → ∀ (τ : List Nat), LadderGeneral.coeffN τ (LadderGeneral.pushN (LadderGeneral.bdN σ)) = 0"
+  },
+  "PreMssn.chain_retraction_cannot_kill": {
+   "module": "Aleph.«0.4.5.0.82.Paper»",
+   "kind": "theorem",
+   "type_tree_sha256": "3b70edf9632738eb4c03f5c7ccb0778eadf1f953fac8e7582e8a4165b8463e31",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/0.4.5.0.82.Paper.lean",
+   "source_sha256": "953156d7cc054f3541c1afd6d3b697399a7cd53d9e2b46a65858c66e3152a553",
+   "signature": "@PreMssn.chain_retraction_cannot_kill : ∀ {C D : PreMssn.ChainFragment} (i : PreMssn.ChainMap C D)\n  (r : PreMssn.ChainMap D C),\n  (∀ (z : C.middle), r.middle (i.middle z) = z) →\n    ∀ (z : C.middle), ¬PreMssn.IsBoundary C z → ¬PreMssn.IsBoundary D (i.middle z)"
+  },
+  "PreMssn.chain_retraction_reflects_homology": {
+   "module": "Aleph.«0.4.5.0.82.Paper»",
+   "kind": "theorem",
+   "type_tree_sha256": "0189c12230df4c6aa748dc7414e9dabcb1e452667270cfafaab96dc7e4554808",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/0.4.5.0.82.Paper.lean",
+   "source_sha256": "953156d7cc054f3541c1afd6d3b697399a7cd53d9e2b46a65858c66e3152a553",
+   "signature": "@PreMssn.chain_retraction_reflects_homology : ∀ {C D : PreMssn.ChainFragment} (i : PreMssn.ChainMap C D)\n  (r : PreMssn.ChainMap D C),\n  (∀ (z : C.middle), r.middle (i.middle z) = z) →\n    ∀ (x y : C.middle), PreMssn.Homologous D (i.middle x) (i.middle y) → PreMssn.Homologous C x y"
+  },
+  "WitnessedDifference.PrimitivePassage.refusal_object_inert": {
+   "module": "Aleph.«1.1.0.0.137.PrimitivePassage»",
+   "kind": "theorem",
+   "type_tree_sha256": "140db0593bfb613df7df5217acde33fc34936a4292538cefb3b77de0f4e5472e",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/1.1.0.0.137.PrimitivePassage.lean",
+   "source_sha256": "697fb57af423ce0c614d00975e322c951ebf94aa5d12e50a7243d8f9955c8e52",
+   "signature": "WitnessedDifference.PrimitivePassage.refusal_object_inert : ∀ (s : WitnessedDifference.PrimitivePassage.PState)\n  (i j : Nat),\n  (WitnessedDifference.PrimitivePassage.step s (WitnessedDifference.PrimitivePassage.PEvent.refuse i j)).occ = s.occ ∧\n    (WitnessedDifference.PrimitivePassage.step s (WitnessedDifference.PrimitivePassage.PEvent.refuse i j)).wit = s.wit ∧\n      (WitnessedDifference.PrimitivePassage.step s (WitnessedDifference.PrimitivePassage.PEvent.refuse i j)).prot =\n          s.prot ∧\n        (WitnessedDifference.PrimitivePassage.step s (WitnessedDifference.PrimitivePassage.PEvent.refuse i j)).obs =\n            s.obs ∧\n          (WitnessedDifference.PrimitivePassage.step s\n                (WitnessedDifference.PrimitivePassage.PEvent.refuse i j)).budget =\n            s.budget"
+  },
+  "WitnessedDifference.PrimitivePassage.refusal_not_terminal": {
+   "module": "Aleph.«1.1.0.0.137.PrimitivePassage»",
+   "kind": "theorem",
+   "type_tree_sha256": "3090df2fcc3d38e09c7259bd08efadab2285d6046d9af01a0832aa9ce856f2b8",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/1.1.0.0.137.PrimitivePassage.lean",
+   "source_sha256": "697fb57af423ce0c614d00975e322c951ebf94aa5d12e50a7243d8f9955c8e52",
+   "signature": "WitnessedDifference.PrimitivePassage.refusal_not_terminal : ∀ (s : WitnessedDifference.PrimitivePassage.PState)\n  (i j : Nat),\n  (WitnessedDifference.PrimitivePassage.step s (WitnessedDifference.PrimitivePassage.PEvent.refuse i j)).halted =\n    s.halted"
+  },
+  "WitnessedDifference.PrimitivePassage.two_rule": {
+   "module": "Aleph.«1.1.0.0.137.PrimitivePassage»",
+   "kind": "theorem",
+   "type_tree_sha256": "47b9204dac3633959fff649a7cce08dd5629fad068e119f59e6d2de9d6e3437c",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/1.1.0.0.137.PrimitivePassage.lean",
+   "source_sha256": "697fb57af423ce0c614d00975e322c951ebf94aa5d12e50a7243d8f9955c8e52",
+   "signature": "WitnessedDifference.PrimitivePassage.two_rule : ∀ (s : WitnessedDifference.PrimitivePassage.PState) (i j : Nat),\n  WitnessedDifference.PrimitivePassage.obstP s i j = Bool.true →\n    i ≠ j →\n      i < s.occ.length →\n        WitnessedDifference.PrimitivePassage.repairFamily s i j ≠ [] ∨\n          (∀ (cols : List (List Nat)),\n              s.obs = Option.some cols →\n                ∀ (v : List Nat) (p : Nat),\n                  WitnessedDifference.PrimitivePassage.refineOk s v p = Bool.true →\n                    WitnessedDifference.PrimitivePassage.sepP (WitnessedDifference.PrimitivePassage.refineCols cols v p)\n                        i j =\n                      Bool.false) ∧\n            [i] ∈ WitnessedDifference.PrimitivePassage.extensionProposals s i j"
+  },
+  "WitnessedDifference.PrimitivePassage.extension_resolves": {
+   "module": "Aleph.«1.1.0.0.137.PrimitivePassage»",
+   "kind": "theorem",
+   "type_tree_sha256": "d2c78659c99d3f84315fcf79eafaff505de1288b8ca78b53afb36752c774c228",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/1.1.0.0.137.PrimitivePassage.lean",
+   "source_sha256": "697fb57af423ce0c614d00975e322c951ebf94aa5d12e50a7243d8f9955c8e52",
+   "signature": "WitnessedDifference.PrimitivePassage.extension_resolves : ∀ (s : WitnessedDifference.PrimitivePassage.PState)\n  (c : List Nat) (i j : Nat),\n  WitnessedDifference.PrimitivePassage.colOk s c = Bool.true →\n    WitnessedDifference.PrimitivePassage.sepCol c i j = Bool.true →\n      s.licensed = Bool.true →\n        0 < s.budget →\n          s.halted = Bool.false →\n            WitnessedDifference.PrimitivePassage.obstP\n                (WitnessedDifference.PrimitivePassage.step s (WitnessedDifference.PrimitivePassage.PEvent.addCol c)) i\n                j =\n              Bool.false"
+  },
+  "WitnessedDifference.PrimitivePassage.proposal_not_execution": {
+   "module": "Aleph.«1.1.0.0.137.PrimitivePassage»",
+   "kind": "theorem",
+   "type_tree_sha256": "fe603fef3b013804ce8fec634854c932a4267561120c34af5e5b689a068dd77e",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/1.1.0.0.137.PrimitivePassage.lean",
+   "source_sha256": "697fb57af423ce0c614d00975e322c951ebf94aa5d12e50a7243d8f9955c8e52",
+   "signature": "WitnessedDifference.PrimitivePassage.proposal_not_execution : ∀ (s : WitnessedDifference.PrimitivePassage.PState)\n  (c : List Nat),\n  s.licensed = Bool.false →\n    WitnessedDifference.PrimitivePassage.step s (WitnessedDifference.PrimitivePassage.PEvent.addCol c) = s"
+  },
+  "WitnessedDifference.PrimitivePassage.terminal_absorbing": {
+   "module": "Aleph.«1.1.0.0.137.PrimitivePassage»",
+   "kind": "theorem",
+   "type_tree_sha256": "240a2635832b2177d7a7ba5e8bdfe95910a10e34573e1e0890fc8358ddb31a85",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/1.1.0.0.137.PrimitivePassage.lean",
+   "source_sha256": "697fb57af423ce0c614d00975e322c951ebf94aa5d12e50a7243d8f9955c8e52",
+   "signature": "WitnessedDifference.PrimitivePassage.terminal_absorbing : ∀ (s : WitnessedDifference.PrimitivePassage.PState)\n  (e : WitnessedDifference.PrimitivePassage.PEvent),\n  WitnessedDifference.PrimitivePassage.step\n      (WitnessedDifference.PrimitivePassage.step s WitnessedDifference.PrimitivePassage.PEvent.halt) e =\n    WitnessedDifference.PrimitivePassage.step s WitnessedDifference.PrimitivePassage.PEvent.halt"
+  },
+  "WitnessedDifference.PrimitivePassage.unlicensed_fixture": {
+   "module": "Aleph.«1.1.0.0.137.PrimitivePassage»",
+   "kind": "theorem",
+   "type_tree_sha256": "6d96cf80885f280f13de78a34a16b4d88ea9f2fb6bb740d3990a5ea1b17bc274",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Aleph/1.1.0.0.137.PrimitivePassage.lean",
+   "source_sha256": "697fb57af423ce0c614d00975e322c951ebf94aa5d12e50a7243d8f9955c8e52",
+   "signature": "WitnessedDifference.PrimitivePassage.unlicensed_fixture : WitnessedDifference.PrimitivePassage.nextFamilyP\n      WitnessedDifference.PrimitivePassage.unlicensedFixture =\n    [[WitnessedDifference.PrimitivePassage.PEvent.setBudget 1, WitnessedDifference.PrimitivePassage.PEvent.addCol [0]],\n      [WitnessedDifference.PrimitivePassage.PEvent.setBudget 1,\n        WitnessedDifference.PrimitivePassage.PEvent.addCol [1]]] ∧\n  WitnessedDifference.PrimitivePassage.enabledP\n        (WitnessedDifference.PrimitivePassage.step WitnessedDifference.PrimitivePassage.unlicensedFixture\n          (WitnessedDifference.PrimitivePassage.PEvent.setBudget 1))\n        (WitnessedDifference.PrimitivePassage.PEvent.addCol [0]) =\n      Bool.false ∧\n    WitnessedDifference.PrimitivePassage.enabledP\n        (WitnessedDifference.PrimitivePassage.step WitnessedDifference.PrimitivePassage.unlicensedFixture\n          (WitnessedDifference.PrimitivePassage.PEvent.setBudget 1))\n        (WitnessedDifference.PrimitivePassage.PEvent.addCol [1]) =\n      Bool.false"
+  },
+  "NormalForms.AlephObligationBridges.lexLe_antisymm": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "3aa66e85860c9b60a650304c258293891f8ced8ce88ffe23d87cf0a4718d6c88",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "@NormalForms.AlephObligationBridges.lexLe_antisymm : ∀ {p q : Nat × Nat},\n  NormalForms.AlephObligationBridges.lexLe p q → NormalForms.AlephObligationBridges.lexLe q p → p = q"
+  },
+  "NormalForms.AlephObligationBridges.bool_ne_apartness_local": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "56c5bdd6df210fdd97de8a25bc14e42e0713a79d441ba4ee565ec49cdc83f02c",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.bool_ne_apartness_local : (∀ (x : Bool), ¬x ≠ x) ∧\n  (∀ (x y : Bool), x ≠ y → y ≠ x) ∧ ∀ (x y : Bool), x ≠ y → ∀ (z : Bool), x ≠ z ∨ z ≠ y"
+  },
+  "NormalForms.AlephObligationBridges.lexicographic_minimizer_unique": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "4c4ed6a32a55cdea6c0fee90d56c280f8ac20b34187b642aa362c7e3fec07aea",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "@NormalForms.AlephObligationBridges.lexicographic_minimizer_unique : ∀ {C : Type} (key : C → Nat × Nat),\n  (∀ (x y : C), (key x).snd = (key y).snd → (key x).fst = (key y).fst → x = y) →\n    ∀ {x y : C},\n      (∀ (z : C), NormalForms.AlephObligationBridges.lexLe (key x) (key z)) →\n        (∀ (z : C), NormalForms.AlephObligationBridges.lexLe (key y) (key z)) → x = y"
+  },
+  "NormalForms.AlephObligationBridges.prop_collapse_loses_multiplicity": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "916a329986cbb07e8e6f1566fe2bf52d73fbd100a0c6823c3b06badd52fc552b",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.prop_collapse_loses_multiplicity : (∀\n    (p q : Nonempty (NormalForms.AlephObligationBridges.WitFamily Bool.false Bool.true)), p = q) ∧\n  ¬∀ (w1 w2 : NormalForms.AlephObligationBridges.WitFamily Bool.false Bool.true), w1 = w2"
+  },
+  "NormalForms.AlephObligationBridges.aonf_two_rule_source_form": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "d9b774e44bb649ec04eb176e2dd32809e490d96ea2b039011479a952ce1650b7",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.aonf_two_rule_source_form : ∀ (s : WitnessedDifference.PrimitivePassage.PState)\n  (i j : Nat),\n  WitnessedDifference.PrimitivePassage.obstP s i j = Bool.true →\n    i ≠ j →\n      i < s.occ.length →\n        (i, j) ∈ s.prot →\n          WitnessedDifference.PrimitivePassage.repairFamily s i j ≠ [] ∨\n            WitnessedDifference.PrimitivePassage.repairFamily s i j = [] ∧\n              WitnessedDifference.PrimitivePassage.extensionProposals s i j ≠ []"
+  },
+  "NormalForms.AlephObligationBridges.asymm_implies_irrefl": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "d902a9897cb5da915e15e2b771a62dc592b07c5563b34b37101f3dd02e28a619",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "@NormalForms.AlephObligationBridges.asymm_implies_irrefl : ∀ {α : Type} {r : α → α → Prop},\n  (∀ (x y : α), r x y → ¬r y x) → ∀ (x : α), ¬r x x"
+  },
+  "NormalForms.AlephObligationBridges.pdnf_d2_initial_pointed": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "49eb6cb243618be5c3b307fcb44899215e2fdb24acce078b317c07ba5d66885b",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "@NormalForms.AlephObligationBridges.pdnf_d2_initial_pointed : ∀ {α : Type} (r : α → α → Prop) (a b : α),\n  r a b →\n    ∃ f,\n      (f Bool.false = a ∧ f Bool.true = b ∧ ∀ (x y : Bool), PrimDiff.D2 x y → r (f x) (f y)) ∧\n        ∀ (g : Bool → α), g Bool.false = a → g Bool.true = b → ∀ (t : Bool), g t = f t"
+  },
+  "NormalForms.AlephObligationBridges.separation_forces_two_le_fin": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "632a9ba31dc132d2620f6079e67c581927c35693e82c7e091114faaf9671544d",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "@NormalForms.AlephObligationBridges.separation_forces_two_le_fin : ∀ {n : Nat} {X : Type} (f : X → Fin n) {a b : X},\n  f a ≠ f b → 2 ≤ n"
+  },
+  "NormalForms.AlephObligationBridges.pdnf_d2_initial": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "eb26a49c4a8e6775a763b0bf6217c458cee85cc37115186a606b975cb0431eca",
+   "transitive_axioms": [
+    "Quot.sound"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.pdnf_d2_initial : Aleph.PointedRelations.Initial Aleph.PointedRelations.d2"
+  },
+  "NormalForms.AlephObligationBridges.neq_not_trans": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "642658e5a9aba775adaa5b1fd8934a5be434b816a54097b3dc11ab5fd3c3ea47",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.neq_not_trans : NormalForms.AlephObligationBridges.transB\n    NormalForms.AlephObligationBridges.neqB =\n  Bool.false"
+  },
+  "NormalForms.AlephObligationBridges.minimizers_distinct": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "fe757b576cd731ba81db57d1b4f65de0db8b6ae03a0bee7a00d77ab9efbaad5d",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.minimizers_distinct : NormalForms.AlephObligationBridges.minimizerA ≠\n  NormalForms.AlephObligationBridges.minimizerB"
+  },
+  "NormalForms.AlephObligationBridges.witness_multiplicity": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "65875a998419f765c461daec9f24407bdd61da70bc51fa971ad4b6b644964834",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.witness_multiplicity : ∃ w1 w2, w1 ≠ w2"
+  },
+  "NormalForms.AlephObligationBridges.minimizers_minimal": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "39f7dbe93af869866efc6bd39530f1bdf945c5355ec10b3615fce93662cf6aa8",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.minimizers_minimal : ∀ (f : Fin 3 → Bool),\n  f 0 ≠ f 1 → 1 ≤ NormalForms.AlephObligationBridges.trueCount f"
+  },
+  "NormalForms.AlephObligationBridges.bool_irrefl_symm_implies_cotrans": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "20cad4d007018f82f74b97a82e16080c193ff7ba0f86977efe2fc0e1929c0da2",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.bool_irrefl_symm_implies_cotrans : ∀ (r : Bool → Bool → Bool),\n  NormalForms.AlephObligationBridges.bIrrefl r = Bool.true →\n    NormalForms.AlephObligationBridges.bSymm r = Bool.true → NormalForms.AlephObligationBridges.bCotrans r = Bool.true"
+  },
+  "NormalForms.AlephObligationBridges.tied_minimizers_non_isomorphic": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "8097da5bc1fab8e86500440d169dc9708f9a952253c6b0f8c9c0aada42ebec72",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.tied_minimizers_non_isomorphic : ¬∃ π πInv σ σInv,\n    (∀ (x : Fin 4), πInv (π x) = x) ∧\n      (∀ (x : Fin 4), π (πInv x) = x) ∧\n        (∀ (b : Bool), σInv (σ b) = b) ∧\n          (∀ (b : Bool), σ (σInv b) = b) ∧\n            ∀ (x : Fin 4),\n              σ (NormalForms.AlephObligationBridges.isoMinA x) = NormalForms.AlephObligationBridges.isoMinB (π x)"
+  },
+  "NormalForms.AlephObligationBridges.separation_needs_two_reports": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "29ea7444ee05bd37c19b907d060d7471a34570cc6134ddc50a030cfb4e2a7592",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "@NormalForms.AlephObligationBridges.separation_needs_two_reports : ∀ {X Y : Type} (f : X → Y) {a b : X},\n  f a ≠ f b → ∃ y1 y2, y1 ≠ y2"
+  },
+  "NormalForms.AlephObligationBridges.apart_classification": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "eb59c06df6d79cca09f04e1d7880b79f322eead82cfc4114bf03cdd62ffe76ec",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.apart_classification : ∀ (t : NormalForms.AlephObligationBridges.Rel2),\n  NormalForms.AlephObligationBridges.apartB t = Bool.true ↔\n    t = (Bool.false, Bool.false, Bool.false, Bool.false) ∨ t = (Bool.false, Bool.true, Bool.true, Bool.false)"
+  },
+  "NormalForms.AlephObligationBridges.sernf_old_image_base": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "7fdbfe4acc538a6579a54016dad39fdf95f25d4a56b1258b93d39711693cb059",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.sernf_old_image_base : ∀ (n : Nat) (p : SnCarrier.BasePresentation),\n  SnCarrier.retractionDownMap n (SnCarrier.sectionLift n p) = SnCarrier.RetractOutcome.accepted p.toPresentation"
+  },
+  "NormalForms.AlephObligationBridges.irrefl_symm_classification": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "5466dcc0db632dfd130030c1e6c6aa7ac1f02eccefad3c91f396be09f12d5ebd",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.irrefl_symm_classification : ∀ (t : NormalForms.AlephObligationBridges.Rel2),\n  (NormalForms.AlephObligationBridges.irreflB t && NormalForms.AlephObligationBridges.symmB t) = Bool.true ↔\n    t = (Bool.false, Bool.false, Bool.false, Bool.false) ∨ t = (Bool.false, Bool.true, Bool.true, Bool.false)"
+  },
+  "NormalForms.AlephObligationBridges.station_order_changes_transition": {
+   "module": "AlephObligationBridges",
+   "kind": "theorem",
+   "type_tree_sha256": "f4e526d533063b306caa0a2084b5d6143b304c9ac5b42c636d64e7483a0ce081",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/AlephObligationBridges.lean",
+   "source_sha256": "ccd2ecb8c4f413f321c8cba6d5cca92c9fdb541c168527555bf9ed11962f6b2f",
+   "signature": "NormalForms.AlephObligationBridges.station_order_changes_transition : NormalForms.AlephObligationBridges.firstStation\n    [Bool.false, Bool.true] ≠\n  NormalForms.AlephObligationBridges.firstStation [Bool.true, Bool.false]"
+  },
+  "NormalForms.BqnfReturnRouting.distinct_of_witnessed_difference": {
+   "module": "BqnfReturnRouting",
+   "kind": "theorem",
+   "type_tree_sha256": "2e246f352f88edeed75aebce96998c3604f4e8f5c3034bbe06395e2c75c6d048",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/BqnfReturnRouting.lean",
+   "source_sha256": "be87e6b5fac20d9e3423e92a3eb8f24dca10c7f8001969659707e0a3ab19a9e5",
+   "signature": "@NormalForms.BqnfReturnRouting.distinct_of_witnessed_difference : ∀ {α : Type} (R : α → α → Prop),\n  (∀ (z : α), ¬R z z) → ∀ {x y : α}, R x y → x ≠ y"
+  },
+  "NormalForms.BqnfSpanningForestExactness.unverified_fails_closed": {
+   "module": "BqnfSpanningForestExactness",
+   "kind": "theorem",
+   "type_tree_sha256": "908b0e3863fc96c7be091a662179d40552eb4db6af579d0f8e1db0cb7871bb04",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/BqnfSpanningForestExactness.lean",
+   "source_sha256": "63a31515292938c76dbea4cf91e12ece7810d9fefaad220694085d4b2165bfc1",
+   "signature": "NormalForms.BqnfSpanningForestExactness.unverified_fails_closed : NormalForms.BqnfSpanningForestExactness.receiptGate\n      NormalForms.BqnfSpanningForestExactness.ReceiptStatus.unverified =\n    NormalForms.BqnfSpanningForestExactness.GateOutcome.blocked ∧\n  NormalForms.BqnfSpanningForestExactness.receiptGate NormalForms.BqnfSpanningForestExactness.ReceiptStatus.unverified ≠\n      NormalForms.BqnfSpanningForestExactness.GateOutcome.certified ∧\n    NormalForms.BqnfSpanningForestExactness.receiptGate\n        NormalForms.BqnfSpanningForestExactness.ReceiptStatus.unverified ≠\n      NormalForms.BqnfSpanningForestExactness.GateOutcome.authorized"
+  },
+  "NormalForms.BqnfSpanningForestExactness.tree_potential_repairs": {
+   "module": "BqnfSpanningForestExactness",
+   "kind": "theorem",
+   "type_tree_sha256": "d76e86f9e3621eed327be5ff0f221b0d10583f5be0ce4e868371acc65b637f44",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/BqnfSpanningForestExactness.lean",
+   "source_sha256": "63a31515292938c76dbea4cf91e12ece7810d9fefaad220694085d4b2165bfc1",
+   "signature": "@NormalForms.BqnfSpanningForestExactness.tree_potential_repairs : ∀ {V E : Type} [inst : DecidableEq V]\n  {G : NormalForms.BqnfSpanningForestExactness.DirGraph V E}\n  (T : NormalForms.BqnfSpanningForestExactness.SpanningForest G) (ω : E → Int),\n  (∀ (e : E),\n      ¬NormalForms.BqnfSpanningForestExactness.IsForestEdge T e →\n        NormalForms.BqnfSpanningForestExactness.fundCirc T ω e = 0) →\n    ∀ (e : E),\n      NormalForms.BqnfSpanningForestExactness.residual G (NormalForms.BqnfSpanningForestExactness.treePot T ω) ω e = 0"
+  },
+  "NormalForms.BqnfSpanningForestExactness.nonzero_fundamental_circulation_rules_out_repair": {
+   "module": "BqnfSpanningForestExactness",
+   "kind": "theorem",
+   "type_tree_sha256": "e7c6280e011dc4fc2c9d27071be25a2c7c22c215ab465de906f161bbd006394d",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/BqnfSpanningForestExactness.lean",
+   "source_sha256": "63a31515292938c76dbea4cf91e12ece7810d9fefaad220694085d4b2165bfc1",
+   "signature": "@NormalForms.BqnfSpanningForestExactness.nonzero_fundamental_circulation_rules_out_repair : ∀ {V E : Type}\n  [inst : DecidableEq V] {G : NormalForms.BqnfSpanningForestExactness.DirGraph V E}\n  (T : NormalForms.BqnfSpanningForestExactness.SpanningForest G) (ω : E → Int) {e : E},\n  ¬NormalForms.BqnfSpanningForestExactness.IsForestEdge T e →\n    NormalForms.BqnfSpanningForestExactness.fundCirc T ω e ≠ 0 →\n      ¬∃ α, ∀ (e : E), NormalForms.BqnfSpanningForestExactness.coboundary G α e = ω e"
+  },
+  "NormalForms.BqnfSpanningForestExactness.certified_does_not_authorize": {
+   "module": "BqnfSpanningForestExactness",
+   "kind": "theorem",
+   "type_tree_sha256": "d63a35979a5a339452b4bdc26d1dc4ac533d8e91497c567d5850196335710d89",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/BqnfSpanningForestExactness.lean",
+   "source_sha256": "63a31515292938c76dbea4cf91e12ece7810d9fefaad220694085d4b2165bfc1",
+   "signature": "NormalForms.BqnfSpanningForestExactness.certified_does_not_authorize : ∀\n  (s : NormalForms.BqnfSpanningForestExactness.ReceiptStatus),\n  NormalForms.BqnfSpanningForestExactness.receiptGate s =\n      NormalForms.BqnfSpanningForestExactness.GateOutcome.certified →\n    NormalForms.BqnfSpanningForestExactness.receiptGate s ≠\n        NormalForms.BqnfSpanningForestExactness.GateOutcome.authorized ∧\n      NormalForms.BqnfSpanningForestExactness.receiptAuthorityEffect s =\n        NormalForms.BqnfSpanningForestExactness.AuthorityEffect.none"
+  },
+  "NormalForms.BqnfSpanningForestExactness.exact_iff_fundamental_cycles_zero": {
+   "module": "BqnfSpanningForestExactness",
+   "kind": "theorem",
+   "type_tree_sha256": "8f182dbf4c6a16684213adecbb934705b0a63908ac976d7fa6a6ee76ac40ae5f",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/BqnfSpanningForestExactness.lean",
+   "source_sha256": "63a31515292938c76dbea4cf91e12ece7810d9fefaad220694085d4b2165bfc1",
+   "signature": "@NormalForms.BqnfSpanningForestExactness.exact_iff_fundamental_cycles_zero : ∀ {V E : Type} [inst : DecidableEq V]\n  {G : NormalForms.BqnfSpanningForestExactness.DirGraph V E}\n  (T : NormalForms.BqnfSpanningForestExactness.SpanningForest G) (ω : E → Int),\n  (∃ α, ∀ (e : E), NormalForms.BqnfSpanningForestExactness.coboundary G α e = ω e) ↔\n    ∀ (e : E),\n      ¬NormalForms.BqnfSpanningForestExactness.IsForestEdge T e →\n        NormalForms.BqnfSpanningForestExactness.fundCirc T ω e = 0"
+  },
+  "NormalForms.BqnfSpanningForestExactness.potential_unique_up_to_component_constant": {
+   "module": "BqnfSpanningForestExactness",
+   "kind": "theorem",
+   "type_tree_sha256": "aedd426060a5d61966cd1b6eb95f7b7796d9247c811c75c30f02c099e03f23c3",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/BqnfSpanningForestExactness.lean",
+   "source_sha256": "63a31515292938c76dbea4cf91e12ece7810d9fefaad220694085d4b2165bfc1",
+   "signature": "@NormalForms.BqnfSpanningForestExactness.potential_unique_up_to_component_constant : ∀ {V E : Type}\n  [inst : DecidableEq V] {G : NormalForms.BqnfSpanningForestExactness.DirGraph V E}\n  (T : NormalForms.BqnfSpanningForestExactness.SpanningForest G) {α β : V → Int} {ω : E → Int},\n  (∀ (e : E), NormalForms.BqnfSpanningForestExactness.coboundary G α e = ω e) →\n    (∀ (e : E), NormalForms.BqnfSpanningForestExactness.coboundary G β e = ω e) →\n      ∀ {u v : V}, T.comp u = T.comp v → α u - β u = α v - β v"
+  },
+  "NormalForms.BqnfSpanningForestExactness.receipt_gate_never_authorizes": {
+   "module": "BqnfSpanningForestExactness",
+   "kind": "theorem",
+   "type_tree_sha256": "83a01c803eb10980c201b9aefb8e8179314fc6a1475bc53c053eb2aad4d22816",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/BqnfSpanningForestExactness.lean",
+   "source_sha256": "63a31515292938c76dbea4cf91e12ece7810d9fefaad220694085d4b2165bfc1",
+   "signature": "NormalForms.BqnfSpanningForestExactness.receipt_gate_never_authorizes : ∀\n  (s : NormalForms.BqnfSpanningForestExactness.ReceiptStatus),\n  NormalForms.BqnfSpanningForestExactness.receiptGate s ≠ NormalForms.BqnfSpanningForestExactness.GateOutcome.authorized"
+  },
+  "NormalForms.ClassicalRelationalClosure.fiveNF_jd_implied_by_keys": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "aea548396616fd29a09bbafa3a172233e57837c414e06acaf498e789f0cdb700",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.fiveNF_jd_implied_by_keys : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalHigherSpectrum.Is5NF S →\n    ∀ {jd : NormalForms.RelationalDecompositions.JD Attr},\n      ¬NormalForms.ClassicalHigherSpectrum.IsTrivialJD S.heading jd →\n        NormalForms.ClassicalHigherSpectrum.SemEntailsJD S jd → NormalForms.ClassicalHigherSpectrum.JDImpliedByKeys S jd"
+  },
+  "NormalForms.ClassicalRelationalClosure.oneNF_scalar_domain_terms": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "ebb76972ce302f46f5564cf8a1eb1418d54b340584e12d260d13feb07d2846dd",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.oneNF_scalar_domain_terms : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalThreeNf.Is1NF S →\n    ∀ {r : NormalForms.RelationalDecompositions.Relation Attr Val},\n      NormalForms.ClassicalThreeNf.isLegalInstance S r →\n        ∀ {t : NormalForms.RelationalDecompositions.Tuple Attr Val},\n          NormalForms.RelationalDecompositions.memP t r →\n            ∀ {a : Attr},\n              NormalForms.RelationalDecompositions.memP a S.heading →\n                (S.domainOf a).kind = NormalForms.ClassicalThreeNf.DomainKind.scalar ∧ (S.domainOf a).admits (t a)"
+  },
+  "NormalForms.ClassicalRelationalClosure.dknf_insertion_preservation": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "28c96ed0962ba05eb2db09a5c9950082abde297ec04d5161fe1d085263bbe714",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.dknf_insertion_preservation : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalHigherSpectrum.IsDKNF S →\n    ∀ (P : NormalForms.RelationalDecompositions.Relation Attr Val → Prop),\n      (∀ (r : NormalForms.RelationalDecompositions.Relation Attr Val),\n          NormalForms.ClassicalThreeNf.isLegalInstance S r → P r) →\n        ∀ (t : NormalForms.RelationalDecompositions.Tuple Attr Val)\n          (r : NormalForms.RelationalDecompositions.Relation Attr Val),\n          NormalForms.ClassicalThreeNf.satisfiesDomains S (t :: r) →\n            NormalForms.ClassicalThreeNf.satisfiesKeys S (t :: r) → P (t :: r)"
+  },
+  "NormalForms.ClassicalRelationalClosure.dknf_constraint_preservation": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "cecce31e9ae345c55c13b73be1d869fbc6e8b54d9590577edea25abb46c90050",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.dknf_constraint_preservation : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalHigherSpectrum.IsDKNF S →\n    ∀ (P : NormalForms.RelationalDecompositions.Relation Attr Val → Prop),\n      (∀ (r : NormalForms.RelationalDecompositions.Relation Attr Val),\n          NormalForms.ClassicalThreeNf.isLegalInstance S r → P r) →\n        ∀ (r : NormalForms.RelationalDecompositions.Relation Attr Val),\n          NormalForms.ClassicalThreeNf.satisfiesDomains S r → NormalForms.ClassicalThreeNf.satisfiesKeys S r → P r"
+  },
+  "NormalForms.ClassicalRelationalClosure.mvd_fagin_lossless_split": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "12170c791f9e11d528996d24412097468f2e93e64e429179429e3a4d7ebcca5c",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.mvd_fagin_lossless_split : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val} {X Y : List Attr},\n  NormalForms.RelationalDecompositions.subsetP X S.heading →\n    NormalForms.RelationalDecompositions.subsetP Y S.heading →\n      NormalForms.ClassicalHigherSpectrum.SemEntailsMVD S X Y →\n        ∀ (r : NormalForms.RelationalDecompositions.Relation Attr Val),\n          NormalForms.ClassicalThreeNf.isLegalInstance S r →\n            NormalForms.RelationalDecompositions.satisfiesJD S.heading r\n              [X ++ Y, X ++ NormalForms.RelationalDecompositions.diffL S.heading (X ++ Y)]"
+  },
+  "NormalForms.ClassicalRelationalClosure.cyclicSchema_not_etnf": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "6f8ced24f4ed0732c1f8e6dfd8f56c7a3cd2a4c31e070d103d2ea637817e7d63",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "NormalForms.ClassicalRelationalClosure.cyclicSchema_not_etnf : ¬NormalForms.ClassicalHigherSpectrum.IsETNF\n    NormalForms.ClassicalRelationalClosure.cyclicSchema"
+  },
+  "NormalForms.ClassicalRelationalClosure.sci_heath_split_drops_fd": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "1d771a26e8b65988b4dd228784a761b66fa64c3cba811b315e394e97d1ab8653",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "NormalForms.ClassicalRelationalClosure.sci_heath_split_drops_fd : ¬NormalForms.ClassicalRelationalClosure.FDPreservedIn\n    { lhs := [NormalForms.ClassicalThreeNf.SciAttr.student, NormalForms.ClassicalThreeNf.SciAttr.course],\n      rhs := [NormalForms.ClassicalThreeNf.SciAttr.instructor] }\n    [[NormalForms.ClassicalThreeNf.SciAttr.instructor] ++ [NormalForms.ClassicalThreeNf.SciAttr.course],\n      [NormalForms.ClassicalThreeNf.SciAttr.instructor] ++\n        NormalForms.ClassicalThreeNf.removeElem NormalForms.ClassicalThreeNf.SciAttr.course\n          NormalForms.ClassicalThreeNf.sciSchema.heading]"
+  },
+  "NormalForms.ClassicalRelationalClosure.fourNF_mvd_superkey_condition": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "75905f94bd1c531b319a5c6b39238f9f02f78af43281f476646123ae4cd76f1a",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.fourNF_mvd_superkey_condition : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalHigherSpectrum.Is4NF S →\n    ∀ {X Y : List Attr},\n      NormalForms.RelationalDecompositions.subsetP X S.heading →\n        NormalForms.RelationalDecompositions.subsetP Y S.heading →\n          ¬NormalForms.ClassicalHigherSpectrum.IsTrivialMVD S.heading X Y →\n            NormalForms.ClassicalHigherSpectrum.SemEntailsMVD S X Y →\n              NormalForms.ClassicalThreeNf.isSuperkey S.candidateKeys X"
+  },
+  "NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_is5nf": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "977926446c5ddf3c47ae44a1ff23f98f74d5d5b91823470679976d1c7b78295c",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_is5nf : NormalForms.ClassicalHigherSpectrum.Is5NF\n  NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema"
+  },
+  "NormalForms.ClassicalRelationalClosure.twoNF_partial_dep_absurd": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "646c1beb50e6cd3d63a7954f708ae31100321d3fc2fb05c29b09516110ddf214",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.twoNF_partial_dep_absurd : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalThreeNf.Is2NF S →\n    ∀ {K K' : List Attr} {A : Attr},\n      NormalForms.RelationalDecompositions.memP K S.candidateKeys →\n        NormalForms.ClassicalThreeNf.properSubsetP K' K →\n          NormalForms.RelationalDecompositions.memP A S.heading →\n            ¬NormalForms.ClassicalThreeNf.isPrime S.candidateKeys A →\n              NormalForms.ClassicalThreeNf.fdEntailsAttrP S.fds K' A → False"
+  },
+  "NormalForms.ClassicalRelationalClosure.oneNF_key_identity_filter": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "f4abd8229926a588f2c065d8d5990d08d1e42224466f2d47396b2cd3537d23c2",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.oneNF_key_identity_filter : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val} {r : NormalForms.RelationalDecompositions.Relation Attr Val},\n  NormalForms.ClassicalThreeNf.isLegalInstance S r →\n    ∀ (p : NormalForms.RelationalDecompositions.Tuple Attr Val → Bool) {K : List Attr},\n      NormalForms.RelationalDecompositions.memP K S.candidateKeys →\n        ∀ {t1 t2 : NormalForms.RelationalDecompositions.Tuple Attr Val},\n          NormalForms.RelationalDecompositions.memP t1 (NormalForms.ClassicalHigherSpectrum.filterL p r) →\n            NormalForms.RelationalDecompositions.memP t2 (NormalForms.ClassicalHigherSpectrum.filterL p r) →\n              NormalForms.RelationalDecompositions.agreeOn K t1 t2 →\n                NormalForms.RelationalDecompositions.agreeOn S.heading t1 t2"
+  },
+  "NormalForms.ClassicalRelationalClosure.dknf_deletion_preservation": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "62321806567f6a69ec00c2d1720c3b533b9bd771fb0a9a6ae6b865e6d8e24beb",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.dknf_deletion_preservation : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalHigherSpectrum.IsDKNF S →\n    ∀ (P : NormalForms.RelationalDecompositions.Relation Attr Val → Prop),\n      (∀ (r : NormalForms.RelationalDecompositions.Relation Attr Val),\n          NormalForms.ClassicalThreeNf.isLegalInstance S r → P r) →\n        ∀ (p : NormalForms.RelationalDecompositions.Tuple Attr Val → Bool)\n          (r : NormalForms.RelationalDecompositions.Relation Attr Val),\n          NormalForms.ClassicalThreeNf.satisfiesDomains S (NormalForms.ClassicalHigherSpectrum.filterL p r) →\n            NormalForms.ClassicalThreeNf.satisfiesKeys S (NormalForms.ClassicalHigherSpectrum.filterL p r) →\n              P (NormalForms.ClassicalHigherSpectrum.filterL p r)"
+  },
+  "NormalForms.ClassicalRelationalClosure.paritySchema_not_5nf": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "4bb94323032208a9efa2017ece435b6b36db3fa3951c8864ad7b6497f839c61c",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "NormalForms.ClassicalRelationalClosure.paritySchema_not_5nf : ¬NormalForms.ClassicalHigherSpectrum.Is5NF\n    NormalForms.ClassicalRelationalClosure.paritySchema"
+  },
+  "NormalForms.ClassicalRelationalClosure.unnest_nest_grouped_flat": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "1e6069383f4ef55e52026a1bca8f448fba612b38742857e780f298766d033eec",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.unnest_nest_grouped_flat : ∀ {K A B : Type} [inst : DecidableEq K]\n  (f : List (K × A × B)),\n  NormalForms.ClassicalRelationalClosure.IsGroupedFlat f →\n    NormalForms.ClassicalHigherSpectrum.unnestNF2 (NormalForms.ClassicalHigherSpectrum.nestNF2 f) = f"
+  },
+  "NormalForms.ClassicalRelationalClosure.fiveNF_implies_etnf_of_domain_card": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "de8e4bce87be42bde095554ffca8190dd10bc6ea86cd51c4e1db9005c9e2c09d",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.fiveNF_implies_etnf_of_domain_card : ∀ {Attr Val : Type}\n  [inst : DecidableEq Attr] {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalHigherSpectrum.Is5NF S →\n    ∀ {jd : NormalForms.RelationalDecompositions.JD Attr},\n      ¬NormalForms.ClassicalHigherSpectrum.IsTrivialJD S.heading jd →\n        NormalForms.ClassicalHigherSpectrum.SemEntailsJD S jd →\n          ∀ (val : Attr → Fin (jd.comps.length + 1) → Val),\n            NormalForms.ClassicalRelationalClosure.DomainCardWitness S (jd.comps.length + 1) val →\n              ∃ R,\n                NormalForms.RelationalDecompositions.memP R jd.comps ∧\n                  NormalForms.ClassicalThreeNf.isSuperkey S.candidateKeys R"
+  },
+  "NormalForms.ClassicalRelationalClosure.bcnf_dep_heath_lossless": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "6aaf901a1de3e6392c5529d8d6cbedd2d6aa16367528dc95e7c9f126d4d04446",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.bcnf_dep_heath_lossless : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val} {X Y : List Attr},\n  NormalForms.RelationalDecompositions.subsetP X S.heading →\n    NormalForms.RelationalDecompositions.subsetP Y S.heading →\n      NormalForms.ClassicalHigherSpectrum.SemEntailsFD S X Y →\n        ∀ (r : NormalForms.RelationalDecompositions.Relation Attr Val),\n          NormalForms.ClassicalThreeNf.isLegalInstance S r →\n            NormalForms.RelationalDecompositions.satisfiesJD S.heading r\n              [X ++ Y, X ++ NormalForms.RelationalDecompositions.diffL S.heading (X ++ Y)]"
+  },
+  "NormalForms.ClassicalRelationalClosure.sci_heath_split_lossless": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "1c3286078cd94ffea0ad2efcfc5836667540b51d226888b2da55d9f13ebc2a27",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "NormalForms.ClassicalRelationalClosure.sci_heath_split_lossless : ∀\n  (r : NormalForms.RelationalDecompositions.Relation NormalForms.ClassicalThreeNf.SciAttr Unit),\n  NormalForms.ClassicalThreeNf.isLegalInstance NormalForms.ClassicalThreeNf.sciSchema r →\n    NormalForms.RelationalDecompositions.satisfiesJD NormalForms.ClassicalThreeNf.sciSchema.heading r\n      [[NormalForms.ClassicalThreeNf.SciAttr.instructor] ++ [NormalForms.ClassicalThreeNf.SciAttr.course],\n        [NormalForms.ClassicalThreeNf.SciAttr.instructor] ++\n          NormalForms.ClassicalThreeNf.removeElem NormalForms.ClassicalThreeNf.SciAttr.course\n            NormalForms.ClassicalThreeNf.sciSchema.heading]"
+  },
+  "NormalForms.ClassicalRelationalClosure.fourNF_bcnf_sem_of_complete_keys": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "fdab7acb583fb67e4593b98362282f10418992982992f6b63b5c26572cda7568",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.fourNF_bcnf_sem_of_complete_keys : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  (∀ (X : List Attr),\n      NormalForms.RelationalDecompositions.subsetP X S.heading →\n        NormalForms.ClassicalHigherSpectrum.SemEntailsFD S X S.heading →\n          NormalForms.ClassicalThreeNf.isSuperkey S.candidateKeys X) →\n    NormalForms.ClassicalHigherSpectrum.Is4NF S → NormalForms.ClassicalHigherSpectrum.IsBCNF_Sem S"
+  },
+  "NormalForms.ClassicalRelationalClosure.bcnf_superkey_condition_3nf": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "4d6e456fea6679abc82a3ef2216d3b2fdd596f7c01341f147b66e001c3a06857",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.bcnf_superkey_condition_3nf : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalThreeNf.IsBCNF S → NormalForms.ClassicalThreeNf.Is3NF_Zaniolo S"
+  },
+  "NormalForms.ClassicalRelationalClosure.paritySchema_is_etnf": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "621ba985dabdfb9ad35ab655d9990e99a30f039fc8da813f213b5ad18a7f82a6",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "NormalForms.ClassicalRelationalClosure.paritySchema_is_etnf : NormalForms.ClassicalHigherSpectrum.IsETNF\n  NormalForms.ClassicalRelationalClosure.paritySchema"
+  },
+  "NormalForms.ClassicalRelationalClosure.cyclicSchema_is4nf": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "be56c6649370342d66b43e2f79fd601c37caf5cc7f0232052ea7ace67408cc35",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "NormalForms.ClassicalRelationalClosure.cyclicSchema_is4nf : NormalForms.ClassicalHigherSpectrum.Is4NF\n  NormalForms.ClassicalRelationalClosure.cyclicSchema"
+  },
+  "NormalForms.ClassicalRelationalClosure.sknf_screen_strictly_weaker_parity": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "a4fa9d6b60a0adedf250f0f910989371807b6df2211b1cac4b1b90b302c7b53d",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "NormalForms.ClassicalRelationalClosure.sknf_screen_strictly_weaker_parity : NormalForms.ClassicalHigherSpectrum.isSKNF_JD\n      NormalForms.ClassicalHigherSpectrum.parityKeys NormalForms.ClassicalHigherSpectrum.parityJD =\n    Bool.true ∧\n  (∀ (K : List NormalForms.ClassicalHigherSpectrum.AttrABC),\n      NormalForms.RelationalDecompositions.memP K NormalForms.ClassicalHigherSpectrum.parityKeys →\n        NormalForms.RelationalDecompositions.satisfiesFD NormalForms.ClassicalHigherSpectrum.parityRel K\n          NormalForms.ClassicalHigherSpectrum.parityHeading) ∧\n    ¬NormalForms.RelationalDecompositions.satisfiesJD NormalForms.ClassicalHigherSpectrum.parityHeading\n        NormalForms.ClassicalHigherSpectrum.parityRel NormalForms.ClassicalHigherSpectrum.parityJD.comps"
+  },
+  "NormalForms.ClassicalRelationalClosure.partial_dep_heath_lossless": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "0fe69548ab73b916f18026216da3cd9a28c029f4cf5ca6b120efae4eabf846f9",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.partial_dep_heath_lossless : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val} {X : List Attr} {A : Attr},\n  NormalForms.RelationalDecompositions.memP A S.heading →\n    NormalForms.ClassicalHigherSpectrum.SemEntailsFD S X [A] →\n      ∀ (r : NormalForms.RelationalDecompositions.Relation Attr Val),\n        NormalForms.ClassicalThreeNf.isLegalInstance S r →\n          NormalForms.RelationalDecompositions.satisfiesJD S.heading r\n              [X ++ [A], X ++ NormalForms.ClassicalThreeNf.removeElem A S.heading] ∧\n            ¬NormalForms.RelationalDecompositions.memP A (NormalForms.ClassicalThreeNf.removeElem A S.heading)"
+  },
+  "NormalForms.ClassicalRelationalClosure.oneNF_candidate_key_identity": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "93146725e70a8822fee85ac706a03c2327061714a8d790aa21e65335e324e1c6",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.oneNF_candidate_key_identity : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val} {r : NormalForms.RelationalDecompositions.Relation Attr Val},\n  NormalForms.ClassicalThreeNf.isLegalInstance S r →\n    ∀ {K : List Attr},\n      NormalForms.RelationalDecompositions.memP K S.candidateKeys →\n        ∀ {t1 t2 : NormalForms.RelationalDecompositions.Tuple Attr Val},\n          NormalForms.RelationalDecompositions.memP t1 r →\n            NormalForms.RelationalDecompositions.memP t2 r →\n              NormalForms.RelationalDecompositions.agreeOn K t1 t2 →\n                NormalForms.RelationalDecompositions.agreeOn S.heading t1 t2"
+  },
+  "NormalForms.ClassicalRelationalClosure.oneNF_set_semantics_fd": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "b37594aa65343a287d95500cd2f5d7c8b815824dea98cddc1ec143cea8a8b7d0",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.oneNF_set_semantics_fd : ∀ {Attr Val : Type}\n  {r1 r2 : NormalForms.RelationalDecompositions.Relation Attr Val} {X Y : List Attr},\n  (∀ (t : NormalForms.RelationalDecompositions.Tuple Attr Val),\n      NormalForms.RelationalDecompositions.memP t r1 ↔ NormalForms.RelationalDecompositions.memP t r2) →\n    (NormalForms.RelationalDecompositions.satisfiesFD r1 X Y ↔ NormalForms.RelationalDecompositions.satisfiesFD r2 X Y)"
+  },
+  "NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_not_dknf": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "f57258e0e1436fe55e815aacacadd243a5d4ba68adc5ecf7387ccb603873c534",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_not_dknf : ¬NormalForms.ClassicalHigherSpectrum.IsDKNF\n    NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema"
+  },
+  "NormalForms.ClassicalRelationalClosure.fiveNF_to_etnf_of_domain_card": {
+   "module": "ClassicalRelationalClosure",
+   "kind": "theorem",
+   "type_tree_sha256": "61ea22d77dbde15daae482c50d5126e4bc405edca53e88259bf22a04362860bb",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalRelationalClosure.lean",
+   "source_sha256": "cb0ccb782436fa7252b6cbd3c0c2f0cef32a10c04c5f22fe8875247c8527b9d8",
+   "signature": "@NormalForms.ClassicalRelationalClosure.fiveNF_to_etnf_of_domain_card : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalHigherSpectrum.IsBCNF_Sem S →\n    NormalForms.ClassicalHigherSpectrum.Is5NF S →\n      (∀ (jd : NormalForms.RelationalDecompositions.JD Attr),\n          ¬NormalForms.ClassicalHigherSpectrum.IsTrivialJD S.heading jd →\n            NormalForms.ClassicalHigherSpectrum.IsCoveringJD S.heading jd →\n              NormalForms.ClassicalHigherSpectrum.SemEntailsJD S jd →\n                ∃ val, NormalForms.ClassicalRelationalClosure.DomainCardWitness S (jd.comps.length + 1) val) →\n        NormalForms.ClassicalHigherSpectrum.IsETNF S"
+  },
+  "NormalForms.ClassicalThreeNf.codd_literal_iff_zaniolo_3nf_semantic": {
+   "module": "ClassicalThreeNf",
+   "kind": "theorem",
+   "type_tree_sha256": "b45b0a455d93261c2f19c686e8253979ddec20185cbe7b8ea95d3924e694dca9",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalThreeNf.lean",
+   "source_sha256": "a4a31e847738fc8f7c7a324e8aa7eac61702c365005e98243ccb9acfe86452c6",
+   "signature": "@NormalForms.ClassicalThreeNf.codd_literal_iff_zaniolo_3nf_semantic : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  (S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val),\n  (∀ (K : List Attr),\n      NormalForms.RelationalDecompositions.memP K S.candidateKeys →\n        NormalForms.RelationalDecompositions.subsetP K S.heading) →\n    (∀ (X : List Attr),\n        NormalForms.RelationalDecompositions.subsetP X S.heading →\n          (∃ K,\n              NormalForms.RelationalDecompositions.memP K S.candidateKeys ∧\n                NormalForms.ClassicalThreeNf.entailsSet (NormalForms.ClassicalThreeNf.semanticEntails S) X K) →\n            NormalForms.ClassicalThreeNf.isSuperkey S.candidateKeys X) →\n      (NormalForms.ClassicalThreeNf.Is3NF_CoddLiteral S (NormalForms.ClassicalThreeNf.semanticEntails S) ↔\n        NormalForms.ClassicalThreeNf.Is3NF_ZanioloRel S (NormalForms.ClassicalThreeNf.semanticEntails S))"
+  },
+  "NormalForms.ClassicalThreeNf.codd_literal_iff_zaniolo_3nf": {
+   "module": "ClassicalThreeNf",
+   "kind": "theorem",
+   "type_tree_sha256": "81a9c41e399f68c818fe827c3e6da64f2db7990abb1c4a152e2ae182f57af517",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalThreeNf.lean",
+   "source_sha256": "a4a31e847738fc8f7c7a324e8aa7eac61702c365005e98243ccb9acfe86452c6",
+   "signature": "@NormalForms.ClassicalThreeNf.codd_literal_iff_zaniolo_3nf : ∀ {Attr Val : Type} [DecidableEq Attr]\n  (S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val) (entails : List Attr → Attr → Prop),\n  (∀ (K : List Attr),\n      NormalForms.RelationalDecompositions.memP K S.candidateKeys →\n        NormalForms.ClassicalThreeNf.entailsSet entails K S.heading) →\n    (∀ (X : List Attr),\n        NormalForms.RelationalDecompositions.subsetP X S.heading →\n          (∃ K,\n              NormalForms.RelationalDecompositions.memP K S.candidateKeys ∧\n                NormalForms.ClassicalThreeNf.entailsSet entails X K) →\n            NormalForms.ClassicalThreeNf.isSuperkey S.candidateKeys X) →\n      (∀ (X K : List Attr),\n          NormalForms.ClassicalThreeNf.isSuperkey S.candidateKeys X →\n            NormalForms.RelationalDecompositions.memP K S.candidateKeys →\n              NormalForms.ClassicalThreeNf.entailsSet entails X K) →\n        (NormalForms.ClassicalThreeNf.Is3NF_CoddLiteral S entails ↔\n          NormalForms.ClassicalThreeNf.Is3NF_ZanioloRel S entails)"
+  },
+  "NormalForms.ClassicalThreeNf.bcnf_implies_eknf": {
+   "module": "ClassicalThreeNf",
+   "kind": "theorem",
+   "type_tree_sha256": "723f0cf1c150e48d9ae6378e898912c07189f9abb4bee4070d3c69dc8d115292",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalThreeNf.lean",
+   "source_sha256": "a4a31e847738fc8f7c7a324e8aa7eac61702c365005e98243ccb9acfe86452c6",
+   "signature": "@NormalForms.ClassicalThreeNf.bcnf_implies_eknf : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalThreeNf.IsBCNF S → NormalForms.ClassicalThreeNf.IsEKNF S"
+  },
+  "NormalForms.ClassicalThreeNf.bcnf_implies_3nf_schema": {
+   "module": "ClassicalThreeNf",
+   "kind": "theorem",
+   "type_tree_sha256": "4d6e456fea6679abc82a3ef2216d3b2fdd596f7c01341f147b66e001c3a06857",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalThreeNf.lean",
+   "source_sha256": "a4a31e847738fc8f7c7a324e8aa7eac61702c365005e98243ccb9acfe86452c6",
+   "signature": "@NormalForms.ClassicalThreeNf.bcnf_implies_3nf_schema : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalThreeNf.IsBCNF S → NormalForms.ClassicalThreeNf.Is3NF_Zaniolo S"
+  },
+  "NormalForms.ClassicalThreeNf.codd_iff_zaniolo_3nf": {
+   "module": "ClassicalThreeNf",
+   "kind": "theorem",
+   "type_tree_sha256": "4c877d7c22a524c24399fd02901a6c077fcbce93fae872f6d5caecfc64e907bc",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalThreeNf.lean",
+   "source_sha256": "a4a31e847738fc8f7c7a324e8aa7eac61702c365005e98243ccb9acfe86452c6",
+   "signature": "@NormalForms.ClassicalThreeNf.codd_iff_zaniolo_3nf : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  (S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val),\n  (∀ (K : List Attr),\n      NormalForms.RelationalDecompositions.memP K S.candidateKeys →\n        NormalForms.ClassicalThreeNf.fdEntailsSetP S.fds K S.heading) →\n    (NormalForms.ClassicalThreeNf.Is3NF_Codd S ↔ NormalForms.ClassicalThreeNf.Is3NF_Zaniolo S)"
+  },
+  "NormalForms.ClassicalThreeNf.eknf_implies_3nf": {
+   "module": "ClassicalThreeNf",
+   "kind": "theorem",
+   "type_tree_sha256": "a51e68b6cef3dd6ac2967633c1a2c0ba5ff5e94e01ec5e2f4504d2dbf879796d",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/ClassicalThreeNf.lean",
+   "source_sha256": "a4a31e847738fc8f7c7a324e8aa7eac61702c365005e98243ccb9acfe86452c6",
+   "signature": "@NormalForms.ClassicalThreeNf.eknf_implies_3nf : ∀ {Attr Val : Type} [inst : DecidableEq Attr]\n  {S : NormalForms.ClassicalThreeNf.RelvarSchema Attr Val},\n  NormalForms.ClassicalThreeNf.IsEKNF S → NormalForms.ClassicalThreeNf.Is3NF_Zaniolo S"
+  },
+  "NormalForms.CochainHodgeAndFsp.bssnf_odd_cycle_obstruction": {
+   "module": "CochainHodgeAndFsp",
+   "kind": "theorem",
+   "type_tree_sha256": "46a0a8c8cc154f1b6e0a20e8f31a24a452211d7156716ede8ed6b2d207be25b9",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/CochainHodgeAndFsp.lean",
+   "source_sha256": "945481d195d9176d9fc7088d87e05ac2f3e32320ad67211d8478dda5d0c554cd",
+   "signature": "@NormalForms.CochainHodgeAndFsp.bssnf_odd_cycle_obstruction : ∀ {V : Type} (v0 : V)\n  (C : List (NormalForms.CochainHodgeAndFsp.SignedEdge V)),\n  NormalForms.CochainHodgeAndFsp.IsWalk v0 v0 C →\n    NormalForms.CochainHodgeAndFsp.walkHolonomy C = Bool.true → ¬∃ α, NormalForms.CochainHodgeAndFsp.SatisfiesGauge α C"
+  },
+  "NormalForms.CochainHodgeAndFsp.micnf_paired_cancels": {
+   "module": "CochainHodgeAndFsp",
+   "kind": "theorem",
+   "type_tree_sha256": "cd77df2f0d22724bc860f0c60eb4afe61a70831beed484ac74ee3e517a82e24c",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/CochainHodgeAndFsp.lean",
+   "source_sha256": "945481d195d9176d9fc7088d87e05ac2f3e32320ad67211d8478dda5d0c554cd",
+   "signature": "@NormalForms.CochainHodgeAndFsp.micnf_paired_cancels : ∀ {α : Type}\n  (M : NormalForms.CochainHodgeAndFsp.MeronInvolutionWitness α) (ps : List (α × α)),\n  (∀ (p : α × α),\n      NormalForms.RelationalDecompositions.memP p ps → NormalForms.RelationalDecompositions.memP p M.paired) →\n    NormalForms.CochainHodgeAndFsp.sumSigned M.weight M.sign (NormalForms.CochainHodgeAndFsp.flattenPairs ps) = 0"
+  },
+  "NormalForms.CochainHodgeAndFsp.micnf_partition_sum_positive": {
+   "module": "CochainHodgeAndFsp",
+   "kind": "theorem",
+   "type_tree_sha256": "eb6ec5935245430c94e56044a167b3d665a9ce4e11119b6c994ee5e45c59dc30",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/CochainHodgeAndFsp.lean",
+   "source_sha256": "945481d195d9176d9fc7088d87e05ac2f3e32320ad67211d8478dda5d0c554cd",
+   "signature": "@NormalForms.CochainHodgeAndFsp.micnf_partition_sum_positive : ∀ {α : Type}\n  (M : NormalForms.CochainHodgeAndFsp.MeronInvolutionWitness α),\n  NormalForms.CochainHodgeAndFsp.sumSigned M.weight M.sign\n        (NormalForms.CochainHodgeAndFsp.flattenPairs M.paired ++ M.survivors) =\n      Int.ofNat (NormalForms.CochainHodgeAndFsp.sumPosWeights M.weight M.survivors) ∧\n    0 < NormalForms.CochainHodgeAndFsp.sumPosWeights M.weight M.survivors"
+  },
+  "NormalForms.CochainHodgeAndFsp.bssnf_walk_holonomy": {
+   "module": "CochainHodgeAndFsp",
+   "kind": "theorem",
+   "type_tree_sha256": "2c39b04de2a7990f525d66b4871ae033a5389c5c674aa8521cecdf8eddaeb6ff",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/CochainHodgeAndFsp.lean",
+   "source_sha256": "945481d195d9176d9fc7088d87e05ac2f3e32320ad67211d8478dda5d0c554cd",
+   "signature": "@NormalForms.CochainHodgeAndFsp.bssnf_walk_holonomy : ∀ {V : Type} (α : V → Bool) (u v : V)\n  (es : List (NormalForms.CochainHodgeAndFsp.SignedEdge V)),\n  NormalForms.CochainHodgeAndFsp.IsWalk u v es →\n    NormalForms.CochainHodgeAndFsp.SatisfiesGauge α es → NormalForms.CochainHodgeAndFsp.walkHolonomy es = (α u ^^ α v)"
+  },
+  "NormalForms.CochainHodgeAndFsp.wir_bridge_lossless": {
+   "module": "CochainHodgeAndFsp",
+   "kind": "theorem",
+   "type_tree_sha256": "ed612bb375216c546d8b2b831cd31e30c1eaa8fad325278479d6b723e6f4cb51",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/CochainHodgeAndFsp.lean",
+   "source_sha256": "945481d195d9176d9fc7088d87e05ac2f3e32320ad67211d8478dda5d0c554cd",
+   "signature": "@NormalForms.CochainHodgeAndFsp.wir_bridge_lossless : ∀ {V : Type} (edges : List (V × V)),\n  NormalForms.CochainHodgeAndFsp.relvarToWIR (NormalForms.CochainHodgeAndFsp.wirToRelvar edges) = edges"
+  },
+  "NormalForms.CochainHodgeAndFsp.micnf_survivor_sum_eq": {
+   "module": "CochainHodgeAndFsp",
+   "kind": "theorem",
+   "type_tree_sha256": "b9699f7e0f29fb312bd562667f550cc0418b312563e0d49bbee4894ec38f5c05",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/CochainHodgeAndFsp.lean",
+   "source_sha256": "945481d195d9176d9fc7088d87e05ac2f3e32320ad67211d8478dda5d0c554cd",
+   "signature": "@NormalForms.CochainHodgeAndFsp.micnf_survivor_sum_eq : ∀ {α : Type}\n  (M : NormalForms.CochainHodgeAndFsp.MeronInvolutionWitness α) (ys : List α),\n  (∀ (y : α), NormalForms.RelationalDecompositions.memP y ys → M.sign y = Bool.true) →\n    NormalForms.CochainHodgeAndFsp.sumSigned M.weight M.sign ys =\n      Int.ofNat (NormalForms.CochainHodgeAndFsp.sumPosWeights M.weight ys)"
+  },
+  "NormalForms.DerivationAndRuntimeContracts.rpnf_presentation_leaves_regime_unchanged": {
+   "module": "DerivationAndRuntimeContracts",
+   "kind": "theorem",
+   "type_tree_sha256": "f8b88e9b68f4acf2574fe21e3b6045fd368a4e56ef0a58ab815a682c7178510d",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/DerivationAndRuntimeContracts.lean",
+   "source_sha256": "5cd3433badcb6405c23ec5285e5d8826f9a445c6c640b19fe7522798a734c988",
+   "signature": "@NormalForms.DerivationAndRuntimeContracts.rpnf_presentation_leaves_regime_unchanged : ∀ {Datum : Type}\n  [inst : DecidableEq Datum] (regime : List Datum) (d : Datum),\n  NormalForms.DerivationAndRuntimeContracts.foldRegimeStep regime\n      (NormalForms.DerivationAndRuntimeContracts.RegimeEvent.presentation d) =\n    regime"
+  },
+  "NormalForms.DerivationAndRuntimeContracts.pfnf_preserves_base_identity": {
+   "module": "DerivationAndRuntimeContracts",
+   "kind": "theorem",
+   "type_tree_sha256": "8c3a4f4733628edf93c65602699630bfc5ffafa0294f7e5cc371159c26fa7abb",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/DerivationAndRuntimeContracts.lean",
+   "source_sha256": "5cd3433badcb6405c23ec5285e5d8826f9a445c6c640b19fe7522798a734c988",
+   "signature": "@NormalForms.DerivationAndRuntimeContracts.pfnf_preserves_base_identity : ∀ {Base PropState : Type}\n  (P : NormalForms.DerivationAndRuntimeContracts.ProposalFidelity Base PropState) (b : Base), P.r (P.u b) = b"
+  },
+  "Reasoning.AgentFour.Remainder.support_size_floor": {
+   "module": "Reasoning.AgentFour.Remainder",
+   "kind": "theorem",
+   "type_tree_sha256": "013efbcfe106fe88cd97f93b09d5ec1fcd55d31d810152e84bb5c46a5170ebbf",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/Derivations/Reasoning/Remainder.lean",
+   "source_sha256": "c579d682176a96f88b877718c5424fae6ccbf97c2207e986b03963a5ef73c5cb",
+   "signature": "@Reasoning.AgentFour.Remainder.support_size_floor : ∀ {A : Type} (R : A → A → Prop),\n  (∀ (x : A), ¬R x x) → ∀ {x y : A}, R x y → ∀ (support : List A), x ∈ support → y ∈ support → 2 ≤ support.length"
+  },
+  "Reasoning.AgentFour.Remainder.identifying_collision": {
+   "module": "Reasoning.AgentFour.Remainder",
+   "kind": "theorem",
+   "type_tree_sha256": "77fac293a3192db91215c70a8eeeebf71adec1c1b9a9577d6343d0d7347d43c0",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/Derivations/Reasoning/Remainder.lean",
+   "source_sha256": "c579d682176a96f88b877718c5424fae6ccbf97c2207e986b03963a5ef73c5cb",
+   "signature": "@Reasoning.AgentFour.Remainder.identifying_collision : ∀ {A B : Type} {R : A → A → Prop} {x y : A},\n  R x y → ∀ (f : A → B), f x = f y → ∃ a b, R a b ∧ f a = f x ∧ f b = f x"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_void_container": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "dd722cb617d92b17454fdb3eadbc2f94519072d87391363191b7a83bc6996540",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_void_container : ∀ {α : Type}\n  (c : NormalForms.RuntimeSecurityAndMotionLaws.VoidContainer α) (encode : α → List Char) (nodes depth : Nat)\n  (retractionOk : Bool),\n  NormalForms.DerivationAndRuntimeContracts.routeMSSNFChars (-1) (Option.some (List.flatMap encode c.elems)) nodes depth\n      retractionOk =\n    NormalForms.DerivationAndRuntimeContracts.RouteMSSNF.RejectSmuggledContainer"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_multi": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "36e636510961cd70b5a7e39cdc9c1cf331a6c0caaa3aba6810bd532b32ecbf8e",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_multi : ∀ {State View : Type}\n  (P : NormalForms.RuntimeSecurityAndMotionLaws.TypedProjection State View),\n  NormalForms.RuntimeSecurityAndMotionLaws.SoundProjection P →\n    ∀ (k t : Nat) (s : State),\n      P.pi (t + k) (NormalForms.RuntimeSecurityAndMotionLaws.stepN P.step k s) =\n        NormalForms.RuntimeSecurityAndMotionLaws.projStepN P.projStep k (P.pi t s)"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.ascnf_nonzero_residual_blocks_gluing": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "ad671c5a7baa3e4b26f832658f88cc89176b198f80ebdf7ff229aaa125cd5014",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.ascnf_nonzero_residual_blocks_gluing : ∀ {U V : Type} {m : Nat}\n  (C : NormalForms.RuntimeSecurityAndMotionLaws.FiniteCover U m) (loc : Fin m → U → V) (i j : Fin m) (u : U),\n  C.mem i u →\n    C.mem j u →\n      loc i u ≠ loc j u → ¬∃ g, (∀ (u' : U), C.mem i u' → g u' = loc i u') ∧ ∀ (u' : U), C.mem j u' → g u' = loc j u'"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.ascnf_sheaf_gluing_unique": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "d6c0fd283ece0d1802976c990dd9b47534db18a83393cf4e1e40707b6c41a779",
+   "transitive_axioms": [
+    "Quot.sound"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.ascnf_sheaf_gluing_unique : ∀ {U V : Type} {m : Nat}\n  (C : NormalForms.RuntimeSecurityAndMotionLaws.FiniteCover U m) (loc : Fin m → U → V),\n  NormalForms.RuntimeSecurityAndMotionLaws.CompatibleFamily C loc →\n    ∃ g,\n      (∀ (i : Fin m) (u : U), C.mem i u → g u = loc i u) ∧\n        ∀ (g' : U → V), (∀ (i : Fin m) (u : U), C.mem i u → g' u = loc i u) → g' = g"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_accounting": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "863e62fbded93175bb8f4cee5fcbeea2822e723af0aa48ff3afa92fb58be29a5",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_accounting : ∀ (g0 : Nat) (added : Nat → Nat) (n : Nat),\n  NormalForms.RuntimeSecurityAndMotionLaws.growthFrom g0 added n =\n    g0 + NormalForms.RuntimeSecurityAndMotionLaws.stageSum added n"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.void_container_zero_distinctions": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "7e46894dc1a994e181561f9e7d02c1bc0f455689ea28c3b33b353bd5813fb6c5",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.void_container_zero_distinctions : ∀ {α : Type}\n  (c : NormalForms.RuntimeSecurityAndMotionLaws.VoidContainer α),\n  NormalForms.RuntimeSecurityAndMotionLaws.containerDistinctions c = [] ∧\n    (NormalForms.RuntimeSecurityAndMotionLaws.containerDistinctions c).length = 0"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_weak_duality": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "1080225a694f16ece4a64384fbd9e3c62114570e1036056b63e67e4c0438d713",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_weak_duality : ∀\n  (A : List (List NormalForms.CochainHodgeAndFsp.ExactRat)) (b c x y : List NormalForms.CochainHodgeAndFsp.ExactRat)\n  (m n : Nat),\n  NormalForms.RuntimeSecurityAndMotionLaws.WellShapedLP A b c x y m n →\n    NormalForms.RuntimeSecurityAndMotionLaws.PrimalFeasible A b x →\n      NormalForms.RuntimeSecurityAndMotionLaws.DualFeasible A c y →\n        (NormalForms.RuntimeSecurityAndMotionLaws.erDot c x).le (NormalForms.RuntimeSecurityAndMotionLaws.erDot b y)"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_derives_sound_projection": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "6411f3fd6fe0016c61c84b9a164af0586a35d4de3733d0ded05cff47420a5618",
+   "transitive_axioms": [
+    "Quot.sound"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_derives_sound_projection : ∀ {Key Val : Type}\n  (U : Key → Bool) (s0 : Key → Val) (step : (Key → Val) → Key → Val),\n  NormalForms.RuntimeSecurityAndMotionLaws.NonInterfering U step →\n    NormalForms.RuntimeSecurityAndMotionLaws.SoundProjection\n      (NormalForms.RuntimeSecurityAndMotionLaws.maskedProjection U s0 step)"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_optimality_certificate": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "86c75ce6ca1aafe6eb11cb74f343b9b762f3ac5dd19c68fcd464f04543b544f9",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_optimality_certificate : ∀\n  (A : List (List NormalForms.CochainHodgeAndFsp.ExactRat)) (b c x y : List NormalForms.CochainHodgeAndFsp.ExactRat),\n  NormalForms.RuntimeSecurityAndMotionLaws.PrimalFeasible A b x →\n    NormalForms.RuntimeSecurityAndMotionLaws.DualFeasible A c y →\n      NormalForms.RuntimeSecurityAndMotionLaws.ZeroGap b c x y →\n        (∀ (x' : List NormalForms.CochainHodgeAndFsp.ExactRat),\n            NormalForms.RuntimeSecurityAndMotionLaws.PrimalFeasible A b x' →\n              (NormalForms.RuntimeSecurityAndMotionLaws.erDot c x').le\n                (NormalForms.RuntimeSecurityAndMotionLaws.erDot c x)) ∧\n          ∀ (y' : List NormalForms.CochainHodgeAndFsp.ExactRat),\n            NormalForms.RuntimeSecurityAndMotionLaws.DualFeasible A c y' →\n              (NormalForms.RuntimeSecurityAndMotionLaws.erDot b y).le\n                (NormalForms.RuntimeSecurityAndMotionLaws.erDot b y')"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.henf_no_exterior_authority_minted": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "fd61686e53f2752c0f52f754ce656a2287bd7108602306df7678b9bf673f9f23",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.henf_no_exterior_authority_minted : ∀\n  (r : NormalForms.RuntimeSecurityAndMotionLaws.ExteriorRoute),\n  NormalForms.RuntimeSecurityAndMotionLaws.exteriorAuthorityOf r =\n    NormalForms.DerivationAndRuntimeContracts.ContractAuthority.None"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_capacity_bound": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "25a7485138fd7054890fe4d2f91a664e36c57bf9bad66badce3d569ca56eb585",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_capacity_bound : ∀ (g0 B : Nat) (added : Nat → Nat),\n  (∀ (i : Nat), added i ≤ B) → ∀ (n : Nat), NormalForms.RuntimeSecurityAndMotionLaws.growthFrom g0 added n ≤ g0 + n * B"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_every_wire": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "a0286850969c1a0f7a4e888b9ae90258266b06f98b69b2a0a093d454e0000e30",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_every_wire : ∀ (cs : List Char) (nodes depth : Nat)\n  (retractionOk : Bool),\n  NormalForms.DerivationAndRuntimeContracts.routeMSSNFChars (-1) (Option.some cs) nodes depth retractionOk =\n    NormalForms.DerivationAndRuntimeContracts.RouteMSSNF.RejectSmuggledContainer"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "8144f4432fbc80c2b6acead7463825974e9ea4718deee9ea740a97bc3c37e086",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone : ∀ (g0 : Nat) (added : Nat → Nat) (k n : Nat),\n  NormalForms.RuntimeSecurityAndMotionLaws.growthFrom g0 added n ≤\n    NormalForms.RuntimeSecurityAndMotionLaws.growthFrom g0 added (n + k)"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_multistep_commutation": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "e59b2e9d45de272861e8dd6e7adeac26089c62a8d8737206b8c0140209a045e1",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_multistep_commutation : ∀ {Key Val : Type}\n  (U : Key → Bool) (s0 : Key → Val) (step : (Key → Val) → Key → Val),\n  NormalForms.RuntimeSecurityAndMotionLaws.NonInterfering U step →\n    ∀ (k t : Nat) (s : Key → Val),\n      NormalForms.RuntimeSecurityAndMotionLaws.maskView U (NormalForms.RuntimeSecurityAndMotionLaws.stepN step k s) =\n        NormalForms.RuntimeSecurityAndMotionLaws.projStepN\n          (NormalForms.RuntimeSecurityAndMotionLaws.inducedProjStep U s0 step) k\n          (NormalForms.RuntimeSecurityAndMotionLaws.maskView U s)"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.mssn_diagonal_schedule_escapes_capacity": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "65ba69b5d25782ba0070779760f66a09d96b7e281aa7ea959fa00b5ae462a35f",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.mssn_diagonal_schedule_escapes_capacity : ¬∃ B,\n    ∀ (n : Nat), NormalForms.RuntimeSecurityAndMotionLaws.addedDiag n ≤ B"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_recognized_satisfies_grammar": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "6539f375466f02e0b47b6e6f5a7ed6c80d8456c3aa8ef1655848ef7115a7150e",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_recognized_satisfies_grammar : ∀ (alphabet w : List Char),\n  NormalForms.RuntimeSecurityAndMotionLaws.recognizeWire alphabet w = Bool.true →\n    NormalForms.RuntimeSecurityAndMotionLaws.WireGrammar alphabet w"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_zero_gap_certificate": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "8090c2dd6c6b3d61e918e850d9fcecab07f20ad38bd5f17982f31746973df255",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_zero_gap_certificate : ∀\n  (A : List (List NormalForms.CochainHodgeAndFsp.ExactRat)) (b c x y : List NormalForms.CochainHodgeAndFsp.ExactRat)\n  (m n : Nat),\n  NormalForms.RuntimeSecurityAndMotionLaws.WellShapedLP A b c x y m n →\n    NormalForms.RuntimeSecurityAndMotionLaws.PrimalFeasible A b x →\n      NormalForms.RuntimeSecurityAndMotionLaws.DualFeasible A c y →\n        NormalForms.RuntimeSecurityAndMotionLaws.ZeroGap b c x y →\n          (∀ (x' : List NormalForms.CochainHodgeAndFsp.ExactRat),\n              NormalForms.RuntimeSecurityAndMotionLaws.PrimalFeasible A b x' →\n                (NormalForms.RuntimeSecurityAndMotionLaws.erDot c x').le\n                  (NormalForms.RuntimeSecurityAndMotionLaws.erDot c x)) ∧\n            ∀ (y' : List NormalForms.CochainHodgeAndFsp.ExactRat),\n              NormalForms.RuntimeSecurityAndMotionLaws.DualFeasible A c y' →\n                (NormalForms.RuntimeSecurityAndMotionLaws.erDot b y).le\n                  (NormalForms.RuntimeSecurityAndMotionLaws.erDot b y')"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_zero_gap_optimal": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "4cd7ffb0de67f6d85edaa34462891753cc98a3e263b8d548639faa82e35dbe6b",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_zero_gap_optimal : NormalForms.RuntimeSecurityAndMotionLaws.WellShapedLP\n    NormalForms.RuntimeSecurityAndMotionLaws.lpExA NormalForms.RuntimeSecurityAndMotionLaws.lpExB\n    NormalForms.RuntimeSecurityAndMotionLaws.lpExC NormalForms.RuntimeSecurityAndMotionLaws.lpExXOpt\n    NormalForms.RuntimeSecurityAndMotionLaws.lpExYOpt 1 1 ∧\n  NormalForms.RuntimeSecurityAndMotionLaws.PrimalFeasible NormalForms.RuntimeSecurityAndMotionLaws.lpExA\n      NormalForms.RuntimeSecurityAndMotionLaws.lpExB NormalForms.RuntimeSecurityAndMotionLaws.lpExXOpt ∧\n    NormalForms.RuntimeSecurityAndMotionLaws.DualFeasible NormalForms.RuntimeSecurityAndMotionLaws.lpExA\n        NormalForms.RuntimeSecurityAndMotionLaws.lpExC NormalForms.RuntimeSecurityAndMotionLaws.lpExYOpt ∧\n      NormalForms.RuntimeSecurityAndMotionLaws.ZeroGap NormalForms.RuntimeSecurityAndMotionLaws.lpExB\n          NormalForms.RuntimeSecurityAndMotionLaws.lpExC NormalForms.RuntimeSecurityAndMotionLaws.lpExXOpt\n          NormalForms.RuntimeSecurityAndMotionLaws.lpExYOpt ∧\n        ∀ (x' : List NormalForms.CochainHodgeAndFsp.ExactRat),\n          NormalForms.RuntimeSecurityAndMotionLaws.PrimalFeasible NormalForms.RuntimeSecurityAndMotionLaws.lpExA\n              NormalForms.RuntimeSecurityAndMotionLaws.lpExB x' →\n            (NormalForms.RuntimeSecurityAndMotionLaws.erDot NormalForms.RuntimeSecurityAndMotionLaws.lpExC x').le\n              (NormalForms.RuntimeSecurityAndMotionLaws.erDot NormalForms.RuntimeSecurityAndMotionLaws.lpExC\n                NormalForms.RuntimeSecurityAndMotionLaws.lpExXOpt)"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_single": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "a501f462c88976898ad7fb02758f9dbb1350445f54bfa43a0360e4f15320fc5c",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_single : ∀ {State View : Type}\n  (P : NormalForms.RuntimeSecurityAndMotionLaws.TypedProjection State View),\n  NormalForms.RuntimeSecurityAndMotionLaws.SoundProjection P →\n    ∀ (t : Nat) (s : State), P.pi (t + 1) (P.step s) = P.projStep (P.pi t s)"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.henf_lift_acceptance_iff_declared": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "ea9fbbda9a29a56520a33e1f2195f43b792816ae505719b7774b3d31526ed98b",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.henf_lift_acceptance_iff_declared : ∀ {Packet Lift : Type}\n  [inst : DecidableEq Packet] [inst_1 : DecidableEq Lift]\n  (g : NormalForms.RuntimeSecurityAndMotionLaws.ExteriorGate Packet Lift) (l : Lift),\n  NormalForms.RuntimeSecurityAndMotionLaws.routeLift g l =\n      NormalForms.RuntimeSecurityAndMotionLaws.ExteriorRoute.AcceptDeclaredLift ↔\n    l ∈ g.declaredLifts"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.compatible_iff_residuals_vanish": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "93b10c9f5175234b847c438c28abf3afee4b3c482ce9f452f613437e60ed7c30",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.compatible_iff_residuals_vanish : ∀ {U V : Type} [inst : DecidableEq V]\n  {m : Nat} (C : NormalForms.RuntimeSecurityAndMotionLaws.FiniteCover U m) (loc : Fin m → U → V),\n  NormalForms.RuntimeSecurityAndMotionLaws.CompatibleFamily C loc ↔\n    ∀ (i j : Fin m) (u : U),\n      C.mem i u → C.mem j u → NormalForms.RuntimeSecurityAndMotionLaws.overlapResidual loc i j u = 0"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.lrbnf_finite_locality_bound": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "9c2d559126e5f386b0f0876bcdfad5a46a350331ff9435d3671aeb60787401ef",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.lrbnf_finite_locality_bound : ∀ {V S : Type} (neighbours : V → List V)\n  (F : (V → S) → V → S),\n  NormalForms.RuntimeSecurityAndMotionLaws.LocalRule neighbours F →\n    ∀ (t : Nat) (s₁ s₂ : V → S) (v : V),\n      (∀ (u : V), NormalForms.RuntimeSecurityAndMotionLaws.Near neighbours t v u → s₁ u = s₂ u) →\n        NormalForms.RuntimeSecurityAndMotionLaws.iterSteps F t s₁ v =\n          NormalForms.RuntimeSecurityAndMotionLaws.iterSteps F t s₂ v"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_positive_gap": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "9935b896ec400fc02fc19e278ba3ff1a3e0ea49bfc9cbb1327e6161a6ed9cf46",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_positive_gap : NormalForms.RuntimeSecurityAndMotionLaws.WellShapedLP\n    NormalForms.RuntimeSecurityAndMotionLaws.lpExA NormalForms.RuntimeSecurityAndMotionLaws.lpExB\n    NormalForms.RuntimeSecurityAndMotionLaws.lpExC NormalForms.RuntimeSecurityAndMotionLaws.lpExXSub\n    NormalForms.RuntimeSecurityAndMotionLaws.lpExYOpt 1 1 ∧\n  NormalForms.RuntimeSecurityAndMotionLaws.PrimalFeasible NormalForms.RuntimeSecurityAndMotionLaws.lpExA\n      NormalForms.RuntimeSecurityAndMotionLaws.lpExB NormalForms.RuntimeSecurityAndMotionLaws.lpExXSub ∧\n    NormalForms.RuntimeSecurityAndMotionLaws.DualFeasible NormalForms.RuntimeSecurityAndMotionLaws.lpExA\n        NormalForms.RuntimeSecurityAndMotionLaws.lpExC NormalForms.RuntimeSecurityAndMotionLaws.lpExYOpt ∧\n      ¬NormalForms.RuntimeSecurityAndMotionLaws.ZeroGap NormalForms.RuntimeSecurityAndMotionLaws.lpExB\n          NormalForms.RuntimeSecurityAndMotionLaws.lpExC NormalForms.RuntimeSecurityAndMotionLaws.lpExXSub\n          NormalForms.RuntimeSecurityAndMotionLaws.lpExYOpt"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.henf_packet_acceptance_iff_emitted": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "c89eee08026cb57dd6e899e89f64f86fac4029504dd757d47b4e88419110a474",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "@NormalForms.RuntimeSecurityAndMotionLaws.henf_packet_acceptance_iff_emitted : ∀ {Packet Lift : Type}\n  [inst : DecidableEq Packet] [inst_1 : DecidableEq Lift]\n  (g : NormalForms.RuntimeSecurityAndMotionLaws.ExteriorGate Packet Lift) (p : Packet),\n  NormalForms.RuntimeSecurityAndMotionLaws.routePacket g p =\n      NormalForms.RuntimeSecurityAndMotionLaws.ExteriorRoute.AcceptPacket ↔\n    p ∈ g.emitted"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_weak_duality": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "db693f1cf76353298c72086c0ac026ddbbe53a91dc173c7634412899379245d8",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_weak_duality : ∀ (A : List (List NormalForms.CochainHodgeAndFsp.ExactRat))\n  (b c x y : List NormalForms.CochainHodgeAndFsp.ExactRat),\n  NormalForms.RuntimeSecurityAndMotionLaws.PrimalFeasible A b x →\n    NormalForms.RuntimeSecurityAndMotionLaws.DualFeasible A c y →\n      (NormalForms.RuntimeSecurityAndMotionLaws.erDot c x).le (NormalForms.RuntimeSecurityAndMotionLaws.erDot b y)"
+  },
+  "NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_refuses_undeclared_terminal": {
+   "module": "RuntimeSecurityAndMotionLaws",
+   "kind": "theorem",
+   "type_tree_sha256": "e29ea6e2fe9071aec764568abb392510bbd282ecff4396c4c9986ea5b1da7b11",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/RuntimeSecurityAndMotionLaws.lean",
+   "source_sha256": "db30fc4f1d10ab301535919a612e7fa917cc1b4d9e27246f1365ac82cb09d93f",
+   "signature": "NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_refuses_undeclared_terminal : ∀ (alphabet w : List Char)\n  (c : Char),\n  c ∈ w →\n    ¬c ∈ alphabet →\n      NormalForms.RuntimeSecurityAndMotionLaws.routeWire alphabet w =\n        NormalForms.DerivationAndRuntimeContracts.RouteMSSNF.RejectParseFailure"
+  },
+  "NormalForms.SimplicialBoundaryHomology.boundary_squared_eval_zero": {
+   "module": "SimplicialBoundaryHomology",
+   "kind": "theorem",
+   "type_tree_sha256": "ec4c50f6466e22b825305577861de80b6a428eb9d63ed6b77d5bbc7bb104ee8a",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SimplicialBoundaryHomology.lean",
+   "source_sha256": "cc8d3c9757873eb6a5d4857673393fa0ab35a412fa4d1aed6be0244580d9c4a1",
+   "signature": "@NormalForms.SimplicialBoundaryHomology.boundary_squared_eval_zero : ∀ {V : Type} (φ : List V → Int) (σ : List V),\n  NormalForms.SimplicialBoundaryHomology.evalChain φ\n      (NormalForms.SimplicialBoundaryHomology.chainBoundary (NormalForms.SimplicialBoundaryHomology.boundaryList σ)) =\n    0"
+  },
+  "NormalForms.SimplicialBoundaryHomology.declared_face_exact_repair": {
+   "module": "SimplicialBoundaryHomology",
+   "kind": "theorem",
+   "type_tree_sha256": "db111591bcafa72028eb086d2ec47abc2d9c4df27443e467e9cf2b7f0ec5f72d",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SimplicialBoundaryHomology.lean",
+   "source_sha256": "cc8d3c9757873eb6a5d4857673393fa0ab35a412fa4d1aed6be0244580d9c4a1",
+   "signature": "@NormalForms.SimplicialBoundaryHomology.declared_face_exact_repair : ∀ {V : Type} (t : SnfRetirement.BqnfSlice.Tri V),\n  t.a01.tgt = t.a12.src →\n    t.a12.tgt = t.a20.src →\n      t.a20.tgt = t.a01.src →\n        ∀ (α : V → Int) (ω : SnfRetirement.BqnfSlice.Arrow V → Int),\n          SnfRetirement.BqnfSlice.d1 ω t = 0 →\n            SnfRetirement.BqnfSlice.d0 α = ω →\n              SnfRetirement.BqnfSlice.d1 (fun e => ω e - SnfRetirement.BqnfSlice.d0 α e) t = 0 ∧\n                (fun e => ω e - SnfRetirement.BqnfSlice.d0 α e) = fun x => 0"
+  },
+  "NormalForms.SimplicialBoundaryHomology.gbqnf_coboundary_repair_soundness": {
+   "module": "SimplicialBoundaryHomology",
+   "kind": "theorem",
+   "type_tree_sha256": "8ac735bef6ba078b80f28cef60af5866b166301f84a4e1f696c34a4a7e81935a",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SimplicialBoundaryHomology.lean",
+   "source_sha256": "cc8d3c9757873eb6a5d4857673393fa0ab35a412fa4d1aed6be0244580d9c4a1",
+   "signature": "@NormalForms.SimplicialBoundaryHomology.gbqnf_coboundary_repair_soundness : ∀ {C0 C1 C2 State : Type}\n  (K : NormalForms.CochainHodgeAndFsp.CochainComplex C0 C1 C2) (sub : C1 → C1 → C1),\n  (∀ (x : C1), sub x x = K.zero1) →\n    ∀ (invariant : State → Prop) (applyRepair : State → C0 → State) (defectOf : State → C1)\n      (defectAfter : State → C0 → C1),\n      (∀ (s : State) (α : C0), invariant s → invariant (applyRepair s α)) →\n        (∀ (s : State) (α : C0), defectAfter s α = sub (defectOf s) (K.d0 α)) →\n          ∀ (target : State) (α : C0) (ω : C1),\n            invariant target →\n              defectOf target = ω → K.d0 α = ω → invariant (applyRepair target α) ∧ defectAfter target α = K.zero1"
+  },
+  "NormalForms.SimplicialBoundaryHomology.euler_poincare": {
+   "module": "SimplicialBoundaryHomology",
+   "kind": "theorem",
+   "type_tree_sha256": "2fbe01d2660ece1752eb26ff14bd3c6c5ff51a727a10e05a169c496a05d27c43",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SimplicialBoundaryHomology.lean",
+   "source_sha256": "cc8d3c9757873eb6a5d4857673393fa0ab35a412fa4d1aed6be0244580d9c4a1",
+   "signature": "NormalForms.SimplicialBoundaryHomology.euler_poincare : ∀ (n : Nat) (dimC dimZ dimB dimH : Nat → Int),\n  (∀ (k : Nat), k ≤ n → dimC k = dimZ k + NormalForms.SimplicialBoundaryHomology.bShift dimB k) →\n    (∀ (k : Nat), k ≤ n → dimH k = dimZ k - dimB k) →\n      dimB n = 0 →\n        NormalForms.SimplicialBoundaryHomology.altSum dimC (n + 1) =\n          NormalForms.SimplicialBoundaryHomology.altSum dimH (n + 1)"
+  },
+  "NormalForms.SimplicialBoundaryHomology.face_face": {
+   "module": "SimplicialBoundaryHomology",
+   "kind": "theorem",
+   "type_tree_sha256": "3e313f22773a5516e00cd238c78260a1a49f445fa03c0c4fa6e1cda845dbc8b6",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SimplicialBoundaryHomology.lean",
+   "source_sha256": "cc8d3c9757873eb6a5d4857673393fa0ab35a412fa4d1aed6be0244580d9c4a1",
+   "signature": "@NormalForms.SimplicialBoundaryHomology.face_face : ∀ {V : Type} {k : Nat} (σ : Fin (k + 2) → V) (i j : Fin (k + 2))\n  (hij : ↑i < ↑j),\n  NormalForms.SimplicialBoundaryHomology.face ⟨↑i, ⋯⟩ (NormalForms.SimplicialBoundaryHomology.face j σ) =\n    NormalForms.SimplicialBoundaryHomology.face ⟨↑j - 1, ⋯⟩ (NormalForms.SimplicialBoundaryHomology.face i σ)"
+  },
+  "NormalForms.SimplicialBoundaryHomology.tsnf_boundary_squared_eval_zero": {
+   "module": "SimplicialBoundaryHomology",
+   "kind": "theorem",
+   "type_tree_sha256": "8c91d780accf80b91d494243349a4a3627373037194e326c5b5656188eab220d",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SimplicialBoundaryHomology.lean",
+   "source_sha256": "cc8d3c9757873eb6a5d4857673393fa0ab35a412fa4d1aed6be0244580d9c4a1",
+   "signature": "@NormalForms.SimplicialBoundaryHomology.tsnf_boundary_squared_eval_zero : ∀ {V : Type} (k : Nat) (σ : Fin (k + 1) → V)\n  (φ : List V → Int),\n  NormalForms.SimplicialBoundaryHomology.evalChain φ\n      (NormalForms.SimplicialBoundaryHomology.chainBoundary\n        (NormalForms.SimplicialBoundaryHomology.boundaryList (List.ofFn σ))) =\n    0"
+  },
+  "NormalForms.SimplicialBoundaryHomology.euler_poincare_two_simplex": {
+   "module": "SimplicialBoundaryHomology",
+   "kind": "theorem",
+   "type_tree_sha256": "a41f00606183be490480fcd3c05867807d0fe6d9ff77f9df6ad8f2be56537eb2",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SimplicialBoundaryHomology.lean",
+   "source_sha256": "cc8d3c9757873eb6a5d4857673393fa0ab35a412fa4d1aed6be0244580d9c4a1",
+   "signature": "NormalForms.SimplicialBoundaryHomology.euler_poincare_two_simplex : NormalForms.SimplicialBoundaryHomology.altSum\n      NormalForms.SimplicialBoundaryHomology.triDimC 3 =\n    NormalForms.SimplicialBoundaryHomology.altSum NormalForms.SimplicialBoundaryHomology.triDimH 3 ∧\n  NormalForms.SimplicialBoundaryHomology.altSum NormalForms.SimplicialBoundaryHomology.triDimC 3 = 1 ∧\n    NormalForms.SimplicialBoundaryHomology.altSum NormalForms.SimplicialBoundaryHomology.triDimH 3 = 1"
+  },
+  "SnfRetirement.BqnfSlice.nonzero_circulation_rules_out_potential": {
+   "module": "SnfRetirement.BqnfSlice",
+   "kind": "theorem",
+   "type_tree_sha256": "49094b54da2e3f64ab2225ecdff9d4149ee943f3411dbb4f8706a09dbb5c71c7",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/BqnfSlice.lean",
+   "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
+   "signature": "SnfRetirement.BqnfSlice.nonzero_circulation_rules_out_potential : ∀\n  (ω : SnfRetirement.BqnfSlice.Arrow SnfRetirement.BqnfSlice.V3 → Int),\n  SnfRetirement.BqnfSlice.circulation ω ≠ 0 →\n    ∀ (α : SnfRetirement.BqnfSlice.V3 → Int),\n      ¬∀ (e : SnfRetirement.BqnfSlice.Arrow SnfRetirement.BqnfSlice.V3), SnfRetirement.BqnfSlice.residual α ω e = 0"
+  },
+  "SnfRetirement.BqnfSlice.d1_d0_does_not_determine_group_sum": {
+   "module": "SnfRetirement.BqnfSlice",
+   "kind": "theorem",
+   "type_tree_sha256": "98239cfca8b93de4eff88ac3c537792aede22f016eedc9f7e49efac342b713c6",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/BqnfSlice.lean",
+   "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
+   "signature": "SnfRetirement.BqnfSlice.d1_d0_does_not_determine_group_sum : ∀ (α : SnfRetirement.BqnfSlice.V3 → Int)\n  (t : SnfRetirement.BqnfSlice.Tri SnfRetirement.BqnfSlice.V3),\n  t.a01.tgt = t.a12.src →\n    t.a12.tgt = t.a20.src →\n      t.a20.tgt = t.a01.src →\n        SnfRetirement.BqnfSlice.d1 (SnfRetirement.BqnfSlice.d0 α) t = 0 ∧\n          SnfRetirement.BqnfSlice.groupSum [(\"North\", 0)] \"North\" ≠\n            SnfRetirement.BqnfSlice.groupSum [(\"North\", 1)] \"North\""
+  },
+  "SnfRetirement.BqnfSlice.circulation_of_coboundary": {
+   "module": "SnfRetirement.BqnfSlice",
+   "kind": "theorem",
+   "type_tree_sha256": "162c808186f9f849b81971694a314c19c4bed7f8c59e3186ab2a7fbecffbbf02",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/BqnfSlice.lean",
+   "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
+   "signature": "SnfRetirement.BqnfSlice.circulation_of_coboundary : ∀ (α : SnfRetirement.BqnfSlice.V3 → Int),\n  SnfRetirement.BqnfSlice.circulation (SnfRetirement.BqnfSlice.d0 α) = 0"
+  },
+  "SnfRetirement.BqnfSlice.residual_zero_of_exact": {
+   "module": "SnfRetirement.BqnfSlice",
+   "kind": "theorem",
+   "type_tree_sha256": "e2faaf0775f10feb3105355b8bd53780c98f54ab48af3fc174eb2f7d604f9f72",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/BqnfSlice.lean",
+   "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
+   "signature": "@SnfRetirement.BqnfSlice.residual_zero_of_exact : ∀ {V : Type} (α : V → Int) (e : SnfRetirement.BqnfSlice.Arrow V),\n  SnfRetirement.BqnfSlice.residual α (SnfRetirement.BqnfSlice.d0 α) e = 0"
+  },
+  "SnfRetirement.BqnfSlice.d1_d0_of_declared_face": {
+   "module": "SnfRetirement.BqnfSlice",
+   "kind": "theorem",
+   "type_tree_sha256": "0db9512ffdfc95c2d086d3e426987a3b1b3b9794656a3385cde5667c44e078dd",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/BqnfSlice.lean",
+   "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
+   "signature": "@SnfRetirement.BqnfSlice.d1_d0_of_declared_face : ∀ {V : Type} (α : V → Int) (t : SnfRetirement.BqnfSlice.Tri V),\n  t.a01.tgt = t.a12.src →\n    t.a12.tgt = t.a20.src → t.a20.tgt = t.a01.src → SnfRetirement.BqnfSlice.d1 (SnfRetirement.BqnfSlice.d0 α) t = 0"
+  },
+  "SnfRetirement.BqnfSlice.groupSum_append": {
+   "module": "SnfRetirement.BqnfSlice",
+   "kind": "theorem",
+   "type_tree_sha256": "79b09659d883c722dcb062909cce4eb51a7cc8a2034d467d992a4a1291f87bc9",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/BqnfSlice.lean",
+   "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
+   "signature": "SnfRetirement.BqnfSlice.groupSum_append : ∀ (xs ys : List SnfRetirement.BqnfSlice.Row) (region : String),\n  SnfRetirement.BqnfSlice.groupSum (xs ++ ys) region =\n    SnfRetirement.BqnfSlice.groupSum xs region + SnfRetirement.BqnfSlice.groupSum ys region"
+  },
+  "SnfRetirement.BqnfSlice.insert_agrees_with_recomputed_group_sum": {
+   "module": "SnfRetirement.BqnfSlice",
+   "kind": "theorem",
+   "type_tree_sha256": "ecdb93d00c539bd51d88ee53bcfc3803531b2182d5830024c1c6b812219b5022",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/BqnfSlice.lean",
+   "source_sha256": "b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f",
+   "signature": "SnfRetirement.BqnfSlice.insert_agrees_with_recomputed_group_sum : ∀ (rows : List SnfRetirement.BqnfSlice.Row)\n  (region : String) (amount : Int),\n  SnfRetirement.BqnfSlice.groupSum (rows ++ [(region, amount)]) region =\n    SnfRetirement.BqnfSlice.groupSum rows region + amount"
+  },
+  "SnfRetirement.ExternalBqnf.obstruction_routes_to_extension": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "448d1a6809a37b384c6612b7fe5719431ab4c7507df2460ca07f3d4b52e0093e",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.obstruction_routes_to_extension : ∀ (circ : Int),\n  circ ≠ 0 →\n    SnfRetirement.ExternalBqnf.route_transition Bool.true circ Bool.true =\n      SnfRetirement.ExternalBqnf.BQNFReturnRoute.ExtendedRegime"
+  },
+  "SnfRetirement.ExternalBqnf.circulation_invariant_under_repairs": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "8a7fab9855da3a52476493fc0444a459f144e5bf83c11adb9815838e9ac7b00f",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.circulation_invariant_under_repairs : ∀ (α : SnfRetirement.BqnfSlice.V3 → Int)\n  (ω : SnfRetirement.BqnfSlice.Arrow SnfRetirement.BqnfSlice.V3 → Int),\n  SnfRetirement.BqnfSlice.circulation (SnfRetirement.BqnfSlice.residual α ω) = SnfRetirement.BqnfSlice.circulation ω"
+  },
+  "SnfRetirement.ExternalBqnf.extended_update_sound": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "b5107806f4a9adb26c5d6f9eb2494d4651ee9331a150807ab5505e27f8eef240",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.extended_update_sound : ∀ (xs ys : List Int) (v_old v_new : Int),\n  SnfRetirement.ExternalBqnf.apply_update (SnfRetirement.ExternalBqnf.report (xs ++ v_old :: ys)) v_old v_new =\n    SnfRetirement.ExternalBqnf.report (xs ++ v_new :: ys)"
+  },
+  "SnfRetirement.ExternalBqnf.balanced_defect_values": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "92f06e4cdc7e3552498b5a053b23e6ca2a742aa041fddc5b4972c22b669de59b",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.balanced_defect_values : SnfRetirement.ExternalBqnf.balanced_defect\n      { src := SnfRetirement.BqnfSlice.V3.a, tgt := SnfRetirement.BqnfSlice.V3.b } =\n    1 ∧\n  SnfRetirement.ExternalBqnf.balanced_defect\n        { src := SnfRetirement.BqnfSlice.V3.b, tgt := SnfRetirement.BqnfSlice.V3.c } =\n      -1 ∧\n    SnfRetirement.ExternalBqnf.balanced_defect\n        { src := SnfRetirement.BqnfSlice.V3.c, tgt := SnfRetirement.BqnfSlice.V3.a } =\n      0"
+  },
+  "SnfRetirement.ExternalBqnf.repair_composition": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "d328297fe3efa6f23f79fbe6390807ed891f55474ced8b4a9919a33b52d21b35",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "@SnfRetirement.ExternalBqnf.repair_composition : ∀ {V : Type} (α β : V → Int)\n  (ω : SnfRetirement.BqnfSlice.Arrow V → Int) (e : SnfRetirement.BqnfSlice.Arrow V),\n  SnfRetirement.BqnfSlice.residual α (SnfRetirement.BqnfSlice.residual β ω) e =\n    SnfRetirement.BqnfSlice.residual (fun v => α v + β v) ω e"
+  },
+  "SnfRetirement.ExternalBqnf.report_insufficiency_scalar_mean": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "c427d1528b9c70f3373a61a991f19512542ace78fbb655b786e2606e564a8d51",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.report_insufficiency_scalar_mean : ∀\n  (update_mean : Int → Int → SnfRetirement.ExternalBqnf.MeanRatio),\n  (update_mean 3 9).eqv SnfRetirement.ExternalBqnf.mean_hist_a_updated →\n    (update_mean 3 9).eqv SnfRetirement.ExternalBqnf.mean_hist_b_updated → False"
+  },
+  "SnfRetirement.ExternalBqnf.d1t_d0_cancellation": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "9e16f7f425703dd1cb4578e467738ee3dd9d76c72c6d651b912af5b35bf6cb9d",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "@SnfRetirement.ExternalBqnf.d1t_d0_cancellation : ∀ {V : Type} (f : V → Int)\n  (t : SnfRetirement.ExternalBqnf.Triangle V), SnfRetirement.ExternalBqnf.d1t (SnfRetirement.BqnfSlice.d0 f) t = 0"
+  },
+  "SnfRetirement.ExternalBqnf.unextended_obstruction_retains_remainder": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "00e5ed2eea814d1b9ca826c43ec78486a8f72bdb2509bc822df53d457b2832f0",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.unextended_obstruction_retains_remainder : ∀ (circ : Int),\n  circ ≠ 0 →\n    SnfRetirement.ExternalBqnf.route_transition Bool.true circ Bool.false =\n      SnfRetirement.ExternalBqnf.BQNFReturnRoute.RetainRemainder circ"
+  },
+  "SnfRetirement.ExternalBqnf.empty_sum_count_delete_is_refused": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "f66460c25b347577c87c778e44b9dc90f1cdda5716a96d802e0e0fead9d6626b",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.empty_sum_count_delete_is_refused : ∀ (v : Int),\n  SnfRetirement.ExternalBqnf.apply_delete (SnfRetirement.ExternalBqnf.report []) v =\n    SnfRetirement.ExternalBqnf.SumCountDelete.refusedEmpty"
+  },
+  "SnfRetirement.ExternalBqnf.histories_share_mean_three": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "3b941d8df1a29d51b1f65f202720adc3646c12c17dd11cce0fd7a02d11545b22",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.histories_share_mean_three : 1 + 5 = 3 * 2 ∧ 2 + 3 + 4 = 3 * 3"
+  },
+  "SnfRetirement.ExternalBqnf.extended_delete_sound": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "920b2be7782bafb531e17f6992d7ba973d911b50c45df572a85f3705349d2f8a",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.extended_delete_sound : ∀ (xs ys : List Int) (v : Int),\n  SnfRetirement.ExternalBqnf.apply_delete (SnfRetirement.ExternalBqnf.report (xs ++ v :: ys)) v =\n    SnfRetirement.ExternalBqnf.SumCountDelete.deleted (SnfRetirement.ExternalBqnf.report (xs ++ ys))"
+  },
+  "SnfRetirement.ExternalBqnf.extended_representation_separates_fibers": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "84c3271c0b649eba1c0d0edbc44b46b69b4e3955c64a96256f20913d423d20d1",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.extended_representation_separates_fibers : SnfRetirement.ExternalBqnf.report [1, 5] ≠\n  SnfRetirement.ExternalBqnf.report [2, 3, 4]"
+  },
+  "SnfRetirement.ExternalBqnf.zero_potential_does_not_cancel_balanced_defect": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "3ec8ba7e430ce23d54729cdd1352cf9f4619bf45b1a54537de8c4fc15732b6aa",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.zero_potential_does_not_cancel_balanced_defect : SnfRetirement.BqnfSlice.residual\n    (fun x => 0) SnfRetirement.ExternalBqnf.balanced_defect\n    { src := SnfRetirement.BqnfSlice.V3.a, tgt := SnfRetirement.BqnfSlice.V3.b } =\n  1"
+  },
+  "SnfRetirement.ExternalBqnf.updated_means_distinct": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "33b2dcbafe2a2125ea0a20596a4e0ccf7af29a3fcdd91cfe379cbb197c3555ae",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.updated_means_distinct : ¬SnfRetirement.ExternalBqnf.mean_hist_a_updated.eqv\n    SnfRetirement.ExternalBqnf.mean_hist_b_updated"
+  },
+  "SnfRetirement.ExternalBqnf.extended_insert_sound": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "ddf97a2f58db2f7193b155b7ce7857fedbcfa4f4c7092f19173ec5b248410877",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.extended_insert_sound : ∀ (xs : List Int) (v : Int),\n  SnfRetirement.ExternalBqnf.apply_insert (SnfRetirement.ExternalBqnf.report xs) v =\n    SnfRetirement.ExternalBqnf.report (xs ++ [v])"
+  },
+  "SnfRetirement.ExternalBqnf.balanced_defect_has_zero_circulation": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "5641be4491a8a1bd460a06bbaea4949b57b26cdda53bf29d3b6f80fc28ff65a5",
+   "transitive_axioms": [
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.balanced_defect_has_zero_circulation : SnfRetirement.BqnfSlice.circulation\n    SnfRetirement.ExternalBqnf.balanced_defect =\n  0"
+  },
+  "SnfRetirement.ExternalBqnf.zero_defect_preserves": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "81627ce3c65d9494bc0ba189af02efae84b45fde0f28ac5be3b5065106eb2b60",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.zero_defect_preserves : ∀ (circ : Int) (hasExtension : Bool),\n  SnfRetirement.ExternalBqnf.route_transition Bool.false circ hasExtension =\n    SnfRetirement.ExternalBqnf.BQNFReturnRoute.Preserve"
+  },
+  "SnfRetirement.ExternalBqnf.exact_zero_circulation_is_not_the_zero_potential": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "d5b3f6f151367e75f2b8529e461be50c0cd2bbe719c4c46ae243f45d3ae16dd0",
+   "transitive_axioms": [],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "SnfRetirement.ExternalBqnf.exact_zero_circulation_is_not_the_zero_potential : ∀ (hasExtension : Bool),\n  SnfRetirement.ExternalBqnf.route_transition Bool.true 0 hasExtension =\n    SnfRetirement.ExternalBqnf.BQNFReturnRoute.UnresolvedResidual"
+  },
+  "SnfRetirement.ExternalBqnf.repair_preserves_d1t": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "34aa95bfcd7f19c94c9dc41588db382779a1beb753e75674339baa959d80353d",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "@SnfRetirement.ExternalBqnf.repair_preserves_d1t : ∀ {V : Type} (α : V → Int)\n  (ω : SnfRetirement.BqnfSlice.Arrow V → Int) (t : SnfRetirement.ExternalBqnf.Triangle V),\n  SnfRetirement.ExternalBqnf.d1t (SnfRetirement.BqnfSlice.residual α ω) t = SnfRetirement.ExternalBqnf.d1t ω t"
+  },
+  "SnfRetirement.ExternalBqnf.repair_identity": {
+   "module": "SnfRetirement.ExternalBqnf",
+   "kind": "theorem",
+   "type_tree_sha256": "0dac35001ac98900201a1e95e797386f6d0acbaa2baf2448ee823fb2aa893a24",
+   "transitive_axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
+   "source_sha256": "ca488ab55d2c86511b0204037b33f11443e5d56ea295583e03acf8c110167c78",
+   "signature": "@SnfRetirement.ExternalBqnf.repair_identity : ∀ {V : Type} (ω : SnfRetirement.BqnfSlice.Arrow V → Int)\n  (e : SnfRetirement.BqnfSlice.Arrow V), SnfRetirement.BqnfSlice.residual (fun x => 0) ω e = ω e"
+  },
+  "SnfRetirement.SixNf.trivial_jd_characterization": {
+   "module": "SnfRetirement.SixNf",
+   "kind": "theorem",
+   "type_tree_sha256": "72fdf38ab5fd26e73eb9aab3e737e049e0cfad312b6381b7c9cb97af97ddb3f3",
+   "transitive_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "transitive_status": "collected",
+   "source": "fm/lean/NormalForms/SnfRetirement/SixNf.lean",
+   "source_sha256": "228227797b62dc519e637bfe78e160761c90e1584343d56f447abf4a439d6431",
+   "signature": "@SnfRetirement.SixNf.trivial_jd_characterization : ∀ {n : Nat} {Value : Fin n → Type u_1}\n  (legal : SnfRetirement.SixNf.Relation n Value → Prop),\n  SnfRetirement.SixNf.SixNF legal ↔\n    ∀ (k : Nat),\n      2 ≤ k →\n        ∀ (components : Fin k → SnfRetirement.SixNf.Component n),\n          SnfRetirement.SixNf.Covers components →\n            SnfRetirement.SixNf.Holds legal components → SnfRetirement.SixNf.Trivial components"
+  }
+ },
+ "records": [
+  {
+   "obligation": "bqnf.circulation_of_coboundary",
+   "main_dag_ids": [
+    "DER-10001"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "On the oriented 3-cycle with vertices a, b, and c, the circulation of d₀α is zero for every integer potential α.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.BqnfSlice.circulation_of_coboundary"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "bqnf.d1_d0",
+   "main_dag_ids": [
+    "DER-10003"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "Where a face is declared as three edges that chain head to tail, d₁(d₀α) = 0.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.BqnfSlice.d1_d0_of_declared_face"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "bqnf.d1_d0_does_not_determine_group_sum",
+   "main_dag_ids": [
+    "DER-10005"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "For the same potential and chained face on V3, face nilpotence holds and two one-row sales lists give distinct North group sums.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.BqnfSlice.d1_d0_does_not_determine_group_sum"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "bqnf.nonzero_circulation_obstruction",
+   "main_dag_ids": [
+    "DER-10002"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "If the circulation of ω on that 3-cycle is nonzero, no integer potential makes the repair residual zero on every edge.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.BqnfSlice.nonzero_circulation_rules_out_potential"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "bqnf.obligation.boundary_exactness",
+   "main_dag_ids": [
+    "OWE-7325"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation bqnf.boundary_exactness at section 6.1 with status theorem_shaped. This row tracks that declaration. It does not supply the section 6.1 proof.",
+   "contract": "nf.change.bqnf",
+   "theorems": [
+    "NormalForms.BqnfSpanningForestExactness.exact_iff_fundamental_cycles_zero"
+   ],
+   "disposition": "OPEN",
+   "reason": "finite graphs with a supplied spanning forest only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "bqnf.obligation.boundary_repair_soundness",
+   "main_dag_ids": [
+    "OWE-7326"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation bqnf.boundary_repair_soundness at section 6.2 with status theorem_shaped. This row tracks that declaration. It does not supply the section 6.2 proof.",
+   "contract": "nf.change.bqnf",
+   "theorems": [
+    "NormalForms.BqnfSpanningForestExactness.tree_potential_repairs",
+    "NormalForms.BqnfSpanningForestExactness.potential_unique_up_to_component_constant",
+    "NormalForms.BqnfSpanningForestExactness.nonzero_fundamental_circulation_rules_out_repair"
+   ],
+   "disposition": "OPEN",
+   "reason": "finite graphs with a supplied spanning forest only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "bqnf.repair_residual_zero",
+   "main_dag_ids": [
+    "DER-10000"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "For every integer potential α and every edge e, the repair residual of ω = d₀α is zero on e.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.BqnfSlice.residual_zero_of_exact"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "bqnf.sum_update_agrees_with_recompute",
+   "main_dag_ids": [
+    "DER-10004"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "Appending one integer row (region, amount) increases that region's groupSum by amount, which is the same change as recomputing the SUM of the extended list.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.BqnfSlice.insert_agrees_with_recomputed_group_sum",
+    "SnfRetirement.BqnfSlice.groupSum_append"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "ext.bqnf.circulation_obstruction",
+   "main_dag_ids": [
+    "DER-10001",
+    "DER-10002",
+    "DER-10008"
+   ],
+   "main_status": [
+    "DERIVED",
+    "DERIVED",
+    "DERIVED"
+   ],
+   "statement": "Coboundaries have circulation zero on the vendored 3-cycle, circulation is unchanged by repair, and a cochain with nonzero circulation is not repaired to zero by any potential.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.BqnfSlice.circulation_of_coboundary",
+    "SnfRetirement.ExternalBqnf.circulation_invariant_under_repairs",
+    "SnfRetirement.BqnfSlice.nonzero_circulation_rules_out_potential"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "ext.bqnf.d1_d0_cancellation",
+   "main_dag_ids": [
+    "DER-10007"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "For an integer 0-cochain f and a triangle t in the vendored development, d₁(d₀ f) t = 0.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.ExternalBqnf.d1t_d0_cancellation"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "ext.bqnf.repair_laws",
+   "main_dag_ids": [
+    "DER-10007"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "Repair by a potential composes by adding potentials, the zero potential is the identity repair, repair preserves d₁, and repairing an exact cochain by its own potential yields zero.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.ExternalBqnf.repair_composition",
+    "SnfRetirement.ExternalBqnf.repair_identity",
+    "SnfRetirement.ExternalBqnf.repair_preserves_d1t",
+    "SnfRetirement.BqnfSlice.residual_zero_of_exact"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "ext.bqnf.route_examples",
+   "main_dag_ids": [
+    "DER-10006",
+    "DER-10011",
+    "DER-10012"
+   ],
+   "main_status": [
+    "DERIVED",
+    "DERIVED",
+    "DERIVED"
+   ],
+   "statement": "The vendored router preserves a zero defect, leaves zero circulation unresolved, keeps a balanced defect of weights 1, −1, 0 after the zero potential, sends nonzero circulation with an extension flag to the extended regime, and otherwise retains that circulation.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.ExternalBqnf.zero_defect_preserves",
+    "SnfRetirement.ExternalBqnf.exact_zero_circulation_is_not_the_zero_potential",
+    "SnfRetirement.ExternalBqnf.balanced_defect_values",
+    "SnfRetirement.ExternalBqnf.balanced_defect_has_zero_circulation",
+    "SnfRetirement.ExternalBqnf.zero_potential_does_not_cancel_balanced_defect",
+    "SnfRetirement.ExternalBqnf.obstruction_routes_to_extension",
+    "SnfRetirement.ExternalBqnf.unextended_obstruction_retains_remainder"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "ext.bqnf.scalar_mean_insufficiency",
+   "main_dag_ids": [
+    "DER-10009"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "Two histories can share the scalar mean 3. After inserting 9 their updated means are distinct, so no function of the old mean and the inserted value agrees with both outcomes.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.ExternalBqnf.histories_share_mean_three",
+    "SnfRetirement.ExternalBqnf.updated_means_distinct",
+    "SnfRetirement.ExternalBqnf.report_insufficiency_scalar_mean"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "ext.bqnf.sum_count_examples",
+   "main_dag_ids": [
+    "DER-10010"
+   ],
+   "main_status": [
+    "DERIVED"
+   ],
+   "statement": "The pair (sum, count) separates the two histories. Insert, update, and delete on those concrete states match the stated results, and deleting from the empty state is refused.",
+   "contract": null,
+   "theorems": [
+    "SnfRetirement.ExternalBqnf.extended_representation_separates_fibers",
+    "SnfRetirement.ExternalBqnf.extended_insert_sound",
+    "SnfRetirement.ExternalBqnf.extended_update_sound",
+    "SnfRetirement.ExternalBqnf.extended_delete_sound",
+    "SnfRetirement.ExternalBqnf.empty_sum_count_delete_is_refused"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "ext.bqnf.witnessed_difference",
+   "main_dag_ids": [],
+   "main_status": [],
+   "statement": "An irreflexive witnessed relation separates its endpoints: a proof of R x y with no z related to itself yields x ≠ y.",
+   "contract": null,
+   "theorems": [
+    "NormalForms.BqnfReturnRouting.distinct_of_witnessed_difference"
+   ],
+   "disposition": "PROVED_LEAN",
+   "reviewed": "not re-audited in this pass; earlier PROVED_LEAN row, theorem names refreshed"
+  },
+  {
+   "obligation": "obl.1nf.set_semantics_and_domain_admissibility",
+   "main_dag_ids": [
+    "OWE-7000"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.1nf declares this obligation 1nf.set_semantics_and_domain_admissibility with status theorem_shaped. A 1NF relvar is a set of tuples over the declared scalar domains, with identity given by a candidate key. Domain scalarity is the schema's operator declaration.",
+   "contract": "nf.classical.1nf",
+   "theorems": [
+    "NormalForms.ClassicalRelationalClosure.oneNF_scalar_domain_terms",
+    "NormalForms.ClassicalRelationalClosure.oneNF_candidate_key_identity",
+    "NormalForms.ClassicalRelationalClosure.oneNF_set_semantics_fd",
+    "NormalForms.ClassicalRelationalClosure.oneNF_key_identity_filter"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract statement (contracts_json proof_obligations)",
+   "hypotheses": "a 1NF schema and a legal instance",
+   "conclusion": "values lie in scalar domains; a candidate key identifies a tuple on the heading; FD satisfaction depends only on membership",
+   "limitations": "the statement is a definition; the theorems unfold it for list-backed relations",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.2nf.partial_dependency_elimination",
+   "main_dag_ids": [
+    "OWE-7001"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.2nf declares this obligation 2nf.partial_dependency_elimination with status theorem_shaped. Membership is first normal form plus the absence of a non-prime attribute that depends on a proper subset of a candidate key. The Heath split on that dependency is lossless.",
+   "contract": "nf.classical.2nf",
+   "theorems": [
+    "NormalForms.ClassicalRelationalClosure.twoNF_partial_dep_absurd",
+    "NormalForms.ClassicalRelationalClosure.partial_dep_heath_lossless"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract statement (contracts_json proof_obligations)",
+   "hypotheses": "Is2NF; a candidate key K, a proper subset, a non-prime attribute A; for the split, a semantic FD X -> A",
+   "conclusion": "no such partial dependency in 2NF; the Heath split is lossless and drops A from the second component",
+   "limitations": "list-backed relations",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.3nf.zaniolo_membership",
+   "main_dag_ids": [
+    "OWE-7002"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.3nf declares this obligation 3nf.zaniolo_membership with status theorem_shaped. Under functional dependencies, Codd's transitive-dependence condition and Zaniolo's superkey-or-prime condition define the same schemas. The Lean checker is_3nf_compliant implements the second condition on a caller-supplied list of non-trivial dependencies.",
+   "contract": "nf.classical.3nf",
+   "theorems": [
+    "NormalForms.ClassicalThreeNf.codd_iff_zaniolo_3nf",
+    "NormalForms.ClassicalThreeNf.codd_literal_iff_zaniolo_3nf",
+    "NormalForms.ClassicalThreeNf.codd_literal_iff_zaniolo_3nf_semantic"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract statement (contracts_json proof_obligations)",
+   "hypotheses": "every candidate key determines the heading (and, for the literal form, the key conditions in the theorem signature)",
+   "conclusion": "Codd and Zaniolo conditions are equivalent",
+   "limitations": "the sentence about the checker is_3nf_compliant is descriptive and is not linked by a theorem",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.4nf.fagin_multivalued_dependency_theorem",
+   "main_dag_ids": [
+    "OWE-7003"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.4nf declares this obligation 4nf.fagin_multivalued_dependency_theorem with status theorem_shaped. Every non-trivial multivalued dependency has a superkey determinant. The Fagin split on a violating multivalued dependency is lossless.",
+   "contract": "nf.classical.4nf",
+   "theorems": [
+    "NormalForms.ClassicalRelationalClosure.fourNF_mvd_superkey_condition",
+    "NormalForms.ClassicalRelationalClosure.fourNF_bcnf_sem_of_complete_keys",
+    "NormalForms.ClassicalRelationalClosure.mvd_fagin_lossless_split"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract statement (contracts_json proof_obligations)",
+   "hypotheses": "Is4NF; a non-trivial semantically entailed MVD; for the split, a legal instance",
+   "conclusion": "the determinant is a superkey; the Fagin split is lossless",
+   "limitations": "the superkey half unfolds the 4NF definition",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.5nf.fagin_project_join_theorem",
+   "main_dag_ids": [
+    "OWE-7004"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.5nf declares this obligation 5nf.fagin_project_join_theorem with status theorem_shaped. Fifth normal form means every non-trivial join dependency implied by the constraints is logically implied by the candidate keys. The superkey component screen defines SKNF and is strictly weaker than 5NF. Constraints that are not join dependencies remain the subject of domain-key normal form.",
+   "contract": "nf.classical.5nf",
+   "theorems": [
+    "NormalForms.ClassicalRelationalClosure.fiveNF_jd_implied_by_keys",
+    "NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_is5nf",
+    "NormalForms.ClassicalRelationalClosure.fiveNFNotDKNFSchema_not_dknf",
+    "NormalForms.ClassicalRelationalClosure.sknf_screen_strictly_weaker_parity"
+   ],
+   "disposition": "OPEN",
+   "reason": "strictness against the superkey screen is shown on an instance only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.6nf.trivial_jd_characterization",
+   "main_dag_ids": [
+    "OWE-7005"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.6nf declares this obligation 6nf.trivial_jd_characterization with status theorem_shaped. A relvar is in sixth normal form when every join dependency it satisfies is trivial.",
+   "contract": "nf.classical.6nf",
+   "theorems": [
+    "SnfRetirement.SixNf.trivial_jd_characterization"
+   ],
+   "disposition": "OPEN",
+   "reason": "the cited theorem uses Classical.choice, which the project does not allow",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.aonf.extension_resolves",
+   "main_dag_ids": [
+    "OWE-7102"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation aonf.extension_resolves.",
+   "contract": "nf.derivation.aonf",
+   "theorems": [
+    "WitnessedDifference.PrimitivePassage.extension_resolves"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4)",
+   "hypotheses": "the source also assumes obs = some cols",
+   "conclusion": "the obstruction at (i, j) is gone after the column is added",
+   "limitations": "the ported theorem has fewer hypotheses than the source",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.aonf.proposal_is_not_execution",
+   "main_dag_ids": [
+    "OWE-7101"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation aonf.proposal_is_not_execution.",
+   "contract": "nf.derivation.aonf",
+   "theorems": [
+    "WitnessedDifference.PrimitivePassage.proposal_not_execution",
+    "WitnessedDifference.PrimitivePassage.unlicensed_fixture"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4)",
+   "hypotheses": "unlicensed state; the source also assumes not halted",
+   "conclusion": "step leaves the state unchanged; the unlicensed fixture",
+   "limitations": "the ported theorem has fewer hypotheses than the source",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.aonf.refusal_inert_terminal_absorbing",
+   "main_dag_ids": [
+    "OWE-7103"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation aonf.refusal_inert_terminal_absorbing.",
+   "contract": "nf.derivation.aonf",
+   "theorems": [
+    "WitnessedDifference.PrimitivePassage.refusal_not_terminal",
+    "WitnessedDifference.PrimitivePassage.refusal_object_inert",
+    "WitnessedDifference.PrimitivePassage.terminal_absorbing"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4)",
+   "hypotheses": "same as the source",
+   "conclusion": "same as the source",
+   "limitations": "none",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.aonf.station_order_is_supplied_not_derived",
+   "main_dag_ids": [
+    "OWE-7104"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation aonf.station_order_is_supplied_not_derived.",
+   "contract": "nf.derivation.aonf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.station_order_changes_transition"
+   ],
+   "disposition": "OPEN",
+   "reason": "the theorem shows order matters; it does not state that the order cannot be derived.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.aonf.two_rule_at_an_active_obstruction",
+   "main_dag_ids": [
+    "OWE-7100"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation aonf.two_rule_at_an_active_obstruction.",
+   "contract": "nf.derivation.aonf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.aonf_two_rule_source_form",
+    "WitnessedDifference.PrimitivePassage.two_rule"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4)",
+   "hypotheses": "same as the source, including protection of the pair (bridge theorem)",
+   "conclusion": "same as the source",
+   "limitations": "definitions of state, step and gates match the source up to the refineCols helper",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.apnf.indist_equivalence_theorem",
+   "main_dag_ids": [
+    "OWE-7105"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation apnf.indist_equivalence_theorem.",
+   "contract": "nf.derivation.apnf",
+   "theorems": [
+    "Aleph.Apartness.indist_equivalence"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4)",
+   "hypotheses": "IsApart r: irreflexive, symmetric, cotransitive",
+   "conclusion": "indistinguishability is reflexive, symmetric, transitive",
+   "limitations": "statement identical to the source up to universe level",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.apnf.minimal_countermodel_exhaustion",
+   "main_dag_ids": [
+    "OWE-7106"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation apnf.minimal_countermodel_exhaustion.",
+   "contract": "nf.derivation.apnf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.bool_irrefl_symm_implies_cotrans",
+    "NormalForms.AlephObligationBridges.bool_ne_apartness_local"
+   ],
+   "disposition": "OPEN",
+   "reason": "the source enumeration bound was not compared.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.ascnf.sheaf_gluing_exactness",
+   "main_dag_ids": [
+    "OWE-7311"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.ai.ascnf declares obligation ascnf.sheaf_gluing_exactness with status theorem_shaped.",
+   "contract": "nf.ai.ascnf",
+   "theorems": [
+    "NormalForms.RuntimeSecurityAndMotionLaws.ascnf_sheaf_gluing_unique",
+    "NormalForms.RuntimeSecurityAndMotionLaws.compatible_iff_residuals_vanish",
+    "NormalForms.RuntimeSecurityAndMotionLaws.ascnf_nonzero_residual_blocks_gluing"
+   ],
+   "disposition": "OPEN",
+   "reason": "finite cover only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.bcnf.functional_dependency_superkey_condition",
+   "main_dag_ids": [
+    "OWE-7006"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.bcnf declares this obligation bcnf.functional_dependency_superkey_condition with status theorem_shaped. Every non-trivial functional dependency has a superkey determinant. The Lean theorem bcnf_implies_3nf shows that a list passing the Boyce-Codd checker also passes the third-normal-form checker. Dependency preservation across a decomposition is a separate obligation and can fail.",
+   "contract": "nf.classical.bcnf",
+   "theorems": [
+    "NormalForms.ClassicalRelationalClosure.bcnf_superkey_condition_3nf",
+    "NormalForms.ClassicalRelationalClosure.bcnf_dep_heath_lossless",
+    "NormalForms.ClassicalRelationalClosure.sci_heath_split_lossless",
+    "NormalForms.ClassicalRelationalClosure.sci_heath_split_drops_fd"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract statement (contracts_json proof_obligations)",
+   "hypotheses": "IsBCNF; for the split, a semantic FD X -> Y on a legal instance",
+   "conclusion": "BCNF implies 3NF; the split is lossless; a worked example loses a dependency",
+   "limitations": "the superkey condition is the definition of IsBCNF",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.bridge.lossless_relvar_encoding",
+   "main_dag_ids": [
+    "OWE-7324"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation bridge.lossless_relvar_encoding. Bridging WIR into a relvar preserves all adjacency facts and introduces zero spurious tuples.",
+   "contract": "nf.bridge.wir_relvar",
+   "theorems": [
+    "NormalForms.CochainHodgeAndFsp.wir_bridge_lossless"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract statement (contracts_json proof_obligations)",
+   "hypotheses": "any list of directed edges",
+   "conclusion": "encoding into the relvar and decoding returns the same list",
+   "limitations": "the relvar is a list image of the edges; no join is involved",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.bssnf.holonomy_soundness",
+   "main_dag_ids": [
+    "OWE-7312"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.fsp.bssnf declares obligation bssnf.holonomy_soundness at section 4. Binary graph switching with status theorem_shaped.",
+   "contract": "nf.fsp.bssnf",
+   "theorems": [
+    "NormalForms.CochainHodgeAndFsp.bssnf_walk_holonomy",
+    "NormalForms.CochainHodgeAndFsp.bssnf_odd_cycle_obstruction"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract formal_statement, soundness direction",
+   "hypotheses": "a closed walk with a gauge satisfying the edge equations",
+   "conclusion": "an odd walk rules out a gauge",
+   "limitations": "soundness only; existence of a gauge when all cycles are even is not covered",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.dknf.fagin_ultimate_normal_form",
+   "main_dag_ids": [
+    "OWE-7007"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.dknf declares this obligation dknf.fagin_ultimate_normal_form with status theorem_shaped. Fagin's theorem: a schema in which every constraint follows from domains and keys has no insertion or deletion anomaly expressible by those constraints. Membership for an arbitrary constraint language is not a decision procedure. The source table's enclosure phrase names this consequence relation, not an algorithm that always produces the form.",
+   "contract": "nf.classical.dknf",
+   "theorems": [
+    "NormalForms.ClassicalRelationalClosure.dknf_constraint_preservation",
+    "NormalForms.ClassicalRelationalClosure.dknf_insertion_preservation",
+    "NormalForms.ClassicalRelationalClosure.dknf_deletion_preservation"
+   ],
+   "disposition": "OPEN",
+   "reason": "declared constraint family over list instances only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.efnf.typed_commutation_square",
+   "main_dag_ids": [
+    "OWE-7307"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "Contract nf.security.efnf declares obligation efnf.typed_commutation_square. pi_{U, t+1} o Delta_t = Delta_{U, t} o pi_{U, t} holds on all valid transitions under verified sound projections.",
+   "contract": "nf.security.efnf",
+   "theorems": [
+    "NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_derives_sound_projection",
+    "NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_multistep_commutation",
+    "NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_single",
+    "NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_multi"
+   ],
+   "disposition": "OPEN",
+   "reason": "the obligation is indexed by time (Delta_t); the theorems cover one time-independent step",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.eknf.subsumption_of_3nf",
+   "main_dag_ids": [
+    "OWE-7008"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.eknf declares this obligation eknf.subsumption_of_3nf with status theorem_shaped. Every relvar in EKNF is in 3NF, and every relvar in BCNF is in EKNF",
+   "contract": "nf.classical.eknf",
+   "theorems": [
+    "NormalForms.ClassicalThreeNf.bcnf_implies_eknf",
+    "NormalForms.ClassicalThreeNf.eknf_implies_3nf",
+    "NormalForms.ClassicalThreeNf.bcnf_implies_3nf_schema"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract statement (contracts_json proof_obligations)",
+   "hypotheses": "IsBCNF, respectively IsEKNF",
+   "conclusion": "BCNF implies EKNF; EKNF implies 3NF (Zaniolo form)",
+   "limitations": "none beyond the list-backed schema",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.etnf.between_4nf_and_5nf",
+   "main_dag_ids": [
+    "OWE-7009"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.etnf declares this obligation etnf.between_4nf_and_5nf with status theorem_shaped. For functional and join dependencies, essential tuple normal form holds exactly when every implied non-trivial join dependency has at least one superkey component. Fifth normal form implies this form, and this form implies fourth normal form. Both inclusions are strict in the literature. This tree does not prove those inclusions.",
+   "contract": "nf.classical.etnf",
+   "theorems": [
+    "NormalForms.ClassicalRelationalClosure.fiveNF_implies_etnf_of_domain_card",
+    "NormalForms.ClassicalRelationalClosure.fiveNF_to_etnf_of_domain_card",
+    "NormalForms.ClassicalRelationalClosure.cyclicSchema_is4nf",
+    "NormalForms.ClassicalRelationalClosure.cyclicSchema_not_etnf",
+    "NormalForms.ClassicalRelationalClosure.paritySchema_is_etnf",
+    "NormalForms.ClassicalRelationalClosure.paritySchema_not_5nf"
+   ],
+   "disposition": "OPEN",
+   "reason": "needs an explicit DomainCardWitness.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.gbqnf.coboundary_repair_soundness",
+   "main_dag_ids": [
+    "OWE-7301"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation gbqnf.coboundary_repair_soundness with status upstream_theorem. An exact defect (omega = d0 alpha) preserves target state invariants under incremental repair.",
+   "contract": "nf.coda.gbqnf",
+   "theorems": [
+    "NormalForms.SimplicialBoundaryHomology.gbqnf_coboundary_repair_soundness",
+    "NormalForms.SimplicialBoundaryHomology.declared_face_exact_repair"
+   ],
+   "disposition": "OPEN",
+   "reason": "the cited theorem assumes invariant preservation as a hypothesis, which is the thing to be shown",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.gbqnf.stokes_nilpotence_identity",
+   "main_dag_ids": [
+    "OWE-7300"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation gbqnf.stokes_nilpotence_identity with status upstream_theorem and section lean4/Derivation/BoundaryCancellation.lean.",
+   "contract": "nf.coda.gbqnf",
+   "theorems": [
+    "BoundaryCancellation.d2_zero_general",
+    "BoundaryCancellation.d2_zero_facets"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4)",
+   "hypotheses": "same as the source: ascending simplex, at least two vertices",
+   "conclusion": "same as the source: every coefficient of boundary of boundary is zero",
+   "limitations": "statements identical to the archived BoundaryCancellation.lean",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.henf.exterior_authority_soundness",
+   "main_dag_ids": [
+    "OWE-7318"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation henf.exterior_authority_soundness with status deferred. exterior authority is limited to emitted packets and declared finite lifts. This row tracks that declaration. It does not supply the proof.",
+   "contract": "nf.motion.horizon_emission",
+   "theorems": [
+    "NormalForms.RuntimeSecurityAndMotionLaws.henf_packet_acceptance_iff_emitted",
+    "NormalForms.RuntimeSecurityAndMotionLaws.henf_lift_acceptance_iff_declared",
+    "NormalForms.RuntimeSecurityAndMotionLaws.henf_no_exterior_authority_minted"
+   ],
+   "disposition": "OPEN",
+   "reason": "declared deferred; the gate theorems hold by construction of the gate defined beside them",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.lrbnf.finite_locality_bound",
+   "main_dag_ids": [
+    "OWE-7319"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation lrbnf.finite_locality_bound with status deferred. finite propagation bound is sound for the declared graph metric and dependency radius. This row tracks that declaration. It does not supply the proof.",
+   "contract": "nf.motion.locality_lrb",
+   "theorems": [
+    "NormalForms.RuntimeSecurityAndMotionLaws.lrbnf_finite_locality_bound"
+   ],
+   "disposition": "OPEN",
+   "reason": "finite graph metric only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.micnf.involution_cancellation_soundness",
+   "main_dag_ids": [
+    "OWE-7313"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.fsp.micnf declares obligation micnf.involution_cancellation_soundness at section Meron pairing gate with status theorem_shaped.",
+   "contract": "nf.fsp.micnf",
+   "theorems": [
+    "NormalForms.CochainHodgeAndFsp.micnf_paired_cancels",
+    "NormalForms.CochainHodgeAndFsp.micnf_survivor_sum_eq",
+    "NormalForms.CochainHodgeAndFsp.micnf_partition_sum_positive"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract formal_statement",
+   "hypotheses": "a pairing witness with the involution, sign and weight conditions",
+   "conclusion": "the paired sum is zero and the total equals the positive survivor sum",
+   "limitations": "the cancellation set is given as a list of pairs",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.mssn.bqnf.exactness_solvability",
+   "main_dag_ids": [
+    "OWE-7303"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation mssn.bqnf.exactness_solvability with status theorem_shaped and section 13 (finite examples; general exact-solver obligations remain separate).",
+   "contract": "nf.mssn.bqnf",
+   "theorems": [
+    "NormalForms.BqnfSpanningForestExactness.exact_iff_fundamental_cycles_zero"
+   ],
+   "disposition": "OPEN",
+   "reason": "finite graphs only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.mssn.bqnf.nilpotence",
+   "main_dag_ids": [
+    "OWE-7302"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation mssn.bqnf.nilpotence with status theorem_shaped and section 13.3 (the explicitly declared triangle face).",
+   "contract": "nf.mssn.bqnf",
+   "theorems": [
+    "SnfRetirement.BqnfSlice.d1_d0_of_declared_face"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "atlas/archive/010 paper section 13.3 and contract preserves_invariant (d1 . d0 == 0)",
+   "hypotheses": "three arrows that close into a triangle",
+   "conclusion": "d1 (d0 alpha) = 0",
+   "limitations": "cochain form; the paper states the chain form on the same face and keeps the two typed separately",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.mssn.bqnf.receipt_unverified_firewall",
+   "main_dag_ids": [
+    "OWE-7304"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation mssn.bqnf.receipt_unverified_firewall with status theorem_shaped and section Source and wire boundaries.",
+   "contract": "nf.mssn.bqnf",
+   "theorems": [
+    "NormalForms.BqnfSpanningForestExactness.unverified_fails_closed",
+    "NormalForms.BqnfSpanningForestExactness.receipt_gate_never_authorizes",
+    "NormalForms.BqnfSpanningForestExactness.certified_does_not_authorize"
+   ],
+   "disposition": "OPEN",
+   "reason": "the cited theorems describe a three-state gate defined beside them; no theorem links it to the parser",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.mssn.radical_void_container_refusal",
+   "main_dag_ids": [
+    "OWE-7317"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.mssn.mssnf declares obligation mssn.radical_void_container_refusal at section 1 (input distinctions; no object-level void-generation theorem) with status theorem_shaped.",
+   "contract": "nf.mssn.mssnf",
+   "theorems": [
+    "NormalForms.RuntimeSecurityAndMotionLaws.void_container_zero_distinctions",
+    "NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_every_wire",
+    "NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_void_container"
+   ],
+   "disposition": "OPEN",
+   "reason": "the refusal holds by construction of the router; the cited section states input distinctions and no theorem",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.mssn.rent_rule_diagonal_avoidance",
+   "main_dag_ids": [
+    "OWE-7315"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.mssn.mssnf declares obligation mssn.rent_rule_diagonal_avoidance at section 15 (repair obligations; no general diagonal-avoidance theorem claimed) with status theorem_shaped.",
+   "contract": "nf.mssn.mssnf",
+   "theorems": [
+    "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_accounting",
+    "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_monotone",
+    "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_capacity_bound",
+    "NormalForms.RuntimeSecurityAndMotionLaws.mssn_diagonal_schedule_escapes_capacity"
+   ],
+   "disposition": "OPEN",
+   "reason": "accounting only; no diagonal-avoidance theorem.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.mssn.split_extension_retraction",
+   "main_dag_ids": [
+    "OWE-7314"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.mssn.mssnf declares obligation mssn.split_extension_retraction at section 13.1 (chain-retraction obstruction) with status theorem_shaped.",
+   "contract": "nf.mssn.mssnf",
+   "theorems": [
+    "PreMssn.chain_retraction_reflects_homology",
+    "PreMssn.chain_retraction_cannot_kill"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "atlas/archive/010 paper section 13.1, Theorem 6",
+   "hypotheses": "chain maps i and r with r after i the identity",
+   "conclusion": "homology classes are reflected, so i kills no nonzero class",
+   "limitations": "stated on one degree of a chain complex; the degree is arbitrary",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.mssn.syntactic_firewall_soundness",
+   "main_dag_ids": [
+    "OWE-7316"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.mssn.mssnf declares obligation mssn.syntactic_firewall_soundness at section 14 (grammar recognition and its semantic limits) with status theorem_shaped.",
+   "contract": "nf.mssn.mssnf",
+   "theorems": [
+    "NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_recognized_satisfies_grammar",
+    "NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_refuses_undeclared_terminal"
+   ],
+   "disposition": "OPEN",
+   "reason": "grammar recognition only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.nf2.nest_unnest_algebraic_isomorphism",
+   "main_dag_ids": [
+    "OWE-7010"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.classical.nf2 declares this obligation nf2.nest_unnest_algebraic_isomorphism with status theorem_shaped. On partitioned normal form, nest and unnest are inverse. Outside that class, unnest need not be inverted by nest.",
+   "contract": "nf.classical.nf2",
+   "theorems": [
+    "NormalForms.ClassicalRelationalClosure.unnest_nest_grouped_flat"
+   ],
+   "disposition": "OPEN",
+   "reason": "proved for the three-column shape only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.obnf.collision_becomes_obstruction_under_irreflexivity",
+   "main_dag_ids": [
+    "OWE-7108"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation obnf.collision_becomes_obstruction_under_irreflexivity.",
+   "contract": "nf.derivation.obnf",
+   "theorems": [
+    "PrimDiff.obstruction_under_irrefl"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4)",
+   "hypotheses": "same as the source",
+   "conclusion": "same as the source",
+   "limitations": "none",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.obnf.identification_always_collides",
+   "main_dag_ids": [
+    "OWE-7107"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation obnf.identification_always_collides.",
+   "contract": "nf.derivation.obnf",
+   "theorems": [
+    "Reasoning.AgentFour.Remainder.identifying_collision"
+   ],
+   "disposition": "OPEN",
+   "reason": "Derivations/Reasoning/AgentFour/Remainder.lean does not build at this commit (its include_str path resolves under fm/lean/dag, which is absent).",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.pdnf.horn_axiom_lattice_classification",
+   "main_dag_ids": [
+    "OWE-7112"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation pdnf.horn_axiom_lattice_classification.",
+   "contract": "nf.derivation.pdnf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.asymm_implies_irrefl",
+    "NormalForms.AlephObligationBridges.neq_not_trans"
+   ],
+   "disposition": "OPEN",
+   "reason": "implications and countermodels, not the full lattice.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.pdnf.irreflexivity_forces_distinctness",
+   "main_dag_ids": [
+    "OWE-7109"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation pdnf.irreflexivity_forces_distinctness.",
+   "contract": "nf.derivation.pdnf",
+   "theorems": [
+    "PrimDiff.irrefl_witness_ne",
+    "PrimDiff.no_witness_on_subsingleton"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4)",
+   "hypotheses": "an irreflexive relation and a witnessed pair",
+   "conclusion": "the pair is distinct, so no subsingleton carrier holds one",
+   "limitations": "none",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.pdnf.morphism_class_initiality",
+   "main_dag_ids": [
+    "OWE-7113"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation pdnf.morphism_class_initiality.",
+   "contract": "nf.derivation.pdnf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.pdnf_d2_initial",
+    "NormalForms.AlephObligationBridges.pdnf_d2_initial_pointed"
+   ],
+   "disposition": "OPEN",
+   "reason": "open upstream; which morphism class is meant was not recovered",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.pdnf.no_witness_on_subsingleton",
+   "main_dag_ids": [
+    "OWE-7110"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation pdnf.no_witness_on_subsingleton.",
+   "contract": "nf.derivation.pdnf",
+   "theorems": [
+    "PrimDiff.no_witness_on_subsingleton"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4)",
+   "hypotheses": "same as the source",
+   "conclusion": "same as the source",
+   "limitations": "none",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.pdnf.proof_relevant_witness_types",
+   "main_dag_ids": [
+    "OWE-7114"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation pdnf.proof_relevant_witness_types.",
+   "contract": "nf.derivation.pdnf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.witness_multiplicity",
+    "NormalForms.AlephObligationBridges.prop_collapse_loses_multiplicity"
+   ],
+   "disposition": "OPEN",
+   "reason": "one witness-multiplicity example only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.pdnf.two_element_realization_classification",
+   "main_dag_ids": [
+    "OWE-7111"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation pdnf.two_element_realization_classification.",
+   "contract": "nf.derivation.pdnf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.apart_classification",
+    "NormalForms.AlephObligationBridges.irrefl_symm_classification"
+   ],
+   "disposition": "OPEN",
+   "reason": "the cited theorems classify apartness and symmetric irreflexive relations, not every irreflexive realization; the source statement was not recovered",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.pfnf.base_retraction_invariance",
+   "main_dag_ids": [
+    "OWE-7323"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation pfnf.base_retraction_invariance.",
+   "contract": "nf.pfp.pfnf",
+   "theorems": [
+    "NormalForms.DerivationAndRuntimeContracts.pfnf_preserves_base_identity"
+   ],
+   "disposition": "OPEN",
+   "reason": "the identity is a field of the assumed structure.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.rpnf.presentation_is_not_admission",
+   "main_dag_ids": [
+    "OWE-7116"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation rpnf.presentation_is_not_admission.",
+   "contract": "nf.derivation.rpnf",
+   "theorems": [
+    "NormalForms.DerivationAndRuntimeContracts.rpnf_presentation_leaves_regime_unchanged"
+   ],
+   "disposition": "OPEN",
+   "reason": "the theorem holds by construction of the fold defined beside it; the source statement was not recovered",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.rpnf.replay_is_deterministic",
+   "main_dag_ids": [
+    "OWE-7115"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation rpnf.replay_is_deterministic.",
+   "contract": "nf.derivation.rpnf",
+   "theorems": [],
+   "disposition": "OPEN",
+   "reason": "the cited theorem equal_history_replay has no Lean source in fm/lean.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.scnf.first_separation_costs_two_items",
+   "main_dag_ids": [
+    "OWE-7118"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation scnf.first_separation_costs_two_items.",
+   "contract": "nf.derivation.scnf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.separation_needs_two_reports",
+    "NormalForms.AlephObligationBridges.separation_forces_two_le_fin"
+   ],
+   "disposition": "OPEN",
+   "reason": "the source statement was not recovered; candidate: TFQ-0381 and WitnessedDifference.WdpBatch8",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.scnf.item_count_measure_admits_tied_minimizers",
+   "main_dag_ids": [
+    "OWE-7119"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation scnf.item_count_measure_admits_tied_minimizers.",
+   "contract": "nf.derivation.scnf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.minimizers_minimal",
+    "NormalForms.AlephObligationBridges.minimizers_distinct",
+    "NormalForms.AlephObligationBridges.tied_minimizers_non_isomorphic"
+   ],
+   "disposition": "OPEN",
+   "reason": "the source statement was not recovered; candidate: TFQ-0381 and WitnessedDifference.WdpBatch8",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.scnf.lexicographic_measure_is_unique_up_to_isomorphism",
+   "main_dag_ids": [
+    "OWE-7120"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation scnf.lexicographic_measure_is_unique_up_to_isomorphism.",
+   "contract": "nf.derivation.scnf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.lexLe_antisymm",
+    "NormalForms.AlephObligationBridges.lexicographic_minimizer_unique"
+   ],
+   "disposition": "OPEN",
+   "reason": "uniqueness is assumed through an injective tie-break; the source measure was not recovered",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.sernf.split_retraction_identity",
+   "main_dag_ids": [
+    "OWE-7122"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation sernf.split_retraction_identity.",
+   "contract": "nf.derivation.sernf",
+   "theorems": [
+    "NormalForms.AlephObligationBridges.sernf_old_image_base"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "archived source theorem (atlas/ANA-300-TFQM/lean4), section SnTheorems#old_image_base",
+   "hypotheses": "any stage index and base presentation",
+   "conclusion": "retraction after lift returns the accepted old presentation",
+   "limitations": "statement identical to the source; base presentations only",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.sql_totality.semantic_nf4_nf5_nf6",
+   "main_dag_ids": [
+    "OWE-7308"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "Contract nf.operational.schema-totality declares obligation sql_totality.semantic_nf4_nf5_nf6. Declare complete semantic domains, MVDs, and JDs before stronger normalization certification.",
+   "contract": "nf.operational.schema-totality",
+   "theorems": [],
+   "disposition": "OPEN",
+   "reason": "optional finite declaration only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.tsnf.boundary_nilpotence_identity",
+   "main_dag_ids": [
+    "OWE-7309"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.coda.tsnf declares obligation tsnf.boundary_nilpotence_identity with status machine_checked. Boundary of boundary vanishes identically on any oriented k-simplex",
+   "contract": "nf.coda.tsnf",
+   "theorems": [
+    "NormalForms.SimplicialBoundaryHomology.face_face",
+    "NormalForms.SimplicialBoundaryHomology.tsnf_boundary_squared_eval_zero",
+    "NormalForms.SimplicialBoundaryHomology.boundary_squared_eval_zero"
+   ],
+   "disposition": "PROVED_LEAN",
+   "source_basis": "contract statement (contracts_json proof_obligations)",
+   "hypotheses": "any k and any vertex tuple",
+   "conclusion": "boundary of boundary evaluates to zero on every functional",
+   "limitations": "signed-list chain model",
+   "reviewed": "2026-12-30, this pass"
+  },
+  {
+   "obligation": "obl.tsnf.euler_poincare_invariance",
+   "main_dag_ids": [
+    "OWE-7310"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract nf.coda.tsnf declares obligation tsnf.euler_poincare_invariance with status open_proof_obligation. Formal proof pending integration into repo NormalFormsCore target",
+   "contract": "nf.coda.tsnf",
+   "theorems": [
+    "NormalForms.SimplicialBoundaryHomology.euler_poincare",
+    "NormalForms.SimplicialBoundaryHomology.euler_poincare_two_simplex"
+   ],
+   "disposition": "OPEN",
+   "reason": "rank-nullity equations are hypotheses.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.wdnf.support_size_floor",
+   "main_dag_ids": [
+    "OWE-7322"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation wdnf.support_size_floor.",
+   "contract": "nf.wdp.wdnf",
+   "theorems": [
+    "Reasoning.AgentFour.Remainder.support_size_floor"
+   ],
+   "disposition": "OPEN",
+   "reason": "Derivations/Reasoning/AgentFour/Remainder.lean does not build at this commit (its include_str path resolves under fm/lean/dag, which is absent).",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  },
+  {
+   "obligation": "obl.zfnf.zero_float_optimality",
+   "main_dag_ids": [
+    "OWE-7320"
+   ],
+   "main_status": [
+    "OWED"
+   ],
+   "statement": "The contract declares obligation zfnf.zero_float_optimality at section 1. The Zero-Float Law and Exact Duality with status theorem_shaped. This row tracks that declaration. It does not supply the section 1. The Zero-Float Law and Exact Duality proof.",
+   "contract": "nf.runtime.zfnf",
+   "theorems": [
+    "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_weak_duality",
+    "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_optimality_certificate",
+    "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_weak_duality",
+    "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_zero_gap_certificate",
+    "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_zero_gap_optimal",
+    "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_positive_gap"
+   ],
+   "disposition": "OPEN",
+   "reason": "weak duality and certificates only.",
+   "reviewed": "not re-audited in this pass; stays OPEN"
+  }
+ ],
+ "verification_levels": {
+  "source_integrity": "the cargo test hashes each named source file",
+  "declaration_extraction": "aleph-export-ir; all declarations matched on module, kind, type hash and axiom list by the ignored cargo test, 2026-12-30",
+  "kernel_verification": "lake build, then leanchecker over the listed modules (their imports are trusted, not replayed), exit 0, 2026-12-30",
+  "semantic_correspondence": "author review only; no independent review"
+ },
+ "unresolved": {
+  "local_rows_without_main_dag_row": [
+   "bqnf.rust_exactness_checker",
+   "bqnf.simulator_replay",
+   "ext.bqnf.witnessed_difference"
+  ],
+  "proved_here_owed_in_main_dag": {
+   "obl.1nf.set_semantics_and_domain_admissibility": [
+    "OWE-7000"
+   ],
+   "obl.2nf.partial_dependency_elimination": [
+    "OWE-7001"
+   ],
+   "obl.3nf.zaniolo_membership": [
+    "OWE-7002"
+   ],
+   "obl.4nf.fagin_multivalued_dependency_theorem": [
+    "OWE-7003"
+   ],
+   "obl.aonf.extension_resolves": [
+    "OWE-7102"
+   ],
+   "obl.aonf.proposal_is_not_execution": [
+    "OWE-7101"
+   ],
+   "obl.aonf.refusal_inert_terminal_absorbing": [
+    "OWE-7103"
+   ],
+   "obl.aonf.two_rule_at_an_active_obstruction": [
+    "OWE-7100"
+   ],
+   "obl.apnf.indist_equivalence_theorem": [
+    "OWE-7105"
+   ],
+   "obl.bcnf.functional_dependency_superkey_condition": [
+    "OWE-7006"
+   ],
+   "obl.bridge.lossless_relvar_encoding": [
+    "OWE-7324"
+   ],
+   "obl.bssnf.holonomy_soundness": [
+    "OWE-7312"
+   ],
+   "obl.eknf.subsumption_of_3nf": [
+    "OWE-7008"
+   ],
+   "obl.gbqnf.stokes_nilpotence_identity": [
+    "OWE-7300"
+   ],
+   "obl.micnf.involution_cancellation_soundness": [
+    "OWE-7313"
+   ],
+   "obl.mssn.bqnf.nilpotence": [
+    "OWE-7302"
+   ],
+   "obl.mssn.split_extension_retraction": [
+    "OWE-7314"
+   ],
+   "obl.obnf.collision_becomes_obstruction_under_irreflexivity": [
+    "OWE-7108"
+   ],
+   "obl.pdnf.irreflexivity_forces_distinctness": [
+    "OWE-7109"
+   ],
+   "obl.pdnf.no_witness_on_subsingleton": [
+    "OWE-7110"
+   ],
+   "obl.sernf.split_retraction_identity": [
+    "OWE-7122"
+   ],
+   "obl.tsnf.boundary_nilpotence_identity": [
+    "OWE-7309"
+   ]
+  },
+  "no_lean_source_in_repository": [
+   "equal_history_replay"
+  ],
+  "historical_references": "paper.md section 10.4",
+  "stale_pins_of_Remainder_lean": "dag/taxonomy/lean_source_bindings.tsv and 13 dag/v2 nodes still record source sha256 84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d"
+ }
+}

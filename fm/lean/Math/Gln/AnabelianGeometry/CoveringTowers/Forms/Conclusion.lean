@@ -1,0 +1,32 @@
+import Gln.AnabelianGeometry.CoveringTowers.Forms.DeRham
+import Gln.AnabelianGeometry.CoveringTowers.Forms.Main
+import Gln.AnabelianGeometry.CoveringTowers.Forms.Tate
+import Gln.AnabelianGeometry.CoveringTowers.LiftingMain
+import Gln.AnabelianGeometry.CoveringTowers.Metabelian.Main
+import Gln.AnabelianGeometry.ReciprocityLaw.GaloisRepresentations.ModularityHypotheses
+import Gln.AnabelianGeometry.ReciprocityLaw.Main
+
+set_option autoImplicit false
+
+namespace MainClauses.AnabelianReciprocity.Tower
+
+theorem eigenformTheorem : EigenformTheorem :=
+  Forms.eigenformTheorem_of metabelianTheorem liftingTheorem AnabelianReciprocityLaw.purity_and_riemann_hypothesis AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties Forms.satisfiesTate
+
+theorem automorphyTheorem : AutomorphyTheorem :=
+  Forms.automorphyTheorem_of metabelianTheorem liftingTheorem AnabelianReciprocityLaw.purity_and_riemann_hypothesis AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties Forms.satisfiesTate
+
+theorem determinationTheorem : DeterminationTheorem :=
+  Forms.determinationTheorem_of metabelianTheorem liftingTheorem AnabelianReciprocityLaw.purity_and_riemann_hypothesis AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties Forms.satisfiesTate
+
+theorem towerTheorem : TowerTheorem :=
+  Forms.towerTheorem_of metabelianTheorem liftingTheorem AnabelianReciprocityLaw.purity_and_riemann_hypothesis AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties Forms.satisfiesTate
+
+theorem curveTheorem : CurveTheorem :=
+  Forms.curveTheorem_of metabelianTheorem liftingTheorem AnabelianReciprocityLaw.purity_and_riemann_hypothesis AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties Forms.satisfiesTate
+    AnabelianReciprocityLaw.reciprocityLaw
+
+theorem deRhamCriterion : DeRhamCriterion :=
+  deRhamCriterion_of MainClauses.ArithmeticGeometry.Field.abelianVarieties.1 AnabelianReciprocityLaw.weights_zero_one_iff_abelian_varieties
+
+end MainClauses.AnabelianReciprocity.Tower

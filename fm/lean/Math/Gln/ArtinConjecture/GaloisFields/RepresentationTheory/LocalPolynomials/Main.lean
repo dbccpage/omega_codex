@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalForms.Part09
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.LocalPolynomials.OrthonormalFamily
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.LocalPolynomials.RootBounds
+set_option autoImplicit false
+
+theorem ArtinGalois.ConditionalImplications.coreBoundOfLocalFactorMean_holds : ArtinGalois.ConditionalImplications.CoreBoundOfLocalFactorMean := by
+  unfold ArtinGalois.ConditionalImplications.CoreBoundOfLocalFactorMean
+  intro hP
+  exact ArtinGalois.AutomorphicHeckeAnalysis.localMeanWithTestPolynomial_of_orthonormalFamily ArtinGaloisProofs.a12_l7n_triv7.gradedOrthonormalFamily_holds ArtinGalois.AutomorphicHeckeAnalysis.localPolynomialMeanContinuation_holds hP

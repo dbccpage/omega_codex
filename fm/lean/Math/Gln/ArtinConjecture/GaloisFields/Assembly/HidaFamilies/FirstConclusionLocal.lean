@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyAssembly.FirstConclusionLocal
+import Gln.ArtinConjecture.GaloisFields.Assembly.HidaFamilies.FirstConclusion
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LocalGlobalCompatibility.AboveP
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LocalGlobalCompatibility.CharacterWeilDeligne
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LocalGlobalCompatibility.PlaceEnumeration
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGalois.Fam.FamilyFirstConclusionLocal.firstConclusionOfCentralChar_holds : ArtinGalois.Fam.FamilyFirstConclusionLocal.FirstConclusionOfCentralChar := by
+  unfold ArtinGalois.Fam.FamilyFirstConclusionLocal.FirstConclusionOfCentralChar
+  exact ArtinGalois.Fam.FamilyAssemblyConclusions.firstConclusionOfLocalGlobal_holds
+    (ArtinGalois.Fam.CompatibilityAboveP.n_join_holds ArtinGalois.Fam.CompatibilityAboveP.weilDeligneOfCharacter_holds ArtinGalois.Fam.CompatibilityAboveP.plcEnum_holds)

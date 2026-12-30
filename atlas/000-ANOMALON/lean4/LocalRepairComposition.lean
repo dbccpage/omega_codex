@@ -190,7 +190,7 @@ theorem complete_order_succeeds_of_commute {X : Type u} {ι : Type v}
 
 /-! ## Section 3: Countermodels for Requirements 3, 4, and 5 -/
 
-/-- Requirements 3 and 4 (infeasible countermodel): idempotent locally valid repairs
+/- Requirements 3 and 4 (infeasible countermodel): idempotent locally valid repairs
     for mutually incompatible obligations fail for every schedule. -/
 namespace CountermodelIdempotentInfeasible
 
@@ -213,7 +213,7 @@ theorem no_global_solution : ¬ ∃ x : Bool, SatisfiesAll P x := by
   have h0 : x = false := hx false
   have h1 : x = true := hx true
   rw [h0] at h1
-  exact Bool.noConfusion h1
+  exact (by first | cases h1 | exact absurd h1 (by simp))
 
 theorem no_schedule_succeeds (seq : List Bool) (x : Bool) :
     ¬ SatisfiesAll P (applySeq r seq x) :=
@@ -221,7 +221,7 @@ theorem no_schedule_succeeds (seq : List Bool) (x : Bool) :
 
 end CountermodelIdempotentInfeasible
 
-/-- Requirements 3 and 4 (feasible countermodel): a global solution `(true, true)` EXISTS,
+/- Requirements 3 and 4 (feasible countermodel): a global solution `(true, true)` EXISTS,
     every repair is locally valid and idempotent, yet NO nonempty repair sequence succeeds. -/
 namespace CountermodelIdempotentFeasibleFails
 
@@ -245,8 +245,8 @@ theorem globally_feasible : ∃ p : Bool × Bool, SatisfiesAll P p :=
 private theorem applySeq_cons_not_satisfies :
     ∀ (seq : List Bool) (i : Bool) (p : Bool × Bool),
       ¬ SatisfiesAll P (applySeq r (i :: seq) p)
-  | [], false, _, h => Bool.noConfusion (h true)
-  | [], true,  _, h => Bool.noConfusion (h false)
+  | [], false, _, h => (by first | cases (h true) | exact absurd (h true) (by simp))
+  | [], true,  _, h => (by first | cases (h false) | exact absurd (h false) (by simp))
   | j :: rest, i, p, h => applySeq_cons_not_satisfies rest j (r i p) h
 
 theorem no_nonempty_schedule_succeeds {seq : List Bool} (hne : seq ≠ []) (p : Bool × Bool) :
@@ -276,7 +276,7 @@ private theorem fin4_cases (x : Fin 4) :
   | 3, _ => exact Or.inr (Or.inr (Or.inr rfl))
   | n + 4, hn => exact False.elim (Nat.not_lt.mpr (Nat.le_add_left 4 n) hn)
 
-/-- Requirement 5 countermodel (also separating feasibility from operational reachability):
+/- Requirement 5 countermodel (also separating feasibility from operational reachability):
     3 obligations on `Fin 4`: every pair `(i, j)` has a 2-step composition succeeding
     universally on all states, a global solution `3` EXISTS, yet NO repair sequence of
     any length succeeds starting from `{0, 1, 2}`. -/
@@ -302,6 +302,11 @@ def r (i : Fin 3) (x : Fin 4) : Fin 4 :=
   | 0 => if x = s2 then s0 else x
   | 1 => if x = s0 then s1 else x
   | _ => if x = s1 then s2 else x
+
+instance : (i : Fin 3) → (x : Fin 4) → Decidable (P i x)
+  | ⟨0, _⟩, x => inferInstanceAs (Decidable (x ≠ s2))
+  | ⟨1, _⟩, x => inferInstanceAs (Decidable (x ≠ s0))
+  | ⟨2, _⟩, x => inferInstanceAs (Decidable (x ≠ s1))
 
 theorem locally_valid : LocallyValid P r := by
   intro i x
@@ -444,7 +449,7 @@ theorem intermediateValid_of_preservesProtected {X : Type u} {ι : Type v}
   | i :: rest, x, x_f, hx, heq => by
       dsimp only [applyPartialSeq] at heq
       cases hri : r i x with
-      | none => rw [hri] at heq; exact Option.noConfusion heq
+      | none => rw [hri] at heq; exact (by first | cases heq | exact absurd heq (by simp))
       | some x' =>
         rw [hri] at heq
         have hx' : Prot x' := hprot i x x' hx hri
@@ -459,7 +464,7 @@ private theorem applyPartialSeq_preserves_obligation {X : Type u} {ι : Type v}
   | j :: rest, x, x_f, heq, hx => by
       dsimp only [applyPartialSeq] at heq
       cases hrj : r j x with
-      | none => rw [hrj] at heq; exact Option.noConfusion heq
+      | none => rw [hrj] at heq; exact (by first | cases heq | exact absurd heq (by simp))
       | some x' =>
         rw [hrj] at heq
         exact applyPartialSeq_preserves_obligation hpres i rest x' x_f heq
@@ -492,7 +497,7 @@ theorem partial_repair_composition {X : Type u} {ι : Type v}
         intro y y_f hi heq
         dsimp only [applyPartialSeq] at heq
         cases hrj : r j y with
-        | none => rw [hrj] at heq; exact Option.noConfusion heq
+        | none => rw [hrj] at heq; exact (by first | cases heq | exact absurd heq (by simp))
         | some y' =>
           rw [hrj] at heq
           rcases List.mem_cons.mp hi with rfl | htail
@@ -502,7 +507,7 @@ theorem partial_repair_composition {X : Type u} {ι : Type v}
   have hint := (intermediateValid_of_preservesProtected hprot seq x x_f hinit_prot hxf).1
   exact ⟨⟨⟨x_f, hxf, hsat⟩, hbud⟩, hint⟩
 
-/-- Explicit countermodels separating the five partial-repair notions:
+/- Explicit countermodels separating the five partial-repair notions:
     (a) Final-state valid yet violates intermediate protected obligation;
     (b) Both repairs individually enabled yet sequential execution fails without `PreservesEnabled`;
     (c) Final + intermediate valid yet violates a tight resource budget `B = 1` (while zero-cost succeeds). -/
@@ -510,6 +515,8 @@ namespace CountermodelPartialNotions
 
 def P_exc : Unit → Fin 3 → Prop := fun _ x => x = ⟨2, by decide⟩
 def Prot_exc : Fin 3 → Prop := fun x => x ≠ ⟨1, by decide⟩
+
+instance : DecidablePred Prot_exc := fun x => inferInstanceAs (Decidable (x ≠ ⟨1, by decide⟩))
 
 def r_exc : Bool → Fin 3 → Option (Fin 3)
   | false, _ => some ⟨1, by decide⟩
@@ -596,7 +603,8 @@ theorem exists_source_of_acyclic {ι : Type v} [Fintype ι] {R : ι → ι → P
   let chain : ℕ → {x : ι // x ∈ S} := fun k => Nat.iterate next k ⟨x₀, hx₀⟩
   have hchain_step : ∀ k : ℕ, R (chain (k + 1)).val (chain k).val := by
     intro k
-    change R (next (chain k)).val (chain k).val
+    have h : chain (k + 1) = next (chain k) := Function.iterate_succ_apply' next k _
+    rw [h]
     exact hnext_R (chain k)
   have hchain_trans : ∀ d k : ℕ, Relation.TransGen R (chain (k + d + 1)).val (chain k).val := by
     intro d
@@ -680,9 +688,9 @@ theorem applySeq_satisfies_of_topoOrder {X : Type u} {ι : Type v}
       have htopo_rest : IsTopoOrder (Invalidates P r) rest := fun u v c b hEq hb =>
         htopo (a :: u) v c b (by simp [hEq]) hb
       rcases List.mem_cons.mp hi with rfl | htail
-      · refine applySeq_preserves_of_all_preserve rest (r a x) ?_ (hloc a x)
+      · refine applySeq_preserves_of_all_preserve rest (r i x) ?_ (hloc i x)
         intro b hb
-        exact preserves_of_not_invalidates (htopo [] rest a b rfl hb)
+        exact preserves_of_not_invalidates (htopo [] rest i b rfl hb)
       · exact applySeq_satisfies_of_topoOrder hloc rest (r a x) htopo_rest i htail
 
 /-- Acyclic Ordering Theorem: for finite `ι`, locally valid total repairs with an acyclic
@@ -718,7 +726,7 @@ theorem applySeq_satisfies_of_reachable_preservation {X : Type u} {ι : Type v}
     rw [List.append_assoc, List.singleton_append, ← hsplit]
   rwa [hcat] at hfin
 
-/-- Countermodel showing acyclicity of `Invalidates` is NOT necessary for a universally
+/- Countermodel showing acyclicity of `Invalidates` is NOT necessary for a universally
     successful ordering: `Invalidates P r` has a 2-cycle `false ↔ true`, yet `[false, true]`
     establishes both obligations from EVERY state `x : Fin 4`. -/
 namespace CountermodelCycleYetSucceeds
@@ -731,6 +739,10 @@ def s3 : Fin 4 := ⟨3, by decide⟩
 def P : Bool → Fin 4 → Prop
   | false, x => x ≠ s2
   | true,  x => x ≠ s1
+
+instance : (b : Bool) → (x : Fin 4) → Decidable (P b x)
+  | false, x => inferInstanceAs (Decidable (x ≠ s2))
+  | true, x => inferInstanceAs (Decidable (x ≠ s1))
 
 def r : Bool → Fin 4 → Fin 4
   | false, x => if x = s2 then s1 else s0
@@ -754,7 +766,7 @@ theorem schedule_succeeds_universally (x : Fin 4) :
 
 end CountermodelCycleYetSucceeds
 
-/-- Countermodel for partial repairs: obligation-invalidation is empty (hence acyclic!),
+/- Countermodel for partial repairs: obligation-invalidation is empty (hence acyclic!),
     yet an enabledness-disabling 2-cycle prevents ANY complete ordering from succeeding.
     Correcting the premise requires acyclicity of `PartialInvalidates ∪ Disables`. -/
 namespace CountermodelAcyclicPartialDisabled
@@ -773,19 +785,19 @@ def r : Bool → Bool → Option Bool := CountermodelPartialNotions.r_dis
 theorem partial_locally_valid : PartialLocallyValid P r := by
   intro i x x' h
   cases i <;> cases x <;> simp [r, CountermodelPartialNotions.r_dis] at h
-  · rw [← h]; rfl
-  · rw [← h]; rfl
+  · exact h
+  · exact h
 
 theorem obligation_invalidation_acyclic : Acyclic (PartialInvalidates P r) := by
   intro i h
   have hempty : ∀ a b, ¬ PartialInvalidates P r a b := by
     rintro a b ⟨x, x', hrx, hx, hnot⟩
     cases a <;> cases x <;> simp [r, CountermodelPartialNotions.r_dis] at hrx
-    · exact hnot (by rw [← hrx]; rfl)
-    · exact hnot (by rw [← hrx]; rfl)
-  induction h with
+    · exact hnot hrx
+    · exact hnot hrx
+  cases h with
   | single h1 => exact hempty _ _ h1
-  | tail _ h2 _ => exact hempty _ _ h2
+  | tail _ h2 => exact hempty _ _ h2
 
 theorem disables_has_cycle : Disables r false true ∧ Disables r true false := by
   exact ⟨⟨false, true, rfl, rfl, by decide⟩, ⟨false, true, rfl, rfl, by decide⟩⟩
@@ -825,8 +837,7 @@ theorem exists_repeated_repair_of_wellFounded {X : Type u} {ι : Type v} {α : T
     (hWF : WellFounded Rel) (hprog : ProgressMeasure P r μ Rel) (x : X) :
     ∃ seq : List ι, SatisfiesAll P (applySeq r seq x) := by
   have hmain : ∀ a : α, ∀ y : X, μ y = a → ∃ seq : List ι, SatisfiesAll P (applySeq r seq y) := by
-    intro a
-    refine hWF.induction a ?_
+    refine fun a => hWF.induction (C := fun a => ∀ y : X, μ y = a → ∃ seq : List ι, SatisfiesAll P (applySeq r seq y)) a ?_
     intro a ih y hy
     rcases Classical.em (SatisfiesAll P y) with hsat | hnsat
     · exact ⟨[], hsat⟩
@@ -846,8 +857,7 @@ theorem no_infinite_violated_repair_chain {X : Type u} {ι : Type v} {α : Type 
         (∀ n : ℕ, ¬ P (f n) (states n)) := by
   rintro ⟨f, states, hstep, hviol⟩
   have hacc : ∀ a : α, ∀ n : ℕ, μ (states n) = a → False := by
-    intro a
-    refine hWF.induction a ?_
+    refine fun a => hWF.induction (C := fun a => ∀ n : ℕ, μ (states n) = a → False) a ?_
     intro a ih n hn
     have hrel : Rel (μ (states (n + 1))) a := by
       rw [hstep n, ← hn]
@@ -904,7 +914,7 @@ theorem repeatedRepairLoop_correct {X : Type u} {ι : Type v}
         obtain ⟨hsat, hlen⟩ := repeatedRepairLoop_correct U hU P r μ hprog fuel (r i x) hle'
         exact ⟨hsat, by simp only [List.length_cons]; omega⟩
 
-/-- Countermodel showing repeated repair under a strict `ℕ` progress measure succeeds
+/- Countermodel showing repeated repair under a strict `ℕ` progress measure succeeds
     where NO single-pass duplicate-free complete ordering succeeds (`[false, true]` and
     `[true, false]` both fail from `s3`, while `[false, true, false]` succeeds in 3 steps). -/
 namespace CountermodelRepeatedBeatsSinglePass

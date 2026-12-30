@@ -12,7 +12,7 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
     }
     let bytes = fs::read(input)?;
     let root = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../..")
+        .join("../../../..")
         .canonicalize()?;
     let output = evaluate_request(&bytes, &root, Duration::from_secs(25))?;
     if let Some(path) = expected {

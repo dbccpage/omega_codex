@@ -33,6 +33,12 @@ use std::time::Instant;
 
 const MODULE_CACHE_LIMIT: usize = 32_768;
 
+/// Heap held while one record is parsed and interned, as a multiple of its
+/// JSON line length. Measured 2026-12-30 on the Lean 4.35 core export
+/// (2.2 GB, 51,559 records): uncapped heap peak 2.62 GB at the 72.6 MB
+/// record = 36x; rounded up.
+const RECORD_HEAP_FACTOR: u64 = 40;
+
 /// The ingest command (application input; moved from `domain::ir_keys` in
 /// ALEPHIR_REFACTOR_006 because it names the database path).
 #[derive(Clone, Debug)]
@@ -96,6 +102,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let mut transactions_committed: usize = 0;
     let batch_size = cfg.batch_size.max(1);
     let mut line_idx: usize = 0;
+    // One spill (commit + drop the caches) is tried before a memory stop.
+    let mut spilled = false;
 
     // Every budget stop first commits the open batch, which holds only
     // declarations whose rows were completely written, so
@@ -143,8 +151,56 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                     input_bytes_read.saturating_add(n)
                 );
             }
+            LineRead::MemoryCap(partial) => {
+                if partial == 0 && !spilled {
+                    // Spill: make the open batch durable and drop the
+                    // caches, then retry this line once.
+                    if let Some(guard) = tx.take() {
+                        guard.commit()?;
+                        transactions_committed += 1;
+                    }
+                    tx_count = 0;
+                    key_row_cache = BoundedLru::new(KEY_CACHE_LIMIT);
+                    module_cache = BoundedLru::new(MODULE_CACHE_LIMIT);
+                    crate::infrastructure::memory_cap::release_free_memory();
+                    spilled = true;
+                    line_idx -= 1;
+                    continue;
+                }
+                budget_stop!(
+                    "max_memory",
+                    crate::infrastructure::memory_cap::cap_bytes().unwrap_or(0),
+                    total_expr_visits,
+                    input_bytes_read.saturating_add(partial)
+                );
+            }
             LineRead::Line(()) => {}
         }
+        // Admission for this record: if parsing it would cross the soft
+        // line, spill first (commit, drop caches, return freed pages). A
+        // single record may then use up to the hard line; if it still
+        // cannot fit, stop with everything before it committed (resume
+        // after raising the cap).
+        let need = (line_buf.len() as u64).saturating_mul(RECORD_HEAP_FACTOR);
+        if crate::infrastructure::memory_cap::would_exceed_soft(need) {
+            if let Some(guard) = tx.take() {
+                guard.commit()?;
+                transactions_committed += 1;
+            }
+            tx_count = 0;
+            key_row_cache = BoundedLru::new(KEY_CACHE_LIMIT);
+            module_cache = BoundedLru::new(MODULE_CACHE_LIMIT);
+            crate::infrastructure::memory_cap::release_free_memory();
+            if crate::infrastructure::memory_cap::would_exceed_hard(need) {
+                budget_stop!(
+                    "max_memory",
+                    crate::infrastructure::memory_cap::cap_bytes().unwrap_or(0),
+                    total_expr_visits,
+                    input_bytes_read.saturating_add(line_buf.len())
+                );
+            }
+        }
+        spilled = false;
         input_bytes_read = input_bytes_read.saturating_add(line_buf.len());
         hasher.update(&line_buf);
         if let Some(limit) = cfg.budget.max_input_bytes {

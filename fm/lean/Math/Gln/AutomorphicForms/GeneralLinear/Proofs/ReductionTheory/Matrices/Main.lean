@@ -1,0 +1,16 @@
+import Gln.AutomorphicForms.GeneralLinear.Proofs.ReductionTheory.Matrices.Assembly
+import Gln.AutomorphicForms.GeneralLinear.Proofs.ReductionTheory.Matrices.Subgroups
+import Gln.AutomorphicForms.GeneralLinear.Proofs.ReductionTheory.Matrices.UnipotentMatrices
+import Gln.AutomorphicForms.GeneralLinear.Proofs.ReductionTheory.Matrices.ColumnsBlocksConjugation
+import Gln.AutomorphicForms.GeneralLinear.Proofs.ReductionTheory.Matrices.BlockEmbedding
+import Gln.AutomorphicForms.GeneralLinear.Proofs.ReductionTheory.Matrices.ChangeOfRing
+
+noncomputable section
+namespace GeneralLinearForms.Proofs₂.ReductionMatrixProperties
+open GeneralLinearForms.ReductionTheory
+
+theorem main : St_mat :=
+  glue GeneralLinearForms.Proofs₂.ReductionMatrixSubgroups.main GeneralLinearForms.Proofs₂.ReductionUnipotentMatrices.main GeneralLinearForms.Proofs₂.ColumnsBlocksConjugation.main GeneralLinearForms.Proofs₂.MatrixBlockEmbedding.main
+    GeneralLinearForms.Proofs₂.MatrixChangeOfRing.main
+
+end GeneralLinearForms.Proofs₂.ReductionMatrixProperties

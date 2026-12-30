@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.UnipotentRadicalCohomology.GradedPolynomialResolutionStatement
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.UnipotentRadicalCohomology.GradedProductAnnihilationStatement
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.UnipotentRadicalCohomology.HochschildSerreStatements
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.UnipotentRadicalCohomology.KoszulEquivarianceStatements
+set_option autoImplicit false
+noncomputable section
+namespace ArtinAllFieldsProofs.P3_11
+
+def CutPolResG : Prop := HochschildSerreProduct → QuotientCohomologyAnnihilation → PolResG
+
+def ProductAnnihilationReduction : Prop := HochschildSerreProduct → PKillL → PKillR → GradedProductAnnihilation
+
+end ArtinAllFieldsProofs.P3_11

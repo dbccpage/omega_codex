@@ -74,10 +74,10 @@
     "N01",
     "N21"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "In ../../../../fm/lean/Math/Computation/ErasureCountingAndBarriers.lean (core-only Lean 4.33.0, 17 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): global pole negation flipVec is a fixed-point-free involution preserving AllMixed, yielding totalCountHead = 2 * halfCount, vanishing signed sums via DER-12901, mod-2 and sealed-interior mod-5 blindness countermodels, and fano_unsealed_interior_breaks_mod5 showing that touching an interior port can break mod-5 divisibility (7-report halfCount = 4 and 14-vertex strictly linear halfCount = 1). Scope: finite symmetry/modular barriers without settling OWE-51.",
-  "statement_sha256": "d37b40aabe3c9897f02cc142a107f627d9bebfaefee1c106ab0544439dfaf61d",
+  "statement_sha256": "ab4de2f0e23772140cc92a0bdb42640e5234e6f486ec4c933f2ad23e233de9f1",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [
     {
@@ -110,7 +110,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The fixed-point-free global flip pairs nonempty solutions and cancels antisymmetric sums. Sealed-interior fixtures agree modulo the stated moduli despite different satisfiability verdicts, while external interior contacts can break mod-5 divisibility.",
-    "reviewed_statement_sha256": "d37b40aabe3c9897f02cc142a107f627d9bebfaefee1c106ab0544439dfaf61d",
+    "reviewed_statement_sha256": "ab4de2f0e23772140cc92a0bdb42640e5234e6f486ec4c933f2ad23e233de9f1",
     "slug": "global-pole-flip-pairing-and-modular-count-blindness",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

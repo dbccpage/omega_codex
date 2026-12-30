@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.OpenGroupSplitting.Assembly.DeterminantOperator
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.OpenGroupSplitting.SenTransport.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.OpenGroupSplitting.BaseChange.Main
+
+
+namespace AbsoluteGrothendieck.SenSplittingMarkedGroup
+variable (p : ℕ) [Fact p.Prime]
+
+theorem senCommutesTwistedEquivariantMap_holds_atEveryPrime : SenCommutesTwistedEquivariantMapAtEveryPrime p := SenEquivariantTransport.senCommutes_of_derivationBaseChangeCompat_atEveryPrime p (SenConjugationTransport.ps_E_atEveryPrime)
+
+end AbsoluteGrothendieck.SenSplittingMarkedGroup

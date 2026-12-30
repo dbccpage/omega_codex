@@ -48,11 +48,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.ai.ascnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ai.ascnf.yaml
   md_path: omega_engine_normal_forms/nf.ai.ascnf.md
   svg_path: omega_engine_normal_forms/nf.ai.ascnf.svg
   proof_obligation_count: 1
-  sha256: b6fe00287af80ca80ab706ff4c0d12df9d501a8f0646041e148d85435ecc6778
+  sha256: 9e8e89ee94717c20cdea863a534320f8fe69a04f8ad856b158567a3947d87d9e
 - id: nf.bridge.wir_relvar
   name: WIR to Relvar Bridge Contract
   short_name: WIR-Relvar Bridge
@@ -65,11 +65,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.bridge.wir_relvar.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.bridge.wir_relvar.yaml
   md_path: omega_engine_normal_forms/nf.bridge.wir_relvar.md
   svg_path: omega_engine_normal_forms/nf.bridge.wir_relvar.svg
   proof_obligation_count: 1
-  sha256: ec7d913216a6378b0ba3aa5d1e65c1928287a8df33617194df451862bd7bd6f3
+  sha256: 170662a643acbcd8cabfabe64c718143cb45b730224ba7615433651117bb1050
 - id: nf.change.bqnf
   name: Boundary-Quotient Normal Form
   short_name: BQNF
@@ -82,11 +82,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.change.bqnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.change.bqnf.yaml
   md_path: omega_engine_normal_forms/nf.change.bqnf.md
   svg_path: omega_engine_normal_forms/nf.change.bqnf.svg
   proof_obligation_count: 2
-  sha256: f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451
+  sha256: 8c856352ddd265419229412696401c3b474e7c157920c1507279e8666ffdb623
 - id: nf.change.bqnf_fermion_sign
   name: Boundary-Quotient Normal Form Instance for the Fermion Sign Problem
   short_name: BQNF-FSIGN
@@ -133,11 +133,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.change.rational_quotient.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.change.rational_quotient.yaml
   md_path: omega_engine_normal_forms/nf.change.rational_quotient.md
   svg_path: omega_engine_normal_forms/nf.change.rational_quotient.svg
   proof_obligation_count: 0
-  sha256: d6d86273e2156bd4db38e1f3b6a7e0e8125bf7df71c17096106228f5fe668191
+  sha256: d2c274315ef24e0ea2aa1ef194bc80631ae072d74a72199de99e7f9d4bd63f4b
 - id: nf.change.sign_switching
   name: Binary graph sign switching section
   short_name: SIGN_SWITCHING
@@ -150,11 +150,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.change.sign_switching.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.change.sign_switching.yaml
   md_path: omega_engine_normal_forms/nf.change.sign_switching.md
   svg_path: omega_engine_normal_forms/nf.change.sign_switching.svg
   proof_obligation_count: 0
-  sha256: 669306a959b8c0351e24998f515093fb53a715be7b011ee461e6c76961de969a
+  sha256: a7934ac31bbd6f75d7b9cc3ae6228c573dc77e4c30fe770a6ed7cbcba76289ff
 - id: nf.classical.0nf
   name: Raw / Unnormalized Form
   short_name: 0NF
@@ -167,11 +167,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.0nf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.0nf.yaml
   md_path: omega_engine_normal_forms/nf.classical.0nf.md
   svg_path: omega_engine_normal_forms/nf.classical.0nf.svg
   proof_obligation_count: 0
-  sha256: 102a6c8f157d59a0e93bf7e585954c29f401778a9fba313d2d0c164bb7f2ba0e
+  sha256: 2d98d640ea74601dbb340111c473a73e960f3cc29e13977014ea77a60cd30a49
 - id: nf.classical.1nf
   name: Atomic Domain First Normal Form
   short_name: 1NF
@@ -184,11 +184,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.1nf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.1nf.yaml
   md_path: omega_engine_normal_forms/nf.classical.1nf.md
   svg_path: omega_engine_normal_forms/nf.classical.1nf.svg
   proof_obligation_count: 1
-  sha256: 69eb5a893fac9cc95b4a775e4977df6a3cba3e7083052187102ac040c2a1a170
+  sha256: 9aa16f49a05608b4f4ad4a361b0b89a32851195e1a4789b6e17253332c7260eb
 - id: nf.classical.2nf
   name: Full Functional Dependency Second Normal Form
   short_name: 2NF
@@ -201,11 +201,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.2nf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.2nf.yaml
   md_path: omega_engine_normal_forms/nf.classical.2nf.md
   svg_path: omega_engine_normal_forms/nf.classical.2nf.svg
   proof_obligation_count: 1
-  sha256: 14645ca2ef5a5fc70befd0736c15ffffa5ecf25c467545bde2097665dc8a8c93
+  sha256: 355cbda127b5f12b376dcac41ca18f6dbdfb0aa91dfc1dafd4da5193819b4dc8
 - id: nf.classical.3nf
   name: Third Normal Form
   short_name: 3NF
@@ -218,11 +218,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.3nf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.3nf.yaml
   md_path: omega_engine_normal_forms/nf.classical.3nf.md
   svg_path: omega_engine_normal_forms/nf.classical.3nf.svg
   proof_obligation_count: 1
-  sha256: ac77c49bb812ab75af1a64b3a1bba7ef9af41055ac2ccd2c0212a188040be866
+  sha256: 40cefc0661212b7db20a3547f1b554dccf0ba787402af577a80e59757344d336
 - id: nf.classical.4nf
   name: Multivalued Dependency Fourth Normal Form
   short_name: 4NF
@@ -235,11 +235,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.4nf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.4nf.yaml
   md_path: omega_engine_normal_forms/nf.classical.4nf.md
   svg_path: omega_engine_normal_forms/nf.classical.4nf.svg
   proof_obligation_count: 1
-  sha256: 6a8c48bbc0fc838860a6c4e0f5414a29650f6adbcb0e57dd4f3221bf60ce5496
+  sha256: e1014fb230850913f0cf8ead5d0ecc63bd09e99dd4ea8a752368e93a0eadd10e
 - id: nf.classical.5nf
   name: Project-Join Normal Form / Fifth Normal Form
   short_name: 5NF
@@ -252,11 +252,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.5nf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.5nf.yaml
   md_path: omega_engine_normal_forms/nf.classical.5nf.md
   svg_path: omega_engine_normal_forms/nf.classical.5nf.svg
   proof_obligation_count: 1
-  sha256: 4228db4a7081412018f5d1048afa6e5973d31643d0a8ba732d4c842a10c3764f
+  sha256: bf763809b3dbe5b7abd2c8c6fe85a7abe415c52e3ac62df32c301ef1c6dedf39
 - id: nf.classical.6nf
   name: Sixth Normal Form
   short_name: 6NF
@@ -269,11 +269,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.6nf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.6nf.yaml
   md_path: omega_engine_normal_forms/nf.classical.6nf.md
   svg_path: omega_engine_normal_forms/nf.classical.6nf.svg
   proof_obligation_count: 1
-  sha256: b2b99b3891e0cd9363fddc4a7e7e23c9403f3f88478a1e6cf5cd856160ee62d8
+  sha256: 859d78224bd57755337f1ea732c687bb9605bac32264e9b44a490b796dee4fd4
 - id: nf.classical.bcnf
   name: Boyce-Codd Normal Form
   short_name: BCNF
@@ -286,11 +286,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.bcnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.bcnf.yaml
   md_path: omega_engine_normal_forms/nf.classical.bcnf.md
   svg_path: omega_engine_normal_forms/nf.classical.bcnf.svg
   proof_obligation_count: 1
-  sha256: 21af08d54b5ffbfe8cc133d3b5c77cc449a1a5fbb0bdf11297b9f258459d9912
+  sha256: e65b012d6fecd4cc342b6ec5cb45f2b34e1e3a6d79d764569d80daeacd67873c
 - id: nf.classical.dknf
   name: Domain-Key Normal Form
   short_name: DKNF
@@ -303,11 +303,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.dknf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.dknf.yaml
   md_path: omega_engine_normal_forms/nf.classical.dknf.md
   svg_path: omega_engine_normal_forms/nf.classical.dknf.svg
   proof_obligation_count: 1
-  sha256: d64ff4d2511da923a7803046d0b178d0884ad8eb249c8c24988536ad2d53b55e
+  sha256: 4ca0a066f3f78fd1a9761b14d79f403d6bc7e1842d13036488c18be6185893dc
 - id: nf.classical.eknf
   name: Elementary Key Normal Form
   short_name: EKNF
@@ -320,11 +320,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.eknf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.eknf.yaml
   md_path: omega_engine_normal_forms/nf.classical.eknf.md
   svg_path: omega_engine_normal_forms/nf.classical.eknf.svg
   proof_obligation_count: 1
-  sha256: 36500f1d58decebb533532a94ed87abafdc756830b7e128b1cb3fac4e6dad808
+  sha256: 915b767e3f3fc87770931cd14cf4f33908c62e3ea3f435a52d018de053a1cd29
 - id: nf.classical.etnf
   name: Essential Tuple Normal Form
   short_name: ETNF
@@ -337,11 +337,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.etnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.etnf.yaml
   md_path: omega_engine_normal_forms/nf.classical.etnf.md
   svg_path: omega_engine_normal_forms/nf.classical.etnf.svg
   proof_obligation_count: 1
-  sha256: 4f781fac968f2da49961ac589470adddf68b3b5bbc64aa78b789fbb58ea06609
+  sha256: 28d212f4bae6200d7ba82c85b3d92ea3d3fd077d99db2d4b372466695b32d6aa
 - id: nf.classical.nf2
   name: Non-First Normal Form Nested Relation Form
   short_name: NF2
@@ -354,11 +354,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.nf2.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.nf2.yaml
   md_path: omega_engine_normal_forms/nf.classical.nf2.md
   svg_path: omega_engine_normal_forms/nf.classical.nf2.svg
   proof_obligation_count: 1
-  sha256: 841ed95a49d2038f0f1c2d0420e4545b6a9a2a57c37acbbd91fa2862a124ba4b
+  sha256: 083dd18a8faf7ba93753287254e6ed843162c117c3e42096e3e7e586c1a531c8
 - id: nf.classical.rfnf
   name: Redundancy-Free Normal Form / Key-Component Normal Form
   short_name: RFNF
@@ -371,11 +371,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.rfnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.rfnf.yaml
   md_path: omega_engine_normal_forms/nf.classical.rfnf.md
   svg_path: omega_engine_normal_forms/nf.classical.rfnf.svg
   proof_obligation_count: 0
-  sha256: b3e7f32fb04777255ef627bfdd9145695d60e17bd22e2be3bd9b183401c73fcb
+  sha256: f0f1ecfe1d1bb83c7f7a3ce063b204201f2ba3763deff74a7d75afb568318f1a
 - id: nf.classical.sknf
   name: Superkey Normal Form / Fifth Normal Form Restricted
   short_name: SKNF
@@ -388,11 +388,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: true
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.classical.sknf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.classical.sknf.yaml
   md_path: omega_engine_normal_forms/nf.classical.sknf.md
   svg_path: omega_engine_normal_forms/nf.classical.sknf.svg
   proof_obligation_count: 0
-  sha256: 95ee4abe526c840f52f2b0885af3f126c6c447285b46bc32e9c4aa7bd3fecf46
+  sha256: 7e300612ef91dde6117048859a4d0ac39745f1de7da0bbf5e2d1bf3f510d3666
 - id: nf.cochain.dhnf
   name: Discrete Hodge Normal Form
   short_name: DHNF
@@ -405,11 +405,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.cochain.dhnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.cochain.dhnf.yaml
   md_path: omega_engine_normal_forms/nf.cochain.dhnf.md
   svg_path: omega_engine_normal_forms/nf.cochain.dhnf.svg
   proof_obligation_count: 0
-  sha256: f7f8b00de93a2b48423fdfa82729ce39df9b3097dec7bd9993d8ade1cc039e93
+  sha256: ac289e594bb9d74869fc42979122475ece0f5228a852225f29d9e37950db3383
   flat_yaml_path: normal_forms/nf.cochain.dhnf.yaml
   flat_yaml_sha256: ac289e594bb9d74869fc42979122475ece0f5228a852225f29d9e37950db3383
   contract_kind: form_contract
@@ -426,11 +426,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.coda.eqnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.coda.eqnf.yaml
   md_path: omega_engine_normal_forms/nf.coda.eqnf.md
   svg_path: omega_engine_normal_forms/nf.coda.eqnf.svg
   proof_obligation_count: 1
-  sha256: 11c595f44694d4fad182638f632132e261247d6e8c30adf1bc723f7de964175e
+  sha256: ecbf3e5641bd52a56ed6905b1c5efbffb86ee311c57a40a04366458892bed59d
   flat_yaml_path: normal_forms/nf.coda.eqnf.yaml
   flat_yaml_sha256: ecbf3e5641bd52a56ed6905b1c5efbffb86ee311c57a40a04366458892bed59d
   contract_kind: form_contract
@@ -447,11 +447,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.coda.gbqnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.coda.gbqnf.yaml
   md_path: omega_engine_normal_forms/nf.coda.gbqnf.md
   svg_path: omega_engine_normal_forms/nf.coda.gbqnf.svg
   proof_obligation_count: 2
-  sha256: 5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725
+  sha256: 5ab09b8ed1b9a2ad59b7917c81e14cb05dcaaccee6af07fef86ef27bddad28b7
   flat_yaml_path: normal_forms/nf.coda.gbqnf.yaml
   flat_yaml_sha256: 5ab09b8ed1b9a2ad59b7917c81e14cb05dcaaccee6af07fef86ef27bddad28b7
   contract_kind: form_contract
@@ -468,11 +468,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.coda.mur_transport.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.coda.mur_transport.yaml
   md_path: omega_engine_normal_forms/nf.coda.mur_transport.md
   svg_path: omega_engine_normal_forms/nf.coda.mur_transport.svg
   proof_obligation_count: 0
-  sha256: e1b7b5480cb0a328445fb75cdbf02d6eaff603f027b9e8d269778264d351e805
+  sha256: 2b88327f4fb052d36178edd91c1fbc6c820eda928da6fa39e06b1ef88c530452
   flat_yaml_path: normal_forms/nf.coda.mur_transport.yaml
   flat_yaml_sha256: 2b88327f4fb052d36178edd91c1fbc6c820eda928da6fa39e06b1ef88c530452
   contract_kind: transformation_contract
@@ -489,11 +489,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.coda.tsnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.coda.tsnf.yaml
   md_path: omega_engine_normal_forms/nf.coda.tsnf.md
   svg_path: omega_engine_normal_forms/nf.coda.tsnf.svg
   proof_obligation_count: 2
-  sha256: 258198b224be21d9f13a4b5b1639161553441f11119ab474aeab0b795beccfa6
+  sha256: 00a9b685dde4f418f1dbc103bd4fc818141e8740d1c8d8a626f7d1d571e00b60
   flat_yaml_path: normal_forms/nf.coda.tsnf.yaml
   flat_yaml_sha256: 00a9b685dde4f418f1dbc103bd4fc818141e8740d1c8d8a626f7d1d571e00b60
   contract_kind: form_contract
@@ -545,11 +545,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.ddc.context_boundary.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ddc.context_boundary.yaml
   md_path: omega_engine_normal_forms/nf.ddc.context_boundary.md
   svg_path: omega_engine_normal_forms/nf.ddc.context_boundary.svg
   proof_obligation_count: 0
-  sha256: 333356e2531ee43530a28fab9aaa92db346df5813ff5aa765437c7c45f50707d
+  sha256: 6a645473fc3eb2801e66f1ddba3a6490e442e14d37a14d7631b5dfcb9ad188cc
   flat_yaml_path: normal_forms/nf.ddc.context_boundary.yaml
   flat_yaml_sha256: 6a645473fc3eb2801e66f1ddba3a6490e442e14d37a14d7631b5dfcb9ad188cc
   contract_kind: form_contract
@@ -566,11 +566,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.ddc.dual_witness.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ddc.dual_witness.yaml
   md_path: omega_engine_normal_forms/nf.ddc.dual_witness.md
   svg_path: omega_engine_normal_forms/nf.ddc.dual_witness.svg
   proof_obligation_count: 0
-  sha256: d2c9f0bea03c9ed0fe125e2d1fe83d073ba5f2e9190e9572084c3b1ef8a4eb44
+  sha256: df72be394017765e093218c2c46e354f6036a8383a920a9a538b0eee9a1b0daa
   flat_yaml_path: normal_forms/nf.ddc.dual_witness.yaml
   flat_yaml_sha256: df72be394017765e093218c2c46e354f6036a8383a920a9a538b0eee9a1b0daa
   contract_kind: evidence_contract
@@ -587,11 +587,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.ddc.hodge_canonical.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ddc.hodge_canonical.yaml
   md_path: omega_engine_normal_forms/nf.ddc.hodge_canonical.md
   svg_path: omega_engine_normal_forms/nf.ddc.hodge_canonical.svg
   proof_obligation_count: 0
-  sha256: 1184c51b61f7ae46a34917b6f30a873a836b4e5f5012f23ffcf6db0d21ad1e42
+  sha256: 02177edc7db568e37cdb29a81adef7392961f8eaab177ab4ba1554756f87e344
   flat_yaml_path: normal_forms/nf.ddc.hodge_canonical.yaml
   flat_yaml_sha256: 02177edc7db568e37cdb29a81adef7392961f8eaab177ab4ba1554756f87e344
   contract_kind: form_contract
@@ -608,11 +608,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.ddc.lift_ledger.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ddc.lift_ledger.yaml
   md_path: omega_engine_normal_forms/nf.ddc.lift_ledger.md
   svg_path: omega_engine_normal_forms/nf.ddc.lift_ledger.svg
   proof_obligation_count: 0
-  sha256: 127b32a1baf762a4dd919d4c4c3a7476a3b4eee3e1079b7430b13e47f40f6aa1
+  sha256: 97e22a7e41a11c9d98b0eaea274fc8f494267b67af3632c1d16b3ac380ee9283
   flat_yaml_path: normal_forms/nf.ddc.lift_ledger.yaml
   flat_yaml_sha256: 97e22a7e41a11c9d98b0eaea274fc8f494267b67af3632c1d16b3ac380ee9283
   contract_kind: transformation_contract
@@ -629,11 +629,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.ddc.loss_ledger.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ddc.loss_ledger.yaml
   md_path: omega_engine_normal_forms/nf.ddc.loss_ledger.md
   svg_path: omega_engine_normal_forms/nf.ddc.loss_ledger.svg
   proof_obligation_count: 0
-  sha256: 6cb4649cf83e27617f9e8323d3395253c3667d8e5e549be13d5bce1e2781514f
+  sha256: 3044c690f7da1c16ff10907e2c147edf58f82e279edc158e8fafaf06ee19803e
   flat_yaml_path: normal_forms/nf.ddc.loss_ledger.yaml
   flat_yaml_sha256: 3044c690f7da1c16ff10907e2c147edf58f82e279edc158e8fafaf06ee19803e
   contract_kind: transformation_contract
@@ -650,11 +650,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.ddc.refusal_receipt.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ddc.refusal_receipt.yaml
   md_path: omega_engine_normal_forms/nf.ddc.refusal_receipt.md
   svg_path: omega_engine_normal_forms/nf.ddc.refusal_receipt.svg
   proof_obligation_count: 0
-  sha256: 57acf869dc7268067a59ca001572cfa4d5a3e25f5a19b24853786de733a0ae37
+  sha256: 9323c08158433a9ea392f72a5ea03e0fd7bacd9d3a5932508c09c11d35b2ddad
   flat_yaml_path: normal_forms/nf.ddc.refusal_receipt.yaml
   flat_yaml_sha256: 9323c08158433a9ea392f72a5ea03e0fd7bacd9d3a5932508c09c11d35b2ddad
   contract_kind: evidence_contract
@@ -671,11 +671,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.ddc.terminal_partition.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ddc.terminal_partition.yaml
   md_path: omega_engine_normal_forms/nf.ddc.terminal_partition.md
   svg_path: omega_engine_normal_forms/nf.ddc.terminal_partition.svg
   proof_obligation_count: 0
-  sha256: 305aa79f8a22c6640891b07d33d37b3834e6fd7ec8f39842ff18be4bd4c2b487
+  sha256: ac683d93ea52c874af753e256f98e908686272dd87ca3ce5325ba1d812ab9b84
   flat_yaml_path: normal_forms/nf.ddc.terminal_partition.yaml
   flat_yaml_sha256: ac683d93ea52c874af753e256f98e908686272dd87ca3ce5325ba1d812ab9b84
   contract_kind: form_contract
@@ -692,11 +692,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.ddc.trace_merkle.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ddc.trace_merkle.yaml
   md_path: omega_engine_normal_forms/nf.ddc.trace_merkle.md
   svg_path: omega_engine_normal_forms/nf.ddc.trace_merkle.svg
   proof_obligation_count: 0
-  sha256: 73d7be301c7c62cc69c78f5ffa13c3f183496656dd4a136de2ad0a03ba024e34
+  sha256: 87d12f1891b162e9a57b05d5de379fcc800de7e6be682709eb946924f84ccb96
   flat_yaml_path: normal_forms/nf.ddc.trace_merkle.yaml
   flat_yaml_sha256: 87d12f1891b162e9a57b05d5de379fcc800de7e6be682709eb946924f84ccb96
   contract_kind: form_contract
@@ -713,11 +713,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.aonf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.aonf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.aonf.md
   svg_path: omega_engine_normal_forms/nf.derivation.aonf.svg
   proof_obligation_count: 5
-  sha256: 8377bd3c904f665b018531d029c166e7b222a1a37c68dd0c840638d6a2cb96be
+  sha256: 6aa120cbf710b27539ffd75ff7d05afc39026b3769e2035bddcb713de92fca62
   flat_yaml_path: normal_forms/nf.derivation.aonf.yaml
   flat_yaml_sha256: 6aa120cbf710b27539ffd75ff7d05afc39026b3769e2035bddcb713de92fca62
   contract_kind: form_contract
@@ -734,11 +734,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.apnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.apnf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.apnf.md
   svg_path: omega_engine_normal_forms/nf.derivation.apnf.svg
   proof_obligation_count: 2
-  sha256: fb00664ee3db10faeaf93e0220deab6c3a7e83d7b591b85f7478ddb88e65cbc2
+  sha256: ab2017e6c0254a1c37e2c814d87e54d34860ca8f309ca7ba5d4291eeaca1f2ab
   flat_yaml_path: normal_forms/nf.derivation.apnf.yaml
   flat_yaml_sha256: ab2017e6c0254a1c37e2c814d87e54d34860ca8f309ca7ba5d4291eeaca1f2ab
   contract_kind: form_contract
@@ -755,11 +755,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.ignf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.ignf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.ignf.md
   svg_path: omega_engine_normal_forms/nf.derivation.ignf.svg
   proof_obligation_count: 0
-  sha256: 5e44a88b14711ac4785f12c4e110ae7f88057221cc46f5385c5ebc9b35b90d9e
+  sha256: e17a25151ead97affd23de0ecf32eb4a2fd0c0f9516d92cd9665bc69644b565e
   flat_yaml_path: normal_forms/nf.derivation.ignf.yaml
   flat_yaml_sha256: e17a25151ead97affd23de0ecf32eb4a2fd0c0f9516d92cd9665bc69644b565e
   contract_kind: form_contract
@@ -776,11 +776,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.irnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.irnf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.irnf.md
   svg_path: omega_engine_normal_forms/nf.derivation.irnf.svg
   proof_obligation_count: 0
-  sha256: dbd3671e7b50a6a421306bbfc8aa2c81cb83dacf04e1a2e98fe2daa8e5ddfd95
+  sha256: b5903c3ae5e5489d9897c5512c5fdad7985a404edeff56ab2b66e469de1e34ab
   flat_yaml_path: normal_forms/nf.derivation.irnf.yaml
   flat_yaml_sha256: b5903c3ae5e5489d9897c5512c5fdad7985a404edeff56ab2b66e469de1e34ab
   contract_kind: form_contract
@@ -797,11 +797,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.lsnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.lsnf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.lsnf.md
   svg_path: omega_engine_normal_forms/nf.derivation.lsnf.svg
   proof_obligation_count: 0
-  sha256: 9f2bd5e6bb8ee91247626b1c7bb638fded7a184c6291b4b0b3e505843bb553b6
+  sha256: 88d035957ddb81164f7627166c4c93aeeee3c696519dd35a7ce69f5a2e21e265
   flat_yaml_path: normal_forms/nf.derivation.lsnf.yaml
   flat_yaml_sha256: 88d035957ddb81164f7627166c4c93aeeee3c696519dd35a7ce69f5a2e21e265
   contract_kind: form_contract
@@ -818,11 +818,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.obnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.obnf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.obnf.md
   svg_path: omega_engine_normal_forms/nf.derivation.obnf.svg
   proof_obligation_count: 2
-  sha256: 1b45675af3eeecf88ba638754507bdcf178c2352e7f97ef540160b3ce5c3108e
+  sha256: 2ac3aa1304b6590f63cc3db32c0e41e7355a4a90f5a92301134f05be08680e4f
   flat_yaml_path: normal_forms/nf.derivation.obnf.yaml
   flat_yaml_sha256: 2ac3aa1304b6590f63cc3db32c0e41e7355a4a90f5a92301134f05be08680e4f
   contract_kind: form_contract
@@ -839,11 +839,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.pdnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.pdnf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.pdnf.md
   svg_path: omega_engine_normal_forms/nf.derivation.pdnf.svg
   proof_obligation_count: 6
-  sha256: 8970da903b8504d18b06c7b6dc87dcd0833efb68530ab1ae834c5f2c168abb9e
+  sha256: dd07f47d7aac1ae163e5362d487203f44c2d729957d182ce3a4d7b2933d5b17b
   flat_yaml_path: normal_forms/nf.derivation.pdnf.yaml
   flat_yaml_sha256: dd07f47d7aac1ae163e5362d487203f44c2d729957d182ce3a4d7b2933d5b17b
   contract_kind: form_contract
@@ -860,11 +860,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.rpnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.rpnf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.rpnf.md
   svg_path: omega_engine_normal_forms/nf.derivation.rpnf.svg
   proof_obligation_count: 3
-  sha256: 9963dca8a01c7a92c5a22035a1412fc20f650461a7dad4d1c2101e7732e1c99b
+  sha256: 855e600658aecb3245305e0795ae5b8ba47c2586e4f49db22b65f918657f8fed
   flat_yaml_path: normal_forms/nf.derivation.rpnf.yaml
   flat_yaml_sha256: 855e600658aecb3245305e0795ae5b8ba47c2586e4f49db22b65f918657f8fed
   contract_kind: form_contract
@@ -881,11 +881,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.scnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.scnf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.scnf.md
   svg_path: omega_engine_normal_forms/nf.derivation.scnf.svg
   proof_obligation_count: 4
-  sha256: d2a36fa81795e637df65a215407b1ce6f0bbd6b93ba3419dae830e24ab542480
+  sha256: 92b9a8003528e35b86682115aa1755bb126aba4a568ed05d18cc1ab545110a8f
   flat_yaml_path: normal_forms/nf.derivation.scnf.yaml
   flat_yaml_sha256: 92b9a8003528e35b86682115aa1755bb126aba4a568ed05d18cc1ab545110a8f
   contract_kind: form_contract
@@ -902,11 +902,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.derivation.sernf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.derivation.sernf.yaml
   md_path: omega_engine_normal_forms/nf.derivation.sernf.md
   svg_path: omega_engine_normal_forms/nf.derivation.sernf.svg
   proof_obligation_count: 1
-  sha256: ee0b2cd28efd382d27ef107e3e7b2da00bedb15cced7687adff2f075699aa4c0
+  sha256: c67d119a965cffdd3c72ddd03f4133b19d834b4c6f1e81cc5491b6ac098e93a7
   flat_yaml_path: normal_forms/nf.derivation.sernf.yaml
   flat_yaml_sha256: c67d119a965cffdd3c72ddd03f4133b19d834b4c6f1e81cc5491b6ac098e93a7
   contract_kind: form_contract
@@ -923,11 +923,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.authority.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.authority.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.authority.md
   svg_path: omega_engine_normal_forms/nf.epistemic.authority.svg
   proof_obligation_count: 0
-  sha256: 4ea072bef51960a2ebe5c7eb67e3f17a5b2cc41ab05e6c2b1a4540a54d5c20a9
+  sha256: fa1ab4bb42e1f6810299ae7e90e9b23d95f220d3b789ae48002462142990a640
   flat_yaml_path: normal_forms/nf.epistemic.authority.yaml
   flat_yaml_sha256: fa1ab4bb42e1f6810299ae7e90e9b23d95f220d3b789ae48002462142990a640
   contract_kind: authority_contract
@@ -944,11 +944,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.cnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.cnf.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.cnf.md
   svg_path: omega_engine_normal_forms/nf.epistemic.cnf.svg
   proof_obligation_count: 0
-  sha256: 87a95f64587c2802695130e60310c411a4d55faa264263addba74ed389a7f250
+  sha256: 1fb5cf66265fc11dd40a3e1099cbcaa2aa5e9a3958fa301e533c2bb3350d6aa9
   flat_yaml_path: normal_forms/nf.epistemic.cnf.yaml
   flat_yaml_sha256: 1fb5cf66265fc11dd40a3e1099cbcaa2aa5e9a3958fa301e533c2bb3350d6aa9
   contract_kind: form_contract
@@ -965,11 +965,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.efnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.efnf.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.efnf.md
   svg_path: omega_engine_normal_forms/nf.epistemic.efnf.svg
   proof_obligation_count: 0
-  sha256: e8a9f8cb61efbcb0b7694c6da6bcb869ab2aa788843c9864f28623847462ee52
+  sha256: f6c00c60bb42aa08429102c228619d796f6b8fc811ecd6754dbc6b2e0b352ca1
   flat_yaml_path: normal_forms/nf.epistemic.efnf.yaml
   flat_yaml_sha256: f6c00c60bb42aa08429102c228619d796f6b8fc811ecd6754dbc6b2e0b352ca1
   contract_kind: form_contract
@@ -986,11 +986,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.enf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.enf.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.enf.md
   svg_path: omega_engine_normal_forms/nf.epistemic.enf.svg
   proof_obligation_count: 0
-  sha256: 3e185e23c6ca23d9ac10a2ceb4231bb5e89c45727b36ec34f4d23484e22b48e0
+  sha256: 3ef5138b00bf38ae2b9d9b07aca6c2e947cba8911963da3c5359dd3ca9e06e7b
   flat_yaml_path: normal_forms/nf.epistemic.enf.yaml
   flat_yaml_sha256: 3ef5138b00bf38ae2b9d9b07aca6c2e947cba8911963da3c5359dd3ca9e06e7b
   contract_kind: form_contract
@@ -1007,11 +1007,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.freshness.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.freshness.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.freshness.md
   svg_path: omega_engine_normal_forms/nf.epistemic.freshness.svg
   proof_obligation_count: 0
-  sha256: bb6e4d6b29f3850cef40ebaff7827c63255cef3dfa3cad821814747c02e5e0fa
+  sha256: 4b6a024a16d471fa28533adf9024db5e1a460c4fae695c804f58525863983675
   flat_yaml_path: normal_forms/nf.epistemic.freshness.yaml
   flat_yaml_sha256: 4b6a024a16d471fa28533adf9024db5e1a460c4fae695c804f58525863983675
   contract_kind: form_contract
@@ -1045,13 +1045,13 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.nar_nf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.nar_nf.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.nar_nf.md
   svg_path: omega_engine_normal_forms/nf.epistemic.nar_nf.svg
   proof_obligation_count: 1
-  sha256: 791b83b265df928cea444c1b9d5583065e1cd63a30855ae0be8cee8d50bc2d80
+  sha256: 50bf6c31241a3f5f7e6a35d87a8bc64ad5f1a875fcee743803e0b062daed3d31
   flat_yaml_path: normal_forms/nf.epistemic.nar_nf.yaml
-  flat_yaml_sha256: 6c3ad2a3c4ebe940a1c6160a02d351364d32f14072bcfb1156995db85361f360
+  flat_yaml_sha256: 50bf6c31241a3f5f7e6a35d87a8bc64ad5f1a875fcee743803e0b062daed3d31
   contract_kind: form_contract
   hierarchy_level: form
 - id: nf.epistemic.observer
@@ -1066,11 +1066,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.observer.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.observer.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.observer.md
   svg_path: omega_engine_normal_forms/nf.epistemic.observer.svg
   proof_obligation_count: 0
-  sha256: 9c01f6b3c9a7a93908f3110f22048c88f529ecc07126df4ab5f8bc8bde2c6800
+  sha256: 8c59e0ad7e54cb45abe356c568997f3d495e16e6a8a3b3a8ba0a931f95bb5bcf
   flat_yaml_path: normal_forms/nf.epistemic.observer.yaml
   flat_yaml_sha256: 8c59e0ad7e54cb45abe356c568997f3d495e16e6a8a3b3a8ba0a931f95bb5bcf
   contract_kind: form_contract
@@ -1087,11 +1087,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.odnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.odnf.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.odnf.md
   svg_path: omega_engine_normal_forms/nf.epistemic.odnf.svg
   proof_obligation_count: 0
-  sha256: a5a763f3d072f9e5d78c54ef208d3d729da45ced548f3a09548f8628caeef8c1
+  sha256: 0430ca613ecce7f5c39c11a85bf0e976f43ea5955e0cb5a7e9aadf95e24a57d8
   flat_yaml_path: normal_forms/nf.epistemic.odnf.yaml
   flat_yaml_sha256: 0430ca613ecce7f5c39c11a85bf0e976f43ea5955e0cb5a7e9aadf95e24a57d8
   contract_kind: form_contract
@@ -1108,11 +1108,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.onf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.onf.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.onf.md
   svg_path: omega_engine_normal_forms/nf.epistemic.onf.svg
   proof_obligation_count: 0
-  sha256: 7f6328b155096dc211b71e26056903f524e63f77981bd84e4894fcc3b68be366
+  sha256: 629ced95dd76b67989bdc409814a32fd64438b9fcc3323231d73c2bb43747c96
   flat_yaml_path: normal_forms/nf.epistemic.onf.yaml
   flat_yaml_sha256: 629ced95dd76b67989bdc409814a32fd64438b9fcc3323231d73c2bb43747c96
   contract_kind: form_contract
@@ -1129,11 +1129,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.pvnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.pvnf.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.pvnf.md
   svg_path: omega_engine_normal_forms/nf.epistemic.pvnf.svg
   proof_obligation_count: 0
-  sha256: abd5d9fe5e0dd82c71449f5bd71c2671ea9639ded9f99f509faffce3fb758432
+  sha256: 04b1cf0f6972edb6aab1ee40256d7a7eb956e6f8eb5939ebe8652ea00ad09429
   flat_yaml_path: normal_forms/nf.epistemic.pvnf.yaml
   flat_yaml_sha256: 04b1cf0f6972edb6aab1ee40256d7a7eb956e6f8eb5939ebe8652ea00ad09429
   contract_kind: form_contract
@@ -1184,11 +1184,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.epistemic.state.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.epistemic.state.yaml
   md_path: omega_engine_normal_forms/nf.epistemic.state.md
   svg_path: omega_engine_normal_forms/nf.epistemic.state.svg
   proof_obligation_count: 0
-  sha256: 61f7252e2c9d4e66b2eeedabc47b68911c7287c33473be4ecb7bb6b46f1bc87f
+  sha256: 4058b03ca99f3f5b5719a968aaa0f477b330490a86c5a04c8049f7b48dc9e1a8
   flat_yaml_path: normal_forms/nf.epistemic.state.yaml
   flat_yaml_sha256: 4058b03ca99f3f5b5719a968aaa0f477b330490a86c5a04c8049f7b48dc9e1a8
   contract_kind: form_contract
@@ -1222,11 +1222,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.evidence.certificate.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.evidence.certificate.yaml
   md_path: omega_engine_normal_forms/nf.evidence.certificate.md
   svg_path: omega_engine_normal_forms/nf.evidence.certificate.svg
   proof_obligation_count: 0
-  sha256: 55e6405a213b82f538585a60e1b36e092129d0e5b8abf0b1c691e477784c67a0
+  sha256: f76a3dbd1195adf576fba546c21ecdb8dc2ccc23f8a91d659ed815de400b4a5f
   flat_yaml_path: normal_forms/nf.evidence.certificate.yaml
   flat_yaml_sha256: f76a3dbd1195adf576fba546c21ecdb8dc2ccc23f8a91d659ed815de400b4a5f
   contract_kind: evidence_contract
@@ -1243,11 +1243,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.evidence.ddanf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.evidence.ddanf.yaml
   md_path: omega_engine_normal_forms/nf.evidence.ddanf.md
   svg_path: omega_engine_normal_forms/nf.evidence.ddanf.svg
   proof_obligation_count: 0
-  sha256: ec7dd2e1213c77920eda0efb94c4bc8eb76ef24204fa423c0e0297bdfa47a3f2
+  sha256: b481f9beb816e7ee413bc04370872ded1e10e98ca23df491131c6a1f49a51a56
   flat_yaml_path: normal_forms/nf.evidence.ddanf.yaml
   flat_yaml_sha256: b481f9beb816e7ee413bc04370872ded1e10e98ca23df491131c6a1f49a51a56
   contract_kind: evidence_contract
@@ -1264,11 +1264,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.evidence.loss_ledger.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.evidence.loss_ledger.yaml
   md_path: omega_engine_normal_forms/nf.evidence.loss_ledger.md
   svg_path: omega_engine_normal_forms/nf.evidence.loss_ledger.svg
   proof_obligation_count: 0
-  sha256: a3796c11cf4fa725c9aa17e9dbd29e819245581c28f3d3a133898af343c31153
+  sha256: 3ce76995b518f22499a51cb792d7d0432a74c28f8a2fd729643ef160a3817650
   flat_yaml_path: normal_forms/nf.evidence.loss_ledger.yaml
   flat_yaml_sha256: 3ce76995b518f22499a51cb792d7d0432a74c28f8a2fd729643ef160a3817650
   contract_kind: evidence_contract
@@ -1285,11 +1285,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.evidence.provenance.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.evidence.provenance.yaml
   md_path: omega_engine_normal_forms/nf.evidence.provenance.md
   svg_path: omega_engine_normal_forms/nf.evidence.provenance.svg
   proof_obligation_count: 0
-  sha256: 706b4101b36b0eda11e6a7b9f186549297c05d8a88b4a8dc2154bd8d7ab7b9a2
+  sha256: c6c7d5d8014c87cee53172040d62449a4e5ebf4ee04dee10e336759392d3c893
   flat_yaml_path: normal_forms/nf.evidence.provenance.yaml
   flat_yaml_sha256: c6c7d5d8014c87cee53172040d62449a4e5ebf4ee04dee10e336759392d3c893
   contract_kind: evidence_contract
@@ -1408,11 +1408,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.fsp.bssnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.fsp.bssnf.yaml
   md_path: omega_engine_normal_forms/nf.fsp.bssnf.md
   svg_path: omega_engine_normal_forms/nf.fsp.bssnf.svg
   proof_obligation_count: 1
-  sha256: c58d8d4c63f5cd584f14e8250cf9c8b8df896b1b9e3b7a0fcd35dc03249a4ebb
+  sha256: 0e16a0826dc39d7e9c94e5ca5c464e4eb8cd2d8719d0ca5abadb6e286995cf13
   flat_yaml_path: normal_forms/nf.fsp.bssnf.yaml
   flat_yaml_sha256: 0e16a0826dc39d7e9c94e5ca5c464e4eb8cd2d8719d0ca5abadb6e286995cf13
   contract_kind: form_contract
@@ -1429,11 +1429,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.fsp.micnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.fsp.micnf.yaml
   md_path: omega_engine_normal_forms/nf.fsp.micnf.md
   svg_path: omega_engine_normal_forms/nf.fsp.micnf.svg
   proof_obligation_count: 1
-  sha256: 802d583eefe3c46327b60fee38241299223233bdc3c8a0c678ba53677df29cdf
+  sha256: 52915e007f945b87a01d73b14a0da45f0a435e8e865244bb19ea5828d0677321
   flat_yaml_path: normal_forms/nf.fsp.micnf.yaml
   flat_yaml_sha256: 52915e007f945b87a01d73b14a0da45f0a435e8e865244bb19ea5828d0677321
   contract_kind: form_contract
@@ -1484,11 +1484,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.motion.horizon_emission.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.motion.horizon_emission.yaml
   md_path: omega_engine_normal_forms/nf.motion.horizon_emission.md
   svg_path: omega_engine_normal_forms/nf.motion.horizon_emission.svg
   proof_obligation_count: 1
-  sha256: ce5f39952ff46c218f44634df745a769fe79d2df0678f3290e1d7ed3c1a44b0a
+  sha256: bef8c66bed993e39268ffabdcc061a4ad73ce349cf8d4525332765202c67c4ba
 - id: nf.motion.locality_lrb
   name: Lieb-Robinson Locality Normal Form
   short_name: LRBNF
@@ -1501,11 +1501,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.motion.locality_lrb.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.motion.locality_lrb.yaml
   md_path: omega_engine_normal_forms/nf.motion.locality_lrb.md
   svg_path: omega_engine_normal_forms/nf.motion.locality_lrb.svg
   proof_obligation_count: 1
-  sha256: 1215fdb0347f013c01ccd7069e69f255ac989a4d3b8b2016203d0ad889e6c7ea
+  sha256: 4175973aae9777d0191fc06d6eea2c4e35108a3843f16b437f0681217f724500
 - id: nf.mssn.bqnf
   name: MSS-N Boundary-Quotient Normal Form
   short_name: MSSN-BQNF
@@ -1518,11 +1518,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.mssn.bqnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.mssn.bqnf.yaml
   md_path: omega_engine_normal_forms/nf.mssn.bqnf.md
   svg_path: omega_engine_normal_forms/nf.mssn.bqnf.svg
   proof_obligation_count: 3
-  sha256: a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e
+  sha256: 7c20cd76ffedcb2b2b82cbc5a7307c425f2ae284ad466357100256bb60078752
   flat_yaml_path: normal_forms/nf.mssn.bqnf.yaml
   flat_yaml_sha256: 7c20cd76ffedcb2b2b82cbc5a7307c425f2ae284ad466357100256bb60078752
   contract_kind: form_contract
@@ -1539,11 +1539,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.mssn.mssnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.mssn.mssnf.yaml
   md_path: omega_engine_normal_forms/nf.mssn.mssnf.md
   svg_path: omega_engine_normal_forms/nf.mssn.mssnf.svg
   proof_obligation_count: 4
-  sha256: f1bd5c69a9cf1cc38d0fea48f4483d4ef2808a3519786e31d324f6125df78ba2
+  sha256: 9449e0b33dcdcc872a4de2ccdb657a25a347f274ab42aa2626aea005426d19a7
   flat_yaml_path: normal_forms/nf.mssn.mssnf.yaml
   flat_yaml_sha256: 9449e0b33dcdcc872a4de2ccdb657a25a347f274ab42aa2626aea005426d19a7
   contract_kind: form_contract
@@ -1560,11 +1560,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.ontology.ainf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.ontology.ainf.yaml
   md_path: omega_engine_normal_forms/nf.ontology.ainf.md
   svg_path: omega_engine_normal_forms/nf.ontology.ainf.svg
   proof_obligation_count: 0
-  sha256: 509eb0784d69838c273b98cba8dcd4baefa25c66136e97a80a1ac2b9cc8da6fa
+  sha256: 0a211501e4841e7502ab1c410529e18b2cf6d6ac6b379d184a0e0f8f76481278
   flat_yaml_path: normal_forms/nf.ontology.ainf.yaml
   flat_yaml_sha256: 0a211501e4841e7502ab1c410529e18b2cf6d6ac6b379d184a0e0f8f76481278
   contract_kind: form_contract
@@ -1581,11 +1581,11 @@ contracts:
   verification_status: null
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.operational.schema-totality.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.operational.schema-totality.yaml
   md_path: omega_engine_normal_forms/nf.operational.schema-totality.md
   svg_path: omega_engine_normal_forms/nf.operational.schema-totality.svg
   proof_obligation_count: 1
-  sha256: 8caf072425236915d783fb22979b09c0bbe300041cbc6d6b76d634085f019819
+  sha256: cccbb45ea94d5bef2754f239c4754577e43e4bc54c60fa70af65f99259c59b1f
 - id: nf.pfp.pfnf
   name: Proposal Fidelity Normal Form
   short_name: PFNF
@@ -1598,11 +1598,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.pfp.pfnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.pfp.pfnf.yaml
   md_path: omega_engine_normal_forms/nf.pfp.pfnf.md
   svg_path: omega_engine_normal_forms/nf.pfp.pfnf.svg
   proof_obligation_count: 1
-  sha256: ccae38f7aaae7585002e9590763abc159dae67e694096f74252c148eb647b9cc
+  sha256: b3e42b9e9205bfb1dd8a34abbb9b2aa0bc2d687b2177c9f461ea0f31bcfe4d6b
 - id: nf.physics.bianchi_regge
   name: Regge-Bianchi Normal Form (arXiv:1904.01966 Recovery)
   short_name: RBNF
@@ -2108,11 +2108,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.recursion.asrf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.recursion.asrf.yaml
   md_path: omega_engine_normal_forms/nf.recursion.asrf.md
   svg_path: omega_engine_normal_forms/nf.recursion.asrf.svg
   proof_obligation_count: 0
-  sha256: f4dd69d93b1471ba756b491497d45d18a0a8bd0e0e859f6c518596e096a14c25
+  sha256: d7fcf855536a1d0be21cb36265116b969d7374d8d41f18e828b04ae8384c1f31
   flat_yaml_path: normal_forms/nf.recursion.asrf.yaml
   flat_yaml_sha256: d7fcf855536a1d0be21cb36265116b969d7374d8d41f18e828b04ae8384c1f31
   contract_kind: form_contract
@@ -2163,11 +2163,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.representation.dbcnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.representation.dbcnf.yaml
   md_path: omega_engine_normal_forms/nf.representation.dbcnf.md
   svg_path: omega_engine_normal_forms/nf.representation.dbcnf.svg
   proof_obligation_count: 0
-  sha256: bc63ea9c69e85d90ab768fe97880a7a0b42f2c7b10bdedf659947e0a5c506432
+  sha256: d8bd3cfafa2cd3d349291062d2f5576b274d0793d9018611c65a6e12b897c285
   flat_yaml_path: normal_forms/nf.representation.dbcnf.yaml
   flat_yaml_sha256: d8bd3cfafa2cd3d349291062d2f5576b274d0793d9018611c65a6e12b897c285
   contract_kind: form_contract
@@ -2184,11 +2184,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.representation.gnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.representation.gnf.yaml
   md_path: omega_engine_normal_forms/nf.representation.gnf.md
   svg_path: omega_engine_normal_forms/nf.representation.gnf.svg
   proof_obligation_count: 0
-  sha256: 787a7a3229aae80a8a3634139c9c44f3677235df4e2c882449e760072db89c48
+  sha256: e16a2fb88c9d4597a5a349a97816f419e57cbd26fcf56346365a8b8cdf1455b2
   flat_yaml_path: normal_forms/nf.representation.gnf.yaml
   flat_yaml_sha256: e16a2fb88c9d4597a5a349a97816f419e57cbd26fcf56346365a8b8cdf1455b2
   contract_kind: form_contract
@@ -2205,11 +2205,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.representation.tbnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.representation.tbnf.yaml
   md_path: omega_engine_normal_forms/nf.representation.tbnf.md
   svg_path: omega_engine_normal_forms/nf.representation.tbnf.svg
   proof_obligation_count: 0
-  sha256: 4fad130e0af55b78284013b99b1c2239d457e8f57aa91be78ce1bf6dc943e7f3
+  sha256: 1e34af76222c9c1cb46fb3c02a96c2dc4723021567dd41163c0db00eb0637f65
   flat_yaml_path: normal_forms/nf.representation.tbnf.yaml
   flat_yaml_sha256: 1e34af76222c9c1cb46fb3c02a96c2dc4723021567dd41163c0db00eb0637f65
   contract_kind: form_contract
@@ -2226,11 +2226,11 @@ contracts:
   verification_status: absent
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.runtime.mtnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.runtime.mtnf.yaml
   md_path: omega_engine_normal_forms/nf.runtime.mtnf.md
   svg_path: omega_engine_normal_forms/nf.runtime.mtnf.svg
   proof_obligation_count: 0
-  sha256: 5d4be201cfd87878f8be51952f599b6e47e3c7201082ae337bc41bd65cb6133e
+  sha256: ca4f582740af50787cab8569b38a8e2c9a15eab0e9d163a70b1580c1c6742305
   flat_yaml_path: normal_forms/nf.runtime.mtnf.yaml
   flat_yaml_sha256: ca4f582740af50787cab8569b38a8e2c9a15eab0e9d163a70b1580c1c6742305
   contract_kind: form_contract
@@ -2247,11 +2247,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.runtime.zfnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.runtime.zfnf.yaml
   md_path: omega_engine_normal_forms/nf.runtime.zfnf.md
   svg_path: omega_engine_normal_forms/nf.runtime.zfnf.svg
   proof_obligation_count: 1
-  sha256: d229d013162f752699f446bbdcefe72a94d4e4d5192d97219043d7b96c2c7ed0
+  sha256: 9154a69d649b3fb243d72bd13170a0f1238e362d445d26efa146778c56220a6a
   flat_yaml_path: normal_forms/nf.runtime.zfnf.yaml
   flat_yaml_sha256: 9154a69d649b3fb243d72bd13170a0f1238e362d445d26efa146778c56220a6a
   contract_kind: form_contract
@@ -2268,11 +2268,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: true
-  yaml_path: omega_engine_normal_forms/nf.security.efnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.security.efnf.yaml
   md_path: omega_engine_normal_forms/nf.security.efnf.md
   svg_path: omega_engine_normal_forms/nf.security.efnf.svg
   proof_obligation_count: 2
-  sha256: bd2e381985867ecd46706b2b275c4566943f9673374e1a309cf8584917dd3bf0
+  sha256: ab0010abc7be81f2735f235ae9cc0af650d2caaac398f6d3fba29dbed34180f1
 - id: nf.wdp.wdnf
   name: Witnessed Difference Normal Form
   short_name: WDNF
@@ -2285,11 +2285,11 @@ contracts:
   verification_status: executable
   qualifies_as_true_normal_form: false
   qualifies_as_extended_form: null
-  yaml_path: omega_engine_normal_forms/nf.wdp.wdnf.yaml
+  yaml_path: atlas/ANA-010-NORMAL-FORMS/normal_forms/nf.wdp.wdnf.yaml
   md_path: omega_engine_normal_forms/nf.wdp.wdnf.md
   svg_path: omega_engine_normal_forms/nf.wdp.wdnf.svg
   proof_obligation_count: 1
-  sha256: 728b5f4bc3e4a512f963898352c075b6d0dabe6ca134785fec4ff736d6c9d029
+  sha256: c13a474f16a626a51790ba7cba5af398891992330f5ae19b4eeb86e1aac68a48
   flat_yaml_path: normal_forms/nf.wdp.wdnf.yaml
   flat_yaml_sha256: c13a474f16a626a51790ba7cba5af398891992330f5ae19b4eeb86e1aac68a48
   contract_kind: form_contract

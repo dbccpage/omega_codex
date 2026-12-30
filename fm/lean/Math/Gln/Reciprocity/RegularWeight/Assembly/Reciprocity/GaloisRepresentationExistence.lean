@@ -1,0 +1,11 @@
+import Gln.Reciprocity.RegularWeight.Assembly.LocalGlobalCompatibility.GaloisPointsFromVanishing
+import Gln.Reciprocity.RegularWeight.ModuliSpaces.IwahoriModels.Main
+import Gln.Reciprocity.RegularWeight.EtaleCohomology.MiddleDegreeVanishing.FunctionalSymmetry
+import Gln.Reciprocity.RegularWeight.Assembly.Reciprocity.GaloisRepresentations
+namespace ReciprocityAssembly
+open RegularReciprocity RegularReciprocity.St
+theorem van [IwahoriModel.Rank] : UnitaryVanishing.Van := UnitaryVanishing.van_ofD NearbyCycles.uniformAbstractVanishing_zmod_prime_pow
+theorem galN_holds : WeightedShifting.GaloisOfCuspForm := WeightedShifting.exists_galoisRep_cuspForm_of_vanishing van
+theorem galoisRepExistsConjUnramified_holds : GaloisRepExistsConjUnramified := ReciprocityAssembly₂.galoisRepExistsConjUnramified_of galN_holds
+theorem galoisRepExistsAlmostEverywhere_holds : GaloisRepExistsAlmostEverywhere := ReciprocityAssembly₂.galoisRepExistsAlmostEverywhere_of galN_holds
+end ReciprocityAssembly

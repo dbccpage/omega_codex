@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart05.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart05.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.InvariantTensors.NormalMonoidDichotomy
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart02.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.FiniteOrderPoints.Nilpotence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart01.Part09
+
+namespace ProPGrothendieck.MonodromyTensorLemmas
+theorem simpleAtGeneralPoints_holds : M.SimpleAtGeneralPoints := M.simpleAtGeneralPoints_of_lemmas D.coneFrameCocycles_holds (M.normalSubgroupSimpleOrScalar_of_lemmas D.coneFrameCocycles_holds D.monodromy_lemma_holds K.s1_holds) S.s2_holds A.exists_common_scalar_not_isOfFinOrder
+theorem weightsGiveSimpleParts_holds : WeightsGiveSimpleParts := P.sp_of_ls simpleAtGeneralPoints_holds
+end ProPGrothendieck.MonodromyTensorLemmas

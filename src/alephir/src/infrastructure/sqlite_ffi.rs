@@ -44,6 +44,16 @@ impl Drop for SqliteDb {
     }
 }
 
+/// `SQLITE_NOMEM` (also as an extended code) means SQLite hit the memory
+/// cap's hard heap limit: report it as the cap refusal, not a store fault.
+fn nomem_or(rc: c_int, code: &'static str) -> &'static str {
+    if rc & 0xff == ffi::SQLITE_NOMEM {
+        crate::infrastructure::memory_cap::REFUSAL_CODE
+    } else {
+        code
+    }
+}
+
 impl SqliteDb {
     /// Open (creating if needed) for writing: WAL, `synchronous=NORMAL`
     /// (durable at checkpoint in WAL mode; a crash can lose only the last
@@ -114,7 +124,13 @@ impl SqliteDb {
                 "sqlite3_open_v2 returned OK with null connection handle",
             ));
         }
-        Ok(Self { raw })
+        let db = Self { raw };
+        // Memory cap (infrastructure::memory_cap): process-wide hard heap
+        // limit, a bounded page cache, sorts spilled to temp files.
+        if let Some(pragmas) = crate::infrastructure::memory_cap::sqlite_pragmas() {
+            db.exec(&pragmas)?;
+        }
+        Ok(db)
     }
 
     pub(crate) fn errmsg(&self) -> String {
@@ -155,7 +171,7 @@ impl SqliteDb {
             };
             let head: String = sql.trim().chars().take(48).collect();
             return Err(EngineError::new(
-                "sqlite-exec-error",
+                nomem_or(rc, "sqlite-exec-error"),
                 format!("{msg} (in: {head})"),
             ));
         }
@@ -325,7 +341,7 @@ impl<'a> Stmt<'a> {
         } else if rc == ffi::SQLITE_DONE {
             Ok(false)
         } else {
-            Err(EngineError::new("sqlite-step-error", self.db.errmsg()))
+            Err(EngineError::new(nomem_or(rc, "sqlite-step-error"), self.db.errmsg()))
         }
     }
 

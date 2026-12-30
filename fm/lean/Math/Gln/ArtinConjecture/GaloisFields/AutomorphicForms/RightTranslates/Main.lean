@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.RightTranslates.Level
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.RightTranslates.AdelicDerivativeLinearity
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.Mo.goodUnderRightTranslationClaim_holds : ArtinGalois.AutomorphicHeckeAnalysis.Mo.GoodUnderRightTranslationClaim := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.Mo.GoodUnderRightTranslationClaim
+  exact ArtinGalois.AutomorphicHeckeAnalysis.goodUnderRightTranslation_of ArtinGaloisProofs.RightTranslatePreservesGood.moLie ArtinGaloisProofs.RightTranslatePreservesGood.moLevTr

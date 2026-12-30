@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24667. Recovered claim (low value): Cochain bridge obstruction is not scoped authority Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean (sha256 cfa5690056db), cochain_bridge_obstruction_not_auth_s. A check exists (papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:cochain_bridge_obstruction_not_auth_s) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5dc05f5ff2a9f5dbe9abbacd33fa13b2d8527478deeab5d9ed8980289a362e59",
+  "statement_sha256": "8c93e78f2d0a49d1223b2b9fddee7969794f3da587df21211a7ebc26fbe2708c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "d8846702caf9c68347981247d1896710c58429fedb4e351f9f993047bce73b19"
     },
     "rationale": "Mapping a supplied cochain obstruction to the diagnostic branch excludes the scoped-authority judgment on that terminal.",
-    "reviewed_statement_sha256": "5dc05f5ff2a9f5dbe9abbacd33fa13b2d8527478deeab5d9ed8980289a362e59",
+    "reviewed_statement_sha256": "8c93e78f2d0a49d1223b2b9fddee7969794f3da587df21211a7ebc26fbe2708c",
     "slug": "cochain-diagnostic-cannot-satisfy-scoped-authority",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

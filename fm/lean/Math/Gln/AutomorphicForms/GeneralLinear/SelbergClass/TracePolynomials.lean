@@ -1,0 +1,13 @@
+import Gln.AutomorphicForms.GeneralLinear.Background.TracePolynomialDensity
+import Gln.AutomorphicForms.GeneralLinear.TemperedEverywhere.Statement
+
+open NumberField IsDedekindDomain Filter Complex RamanujanSelberg Matrix MeasureTheory Polynomial
+open scoped Classical ComplexConjugate ENNReal Topology
+
+noncomputable section
+namespace GeneralLinearForms.SelbergMembership
+open GeneralLinearForms.SatakeSystemBackground GeneralLinearForms.SymmetricFunctions GeneralLinearForms.RankinSelbergDefinitions GeneralLinearForms.ConverseTheoremPreliminaries GeneralLinearForms.GodementJacquet GeneralLinearForms.WhittakerRays GeneralLinearForms.AdaptedFunctions
+
+def St_pol : Prop := TracePolynomialDichotomy
+
+end GeneralLinearForms.SelbergMembership

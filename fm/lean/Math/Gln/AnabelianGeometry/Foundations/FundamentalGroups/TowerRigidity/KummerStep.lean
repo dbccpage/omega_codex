@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerRigidity.KummerReduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerRigidity.LayerRestriction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerRigidity.KummerRoot
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerRigidity.KummerQuotient
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerRigidity.DivisorStep
+
+namespace PadicSections.G
+
+theorem kummerLayerAutTrivialOnTorsion_holds : KummerLayerAutTrivialOnTorsion := kummerLayerAutTrivialOnTorsion_of_steps genRigRes genRigRoot genRigQuot genRigDiv
+
+end PadicSections.G

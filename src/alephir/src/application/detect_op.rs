@@ -31,6 +31,12 @@ pub fn load_detect_records<R: BufRead>(mut reader: R) -> Result<Vec<DetectRecord
         line_idx += 1;
         match res {
             LineRead::Eof => break,
+            LineRead::MemoryCap(_) => {
+                return Err(EngineError::new(
+                    crate::infrastructure::memory_cap::REFUSAL_CODE,
+                    crate::infrastructure::memory_cap::refusal_detail(&format!("detect: loading line {line_idx}")),
+                ));
+            }
             LineRead::TooLong(_) => {
                 return Err(EngineError::new("io-error", "unexpected line length bound"));
             }

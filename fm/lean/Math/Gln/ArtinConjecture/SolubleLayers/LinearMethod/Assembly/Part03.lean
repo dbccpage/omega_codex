@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.SolubleLayers.Core.Chain
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.AutomorphicFamilies.DataPropertiesAssembly
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyModel.Model
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.Breaks.CharacterSum
+import Gln.ArtinConjecture.GaloisFields.NumberFields.AuxiliaryData.BaseFieldProperties
+import Gln.ArtinConjecture.GaloisFields.NumberFields.AuxiliaryData.QuadraticFieldsProperties
+import Gln.ArtinConjecture.GaloisFields.NumberFields.DihedralField.Properties
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.BasePoint.Main
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 20000
+namespace ArtinSoluble
+end ArtinSoluble

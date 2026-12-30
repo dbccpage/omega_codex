@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.FamilyComplexes.GaloisStableLevels
+import Gln.ArtinConjecture.GaloisFields.Families.CohomologyComparison.Part01
+import Gln.ArtinConjecture.GaloisFields.Families.HomotopyActions.HeckeProductOpenIdeal
+set_option autoImplicit false
+theorem ArtinGalois.Fam.rnComm_holds : ArtinGalois.Fam.RnComm :=
+  ArtinGaloisProofs.HeckeConvolutionHomotopy.rnComm_of ArtinGalois.Fam.positiveOperatorsCommute_holds

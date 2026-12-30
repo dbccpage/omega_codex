@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.AllFieldsProofs.PatchedComplexes.ChartFiniteness.OrdinaryStages
+import Gln.ArtinConjecture.AllFieldsProofs.PatchedComplexes.ChartFiniteness.BlockStages
+import Gln.ArtinConjecture.AllFieldsProofs.PatchedComplexes.ChartFiniteness.KoszulStages
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3

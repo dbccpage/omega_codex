@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16753. Recovered claim (low value): minimal_metadata_refinement_eliminates_collision: [DER-153 refinement_decoder_transfer/refinement_strictly_helps may cover; product-report form not stated] Given a base report map `p : α → β`, an auxiliary metadata feature map `m : α → γ`, and a protected query `q : α → δ`: 1. If `x` and `y` collide Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L466. The reader could not decide whether a node carries it (DER-153). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "6f18867b85cc17bbc028b51f26362a4dcf7f80879fcd2cfeeae5703cb2334c71",
+  "statement_sha256": "0b7c3b21a7e05949d7f994c57c7fd12706a1e6c50ad9a054914eb745b23394a9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "ce05d76bd965f4e8e7d98e2b75a51d6a9f91205f8ed4bf02b37ff1da0fd5f23b"
     },
     "rationale": "A differing added feature separates the chosen pair. Every collision after product refinement was already a collision in the base report.",
-    "reviewed_statement_sha256": "6f18867b85cc17bbc028b51f26362a4dcf7f80879fcd2cfeeae5703cb2334c71",
+    "reviewed_statement_sha256": "0b7c3b21a7e05949d7f994c57c7fd12706a1e6c50ad9a054914eb745b23394a9",
     "slug": "product-report-refinement-removes-selected-collision",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

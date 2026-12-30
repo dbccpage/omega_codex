@@ -47,6 +47,9 @@ enum Stop {
 
 impl From<EngineError> for Stop {
     fn from(e: EngineError) -> Self {
+        if e.code == crate::infrastructure::memory_cap::REFUSAL_CODE {
+            return Stop::Refused(crate::outcome::RefusalReason::new(e.code, e.detail));
+        }
         Stop::Err(e)
     }
 }
@@ -68,6 +71,9 @@ fn visit(source: &CorpusSource, passes: &mut [Pass<'_>]) -> Result<(), Stop> {
             let _snapshot = store.begin_read()?;
             for f in passes.iter_mut() {
                 store.for_each_active_record(|r| {
+                    // Passes accumulate whole-corpus maps: stop cleanly at
+                    // the soft line (audit and axiom-census run here too).
+                    crate::infrastructure::memory_cap::guard("normal-forms scan (db)")?;
                     let universe_count = u64::try_from(r.universe_count).map_err(|_| {
                         EngineError::new(
                             "malformed-record",
@@ -109,8 +115,18 @@ fn visit(source: &CorpusSource, passes: &mut [Pass<'_>]) -> Result<(), Stop> {
                                 format!("{}:{line_no}: record of {n} bytes over bound", file.display()),
                             )))
                         }
+                        LineRead::MemoryCap(_) => {
+                            return Err(Stop::Refused(crate::outcome::RefusalReason::new(
+                                crate::infrastructure::memory_cap::REFUSAL_CODE,
+                                crate::infrastructure::memory_cap::refusal_detail(&format!(
+                                    "{}:{line_no}",
+                                    file.display()
+                                )),
+                            )))
+                        }
                         LineRead::Line(()) => {}
                     }
+                    crate::infrastructure::memory_cap::guard("normal-forms scan (jsonl)")?;
                     hasher.update(&buf);
                     hasher.update(b"\n");
                     let text = std::str::from_utf8(&buf).map_err(|_| {

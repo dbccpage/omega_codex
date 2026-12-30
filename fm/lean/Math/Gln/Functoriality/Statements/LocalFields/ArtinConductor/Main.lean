@@ -1,0 +1,11 @@
+import Gln.Functoriality.Statements.LocalFields.ArtinConductor.Integrality
+import Gln.Functoriality.Statements.LocalFields.ArtinConductor.Characters
+import Gln.Functoriality.Statements.LocalFields.ArtinConductor.EpsilonExponent
+import Gln.Functoriality.Statements.LocalFields.ArtinConductor.HilbertDifferentFormula
+import Gln.Functoriality.Statements.LocalFields.ArtinConductor.InducedCharacter
+import Gln.Functoriality.Statements.LocalFields.ArtinConductor.QuotientGroups
+import Gln.Functoriality.Statements.LocalFields.ArtinConductor.RamificationGroups
+namespace WeilDeligneDictionary.EpsilonArtinConductor
+theorem hilb : Hilb := hilbOf ramificationGroupProperties_holds
+theorem epsilonExponentArtinConductor_holds₂ : EpsilonExponentArtinConductor := artEpsOf epsF (quotOf ramificationGroupProperties_holds) (aIndOf ramificationGroupProperties_holds hilb) (chrOf epsF ramificationGroupProperties_holds (quotOf ramificationGroupProperties_holds) (aIndOf ramificationGroupProperties_holds hilb))
+end WeilDeligneDictionary.EpsilonArtinConductor

@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.ProPReciprocityLaw.Eigenforms.ProPReciprocityTheorem
+import Gln.AnabelianGeometry.ProPReciprocityLaw.PuncturedCurves.FromCompleteCurves
+
+set_option autoImplicit false
+
+namespace MainClauses.AnabelianReciprocity.ProP
+
+theorem proPReciprocityWithCusps : ProPReciprocityWithCusps :=
+  Punctured.proPReciprocityWithCusps_of_proPReciprocity AnabelianReciprocityLaw.galoisSteps AnabelianReciprocityLaw.reciprocityLaw proPReciprocity
+
+end MainClauses.AnabelianReciprocity.ProP

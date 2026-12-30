@@ -13,6 +13,7 @@ if _REPO_ROOT not in sys.path:
     sys.path.insert(0, _REPO_ROOT)
 
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.controllers import run_build_reconstruction_edition, unwrap_or_value_error
+from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services.dag_v2_reader import ATLAS_HOME
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.services import (
     extract_added_spine_claims,
     extract_embedded_payload,
@@ -22,7 +23,7 @@ from omega_engine_applications.omega_codex_apps.codex_search.atlas.domain.servic
 )
 from omega_engine_applications.omega_codex_apps.codex_search.atlas.infrastructure import SubprocessGitRepository
 
-PAGE = Path(__file__).resolve().parents[4] / "atlas/reconstruction_map.html"
+PAGE = Path(__file__).resolve().parents[4] / ATLAS_HOME / "reconstruction_map.html"
 
 
 def embedded(html: str, key: str) -> Any:

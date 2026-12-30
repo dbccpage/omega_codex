@@ -52,7 +52,7 @@ def register : List CoverageEntry := [
   ⟨"src/normal_forms/src/relational/chase.rs", "src/normal_forms/src/relational/chase.rs", .testedRustOnly, "full-fixpoint chase; general chase soundness OPEN (NF-04)"⟩,
   ⟨"src/normal_forms/src/relational/decomposition.rs", "src/normal_forms/src/relational/decomposition.rs", .mechanizedCanonical, "RelationalDecompositions Heath/Fagin"⟩,
   ⟨"src/normal_forms/src/relational/six_nf.rs", "src/normal_forms/src/relational/six_nf.rs", .mechanizedCanonical, "SnfRetirement.SixNf / SixNfDomains"⟩,
-  ⟨"src/normal_forms/src/relational/extensions.rs", "src/normal_forms/src/relational/extensions.rs", .mechanizedCanonical, "ClassicalHigherSpectrum (ETNF/RFNF/SKNF/DKNF/NF2 PNF, NF-38) and Rust checkers for GYO/temporal 6NF/Tsou-Fischer"⟩,
+  ⟨"src/normal_forms/src/relational/extensions.rs", "src/normal_forms/src/relational/extensions.rs", .mechanizedCanonical, "ClassicalHigherSpectrum (ETNF/RFNF/SKNF/DKNF/NF2 PNF, NF-38) and Rust checkers for ETNF/RFNF/SKNF, the DKNF screen, GYO, temporal 6NF and BCNF decomposition"⟩,
   ⟨"src/normal_forms/src/domain/freshness.rs", "src/normal_forms/src/domain/freshness.rs", .mechanizedCanonical, "NormalFormsCore OWE-4371"⟩,
   ⟨"src/normal_forms/src/domain/epistemic_quotient.rs", "src/normal_forms/src/domain/epistemic_quotient.rs", .mechanizedCanonical, "NormalFormsCore OWE-4376"⟩,
   ⟨"src/normal_forms/src/domain/passage.rs", "src/normal_forms/src/domain/passage.rs", .mechanizedCanonical, "SnfRetirement.PassageAndFaceContracts"⟩,
@@ -61,7 +61,12 @@ def register : List CoverageEntry := [
   ⟨"src/normal_forms/src/composition/sha256.rs", "src/normal_forms/src/composition/sha256.rs", .testedRustOnly, "pure-std FIPS 180-4 SHA-256"⟩,
   ⟨"src/normal_forms/src/composition/ledger.rs", "src/normal_forms/src/composition/ledger.rs", .testedRustOnly, "sealed LossLedger; finite seal laws in FinitePipelineLaws"⟩,
   ⟨"src/normal_forms/src/composition/multi_hop.rs", "src/normal_forms/src/composition/multi_hop.rs", .testedRustOnly, "multi-hop composition and worked examples"⟩,
-  ⟨"src/normal_forms/src/tower/mod.rs", "src/normal_forms/src/tower/mod.rs", .testedRustOnly, "tower grammar/parser/golden corpus"⟩,
+  ⟨"src/normal_forms/src/tower/mod.rs", "src/normal_forms/src/tower/mod.rs", .testedRustOnly, "module declaration file for the tower modules"⟩,
+  ⟨"src/normal_forms/src/tower/golden_corpus.rs", "src/normal_forms/src/tower/golden_corpus.rs", .testedRustOnly, "Grammar-000 golden corpus"⟩,
+  ⟨"src/normal_forms/src/tower/grammar.rs", "src/normal_forms/src/tower/grammar.rs", .testedRustOnly, "Grammar-000 recursive-descent parser"⟩,
+  ⟨"src/normal_forms/src/tower/parser.rs", "src/normal_forms/src/tower/parser.rs", .testedRustOnly, "levels 0-8 parser, serializer and semantic validator"⟩,
+  ⟨"src/normal_forms/src/tower/support.rs", "src/normal_forms/src/tower/support.rs", .testedRustOnly, "error type and message rendering for the tower modules"⟩,
+  ⟨"src/normal_forms/src/tower/nonprintable.rs", "src/normal_forms/src/tower/nonprintable.rs", .testedRustOnly, "generated table of the code points Python does not print"⟩,
   ⟨"src/normal_forms/src/ir/mod.rs", "src/normal_forms/src/ir/mod.rs", .testedRustOnly, "full 7-file modular NF-IR module root; AlephIR.decodeFromFinite_correct owns NF-16 and FinitePipelineLaws owns reach_trans and join_*"⟩,
   ⟨"src/normal_forms/src/ir/value.rs", "src/normal_forms/src/ir/value.rs", .testedRustOnly, "exact Python-compatible JSON value equality and rendering (zero floats)"⟩,
   ⟨"src/normal_forms/src/ir/prng.rs", "src/normal_forms/src/ir/prng.rs", .testedRustOnly, "pure-integer SeededMt19937 PRNG matching CPython random.Random(int)"⟩,
@@ -210,8 +215,8 @@ def register : List CoverageEntry := [
   ⟨"obl.mssn.bqnf.exactness_solvability", "docs/normal_forms/atlas_claim_ledger.md", .mechanizedCanonical, "SCOPED discharge (Bucket C, finite directed graphs incl. the pinned K0 graph) in BqnfSpanningForestExactness.k0_exact_iff_fundamental_cycles_zero / k0_coboundary_is_exact (NF-44); infinite-complex solvers out of scope"⟩,
   ⟨"obl.mssn.bqnf.receipt_unverified_firewall", "docs/normal_forms/atlas_claim_ledger.md", .mechanizedCanonical, "discharged in BqnfSpanningForestExactness.unverified_fails_closed / receipt_gate_never_authorizes / certified_does_not_authorize (NF-44)"⟩,
   ⟨"obl.eqnf.claim_hygiene_invariant", "docs/normal_forms/atlas_claim_ledger.md", .open, "BLOCKER (Bucket D): prose governance policy citing AGENTS.md Claim Hygiene Rule with AuthorityEffect: None; not a mathematical theorem. Enforced operationally by the audit script, not by Lean"⟩,
-  ⟨"obl.narnf.boxed_law_two", "docs/normal_forms/atlas_claim_ledger.md", .open, "STATEMENT SUPPLIED at v0.8.2 (base main 6b30962e, post-#1731 and #1732; ANA-300-TFQM census: lean4/AdmitImport.lean records the laws as the snImport record with conservativity openStatus, and tfq_2407_gth_lang_core repeats the laws while recording that no deep embedding is given): fm/lean/NormalForms/BoxedLawsStatement.lean (NF-48) states both laws as named propositions BoxedLawOne and BoxedLawTwo over the declared SnTower parameters, with a model of both laws, one violation of each law, independence of the two laws as stated, and the provenance-list form shown to be a Law-1 instance (provenance_boxed_law_one_iff). TFQ-0510's Lean witness field now points to that module. The obligation stays open: the contract status upstream_theorem names a proved upstream theorem; TFQ-0510 and PGW-SN-TWO-BOXED-LAWS read the laws as design rules, not theorems; a supplied statement is not a proof of the laws; no checker enforces them and the Rust gate remains a supplied-flag metadata checker whose PASS is a candidate check only. Only the scoped contract statement is discharged (AlephObligationBridges.boxed_law_two_scoped / boxed_law_two_rejects_external, NF-46)"⟩,
-  ⟨"obl.efnf.permission_soundness_precondition", "docs/normal_forms/atlas_claim_ledger.md", .open, "BLOCKER (Bucket D): contract nf.security.efnf carries no statement field (status: open_proof_obligation); no statement is invented here"⟩,
+  ⟨"obl.narnf.boxed_law_two", "docs/normal_forms/atlas_claim_ledger.md", .open, "STATEMENT SUPPLIED at v0.8.2 (base main 6b30962e, post-#1731 and #1732; ANA-300-TFQM census: lean4/AdmitImport.lean records the laws as the snImport record with conservativity openStatus, and tfq_2407_gth_lang_core repeats the laws while recording that no deep embedding is given): fm/lean/NormalForms/BoxedLawsStatement.lean (NF-48) states both laws as named propositions BoxedLawOne and BoxedLawTwo over the declared SnTower parameters, with a model of both laws, one violation of each law, independence of the two laws as stated, and the provenance-list form shown to be a Law-1 instance (provenance_boxed_law_one_iff). TFQ-0510's Lean witness field now points to that module. At v0.8.6 the contract status changed from upstream_theorem to declared_upstream. The row stays open as a declared design rule, not as a missing proof: TFQ-0510 and PGW-SN-TWO-BOXED-LAWS read the laws as design rules, not theorems; a supplied statement is not a proof of the laws; no checker enforces them and the Rust gate remains a supplied-flag metadata checker whose PASS is a candidate check only. Only the scoped contract statement is discharged (AlephObligationBridges.boxed_law_two_scoped / boxed_law_two_rejects_external, NF-46)"⟩,
+  ⟨"obl.efnf.permission_soundness_precondition", "docs/normal_forms/atlas_claim_ledger.md", .open, "STATEMENT SUPPLIED at v0.8.6: PermissionSoundnessStatement.PermissionSound (NF-49), with the masked view as an instance and refused adapters. It is a precondition on each adapter and is refuted for the identity adapter, so no general theorem closes the row"⟩,
   ⟨"obl.efnf.typed_commutation_square", "docs/normal_forms/atlas_claim_ledger.md", .mechanizedCanonical, "discharged in RuntimeSecurityAndMotionLaws.efnf_noninterference_derives_sound_projection / efnf_noninterference_multistep_commutation / efnf_typed_commutation_square_single / efnf_typed_commutation_square_multi with unsound-projection negative controls (NF-47)"⟩,
   ⟨"obl.sql_totality.semantic_nf4_nf5_nf6", "docs/normal_forms/atlas_claim_ledger.md", .mechanizedCanonical, "SCOPED discharge (Bucket C) in ClassicalRelationalClosure route/totality theorems (NF-43): optional finite SemanticDeclaration; missing declaration forces Refuse; complete declarations agree with the semantic Is4NF/Is5NF/Is6NF predicates"⟩,
   ⟨"obl.aonf.two_rule_at_an_active_obstruction", "docs/normal_forms/atlas_claim_ledger.md", .mechanizedCanonical, "mechanized in fm/lean/NormalForms/SnfRetirement (SixNf / PassageAndFaceContracts)"⟩,
@@ -260,9 +265,9 @@ def register : List CoverageEntry := [
 ]
 
 set_option maxRecDepth 8192 in
-/-- Register size, generated from the current tree: 38 Rust
+/-- Register size, generated from the current tree: 43 Rust
 modules + 121 index contracts + 62 obligation rows. -/
-theorem register_length : register.length = 221 := rfl
+theorem register_length : register.length = 226 := rfl
 
 #print axioms register_length
 

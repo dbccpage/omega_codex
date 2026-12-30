@@ -1,6 +1,6 @@
 # DER-9135 · Common-action Bellman certificate and Rust replay
 
-[Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9135) · [DAG](../../derivation_dag.json) · [DER-117 and its three-way fixture](der_117_action_sufficiency_helly2_act1_id11.md) · [DER-340 and finite priced observation](../03_finite_obstruction/der_340_priced_observation.md).
+[Atlas claim](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-9135) · [DAG](../../derivation_dag.json) · [DER-117 and its three-way fixture](der_117_action_sufficiency_helly2_act1_id11.md) · [DER-340 and finite priced observation](../03_finite_obstruction/der_340_priced_observation.md).
 
 DER-117 supplies the common-action terminal condition and compares two objectives on the same three situations. DER-340 establishes a Bellman optimum for recovering a specified answer. This slice uses a common-action terminal condition. It compares the existing Codex solver with Anomalon's certificate producer and verifier on identical finite tables.
 

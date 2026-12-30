@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.SameBreaks.Reduction
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.ExteriorPowers.Main
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphyLiftingGlobalData.slopeBreakOfCharacterSumsConnected_holds : ArtinGalois.AutomorphyLiftingGlobalData.SlopeBreakOfCharacterSumsConnected := ArtinGaloisProofs.PotentiallyCrystallineBreaks.main ArtinGalois.AutomorphyLiftingGlobalData.exteriorTwistWeilDeligne_holds

@@ -1,0 +1,10 @@
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.SiegelParabolic.KernelMaps
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.ResidueFields.TowerLimit
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.CohomologyVanishing.HeckeNilpotence
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.CohomologyVanishing.BoundedTowerCohomology
+
+namespace Classicality
+namespace SiegelCochainTowers
+theorem resFld : T.ResFld := ResFldOfR_holds IntegralDuality.generalLinearCohomologyBounds_holds fibreTowerFinite_holds locIw_holds twDep_holds IntegralDuality.pointTowerBoundedNilpotent_holds IntegralDuality.hkNil
+end SiegelCochainTowers
+end Classicality

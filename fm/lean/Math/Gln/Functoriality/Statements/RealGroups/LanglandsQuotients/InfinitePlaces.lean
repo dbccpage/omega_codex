@@ -1,0 +1,14 @@
+import Gln.Functoriality.Statements.RealGroups.StandardModuleMaps.Main
+import Gln.Functoriality.Statements.RealGroups.StandardModules.BlockSwaps
+import Gln.Functoriality.Statements.RealGroups.LanglandsQuotients.AnalyticComparison
+import Gln.Functoriality.Statements.RealGroups.StandardModules.SmallExponents
+import Gln.Functoriality.Statements.RealGroups.StandardModules.WeilGroupParameters
+import Gln.Functoriality.Statements.RealGroups.StandardModules.StripReorderingMain
+import Gln.Functoriality.Statements.RealGroups.PrincipalSeries.FinitelyGenerated
+import Gln.Functoriality.Statements.RealGroups.LanglandsQuotients.QuotientComposition
+import Gln.Functoriality.Statements.RealGroups.StandardModules.InductionInStages
+import Gln.Functoriality.Statements.RealGroups.StandardModules.InductionModuloSubmodule
+namespace InducedModule
+theorem t4R : T4R := strip_reordering realStandardMapExists_holds flat matrixCoefficientLinkage_holds langlandsExponentBounds_holds comb
+theorem principalSeriesFinitelyGenerated_holds : PrincipalSeriesFinitelyGenerated := asFg coefficientsDeterminedByJets sepa_holds
+end InducedModule

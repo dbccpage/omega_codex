@@ -1,3 +1,5 @@
+mod common;
+
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet};
 use std::fmt::Write as _;
@@ -40,8 +42,8 @@ const ARCHIVED: [&str; 3] = [
 ];
 const PORTED: [&str; 3] = [
     "lean4/CognitiveWarfare/Source",
-    "code/rust/cognitive_warfare",
-    "code/rust/cognitive_warfare/tests",
+    "experiments/002_cognitive_warfare_and_asi/code/cogops_rust",
+    "experiments/002_cognitive_warfare_and_asi/code/cogops_rust/tests",
 ];
 const PLANNER: &str = "certified_guarded_transition_planner";
 
@@ -80,7 +82,7 @@ const ROWS: [Pin; 18] = [
 
 fn note_dir(dir: &str) -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../dag/derivations/cw_migration/source")
+        .join("../../../../dag/derivations/cw_migration/source")
         .join(dir)
 }
 
@@ -188,7 +190,7 @@ fn check(p: Pin, bytes: &[u8]) -> Result<[String; 3], Reject> {
 
 #[test]
 fn read_pinned_notes_and_check_ported_targets() {
-    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../..");
+    let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
     let mut dirs = BTreeSet::new();
     let mut seen: [BTreeMap<String, usize>; 3] = Default::default();
 
@@ -211,7 +213,11 @@ fn read_pinned_notes_and_check_ported_targets() {
         assert_eq!(seen[i].values().copied().sum::<usize>(), 18);
 
         for name in seen[i].keys() {
-            let path = root.join(PORTED[i]).join(name);
+            let path = match i {
+                0 => common::ported_lean(&root, name)
+                    .unwrap_or_else(|| panic!("not placed: {name}")),
+                _ => root.join(PORTED[i]).join(name),
+            };
             assert!(path.is_file(), "missing port: {}", path.display());
         }
     }

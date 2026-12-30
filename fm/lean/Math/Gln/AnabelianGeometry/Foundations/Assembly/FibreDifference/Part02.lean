@@ -1,0 +1,53 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.DivisiblePicard
+import Gln.AnabelianGeometry.Foundations.Curves.NetClassMap.FromTwoHypotheses
+import Gln.AnabelianGeometry.Foundations.Assembly.FibreDifference.Part01
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.DefiningPolynomials
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.ClosedSetData
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.GeometricStatements
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.RelationKey
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.FiniteValuesStatement
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.LevelSets
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.FromKernel02
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.Statement02
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Statement
+import Gln.AnabelianGeometry.Foundations.Curves.DegreeZeroClasses.FamilyStatement
+import Gln.AnabelianGeometry.Foundations.Curves.ReducedDivisors.Statement02
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.ImageMembership
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.Quotient
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.Part01
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.FiniteStabilizer
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.PlaceBelow
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.FiniteValues
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.MovingPoint
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.Representatives
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.ReductionFiniteZeros
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.Closedness
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.Bihomogeneous
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.ClassMatching
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.Net
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.NetClosedness
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.Membership
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.LinearFormReduction
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.AlmostEveryPlace
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.FinitePlacesAbove
+import Gln.AnabelianGeometry.Foundations.Curves.NetClassMap.FromAllHypotheses
+import Gln.AnabelianGeometry.Foundations.Curves.Nets.Main
+import Gln.AnabelianGeometry.Foundations.Curves.GoodTriples.Main
+import Gln.AnabelianGeometry.Foundations.Curves.MovingDivisor.ClassMatching
+import Gln.AnabelianGeometry.Foundations.Curves.MovingDivisor.Net
+import Gln.AnabelianGeometry.Foundations.Curves.MovingDivisor.DegreeZeroMembership
+import Gln.AnabelianGeometry.Foundations.Curves.MovingDivisor.LinearFormNonzero
+import Gln.AnabelianGeometry.Foundations.Curves.MovingDivisor.ConditionAtPlace
+import Gln.AnabelianGeometry.Foundations.Curves.MovingDivisor.FiniteFibers
+
+namespace PadicSections
+namespace G
+
+theorem reducedPolesTransfer_of_classOffLocus (p l n : ℕ) (hVB : SaVBlockOut) (hO2 : MovingFamilyClassOffLocus) (h1 : IndexBihomogeneousPolynomials) : ReducedPolesTransfer p l n :=
+  sa_core_of_inputs p l n (fun k F _ _ _ => PadicSections.netExistsOddChar_holds k F p) bihomogeneous_criterion_holds hVB hO2 sa_movingClassesMatch_holds
+    netPairLocusNoPrimeComponent_holds movingClassDegreeZero_holds₂ evalFormReducesNonzero_holds h1 indexAtAlmostEveryPlace_holds indexMeetsMovingPointsFinitely_holds
+
+end G
+end PadicSections

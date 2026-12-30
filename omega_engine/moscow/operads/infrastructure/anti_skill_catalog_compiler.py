@@ -1,6 +1,6 @@
 """Compile the anti-pattern estate into anti-skill records.
 
-Each ``omega_engine_operads/patterns/anti/**/AP_*.md`` becomes one record: the negative twin of a skill,
+Each ``anti/**/AP_*.md`` under ``PATTERN_ROOTS`` becomes one record: the negative twin of a skill,
 with its declared colours read as operad colours (``Witness`` is a finding, so ``Audit``),
 its residual, and its dual healthy pattern. A dual is ``reciprocal`` when the healthy
 pattern names this anti-pattern back, ``one_sided`` when it names another, and
@@ -26,9 +26,9 @@ import yaml
 from omega_engine.moscow.operads.domain.operad.colours import ADMITTED_FINITE_COLOURS
 
 SCHEMA = "omega.oewas.anti_skill_catalog.v1"
-ANTI_ROOT = Path("omega_engine_operads/patterns/anti")
-HELPFUL_ROOT = Path("omega_engine_operads/patterns/helpful")
-OUTPUT = Path("omega_engine_operads/skill_operad/json/anti_skill_catalog.v1.json")
+#: New patterns go in the first root. The second holds the earlier estate.
+PATTERN_ROOTS = (Path("omega_engine/moscow/operads/patterns"), Path("omega_engine_operads/patterns"))
+OUTPUT = Path("omega_engine/moscow/operads/patterns/anti_skill_catalog.v1.json")
 FRONTMATTER = re.compile(r"\A---\n(.*?)\n---\n", re.DOTALL)
 COLOURS = frozenset(ADMITTED_FINITE_COLOURS)
 #: The pattern estate types anti-patterns Code -> Witness; a witness is a finding.
@@ -68,10 +68,14 @@ def _colour(value: object, path: Path) -> str:
     return colour
 
 
+def _pattern_files(repo_root: Path, kind: str) -> list[Path]:
+    return [path for root in PATTERN_ROOTS for path in sorted((repo_root / root / kind).rglob("*.md"))]
+
+
 def _helpful_index(repo_root: Path) -> dict[str, tuple[str, str]]:
     """Every key a healthy pattern answers to -> (its path, the dual it names)."""
     index: dict[str, tuple[str, str]] = {}
-    for path in sorted((repo_root / HELPFUL_ROOT).rglob("*.md")):
+    for path in _pattern_files(repo_root, "helpful"):
         text = _lf_text(path)
         if not FRONTMATTER.match(text):
             continue
@@ -85,7 +89,7 @@ def _helpful_index(repo_root: Path) -> dict[str, tuple[str, str]]:
 def compile_anti_skills(repo_root: Path) -> dict:
     helpful = _helpful_index(repo_root)
     records = []
-    for path in sorted((repo_root / ANTI_ROOT).rglob("*.md")):
+    for path in _pattern_files(repo_root, "anti"):
         if path.name.lower() == "readme.md":
             continue
         text = _lf_text(path)

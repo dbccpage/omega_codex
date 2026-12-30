@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.Assembly.Homomorphisms.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.Assembly.Linear.Action
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.MetabelianUnipotent.GenusZeroBijective.Examples
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.MetabelianUnipotent.CompleteCurvesSurjective.InvariantCovering
+
+namespace ProPGrothendieck.HyperbolicCurves
+theorem surjectionGeometricOverBase_and_examples : (SurjectionGeometricOverBase ∧ ProperCoveringExample) ∧ InvariantIsoFromUniqueCurveMap ∧ GenusZeroBijectiveExamples := ⟨⟨surjectionGeometricOverBase_holds, properCoveringExample_holds⟩, linearAction_main, genusZeroBijectiveExamples_holds⟩
+end ProPGrothendieck.HyperbolicCurves

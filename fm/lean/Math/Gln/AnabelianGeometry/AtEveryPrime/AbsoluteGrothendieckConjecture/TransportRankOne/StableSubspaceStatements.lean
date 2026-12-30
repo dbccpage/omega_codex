@@ -1,0 +1,14 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TransportRankOne.StableSubspaceStatements
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TransportRankOne.PartStatements
+
+namespace AbsoluteGrothendieck.TransportRankOne
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.L0 Filter Topology
+
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+def StableSubspaceFromPartsAtEveryPrime : Prop := StableSubspaceFirstPart p → MinorLogDerivativePointIndependent p → S0_Of_atEveryPrime p
+
+end
+
+end AbsoluteGrothendieck.TransportRankOne

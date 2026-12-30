@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CuspidalExtensions.PuncturedLine.MembershipClosure
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CuspidalExtensions.Curves.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CuspidalExtensions.CuspConjugacy.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CuspidalExtensions.CuspConjugacy.Insertion
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CuspidalExtensions.CuspConjugacy.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CuspidalExtensions.CuspConjugacy.OneParameterGroups
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CuspidalExtensions.Extensions.Descent
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CuspidalExtensions.CuspidalInertia.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CuspidalExtensions.Curves.PullbackAlongSection
+
+namespace ProPGrothendieck.CuspidalExtension
+theorem curves_FE_holds : FillingLastCuspLemma := curves_FE_of_CU unitriangular_CU_holds
+theorem FD_holds : PullbackSectionLemma1 := pullbackSectionLemma1_of curves_FE_holds
+theorem cuspConjugacy_LX_holds : SurfaceGroupPairLemma := cuspConjugacy_LX_of_CU unitriangular_CU_holds
+theorem K1_holds : K1 := K1_of degreeFiltration_FI_holds cuspConjugacy_LX_holds
+theorem K2_holds : K2 := K2_of leadingTerms_FJ_holds cuspConjugacy_LX_holds CL_of unitriangular_CU_holds
+theorem pullbackReduction_XV_holds : PullbackSectionLemma2 := xv_of_cu_xu unitriangular_CU_holds movingCusp_unique_holds
+theorem cuspidalInertia_SG_of_GQ (h : GenericPointSpecialisations) : ExtensionSectionLemma := cuspidalInertia_SG_of_GQ_GE_FE_GZ_NC_K1_K2_XV_CU h GE_holds curves_FE_holds curves_GZ_holds placeValuationRingLemma_holds K1_holds K2_holds pullbackReduction_XV_holds unitriangular_CU_holds
+theorem pullback_along_section_of_GQ (h : GenericPointSpecialisations) : CurveIsPullbackOfMovingCusp := pullback_along_section_of_FD_SG_UB_CU FD_holds (cuspidalInertia_SG_of_GQ h) addedCusp_unique_holds unitriangular_CU_holds
+end ProPGrothendieck.CuspidalExtension

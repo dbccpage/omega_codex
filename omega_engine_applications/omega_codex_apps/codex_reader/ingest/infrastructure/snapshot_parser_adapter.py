@@ -25,6 +25,7 @@ from .dag_acl_parser import (
     parse_rung_micro_steps,
     parse_spine,
     parse_tfqm_tsv,
+    atlas_home,
     rung_micro_tsv_catalog,
 )
 from .dag_v2_acl_parser import parse_dag_v2_bundle
@@ -110,24 +111,25 @@ class GitAtlasSnapshotParser:
         )
         tracked_files = build_tracked_dag_files(dag_entries, evidence, layout_bytes)
 
+        home = atlas_home(all_entries)
         steps_bytes = _read_optional(
-            git_source, revision, all_entries, "atlas/reconstruction_steps.tsv"
+            git_source, revision, all_entries, f"{home}/reconstruction_steps.tsv"
         )
         reading_steps = parse_reading_steps_tsv(steps_bytes) if steps_bytes else ()
 
         micro_steps: list[RungMicroStepRecord] = []
         for rung_key, rel_path in rung_micro_tsv_catalog():
-            micro_bytes = _read_optional(git_source, revision, all_entries, rel_path)
+            micro_bytes = _read_optional(git_source, revision, all_entries, f"{home}/{rel_path}")
             if micro_bytes:
                 micro_steps.extend(parse_rung_micro_steps(rung_key, micro_bytes))
 
         open_bytes = _read_optional(
-            git_source, revision, all_entries, "atlas/reconstruction_open.tsv"
+            git_source, revision, all_entries, f"{home}/reconstruction_open.tsv"
         )
         open_obligations = build_open_obligations(claims, evidence, open_bytes)
 
         claim_map_bytes = _read_optional(
-            git_source, revision, all_entries, "atlas/atlas_claim_map.yaml"
+            git_source, revision, all_entries, f"{home}/atlas_claim_map.yaml"
         )
         if claim_map_bytes:
             claim_map_rev, claim_map_links, atlas_passages = parse_claim_map_yaml(
@@ -137,40 +139,40 @@ class GitAtlasSnapshotParser:
             claim_map_rev, claim_map_links, atlas_passages = None, (), ()
 
         atlas_md_bytes = _read_optional(
-            git_source, revision, all_entries, "atlas/atlas.md"
+            git_source, revision, all_entries, f"{home}/atlas.md"
         )
         atlas_sections = (
             parse_atlas_markdown_sections(atlas_md_bytes) if atlas_md_bytes else ()
         )
 
         changelog_bytes = _read_optional(
-            git_source, revision, all_entries, "atlas/atlas_change_log.md"
+            git_source, revision, all_entries, f"{home}/atlas_change_log.md"
         )
         changelog_entries = (
             parse_changelog_markdown(changelog_bytes) if changelog_bytes else ()
         )
 
         provenance_bytes = _read_optional(
-            git_source, revision, all_entries, "atlas/PROVENANCE.json"
+            git_source, revision, all_entries, f"{home}/PROVENANCE.json"
         )
         provenance_entries = (
             parse_provenance_json(provenance_bytes) if provenance_bytes else ()
         )
 
         tfqm_bytes = _read_optional(
-            git_source, revision, all_entries, "atlas/reconstruction_tfqm.tsv"
+            git_source, revision, all_entries, f"{home}/reconstruction_tfqm.tsv"
         )
         tfqm_records = parse_tfqm_tsv(tfqm_bytes) if tfqm_bytes else ()
 
         tfqm_mig_bytes = _read_optional(
-            git_source, revision, all_entries, "atlas/tfqm_migration.md"
+            git_source, revision, all_entries, f"{home}/tfqm_migration.md"
         )
         tfqm_migration_md = (
             tfqm_mig_bytes.decode("utf-8", errors="replace") if tfqm_mig_bytes else ""
         )
 
         readme_bytes = _read_optional(
-            git_source, revision, all_entries, "atlas/README.md"
+            git_source, revision, all_entries, f"{home}/README.md"
         )
         atlas_readme_md = (
             readme_bytes.decode("utf-8", errors="replace") if readme_bytes else ""

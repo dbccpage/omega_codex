@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CuspSections.Assembly.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPTrees.Assembly.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CuspSections.Assembly.VertexStep
+
+
+namespace AbsoluteGrothendieck.TruncatedMagnusSeries.Top
+open AbsoluteGrothendieck.TruncatedMagnusSeries
+variable (p : ℕ) [Fact p.Prime]
+
+theorem eigenvectorLinearPartsSpan_holds_atEveryPrime : EigenvectorLinearPartsSpanAtEveryPrime p := eigenvectorLinearPartsSpan_of_vertexTheorem_atEveryPrime p (AbsoluteGrothendieck.ProPTreeDecomposition.Top.graphOfGroupsVertexTheorem_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.TruncatedMagnusSeries.Top

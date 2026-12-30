@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-704. When the target's designated edge has no reverse, an unordered morphism is ordered (uhom_ordered_of_oneway). Source: dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N16.",
-  "statement_sha256": "6029009d3c98429fcb3cf137e984e9b64980d128df7b503efa3980473ca82343",
+  "statement_sha256": "d778c0af5e8cc082be12906d18d9aef649c652fe105d9f8b9e9c41e934ec3e1f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "8c43c4e65d1a91dbc97f9cd34350b2b056582033712f0d2e09c83835922677b4"
     },
     "rationale": "A preserving map cannot send the designated edge to its reverse in a target that refutes that reverse.",
-    "reviewed_statement_sha256": "6029009d3c98429fcb3cf137e984e9b64980d128df7b503efa3980473ca82343",
+    "reviewed_statement_sha256": "d778c0af5e8cc082be12906d18d9aef649c652fe105d9f8b9e9c41e934ec3e1f",
     "slug": "unordered-arrow-is-ordered-into-one-way-target",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

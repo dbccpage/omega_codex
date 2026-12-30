@@ -1,0 +1,9 @@
+import Gln.AutomorphicForms.GeneralLinear.Proofs.LocalZetaFunction.WhittakerFunctions.BlockMeansVanish
+
+noncomputable section
+namespace GeneralLinearForms.Proofs₂.LocalZetaWhittakerVanishing
+open GeneralLinearForms.LocalZetaFunction
+
+theorem main : GeneralLinearForms.AdelicAnalysis.St_psi → GeneralLinearForms.EisensteinSums.MirabolicCoefficientProperties → GeneralLinearForms.AdelicAnalysis.St_avg → GeneralLinearForms.MirabolicExpansion.St_co1 → ConstantTermVanishingExtends := GeneralLinearForms.Proofs₂.WhittakerBlockMeansVanish.main'
+
+end GeneralLinearForms.Proofs₂.LocalZetaWhittakerVanishing

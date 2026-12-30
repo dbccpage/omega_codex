@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.RayClassCharacters.ReductionToRay
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.RayClassCharacters.AbsoluteGaloisForm
+set_option autoImplicit false
+
+namespace ArtinGalois.ReciprocityTheoremAssembly
+
+theorem r11_2b_holds : PrimeWithUnitPowerResidues := ArtinGaloisProofs.RayClassCharacter.r11_2b_of_ray ArtinGaloisProofs.RayClassCharacter.existsRayClassCharacter_holds
+
+end ArtinGalois.ReciprocityTheoremAssembly

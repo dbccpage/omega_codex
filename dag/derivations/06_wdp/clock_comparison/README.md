@@ -85,7 +85,7 @@ claim also needs a common invariant signal speed, a physically justified
 calibration and a Lorentzian interval law. Sources are
 [DER-53](../../../../dag/derivations/06_wdp/der_53_wdp_discrete_gauss_bonnet_and_regge_curvature_split.md),
 [its Lean statements](../../../../fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean)
-and [IMG-02](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#img-02).
+and [IMG-02](../../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#img-02).
 
 A **reference frame** would be a calibrated finite family of reference
 histories with a rule for assigning time and spatial coordinates to events.
@@ -120,7 +120,7 @@ the resulting geometry. Those premises can be stated before any continuum
 reconstruction. Sources are
 [TFQ-0682](../../../../dag/derivations/03_finite_obstruction/tfq_0682_discrete_regge_bianchi_identity_and_flat_system.md),
 [chapter 16](../../../../code/rust/wdp/chapters/ch16_spatial_curvature.rs)
-and [IMG-08](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#img-08).
+and [IMG-08](../../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#img-08).
 
 ## Verification
 

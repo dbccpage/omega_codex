@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ConverseTwist.TwistedFamily
+set_option autoImplicit false
+
+theorem ArtinGaloisProofs.ConverseTheoremNiceness.twistP_holds : ArtinGaloisProofs.ConverseTheoremNiceness.TwistP := ArtinGaloisProofs.ConverseTwistedParameters.main

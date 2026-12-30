@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24360. Recovered claim (low value): Nesting a declared unary operator to any depth over a term with declared symbols/operators introduces no undeclared symbol or operator (fixed_alphabet_nesting_preserves_declarations) Read in ../../../../fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean (sha256 eb8e353420d8), lines 49-85. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "ff71f629027677fe5f4e502256ac36c091945f791512c4099a314d65cb9a041f",
+  "statement_sha256": "a89b1a1bb34e2079c68cb291a0415842e678aced0f708a7ad8efd7938eb48a65",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -60,7 +60,7 @@
   "taxonomy_review": {
     "matching_source": "DER-24360",
     "rationale": "Inherited subject classification from discharged source DER-24360.",
-    "reviewed_statement_sha256": "ff71f629027677fe5f4e502256ac36c091945f791512c4099a314d65cb9a041f",
+    "reviewed_statement_sha256": "a89b1a1bb34e2079c68cb291a0415842e678aced0f708a7ad8efd7938eb48a65",
     "slug": "unary-nesting-preserves-declared-alphabet",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

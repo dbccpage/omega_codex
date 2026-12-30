@@ -1,0 +1,75 @@
+# Research Paper Relational Normal Form Specification
+# Schema: coda.nf.research.paper.v1
+# AuthorityEffect: None.
+
+schema_version: coda.nf.research.paper.v1
+
+header:
+  title: "Projection Obstruction for Factorized States"
+  subtitle: "Nonlinear Dynamics, Conditional ℓ¹ Diagnostics, and Exact Short-Time Defect Bounds"
+  author: "Jeremy H. Carroll"
+  date: "2026-10-11"
+  version: "6.9.14"
+
+coda_layer: "FOC"
+
+vocabulary_note: |
+  This paper shares with the earlier component papers a checklist of structural roles
+  (what counts as a difference, what carries it, what repairs are licensed, what residue
+  survives, and what the paper authorises --- here, nothing). That checklist is declared
+  in full in Appendix A. It is bookkeeping vocabulary, not standard mathematical usage.
+
+abstract:
+  abstract_text: |
+    For finite one- and two-local quantum dynamics starting from a product state,
+    we establish the exact raw pair-defect bound D_e(t) >= nu_e t - 24 g^2 t^2,
+    where g is the full incident interaction norm. All-order derivative estimates
+    provide local coefficients and explicit Taylor remainders. Polynomial lifting
+    gives a finite onset-or-invariance certificate. For connected cumulants this
+    combines with a Steiner-tree lower bound.
+  why_a_researcher_should_care: |
+    Mean-field, Hartree-Fock, product-state ansatz, and tensor-factor approximations
+    compress correlated states into tractable product data. This paper isolates a finite
+    structural cost of that compression: a direction-valued normal rate, a declared route
+    from local residuals to measurements, and an exact short-time defect-density theorem.
+
+sections:
+  - section_index: 1
+    heading: "1. Introduction & Related Work"
+    subsections:
+      - "1.1 Setting and Problem Statement"
+      - "1.2 Prior Work on Entanglement Defect Bounds"
+    formula_uuids:
+      - "f0000000-0000-0000-0000-000000000001"
+  - section_index: 2
+    heading: "2. Mathematical Foundations & Primitive Differences"
+    subsections:
+      - "2.1 Discrete Complex and Cochains"
+      - "2.2 The Raw Pair-Defect Functional"
+    formula_uuids: []
+
+claims:
+  - claim_id: "T1"
+    claim_type: "Theorem"
+    statement: "For any finite one- and two-local Hamiltonian H and product state rho_0, the raw pair defect satisfies D_e(t) >= nu_e t - 24 g^2 t^2 for all t >= 0."
+    formula_uuids:
+      - "f0000000-0000-0000-0000-000000000001"
+    verification_level: "F0_unverified_conjecture"
+    python_test_target: null
+    lean4_theorem_target: null
+    status: "UNVERIFIED"
+
+formulas:
+  - uuid: "f0000000-0000-0000-0000-000000000001"
+    latex_source: "D_e(t) \\geq \\nu_e t - 24 g^2 t^2"
+    formula_type: "display"
+    symbols: ["D_e", "t", "\\nu_e", "g"]
+    sha256: "06b186437314f945aebdfff183c0538d2c79db13e15e9d6a6bfa31be202b165a"
+
+antibodies:
+  - antibody_id: "ANTI-MATRIX-PSD-FALLACY"
+    description: "Assuming a Hermitian matrix is positive semi-definite without verifying all eigenvalues >= 0"
+    falsification_pattern: "min(eigenvalues) < -1e-12"
+  - antibody_id: "ANTI-TRIVIAL-SOLVER-DEPOSIT"
+    description: "Returning hardcoded zeros or uncoupled heuristic single sweeps"
+    falsification_pattern: "all(x == 0 for x in solver_result)"

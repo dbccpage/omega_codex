@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ShuffleProductCycle.ReductionToEquivariance
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ShuffleProductCycle.ConeChangeOfVariables
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ShuffleProductCycle.PrismEquivariant
+set_option autoImplicit false
+
+theorem ArtinGalois.QuotientStokesForms.cyc2H_holds : ArtinGalois.QuotientStokesForms.LinearConeReplacementOfHolomorphic :=
+  ArtinGaloisProofs.z6cyc2.cyc2H_of2 ArtinGaloisProofs.z6cyc2.coneVar_holds ArtinGaloisProofs.z6cyc2.prismEquivariant_holds

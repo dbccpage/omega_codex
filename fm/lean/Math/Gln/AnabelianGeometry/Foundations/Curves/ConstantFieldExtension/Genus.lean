@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantFieldExtension.GenusReduction
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantFieldExtension.ConormDegree
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantFieldExtension.LinearIndependence
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantFieldExtension.RiemannRochSpan
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantFieldExtension.GenusComparison
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldLFunctionRoots₂
+
+theorem constantExtension_genus_holds : BC0Gen :=
+  constantExtension_genus_of_conorm conormExistsSameDegree_holds constantExtensionLinearIndependent_holds conormSectionsSpanned_holds riemannRochDimensionDrop_holds
+
+end FunctionFieldLFunctionRoots₂
+end G
+end PadicSections

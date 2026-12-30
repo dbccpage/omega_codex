@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.NodeTower
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.TreeAndCurves
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.NodeTowers.Main
+
+namespace AbsoluteGrothendieck.NodalSurfaceGroup
+variable (p : ℕ) [Fact p.Prime]
+
+theorem nodeGivesBranchPoint_holds_atEveryPrime : ClosedSurfaceTowers.N.NodalStatementAtEveryPrime p := NodeTowers.tow_of_atEveryPrime (nodalTheoremClosed_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.NodalSurfaceGroup

@@ -1,0 +1,64 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.Assembly.NodeFamilyGraph
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.Double.GraphOfGroups
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.Double.CuspNodeFamily
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.Double.ActionExtension
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.Double.CrossingHomomorphism
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.VertexGroupAction.ConstantExponent
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.VertexGroupAction.GaloisMain
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.VertexGroupSides.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.CuspOrthogonality.OneCusp
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.VertexGroupRigidity.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.VertexGroupRigidity.CharacterTree
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.ProfiniteTree.VertexRepresentatives
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.ProfiniteTree.FixedVertex
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.ProfiniteTree.TwoFixedVertices
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.ProfiniteTree.CuspElementsInVertexGroups
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.ProfiniteTree.Connectedness
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.CrossedMapsCoboundaries.CrossedMapSpan
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.CrossedMapsCoboundaries.StabiliserCoboundaries
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.CrossedMapsCoboundaries.StabiliserTransport
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.CrossedMapsCoboundaries.OpenNormalTree
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.RankCount.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.RankCount.VertexGroupRanks
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.InfiniteIndexFreeness.FiniteDimension
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.InfiniteIndexFreeness.Primitivity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.OpenSubgroupClasses.OpenRetract
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.VertexGroups.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.RelationDescent.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.VertexRelation.LevelRelationReduction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.RelatorNormalForm.Main
+
+namespace AbsoluteGrothendieck.ProPTreeDecomposition.Top
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem existsTreeNoPartCoboundary_holds : ExistsTreeNoPartCoboundary p := VertexGroupRigidity.existsTreeNoPartCoboundary_of_characterTree p
+theorem coboundaryFixesVertex_holds₂ : CoboundaryFixesVertex p := EffectiveTreeProperty.coboundaryFixesVertex_holds p
+theorem fixesTwoVerticesFixesEdge_holds : FixesTwoVerticesFixesEdge p := EffectiveTreeProperty.tr_star_main p
+theorem coboundaryOnStabilisers_holds : CoboundaryOnStabilisers p := CrossedMapsCoboundaries.coboundaryOnStabilisers_of_coboundaryFixesVertex p (coboundaryFixesVertex_holds₂ p)
+theorem treeForOpenNormalSubgroup_holds : TreeForOpenNormalSubgroup p := CrossedMapsCoboundaries.treeForOpenNormalSubgroup_of_coboundaryFixesVertex p (coboundaryFixesVertex_holds₂ p)
+theorem crossingHomNeZero_holds : CrossingHomNeZero p := DoubleActionExtension.crossingHomNeZero_of_treeCocycleSpans p (CrossedMapsCoboundaries.treeCocycleSpans_holds p) (coboundaryFixesVertex_holds₂ p)
+theorem vertexGroupRankSum_holds : VertexGroupRankSum p := TreeRankCount.rank_of p (FreeFundamentalGroup.fr_fd_main p)
+theorem nearOneKeepsStabilisers_holds : NearOneKeepsStabilisers p :=
+  VertexGroupRigidity.nr_near_of p (CrossedMapsCoboundaries.move_main p) (coboundaryOnStabilisers_holds p) (coboundaryFixesVertex_holds₂ p) (fixesTwoVerticesFixesEdge_holds p) (EffectiveTreeProperty.tr_reps_main p)
+
+theorem vertexRelation_of_jumps_of_descent (hD : ConnectingMapJumps p) (hR : VertexRelation.JumpRelationDescent p) : RelationStatement p :=
+  hR (VertexRelation.jumpRelationUnitCoeffsUnique_of_connectingMapJumps p hD (crossingHomNeZero_holds p) (VertexRelationFromLevel.modPHomLiftsToPadicInt_holds p)) (VertexRelationFromLevel.root_main p) VertexRelationFromLevel.procyclicInterSubgroup_holds
+    VertexRelationFromLevel.procyclicCosetOrbitCount_holds (VertexRelationFromLevel.modPHomLiftsToPadicInt_holds p) (FreeFundamentalGroup.fr_prim_main p) (treeForOpenNormalSubgroup_holds p) (EffectiveTreeProperty.tr_reps_main p)
+
+theorem vertexGroupsMarkedByEdges_of_jumps_of_freeness (hD : ConnectingMapJumps p) (hR : RelationStatement p) (hF : FreenessStep p) : VertexGroupsMarkedByEdges p :=
+  MarkedVertexGroups.vertexGroupsMarkedByEdges_of_steps p hR (TreeRankCount.cnt_main p) (vertexGroupRankSum_holds p) hD hF (FreeFundamentalGroup.fr_fd_main p) (treeForOpenNormalSubgroup_holds p)
+    (AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.RelatorNormalForm.a3_main p)
+
+theorem graphOfGroupsFromNodes_of_vertexGroupsMarkedByEdges (hV : VertexGroupsMarkedByEdges p) : GraphOfGroupsFromNodes p :=
+  DoubleActionExtension.graphOfGroupsFromNodes_of_actionExtendsToDouble p (DoubleActionExtension.familyHypotheses_holds₂ p) (TreeCuspOrthogonality.orthogonalityOneCusp_holds p) (existsTreeNoPartCoboundary_holds p) (EffectiveTreeProperty.tr_reps_main p) hV
+    (VertexGroupSides.s2_side_main p) (coboundaryOnStabilisers_holds p) (EffectiveTreeProperty.tr_conn_main p) (EffectiveTreeProperty.tr_pert_main p) (fixesTwoVerticesFixesEdge_holds p)
+    (nearOneKeepsStabilisers_holds p) (DoubleActionExtension.actionExtendsToDouble_holds p)
+
+theorem actsOnReducedProPTree_of_vertexGroupsMarkedByEdges (hV : VertexGroupsMarkedByEdges p) : ActsOnReducedProPTree p := actsOnReducedProPTree_of_existsTreeNoPartCoboundary p (existsTreeNoPartCoboundary_holds p) (EffectiveTreeProperty.tr_reps_main p) hV
+
+theorem graphOfGroupsPairedFlags_of_vertexGroupsMarkedByEdges (hV : VertexGroupsMarkedByEdges p) : GraphOfGroupsPairedFlags p :=
+  z1p_of p (VertexGroupAction.stab_main p) (graphOfGroupsFromNodes_of_vertexGroupsMarkedByEdges p hV) (VertexGroupAction.edgeGroupsCyclotomicAction_holds p) (VertexGroupAction.cyclotomicActionWeightOne_holds p)
+    (VertexGroupAction.galois_stableUnderOpenSubgroup_holds₃ p) (FreeSystemCharacters.finiteRankClosedSubgroupRetract_holds p)
+end
+end AbsoluteGrothendieck.ProPTreeDecomposition.Top

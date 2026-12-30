@@ -12,7 +12,7 @@ This directory is the **single canonical Lean 4 home** for [`ANA-057-NORMAL-FORM
   ```powershell
   lake build NormalForms
   ```
-- **Flat YAML contract estate:** [`atlas/ANA-010-NORMAL-FORMS/normal_forms/`](../../../atlas/ANA-010-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 52 flat files)
+- **Flat YAML contract estate:** [`atlas/ANA-010-NORMAL-FORMS/normal_forms/`](../../../atlas/ANA-010-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 76 flat files)
 
 ## Canonical Modules
 
@@ -41,8 +41,9 @@ This directory is the **single canonical Lean 4 home** for [`ANA-057-NORMAL-FORM
 | `SimplicialBoundaryHomology` | `SimplicialBoundaryHomology.lean` | GBQNF and simplicial homology (`NF-45`): Stokes nilpotence, coboundary repair soundness, simplicial face identity for all `k`, Bucket C scoped Euler-Poincare. 19 public theorems; 100% `#print axioms`. |
 | `AlephObligationBridges` | `AlephObligationBridges.lean` | Aleph bridges and derivation obligations 19-32 (`NF-46`): upstream bridges to `PrimDiff`/`PointedRelations` where present, local finite-carrier discharges where absent, `bool_irrefl_symm_implies_cotrans`, transitivity-vs-cotransitivity separations (`neq_not_trans`, `dir01_trans`/`dir01_not_cotrans`), and isomorphism-invariant `tied_minimizers_non_isomorphic` on `Fin 4`. Obligation 33 stays open (statement in `BoxedLawsStatement.lean` under `NF-48`). 77 public theorems; 100% `#print axioms`. |
 | `BoxedLawsStatement` | `BoxedLawsStatement.lean` | Lean statement of the two boxed laws of S(n) (`NF-48`, TFQ-0510 missing obligation): `SnTower` with declared parameters, `BoxedLawOne` / `BoxedLawTwo` / `BoxedLaws` as named propositions, a model of both laws, one violation of each law, independence of the two laws, and the provenance-list form as a Law-1 instance. The laws are stated, not established as theorems; `obl.narnf.boxed_law_two` stays open. 11 public theorems; 100% `#print axioms`. |
+| `PermissionSoundnessStatement` | `PermissionSoundnessStatement.lean` | Statement for `obl.efnf.permission_soundness_precondition` of `nf.security.efnf` (`NF-49`): `PermissionSound` on terms of a policy, a decision time and a view adapter. The masked view satisfies it. The identity view, a constant view, and a view masked with the data-time policy do not. Commutation and permission soundness are independent. The obligation stays open because it is checked per adapter. 6 public theorems; 100% `#print axioms`. |
 | `RuntimeSecurityAndMotionLaws` | `RuntimeSecurityAndMotionLaws.lean` | Runtime, security, motion, sheaf and exact-rational LP laws (`NF-47`): fixed contract IDs (`nf.security.efnf`, `nf.motion.horizon_emission`), noninterference-derived `SoundProjection`, scoped ASCNF gluing, MSSN off-image/report-collapse obstruction, rent/firewall/void laws, HENF type-level authority fence, scoped LRBNF locality, scoped ZFNF `MatrixShape`/`WellShapedLP` weak duality and worked LP witnesses. 82 public theorems; 100% `#print axioms`. |
-| `CoverageRegister` | `CoverageRegister.lean` | Accounting register: 38 Rust modules + 121 index contracts + 62 obligation rows (60 `obl.*` + 2 `bqnf.obligation.*`) = 221 entries (`117` `MECHANIZED_CANONICAL`, `1` `MECHANIZED_SIBLING_ALEPH`, `33` `TESTED_RUST_ONLY`, `70` `OPEN`; 56 of 62 obligations mechanized, 6 open). The register itself discharges no theorem. |
+| `CoverageRegister` | `CoverageRegister.lean` | Accounting register: 43 Rust modules + 121 index contracts + 62 obligation rows (60 `obl.*` + 2 `bqnf.obligation.*`) = 226 entries (`117` `MECHANIZED_CANONICAL`, `1` `MECHANIZED_SIBLING_ALEPH`, `38` `TESTED_RUST_ONLY`, `70` `OPEN`; 56 of 62 obligations mechanized, 6 open). The register itself discharges no theorem. |
 
 ## Boundary Rules
 

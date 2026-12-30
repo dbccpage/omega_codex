@@ -13,7 +13,7 @@ Evaluation Preorders, Quotient Residuals, Closure Charge, and Observer-Selected 
 **Lexicon Root Typing:** In the canonical CODA two-root ontology, Root W designates the Genesis admission kernel $K = (X, R, \operatorname{Irr}(R))$ with designated witness $d = (a, b, w : R(a, b))$, capturing primitive difference as an admitted, unentailed non-identification. In strict contrast, Paper A's cochain complex and defect spaces are typed exclusively as **Root P** (the evaluation kernel and quotient defect $Q^1 = C^1 / \operatorname{im}(d_0)$). Root P evaluates inconsistency across local comparisons; it is an evaluation readout, not the admission origin, and Root P is never conflated with Root W.
 **Status:** candidate republication v2.10.0 (v2.10 release remediation: S6 morphism invariant audit and 432 retraction, quantum principal minors PSD and Schatten-1 trace distance remediation, concrete 6-vertex RP^2 torsion witness deposit, Lean-backed scope alignment)
 **Publication note:** This version is a corrected finite axiomatics republication. The finite degree-1 core is EMBED-strength and Lean-backed; Conditional Reflection remains conjectural pending the initiality-to-reflection lemma.
-**Authority:** none conferred by the obstruction diagnostics (Φ₁, Γ₂, R_cl) alone; this document supplies foundational vocabulary, not authority (see §0.2 A9, §2.3, §2.4, and docs/nonclaims.md)
+**Authority:** none conferred by the obstruction diagnostics (Φ₁, Γ₂, R_cl) alone; this document supplies foundational vocabulary, not authority (see §0.2 A9, §2.3, §2.4, and the Boundary fences in [paper_claim_ledger.md](paper_claim_ledger.md))
 **Branch material:** quarantined into supplementary notes
 **Main claim:** obstruction is quotient residual; closure failure is d₁-charge; measured magnitude is observer-selected
 
@@ -110,7 +110,7 @@ The deposited $\Gamma_2$ in this table is raw closure, $\lVert d_1 h\rVert_1$. A
 §0.2 — Standing Assumptions and Scope (Reader's Map)
 ----------------------------------------------------
 
-This section consolidates, near the front, the hypotheses and scope boundaries that the rest of the paper develops in place. It introduces no new commitment: each assumption is established where cited, and the per-result status of every theorem is tabulated in the **Claim-Type Ledger** (§2.4), with the full boundary of non-claims in **Adversarial Boundary Adjudication** (§2.3) and `docs/nonclaims.md`.
+This section consolidates, near the front, the hypotheses and scope boundaries that the rest of the paper develops in place. It introduces no new commitment: each assumption is established where cited, and the per-result status of every theorem is tabulated in the **Claim-Type Ledger** (§2.4), with the full boundary of non-claims in **Adversarial Boundary Adjudication** (§2.3) and `the Boundary fences in [paper_claim_ledger.md](paper_claim_ledger.md)`.
 
 GTOC implementation role:
 Paper 000 supplies the finite degree-1 obstruction window once a regime declares:
@@ -157,7 +157,7 @@ A replayable detector/profile is not automatically adequate for a claim. A colla
 
 **Public status sentence.** This paper's finite degree-1 core is EMBED-strength and Lean-backed. The compiled Lean files formalize the triangle replay, $\kappa^1$ well-definedness, the exact-sequence sector split, closure-ratio bound, observer passivity, finite observer-family order, and grammar cardinality bound. No derived-category, ISO, EQUIV, ADJOINT, higher-cohomology, Gromov-seminorm, or cup-product upgrade is claimed here.
 
-**What this paper does not claim.** It does not select a universal norm, derive physics/quantum mechanics/authority, or extend to infinite-dimensional or multi-step composition regimes without the separately declared hypotheses. See §2.3 and docs/nonclaims.md for the complete list.
+**What this paper does not claim.** It does not select a universal norm, derive physics/quantum mechanics/authority, or extend to infinite-dimensional or multi-step composition regimes without the separately declared hypotheses. See §2.3 and the Boundary fences in [paper_claim_ledger.md](paper_claim_ledger.md) for the complete list.
 
 **Primitive Difference and Evaluation Kernel Contract (pre-physical vocabulary).** In the CODA two-root architecture, "primitive difference" strictly designates Root W: the admitted irreflexive relation $K = (X, R, \operatorname{Irr}(R))$ with designated witness $d = (a, b, w : R(a, b))$, representing an unentailed admission boundary. In contrast, Paper A's cochain calculus operates strictly as Root P: the evaluation kernel and quotient defect $Q^1 = C^1 / \operatorname{im}(d_0)$ diagnosing local comparisons on declared carriers. Root P is an evaluation readout, not the admission origin. A symbol such as $D(x,y)=y-x$ or $d_0\alpha$ is admissible only after declaring: the carrier or site set being compared; the orientation/comparison maps; the codomain or edge stalk; the admissible repair class; the closure witness $d_1d_0=0$ when quotient closure is used; the observer gauge/norm that turns a residual into a number; and the terminal-policy boundary that checks any non-authoritative routing label. Root P and Root W are never conflated.
 
@@ -1769,7 +1769,7 @@ Primitive Difference in the GTOC root sense is not the scalar subtraction formul
 ### FORMALIZATION LEDGER — COMPILED LEAN ANCHORS AND OPEN BOUNDARY
 
 Formalization-status firewall:
-The compiled Lean 4 modules in `lean4/` support this paper's finite-core claims. They do not, by themselves, discharge PL-GTOC obligations or GTLA authority claims. A PL-GTOC or GTLA status change requires an explicit theorem-ledger mapping, hypotheses check, build receipt, axiom/sorry audit, and adversary acceptance.
+The Lean modules, now namespaces of [8.1.CodaPrimitiveAxiomatics.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean), support this paper's finite-core claims. They do not, by themselves, discharge PL-GTOC obligations or GTLA authority claims. A PL-GTOC or GTLA status change requires an explicit theorem-ledger mapping, hypotheses check, build receipt, axiom/sorry audit, and adversary acceptance.
 
 The finite degree-1 core is not a future proof queue. It is EMBED-strength finite obstruction calculus with compiled Lean 4 kernel lemmas verified under `v4.34.0-rc1`:
 

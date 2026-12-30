@@ -1,0 +1,36 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HodgeTateWeights.EigensectionCount
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.EigensectionCount.Count
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.Truncations.PureWeightEigenvector
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.KummerCharacters.LinearFactors
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.KummerCharacters.ImageLattice
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.GaussPoints.AlgebraicPointSection
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.GaussPoints.PointsOverZeros
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.SenOperator.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.SenOperator.PowerSeriesOperator
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HodgeTateWeights.PointSeparation.Main
+
+namespace AbsoluteGrothendieck.CurveHodgeTateWeights
+variable (p : ℕ) [Fact p.Prime]
+
+theorem senMatrixExists_holds₂_atEveryPrime : SenMatrixExistsAtEveryPrime p := CurveSenOperator.senMatrixExists_proof_atEveryPrime p
+
+theorem w85_End_atEveryPrime : End_Cut_atEveryPrime p := CurveSenOperator.senOperator_end_atEveryPrime p
+
+theorem characterVectorIsSenEigenvector_holds_atEveryPrime : CharacterVectorIsSenEigenvectorAtEveryPrime p := Js.theta_eigenvector_of_pure_weight_atEveryPrime
+
+theorem sectionGivesEigensections_holds_atEveryPrime : SectionGivesEigensectionsAtEveryPrime p := EigensectionCount.dec_pt0_atEveryPrime (characterVectorIsSenEigenvector_holds_atEveryPrime p)
+
+theorem kummer_statement_holds_atEveryPrime : Kum_Cut_atEveryPrime p := CurveKummerCharacters.kummerLinearFactors_holds_atEveryPrime p
+
+theorem lattice_statement_holds_atEveryPrime : Lat_Cut_atEveryPrime p := CurveKummerCharacters.kummer_characters_image_lattice_atEveryPrime p
+
+theorem section_statement_holds_atEveryPrime : Sct_Cut_atEveryPrime p := GaussPoints.section_of_algebraic_point_atEveryPrime p
+
+theorem points_statement_holds_atEveryPrime : Pts_Cut_atEveryPrime p := GaussPoints.dep_pts_atEveryPrime p
+
+theorem point_separation_holds_atEveryPrime : Sep_Cut_atEveryPrime p := PointSeparation₃.points_separated_by_forms_atEveryPrime p
+
+theorem eigensection_count_holds_atEveryPrime : CoreStatement₂AtEveryPrime p := EigensectionCount.dec_core_atEveryPrime (senMatrixExists_holds₂_atEveryPrime p) (sectionGivesEigensections_holds_atEveryPrime p) kernelSolutionsBound_holds (w85_End_atEveryPrime p) (w85_Cls p) (kummer_statement_holds_atEveryPrime p)
+  (lattice_statement_holds_atEveryPrime p) (section_statement_holds_atEveryPrime p) (points_statement_holds_atEveryPrime p) (point_separation_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.CurveHodgeTateWeights

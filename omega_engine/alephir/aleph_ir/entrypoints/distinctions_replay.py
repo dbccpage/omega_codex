@@ -88,6 +88,8 @@ def outer():
 
 
 if __name__ == "__main__":
+    from aleph_ir.infrastructure.memory_cap import run_capped
+
     if "--inner" in sys.argv:
-        sys.exit(inner("--flip-probe" in sys.argv))
-    sys.exit(outer())
+        sys.exit(run_capped(lambda: inner("--flip-probe" in sys.argv)))
+    sys.exit(run_capped(outer))

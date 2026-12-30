@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Materializing U into instances breaks under admitDatum Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py (sha256 ef6c8a3824af), U section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "2af0b84c50bb8197163650e41fb7f2b9e5367bea46bd11afae3c1a394c50bd47",
+  "statement_sha256": "d613746b083416233bdccfe0e042a4b8e53751ff64d9e40d242082a3b1c74a0b",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "Replacing a uniform rule by its present list of instances agrees on the old carrier. After extending the data the uniform rule covers new argument tuples and the frozen list need not.",
-    "reviewed_statement_sha256": "2af0b84c50bb8197163650e41fb7f2b9e5367bea46bd11afae3c1a394c50bd47",
+    "reviewed_statement_sha256": "d613746b083416233bdccfe0e042a4b8e53751ff64d9e40d242082a3b1c74a0b",
     "slug": "uniform-rule-materialization-fresh-datum-transport-failure",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

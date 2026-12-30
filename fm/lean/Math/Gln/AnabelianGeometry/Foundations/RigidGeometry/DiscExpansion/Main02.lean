@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.DiscExpansion.Part02
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.DiscExpansion.Part01
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.DiscExpansion.FromParts
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.DiscExpansion.BaseChange
+import Gln.AnabelianGeometry.Foundations.RigidGeometry.DiscExpansion.SeriesMap
+noncomputable section
+namespace PadicSections.G.LocalCurveModels
+
+theorem residue_series_embedding_holds : ResidueSeriesEmbedding := residue_series_embedding_of coefficients_from_residue_field_holds reduction_eq_iff_series_eq_holds series_ring_hom_holds
+
+theorem exists_disc_series_map_holds : ExistsDiscSeriesMap := exists_disc_series_map_of residue_series_embedding_holds series_map_base_change_holds
+end PadicSections.G.LocalCurveModels

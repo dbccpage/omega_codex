@@ -1,0 +1,28 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.GodementJacquet.FunctionalEquation
+import Gln.ArtinConjecture.GaloisFields.LFunctions.GodementJacquet.SpanReduction
+import Gln.ArtinConjecture.GaloisFields.LFunctions.GodementJacquetTestFunction.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WhittakerSpan.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.ModerateGrowth.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LocalConvergence.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WhittakerUnipotentIntegral.Integrability
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WhittakerUnipotentIntegral.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.IwasawaShells.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.UnipotentUnfolding.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.GodementJacquetLocal.WhittakerUnfolding
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.UnipotentUnfolding.IwasawaHaarMeasure
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.HessenbergFourier.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ElementaryDecomposition.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WhittakerShellIntegral.ReductionToTorus
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WhittakerShellIntegral.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ShellIntegrals.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.ShellUnfolding.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ElementaryZetaIntegral.Main
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.WhittakerSupport.Main02
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WhittakerZetaIntegral.Main
+open ArtinGalois.Z ArtinGalois.LocalZetaUnfolding ArtinGalois.ShellFunctionIntegrals ArtinGalois.ShellSumWhittakerSupport in
+theorem ArtinSoluble.L.Nodes.godementJacquet_generic (llc : LocalCorrespondence.LLC) (ck : LocalCorrespondence.Checks) : ArtinGalois.Z.GodementJacquetGeneric :=
+  have g := equivariantShellOfSwap_holds shellIntegral_finiteness_holds shellIntegralUnfolding_holds swapA_holds swappedFunctionIntegral_holds swappedIntegralFubini_holds
+  have b := integrableOfWhittakerSupport_holds whittaker_support_holds mulP_holds
+  have core := coreL_holds int2_holds elementaryZetaIdentity_holds (convergenceOfShellSum_holds shP_holds iEqP_holds whittakerModerateGrowth_holds ck haarMeasureIwasawaFormula_holds swap_holds g b)
+    haarMeasureIwasawaFormula_holds hsF_holds dec_holds swap_holds elementaryZetaIdentity_holds (elementaryIdentityOfShellSum_holds shP_holds g b)
+  godementJacquetGenericOfJPSS_holds llc (godementJacquetInJPSSOfLocalIdentity_holds (zSpanM_holds matrixCoefficientModerateGrowth_holds whittakerModerateGrowth_holds conv_holds) (locJ_holds ck haarMeasureIwasawaFormula_holds uni_holds hessenbergFourier_holds core whittakerModerateGrowth_holds conv_holds)) jpssInGodementJacquetSpan_holds

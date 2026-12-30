@@ -1,0 +1,4 @@
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CurvesAndFunctionFields.ConstantExtension
+namespace PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution
+theorem curveAsChartDictionary_holds : CurveAsChartDictionary := dic_of_equidistributionPlaceCorrespondence equidistributionPlaceCorrespondence_holds
+end PadicSections.G.FunctionFieldLanglands.LocalSystemEquidistribution

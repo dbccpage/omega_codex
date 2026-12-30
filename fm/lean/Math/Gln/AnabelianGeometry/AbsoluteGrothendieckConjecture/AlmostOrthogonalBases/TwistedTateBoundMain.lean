@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AlmostOrthogonalBases.BoundStatements
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AlmostOrthogonalBases.TwistedTateBound.Main
+
+namespace AbsoluteGrothendieck.UniformSenBounds.Core
+
+theorem TBiThm : tateBoundPowOfBase := TwistedTateBound.tateBoundPowOfBase_holds
+
+end AbsoluteGrothendieck.UniformSenBounds.Core

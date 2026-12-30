@@ -1,4 +1,82 @@
-﻿import Foundations
+/-!
+# CODA-GTLA: local records, a finite evaluator, and a firewall
+
+One self-contained file, ordinary Lean 4 kernel only, no imports beyond the prelude.
+The namespace is `CodaGtla`; the vendored residual algebra is `Coda.A`.
+
+## Local statements
+
+| Paper | Lean |
+|---|---|
+| GTLA-D1 presentation | `Presentation` |
+| GTLA-D2 comparison span | `ComparisonSpan`, `diagSpan`, `compSpan` |
+| GTLA-D3 trace | `Trace`, `idTrace`, `compTrace`, `eraseTrace` |
+| GTLA-D4 terminal kinds | `TerminalOutcome`, `IsAuth`, `IsAnomalon`, `IsRefused` |
+| GTLA-D5 pipeline record | `PipelineInput`, `evaluatePipeline` |
+| GTLA-T1 | `diagSpan_cost_zero` |
+| GTLA-T2 | `compSpan_cost_subadditive` |
+| GTLA-T3 | `idTrace_work_zero` |
+| GTLA-T4 | `eraseTrace_id` |
+| GTLA-T5 | `eraseTrace_comp` |
+| GTLA-T6 | `pipeline_empty_sieve_refused` |
+| GTLA-T7 | `pipeline_closed_residual_anomalon` |
+| GTLA-T8 | `auth_disjoint_anomalon`, `auth_disjoint_refused`, `anomalon_disjoint_refused` |
+| GTLA-T9 | `non_promotion_firewall` |
+| GTLA-T10 | `observation_collision_distinct_authority` |
+
+`pipeline_licensed_exact_authorized` is the licensed branch of the finite `if`. It is not
+FDA standing soundness. GTLA-T1 to T5 are record equalities: they are not OR-T1 (pair
+gluing) and not a bicategory of comparison systems.
+
+## Cited, not replayed
+
+| Job | Home paper | What this file does |
+|---|---|---|
+| Obstruction leftover (Phi_1, Gamma_2) | FOC | Reads declared numbers |
+| Standing pair | FDA | Reads a licence flag; does not inhabit FDA `Standing` |
+| Transport square | MUR | Not re-proved |
+| Overlap glue | OR | Boolean `gluingSucceeded`; not OR-T1 |
+| Coarse/fine look | CS | Boolean `refinementConsistent`; not CS-T3 |
+| Leftover vector x - Cx | A | `Coda.A`, a separate residual algebra |
+
+No bicategory, no H3'' glue, no general LP duality, no `sorry`.
+-/
+
+
+/-!
+CodaReconstruction.Foundations
+
+Self-contained mathematical foundation definitions and theorems for CODA reconstruction.
+Zero external dependencies; ordinary Lean 4 kernel only.
+AuthorityEffect: None.
+-/
+
+namespace Coda
+
+universe u v w
+
+def Factors {X : Type u} {P : Type v} {Y : Type w}
+    (p : X → P) (q : X → Y) : Prop :=
+  ∃ g : P → Y, ∀ x, g (p x) = q x
+
+def FiberConstant {X : Type u} {P : Type v} {Y : Type w}
+    (p : X → P) (q : X → Y) : Prop :=
+  ∀ x y, p x = p y → q x = q y
+
+theorem factor_implies_constant {X : Type u} {P : Type v} {Y : Type w}
+    {p : X → P} {q : X → Y} (h : Factors p q) : FiberConstant p q := by
+  obtain ⟨g, hg⟩ := h
+  intro x y hxy
+  rw [← hg x, ← hg y, hxy]
+
+theorem collision_obstructs_factor {X : Type u} {P : Type v} {Y : Type w}
+    {p : X → P} {q : X → Y} {x y : X}
+    (same : p x = p y) (different : q x ≠ q y) : ¬ Factors p q := by
+  intro h
+  exact different (factor_implies_constant h x y same)
+
+end Coda
+
 
 /-!
 CodaReconstruction.A
@@ -310,67 +388,6 @@ theorem quotient_section (C : LinearMap V V)
 end Coda.A
 
 
-import A
-
-/-!
-# Reconstruction algebra used by CODA-GTLA
-
-There is no separate reconstruction GTLA module. Layered leftover claims
-reuse `CodaReconstruction.A`: residual of an idempotent correction, kernel
-placement, transport along a commuting map, and leftover classes as the
-cokernel.
--/
-
-#check Coda.A.residual_zero_iff
-#print axioms Coda.A.residual_zero_iff
-#check Coda.A.residual_in_kernel
-#print axioms Coda.A.residual_in_kernel
-#check Coda.A.residual_idempotent
-#print axioms Coda.A.residual_idempotent
-#check Coda.A.residual_transport
-#print axioms Coda.A.residual_transport
-#check Coda.A.range_fixed_iff
-#print axioms Coda.A.range_fixed_iff
-#check Coda.A.quotient_residual_iff
-#print axioms Coda.A.quotient_residual_iff
-#check Coda.A.quotient_universal
-#print axioms Coda.A.quotient_universal
-#check Coda.A.quotient_section
-#print axioms Coda.A.quotient_section
-
-
-import D01D02Records
-import T01SpanPullback
-import T02MasterNormalForm
-import T03AuthorityFirewall
-import Algebra
-
-/-!
-# CODA-GTLA programme wrapper (binding only)
-
-Re-exports kernels and reconstruction leftover algebra. Not a second theorem home.
--/
-
-namespace CodaGtla
-
--- Axiom Audits
-#print axioms diagSpan_cost_zero
-#print axioms compSpan_cost_subadditive
-#print axioms idTrace_work_zero
-#print axioms eraseTrace_id
-#print axioms eraseTrace_comp
-#print axioms pipeline_empty_sieve_refused
-#print axioms pipeline_licensed_exact_authorized
-#print axioms pipeline_closed_residual_anomalon
-#print axioms auth_disjoint_anomalon
-#print axioms auth_disjoint_refused
-#print axioms anomalon_disjoint_refused
-#print axioms non_promotion_firewall
-#print axioms observation_collision_distinct_authority
-
-end CodaGtla
-
-
 /-!
 # CODA-GTLA D01/D02: Records for CODA-GTLA: Layered Authority and the Master Normal Form
 
@@ -479,43 +496,6 @@ end CodaGtla
 
 
 /-!
-CodaReconstruction.Foundations
-
-Self-contained mathematical foundation definitions and theorems for CODA reconstruction.
-Zero external dependencies; ordinary Lean 4 kernel only.
-AuthorityEffect: None.
--/
-
-namespace Coda
-
-universe u v w
-
-def Factors {X : Type u} {P : Type v} {Y : Type w}
-    (p : X → P) (q : X → Y) : Prop :=
-  ∃ g : P → Y, ∀ x, g (p x) = q x
-
-def FiberConstant {X : Type u} {P : Type v} {Y : Type w}
-    (p : X → P) (q : X → Y) : Prop :=
-  ∀ x y, p x = p y → q x = q y
-
-theorem factor_implies_constant {X : Type u} {P : Type v} {Y : Type w}
-    {p : X → P} {q : X → Y} (h : Factors p q) : FiberConstant p q := by
-  obtain ⟨g, hg⟩ := h
-  intro x y hxy
-  rw [← hg x, ← hg y, hxy]
-
-theorem collision_obstructs_factor {X : Type u} {P : Type v} {Y : Type w}
-    {p : X → P} {q : X → Y} {x y : X}
-    (same : p x = p y) (different : q x ≠ q y) : ¬ Factors p q := by
-  intro h
-  exact different (factor_implies_constant h x y same)
-
-end Coda
-
-
-import D01D02Records
-
-/-!
 # CODA-GTLA T01: Span Pullback Theorems & Two-Level Cost Accounting
 
 Formalizes:
@@ -554,8 +534,6 @@ theorem eraseTrace_comp {P1 P2 P3 : Presentation}
 
 end CodaGtla
 
-
-import D01D02Records
 
 /-!
 # CODA-GTLA T02: Master Normal Form Pipeline & Factorization (GTLA-01)
@@ -645,9 +623,6 @@ theorem pipeline_closed_residual_anomalon (inp : PipelineInput)
 
 end CodaGtla
 
-
-import D01D02Records
-import T02MasterNormalForm
 
 /-!
 # CODA-GTLA T03: Authority Firewall & Partition Disjointness (GTLA-02, FDA-04)
@@ -739,3 +714,54 @@ theorem observation_collision_distinct_authority :
 end CodaGtla
 
 
+/-!
+# Reconstruction algebra used by CODA-GTLA
+
+There is no separate reconstruction GTLA module. Layered leftover claims
+reuse `CodaReconstruction.A`: residual of an idempotent correction, kernel
+placement, transport along a commuting map, and leftover classes as the
+cokernel.
+-/
+
+#check Coda.A.residual_zero_iff
+#print axioms Coda.A.residual_zero_iff
+#check Coda.A.residual_in_kernel
+#print axioms Coda.A.residual_in_kernel
+#check Coda.A.residual_idempotent
+#print axioms Coda.A.residual_idempotent
+#check Coda.A.residual_transport
+#print axioms Coda.A.residual_transport
+#check Coda.A.range_fixed_iff
+#print axioms Coda.A.range_fixed_iff
+#check Coda.A.quotient_residual_iff
+#print axioms Coda.A.quotient_residual_iff
+#check Coda.A.quotient_universal
+#print axioms Coda.A.quotient_universal
+#check Coda.A.quotient_section
+#print axioms Coda.A.quotient_section
+
+
+/-!
+# CODA-GTLA programme wrapper (binding only)
+
+Re-exports kernels and reconstruction leftover algebra. Not a second theorem home.
+-/
+
+namespace CodaGtla
+
+-- Axiom Audits
+#print axioms diagSpan_cost_zero
+#print axioms compSpan_cost_subadditive
+#print axioms idTrace_work_zero
+#print axioms eraseTrace_id
+#print axioms eraseTrace_comp
+#print axioms pipeline_empty_sieve_refused
+#print axioms pipeline_licensed_exact_authorized
+#print axioms pipeline_closed_residual_anomalon
+#print axioms auth_disjoint_anomalon
+#print axioms auth_disjoint_refused
+#print axioms anomalon_disjoint_refused
+#print axioms non_promotion_firewall
+#print axioms observation_collision_distinct_authority
+
+end CodaGtla

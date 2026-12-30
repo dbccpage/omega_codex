@@ -1,0 +1,17 @@
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.Cover
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.AnticoncentrationTransfer
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.MeanSquareTransfer
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.TowerHypotheses
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.MeanSquare
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.KuznetsovError
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.HaarMeanSquare
+import Gln.ArtinConjecture.GaloisFields.Families.WeightEstimate.TorusIdentity
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGaloisProofs.TraceWeightEstimate
+
+theorem meanSquare_holds : WeightEstimateFirstStep := meanSquare_of_primeSumMeanSquareBound axT (meanSquareBound_of_kuznetsov kuznetsov_mean_estimate (e0w_of_traceMean (trMean torusC)))
+
+theorem weightEstimate_of_anticoncentration (h : TraceAnticoncentration) : ArtinGalois.BaseChangeLemmaOfInputs.JWtE := weightEstimate_of_traceMean_estimates meanSquare_holds (ac_of axT h) cover
+
+end ArtinGaloisProofs.TraceWeightEstimate

@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaKummerVanishing.OfParts
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaKummerVanishing.ProLPart
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaKummerVanishing.ActiveCase
+
+namespace PadicSections
+namespace G
+
+theorem inertiaKummerVanishingSylow_holds : PadicSections.G.InertiaKummerVanishingSylow :=
+  inertiaKummerVanishingSylow_of proLPartModOpenSubgroup_holds characterTrivialOfConstantValue_holds
+
+end G
+end PadicSections

@@ -1,0 +1,25 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorSurfaceGroup.ConditionalTheorem
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorSurfaceGroup.FreeCover.ColumnIdentity
+
+namespace AbsoluteGrothendieck.SenOperatorClosedSurface.Top
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SecondMomentModules AbsoluteGrothendieck.ScaledProcyclicMoments AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.SenOperatorClosedSurface
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem freeCover_columnIdentity : AbsoluteGrothendieck.SenOperatorClosedSurface.FreeCoverTraces.Col_Cut p := AbsoluteGrothendieck.SenOperatorClosedSurface.FreeCoverTraces.columnIdentity_holds p
+
+theorem seriesValueWeightSum_holds : AbsoluteGrothendieck.SenOperatorClosedSurface.FreeCoverTraces.SeriesValueWeightSum p := AbsoluteGrothendieck.SenOperatorClosedSurface.Final.seriesValueWeightSum_of_columnIdentity p (freeCover_columnIdentity p)
+
+theorem freeCover_interpolation_holds : InterpS_Cut p :=
+  AbsoluteGrothendieck.SenOperatorClosedSurface.FreeCoverTraces.interpS_of_id p (AbsoluteGrothendieck.SenOperatorClosedSurface.Final.surfaceTraceIdentity_holds p) (seriesValueWeightSum_holds p)
+
+theorem surfaceDistributionOrderBound_holds : SurfaceDistributionOrderBound p := AbsoluteGrothendieck.SenOperatorClosedSurface.Final.orderBound_of_freeCover_interpolation p (freeCover_interpolation_holds p)
+
+theorem galois_surfaceSenTraceVanishing_holds : GaloisSurfaceSenTraceVanishing p := AbsoluteGrothendieck.SenOperatorClosedSurface.Final.galois_surfaceSenTraceVanishing_of_orderBound p (surfaceDistributionOrderBound_holds p)
+
+theorem surfaceSenConjOperatorsExist_unconditional : GaloisSurfaceSenConjOperatorsExist p := AbsoluteGrothendieck.SenOperatorClosedSurface.Final.surfaceSenConjOperatorsExist_holds p
+
+theorem galois_surfaceWeightTraceVanishing_holds : GaloisSurfaceWeightTraceVanishing p := AbsoluteGrothendieck.SenOperatorClosedSurface.Final.galois_surfaceWeightTraceVanishing_of_orderBound p (surfaceDistributionOrderBound_holds p)
+
+end
+end AbsoluteGrothendieck.SenOperatorClosedSurface.Top

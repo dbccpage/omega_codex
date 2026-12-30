@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.PatchedFamilies.PatchedComplexes
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Multivectors.Germ.PatchedComplexDefs
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.InducedAxis.FamilyStatements
+set_option synthInstance.maxHeartbeats 200000
+set_option maxHeartbeats 800000
+open Filter
+namespace ArtinSoluble.L.PatchedFamilies
+
+end ArtinSoluble.L.PatchedFamilies

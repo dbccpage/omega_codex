@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24594. Recovered claim (low value): Fixtures: the 2-point system is LGGR with a split; a 3-point fully related system is not LGGR (two_point_lggr, three_point_not_lggr). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), two_point_lggr, three_point_not_lggr. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:two_point_lggr) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "30b1b230e7bfd342a9be7eb565ef598084cb128291e40766d24e32fb8746ef8d",
+  "statement_sha256": "d9a2a6107639121bc67c31c6dbae217f2603a014cd08d7f631f9f2908a130e20",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "04bb3b6d4437995a64b30c6fb6a0f9df567b93062ffd818237ae7f22cf21c98a"
     },
     "rationale": "The two-point fixture satisfies the declared LGGR test with differing linked verdicts. The fully related three-point fixture fails the supplied test.",
-    "reviewed_statement_sha256": "30b1b230e7bfd342a9be7eb565ef598084cb128291e40766d24e32fb8746ef8d",
+    "reviewed_statement_sha256": "d9a2a6107639121bc67c31c6dbae217f2603a014cd08d7f631f9f2908a130e20",
     "slug": "two-and-three-point-local-global-fixtures",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
