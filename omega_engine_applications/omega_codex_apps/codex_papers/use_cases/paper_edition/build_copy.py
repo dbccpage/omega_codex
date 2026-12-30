@@ -44,6 +44,17 @@ def _release_zips(source: Path) -> list[str]:
     return sorted(path.name for path in source.iterdir() if name.fullmatch(path.name))
 
 
+def _is_link_loop(path: Path) -> bool:
+    """Ask the file system, because Path.resolve() returns a looping link unchanged from Python 3.13 on."""
+    try:
+        path.stat()
+    except FileNotFoundError:  # a dangling link; its target still decides
+        return False
+    except OSError:
+        return True
+    return False
+
+
 def _escaping_links(root: Path) -> list[str]:
     """Links in the copy that lead out of it, back into the source or anywhere else."""
     found = []
@@ -51,10 +62,7 @@ def _escaping_links(root: Path) -> list[str]:
         for path in (Path(directory) / name for name in (*folders, *files)):
             if not path.is_symlink():
                 continue
-            try:
-                inside = path.resolve().is_relative_to(root)
-            except (OSError, RuntimeError):  # a link loop
-                inside = False
+            inside = not _is_link_loop(path) and path.resolve().is_relative_to(root)
             if not inside:
                 found.append(path.relative_to(root).as_posix())
     return sorted(found)
