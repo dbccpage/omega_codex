@@ -109,6 +109,9 @@ pub struct AuditDecl {
     /// Complete direct dependency list, or `None` (incomplete or absent).
     pub deps: Option<Vec<String>>,
     pub attrs: AttrFacts,
+    /// Build identity of the record ([`decl_identity`]); `None` when the
+    /// record lacks a part it needs.
+    pub identity: Option<String>,
 }
 
 impl AuditDecl {
@@ -141,6 +144,7 @@ impl AuditDecl {
             type_key,
             deps,
             attrs: AttrFacts::from_record(record),
+            identity: decl_identity(record),
         }
     }
 }
@@ -609,6 +613,7 @@ mod tests {
                 elaboration: attrs.iter().map(|s| (*s).to_owned()).collect(),
                 not_queried: vec!["user attributes".into()],
             },
+            identity: Some(format!("id-{name}")),
         }
     }
 
@@ -764,5 +769,149 @@ mod tests {
         assert_eq!(trim_closure_check(&decls, &removed), vec!["b -> a"]);
         let removed: BTreeSet<&str> = ["b"].into();
         assert!(trim_closure_check(&decls, &removed).is_empty());
+    }
+}
+
+// ------------------------------------------------------------ replay binding
+
+/// Build identity of one exported declaration (review 1872 F1): what the
+/// replay `@a = @b := rfl` depends on. Kind, universe count, safety, type
+/// tree, and for every kind but `theorem` the value tree and the `extra`
+/// block (constructors, recursor rules). A theorem's proof is irrelevant to
+/// definitional equality and is left out. `None` when the record lacks a
+/// part the identity needs (a definition without an extracted value).
+pub fn decl_identity(record: &Value) -> Option<String> {
+    let kind = record.get("kind").and_then(Value::as_str)?;
+    let levels = record.get("level_params").and_then(Value::as_array).map(Vec::len)?;
+    let ty = record.get("type_tree")?;
+    let mut parts = vec![
+        Value::from("decl-identity/v1"),
+        Value::from(kind),
+        Value::from(levels as u64),
+        record.get("safety").cloned().unwrap_or(Value::Null),
+        ty.clone(),
+    ];
+    if kind != "theorem" {
+        let has_value = matches!(kind, "def" | "opaque");
+        if has_value {
+            if record.get("body_status").and_then(Value::as_str) != Some("extracted") {
+                return None;
+            }
+            parts.push(record.get("body_tree")?.clone());
+        }
+        parts.push(record.get("extra").cloned().unwrap_or(Value::Null));
+    }
+    let text = serde_json::to_string(&Value::Array(parts)).ok()?;
+    Some(crate::domain::accounting::sha256_hex(text.as_bytes()))
+}
+
+/// Outcome of binding one replay candidate's dependency closure.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ClosureBinding {
+    pub name: String,
+    /// Declarations compared (in the corpus and in the replay environment).
+    pub compared: usize,
+    /// Constants reached outside every non-toolchain loaded module.
+    pub toolchain_constants: usize,
+    pub mismatches: Vec<String>,
+}
+
+/// Walk `root`'s dependency closure in the replay environment's export
+/// (`fresh`, every non-toolchain loaded module, internal names included)
+/// and compare each reached declaration with the corpus record of the same
+/// name. A name absent from `fresh` belongs to a toolchain module (the
+/// caller checked every non-toolchain loaded module was exported). Theorems
+/// contribute their type dependencies only (proof irrelevance).
+pub fn bind_closure(
+    root: &str,
+    corpus: &BTreeMap<&str, Option<String>>,
+    fresh: &BTreeMap<String, Value>,
+) -> ClosureBinding {
+    let mut out = ClosureBinding { name: root.to_owned(), compared: 0, toolchain_constants: 0, mismatches: Vec::new() };
+    let mut seen: BTreeSet<String> = BTreeSet::new();
+    let mut stack = vec![root.to_owned()];
+    while let Some(n) = stack.pop() {
+        if !seen.insert(n.clone()) {
+            continue;
+        }
+        let Some(rec) = fresh.get(&n) else {
+            if n == root {
+                out.mismatches.push(format!("{n}: not in the replay environment's export"));
+            } else {
+                out.toolchain_constants += 1;
+            }
+            continue;
+        };
+        let here = decl_identity(rec);
+        match corpus.get(n.as_str()) {
+            None => out.mismatches.push(format!("{n}: reached in the replay environment but has no corpus record")),
+            Some(None) => out.mismatches.push(format!("{n}: corpus record lacks the parts its identity needs")),
+            Some(Some(id)) if here.as_deref() != Some(id.as_str()) => {
+                out.mismatches.push(format!("{n}: replay environment differs from the exported record"));
+            }
+            Some(Some(_)) => out.compared += 1,
+        }
+        let theorem = rec.get("kind").and_then(Value::as_str) == Some("theorem");
+        let field = if theorem { "deps_type" } else { "deps_direct" };
+        let complete = theorem
+            || matches!(rec.get("deps_value_status").and_then(Value::as_str), Some("complete" | "not-applicable"));
+        if !complete {
+            out.mismatches.push(format!("{n}: replay environment's dependency list incomplete"));
+            continue;
+        }
+        match rec.get(field).and_then(Value::as_array) {
+            Some(deps) => {
+                for d in deps {
+                    match d.as_str() {
+                        Some(s) => stack.push(s.to_owned()),
+                        None => out.mismatches.push(format!("{n}: malformed dependency")),
+                    }
+                }
+            }
+            None => out.mismatches.push(format!("{n}: no {field} in the replay environment's export")),
+        }
+    }
+    out
+}
+
+#[cfg(test)]
+mod binding_tests {
+    use super::*;
+    use serde_json::json;
+
+    fn rec(name: &str, kind: &str, body: Value, deps: &[&str]) -> Value {
+        json!({"name": name, "kind": kind, "level_params": [], "safety": "safe",
+               "type_tree": ["c", [null, "Nat"], []], "body_status": "extracted", "body_tree": body,
+               "deps_direct": deps, "deps_type": ["Nat"], "deps_value_status": "complete"})
+    }
+
+    #[test]
+    fn changed_upstream_value_is_a_mismatch() {
+        let exported = rec("up", "def", json!(["lit", 1]), &[]);
+        let replayed = rec("up", "def", json!(["lit", 0]), &[]);
+        let left = rec("left", "def", json!(["c", [null, "up"], []]), &["up", "Nat"]);
+        let ids: Vec<(String, Option<String>)> =
+            vec![("left".into(), decl_identity(&left)), ("up".into(), decl_identity(&exported))];
+        let corpus: BTreeMap<&str, Option<String>> = ids.iter().map(|(n, i)| (n.as_str(), i.clone())).collect();
+        let fresh: BTreeMap<String, Value> =
+            [("left".to_owned(), left.clone()), ("up".to_owned(), replayed)].into_iter().collect();
+        let b = bind_closure("left", &corpus, &fresh);
+        assert_eq!(b.mismatches.len(), 1, "{:?}", b.mismatches);
+        assert!(b.mismatches[0].starts_with("up:"));
+        let fresh_ok: BTreeMap<String, Value> =
+            [("left".to_owned(), left), ("up".to_owned(), exported)].into_iter().collect();
+        let ok = bind_closure("left", &corpus, &fresh_ok);
+        assert!(ok.mismatches.is_empty());
+        assert_eq!((ok.compared, ok.toolchain_constants), (2, 1));
+    }
+
+    #[test]
+    fn theorem_proofs_are_not_compared_but_defs_without_value_are_refused() {
+        let a = rec("t", "theorem", json!(["lit", 1]), &["x"]);
+        let b = rec("t", "theorem", json!(["lit", 2]), &["y"]);
+        assert_eq!(decl_identity(&a), decl_identity(&b));
+        let mut d = rec("d", "def", json!(["lit", 1]), &[]);
+        d["body_status"] = json!("omitted");
+        assert_eq!(decl_identity(&d), None);
     }
 }

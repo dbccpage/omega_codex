@@ -32,12 +32,13 @@ use crate::application::export_pool_op::{run_export_pool, ExportPoolConfig};
 use crate::application::normal_forms_op::{audit_scan, CorpusSource, NormalFormsOptions};
 use crate::application::sync_op::{run_sync, SyncConfig};
 use crate::domain::audit::{
+    bind_closure, ClosureBinding,
     dup_clusters, hubs, AttrFacts, judge_rows, replay_candidates, rev_index, trim_report, AuditDecl,
     DupCluster, Hub, RepFacts, ReplayCandidate, ReplayVerdict, TrimInputs, TrimReport,
     AUDIT_SCHEMA, STANDARD_AXIOMS,
 };
 use crate::domain::axiom_census::{run_census, CensusOptions, CensusReport};
-use crate::infrastructure::export_runner::query_final_env;
+use crate::infrastructure::export_runner::{export_records, query_final_env};
 use crate::infrastructure::replay_runner::{run_replay, sha256_hex, ReplayConfig, ReplayRun};
 use crate::infrastructure::sync_store::SyncStore;
 use crate::outcome::{EngineError, EngineResult, MathematicalOutcome, RefusalReason};
@@ -79,6 +80,9 @@ pub struct VerifyOptions {
     pub extra_imports: Vec<String>,
     pub lean_path: Vec<PathBuf>,
     pub timeout_s: u64,
+    /// Native exporter used to bind the replay environment to the exported
+    /// records (review 1872 F1). Without it nothing is promoted.
+    pub exporter: Option<PathBuf>,
 }
 
 #[derive(Clone, Debug)]
@@ -122,6 +126,42 @@ pub struct ReplaySection {
     pub lean_path: Vec<String>,
     pub axiom_policy: Vec<String>,
     pub verifier_summary: Value,
+    /// The replay environment's build, bound to the exported records.
+    pub binding: ReplayBinding,
+}
+
+/// One loaded non-toolchain `.olean*` shard of the replay environment.
+#[derive(Clone, Debug, Serialize)]
+pub struct ArtifactPin {
+    pub module: String,
+    pub role: String,
+    pub path: String,
+    pub sha256: String,
+}
+
+/// Review 1872 F1. Before the verifier runs, every module it will import is
+/// re-exported from the replay `LEAN_PATH`; each candidate's dependency
+/// closure in that environment must equal the corpus records declaration by
+/// declaration ([`decl_identity`]), every non-toolchain module the
+/// environment loads must belong to the corpus, and the loaded shards are
+/// pinned by SHA-256 and re-hashed after the verifier exits. A candidate is
+/// sent to the verifier only when both closures bind.
+#[derive(Clone, Debug, Default, Serialize)]
+pub struct ReplayBinding {
+    /// `not-run`, `bound` (every candidate bound), `partly-bound`,
+    /// `mismatch` (no candidate bound), `unavailable`, or
+    /// `changed-during-replay`.
+    pub status: String,
+    pub detail: String,
+    pub scope: String,
+    pub toolchain_libdir: String,
+    pub compiler_identity: Value,
+    pub toolchain_modules: usize,
+    pub artifacts: Vec<ArtifactPin>,
+    pub manifest_sha256: String,
+    pub bound_pairs: usize,
+    pub closures: Vec<ClosureBinding>,
+    pub mismatches: Vec<String>,
 }
 
 #[derive(Clone, Debug, Serialize)]
@@ -322,6 +362,226 @@ fn run_project(p: &ProjectInput) -> EngineResult<ProjectRun> {
     Ok(MathematicalOutcome::Accepted(ProjectRun { shards, summary, whole, detail, pairs }))
 }
 
+fn lean_libdir(lean: Option<&PathBuf>) -> Result<PathBuf, String> {
+    let bin = lean.cloned().unwrap_or_else(|| PathBuf::from("lean"));
+    let out = std::process::Command::new(&bin)
+        .arg("--print-libdir")
+        .output()
+        .map_err(|e| format!("{} --print-libdir: {e}", bin.display()))?;
+    if !out.status.success() {
+        return Err(format!("{} --print-libdir exited with {}", bin.display(), out.status));
+    }
+    let text = String::from_utf8_lossy(&out.stdout).trim().to_owned();
+    fs::canonicalize(&text).map_err(|e| format!("{text}: {e}"))
+}
+
+/// `(pins of non-toolchain loaded shards, toolchain module count, compiler identity)`.
+fn pins_of(receipts: &[Value], libdir: &Path) -> Result<(Vec<ArtifactPin>, BTreeSet<String>, Value), String> {
+    let mut pins: BTreeMap<(String, String), ArtifactPin> = BTreeMap::new();
+    let mut toolchain: BTreeSet<String> = BTreeSet::new();
+    let mut compiler = Value::Null;
+    for r in receipts {
+        if compiler.is_null() {
+            compiler = r.get("compiler_identity").cloned().unwrap_or(Value::Null);
+        }
+        let arts = r
+            .pointer("/provenance/artifacts")
+            .and_then(Value::as_array)
+            .ok_or("export receipt without provenance artifacts")?;
+        for a in arts {
+            let get = |k: &str| a.get(k).and_then(Value::as_str).unwrap_or("").to_owned();
+            if a.get("exists").and_then(Value::as_bool) != Some(true) {
+                continue;
+            }
+            let (module, role, path) = (get("module"), get("role"), get("path"));
+            let real = fs::canonicalize(&path).map_err(|e| format!("{path}: {e}"))?;
+            if real.starts_with(libdir) {
+                toolchain.insert(module);
+                continue;
+            }
+            let sha = get("sha256");
+            if sha.len() != 64 {
+                return Err(format!("{module} {role}: shard not hashed ({})", get("hash_status")));
+            }
+            let pin = ArtifactPin { module: module.clone(), role: role.clone(), path: real.display().to_string(), sha256: sha };
+            if let Some(old) = pins.get(&(module.clone(), role.clone())) {
+                if old.sha256 != pin.sha256 || old.path != pin.path {
+                    return Err(format!("{module} {role}: two different shards in one environment"));
+                }
+            }
+            pins.insert((module, role), pin);
+        }
+    }
+    Ok((pins.into_values().collect(), toolchain, compiler))
+}
+
+/// Review 1872 F1: bind the replay environment to the exported records.
+/// Returns the binding and the candidate pairs that may be replayed.
+fn bind_replay(
+    v: &VerifyOptions,
+    lean_path: &[PathBuf],
+    cands: &[ReplayCandidate],
+    decls: &[AuditDecl],
+    scratch: &Path,
+) -> (ReplayBinding, BTreeSet<(String, String)>) {
+    let mut b = ReplayBinding {
+        status: "unavailable".into(),
+        scope: "each candidate's dependency closure in the replay environment, compared declaration by declaration with the corpus records (kind, universe count, safety, type, and value and constructor data for non-theorems); toolchain constants are bound by the toolchain directory and compiler identity only".into(),
+        ..ReplayBinding::default()
+    };
+    let none = BTreeSet::new();
+    let Some(exporter) = &v.exporter else {
+        b.detail = "no --exporter: the replay environment cannot be bound to the exported records, so nothing is promoted".into();
+        return (b, none);
+    };
+    let libdir = match lean_libdir(v.lean.as_ref()) {
+        Ok(d) => d,
+        Err(e) => {
+            b.detail = e;
+            return (b, none);
+        }
+    };
+    b.toolchain_libdir = libdir.display().to_string();
+    let by_name: BTreeMap<&str, &AuditDecl> = decls.iter().map(|d| (d.name.as_str(), d)).collect();
+    let mut cand_modules: BTreeSet<String> = BTreeSet::new();
+    for c in cands {
+        for n in [&c.left, &c.right] {
+            if let Some(d) = by_name.get(n.as_str()) {
+                cand_modules.insert(d.module.clone());
+            }
+        }
+    }
+    let resolve = |m: &str| -> Option<PathBuf> {
+        lean_path
+            .iter()
+            .map(|dir| crate::application::export_pool_op::olean_path(dir, m))
+            .find(|p| p.is_file())
+    };
+    let mut pairs = Vec::new();
+    for m in &cand_modules {
+        match resolve(m) {
+            Some(p) => pairs.push((m.clone(), p)),
+            None => {
+                b.detail = format!("module {m} has no .olean on the replay lean path");
+                return (b, none);
+            }
+        }
+    }
+    let lp: Vec<String> = lean_path.iter().map(|p| p.display().to_string()).collect();
+    let lp = lp.join(":");
+    let flags = ["--include-proofs", "--include-internal", "--hash-all-loaded"];
+    let timeout = Duration::from_secs(v.timeout_s);
+    let first = match export_records(exporter, &lp, &flags, &pairs, scratch, "binding_candidates", timeout) {
+        Ok(s) => s,
+        Err(e) => {
+            b.detail = e;
+            return (b, none);
+        }
+    };
+    let (pins, toolchain, compiler) = match pins_of(&first.receipts, &libdir) {
+        Ok(x) => x,
+        Err(e) => {
+            b.detail = e;
+            return (b, none);
+        }
+    };
+    let mut records = first.records;
+    let loaded: BTreeSet<String> = pins.iter().map(|p| p.module.clone()).collect();
+    let rest: Vec<(String, PathBuf)> = pins
+        .iter()
+        .filter(|p| p.role == "olean" && !cand_modules.contains(&p.module))
+        .map(|p| (p.module.clone(), PathBuf::from(&p.path)))
+        .collect();
+    if !rest.is_empty() {
+        match export_records(exporter, &lp, &flags[..2], &rest, scratch, "binding_upstream", timeout) {
+            Ok(s) => records.extend(s.records),
+            Err(e) => {
+                b.detail = e;
+                return (b, none);
+            }
+        }
+    }
+    b.compiler_identity = compiler;
+    b.toolchain_modules = toolchain.len();
+    b.artifacts = pins;
+    b.manifest_sha256 = sha256_hex(
+        serde_json::to_string(&json!({"toolchain_libdir": b.toolchain_libdir, "compiler": b.compiler_identity,
+            "artifacts": b.artifacts})).unwrap_or_default().as_bytes(),
+    );
+    let corpus_modules: BTreeSet<&str> = decls.iter().map(|d| d.module.as_str()).collect();
+    let outside: Vec<&String> = loaded.iter().filter(|m| !corpus_modules.contains(m.as_str())).collect();
+    for m in &outside {
+        b.mismatches.push(format!("module {m}: loaded by the replay environment but not in the audited corpus"));
+    }
+    let mut counts: BTreeMap<&str, usize> = BTreeMap::new();
+    for d in decls {
+        *counts.entry(d.name.as_str()).or_default() += 1;
+    }
+    let corpus: BTreeMap<&str, Option<String>> = decls
+        .iter()
+        .map(|d| (d.name.as_str(), if counts[d.name.as_str()] == 1 { d.identity.clone() } else { None }))
+        .collect();
+    let mut fresh: BTreeMap<String, Value> = BTreeMap::new();
+    let mut dup_fresh = BTreeSet::new();
+    for r in records {
+        if let Some(n) = r.get("name").and_then(Value::as_str).map(str::to_owned) {
+            if fresh.insert(n.clone(), r).is_some() {
+                dup_fresh.insert(n);
+            }
+        }
+    }
+    for n in &dup_fresh {
+        b.mismatches.push(format!("{n}: exported twice from the replay environment"));
+    }
+    let mut ok_names: BTreeSet<String> = BTreeSet::new();
+    let names: BTreeSet<&String> = cands.iter().flat_map(|c| [&c.left, &c.right]).collect();
+    for n in names {
+        let cb = bind_closure(n, &corpus, &fresh);
+        if cb.mismatches.is_empty() {
+            ok_names.insert(n.clone());
+        }
+        for m in &cb.mismatches {
+            let line = format!("closure of {n}: {m}");
+            if !b.mismatches.contains(&line) {
+                b.mismatches.push(line);
+            }
+        }
+        b.closures.push(cb);
+    }
+    let global_ok = outside.is_empty() && dup_fresh.is_empty();
+    let bound: BTreeSet<(String, String)> = if global_ok {
+        cands
+            .iter()
+            .filter(|c| ok_names.contains(&c.left) && ok_names.contains(&c.right))
+            .map(|c| (c.left.clone(), c.right.clone()))
+            .collect()
+    } else {
+        BTreeSet::new()
+    };
+    b.bound_pairs = bound.len();
+    b.status = if bound.len() == cands.len() {
+        "bound"
+    } else if bound.is_empty() {
+        "mismatch"
+    } else {
+        "partly-bound"
+    }
+    .into();
+    b.detail = format!("{} of {} candidate pairs bound; {} non-toolchain shards pinned", bound.len(), cands.len(), b.artifacts.len());
+    (b, bound)
+}
+
+/// Re-hash the pinned shards after the verifier exited.
+fn fence_pins(pins: &[ArtifactPin]) -> Result<(), String> {
+    for p in pins {
+        let got = hash_file(Path::new(&p.path)).map_err(|e| e.detail)?;
+        if got.sha256 != p.sha256 {
+            return Err(format!("{} {} changed while the verifier ran", p.module, p.role));
+        }
+    }
+    Ok(())
+}
+
 pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
     fs::create_dir_all(&cfg.out_dir).map_err(|e| io(&cfg.out_dir, e))?;
     // A failed run must not leave an earlier dossier looking current.
@@ -419,24 +679,16 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
         lean_path: Vec::new(),
         axiom_policy: STANDARD_AXIOMS.iter().map(|s| (*s).to_owned()).collect(),
         verifier_summary: Value::Null,
+        binding: ReplayBinding::default(),
     };
     let mut cands: Vec<ReplayCandidate> = Vec::new();
     let mut rows: Option<Vec<Value>> = None;
+    let mut bound: BTreeSet<(String, String)> = BTreeSet::new();
+    replay.binding.status = "not-run".into();
     if let Some(v) = &cfg.verify {
         cands = replay_candidates(&clusters, &by_name, v.top, v.max_members);
         replay.top_clusters = v.top.min(clusters.len());
         replay.candidates = cands.len();
-        let mut imports: BTreeSet<String> = v.extra_imports.iter().cloned().collect();
-        for c in &cands {
-            for n in [&c.left, &c.right] {
-                if let Some(d) = by_name.get(n.as_str()) {
-                    if !d.module.is_empty() {
-                        imports.insert(d.module.clone());
-                    }
-                }
-            }
-        }
-        replay.imports = imports.iter().cloned().collect();
         let mut lean_path = lean_path_default.clone();
         lean_path.extend(v.lean_path.iter().cloned());
         replay.lean_path = lean_path.iter().map(|p| p.display().to_string()).collect();
@@ -444,39 +696,79 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
             replay.status = "ran:no-candidates".into();
             rows = Some(Vec::new());
         } else {
-            let payload: Vec<Value> = cands
-                .iter()
-                .map(|c| {
-                    json!({"left": c.left, "right": c.right,
-                           "left_universe_count": c.left_universe_count,
-                           "right_universe_count": c.right_universe_count})
-                })
-                .collect();
-            let run = run_replay(
-                &ReplayConfig {
-                    python: v.python.clone(),
-                    module_root: v.module_root.clone(),
-                    lean: v.lean.clone(),
-                    imports: replay.imports.clone(),
-                    lean_path,
-                    workdir: replay_dir.clone(),
-                    timeout: Duration::from_secs(v.timeout_s),
-                },
-                &Value::Array(payload),
-            );
-            match run {
-                ReplayRun::Ran { rows: r, summary, .. } => {
-                    replay.status = "ran".into();
-                    replay.verifier_summary = summary;
-                    rows = Some(r);
+            let (binding, ok) = bind_replay(v, &lean_path, &cands, decls, &replay_dir.join("binding"));
+            replay.binding = binding;
+            bound = ok;
+            let send: Vec<&ReplayCandidate> =
+                cands.iter().filter(|c| bound.contains(&(c.left.clone(), c.right.clone()))).collect();
+            let mut imports: BTreeSet<String> = v.extra_imports.iter().cloned().collect();
+            for c in &send {
+                for n in [&c.left, &c.right] {
+                    if let Some(d) = by_name.get(n.as_str()) {
+                        if !d.module.is_empty() {
+                            imports.insert(d.module.clone());
+                        }
+                    }
                 }
-                ReplayRun::Unavailable(why) => {
-                    replay.status = format!("unavailable: {why}");
+            }
+            replay.imports = imports.iter().cloned().collect();
+            if send.is_empty() {
+                replay.status = format!("refused:replay-binding-{}", replay.binding.status);
+                rows = Some(Vec::new());
+            } else {
+                let payload: Vec<Value> = send
+                    .iter()
+                    .map(|c| {
+                        json!({"left": c.left, "right": c.right,
+                               "left_universe_count": c.left_universe_count,
+                               "right_universe_count": c.right_universe_count})
+                    })
+                    .collect();
+                let run = run_replay(
+                    &ReplayConfig {
+                        python: v.python.clone(),
+                        module_root: v.module_root.clone(),
+                        lean: v.lean.clone(),
+                        imports: replay.imports.clone(),
+                        lean_path,
+                        workdir: replay_dir.clone(),
+                        timeout: Duration::from_secs(v.timeout_s),
+                    },
+                    &Value::Array(payload),
+                );
+                match run {
+                    ReplayRun::Ran { rows: r, summary, .. } => {
+                        replay.verifier_summary = summary;
+                        match fence_pins(&replay.binding.artifacts) {
+                            Ok(()) => {
+                                replay.status = "ran".into();
+                                rows = Some(r);
+                            }
+                            Err(e) => {
+                                replay.binding.status = "changed-during-replay".into();
+                                replay.binding.detail = e;
+                                replay.status = "refused:replay-binding-changed-during-replay".into();
+                                bound.clear();
+                                rows = Some(Vec::new());
+                            }
+                        }
+                    }
+                    ReplayRun::Unavailable(why) => {
+                        replay.status = format!("unavailable: {why}");
+                    }
                 }
             }
         }
     }
-    let verdicts = judge_rows(&cands, rows.as_deref());
+    let mut verdicts = judge_rows(&cands, rows.as_deref());
+    for v in verdicts.iter_mut() {
+        if !bound.contains(&(v.left.clone(), v.right.clone())) && cfg.verify.is_some() {
+            v.promoted = false;
+            v.class = "not-replayed".into();
+            v.row_index = None;
+            v.reason = format!("replay build binding {}: not sent to the verifier", replay.binding.status);
+        }
+    }
     replay.promoted = verdicts.iter().filter(|v| v.promoted).count();
 
     let mut cluster_out: Vec<ClusterOut> = Vec::new();

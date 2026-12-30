@@ -5,9 +5,13 @@
 //!
 //! Rules are not written by hand: each one is the exported type of a Lean
 //! theorem (`∀ xs, lhs = rhs` or `∀ xs, lhs ↔ rhs`), read from an
-//! `export-ir-v2` record, so the rule exists in a kernel-checked Lean
-//! environment. Every union records the theorem it instantiates (or the
-//! congruence that propagated it); nothing else can merge two classes.
+//! `export-ir-v2` record. A rule is a rule-candidate: this module checks the
+//! record's shape and variable occurrence only. It does not check that the
+//! cited theorem exists in the current Lean environment with this statement,
+//! and it does not discharge the instantiation or the dependent congruence
+//! premises. Every union records the rule-candidate it instantiates (or the
+//! congruence that propagated it); nothing else can merge two classes, and no
+//! union is evidence above search authority.
 //!
 //! Admissibility of a rule (checked, else refused):
 //! * no universe parameters (monomorphic rules only in this prototype);
@@ -519,7 +523,8 @@ pub fn cluster_statements(stmts: &[(String, Value)], rules: &[Rule], node_budget
         ],
         non_claims: vec![
             "a cluster is a candidate: no Lean term transporting one statement to the other was built or checked",
-            "rules are kernel-checked Lean theorems; their instantiation and the congruence steps are not replayed in Lean",
+            "each rule is a rule-candidate read from a theorem-shaped export record: the cited theorem is not re-checked against the current Lean environment, and neither its instantiation nor the congruence steps (with their typing premises) are replayed in Lean",
+            "unions carry search authority only; no union promotes a rule, a statement or a consolidation",
             "only monomorphic, binder-free Eq/Iff rules are admitted",
         ],
     }
