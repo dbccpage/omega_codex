@@ -262,7 +262,7 @@ fn reads_registered_notes_and_checks_migrated_targets() {
 fn historical_count_is_per_suite_not_per_note() {
     // Read the dated statement, scoped to this node. Counting present-day
     // #[test] strings would neither identify that run nor establish a pass.
-    let book = fs::read_to_string(repo().join("atlas/atlas_claim_ledger.md")).unwrap();
+    let book = fs::read_to_string(repo().join("atlas/000-ATLAS-DAG/atlas_claim_ledger.md")).unwrap();
     let block = book.split_once("<a id=\"der-10573\"></a>").unwrap().1
         .split("<a id=\"").next().unwrap();
     let list = block.split_once("The crate tests ").unwrap().1

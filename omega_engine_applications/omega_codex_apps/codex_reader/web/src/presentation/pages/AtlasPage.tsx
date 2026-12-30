@@ -30,7 +30,7 @@ export function AtlasPage() {
       <div>
         <h1 className="font-display text-3xl font-semibold">Consolidated Atlas Monograph</h1>
         <p className="mt-1 text-sm" style={{ color: "var(--muted)" }}>
-          Section-indexed from <code className="font-mono-code">atlas/atlas.md</code> (92 chapters &
+          Section-indexed from <code className="font-mono-code">atlas/000-ATLAS-DAG/atlas.md</code> (92 chapters &
           sections). Source prose only; DAG statuses govern.
         </p>
       </div>
@@ -74,7 +74,7 @@ export function AtlasPage() {
           {selected ? (
             <>
               <p className="font-mono-code text-xs" style={{ color: "var(--muted)" }}>
-                atlas/atlas.md · lines {selected.lineStart}–{selected.lineEnd}
+                atlas/000-ATLAS-DAG/atlas.md · lines {selected.lineStart}–{selected.lineEnd}
               </p>
               <h2 className="font-display mt-1 text-2xl font-semibold">{selected.heading}</h2>
 
@@ -99,7 +99,7 @@ export function AtlasPage() {
               {selected.bodyTruncated && (
                 <p className="mt-4 text-xs" style={{ color: "var(--status-owed)" }}>
                   Section body truncated for preview performance; inspect lines{" "}
-                  {selected.lineStart}–{selected.lineEnd} in <code className="font-mono-code">atlas/atlas.md</code>.
+                  {selected.lineStart}–{selected.lineEnd} in <code className="font-mono-code">atlas/000-ATLAS-DAG/atlas.md</code>.
                 </p>
               )}
             </>

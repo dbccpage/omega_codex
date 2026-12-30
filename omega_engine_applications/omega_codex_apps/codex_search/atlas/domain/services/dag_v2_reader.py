@@ -48,6 +48,15 @@ ATLAS_HOMES: tuple[str, ...] = (
     "atlas/documentation",
     "atlas",
 )
+ATLAS_HOME = ATLAS_HOMES[0]
+
+
+def atlas_paths_at(path: str) -> tuple[str, ...]:
+    """Candidate paths for an Atlas file at an earlier revision: the given path, then the older homes."""
+    if not path.startswith(ATLAS_HOME + "/"):
+        return (path,)
+    name = path[len(ATLAS_HOME) + 1:]
+    return tuple(f"{home}/{name}" for home in ATLAS_HOMES)
 
 # Reference-maintenance files kept beside the 25. They are not part of the published Atlas.
 ATLAS_MAINTENANCE_FILES: frozenset[str] = frozenset(

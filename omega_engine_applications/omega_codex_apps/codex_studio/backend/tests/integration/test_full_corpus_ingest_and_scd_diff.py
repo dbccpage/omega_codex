@@ -79,7 +79,7 @@ def test_full_corpus_ingest_idempotency_single_node_diff_and_as_of(
                 """
                 SELECT rel_path, media_kind, byte_size
                 FROM codex_studio.atlas_document
-                WHERE is_current AND rel_path = 'atlas/external_lean_sources.md'
+                WHERE is_current AND rel_path = 'atlas/000-ATLAS-DAG/external_lean_sources.md'
                 """
             )
         ).one()
