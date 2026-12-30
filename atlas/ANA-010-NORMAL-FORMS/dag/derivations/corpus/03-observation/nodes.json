@@ -35,7 +35,10 @@
         "theory_status": "established",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "main_dag_ids": [
+        "OWE-7305"
+      ]
     },
     {
       "id": "obl.narnf.boxed_law_two",
@@ -71,7 +74,10 @@
         "theory_status": "established",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "main_dag_ids": [
+        "OWE-7050"
+      ]
     },
     {
       "id": "src.observation.certified_does_not_authorize",

@@ -1680,3 +1680,9 @@ Additional metadata records observed:
 ## Omega Codex Eschaton archive consolidation
 
 28 November 2026. The three programs now share a [research paper](papers/000_genesis/paper.md), [claim ledger](papers/000_genesis/claim_ledger.md) and [attributed change log](papers/000_genesis/change_log.md). The [source concordance](papers/000_genesis/docs/provenance_crosswalk.md) identifies prior editions and the locations of retained proof and trial records.
+
+<a id="ana-010-normal-forms-2026-12-30"></a>
+
+## ANA-010 Normal Forms: contracts and DAG sync (2026-12-30)
+
+Added [ANA-010 Normal Forms](atlas.md#ana-010-normal-forms) to the atlas and its [nodes](atlas_claim_ledger.md#ana-010-normal-forms-claims) to the ledger. Added 24 YAML contracts. Fixed two proofs in `NormalForms/NormalFormsCore.lean` that stopped `lake build NormalForms`. ANA-010 DAG: 34 obligations moved from `OPEN` to `PROVED_LEAN`; a second comparison the same day returned 12 of them, leaving 40 `OPEN` and 35 `PROVED_LEAN`. The main DAG is unchanged.

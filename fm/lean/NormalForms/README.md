@@ -12,7 +12,7 @@ This directory is the **single canonical Lean 4 home** for [`ANA-057-NORMAL-FORM
   ```powershell
   lake build NormalForms
   ```
-- **Flat YAML contract estate:** [`atlas/ANA-010-NORMAL-FORMS/normal_forms/`](../../../atlas/ANA-010-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 52 flat files)
+- **Flat YAML contract estate:** [`atlas/ANA-010-NORMAL-FORMS/normal_forms/`](../../../atlas/ANA-010-NORMAL-FORMS/normal_forms/root_normal_forms_index.yaml) (0 subfolders, 76 flat files)
 
 ## Canonical Modules
 

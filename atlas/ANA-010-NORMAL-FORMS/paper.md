@@ -1,7 +1,7 @@
 ---
 paper_id: ANA-057-NORMAL-FORMS
 title: "Normal Forms Across Five Regimes: Classical Relational Decompositions, Boundary Quotients, Switching Laws, and Contract Demarcation"
-version: v0.8.3
+version: v0.8.4
 authority_effect: None
 certified_implies_authorized: false
 canonical_lean_root: fm/lean/NormalForms
@@ -25,7 +25,7 @@ This paper consolidates the Omega Codex normal-forms program (`ANA-057-NORMAL-FO
 ## 1. Scope Fences and Demarcation (`NF-01`, `NF-02`)
 
 - **`NF-01` (Authority Fence):** Every contract envelope, Lean module, and Rust checker in this package carries `AuthorityEffect: None` and `certified_implies_authorized: false`. Deserialization in `src/normal_forms/src/contracts/mod.rs` rejects any `authority_effect` value other than `"None"`, and `validate_contract` emits `ContractViolation::AuthorityEscalation` if `certified_implies_authorized` is `true` at top level, in `certification`, or in `authorization`. A passing schema check, chase verdict, or Lean elaboration does not authorize execution, promotion, or external claims.
-- **`NF-02` (Category Demarcation):** Only the 11 classical relational contracts (`1nf`, `2nf`, `3nf`, `eknf`, `bcnf`, `4nf`, `etnf`, `rfnf`, `sknf`, `5nf`, `6nf`) qualify as true relational normal forms (`qualifies_as_true_normal_form: true`). The remaining 101 distinct contract IDs (`0nf`, `nf2`, `dknf`, change, representation, observation, derivation, DDC, topology, runtime, and physics forms) declare `qualifies_as_true_normal_form: false` and reconstruct via repairs, folds, ledgers, or boundary maps rather than project-join decompositions. `validate_contract` enforces this fence with `ContractViolation::CategoryConfusion`.
+- **`NF-02` (Category Demarcation):** Only the 11 classical relational contracts (`1nf`, `2nf`, `3nf`, `eknf`, `bcnf`, `4nf`, `etnf`, `rfnf`, `sknf`, `5nf`, `6nf`) qualify as true relational normal forms (`qualifies_as_true_normal_form: true`). The remaining 101 distinct contract IDs (`0nf`, `nf2`, `dknf`, change, representation, observation, derivation, DDC, topology, runtime, and physics forms) declare `qualifies_as_true_normal_form: false` under the project's declared relational standard (section 10.1) and reconstruct via repairs, folds, ledgers, or boundary maps rather than project-join decompositions. `validate_contract` enforces this fence with `ContractViolation::CategoryConfusion`.
 
 The 112 distinct contract IDs come from 113 contract documents under `dag/derivations/10_snf_retirement/contracts_json/` (excluding `_golden_nfs/` and 4 index manifests), with `nf.physics.bqnf_fsign` duplicated in two paths. Short names collide across the corpus — notably `LCNF` for both `nf.physics.lorentzian_cdt` and `nf.relativistic.lightcone` — so every claim and tool keys by full `nf.<domain>.<form>` ID.
 
@@ -88,7 +88,7 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 - **`NF-39` (`MECHANIZED_CANONICAL` — Cochain, Hodge, BSS-NF & MIC-NF):** `fm/lean/NormalForms/CochainHodgeAndFsp.lean` (21 public theorems, 0 warnings, 0 `sorry`, 0 `Classical.choice`) covers `ExactRat` equivalence, WIR lossless bridge (`obl.bridge.lossless_relvar_encoding`), GBQNF exact witness routing, MSS-N `K0` nilpotence, rational quotient idempotence, sign-switch involution/composition, Hodge orthogonality and uniqueness (`dhnf_decomposition_unique`), 2-simplex boundary nilpotence, BSS-NF walk holonomy and odd-cycle obstruction (`obl.bssnf.holonomy_soundness`), and MIC-NF involution cancellation (`obl.micnf.involution_cancellation_soundness`).
 - **`NF-40` (`MECHANIZED_CANONICAL` — Derivation, Runtime & Contract Meta-Laws):** `fm/lean/NormalForms/DerivationAndRuntimeContracts.lean` (32 public theorems, 0 warnings, 0 `sorry`, 0 `Classical.choice`) covers the authority firewall, PFNF base identity (`obl.pfnf.base_retraction_invariance`), EQNF quotient factor uniqueness, `CODA_MUR` refusal laws, TBNF alphabet size 38, MSS-N level `-1` empty-string refusal, ASRF self-cert refusal, LLNF length reconstruction, `PDNF`/`APNF`/`RPNF`/`IRNF` obligations, LLM turn payload v1, immune gate, SQL student progression, additive insert delta, and byte-level 92-contract stem check (`all_contracts_valid_stems`, `[propext]` only).
 - **`NF-41` (`MECHANIZED_CANONICAL` — BQNF Return Routing):** `fm/lean/NormalForms/BqnfReturnRouting.lean` (7 public theorems, 0 warnings, 0 `sorry`, 0 `Classical.choice`) promotes the seven unique return-routing theorems from retired `SimplexNf/ExternalBqnf.lean`.
-- **`NF-42` (`SCOPE_FENCE` — Flat Audited YAML Contract Estate):** `atlas/ANA-010-NORMAL-FORMS/normal_forms/` contains 0 subfolders and 52 flat files: 50 unique 3-part `<nf.domain.form>.yaml` contracts (deduplicated from 70 old YAMLs across `docs/normal_forms/`, with `nf.mssn -> nf.mssn.mssnf` and `nf.transport.gtmur -> nf.coda.mur_transport`), `normal_form_contract_schema.yaml`, and updated `root_normal_forms_index.yaml`. Zero `.yaml` files remain in `docs/normal_forms/` (20 `.md` files intact). All 50 contracts pass `_golden_nfs` Pydantic `NormalFormContract` validation with `qualifies_as_true_normal_form: false`, zero non-classical `normal_form` overclaims (`authority_contract: 1`, `evidence_contract: 6`, `form_contract: 40`, `transformation_contract: 3`; `theory_status`: `established: 2`, `proposed: 48`; `verification_status`: `executable: 22`, `absent: 28`), `authorized_by: null`, `certified_implies_authorized: false`, and zero forbidden hype hits.
+- **`NF-42` (`SCOPE_FENCE` — Flat Audited YAML Contract Estate):** `atlas/ANA-010-NORMAL-FORMS/normal_forms/` contains 0 subfolders and 76 flat files: 74 unique `<nf.domain.form>.yaml` contracts, `normal_form_contract_schema.yaml`, and `root_normal_forms_index.yaml`. All 74 pass `_golden_nfs` Pydantic `NormalFormContract` validation (2026-12-30). 11 classical true normal forms set `qualifies_as_true_normal_form: true`; the other 63 do not. Contract kinds: `authority_contract: 1`, `bridge_contract: 1`, `evidence_contract: 6`, `form_contract: 52`, `normal_form_contract: 11`, `transformation_contract: 3`. Theory status: `not stated: 1`, `established: 16`, `proposed: 57`. Verification status: `not stated: 1`, `absent: 44`, `executable: 29`. No contract sets `authorized_by` or `certified_implies_authorized`.
 
 ## 6d. Regime 8 — Open-Obligation Discharge (`v0.8.0`–`v0.8.3`, `NF-43`–`NF-47`) and the Boxed-Laws Statement (`v0.8.2`, `NF-48`)
 
@@ -143,3 +143,77 @@ cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets
 3. **Narrowest defensible claim:** All 25 canonical Lean modules elaborate under `leanprover/lean4:v4.35.0` with no active `sorry` or custom axioms (the 15 promoted/new modules are warning-free with zero `Classical.choice`, and `NF-43`–`NF-48` carry `#print axioms` on 290/290 public theorems), `atlas/ANA-010-NORMAL-FORMS/normal_forms/` is a flat deduplicated set of 50 validated non-classical contracts plus schema and index with zero overclaims, and `src/normal_forms/` checks the declared finite invariants using checked integer/rational arithmetic, full-fixpoint chase (`early_exit = false`), and SHA-256 `LossLedger` tamper checks.
 4. **Next test needed:** Decide on the two boxed laws of `NF-48` (an upstream theorem on stated terms, an enforcing checker, or a reclassification of `upstream_theorem` to match the design-rule record), supply a statement for `nf.security.efnf`, and extend `FULL_PORT` parity coverage to the remaining `BOUNDED_FINITE_SLICE` modules (`contracts/{golden,parser}`, `cochain/repair`, `relational/extensions`, `tower/`).
 
+## 10. Correction pass on the DAG promotions (2026-12-30)
+
+This section replaces any earlier count of the DAG promotions. An earlier pass on the same day moved 34 rows of the [ANA-010 DAG](dag/derivation_dag.json) to `PROVED_LEAN` on the strength of a successful build. A build shows that a proof elaborates. It does not show that the theorem states the obligation. Each of the 34 rows was compared again: 22 stand and 12 returned to `OPEN`. The DAG now has 35 `PROVED_LEAN`, 40 `OPEN`, 43 `PROSE_ONLY`, 2 `ARCHIVED_UNREPLAYED` and 1 `TESTED_RUST` rows out of 121.
+
+The [receipt](dag/derivations/bqnf/receipts/correspondence_2026_12_30.json) records, per row, the statement, contract, theorem names, signatures, transitive axioms, source hash, commands and limits. The comparison was made by the author of the change and has had no independent review. Allowed axioms are `propext` and `Quot.sound`.
+
+Returned to `OPEN`:
+
+| Row | Reason |
+|---|---|
+| `obl.6nf.trivial_jd_characterization` | the cited theorem uses Classical.choice, which the project does not allow |
+| `obl.efnf.typed_commutation_square` | the obligation is indexed by time (Delta_t); the theorems cover one time-independent step |
+| `obl.gbqnf.coboundary_repair_soundness` | the cited theorem assumes invariant preservation as a hypothesis, which is the thing to be shown |
+| `obl.henf.exterior_authority_soundness` | declared deferred; the gate theorems hold by construction of the gate defined beside them |
+| `obl.mssn.bqnf.receipt_unverified_firewall` | the cited theorems describe a three-state gate defined beside them; no theorem links it to the parser |
+| `obl.mssn.radical_void_container_refusal` | the refusal holds by construction of the router; the cited section states input distinctions and no theorem |
+| `obl.pdnf.morphism_class_initiality` | open upstream; which morphism class is meant was not recovered |
+| `obl.pdnf.two_element_realization_classification` | the cited theorems classify apartness and symmetric irreflexive relations, not every irreflexive realization; the source statement was not recovered |
+| `obl.rpnf.presentation_is_not_admission` | the theorem holds by construction of the fold defined beside it; the source statement was not recovered |
+| `obl.scnf.first_separation_costs_two_items` | the source statement was not recovered; candidate: TFQ-0381 and WitnessedDifference.WdpBatch8 |
+| `obl.scnf.item_count_measure_admits_tied_minimizers` | the source statement was not recovered; candidate: TFQ-0381 and WitnessedDifference.WdpBatch8 |
+| `obl.scnf.lexicographic_measure_is_unique_up_to_isomorphism` | uniqueness is assumed through an injective tie-break; the source measure was not recovered |
+
+Where `NormalForms.CoverageRegister` marks an entry mechanized, it records that a proof exists. The DAG status records that the proof was compared with the obligation. The two can differ, and they do for the rows above.
+
+### 10.1 What "true normal form" means here
+
+The 11 relational contracts qualify under this project's declared standard, `coda.normal_form_standard.v1`. That standard asks for a lossless relational reconstruction. It is not a definition of normal form in general. Mathematical normal forms, operational contracts such as BQNF, and verification policies are different kinds of object, and the other 63 YAML files are not claimed to be relational normal forms.
+
+A schema-valid YAML file is not a verified transformation. The 74 files are contracts.
+
+### 10.2 BQNF: verification, certification, authorization
+
+`nf.change.bqnf` now states that the runtime must compute the obstruction class before it repairs, that an absent or unknown class is not zero, and what evidence each terminal route needs. No external certificate and no operational authority are claimed. General SPJA repair soundness stays `OPEN`.
+
+### 10.3 Main DAG
+
+The local DAG is not synchronized with [`dag/derivation_dag.json`](../../dag/derivation_dag.json). Local `obl.*`, `bqnf.*` and `ext.bqnf.*` rows now name their main rows in `main_dag_ids`, and `src/normal_forms/tests/dag_correspondence_tests.rs` checks that the names resolve and that the receipt records the current main status. Many rows that are `PROVED_LEAN` here are still `OWED` there. Three local rows have no main row: `bqnf.rust_exactness_checker`, `bqnf.simulator_replay` and `ext.bqnf.witnessed_difference`.
+
+Still owed: register the `NormalForms` modules as main DAG nodes and close the matching `OWE-7xxx` rows; repair the old DAG checker workspace in `src/_archive_rust_files`, whose `core/` crates are missing; recover a Lean proof of `equal_history_replay`, which has none in this repository.
+
+The `include_str` path in `Derivations/Reasoning/AgentFour/Remainder.lean` is repaired. The file was elaborated again on Lean `v4.33.0`, the toolchain of `dag/derivations/integration/agent4_grade_one_remainder/Remainder.json`: the 18 recorded theorems have the recorded axioms, and the source hash in that file is updated. `dag/taxonomy/lean_source_bindings.tsv` and 13 `dag/v2` nodes still record the old hash.
+
+The receipt's `unresolved` block lists the rows that are `PROVED_LEAN` here and `OWED` in the main DAG, and the rows with no main row.
+
+### 10.4 Historical references in the recovered contracts
+
+The 24 recovered YAML files differ from their source JSON only in contract kind, hierarchy level, added non-claims, the shape of `carrier_realization` and the name of `gauge_metric`, plus the BQNF change above. Their references were kept as written.
+
+| Reference | State |
+|---|---|
+| `docs/normal_form_audit.md` | now `atlas/ANA-320-FSP/docs/normal_form_audit.md` |
+| `nf.coda.mur_transport.yaml`, `normal_form_contract_schema.yaml` | in `normal_forms/` |
+| `coda_all_universe/...` (including `mssn_sn_tower/definitions.md` and the BQNF paper), `default_finite_obstruction_policy.yaml`, `geom.directed_graph_transition.v0.yaml`, `relnf.md`, `symbol_dictionary.md`, `1_normal_forms.md`, `test_normal_form_laws.py`, `bqnf_sign_evaluator.py`, `schema_pipeline.py`, `nf.genesis.wir.yaml` | not found in this repository |
+
+Nothing was written to stand in for a missing file.
+
+### 10.5 Commands and results for this pass
+
+Lean `v4.35.0`. The exact Aleph module list and the export command are in the receipt under `commands`.
+
+| Command | Result |
+|---|---|
+| `cd fm/lean && lake build NormalForms` | exit 0, 41 jobs; deprecation warnings in `SwitchingNormalForm.lean` and `SnfRetirement/ExternalBqnf.lean`, one unused-name warning in `Aleph/0.0.0.0.1.Mark.lean` |
+| `cargo test --manifest-path src/normal_forms/Cargo.toml --locked` | 66 passed, 0 failed, 1 ignored (the extraction comparison) |
+| `cargo clippy --manifest-path src/normal_forms/Cargo.toml --locked --all-targets -- -D warnings` | exit 0 |
+| Pydantic `NormalFormContract` validation of the YAML files | 74 files, 0 failures (run outside the repository) |
+| SHA-256 of each indexed YAML against `root_normal_forms_index.yaml` | 121 rows: 74 match, 0 differ, 47 have no file |
+| `cd fm/lean && lake env leanchecker <18 modules in the receipt>` | exit 0 |
+| `ALEPH_EXPORT_JSONL=... cargo test ... --test dag_correspondence_tests -- --ignored` | 1 passed: 147 declarations match a fresh `aleph-export-ir` run |
+
+### 10.6 What the check refuses
+
+The check refuses a missing or mistyped axiom census, a `PROVED_LEAN` row without a theorem and its declaration, a repeated identifier or declaration, a main-row match on a short name alone, and a receipt whose `main_dag_ids` differ from the row's. It does not decide that a theorem says what an obligation says, and passing it promotes nothing.
