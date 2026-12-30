@@ -86,7 +86,7 @@ contracts:
   md_path: omega_engine_normal_forms/nf.change.bqnf.md
   svg_path: omega_engine_normal_forms/nf.change.bqnf.svg
   proof_obligation_count: 2
-  sha256: 3665d8dedad8519ebedccb514feee81d1fd6be3cff08e337bf100cd6deebddc1
+  sha256: 8c856352ddd265419229412696401c3b474e7c157920c1507279e8666ffdb623
 - id: nf.change.bqnf_fermion_sign
   name: Boundary-Quotient Normal Form Instance for the Fermion Sign Problem
   short_name: BQNF-FSIGN

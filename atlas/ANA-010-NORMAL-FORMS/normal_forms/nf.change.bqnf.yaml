@@ -132,6 +132,7 @@ validation_criteria:
 - defect maps to computable obstruction class in Q1 (and in H1 if d1 is declared)
 - repair allowed only when obstruction_class == "[0]" equivalently omega = d0(alpha)
 - nonzero unknown or missing-evidence obstruction terminalizes loudly
+- an absent, unknown or uncomputed obstruction_class is not "[0]"; it does not license Repair
 proof_obligations:
 - id: bqnf.boundary_exactness
   status: theorem_shaped
@@ -168,7 +169,7 @@ terminal_route_map:
 certification:
   certificate_required: false
   certificate_kind: null
-  obstruction_class_required: false
+  obstruction_class_required: true
   loss_ledger_required: false
   verifier_required: false
   loss_ledger_trigger_id: null
@@ -198,6 +199,27 @@ references:
 - ./bqnf_prompt_engine.jpg
 - ./prompt_immune_antibody.jpg
 extensions:
+  verification_semantics:
+    internal_verification: The runtime computes the route and its evidence for every write event. Required for
+      Preserve and Repair. It is not a certificate.
+    external_certification: Not required (certificate_required and verifier_required are false). No party other
+      than the runtime is claimed to have checked a route.
+    operational_authorization: None. No route grants it.
+    route_evidence:
+      Preserve: empty boundary intersection, or a computed defect equal to zero
+      Repair: computed defect and a potential alpha with omega = d0(alpha); for MIN and MAX a non-destructive
+        deletion or a non-empty extremum cochain; for quantiles the error within tolerance and a positive count
+      Recompute: absent or empty extremum cochain, or a sketch that is missing, empty or outside tolerance
+      Invalidate: the delta is not computable from the available evidence
+      ConservativeInvalidate: the boundary intersection cannot be decided
+      Serialize: defects of concurrent writes that do not commute
+      Lift: a closed non-exact defect and a declared extension of the repair carrier
+      Escalate: a closed non-exact defect with no declared repair or extension (also the Residual route)
+      ClosureFailure: d1(omega) != 0
+      Unsupported: the query lies outside admitted_spja_fragment
+    open_obligations: General SPJA repair soundness (bqnf.boundary_repair_soundness) is not proved.
+    changes_from_source: obstruction_class_required false to true, one validation criterion added, and this
+      block. The source JSON in dag/derivations/10_snf_retirement/contracts_json is unchanged.
   visual_artifacts:
     diagram_svg: ./bqnf_boundary_quotient.svg
     infographic_image: ./bqnf_prompt_engine.jpg

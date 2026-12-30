@@ -8,7 +8,7 @@
         "The node records the contract proof_obligations item and does not discharge it.",
         "certified_implies_authorized is false on the contract."
       ],
-      "scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.two_rule_at_an_active_obstruction. Section is lean4/Derivation/PrimitivePassage.lean. This node does not discharge the obligation.",
+      "scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.two_rule_at_an_active_obstruction. Section is lean4/Derivation/PrimitivePassage.lean.",
       "status": "PROVED_LEAN",
       "lean_proof_status": "elaborated",
       "claim_correspondence": "AUTHOR_MATCHED",
@@ -32,7 +32,7 @@
           "sha256": "0dde04e2ae6bcc92d7abafffccd78be5796ea1478e773f79e650a807bbbee65d"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems (main DAG: DER-250).",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.derivation.aonf",
         "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
@@ -44,9 +44,15 @@
         "verification_status": "executable"
       },
       "lean_theorems": [
+        "NormalForms.AlephObligationBridges.aonf_two_rule_source_form",
         "WitnessedDifference.PrimitivePassage.two_rule"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7100"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
+      "historical_scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.two_rule_at_an_active_obstruction. Section is lean4/Derivation/PrimitivePassage.lean. This node does not discharge the obligation."
     },
     {
       "id": "obl.aonf.proposal_is_not_execution",
@@ -55,7 +61,7 @@
         "The node records the contract proof_obligations item and does not discharge it.",
         "certified_implies_authorized is false on the contract."
       ],
-      "scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.proposal_is_not_execution. Section is lean4/Derivation/PrimitivePassage.lean. This node does not discharge the obligation.",
+      "scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.proposal_is_not_execution. Section is lean4/Derivation/PrimitivePassage.lean.",
       "status": "PROVED_LEAN",
       "lean_proof_status": "elaborated",
       "claim_correspondence": "AUTHOR_MATCHED",
@@ -79,7 +85,7 @@
           "sha256": "0dde04e2ae6bcc92d7abafffccd78be5796ea1478e773f79e650a807bbbee65d"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems (main DAG: DER-250).",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.derivation.aonf",
         "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
@@ -94,7 +100,12 @@
         "WitnessedDifference.PrimitivePassage.proposal_not_execution",
         "WitnessedDifference.PrimitivePassage.unlicensed_fixture"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7101"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
+      "historical_scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.proposal_is_not_execution. Section is lean4/Derivation/PrimitivePassage.lean. This node does not discharge the obligation."
     },
     {
       "id": "obl.aonf.extension_resolves",
@@ -103,7 +114,7 @@
         "The node records the contract proof_obligations item and does not discharge it.",
         "certified_implies_authorized is false on the contract."
       ],
-      "scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.extension_resolves. Section is lean4/Derivation/PrimitivePassage.lean. This node does not discharge the obligation.",
+      "scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.extension_resolves. Section is lean4/Derivation/PrimitivePassage.lean.",
       "status": "PROVED_LEAN",
       "lean_proof_status": "elaborated",
       "claim_correspondence": "AUTHOR_MATCHED",
@@ -127,7 +138,7 @@
           "sha256": "0dde04e2ae6bcc92d7abafffccd78be5796ea1478e773f79e650a807bbbee65d"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems (main DAG: DER-250).",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.derivation.aonf",
         "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
@@ -141,7 +152,12 @@
       "lean_theorems": [
         "WitnessedDifference.PrimitivePassage.extension_resolves"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7102"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
+      "historical_scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.extension_resolves. Section is lean4/Derivation/PrimitivePassage.lean. This node does not discharge the obligation."
     },
     {
       "id": "obl.aonf.refusal_inert_terminal_absorbing",
@@ -150,7 +166,7 @@
         "The node records the contract proof_obligations item and does not discharge it.",
         "certified_implies_authorized is false on the contract."
       ],
-      "scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.refusal_inert_terminal_absorbing. Section is lean4/Derivation/PrimitivePassage.lean. This node does not discharge the obligation.",
+      "scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.refusal_inert_terminal_absorbing. Section is lean4/Derivation/PrimitivePassage.lean.",
       "status": "PROVED_LEAN",
       "lean_proof_status": "elaborated",
       "claim_correspondence": "AUTHOR_MATCHED",
@@ -174,7 +190,7 @@
           "sha256": "0dde04e2ae6bcc92d7abafffccd78be5796ea1478e773f79e650a807bbbee65d"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems (main DAG: DER-250).",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.derivation.aonf",
         "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
@@ -190,7 +206,12 @@
         "WitnessedDifference.PrimitivePassage.refusal_object_inert",
         "WitnessedDifference.PrimitivePassage.terminal_absorbing"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7103"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
+      "historical_scope": "Contract nf.derivation.aonf, family derivation, obligation aonf.refusal_inert_terminal_absorbing. Section is lean4/Derivation/PrimitivePassage.lean. This node does not discharge the obligation."
     },
     {
       "id": "obl.aonf.station_order_is_supplied_not_derived",
@@ -223,7 +244,7 @@
           "sha256": "0dde04e2ae6bcc92d7abafffccd78be5796ea1478e773f79e650a807bbbee65d"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status declared_upstream still leaves the atlas status OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: the theorem shows order matters; it does not state that the order cannot be derived.",
+      "notes": "OPEN: the theorem shows order matters; it does not state that the order cannot be derived.",
       "contract": {
         "id": "nf.derivation.aonf",
         "path": "omega_engine_normal_forms/nf.derivation.aonf.yaml",
@@ -237,7 +258,11 @@
       "lean_theorems": [
         "NormalForms.AlephObligationBridges.station_order_changes_transition"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7104"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status declared_upstream still leaves the atlas status OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge."
     },
     {
       "id": "obl.apnf.indist_equivalence_theorem",
@@ -246,7 +271,7 @@
         "The node records the contract proof_obligations item and does not discharge it.",
         "certified_implies_authorized is false on the contract."
       ],
-      "scope": "Contract nf.derivation.apnf, family derivation, obligation apnf.indist_equivalence_theorem. Section is lean4/Derivation/Apartness.lean. This node does not discharge the obligation.",
+      "scope": "Contract nf.derivation.apnf, family derivation, obligation apnf.indist_equivalence_theorem. Section is lean4/Derivation/Apartness.lean.",
       "status": "PROVED_LEAN",
       "lean_proof_status": "elaborated",
       "claim_correspondence": "AUTHOR_MATCHED",
@@ -270,7 +295,7 @@
           "sha256": "5907024264fc0d92431aff1dde02c86b6be94354fd42a07459638a70798b1dfe"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is absent. verification_status absent does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/lean4/Derivation/Apartness.lean. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.derivation.apnf",
         "path": "omega_engine_normal_forms/nf.derivation.apnf.yaml",
@@ -282,9 +307,14 @@
         "verification_status": "absent"
       },
       "lean_theorems": [
-        "NormalForms.DerivationAndRuntimeContracts.apnf_indist_is_equivalence"
+        "Aleph.Apartness.indist_equivalence"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7105"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is absent. verification_status absent does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/lean4/Derivation/Apartness.lean. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
+      "historical_scope": "Contract nf.derivation.apnf, family derivation, obligation apnf.indist_equivalence_theorem. Section is lean4/Derivation/Apartness.lean. This node does not discharge the obligation."
     },
     {
       "id": "obl.apnf.minimal_countermodel_exhaustion",
@@ -317,7 +347,7 @@
           "sha256": "5907024264fc0d92431aff1dde02c86b6be94354fd42a07459638a70798b1dfe"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is absent. verification_status absent does not change atlas status. Declared status finite_computation names an upstream enumeration, which is not a Python test of this node. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/code/derivation/apartness.py. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: the source enumeration bound was not compared.",
+      "notes": "OPEN: the source enumeration bound was not compared.",
       "contract": {
         "id": "nf.derivation.apnf",
         "path": "omega_engine_normal_forms/nf.derivation.apnf.yaml",
@@ -332,7 +362,11 @@
         "NormalForms.AlephObligationBridges.bool_irrefl_symm_implies_cotrans",
         "NormalForms.AlephObligationBridges.bool_ne_apartness_local"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7106"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is absent. verification_status absent does not change atlas status. Declared status finite_computation names an upstream enumeration, which is not a Python test of this node. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/code/derivation/apartness.py. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge."
     },
     {
       "id": "obl.obnf.identification_always_collides",
@@ -365,7 +399,7 @@
           "sha256": "2b324915765d8014dd58cc2323f2156b0adf0212073e53191a562fc465fc03e1"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: Derivations/Reasoning/AgentFour/Remainder.lean does not build at this commit (its include_str path resolves under fm/lean/dag, which is absent).",
+      "notes": "OPEN: Derivations/Reasoning/AgentFour/Remainder.lean does not build at this commit (its include_str path resolves under fm/lean/dag, which is absent).",
       "contract": {
         "id": "nf.derivation.obnf",
         "path": "omega_engine_normal_forms/nf.derivation.obnf.yaml",
@@ -379,7 +413,11 @@
       "lean_theorems": [
         "Reasoning.AgentFour.Remainder.identifying_collision"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7107"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge."
     },
     {
       "id": "obl.obnf.collision_becomes_obstruction_under_irreflexivity",
@@ -388,7 +426,7 @@
         "The node records the contract proof_obligations item and does not discharge it.",
         "certified_implies_authorized is false on the contract."
       ],
-      "scope": "Contract nf.derivation.obnf, family derivation, obligation obnf.collision_becomes_obstruction_under_irreflexivity. Section is paper/primitive_difference.md S3. This node does not discharge the obligation.",
+      "scope": "Contract nf.derivation.obnf, family derivation, obligation obnf.collision_becomes_obstruction_under_irreflexivity. Section is paper/primitive_difference.md S3.",
       "status": "PROVED_LEAN",
       "lean_proof_status": "elaborated",
       "claim_correspondence": "AUTHOR_MATCHED",
@@ -412,7 +450,7 @@
           "sha256": "2b324915765d8014dd58cc2323f2156b0adf0212073e53191a562fc465fc03e1"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems (main DAG: DER-143).",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.derivation.obnf",
         "path": "omega_engine_normal_forms/nf.derivation.obnf.yaml",
@@ -426,7 +464,12 @@
       "lean_theorems": [
         "PrimDiff.obstruction_under_irrefl"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7108"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
+      "historical_scope": "Contract nf.derivation.obnf, family derivation, obligation obnf.collision_becomes_obstruction_under_irreflexivity. Section is paper/primitive_difference.md S3. This node does not discharge the obligation."
     },
     {
       "id": "obl.pdnf.irreflexivity_forces_distinctness",
@@ -435,7 +478,7 @@
         "The node records the contract proof_obligations item and does not discharge it.",
         "certified_implies_authorized is false on the contract."
       ],
-      "scope": "Contract nf.derivation.pdnf, family derivation, obligation pdnf.irreflexivity_forces_distinctness. Section is lean4/Derivation/PrimDiff.lean. This node does not discharge the obligation.",
+      "scope": "Contract nf.derivation.pdnf, family derivation, obligation pdnf.irreflexivity_forces_distinctness. Section is lean4/Derivation/PrimDiff.lean.",
       "status": "PROVED_LEAN",
       "lean_proof_status": "elaborated",
       "claim_correspondence": "AUTHOR_MATCHED",
@@ -459,7 +502,7 @@
           "sha256": "663d0f19e7f7420fb11edc332488d2e2ece5f0ee10b75daedc87bc709640c664"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems (main DAG: DER-01).",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.derivation.pdnf",
         "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
@@ -471,10 +514,15 @@
         "verification_status": "executable"
       },
       "lean_theorems": [
-        "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness",
-        "OmegaCodex.PrimitiveDifference.irrefl_witness_ne"
+        "PrimDiff.irrefl_witness_ne",
+        "PrimDiff.no_witness_on_subsingleton"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7109"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
+      "historical_scope": "Contract nf.derivation.pdnf, family derivation, obligation pdnf.irreflexivity_forces_distinctness. Section is lean4/Derivation/PrimDiff.lean. This node does not discharge the obligation."
     },
     {
       "id": "obl.pdnf.no_witness_on_subsingleton",
@@ -483,7 +531,7 @@
         "The node records the contract proof_obligations item and does not discharge it.",
         "certified_implies_authorized is false on the contract."
       ],
-      "scope": "Contract nf.derivation.pdnf, family derivation, obligation pdnf.no_witness_on_subsingleton. Section is lean4/Derivation/PrimDiff.lean. This node does not discharge the obligation.",
+      "scope": "Contract nf.derivation.pdnf, family derivation, obligation pdnf.no_witness_on_subsingleton. Section is lean4/Derivation/PrimDiff.lean.",
       "status": "PROVED_LEAN",
       "lean_proof_status": "elaborated",
       "claim_correspondence": "AUTHOR_MATCHED",
@@ -507,7 +555,7 @@
           "sha256": "663d0f19e7f7420fb11edc332488d2e2ece5f0ee10b75daedc87bc709640c664"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems (main DAG: DER-103).",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.derivation.pdnf",
         "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
@@ -519,9 +567,14 @@
         "verification_status": "executable"
       },
       "lean_theorems": [
-        "WitnessedDifference.NineReadings.no_witness_on_subsingleton"
+        "PrimDiff.no_witness_on_subsingleton"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7110"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge.",
+      "historical_scope": "Contract nf.derivation.pdnf, family derivation, obligation pdnf.no_witness_on_subsingleton. Section is lean4/Derivation/PrimDiff.lean. This node does not discharge the obligation."
     },
     {
       "id": "obl.pdnf.two_element_realization_classification",
@@ -531,9 +584,9 @@
         "certified_implies_authorized is false on the contract."
       ],
       "scope": "Contract nf.derivation.pdnf, family derivation, obligation pdnf.two_element_realization_classification. Section is lean4/Derivation/PrimDiff.lean. This node does not discharge the obligation.",
-      "status": "PROVED_LEAN",
+      "status": "OPEN",
       "lean_proof_status": "elaborated",
-      "claim_correspondence": "AUTHOR_MATCHED",
+      "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "upstream_theorem",
       "archive_refs": [
         "atlas/archive/05-representation-compilation-and-derivation.md"
@@ -554,7 +607,7 @@
           "sha256": "663d0f19e7f7420fb11edc332488d2e2ece5f0ee10b75daedc87bc709640c664"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems.",
+      "notes": "OPEN: the cited theorems classify apartness and symmetric irreflexive relations, not every irreflexive realization; the source statement was not recovered.",
       "contract": {
         "id": "nf.derivation.pdnf",
         "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
@@ -569,7 +622,11 @@
         "NormalForms.AlephObligationBridges.apart_classification",
         "NormalForms.AlephObligationBridges.irrefl_symm_classification"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7111"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status upstream_theorem does not mean this DAG has a proof. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge."
     },
     {
       "id": "obl.pdnf.horn_axiom_lattice_classification",
@@ -602,7 +659,7 @@
           "sha256": "663d0f19e7f7420fb11edc332488d2e2ece5f0ee10b75daedc87bc709640c664"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status open_upstream agrees that the contract leaves the item open. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: implications and countermodels, not the full lattice.",
+      "notes": "OPEN: implications and countermodels, not the full lattice.",
       "contract": {
         "id": "nf.derivation.pdnf",
         "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
@@ -617,7 +674,11 @@
         "NormalForms.AlephObligationBridges.asymm_implies_irrefl",
         "NormalForms.AlephObligationBridges.neq_not_trans"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7112"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status open_upstream agrees that the contract leaves the item open. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge."
     },
     {
       "id": "obl.pdnf.morphism_class_initiality",
@@ -627,9 +688,9 @@
         "certified_implies_authorized is false on the contract."
       ],
       "scope": "Contract nf.derivation.pdnf, family derivation, obligation pdnf.morphism_class_initiality. Section is S9. This node does not discharge the obligation.",
-      "status": "PROVED_LEAN",
+      "status": "OPEN",
       "lean_proof_status": "elaborated",
-      "claim_correspondence": "AUTHOR_MATCHED",
+      "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "open_upstream",
       "archive_refs": [
         "atlas/archive/05-representation-compilation-and-derivation.md"
@@ -650,7 +711,7 @@
           "sha256": "663d0f19e7f7420fb11edc332488d2e2ece5f0ee10b75daedc87bc709640c664"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status open_upstream agrees that the contract leaves the item open. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: matched to the listed theorems.",
+      "notes": "OPEN: open upstream; which morphism class is meant was not recovered.",
       "contract": {
         "id": "nf.derivation.pdnf",
         "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
@@ -665,7 +726,11 @@
         "NormalForms.AlephObligationBridges.pdnf_d2_initial",
         "NormalForms.AlephObligationBridges.pdnf_d2_initial_pointed"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7113"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status open_upstream agrees that the contract leaves the item open. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge."
     },
     {
       "id": "obl.pdnf.proof_relevant_witness_types",
@@ -698,7 +763,7 @@
           "sha256": "663d0f19e7f7420fb11edc332488d2e2ece5f0ee10b75daedc87bc709640c664"
         }
       ],
-      "notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status open_upstream agrees that the contract leaves the item open. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: one witness-multiplicity example only.",
+      "notes": "OPEN: one witness-multiplicity example only.",
       "contract": {
         "id": "nf.derivation.pdnf",
         "path": "omega_engine_normal_forms/nf.derivation.pdnf.yaml",
@@ -713,7 +778,11 @@
         "NormalForms.AlephObligationBridges.witness_multiplicity",
         "NormalForms.AlephObligationBridges.prop_collapse_loses_multiplicity"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7114"
+      ],
+      "historical_notes": "Contract identity status is draft. theory_status is established. contract_status is draft. verification_status is executable. verification_status executable does not change atlas status. Declared status open_upstream agrees that the contract leaves the item open. Atlas status is OPEN. The YAML item has no statement field. Upstream ref is 19L57G1. That ref is a pointer, not a proof artifact in this DAG. The contract non_claim says it does not close the upstream open obligations recorded under proof_obligations. Items in this contract are recorded in YAML list order. declared order, not a depends_on edge."
     }
   ]
 }

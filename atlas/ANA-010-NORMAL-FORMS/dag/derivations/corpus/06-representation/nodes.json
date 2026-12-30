@@ -25,7 +25,7 @@
           "sha256": "258198b224be21d9f13a4b5b1639161553441f11119ab474aeab0b795beccfa6"
         }
       ],
-      "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. Declared status machine_checked cites an external Lean file and is not a local proof. The named ref is not a source anchor and is not a proof in this intake. 2026-12-30: matched to the listed theorems.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.coda.tsnf",
         "path": "omega_engine_normal_forms/nf.coda.tsnf.yaml",
@@ -41,7 +41,11 @@
         "NormalForms.SimplicialBoundaryHomology.tsnf_boundary_squared_eval_zero",
         "NormalForms.SimplicialBoundaryHomology.boundary_squared_eval_zero"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7309"
+      ],
+      "historical_notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. Declared status machine_checked cites an external Lean file and is not a local proof. The named ref is not a source anchor and is not a proof in this intake."
     },
     {
       "id": "obl.tsnf.euler_poincare_invariance",
@@ -67,7 +71,7 @@
           "sha256": "258198b224be21d9f13a4b5b1639161553441f11119ab474aeab0b795beccfa6"
         }
       ],
-      "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: rank-nullity equations are hypotheses.",
+      "notes": "OPEN: rank-nullity equations are hypotheses.",
       "contract": {
         "id": "nf.coda.tsnf",
         "path": "omega_engine_normal_forms/nf.coda.tsnf.yaml",
@@ -82,7 +86,11 @@
         "NormalForms.SimplicialBoundaryHomology.euler_poincare",
         "NormalForms.SimplicialBoundaryHomology.euler_poincare_two_simplex"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7310"
+      ],
+      "historical_notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake."
     },
     {
       "id": "obl.ascnf.sheaf_gluing_exactness",
@@ -108,7 +116,7 @@
           "sha256": "b6fe00287af80ca80ab706ff4c0d12df9d501a8f0646041e148d85435ecc6778"
         }
       ],
-      "notes": "Does not discharge the obligation. The obligation entry has no statement, section, or ref. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: finite cover only.",
+      "notes": "OPEN: finite cover only.",
       "contract": {
         "id": "nf.ai.ascnf",
         "path": "omega_engine_normal_forms/nf.ai.ascnf.yaml",
@@ -124,7 +132,11 @@
         "NormalForms.RuntimeSecurityAndMotionLaws.compatible_iff_residuals_vanish",
         "NormalForms.RuntimeSecurityAndMotionLaws.ascnf_nonzero_residual_blocks_gluing"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7311"
+      ],
+      "historical_notes": "Does not discharge the obligation. The obligation entry has no statement, section, or ref."
     },
     {
       "id": "obl.bssnf.holonomy_soundness",
@@ -150,7 +162,7 @@
           "sha256": "c58d8d4c63f5cd584f14e8250cf9c8b8df896b1b9e3b7a0fcd35dc03249a4ebb"
         }
       ],
-      "notes": "Does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake. 2026-12-30: matched to the listed theorems.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.fsp.bssnf",
         "path": "omega_engine_normal_forms/nf.fsp.bssnf.yaml",
@@ -165,7 +177,11 @@
         "NormalForms.CochainHodgeAndFsp.bssnf_walk_holonomy",
         "NormalForms.CochainHodgeAndFsp.bssnf_odd_cycle_obstruction"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7312"
+      ],
+      "historical_notes": "Does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake."
     },
     {
       "id": "obl.micnf.involution_cancellation_soundness",
@@ -191,7 +207,7 @@
           "sha256": "802d583eefe3c46327b60fee38241299223233bdc3c8a0c678ba53677df29cdf"
         }
       ],
-      "notes": "Does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake. 2026-12-30: matched to the listed theorems.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.fsp.micnf",
         "path": "omega_engine_normal_forms/nf.fsp.micnf.yaml",
@@ -207,7 +223,11 @@
         "NormalForms.CochainHodgeAndFsp.micnf_survivor_sum_eq",
         "NormalForms.CochainHodgeAndFsp.micnf_partition_sum_positive"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7313"
+      ],
+      "historical_notes": "Does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake."
     },
     {
       "id": "obl.mssn.split_extension_retraction",
@@ -233,7 +253,7 @@
           "sha256": "416cd66069f1f129cb1da6775945fd2ace9374196bf5b276468ba19d4a78b37b"
         }
       ],
-      "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake. 2026-12-30: matched to the listed theorems.",
+      "notes": "PROVED_LEAN. Correspondence and limits are recorded in dag/derivations/bqnf/receipts/correspondence_2026_12_30.json.",
       "contract": {
         "id": "nf.mssn.mssnf",
         "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
@@ -245,12 +265,14 @@
         "verification_status": "executable"
       },
       "lean_theorems": [
-        "NormalForms.RuntimeSecurityAndMotionLaws.mssn_off_image_iff_retract_fails",
-        "NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_report_section_blocks_obstruction_resolution",
-        "NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_blocks_outside_image_obstruction",
-        "NormalForms.RuntimeSecurityAndMotionLaws.mssn_zero_cost_embed_surjective"
+        "PreMssn.chain_retraction_reflects_homology",
+        "PreMssn.chain_retraction_cannot_kill"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7314"
+      ],
+      "historical_notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake."
     },
     {
       "id": "obl.mssn.rent_rule_diagonal_avoidance",
@@ -276,7 +298,7 @@
           "sha256": "416cd66069f1f129cb1da6775945fd2ace9374196bf5b276468ba19d4a78b37b"
         }
       ],
-      "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake. The section text says no general diagonal-avoidance theorem is claimed. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: accounting only; no diagonal-avoidance theorem.",
+      "notes": "OPEN: accounting only; no diagonal-avoidance theorem.",
       "contract": {
         "id": "nf.mssn.mssnf",
         "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
@@ -293,7 +315,11 @@
         "NormalForms.RuntimeSecurityAndMotionLaws.mssn_rent_rule_capacity_bound",
         "NormalForms.RuntimeSecurityAndMotionLaws.mssn_diagonal_schedule_escapes_capacity"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7315"
+      ],
+      "historical_notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake. The section text says no general diagonal-avoidance theorem is claimed."
     },
     {
       "id": "obl.mssn.syntactic_firewall_soundness",
@@ -319,7 +345,7 @@
           "sha256": "416cd66069f1f129cb1da6775945fd2ace9374196bf5b276468ba19d4a78b37b"
         }
       ],
-      "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: grammar recognition only.",
+      "notes": "OPEN: grammar recognition only.",
       "contract": {
         "id": "nf.mssn.mssnf",
         "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
@@ -334,7 +360,11 @@
         "NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_recognized_satisfies_grammar",
         "NormalForms.RuntimeSecurityAndMotionLaws.mssn_firewall_refuses_undeclared_terminal"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7316"
+      ],
+      "historical_notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake."
     },
     {
       "id": "obl.mssn.radical_void_container_refusal",
@@ -343,9 +373,9 @@
         "the obligation text is the declaration in the contract file"
       ],
       "scope": "Declared obligation mssn.radical_void_container_refusal in nf.mssn.mssnf. This row does not supply a proof.",
-      "status": "PROVED_LEAN",
+      "status": "OPEN",
       "lean_proof_status": "elaborated",
-      "claim_correspondence": "AUTHOR_MATCHED",
+      "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/05-representation-compilation-and-derivation.md"
@@ -360,7 +390,7 @@
           "sha256": "416cd66069f1f129cb1da6775945fd2ace9374196bf5b276468ba19d4a78b37b"
         }
       ],
-      "notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake. 2026-12-30: matched to the listed theorems.",
+      "notes": "OPEN: the refusal holds by construction of the router; the cited section states input distinctions and no theorem.",
       "contract": {
         "id": "nf.mssn.mssnf",
         "path": "omega_engine_normal_forms/nf.mssn.mssnf.yaml",
@@ -376,7 +406,11 @@
         "NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_every_wire",
         "NormalForms.RuntimeSecurityAndMotionLaws.mssn_level_neg1_refuses_void_container"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7317"
+      ],
+      "historical_notes": "Does not discharge the obligation. Atlas status stays OPEN. verification_status executable does not discharge the obligation. The named ref is not a source anchor and is not a proof in this intake."
     },
     {
       "id": "src.representation.plan_completion_not_contract_proof",

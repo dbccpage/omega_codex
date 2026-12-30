@@ -1685,4 +1685,4 @@ Additional metadata records observed:
 
 ## ANA-010 Normal Forms: contracts and DAG sync (2026-12-30)
 
-Added [ANA-010 Normal Forms](atlas.md#ana-010-normal-forms) to the atlas and its [nodes](atlas_claim_ledger.md#ana-010-normal-forms-claims) to the ledger. Added 24 YAML contracts. Fixed two proofs in `NormalForms/NormalFormsCore.lean` that stopped `lake build NormalForms`. ANA-010 DAG: 34 obligations moved from `OPEN` to `PROVED_LEAN`, leaving 28 `OPEN`. The main DAG is unchanged.
+Added [ANA-010 Normal Forms](atlas.md#ana-010-normal-forms) to the atlas and its [nodes](atlas_claim_ledger.md#ana-010-normal-forms-claims) to the ledger. Added 24 YAML contracts. Fixed two proofs in `NormalForms/NormalFormsCore.lean` that stopped `lake build NormalForms`. ANA-010 DAG: 34 obligations moved from `OPEN` to `PROVED_LEAN`; a second comparison the same day returned 12 of them, leaving 40 `OPEN` and 35 `PROVED_LEAN`. The main DAG is unchanged.

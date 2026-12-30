@@ -2,6 +2,16 @@
 
 **AuthorityEffect:** None. `certified_implies_authorized: false`.
 
+## v0.8.4 — 2026-12-30
+
+- Compared the 34 DAG promotions with their obligations: 22 stand, 12 returned to `OPEN`. DAG totals: 35 `PROVED_LEAN`, 40 `OPEN`, 43 `PROSE_ONLY`, 2 `ARCHIVED_UNREPLAYED`, 1 `TESTED_RUST`.
+- Replaced the build receipt with a declaration-level correspondence receipt, and added `src/normal_forms/tests/dag_correspondence_tests.rs`.
+- Added bridge theorems `aonf_two_rule_source_form` and `sernf_old_image_base`, and `balanced_defect_values`.
+- Moved old intake notes to `historical_notes`; refreshed the `ext.bqnf.*` theorem names; added `main_dag_ids`.
+- `nf.change.bqnf`: `obstruction_class_required` false to true, route evidence recorded.
+- Repaired the `include_str` path in `AgentFour/Remainder.lean`.
+- The main DAG is unchanged and not synchronized.
+
 ## v0.4.0 — 2026-12-26
 
 - Losslessly resolved the 3 colliding YAML pairs in `docs/normal_forms/gen/` (`aonf`, `rpnf`, `provenance`): newer `# Draft declaration` copies hold the canonical `nf.*` names; older copies are preserved under `reading_notes__nf.*` (zero `normal_forms__` filenames remain; zero files deleted).

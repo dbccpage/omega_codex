@@ -36,7 +36,10 @@
         "theory_status": "proposed",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "main_dag_ids": [
+        "OWE-7306"
+      ]
     },
     {
       "id": "obl.efnf.typed_commutation_square",
@@ -45,9 +48,9 @@
         "the obligation text is the declaration in omega_engine_normal_forms/nf.security.efnf.yaml"
       ],
       "scope": "nf.security.efnf obligation efnf.typed_commutation_square as declared. This row does not prove the commutation square. verification_status executable does not close this row.",
-      "status": "PROVED_LEAN",
+      "status": "OPEN",
       "lean_proof_status": "elaborated",
-      "claim_correspondence": "AUTHOR_MATCHED",
+      "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/04-observation-authority-and-refusal.md"
@@ -62,7 +65,7 @@
           "sha256": "bd2e381985867ecd46706b2b275c4566943f9673374e1a309cf8584917dd3bf0"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. 2026-12-30: matched to the listed theorems.",
+      "notes": "OPEN: the obligation is indexed by time (Delta_t); the theorems cover one time-independent step.",
       "contract": {
         "id": "nf.security.efnf",
         "path": "omega_engine_normal_forms/nf.security.efnf.yaml",
@@ -79,7 +82,11 @@
         "NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_single",
         "NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_multi"
       ],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7307"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency."
     },
     {
       "id": "obl.sql_totality.semantic_nf4_nf5_nf6",
@@ -107,7 +114,7 @@
           "sha256": "8caf072425236915d783fb22979b09c0bbe300041cbc6d6b76d634085f019819"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The wiki status table is not this obligation. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: optional finite declaration only.",
+      "notes": "OPEN: optional finite declaration only.",
       "contract": {
         "id": "nf.operational.schema-totality",
         "path": "omega_engine_normal_forms/nf.operational.schema-totality.yaml",
@@ -119,7 +126,11 @@
         "verification_status": null
       },
       "lean_theorems": [],
-      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
+      "replay_receipt": "dag/derivations/bqnf/receipts/correspondence_2026_12_30.json",
+      "main_dag_ids": [
+        "OWE-7308"
+      ],
+      "historical_notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The wiki status table is not this obligation."
     },
     {
       "id": "src.evidence.hodge_failure_wording",
