@@ -1,6 +1,6 @@
 //! `aleph-ir audit` domain logic (TARGET 008): duplicate clusters, replay
 //! candidate selection, replay verdict acceptance, dependency hubs and the
-//! IR4-style trim certificate.
+//! IR4-style trim candidates.
 //!
 //! AuthorityEffect: None. Pure: no file system, process or clock. The
 //! application layer reads the corpus, runs Lean and writes the dossier.
@@ -23,6 +23,14 @@
 //! Because a candidate has no reverse dependent, removing any set of
 //! candidates leaves every remaining declaration's dependency list inside the
 //! remaining corpus (checked again by [`trim_closure_check`]).
+//!
+//! These facts give *scoped candidates*, not a certificate (review 1872 F5):
+//! an elaborator, a macro or a downstream client can look a name up without
+//! a recorded dependency. A removal set is offered only after a clean
+//! rebuild of the project with the candidates' source ranges removed
+//! succeeded ([`apply_rebuild`]); the status is then
+//! `rebuild-verified-scoped`, and the removal is a breaking change to the
+//! project's public interface (clients outside the project are not checked).
 
 use std::collections::{BTreeMap, BTreeSet};
 
@@ -414,7 +422,9 @@ pub struct TrimRefusal {
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct TrimReport {
-    /// `certified`, or `refused:<code>` for the whole corpus.
+    /// `scoped-candidates` (dependency facts only, no rebuild yet),
+    /// `rebuild-verified-scoped` (a clean rebuild without the removals
+    /// succeeded), or `refused:<code>` for the whole corpus.
     pub status: String,
     pub status_detail: String,
     pub removable_duplicates: Vec<TrimCertificate>,
@@ -426,6 +436,118 @@ pub struct TrimReport {
     /// After removing every candidate, remaining declarations that depend
     /// on a removed one (must be empty).
     pub closure_violations: Vec<String>,
+    /// The clean rebuild without the removals (`null` until checked).
+    #[serde(default)]
+    pub rebuild: Value,
+    /// What the removal does to the project's public interface.
+    #[serde(default)]
+    pub public_interface: Value,
+}
+
+/// Status before any rebuild: the dependency facts alone.
+pub const TRIM_SCOPED: &str = "scoped-candidates";
+pub const TRIM_REBUILT: &str = "rebuild-verified-scoped";
+
+/// Outcome of a clean rebuild of the project with the candidates removed.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct RebuildOutcome {
+    /// `ran`, or why it could not run (`unavailable:<detail>`).
+    pub status: String,
+    pub exit: Option<i32>,
+    pub detail: String,
+    pub record: Value,
+}
+
+/// Fold a rebuild outcome into a scoped trim report: only a successful clean
+/// rebuild keeps the removals; anything else moves them to the refusals.
+pub fn apply_rebuild(report: &mut TrimReport, outcome: &RebuildOutcome) {
+    report.rebuild = outcome.record.clone();
+    if report.status != TRIM_SCOPED {
+        return;
+    }
+    let ok = outcome.status == "ran" && outcome.exit == Some(0);
+    let removed: Vec<String> = report.removable_duplicates.iter().map(|c| c.name.clone()).collect();
+    if ok {
+        report.status = TRIM_REBUILT.into();
+        report.status_detail = format!(
+            "a clean rebuild of the project without these {} declarations succeeded; clients outside the project were not checked",
+            removed.len()
+        );
+        report.public_interface = serde_json::json!({
+            "status": "breaking",
+            "removed_names": removed,
+            "detail": "every removed name leaves the project's public interface; downstream clients may break",
+        });
+        return;
+    }
+    let code = if outcome.status == "ran" { "rebuild-failed" } else { "rebuild-unavailable" };
+    report.status = format!("refused:{code}");
+    report.status_detail = outcome.detail.clone();
+    let why = format!("clean rebuild without the removals: {code}");
+    report.refused_duplicates.extend(
+        report.removable_duplicates.drain(..).map(|c| TrimRefusal { name: c.name, reasons: vec![why.clone()] }),
+    );
+    report.public_interface = serde_json::json!({"status": "unchanged", "removed_names": []});
+}
+
+/// A declaration's source range: lines 1-based, columns in codepoints.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct SourceRange {
+    pub start_line: usize,
+    pub start_col: usize,
+    pub end_line: usize,
+    pub end_col: usize,
+}
+
+impl SourceRange {
+    pub fn from_json(v: &Value) -> Option<Self> {
+        let g = |k: &str| v.get(k).and_then(Value::as_u64).map(|x| x as usize);
+        let r = Self { start_line: g("start_line")?, start_col: g("start_col")?, end_line: g("end_line")?, end_col: g("end_col")? };
+        (r.start_line >= 1 && (r.start_line, r.start_col) < (r.end_line, r.end_col)).then_some(r)
+    }
+}
+
+fn char_offset(text: &str, line: usize, col: usize) -> Option<usize> {
+    let mut l = 1usize;
+    let mut c = 0usize;
+    for (i, ch) in text.char_indices() {
+        if l == line && c == col {
+            return Some(i);
+        }
+        if ch == '\n' {
+            if l == line {
+                return None;
+            }
+            l += 1;
+            c = 0;
+        } else {
+            c += 1;
+        }
+    }
+    (l == line && c == col).then_some(text.len())
+}
+
+/// Remove the given ranges from a source text. Overlapping or out-of-text
+/// ranges are an error (nothing is removed silently in part).
+pub fn strip_ranges(text: &str, ranges: &[SourceRange]) -> Result<String, String> {
+    let mut spans: Vec<(usize, usize)> = Vec::new();
+    for r in ranges {
+        let a = char_offset(text, r.start_line, r.start_col).ok_or_else(|| format!("range start {r:?} outside the text"))?;
+        let b = char_offset(text, r.end_line, r.end_col).ok_or_else(|| format!("range end {r:?} outside the text"))?;
+        spans.push((a, b));
+    }
+    spans.sort();
+    if spans.windows(2).any(|w| w[0].1 > w[1].0) {
+        return Err("overlapping ranges".into());
+    }
+    let mut out = String::with_capacity(text.len());
+    let mut at = 0;
+    for (a, b) in spans {
+        out.push_str(&text[at..a]);
+        at = b;
+    }
+    out.push_str(&text[at..]);
+    Ok(out)
 }
 
 pub struct TrimInputs<'a> {
@@ -488,13 +610,15 @@ pub fn trim_report(inp: &TrimInputs<'_>) -> TrimReport {
     let by_name: BTreeMap<&str, &AuditDecl> =
         inp.decls.iter().map(|d| (d.name.as_str(), d)).collect();
     let mut report = TrimReport {
-        status: "certified".into(),
-        status_detail: String::new(),
+        status: TRIM_SCOPED.into(),
+        status_detail: "dependency facts only; no rebuild checked yet".into(),
         removable_duplicates: Vec::new(),
         refused_duplicates: Vec::new(),
         unreferenced_theorems: Vec::new(),
         unreferenced_theorems_total: 0,
         closure_violations: Vec::new(),
+        rebuild: Value::Null,
+        public_interface: Value::Null,
     };
     if !inp.corpus_whole {
         report.status = "refused:corpus-coverage".into();
@@ -512,7 +636,7 @@ pub fn trim_report(inp: &TrimInputs<'_>) -> TrimReport {
             inp.rev.incomplete_names.len()
         );
     }
-    let certified = report.status == "certified";
+    let certified = report.status == TRIM_SCOPED;
     let mut in_dup: BTreeSet<&str> = BTreeSet::new();
     for c in inp.clusters {
         in_dup.extend(c.members.iter().map(String::as_str));
@@ -665,7 +789,16 @@ mod tests {
             attributes_detail: String::new(),
             unreferenced_limit: 10,
         });
-        assert_eq!(rep.status, "certified");
+        assert_eq!(rep.status, TRIM_SCOPED);
+        let mut ok = rep.clone();
+        let n = ok.removable_duplicates.len();
+        apply_rebuild(&mut ok, &RebuildOutcome { status: "ran".into(), exit: Some(0), detail: String::new(), record: json!({"exit": 0}) });
+        assert_eq!(ok.status, TRIM_REBUILT);
+        assert_eq!(ok.public_interface["removed_names"].as_array().map(Vec::len), Some(n));
+        let mut bad = rep.clone();
+        apply_rebuild(&mut bad, &RebuildOutcome { status: "ran".into(), exit: Some(1), detail: "x".into(), record: json!({"exit": 1}) });
+        assert_eq!(bad.status, "refused:rebuild-failed");
+        assert!(bad.removable_duplicates.is_empty());
         assert_eq!(rep.removable_duplicates.len(), 1);
         assert_eq!(rep.removable_duplicates[0].name, "t'");
         assert_eq!(rep.removable_duplicates[0].kept_duplicate.as_deref(), Some("t"));
@@ -913,5 +1046,17 @@ mod binding_tests {
         let mut d = rec("d", "def", json!(["lit", 1]), &[]);
         d["body_status"] = json!("omitted");
         assert_eq!(decl_identity(&d), None);
+    }
+
+    #[test]
+    fn strip_ranges_removes_exact_spans() {
+        let text = "a\ntheorem x : True := trivial\nb é\nc\n";
+        let r = SourceRange { start_line: 2, start_col: 0, end_line: 2, end_col: 29 };
+        assert_eq!(strip_ranges(text, &[r]).unwrap(), "a\n\nb é\nc\n");
+        let r2 = SourceRange { start_line: 3, start_col: 2, end_line: 4, end_col: 1 };
+        assert_eq!(strip_ranges(text, &[r2]).unwrap(), "a\ntheorem x : True := trivial\nb \n");
+        let off = SourceRange { start_line: 9, start_col: 0, end_line: 9, end_col: 1 };
+        assert!(strip_ranges(text, &[off]).is_err());
+        assert!(strip_ranges(text, &[r, SourceRange { start_line: 2, start_col: 5, end_line: 3, end_col: 0 }]).is_err());
     }
 }

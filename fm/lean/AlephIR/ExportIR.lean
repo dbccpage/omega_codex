@@ -581,6 +581,17 @@ structure Ctx where
   census : Census
   attrs? : Option AttrIndex
 
+/-- Source range of a declaration from the environment's `declRangeExt`
+(line 1-based, column in codepoints); `null` without an environment or range. -/
+def rangeJson (env? : Option Environment) (n : Name) : Json :=
+  match env? with
+  | none => .null
+  | some env => match declRangeExt.find? (level := .server) env n with
+    | none => .null
+    | some r => Json.mkObj [
+        ("start_line", toJson r.range.pos.line), ("start_col", toJson r.range.pos.column),
+        ("end_line", toJson r.range.endPos.line), ("end_col", toJson r.range.endPos.column)]
+
 def namesOf (l : List Name) : Json := .arr (l.map fun n => toJson n.toString).toArray
 
 def safetyStr : DefinitionSafety → String
@@ -672,6 +683,7 @@ def record (cx : Ctx) (ci : ConstantInfo) (ks : KindStatus := .extracted)
     ("schema", toJson "export-ir-v2"),
     ("module", toJson cx.module),
     ("source_file", toJson cx.sourceFile),
+    ("decl_range", rangeJson cx.census.env? ci.name),
     ("name", toJson ci.name.toString),
     ("kind", toJson kind),
     ("kind_status", toJson ks.str),

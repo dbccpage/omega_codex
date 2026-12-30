@@ -35,10 +35,11 @@ use crate::domain::audit::{
     bind_closure, ClosureBinding,
     dup_clusters, hubs, AttrFacts, judge_rows, replay_candidates, rev_index, trim_report, AuditDecl,
     DupCluster, Hub, RepFacts, ReplayCandidate, ReplayVerdict, TrimInputs, TrimReport,
+    apply_rebuild, strip_ranges, RebuildOutcome, SourceRange, TRIM_REBUILT, TRIM_SCOPED,
     AUDIT_SCHEMA, STANDARD_AXIOMS,
 };
 use crate::domain::axiom_census::{run_census, CensusOptions, CensusReport};
-use crate::infrastructure::export_runner::{export_records, query_final_env};
+use crate::infrastructure::export_runner::{export_records, kill_tree, own_process_group, query_final_env};
 use crate::infrastructure::replay_runner::{run_replay, sha256_hex, ReplayConfig, ReplayRun};
 use crate::infrastructure::sync_store::SyncStore;
 use crate::outcome::{EngineError, EngineResult, MathematicalOutcome, RefusalReason};
@@ -314,6 +315,140 @@ fn lake_up_to_date(p: &ProjectInput, pairs: &[(String, PathBuf)]) -> Result<Valu
     }
     Ok(json!({"tool": "lake build --no-build", "lake": p.lake.display().to_string(),
               "modules": pairs.len(), "status": "current", "trace_sha256": traces}))
+}
+
+fn copy_tree(from: &Path, to: &Path, skip: &[PathBuf]) -> Result<(), String> {
+    fs::create_dir_all(to).map_err(|e| format!("{}: {e}", to.display()))?;
+    for entry in fs::read_dir(from).map_err(|e| format!("{}: {e}", from.display()))? {
+        let entry = entry.map_err(|e| e.to_string())?;
+        let src = entry.path();
+        if skip.iter().any(|s| s == &src) {
+            continue;
+        }
+        let dst = to.join(entry.file_name());
+        let ty = entry.file_type().map_err(|e| e.to_string())?;
+        if ty.is_dir() {
+            copy_tree(&src, &dst, skip)?;
+        } else if ty.is_file() {
+            fs::copy(&src, &dst).map_err(|e| format!("{}: {e}", src.display()))?;
+        }
+    }
+    Ok(())
+}
+
+/// Review 1872 F5: copy the project without its build output, remove every
+/// candidate's source range, and run `lake build` there. Only exit 0 lets a
+/// removal set be offered.
+fn rebuild_without(
+    root: &Path,
+    lake: &Path,
+    timeout_s: u64,
+    out_dir: &Path,
+    removals: &[(String, String, Value)],
+) -> RebuildOutcome {
+    let unavailable = |detail: String| RebuildOutcome {
+        status: format!("unavailable:{detail}"),
+        exit: None,
+        detail: detail.clone(),
+        record: json!({"status": "unavailable", "detail": detail, "exit": Value::Null}),
+    };
+    if !["lakefile.toml", "lakefile.lean"].iter().any(|f| root.join(f).is_file()) {
+        return unavailable(format!("{}: no lakefile", root.display()));
+    }
+    let mut by_file: BTreeMap<PathBuf, Vec<SourceRange>> = BTreeMap::new();
+    for (name, module, range) in removals {
+        let Some(r) = SourceRange::from_json(range) else {
+            return unavailable(format!("{name}: the exporter gave no source range"));
+        };
+        let rel = PathBuf::from(format!("{}.lean", module.replace('.', "/")));
+        if !root.join(&rel).is_file() {
+            return unavailable(format!("{name}: source {} of module {module} not found", rel.display()));
+        }
+        by_file.entry(rel).or_default().push(r);
+    }
+    let work = out_dir.join("trim_rebuild");
+    if work.exists() {
+        if let Err(e) = fs::remove_dir_all(&work) {
+            return unavailable(format!("{}: {e}", work.display()));
+        }
+    }
+    let copy = work.join("project");
+    let lake_dir = root.join(".lake");
+    if let Err(e) = copy_tree(root, &copy, &[lake_dir.clone(), out_dir.to_path_buf()]) {
+        return unavailable(format!("copy failed: {e}"));
+    }
+    #[cfg(unix)]
+    if lake_dir.join("packages").is_dir() {
+        let _ = fs::create_dir_all(copy.join(".lake"));
+        if let Err(e) = std::os::unix::fs::symlink(lake_dir.join("packages"), copy.join(".lake/packages")) {
+            return unavailable(format!("link packages: {e}"));
+        }
+    }
+    let mut edited = Vec::new();
+    for (rel, ranges) in &by_file {
+        let path = copy.join(rel);
+        let text = match fs::read_to_string(&path) {
+            Ok(t) => t,
+            Err(e) => return unavailable(format!("{}: {e}", path.display())),
+        };
+        let stripped = match strip_ranges(&text, ranges) {
+            Ok(t) => t,
+            Err(e) => return unavailable(format!("{}: {e}", rel.display())),
+        };
+        if let Err(e) = fs::write(&path, stripped) {
+            return unavailable(format!("{}: {e}", path.display()));
+        }
+        edited.push(json!({"file": rel.display().to_string(), "ranges_removed": ranges.len()}));
+    }
+    let log_path = work.join("lake_build.log");
+    let log = match fs::File::create(&log_path) {
+        Ok(f) => f,
+        Err(e) => return unavailable(format!("{}: {e}", log_path.display())),
+    };
+    let log2 = match log.try_clone() {
+        Ok(f) => f,
+        Err(e) => return unavailable(e.to_string()),
+    };
+    let mut cmd = std::process::Command::new(lake);
+    cmd.current_dir(&copy).arg("build").env_remove("LEAN_PATH");
+    cmd.stdin(std::process::Stdio::null()).stdout(log).stderr(log2);
+    own_process_group(&mut cmd);
+    let mut child = match cmd.spawn() {
+        Ok(c) => c,
+        Err(e) => return unavailable(format!("{} build: {e}", lake.display())),
+    };
+    let deadline = std::time::Instant::now() + Duration::from_secs(timeout_s);
+    let status = loop {
+        match child.try_wait() {
+            Ok(Some(st)) => break st,
+            Ok(None) if std::time::Instant::now() >= deadline => {
+                kill_tree(&mut child);
+                return unavailable(format!("lake build timed out after {timeout_s} s"));
+            }
+            Ok(None) => std::thread::sleep(Duration::from_millis(100)),
+            Err(e) => return unavailable(e.to_string()),
+        }
+    };
+    let text = fs::read_to_string(&log_path).unwrap_or_default();
+    let tail: String = text.chars().rev().take(1500).collect::<Vec<_>>().into_iter().rev().collect();
+    let exit = status.code();
+    let log_sha256 = sha256_hex(text.as_bytes());
+    RebuildOutcome {
+        status: "ran".into(),
+        exit,
+        detail: if exit == Some(0) { "clean rebuild succeeded".into() } else { format!("clean rebuild failed ({status}): {tail}") },
+        record: json!({
+            "status": "ran",
+            "tool": "lake build (fresh copy without .lake/build)",
+            "lake": lake.display().to_string(),
+            "exit": exit,
+            "edited_files": edited,
+            "removed": removals.iter().map(|(n, m, _)| json!({"name": n, "module": m})).collect::<Vec<_>>(),
+            "log_sha256": log_sha256,
+            "log_tail": tail,
+            "external_clients_checked": false,
+        }),
+    }
 }
 
 fn run_project(p: &ProjectInput) -> EngineResult<ProjectRun> {
@@ -682,6 +817,7 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
         fs::remove_dir_all(&replay_dir).map_err(|e| io(&replay_dir, e))?;
     }
     let mut final_env: Option<(Vec<(String, PathBuf)>, PathBuf, u64)> = None;
+    let mut rebuild_project: Option<(PathBuf, PathBuf, u64)> = None;
     let mut attributes_final = false;
     let mut attributes_detail = String::new();
     let (source, project, corpus_whole, corpus_whole_detail, mode, lean_path_default) =
@@ -710,6 +846,7 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
                         return refused("no-exported-modules", run.detail);
                     }
                     final_env = Some((run.pairs, p.exporter.clone(), p.timeout_s));
+                    rebuild_project = Some((p.root.clone(), p.lake.clone(), p.timeout_s));
                     (CorpusSource::Jsonl(run.shards), run.summary, run.whole, run.detail, "project", vec![p.olean_root.clone()])
                 }
                 other => return Ok(non_accepted(other)),
@@ -893,6 +1030,7 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
     let mut decls_final: Vec<AuditDecl> = decls.clone();
     let mut rev_final = rev.clone();
     let mut hidden_refs: Vec<Value> = Vec::new();
+    let mut ranges: BTreeMap<String, (String, Value)> = BTreeMap::new();
     if let Some((pairs, exporter, timeout_s)) = &final_env {
         let mut wanted: BTreeSet<String> = verdicts.iter().filter(|v| v.promoted).map(|v| v.right.clone()).collect();
         for d in decls.iter().filter(|d| d.kind == "theorem" && rev.count(&d.name) == 0) {
@@ -927,6 +1065,7 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
                     }
                     d.attrs = fresh;
                     if let Some(f) = facts {
+                        ranges.insert(d.name.clone(), (f.module.clone(), f.range.clone()));
                         let known = rev.reverse.get(&d.name).cloned().unwrap_or_default();
                         let hidden: Vec<String> =
                             f.referenced_by.iter().filter(|r| !known.contains(*r)).cloned().collect();
@@ -950,7 +1089,7 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
         "references_outside_default_export": hidden_refs,
     });
     let decls = &decls_final;
-    let trim = trim_report(&TrimInputs {
+    let mut trim = trim_report(&TrimInputs {
         decls,
         rev: &rev_final,
         clusters: &clusters,
@@ -961,6 +1100,25 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
         attributes_detail: attributes_detail.clone(),
         unreferenced_limit: cfg.unreferenced_limit,
     });
+    if trim.status == TRIM_SCOPED {
+        if trim.removable_duplicates.is_empty() {
+            trim.rebuild = json!({"status": "not-run", "detail": "no removal candidates"});
+        } else if let Some((root, lake, timeout_s)) = &rebuild_project {
+            let removals: Vec<(String, String, Value)> = trim
+                .removable_duplicates
+                .iter()
+                .map(|c| {
+                    let (m, r) = ranges.get(&c.name).cloned().unwrap_or((c.module.clone(), Value::Null));
+                    (c.name.clone(), m, r)
+                })
+                .collect();
+            let outcome = rebuild_without(root, lake, *timeout_s, &cfg.out_dir, &removals);
+            apply_rebuild(&mut trim, &outcome);
+        } else {
+            trim.rebuild = json!({"status": "not-run",
+                "detail": "corpus input has no project to rebuild; the removals are scoped candidates only"});
+        }
+    }
     let mut kind_counts: BTreeMap<String, usize> = BTreeMap::new();
     let mut modules: BTreeSet<&str> = BTreeSet::new();
     for d in decls {
@@ -1115,12 +1273,12 @@ fn answer_questions(
           format!("replay {}: {} of {} candidate pairs promoted by the Lean verifier", replay.status, replay.promoted, replay.candidates)),
         q("Q6", "Which general constructions subsume hundreds of special cases?", "not-answered",
           "no subsumption search in v1 (TARGET 009)".into()),
-        q("Q7", "What can safely be removed or reconstructed?", if trim.status == "certified" { "answered" } else { "refused" },
-          format!("trim {}: {} redundant duplicates removable with certificate; {} unreferenced theorems listed (not claimed removable){}",
+        q("Q7", "What can be removed after a clean rebuild without it?", if trim.status == TRIM_REBUILT { "answered" } else { "refused" },
+          format!("trim {}: {} redundant duplicates offered for removal (scoped to this project; a breaking change to its public interface); {} unreferenced theorems listed (not claimed removable){}",
                   trim.status, trim.removable_duplicates.len(), trim.unreferenced_theorems_total,
                   if whole { "" } else { "; corpus not known to be the whole project" })),
         q("Q8", "What evidence supports every conclusion?", "answered",
-          "receipt.json binds audit.json, audit.md, the replay files and every input by SHA-256; each flagged declaration carries a dependency witness path; each removal carries its certificate and replay row index".into()),
+          "receipt.json binds audit.json, audit.md, the replay files and every input by SHA-256; each flagged declaration carries a dependency witness path; each removal carries its dependency facts, replay row index and the clean-rebuild record".into()),
     ]
 }
 
@@ -1186,8 +1344,14 @@ pub fn render_markdown(d: &Dossier) -> String {
             ));
         }
     }
-    s.push_str("\n## Safe removal (trim certificate)\n\n");
+    s.push_str("\n## Removal candidates (scoped; clean rebuild required)\n\n");
     s.push_str(&format!("Status: `{}`. {}\n\n", d.trim.status, md_escape(&d.trim.status_detail)));
+    if let Some(exit) = d.trim.rebuild.get("exit") {
+        s.push_str(&format!("Clean rebuild without the removals: exit `{exit}`. Clients outside the project were not checked.\n\n"));
+    }
+    if d.trim.public_interface.get("status").and_then(Value::as_str) == Some("breaking") {
+        s.push_str("Public interface: **breaking** (every removed name leaves it).\n\n");
+    }
     if !d.trim.removable_duplicates.is_empty() {
         s.push_str("| Remove | Kept duplicate | Reverse deps | Attributes | Not covered |\n|---|---|---|---|---|\n");
         for c in &d.trim.removable_duplicates {

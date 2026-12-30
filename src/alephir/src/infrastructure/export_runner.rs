@@ -396,6 +396,11 @@ pub struct FinalEnvFacts {
     /// Records (private and auxiliary ones included) whose complete direct
     /// dependency list names it, other than itself.
     pub referenced_by: Vec<String>,
+    /// `decl_range` of the name's record (review 1872 F5), `Value::Null`
+    /// when the exporter gave none.
+    pub range: serde_json::Value,
+    /// `module` of the name's record.
+    pub module: String,
 }
 
 /// One export of every module in ONE environment (`aleph-export-ir --pairs
@@ -486,6 +491,8 @@ pub fn query_final_env(
             if e.attributes.is_null() {
                 return Err(format!("final-environment export: {name} has no attributes object"));
             }
+            e.range = rec.get("decl_range").cloned().unwrap_or(serde_json::Value::Null);
+            e.module = rec.get("module").and_then(serde_json::Value::as_str).unwrap_or("").to_owned();
         }
     }
     let _ = fs::remove_file(&out_path);
