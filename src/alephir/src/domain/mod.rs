@@ -17,3 +17,6 @@ pub mod import_header;
 pub mod inventory;
 pub mod ir_keys;
 pub mod normalize;
+pub mod schema_codec;
+pub mod schema_mine;
+pub mod egraph;
