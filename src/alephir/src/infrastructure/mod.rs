@@ -7,6 +7,7 @@ pub mod clock;
 pub mod export_runner;
 pub mod jsonl;
 pub mod owner_lock;
+pub mod replay_runner;
 pub mod source_scan;
 pub mod sqlite_ffi;
 pub mod store;

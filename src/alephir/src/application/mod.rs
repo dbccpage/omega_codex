@@ -2,6 +2,7 @@
 //!
 //! AuthorityEffect: None.
 
+pub mod audit_op;
 pub mod compress_op;
 pub mod corpus_ops;
 pub mod dag_ops;

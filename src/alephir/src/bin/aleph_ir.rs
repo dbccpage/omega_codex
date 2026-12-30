@@ -1784,6 +1784,140 @@ fn run_axiom_census(args: &[String]) -> ExitCode {
     emit_result(aleph_ir::application::normal_forms_op::axiom_census(&source, &opts))
 }
 
+fn run_audit_cmd(args: &[String]) -> ExitCode {
+    use aleph_ir::application::audit_op::{run_audit, AuditConfig, AuditInput, ProjectInput, VerifyOptions};
+    use aleph_ir::application::normal_forms_op::CorpusSource;
+    let usage = "usage: aleph-ir audit --out <dir> (--project <lean root> --olean-root <dir> --exporter <aleph-export-ir> [--sync-db P] [--export-dir D] [--prefix P] [--toolchain-libdir D] [--export-timeout-s S] | --db <corpus.sqlite> [--whole-project] [--single-environment] | --jsonl <file>... [--whole-project] [--single-environment]) [--verify-top K] [--verify-max-members N] [--python BIN] [--verifier-root DIR] [--lean BIN] [--import M]... [--lean-path DIR]... [--verify-timeout-s S] [--jobs N] [--cluster-limit N] [--census-limit N] [--hub-limit N] [--unreferenced-limit N]";
+    let mut out: Option<PathBuf> = None;
+    let mut db: Option<PathBuf> = None;
+    let mut jsonl: Vec<PathBuf> = Vec::new();
+    let mut project: Option<PathBuf> = None;
+    let mut olean_root: Option<PathBuf> = None;
+    let mut exporter: Option<PathBuf> = None;
+    let mut sync_db: Option<PathBuf> = None;
+    let mut export_dir: Option<PathBuf> = None;
+    let mut prefix: Option<String> = None;
+    let mut toolchain_libdir: Option<PathBuf> = None;
+    let mut export_timeout_s: u64 = 600;
+    let mut whole = false;
+    let mut single_env = false;
+    let mut verify_top: Option<usize> = None;
+    let mut max_members: usize = 8;
+    let mut python = PathBuf::from("python3");
+    let mut verifier_root: Option<PathBuf> = None;
+    let mut lean: Option<PathBuf> = None;
+    let mut imports: Vec<String> = Vec::new();
+    let mut lean_path: Vec<PathBuf> = Vec::new();
+    let mut verify_timeout_s: u64 = 1800;
+    let mut jobs: usize = std::thread::available_parallelism().map_or(1, |n| n.get());
+    let mut cluster_limit: usize = 200;
+    let mut census_limit: usize = 1000;
+    let mut hub_limit: usize = 20;
+    let mut unreferenced_limit: usize = 200;
+    let mut i = 0;
+    while i < args.len() {
+        let flag = args[i].as_str();
+        if flag == "--whole-project" {
+            whole = true;
+            i += 1;
+            continue;
+        }
+        if flag == "--single-environment" {
+            single_env = true;
+            i += 1;
+            continue;
+        }
+        let val = args.get(i + 1);
+        let r: Result<(), ExitCode> = match flag {
+            "--verify-top" => parse_usize_flag(flag, val).map(|v| verify_top = Some(v)),
+            "--verify-max-members" => parse_usize_flag(flag, val).map(|v| max_members = v),
+            "--jobs" => parse_usize_flag(flag, val).map(|v| jobs = v.max(1)),
+            "--cluster-limit" => parse_usize_flag(flag, val).map(|v| cluster_limit = v),
+            "--census-limit" => parse_usize_flag(flag, val).map(|v| census_limit = v),
+            "--hub-limit" => parse_usize_flag(flag, val).map(|v| hub_limit = v),
+            "--unreferenced-limit" => parse_usize_flag(flag, val).map(|v| unreferenced_limit = v),
+            "--export-timeout-s" => parse_usize_flag(flag, val).map(|v| export_timeout_s = v as u64),
+            "--verify-timeout-s" => parse_usize_flag(flag, val).map(|v| verify_timeout_s = v as u64),
+            _ => match parse_str_flag(flag, val) {
+                Err(c) => Err(c),
+                Ok(v) => {
+                    match flag {
+                        "--out" => out = Some(PathBuf::from(v)),
+                        "--db" => db = Some(PathBuf::from(v)),
+                        "--jsonl" => jsonl.push(PathBuf::from(v)),
+                        "--project" => project = Some(PathBuf::from(v)),
+                        "--olean-root" => olean_root = Some(PathBuf::from(v)),
+                        "--exporter" => exporter = Some(PathBuf::from(v)),
+                        "--sync-db" => sync_db = Some(PathBuf::from(v)),
+                        "--export-dir" => export_dir = Some(PathBuf::from(v)),
+                        "--prefix" => prefix = Some(v),
+                        "--toolchain-libdir" => toolchain_libdir = Some(PathBuf::from(v)),
+                        "--python" => python = PathBuf::from(v),
+                        "--verifier-root" => verifier_root = Some(PathBuf::from(v)),
+                        "--lean" => lean = Some(PathBuf::from(v)),
+                        "--import" => imports.push(v),
+                        "--lean-path" => lean_path.push(PathBuf::from(v)),
+                        other => return emit_error("usage", format!("unknown flag: {other}\n{usage}")),
+                    }
+                    Ok(())
+                }
+            },
+        };
+        if let Err(c) = r {
+            return c;
+        }
+        i += 2;
+    }
+    let Some(out_dir) = out else {
+        return emit_error("usage", usage);
+    };
+    let input = match (project, db, jsonl.is_empty()) {
+        (Some(root), None, true) => {
+            let (Some(olean_root), Some(exporter)) = (olean_root, exporter) else {
+                return emit_error("usage", format!("--project needs --olean-root and --exporter\n{usage}"));
+            };
+            if whole || single_env {
+                return emit_error("usage", "--whole-project and --single-environment are decided by the export for --project");
+            }
+            AuditInput::Project(ProjectInput {
+                root,
+                olean_root,
+                exporter,
+                sync_db: sync_db.unwrap_or_else(|| out_dir.join("sync.sqlite")),
+                export_dir: export_dir.unwrap_or_else(|| out_dir.join("export")),
+                jobs,
+                prefix,
+                toolchain_libdir,
+                timeout_s: export_timeout_s,
+            })
+        }
+        (None, Some(d), true) => AuditInput::Corpus { source: CorpusSource::Db(d), whole_project: whole, single_environment: single_env },
+        (None, None, false) => AuditInput::Corpus { source: CorpusSource::Jsonl(jsonl), whole_project: whole, single_environment: single_env },
+        _ => return emit_error("usage", usage),
+    };
+    let verify = verify_top.map(|top| VerifyOptions {
+        top,
+        max_members,
+        python,
+        module_root: verifier_root.unwrap_or_else(|| {
+            PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../omega_engine/alephir")
+        }),
+        lean,
+        extra_imports: imports,
+        lean_path,
+        timeout_s: verify_timeout_s,
+    });
+    emit_result(run_audit(&AuditConfig {
+        input,
+        out_dir,
+        verify,
+        cluster_limit,
+        census_limit,
+        hub_limit,
+        unreferenced_limit,
+    }))
+}
+
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match args.first().map(String::as_str) {
@@ -1805,9 +1939,10 @@ fn main() -> ExitCode {
         Some("export-pool") => run_export_pool_cmd(&args[1..]),
         Some("normal-forms") => run_normal_forms(&args[1..]),
         Some("axiom-census") => run_axiom_census(&args[1..]),
+        Some("audit") => run_audit_cmd(&args[1..]),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account|sync|export-pool|normal-forms|axiom-census|audit> [args...]",
         ),
     }
 }

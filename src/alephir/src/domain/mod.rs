@@ -3,6 +3,7 @@
 //! AuthorityEffect: None.
 
 pub mod accounting;
+pub mod audit;
 pub mod axiom_census;
 pub mod component_boundary;
 pub mod compress;

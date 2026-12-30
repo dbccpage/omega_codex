@@ -190,3 +190,19 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
   census in `src/alephir/src/domain/axiom_census.rs`; CLI `aleph-ir
   normal-forms` and `aleph-ir axiom-census`.
 - **Evidence:** `ALEPHIR_REFACTOR_007_RECEIPT.md`.
+
+## D029 — `aleph-ir audit`: removals are certified only from one final environment (2026-12-30, Phase 08)
+
+- **Decision:** `aleph-ir audit` (`src/alephir/src/application/audit_op.rs`,
+  domain rules in `src/alephir/src/domain/audit.rs`) certifies a removal only
+  when the corpus is the whole project, every dependency list is complete,
+  the declaration has zero reverse dependents and zero elaboration attributes,
+  and (for a duplicate) Lean promoted `@kept = @removed := rfl` under
+  `{propext, Quot.sound, Classical.choice}`. Attributes and reverse
+  dependents of every possible removal are re-read from one export of all
+  modules in one environment with private and auxiliary declarations
+  (`--pairs ... --include-internal --include-proofs`): the per-module export
+  misses `attribute [simp] foo` in a later file and references from private
+  declarations. Caller-supplied exports need `--whole-project` and
+  `--single-environment`, which are caller statements.
+- **Evidence:** `ALEPHIR_REFACTOR_008_RECEIPT.md`.

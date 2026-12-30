@@ -114,16 +114,16 @@ fn same_file(a: &Path, b: &Path) -> bool {
 }
 
 #[cfg(unix)]
-fn own_process_group(cmd: &mut Command) {
+pub(crate) fn own_process_group(cmd: &mut Command) {
     use std::os::unix::process::CommandExt;
     cmd.process_group(0);
 }
 
 #[cfg(not(unix))]
-fn own_process_group(_cmd: &mut Command) {}
+pub(crate) fn own_process_group(_cmd: &mut Command) {}
 
 /// Kill the child and, on Unix, every process in its group.
-fn kill_tree(child: &mut std::process::Child) {
+pub(crate) fn kill_tree(child: &mut std::process::Child) {
     #[cfg(unix)]
     {
         let _ = Command::new("kill")
@@ -386,4 +386,108 @@ fn check_receipt_transport(line: &str, job: &ExportJob) -> Result<Vec<String>, E
                 .ok_or_else(|| bad("loaded_modules entry is not a string".into()))
         })
         .collect()
+}
+
+/// What the final-environment pass found for one requested name.
+#[derive(Clone, Debug, Default)]
+pub struct FinalEnvFacts {
+    /// `attributes` of the name's record (`Value::Null` when absent).
+    pub attributes: serde_json::Value,
+    /// Records (private and auxiliary ones included) whose complete direct
+    /// dependency list names it, other than itself.
+    pub referenced_by: Vec<String>,
+}
+
+/// One export of every module in ONE environment (`aleph-export-ir --pairs
+/// M1 F1 M2 F2 ... --include-internal --include-proofs`). Two things are
+/// only visible here: an attribute added in a later module (`attribute
+/// [simp] foo` in a file importing `foo`'s module), and a reference from a
+/// private or auxiliary declaration (left out of the default export). Every
+/// record must carry a complete dependency list, else the pass fails. A
+/// requested name missing from the map was not exported. Any failure is an
+/// `Err`: the caller then certifies no removal.
+pub fn query_final_env(
+    exporter: &Path,
+    lean_path: &str,
+    pairs: &[(String, PathBuf)],
+    names: &std::collections::BTreeSet<String>,
+    scratch: &Path,
+    timeout: Duration,
+) -> Result<(std::collections::BTreeMap<String, FinalEnvFacts>, usize), String> {
+    use std::io::BufRead;
+    let out_path = scratch.join("final_env.jsonl");
+    let err_path = scratch.join("final_env.stderr");
+    let out = fs::File::create(&out_path).map_err(|e| format!("{}: {e}", out_path.display()))?;
+    let err = fs::File::create(&err_path).map_err(|e| format!("{}: {e}", err_path.display()))?;
+    let mut cmd = Command::new(exporter);
+    cmd.arg("--pairs").arg("--include-internal").arg("--include-proofs");
+    for (m, f) in pairs {
+        cmd.arg(m).arg(f);
+    }
+    cmd.env("LEAN_PATH", lean_path);
+    cmd.stdin(Stdio::null()).stdout(out).stderr(err);
+    own_process_group(&mut cmd);
+    let mut child = cmd.spawn().map_err(|e| format!("exporter spawn failed: {e}"))?;
+    let deadline = Instant::now() + timeout;
+    let status = loop {
+        match child.try_wait().map_err(|e| e.to_string())? {
+            Some(st) => break st,
+            None if Instant::now() >= deadline => {
+                kill_tree(&mut child);
+                return Err(format!("final-environment export timed out after {} s", timeout.as_secs()));
+            }
+            None => std::thread::sleep(Duration::from_millis(50)),
+        }
+    };
+    if !status.success() {
+        let tail = fs::read_to_string(&err_path).unwrap_or_default();
+        let tail: String = tail.chars().rev().take(600).collect::<Vec<_>>().into_iter().rev().collect();
+        return Err(format!("final-environment export exited with {status}: {tail}"));
+    }
+    let mut found: std::collections::BTreeMap<String, FinalEnvFacts> = std::collections::BTreeMap::new();
+    let mut records = 0usize;
+    let f = fs::File::open(&out_path).map_err(|e| e.to_string())?;
+    for (i, line) in std::io::BufReader::new(f).lines().enumerate() {
+        let line = line.map_err(|e| e.to_string())?;
+        if line.trim().is_empty() {
+            continue;
+        }
+        records += 1;
+        let rec = parse_json_bounded(&line, MAX_JSON_DEPTH)
+            .map_err(|e| format!("final-environment export line {}: {}", i + 1, e.detail))?;
+        let Some(name) = rec.get("name").and_then(serde_json::Value::as_str) else {
+            return Err(format!("final-environment export line {}: no name", i + 1));
+        };
+        let status = rec.get("deps_value_status").and_then(serde_json::Value::as_str);
+        if !matches!(status, Some("complete" | "not-applicable")) {
+            return Err(format!(
+                "final-environment export: {name} has deps_value_status {}",
+                status.unwrap_or("absent")
+            ));
+        }
+        let deps = rec
+            .get("deps_direct")
+            .and_then(serde_json::Value::as_array)
+            .ok_or_else(|| format!("final-environment export: {name} has no deps_direct"))?;
+        for d in deps {
+            let Some(d) = d.as_str() else {
+                return Err(format!("final-environment export: {name} has a malformed dependency"));
+            };
+            if d != name && names.contains(d) {
+                found.entry(d.to_owned()).or_default().referenced_by.push(name.to_owned());
+            }
+        }
+        if names.contains(name) {
+            let e = found.entry(name.to_owned()).or_default();
+            if !e.attributes.is_null() {
+                return Err(format!("final-environment export: {name} exported twice"));
+            }
+            e.attributes = rec.get("attributes").cloned().unwrap_or(serde_json::Value::Null);
+            if e.attributes.is_null() {
+                return Err(format!("final-environment export: {name} has no attributes object"));
+            }
+        }
+    }
+    let _ = fs::remove_file(&out_path);
+    Ok((found, records))
 }
