@@ -28,6 +28,10 @@ py -3.12 -m omega_engine_applications.omega_codex_apps.codex_papers edition publ
 
 Run spine `init` once for a new manuscript that uses the kit's canonical spine. The script also supplies `sync`, `check`, and `verify`. Rebuild regenerates figures, the Lean census, rendered files, manifests, and the release ZIP as applicable. The seven-stage review returns a local receipt and embeds the adversarial audit findings. The 52-point republication gate accepts an optional hash-bound `--evidence` bundle. `publish` runs rebuild and the gate to prepare a local author-signoff receipt. Write each receipt to a new path outside the paper package.
 
+### Build a copy
+
+`edition build-copy --paper-path "paper directory" --build-dir "new directory"` copies the package, rebuilds the copy, and prints a receipt with the SHA-256 of each root file it wrote. The source package is only read. This is the command behind `/woland paper`; see the [paper build reference](../../../.claude/skills/woland/references/paper_build.md) for its requirements and observed limits.
+
 ### Woland paper review
 
 Use a configured Anomalon runtime checkout and its Python environment for Woland's paper review. The runtime owns its governance, provider configuration, and receipt stores.
