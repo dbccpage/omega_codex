@@ -108,6 +108,19 @@ cannot be done by syntax ([ANM-108](paper_claim_ledger.md#anm-108)). Cases where
 among sound laws ([ANM-109](paper_claim_ledger.md#anm-109)). What can tell laws apart is a case where the target
 holds and the law fails.
 
+**Which law to try is a question about a language.** Take the laws one can
+write as a finite list of tests. The best one to reuse is the weakest test that
+still implies the target. It exists exactly when the list contains the join of
+its sound tests, and a short search finds it or shows it is missing
+([ANM-117](paper_claim_ledger.md#anm-117)). Left identity and "is the swap" are
+both sound and neither implies the other, so a list holding just those two has
+no best law. One added test repairs it, and the join of the two is the only
+repair that certifies nothing new. The target itself, "`op 0` is an
+involution", is the largest repair ([ANM-118](paper_claim_ledger.md#anm-118),
+[ANM-120](paper_claim_ledger.md#anm-120)). The join needs only the verdict
+"sound or not" for each listed test. No finite set of passed cases gives that
+verdict ([ANM-119](paper_claim_ledger.md#anm-119)).
+
 This gives a rule for reuse:
 
 1. Prove the law again on each new presentation. A proof on one is not a proof on the next.
@@ -124,8 +137,8 @@ failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-1
 
 | | |
 |---|---|
-| Claims | 114 |
-| Backed by Lean core code built with Lean 4.35.0 | 98 |
+| Claims | 118 |
+| Backed by Lean core code built with Lean 4.35.0 | 102 |
 | Resting only on files that do not compile | 12 |
 | Lean with a Python test, not rerun | 1 |
 | Draft or open | 3 |

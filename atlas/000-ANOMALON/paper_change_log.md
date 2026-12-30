@@ -2,6 +2,22 @@
 
 **AuthorityEffect:** None.
 
+## 1.7 (2026-12-30)
+
+**Proved.** [lean4/ReusablePreconditions.lean](lean4/ReusablePreconditions.lean)
+works target 028 (reusable proof preconditions): claims ANM-117 to ANM-120, from
+corpus claims `C06-100`, `C06-115`, `C06-125`, `C07-050`, `C07-056` (in part) and
+`C15-117`. Section 8 gains one paragraph.
+
+**Corrected.** A comment in `AnomalonTransfer.lean` said the `twice` argument is
+reusable "precisely" where a left identity can be supplied. It is enough, not
+needed (`C15-117`).
+
+**Not done.** `C07-051` (a schema with a universal validity proof, from tapes) is
+covered only by listing cases on a finite set. `C07-052`, `C07-053` and `C07-054`
+belong to other families (invalidity witnesses, global libraries, regret bounds)
+and are untouched. `C07-055` is a list of adopted restrictions with nothing to prove.
+
 ## 1.6 (2026-12-30)
 
 **Built in.** The two reports in `foundations/to_review` are worked into section 8
