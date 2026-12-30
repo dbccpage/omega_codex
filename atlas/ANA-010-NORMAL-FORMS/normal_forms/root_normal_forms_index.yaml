@@ -1049,9 +1049,9 @@ contracts:
   md_path: omega_engine_normal_forms/nf.epistemic.nar_nf.md
   svg_path: omega_engine_normal_forms/nf.epistemic.nar_nf.svg
   proof_obligation_count: 1
-  sha256: 6c3ad2a3c4ebe940a1c6160a02d351364d32f14072bcfb1156995db85361f360
+  sha256: 50bf6c31241a3f5f7e6a35d87a8bc64ad5f1a875fcee743803e0b062daed3d31
   flat_yaml_path: normal_forms/nf.epistemic.nar_nf.yaml
-  flat_yaml_sha256: 6c3ad2a3c4ebe940a1c6160a02d351364d32f14072bcfb1156995db85361f360
+  flat_yaml_sha256: 50bf6c31241a3f5f7e6a35d87a8bc64ad5f1a875fcee743803e0b062daed3d31
   contract_kind: form_contract
   hierarchy_level: form
 - id: nf.epistemic.observer
@@ -2272,7 +2272,7 @@ contracts:
   md_path: omega_engine_normal_forms/nf.security.efnf.md
   svg_path: omega_engine_normal_forms/nf.security.efnf.svg
   proof_obligation_count: 2
-  sha256: 7c26e6ebe73456bbd93bc75fac100e8e3d523c280f8c42240630d06e00b7437a
+  sha256: ab0010abc7be81f2735f235ae9cc0af650d2caaac398f6d3fba29dbed34180f1
 - id: nf.wdp.wdnf
   name: Witnessed Difference Normal Form
   short_name: WDNF

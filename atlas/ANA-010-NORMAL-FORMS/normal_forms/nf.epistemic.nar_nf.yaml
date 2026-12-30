@@ -47,9 +47,13 @@ validation_criteria:
   S(n)
 proof_obligations:
 - id: narnf.boxed_law_two
-  status: upstream_theorem
-  ref: 002_s_n
-  section: sn.md
+  status: declared_upstream
+  ref: dag/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md
+  section: 1. Abstract & Formal Statement
+  statement: A mathematical realization R(S(n)) has no authority to extend S(n).
+  note: A design rule declared by TFQ-0510, not a theorem. Not every tower satisfies it; the Lean statement
+    NormalForms.BoxedLawsStatement.BoxedLawTwo has a model and a violation. The earlier reference was 002_s_n,
+    section sn.md.
 terminal_routes:
 - AcceptEndogenousGenesis
 - RejectShadowAuthorityLeakage

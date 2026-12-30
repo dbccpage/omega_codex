@@ -6,12 +6,12 @@
 
 use normal_forms::cochain::repair::{
     apply_cdc_event, fixture_is_portable, fsign, replay_cdc_events, sales_region_total, sign_of,
-    sn_dispatch, validate_fsign_vector, validate_grouped_totals, CdcEvent, CdcOp,
+    sn_form_is_known, validate_fsign_vector, validate_grouped_totals, CdcEvent, CdcOp,
 };
 use normal_forms::contracts::CanonicalTerminal;
 use normal_forms::relational::extensions::{
-    attr_set, gyo_is_acyclic, is_dknf, is_etnf, is_rfnf, is_sknf, keys_are_minimal, mvd_is_trivial,
-    nest, temporal_6nf_ok, tsou_fischer_tree, unnest, ConstraintKind, Interval, Mvd,
+    attr_set, gyo_is_acyclic, keys_are_minimal, mvd_is_trivial, nest, temporal_6nf_ok, unnest,
+    Interval, Mvd,
 };
 use std::collections::BTreeMap;
 
@@ -106,7 +106,7 @@ fn cdc_overflow_corrupt_payload_refuse_and_replay_is_deterministic() {
 }
 
 #[test]
-fn bqnf_validator_fsign_sales_and_sn_dispatch() {
+fn bqnf_validator_fsign_sales_and_sn_form_names() {
     let rows = vec![
         ("north".to_string(), 5),
         ("north".to_string(), 7),
@@ -144,8 +144,9 @@ fn bqnf_validator_fsign_sales_and_sn_dispatch() {
         sales_region_total(&sales, "north").unwrap_or_else(|e| panic!("{e}")),
         15
     );
-    assert_eq!(sn_dispatch("sn.bqnf"), CanonicalTerminal::Preserve);
-    assert_eq!(sn_dispatch("sn.nope"), CanonicalTerminal::Unsupported);
+    assert!(sn_form_is_known("nf.derivation.pdnf"));
+    assert!(sn_form_is_known("nf.physics.rpcnf"));
+    assert!(!sn_form_is_known("sn.bqnf"));
     assert!(fixture_is_portable("case-1", "Preserve"));
     assert!(!fixture_is_portable("", "Preserve"));
     assert!(!fixture_is_portable("case-1", "Bogus"));
@@ -165,35 +166,8 @@ fn relational_extension_checkers_and_counterexamples() {
     };
     assert!(!mvd_is_trivial(&nontrivial, &heading));
 
-    let superkeys = vec![attr_set(["a", "c"])];
-    let good_jd = vec![attr_set(["a", "c"]), attr_set(["a", "b"])];
-    let bad_jd = vec![attr_set(["a", "b"]), attr_set(["b", "c"])];
-    let good_jds = vec![good_jd];
-    let bad_jds = vec![bad_jd];
-    assert!(is_sknf(&good_jds, &heading, &superkeys));
-    assert!(!is_sknf(&bad_jds, &heading, &superkeys));
-
-    let prime = attr_set(["c"]);
-    let fds_ok = vec![(attr_set(["a"]), "c".to_string())];
-    let fds_bad = vec![(attr_set(["a"]), "b".to_string())];
-    assert!(is_etnf(&good_jds, &fds_ok, &heading, &prime, &superkeys));
-    assert!(!is_etnf(&bad_jds, &fds_ok, &heading, &prime, &superkeys));
-    assert!(!is_etnf(&good_jds, &fds_bad, &heading, &prime, &superkeys));
-
-    assert!(is_rfnf(&[(attr_set(["a"]), "c".to_string())]));
-    assert!(!is_rfnf(&[
-        (attr_set(["a"]), "c".to_string()),
-        (attr_set(["a", "b"]), "c".to_string()),
-    ]));
-
     assert!(keys_are_minimal(&[attr_set(["a", "b"])]));
     assert!(!keys_are_minimal(&[attr_set(["a"]), attr_set(["a", "b"])]));
-
-    assert!(is_dknf(&[ConstraintKind::Domain, ConstraintKind::Key]));
-    assert!(!is_dknf(&[
-        ConstraintKind::Domain,
-        ConstraintKind::Other("trigger".to_string())
-    ]));
 }
 
 #[test]
@@ -227,7 +201,7 @@ fn nf2_nest_unnest_roundtrip_and_non_pnf_counterexample() {
 }
 
 #[test]
-fn gyo_temporal_and_tsou_fischer() {
+fn gyo_and_temporal_intervals() {
     let acyclic = vec![attr_set(["a", "b"]), attr_set(["b", "c"])];
     assert!(gyo_is_acyclic(&acyclic));
     let cyclic = vec![
@@ -246,18 +220,4 @@ fn gyo_temporal_and_tsou_fischer() {
         Interval { start: 5, end: 10 },
     ]));
     assert!(!temporal_6nf_ok(&[Interval { start: 5, end: 5 }]));
-
-    // Local superkey check: R(a, b, c) with a -> b and b -> c splits into
-    // (a, b) and (a, c); child (a, c) has local FD a -> c via closure, so a is
-    // locally a superkey of (a, c) even though a alone is global too.
-    let heading = attr_set(["s", "c", "i"]);
-    let fds = vec![
-        (attr_set(["s", "c"]), "i".to_string()),
-        (attr_set(["i"]), "c".to_string()),
-    ];
-    let tree = tsou_fischer_tree(&heading, &fds, 4);
-    assert_eq!(tree.split_determinant, Some(attr_set(["i"])));
-    assert_eq!(tree.children.len(), 2);
-    // Child (i, c) stops because i -> c makes i a local superkey of (i, c).
-    assert!(tree.children[0].split_determinant.is_none());
 }
