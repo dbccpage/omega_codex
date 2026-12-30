@@ -22,6 +22,406 @@ First, let's survey the free Lean 4 and ML ecosystem tools on GitHub so we only 
 
 ---
 
+
+## Initial Discussion
+
+There are several tools that overlap with AlephIR, but the distinction between **mathematical retrieval, mathematical equivalence, and mathematical compression** is important. Most existing tools concentrate on the first. AlephIR is intended to address all three.
+
+And yes, I think your local PostgreSQL and pgvector installation could be useful, particularly for the discovery stages of AlephIR. However, I would approach vectorization somewhat differently from conventional RAG systems.
+
+## 1. Existing tools comparable to AlephIR
+
+| Tool | Primary capability | Relevance to AlephIR |
+|---|---|---|
+| [Loogle](https://loogle.lean-lang.org/?utm_source=chatgpt.com) | Structural Lean theorem search | Very high |
+| [LeanSearch](https://leansearch.net/?utm_source=chatgpt.com) | Natural-language mathematical search | High |
+| [LeanExplore](https://github.com/justincasher/lean-explore?utm_source=chatgpt.com) | Lean declaration discovery and retrieval | High |
+| [LeanDojo / ReProver](https://leandojo.org/?utm_source=chatgpt.com) | Premise retrieval and proof generation | Very high |
+| [Moogle](https://www.moogle.ai/?utm_source=chatgpt.com) | Semantic mathematical search | High |
+| [egg](https://github.com/egraphs-good/egg?utm_source=chatgpt.com) | Equality saturation and expression rewriting | Very high |
+| [egglog](https://github.com/egraphs-good/egglog?utm_source=chatgpt.com) | Equality saturation combined with relational reasoning | Very high |
+| [TPTP](https://www.tptp.org/?utm_source=chatgpt.com) | Automated reasoning infrastructure and benchmarks | Moderate |
+| [Mathlib DuplicateDecls](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Tactic/DuplicateDecls.html?utm_source=chatgpt.com) | Duplicate declaration detection | Direct overlap |
+
+These are a mixture of research projects, open-source libraries and publicly accessible search services, rather than exclusively commercial products.
+
+LeanDojo is particularly relevant because it extracts ASTs, dependencies, proof states, tactics and premises directly from Lean repositories. Its ReProver system uses retrieval to identify useful premises during theorem proving. [Lean Dojo](https://leandojo.org/leandojo?utm_source=chatgpt.com)
+
+### Where AlephIR could differentiate itself
+
+| Capability | Conventional mathematical search | AlephIR objective |
+|---|---|---|
+| Find a theorem by name | Yes | Yes |
+| Find a theorem by statement | Yes | Yes |
+| Find conceptually related mathematics | Yes | Yes |
+| Find structurally equivalent declarations | Some tools | Yes |
+| Verify equivalence | Some tools | Yes |
+| Discover a common generalization | Limited | Yes |
+| Discover reusable mathematical constructors | Limited | Yes |
+| Measure the complete cost of representation | Not generally the objective | Yes |
+| Compress a mathematical corpus structurally | Not generally the objective | Yes |
+| Reconstruct mathematics from compressed IR | Not generally the objective | Yes |
+| Operate without an LLM | Some tools | Yes |
+
+I would not claim that AlephIR has no competitors. There is substantial prior work in term indexing, automated reasoning, equality saturation, program synthesis and mathematical knowledge management.
+
+The potentially distinctive product is the **integration of these capabilities into a verified mathematical discovery and compression engine**.
+
+## 2. AlephIR is already considerably beyond regex
+
+Based on the implementation we have been reviewing through Phases 01–04, AlephIR already has access to information that ordinary code-search systems generally do not.
+
+| Information | Available through the native exporter |
+|---|---|
+| Elaborated expressions | Yes |
+| Expression trees | Yes |
+| Declaration types | Yes |
+| Declaration bodies | Where available |
+| Universe parameters | Yes |
+| Binder information | Yes |
+| Dependencies | Yes |
+| Axiom census | Environment extraction |
+| Attributes | Within supported scope |
+| Module provenance | Yes |
+| Structural hashes | Existing IR machinery |
+| Shared expression DAGs | Existing Rust implementation |
+
+This is a considerable advantage.
+
+We do not need to infer mathematical structure from strings when Lean can provide that structure directly.
+
+The question is therefore not:
+
+> How do we vectorize Lean source code?
+
+It is:
+
+> How do we index mathematical structure so that previously unrecognized relationships become inexpensive to discover?
+
+Those are different problems.
+
+## 3. PostgreSQL provides several complementary search mechanisms
+
+You already have most of the database infrastructure necessary to experiment with this.
+
+| Index or mechanism | AlephIR application |
+|---|---|
+| B-tree | Exact declaration identities, hashes, arities |
+| Hash index | Exact structural fingerprint lookup |
+| GIN + `tsvector` | Names, documentation and mathematical terminology |
+| GIN + arrays | Constants, dependencies, operators and structural features |
+| GIN + JSONB | Selected expression metadata |
+| `pg_trgm` | Approximate declaration-name matching |
+| Recursive CTEs | Dependency and reverse-dependency traversal |
+| pgvector exact search | Structural and semantic similarity |
+| pgvector HNSW | Approximate nearest-neighbor discovery |
+| pgvector IVFFlat | Alternative approximate vector retrieval |
+
+PostgreSQL supports combining native full-text search with pgvector, including reciprocal rank fusion to combine independently ranked candidate lists. pgvector also supports exact search, HNSW, IVFFlat and sparse vectors. [GitHub](https://github.com/pgvector/pgvector?utm_source=chatgpt.com)
+
+Documentation: [pgvector](https://github.com/pgvector/pgvector?utm_source=chatgpt.com)
+
+But I would not begin with conventional text embeddings.
+
+## 4. Mathematical vectorization without an LLM
+
+This is where I think the most interesting opportunity lies.
+
+We can construct vectors directly from Lean's elaborated expressions.
+
+Consider:
+
+```lean
+theorem t1 (a b : Nat) : a + b = b + a
+```
+
+and:
+
+```lean
+theorem t2 (x y : Int) : x + y = y + x
+```
+
+A structural feature extractor might produce:
+
+| Feature | t1 | t2 |
+|---|---:|---:|
+| Universal binders | 2 | 2 |
+| Equality nodes | 1 | 1 |
+| Addition operations | 2 | 2 |
+| Variable occurrences | 4 | 4 |
+| Maximum expression depth | Same | Same |
+| Reversed operand pattern | 1 | 1 |
+| Natural-number type | 1 | 0 |
+| Integer type | 0 | 1 |
+
+Their mathematical structures are closely related despite differences in their underlying types.
+
+We can represent a declaration by several independent feature maps:
+
+\[
+\phi(T)=
+\left(
+\phi_{\text{syntax}}(T),
+\phi_{\text{structure}}(T),
+\phi_{\text{dependencies}}(T),
+\phi_{\text{proof}}(T),
+\phi_{\text{algebra}}(T)
+\right).
+\]
+
+None of these requires an LLM.
+
+### Candidate representations
+
+| Representation | What it captures | LLM required |
+|---|---|---|
+| Operator-frequency vector | Mathematical operations | No |
+| Expression subtree hashes | Shared mathematical constructions | No |
+| Tree-path n-grams | Arrangement of operators and binders | No |
+| Dependency vector | Mathematical prerequisites | No |
+| Normalized expression fingerprint | Structural equivalence candidates | No |
+| Graph-neighborhood features | Position within the mathematical corpus | No |
+| Proof-body fingerprint | Common proof mechanisms | No |
+| Natural-language embedding | Conceptual similarity | Optional |
+
+We could construct multiple representations of every declaration and search them independently.
+
+This is much more informative than embedding the original `.lean` file as a block of text.
+
+## 5. Structural indexing may be more valuable than dense vectors
+
+Suppose we have these mathematical expressions:
+
+\[
+f(g(x)),\qquad
+h(k(y)),\qquad
+p(q(z)).
+\]
+
+A structural abstraction might recover:
+
+\[
+F(G(X)).
+\]
+
+Rather than assigning three floating-point embeddings and hoping that they cluster, we can explicitly extract the common construction.
+
+That suggests several classical indexing techniques worth investigating.
+
+| Technique | Purpose |
+|---|---|
+| Discrimination trees | Retrieve expressions matching structural patterns |
+| Substitution trees | Retrieve generalizations, instances and unifiable terms |
+| Feature-vector indexing | Rapidly eliminate incompatible expressions |
+| Path indexing | Find shared expression positions and substructures |
+| MinHash | Approximate similarity of subtree or feature sets |
+| Weisfeiler–Lehman graph features | Compare structural graph neighborhoods |
+| Anti-unification | Recover common expression schemas |
+| E-graphs | Maintain expressions related by established equalities |
+
+**Substitution trees and anti-unification are especially relevant to AlephIR.**
+
+Instead of merely discovering that two declarations are similar, we want to discover precisely which substitutions make them instances of a common construction.
+
+That common construction is potentially a new compression rule.
+
+## 6. A PostgreSQL experiment
+
+I would create a separate experimental database, without modifying AlephIR's existing Rust/SQLite architecture.
+
+A minimal schema could look like this:
+
+```sql
+CREATE EXTENSION IF NOT EXISTS vector;
+CREATE EXTENSION IF NOT EXISTS pg_trgm;
+
+CREATE TABLE lean_declaration (
+    id                  bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    qualified_name      text NOT NULL,
+    module_name         text NOT NULL,
+    corpus_version      text NOT NULL,
+
+    type_hash           bytea,
+    normalized_hash     bytea,
+    body_hash           bytea,
+
+    type_tree           jsonb,
+    body_tree           jsonb,
+
+    constants           text[],
+    dependencies        text[],
+    axioms              text[],
+    subtree_hashes      text[],
+
+    node_count          integer,
+    max_depth           integer,
+    binder_count        integer,
+
+    structural_vector   vector(256),
+    semantic_vector     vector(384),
+
+    search_text         tsvector,
+
+    UNIQUE (corpus_version, qualified_name)
+);
+```
+
+Then create independent indexes:
+
+```sql
+CREATE INDEX ix_decl_normalized
+ON lean_declaration (normalized_hash);
+
+CREATE INDEX ix_decl_constants
+ON lean_declaration USING gin (constants);
+
+CREATE INDEX ix_decl_subtrees
+ON lean_declaration USING gin (subtree_hashes);
+
+CREATE INDEX ix_decl_text
+ON lean_declaration USING gin (search_text);
+
+CREATE INDEX ix_decl_name
+ON lean_declaration
+USING gin (qualified_name gin_trgm_ops);
+
+CREATE INDEX ix_decl_structure
+ON lean_declaration
+USING hnsw (structural_vector vector_cosine_ops);
+```
+
+The dimensions 256 and 384 are illustrative choices, not experimentally established optimal dimensions.
+
+This database would support exact retrieval, structural matching, dependency analysis and semantic similarity simultaneously.
+
+## 7. The discovery pipeline
+
+I would use these mechanisms as successive stages rather than competing alternatives.
+
+```text
+Lean native exporter
+        |
+        v
+Elaborated mathematical expressions
+        |
+        v
+Structural feature extraction
+        |
+        +--- Exact fingerprints
+        +--- Subtree indexes
+        +--- Dependency indexes
+        +--- Structural vectors
+        +--- Semantic vectors (optional)
+        |
+        v
+Candidate retrieval
+        |
+        v
+Structural matching / anti-unification
+        |
+        v
+Candidate generalization
+        |
+        v
+Lean verification
+        |
+        v
+Full-cost accounting
+        |
+        v
+Retain economical verified construction
+```
+
+Vector search serves as a **candidate discovery accelerator**, not a source of mathematical authority.
+
+Two declarations having cosine similarity of 0.999 establishes no mathematical equivalence whatsoever.
+
+But if that similarity allows us to reduce one million potential comparisons to fifty promising comparisons, it may be extremely valuable.
+
+## 8. The scale question
+
+Suppose we eventually have one million declarations.
+
+The number of unordered declaration pairs is:
+
+\[
+\frac{10^6(10^6-1)}{2}
+=
+499{,}999{,}500{,}000.
+\]
+
+Almost 500 billion comparisons.
+
+If indexing produces 50 candidates per declaration, we have at most 50 million directed candidate comparisons before deduplication.
+
+That is roughly four orders of magnitude fewer comparisons, although it does not guarantee that the same relationships will be discovered.
+
+### Raw vector storage requirements
+
+Using 32-bit floating-point components:
+
+| Declarations | 256 dimensions | 384 dimensions | 768 dimensions |
+|---:|---:|---:|---:|
+| 100,000 | 102 MB | 154 MB | 307 MB |
+| 500,000 | 512 MB | 768 MB | 1.54 GB |
+| 1,000,000 | 1.02 GB | 1.54 GB | 3.07 GB |
+
+These exclude database row overhead and index storage. Half-precision vectors approximately halve the component storage.
+
+This is entirely worth experimenting with locally, subject to your available RAM and disk capacity.
+
+## 9. The experiment I would actually run
+
+We should benchmark retrieval quality rather than assume more sophisticated indexing is better.
+
+| Experiment | Retrieval mechanism |
+|---|---|
+| RET-06A | Exact normalized hashes |
+| RET-06B | Indexed subtree overlap |
+| RET-06C | Sparse structural feature similarity |
+| RET-06D | Dense structural vectors |
+| RET-06E | Dependency graph similarity |
+| RET-06F | Natural-language embeddings |
+| RET-06G | Hybrid retrieval |
+
+Measure:
+
+- Recall@10, Recall@50 and Recall@100 against known mathematical relationships.
+- Query latency, indexing time and peak memory.
+- Number of expensive structural comparisons avoided.
+- Number of previously unknown generalizations discovered.
+- Number of discoveries verified by Lean.
+- Net representational savings after charging the indexes, schemas and residuals.
+
+The final two measurements are particularly important. We are not building another mathematical search engine merely to retrieve relevant results. We want retrieval to produce reusable mathematical structure.
+
+## 10. Where this belongs in our current development plan
+
+I would **not interrupt Claude's ten-phase refactor**.
+
+| Phase | Relevance |
+|---|---|
+| 04 | Verified compression accounting |
+| 05 | Scalable Rust orchestration |
+| 07 | Normalization and structural clustering |
+| 08 | Integrated corpus audit |
+| 09 | Schema mining and structural discovery |
+| 10 | Verified reconstruction |
+
+The PostgreSQL experiment could run independently and inform Phases 07–09.
+
+We already have a native exporter, an expression DAG representation, and structural matching machinery. PostgreSQL can serve as an experimental indexing laboratory without requiring us to rebuild any of those components.
+
+My preference would be to begin with **deterministic structural vectors, subtree indexing and substitution-based retrieval**, and then measure whether learned semantic embeddings contribute anything beyond those mechanisms.
+
+There is also a deeper connection to the mathematics we have been studying: every index is itself a representation that forgets certain distinctions. Its adequacy depends on the discovery demand. We can therefore use AlephIR's own obstruction calculus to investigate which indexing representations are sufficient, which fail, and which additional structural features need to be acquired.
+
+That would make the indexing experiment part of the research program rather than merely a database optimization.
+
+**Limitations:** I have not benchmarked these approaches against your current corpus or inspected your local PostgreSQL configuration. The competitor comparison is preliminary, and I have not verified every listed project's current availability or feature set. The proposed database is an independent experiment, not a recommendation to replace the existing storage engine.
+
+
+
 ## Codex Implementation Plan: Phases 11–15
 
 You can hand the specification below directly to Codex as `PHASES_11_15.md` and have it implement one phase per branch/PR.
