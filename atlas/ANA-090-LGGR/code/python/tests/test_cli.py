@@ -35,7 +35,7 @@ def test_cli_main_failure_path(monkeypatch, capsys):
 
 
 # Tests for verify_deposit.py
-DEPOSIT_ROOT = Path(__file__).resolve().parent.parent
+DEPOSIT_ROOT = Path(__file__).resolve().parents[3]
 if str(DEPOSIT_ROOT) not in sys.path:
     sys.path.insert(0, str(DEPOSIT_ROOT))
 

@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
 
+[workspace]
+
 [lib]
 name = "lggr_evaluation"
 path = "lib.rs"
@@ -32,3 +34,7 @@ engine_kernel = { path = "../../core/kernel" }
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
 governance = { path = "../../governance" }
+
+[[test]]
+name = "lggr_allocation"
+path = "../../tests/lggr_allocation.rs"
