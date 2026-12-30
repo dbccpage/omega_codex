@@ -73,8 +73,8 @@ def test_adjacent_inline_block_comment_separates_tokens(tmp_path: Path) -> None:
 def test_real_anomalon_core_and_acquisition_have_zero_findings() -> None:
     anomalon_dir = (
         REPO_ROOT
-        / "experiments"
-        / ".0_project_anomalon_codename_woland"
+        / "atlas"
+        / "000-ANOMALON"
         / "anomalon_v000"
         / "lean"
         / "AnomalonV000"
