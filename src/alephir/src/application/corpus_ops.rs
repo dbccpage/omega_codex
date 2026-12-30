@@ -99,8 +99,11 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     // Every budget stop first commits the open batch, which holds only
     // declarations whose rows were completely written, so
     // `declarations_processed` is exactly the number of records durably
-    // committed by this run ("committed"); the record being read when the
-    // budget hit is never partially written (ALEPHIR_REFACTOR_003).
+    // committed by this run; the record being read when the budget hit is
+    // never partially written (ALEPHIR_REFACTOR_003). Since review 1872 F3
+    // those rows belong to the run's open ingest generation: durable but not
+    // published to readers until a later run completes and publishes it
+    // ("committed-unpublished").
     macro_rules! budget_stop {
         ($kind:expr, $limit:expr, $visits:expr, $bytes:expr) => {{
             if let Some(guard) = tx.take() {
@@ -109,7 +112,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
                 budget_kind: ($kind).to_owned(),
                 limit: $limit,
-                counted_as: "committed".to_owned(),
+                counted_as: "committed-unpublished".to_owned(),
                 declarations_processed: seen,
                 total_expr_nodes: $visits,
                 unique_dag_nodes: unique_nodes_inserted,

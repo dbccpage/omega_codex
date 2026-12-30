@@ -1051,7 +1051,7 @@ mod binding_tests {
     #[test]
     fn strip_ranges_removes_exact_spans() {
         let text = "a\ntheorem x : True := trivial\nb é\nc\n";
-        let r = SourceRange { start_line: 2, start_col: 0, end_line: 2, end_col: 29 };
+        let r = SourceRange { start_line: 2, start_col: 0, end_line: 2, end_col: 27 };
         assert_eq!(strip_ranges(text, &[r]).unwrap(), "a\n\nb é\nc\n");
         let r2 = SourceRange { start_line: 3, start_col: 2, end_line: 4, end_col: 1 };
         assert_eq!(strip_ranges(text, &[r2]).unwrap(), "a\ntheorem x : True := trivial\nb \n");

@@ -53,8 +53,11 @@ fn scan_export_census_never_reports_clean_without_evidence() {
     let p = run(&["axiom-census", "--jsonl", scan.to_str().unwrap()]);
     let counts = &p["payload"]["axiom_status_counts"];
     assert!(counts.get("standard-only").is_none(), "{counts}");
-    assert_eq!(counts["nonstandard"], 2);
-    assert_eq!(counts["incomplete"], 20);
+    // Review 1872 F7: an incomplete closure is `incomplete` even when it
+    // already reaches a non-standard axiom; the taint stays flagged.
+    assert!(counts.get("nonstandard").is_none(), "{counts}");
+    assert_eq!(counts["incomplete"], 22);
+    assert_eq!(p["payload"]["flagged_total"], 2);
 }
 
 #[test]
