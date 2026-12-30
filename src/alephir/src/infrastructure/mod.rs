@@ -2,6 +2,7 @@
 //!
 //! AuthorityEffect: None.
 
+pub mod account_io;
 pub mod jsonl;
 pub mod sqlite_ffi;
 pub mod store;

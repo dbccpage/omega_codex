@@ -1,0 +1,589 @@
+[
+ {
+  "expected": "ok",
+  "name": "valid-standard-axioms",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "eba3b375cadda0a80c5e47d1f873bafa441ab80f92869a66643450b65b4a6a41",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "ok",
+  "name": "valid-no-axioms-constructive",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "4e6e9553405caa0c69a78d9aed4a5b2669e09e499ce8855cf8b062951c1030b9",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "ok",
+  "name": "valid-iff",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "dc86fc6b1eb084d242648149c8b1c40421bbd02b319b01279ee64d44c7f5ddb1",
+   "relation": "logical equivalence",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-logical-iff"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-schema",
+  "name": "wrong-schema",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "4a21b6b72276c4f38c1ddaf0424538d1625aa9b09d03962a57dfbfe8affd7fc5",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v0",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-digest-mismatch",
+  "name": "edited-after-seal",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.baz",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "eba3b375cadda0a80c5e47d1f873bafa441ab80f92869a66643450b65b4a6a41",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-digest-mismatch",
+  "name": "digest-not-lower-hex",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-payload-mismatch",
+  "name": "other-payload",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "policy_checked": true,
+   "receipt_sha256": "27e9e3ee66ec6bd32a4525633307af1509772d639d1f19b3219e7a156c2ce35d",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-toolchain-mismatch",
+  "name": "other-toolchain",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "af8f66c2a7d1e5fb3b68d127b92f7d72a27fbd8a97be5d6f9311de9ed508d4aa",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.34.0)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-axiom-outside-allowlist",
+  "name": "custom-axiom",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "propext",
+    "Corpus.myAxiom"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "0fba4670393dd9007c9b2b9825f40ca30a2479cb110e31b85d423f92cd8a1834",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-axiom-outside-allowlist",
+  "name": "shadowed-standard-name",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Corpus.propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "c53d8ded1123085813cf1fedabd41a66eb4e2633e5380e7963cac8c20ec0e41f",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-axiom-outside-allowlist",
+  "name": "sorryAx",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "sorryAx"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "75455b6d66665999d684918b0d0806510567ac63839acfeb70748365f4a21d41",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-axiom-outside-allowlist",
+  "name": "native-decide-aux",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Corpus.t._native.decide.ax_1_1"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "478447d9ed3c34c77733e2579734b481442c3e835a2cb9177fe109d49ecda5a4",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-axiom-outside-allowlist",
+  "name": "ofReduceBool",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Lean.ofReduceBool"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "4a54a9d4eb82acc5768d85048da34d1c93645dcf56b81b1de26de0cb0eb7a9bd",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-axiom-outside-allowlist",
+  "name": "other-policy",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "anything-goes",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "bca418971159aabb5745249c5af13f2f3f0da15d8eb9a6506103cfc2cddeb34c",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-not-kernel-checked",
+  "name": "policy-not-checked",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": false,
+   "receipt_sha256": "4f8cfb961bc045deb6ca10c58802450f0e6a4140eb38d4c98d39fd653e5db8f3",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-not-kernel-checked",
+  "name": "not-promoted",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": false,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "69009adef05a27a62b151ee72e383a1dcc6e2fd58dfe603fb3e5ff02c41fa750",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-circular",
+  "name": "circular",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "68ede9978fb1659fb3584ea4c632c03f2c826c52d69953ebdf0bcc1964d0c939",
+   "relation": "propositional equality",
+   "right": "Corpus.foo",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-relation",
+  "name": "specialized",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "040a9d3407f5553740440658889657cb2312f5ec6c03252ff264d44d4c828822",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "specialized-agreement"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-relation",
+  "name": "class-relation-mismatch",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "a5d2d6f55e454e8ff9e4dd23ebee3f6516cdd1ed425611472d01083f9324bcd3",
+   "relation": "logical equivalence",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "4c94485e0c21ae6c41ce1dfe7b6bfaceea5ab68e40a2476f50208e526f506080",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ },
+ {
+  "expected": "replay-receipt-schema",
+  "name": "bad-verifier-digest",
+  "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+  "receipt": {
+   "authority_effect": "None",
+   "axiom_policy": "standard-mathematical",
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "checked_log_sha256": "acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+   "checked_source_sha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89",
+   "edge_promoted": true,
+   "kernel_checked": true,
+   "left": "Corpus.foo",
+   "note": "é — ünïcode",
+   "payload_sha256": "0eb3e36bfb24dcd9bb1d1bece1531216b59539a8fde17ee80224af0653c92aa3",
+   "policy_checked": true,
+   "receipt_sha256": "ac272399af46bf94c41c48674317a099e6c99e33e8fd3faf3ba30e1e2df17b4a",
+   "relation": "propositional equality",
+   "right": "Corpus.bar",
+   "schema": "aleph_ir.replay-receipt/v1",
+   "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)",
+   "verifier_sha256": "xyz",
+   "verify_class": "proved-propositional"
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, Release)"
+ }
+]

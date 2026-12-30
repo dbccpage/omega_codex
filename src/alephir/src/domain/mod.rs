@@ -2,6 +2,7 @@
 //!
 //! AuthorityEffect: None.
 
+pub mod accounting;
 pub mod component_boundary;
 pub mod compress;
 pub mod detect;

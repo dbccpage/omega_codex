@@ -1519,6 +1519,45 @@ fn run_compress_cmd(args: &[String]) -> ExitCode {
     emit_result(run_compress(&cfg, strict_budget))
 }
 
+/// `aleph-ir account --manifest M.json [--lean <lean binary>]`: full-cost
+/// ledger (ALEPHIR_REFACTOR_004). Exit 0 accepted, 11 refused, 2 error.
+fn run_account(args: &[String]) -> ExitCode {
+    use aleph_ir::infrastructure::account_io::{load_account_input, ManifestProblem};
+    let mut manifest: Option<String> = None;
+    let mut lean: Option<String> = None;
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--manifest" => {
+                manifest = match parse_str_flag("--manifest", args.get(i + 1)) {
+                    Ok(v) => Some(v),
+                    Err(code) => return code,
+                };
+                i += 2;
+            }
+            "--lean" => {
+                lean = match parse_str_flag("--lean", args.get(i + 1)) {
+                    Ok(v) => Some(v),
+                    Err(code) => return code,
+                };
+                i += 2;
+            }
+            other => return emit_error("usage", format!("unknown flag for account: {other}")),
+        }
+    }
+    let Some(manifest) = manifest else {
+        return emit_error("usage", "usage: aleph-ir account --manifest M.json [--lean BIN]");
+    };
+    let lean_path = lean.map(PathBuf::from);
+    match load_account_input(&PathBuf::from(manifest), lean_path.as_deref()) {
+        Ok(input) => emit_result(Ok(aleph_ir::domain::accounting::account(input))),
+        Err(ManifestProblem::Refused(reason)) => emit_result::<()>(Ok(
+            aleph_ir::outcome::MathematicalOutcome::Refused(reason),
+        )),
+        Err(ManifestProblem::Error(err)) => emit_error(&err.code, err.detail),
+    }
+}
+
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match args.first().map(String::as_str) {
@@ -1535,9 +1574,10 @@ fn main() -> ExitCode {
         Some("generalize") => run_generalize(&args[1..]),
         Some("detect") => run_detect_cmd(&args[1..]),
         Some("compress") => run_compress_cmd(&args[1..]),
+        Some("account") => run_account(&args[1..]),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress|account> [args...]",
         ),
     }
 }
