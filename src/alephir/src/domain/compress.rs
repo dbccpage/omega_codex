@@ -51,11 +51,26 @@ pub struct CompressionReceipt {
     pub unrecoverable_demands: Vec<String>,
     pub witness: Option<Value>,
     pub residual_tags: Option<BTreeMap<String, usize>>,
-    pub repair_cost: Option<f64>,
+    /// Exact class growth of the repair (integer; never a float).
+    pub repair_cost: Option<u64>,
     pub cost_budget: Option<f64>,
     pub uniqueness_claimed: bool,
     pub native_lean_cross_check: Option<Value>,
     pub notes: Vec<String>,
+}
+
+/// Exact `cost > budget` for an integer cost and a finite budget: a negative
+/// budget is exceeded by every cost, otherwise `cost > floor(budget)`.
+/// Non-finite budgets are refused before this point; treated as exceeded here.
+pub fn cost_exceeds_budget(cost: u64, budget: f64) -> bool {
+    if !budget.is_finite() || budget < 0.0 {
+        return true;
+    }
+    // 2^64 as f64 is exact; every finite budget at or above it admits all u64 costs.
+    if budget >= 18_446_744_073_709_551_616.0 {
+        return false;
+    }
+    cost > budget.floor() as u64
 }
 
 fn elem_key(v: &Value) -> Result<String, EngineError> {
@@ -597,6 +612,35 @@ pub fn refine_partition_indexed(
     })
 }
 
+fn early_refusal(
+    input: &CompressInput,
+    demand_names: Vec<String>,
+    transition_names: Vec<String>,
+    witness: Value,
+    note: String,
+) -> CompressionReceipt {
+    CompressionReceipt {
+        schema: COMPRESSION_RECEIPT_SCHEMA.to_owned(),
+        authority_effect: "None".to_owned(),
+        outcome: "REFUSED".to_owned(),
+        demand_names,
+        transition_names,
+        retained_classes: 0,
+        forgotten_pairs: 0,
+        carrier_size: input.carrier.len(),
+        recoverable_demands: Vec::new(),
+        unrecoverable_demands: Vec::new(),
+        witness: Some(witness),
+        residual_tags: None,
+        repair_cost: None,
+        // A non-finite budget is not echoed (JSON cannot carry it).
+        cost_budget: input.cost_budget.filter(|b| b.is_finite()),
+        uniqueness_claimed: false,
+        native_lean_cross_check: None,
+        notes: vec![note],
+    }
+}
+
 /// Finite demand-relative compression matching `omega_compress.py:compress_under_demand`.
 pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt, EngineError> {
     let demand_names: Vec<String> = input.demands.keys().cloned().collect();
@@ -632,6 +676,32 @@ pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt
             });
         }
         carrier_keys.push(key);
+    }
+
+    // Object-form tables and residual_tags are keyed by `elem_str_key`; it must
+    // be injective on the carrier (e.g. `0` and `"0"` collide), else refuse.
+    let mut str_seen = HashSet::new();
+    for elem in &input.carrier {
+        if !str_seen.insert(elem_str_key(elem)?) {
+            return Ok(early_refusal(
+                input,
+                demand_names,
+                transition_names,
+                json!({ "code": "carrier-key-collision" }),
+                "carrier elements collide under the table string key".to_owned(),
+            ));
+        }
+    }
+    if let Some(budget) = input.cost_budget {
+        if !budget.is_finite() {
+            return Ok(early_refusal(
+                input,
+                demand_names,
+                transition_names,
+                json!({ "code": "invalid-cost-budget" }),
+                "cost_budget must be a finite number".to_owned(),
+            ));
+        }
     }
 
     let rep_tbl = match parse_table(&input.carrier, &carrier_keys, &input.report, "report") {
@@ -833,7 +903,7 @@ pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt
             unrecoverable_demands: Vec::new(),
             witness: None,
             residual_tags: None,
-            repair_cost: Some(0.0),
+            repair_cost: Some(0),
             cost_budget: input.cost_budget,
             uniqueness_claimed: false,
             native_lean_cross_check: None,
@@ -885,10 +955,19 @@ pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt
     let block_of = block_index_of(input.carrier.len(), &ref_res.partition);
     let repaired_report: Vec<Value> = block_of.iter().map(|&b| json!(b)).collect();
     let new_classes = ref_res.partition.len();
-    let repair_cost = (new_classes as f64) - (init_classes as f64);
+    let repair_cost = u64::try_from(new_classes)
+        .ok()
+        .zip(u64::try_from(init_classes).ok())
+        .and_then(|(n, i)| n.checked_sub(i))
+        .ok_or_else(|| {
+            EngineError::new(
+                "repair-cost-invariant",
+                format!("refinement produced {new_classes} classes, fewer than the {init_classes} report classes"),
+            )
+        })?;
 
     if let Some(budget) = input.cost_budget {
-        if repair_cost > budget {
+        if cost_exceeds_budget(repair_cost, budget) {
             let budget_str = if budget.is_finite() && budget.fract() == 0.0 {
                 format!("{budget:.1}")
             } else {
@@ -913,7 +992,7 @@ pub fn compress_under_demand(input: &CompressInput) -> Result<CompressionReceipt
                 native_lean_cross_check: None,
                 notes: vec![format!(
                     "repair adds {} classes, exceeding cost_budget={budget_str}",
-                    repair_cost as i64
+                    repair_cost
                 )],
             });
         }
@@ -1027,7 +1106,7 @@ mod tests {
         let repaired = compress_under_demand(&obstructed_in).unwrap();
         assert_eq!(repaired.outcome, "REPAIRED_WITH_RESIDUAL");
         assert_eq!(repaired.retained_classes, 3);
-        assert_eq!(repaired.repair_cost, Some(1.0));
+        assert_eq!(repaired.repair_cost, Some(1));
         assert!(!repaired.uniqueness_claimed);
         let tags = repaired.residual_tags.unwrap();
         assert_ne!(tags["a"], tags["b"]);
@@ -1042,7 +1121,7 @@ mod tests {
         tight_budget.cost_budget = Some(0.0);
         let over_budget = compress_under_demand(&tight_budget).unwrap();
         assert_eq!(over_budget.outcome, "REFUSED");
-        assert_eq!(over_budget.repair_cost, Some(1.0));
+        assert_eq!(over_budget.repair_cost, Some(1));
     }
 
     #[test]
@@ -1063,5 +1142,89 @@ mod tests {
         assert_eq!(receipt.outcome, "REPAIRED_WITH_RESIDUAL");
         assert_eq!(receipt.retained_classes, 4);
         assert_eq!(receipt.forgotten_pairs, 0);
+    }
+}
+
+#[cfg(test)]
+mod phase03_compress_tests {
+    use super::*;
+
+    fn obstructed(budget: Option<f64>) -> CompressInput {
+        CompressInput {
+            carrier: vec![json!("a"), json!("b"), json!("c")],
+            report: json!({"a": 0, "b": 0, "c": 1}),
+            demands: BTreeMap::from([("tag".to_owned(), json!({"a": 0, "b": 0, "c": 1}))]),
+            transitions: Some(BTreeMap::from([(
+                "step".to_owned(),
+                json!({"a": "c", "b": "b", "c": "c"}),
+            )])),
+            allow_repair: true,
+            cost_budget: budget,
+            missing_policy: "reject".to_owned(),
+        }
+    }
+
+    fn witness_code(r: &CompressionReceipt) -> Option<String> {
+        r.witness
+            .as_ref()
+            .and_then(|w| w.get("code"))
+            .and_then(Value::as_str)
+            .map(str::to_owned)
+    }
+
+    // F1: carrier elements whose table string keys collide are refused.
+    #[test]
+    fn f1_carrier_string_key_collision_is_refused() {
+        let object_form = CompressInput {
+            carrier: vec![json!(0), json!("0")],
+            report: json!({"0": 0}),
+            demands: BTreeMap::from([("d".to_owned(), json!({"0": 1}))]),
+            transitions: None,
+            allow_repair: true,
+            cost_budget: None,
+            missing_policy: "reject".to_owned(),
+        };
+        let r = compress_under_demand(&object_form).unwrap();
+        assert_eq!(r.outcome, "REFUSED");
+        assert_eq!(witness_code(&r).as_deref(), Some("carrier-key-collision"));
+
+        let array_form = CompressInput {
+            carrier: vec![json!(0), json!("0")],
+            report: json!([[0, 0], ["0", 0]]),
+            demands: BTreeMap::from([("d".to_owned(), json!([[0, 0], ["0", 1]]))]),
+            transitions: None,
+            allow_repair: true,
+            cost_budget: None,
+            missing_policy: "reject".to_owned(),
+        };
+        let r = compress_under_demand(&array_form).unwrap();
+        assert_eq!(r.outcome, "REFUSED");
+        assert_eq!(witness_code(&r).as_deref(), Some("carrier-key-collision"));
+    }
+
+    // F2: non-finite budgets are refused; negative budgets admit no repair.
+    #[test]
+    fn f2_non_finite_and_negative_budgets_never_admit_repair() {
+        for bad in [f64::NAN, f64::INFINITY, f64::NEG_INFINITY] {
+            let r = compress_under_demand(&obstructed(Some(bad))).unwrap();
+            assert_eq!(r.outcome, "REFUSED", "budget {bad}");
+            assert_eq!(witness_code(&r).as_deref(), Some("invalid-cost-budget"), "budget {bad}");
+            assert_eq!(r.repair_cost, None);
+        }
+        let r = compress_under_demand(&obstructed(Some(-1.0))).unwrap();
+        assert_eq!(r.outcome, "REFUSED");
+        let r = compress_under_demand(&obstructed(Some(0.5))).unwrap();
+        assert_eq!(r.outcome, "REFUSED");
+        let r = compress_under_demand(&obstructed(Some(1.0))).unwrap();
+        assert_eq!(r.outcome, "REPAIRED_WITH_RESIDUAL");
+    }
+
+    // F3: repair_cost is an exact integer in the receipt JSON.
+    #[test]
+    fn f3_repair_cost_is_exact_integer() {
+        let r = compress_under_demand(&obstructed(None)).unwrap();
+        let v = serde_json::to_value(&r).unwrap();
+        assert!(v["repair_cost"].is_u64(), "{}", v["repair_cost"]);
+        assert_eq!(v["repair_cost"].as_u64(), Some(1));
     }
 }

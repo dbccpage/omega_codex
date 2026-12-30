@@ -19,18 +19,19 @@ use aleph_ir::application::dag_ops::{analyze_jsonl, verify_witness};
 use aleph_ir::application::detect_op::{run_detect, DetectOptions};
 use aleph_ir::application::generalize_op::{
     extract_pair, run_anti_unify, run_anti_unify_batch, run_canonical_condition,
-    run_index_conditions, run_query_conditions, run_transport_cert,
+    run_index_conditions, run_query_conditions, run_transport_cert_with_universes,
 };
 use aleph_ir::application::inventory_ops::inventory_tree;
 use aleph_ir::domain::compress::CompressInput;
 use aleph_ir::domain::expr::Budget;
 use aleph_ir::domain::generalize::{
-    anti_unify, canonical_condition, transport_certificate, AntiUnifyOutcome,
+    anti_unify, canonical_condition, transport_certificate_with_universes, AntiUnifyOutcome,
 };
 use aleph_ir::domain::inventory::{
     canon_module, decide_artifact_reuse, fingerprint_dependencies, FingerprintNode, ReuseInputs,
 };
 use aleph_ir::domain::ir_keys::{IngestConfig, QueryFilter};
+use aleph_ir::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
 use aleph_ir::outcome::{
     EngineEnvelope, EngineError, MathematicalOutcome, ObstructionWitness, PartialReceipt,
 };
@@ -314,7 +315,11 @@ fn run_verify_witness(args: &[String]) -> ExitCode {
         Ok(s) => s,
         Err(e) => return emit_error("io-error", format!("{wpath}: {e}")),
     };
-    let witness: ObstructionWitness = match serde_json::from_str(&witness_text) {
+    let witness_value = match parse_json_bounded(&witness_text, MAX_JSON_DEPTH) {
+        Ok(v) => v,
+        Err(e) => return emit_error("malformed-witness", format!("{wpath}: {}", e.detail)),
+    };
+    let witness: ObstructionWitness = match serde_json::from_value(witness_value) {
         Ok(w) => w,
         Err(e) => return emit_error("malformed-witness", format!("{wpath}: {e}")),
     };
@@ -338,7 +343,7 @@ fn run_ingest(args: &[String]) -> ExitCode {
     let mut package = String::new();
     let mut source_sha256 = String::new();
     let mut owner = String::new();
-    let mut batch_size: usize = 25;
+    let mut batch_size: usize = 2000;
     let mut resume = true;
     let mut max_decls: Option<usize> = None;
     let mut max_record_bytes: Option<usize> = None;
@@ -815,7 +820,8 @@ fn read_json_input(path: &str) -> Result<serde_json::Value, ExitCode> {
     } else {
         std::fs::read_to_string(path).map_err(|e| emit_error("io-error", format!("{path}: {e}")))?
     };
-    serde_json::from_str(&text).map_err(|e| emit_error("usage", format!("invalid JSON input: {e}")))
+    parse_json_bounded(&text, MAX_JSON_DEPTH)
+        .map_err(|e| emit_error("usage", format!("invalid JSON input: {}", e.detail)))
 }
 
 /// `aleph-ir inventory` — computational core ported from
@@ -970,7 +976,7 @@ fn read_json_inline_or_path(raw: &str) -> Result<serde_json::Value, ExitCode> {
         return read_json_input("-");
     }
     if trimmed.starts_with('[') || trimmed.starts_with('{') {
-        if let Ok(val) = serde_json::from_str::<serde_json::Value>(trimmed) {
+        if let Ok(val) = parse_json_bounded(trimmed, MAX_JSON_DEPTH) {
             return Ok(val);
         }
     }
@@ -1121,13 +1127,13 @@ fn run_generalize(args: &[String]) -> ExitCode {
                     Err(e) => return emit_error(&e.code, e.detail),
                 }
             } else if let (Some(l_raw), Some(r_raw)) = (left_json, right_json) {
-                let l = match serde_json::from_str::<serde_json::Value>(&l_raw) {
+                let l = match parse_json_bounded(&l_raw, MAX_JSON_DEPTH) {
                     Ok(v) => v,
-                    Err(e) => return emit_error("malformed-json", format!("--left-json: {e}")),
+                    Err(e) => return emit_error("malformed-json", format!("--left-json: {}", e.detail)),
                 };
-                let r = match serde_json::from_str::<serde_json::Value>(&r_raw) {
+                let r = match parse_json_bounded(&r_raw, MAX_JSON_DEPTH) {
                     Ok(v) => v,
-                    Err(e) => return emit_error("malformed-json", format!("--right-json: {e}")),
+                    Err(e) => return emit_error("malformed-json", format!("--right-json: {}", e.detail)),
                 };
                 (l, r)
             } else {
@@ -1221,11 +1227,11 @@ fn run_generalize(args: &[String]) -> ExitCode {
             } else {
                 return emit_error(
                     "usage",
-                    "usage: aleph-ir generalize --mode transport-cert (--pair-file P | --left-json L --right-json R)",
+                    "usage: aleph-ir generalize --mode transport-cert (--pair-file P | --left-json L --right-json R) [--universes N]",
                 );
             };
             if raw {
-                return match transport_certificate(&left, &right) {
+                return match transport_certificate_with_universes(&left, &right, universes) {
                     Ok(cert) => {
                         if emit_json(&cert) {
                             ExitCode::from(0)
@@ -1242,7 +1248,7 @@ fn run_generalize(args: &[String]) -> ExitCode {
                     }
                 };
             }
-            emit_result(run_transport_cert(&left, &right))
+            emit_result(run_transport_cert_with_universes(&left, &right, universes))
         }
         "index-conditions" => {
             let Some(db_path) = db else {

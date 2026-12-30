@@ -293,11 +293,29 @@ def _has_invalid(tree: Tree) -> bool:
     return False
 
 
-def contains_var(tree: Tree) -> bool:
-    if is_tag(tree, "v"):
-        return True
-    if isinstance(tree, list):
-        return any(contains_var(x) for x in tree[1:])
+_EXPR_CHILD_POS = {"@": (1, 2), "lam": (2, 3), "pi": (2, 3),
+                   "let": (2, 3, 4), "proj": (3,)}
+_EXPR_BINDER_BODY = {"lam": 3, "pi": 3, "let": 4}
+
+
+def contains_var(tree: Tree, depth: int = 0) -> bool:
+    """True only for a loose bound variable (index >= local binder depth).
+
+    Variables bound by binders inside ``tree`` are not dependence on an
+    earlier binder; a malformed index counts as dependence (fail closed)."""
+    if not isinstance(tree, list) or not tree:
+        return False
+    tag = tree[0]
+    if tag == "v":
+        idx = tree[1] if len(tree) >= 2 else None
+        if isinstance(idx, bool) or not isinstance(idx, int):
+            return True
+        return idx >= depth
+    for i in _EXPR_CHILD_POS.get(tag, ()):
+        if i < len(tree):
+            inner = depth + 1 if _EXPR_BINDER_BODY.get(tag) == i else depth
+            if contains_var(tree[i], inner):
+                return True
     return False
 
 

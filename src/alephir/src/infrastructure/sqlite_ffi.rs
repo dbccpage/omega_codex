@@ -45,17 +45,42 @@ impl Drop for SqliteDb {
 }
 
 impl SqliteDb {
+    /// Open (creating if needed) for writing: WAL, `synchronous=NORMAL`
+    /// (durable at checkpoint in WAL mode; a crash can lose only the last
+    /// committed transactions, never corrupt the file), foreign keys on.
     pub(crate) fn open(path: &Path) -> Result<Self, EngineError> {
+        let db = Self::open_with_flags(
+            path,
+            ffi::SQLITE_OPEN_READWRITE | ffi::SQLITE_OPEN_CREATE,
+        )?;
+        db.exec("PRAGMA journal_mode=WAL;")?;
+        db.exec("PRAGMA synchronous=NORMAL;")?;
+        db.exec("PRAGMA foreign_keys=ON;")?;
+        db.exec("PRAGMA busy_timeout=5000;")?;
+        Ok(db)
+    }
+
+    /// Open an existing database read-only (`SQLITE_OPEN_READONLY`): never
+    /// creates a file, never changes the journal mode, and any write
+    /// statement fails with `SQLITE_READONLY`.
+    pub(crate) fn open_readonly(path: &Path) -> Result<Self, EngineError> {
+        let db = Self::open_with_flags(path, ffi::SQLITE_OPEN_READONLY)?;
+        db.exec("PRAGMA busy_timeout=5000;")?;
+        Ok(db)
+    }
+
+    fn open_with_flags(path: &Path, flags: c_int) -> Result<Self, EngineError> {
         let c_path = CString::new(path.to_string_lossy().as_bytes())
             .map_err(|_| EngineError::new("invalid-db-path", "path contains NUL byte"))?;
         let mut raw: *mut ffi::sqlite3 = ptr::null_mut();
-        // SAFETY: `c_path` is a valid NUL-terminated CString and `raw` is a valid out-pointer.
-        let rc = unsafe { ffi::sqlite3_open(c_path.as_ptr(), &mut raw) };
+        // SAFETY: `c_path` is a valid NUL-terminated CString, `raw` is a valid
+        // out-pointer, and a null VFS name selects the default VFS.
+        let rc = unsafe { ffi::sqlite3_open_v2(c_path.as_ptr(), &mut raw, flags, ptr::null()) };
         if rc != ffi::SQLITE_OK {
             let msg = if raw.is_null() {
-                format!("sqlite3_open rc={rc}")
+                format!("sqlite3_open_v2 rc={rc}")
             } else {
-                // SAFETY: `raw` is non-null from `sqlite3_open`; `sqlite3_errmsg` returns
+                // SAFETY: `raw` is non-null from `sqlite3_open_v2`; `sqlite3_errmsg` returns
                 // a valid NUL-terminated C string owned by `raw` until `sqlite3_close(raw)`.
                 let err = unsafe {
                     CStr::from_ptr(ffi::sqlite3_errmsg(raw))
@@ -73,14 +98,10 @@ impl SqliteDb {
         if raw.is_null() {
             return Err(EngineError::new(
                 "sqlite-open-error",
-                "sqlite3_open returned OK with null connection handle",
+                "sqlite3_open_v2 returned OK with null connection handle",
             ));
         }
-        let db = Self { raw };
-        db.exec("PRAGMA journal_mode=WAL;")?;
-        db.exec("PRAGMA foreign_keys=ON;")?;
-        db.exec("PRAGMA busy_timeout=5000;")?;
-        Ok(db)
+        Ok(Self { raw })
     }
 
     pub(crate) fn errmsg(&self) -> String {

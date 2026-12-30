@@ -1012,6 +1012,23 @@ pub fn canonical_condition(
     tree: &Value,
     universes: usize,
 ) -> Result<CanonicalCondition, RefusalReason> {
+    // ALEPHIR_REFACTOR_003: validate the AST before canonicalizing, exactly
+    // as `anti_unify` does; malformed nodes are refused, not keyed.
+    match validate(tree, false, 0) {
+        Ok(()) => {}
+        Err(WalkRefuse::Refuse { code, detail }) => {
+            return Err(RefusalReason::generalization_refused(code, detail));
+        }
+        Err(WalkRefuse::BudgetHit { allocated }) => {
+            return Err(RefusalReason::generalization_refused(
+                "budget",
+                format!("validation budget hit after {allocated}"),
+            ));
+        }
+        Err(WalkRefuse::Error(e)) => {
+            return Err(RefusalReason::generalization_refused(&e.code, e.detail));
+        }
+    }
     let (binders, goal) = peel_pi_binders(tree);
     if binders.len() > 5 {
         return Err(RefusalReason::generalization_refused(
@@ -1189,8 +1206,21 @@ pub fn transport_certificate(
     left: &Value,
     right: &Value,
 ) -> Result<TransportCertificate, RefusalReason> {
-    let a = canonical_condition(left, 0)?;
-    let b = canonical_condition(right, 0)?;
+    transport_certificate_with_universes(left, right, 0)
+}
+
+/// `transport_certificate` for two statements over the same number of
+/// universe parameters (ALEPHIR_REFACTOR_003). The canonical key is
+/// computed with the true `universes`, so it equals the `pi-unit/v1` key the
+/// condition index stores for these declarations; the former code always
+/// used 0 here while the index used the real count.
+pub fn transport_certificate_with_universes(
+    left: &Value,
+    right: &Value,
+    universes: usize,
+) -> Result<TransportCertificate, RefusalReason> {
+    let a = canonical_condition(left, universes)?;
+    let b = canonical_condition(right, universes)?;
     if a.key != b.key {
         return Err(RefusalReason::generalization_refused(
             "structural-mismatch",

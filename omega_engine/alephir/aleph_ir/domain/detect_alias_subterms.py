@@ -68,11 +68,53 @@ def alias_whitelist_from_text(text: str) -> AliasWhitelist:
     return AliasWhitelist(mapping)
 
 
+_CHILD_POS = {"@": (1, 2), "lam": (2, 3), "pi": (2, 3), "let": (2, 3, 4),
+              "proj": (3,)}
+_BINDER_BODY = {"lam": 3, "pi": 3, "let": 4}
+
+
+def _levels_empty(levels) -> bool:
+    return levels is None or (isinstance(levels, list) and not levels)
+
+
+def _alias_tree_with_levels(alias: str, target: Tree, occ_levels) -> Tree:
+    """Carry the occurrence's universe levels onto the target's head constant.
+
+    Fails closed (ValueError) on differing non-empty levels
+    (``alias-level-conflict``) or when the occurrence has levels but the tree
+    target has no head constant (``alias-level-loss``)."""
+    out = copy.deepcopy(target)
+    if _levels_empty(occ_levels):
+        return out
+    cursor = out
+    while isinstance(cursor, list) and cursor and cursor[0] == "@" and len(cursor) >= 3:
+        cursor = cursor[1]
+    if isinstance(cursor, list) and len(cursor) >= 2 and cursor[0] == "c":
+        current = cursor[2] if len(cursor) >= 3 else None
+        if _levels_empty(current):
+            if len(cursor) >= 3:
+                cursor[2] = copy.deepcopy(occ_levels)
+            else:
+                cursor.append(copy.deepcopy(occ_levels))
+            return out
+        if current == occ_levels:
+            return out
+        raise ValueError(
+            f"alias-level-conflict: alias {alias!r} occurrence levels {occ_levels!r} "
+            f"differ from target head levels {current!r}")
+    raise ValueError(
+        f"alias-level-loss: alias {alias!r} occurrence carries levels {occ_levels!r} "
+        "but its tree target has no head constant")
+
+
 def expand_aliases(tree: Tree, whitelist: AliasWhitelist,
                    max_expansions: Optional[int] = None) -> AliasExpansion:
-    """Unfold one alias level. Replacement trees/names are NOT re-expanded
-    (no chaining), expansion stops at the bound with ``truncated=True``,
-    and the original tree is retained unmutated."""
+    """Unfold one alias level over expression child positions only. Binder
+    names, sort levels, literal payloads and projection names are never
+    rewritten. Replacement trees/names are NOT re-expanded (no chaining),
+    expansion stops at the bound with ``truncated=True``, and the original tree
+    is retained unmutated. Occurrence universe levels are carried to the target
+    (see ``_alias_tree_with_levels``)."""
     bound = whitelist.max_expansions if max_expansions is None else max_expansions
     result = AliasExpansion(original=copy.deepcopy(tree), expanded=None)
     if tree is None:
@@ -80,9 +122,11 @@ def expand_aliases(tree: Tree, whitelist: AliasWhitelist,
         return result
 
     def walk(node):
-        if is_tag(node, "c"):
-            name = tree_name(node[1])
-            if name in whitelist.mapping:
+        if not isinstance(node, list) or not node:
+            return copy.deepcopy(node)
+        if node[0] == "c":
+            name = tree_name(node[1]) if len(node) >= 3 else None
+            if name is not None and name in whitelist.mapping:
                 if result.count >= bound:
                     result.truncated = True
                     return copy.deepcopy(node)
@@ -93,66 +137,91 @@ def expand_aliases(tree: Tree, whitelist: AliasWhitelist,
                 if isinstance(target, str):
                     # Preserve the alias occurrence's universe levels.
                     return ["c", name_tree(target), copy.deepcopy(node[2])]
-                return copy.deepcopy(target)  # one level: not re-walked
+                return _alias_tree_with_levels(name, target, node[2])  # one level: not re-walked
             return copy.deepcopy(node)
-        if isinstance(node, list):
-            return [node[0]] + [walk(x) for x in node[1:]] if node else []
-        return node
+        out = copy.deepcopy(node)
+        for i in _CHILD_POS.get(node[0], ()):
+            if i < len(node):
+                out[i] = walk(node[i])
+        return out
 
     result.expanded = walk(tree)
     return result
+
+
+def _own_root_subterms(tree: Tree, out: Optional[list]):
+    if not isinstance(tree, list) or not tree:
+        return tree, 1, False
+    tag = tree[0]
+    if tag == "v":
+        norm, size, loose = ["v_free", tree[1]], 1, True
+    elif tag in ("lam", "pi"):
+        n2, s2, l2 = _own_root_subterms(tree[2], out)
+        n3, s3, l3 = _under_binder(tree[3], out)
+        norm, size, loose = [tag, tree[1], n2, n3], 1 + s2 + s3, l2 or l3
+    elif tag == "let":
+        n2, s2, l2 = _own_root_subterms(tree[2], out)
+        n3, s3, l3 = _own_root_subterms(tree[3], out)
+        n4, s4, l4 = _under_binder(tree[4], out)
+        norm, size, loose = (["let", tree[1], n2, n3, n4], 1 + s2 + s3 + s4,
+                             l2 or l3 or l4)
+    elif tag == "@":
+        n1, s1, l1 = _own_root_subterms(tree[1], out)
+        n2, s2, l2 = _own_root_subterms(tree[2], out)
+        norm, size, loose = ["@", n1, n2], 1 + s1 + s2, l1 or l2
+    elif tag == "proj":
+        n3, s3, l3 = _own_root_subterms(tree[3], out)
+        norm, size, loose = ["proj", tree[1], tree[2], n3], 1 + s3, l3
+    else:
+        norm, size, loose = tree, 1, False
+    if out is not None:
+        out.append((norm, size))
+    return norm, size, loose
+
+
+def _under_binder(child: Tree, out: Optional[list]):
+    norm, size, loose = _own_root_subterms(child, out)
+    if not loose:
+        return norm, size, False
+    rebound, still_loose = _rebind_one_binder(norm, 0)
+    return rebound, size, still_loose
+
+
+def _rebind_one_binder(norm: Tree, local: int):
+    """Place an own-root norm under one more binder: ``v_free 0`` at local
+    depth ``l`` becomes ``v l``; ``v_free k`` (k > 0) becomes ``v_free k-1``."""
+    if not isinstance(norm, list) or not norm:
+        return norm, False
+    tag = norm[0]
+    if tag == "v_free":
+        k = norm[1]
+        return (["v", local], False) if k == 0 else (["v_free", k - 1], True)
+    positions = _CHILD_POS.get(tag, ())
+    if not positions:
+        return norm, False
+    out = list(norm)
+    loose = False
+    for i in positions:
+        depth = local + 1 if _BINDER_BODY.get(tag) == i else local
+        out[i], child_loose = _rebind_one_binder(norm[i], depth)
+        loose = loose or child_loose
+    return out, loose
 
 
 def _normalized_subterms_fast(tree: Tree, depth: int = 0, out: Optional[list] = None):
     """Single-pass bottom-up collector returning `(norm, size)` for `tree`
     while appending every list-node subtree's `(norm, size)` to `out`.
 
-    Semantically identical to `_normalized_subterms`, avoiding repeated
-    `_normalize`, `_node_count`, and `copy.deepcopy` calls per ancestor.
+    Every norm is the subterm normalized at its OWN root (exact de Bruijn
+    scoping, equal to ``_normalize(subtree, 0)``): ``["v", i]`` under ``l``
+    local binders stays bound when ``i < l``, else becomes
+    ``["v_free", i - l]``. Only root depth 0 is defined; any other depth is
+    refused.
     """
-    if not isinstance(tree, list) or not tree:
-        return tree, 1
-    tag = tree[0]
-    if tag == "v":
-        norm = ["v", tree[1]] if tree[1] < depth else ["v_free", tree[1] - depth]
-        if out is not None:
-            out.append((norm, 1))
-        return norm, 1
-    if tag in ("lam", "pi"):
-        n2, s2 = _normalized_subterms_fast(tree[2], depth, out)
-        n3, s3 = _normalized_subterms_fast(tree[3], depth + 1, out)
-        norm = [tag, tree[1], n2, n3]
-        size = 1 + s2 + s3
-        if out is not None:
-            out.append((norm, size))
-        return norm, size
-    if tag == "let":
-        n2, s2 = _normalized_subterms_fast(tree[2], depth, out)
-        n3, s3 = _normalized_subterms_fast(tree[3], depth, out)
-        n4, s4 = _normalized_subterms_fast(tree[4], depth + 1, out)
-        norm = ["let", tree[1], n2, n3, n4]
-        size = 1 + s2 + s3 + s4
-        if out is not None:
-            out.append((norm, size))
-        return norm, size
-    if tag == "@":
-        n1, s1 = _normalized_subterms_fast(tree[1], depth, out)
-        n2, s2 = _normalized_subterms_fast(tree[2], depth, out)
-        norm = ["@", n1, n2]
-        size = 1 + s1 + s2
-        if out is not None:
-            out.append((norm, size))
-        return norm, size
-    if tag == "proj":
-        n3, s3 = _normalized_subterms_fast(tree[3], depth, out)
-        norm = ["proj", tree[1], tree[2], n3]
-        size = 1 + s3
-        if out is not None:
-            out.append((norm, size))
-        return norm, size
-    if out is not None:
-        out.append((tree, 1))
-    return tree, 1
+    if depth != 0:
+        raise ValueError("_normalized_subterms_fast normalizes at the subterm root; depth must be 0")
+    norm, size, _ = _own_root_subterms(tree, out)
+    return norm, size
 
 
 def _normalized_subterms(tree: Tree, depth: int = 0, proper: bool = False):

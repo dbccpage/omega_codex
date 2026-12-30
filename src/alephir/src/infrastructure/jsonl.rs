@@ -7,6 +7,12 @@ use serde::Deserialize;
 use serde_json::Value;
 use std::io::BufRead;
 
+/// One nesting bound for every JSON loader in the engine (ALEPHIR_REFACTOR_003):
+/// `dag-stats`, `verify-witness`, `ingest`, `detect`, `generalize`, and the CLI
+/// file/inline loaders all accept exactly the same depth, so a witness emitted
+/// by one command is always readable by the others.
+pub const MAX_JSON_DEPTH: usize = 2048;
+
 /// Parse JSON while enforcing an explicit bracket/brace nesting depth bound
 /// prior to deserialization.
 pub fn parse_json_bounded(s: &str, max_depth: usize) -> Result<Value, EngineError> {

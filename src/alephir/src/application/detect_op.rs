@@ -5,7 +5,7 @@
 use crate::domain::detect::{
     alias_whitelist_from_text, detect_cli_payload, AliasWhitelist, DetectCliPayload, DetectRecord,
 };
-use crate::infrastructure::jsonl::{parse_json_bounded, read_bounded_line, LineRead};
+use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH, read_bounded_line, LineRead};
 use crate::outcome::{EngineError, EngineResult, MathematicalOutcome};
 use std::io::BufRead;
 use std::path::Path;
@@ -40,7 +40,7 @@ pub fn load_detect_records<R: BufRead>(mut reader: R) -> Result<Vec<DetectRecord
         if trimmed.is_empty() {
             continue;
         }
-        let val = parse_json_bounded(trimmed, 2048).map_err(|e| {
+        let val = parse_json_bounded(trimmed, MAX_JSON_DEPTH).map_err(|e| {
             EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail))
         })?;
         records.push(DetectRecord::from_json_value(&val)?);

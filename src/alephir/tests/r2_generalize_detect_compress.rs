@@ -297,7 +297,12 @@ fn detect_cli_indexed_budget_and_alias_parity() {
     assert_eq!(cli.status.code(), Some(0));
     let written: Value = serde_json::from_str(&std::fs::read_to_string(&out_file).unwrap()).unwrap();
     assert_eq!(written["total_pairs"], 9);
-    assert_eq!(written["emitted_pairs"], 4);
+    // Alias-expanded same-body postings retrieve the three alias-equal pairs
+    // first; the fourth score unit is charged to a duplicate rare-subterm hit.
+    assert_eq!(written["emitted_pairs"], 3);
+    assert_eq!(written["omitted_pairs"], 6);
+    let emitted = written["candidate_pairs"].as_array().unwrap();
+    assert!(emitted.iter().all(|p| p["same_body_after_alias"] == true));
     assert_eq!(written["omitted_establishes_inequivalence"], false);
     assert_eq!(written["authority_effect"], "None");
 

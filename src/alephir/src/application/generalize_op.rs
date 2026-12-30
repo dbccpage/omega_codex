@@ -3,10 +3,10 @@
 //! AuthorityEffect: None.
 
 use crate::domain::generalize::{
-    anti_unify, canonical_condition, transport_certificate, AntiUnifyOutcome, AntiUnifyResult,
+    anti_unify, canonical_condition, transport_certificate_with_universes, AntiUnifyOutcome, AntiUnifyResult,
     CanonicalCondition, TransportCertificate,
 };
-use crate::infrastructure::jsonl::{parse_json_bounded, read_bounded_line, LineRead};
+use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH, read_bounded_line, LineRead};
 use crate::infrastructure::store::{
     ConditionIndexReport, ConditionQueryHit, CorpusStore, RefusalOrError,
 };
@@ -82,7 +82,7 @@ pub fn run_anti_unify_batch<R: BufRead>(
         if trimmed.is_empty() {
             continue;
         }
-        let val = parse_json_bounded(trimmed, 2048)
+        let val = parse_json_bounded(trimmed, MAX_JSON_DEPTH)
             .map_err(|e| EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail)))?;
         let (left, right) = extract_pair(&val)?;
         match anti_unify(&left, &right, bijective_holes, max_holes)? {
@@ -132,7 +132,15 @@ pub fn run_canonical_condition(
 }
 
 pub fn run_transport_cert(left: &Value, right: &Value) -> EngineResult<TransportCertificate> {
-    match transport_certificate(left, right) {
+    run_transport_cert_with_universes(left, right, 0)
+}
+
+pub fn run_transport_cert_with_universes(
+    left: &Value,
+    right: &Value,
+    universes: usize,
+) -> EngineResult<TransportCertificate> {
+    match transport_certificate_with_universes(left, right, universes) {
         Ok(cert) => Ok(MathematicalOutcome::Accepted(cert)),
         Err(reason) => Ok(MathematicalOutcome::Refused(reason)),
     }
@@ -155,7 +163,7 @@ pub fn run_query_conditions(
     kind: &str,
     name: &str,
 ) -> EngineResult<Vec<ConditionQueryHit>> {
-    let store = CorpusStore::open(db_path)?;
+    let store = CorpusStore::open_readonly(db_path)?;
     if let Err(stop) = store.check_existing_schema() {
         return match stop {
             RefusalOrError::Refused(r) => Ok(MathematicalOutcome::Refused(r)),
