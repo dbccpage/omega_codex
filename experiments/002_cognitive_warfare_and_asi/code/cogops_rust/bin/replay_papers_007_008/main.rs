@@ -52,7 +52,7 @@ fn run() -> Result<()> {
         return Err("PAPER_LEAN must name a Lean executable".into());
     }
     let root = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../..")
+        .join("../../../..")
         .canonicalize()?;
     let seven = root.join(PAPER_SEVEN);
     let eight = root.join(PAPER_EIGHT);
@@ -81,7 +81,7 @@ mod tests {
     #[test]
     fn native_censuses_reproduce_both_sealed_receipts() {
         let paper = Path::new(env!("CARGO_MANIFEST_DIR"))
-            .join("../../..")
+            .join("../../../..")
             .join(PAPER_SEVEN);
         assert_eq!(replay_censuses(&paper).unwrap().len(), 2);
     }
