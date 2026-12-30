@@ -1,6 +1,6 @@
 # Anomalon
 
-**AuthorityEffect:** None. **Version:** 1.1 (2026-12-30), a consolidation of two papers. It adds no theorem.
+**AuthorityEffect:** None. **Version:** 1.6 (2026-12-30), a consolidation of two papers, with section 8 extended.
 **Records:** [claim ledger](paper_claim_ledger.md) · [change log](paper_change_log.md)
 
 ## The question
@@ -80,23 +80,55 @@ do not fix a rule ([ANM-038](paper_claim_ledger.md#anm-038)).
 
 ## 8. Carrying a correction
 
-This is the question the project is for. One small case is worked. A law carries
-a solution to every presentation that satisfies it ([ANM-106](paper_claim_ledger.md#anm-106)). The law is not
-necessary ([ANM-107](paper_claim_ledger.md#anm-107)). Banning a restatement of the target cannot be done by
-syntax ([ANM-108](paper_claim_ledger.md#anm-108)), and failed cases cannot choose among sound laws ([ANM-109](paper_claim_ledger.md#anm-109)).
-A near match shows why each use needs its own check ([ANM-110](paper_claim_ledger.md#anm-110)). Finite probes
-cannot discharge a law ([ANM-111](paper_claim_ledger.md#anm-111) ‡). Learning the law from failures, without
-being given it, is open ([ANM-112](paper_claim_ledger.md#anm-112) ‡).
+This is the question the project is for. One small case is worked. A presentation
+is an operation `op` on the natural numbers, the target is `op 0 (op 0 n) = n`,
+and the law is `op 0 n = n`. Where the law holds, one proof serves every
+presentation and every nesting depth ([ANM-106](paper_claim_ledger.md#anm-106)).
+
+| Presentation | Law | Target | Shows |
+|---|---|---|---|
+| addition, maximum | holds | holds | One proof carries over |
+| multiplication | fails at 1 | fails at 1 | A near match; its identity sits at 1 ([ANM-110](paper_claim_ledger.md#anm-110)) |
+| swap 2k with 2k + 1 | fails everywhere | holds | The law is not necessary ([ANM-107](paper_claim_ledger.md#anm-107)) |
+| identity below H, swap above | fails at H | holds | Probes below H see only the identity ([ANM-111](paper_claim_ledger.md#anm-111)) |
+| swap with one broken pair | fails at 0 | fails at 2H | Same probes as the swap, other verdict ([ANM-111](paper_claim_ledger.md#anm-111)) |
+
+**A failed law closes a route, not the demand.** The law is what one proof
+needed. The swap meets the target without it, so knowing only whether the law
+holds does not decide the target ([ANM-113](paper_claim_ledger.md#anm-113)).
+
+**Probes do not discharge a law.** No finite list of them can ([ANM-111](paper_claim_ledger.md#anm-111)). Only a
+proof or a counterexample settles it, and settling it can be as hard as any
+statement of the form "P k for every k" while the target stays easy
+([ANM-114](paper_claim_ledger.md#anm-114)). So an attempt ends in one of three ways: accepted with a proof,
+refused with a witness, or open.
+
+**Choosing the law takes the right evidence.** A ban on restating the target
+cannot be done by syntax ([ANM-108](paper_claim_ledger.md#anm-108)). Cases where the target fails cannot choose
+among sound laws ([ANM-109](paper_claim_ledger.md#anm-109)). What can tell laws apart is a case where the target
+holds and the law fails.
+
+This gives a rule for reuse:
+
+1. Prove the law again on each new presentation. A proof on one is not a proof on the next.
+2. If the law fails, go back to solving that presentation directly. Do not refuse the target.
+3. Refuse the target only with a counterexample to the target.
+4. Record a result that still assumes the law as conditional, never as accepted.
+
+Where a law could come from is a draft: the subterm at which a rewrite got stuck
+yields a short list of candidates ([ANM-115](paper_claim_ledger.md#anm-115) ‡). Whether left identity is the
+weakest useful law of its form is open ([ANM-116](paper_claim_ledger.md#anm-116) ‡). Learning the law from
+failures, without being given it, is open ([ANM-112](paper_claim_ledger.md#anm-112) ‡).
 
 ## What is checked
 
 | | |
 |---|---|
-| Claims | 110 |
-| Backed by Lean core code built on this move | 95 |
+| Claims | 114 |
+| Backed by Lean core code built with Lean 4.35.0 | 98 |
 | Resting only on files that do not compile | 12 |
 | Lean with a Python test, not rerun | 1 |
-| Draft or open | 2 |
+| Draft or open | 3 |
 | Claims linked to the atlas and DAG | 45 |
 
 19 Lean files in [lean4](lean4) do not compile: all 18
@@ -110,6 +142,10 @@ copies or end mid-statement. Their theorem counts are not evidence.
 - [35 ranked proof targets](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE3.md) from the recovered claims.
 - Discovery of rules from samples (C15-099 and C15-105 in [Phase 2](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/PHASE2.md)).
 - Carrying a correction without a supplied law ([ANM-112](paper_claim_ledger.md#anm-112) ‡).
+- A test of the reuse rule in section 8 on a later corpus chosen independently: rule on, rule off
+  and rule misapplied, on equal budgets, counting every wrong acceptance, refusal and timeout. It has not been run.
+- In AlephIR, a record of each law attempt (law, presentation, proved, refuted or open, witness), and
+  mining of stuck goals beside type patterns. Neither is built.
 
 ## The first formalization (v0.2.0)
 
@@ -274,7 +310,7 @@ The [coverage ledger](docs/coverage_ledger.md#5-coverage-and-open-gaps) records 
 | [code](code/README.md), [docs](docs/README.md) | Code with its tests; supporting documents, essays and merged dumps (not audited) |
 | [lean4](lean4/README.md) | All Lean, including the first formalization; see its [coverage ledger](docs/coverage_ledger.md) and [receipts](docs/verification_receipts.md) |
 | [recovery records](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/RECOVERY_REPORT.md), in Git history | Claims recovered from the discussions; their Lean is in [lean4](lean4/README.md) |
-| [foundations/to_review](foundations/to_review) | Drafts on carrying a correction |
+| [two reports on carrying a correction](https://github.com/dbccpage/omega_codex/tree/7a6762198d/atlas/000-ANOMALON/foundations/to_review), in Git history | Sources of section 8, with their run records |
 | [docs/change_register.md](docs/change_register.md) | Earlier edits to the foundation question |
 
 Related: the wider [project status paper](../ANA-003-WOLAND/paper_foundation.md)

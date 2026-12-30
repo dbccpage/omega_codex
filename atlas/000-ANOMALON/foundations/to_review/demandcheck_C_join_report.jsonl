@@ -1,5 +1,0 @@
-'AlephIR.DemandCheck.checkPairForDemand_none_iff' depends on axioms: [propext]
-'AlephIR.DemandCheck.checkPairForDemand_some_sound' depends on axioms: [propext]
-'AlephIR.DemandCheck.jointReport_preserves_report' does not depend on any axioms
-'AlephIR.DemandCheck.jointReport_preserves_demand' does not depend on any axioms
-{"authority_effect":"None","outcome":"accepted","payload":{"carrier_size":4,"demands_checked":2,"initial_classes":3,"partition":["str:A","str:A","str:B","str:C"],"refinement_passes":0,"stable_classes":3,"transitions_checked":0},"schema":"aleph_ir.demand_check/v1"}

@@ -8,8 +8,11 @@ target `forall n : Nat, op 0 (op 0 n) = n` over four operations:
 * `Nat.mul`            - law and target at 0 refuted; identity relocated to 1;
 * `opI`                - target provable, law refuted (the near-match).
 
-Exported through `fm/lean/AlephIR/ExportIR.lean` for corpus mining.
+Exported through `fm/lean/AlephIR/ExportIR.lean` for corpus mining. The recorded
+export predates the `AnomalonTrees` namespace, so its names have no prefix.
 -/
+
+namespace AnomalonTrees
 
 -- Law presentations, proved where provable.
 theorem addLaw : ∀ n : Nat, Nat.add 0 n = n := fun n => Nat.zero_add n
@@ -63,3 +66,5 @@ theorem flipBitFlip (n : Nat) : flipBit (flipBit n) = n := by
 theorem opITarget (n : Nat) : opI 0 (opI 0 n) = n := flipBitFlip n
 
 theorem opINotLaw : ¬ (∀ n, opI 0 n = n) := fun h => absurd (h 0) (by decide)
+
+end AnomalonTrees
