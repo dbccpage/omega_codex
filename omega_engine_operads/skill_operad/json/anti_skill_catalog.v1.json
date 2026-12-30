@@ -2,9 +2,9 @@
   "schema_version": "omega.oewas.anti_skill_catalog.v1",
   "authority_effect": "none",
   "summary": {
-    "anti_skills": 99,
-    "typed": 77,
-    "reciprocal_pairs": 96,
+    "anti_skills": 103,
+    "typed": 81,
+    "reciprocal_pairs": 100,
     "one_sided_pairs": 3,
     "unresolved_duals": 0
   },
@@ -104,6 +104,86 @@
       "failure_class": null,
       "dual_pattern": "HP_LN_004_constructive_kernel_discharge",
       "dual_path": "omega_engine_operads/patterns/helpful/lean4/HP_LN_004_constructive_kernel_discharge.md",
+      "pairing": "reciprocal",
+      "detection_signature": true,
+      "status": "Candidate",
+      "detector": "UNBOUND",
+      "authority_effect": "none"
+    },
+    {
+      "anti_skill_id": "AP_LN_005",
+      "name": "lean_file_outside_build_targets",
+      "language": "lean4",
+      "source_path": "omega_engine_operads/patterns/anti/lean4/AP_LN_005_lean_file_outside_build_targets.md",
+      "source_sha256": "c2e32cb70b91952469da79fcebdfa597fa8095333afd9e7c40a29431ee396ea9",
+      "source_colours": [
+        "Proof"
+      ],
+      "target_colour": "Audit",
+      "residual_effect": "contractive",
+      "failure_class": null,
+      "dual_pattern": "HP_LN_005_every_lean_file_has_a_target",
+      "dual_path": "omega_engine_operads/patterns/helpful/lean4/HP_LN_005_every_lean_file_has_a_target.md",
+      "pairing": "reciprocal",
+      "detection_signature": true,
+      "status": "Candidate",
+      "detector": "UNBOUND",
+      "authority_effect": "none"
+    },
+    {
+      "anti_skill_id": "AP_LN_006",
+      "name": "equality_between_proofs",
+      "language": "lean4",
+      "source_path": "omega_engine_operads/patterns/anti/lean4/AP_LN_006_equality_between_proofs.md",
+      "source_sha256": "401782e5f7acca9437f59863486f0ba36511c6823185dd6a37482e09b6f4bed7",
+      "source_colours": [
+        "Proof"
+      ],
+      "target_colour": "Audit",
+      "residual_effect": "contractive",
+      "failure_class": null,
+      "dual_pattern": "HP_LN_006_laws_on_data",
+      "dual_path": "omega_engine_operads/patterns/helpful/lean4/HP_LN_006_laws_on_data.md",
+      "pairing": "reciprocal",
+      "detection_signature": true,
+      "status": "Candidate",
+      "detector": "UNBOUND",
+      "authority_effect": "none"
+    },
+    {
+      "anti_skill_id": "AP_LN_007",
+      "name": "iff_named_implication",
+      "language": "lean4",
+      "source_path": "omega_engine_operads/patterns/anti/lean4/AP_LN_007_iff_named_implication.md",
+      "source_sha256": "fe536124002955c569ab4326694c598b5f4d2d96c41d73202772a572f2b088d4",
+      "source_colours": [
+        "Proof"
+      ],
+      "target_colour": "Audit",
+      "residual_effect": "contractive",
+      "failure_class": null,
+      "dual_pattern": "HP_LN_007_both_directions_cited",
+      "dual_path": "omega_engine_operads/patterns/helpful/lean4/HP_LN_007_both_directions_cited.md",
+      "pairing": "reciprocal",
+      "detection_signature": true,
+      "status": "Candidate",
+      "detector": "UNBOUND",
+      "authority_effect": "none"
+    },
+    {
+      "anti_skill_id": "AP_LN_008",
+      "name": "undecidability_over_all_functions",
+      "language": "lean4",
+      "source_path": "omega_engine_operads/patterns/anti/lean4/AP_LN_008_undecidability_over_all_functions.md",
+      "source_sha256": "44ecab97a260382895bfb22247fb0b4e29354959867e27c614ad0126af971d97",
+      "source_colours": [
+        "Proof"
+      ],
+      "target_colour": "Audit",
+      "residual_effect": "contractive",
+      "failure_class": null,
+      "dual_pattern": "HP_LN_008_decider_class_named",
+      "dual_path": "omega_engine_operads/patterns/helpful/lean4/HP_LN_008_decider_class_named.md",
       "pairing": "reciprocal",
       "detection_signature": true,
       "status": "Candidate",
@@ -1311,7 +1391,7 @@
       "name": "dual_catalog_path_asymmetry",
       "language": "python",
       "source_path": "omega_engine_operads/patterns/anti/python/AP_PY_003_dual_catalog_path_asymmetry.md",
-      "source_sha256": "cd4c5cf9c47aaee9188cc560d91a4857f935a416b7f0e9d7002dbdb4affa7f1d",
+      "source_sha256": "ebee1565de0e2c2a830f4587edccfe52e6c687c9d7c0c893b48e9b51a19ad9e3",
       "source_colours": [
         "Code"
       ],

@@ -26,7 +26,7 @@ def test_the_committed_catalogue_is_current() -> None:
 def test_every_anti_pattern_is_a_candidate_record() -> None:
     catalog = compiler.compile_anti_skills(REPO)
     anti_patterns = [p for p in (REPO / compiler.ANTI_ROOT).rglob("*.md") if p.name.lower() != "readme.md"]
-    assert catalog["summary"]["anti_skills"] == len(anti_patterns) == 99
+    assert catalog["summary"]["anti_skills"] == len(anti_patterns) == 103
     assert {r["status"] for r in catalog["anti_skills"]} == {"Candidate"}
     assert {r["detector"] for r in catalog["anti_skills"]} == {"UNBOUND"}
 

@@ -4,6 +4,9 @@ Checks the admitted catalog at omega_engine_operads/patterns/anti/lean4/:
   AP_LN_001 sorry outside comments
   AP_LN_002 lake build or lake update in a shell script with no lake exe cache get
   AP_LN_003 thermodynamic_limit theorem line with no finite envelope word
+  AP_LN_005 Lean file in a package folder that no Lake target builds (--package)
+
+AP_LN_006 to AP_LN_008 need elaborated types and live in StatementCensus.lean.
 
 AuthorityEffect: None.
 """
@@ -14,8 +17,18 @@ import argparse
 import json
 import re
 import sys
+import tomllib
 from pathlib import Path
-from typing import Any, Dict, Iterable, List, Optional
+from typing import Any, Dict, Iterable, List, Optional, Set
+
+if __package__ in (None, ""):
+    # .../omega_engine/moscow/operads/skills/<skill>/scripts, or .../.claude/skills/<skill>/scripts
+    for _parent in Path(__file__).resolve().parents:
+        if (_parent / "omega_engine" / "moscow" / "operads" / "anti_pattern_hunter").is_dir():
+            sys.path.insert(0, str(_parent))
+            break
+
+from omega_engine.moscow.operads.anti_pattern_hunter import strip_lean_comments_by_line
 
 SKIP_DIRS = frozenset(
     {
@@ -50,29 +63,70 @@ def _walk(root: Path) -> Iterable[Path]:
 
 
 def _lean_code(text: str) -> List[tuple[int, str]]:
-    """Return (line_number, code) with line and block comments removed."""
-    rows: List[tuple[int, str]] = []
-    in_block = False
-    for number, line in enumerate(text.splitlines(), 1):
-        stripped = line.strip()
-        if in_block:
-            if "-/" in stripped:
-                in_block = False
-                code = stripped.split("-/", 1)[1]
-            else:
-                continue
-        elif "/-" in stripped:
-            if "-/" in stripped and stripped.find("-/") > stripped.find("/-"):
-                before = stripped[: stripped.find("/-")]
-                after = stripped[stripped.find("-/") + 2 :]
-                code = before + " " + after
-            else:
-                in_block = True
-                code = stripped[: stripped.find("/-")]
-        else:
-            code = stripped
-        rows.append((number, code.split("--", 1)[0].strip()))
-    return rows
+    """Return (line_number, code) with comments and string contents removed."""
+    return [
+        (number, code.strip())
+        for number, code in enumerate(strip_lean_comments_by_line(text.splitlines()), 1)
+    ]
+
+
+IMPORT = re.compile(r"^\s*(?:public\s+|private\s+|meta\s+)*import\s+(?:all\s+)?([^\s]+)")
+
+
+def _module_file(source: Path, module: str) -> Path:
+    parts = [quoted or plain for quoted, plain in re.findall(r"«([^»]*)»|([^.«»]+)", module)]
+    return source.joinpath(*parts[:-1], parts[-1] + ".lean")
+
+
+def unbuilt_files(package: Path) -> List[Path]:
+    """Lean files of `package` that no target of its lakefile, or of a child lakefile whose
+    `srcDir` is `package`, builds or imports, and that its README does not list as not built."""
+    package = package.resolve()
+    reached: Set[Path] = set()
+    queue: List[Path] = []
+    for config in [package / "lakefile.toml", *sorted(package.glob("*/lakefile.toml"))]:
+        if not config.is_file():
+            continue
+        data = tomllib.loads(config.read_text(encoding="utf-8"))
+        for kind, key in (("lean_lib", "roots"), ("lean_lib", "globs"), ("lean_exe", "root")):
+            for target in data.get(kind, []):
+                if (config.parent / target.get("srcDir", ".")).resolve() != package:
+                    continue
+                named = target.get(key, target.get("name", []) if key != "globs" else [])
+                for module in [named] if isinstance(named, str) else named:
+                    queue.append(_module_file(package, module))
+    while queue:
+        path = queue.pop()
+        if path in reached or not path.is_file():
+            continue
+        reached.add(path)
+        for _, code in _lean_code(path.read_text(encoding="utf-8", errors="replace")):
+            match = IMPORT.match(code)
+            if match:
+                queue.append(_module_file(package, match.group(1)))
+    readme = package / "README.md"
+    listed = ""
+    if readme.is_file():
+        section = re.split(r"^#+\s*Not built\b.*$", readme.read_text(encoding="utf-8"), flags=re.M | re.I)
+        listed = re.split(r"^#", section[1], flags=re.M)[0] if len(section) > 1 else ""
+    return sorted(
+        path for path in package.glob("*.lean")
+        if path not in reached and not re.search(rf"(?<![\w.]){re.escape(path.name)}(?!\w)", listed)
+    )
+
+
+def audit_package(package: Path) -> List[Dict[str, Any]]:
+    return [
+        {
+            "id": "AP_LN_005",
+            "file": path.as_posix(),
+            "line": 1,
+            "severity": "MAJOR",
+            "anti_pattern": "lean_file_outside_build_targets",
+            "repair": "Add the module to a Lake target, or list it under 'Not built' in the package README.",
+        }
+        for path in unbuilt_files(package)
+    ]
 
 
 def audit(root: Path) -> List[Dict[str, Any]]:
@@ -127,6 +181,11 @@ def audit(root: Path) -> List[Dict[str, Any]]:
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Lean 4 anti-pattern auditor")
     parser.add_argument("--path", default=".", help="File or directory to audit")
+    parser.add_argument(
+        "--package",
+        default=None,
+        help="Lake package folder: also report its Lean files that no target builds",
+    )
     parser.add_argument("--report-out", default=None, help="JSON receipt path")
     parser.add_argument(
         "--check",
@@ -139,6 +198,12 @@ def main(argv: Optional[List[str]] = None) -> int:
         print(f"Target path does not exist: {target}", file=sys.stderr)
         return 2
     findings = audit(target)
+    if args.package:
+        package = Path(args.package)
+        if not (package / "lakefile.toml").is_file():
+            print(f"No lakefile.toml in {package}", file=sys.stderr)
+            return 2
+        findings += audit_package(package)
     payload = {
         "authority_effect": "None",
         "audited_path": str(target),
@@ -150,6 +215,9 @@ def main(argv: Optional[List[str]] = None) -> int:
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     print(f"Lean 4 anti-pattern findings: {len(findings)}")
+    if args.package:
+        for row in findings:
+            print(f"{row['id']} {row['file']}:{row['line']}")
     if args.check and findings:
         return 1
     return 0

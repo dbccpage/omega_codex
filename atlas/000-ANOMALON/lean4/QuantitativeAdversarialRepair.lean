@@ -1094,6 +1094,33 @@ theorem optAdvStrategy_spec {X : Type u} {Act : Type v} [DecidableEq X]
   rw [← hsup] at hle
   exact ⟨p, hp, hpick, hle⟩
 
+/-- A finished play against `optAdvStrategy`: any admissible actions by the Repairer, the
+    stated adversary's reply after each, and an end in `Goal`. The index is the total cost. -/
+inductive AdvPlay {X : Type u} {Act : Type v} (G : ProtectedGame X Act)
+    [DecidablePred G.Prot] [DecidablePred G.Goal] (states : List X) : X → ℕ → Prop
+  | done {x : X} (hp : G.Prot x) (hg : G.Goal x) : AdvPlay G states x 0
+  | step {x y : X} {a : Act} {c k : ℕ} (hadm : AdmissibleAction G x a)
+      (hreply : optAdvStrategy G states x a = some (y, c)) (rest : AdvPlay G states y k) :
+      AdvPlay G states x (c + k)
+
+/-- The adversary's side of the value: whatever the Repairer does, a play against
+    `optAdvStrategy` that reaches `Goal` costs at least `minimaxVal`. With
+    `optPosStrategy_wins_optimal` both sides have a positional strategy for the same number. -/
+theorem optAdvStrategy_forces_value {X : Type u} {Act : Type v} [DecidableEq X]
+    (states : List X) (hstates : ∀ x, x ∈ states)
+    (G : ProtectedGame X Act) [DecidablePred G.Prot] [DecidablePred G.Goal]
+    {x : X} {k : ℕ} (play : AdvPlay G states x k) :
+    minimaxVal G states x ≤ (k : WithTop ℕ) := by
+  induction play with
+  | done hp hg => exact le_of_eq (minimaxVal_of_goal states hstates G hp hg)
+  | @step x y a c k hadm hreply _ ih =>
+    obtain ⟨p, _, hpick, hle⟩ := optAdvStrategy_spec states hstates G hadm
+    rw [hreply] at hpick
+    obtain rfl : (y, c) = p := Option.some.inj hpick
+    calc minimaxVal G states x ≤ minimaxVal G states y + (c : WithTop ℕ) := hle
+      _ ≤ (k : WithTop ℕ) + (c : WithTop ℕ) := add_le_add_left ih _
+      _ = ((c + k : ℕ) : WithTop ℕ) := by rw [Nat.cast_add, add_comm]
+
 /-- Unreachability trapping property of `optAdvStrategy`: from any unreachable state
     (`minimaxVal = ⊤`), every admissible Repairer action is answered by `optAdvStrategy`
     with an outcome that ALSO has `minimaxVal = ⊤` (hence never enters `Goal`). -/
@@ -1388,6 +1415,7 @@ end QuantitativeAdversarialRepair
 #print axioms QuantitativeAdversarialRepair.optPosStrategy_spec
 #print axioms QuantitativeAdversarialRepair.optPosStrategy_wins_optimal
 #print axioms QuantitativeAdversarialRepair.optAdvStrategy_spec
+#print axioms QuantitativeAdversarialRepair.optAdvStrategy_forces_value
 #print axioms QuantitativeAdversarialRepair.optAdvStrategy_traps_unreachable
 #print axioms QuantitativeAdversarialRepair.matching_certificates_certify_minimax
 #print axioms QuantitativeAdversarialRepair.minimax_reachability_duality
