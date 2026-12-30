@@ -36,8 +36,8 @@ monotonicity, obstructions both require and forbid ([ANM-010](paper_claim_ledger
 obstruction picture under score errors has a sharp radius ([ANM-123](paper_claim_ledger.md#anm-123)). Failures
 carry certificates ([ANM-057](paper_claim_ledger.md#anm-057), [ANM-058](paper_claim_ledger.md#anm-058)). Hitting every obstruction of a goal that leaves out the protected
 states does not give a repair that keeps them ([ANM-066](paper_claim_ledger.md#anm-066), [ANM-064](paper_claim_ledger.md#anm-064), [ANM-065](paper_claim_ledger.md#anm-065)), and order of application
-matters ([ANM-067](paper_claim_ledger.md#anm-067)). For reachability a new capability only removes obstructions. A goal that is
-not monotone can lose a success by gaining one ([ANM-066](paper_claim_ledger.md#anm-066)). Every finite obstruction family is realized by a smallest
+matters ([ANM-067](paper_claim_ledger.md#anm-067)). For reachability every obstruction after a new
+capability was one before, but a different one can become minimal. A goal that is not monotone can lose a success by gaining one ([ANM-066](paper_claim_ledger.md#anm-066)). Every finite obstruction family is realized by a smallest
 assignment space ([ANM-062](paper_claim_ledger.md#anm-062), [ANM-063](paper_claim_ledger.md#anm-063)).
 
 ## 3. Paths and games
@@ -98,9 +98,12 @@ result, and none stands in for the next.
 | Acquire at least cost | A search by counterexample over a listed finite menu ([ANM-007](paper_claim_ledger.md#anm-007)) | An operation that is not on the menu |
 | Keep going | A bound when the facts to learn are finite and fixed ([ANM-023](paper_claim_ledger.md#anm-023)) | Any bound once repair changes the menu, the states or the demand |
 
-The missing implication is from "every listed obstruction is hit" to "a repair exists that keeps what is
-protected, in an order that runs". It holds when each obstruction is stated for the protected goal. It is
-open when the goal is stated without protection and only its obstructions are given.
+**Hitting the obstructions of an unprotected goal does not give a protected repair.** This implication is
+refuted. In a system with three states, a capability set hits every obstruction of the unprotected goal and
+reaches the target only through the forbidden state, and no other set does better ([ANM-066](paper_claim_ledger.md#anm-066)).
+The implication holds when each obstruction is stated for the protected goal, which also survives additions.
+What stays open is a condition on obstructions and forbidden sets under which one set can hit the first and
+avoid the second ([target 031](docs/campaign_029_043.md#031--repairs-that-must-hit-some-sets-and-avoid-others)).
 
 ## 8. Carrying a correction
 

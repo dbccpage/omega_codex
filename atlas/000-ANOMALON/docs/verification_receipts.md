@@ -251,3 +251,18 @@ Lean 4.35.0, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`, and Mathlib v4.3
 | `pytest` on the scanner, statement shape, roster and catalogue tests | 0 | 32 passed |
 
 The build results of Receipts 1 to 6 are kept as recorded. The [audit](audit_001.md) has the census and the AlephIR runs.
+
+## Receipt 8. Corrections from the review of audit 001
+
+Same toolchain, 2026-12-30, after two theorems and one definition were added to `AuditRepairs.lean`.
+
+| Command | Exit | Result |
+|---|---:|---|
+| `lake build` in `lean4` | 0 | 60 jobs; the two new theorems use only `propext` and `Quot.sound` |
+| `lake env lean AxiomAudit.lean` | 0 | 370 declarations, no `sorryAx` |
+| `lake env lean CheckClaims.lean`, `CheckDuplicates.lean` | 0 | no errors |
+| `StatementCensus.lean` on the core modules | 1 | the same six declarations as in Receipt 7 |
+| `lean4_anti_pattern_auditor.py --package --check` on `lean4` and `lean4/mathlib` | 0 | no findings |
+| `pytest` on the scanner, statement shape, roster and catalogue tests | 0 | 48 passed |
+
+`lean4/mathlib` was not rebuilt, since it does not import `AuditRepairs.lean`.

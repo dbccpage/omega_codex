@@ -124,8 +124,8 @@ MAJOR, missing hypothesis. Class before: `PARTIAL`.
 
 MAJOR, false in part. Class before: `REFUTED`.
 
-- **Evidence.** For reachability, a new edge keeps every old path, so minimal obstructions can only disappear (`reachability_obstructions_only_shrink`). The cited theorem changes the goal between its two halves.
-- **Consequence.** "A new capability can create a new obstruction" is false for the monotone goals of section 2.
+- **Evidence.** For reachability, every negative obstruction after a new edge was already one before it (`reachability_obstructions_only_shrink`). Minimality can change: with no edges `{s}` is minimal, and after the edge from s to u the minimal one is `{s, u}` (`minimal_obstruction_can_be_new`). The cited theorem changes the goal between its two halves.
+- **Consequence.** "A new capability can create a new obstruction" is false for reachability when every obstruction counts, and true when only minimal ones are listed.
 - **Repair.** Sentence corrected. `nonmonotone_goal_new_obstruction` shows where the effect is real.
 - **Verification.** Compiles, standard axioms.
 - **Limitation.** The exact class of goals with the effect is target 030.
@@ -357,7 +357,7 @@ MINOR, citations missing. Class before: `PARTIAL`.
 - **Evidence.** Declarations that carry half of each sentence were not cited.
 - **Consequence.** The ledger under-reported its own evidence.
 - **Repair.** Citations added.
-- **Verification.** All 472 cited names resolve in the compiled environment.
+- **Verification.** All 474 cited names resolve in the compiled environment.
 - **Limitation.** None known.
 
 ### <a id="aud-029"></a>AUD-029 · anti_skill_catalog.v1.json
@@ -404,13 +404,13 @@ MINOR, wording disagrees with the paper. Class before: `PARTIAL`.
 
 - **Builds from source.** `lake build` in `lean4`: exit 0, 60 jobs. `lake build` in `lean4/mathlib`: exit 0, 9072 jobs.
   Mathlib itself came from its own build cache.
-- **Census of the compiled environment.** 4,140 declarations: 2,147 theorems, 1,861 definitions, 72 structures,
+- **Census of the compiled environment.** 4,143 declarations: 2,149 theorems, 1,862 definitions, 72 structures,
   60 inductive types. No `axiom` or `opaque` declaration, no `sorryAx`.
-- **Axioms of the theorems.** 486 use none, 660 use only `propext` or `Quot.sound`, 1,001 use `Classical.choice`. No other axiom.
-- **All 472 cited names** resolve. The table gives type, axioms and the project modules each one depends on.
+- **Axioms of the theorems.** 486 use none, 662 use only `propext` or `Quot.sound`, 1,001 use `Classical.choice`. No other axiom.
+- **All 474 cited names** resolve. The table gives type, axioms and the project modules each one depends on.
 - **Statement checks.** `StatementCensus.lean` flags six declarations, all described in AUD-001, AUD-006 and AUD-007. They stay as records.
 
-The number of theorems is not a measure of progress. 49 of them were added by this audit.
+The number of theorems is not a measure of progress. 51 of them were added by this audit.
 
 ## Coherence
 
@@ -426,15 +426,16 @@ How the parts relate, by strength of the relation.
 | Independent | Energy certificates (ANM-057), correlation tables (ANM-099, 124), false discovery (ANM-045) |
 
 No two definitions were found to contradict each other. Section 7 of the [paper](../paper.md) lists what each step from a
-failure to a repair rests on. The missing implication: from hitting every obstruction of an unprotected goal to a repair that
-keeps protected states. Target 031 asks for it.
+failure to a repair rests on. Hitting every obstruction of an unprotected goal does not give a repair that keeps protected
+states: `hitting_unprotected_obstructions_gives_no_protected_repair` refutes it. Target 031 asks for a condition under which
+both are possible.
 
 | Question of the request | What the corpus has | What is missing |
 |---|---|---|
 | Is each failure certified? | Yes when any subset may be a witness (ANM-011, 014, 057) | A fixed witness language: 029 |
 | Transport of obstructions | Quotients can erase them (ANM-063, 094). Lifts need reflection (ANM-018) | - |
 | Does no obstruction give a repair? | For upward closed goals (ANM-005) | Protection: 031. Greedy steps: 041 |
-| Can acquisition create obstructions? | Not for monotone goals (AUD-005) | How often, for others: 030 |
+| Can acquisition create obstructions? | For reachability none is new, but another can become minimal (AUD-005) | How often, for others: 030 |
 | Repair that changes its own rules | Fixed finite facts only (ANM-023) | 032 |
 | Beyond pairs | Acyclic covers (ANM-037, 093). Infinite families (ANM-121) | 033, 034 |
 | Verified parts, verified whole | In an order (ANM-022, 067) | Loops: 035 |

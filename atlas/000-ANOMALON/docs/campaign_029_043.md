@@ -334,14 +334,14 @@ for the combined system. Do not restrict to B empty.
 Return Lean only.
 ```
 
-**Value:** This is the implication that the audit found absent. Without it, "remove the obstruction" is a theorem about goals with nothing to protect.
+**Value:** The general implication is refuted. Without a condition that restores it, "remove the obstruction" is a theorem about goals with nothing to protect.
 
 <details><summary>Missing-result certificate</summary>
 
 1. **Question.** Find exact certificates for the absence of a repair that meets every obstruction and contains no forbidden combination.
-2. **Source.** Missing implication named in section 7: from "every obstruction is hit" to "a repair that keeps what is protected".
+2. **Source.** Section 7: "every obstruction is hit" does not imply "a repair keeps what is protected". The condition under which both are possible is open.
 3. **Supporting results.** The ones under 4.
-4. **Closest in Anomalon.** ANM-005 (B empty), ANM-008 (convex goals), `hitting_set_not_admissible_repair` (a countermodel).
+4. **Closest in Anomalon.** ANM-005 (B empty), ANM-008 (convex goals), `hitting_set_not_admissible_repair` and `hitting_unprotected_obstructions_gives_no_protected_repair` (countermodels).
 5. **Closest in Aleph.** `obstruction_does_not_imply_repair` is a finite witness of the same gap.
 6. **Closest in Apeiron.** None.
 7. **Mathlib v4.35.0.** Hall's theorem in `Combinatorics.Hall`. No two-colouring of hypergraphs and no 2-satisfiability procedure found.
@@ -1340,7 +1340,7 @@ Return Lean only.
 | Order | Target | Reason |
 |---:|---|---|
 | 1 | [039](#039--learning-the-weakest-sound-law-from-refutations) Learning the weakest sound law from refutations | The open question of section 8 |
-| 2 | [031](#031--repairs-that-must-hit-some-sets-and-avoid-others) Repairs that must hit some sets and avoid others | The missing implication of section 7 |
+| 2 | [031](#031--repairs-that-must-hit-some-sets-and-avoid-others) Repairs that must hit some sets and avoid others | The condition left open in section 7 |
 | 3 | [029](#029--invariants-drawn-from-a-fixed-language) Invariants drawn from a fixed language | What a missing certificate means |
 | 4 | [032](#032--termination-when-repair-changes-its-own-measure) Termination when repair changes its own measure | The first result about self-changing systems |
 | 5 | [033](#033--how-many-pieces-must-agree-before-all-do) How many pieces must agree before all do | Fixes the size of joint checks |
@@ -1380,7 +1380,7 @@ theorem type is compared with the target. Run `StatementCensus.lean` on it, then
 
 ## 6. How the targets were chosen
 
-**Searched.** The 4,140 declarations of Anomalon by type, the ledgers and Lean of Apeiron, the Lean text of
+**Searched.** The 4,143 declarations of Anomalon by type, the ledgers and Lean of Apeiron, the Lean text of
 `fm/lean`, and Mathlib v4.35.0. AlephIR exported 6,992 Anomalon, 16,151 Aleph and 78 Apeiron records. It has no query by
 goal, so its records were searched by declared name, and by statement shape for pairs that already exist.
 A search that finds nothing does not show that a result is new. Item 13 of each certificate says what is left open.

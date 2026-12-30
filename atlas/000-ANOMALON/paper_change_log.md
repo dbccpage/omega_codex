@@ -21,6 +21,11 @@ package in [lean4/mathlib](lean4/mathlib). Six fragments cannot be recovered.
 **Added.** ANM-121 to ANM-125. A table in section 7 of what each step from a failure to a repair rests on.
 [Fifteen prompts](docs/campaign_029_043.md), targets 029 to 043.
 
+**Corrected in review.** Section 7 called an implication open that this project refutes: hitting every
+obstruction of an unprotected goal does not give a protected repair. The new theorem
+`hitting_unprotected_obstructions_gives_no_protected_repair` states it for every capability set. ANM-066 said that
+new capabilities only remove obstructions. Minimality can change, as `minimal_obstruction_can_be_new` shows.
+
 **Not changed.** `dag/derivation_dag.json` has no Anomalon nodes, so no DAG status depends on these corrections.
 
 ## 1.7 (2026-12-30)

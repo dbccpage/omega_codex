@@ -153,8 +153,8 @@ theorem necessary_without_obstruction :
 
 /-! ## ANM-066: added capabilities and new obstructions
 
-For reachability a new transition never creates an obstruction: every obstruction afterwards was
-one before. A new obstruction needs a goal that is not monotone. -/
+For reachability every obstruction after a new transition was one before. The least obstruction can
+still change: a set that was not minimal becomes minimal when a smaller one stops being closed. -/
 
 open GeneralRepairAndGames in
 theorem reachability_obstructions_only_shrink {X A : Type} {E0 : X → X → Prop}
@@ -164,6 +164,112 @@ theorem reachability_obstructions_only_shrink {X A : Type} {E0 : X → X → Pro
     NegativeObstruction (EnabledTransition E0 Ecap B) P T s I :=
   ⟨⟨h.1.1, fun x y hx hy he => h.1.2 x y hx hy (he.elim Or.inl fun ⟨a, ha, hs⟩ =>
     Or.inr ⟨a, hBC a ha, hs⟩)⟩, h.2⟩
+
+open GeneralRepairAndGames in
+/-- An obstruction that contains no smaller obstruction. -/
+def MinimalNegativeObstruction {X : Type} (E : X → X → Prop) (P T : InfiniteFixedPoints.Set X)
+    (s : X) (I : InfiniteFixedPoints.Set X) : Prop :=
+  NegativeObstruction E P T s I ∧
+    ∀ J, NegativeObstruction E P T s J → (∀ x, J x → I x) → ∀ x, I x → J x
+
+/-- States `s = 0`, `u = 1` and a separate target 2. With no edges `{s}` is minimal and `{s, u}` is
+not. After the edge `s → u` the set `{s, u}` is minimal. -/
+theorem minimal_obstruction_can_be_new :
+    let E : Fin 3 → Fin 3 → Prop := fun _ _ => False
+    let E' : Fin 3 → Fin 3 → Prop := fun x y => x = 0 ∧ y = 1
+    let P : InfiniteFixedPoints.Set (Fin 3) := fun _ => True
+    let T : InfiniteFixedPoints.Set (Fin 3) := fun x => x = 2
+    let I : InfiniteFixedPoints.Set (Fin 3) := fun x => x = 0 ∨ x = 1
+    MinimalNegativeObstruction E P T 0 (fun x => x = 0) ∧
+      ¬ MinimalNegativeObstruction E P T 0 I ∧ MinimalNegativeObstruction E' P T 0 I := by
+  intro E E' P T I
+  have h0 : GeneralRepairAndGames.NegativeObstruction E P T 0 (fun x => x = 0) :=
+    ⟨⟨fun _ _ => trivial, fun _ _ _ _ h => h.elim⟩, rfl, fun t ht h => by
+      have : (0 : Fin 3) = 2 := ht.symm.trans h
+      exact absurd this (by decide)⟩
+  refine ⟨⟨h0, fun J hJ _ x hx => hx ▸ hJ.2.1⟩, fun h => ?_, ⟨⟨⟨fun _ _ => trivial, ?_⟩, Or.inl rfl, ?_⟩, ?_⟩⟩
+  · exact absurd (h.2 _ h0 (fun _ hx => Or.inl hx) 1 (Or.inr rfl)) (by decide)
+  · exact fun _ _ _ _ h => Or.inr h.2
+  · intro t ht h
+    rcases ht with rfl | rfl <;> exact absurd h (by decide)
+  · intro J hJ _ x hx
+    rcases hx with rfl | rfl
+    · exact hJ.2.1
+    · exact hJ.1.2 0 1 hJ.2.1 trivial ⟨rfl, rfl⟩
+
+/-- The system of `hitting_set_not_admissible_repair`, for every capability set. The only minimal
+obstruction of the unprotected goal is `{0}`, so a set that contains 0 hits them all and reaches the
+target. No capability set reaches it without passing the forbidden state 1. -/
+theorem hitting_unprotected_obstructions_gives_no_protected_repair :
+    let Ecap : Fin 2 → Fin 3 → Fin 3 → Prop := fun a x y =>
+      (a.val = 0 ∧ x.val = 0 ∧ y.val = 1) ∨ (a.val = 0 ∧ x.val = 1 ∧ y.val = 2)
+    let R : BitSet 2 → Fin 3 → Fin 3 → Prop := fun B =>
+      GeneralRepairAndGames.EnabledTransition (fun _ _ => False) Ecap (fun a => B a = true)
+    let T : InfiniteFixedPoints.Set (Fin 3) := fun x => x.val = 2
+    let F : BitSet 2 → Prop := fun B => GeneralRepairAndGames.ProtectedRepair (R B) (fun _ => True) T 0
+    (∀ B, F B ↔ B 0 = true) ∧ (∀ e, Obstructions F e ↔ e = singleton 0) ∧
+      ∀ B, ¬ GeneralRepairAndGames.ProtectedRepair (R B) (fun x => x.val ≠ 1) T 0 := by
+  intro Ecap R T F
+  have stay : ∀ (B : BitSet 2) (P : InfiniteFixedPoints.Set (Fin 3)), (B 0 = true → ¬ P 1) →
+      ∀ x y, GeneralRepairAndGames.ProtectedPath (R B) P x y → x = 0 → y = 0 := by
+    intro B P hB x y h
+    induction h with
+    | refl _ => exact id
+    | @tail y z _ he _ hz ih =>
+      intro hx
+      obtain rfl := ih hx
+      rcases he with h | ⟨a, ha, ⟨ha0, -, hz1⟩ | ⟨-, h, -⟩⟩
+      · exact h.elim
+      · have ea : a = 0 := Fin.ext ha0
+        have ez : z = 1 := Fin.ext hz1
+        exact absurd (ez ▸ hz) (hB (ea ▸ ha))
+      · exact absurd h (by decide)
+  have hF : ∀ B, F B ↔ B 0 = true := by
+    refine fun B => ⟨fun ⟨t, ht, hp⟩ => ?_, fun h => ⟨2, rfl, .tail (y := 1) (.tail (.refl trivial)
+      (.inr ⟨0, h, .inl ⟨rfl, rfl, rfl⟩⟩) trivial trivial)
+      (.inr ⟨0, h, .inr ⟨rfl, rfl, rfl⟩⟩) trivial trivial⟩⟩
+    cases hB : B 0 with
+    | true => rfl
+    | false =>
+      have : t = 0 := stay B _ (fun h => by simp [hB] at h) 0 t hp rfl
+      subst this
+      exact absurd ht (by decide)
+  refine ⟨hF, fun e => ⟨?_, ?_⟩, fun B ⟨t, ht, hp⟩ => ?_⟩
+  · rintro ⟨M, ⟨hM, hmax⟩, rfl⟩
+    have h0 : M 0 = false := by simpa using fun h => hM ((hF M).mpr h)
+    have h1 : M 1 = true := by
+      cases h1 : M 1 with
+      | true => rfl
+      | false =>
+        have hs : ssubset M (singleton 1) := by
+          refine ⟨fun i hi => ?_, fun e => ?_⟩
+          · rcases i with ⟨_ | _ | i, hi'⟩
+            · exact absurd (h0.symm.trans hi) (by decide)
+            · exact absurd (h1.symm.trans hi) (by decide)
+            · omega
+          · exact absurd (h1.symm.trans (congrFun e 1)) (by decide)
+        exact absurd ((hF _).mp (hmax _ hs)) (by decide)
+    funext i
+    rcases i with ⟨_ | _ | i, hi⟩
+    · change (!M 0) = _; rw [h0]; rfl
+    · change (!M 1) = _; rw [h1]; rfl
+    · omega
+  · rintro rfl
+    refine ⟨compl (singleton 0), ⟨fun h => absurd ((hF _).mp h) (by decide), fun A hA => ?_⟩, ?_⟩
+    · refine (hF A).mpr ?_
+      cases h0 : A 0 with
+      | true => rfl
+      | false =>
+        refine absurd ?_ hA.2
+        funext i
+        rcases i with ⟨_ | _ | i, hi⟩
+        · exact h0.symm
+        · exact (hA.1 1 (by decide)).symm
+        · omega
+    · funext i; simp [compl]
+  · have : t = 0 := stay B _ (fun _ h => h rfl) 0 t hp rfl
+    subst this
+    exact absurd ht (by decide)
 
 /-- Capability 0 is required and capability 1 forbidden: adding 1 to a feasible set breaks it. -/
 theorem nonmonotone_goal_new_obstruction :
@@ -500,6 +606,8 @@ end AnomalonV000.AuditRepairs
 #print axioms AnomalonV000.AuditRepairs.necessary_iff_obstruction
 #print axioms AnomalonV000.AuditRepairs.necessary_without_obstruction
 #print axioms AnomalonV000.AuditRepairs.reachability_obstructions_only_shrink
+#print axioms AnomalonV000.AuditRepairs.minimal_obstruction_can_be_new
+#print axioms AnomalonV000.AuditRepairs.hitting_unprotected_obstructions_gives_no_protected_repair
 #print axioms AnomalonV000.AuditRepairs.nonmonotone_goal_new_obstruction
 #print axioms AnomalonV000.AuditRepairs.Trace.source
 #print axioms AnomalonV000.AuditRepairs.Trace.target
