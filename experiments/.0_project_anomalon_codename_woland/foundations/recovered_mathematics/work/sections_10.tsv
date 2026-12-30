@@ -1,0 +1,182 @@
+foundations_v4.md	1	5	no-math	
+foundations_v4.md	6	29	no-math	
+foundations_v4.md	30	56	correction	C10-001,C10-003,C10-014
+foundations_v4.md	57	90	math	C10-001
+foundations_v4.md	91	150	math	C10-002
+foundations_v4.md	151	182	correction	C10-003
+foundations_v4.md	183	225	math	C10-004
+foundations_v4.md	226	259	countermodel	C10-005
+foundations_v4.md	260	287	math	C10-006
+foundations_v4.md	288	305	no-math	
+foundations_v4.md	306	358	math	C10-007
+foundations_v4.md	359	380	correction	C10-008
+foundations_v4.md	381	424	math	C10-009
+foundations_v4.md	425	460	refuted	C10-010
+foundations_v4.md	461	502	correction	C10-011
+foundations_v4.md	503	515	refuted	C10-012
+foundations_v4.md	516	547	math	C10-013
+foundations_v4.md	548	568	correction	C10-014
+foundations_v4.md	569	629	no-math	
+foundations_v4.md	630	675	philosophy	C10-015
+foundations_v4.md	676	717	math	C10-015
+foundations_v4.md	718	769	math	C10-016,C10-017
+foundations_v4.md	770	786	no-math	
+foundations_v4.md	787	838	countermodel	C10-018
+foundations_v4.md	839	857	no-math	
+foundations_v4.md	858	933	prompt-only	
+foundations_v4.md	934	989	duplicate	
+foundations_v4.md	990	1208	prompt-only	
+foundations_v4.md	1209	1239	math	C10-019
+foundations_v4.md	1240	1628	prompt-only	
+foundations_v4.md	1629	1663	open	C10-073
+foundations_v4.md	1664	1701	no-math	
+foundations_v4.md	1702	1715	correction	C10-020
+foundations_v4.md	1716	1733	duplicate	
+foundations_v4.md	1734	1749	math	C10-021
+foundations_v4.md	1750	1762	math	C10-022
+foundations_v4.md	1763	1783	math	C10-023
+foundations_v4.md	1784	1807	math	C10-024,C10-025
+foundations_v4.md	1808	1829	math	C10-026
+foundations_v4.md	1830	1845	math	C10-027
+foundations_v4.md	1846	1857	math	C10-028
+foundations_v4.md	1858	1881	math	C10-029,C10-030
+foundations_v4.md	1882	1891	math	C10-031
+foundations_v4.md	1892	1917	math	C10-032,C10-033,C10-034
+foundations_v4.md	1918	1936	external	
+foundations_v4.md	1937	1955	philosophy	C10-035
+foundations_v4.md	1956	1981	countermodel	C10-018,C10-026,C10-027
+foundations_v4.md	1982	1994	duplicate	
+foundations_v4.md	1995	2022	no-math	
+foundations_v4.md	2023	2165	no-math	
+foundations_v4.md	2166	2196	open	C10-073
+foundations_v4.md	2197	2223	no-math	
+foundations_v4.md	2224	2244	correction	C10-021,C10-022,C10-023,C10-024,C10-025,C10-026
+foundations_v4.md	2245	2302	math	C10-036
+foundations_v4.md	2303	2394	math	C10-037,C10-038
+foundations_v4.md	2395	2475	correction	C10-039
+foundations_v4.md	2476	2513	countermodel	C10-040
+foundations_v4.md	2514	2606	correction	C10-041,C10-042
+foundations_v4.md	2607	2664	math	C10-043
+foundations_v4.md	2665	2702	math	C10-044
+foundations_v4.md	2703	2766	correction	C10-045
+foundations_v4.md	2767	2818	math	C10-046
+foundations_v4.md	2819	2958	correction	C10-047
+foundations_v4.md	2959	3034	countermodel	C10-048
+foundations_v4.md	3035	3123	math	C10-049
+foundations_v4.md	3124	3163	correction	C10-050
+foundations_v4.md	3164	3188	correction	C10-051
+foundations_v4.md	3189	3253	math	C10-052
+foundations_v4.md	3254	3319	philosophy	
+foundations_v4.md	3320	3369	prompt-only	
+foundations_v4.md	3370	3503	duplicate	
+foundations_v4.md	3504	4054	prompt-only	
+foundations_v4.md	4055	4080	philosophy	
+foundations_v4.md	4081	4117	no-math	
+foundations_v4.md	4118	4138	correction	C10-036,C10-037,C10-039,C10-040,C10-041,C10-042,C10-049,C10-050,C10-052
+foundations_v4.md	4139	4160	math	C10-053,C10-054
+foundations_v4.md	4161	4177	math	C10-055
+foundations_v4.md	4178	4195	math	C10-056
+foundations_v4.md	4196	4208	math	C10-057
+foundations_v4.md	4209	4240	math	C10-058
+foundations_v4.md	4241	4260	math	C10-059
+foundations_v4.md	4261	4277	math	C10-060
+foundations_v4.md	4278	4298	math	C10-061
+foundations_v4.md	4299	4311	math	C10-062
+foundations_v4.md	4312	4322	math	C10-063
+foundations_v4.md	4323	4337	math	C10-064
+foundations_v4.md	4338	4362	countermodel	C10-037,C10-053,C10-054,C10-055,C10-057,C10-058
+foundations_v4.md	4363	4383	math	C10-065,C10-066
+foundations_v4.md	4384	4409	no-math	
+foundations_v4.md	4410	4653	no-math	
+foundations_v4.md	4654	4682	open	C10-074
+foundations_v4.md	4683	4709	no-math	
+foundations_v4.md	4710	4726	correction	C10-067,C10-069,C10-070,C10-071,C10-072
+foundations_v4.md	4727	4747	math	C10-075
+foundations_v4.md	4748	4762	math	C10-076
+foundations_v4.md	4763	4774	math	C10-077
+foundations_v4.md	4775	4790	refuted	C10-078,C10-079
+foundations_v4.md	4791	4810	math	C10-080
+foundations_v4.md	4811	4820	math	C10-081,C10-082
+foundations_v4.md	4821	4840	math	C10-083,C10-084,C10-085,C10-086
+foundations_v4.md	4841	4850	math	C10-087,C10-088
+foundations_v4.md	4851	4885	external	C10-089
+foundations_v4.md	4886	4915	countermodel	C10-090
+foundations_v4.md	4916	4957	duplicate	
+foundations_v4.md	4958	4992	no-math	
+foundations_v4.md	4993	5001	math	C10-068
+foundations_v4.md	5002	5178	no-math	
+foundations_v4.md	5179	5207	open	C10-142
+foundations_v4.md	5208	5254	correction	C10-091,C10-092,C10-093,C10-094
+foundations_v4.md	5255	5329	correction	C10-091
+foundations_v4.md	5330	5383	correction	C10-092
+foundations_v4.md	5384	5425	correction	C10-093
+foundations_v4.md	5426	5527	correction	C10-094
+foundations_v4.md	5528	5587	countermodel	C10-095
+foundations_v4.md	5588	5639	math	C10-080
+foundations_v4.md	5640	5684	correction	C10-096
+foundations_v4.md	5685	5758	correction	C10-097
+foundations_v4.md	5759	5771	correction	C10-080,C10-083,C10-085
+foundations_v4.md	5772	5798	external	
+foundations_v4.md	5799	5883	math	C10-098
+foundations_v4.md	5884	5924	math	C10-099
+foundations_v4.md	5925	5966	math	C10-100
+foundations_v4.md	5967	6022	countermodel	C10-101
+foundations_v4.md	6023	6101	refuted	C10-102
+foundations_v4.md	6102	6182	math	C10-103
+foundations_v4.md	6183	6224	math	C10-104
+foundations_v4.md	6225	6269	countermodel	C10-105
+foundations_v4.md	6270	6293	no-math	
+foundations_v4.md	6294	6333	prompt-only	
+foundations_v4.md	6334	6379	duplicate	
+foundations_v4.md	6380	6919	prompt-only	
+foundations_v4.md	6920	6941	philosophy	
+foundations_v4.md	6942	6961	no-math	
+foundations_v4.md	6962	7007	external	C10-106
+foundations_v4.md	7008	7019	correction	C10-106
+foundations_v4.md	7020	7034	external	C10-106
+foundations_v4.md	7035	7053	math	C10-107
+foundations_v4.md	7054	7065	math	C10-108
+foundations_v4.md	7066	7078	math	C10-109
+foundations_v4.md	7079	7104	correction	C10-110
+foundations_v4.md	7105	7113	math	C10-111
+foundations_v4.md	7114	7123	math	C10-112
+foundations_v4.md	7124	7132	math	C10-113
+foundations_v4.md	7133	7148	math	C10-114
+foundations_v4.md	7149	7161	countermodel	C10-115
+foundations_v4.md	7162	7179	no-math	
+foundations_v4.md	7180	7206	countermodel	C10-116
+foundations_v4.md	7207	7236	duplicate	
+foundations_v4.md	7237	7549	no-math	
+foundations_v4.md	7550	7577	open	C10-117
+foundations_v4.md	7578	7787	no-math	
+foundations_v4.md	7788	7809	correction	C10-118,C10-119,C10-120
+foundations_v4.md	7810	7835	math	C10-121
+foundations_v4.md	7836	7849	math	C10-122
+foundations_v4.md	7850	7861	math	C10-123
+foundations_v4.md	7862	7882	math	C10-124
+foundations_v4.md	7883	7892	math	C10-125
+foundations_v4.md	7893	7912	math	C10-126,C10-127
+foundations_v4.md	7913	7928	math	C10-128
+foundations_v4.md	7929	7945	no-math	
+foundations_v4.md	7946	7963	duplicate	
+foundations_v4.md	7964	7991	countermodel	C10-129
+foundations_v4.md	7992	8034	no-math	
+foundations_v4.md	8035	8049	open	C10-130
+foundations_v4.md	8050	8094	no-math	
+foundations_v4.md	8095	8112	correction	C10-121,C10-122,C10-123,C10-124,C10-126,C10-127,C10-131
+foundations_v4.md	8113	8200	math	C10-131
+foundations_v4.md	8201	8273	math	C10-132
+foundations_v4.md	8274	8366	math	C10-133
+foundations_v4.md	8367	8472	math	C10-134
+foundations_v4.md	8473	8544	math	C10-135
+foundations_v4.md	8545	8591	countermodel	C10-136
+foundations_v4.md	8592	8702	math	C10-137
+foundations_v4.md	8703	8790	math	C10-138
+foundations_v4.md	8791	8837	math	C10-127
+foundations_v4.md	8838	8893	math	C10-139
+foundations_v4.md	8894	8949	philosophy	
+foundations_v4.md	8950	9008	no-math	
+foundations_v4.md	9009	9197	prompt-only	
+foundations_v4.md	9198	9232	open	C10-140,C10-141
+foundations_v4.md	9233	9573	prompt-only	
+foundations_v4.md	9574	9600	no-math	

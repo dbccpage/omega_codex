@@ -1,0 +1,57 @@
+convergence_001.md	1	399	prompt-only	
+convergence_001.md	400	422	math	
+convergence_001.md	423	464	math	C15-001,C15-002,C15-003,C15-004,C15-006,C15-007,C15-008,C15-009
+convergence_001.md	465	517	math	C15-010,C15-011,C15-012,C15-013,C15-014,C15-016,C15-017
+convergence_001.md	518	553	math	C15-018,C15-019,C15-020
+convergence_001.md	554	581	math	C15-021,C15-022,C15-023,C15-024
+convergence_001.md	582	612	countermodel	C15-027,C15-028,C15-029
+convergence_001.md	613	649	math	C15-030,C15-031
+convergence_001.md	650	660	duplicate	
+convergence_001.md	661	676	math	C15-032,C15-033
+convergence_001.md	677	691	open	
+convergence_001.md	692	699	open	C15-034
+convergence_001.md	700	739	correction	
+convergence_001.md	740	997	duplicate	C15-036
+convergence_001.md	998	1084	correction	C15-015,C15-025,C15-026
+convergence_001.md	1085	1119	countermodel	C15-035
+convergence_001.md	1120	1427	prompt-only	
+convergence_001.md	1428	1470	duplicate	
+convergence_001.md	1471	1518	math	C15-037,C15-039,C15-040,C15-041,C15-042
+convergence_001.md	1519	1875	math	C15-038,C15-043,C15-044,C15-045,C15-046
+convergence_001.md	1876	1894	open	C15-047,C15-048,C15-049
+convergence_001.md	1895	2256	correction	
+convergence_001.md	2257	2600	prompt-only	
+convergence_001.md	2601	2637	correction	
+convergence_001.md	2638	2676	math	C15-050,C15-051
+convergence_001.md	2677	2712	math	C15-052,C15-053,C15-054,C15-055,C15-056,C15-057
+convergence_001.md	2713	2766	math	C15-058,C15-059,C15-060,C15-061,C15-062,C15-063
+convergence_001.md	2767	2784	math	C15-064,C15-065
+convergence_001.md	2785	2804	math	C15-066,C15-067
+convergence_001.md	2805	2838	math	C15-069,C15-070,C15-071
+convergence_001.md	2839	2864	math	C15-072,C15-073
+convergence_001.md	2865	2881	duplicate	
+convergence_001.md	2882	3369	duplicate	
+convergence_001.md	3370	3384	open	C15-106
+convergence_001.md	3385	3600	correction	
+convergence_001.md	3601	4122	prompt-only	C15-107
+convergence_001.md	4123	4141	duplicate	
+convergence_001.md	4142	4164	correction	C15-068,C15-074,C15-075,C15-076
+convergence_001.md	4165	4185	math	C15-005,C15-077,C15-078,C15-079,C15-080,C15-081,C15-083
+convergence_001.md	4186	4214	duplicate	
+convergence_001.md	4215	4239	math	C15-087,C15-088,C15-089,C15-090,C15-091,C15-092
+convergence_001.md	4240	4283	math	C15-093,C15-094,C15-095,C15-096
+convergence_001.md	4284	4295	math	C15-097
+convergence_001.md	4296	4314	math	C15-098
+convergence_001.md	4315	4337	math	C15-084,C15-085,C15-099
+convergence_001.md	4338	4606	math	C15-100,C15-101,C15-102,C15-103,C15-104
+convergence_001.md	4607	4622	no-math	
+convergence_001.md	4623	4631	open	C15-105
+convergence_001.md	4632	4771	duplicate	
+convergence_001.md	4772	4879	correction	C15-082,C15-086
+convergence_001.md	4880	4920	no-math	
+foundations_v0/AnomalonTransfer.lean	1	12	no-math	
+foundations_v0/AnomalonTransfer.lean	13	36	math	C15-108,C15-109
+foundations_v0/AnomalonTransfer.lean	37	64	math	C15-110
+foundations_v0/AnomalonTransfer.lean	65	73	countermodel	C15-111,C15-112
+foundations_v0/AnomalonTransfer.lean	74	91	math	C15-113,C15-114
+foundations_v0/AnomalonTransfer.lean	92	109	math	C15-115,C15-116,C15-117
