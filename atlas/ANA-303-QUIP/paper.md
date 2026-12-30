@@ -1,0 +1,194 @@
+# QUIP: a density-state measure of prompt ambiguity, and what it cannot do
+
+**AuthorityEffect:** None. **Version:** 0.1.0 (draft). **Date:** 2026-12-30.
+
+Claims are labelled in [paper_claim_ledger.md](paper_claim_ledger.md). Edits are recorded in [paper_change_log.md](paper_change_log.md).
+
+## Abstract
+
+One prompt can be read in several ways. We collect a weighted set of sampled readings, build a small density matrix from them, and use its entropy to measure how far the readings spread. We then ask what quantum methods can and cannot do with that state. Rotations and sign flips cannot reduce its entropy. A pure state can be wrong. What does reduce expected entropy is a reply to a question, so the state can rank clarifying questions. Contradictions between claims need two different tests, one for yes/no claims and one for open answers. Compression keeps a fact only if no two texts with the same compression differ in that fact. Twelve finite statements are proved in Lean 4, and the procedures are implemented and tested in Rust. No result on a live model is reported in this version. Whether the density state beats ordinary probability on real prompts is open.
+
+Nothing here claims that language or a language model is physically quantum. The mathematics is finite linear algebra on an ordinary computer.
+
+## 1. One prompt, several readings
+
+"When did they win?" may ask about a team, a person, or one of several years. A model that answers at once has picked a reading without saying so. Three separate questions follow.
+
+1. How far apart are the plausible readings?
+2. Which single question to the person would narrow them most?
+3. When text is shortened, which facts must survive?
+
+A QUIP is the record used to answer them: readings $r_1,\dots,r_k$ with weights $p_i>0$, $\sum_i p_i=1$, and unit feature vectors $v_i$. Entropy of the readings measures ambiguity. It does not measure correctness, which still needs a checker or a person.
+
+**Terms.** Two QUIPs can be compared only when both sides used the same reading sampler, feature map, pair checker and number of readings. The code stores these rows as `Terms` and refuses a comparison when they differ.
+
+## 2. Related work
+
+Several sources were read only as abstracts or in part. [Section 10](#10-sources) marks this, and a full read is needed before a novelty claim.
+
+- **Density matrices for text.** Sordoni and Nie [1] use density matrices for retrieval, with classical models as special cases. Piedeleu and others [2] represent ambiguous words as mixed states.
+- **Entropy of model outputs.** Kernel Language Entropy [3] already takes the von Neumann entropy of a kernel built from sampled answers. Embedding Graph Kernel Entropy [4] is close to it. The state in Section 3 is therefore not new.
+- **Readings instead of answers.** Sampling interpretations scored 63.34 AUROC against 60.85 for the best answer-based method in [5]. A separate study [6] reports 61.31 F1 for a logical-conflict test against 49.67 for an entropy baseline, under the title "Diversity is Not Ambiguity".
+- **Choosing a question.** Information gain has been used to select clarifying questions [7].
+- **Contradictions.** ConCoRD [8] combines contradiction detection with a constraint solver.
+- **Ablation.** ContextCite [9] attributes a response to context sentences with about 32 ablations.
+- **A caution.** An audit of question-order tests [10] found near-deterministic outputs in 17 of 18 pairs, which left its quantum test unable to identify a mechanism. Any test of this kind must first show that outputs vary.
+
+The combination of these parts with protected facts may be new. We have not established that.
+
+## 3. The state and its ordinary twins
+
+$$
+\rho=\sum_{i=1}^{k}p_i\,|v_i\rangle\langle v_i|,\qquad
+G_{ij}=\sqrt{p_ip_j}\,\langle v_i|v_j\rangle,\qquad
+S(\rho)=-\operatorname{Tr}\rho\log_2\rho .
+$$
+
+Write $A$ for the matrix with columns $\sqrt{p_i}\,v_i$. Then $\rho=AA^\dagger$ and $G=A^\dagger A$, so for every $n\ge1$
+
+$$
+\operatorname{Tr}\rho^{\,n}=\operatorname{Tr}G^{\,n}.
+$$
+
+This is `trace_pow_gram`. All nonzero eigenvalues agree, so entropy can be computed from the $k\times k$ matrix $G$. The size of the problem is the number of readings. A fixed 28 or 364 dimensions is not needed.
+
+Three ordinary-probability measures use the same samples:
+
+| Measure | Definition | What it ignores |
+| --- | --- | --- |
+| Frequency entropy | $-\sum_i p_i\log_2p_i$ over distinct wordings | Any similarity between wordings |
+| Diagonal entropy | $-\sum_j\rho_{jj}\log_2\rho_{jj}$ in the chosen features | Off-diagonal terms |
+| Cluster entropy | Entropy of group sizes after grouping readings that agree | Partial overlap |
+
+With no off-diagonal terms, purity is the collision probability, $\operatorname{Tr}\rho^2=\sum_ip_i^2$ (`purity_diagonal`). If all vectors are orthogonal or equal, $S(\rho)$ equals cluster entropy. The density state can differ from cluster entropy only through **partial overlap**. This makes the comparison testable: if partial overlap carries no useful signal, the density matrix adds nothing.
+
+**Example.** Two equally weighted readings with overlap $\langle v_1|v_2\rangle=c$ have eigenvalues $(1\pm c)/2$. The entropy is 1 bit at $c=0$, 0.811 bits at $c=1/2$ and 0 at $c=1$. Hard clusters give only 1 or 0.
+
+## 4. What cannot heal a mixed state
+
+**Rotations and sign flips.** If $VU=I$ then
+
+$$
+\det(xI-U\rho V)=\det(xI-\rho).
+$$
+
+This is `charpoly_conj`. The eigenvalues do not move, so no function of them can improve. Flipping the sign of a branch does less still: $(-v)(-v)^{\mathsf T}=vv^{\mathsf T}$ (`branch_sign_invisible`), so the state is unchanged.
+
+**Purifying.** Let three of five answers be wrong and two right, on orthogonal vectors. Then $\rho=\operatorname{diag}(3/5,2/5)$. Keeping the top eigenvector raises purity from $13/25$ to 1 and drops the weight of the right answer from $2/5$ to 0 (`pure_and_wrong`). Purity must therefore never decide acceptance.
+
+**Branching.** Separate model calls do not interfere. A list of branches from separate calls is a weighted list, and an Everettian description adds no measurable quantity to it.
+
+**The earlier engine.** The archived 28-dimensional state counts letter pairs, and all digits share one bin. Changing 15359 to 99999 moves it by exactly 0. The 54 saved runs cover 17 prompts, and all ended in "Diamond" with quality 0 and 28-dimensional purity 1. They contain no variation, so they cannot support a claim that healing worked.
+
+## 5. What does narrow the state: a question
+
+Reply $a$ to question $q$ reweights the readings:
+
+$$
+p(i\mid a)=\frac{p_i\,p(a\mid i)}{p(a)},\qquad
+\rho_a=\sum_i p(i\mid a)\,|v_i\rangle\langle v_i|,\qquad
+\rho=\sum_a p(a)\rho_a .
+$$
+
+The expected drop in entropy is a Holevo quantity [11]:
+
+$$
+\chi(q)=S(\rho)-\sum_ap(a)\,S(\rho_a)\ \ge\ 0,\qquad
+q^\star=\arg\max_q\,[\chi(q)-\operatorname{cost}(q)].
+$$
+
+Its sign follows from concavity of $S$, which we cite. The purity version is proved here (`expected_purity_ge`):
+
+$$
+\operatorname{Tr}\rho^2\le\sum_ap(a)\operatorname{Tr}\rho_a^2 .
+$$
+
+The bound concerns the average. One surprising reply can raise entropy. When no question has a drop above its cost, `best_question` returns nothing and the person is not interrupted. The reply table $p(a\mid i)$ must come from a model or a person, and errors in it pass directly into the ranking.
+
+## 6. Contradictions: two tests, not one
+
+**Yes/no claims.** Give an edge the sign $s_{uv}=1$ for a contradiction and $0$ for an agreement. The claims split into two consistent camps exactly when every closed walk has an even number of contradictions (`two_camps_iff`):
+
+$$
+\exists g:\ s_{uv}=g_u+g_v\pmod2\iff\sum_{e\in W}s_e=0\pmod2\ \text{ for every closed walk }W .
+$$
+
+This is Harary's balance theorem [12]. Here a sign flip has a real job: changing $g_u$ moves one claim to the other camp.
+
+**Open answers.** The same test fails when there are more than two possible answers. "Paris", "Rome" and "Oslo" contradict each other in pairs. That triangle is odd, yet nothing is wrong with the verdicts (`exclusive_triangle`). The right condition, due to Davis [13], is that no contradiction joins two answers linked by a chain of agreements (`groups_iff`):
+
+$$
+\exists\text{ consistent grouping}\iff\bigl(C(u,v)\Rightarrow u,v\text{ not linked by agreements}\bigr).
+$$
+
+A broken chain is a fault in the verdicts. It names the claims to check again. It does not say which verdict is wrong. Pairs that are merely unrelated carry no edge.
+
+## 7. Compression with protected facts
+
+Let $\Phi$ shorten a text and let $d$ be a fact, such as a number, a negation or a permission. Then $d$ can be read from the short text exactly when (`fact_survives_iff`)
+
+$$
+\Phi(x)=\Phi(x')\ \Rightarrow\ d(x)=d(x').
+$$
+
+If $\Phi$ drops a negation, no reader can recover it (`dropped_negation_unreadable`). This is the useful content of the renormalization analogy: coarse-graining can merge distinctions and cannot restore them. For quantum states, data processing gives $D_{JS}(\Phi(\rho),\Phi(\sigma))\le D_{JS}(\rho,\sigma)$, which we cite.
+
+The Rust procedure checks each level against the protected facts and refuses a level that lost one. The built-in fact reader is a word check. It counts numbers, negations and limiting words, misses facts stated in other ways, and refuses harmless paraphrases such as "fourteen" for 14.
+
+## 8. Implementation
+
+| Part | File | Checked by |
+| --- | --- | --- |
+| State, entropy, twins, divergence | `src/omega_engine_v0/src/domain/quip/state.rs` | `tests/quip.rs` |
+| Contradiction tests | `.../quip/conflict.rs` | same |
+| Question ranking | `.../quip/ask.rs` | same |
+| Protected compression | `.../quip/coarse.rs` | same |
+| Leave-one-out ablation | `.../quip/ablate.rs` | same |
+| Ask, recheck or proceed | `.../quip/report.rs` | same |
+| Pilot runner | `src/omega_engine_v0_runtime/src/quip_pilot.rs` | unit tests with a fake model |
+| Proofs | `lean4/Quip.lean` | Lean 4.35.0, Mathlib v4.35.0 |
+
+The route "proceed" accepts nothing. It means only that this stage has no question to ask. The stage is not yet called by the Symbol Game run loop.
+
+Leave-one-out ablation has a known blind spot: two parts that say the same thing each score zero, because either covers for the other.
+
+## 9. Experiment: planned, not yet run
+
+**Pilot.** The pilot takes 48 items from CLAMBER [14], 24 marked ambiguous and 24 clear. The published file has 3,202 rows. For each item it draws five readings at temperature 1, makes one pairwise judgement and one direct rating of ambiguity at temperature 0. Same, partly overlapping and different pairs get similarity 1, 1/2 and 0. A reading's features are its mean similarities to each group. Four measures are scored by AUROC: density entropy, diagonal entropy, cluster entropy and the direct rating.
+
+The pilot answers two questions: do outputs vary enough to measure, and how many items would a real test need? With 48 items it cannot settle the main question.
+
+**Rules fixed before the data.**
+
+- Drop the quantum wording if density entropy does not beat both cluster and diagonal entropy by at least 2 AUROC points, with a 95% interval above zero, in the full test.
+- Drop any part whose removal does not lower the result of the whole loop.
+- Stop using the loop as a solver if repeated sampling finds as many verified solutions for the same tokens.
+
+**Parked ideas.**
+
+- *Maurer–Cartan.* The archived brackets are antisymmetric on ordinary elements, so the self-bracket is always zero and the equation has no content. A useful version needs matrix-valued maps between texts. Open this only if round trips between texts fail in ways the contradiction tests miss.
+- *Lefschetz thimbles.* These need continuous variables and an action to deform [15]. Text supplies neither.
+- *Coherent prompt combination.* Diffusion language models may allow real superposition [16], with access to model internals. That is a separate study.
+
+**Limits.** All samples can share one mistake and give low entropy. The pair checker's errors create false contradictions. Results may depend on the model and the feature map.
+
+## 10. Sources
+
+Items marked † were read only as an abstract or in part. Items marked ‡ are standard results cited from general knowledge and not re-read for this draft.
+
+1. A. Sordoni, J.-Y. Nie. Looking at Vector Space and Language Models for IR using Density Matrices. [arXiv:1401.1732](https://arxiv.org/abs/1401.1732) †
+2. R. Piedeleu et al. Open System Categorical Quantum Semantics in Natural Language Processing. [arXiv:1502.00831](https://arxiv.org/abs/1502.00831) †
+3. Kernel Language Entropy. [arXiv:2405.20003](https://arxiv.org/abs/2405.20003) †
+4. Embedding Graph Kernel Entropy. [arXiv:2610.14214](https://arxiv.org/abs/2610.14214) †
+5. From Answers to Interpretations. [arXiv:2609.04543](https://arxiv.org/abs/2609.04543) †
+6. Diversity is Not Ambiguity. [arXiv:2608.03177](https://arxiv.org/abs/2608.03177) †
+7. Clarification with Information Gain. [arXiv:2606.03135](https://arxiv.org/abs/2606.03135) †
+8. ConCoRD. [EMNLP 2022, main 115](https://aclanthology.org/2022.emnlp-main.115.pdf) †
+9. ContextCite. [arXiv:2409.00729](https://arxiv.org/abs/2409.00729) †
+10. QQ equality audit for LLMs. [arXiv:2607.17219](https://arxiv.org/abs/2607.17219) †
+11. A. S. Holevo. Bounds for the quantity of information transmitted by a quantum communication channel, 1973 ‡
+12. F. Harary. On the notion of balance of a signed graph, 1953 ‡
+13. J. A. Davis. Clustering and structural balance in graphs, 1967 ‡
+14. CLAMBER. [arXiv:2405.12063](https://arxiv.org/abs/2405.12063) †
+15. Complex paths around the sign problem. [arXiv:2007.05436](https://arxiv.org/abs/2007.05436) †
+16. Diffusion Language Models as Open Quantum Systems. [arXiv:2610.21672](https://arxiv.org/abs/2610.21672) †

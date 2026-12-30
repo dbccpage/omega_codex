@@ -1,0 +1,19 @@
+# ANA-303 QUIP
+
+**AuthorityEffect:** None.
+
+The paper is [paper.md](paper.md). Lean, from `lean4/`:
+
+    lake exe cache get && lake build
+
+Rust, from `src/omega_engine_v0` and then `src/omega_engine_v0_runtime`:
+
+    cargo test
+
+Pilot (paid). The key `OPENROUTER_API_KEY` is read from the environment or from `.env` at the repository root:
+
+    python code/select_items.py clamber_benchmark.jsonl items.tsv
+    omega-v0 quip-pilot --items items.tsv --out results.jsonl --model openrouter:or-deepseek-v4.1 --allow-paid
+    python code/analyse_pilot.py results.jsonl
+
+The spending cap is $0.25 per process, so divide `--max-microusd` when using `--shard`. Results hold the sampled readings, so keep them out of the repository while CLAMBER's licence is unknown.
