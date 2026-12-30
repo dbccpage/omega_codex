@@ -63,6 +63,11 @@ class SessionController:
         s = self._get(session_id)
         return engine.call("prompt", problem=s.problem, log=list(s.log))
 
+    def complete(self, session_id: str, **limit: int) -> dict:
+        """Proposals from the engine's search. None is submitted here."""
+        s = self._get(session_id)
+        return engine.call("complete", problem=s.problem, log=list(s.log), **limit)
+
     def export(self, session_id: str) -> dict:
         return self._get(session_id).to_record()
 

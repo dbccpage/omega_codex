@@ -25,6 +25,10 @@ name = "host"
 path = "tests/unit/host.rs"
 
 [[test]]
+name = "finder"
+path = "tests/unit/finder.rs"
+
+[[test]]
 name = "rewrite"
 path = "tests/unit/rewrite.rs"
 

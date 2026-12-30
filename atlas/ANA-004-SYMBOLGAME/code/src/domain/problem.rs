@@ -98,10 +98,7 @@ impl TryFrom<ProblemSpec> for Problem {
             ));
         }
         let index = |name: &str| {
-            spec.vertices
-                .iter()
-                .position(|v| v == name)
-                .ok_or_else(|| format!("edge names unknown vertex {name:?}"))
+            spec.vertices.iter().position(|v| v == name).ok_or_else(|| format!("edge names unknown vertex {name:?}"))
         };
         let mut seen = BTreeSet::new();
         let mut ends = Vec::with_capacity(spec.edges.len());
@@ -132,7 +129,13 @@ impl TryFrom<ProblemSpec> for Problem {
 
 impl From<Problem> for ProblemSpec {
     fn from(p: Problem) -> Self {
-        ProblemSpec { schema: PROBLEM_SCHEMA.into(), problem_id: p.id, vertices: p.vertices, edges: p.edges, claims: p.claims }
+        ProblemSpec {
+            schema: PROBLEM_SCHEMA.into(),
+            problem_id: p.id,
+            vertices: p.vertices,
+            edges: p.edges,
+            claims: p.claims,
+        }
     }
 }
 

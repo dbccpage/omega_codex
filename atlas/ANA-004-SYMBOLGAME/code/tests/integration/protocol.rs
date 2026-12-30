@@ -28,16 +28,33 @@ fn every_command_answers() {
     assert_eq!(call(json!({"command":"capabilities"}))["result"]["authority_effect"], "None");
     assert!(call(json!({"command":"schema"}))["result"]["proposal"]["properties"]["move"].is_object());
     assert_eq!(call(json!({"command":"validate_problem","problem":problem()}))["result"]["state"]["defect"], "2");
-    assert!(call(json!({"command":"prompt","problem":problem(),"log":[]}))["result"]["text"].as_str().unwrap().contains("claim 2"));
+    assert!(call(json!({"command":"prompt","problem":problem(),"log":[]}))["result"]["text"]
+        .as_str()
+        .unwrap()
+        .contains("claim 2"));
+    let done = call(json!({"command":"complete","problem":problem(),"log":[]}))["result"].clone();
+    assert_eq!((done["outcome"].as_str(), done["max_steps"].as_u64()), (Some("FOUND"), Some(100_000)));
+    let short = call(json!({"command":"complete","problem":problem(),"log":[],"max_steps":0}))["result"].clone();
+    assert_eq!(
+        (short["outcome"].as_str(), short["proposals"].as_array().unwrap().len()),
+        (Some("SEARCH_EXHAUSTED"), 0)
+    );
     let rules = json!([{"name":"r","lhs":"a","rhs":"b"}]);
-    assert_eq!(call(json!({"command":"rewrite_replay","rules":rules,"source":"a","steps":[{"rule":"r","position":0}]}))["result"]["trace"], json!(["a","b"]));
+    assert_eq!(
+        call(json!({"command":"rewrite_replay","rules":rules,"source":"a","steps":[{"rule":"r","position":0}]}))
+            ["result"]["trace"],
+        json!(["a", "b"])
+    );
     assert_eq!(call(json!({"command":"rewrite_reach","rules":rules,"source":"a"}))["result"]["closed"], true);
 }
 
 #[test]
 fn malformed_requests_are_errors_not_verdicts() {
     let bad: &[&[u8]] = &[
-        b"", b"[]", b"{\"command\":\"nope\"}", b"{\"command\":\"capabilities\",\"x\":1}",
+        b"",
+        b"[]",
+        b"{\"command\":\"nope\"}",
+        b"{\"command\":\"capabilities\",\"x\":1}",
         b"{\"command\":\"capabilities\",\"command\":\"schema\"}",
         b"\xef\xbb\xbf{\"command\":\"capabilities\"}",
     ];
@@ -47,7 +64,11 @@ fn malformed_requests_are_errors_not_verdicts() {
         assert!(!out["error"].as_str().unwrap().is_empty());
     }
     // Unknown fields are refused inside moves too, including fieldless ones.
-    for action in [json!({"op":"verify_zero","x":1}), json!({"op":"cut","section":["0","0"],"x":1}), json!({"op":"cut","section":[0,0]})] {
+    for action in [
+        json!({"op":"verify_zero","x":1}),
+        json!({"op":"cut","section":["0","0"],"x":1}),
+        json!({"op":"cut","section":[0,0]}),
+    ] {
         let out = call(json!({"command":"preview","problem":problem(),"log":[],"move":action,"proposer_id":"x"}));
         assert_eq!(out["ok"], false, "{out}");
     }
@@ -61,7 +82,10 @@ fn strict_parser_boundaries_and_literals() {
     assert_eq!(MAX_REQUEST_BYTES, 4_194_304);
     let raw = br#"[null,true,false,1,"a",{}]"#;
     assert_eq!(parse_with_limit(raw, raw.len()).unwrap(), json!([null, true, false, 1, "a", {}]));
-    assert_eq!(parse_with_limit(raw, raw.len() - 1).unwrap_err(), format!("JSON input exceeds {} bytes", raw.len() - 1));
+    assert_eq!(
+        parse_with_limit(raw, raw.len() - 1).unwrap_err(),
+        format!("JSON input exceeds {} bytes", raw.len() - 1)
+    );
     assert_eq!(parse_with_limit(br#"{"a":1,"a":2}"#, 99).unwrap_err(), "duplicate JSON key: a");
     let syntax = parse_with_limit(b"{", 99).unwrap_err();
     assert!(syntax.contains("EOF"), "{syntax}");
@@ -82,7 +106,8 @@ fn the_binary_reads_one_request_and_answers() {
     use std::io::Write;
     use std::process::{Command, Stdio};
     let run = |input: &[u8]| {
-        let mut child = Command::new(env!("CARGO_BIN_EXE_sg")).stdin(Stdio::piped()).stdout(Stdio::piped()).spawn().unwrap();
+        let mut child =
+            Command::new(env!("CARGO_BIN_EXE_sg")).stdin(Stdio::piped()).stdout(Stdio::piped()).spawn().unwrap();
         // The child stops reading past the ceiling, so a broken pipe is expected there.
         let _ = child.stdin.take().unwrap().write_all(input);
         let out = child.wait_with_output().unwrap();

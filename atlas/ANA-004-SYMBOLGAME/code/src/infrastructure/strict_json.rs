@@ -19,9 +19,7 @@ impl<'de> Deserialize<'de> for RawObject {
                 let mut output = BTreeMap::new();
                 while let Some(key) = map.next_key::<String>()? {
                     if output.contains_key(&key) {
-                        return Err(serde::de::Error::custom(format!(
-                            "duplicate JSON key: {key}"
-                        )));
+                        return Err(serde::de::Error::custom(format!("duplicate JSON key: {key}")));
                     }
                     output.insert(key, map.next_value::<Box<RawValue>>()?);
                 }
@@ -35,9 +33,7 @@ impl<'de> Deserialize<'de> for RawObject {
 fn json_error(error: serde_json::Error) -> String {
     let message = error.to_string();
     if message.starts_with("duplicate JSON key: ") {
-        message
-            .rsplit_once(" at line ")
-            .map_or(message.clone(), |(message, _)| message.into())
+        message.rsplit_once(" at line ").map_or(message.clone(), |(message, _)| message.into())
     } else {
         message
     }
@@ -55,15 +51,9 @@ fn value(raw: &str) -> Result<Value, String> {
         }
         Some(b'[') => {
             let array: Vec<Box<RawValue>> = serde_json::from_str(raw).map_err(json_error)?;
-            array
-                .into_iter()
-                .map(|raw| value(raw.get()))
-                .collect::<Result<Vec<_>, _>>()
-                .map(Value::Array)
+            array.into_iter().map(|raw| value(raw.get())).collect::<Result<Vec<_>, _>>().map(Value::Array)
         }
-        Some(b'"') => serde_json::from_str::<String>(raw)
-            .map(Value::String)
-            .map_err(json_error),
+        Some(b'"') => serde_json::from_str::<String>(raw).map(Value::String).map_err(json_error),
         Some(b'n') => Ok(Value::Null),
         Some(b't') => Ok(Value::Bool(true)),
         Some(b'f') => Ok(Value::Bool(false)),
@@ -78,9 +68,7 @@ pub fn parse_with_limit(raw: &[u8], max_bytes: usize) -> Result<Value, String> {
         return Err(format!("JSON input exceeds {max_bytes} bytes"));
     }
     if raw.starts_with(b"\xef\xbb\xbf") {
-        return Err(
-            "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)".into(),
-        );
+        return Err("Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)".into());
     }
     // RawValue validates syntax/depth first; the recursive walk never reinterprets
     // an object with serde_json's private arbitrary-precision number key.

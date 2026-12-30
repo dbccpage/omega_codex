@@ -99,6 +99,17 @@ def test_f_replay_recomputes_the_same_state(api):
     assert tampered["events"] == []
 
 
+def test_g_the_search_finishes_a_game_through_the_host(api):
+    for name, status in (("path_solvable", "SOLVED"), ("triangle_obstructed", "OBSTRUCTED_AT_MINIMUM")):
+        url, before = start(api, name)
+        found = api.get(url + "/completion").json()
+        assert found["outcome"] == "FOUND" and api.get(url).json()["state"] == before, "searching changes nothing"
+        for proposal in found["proposals"]:
+            done = api.post(url + "/proposals", json=proposal).json()
+            assert done["verdict"]["accepted"]
+        assert done["state"]["status"] == status
+
+
 def test_boundary_errors_survive_the_api(api, monkeypatch):
     bad = example("path_solvable") | {"claims": ["1"]}
     assert api.post("/api/sessions", json=bad).status_code == 422

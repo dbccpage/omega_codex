@@ -4,6 +4,7 @@
 pub mod strict_json;
 
 use crate::application;
+use crate::domain::finder;
 use crate::domain::game::{Move, Proposal};
 use crate::domain::problem::{Problem, ProblemSpec};
 use crate::domain::rewrite::{self, Rule, Step};
@@ -18,8 +19,13 @@ pub const MAX_REQUEST_BYTES: usize = 4 * 1024 * 1024;
 pub enum Request {
     Capabilities {},
     Schema {},
-    ValidateProblem { problem: ProblemSpec },
-    Replay { problem: ProblemSpec, log: Vec<Proposal> },
+    ValidateProblem {
+        problem: ProblemSpec,
+    },
+    Replay {
+        problem: ProblemSpec,
+        log: Vec<Proposal>,
+    },
     Preview {
         problem: ProblemSpec,
         log: Vec<Proposal>,
@@ -29,9 +35,29 @@ pub enum Request {
         #[serde(default)]
         rationale: String,
     },
-    Prompt { problem: ProblemSpec, log: Vec<Proposal> },
-    RewriteReplay { rules: Vec<Rule>, source: String, steps: Vec<Step> },
-    RewriteReach { rules: Vec<Rule>, source: String },
+    Prompt {
+        problem: ProblemSpec,
+        log: Vec<Proposal>,
+    },
+    Complete {
+        problem: ProblemSpec,
+        log: Vec<Proposal>,
+        #[serde(default = "default_search_steps")]
+        max_steps: usize,
+    },
+    RewriteReplay {
+        rules: Vec<Rule>,
+        source: String,
+        steps: Vec<Step>,
+    },
+    RewriteReach {
+        rules: Vec<Rule>,
+        source: String,
+    },
+}
+
+fn default_search_steps() -> usize {
+    finder::MAX_SEARCH_STEPS
 }
 
 fn to_value<T: serde::Serialize>(v: T) -> Result<Value, String> {
@@ -43,7 +69,7 @@ fn execute(request: Request) -> Result<Value, String> {
         Request::Capabilities {} => Ok(json!({
             "moves": ["cut", "verify_zero", "verify_dual", "retract"],
             "always_refused_moves": ["assert"],
-            "commands": ["capabilities", "schema", "validate_problem", "replay", "preview", "prompt",
+            "commands": ["capabilities", "schema", "validate_problem", "replay", "preview", "prompt", "complete",
                          "rewrite_replay", "rewrite_reach"],
             "prompt_templates": [application::PROMPT_TEMPLATE_ID],
             "authority_effect": "None",
@@ -53,6 +79,7 @@ fn execute(request: Request) -> Result<Value, String> {
             "proposal": schemars::schema_for!(Proposal),
             "request": schemars::schema_for!(Request),
             "replay": schemars::schema_for!(application::Replay),
+            "completion": schemars::schema_for!(application::Completion),
         })),
         Request::ValidateProblem { problem } => {
             let problem = Problem::try_from(problem)?;
@@ -64,6 +91,9 @@ fn execute(request: Request) -> Result<Value, String> {
             to_value(application::preview(problem.try_into()?, &log, action, &proposer_id, &rationale)?)
         }
         Request::Prompt { problem, log } => to_value(application::prompt(problem.try_into()?, &log)?),
+        Request::Complete { problem, log, max_steps } => {
+            to_value(application::complete(problem.try_into()?, &log, max_steps)?)
+        }
         Request::RewriteReplay { rules, source, steps } => {
             Ok(json!({ "trace": rewrite::replay(&rules, &source, &steps)? }))
         }

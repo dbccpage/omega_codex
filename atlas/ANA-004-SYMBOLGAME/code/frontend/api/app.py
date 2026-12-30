@@ -95,6 +95,10 @@ def create_app() -> FastAPI:
     def prompt(session_id: str):
         return sessions.prompt(session_id)
 
+    @app.get("/api/sessions/{session_id}/completion")
+    def completion(session_id: str):
+        return sessions.complete(session_id)
+
     @app.get("/api/sessions/{session_id}/export")
     def export(session_id: str):
         return sessions.export(session_id)

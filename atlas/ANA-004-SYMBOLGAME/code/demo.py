@@ -30,6 +30,18 @@ def play(name: str, moves: list[dict]) -> None:
     print(f"replay of the exported record gives the same state, events and log digest: {same}")
 
 
+def search(name: str) -> None:
+    c = SessionController()
+    sid = c.create(json.loads((HERE / "examples" / f"{name}.json").read_text()))["session_id"]
+    found = c.complete(sid)
+    print(f"\n== {name}, finished by the engine's own search: {found['outcome']} in {found['steps']} steps")
+    for proposal in found["proposals"]:
+        done = c.submit(sid, proposal)
+        word = "accepted" if done["verdict"]["accepted"] else "refused"
+        s = done["state"]
+        print(f"{proposal['move']['op']:<12} {word:<34} defect={s['defect']:<3} status={s['status']}")
+
+
 if __name__ == "__main__":
     play("path_solvable", [
         {"op": "cut", "section": ["0", "1", "3"]},
@@ -43,3 +55,5 @@ if __name__ == "__main__":
         {"op": "verify_dual", "dual": ["1", "1", "1"]},
         {"op": "retract", "target_event_id": "ev_0001_cut"},
     ])
+    search("path_solvable")
+    search("triangle_obstructed")

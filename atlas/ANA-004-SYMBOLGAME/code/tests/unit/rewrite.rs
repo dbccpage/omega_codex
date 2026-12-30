@@ -46,7 +46,9 @@ fn bounds_are_enforced_at_the_edge() {
     let many: Vec<Rule> = (0..=MAX_RULES).map(|i| rule(&format!("r{i}"), "z", "y")).collect();
     assert!(reachable(&many[..MAX_RULES], "a").is_ok());
     assert!(reachable(&many, "a").is_err());
-    for bad in [rule("a", "", "b"), rule("a", &long(MAX_TERM_CHARS + 1), "b"), rule("a", "b", &long(MAX_TERM_CHARS + 1))] {
+    for bad in
+        [rule("a", "", "b"), rule("a", &long(MAX_TERM_CHARS + 1), "b"), rule("a", "b", &long(MAX_TERM_CHARS + 1))]
+    {
         assert!(reachable(&[bad], "a").is_err());
     }
     assert!(reachable(&[rule("a", "x", "y"), rule("a", "y", "x")], "x").is_err());

@@ -2,7 +2,8 @@
 //! state is always rebuilt from that log, so there is no stored state to forge.
 
 use crate::domain::exact::Rat;
-use crate::domain::game::{framed_sha256, Event, Game, Move, Proposal, Refusal, Status, PROPOSAL_SCHEMA};
+use crate::domain::finder;
+use crate::domain::game::{defect, framed_sha256, Event, Game, Move, Proposal, Refusal, Status, PROPOSAL_SCHEMA};
 use crate::domain::problem::Problem;
 use schemars::JsonSchema;
 use serde::Serialize;
@@ -84,6 +85,21 @@ pub struct Preview {
     pub refusal: Option<Refusal>,
 }
 
+fn propose(game: &Game, action: Move, proposer_id: &str, rationale: &str) -> Result<Proposal, Refusal> {
+    Game::check_carrier(proposer_id, rationale)?;
+    let (post, cost) = game.preview(&action)?;
+    Ok(Proposal {
+        schema: PROPOSAL_SCHEMA.into(),
+        proposer_id: proposer_id.into(),
+        problem_digest: game.problem_digest().into(),
+        parent_state_digest: game.state_digest().into(),
+        action,
+        claimed_post_state_digest: post,
+        claimed_defect: Some(cost.to_string()),
+        rationale: rationale.into(),
+    })
+}
+
 pub fn preview(
     problem: Problem,
     log: &[Proposal],
@@ -92,22 +108,51 @@ pub fn preview(
     rationale: &str,
 ) -> Result<Preview, String> {
     let (game, _) = run(problem, log)?;
-    Ok(match Game::check_carrier(proposer_id, rationale).and_then(|()| game.preview(&action)) {
-        Ok((post, cost)) => Preview {
-            proposal: Some(Proposal {
-                schema: PROPOSAL_SCHEMA.into(),
-                proposer_id: proposer_id.into(),
-                problem_digest: game.problem_digest().into(),
-                parent_state_digest: game.state_digest().into(),
-                action,
-                claimed_post_state_digest: post,
-                claimed_defect: Some(cost.to_string()),
-                rationale: rationale.into(),
-            }),
-            refusal: None,
-        },
+    Ok(match propose(&game, action, proposer_id, rationale) {
+        Ok(proposal) => Preview { proposal: Some(proposal), refusal: None },
         Err(r) => Preview { proposal: None, refusal: Some(r) },
     })
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, JsonSchema)]
+#[serde(rename_all = "SCREAMING_SNAKE_CASE")]
+pub enum SearchOutcome {
+    /// The proposals end in a dual the host accepted on a copy of this game.
+    Found,
+    /// The step limit was reached. This is not a statement about the problem:
+    /// every problem has a certificate.
+    SearchExhausted,
+}
+
+pub const FINDER_ID: &str = "sg.finder";
+
+/// Proposals that finish the game, or that improve it as far as the search got.
+/// They are ordinary proposals: nothing has changed until they are submitted.
+#[derive(Clone, Debug, Serialize, JsonSchema)]
+pub struct Completion {
+    pub outcome: SearchOutcome,
+    pub proposals: Vec<Proposal>,
+    pub steps: usize,
+    pub max_steps: usize,
+}
+
+/// Search for a certificate and check it by playing it on a copy of the game.
+pub fn complete(problem: Problem, log: &[Proposal], max_steps: usize) -> Result<Completion, String> {
+    if max_steps > finder::MAX_SEARCH_STEPS {
+        return Err(format!("max_steps must be at most {}", finder::MAX_SEARCH_STEPS));
+    }
+    let (mut game, _) = run(problem, log)?;
+    let found = finder::search(game.problem(), max_steps);
+    let target = defect(game.problem(), &found.section).map_err(|r| r.detail)?;
+    // The dual certifies any values with this defect, so a cut is needed only to reach it.
+    let cut = (target < game.defect()).then_some(Move::Cut { section: found.section });
+    let outcome = if found.dual.is_some() { SearchOutcome::Found } else { SearchOutcome::SearchExhausted };
+    let mut proposals = Vec::new();
+    for action in cut.into_iter().chain(found.dual.map(|dual| Move::VerifyDual { dual })) {
+        let checked = propose(&game, action, FINDER_ID, "").and_then(|p| game.submit(&p).map(|_| p));
+        proposals.push(checked.map_err(|r| format!("the host refused a search result: {:?} {}", r.code, r.detail))?);
+    }
+    Ok(Completion { outcome, proposals, steps: found.steps, max_steps })
 }
 
 #[derive(Clone, Debug, Serialize, JsonSchema)]

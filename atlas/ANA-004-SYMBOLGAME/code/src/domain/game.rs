@@ -221,10 +221,7 @@ pub fn check_dual(p: &Problem, section: &[Rat], dual: &[Rat]) -> Result<Rat, Ref
     }
     if let Some(i) = divergence.iter().position(|d| !d.is_zero()) {
         let shown = Rat(BigRational::new(divergence[i].clone(), dz));
-        return refusal(
-            RefusalCode::DualNotCirculation,
-            format!("divergence {shown} at vertex {}", p.vertices()[i]),
-        );
+        return refusal(RefusalCode::DualNotCirculation, format!("divergence {shown} at vertex {}", p.vertices()[i]));
     }
     for (i, (z, edge)) in dual.iter().zip(p.edges()).enumerate() {
         if z.0.abs() > edge.weight.0 {
@@ -251,9 +248,9 @@ fn state_digest(problem: &str, parent: &str, step: usize, section: &[Rat], defec
 
 fn rationale_ok(text: &str) -> bool {
     text.len() <= MAX_RATIONALE_BYTES
-        && text.chars().all(|c| {
-            matches!(c as u32, 32..=126 | 0x0391..=0x03A9 | 0x03B1..=0x03C9 | 0x2192 | 0x22A2 | 0x22A5 | 0x2261)
-        })
+        && text.chars().all(
+            |c| matches!(c as u32, 32..=126 | 0x0391..=0x03A9 | 0x03B1..=0x03C9 | 0x2192 | 0x22A2 | 0x22A5 | 0x2261),
+        )
 }
 
 impl Game {
@@ -351,7 +348,8 @@ impl Game {
 
     fn next_digest(&self, next: &Next) -> Result<(String, Rat), Refusal> {
         let cost = defect(&self.problem, &next.section)?;
-        let digest = state_digest(&self.problem_digest, &self.state_digest, self.events.len() + 1, &next.section, &cost);
+        let digest =
+            state_digest(&self.problem_digest, &self.state_digest, self.events.len() + 1, &next.section, &cost);
         Ok((digest, cost))
     }
 

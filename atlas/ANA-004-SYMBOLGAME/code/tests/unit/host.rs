@@ -175,8 +175,14 @@ fn every_refusal_is_typed_and_changes_nothing() {
     assert_eq!(code(&mut g, &with(&|p| p.proposer_id = "a".repeat(65))), RefusalCode::FormatViolation);
     assert_eq!(code(&mut g, &with(&|p| p.proposer_id = "a\u{202e}".into())), RefusalCode::FormatViolation);
     assert_eq!(code(&mut g, &with(&|p| p.rationale = "\n".into())), RefusalCode::CarrierViolation);
-    assert_eq!(code(&mut g, &with(&|p| p.rationale = "a".repeat(MAX_RATIONALE_BYTES + 1))), RefusalCode::CarrierViolation);
-    assert_eq!(code(&mut g, &with(&|p| p.claimed_post_state_digest = "x".into())), RefusalCode::PostStateDigestMismatch);
+    assert_eq!(
+        code(&mut g, &with(&|p| p.rationale = "a".repeat(MAX_RATIONALE_BYTES + 1))),
+        RefusalCode::CarrierViolation
+    );
+    assert_eq!(
+        code(&mut g, &with(&|p| p.claimed_post_state_digest = "x".into())),
+        RefusalCode::PostStateDigestMismatch
+    );
     // Legacy ignored claimed_defect.
     assert_eq!(code(&mut g, &with(&|p| p.claimed_defect = Some("0".into()))), RefusalCode::ClaimedDefectMismatch);
     let m = blind(&g, Move::Assert { edge_index: 0, claim: r("9") });
@@ -367,10 +373,13 @@ fn primes(from: u64, count: usize) -> Vec<u64> {
 }
 /// `den` padded by a common power keeps the literals long and the reduced sums longer.
 fn long_path(edges: usize) -> (Problem, Vec<Rat>) {
-    let claims: Vec<Rat> = primes(1009, edges).iter().map(|p| {
-        let den = num_bigint::BigInt::from(*p).pow(18);
-        Rat(num_rational::BigRational::new(1.into(), den))
-    }).collect();
+    let claims: Vec<Rat> = primes(1009, edges)
+        .iter()
+        .map(|p| {
+            let den = num_bigint::BigInt::from(*p).pow(18);
+            Rat(num_rational::BigRational::new(1.into(), den))
+        })
+        .collect();
     let mut section = vec![r("0")];
     for c in &claims {
         section.push(Rat(&section.last().unwrap().0 + &c.0));
@@ -378,7 +387,9 @@ fn long_path(edges: usize) -> (Problem, Vec<Rat>) {
     let names: Vec<String> = (0..=edges).map(|i| format!("v{i}")).collect();
     let spec = ProblemSpec {
         edges: (0..edges).map(|i| edge(&names[i], &names[i + 1], "1")).collect(),
-        vertices: names, claims, ..spec(vec![], &[])
+        vertices: names,
+        claims,
+        ..spec(vec![], &[])
     };
     (spec.try_into().unwrap(), section)
 }
@@ -407,7 +418,9 @@ fn weights_and_claims_are_bounded_apart_and_together() {
         claims.push(r(&"1".repeat(last)));
         ProblemSpec {
             edges: (0..43).map(|i| edge(&names[i], &names[i + 1], "1")).collect(),
-            vertices: names, claims, ..spec(vec![], &[])
+            vertices: names,
+            claims,
+            ..spec(vec![], &[])
         }
     };
     let rest = MAX_INPUT_CHARS_TOTAL - 42 * 96 - 1;
@@ -495,12 +508,10 @@ fn the_prompt_names_events_residuals_and_the_minimum() {
 /// Values worked by hand; every quantity has its own denominator.
 #[test]
 fn fractional_weights_claims_and_duals_are_exact() {
-    let p: Problem = spec(
-        vec![edge("a", "b", "1/2"), edge("b", "c", "1/3"), edge("c", "a", "1/5")],
-        &["1/7", "1/7", "1/7"],
-    )
-    .try_into()
-    .unwrap();
+    let p: Problem =
+        spec(vec![edge("a", "b", "1/2"), edge("b", "c", "1/3"), edge("c", "a", "1/5")], &["1/7", "1/7", "1/7"])
+            .try_into()
+            .unwrap();
     assert_eq!(defect(&p, &rs(&["0", "1/2", "1/4"])).unwrap(), r("163/420"));
     let best = rs(&["0", "1/7", "2/7"]);
     assert_eq!(check_dual(&p, &best, &rs(&["1/5", "1/5", "1/5"])).unwrap(), r("3/35"));

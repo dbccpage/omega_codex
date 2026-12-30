@@ -74,6 +74,20 @@ $("submit").onclick = guard(async () => {
   const v = done.verdict;
   say(v.accepted ? `Accepted: ${v.event_id}` : `Refused: ${v.refusal.code}. ${v.refusal.detail}`, v.accepted);
 });
+$("finish").onclick = guard(async () => {
+  if (!session) throw new Error("Start a game first.");
+  const found = await api(`/api/sessions/${session}/completion`);
+  $("proposal").textContent = JSON.stringify(found, null, 1);
+  let accepted = true;
+  for (const proposal of found.proposals) {
+    const done = await api(`/api/sessions/${session}/proposals`, proposal);
+    render(done);
+    accepted = accepted && done.verdict.accepted;
+  }
+  if (!accepted) say("The host refused a proposal from the search.", false);
+  else if (found.outcome === "FOUND") say(`Accepted a certificate after ${found.steps} search steps.`, true);
+  else say(`The search stopped at its limit of ${found.max_steps} steps. A certificate still exists.`, false);
+});
 $("load").onclick = guard(async () => {
   const made = await api("/api/sessions", JSON.parse($("problem").value));
   session = made.session_id;
