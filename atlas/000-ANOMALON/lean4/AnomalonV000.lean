@@ -18,6 +18,7 @@ import GeneralRepairAndGames
 import GeneralGlobalization
 import ObstructionRealization
 import CrossDerivationSynthesis
+import AnomalonTransfer
 
 /-!
 # Anomalon v000: Hermetic Lean 4.35.0 Formalization (v0.2.0)
