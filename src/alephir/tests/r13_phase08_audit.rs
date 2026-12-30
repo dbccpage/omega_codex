@@ -114,7 +114,7 @@ fn trim_gate_holds_even_when_the_verifier_promotes_everything() {
     let out = tmp("all");
     run(&[
         "audit", "--out", out.to_str().unwrap(), "--jsonl", &fixture("base.jsonl"), "--jsonl", &fixture("use.jsonl"),
-        "--whole-project", "--verify-top", "50", "--verifier-root", root.to_str().unwrap(),
+        "--whole-project", "--single-environment", "--verify-top", "50", "--verifier-root", root.to_str().unwrap(),
     ]);
     let d = dossier(&out);
     assert_eq!(d["replay"]["status"], "ran");
@@ -144,6 +144,31 @@ fn trim_gate_holds_even_when_the_verifier_promotes_everything() {
 }
 
 #[test]
+fn per_module_attributes_refuse_the_trim() {
+    // Without --single-environment (or --project), attributes may come from
+    // per-module environments: an `attribute [simp] quad_eq'` in Use.lean is
+    // invisible in Base's shard. The trim must be refused, even when the
+    // verifier promotes everything.
+    if !has_python() {
+        eprintln!("skipped: python3 not found");
+        return;
+    }
+    let root = fake_verifier("perm", PROMOTE_ALL);
+    let out = tmp("perm");
+    run(&[
+        "audit", "--out", out.to_str().unwrap(), "--jsonl", &fixture("base.jsonl"), "--jsonl", &fixture("use.jsonl"),
+        "--whole-project", "--verify-top", "50", "--verifier-root", root.to_str().unwrap(),
+    ]);
+    let d = dossier(&out);
+    assert_eq!(d["trim"]["status"], "refused:attribute-environment");
+    assert!(d["trim"]["removable_duplicates"].as_array().unwrap().is_empty());
+    assert!(d["trim"]["unreferenced_theorems"].as_array().unwrap().is_empty());
+    assert_eq!(d["attribute_environment"]["final"], false);
+    let _ = std::fs::remove_dir_all(&out);
+    let _ = std::fs::remove_dir_all(&root);
+}
+
+#[test]
 fn verifier_failures_and_bad_rows_promote_nothing() {
     if !has_python() {
         eprintln!("skipped: python3 not found");
@@ -162,7 +187,7 @@ fn verifier_failures_and_bad_rows_promote_nothing() {
         let out = tmp(tag);
         run(&[
             "audit", "--out", out.to_str().unwrap(), "--jsonl", &fixture("base.jsonl"), "--jsonl", &fixture("use.jsonl"),
-            "--whole-project", "--verify-top", "50", "--verifier-root", root.to_str().unwrap(),
+            "--whole-project", "--single-environment", "--verify-top", "50", "--verifier-root", root.to_str().unwrap(),
         ]);
         let d = dossier(&out);
         assert_eq!(d["replay"]["promoted"], 0, "{tag}");

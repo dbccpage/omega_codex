@@ -32,11 +32,12 @@ use crate::application::export_pool_op::{run_export_pool, ExportPoolConfig};
 use crate::application::normal_forms_op::{audit_scan, CorpusSource, NormalFormsOptions};
 use crate::application::sync_op::{run_sync, SyncConfig};
 use crate::domain::audit::{
-    dup_clusters, hubs, judge_rows, replay_candidates, rev_index, trim_report, AuditDecl,
+    dup_clusters, hubs, AttrFacts, judge_rows, replay_candidates, rev_index, trim_report, AuditDecl,
     DupCluster, Hub, RepFacts, ReplayCandidate, ReplayVerdict, TrimInputs, TrimReport,
     AUDIT_SCHEMA, STANDARD_AXIOMS,
 };
 use crate::domain::axiom_census::{run_census, CensusOptions, CensusReport};
+use crate::infrastructure::export_runner::query_final_env_attributes;
 use crate::infrastructure::replay_runner::{run_replay, sha256_hex, ReplayConfig, ReplayRun};
 use crate::infrastructure::sync_store::SyncStore;
 use crate::outcome::{EngineError, EngineResult, MathematicalOutcome, RefusalReason};
@@ -61,7 +62,10 @@ pub enum AuditInput {
     /// An existing export or corpus database. `whole_project` is the
     /// caller's statement that it covers the whole project (needed for the
     /// trim certificate).
-    Corpus { source: CorpusSource, whole_project: bool },
+    /// `single_environment` is the caller's statement that the records'
+    /// attributes were queried with every project module loaded (one
+    /// `--pairs` export of all modules); needed for the trim certificate.
+    Corpus { source: CorpusSource, whole_project: bool, single_environment: bool },
     Project(ProjectInput),
 }
 
@@ -150,6 +154,7 @@ pub struct Dossier {
     pub replay: ReplaySection,
     pub dependency_hubs: Vec<Hub>,
     pub dependency_lists_complete: bool,
+    pub attribute_environment: Value,
     pub trim: TrimReport,
     pub non_claims: Vec<String>,
 }
@@ -206,7 +211,16 @@ fn refused<T>(code: &str, detail: impl Into<String>) -> EngineResult<T> {
 
 /// Run `sync` and `export-pool`, then collect this output directory's done
 /// shards (each re-hashed against its recorded SHA-256).
-fn run_project(p: &ProjectInput) -> EngineResult<(Vec<PathBuf>, Value, bool, String)> {
+struct ProjectRun {
+    shards: Vec<PathBuf>,
+    summary: Value,
+    whole: bool,
+    detail: String,
+    /// `(module, .olean)` of every exported module.
+    pairs: Vec<(String, PathBuf)>,
+}
+
+fn run_project(p: &ProjectInput) -> EngineResult<ProjectRun> {
     let sync = match run_sync(&SyncConfig {
         root: p.root.clone(),
         module_root: None,
@@ -242,6 +256,7 @@ fn run_project(p: &ProjectInput) -> EngineResult<(Vec<PathBuf>, Value, bool, Str
     let mut jobs: Vec<_> = store.export_jobs()?.into_iter().collect();
     jobs.sort_by(|a, b| a.0.cmp(&b.0));
     let mut shards = Vec::new();
+    let mut pairs = Vec::new();
     for (path, row) in &jobs {
         if row.state != "done" || Path::new(&row.out_dir) != out_dir {
             continue;
@@ -263,6 +278,7 @@ fn run_project(p: &ProjectInput) -> EngineResult<(Vec<PathBuf>, Value, bool, Str
             ));
         }
         shards.push(shard);
+        pairs.push((row.module.clone(), crate::application::export_pool_op::olean_path(&p.olean_root, &row.module)));
     }
     let failed: usize = pool.failed.values().sum();
     let mut gaps = Vec::new();
@@ -303,7 +319,7 @@ fn run_project(p: &ProjectInput) -> EngineResult<(Vec<PathBuf>, Value, bool, Str
         "export_dir": pool.out_dir,
         "shards": shards.len(),
     });
-    Ok(MathematicalOutcome::Accepted((shards, summary, whole, detail)))
+    Ok(MathematicalOutcome::Accepted(ProjectRun { shards, summary, whole, detail, pairs }))
 }
 
 pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
@@ -312,13 +328,22 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
     if replay_dir.exists() {
         fs::remove_dir_all(&replay_dir).map_err(|e| io(&replay_dir, e))?;
     }
+    let mut final_env: Option<(Vec<(String, PathBuf)>, PathBuf, u64)> = None;
+    let mut attributes_final = false;
+    let mut attributes_detail = String::new();
     let (source, project, corpus_whole, corpus_whole_detail, mode, lean_path_default) =
         match &cfg.input {
-            AuditInput::Corpus { source, whole_project } => {
+            AuditInput::Corpus { source, whole_project, single_environment } => {
                 let detail = if *whole_project {
                     "caller states the export covers the whole project (--whole-project)".to_owned()
                 } else {
                     "caller-supplied export; coverage of the project unknown (pass --whole-project to assert it)".to_owned()
+                };
+                attributes_final = *single_environment;
+                attributes_detail = if *single_environment {
+                    "caller states the attributes were queried with every module loaded (--single-environment)".into()
+                } else {
+                    "caller-supplied export: attributes may come from per-module environments, where an attribute added in a later module is not visible (pass --single-environment to assert otherwise, or use --project)".into()
                 };
                 let mode = match source {
                     CorpusSource::Db(_) => "db",
@@ -327,11 +352,12 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
                 (source.clone(), Value::Null, *whole_project, detail, mode, Vec::new())
             }
             AuditInput::Project(p) => match run_project(p)? {
-                MathematicalOutcome::Accepted((shards, summary, whole, detail)) => {
-                    if shards.is_empty() {
-                        return refused("no-exported-modules", detail);
+                MathematicalOutcome::Accepted(run) => {
+                    if run.shards.is_empty() {
+                        return refused("no-exported-modules", run.detail);
                     }
-                    (CorpusSource::Jsonl(shards), summary, whole, detail, "project", vec![p.olean_root.clone()])
+                    final_env = Some((run.pairs, p.exporter.clone(), p.timeout_s));
+                    (CorpusSource::Jsonl(run.shards), run.summary, run.whole, run.detail, "project", vec![p.olean_root.clone()])
                 }
                 other => return Ok(non_accepted(other)),
             },
@@ -450,6 +476,55 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
     for c in clusters.iter().take(cfg.cluster_limit) {
         cluster_out.push(cluster_view(c, &verdicts));
     }
+    // Attributes of every possible removal, re-queried in one environment
+    // that loads every exported module (project mode).
+    let mut attr_changes: Vec<Value> = Vec::new();
+    let mut decls_final: Vec<AuditDecl> = decls.clone();
+    if let Some((pairs, exporter, timeout_s)) = &final_env {
+        let mut wanted: BTreeSet<String> = verdicts.iter().filter(|v| v.promoted).map(|v| v.right.clone()).collect();
+        for d in decls.iter().filter(|d| d.kind == "theorem" && rev.count(&d.name) == 0) {
+            wanted.insert(d.name.clone());
+        }
+        let lean_path: Vec<String> = lean_path_default.iter().map(|p| p.display().to_string()).collect();
+        match query_final_env_attributes(
+            exporter,
+            &lean_path.join(":"),
+            pairs,
+            &wanted,
+            &cfg.out_dir,
+            Duration::from_secs(*timeout_s),
+        ) {
+            Ok(found) => {
+                attributes_final = true;
+                attributes_detail = format!(
+                    "attributes of {} possible removals re-queried in one environment loading all {} exported modules",
+                    wanted.len(),
+                    pairs.len()
+                );
+                for d in decls_final.iter_mut().filter(|d| wanted.contains(&d.name)) {
+                    let fresh = match found.get(&d.name) {
+                        Some(a) => AttrFacts::from_record(&json!({"attributes": a})),
+                        None => AttrFacts { status: "final-environment-missing".into(), ..AttrFacts::default() },
+                    };
+                    if fresh.status != d.attrs.status || fresh.elaboration != d.attrs.elaboration {
+                        attr_changes.push(json!({"name": d.name, "per_module": d.attrs.elaboration,
+                            "final_environment": fresh.elaboration, "final_status": fresh.status}));
+                    }
+                    d.attrs = fresh;
+                }
+            }
+            Err(e) => {
+                attributes_final = false;
+                attributes_detail = format!("final-environment attribute query failed: {e}");
+            }
+        }
+    }
+    let attribute_environment = json!({
+        "final": attributes_final,
+        "detail": attributes_detail,
+        "changed_from_per_module_export": attr_changes,
+    });
+    let decls = &decls_final;
     let trim = trim_report(&TrimInputs {
         decls,
         rev: &rev,
@@ -457,6 +532,8 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
         verdicts: &verdicts,
         corpus_whole,
         corpus_whole_detail: corpus_whole_detail.clone(),
+        attributes_final,
+        attributes_detail: attributes_detail.clone(),
         unreferenced_limit: cfg.unreferenced_limit,
     });
     let mut kind_counts: BTreeMap<String, usize> = BTreeMap::new();
@@ -510,6 +587,7 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
         replay,
         dependency_hubs: hub_list,
         dependency_lists_complete: rev.complete,
+        attribute_environment,
         trim,
         non_claims: non_claims(),
     };

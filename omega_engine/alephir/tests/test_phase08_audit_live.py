@@ -7,7 +7,8 @@ Builds the adversarial Lake package `src/alephir/tests/fixtures/phase08/project`
 environment mode with proofs, census, duplicate clusters, Lean replay of the
 top clusters through `verify_replay`, the trim certificate and the dossier.
 Checks the four TARGET 008 counterexamples: (a) hidden transitive
-`native_decide`, (b) a `@[simp]` duplicate used by `simp` in another file,
+`native_decide`, (b) a `@[simp]` duplicate used by `simp` in another file (and one made
+`@[simp]` only by a later file),
 (c) a universe-specialized false duplicate, (d) a genuine duplicate theorem.
 Needs `lean`/`lake` 4.35 on PATH, a built `aleph-ir` and `aleph-export-ir`.
 """
@@ -99,6 +100,12 @@ class TestPhase08AuditLive(unittest.TestCase):
         self.assertEqual(rem["triple_eq'"]["kept_duplicate"], "triple_eq")
         self.assertNotIn("instInhabitedWrap", rem)
         self.assertNotIn("Wrap.toNat", rem)  # @[coe]
+        # @[simp] added in Use.lean, after the module that declares it: seen only in the
+        # final environment, so quad_eq' is kept.
+        self.assertNotIn("quad_eq'", rem)
+        changed = {c["name"]: c for c in self.d["attribute_environment"]["changed_from_per_module_export"]}
+        self.assertEqual(changed["quad_eq'"]["final_environment"], ["simp"])
+        self.assertTrue(self.d["attribute_environment"]["final"])
 
     def test_c_universe_specialized_false_duplicate(self) -> None:
         members = {m for c in self.d["clusters"] for m in c["members"]}

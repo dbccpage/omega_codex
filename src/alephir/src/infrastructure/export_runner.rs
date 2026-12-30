@@ -387,3 +387,72 @@ fn check_receipt_transport(line: &str, job: &ExportJob) -> Result<Vec<String>, E
         })
         .collect()
 }
+
+/// Query declaration attributes in ONE environment that loads every given
+/// module (`aleph-export-ir --pairs M1 F1 M2 F2 ...`, no proofs). An
+/// attribute added in a later module (`attribute [simp] foo` in a file that
+/// imports `foo`'s module) is only visible in such an environment, not in
+/// the per-module export of `foo`'s module. Returns `attributes` per
+/// requested name (`Value::Null` when the record has none); a name absent
+/// from the map was not exported. Any failure is an `Err`: the caller then
+/// certifies no removal.
+pub fn query_final_env_attributes(
+    exporter: &Path,
+    lean_path: &str,
+    pairs: &[(String, PathBuf)],
+    names: &std::collections::BTreeSet<String>,
+    scratch: &Path,
+    timeout: Duration,
+) -> Result<std::collections::BTreeMap<String, serde_json::Value>, String> {
+    use std::io::BufRead;
+    let out_path = scratch.join("final_env_attributes.jsonl");
+    let err_path = scratch.join("final_env_attributes.stderr");
+    let out = fs::File::create(&out_path).map_err(|e| format!("{}: {e}", out_path.display()))?;
+    let err = fs::File::create(&err_path).map_err(|e| format!("{}: {e}", err_path.display()))?;
+    let mut cmd = Command::new(exporter);
+    cmd.arg("--pairs");
+    for (m, f) in pairs {
+        cmd.arg(m).arg(f);
+    }
+    cmd.env("LEAN_PATH", lean_path);
+    cmd.stdin(Stdio::null()).stdout(out).stderr(err);
+    own_process_group(&mut cmd);
+    let mut child = cmd.spawn().map_err(|e| format!("exporter spawn failed: {e}"))?;
+    let deadline = Instant::now() + timeout;
+    let status = loop {
+        match child.try_wait().map_err(|e| e.to_string())? {
+            Some(st) => break st,
+            None if Instant::now() >= deadline => {
+                kill_tree(&mut child);
+                return Err(format!("final-environment export timed out after {} s", timeout.as_secs()));
+            }
+            None => std::thread::sleep(Duration::from_millis(50)),
+        }
+    };
+    if !status.success() {
+        let tail = fs::read_to_string(&err_path).unwrap_or_default();
+        let tail: String = tail.chars().rev().take(600).collect::<Vec<_>>().into_iter().rev().collect();
+        return Err(format!("final-environment export exited with {status}: {tail}"));
+    }
+    let mut found = std::collections::BTreeMap::new();
+    let f = fs::File::open(&out_path).map_err(|e| e.to_string())?;
+    for (i, line) in std::io::BufReader::new(f).lines().enumerate() {
+        let line = line.map_err(|e| e.to_string())?;
+        if line.trim().is_empty() {
+            continue;
+        }
+        let rec = parse_json_bounded(&line, MAX_JSON_DEPTH)
+            .map_err(|e| format!("final-environment export line {}: {}", i + 1, e.detail))?;
+        let Some(name) = rec.get("name").and_then(serde_json::Value::as_str) else {
+            return Err(format!("final-environment export line {}: no name", i + 1));
+        };
+        if names.contains(name) {
+            if found.contains_key(name) {
+                return Err(format!("final-environment export: {name} exported twice"));
+            }
+            found.insert(name.to_owned(), rec.get("attributes").cloned().unwrap_or(serde_json::Value::Null));
+        }
+    }
+    let _ = fs::remove_file(&out_path);
+    Ok(found)
+}

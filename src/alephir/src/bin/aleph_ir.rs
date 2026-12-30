@@ -1787,7 +1787,7 @@ fn run_axiom_census(args: &[String]) -> ExitCode {
 fn run_audit_cmd(args: &[String]) -> ExitCode {
     use aleph_ir::application::audit_op::{run_audit, AuditConfig, AuditInput, ProjectInput, VerifyOptions};
     use aleph_ir::application::normal_forms_op::CorpusSource;
-    let usage = "usage: aleph-ir audit --out <dir> (--project <lean root> --olean-root <dir> --exporter <aleph-export-ir> [--sync-db P] [--export-dir D] [--prefix P] [--toolchain-libdir D] [--export-timeout-s S] | --db <corpus.sqlite> [--whole-project] | --jsonl <file>... [--whole-project]) [--verify-top K] [--verify-max-members N] [--python BIN] [--verifier-root DIR] [--lean BIN] [--import M]... [--lean-path DIR]... [--verify-timeout-s S] [--jobs N] [--cluster-limit N] [--census-limit N] [--hub-limit N] [--unreferenced-limit N]";
+    let usage = "usage: aleph-ir audit --out <dir> (--project <lean root> --olean-root <dir> --exporter <aleph-export-ir> [--sync-db P] [--export-dir D] [--prefix P] [--toolchain-libdir D] [--export-timeout-s S] | --db <corpus.sqlite> [--whole-project] [--single-environment] | --jsonl <file>... [--whole-project] [--single-environment]) [--verify-top K] [--verify-max-members N] [--python BIN] [--verifier-root DIR] [--lean BIN] [--import M]... [--lean-path DIR]... [--verify-timeout-s S] [--jobs N] [--cluster-limit N] [--census-limit N] [--hub-limit N] [--unreferenced-limit N]";
     let mut out: Option<PathBuf> = None;
     let mut db: Option<PathBuf> = None;
     let mut jsonl: Vec<PathBuf> = Vec::new();
@@ -1800,6 +1800,7 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
     let mut toolchain_libdir: Option<PathBuf> = None;
     let mut export_timeout_s: u64 = 600;
     let mut whole = false;
+    let mut single_env = false;
     let mut verify_top: Option<usize> = None;
     let mut max_members: usize = 8;
     let mut python = PathBuf::from("python3");
@@ -1818,6 +1819,11 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
         let flag = args[i].as_str();
         if flag == "--whole-project" {
             whole = true;
+            i += 1;
+            continue;
+        }
+        if flag == "--single-environment" {
+            single_env = true;
             i += 1;
             continue;
         }
@@ -1870,8 +1876,8 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
             let (Some(olean_root), Some(exporter)) = (olean_root, exporter) else {
                 return emit_error("usage", format!("--project needs --olean-root and --exporter\n{usage}"));
             };
-            if whole {
-                return emit_error("usage", "--whole-project is decided by the export for --project");
+            if whole || single_env {
+                return emit_error("usage", "--whole-project and --single-environment are decided by the export for --project");
             }
             AuditInput::Project(ProjectInput {
                 root,
@@ -1885,8 +1891,8 @@ fn run_audit_cmd(args: &[String]) -> ExitCode {
                 timeout_s: export_timeout_s,
             })
         }
-        (None, Some(d), true) => AuditInput::Corpus { source: CorpusSource::Db(d), whole_project: whole },
-        (None, None, false) => AuditInput::Corpus { source: CorpusSource::Jsonl(jsonl), whole_project: whole },
+        (None, Some(d), true) => AuditInput::Corpus { source: CorpusSource::Db(d), whole_project: whole, single_environment: single_env },
+        (None, None, false) => AuditInput::Corpus { source: CorpusSource::Jsonl(jsonl), whole_project: whole, single_environment: single_env },
         _ => return emit_error("usage", usage),
     };
     let verify = verify_top.map(|top| VerifyOptions {

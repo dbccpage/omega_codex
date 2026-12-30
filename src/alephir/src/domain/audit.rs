@@ -432,6 +432,10 @@ pub struct TrimInputs<'a> {
     /// The audited corpus is the whole project (else refused).
     pub corpus_whole: bool,
     pub corpus_whole_detail: String,
+    /// Attributes come from one environment that loads every corpus module
+    /// (else an attribute added in a later module could be missed).
+    pub attributes_final: bool,
+    pub attributes_detail: String,
     pub unreferenced_limit: usize,
 }
 
@@ -494,6 +498,9 @@ pub fn trim_report(inp: &TrimInputs<'_>) -> TrimReport {
     } else if !inp.rev.ambiguous.is_empty() {
         report.status = "refused:ambiguous-names".into();
         report.status_detail = format!("{} names held by more than one declaration", inp.rev.ambiguous.len());
+    } else if !inp.attributes_final {
+        report.status = "refused:attribute-environment".into();
+        report.status_detail = inp.attributes_detail.clone();
     } else if !inp.rev.complete {
         report.status = "refused:dependency-lists-incomplete".into();
         report.status_detail = format!(
@@ -649,6 +656,8 @@ mod tests {
             verdicts: &verdicts,
             corpus_whole: true,
             corpus_whole_detail: String::new(),
+            attributes_final: true,
+            attributes_detail: String::new(),
             unreferenced_limit: 10,
         });
         assert_eq!(rep.status, "certified");
@@ -677,7 +686,8 @@ mod tests {
         let verdicts = judge_rows(&cands, Some(&rows));
         let rep = trim_report(&TrimInputs {
             decls: &decls, rev: &rev, clusters: &clusters, verdicts: &verdicts,
-            corpus_whole: true, corpus_whole_detail: String::new(), unreferenced_limit: 10,
+            corpus_whole: true, corpus_whole_detail: String::new(), attributes_final: true,
+            attributes_detail: String::new(), unreferenced_limit: 10,
         });
         assert!(rep.removable_duplicates.is_empty());
         assert!(rep.refused_duplicates[0].reasons.iter().any(|r| r.contains("simp")));
@@ -719,7 +729,8 @@ mod tests {
         let clusters = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
         let mk = |decls: &[AuditDecl], rev: &RevIndex, whole: bool| trim_report(&TrimInputs {
             decls, rev, clusters: &clusters, verdicts: &verdicts,
-            corpus_whole: whole, corpus_whole_detail: "caller export".into(), unreferenced_limit: 10,
+            corpus_whole: whole, corpus_whole_detail: "caller export".into(), attributes_final: true,
+            attributes_detail: String::new(), unreferenced_limit: 10,
         });
         let r = mk(&decls, &rev, false);
         assert_eq!(r.status, "refused:corpus-coverage");

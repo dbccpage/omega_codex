@@ -1,6 +1,9 @@
 import AuditFix.Base
 /-! Phase 08 adversarial audit fixture, user module. AuthorityEffect: None. -/
 
+-- quad_eq' gets @[simp] here, after its declaring module.
+attribute [simp] quad_eq'
+
 -- uses double_eq only through the simp set.
 theorem use_double (n : Nat) : double n = 2 * n := by simp
 

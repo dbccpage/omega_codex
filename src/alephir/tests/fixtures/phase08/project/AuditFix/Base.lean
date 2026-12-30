@@ -13,6 +13,10 @@ def triple (n : Nat) : Nat := n + n + n
 @[simp] theorem triple_eq (n : Nat) : triple n = 3 * n := by unfold triple; omega
 theorem triple_eq' (n : Nat) : triple n = 3 * n := by unfold triple; omega
 
+-- a duplicate pair whose second member becomes @[simp] only in Use.lean.
+theorem quad_eq (n : Nat) : n + n + n + n = 4 * n := by omega
+theorem quad_eq' (n : Nat) : n + n + n + n = 4 * n := by omega
+
 -- an instance and a coercion with duplicate statements
 structure Wrap where
   val : Nat
