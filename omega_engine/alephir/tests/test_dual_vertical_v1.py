@@ -668,10 +668,12 @@ class TestDualVerticalV1(unittest.TestCase):
         )
         self.assertTrue(canonical_core.is_file(), f"missing {canonical_core}")
         self.assertNotIn("sorry", canonical_core.read_text(encoding="utf-8"))
+        # The AlephCore tree moved to fm/lean/Aleph/Core (one lakefile for fm).
+        core_dir = REPO_ROOT / "fm" / "lean" / "Aleph" / "Core"
         targets = (
-            ("8.1.CodaPrimitiveAxiomatics", one_dir / "AlephCore" / "8.1.CodaPrimitiveAxiomatics.lean"),
+            ("8.1.CodaPrimitiveAxiomatics", core_dir / "8.1.CodaPrimitiveAxiomatics.lean"),
         )
-        lakefile = (one_dir / "lakefile.toml").read_text(encoding="utf-8")
+        lakefile = (REPO_ROOT / "fm" / "lean" / "lakefile.toml").read_text(encoding="utf-8")
         for mod_name, path in targets:
             self.assertTrue(path.is_file(), f"missing {path}")
             text = path.read_text(encoding="utf-8")

@@ -268,6 +268,13 @@ class PreservedReceiptValidates(unittest.TestCase):
         env = _lean_env()
         if not EXPORTER.is_file() or not OLEAN_ROOT.is_dir() or not _lean_available(env):
             self.skipTest("native exporter, its .olean tree or lean not available")
+        built = sorted((OLEAN_ROOT / "Aleph").glob("0.0.0.0.*.olean"))
+        if len(built) < 3:
+            # Build products, not shipped fixtures: name the command, never pass.
+            self.skipTest(
+                f"only {len(built)} Aleph.0.0.0.0.* .olean built; run "
+                "`lake build Aleph.«0.0.0.0.0.MinusOne» Aleph.«0.0.0.0.1.Mark» "
+                "Aleph.«0.0.0.0.2.Relation»` in fm/lean")
         with tempfile.TemporaryDirectory() as tmp:
             base = Path(tmp)
             db = base / "sync.db"

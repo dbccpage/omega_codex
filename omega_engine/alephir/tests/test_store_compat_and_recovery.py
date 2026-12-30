@@ -25,7 +25,7 @@ import unittest
 from pathlib import Path
 
 from aleph_ir.domain import ir
-from aleph_ir.infrastructure import engine_client, index
+from aleph_ir.infrastructure import engine_client
 from aleph_ir.infrastructure import index_builds as _ixb
 from aleph_ir.infrastructure import index_schema as _ixs
 from aleph_ir.infrastructure import index_expr as _ixx
