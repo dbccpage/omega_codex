@@ -35,6 +35,7 @@ Each defect got a failing test or a measurement first, on the unmodified tree. O
 
 ## Schema changes
 
+- New (second review): store schema `aleph_ir.sync-store/v3` (`export_job.out_dir`; a v2 store is refused `sync-store-schema-mismatch`), report fields `out_dir`, `orphan_files_removed`, `stale_jobs_deferred`, refusal `export-out-foreign`, job reason `artifact-changed-during-export` from the input fence.
 - New (corrective pass): store schema `aleph_ir.sync-store/v2` (an older store is refused `sync-store-schema-mismatch`, not migrated), `export_job` binding columns (`timeout_s`, `artifact_root`, `artifact_set_digest`, `env_digest`, `env_modules_json`, `receipt_file`, `receipt_sha256`, `receipt_bytes`, `receipt_json`), table `export_artifact` (identity cache), `aleph_ir.export-pool-report/v2`, `state_digest_encoding = sha256/len64be-fields/v2`, environment digest `aleph_ir.export-env/v1`.
 - New (first pass): `aleph_ir.sync-store/v1` (SQLite tables `sync_meta`, `sync_file`, `sync_closure`, `sync_run`, `export_job`), `aleph_ir.sync-report/v1`, `aleph_ir.export-pool-report/v1`, `aleph_ir.import-header-cases/v1` (shared cases file).
 - Changed: `aleph-ir inventory *` output is now `aleph_ir.engine_result/v1` with the old object as `payload`. Only consumer found: `src/alephir/tests/inventory_parity.py` (updated). `converge.py inventory` is a separate Python command and is unchanged.
@@ -47,10 +48,12 @@ Each defect got a failing test or a measurement first, on the unmodified tree. O
 - `dep-fp/v1` closure per file via the existing Rust `fingerprint_dependencies`; import status (`resolved`, `ambiguous`, `unsupported`, `external`, `missing`) ported from `Inventory._import_status`, including its file-system probes for unresolved names.
 - Crash safety: fact rows commit in batches (each row records the bytes it hashed); deletions, changed closures and the run's `complete` mark commit in one transaction. `state_digest` = SHA-256 over the joined fact + closure rows in path order (no stat facts, no timestamps), each field length-prefixed (F09).
 - Publication (F01): the database is published only while its newest `sync_run` row is `complete`; a run writes its `running` row before its first fact batch.
-- Ownership (F05): a run holds `<db>.owner.lock` (OS advisory lock, released by the OS when the process dies); a competing `sync` or `export-pool` refuses `store-busy` (exit 11).
+- Ownership (F05): a run holds `<db>.owner.lock`, derived from the resolved database path (symlinks and `..` resolved; second review P2) (OS advisory lock, released by the OS when the process dies); a competing `sync` or `export-pool` refuses `store-busy` (exit 11).
 - `--max-reads N`: budget stop (exit 13) after N files read and committed. `--verify-all`: re-read everything.
 
 `export-pool` semantics (after the corrective pass): refuses `sync-required` (never synced) or `sync-unpublished` (newest run not complete); owns the database lock and `<out>/.export-pool.lock` (else `store-busy` / `export-out-busy`); per Lean module, olean = `<olean-root>/<components>.olean`. A `done` job is current only when closure fingerprint, exporter SHA-256, settings, canonical artifact root, the environment digest (toolchain library digest over every `.olean*` under `lean --print-libdir` or `--toolchain-libdir`; the module's own `.olean`/`.olean.server`/`.olean.private`; the same three of every project module in the receipt's `loaded_modules`), and the SHA-256 of shard and receipt files all equal the row. File identities: cached SHA-256 reused when size and mtime are unchanged and the mtime is 2 s older than the hash; `--verify-artifacts` rehashes everything. Failed jobs are retried with `--retry-failed` or when the timeout changes. `--limit N` is a budget stop. `done` means exit 0, every stdout line a JSON record of that module, exactly one receipt whose `module_identity` is the module, `requested_artifact` the `.olean` and `artifact_digest` the pre-run SHA-256; the receipt line is kept verbatim as `<shard-stem>.receipt.json` and in `export_job.receipt_json`. It does not validate or authenticate the receipt, or claim completeness (stated in `non_claims`).
+
+After the second review: every own and loaded project artifact role must predate the export start by the 2 s window and keep the identity taken before the job (input fence), else the job fails `artifact-changed-during-export` and the next run retries it without `--retry-failed`. Job rows carry their canonical output directory; a row from another directory re-exports here and its old files are removed there under that directory's lock (busy: left for that directory's sweep). An output directory belongs to one sync database (`<out>/.export-pool.owner`); recovery removes final shard and receipt files under `shards/` that no row of this directory names.
 
 ## Corrective pass (review of `ecba7fe0`, F01-F10)
 
@@ -68,6 +71,19 @@ Each control is a test in `tests/r10_phase05_export_pool.rs` (CLI only). The sam
 | F08 | Timeout absent from the retry key | changed timeout: not retried | `timeout_s` column; reason `timeout-changed` | retried |
 | F09 | Delimiter-joined state digest | (framing ambiguity; no behavioural control) | length-prefixed fields, `state_digest_encoding` in the report | digests stable across resume/kill tests |
 | F10 | Closure computation not incremental | (wording) | `incremental_scope` field in every sync report | stated: reads and row writes incremental, closure computation full-graph |
+
+## Second review (of `2abc14bf`, four findings)
+
+Controls are the `r2_*` tests in `tests/r10_phase05_export_pool.rs`. Run against `2abc14bf` (`git worktree`, same test file): 5 of 5 FAILED. After the repair (`75bfa2d2`): 25 of 25 pass.
+
+| Id | Finding | Control on `2abc14bf` (CHECKED) | Repair | After (CHECKED) |
+|---|---|---|---|---|
+| P1 | Dependency rebuilt during the first export left a stale shard current, also under `--verify-artifacts` | stand-in exporter rewrites `M0.olean` after reading it while exporting M1: job `done`, no failure recorded | input fence over the module's and loaded project modules' `.olean`/`.server`/`.private` after each job | job fails `artifact-changed-during-export`, no shard; next strict run re-exports (`previous-artifact-changed-during-export`), the run after skips it |
+| P2 | Symlink to the database bypassed the owner lock | `sync --db alias.db` committed while a pool held the real database's lock (exit 0) | `resolve_db_path` before deriving the lock, same path opened, in `sync` and `export-pool` | refused `store-busy`; after release the alias syncs the same database (0 reads) |
+| P2 | Switching `--out` left a deleted module's shard behind | export to A, delete M1, run on B, back to A: 2 shards in A (want 1) | `export_job.out_dir`; foreign files removed under the foreign lock; reason `out-dir-changed` | A holds only M0, B none, one receipt in A |
+| P2 | Crash between rename and job row orphaned files | planted crash state (final shard and receipt under `shards/`, no row; source then deleted): both files survive | orphan sweep against this directory's rows; `.export-pool.owner` so a second database refuses (`export-out-foreign`) instead of sweeping another database's files | 2 orphans removed; second database refused, nothing removed |
+
+The crash control plants the post-crash disk state; it does not time a real SIGKILL into the microseconds between rename and row write (REPORTED as a limit of the control). Two existing tests now age rewritten `.olean`s (`write_old`), because a rewrite inside the fence window is, by design, a transient failure.
 
 ## Benchmarks (CHECKED, this machine)
 
@@ -112,6 +128,17 @@ Live export-pool after the corrective pass (`fm/lean/Aleph`, 4 jobs, real export
 | rerun, fast path | 0 | 116 | 18,037 / 17 | 2,959,167 | 0.09 s | 0.25 s |
 | rerun, `--verify-artifacts` | 0 | 116 | 18,037 / 7,989 | 1,853,295,471 | 0.63 s (warm page cache) | 0.80 s |
 
+After the second review (`75bfa2d2`, same tree, fresh v3 store; `sync` first run 25.4 s):
+
+| Run | Exported | Current | Identities checked / hashed | Bytes hashed | Identity phase | Wall |
+|---|---|---|---|---|---|---|
+| first | 116 (0 fence failures) | 0 | 18,952 / 7,757 | 1,803,683,960 | 3.8 s | 20.7 s |
+| rerun, fast path | 0 | 116 | 18,037 / 232 | 49,611,511 | 0.43 s | 0.60 s |
+| rerun, fast path | 0 | 116 | 18,037 / 14 | 2,638,449 | 0.39 s | 0.56 s |
+| rerun, `--verify-artifacts` | 0 | 116 | 18,037 / 7,989 | 1,853,295,471 | 0.91 s | 1.08 s |
+
+The fence adds stats, not hashes, on this tree (no artifact moved during the run). Reruns are about 0.3 s slower than the table above; the identity phase dominates and the sweep walks `shards/`; the runs were not interleaved, so page-cache state differs (not isolated further).
+
 Strict-mode cost is reported separately: 1.85 GB hashed per run (toolchain library 1.8 GB plus project artifacts, shards and receipts); with a cold page cache this is bounded by disk read speed. The first run's 3.4 s identity phase is the one-time toolchain hash that the fast path then reuses. 116 modules (not 114 as in the first pass) had `.olean`s: two more were built in the meantime.
 
 ## Parity with the Python reference (CHECKED)
@@ -128,6 +155,9 @@ dep-fp/v1 and Tarjan parity on the graph cases of `inventory_parity.py`: 20/20.
 
 | Command | Result |
 |---|---|
+| `cargo test --release --no-fail-fast` (src/alephir), second review | 145 passed, 0 failed (r10: 25) |
+| `r2_*` controls against `2abc14bf` | 0 passed, 5 failed; with the new-field assertion removed, the out-dir control fails on its behaviour (2 shards in A) |
+| `python3 -m pytest -q tests/test_phase05_rust_corpus.py`, second review | 6 passed |
 | `cargo test --release --no-fail-fast` (src/alephir), corrective pass | 140 passed, 0 failed (72 lib + 2 + 3 + 20 + 5 + 4 + 11 + 11 + 2 + 10) |
 | same test file `r10` against the reviewed binary `ecba7fe0` | 6 passed, 14 failed (all 13 controls + `rebuilt_olean...`) |
 | `cargo test --release --no-fail-fast`, first pass | 127 passed (debug: 127) |
@@ -145,6 +175,8 @@ dep-fp/v1 and Tarjan parity on the graph cases of `inventory_parity.py`: 20/20.
 - Concurrent `sync` runs on one database: one owner per operation (F05); the others refuse `store-busy`. A killed run leaves its `sync_run` row `running` (not relabelled), which keeps the database unpublished until a later run completes.
 - ASSUMED (export fast path): as for sources, an artifact, shard or receipt change moves size or mtime outside the 2 s window; `--verify-artifacts` removes the assumption at the cost reported above.
 - ASSUMED: toolchain modules are bound collectively through the toolchain library digest; modules the exporter loaded that are under neither the artifact root nor the toolchain library fail the job (`env-module-unresolved`). Imported project modules are bound by digest in the job's environment digest, not authenticated in the receipt (`environment_authenticated` stays the receipt's own claim).
+- ASSUMED (input fence): a rebuild of an artifact during an export moves its mtime past the export start minus 2 s. A rewrite that restores an older mtime during the export, or a change to a toolchain file during the run, is not seen by the fence (toolchain files are bound once per run). The exporter reports loaded module names, not their digests, so the fence binds by time plus the pre-job identity, not by what the exporter hashed.
+- A rebuild less than 2 s before a job starts fails that job (`artifact-changed-during-export`); the next run retries it automatically.
 - The lock is advisory: a tool that ignores `<db>.owner.lock` can still write the database.
 
 ## Unsupported or deferred (OPEN)
@@ -167,7 +199,7 @@ dep-fp/v1 and Tarjan parity on the graph cases of `inventory_parity.py`: 20/20.
 
 ## Files
 
-Rust (`src/alephir`): `Cargo.toml`/`Cargo.lock` (`rayon`), `src/domain/import_header.rs` (new), `src/infrastructure/source_scan.rs` (new), `src/infrastructure/sync_store.rs` (new), `src/infrastructure/export_runner.rs` (new), `src/application/sync_op.rs` (new), `src/application/export_pool_op.rs` (new), `src/infrastructure/sqlite_ffi.rs` (repair f), `src/infrastructure/owner_lock.rs` (corrective pass, new), `src/bin/aleph_ir.rs` (`sync`, `export-pool`, inventory envelope), module lists, tests `r8_phase05_import_header.rs`, `r9_phase05_sync.rs`, `r10_phase05_export_pool.rs` (new), `m1_cli_contract.rs`, `inventory_parity.py`.
+Rust (`src/alephir`): `Cargo.toml`/`Cargo.lock` (`rayon`), `src/domain/import_header.rs` (new), `src/infrastructure/source_scan.rs` (new), `src/infrastructure/sync_store.rs` (new), `src/infrastructure/export_runner.rs` (new), `src/application/sync_op.rs` (new), `src/application/export_pool_op.rs` (new), `src/infrastructure/sqlite_ffi.rs` (repair f), `src/infrastructure/owner_lock.rs` (corrective pass, new; `resolve_db_path` in the second review), `src/bin/aleph_ir.rs` (`sync`, `export-pool`, inventory envelope), module lists, tests `r8_phase05_import_header.rs`, `r9_phase05_sync.rs`, `r10_phase05_export_pool.rs` (new), `m1_cli_contract.rs`, `inventory_parity.py`.
 
 Python (`omega_engine/alephir`): `tests/test_phase05_rust_corpus.py` (new), `tests/fixtures/import_header_v3/cases.json` (new). No production Python changed.
 
@@ -177,5 +209,5 @@ Python (`omega_engine/alephir`): `tests/test_phase05_rust_corpus.py` (new), `tes
 - The shared cases file `tests/fixtures/import_header_v3/cases.json` must stay green in both languages; bump `import-parser/v3` in both on any grammar change.
 - `inventory` now speaks the envelope; any new consumer must read `payload`.
 - Windows live run and the POSIX-only stand-in exporter tests are still owed (TARGET 006). The lock uses `File::try_lock` (portable), process-group kill is Unix-only (`kill_tree` falls back to killing the child).
-- Readiness: F01-F09 closed with controls; F10 stated. Parallel JSONL ingestion and Windows remain OPEN. Phase 06 can start once this PR merges.
+- Readiness: F01-F09 and the four second-review findings closed with controls; F10 stated. Parallel JSONL ingestion and Windows remain OPEN. Phase 06 can start once this PR merges.
 - No claim of Lean reconstruction, mathematical equivalence, verified consolidation or corpus-wide compression is made.
