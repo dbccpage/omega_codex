@@ -30,3 +30,6 @@ bounded_contexts:
   - canonical_root: omega_engine_prompt_civilization
     single_root_enforced: true
     description: Prompt civilization and intelligence metabolism
+  - canonical_root: omega_engine/alephir
+    single_root_enforced: true
+    description: AlephIR Python glue (aleph_ir domain/use_cases/distinctions pure; infrastructure owns files, SQLite, Lean and Rust subprocesses). Rust engine src/alephir owns corpus-scale algorithms.

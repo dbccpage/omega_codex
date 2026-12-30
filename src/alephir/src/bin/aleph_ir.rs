@@ -11,6 +11,7 @@
 //!   2  = usage error or infrastructure EngineError
 
 use aleph_ir::application::compress_op::{run_compress, run_compress_raw};
+use aleph_ir::application::corpus_ops::IngestConfig;
 use aleph_ir::application::corpus_ops::{
     analyze_families, backfill_deps_and_sigs, ingest_jsonl, inspect_declaration,
     query_declarations, query_deps_scoped,
@@ -32,7 +33,7 @@ use aleph_ir::domain::generalize::{
 use aleph_ir::domain::inventory::{
     canon_module, decide_artifact_reuse, fingerprint_dependencies, FingerprintNode, ReuseInputs,
 };
-use aleph_ir::domain::ir_keys::{IngestConfig, QueryFilter};
+use aleph_ir::domain::ir_keys::QueryFilter;
 use aleph_ir::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
 use aleph_ir::outcome::{
     EngineEnvelope, EngineError, MathematicalOutcome, ObstructionWitness, PartialReceipt,

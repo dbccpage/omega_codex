@@ -6,13 +6,14 @@
 //!
 //! AuthorityEffect: None.
 
+use aleph_ir::application::corpus_ops::IngestConfig;
 use aleph_ir::application::corpus_ops::{
     ingest_jsonl, inspect_declaration, query_declarations, query_deps,
 };
 use aleph_ir::application::dag_ops::{analyze_jsonl, verify_witness};
 use aleph_ir::application::generalize_op::run_query_conditions;
 use aleph_ir::domain::expr::Budget;
-use aleph_ir::domain::ir_keys::{IngestConfig, QueryFilter};
+use aleph_ir::domain::ir_keys::QueryFilter;
 use aleph_ir::outcome::MathematicalOutcome;
 use serde_json::{json, Value};
 use std::io::{BufRead, Cursor, Read};

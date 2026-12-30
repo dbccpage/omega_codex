@@ -10,6 +10,7 @@ import os
 from pathlib import Path
 import re
 import shutil
+from contextlib import closing
 import sqlite3
 import subprocess
 import sys
@@ -284,7 +285,7 @@ def persist_audit(db_path: Path, report: dict) -> int:
     """Keep scoped probe history. Only link an exact live source, compiler and artifact."""
     payload = json.dumps(report, sort_keys=True, ensure_ascii=False)
     key = hashlib.sha256(payload.encode()).hexdigest()
-    with sqlite3.connect(db_path, timeout=30) as db:
+    with closing(sqlite3.connect(db_path, timeout=30)) as db, db:
         db.executescript("""
             CREATE TABLE IF NOT EXISTS declaration_audit_run(
               digest TEXT PRIMARY KEY, report_json TEXT NOT NULL);

@@ -28,6 +28,7 @@ import time
 import unittest
 from pathlib import Path
 
+from aleph_ir.infrastructure import executables
 from aleph_ir.domain.module_identity import IMPORT_PARSER_VERSION, parse_import_facts
 from aleph_ir.infrastructure import inventory_store
 from aleph_ir.infrastructure.engine_client import EngineClientError, locate_engine_binary
@@ -198,14 +199,14 @@ echo "{\\"module\\":\\"$1\\",\\"name\\":\\"$1.a\\",\\"source_file\\":\\"$2\\"}"
 echo "{\\"schema\\":\\"aleph_ir.export_receipt/v2\\",\\"module_identity\\":\\"$1\\",\\"requested_artifact\\":\\"$2\\",\\"artifact_digest\\":\\"$SHA\\",\\"provenance\\":{\\"hash_alg\\":\\"sha256\\",\\"loaded_modules\\":[\\"Init\\",\\"$1\\"]}}" >&2
 """
 
-LEAN_BIN = Path("/opt/lean-unpack/lean-4.35.0-linux/bin")
-EXPORTER = FM_LEAN / ".lake" / "build" / "bin" / "aleph-export-ir"
+LEAN_BIN = Path(os.environ.get("LEAN_BIN_DIR", str(executables.default_elan_bindir())))
+EXPORTER = executables.lake_build_bin(FM_LEAN, "aleph-export-ir")
 OLEAN_ROOT = FM_LEAN / ".lake" / "build" / "lib" / "lean"
 
 
 def _lean_env():
     env = dict(os.environ)
-    if (LEAN_BIN / "lean").is_file():
+    if executables.tool_path(LEAN_BIN, "lean").is_file():
         env["PATH"] = f"{LEAN_BIN}{os.pathsep}{env.get('PATH', '')}"
     return env
 

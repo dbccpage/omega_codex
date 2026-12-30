@@ -3,6 +3,7 @@
 //! AuthorityEffect: None.
 
 use aleph_ir::application::corpus_ops::ingest_jsonl;
+use aleph_ir::application::corpus_ops::IngestConfig;
 use aleph_ir::domain::compress::{compress_under_demand, CompressInput};
 use aleph_ir::domain::detect::{alias_whitelist_from_text, detect_cli_payload, DetectRecord};
 use aleph_ir::domain::expr::Budget;
@@ -10,7 +11,6 @@ use aleph_ir::domain::generalize::{
     anti_unify, canonical_condition, substitute, supplied_generator_control, transport_certificate,
     AntiUnifyOutcome,
 };
-use aleph_ir::domain::ir_keys::IngestConfig;
 use aleph_ir::outcome::MathematicalOutcome;
 use serde_json::{json, Value};
 use std::collections::BTreeMap;

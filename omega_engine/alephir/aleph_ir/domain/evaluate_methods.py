@@ -6,12 +6,9 @@ from __future__ import annotations
 
 import difflib
 import json
-import random
 import re
-import time
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
-from pathlib import Path
 
 from ..domain import detect_laws as _detect_laws
 from ..domain import detect_records as _detect_records
@@ -103,7 +100,8 @@ class MethodResult:
     candidates: dict[str, list[str]] = field(default_factory=dict)  # query -> ranked names
     promoted: set[tuple[str, str]] = field(default_factory=set)
     index_bytes: int = 0
-    wall_s: float = 0.0
+    # Set by the caller that owns a clock (`evaluate(clock=...)`); None = not measured.
+    wall_s: float | None = None
     flags: Counter = field(default_factory=Counter)
     # Per-level counts over verification rows (recorded-evidence only);
     # kept out of flags, whose exact contents older reports pin.
@@ -131,7 +129,6 @@ def _cross(decls: list[Decl], query: Decl) -> list[Decl]:
 
 
 def method_name_search(decls, queries, **_) -> MethodResult:
-    t0 = time.perf_counter()
     res = MethodResult("name-search")
     pool = _eligible_defs(decls)
     index = [[list(d.identity), normalize_name(d.name)] for d in pool]
@@ -143,7 +140,6 @@ def method_name_search(decls, queries, **_) -> MethodResult:
         for s, n in scored:
             if s >= 0.90:
                 res.promoted.add((q.name, n))
-    res.wall_s = time.perf_counter() - t0
     return res
 
 
@@ -153,7 +149,6 @@ def _tree_key(d: Decl) -> str:
 
 
 def method_normalized_tree(decls, queries, **_) -> MethodResult:
-    t0 = time.perf_counter()
     res = MethodResult("normalized-tree")
     pool = _eligible_defs(decls)
     index: dict[str, list[Decl]] = defaultdict(list)
@@ -174,7 +169,6 @@ def method_normalized_tree(decls, queries, **_) -> MethodResult:
         res.candidates[q.name] = sorted(hits)
         for n in hits:
             res.promoted.add((q.name, n))
-    res.wall_s = time.perf_counter() - t0
     return res
 
 
@@ -230,7 +224,6 @@ def decl_roles(decls: list[Decl]) -> dict[tuple, set[str]]:
 
 
 def method_typed_law(decls, queries, **_) -> MethodResult:
-    t0 = time.perf_counter()
     res = MethodResult("typed-law")
     pool = _eligible_defs(decls)
     roles = decl_roles(decls)
@@ -249,7 +242,6 @@ def method_typed_law(decls, queries, **_) -> MethodResult:
         for nshared, sim, n in scored:
             if nshared >= 1 and sim >= 0.50:
                 res.promoted.add((q.name, n))
-    res.wall_s = time.perf_counter() - t0
     return res
 
 
@@ -268,7 +260,6 @@ def method_recorded_evidence(decls, queries, *, verification=(),
     equal-but-partial fingerprint, and proposition-less records are
     each flagged and not promoted.
     """
-    t0 = time.perf_counter()
     res = MethodResult("recorded-evidence")
     res.index_bytes = len(json.dumps(
         [[e.left, e.right, e.evidence, e.toolchain] for e in verification]).encode())
@@ -334,7 +325,6 @@ def method_recorded_evidence(decls, queries, *, verification=(),
     res.promoted_current_replay = len(replayed_pairs & res.promoted)
     res.promoted_recorded_only = (len(res.promoted)
                                   - res.promoted_current_replay)
-    res.wall_s = time.perf_counter() - t0
     return res
 
 

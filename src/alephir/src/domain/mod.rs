@@ -5,9 +5,11 @@
 pub mod accounting;
 pub mod component_boundary;
 pub mod compress;
+pub mod conditions;
 pub mod detect;
 pub mod export_record;
 pub mod expr;
+pub mod families;
 pub mod generalize;
 pub mod import_header;
 pub mod inventory;

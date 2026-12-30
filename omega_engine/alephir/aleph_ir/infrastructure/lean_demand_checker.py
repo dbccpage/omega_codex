@@ -12,14 +12,13 @@ import subprocess
 from pathlib import Path
 from typing import Any, Mapping, Sequence
 
+from aleph_ir.infrastructure import executables
+
 
 def default_native_lean_binary() -> Path | None:
-    root = Path(__file__).resolve().parents[4] / "fm" / "lean" / ".lake" / "build" / "bin"
-    for name in ("aleph-demand-check.exe", "aleph-demand-check"):
-        cand = root / name
-        if cand.is_file():
-            return cand
-    return None
+    fm_lean = Path(__file__).resolve().parents[4] / "fm" / "lean"
+    cand = executables.lake_build_bin(fm_lean, "aleph-demand-check")
+    return cand if cand.is_file() else None
 
 
 def run_native_demand_check(

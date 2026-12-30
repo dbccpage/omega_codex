@@ -126,6 +126,149 @@ class TestCleanArchitectureFitness(unittest.TestCase):
         self.assertEqual(violations, [])
 
 
+PURE_LAYERS = ("domain", "use_cases", "distinctions")
+# Modules a pure layer may not import at all (I/O, process, clock, env).
+PURE_FORBIDDEN_MODULES = {
+    "os", "sys", "io", "time", "datetime", "subprocess", "sqlite3", "shutil",
+    "tempfile", "glob", "resource", "socket", "argparse", "httpx", "psycopg",
+    "psycopg2", "threading", "multiprocessing", "signal", "logging",
+    "importlib", "urllib", "requests", "http", "ctypes", "platform", "mmap",
+    "fcntl", "msvcrt", "select", "asyncio", "concurrent", "getpass", "pty",
+}
+# pathlib may be imported only for pure path arithmetic.
+PATHLIB_PURE = {"PurePath", "PurePosixPath", "PureWindowsPath"}
+# File-system calls of pathlib.Path (and os.path-like names).
+FS_METHODS = {
+    "read_text", "write_text", "read_bytes", "write_bytes", "open", "mkdir",
+    "exists", "is_file", "is_dir", "iterdir", "glob", "rglob", "unlink",
+    "touch", "rmdir", "stat", "lstat", "resolve", "readlink", "chmod",
+    "rename", "samefile", "expanduser", "home", "cwd",
+}
+IO_BUILTINS = {"open", "print", "input", "exit", "quit", "__import__", "breakpoint"}
+
+
+def _pure_layer_files():
+    for layer in PURE_LAYERS:
+        for path in sorted((PKG / layer).glob("*.py")):
+            yield layer, path
+
+
+def _io_violations(path: Path) -> list[str]:
+    tree = ast.parse(path.read_text(encoding="utf-8"))
+    out: list[str] = []
+    where = f"{path.parent.name}/{path.name}"
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                root = alias.name.split(".")[0]
+                if root in PURE_FORBIDDEN_MODULES or root == "pathlib":
+                    out.append(f"{where}:{node.lineno} import {alias.name}")
+        elif isinstance(node, ast.ImportFrom) and node.level == 0:
+            root = (node.module or "").split(".")[0]
+            if root in PURE_FORBIDDEN_MODULES:
+                out.append(f"{where}:{node.lineno} from {node.module}")
+            elif root == "pathlib":
+                impure = [a.name for a in node.names if a.name not in PATHLIB_PURE]
+                if impure:
+                    out.append(f"{where}:{node.lineno} from pathlib import {impure}")
+        elif isinstance(node, ast.Call):
+            func = node.func
+            if isinstance(func, ast.Name) and func.id in IO_BUILTINS:
+                out.append(f"{where}:{node.lineno} {func.id}()")
+            elif isinstance(func, ast.Attribute) and func.attr in FS_METHODS:
+                out.append(f"{where}:{node.lineno} .{func.attr}()")
+        elif isinstance(node, ast.Assert):
+            out.append(f"{where}:{node.lineno} bare assert (vanishes under -O)")
+        elif isinstance(node, ast.If) and _is_main_guard(node):
+            out.append(f"{where}:{node.lineno} __main__ entry point")
+    return out
+
+
+def _is_main_guard(node: ast.If) -> bool:
+    test = node.test
+    return (isinstance(test, ast.Compare) and isinstance(test.left, ast.Name)
+            and test.left.id == "__name__")
+
+
+class TestPureLayerIoFitness(unittest.TestCase):
+    """ALEPHIR_REFACTOR_006: domain, use_cases and distinctions open no file,
+    read no clock, environment or stream, and keep no CLI entry point."""
+
+    def test_pure_layers_do_no_io_clock_or_cli(self) -> None:
+        violations = [v for _, path in _pure_layer_files() for v in _io_violations(path)]
+        self.assertEqual(violations, [])
+
+    def test_fitness_scan_detects_each_leak(self) -> None:
+        # The scanner must fail on each leak class, or the test above is vacuous.
+        leaks = {
+            "pathlib": "from pathlib import Path\n",
+            "open": "def f(p):\n    return open(p).read()\n",
+            "read_text": "def f(p):\n    return p.read_text()\n",
+            "clock": "import time\nT = time.perf_counter()\n",
+            "print": "def f():\n    print('x')\n",
+            "assert": "def f(x):\n    assert x\n",
+            "main": "if __name__ == '__main__':\n    pass\n",
+            "sys": "import sys\n",
+            "dynamic": "def f(n):\n    return __import__(n)\n",
+            "importlib": "import importlib\n",
+            "url": "from urllib.request import urlopen\n",
+        }
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, text in leaks.items():
+                path = Path(tmp) / f"{name}.py"
+                path.write_text(text, encoding="utf-8")
+                self.assertNotEqual(_io_violations(path), [], name)
+            clean = Path(tmp) / "clean.py"
+            clean.write_text("from pathlib import PurePath\nX = PurePath('a') / 'b'\n",
+                             encoding="utf-8")
+            self.assertEqual(_io_violations(clean), [])
+
+    def test_distinctions_imports_no_outer_layer(self) -> None:
+        outer = {"use_cases", "infrastructure", "entrypoints"}
+        bad = []
+        for path in sorted((PKG / "distinctions").glob("*.py")):
+            for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+                if isinstance(node, ast.ImportFrom) and set((node.module or "").split(".")) & outer:
+                    bad.append(f"{path.name}:{node.lineno} from {node.module}")
+        self.assertEqual(bad, [])
+
+    def test_checker_independent_of_solver(self) -> None:
+        tree = ast.parse((PKG / "distinctions" / "quotient_checker.py").read_text(encoding="utf-8"))
+        mods = {n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
+        self.assertFalse({m for m in mods if m and "quotient" in m.split(".")[-1]
+                          and m.split(".")[-1] != "quotient_checker"})
+
+    def test_every_dunder_all_names_a_defined_symbol(self) -> None:
+        stale = []
+        for path in sorted(PKG.rglob("*.py")):
+            tree = ast.parse(path.read_text(encoding="utf-8"))
+            exported = None
+            defined = set()
+            for node in tree.body:
+                if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+                    defined.add(node.name)
+                elif isinstance(node, (ast.Assign, ast.AnnAssign)):
+                    targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+                    for target in targets:
+                        if isinstance(target, ast.Name):
+                            defined.add(target.id)
+                            if target.id == "__all__":
+                                exported = ast.literal_eval(node.value)
+                elif isinstance(node, (ast.Import, ast.ImportFrom)):
+                    defined.update((a.asname or a.name).split(".")[0] for a in node.names)
+            if exported is not None:
+                stale += [f"{path.relative_to(PKG)}:{n}" for n in exported if n not in defined]
+        self.assertEqual(stale, [])
+
+    def test_registered_bounded_context(self) -> None:
+        repo = ROOT.parents[1]
+        for host in (".agents", ".claude"):
+            roster = (repo / host / "skills" / "governance-clean-arch"
+                      / "bounded_contexts.yaml").read_text(encoding="utf-8")
+            self.assertIn("canonical_root: omega_engine/alephir", roster, host)
+
+
 class TestROPAndDDDContracts(unittest.TestCase):
     def test_rop_monad_combinators_and_sequence(self) -> None:
         ok = Ok(3)

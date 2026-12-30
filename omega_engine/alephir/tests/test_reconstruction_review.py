@@ -1,6 +1,7 @@
 """Regressions for exact replay inputs and resumable construction search."""
 from pathlib import Path
 import json
+from contextlib import closing
 import sqlite3
 import tempfile
 import unittest
@@ -47,7 +48,7 @@ class TestReconstructionReview(unittest.TestCase):
         response = engine_client.ingest(self.db, jsonl_bytes=data.encode(),
                                         compiler="fixture", package=self.spec["package"])
         self.assertEqual(response.outcome, "accepted")
-        with sqlite3.connect(self.db) as db:
+        with closing(sqlite3.connect(self.db)) as db, db:
             _cps._ensure_export_receipts(db)
             db.execute("""INSERT INTO corpus_module_export_receipt VALUES (?,?,?,?,?,?,
                            'INGESTED',?) ON CONFLICT DO UPDATE SET receipt_json=excluded.receipt_json""",
@@ -122,7 +123,7 @@ class TestReconstructionReview(unittest.TestCase):
                     self.db, self.spec, self.build, self.root, limit_per_construction=1,
                 )
             self.assertEqual(attempted, ["M.t1", "M.t2", "M.t3"])
-            with sqlite3.connect(self.db) as db:
+            with closing(sqlite3.connect(self.db)) as db, db:
                 db.execute("""UPDATE reconstruction_attempt
                     SET evidence_json=json_set(evidence_json,'$.attempt_evidence_sha256','earlier-evidence')
                     WHERE decl_id=(SELECT id FROM declaration WHERE name='M.t1')""")

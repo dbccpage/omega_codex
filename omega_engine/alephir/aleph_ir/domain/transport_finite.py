@@ -4,16 +4,11 @@ AuthorityEffect: None.
 """
 from __future__ import annotations
 
-import hashlib
-import json
-import re
 from collections.abc import Mapping
-from dataclasses import FrozenInstanceError, dataclass, field
+from dataclasses import dataclass, field
 from types import MappingProxyType
-from fractions import Fraction
 from typing import Any, Callable, Iterable, Optional, Sequence, Union
 
-from ..domain.component_boundary import Component, display, parent, stable
 
 
 from .transport_canonical import MAX_FINITE_CARRIER, MISSING, RefusalError, _CHECKED_MINT, _FrozenSnapshot, _carrier_items, _range_length, _set, _snapshot, _thaw, canonical_equal

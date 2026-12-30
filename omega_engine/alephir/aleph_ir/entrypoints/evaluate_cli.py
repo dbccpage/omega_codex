@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
 from pathlib import Path
 
 from ..domain.evaluate_records import DEFAULT_TOOLCHAIN
@@ -41,7 +42,8 @@ def main(argv=None) -> int:
         verification = (load_edges(args.verification,
                                    toolchain=args.verification_toolchain)
                         if args.verification else [])
-    report = evaluate(decls, gt, verification, args.expected_toolchain)
+    report = evaluate(decls, gt, verification, args.expected_toolchain,
+                      clock=time.perf_counter)
     if fence:
         report["fence"] = fence
         print(fence)

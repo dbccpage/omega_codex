@@ -7,6 +7,7 @@ from __future__ import annotations
 import json
 from collections import deque
 from dataclasses import dataclass
+from .invariants import require
 
 
 def _jsonable(value):
@@ -257,8 +258,8 @@ def refine_partition(X, readouts=None, transitions=None, *,
             partition = new_partition
             break
         strict_passes += 1
-        assert strict_passes <= bound, (
-            f"strict passes {strict_passes} exceed |X|-b0 = {bound}")
+        require(strict_passes <= bound,
+                f"strict passes {strict_passes} exceed |X|-b0 = {bound}")
         # Record each parent block that split, with a distinguishing word
         # between its first sub-block and every other sub-block.
         new_index = block_index(new_partition)
@@ -280,10 +281,10 @@ def refine_partition(X, readouts=None, transitions=None, *,
                     word_cache[key] = distinguishing_word(
                         left_rep, right_rep, tables, initial_index)
                 found = word_cache[key]
-                assert found is not None, (
-                    f"split of {parent!r} has no distinguishing word for "
-                    f"{left_rep!r} vs {right_rep!r}; refinement invariant "
-                    "broken")
+                require(found is not None,
+                        f"split of {parent!r} has no distinguishing word for "
+                        f"{left_rep!r} vs {right_rep!r}; refinement invariant "
+                        "broken")
                 word, left_succ, right_succ = found
                 distinguishing.append({
                     "left_rep": left_rep, "right_rep": right_rep,
@@ -301,10 +302,10 @@ def refine_partition(X, readouts=None, transitions=None, *,
             })
         partition = new_partition
 
-    assert strict_passes <= bound
-    assert refines(partition, initial), "result must refine the initial partition"
+    require(strict_passes <= bound, f"strict passes {strict_passes} exceed {bound}")
+    require(refines(partition, initial), "result must refine the initial partition")
     stable = is_stable(partition, tables)
-    assert stable, "result must be stable"
+    require(stable, "result must be stable")
     return RefinementResult(
         partition=partition, initial_partition=initial,
         strict_passes=strict_passes, total_passes=strict_passes + 1,

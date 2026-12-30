@@ -56,7 +56,10 @@ def property_results(word, dictionary, values):
     }
 
 
-def main():
+def sweep_lines():
+    """Reference sweep as report lines and a pass flag (no I/O; the
+    entrypoint `domain_reference_checks llr` prints them)."""
+    lines = []
     alphabet = (0, 1, 2)
     rows_lists = [[]]
     layer = [[]]
@@ -145,40 +148,35 @@ def main():
         if got != expect:
             domain_failures.append((length, got, expect))
 
-    print("mode reference-only")
-    print("lean_invoked false")
-    print("checker_implementation_mutated false")
-    print(f"inputs {len(rows_lists)}")
-    print(f"consistent {sum(item['consistent'] for item in by_length.values())}")
-    print(f"conflicting {sum(item['conflicting'] for item in by_length.values())}")
+    lines.append("mode reference-only")
+    lines.append("lean_invoked false")
+    lines.append("checker_implementation_mutated false")
+    lines.append(f"inputs {len(rows_lists)}")
+    lines.append(f"consistent {sum(item['consistent'] for item in by_length.values())}")
+    lines.append(f"conflicting {sum(item['conflicting'] for item in by_length.values())}")
     for length in range(5):
         item = by_length[length]
-        print(
+        lines.append(
             f"length {length} inputs {item['inputs']} "
             f"consistent {item['consistent']} conflicting {item['conflicting']}"
         )
     for name in props:
-        print(f"property {name} passed {passed[name]} failed {failed[name]}")
-    print(
+        lines.append(f"property {name} passed {passed[name]} failed {failed[name]}")
+    lines.append(
         "skipped reconstruction_on_conflicting_rows "
         f"{skipped_inapplicable['reconstruction_on_conflicting_rows']}"
     )
-    print(
+    lines.append(
         "skipped checker_implementation_mutations "
         f"{skipped_inapplicable['checker_implementation_mutations']}"
     )
-    print(f"example_cases {len(expected)}")
-    print(f"example_failures {len(example_failures)}")
-    print(f"candidate_certificate_mutations {len(mutations)}")
-    print(f"candidate_mutations_distinct_from_reference {len(distinct)}")
-    print(f"candidate_mutations_equal_to_reference {len(same_as_canon)}")
-    print(f"domain_count_failures {len(domain_failures)}")
-    print(f"property_failure_rows {len(failures)}")
-    if example_failures or domain_failures or failures:
-        print("RESULT fail")
-        raise SystemExit(1)
-    print("RESULT pass")
-
-
-if __name__ == "__main__":
-    main()
+    lines.append(f"example_cases {len(expected)}")
+    lines.append(f"example_failures {len(example_failures)}")
+    lines.append(f"candidate_certificate_mutations {len(mutations)}")
+    lines.append(f"candidate_mutations_distinct_from_reference {len(distinct)}")
+    lines.append(f"candidate_mutations_equal_to_reference {len(same_as_canon)}")
+    lines.append(f"domain_count_failures {len(domain_failures)}")
+    lines.append(f"property_failure_rows {len(failures)}")
+    ok = not (example_failures or domain_failures or failures)
+    lines.append("RESULT pass" if ok else "RESULT fail")
+    return lines, ok

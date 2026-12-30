@@ -1,3 +1,10 @@
+# ALEPHIR_REFACTOR_006: canonical registration. The repository has no root
+# Cargo workspace; each engine crate under src/ is its own single-member
+# workspace root (src/normal_forms, src/omega_engine_v0_runtime, ...). This
+# empty table makes src/alephir one too, so a future parent workspace cannot
+# silently capture it and its Cargo.lock and target/ stay here.
+[workspace]
+
 [package]
 name = "aleph-ir"
 version = "0.1.0"

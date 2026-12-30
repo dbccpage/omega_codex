@@ -18,7 +18,6 @@ use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet, HashMap};
-use std::time::Instant;
 
 /// Child positions matching `aleph_ir.ir.CHILD_POS`.
 pub fn child_positions(tag: &str) -> &'static [usize] {
@@ -443,6 +442,13 @@ pub const REPRESENTATION_VERSION: &str = "expr-node-v2";
 pub const OBSERVATION_CONTRACT: &str = "AbsorbedExpr/6-ctor";
 pub const DEFAULT_DEMAND: &str = "absorbed-expr-injectivity";
 
+/// Elapsed wall time as seen by the caller that owns a clock. The domain
+/// never reads a clock itself; `std::time::Instant` implements this in
+/// `infrastructure::clock`.
+pub trait ElapsedClock {
+    fn elapsed_ms(&self) -> u64;
+}
+
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub struct Budget {
     pub max_nodes: Option<usize>,
@@ -714,7 +720,7 @@ impl ExprInterner {
                 max_expr_depth,
                 ..Budget::unbounded()
             },
-            None,
+            None::<&dyn ElapsedClock>,
             depth,
         )
     }
@@ -726,11 +732,14 @@ impl ExprInterner {
     /// is constant in the expression depth. Check order per node is the same
     /// as the former recursive version: entry checks in pre-order, children
     /// left to right, then hash-consing in post-order.
-    pub fn intern_with_budget(
+    ///
+    /// The domain reads no clock (ALEPHIR_REFACTOR_006): the caller passes an
+    /// `ElapsedClock` (the application's `Instant`) when `max_time_ms` is set.
+    pub fn intern_with_budget<C: ElapsedClock + ?Sized>(
         &mut self,
         tree: &Value,
         budget: &Budget,
-        started: Option<Instant>,
+        started: Option<&C>,
         depth: usize,
     ) -> Result<usize, InternStop> {
         let mut stack: Vec<InternFrame<'_>> =
@@ -765,15 +774,15 @@ impl ExprInterner {
         }
     }
 
-    fn intern_enter<'t>(
+    fn intern_enter<'t, C: ElapsedClock + ?Sized>(
         &mut self,
         tree: &'t Value,
         budget: &Budget,
-        started: Option<Instant>,
+        started: Option<&C>,
         depth: usize,
     ) -> Result<InternFrame<'t>, InternStop> {
         if let (Some(limit_ms), Some(t0)) = (budget.max_time_ms, started) {
-            if t0.elapsed().as_millis() as u64 >= limit_ms {
+            if t0.elapsed_ms() >= limit_ms {
                 return Err(InternStop::BudgetHit("max_time_ms", limit_ms));
             }
         }

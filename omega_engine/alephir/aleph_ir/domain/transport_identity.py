@@ -4,14 +4,9 @@ AuthorityEffect: None.
 """
 from __future__ import annotations
 
-import hashlib
 import json
-import re
-from collections.abc import Mapping
-from dataclasses import FrozenInstanceError, dataclass, field
-from types import MappingProxyType
-from fractions import Fraction
-from typing import Any, Callable, Iterable, Optional, Sequence, Union
+from dataclasses import dataclass
+from typing import Any, Iterable, Optional
 
 from ..domain.component_boundary import Component, display, parent, stable
 

@@ -453,9 +453,9 @@ class TestModuleIdentity(unittest.TestCase):
             rooted.resolution_counts()["unresolved_import_edges"], 0)
         rooted.close()
 
-        with self.assertRaises(ValueError):
-            Inventory(os.path.join(tempfile.mkdtemp(), "bad.db")).scan(
-                scan, module_root=os.path.join(base, "Other"))
+        with Inventory(os.path.join(tempfile.mkdtemp(), "bad.db")) as bad, \
+                self.assertRaises(ValueError):
+            bad.scan(scan, module_root=os.path.join(base, "Other"))
 
     def test_suffix_ambiguity_and_missing_are_not_certificates(self):
         root = tempfile.mkdtemp()

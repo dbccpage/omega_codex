@@ -56,6 +56,7 @@ import generate_a4  # noqa: E402
 from aleph_ir.domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA  # noqa: E402
 from aleph_ir.domain.export_receipt import parse_export_receipts  # noqa: E402
 from aleph_ir.entrypoints import wdp_reasoning as a3  # noqa: E402
+from aleph_ir.infrastructure import executables  # noqa: E402
 
 CASE_MODULE = ("AlephIR.A4Cases", "AlephIR/A4Cases.olean")
 MODULES = list(a3.MODULES) + [CASE_MODULE]
@@ -113,21 +114,33 @@ ARM_CASES = {
 }
 
 _MEASURE_WRAPPER = r"""
-import json, os, resource, signal, subprocess, sys, time
+import json, os, signal, subprocess, sys, time
+try:
+    import resource
+except ImportError:  # Windows: peak RSS is not measured (reported null)
+    resource = None
 cmd = json.loads(sys.argv[1])
 started = time.perf_counter()
 proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                        start_new_session=True, text=True)
+                        start_new_session=(os.name != "nt"), text=True)
 try:
     stdout, stderr = proc.communicate(timeout=900)
 except subprocess.TimeoutExpired:
-    os.killpg(proc.pid, signal.SIGKILL)
+    if os.name == "nt":  # kill the whole tree (lake starts lean children)
+        subprocess.run(["taskkill", "/F", "/T", "/PID", str(proc.pid)],
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                       check=False)
+        proc.kill()
+    else:
+        os.killpg(proc.pid, signal.SIGKILL)
     stdout, stderr = proc.communicate()
     proc.returncode = 124
 wall = time.perf_counter() - started
-peak_kb = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
-if sys.platform == "darwin":
-    peak_kb //= 1024
+peak_kb = None
+if resource is not None:
+    peak_kb = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
+    if sys.platform == "darwin":
+        peak_kb //= 1024
 sys.stdout.write(stdout)
 sys.stderr.write(stderr + "\n")
 print(json.dumps({"exit_code": proc.returncode, "wall_seconds": round(wall, 3),
@@ -167,8 +180,9 @@ def arm_file(arm: str, lines: list[str], certs: dict) -> str:
 
 
 def score(m: dict, accepted: str) -> str:
+    peak = m["peak_child_rss_kb"]  # None where not measured (Windows)
     if (m["exit_code"] == 124 or m["wall_seconds"] > 900
-            or m["peak_child_rss_kb"] > 4 * 1024**2):
+            or (peak is not None and peak > 4 * 1024**2)):
         return "timeout"
     return "refusal" if m["exit_code"] else "accepted " + accepted
 
@@ -265,8 +279,8 @@ def main(argv: list[str] | None = None) -> int:
                 "base_note": "see FREEZE.md for the pinned base"}
     try:
         bindir = a3.lean_bindir()
-        lean = str(bindir / "lean")
-        lake = str(bindir / "lake")
+        lean = str(executables.tool_path(bindir, "lean"))
+        lake = str(executables.tool_path(bindir, "lake"))
         path_extra = {"PATH": f"{bindir}{os.pathsep}{os.environ.get('PATH', '')}"}
         bin_path = a3.aleph_ir_binary(root)
         if args.work_dir:

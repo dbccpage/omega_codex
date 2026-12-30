@@ -12,7 +12,6 @@ AuthorityEffect: None. Read-only.
 """
 import hashlib
 import json
-import sys
 from collections import deque
 
 
@@ -435,33 +434,3 @@ def check_receipt(system_obj, receipt):
     return {"status": "ACCEPTED", "blocks": len(blocks),
             "witnesses": len(receipt["distinguishing_witnesses"]),
             "input_digest": digest}
-
-
-def main(argv):
-    if len(argv) != 3:
-        sys.stderr.write("usage: checker.py INPUT.json RECEIPT.json\n")
-        return 1
-    try:
-        with open(argv[1], "r", encoding="utf-8") as fh:
-            system_obj = load_json(fh.read(), "input")
-        with open(argv[2], "r", encoding="utf-8") as fh:
-            receipt = load_json(fh.read(), "receipt")
-    except Reject as exc:
-        sys.stdout.write(json.dumps(
-            {"status": "REJECTED", "reason": str(exc)}, sort_keys=True) + "\n")
-        return 2
-    except OSError as exc:
-        sys.stderr.write("io error: " + str(exc) + "\n")
-        return 1
-    try:
-        verdict = check_receipt(system_obj, receipt)
-    except Reject as exc:
-        sys.stdout.write(json.dumps(
-            {"status": "REJECTED", "reason": str(exc)}, sort_keys=True) + "\n")
-        return 2
-    sys.stdout.write(json.dumps(verdict, sort_keys=True) + "\n")
-    return 0
-
-
-if __name__ == "__main__":
-    sys.exit(main(sys.argv))

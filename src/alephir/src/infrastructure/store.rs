@@ -11,17 +11,12 @@
 //! - Refuses pre-existing databases with `PRAGMA user_version != 4` (never migrates in place).
 //! - Immutable `expr_node` rows: `INSERT OR IGNORE` + full structural check on key match.
 
-use crate::domain::expr::{
-    canonical_json, node_content_key, sha256_hex, ExprInterner, StructuralSig,
-};
-use crate::domain::generalize::{
-    anti_unify, canonical_condition, peel_pi_binders, transport_certificate_with_universes,
-    AntiUnifyOutcome,
-};
+use crate::domain::conditions::{self, ConditionInput, ConditionRepository, NormalMatch};
+use crate::domain::expr::{canonical_json, node_content_key, ExprInterner, StructuralSig};
+use crate::domain::families::{self, FamilyKey, FamilyMetric, FamilyRepository};
 use crate::domain::ir_keys::{
     build_scope_parts, record_dep_pairs, BackfillReport, DeclarationSummary, DepHub, DepNodeInfo,
     DependencyPairs, FamilyAnalysisReport, FamilyCluster, QueryFilter, CORPUS_CONTRACT_VERSION,
-    SCHEMA_VERSION,
 };
 use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
 use crate::infrastructure::sqlite_ffi::{SqliteDb, Stmt, TxGuard};
@@ -29,6 +24,9 @@ use crate::outcome::{EngineError, RefusalReason};
 use serde_json::{json, Value};
 use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::path::Path;
+
+/// SQLite `user_version` of the corpus store (moved from `domain::ir_keys`).
+pub const SCHEMA_VERSION: i32 = 4;
 
 pub const SCHEMA_SQL: &str = r#"
 CREATE TABLE IF NOT EXISTS inventory(
@@ -197,10 +195,6 @@ pub struct ConditionQueryHit {
 }
 
 /// Bounds of the `affected` reverse-dependency closure.
-/// Transport certificates generated per `index-conditions` run; pairs past
-/// the cap are recorded with `status: budget`, never as unsupported.
-pub(crate) const TRANSPORT_CERT_CAP: usize = 12;
-
 pub(crate) const AFFECTED_MAX_DEPTH: usize = 256;
 pub(crate) const AFFECTED_MAX_NODES: usize = 100_000;
 
@@ -759,130 +753,17 @@ impl CorpusStore {
         indexed_sig_decls: usize,
         missing_sig_decls: usize,
     ) -> Result<FamilyAnalysisReport, EngineError> {
-        let thm_def_count = self.scalar_count(
-            "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def')",
-        )?;
-        let old_head_constant_non_null = self.scalar_count(
-            "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def') AND head_constant IS NOT NULL AND head_constant != ''",
-        )?;
-        let conclusion_head_non_null = self.scalar_count(
-            "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.conclusion_head IS NOT NULL AND s.conclusion_head != ''",
-        )?;
-        let with_body_count = self.scalar_count(
-            "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND body_root IS NOT NULL",
-        )?;
-        let thm_with_body_count = self.scalar_count(
-            "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind='theorem' AND body_root IS NOT NULL",
-        )?;
-        let total_dep_edges = self.scalar_count(
-            "SELECT COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
-        )?;
-        let max_coercion_depth = self.scalar_count(
-            "SELECT COALESCE(MAX(s.coercion_depth),0) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
-        )?;
-
-        let mut basis_hint_counts = BTreeMap::new();
-        {
-            let mut st = self.db.prepare(
-                "SELECT s.basis_hint, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.basis_hint",
-            )?;
-            while st.step()? {
-                basis_hint_counts.insert(st.col_text(0), st.col_i64(1).max(0) as usize);
-            }
-        }
-
-        let mut coercion_depth_histogram = BTreeMap::new();
-        {
-            let mut st = self.db.prepare(
-                "SELECT s.coercion_depth, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.coercion_depth ORDER BY s.coercion_depth ASC",
-            )?;
-            while st.step()? {
-                coercion_depth_histogram
-                    .insert(st.col_i64(0).to_string(), st.col_i64(1).max(0) as usize);
-            }
-        }
-
-        let exact_expression_clusters = collect_clusters(
-            &self.db,
-            "SELECT d.exact_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.body_root IS NOT NULL GROUP BY d.exact_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.exact_key LIMIT ?",
-            "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.body_root IS NOT NULL AND d.exact_key=? ORDER BY d.name,d.id LIMIT 5",
+        families::analyze_families(
+            &mut SqlFamilyRepository { db: &self.db },
+            db_path.to_string_lossy().into_owned(),
             min_cluster,
             limit,
-            "exact-type-and-body-key-lead",
-        )?;
-
-        let shared_body_clusters = collect_clusters(
-            &self.db,
-            "SELECT n.node_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY n.node_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, n.node_key LIMIT ?",
-            "SELECT d.name,d.id FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL AND n.node_key=? ORDER BY d.name,d.id LIMIT 5",
-            min_cluster,
-            limit,
-            "shared-body-dag-root-lead",
-        )?;
-
-        let exact_type_clusters = collect_clusters(
-            &self.db,
-            "SELECT d.type_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY d.type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.type_key ASC LIMIT ?",
-            "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND d.type_key=? ORDER BY d.name,d.id LIMIT 5",
-            min_cluster,
-            limit,
-            "exact-type-key-lead",
-        )?;
-
-        let stripped_type_clusters = collect_clusters(
-            &self.db,
-            "SELECT s.stripped_type_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.stripped_type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.stripped_type_key ASC LIMIT ?",
-            "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.stripped_type_key=? ORDER BY d.name,d.id LIMIT 5",
-            min_cluster,
-            limit,
-            "stripped-type-lead",
-        )?;
-
-        let coercion_stripped_clusters = collect_clusters(
-            &self.db,
-            "SELECT s.coercion_stripped_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.coercion_stripped_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.coercion_stripped_key ASC LIMIT ?",
-            "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.coercion_stripped_key=? ORDER BY d.name,d.id LIMIT 5",
-            min_cluster,
-            limit,
-            "structural-lead-only-not-equivalence",
-        )?;
-
-        let mut top_dep_hubs = Vec::new();
-        {
-            let mut st = self.db.prepare(
-                "SELECT dd.target_name, COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY dd.target_name ORDER BY COUNT(*) DESC, dd.target_name ASC LIMIT ?",
-            )?;
-            st.bind_i64(1, limit.clamp(1, 500) as i64)?;
-            while st.step()? {
-                top_dep_hubs.push(DepHub {
-                    target_name: st.col_text(0),
-                    incoming_edges: st.col_i64(1).max(0) as usize,
-                });
-            }
-        }
-
-        Ok(FamilyAnalysisReport {
-            db_path: db_path.to_string_lossy().into_owned(),
-            total_active_decls,
-            indexed_sig_decls,
-            missing_sig_decls,
-            index_coverage_complete: missing_sig_decls == 0,
-            thm_def_count,
-            old_head_constant_non_null,
-            conclusion_head_non_null,
-            with_body_count,
-            thm_with_body_count,
-            total_dep_edges,
-            max_coercion_depth,
-            basis_hint_counts,
-            coercion_depth_histogram,
-            exact_expression_clusters,
-            shared_body_clusters,
-            exact_type_clusters,
-            stripped_type_clusters,
-            coercion_stripped_clusters,
-            top_dep_hubs,
-        })
+            families::Coverage {
+                total_active_decls,
+                indexed_sig_decls,
+                missing_sig_decls,
+            },
+        )
     }
 
     pub(crate) fn lookup_dep_roots(
@@ -1102,6 +983,8 @@ impl CorpusStore {
         self.db.exec(CONDITIONS_SCHEMA_SQL)?;
         let tx = self.db.begin_immediate()?;
 
+        // Raw rows first (as before the move); records are parsed one at a
+        // time while the policy runs, so only one type tree per row is live.
         let mut rows: Vec<(i64, String, i64, String, String)> = Vec::new();
         {
             let mut st = self.db.prepare(
@@ -1117,185 +1000,47 @@ impl CorpusStore {
                 ));
             }
         }
-
-        let mut ins_cond = self.db.prepare(
-            "INSERT OR REPLACE INTO worker_condition(decl_id, position, role, key, canonical) VALUES(?,?,?,?,?)",
-        )?;
-        let mut ins_norm = self.db.prepare(
-            "INSERT OR REPLACE INTO worker_normal(decl_id, bucket, normal, mapping, residual) VALUES(?,?,?,?,?)",
-        )?;
-        let mut sel_match = self.db.prepare(
-            "SELECT d.id, d.record_json, COALESCE(d.universe_count,0) FROM worker_normal n JOIN declaration d ON d.id=n.decl_id WHERE n.bucket=? AND n.normal=? AND d.id!=? AND d.id<? AND d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC LIMIT 1",
-        )?;
-        let mut ins_pair = self.db.prepare(
-            "INSERT OR REPLACE INTO worker_pair(lhs, rhs, kind, evidence) VALUES(?,?,?,?)",
-        )?;
-
-        let mut skeletons: HashMap<(i64, String), (i64, Value)> = HashMap::new();
-        let mut transport_pairs: Vec<(i64, i64, Value, Value, i64, i64)> = Vec::new();
-        let mut declarations_indexed = 0usize;
-        let mut conditions_inserted = 0usize;
-        let mut normals_inserted = 0usize;
-        let mut lgg_pairs_inserted = 0usize;
-
-        for (decl_id, kind, uc, skel_key, rec_json) in rows {
-            let Ok(rec) = parse_json_bounded(&rec_json, MAX_JSON_DEPTH) else {
-                continue;
-            };
-            let Some(type_tree) = rec.get("type_tree").cloned() else {
-                continue;
-            };
-            declarations_indexed += 1;
-            let (binders, goal) = peel_pi_binders(&type_tree);
-            let mut ctx: Vec<Value> = Vec::new();
-            let total_pos = binders.len() + 1;
-            for pos in 0..total_pos {
-                let (role, b_kind, expr): (&str, Value, &Value) = if pos < binders.len() {
-                    let (ref bk, ref dom) = binders[pos];
-                    let r = if bk.as_i64() == Some(3) {
-                        "instance"
-                    } else {
-                        "domain"
-                    };
-                    (r, bk.clone(), dom)
-                } else {
-                    ("conclusion", Value::Null, goal)
-                };
-                let val = json!(["context/v1", uc, ctx, b_kind, expr]);
-                let encoded = canonical_json(&val)?;
-                let digest = sha256_hex(encoded.as_bytes());
-                ins_cond.reset()?;
-                ins_cond.bind_i64(1, decl_id)?;
-                ins_cond.bind_i64(2, pos as i64)?;
-                ins_cond.bind_text(3, role)?;
-                ins_cond.bind_text(4, &digest)?;
-                ins_cond.bind_text(5, &encoded)?;
-                let _ = ins_cond.step()?;
-                conditions_inserted += 1;
-                if pos < binders.len() {
-                    ctx.push(json!([b_kind, expr]));
-                }
-            }
-
-            if kind != "theorem" && kind != "thm" {
-                continue;
-            }
-            let u_usize = usize::try_from(uc.max(0)).unwrap_or(0);
-            match canonical_condition(&type_tree, u_usize) {
-                Ok(cond) => {
-                    let bucket =
-                        sha256_hex(canonical_json(&Value::String(cond.key.clone()))?.as_bytes());
-                    let mapping_json = canonical_json(&json!(cond.mapping))?;
-                    sel_match.reset()?;
-                    sel_match.bind_text(1, &bucket)?;
-                    sel_match.bind_text(2, &cond.key)?;
-                    sel_match.bind_i64(3, decl_id)?;
-                    sel_match.bind_i64(4, decl_id)?;
-                    if sel_match.step()? {
-                        let other_id = sel_match.col_i64(0);
-                        let other_rec_json = sel_match.col_text(1);
-                        let other_uc = sel_match.col_i64(2);
-                        if let Ok(other_rec) = parse_json_bounded(&other_rec_json, MAX_JSON_DEPTH) {
-                            if let Some(other_tree) = other_rec.get("type_tree").cloned() {
-                                transport_pairs.push((
-                                    other_id,
-                                    decl_id,
-                                    other_tree,
-                                    type_tree.clone(),
-                                    other_uc,
-                                    uc,
-                                ));
-                            }
-                        }
-                    }
-                    ins_norm.reset()?;
-                    ins_norm.bind_i64(1, decl_id)?;
-                    ins_norm.bind_text(2, &bucket)?;
-                    ins_norm.bind_text(3, &cond.key)?;
-                    ins_norm.bind_text(4, &mapping_json)?;
-                    ins_norm.bind_null(5)?;
-                    let _ = ins_norm.step()?;
-                    normals_inserted += 1;
-                }
-                Err(reason) => {
-                    ins_norm.reset()?;
-                    ins_norm.bind_i64(1, decl_id)?;
-                    ins_norm.bind_null(2)?;
-                    ins_norm.bind_null(3)?;
-                    ins_norm.bind_text(4, "null")?;
-                    ins_norm.bind_text(5, &reason.detail)?;
-                    let _ = ins_norm.step()?;
-                    normals_inserted += 1;
-                }
-            }
-
-            let skel_bucket = (uc, skel_key);
-            if let Some((first_id, first_tree)) = skeletons.get(&skel_bucket) {
-                if *first_id != decl_id {
-                    if let AntiUnifyOutcome::Complete(proposal) =
-                        anti_unify(first_tree, &type_tree, false, None)?
-                    {
-                        let ev = serde_json::to_string(&proposal)
-                            .map_err(|e| EngineError::new("serialization-error", e.to_string()))?;
-                        ins_pair.reset()?;
-                        ins_pair.bind_i64(1, *first_id)?;
-                        ins_pair.bind_i64(2, decl_id)?;
-                        ins_pair.bind_text(3, "LGG")?;
-                        ins_pair.bind_text(4, &ev)?;
-                        let _ = ins_pair.step()?;
-                        lgg_pairs_inserted += 1;
-                    }
-                }
-            } else {
-                skeletons.insert(skel_bucket, (decl_id, type_tree));
-            }
-        }
-
-        let mut transport_pairs_inserted = 0usize;
-        for (n, (lhs, rhs, left, right, lhs_uc, rhs_uc)) in transport_pairs.into_iter().enumerate()
-        {
-            let evidence = if lhs_uc != rhs_uc {
-                json!({
-                    "status": "unsupported",
-                    "reason": format!("universe parameter counts differ: {lhs_uc} vs {rhs_uc}"),
+        // Rows whose record does not parse or has no type are skipped (not
+        // indexed), as before the policy moved to the domain.
+        let decls = rows.into_iter().filter_map(
+            |(decl_id, kind, universe_count, skeleton_key, rec_json)| {
+                let rec = parse_json_bounded(&rec_json, MAX_JSON_DEPTH).ok()?;
+                let type_tree = rec.get("type_tree").cloned()?;
+                Some(ConditionInput {
+                    decl_id,
+                    kind,
+                    universe_count,
+                    skeleton_key,
+                    type_tree,
                 })
-            } else if n < TRANSPORT_CERT_CAP {
-                match transport_certificate_with_universes(
-                    &left,
-                    &right,
-                    usize::try_from(lhs_uc.max(0)).unwrap_or(0),
-                ) {
-                    Ok(cert) => json!({
-                        "status": "SUPPORTED",
-                        "canonical_key": cert.canonical_key,
-                        "source": cert.source,
-                    }),
-                    Err(reason) => json!({
-                        "status": "unsupported",
-                        "reason": reason.detail,
-                    }),
-                }
-            } else {
-                json!({ "status": "budget" })
-            };
-            let ev_str = canonical_json(&evidence)?;
-            ins_pair.reset()?;
-            ins_pair.bind_i64(1, lhs)?;
-            ins_pair.bind_i64(2, rhs)?;
-            ins_pair.bind_text(3, "transport")?;
-            ins_pair.bind_text(4, &ev_str)?;
-            let _ = ins_pair.step()?;
-            transport_pairs_inserted += 1;
-        }
+            },
+        );
+
+        let mut repo = SqlConditionRepository {
+            ins_cond: self.db.prepare(
+                "INSERT OR REPLACE INTO worker_condition(decl_id, position, role, key, canonical) VALUES(?,?,?,?,?)",
+            )?,
+            ins_norm: self.db.prepare(
+                "INSERT OR REPLACE INTO worker_normal(decl_id, bucket, normal, mapping, residual) VALUES(?,?,?,?,?)",
+            )?,
+            sel_match: self.db.prepare(
+                "SELECT d.id, d.record_json, COALESCE(d.universe_count,0) FROM worker_normal n JOIN declaration d ON d.id=n.decl_id WHERE n.bucket=? AND n.normal=? AND d.id!=? AND d.id<? AND d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC LIMIT 1",
+            )?,
+            ins_pair: self.db.prepare(
+                "INSERT OR REPLACE INTO worker_pair(lhs, rhs, kind, evidence) VALUES(?,?,?,?)",
+            )?,
+        };
+        let counts = conditions::index_conditions(&mut repo, decls)?;
+        drop(repo);
         tx.commit()?;
 
         Ok(ConditionIndexReport {
             db_path: db_path.to_string_lossy().into_owned(),
-            declarations_indexed,
-            conditions_inserted,
-            normals_inserted,
-            lgg_pairs_inserted,
-            transport_pairs_inserted,
+            declarations_indexed: counts.declarations_indexed,
+            conditions_inserted: counts.conditions_inserted,
+            normals_inserted: counts.normals_inserted,
+            lgg_pairs_inserted: counts.lgg_pairs_inserted,
+            transport_pairs_inserted: counts.transport_pairs_inserted,
         })
     }
 
@@ -2081,9 +1826,9 @@ fn collect_clusters(
 mod phase03_tests {
     //! ALEPHIR_REFACTOR_003 store regressions that need crate-internal access.
     use super::*;
+    use crate::application::corpus_ops::IngestConfig;
     use crate::application::corpus_ops::{backfill_deps_and_sigs, ingest_jsonl};
     use crate::domain::expr::Budget;
-    use crate::domain::ir_keys::IngestConfig;
     use crate::outcome::MathematicalOutcome;
     use std::io::Cursor;
 
@@ -2315,5 +2060,211 @@ mod phase03_tests {
         assert!(indexed_key.contains("\"pi-unit/v1\",1,"), "{indexed_key}");
         drop(st);
         let _ = std::fs::remove_dir_all(&dir);
+    }
+}
+
+/// SQLite adapter for the domain condition-indexing policy
+/// (`domain::conditions::ConditionRepository`, ALEPHIR_REFACTOR_006).
+struct SqlConditionRepository<'a> {
+    ins_cond: Stmt<'a>,
+    ins_norm: Stmt<'a>,
+    sel_match: Stmt<'a>,
+    ins_pair: Stmt<'a>,
+}
+
+impl ConditionRepository for SqlConditionRepository<'_> {
+    fn insert_condition(
+        &mut self,
+        decl_id: i64,
+        position: i64,
+        role: &str,
+        key: &str,
+        canonical: &str,
+    ) -> Result<(), EngineError> {
+        let st = &mut self.ins_cond;
+        st.reset()?;
+        st.bind_i64(1, decl_id)?;
+        st.bind_i64(2, position)?;
+        st.bind_text(3, role)?;
+        st.bind_text(4, key)?;
+        st.bind_text(5, canonical)?;
+        let _ = st.step()?;
+        Ok(())
+    }
+
+    fn insert_normal(
+        &mut self,
+        decl_id: i64,
+        bucket: Option<&str>,
+        normal: Option<&str>,
+        mapping: &str,
+        residual: Option<&str>,
+    ) -> Result<(), EngineError> {
+        let st = &mut self.ins_norm;
+        st.reset()?;
+        st.bind_i64(1, decl_id)?;
+        match bucket {
+            Some(b) => st.bind_text(2, b)?,
+            None => st.bind_null(2)?,
+        }
+        match normal {
+            Some(n) => st.bind_text(3, n)?,
+            None => st.bind_null(3)?,
+        }
+        st.bind_text(4, mapping)?;
+        match residual {
+            Some(r) => st.bind_text(5, r)?,
+            None => st.bind_null(5)?,
+        }
+        let _ = st.step()?;
+        Ok(())
+    }
+
+    fn earlier_normal_match(
+        &mut self,
+        bucket: &str,
+        normal: &str,
+        decl_id: i64,
+    ) -> Result<Option<NormalMatch>, EngineError> {
+        let st = &mut self.sel_match;
+        st.reset()?;
+        st.bind_text(1, bucket)?;
+        st.bind_text(2, normal)?;
+        st.bind_i64(3, decl_id)?;
+        st.bind_i64(4, decl_id)?;
+        if !st.step()? {
+            return Ok(None);
+        }
+        let other_id = st.col_i64(0);
+        let other_uc = st.col_i64(2);
+        let Ok(rec) = parse_json_bounded(&st.col_text(1), MAX_JSON_DEPTH) else {
+            return Ok(None);
+        };
+        Ok(rec.get("type_tree").cloned().map(|type_tree| NormalMatch {
+            decl_id: other_id,
+            type_tree,
+            universe_count: other_uc,
+        }))
+    }
+
+    fn insert_pair(
+        &mut self,
+        lhs: i64,
+        rhs: i64,
+        kind: &str,
+        evidence: &str,
+    ) -> Result<(), EngineError> {
+        let st = &mut self.ins_pair;
+        st.reset()?;
+        st.bind_i64(1, lhs)?;
+        st.bind_i64(2, rhs)?;
+        st.bind_text(3, kind)?;
+        st.bind_text(4, evidence)?;
+        let _ = st.step()?;
+        Ok(())
+    }
+}
+
+/// SQLite adapter for the domain family-analysis policy
+/// (`domain::families::FamilyRepository`, ALEPHIR_REFACTOR_006).
+struct SqlFamilyRepository<'a> {
+    db: &'a SqliteDb,
+}
+
+impl SqlFamilyRepository<'_> {
+    fn grouped_counts(&self, sql: &str) -> Result<BTreeMap<String, usize>, EngineError> {
+        let mut out = BTreeMap::new();
+        let mut st = self.db.prepare(sql)?;
+        while st.step()? {
+            out.insert(st.col_text(0), st.col_i64(1).max(0) as usize);
+        }
+        Ok(out)
+    }
+}
+
+impl FamilyRepository for SqlFamilyRepository<'_> {
+    fn metric(&mut self, metric: FamilyMetric) -> Result<usize, EngineError> {
+        let sql = match metric {
+            FamilyMetric::ThmDefCount => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def')",
+            FamilyMetric::OldHeadConstantNonNull => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def') AND head_constant IS NOT NULL AND head_constant != ''",
+            FamilyMetric::ConclusionHeadNonNull => "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.conclusion_head IS NOT NULL AND s.conclusion_head != ''",
+            FamilyMetric::WithBody => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND body_root IS NOT NULL",
+            FamilyMetric::TheoremWithBody => "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind='theorem' AND body_root IS NOT NULL",
+            FamilyMetric::TotalDepEdges => "SELECT COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
+            FamilyMetric::MaxCoercionDepth => "SELECT COALESCE(MAX(s.coercion_depth),0) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
+        };
+        let mut st = self.db.prepare(sql)?;
+        Ok(if st.step()? {
+            st.col_i64(0).max(0) as usize
+        } else {
+            0
+        })
+    }
+
+    fn basis_hint_counts(&mut self) -> Result<BTreeMap<String, usize>, EngineError> {
+        self.grouped_counts(
+            "SELECT s.basis_hint, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.basis_hint",
+        )
+    }
+
+    fn coercion_depth_histogram(&mut self) -> Result<BTreeMap<String, usize>, EngineError> {
+        // Integer depth rendered as its decimal string key.
+        self.grouped_counts(
+            "SELECT s.coercion_depth, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.coercion_depth ORDER BY s.coercion_depth ASC",
+        )
+    }
+
+    fn clusters(
+        &mut self,
+        key: FamilyKey,
+        min_cluster: usize,
+        limit: usize,
+        classification: &str,
+    ) -> Result<Vec<FamilyCluster>, EngineError> {
+        let (group_sql, sample_sql) = match key {
+            FamilyKey::ExactExpression => (
+                "SELECT d.exact_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.body_root IS NOT NULL GROUP BY d.exact_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.exact_key LIMIT ?",
+                "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.body_root IS NOT NULL AND d.exact_key=? ORDER BY d.name,d.id LIMIT 5",
+            ),
+            FamilyKey::SharedBody => (
+                "SELECT n.node_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY n.node_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, n.node_key LIMIT ?",
+                "SELECT d.name,d.id FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL AND n.node_key=? ORDER BY d.name,d.id LIMIT 5",
+            ),
+            FamilyKey::ExactType => (
+                "SELECT d.type_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY d.type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.type_key ASC LIMIT ?",
+                "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND d.type_key=? ORDER BY d.name,d.id LIMIT 5",
+            ),
+            FamilyKey::StrippedType => (
+                "SELECT s.stripped_type_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.stripped_type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.stripped_type_key ASC LIMIT ?",
+                "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.stripped_type_key=? ORDER BY d.name,d.id LIMIT 5",
+            ),
+            FamilyKey::CoercionStripped => (
+                "SELECT s.coercion_stripped_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.coercion_stripped_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.coercion_stripped_key ASC LIMIT ?",
+                "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.coercion_stripped_key=? ORDER BY d.name,d.id LIMIT 5",
+            ),
+        };
+        collect_clusters(
+            self.db,
+            group_sql,
+            sample_sql,
+            min_cluster,
+            limit,
+            classification,
+        )
+    }
+
+    fn top_dep_hubs(&mut self, limit: usize) -> Result<Vec<DepHub>, EngineError> {
+        let mut out = Vec::new();
+        let mut st = self.db.prepare(
+            "SELECT dd.target_name, COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY dd.target_name ORDER BY COUNT(*) DESC, dd.target_name ASC LIMIT ?",
+        )?;
+        st.bind_i64(1, limit as i64)?;
+        while st.step()? {
+            out.push(DepHub {
+                target_name: st.col_text(0),
+                incoming_edges: st.col_i64(1).max(0) as usize,
+            });
+        }
+        Ok(out)
     }
 }

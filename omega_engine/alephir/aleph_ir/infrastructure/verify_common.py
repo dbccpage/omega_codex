@@ -16,6 +16,7 @@ from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 from ..domain import schemas as _schemas
+from . import executables
 
 CLASSES = (
     "exact-structural",
@@ -73,8 +74,7 @@ _KIND_TO_CLASS = {
 NAMESPACE = "AlephIRCheck"
 
 
-DEFAULT_LEAN = os.path.expanduser(
-    "~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean")
+DEFAULT_LEAN = str(executables.tool_path(executables.default_elan_bindir(), "lean"))
 
 
 PILOT_TOOLCHAIN_VERSION = "4.33.0"
@@ -287,7 +287,7 @@ class LeanEnv:
             return env
         if Path(DEFAULT_LEAN).exists():
             return DEFAULT_LEAN
-        found = shutil.which("lean")
+        found = shutil.which(executables.exe_filename("lean"))
         if not found:
             raise RuntimeError("no Lean binary found (set lean_bin/ALEPH_IR_LEAN)")
         return found
