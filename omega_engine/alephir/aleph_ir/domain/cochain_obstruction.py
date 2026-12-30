@@ -200,18 +200,19 @@ def check() -> dict:
     }
 
 
-def main() -> None:
-    report = check()
-    print("mode exact-integer")
-    print("authority_effect none")
-    print(f"distinct_from_reference {report['distinct_from_reference']}")
-    print(f"circulation_residual {report['circulation']['cycle_residual']}")
-    print(f"circulation_global_potential {report['circulation']['global_potential']}")
-    print(f"cocycle_potential {report['cocycle']['potential']}")
+def report_lines(report=None) -> list[str]:
+    """`check()` as report lines (no I/O; the entrypoint
+    `domain_reference_checks cochain` prints them)."""
+    report = check() if report is None else report
+    lines = [
+        "mode exact-integer",
+        "authority_effect none",
+        f"distinct_from_reference {report['distinct_from_reference']}",
+        f"circulation_residual {report['circulation']['cycle_residual']}",
+        f"circulation_global_potential {report['circulation']['global_potential']}",
+        f"cocycle_potential {report['cocycle']['potential']}",
+    ]
     for row in report["candidates"]:
-        print(f"candidate {row['label']} {' '.join(row['reasons'])}")
-    print("RESULT pass")
-
-
-if __name__ == "__main__":
-    main()
+        lines.append(f"candidate {row['label']} {' '.join(row['reasons'])}")
+    lines.append("RESULT pass")
+    return lines

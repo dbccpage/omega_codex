@@ -33,6 +33,7 @@ sys.path.insert(0, str(A4))
 
 import generate_a4  # noqa: E402
 import run_a4  # noqa: E402
+from aleph_ir.infrastructure import executables  # noqa: E402
 
 
 class TestFrozenInput(unittest.TestCase):
@@ -192,12 +193,13 @@ class TestLeanChecksWhenBuilt(unittest.TestCase):
             lean_home = run_a4.a3.lean_bindir()
         except run_a4.a3.PipelineError:
             self.skipTest("Lean unavailable")
-        if not olean.exists() or not (lean_home / "lake").exists():
+        lake = executables.tool_path(lean_home, "lake")
+        if not olean.exists() or not lake.exists():
             self.skipTest("A4Cases not built or Lean 4.35.0 unavailable")
         env = dict(os.environ)
         env["PATH"] = f"{lean_home}{os.pathsep}{env.get('PATH', '')}"
         proc = subprocess.run(
-            [str(lean_home / "lake"), "env", "lean",
+            [str(lake), "env", "lean",
              str(ROOT / "tests" / "A4CaseChecks.lean")],
             cwd=REPO / "fm" / "lean", env=env,
             stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)

@@ -51,6 +51,7 @@ from pathlib import Path
 from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA
 from ..domain.export_receipt import parse_export_receipts
 from ..infrastructure.export_ir_exe import default_exe_path, provenance_problems, sha256_file
+from ..infrastructure import executables
 
 # (module identity, olean path relative to fm/lean/.lake/build/lib/lean)
 MODULES = [
@@ -110,21 +111,20 @@ def lean_bindir() -> Path:
     env = os.environ.get("LEAN_BIN_DIR")
     if env:
         return Path(env)
-    default = (Path.home() / ".elan" / "toolchains"
-               / "leanprover--lean4---v4.35.0" / "bin")
-    if (default / "lean").exists():
+    default = executables.default_elan_bindir()
+    if executables.tool_path(default, "lean").exists():
         return default
-    lean = shutil.which("lean")
+    lean = shutil.which(executables.exe_filename("lean"))
     if lean:
         return Path(lean).parent
     raise PipelineError("no Lean toolchain found (set LEAN_BIN_DIR)")
 
 
 def aleph_ir_binary(root: Path) -> Path:
-    for profile in ("debug", "release"):
-        candidate = root / "src" / "alephir" / "target" / profile / "aleph-ir"
-        if candidate.exists():
-            return candidate
+    candidate = executables.cargo_binary(
+        root / "src" / "alephir", "aleph-ir", profiles=("debug", "release"))
+    if candidate is not None:
+        return candidate
     raise PipelineError(
         "aleph-ir binary not built; run: cargo build --locked "
         "--manifest-path src/alephir/Cargo.toml --bin aleph-ir")
@@ -292,7 +292,7 @@ def main(argv: list[str] | None = None) -> int:
                      "authority_effect": "None"}
     try:
         bindir = lean_bindir()
-        lake = str(bindir / "lake")
+        lake = str(executables.tool_path(bindir, "lake"))
         path_extra = {"PATH": f"{bindir}{os.pathsep}{os.environ.get('PATH', '')}"}
         bin_path = aleph_ir_binary(root)
         if args.work_dir:

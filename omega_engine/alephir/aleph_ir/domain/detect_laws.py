@@ -5,18 +5,10 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import copy
-import difflib
-import hashlib
-import itertools
-import json
-import re
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
-from fractions import Fraction
-from pathlib import Path
-from typing import Any, Callable, Iterable, Optional
+from typing import Optional
 
-from ..domain.ir import DeclRecord
 
 
 from .detect_alias_subterms import AliasWhitelist, subterm_candidate_pairs

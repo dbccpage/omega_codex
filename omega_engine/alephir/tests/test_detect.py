@@ -25,7 +25,7 @@ X = C("X")
 
 def _pilot_evidence(name: str) -> Path:
     root = Path(os.environ["ALEPH_PILOT_DIR"]) if os.environ.get("ALEPH_PILOT_DIR") else (
-        Path(__file__).resolve().parent.parent / "pilot" / "evidence")
+        Path(__file__).resolve().parent / "fixtures" / "pilot")
     return root / name
 
 
@@ -458,7 +458,7 @@ class TestPilotReference(unittest.TestCase):
     def test_supplied_laws_tsv_counts(self):
         path = _pilot_evidence("laws.tsv")
         if not path.exists():
-            self.skipTest("supplied laws.tsv not present")
+            self.fail(f"shipped fixture missing: {path}")
         rows = [line.split("\t") for line in
                 path.read_text().splitlines()[1:] if line.strip()]
         from collections import Counter
@@ -473,7 +473,7 @@ class TestPilotReference(unittest.TestCase):
     def test_supplied_results_tsv_pairs(self):
         path = _pilot_evidence("results.tsv")
         if not path.exists():
-            self.skipTest("supplied results.tsv not present")
+            self.fail(f"shipped fixture missing: {path}")
         rows = [line for line in path.read_text().splitlines()[1:]
                 if line.strip()]
         self.assertEqual(len(rows), 29)

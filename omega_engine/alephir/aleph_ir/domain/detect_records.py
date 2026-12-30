@@ -4,20 +4,14 @@ AuthorityEffect: None.
 """
 from __future__ import annotations
 
-import copy
-import difflib
 import hashlib
-import itertools
 import json
 import re
-from collections import Counter, defaultdict
-from dataclasses import dataclass, field
-from fractions import Fraction
-from pathlib import Path
-from typing import Any, Callable, Iterable, Optional
+from dataclasses import dataclass
+from pathlib import PurePath
+from typing import Any, Optional
 
 from ..domain.export_ir_v2 import check_record_schema, consumer_kind
-from ..domain.ir import DeclRecord
 
 Tree = Any
 
@@ -128,7 +122,7 @@ def load_records(source) -> list[Record]:
     Paths are refused: file reading is owned by
     ``infrastructure.corpus_files.load_records`` (RPO).
     """
-    if isinstance(source, (str, Path)):
+    if isinstance(source, (str, PurePath)):
         raise TypeError("load_records takes lines or a stream, not a path; "
                         "use infrastructure.corpus_files.load_records")
     if hasattr(source, "read"):

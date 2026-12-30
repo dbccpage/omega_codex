@@ -16,6 +16,7 @@ from pathlib import Path
 from ..domain.compression import compression_account, node_count
 from ..domain.detect_pairs import bucket_pairs
 from ..domain.detect_records import record
+from ..infrastructure.repo_files import RepoFiles
 from ..use_cases.experiments import experiment_reports
 from ..domain.generalize import anti_unify, substitute
 
@@ -243,7 +244,7 @@ def run_ball(out_dir, *, resume=False, repo_root=None, workload=None):
         experiments = _read(out / "experiments.json")
     else:
         rebuild = True
-        experiments = experiment_reports(repo_root or Path("."))
+        experiments = experiment_reports(RepoFiles(repo_root or Path(".")))
         _write(out / "experiments.json", experiments)
     completed.append("experiments.json")
 

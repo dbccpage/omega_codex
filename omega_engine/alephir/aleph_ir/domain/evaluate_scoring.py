@@ -4,16 +4,8 @@ AuthorityEffect: None.
 """
 from __future__ import annotations
 
-import difflib
-import json
-import random
-import re
-import time
 from collections import Counter, defaultdict
-from dataclasses import dataclass, field
-from pathlib import Path
 
-from ..domain import schemas as _schemas
 
 
 from .evaluate_methods import _eligible_defs
@@ -25,7 +17,10 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
              verification: list[Edge] | None = None,
              expected_toolchain: str = DEFAULT_TOOLCHAIN,
              expected_environment=None,
-             expected_environment_kind=None) -> dict:
+             expected_environment_kind=None,
+             clock=None) -> dict:
+    """`clock` (e.g. `time.perf_counter`, supplied by the entrypoint) times
+    each method; without one `wall_s` is None (not measured), never 0."""
     by_name: dict[str, list[Decl]] = defaultdict(list)
     for d in decls:
         by_name[d.name].append(d)
@@ -66,10 +61,13 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
     }
     for name in _CANONICAL_METHODS:
         fn = METHODS[name]
+        t0 = clock() if clock is not None else None
         r = fn(decls, queries, verification=verification or [],
                expected_toolchain=expected_toolchain,
                expected_environment=expected_environment,
                expected_environment_kind=expected_environment_kind)
+        if t0 is not None:
+            r.wall_s = clock() - t0
         # Multiplicity counts: distinct same-named candidate
         # identities repeat in the ranked lists and must not
         # collapse into one candidate here.  Hit scoring below is
@@ -97,7 +95,7 @@ def evaluate(decls: list[Decl], ground_truth: list[Edge],
             "unresolved_count": len(unresolved_gt - cand_pairs)
                                 + r.flags.get("toolchain_mismatch_not_promoted", 0)
                                 + r.flags.get("toolchain_unknown_not_promoted", 0),
-            "wall_s": round(r.wall_s, 6),
+            "wall_s": None if r.wall_s is None else round(r.wall_s, 6),
             "storage_bytes": r.index_bytes,
             "flags": dict(r.flags),
             "evidence_levels": dict(r.evidence_levels),

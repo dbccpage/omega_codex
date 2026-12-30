@@ -5,7 +5,7 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from pathlib import Path
+from pathlib import PurePath
 from typing import Any, Sequence
 
 from ..domain import llr_oracle as _oracle
@@ -13,7 +13,8 @@ from ..domain import llr_oracle as _oracle
 from ..domain import obstruction
 from ..domain.rop import DomainError, Err, Ok, Result
 
-ORACLE_MODULE = Path(_oracle.__file__).resolve()
+# Pure path arithmetic only (no symlink resolution: that is file-system I/O).
+ORACLE_MODULE = PurePath(_oracle.__file__)
 LLR_DIR = ORACLE_MODULE.parent
 
 CANONICAL_LEAN_OWNERS: dict[str, str] = {

@@ -14,12 +14,16 @@ import sys
 import time
 
 CHILD = r"""
-import resource, subprocess, sys, time, json
+import subprocess, sys, time, json
+try:
+    import resource
+except ImportError:  # Windows: peak RSS not measured (null)
+    resource = None
 t = time.perf_counter()
 p = subprocess.run(sys.argv[1:], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 dt = time.perf_counter() - t
-ru = resource.getrusage(resource.RUSAGE_CHILDREN)
-print(json.dumps({"rc": p.returncode, "wall_s": dt, "peak_rss_kib": ru.ru_maxrss,
+peak = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss if resource else None
+print(json.dumps({"rc": p.returncode, "wall_s": dt, "peak_rss_kib": peak,
                   "stdout_bytes": len(p.stdout), "stdout_lines": p.stdout.count(b"\n"),
                   "stderr_tail": p.stderr.decode("utf-8", "replace")[-2000:]}))
 """

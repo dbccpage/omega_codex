@@ -14,7 +14,6 @@ from __future__ import annotations
 import hashlib
 import json
 import os
-import resource
 import subprocess
 import sys
 import threading
@@ -24,6 +23,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 
+from aleph_ir.infrastructure import executables, process_metrics  # noqa: E402
 from aleph_ir.infrastructure.production_archive import canon_record, dumps  # noqa: E402
 from . import subst  # noqa: E402
 
@@ -32,7 +32,7 @@ RESULTS = HERE / "results"
 RUST_BIN = Path(os.environ.get(
     "SUBST_RUST_BIN",
     str(HERE.parents[3] / "src" / "alephir" / "target" / "release"
-        / "aleph-ir-subst-verify")))
+        / executables.exe_filename("aleph-ir-subst-verify"))))
 DECODER_SOURCE = HERE / "subst.py"
 
 
@@ -157,8 +157,7 @@ def main():
             cand["raw_bytes"] < held[best_raw]["raw_bytes"]
             and cand["zlib9_bytes"] < held[best_zlib]["zlib9_bytes"]),
     }
-    ledger["peak_rss_kb"] = resource.getrusage(
-        resource.RUSAGE_SELF).ru_maxrss
+    ledger["peak_rss_kb"] = process_metrics.peak_rss_kb()
     (RESULTS / "ledger.json").write_text(dumps(ledger) + "\n",
                                           encoding="utf-8")
     print(dumps({"verdict": ledger["verdict"],

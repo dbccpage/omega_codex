@@ -23,6 +23,8 @@ import hashlib
 import os
 from pathlib import Path
 
+from aleph_ir.infrastructure import executables
+
 REPO_ROOT = Path(__file__).resolve().parents[4]
 FM_LEAN = REPO_ROOT / "fm" / "lean"
 EXPORT_IR_LEAN = FM_LEAN / "AlephIR" / "ExportIR.lean"
@@ -35,8 +37,7 @@ class ExporterUnavailable(RuntimeError):
 
 
 def exe_filename(platform_name: str | None = None) -> str:
-    name = os.name if platform_name is None else platform_name
-    return EXE_NAME + (".exe" if name == "nt" else "")
+    return executables.exe_filename(EXE_NAME, platform_name)
 
 
 def default_exe_path(fm_lean: Path = FM_LEAN, platform_name: str | None = None) -> Path:

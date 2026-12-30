@@ -11,9 +11,9 @@ Run: python3 attacks.py
 import hashlib
 import json
 import os
-import resource
 import time
 
+from aleph_ir.infrastructure import process_metrics
 from aleph_ir.distinctions.adapter import System, check_partition, coarsest_partition, distinguishing_word
 
 
@@ -284,7 +284,7 @@ def main():
     attack_over_refine()
     table = compare_strategies()
     elapsed = time.perf_counter() - start
-    peak_kb = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss  # KiB on Linux
+    peak_kb = process_metrics.peak_rss_kb()  # KiB; None on Windows
     here = os.path.dirname(os.path.abspath(__file__))
     # Evidence = scripts + one-page argument + receipt (REPORT.md excluded,
     # so the number does not move when the report quoting it is edited).

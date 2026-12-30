@@ -24,8 +24,7 @@ class TestLlrCombined(unittest.TestCase):
                     "infrastructure/llr_compiler_audit.py",
                     "infrastructure/lean_source_repository.py"):
             self.assertTrue((aleph_ir / rel).is_file(), rel)
-        self.assertEqual(llr.ORACLE_MODULE,
-                         Path(reference_sweep.__file__).resolve())
+        self.assertEqual(llr.ORACLE_MODULE, Path(reference_sweep.__file__))
 
     def test_reference_oracle(self):
         rs = llr.reference_sweep()

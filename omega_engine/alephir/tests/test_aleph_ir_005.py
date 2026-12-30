@@ -14,6 +14,7 @@ from aleph_ir.domain.compression import (DECLARED_ENCODING_COSTS, compression_ac
                                  node_count)
 from aleph_ir.domain.detect_pairs import bucket_pairs, eligible_pair_count
 from aleph_ir.domain.detect_records import record as dfn_record
+from aleph_ir.infrastructure.repo_files import RepoFiles
 from aleph_ir.use_cases.experiments import fixture_report, same_profile_holds
 from aleph_ir.domain.export_receipt import build_export_receipt, parse_export_receipts
 from aleph_ir.domain.generalize import (RELATION_KINDS, anti_unify,
@@ -835,7 +836,7 @@ class TestHistoryAndExperiments(unittest.TestCase):
 
     def test_fixture_report_matches_the_disk(self):
         root = Path(__file__).resolve().parents[3]
-        report = fixture_report(root)
+        report = fixture_report(RepoFiles(root))
         required = [
             "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean",
             "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",

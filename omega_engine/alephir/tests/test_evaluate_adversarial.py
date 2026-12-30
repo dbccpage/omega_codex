@@ -23,6 +23,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 
@@ -72,7 +73,7 @@ def contains_nat(tree, n: int) -> bool:
 class TestEvaluateHarness(unittest.TestCase):
     def test_synthetic_metrics_exact(self):
         decls, gt, ver = synthetic_corpus(seed=0)
-        rep = evaluate(decls, gt, ver)
+        rep = evaluate(decls, gt, ver, clock=time.perf_counter)
         self.assertEqual(rep["decls"], 21)
         self.assertEqual(rep["eligible_defs"], 16)  # match_1 helper excluded
         self.assertEqual(rep["positive_bridges"], 7)
@@ -99,6 +100,9 @@ class TestEvaluateHarness(unittest.TestCase):
         for method in m.values():
             self.assertGreater(method["storage_bytes"], 0)
             self.assertGreaterEqual(method["wall_s"], 0.0)
+        # Without an injected clock the domain measures nothing.
+        self.assertTrue(all(v["wall_s"] is None
+                            for v in evaluate(decls, gt, ver)["methods"].values()))
 
     def test_deterministic_counts(self):
         a = evaluate(*synthetic_corpus(seed=3))

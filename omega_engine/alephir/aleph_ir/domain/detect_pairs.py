@@ -4,24 +4,20 @@ AuthorityEffect: None.
 """
 from __future__ import annotations
 
-import copy
 import dataclasses
 import difflib
-import hashlib
 import itertools
-import json
 import re
-from collections import Counter, defaultdict
-from dataclasses import dataclass, field
+from collections import defaultdict
+from dataclasses import dataclass
 from fractions import Fraction
-from pathlib import Path
-from typing import Any, Callable, Iterable, Optional
+from typing import Callable, Optional
 
-from ..domain.ir import DeclRecord
 
 
 from .detect_alias_subterms import AliasWhitelist, _shared_rare_by_record, expand_aliases
-from .detect_records import CONFIDENCE, Record, _MATCH_HELPER, as_record, canonical, group_of, key_hash, leaf_of, record, tree_key, type_key_of
+from .detect_records import CONFIDENCE, Record, _MATCH_HELPER, as_record, canonical, group_of, key_hash, leaf_of, tree_key, type_key_of
+from .invariants import require
 
 
 def structural_agreement(a: Record, b: Record) -> dict:
@@ -64,9 +60,9 @@ def exact_matches(records, hash_fn: Callable[[str], str] = key_hash) -> list:
             continue
         # Belt and braces: verify pairwise full agreement before claiming.
         first = group[0]
-        assert all(structural_agreement(first, r)["same_type"]
-                   and structural_agreement(first, r)["same_body"]
-                   for r in group[1:])
+        require(all(structural_agreement(first, r)["same_type"]
+                    and structural_agreement(first, r)["same_body"]
+                    for r in group[1:]), "full-key bucket members disagree")
         out.append({"key": k, "key_hash": h,
                     "records": sorted(group, key=lambda r: (r.name, r.file))})
     out.sort(key=lambda g: [r.name for r in g["records"]])
@@ -271,8 +267,10 @@ def bucket_pairs(records, mode: str = "cross",
         fi = index_of[id(first)]
         for r in group[1:]:
             ri = index_of[id(r)]
-            assert r.universe_count == first.universe_count
-            assert canonical(expanded_type[ri]) == canonical(expanded_type[fi])
+            require(r.universe_count == first.universe_count,
+                    "same-type bucket: universe counts differ")
+            require(canonical(expanded_type[ri]) == canonical(expanded_type[fi]),
+                    "same-type bucket: expanded types differ")
         sizes = []
         grouped = defaultdict(list)
         for record in group:

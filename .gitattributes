@@ -2613,3 +2613,10 @@ fm/lean/SmallMatrixFixtures.lean text eol=lf
 /atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/deepseek.md -text
 /atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/fugu.md -text
 /atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/gemini_carbon_high.md -text
+
+# ALEPHIR_REFACTOR_006: AlephIR frozen inputs and test fixtures are SHA-256
+# pinned or byte-compared; a Windows checkout must not turn them into CRLF.
+omega_engine/alephir/a4/*.json text eol=lf
+omega_engine/alephir/a4/*.md text eol=lf
+omega_engine/alephir/tests/fixtures/** text eol=lf
+omega_engine/alephir/tests/*.lean text eol=lf

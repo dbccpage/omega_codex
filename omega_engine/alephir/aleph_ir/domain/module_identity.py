@@ -6,7 +6,6 @@ AuthorityEffect: None. Zero sqlite3, os, subprocess, or argparse imports.
 from __future__ import annotations
 import hashlib, posixpath, re
 from dataclasses import dataclass, field
-from typing import Optional
 
 _COMPONENT = r"(?:«[^»\n]+»|[^\W\d][\w']*[?!]*)"
 _MODULE_NAME = re.compile(_COMPONENT + r"(?:\." + _COMPONENT + r")*")

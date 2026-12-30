@@ -2,10 +2,20 @@
 
 This module does not edit papers and does not run a Lake build.
 ``same_profile_holds`` checks the finite equation shape only.
+
+Repository reads go through a port with ``has_file(rel)`` and
+``text_of(rel)`` (``infrastructure.repo_files.RepoFiles``); this module
+opens no file.
 """
 from __future__ import annotations
 
-from pathlib import Path
+from typing import Protocol
+
+
+class RepoFilesPort(Protocol):
+    def has_file(self, rel: str) -> bool: ...
+
+    def text_of(self, rel: str) -> str: ...
 
 SEARCH_PATHS = (
     "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean",
@@ -33,11 +43,10 @@ def same_profile_holds(weights, values):
             for index in range(len(weights))]
 
 
-def fixture_report(repo_root):
-    root = Path(repo_root)
+def fixture_report(files: RepoFilesPort):
     fixtures = []
     for rel in SEARCH_PATHS:
-        fixtures.append({"path": rel, "exists": (root / rel).is_file()})
+        fixtures.append({"path": rel, "exists": files.has_file(rel)})
     return {
         "fixtures": fixtures,
         "lean_replay": "not-run",
@@ -81,19 +90,11 @@ def experiment_c():
     }
 
 
-def _read(root, rel):
-    path = Path(root) / rel
-    if not path.is_file():
-        return ""
-    return path.read_text(encoding="utf-8")
-
-
-def experiment_a(repo_root):
+def experiment_a(files: RepoFilesPort):
     """Name the three decoder kinds. Reading the source is not a Lean replay."""
-    root = Path(repo_root)
-    descent = _read(root, "fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean")
-    report = _read(root, "fm/lean/Math/InformationTheory/ReportFiberDescent.lean")
-    obstruction = _read(root, "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean")
+    descent = files.text_of("fm/lean/Aleph/0.2.3.1.1.TransformationDescent.lean")
+    report = files.text_of("fm/lean/Math/InformationTheory/ReportFiberDescent.lean")
+    obstruction = files.text_of("fm/lean/Aleph/0.0.0.0.3.Obstruction.lean")
     rows = [
         {
             "decoder": "total",
@@ -161,12 +162,12 @@ def experiment_b():
     }
 
 
-def experiment_reports(repo_root):
+def experiment_reports(files: RepoFilesPort):
     """Run C, then A, then B. Fixture text is not replay credit."""
     order = []
     report_c = experiment_c()
     order.append(report_c["name"])
-    report_a = experiment_a(repo_root)
+    report_a = experiment_a(files)
     order.append(report_a["name"])
     try:
         report_b = experiment_b()

@@ -4,16 +4,8 @@ AuthorityEffect: None.
 """
 from __future__ import annotations
 
-import difflib
-import json
 import random
-import re
-import time
-from collections import Counter, defaultdict
-from dataclasses import dataclass, field
-from pathlib import Path
 
-from ..domain import schemas as _schemas
 
 
 from .evaluate_records import DEFAULT_TOOLCHAIN, Decl, Edge

@@ -24,6 +24,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 
+from aleph_ir.infrastructure import executables
 from aleph_ir.domain import ir
 from aleph_ir.domain.export_receipt import SCHEMA, parse_export_receipts
 from aleph_ir.entrypoints import wdp_reasoning as wdp
@@ -175,7 +176,7 @@ def _e2e_available():
         bindir = wdp.lean_bindir()
     except wdp.PipelineError:
         return False
-    if not (bindir / "lake").exists():
+    if not executables.tool_path(bindir, "lake").exists():
         return False
     try:
         wdp.aleph_ir_binary(wdp.repo_root())

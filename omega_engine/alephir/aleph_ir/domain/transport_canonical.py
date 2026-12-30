@@ -7,27 +7,27 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-from collections.abc import Mapping
-from dataclasses import FrozenInstanceError, dataclass, field
-from types import MappingProxyType
+from dataclasses import FrozenInstanceError, dataclass
 from fractions import Fraction
-from typing import Any, Callable, Iterable, Optional, Sequence, Union
+from typing import Any
 
-from ..domain.component_boundary import Component, display, parent, stable
+from ..domain.component_boundary import Component
 
+# Only names this module defines (ALEPHIR_REFACTOR_006: 28 stale exports of
+# names that moved to transport_identity/_record/_finite/_cost were removed).
 __all__ = [
-    "Component", "RefusalError", "MISSING", "canonicalize",
-    "canonical_json", "canonical_equal", "MAX_CANONICAL_DEPTH",
-    "MAX_CANONICAL_INT_BITS", "DeclIdentity", "display_collision",
-    "find_display_collisions", "identity_from_display", "LawFingerprint",
-    "StructuralLawSignature", "law_candidate_match", "TransportRecord",
-    "RELATIONS", "DIRECTIONS", "FULL_ENVIRONMENT_KIND",
-    "ObstructionRecord", "CheckedObstructionRecord", "make_obstruction",
-    "make_checked_obstruction", "route_failed_transport",
-    "MAX_FINITE_CARRIER", "kernel_pattern", "joint_pattern",
-    "meet_partitions", "partition_refines", "Decoder", "FactorsResult",
-    "factors_finite", "CostVector", "CostAccount", "declared_cost_vector",
-    "cost_account", "declared_collection_ratio", "declared_ratio_exact",
+    "Component",
+    "RefusalError",
+    "MISSING",
+    "canonicalize",
+    "canonical_json",
+    "canonical_equal",
+    "MAX_CANONICAL_DEPTH",
+    "MAX_CANONICAL_INT_BITS",
+    "RELATIONS",
+    "DIRECTIONS",
+    "FULL_ENVIRONMENT_KIND",
+    "MAX_FINITE_CARRIER",
 ]
 
 

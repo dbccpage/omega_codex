@@ -16,6 +16,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from aleph_ir.infrastructure import executables
+
 ENGINE_RESULT_SCHEMA = "aleph_ir.engine_result/v1"
 EXPECTED_EXIT_CODES = {
     "accepted": 0,
@@ -58,11 +60,9 @@ def locate_engine_binary(explicit: Path | str | None = None) -> Path:
             return candidate
         raise EngineClientError("missing-binary", str(candidate))
     repo_root = Path(__file__).resolve().parents[4]
-    exe = "aleph-ir.exe" if os.name == "nt" else "aleph-ir"
-    for profile in ("release", "debug"):
-        candidate = repo_root / "src" / "alephir" / "target" / profile / exe
-        if candidate.is_file():
-            return candidate
+    candidate = executables.cargo_binary(repo_root / "src" / "alephir", "aleph-ir")
+    if candidate is not None:
+        return candidate
     raise EngineClientError(
         "missing-binary",
         "compiled aleph-ir binary not found; build src/alephir first",
