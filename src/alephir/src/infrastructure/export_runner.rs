@@ -122,12 +122,19 @@ pub(crate) fn own_process_group(cmd: &mut Command) {
 #[cfg(not(unix))]
 pub(crate) fn own_process_group(_cmd: &mut Command) {}
 
+/// The `--` is required: without it procps-ng 4.0.4 reads `-1501` as an option
+/// and signals pid -1, which is every process this user may signal.
+#[cfg(unix)]
+fn kill_group_args(pid: u32) -> [String; 3] {
+    ["-KILL".into(), "--".into(), format!("-{pid}")]
+}
+
 /// Kill the child and, on Unix, every process in its group.
 pub(crate) fn kill_tree(child: &mut std::process::Child) {
     #[cfg(unix)]
     {
         let _ = Command::new("kill")
-            .args(["-KILL", &format!("-{}", child.id())])
+            .args(kill_group_args(child.id()))
             .stdout(Stdio::null())
             .stderr(Stdio::null())
             .status();
@@ -585,4 +592,14 @@ pub fn export_records(
     }
     let _ = fs::remove_file(&out_path);
     Ok(set)
+}
+
+#[cfg(all(test, unix))]
+mod kill_tests {
+    /// Checked on the arguments: running the wrong form would kill the tests'
+    /// own session.
+    #[test]
+    fn group_kill_ends_option_parsing_before_the_negative_pid() {
+        assert_eq!(super::kill_group_args(1501), ["-KILL", "--", "-1501"]);
+    }
 }

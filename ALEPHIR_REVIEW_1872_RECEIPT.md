@@ -93,3 +93,35 @@ Controls on this branch: same command, exit 0, **18 passed** (91 s): the
 - Committed results JSON under `experiments/schema_mining/results` still
   carries the old "kernel-checked" sentence; those files are historical run
   outputs and were not rewritten.
+
+## Follow-up before merge (2026-12-30)
+
+The acceptance review of this branch
+(`reviews/alephir-phases-07-10/acceptance-1876.md`, PR 1872) left F10 open.
+F10 is repaired here, with three further defects found while doing it.
+
+| Defect | Seen on `9229a5ec` | Repair | Control |
+|---|---|---|---|
+| F10: a genuine verifier row from another build or an earlier run was accepted | unequal pair promoted | Each candidate carries a request id: SHA-256 over a 128-bit random nonce, binding manifest, input digests, imports, axiom policy, `verify_replay.py` digest, and the pair with its universe counts. The verifier copies it; `judge_rows` refuses any other id. The parts are in `audit.json` (`replay.request`), the ids in `replay/candidates.json` | `F10VerifierRowBoundToRequest`, 2 lib tests |
+| Overlapping ingests: a row moved to a second run that died stayed unpublished although the first run completed | 1 declaration visible, 2 ingested | `publish_generation` publishes every row its run wrote or adopted | `test_completed_run_publishes_rows_another_run_claimed` |
+| Trim with a relative `--out` inside the project copied the output folder into itself | `refused:rebuild-unavailable` after deep nesting | Paths are resolved before the copy | `test_relative_output_inside_the_project` |
+| A timeout ran `kill -KILL -<pid>`; procps-ng 4.0.4 reads a pid starting with 1 as -1 and kills every process of the user (also on main) | reproduced in a PID namespace: an unrelated process died | `kill -KILL -- -<pid>` | lib test on the arguments |
+
+The request id binds a row to its request. It does not authenticate the
+verifier: a program that reads the candidates can still write a false row.
+
+The coverage lost in `r13_phase08_audit` is restored in Python: crash,
+malformed, not a list, empty, duplicate, swapped, wrong universes, no id, no
+output and timeout all promote nothing behind a real binding.
+
+| Command | Exit | Result |
+|---|---|---|
+| New controls (5) with the `9229a5ec` binary | 1 | 5 failed |
+| `cargo test --lib` | 0 | 125 passed |
+| `cargo test` for the other targets | 0 | all pass (14 integration targets) |
+| `pytest tests -n 4 --dist loadscope` (omega_engine/alephir, release binary) | 0 | 824 passed, 6 skipped, 1 xfailed |
+
+Toolchain: Lean 4.35.0, cargo 1.100.1, Python 3.13.18, Linux x86_64.
+Still open: F11b (re-ingest of a changed declaration keeps both versions) and
+F15 (some cross-split twins are not excluded). Verified training data stays on
+hold for both.
