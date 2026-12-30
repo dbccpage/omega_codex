@@ -19,6 +19,20 @@ Implemented finite contracts:
    spectral-sequence or Lean categorical theorem is asserted.
 7. Exact rational arithmetic rejects floats and Boolean scalar inputs.
 
+Paper identifiers and their counterparts here (Lean names are in the header of
+``lean4/CODAGTLA.lean``):
+
+- GTLA-D1: ``FinitePresentation``
+- GTLA-D2, T1, T2: ``ComparisonSpan``, ``make_diag_span``, ``compose_spans``
+- GTLA-D3, T3 to T5: ``Trace``, ``make_id_trace``, ``compose_traces``, ``erase_trace``
+- GTLA-D4, T8: ``TerminalKind``, ``TerminalOutcome``
+- GTLA-D5, T6, T7, T9, T10: ``ProblemInstance``, ``execute_master_normal_form``
+
+The Python evaluator checks more than the Lean record (exact matrices, profiles,
+gluing). Passing its tests is finite evidence, not a proof of the Lean statements.
+Obstruction, standing, transport, comparison and shadow results are cited from
+FOC, FDA, MUR, OR and CS; they are not re-proved here.
+
 AuthorityEffect: None.
 """
 

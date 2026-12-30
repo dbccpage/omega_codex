@@ -20,3 +20,6 @@ identities; and the actual legacy counterexample. Run the suite from the
 package root as documented in [README](../README.md).
 
 The [ledger](../paper_claim_ledger.md) is the authority on claim scope.
+
+`coda_contracts.py` holds every CODA contract and layer rule specification as
+Pydantic models. It is the only copy: there are no YAML twins to keep in step.

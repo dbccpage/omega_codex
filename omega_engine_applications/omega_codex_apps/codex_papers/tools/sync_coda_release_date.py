@@ -58,7 +58,6 @@ def sync_package(name: str, day: str) -> list[str]:
         (package / "docs" / "000_quick_start.md", rf'^(\*\*Version:\*\*[^\r\n]*?\(){DATE}', False),
         (package / "docs" / "lean_claim_map.md", rf'^(\*\*Version:\*\*[^\r\n]*?\(){DATE}', False),
         (package / "docs" / "descriptions.md", rf'^(Version\s+[^\r\n]*?\s*·\s*){DATE}', False),
-        (package / "docs" / "coda_gtla_math_spine.md", rf'^(\*\*Date:\*\*\s*){DATE}', False),
         (package / "docs" / "claim_code_map.yaml", rf'^(date:\s*){DATE}', False),
     ]
     for path, pattern, required in targets:
