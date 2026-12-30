@@ -16,6 +16,9 @@ The test of `build_aleph_tree.py` no longer loads the deleted `review.py`.
 **Added.** [paper.md](paper.md), [paper_claim_ledger.md](paper_claim_ledger.md)
 with 110 claims, and this log. Claim numbers up to ANM-048 are kept from v000.
 
+**Folders.** Added `code/`, `code/tests/`, `docs/` and `lean4/`, each with a
+short README. No Lean file has moved into `lean4/` yet.
+
 **Path repairs.** `check_phase2.py` reads pinned sources at their old paths in
 history. Two tests and `atlas/llms.txt` point at the new folder. Census pins and
 receipts that record old paths are left as written.

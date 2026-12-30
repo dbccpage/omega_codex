@@ -115,6 +115,8 @@ copies or end mid-statement. Their theorem counts are not evidence.
 
 | Folder | Holds |
 |---|---|
+| [lean4](lean4/README.md) | New home for the Lean files, filled as claims are worked through |
+| [code](code/README.md), [docs](docs/README.md) | Code with its tests, and supporting documents |
 | [anomalon_v000](anomalon_v000/paper.md) | The first formalization, its ledger and draft modules |
 | [foundations/recovered_mathematics](foundations/recovered_mathematics/RECOVERY_REPORT.md) | Claims recovered from the discussions, with Lean |
 | [foundations/anomalon_aleph_alephir_lean](foundations/anomalon_aleph_alephir_lean) | Essays and merged source dumps, not audited here |
