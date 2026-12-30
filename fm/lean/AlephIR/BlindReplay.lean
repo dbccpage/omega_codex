@@ -270,8 +270,10 @@ partial def decodeTree (us : Array Name) (depth : Nat) (j : Json) : TreeM Faithf
 
 /-- Binder names: the structured list when the record has one (it must agree
 with the string list in length and in `toString`), else the strings. -/
-def binderList (binders : Json) (structured : Option Json) : DecodeM (Array FName) := do
+def binderList (binders : Json) (structured : Option Json) (lenient := false) : DecodeM (Array FName) := do
   let .arr bs := binders | fail "malformed-binders"
+  -- lenient: names do not matter to the caller (it compares with `Expr.eqv`)
+  if lenient then return bs.map fun _ => FName.anonymous
   match structured with
   | some (.arr ns) =>
     unless ns.size == bs.size do fail "binder-count-mismatch" "structured and string binder lists differ"
@@ -292,8 +294,8 @@ def binderList (binders : Json) (structured : Option Json) : DecodeM (Array FNam
 
 /-- Decode one tree with its binder list; the whole list must be used. -/
 def decodeWithBinders (us : Array Name) (tree : Json) (binders : Json)
-    (structured : Option Json := none) : DecodeM FaithfulExpr := do
-  let bs ← binderList binders structured
+    (structured : Option Json := none) (lenient := false) : DecodeM FaithfulExpr := do
+  let bs ← binderList binders structured lenient
   let (e, s) ← (decodeTree us 0 tree).run { binders := bs }
   unless s.next == bs.size do
     fail "binder-count-mismatch" s!"binder list has {bs.size}, tree used {s.next}"
@@ -537,6 +539,7 @@ structure Opts where
   proof : String := "archive"
   extra : Array String := #[]
   oracle : Option String := none
+  statementFrom : Option String := none
   deriving Inhabited
 
 structure Replayed where
@@ -556,9 +559,81 @@ def refuse (o : Opts) (code : String) (detail : String) (more : List (String × 
 
 def codeOf (e : String) : String := (e.splitOn ":").head!
 
+/-- An inductive block from the records: the inductives of `all`, their
+constructors (in `ctors` order), and the recursors present in the records. -/
+structure Block where
+  inds : Array Rec
+  ctors : Array (Array Rec)
+  recs : Array Rec
+  deriving Inhabited
+
+def Block.members (b : Block) : Array Name :=
+  b.inds.map (·.name) ++ (b.ctors.foldl (· ++ ·) #[]).map (·.name) ++ b.recs.map (·.name)
+
+def strList (j : Json) (k : String) : Array String :=
+  ((j.getObjValAs? (Array String) k).toOption).getD #[]
+
+def blockOf (byStr : Std.HashMap String Rec) (r : Rec) : Except String Block := do
+  let extra := (r.json.getObjVal? "extra").toOption.getD (Json.mkObj [])
+  let all := strList extra "all"
+  if all.isEmpty then throw s!"malformed-inductive: {r.name} has no `all`"
+  let mut inds := #[]
+  let mut ctors := #[]
+  let mut recs := #[]
+  for i in all do
+    let some ir := byStr[i]? | throw s!"missing-upstream-constant: {i}"
+    unless ir.kind == "inductive" do throw s!"malformed-inductive: {i} is {ir.kind}"
+    let iextra := (ir.json.getObjVal? "extra").toOption.getD (Json.mkObj [])
+    if (iextra.getObjValAs? Bool "is_unsafe").toOption != some false then
+      throw s!"unsafe-inductive: {i}"
+    let mut cs := #[]
+    for c in strList iextra "ctors" do
+      let some cr := byStr[c]? | throw s!"missing-upstream-constant: {c}"
+      unless cr.kind == "ctor" do throw s!"malformed-inductive: {c} is {cr.kind}"
+      cs := cs.push cr
+    inds := inds.push ir
+    ctors := ctors.push cs
+    if let some rr := byStr[i ++ ".rec"]? then
+      if rr.kind == "recursor" then recs := recs.push rr
+  return { inds, ctors, recs }
+
+/-- The record that is replayed for `r`: constructors and recursors are added
+by the kernel together with their inductive, so they stand for its block. -/
+def unitOf (byStr : Std.HashMap String Rec) (r : Rec) : Except String Rec := do
+  match r.kind with
+  | "def" | "theorem" | "inductive" => pure r
+  | "ctor" =>
+    let extra := (r.json.getObjVal? "extra").toOption.getD (Json.mkObj [])
+    let some i := jstr extra "induct" | throw s!"malformed-ctor: {r.name}"
+    let some ir := byStr[i]? | throw s!"missing-upstream-constant: {i}"
+    pure ir
+  | "recursor" =>
+    let extra := (r.json.getObjVal? "extra").toOption.getD (Json.mkObj [])
+    let some i := (strList extra "all")[0]? | throw s!"malformed-recursor: {r.name}"
+    let some ir := byStr[i]? | throw s!"missing-upstream-constant: {i}"
+    pure ir
+  | k => throw s!"kind-not-replayable: {r.name} is {k}"
+
+/-- Constants a replay unit needs, and the names it adds. -/
+def unitDeps (byStr : Std.HashMap String Rec) (r : Rec) : Except String (Array Name × Array Name) := do
+  match r.kind with
+  | "inductive" =>
+    let b ← blockOf byStr r
+    let members := b.members
+    let mut deps : NameSet := {}
+    for i in b.inds do deps := deps.union (constsOf (← i.typeF).toExpr)
+    for cs in b.ctors do
+      for c in cs do deps := deps.union (constsOf (← c.typeF).toExpr)
+    return (deps.toArray.filter (fun d => !members.contains d), members)
+  | _ =>
+    let ty ← r.typeF
+    let body ← r.bodyF
+    return ((constsOf ty.toExpr).toArray ++ (constsOf body.toExpr).toArray, #[r.name])
+
 /-- In-module closure in dependency order (post-order DFS); upstream names
 must already be in the environment. -/
-partial def closure (env : Environment) (byName : Std.HashMap Name Rec) (target : Name)
+partial def closure (env : Environment) (byName : Std.HashMap Name Rec)
+    (byStr : Std.HashMap String Rec) (target : Name)
     (rootDeps : Array Name) (extra : Array Name) :
     Except String (Array Name × NameSet) := do
   let mut order : Array Name := #[]
@@ -567,13 +642,14 @@ partial def closure (env : Environment) (byName : Std.HashMap Name Rec) (target 
   -- explicit stack: (name, expanded?)
   let mut stack : Array (Name × Bool) := (extra.reverse ++ rootDeps.reverse).map (·, false)
   let mut onPath : NameSet := {}
+  let mut members : Std.HashMap Name (Array Name) := {}
   while true do
     let some (n, expanded) := stack.back? | break
     stack := stack.pop
     if expanded then
       onPath := onPath.erase n
       unless done.contains n do
-        done := done.insert n
+        for m in members.getD n #[n] do done := done.insert m
         order := order.push n
       continue
     if done.contains n then continue
@@ -581,15 +657,16 @@ partial def closure (env : Environment) (byName : Std.HashMap Name Rec) (target 
     if env.contains n then
       upstream := upstream.insert n
       continue
-    if onPath.contains n then throw s!"circular-replay: {n}"
-    let some r := byName[n]? | throw s!"missing-upstream-constant: {n}"
-    unless r.kind == "def" || r.kind == "theorem" do
-      throw s!"kind-not-replayable: {n} is {r.kind}"
-    let ty ← r.typeF
-    let body ← r.bodyF
-    onPath := onPath.insert n
-    stack := stack.push (n, true)
-    for d in (constsOf ty.toExpr).toArray ++ (constsOf body.toExpr).toArray do
+    let some r0 := byName[n]? | throw s!"missing-upstream-constant: {n}"
+    let r ← unitOf byStr r0
+    if done.contains r.name then continue
+    if onPath.contains r.name then throw s!"circular-replay: {r.name}"
+    let (deps, ms) ← unitDeps byStr r
+    if ms.contains target then throw s!"circular-replay: {target}"
+    members := members.insert r.name ms
+    onPath := onPath.insert r.name
+    stack := stack.push (r.name, true)
+    for d in deps do
       unless done.contains d do stack := stack.push (d, false)
   return (order, upstream)
 
@@ -603,7 +680,19 @@ def hintsOf (r : Rec) : ReducibilityHints :=
     | _, _ => ReducibilityHints.opaque
   | none => ReducibilityHints.opaque
 
-def declOf (r : Rec) : Except String Declaration := do
+def declOf (r : Rec) (byStr : Std.HashMap String Rec := {}) : Except String Declaration := do
+  if r.kind == "inductive" then
+    let b ← blockOf byStr r
+    let extra := (r.json.getObjVal? "extra").toOption.getD (Json.mkObj [])
+    let some np := (extra.getObjValAs? Nat "num_params").toOption | throw s!"malformed-inductive: {r.name}"
+    let mut types : List InductiveType := []
+    for (i, cs) in b.inds.zip b.ctors do
+      unless i.levelParams == r.levelParams do throw s!"malformed-inductive: level params of {i.name}"
+      let ctors ← cs.toList.mapM fun c => do
+        unless c.levelParams == r.levelParams do throw s!"malformed-inductive: level params of {c.name}"
+        pure ({ name := c.name, type := (← c.typeF).toExpr } : Constructor)
+      types := types ++ [{ name := i.name, type := (← i.typeF).toExpr, ctors }]
+    return .inductDecl r.levelParams.toList np types false
   let ty := (← r.typeF).toExpr
   let v := (← r.bodyF).toExpr
   match r.kind with
@@ -627,15 +716,66 @@ def elabProof (src : String) (us : List Name) (ty : Expr) : TermElabM Expr := do
   if e.hasMVar || e.hasFVar then throwError "replacement-proof-incomplete"
   return e
 
+/-- Erase binder names in the oracle's canonical encoding (same as `eraseNames`). -/
+partial def eraseJsonNames : Json → Json
+  | .arr #[.str "lam", _, bi, t, b] => .arr #["lam", .null, bi, eraseJsonNames t, eraseJsonNames b]
+  | .arr #[.str "pi", _, bi, t, b] => .arr #["pi", .null, bi, eraseJsonNames t, eraseJsonNames b]
+  | .arr #[.str "let", _, nd, t, v, b] => .arr #["let", .null, nd, eraseJsonNames t, eraseJsonNames v, eraseJsonNames b]
+  | .arr #[.str "@", f, a] => .arr #["@", eraseJsonNames f, eraseJsonNames a]
+  | .arr #[.str "proj", s, i, e] => .arr #["proj", s, i, eraseJsonNames e]
+  | j => j
+
+partial def countBinders : Json → Nat
+  | .arr #[.str "lam", _, t, b] | .arr #[.str "pi", _, t, b] => 1 + countBinders t + countBinders b
+  | .arr #[.str "let", _, t, v, b] => 1 + countBinders t + countBinders v + countBinders b
+  | .arr #[.str "@", f, a] => countBinders f + countBinders a
+  | .arr #[.str "proj", _, _, e] => countBinders e
+  | _ => 0
+
+/-- A statement rebuilt from an archive entry (`aleph-ir archive-statements`):
+`{"name": nm, "level_count": k, "type_tree": tree}`.  Universe parameters are
+named `u_1 .. u_k`, binders are anonymous. -/
+def archiveStatement (path : String) (target : Name) : IO (Except String (FaithfulExpr × List Name)) := do
+  let want := FName.ofName target
+  let mut found : Option Json := none
+  for line in (← IO.FS.lines path) do
+    if line.all Char.isWhitespace then continue
+    let .ok j := Json.parse line | return .error s!"archive-statement-unreadable: {line.take 80}"
+    let some nj := (j.getObjVal? "name").toOption | return .error "archive-statement-unreadable: no name"
+    -- archives name entries by `Name.toString` (Phase 09) or structurally
+    let hit := match nj with
+      | .str str => str == target.toString
+      | _ => match decodeFName nj with | .ok f => f == want | .error _ => false
+    if hit then
+      if found.isSome then return .error s!"archive-statement-duplicate: {target}"
+      found := some j
+  let some j := found | return .error s!"archive-statement-missing: {target}"
+  let some k := (j.getObjValAs? Nat "level_count").toOption | return .error "archive-statement-unreadable: level_count"
+  let some t := (j.getObjVal? "type_tree").toOption | return .error "archive-statement-unreadable: type_tree"
+  let us := (List.range k).map fun i => Name.mkSimple s!"u_{i+1}"
+  let anon := Json.arr ((List.replicate (countBinders t) (Json.arr #["[anonymous]", toJson 0])).toArray)
+  return (decodeWithBinders us.toArray t anon (lenient := true)).map (·, us)
+
 def replayMain (o : Opts) : IO UInt32 := do
   let (recs, errs) ← readRecords o.records
   unless errs.isEmpty do return ← refuse o "record-errors" (", ".intercalate errs.toList)
   let mut byName : Std.HashMap Name Rec := {}
-  for r in recs do byName := byName.insert r.name r
+  let mut byStr : Std.HashMap String Rec := {}
+  for r in recs do
+    if byName.contains r.name then return ← refuse o "duplicate-record" r.name.toString
+    byName := byName.insert r.name r
+    byStr := byStr.insert (jstr r.json "name").get! r
   let targetName ← match decodeBinderName o.target with
     | .ok f => pure (FName.toName f)
     | .error e => return ← refuse o "target-name-undecodable" e
   let some tr := byName[targetName]? | return ← refuse o "target-not-in-records" o.target
+  -- inductives, constructors and recursors are added by the kernel from their
+  -- inductive block: the block is replayed and the stored type is compared
+  let isBlock := tr.kind == "inductive" || tr.kind == "ctor" || tr.kind == "recursor"
+  unless tr.kind == "def" || tr.kind == "theorem" || isBlock do
+    return ← refuse o "kind-not-replayable" s!"{targetName} is {tr.kind}"
+  if isBlock && o.proof.startsWith "term-file:" then
+    return ← refuse o "replacement-proof-for-non-theorem" tr.kind
   let targetModule := tr.module
   if o.imports.contains targetModule then
     return ← refuse o "target-module-imported" targetModule.toString
@@ -656,14 +796,26 @@ def replayMain (o : Opts) : IO UInt32 := do
     return ← refuse o "target-module-loaded" targetModule.toString
   if env.contains targetName then
     return ← refuse o "target-already-present" targetName.toString
-  -- decode the statement
-  let tyF ← match tr.typeF with
-    | .ok f => pure f
-    | .error e => return ← refuse o (codeOf e) e
+  -- decode the statement: from the record, or from an archive entry
+  -- (`--statement-from`: name, level count and type tree only; no binder or
+  -- universe names, which the archive does not carry)
+  let fromArchive := o.statementFrom.isSome
+  if fromArchive && isBlock then
+    return ← refuse o "archive-statement-for-block" tr.kind
+  if fromArchive && o.proof == "archive" then
+    return ← refuse o "archive-statement-needs-statement-or-replacement-proof" o.proof
+  let (tyF, us) ← match o.statementFrom with
+    | none =>
+      match tr.typeF with
+      | .ok f => pure (f, tr.levelParams.toList)
+      | .error e => return ← refuse o (codeOf e) e
+    | some sp =>
+      match ← archiveStatement sp targetName with
+      | .ok x => pure x
+      | .error e => return ← refuse o (codeOf e) e
   let ty := tyF.toExpr
-  let us := tr.levelParams.toList
   -- proof deps
-  let (proofDeps, archiveProof) ← match o.proof with
+  let (proofDeps, archiveProof) ← match (if isBlock then "statement" else o.proof) with
     | "archive" =>
       match tr.bodyF with
       | .ok b => pure ((constsOf b.toExpr).toArray, some b.toExpr)
@@ -674,7 +826,8 @@ def replayMain (o : Opts) : IO UInt32 := do
     match decodeBinderName x with
     | .ok f => extra := extra.push (FName.toName f)
     | .error e => return ← refuse o "replay-name-undecodable" e
-  let (order, upstream) ← match closure env byName targetName ((constsOf ty).toArray ++ proofDeps) extra with
+  let (order, upstream) ← match closure env byName byStr (if isBlock then .anonymous else targetName)
+      (if isBlock then #[targetName] else (constsOf ty).toArray ++ proofDeps) extra with
     | .ok x => pure x
     | .error e => return ← refuse o (codeOf e) e
   -- add the in-module closure
@@ -682,21 +835,27 @@ def replayMain (o : Opts) : IO UInt32 := do
   let mut replayed : Array Json := #[]
   for n in order do
     let r := byName[n]!
-    let d ← match declOf r with
+    let d ← match declOf r byStr with
       | .ok d => pure d
       | .error e => return ← refuse o (codeOf e) e
     match ← runCore env (addDecl d) with
     | .ok ((), env') =>
       env := env'
+      let ms := if r.kind == "inductive" then
+          (match blockOf byStr r with | .ok b => b.members | .error _ => #[n]) else #[n]
       replayed := replayed.push (Json.mkObj [("name", toJson n.toString), ("kind", toJson r.kind),
-        ("source", "archive")])
+        ("source", "archive"), ("adds", toJson (ms.map Name.toString))])
     | .error e => return ← refuse o "kernel-rejected-dependency" s!"{n}: {e}"
   -- the target
-  let addTarget : CoreM String := do
+  let addTarget : CoreM Name := do
+    if isBlock then return targetName
     match o.proof, archiveProof with
-    | "archive", some v =>
-      addDecl (.thmDecl { name := targetName, levelParams := us, type := ty, value := v, all := [targetName] })
-      return targetName.toString
+    | "archive", some _ =>
+      -- the target's own kind decides the declaration (definition or theorem)
+      match declOf tr with
+      | .ok d => addDecl d
+      | .error e => throwError "{e}"
+      return targetName
     | "statement", _ =>
       let lvl ← MetaM.run' do
         let s ← inferType ty
@@ -707,23 +866,24 @@ def replayMain (o : Opts) : IO UInt32 := do
       let aux := targetName ++ `_aleph_statement
       addDecl (.defnDecl { name := aux, levelParams := us, type := .sort lvl, value := ty,
                            hints := ReducibilityHints.opaque, safety := .safe, all := [aux] })
-      return aux.toString
+      return aux
     | p, _ =>
       if p.startsWith "term-file:" then
+        unless tr.kind == "theorem" do throwError "replacement-proof-for-non-theorem: {tr.kind}"
         let path : String := (p.drop "term-file:".length).toString
         let src ← IO.FS.readFile path
         let v ← (elabProof src us ty).run' |>.run'
         addDecl (.thmDecl { name := targetName, levelParams := us, type := ty, value := v, all := [targetName] })
-        return targetName.toString
+        return targetName
       else throwError "unknown-proof-mode {p}"
-  let (added, envT) ← match ← runCore env addTarget with
+  let (addedName, envT) ← match ← runCore env addTarget with
     | .ok x => pure x
     | .error e => return ← refuse o "target-rejected" e [("replayed", toJson replayed)]
   -- stored statement is exactly the decoded one
-  let addedName := (decodeBinderName added).toOption.map FName.toName |>.getD targetName
+  let added := addedName.toString
   env := envT
   let storedOk : Bool := match env.find? addedName with
-    | some ci => if o.proof == "statement" then ci.value?.any (·.equal ty) else ci.type.equal ty
+    | some ci => if o.proof == "statement" && !isBlock then ci.value?.any (·.equal ty) else ci.type.equal ty
     | none => false
   unless storedOk do return ← refuse o "stored-statement-differs" added
   -- axioms
@@ -750,11 +910,33 @@ def replayMain (o : Opts) : IO UInt32 := do
       unless (ent.getObjValAs? (Array String) "level_params").toOption ==
           some (ci.levelParams.map Name.toString).toArray do throw s!"{n}: level params"
       if withValue then
-        let some v := ci.value? | throw s!"{n}: no value"
+        let some v := ci.value? (allowOpaque := true) | throw s!"{n}: no value"
         let fv ← FaithfulExpr.ofExpr v
         unless (ent.getObjVal? "value").toOption == some fv.json do throw s!"{n}: value"
     -- the target statement (statement mode: the statement is the aux value)
-    if o.proof == "statement" then
+    if fromArchive then
+      -- statement correspondence: equal after renaming universe parameters
+      -- positionally and erasing binder names (`FaithfulExpr.eraseNames`)
+      match (consts.getObjVal? targetName.toString).toOption with
+      | none => oracleMismatch := oracleMismatch.push s!"{targetName}: not in oracle"
+      | some ent =>
+        let ols := ((ent.getObjValAs? (Array String) "level_params").toOption).getD #[]
+        if ols.size != us.length then
+          oracleMismatch := oracleMismatch.push s!"{targetName}: universe count {us.length} vs {ols.size}"
+        else
+          let mut olsN : Array Name := #[]
+          for u in ols do
+            match decodeBinderName u with
+            | .ok f => olsN := olsN.push (FName.toName f)
+            | .error e => oracleMismatch := oracleMismatch.push e
+          let renamed := ty.instantiateLevelParams us (olsN.toList.map Level.param)
+          match FaithfulExpr.ofExpr renamed, (ent.getObjVal? "type").toOption with
+          | .ok f, some oj =>
+            unless eraseJsonNames oj == (eraseNames f).json do
+              oracleMismatch := oracleMismatch.push s!"{targetName}: statement (modulo binder and universe names)"
+          | .error e, _ => oracleMismatch := oracleMismatch.push e
+          | _, none => oracleMismatch := oracleMismatch.push s!"{targetName}: oracle without type"
+    else if o.proof == "statement" && !isBlock then
       match FaithfulExpr.ofExpr ty, (consts.getObjVal? targetName.toString).toOption with
       | .ok f, some ent =>
         unless (ent.getObjVal? "type").toOption == some f.json do oracleMismatch := oracleMismatch.push s!"{targetName}: type"
@@ -762,11 +944,35 @@ def replayMain (o : Opts) : IO UInt32 := do
           oracleMismatch := oracleMismatch.push s!"{targetName}: level params"
       | .error e, _ => oracleMismatch := oracleMismatch.push e
       | _, none => oracleMismatch := oracleMismatch.push s!"{targetName}: not in oracle"
-    else
-      if let .error e := check targetName false then oracleMismatch := oracleMismatch.push e
+    else if !isBlock then
+      -- archive and replacement proofs: the statement; archive proofs also the proof term itself
+      if let .error e := check targetName (o.proof == "archive") then oracleMismatch := oracleMismatch.push e
     for n in order do
       let r := byName[n]!
-      if let .error e := check n (r.kind == "def") then oracleMismatch := oracleMismatch.push e
+      if r.kind == "inductive" then
+        -- every name the kernel added for the block, including the generated recursor
+        let ms := match blockOf byStr r with | .ok b => b.members | .error _ => #[n]
+        for m in ms do
+          if let .error e := check m false then oracleMismatch := oracleMismatch.push e
+        for m in ms do
+          if let some (.recInfo ri) := env.find? m then
+            -- recursor rules are compared through the record (the oracle keeps types only)
+            if let some rr := byName[m]? then
+              let rules := ((rr.json.getObjVal? "extra").toOption.bind (fun x => (x.getObjVal? "rules").toOption))
+              match rules with
+              | some (.arr rs) =>
+                if rs.size != ri.rules.length then oracleMismatch := oracleMismatch.push s!"{m}: rule count"
+                for (rj, rule) in rs.zip ri.rules.toArray do
+                  match (rj.getObjVal? "rhs").toOption, (rj.getObjVal? "rhs_binders").toOption with
+                  | some t, some bs =>
+                    match decodeWithBinders rr.levelParams t bs (lenient := true) with
+                    | .ok f =>
+                      unless f.toExpr.eqv rule.rhs do oracleMismatch := oracleMismatch.push s!"{m}: rule {rule.ctor}"
+                    | .error e => oracleMismatch := oracleMismatch.push s!"{m}: rule {e}"
+                  | _, _ => oracleMismatch := oracleMismatch.push s!"{m}: rule shape"
+              | _ => oracleMismatch := oracleMismatch.push s!"{m}: no rules in record"
+      -- every replayed definition and theorem came from an archive body: compare it too
+      else if let .error e := check n true then oracleMismatch := oracleMismatch.push e
     oracleStatus := if oracleMismatch.isEmpty then "matched" else "mismatch"
   let verdict :=
     if oracleStatus == "matched" then "blind-replay-verified"
@@ -785,7 +991,9 @@ def replayMain (o : Opts) : IO UInt32 := do
     ("axioms", toJson (axs.map Name.toString)),
     ("oracle", toJson oracleStatus),
     ("oracle_mismatches", toJson oracleMismatch),
-    ("absorbed_fragment", toJson (toAbsorbed FName.dotted FName.ofDotted tyF).isSome)] ++
+    ("absorbed_fragment", toJson (toAbsorbed FName.dotted FName.ofDotted tyF).isSome),
+    ("statement_source", toJson (if fromArchive then "archive-entry" else "record")),
+    ("statement_correspondence", toJson (if fromArchive then "modulo binder and universe names" else "exact"))] ++
     (if verdict == "refused" then [("refusal", toJson "oracle-mismatch")] else [])
   IO.println (receipt o fields).compress
   return if verdict == "blind-replay-verified" then 0 else if verdict == "refused" then 2 else 3
@@ -799,6 +1007,7 @@ partial def parseReplay (o : Opts) : List String → Except String Opts
   | "--proof" :: v :: r => parseReplay { o with proof := v } r
   | "--replay" :: v :: r => parseReplay { o with extra := o.extra.push v } r
   | "--oracle" :: v :: r => parseReplay { o with oracle := some v } r
+  | "--statement-from" :: v :: r => parseReplay { o with statementFrom := some v } r
   | a :: _ => throw s!"unknown argument {a}"
 
 end AlephIR.BlindReplay
