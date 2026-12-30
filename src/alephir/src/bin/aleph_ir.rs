@@ -1985,9 +1985,20 @@ fn run_archive_statements(args: &[String]) -> ExitCode {
         i += 2;
     }
     let (Some(archive), Some(out)) = (archive, out) else { return emit_error("usage", usage) };
+    // Review 1872 F8: a failed decode leaves nothing at --out (an earlier
+    // output there would read as this archive's statements); a success is
+    // written to a temporary file and renamed into place.
+    let clear = |out: &std::path::Path| {
+        if out.is_file() {
+            let _ = std::fs::remove_file(out);
+        }
+    };
     let bytes = match std::fs::read(&archive) {
         Ok(b) => b,
-        Err(e) => return emit_error("io", format!("{}: {e}", archive.display())),
+        Err(e) => {
+            clear(&out);
+            return emit_error("io", format!("{}: {e}", archive.display()));
+        }
     };
     let res = std::thread::Builder::new()
         .stack_size(512 << 20)
@@ -1996,15 +2007,24 @@ fn run_archive_statements(args: &[String]) -> ExitCode {
     use aleph_ir::outcome::MathematicalOutcome;
     let lines = match res {
         Ok(Ok(Ok(v))) => v,
-        Ok(Ok(Err(r))) => return emit_result::<serde_json::Value>(Ok(MathematicalOutcome::Refused(r))),
-        _ => return emit_error("internal", "decode thread failed"),
+        Ok(Ok(Err(r))) => {
+            clear(&out);
+            return emit_result::<serde_json::Value>(Ok(MathematicalOutcome::Refused(r)));
+        }
+        _ => {
+            clear(&out);
+            return emit_error("internal", "decode thread failed");
+        }
     };
     let mut text = String::new();
     for l in &lines {
         text.push_str(&l.to_string());
         text.push('\n');
     }
-    if let Err(e) = std::fs::write(&out, text) {
+    let tmp = out.with_extension(format!("tmp.{}", std::process::id()));
+    if let Err(e) = std::fs::write(&tmp, text).and_then(|_| std::fs::rename(&tmp, &out)) {
+        let _ = std::fs::remove_file(&tmp);
+        clear(&out);
         return emit_error("io", format!("{}: {e}", out.display()));
     }
     emit_result(Ok(MathematicalOutcome::Accepted(

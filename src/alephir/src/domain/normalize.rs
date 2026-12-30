@@ -4,8 +4,11 @@
 //!
 //! * **L2a** (`l2a_normalize`): de Bruijn tree (already given by ExportIR) with
 //!   every universe level put in a normal form for the `max`/`imax`/`succ`
-//!   algebra, then universe parameters relabelled by first pre-order
-//!   occurrence. Equal L2a keys mean the two statements are equal up to
+//!   algebra, then universe parameters relabelled canonically: with at most
+//!   [`L2A_EXHAUSTIVE_PARAMS`] parameters every relabelling is tried and the
+//!   least canonical JSON kept (review 1872 F7: first-occurrence order was
+//!   not canonical when `max` reorders atoms); above that, first pre-order
+//!   occurrence iterated to a bound. Equal L2a keys mean the two statements are equal up to
 //!   universe-parameter renaming and level equivalence (soundness argument in
 //!   `ALEPHIR_REFACTOR_007_RECEIPT.md` §2; checked by the property tests
 //!   below, not proved in Lean). Distinct keys say nothing: the level normal
@@ -26,7 +29,11 @@ use crate::domain::accounting::sha256_hex;
 use crate::domain::expr::{canonical_json, conclusion_head};
 use crate::outcome::EngineError;
 
-pub const L2A_VERSION: &str = "l2a-v1";
+pub const L2A_VERSION: &str = "l2a-v2";
+/// Up to this many universe parameters L2a tries every relabelling and keeps
+/// the least canonical form (a canonical labeling); above it, the bounded
+/// first-occurrence iteration is used and distinct keys may hide a renaming.
+pub const L2A_EXHAUSTIVE_PARAMS: u64 = 6;
 pub const L2B_VERSION: &str = "l2b-v1";
 pub const L2B_CONFIDENCE: &str = "syntactic-lead";
 /// Same bound as the JSON reader (`infrastructure::jsonl::MAX_JSON_DEPTH`).
@@ -418,6 +425,50 @@ impl L2a {
 /// every iterate is a renaming of the input, so the result is sound whether or
 /// not the bounded iteration settles.
 pub fn l2a_normalize(type_tree: &Value, level_count: u64) -> Result<L2a, NormalizeRefusal> {
+    if (2..=L2A_EXHAUSTIVE_PARAMS).contains(&level_count) {
+        return l2a_canonical(type_tree, level_count);
+    }
+    l2a_first_occurrence(type_tree, level_count)
+}
+
+fn permutations(n: usize) -> Vec<Vec<u64>> {
+    let mut out = Vec::new();
+    let mut cur: Vec<u64> = (0..n as u64).collect();
+    fn go(k: usize, cur: &mut Vec<u64>, out: &mut Vec<Vec<u64>>) {
+        if k == cur.len() {
+            out.push(cur.clone());
+            return;
+        }
+        for i in k..cur.len() {
+            cur.swap(k, i);
+            go(k + 1, cur, out);
+            cur.swap(k, i);
+        }
+    }
+    go(0, &mut cur, &mut out);
+    out
+}
+
+/// Canonical labeling: the least canonical JSON over every relabelling
+/// (`perm[old] = new`); ties broken by the permutation itself.
+fn l2a_canonical(type_tree: &Value, level_count: u64) -> Result<L2a, NormalizeRefusal> {
+    let mut best: Option<(String, Vec<u64>, Value)> = None;
+    for perm in permutations(level_count as usize) {
+        let tree = l2a_tree(&rename_params(type_tree, &perm), 0, level_count)?;
+        let text = canonical_json(&tree).map_err(|e| refuse("malformed-tree", e.to_string()))?;
+        let better = match &best {
+            None => true,
+            Some((t, p, _)) => (&text, &perm) < (t, p),
+        };
+        if better {
+            best = Some((text, perm, tree));
+        }
+    }
+    let (_, perm, tree) = best.expect("at least one permutation");
+    Ok(L2a { level_count, tree, param_permutation: perm })
+}
+
+fn l2a_first_occurrence(type_tree: &Value, level_count: u64) -> Result<L2a, NormalizeRefusal> {
     let n = level_count as usize;
     let mut raw = type_tree.clone();
     let mut total: Vec<u64> = (0..level_count).collect();
@@ -938,5 +989,19 @@ mod tests {
     fn structural_bucket_has_no_names() {
         let t = pi(0, sort(z()), app(c("Aleph.Mark.foo", vec![]), v(0)));
         assert_eq!(structural_bucket(&t), "structural:binders=1:head=const");
+    }
+
+    #[test]
+    fn permuted_max_pair_shares_l2a_key() {
+        // asymLeft.{u,v} (_a : Sort (max u v)) (_b : Sort u) vs the same with {v,u}
+        let sort_max = |a: u64, b: u64| json!(["sort", ["max", ["u", a], ["u", b]]]);
+        let left = json!(["pi", 0, sort_max(0, 1), ["pi", 0, ["sort", ["u", 0]], ["c", "True", []]]]);
+        let right = json!(["pi", 0, sort_max(1, 0), ["pi", 0, ["sort", ["u", 1]], ["c", "True", []]]]);
+        let a = l2a_normalize(&left, 2).unwrap();
+        let b = l2a_normalize(&right, 2).unwrap();
+        assert_eq!(a.key().unwrap(), b.key().unwrap());
+        // a different level structure is still not merged
+        let other = json!(["pi", 0, sort_max(0, 1), ["pi", 0, ["sort", ["s", ["u", 0]]], ["c", "True", []]]]);
+        assert_ne!(a.key().unwrap(), l2a_normalize(&other, 2).unwrap().key().unwrap());
     }
 }
