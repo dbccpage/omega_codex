@@ -1,3 +1,4 @@
+from contextlib import closing
 import json
 import subprocess
 from pathlib import Path
@@ -54,7 +55,7 @@ class Recovery(TestCase):
                 "artifact": str(artifact),
                 "artifacts": {str(artifact): digest},
             }
-            with sqlite3.connect(db_path) as db:
+            with closing(sqlite3.connect(db_path)) as db, db:
                 db.executescript("""
                     CREATE TABLE current_job(module,source,stage,status,result);
                     CREATE TABLE current_declaration(id,module,name);

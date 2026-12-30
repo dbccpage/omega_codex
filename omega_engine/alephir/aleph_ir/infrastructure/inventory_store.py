@@ -71,6 +71,13 @@ class Inventory:
     def close(self):
         self.conn.close()
 
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        self.close()
+        return False
+
     def _known(self, path: str):
         """(record dict | None if unknown | {} if corrupt/legacy-broken,
         classification column | None, needs_backfill). Legacy dicts are

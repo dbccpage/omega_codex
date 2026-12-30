@@ -80,7 +80,11 @@ fn application_layer_opens_no_sqlite_directly() {
     let mut bad = Vec::new();
     for path in rs_files(&crate_dir().join("src").join("application")) {
         let text = fs::read_to_string(&path).expect("read");
-        bad.extend(violations_in(&path, &text, &["sqlite3_", "libsqlite3_sys", "prepare(\""]));
+        bad.extend(violations_in(
+            &path,
+            &text,
+            &["sqlite3_", "libsqlite3_sys", "prepare(\""],
+        ));
     }
     assert!(bad.is_empty(), "application leaks: {bad:#?}");
 }
@@ -94,15 +98,25 @@ fn scanner_catches_each_leak_and_ignores_comments_and_tests() {
         "use crate::infrastructure::store::CorpusStore;",
         "let v = std::env::var(\"X\");",
     ] {
-        assert!(!violations_in(p, leak, DOMAIN_FORBIDDEN).is_empty(), "{leak}");
+        assert!(
+            !violations_in(p, leak, DOMAIN_FORBIDDEN).is_empty(),
+            "{leak}"
+        );
     }
     assert!(violations_in(p, "// std::fs in a comment", DOMAIN_FORBIDDEN).is_empty());
-    assert!(violations_in(p, "fn f() {}\n#[cfg(test)]\nmod t { use std::fs; }", DOMAIN_FORBIDDEN)
-        .is_empty());
+    assert!(violations_in(
+        p,
+        "fn f() {}\n#[cfg(test)]\nmod t { use std::fs; }",
+        DOMAIN_FORBIDDEN
+    )
+    .is_empty());
 }
 
 #[test]
 fn crate_is_its_own_workspace_root() {
     let manifest = fs::read_to_string(crate_dir().join("Cargo.toml")).expect("Cargo.toml");
-    assert!(manifest.lines().any(|l| l.trim() == "[workspace]"), "no [workspace] table");
+    assert!(
+        manifest.lines().any(|l| l.trim() == "[workspace]"),
+        "no [workspace] table"
+    );
 }

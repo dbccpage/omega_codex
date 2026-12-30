@@ -460,8 +460,29 @@ fn blowup_archive(dir: &Path, holes: usize, residual_nodes: usize) -> (PathBuf, 
     (a, r)
 }
 
+/// The 1900-deep fixtures are built, serialized and dropped recursively by
+/// serde_json; a debug build overflows the 2 MiB test-thread stack
+/// (ALEPHIR_REFACTOR_006: `cargo test -j 1` aborted on main too).
+fn on_deep_fixture_stack(body: fn()) {
+    let stack = if cfg!(debug_assertions) {
+        64 << 20
+    } else {
+        8 << 20
+    };
+    std::thread::Builder::new()
+        .stack_size(stack)
+        .spawn(body)
+        .expect("spawn")
+        .join()
+        .expect("test body");
+}
+
 #[test]
 fn subst_verify_refuses_before_expansion() {
+    on_deep_fixture_stack(subst_verify_refuses_before_expansion_body);
+}
+
+fn subst_verify_refuses_before_expansion_body() {
     let dir = scratch("blowup");
     // Template depth is bounded by the JSON depth limit (2048), so the
     // expansion is ~2000 holes x ~2000-node residual x a few nodes each
@@ -521,16 +542,7 @@ fn subst_verify_budget_counts_exact_expansion() {
 
 #[test]
 fn subst_verify_default_budget_refuses_wide_blowup() {
-    // The 1900-deep fixture is built, serialized and dropped recursively by
-    // serde_json; a debug build overflows the 2 MiB test-thread stack
-    // (ALEPHIR_REFACTOR_006: `cargo test -j 1` aborted here on main too).
-    let stack = if cfg!(debug_assertions) { 64 << 20 } else { 8 << 20 };
-    std::thread::Builder::new()
-        .stack_size(stack)
-        .spawn(subst_verify_default_budget_refuses_wide_blowup_body)
-        .expect("spawn")
-        .join()
-        .expect("test body");
+    on_deep_fixture_stack(subst_verify_default_budget_refuses_wide_blowup_body);
 }
 
 fn subst_verify_default_budget_refuses_wide_blowup_body() {

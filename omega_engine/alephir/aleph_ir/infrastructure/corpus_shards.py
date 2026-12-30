@@ -9,6 +9,7 @@ import ctypes.wintypes as wintypes
 import hashlib
 import json
 import os
+from contextlib import closing
 import sqlite3
 import subprocess
 import tempfile
@@ -264,7 +265,7 @@ def ingest_shard(
         "max_body_nodes": max_body_nodes,
     }
     policy = _digest(export_policy)
-    with sqlite3.connect(db_path, timeout=30) as db:
+    with closing(sqlite3.connect(db_path, timeout=30)) as db, db:
         _ensure_export_receipts(db)
         entries = {}
         pending = []
