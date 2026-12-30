@@ -8,6 +8,9 @@ import hashlib
 from dataclasses import dataclass, field
 
 from ..domain.ir import CHILD_POS
+from ..domain.replay_receipt import (
+    ReceiptRefused, canonical_bytes, validate_receipt,
+)
 
 DECLARED_ENCODING_COSTS = {
     "source_byte": 1,
@@ -30,11 +33,11 @@ CHECKER_RESULT_FAILED = "failed"
 FORBIDDEN_AXIOM_MARKERS = ("sorryAx", "Lean.ofReduceBool")
 
 CHECKER_VALIDATION_UNAVAILABLE_REASON = (
-    "no certificate-payload checker is available: verify.verify_pairs "
-    "checks declaration pairs and does not replay certificate "
-    "payloads, and its env_digest is a partial replay fingerprint "
-    "prohibited as a provenance binding, so checker-validated replay "
-    "evidence cannot be produced in this tree"
+    "no replay receipt was supplied: checker-validated evidence exists "
+    "only for a SHA-256-bound aleph_ir.replay-receipt/v1 minted from a "
+    "hardened verify_replay.verify_pairs run "
+    "(infrastructure.replay_receipts.mint_replay_receipt); the partial "
+    "env_digest is still never a provenance binding"
 )
 
 VERIFIED_CONSOLIDATION_RELATIONS = frozenset({
@@ -61,11 +64,16 @@ _REFUSAL_PRECEDENCE = (
     "environment-mismatch",
     "toolchain-mismatch",
     "replay-evidence-unbound",
+    # A receipt whose integrity is consistent still refuses: integrity is
+    # not proof that Lean ran, and a checked pair is not a checked archive
+    # (ALEPHIR_REFACTOR_004 final repair F01/F02; Phase 10 obligation).
+    "archive-verification-unavailable",
     "caller-asserted-replay",
 )
 _REFUSAL_RANK = {status: rank
                  for rank, status in enumerate(_REFUSAL_PRECEDENCE)}
 _HARD_REFUSALS = frozenset(_REFUSAL_PRECEDENCE[:4])
+ARCHIVE_VERIFICATION_UNAVAILABLE = "archive-verification-unavailable"
 
 _HEX_DIGITS = frozenset("0123456789abcdef")
 _STRING_FIELDS = (
@@ -79,6 +87,37 @@ _MISSING = object()
 
 class CheckerValidationUnavailable(RuntimeError):
     """Raised when checker-validated replay evidence cannot be minted."""
+
+
+class CheckerValidationRefused(ValueError):
+    """A replay receipt was offered and does not bind the request.
+
+    ``code`` is the receipt refusal (``replay-receipt-*``), the same code
+    ``aleph-ir account`` reports for the same receipt.
+    """
+
+    def __init__(self, code, detail=""):
+        super().__init__(f"{code}: {detail}" if detail else code)
+        self.code = code
+
+
+@dataclass(frozen=True)
+class ReceiptIntegrity:
+    """Output of ``checker_validate_replay``: integrity only, no authority.
+
+    It records that one receipt is internally consistent and bound to
+    ``payload_sha256``.  An unsigned, self-sealed receipt cannot show that
+    Lean ran, and a checked declaration pair is not a checked archive, so
+    this never verifies anything: ``compression_account`` re-validates the
+    receipt and then refuses ``archive-verification-unavailable``.
+    """
+
+    authority = "integrity-only"
+    payload_sha256: str
+    relation: str
+    observed_toolchain: str
+    receipt_json: str
+    receipt_sha256: str
 
 
 def _encodable_str(value) -> bool:
@@ -189,25 +228,78 @@ class AssertedReplayBinding:
 ReplayBinding = AssertedReplayBinding
 
 
-def checker_validate_replay(payload, relation):
-    """Replay ``payload`` for ``relation`` in a checker.
+def checker_validate_replay(payload, relation, receipt=None, *,
+                            observed_toolchain=None):
+    """Check a replay receipt's integrity for ``payload``/``relation``.
 
-    The sole producer seam for checker-validated evidence.  It
-    currently always refuses with ``CheckerValidationUnavailable``:
-    no checker in this tree replays certificate payloads in a full
-    environment (see module docstring), and simulating one -- or
-    trusting caller-supplied checker/toolchain/manifest strings --
-    would recreate the self-authorization defect.  Malformed
-    ``payload``/``relation`` raise ``ValueError`` before the refusal,
-    so a defective request is not masked as mere unavailability.
+    Integrity, not authority (final repair F01): the result is a
+    ``ReceiptIntegrity`` that never establishes verified consolidation.
+    Without a receipt it refuses with ``CheckerValidationUnavailable``
+    (nothing is simulated).  With one it requires an ``aleph_ir.replay-receipt/v1``
+    whose SHA-256 recomputes, whose ``payload_sha256`` is the SHA-256 of
+    ``payload``, whose toolchain equals ``observed_toolchain`` (measured
+    by infrastructure, ``verify_env.toolchain_string``; see
+    ``replay_receipts.validate_live``), whose axioms are inside the
+    standard allowlist by exact name, whose kernel/policy flags are true,
+    whose two declarations differ, and whose verify class promotes
+    ``relation``.  Anything else raises ``CheckerValidationRefused``.
+    Measuring ``lean --version`` does not show that replay occurred; the
+    only path that runs the hardened verifier is
+    ``replay_receipts.mint_replay_receipt``, and its result is pair
+    evidence, not archive evidence.
+    Malformed ``payload``/``relation`` raise ``ValueError`` first.
     """
     if not _encodable_str(payload) or not payload:
         raise ValueError("payload must be a non-empty encodable string")
     if not _encodable_str(relation) \
             or relation not in VERIFIED_CONSOLIDATION_RELATIONS:
         raise ValueError(f"not a verifiable relation: {relation!r}")
-    raise CheckerValidationUnavailable(
-        CHECKER_VALIDATION_UNAVAILABLE_REASON)
+    if receipt is None:
+        raise CheckerValidationUnavailable(
+            CHECKER_VALIDATION_UNAVAILABLE_REASON)
+    digest = hashlib.sha256(payload.encode("utf-8")).hexdigest()
+    try:
+        validate_receipt(receipt, payload_sha256=digest,
+                         observed_toolchain=observed_toolchain,
+                         relation=relation)
+    except ReceiptRefused as exc:
+        raise CheckerValidationRefused(exc.code, exc.detail) from None
+    return ReceiptIntegrity(
+        payload_sha256=digest, relation=relation,
+        observed_toolchain=observed_toolchain,
+        receipt_json=canonical_bytes(receipt).decode("utf-8"),
+        receipt_sha256=receipt["receipt_sha256"])
+
+
+def _checker_validated(evidence, digest, relation, certificate):
+    """Refusal for receipt evidence offered for this certificate, else
+    ``None``.  A consistent receipt refuses
+    ``archive-verification-unavailable``; one that does not re-validate
+    refuses ``malformed-replay-evidence``.  The wrapper's own fields are
+    not trusted.  No value returned here verifies."""
+    import json as _json
+    offered = [item for item in evidence
+               if isinstance(item, ReceiptIntegrity)
+               and item.payload_sha256 == digest
+               and item.relation == relation]
+    if not offered:
+        return None
+    status = None
+    for item in offered:
+        try:
+            receipt = _json.loads(item.receipt_json)
+            validate_receipt(receipt, payload_sha256=digest,
+                             observed_toolchain=item.observed_toolchain,
+                             relation=relation)
+        except (ReceiptRefused, ValueError, TypeError):
+            status = status or "malformed-replay-evidence"
+            continue
+        if "toolchain" in certificate \
+                and certificate["toolchain"] != receipt["toolchain"]:
+            status = status or "toolchain-mismatch"
+            continue
+        return ARCHIVE_VERIFICATION_UNAVAILABLE
+    return status
 
 
 def node_count(tree) -> int:
@@ -472,7 +564,7 @@ def _evidence_refusal(entries, digest, relation, certificate):
     return min(statuses, key=_REFUSAL_RANK.__getitem__)
 
 
-def _certificate_refusal(item, relation, entries):
+def _certificate_refusal(item, relation, entries, checker_evidence=()):
     """``(refusal_status, applicable_evidence)`` for one certificate.
 
     Every certificate refuses: payload integrity plus a
@@ -513,6 +605,9 @@ def _certificate_refusal(item, relation, entries):
     if not integrity_ok:
         # Changed payload (or a digest copied from another payload).
         return "bogus-certificate", applicable
+    checked = _checker_validated(checker_evidence, digest, relation, item)
+    if checked is not None:
+        return checked, applicable
     return _evidence_refusal(entries, digest, relation, item), applicable
 
 
@@ -539,7 +634,8 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
                         collection_cost=None, generator_cost=None,
                         substitution_cost=None, adapter_cost=None,
                         residual_cost=None, replay_cost=None,
-                        replay_bindings=None, replay_evidence=None):
+                        replay_bindings=None, replay_evidence=None,
+                        checker_evidence=None):
     """Report one account. ``kolmogorov_claimed`` stays false.
 
     ``proofs is None`` means the bodies were not extracted, so proof
@@ -556,8 +652,11 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
     always ``None``, ``consolidation_ratio`` is ``None`` for a
     non-verifiable relation and ``"unmeasured"`` otherwise, and
     ``consolidation_ratio_exact`` is always ``None``: an unverified
-    ratio is withheld, however complete the asserted claim and
-    however positive the would-be denominator.  ``replay_cost`` is
+    ratio is withheld.  ``checker_evidence`` (``ReceiptIntegrity``
+    results) is re-validated and then refused
+    ``archive-verification-unavailable``: no path in this tree binds an
+    archive to the Lean-checked transformations it encodes (Phase 10),
+    so neither receipts nor caller-asserted bindings ever verify.  ``replay_cost`` is
     recorded separately and is not folded into any ratio.
     """
     if not _encodable_str(relation):
@@ -568,6 +667,17 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
     if replay_evidence is None:
         replay_evidence = replay_bindings
     entries = _normalize_evidence(replay_evidence)
+    if checker_evidence is None:
+        checker_evidence = ()
+    elif isinstance(checker_evidence, ReceiptIntegrity):
+        checker_evidence = (checker_evidence,)
+    else:
+        try:
+            checker_evidence = tuple(checker_evidence)
+        except TypeError:
+            raise ValueError(
+                "checker_evidence must be a ReceiptIntegrity, an "
+                "iterable of them, or None") from None
     source_bytes = _validate_cost("source_bytes", source_bytes)
     collection_cost = _validate_cost("collection_cost", collection_cost)
     generator_cost = _validate_cost("generator_cost", generator_cost)
@@ -612,7 +722,8 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
         consolidation_ratio = "unmeasured"
         consolidation_status = "certificates-absent"
     else:
-        results = [_certificate_refusal(item, relation, entries)
+        results = [_certificate_refusal(item, relation, entries,
+                                        checker_evidence)
                    for item in certificates]
         consolidation_status = min(
             (status for status, _applicable in results),
@@ -620,6 +731,7 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
         consolidation_ratio = "unmeasured"
         applicable = tuple(
             item for _status, items in results for item in items)
+    receipt_class = consolidation_status == ARCHIVE_VERIFICATION_UNAVAILABLE
     return {
         "source_bytes": source_bytes,
         "source_cost": source_cost,
@@ -635,7 +747,8 @@ def compression_account(*, source_bytes, expressions, statements, proofs,
         "consolidation_ratio": consolidation_ratio,
         "consolidation_ratio_exact": None,
         "consolidation_status": consolidation_status,
-        "replay_evidence_class": _evidence_class(applicable),
+        "replay_evidence_class": ("receipt-integrity-only" if receipt_class
+                                  else _evidence_class(applicable)),
         "certificate_cost": None,
         "encoding_costs": costs,
         "encoding_cost_basis": "declared-not-measured",

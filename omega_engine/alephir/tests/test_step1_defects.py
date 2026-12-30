@@ -252,6 +252,8 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
     def test_no_dormant_minting_machinery(self):
         # Prefer deletion: no validated-evidence type, no seal, no
         # mint function remains executable behind a private name.
+        # (ReceiptIntegrity, ALEPHIR_REFACTOR_004, carries integrity
+        # only and never verifies: tests/test_phase04_replay_receipt.py.)
         for name in ("CheckerValidatedReplay", "_mint_checker_validated",
                      "_seal_for", "_seal_valid", "_SEAL_KEY",
                      "_BOUND_FIELDS"):
@@ -284,8 +286,8 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
                            "malformed-replay-evidence")
 
     def test_checker_producer_refuses_without_payload_checker(self):
-        # No trustworthy validation is available in this tree, so the
-        # sole legitimate producer refuses rather than simulating.
+        # Without a replay receipt the sole legitimate producer refuses
+        # rather than simulating (receipt path: test_phase04_*).
         with self.assertRaises(CheckerValidationUnavailable):
             checker_validate_replay(self.PAYLOAD, self.RELATION)
         with self.assertRaises(ValueError):

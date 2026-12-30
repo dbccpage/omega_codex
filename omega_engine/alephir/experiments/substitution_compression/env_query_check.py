@@ -5,8 +5,14 @@ re-derived through ExportIR's `--env-query` mode — a different code
 path from the `.olean` scan that produced the corpus — in a separate
 Lean process whose only inputs are the compiled `.olean` artifacts.
 The re-derived records are compared field by field against the
-decoded candidate records. This is re-derivation from the elaborated
-environment, not kernel replay, and it is not claimed as such.
+records decoded from the candidate archive (`results/archive_pilot.json`),
+not against `reference.jsonl`: comparing the reference with a
+re-derivation of itself would pass with a corrupt archive
+(ALEPHIR_REFACTOR_004). An archive that does not decode fails the
+check. The decoded records are also compared with the reference and
+reported as `decoded_vs_reference`. This is re-derivation from the
+elaborated environment, not kernel replay, and it is not claimed as
+such.
 
 `source_file` is reported separately: in scan mode the exporter fills
 it with the artifact path it was handed, in env-query mode with the
@@ -16,6 +22,7 @@ exactly.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import subprocess
@@ -33,6 +40,14 @@ COMPARE_FIELDS = ("schema_version", "module", "name", "kind",
                   "deps_body", "extra")
 
 
+def _refuse(report, out, code, detail):
+    """An archive that does not decode fails the check; nothing partial."""
+    report.update(ok=False, decode_refusal=code, decode_detail=detail)
+    out.write_text(dumps(report) + "\n", encoding="utf-8")
+    print(dumps({"ok": False, "decode_refusal": code}))
+    return 1
+
+
 def main():
     lean = os.environ["LEAN_BIN"]
     olean_root = Path(os.environ["SUBST_SCRATCH"]) / "olean"
@@ -44,8 +59,30 @@ def main():
     records = [canon_record(json.loads(line)) for line in
                (corpus / "reference.jsonl").read_text().splitlines()
                if line.strip()]
-    pilot = [r for r in records
-             if split["modules"][r["module"]]["split"] == "side"]
+    reference_pilot = [r for r in records
+                       if split["modules"][r["module"]]["split"] == "side"]
+    report = {"schema": "aleph_ir.subst-envquery/v1",
+              "authority_effect": "None", "modules": {},
+              "compared_against": "decoded-candidate-archive",
+              "records_compared": 0, "records_matched": 0,
+              "field_mismatches": {}, "not_found": [],
+              "source_file_differs": 0, "kernel_replay": False}
+    out = HERE / "results" / "env_query_check.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    archive_path = HERE / "results" / "archive_pilot.json"
+    try:
+        archive = json.loads(archive_path.read_text(encoding="utf-8"))
+        pilot = subst.decode_records(archive)
+    except (OSError, ValueError) as exc:
+        return _refuse(report, out, "archive-unreadable", str(exc)[:300])
+    except subst.SubstRefusal as exc:
+        return _refuse(report, out, exc.code, exc.detail)
+    report["archive_sha256"] = hashlib.sha256(
+        archive_path.read_bytes()).hexdigest()
+    report["decoded_vs_reference"] = {
+        k: v for k, v in subst.compare_records(reference_pilot, pilot).items()
+        if k in ("ok", "count_reference", "count_decoded",
+                 "field_mismatches", "reasons")}
     by_module = {}
     for record in pilot:
         by_module.setdefault(record["module"], []).append(record)
@@ -55,11 +92,6 @@ def main():
     # the pinned toolchain bin directory must be on PATH for it.
     env["PATH"] = str(Path(lean).parent) + os.pathsep + env.get(
         "PATH", "")
-    report = {"schema": "aleph_ir.subst-envquery/v1",
-              "authority_effect": "None", "modules": {},
-              "records_compared": 0, "records_matched": 0,
-              "field_mismatches": {}, "not_found": [],
-              "source_file_differs": 0, "kernel_replay": False}
     for module, rows in sorted(by_module.items()):
         cmd = [lean, "--run", str(exporter), "--env-query",
                "--include-proofs", "--module", module]
@@ -102,9 +134,9 @@ def main():
                                      "matched": matched}
     report["ok"] = (report["records_compared"] == len(pilot)
                     and report["records_matched"] == len(pilot)
-                    and not report["not_found"])
-    out = HERE / "results" / "env_query_check.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
+                    and not report["not_found"]
+                    and len(pilot) == len(reference_pilot)
+                    and report["decoded_vs_reference"]["ok"])
     out.write_text(dumps(report) + "\n", encoding="utf-8")
     print(dumps({"ok": report["ok"], "compared": report["records_compared"],
                  "matched": report["records_matched"],

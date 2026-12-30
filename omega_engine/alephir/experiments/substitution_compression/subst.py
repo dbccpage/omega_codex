@@ -66,6 +66,31 @@ def node_count(tree) -> int:
                    if isinstance(part, list))
 
 
+def expansion_cost(template, image_cost):
+    """``node_count(substitute(template, theta))`` without building it.
+
+    ``image_cost`` maps hole names to their images' node counts. Holes
+    count only in child positions (or at the root), exactly where
+    ``substitute`` replaces them; metadata lists are counted as copied.
+    Used to refuse an over-budget expansion before materializing it
+    (ALEPHIR_REFACTOR_004).
+    """
+    if not isinstance(template, list):
+        return 1
+    if len(template) == 2 and template[0] == "hole":
+        if template[1] not in image_cost:
+            raise SubstRefusal("corrupt-archive", f"unknown hole {template[1]!r}")
+        return image_cost[template[1]]
+    children = CHILD_POS.get(template[0], ()) if template else ()
+    total = 1
+    for index, part in enumerate(template):
+        if index == 0 or not isinstance(part, list):
+            continue
+        total += expansion_cost(part, image_cost) if index in children \
+            else node_count(part)
+    return total
+
+
 def _depth_delta(tag, index):
     """Binder-depth change when descending into child `index` of `tag`."""
     if tag in ("pi", "lam"):
@@ -345,13 +370,17 @@ def decode_tree(encoded, rules, budget):
     if not isinstance(residuals, list) or len(residuals) != len(order):
         raise SubstRefusal("residual-count", f"rule {index}")
     theta = dict(zip(order, residuals))
+    # Charge before building (ALEPHIR_REFACTOR_004): an over-budget
+    # expansion is refused without being materialized.
+    cost = expansion_cost(template, {name: node_count(image)
+                                     for name, image in theta.items()})
+    if cost > budget[0]:
+        raise SubstRefusal("expansion-budget")
     try:
         tree = substitute(template, theta)
     except (KeyError, TypeError, ValueError) as exc:
         raise SubstRefusal("corrupt-archive", str(exc)) from exc
-    budget[0] -= node_count(tree)
-    if budget[0] < 0:
-        raise SubstRefusal("expansion-budget")
+    budget[0] -= cost
     # The decoder re-checks the match: residuals that do not re-match
     # the template (e.g. a repeated hole with divergent images smuggled
     # past `substitute` by construction) are a corrupt archive.
