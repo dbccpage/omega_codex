@@ -77,7 +77,7 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 - **`NF-30` (Cochain repair — `BOUNDED_FINITE_SLICE`):** Explicit-op CDC replay with checked sums (`CDC_MISSING_BEFORE_IMAGE` and overflow refusal), validator, strict `fsign`, sales total, and S(n) form names in `src/normal_forms/src/cochain/repair.rs`.
 - **`NF-31` (Relational extensions — `BOUNDED_FINITE_SLICE`):** MVD triviality/superkey, ETNF, RFNF and SKNF membership over a declared join dependency theory, a DKNF screen that never decides membership, PNF nest/unnest round-trip, GYO, temporal 6NF, and BCNF decomposition in `src/normal_forms/src/relational/extensions.rs`.
 - **`NF-32` (Domain checks — `BOUNDED_FINITE_SLICE`):** ASRF guard, integer weight normalization, ledger key diff, finite topology closure, and checked level-index monotonicity in `src/normal_forms/src/domain/forms.rs`.
-- **`NF-33` (Tower — `FULL_PORT`):** Grammar-000 parser, golden corpus and levels 0-8 validator in `src/normal_forms/src/tower/`, replayed on 114 packets pinned from the Python modules.
+- **`NF-33` (Tower — `FULL_PORT`):** Grammar-000 parser, golden corpus and levels 0-8 validator in `src/normal_forms/src/tower/`, replayed on 125 packets pinned from the Python modules.
 - **`NF-34` (NF-IR — `FULL_PORT`):** Full 7-file modular NF-IR subsystem in `src/normal_forms/src/ir/` (`value.rs`, `prng.rs`, `kernel.rs`, `subsumption.rs`, `wiring.rs`, `lowering.rs`, `mod.rs`): WDP/OBNF witness micro-kernel, FD/`CODA_MUR` lowering with sealed `LossLedger`, `decode_from_finite`, 13-arrow subsumption poset and dead-check elimination, commutative 7-level terminal severity semilattice, pure-`std` SHA-256 Merkle loss-chain custody, independent verifier guard, SQLite trigger DDL, seeded counterexample fixture synthesis, and strict scalar lowering (`tests/ir_{kernel,subsumption,wiring,lowering}_tests.rs`; canonical decoder owned by `NF-16`).
 - **`NF-35` (Multi-hop — `BOUNDED_FINITE_SLICE`):** Lossless key-based project-and-rejoin, transport hop, monotone watermarks, sealed ledger verification, paid revenue, and typed evidence-only certificate binding status in `src/normal_forms/src/composition/multi_hop.rs`.
 - **`NF-36` (AI/RAG/MCP — `BOUNDED_FINITE_SLICE`):** Structured WDNF Level 00 cut, structured OBNF collision, CODA_MUR token conservation and protected-determinant drop/collision/eviction checks, ASRF guard, and observer freshness gate in `src/normal_forms/src/ai/`.
@@ -229,16 +229,18 @@ The counts in sections 8 and 9 describe `v0.8.3` and are kept as that record.
 
 | Function before | Fault | Now |
 |---|---|---|
-| `is_etnf` | accepted a 3NF schema that is not in BCNF | `check_etnf` requires BCNF |
+| `is_etnf` | accepted a 3NF schema that is not in BCNF | `check_etnf` requires BCNF under the FDs and join dependencies together |
 | `is_sknf` | accepted a join dependency with one superkey component; that is the ETNF test | `check_sknf` decides the FD-only theory and otherwise returns `Undecided` |
-| `is_rfnf` | compared determinants and never read a join dependency | `check_rfnf` requires BCNF and a superkey cover of the heading |
+| `is_rfnf` | compared determinants and never read a join dependency | `check_rfnf` requires BCNF under the FDs and join dependencies together, and a superkey cover of the heading |
 | `tsou_fischer_tree` | dropped dependencies implied through a removed attribute; for A→B, B→C on (A,B,C,D) it left (A,C,D), which is not in BCNF | `decompose_bcnf_tree` projects by closure |
 
-`is_dknf` returned true from labels alone; `screen_dknf` never returns `Holds`. `sn_dispatch` returned `Preserve` for forms it did not evaluate; `sn_form_is_known` only names them. `tower/` is now `FULL_PORT`. `contracts/{golden,parser}`, `cochain/repair` and the rest of `relational/extensions` stay `BOUNDED_FINITE_SLICE` (ledger item `F22`).
+`is_dknf` returned true from labels alone; `screen_dknf` never returns `Holds`, and a keyword hit is `Undecided`. `sn_dispatch` returned `Preserve` for forms it did not evaluate; `sn_form_is_known` only names them. `tower/` is now `FULL_PORT`. `contracts/{golden,parser}`, `cochain/repair` and the rest of `relational/extensions` stay `BOUNDED_FINITE_SLICE` (ledger item `F22`).
+
+FDs and join dependencies can imply more than the FDs do alone. For AB→CD and the join dependency (ABC, CD), two tuples that share C must share D, so C→D holds and C is not a superkey. `CombinedTheory` chases two rows to find every such dependency, up to 12 attributes; above that the result is `Undecided`. A test compares ETNF and RFNF with their definitions over every relation on three binary attributes.
 
 | Command | Result |
 |---|---|
 | `cd fm/lean && lake build NormalForms` | exit 0, 42 jobs |
-| `cargo test --manifest-path src/normal_forms/Cargo.toml --locked` | exit 0, 77 passed, 1 ignored (it needs an AlephIR export) |
+| `cargo test --manifest-path src/normal_forms/Cargo.toml --locked` | exit 0, 84 passed, 1 ignored (it needs an AlephIR export) |
 | `cargo clippy --manifest-path src/normal_forms/Cargo.toml --locked --all-targets -- -D warnings` | exit 0 |
-| `python3 src/normal_forms/tests/data/tower_python_reference.py --check` | match, 114 packets |
+| `python3 src/normal_forms/tests/data/tower_python_reference.py --check` | match, 125 packets |
