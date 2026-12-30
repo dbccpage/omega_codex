@@ -1096,6 +1096,8 @@ roots = [
   "AlephIR.SubstDemand",
   "AlephIR.WdpReasoning",
   "AlephIR.A4Cases",
+  "AlephIR.FaithfulExpr",
+  "AlephIR.BlindReplay",
 ]
 
 [[lean_exe]]
@@ -1109,6 +1111,13 @@ root = "AlephIR.DemandCheck"
 name = "aleph-export-ir"
 srcDir = "."
 root = "AlephIR.ExportIR"
+
+# ALEPHIR_REFACTOR_010: blind replay of AlephIR records (oracle + replay).
+[[lean_exe]]
+name = "aleph-blind-replay"
+srcDir = "."
+root = "AlephIR.BlindReplay"
+supportInterpreter = true
 
 [[lean_lib]]
 name = "NormalForms"
