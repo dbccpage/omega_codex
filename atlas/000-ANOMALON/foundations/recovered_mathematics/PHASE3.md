@@ -13,14 +13,14 @@ vocabulary already used here and strengthened where the proof allowed it.
 
 | Module | Results kept |
 |---|---|
-| [Distinction](Recovery/Distinction.lean) | Apartness, tolerance, orbit labels, quotient factoring, XOR shares |
-| [Descent](Recovery/Descent.lean) | Triangle, joint conservativity, fibre aggregates, image faithfulness, finite conflicts. The three-repair example now holds for every n |
-| [Invention](Recovery/Invention.lean) | Halving, breaking an invariant without reaching the target, reachable protection, negation from monotone operations of any arity |
-| [Implementation](Recovery/Implementation.lean) | Trace against map, transport, hidden dynamics, the reversible gate, future equivalence with maximality |
-| [Bell](Recovery/Bell.lean) | The local bound for every mixture, where the earlier file had only fixed assignments |
-| [Diagonal](Recovery/Diagonal.lean) | The fixed-point theorem, its failed converse, the polarity laws |
+| [Distinction](../../lean4/Distinction.lean) | Apartness, tolerance, orbit labels, quotient factoring, XOR shares |
+| [Descent](../../lean4/Descent.lean) | Triangle, joint conservativity, fibre aggregates, image faithfulness, finite conflicts. The three-repair example now holds for every n |
+| [Invention](../../lean4/Invention.lean) | Halving, breaking an invariant without reaching the target, reachable protection, negation from monotone operations of any arity |
+| [Implementation](../../lean4/Implementation.lean) | Trace against map, transport, hidden dynamics, the reversible gate, future equivalence with maximality |
+| [Bell](../../lean4/Bell.lean) | The local bound for every mixture, where the earlier file had only fixed assignments |
+| [Diagonal](../../lean4/Diagonal.lean) | The fixed-point theorem, its failed converse, the polarity laws |
 
-[check_duplicates.lean](check_duplicates.lean) derives the removed statements
+[CheckDuplicates.lean](../../lean4/CheckDuplicates.lean) derives the removed statements
 that already had a counterpart. Three removed items made no claim beyond
 unfolding or arithmetic: `relay_composite_is_identity`,
 `fl327_acquisition_not_monotone` and `empty_family_vacuous`. C10-136, the
@@ -47,7 +47,7 @@ These are reading judgments made from the ledger statements and their listed
 assumptions, without returning to the source passages. Only `covered` rows
 have a proof behind them. Matching a statement to its declaration was also
 done by reading, except for the rewordings derived in
-[check_claims.lean](check_claims.lean).
+[CheckClaims.lean](../../lean4/CheckClaims.lean).
 
 ## Worth proving
 

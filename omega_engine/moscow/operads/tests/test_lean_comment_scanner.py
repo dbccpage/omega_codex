@@ -75,9 +75,7 @@ def test_real_anomalon_core_and_acquisition_have_zero_findings() -> None:
         REPO_ROOT
         / "atlas"
         / "000-ANOMALON"
-        / "anomalon_v000"
-        / "lean"
-        / "AnomalonV000"
+        / "lean4"
     )
     receipt = run_hunter([anomalon_dir / "Core.lean", anomalon_dir / "Acquisition.lean"], REPO_ROOT)
     assert receipt.authority_effect == "None"
