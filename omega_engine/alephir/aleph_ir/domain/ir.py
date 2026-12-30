@@ -13,6 +13,8 @@ import hashlib, json
 from dataclasses import dataclass, field, asdict
 from typing import Any, Iterable, Iterator, Optional
 
+from .export_ir_v2 import check_record_schema, consumer_kind
+
 Tree = Any  # nested list
 
 def _canon(x: Any) -> str:
@@ -36,13 +38,26 @@ class DeclRecord:
     extra: dict = field(default_factory=dict)          # kind-specific (ctors, rules, quot kind, ...)
     source_file: str = ""
     schema_version: int = 1
+    # export-ir-v2 fields this dataclass has no slot for (census, attributes,
+    # kind_status, body_status, ...).  Kept verbatim, never dropped.
+    export_v2: dict = field(default_factory=dict)
 
     @property
     def universe_count(self) -> int:
         return len(self.level_params)
 
     def to_json(self) -> dict:
-        return asdict(self)
+        """v1 records serialize as before; a v2 record serializes back to the
+        v2 wire form (its `export_v2` fields at top level, exporter's kind)."""
+        d = asdict(self)
+        extra_v2 = d.pop("export_v2")
+        if self.schema_version >= 2 and extra_v2:
+            extra_v2 = dict(extra_v2)
+            d["kind"] = extra_v2.pop("exported_kind", d["kind"])
+            d.update(extra_v2)
+        elif extra_v2:
+            d["export_v2"] = extra_v2
+        return d
 
     @classmethod
     def from_json(cls, d: dict) -> "DeclRecord":
@@ -52,7 +67,17 @@ class DeclRecord:
             return cls(module="", name=name, kind=kind,
                        level_params=[f"u_{i}" for i in range(uc)],
                        type_tree=ty, body_tree=body, source_file=f, schema_version=0)
-        known = {k: d[k] for k in cls.__dataclass_fields__ if k in d}
+        # export-ir-v2: refuse unknown versions; a public-stub `axiom` is read
+        # as kind "unresolved", never as an axiom (EXPORT_IR_V2.md).
+        version = check_record_schema(d)
+        known = {k: d[k] for k in cls.__dataclass_fields__ if k in d and k != "export_v2"}
+        if version >= 2:
+            known["kind"] = consumer_kind(d)
+            known["export_v2"] = {k: v for k, v in d.items()
+                                  if k not in cls.__dataclass_fields__}
+            known["export_v2"]["exported_kind"] = d.get("kind")
+        elif isinstance(d.get("export_v2"), dict):
+            known["export_v2"] = d["export_v2"]
         return cls(**known)
 
 # --- normalization keys -------------------------------------------------

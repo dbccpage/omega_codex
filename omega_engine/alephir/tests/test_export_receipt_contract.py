@@ -1,7 +1,8 @@
 """EPIC000 A2 — export-receipt contract controls.
 
-Lean (fm/lean/AlephIR/ExportIR.lean) emits receipts with schema
-``aleph_ir.export_receipt/v1``. Python must accept exactly that wire
+Lean (fm/lean/AlephIR/ExportIR.lean, compiled as ``aleph-export-ir``) emits
+receipts with schema ``aleph_ir.export_receipt/v2`` (ALEPHIR_REFACTOR_002; v1
+is refused like any other unknown schema). Python must accept exactly that wire
 value, through the single canonical constant
 ``aleph_ir.domain.export_receipt.SCHEMA``, and every corrupted variant
 must fail explicitly at a real consumer — never as a silent zero count.
@@ -30,8 +31,11 @@ from aleph_ir.infrastructure.corpus_export import export_oleans_batched
 from aleph_ir.infrastructure.corpus_oleans import OleanPair
 from aleph_ir.infrastructure.expr_dag import Archive, consume, sha
 from aleph_ir.infrastructure.production_archive import receipt_problem
+from aleph_ir.infrastructure.export_provenance import artifact_set_digest
+from tests.export_receipt_fixture import full_receipt
 
-WIRE_SCHEMA = "aleph_ir.export_receipt/v1"  # emitted by ExportIR.lean, line "schema"
+WIRE_SCHEMA = "aleph_ir.export_receipt/v2"  # emitted by ExportIR.lean, emitReceipt
+V1_SCHEMA = "aleph_ir.export_receipt/v1"  # pre-Phase-02 wire value, now refused
 OLD_SCHEMA = "aleph_ir.domain.export_receipt/v1"  # the pre-A2 Python expectation
 
 
@@ -39,7 +43,8 @@ def lean_receipt(**over):
     """A receipt with exactly the fields ExportIR.lean's emitReceipt writes."""
     receipt = dict(
         schema=WIRE_SCHEMA, kind="export_receipt", requested_artifact="A.olean",
-        artifact_digest=None, artifact_digest_alg="unavailable",
+        artifact_digest=None, artifact_digest_alg="sha256", record_schema="export-ir-v2",
+        extraction_mode="environment", provenance=None,
         compiler_identity="4.35.0", module_identity="A",
         module_identity_complete=True, records_emitted=1, records_omitted=0,
         records_omitted_known=True, filtering_policy="skip-internal-and-private",
@@ -121,6 +126,8 @@ class TestCorpusIngestControls(unittest.TestCase):
             self.run_ingest(json.dumps(lean_receipt(schema=OLD_SCHEMA)))
         with self.assertRaises(ValueError):
             self.run_ingest(json.dumps(lean_receipt(schema="aleph_ir.export_receipt/v99")))
+        with self.assertRaises(ValueError):
+            self.run_ingest(json.dumps(lean_receipt(schema=V1_SCHEMA)))
 
     def test_count_mismatched_receipt_fails(self):
         with self.assertRaises(ValueError):
@@ -138,7 +145,7 @@ class TestExprDagConsumeControls(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.path = Path(tmp.name) / "M.olean"
         self.path.write_bytes(b"test")
-        self.group = [("M", self.path, sha(self.path))]
+        self.group = [("M", self.path, artifact_set_digest(self.path))]
         self.data = json.dumps(self.record()).encode() + b"\n"
 
     def record(self):
@@ -147,14 +154,12 @@ class TestExprDagConsumeControls(unittest.TestCase):
                     source_file=str(self.path), deps_type=[], deps_body=[])
 
     def receipt(self, **over):
-        receipt = dict(schema=WIRE_SCHEMA, module_identity="M",
-                       requested_artifact=str(self.path), compiler_identity="4",
-                       records_emitted=1, module_identity_complete=True,
-                       process_outcome="emitted", truncation=False,
-                       filtering_policy="skip-internal-and-private",
-                       proof_body_policy="omitted")
-        receipt.update(over)
-        return receipt
+        return full_receipt("M", self.path, **over)
+
+    def test_digest_mismatch_fails(self):
+        with self.assertRaises(ValueError):
+            consume(self.archive, self.group, io.BytesIO(self.data),
+                    [self.receipt(artifact_digest="0" * 64)], "4", False)
 
     def test_positive(self):
         consume(self.archive, self.group, io.BytesIO(self.data), [self.receipt()], "4", False)
@@ -236,7 +241,7 @@ class TestProductionDiscoveryDuplicateReceipt(unittest.TestCase):
         out = (json.dumps({"module": "M", "name": "x", "type_tree": ["sort", ["0"]]}) + "\n").encode("utf-8")
         with mock.patch.object(production_discovery, "_run", return_value=(0, out, err)):
             text, got_receipt, error = production_discovery._export(
-                root, root / "ExportIR.lean", "M", root / "M.olean",
+                root, [str(root / "aleph-export-ir")], "M", root / "M.olean",
                 root / "out.jsonl", root / "export.log", {}, False)
         self.assertIsNotNone(text)
         self.assertIsNone(got_receipt)
@@ -245,7 +250,7 @@ class TestProductionDiscoveryDuplicateReceipt(unittest.TestCase):
 
 FAKE_EXPORTER = """\
 #!/usr/bin/env python3
-import json, sys
+import hashlib, json, sys
 args = sys.argv[sys.argv.index("--pairs") + 1:]
 pairs = []
 i = 0
@@ -262,7 +267,7 @@ for module, path in pairs:
     if mode == "none":
         continue
     if mode == "malformed":
-        sys.stderr.write('{"kind":"export_receipt","schema":"aleph_ir.export_receipt/v1",\\n')
+        sys.stderr.write('{"kind":"export_receipt","schema":"aleph_ir.export_receipt/v2",\\n')
         continue
     receipt = {"schema": __SCHEMA__, "kind": "export_receipt",
                "requested_artifact": path,
@@ -275,7 +280,16 @@ for module, path in pairs:
                "proof_body_policy": "omitted",
                "theorem_body_is_extracted_proof": False,
                "omitted_theorem_body_is_extracted_proof": False,
-               "truncation": mode == "truncated"}
+               "truncation": mode == "truncated",
+               "record_schema": "export-ir-v2",
+               "artifact_digest_alg": "sha256",
+               "artifact_digest": hashlib.sha256(open(path, "rb").read()).hexdigest(),
+               "provenance": {"hash_alg": "sha256", "coverage": "requested-module-shards",
+                   "environment_authenticated": False, "artifacts": [{
+                   "module": module, "role": "olean", "path": path, "loaded": True,
+                   "hash_status": "hashed",
+                   "sha256": "0" * 64 if mode == "bad_digest" else
+                             hashlib.sha256(open(path, "rb").read()).hexdigest()}]}}
     line = json.dumps(receipt) + "\\n"
     sys.stderr.write(line * 2 if mode == "duplicate" else line)
 """
@@ -346,6 +360,16 @@ class TestCorpusExportBatchControls(unittest.TestCase):
         result = self.run_export("truncated", WIRE_SCHEMA)
         self.assertEqual(result["failed_batches"], [])
         self.assertEqual(result["truncated_modules"], 1)
+        self.assertFalse(result["export_complete"])
+
+    def test_changed_artifact_digest_not_complete(self):
+        result = self.run_export("bad_digest", WIRE_SCHEMA)
+        self.assertEqual(result["failed_batches"], [])
+        self.assertFalse(result["export_complete"])
+
+    def test_v1_schema_receipt_not_counted(self):
+        result = self.run_export("one", V1_SCHEMA)
+        self.assertEqual(result["receipts_seen"], 0)
         self.assertFalse(result["export_complete"])
 
     def test_malformed_receipt_not_complete(self):

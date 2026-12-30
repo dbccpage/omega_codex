@@ -14,11 +14,12 @@ import tempfile
 
 from ..infrastructure.corpus import wire
 from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA, parse_export_receipts
+from ..infrastructure.export_provenance import artifact_set_digest, validate_receipt
 from ..domain.module_identity import module_of
 from ..domain.ir import CHILD_POS
 from ..infrastructure.expr_dag_codec import pack, unpack
 
-EXPORTER = Path(__file__).resolve().parents[4] / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
+from ..infrastructure.export_ir_exe import exporter_command, exporter_identity
 ARITY = {"v": 1, "sort": 1, "c": 2, "@": 2, "lam": 3, "pi": 3,
          "let": 4, "proj": 3, "nat": 1, "str": 1}
 SCHEMA = """
@@ -238,7 +239,8 @@ def batches(root, scan, size):
             if group and (len(group) == size or chars + width > 14000):
                 yield group
                 group, chars = [], 0
-            group.append((module, path, sha(path)))
+            # all present shards: a changed .olean.server/.private is a change
+            group.append((module, path, artifact_set_digest(path)))
             chars += width
     if group:
         yield group
@@ -256,9 +258,13 @@ def consume(archive, group, stream, receipts, compiler, proofs):
                                 truncation=False, filtering_policy="skip-internal-and-private",
                                 proof_body_policy="included" if proofs else "omitted")
                 n = receipt.get("records_emitted")
+                check = validate_receipt(receipt, module=module, artifact=path,
+                                         proof_policy="included" if proofs else "omitted")
                 if (any(wire(receipt.get(k)) != wire(v) for k, v in expected.items())
-                        or type(n) is not int or n < 0 or digest != sha(path)):
-                    raise ValueError(f"incompatible or changed artifact: {module}")
+                        or type(n) is not int or n < 0
+                        or digest != artifact_set_digest(path) or check.problems):
+                    raise ValueError(f"incompatible or changed artifact: {module}: "
+                                     f"{'; '.join(check.problems[:3])}")
                 db.execute("INSERT INTO artifact VALUES(?,?,?)", (module, digest, wire(receipt)))
                 for _ in range(n):
                     record = json.loads(stream.readline())
@@ -273,9 +279,15 @@ def consume(archive, group, stream, receipts, compiler, proofs):
         raise
 
 
-def ingest(archive, root, scan, compiler, lean, proofs=False, batch=32):
+def ingest(archive, root, scan, compiler, lean=None, proofs=False, batch=32):
+    """`lean=None` runs the native `aleph-export-ir`; a `lean` binary selects
+    the interpreted `lean --run ExportIR.lean` (compatibility only)."""
     db = archive.db
-    config = wire([1, str(root), compiler, sha(EXPORTER), proofs])
+    exporter = exporter_command(interpreted=lean is not None, lean_bin=lean)
+    ident = exporter_identity(exporter)
+    if ident["sha256"] is None:
+        raise ValueError(f"exporter not found: {ident['path']}")
+    config = wire([1, str(root), compiler, ident["sha256"], proofs])
     with db:
         db.execute("INSERT OR IGNORE INTO policy VALUES(1,?)", (config,))
         if db.execute("SELECT config FROM policy").fetchone()[0] != config:
@@ -294,7 +306,7 @@ def ingest(archive, root, scan, compiler, lean, proofs=False, batch=32):
                 group.append((module, path, digest))
         if not group:
             continue
-        cmd = [lean, "--run", str(EXPORTER), "--pairs"]
+        cmd = [*exporter, "--pairs"]
         if proofs:
             cmd.append("--include-proofs")
         for module, path, _ in group:
@@ -318,7 +330,8 @@ def main():
     p.add_argument("--root", type=Path)
     p.add_argument("--scan", type=Path)
     p.add_argument("--compiler")
-    p.add_argument("--lean", default="lean")
+    p.add_argument("--lean", default=None,
+                   help="run the interpreted exporter with this lean (default: native aleph-export-ir)")
     p.add_argument("--proofs", action="store_true")
     p.add_argument("--batch", type=int, default=32)
     action = p.add_mutually_exclusive_group()

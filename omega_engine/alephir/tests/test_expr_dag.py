@@ -6,6 +6,8 @@ import tempfile
 import unittest
 
 from aleph_ir.domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA
+from aleph_ir.infrastructure.export_provenance import artifact_set_digest
+from tests.export_receipt_fixture import full_receipt
 from aleph_ir.infrastructure.expr_dag import Archive, batches, consume, ingest, sha
 from aleph_ir.infrastructure.expr_dag_codec import pack, unpack
 from aleph_ir.infrastructure.expr_dag_build import candidates
@@ -84,15 +86,13 @@ class ExprDagTests(unittest.TestCase):
             root = Path(td)
             f = root / "M.olean"
             f.write_bytes(b"test")
-            group = [("M", f, sha(f))]
-            r = dict(schema=EXPORT_RECEIPT_SCHEMA, module_identity="M",
-                     requested_artifact=str(f), compiler_identity="4", records_emitted=1,
-                     module_identity_complete=True, process_outcome="emitted",
-                     truncation=False, filtering_policy="skip-internal-and-private",
-                     proof_body_policy="omitted")
+            group = [("M", f, artifact_set_digest(f))]
+            r = full_receipt("M", f)
             data = json.dumps(dict(record(), source_file=str(f))).encode() + b"\n"
             for receipt, buf in [(dict(r, truncation=True), data), (r, data*2),
-                                 (dict(r, records_emitted=2), data)]:
+                                 (dict(r, records_emitted=2), data),
+                                 (dict(r, artifact_digest="0" * 64), data),
+                                 (dict(r, schema=EXPORT_RECEIPT_SCHEMA + "x"), data)]:
                 with self.assertRaises(ValueError):
                     consume(self.a, group, io.BytesIO(buf), [receipt], "4", False)
                 self.assertEqual(self.a.summary()["nodes"], 0)
@@ -100,6 +100,11 @@ class ExprDagTests(unittest.TestCase):
             self.assertEqual(self.a.summary()["declarations"], 1)
             self.assertEqual(ingest(self.a, root, root, "4", "unused")["skipped"], 1)
             f.write_bytes(b"changed")
+            with self.assertRaises(ValueError):
+                ingest(self.a, root, root, "4", "unused")
+            # F02: a changed private shard alone is also a changed artifact
+            f.write_bytes(b"test")
+            Path(str(f) + ".private").write_bytes(b"added later")
             with self.assertRaises(ValueError):
                 ingest(self.a, root, root, "4", "unused")
 

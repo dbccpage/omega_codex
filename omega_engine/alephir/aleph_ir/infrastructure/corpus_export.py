@@ -22,7 +22,9 @@ from ..infrastructure import engine_client
 from ..infrastructure.inventory_store import Inventory
 
 
-from .corpus_oleans import EXPORT_IR_LEAN, OleanPair
+from .corpus_oleans import OleanPair
+from ..domain.export_paths import normalize_path
+from .export_ir_exe import exporter_command, provenance_problems
 
 
 class _ProcessMemoryCounters(ctypes.Structure):
@@ -159,7 +161,11 @@ def export_oleans_batched(
     lean_bin: Path | str | None = None,
     build_provenance: dict[str, dict[str, str]] | None = None,
 ) -> dict[str, Any]:
-    """Export `.olean` files in bounded `elan run <toolchain> lean --run ExportIR.lean` batches.
+    """Export `.olean` files in bounded `aleph-export-ir --pairs` batches.
+
+    Foreign toolchains (not `fm/lean/lean-toolchain`) run
+    `elan run <toolchain> lean --run ExportIR.lean`; `lean_bin` selects the
+    interpreted exporter explicitly.
 
     Validates each JSON line, fixes `module` from the exact `OleanPair` path mapping
     (since `ExportIR.lean --module` is single-valued per invocation), reconciles per-module
@@ -203,11 +209,12 @@ def export_oleans_batched(
     }
 
     def _run_batch(batch, out_f):
-        mod_by_path = {
-            str(pair.olean_path).replace("\\", "/"): pair.module for pair in batch
-        }
-        cmd = [str(lean_bin)] if lean_bin else ["elan", "run", toolchain, "lean"]
-        cmd.extend(["--run", str(EXPORT_IR_LEAN), "--pairs"])
+        mod_by_path = {normalize_path(pair.olean_path): pair.module for pair in batch}
+        # Native aleph-export-ir unless the caller names a lean binary or the
+        # pairs belong to a foreign toolchain (ALEPHIR_REFACTOR_002).
+        cmd = exporter_command(interpreted=lean_bin is not None, lean_bin=lean_bin,
+                               toolchain=toolchain)
+        cmd.append("--pairs")
         if include_proofs:
             cmd.append("--include-proofs")
         if max_body_nodes > 0:
@@ -242,7 +249,7 @@ def export_oleans_batched(
                     continue
                 try:
                     obj = json.loads(raw_line)
-                    mod = mod_by_path[obj["source_file"].replace("\\", "/")]
+                    mod = mod_by_path[normalize_path(obj["source_file"])]
                     if obj["module"] != mod or not isinstance(obj["name"], str):
                         raise ValueError("inconsistent declaration identity")
                 except (KeyError, TypeError, ValueError, AttributeError, RecursionError):
@@ -282,9 +289,7 @@ def export_oleans_batched(
             batch = pairs[i : i + chunk_size]
             batch_mod_by_path: dict[str, str] = {}
             for pair in batch:
-                p_str = str(pair.olean_path)
-                batch_mod_by_path[p_str] = pair.module
-                batch_mod_by_path[p_str.replace("\\", "/")] = pair.module
+                batch_mod_by_path[normalize_path(pair.olean_path)] = pair.module
                 st = module_stats[pair.module]
                 st["batch_index"] = batch_index
 
@@ -311,7 +316,7 @@ def export_oleans_batched(
                 receipts.append(rec)
                 emitted = rec.get("records_emitted")
                 artifact = rec.get("requested_artifact")
-                mapped_mod = batch_mod_by_path.get(artifact.replace("\\", "/")) if isinstance(artifact, str) else None
+                mapped_mod = batch_mod_by_path.get(normalize_path(artifact)) if isinstance(artifact, str) else None
                 if (mapped_mod is None or rec.get("module_identity") != mapped_mod
                         or rec.get("module_identity_complete") is not True
                         or rec.get("process_outcome") != "emitted"
@@ -322,7 +327,10 @@ def export_oleans_batched(
                             != ("included" if include_proofs else "omitted")
                         or rec.get("theorem_body_is_extracted_proof")
                             is not include_proofs
-                        or type(emitted) is not int or emitted < 0):
+                        or type(emitted) is not int or emitted < 0
+                        # SHA-256 provenance recomputed here, not trusted.
+                        or provenance_problems(rec, mapped_mod, artifact,
+                                               allow_truncated=True)):
                     invalid_receipts += 1
                     continue
                 is_trunc = rec.get("truncation") is not False

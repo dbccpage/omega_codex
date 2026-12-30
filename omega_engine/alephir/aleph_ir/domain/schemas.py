@@ -7,6 +7,8 @@ from __future__ import annotations
 import json
 import re
 
+from .export_ir_v2 import check_record_schema, consumer_kind
+
 DECLARATION_SCHEMA_VERSION = 1
 EVIDENCE_SCHEMA_VERSION = 2
 
@@ -159,6 +161,7 @@ def normalize_declaration_row(row) -> dict:
         return out
     if not isinstance(row, dict):
         raise ValueError(f"declaration row is not an object/list: {row!r:.200}")
+    check_record_schema(row)  # refuses unknown export-ir versions
     out = dict(row)  # preserve producer extras (binders, deps, extra, ...)
     source_file = str(row.get("source_file") or row.get("file") or "")
     module = str(row.get("module") or "")
@@ -173,7 +176,7 @@ def normalize_declaration_row(row) -> dict:
         "module": module,
         "source_file": source_file,
         "name": str(row["name"]),
-        "kind": str(row.get("kind") or "def"),
+        "kind": consumer_kind(row),
         "level_params": level_params,
         "universe_count": len(level_params),
         "type_tree": row.get("type_tree", row.get("type")),

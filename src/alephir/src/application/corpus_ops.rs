@@ -159,7 +159,18 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             )
         })?;
         let module = obj.get("module").and_then(Value::as_str).unwrap_or("");
-        let kind = obj.get("kind").and_then(Value::as_str).unwrap_or("unknown");
+        // export-ir-v2 (ALEPHIR_REFACTOR_002): refuse record versions this
+        // engine does not know; a public-stub record is stored as kind
+        // "unresolved", never as the "axiom" its stub claims.
+        // Same contract as Python `check_record_schema` (shared cases file).
+        let schema_version = crate::domain::export_record::check_record_schema(obj)
+            .map_err(|e| EngineError::new("unsupported-record-schema", format!("line {line_idx}: {e}")))?;
+        let kind_status = obj.get("kind_status").and_then(Value::as_str);
+        let kind = if schema_version == 2 && kind_status != Some("extracted") {
+            "unresolved"
+        } else {
+            obj.get("kind").and_then(Value::as_str).unwrap_or("unknown")
+        };
         let level_params: Vec<String> = obj
             .get("level_params")
             .and_then(Value::as_array)
@@ -852,6 +863,69 @@ mod tests {
             other => panic!("expected detail, got {other:?}"),
         }
 
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn export_ir_v2_stub_is_unresolved_and_unknown_version_refused() {
+        let dir = std::env::temp_dir().join(format!("aleph_ir_v2_test_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("corpus.sqlite");
+        let cfg = |db: &std::path::Path| IngestConfig {
+            db_path: db.to_path_buf(),
+            compiler_identity: "Lean 4.35.0".to_owned(),
+            exporter_identity: "aleph-export-ir".to_owned(),
+            proof_body_policy: "omitted".to_owned(),
+            package: "aleph".to_owned(),
+            source_sha256: "abc".to_owned(),
+            owner: String::new(),
+            batch_size: 8,
+            resume: true,
+            budget: Budget::unbounded(),
+        };
+        // Full v2 records from the shared contract fixture (F05).
+        let doc: Value = serde_json::from_str(include_str!(
+            "../../../../omega_engine/alephir/tests/fixtures/export_ir_v2/schema_contract_cases.json"
+        )).unwrap();
+        let mut stub = doc["bases"]["stub"].clone();
+        stub["module"] = json!("M");
+        stub["name"] = json!("M.pubThm");
+        let mut real_ax = stub.clone();
+        real_ax["name"] = json!("M.realAx");
+        real_ax["kind_status"] = json!("extracted");
+        real_ax["body_status"] = json!("not-applicable");
+        real_ax["deps_value_status"] = json!("not-applicable");
+        let corpus = format!("{stub}\n{real_ax}\n");
+        let out = ingest_jsonl(Cursor::new(corpus), &cfg(&db_path)).expect("no engine error");
+        assert!(matches!(out, MathematicalOutcome::Accepted(_)), "{out:?}");
+        let kind_hits = |kind: &str| {
+            match query_declarations(&db_path, &QueryFilter {
+                name: None, module: Some("M".to_owned()), contains: None,
+                exact_key: None, type_key: None, kind: Some(kind.to_owned()), limit: 10,
+            }).expect("no engine error") {
+                MathematicalOutcome::Accepted(h) => h.into_iter().map(|h| h.name).collect::<Vec<_>>(),
+                other => panic!("expected hits, got {other:?}"),
+            }
+        };
+        assert_eq!(kind_hits("unresolved"), vec!["M.pubThm".to_owned()]);
+        assert_eq!(kind_hits("axiom"), vec!["M.realAx".to_owned()]);
+
+        let mut future = real_ax.clone();
+        future["schema_version"] = json!(3);
+        let future = future.to_string();
+        let err = ingest_jsonl(Cursor::new(future), &cfg(&db_path)).expect_err("v3 refused");
+        assert_eq!(err.code, "unsupported-record-schema");
+        let mut odd = real_ax.clone();
+        odd["kind_status"] = json!("guessed");
+        let odd = odd.to_string();
+        let err = ingest_jsonl(Cursor::new(odd), &cfg(&db_path)).expect_err("unknown kind_status refused");
+        assert_eq!(err.code, "unsupported-record-schema");
+        let mut unversioned = real_ax.clone();
+        unversioned.as_object_mut().unwrap().remove("schema_version");
+        let err = ingest_jsonl(Cursor::new(unversioned.to_string()), &cfg(&db_path))
+            .expect_err("v2-shaped record without schema_version refused, not defaulted to v1");
+        assert_eq!(err.code, "unsupported-record-schema");
         let _ = std::fs::remove_dir_all(&dir);
     }
 

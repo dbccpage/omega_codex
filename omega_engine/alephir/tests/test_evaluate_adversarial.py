@@ -28,7 +28,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-REPO_ROOT = ROOT.parent
+REPO_ROOT = ROOT.parent.parent  # omega_engine/alephir -> repo (was off by one: 11 tests skipped)
 FIXTURES = HERE / "fixtures"
 LEAN_FIXTURES = REPO_ROOT / "fm" / "lean" / "AlephIR" / "Fixtures"
 sys.path.insert(0, str(ROOT))
@@ -210,8 +210,8 @@ class TestAdversarialLean(unittest.TestCase):
             # The shipped exporter, not an external pilot copy.
             self.assertEqual(self.export_path, SHIPPED_EXPORT_IR)
             for name, r in self.ir.items():
-                self.assertEqual(r["schema_version"],
-                                 schemas.DECLARATION_SCHEMA_VERSION, name)
+                # export-ir-v2 since ALEPHIR_REFACTOR_002
+                self.assertEqual(r["schema_version"], 2, name)
                 self.assertTrue(r["file"].endswith(".olean"), (name, r["file"]))
                 self.assertEqual(r["universes"], len(r["level_params"]), name)
 

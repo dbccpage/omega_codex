@@ -5,6 +5,7 @@
 pub mod component_boundary;
 pub mod compress;
 pub mod detect;
+pub mod export_record;
 pub mod expr;
 pub mod generalize;
 pub mod inventory;
