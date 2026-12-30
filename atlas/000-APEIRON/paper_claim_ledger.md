@@ -2,104 +2,183 @@
 
 [Paper](paper.md) · [Checks and provenance](paper_change_log.md) · [Lean](lean4/Apeiron.lean) · [Rust](code/rust/src/main.rs)
 
-These identifiers are local to the paper. They change no DAG status. Formalizations are in namespace `Apeiron`. The examples in prose illustrate the statements. The source files linked below identify which instances were executed or proved.
+These identifiers are local to the paper and change no DAG status. Labels: **ESTABLISHED** (published mathematics), **PROVED** (Lean in this folder), **CHECKED** (finite computation in this folder), **ASSUMED**, **CONJECTURE**, **REFUTED**, **OPEN**. A PROVED label covers the Lean statement only, never a philosophical reading of it.
 
-## AP-01 · Predictive objects and elimination
+## Part A · Relation to Aleph
 
-**Statement** Full future agreement is exact and contains every exact relation. A function descends to rows iff it is constant on equal rows. A record determines a row iff equality of records implies full future agreement.
+### AP-00 · The first draft's object layer duplicates Aleph
 
-**Holds On (Terms)** A deterministic total step, a report with equality, all finite instruction words including the empty word, and the attained values of the proposed record. The Lean representation of attained values is the quotient by equality of records.
+**Status** PROVED for the identifications, CHECKED by reading for the rest.
 
-**Discharges / Extends** Proposition 1. The current report and each instruction act on rows. Uniqueness on attained values and the cardinal interpretation follow in prose. Compare [DER-21](../../dag/derivations/01_pregenesis/der_21_slice_ix_profile_preorder_equivalence_bridge.md#L56-L70) on general refinement and [TFQ-0452](../../dag/derivations/02_genesis/tfq_0452_identity_is_index_not_profile.md#L9-L14) on identity.
+**Statement** `Terms.run`, `Same`, `coarsest`, `Row`, `view`, `act`, `row_eq`, `replay` and `descends` duplicate `BehavioralQuotient` or are `Quotient.lift`. Aleph itself carries three copies of finite-word execution (`BehavioralQuotient.run`, `DRE.run`, `Aleph.IR.evalWord`) and of agreement (`BehavioralEq`, `DRE.obsEq`, `equivD` with one reading).
 
-**Counterexamples / Excluded Scope** A decoder need not update its input encoding.
+**Holds On (Terms)** The Aleph files at their current paths. None has changed since `8d51e6fb`.
 
-countermodel: On a constant trace the flag “length equals two” is false at lengths zero and one and differs at their successors.
+**Lean** [Agree.run_copies, Agree.same_copies](lean4/Apeiron.lean#L24-L42). Verdicts per row are in [paper §3](paper.md#3-relation-to-existing-aleph-mathematics).
 
-obstructs: Recovering the row from a record does not imply that the next record is determined by that record.
+**Use** AlephIR consolidation fixture: three Aleph definitions that a correct consolidation should identify.
 
-**Lean / Rust / Receipt Pointers** [Terms](lean4/Apeiron.lean#L12-L84) proves `exact_same`, `coarsest`, `row_eq`, `descends`, `replay` and `factors`. Rust checks only the displayed windows, via `either_future_column_suffices_with_now`.
+## Part B · Retained formal results
 
-## AP-02 · When histories multiply
+### AP-01 · Forgetting down to a record (R1)
 
-**Statement** A binary product carrying the rows of $h,k$ to the row of $hk$ exists iff prefixing any word preserves future agreement.
+**Status** PROVED.
 
-**Holds On (Terms)** Finite lists over one instruction alphabet, total reports and concatenation in execution order.
+**Statement** A record factors into the behavioral quotient iff equal records imply agreement after every continuation. No stability is required.
 
-**Discharges / Extends** Proposition 2. The monoid laws and the one-letter specialization are consequences explained in the paper.
+**Holds On (Terms)** Aleph's `action`, `observe`, finite words including the empty word. The record need not be updatable.
 
-**Counterexamples / Excluded Scope** An action of each known word on rows alone gives no product on rows.
+**Extends** `BehavioralQuotient.comparisonMap`, which needs a stable congruence.
 
-countermodel: With the suffix test $ab$, the empty word and $b$ have equal future rows but $a$ and $ab$ do not.
+**countermodel** On a constant trace the flag "length is two" decodes every answer, while lengths 0 and 1 share a flag and their successors do not.
 
-obstructs: Right stability need not give left stability.
+**obstructs** Decodability does not give an update rule.
 
-**Lean / Rust / Receipt Pointers** [Words](lean4/Apeiron.lean#L154-L192) proves `append_run` and `product_iff`.
+**Lean** [Agree.factors](lean4/Apeiron.lean#L44-L61).
 
-## AP-03 · Revision and translation
+### AP-02 · Revision by one reading and one operation (R2)
 
-**Statement** Adding one reading and one step refines future agreement. Equality is preserved iff the reading agrees on each old pair and the step sends it to an old pair. For different carriers, preservation of all old matches is equivalent to the corresponding two cross-carrier tests.
+**Status** PROVED. Strict refinement iff a broken pair: classical consequence, stated in prose.
 
-**Holds On (Terms)** Old reports are retained, old letters still available, paired new readings comparable, and both devices interpret the same experimental instructions. Native implementations may differ. Matches range over all raw positions.
+**Statement** Agreement is unchanged under all mixed words iff the new reading agrees and the new operation preserves agreement on every old agreeing pair.
 
-**Discharges / Extends** Theorems 3 and 7. Removing a reading or instruction is tested from the reduced system. Use the identity step or a constant reading to isolate one change.
+**Holds On (Terms)** Old readings and instructions retained. One added operation and one added reading, either of which can be trivial.
 
-**Counterexamples / Excluded Scope** A surviving match need not identify a unique native implementation.
+**Extends** `ContextualCongruence.equivD_union` (reading half), `ObservationalAdequacy.induced_iff_factors` (one map).
 
-countermodel: Two hidden switch settings induce the same old cycle and a new reset instruction sends them to different visible phases.
+**countermodel** A concealed switch that ordinary presses ignore, plus an instruction that sets the phase from the switch, separates two copies of the same old phase.
 
-obstructs: The old quotient need not support an arbitrary new operation.
+**obstructs** An old quotient need not carry a new operation.
 
-**Lean / Rust / Receipt Pointers** [Terms](lean4/Apeiron.lean#L86-L149) proves `refines`, `revision` and `bilingual`. The general finite partition procedure is a prose consequence.
+**Lean** [Agree.extAct … Agree.revision](lean4/Apeiron.lean#L63-L96).
 
-## AP-04 · Three records from four marks
+### AP-03 · Two carriers (R3) and its vacuity
 
-**Statement** Every deterministic realization of $1001$ has pairwise distinct first three records. With at most three records, both records and reports repeat after three steps at every index. A realization attains the bound.
+**Status** PROVED.
 
-**Holds On (Terms)** A unary trace, equality of records preserving the lamp and the next record, and a count of distinct reachable records. Capacity means every four visited positions include a repeated record.
+**Statement** Every old match survives an added instruction pair and reading pair iff the two cross-carrier tests hold. With no old match both sides hold for any proposal.
 
-**Discharges / Extends** Proposition 4. The cyclic group identification additionally uses Proposition 2 and commutativity of unary word concatenation.
+**Holds On (Terms)** Shared instructions, native implementations on separate carriers, comparable readings. Matches quantified over all positions.
 
-**Counterexamples / Excluded Scope** No unconditional inference of a cycle from finite data.
+**Extends** Two-carrier analogue of `DRE.Safe`, with an iff.
 
-countermodel: The trace that copies the first six bits of the pulse and stays dark thereafter disagrees with it at index six.
+**countermodel** For carriers with no matching pair, `bilingual_vacuous` certifies an arbitrary proposal.
 
-obstructs: The displayed finite rows cannot certify the infinite continuation.
+**obstructs** A use of `bilingual` without a matched pair certifies nothing. The lamp example supplies one in AP-08.
 
-**Lean / Rust / Receipt Pointers** [Pulse](lean4/Apeiron.lean#L197-L266) proves `three`, `forced`, `attained` and `finite_ambiguity`. Rust's `fits` enumerates the return point on a reachable unary orbit.
+**Lean** [Agree.Match, Agree.bilingual, Agree.bilingual_vacuous](lean4/Apeiron.lean#L98-L140).
 
-## AP-05 · Cost of the first disagreement
+### AP-04 · Products of histories (R4)
 
-**Statement** Failure of a fixed width-$d$ predictor first at window $k$ forces unequal records at every $i<j\le k$. For the pulse and first disagreement at $N=k+2$, this gives $N-1$ records. If a flash was due, a frozen counter attains the bound.
+**Status** ESTABLISHED (two-sided syntactic congruence). Lean check PROVED.
 
-**Holds On (Terms)** A total deterministic unary record sequence, identical record implying identical report and successor, a fixed prediction rule, and exact agreement through the index before the first disagreement.
+**Statement** Classes multiply by concatenation iff agreement is stable under every prefix.
 
-**Discharges / Extends** Lemma 5 and Theorem 6. Lean gives the pairwise inequalities and the explicit bounded counter. Counting the indices converts these to the stated minimum.
+**countermodel** Suffix test $ab$: $\epsilon$ and $b$ agree, $a$ and $ab$ do not.
 
-**Counterexamples / Excluded Scope** The upper bound assumes a missed flash. No bound on program bytes, computational work, evidence size or stochastic models follows.
+**obstructs** Right stability does not give left stability. Minimal and exact does not mean generative.
 
-countermodel: The five-record path labelled $10010$ with a final self-loop fits $100100$ but predicts zero at index six.
+**Lean** [Words.append_run, Words.product_iff](lean4/Apeiron.lean#L144-L181).
 
-obstructs: Allowing five records invalidates the four-record guarantee for the seventh bit.
+### AP-05 · Three records from four marks (R5)
 
-**Lean / Rust / Receipt Pointers** [Pulse](lean4/Apeiron.lean#L268-L337) proves `Tracks.shift`, `first_failure`, `pulse_law`, `dissent`, `freeze` and `five`. Rust checks `smallest_dissent_has_five_reachable_records` and `delayed_flash_bound_across_ten_prefixes`.
+**Status** PROVED.
 
-## AP-06 · Two shortest translations
+**Statement** Any deterministic realization of $1001$ has three distinct first records. With at most three records it repeats with period three, and a cycle attains this. A foil agrees through index five and differs at six.
 
-**Statement** Both $pq$ and $qp$ match every repetition of $a$ from reset. No shorter word works. A final probe $p$ distinguishes their results after one repetition.
+**Holds On (Terms)** Unary trace; equal records imply equal report and equal successor; distinct reachable records counted.
 
-**Holds On (Terms)** The two transition tables in Section 5, common reset and lamp comparison, a fixed word used each time, and native letter count per use.
+**countermodel** The foil `if n < 6 then pulse n else false`.
 
-**Discharges / Extends** The worked example after Theorem 7. The two alignments witness an ambiguity even under unbounded repetition.
+**obstructs** Finite data never certify the cycle without a capacity term.
 
-**Counterexamples / Excluded Scope** A distinguishing probe does not determine which test the left party intended.
+**Lean** [Pulse.three … Pulse.finite_ambiguity](lean4/Apeiron.lean#L185-L256).
 
-countermodel: The two words induce opposite cycles conjugate by the swap of the two dark positions.
+### AP-06 · Cost of the first departure (R6)
 
-obstructs: Minimal length and perfect agreement on all original observations do not identify a unique translation.
+**Status** PROVED. Table CHECKED.
 
-**Lean / Rust / Receipt Pointers** [Pulse](lean4/Apeiron.lean#L339-L374) proves `alignment`, `translations`, `separator` and `no_shorter`. Rust checks `search_checks_all_seven_words` and `probe_separates_translations_that_match_forever`.
+**Statement** A rival agreeing below $N\ge3$ and differing at $N$ needs $N-1$ reachable records. A missed flash attains this.
+
+**Holds On (Terms)** As AP-05, with a fixed width-$d$ prediction rule.
+
+**Extends** `SeparatedWordsStateBound` uses the same counting step. Here the separated family is produced by a failed predictor.
+
+**countermodel** Five records labelled $10010$ with a final self-loop fit $100100$ and predict 0.
+
+**obstructs** Learning a true exception can raise the least record count (Hypothesis I).
+
+**Lean / Rust** [Pulse.Tracks.shift … Pulse.five](lean4/Apeiron.lean#L258-L327). Rust: `smallest_dissent_has_five_reachable_records`, `delayed_flash_bound_across_ten_prefixes`.
+
+### AP-07 · Two shortest translations (R7)
+
+**Status** PROVED. Search CHECKED.
+
+**Statement** $pq$ and $qp$ match every repetition of $a$ from reset, no shorter word does, and the probe $p$ separates them after one use.
+
+**countermodel** The two words induce opposite cycles conjugate by the swap of the dark positions.
+
+**obstructs** Minimal length and agreement on every original observation do not select a translation. The observations do not fix which probe is meant.
+
+**Lean / Rust** [Pulse.p … Pulse.no_shorter](lean4/Apeiron.lean#L329-L365). Rust: `search_checks_all_seven_words`, `probe_separates_translations_that_match_forever`.
+
+### AP-08 · Non-vacuous instance of R3
+
+**Status** PROVED.
+
+**Statement** Both translations `Match` the left device at the reset pair for every word over the shared one-letter alphabet.
+
+**Lean** [Pulse.reset_match](lean4/Apeiron.lean#L367-L387).
+
+### AP-09 · Incomparable learners (R8)
+
+**Status** PROVED.
+
+**Statement** On one device, the learner (press $q$, read lamp) merges early and late but separates flash and early. The learner (no instruction, read "is late") does the reverse.
+
+**Holds On (Terms)** Both learners act on one supplied carrier, so a common refinement exists. Without a shared carrier, inclusion is undefined.
+
+**Lean** [Pulse.isLate, Pulse.learners_incomparable](lean4/Apeiron.lean#L389-L411).
+
+## Part C · The five hypotheses
+
+| ID | Claim | Status | Basis |
+|---|---|---|---|
+| H1-a | Learning ≡ fewer records or shorter representation | REFUTED | AP-06 |
+| H1-b | Exact learning under a fixed demand ends at the coarsest agreement | ESTABLISHED | Myhill–Nerode; Angluin 1987 |
+| H1-c | Record count and proof length come apart | ESTABLISHED | Maruyama–Seya |
+| H1-d | One order containing all five kinds of compression | OPEN | — |
+| H1-e | Every learning event lowers some cost in a definite order | CONJECTURE | no candidate order |
+| H2-a | Learners can have incomparable distinctions | PROVED | AP-09 |
+| H2-b | Different internal representations with identical results on shared comparisons | PROVED | AP-07, AP-08 |
+| H2-c | Accessible mathematics is part of one universal collection | ASSUMED | defined only after a joint instrument |
+| H2-d | AlephIR can find useful representations hard for humans | CONJECTURE | needs a comprehension proxy fixed in advance |
+| H3-a | Change of language = match from reset; different prediction = separating word (fixed shared comparisons) | PROVED | AP-03, AP-07 |
+| H3-b | Comparisons give lower bounds and witnesses against merging; identifications need an economy term | PROVED (lamp setting) | AP-05, AP-06 |
+| H3-c | Necessity comes from world constraints rather than compression | REFUTED as a dichotomy | AP-05 uses both |
+| H3-d | The shared comparisons are fixed by the world | ASSUMED / OPEN | — |
+| H4-a | No privileged global presentation within one deterministic carrier with jointly performable tests | REFUTED | `ContextualCongruence.equivD_union` |
+| H4-b | No global section when tests are performable only in contexts | ESTABLISHED | Abramsky–Brandenburger; Aleph `PairwiseGlobalObstruction` |
+| H4-c | No universally best representation by minimal length | PROVED | AP-07 |
+| H4-d | Joint performance is the only route to a global presentation here | OPEN | — |
+| H5-a | Failed substitution is necessary and sufficient for forced refinement of a fixed agreement relation | PROVED | AP-02 |
+| H5-b | Failed substitution is sufficient for mathematical structure | REFUTED | AP-01, AP-04 |
+| H5-c | Failed substitution is necessary for mathematical structure | REFUTED | AP-01, AP-04, `Pulse.alignment` |
+| H5-d | Failures drive most concept acquisition in practice | CONJECTURE | empirical, untested |
+
+## Part D · Six properties
+
+| ID | Separation | Status |
+|---|---|---|
+| P-1 | Compressible, not computable (halting set prefixes, Barzdin) | ESTABLISHED |
+| P-2 | Computable, not compressible (finite objects only) | ESTABLISHED |
+| P-3 | Short statement, every proof long | ESTABLISHED (Maruyama–Seya) |
+| P-4 | Short program, long certificate | ESTABLISHED (Maruyama–Seya) |
+| P-5 | Short expression, infeasible evaluation | ESTABLISHED |
+| P-6 | Exact and minimal, not generative | PROVED (AP-04) |
+| P-7 | Not discoverable without a new choice | PROVED (AP-05, AP-07) |
+| P-8 | Comprehensible ≠ compressible | ASSUMED (no measure) |
 
 ## What remains open
 
-The handover task, retention, the comparison of reports, the choice of trials and the ability to repeat them are supplied. No result derives these abilities, the first demand, type theory, higher categories or a general method for bilingual anti-unification. In particular the program leaves the endogenous rule questions associated with [DER-23](../../dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md#L67-L75) open.
+O1–O6 in [paper §8](paper.md#8-unresolved-questions). The handover task, retention, the comparison of reports, the choice of trials and the ability to repeat them remain supplied. No result here derives them, and the endogenous rule questions associated with [DER-23](../../dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md#L67-L75) stay open.
