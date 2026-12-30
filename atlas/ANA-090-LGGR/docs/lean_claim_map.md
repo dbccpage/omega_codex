@@ -3,7 +3,7 @@
 The [evaluated path kernels](../lean4/LGGR/EvaluatedPathKernels.lean),
 [contingency tables](../lean4/LGGR/Contingency.lean) and
 [numbered claims](../lean4/LGGR/NumberedClaims.lean) are available through
-`import LGGRI` or `import LGGR`. See the [corpus guide](../lean4/README.md)
+`import LGGR.NumberedClaims`. See the [corpus guide](../lean4/README.md)
 for the current build and axiom audit. The [historical declaration audit](lean_axioms.txt)
 covers the original Volume I source.
 

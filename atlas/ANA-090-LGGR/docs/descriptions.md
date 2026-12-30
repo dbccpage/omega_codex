@@ -28,7 +28,7 @@ By isolating the evaluator gluing defect Δ_E and demonstrating that aggregate p
 
 ## Formal Verification and Computational Artifacts
 
-- `lean4/LGGRI.lean` proves the finite count, integer kernel and quotient results. Its public declarations use at most `propext`, `Quot.sound` and `Classical.choice`.
+- The `LGGR.NumberedClaims` module imports the proofs of the finite count, integer kernel and quotient results. Its public declarations use at most `propext`, `Quot.sound` and `Classical.choice`.
 - Python Reference Engine: Self-contained reference implementation in code/epk_core.py with 134 passing tests achieving >95% statement and branch coverage. Implements exact trajectory segments, boundary slices, evaluator defect calculations, metric reports, and detector adequacy guards.
 - Jupyter Review Notebooks: Eight replayable notebooks in jupyter_notebooks/ (including 00_how_to_read_this_series.ipynb and 06_reviewer_reference_verification.ipynb) executing headlessly via nbclient.
 - Standalone Solvers & Bundled Dependencies: Pinned Python environment via uv.lock, deterministic hash verification, and reproducible document builders.
@@ -52,7 +52,7 @@ Replay companion notebooks:
 
 Build Lean 4 formal proofs:
 
-    lean -DwarningAsError=true lean4/LGGRI.lean
+    (cd lean4 && lake build LGGR.NumberedClaims)
 
 ## Related Identifiers & Citations
 
