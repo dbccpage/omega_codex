@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16732. Recovered claim (low value): multi_loop_two_complex_cup_product_and_hodge_harmonic_kernel_audit: Multi-loop 2-complex 2-cochain cup-product and discrete Hodge-Laplacian harmonic kernel audit: 1. Multi-loop Hodge orthogonality and zero right-factor cup annihilation: - On K = T_filled ⊔ T_unfilled, any exact gradient g = (g0, g1, Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3401. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.multi_loop_two_complex_cup_product_and_hodge_harmonic_kernel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a2d8be5dd2ed8440ea6643bfdd4c49e5201a84fcee5641f81d458f7539079ff9",
+  "statement": "Discharged by DER-16732. Recovered claim (low value): multi_loop_two_complex_cup_product_and_hodge_harmonic_kernel_audit: Multi-loop 2-complex 2-cochain cup-product and discrete Hodge-Laplacian harmonic kernel audit: 1. Multi-loop Hodge orthogonality and zero right-factor cup annihilation: - On K = T_filled ⊔ T_unfilled, any exact gradient g = (g0, g1, Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3401. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.multi_loop_two_complex_cup_product_and_hodge_harmonic_kernel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "43b69e54b9e2f208c1da1d06c309d4af9ff8b5ac6ecf58e98060454748d9a4e3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

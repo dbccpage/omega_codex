@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_w_o: W does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "cadb73d8676cbf2ab2ac21957e1b789ab4b397d7e2ebad8df8f19dcda003c02f",
+  "statement_sha256": "84f827596d837a56f532b435ed3b5da3e21c9e27d9d574ece8defcfca26e7f0e",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The singleton reflexive fixture asserts the designated edge in both directions.",
-    "reviewed_statement_sha256": "cadb73d8676cbf2ab2ac21957e1b789ab4b397d7e2ebad8df8f19dcda003c02f",
+    "reviewed_statement_sha256": "84f827596d837a56f532b435ed3b5da3e21c9e27d9d574ece8defcfca26e7f0e",
     "slug": "asserted-edge-does-not-force-one-way-reading",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

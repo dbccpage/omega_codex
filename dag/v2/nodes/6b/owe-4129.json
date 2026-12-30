@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16730. Recovered claim (low value): coalitional_shapley_attribution_under_synergistic_fault_masking: Coalitional Shapley attribution under synergistic and leave-one-out fault masking audit: 1. general interaction-synergy decomposition and zero-singleton-marginal law: - For any 2-player coalition values (v0, v1, v2, v12) with interac Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3297. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.coalitional_shapley_attribution_under_synergistic_fault_masking) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "3eb8814d00f88dd051018e85ad1c1ead190ef9abb6cffac7ce602a989ea9b896",
+  "statement": "Discharged by DER-16730. Recovered claim (low value): coalitional_shapley_attribution_under_synergistic_fault_masking: Coalitional Shapley attribution under synergistic and leave-one-out fault masking audit: 1. general interaction-synergy decomposition and zero-singleton-marginal law: - For any 2-player coalition values (v0, v1, v2, v12) with interac Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3297. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.coalitional_shapley_attribution_under_synergistic_fault_masking) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ed91ca371f2518a879b1a170eaf2b96c91a8d9e910d8a5fb8de2b011dc3c8713",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24670. Recovered claim (low value): Nat residual authority set is empty Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean (sha256 cfa5690056db), nat_residual_auth_empty. A check exists (papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:nat_residual_auth_empty) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "d30aba4fe923e80a40df7bc8b3b4185e223cf893b1f4cefea36d0298e21be355",
+  "statement_sha256": "3dc6385af7b32fcdf47114bd422571639659c70b764b3367c7fd5390f612ae29",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "7ce0b2d40f9bdd10dc2321e16cd563a68865af2ccfe2fc5f2d494269ba1e2100"
     },
     "rationale": "Given an actual residual outcome, a total extractor assigning authority to all such terminals would have to produce authority on that outcome.",
-    "reviewed_statement_sha256": "d30aba4fe923e80a40df7bc8b3b4185e223cf893b1f4cefea36d0298e21be355",
+    "reviewed_statement_sha256": "3dc6385af7b32fcdf47114bd422571639659c70b764b3367c7fd5390f612ae29",
     "slug": "no-total-authority-extractor-on-residuals",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

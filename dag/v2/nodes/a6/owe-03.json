@@ -154,10 +154,10 @@
     "N16",
     "N29"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Extending directed difference D2 to symmetric apartness S2 (S2), equipping endomorphisms with composition (S3), adding a state retention bit (S4), and pricing arity or cochain defects via an additive norm (S5) are explicit structural admissions. The symmetry extension is specific to the oriented comparison. For R1’s Unpointed, symmetry follows from the partner law (DER-800). The composition, retention and cost admissions concern later rungs.",
-  "statement_sha256": "f5a782c68ec5f3155a459021c4b8c1d7347d320569368d548bc099ea33a1623e",
+  "statement_sha256": "6d3c2213b5c1d4b71867ea369514652299c724e08db6fef920116c5c1a4f4eb1",
   "status_detail": "SUPPLIED_HOST_TERMS",
   "subjects": [
     {
@@ -192,7 +192,7 @@
     "rationale": "The source bundles four distinct structural terms. Symmetry is route-dependent and the remaining terms apply at later rungs.",
     "reviewed_statement_sha256": "f5a782c68ec5f3155a459021c4b8c1d7347d320569368d548bc099ea33a1623e",
     "slug": "symmetry-composition-retention-cost",
-    "status": "CURRENT",
+    "status": "NEEDS_RE_REVIEW",
     "topic_review": "statement-reviewed"
   },
   "title": "Symmetry Extension, Composition Law, Retention Axis, and Cost Target Admissions (S2-S5)"

@@ -9,7 +9,7 @@ import io
 import json
 from pathlib import PurePosixPath
 import re
-from typing import Any
+from typing import Any, Container
 
 import yaml
 
@@ -65,20 +65,34 @@ ARTIFACT_ROLE_MAP: dict[str, tuple[str, bool]] = {
 }
 
 _WALL_CATALOG: tuple[tuple[str, str, str | None, str], ...] = (
-    ("overview_svg", "Reconstruction Wall Overview (SVG)", None, "atlas/reconstruction_wall.svg"),
-    ("overview_pdf", "Reconstruction Wall Overview (36x24 PDF)", None, "atlas/reconstruction_wall.pdf"),
-    ("map_svg", "Full Reconstruction Map (SVG)", None, "atlas/reconstruction_map.svg"),
-    ("succession_svg", "Rung R3 · Succession Wall (SVG)", "R3", "atlas/reconstruction_succession_wall.svg"),
-    ("succession_pdf", "Rung R3 · Succession Wall (PDF)", "R3", "atlas/reconstruction_succession_wall.pdf"),
-    ("information_svg", "Rung R4 · Information Wall (SVG)", "R4", "atlas/reconstruction_information_wall.svg"),
-    ("information_pdf", "Rung R4 · Information Wall (PDF)", "R4", "atlas/reconstruction_information_wall.pdf"),
+    ("overview_svg", "Reconstruction Wall Overview (SVG)", None, "reconstruction_wall.svg"),
+    ("overview_pdf", "Reconstruction Wall Overview (36x24 PDF)", None, "reconstruction_wall.pdf"),
+    ("map_svg", "Full Reconstruction Map (SVG)", None, "reconstruction_map.svg"),
+    ("succession_svg", "Rung R3 · Succession Wall (SVG)", "R3", "reconstruction_succession_wall.svg"),
+    ("succession_pdf", "Rung R3 · Succession Wall (PDF)", "R3", "reconstruction_succession_wall.pdf"),
+    ("information_svg", "Rung R4 · Information Wall (SVG)", "R4", "reconstruction_information_wall.svg"),
+    ("information_pdf", "Rung R4 · Information Wall (PDF)", "R4", "reconstruction_information_wall.pdf"),
 )
 
+# Homes of the Atlas files, newest first, so that an earlier revision can still be read.
+_ATLAS_HOMES: tuple[str, ...] = (
+    "atlas/000-ATLAS-DAG",
+    "atlas/documentation/claims_and_dag",
+    "atlas/documentation",
+    "atlas",
+)
+
+
+def atlas_home(paths: Container[str]) -> str:
+    """Return the newest Atlas home in a tree listing; a home is recognised by `atlas.md`."""
+    return next((home for home in _ATLAS_HOMES if f"{home}/atlas.md" in paths), "atlas")
+
+
 _RUNG_MICRO_TSVS: tuple[tuple[str, str], ...] = (
-    ("R1", "atlas/reconstruction_floor.tsv"),
-    ("R2", "atlas/reconstruction_distinction.tsv"),
-    ("R3", "atlas/reconstruction_succession.tsv"),
-    ("R4", "atlas/reconstruction_information.tsv"),
+    ("R1", "reconstruction_floor.tsv"),
+    ("R2", "reconstruction_distinction.tsv"),
+    ("R3", "reconstruction_succession.tsv"),
+    ("R4", "reconstruction_information.tsv"),
 )
 
 _HEADING_RE = re.compile(r"^(#{1,4})\s+(.+?)\s*$")
@@ -743,7 +757,9 @@ def collect_wall_assets(
     revision_sha: str, all_tree_entries: dict[str, GitTreeEntry]
 ) -> tuple[WallAssetRecord, ...]:
     assets: list[WallAssetRecord] = []
-    for asset_key, title, rung, path in _WALL_CATALOG:
+    home = atlas_home(all_tree_entries)
+    for asset_key, title, rung, name in _WALL_CATALOG:
+        path = f"{home}/{name}"
         entry = all_tree_entries.get(path)
         if entry is None:
             continue

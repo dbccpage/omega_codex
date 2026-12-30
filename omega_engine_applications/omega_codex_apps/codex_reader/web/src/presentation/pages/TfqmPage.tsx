@@ -50,9 +50,9 @@ export function TfqmPage() {
       <div>
         <h1 className="font-display text-3xl font-semibold">TFQM Source Graph & Migration</h1>
         <p className="mt-1 text-sm" style={{ color: "var(--muted)" }}>
-          Absorbs <code className="font-mono-code">atlas/reconstruction_tfqm.tsv</code> (3,138 nodes
-          & routes), <code className="font-mono-code">atlas/tfqm_migration.md</code>, and{" "}
-          <code className="font-mono-code">atlas/README.md</code>.
+          Absorbs <code className="font-mono-code">atlas/000-ATLAS-DAG/reconstruction_tfqm.tsv</code> (3,138 nodes
+          & routes), <code className="font-mono-code">atlas/000-ATLAS-DAG/tfqm_migration.md</code>, and{" "}
+          <code className="font-mono-code">atlas/000-ATLAS-DAG/README.md</code>.
         </p>
       </div>
 

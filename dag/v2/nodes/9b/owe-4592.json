@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24592. Recovered claim (low value): Halt status: halting alone gives nonAuthorityHalt, gates without witness give checklistCertified, gates and witness give authority, witness mismatch refuses, unhalted is proposal. Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), evalHalt theorems. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:halt_alone_not_authority) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "5c093cbbc9ee055812468066bf2e0f4ad12a14b1703be0a158c9488bf495047c",
+  "statement_sha256": "850ddb4beab1d07d24ad733a157f07733e7f34bbf5dbaa1b1a6a83d7037b6667",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "155bf4efaf2df96608e79a3169a314c7222546cab7363efa251d8d7bb0e571b9"
     },
     "rationale": "The encoded outcome depends on whether evaluation halted and which optional gate and witness terms pass. Checklist certification and authority are distinct outcomes.",
-    "reviewed_statement_sha256": "5c093cbbc9ee055812468066bf2e0f4ad12a14b1703be0a158c9488bf495047c",
+    "reviewed_statement_sha256": "850ddb4beab1d07d24ad733a157f07733e7f34bbf5dbaa1b1a6a83d7037b6667",
     "slug": "halt-verdicts-under-optional-gates-and-witnesses",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

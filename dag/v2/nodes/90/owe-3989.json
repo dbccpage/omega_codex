@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Forced-unequal iff not possible; its only source is local distinctness carried along classes. Read in dag/derivations/01_pregenesis/owe_05_evidence_fable_extension.md (sha256 c23996010254), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "d8a1c1c0c736bbf488083e92845f46856f3a3e33ea6ef8ce586cc7f454c908bf",
+  "statement_sha256": "04a35f0dbbac6c144f1d11753692b3bca0ae27d094fbe74519506d5e65507a4d",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -52,7 +52,7 @@
   ],
   "taxonomy_review": {
     "rationale": "For the locally distinct completion class, forced inequality negates the existence of an equal filling. On a consistent presentation a local distinctness constraint across classes is the exclusion witness.",
-    "reviewed_statement_sha256": "d8a1c1c0c736bbf488083e92845f46856f3a3e33ea6ef8ce586cc7f454c908bf",
+    "reviewed_statement_sha256": "04a35f0dbbac6c144f1d11753692b3bca0ae27d094fbe74519506d5e65507a4d",
     "slug": "forced-inequality-iff-equality-has-no-completion",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

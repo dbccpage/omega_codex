@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16757. Recovered claim (low value): path_kernel_codebase_stage_vs_e2e_and_dashboard_adequacy_audit: All-assignment 4-cell contingency reconstruction & kernel discrepancy laws: - For any 4-cell contingency table `(n11, n10, n01, n00)` with `n_tot = n11 + n10 + n01 + n00`, local pass sum `l_sum = n11 + n10`, and global pass sum `g_sum = Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4865. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.path_kernel_codebase_stage_vs_e2e_and_dashboard_adequacy_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "2ed13ef1444e15b1fc281312e731e5047ac29f28ba949a882905c8af0f09ffe5",
+  "statement": "Discharged by DER-16757. Recovered claim (low value): path_kernel_codebase_stage_vs_e2e_and_dashboard_adequacy_audit: All-assignment 4-cell contingency reconstruction & kernel discrepancy laws: - For any 4-cell contingency table `(n11, n10, n01, n00)` with `n_tot = n11 + n10 + n01 + n00`, local pass sum `l_sum = n11 + n10`, and global pass sum `g_sum = Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4865. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.path_kernel_codebase_stage_vs_e2e_and_dashboard_adequacy_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "96d7d802e3ccabbe1057468687a92336edabb36fea355ca1102276a100fd8f06",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

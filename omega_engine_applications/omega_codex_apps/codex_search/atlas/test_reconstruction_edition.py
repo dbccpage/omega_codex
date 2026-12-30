@@ -35,12 +35,12 @@ class SpineClaimTest(unittest.TestCase):
                                bucket="DERIVED", status_detail="LEAN4_VERIFIED")}
         anchor = '<a id="der-2"></a>'
         row = f"{anchor}\n## DER-2 · Local edge\n**DERIVED** · `LEAN4_VERIFIED` · Floor\nTwo positions."
-        files = {"atlas/atlas_claim_ledger.md": row.encode(), "atlas/atlas.md": anchor.encode()}
+        files = {"atlas/000-ATLAS-DAG/atlas_claim_ledger.md": row.encode(), "atlas/000-ATLAS-DAG/atlas.md": anchor.encode()}
         claim = added_spine_claims(base, current, nodes, files.__getitem__)["DER-2"]
         self.assertEqual((claim["rung"], claim["claim_id"], claim["ledger_lines"]), ("R1", "DER-2", 1))
         with self.assertRaisesRegex(ValueError, "historical spine"):
             added_spine_claims(base, {**current, "assignments": {"DER-2": "R1"}}, nodes, files.__getitem__)
-        files["atlas/atlas_claim_ledger.md"] = row.replace("Two positions.", "One.").encode()
+        files["atlas/000-ATLAS-DAG/atlas_claim_ledger.md"] = row.replace("Two positions.", "One.").encode()
         with self.assertRaisesRegex(ValueError, "Ledger entry differs"):
             added_spine_claims(base, current, nodes, files.__getitem__)
 

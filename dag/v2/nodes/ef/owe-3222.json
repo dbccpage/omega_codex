@@ -38,10 +38,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16378. Recovered claim (medium value): Two free swaps under one cover agree pointwise (the partner is propositionally unique). Read in dag/derivations/01_pregenesis/owe_05_evidence_fable_floor.md (sha256 118cc478add1), Section 3 item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "1e416e8f79ce479e4c285cd17fb1993b1e854db36bbae6e3afbcc27f346a1115",
+  "statement_sha256": "e3492473f04c55f39ae8570b9b51017af8a3b3f0aa48982d60a6394c7e4bddd0",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -71,7 +71,7 @@
       "statement_sha256": "25e3f2f5cbbd05490a65220edef57d99e3aea2c3858a90aecc731c623e8862a7"
     },
     "rationale": "Any two fixed-point-free maps agree at every point of the cover.",
-    "reviewed_statement_sha256": "1e416e8f79ce479e4c285cd17fb1993b1e854db36bbae6e3afbcc27f346a1115",
+    "reviewed_statement_sha256": "e3492473f04c55f39ae8570b9b51017af8a3b3f0aa48982d60a6394c7e4bddd0",
     "slug": "unique-free-partner-on-the-supplied-two-point-cover",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

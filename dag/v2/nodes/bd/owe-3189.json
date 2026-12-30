@@ -37,10 +37,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): markK(k) family: infinitely many mu1=2 ties, pairwise non-isomorphic for k<=5 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py (sha256 ef6c8a3824af), markK section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e386acc3545370976b04f73ef5ea6d73bd09fac8ac1dfcec0c7e5b9116b1fa84",
+  "statement_sha256": "ce3e0cbd196f1a0e58afdf56c0bf1d32b769c6c62799ea7e58c25b7e0959fe12",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -73,7 +73,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The bounded replay constructs the one-form one-instance responses and distinguishes five arities. The arbitrary-arity family has a separate argument.",
-    "reviewed_statement_sha256": "e386acc3545370976b04f73ef5ea6d73bd09fac8ac1dfcec0c7e5b9116b1fa84",
+    "reviewed_statement_sha256": "ce3e0cbd196f1a0e58afdf56c0bf1d32b769c6c62799ea7e58c25b7e0959fe12",
     "slug": "bounded-markk-minimal-item-tie-and-nonisomorphism-checks",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

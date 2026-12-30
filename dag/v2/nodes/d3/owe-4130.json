@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16731. Recovered claim (low value): pullback_square_mediator_uniqueness_and_interface_factorization_audit: Pullback square mediator uniqueness and ambiguous interface factorization audit: 1. general pullback cone mediator uniqueness vs. non-injective interface fiber multiplicity: - For any cone pA : W → A, pB : W → B and candidate m Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3348. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.pullback_square_mediator_uniqueness_and_interface_factorization_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "02fc40654f4adf3f35e6a3bda3242b3d3b1755536626ddb0a0cbb2a4f29e620c",
+  "statement": "Discharged by DER-16731. Recovered claim (low value): pullback_square_mediator_uniqueness_and_interface_factorization_audit: Pullback square mediator uniqueness and ambiguous interface factorization audit: 1. general pullback cone mediator uniqueness vs. non-injective interface fiber multiplicity: - For any cone pA : W → A, pB : W → B and candidate m Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3348. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.pullback_square_mediator_uniqueness_and_interface_factorization_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f9dff54f3f83ebaff0d47da2ae21063c86f004011b6f46b3f454a5ac17a4cd8f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

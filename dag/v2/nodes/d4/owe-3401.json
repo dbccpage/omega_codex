@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16479. Recovered claim (medium value): Counterexample: a predicate on final output is not closed under postcomposition, so it is not an ideal (output_failure_not_postcomposition_closed). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), output_failure_not_postcomposition_closed. A check exists (woland/GateIdeal.lean:output_failure_not_postcomposition_closed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "74df4526438a09b3bb71abd8d28036eb7a3c8803350a8708869b2b63da5453bd",
+  "statement_sha256": "93b24bd1cc4da9d2c27c91b8f7255775bdccc1365732ff0b47cd80a846ce8a59",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "8baf283d83366f2664ae0fce9d1a2dd626f9caa33bd29bb686a94a39e97a0d94"
     },
     "rationale": "The original obligation and its recorded result both concern output failure ideal nonclosure.",
-    "reviewed_statement_sha256": "74df4526438a09b3bb71abd8d28036eb7a3c8803350a8708869b2b63da5453bd",
+    "reviewed_statement_sha256": "93b24bd1cc4da9d2c27c91b8f7255775bdccc1365732ff0b47cd80a846ce8a59",
     "slug": "output-failure-ideal-nonclosure",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

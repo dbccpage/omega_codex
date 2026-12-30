@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16726. Recovered claim (low value): asynchronous_replay_order_prefix_peak_envelope_and_robustness: Asynchronous arrival-order permutation prefix-peak envelope and robustness audit: 1. general commutative endpoint invariance vs. positive-mass prefix envelope laws: - For any 3-step multiset (d1, d2, d3), the endpoint sum d1 + d2 + d3 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3110. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.asynchronous_replay_order_prefix_peak_envelope_and_robustness) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "af1ca0d679c5be33b17b4dc1028eebce090bb12fb31e25b074f49e23dc152cd5",
+  "statement": "Discharged by DER-16726. Recovered claim (low value): asynchronous_replay_order_prefix_peak_envelope_and_robustness: Asynchronous arrival-order permutation prefix-peak envelope and robustness audit: 1. general commutative endpoint invariance vs. positive-mass prefix envelope laws: - For any 3-step multiset (d1, d2, d3), the endpoint sum d1 + d2 + d3 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3110. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.asynchronous_replay_order_prefix_peak_envelope_and_robustness) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "66bd8a4932e9b41952f8e6d8d05de9c07b42f80465eacb10a8c92abc9c13f88f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

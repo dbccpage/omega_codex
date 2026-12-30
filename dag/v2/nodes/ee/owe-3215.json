@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): imp_o_d: the one-way reading O implies D. Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N9. Discharged by DER-705.",
-  "statement_sha256": "911650687bd397a1bbd5b620d0527124a3f80f5279df474fe2f2be06a4b49906",
+  "statement_sha256": "75009a78d5de591a0bbc08caa037d0fefb648b1ac55d526e414b00e3ce1d0dab",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "Equal endpoints would make the asserted forward and forbidden reverse proposition the same. Thus selection of both cannot factor through a point.",
-    "reviewed_statement_sha256": "911650687bd397a1bbd5b620d0527124a3f80f5279df474fe2f2be06a4b49906",
+    "reviewed_statement_sha256": "75009a78d5de591a0bbc08caa037d0fefb648b1ac55d526e414b00e3ce1d0dab",
     "slug": "one-way-edge-forces-distinct-endpoints",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -41,7 +41,7 @@ export function FilesPage() {
       <div>
         <h1 className="font-display text-3xl font-semibold">Tracked DAG Files</h1>
         <p className="mt-1 text-sm" style={{ color: "var(--muted)" }}>
-          Replaces <code className="font-mono-code">atlas/derivation_files.html</code> &{" "}
+          Replaces <code className="font-mono-code">atlas/000-ATLAS-DAG/derivation_files.html</code> &{" "}
           <code className="font-mono-code">derivation_files.tsv</code>. Search by current path,
           earlier relocated path, Git blob SHA, or owning claim ID.
         </p>
