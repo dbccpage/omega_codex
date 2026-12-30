@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 09: Typed Residuals & Eight-Component Architecture](../../_images/coda_09_typed_residuals_architecture.svg)
+![Level 09: Typed Residuals & Eight-Component Architecture](../../ANA-100-CODA/images/coda_09_typed_residuals_architecture.svg)
 
 The CODA system integrates eight mathematical components under one authority architecture (GTLA). Component A handles what remains after a declared closure attempt.
 

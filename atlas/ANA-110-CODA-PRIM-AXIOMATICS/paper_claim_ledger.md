@@ -33,10 +33,10 @@ A. Front-matter, abstract, and scope (front matter; Abstract; §0.0–§0.2)
 | A2 | "NOT CLAIMED" box: no universal $\ell^1$, no quantum mechanics, no Born rule, no Lorentz/physical gauge groups/coupling constants, no SO(k)/trace-norm/CPTP branches as primitive axioms, no authority from $(\Phi_1,\Gamma_2,R_{cl})$ alone, no $N(P)\!=\!\mathsf{DK}$ identity, no transport/role-coordination, no $Q^2/H^2$ composition theory, no reflective completion without H1–H5, no lift authority from mass alone (front matter; §0.2; §2.4 NOT CLAIMED) | `[SCOPE FENCE]` (non-claim) | Cross-checked against the body: no theorem in the paper asserts any fenced item. Reinforced by §0.1 gap-disposition table. |
 | A3 | Related-work positioning: six nearest neighbors (classical cohomology/obstruction theory [Hatcher; Mac Lane]; convex duality / finite LP [Rockafellar]; functional-equation aggregation [Aczél]; sheaf-theoretic contextuality [Abramsky & Brandenburger]; persistent homology/TDA [Edelsbrunner & Harer]; matroid rank [Oxley]) with explicit "how this differs" (§0.0) | `[INTERPRETIVE / POSITIONING]` | Background anchors, "not claims of direct dependence unless explicitly stated" (§0.0 preamble). |
 | A4 | Canonical gap disposition for Papers 000–020: seven cross-paper gaps placed in/out of scope (§0.1) | `[SCOPE / INTERPRETIVE]` | Narrow claim stated as a code block: finite carrier + cochain boundary + separated quotient + observer gauge ⇒ degree-1 residual + closure-charge diagnostics. |
-| A5 | Falsifiability criterion: an application fails if it cannot specify a finite carrier, declared $d_0,d_1$ with $d_1d_0=0$, a scalar gauge / separated quotient norm, and a replayable $(\Phi_1,\Gamma_2,R_{cl})$; two implementations on the same declared carrier+gauge must return the same signature (§0.1) | `[FALSIFIABILITY CRITERION]` | Replay-determinism condition; instantiated by the §1.6 worked example, `lean4/TriangleReplay.lean`, and `code/test_l000_replay.py`. |
+| A5 | Falsifiability criterion: an application fails if it cannot specify a finite carrier, declared $d_0,d_1$ with $d_1d_0=0$, a scalar gauge / separated quotient norm, and a replayable $(\Phi_1,\Gamma_2,R_{cl})$; two implementations on the same declared carrier+gauge must return the same signature (§0.1) | `[FALSIFIABILITY CRITERION]` | Replay-determinism condition; instantiated by the §1.6 worked example, namespace `TriangleReplay` of [8.1.CodaPrimitiveAxiomatics.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean), and `code/test_l000_replay.py`. |
 | A6 | Standing Assumptions A0–A9 (finite carrier; declared ring; 2-truncated carrier; $d_1d_0=0$; separated $Q^1$; declared gauge $J$; fixed $\ell^1$ on $C^2$; attainment only when proved; observer = repair-compatible quotient; no authority) (§0.2) | `[DEFINITION / SCOPE]` | Each assumption established where cited; consolidated near the front, introducing no new commitment. |
 | A7 | Primitive Difference Contract: Observed $\delta$ is distinguished from the repair generator $d_0$; typed local comparison under declared carrier, orientation/comparison, codomain/stalk, repair class, closure witness, observer gauge, and terminalizer boundary (§0.2; §1.0) | `[DEFINITION / SCOPE FENCE]` | Blocks type drift: primitive difference is not metric magnitude, ontology, or authority without the declared observer/terminalizer structure. |
-| A8 | Formal-core certification boundary: the finite degree-1 core is EMBED-strength and Lean-backed; no derived-category, ISO/EQUIV/ADJOINT, higher-cohomology, Gromov-seminorm, cup-product, transport-coherence, or authority upgrade is claimed (§0.2; §2.4) | `[CERTIFICATION SUMMARY / SCOPE FENCE]` | Based on compiled package-local Lean 4 modules (`lean4/TriangleReplay.lean` .. `lean4/ConstructorIncrement.lean`) and exact Python replay (`code/test_l000_replay.py`); records scope, not a new theorem. |
+| A8 | Formal-core certification boundary: the finite degree-1 core is EMBED-strength and Lean-backed; no derived-category, ISO/EQUIV/ADJOINT, higher-cohomology, Gromov-seminorm, cup-product, transport-coherence, or authority upgrade is claimed (§0.2; §2.4) | `[CERTIFICATION SUMMARY / SCOPE FENCE]` | Based on compiled package-local Lean 4 modules ([8.1.CodaPrimitiveAxiomatics.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean)) and exact Python replay (`code/test_l000_replay.py`); records scope, not a new theorem. |
 
 B. Carrier-general defect system (§1.0)
 ---------------------------------------
@@ -71,10 +71,10 @@ E. Cohomological split and the $\Phi\Gamma R$ signature (§1.3)
 | E1 | Coboundary $d_0$ (generates admissible exact repairs/local reference changes, distinguished from observed primitive difference $\delta$); $d_1$ on $C^1\to C^2$ (§1.3) | `[DEFINITION]` | $d_0$ is local typed comparison/repair boundary data, not a metric or authority signal by itself. |
 | E2 | $d_1\circ d_0=0$ (§1.3) | `[PROVEN, CONDITIONAL]` | Automatic in the simplicial route ($\partial^2=0$ + antisymmetry of $D$); a **required certificate** for an arbitrary hand-chosen carrier (v2.5 scope clarification). |
 | E3 | Quotient magnitude $\Phi_1:=\inf_f\lVert\delta-d_0f\rVert_J$; residual $h_1=\delta-d_0f^*$ when attained (§1.3) | `[DEFINITION]` | Induced by the prior choice of observer gauge $J$; $\Phi_1$ is not primitive. Attainment asserted only in finite dim / under proven closedness. |
-| E4 | $Q^1=C^1/\operatorname{im}(d_0)$; descended closure map $\kappa^1([h])=d_1h$ is well-defined (§1.3) | `[PROVEN]` | Well-definedness: $h'=h+d_0\alpha\Rightarrow d_1h'=d_1h$ (uses E2). Lean: [KappaWellDefined.lean](lean4/KappaWellDefined.lean) (sorry-free). |
-| E5 | Exact sequence $0\to H^1(P)\to Q^1(P)\xrightarrow{\kappa^1}\operatorname{im}(d_1)\to0$; extension, not canonical direct sum (§1.3) | `[PROVEN]` by construction ($H^1:=\ker\kappa^1$) | Proof §1.3. Splitting requires a chosen section (explicitly non-canonical). Lean: [ExactSequence.lean](lean4/ExactSequence.lean) (sorry-free). |
+| E4 | $Q^1=C^1/\operatorname{im}(d_0)$; descended closure map $\kappa^1([h])=d_1h$ is well-defined (§1.3) | `[PROVEN]` | Well-definedness: $h'=h+d_0\alpha\Rightarrow d_1h'=d_1h$ (uses E2). Lean: [KappaWellDefined.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean) (sorry-free). |
+| E5 | Exact sequence $0\to H^1(P)\to Q^1(P)\xrightarrow{\kappa^1}\operatorname{im}(d_1)\to0$; extension, not canonical direct sum (§1.3) | `[PROVEN]` by construction ($H^1:=\ker\kappa^1$) | Proof §1.3. Splitting requires a chosen section (explicitly non-canonical). Lean: [ExactSequence.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean) (sorry-free). |
 | E6 | **Theorem E** — $\Phi\Gamma$ obstruction signature bounds (6 points: non-negativity; $\Phi_1=0\!\iff\![h]=0$; $\Gamma_2=0\!\iff\![h]\in H^1$; $\Gamma_2\le\lVert d_1\rVert_{J\to1}\Phi_1$; no universal positive lower bound when $H^1\neq0$; $\Gamma_2$ norm-equivalent to dist-to-$H^1$ on $Q^1/H^1$) (§1.3) | `[PROVEN, CONDITIONAL + finite/separated quotient, faithful norm, bounded $d_1$]` | Proof §1.3 (six itemized parts). |
-| E7 | Closure Ratio Bound $0\le R_{cl}([h])\le\lVert d_1\rVert_{J\to1}$ (§1.3 Corollary of Theorem E) | `[PROVEN, CONDITIONAL]` — corollary of Theorem E | Proof §1.3 (divide the Theorem-E bound by $\Phi_1>0$). Lean: [ClosureRatioBound.lean](lean4/ClosureRatioBound.lean) supports the $\ell^1 \to \ell^1$ specialization only (sorry-free). |
+| E7 | Closure Ratio Bound $0\le R_{cl}([h])\le\lVert d_1\rVert_{J\to1}$ (§1.3 Corollary of Theorem E) | `[PROVEN, CONDITIONAL]` — corollary of Theorem E | Proof §1.3 (divide the Theorem-E bound by $\Phi_1>0$). Lean: [ClosureRatioBound.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean) supports the $\ell^1 \to \ell^1$ specialization only (sorry-free). |
 | E8 | Normalized ratio $r_{cl}=R_{cl}/\lVert d_1\rVert_{J\to1}$ with explicit $d_1=0$ degeneracy guard (§1.3) | `[DEFINITION + guard]` | Defined only when $\lVert d_1\rVert_{J\to1}>0$; if $d_1=0$ all residuals are closed and $r_{cl}$ is degenerate ($0/0$). Guard added in v2.5. |
 | E9 | $R_{cl}$-guarded repair policy: accepted transition sequence, lexicographic $\Phi\Gamma R$ rule, adaptive damage budget (§1.3) | `[FRAMEWORK]` (engineering layer, **not** a foundational axiom) | Banner-flagged "framework, not foundational axiom"; nothing in §1.0–§1.2 or the degree-1 diagnostics depends on it. |
 | E10 | **Theorem — $R_{cl}$ Guarded Descent** ($\Phi_t$ strictly decreasing; $\Gamma_t\le R_{\max}\Phi_t$ for $t \ge 1$ or under $R_0 \le R_{\max}$; $\Phi_t\to0\Rightarrow\Gamma_t\to0$ for infinite runs; no infinite run drives $\Phi\to0$ with closure rupture bounded below) (§1.3) | `[PROVEN, CONDITIONAL]` | Proof §1.3. Per-step bound holds for finite or infinite sequences with initial condition $R_0 \le R_{\max}$; **limit clause holds for infinite sequences only** (v2.2 correction). |
@@ -106,7 +106,7 @@ H. Dual observability and the worked example (§1.6)
 |---|---|---|---|
 | H1 | **Theorem (Dual Observability) / (Primal–Dual Cohomological Duality)** — $\Phi([\delta])=\inf_f\lVert\delta-d_0f\rVert_1=\max_\psi\{\langle\psi,\delta\rangle:\lVert\psi\rVert_\infty\le1,\ d_0^*\psi=0\}$ (§1.6) | `[STANDARD]` Fenchel/LP; `[PROVEN]` finite application | Proof §1.6 by Fenchel strong duality on the finite-dimensional cochain complex. (Sign correction in Fenchel conjugate applied). Heading tag added v2.5.1. |
 | H2 | Continuum boundary: replace $Q^1$ by the separated quotient $X/\overline{\operatorname{im}(d_0)}$; dual becomes a supremum over $\ker(d_0^*)\subset X^*$, not necessarily attained; continuum certificates are declared $\varepsilon$-approximate witnesses (§1.6) | `[SCOPE]` | Exact dual witnesses are finite-carrier certificates unless compactness/reflexivity/attainment is separately proved. |
-| H3 | Worked Example — filled triangle, $\delta=(1,1,0)$: $\Gamma_2=2$ (closure charge), $\Phi_1=2$ (primal $f=(0,1,0)$ + dual witness $\varphi=(1,1,-1)$), $R_{cl}=1$, saturating $R_{cl}\le\lVert d_1\rVert_{1\to1}=1$; inline Python replay (Worked Example) | `[WORKED EXAMPLE]` — reproducible | Smallest non-closing triangle with a positive, dually-certified obstruction at maximal closure ratio. Mechanized by [TriangleReplay.lean](lean4/TriangleReplay.lean) (sorry-free, `#print axioms`-audited) and verified by exact Python replay in [test_l000_replay.py](code/test_l000_replay.py). Supports **S7**. |
+| H3 | Worked Example — filled triangle, $\delta=(1,1,0)$: $\Gamma_2=2$ (closure charge), $\Phi_1=2$ (primal $f=(0,1,0)$ + dual witness $\varphi=(1,1,-1)$), $R_{cl}=1$, saturating $R_{cl}\le\lVert d_1\rVert_{1\to1}=1$; inline Python replay (Worked Example) | `[WORKED EXAMPLE]` — reproducible | Smallest non-closing triangle with a positive, dually-certified obstruction at maximal closure ratio. Mechanized by [TriangleReplay.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean) (sorry-free, `#print axioms`-audited) and verified by exact Python replay in [test_l000_replay.py](code/test_l000_replay.py). Supports **S7**. |
 
 I. Observer passivity and epistemic quotients (§1.7)
 ----------------------------------------------------
@@ -114,12 +114,12 @@ I. Observer passivity and epistemic quotients (§1.7)
 | # | Claim (location) | Type | Hypotheses / proof location |
 |---|---|---|---|
 | I1 | Observer $=$ finite, deterministic, repair-compatible quotient map $\mathcal O:Q^1\to Q^1_{\mathcal O}$; finite family $\mathfrak O$ (§1.7) | `[DEFINITION]` | — |
-| I2 | **Lemma O1** — observer passivity / no-creation: $\Phi_{\mathcal O}(\mathcal O(q))\le\Phi(q)$; observers cannot create obstruction (§1.7) | `[PROVEN, CONDITIONAL]` | Proof §1.7 (infimum of the fiber). Corollary: exact classes stay exact. Lean: [ObserverPassivity.lean](lean4/ObserverPassivity.lean) packages the passivity inequality and contrapositive non-creation condition (sorry-free). |
+| I2 | **Lemma O1** — observer passivity / no-creation: $\Phi_{\mathcal O}(\mathcal O(q))\le\Phi(q)$; observers cannot create obstruction (§1.7) | `[PROVEN, CONDITIONAL]` | Proof §1.7 (infimum of the fiber). Corollary: exact classes stay exact. Lean: [ObserverPassivity.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean) packages the passivity inequality and contrapositive non-creation condition (sorry-free). |
 | I3 | **Lemma O2** — witness erasure bounds: $\mathcal O(q_w)=0\Rightarrow w$ is not a context witness relative to $\mathcal O$ (§1.7) | `[PROVEN, CONDITIONAL]` | Proof §1.7 (linearity of $\mathcal O$ + $p(x)=p(y)$). |
 | I4 | **Proposition O3** — observer reconciliation / pullback: reports core-compatible iff $\exists q\in P(q_A,q_B)$ with $\Phi(q)>0$; **unique** shared core event only when the positive fiber is a singleton (§1.7) | `[PROVEN, CONDITIONAL]` | Proof §1.7. v2.4 correction: positive shared preimage establishes core-compatibility, not automatic uniqueness. |
-| I5 | **Theorem O4** — observer poset / resolution bound: the **declared finite family** $\mathfrak O$, modulo equal kernels, is a finite poset with unique finest/coarsest when present (§1.7) | `[PROVEN, CONDITIONAL]` — declared **finite** family only | Proof §1.7. Explicit caveat: the set of **all** observer quotients over finite-dim $Q^1$ is generally infinite (v2.2 correction → open-lemma **S4**, easy). Lean: [ObserverFamilyPoset.lean](lean4/ObserverFamilyPoset.lean) formalizes kernel preorder and kernel equivalence (sorry-free). |
+| I5 | **Theorem O4** — observer poset / resolution bound: the **declared finite family** $\mathfrak O$, modulo equal kernels, is a finite poset with unique finest/coarsest when present (§1.7) | `[PROVEN, CONDITIONAL]` — declared **finite** family only | Proof §1.7. Explicit caveat: the set of **all** observer quotients over finite-dim $Q^1$ is generally infinite (v2.2 correction → open-lemma **S4**, easy). Lean: [ObserverFamilyPoset.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean) formalizes kernel preorder and kernel equivalence (sorry-free). |
 | I6 | **Lemma O5** — no finer repair-compatible quotient observer: no observer exceeds the resolution of the core $Q^1$ (§1.7) | `[PROVEN, CONDITIONAL / DEFINITIONAL]` | Proof §1.7. Renamed "No Omniscient Observer"→present title in v2.5 and scoped to quotient observers of $Q^1$ (raw-data agents are out of scope). |
-| I7 | **Proposition O6** — grammar cardinality / observer resolution bound: $\lvert Q^1_{\mathcal G}\rvert\le\lvert\operatorname{im}(r)\rvert\le\lvert\mathcal G\rvert$; bounded-length reports $\Rightarrow\le\sum_{\ell\le L}\lvert\Sigma\rvert^\ell$ (§1.7) | `[PROVEN]` by pigeonhole | Proof §1.7. Lean: [GrammarBound.lean](lean4/GrammarBound.lean) (sorry-free). |
+| I7 | **Proposition O6** — grammar cardinality / observer resolution bound: $\lvert Q^1_{\mathcal G}\rvert\le\lvert\operatorname{im}(r)\rvert\le\lvert\mathcal G\rvert$; bounded-length reports $\Rightarrow\le\sum_{\ell\le L}\lvert\Sigma\rvert^\ell$ (§1.7) | `[PROVEN]` by pigeonhole | Proof §1.7. Lean: [GrammarBound.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean) (sorry-free). |
 
 J. Contextual congruence, witness-rank, homotopy (§1.8)
 -------------------------------------------------------
@@ -137,7 +137,7 @@ K. Reflective completion, descent, lift contracts (§1.9–§1.10)
 | # | Claim (location) | Type | Hypotheses / proof location |
 |---|---|---|---|
 | K1 | Admissibility hypotheses H1–H5 (finite witness enumeration; finite generator class; termination; deterministic minimality; preservation discipline) (§1.9) | `[DEFINITION / AXIOM]` | The reflection exists only on $\mathsf{Raw}^{adm}$. |
-| K2 | **Conditional Reflection**: under H1–H5 (stable under morphisms), $I:\mathsf{Cong}^{adm}\hookrightarrow\mathsf{Raw}^{adm}$ admits a left adjoint $F^{\mathrm{ref}}\dashv I$ (§1.9) | `[CONJECTURE, CONDITIONAL]` bounded by confluent constructor subcategories | Proof sketch §1.9. Step 6 assumes increment initiality (Lemma S6 / PL-000-1). Algorithmic morphism search (`code/search_s6_countermodel.py`) shows that naive candidate increment maps $\eta$ fail the $\operatorname{Raw}^{\mathrm{adm}}$ morphism condition, so that unconditional initiality remains an open conjecture (Lemma S6 / PL-000-1). Formalized in Lean 4 [ConstructorIncrement.lean](lean4/ConstructorIncrement.lean): `confluent_increment_initiality` and `confluent_system_hom_factorization` prove reflection holds under explicit surjectivity/congruence hypotheses, while `unconstrained_initiality_fails` proves unconstrained initiality fails. |
+| K2 | **Conditional Reflection**: under H1–H5 (stable under morphisms), $I:\mathsf{Cong}^{adm}\hookrightarrow\mathsf{Raw}^{adm}$ admits a left adjoint $F^{\mathrm{ref}}\dashv I$ (§1.9) | `[CONJECTURE, CONDITIONAL]` bounded by confluent constructor subcategories | Proof sketch §1.9. Step 6 assumes increment initiality (Lemma S6 / PL-000-1). Algorithmic morphism search (`code/search_s6_countermodel.py`) shows that naive candidate increment maps $\eta$ fail the $\operatorname{Raw}^{\mathrm{adm}}$ morphism condition, so that unconditional initiality remains an open conjecture (Lemma S6 / PL-000-1). Formalized in Lean 4 [ConstructorIncrement.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean): `confluent_increment_initiality` and `confluent_system_hom_factorization` prove reflection holds under explicit surjectivity/congruence hypotheses, while `unconstrained_initiality_fails` proves unconstrained initiality fails. |
 | K3 | Idempotent closure monad $T=I\circ F^{\mathrm{ref}}$, $T\circ T\cong T$; fixed points are congruence-complete systems (§1.9) | `[CONJECTURE, CONDITIONAL]` (on the reflection, hence on S6) | Conditional on K2; a failed budgeted run is a typed non-certification, not a disproof. |
 | K4a | **Theorem (Finite-Budget Stopping)**: bounded budgets halt after at most $B$ admitted steps (§1.9.1) | `[PROVEN, CONDITIONAL]` | Proof §1.9.1. |
 | K4b | **Theorem (Strict-Descent Termination)**: strict-descent on finite posets terminates (§1.9.1) | `[PROVEN, CONDITIONAL]` | Proof §1.9.1 (well-founded descent of the signature $\mu$ on a finite poset). Instantiates H3. |
@@ -202,6 +202,56 @@ In accordance with Epistemic Integrity and Claim Discipline (R1), assertions or 
 
 ---
 
+Formalization and replay map
+----------------------------
+
+The claim types above are the paper's. This table says how much of each claim the Lean
+and Python actually check; where the Lean is weaker than the claim type, the claim
+outside the Lean rests on the prose proof. All Lean declarations are in
+[8.1.CodaPrimitiveAxiomatics.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean), namespace `Aleph.Models.CodaAxiomatics`.
+It compiles with Lean 4.35.0 and its `#print axioms` output names only `propext`,
+`Quot.sound` and `Classical.choice`. Python tests are in
+[test_l000_replay.py](code/test_l000_replay.py).
+
+| Claim | What is checked | Lean declaration(s) | Python test |
+|---|---|---|---|
+| A1 | covers the kernel/range step only | `kernel_range_exact_by_construction` | `test_primal_evaluation_and_suboptimality` |
+| A5 | worked-triangle certificate | `triangle_replay_certificate` | `test_duality_gap_zero_and_signature` |
+| A8 | the list below | `triangle_replay_certificate`, `kappa_well_defined`, `kernel_range_exact_by_construction`, `closure_ratio_bound`, `observer_passivity`, `observer_kernel_preorder`, `pigeonhole_resolution_limit`, `confluent_increment_initiality` | `test_duality_gap_zero_and_signature` |
+| E2 | `MECHANIZED` for the worked triangle only | `triangle_d1_d0_eq_zero` | `test_d1_d0_nilpotency_arbitrary_potentials` |
+| E4 | `MECHANIZED` | `kappa_well_defined` | `test_duality_holds_for_scaled_defects` |
+| E5 | `CONDITIONAL LEMMA`: kernel/range exactness by construction, not the full cochain sequence | `kernel_range_exact_by_construction` | `test_primal_evaluation_and_suboptimality` |
+| E7 | `ILLUSTRATIVE MODEL`: natural-number division bound, not the operator-norm statement | `closure_ratio_bound` | `test_duality_gap_zero_and_signature` |
+| H1 | `MECHANIZED` for the worked triangle only; the general duality is prose/standard | `triangle_replay_certificate` | `test_duality_gap_zero_and_signature` |
+| H3 | `MECHANIZED` (finite worked example) | `triangle_rcl_eq_one` | `test_dual_witness_validity` |
+| I2 | `CONDITIONAL LEMMA`: takes the contraction premise as a hypothesis | `observer_passivity` | `test_cptp_channel_evolution_and_observer_passivity` |
+| I5 | `CONDITIONAL LEMMA`: kernel preorder and equivalence only | `observer_kernel_preorder` | — |
+| I7 | `MECHANIZED` | `pigeonhole_resolution_limit` | — |
+| K2 (S6) | `CONDITIONAL LEMMA` on the restricted subcategory; the countermodel search is inconclusive; S6 stays OPEN | `confluent_increment_initiality` | `test_countermodel_search_execution` |
+
+Claims with no row have no Lean or Python check: they are prose, standard, definition or
+scope statements as typed above.
+
+---
+
+Boundary fences
+---------------
+
+These restate and extend row A2.
+
+- No spacetime relativity, Lorentz symmetry, Riemannian curvature, Einstein equations or
+  Yang-Mills theory is derived. $\Gamma_2$ is a *closure charge*, not a curvature. The
+  holonomy cochain of row L7 is a combinatorial object on a finite complex.
+- Quantum state spaces and the Born rule are not derived from $\Phi_1$. Rows N1–N4 take
+  finite-dimensional matrix algebras and channels as given.
+- $N(P)$ is not identified with a Dold-Kan module without the choices listed in row D2.
+- A signature or terminal routing confers no authority.
+- Obstruction mass alone never forces a lift; a context witness is required (row J1).
+- The reflection $F^{\mathrm{ref}} \dashv I$ and its monad are conjectural while S6 is open.
+  They must not be cited as proved.
+
+---
+
 Summary of open / upgrade obligations (cross-ref to global proof ledger)
 ------------------------------------------------------------------------
 
@@ -214,11 +264,11 @@ The compiled finite-core anchors are recorded separately below as formalized sup
 |---|---|---|---|---|
 | S6 | Initiality-to-reflection (the key obligation) | Conditional Reflection (§1.9): `[CONJECTURE, CONDITIONAL]` | OPEN [CONJECTURE, CONDITIONAL]; naive candidate increment search is inconclusive (0 valid morphisms generated in naive family; 0 tested); minimal open lemma stated with full precision; K2 strictly preserved as `[CONJECTURE, CONDITIONAL]` | **PL-000-1** (canonical home; cross-ref PL-002-3, PL-003-B) |
 | S5 | Component-independence for Theorem F | Converse of Theorem F (§1.4) | DISCHARGED CONDITIONALLY — Component-Independence Axiom formalized with Aczél (1966, §5.1.1) citation isolation | **PL-000-2** |
-| S7 | Reproducibility certificate for the worked triangle | Links the §1.6 worked example to a checked artifact | DISCHARGED — `lean4/TriangleReplay.lean` and `code/test_l000_replay.py` | **PL-000-3** (discharged) |
+| S7 | Reproducibility certificate for the worked triangle | Links the §1.6 worked example to a checked artifact | DISCHARGED — namespace `TriangleReplay` of [8.1.CodaPrimitiveAxiomatics.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean) and `code/test_l000_replay.py` | **PL-000-3** (discharged) |
 | S1 | Diagonal-contraction scaling | former Theorem D-3 (now Paper 002 §3.3) | MIGRATED to Paper 002 with the D-3 canonicalization | (Paper 002 territory; see §1.5 / G2) |
 | S2 | Positive finite-trace residual | §1.1 trace lemma (C2) | Discharged inline; optional Lean hardening only | (not open) |
 | S3 | Quotient homotopy classification | §1.8.1 homotopy proposition (J4) | Discharged inline (v2.3); definitional | (not open) |
-| S4 | Finite observer-family poset | Theorem O4 (I5) | Discharged inline (v2.3); mechanized by Lean `lean4/ObserverFamilyPoset.lean` | (not open) |
+| S4 | Finite observer-family poset | Theorem O4 (I5) | Discharged inline (v2.3); mechanized by Lean namespace `ObserverFamilyPoset` of [8.1.CodaPrimitiveAxiomatics.lean](../../fm/lean/Aleph/Core/8.1.CodaPrimitiveAxiomatics.lean) | (not open) |
 
 **Definition-as-theorem audit result:** the nine remaining bare `Theorem` headings were
 examined — Theorem 003-A conditional $\ell^1$ aggregation (§1.4), Theorem F disjoint additivity

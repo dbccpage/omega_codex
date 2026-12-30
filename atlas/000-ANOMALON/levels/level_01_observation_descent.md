@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 01: Observation, Image Factorization & Descent](../../_images/coda_01_observation_descent.svg)
+![Level 01: Observation, Image Factorization & Descent](../../ANA-100-CODA/images/coda_01_observation_descent.svg)
 
 Once a witnessed distinction exists (Level 00), CODA adds an **observation** $p : X \to P$ and a **query** $q : X \to Y$. The central question: can the query be computed from the observation alone?
 

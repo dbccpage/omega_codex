@@ -6,6 +6,10 @@ Source prose was aligned with ANA-666 One and with `fm/lean/Aleph`. No `Aleph.CO
 
 Section 4.3 item 5 is historical commentary. GTLA-T10 is tied to Aleph.Obstruction.O on diagnostic values versus standing. The two seven-guard records stay distinct. The coproduct withdrawal is unchanged.
 
+## 2026-12-30 — math spine folded in
+
+`docs/coda_gtla_math_spine.md` is removed. Its identifier map and citation table now sit in the header of `lean4/CODAGTLA.lean`, in §1 of `paper.md`, and in the module docstring of `code/coda_gtla_core.py`. The Lean file had `import` lines partway down and did not compile; its sections are reordered into one self-contained file, with no declaration changed. It compiles with Lean 4.35.0.
+
 ## 2026-09-28 — release candidate 3.2.1
 
 Aligned manuscript, code, citation metadata, and rebuilt release artifacts after the review corrections. Historical versions and unresolved claim obligations remain recorded below.
