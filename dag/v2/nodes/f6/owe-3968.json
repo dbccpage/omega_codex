@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31959 (genesis_inertia). Recovered claim (low value): At genesis nothing is derivable. Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_prompt_development_chat.md (sha256 41448f9e54d7), chat. The reader could not decide whether a node carries it (legacy Inertia.lean genesis_underivable). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "8a65b42bc60165bf05a989bf82d24b2583259d5f3551c0c778b3b8250edcba50",
+  "statement_sha256": "e8520b6c45e259bd5b034f0882c85e8ef03f5f7a55e77cc94dd8ef96eb1a9cb1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
   ],
   "taxonomy_review": {
     "rationale": "With empty instances and rules the declared derivability relation fails for every instance.",
-    "reviewed_statement_sha256": "8a65b42bc60165bf05a989bf82d24b2583259d5f3551c0c778b3b8250edcba50",
+    "reviewed_statement_sha256": "e8520b6c45e259bd5b034f0882c85e8ef03f5f7a55e77cc94dd8ef96eb1a9cb1",
     "slug": "underivability-in-the-empty-genesis-regime",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

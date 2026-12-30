@@ -25,10 +25,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): 8424 well-formed small regimes census Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py (sha256 ef6c8a3824af), census. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "19604098336166800f03e847e4a25870db1bb9d15239d510d381c054744aefc9",
+  "statement_sha256": "898819b95c0e1fcce609d381fafc9d5f1a2f8d3f600fd39e8d452ccd0387fa2d",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -61,7 +61,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The reported count 8424 uses at most three data, at most one form of arity at most two and the declared bounded rule and request choices.",
-    "reviewed_statement_sha256": "19604098336166800f03e847e4a25870db1bb9d15239d510d381c054744aefc9",
+    "reviewed_statement_sha256": "898819b95c0e1fcce609d381fafc9d5f1a2f8d3f600fd39e8d452ccd0387fa2d",
     "slug": "small-deduplicated-regime-census",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -39,10 +39,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by citation. The fixture lemmas oLoop_o, d2Bare_o, d2Merged_o and s2_back are theorems of DER-705 in lean4/WitnessedDifference/OneWayReading.lean. Equality of unordered morphisms, uhom_ext, is a theorem of DER-704 in lean4/WitnessedDifference/UnorderedPointing.lean. No further module is required. Source: dag/derivations/01_pregenesis/involution_primitive_evidence_WirPrimitiveChecks.axioms.txt (sha256 bea39aec39d1), list.",
-  "statement_sha256": "e82afc46aa8379233dcd8208949359d6c44bbc8a3d84fa065eaf59236d98f8e0",
+  "statement_sha256": "fa8572a50e4e5732be4cecdc97a4dcd0d52eb475a840bcc3c375d4b1c6b7d159",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -75,7 +75,7 @@
   ],
   "taxonomy_review": {
     "rationale": "The fulfilled record cites the four one-way-reading declarations from DER-705 and unordered morphism extensionality from DER-704.",
-    "reviewed_statement_sha256": "e82afc46aa8379233dcd8208949359d6c44bbc8a3d84fa065eaf59236d98f8e0",
+    "reviewed_statement_sha256": "fa8572a50e4e5732be4cecdc97a4dcd0d52eb475a840bcc3c375d4b1c6b7d159",
     "slug": "unordered-pointing-extensionality-and-one-way-reading-fixtures",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

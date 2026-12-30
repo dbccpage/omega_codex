@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_c_o: C does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "bd5b97b28e907072dcb255707fca834f29ade3baf9749a2ca8afcaefe536caa0",
+  "statement_sha256": "f69bcd473ea1911679c84efe51de961abdc08f3e41ca1da9afaa7e8fd408e61d",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "On the singleton full fixture the protected assertion holds and the reverse edge remains present.",
-    "reviewed_statement_sha256": "bd5b97b28e907072dcb255707fca834f29ade3baf9749a2ca8afcaefe536caa0",
+    "reviewed_statement_sha256": "f69bcd473ea1911679c84efe51de961abdc08f3e41ca1da9afaa7e8fd408e61d",
     "slug": "protected-assertion-does-not-force-one-way-reading",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

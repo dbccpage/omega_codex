@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-9714. Recovered claim (low value): product_of_experts_disjoint_support_collapse_vs_mixture: [DER-9128 disjoint_support_refused/normalized_hard_veto similar] Formalizes the Product-of-Experts Disjoint-Support Collapse vs. Mixture-of-Experts Positivity (LGGR I §7.2 & LGGR II §2.2): 1. (All-Assignment Positivity of Mixture vs. Vanishing Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1563. The reader could not decide whether a node carries it (DER-9128). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "00be1435bfb98274de5ded26433caa7fec96e7c469c8bb76f28fb227bb63c924",
+  "statement_sha256": "d3f48c667f456670c5a41f741cea253ed5a6fe9a015dfc3c1a6ac396d6d30679",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "7f0f8cc81b91a55e9d46458d365d44658509822210e2bbde291e2937f03bf18a"
     },
     "rationale": "The registered declaration bounds the sum of two positive integer expert totals and separately checks the opposite unit supports with zero product normalizer.",
-    "reviewed_statement_sha256": "00be1435bfb98274de5ded26433caa7fec96e7c469c8bb76f28fb227bb63c924",
+    "reviewed_statement_sha256": "d3f48c667f456670c5a41f741cea253ed5a6fe9a015dfc3c1a6ac396d6d30679",
     "slug": "positive-two-expert-total-and-disjoint-support-product-collapse",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_o_bl: O does not imply BL (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "bc733e3ab688f97cc41fff50f128734e97d89fd2b83c901558f3bf85f16a5f10",
+  "statement_sha256": "cc12ea2de1619e1c9533618ab767fa2f356ee472241e5092698013568e76eac8",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The one-way model with a loop fails the irreflexivity required by the located reading.",
-    "reviewed_statement_sha256": "bc733e3ab688f97cc41fff50f128734e97d89fd2b83c901558f3bf85f16a5f10",
+    "reviewed_statement_sha256": "cc12ea2de1619e1c9533618ab767fa2f356ee472241e5092698013568e76eac8",
     "slug": "one-way-edge-does-not-force-located-irreflexivity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

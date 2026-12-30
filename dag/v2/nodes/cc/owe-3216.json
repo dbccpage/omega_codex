@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): imp_o_w: the one-way reading O implies W. Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N9. Discharged by DER-705.",
-  "statement_sha256": "5f13f2cbbfefa85b9e25a24df873073669d969220070cffe4ca898371f3b070e",
+  "statement_sha256": "036a82b0d46768482178bbacef7ebfb42d95394ff2f3252e24a81479e335c43e",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The first conjunct of the one-way reading supplies the designated forward assertion.",
-    "reviewed_statement_sha256": "5f13f2cbbfefa85b9e25a24df873073669d969220070cffe4ca898371f3b070e",
+    "reviewed_statement_sha256": "036a82b0d46768482178bbacef7ebfb42d95394ff2f3252e24a81479e335c43e",
     "slug": "one-way-reading-includes-forward-assertion",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

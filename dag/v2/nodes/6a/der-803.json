@@ -55,10 +55,10 @@
     "N05",
     "N06"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "The proposition that each supplied Unpointed has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.",
-  "statement_sha256": "4ff8f041dddfdcf627abadaf536c611c17dfc8d978c8f74dec7315d64e05db21",
+  "statement_sha256": "f92b1b34512df20ac444d94db125e29481f94c88ccb83beb596a8379d973fb65",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [
     {
@@ -93,7 +93,7 @@
     "rationale": "Existence in Prop of a suitable end for each supplied orbit is equivalent to the stated Boolean unique-choice principle.",
     "reviewed_statement_sha256": "4ff8f041dddfdcf627abadaf536c611c17dfc8d978c8f74dec7315d64e05db21",
     "slug": "per-object-orientation-equivalent-to-boolean-unique-choice",
-    "status": "CURRENT",
+    "status": "NEEDS_RE_REVIEW",
     "topic_review": "statement-reviewed"
   },
   "title": "The Price of Per-Object Orientation in Prop"

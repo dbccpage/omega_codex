@@ -44,10 +44,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16818. Recovered claim (medium value): WDP-CH06-O01: for |M|>=2, no nonempty Sym(M)-invariant strict partial order on M exists (Sym(M) transitive on off-diagonal pairs); only Bool case covered by DER-03 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.6 Chapter 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "d68f905628afb51a1f952776d2636f5b92c38f0713e7c94b1f9de591d216ca1a",
+  "statement_sha256": "b1f82fa1d4bf145e77f048400e4537f2e0807e227f82adbb11d3296e5fa705d2",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -77,7 +77,7 @@
       "statement_sha256": "a6f5d83b20f3bf9f399004b0663a8446b977bae54fb13f7136945bded53a90e8"
     },
     "rationale": "Invariance under exchanges of each pair and strict-order transitivity contradict irreflexivity for any strict comparison. With decidable equality the needed permutation is constructed.",
-    "reviewed_statement_sha256": "d68f905628afb51a1f952776d2636f5b92c38f0713e7c94b1f9de591d216ca1a",
+    "reviewed_statement_sha256": "b1f82fa1d4bf145e77f048400e4537f2e0807e227f82adbb11d3296e5fa705d2",
     "slug": "exchangeable-pairs-preclude-invariant-strict-order",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

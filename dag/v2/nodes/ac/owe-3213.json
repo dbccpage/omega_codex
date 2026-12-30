@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_e_o: E does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "9ae8d47fc941bd5da3796cc79a88f57e7ae608e05a76199cee4ff56b68dd870f",
+  "statement_sha256": "c18599580157d0d1b474c9f12527f3edcfdc74275c210a251d466da92d9aab04",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The empty-edge Boolean setting satisfies irreducibility under its supplied operation family and has no forward edge.",
-    "reviewed_statement_sha256": "9ae8d47fc941bd5da3796cc79a88f57e7ae608e05a76199cee4ff56b68dd870f",
+    "reviewed_statement_sha256": "c18599580157d0d1b474c9f12527f3edcfdc74275c210a251d466da92d9aab04",
     "slug": "irreducibility-does-not-force-one-way-reading",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

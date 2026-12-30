@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24668. Recovered claim (low value): Diagnostics are not scoped authority Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean (sha256 cfa5690056db), diagnostic_not_auth_s. A check exists (papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:diagnostic_not_auth_s) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "244ded2b2a28f08ecbf5ae12e82c3ae5dc0cac6e0fffed5fc6056847edfd1989",
+  "statement_sha256": "56618adf7f8affd71f0d72d868b296c7bb36db4683c3bc7e751219183a4c4bf8",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "f898af8a5fb1d77ecbfa81efa7af6ff0e6efeb4c2c167190b6ec43aabd13ea19"
     },
     "rationale": "The defined scoped-authority predicate is false on every diagnostic residual terminal.",
-    "reviewed_statement_sha256": "244ded2b2a28f08ecbf5ae12e82c3ae5dc0cac6e0fffed5fc6056847edfd1989",
+    "reviewed_statement_sha256": "56618adf7f8affd71f0d72d868b296c7bb36db4683c3bc7e751219183a4c4bf8",
     "slug": "diagnostic-terminal-excludes-scoped-authority",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

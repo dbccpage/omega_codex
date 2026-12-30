@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-24552. Recovered claim (low value): Root match, root inclusion and host inclusion are injective; fresh-node allocation withFresh is injective and covers the extended carrier. Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), root_match_injective, host_inclusion_injective, withFresh_injective, withFresh_coverage. A check exists (woland/ConcreteHintDPO.lean:withFresh_injective) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "890395a6d0ab85e04018c39db92a2c5686267120eaf306cc57983a0b79f7b681",
+  "statement_sha256": "d1bde844257bcf75f1b4989196a8fc2a555704b76a2e1bc47dc2774b40459eda",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -69,7 +69,7 @@
   "taxonomy_review": {
     "matching_source": "DER-24552",
     "rationale": "Inherited subject classification from discharged source DER-24552.",
-    "reviewed_statement_sha256": "890395a6d0ab85e04018c39db92a2c5686267120eaf306cc57983a0b79f7b681",
+    "reviewed_statement_sha256": "d1bde844257bcf75f1b4989196a8fc2a555704b76a2e1bc47dc2774b40459eda",
     "slug": "fresh-graph-node-inclusions",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

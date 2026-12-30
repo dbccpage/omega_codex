@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_d_o: D does not imply O (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "b5320ac58b7a579ef7e637eeb9347e5ce7254ef881cc282a999224b06ddc515f",
+  "statement_sha256": "4790600b261d778f496087682bd4abb27ca93a949b35da182c3bf5a75bc0d553",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The Boolean carrier with no asserted edges has distinct endpoints but lacks the forward edge.",
-    "reviewed_statement_sha256": "b5320ac58b7a579ef7e637eeb9347e5ce7254ef881cc282a999224b06ddc515f",
+    "reviewed_statement_sha256": "4790600b261d778f496087682bd4abb27ca93a949b35da182c3bf5a75bc0d553",
     "slug": "distinct-endpoints-do-not-force-one-way-reading",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

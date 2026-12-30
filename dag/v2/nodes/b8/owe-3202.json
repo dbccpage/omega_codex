@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_o_bc: O does not imply BC (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "9a33e590afbd61d8b16e929a28cbdcdb3cb6b24ed5f34dd0dc4a521663958cee",
+  "statement_sha256": "ca7bcabe944e56b5e783f678b838364a4001a1081347bc23e9f3b7574319e689",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The one-way model with a loop fails the irreflexivity required by the cotransitive reading.",
-    "reviewed_statement_sha256": "9a33e590afbd61d8b16e929a28cbdcdb3cb6b24ed5f34dd0dc4a521663958cee",
+    "reviewed_statement_sha256": "ca7bcabe944e56b5e783f678b838364a4001a1081347bc23e9f3b7574319e689",
     "slug": "one-way-edge-does-not-force-cotransitive-irreflexivity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

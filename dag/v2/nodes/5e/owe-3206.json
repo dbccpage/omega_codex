@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_o_f: O does not imply F (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
-  "statement_sha256": "83920520fb90f68fdb95d6401ae856da00a7a72307cb6ea0700864c1fb6e3afb",
+  "statement_sha256": "ba04efe8feae3e57cc499a5c0443925cff098383a098133d9cb09b9079564813",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The bare one-way model lacks the retained and protected data required by the stronger reading.",
-    "reviewed_statement_sha256": "83920520fb90f68fdb95d6401ae856da00a7a72307cb6ea0700864c1fb6e3afb",
+    "reviewed_statement_sha256": "ba04efe8feae3e57cc499a5c0443925cff098383a098133d9cb09b9079564813",
     "slug": "one-way-edge-does-not-force-protected-retention",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

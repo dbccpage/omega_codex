@@ -26,10 +26,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): nimp_a_o: A does not imply O (countermodel). Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N11. Discharged by DER-705.",
-  "statement_sha256": "f4fd1786adfa47aa42eb43a7bae195744d2fbaadfae12f40adb1c245e3073083",
+  "statement_sha256": "7f816b0b47b3769008370b3062f003f620a0b4cefaa9f90b5a18cfbd0d1ceaf6",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -59,7 +59,7 @@
       "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The symmetric two-point relation is irreflexive and has both directions of the designated edge.",
-    "reviewed_statement_sha256": "f4fd1786adfa47aa42eb43a7bae195744d2fbaadfae12f40adb1c245e3073083",
+    "reviewed_statement_sha256": "7f816b0b47b3769008370b3062f003f620a0b4cefaa9f90b5a18cfbd0d1ceaf6",
     "slug": "irreflexive-assertion-does-not-force-one-way-edge",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

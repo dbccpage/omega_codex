@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16478. Recovered claim (medium value): The concrete occurrence ideal is nonempty and proper, retains failures, and a failed child cannot be erased by substitution (generated_occurrence_proper, failed_child_cannot_be_erased). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), generated_occurrence_*, failed_child_cannot_be_erased. A check exists (woland/GateIdeal.lean:failed_child_cannot_be_erased) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "97be1ea3877542518627352f414787ca145abcc0fd927494dfe55982d7448f26",
+  "statement_sha256": "e73d1d8a15c547b089a79650326b2ccfc6fb56e5272605c5d98ad59b665ba1d9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
@@ -65,7 +65,7 @@
       "statement_sha256": "6d4c0a0d1100e8a67d5c7eeff6c18b36a61cfeb614f69d98fd476311df5be438"
     },
     "rationale": "The original obligation and its recorded result both concern proper hereditary occurrence ideal.",
-    "reviewed_statement_sha256": "97be1ea3877542518627352f414787ca145abcc0fd927494dfe55982d7448f26",
+    "reviewed_statement_sha256": "e73d1d8a15c547b089a79650326b2ccfc6fb56e5272605c5d98ad59b665ba1d9",
     "slug": "proper-hereditary-occurrence-ideal",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
