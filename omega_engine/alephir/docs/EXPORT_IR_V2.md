@@ -78,6 +78,14 @@ axiom.  Environment mode never emits it (it loads the private shard).
 | `missing_transitive_constants` | constants the closure needed but could not find |
 | `transitive_method` | how it was computed |
 
+Scan mode reads kinds from the module's own shards, private shard first: a
+public `axiomInfo` stub never overwrites the private theorem or definition of
+the same name.  `direct_axiom_deps_status` is `module-local-complete`,
+`module-local-only` (some deps lie outside the module, counted in
+`direct_deps_outside_module`), or `module-local-stubs-unresolved`; the last
+means some deps are public stubs with no private shard, listed in
+`unresolved_direct_deps` and never in `direct_axiom_deps`.
+
 Only `transitive_status = collected` is authority (`transitive_axioms()`
 refuses otherwise).  Axiom identity is the full `Name`: `Fake.propext` is not
 `propext`; no textual abbreviation authorizes an axiom.
@@ -111,7 +119,9 @@ kept as recorded, one per entry, not deduplicated.  An empty list under
 * `module_imports` — the requested module's `ModuleData.imports`
   (`module`, `import_all`, `is_exported`, `is_meta`), in file order;
 * `provenance` — `hash_alg`, `coverage`, `environment_authenticated` (false:
-  only the requested modules' shards are hashed unless `--hash-all-loaded`),
+  only the requested modules' shards are hashed unless `--hash-all-loaded`;
+  true only when that flag was given AND every listed shard was hashed, with no
+  `read-failed` entry and no loaded module without a located `.olean`),
   `excluded`, `exporter_mode` (`native`/`interpreted`), `toolchain`
   (`lean_version`, `lean_githash`), `loaded_modules`, `loaded_module_count`, and
   `artifacts[]` with `module`, `role` (`olean`, `olean.server`,
@@ -122,8 +132,22 @@ kept as recorded, one per entry, not deduplicated.  An empty list under
 * `timings` with `--timings`;
 * `error` when `process_outcome` is not `emitted`.
 
-Consumers recompute every `hashed` artifact (`provenance_problems`) and refuse
-a receipt whose digests disagree with the files.
+`requested_artifact` is the `.olean` path the exporter loaded (for
+`--env-query` too, so `artifact_digest` can be checked against it).
+
+All consumers validate receipts with one function,
+`aleph_ir/infrastructure/export_provenance.validate_receipt` (ALEPHIR_REFACTOR_002
+F02).  **Inventory level** (default): schema, module identity, outcome,
+truncation, requested path, `artifact_digest` recomputed from the file, the
+module's `.olean` entry naming that file (loaded, hashed), every
+`.olean.server`/`.olean.private` present on disk listed and hashed, no loaded
+shard unhashed, every hashed entry equal to the file now.  This is partial
+provenance: imports are identified by name.  **Authenticated level**: only a
+receipt claiming `environment_authenticated: true` with coverage
+`all-loaded-declaration-shards`, and only after every loaded module's shards
+are recomputed here; a claim that fails is refused, not downgraded.
+Snapshot reuse (`expr_dag`) keys on `artifact_set_digest`, the SHA-256 over all
+present shards, so a changed private or server shard is a changed artifact.
 
 ## Compatibility
 
@@ -131,8 +155,17 @@ a receipt whose digests disagree with the files.
   v2 export equals the v1 interpreted export on `kind`, `level_params`,
   `type_tree`, `body_tree`, `type_binders`, `body_binders`, `deps_type`,
   `deps_body`.
-* `check_record_schema` refuses versions other than 0, 1, 2 and v2 records
-  missing a required field.  The Rust ingest (`corpus_ops.rs`) refuses
+* `check_record_schema` (Python) and `domain::export_record::check_record_schema`
+  (Rust) implement one contract, tested against the same cases file
+  (`tests/fixtures/export_ir_v2/schema_contract_cases.json`): a non-integer
+  `schema_version` (string, float, boolean, null) is refused; a missing version
+  means v1 only when the record has no v2 field (`schema`, `kind_status`,
+  `axiom_census`); v2 records need every required field with its JSON type,
+  known `kind`/`kind_status`/`body_status`/`deps_value_status`/`safety`/
+  `transitive_status`, and the cross-field rules (`body_tree` present iff
+  `body_status = extracted`; a public stub is `kind = axiom` with
+  `body_status = unavailable`; `is_unsafe` iff `safety = unsafe`; a collected
+  census carries a list of names; a scan census carries none).  The Rust ingest (`corpus_ops.rs`) refuses
   `schema_version > 2` and stores a public stub as kind `unresolved`.
 * `DeclRecord.from_json` keeps every v2 field it has no slot for in
   `export_v2`; the production archive lists the v2 fields it does not archive

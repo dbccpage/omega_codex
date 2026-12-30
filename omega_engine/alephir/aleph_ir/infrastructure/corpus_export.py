@@ -329,7 +329,8 @@ def export_oleans_batched(
                             is not include_proofs
                         or type(emitted) is not int or emitted < 0
                         # SHA-256 provenance recomputed here, not trusted.
-                        or provenance_problems(rec, mapped_mod)):
+                        or provenance_problems(rec, mapped_mod, artifact,
+                                               allow_truncated=True)):
                     invalid_receipts += 1
                     continue
                 is_trunc = rec.get("truncation") is not False

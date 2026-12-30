@@ -172,7 +172,7 @@ def engine(bin_path: Path, args: list[str]) -> dict:
     return envelope["payload"]
 
 
-def _check_artifact(receipt: dict, path: Path, version: str) -> None:
+def _check_artifact(receipt: dict, path: Path, version: str, module=None) -> None:
     """The receipt must name `path`, carry its SHA-256 (recomputed here, not
     trusted), and its provenance must agree with the files on disk."""
     if (receipt.get("requested_artifact") != str(path)
@@ -183,7 +183,8 @@ def _check_artifact(receipt: dict, path: Path, version: str) -> None:
             or receipt.get("omitted_theorem_body_is_extracted_proof") is not False
             or type(receipt.get("records_emitted")) is not int):
         raise PipelineError(f"receipt does not match pinned artifact {path}")
-    problems = provenance_problems(receipt, receipt.get("module_identity"))
+    problems = provenance_problems(
+        receipt, module if module is not None else receipt.get("module_identity"), path)
     if problems:
         raise PipelineError(f"provenance of {path} disagrees: {problems}")
 
@@ -365,7 +366,7 @@ def main(argv: list[str] | None = None) -> int:
                         f"{module}: proof-body policy not honoured")
                 if module not in requested or module in per_module:
                     raise PipelineError(f"unexpected or duplicate module: {module}")
-                _check_artifact(receipt, requested[module], compiler)
+                _check_artifact(receipt, requested[module], compiler, module)
                 per_module[module] = {
                     "exported": receipt.get("records_emitted"),
                     "inserted": None}

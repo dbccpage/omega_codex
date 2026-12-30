@@ -570,6 +570,8 @@ structure Census where
   local? : Option (Std.HashMap Name ConstantInfo)
   /-- whether every constant reachable from this module is present -/
   closureComplete : Option Bool
+  /-- scan mode: public `axiomInfo` stubs whose real kind is unknown -/
+  localStubs : NameSet := {}
 
 def censusJson (cx : Census) (ci : ConstantInfo) (direct : Array Name) (directComplete : Bool) : Json :=
   match cx.env? with
@@ -606,17 +608,22 @@ def censusJson (cx : Census) (ci : ConstantInfo) (direct : Array Name) (directCo
   | none => Id.run do
     let loc := cx.local?.getD {}
     let mut ax : Array Name := #[]
+    let mut unres : Array Name := #[]
     let mut unknown : Nat := 0
     for d in direct do
       match loc[d]? with
-      | some (.axiomInfo _) => ax := ax.push d
+      | some (.axiomInfo _) => if cx.localStubs.contains d then unres := unres.push d else ax := ax.push d
       | some _ => pure ()
       | none => unknown := unknown + 1
+    let status :=
+      if !unres.isEmpty then "module-local-stubs-unresolved"
+      else if unknown == 0 then "module-local-complete" else "module-local-only"
     Json.mkObj [
       ("direct_syntactic_deps", namesJson direct),
       ("direct_syntactic_deps_status", toJson (if directComplete then "complete" else "incomplete-value-unavailable")),
       ("direct_axiom_deps", namesJson ax),
-      ("direct_axiom_deps_status", toJson (if unknown == 0 then "module-local-complete" else "module-local-only")),
+      ("direct_axiom_deps_status", toJson status),
+      ("unresolved_direct_deps", namesJson unres),
       ("direct_deps_outside_module", toJson unknown),
       ("transitive_axioms", .null),
       ("transitive_status", toJson "not-collected-scan-mode"),
@@ -800,9 +807,23 @@ def exporterMode : IO String := do
 def toolchainJson : Json := Json.mkObj [
   ("lean_version", toJson Lean.versionString), ("lean_githash", toJson Lean.githash)]
 
+def jsonStr (j : Json) (k : String) : String :=
+  match j.getObjValD k with
+  | .str s => s
+  | _ => ""
+
+/-- Every loaded or present shard listed was hashed (no read failure, no
+module without a located `.olean`). -/
+def allHashed (arts : Array Json) : Bool :=
+  arts.all fun a =>
+    let st := jsonStr a "hash_status"
+    st == "hashed" || st == "absent" && jsonStr a "role" != "olean"
+
 def provenanceJson (shards : Array Shard) (coverage : String) (envAuth : Bool) : IO Json := do
   let mut arts := #[]
   for s in shards do arts := arts.push (← shardJson s)
+  -- the claim requires that the asserted coverage was actually hashed
+  let envAuth := envAuth && allHashed arts
   return Json.mkObj [
     ("hash_alg", toJson "sha256"),
     ("toolchain", toolchainJson),
@@ -853,11 +874,6 @@ def importsJson (md : ModuleData) : Json :=
 
 def countsJson (m : Std.HashMap String Nat) : Json :=
   Json.mkObj ((m.toArray.qsort (fun a b => a.1 < b.1)).toList.map fun (k, v) => (k, toJson v))
-
-def jsonStr (j : Json) (k : String) : String :=
-  match j.getObjValD k with
-  | .str s => s
-  | _ => ""
 
 /-- SHA-256 of the requested module's loaded `.olean`, read back from the
 provenance block (null when it was not hashed). -/
@@ -945,11 +961,9 @@ def emitConstants (cx : Ctx) (consts : Array ConstantInfo)
   if hasPriv then
     if let some (privMd, _) := loaded.back? then
       for pci in privMd.constants do privMap := privMap.insert pci.name pci
-  let localMap := baseMd.constants.foldl (fun m ci => m.insert ci.name ci) privMap
-  let cx : Ctx := { opts := o, module, sourceFile := file,
-                    census := { env? := none, local? := some localMap, closureComplete := none },
-                    attrs? := none }
-  let t1 ← IO.monoNanosNow
+  -- private shard information wins over public `axiomInfo` stubs
+  let localMap := baseMd.constants.foldl
+    (fun m ci => if m.contains ci.name then m else m.insert ci.name ci) privMap
   let isModuleFile := baseMd.isModule
   let resolve (ci : ConstantInfo) : ConstantInfo × KindStatus :=
     match ci with
@@ -961,6 +975,15 @@ def emitConstants (cx : Ctx) (consts : Array ConstantInfo)
         | none => (ci, if isModuleFile then .publicStubPossible else .extracted)
       else (ci, if isModuleFile then .publicStubPossible else .extracted)
     | _ => (ci, .extracted)
+  let stubs : NameSet := baseMd.constants.foldl (fun st ci =>
+    match resolve ci with
+    | (_, .publicStubPossible) => st.insert ci.name
+    | _ => st) {}
+  let cx : Ctx := { opts := o, module, sourceFile := file,
+                    census := { env? := none, local? := some localMap, closureComplete := none,
+                                localStubs := stubs },
+                    attrs? := none }
+  let t1 ← IO.monoNanosNow
   -- constants only present in the private shard (private declarations)
   let baseNames := baseMd.constants.foldl (fun s ci => s.insert ci.name) ({} : NameSet)
   let privOnly := (privMap.toArray.map (·.2)).filter (fun ci => !baseNames.contains ci.name)
@@ -1103,7 +1126,7 @@ partial def exportEnvPairs (o : Opts) (pairs : Array PairIn) : IO Unit := do
         ("loaded_modules", toJson (env.header.moduleNames.map toString)),
         ("loaded_module_count", toJson env.header.modules.size),
         ("coverage", toJson coverage),
-        ("environment_authenticated", toJson o.hashAllLoaded),
+        ("environment_authenticated", toJson (o.hashAllLoaded && allHashed (mine.map (·.2)))),
         ("excluded", toJson #[".ir / .ir.sig compiled-code artifacts", "toolchain binaries",
           "bytes changed between hashing and mapping (read separately)"])]
       emitReceipt o { r with provenance := prov,
@@ -1146,7 +1169,9 @@ def envQuery (o : Opts) : IO Unit := do
   let shards ← loadedShards env {mod} o.hashAllLoaded
   let mine := shards.filter (fun s => s.module == modName || s.module == mod.toString || o.hashAllLoaded)
   let prov ← provenanceJson mine (if o.hashAllLoaded then "all-loaded-declaration-shards" else "requested-module-shards") o.hashAllLoaded
-  emitReceipt o { requested := modName, module? := some modName, moduleComplete := true,
+  -- the artifact Lean actually loaded for the module, so consumers can match it
+  let requested ← try pure (← findOLean mod).toString catch _ => pure modName
+  emitReceipt o { requested := requested, module? := some modName, moduleComplete := true,
                   emitted, filtered := omitted, outcome := "emitted", extractionMode := "environment",
                   provenance := prov, kindCounts := kinds, bodyCounts := bodies,
                   imports := ((env.getModuleIdx? mod).bind (fun i => env.header.moduleData[i.toNat]?)

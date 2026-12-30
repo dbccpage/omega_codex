@@ -110,39 +110,11 @@ def sha256_file(path) -> str:
     return h.hexdigest()
 
 
-def provenance_problems(receipt: dict, module: str | None = None) -> list[str]:
-    """Recompute every hashed artifact of a v2 receipt; list disagreements.
+def provenance_problems(receipt, module=None, artifact=None, **checks) -> list:
+    """Problems with `receipt` for `module` (and the `.olean` at `artifact`).
 
-    Checks each artifact the receipt marks `hashed`: the file must still
-    exist and its SHA-256 must equal the recorded one.  The requested
-    module's `.olean` must be present and hashed.  An empty list means the
-    recorded digests agree with the files *now*; it does not authenticate
-    artifacts the receipt did not hash (see `coverage`).
+    Delegates to `export_provenance.validate_receipt`, the one receipt
+    validator every consumer uses (ALEPHIR_REFACTOR_002 F02).
     """
-    prov = receipt.get("provenance")
-    if not isinstance(prov, dict) or prov.get("hash_alg") != "sha256":
-        return ["receipt has no sha256 provenance"]
-    problems = []
-    arts = prov.get("artifacts")
-    if not isinstance(arts, list):
-        return ["provenance.artifacts missing"]
-    base_seen = False
-    for art in arts:
-        if not isinstance(art, dict):
-            problems.append("malformed artifact entry")
-            continue
-        if module is not None and art.get("module") == module and art.get("role") == "olean":
-            base_seen = art.get("hash_status") == "hashed" and art.get("loaded") is True
-        if art.get("hash_status") != "hashed":
-            continue
-        path = art.get("path")
-        try:
-            actual = sha256_file(path)
-        except OSError as exc:
-            problems.append(f"{path}: unreadable ({exc})")
-            continue
-        if actual != art.get("sha256"):
-            problems.append(f"{path}: sha256 {actual} != recorded {art.get('sha256')}")
-    if module is not None and not base_seen:
-        problems.append(f"no loaded, hashed .olean recorded for {module}")
-    return problems
+    from .export_provenance import validate_receipt
+    return validate_receipt(receipt, module=module, artifact=artifact, **checks).problems

@@ -29,6 +29,7 @@ from aleph_ir.domain.export_receipt import SCHEMA, parse_export_receipts
 from aleph_ir.entrypoints import wdp_reasoning as wdp
 from aleph_ir.infrastructure import corpus
 from aleph_ir.infrastructure import index_schema as _ixs
+from tests.export_receipt_fixture import full_receipt
 
 RECEIPT = dict(
     schema=SCHEMA, kind="export_receipt", requested_artifact="A.olean",
@@ -150,18 +151,18 @@ class TestVerifyIndex(unittest.TestCase):
             path = Path(tmp) / "A.olean"
             path.write_bytes(b"hello")
             digest = hashlib.sha256(b"hello").hexdigest()  # independent of the exporter
-            receipt = dict(RECEIPT, requested_artifact=str(path),
-                           artifact_digest_alg="sha256", artifact_digest=digest,
-                           provenance={"hash_alg": "sha256", "artifacts": [{
-                               "module": RECEIPT["module_identity"], "role": "olean",
-                               "path": str(path), "loaded": True,
-                               "hash_status": "hashed", "sha256": digest}]})
+            receipt = full_receipt(RECEIPT["module_identity"], path, compiler="4.35.0",
+                                   **{k: v for k, v in RECEIPT.items()
+                                      if k not in ("requested_artifact", "artifact_digest",
+                                                   "artifact_digest_alg")})
+            self.assertEqual(receipt["artifact_digest"], digest)
             wdp._check_artifact(receipt, path, "4.35.0")
             for change in ({"compiler_identity": "4.34.0"},
                            {"requested_artifact": "old.olean"},
                            {"records_emitted": True},
                            {"artifact_digest_alg": "fnv-1a-64"},
-                           {"provenance": None}):
+                           {"provenance": None},
+                           {"record_schema": None}):
                 with self.subTest(change=change), self.assertRaises(wdp.PipelineError):
                     wdp._check_artifact(receipt | change, path, "4.35.0")
             path.write_bytes(b"changed")

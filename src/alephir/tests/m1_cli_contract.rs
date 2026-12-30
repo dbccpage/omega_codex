@@ -164,7 +164,7 @@ fn cli_ingest_and_query_roundtrip_via_sqlite_ffi() {
     let db_str = db_path.to_str().expect("utf8 path");
 
     let decl_jsonl = concat!(
-        "{\"schema_version\":\"1.0\",\"module\":\"M\",\"source_file\":\"M.lean\",",
+        "{\"schema_version\":1,\"module\":\"M\",\"source_file\":\"M.lean\",",
         "\"name\":\"M.id_thm\",\"kind\":\"theorem\",\"level_params\":[],",
         "\"type_tree\":[\"sort\",[\"0\"]],\"body_tree\":null,",
         "\"type_binders\":[],\"body_binders\":[],\"deps_type\":[],\"deps_body\":[],\"extra\":{}}\n"
@@ -177,6 +177,13 @@ fn cli_ingest_and_query_roundtrip_via_sqlite_ffi() {
     assert_eq!(code, 0, "ingest failed: {v}");
     assert_eq!(v["outcome"], "accepted");
     assert_eq!(v["payload"]["declarations_inserted"], 1);
+
+    // ALEPHIR_REFACTOR_002 F05: a malformed (string) schema_version is
+    // refused, never defaulted to v1 as this fixture used to rely on.
+    let bad_version = decl_jsonl.replace("\"schema_version\":1,", "\"schema_version\":\"1.0\",");
+    let (code, v, _) = run_cli(&["ingest", "--db", db_str, "--input", "-"], Some(&bad_version));
+    assert_eq!(code, 2, "string schema_version must be refused: {v}");
+    assert_eq!(v["error"]["code"], "unsupported-record-schema");
 
     let (code, v, _) = run_cli(&["query", "--db", db_str, "--name", "M.id_thm"], None);
     assert_eq!(code, 0, "query failed: {v}");

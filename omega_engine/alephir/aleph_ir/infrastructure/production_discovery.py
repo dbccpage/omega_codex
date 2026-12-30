@@ -203,10 +203,13 @@ def _compile(module_root, info, olean_root, log_path, env):
 
 def _export(module_root, exporter, module, olean, jsonl_path, log_path, env, proofs):
     """`exporter` is a command prefix from `export_ir_exe.exporter_command`."""
-    cmd = list(exporter)
+    # --pairs (first): environment mode, with census, attributes and the
+    # private view; `--module M FILE` would be scan mode, which has neither
+    # (ALEPHIR_REFACTOR_002 F03).
+    cmd = [*exporter, "--pairs"]
     if proofs:
         cmd.append("--include-proofs")
-    cmd.extend(["--module", module, str(olean)])
+    cmd.extend([module, str(olean)])
     code, out, err = _run(cmd, module_root, env, log_path, 180, log_stdout=False)
     if code != 0:
         return None, None, _first_error(out + b"\n" + err)

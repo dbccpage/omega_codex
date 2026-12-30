@@ -31,6 +31,8 @@ from aleph_ir.infrastructure.corpus_export import export_oleans_batched
 from aleph_ir.infrastructure.corpus_oleans import OleanPair
 from aleph_ir.infrastructure.expr_dag import Archive, consume, sha
 from aleph_ir.infrastructure.production_archive import receipt_problem
+from aleph_ir.infrastructure.export_provenance import artifact_set_digest
+from tests.export_receipt_fixture import full_receipt
 
 WIRE_SCHEMA = "aleph_ir.export_receipt/v2"  # emitted by ExportIR.lean, emitReceipt
 V1_SCHEMA = "aleph_ir.export_receipt/v1"  # pre-Phase-02 wire value, now refused
@@ -143,7 +145,7 @@ class TestExprDagConsumeControls(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.path = Path(tmp.name) / "M.olean"
         self.path.write_bytes(b"test")
-        self.group = [("M", self.path, sha(self.path))]
+        self.group = [("M", self.path, artifact_set_digest(self.path))]
         self.data = json.dumps(self.record()).encode() + b"\n"
 
     def record(self):
@@ -152,14 +154,7 @@ class TestExprDagConsumeControls(unittest.TestCase):
                     source_file=str(self.path), deps_type=[], deps_body=[])
 
     def receipt(self, **over):
-        receipt = dict(schema=WIRE_SCHEMA, module_identity="M",
-                       requested_artifact=str(self.path), compiler_identity="4",
-                       records_emitted=1, module_identity_complete=True,
-                       process_outcome="emitted", truncation=False,
-                       filtering_policy="skip-internal-and-private",
-                       proof_body_policy="omitted", artifact_digest=sha(self.path))
-        receipt.update(over)
-        return receipt
+        return full_receipt("M", self.path, **over)
 
     def test_digest_mismatch_fails(self):
         with self.assertRaises(ValueError):
@@ -286,7 +281,11 @@ for module, path in pairs:
                "theorem_body_is_extracted_proof": False,
                "omitted_theorem_body_is_extracted_proof": False,
                "truncation": mode == "truncated",
-               "provenance": {"hash_alg": "sha256", "artifacts": [{
+               "record_schema": "export-ir-v2",
+               "artifact_digest_alg": "sha256",
+               "artifact_digest": hashlib.sha256(open(path, "rb").read()).hexdigest(),
+               "provenance": {"hash_alg": "sha256", "coverage": "requested-module-shards",
+                   "environment_authenticated": False, "artifacts": [{
                    "module": module, "role": "olean", "path": path, "loaded": True,
                    "hash_status": "hashed",
                    "sha256": "0" * 64 if mode == "bad_digest" else

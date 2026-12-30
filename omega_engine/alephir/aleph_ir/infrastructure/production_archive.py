@@ -18,7 +18,7 @@ import zlib
 from pathlib import Path
 
 from ..domain.detect_pairs import bucket_pairs
-from ..domain.export_ir_v2 import V2_REQUIRED_FIELDS, check_record_schema, consumer_kind
+from ..domain.export_ir_v2 import V2_REQUIRED_FIELDS, UnsupportedRecordAuthority, check_record_schema, consumer_kind
 from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA
 from ..domain.generalize import anti_unify
 from ..infrastructure.index_builds import ingest_records, upsert_module_build
@@ -291,14 +291,55 @@ def dumps(obj) -> str:
                       sort_keys=True)
 
 
-def canon_record(row: dict) -> dict:
-    """Archived projection.  export-ir-v2 fields outside `FIELDS` are not
-    archived; the envelope lists them under `not_archived_v2_fields`.  A
-    public-stub record's kind is archived as "unresolved", never "axiom"."""
-    check_record_schema(row)
+ARCHIVE_PROJECTION = "aleph_ir.archive_projection/v1"
+PROJECTION_KEYS = FIELDS + ("projection",)
+
+
+def project_export_record(row: dict) -> dict:
+    """Export record -> archive projection.
+
+    Three shapes are kept apart (ALEPHIR_REFACTOR_002 F01):
+
+    * export record: what `aleph-export-ir` emits (v0/v1, or a full
+      export-ir-v2 record checked by `check_record_schema`);
+    * archive projection: `FIELDS` only, kind read through `consumer_kind`
+      (a public stub is "unresolved"); a projection of a v2 record carries
+      `projection: ARCHIVE_PROJECTION` because it is no longer a valid v2
+      record and must never be read as one;
+    * reconstructed record: what `unpack_records` returns, a projection.
+
+    The v2 fields left out are listed in the envelope under
+    `not_archived_v2_fields`.
+    """
+    try:
+        version = check_record_schema(row)
+    except UnsupportedRecordAuthority as exc:
+        raise ProductionRefusal("unsupported-record", str(exc)) from exc
     out = {key: row.get(key) for key in FIELDS}
     out["kind"] = consumer_kind(row)
+    if version >= 2:
+        out["projection"] = ARCHIVE_PROJECTION
     return out
+
+
+def canon_projection(row: dict) -> dict:
+    """Validated archive projection (from an archive or reference.jsonl)."""
+    marker = row.get("projection")
+    if marker != ARCHIVE_PROJECTION:
+        raise ProductionRefusal("corrupt-archive", f"unknown projection {marker!r}")
+    extra = set(row) - set(PROJECTION_KEYS)
+    if extra:
+        raise ProductionRefusal("corrupt-archive", f"projection has fields {sorted(extra)}")
+    if row.get("schema_version") != 2:
+        raise ProductionRefusal("corrupt-archive", "projection inconsistent with export-ir-v2")
+    return {key: row.get(key) for key in PROJECTION_KEYS}
+
+
+def canon_record(row: dict) -> dict:
+    """Archive projection of an export record, or a validated projection."""
+    if "projection" in row:
+        return canon_projection(row)
+    return project_export_record(row)
 
 
 def is_demo_record(row: dict) -> bool:
@@ -329,7 +370,14 @@ def load_jsonl(path: Path) -> list:
     return rows
 
 
-def receipt_problem(receipt, toolchain=TOOLCHAIN):
+def receipt_problem(receipt, toolchain=TOOLCHAIN, *, module=None, artifact=None,
+                    proof_policy=None):
+    """First problem with an export receipt, or None.
+
+    With `module`/`artifact` the receipt also goes through the shared
+    `export_provenance.validate_receipt` (digest recomputed, every present
+    shard hashed, environment_authenticated earned): ALEPHIR_REFACTOR_002 F02.
+    """
     if not receipt:
         return "missing-receipt"
     identity = str(receipt.get("compiler_identity") or "")
@@ -344,6 +392,12 @@ def receipt_problem(receipt, toolchain=TOOLCHAIN):
     emitted = receipt.get("records_emitted")
     if type(emitted) is not int or emitted <= 0:
         return "empty-export"
+    if module is not None:
+        from .export_provenance import validate_receipt
+        check = validate_receipt(receipt, module=module, artifact=artifact,
+                                 proof_policy=proof_policy)
+        if check.problems:
+            return "invalid-provenance: " + check.problems[0]
     return None
 
 

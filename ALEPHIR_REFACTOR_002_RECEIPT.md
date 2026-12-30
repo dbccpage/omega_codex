@@ -145,3 +145,38 @@ Not covered (OPEN): external math (`fm/lean/External`, Mathlib-based; this lakef
 - JSON depth: decide a bounded iterative parser or a DAG wire form before raising the 2048 limit.
 - `check_index_coverage`, ingest accounting and the other TARGET 003 defects are untouched.
 - Native exporter throughput is now dominated by import (≈100 ms per batch) and proof JSON size (759 MB for 201 modules); batching and a DAG encoding are the levers.
+
+## Adversarial repair (external review of `649a835a56c2da91feff55870d2a80517797013f`)
+
+Each finding: reproduced on the reviewed head (CHECKED, old code from `git archive 649a835a`, run against receipts and records of the rebuilt native exporter), smallest repair, negative control, regression test. Exporter after repair: `ExportIR.lean` sha256 `2c87a395…48cb1`, built `aleph-export-ir` sha256 `46b30ba9…4cdd3`.
+
+| Finding | Before (reviewed head) | After | Regression tests |
+|---|---|---|---|
+| F01 archive | `pack_records` on real `ExpV2Attrs` v2 records wrote rows that were neither v1 nor valid v2; `unpack_records` raised `export-ir-v2 record missing [...]` | Three forms kept apart: export record (validated, `UnsupportedRecordAuthority` → `unsupported-record`), archive projection (`projection: aleph_ir.archive_projection/v1`, only projection keys, kind via `consumer_kind`), reconstructed record (= projection, never claims v2). Unknown marker, stray keys or wrong version → `corrupt-archive` | `test_archive_pack_unpack_verify_with_real_v2_records`, `test_archive_projects_public_stub_as_unresolved` |
+| F02 provenance | old `provenance_problems` and `receipt_problem` ACCEPTED: wrong `artifact_digest`; omitted existing `.olean.private`; loaded `.private` marked `read-failed`; forged `environment_authenticated: true`. Wrong path was refused only because the path did not exist (an identical copy elsewhere passed). `expr_dag` reuse keyed on the `.olean` digest only, so a changed private shard was reused | One validator, `export_provenance.validate_receipt`, used by `corpus_export`, `expr_dag` (consume + snapshot), `production_archive.receipt_problem` / `production_run`, `production_discovery` (via production_run), `wdp_reasoning`, `verify_replay` (env-query receipt). All five cases refused with a named problem. `environment_authenticated` is true in Lean only if `--hash-all-loaded` AND every shard hashed; Python accepts the claim only after recomputing every loaded module's shards. Inventory (partial) and authenticated levels are reported separately; ordinary runs do not rehash the environment. `expr_dag` keys on `artifact_set_digest` (all present shards). `--env-query` receipts now name the loaded `.olean` | `test_export_phase02_repair` F02 block (8 tests, incl. positive control and identical-bytes-elsewhere), `test_expr_dag` (added private-shard change), `test_export_receipt_contract`, `test_wdp_reasoning_e2e` |
+| F03 extraction mode | `production_discovery._export` ran `--module M FILE`: receipt `extraction_mode: scan`, census `not-collected-scan-mode`. Scan `localMap` let public stubs overwrite private info: `ExpV2Module.usesPub := pubThm` reported `direct_axiom_deps = [ExpV2Module.pubThm]` | `_export` runs `--pairs [--include-proofs] M FILE` (environment). Private shard wins in `localMap`; stubs with no private shard go to `unresolved_direct_deps` (status `module-local-stubs-unresolved`), never to `direct_axiom_deps`. New fixture theorem `usesPub` | `test_theorem_on_theorem_not_an_axiom_dependency_{scan,env}`, `test_scan_without_private_shard_never_claims_stub_as_axiom`, `test_production_discovery_uses_environment_mode` |
+| F04 replay | `_corroborate_export_census` returned silently for a missing record, a record with the wrong name, or a malformed record, while every proved row still carried the three-census `axiom_census_method`; the env-query receipt was never read | Three-census only with: exactly one validated receipt for `Checked.olean`, a record passing the v2 schema, the requested name, a collected census equal to the replay census. Otherwise the row says `axiom_census_level: two-census` with the reason; a v1 record from the explicit `export_ir_path` override is `two-census-phase01-legacy`. Disagreement or uncollected v2 census still raises (nothing recorded) | F04 block of `test_export_phase02_repair` (4 tests, 6 negative cases) |
+| F05 schema | Python accepted 17 of the 30 shared cases it should refuse (missing version on a v2 record, wrong types, unknown enums, broken cross-field rules); Rust defaulted a missing or non-integer `schema_version` (e.g. `"1.0"`) to v1 | Same contract in `export_ir_v2.check_record_schema` and new `src/alephir/src/domain/export_record.rs`, both tested on `tests/fixtures/export_ir_v2/schema_contract_cases.json` (30 cases: 4 accept, 26 refuse). Rust `corpus_ops` ingest calls it. The m1 CLI fixture that relied on `"1.0"` defaulting now uses `1` and asserts `"1.0"` is refused | `test_export_ir_v2_schema_contract`, Rust `shared_schema_contract_cases`, `export_ir_v2_stub_is_unresolved_and_unknown_version_refused`, `cli_ingest_and_query_roundtrip_via_sqlite_ffi` |
+
+### Tests after repair (CHECKED)
+
+| Command | Result |
+|---|---|
+| `python3 -m unittest tests.test_export_phase02_repair` | 17 OK |
+| `python3 -m unittest tests.test_export_ir_v2_phase02 tests.test_export_paths_phase02 tests.test_export_receipt_contract tests.test_expr_dag tests.test_wdp_reasoning_e2e tests.test_export_phase02_repair tests.test_export_ir_v2_schema_contract` | 115 OK |
+| `python3 -m unittest discover -s tests -t .` (omega_engine/alephir) | 735 run; failures 3, errors 5, skipped 7, expected failure 1: the same 8 baseline tests as before the repair, no new failure |
+| `cargo test --release` (src/alephir) | 64 passed (50 lib + 2 + 3 + 5 + 4) |
+| `lake build aleph-export-ir` (fm/lean) | success |
+
+### CI baseline (CHECKED)
+
+`python3 fm/lean/Aleph/check_import_boundary.py` exits 1 on the base `8d9edde4` and on the reviewed head `649a835a` with byte-identical output (14,437 lines; "Checked 3284 Aleph sources, 322 local dependencies and 818 numbered files"; "1332 unavailable imports"), the same summary lines as the failing CI job 162945509480 in run 52653886872. This PR changes no file under `fm/lean/Aleph`. The Route failure is pre-existing; nothing in CI or the corpus was changed to hide it.
+
+### Remaining unverified (OPEN)
+
+- The interpreted path for 4.33/4.36 packages still goes through the same validator, but no 4.33/4.36 toolchain is on this machine; untested.
+- `environment_authenticated: true` with a real unreadable shard was not reproduced live (root can read every file here); the Lean rule is tested only through the Python-side forged receipts.
+- `verify_replay` F04 is covered by unit tests on `_corroborate_export_census` with real records; a full `verify_pairs` replay producing a three-census row was not re-run here.
+- The 201-module corpus run was not repeated after the scan-census change (environment-mode records are unchanged by it).
+- Bytes can still change between validation and use (time-of-check); stated, not solved.
+- Windows: still not live-tested.

@@ -191,7 +191,9 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
                 text, receipt, export_error = _export(
                     module_root_path, exporter, module, olean, jsonl_path, export_log, env, False)
                 proof_policy = "omitted"
-            problem = receipt_problem(receipt) if text is not None else "export-failed"
+            problem = (receipt_problem(receipt, module=module, artifact=olean,
+                                       proof_policy=proof_policy)
+                       if text is not None else "export-failed")
             if text is None or problem:
                 failed.add(module)
                 state["modules"][module] = {

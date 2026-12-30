@@ -19,7 +19,9 @@ from ..domain import schemas as _schemas
 
 
 from .verify_common import REPLAY_LEAN_OPTIONS, STANDARD_AXIOM_POLICY, STANDARD_AXIOM_POLICY_NAME, CHECK_KINDS, CandidatePair, CleanRecompileFailure, ENV_FINGERPRINT_KIND, ENV_PROVENANCE_BINDING_USE, LeanEnv, NAMESPACE, VerifyResult, _BUDGET_NOTE, _FORBIDDEN_TOKENS, _ISOLATED_NOTE, _NAME_RE, _NEVER_REPLAYED_NOTE, _SCOPE_RANK, _TIMEOUT_NOTE
-from ..domain.export_ir_v2 import UnsupportedRecordAuthority, record_version, transitive_axioms
+from ..domain.export_ir_v2 import UnsupportedRecordAuthority, check_record_schema, record_version, transitive_axioms
+from ..domain.export_receipt import parse_export_receipts
+from .export_provenance import validate_receipt
 from .export_ir_exe import EXPORT_IR_LEAN, ExporterUnavailable, exporter_command, native_toolchain
 from .verify_elaborated import classify_elaborated_contract
 from .verify_env import _run_lean, compute_env_digest, toolchain_string
@@ -232,14 +234,43 @@ def unauthorized_axioms(axioms, policy=STANDARD_AXIOM_POLICY):
     return [a for a in axioms if a not in policy]
 
 
-def _corroborate_export_census(attempt, record):
-    """Third census (ALEPHIR_REFACTOR_002): the export record's collected
-    transitive axioms must equal the replay census already recorded on
-    `attempt`.  A v1 record (old exporter via `export_ir_path`) carries no
-    census and is skipped; a v2 record whose census is not collected, or that
-    disagrees, raises: nothing is recorded."""
-    if record is None or record_version(record) < 2:
-        return
+THREE_CENSUS = "three-census"          # textual + structured + export-ir-v2
+TWO_CENSUS = "two-census"              # textual + structured only
+LEGACY_TWO_CENSUS = "two-census-phase01-legacy"  # v1 exporter override
+
+
+def _corroborate_export_census(attempt, record, evidence=None):
+    """Third census (ALEPHIR_REFACTOR_002 F04).
+
+    Sets ``attempt["census_level"]`` and ``attempt["census_detail"]``.  The
+    three-census level needs all of: a validated export receipt
+    (``evidence["receipt_ok"]``), a record that passes the export-ir-v2
+    schema check, the requested declaration's name, and a collected
+    transitive census equal to the replay census.  A disagreement raises
+    (nothing is recorded).  Anything missing or malformed leaves the attempt
+    at two censuses, said so; a v1 record from the explicit legacy override
+    is labelled Phase 01 legacy, never upgraded.
+    """
+    evidence = evidence or {}
+    name = f"{NAMESPACE}.{attempt['theorem']}"
+    def two(reason, level=TWO_CENSUS):
+        attempt["census_level"] = level
+        attempt["census_detail"] = reason
+    if record is None:
+        return two("no export record for the theorem")
+    try:
+        version = record_version(record)
+        check_record_schema(record)
+    except UnsupportedRecordAuthority as exc:
+        return two(f"export record malformed: {exc}")
+    if version < 2:
+        return two("export record is v1 (no census)",
+                   LEGACY_TWO_CENSUS if evidence.get("legacy") else TWO_CENSUS)
+    if record.get("name") != name:
+        return two(f"export record names {record.get('name')!r}, not {name!r}")
+    if evidence.get("receipt_ok") is not True:
+        return two("export receipt not validated: "
+                   + "; ".join(evidence.get("problems") or ["missing"])[:300])
     try:
         exported = transitive_axioms(record)
     except UnsupportedRecordAuthority as exc:
@@ -250,6 +281,8 @@ def _corroborate_export_census(attempt, record):
             f"axiom census disagreement for {attempt['theorem']}: replay "
             f"{sorted(attempt['axioms'])} vs export {sorted(exported)}; "
             "nothing recorded")
+    attempt["census_level"] = THREE_CENSUS
+    attempt["census_detail"] = ""
 
 
 def _exporter_for(env):
@@ -296,7 +329,7 @@ def _export_elaborated(env, workdir, names):
     """
     exporter, why = _exporter_for(env)
     if exporter is None:
-        return {}, "unavailable", why
+        return {}, "unavailable", why, {}
     lean_bin = env.resolved_lean()
     sub_env = env.subprocess_env()
     lean_path = [str(Path(workdir).resolve())] \
@@ -316,13 +349,13 @@ def _export_elaborated(env, workdir, names):
                               stderr=subprocess.PIPE, text=True,
                               timeout=env.timeout)
     except (OSError, subprocess.TimeoutExpired) as exc:
-        return {}, "failed", f"elaborated export did not run: {exc}"
+        return {}, "failed", f"elaborated export did not run: {exc}", {}
     (Path(workdir) / "elaborated_export.jsonl").write_text(proc.stdout)
     (Path(workdir) / "elaborated_export.log").write_text(proc.stderr)
     if proc.returncode != 0:
         return {}, "failed", ("elaborated export exited "
                               f"{proc.returncode}: "
-                              f"{(proc.stderr or proc.stdout)[:500]}")
+                              f"{(proc.stderr or proc.stdout)[:500]}"), {}
     records = {}
     try:
         for line in proc.stdout.splitlines():
@@ -332,10 +365,21 @@ def _export_elaborated(env, workdir, names):
             records[row["requested_name"]] = \
                 row["record"] if row.get("found") else None
     except (ValueError, KeyError, TypeError) as exc:
-        return {}, "failed", f"elaborated export output unparseable: {exc}"
+        return {}, "failed", f"elaborated export output unparseable: {exc}", {}
     for name in names:
         records.setdefault(name, None)
-    return records, "ok", ""
+    # F04: the receipt on stderr is validated (artifact digest of the
+    # Checked.olean actually loaded, shards hashed) before any third census.
+    evidence = {"legacy": env.export_ir_path is not None}
+    receipts = parse_export_receipts(proc.stderr)
+    if len(receipts) != 1:
+        evidence.update(receipt_ok=False,
+                        problems=[f"expected one export receipt, got {len(receipts)}"])
+    else:
+        check = validate_receipt(receipts[0], module="Checked",
+                                 artifact=Path(workdir).resolve() / "Checked.olean")
+        evidence.update(receipt_ok=check.ok, problems=check.problems)
+    return records, "ok", "", evidence
 
 
 def _verify_pairs_once(pairs, env=None, out_path=None):
@@ -483,8 +527,8 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
                          pair.left, pair.right):
                 if name not in names:
                     names.append(name)
-        records, export_status, export_detail = _export_elaborated(
-            env, workdir, names)
+        records, export_status, export_detail, export_evidence = \
+            _export_elaborated(env, workdir, names)
         for attempt in proved:
             pair = pairs[attempt["pair_idx"]]
             attempt["verdict"] = classify_elaborated_contract(
@@ -495,7 +539,7 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
                 export_detail=export_detail
                 if export_status != "ok" else "")
             check_record = records.get(f"{NAMESPACE}.{attempt['theorem']}")
-            _corroborate_export_census(attempt, check_record)
+            _corroborate_export_census(attempt, check_record, export_evidence)
             if check_record is not None:
                 attempt["verdict"].proposition_tree = \
                     check_record.get("type_tree")
@@ -615,6 +659,11 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
             "axioms": axioms,
             "axiom_policy": STANDARD_AXIOM_POLICY_NAME,
             "axiom_census_method": AXIOM_CENSUS_METHOD if shown else None,
+            # which censuses actually ran for the shown attempt (F04)
+            "axiom_census_level": (shown.get("census_level", TWO_CENSUS)
+                                   if shown else None),
+            "axiom_census_level_detail": (shown.get("census_detail", "")
+                                          if shown else None),
             "toolchain": toolchain,
             "env_digest": env_digest,
             # partial fingerprint labelling: env_digest must not be used

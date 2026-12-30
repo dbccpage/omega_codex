@@ -37,31 +37,101 @@ TRANSITIVE_STATUSES = ("collected", "incomplete-missing-constants",
                        "not-collected-scan-mode")
 
 
+KINDS = ("def", "theorem", "axiom", "opaque", "inductive", "ctor", "recursor", "quot")
+DEPS_VALUE_STATUSES = ("complete", "not-applicable", "unavailable")
+SAFETIES = ("safe", "unsafe", "partial")
+# field -> allowed JSON types ("null" allows None); shared with Rust
+# (src/alephir/src/domain/export_record.rs) via
+# tests/fixtures/export_ir_v2/schema_contract_cases.json.
+V2_FIELD_TYPES = {
+    "schema": ("str",), "module": ("str",), "source_file": ("str",),
+    "name": ("str",), "kind": ("str",), "kind_status": ("str",),
+    "body_status": ("str",), "deps_value_status": ("str",), "safety": ("str",),
+    "is_private_name": ("bool",), "is_unsafe": ("bool",),
+    "level_params": ("list",), "type_binders": ("list",), "body_binders": ("list",),
+    "deps_type": ("list",), "deps_body": ("list",), "deps_value": ("list",),
+    "deps_rules": ("list",), "deps_direct": ("list",), "type_tree": ("list",),
+    "body_tree": ("list", "null"), "mutual_group": ("list", "null"),
+    "reducibility_hints": ("dict", "null"), "axiom_census": ("dict",),
+    "attributes": ("dict",), "tree_stats": ("dict",), "extra": ("dict",),
+}
+_PY_TYPES = {"str": str, "bool": bool, "list": list, "dict": dict}
+
+
 class UnsupportedRecordAuthority(ValueError):
     """The record does not carry the authority the consumer asked for."""
 
 
+def _looks_v2(record: dict) -> bool:
+    return "schema" in record or "kind_status" in record or "axiom_census" in record
+
+
 def record_version(record: dict) -> int:
-    version = record.get("schema_version", 1)
+    """`schema_version`; a record with no version is v1 only when it carries
+    no v2 field.  A non-integer (including a boolean) is refused, never
+    defaulted (F05)."""
+    if "schema_version" not in record:
+        if _looks_v2(record):
+            raise UnsupportedRecordAuthority("export-ir-v2 shaped record has no schema_version")
+        return 1
+    version = record["schema_version"]
     if type(version) is not int:
         raise UnsupportedRecordAuthority(f"schema_version is not an integer: {version!r}")
     return version
 
 
+def _type_ok(value, allowed) -> bool:
+    if value is None:
+        return "null" in allowed
+    return any(type(value) is _PY_TYPES[t] for t in allowed if t != "null")
+
+
+def _check_v2(record: dict) -> None:
+    missing = [f for f in V2_REQUIRED_FIELDS if f not in record]
+    if missing:
+        raise UnsupportedRecordAuthority(f"export-ir-v2 record missing {missing}")
+    for f, allowed in V2_FIELD_TYPES.items():
+        if not _type_ok(record[f], allowed):
+            raise UnsupportedRecordAuthority(f"export-ir-v2 field {f} has wrong type")
+    if record["schema"] != RECORD_SCHEMA:
+        raise UnsupportedRecordAuthority(f"schema {record['schema']!r} is not {RECORD_SCHEMA}")
+    for f, allowed in (("kind", KINDS), ("kind_status", KIND_STATUSES),
+                       ("body_status", BODY_STATUSES),
+                       ("deps_value_status", DEPS_VALUE_STATUSES), ("safety", SAFETIES)):
+        if record[f] not in allowed:
+            raise UnsupportedRecordAuthority(f"unknown {f} {record[f]!r}")
+    if (record["body_tree"] is not None) != (record["body_status"] == "extracted"):
+        raise UnsupportedRecordAuthority("body_tree present iff body_status is extracted")
+    if record["kind_status"] == "public-stub-unresolved" and (
+            record["kind"] != "axiom" or record["body_status"] != "unavailable"):
+        raise UnsupportedRecordAuthority("public stub must be an axiomInfo with body unavailable")
+    if record["is_unsafe"] != (record["safety"] == "unsafe"):
+        raise UnsupportedRecordAuthority("is_unsafe disagrees with safety")
+    census = record["axiom_census"]
+    status = census.get("transitive_status")
+    if status not in TRANSITIVE_STATUSES:
+        raise UnsupportedRecordAuthority(f"unknown transitive_status {status!r}")
+    axioms = census.get("transitive_axioms")
+    if status == "collected":
+        if type(axioms) is not list or not all(type(a) is str for a in axioms):
+            raise UnsupportedRecordAuthority("collected census without a list of names")
+    elif status == "not-collected-scan-mode" and axioms is not None:
+        raise UnsupportedRecordAuthority("scan-mode census carries transitive_axioms")
+
+
 def check_record_schema(record: dict) -> int:
     """Version of `record`; refuses versions this code does not know and v2
-    records missing required fields."""
+    records that break the shared contract (fields, types, enums,
+    cross-field rules)."""
+    if not isinstance(record, dict):
+        raise UnsupportedRecordAuthority("export record is not an object")
     version = record_version(record)
     if version not in SUPPORTED_RECORD_VERSIONS:
         raise UnsupportedRecordAuthority(
             f"export record schema_version {version} is not supported "
             f"(supported: {SUPPORTED_RECORD_VERSIONS})")
     if version == 2:
-        missing = [f for f in V2_REQUIRED_FIELDS if f not in record]
-        if missing:
-            raise UnsupportedRecordAuthority(f"export-ir-v2 record missing {missing}")
-        if record["kind_status"] not in KIND_STATUSES:
-            raise UnsupportedRecordAuthority(f"unknown kind_status {record['kind_status']!r}")
+        _check_v2(record)
     return version
 
 

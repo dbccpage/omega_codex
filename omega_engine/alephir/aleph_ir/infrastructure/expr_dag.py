@@ -14,6 +14,7 @@ import tempfile
 
 from ..infrastructure.corpus import wire
 from ..domain.export_receipt import SCHEMA as EXPORT_RECEIPT_SCHEMA, parse_export_receipts
+from ..infrastructure.export_provenance import artifact_set_digest, validate_receipt
 from ..domain.module_identity import module_of
 from ..domain.ir import CHILD_POS
 from ..infrastructure.expr_dag_codec import pack, unpack
@@ -238,7 +239,8 @@ def batches(root, scan, size):
             if group and (len(group) == size or chars + width > 14000):
                 yield group
                 group, chars = [], 0
-            group.append((module, path, sha(path)))
+            # all present shards: a changed .olean.server/.private is a change
+            group.append((module, path, artifact_set_digest(path)))
             chars += width
     if group:
         yield group
@@ -256,10 +258,13 @@ def consume(archive, group, stream, receipts, compiler, proofs):
                                 truncation=False, filtering_policy="skip-internal-and-private",
                                 proof_body_policy="included" if proofs else "omitted")
                 n = receipt.get("records_emitted")
+                check = validate_receipt(receipt, module=module, artifact=path,
+                                         proof_policy="included" if proofs else "omitted")
                 if (any(wire(receipt.get(k)) != wire(v) for k, v in expected.items())
-                        or type(n) is not int or n < 0 or digest != sha(path)
-                        or receipt.get("artifact_digest") != digest):
-                    raise ValueError(f"incompatible or changed artifact: {module}")
+                        or type(n) is not int or n < 0
+                        or digest != artifact_set_digest(path) or check.problems):
+                    raise ValueError(f"incompatible or changed artifact: {module}: "
+                                     f"{'; '.join(check.problems[:3])}")
                 db.execute("INSERT INTO artifact VALUES(?,?,?)", (module, digest, wire(receipt)))
                 for _ in range(n):
                     record = json.loads(stream.readline())

@@ -13,4 +13,7 @@ end
 namespace ExpV2Module
 private theorem privThm : 3 = 3 := rfl
 public theorem usesPriv : 3 = 3 := privThm
+-- a theorem that depends on another theorem of this module: `pubThm` is an
+-- `axiomInfo` stub in the public shard and must never be reported as an axiom
+public theorem usesPub : 2 + 2 = 4 := pubThm
 end ExpV2Module

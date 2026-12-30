@@ -325,6 +325,49 @@ class Phase02Fixtures(unittest.TestCase):
         self.assertIn("environment_error", receipts[0])
         self.assertTrue(recs)
 
+    # -- F01: archive projection round trip -----------------------------------
+    def test_archive_pack_unpack_verify_with_real_v2_records(self):
+        from aleph_ir.infrastructure import production_archive as pa
+        recs, _ = self.env_export("ExpV2Attrs", "--include-proofs", "--include-internal")
+        archive, _account, _blob = pa.pack_records(recs)
+        unpacked = pa.unpack_records(archive)
+        self.assertEqual(len(unpacked), len(recs))
+        self.assertTrue(all(r["projection"] == pa.ARCHIVE_PROJECTION for r in unpacked))
+        self.assertEqual([r["name"] for r in unpacked], [r["name"] for r in recs])
+        # a projection is not an export record and is never read as one
+        with self.assertRaises(v2.UnsupportedRecordAuthority):
+            v2.check_record_schema(unpacked[0])
+        with tempfile.TemporaryDirectory() as d:
+            apath, rpath = Path(d) / "a.json", Path(d) / "ref.jsonl"
+            apath.write_text(json.dumps(archive))
+            rpath.write_text("".join(json.dumps(r) + "\n" for r in recs))
+            report = pa.verify_archive(apath, rpath)
+            self.assertTrue(report["ok"], report)
+            self.assertTrue(report["record_reconstruction"])
+            # negative control: one changed declaration in the archive
+            bad = json.loads(json.dumps(archive))
+            target = next(dc for dc in bad["declarations"] if dc.get("kind") == "theorem")
+            target["kind"] = "def"
+            apath.write_text(json.dumps(bad))
+            report = pa.verify_archive(apath, rpath)
+            self.assertFalse(report["ok"])
+            self.assertIn("record-mismatch", report["reasons"])
+            # negative control: a projection claiming another schema version
+            bad = json.loads(json.dumps(archive))
+            bad["declarations"][0]["schema_version"] = 3
+            apath.write_text(json.dumps(bad))
+            self.assertFalse(pa.verify_archive(apath, rpath)["ok"])
+
+    def test_archive_projects_public_stub_as_unresolved(self):
+        from aleph_ir.infrastructure import production_archive as pa
+        with tempfile.TemporaryDirectory() as d:
+            for suffix in (".olean", ".olean.server"):
+                shutil.copy(self.olean("ExpV2Module") + suffix[len(".olean"):], Path(d) / f"ExpV2Module{suffix}")
+            rc, recs, _, err = run_export(["--pairs", "--scan-only", "ExpV2Module", str(Path(d) / "ExpV2Module.olean")])
+        self.assertEqual(rc, 0, err)
+        proj = {r["name"]: r for r in pa.unpack_records(pa.pack_records(recs)[0])}
+        self.assertEqual(proj["ExpV2Module.pubThm"]["kind"], "unresolved")
+
     # -- native vs interpreted -------------------------------------------------
     def test_interpreted_parity(self):
         cmd = export_ir_exe.exporter_command(interpreted=True, lean_bin=LEAN)
@@ -342,12 +385,11 @@ class ConsumerRefusal(unittest.TestCase):
     """Pure checks: consumers refuse authority a record does not carry."""
 
     def base(self, **kw):
-        rec = {f: None for f in v2.V2_REQUIRED_FIELDS}
-        rec.update(schema_version=2, schema="export-ir-v2", module="M", source_file="M.olean",
-                   name="M.x", kind="axiom", kind_status="extracted", level_params=[],
-                   type_tree=["sort", ["0"]], body_status="not-applicable", type_binders=[],
-                   body_binders=[], deps_type=[], deps_body=[], deps_value=[], deps_rules=[],
-                   deps_direct=[], extra={}, is_private_name=False)
+        # a complete, valid v2 axiom record (shared contract fixture), then overrides
+        cases = json.loads((FIXTURES / "schema_contract_cases.json").read_text(encoding="utf-8"))
+        rec = dict(cases["bases"]["stub"], module="M", source_file="M.olean", name="M.x",
+                   kind_status="extracted", body_status="not-applicable",
+                   deps_value_status="not-applicable")
         rec.update(kw)
         return rec
 
@@ -387,7 +429,9 @@ class ConsumerRefusal(unittest.TestCase):
 
     def test_schema_normalizer_marks_stub_unresolved(self):
         from aleph_ir.domain.schemas import normalize_declaration_row
-        row = normalize_declaration_row(self.base(kind_status="public-stub-unresolved"))
+        row = normalize_declaration_row(self.base(kind_status="public-stub-unresolved",
+                                                  body_status="unavailable",
+                                                  deps_value_status="unavailable"))
         self.assertEqual(row["kind"], "unresolved")
 
 
