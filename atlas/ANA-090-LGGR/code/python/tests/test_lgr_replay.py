@@ -5,7 +5,7 @@ never approximate equality. Pure standard library (unittest); also runnable
 by pytest.
 
 Run from the deposit root:
-    python -m unittest discover -s code -p "test_lgr_replay.py"
+    python -m unittest discover -s code/python/tests -p "test_lgr_replay.py"
 
 AuthorityEffect: None.
 """

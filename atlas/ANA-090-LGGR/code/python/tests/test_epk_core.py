@@ -3,7 +3,7 @@
 Verifies exact mathematical identities, Phone Test metrics, kernel composition,
 G1-G3 boundary conditions, proposal weighting, and reliability models.
 
-Target: >=95% coverage across code/epk_core.py with genuine assertions.
+Target: >=95% coverage across code/python/epk_core.py with genuine assertions.
 AuthorityEffect: None.
 Anchoring: sealed-derivation-v1 (3100c4e).
 """

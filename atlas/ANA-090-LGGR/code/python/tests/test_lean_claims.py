@@ -4,7 +4,7 @@ from pathlib import Path
 import re
 import subprocess
 
-PAPER_ROOT = Path(__file__).resolve().parents[2]
+PAPER_ROOT = Path(__file__).resolve().parents[3]
 LEAN_ROOT = PAPER_ROOT / "lean4"
 SOURCE = LEAN_ROOT / "LGGR" / "DescentAndTransport.lean"
 
@@ -32,7 +32,7 @@ def test_all_documented_lean_handles_exist_in_public_core() -> None:
 
 def test_current_surface_does_not_import_legacy_omnibus() -> None:
     active = (
-        (PAPER_ROOT / "code" / "epk_gtla_overlay_core.py").read_text(encoding="utf-8")
+        (PAPER_ROOT / "code" / "python" / "epk_gtla_overlay_core.py").read_text(encoding="utf-8")
         + SOURCE.read_text(encoding="utf-8")
     )
     assert "CleanLocusGates" not in active
