@@ -50,7 +50,7 @@ def reachOp (s : Set X) : Set X := g.target ∪ g.cpre s
 
 def win : ℕ → Set X
   | 0 => g.target
-  | n + 1 => g.win n ∪ g.cpre (g.win n)
+  | n + 1 => win n ∪ g.cpre (win n)
 
 def winning : Set X := {x | ∃ n, x ∈ g.win n}
 
@@ -131,7 +131,7 @@ theorem win_subset_reachOp_current (n : ℕ) :
         rcases hreach with ht | hcprev
         · exact Or.inl ht
         · exact Or.inr (g.cpre_mono (g.win_succ_subset_from n) hcprev)
-      · exact Or.inr hc
+      · exact Or.inr (g.cpre_mono (g.win_succ_subset_from n) hc)
 
 theorem win_succ_eq_reachOp (n : ℕ) :
     g.win (n + 1) = g.reachOp (g.win n) := by
@@ -195,8 +195,7 @@ theorem winning_is_least_fixed_point :
   refine ⟨g.winning_fixed, ?_⟩
   intro s hs
   apply g.winning_subset_of_prefixed
-  rw [hs]
-  exact Set.Subset.rfl
+  exact hs.subset
 
 theorem exists_stable_layer [Fintype X] [Fintype A] :
     ∃ n, g.win (n + 1) = g.win n := by
@@ -235,7 +234,6 @@ theorem stable_layer_eq_winning {k : ℕ}
     (hk : g.win (k + 1) = g.win k) : g.win k = g.winning := by
   have hpref : g.reachOp (g.win k) ⊆ g.win k := by
     rw [← g.win_succ_eq_reachOp k, hk]
-    exact Set.Subset.rfl
   apply Set.Subset.antisymm
   · exact g.win_subset_winning k
   · exact g.winning_subset_of_prefixed hpref
@@ -340,7 +338,9 @@ theorem exists_rank_decreasing_action {x : X} (hx : x ∈ g.winning)
   have hmin := g.mem_win_rank hx
   cases hr : g.rank x with
   | zero =>
-      have htarget : x ∈ g.target := by simpa [hr] using hmin
+      have htarget : x ∈ g.target := by
+        rw [hr] at hmin
+        exact hmin
       exact (ht htarget).elim
   | succ k =>
       have hcurrent : x ∈ g.win (k + 1) := by simpa [hr] using hmin
@@ -353,7 +353,6 @@ theorem exists_rank_decreasing_action {x : X} (hx : x ∈ g.winning)
         intro y hy
         have hyk : y ∈ g.win k := hall y hy
         refine ⟨⟨k, hyk⟩, ?_⟩
-        rw [hr]
         exact Nat.lt_succ_of_le (g.rank_le_of_mem_win hyk)
 
 noncomputable def memoryless (x : X) : Option A := by
@@ -585,7 +584,7 @@ theorem win_mono_adds_actions {B : Type w} {h : Arena X B}
 theorem winning_mono_adds_actions {B : Type w} {h : Arena X B}
     (e : AddsActions g h) : g.winning ⊆ h.winning := by
   rintro x ⟨n, hx⟩
-  exact ⟨n, h.win_mono_adds_actions e n hx⟩
+  exact ⟨n, g.win_mono_adds_actions e n hx⟩
 
 theorem cpre_subset_restricts_outcomes {h : Arena X A}
     (r : RestrictsOutcomes g h) (s : Set X) :
@@ -622,7 +621,7 @@ theorem win_mono_restricts_outcomes {h : Arena X A}
 theorem winning_mono_restricts_outcomes {h : Arena X A}
     (r : RestrictsOutcomes g h) : g.winning ⊆ h.winning := by
   rintro x ⟨n, hx⟩
-  exact ⟨n, h.win_mono_restricts_outcomes r n hx⟩
+  exact ⟨n, g.win_mono_restricts_outcomes r n hx⟩
 
 end Arena
 
@@ -662,7 +661,7 @@ theorem old_outcomes_included_in_expanded :
     ∀ x a, simpleOld.outcomes x a ⊆ simpleExpanded.outcomes x a := by
   intro x a y hy
   simp [simpleOld] at hy
-  rcases Finset.mem_singleton.mp hy with rfl
+  subst hy
   by_cases hx : x = false <;> simp [simpleExpanded, expandedOutcomes, hx]
 
 theorem simpleOld_false_wins : (false : Bool) ∈ simpleOld.win 1 := by
@@ -671,7 +670,10 @@ theorem simpleOld_false_wins : (false : Bool) ∈ simpleOld.win 1 := by
   change false ∈ simpleOld.safe ∧
     ∃ a, simpleOld.Good false a (simpleOld.win 0)
   refine ⟨by simp [simpleOld], (), ?_⟩
-  simp [Arena.Good, simpleOld]
+  refine ⟨trivial, ⟨true, by simp [simpleOld]⟩, fun y hy => ?_⟩
+  have hy' : y = true := by simpa [simpleOld] using hy
+  subst hy'
+  exact rfl
 
 theorem simpleExpanded_false_is_losing :
     (false : Bool) ∉ simpleExpanded.winning := by
@@ -712,7 +714,7 @@ theorem simpleExpanded_has_existential_path :
   right
   refine ⟨by simp [simpleExpanded], (), ?_⟩
   refine ⟨by simp [simpleExpanded], true, ?_, ?_⟩
-  · simp [simpleExpanded]
+  · simp [simpleExpanded, expandedOutcomes]
   · simp [ExistsPathWithin, simpleExpanded, expandedOutcomes]
 
 theorem simpleExpanded_no_guaranteeing_strategy :

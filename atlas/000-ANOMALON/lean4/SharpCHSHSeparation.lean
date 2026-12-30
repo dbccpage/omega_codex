@@ -103,7 +103,6 @@ theorem tvAt_le_maxTV (P Q : Behavior K) (x y : Bool) : tvAt P Q x y ≤ maxTV P
 theorem maxTV_le_iff (P Q : Behavior K) (d : K) :
     maxTV P Q ≤ d ↔ ∀ x y : Bool, tvAt P Q x y ≤ d := by
   simp only [maxTV, max_le_iff, Bool.forall_bool]
-  tauto
 
 theorem maxTV_nonneg (P Q : Behavior K) : 0 ≤ maxTV P Q :=
   le_trans (tvAt_nonneg P Q false false) (tvAt_le_maxTV P Q false false)
@@ -126,18 +125,18 @@ theorem detBehavior_isBehavior (s : DetStrat) : IsBehavior (detBehavior (K := K)
   refine ⟨fun x y a b => by dsimp [detBehavior]; split_ifs <;> norm_num, fun x y => ?_⟩
   rcases s with ⟨a0, a1, b0, b1⟩
   cases x <;> cases y <;> cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;>
-    simp [detBehavior, aliceOut, bobOut, Fintype.sum_bool]
+    (simp only [Fintype.sum_bool] <;> simp [detBehavior, aliceOut, bobOut])
 
 theorem detBehavior_isNoSignaling (s : DetStrat) : IsNoSignaling (detBehavior (K := K) s) := by
   constructor
   · intro x y₁ y₂ a
     rcases s with ⟨a0, a1, b0, b1⟩
     cases x <;> cases y₁ <;> cases y₂ <;> cases a <;> cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;>
-      simp [detBehavior, aliceOut, bobOut, Fintype.sum_bool]
+      (simp only [Fintype.sum_bool] <;> simp [detBehavior, aliceOut, bobOut])
   · intro x₁ x₂ y b
     rcases s with ⟨a0, a1, b0, b1⟩
     cases x₁ <;> cases x₂ <;> cases y <;> cases b <;> cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;>
-      simp [detBehavior, aliceOut, bobOut, Fintype.sum_bool]
+      (simp only [Fintype.sum_bool] <;> simp [detBehavior, aliceOut, bobOut])
 
 theorem isLocalMixture_isBehavior {Q : Behavior K} (hQ : IsLocalMixture Q) : IsBehavior Q := by
   rcases hQ with ⟨w, hw, hsum, rfl⟩
@@ -197,10 +196,10 @@ theorem isLocalMixture_iff_isFactorizableLHV (Q : Behavior K) :
       fun i x a => if a = aliceOut (fin16EquivDetStrat i) x then 1 else 0,
       fun i y b => if b = bobOut (fin16EquivDetStrat i) y then 1 else 0,
       fun i => hw (fin16EquivDetStrat i), ?_,
-      fun _ _ _ => by split_ifs <;> norm_num,
-      fun i x => by cases aliceOut (fin16EquivDetStrat i) x <;> norm_num,
-      fun _ _ _ => by split_ifs <;> norm_num,
-      fun i y => by cases bobOut (fin16EquivDetStrat i) y <;> norm_num,
+      fun _ _ _ => by dsimp only; split_ifs <;> norm_num,
+      fun i x => by dsimp only; cases aliceOut (fin16EquivDetStrat i) x <;> simp,
+      fun _ _ _ => by dsimp only; split_ifs <;> norm_num,
+      fun i y => by dsimp only; cases bobOut (fin16EquivDetStrat i) y <;> simp,
       fun x y a b => ?_⟩
     · exact (Fintype.sum_equiv fin16EquivDetStrat _ w (fun _ => rfl)).trans hsum
     · unfold mixBehavior
@@ -269,9 +268,6 @@ theorem isLocalMixture_iff_isFactorizableLHV (Q : Behavior K) :
         (simp only [Fintype.sum_prod_type, Fintype.sum_bool, detBehavior, aliceOut, bobOut,
           ↓reduceIte, Bool.true_eq_false, Bool.false_eq_true, and_self, and_false, false_and,
           mul_one, mul_zero, add_zero, zero_add]
-         linear_combination
-           -(pA i false _ * pB i false _ * hA1 + pA i false _ * pB i false _ * hB1)
-           <|>
          (first
           | (calc pA i false false * pB i false false
                 = pA i false false * (pA i true false + pA i true true) *
@@ -357,9 +353,7 @@ theorem chshValue_eq_two_mul_chshWin_sub_four {P : Behavior K} (hP : IsBehavior 
       P true true true false + P true true true true = 1 := by
     have h := hP.2 true true; simp only [Fintype.sum_bool] at h; linarith
   unfold chshValue chshCorrelator chshWin chshWinAt
-  simp only [Fintype.sum_bool, chshPred, Bool.and_false, Bool.and_true, Bool.false_and,
-    Bool.bne_self_eq_false, bne, beq_self_eq_true, Bool.true_beq, Bool.false_beq,
-    Bool.not_false, Bool.not_true, ↓reduceIte, Bool.false_eq_true, add_zero, zero_add]
+  simp [chshPred, Fintype.sum_bool]
   linarith
 
 -- Every one of the 16 deterministic local vertices has `chshWin ∈ {1, 3}`.
@@ -367,12 +361,8 @@ theorem chshWin_detBehavior_eq_one_or_three (s : DetStrat) :
     chshWin (detBehavior (K := K) s) = 1 ∨ chshWin (detBehavior (K := K) s) = 3 := by
   rcases s with ⟨a0, a1, b0, b1⟩
   cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;>
-    (simp only [chshWin, chshWinAt, detBehavior, aliceOut, bobOut, chshPred,
-       Fintype.sum_bool, Bool.and_false, Bool.and_true, Bool.false_and,
-       bne, beq_self_eq_true, Bool.true_beq, Bool.false_beq, Bool.not_false, Bool.not_true,
-       Bool.false_eq_true, Bool.true_eq_false, ↓reduceIte, and_self, and_false, false_and,
-       add_zero, zero_add]
-     first | left; norm_num | right; norm_num)
+    (simp [chshPred, chshWin, chshWinAt, detBehavior, aliceOut, bobOut, Fintype.sum_bool]
+     try norm_num)
 
 theorem chshWin_mixBehavior (w : DetStrat → K) :
     chshWin (mixBehavior w) = ∑ s : DetStrat, w s * chshWin (detBehavior s) := by
@@ -441,9 +431,7 @@ theorem abs_chshWinAt_sub_le_tvAt {P Q : Behavior K} (hP : IsBehavior P) (hQ : I
   rw [htv]
   cases hx : x <;> cases hy : y
   · have hw : chshWinAt P false false - chshWinAt Q false false = d00 + d11 := by
-      unfold chshWinAt; simp only [Fintype.sum_bool, chshPred, Bool.and_false, bne,
-        Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true, ↓reduceIte,
-        Bool.false_eq_true, add_zero, zero_add]; dsimp only [d00, d11, hx, hy]; ring
+      unfold chshWinAt; simp [chshPred, Fintype.sum_bool]; simp only [d00, d11, hx, hy]; ring
     rw [hw]
     have h1 : |d00 + d11| ≤ |d00| + |d11| := abs_add_le d00 d11
     have h2 : |d00 + d11| ≤ |d01| + |d10| := by
@@ -451,9 +439,7 @@ theorem abs_chshWinAt_sub_le_tvAt {P Q : Behavior K} (hP : IsBehavior P) (hQ : I
       rw [heq, abs_neg]; exact abs_add_le d01 d10
     linarith
   · have hw : chshWinAt P false true - chshWinAt Q false true = d00 + d11 := by
-      unfold chshWinAt; simp only [Fintype.sum_bool, chshPred, Bool.false_and, bne,
-        Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true, ↓reduceIte,
-        Bool.false_eq_true, add_zero, zero_add]; dsimp only [d00, d11, hx, hy]; ring
+      unfold chshWinAt; simp [chshPred, Fintype.sum_bool]; simp only [d00, d11, hx, hy]; ring
     rw [hw]
     have h1 : |d00 + d11| ≤ |d00| + |d11| := abs_add_le d00 d11
     have h2 : |d00 + d11| ≤ |d01| + |d10| := by
@@ -461,9 +447,7 @@ theorem abs_chshWinAt_sub_le_tvAt {P Q : Behavior K} (hP : IsBehavior P) (hQ : I
       rw [heq, abs_neg]; exact abs_add_le d01 d10
     linarith
   · have hw : chshWinAt P true false - chshWinAt Q true false = d00 + d11 := by
-      unfold chshWinAt; simp only [Fintype.sum_bool, chshPred, Bool.and_false, bne,
-        Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true, ↓reduceIte,
-        Bool.false_eq_true, add_zero, zero_add]; dsimp only [d00, d11, hx, hy]; ring
+      unfold chshWinAt; simp [chshPred, Fintype.sum_bool]; simp only [d00, d11, hx, hy]; ring
     rw [hw]
     have h1 : |d00 + d11| ≤ |d00| + |d11| := abs_add_le d00 d11
     have h2 : |d00 + d11| ≤ |d01| + |d10| := by
@@ -471,9 +455,7 @@ theorem abs_chshWinAt_sub_le_tvAt {P Q : Behavior K} (hP : IsBehavior P) (hQ : I
       rw [heq, abs_neg]; exact abs_add_le d01 d10
     linarith
   · have hw : chshWinAt P true true - chshWinAt Q true true = d01 + d10 := by
-      unfold chshWinAt; simp only [Fintype.sum_bool, chshPred, Bool.and_true, bne,
-        Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true, ↓reduceIte,
-        Bool.false_eq_true, add_zero, zero_add]; dsimp only [d01, d10, hx, hy]; ring
+      unfold chshWinAt; simp [chshPred, Fintype.sum_bool]; simp only [d01, d10, hx, hy]; ring
     rw [hw]
     have h1 : |d01 + d10| ≤ |d01| + |d10| := abs_add_le d01 d10
     have h2 : |d01 + d10| ≤ |d00| + |d11| := by
@@ -581,33 +563,22 @@ theorem balancedChsh_isBehavior {p : Bool → Bool → K}
     · exact div_nonneg (hp x y).1 (by norm_num)
     · exact div_nonneg (by linarith [(hp x y).2]) (by norm_num)
   · cases x <;> cases y <;>
-      (simp only [balancedChsh, Fintype.sum_bool, chshPred, Bool.and_false, Bool.and_true,
-         Bool.false_and, bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true,
-         ↓reduceIte, Bool.false_eq_true]
-       ring)
+      (simp [chshPred, balancedChsh, Fintype.sum_bool] <;> ring)
 
 theorem balancedChsh_isNoSignaling (p : Bool → Bool → K) : IsNoSignaling (balancedChsh p) := by
   constructor
   · intro x y₁ y₂ a
     cases x <;> cases y₁ <;> cases y₂ <;> cases a <;>
-      (simp only [balancedChsh, Fintype.sum_bool, chshPred, Bool.and_false, Bool.and_true,
-         Bool.false_and, bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true,
-         ↓reduceIte, Bool.false_eq_true]
-       ring)
+      (simp [chshPred, balancedChsh, Fintype.sum_bool] <;> ring)
   · intro x₁ x₂ y b
     cases x₁ <;> cases x₂ <;> cases y <;> cases b <;>
-      (simp only [balancedChsh, Fintype.sum_bool, chshPred, Bool.and_false, Bool.and_true,
-         Bool.false_and, bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true,
-         ↓reduceIte, Bool.false_eq_true]
-       ring)
+      (simp [chshPred, balancedChsh, Fintype.sum_bool] <;> ring)
 
 theorem chshWin_balancedChsh (p : Bool → Bool → K) :
     chshWin (balancedChsh p) =
       p false false + p false true + p true false + p true true := by
   unfold chshWin chshWinAt balancedChsh
-  simp only [Fintype.sum_bool, chshPred, Bool.and_false, Bool.and_true, Bool.false_and,
-    bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true, ↓reduceIte,
-    Bool.false_eq_true, add_zero, zero_add]
+  simp [chshPred, Fintype.sum_bool]
   ring
 
 -- Explicit 8-vertex convex mixture attaining the exact CHSH lower bound for ANY `W(p) ≥ 3`.
@@ -655,12 +626,7 @@ theorem mixBehavior_optMixWeights_eq (p : Bool → Bool → K) :
     mixBehavior (optMixWeights p) = balancedChsh (fun x y => p x y - δ) := by
   funext x y a b
   cases x <;> cases y <;> cases a <;> cases b <;>
-    (simp only [mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type,
-       Fintype.sum_bool, optMixWeights, balancedChsh, chshPred, Bool.and_false, Bool.and_true,
-       Bool.false_and, bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true,
-       Bool.false_eq_true, Bool.true_eq_false, ↓reduceIte, and_self, and_false, false_and,
-       mul_one, mul_zero, zero_mul, add_zero, zero_add]
-     ring)
+    (simp [chshPred, mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, Fintype.sum_bool, optMixWeights, balancedChsh] <;> ring)
 
 -- Principal Theorem 2: Exact max-TV and avg-TV distance for ALL balanced CHSH tables with `W(p) ≥ 3`.
 theorem balancedChsh_sharp_separation {p : Bool → Bool → K}
@@ -685,14 +651,14 @@ theorem balancedChsh_sharp_separation {p : Bool → Bool → K}
   have htv : ∀ x y : Bool, tvAt P Q x y = δ := by
     intro x y
     rw [hQeq]
+    have habs : |δ / 2| = δ / 2 := abs_of_nonneg (by linarith)
+    have hpos : ∀ r : K, |r / 2 - (r - δ) / 2| = δ / 2 := fun r => by
+      rw [show r / 2 - (r - δ) / 2 = δ / 2 by ring, habs]
+    have hneg : ∀ r : K, |(1 - r) / 2 - (1 - (r - δ)) / 2| = δ / 2 := fun r => by
+      rw [show (1 - r) / 2 - (1 - (r - δ)) / 2 = -(δ / 2) by ring, abs_neg, habs]
     unfold tvAt P balancedChsh
     cases x <;> cases y <;>
-      (simp only [Fintype.sum_bool, chshPred, Bool.and_false, Bool.and_true, Bool.false_and,
-         bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true, ↓reduceIte,
-         Bool.false_eq_true]
-       have hpos : p _ _ / 2 - (p _ _ - δ) / 2 = δ / 2 := by ring
-       have hneg : (1 - p _ _) / 2 - (1 - (p _ _ - δ)) / 2 = -(δ / 2) := by ring
-       rw [hpos, hneg, abs_neg, abs_of_nonneg (by linarith : 0 ≤ δ / 2)]
+      (simp +decide only [Fintype.sum_bool, chshPred, ↓reduceIte, hpos, hneg]
        ring)
   have hmax : maxTV P Q = δ := by
     simp only [maxTV, htv, max_self]
@@ -726,12 +692,7 @@ theorem mixBehavior_antiMixWeights_eq (p : Bool → Bool → K) :
     mixBehavior (antiMixWeights p) = balancedChsh (fun x y => p x y + δ) := by
   funext x y a b
   cases x <;> cases y <;> cases a <;> cases b <;>
-    (simp only [mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type,
-       Fintype.sum_bool, antiMixWeights, balancedChsh, chshPred, Bool.and_false, Bool.and_true,
-       Bool.false_and, bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true,
-       Bool.false_eq_true, Bool.true_eq_false, ↓reduceIte, and_self, and_false, false_and,
-       mul_one, mul_zero, zero_mul, add_zero, zero_add]
-     ring)
+    (simp [chshPred, mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, Fintype.sum_bool, antiMixWeights, balancedChsh] <;> ring)
 
 theorem isoChsh_isLocalMixture_of_mem_Icc {p : K} (hlo : (1 : K) / 4 ≤ p) (hhi : p ≤ 3 / 4) :
     IsLocalMixture (isoChsh p) := by
@@ -778,9 +739,7 @@ def flipOutcomes (P : Behavior K) : Behavior K :=
 
 theorem flipOutcomes_chshWin (P : Behavior K) : chshWin (flipOutcomes P) = chshWin P := by
   unfold chshWin chshWinAt flipOutcomes
-  simp only [Fintype.sum_bool, chshPred, Bool.and_false, Bool.and_true, Bool.false_and,
-    bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true, ↓reduceIte,
-    Bool.false_eq_true, add_zero, zero_add]
+  simp [chshPred, Fintype.sum_bool]
   ring
 
 theorem flipOutcomes_maxTV (P Q : Behavior K) :
@@ -810,8 +769,9 @@ theorem flipOutcomes_isLocalMixture_iff (Q : Behavior K) :
     funext x y a b
     unfold flipOutcomes mixBehavior
     refine (Fintype.sum_equiv e _ _ (fun s => ?_)).symm
-    change w (flipS (flipS s)) * detBehavior (flipS s) x y a b = w s * detBehavior s x y (!a) (!b)
-    rw [hinv s, hdet]
+    change w (flipS s) * detBehavior s x y a b =
+      w (flipS s) * detBehavior (flipS s) x y (!a) (!b)
+    rw [hdet, Bool.not_not, Bool.not_not]
   exact ⟨fun h => by
     have h2 := hfwd _ h
     have hEq : flipOutcomes (flipOutcomes Q) = Q := by
@@ -842,7 +802,8 @@ theorem depolarizeStep_contracts_maxTV {Q P₁ P₂ : Behavior K} (h : Depolariz
   rw [htv]
   have hle : (1 - t) * tvAt P₁ Q x y ≤ 1 * tvAt P₁ Q x y :=
     mul_le_mul_of_nonneg_right (by linarith) (tvAt_nonneg P₁ Q x y)
-  simpa using le_trans hle (tvAt_le_maxTV P₁ Q x y)
+  rw [one_mul] at hle
+  exact le_trans hle (tvAt_le_maxTV P₁ Q x y)
 
 theorem depolarizeReachable_contracts_maxTV {Q P₁ P₂ : Behavior K}
     (h : Relation.ReflTransGen (DepolarizeStep Q) P₁ P₂) :
@@ -883,7 +844,7 @@ theorem rationalOptWeights_eq_optMixWeights :
     rationalOptWeights = optMixWeights (fun _ _ => (17 / 20 : ℚ)) := by
   funext ⟨a0, a1, b0, b1⟩
   cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;>
-    (dsimp only [rationalOptWeights, optMixWeights]; norm_num)
+    (dsimp only [rationalOptWeights, optMixWeights]; try norm_num)
 
 -- Principal Theorem 3: Sharp `1/10` separation for the rational CHSH table.
 theorem rationalChshTable_sharp_one_tenth :
@@ -947,28 +908,28 @@ def asymChshTable : Behavior ℚ :=
 -/
 
 -- Countermodel 1: CHSH bound alone does NOT certify locality or exact distance —
--- instantaneous signaling table has `chshWin = 2 ∈ [1, 3]` yet exact `maxTV = 1/2` from `L`!
+-- instantaneous signaling table has `chshWin = 3 ∈ [1, 3]` yet exact `maxTV = 1/2` from `L`!
 def signalingTable : Behavior ℚ :=
   fun _ y a b => if a = y ∧ b = false then 1 else 0
 
 theorem cm1_signaling_satisfies_chsh_yet_distance_half :
     IsBehavior signalingTable ∧
-    chshWin signalingTable = 2 ∧
+    chshWin signalingTable = 3 ∧
     (∀ Q : Behavior ℚ, IsLocalMixture Q → (1 / 2 : ℚ) ≤ maxTV signalingTable Q) ∧
     IsLeast { d : ℚ | ∃ Q : Behavior ℚ, IsLocalMixture Q ∧ maxTV signalingTable Q = d } (1 / 2) := by
   have hbeh : IsBehavior signalingTable := by
     refine ⟨fun x y a b => by dsimp [signalingTable]; split_ifs <;> norm_num, fun x y => ?_⟩
-    cases x <;> cases y <;> simp [signalingTable, Fintype.sum_bool]
-  have hwin : chshWin signalingTable = 2 := by
+    cases x <;> cases y <;> (simp only [Fintype.sum_bool] <;> simp [signalingTable])
+  have hwin : chshWin signalingTable = 3 := by
     unfold chshWin chshWinAt signalingTable
     simp [Fintype.sum_bool, chshPred]
-    norm_num
+    try norm_num
   have hlb : ∀ Q : Behavior ℚ, IsLocalMixture Q → (1 / 2 : ℚ) ≤ maxTV signalingTable Q := by
     intro Q hQ
     have h := signaling_alice_lower_bound hbeh hQ false false true false
     have hsig : |(∑ b : Bool, signalingTable false false false b) -
         (∑ b : Bool, signalingTable false true false b)| / 2 = (1 / 2 : ℚ) := by
-      simp [signalingTable, Fintype.sum_bool]
+      (simp only [Fintype.sum_bool] <;> simp [signalingTable])
     rwa [hsig] at h
   -- Attaining 50-50 local mixture of `(false, false, false, false)` and `(true, true, false, false)`.
   let w : DetStrat → ℚ := fun
@@ -1033,12 +994,8 @@ theorem cm2_nonunique_minimizers_and_feasibility_vs_minimality :
     have htv : ∀ x y : Bool, tvAt rationalChshTable Qalt x y = 1 / 10 := by
       intro x y
       cases x <;> cases y <;>
-        (simp only [tvAt, rationalChshTable, isoChsh, balancedChsh, chshPred, Qalt, mixBehavior,
-           detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, Fintype.sum_bool, altOptWeights,
-           Bool.and_false, Bool.and_true, Bool.false_and, bne, Bool.false_beq, Bool.true_beq,
-           Bool.not_false, Bool.not_true, Bool.false_eq_true, Bool.true_eq_false, ↓reduceIte,
-           and_self, and_false, false_and, mul_one, mul_zero, zero_mul, add_zero, zero_add]
-         norm_num)
+        (simp +decide [tvAt, chshPred, rationalChshTable, asymChshTable, asymChshProb, isoChsh, balancedChsh,
+            mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, altOptWeights, Qalt, Qunif] <;> norm_num)
     simp only [maxTV, htv, max_self]
   have hQunif_loc : IsLocalMixture Qunif :=
     isoChsh_isLocalMixture_of_mem_Icc (by norm_num) (by norm_num)
@@ -1046,11 +1003,8 @@ theorem cm2_nonunique_minimizers_and_feasibility_vs_minimality :
     have htv : ∀ x y : Bool, tvAt rationalChshTable Qunif x y = 7 / 20 := by
       intro x y
       cases x <;> cases y <;>
-        (simp only [tvAt, rationalChshTable, Qunif, isoChsh, balancedChsh, chshPred,
-           Fintype.sum_bool, Bool.and_false, Bool.and_true, Bool.false_and, bne,
-           Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true, ↓reduceIte,
-           Bool.false_eq_true]
-         norm_num)
+        (simp +decide [tvAt, chshPred, rationalChshTable, asymChshTable, asymChshProb, isoChsh, balancedChsh,
+            mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, altOptWeights, Qalt, Qunif] <;> norm_num)
     simp only [maxTV, htv, max_self]
   exact ⟨hQalt_loc, hne, hQalt_tv, hQunif_loc, hQunif_tv⟩
 
@@ -1074,33 +1028,21 @@ theorem cm3_avgTV_vs_maxTV_and_depolarize_ne_eqv :
     · cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;> (dsimp [w11]; norm_num)
     · simp only [Fintype.sum_prod_type, Fintype.sum_bool, w11]; norm_num
   have htv00 : tvAt asymChshTable V11 false false = 0 := by
-    simp only [tvAt, asymChshTable, balancedChsh, asymChshProb, chshPred, V11, mixBehavior,
-      detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, Fintype.sum_bool, w11,
-      Bool.and_false, bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true,
-      Bool.false_eq_true, Bool.true_eq_false, ↓reduceIte, and_self, and_false, false_and,
-      mul_one, mul_zero, zero_mul, add_zero, zero_add]
-    norm_num
+    simp +decide [tvAt, chshPred, rationalChshTable, asymChshTable, asymChshProb, balancedChsh,
+            mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, V11, w11]
+    try norm_num
   have htv01 : tvAt asymChshTable V11 false true = 0 := by
-    simp only [tvAt, asymChshTable, balancedChsh, asymChshProb, chshPred, V11, mixBehavior,
-      detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, Fintype.sum_bool, w11,
-      Bool.false_and, bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true,
-      Bool.false_eq_true, Bool.true_eq_false, ↓reduceIte, and_self, and_false, false_and,
-      mul_one, mul_zero, zero_mul, add_zero, zero_add]
-    norm_num
+    simp +decide [tvAt, chshPred, rationalChshTable, asymChshTable, asymChshProb, balancedChsh,
+            mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, V11, w11]
+    try norm_num
   have htv10 : tvAt asymChshTable V11 true false = 0 := by
-    simp only [tvAt, asymChshTable, balancedChsh, asymChshProb, chshPred, V11, mixBehavior,
-      detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, Fintype.sum_bool, w11,
-      Bool.and_false, bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true,
-      Bool.false_eq_true, Bool.true_eq_false, ↓reduceIte, and_self, and_false, false_and,
-      mul_one, mul_zero, zero_mul, add_zero, zero_add]
-    norm_num
+    simp +decide [tvAt, chshPred, rationalChshTable, asymChshTable, asymChshProb, balancedChsh,
+            mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, V11, w11]
+    try norm_num
   have htv11 : tvAt asymChshTable V11 true true = 2 / 5 := by
-    simp only [tvAt, asymChshTable, balancedChsh, asymChshProb, chshPred, V11, mixBehavior,
-      detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, Fintype.sum_bool, w11,
-      Bool.and_true, bne, Bool.false_beq, Bool.true_beq, Bool.not_false, Bool.not_true,
-      Bool.false_eq_true, Bool.true_eq_false, ↓reduceIte, and_self, and_false, false_and,
-      mul_one, mul_zero, zero_mul, add_zero, zero_add]
-    norm_num
+    simp +decide [tvAt, chshPred, rationalChshTable, asymChshTable, asymChshProb, balancedChsh,
+            mixBehavior, detBehavior, aliceOut, bobOut, Fintype.sum_prod_type, V11, w11]
+    try norm_num
   have havg : avgTV asymChshTable V11 = 1 / 10 := by
     unfold avgTV; rw [htv00, htv01, htv10, htv11]; norm_num
   have hmax : maxTV asymChshTable V11 = 2 / 5 := by

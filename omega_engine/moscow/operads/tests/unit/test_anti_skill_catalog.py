@@ -25,8 +25,11 @@ def test_the_committed_catalogue_is_current() -> None:
 
 def test_every_anti_pattern_is_a_candidate_record() -> None:
     catalog = compiler.compile_anti_skills(REPO)
-    anti_patterns = [p for p in (REPO / compiler.ANTI_ROOT).rglob("*.md") if p.name.lower() != "readme.md"]
-    assert catalog["summary"]["anti_skills"] == len(anti_patterns) == 99
+    anti_patterns = [
+        p for root in compiler.PATTERN_ROOTS for p in (REPO / root / "anti").rglob("*.md")
+        if p.name.lower() != "readme.md"
+    ]
+    assert catalog["summary"]["anti_skills"] == len(anti_patterns) == 103
     assert {r["status"] for r in catalog["anti_skills"]} == {"Candidate"}
     assert {r["detector"] for r in catalog["anti_skills"]} == {"UNBOUND"}
 
@@ -80,3 +83,14 @@ def test_check_mode_reports_drift(tmp_path: Path, estate: Path) -> None:
     (estate / compiler.OUTPUT).write_text("{}", encoding="utf-8")
     assert compiler.main(["--repo-root", str(estate), "--check"]) == 1
     assert json.loads((estate / compiler.OUTPUT).read_text(encoding="utf-8")) == {}
+
+
+def test_both_pattern_folders_are_read_as_one_catalogue(estate: Path) -> None:
+    new = compiler.PATTERN_ROOTS[0].as_posix()
+    front = "pattern_id: AP_1\nname: bad\ndual_pattern: HP_1_good\n"
+    _write(estate, f"{new}/anti/py/AP_1_bad.md", front)
+    (record,) = compiler.compile_anti_skills(estate)["anti_skills"]
+    assert record["source_path"].startswith(new) and record["pairing"] == "reciprocal"
+    _write(estate, "omega_engine_operads/patterns/anti/py/AP_1_bad.md", front)
+    with pytest.raises(compiler.AntiSkillCatalogRefusal):
+        compiler.compile_anti_skills(estate)

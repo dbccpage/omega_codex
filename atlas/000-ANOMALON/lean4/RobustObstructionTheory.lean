@@ -49,7 +49,7 @@ theorem minObs_eq_of_obs_eq {M : Type u} {Y : Type v} {Acc₁ Acc₂ : M → Y �
   have hiff : ∀ S : Set M, IsObstruction Acc₁ S ↔ IsObstruction Acc₂ S :=
     fun S => by change S ∈ Obs Acc₁ ↔ S ∈ Obs Acc₂; rw [h]
   ext S
-  simp only [MinObs, Set.mem_setOf_eq, IsMinObstruction]
+  simp only [MinObs, Set.mem_ofPred_eq, IsMinObstruction]
   constructor
   · rintro ⟨hobs, hmin⟩
     refine ⟨(hiff S).mp hobs, fun T hT => ?_⟩
@@ -291,16 +291,12 @@ theorem isClosedStableGe_iff_sandwich {M : Type u} {Y : Type v}
     have hle_low : ∀ m y, AccGe sMin τ m y → AccGe s' τ m y := by
       intro m y hmy
       have habs := (abs_le.mp (hp m y)).1
-      exact le_trans hmy (by exact sub_le_iff_le_add'.mp habs |> fun h => by
-        have h1 : s m y - ε ≤ s' m y := by
-          have := add_le_add_right habs (s m y)
-          simpa [sub_eq_add_neg, add_comm, add_left_comm, add_assoc] using this
-        exact h1)
+      exact le_trans hmy (sub_le_iff_le_add.mpr (neg_le_sub_iff_le_add.mp habs))
     have hle_high : ∀ m y, AccGe s' τ m y → AccGe sMax τ m y := by
       intro m y hmy
       have habs := (abs_le.mp (hp m y)).2
       have h1 : s' m y ≤ s m y + ε := by
-        have := add_le_add_right habs (s m y)
+        have := add_le_add_left habs (s m y)
         simpa [sub_eq_add_neg, add_comm, add_left_comm, add_assoc] using this
       exact le_trans hmy h1
     have hle_s_low : ∀ m y, AccGe sMin τ m y → AccGe s τ m y := by
@@ -342,20 +338,16 @@ theorem isClosedStableGe_iff_dominance {M : Type u} {Y : Type v}
     rcases h y with ⟨y', hy'⟩
     refine ⟨y', fun m hm => ?_⟩
     have h1 : τ ≤ s m y + ε := by
-      have := add_le_add_right hm ε
-      simpa [sub_eq_add_neg, add_assoc] using this
+      exact sub_le_iff_le_add.mp hm
     have h2 : τ ≤ s m y' - ε := hy' m h1
-    have := add_le_add_right h2 ε
-    simpa [sub_eq_add_neg, add_assoc] using this
+    exact le_sub_iff_add_le.mp h2
   · intro h y
     rcases h y with ⟨y', hy'⟩
     refine ⟨y', fun m hm => ?_⟩
     have h1 : τ - ε ≤ s m y := by
-      have := add_le_add_right hm (-ε)
-      simpa [sub_eq_add_neg, add_assoc] using this
+      exact sub_le_iff_le_add.mpr hm
     have h2 : τ + ε ≤ s m y' := hy' m h1
-    have := add_le_add_right h2 (-ε)
-    simpa [sub_eq_add_neg, add_assoc] using this
+    exact le_sub_iff_add_le.mpr h2
 
 -- Exact split into downward compatibility margin and upward minimal-obstruction survival.
 theorem isClosedStableGe_iff_compat_and_minObs {M : Type u} {Y : Type v}
@@ -406,11 +398,9 @@ theorem isClosedStableGt_iff_dominance {M : Type u} {Y : Type v}
     rcases hdom y with ⟨y', hy'⟩
     refine ⟨y', fun m hm => ?_⟩
     have h1' : τ < s m y + ε := by
-      have := add_lt_add_right hm ε
-      simpa [sub_eq_add_neg, add_assoc] using this
+      exact sub_lt_iff_lt_add.mp hm
     have h2' : τ < s m y' - ε := hy' m h1'
-    have := add_lt_add_right h2' ε
-    simpa [sub_eq_add_neg, add_assoc] using this
+    exact lt_sub_iff_add_lt.mp h2'
   · intro h s' hp
     have hdom : Obs (AccGt sMin τ) ⊆ Obs (AccGt sMax τ) := by
       rw [obs_subset_iff_answer_dominance]
@@ -418,22 +408,20 @@ theorem isClosedStableGt_iff_dominance {M : Type u} {Y : Type v}
       rcases h y with ⟨y', hy'⟩
       refine ⟨y', fun m hm => ?_⟩
       have h1' : τ - ε < s m y := by
-        have := add_lt_add_right hm (-ε)
-        simpa [sub_eq_add_neg, add_assoc] using this
+        exact sub_lt_iff_lt_add.mpr hm
       have h2' : τ + ε < s m y' := hy' m h1'
-      have := add_lt_add_right h2' (-ε)
-      simpa [sub_eq_add_neg, add_assoc] using this
+      exact lt_sub_iff_add_lt.mpr h2'
     have heq : Obs (AccGt sMin τ) = Obs (AccGt sMax τ) := Set.Subset.antisymm hdom hsub_triv
     have hle_low : ∀ m y, AccGt sMin τ m y → AccGt s' τ m y := fun m y hmy => by
       have habs := (abs_le.mp (hp m y)).1
       have h1 : s m y - ε ≤ s' m y := by
-        have := add_le_add_right habs (s m y)
+        have := add_le_add_left habs (s m y)
         simpa [sub_eq_add_neg, add_comm, add_left_comm, add_assoc] using this
       exact lt_of_lt_of_le hmy h1
     have hle_high : ∀ m y, AccGt s' τ m y → AccGt sMax τ m y := fun m y hmy => by
       have habs := (abs_le.mp (hp m y)).2
       have h1 : s' m y ≤ s m y + ε := by
-        have := add_le_add_right habs (s m y)
+        have := add_le_add_left habs (s m y)
         simpa [sub_eq_add_neg, add_comm, add_left_comm, add_assoc] using this
       exact lt_of_lt_of_le hmy h1
     have hle_s_low : ∀ m y, AccGt sMin τ m y → AccGt s τ m y :=
@@ -473,19 +461,18 @@ theorem imp_iff_le_max_gap (a b τ ε : K) :
   · intro h
     by_cases hlt : τ - ε < a
     · right
-      have h1 := add_le_add_right (h hlt) (-τ)
+      have h1 := add_le_add_left (h hlt) (-τ)
       simpa [sub_eq_add_neg, add_comm, add_left_comm, add_assoc] using h1
     · left
       have hle : a ≤ τ - ε := not_lt.mp hlt
-      have h1 := add_le_add_right hle (ε - a)
+      have h1 := add_le_add_left hle (ε - a)
       simpa [sub_eq_add_neg, add_comm, add_left_comm, add_assoc] using h1
   · rintro (h1 | h2) hlt
     · exfalso
       have hle : a ≤ τ - ε := by
-        have := add_le_add_right h1 (a - ε)
-        simpa [sub_eq_add_neg, add_comm, add_left_comm, add_assoc] using this
+        exact le_sub_comm.mp h1
       exact not_lt_of_ge hle hlt
-    · have := add_le_add_right h2 τ
+    · have := add_le_add_left h2 τ
       simpa [sub_eq_add_neg, add_comm, add_left_comm, add_assoc] using this
 
 end OrderedGroupThreshold
@@ -560,16 +547,16 @@ theorem isOpenStableGe_iff_dominance {M : Type u} {Y : Type v}
     have heq : Obs AccLow = Obs AccHigh := Set.Subset.antisymm hdom hsub_triv
     have hle_low : ∀ m y, AccLow m y → AccGe s' τ m y := fun m y hmy => by
       have habs := (abs_lt.mp (hp m y)).1
-      dsimp only [AccGe]
+      dsimp only [AccLow, AccHigh, AccGe, AccGt] at *
       linarith
     have hle_high : ∀ m y, AccGe s' τ m y → AccHigh m y := fun m y hmy => by
       have habs := (abs_lt.mp (hp m y)).2
-      dsimp only [AccHigh]
+      dsimp only [AccLow, AccHigh, AccGe, AccGt] at *
       linarith
     have hle_s_low : ∀ m y, AccLow m y → AccGe s τ m y := fun m y hmy => by
-      dsimp only [AccGe]; linarith
+      dsimp only [AccLow, AccHigh, AccGe, AccGt] at *; linarith
     have hle_s_high : ∀ m y, AccGe s τ m y → AccHigh m y := fun m y hmy => by
-      dsimp only [AccHigh]; linarith
+      dsimp only [AccLow, AccHigh, AccGe, AccGt] at *; linarith
     have hs'_eq : Obs (AccGe s' τ) = Obs AccHigh :=
       Set.Subset.antisymm (heq ▸ fun S hS => hS.anti_acc hle_low)
         (fun S hS => hS.anti_acc hle_high)
@@ -640,16 +627,16 @@ theorem isOpenStableGt_iff_dominance {M : Type u} {Y : Type v}
     have heq : Obs AccLow = Obs AccHigh := Set.Subset.antisymm hdom hsub_triv
     have hle_low : ∀ m y, AccLow m y → AccGt s' τ m y := fun m y hmy => by
       have habs := (abs_lt.mp (hp m y)).1
-      dsimp only [AccGt]
+      dsimp only [AccLow, AccHigh, AccGe, AccGt] at *
       linarith
     have hle_high : ∀ m y, AccGt s' τ m y → AccHigh m y := fun m y hmy => by
       have habs := (abs_lt.mp (hp m y)).2
-      dsimp only [AccHigh]
+      dsimp only [AccLow, AccHigh, AccGe, AccGt] at *
       linarith
     have hle_s_low : ∀ m y, AccLow m y → AccGt s τ m y := fun m y hmy => by
-      dsimp only [AccGt]; linarith
+      dsimp only [AccLow, AccHigh, AccGe, AccGt] at *; linarith
     have hle_s_high : ∀ m y, AccGt s τ m y → AccHigh m y := fun m y hmy => by
-      dsimp only [AccHigh]; linarith
+      dsimp only [AccLow, AccHigh, AccGe, AccGt] at *; linarith
     have hs'_eq : Obs (AccGt s' τ) = Obs AccHigh :=
       Set.Subset.antisymm (heq ▸ fun S hS => hS.anti_acc hle_low)
         (fun S hS => hS.anti_acc hle_high)
@@ -688,6 +675,7 @@ private theorem le_sup'_iff_linearOrder {α : Type*} {L : Type*} [LinearOrder L]
       rcases Finset.mem_cons.mp hy with rfl | hyt
       · exact Or.inl h
       · exact Or.inr ⟨y, hyt, h⟩
+    exact ht
 
 def computableRadius {M : Type u} {Y : Type v} [Fintype M] [Fintype Y]
     (s : M → Y → K) (τ : K) : WithTop K :=
@@ -764,10 +752,10 @@ private theorem ennreal_le_of_forall_ofReal_lt_le {a b : ENNReal}
   · have hpos : 0 < a.toReal + 1 := by linarith [ENNReal.toReal_nonneg (a := a)]
     have hltb : ENNReal.ofReal (a.toReal + 1) < b := hb ▸ ENNReal.ofReal_lt_top
     have hle := h (a.toReal + 1) hpos hltb
-    rw [← ENNReal.ofReal_toReal ha_ne, ENNReal.ofReal_le_ofReal_iff ENNReal.toReal_nonneg] at hle
+    have hle' := (ENNReal.ofReal_le_iff_le_toReal ha_ne).mp hle
     linarith
   · have hto : a.toReal < b.toReal := (ENNReal.toReal_lt_toReal ha_ne hb).mpr hab
-    let mid : ℝ := (a.toReal + b.toReal) / 2
+    obtain ⟨mid, hmid⟩ : ∃ mid : ℝ, mid = (a.toReal + b.toReal) / 2 := ⟨_, rfl⟩
     have hpos : 0 < mid := by linarith [ENNReal.toReal_nonneg (a := a)]
     have hlt1 : a.toReal < mid := by linarith
     have hlt2 : mid < b.toReal := by linarith
@@ -869,7 +857,8 @@ theorem not_stable_of_stabilityRadius_lt {M : Type u} {Y : Type v}
     ¬ IsOpenStableGe s τ ε ∧ ¬ IsClosedStableGe s τ ε ∧
     ¬ IsOpenStableGt s τ ε ∧ ¬ IsClosedStableGt s τ ε := by
   have hnotOpenGe : ¬ IsOpenStableGe s τ ε := fun h =>
-    not_lt_of_ge (le_sSup ⟨ε, le_of_lt hε, rfl, h⟩) hlt
+    not_lt_of_ge (show ENNReal.ofReal ε ≤ stabilityRadius s τ from
+      le_sSup (show ∃ ε' : ℝ, 0 ≤ ε' ∧ _ from ⟨ε, le_of_lt hε, rfl, h⟩)) hlt
   have hnotOpenGt : ¬ IsOpenStableGt s τ ε := fun h =>
     hnotOpenGe ((isOpenStableGe_iff_isOpenStableGt s τ hε).mpr h)
   exact ⟨hnotOpenGe, fun h => hnotOpenGe (isOpenStableGe_of_closed h),
@@ -925,7 +914,8 @@ theorem stabilityRadius_eq_min_compat_obs {M : Type u} {Y : Type v}
         rcases lt_iSup_iff.mp hy with ⟨y', hy'⟩
         refine ⟨y', fun m hm => ?_⟩
         have hle : ENNReal.ofReal ε ≤ ENNReal.ofReal (s m y' - τ) :=
-          le_of_lt (lt_of_lt_of_le hy' (iInf_le _ ⟨m, hm⟩))
+          le_of_lt (lt_of_lt_of_le hy'
+            (iInf_le (fun m : { m : M // τ ≤ s m y } => ENNReal.ofReal (s m.1 y' - τ)) ⟨m, hm⟩))
         have hnn : 0 ≤ s m y' - τ := by
           by_contra hneg
           rw [ENNReal.ofReal_of_nonpos (le_of_lt (not_le.mp hneg))] at hle
@@ -939,7 +929,7 @@ theorem stabilityRadius_eq_min_compat_obs {M : Type u} {Y : Type v}
         have hnn : 0 < τ - s m y := by
           by_contra hle0
           rw [ENNReal.ofReal_of_nonpos (not_lt.mp hle0)] at hm
-          exact not_lt_of_ge (zero_le _) hm
+          exact not_lt_of_ge (zero_le) hm
         have hlt_r : ε < τ - s m y := (ENNReal.ofReal_lt_ofReal_iff hnn).mp hm
         exact ⟨m, hmK, by linarith⟩
     exact le_sSup ⟨ε, le_of_lt hε, rfl, hcl⟩
@@ -998,7 +988,8 @@ theorem isOpenStableGe_at_radius_of_finite_answers {M : Type u} {Y : Type v} [Fi
         field_simp
         ring
       rw [heq1, div_lt_iff₀ (by positivity : (0 : ℝ) < (n : ℝ) + 2)]
-      have hrg : r < g * (N : ℝ) := (div_lt_iff₀ hg).mp hN
+      have hrg : r < g * (N : ℝ) := by
+        rw [mul_comm]; exact (div_lt_iff₀ hg).mp hN
       nlinarith
     have h1 : τ - δ n < s m y := by
       have : r - δ n < s m y - (τ - r) := lt_of_lt_of_le hr_sub (min_le_left _ _)
@@ -1025,11 +1016,11 @@ theorem stabilityRadius_affine_scale {M : Type u} {Y : Type v}
   simp_rw [hterm]
   have ha0 : ENNReal.ofReal a ≠ 0 := ne_of_gt (ENNReal.ofReal_pos.mpr ha)
   have hat : ENNReal.ofReal a ≠ ⊤ := ENNReal.ofReal_ne_top
-  rw [ENNReal.mul_iInf ha0]
+  rw [ENNReal.mul_iInf_of_ne ha0 hat]
   refine iInf_congr (fun y => ?_)
   rw [ENNReal.mul_iSup]
   refine iSup_congr (fun y' => ?_)
-  rw [ENNReal.mul_iInf ha0]
+  rw [ENNReal.mul_iInf_of_ne ha0 hat]
 
 theorem stabilityRadius_pullback_surjective_answers {M : Type u} {Y₁ Y₂ : Type v}
     (s : M → Y₂ → ℝ) (τ : ℝ) {ψ : Y₁ → Y₂} (hψ : Function.Surjective ψ) :
@@ -1073,7 +1064,7 @@ theorem cm1_zero_pointwise_gap_positive_stability_radius :
     pointwiseMargin s 0 = 0 ∧ stabilityRadius s 0 = ENNReal.ofReal 2 := by
   let s : Unit → Fin 2 → ℝ := fun _ y => if y = 0 then 0 else 2
   constructor
-  · apply le_antisymm _ (zero_le _)
+  · apply le_antisymm _ (zero_le)
     have hle : pointwiseMargin s 0 ≤ ENNReal.ofReal |s () 0 - 0| :=
       le_trans (iInf_le _ 0) (iInf_le _ ())
     simpa [s] using hle
@@ -1175,7 +1166,7 @@ theorem cm2_threshold_boundary_four_way_separation :
 
 -- Countermodel 3: Infinite answer carrier breaks open-ball stability AT the stability radius `r = 1`
 -- (contrasted with `isOpenStableGe_at_radius_of_finite_answers` for finite `Y`).
-def cm3Score : Unit → ℕ → ℝ := fun _ n => 1 - 1 / ((n : ℝ) + 1)
+noncomputable def cm3Score : Unit → ℕ → ℝ := fun _ n => 1 - 1 / ((n : ℝ) + 1)
 
 theorem cm3_infinite_answers_open_ball_fails_at_radius :
     stabilityRadius cm3Score 0 = ENNReal.ofReal 1 ∧
@@ -1201,7 +1192,8 @@ theorem cm3_infinite_answers_open_ball_fails_at_radius :
         ⨅ m : Unit, ENNReal.ofReal (max (0 - cm3Score m n) (cm3Score m n' - 0))) N))
       refine le_iInf (fun _ => ENNReal.ofReal_le_ofReal ?_)
       refine le_max_of_le_right ?_
-      have h1 : 1 < (1 - ε) * (N : ℝ) := (div_lt_iff₀ (by linarith : 0 < 1 - ε)).mp hN
+      have h1 : 1 < (1 - ε) * (N : ℝ) := by
+        rw [mul_comm]; exact (div_lt_iff₀ (by linarith : 0 < 1 - ε)).mp hN
       have h2 : 1 / ((N : ℝ) + 1) < 1 - ε := by
         rw [div_lt_iff₀ (by positivity : (0 : ℝ) < (N : ℝ) + 1)]
         nlinarith
@@ -1230,7 +1222,7 @@ theorem cm4_infinite_carriers_minObs_eq_without_obs_eq :
     have hbd : ∀ s : Finset ℕ, ∃ B : ℕ, ∀ m ∈ s, m ≤ B := by
       intro s
       induction s using Finset.induction_on with
-      | empty => exact ⟨0, fun _ h => by cases h⟩
+      | empty => exact ⟨0, fun _ h => (by cases h)⟩
       | @insert a t _ ih =>
         rcases ih with ⟨B, hB⟩
         exact ⟨max a B, fun m hm => (Finset.mem_insert.mp hm).elim
@@ -1239,7 +1231,7 @@ theorem cm4_infinite_carriers_minObs_eq_without_obs_eq :
     exact ⟨B, fun m hm => hB m (hF.mem_toFinset.mpr hm)⟩
   have hmin1 : MinObs Acc₁ = ∅ := by
     ext S
-    simp only [MinObs, Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+    simp only [MinObs, Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]
     rintro ⟨hSobs, hSmin⟩
     have hSinf : S.Infinite := fun hfin => hSobs (hfin_comp S hfin)
     rcases hSinf.nonempty with ⟨m₀, hm₀⟩
@@ -1248,11 +1240,11 @@ theorem cm4_infinite_carriers_minObs_eq_without_obs_eq :
     apply hSobs
     refine ⟨max m₀ B, fun m hm => ?_⟩
     by_cases hEq : m = m₀
-    · subst hEq; exact le_max_left m₀ B
+    · subst hEq; exact le_max_left _ B
     · exact le_trans (hB m ⟨hm, hEq⟩) (le_max_right m₀ B)
   have hmin2 : MinObs Acc₂ = ∅ := by
     ext S
-    simp only [MinObs, Set.mem_setOf_eq, Set.mem_empty_iff_false, iff_false]
+    simp only [MinObs, Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false]
     rintro ⟨hobs, _⟩
     exact hobs ⟨0, fun _ _ => trivial⟩
   have hobs_ne : Obs Acc₁ ≠ Obs Acc₂ := by
@@ -1298,7 +1290,7 @@ theorem cm5_hypergraph_three_mode_exact_radius :
     norm_num
   have hmin_eq : MinObs (AccGe cm5Score 0) = {Set.univ} := by
     ext S
-    simp only [MinObs, Set.mem_setOf_eq, Set.mem_singleton_iff]
+    simp only [MinObs, Set.mem_ofPred_eq, Set.mem_singleton_iff]
     constructor
     · rintro ⟨hSobs, _⟩
       by_contra hne
@@ -1363,10 +1355,12 @@ theorem cm6_empty_carriers_and_degrade_ne_eqv :
      Relation.EqvGen (DegradeStep 2) s₂ s₁ ∧
      ¬ Relation.ReflTransGen (DegradeStep 2) s₂ s₁) := by
   refine ⟨?_, ?_, ?_⟩
-  · rw [stabilityRadius_eq_minimaxMargin]
+  · intro sM
+    rw [stabilityRadius_eq_minimaxMargin]
     unfold minimaxMargin
     simp
-  · rw [stabilityRadius_eq_minimaxMargin]
+  · intro sY
+    rw [stabilityRadius_eq_minimaxMargin]
     unfold minimaxMargin
     simp
   · let s₁ : Unit → Unit → ℝ := fun _ _ => 1

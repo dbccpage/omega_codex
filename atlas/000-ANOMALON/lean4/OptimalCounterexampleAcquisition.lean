@@ -113,7 +113,7 @@ lemma zero_cost_multiple_optima [Nonempty U] :
   simp at hcard
 
 lemma only_empty_finset_of_empty_universe [IsEmpty U] (B : Finset U) : B = ∅ := by
-  apply Finset.eq_empty_iff_forall_not_mem.mpr
+  apply Finset.eq_empty_iff_forall_notMem.mpr
   intro u hu
   exact isEmptyElim u
 
@@ -167,7 +167,7 @@ lemma valid_family_after_obstruction (F : Finset U → Prop)
     (oracle : ObstructionOracle F) {B : Finset U} {C : Finset (Finset U)}
     (hC : ValidFamily F C) (hB : ¬ F B) :
     ValidFamily F (insert (oracle.answer B) C) := by
-  apply validFamily_insert hC
+  apply validFamily_insert F hC
   exact oracle_answer_is_necessary F oracle hB
 
 lemma empty_obstruction_certifies_infeasibility (F : Finset U → Prop)
@@ -252,11 +252,15 @@ lemma relaxedCard_insert_lt {C : Finset (Finset U)} {H B : Finset U}
 
 end Relaxation
 
-/-! The exhaustive optimizer is executable: it scans every finite subset and keeps a least-cost hit. -/
+/-! The exhaustive optimizer scans every finite subset and keeps a least-cost hit. It is a specification-level
+`noncomputable` definition (it enumerates `Finset.toList`); it is not an executable program. -/
 
 section ExhaustiveOptimizer
 
 variable {U : Type*} [Fintype U] [DecidableEq U]
+
+instance (C : Finset (Finset U)) (B : Finset U) : Decidable (Hits C B) := by
+  unfold Hits; infer_instance
 
 def hitsBool (C : Finset (Finset U)) (B : Finset U) : Bool := decide (Hits C B)
 
@@ -264,10 +268,10 @@ lemma hitsBool_eq_true_iff (C : Finset (Finset U)) (B : Finset U) :
     hitsBool C B = true ↔ Hits C B := by
   simp [hitsBool]
 
-def allCandidates : List (Finset U) :=
+noncomputable def allCandidates : List (Finset U) :=
   (Finset.univ : Finset (Finset U)).toList
 
-def candidateList (C : Finset (Finset U)) : List (Finset U) :=
+noncomputable def candidateList (C : Finset (Finset U)) : List (Finset U) :=
   allCandidates.filter (fun B => hitsBool C B)
 
 lemma mem_allCandidates (B : Finset U) : B ∈ allCandidates := by
@@ -318,7 +322,7 @@ theorem pickMin_spec {α : Type*} (key : α → ℕ) :
     | none =>
       have hxs : xs = [] := pickMin_none key xs htail
       have hs : some x = some B := by simpa [htail] using h
-      have hEq : x = B := by injection hs with hEq; exact hEq
+      have hEq : x = B := Option.some.inj hs
       subst B
       constructor
       · simp
@@ -331,7 +335,7 @@ theorem pickMin_spec {α : Type*} (key : α → ℕ) :
       have hySpec := ih y htail
       by_cases hxy : key x ≤ key y
       · have hs : some x = some B := by simpa [htail, hxy] using h
-        have hEq : x = B := by injection hs with hEq; exact hEq
+        have hEq : x = B := Option.some.inj hs
         subst B
         constructor
         · simp
@@ -342,7 +346,7 @@ theorem pickMin_spec {α : Type*} (key : α → ℕ) :
           · exact le_trans hxy (hySpec.2 S hS)
       · have hyx : key y ≤ key x := by omega
         have hs : some y = some B := by simpa [htail, hxy] using h
-        have hEq : y = B := by injection hs with hEq; exact hEq
+        have hEq : y = B := Option.some.inj hs
         subst B
         constructor
         · exact List.mem_cons.mpr (Or.inr hySpec.1)
@@ -352,7 +356,7 @@ theorem pickMin_spec {α : Type*} (key : α → ℕ) :
             exact hyx
           · exact hySpec.2 S hS
 
-def exhaustiveOptimizer (w : U → ℕ) (C : Finset (Finset U)) : Option (Finset U) :=
+noncomputable def exhaustiveOptimizer (w : U → ℕ) (C : Finset (Finset U)) : Option (Finset U) :=
   pickMin (cost w) (candidateList C)
 
 theorem exhaustiveOptimizer_some_spec (w : U → ℕ) (C : Finset (Finset U))
@@ -382,7 +386,7 @@ theorem exhaustiveOptimizer_exact (w : U → ℕ) (C : Finset (Finset U)) :
   constructor
   · rintro ⟨S, hS⟩
     cases hOpt : exhaustiveOptimizer w C with
-    | some B => exact ⟨B, hOpt⟩
+    | some B => exact ⟨B, rfl⟩
     | none => exact False.elim (exhaustiveOptimizer_none_spec w C hOpt S hS)
   · rintro ⟨B, hOpt⟩
     exact ⟨B, (exhaustiveOptimizer_some_spec w C hOpt).1⟩
