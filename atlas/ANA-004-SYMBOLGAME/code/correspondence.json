@@ -1,0 +1,218 @@
+{
+ "schema": "sg.correspondence/v1",
+ "lean_toolchain": "v4.35.0",
+ "mathlib": "v4.35.0",
+ "claims": [
+  {
+   "claim_id": "SG-01",
+   "paper_location": "paper.md \u00a74",
+   "mathematical_statement": "If y is a weight-bounded circulation and <residual(x), y> = D(x), then D(x) <= D(s) for every section s.",
+   "lean_declarations": [
+    "SymbolGame001.Graph.host_check_optimal",
+    "SymbolGame001.Graph.weak_duality",
+    "SymbolGame001.Graph.balance_bridge"
+   ],
+   "lean_status": "PROVED_LEAN (over Mathlib rationals)",
+   "axiom_dependencies": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "rust_symbols": [
+    "domain::game::check_dual"
+   ],
+   "python_interfaces": [
+    "SessionController.submit"
+   ],
+   "test_ids": [
+    "a_dual_certificate_establishes_the_minimum_and_survives_retraction",
+    "rust_agrees_with_every_lean_case",
+    "a_certified_minimum_is_never_beaten"
+   ],
+   "counterexample_ids": [
+    "DUAL_NOT_CIRCULATION, DUAL_EXCEEDS_WEIGHT, DUALITY_GAP fixture cases"
+   ],
+   "paper_lean_correspondence": "EXACT",
+   "lean_rust_correspondence": "FIXTURE_TESTED (160 cases from lean/HostFixtures.lean); no proof that the Rust code realises the Lean definitions",
+   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
+   "verification_evidence": [
+    "lake env lean on the Graph namespace, 0 errors, 0 sorry"
+   ],
+   "remaining_obligations": [
+    "Formal Lean-to-Rust realization"
+   ]
+  },
+  {
+   "claim_id": "SG-02",
+   "paper_location": "paper.md \u00a74",
+   "mathematical_statement": "D(x) = 0 exactly when x matches every claim.",
+   "lean_declarations": [
+    "SymbolGame001.Graph.zero_cost_exact",
+    "SymbolGame001.Graph.exact_zero_cost",
+    "SymbolGame001.Graph.phi_zero_iff_exact"
+   ],
+   "lean_status": "PROVED_LEAN",
+   "axiom_dependencies": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "rust_symbols": [
+    "domain::game::defect",
+    "Move::VerifyZero"
+   ],
+   "python_interfaces": [
+    "SessionController.submit"
+   ],
+   "test_ids": [
+    "cut_descends_and_solves"
+   ],
+   "counterexample_ids": [],
+   "paper_lean_correspondence": "EXACT",
+   "lean_rust_correspondence": "FIXTURE_TESTED (160 cases from lean/HostFixtures.lean)",
+   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
+   "verification_evidence": [
+    "same Lean check"
+   ],
+   "remaining_obligations": []
+  },
+  {
+   "claim_id": "SG-03",
+   "paper_location": "paper.md \u00a75",
+   "mathematical_statement": "An accepted cut does not increase the defect.",
+   "lean_declarations": [],
+   "lean_status": "UNFORMALIZED (Governor.cut_strict_descent states the strict form and does not compile)",
+   "axiom_dependencies": [],
+   "rust_symbols": [
+    "Game::check"
+   ],
+   "python_interfaces": [],
+   "test_ids": [
+    "descent_and_replay",
+    "every_refusal_is_typed_and_changes_nothing"
+   ],
+   "counterexample_ids": [
+    "retraction can raise the defect"
+   ],
+   "paper_lean_correspondence": "UNFORMALIZED",
+   "lean_rust_correspondence": "UNVERIFIED",
+   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
+   "verification_evidence": [
+    "proptest"
+   ],
+   "remaining_obligations": [
+    "Lean transition relation for all five moves"
+   ]
+  },
+  {
+   "claim_id": "SG-04",
+   "paper_location": "paper.md \u00a75",
+   "mathematical_statement": "A refused proposal leaves section, state digest, events and certified minimum unchanged.",
+   "lean_declarations": [],
+   "lean_status": "UNFORMALIZED",
+   "axiom_dependencies": [],
+   "rust_symbols": [
+    "Game::submit"
+   ],
+   "python_interfaces": [
+    "SessionController.submit"
+   ],
+   "test_ids": [
+    "every_refusal_is_typed_and_changes_nothing",
+    "test_b_invalid_proposal_changes_nothing"
+   ],
+   "counterexample_ids": [],
+   "paper_lean_correspondence": "UNFORMALIZED",
+   "lean_rust_correspondence": "UNVERIFIED",
+   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
+   "verification_evidence": [
+    "unit and e2e tests"
+   ],
+   "remaining_obligations": []
+  },
+  {
+   "claim_id": "SG-05",
+   "paper_location": "paper.md \u00a76",
+   "mathematical_statement": "Replaying the same problem and proposal log yields the same state and events.",
+   "lean_declarations": [],
+   "lean_status": "UNFORMALIZED",
+   "axiom_dependencies": [],
+   "rust_symbols": [
+    "application::replay"
+   ],
+   "python_interfaces": [
+    "SessionController.load"
+   ],
+   "test_ids": [
+    "descent_and_replay",
+    "test_f_replay_recomputes_the_same_state"
+   ],
+   "counterexample_ids": [
+    "a tampered log is refused at the first altered proposal"
+   ],
+   "paper_lean_correspondence": "UNFORMALIZED",
+   "lean_rust_correspondence": "UNVERIFIED",
+   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
+   "verification_evidence": [
+    "proptest and e2e"
+   ],
+   "remaining_obligations": []
+  },
+  {
+   "claim_id": "SG-06",
+   "paper_location": "paper.md \u00a77",
+   "mathematical_statement": "Every problem has an optimal section with a dual certificate (LP strong duality), so every minimum is certifiable.",
+   "lean_declarations": [
+    "SymbolGame001.Graph.RationalLPObligation"
+   ],
+   "lean_status": "OPEN (stated as a Prop, not proved)",
+   "axiom_dependencies": [],
+   "rust_symbols": [],
+   "python_interfaces": [],
+   "test_ids": [
+    "optimal fixture cases find a certificate for all 40 small problems"
+   ],
+   "counterexample_ids": [
+    "input literals are limited to 96 characters, so a certificate could be inexpressible"
+   ],
+   "paper_lean_correspondence": "UNFORMALIZED",
+   "lean_rust_correspondence": "UNVERIFIED",
+   "rust_python_correspondence": "UNVERIFIED",
+   "verification_evidence": [
+    "finite search only"
+   ],
+   "remaining_obligations": [
+    "Mechanize strong duality or cite it",
+    "A certificate finder; the host only checks"
+   ]
+  },
+  {
+   "claim_id": "SG-07",
+   "paper_location": "paper.md \u00a78",
+   "mathematical_statement": "A rewrite reachability result marked closed lists every reachable term.",
+   "lean_declarations": [],
+   "lean_status": "UNFORMALIZED",
+   "axiom_dependencies": [],
+   "rust_symbols": [
+    "domain::rewrite::reachable"
+   ],
+   "python_interfaces": [
+    "SessionController.rewrite"
+   ],
+   "test_ids": [
+    "reachability_closes_or_says_it_did_not",
+    "expansions_are_counted_over_fitting_positions_only"
+   ],
+   "counterexample_ids": [],
+   "paper_lean_correspondence": "UNFORMALIZED",
+   "lean_rust_correspondence": "UNVERIFIED",
+   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
+   "verification_evidence": [
+    "unit tests"
+   ],
+   "remaining_obligations": [
+    "Completeness proof; link to lean/Rewriting.lean"
+   ]
+  }
+ ]
+}

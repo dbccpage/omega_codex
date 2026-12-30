@@ -1,0 +1,36 @@
+[package]
+name = "sg"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone Symbol Game: exact L1 defect game with replayable evidence. AuthorityEffect: None."
+license = "PolyForm-Noncommercial-1.0.0"
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+schemars = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+sha2 = "0.10"
+
+[dev-dependencies]
+proptest = "1"
+
+[workspace]
+
+[[test]]
+name = "host"
+path = "tests/unit/host.rs"
+
+[[test]]
+name = "rewrite"
+path = "tests/unit/rewrite.rs"
+
+[[test]]
+name = "fixtures"
+path = "tests/integration/lean_fixtures.rs"
+
+[[test]]
+name = "protocol"
+path = "tests/integration/protocol.rs"
