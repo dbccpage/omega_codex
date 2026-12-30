@@ -6,7 +6,7 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import json
-from collections.abc import Mapping, Sequence
+from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import dataclass
 from typing import Any
 
@@ -41,6 +41,19 @@ ATLAS_25_MANIFEST: tuple[tuple[str, str, str], ...] = (
     ("tfqm_migration.md", "md", "TFQM source edition and migration history."),
 )
 
+# Homes of the 25 files, newest first. Older entries let a pinned earlier revision still be read.
+ATLAS_HOMES: tuple[str, ...] = (
+    "atlas/000-ATLAS-DAG",
+    "atlas/documentation/claims_and_dag",
+    "atlas/documentation",
+    "atlas",
+)
+
+# Reference-maintenance files kept beside the 25. They are not part of the published Atlas.
+ATLAS_MAINTENANCE_FILES: frozenset[str] = frozenset(
+    {"REFERENCE_REPAIR_AUDIT.md", "REFERENCE_UPDATE_RECEIPT.md", "test_fixture.sh", "update_references.py"}
+)
+
 EXPECTED_FORMAT_COUNTS: dict[str, int] = {
     "html": 2,
     "svg": 4,
@@ -71,12 +84,26 @@ class Atlas25CustodyReport:
     files: tuple[AtlasFileRecord, ...]
 
 
+def select_atlas_files(paths: Iterable[str]) -> tuple[str, list[str]]:
+    """Return the Atlas home in a tree listing and its immediate files, without maintenance files.
+
+    A home is recognised by `atlas.md`. A tree with none falls back to the files directly under `atlas/`.
+    """
+    known = set(paths)
+    home = next((h for h in ATLAS_HOMES if f"{h}/atlas.md" in known), "atlas")
+    prefix = home + "/"
+    return home, sorted(
+        p for p in known
+        if p.startswith(prefix) and "/" not in p[len(prefix):] and p[len(prefix):] not in ATLAS_MAINTENANCE_FILES
+    )
+
+
 def verify_atlas_25_inventory(
     *,
     edition_revision: str,
     observed_files: Mapping[str, tuple[int, str]],
 ) -> Result[Atlas25CustodyReport, Refusal]:
-    """Verify exact 25-file custody directly under `atlas/` (excluding `atlas/papers/`)."""
+    """Verify exact 25-file custody directly under the Atlas home (excluding `atlas/papers/`)."""
     expected_map = {name: (fmt, note) for name, fmt, note in ATLAS_25_MANIFEST}
     observed_names = set(observed_files.keys())
     expected_names = set(expected_map.keys())
@@ -938,6 +965,9 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
 
 __all__ = [
     "ATLAS_25_MANIFEST",
+    "ATLAS_HOMES",
+    "ATLAS_MAINTENANCE_FILES",
+    "select_atlas_files",
     "EXPECTED_FORMAT_COUNTS",
     "PILOT_CLAIM_IDS",
     "Atlas25CustodyReport",

@@ -1686,3 +1686,13 @@ Additional metadata records observed:
 ## ANA-010 Normal Forms: contracts and DAG sync (2026-12-30)
 
 Added [ANA-010 Normal Forms](atlas.md#ana-010-normal-forms) to the atlas and its [nodes](atlas_claim_ledger.md#ana-010-normal-forms-claims) to the ledger. Added 24 YAML contracts. Fixed two proofs in `NormalForms/NormalFormsCore.lean` that stopped `lake build NormalForms`. ANA-010 DAG: 34 obligations moved from `OPEN` to `PROVED_LEAN`; a second comparison the same day returned 12 of them, leaving 40 `OPEN` and 35 `PROVED_LEAN`. The main DAG is unchanged.
+
+<a id="atlas-dag-move-2026-12-30"></a>
+
+## Atlas DAG moved to 000-ATLAS-DAG (2026-12-30)
+
+The files of `atlas/documentation/claims_and_dag/` now sit in `atlas/000-ATLAS-DAG/`, and `atlas/documentation/` is gone. The ANA-010 DAG is copied in full into the [claim map](atlas_claim_map.yaml) under `ana_010_normal_forms`: 121 nodes, every field, and both explicit edges. The ANA-010 folder keeps its own DAG for now.
+
+The main DAG keeps all 4,802 nodes and 11,231 edges. Its ids, statements, statuses, terms and edges are equal to those before the move; only Atlas file paths changed. `python3 -m omega_engine_applications.omega_codex_apps.codex_search.atlas.check_atlas_dag_move --base c4042e57f4d070287c7c79d45b4bf8c634b3b55b` compares every record and passes. It does not judge whether a statement is true.
+
+Older disagreement, not caused by the move: 471 nodes have different statement text in `dag/derivation_dag.json` and `dag/v2`, and the `dag/v2` manifest is bound to an earlier `dag/derivation_dag.json`. The PostgreSQL sync refuses the DAG until these are reconciled.

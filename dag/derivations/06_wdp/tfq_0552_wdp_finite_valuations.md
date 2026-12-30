@@ -42,4 +42,4 @@ The Rust `normalized_multiplicity` comparison sums reduced fractions at a common
 
 On a complete duplicate-free list of two or more distinct outcomes, take the function with value 1 at two outcomes and 0 elsewhere. At denominator 2 all individual integer quotients are 0 while the quotient of the sum is 1. Thus the `sum_div` field rules out that finite-carrier model. DER-9142 gives the rational comparison and the exact `1/2, 1/2` fixture.
 
-[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#tfq-0552).
+[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#tfq-0552).

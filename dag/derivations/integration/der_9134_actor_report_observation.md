@@ -2,7 +2,7 @@
 
 The simulated actor recommends whether to keep a route or reroute. The initial public report is identical in both situations. In one situation the actor should keep the route, and in the other it should reroute. A modeled dispatch can receive a recommendation after inspection, but acts only if it receives a separate grant.
 
-The report rule specializes the fibre obstruction of **TFQ-0626** and the justified request for observation of **DER-349**. Both proof sources are in Omega Codex at base revision `4ad1a808a34e310f22cc1a91021924f8c40b4606`. The routing story, input table, prices, and grant rule are supplied for this experiment. [Claim ledger](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9134) · [DAG](../../derivation_dag.json) · [TFQ-0626 derivation](../06_wdp/tfq_0626_wdp_gb01_proposal_admission_fiber_constancy.md) · [DER-349 derivation](der_349_accountability_instances.md).
+The report rule specializes the fibre obstruction of **TFQ-0626** and the justified request for observation of **DER-349**. Both proof sources are in Omega Codex at base revision `4ad1a808a34e310f22cc1a91021924f8c40b4606`. The routing story, input table, prices, and grant rule are supplied for this experiment. [Claim ledger](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-9134) · [DAG](../../derivation_dag.json) · [TFQ-0626 derivation](../06_wdp/tfq_0626_wdp_gb01_proposal_admission_fiber_constancy.md) · [DER-349 derivation](der_349_accountability_instances.md).
 
 ## Assumptions and where they enter
 

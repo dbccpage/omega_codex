@@ -10,7 +10,7 @@ The current DAG registers the [Lean receipt](../evidence/lean_receipts/admission
 
 The archived walk matches the hash in the historical verification record. At the package's first commit, `6f99648f`, 12 of the 13 source hashes match after mapping the recorded `lean4/` paths to their former `lean/` paths. The recorded `lakefile.toml` hash differs from that commit, so the complete historical source set remains unverified.
 
-The current claims are [DER-31](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-31), [DER-32](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-32), and [DER-33](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-33).
+The current claims are [DER-31](../../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-31), [DER-32](../../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-32), and [DER-33](../../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-33).
 
 Run from the repository root:
 

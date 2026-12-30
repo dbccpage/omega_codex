@@ -48605,7 +48605,7 @@
           "code/rust/checks/checks_g09/bin/check_actor_report.rs"
         ],
         "doc_refs": [
-          "atlas/documentation/atlas_claim_ledger.md",
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md",
           "dag/derivations/integration/der_9134_actor_report_observation.md",
           "dag/derivations/integration/der_9134/actor_report_run.json"
         ]
@@ -48654,7 +48654,7 @@
           "code/rust/tools/der117_bridge/build.rs"
         ],
         "doc_refs": [
-          "atlas/documentation/atlas_claim_ledger.md",
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md",
           "dag/derivations/09_information/der_9135_common_action_bellman.md",
           "dag/derivations/09_information/der_9135/evidence/rust_replay.json"
         ],
@@ -118557,7 +118557,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118590,7 +118590,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md",
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md",
           "dag/derivations/integration/grade_one_agent_1/paired/README.md"
         ]
       }
@@ -118631,7 +118631,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118662,7 +118662,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118695,7 +118695,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118729,7 +118729,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118764,7 +118764,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118802,7 +118802,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118849,7 +118849,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118876,7 +118876,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md",
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md",
           "dag/derivations/integration/grade_one_agent_1/README.md",
           "dag/derivations/integration/grade_one_agent_1/paired/README.md"
         ]
@@ -118905,7 +118905,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118932,7 +118932,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10500_paper000_relational.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -118974,7 +118974,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119011,7 +119011,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119047,7 +119047,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119085,7 +119085,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119112,7 +119112,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119139,7 +119139,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119166,7 +119166,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119204,7 +119204,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119243,7 +119243,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119282,7 +119282,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119321,7 +119321,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119348,7 +119348,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119375,7 +119375,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119402,7 +119402,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119438,7 +119438,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10517_paper003_bell.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119477,7 +119477,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10517_paper003_bell.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119514,7 +119514,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10517_paper003_bell.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119549,7 +119549,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10517_paper003_bell.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119576,7 +119576,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10517_paper003_bell.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119603,7 +119603,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10517_paper003_bell.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119630,7 +119630,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10517_paper003_bell.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119663,7 +119663,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10521_papers004to008.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119699,7 +119699,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10521_papers004to008.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119744,7 +119744,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10521_papers004to008.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119784,7 +119784,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10521_papers004to008.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119811,7 +119811,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10521_papers004to008.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119838,7 +119838,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10521_papers004to008.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119865,7 +119865,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10521_papers004to008.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119917,7 +119917,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10525_papers009to014.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119956,7 +119956,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10525_papers009to014.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -119996,7 +119996,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10525_papers009to014.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120040,7 +120040,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10525_papers009to014.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120077,7 +120077,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10525_papers009to014.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120116,7 +120116,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10525_papers009to014.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120143,7 +120143,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10525_papers009to014.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120170,7 +120170,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10525_papers009to014.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120197,7 +120197,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10525_papers009to014.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120236,7 +120236,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10531_research_dossiers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120276,7 +120276,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10531_research_dossiers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120314,7 +120314,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10531_research_dossiers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120360,7 +120360,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10531_research_dossiers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120387,7 +120387,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10531_research_dossiers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120414,7 +120414,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10531_research_dossiers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -120441,7 +120441,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10531_research_dossiers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123240,7 +123240,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10535_atlas_spine.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123282,7 +123282,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10535_atlas_spine.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123325,7 +123325,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10535_atlas_spine.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123361,7 +123361,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10535_atlas_spine.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123388,7 +123388,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10535_atlas_spine.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123415,7 +123415,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10535_atlas_spine.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123442,7 +123442,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10535_atlas_spine.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123485,7 +123485,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10539_code_arena.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123527,7 +123527,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10539_code_arena.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123565,7 +123565,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10539_code_arena.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123592,7 +123592,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10539_code_arena.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123627,7 +123627,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10542_perception_divergence.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123673,7 +123673,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10542_perception_divergence.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123710,7 +123710,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10542_perception_divergence.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123737,7 +123737,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10542_perception_divergence.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123784,7 +123784,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123839,7 +123839,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123881,7 +123881,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123928,7 +123928,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123955,7 +123955,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -123990,7 +123990,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124038,7 +124038,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124080,7 +124080,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124116,7 +124116,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124143,7 +124143,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124182,7 +124182,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124219,7 +124219,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124257,7 +124257,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124284,7 +124284,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124322,7 +124322,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10556_guarded_query.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124356,7 +124356,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10556_guarded_query.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124412,7 +124412,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10556_guarded_query.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124439,7 +124439,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10556_guarded_query.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124473,7 +124473,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10559_report_fibers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124507,7 +124507,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10559_report_fibers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124549,7 +124549,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10559_report_fibers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124590,7 +124590,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10559_report_fibers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124617,7 +124617,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10559_report_fibers.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124650,7 +124650,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124682,7 +124682,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124717,7 +124717,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124753,7 +124753,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124788,7 +124788,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124815,7 +124815,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124863,7 +124863,7 @@
           "dag/derivations/cw_migration/source/derivation_unit_catalogue.json",
           "dag/derivations/cw_migration/der_10568_unit_catalogue.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124926,7 +124926,7 @@
           "dag/derivations/cw_migration/source/presentation_evaluation/fixtures/presentations.json",
           "dag/derivations/cw_migration/source/proof_knowledge_obligations/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -124991,7 +124991,7 @@
           "dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md",
           "dag/derivations/cw_migration/source/binary_comparison_parity/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125051,7 +125051,7 @@
           "dag/derivations/cw_migration/der_10571_query_intervention_notes.md",
           "dag/derivations/cw_migration/source/action_dependent_query_planning/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125132,7 +125132,7 @@
           "dag/derivations/cw_migration/der_10572_deficiency_recovery_notes.md",
           "dag/derivations/cw_migration/source/balanced_erasure_recovery/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125200,7 +125200,7 @@
           "dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md",
           "dag/derivations/cw_migration/source/archived_born_support/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125255,7 +125255,7 @@
           "dag/derivations/cw_migration/der_10574_programme_protocols.md",
           "dag/derivations/cw_migration/source/documentation/programme/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125305,7 +125305,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125504,7 +125504,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125540,7 +125540,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125609,7 +125609,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125656,7 +125656,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125702,7 +125702,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125751,7 +125751,7 @@
           "dag/derivations/cw_migration/astra_DER-10581_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125804,7 +125804,7 @@
           "dag/derivations/cw_migration/astra_DER-10582_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125861,7 +125861,7 @@
           "dag/derivations/cw_migration/astra_DER-10583_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125919,7 +125919,7 @@
           "dag/derivations/cw_migration/astra_DER-10584_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -125979,7 +125979,7 @@
           "dag/derivations/cw_migration/astra_DER-10585_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126021,7 +126021,7 @@
           "dag/derivations/cw_migration/astra_DER-10586_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/inventory/summary.json",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126059,7 +126059,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126097,7 +126097,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126135,7 +126135,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126170,7 +126170,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126250,7 +126250,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126288,7 +126288,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126342,7 +126342,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126451,7 +126451,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126519,7 +126519,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126592,7 +126592,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126645,7 +126645,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126681,7 +126681,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126717,7 +126717,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126758,7 +126758,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126794,7 +126794,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126832,7 +126832,7 @@
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126901,7 +126901,7 @@
         ],
         "doc_refs": [
           "dag/derivations/test_civ/der_10603_witness_independence.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126928,7 +126928,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/test_civ/der_10603_witness_independence.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -126956,7 +126956,7 @@
         "doc_refs": [
           "dag/derivations/cw_migration/source/weighted_profile_defect/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -127001,7 +127001,7 @@
         "doc_refs": [
           "dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -127029,7 +127029,7 @@
         "doc_refs": [
           "fm/lean/Aleph/0.3.5.6.0.SourceInstitution.lean",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -127108,7 +127108,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_11000_peel_one_form.md",
-          "atlas/documentation/atlas_claim_ledger.md",
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md",
           "dag/derivations/08_spine/obligation_derivations/algebra.md"
         ]
       }
@@ -127190,7 +127190,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/09_information/der_11010_sequential_retention.md",
-          "atlas/documentation/atlas_claim_ledger.md",
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md",
           "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
         ]
       }
@@ -127576,7 +127576,7 @@
         ],
         "doc_refs": [
           "dag/derivations/09_information/der_11030_repair_pieces.md",
-          "atlas/documentation/atlas_claim_ledger.md",
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md",
           "dag/derivations/08_spine/obligation_derivations/repair.md"
         ],
         "rust_modules": [
@@ -128182,7 +128182,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
-          "atlas/documentation/atlas_claim_ledger.md",
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md",
           "dag/derivations/08_spine/obligation_derivations/geometry.md"
         ]
       }
@@ -128211,7 +128211,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -128239,7 +128239,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
-          "atlas/documentation/atlas_claim_ledger.md",
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md",
           "dag/derivations/08_spine/obligation_derivations/geometry.md"
         ]
       }
@@ -128319,7 +128319,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -128476,7 +128476,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },
@@ -129090,7 +129090,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/12_black_holes/der_12800_report_fibre.md",
-          "atlas/documentation/atlas_claim_ledger.md"
+          "atlas/000-ATLAS-DAG/atlas_claim_ledger.md"
         ]
       }
     },

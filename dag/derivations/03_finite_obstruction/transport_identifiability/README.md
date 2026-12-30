@@ -1,6 +1,6 @@
 # DER-9162 · Generator freedom and calibrated transport identifiability
 
-[Atlas claim](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9162) → [DAG DER-9162](../../../derivation_dag.json) → this derivation → [Lean](../../../../fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean) and [Rust checks](../../../../code/rust/checks/checks_g09/tests/test_transport_identifiability.rs).
+[Atlas claim](../../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-9162) → [DAG DER-9162](../../../derivation_dag.json) → this derivation → [Lean](../../../../fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean) and [Rust checks](../../../../code/rust/checks/checks_g09/tests/test_transport_identifiability.rs).
 
 ## Source and reconstruction
 

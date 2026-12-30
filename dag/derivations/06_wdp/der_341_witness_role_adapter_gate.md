@@ -23,7 +23,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-341 · Adapter gate for the seven Rust witness tags
 
-The [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-341)
+The [Atlas claim](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md#der-341)
 corresponds to DER-341 in the [DAG JSON](../../derivation_dag.json).
 Its source is WDP-CH02-P01 in the
 [archived ledger](../../../atlas/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md)

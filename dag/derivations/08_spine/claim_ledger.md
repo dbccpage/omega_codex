@@ -1599,7 +1599,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
   - **Lean verification receipt**: `see discharging node(s) `DER-16214``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-16214`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/29_computation/der_11000_peel_one_form.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, `dag/derivations/08_spine/obligation_derivations/algebra.md`
+  - **Dossier / source references**: `dag/derivations/29_computation/der_11000_peel_one_form.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`, `dag/derivations/08_spine/obligation_derivations/algebra.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16214`. Retrieve `DER-16214` for its exact statement, terms, and evidence.
 
@@ -1622,7 +1622,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
   - **Lean verification receipt**: `see discharging node(s) `DER-16107``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-16107`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/09_information/der_11010_sequential_retention.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md`
+  - **Dossier / source references**: `dag/derivations/09_information/der_11010_sequential_retention.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16107`. Retrieve `DER-16107` for its exact statement, terms, and evidence.
 
@@ -1644,7 +1644,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
   - **Lean verification receipt**: `see discharging node(s) `DER-11030``
   - **Executable Rust checks (1)**: `code/rust/checks/checks_g07/tests/test_obligation_derivations.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/09_information/der_11030_repair_pieces.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, `dag/derivations/08_spine/obligation_derivations/repair.md`
+  - **Dossier / source references**: `dag/derivations/09_information/der_11030_repair_pieces.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`, `dag/derivations/08_spine/obligation_derivations/repair.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-11030`. Retrieve `DER-11030` for its exact statement, terms, and evidence.
 
@@ -1666,7 +1666,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
   - **Lean verification receipt**: `see discharging node(s) `DER-11500``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-11500`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, `dag/derivations/08_spine/obligation_derivations/geometry.md`
+  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`, `dag/derivations/08_spine/obligation_derivations/geometry.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-11500`. Retrieve `DER-11500` for its exact statement, terms, and evidence.
 
@@ -1690,7 +1690,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
   - **Lean verification receipt**: `see discharging node(s) `DER-16217`, `DER-11511``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-16217`, `DER-11511`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, `dag/derivations/08_spine/obligation_derivations/geometry.md`
+  - **Dossier / source references**: `dag/derivations/10_finite_qm_core/phase_kernels/README.md`, `atlas/000-ATLAS-DAG/atlas_claim_ledger.md`, `dag/derivations/08_spine/obligation_derivations/geometry.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16217`, `DER-11511`. Retrieve `DER-16217`, `DER-11511` for its exact statement, terms, and evidence.
 

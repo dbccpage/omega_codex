@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Reference repair for three omega_codex trees. Dry-run by default.
+"""Reference repair for two omega_codex trees. Dry-run by default.
 
 Scope (only these trees are ever written):
-  atlas/documentation/claims_and_dag
-  atlas/documentation/anomalon_cosmos
+  atlas/000-ATLAS-DAG
   dag
 
 Classification per reference occurrence:
@@ -46,15 +45,14 @@ Never changes claim text/statuses: only the reference token itself is
 replaced, in place, preserving anchor/query suffixes.
 
 Refuses: dirty working tree, HEAD != --base (re-pin and re-run instead),
-non-git directory. Writes only under the three trees, only with --apply.
+non-git directory. Writes only under the two trees, only with --apply.
 Ledger + summary are written to --out (default ./reference_update_out),
 outside the repo trees unless you point it inside one.
 """
 import argparse, bisect, csv, json, os, posixpath, re, subprocess, sys
 from collections import Counter, defaultdict
 
-TREES = ["atlas/documentation/claims_and_dag",
-         "atlas/documentation/anomalon_cosmos", "dag"]
+TREES = ["atlas/000-ATLAS-DAG", "dag"]
 BINARY_EXT = {".pdf", ".png", ".jpg", ".jpeg", ".gif", ".zip", ".olean",
               ".exe", ".dll", ".so", ".pyc", ".ico", ".woff", ".woff2"}
 HIST_FILE = re.compile(r"(change_?log|provenance|receipt|history|historical|execution|evidence|verification|verified_results|manifest|sha256|\.log$)", re.I)

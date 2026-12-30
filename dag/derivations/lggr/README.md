@@ -6,7 +6,7 @@ This directory holds the LGGR sub-DAG, layer fixtures, receipts, Volume I review
 
 | Former LGGR path | Omega Codex path |
 |---|---|
-| `atlas/documentation/claims_and_dag/atlas.md`, `atlas_claim_ledger.md`, `atlas_change_log.md` | Integrated into [`atlas/documentation/claims_and_dag/atlas.md`](../../../atlas/documentation/claims_and_dag/atlas.md), [`atlas/documentation/claims_and_dag/atlas_claim_ledger.md`](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md), and [`atlas/documentation/claims_and_dag/atlas_change_log.md`](../../../atlas/documentation/claims_and_dag/atlas_change_log.md) (`dag/derivations/lggr/` removed) |
+| `atlas/000-ATLAS-DAG/atlas.md`, `atlas_claim_ledger.md`, `atlas_change_log.md` | Integrated into [`atlas/000-ATLAS-DAG/atlas.md`](../../../atlas/000-ATLAS-DAG/atlas.md), [`atlas/000-ATLAS-DAG/atlas_claim_ledger.md`](../../../atlas/000-ATLAS-DAG/atlas_claim_ledger.md), and [`atlas/000-ATLAS-DAG/atlas_change_log.md`](../../../atlas/000-ATLAS-DAG/atlas_change_log.md) (`dag/derivations/lggr/` removed) |
 | `atlas/archive/papers/` (19 papers, 940 files; `source/research_response.txt` retired; combined with chord-square notes and `_support/monograph_2026_10_15/`, 961 files total) | [`atlas/archive/040_lggr/`](../../../atlas/archive/040_lggr/) |
 | `atlas/retired_code/` (retired Python, pending Omega Engine) | [`atlas/archive/120_lggr_retired_code/`](../../../atlas/archive/120_lggr_retired_code/README.md) |
 | `dag/derivation_dag.json` | [`dag/derivations/lggr/derivation_dag.json`](derivation_dag.json) (and registered as `DER-16001..16038`, `OWE-8101..8132` in [`dag/derivation_dag.json`](../../derivation_dag.json)) |
