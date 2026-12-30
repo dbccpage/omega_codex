@@ -1,0 +1,98 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1016/j.entcs.2007.02.019",
+    "title": "The Category Theoretic Understanding of Universal Algebra: Lawvere Theories and Monads",
+    "abstract": "Lawvere theories and monads have been the two main category theoretic formulations of universal algebra, Lawvere theories arising in 1963 and the connection with monads being established a few years later. Monads, although mathematically the less direct and less malleable formulation, rapidly gained precedence. A generation later, the definition of monad began to appear extensively in theoretical computer science in order to model computational effects, without reference to universal algebra. But since then, the relevance of universal algebra to computational effects has been recognised, leading to renewed prominence of the notion of Lawvere theory, now in a computational setting. This development has formed a major part of Gordon Plotkin's mature work, and we study its history here, in particular asking why Lawvere theories were eclipsed by monads in the 1960's, and how the renewed interest in them in a computer science setting might develop in future.",
+    "publicationDate": "2007-04-01",
+    "citations": 195
+  },
+  {
+    "source": "openalex",
+    "id": "10.14236/ewic/msfp2006.2",
+    "title": "The Universal Algebra of Computational Effects: Lawvere Theories and Monads",
+    "abstract": "Lawvere theories were defined in 1963 as a category theoretic axiomatisation of the notion of a clone of an equational theory. A connection was soon established with the notion of monad, which had been extant in algebraic topology for the previous decade. Monads, although mathematically the less direct and less malleable formulation, rapidly gained precedence. In 1987, they were proposed as a unified model of computational effects, but without reference to universal algebra. But universal algebra is central to the idea of computational effect, as it provides a theoretical foundation for the computational operations that give rise to the effect. Recognition of that fact has led to renewed prominence of the notion of Lawvere theory. We study the history of the development, in particular asking why Lawvere theories were eclipsed by monads, and how the renewed interest in them in the setting of computational effects might develop.",
+    "publicationDate": "2006-07-01",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.entcs.2012.08.002",
+    "title": "Category Theoretic Understandings of Universal Algebra and its Dual: Monads and Lawvere Theories, Comonads and What?",
+    "abstract": "Universal algebra is often known within computer science in the guise of algebraic specification or equational logic. In 1963, it was given a category theoretic characterisation in terms of what are now called Lawvere theories. Unlike operations and equations, a Lawvere theory is uniquely determined by its category of models. Except for a caveat about nullary operations, the notion of Lawvere theory is equivalent to the universal algebraistʼs notion of an abstract clone. Lawvere theories were soon followed by a further characterisation of universal algebra in terms of monads, the latter quickly becoming preferred by category theorists but not by universal algebraists. In the 1990ʼs began a systematic attempt to dualise the situation. The notion of monad dualises to that of comonad, providing a framework for studying transition systems in particular. Constructs in universal algebra have begun to be dualised too, with different leading examples. But there is not yet a definitive dual of the concept of Lawvere theory, or that of abstract clone, or even a definitive dual of operations and equations. We explore the situation here.",
+    "publicationDate": "2012-09-01",
+    "citations": 6
+  },
+  {
+    "source": "openalex",
+    "id": "10.70930/tac/uidgtsv3",
+    "title": "Enriched algebraic theories and monads for a system of arities",
+    "abstract": "Under a minimum of assumptions, we develop in generality the basic theory of universal algebra in a symmetric monoidal closed category V with respect to a specified system of arities j : J ↩→ V .Lawvere's notion of algebraic theory generalizes to this context, resulting in the notion of single-sorted V -enriched J -cotensor theory, or J -theory for short. For suitable choices of V and J , such J -theories include the enriched algebraic theories of Borceux and Day, the enriched Lawvere theories of Power, the equational theories of Linton's 1965 work, and the V -theories of Dubuc, which are recovered by taking J = V and correspond to arbitrary V -monads on V .We identify a modest condition on j that entails that the V -category of T -algebras exists and is monadic over V for every J -theory T , even when T is not small and V is neither complete nor cocomplete. We show that j satisfies this condition if and only if j presents V as a free cocompletion of J with respect to the weights for left Kan extensions along j, and so we call such systems of arities eleutheric. We show that J -theories for an eleutheric system may be equivalently described as (i) monads in a certain one-object bicategory of profunctors on J , and (ii) V -monads on V satisfying a certain condition. We prove a characterization theorem for the categories of algebras of J -theories, considered as V -categories A equipped with a specified V -functor A → V .",
+    "publicationDate": "2016-01-01",
+    "citations": 31
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s10485-009-9215-2",
+    "title": "Notions of Lawvere Theory",
+    "abstract": "",
+    "publicationDate": "2009-11-10",
+    "citations": 59
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.entcs.2006.04.025",
+    "title": "Countable Lawvere Theories and Computational Effects",
+    "abstract": "Lawvere theories have been one of the two main category theoretic formulations of universal algebra, the other being monads. Monads have appeared extensively over the past fifteen years in the theoretical computer science literature, specifically in connection with computational effects, but Lawvere theories have not. So we define the notion of (countable) Lawvere theory and give a precise statement of its relationship with the notion of monad on the category Set. We illustrate with examples arising from the study of computational effects, explaining how the notion of Lawvere theory keeps one closer to computational practice. We then describe constructions that one can make with Lawvere theories, notably sum, tensor, and distributive tensor, reflecting the ways in which the various computational effects are usually combined, thus giving denotational semantics for the combinations.",
+    "publicationDate": "2006-08-01",
+    "citations": 26
+  },
+  {
+    "source": "openalex",
+    "id": "10.1017/cbo9781107340985.008",
+    "title": "Aspects of Monads",
+    "abstract": "The objective of this chapter is to give the reader an understanding of monads and their associated algebraic structures, as well as some of their applications. Monads first arose explicitly in homological algebra in the late 1950s and early 1960s. Comonads, i.e. monads in the dual of a category, first appear in Godement [15] who used the flabby sheaf comonad for resolving sheaves to compute sheaf co-homology. These structures were formalized and then applied to homotopy theory and homology theory by Huber, Barr, and Beck in [17, 4, 8]. In fact the history of the subject has been closely connected with applications. The applications to algebraic structures were initiated by the description of the algebras for a monad by Eilenberg and Moore [14] and closely related work of Kleisli [19]. Those mathematical structures which can be defined using only operations and equations have always attracted the mathematicians by their beauty, simplicity and wide range of applications. The first published proof that monads capture equational classes of algebras is the isomorphism theorem of Linton [23], extending Lawvere's description of algebraic theories [21]. Beck realized that monads describe universal algebra in the category of sets and proved his famous monadicity theorem [8].",
+    "publicationDate": "2003-11-03",
+    "citations": 46
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/s0079-8169(08)61755-9",
+    "title": "3 Universal Algebra",
+    "abstract": "",
+    "publicationDate": "1970-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s10485-022-09684-y",
+    "title": "Bifold Algebras and Commutants for Enriched Algebraic Theories",
+    "abstract": "",
+    "publicationDate": "2022-07-08",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.1110.3294",
+    "title": "Algebraic theories, monads, and arities",
+    "abstract": "Monads are of interest both in semantics and in higher dimensional algebra. It turns out that the idea behind usual notion finitary monads (whose values on all sets can be computed from their values on finite sets) extends to a more general class of monads called monads with arities, so that not only algebraic theories can be computed from a proper set of arities, but also more general structures like n-categories, the computing process being realized using Kan extensions. This Master thesis compiles the required material in order to understand this question of arities and reconstruction of monads, and tries to give some examples of relevant interest from both semantics and higher category theory. A discussion on the promising field of operads is then provided as appendix.",
+    "publicationDate": "2011-10-14",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s10485-017-9503-1",
+    "title": "Commutants for Enriched Algebraic Theories and Monads",
+    "abstract": "",
+    "publicationDate": "2017-10-09",
+    "citations": 14
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.jpaa.2014.02.018",
+    "title": "Lawvere theories, finitary monads and Cauchy-completion",
+    "abstract": "",
+    "publicationDate": "2014-03-17",
+    "citations": 12
+  }
+]

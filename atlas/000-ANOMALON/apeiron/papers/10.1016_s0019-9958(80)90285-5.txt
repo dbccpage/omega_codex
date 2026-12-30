@@ -1,0 +1,12 @@
+# Inductive inference of formal languages from positive data
+Dana Angluin
+1980-05-01 · 944 citations
+DOI: https://doi.org/10.1016/s0019-9958(80)90285-5
+PDF: https://www.sciencedirect.com/science/article/pii/S0019995880902855/pdf
+
+(No abstract available from OpenAlex.)
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

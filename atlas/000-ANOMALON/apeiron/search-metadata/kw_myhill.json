@@ -1,0 +1,126 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2601.15104",
+    "title": "A Myhill-Nerode Characterization and Active Learning for One-Clock Timed Automata",
+    "abstract": "We present a Myhill-Nerode style characterization for languages recognized by one-clock deterministic timed automata (1-DTA). Although there is only one clock, distinct automata may reset it differently along the same word. This adds a significant challenge in the search for a canonical automaton. Our characterization is based on a new perspective of 1-DTAs in terms of \"half-integral\" words that they accept, along with the reset information encoded by them. We apply our results to develop L* style algorithms that learn the canonical 1-DTA.",
+    "publicationDate": "2026-01-21T15:46:49.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A Myhill-Nerode Characterization and Active\nLearning for One-Clock Timed Automata\nKyveli Doveri\n1[0000-0001-9403-2860]\n, Pierre Ganty\n2[0000-0002-3625-6003]\n, and\nB. Srivathsan\n3,4[0000-0002-1351-8824..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "... of regular languages like Angluin’s L\n∗ \nalgorithm [6].\nOur focus in this paper is on developing a Myhill-Nerode characterization, a\ncanonical representation and, finally, an active learning algorith..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2603.21399",
+    "title": "The Myhill-Nerode Theorem for Bounded Interaction: Canonical Abstractions via Agent-Bounded Indistinguishability",
+    "abstract": "Any capacity-limited observer induces a canonical quotient on its environment: two situations that no bounded agent can distinguish are, for that agent, the same. We formalise this for finite POMDPs. A fixed probe family of finite-state controllers induces a closed-loop Wasserstein pseudometric on observation histories and a probe-exact quotient merging histories that no controller in the family can distinguish. The quotient is canonical, minimal, and unique-a bounded-interaction analogue of the Myhill-Nerode theorem. For clock-aware probes, it is exactly decision-sufficient for objectives that depend only on the agent's observations and actions; for latent-state rewards, we use an observation-Lipschitz approximation bound. The main theorem object is the clock-aware quotient; scalable deterministic-stationary experiments study a tractable coarsening with gap measured on small exact cases and explored empirically at larger scale. We validate theorem-level claims on Tiger and GridWorld. We also report operational case studies on Tiger, GridWorld, and RockSample as exploratory diagnostics of approximation behavior and runtime, not as theorem-facing evidence when no exact cross-family certificate is available; heavier stress tests are archived in the appendix and artifact package.",
+    "publicationDate": "2026-03-22T20:59:31.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "The Myhill–Nerode Theorem for Bounded\nInteraction:\nCanonical Abstractions via Agent-Bounded\nIndistinguishability\nAnthony T Nixon\n∗\nAbstract\nAny capacity-limited observer induces a canonical quotient o..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...traction target is therefore not the full belief space, but the quotient induced\nby bounded-agent indistinguishability. In classical Myhill–Nerode terms, two prefixes are merged\nwhen no admissible fut..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1211.1299",
+    "title": "Myhill-Nerode methods for hypergraphs",
+    "abstract": "We give an analog of the Myhill-Nerode methods from formal language theory for hypergraphs and use it to derive the following results for two NP-hard hypergraph problems:\n* We provide an algorithm for testing whether a hypergraph has cutwidth at most k that runs in linear time for constant k. In terms of parameterized complexity theory, the problem is fixed-parameter linear parameterized by k.\n* We show that it is not expressible in monadic second-order logic whether a hypergraph has bounded (fractional, generalized) hypertree width. The proof leads us to conjecture that, in terms of parameterized complexity theory, these problems are W[1]-hard parameterized by the incidence treewidth (the treewidth of the incidence graph).\nThus, in the form of the Myhill-Nerode theorem for hypergraphs, we obtain a method to derive linear-time algorithms and to obtain indicators for intractability for hypergraph problems parameterized by incidence treewidth.\nIn an appendix, we point out an error and a fix to the proof of the Myhill-Nerode theorem for graphs in Downey and Fellow's book on parameterized complexity.",
+    "publicationDate": "2012-11-06T16:36:55.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Myhill-Nerode methods for hypergraphs\n∗\nRen´e van Bevern\n1\n, Rodney G. Downey\n2\n, Michael R. Fellows\n3\n,\nSerge Gaspers\n4\n, and Frances A. Rosamond\n3\n1\nInstitut f¨ur Softwaretechnik und Theoretische In..."
+      },
+      {
+        "pageNumber": 3,
+        "snippet": "...arameterized complexity assumption FPT 6 = W[1].\nOur work extends the graph-theoretic analog of the Myhill-Nerode char-\nacterization of regular languages to hypergraphs. In this way, we provide\na meth..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.21405",
+    "title": "Two Directions of FSM Stepping: Deriving KMP, Boyer-Moore, Character-Class, and $\\varepsilon$-Free Regular-Expression Matchers via Path-Sensitive Binding-Time Analysis",
+    "abstract": "Multiple derivations of settled theorems matter because a structural proof supplies a transferable lens across neighboring problems. Starting from a naive all-matches runner sliding a length-$N$ single-window finite-state machine across a buffer $B$, we parameterize stepping direction (forward $\\rightarrow$ vs. retrograde $\\leftarrow$) and specialize restarts via path-sensitive information propagation over the powerset lattice $\\mathcal{K} = (\\mathcal{P}(\\Sigma), \\subseteq)$.\nOver literal strings, forward specialization derives Weak KMP ($\\pi$) and Strong KMP ($\\mathrm{next}$), while retrograde specialization derives Boyer-Moore, Horspool, and Galil prefix-memory skipping along a $2 \\times 2$ axis of direction (boundary vs. interior overlap) and cross-shift memory (remember vs. forget). Generalizing to non-empty character classes $R = C_0 \\cdots C_{N-1}$ yields an exact 4-way Myhill-Nerode characterization: $\\mathscr{L}(\\Sigma^* \\cdot R)$ admits an oblivious $\\le (N+1)$-state DFA (hence $N+1$ states) iff $R$ is forward-BTA-clean, iff partial-overlap Case 3 never occurs; non-clean patterns require $\\ge N+2$ states (reaching $2^N$ on $\\{\\mathtt{a}\\}\\Sigma^{N-1}$ and strictly growing chains), whereas forgetful retrograde Class-BM uses $O(N + |\\Sigma|)$ shift tables on arbitrary class patterns. For $\\varepsilon$-free regular expressions ($\\ell_{\\min}(R) \\ge 1$), we connect forward Brzozowski derivatives to BNDM factor skips and Class-BM filtering over both a syntactic envelope ($\\mathrm{firstAt}$) and a provably sharp derivative envelope ($\\mathrm{exactAt}$). Core theorems and executable runners are mechanized in 6,342 lines of self-contained --safe --without-K Agda 2.9.0.",
+    "publicationDate": "2026-12-14T03:14:50.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.11161",
+    "title": "Proximal Myhill-type theorems for $m$-expansive amenable semigroup actions",
+    "abstract": "The Garden of Eden theorem relates surjectivity to a weak injectivity condition for cellular automata on amenable groups. Li extended the Myhill implication to expansive actions of countable amenable groups with weak specification. We consider two simultaneous relaxations: the group is replaced by a cancellative amenable semigroup, and expansiveness by m-expansiveness. The loss of ordinary expansiveness removes homoclinic rigidity, so we introduce a proximal analogue of pre-injectivity. Our main result shows that, for a surjective action of an infinite countable cancellative left-amenable semigroup on a compact metric space, m-expansiveness plus weak specification forces every continuous equivariant map injective on each proximal set to be surjective. The proof uses entropy detection at a fixed scale, a strict entropy gap from weak specification, and finite multiplicity to produce proximal pairs from uniformly close points. We also give a one-dimensional variant under shadowing and examples clarifying the assumptions.",
+    "publicationDate": "2026-11-08T06:01:04.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.22553",
+    "title": "Local distinguishability of five six-partite orthogonal product states",
+    "abstract": "The local distinguishability of a set of orthogonal quantum states can be used to reduce the amount of quantum state transmission in quantum protocols and lower system operational costs and quantum resource overhead. In this paper, we investigate the local distinguishability of five six-partite orthogonal product states (OPSs), where any two states are orthogonal on only one subsystem. We classify all feasible sets of five six-partite OPSs into five categories with 249 cases in total, and prove that these sets can be perfectly distinguished by local operations and classical communication, except for two cases. For five six-partite OPSs corresponding to these two exceptional cases, we further discuss their local distinguishability. Our work fully characterizes the local distinguishability of all feasible sets of five six-partite OPSs.",
+    "publicationDate": "2026-11-17T10:43:04.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Local distinguishability of five six-partite orthogonal product states\nBen-Hao Zhao,\n1 \nDong-Huan Jiang,\n2 \nYu-Guang Yang,\n3 \nand Guang-Bao Xu\n1, ∗\n1\nCollege of Computer Science and Engineering, Shand..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...an be\nclassified into three categories, i.e., (4, 1, 1), (3, 2, 1), and\n(2, 2, 2) [31]. Their local distinguishability is presented\nin the lemmas below.\nLemma 3. [31] Four tripartite OPSs with the vec..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2210.08298",
+    "title": "Myhill-Nerode Theorem for Higher-Dimensional Automata",
+    "abstract": "We establish a Myhill-Nerode type theorem for higher-dimensional automata (HDAs), stating that a language is regular if and only if it has finite prefix quotient. HDAs extend standard automata with additional structure, making it possible to distinguish between interleavings and concurrency. We also introduce deterministic HDAs and show that not all HDAs are determinizable, that is, there exist regular languages that cannot be recognised by a deterministic HDA. Using our theorem, we develop an internal characterisation of deterministic languages. Lastly, we develop analogues of the Myhill-Nerode construction and of determinacy for HDAs with interfaces.",
+    "publicationDate": "2022-10-15T13:50:59.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...cae 192(3-4) : 219–259 (2024) 219\nAvailable at IOS Press through:\nhttps://doi.org/10.3233/FI-242194\nMyhill-Nerode Theorem for Higher-Dimensional Automata\nUli Fahrenberg\n*\nEPITA Research Laboratory (LR..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "220 U. Fahrenberg and K. Ziemia´nski / Myhill-Nerode Theorem for Higher-Dimensional Automata\na b\na b\nb a\na b\nb a\na b\nFigure 1: Petri net and HDA models distinguishing interleaving from non-interleavin..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.04105",
+    "title": "Anti-distinguishability of quantum channels",
+    "abstract": "We study single-query perfect anti-distinguishability/exclusion tasks of finite quantum channel ensembles, primarily using associated Choi operators and process POVMs. Weak perfect anti-distinguishability requires each measurement outcome to exclude an ensemble candidate with certainty, whereas the strong form additionally requires every candidate to have an exclusion outcome occurring with non-zero probability. For pairs of channels, both coincide with perfect distinguishability, whereas larger ensembles exhibit separations. We derive Choi-operator-support-based obstructions: weak exclusion requires at least two rank-deficient Choi operators, while strong exclusion requires the support of every candidate Choi operator to be strictly contained in the joint Choi support. The common Choi support must also lie in the kernel of the PPOVM normalisation. For commuting Choi operators, this condition is sufficient for weak exclusion when the normalisation also commutes with them. Conversely, a nonzero admixture of the same noise channel into every candidate precludes weak exclusion for any probe. We apply these results to measure-and-prepare, state-space contraction, Pauli, and replacer channels. In particular, the full permutation-channel ensemble of an unlabeled POVM is strongly anti-distinguishable exactly when some POVM effect is rank-deficient, while replacer-channel exclusion reduces to state exclusion. A Choi-commuting ensemble exhibits strong exclusion with an unassisted probe although no positive-definite PPOVM normalisation permits even weak exclusion. In contrast, commuting qubit phase gates, whose Choi operators need not commute, admit exact convex-hull criteria for weak and strong exclusion, both attainable without assistance.",
+    "publicationDate": "2026-11-03T00:26:33.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Anti-distinguishability of quantum channels\nArdra Ajitha Vijayan \n1 \nand Nidhin Sudarsanan Ragini \n2, 3, ∗\n1\nInstitute of Physics, Slovak Academy of Sciences, Dubravska cesta 9, Bratislava 845 11, Slo..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...er a single query permits per-\nfect exclusion. The distinction between weak and strong\nperfect anti-distinguishability is important here: requir-\ning every candidate to have an exclusion outcome that\n..."
+      }
+    ]
+  }
+]

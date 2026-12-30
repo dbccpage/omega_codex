@@ -1,0 +1,66 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1016/j.jmp.2005.06.008",
+    "title": "Model selection by normalized maximum likelihood",
+    "abstract": "",
+    "publicationDate": "2005-08-11",
+    "citations": 145
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2103.03872",
+    "title": "Rissanen Data Analysis: Examining Dataset Characteristics via Description Length",
+    "abstract": "We introduce a method to determine if a certain capability helps to achieve an accurate model of given data. We view labels as being generated from the inputs by a program composed of subroutines with different capabilities, and we posit that a subroutine is useful if and only if the minimal program that invokes it is shorter than the one that does not. Since minimum program length is uncomputable, we instead estimate the labels' minimum description length (MDL) as a proxy, giving us a theoretically-grounded method for analyzing dataset characteristics. We call the method Rissanen Data Analysis (RDA) after the father of MDL, and we showcase its applicability on a wide variety of settings in NLP, ranging from evaluating the utility of generating subquestions before answering a question, to analyzing the value of rationales and explanations, to investigating the importance of different parts of speech, and uncovering dataset gender bias.",
+    "publicationDate": "2021-07-01",
+    "citations": 26
+  },
+  {
+    "source": "openalex",
+    "id": "W2292287838",
+    "title": "Model Selection via Rate-Distortion Theory (Invited Paper)",
+    "abstract": "Rissanen's Minimum Description Length (MDL) principle for model selection proposes that, among a predetermined collection of models, we choose the one which assigns the shortest description to the data at hand. In this context, a \\description is a lossless representation of the data that also takes into account the cost of describing the chosen model itself. We examine how the MDL principle might extend to the case when the requirement for lossless coding is relaxed (lossy compression), and we outline some of the mathematical and conceptual ingredients that facilitate this extension",
+    "publicationDate": "2000-01-01",
+    "citations": 3
+  },
+  {
+    "source": "openalex",
+    "id": "10.1111/j.1751-5823.2001.tb00456.x",
+    "title": "Schwarz, Wallace, and Rissanen: Intertwining Themes in Theories of Model Selection",
+    "abstract": "Summary Investigators interested in model order estimation have tended to divide themselves into widely separated camps; this survey of the contributions of Schwarz, Wallace, Rissanen, and their coworkers attempts to build bridges between the various viewpoints, illuminating connections which may have previously gone unnoticed and clarifying misconceptions which seem to have propagated in the applied literature. Our tour begins with Schwarz's approximation of Bayesian integrals via Laplace's method. We then introduce the concepts underlying Rissanen's minimum description length principle via a Bayesian scenario with a known prior; this provides the groundwork for understanding his more complex non‐Bayesian MDL which employs a “universal” encoding of the integers. Rissanen's method of parameter truncation is contrasted with that employed in various versions of Wallace's minimum message length criteria. Rissanen's more recent notion of stochastic complexity is outlined in terms of Bernardo's information‐theoretic derivation of the Jeffreys prior.",
+    "publicationDate": "2001-08-01",
+    "citations": 144
+  },
+  {
+    "source": "openalex",
+    "id": "10.1080/00207179008953543",
+    "title": "Relations between information criteria for model-structure selection Part 2. Modelling by shortest data description",
+    "abstract": "The structure selection of stochastic dynamic models by the predictive least squares (PLS) criterion introduced by Rissanen and Wertz (1985) is investigated in this paper in view of its relations to the bayesian estimator and to information criteria with a penalty term. It is shown that in the autoregressive case the strong consistency of the PLS criterion can be derived from the strong consistency of the bayesian order estimator.",
+    "publicationDate": "1990-08-01",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "10.6062/jcis.2011.02.02.0040",
+    "title": "Selection of Niche-based Models With Minimum Description Length",
+    "abstract": "Environmental issues are calling the attention of people all over the world, mainly in Brazil, which has one of the richest fauna and flora on Earth. Modeling of species geographical distribution is a technique that has been applied in many tasks related to biodiversity conservation. One of the problems of modeling species geographical distribution is to select an adequate set of environmental layers. A frequency distribution of each environmental layer can be represented by a histogram and the cut points of the histograms can be viewed as models. One of the classical problems in selecting a model is overfitting, that is, the super adjustment of the model to the observed data. The Minimum Description Length (MDL) principle has the property of avoiding overfitting when learning the parameters of the model. Thus, this is a promising strategy to be applied in the selection of any kind of model. The MDL principle searches for a model with the shortest description based on the observed data. This is done by finding regularities in data that are used to compress them. This principle was already successfully applied to probability density estimation by regular histograms. Nevertheless, there is a waste in the model representation when the data is non-uniformly distributed because of the high bin count needed to represent the details of high density data. Thus, the aim is to present how the MDL principle with irregular histograms can be used to select a good set of environmental layers. This strategy prevents the waste when representing parts of the data with low density. Keywords applied computing in space and environmental sciences, scientific computing in multidisciplinary topic, Niche-based modeling, Minimum Description Length principle. References [1] GRAHAM CH, FERRIER S, HUETTMAN F, MORITZ C & PETERSON AT. 2004. New developments in museum-based informatics and applications in biodiversity analysis, TRENDS in Ecology and Evolution, 19(9): 497-503. [2] RODRIGUES FA, AVILLA AO, RODRIGUES ESC, CORRÊA PLP, SARAIVA AM & ROCHA, RLA, 2009. Species distribution modeling with neural networks. e-Biosphere 2009, London - UK. [3] LORENA AC, SIQUEIRA MF, GIOVANNI R, CARVALHO ACPLF & PRATI RC. 2008. Potential Distribution Modelling Using Machine Learning Classifiers. In: The Twenty First International Conference on Industrial, Engineering & Other Applications of Applied Intelligent Systems, 2008, Wroclaw. Lecture Notes in Artificial Intelligence, 5027: 255-264. [4] PERSONA L, CORRÊA PLP & SARAIVA AM. 2003. Environmental Niche Modeling in Biodiversity with Genetic Algorithms. In: 2nd International Information and Telecommunication Technologies Symposium, Florianópolis. Proceedings of the IEEE - I2TS'2003. (In Portuguese). [5] PHILLIPS SJ, ANDERSON RP & SCHAPIRE RE. 2006. Maximum entropy modeling of species geographic distributions. Ecological Modelling, 190: 231-259. [6] GRÜNWALD PD. 2005. Introducing the Minimum Description Length Principle. Advances in Minimum Description Length - Theory and Applications. The MIT Press, 2005, pp. 3-21. [7] KONTKANEN P & MYLLYMÄKI P. 2007. MDL histogram density estimation. In: M. Meila and S. Shen, editors, Proceedings of the Eleventh International Workshop on Artificial Intelligence and Statistics. [8] CHAPEAU-BLONDEAU F & ROUSSEAU D. 2009. The minimum description length principle for probability density estimation by regular histograms. Physica A, 388: 3969-3984. [9] HUTCHINSON GE. 1981. Introduction to Ecology of Populations. Barcelona, Editorial Blume, 492p. (In Spanish). [10] SIQUEIRA MF. 2005. Use of Fundamental Niche Modeling in the Pattern Evaluation of Vegetal Species Geographic Distribution. PhD Thesis. Department of Ambient Engineering of University of São Carlos. São Carlos/SP - Brazil. (In Portuguese). [11] SANTANA F, SIQUEIRA MF, SARAIVA AM & CORRÊA PLP. 2008. A reference business process for ecological niche modelling. Ecological Informatics 3: 75-86. [12] LI M & VITŽANYI P. 1997. An Introduction to Kolmogorov Complexity and its Applications, Springer, Berlin. [13] RISSANEN J. 1986. Stochastic Complexity and Modeling. Annals of Statistics, 14(3): 1080-1100. [14] MUÑOZ MES, GIOVANNI R, SIQUEIRA MF, SUTTON T, BREWER P, PEREIRA RS, CANHOS DAL & CANHOS VP. 2009. openModeller: a generic approach to species' potential distribution modeling. GeoInformatica. [15] HIJMANS RJ, CAMERON SE, PARRA JL, JONES PG & JARVIS A. 2005. Very high resolution interpolated climate surfaces for global land areas. International Journal of Climatology, 25: 1965-1978. [16] RODRIGUES FA, RODRIGUES ESC, SATO LM, MIDORIKAWA ET, CORRÊA PLP & SARAIVA AM. 2008. Parallelization of the Jackknife Algorithm Applied to a Biodiversity Modeling System. Proceedings of the 7th International Information and Telecommunication Technologies Symposium - I2TS'2008, pp. 58-65.",
+    "publicationDate": "2011-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "W2622070237",
+    "title": "Pattern Discovery and Compression in Finite State Transducers",
+    "abstract": "Pattern Discovery and Compression in Finite State Transducers Giancarlo Schrementi Indiana University Michael Gasser Indiana University Abstract: Human languages are able to efficiently encode our environment because of their ability to recognize patterns in semantics and translate those patterns into a compressed syntax. This work describes evolving finite state transducers to efficiently encode their environment. The transducers are evolved using a genetic algorithm that makes use of the minimum description length (MDL) principal [1] to determine fitness. The MDL principle rewards transducers that produce compact, distinct encodings that the inverted form of the transducer is able to unambiguously decode. The environment that the transducers are encoding is a regular language that has structure for the transducers to discover and capture in their encodings. We show that this emphasis on successful decoding provides the genetic algorithm a strong incentive to find encodings that capture the structure inherent in the environment. The transducers are able to identify common components in the environment and distinctly represent them. [1] Jorma Rissanen. Modeling by the shortest data description. Automatica, 14:465471, 1978.",
+    "publicationDate": "2009-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.1802.07044",
+    "title": "The Description Length of Deep Learning Models",
+    "abstract": "Solomonoff's general theory of inference and the Minimum Description Length principle formalize Occam's razor, and hold that a good model of data is a model that is good at losslessly compressing the data, including the cost of describing the model itself. Deep neural networks might seem to go against this principle given the large number of parameters to be encoded. We demonstrate experimentally the ability of deep neural networks to compress the training data even when accounting for parameter encoding. The compression viewpoint originally motivated the use of variational methods in neural networks. Unexpectedly, we found that these variational methods provide surprisingly poor compression bounds, despite being explicitly built to minimize such bounds. This might explain the relatively poor practical performance of variational methods in deep learning. On the other hand, simple incremental encoding methods yield excellent compression values on deep networks, vindicating Solomonoff's approach.",
+    "publicationDate": "2018-12-02",
+    "citations": 142
+  }
+]

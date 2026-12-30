@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.5109/13444",
+    "title": "INDUCTIVE INFERENCE OF FORMAL LANGUAGES",
+    "abstract": "This paper develops a mathematical theory of language identification from a set theoretic viewpoint. We investigate two types of language classes called M-finite thickness and finite elasticity as a hypothesis space of an inductive inference machine. It is known that both of the families of such classes include interesting and important classes and are substantially large. For a class with M-finite thickness, we first show some equivalences between several key concepts in language identification such as a finite tell-tale and others. We also show that M-finite thickness is preserved under some operations such as intersection, concatenation and so on as well as finite elasticity, except union operation. Then we apply those results to problems of inferability in the criteria of ordinary identification in the limit or inductive refutable identification proposed by Mukouchi and Arikawa as a framework for machine discovery. In particular, we present a characterization theorem and some useful sufficient conditions for inductive refutable inferability from complete data, in case a hypothesis space has M-finite thickness. Furthermore, we discuss inductive inference of length-bounded elementary formal systems as a framework for defining target languages.",
+    "publicationDate": "1995-03-01",
+    "citations": 24
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/s0019-9958(80)90285-5",
+    "title": "Inductive inference of formal languages from positive data",
+    "abstract": "",
+    "publicationDate": "1980-05-01",
+    "citations": 944
+  },
+  {
+    "source": "openalex",
+    "id": "W2528720593",
+    "title": "Definite Inductive Inference as a Successful Identification Criterion",
+    "abstract": "A majority of studies on inductive inference of formal languages and models of logic programings have mainly used Gold's identification in the limit as a correct inference criterion. However, in this criterion, we can not decide in general whether the inference terminates or not, and the results of the inference involve some risks. In this paper, we consider the definite inductive inference as a successful identification criterion. The definite inference machine produces a unique guess just once when it convinces the termination of the inference, and the result does not involve any risk at all. We discuss the necessary and sufficient conditions for definite inductive inferability from positive data and complete data respectively.",
+    "publicationDate": "1991-12-24",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "10.11501/3075487",
+    "title": "INDUCTIVE INFERENCE OF RECURSIVE CONCEPTS",
+    "abstract": "Inductive inference is a process of hypothesizing a general rule from examples. As a successful inference criterion for inductive inference of formal languages and models of logic programming, we have mainly used Gold's identification in the limit. An inference machine M is said to infer a concept L in the limit, if the sequence of guesses from M which is successively fed a sequence of examples of L converges to a correct expression of L, that is, all guesses from M become a unique expression in a finite time and that the expression is a correct one. A class, or a hypothesis space, is said to be inferable in the limit, if there is an inference machine M which infers every concept in the class. In the present thesis, we mainly investigate three criteria related to the identification in the limit. As we will see, they are necessary for practical applications of machine learning or machine discovery. The first criterion requires an inference machine to produce a unique guess. That is, we apply so-called finite identification to concept learning. As stated above, ordinary inductive inference is an infinite process. Thus we can not decide in general whether a sequence of guesses from an inference machine has converged or not at a certain time. To the contrary, in the criterion of finite identification, if an inference machine produces a guess, then it is a conclusive answer. The second criterion requires an inference machine to refute a hypothesis space in question, if a target concept is not in the hypothesis space. In the ordinary inductive inference, the behavior of an inference machine is not specified, when we feed examples of a target concept not belonging to the hypothesis space. That is, we implicitly assume that every target concept belongs to the hypothesis space. As far as data or facts are presented according to a concept that is unknown but guaranteed to be in the hypothesis space, the machine will eventually identify the hypothesis. However this assumption is not appropriate, if we want an inference machine to infer or to discover an unknown rule which explains examples or data obtained from scientific experiments. Thus we propose a successful inference criterion where, if there is no concept in the hypothesis space which coincides with a target concept, then an inference machine explicitly tells us this and stops in a finite time. The third criterion requires an inference machine to infer a minimal concept within the hypothesis space concerned. In actual applications of inductive inference, there are many cases where we want an inference machine to infer an approximate concept within the hypothesis space, even when there is no concept which exactly coincides with the target concept. Here we take a minimal concept as an approximate concept within the hypothesis space, and discuss inferability of a minimal concept of the target concept which may not belong to the hypothesis space. That is, we force an inference machine to converge to an expression of a minimal concept of the target concept, if there is a minimal concept of the target concept within the hypothesis space. In the present thesis, we discuss inferability of recursive concepts under the above three criteria, and show some necessary and sufficient conditions for inferability and some comparisons between inferable classes. Furthermore as practical and concrete hypothesis spaces, we take the classes definable by so-called lengt h-bounded elementary formal systems (EFS's, for short) and discuss their inferability in the above three criteria. In 1990, Shinohara showed that the classes definable by length-bounded EFS's with at most n axioms are inferable in the limit from positive data for any n 2: 1. In the present thesis, we show that the above classes are also refutably inferable from complete data, i.e. positive and negative data, as well as minimally inferable from positive data. This means that there are rich hypothesis spaces that are refutably inferable from complete data or minimally inferable from positive data.",
+    "publicationDate": "1994-03-25",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/3-540-56004-1_18",
+    "title": "Characterization of finite identification",
+    "abstract": "",
+    "publicationDate": "1992-01-01",
+    "citations": 62
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/322326.322334",
+    "title": "Inference of Reversible Languages",
+    "abstract": "A famdy of efficient algorithms for referring certain subclasses of the regular languages from fmtte posttwe samples is presented These subclasses are the k-reversible languages, for k = 0, 1, 2, ....For each k there is an algorithm for finding the smallest k-reversible language containing any fimte posluve sample. It ts shown how to use this algorithm to do correct identification m the ILmlt of the kreversible languages from posmve data A reversible language is one that Is k-reverstble for some k __ 0. An efficient algonthrn is presented for mfernng reversible languages from posmve and negative examples, and it is shown that it leads to correct identification m the hmlt of the class of reversible languages. Numerous examples are gtven to dlustrate the algorithms and their behawor Categories and Subject Descriptors F 1 1 [Computation by Abstract Devices] Models of ComputaUon-automata, F 4 3 [Mathematical Logic and Formal Languages] Formal Languages--classes defined by grammars or automata; 1 2 6 [Artificial Intelligence] Learnmg--mductlon, 1.5 1 [Pattern Recognition] Models--structural",
+    "publicationDate": "1982-07-01",
+    "citations": 586
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/238061.238093",
+    "title": "Elementary formal systems, intrinsic complexity, and procrastination",
+    "abstract": "Recently, rich subclasses of elementary formal systems (EFS) have been shown to be identifiable in the limit from only positive data. Examples of these classes are Angluin's pattern languages, unions of pattern languages by Wright and Shinohara, and classes of languages definable by length-bounded elementary formal systems studied by Shinohara. The present paper employs two distinct bodies of abstract studies in the inductive inference literature to analyze the learnability of the these concrete classes. The first approach, introduced by Freivalds and Smith, uses constructive ordinals to bound the number of mind changes. w denotes the first limit ordinal. An ordinal mind change bound of u means that identification can be possibility of using abstract results of inductive inference to gain insights into inductive logic programming.",
+    "publicationDate": "1996-01-01",
+    "citations": 7
+  },
+  {
+    "source": "openalex",
+    "id": "10.1006/inco.1996.2614",
+    "title": "Elementary Formal Systems, Intrinsic Complexity, and Procrastination",
+    "abstract": "",
+    "publicationDate": "1997-01-01",
+    "citations": 32
+  },
+  {
+    "source": "openalex",
+    "id": "10.18653/v1/2024.eacl-long.13",
+    "title": "Language Models as Inductive Reasoners",
+    "abstract": "Inductive reasoning is a core component of human intelligence. In the past research of inductive reasoning within computer science, formal language is used as representations of knowledge (facts and rules, more specifically). However, formal language can cause systematic problems for inductive reasoning such as disability of handling raw input such as natural language, sensitiveness to mislabeled data, and incapacity to handle ambiguous input. To this end, we propose a new paradigm (task) for inductive reasoning, which is to induce natural language rules from natural language facts, and create a dataset termed DEER containing 1.2k rule-fact pairs for the task, where rules and facts are written in natural language. New automatic metrics are also proposed and analysed for the evaluation of this task. With DEER, we investigate a modern approach for inductive reasoning where we use natural language as representation for knowledge instead of formal language and use pretrained language models as ”reasoners”. Moreover, we provide the first and comprehensive analysis of how well pretrained language models can induce natural language rules from natural language facts. We also propose a new framework drawing insights from philosophy literature for this task, which we show in the experiment section that surpasses baselines in both automatic and human evaluations. We discuss about our future perspectives for inductive reasoning in Section 7. Dataset and code are available at https://github.com/ZonglinY/Inductive_Reasoning.",
+    "publicationDate": "2024-01-01",
+    "citations": 97
+  },
+  {
+    "source": "openalex",
+    "id": "W2147152274",
+    "title": "Polynomial Identification in the Limit of Substitutable Context-free Languages",
+    "abstract": "This paper formalises the idea of substitutability introduced by Zellig Harris in the 1950s and makes it the basis for a learning algorithm from positive data only for a subclass of context-free languages. We show that there is a polynomial characteristic set, and thus prove polynomial identification in the limit of this class. We discuss the relationship of this class of languages to other common classes discussed in grammatical inference. It transpires that it is not necessary to identify constituents in order to learn a context-free language -- it is sufficient to identify the syntactic congruence, and the operations of the syntactic monoid can be converted into a context-free grammar. We also discuss modifications to the algorithm that produces a reduction system rather than a context-free grammar, that will be much more compact. We discuss the relationship to Angluin's notion of reversibility for regular languages. We also demonstrate that an implementation of this algorithm is capable of learning a classic example of structure dependent syntax in English: this constitutes a refutation of an argument that has been used in support of nativist theories of language.",
+    "publicationDate": "2007-12-01",
+    "citations": 124
+  }
+]

@@ -1,0 +1,124 @@
+alphaXiv: https://www.alphaxiv.org/abs/2602.05216
+GitHub: https://github.com/uw-math-ai/TheoremSearch
+
+This report provides a detailed analysis of the research paper titled "Semantic Search over 9 Million Mathematical Theorems," covering its authorship, context within the research landscape, objectives, methodology, key findings, and significance.
+
+---
+
+### **Detailed Report: Semantic Search over 9 Million Mathematical Theorems**
+
+### **1. Authors and Institution(s)**
+
+The research was conducted by Luke Alexander, Eric Leonen, Sophie Szeto, Artemii Remizov, Ignacio Tejeda, Jarod Alper, Giovanni Inchiostro, and Vasily Ilin. The primary affiliation for all authors is the Math AI Lab at the University of Washington, Seattle, United States. Several authors also hold affiliations with specific departments at the University of Washington, including the Department of Mathematics, the Department of Applied and Computational Mathematical Sciences, and the Paul G. Allen School of Computer Science and Engineering. One author is additionally affiliated with Lake Washington High School, Kirkland, United States. Vasily Ilin is designated as the corresponding author.
+
+### **2. How this Work Fits into the Broader Research Landscape**
+
+The field of mathematical information retrieval (MathIR) has traditionally focused on formula-level search or question-answering over structured datasets. Early efforts, such as the NTCIR Math Tasks and ARQMath shared tasks, established benchmarks for formula search over corpora like arXiv and Math Stack Exchange. While these initiatives have advanced the retrieval of mathematical formulas, the semantic understanding and retrieval of complete mathematical statements in their natural language or semi-formal (LaTeX) forms have remained a challenge. A recent survey by Dadure et al. (2024) highlighted this gap, noting that semantic understanding of mathematical statements continues to be an open problem.
+
+Concurrently, advancements in dense retrieval and large language models (LLMs) have enabled more sophisticated semantic search capabilities across various domains. Dual-encoder architectures, such as Dense Passage Retrieval (DPR) and Sentence-BERT, allow for embedding queries and documents into a shared semantic space, facilitating efficient similarity search. LLM-augmented search, often employing Retrieval-Augmented Generation (RAG), combines these retrieval mechanisms with generative models to ground responses in retrieved documents. However, the application of these techniques to highly technical and symbolically dense corpora like mathematical theorems presents specific challenges, as standard embedding models may not effectively handle symbolic notation (Bleckmann & Tschisgale, 2025; Peng et al., 2021).
+
+In the realm of formal mathematics, several projects have emerged to provide semantic search capabilities for proof assistant libraries. LeanSearch, ReProver, Numina-Lean-Agent, LeanFinder, and LeanExplore are examples of systems that support retrieval over formalized theorems (e.g., in Mathlib4). These systems often generate natural language descriptions from formal proofs to enable semantic search. However, formal libraries represent only a fraction of the total mathematical knowledge, with a vast majority existing in informal LaTeX documents.
+
+Existing scientific literature search tools, such as Google Scholar, Semantic Scholar, and arXiv, primarily offer document-level retrieval. While LLMs with web access (e.g., GPT-4, Gemini) can provide answers to mathematical questions and sometimes locate relevant papers, they often struggle to pinpoint specific theorem statements, occasionally providing incorrect references or failing to locate the precise content.
+
+This research addresses a critical unmet need by extending semantic retrieval to millions of informal, human-authored LaTeX theorem statements at scale. It bridges the gap between general semantic search advancements and the specialized requirements of mathematical texts, moving beyond formula-level or formal-library-specific search to provide direct theorem-level access within the broader informal mathematical literature. By focusing on generating natural-language "slogans" from LaTeX theorems, the work adapts modern dense retrieval techniques to overcome the symbolic challenges of mathematical text, thereby offering a more granular and precise search experience than existing document-level tools or general LLMs.
+
+### **3. Key Objectives and Motivation**
+
+The core motivation for this research stems from the inherent organization of mathematical knowledge and the limitations of existing search technologies. Mathematical discourse is fundamentally structured around discrete, self-contained results, such as theorems, lemmas, propositions, and corollaries. These statements serve as the foundational units of reasoning for both human mathematicians engaged in research and automated proof systems designed to generate or verify proofs.
+
+However, current tools for accessing mathematical literature largely operate at the granularity of entire documents or papers. General academic search engines like Google Scholar, arXiv, and even contemporary large language models equipped with web access, typically retrieve full papers in response to a query. This forces users to manually navigate and scan lengthy documents to locate a specific theorem, lemma, or proposition that directly addresses their informational need. This manual process is time-consuming and inefficient.
+
+The practical implications of this gap are substantial. Researchers attempting to prove new results must first ascertain whether similar or identical statements already exist in the extensive literature, a task made difficult by document-level search. The paper cites studies indicating that a percentage of withdrawn preprints are due to results having been previously established, illustrating the problem of redundant research. Similarly, AI systems engaged in formal proof generation could significantly benefit from the ability to retrieve relevant intermediate lemmas to guide their search, preventing the "re-solving" of already established results, as observed in some AI-driven mathematical projects.
+
+Given this context, the key objectives of this work are:
+
+1.  **To construct and release a large-scale, unified corpus of mathematical theorem statements:** This involves extracting millions of individual theorem, lemma, proposition, and corollary statements from a diverse set of sources, primarily arXiv, along with structured repositories like the Stacks Project and ProofWiki. The aim is to create the largest publicly available collection of human-authored, research-level informal mathematical theorems to date.
+2.  **To systematically study and optimize semantic retrieval methodologies for mathematical theorems:** The research seeks to understand how various representation choices—including the contextual information provided during slogan generation, the selection of the underlying large language model for generating natural-language descriptions ("slogans"), the choice of embedding model, and prompting strategies—affect the quality of semantic retrieval over this highly technical corpus. A specific hypothesis is that natural-language slogans will significantly outperform direct embedding of raw LaTeX formulations.
+3.  **To demonstrate state-of-the-art retrieval performance for theorem-level search:** The objective is to develop an approach that substantially improves both theorem-level and paper-level retrieval quality compared to existing baselines, including advanced LLMs with web search capabilities and traditional academic search engines, on a curated evaluation set of queries formulated by professional mathematicians.
+4.  **To establish the feasibility and effectiveness of semantic theorem search at web scale:** By creating a robust system and demonstrating its superior performance, the work aims to validate that fine-grained semantic search for mathematical theorems is not only possible but also practical for real-world application.
+
+Ultimately, the motivation is to transform how mathematicians and AI agents interact with mathematical knowledge, moving from document-centric exploration to precise, statement-level retrieval, thereby enhancing efficiency, reducing redundancy, and facilitating new forms of AI-assisted mathematical discovery.
+
+### **4. Methodology and Approach**
+
+The methodology involves a multi-stage pipeline encompassing data collection, theorem parsing, natural-language representation generation, and dense retrieval.
+
+**4.1 Corpus Creation and Theorem Parsing**
+The research constructed a corpus of 9.2 million theorem statements. The majority (99.5%) of these theorems were sourced from arXiv papers tagged with various scientific categories (math, stat, cs, physics, eess, econ, q-fin, q-bio). The remaining 0.5% (38,974 theorems) were gathered from seven other sources: ProofWiki, the Stacks Project, the Open Logic Project, the CRing Project, Stacks and Moduli, the HoTT Book, and An Infinitely Large Napkin. These additional sources were selected for their verifiability and structured LaTeX content, often representing graduate-level mathematics.
+
+For arXiv papers, three parsing strategies were employed due to the varied ways authors define theorem environments:
+1.  **Node Search with plasTeX:** This method leveraged the `plasTeX` Python library to convert LaTeX sources into a structured node tree, traversing it to identify theorem-like environments. It extracted the theorem type, reference number, note, and body, successfully parsing approximately 6.9 million theorems from 422 thousand papers. Heuristics were applied to filter out malformed extractions (e.g., short bodies or specific trailing text).
+2.  **TeX Logging (Fallback):** For papers challenging for `plasTeX`, a custom LaTeX package was injected to log theorem data (type, number, note, body) during compilation. This yielded approximately 1.8 million theorems from 137 thousand papers.
+3.  **Regex-based Parsing (Fallback):** As a final fallback, regular expressions were used to identify theorem delimiters (`\begin{...}`, `\end{...}`, `\proclaim`, `\endproclaim`) and extract content, parsing about 542,000 theorems from 30,000 papers. This method did not capture reference numbers unless explicitly stated.
+
+For other sources:
+*   **GitHub-hosted projects:** A single regex-based parser was developed to extract theorems from the Stacks Project, Open Logic Project, CRing Project, HoTT Book, and An Infinitely Large Napkin, which uniformly used `\begin{...}` and `\end{...}` tags. It captured theorem name, body, label, and type, and generated source URLs.
+*   **ProofWiki:** A dedicated parser interfaced with the MediaWiki API to retrieve pages and extract theorem statements, cleaning wikitext markup and converting math blocks. Unique URLs for each theorem were preserved.
+
+**4.2 Theorem Representation (Slogan Generation)**
+To enable semantic search, each LaTeX theorem was converted into a short, natural-language description, termed a "slogan." This was achieved using the DeepSeek V3 large language model (LLM). The LLM was prompted to produce concise, declarative English descriptions, avoiding symbolic notation, proof details, and references to document structure.
+Three slogan-generation strategies were evaluated based on the context provided to the LLM:
+1.  **Body Only:** The prompt included only the parsed theorem body.
+2.  **Body + Abstract:** The prompt included the theorem body alongside the paper's abstract.
+3.  **Body + Introduction:** The prompt included the theorem body and the paper's introductory section.
+The LLM temperature was fixed at 0.2, and maximum output tokens at 1024. The total cost for corpus construction, primarily for LLM API calls, was approximately $6,000 USD.
+
+**4.3 Result Retrieval**
+Theorem slogans and user queries were embedded into a shared fixed-dimensional vector space using the Qwen3-Embedding-8B model. Other embedders like Google's Gemma 0.3B and Qwen3 0.6B were also evaluated.
+All theorem slogans were embedded offline and stored in a PostgreSQL database utilizing the `pgvector` extension. For efficient approximate nearest-neighbor search, a Hierarchical Navigable Small World (HNSW) index combined with binary quantization was employed. User queries were embedded at inference time using the same model. Retrieval involved fetching top-k theorems ranked initially by Hamming distance, then re-ranked by cosine similarity. A cross-encoder reranker (Qwen3-Reranker-0.6B) was additionally used to rescore the top-100 candidates for fine-grained matching.
+
+**4.4 Validation Set**
+A validation set of 111 distinct mathematical queries was curated with the assistance of three research mathematicians. Queries spanned 14 arXiv tags, predominantly Algebraic Geometry, Analysis, and PDEs. Mathematicians generated queries from memory, without corpus access, to ensure no leakage of retrieval representations. A two-stage quality check involving an LLM and an independent mathematician verified each query-theorem pair. This validation set size is comparable to other mathematical information retrieval datasets.
+
+**4.5 Evaluation Metrics**
+Retrieval performance was measured using:
+*   **Hit@k:** The percentage of queries for which the correct result appears within the top `k` retrieved items.
+*   **Mean Reciprocal Rank (MRR@k):** The average of the reciprocal ranks of the first relevant result across all queries.
+For baseline comparisons, paper-level results were also considered for tools that cannot return individual theorems (Google Search, arXiv Search). LLM-based baselines (ChatGPT 5.2, Gemini 3 Pro) were evaluated for both theorem and paper-level hits, with incorrect theorem numbers counted as misses at the theorem level but potential paper matches.
+
+### **5. Main Findings and Results**
+
+The research yielded several key findings regarding the effectiveness and optimal configuration for semantic theorem retrieval at scale.
+
+**5.1 Overall Retrieval Performance**
+The system's best configuration, employing the Qwen3 8B embedder with a reranker, demonstrated substantial improvements over existing baselines.
+*   **Theorem-level retrieval:** Achieved 45.0% Hit@20 and 27.0% MRR@20. This outperformed ChatGPT 5.2 with search (19.8% Hit@20) and Gemini 3 Pro (27.0% Hit@20). The use of a Qwen3-Reranker-0.6B further improved Hit@1 from 17.1% to 18.9% and MRR@20 from 24.3% to 27.0%.
+*   **Paper-level retrieval:** Achieved 56.8% Hit@20 and 41.6% MRR@20, outperforming Google Search (37.8% Hit@20) and arXiv advanced search (2.7% Hit@20).
+The Qwen3 8B embedder showed higher Hit@10 and Hit@20 metrics, indicating that the correct theorem was frequently present within the top candidate set, even if not ranked first. This suggests robust retrieval capabilities suitable for downstream re-ranking or human review.
+A notable observation was the lower result diversity from baseline LLM-based systems (ChatGPT, Gemini), which often returned multiple theorems from the same paper consecutively. In contrast, the developed system surfaced a broader selection of literature. The approach proved particularly effective for retrieving auxiliary lemmas and technical results that might be deeply embedded within a paper, where traditional document-level search struggles due to reliance on abstract and title metadata.
+
+**5.2 Retrieval-Augmented LLM Reasoning**
+A qualitative experiment involving Claude (Opus 4.5) demonstrated the potential for retrieval augmentation to improve LLM reasoning on complex mathematical questions.
+*   **Without retrieval augmentation:** Claude provided a confidently stated but incorrect answer to a research-level question about the boundary of a KSBA compactification of elliptic surface pairs, relying on plausible but erroneous claims.
+*   **With retrieval augmentation (access to the theorem database):** Claude successfully retrieved relevant theorems from cited papers and produced a correct answer, grounded in specific theorem numbers and providing a logically valid chain of reasoning. This highlights how retrieval over the curated corpus can mitigate LLM confabulation in specialized domains.
+
+**5.3 Ablation Studies**
+Ablation studies were conducted on a subset of the corpus (7,356 algebraic geometry statements) to evaluate the impact of various methodological choices.
+*   **Context Window for Slogan Generation:** Providing additional context to the slogan-generating LLM generally improved retrieval performance. "Body + First Section" context resulted in the highest MRR@20 (0.496), outperforming "Body Only" (0.451 MRR@20) and "Body + Abstract" (0.429 MRR@20). The introduction of mathematical papers often summarizes key results, aiding the LLM in creating more semantically rich slogans.
+*   **Slogan Generator LLM:** The choice of LLM for slogan generation influenced performance. Proprietary models, specifically Claude Opus 4.5 (0.536 MRR@20) and Gemini 3 Pro (0.507 MRR@20), outperformed open-source models such as DeepSeek V3.1 (0.429 MRR@20) and DeepSeek R1 (0.388 MRR@20), suggesting better understanding of mathematical texts.
+*   **Task Instruction for Embedders:** The use of explicit "math retrieval" task instructions for embedders generally enhanced the performance of Qwen embedders but had a negative effect on Gemma's performance.
+
+**5.4 Embedding Space Analysis**
+Diagnostic tools like PCA and UMAP were applied to a random sample of 10,000 theorem slogan embeddings to analyze the induced semantic structure.
+*   **Semantic Separation:** Conceptually distant mathematical fields (e.g., Algebraic Geometry vs. Probability Theory) exhibited clear separation in the embedding space. Closely related fields (e.g., Probability vs. Statistics) showed expected overlap, consistent with mathematical intuition.
+*   **Embedder Quality:** UMAP projections indicated that Qwen3 8B produced tighter and better-separated clusters compared to Gemma 0.3B, which aligns with Qwen3 8B's superior retrieval performance demonstrated in the main results. This analysis supports the effectiveness of sloganization in creating semantically meaningful representations.
+
+### **6. Significance and Potential Impact**
+
+This research addresses a long-standing challenge in mathematical information retrieval by introducing and thoroughly evaluating a large-scale semantic search system for individual mathematical theorem statements. The work offers several points of significance and potential impact:
+
+1.  **Filling a Critical Gap in Mathematical Information Access:** By shifting the paradigm from document-level to theorem-level retrieval, the research directly tackles the inefficiency faced by mathematicians and AI agents who often require specific statements rather than entire papers. This capability can streamline literature reviews and reduce the likelihood of redundant research efforts.
+2.  **Creation of a Substantial Public Corpus:** The project has assembled and released the largest unified corpus of over 9.2 million human-authored, research-level mathematical theorems, complete with rich metadata. This dataset is a valuable resource for future research in mathematical AI, natural language processing for scientific texts, and automated theorem proving.
+3.  **Validation of Natural-Language Sloganization:** The finding that representing theorems via LLM-generated natural-language slogans substantially outperforms direct embedding of raw LaTeX is a key methodological contribution. This approach provides a robust strategy for handling the symbolic complexity of mathematical text, making it accessible to general-purpose dense retrieval models.
+4.  **Demonstration of Scalable and Effective Semantic Retrieval:** The achieved retrieval performance, which significantly surpasses existing general-purpose search tools and LLM-based baselines, demonstrates that semantic theorem search is feasible and effective at "web scale." This indicates that advanced information retrieval techniques can be successfully applied to highly specialized and dense scientific domains.
+5.  **Enabling Advanced AI Applications in Mathematics:** The system's ability to precisely retrieve mathematical statements opens up new possibilities for AI. It can serve as a critical component for retrieval-augmented generation (RAG) systems, allowing LLMs to ground their mathematical reasoning in verified literature and mitigate confabulation. This is further supported by the qualitative experiment where a RAG-augmented LLM corrected its initial incorrect answer. Additionally, it provides a tool for premise selection in formal proof search, a vital step towards more autonomous theorem provers.
+6.  **Practical Tool for Research Mathematicians:** The deployment of a public search interface, REST API, and Model Context Protocol (MCP) server makes this technology directly accessible to the mathematical community. This enables mathematicians to quickly locate specific results, verify conjectures, and explore interconnected concepts in a more efficient manner than previously possible.
+7.  **Guidance for Future Research:** The systematic ablation studies provide valuable insights into the critical factors affecting retrieval quality, such as the importance of context during slogan generation and the selection of appropriate LLMs and embedding models. These findings can guide the development of future mathematical AI and information retrieval systems.
+
+In summary, this work provides both a practical solution and foundational research for enhancing access to and interaction with the vast body of mathematical knowledge, with implications for both human discovery and the advancement of artificial intelligence in scientific domains.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

@@ -1,0 +1,82 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.24206",
+    "title": "A Note on Antitone Connections",
+    "abstract": "This report presents an arrangement of our unpublished drafts on the additive fragment of Sambin basic logic extended with quantifiers. We include a sound and complete semantics based on Galois connections, which we use to prove two main properties of this logic: a cut elimination theorem and a quantifier elimination theorem. The proof technique we are proposing here takes substantial advantage of the symmetry that Galois connections allow us to establish between the truth value and the falsity value of a formula.",
+    "publicationDate": "2026-12-15T10:46:31.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.09769",
+    "title": "Abstract Compilation as Abstraction of Operator Semantics, applied to Cost Analysis",
+    "abstract": "Least fixpoints are fundamental to program semantics, but they abstract away the recursive structure that generated them. We introduce operator semantics: a semantic intermediate representation between syntax and classical denotational semantics, which treats programs as operators. Abstract compilation is then understood as the act of abstracting such operators. We develop higher-order abstract domains for functions, operators, and programs themselves, in which composition is the key novel primitive, together with a categorical framework for constructing sound, precise, and modular abstract compilers. We instantiate this framework in the context of recurrence-based static cost analysis, developing solver-independent, optimal recurrence extraction techniques for recursive programs over algebraic data types, that support general function unknowns and catamorphic metrics, a broad class of size metrics beyond traditional approaches.",
+    "publicationDate": "2026-08-10T15:58:27.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2605.26591",
+    "title": "A proof-theoretic approach to abstract interpretation",
+    "abstract": "This paper develops a proof-theoretic framework for abstract interpretation by systematically associating logical systems with finite abstractions. Building on earlier work on the internal logics of abstractions, we propose a general procedure for generating a logic whose Lindenbaum-Tarski algebra is isomorphic to a given abstract lattice. The approach identifies logical connectives preserved by the concretization map and derives corresponding proof rules and axioms. The paper establishes soundness and completeness results under suitable conditions, extends the framework to Cartesian products and multi-variable settings, and investigates the logical structure of non-Cartesian abstractions such as octagons. These observations suggest new connections between abstract interpretation, proof theory, and algebraic logic, providing a foundation for a systematic logical analysis of program abstractions.",
+    "publicationDate": "2026-05-26T06:23:07.000Z",
+    "votes": 5
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2601.20370",
+    "title": "The Program Logic of Abstract Interpretation",
+    "abstract": "Hoare-style program logics and abstract interpretation are two of the principal frameworks for reasoning about programs, and their affinity has long been recognised informally: both derive over-approximate judgements about program behaviour by structural, syntax-directed reasoning. Turning this analogy into a formal correspondence runs into two challenges. First, the disjunction (or join) rule, sound and admissible in Hoare logic, becomes unsound over non-additive abstract semantics. Second, the extrapolation operators that make abstract interpretation effective on unbounded computations, i.e. widening and narrowing, have no analogue in the derivations of existing program logics. We introduce APPL (Abstract Program Property Logic), a Hoare-style program logic that provides a proof-theoretic foundation for abstract interpretation while addressing both challenges. The key technical idea is density: abstract semantics is additive over dense families of logical assertions. This leads to a density-guarded join rule that enables sound disjunctive reasoning over arbitrary abstract domains. We also internalise the application of widening and narrowing through inference rules for iterative commands. As a result, an entire analysis by abstract interpretation can be viewed as a logical derivation in APPL. The logic is sound over any abstract domain and, when the assertion language is expressive enough, it is also relatively complete. Finally, by interpreting nondeterminism through a monoidal operator, APPL provides a single logical framework that uniformly subsumes Hoare logic, incorrectness logic, and Hoare-style logics for hyperproperties, thereby enabling their abstraction. Remarkably, the density-guarded join rule introduced to handle non-additive abstract semantics is also fundamental in guaranteeing completeness for hyperproperties.",
+    "publicationDate": "2026-01-28T08:33:39.000Z",
+    "votes": 4
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2509.21564",
+    "title": "Galois Connections and Preradicals in Abelian Categories",
+    "abstract": "In this paper we define operations of preradicals of any abelian category. We define idempotent preradicals and radicals. We prove that every adjoint pair between abelian categories induces a Galois connection between the corresponding ordered collections of preradicals. If the abelian categories are bicomplete, we construct alpha and omega preradicals and study their respective preservation under the Galois connection. If a bicomplete abelian category is in addition locally small, then the corresponding collection of preradicals is a complete lattice. The Galois connection induced by an adjoint pair between locally small bicomplete abelian categories preserves, respectively, idempotent preradicals and radicals.",
+    "publicationDate": "2025-09-25T20:44:41.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2309.08822",
+    "title": "A Categorical Framework for Program Semantics and Semantic Abstraction",
+    "abstract": "Categorical semantics of type theories are often characterized as structure-preserving functors. This is because in category theory both the syntax and the domain of interpretation are uniformly treated as structured categories, so that we can express interpretations as structure-preserving functors between them. This mathematical characterization of semantics makes it convenient to manipulate and to reason about relationships between interpretations. Motivated by this success of functorial semantics, we address the question of finding a functorial analogue in abstract interpretation, a general framework for comparing semantics, so that we can bring similar benefits of functorial semantics to semantic abstractions used in abstract interpretation. Major differences concern the notion of interpretation that is being considered. Indeed, conventional semantics are value-based whereas abstract interpretation typically deals with more complex properties. In this paper, we propose a functorial approach to abstract interpretation and study associated fundamental concepts therein. In our approach, interpretations are expressed as oplax functors in the category of posets, and abstraction relations between interpretations are expressed as lax natural transformations representing concretizations. We present examples of these formal concepts from monadic semantics of programming languages and discuss soundness.",
+    "publicationDate": "2023-09-16T00:47:39.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2209.13000",
+    "title": "Focusing on Refinement Typing",
+    "abstract": "We present a logically principled foundation for systematizing, in a way that works with any computational effect and evaluation order, SMT constraint generation seen in refinement type systems for functional programming languages. By carefully combining a focalized variant of call-by-push-value, bidirectional typing, and our novel technique of value-determined indexes, our system generates solvable SMT constraints without existential (unification) variables. We design a polarized subtyping relation allowing us to prove our logically focused typing algorithm is sound, complete, and decidable. We prove type soundness of our declarative system with respect to an elementary domain-theoretic denotational semantics. Type soundness implies, relatively simply, the total correctness and logical consistency of our system. The relative ease with which we obtain both algorithmic and semantic results ultimately stems from the proof-theoretic technique of focalization.",
+    "publicationDate": "2022-09-26T20:25:45.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1301.2793",
+    "title": "On Tarski's fixed point theorem",
+    "abstract": "A concept of abstract inductive definition on a complete lattice is formulated and studied. As an application, a constructive and predicative version of Tarski's fixed point theorem is obtained.",
+    "publicationDate": "2013-01-13T17:00:39.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1511.06965",
+    "title": "Constructive Galois Connections: Taming the Galois Connection Framework for Mechanized Metatheory",
+    "abstract": "Galois connections are a foundational tool for structuring abstraction in semantics and their use lies at the heart of the theory of abstract interpretation. Yet, mechanization of Galois connections remains limited to restricted modes of use, preventing their general application in mechanized metatheory and certified programming.\nThis paper presents constructive Galois connections, a variant of Galois connections that is effective both on paper and in proof assistants; is complete with respect to a large subset of classical Galois connections; and enables more general reasoning principles, including the \"calculational\" style advocated by Cousot.\nTo design constructive Galois connection we identify a restricted mode of use of classical ones which is both general and amenable to mechanization in dependently-typed functional programming languages. Crucial to our metatheory is the addition of monadic structure to Galois connections to control a \"specification effect\". Effectful calculations may reason classically, while pure calculations have extractable computational content. Explicitly moving between the worlds of specification and implementation is enabled by our metatheory.\nTo validate our approach, we provide two case studies in mechanizing existing proofs from the literature: one uses calculational abstract interpretation to design a static analyzer, the other forms a semantic basis for gradual typing. Both mechanized proofs closely follow their original paper-and-pencil counterparts, employ reasoning principles not captured by previous mechanization approaches, support the extraction of verified algorithms, and are novel.",
+    "publicationDate": "2015-11-22T04:55:17.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1804.10507",
+    "title": "Sound up-to techniques and Complete abstract domains",
+    "abstract": "Abstract interpretation is a method to automatically find invariants of programs or pieces of code whose semantics is given via least fixed-points. Up-to techniques have been introduced as enhancements of coinduction, an abstract principle to prove properties expressed via greatest fixed-points.\nWhile abstract interpretation is always sound by definition, the soundness of up-to techniques needs some ingenuity to be proven. For completeness, the setting is switched: up-to techniques are always complete, while abstract domains are not.\nIn this work we show that, under reasonable assumptions, there is an evident connection between sound up-to techniques and complete abstract domains.",
+    "publicationDate": "2018-04-27T13:53:26.000Z",
+    "votes": 0
+  }
+]

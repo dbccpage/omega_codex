@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1145/3571234",
+    "title": "Top-Down Synthesis for Library Learning",
+    "abstract": "This paper introduces corpus-guided top-down synthesis as a mechanism for synthesizing library functions that capture common functionality from a corpus of programs in a domain specific language (DSL). The algorithm builds abstractions directly from initial DSL primitives, using syntactic pattern matching of intermediate abstractions to intelligently prune the search space and guide the algorithm towards abstractions that maximally capture shared structures in the corpus. We present an implementation of the approach in a tool called Stitch and evaluate it against the state-of-the-art deductive library learning algorithm from DreamCoder. Our evaluation shows that Stitch is 3-4 orders of magnitude faster and uses 2 orders of magnitude less memory while maintaining comparable or better library quality (as measured by compressivity). We also demonstrate Stitch’s scalability on corpora containing hundreds of complex programs that are intractable with prior deductive approaches and show empirically that it is robust to terminating the search procedure early—further allowing it to scale to challenging datasets by means of early stopping.",
+    "publicationDate": "2023-01-09",
+    "citations": 154
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2309.13753",
+    "title": "Policy Stitching: Learning Transferable Robot Policies",
+    "abstract": "Training robots with reinforcement learning (RL) typically involves heavy interactions with the environment, and the acquired skills are often sensitive to changes in task environments and robot kinematics. Transfer RL aims to leverage previous knowledge to accelerate learning of new tasks or new body configurations. However, existing methods struggle to generalize to novel robot-task combinations and scale to realistic tasks due to complex architecture design or strong regularization that limits the capacity of the learned policy. We propose Policy Stitching, a novel framework that facilitates robot transfer learning for novel combinations of robots and tasks. Our key idea is to apply modular policy design and align the latent representations between the modular interfaces. Our method allows direct stitching of the robot and task modules trained separately to form a new policy for fast adaptation. Our simulated and real-world experiments on various 3D manipulation tasks demonstrate the superior zero-shot and few-shot transfer learning performances of our method. Our project website is at: http://generalroboticslab.com/PolicyStitching/ .",
+    "publicationDate": "2023-12-02",
+    "citations": 23
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/tgrs.2022.3141907",
+    "title": "MegaStitch: Robust Large-Scale Image Stitching",
+    "abstract": "We address fast image stitching for large image collections while being robust to drift due to chaining transformations and minimal overlap between images. We focus on scientific applications where ground-truth accuracy is far more important than visual appearance or projection error, which can be misleading. For common large-scale image stitching use cases, transformations between images are often restricted to similarity or translation. When homography is used in these cases, the odds of being trapped in a poor local minimum and producing unnatural results increases. Thus, for transformations up to affine, we cast stitching as minimizing reprojection error globally using linear least-squares with a few, simple constraints. For homography, we observe that the global affine solution provides better initialization for bundle adjustment compared to an alternative that initializes with a homography-based scaffolding and at lower computational cost. We evaluate our methods on a very large translation dataset with limited overlap as well as four drone datasets. We show that our approach is better compared to alternative methods such as MGRAPH in terms of computational cost, scaling to large numbers of images, and robustness to drift. We also contribute ground-truth datasets for this endeavor.",
+    "publicationDate": "2022-01-01",
+    "citations": 24
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2106.07682",
+    "title": "Revisiting Model Stitching to Compare Neural Representations",
+    "abstract": "We revisit and extend model stitching (Lenc & Vedaldi 2015) as a methodology to study the internal representations of neural networks. Given two trained and frozen models $A$ and $B$, we consider a \"stitched model'' formed by connecting the bottom-layers of $A$ to the top-layers of $B$, with a simple trainable layer between them. We argue that model stitching is a powerful and perhaps under-appreciated tool, which reveals aspects of representations that measures such as centered kernel alignment (CKA) cannot. Through extensive experiments, we use model stitching to obtain quantitative verifications for intuitive statements such as \"good networks learn similar representations'', by demonstrating that good networks of the same architecture, but trained in very different ways (e.g.: supervised vs. self-supervised learning), can be stitched to each other without drop in performance. We also give evidence for the intuition that \"more is better'' by showing that representations learnt with (1) more data, (2) bigger width, or (3) more training time can be \"plugged in'' to weaker models to improve performance. Finally, our experiments reveal a new structural property of SGD which we call \"stitching connectivity'', akin to mode-connectivity: typical minima reached by SGD can all be stitched to each other with minimal change in accuracy.",
+    "publicationDate": "2021-12-06",
+    "citations": 362
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2211.15144",
+    "title": "Offline Q-Learning on Diverse Multi-Task Data Both Scales And Generalizes",
+    "abstract": "The potential of offline reinforcement learning (RL) is that high-capacity models trained on large, heterogeneous datasets can lead to agents that generalize broadly, analogously to similar advances in vision and NLP. However, recent works argue that offline RL methods encounter unique challenges to scaling up model capacity. Drawing on the learnings from these works, we re-examine previous design choices and find that with appropriate choices: ResNets, cross-entropy based distributional backups, and feature normalization, offline Q-learning algorithms exhibit strong performance that scales with model capacity. Using multi-task Atari as a testbed for scaling and generalization, we train a single policy on 40 games with near-human performance using up-to 80 million parameter networks, finding that model performance scales favorably with capacity. In contrast to prior work, we extrapolate beyond dataset performance even when trained entirely on a large (400M transitions) but highly suboptimal dataset (51% human-level performance). Compared to return-conditioned supervised approaches, offline Q-learning scales similarly with model capacity and has better performance, especially when the dataset is suboptimal. Finally, we show that offline Q-learning with a diverse dataset is sufficient to learn powerful representations that facilitate rapid transfer to novel games and fast online learning on new variations of a training game, improving over existing state-of-the-art representation learning approaches.",
+    "publicationDate": "2023-05-01",
+    "citations": 95
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s00521-019-04434-z",
+    "title": "Adversarial frontier stitching for remote neural network watermarking",
+    "abstract": "",
+    "publicationDate": "2019-08-17",
+    "citations": 466
+  },
+  {
+    "source": "openalex",
+    "id": "10.1093/jcde/qwaf037",
+    "title": "StitchingNet and deep transfer learning method for sewing stitch defect detection",
+    "abstract": "The clothing manufacturing industry has been slow to adopt new technologies due to its labor-intensive nature, resulting in persistent defect rates averaging around 10%. Deep learning models offer a promising solution for automated sewing defect detection, but their effectiveness relies heavily on large training datasets. This study addresses this challenge by introducing StitchingNet, a comprehensive dataset comprising over 14.5K images of sewing stitches categorized into normal and ten different defect classes. The dataset covers diverse sewing conditions by incorporating eleven fabric-thread combinations. Furthermore, we propose a novel deep transfer learning method that leverages pre-trained deep learning models, including both convolutional neural networks and vision transformers. This method employs a two-stage approach: wide-screening to identify promising candidate models, followed by systematic fine-tuning to optimize their performance for sewing defect detection. Implementing the deep transfer learning method with StitchingNet and evaluating it through on-site feasibility testing and Grad-CAM visualization, we demonstrate that the fine-tuned MobileNetV1-S.C model achieves exceptional performance with an F1-score of 0.99. This highlights the effectiveness of our proposed dataset and deep transfer learning method in developing high-performing models for sewing defect detection, achieving superior results in terms of both accuracy (F1-score) and speed (inference time).",
+    "publicationDate": "2025-03-29",
+    "citations": 24
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/3072959.3073699",
+    "title": "A deep learning approach for generalized speech animation",
+    "abstract": "We introduce a simple and effective deep learning approach to automatically generate natural looking speech animation that synchronizes to input speech. Our approach uses a sliding window predictor that learns arbitrary nonlinear mappings from phoneme label input sequences to mouth movements in a way that accurately captures natural motion and visual coarticulation effects. Our deep learning approach enjoys several attractive properties: it runs in real-time, requires minimal parameter tuning, generalizes well to novel input speech sequences, is easily edited to create stylized and emotional speech, and is compatible with existing animation retargeting approaches. One important focus of our work is to develop an effective approach for speech animation that can be easily integrated into existing production pipelines. We provide a detailed description of our end-to-end approach, including machine learning design decisions. Generalized speech animation results are demonstrated over a wide range of animation clips on a variety of characters and voices, including singing and foreign language input. Our approach can also generate on-demand speech animation in real-time from user speech input.",
+    "publicationDate": "2017-07-20",
+    "citations": 363
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.1605.08695",
+    "title": "TensorFlow: A system for large-scale machine learning",
+    "abstract": "TensorFlow is a machine learning system that operates at large scale and in heterogeneous environments. TensorFlow uses dataflow graphs to represent computation, shared state, and the operations that mutate that state. It maps the nodes of a dataflow graph across many machines in a cluster, and within a machine across multiple computational devices, including multicore CPUs, general-purpose GPUs, and custom designed ASICs known as Tensor Processing Units (TPUs). This architecture gives flexibility to the application developer: whereas in previous \"parameter server\" designs the management of shared state is built into the system, TensorFlow enables developers to experiment with novel optimizations and training algorithms. TensorFlow supports a variety of applications, with particularly strong support for training and inference on deep neural networks. Several Google services use TensorFlow in production, we have released it as an open-source project, and it has become widely used for machine learning research. In this paper, we describe the TensorFlow dataflow model in contrast to existing systems, and demonstrate the compelling performance that TensorFlow achieves for several real-world applications.",
+    "publicationDate": "2016-05-27",
+    "citations": 23431
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/3578938",
+    "title": "Efficient Deep Learning: A Survey on Making Deep Learning Models Smaller, Faster, and Better",
+    "abstract": "Deep learning has revolutionized the fields of computer vision, natural language understanding, speech recognition, information retrieval, and more. However, with the progressive improvements in deep learning models, their number of parameters, latency, and resources required to train, among others, have all increased significantly. Consequently, it has become important to pay attention to these footprint metrics of a model as well, not just its quality. We present and motivate the problem of efficiency in deep learning, followed by a thorough survey of the five core areas of model efficiency (spanning modeling techniques, infrastructure, and hardware) and the seminal work there. We also present an experiment-based guide along with code for practitioners to optimize their model training and deployment. We believe this is the first comprehensive survey in the efficient deep learning space that covers the landscape of model efficiency from modeling techniques to hardware support. It is our hope that this survey would provide readers with the mental model and the necessary understanding of the field to apply generic efficiency techniques to immediately get significant improvements, and also equip them with ideas for further research and experimentation to achieve additional gains.",
+    "publicationDate": "2023-03-02",
+    "citations": 962
+  }
+]

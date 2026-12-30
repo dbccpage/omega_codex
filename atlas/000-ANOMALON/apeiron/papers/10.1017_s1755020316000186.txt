@@ -1,0 +1,12 @@
+# MORITA EQUIVALENCE
+Thomas William Barrett, Hans Halvorson
+2016-07-29 · 137 citations
+DOI: https://doi.org/10.1017/s1755020316000186
+PDF: https://philsci-archive.pitt.edu/11511/1/morita.pdf
+
+Logicians and philosophers of science have proposed various formal criteria for theoretical equivalence. In this paper, we examine two such proposals: definitional equivalence and categorical equivalence. In order to show precisely how these two well-known criteria are related to one another, we investigate an intermediate criterion called Morita equivalence.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

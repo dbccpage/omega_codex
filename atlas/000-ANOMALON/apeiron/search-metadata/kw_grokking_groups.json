@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2610.36113",
+    "title": "Scaling and Renormalization in Neural Networks: An Effective Renormalization-Group Description of Grokking",
+    "abstract": "Grokking is a delayed transition from memorization to generalization in deep neural networks (NNs). We examine whether scaling and renormalization group (RG) theories can describe this dynamics, establishing a quantitative physical framework for neural generalization transitions. For modular addition on a two-layer NN, an ensemble of trained models defines an order parameter (the squared weight norm) and fluctuation proxies for the heat capacity and the susceptibility, with training epoch and weight decay serving as thermal and field control coordinates. To bridge neural architectures to real-space RG, we construct an exact coupling matrix via a second-order expansion of the loss with respect to per-neuron norms and use its Fiedler vector to define an effective geometry. This spectral ordering yields a monotonic spatial decay of coupling strength that is absent under random permutations. We then execute real-space RG by block-spin aggregating adjacent neurons and parameterizing the coupling matrix into off-diagonal band strengths. Linearizing this local RG map yields relevant scaling exponents and five derived critical exponents, with direct empirical estimates matching RG predictions within 1-10%. Overall, our framework provides a consistent effective description of grokking, suggesting the scaling and renormalization group formalism as a tool to investigate NN dynamics.",
+    "publicationDate": "2026-10-26T18:25:08.000Z",
+    "votes": 9,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Scaling and Renormalization in Neural Networks: An Effective\nRenormalization-Group Description of Grokking\nMin Chen\n1 \nJunqi Wang\n1 \nZeguan Wu\n1 \nWenhao Huang\n2 \nJunyu Liu\n1\n1\nDepartment of Computer S..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Scaling and Renormalization in Neural Networks: An Effective\nRenormalization-Group Description of Grokking\nMin Chen\n1 \nJunqi Wang\n1 \nZeguan Wu\n1 \nWenhao Huang\n2 \nJunyu Liu\n1\n1\nDepartment of Computer S..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.18396",
+    "title": "Deep Neural Networks Training Efficiency: Does Grokking Modify its Dynamics?",
+    "abstract": "We study whether grokking, the delayed emergence of out-of-distribution generalization after apparent overfitting, alters training efficiency in deep neural networks, where efficiency is measured as accuracy per unit energy. Using two canonical settings, modular arithmetic and MNIST, we analyze two neural network models under 16-, 32-, and 64-bit precision and use Orthograd to test whether grokking produces noticeable deviations from the typically decreasing dynamics of training efficiency. We consider both short training runs of up to 500 epochs and long training runs of up to 20,000 epochs, and in both cases identify grokking as a sharp improvement in test accuracy after a sustained train-test gap. In the short-horizon experiments, applying Orthograd at progressively stronger levels during early training does not induce grokking, and efficiency remains smoothly decreasing. In the long-horizon experiments, Orthograd induces grokking, but the efficiency curves remain approximately monotonic and show no appreciable local increase at the grokking transition. These results suggest that, in our setting, grokking does not materially alter overall training-efficiency dynamics.",
+    "publicationDate": "2026-11-13T16:39:22.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Deep Neural Networks Training Efficiency: Does Grokking Modify\nits Dynamics?\nEduardo Cueto-Mendoza John D. Kelleher\nTechnological University Dublin Trinity College Dublin\nAbstract\nWe study whether gro..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Deep Neural Networks Training Efficiency: Does Grokking Modify\nits Dynamics?\nEduardo Cueto-Mendoza John D. Kelleher\nTechnological University Dublin Trinity College Dublin\nAbstract\nWe study whether gro..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.26251",
+    "title": "The Geometric Origin of Grokking: Accelerating Generalization via Active Structural Reorganization",
+    "abstract": "Grokking, the phenomenon where models suddenly generalize long after overfitting training data, remains a puzzling challenge in neural network dynamics. Through mechanistic analysis, we find that this transition is fundamentally driven by a structural reorganization of token representations, with the onset of grokking entailing a shift toward a well-defined geometry, and reveal the model's distinct understanding of data's dual characteristics. Building on these geometric insights, we propose R2G (Repel-to-Grokking) Loss, an active intervention that reshapes the representation manifold by enforcing structural repulsion. The versatility of R2G is empirically validated in both algorithmic and linguistic tasks, while our theoretical analysis and ablation studies jointly demonstrate that angular reorganization is the primary driver of grokking. Our work offers a novel mechanistic perspective on the evolution of grokking and provides a useful tool for enhancing model efficiency and reliability.",
+    "publicationDate": "2026-12-16T09:52:38.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "The Geometric Origin of Grokking:\nAccelerating Generalization via Active Structural Reorganization\nKefei Tao \n* 1 \nZhang Zhang \n* 2 \nMingze Qi \n1 \nXiaojun Duan \n1\nAbstract\nGrokking, the phenomenon whe..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "... models sud-\ndenly generalize long after overfitting training\ndata, remains a puzzling challenge in neural net-\nwork dynamics. Through mechanistic analysis,\nwe find that this transition is fundamental..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.37934",
+    "title": "A Quantum Duality for Grokking Transformers",
+    "abstract": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness through a quantum-chaos-style analysis of Grokking in Transformer training dynamics. In particular, we introduce $\\underline{E}$qual-$\\underline{T}$ime-$\\underline{O}$rdered $\\underline{C}$orrelator (ETOC) to characterize the memorization-generalization transitions in Grokking. Our key insight is - ETOC predicts and locates Grokking during training, with key-key changes $\\textit{right before}$ Grokking and query-key changes $\\textit{right after}$ Grokking. This provides precise characterizations and effective detections of Grokking in real time. Numerical results on modular addition and multiplication tasks corroborate with our theory.",
+    "publicationDate": "2026-11-27T18:56:43.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Last Update: November 30, 2026\nA Quantum Duality for Grokking Transformers\nYu-An Chen\n1, 2 \nHenry Liao\n3 \nJerry Yao-Chieh Hu\n1\n1 \nDepartment of Computer Science, College of Connected Computing, Vander..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "... . . . 8\n3.2 Quantum Duality for Transformer . . . . . . . . . . . . . . . . . . . . . . . . . 10\n4 Grokking and Equal-Time-Ordered Correlator (ETOC) 12\n4.1 Grokking Time . . . . . . . . . . . . . . ...."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.44264",
+    "title": "Grokking on Interpolation Fibers: Kernel Tracking and Weight-Decay Clocks in Deep Nonlinear Networks",
+    "abstract": "A neural network trained with weight decay can fit its training data early and generalize much later. This delay is known as grokking, and for deep nonlinear networks it is only partly understood. We study gradient flow with weight decay and derive an exact equation for the network function at every input. For homogeneous networks, the equation says that the function relaxes toward the kernel ridge predictor built from the current tangent kernel of the network. After the data are fitted, the test error therefore follows the error of this predictor, and it keeps falling only as long as the tangent kernel improves. We compute the relaxation rates at the end of training, the sample sizes at which the data leave no freedom in each layer, and bounds on the weight decay at which all weights collapse to zero. For analytic activations, finitely many samples determine every network that fits the data. For ReLU no finite number does, although the equation for the function remains valid along the nonsmooth flow. For modular addition, we solve the dynamics in closed form and prove that the tangent kernel ends up predicting the target. Experiments on small networks confirm the results.",
+    "publicationDate": "2026-12-28T05:18:55.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Grokking on Interpolation Fibers: Kernel Tracking and\nWeight-Decay Clocks in Deep Nonlinear Networks\nTaeyoung Kim taeyoungkim@kias.re.kr\nCenter for AI and Natural Sciences\nKorea Institute for Advanced..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...I and Natural Sciences\nKorea Institute for Advanced Study\nSeoul 02455, Republic of Korea\nAbstract\nA neural network trained with weight decay can fit its training data early and generalize\nmuch later. ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.41174",
+    "title": "Delayed Robustness Is Not Grokking",
+    "abstract": "We analyze the phenomenon of delayed robustness, where a neural network trained beyond overfitting becomes robust to adversarial attacks. This phenomenon was first observed by Humayun et al. (2024), and characterized as grokking. We reproduce delayed robustness to PGD attacks in multiple set-ups and show that delayed robustness is the result of weak attacks and two unintended side effects when overtraining: 1) softmax collapse in the cross-entropy loss function, and 2) a too large effective learning rate caused by gradient scaling in the Adam optimizer. We demonstrate that these issues create networks resistant to PGD attacks but still vulnerable to stronger attacks. We also point out an interesting relation between delayed robustness, the slingshot effect, and dead neurons. Using interventions to solve the softmax collapse and gradient scaling issues, we show that no delayed robustness emerges. We must therefore conclude that delayed robustness is not grokking.",
+    "publicationDate": "2026-11-30T13:33:52.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Delayed Robustness Is Not Grokking\nStijn van den Beemt \n1 \nTwan van Laarhoven \n1 \nMarco Loog \n1\nAbstract\nWe analyze the phenomenon of delayed robust-\nness, where a neural network trained beyond over-\n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...van Laarhoven \n1 \nMarco Loog \n1\nAbstract\nWe analyze the phenomenon of delayed robust-\nness, where a neural network trained beyond over-\nfitting becomes robust to adversarial attacks. This\nphenomenon w..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.35112",
+    "title": "Subspace Crystallization in Grokking: Rank Compression Tracks the Phase Transition",
+    "abstract": "Grokking describes understanding something deeply and intuitively. In neural networks, it is the phenomenon where a network generalizes long after memorizing its training data. This delay has been linked to a fall in the effective rank of the network's weight matrices, but whether this rank compression drives grokking or follows it is still unresolved. We study a mean-field MLP and a one-layer transformer trained on modular arithmetic and observe that: (i) Compression follows the onset, not memorization. Every transformer memorizes its training data within 250 steps, while the grokking onset (the first step at which test accuracy reaches 95%) varies from 6,500 to 21,000 steps. The steepest fall in effective rank comes about 900 steps after the onset, however late the onset occurs, and networks that memorize without grokking compress far less. (ii) Subspace crystallization. We call the span of the fewest top singular directions of a weight matrix that preserve 99% of test accuracy its sufficient subspace. Its size can shrink as the margin between the correct and the best wrong output grows, so we also count the directions needed to keep the outputs within 10%. In the transformer, this count falls during the transition from a quarter or more of the available directions to about a tenth, which we call subspace crystallization. (iii) Imposing low rank does not speed up grokking. Against a factorized full-rank control, capping the rank of the transformer's MLP input weights delays the onset, and capping the rank of its embedding stops 15 of 20 runs from grokking. Compression is therefore a signature of grokking rather than its cause.",
+    "publicationDate": "2026-10-26T09:52:40.000Z",
+    "votes": 7,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Subspace Crystallization in Grokking: Rank\nCompression Tracks the Phase Transition\nShlok Mehendale\n∗\nLossfunk\nParas Chopra\nLossfunk\nAbstract\nGrokking describes understanding something deeply and intui..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...aras Chopra\nLossfunk\nAbstract\nGrokking describes understanding something deeply and intuitively. In neural\nnetworks, it is the phenomenon where a network generalizes long after memorizing\nits training..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.30116",
+    "title": "Grokking as a Subspace Search: Computing the Destination Before Training",
+    "abstract": "Grokking is the phenomenon in which a neural network generalizes long after it has memorized its training data, and no explanation of the delay has determined before training where the network is heading. We show that on group tasks this destination can be computed from the task itself. The symmetry of the task fixes one family of candidate subspaces, and two requirements of the task select from it the subspace that we call the target subspace. This lets us test the hypothesis that the delay is a search for the target subspace, and that the progress of this search sets when the network generalizes. Restricted to the target subspace, the network generalizes in $150$ steps instead of $64{,}050$, before it has even fit its training set. With the target subspace ablated, it stops at an accuracy ceiling that we compute before training and that no trained network exceeds. In vanilla training, the network moves toward the target subspace during the delay, and moving it there during training brings generalization earlier. On every group task that we tested, grokking is a search for the target subspace, and the delay is the time that this search takes.",
+    "publicationDate": "2026-11-23T06:17:24.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Grokking as a Subspace Search:\nComputing the Destination Before Training\nSunjae Jeong \n1 2 \nJaeseung Kim \n1 \nHyoseok Hwang \n2\nAbstract\nGrokking is the phenomenon in which a neural\nnetwork generalizes ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...planation of the delay\nhas determined before training where the network\nis heading. We show that on group tasks this des-\ntination can be computed from the task itself. The\nsymmetry of the task fixes ..."
+      }
+    ]
+  }
+]

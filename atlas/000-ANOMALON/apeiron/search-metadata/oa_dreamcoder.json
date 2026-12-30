@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1145/3453483.3454080",
+    "title": "DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning",
+    "abstract": "We present a system for inductive program synthesis called DreamCoder, which inputs a corpus of synthesis problems each specified by one or a few examples, and automatically derives a library of program components and a neural search policy that can be used to efficiently solve other similar synthesis problems. The library and search policy bootstrap each other iteratively through a variant of \"wake-sleep\" approximate Bayesian learning. A new refactoring algorithm based on E-graph matching identifies common sub-components across synthesized programs, building a progressively deepening library of abstractions capturing the structure of the input domain. We evaluate on eight domains including classic program synthesis areas and AI tasks such as planning, inverse graphics, and equation discovery. We show that jointly learning the library and neural search policy leads to solving more problems, and solving them more quickly.",
+    "publicationDate": "2021-06-18",
+    "citations": 471
+  },
+  {
+    "source": "openalex",
+    "id": "10.1098/rsta.2022.0050",
+    "title": "DreamCoder: growing generalizable, interpretable knowledge with wake–sleep Bayesian program learning",
+    "abstract": "Expert problem-solving is driven by powerful languages for thinking about problems and their solutions. Acquiring expertise means learning these languages-systems of concepts, alongside the skills to use them. We present DreamCoder, a system that learns to solve problems by writing programs. It builds expertise by creating domain-specific programming languages for expressing domain concepts, together with neural networks to guide the search for programs within these languages. A 'wake-sleep' learning algorithm alternately extends the language with new symbolic abstractions and trains the neural network on imagined and replayed problems. DreamCoder solves both classic inductive programming tasks and creative tasks such as drawing pictures and building scenes. It rediscovers the basics of modern functional programming, vector algebra and classical physics, including Newton's and Coulomb's laws. Concepts are built compositionally from those learned earlier, yielding multilayered symbolic representations that are interpretable and transferrable to new tasks, while still growing scalably and flexibly with experience. This article is part of a discussion meeting issue 'Cognitive artificial intelligence'.",
+    "publicationDate": "2023-06-05",
+    "citations": 365
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/3571234",
+    "title": "Top-Down Synthesis for Library Learning",
+    "abstract": "This paper introduces corpus-guided top-down synthesis as a mechanism for synthesizing library functions that capture common functionality from a corpus of programs in a domain specific language (DSL). The algorithm builds abstractions directly from initial DSL primitives, using syntactic pattern matching of intermediate abstractions to intelligently prune the search space and guide the algorithm towards abstractions that maximally capture shared structures in the corpus. We present an implementation of the approach in a tool called Stitch and evaluate it against the state-of-the-art deductive library learning algorithm from DreamCoder. Our evaluation shows that Stitch is 3-4 orders of magnitude faster and uses 2 orders of magnitude less memory while maintaining comparable or better library quality (as measured by compressivity). We also demonstrate Stitch’s scalability on corpora containing hundreds of complex programs that are intractable with prior deductive approaches and show empirically that it is robust to terminating the search procedure early—further allowing it to scale to challenging datasets by means of early stopping.",
+    "publicationDate": "2023-01-09",
+    "citations": 154
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2110.09947",
+    "title": "Using Program Synthesis and Inductive Logic Programming to solve Bongard Problems",
+    "abstract": "The ability to recognise and make analogies is often used as a measure or test of human intelligence. The ability to solve Bongard problems is an example of such a test. It has also been postulated that the ability to rapidly construct novel abstractions is critical to being able to solve analogical problems. Given an image, the ability to construct a program that would generate that image is one form of abstraction, as exemplified in the Dreamcoder project. In this paper, we present a preliminary examination of whether programs constructed by Dreamcoder can be used for analogical reasoning to solve certain Bongard problems. We use Dreamcoder to discover programs that generate the images in a Bongard problem and represent each of these as a sequence of state transitions. We decorate the states using positional information in an automated manner and then encode the resulting sequence into logical facts in Prolog. We use inductive logic programming (ILP), to learn an (interpretable) theory for the abstract concept involved in an instance of a Bongard problem. Experiments on synthetically created Bongard problems for concepts such as 'above/below' and 'clockwise/counterclockwise' demonstrate that our end-to-end system can solve such problems. We study the importance and completeness of each component of our approach, highlighting its current limitations and pointing to directions for improvement in our formulation as well as in elements of any Dreamcoder-like program synthesis system used for such an approach.",
+    "publicationDate": "2021-10-19",
+    "citations": 7
+  },
+  {
+    "source": "openalex",
+    "id": "W7239452457",
+    "title": "Towards Explainable Decision Making with Neural Program Synthesis and Library Learning",
+    "abstract": "Generating explanations for the behavior of artificial or living agents is still an underexplored problem. We propose a new framework to make agent behavior explainable based on program synthesis. Programs have the advantage that they are inherently interpretable and can be verified for correctness. In detail, we use neural program synthesis with a language model in combination with library learning. In addition, we introduce a domain-agnostic curriculum that is necessary for the system to learn at all. We compare our methods with traditional and state-of-the-art program synthesis systems and justify the necessity of the curriculum and library learning module in ablation studies, followed by an analysis of the extracted libraries.",
+    "publicationDate": "2023-07-05",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2310.19791",
+    "title": "LILO: Learning Interpretable Libraries by Compressing and Documenting Code",
+    "abstract": "While large language models (LLMs) now excel at code generation, a key aspect of software development is the art of refactoring: consolidating code into libraries of reusable and readable programs. In this paper, we introduce LILO, a neurosymbolic framework that iteratively synthesizes, compresses, and documents code to build libraries tailored to particular problem domains. LILO combines LLM-guided program synthesis with recent algorithmic advances in automated refactoring from Stitch: a symbolic compression system that efficiently identifies optimal lambda abstractions across large code corpora. To make these abstractions interpretable, we introduce an auto-documentation (AutoDoc) procedure that infers natural language names and docstrings based on contextual examples of usage. In addition to improving human readability, we find that AutoDoc boosts performance by helping LILO's synthesizer to interpret and deploy learned abstractions. We evaluate LILO on three inductive program synthesis benchmarks for string editing, scene reasoning, and graphics composition. Compared to existing neural and symbolic methods - including the state-of-the-art library learning algorithm DreamCoder - LILO solves more complex tasks and learns richer libraries that are grounded in linguistic knowledge.",
+    "publicationDate": "2024-05-31",
+    "citations": 96
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/icra57147.2024.10611448",
+    "title": "Lifelong Robot Library Learning: Bootstrapping Composable and Generalizable Skills for Embodied Control with Language Models",
+    "abstract": "Large Language Models (LLMs) have emerged as a new paradigm for embodied reasoning and control, most recently by generating robot policy code that utilizes a custom library of vision and control primitive skills. However, prior arts fix their skills library and steer the LLM with carefully handcrafted prompt engineering, limiting the agent to a stationary range of addressable tasks. In this work, we introduce LRLL, an LLM-based lifelong learning agent that continuously grows the robot skill library to tackle manipulation tasks of ever-growing complexity. LRLL achieves this with four novel contributions: 1) a soft memory module that allows dynamic storage and retrieval of past experiences to serve as context, 2) a self-guided exploration policy that proposes new tasks in simulation, 3) a skill abstractor that distills recent experiences into new library skills, and 4) a lifelong learning algorithm for enabling human users to bootstrap new skills with minimal online interaction. LRLL continuously transfers knowledge from the memory to the library, building composable, general and interpretable policies, while bypassing gradient-based optimization, thus relieving the learner from catastrophic forgetting. Empirical evaluation in a simulated tabletop environment shows that LRLL outperforms end-to-end and vanilla LLM approaches in the lifelong setup while learning skills that are transferable to the real world. Project material will become available at the webpage https://gtziafas.github.io/LRLL_project/.",
+    "publicationDate": "2024-05-13",
+    "citations": 84
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/3622830",
+    "title": "Inductive Program Synthesis Guided by Observational Program Similarity",
+    "abstract": "We present a new general-purpose synthesis technique for generating programs from input-output examples. Our method, called metric program synthesis, relaxes the observational equivalence idea (used widely in bottom-up enumerative synthesis) into a weaker notion of observational similarity, with the goal of reducing the search space that the synthesizer needs to explore. Our method clusters programs into equivalence classes based on an expert-provided distance metric and constructs a version space that compactly represents “approximately correct” programs. Then, given a “close enough” program sampled from this version space, our approach uses a distance-guided repair algorithm to find a program that exactly matches the given input-output examples. We have implemented our proposed metric program synthesis technique in a tool called SyMetric and evaluate it in three different domains considered in prior work. Our evaluation shows that SyMetric outperforms other domain-agnostic synthesizers that use observational equivalence and that it achieves results competitive with domain-specific synthesizers that are either designed for or trained on those domains.",
+    "publicationDate": "2023-10-16",
+    "citations": 19
+  },
+  {
+    "source": "openalex",
+    "id": "10.5281/zenodo.24575049",
+    "title": "Sovereign-NS: A Local-First Neuro-Symbolic Agent Architecture Combining PUCT-MCTS AST Synthesis, DreamCoder Library Compression, and Traceback-Guided Surgical Repair",
+    "abstract": "Contemporary autonomous software agents overwhelmingly rely on cloud-hosted Large Language Models (LLMs), introducing external API dependencies, non-deterministic hallucinations, quota failures, and privacy risks. To address these limitations, we present Sovereign-NS, a 100% local-first, neuro-symbolic cognitive agent architecture built from scratch in Python, PyTorch, SymPy, and Z3 without relying on cloud LLM APIs. Sovereign-NS integrates: (i) an Observe-Orient-Decide-Act (OODA) execution graph with Tree-of-Thoughts exploration and formal static/SMT verification; (ii) a PUCT Monte Carlo Tree Search (MCTS) program synthesizer operating directly over typed Python Abstract Syntax Trees (ASTs), supporting linear pipelines, automatic conditional branching (if/else), and binary functions f(a, b); (iii) an AlphaZero-style PyTorch Policy-Value network and a Wake-Sleep DreamCoder library compressor that distills recurring AST subtrees into reusable macro-primitives; (iv) a deterministic Traceback-Guided Surgical AST Repair engine that heals runtime and syntax exceptions directly on the AST; and (v) a Living Knowledge Graph paired with a local BM25 Retrieval-Augmented Generation (RAG) index and an online continual-learning Transformer with experience replay. Across four reproducible local ablation benchmarks, our architecture achieves a 100.0% sandbox healing rate across 10 injected faults spanning 6 Python exception families, 100.0% canonical domain retention under online continual learning (loss 6.7460 -> 0.6505), 100.0% Recall@3 on multi-file codebase retrieval, and a 25.3% reduction in synthesized program Minimum Description Length (MDL) with 12.5% fewer MCTS simulations when combining AlphaZero Policy-Value guidance with DreamCoder macros. We also transparently analyze the branching-factor versus compression trade-off observed under fixed simulation budgets.",
+    "publicationDate": "2026-11-27",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2306.07856",
+    "title": "Bayesian Program Learning by Decompiling Amortized Knowledge",
+    "abstract": "DreamCoder is an inductive program synthesis system that, whilst solving problems, learns to simplify search in an iterative wake-sleep procedure. The cost of search is amortized by training a neural search policy, reducing search breadth and effectively \"compiling\" useful information to compose program solutions across tasks. Additionally, a library of program components is learnt to compress and express discovered solutions in fewer components, reducing search depth. We present a novel approach for library learning that directly leverages the neural search policy, effectively \"decompiling\" its amortized knowledge to extract relevant program components. This provides stronger amortized inference: the amortized knowledge learnt to reduce search breadth is now also used to reduce search depth. We integrate our approach with DreamCoder and demonstrate faster domain proficiency with improved generalization on a range of domains, particularly when fewer example solutions are available.",
+    "publicationDate": "2024-07-08",
+    "citations": 4
+  }
+]

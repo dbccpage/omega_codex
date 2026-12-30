@@ -1,0 +1,66 @@
+[
+  {
+    "source": "openalex",
+    "id": "W56033816",
+    "title": "An Implementation Kernel for Theorem Proving with Equality Clauses.",
+    "abstract": "We provide a standard abstract architecture around which high-performance theorem provers for full clausal logic with equality can be built. A WAM-like heap structure for storing terms (as DAG's, with structure sharing) and several substitution trees [Gra95b] are central in the architecture. These two data structures turn out to be surprisingly well combinable due to conceptual similarities. Indexing techniques based on substitution trees outperform previous methods, and are integrated in such a way that e.g. no writing on the heap is needed during (many-to-one) term unification. Static clause (sub)sets can be compiled in this framework into efficient abstract machine code for inference computation and redundancy proving. Finally, as an example, a toy equational completion system based on the framework is described. This work has been partially supported by the European Esprit Working Group CCL, ref. 6028 and the European HCM network ConSolE. 1 Introduction The equality predicate...",
+    "publicationDate": "1996-01-01",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-030-79876-5_35",
+    "title": "Twee: An Equational Theorem Prover",
+    "abstract": "Twee is an automated theorem prover for equational logic. It implements unfailing Knuth-Bendix completion with ground joinability testing and a connectedness-based redundancy criterion. It came second in the UEQ division of CASC-J10, solving some problems that no other system solved. This paper describes Twee’s design and implementation.",
+    "publicationDate": "2021-07-05",
+    "citations": 30
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/116825.116833",
+    "title": "Proving refutational completeness of theorem-proving strategies: the transfinite semantic tree method",
+    "abstract": "In this paper, a proof method based on a notion of transfinite semantic trees is presented and it is shown how to apply it to prove the completeness of refutational theorem proving methods for first order predicate calculus with equality. To demonstrate how this method is used, the completeness of two theorem-proving strategies, both refinements of resolution and paramodulation, are proved. Neither of the strategies need the functionally reflexive axioms nor paramodulating into variables. Therefore the Wos-Robinson conjecture follows as a corollary. Another strategy for Horn logic with equality is also presented.",
+    "publicationDate": "1991-07-01",
+    "citations": 138
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.apal.2015.01.002",
+    "title": "Inductive theorem proving based on tree grammars",
+    "abstract": "",
+    "publicationDate": "2015-03-02",
+    "citations": 34
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-319-21401-6_26",
+    "title": "The Lean Theorem Prover (System Description)",
+    "abstract": "",
+    "publicationDate": "2015-07-25",
+    "citations": 1099
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/128749.128754",
+    "title": "Theorem proving using equational matings and rigid E -unification",
+    "abstract": "In this paper, it is shown that the method of matings due to Andrews and Bibel can be extended to (first-order) languages with equality. A decidable version of E -unification called rigid E-unification is introduced, and it is shown that the method of equational matings remains complete when used in conjunction with rigid E -unification. Checking that a family of mated sets is an equational mating is equivalent to the following restricted kind of E -unification. Problem Given E → ={E i | 1≤i≤n} a family of n finite sets of equations and S={〈u i,v i 〉 |1≤i≤n} a set of n pairs of terms, is there a substitution θ such that, treating each set θ(E i) as a set of ground equations (i.e., holding the variables in θ(E i) “rigid”), θ(u i), and θ(v i) are provably equal from θ(E i) for i=1,...,n? Equivalently, is there a substitution θ such that θ(u i) and θ(v i) can be shown congruent from θ(E i) by the congruence closure method for i=1,...,n? A substitution θ solving the above problem is called a rigid E → -unifier of S, and a pair 〈E →,S〉 such that S has some rigid E → -unifier is called an equational premating. It is shown that deciding whether a pair 〈 E →,S〉is an equational premating is an NP-complete problem.",
+    "publicationDate": "1992-04-01",
+    "citations": 48
+  },
+  {
+    "source": "openalex",
+    "id": "10.1117/12.912502",
+    "title": "Layout-based substitution tree indexing and retrieval for mathematical expressions",
+    "abstract": "We introduce a new system for layout-based (LATEX) indexing and retrieval of mathematical expressions using substitution trees. Substitution trees can efficiently store and find expressions based on the similarity of their symbols, symbol layout, sub-expressions and size. We describe our novel implementation and some of our modifications to the substitution tree indexing and retrieval algorithms. We provide an experiment testing our system against the TF-IDF keyword-based system of Zanibbi and Yuan and demonstrate that, in many cases, the quality of search results returned by both systems is comparable (overall means, substitution tree vs. keywordbased: 100% vs. 89% for top 1; 48% vs. 51% for top 5; 22% vs. 28% for top 20). Overall, we present a promising first attempt at layout-based substitution tree indexing and retrieval for mathematical expressions and believe that this method will prove beneficial to the field of mathematical information retrieval.",
+    "publicationDate": "2011-11-30",
+    "citations": 32
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2101.02690",
+    "title": "Theorem Proving and Algebra",
+    "abstract": "This book can be seen either as a text on theorem proving that uses techniques from general algebra, or else as a text on general algebra illustrated and made concrete by practical exercises in theorem proving. The book considers several different logical systems, including first-order logic, Horn clause logic, equational logic, and first-order logic with equality. Similarly, several different proof paradigms are considered. However, we do emphasize equational logic, and for simplicity we use only the OBJ3 software system, though it is used in a rather flexible manner. We do not pursue the lofty goal of mechanizing proofs like those of which mathematicians are justly so proud; instead, we seek to take steps towards providing mechanical assistance for proofs that are useful for computer scientists in developing software and hardware. This more modest goal has the advantage of both being achievable and having practical benefits. The following topics are covered: many-sorted signature, algebra and homomorphism; term algebra and substitution; equation and satisfaction; conditional equations; equational deduction and its completeness; deduction for conditional equations; the theorem of constants; interpretation and equivalence of theories; term rewriting, termination, confluence and normal form; abstract rewrite systems; standard models, abstract data types, initiality, and induction; rewriting and deduction modulo equations; first-order logic, models, and proof planning; second-order algebra; order-sorted algebra and rewriting; modules; unification and completion; and hidden algebra. In parallel with these are a gradual introduction to OBJ3, applications to group theory, various abstract data types (such as number systems, lists, and stacks), propositional calculus, hardware verification, the λ-calculus, correctness of functional programs, and other topics.",
+    "publicationDate": "2021-01-07",
+    "citations": 25
+  }
+]

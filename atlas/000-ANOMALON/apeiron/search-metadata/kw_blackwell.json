@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.blackwell-async-pipeline-verification",
+    "title": "Verifying NVIDIA Blackwell Asynchronous Pipelines: Cross-Proxy Safety and Exact Cutoffs in Lean 4",
+    "abstract": "NVIDIA Blackwell GPUs (sm 100a B200/GB200 and sm 103a B300/GB300) replace Hopper’s warpgroup-collective wgmma with single-thread tcgen05, on-chip Tensor Memory (TMEM), dual-CTA clusters (cta group::2), and split generic/asynchronous shared-memory proxies. I formalize a parametric, non-stuttering 5-mode protocol automaton for Blackwell asynchronous pipelines in the pure kernel of Lean 4.36.0 (zero Mathlib, zero external SMT, zero sorry or bv decide, replayed under leanchecker-paranoid). Interleaved issue/completion traces ops : List BlackwellOp latch any violation into an absorbing sticky register (fault : Option FaultReason). To rule out monitor tautology, I prove three separate parametric theorems for arbitrary ring depth S ≥ 1, tile count K ≥ 1, and cluster mode (cta group::1/cta group::2): Monitor Soundness on fault = none, Zero-False-Positive Progress for bulk TMA, fenced cp.async, and overlapped rings, and Exact Cutoffs proving K∗(S) = S + 1 tiles necessary and sufficient to trap unflipped ring-wrap mbarrier parity bugs and S∗ = 2 stages for cross-stage overlap. I verify 7 real-world 2025–2026 Blackwell bug classes and 1-step repairs—CUTLASS #3948, #3947, #2098/#2974, TensorRT-LLM #23366, Triton ProxyFenceInsertion, cta group::2 deallocation, and classic parity/expect tx/dealloc hazards—and compile the verified step function into native sm100check, running in 0.803 μs mean steady-state on CPU across 14 traces (1.744 ms on 10,002 ops).",
+    "publicationDate": "2026-12-09T00:00:00.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Verifying NVIDIA Blackwell Asynchronous Pipelines: Cross-Proxy\nSafety and Exact Cutoffs in Lean 4\nAnton Shuravin\nIndependent Researcher\nDecember 2026\nAbstract\nNVIDIA Blackwell GPUs (sm 100a B200/GB200..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Verifying NVIDIA Blackwell Asynchronous Pipelines: Cross-Proxy\nSafety and Exact Cutoffs in Lean 4\nAnton Shuravin\nIndependent Researcher\nDecember 2026\nAbstract\nNVIDIA Blackwell GPUs (sm 100a B200/GB200..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.26434",
+    "title": "Determinacy for Blackwell games with unbounded payoff functions",
+    "abstract": "Blackwell games are two-player zero-sum games of infinite duration, where at each stage the two players simultaneously choose actions from their finite action sets, and the payoff is a Borel-measurable function of the resulting infinite sequence of actions. Martin [1998] proved that if the payoff function is bounded, the game is determined: it admits a value and, for any $\\epsilon&gt;0$, each player has an $\\epsilon$-optimal strategy.\nWe extend Martin's result to Blackwell games where the payoff function is one-sidedly unbounded: bounded below but unbounded above, or bounded above but unbounded below. Our result holds even when the payoff is allowed to be infinity or minus infinity. We discuss two applications of our results: (i) We show the existence of $\\epsilon$-equilibrium in multiplayer repeated games with one-sidedly unbounded and tail-measurable payoffs. (ii) We show that, in win-lose Blackwell games, a player has an almost surely winning strategy if and only if the opponent has no positive winning strategy. We also discuss extensions of our results to the setting of stochastic games, namely Blackwell games with an underlying state space.\nWhen the payoff function of the Blackwell game is unbounded both below and above, as we show, there exists a strategy profile under which the expected payoff is not well defined, and hence determinacy of such games cannot be defined in the classical way.",
+    "publicationDate": "2026-12-16T11:58:59.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Determinacy for Blackwell games\nwith unbounded payoff functions\n*\nGalit Ashkenazi-Golan\n† \nJános Flesch\n‡ \nArkadi Predtetchinski\n§\nEilon Solan\n¶ \nOmri Nisan Solan\n‖\nDecember 17, 2026\nAbstract\nBlackwel..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Determinacy for Blackwell games\nwith unbounded payoff functions\n*\nGalit Ashkenazi-Golan\n† \nJános Flesch\n‡ \nArkadi Predtetchinski\n§\nEilon Solan\n¶ \nOmri Nisan Solan\n‖\nDecember 17, 2026\nAbstract\nBlackwel..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.08293",
+    "title": "Exact finite-sample inference in a discrete Neyman--Scott problem via a latent sufficient statistic",
+    "abstract": "We consider exact upper confidence limits for a parameter shared by many strata, each with its own nuisance parameters and a few Poisson counts, as in particle-physics searches whose calibration counts measure the background rate and the detection efficiency. Existing exact limits based on a supremum over the nuisance parameters become conservative and hard to compute as the number of strata grows. Splitting each main count into its unobserved signal and background parts gives a complete sufficient statistic for the channel parameters. We prove that every exactly similar test is similar conditionally on this latent statistic, and that the largest conditional p-value over its finitely many values compatible with the data gives limits with at least nominal coverage for every nuisance value and sample size. With one stratum and growing counts, restricting the maximum to a confidence set for the latent statistic makes the limit first-order efficient. With many strata and a few counts each, the maximum lengthens the first-order distance from the point estimate to the limit, relative to the limit at the true latent value, by an explicit design factor, below 1.02 on the ten-channel Banff design. In simulations at that design with no signal, the median 90% limit was about 30\\% shorter than the Dempster--Shafer limit and 4% longer than that of the optimal limit with all nuisance parameters known.",
+    "publicationDate": "2026-12-04T20:26:28.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ed on a supremum\nover the nuisance parameters become conservative and hard to compute as the number of strata grows.\nSplitting each main count into its unobserved signal and background parts gives a c..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...eyman–Scott problem; Poisson upper limit\n1 Introduction\nIs there physics beyond the Standard Model? Experiments address this question by counting candidate events\nfor a process that the new physics wo..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.00510",
+    "title": "Beyond Blackwell: Constrained Data Processing Inequalities",
+    "abstract": "We study the comparison of statistical experiments from a decision-theoretic standpoint, working with Markov transitions as basis-free linear maps on dual spaces. Our starting observation is that the data-processing inequality, that adding noise to an experiment cannot lower its Bayes risk, is the functoriality of fibrewise minimisation over a presheaf of decision rules: the rules available after an experiment form a presheaf, garbling acts on it by precomposition, and a risk functional is a natural transformation from it to the ordered reals. The argument refers to neither probabilities nor expected values, and it survives replacing the decision presheaf by a sub-presheaf of admissible rules. Any constraint imposed on the strategy that a rule induces fairness, unbiasedness, is automatically of this form, and so yields a data-processing inequality with no counterpart in the unconstrained Blackwell theory.\nOur main result is their quantitative companion. For constraints closed under post-processing we define a constrained deficiency and prove a constrained randomization theorem: one experiment dominates another on every admissible decision problem exactly when the constrained deficiency is small. The classical theorem is the case of no constraint, where the identity is itself an admissible rule; in general it is not, and the constrained deficiency is an optimisation over the coarsenings of an experiment that render it compliant. Specialising to equalized odds, we exhibit a pair of experiments that unconstrained Bayes risk identifies at a given loss and prior but that the constrained risk separates, giving a one-line certificate of Blackwell-incomparability. We work throughout with finite sets.",
+    "publicationDate": "2026-10-31T01:00:13.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Beyond Blackwell: Constrained Data Processing\nInequalities\nBrendan van Rooyen\nEpigraph Solutions\nbrendan.vanrooyen@outlook.com\nAbstract\nWe study the comparison of statistical experiments from a decisi..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...qualities\nBrendan van Rooyen\nEpigraph Solutions\nbrendan.vanrooyen@outlook.com\nAbstract\nWe study the comparison of statistical experiments from a decision-theoretic stand-\npoint, working with Markov tr..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.35062",
+    "title": "Blackwell Boundaries",
+    "abstract": "We give a finite simplex theorem. When the number of states equals the number of source signals and the source posterior likelihood-ratio vectors form a simplex, Blackwell dominance is characterized by a universal barycentric-coordinate condition. We also give an explicit countable-state, countable-signal diagnostic-monitor theorem with a closed-form universal criterion and a closed-form garbling; tensorization yields dominance at every sample size. Finally, we provide a three-state, two-signal counterexample to the sufficiency conjectured by Mu, Pomatto, Strack, and Tamuz for their many-state moment-generating-function conditions for large-sample Blackwell dominance. The pair satisfies strict comparisons on both parameter domains, all ordered Kullback-Leibler inequalities, bounded likelihood ratios and pairwise genericity, but dominance fails at every positive sample size. The finite theorem, obstruction, and continuum inequalities are verified in Lean 4.30 with Mathlib; the countable diagnostic proof is given analytically.",
+    "publicationDate": "2026-09-28T12:54:21.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Blackwell Boundaries\nShuo Li Liu\nshuoliliu@princeton.edu\nSeptember 2026\nAbstract\nWe give a finite simplex theorem. When the number of states equals the number of source sig-\nnals and the source poster..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ment-generating-function conditions for large-sample Blackwell dominance.\nThe pair satisfies strict comparisons on both parameter domains, all ordered Kullback–Leibler in-\nequalities, bounded likeliho..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.40161",
+    "title": "Approximate Equilibria in Multiplayer Blackwell Games",
+    "abstract": "I prove that every multiplayer stochastic game with finitely many players and actions, countably many public states, perfect monitoring, and bounded Borel payoffs admits a Nash $\\varepsilon$-equilibrium in independent behavior strategies for every $\\varepsilon&gt;0$. The result covers multiplayer Blackwell games as the one-state case and allows the distribution of the next state to depend on the entire history of play. I construct finite plans that lead with high probability to a subgame that admits an approximate equilibrium. I show how to extend these plans to infinite play so that no player can gain more than $\\varepsilon$ even by deviating forever.",
+    "publicationDate": "2026-12-24T01:47:22.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Approximate Equilibria in\nMultiplayer Blackwell Games\n∗\nZihang Yin\nDecember 23, 2026\nAbstract\nI prove that every multiplayer stochastic game with finitely many players\nand actions, countably many publ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ly many players\nand actions, countably many public states, perfect monitoring, and bounded\nBorel payoffs admits a Nash ε-equilibrium in independent behavior strategies\nfor every ε > 0. The result cove..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.19167",
+    "title": "Dissecting NVIDIA Blackwell: Tensor Memory And The Limits Of Isolated Kernel Benchmarks",
+    "abstract": "Blackwell GPUs keep tensor-core accumulators in a new Tensor Memory (TMEM), and every result passes through registers before it can be written to global memory. We ask both when this path limits a complete ML kernel and when a kernel measured in isolation predicts its speed during inference. We studied the B200, GB200, B300 and GB300 with instruction-level probes, in addition to controlling kernel experiments and replays with the GEMM kernels of the serving engine. On all four parts the measurements fit one TMEM transfer rate of 256 B/cycle per SM sub-partition. In B200 FP8 GEMMs with a long reduction dimension K, a 1-SM tile and direct stores, a widening of the loads from epilogue width N=32 to 128 changes run time by less than 0.2%. With short K, a wider load helps on two tested nodes, but a TMEM-based selector that is fixed before testing does not consistently beat three baselines. Staging the output through shared memory cuts prefill time by 8-12% on a controlled 1-SM tile and by 0.3-2.4% on the 2-SM tile that matches the library's speed. The execution context also changes how much low precision helps. For example, on the B200, replaying the projection GEMMs of a Llama-3.1-8B decode step lowers the NVFP4-over-BF16 speedup from 3.19x to 2.30x, and GEMMs timed inside the profiled serving engine give 2.21x. Subtracting flush-only time from call-plus-flush time does not reproduce GEMM timings with weights cycled through a deployment-sized working set. However, lowering the locked SM clock also reduces B200's L2 bandwidth proportionally. Low-precision benchmarks should therefore reproduce the working set and the clock that a kernel will see in deployment.",
+    "publicationDate": "2026-12-09T05:02:37.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "DISSECTING NVIDIA BLACKWELL: TENSOR MEMORY\nAND THE LIMITS OF ISOLATED KERNEL BENCHMARKS\nYunwei Li \n1 \nZhongzhu Zhou \n2 \nZhaofu Li \n3\nABSTRACT\nBlackwell GPUs keep tensor-core accumulators in a new Tens..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...memory\ndirect store\nst.global\nSMEM\nstaging buffer\nstaged store\nTMA\nTMEM load\n(Section 3)\nStore-path comparison (Section 4)\nFigure 1. The two Blackwell epilogue store paths. A\ntcgen05.mma result is hel..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.14177",
+    "title": "Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell",
+    "abstract": "Gated DeltaNet-2 (GDN-2) achieves strong linear-attention quality by decoupling per-channel erase and write gates, but suffers from non-normal transient amplification (causing training divergence) and Triton kernels trailing FlashAttention-4 (FA4) through 16K. Prior fixes either re-couple writes (KDA+) or use scalar projections (beta_guard, Su's perpendicular projection) that flatten erase selectivity. This paper introduces Flash-GDN2: (1) kkt_frob, a warp-register secular solver for fixed-$D$ nearest-point ellipsoid projection paired with a BF16 $Q_\\tau$ certificate ($\\|M_t\\|_2 \\le 1 + \\tau$ on $b_q$) and linear-time implicit VJP; and (2) a Python-JIT Blackwell (SM100) kernel suite in CuTe DSL and Triton spanning dense (512-128K), varlen, GVA, TP proxy, simulated CP, streaming/tiled-16 decode, Light-First DFS tree verification, and FP8 state pooling (0 spills). On a public 1.45B (95.1B-tok) GDN-2 checkpoint, kkt_frob cuts zero-retrain 64K/128K $\\Delta$PPL 1.9-3.4x vs. beta_guard while keeping 91.3% aggregate contrast. On B200 (FP32 $g$), Flash-GDN2 speeds up NVlabs Triton by 2.9-4.5x prefill / 3.8-6.0x training (-62.7% VRAM, beating FA4 from 8K), and beats NVIDIA's Blackwell cuDNN 9.26 FROST (beta_guard) by 1.50-2.47x in dense/varlen training (1.25-2.02x unguarded) and 4.2-6.1x in $T=1$ decode (6,484 GB/s).",
+    "publicationDate": "2026-12-09T02:03:44.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell\nwildcard* December 9, 2026\nFlash-GDN2 (Part 1): Fast and Spectrally\nBounded Gated DeltaNet-2 on Blackwell\nAman Urumbekov ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ekov \n1\n1\nWildcard\n* \n(\n*\nPlaceholder name; organization name will be disclosed in the next version of this paper.)\nGated DeltaNet-2 (GDN-2) achieves strong linear-attention quality by decoupling per-..."
+      }
+    ]
+  }
+]

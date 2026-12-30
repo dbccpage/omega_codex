@@ -1,0 +1,98 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2607.27170",
+    "title": "Free constructions for comprehension categories",
+    "abstract": "Jacobs comprehension categories subsume a large class of categorical models of type dependency, supporting also the description of morphisms between types. We study the relationship between comprehension categories and a particular subclass, which we call Lawvere-Ehrhard comprehension categories. First, we characterize this subclass by comparing a fibration of terms and a fibration of type morphisms associated to a given comprehension category. Next, we provide the construction of the free comprehension category over a fibration. Finally, we construct the free Lawvere-Ehrhard comprehension category over a Jacobs comprehension category.",
+    "publicationDate": "2026-07-29T17:45:10.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2510.12305",
+    "title": "Dependently Sorted Nominal Signatures",
+    "abstract": "We investigate an extension of nominal many-sorted signatures in which abstraction has a form of instantiation, called generalised concretion, as elimination operator (similarly to lambda-calculi). Expressions are then classified using a system of sorts and sort families that respects alpha-conversion (similarly to dependently-typed lambda-calculi) but not allowing names to carry abstraction sorts, thus constituting a first-order dependent sort system. The system can represent forms of judgement and rules of inference of several interesting calculi. We present rules and properties of the system as well as experiments of representation, and discuss how it constitutes a basis on which to build a type theory where raw expressions with alpha-equivalence are given a completely formal treatment.",
+    "publicationDate": "2025-10-14T09:03:29.000Z",
+    "votes": 2
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2512.07595",
+    "title": "Specializing anti-unification for interaction models composition via gate connections",
+    "abstract": "Interaction models describe distributed systems as algebraic terms, with gates marking interaction points between local views. Composing local models into a coherent global one requires aligning these gates while respecting the algebraic laws of interaction operators. We specialize anti-unification (or generalization) via a special constant-preserving variant, which preserves designated constants while generalizing the remaining structure. We develop a dedicated rule-based procedure for computing these generalizations, prove its termination, soundness, and completeness, extend it modulo equational theories, and integrate it into a standard anti-unification framework. A prototype tool demonstrates the approach's ability to recompose global interactions from partial views.",
+    "publicationDate": "2025-12-08T14:40:53.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2507.13774",
+    "title": "AdapTT: Functoriality for Dependent Type Casts",
+    "abstract": "The ability to cast values between related types is a leitmotiv of many flavors of dependent type theory, such as observational type theories, subtyping, or cast calculi for gradual typing. These casts all exhibit a common structural behavior that boils down to the pervasive functoriality of type formers. We propose and extensively study a type theory, called AdapTT, which makes systematic and precise this idea of functorial type formers, with respect to an abstract notion of adapters relating types. Leveraging descriptions for functorial inductive types in AdapTT, we derive structural laws for type casts on general inductive type formers.",
+    "publicationDate": "2025-07-18T09:34:10.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2208.13687",
+    "title": "Categorical semantics of compositional reinforcement learning",
+    "abstract": "Compositional knowledge representations in reinforcement learning (RL) facilitate modular, interpretable, and safe task specifications. However, generating compositional models requires the characterization of minimal assumptions for the robustness of the compositionality feature, especially in the case of functional decompositions. Using a categorical point of view, we develop a knowledge representation framework for a compositional theory of RL. Our approach relies on the theoretical study of the category MDP, whose objects are Markov decision processes (MDPs) acting as models of tasks. The categorical semantics models the compositionality of tasks through the application of pushout operations akin to combining puzzle pieces. As a practical application of these pushout operations, we introduce zig-zag diagrams that rely on the compositional guarantees engendered by the category MDP. We further prove that properties of the category MDP unify concepts, such as enforcing safety requirements and exploiting symmetries, generalizing previous abstraction theories for RL.",
+    "publicationDate": "2022-08-29T15:51:36.000Z",
+    "votes": 3
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2407.02423",
+    "title": "On the Anatomy of Attention",
+    "abstract": "We introduce a category-theoretic diagrammatic formalism in order to\nsystematically relate and reason about machine learning models. Our diagrams\npresent architectures intuitively but without loss of essential detail, where\nnatural relationships between models are captured by graphical transformations,\nand important differences and similarities can be identified at a glance. In\nthis paper, we focus on attention mechanisms: translating folklore into\nmathematical derivations, and constructing a taxonomy of attention variants in\nthe literature. As a first example of an empirical investigation underpinned by\nour formalism, we identify recurring anatomical components of attention, which\nwe exhaustively recombine to explore a space of variations on the attention\nmechanism.",
+    "publicationDate": "2024-07-02T16:50:26.000Z",
+    "votes": 5
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2502.01138",
+    "title": "Categorification of characteristic structures",
+    "abstract": "We develop a representation theory of categories as a means to explore characteristic structures in algebra. Characteristic structures play a critical role in isomorphism testing of groups and algebras, and their construction and description often rely on specific knowledge of the parent object and its automorphisms. In many cases, questions of reproducibility and comparison arise. Here we present a categorical framework that addresses these questions. We prove that every characteristic structure is the image of a functor equipped with a natural transformation. This shifts the local description in the parent object to a global one in the ambient category. Through constructions in representation theory, such as tensor products, we can combine characteristic structure across multiple categories. Our results are constructive, stated in the language of a constructive type theory, which facilitates implementations in theorem checkers.",
+    "publicationDate": "2025-02-03T08:14:11.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1405.0033",
+    "title": "Syntax and Semantics of Linear Dependent Types",
+    "abstract": "A type theory is presented that combines (intuitionistic) linear types with type dependency, thus properly generalising both intuitionistic dependent type theory and full linear logic. A syntax and complete categorical semantics are developed, the latter in terms of (strict) indexed symmetric monoidal categories with comprehension. Various optional type formers are treated in a modular way. In particular, we will see that the historically much-debated multiplicative quantifiers and identity types arise naturally from categorical considerations. These new multiplicative connectives are further characterised by several identities relating them to the usual connectives from dependent type theory and linear logic. Finally, one important class of models, given by families with values in some symmetric monoidal category, is investigated in detail.",
+    "publicationDate": "2014-04-30T20:58:03.000Z",
+    "votes": 2
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1803.08874",
+    "title": "A mosaic of Chu spaces and Channel Theory with applications to Object  Identification and Mereological Complexity",
+    "abstract": "Chu Spaces and Channel Theory are well established areas of investigation in\nthe general context of category theory. We review a range of examples and\napplications of these methods in logic and computer science, including Formal\nConcept Analysis, distributed systems and ontology development. We then employ\nthese methods to describe human object perception, beginning with the\nconstruction of uncategorized object files and proceeding through\ncategorization, individual object identification and the tracking of object\nidentity through time. We investigate the relationship between abstraction and\nmereological categorization, particularly as these affect object identity\ntracking. This we accomplish in terms of information flow that is semantically\nstructured in terms of local logics, while at the same time this framework also\nprovides an inferential mechanism towards identification and perception. We\nshow how a mereotopology naturally emerges from the representation of\nclassifications by simplicial complexes, and briefly explore the emergence of\ngeometric relations and interactions between objects.",
+    "publicationDate": "2018-03-23T16:41:36.000Z",
+    "votes": 2
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1602.08504",
+    "title": "Algebraic Presentations of Dependent Type Theories",
+    "abstract": "In this paper, we propose an abstract definition of dependent type theories as essentially algebraic theories. One of the main advantages of this definition is its composability: simple theories can be combined into more complex ones, and different properties of the resulting theory may be deduced from properties of the basic ones. We define a category of algebraic dependent type theories which allows us not only to combine theories but also to consider equivalences between them. We also study models of such theories and show that one can think of them as contextual categories with additional structure.",
+    "publicationDate": "2016-02-26T21:05:05.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1906.05443",
+    "title": "Rewriting Structured Cospans: A Syntax For Open Systems",
+    "abstract": "The concept of a system has proliferated through natural and social sciences. While myriad theories of systems exist, there is no mathematical general theory of systems. In this thesis, we take a first step towards formulating such a theory. Our focus is on developing a syntax for compositional systems equipped with a rewriting theory. We pull from category theory and linguistics to accomplish this. The basic syntactical unit is a structured cospan and rewriting is introduced via the double pushout method. Two versions of rewriting are proposed: one that tracks intermediate steps and another disregards them. Benefits and drawbacks of both versions are discussed. We apply our results to the decomposition of closed systems, obtaining a structurally inductive viewpoint of rewriting such systems.",
+    "publicationDate": "2019-06-13T01:19:53.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2001.09029",
+    "title": "Rewriting Structured Cospans",
+    "abstract": "To support the study of compositional networks, we further develop the formalism of structured cospans. To enable rewriting, we introduce a category whose objects are structured cospans and characterize conditions under which this category is a topos or is adhesive. We then define a structured cospan grammar and language, using a 2-category framework. As an application, we demonstrate that for various sorts of graphs, hypergraphs, and Petri nets, any grammar induces the same language as its corresponding discrete grammar. This result allows us to extend the inductive perspective of rewriting to these structures.",
+    "publicationDate": "2020-01-24T14:26:24.000Z",
+    "votes": 0
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1145/1102351.1102475",
+    "title": "Learning predictive state representations in dynamical systems without reset",
+    "abstract": "Predictive state representations (PSRs) are a recently-developed way to model discrete-time, controlled dynamical systems. We present and describe two algorithms for learning a PSR model: a Monte Carlo algorithm and a temporal difference (TD) algorithm. Both of these algorithms can learn models for systems without requiring a reset action as was needed by the previously available general PSR-model learning algorithm. We present empirical results that compare our two algorithms and also compare their performance with that of existing algorithms, including an EM algorithm for learning POMDP models.",
+    "publicationDate": "2005-01-01",
+    "citations": 90
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/1015330.1015359",
+    "title": "Learning and discovery of predictive state representations in dynamical systems with reset",
+    "abstract": "Predictive state representations (PSRs) are a recently proposed way of modeling controlled dynamical systems. PSR-based models use predictions of observable outcomes of tests that could be done on the system as their state representation, and have model parameters that define how the predictive state representation changes over time as actions are taken and observations noted. Learning PSR-based models requires solving two subproblems: 1) discovery of the tests whose predictions constitute state, and 2) learning the model parameters that define the dynamics. So far, there have been no results available on the discovery subproblem while for the learning subproblem an approximate-gradient algorithm has been proposed (Singh et al., 2003) with mixed results (it works on some domains and not on others). In this paper, we provide the first discovery algorithm and a new learning algorithm for linear PSRs for the special class of controlled dynamical systems that have a reset operation. We provide experimental verification of our algorithms. Finally, we also distinguish our work from prior work by Jaeger (2000) on observable operator models (OOMs).",
+    "publicationDate": "2004-01-01",
+    "citations": 83
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.knosys.2009.01.001",
+    "title": "Discovery and learning of models with predictive state representations for dynamical systems without reset",
+    "abstract": "",
+    "publicationDate": "2009-01-21",
+    "citations": 13
+  },
+  {
+    "source": "openalex",
+    "id": "W2381134400",
+    "title": "A New Algorithm for Discovery and Learning of Predictive State Representations in Dynamical Systems Without Reset",
+    "abstract": "A new algorithm for discovery and learning of predictive state representations in dynamical systems without reset is proposed. With proving that any landmark can be used as the initial state,the discovered landmarks are used to identify the history at any time step in a continues data,then the conditional probability of any test at any history is estimated using Monte Carlo approaches,which efficiently solves the difficult problem of obtaining the conditional probability in dynamical systems without reset,thereby it is straightforward to discover and learn predictive state representations. The empirical results show that in case of the obtained predictive state representations's prediction quality,our algorithm has better prediction accuracy than the suffix-history algorithm,which proves the effectiveness of the proposed algorithm.",
+    "publicationDate": "2009-01-01",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "W2123542217",
+    "title": "Learning predictive state representations",
+    "abstract": "We introduce the first algorithm for learning predictive state representations (PSRs), which are a way of representing the state of a controlled dynamical system. The state representation in a PSR is a vector of predictions of tests, where tests are sequences of actions and observations said to be true if and only if all the observations occur given that all the actions are taken. The problem of finding a good PSl3.~ne that is a sufficient statistic for the dynamical system--can be divided into two parts: 1) discovery of a good set of tests, and 2) learning to make accurate predictions for those tests. In this paper, we present detailed empirical results using a gradient-based algorithm for addressing the second problem. Our results demonstrate several sample systems in which the algorithm learns to make correct predictions and several situations in which the algorithm is less successful. Our analysis reveals challenges that will need to be addressed in future PSI ~ learning algorithms.",
+    "publicationDate": "2003-08-21",
+    "citations": 160
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/1015330.1015441",
+    "title": "Learning low dimensional predictive representations",
+    "abstract": "Predictive state representations (PSRs) have recently been proposed as an alternative to partially observable Markov decision processes (POMDPs) for representing the state of a dynamical system (Littman et al., 2001). We present a learning algorithm that learns a PSR from observational data. Our algorithm produces a variant of PSRs called transformed predictive state representations (TPSRs). We provide an efficient principal-components-based algorithm for learning a TPSR, and show that TPSRs can perform well in comparison to Hidden Markov Models learned with Baum-Welch in a real world robot tracking task for low dimensional representations and long prediction horizons.",
+    "publicationDate": "2004-01-01",
+    "citations": 108
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2207.05738",
+    "title": "PAC Reinforcement Learning for Predictive State Representations",
+    "abstract": "In this paper we study online Reinforcement Learning (RL) in partially observable dynamical systems. We focus on the Predictive State Representations (PSRs) model, which is an expressive model that captures other well-known models such as Partially Observable Markov Decision Processes (POMDP). PSR represents the states using a set of predictions of future observations and is defined entirely using observable quantities. We develop a novel model-based algorithm for PSRs that can learn a near optimal policy in sample complexity scaling polynomially with respect to all the relevant parameters of the systems. Our algorithm naturally works with function approximation to extend to systems with potentially large state and observation spaces. We show that given a realizable model class, the sample complexity of learning the near optimal policy only scales polynomially with respect to the statistical complexity of the model class, without any explicit polynomial dependence on the size of the state and observation spaces. Notably, our work is the first work that shows polynomial sample complexities to compete with the globally optimal policy in PSRs. Finally, we demonstrate how our general theorem can be directly used to derive sample complexity bounds for special models including $m$-step weakly revealing and $m$-step decodable tabular POMDPs, POMDPs with low-rank latent transition, and POMDPs with linear emission and latent transition.",
+    "publicationDate": "2023-05-01",
+    "citations": 55
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/iros.2015.7353855",
+    "title": "Learning Predictive State Representations for planning",
+    "abstract": "Predictive State Representations (PSRs) allow modeling of dynamical systems directly in observables and without relying on latent variable representations. A problem that arises from learning PSRs is that it is often hard to attribute semantic meaning to the learned representation. This makes generalization and planning in PSRs challenging. In this paper, we extend PSRs and introduce the notion of PSRs that include prior information (P-PSRs) to learn representations which are suitable for planning and interpretation. By learning a low-dimensional embedding of test features we map belief points of similar semantic to the same region of a subspace. This facilitates better generalization for planning and semantical interpretation of the learned representation. In specific, we show how to overcome the training sample bias and introduce feature selection such that the resulting representation emphasizes observables related to the planning task. We show that our P-PSRs result in qualitatively meaningful representations and present quantitative results that indicate improved suitability for planning.",
+    "publicationDate": "2015-09-01",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "W87192821",
+    "title": "Modeling Dynamical Systems with Structured Predictive State Representations.",
+    "abstract": "Predictive state representations (PSRs) are a class of models that represent the state of a dynamical system as a set of predictions about future events. PSRs can model partially observable, stochastic dynamical systems, including any system that can be modeled by a finite partially observable Markov decision process (POMDP). Using PSR models can help an artificial intelligence agent learn an accurate model of its environment (which is a dynamical system) from its experience in that environment. Specifically, I present the suffix-history algorithm and demonstrate that it can learn PSR models that are generally more accurate than POMDP models learned from the same amount of experience. The suffix-history algorithm learns a type of PSR called the linear PSR. However, it is intractable to learn a linear PSR (or a POMDP) to model large systems because these models do not take advantage of regularities or structure in the environment. Therefore, I present three new classes of PSR models that exploit different types of structure in an environment: hierarchical PSRs, factored PSRs, and multi-mode PSRs. Hierarchical PSRs exploit temporal structure in the environment, because a temporally abstract model can be simpler than a fully-detailed model. I demonstrate that learning a hierarchical PSR is tractable in environments in which learning a single linear PSR is intractable. Factored PSRs model systems with vector-valued observations, exploiting conditional independence among the components of the observation vectors. Leveraging that conditional independence can lead to a factored PSR model that is exponentially smaller than an unstructured model of the same system. Finally, multi-mode PSRs model systems that switch among several modes of operation. The modes used by multi-mode PSRs are defined in terms of past and future observations, which leads to advantages both when learning the model and when using it to make predictions. For each class of structured PSR models, I develop a learning algorithm that scales to larger systems than the suffix-history algorithm but still leverages the advantage of predictive state for learning accurate models.",
+    "publicationDate": "2009-01-01",
+    "citations": 6
+  },
+  {
+    "source": "openalex",
+    "id": "10.1609/aaai.v29i1.9635",
+    "title": "Spectral Learning of Predictive State Representations with Insufficient Statistics",
+    "abstract": "Predictive state representations (PSRs) are models of dynamical systems that represent state as a vector of predictions about future observable events (tests) conditioned on past observed events (histories). If a practitioner selects finite sets of tests and histories that are known to be sufficient to completely capture the system, an exact PSR can be learned in polynomial time using spectral methods. However, most real-world systems are complex, and in practice computational constraints limit us to small sets of tests and histories which are therefore never truly sufficient. How, then, should we choose these sets? Existing theory offers little guidance here, and yet we show that the choice is highly consequential -- tests and histories selected at random or by a naive rule significantly underperform the best sets. In this paper we approach the problem both theoretically and empirically. While any fixed system can be represented by an infinite number of equivalent but distinct PSRs, we show that in the computationally unconstrained setting, where existing theory guarantees accurate predictions, the PSRs learned by spectral methods always satisfy a particular spectral bound. Adapting this idea, we propose a simple algorithmic technique to search for sets of tests and histories that approximately satisfy the bound while respecting computational limits. Empirically, our method significantly reduces prediction errors compared to standard spectral learning approaches.",
+    "publicationDate": "2015-02-21",
+    "citations": 31
+  }
+]

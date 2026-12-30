@@ -1,0 +1,1502 @@
+alphaXiv: https://www.alphaxiv.org/abs/2407.15510
+
+arXiv:2407.15510v2 [cs.AI] 1 Jun 2026
+ALGEBRAIC ANTI-UNIFICATION
+CHRISTIAN ANTI 
+´
+C
+christian.antic@icloud.com
+Vienna University of Technology
+Vienna, Austria
+Abstract. Abstraction is key to human and artificial intelligence as it allows one to identify common structure in
+otherwise distinct objects or situations. Anti-unification (or generalization) is the branch of theoretical computer science
+and artificial intelligence that studies abstraction and has found applications in areas such as inductive logic programming,
+program synthesis, and analogy-making. To date, anti-unification has been studied almost exclusively from a syntactic
+perspective. In this paper, we initiate an algebraic (i.e. semantic) theory of anti-unification in the general setting of
+universal algebra, thereby extending anti-unification from term-based representations to arbitrary algebras and beyond
+equational theories. In particular, we introduce the notions of algebraic generalization ordering and minimally general
+generalization, establish basic structural properties, prove compatibility with homomorphisms and isomorphisms, and
+investigate computability in finite unary algebras and finite algebras via automata-theoretic methods.
+1. Introduction
+Abstraction is key to human and artificial intelligence (AI) as it allows one to see common structure in otherwise
+distinct objects or situations [22, 38] and as such it is a key element for generality in computer science and artificial
+intelligence [32, 29]. It has been studied in the fields of theorem proving (e.g. [34]) and knowledge representation
+and reasoning (KR&R) by a number of authors (e.g. [28, 37]), and it has recently gained momentum in answer set
+programming [39, 40], one of the most prominent formalisms in the field of KR&R (see e.g. [11, 31]).
+Anti-unification (or generalization) (cf. [16]) is the field of mathematical logic and theoretical computer science
+studying abstraction. It is the “dual” operation to the well-studied unification operation (cf. [7]). More formally,
+given two terms s and t, unification searches for a substitution — the most general unifier — σ satisfying sσ = tσ,
+whereas syntactic anti-unification searches for the least general generalization u such that s = uσ and t = uθ, for
+some substitutions σ, θ. Notice the difference between the two operations: while unification computes a substitution,
+anti-unification computes a term.
+Syntactic anti-unification has been introduced by [35] and [36], and it has found numerous applications in theoretical
+computer science and artificial intelligence, as for example in inductive logic programming [33] (cf. [18, 17]), program-
+ming by example [23], library learning and compression [14], and, in the form of E-generalization (i.e. anti-unification
+modulo theory) [24, 12] in analogy-making [44, 41] (for further applications, see e.g. [8, 19, 43]).
+Despite a substantial body of work on anti-unification modulo equational theories such as associativity, com-
+mutativity, identity, and idempotency (see e.g. [24, 12, 15, 16]), anti-unification has largely been studied within a
+syntactic framework based on terms and equational reasoning. The purpose of this paper is to develop a genuinely
+algebraic—that is, semantic—theory of anti-unification in the general setting of universal algebra. We note that alge-
+braic anti-unification naturally generalizes E-anti-unification: whenever the underlying algebra admits an equational
+axiomatization E, algebraic and E-anti-unification are two sides of the same coin. However, the algebraic perspective
+applies more broadly to arbitrary algebras, including those without an equational axiomatization. More importantly,
+in practice, we often deal with algebras representing objects such as graphs, automata, or transition systems, and
+wish to reason about these objects directly rather than first searching for a complete equational axiomatization. For
+example, in the multiplicative arithmetical setting, it is the unique prime factorization property of the natural num-
+bers that matters. The algebraic approach allows us to reason directly about such semantic properties of structures,
+independently of any specific equational axiomatization.
+The contributions of this paper are foundational in nature. We introduce the central notions of algebraic gen-
+eralization ordering and minimally general generalization (§3) and establish basic structural properties including a
+classification of generalization types. A key structural result is that algebraic anti-unification is compatible with
+structure-preserving mappings: we prove a Homomorphism Lemma and an Isomorphism Theorem showing that mini-
+mally general generalizations are preserved under isomorphisms (§5). On the computational side, we show that in the
+practically important class of finite unary algebras — equivalently, semiautomata — minimally general generalizations
+are computable via standard techniques from the theory of finite automata (§7), and that tree automata provide the
+1
+
+2 ALGEBRAIC ANTI-UNIFICATION
+appropriate framework for general finite algebras (§9). We further introduce a fragment-based approach to tractable
+computation via (k, ℓ)-fragments (§8).
+Several fundamental questions are raised but left open, and we regard this as a feature rather than a limitation:
+the paper is intended to open a research programme, not to close one. The central open problem — classifying the
+generalization type of a given pair of algebras — defines a rich agenda at the intersection of universal algebra, model
+theory, and computational complexity. The extension to bilingual settings, the study of finitely representable infinite
+structures [9, 10], and the development of efficient algorithms for practical use each constitute substantial lines of
+future work that this paper is intended to motivate and enable.
+The initial motivation for developing an algebraic theory of anti-unification comes from two recent applications in
+AI: an abstract algebraic notion of similarity [5] and a framework of analogical proportions [1, 2] in the general setting
+of universal algebra, which has been further developed in monounary algebras [3], two-element boolean algebras [4],
+and applied to automatic logic programming by analogy [6]. In both cases, sets of generalizations arise naturally from
+the definitions. The role of minimally general generalizations is already well understood in the special case of free
+term algebras [2, §Tree proportions]; the present paper provides the general algebraic framework needed to extend
+this understanding to arbitrary algebras.
+The present paper is concerned with the mathematical foundations of algebraic anti-unification. While the long-
+term motivation stems from applications in AI, our immediate objective is to establish the underlying algebraic theory
+before addressing algorithmic and application-oriented questions.
+The paper is structured as follows. §3 introduces algebraic anti-unification and derives elementary properties. §4
+defines the generalization-type of a pair of algebras. §5 establishes the Homomorphism Lemma and Isomorphism
+Theorem. §6 works out the theory for monounary algebras. §7 treats finite unary algebras via automata-theoretic
+methods. §8 introduces (k, ℓ)-fragments which are used in §9 treating algebraic anti-unification in general finite
+algebras via tree automata.
+2. Preliminaries
+We expect the reader to be fluent in basic general algebra as it is presented for example in [13, §II].
+A language L of algebras is a set of function symbols
+1 
+together with a rank function r : L → N. Moreover,
+we assume a denumerable set X of variables distinct from L. Terms are formed as usual from variables in X and
+function symbols in L and we denote the set of all such terms by T
+L,X 
+. The set of variables occurring in a term s are
+denoted by X(s) and s has rank k iff X(s) = {x
+1
+, . . . , x
+k
+}. The rank of s is denoted by r(s).
+An L-algebra A consists of a non-empty set A, the universe of A, and for each function symbol f ∈ L, a function
+f 
+A 
+: A
+r(f ) 
+→ A, the functions of A (the distinguished elements of A are the 0-ary functions). We will not
+distinguish between distinguished elements and their 0-ary function symbols. An algebra is injective iff each of its
+function is injective. Notice that every distinguished element a of A is a 0-ary function a : A
+0 
+→ A which maps some
+single dummy element in A
+0 
+to a and thus is injective.
+Every term s induces a term function s
+A 
+on A in the usual way. In this paper, we shall not distinguish between
+terms inducing the same function on the underlying algebra, which is common practice in mathematics where one
+does usually not distinguish, for example, between the terms 2x
+2 
+and (1 + 1)x
+2 
+in arithmetic.
+Fact 1. Every term function induced by injective functions is injective.
+The term algebra T
+L,X 
+over L and X is the algebra we obtain by interpreting each function symbol f ∈ L by
+f 
+T
+L,X 
+: T 
+r(f )
+L,X 
+→ T
+L,X 
+: (s
+1
+, . . . , s
+r(f )
+) 7 → f (s
+1
+, . . . , s
+r(f )
+).
+A substitution is a mapping σ : X → T
+L,X 
+, where σ(x) := x for all but finitely many variables, extended from X
+to terms in T
+L,X 
+inductively as usual, and we write sσ for the application of σ to the term s.
+For two terms s, t ∈ T
+L,X 
+, we define the syntactic generalization ordering by
+s ≲ t :⇔ s = tσ, for some substitution σ.
+A homomorphism is a mapping H : A → B such that for any function symbol f ∈ L and elements a
+1
+, . . . , a
+r(f ) 
+∈
+A,
+H(f 
+A
+(a
+1
+, . . . , a
+r(f )
+)) = f 
+B
+(H(a
+1
+), . . . , H(a
+r(f )
+)).
+An isomorphism is a bijective homomorphism.
+1
+We omit constant symbols since constants are identified with 0-ary functions.
+
+ALGEBRAIC ANTI-UNIFICATION 3
+3. Anti-unification
+In this section, we introduce algebraic anti-unification and derive some elementary observations.
+In the rest of the paper, let A and B be L-algebras over some joint language of algebras L, and let (A, B) be a
+pair of L-algebras. We will always write A instead of (A, A).
+Definition 2. Given an L-term s, define
+↓
+A 
+s :=
+n
+s
+A
+(o) ∈ A o ∈ A
+r(s)
+o
+.
+In case a ∈ ↓
+A 
+s, we say that s is a generalization of a and a is an instance of s.
+Fact 3. Every distinguished element a ∈ A is an instance of itself
+2 
+since
+a ∈ ↓
+A 
+a = {a}.(1)
+Definition 4. Define the (semantic) generalization ordering for two L-terms s and t in (A, B) by
+s ⊑
+(A,B) 
+t :⇔ ↓
+A 
+s ⊆ ↓
+A 
+t and ↓
+B 
+s ⊆ ↓
+B 
+t,
+and
+s ≡
+(A,B) 
+t :⇔ s ⊑
+(A,B) 
+t and t ⊑
+(A,B) 
+s.
+Example 5. 0x ≡
+(N,·,0) 
+0.
+Proposition 6. The generalization ordering ⊑
+(A,B) 
+is a pre-order between L-terms, for any pair of L-algebras (A, B),
+that is, it is reflexive and transitive.
+Fact 7. For any distinguished element a ∈ A, we have by (1):
+a ⊑
+A 
+s ⇔ a ∈ ↓
+A 
+s
+and
+s ⊑
+A 
+a ⇔ s ≡
+A 
+a ⇔ s
+A 
+is a constant function with value a.
+For two distinguished elements a, b ∈ A, we have
+a ⊑
+A 
+b ⇔ ↓
+A 
+a ⊆ ↓
+A 
+b ⇔ {a} ⊆ {b} ⇔ a = b ⇔ a ≡
+A 
+b.
+Remark 8. Notice that our semantic generalization ordering ⊑ differs from the usual one in syntactic anti-unification
+≲ where a term s is said to be more general than a term t iff there is a substitution σ such that t = sσ.
+Definition 9. For any element a ∈ A, we define
+↑
+A 
+a := {s ∈ T
+L,X 
+| a ∈ ↓
+A 
+s},
+extended to elements a ∈ A and b ∈ B by
+a ↑
+(A,B) 
+b := (↑
+A 
+a) ∩ (↑
+B 
+b).
+We shall now introduce the main notion of the paper:
+Definition 10. Define the set of minimally general generalizations (or mggs) of two elements a ∈ A and b ∈ B
+in (A, B) by
+a ⇑
+(A,B) 
+b := min
+⊑
+(A,B)
+(a ↑
+(A,B) 
+b).
+In case a ⇑
+(A,B) 
+b = {s} contains a single generalization, s is called the least general generalization (or lgg ) of a
+and b in (A, B).
+Here min
+⊑
+(A,B) 
+is the function computing the set of minimal generalizations with respect to ⊑
+(A,B) 
+(not a single
+minimal generalization), which means that in case there are no minimal generalizations, the computed set is empty.
+Notice that in case a ∈ A is a distinguished element, we always have
+3
+a ∈ a ⇑
+A 
+a.
+2
+More precisely, of the constant symbol denoting it.
+3
+More precisely, the constant symbol for the element a is in a ⇑
+A 
+a.
+
+4 ALGEBRAIC ANTI-UNIFICATION
+Example 11. Let BOOL := ({0, 1}, ∨, ¬, {0, 1}) be the 2-element boolean algebra with disjunction and negation
+(and therefore with all boolean functions) where both truth values are distinguished elements. Notice that terms in
+T
+{∨,¬,0,1},X 
+are propositional formulas with variables from X in the usual sense. We have
+↑
+BOOL 
+0 = {s ∈ T
+{∨,¬,0,1},X 
+| s is falsifiable},
+↑
+BOOL 
+1 = {s ∈ T
+{∨,¬,0,1},X 
+| s is satisfiable},
+0 ↑
+BOOL 
+1 = {s ∈ T
+{∨,¬,0,1},X 
+| s is satisfiable and falsifiable}.
+Since all satisfiable and falsifiable formulas induce the same semantic behavior in the two-element Boolean algebra,
+we have
+0 ⇑
+BOOL 
+1 = 0 ↑
+BOOL 
+1.
+4. Generalization type
+The following definition is an adaptation of the nomenclature in the excellent survey on anti-unification by [16,
+Definition 5] (triviality is new):
+Definition 12. The generalization type of a pair of L-algebras (A, B) is called
+• nullary iff a ⇑
+(A,B) 
+b = ∅, for all a ∈ A and b ∈ B;
+• unitary iff |a ⇑
+(A,B) 
+b| = 1, for all a ∈ A and b ∈ B;
+• finitary iff
+– |a ⇑
+(A,B) 
+b| < ∞, for all a ∈ A and b ∈ B;
+– |a ⇑
+(A,B) 
+b| > 1, for some a ∈ A and b ∈ B;
+• infinitary iff |a ⇑
+(A,B) 
+b| = ∞, for some a ∈ A and b ∈ B;
+• trivial iff a ⇑
+(A,B) 
+b = T
+L,X 
+, for all a ∈ A and b ∈ B.
+We say that A has some property from above iff the pair (A, A) has that property.
+Fact 13. ↑
+A 
+a = {x} implies a ⇑
+(A,B) 
+b = {x}, for all b ∈ B. Hence, algebras containing elements having only the
+trivial generalization x cannot be nullary.
+Example 14. In the monounary algebra A = ({a, b}, S) given by
+a 
+b
+S
+S
+we have
+↑
+A 
+a = {x}
+and thus by Fact 13 we have
+a ⇑
+A 
+b = {x}.
+This shows that A is unitary.
+Example 15. The generalization type of (N, S), where S is the successor function, is unitary by the forthcoming
+Corollary 28.
+Fact 16. a ↑
+(A,B) 
+b = {x} implies a ⇑
+(A,B) 
+b = a ↑
+(A,B) 
+b̸ = ∅.
+Proposition 17. In any pair of algebras (A, B) with |A| = |B| = 1, we have a ⇑
+(A,B) 
+b = a ↑
+(A,B) 
+b̸ = ∅. Hence,
+pairs of algebras consisting of a single element each cannot be nullary.
+Proof. Every generalization s ∈ a ↑
+(A,B) 
+b has to satisfy ↓
+A 
+s = {a} and ↓
+B 
+s = {b}, which means that there cannot
+be a generalization t such that ↓
+(A,B) 
+t ⊊ ↓
+(A,B) 
+s. □
+Proposition 18. The algebra (A) consisting only of its universe is unitary and trivial.
+Proof. A direct consequence of a ⇑
+(A) 
+b = {x}, for all a, b ∈ A (notice that a ⇑
+(A) 
+a̸ = {a} since a is not a distinguished
+element of (A) and thus cannot be used to form terms). □
+Fact 19. s ∈ a ⇑
+(A,B) 
+b for any term s satisfying ↓
+A 
+s = {a} and ↓
+B 
+s = {b}.
+Notice that in term algebras, syntactic and semantic generalization orderings (and thus anti-unification) coincide:
+Lemma 20. For any L-terms s, t ∈ T
+L,X 
+, we have
+s ≲ t ⇔ s ⊑
+T
+L,X 
+t.
+
+ALGEBRAIC ANTI-UNIFICATION 5
+Proof. We have the following equivalences:
+s ≲ t ⇔ s = t(o), for some o ∈ T 
+r(t)
+L,X
+⇔ ↓
+T
+L,X 
+s ⊆ ↓
+T
+L,X 
+t
+⇔ s ⊑
+T
+L,X 
+t.
+□
+Theorem 21. Term algebras are unitary.
+Proof. A direct consequence of Lemma 20 and the well-known fact that term algebras are unitary by the classical
+results of [35] and [36], and their original algorithms (plus the simple algorithm in [27]) can be used to compute the
+least general generalization of two terms. □
+Theorem 22. In every injective algebra A, we have a ⇑
+A 
+b̸ = ∅, for all a, b ∈ A. Consequently, injective algebras
+cannot be nullary.
+Proof. We have a ⇑
+A 
+b = ∅ iff for each s ∈ a ↑
+A 
+b there is some t ∈ a ↑
+A 
+b such that t ⊏ s, which is equivalent to
+↓
+A 
+t ⊂ ↓
+A 
+s. Since t
+A 
+is injective by assumption (Fact 1), we must have t
+A
+(o)̸ = t
+A
+u for every o, u ∈ A
+r(t)
+, which
+means that
+| ↓
+A 
+t | =
+n
+t
+A
+(o) o ∈ A
+r(t)
+o
+= |A
+r(t)
+|
+and, analogously,
+| ↓
+A 
+s | = |A
+r(s)
+|.
+Since ↓
+A 
+t ⊊ ↓
+A 
+s, we have
+| ↓
+A 
+t | < | ↓
+A 
+s |,
+thus
+|A
+r(t)
+| < |A
+r(s)
+|,
+and hence
+r(t) < r(s).
+Since the rank of every function is finite, we have rs < ∞ and thus there can be only finitely many t’s with r(t) < r(s).
+Hence, there must be some t
+′ 
+∈ a ↑ b for which there can be no t
+′′ 
+∈ a ↑ b with t
+′′ 
+⊏ t
+′ 
+— we thus conclude t
+′ 
+∈ a ⇑
+A 
+b
+and a ⇑
+A 
+b̸ = ∅. □
+5. Homomorphisms
+In this section, we show that algebraic anti-unification is compatible with structure-preserving mappings.
+Lemma 23 (Homomorphism Lemma). For any homomorphism H : A → B, any L-term s, and any elements a, b ∈ A,
+H(↓
+A 
+s) ⊆ ↓
+B 
+s,(2)
+a ↑
+A 
+b ⊆ H(a) ↑
+B 
+H(b).(3)
+In case H is an isomorphism, we have
+H(↓
+A 
+s) = ↓
+B 
+s,(4)
+a ↑
+A 
+b = H(a) ↑
+B 
+H(b).(5)
+Proof. Since H is a homomorphism by assumption, we have
+H(↓
+A 
+s) =
+n
+H(s
+A
+(o)) o ∈ A
+r(s)
+o
+=
+n
+s
+B
+(H(o)) o ∈ A
+r(s)
+o
+⊆
+n
+s
+B
+(o) o ∈ B
+r(s)
+o
+= ↓
+B 
+s.
+In case H is an isomorphism, we have “=” instead of “⊆” in the above computation.
+We shall now prove (3) by showing that every term s ∈ a ↑
+A 
+b is in H(a) ↑
+A 
+H(b). Since s ∈ a ↑
+A 
+b holds by
+assumption, we have
+a = s
+A
+(o) and b = s
+A
+(u),
+for some o, u ∈ A
+r(s)
+. Since H is a homomorphism, we thus have
+H(a) = H(s
+A
+(o)) = s
+B
+(H(o)) and H(b) = H(s
+A
+(u)) = s
+B
+(H(u)),
+which shows (3).
+
+6 ALGEBRAIC ANTI-UNIFICATION
+It remains to show that in case H is an isomorphism, we have
+H(a) ↑
+B 
+H(b) ⊆ a ↑
+A 
+b.
+For this, let
+s ∈ H(a) ↑
+B 
+H(b)
+be a generalization of H(a) and H(b) in B which by definition means that there are some o, u ∈ B
+r(s) 
+such that
+H(a) = s
+B
+(o),
+H(b) = s
+B
+(u).
+Since H is an isomorphism, its inverse H
+−1 
+is an isomorphism as well, which yields
+a = H
+−1
+(s
+B
+(o)) = s
+A
+(H
+−1
+(o)),
+b = H
+−1
+(s
+B
+(u)) = s
+A
+(H
+−1
+(u)).
+This shows
+s ∈ a ↑
+A 
+b.
+□
+Theorem 24 (Isomorphism Theorem). For any isomorphism H : A → B and elements a, b ∈ A,
+a ⇑
+A 
+b = H(a) ⇑
+B 
+H(b).(6)
+Proof. (⊆) We show that each
+s ∈ a ⇑
+A 
+b(7)
+is contained in H(a) ⇑
+B 
+H(b) for the isomorphism H. By Lemma 23, we have a ↑
+A 
+b ⊆ H(a) ↑
+B 
+H(b). It thus
+remains to show that s is ⊑
+B
+-minimal.
+Suppose there is some t ∈ H(a) ↑
+B 
+H(b) such that t ⊏
+B 
+s, that is,
+↓
+B 
+t ⊊ ↓
+B 
+s.(8)
+Since t ∈ H(a) ↑
+B 
+H(b), we have
+H(a) = t
+B
+(o),
+H(b) = t
+B
+(u),
+for some o, u ∈ B
+r(t)
+. Now since H is an isomorphism, its inverse H
+−1 
+is an isomorphism as well, and we thus have
+a = H
+−1
+(t
+B
+(o)) = t
+A
+(H
+−1
+(o))
+b = H
+−1
+(t
+B
+(u)) = t
+A
+(H
+−1
+(u)),
+which shows
+t ∈ a ↑
+A 
+b.
+Now we have by (4) and (8),
+↓
+A 
+t = H
+−1
+(↓
+B 
+t) ⊊ H
+−1
+(↓
+A 
+s) = ↓
+A 
+s,
+which is equivalent to
+t ⊏
+A 
+s,
+a contradiction to (7) and thus to the ⊑
+A
+-minimality of s.
+(⊇) Analogous. □
+
+ALGEBRAIC ANTI-UNIFICATION 7
+6. Monounary algebras
+In the rest of this section, let A = (A, S) be a monounary algebra with S : A → A the only unary function (we can
+imagine S to be a generalized “successor” function).
+Example 25. We show that the generalization type of the monounary algebra
+a
+S
+is infinitary and trivial. We have
+↑
+A 
+a = {S
+m
+(x) | m ≥ 0} .
+Since
+↓
+A 
+S
+m
+(x) = ↓
+A 
+S
+n
+(x) = {a}, for all m, n ≥ 0,
+we have
+S
+m
+(x) ≡
+A 
+S
+n
+(x), for all m, n ≥ 0,
+and thus
+a ⇑
+A 
+a = {S
+m
+(x) | m ≥ 0} = T
+{S}{x}
+.
+This shows that the generalization type of A is infinitary and trivial.
+Example 26. We show that the generalization type of the monounary algebra
+a 
+b
+S
+is infinitary and trivial. Since
+↑
+B 
+a = {S
+m
+(x) | m ≥ 0} = ↑
+B 
+b
+and
+↓
+B 
+S
+m
+(x) = ↓
+B 
+S
+n
+(x) = {a, b}, for all m, n ≥ 0,
+implies
+S
+m
+(x) ≡
+B 
+S
+n
+(x), for all m, n ≥ 0,
+and thus
+a ⇑
+B 
+a = b ⇑
+B 
+b = a ⇑
+B 
+b = {S
+m
+(x) | m ≥ 0} = T
+{S}{x}
+.
+We define
+m(a) :=
+(
+max {m ≥ 0 | S
+m
+(x) ∈ ↑
+A 
+a} if the maximum exists,
+∞ otherwise,
+extended to pairs by
+m(a, b) := min(m(a), m(b)) ∈ N ∪ {∞}.
+Theorem 27. Let A = (A, S) be a monounary algebra. For any a, b ∈ A, we have
+a ⇑
+A 
+b =
+(
+S
+m(a,b)
+(x) if m(a, b) < ∞
+∅ otherwise.
+Proof. Suppose m(a, b) < ∞, which means that either m(a) < ∞ or m(b) < ∞, that is, there is some maximal m
+such that S
+m
+(x) ∈ ↑
+A 
+a or S
+m
+(x) ∈ ↑
+A 
+b. We then have
+S
+m+ℓ
+(x)̸ ∈ (↑
+A 
+a) ∩ (↑
+A 
+b) = a ↑ b, for all ℓ ≥ 1,
+which implies a ⇑
+A 
+b = {S
+m
+(x)} — notice that m = m(a, b) by definition.
+Now suppose m(a, b) = ∞, which means that m(a) = m(b) = ∞. In that case, we clearly have max
+≤
+(a ↑
+A 
+b) =
+∅. □
+Corollary 28. Let (N, S) be the infinite monounary algebra where S denotes the successor function. For any a, b ∈ N,
+we have a ⇑
+(N,S) 
+b = 
+
+S
+min(a,b)
+(x) . This means that the generalization type of (N, S) is unitary.
+
+8 ALGEBRAIC ANTI-UNIFICATION
+7. Finite unary algebras aka semiautomata
+In this section, we study algebraic anti-unification in finite unary algebras, which can be seen as semiautomata,
+and show that we can use well-known methods from the theory of finite automata to compute sets of (minimally
+general) generalizations.
+In the rest of this section, let
+A = (A, Σ := {f
+1
+, . . . , f
+n
+}),
+for some n ≥ 1, be a finite unary algebra with finite universe A. We shall now recall that every such algebra is
+essentially a semiautomaton.
+Recall that a (finite deterministic) semiautomaton (see e.g. [26, §2.1]) is a construct
+S = (S, Σ, δ),
+where S is a finite set of states, Σ is a finite input alphabet, and δ : S × Σ → S is a transition function. Every
+semiautomaton can be seen as a finite unary algebra in the following well-known way: every symbol σ ∈ Σ induces a
+unary function σ
+S 
+: S → S via σ
+S 
+:= δ(x, σ). We can now omit δ and define
+S
+′ 
+:= (S, Σ
+S 
+:= {σ
+S 
+| σ ∈ Σ}).
+It is immediate from the construction that S and S
+′ 
+represent essentially the same semiautomaton and that every
+semiautomaton can be represented in that way — the difference is that S
+′ 
+is a finite unary algebra!
+Recall that a (finite deterministic) automaton (see e.g. [42, §1.1]) is a construct
+A := (Q, Σ, δ, q
+0
+, F ),
+where (Q, Σ, δ) is a semiautomaton, q
+0 
+∈ Q is the initial state, and F ⊆ Q is a set of final states. The behavior
+of A is given by
+||A|| := {w ∈ Σ
+∗ 
+| δ
+∗
+(q
+0
+, w) ∈ F },
+where δ
+∗ 
+: Q × Σ
+∗ 
+→ Q is defined recursively as follows, for q ∈ Q, a ∈ Σ, w ∈ Σ
+∗
+:
+δ
+∗
+(q, ε) := q,
+δ
+∗
+(q, aw) := δ
+∗
+(δ(q, a), w).
+Notice that since automata are built from semiautomata by adding an initial state and a set of final states, and since
+every semiautomaton S = (S, Σ, δ) can be represented in the form of a finite unary algebra S
+′ 
+= (S, Σ
+S
+) as above,
+we can reformulate every automaton A = (Q, Σ, δ, q
+0
+, F ) as A
+′ 
+= (Q, Σ
+A
+, q
+0
+, F ), where Σ
+A 
+:= {σ
+A 
+| σ ∈ Σ} and
+σ
+A 
+:= δ( . , σ) : Q → Q. In other words, given a finite unary algebra (semiautomaton)
+A = (A, Σ),
+we can construct a finite automaton
+A
+a→F 
+= (A, Σ, a, F )
+by designating a state a ∈ A as the initial state, and by designating a set of states F ⊆ A as final states.
+We want to compute the set of generalizations ↑
+A 
+a. Notice that we can identify, for example, each term in
+T
+{f,g}
+({x}) with a word over the alphabet Σ = {f, g}: for instance, the term f gf x can be identified with the word
+f gf ∈ Σ
+∗ 
+since the variable x contains no information. We denote the function induced by a word w ∈ Σ
+∗ 
+in A
+by w
+A 
+— for example, (f g)
+A 
+is the function on A which first applies g and then f . We shall now show that in any
+finite unary algebra (semiautomaton) A = (A, Σ), the set of generalizations ↑
+A 
+a can be computed by some finite
+automaton as illustrated by the following example:
+Example 29. Consider the finite unary algebra (semiautomaton)
+A = ({a, b}, Σ := {f, g})
+given by
+a 
+b.
+f
+f
+g 
+g
+
+ALGEBRAIC ANTI-UNIFICATION 9
+We can identify the set of all generalizations of a in A with
+↑
+A 
+a = {w ∈ Σ
+∗ 
+| δ
+∗
+(a, w) = a} ∪ {u ∈ Σ
+∗ 
+| δ
+∗
+(b, u) = a} .
+Now define the automaton A
+a→{a} 
+by adding to the semiautomaton A the initial state a and the set of final states
+{a} (we use here the standard pictorial notation for automata)
+a
+start 
+b
+g
+f
+f
+g
+and the automaton A
+b→{a} 
+by
+a 
+b 
+start
+g
+f
+f
+g
+We then clearly have
+↑
+A 
+a = ||A
+a→{a}
+|| ∪ ||A
+b→{a}
+||.
+It is straightforward to generalize the construction in Example 29:
+Definition 30. Given a finite unary algebra (semiautomaton) A = (A, Σ), the automaton A
+b→{a} 
+is the automaton
+induced by the functions in Σ with start state b and single final state a given by
+A
+b→{a} 
+:= (A, Σ, b, {a}).
+Proposition 31. Given any finite
+4 
+unary algebra (semiautomaton) A = (A, Σ) and a ∈ A, we have
+↑
+A 
+a = 
+[
+b∈A
+||A
+b→{a}
+||.(9)
+We are now ready to prove the main result of this section:
+Theorem 32. Let A = (A, Σ
+A
+) and B = (B, Σ
+B
+) be finite unary algebras (semiautomata) over the same set of
+function symbols (input alphabet) Σ. We have the following:
+(1) For any element (state) a ∈ A, ↑
+A 
+a is a regular language.
+(2) For any elements (states) a ∈ A and b ∈ B, a ↑
+(A,B) 
+b is a regular language.
+(3) For any elements (states) a ∈ A and b ∈ B, a ⇑
+(A,B) 
+b is computable.
+Proof. Since A is finite and since regular languages are known to be closed under finitely many unions, we conclude
+by (9) that ↑
+A 
+a is a regular language.
+Since regular languages are known to be closed under finitely many intersections and since we already know that
+↑
+A 
+a and ↑
+B 
+b are regular languages, we conclude that
+a ↑
+(A,B) 
+b = (↑
+A 
+a) ∩ (↑
+B 
+b)
+is a regular language.
+Given some word w ∈ a ↑
+(A,B) 
+b (recall that we identify the term wx ∈ T
+Σ,{x} 
+with the word w ∈ Σ
+∗ 
+since x bears
+no information), we have w ∈ a ⇑
+(A,B) 
+b iff the term wx ∈ T
+Σ,{x} 
+is ⊑
+A
+-minimal and ⊑
+B
+-minimal, which amounts to
+deciding whether there is some term ux ∈ T
+Σ,{x} 
+such that u ∈ a ↑
+(A,B) 
+b and
+n
+u
+A
+(a) ∈ A a ∈ A
+o
+⊊
+n
+w
+A
+(a) ∈ A a ∈ A
+o
+or
+n
+u
+B
+(b) ∈ B b ∈ B
+o
+⊊
+n
+w
+B
+(b) ∈ B b ∈ B
+o
+.
+In a finite algebra, this is clearly a computable relation. Hence, a ⇑
+A 
+b is computable in finite unary algebras
+(semiautomata). □
+4
+Finiteness is required since regular languages are not closed under infinite union.
+
+10 ALGEBRAIC ANTI-UNIFICATION
+8. The (k, ℓ)-fragments
+The automata-theoretic treatment of §9 requires restricting attention to terms over a finite set of variables. This
+motivates the following notion of (k, ℓ)-fragments:
+Definition 33. Let X
+k 
+:= {x
+1
+, . . . , x
+k
+}, for some k, ℓ ∈ N ∪ {∞} so that X
+∞ 
+= X. Define
+↑
+(k,ℓ)
+A 
+a := (↑
+A 
+a) ∩ {s(x
+1
+, . . . , x
+k
+) ∈ T
+L,X
+k 
+| each of the k variables in X
+k 
+occurs at most ℓ times in s}.
+We write k instead of (k, ∞) so that
+↑
+k
+A 
+a = (↑
+A 
+a) ∩ T
+L,X
+k 
+.(10)
+The simplest fragment — namely, the (1, 1)-fragment — contains only monolinear generalizations containing
+exactly one occurrence of a single variable x. We denote the monolinear generalization and instantiation
+operations in A by ↑
+m
+A 
+and ↓
+A,m
+, respectively, and the so-obtained anti-unification relation by ⇑
+A,m
+.
+As a simple demonstration of fragments, we compute monolinear algebraic anti-unification in the set domain:
+Proposition 34. For any universe U and A, B ⊆ U , we have
+A ⇑
+m
+(2
+U 
+,∪,2
+U 
+) 
+B =
+(
+{X ∪ (A ∩ B)} A̸ = B,
+{A} A = B,
+A ⇑
+m
+(2
+U 
+,∩,2
+U 
+) 
+B =
+(
+{X ∩ (A ∪ B)} A̸ = B,
+{A} A = B,
+A ⇑
+m
+(2
+U 
+,.
+c
+,2
+U 
+) 
+B =
+(
+{X, X
+c
+} A̸ = B,
+{A} A = B.
+Proof. Given two sets C, D ⊆ U , we define
+[C, D] := {E ⊆ U | C ⊆ E ⊆ D}.
+(1) First, we work in (2
+U 
+, ∪, 2
+U 
+) and omit the explicit reference to the algebra. We have
+A ↑
+m 
+B = {X ∪ C | ∅ ⊆ C ⊆ A ∩ B} ∪ {A | if A = B}
+and
+↓
+m 
+(X ∪ C) = [C, U ].
+This implies
+X ∪ C ⊑ X ∪ D ⇔ [C, U ] ⊆ [D, U ] ⇔ D ⊆ C.
+Hence
+A ⇑
+m 
+B =
+(
+{X ∪ (A ∩ B)} A̸ = B
+{A} A = B.
+(2) Second, we work in (2
+U 
+, ∩, 2
+U 
+) and omit the explicit reference to the algebra. We have
+A ↑
+m 
+B = {X ∩ C | A, B ⊆ C} ∪ {A | if A = B}
+and
+↓
+m 
+(X ∩ C) = [∅, C].
+This implies
+X ∩ C ⊑ X ∩ D ⇔ [∅, C] ⊆ [∅, D] ⇔ C ⊆ D.
+Hence
+A ⇑
+m 
+B =
+(
+{X ∩ (A ∪ B)} A̸ = B
+{A} A = B.
+(3) Third, we work in (2
+U 
+, .
+c
+, 2
+U 
+) and omit the explicit reference to the algebra. We have
+A ↑
+m 
+B = {X, X
+c
+} ∪ {A | if A = B}
+and
+↓
+m 
+X
+c 
+= 2
+U 
+= ↓ X.
+
+ALGEBRAIC ANTI-UNIFICATION 11
+This implies
+X
+c 
+≡ X.
+Hence
+A ⇑
+m 
+B =
+(
+{X, X
+c
+} A̸ = B
+{A} A = B.
+□
+9. Finite algebras
+In this section, let A be a finite algebra which means that its underlying universe A is a finite set and it contains
+finitely many functions. For k ≥ 1, let X
+k 
+:= {x
+1
+, . . . , x
+k
+}.
+Recall that a (frontier-to-root) tree automaton (see e.g. [21])
+T
+k,α,F 
+(A) := (A, L, X
+k
+, α, F )
+consists of a finite L-algebra A, an initial assignment α : X
+k 
+→ A, and a set F ⊆ A of final states.
+The regular tree language recognized by T
+k,α,F 
+(A) is given by
+||T
+k,α,F 
+(A)|| :=
+n
+s ∈ T
+L,X
+k 
+s
+A
+α ∈ F
+o
+.
+We have (recall the definition of ↑
+k
+A 
+a from (10))
+↑
+k
+A 
+a = 
+[
+α∈A
+X
+k
+||T
+k,α,{a}
+(A)||.
+Since A
+X
+k 
+is a finite set and tree automata are closed under finite union, the set ↑
+k
+A 
+a is a regular tree language.
+Moreover, since tree automata are closed under finite intersection, there is some tree automaton T
+k,a,b
+(A) such that
+a ↑
+k
+A 
+b = (↑
+k
+A 
+a) ∩ (↑
+k
+A 
+b) = ||T
+k,a,b
+(A)||.
+To compute the set of minimally general k-generalizations a ⇑
+k
+A 
+b it therefore only remains to check for each
+s ∈ a ↑
+k
+A 
+b = ||T
+k,a,b
+(A)|| whether s is ⊑
+A
+-minimal among the k-generalizations of a and b in A.
+10. Conclusion
+This paper introduced algebraic anti-unification in the general setting of universal algebra and thereby extends
+classical anti-unification beyond term algebras and equational theories. We introduced the notions of algebraic
+generalization ordering and minimally general generalization, established basic structural properties, proved compat-
+ibility with homomorphisms and isomorphisms, and obtained computability results for finite unary algebras via finite
+automata. More generally, we argued that tree automata provide a natural framework for studying algebraic anti-
+unification in finite algebras. In this way, the present work complements the purely syntactic theory of anti-unification
+initiated in the seminal works of [35] and [36].
+A major line of future research is to make progress towards the following fundamental problem:
+Problem 35. Given two L-algebras A and B, what is the generalization type of (A, B)? For what kind of algebras
+is the problem decidable? In those cases where it is decidable, provide an (efficient) algorithm.
+The framework of this paper is unilingual in the sense that the underlying languages of the involved algebras are the
+same. This is common practice in universal algebra. However, many applications in artificial intelligence involve the
+comparison, integration, or transfer of knowledge between systems employing different representational vocabularies.
+A major line of future theoretical research therefore is to generalize the notions and results of this paper from a
+unilingual to a bilingual setting where the underlying languages L
+A 
+and L
+B 
+of A and B may differ. One promising
+possibility is to use the well-known notion of interpretability of one theory into another (see e.g. [25, §2.6]), which
+applies naturally here since an algebra can be viewed as a logical structure with equality as its sole relation.
+From a practical point of view, the main line of future research is to study computability and complexity issues.
+Recall that in §7, we have shown that in finite unary algebras (aka semiautomata), minimally general generalizations
+can be computed using standard techniques from the theory of finite automata. Moreover, in §9, we have shown
+that more generally, in any finite algebra, tree automata provide a natural framework for studying minimally general
+k-generalizations, for any fixed k. This is closely related to finite model theory (see e.g. [20, 30]). However, since in
+practice we often encounter finitely representable infinite structures [9, 10], obtaining analogous computability results
+is an important challenge.
+Another important line of applied future research is to develop efficient algorithms for the computation of minimally
+general generalizations in finite and infinite structures and to provide implementations which can be used in practice.
+
+12 ALGEBRAIC ANTI-UNIFICATION
+Finally, the original motivation for this work comes from recent applications of generalization to similarity [5] and
+analogical proportions [1, 2]. Understanding the precise role of minimally general generalizations in these settings
+remains an interesting open problem.
+References
+[1] Anti´c, C. Analogical proportions. Annals of Mathematics and Artificial Intelligence 90, 6 (2022), 595–644. https://doi.org/10.
+1007/s10472-022-09798-y.
+[2] Anti´c, C. Analogical proportions II. https://arxiv.org/pdf/2405.13461, 2024.
+[3] Anti´c, C. Analogical proportions in monounary algebras. Annals of Mathematics and Artificial Intelligence 92 (2024), 1663–1677.
+https://doi.org/10.1007/s10472-023-09921-7.
+[4] Anti´c, C. Boolean proportions. Logical Methods in Computer Science 20, 2 (2024), 2:1 – 2:20. https://doi.org/10.46298/lmcs-
+20(2:2)2024.
+[5] Anti´c, C. Generalization-based similarity. Annals of Mathematics and Artificial Intelligence 94, 1 (2025), 163–188. https://doi.
+org/10.1007/s10472-025-09989-3.
+[6] Anti´c, C. Logic program proportions. Annals of Mathematics and Artificial Intelligence 93 (2025), 321–342. https://doi.org/10.
+1007/s10472-023-09904-8.
+[7] Baader, F., and Snyder, W. Unification theory. In Handbook of Automated Reasoning. Elsevier, 2001.
+[8] Barwell, A. D., Brown, C., and Hammond, K. Finding parallel functional pearls: Automatic parallel recursion scheme detection
+in Haskell functions via anti-unification. Future Generation Computer Systems 79, 2 (2018), 669–686.
+[9] Blumensath, A., and Gr¨adel, E. Automatic structures. In LICS 2000. IEEE Computer Society, 2000, pp. 51–62.
+[10] Blumensath, A., and Gr¨adel, E. Finite presentations of infinite structures: Automata and interpretations. Theory of Computing
+Systems 37 (2004), 641–674.
+[11] Brewka, G., Eiter, T., and Truszczynski, M. Answer set programming at a glance. Communications of the ACM 54, 12 (Dec.
+2011), 92–103.
+[12] Burghardt, J. E-generalization using grammars. Artificial Intelligence 165, 1 (2005), 1–35.
+[13] Burris, S., and Sankappanavar, H. A Course in Universal Algebra. http://www.math.hawaii.edu/~ralph/Classes/619/univ-
+algebra.pdf, 2000.
+[14] Cao, D., Kunkel, R., Nandi, C., Willsey, M., Tatlock, Z., and Polikarpova, N. babble: Learning better abstractions with
+E-graphs and anti-unification. Proceedings of the ACM on Programming Languages 7, POPL (2023), 396–424.
+[15] Cerna, D. M., and Kutsia, T. Idempotent anti-unification. ACM Transactions on Computational Logic 21, 2 (2020), 10:1–10:32.
+[16] Cerna, D. M., and Kutsia, T. Anti-unification and generalization: a survey. In IJCAI 2023. 2023, pp. 6563–6573.
+[17] Cropper, A. Inductive logic programming at 30: a new introduction. Journal of Artificial Intelligence Research 74 (2022), 765–850.
+[18] Cropper, A., and Morel, R. Learning programs by learning from failures. Machine Learning 110, 4 (2021), 801–856.
+[19] de Sousa, R. R., Soares, G., Gheyi, R., Barik, T., and D’Antoni, L. Learning quick fixes from code repositories. In SBES
+2021. 2021, pp. 74–83.
+[20] Ebbinghaus, H.-D., and Flum, J. Finite Model Theory, 2 ed. Springer Monographs in Mathematics. Springer-Verlag, Berlin/Hei-
+delberg, 1999.
+[21] G´ecseg, F., and Steinby, M. Tree Automata, 2 ed. https://arxiv.org/pdf/1509.06233.pdf, 2015.
+[22] Giunchiglia, F., and Walsh, T. A theory of abstraction. Artificial Intelligence 57 (1992), 323–389.
+[23] Gulwani, S. Programming by examples — and its applications in data wrangling. In NATO Science for Peace and Security Series,
+vol. 45. IOS Press, 2016, pp. 137–158.
+[24] Heinz, B. Anti-Unifikation modulo Gleichungstheorie und deren Anwendung zur Lemmagenerierung. PhD thesis, TU Berlin, December
+1995.
+[25] Hinman, P. G. Fundamentals of Mathematical Logic. A K Peters, Wellesley, MA, 2005.
+[26] Holcombe, W. M. Algebraic Automata Theory. Cambridge Studies in Advanced Mathematics 1. Cambridge University Press, New
+York, 1982.
+[27] Huet, G. R´esolution d’´equations dans des langages d’ordre 1,2,...,ω. PhD thesis, Universit´e Paris VII, September 1976.
+[28] Knoblock, C. A. Automatically generating abstractions for planning. Artificial Intelligence 68, 2 (1994), 243–302.
+[29] Kramer, J. Is abstraction the key to computing? Communications of the ACM 50, 4 (2007), 37–42.
+[30] Libkin, L. Elements of Finite Model Theory. Springer-Verlag, Berlin/Heidelberg, 2012.
+[31] Lifschitz, V. Answer Set Programming. Springer Nature Switzerland AG, Cham, Switzerland, 2019.
+[32] McCarthy, J. Generality in artificial intelligence. Communications of the ACM 30, 12 (1987), 1030–1035.
+[33] Muggleton, S. Inductive logic programming. New Generation Computing 8, 4 (1991), 295–318.
+[34] Plaisted, D. A. Theorem proving with abstraction. Artificial Intelligence 16, 1 (1981), 47–108.
+[35] Plotkin, G. D. A note on inductive generalization. Machine Intelligence 5 (1970), 153–163.
+[36] Reynolds, J. C. Transformational systems and the algebraic structure of atomic formulas. Machine Intelligence 5, 1 (1970), 135–151.
+[37] Sacerdoti, E. D. Planning in a hierarchy of abstraction spaces. Artificial Intelligence 5, 2 (1974), 115–135.
+[38] Saitta, L., and Zucker, J.-D. Abstraction in Artificial Intelligence and Complex Systems. Springer, 2013.
+[39] Saribatur, Z. G., and Eiter, T. Omission-based abstraction for answer set programs. Theory and Practice of Logic Programming
+(2020), 1–51.
+[40] Saribatur, Z. G., Eiter, T., and Sch¨uller, P. Abstraction for non-ground answer set programs. Artificial Intelligence 300 (2021),
+103563.
+[41] Schmidt, M., Krumnack, U., Gust, H., and K¨uhnberger, K.-U. Heuristic-driven theory projection: an overview. In Compu-
+tational Approaches to Analogical Reasoning: Current Trends, H. Prade and G. Richard, Eds., vol. 548 of Studies in Computational
+Intelligence. Springer-Verlag, Berlin/Heidelberg, 2014, pp. 163–194.
+[42] Sipser, M. Introduction to the Theory of Computation, 3 ed. Cengage Learning, Boston, 2013.
+[43] Vanhoof, W., and Yernaux, G. Generalization-driven semantic clone detection in CLP. In LOPSTR 2019, M. Gabbrielli, Ed.
+Springer-Verlag, 2019, pp. 228–242.
+
+ALGEBRAIC ANTI-UNIFICATION 13
+[44] Weller, S., and Schmid, U. Solving proportional analogies using E-generalization. In KI 2006, LNAI 4314, C. Freksa, M. Kohlhase,
+and K. Schmill, Eds. Springer-Verlag, 2007, pp. 64–75.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

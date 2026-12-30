@@ -1,0 +1,66 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1016/s0165-0114(01)00139-7",
+    "title": "Blackwell sufficiency and fuzzy experiments",
+    "abstract": "",
+    "publicationDate": "2002-08-01",
+    "citations": 3
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-7908-1773-7_23",
+    "title": "Blackwell Sufficiency and Fuzzy Experiments",
+    "abstract": "Blackwell sufficiency is an accepted instrument for comparison of random experiments. In this paper we discuss, whether Blackwell sufficiency is a suitable instrument to characterize fuzziness and nonspecificity of experiments. The answer will be: Yes in special cases, no in general.",
+    "publicationDate": "2002-01-01",
+    "citations": 1
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/bf00050698",
+    "title": "Sufficiency and fuzziness in random experiments",
+    "abstract": "",
+    "publicationDate": "1992-09-01",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/b978-0-444-88029-1.50022-8",
+    "title": "COMPARISON OF EXPERIMENTS WITH WEIGHTED DISTRIBUTIONS",
+    "abstract": "",
+    "publicationDate": "1989-01-01",
+    "citations": 5
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/0022-0531(82)90040-0",
+    "title": "A simple proof of Blackwell's “comparison of experiments” theorem",
+    "abstract": "",
+    "publicationDate": "1982-08-01",
+    "citations": 66
+  },
+  {
+    "source": "openalex",
+    "id": "10.1063/1.3039027",
+    "title": "A possible foundation for Blackwell’s Equivalence",
+    "abstract": "The Sufficiency Principle states that it is equal for the Statistician to observe the full data or a sufficient statistic. Nevertheless, it can only be used as a criterion for the comparison of random functions which are coupled on the same measure space. On the other hand, when analyzing experiments usually only their marginal distributions are given. Thus the Sufficiency Principle alone, in general, is not enough to compare them. In this article we show that Blackwell’s Equivalence relation between experiments is equal to the Sufficiency Principle and the Coupling Invariance Principle which are, in some manner, weaker than the Likelihood Principle.",
+    "publicationDate": "2008-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "W7249280888",
+    "title": "A ``Bayesian'' exposition of Blackwell's theorem on the comparison of experiments",
+    "abstract": "",
+    "publicationDate": "1984-01-01",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "10.1017/cbo9780511666353",
+    "title": "Comparison of Statistical Experiments",
+    "abstract": "There are a number of important questions associated with statistical experiments: when does one given experiment yield more information than another; how can we measure the difference in information; how fast does information accumulate by repeating the experiment? The means of answering such questions has emerged from the work of Wald, Blackwell, LeCam and others and is based on the ideas of risk and deficiency. The present work which is devoted to the various methods of comparing statistical experiments, is essentially self-contained, requiring only some background in measure theory and functional analysis. Chapters introducing statistical experiments and the necessary convex analysis begin the book and are followed by others on game theory, decision theory and vector lattices. The notion of deficiency, which measures the difference in information between two experiments, is then introduced. The relation between it and other concepts, such as sufficiency, randomisation, distance, ordering, equivalence, completeness and convergence are explored. This is a comprehensive treatment of the subject and will be an essential reference for mathematical statisticians.",
+    "publicationDate": "1991-03-14",
+    "citations": 400
+  }
+]

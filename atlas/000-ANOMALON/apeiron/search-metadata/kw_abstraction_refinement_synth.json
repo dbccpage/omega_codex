@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.20254",
+    "title": "Asymptotically Optimal Control Synthesis for Unknown Stochastic Systems via Interval Set-Valued MDP Abstraction",
+    "abstract": "Formal control synthesis for stochastic systems with unknown dynamics is often performed through finite abstractions into Uncertain Markov Decision Processes (UMDPs). Recently a new UMDP class, namely, set-valued MDPs (SMDPs), has been proposed for abstraction of stochastic systems with known dynamics. In this model-based setting and considering specifications given as temporal logics, such abstractions lead to better bounds in the probability that the system at hand satisfies its specifications. Furthermore, SMDPs exhibit asymptotic optimality: the bounds on the satisfaction probability are guaranteed to converge to the optimal satisfaction probability of the original system as the state-space discretization is refined. In this work we generalize the SMDP class by introducing \\emph{Interval Set-valued} MDPs (ISMDPs). This UMDP is constructed from trajectory data, which enables abstraction-based control synthesis for unknown stochastic systems. Our framework synthesizes a controller for the unknown system via robust value iteration on the ISMDP, which provides satisfaction guarantees that hold with high confidence. Additionally, we ensure efficient control synthesis by developing a dedicated synthesis algorithm for ISMDPs. We also design an abstraction-refinement framework that, by iteratively refining the partition and gathering more data, guarantees asymptotic optimality. We prove that, for any given (non-zero) near-optimality bound, the refinement scheme terminates in finite time, producing a certified near-optimal controller with high confidence. We numerically validate our method through benchmarks from the literature, showcasing the soundness of our method and its ability to attain tight near-optimality thresholds, as opposed to IMDP-based methods.",
+    "publicationDate": "2026-12-12T21:31:44.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Asymptotically Optimal Control Synthesis for Unknown\nStochastic Systems via Interval Set-Valued MDP Abstraction\nIbon Gracia\n✉\nibon.gracia@colorado.edu\nUniversity of Colorado Boulder\nUSA\nMorteza Lahija..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Asymptotically Optimal Control Synthesis for Unknown\nStochastic Systems via Interval Set-Valued MDP Abstraction\nIbon Gracia\n✉\nibon.gracia@colorado.edu\nUniversity of Colorado Boulder\nUSA\nMorteza Lahija..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.36505",
+    "title": "SREORG: Refinement-Aware Program Specification Reorganization",
+    "abstract": "Formal verification serves as a correctness oracle in many LLM-assisted code generation pipelines. However, its guarantees are only as reliable as the formal specifications they check against. While LLMs can generate specifications at large scale, the resulting specifications are often redundant, inconsistent, incomplete, and structurally disorganized, shifting the bottleneck from specification generation to specification validation and organization. In this paper, we present SREORG, a refinement-aware framework for reorganizing Hoare-style specifications, grounded in lattice theory. SREORG treats specifications as logical objects ordered by refinement, constructs specification orders, removes semantically redundant specifications, and identifies reuse opportunities where one implementation or proof can discharge multiple related specifications. When an expected domain structure is available, discrepancies between expected and recovered refinement relations can flag potential specification defects. We evaluate SREORG on 32,407 Verus and Dafny specifications from three public benchmarks. SREORG identifies about 15% redundant specifications and 961 specification orders. In the code-generation task, refinement-guided reuse achieves an average 20.94% task-reuse rate.",
+    "publicationDate": "2026-12-22T08:05:40.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "SREORG: Refinement-Aware Program Specification\nReorganization\nYuxi Ling\n∗\n, Yufan Cai\n∗§ \nYuwei Liu\n†\n, Xinyi Wan\n†\n, Lin Huang\n†\n, Minghua Wang\n†\n, Naipeng Dong\n‡\n, Jin Song Dong\n∗\n∗\nNational Univers..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...pec-\nification that is incomplete, overly restrictive, redundant, or\ninconsistent with the intended abstraction. In such cases,\nverification success can create a false sense of correctness.\n§\nCorrespo..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.22404",
+    "title": "Symbolic Abstraction Refinement",
+    "abstract": "Autonomous systems choose actions whose outcomes are uncertain and are subject to time constraints. Probabilistic timed automata (PTAs) model exactly this, and verifying one answers a question about the system's decision-making: the maximum probability of reaching a goal, or the minimum probability of reaching a hazard, that a controller can guarantee. Verification normally works over symbolic states, each pairing a discrete location with a region of clock values, and its difficulty is that the best behavior generally varies within such a region. The PRISM verifier's most capable PTA method responds by splitting regions until each is uniform, rebuilding the transitions that reach them and propagating the split backward through the state graph of a stochastic game, a cascade of graph reconstruction that partitions regions the property never depends on. We present SYMAR, which instead makes the value function symbolic: each symbolic state carries a function from sub-regions of its clock region to probability bounds, so refinement is the appearance of new sub-regions in that function, and previously generated states are never split nor their incoming transitions reconstructed. Both sources of PTA nondeterminism, the timing and the choice of actions, are captured implicitly by the preimage computation that produces those sub-regions. Heuristic forward search then bounds how much refinement is done at all, expanding an And-Or graph from the initial state along the most promising behaviors so that effort is confined to the property-relevant fragment, guided by bounds and preferred actions from a single unrefined run of the existing method; a partial-refinement backup keeps the otherwise combinatorial sub-region count lean, and every stored interval provably contains the true probability. On the PRISM PTA benchmarks, whose subproblems recur in autonomous systems (distributed agreement under contention, leader election, and self-configuration without central coordination), SYMAR is up to 108x faster, solves an instance on which the existing method exhausts the time limit, and is markedly less sensitive to the deadline constant, resolving one instance in a 37-node search graph, unchanged as the deadline triples, where the existing method needs 86,380 abstract states and 73 refinement rounds.",
+    "publicationDate": "2026-11-17T08:45:57.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... Gottlieb & Skovbekk\nThis work is licensed under the\nCreative Commons Attribution License.\nSymbolic Abstraction Refinement\nDaniel Bryce\nSmart Information Flow Technologies, LLC\nMinneapolis MN 55401, U..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...Skovbekk\nThis work is licensed under the\nCreative Commons Attribution License.\nSymbolic Abstraction Refinement\nDaniel Bryce\nSmart Information Flow Technologies, LLC\nMinneapolis MN 55401, USA\ndbryce@si..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.32821",
+    "title": "PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation",
+    "abstract": "Video generative models synthesize realistic scenes, yet their interactions often violate physics. A ball dropped onto sand should displace grains and settle into a crater, whereas a generated video may show it passing through the surface or leaving the sand flat. Post-hoc methods typically score generated videos with a vision-language model (VLM), but such scores offer limited guidance on which object or parameter to modify, and each correction costs another synthesis. Simulation-based pipelines instead run fixed stages before synthesis, so simulation errors reach the video. To address these limitations, we present PhysMend, a training-free framework for verification-guided program refinement. PhysMend describes the target event as an editable physical program of grounded objects, events, and required relations, paired with tunable execution parameters. Our key insight is to verify and repair the event on its simulated rollout and on the depth video that conditions the generator (depth control) rather than on generated videos, enabling quantitative violation measurement, targeted editing, and fast re-verification before synthesis. A hybrid verifier evaluates semantic event consistency, physical plausibility, solver stability, and visibility in the depth control. VLM judgments are confined to event semantics and cannot override failed physical measurements, which limits the impact of VLM hallucinations. Each failed check localizes the program fields eligible for repair, and its measured violation scales a bounded update of their parameters. Only accepted depth control reaches the generator, which runs once per input. Experiments on the commonly used benchmarks Physics-IQ, PhyGenBench, and VBench-2.0 demonstrate substantial gains across different generator backbones; for example, PhysMend raises the overall Physics-IQ score of Wan-VACE from 27.33 to 39.40.",
+    "publicationDate": "2026-11-24T15:37:39.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "PhysMend: Verification-Guided Program Refinement\nfor Physics-Aware Video Generation\nMeilong Xu\n1∗ \nZiyi Zhao\n2 \nBhagyashree Puranik\n2 \nShayda Moezzi\n3\nYixiao Zhang\n2 \nKushan Thakkar\n2\n1\nStony Brook Un..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ch correction costs another syn-\nthesis. Simulation-based pipelines instead run fixed stages\nbefore synthesis, so simulation errors reach the video. To\naddress these limitations, we present PhysMend, ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.14777",
+    "title": "LYNX: Analytical Program Synthesis via Grounding and Closed-Loop Refinement",
+    "abstract": "LLM-powered data analytics aims to translate natural language instructions into executable analytical programs over underlying data. However, existing approaches, whether treating LLMs as intent-to-code translators or as standalone analytical engines, often fail to reliably align domain semantics with complex schemas and heterogeneous metadata, resulting in brittle execution and semantically inconsistent analytical outputs in real-world workloads. We present LYNX, a multi-agent framework that formulates LLM-driven analytics as a schema- and knowledge-constrained analysis problem rather than a single-pass generation task. LYNX organizes analytical synthesis into a closed-loop workflow of planning, generation, verification, and refinement through three role-specialized agents that collaboratively enforce schema grounding, semantic consistency, and execution correctness. To address domain ambiguity and schema misalignment, LYNX integrates Semantic-Structural Distillation and Stage-Aware Allocation (SSD-SAA). A delta-guided iterative revision continuously diagnoses and repairs semantic and execution-level failures, substantially improving synthesis robustness. We evaluate LYNX on two NL-to-SQL benchmarks, BIRD-SQL Mini-Dev and the more challenging Spider 2.0-Lite. Experimental results demonstrate strong performance and efficiency, achieving 10.66% to 59.54% execution accuracy across lightweight and commercial models, while reducing token consumption by 70.53% compared with the prior most efficient method. Our framework displays high generalization over different backbones, from open-source, lightweight models to the latest commercial models. Additional case studies on quantitative finance analytics and complex multi-relational SQL workloads further demonstrate the framework's robustness, scalability, and practical applicability in real-world analytical scenarios.",
+    "publicationDate": "2026-10-10T10:01:24.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "LYNX: Analytical Program Synthesis via\nGrounding and Closed-Loop Refinement\nRuichen Xia\n1,2∗ \n, Xiao Han\n1∗ \n, Dingyu Yang\n1† \n, Luwei Yang\n3 \n,\nSai Wu\n1 \n, Dongxiang Zhang\n1 \n, Binhui Yao\n1,3 \n, Gang..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "LYNX: Analytical Program Synthesis via\nGrounding and Closed-Loop Refinement\nRuichen Xia\n1,2∗ \n, Xiao Han\n1∗ \n, Dingyu Yang\n1† \n, Luwei Yang\n3 \n,\nSai Wu\n1 \n, Dongxiang Zhang\n1 \n, Binhui Yao\n1,3 \n, Gang..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.05132",
+    "title": "SpecAgent: Empowering Program Verification with Agentic Synthesis of Formal Program Specifications",
+    "abstract": "Formal specifications are essential for deductive program verification, providing semantic abstractions for compositional verification of complex software. However, manually constructing specifications is labor-intensive, motivating automated synthesis. Despite recent advances in large language models (LLMs), existing approaches often rely on forward-only workflows and localized repair, limiting their effectiveness on real-world programs with complex dependencies among functions and loops. Verification failures may stem from previously generated specifications, causing cascading failures that local refinement cannot resolve. To address these challenges, we present SpecAgent, an agentic framework for synthesizing high-quality ACSL specifications for real-world C programs. SpecAgent integrates four components: dependency-aware planning to identify specification targets, retrieval-augmented generation (RAG) to provide relevant specification patterns and program context, agentic repair to diagnose defects and revisit dependent specifications, and agentic critique to assess and refine semantic strength beyond proof success. We evaluate SpecAgent on specification synthesis and program verification tasks. On 50 programs from 14 real-world repositories, SpecAgent with DeepSeek-V4 achieves 96.82% precision and 88.95% recall in synthesizing correct and strong specifications, outperforming all baselines. On 811 real-world verification targets, it successfully discharges 604, also surpassing existing baselines. These results demonstrate SpecAgent's effectiveness in synthesizing high-quality specifications and facilitating real-world program verification.",
+    "publicationDate": "2026-10-04T11:24:28.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "SpecAgent: Empowering Program Verification with Agentic\nSynthesis of Formal Program Specifications\nLEZHI MA, Nanjing University, China\nHAN WANG, Nanjing University, China\nSHANGQING LIU, Nanjing Univer..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "SpecAgent: Empowering Program Verification with Agentic\nSynthesis of Formal Program Specifications\nLEZHI MA, Nanjing University, China\nHAN WANG, Nanjing University, China\nSHANGQING LIU, Nanjing Univer..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.29645",
+    "title": "Automated Abstraction Refinement for Information Flow Security in Embedded Systems",
+    "abstract": "Information flow analysis (IFA) is a powerful technique for verifying confidentiality and integrity and is therefore highly desirable for security-sensitive embedded systems. However, as these systems are inherently concurrent and time-dependent, existing IFA for embedded systems tend to be either imprecise or expensive. In this paper, we propose an approach to tackle this problem using automatic abstraction refinement. The key idea is to heuristically choose abstraction levels based on information about dependencies between states and detected potential information leakage. Our approach builds on previous work, where we leverage symbolic execution to precisely capture data, control, timing, and event dependencies between processes within an IFA. To capture values symbolically, this analysis uses abstract interpretation. While the existing approach requires manual definition of abstraction levels, our novel contribution in this paper is using carefully designed heuristics to select these levels automatically. The aim is to keep analysis times acceptable while also retaining enough information to decide whether or not illegal information flow is possible. We have implemented our approach for the system design language SystemC and demonstrate its feasibility with experimental results on several shared bus architectures.",
+    "publicationDate": "2026-09-24T12:37:21.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Automated Abstraction Refinement for\nInformation Flow Security in Embedded Systems\n⋆\nJonas Becker-Kupczok\n[0009−0007−9605−006X]\n, Lukas Ernst\n[0009−0002−9394−1821]\n,\nand Paula Herber\n[0000−0002−5349−1..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Automated Abstraction Refinement for\nInformation Flow Security in Embedded Systems\n⋆\nJonas Becker-Kupczok\n[0009−0007−9605−006X]\n, Lukas Ernst\n[0009−0002−9394−1821]\n,\nand Paula Herber\n[0000−0002−5349−1..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "1710.07740",
+    "title": "Program Synthesis using Abstraction Refinement",
+    "abstract": "We present a new approach to example-guided program synthesis based on counterexample-guided abstraction refinement. Our method uses the abstract semantics of the underlying DSL to find a program $P$ whose abstract behavior satisfies the examples. However, since program $P$ may be spurious with respect to the concrete semantics, our approach iteratively refines the abstraction until we either find a program that satisfies the examples or prove that no such DSL program exists. Because many programs have the same input-output behavior in terms of their abstract semantics, this synthesis methodology significantly reduces the search space compared to existing techniques that use purely concrete semantics. While synthesis using abstraction refinement (SYNGAR) could be implemented in different settings, we propose a refinement-based synthesis algorithm that uses abstract finite tree automata (AFTA). Our technique uses a coarse initial program abstraction to construct an initial AFTA, which is iteratively refined by constructing a proof of incorrectness of any spurious program. In addition to ruling out the spurious program accepted by the previous AFTA, proofs of incorrectness are also useful for ruling out many other spurious programs. We implement these ideas in a framework called \\tool. We have used the BLAZE framework to build synthesizers for string and matrix transformations, and we compare BLAZE with existing techniques. Our results for the string domain show that BLAZE compares favorably with FlashFill, a domain-specific synthesizer that is now deployed in Microsoft PowerShell. In the context of matrix manipulations, we compare BLAZE against Prose, a state-of-the-art general-purpose VSA-based synthesizer, and show that BLAZE results in a 90x speed-up over Prose.",
+    "publicationDate": "2017-10-21T02:23:46.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "1\nProgram Synthesis using Abstraction Refinement\nXINYU WANG, University of Texas at Austin, USA\nISIL DILLIG, University of Texas at Austin, USA\nRISHABH SINGH, Microsoft Research, USA\nWe present a new ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "1\nProgram Synthesis using Abstraction Refinement\nXINYU WANG, University of Texas at Austin, USA\nISIL DILLIG, University of Texas at Austin, USA\nRISHABH SINGH, Microsoft Research, USA\nWe present a new ..."
+      }
+    ]
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.00698",
+    "title": "Equality Saturation as an Abstract Interpretation",
+    "abstract": "Equality saturation is typically described as a technique for exploring program transformations without destructive edits, allowing the simultaneous exploration of many rewriting paths. This perspective is adequate for describing optimizers over term languages, but struggles to encompass important extensions, such as representing contextual rewrites or reasoning about programs with control flow. We instead propose to view equality saturation as an abstract interpretation, where the abstract domain represents variables as symbolic values conforming to a conjunction of equality constraints, and rewriting constitutes a local decreasing iteration that adds new equalities into the conjunction. This perspective affords a natural description of a flow-sensitive equality saturation and applies to programs with unstructured control flow. Standard abstract domains can be combined with equality saturation - we show that e-class analysis, a previously proposed analysis framework for e-graphs, constitutes adding analysis constraints over symbolic values into our domain. We describe how our abstract domain can be efficiently represented using versioned e-graphs. We implement equality saturation as an abstract interpretation in a prototype tool - we demonstrate its analysis capabilities on example programs and its efficiency due to a formulation of relational versioned equality saturation.",
+    "publicationDate": "2026-12-01T01:41:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Equality Saturation as an Abstract Interpretation\nRUSSEL ARBORE, University of California, Berkeley, USA\nALVIN CHEUNG, University of California, Berkeley, USA\nMAX WILLSEY, University of California, Be..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Equality Saturation as an Abstract Interpretation\nRUSSEL ARBORE, University of California, Berkeley, USA\nALVIN CHEUNG, University of California, Berkeley, USA\nMAX WILLSEY, University of California, Be..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.37006",
+    "title": "Abstract Lipschitz Continuity",
+    "abstract": "We introduce Abstract Lipschitz Continuity (ALC), an extensional property of functions, in particular of program semantics, requiring that bounded differences between properties of two inputs yield proportionally bounded differences between properties of the corresponding outputs. ALC explicitly discerns between two complementary forms of approximation: property-based (or qualitative) approximations, which retain a property of the data and are formalized by upper closure operators as in abstract interpretation, and quantitative approximations, which measure the closeness of data and are formalized by pre-metrics, a weakening of metrics that covers the distances arising in program analysis. Keeping the two forms of approximation explicit has two main benefits. First, it allows us to precisely relate ALC to established extensional properties: ALC is a sufficient condition for partial completeness in abstract interpretation, for partial abstract non-interference in language-based security and, with a null Lipschitz constant, for abstract robustness in machine learning. Second, it supports reasoning about ALC of program semantics by induction on the syntax of programs: we present a sound deductive system, parametric in the property-based approximations and in the pre-metric of interest, that reduces a proof of ALC for a program to proofs for its basic commands and to some explicit side conditions, which isolate what makes ALC compositional across sequential composition, non-deterministic choice and iteration.",
+    "publicationDate": "2026-10-27T10:50:14.000Z",
+    "votes": 7,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "ABSTRACT LIPSCHITZ CONTINUITY\nMARCO CAMPION \na \n, ISABELLA MASTROENI \nb \n, MICHELE PASQUA \nb \n,\nAND CATERINA URBAN \nc\na \nSorbonne Universit´e, LIP6, Paris, France\ne-mail address: marco.campion@lip6.fr..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...s, which retain a property of\nthe data and are formalized by upper closure operators as in abstract interpretation, and\nquantitative approximations, which measure the closeness of data and are formali..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.33259",
+    "title": "Fast and Scalable Abstract Interpretation for Deep Neural Networks",
+    "abstract": "Abstract interpretation can certify properties of Deep Neural Networks (DNNs), but precise analyses remain expensive. General implementations repeat work when analyzing the same architecture under different inputs and properties. Interleaving this work with numerical operations limits GPU utilization and restricts how much of the analysis a tensor compiler can process together.\nWe present Scepter, a framework for specializing DNN abstract interpreters through structural semantics. The semantics determine the structure of intermediate abstract values while deferring their numerical evaluation. Structural computations from successive operations can therefore be performed together before certification, generating an executable tensor program. With the abstract interpreter and DNN architecture fixed, the program can be reused with different weights and input regions. We prove that it computes the same bounds as the general interpreter in exact arithmetic. The generated program also exposes operations and their dependencies for tensor compilation and memory planning. We implement Scepter for the tensor programs that Neuton generates from ConstraintFlow specifications.\nWe evaluate Scepter on eight abstract interpreters and 44 DNNs against six baseline systems on GPUs and CPUs. Scepter handles networks with up to 153x as many neurons as the largest completed by the corresponding baselines. It completes DeepPoly on ResNet50 and VGG-16, whereas none of the evaluated DeepPoly baselines completes either network. On configurations completed by both systems, GPU geometric-mean speedups over Neuton range from 11.9x to 44.4x across eight analyses, with a 2.60x geometric-mean reduction in peak memory. In an input-splitting case study, Scepter proves 68 properties for which the baselines time out.\nCode: https://github.com/uiuc-focal-lab/constraintflow.git",
+    "publicationDate": "2026-11-24T17:37:00.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Fast and Scalable Abstract Interpretation for Deep Neural\nNetworks\nAVALJOT SINGH\n∗\n, University of Illinois Urbana-Champaign, USA\nDUSHYANT BHARADWAJ\n∗\n, University of Illinois Urbana-Champaign, USA\nYA..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Fast and Scalable Abstract Interpretation for Deep Neural\nNetworks\nAVALJOT SINGH\n∗\n, University of Illinois Urbana-Champaign, USA\nDUSHYANT BHARADWAJ\n∗\n, University of Illinois Urbana-Champaign, USA\nYA..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.04073",
+    "title": "A Galois connection between subalgebras and tensor subcategories",
+    "abstract": "Let $\\mathcal{B}$ be a braided finite tensor category and let $A$ be a simple commutative algebra in $\\mathcal{B}$. We construct an order-reversing Galois connection between subalgebras of $A$ and tensor subcategories of $\\mathcal{B}_A$. Let $\\mathcal{B}'$ denote the Müger center and set $A':=A\\cap\\mathcal{B}'$. The closure operators are $B\\mapsto\\langle B,A'\\rangle_{\\mathrm{alg}}$ and $\\mathcal{E}\\mapsto\\langle\\mathcal{E},\\mathcal{B}_A^{\\mathrm{loc}}\\rangle_{\\otimes}$. Thus the closed subalgebras are those containing $A'$, while the closed tensor subcategories are those containing $\\mathcal{B}_A^{\\mathrm{loc}}$; equivalently, the fixed-point intervals $[A',A]_{\\mathrm{alg}}$ and $[\\mathcal{B}_A^{\\mathrm{loc}},\\mathcal{B}_A]_{\\otimes}$ are anti-isomorphic as lattices.\nFor a finite tensor category $\\mathcal{C}$, the canonical algebra in $\\mathcal{Z}(\\mathcal{C})$ yields an anti-isomorphism between its subalgebras and tensor subcategories of $\\mathcal{C}$. When $\\mathcal{B}$ is nondegenerate, Frobenius extensions correspond to unimodular tensor subcategories. For a Hopf algebra in $\\mathcal{B}$, the correspondence specializes to an order-preserving bijection between Hopf ideals and normal left coideal subalgebras.",
+    "publicationDate": "2026-09-03T16:44:05.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A GALOIS CONNECTION BETWEEN SUBALGEBRAS AND TENSOR\nSUBCATEGORIES\nHARSHIT YADAV AND KENICHI SHIMIZU\nAbstract. Let B be a braided finite tensor category and let A be a simple commutative algebra\nin B. W..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "A GALOIS CONNECTION BETWEEN SUBALGEBRAS AND TENSOR\nSUBCATEGORIES\nHARSHIT YADAV AND KENICHI SHIMIZU\nAbstract. Let B be a braided finite tensor category and let A be a simple commutative algebra\nin B. W..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.21992",
+    "title": "Analyzing the Analyzers: Model Counting Meets Abstract Interpretation",
+    "abstract": "Abstract interpretation offers a principled foundation for static analysis by approximating concrete program semantics via abstract domains. However, quantitatively comparing the precision of different domains remains a longstanding challenge. We present MCAI (Model Counting meets Abstract Interpretation), a new methodology that employs model counting to measure the precision of abstract domains. Unlike prior approaches that assess precision relative to specific analysis queries, MCAI encodes both concrete semantics and abstract values as logical formulas, enabling a client-independent, quantitative metric of imprecision that captures the inherent semantic loss in the abstractions. We apply MCAI to four abstract domains and evaluate the precision of their best abstract transformers via symbolic abstraction. Our results yield several insights: the Interval domain, despite its simplicity, often achieves precision comparable to that of Octagon; many octagonal constraints are semantically redundant; and the bit-level KnownBit domains consistently outperform the word-level domains. MCAI offers both theoretical insights into the precision of abstract domains and practical guidance for selecting suitable abstractions.",
+    "publicationDate": "2026-06-20T11:08:50.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Analyzing the Analyzers: Model Counting Meets\nAbstract Interpretation\nJunda Zheng and Peisen Yao\nThe State Key Laboratory of Blockchain and Data Security, Zhejiang University\n{zhengjd04,pyaoaa}@zju.ed..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Analyzing the Analyzers: Model Counting Meets\nAbstract Interpretation\nJunda Zheng and Peisen Yao\nThe State Key Laboratory of Blockchain and Data Security, Zhejiang University\n{zhengjd04,pyaoaa}@zju.ed..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2605.26591",
+    "title": "A proof-theoretic approach to abstract interpretation",
+    "abstract": "This paper develops a proof-theoretic framework for abstract interpretation by systematically associating logical systems with finite abstractions. Building on earlier work on the internal logics of abstractions, we propose a general procedure for generating a logic whose Lindenbaum-Tarski algebra is isomorphic to a given abstract lattice. The approach identifies logical connectives preserved by the concretization map and derives corresponding proof rules and axioms. The paper establishes soundness and completeness results under suitable conditions, extends the framework to Cartesian products and multi-variable settings, and investigates the logical structure of non-Cartesian abstractions such as octagons. These observations suggest new connections between abstract interpretation, proof theory, and algebraic logic, providing a foundation for a systematic logical analysis of program abstractions.",
+    "publicationDate": "2026-05-26T06:23:07.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A proof-theoretic approach to abstract interpretation\nVijay D’Silva\n1\n, Alessandra Palmigiano\n2,3\n, Apostolos Tzimoulis\n4\n, and Caterina Urban\n5\n1\nGoogle Inc., San Francisco\n2\nVrije Universiteit Amste..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "A proof-theoretic approach to abstract interpretation\nVijay D’Silva\n1\n, Alessandra Palmigiano\n2,3\n, Apostolos Tzimoulis\n4\n, and Caterina Urban\n5\n1\nGoogle Inc., San Francisco\n2\nVrije Universiteit Amste..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2601.20370",
+    "title": "The Program Logic of Abstract Interpretation",
+    "abstract": "Hoare-style program logics and abstract interpretation are two of the principal frameworks for reasoning about programs, and their affinity has long been recognised informally: both derive over-approximate judgements about program behaviour by structural, syntax-directed reasoning. Turning this analogy into a formal correspondence runs into two challenges. First, the disjunction (or join) rule, sound and admissible in Hoare logic, becomes unsound over non-additive abstract semantics. Second, the extrapolation operators that make abstract interpretation effective on unbounded computations, i.e. widening and narrowing, have no analogue in the derivations of existing program logics. We introduce APPL (Abstract Program Property Logic), a Hoare-style program logic that provides a proof-theoretic foundation for abstract interpretation while addressing both challenges. The key technical idea is density: abstract semantics is additive over dense families of logical assertions. This leads to a density-guarded join rule that enables sound disjunctive reasoning over arbitrary abstract domains. We also internalise the application of widening and narrowing through inference rules for iterative commands. As a result, an entire analysis by abstract interpretation can be viewed as a logical derivation in APPL. The logic is sound over any abstract domain and, when the assertion language is expressive enough, it is also relatively complete. Finally, by interpreting nondeterminism through a monoidal operator, APPL provides a single logical framework that uniformly subsumes Hoare logic, incorrectness logic, and Hoare-style logics for hyperproperties, thereby enabling their abstraction. Remarkably, the density-guarded join rule introduced to handle non-additive abstract semantics is also fundamental in guaranteeing completeness for hyperproperties.",
+    "publicationDate": "2026-01-28T08:33:39.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "The Program Logic of Abstract Interpretation\nPAOLO BALDAN, Dipartimento di Matematica, University of Padova, Italy\nROBERTO BRUNI, Dipartimento di Informatica, University of Pisa, Italy\nFRANCESCO RANZA..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "The Program Logic of Abstract Interpretation\nPAOLO BALDAN, Dipartimento di Matematica, University of Padova, Italy\nROBERTO BRUNI, Dipartimento di Informatica, University of Pisa, Italy\nFRANCESCO RANZA..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.20252",
+    "title": "An Approach to the Abstract Interpretation of Goal-Directed Answer Set Programming",
+    "abstract": "Abstract Interpretation infers and verifies program properties by over-approximating program semantics. It has been highly successful for (Constraint) Logic Programming, enabling the analysis of determinism, types, aliasing, and resource usage, as well as application in verification and program optimization. However, Abstract Interpretation has not yet been studied in the context of Goal Directed Answer Set Programming (ASP). In this work, we take a first step in this direction. We present a top-down algorithm based on the PLAI fixpoint, implemented in the abstract interpreter of the Ciao Prolog Preprocessor, to perform abstract interpretation of goal-directed ASP. We also introduce the Shared-Constraints abstract domain, designed to capture potential relations among variables induced by constraints. Finally, we study the practicality of the approach in s(CASP) through three applications: detection of false odd loops over negation, efficient forall evaluation enabled by the Shared-Constraints domain, and abstract specialization (including the simplification of required global constraints). Our results show that compile-time static analysis can improve the evaluation of goal-directed ASP programs.",
+    "publicationDate": "2026-07-22T15:11:30.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...c Programming (ICLP 2026)\nEPTCS 450, 2026, pp. 346–359, doi:10.4204/EPTCS.450.26\nAn Approach to the Abstract Interpretation of\nGoal-Directed Answer Set Programming \n*\nDANIEL JURJO-RIVAS\nUniversidad Po..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ming (ICLP 2026)\nEPTCS 450, 2026, pp. 346–359, doi:10.4204/EPTCS.450.26\nAn Approach to the Abstract Interpretation of\nGoal-Directed Answer Set Programming \n*\nDANIEL JURJO-RIVAS\nUniversidad Polit´ecnic..."
+      }
+    ]
+  }
+]

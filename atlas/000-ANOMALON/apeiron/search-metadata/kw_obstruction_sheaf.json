@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.condensed-cohomology-quantum-information",
+    "title": "Information as the Primitive Object: Condensed Cohomology and Quantum Information Part III of Toward a Condensed Representation Theory of Physics",
+    "abstract": "Part II of this series established that the assignment of quantum observables to regions organizes into a condensed sheaf, but that the assignment of quantum states does not: the state functor is only a presheaf, and its failure to satisfy descent is exactly the phenomenon of entanglement, controlled by the quantum marginal problem. This paper takes that failure as its starting point and its subject. We argue that the natural measure of the obstruction to gluing local informational data is cohomology, and that the natural home for the obstruction classes is the derived category of condensed abelian groups, respectively condensed (solid/liquid) vector spaces. We separate three registers with scrupulous care. Established mathematics [EST]: Čech and derived-functor cohomology as the obstruction theory of gluing; the derived ∞-category 𝒟(Cond(Ab)) and 𝒟(ℤ_(solid)); the surface-code theorem identifying logical operators with H₁(Σ; ℤ/2); the quantum marginal problem, monogamy, and strong subadditivity; and holographic quantum error correction (the HaPPY code, complementary recovery, the Ryu–Takayanagi formula) as rigorous toy models of state reconstruction. Heuristic dictionary [HEU]: the reading of a nonvanishing cohomology class as “protected” or “nonlocally stored” quantum information. Speculative hypothesis [SPEC], clearly boxed and labelled: that entanglement is the non-reconstructibility of a system of condensed local states — a class in a condensed cosheaf (factorization) homology theory on unions, dual to the marginal-problem sheaf obstruction on overlaps — and that geometry emerges as the moduli of compatibility conditions among such informational structures. We flag prominently that no precedent in the literature combines condensed cohomology with entanglement; the central proposal is offered as a precise conjecture, contrasted throughout with what is genuinely established, and its composite epistemic status is honestly computed as [SPEC] under the worst-component-wins discipline of the series.",
+    "publicationDate": "2026-12-24T00:00:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...series established that the assignment of quantum observables to\nregions organizes into a condensed sheaf, but that the assignment of quantum states\ndoes not: the state functor is only a presheaf, and..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "GrokRxiv:2026.07.part3-condensed-cohomology-quantum-information\n \n[ quant-ph ]\n \n07 Jul 2026\nInformation as the Primitive Object:\nCondensed Cohomology and Quantum\nInformation\nPart III of Toward a Cond..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.40462",
+    "title": "A sheaf theory framework for spline spaces",
+    "abstract": "We develop a sheaf-theoretic framework for studying how local smoothness conditions determine global spline spaces on finite cell complexes. We equip the face poset of a cell complex with the lower Alexandrov topology, so that the open sets are precisely the subcomplexes. For sheaves on this space, we give criteria for the existence of locally supported bases of global sections in terms of flasqueness, the property that every section over a subcomplex extends globally. We construct spline sheaves whose restriction maps encode compatibility conditions on faces of all dimensions and whose global sections recover the prescribed spline spaces. When the cell complex admits a suitable dual cell decomposition, we identify the cellular cochain complex of the spline sheaf with Billera's complex after reversing degrees. We also give an algorithm for computing sheaf cohomology directly from the face poset and the restriction maps. It requires no dual cell decomposition and uses only finite-dimensional linear algebra at each fixed polynomial degree. As applications, we use cohomology with supports to interpret DiPasquale's results on restriction and extension of planar splines and introduce refinement sheaves to recover Schenck and Sorokina's results on split subdivisions.",
+    "publicationDate": "2026-12-24T07:14:14.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A SHEAF THEORY FRAMEWORK FOR SPLINE SPACES\nBEIHUI YUAN\nAbstract. We develop a sheaf-theoretic framework for studying how\nlocal smoothness conditions determine global spline spaces on finite cell\ncompl..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...sheaf with Billera’s complex after reversing degrees. We also give\nan algorithm for computing sheaf cohomology directly from the face\nposet and the restriction maps. It requires no dual cell decomposi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2605.00975",
+    "title": "Sheaf-Theoretic Preparation Contextuality",
+    "abstract": "We introduce a preparation-dual notion of contextuality, formulated as an obstruction to stochastic extension. In parallel with the sheaf-theoretic formulation of measurement contextuality, preparation contextuality arises when locally specified preparation statistics cannot be extended to a single global response matrix compatible with all source contexts. Whereas measurement contextuality concerns the incompatibility of restriction maps (marginalisation), the preparation setting requires stochastic extension of partial conditioning data, which is inherently non-unique. We identify minimal structural and preparation compatibility conditions on admissible extension matrices and show that they enforce a rigid product form. This leads to a notion of preparation contextuality in which the absence of any admissible global response representation witnesses contextuality, while preparation compatibility identifies the cases in which this obstruction is nontrivial. The framework is formulated explicitly in matrix form and illustrated by a quantum-mechanical example exhibiting preparation contextuality.",
+    "publicationDate": "2026-05-01T18:00:00.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Sheaf-Theoretic Preparation Contextuality\nTom Williams,\n1 \nMina Doosti,\n1 \nand Farid Shahandeh\n2\n1\nSchool of Informatics, Quantum Software Lab, University of Edinburgh, United Kingdom\n2\nDepartment of ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...of London, United Kingdom\nWe introduce a preparation-dual notion of contextuality, formulated as an obstruction to stochastic extension.\nIn parallel with the sheaf-theoretic formulation of measurement..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.32559",
+    "title": "Quantum Estimation of Normalized Persistent Sheaf Betti Numbers",
+    "abstract": "A persistent sheaf Betti number counts independent cohomology classes that extend from a subcomplex to the ambient simplicial complex. We give a quantum algorithm for estimating this count as a fraction of the cochain dimension of the subcomplex in the same degree. The algorithm queries simplex membership, stalk dimensions, and entries of facet restriction maps in superposition. We use quantum singular value transformation to implement two nested polynomial filters. The first approximates an orthogonal projection that isolates the obstruction to extending a cocycle. The second approximates the projector onto the kernel of the persistent sheaf Laplacian, which contains one harmonic representative of each extendable class. On the maximally mixed state over valid cochain coordinates, the ideal acceptance probability equals the normalized count even when stalk dimensions vary or vanish. The input supplies polynomial upper bounds on stalk dimensions and the norms of restriction maps, along with inverse-polynomial lower bounds on the fraction of valid coordinates and two spectral gaps. Both sampling and coherent amplitude estimation then achieve inverse-polynomial additive error at fixed confidence using polynomially many queries, including those for state preparation. The qubit count grows at most linearly with the number of vertices, excluding oracle workspace. We tested a specialized seven-qubit implementation on IonQ Forte Enterprise 1 for two sheaves on the same filled triangle. The sheaves differ in just one restriction map. Rescaling and rounding the measured acceptance frequencies recovered the predicted persistent sheaf Betti numbers of two and one.",
+    "publicationDate": "2026-12-19T20:20:30.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Quantum Estimation of Normalized Persistent\nSheaf Betti Numbers\nMinghua Wang and Vasileios Maroulas\nDepartment of Mathematics, University of Tennessee,\nKnoxville, TN 37996, USA.\nAbstract\nA persistent ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...of Tennessee,\nKnoxville, TN 37996, USA.\nAbstract\nA persistent sheaf Betti number counts independent cohomology classes that\nextend from a subcomplex to the ambient simplicial complex. We give a quantu..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.39648",
+    "title": "Local sheaf spectral analysis of protein-ligand binding energies",
+    "abstract": "Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. At a fixed distance threshold, distinct arrangements can yield the same contact graph. We develop the persistent local sheaf Laplacian (PLSL) to capture the geometry and topology of atom-centered neighborhoods across scales. At each simplex, the local sheaf Laplacian is unitarily equivalent, up to a degree shift, to the Laplacian of the induced sheaf on its augmented link. Inverse-distance weights in the restriction maps allow the positive spectrum to distinguish geometrically distinct neighborhoods with identical contacts. For two thresholds, the PLSL kernel is naturally isomorphic to the space of local sheaf cohomology classes at the smaller threshold that extend to the larger one. We also construct local harmonic sheaves that recover global sheaf cohomology when local cohomology is concentrated in a single degree. To predict protein--ligand binding affinity, we pool local spectral statistics across atoms at each threshold, separately for the complex and the isolated ligand. A gradient-boosted tree regressor using these local sheaf spectral (LSS) descriptors achieves Pearson correlations of 0.820, 0.800, and 0.843 on PDBbind-v2007, v2013, and v2016, respectively. On ATOM3D, the correlations are 0.626 on LBA30 and 0.796 on LBA60. Averaging LSS predictions with those of a sequence-based model improves correlation and reduces root-mean-square error on all three PDBbind benchmarks and LBA60 but worsens both metrics on LBA30.",
+    "publicationDate": "2026-12-23T18:10:34.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Local sheaf spectral analysis of protein-ligand binding energies\nJian Liu\n∗ \nXiugui Liu\n† \nHongsong Feng\n‡\nDecember 24, 2026\nAbstract\nProtein–ligand binding affinity depends on the spatial arrangement..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...l contacts. For two thresholds, the PLSL\nkernel is naturally isomorphic to the space of local sheaf cohomology classes at the smaller\nthreshold that extend to the larger one. We also construct local h..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.17294",
+    "title": "ConteXtuAlity: an open source Python package for contextuality",
+    "abstract": "We present an open source Python package, ConteXtuAlity, for computing various quantities related to contextuality. This package features an interface to the sheaf-theoretic framework for contextuality, providing an implementation of measurement scenarios and empirical models as well as linear programs to compute the contextual fraction and the signalling fraction. In this work, we demonstrate the package's features and give examples of its use. We also provide benchmarks, demonstrating how performances scale with the size of measurement scenarios. The package is designed for both experienced theorists and newcomers to the field of contextuality alike, with an emphasis on flexibility and extensibility.",
+    "publicationDate": "2026-09-15T15:06:45.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... computing vari-\nous quantities related to contextuality. This package features an interface to the sheaf\ntheoretic framework for contextuality, providing an implementation of measurement\nscenarios an..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "ConteXtuAlity: an open source Python package for\ncontextuality\nKim Vallée\nSorbonne Université, CNRS, LIP6, Paris 75005, France\nSeptember 15, 2026\nWe present an open source Python package, ConteXtuΛlit..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.23977",
+    "title": "Binding-Motivated Contextuality: A Cross-Domain Cyclic Test in Perception and Judgment",
+    "abstract": "Psychophysics and decision research study perceptual binding and judgment contextuality separately. We argue a binding-motivated perceptual task and judgment contextuality are scored against the same cyclic noncontextuality inequalities and share one convex global-consistency geometry (the correlations that mixtures of globally consistent assignments can produce), not one cohomology class. Only contextuality is tested, since binding's own residual vanishes here. Building on sheaf formulations of predictive coding (Seely 2025) and contextuality (Abramsky &amp; Brandenburger 2011), a cyclic set of pairwise judgments without signalling admits a noncontextual explanation exactly when the cyclic inequalities hold (judgments do signal, so the test uses the disturbance-corrected form), and its severity is measured by the complete contextual fraction CF, the share of responses no noncontextual model reproduces (Abramsky, Barbosa &amp; Mansfield 2017) rather than by the Cech invariant, which can miss it (Carù 2017). The perceptual arena uses two binary judgments per cyclic-dominance pairing; an appendix rejects the one-bit alternative on construct-validity grounds. The central test is cross-domain: one cohort performs both arenas, and a shared latent tolerance predicts a positive correlation between their signed cyclic margins $V^{\\star}$, the pre-clamp quantities behind CF. Both are inconsistency scores, and general response consistency confounds a bare correlation, so each arena's margin is first regressed on its own variance- and reliability-matched control, and the residuals are correlated. A positive result would support a shared residual association, not a common causal mechanism, which we prove this design cannot identify at any sample size. All three tests are designed but unrun, and the perceptual arena awaits pilot gates. This is a methodological proposal, not a confirmatory report.",
+    "publicationDate": "2026-09-21T01:19:48.000Z",
+    "votes": 6,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...mology class. Only contextuality is tested, since binding’s own residual\nvanishes here. Building on sheaf formulations of predictive coding (Seely\n2025) and contextuality (Abramsky & Brandenburger 201..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...geometry (the correla-\ntions that mixtures of globally consistent assignments can produce), not one\ncohomology class. Only contextuality is tested, since binding’s own residual\nvanishes here. Building..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.28455",
+    "title": "A Bochner Weitzenböck Decomposition for Cellular Sheaf Laplacians, Curvature and Neural Sheaf Diffusion",
+    "abstract": "We extend the Bochner-Weitzenböck decomposition to cellular sheaf Laplacians, splitting it into a positive semidefinite term, the Bochner sheaf Laplacian, and a block diagonal term, the Forman curvature. We show that the Bochner Laplacians form a class of cellular sheaves that extends both connection and matrix-weighted Laplacians, and generalizes signed graphs to $d$ dimensions. We give a holonomy characterization of their kernel, prove the related Cheeger inequalities, and attach to them a random walk that generalizes the Gremban expansion. For the Forman term, we prove a discrete Bochner theorem, which bounds the first cohomology of a cellular sheaf with nonnegative curvature, and we read the whole decomposition as an opinion-dynamics model. We then apply this machinery to Sheaf Neural Networks, whose learnt Laplacian is otherwise unobserved. The Bochner interpretation yields a node-level conviction score that acts as an operational importance measure under frozen-model interventions, while the Forman profile provides a local descriptor of the learnt operator.",
+    "publicationDate": "2026-10-20T16:13:32.000Z",
+    "votes": 8,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A Bochner–Weitzenb¨ock Decomposition for Cellular Sheaf\nLaplacians,\nCurvature and Neural Sheaf Diffusion\nFrancesco Maria Guadagnuolo\n1,2∗ \nAlessio Borgi\n1,3 \nDorina Thanou\n4\nPietro Li`o\n3\n1\nSapienza U..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...Gremban expansion. For\nthe Forman term, we prove a discrete Bochner theorem, which bounds the first cohomology of a\ncellular sheaf with nonnegative curvature, and we read the whole decomposition as an..."
+      }
+    ]
+  }
+]

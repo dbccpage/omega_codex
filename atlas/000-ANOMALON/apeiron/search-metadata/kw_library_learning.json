@@ -1,0 +1,182 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.29649",
+    "title": "Characterizing Constructive Causal Abstraction via Intervention Composition",
+    "abstract": "Causal abstraction relates causal models across levels of description. Constructive abstractions are widely used and provide useful structural properties. Beckers and Halpern conjectured that strong $\\tau$-abstraction would imply constructivity under minor technical conditions. Existing positive results concern linear structural causal models under additional assumptions. We address the general case. First, a fixed edgeless low-level model admits strong abstractions with arbitrary high-level DAGs, even with analytic mechanisms, independent full-support noise, and a full-rank abstraction mapping. Second, for strong $\\tau$-abstractions, preservation of intervention composition on the full canonical domain is sufficient for constructivity. This condition is stronger than constructivity of the mapping: natural aggregations admit canonical interventions that violate composition preservation. Such interventions also cause failures in published abstraction results. We restrict the low-level domain while preserving every realizable high-level intervention. For a surjective mapping with full high-level intervention coverage, composition preservation on either restricted domain is then equivalent to constructivity. Finally, a controlled nonlinear learning experiment uses composition constraints to improve prediction over unregularized learning when input correlations change.",
+    "publicationDate": "2026-12-17T20:40:47.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...n on\neither restricted domain is then equivalent to constructivity. Finally, a controlled\nnonlinear learning experiment uses composition constraints to improve prediction\nover unregularized learning w..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "CHARACTERIZING CONSTRUCTIVE CAUSAL\nABSTRACTION VIA INTERVENTION COMPOSITION\nShunxing Fan Jiji Zhang\nThe Chinese University of Hong Kong\nABSTRACT\nCausal abstraction relates causal models across levels ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.37879",
+    "title": "Rethinking Abstraction in AI",
+    "abstract": "As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of modeling and evaluation: the levels at which abstraction operates, the purpose that selects among them, the ambiguity that keeps alternative interpretations open, and the interaction through which abstractions are revised. We view abstraction as a process of representational reorganization in which levels are constructed and invoked in context. Its purposes range from generalization and problem solving to explanation, communication, and creative exploration, and each goal shapes what an abstraction must preserve. Ambiguity plays a productive role, signaling where an abstraction can be further reified or contextualized. Finally, abstraction is abductive: it proposes, tests, and revises hypotheses about what matters, and interaction with others supplies the surprises and challenges that drive this revision. These observations point to a vision for AI that abstracts, requiring taxonomies of abstraction levels, new evaluation approaches, and methods that abstract productively in human-AI collaboration.",
+    "publicationDate": "2026-11-24T15:58:06.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Rethinking Abstraction in AI\nFilip Ilievski\n1*\n, Zeynep G. Saribatur\n2*\n, Claus-Christian Carbon\n3\n,\nRobert L. Goldstone\n4\n, Pascal Hitzler\n5\n1\nVrije Universiteit Amsterdam, Amsterdam, The Netherlands..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "Contents\n1 Introduction 3\n2 Abstraction as a process 5\n3 Purpose is central 6\n4 Ambiguity as a vehicle 9\n5 Abstraction and interaction 11\n6 Emerging directions 13\n2"
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.28311",
+    "title": "From Abstraction to Action: DSLs for Natural Language Abstraction Interpretation and Execution",
+    "abstract": "Natural-language instructions often rely on high-level abstractions, such as asking an agent to ``stack blocks in a pyramid.'' Interpreting abstract instructions requires models to both identify the abstraction intended by the speaker, and unroll it into the many concrete actions that instantiate it. Language models struggle here: prior work has shown that performance degrades as the level of abstraction in the instruction rises. To bridge the gap between natural language abstraction and concrete actions, we propose to borrow from coding environments the notion of a {\\em domain-specific language} (DSL), an explicit representation layer whose documented primitives name recurring abstractions that expand into concrete actions. We demonstrate the efficacy of DSLs for NL interpretation on \\textsc{Hexagons}, a visually-grounded instruction-following task graded for abstraction. We further ask whether language models can induce such DSLs themselves from domain data. Our results show that while code generation consistently improves over direct inference, code generation over a human-curated DSL yields dramatic gains, up to 10 absolute F1 points, reaching the human skyline, with gains concentrated at {\\em higher} abstraction levels. We confirm this pattern on the \\textsc{Text2CAD} benchmark. At the same time, model-induced DSLs recover only part of this gain, remaining inconsistent across runs and short of their human-curated counterpart. Overall, the right representation closes much of the gap caused by high abstraction --- but inducing that layer of representation automatically is where models still fall short, and where we see a strong opportunity for the community to make progress.",
+    "publicationDate": "2026-10-20T14:51:44.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "From Abstraction to Action:\nDSLs for Natural Language Abstraction Interpretation and Execution\nAmit Lisha and Reut Tsarfaty\nBar-Ilan University, Israel\n{amit.lisha,reut.tsarfaty}@biu.ac.il\nAbstract\nNa..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...tion must\nrecover this structure directly, in an end-2-end fashion. (b) HEXAGEN makes task-relevant abstractions explicit,\nletting the model generate code that executes to the correct output.\nIn busin..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2605.09985",
+    "title": "Prospective Compression in Human Abstraction Learning",
+    "abstract": "A core challenge in program synthesis is online library learning: the incremental acquisition of reusable abstractions under uncertainty about future task demands. Existing algorithms treat library learning as retrospective compression over a static task distribution, where the learned library is determined by the corpus of past tasks. However, real-world learning domains are often non-stationary, with tasks arising from a generative process that evolves over time. We propose and test the hypothesis that in non-stationary domains human library learning selects abstractions prospectively: targeting compression of future tasks. We study this question using the Pattern Builder Task, a visual program synthesis paradigm in which participants construct increasingly complex geometric patterns from a small set of primitives, transformations, and custom helpers that carry forward across trials. Using this task, we conduct two experiments with complementary latent curricula, designed to dissociate between behaviors consistent with prospective compression, and alternative library learning accounts. Using six computational models spanning online library learning strategies, we show that human abstraction behavior reflects sensitivity to latent, non-stationary structure in the task-generating process. This behavior is consistent with prospective compression, and cannot be captured by existing retrospective compression-based algorithms, or inductive biases modeled by LLM-based program synthesis.",
+    "publicationDate": "2026-05-11T04:54:23.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...inburgh\n4\nNanyang Technological University\nAbstract\nA core challenge in program synthesis is online library learning: the incremental\nacquisition of reusable abstractions under uncertainty about futur..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Prospective Compression in Human Abstraction\nLearning\nLeonardo Hernandez Cano\n1 \nIvan Zareski\n2∗ \nLuisa El Amouri\n2∗ \nPinzhe Zhao\n3∗\nMax Mascini\n2 \nEmanuele Sansone\n1 \nYewen Pu\n4 \nBonan Zhao\n3† \nMarta..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.02979",
+    "title": "eigenkit: A Provider-Neutral Quantum Computing Library",
+    "abstract": "Quantum software ecosystems provide increasingly capable tools for simulation and hardware execution, but differences in programming models, supported features, and backend capabilities can make it difficult to move and systematically compare the same quantum algorithm across execution environments. We introduce eigenkit, a provider-neutral quantum computing library that separates algorithm definition from backend execution through a common circuit representation and provider interface. The library currently supports 12 execution providers spanning simulators and quantum hardware, provides backend-independent gradient computation, and integrates with standard scientific-computing and machine-learning workflows through NumPy, PyTorch, and scikit-learn interfaces. We evaluate the practical relevance of this abstraction across both simulation and quantum hardware. Simulator performance varies substantially with circuit size, structure, batching, and application workload, showing that no single backend is consistently preferable. On quantum hardware, experiments on IBM Heron and IQM Emerald show that which processor is better suited to a given algorithm depends not only on hardware constraints, but also on how well the topology of the quantum algorithm matches the physical connectivity of the processor. These results demonstrate that backend portability is not only a software-design convenience, but can be important for both computational efficiency and quantum execution quality.",
+    "publicationDate": "2026-11-02T11:47:18.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...:2611.02979v2 [quant-ph] 5 Nov 2026\nNovember 6, 2026\neigenkit: A Provider-Neutral Quantum Computing Library\nLaia Domingo \n1\n, Daniil Tarpanov \n1\n, Arsenii Senokosov \n1\n, Asel Sagingalieva \n1\n1 \nEigenO..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...end-independent\ngradient computation, and integrates with standard scientific-computing and machine-learning workflows\nthrough NumPy, PyTorch, and scikit-learn interfaces. We evaluate the practical re..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.06078",
+    "title": "SysPilot: Cross-Library Performance Autotuning via Library Performance Contracts",
+    "abstract": "Modern scientific and machine-learning applications compose many independently developed libraries. When these libraries run together, their independently managed runtimes can oversubscribe shared resources: using the same CPU cores, fighting over GPUs, or contending for memory bandwidth. Avoiding such contention requires careful configuration across library boundaries. Existing autotuners do not directly investigate what resources are shared between libraries, which runtime signals correlate with interference. As a result, they are inefficient for finding optimal configurations to mitigate contention.\nThis paper presents SysPilot, a cross-library performance autotuning system based on Library Performance Contract (LPC). A Library Performance Contract captures a library's resource demands, assumptions, controls, and observability signals in LPCL, a specification language for describing library resource requirements. SysPilot synthesizes contracts from documentation and code artifacts, composes contracts from the libraries used by an application, derives resource-conflict hypotheses, profiles the application to validate those hypotheses, and selects candidate configurations. This design makes the Library Performance Contract a reusable unit of performance knowledge: a contract for a library can be reused across many applications that depend on that library. We evaluate SysPilot on a benchmark suite of cross-library contention scenarios. The results show that SysPilot matches the performance of autotuners that rely on application-specific manual information while retaining cross-application reuse. Compared with general-purpose autotuners such as OpenTuner and SMAC3, SysPilot improves benchmark performance metrics by up to an additional 38% over the best configuration found by these autotuners, while using 3x fewer runs.",
+    "publicationDate": "2026-11-04T07:20:45.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "SysPilot: Cross-Library Performance Autotuning via\nLibrary Performance Contracts\nYineng Yan\nyinengy@utexas.edu\nUniversity of Texas at Austin\nAustin, TX, USA\nHaowei Chen\nhwchen@cs.utexas.edu\nUniversity..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...\nUniversity of Texas at Austin\nAustin, TX, USA\nMicrosoft\nUSA\nAbstract\nModern scientific and machine-learning applications com-\npose many independently developed libraries. When these\nlibraries run tog..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.42145",
+    "title": "SemEllipsoid: Semantic-aware Shape Abstraction with Ellipsoid",
+    "abstract": "Representing 3D shapes using a set of primitives - known as shape abstraction - is an actively studied problem in computer graphics with wide applications in shape understanding, analysis, and simulation due to the compactness and computational efficiency of the primitive-based representation. Prior work has primarily focused on geometry-aware shape abstraction, where the objective is to approximate the input shape with a minimal set of primitives while preserving geometric fidelity. However, these methods often overlook semantic consistency, inevitably leading to primitives that span across multiple semantic parts. Such inconsistency can cause undesirable artifacts in downstream tasks such as part-level shape editing or manipulation. In this paper, we introduce a new task - semantic-aware shape abstraction, where the goal is to produce abstractions that are both geometrically faithful and semantically consistent, ensuring that each primitive adheres strictly to a single semantic part without crossing semantic boundaries. We propose SemEllipsoid, a novel method to address this problem using ellipsoidal primitives. The core idea is to inject semantic constraints into the primitive optimization process leveraging the availability of semantic cues from large-scale foundation models. We design a fully differentiable projection-blending-evaluation scheme to measure semantic divergence against input semantic masks, and formulate an alternating optimization strategy to iteratively solve for optimal semantic assignment and primitive configurations. Our method is non-learning-based, requiring no data collection or network training, and generalizes well to shapes from arbitrary categories. It also supports different levels of abstraction according to user demand. Extensive experiments and evaluations validate the effectiveness of our approach across several 3D shape collections.",
+    "publicationDate": "2026-10-30T17:59:14.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...iteratively solve for op-\ntimal semantic assignment and primitive configurations. Our method is\nnon-learning-based, requiring no data collection or network training, and\ngeneralizes well to shapes fro..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "SemEllipsoid: Semantic-aware Shape Abstraction with Ellipsoid\nKUANKUAN CHENG, University of Edinburgh, United Kingdom\nHAOCHENG YUAN, University of Edinburgh, United Kingdom\nCHANGJIAN LI, University of..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.31076",
+    "title": "Up and Down the Abstraction Ladder: Code-Based Skills for Language Agents",
+    "abstract": "Language agents struggle to act and learn in environments that require long sequences of low-level actions. Code-based abstractions can make these agents more productive by letting them invoke reusable skills instead of repeatedly selecting individual actions. The code handles recurring local decisions, while the language model decides which skills to use and how to combine them. Yet abstractions are leaky, and situations beyond a skill's capabilities may require a return to primitive actions. Motivated by this tradeoff between productivity and flexibility, we systematically study how code-based action abstraction affects the performance, inference cost, and learning of language agents. We study this in NetHack, a challenging, long-horizon game environment, using CodeHack, our library of code-based skills with natural-language descriptions. We use this library to compare agents restricted to primitives with those using semantic skills alone or in combination with primitives. We evaluate these agents in three settings: zero-shot prompting, supervised fine-tuning, and reinforcement learning. Across a broad zero-shot evaluation on NetHack, we find that compared with primitives, skills nearly triple game progression, while reducing inference cost per episode by 86%. Combining skills with primitives retains much of this benefit while preserving a path back down to low-level actions. Finally, in RL, we find that skill-based agents learn significantly faster than agents acting on primitives, achieving a 7.2x larger average gain in dungeon level over the same training budget. These results show that a supplied skill library can improve performance, efficiency, and learning, while retaining primitives provides flexibility when the library is insufficient. We release CodeHack together with training and evaluation code.",
+    "publicationDate": "2026-09-25T10:15:45.000Z",
+    "votes": 10,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...agents. We study this in NetHack, a\nchallenging, long-horizon game environment, using CodeHack, our library of code-\nbased skills with natural-language descriptions. We use this library to compare\nage..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...systematically study how code-based action abstraction affects the performance,\ninference cost, and learning of language agents. We study this in NetHack, a\nchallenging, long-horizon game environment,..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.25357",
+    "title": "Compositional Behavioral Semantics for State Abstraction in Reinforcement Learning",
+    "abstract": "State abstraction plays a key role in scaling reinforcement learning to complex but structured systems. In studying such systems, a wide range of behavioral structures have been studied in reinforcement learning, including value functions, invariants, bisimulation relations, and behavioral metrics. However, a general principle for determining what structures are provably preserved under state abstraction is still lacking. In this paper, we present a unified framework for defining and analyzing behavioral structures in reinforcement learning. Our framework provides a compositional way to specify behavioral semantics based on local, one-step descriptions of system dynamics. Using this framework, we establish results showing how behavioral structures can be safely transferred between abstract and concrete systems. We further show how to construct quantitative metrics from logical behavioral semantics with soundness guarantees. Together, these results provide a principled foundation for reasoning about behaviors under state abstraction in reinforcement learning and offer reusable definition and proof principles for a broad class of behavioral structures in reinforcement learning.",
+    "publicationDate": "2026-06-24T03:43:47.000Z",
+    "votes": 15,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Compositional Behavioral Semantics\nfor State Abstraction in Reinforcement Learning\nYivan Zhang \n1 2 \nZiyan \"Ray\" Luo \n3 4 \nManuel Baltieri \n5 6\nAbstract\nState abstraction plays a key role in scaling r..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Compositional Behavioral Semantics\nfor State Abstraction in Reinforcement Learning\nYivan Zhang \n1 2 \nZiyan \"Ray\" Luo \n3 4 \nManuel Baltieri \n5 6\nAbstract\nState abstraction plays a key role in scaling r..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.05473",
+    "title": "Hierarchical Reinforcement Learning with Stable Temporal Abstraction for Language Model Agents",
+    "abstract": "Hierarchical reinforcement learning improves long-horizon control by organizing primitive actions around persistent subgoals and assigning credit at multiple temporal scales. Recent hierarchical language agents bring these benefits to interactive tasks by explicitly separating subgoal planning from action execution. We observe, however, that an explicit hierarchy does not by itself determine how stable the resulting temporal abstraction is: the learned boundary policy may replace the subgoal almost every turn, making it effectively transient, or retain a subgoal after it has stopped being appropriate. We call this temporal abstraction instability. We propose Stable Temporal Abstraction via Constrained Optimization (STAC), a constrained boundary-policy optimization method that represents premature replanning and stale persistence as constraint costs. STAC applies the resulting Lagrangian costs only to the sampled boundary decision, leaving the underlying algorithm's rewards, critic targets, subgoal advantages, and primitive-action advantages unchanged. Across two backbones and two benchmarks, STAC improves success over a strong hierarchical baseline by $8.1$ and $7.9$ points on ALFWorld and WebShop with Qwen3-0.6B, and by $23.5$ and $15.8$ points with Llama-3.2-1B-Instruct.",
+    "publicationDate": "2026-10-04T19:25:27.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Hierarchical Reinforcement Learning with Stable\nTemporal Abstraction for Language Model Agents\nShayan Mohajer Hamidi\n∗\nLinkedIn Corporation\nsmohajer@linkedin.com\nYize Cheng\n†\nUniversity of Maryland\nyz..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Hierarchical Reinforcement Learning with Stable\nTemporal Abstraction for Language Model Agents\nShayan Mohajer Hamidi\n∗\nLinkedIn Corporation\nsmohajer@linkedin.com\nYize Cheng\n†\nUniversity of Maryland\nyz..."
+      }
+    ]
+  }
+]

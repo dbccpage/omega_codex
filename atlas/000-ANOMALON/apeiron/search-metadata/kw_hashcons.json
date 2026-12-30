@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2509.20534",
+    "title": "Efficient Symbolic Computation via Hash Consing",
+    "abstract": "Symbolic computation systems suffer from memory inefficiencies due to redundant storage of structurally identical subexpressions, commonly known as expression swell, which degrades performance in both classical computer algebra and emerging AI-driven mathematical reasoning tools. In this paper, we present the first integration of hash consing into JuliaSymbolics, a high-performance symbolic toolkit in Julia, by employing a global weak-reference hash table that canonicalizes expressions and eliminates duplication. This approach reduces memory consumption and accelerates key operations such as differentiation, simplification, and code generation, while seamlessly integrating with Julia's metaprogramming and just-in-time compilation infrastructure. Benchmark evaluations across different computational domains reveal substantial improvements: symbolic computations are accelerated by up to 3.2 times, memory usage is reduced by up to 2 times, code generation is up to 5 times faster, function compilation up to 10 times faster, and numerical evaluation up to 100 times faster for larger models. While certain workloads with fewer duplicate unknown-variable expressions show more modest gains or even slight overhead in initial computation stages, downstream processing consistently benefits significantly. These findings underscore the importance of hash consing in scaling symbolic computation and pave the way for future work integrating hash consing with e-graphs for enhanced equivalence-aware expression sharing in AI-driven pipelines.",
+    "publicationDate": "2025-09-24T20:06:56.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Efficient Symbolic Computation via Hash Consing\nBOWEN ZHU, MIT, USA\nAAYUSH SABHARWAL, JuliaHub, India\nSONGCHEN TAN, MIT, USA\nYINGBO MA, Independent Researcher, USA\nALAN EDELMAN, MIT, USA\nCHRISTOPHER R..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Efficient Symbolic Computation via Hash Consing\nBOWEN ZHU, MIT, USA\nAAYUSH SABHARWAL, JuliaHub, India\nSONGCHEN TAN, MIT, USA\nYINGBO MA, Independent Researcher, USA\nALAN EDELMAN, MIT, USA\nCHRISTOPHER R..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.13463",
+    "title": "Substitution Decomposition Trees, Z-Integrals, and the Planar Packing Problem",
+    "abstract": "The substitution decomposition of permutations, as studied by Albert and Atkinson, represents any permutation as a tree, the substitution decomposition tree (SDT), built from simple and monotone permutations. We show that the leading order in $\\alpha'$ of $Z$-integrals of the form $Z_{\\rm id}(\\gamma)$ is fully determined by the SDT associated to the ordering $\\gamma$. Monotone nodes and internal edges give field-theory amplitudes and propagators respectively, while simple nodes give finite $Z$-integrals, which are multiple zeta values. The leading power of $\\alpha'$ in the $Z$-integral expansion is controlled by a separation distance $d_\\gamma$, which we propose as a new statistic on the set of orderings. Motivated by the physics of scattering amplitudes, we also introduce a packing problem in the space of orderings such that the distance between orderings is non-zero, and obtain a greedy lower bound for the size of the packing.",
+    "publicationDate": "2026-12-08T16:24:19.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Substitution Decomposition Trees, Z-Integrals, and\nthe Planar Packing Problem\nFreddy Cachazo,\na \nMatteus Froese,\nb \nBruno Giménez Umbert,\nc,d \nand Rowan Yeats\nb\na\nPerimeter Institute for Theoretical P..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Substitution Decomposition Trees, Z-Integrals, and\nthe Planar Packing Problem\nFreddy Cachazo,\na \nMatteus Froese,\nb \nBruno Giménez Umbert,\nc,d \nand Rowan Yeats\nb\na\nPerimeter Institute for Theoretical P..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.27279",
+    "title": "EnSIMem: Entity-Structured Indexing for Long-Term Agent Memory",
+    "abstract": "An agent that interacts with users over long periods must recall facts, preferences, events, and changes from a continuously growing interaction history. Existing memory systems often compress interactions into generic summaries or retrieve anonymous text chunks, making it difficult for an agent to identify the correct entity, property, and supporting evidence. We present EnSIMem, an entity-structured long-term memory architecture for an agent. During offline construction, the system organizes interactions into theme-coherent episodes and builds dialogue-grounded index entries of the form [entity][entity_type][property: value]. Each entry preserves its source turns, temporal information, and available multimodal fields. During online interaction, the agent's request is decomposed into evidence requirements whose properties are aligned with the memory index. Entity-property lookup and adaptive retrieval then collect the evidence needed for point, temporal, compositional, and aggregation reasoning. The agent generates its response from the preserved source evidence rather than from lossy memory summaries. On long-term agent-memory benchmarks, EnSIMem achieves high answer accuracy while maintaining compact, evidence-focused contexts. These results show that entity-structured indexing and episode-level provenance provide a reliable foundation for long-term memory in agents. The code of our model is available at this https URL.",
+    "publicationDate": "2026-09-23T03:09:15.000Z",
+    "votes": 19,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "ENSIMEM: ENTITY-STRUCTURED INDEXING FOR\nLONG-TERM AGENT MEMORY\nXuanyu Meng\n1\n, Xing Fan\n2\n, Xinyi Fan\n1\n, Chenlei Guo\n2\n, Yixuan Xie\n1\n, Jiawei Han\n1\n1\nUniversity of Illinois Urbana-Champaign\n2\nAmazon..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "ENSIMEM: ENTITY-STRUCTURED INDEXING FOR\nLONG-TERM AGENT MEMORY\nXuanyu Meng\n1\n, Xing Fan\n2\n, Xinyi Fan\n1\n, Chenlei Guo\n2\n, Yixuan Xie\n1\n, Jiawei Han\n1\n1\nUniversity of Illinois Urbana-Champaign\n2\nAmazon..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.07147",
+    "title": "RIM-Hash: Retrievable Information Maximization Based Multiresolution Hash Encoding for Efficient Signal Fitting",
+    "abstract": "Multiresolution hash encodings, popularized by Instant-NGP, provide fast and compact implicit neural representations. However, their layout is data-agnostic, level resolutions follow a fixed geometric schedule, and every spatial location accesses the hash tables identically. This uniform capacity allocation is mismatched to natural signals, whose information varies sharply across space and frequency. Consequently, it wastes capacity on low-information regions while inducing hash collisions in information-dense ones. To improve the efficiency of the multiresolution hash encoding, we recast its layout design as a Retrievable Information Maximization (RIM) problem. Specifically, for a given hash-table size, RIM selects the layout that maximizes the information that remains retrievable after hash collisions. The resulting encoder, RIM-Hash, routes low-information blocks to lightweight fallback features and concentrates hash capacity where information is both present and recoverable. Across benchmarks involving 2D images and 3D signed-distance fields, RIM-Hash consistently achieves a better parameter-fidelity trade-off than strong hash-grid baselines. On Tokyo, RIM-Hash achieves fidelity comparable to the prior state-of-the-art method using only 11.43% of its parameters, while on Girl it improves PSNR by 12.43 dB at a comparable parameter scale.",
+    "publicationDate": "2026-12-04T09:31:14.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint\nRIM-HASH: RETRIEVABLE INFORMATION\nMAXIMIZATION BASED MULTIRESOLUTION\nHASH ENCODING FOR EFFICIENT SIGNAL FITTING\nLinfeng Ye\n1\n, Zhixiang Chi\n1\n, Wenbo Yang\n2\n, Wei Zhang\n3\n, Guang Li\n4\n, Zhao ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...\nof work addresses this limitation by augmenting the model with external data structures, such as\noctrees (Takikawa et al., 2021), K-planes (Fridovich-Keil et al., 2023), and multiresolution hash ta-\n..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.33508",
+    "title": "Merkle Trees Minimize Verifier Complexity in the ROM",
+    "abstract": "Nearly five decades after their introduction, Merkle trees remain the most efficient hash-based vector commitments. They compress a vector $x \\in \\{0,1\\}^n$ into a commitment whose size is independent of $n$, such that a verifier can open any bit $x_i$ using $\\log n$ hash evaluations. The security of the scheme (intractability of finding two distinct openings for a given bit using the same commitment) follows from the collision resistance of the hash function. The verifier's runtime complexity is a bottleneck in many key applications of vector commitments, including SNARKs, credentials, and authenticated dictionaries. As such, a longstanding open question has been whether it is possible to construct hash-based vector commitments where the verifier makes a sublogarithmic number of hash evaluations.\nWe prove that sublogarithmic verifier complexity is impossible to achieve through black-box use of a hash function; we not only rule out constructions from collision resistant hash functions, but in fact show that commitment schemes with sublogarithmic verifier complexity are unachievable in the random oracle model. In particular, any vector commitment with deterministic verifiers has verifier query complexity $\\Omega_{\\theta}(\\log n)$, where $\\theta$ is the input length of the random oracle. This bound is matched up to constant factors by high-arity Merkle trees. The key technical lemma in our proof is a disjoint product lemma, which can be viewed as a computational analog of the van den Berg-Kesten-Reimer (BKR) inequality. We believe this lemma is of independent interest, and in particular may be useful for showing other lower bounds and separations in the random oracle model.",
+    "publicationDate": "2026-11-24T22:35:22.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...l.com\nAbstract\nNearly five decades after their introduction, Merkle trees remain the most efficient hash-based vector\ncommitments. They compress a vector x ∈ {0, 1}\nn \ninto a commitment whose size is ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Merkle Trees Minimize Verifier Complexity in the ROM\nMiranda Christ\nMIT and RESI\nmchrist@cs.columbia.edu\nOliver Korten\nInstitute for Advanced Study\nkorten@ias.edu\nTal Malkin\nColumbia University\ntal@cs..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.25238",
+    "title": "MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG",
+    "abstract": "Retrieval-Augmented Generation (RAG) over dynamically growing long-text corpora demands indexing mechanisms that are both efficient and update-friendly. Prior graph- and hierarchy-augmented RAG systems often rely on LLM-based summarization or entity-relation extraction during indexing and maintenance, incurring high construction latency and substantial token cost. We propose MCHRAG, a hierarchical semantic routing framework based on a Multi-Centroid Routing Tree designed for streaming updates. MCHRAG first partitions embeddings into coarse hash buckets via hyperplane locality-sensitive hashing, then builds a coarse-to-fine routing hierarchy in the embedding space, where each tree node (including leaf buckets) is represented by a small set of vector prototypes with radius constraints. Both retrieval and incremental insertion follow the same top-down routing to select a small set of leaf buckets, followed by exact similarity reranking within routed candidates, enabling bounded candidate size with high recall. By eliminating LLM-dependent indexing and maintenance, MCHRAG achieves zero indexing and update token consumption while substantially reducing construction and update latency. Extensive experiments on long-context and multi-document QA benchmarks show that MCHRAG matches or improves retrieval quality, especially recall under distractor-heavy settings, with significantly lower build and update costs.",
+    "publicationDate": "2026-10-21T06:53:17.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...entroid Routing Tree designed for streaming updates.\nMCHRAG first partitions embeddings into coarse hash buckets via\nhyperplane locality-sensitive hashing, then builds a coarse-to-fine\nrouting hierarc..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient\nIncremental RAG\nYuan Ren\n∗\nrenyuan24@mails.ucas.ac.cn\nInstitute of Automation, Chinese\nAcademy of Sciences\nBeijing, China\nMingxue Liao\n∗\nming..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.27151",
+    "title": "Caterpillar trees are asymmetric, balanced trees are symmetric",
+    "abstract": "Two conjectures of Allman, Long and Rhodes are proven. The ultrametric exchangeable model captures the symmetries in allele distributions of ultrametric mechanistic models of coalescence and substitution in mathematical phylogeny. The dimension of this model with respect to the species tree leaf count is shown to be greatest for caterpillar trees and least for balanced trees.",
+    "publicationDate": "2026-10-19T18:45:05.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...tures the symmetries in allele distribu-\ntions of ultrametric mechanistic models of coalescence and substitution\nin mathematical phylogeny. The dimension of this model with respect to\nthe species tree..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Caterpillar trees are asymmetric,\nbalanced trees are symmetric\nKalle Lepp¨al¨a\nOctober 2026\nAbstract\nTwo conjectures of Allman, Long and Rhodes are proven. The ul-\ntrametric exchangeable model capture..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.41353",
+    "title": "Separating hash families with large universe II",
+    "abstract": "For fixed integers $t,k\\ge 2$, put $N=(t-1)(k-1)+1$. We prove that the maximum universe size of a $t$-perfect hash family of length $N$ over an alphabet of size $q$ satisfies $ p_t(N,q)\\ge q^{k-o(1)}$. Together with monotonicity in the length, this gives a positive answer to a question of Blackburn, Etzion, Stinson and Zaverucha for every choice of feasible parameters. Our proof combines the Nash--Williams--Tutte theorem, a graph-theoretic elimination argument, and a solution-free-set theorem established in our previous work.",
+    "publicationDate": "2026-10-30T07:15:43.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Separating hash families with large universe II\nXin Wei\n∗ \nGennian Ge\n†\nAbstract\nFor fixed integers t, k ≥ 2, put N = (t − 1)(k − 1) + 1. We prove that the maximum\nuniverse size of a t-perfect hash fa..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "... the resulting family to reach length\nN . The number of columns remains q\nk−o(1)\n. From the perfect-hash property, a u-PHF separates\nevery type whose total weight is u. This proves the corollary.\nThe ..."
+      }
+    ]
+  }
+]

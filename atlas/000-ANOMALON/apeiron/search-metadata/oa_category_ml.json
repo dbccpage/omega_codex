@@ -1,0 +1,98 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.13052/jwe1540-9589.2213",
+    "title": "Comparison of Machine Learning Based on Category Theory",
+    "abstract": "In recent years, machine learning has been widely used in data analysis of network engineering. The increasing types of model and data enhance the complexity of machine learning. In this paper, we propose a mathematical structure based on category theory as a combination of machine learning that combines multiple theories of data mining. We aim to study machine learning from the perspective of classification theory. Category theory utilizes mathematical language to connect the various structures of machine learning. We implement the representation of machine learning with category theory. In the experimental section, slice categories and functors are introduced in detail to model the data preprocessing. We use functors to preprocess the benchmark dataset and evaluate the accuracy of nine machine learning models. A key contribution is the representation of slice categories. This study provides a structural perspective of machine learning and a general method for the combination of category theory and machine learning.",
+    "publicationDate": "2023-04-20",
+    "citations": 6
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/tkde.2018.2872063",
+    "title": "A Survey of Multi-View Representation Learning",
+    "abstract": "Recently, multi-view representation learning has become a rapidly growing direction in machine learning and data mining areas. This paper introduces two categories for multi-view representation learning: multi-view representation alignment and multi-view representation fusion. Consequently, we first review the representative methods and theories of multi-view representation learning based on the perspective of alignment, such as correlation-based alignment. Representative examples are canonical correlation analysis (CCA) and its several extensions. Then, from the perspective of representation fusion, we investigate the advancement of multi-view representation learning that ranges from generative methods including multi-modal topic learning, multi-view sparse coding, and multi-view latent space Markov networks, to neural network-based methods including multi-modal autoencoders, multi-view convolutional neural networks, and multi-modal recurrent neural networks. Further, we also investigate several important applications of multi-view representation learning. Overall, this survey aims to provide an insightful overview of theoretical foundation and state-of-the-art developments in the field of multi-view representation learning and to help researchers find the most appropriate tools for particular applications.",
+    "publicationDate": "2018-09-24",
+    "citations": 812
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2106.07032",
+    "title": "Category Theory in Machine Learning",
+    "abstract": "Over the past two decades machine learning has permeated almost every realm of technology. At the same time, many researchers have begun using category theory as a unifying language, facilitating communication between different scientific disciplines. It is therefore unsurprising that there is a burgeoning interest in applying category theory to machine learning. We aim to document the motivations, goals and common themes across these applications. We touch on gradient-based learning, probability, and equivariant learning.",
+    "publicationDate": "2021-06-13",
+    "citations": 94
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2011.04406",
+    "title": "A Survey of Label-noise Representation Learning: Past, Present and Future",
+    "abstract": "Classical machine learning implicitly assumes that labels of the training data are sampled from a clean distribution, which can be too restrictive for real-world scenarios. However, statistical-learning-based methods may not train deep learning models robustly with these noisy labels. Therefore, it is urgent to design Label-Noise Representation Learning (LNRL) methods for robustly training deep models with noisy labels. To fully understand LNRL, we conduct a survey study. We first clarify a formal definition for LNRL from the perspective of machine learning. Then, via the lens of learning theory and empirical study, we figure out why noisy labels affect deep models' performance. Based on the theoretical guidance, we categorize different LNRL methods into three directions. Under this unified taxonomy, we provide a thorough discussion of the pros and cons of different categories. More importantly, we summarize the essential components of robust LNRL, which can spark new directions. Lastly, we propose possible research directions within LNRL, such as new datasets, instance-dependent LNRL, and adversarial LNRL. We also envision potential directions beyond LNRL, such as learning with feature-noise, preference-noise, domain-noise, similarity-noise, graph-noise and demonstration-noise.",
+    "publicationDate": "2020-11-09",
+    "citations": 251
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/s0079-7421(08)60140-1",
+    "title": "Integrating Theory and Data in Category Learning",
+    "abstract": "",
+    "publicationDate": "1993-01-01",
+    "citations": 21
+  },
+  {
+    "source": "openalex",
+    "id": "10.1121/1.5133944",
+    "title": "Machine learning in acoustics: Theory and applications",
+    "abstract": "Acoustic data provide scientific and engineering insights in fields ranging from biology and communications to ocean and Earth science. We survey the recent advances and transformative potential of machine learning (ML), including deep learning, in the field of acoustics. ML is a broad family of techniques, which are often based in statistics, for automatically detecting and utilizing patterns in data. Relative to conventional acoustics and signal processing, ML is data-driven. Given sufficient training data, ML can discover complex relationships between features and desired labels or actions, or between features themselves. With large volumes of training data, ML can discover models describing complex acoustic phenomena such as human speech and reverberation. ML in acoustics is rapidly developing with compelling results and significant future promise. We first introduce ML, then highlight ML developments in four acoustics research areas: source localization in speech processing, source localization in ocean acoustics, bioacoustics, and environmental sounds in everyday scenes.",
+    "publicationDate": "2019-11-01",
+    "citations": 736
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2210.07980",
+    "title": "Representation Theory for Geometric Quantum Machine Learning",
+    "abstract": "Recent advances in classical machine learning have shown that creating models with inductive biases encoding the symmetries of a problem can greatly improve performance. Importation of these ideas, combined with an existing rich body of work at the nexus of quantum theory and symmetry, has given rise to the field of Geometric Quantum Machine Learning (GQML). Following the success of its classical counterpart, it is reasonable to expect that GQML will play a crucial role in developing problem-specific and quantum-aware models capable of achieving a computational advantage. Despite the simplicity of the main idea of GQML -- create architectures respecting the symmetries of the data -- its practical implementation requires a significant amount of knowledge of group representation theory. We present an introduction to representation theory tools from the optics of quantum learning, driven by key examples involving discrete and continuous groups. These examples are sewn together by an exposition outlining the formal capture of GQML symmetries via \"label invariance under the action of a group representation\", a brief (but rigorous) tour through finite and compact Lie group representation theory, a reexamination of ubiquitous tools like Haar integration and twirling, and an overview of some successful strategies for detecting symmetries.",
+    "publicationDate": "2022-10-14",
+    "citations": 173
+  },
+  {
+    "source": "openalex",
+    "id": "10.1117/12.3055752",
+    "title": "Fusion of data dimensionality reduction algorithms based on category representation theory",
+    "abstract": "For a long time, people have believed that representation problems are one of the bottlenecks in the field of machine learning. Therefore, it is a long-term and exploratory work to study machine learning representation methods. Due to this, we use category theory to study the fusion representation of data dimensionality reduction. We propose the basic concept of category representation for data dimensionality reduction and provide a data dimensionality reduction fusion representation framework. We have conducted research and analysis on algorithms such as PCA, KPCA, and LDA, identified the essential connection between PCA, KPCA, and LDA and proposed a data dimensionality reduction fusion representation algorithm based on a data dimensionality reduction fusion representation framework. Finally, we demonstrated the feasibility of the proposed method through experiments.",
+    "publicationDate": "2025-01-09",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-031-65572-2_13",
+    "title": "Category Theory for Artificial General Intelligence",
+    "abstract": "",
+    "publicationDate": "2024-07-17",
+    "citations": 16
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/3287560.3287575",
+    "title": "Racial categories in machine learning",
+    "abstract": "Controversies around race and machine learning have sparked debate among computer scientists over how to design machine learning systems that guarantee fairness. These debates rarely engage with how racial identity is embedded in our social experience, making for sociological and psychological complexity. This complexity challenges the paradigm of considering fairness to be a formal property of supervised learning with respect to protected personal attributes. Racial identity is not simply a personal subjective quality. For people labeled \"Black\" it is an ascribed political category that has consequences for social differentiation embedded in systemic patterns of social inequality achieved through both social and spatial segregation. In the United States, racial classification can best be understood as a system of inherently unequal status categories that places whites as the most privileged category while signifying the Negro/black category as stigmatized. Social stigma is reinforced through the unequal distribution of societal rewards and goods along racial lines that is reinforced by state, corporate, and civic institutions and practices. This creates a dilemma for society and designers: be blind to racial group disparities and thereby reify racialized social inequality by no longer measuring systemic inequality, or be conscious of racial categories in a way that itself reifies race. We propose a third option. By preceding group fairness interventions with unsupervised learning to dynamically detect patterns of segregation, machine learning systems can mitigate the root cause of social disparities, social segregation and stratification, without further anchoring status categories of disadvantage.",
+    "publicationDate": "2019-01-29",
+    "citations": 198
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/3501714.3501755",
+    "title": "Causality for Machine Learning",
+    "abstract": "Graphical causal inference as pioneered by Judea Pearl arose from research on artificial intelligence (AI), and for a long time had little connection to the field of machine learning. This article discusses where links have been and should be established, introducing key concepts along the way. It argues that the hard open problems of machine learning and AI are intrinsically related to causality, and explains how the field is beginning to understand them.",
+    "publicationDate": "2022-02-28",
+    "citations": 742
+  },
+  {
+    "source": "openalex",
+    "id": "10.1093/bib/bbk007",
+    "title": "Machine learning in bioinformatics",
+    "abstract": "This article reviews machine learning methods for bioinformatics. It presents modelling methods, such as supervised classification, clustering and probabilistic graphical models for knowledge discovery, as well as deterministic and stochastic heuristics for optimization. Applications in genomics, proteomics, systems biology, evolution and text mining are also shown.",
+    "publicationDate": "2006-02-28",
+    "citations": 1072
+  }
+]

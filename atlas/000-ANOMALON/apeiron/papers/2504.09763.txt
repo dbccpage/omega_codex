@@ -1,0 +1,112 @@
+alphaXiv: https://www.alphaxiv.org/abs/2504.09763
+
+## Research Report: Executable Functional Abstractions for Advanced Math Problems
+
+### 1. Authors, Institution(s), and Notable Context about the Research Group
+
+This research paper, "Executable Functional Abstractions: Inferring Generative Programs for Advanced Math Problems," is authored by Zaid Khan, Elias Stengel-Eskin, Archiki Prasad, Jaemin Cho, and Mohit Bansal. All authors are affiliated with the **University of North Carolina at Chapel Hill (UNC Chapel Hill)**, specifically within the Computer Science department.
+
+The senior author, Mohit Bansal, leads the UNC-NLP group at UNC Chapel Hill, which is a highly recognized and productive research laboratory in the field of Natural Language Processing (NLP) and Artificial Intelligence (AI). The group's research often focuses on developing advanced language models capable of more sophisticated reasoning, understanding, and generation capabilities. Their work spans various areas including embodied AI, multimodal learning, knowledge representation, and, as evidenced by this paper, mathematical reasoning. The other authors, Zaid Khan, Elias Stengel-Eskin, Archiki Prasad, and Jaemin Cho, are likely graduate students or post-doctoral researchers within this group, contributing their expertise to the project. This institutional and group context suggests a strong background in state-of-the-art AI and NLP techniques, particularly those involving large language models (LLMs) and their application to complex tasks. The work aligns well with the group's broader interest in pushing the boundaries of AI capabilities beyond superficial pattern matching towards deeper understanding and reasoning.
+
+### 2. How This Work Fits into the Broader Research Landscape
+
+This paper addresses a significant challenge at the intersection of mathematical reasoning, program synthesis, and large language models (LLMs). Traditionally, generating diverse and verifiable math problems, especially for advanced topics, has been a labor-intensive process requiring human expertise. Prior work in automated problem generation largely focused on grade-school level math, where the underlying rules and computational graphs are relatively simple and can be encoded using predefined templates or domain-specific languages. Examples include systems designed for arithmetic word problems (e.g., GSM8K, Mirzadeh et al., 2025) or those using bespoke domain-specific languages (Shah et al., 2024; Srivastava et al., 2024). These approaches often lack the expressive power to handle the arbitrary computations and complex symbolic manipulation required for higher-level mathematics.
+
+The current research distinguishes itself by enabling the *automatic* construction of **Executable Functional Abstractions (EFAs)** for *advanced* mathematics problems. This represents a critical step beyond previous limitations, where generating such abstractions for complex problems often required human engineering (Shah et al., 2024; Srivastava et al., 2024). The concept of EFAs extends the idea of data-generating programs, which have proven useful in other AI domains like reinforcement learning (e.g., Holodeck, BabyAI) for creating varied procedural environments. By formalizing math problems into executable, parameterized functions, this work bridges the gap between static problem instances and dynamic, generative frameworks.
+
+Furthermore, this research contributes to the growing body of work on improving LLM capabilities through program synthesis and self-correction. Methods like "overgenerate-then-filter" (Li et al., 2022) and reinforcement learning with verifiable rewards (Lambert et al., 2024) are increasingly employed to enhance code generation and reasoning in LLMs. By integrating automated unit tests to filter synthetically generated programs, the paper leverages these advancements to improve the quality and reliability of EFA inference. The paper also positions EFAs as a powerful tool for data augmentation, stress-testing LLMs, and understanding their reasoning gaps, directly building upon and complementing existing efforts in creating synthetic math datasets (e.g., NuminaMath, Li et al., 2024) and robust evaluation benchmarks (e.g., FnEval, Srivastava et al., 2024).
+
+### 3. Key Objectives and Motivation
+
+The central objective of this research is to automatically transform static math problems into their corresponding **Executable Functional Abstractions (EFAs)**. This core aim is driven by several key motivations:
+
+1.  **Automating Abstraction for Advanced Math:** Scientists and experts routinely infer abstract procedures from specific problem instances. While this ability is fundamental to human intelligence, automating it for complex mathematical problems has been a significant challenge. Current methods for higher-level math problems often rely on laborious human engineering. The paper seeks to overcome this by developing an automated approach.
+2.  **Generating Diverse and Verifiable Problem Variants:** Static math datasets, while valuable, are limited in scope and can quickly be memorized or overfit by powerful LLMs. EFAs aim to provide a scalable solution for generating an endless supply of novel, yet mathematically coherent, problem variants from a single seed problem. These variants are designed to share the same underlying problem-solving logic but with different numerical parameters.
+3.  **Stress-Testing and Robust Evaluation of LLMs:** By generating a wide range of problem instances, EFAs can be used to rigorously stress-test LLMs, identifying their weaknesses and areas where their reasoning might fail even on problems structurally similar to those they have mastered. This capability is crucial for developing more robust and generalizable AI.
+4.  **Enhancing Training Data through Augmentation:** High-quality math datasets are expensive to create. EFAs offer a cost-effective way to augment existing datasets with diverse, verified problem-solution pairs. This can lead to significant improvements in LLM performance on mathematical reasoning tasks by providing richer and more varied training signals.
+5.  **Formalizing Mathematical Problem Structures:** The development of EFAs as Python classes with well-defined methods (`sample`, `render`, `solve`) provides a formal and executable framework for encapsulating the logic and parameter space of mathematical problems. This formalization can deepen our understanding of problem structures and facilitate their computational manipulation.
+
+In essence, the research is motivated by the desire to endow LLMs with a human-like ability to abstract mathematical concepts, thereby enabling them to generate, solve, and learn from an infinite spectrum of related problems, moving beyond rote memorization towards genuine mathematical understanding.
+
+### 4. Methodology and Approach
+
+The core methodology revolves around **EFAGen**, a framework designed to automatically infer EFAs from static math problems using large language models (LLMs). The approach combines program synthesis with an "overgenerate-and-filter" strategy, augmented by automated unit testing and self-improvement mechanisms.
+
+#### 4.1 Executable Functional Abstraction (EFA) Definition
+
+An EFA is formalized as a Python class that encapsulates the logic of a math problem in a parameterized form. Each EFA class must include:
+*   **`EFA.sample() -> parameters`**: A method to randomly generate a valid set of parameters for a problem variant. This method incorporates constraints and relationships between parameters to ensure mathematical validity and meaningful variations.
+*   **`EFA.render(parameters) -> question`**: A method that converts a given set of parameters into a natural language problem statement, often by adapting the original seed problem's text.
+*   **`EFA.solve(parameters) -> answer`**: A method that deterministically computes the correct answer for any given valid parameter configuration. This involves abstracting the original problem's step-by-step solution into an executable program.
+
+#### 4.2 EFAGen: Inference as Program Synthesis
+
+Given a static math problem and its step-by-step solution (e.g., chain-of-thought reasoning), EFAGen prompts an LLM to generate candidate Python programs implementing the EFA. The LLM is tasked with:
+1.  **Identifying Parameters:** Determining which numerical values in the seed problem should be generalized into parameters.
+2.  **Defining Parameter Space:** Establishing appropriate sampling distributions and constraints for these parameters to ensure problem validity and diversity.
+3.  **Abstracting Solution Logic:** Transforming the specific solution steps into a general program that can solve any valid parameterization of the problem.
+
+#### 4.3 Overgenerate-and-Filter with Automated Unit Tests
+
+Recognizing that LLMs may generate incorrect or suboptimal code, EFAGen employs an overgenerate-and-filter strategy:
+1.  **Candidate Generation:** For each seed problem, the LLM generates multiple (e.g., 50) candidate EFA programs.
+2.  **Automated Filtering:** A suite of unit tests automatically evaluates each candidate EFA for mathematical soundness and functional correctness. These tests include:
+    *   **`is_extractable(response)`**: Checks if the LLM's output contains a valid Python class with the required EFA methods.
+    *   **`is_executable(EFA)`**: Verifies that the EFA class can be instantiated and its methods (`sample`, `solve`) can be called without runtime errors.
+    *   **`has_dof(EFA)`**: Ensures that the `sample()` method can indeed produce different parameters, preventing "zero degrees of freedom" EFAs that cannot generate variants.
+    *   **`is_single_valued(EFA)`**: Confirms that identical parameters consistently yield equivalent solutions, rejecting logically incoherent abstractions.
+    *   **`matches_original(EFA, orig_params, orig_sol)`**: A cycle-consistency check to ensure that when the EFA is instantiated with the original problem's parameters, it reproduces the original problem statement and its known solution.
+
+Only EFAs that pass *all* these diagnostic tests are considered valid and retained for downstream use.
+
+#### 4.4 Self-Improvement through Execution Feedback
+
+The unit tests provide verifiable rewards, which EFAGen leverages for LLM self-improvement. By using a rejection-finetuning approach, successful EFA generations are used as positive examples to iteratively fine-tune the LLM. This process involves:
+1.  Sampling EFA candidates from the current LLM.
+2.  Filtering candidates using the automated tests.
+3.  Constructing a training dataset from the valid EFAs.
+4.  Retraining the LLM on this refined dataset.
+This iterative process (repeated over 5 iterations in experiments) allows the LLM to progressively improve its ability to infer correct and robust EFAs, particularly for more challenging problem types.
+
+This comprehensive methodology allows EFAGen to automatically construct high-quality, executable abstractions for advanced math problems at scale, a significant advancement over prior manual or limited approaches.
+
+### 5. Main Findings and Results
+
+The experimental results demonstrate the effectiveness and utility of EFAGen across multiple dimensions:
+
+1.  **Self-Improvement of LLMs in EFA Inference:** The paper shows that LLMs can significantly improve their EFA inference capabilities through reinforced self-training using the proposed unit tests as reward signals. For instance, Llama3.1-8B-Instruct initially struggled with Level 5 MATH problems and certain categories like Precalculus (≈35% success rate). After 5 iterations of rejection-finetuning, the EFA success rate for Level 5 problems increased from 65.95% to 78.73%, and for Intermediate Algebra, it rose from 52.93% to 81.38%. This validates the efficacy of the automated tests in guiding LLM learning.
+
+2.  **Faithfulness of EFAs:** EFAs are found to faithfully capture the underlying reasoning of the seed problems. When an LLM (Llama3.1-8B-Instruct) was given a problem variant generated by an EFA and its solution as an in-context example, its Pass@1 rate on the *original seed problem* improved by 23.07% (from 15.66% to 38.73%). This indicates that EFAs successfully generalize the problem-solving logic.
+
+3.  **Learnability of EFA-Generated Problems:** The problem variants generated by EFAs exhibit learnable structures. Providing an LLM with a correctly solved variant from an EFA as an in-context example led to a 16.65% absolute improvement in its Pass@1 rate on a held-out set of *other variants* from the same EFA. This demonstrates that reasoning learned from one EFA variant effectively transfers to others.
+
+4.  **Effectiveness of EFA-based Data Augmentation:** EFAs provide a scalable solution for augmenting static math datasets, leading to consistent performance improvements. Fine-tuning Llama3.1-8B-Base on MATH training data augmented with EFA-generated examples (1:1 ratio) yielded consistent gains across MATH-500 and FnEval benchmarks. For example, on MATH-500, Pass@1 improved by +1.9% (from 22.4% to 24.3%) with 33% of the seed data and by +1.8% (from 24.3% to 26.1%) with 100% of the seed data.
+
+5.  **Complementary to Existing Synthetic Data Generation:** EFAGen complements other synthetic data generation approaches. Models trained on NuminaMath synthetic data augmented with EFA-generated data consistently outperformed models trained on either dataset alone across various scales (1k, 2.5k, 5k problems). Notably, EFA-generated data alone often outperformed the original synthetic NuminaMath data, highlighting its high quality.
+
+6.  **Natural Filtering of Low-Quality EFAs:** The rejection sampling mechanism effectively filters out low-quality EFAs. "Bad" EFAs (identified by heuristics for triviality, extraneous variables, or hard-coded values) had significantly lower training data yield rates (5.04% vs. 27.0% for good EFAs with one answer attempt), ensuring that good data predominates in the final training set. Furthermore, models trained exclusively on EFA-generated synthetic data achieved comparable performance to those trained on real MATH data (22.6% vs. 22.4% Pass@1 on MATH-500), underscoring the quality of the generated data.
+
+7.  **Generality Across Diverse Math Domains:** EFAGen is applicable across a wide range of math domains, from grade-school problems (GSM8K) to highly complex competition-level problems (AMC, AIME, Olympiads) within the NuminaMath dataset. While success rates vary by difficulty, EFAGen achieves non-zero success rates even for the hardest domains, demonstrating its broad applicability. On a large-scale set of 10,000 competition-level problems, EFAGen successfully inferred EFAs for 38.4% of Olympiad problems, 50.9% of Synthetic AMC problems, and 40.6% of AMC-AIME problems, all with statistically significant confidence intervals above 0%.
+
+The paper also presents an interesting result (Appendix A) that EFAs can be used to generate "harder" variants of problems that strong models like GPT-4o solve correctly. This demonstrates their utility for adversarial testing and identifying model weaknesses.
+
+### 6. Significance and Potential Impact
+
+The introduction of Executable Functional Abstractions (EFAs) and the EFAGen framework represents a significant advancement in empowering AI systems, particularly large language models, with a deeper capacity for mathematical reasoning and problem manipulation. The potential impacts are far-reaching across several domains:
+
+1.  **Enhanced LLM Mathematical Reasoning and Robustness:** By enabling LLMs to learn from dynamically generated, high-quality problem variants, EFAGen can lead to the development of more robust and less brittle mathematical reasoning models. Instead of overfitting to static datasets, models trained with EFA-generated data can develop a more general understanding of underlying mathematical principles, improving their ability to solve novel problems and handle perturbations. The capability to stress-test models with "harder" variants also provides a critical tool for identifying and addressing reasoning gaps.
+
+2.  **Scalable Data Generation and Reduced Annotation Costs:** The automation of complex math problem generation significantly reduces the reliance on expensive and time-consuming human annotation. This scalability means that researchers and practitioners can generate vast, diverse datasets for training and evaluation, unlocking new possibilities for teaching and evaluating LLMs across various mathematical curricula, from foundational concepts to advanced competition-level challenges. This is particularly impactful for high-stakes domains like STEM education and scientific discovery.
+
+3.  **New Avenues for AI Research in Mathematics:** EFAGen opens up new research directions in areas such as curriculum learning, adaptive assessment, and personalized education. By dynamically generating problems tailored to a learner's (human or AI) current skill level or weaknesses, EFAs can facilitate more efficient and effective learning strategies. The ability to automatically abstract problem structures could also inform future work in symbolic AI, program induction, and verifiable AI.
+
+4.  **Tool for Educators and Problem Designers:** Beyond AI research, EFAGen could serve as a powerful tool for educators, textbook authors, and competition organizers. It offers a systematic way to create an endless supply of practice problems, quizzes, and tests that maintain mathematical coherence and pedagogical intent, customized for specific learning objectives or difficulty levels.
+
+5.  **Bridging Symbolic and Neural AI:** By leveraging LLMs for program synthesis to create executable symbolic representations (EFAs), this work effectively bridges the gap between neural network capabilities and symbolic reasoning. This hybrid approach capitalizes on the generative power of LLMs while enforcing mathematical correctness and structure through programmatic execution, paving the way for more interpretable and reliable AI systems in scientific and mathematical domains.
+
+In conclusion, EFAGen not only pushes the boundaries of what LLMs can do in mathematical reasoning but also provides a practical and scalable framework that can profoundly impact how AI models are trained, evaluated, and applied in mathematically intensive fields.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

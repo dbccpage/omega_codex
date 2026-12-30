@@ -1,0 +1,6733 @@
+alphaXiv: https://www.alphaxiv.org/abs/2612.00698
+
+Equality Saturation as an Abstract Interpretation
+RUSSEL ARBORE, University of California, Berkeley, USA
+ALVIN CHEUNG, University of California, Berkeley, USA
+MAX WILLSEY, University of California, Berkeley, USA
+Equality saturation is typically described as a technique for exploring program transformations without
+destructive edits, allowing the simultaneous exploration of many rewriting paths. This perspective is adequate
+for describing optimizers over term languages, but struggles to encompass important extensions, such as
+representing contextual rewrites or reasoning about programs with control flow. We instead propose to view
+equality saturation as an abstract interpretation, where the abstract domain represents variables as symbolic
+values conforming to a conjunction of equality constraints, and rewriting constitutes a local decreasing
+iteration that adds new equalities into the conjunction. This perspective affords a natural description of a
+flow-sensitive equality saturation and applies to programs with unstructured control flow. Standard abstract
+domains can be combined with equality saturation—we show that e-class analysis, a previously proposed
+analysis framework for e-graphs, constitutes adding analysis constraints over symbolic values into our domain.
+We describe how our abstract domain can be efficiently represented using versioned e-graphs. We implement
+equality saturation as an abstract interpretation in a prototype tool—we demonstrate its analysis capabilities
+on example programs and its efficiency due to a formulation of relational versioned equality saturation.
+1 Introduction
+Equality saturation [65] is a technique for optimizing programs in term languages using the e-
+graph data structure [48] from program verification. Recent work [70] has resulted in interest in
+many domains, including numerics [9, 24, 51, 56], tensor and relational algebra [38, 52, 68, 73, 79],
+hardware [22, 23, 39, 62, 63], quantum [72], physical design [47, 71], code generation [50, 67],
+and general software optimization [2, 31, 45, 65, 76]. However, despite equality saturation being
+originally proposed for program optimization [65], general purpose software compilers have by-
+and-large not adopted equality saturation. The only production compiler for general software that
+we are aware of that uses equality saturation is Cranelift [2], which uses it in a limited capacity.
+Equality saturation is well suited for reasoning about data flow, but general software compilers
+have many concerns other than data flow: branches, loops, function abstraction and calling, flow
+and path sensitive reasoning, binders, substitution, and effects are concepts that are not native
+to e-graphs or equality saturation. Many prior works extend e-graphs with the ability to reason
+about these concepts: Peggy represents branches and loops as cyclic terms [65], slotted and lifting
+e-graphs add first-class binders [57, 82], EGGCC uses an effect-safe extraction algorithm to allow
+rewrites involving effects [31], and several prior works explore adding conditional or contextual
+reasoning into e-graphs [13, 22, 26, 60, 61]. These works require encoding the entire program
+(including control flow, effects, etc.) into an e-graph.
+In this work, we explore a different approach, where analysis is driven by an abstract interpreter
+whose domain is an e-graph that data flow is evaluated into. We are inspired by recent work in
+“compiling with abstract interpretation” [40, 42], where a program is compiled by interpreting it
+into a symbolic domain and opaque recursion variables are used to abstract binders and loops. The
+elements of this domain (which we call symbolic values) are much easier for an e-graph to work with
+because they are just expressions. The interpretation of a program into symbolic values corresponds
+to static single assignment (SSA) translation [40] and these symbolic values can be reasoned about
+with value numbering techniques [3, 10, 54, 59, 69]. From this perspective, equality saturation is
+Authors’ Contact Information: Russel Arbore, russel@berkeley.edu, University of California, Berkeley, Berkeley, California,
+USA; Alvin Cheung, akcheung@cs.berkeley.edu, University of California, Berkeley, Berkeley, California, USA; Max Willsey,
+mwillsey@berkeley.edu, University of California, Berkeley, Berkeley, California, USA.
+arXiv:2612.00698v1 [cs.PL] 1 Dec 2026
+
+2 Russel Arbore, Alvin Cheung, and Max Willsey
+just a more aggressive value numbering technique. This is how Cranelift incorporates equality
+saturation [28, 29], but Cranelift does not formalize equality saturation as an abstract interpretation.
+This perhaps contributes to the fact that Cranelift does not combine equality saturation with other
+analyses, nor does it perform optimistic or flow-sensitive reasoning.
+We propose the constrained symbolic values (CSV) domain, which combines ideas from the sym-
+bolic expression domain, which performs SSA translation [40], and the congruence closure domain,
+which records equalities over symbolic values [14]. The abstract transfer function corresponds to
+SSA translation and equality saturation corresponds to a local decreasing iteration [34] (sometimes
+called abstract reduction [18]). CSV can be made flow-sensitive, just like most abstract domains, so
+it can be applied to programs with unstructured control flow and it can represent flow-dependent
+equalities. We also show that our domain can be combined with abstract interpretation based
+e-class analyses, which are a previously proposed kind of analysis for equality saturation [21, 70].
+The flow sensitive CSV domain can be naively implemented by creating a fresh e-graph at every
+program point, but this is very wasteful since we expect adjacent points to have similar e-graphs.
+We show that these e-graphs obey an implication order given by the dominance relation among
+program points: if a constraint over symbolic values is sound at program point A, and A dominates
+program point B, then the constraint is sound at B. Since the dominance relation forms a hierarchy,
+we can use a single versioned e-graph [13] to represent our flow-sensitive abstraction, where each
+version corresponds to a program point and the version hierarchy is dominance.
+We implement a prototype of equality saturation as an abstract interpretation that operates
+over a simple imperative input language. We describe implementation strategies that make the
+tool efficient, such as performing relational e-matching [78] on versioned e-graphs and making
+versioned equality saturation incremental, neither of which have been achieved previously.
+In summary, our contributions are as follows:
+• 
+We propose the constrained symbolic values (CSV) domain that combines SSA translation and
+finding equalities between symbolic values. Equality saturation, consisting of rewriting and
+e-class analysis, can be described as a local decreasing iteration on this domain (Section 3).
+• We show that constraints in the CSV domain are dominator-closed—that is, constraints discovered
+at dominating program points always hold at dominated points. This allows us to implement
+flow-sensitive equality saturation analysis efficiently using versioned e-graphs (Section 4).
+• We describe an implementation of equality saturation as an abstract interpretation—the design
+of our relational and versioned e-graph is guided by its use in an abstract interpreter (Section 5).
+• We evaluate our prototype on example programs to demonstrate its analysis capabilities and on
+generated programs to characterize its performance (Section 6).
+2 Background
+2.1 Equality Saturation
+Equality saturation [65] iteratively rewrites terms represented by an e-graph [48] into new terms
+added into the e-graph—represented terms are never discarded.
+2.1.1 E-Graphs. We begin by describing the e-graph structure and some of its properties.
+Definition 2.1 (Term). A term is is a tree of function applications, where the leaves are 0-ary
+function symbols and internal nodes with 𝑘 inputs are 𝑘-ary function symbols. The 𝑖th input of a
+node 𝑛 is written 𝑛
+𝑖 
+. A term, its root node 𝑛, and the function symbol 𝑓 of 𝑛 are often conflated.
+Definition 2.2 (E-Graphs). An e-graph is a pair of a hash-cons and a union-find, where:
+• An e-node 𝑛 is a pair of a 𝑘-ary function symbol and 𝑘 input e-class IDs (written 𝑛
+𝑖 
+).
+
+Equality Saturation as an Abstract Interpretation 3
+• An e-class ID is an opaque identifier for an equivalence class of e-nodes.
+• The hash-cons is a map from e-nodes to e-class IDs which uniquely names e-nodes. We write [𝑛]
+for the e-class ID of 𝑛 in the hash-cons.
+• 
+The union-find defines an equivalence relation over e-class IDs and a find operation that maps
+each e-class ID to some canonical e-class ID for each equivalence class.
+The key property of an e-graph is representation, which defines what terms are “in” the e-graph.
+Definition 2.3 (Representation). Given a term 𝑡 and an e-graph, an e-class ID 𝑐 represents 𝑡 when:
+• There is an e-node 𝑛 where find([𝑛]) = find(𝑐) and 𝑡 and 𝑛 share a 𝑘-ary function symbol.
+• 𝑛
+𝑖 
+represents 𝑡
+𝑖 
+for all integers 𝑖 from 1 to 𝑘.
+The represented terms of an e-class is the set of terms the e-class represents, which may be infinite.
+2.1.2 Equality Saturation. Equality saturation consists of repeated iterations of rewriting, which
+can be implemented using two mutating operations on e-graphs, add and merge.
+• An e-node 𝑛 can be added to an e-graph. If 𝑛 was already in the hash-cons, then its existing
+e-class ID under [·] is returned. Otherwise, a fresh e-class ID is created, a mapping from 𝑛 to this
+ID is added to the hash-cons, and the ID is returned.
+• Two e-class IDs 𝑐
+1 
+and 𝑐
+2 
+can be merged in the union-find.
+Rewriting consists of two stages. The first queries the e-graph using the e-matching procedure
+to find represented terms of e-classes that match the left hand sides of rewrite rules. The second
+instantiates the right hand sides of rewrite rules to add terms into the e-graph and then unions
+the e-classes of the roots of those terms with the e-classes representing the matched terms from
+e-matching. Rewriting can never shrink the set of represented terms in an e-class.
+Rebuilding is a procedure which discovers equivalences implied by congruence. For example,
+if we have e-class IDs 𝑐
+1 
+and 𝑐
+2 
+and e-nodes 𝑓 (𝑐
+1
+) and 𝑓 (𝑐
+2
+) and we merge 𝑐
+1 
+and 𝑐
+2
+, we should
+also merge the e-class IDs of 𝑓 (𝑐
+1
+) and 𝑓 (𝑐
+2
+) (via congruence). In its most basic form, rebuilding
+can be implemented by scanning the hash-cons for e-nodes with non-canonical e-class ID inputs
+(according to find), adding new e-nodes with canonicalized inputs into the hash-cons, and merging
+the e-class IDs of the non-canonical and canonicalized e-nodes.
+2.1.3 E-Class Analysis. An e-graph may also store an e-class analysis, which associates each e-class
+ID with an element from some domain A with a meet operation. This requires a third operation on
+e-graphs, which associates some e-class ID with a value from A. Rebuilding is extended to combine
+analysis results among e-class IDs that are in the same equivalence class using the meet operation.
+2.1.4 Versioned E-Graphs. Versioned e-graphs can efficiently store multiple equivalence relations,
+identified with “versions”, over the same set of e-nodes [13]. A key feature of versioned e-graphs is
+that while the union find (and e-class analysis facts) are indexed by a version, the hash-cons gives
+an unambiguous, global naming of e-nodes to e-class IDs. Versions are structured in a hierarchy,
+where a child version automatically inherits all equivalences from its parent.
+2.2 Abstract Interpretation and Symbolic Domains
+Abstract interpretation is a framework for approximating program behavior [19, 20]. The concrete
+semantics of a program may be incomputable while an abstract semantics may be computable. If
+the abstract semantics over-approximates the concrete semantics, we can rule out certain program
+behaviors with the abstract semantics. Several domains use symbolic information [14, 32, 40, 42, 46],
+the most relevant of which for this work are the symbolic expression domain [40] and the congruence
+closure domain [14]. The symbolic expression domain captures the essence of translating a program
+
+4 Russel Arbore, Alvin Cheung, and Max Willsey
+into static single assignment (SSA) form by determining a symbolic expression for each program
+variable at each program point. At join points, symbolic variables are created that correspond
+to 𝜙 functions in normal SSA form. These symbolic variables are deterministically named and
+opaque (they are 0-ary function symbols), which allows the analysis to terminate. The congruence
+closure domain represents expressions in a program with symbolic values, where symbolic values
+are constrained by a set of equalities. These equalities are stored in a shared e-graph.
+3 Constrained Symbolic Values
+We define the CSV domain over a simple imperative language. Programs are control flow graphs
+with assignments to variables, guards that gate control, and join points. Unlike the symbolic
+expression domain, our domain incorporates guard conditions. We describe how equality saturation
+constitutes a local decreasing iteration on this domain. We also describe how e-class analysis
+constitutes combining other abstract domains with our domain. E-class analysis incorporates
+domains over symbolic values, rather than program variables. Lesbre and Lemerre show that
+numerically analyzing symbolic values during a symbolic analysis is more precise than a reduced
+product between the symbolic and numerical analyses [42]. This result translates to e-class analysis.
+We show an example program and its analysis in Figure 1. To realize that 𝑦 is always 2 (after
+line 1), we must perform rewriting to discover that 2 ∗ 𝑥 = 𝑥 + 𝑥, so the statement at line 6 is
+unreachable. However, this reasoning depends on assuming that 𝑦 is always 2. This is a classic
+example of optimistic analysis [15]. The rewriting that discovers 2 ∗ 𝑥 = 𝑥 + 𝑥 must be done
+simultaneously as unreachable code analysis. The analysis result for this program is shown in
+Figure 1d, and consists of an abstract store (𝑠
+#
+) per location. Each abstract store consists of a variable
+map (𝜎
+#
+) and a constraint (𝜙). At every location except 𝑙
+0 
+and 𝑙
+1
+, 𝜎
+# 
+maps 𝑦 to 𝑣
+3 
+and 𝜙 contains
+the constraint 𝑣
+3 
+= 2, which encodes our goal. Equality saturation is used to determine this—our
+analysis can prove that 𝑙
+7 
+is unreachable by using rewriting to find a contradiction at 𝑙
+7
+. Our analysis
+can also determine that 𝑥 is 10 after exiting the loop, through the use of the interval domain in
+e-class analysis (notice that 𝜎
+# 
+(𝑙
+10
+)(𝑥) = 𝑣
+4 
+and 𝜙 (𝑙
+10
+) contains 𝑣
+4 
+= 10). This analysis requires
+recording flow-sensitive analysis information (inside the loop 𝑥 is less than 10, shown by 𝜙 (𝑙
+4
+)
+containing 𝑣
+4 
+∈ [1, 9], and after the loop 𝑥 is at least 10, shown by 𝜙 (𝑙
+10
+) containing 𝑣
+4 
+∈ [10, 10].).
+3.1 A Simple Imperative Language
+A program consists of a flow graph between states (S), identified by locations (L). These states
+refer to program expressions (E) over program variables (X).
+Definition 3.1 (Imperative Programs). A program consists of a finite set L of locations and a
+function 𝑔 ∈ L → S from location to state, where:
+• C is the set of concrete values.
+• X is the set of program variables.
+• 𝑒 ∈ E ≜ 𝑥 | 𝑓 (𝑒
+𝑘 
+) for all 𝑥 ∈ X and 𝑘-ary function symbols 𝑓 .
+• S ≜ Entry | Assign(𝑙, 𝑥, 𝑒) | Guard(𝑙, 𝑐, 𝑒) | Join(𝑙, 𝑙
+′
+) 
+for all 𝑥 ∈ X, 𝑒 ∈ E, 𝑐 ∈ C, 𝑙, 𝑙
+′ 
+∈ L. The set
+of states in a program is the image of 𝑔 (only these states matter in Theorem 3.2).
+• There is a distinguished 𝑙
+0 
+∈ L where ∀𝑙 ∈ L, 𝑙 = 𝑙
+0 
+⇐⇒ 𝑔(𝑙) = Entry.
+• 𝑔 forms a flow-graph—there is a path from 𝑙
+0 
+to every location.
+In our examples (such as Figure 1c), we replace Assign and Guard states with more readable
+syntax and we elide location arguments, since these are inferrable from the edges of the graph.
+Definition 3.2 (Concrete Semantics). The transition semantics of a program are given by:
+• Σ ≜ X → C is the set of stores—a store maps each program variable to a concrete value.
+
+Equality Saturation as an Abstract Interpretation 5
+1 let x = 1, y = 2;
+2 while x < 10 {
+3 x = x + 1;
+4 // Always false
+5 if y * x != x + x {
+6 y = 3;
+7 }
+8 }
+(a) A simple imperative program.
+𝑥
+0
+0
+𝑦
+0
+1
+𝑦
+3
+5 
+𝑥
+3
+4 
+10
+6
+2
+3
+1
+2
+<
+7 
+True
+8
+False
+13
++
+9
+∗
+10 
++
+11
+≠
+12
+𝑦
+9
+15
+𝑥
+9
+14
+𝑙
+3
+𝑙
+8
+𝑙
+8
+𝑙
+10
+𝑙
+4
+𝑙
+9
+𝑙
+9
+𝑙
+9
+(b) Versioned e-graph built by our analysis. Blue super-
+scripts match each e-node to a symbolic value and
+dashed edges are equalities labeled by the most domi-
+nating location they were found in.
+Entry 
+𝑙
+0
+𝑥 := 1 
+𝑙
+1
+𝑦 := 2 
+𝑙
+2
+Join 
+𝑙
+3
+Guard 𝑥 < 10 
+𝑙
+4
+𝑥 := 𝑥 + 1 
+𝑙
+5
+Guard 𝑦 ∗ 𝑥 ≠ 𝑥 + 𝑥 
+𝑙
+6
+𝑦 := 3 
+𝑙
+7
+Guard not 𝑦 ∗ 𝑥 ≠ 𝑥 + 𝑥 
+𝑙
+8
+Join 
+𝑙
+9
+Guard not 𝑥 < 10 
+𝑙
+10
+(c) The same program as Figure 1a, shown as a control
+flow graph (using more readable syntax).
+𝑙 𝜎
+# 
+(𝑙) 𝜙 (𝑙), as a conjunction separated by space for clarity
+𝑙
+0 
+[𝑥 ↦ → 𝑣
+0
+, 𝑦 ↦ → 𝑣
+1
+] 𝑣
+0 
+= 𝑥
+0 
+𝑣
+1 
+= 𝑦
+0
+𝑙
+1 
+𝜎
+# 
+(𝑙
+0
+) [𝑥 ↦ → 𝑣
+2
+] 𝜙 (𝑙
+0
+) 𝑣
+2 
+= 1 𝑣
+2 
+∈ [1, 1]
+𝑙
+2 
+𝜎
+# 
+(𝑙
+1
+) [𝑦 ↦ → 𝑣
+3
+] 𝜙 (𝑙
+1
+) 𝑣
+3 
+= 2 𝑣
+3 
+∈ [2, 2]
+𝑙
+3 
+[𝑥 ↦ → 𝑣
+4
+, 𝑦 ↦ → 𝑣
+5
+] 𝜙 (𝑙
+2
+) 𝑣
+4 
+= 𝑥
+3 
+𝑣
+5 
+= 𝑦
+3 
+𝑣
+3 
+= 𝑣
+5 
+𝑣
+5 
+∈ [2, 2] 𝑣
+4 
+∈ [1, 10]
+𝑙
+4 
+𝜎
+# 
+(𝑙
+3
+) 𝜙 (𝑙
+3
+) 𝑣
+6 
+= 10 𝑣
+7 
+= (𝑣
+4 
+< 𝑣
+6
+) 𝑣
+8 
+= True 𝑣
+7 
+= 𝑣
+8
+𝑣
+4 
+∈ [1, 9] 𝑣
+6 
+∈ [10, 10]
+𝑙
+5 
+𝜎
+# 
+(𝑙
+4
+) [𝑥 ↦ → 𝑣
+9
+] 𝜙 (𝑙
+4
+) 𝑣
+9 
+= 𝑣
+4 
++ 𝑣
+2 
+𝑣
+9 
+∈ [2, 10]
+𝑙
+6
+, 𝑙
+7 
+𝑠
+# 
+(𝑙
+6
+) = 𝑠
+# 
+(𝑙
+7
+) = ⊥
+𝑙
+8 
+𝜎
+# 
+(𝑙
+5
+) 𝜙 (𝑙
+5
+) 𝑣
+10 
+= 𝑣
+5 
+∗ 𝑣
+9 
+𝑣
+11 
+= 𝑣
+9 
++ 𝑣
+9 
+𝑣
+12 
+= (𝑣
+10 
+≠ 𝑣
+11
+) 𝑣
+13 
+= False
+𝑣
+12 
+= 𝑣
+13 
+𝑣
+10 
+= 𝑣
+11 
+𝑣
+10 
+∈ [4, 20] 𝑣
+11 
+∈ [4, 20]
+𝑙
+9 
+[𝑥 ↦ → 𝑣
+14
+, 𝑦 ↦ → 𝑣
+15
+] 𝜙 (𝑙
+8
+) 𝑣
+14 
+= 𝑥
+9 
+𝑣
+15 
+= 𝑦
+9 
+𝑣
+9 
+= 𝑣
+14 
+𝑣
+5 
+= 𝑣
+15
+𝑣
+14 
+∈ [2, 10] 𝑣
+15 
+∈ [2, 2] 𝑣
+3 
+= 𝑣
+15
+𝑙
+10 
+𝜎
+# 
+(𝑙
+3
+) 𝜙 (𝑙
+3
+) 𝑣
+6 
+= 10 𝑣
+7 
+= (𝑣
+4 
+< 𝑣
+6
+) 𝑣
+13 
+= False 𝑣
+7 
+= 𝑣
+13
+𝑣
+4 
+∈ [10, 10] 𝑣
+6 
+∈ [10, 10] 𝑣
+4 
+= 𝑣
+6
+(d) 𝑠
+# 
+is the flow-sensitive analysis and (𝜎
+# 
+(𝑙), 𝜙 (𝑙)) ≜ 𝑠
+# 
+(𝑙) (when 𝑠
+# 
+(𝑙) ≠ ⊥), using rewrites 2 ∗ 𝑣 → 𝑣 + 𝑣
+and 𝑣 ≠ 𝑣 → False, and interval e-class analysis. The shaded constraints, and 𝑠
+# 
+(𝑙
+6
+), are direct results from
+the local decreasing iteration of equality saturation.
+Fig. 1. Equality saturation as an analysis on a running example. Blue subscripts indicate symbolic values and
+red subscripts indicate locations.
+
+6 Russel Arbore, Alvin Cheung, and Max Willsey
+𝑙 ∈ L (locations) 𝑐 ∈ C (concrete values) 𝑥 ∈ X (program variables) 𝑔(𝑙) ∈ S (states)
+𝑒 ∈ E (expressions) 𝜎 ∈ Σ (stores) F ∈ P (L × Σ) → P (L × Σ) (concrete transfer function)
+𝑣 ∈ V (symbolic values) 𝜙 ∈ Φ (constraints) Γ ∈ Γ (structures) (𝜎
+#
+, 𝜙) ∈ Σ
+# 
+(CSV domain)
+𝑥
+𝑙 
+∈ X
+# 
+(symbolic variables) 𝑠
+# 
+∈ (L → Σ
+#
+⊥
+) (flow-sensitive CSV domain)
+𝛼 ∈ A (e-class analysis domain) E
+# 
+∈ Φ → Φ
+⊥ 
+(equality saturation)
+𝛾
+Σ
+# 
+∈ Σ
+# 
+→ P (Σ) (concretize CSV) 𝛾 ∈ L → Σ
+#
+⊥ 
+→ P (L × Σ) (concretize flow-sensitive CSV)
+F 
+#
+, F 
+#
+E
+# 
+∈ (L → Σ
+#
+⊥
+) → (L → Σ
+#
+⊥
+) (abstract transfer functions)
+Fig. 2. Glossary of imperative language (top) and CSV domain (bottom).
+• J·K ∈ E → Σ → C 
+evaluates an expression, given a store, to a value, where J𝑥K(𝜎) = 𝜎 (𝑥) and
+J𝑓 (𝑒
+1
+, . . . , 𝑒
+𝑘 
+)K(𝜎) = 𝑓 (J𝑒
+1
+K(𝜎), . . . , J𝑒
+𝑘 
+K(𝜎)) (assuming 𝑓 ∈ C
+𝑘 
+→ C).
+• ↣ ∈ (L × Σ) × (L × Σ) is the transition relation between pairs of locations and stores, where:
+– If 𝑔(𝑙) = Assign(𝑙
+′
+, 𝑥, 𝑒), then ∀𝜎 ∈ Σ, (𝑙
+′
+, 𝜎) ↣ (𝑙, 𝜎 [𝑥 ↦ → J𝑒K(𝜎)])
+– If 𝑔(𝑙) = Guard(𝑙
+′
+, 𝑐, 𝑒), then ∀𝜎 ∈ Σ, J𝑒K(𝜎) = 𝑐 =⇒ (𝑙
+′
+, 𝜎) ↣ (𝑙, 𝜎)
+– If 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+), then ∀𝜎 ∈ Σ, (𝑙
+′
+, 𝜎) ↣ (𝑙, 𝜎) ∧ (𝑙
+′′
+, 𝜎) ↣ (𝑙, 𝜎)
+• 
+The set of reachable states is the least fixpoint of F (𝑆) ≜ ({𝑙
+0 
+} × Σ) ∪ {𝑠
+′ 
+|∃𝑠 ∈ 𝑆, 𝑠 ↣ 𝑠
+′ 
+}. Note
+that this is the same as the transitive closure of ↣ starting from all states at 𝑙
+0
+.
+Example 3.3. In Figure 1c, (𝑙
+3
+, [𝑥 ↦ → 1, 𝑦 ↦ → 2]) and (𝑙
+10
+, [𝑥 ↦ → 10, 𝑦 ↦ → 2]) are reachable states,
+while no reachable state has location 𝑙
+6 
+nor contains the mapping 𝑦 ↦ → 3.
+3.2 Equality Constraints over Symbolic Values
+Our abstract domain records (sometimes relational) information about program variables with
+constraints on symbolic values. Symbolic values, written V, have no particular internal structure
+except for that they can always be freshly minted. We use constraints over V, written Φ, to constrain
+the concrete values that symbolic values can simultaneously evaluate to.
+Definition 3.4 (Symbolic Values and Their Equality Constraints). We define:
+• V is the set of symbolic values.
+• 𝜙 ∈ Φ ≜ ⊤ | 𝑣 = 𝑣
+′ 
+| 𝑣 = 𝑓 (𝑣
+𝑘 
+) | 𝜙
+1 
+∧ 𝜙
+2 
+for all 𝑣, 𝑣
+′ 
+∈ V, 𝑣
+𝑘 
+∈ V
+𝑘 
+, and 𝑘-ary function symbols 𝑓 .
+• 
+A structure Γ ∈ Γ ≜ V → C is a model of 𝜙 ∈ Φ (written Γ ⊨ 𝜙) if it satisfies all of the equalities
+in 𝜙, given interpretations for all function symbols.
+Example 3.5. 𝑣
+0 
+= 𝑣
+1 
+∧𝑣
+1 
+= 1 has the model [𝑣
+0 
+↦
+ 
+→ 1, 𝑣
+1 
+↦
+ 
+→ 1] (1 is a 0-ary function symbol whose
+interpretation is 1 ∈ C). For C ≜ Z and the usual +, 𝑣
+0 
+= 𝑣
+1 
+∧ 𝑣
+0 
+= 𝑣
+1 
++ 𝑣
+2 
+∧ 𝑣
+2 
+= 1 has no model. A
+constraint like ℎ(𝑣
+0
+) = 𝑓 (𝑔(𝑣
+1
+)) can be represented as 𝑣
+2 
+= ℎ(𝑣
+0
+) ∧ 𝑣
+3 
+= 𝑔(𝑣
+1
+) ∧ 𝑣
+4 
+= 𝑓 (𝑣
+3
+) ∧ 𝑣
+2 
+= 𝑣
+4
+.
+For 𝜙
+1
+, 𝜙
+2 
+∈ Φ, we say that 𝜙
+1 
+⊨ 𝜙
+2 
+when all models of 𝜙
+1 
+are also models of 𝜙
+2 
+and we say
+𝜙
+1 
+⊢ 𝜙
+2 
+when all constraints in 𝜙
+2 
+are also constraints in 𝜙
+1
+. Reflexivity is always derivable
+(∀𝜙 ∈ Φ, 𝑣 ∈ V, 𝜙 ⊢ 𝑣 = 𝑣). When adding constraints of the form 𝑣 = 𝑓 (𝑣
+𝑘 
+), we assume that the
+name of the symbolic value 𝑣 is uniquely determined by the function symbol and the input symbolic
+values. In practice, this is implemented using hash-consing. This is a necessary assumption for our
+
+Equality Saturation as an Abstract Interpretation 7
+analysis to terminate. When we mint a symbolic value based on a function symbol and its input
+symbolic values, we call that symbolic value “determined”.
+In Subsection 3.3, we need to convert program expressions into sets of symbolic constraints.
+Definition 3.6 (Substitution). We define a function subst ∈ E → (X → V) → V × Φ, where:
+• For 𝑥 ∈ X, subst(𝑥)(𝜎
+#
+) ≜ (𝜎
+# 
+(𝑥), ⊤).
+• For 𝑓 (𝑒
+1
+, . . . , 𝑒
+𝑘 
+) ∈ E, let 𝑣
+𝑖
+, 𝜙
+𝑖 
+= subst(𝑒
+𝑖 
+)(𝜎
+#
+) and 𝜙 = 
+Ó
+𝑖 
+𝜙
+𝑖 
+, then subst(𝑓 (𝑒
+1
+, . . . , 𝑒
+𝑘 
+))(𝜎
+#
+) ≜
+(𝑣, 𝜙 ∧ 𝑣 = 𝑓 (𝑣
+1
+, . . . , 𝑣
+𝑘 
+)) where 𝑣 is a determined symbolic value.
+We also refer to the join of two conjunctions of constraints. For 𝜙
+1
+, 𝜙
+2
+, 𝜙
+3 
+∈ Φ, 𝜙
+3 
+is a join of
+𝜙
+1 
+and 𝜙
+2 
+(written 𝜙
+1 
+⊔ 𝜙
+2 
+⊨ 𝜙
+3
+) when 𝜙
+1 
+⊨ 𝜙
+3 
+and 𝜙
+2 
+⊨ 𝜙
+3
+. We refer to over-approximations of
+the join, rather than the join itself, since the join of two formulas of equalities of uninterpreted
+functions cannot always be finitely represented [36]. In particular, we use the ⊔
+′ 
+operator to compute
+the most precise constraint that is derivable from both joined constraints (that is, 𝜙
+1 
+⊢ 𝜙
+1 
+⊔
+′ 
+𝜙
+2
+and 𝜙
+2 
+⊢ 𝜙
+1 
+⊔
+′ 
+𝜙
+2
+). The result of ⊔
+′ 
+is always finite, since it is effectively the intersection of
+two conjunctions of constraints. Note that a subset of a conjunction of constraints is an over-
+approximation of the conjunction, because it admits a superset of models.
+3.3 The Constrained Symbolic Values Domain
+We define the CSV domain (written Σ
+#
+), which abstracts a concrete store, by 1) mapping each
+concrete variable to a symbolic value and 2) constraining the models of the symbolic values via
+equality constraints. Different program variables are related by the constraints that restrict the
+models of the symbolic values. The flow-sensitive CSV domain is 𝑠
+# 
+∈ L → Σ
+#
+⊥
+, where Σ
+#
+⊥ 
+≜
+Σ
+# 
+∪ {⊥}
+—if a location maps to ⊥, then the location is unreachable. Note that we will often instead
+write 𝜎
+# 
+(𝑙) and 𝜙 (𝑙) where (𝜎
+# 
+(𝑙), 𝜙 (𝑙)) ≜ 𝑠
+# 
+(𝑙) (when 𝑠
+# 
+(𝑙) ≠ ⊥).
+Definition 3.7 (The CSV Domain). Our primary domain consists of:
+• Σ
+# 
+≜ (X → V) × Φ, and for (𝜎
+#
+, 𝜙) ∈ Σ
+#
+, we assume that every symbolic value in the image of
+𝜎
+# 
+is determined in 𝜙. 𝜎
+# 
+is called the variable mapping and 𝜙 is called the constraint.
+• Σ
+# 
+and Σ are related by 𝛾
+Σ
+# 
+∈ Σ
+# 
+→ P (Σ)
+, where 𝛾
+Σ
+# 
+(𝜎
+#
+, 𝜙) ≜ {Γ ◦ 𝜎
+# 
+| Γ ∈ Γ, Γ ⊨ 𝜙 }
+, which
+constructs concrete stores by composing the variable mapping and the models of the constraint.
+• 𝑠
+# 
+∈ L → Σ
+#
+⊥ 
+is the flow-sensitive CSV domain.
+• L → Σ
+#
+⊥ 
+and P (L × Σ) are related by 𝛾 ∈ (L → Σ
+#
+⊥
+) → P (L × Σ), where:
+𝛾 (𝑠
+#
+) ≜
+Ø
+𝑙 ∈L
+{(𝑙, 𝜎) | 𝑠
+# 
+(𝑙) ≠ ⊥ ∧ 𝜎 ∈ 𝛾
+Σ
+#
+⊥ 
+(𝑠
+# 
+(𝑙))}
+𝛾
+Σ
+# 
+uses the models of the constraints in an abstract store to generate concrete stores. Specifically,
+since 𝜎
+# 
+is a map from program variables to symbolic values and a model is a map from symbolic
+values to concrete values, 𝛾
+Σ
+# 
+simply composes the two to get a concrete store, which is a map from
+program variables to concrete values. 𝛾
+Σ
+# 
+generates such a concrete store from each model of the
+constraints. 𝛾 transforms the flow-sensitive abstraction into a set of reachable states by using 𝛾
+Σ
+# 
+at
+individual locations, except that there are no states at a location when 𝑠
+# 
+(𝑙) = ⊥.
+Example 3.8. In Figure 1d, all models of 𝜙 (𝑙
+10
+) map 𝑣
+5 
+to 2 and 𝜎
+# 
+(𝑙
+10
+) maps 𝑦 to 𝑣
+5
+, so all states
+in 𝛾 (𝑠
+#
+) at 𝑙
+10 
+map 𝑦 to 2. 𝑠
+# 
+(𝑙
+6
+) = 𝑠
+# 
+(𝑙
+7
+) = ⊥, so 𝛾 (𝑠
+#
+) contains no states at 𝑙
+6 
+or 𝑙
+7
+.
+These constraints allow us to encode similar information as symbolic expression analysis [40].
+If we want to encode that a symbolic value is an expression, we add a constraint equating the
+symbolic value with the root function of the expression applied to symbolic values representing
+
+8 Russel Arbore, Alvin Cheung, and Max Willsey
+sub-expressions. This intuition is captured precisely in Theorem 3.6. However, our domain can also
+represent that two symbolic values are equal, even when they correspond to different expressions.
+The analysis operations consist of abstractions of the Entry, Assign, Guard, and Join states
+(Entry
+#
+, Assign
+#
+, Guard
+#
+, and Join
+#
+) and a function F 
+# 
+that iterates the flow-sensitive abstraction.
+Definition 3.9 (Entry
+#
+, Assign
+#
+, Guard
+#
+, and Join
+#
+). Entry
+# 
+∈ Σ
+#
+, Assign
+# 
+∈ Σ
+#
+⊥ 
+× X × E → Σ
+#
+⊥
+,
+Guard
+# 
+∈ Σ
+#
+⊥ 
+× C × E → Σ
+#
+⊥
+, and Join
+# 
+∈ L × Σ
+#
+⊥ 
+× Σ
+#
+⊥ 
+→ Σ
+#
+⊥ 
+where:
+Entry
+# 
+≜ ([𝑥 ∈ X ↦ → 𝑣
+𝑥 
+],
+Û
+𝑥 ∈X
+𝑣
+𝑥 
+= 𝑥
+0
+) where 𝑣
+𝑥 
+is determined
+Assign
+# 
+(𝑠
+#
+, 𝑥, 𝑒) ≜
+(
+let 𝑣, 𝜙
+′ 
+= subst(𝑒)(𝜎
+#
+) in (𝜎
+# 
+[𝑥 ↦ → 𝑣], 𝜙 ∧ 𝜙
+′
+) 𝑠
+# 
+= (𝜎
+#
+, 𝜙)
+⊥ 𝑠
+# 
+= ⊥
+Guard
+# 
+(𝑠
+#
+, 𝑐, 𝑒) ≜
+(
+let 𝑣, 𝜙
+′ 
+= subst(𝑒)(𝜎
+#
+) in (𝜎
+#
+, 𝜙 ∧ 𝜙
+′ 
+∧ 𝑣
+𝑐 
+= 𝑐 ∧ 𝑣 = 𝑣
+𝑐 
+) 𝑠
+# 
+= (𝜎
+#
+, 𝜙)
+⊥ 𝑠
+# 
+= ⊥
+where 𝑣
+𝑐 
+is determined
+Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) ≜
+
+
+
+
+
+
+
+
+
+
+
+
+(𝜎, (𝜙
+1 
+⊔
+′ 
+𝜙
+2
+) ∧ 
+Ó
+𝑥 ∈X 
+𝑣
+𝑥 
+= 𝑥
+𝑙 
+∧ 𝜓 ) 𝑠
+#
+1 
+= (𝜎
+#
+1 
+, 𝜙
+1
+) ∧ 𝑠
+#
+2 
+= (𝜎
+#
+2 
+, 𝜙
+2
+)
+(𝜎, 𝜙
+1 
+∧ 
+Ó
+𝑥 ∈X 
+𝑣
+𝑥 
+= 𝑥
+𝑙 
+∧ 𝜓 ) 𝑠
+#
+1 
+= (𝜎
+#
+1 
+, 𝜙
+1
+) ∧ 𝑠
+#
+2 
+= ⊥
+(𝜎, 𝜙
+2 
+∧ 
+Ó
+𝑥 ∈X 
+𝑣
+𝑥 
+= 𝑥
+𝑙 
+∧ 𝜓 ) 𝑠
+#
+1 
+= ⊥ ∧ 𝑠
+#
+2 
+= (𝜎
+#
+2 
+, 𝜙
+2
+)
+⊥ 𝑠
+#
+1 
+= ⊥ ∧ 𝑠
+#
+2 
+= ⊥
+where 𝑣
+𝑥 
+is determined, 𝜎 ≜ [𝑥 ∈ X ↦ → 𝑣
+𝑥 
+], and
+𝜓 ≜
+Û
+{𝑣
+𝑥 
+= 𝑣
+′ 
+| 𝑥 ∈ X, 𝑣
+′ 
+∈ V, (𝑠
+#
+1 
+= ⊥ ∨ 𝜙
+1 
+⊢ 𝜎
+#
+1 
+(𝑥) = 𝑣
+′
+) ∧ (𝑠
+#
+2 
+= ⊥ ∨ 𝜙
+2 
+⊢ 𝜎
+#
+2 
+(𝑥) = 𝑣
+′
+)} ∧
+Û
+{𝑣
+𝑥 
+= 𝑣
+𝑦 
+| 𝑥, 𝑦 ∈ X, (𝑠
+#
+1 
+= ⊥ ∨ 𝜙
+1 
+⊢ 𝜎
+#
+1 
+(𝑥) = 𝜎
+#
+1 
+(𝑦)) ∧ (𝑠
+#
+2 
+= ⊥ ∨ 𝜙
+2 
+⊢ 𝜎
+#
+2 
+(𝑥) = 𝜎
+#
+2 
+(𝑦))}
+Assign
+# 
+assigns to a program variable an expression substituted with the preceding abstract store.
+The created symbolic value is constrained by subst. Guard
+# 
+evaluates the condition and adds the
+constraint that the created symbolic value is equal to the expected value, because in all reachable
+states at the guard’s location the condition must evaluate to the expected value. It is possible for
+the constraint after a guard to have no model due to that location being unreachable.
+Entry
+# 
+and Join
+# 
+are trickier to define. On entry, what function symbol can variables map to (in
+our concrete semantics, variables may start with any value)? At a join point, when a variable maps
+to two different symbolic values in the preceding abstract stores, what symbolic value should it map
+to in the joined abstract store? We solve both problems using a technique from symbolic expression
+analysis, which is to deterministically create symbolic variables (written X
+#
+) that represent the
+values of program variables at join points [40]. Symbolic variables are interpreted as producing
+any value from C, but they are otherwise ordinary 0-ary function symbols.
+We name symbolic variables with program variables and locations (X
+# 
+≜ X × L, and we write
+𝑥
+𝑙 
+instead of (𝑥, 𝑙)). Entry
+# 
+maps each program variable to a symbolic variable at 𝑙
+0
+—each created
+symbolic variable is different, and symbolic variables can evaluate to any value from C, so this
+captures that program variables may start with any assignment on program entry. Join
+# 
+maps
+each program variable to a symbolic value determined by a symbolic variable. The auxiliary 𝜓
+equates the symbolic value for a variable 𝑥 with 1) any symbolic value that 𝑥 is equal to in both
+preceding abstract stores and 2) any symbolic value for another variable 𝑦 if 𝑥 and 𝑦 map to equal
+symbolic values in both preceding abstract stores. Join
+# 
+must take in a location to name the created
+symbolic variables, allowing the analysis to terminate [40]. A difference in our domain is that
+we unconditionally create a symbolic variable per program variable, as long as the join state is
+
+Equality Saturation as an Abstract Interpretation 9
+reachable. This simplifies the definition of Join
+#
+, enables some of our proofs (see Appendix B), and
+does not harm precision (adding constraints cannot grow the set of models).
+The main transfer function is F 
+#
+, which iterates the flow-sensitive abstraction by simultaneously
+applying the appropriate transfer function at each location to compute new abstract stores.
+Definition 3.10 (Flow-Sensitive Transfer Function). The transfer function for L → Σ
+#
+⊥ 
+is:
+F 
+# 
+(𝑠
+#
+)(𝑙) ≜
+
+
+
+
+
+
+
+
+
+
+
+
+Entry
+# 
+𝑔(𝑙) = Entry
+Assign
+# 
+(𝑠
+# 
+(𝑙
+′
+), 𝑥, 𝑒) 𝑔(𝑙) = Assign(𝑙
+′
+, 𝑥, 𝑒)
+Guard
+# 
+(𝑠
+# 
+(𝑙
+′
+), 𝑐, 𝑒) 𝑔(𝑙) = Guard(𝑙
+′
+, 𝑐, 𝑒)
+Join
+# 
+(𝑙, 𝑠
+# 
+(𝑙
+′
+), 𝑠
+# 
+(𝑙
+′′
+)) 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+)
+Example 3.11. In Figure 1c and Figure 1d, we have:
+• 𝑔(𝑙
+0
+) = Entry, so 𝜙 (𝑙
+0
+) is 𝑣
+0 
+= 𝑥
+0 
+∧ 𝑣
+1 
+= 𝑦
+0 
+and 𝜎
+# 
+(𝑙
+0
+) is [𝑥 ↦ → 𝑣
+0
+, 𝑦 ↦ → 𝑣
+1
+].
+• 𝑔(𝑙
+5
+) = Assign(𝑙
+4
+, 𝑥, 𝑥 + 1), so 𝜙 (𝑙
+5
+) contains 𝜙 (𝑙
+4
+) and 𝑣
+9 
+= 𝑣
+4 
++ 𝑣
+2
+, and 𝜎
+# 
+(𝑙
+5
+) maps 𝑥 to 𝑣
+9
+.
+• 𝑔(𝑙
+4
+) = Guard(𝑙
+3
+, True, 𝑥 < 
+10), so 𝜙 (𝑙
+4
+) contains 𝜙 (𝑙
+3
+) as well as 𝑣
+6 
+= 10 and 𝑣
+7 
+= 𝑣
+4 
+< 𝑣
+6 
+from
+the call to subst and 𝑣
+8 
+= True and 𝑣
+7 
+= 𝑣
+8 
+to constrain the condition.
+• 𝑔(𝑙
+3
+) = Join(𝑙
+2
+, 𝑙
+9
+)), so 𝜙 (𝑙
+3
+) contains 𝑣
+4 
+= 𝑥
+3 
+and 𝑣
+5 
+= 𝑦
+3
+—since 𝜎
+# 
+(𝑙
+2
+)(𝑦) = 𝑣
+3
+, 𝜎
+# 
+(𝑙
+9
+)(𝑦) = 𝑣
+15
+,
+and 𝜙 (𝑙
+9
+) contains 𝑣
+3 
+= 𝑣
+15
+, 𝜙 (𝑙
+3
+) also contains 𝑣
+3 
+= 𝑣
+5
+.
+3.4 Equality Saturation as a Local Decreasing Iteration
+The analysis described above is not particularly interesting (at least when compared with symbolic
+expression analysis) without a mechanism for local reasoning about symbolic values. For example,
+while guard conditions are technically incorporated into the analysis, they are not used to, for
+example, prove that certain locations are unreachable. We propose to incorporate a local decreasing
+iteration to enhance the analysis [34]. In particular, we argue that the appropriate local decreasing
+iteration for our analysis corresponds to equality saturation.
+Example 3.12. Consider 𝜙 ≜ 𝑣
+1 
+= 𝑣
+2 
+> 𝑣
+2 
+∧ 𝑣
+1 
+= True. After applying the rule 𝑣 > 𝑣 → False, we
+see that 𝑣
+1 
+is constrained to be equal to True and False simultaneously, so there is no model for 𝜙.
+An abstract store containing 𝜙 can be refined to ⊥.
+Example 3.13. Consider 𝑙
+6 
+in Figure 1c—when interpreting 𝑔(𝑙
+6
+), we generate the constraint
+𝑣
+10 
+= 𝑣
+3 
+∗𝑣
+9 
+∧𝑣
+11 
+= 𝑣
+9 
++𝑣
+9 
+∧𝑣
+12 
+= (𝑣
+10 
+≠ 𝑣
+11
+) ∧𝑣
+8 
+= True ∧𝑣
+8 
+= 𝑣
+12
+. By the rewrite 2 ∗𝑣 → 𝑣 +𝑣, we
+can discover 𝑣
+10 
+= 𝑣
+11
+, and by the rewrite 𝑣 ≠ 𝑣 → False, we can discover 𝑣
+13 
+= False and 𝑣
+12 
+= 𝑣
+13
+.
+This constrains 𝑣
+12 
+to be both True and False, so there is no model and we can refine 𝑠
+# 
+(𝑙
+6
+) to ⊥.
+We do not define a function that implements equality saturation (this definition depends on
+what rewrite rules are used). Instead, we describe what properties such a function should have.
+Definition 3.14 (Equality Saturation Iteration). A function E
+# 
+∈ Φ → Φ
+⊥ 
+is an equality saturation
+iteration function if:
+(1) E
+# 
+refines conjunctions of constraints, or ∀𝜙 ∈ Φ, E
+# 
+(𝜙) ⊢ 𝜙 (where ∀𝜙 ∈ Φ, ⊥ ⊢ 𝜙).
+(2) E
+# 
+is monotonic, or ∀𝜙
+1
+, 𝜙
+2 
+∈ Φ, 𝜙
+1 
+⊢ 𝜙
+2 
+=⇒ E
+# 
+(𝜙
+1
+) ⊢ E
+# 
+(𝜙
+2
+) (where ⊥ ⊢ ⊥).
+(3) E
+# 
+preserves models, or ∀𝜙 ∈ Φ, Γ ∈ Γ, Γ ⊨ 𝜙 ⇐⇒ Γ ⊨ E
+# 
+(𝜙) (where ∀Γ ∈ Γ, Γ̸ ⊨ ⊥).
+(4) E
+# 
+does not create symbolic variables, or for all 𝜙 ∈ Φ, if E
+# 
+(𝜙) contains an equation of the
+form 𝑣 = 𝑥
+𝑙 
+, then 𝜙 also contains this equation. Note that E
+# 
+may create new symbolic values.
+Note that E
+# 
+operates on constraints directly and does not depend on program structure from 𝑔,
+locations from L → Σ
+#
+⊥
+, or variable mappings from an abstract store. This is by design—equality
+
+10 Russel Arbore, Alvin Cheung, and Max Willsey
+saturation is adept at reasoning about terms (which in Φ are represented by equalities between
+symbolic values) [65, 70], but struggles to reason about unstructured control flow directly. The first
+three properties of E
+# 
+are standard for local decreasing iterations [34] and for equality saturation
+[77]—E
+# 
+should make the abstraction more precise, should be monotonic, and should preserve the
+concretization (which is achieved by preserving the models of the constraints). The fourth property
+is needed for soundness, though the reason is a bit technical (see Appendix A). Intuitively, this
+property is acceptable because equality saturation should treat symbolic variables like opaque,
+uninterpreted values. Notably, no property of E
+# 
+requires repeated applications to reach a fixpoint—
+in general, equality saturation does not saturate [64]. Thus, we must settle for an implementation of
+E
+# 
+that is incomplete (E
+# 
+can model a fixed number of iterations of equality saturation internally).
+Definition 3.15 (F 
+#
+E
+# 
+). We can refine the analysis transfer function to apply E
+# 
+at each step:
+F 
+#
+E
+# 
+(𝑠
+#
+)(𝑙) ≜
+(
+let 𝜎
+#
+, 𝜙 = F 
+# 
+(𝑠
+#
+)(𝑙) in (𝜎
+#
+, E
+# 
+(𝜙)) 𝑠
+# 
+(𝑙) ≠ ⊥ ∧ E
+# 
+(𝜙) ≠ ⊥
+⊥ otherwise
+3.5 Combination with Other Abstract Domains via E-Class Analysis
+Abstract domains are often combined [16, 17, 20, 34, 35], since results in one domain may be useful to
+refine results in another. Combining domains in a single abstract interpretation is more precise than
+running analyses separately [15], so this capability is desirable. Indeed, since the flow-sensitive CSV
+domain is a standard flow-sensitive abstraction of each program variable, it can be combined with
+other domains that analyze each variable at each program point via a reduced product. However, we
+advocate instead to incorporate domains over symbolic values—this corresponds to e-class analysis,
+a previously proposed framework for analyzing e-graphs [21, 70], and the logical product operator
+[35]. Prior work shows that for non-relational numerical analyses, analyzing symbolic values (in
+the context of symbolic expression analysis) is more precise than an analysis over variables [42].
+To model e-class analysis, we introduce analysis constraints over symbolic values.
+Definition 3.16 (E-Class Analysis). We add analysis constraints as:
+• A 
+is the e-class analysis domain and is a complete lattice related to C by 𝛾
+A 
+∈ A → P (C) where
+∀𝛼
+1
+, 𝛼
+2 
+∈ A, 𝛾
+A 
+(𝛼
+1
+) ∩ 𝛾
+A 
+(𝛼
+2
+) ⊆ 𝛾
+A 
+(𝛼
+1 
+⊓ 𝛼
+2
+) ∧ 𝛾
+A 
+(𝛼
+1
+) ∪ 𝛾
+A 
+(𝛼
+2
+) ⊆ 𝛾
+A 
+(𝛼
+1 
+⊔ 𝛼
+2
+) (join and meet in
+the e-class analysis domain over-approximate union and intersection in the concrete domain).
+• 𝜙 ∈ Φ ≜ ⊤ | 𝑣 = 𝑣
+′ 
+| 𝑣 = 𝑓 (𝑣
+𝑘 
+) | 𝑣 ∈ 𝛼 | 𝜙
+1 
+∧ 𝜙
+2 
+for all 𝑣, 𝑣
+′ 
+∈ V, 𝑣
+𝑘 
+∈ V
+𝑘 
+, 𝑘-ary function symbols
+𝑓 , and 𝛼 ∈ A.
+• A structure Γ satisfies a constraint 𝑣 ∈ 𝛼 when Γ(𝑣) ∈ 𝛾
+A 
+(𝛼).
+• If 𝜙 ⊢ 𝑣 ∈ 𝛼
+1 
+and 𝛼
+1 
+⊑ 𝛼
+2
+, then 𝜙 ⊢ 𝑣 ∈ 𝛼
+2
+.
+E-class analysis constraints restrict the models of symbolic values to be within the concretizations
+of the values from A. For example, in the interval domain, the constraint 𝑣
+0 
+∈ [0, 10] constrains
+the models of 𝑣
+0 
+to be at least 0 and at most 10. Weakening an analysis constraint is always sound
+(since 𝛾
+A 
+is monotonic), just like forgetting a constraint is always sound.
+Example 3.17. Consider A to be the parity lattice and 𝜙 ≜ 𝑣
+1 
+= 0 ∧ 𝑣
+2 
+= 2 ∧ 𝑣
+3 
+= 𝑣
+4
+%𝑣
+2 
+∧ 𝑣
+5 
+=
+(𝑣
+3 
+== 𝑣
+1
+) ∧ 𝑣
+5 
+= True ∧ 𝑣
+6 
+= 
+3 ∧ 𝑣
+7 
+= 𝑣
+6 
+∗ 𝑣
+4
+. Through backwards reasoning, we can use the fact
+that the test 𝑣
+4
+%2 == 0 is true to determine that 𝑣
+4 
+is even. Then, through forwards reasoning, we
+can determine that 3 ∗ 𝑣
+4 
+is even. Thus, the refined 𝜙 includes 𝑣
+4 
+∈ Even and 𝑣
+7 
+∈ Even.
+Example 3.18. In Figure 1d, A is the interval lattice. 𝜙 (𝑙
+4
+) contains 𝑣
+4 
+∈ [1, 10], 𝑣
+7 
+= 𝑣
+4 
+< 𝑣
+6
+,
+𝑣
+8 
+= True, 𝑣
+7 
+= 𝑣
+8
+, and 𝑣
+6 
+∈ [10, 10], so we can refine 𝜙 (𝑙
+4
+) to include 𝑣
+4 
+∈ [1, 9].
+
+Equality Saturation as an Abstract Interpretation 11
+Incorporating constraints over A is 1) similar to how e-class analysis is incorporated in e-graphs
+[21, 70] and 2) similar to the notion of “base domains” from [14]. E
+# 
+can, in addition to performing
+rewriting and congruence closure, propagate e-class analysis facts. Based on our definition of
+analysis constraints, all of the requirements given for E
+# 
+in Theorem 3.14 can remain unchanged.
+In Join states, new symbolic values created for symbolic variables obscure e-class analysis
+constraints from the preceding abstract stores, so we redefine the auxiliary 𝜓 used in Theorem 3.9:
+Definition 3.19 (𝜓 with E-Class Analysis). 𝜓 incorporates e-class analysis as follows:
+𝜓 ≜
+Û
+{𝑣
+𝑥 
+= 𝑣
+′ 
+| 𝑥 ∈ X, 𝑣
+′ 
+∈ V, (𝑠
+#
+1 
+= ⊥ ∨ 𝜙
+1 
+⊢ 𝜎
+#
+1 
+(𝑥) = 𝑣
+′
+) ∧ (𝑠
+#
+2 
+= ⊥ ∨ 𝜙
+2 
+⊢ 𝜎
+#
+2 
+(𝑥) = 𝑣
+′
+)} ∧
+Û
+{𝑣
+𝑥 
+= 𝑣
+𝑦 
+| 𝑥, 𝑦 ∈ X, (𝑠
+#
+1 
+= ⊥ ∨ 𝜙
+1 
+⊢ 𝜎
+#
+1 
+(𝑥) = 𝜎
+#
+1 
+(𝑦)) ∧ (𝑠
+#
+2 
+= ⊥ ∨ 𝜙
+2 
+⊢ 𝜎
+#
+2 
+(𝑥) = 𝜎
+#
+2 
+(𝑦))} ∧
+Û
+{𝑣
+𝑥 
+∈ 𝛼
+1 
+⊔ 𝛼
+2 
+| 𝑥 ∈ X, 𝛼
+1
+, 𝛼
+2 
+∈ A, (𝑠
+#
+1 
+= ⊥ ∨ 𝜙
+1 
+⊢ 𝜎
+#
+1 
+(𝑥) ∈ 𝛼
+1
+) ∧ (𝑠
+#
+2 
+= ⊥ ∨ 𝜙
+2 
+⊢ 𝜎
+#
+2 
+(𝑥) ∈ 𝛼
+2
+)}
+The first two conjunctions in 𝜓 are the same as in Theorem 3.9, while the third is new and joins
+e-class analysis results. In essence, we join the analysis results from the preceding abstract stores
+for the joined symbolic values and use the joined results to constrain the new symbolic values.
+3.6 Soundness and Termination
+Due to space constraints, and because the theorem and its proof are a bit technical, we give a proof
+of soundness of our analysis in Appendix A. We point out that Entry
+#
+, Assign
+#
+, and Guard
+# 
+are
+each sound and complete—Entry
+# 
+and Assign
+# 
+being complete is similar to the symbolic expression
+analysis [40], while Guard
+# 
+being complete is a result of recording the equivalence between the
+guard condition and its expected value. Join
+# 
+is not complete, which is to be expected, but is also
+unsound when applied to an arbitrary location and pair of abstract stores, due to deterministically
+naming symbolic variables. This unsoundness has the same source as in symbolic expression
+analysis, and the same solution, which is to show that F 
+# 
+only calls Join
+# 
+when it is sound [40].
+We argue that an analysis based on F 
+# 
+terminates as follows. Entry
+# 
+is a constant and Assign
+#
+and Guard
+# 
+are just functions of the abstract stores at their predecessors. Thus, termination boils
+down to if the analysis at join points stabilize. ⊢ describes a partial order on Φ, and we show that
+F 
+# 
+is monotonic over ⊢ in Appendix B. Thus, if we start the analysis at [𝑙 ∈ L ↦ → ⊥], repeated
+applications of F 
+# 
+will form an ascending chain with respect to ⊢. There are no infinite ascending
+chains in Φ (for Φ defined in Theorem 3.4), so the constraints in the analysis will eventually stabilize.
+The variable mappings in abstract stores will also stabilize (see Appendix B), so an analysis using
+F 
+# 
+will terminate. E
+# 
+and F 
+#
+E
+# 
+are also monotonic, so an analysis using F 
+#
+E
+# 
+will also terminate.
+When considering e-class analysis constraints (for Φ defined in Theorem 3.16), there are now
+technically infinite ascending chains, even when A has no infinite ascending chains. For example,
+consider 𝛼
+1
+, 𝛼
+2 
+∈ A where 𝛼
+1 
+⊑ 𝛼
+2
+. Then, 𝑣 ∈ 𝛼
+1 
+⊢ 𝑣 ∈ 𝛼
+1 
+∧ 𝑣 ∈ 𝛼
+2 
+⊢ 𝑣 ∈ 𝛼
+1 
+⊢ . . .. This example
+relies on representing conjunctions of analysis constraints for the same symbolic value. However,
+A is a lattice, so we can combine analysis results for the same symbolic value using ⊓. If we assume
+E
+# 
+only produces constraints containing a single analysis constraint per symbolic value (using ⊓
+to combine analysis results [21, 70]) and A contains no infinite ascending chains, then no infinite
+ascending chains in Φ will be witnessed and the analysis will terminate.
+4 Flow-Sensitive Equality Saturation Analysis
+We now consider how we can implement the constraints component of the CSV domain using
+e-graphs. We first review how equality constraints and analysis constraints are represented in e-
+graphs and observe that the transfer functions of the CSV domain correspond to e-graphs operations.
+Then, we observe a simple relationship among constraints computed by our analysis: the constraints
+
+12 Russel Arbore, Alvin Cheung, and Max Willsey
+at dominated points derive the constraints at dominating points. This means that the e-graphs
+at dominated points are refinements of the e-graphs at dominating points—because dominance
+is a hierarchy, this gives us a hierarchy relationship among our e-graphs. This maps well onto
+the versioned e-graph data structure, which efficiently represents a hierarchy of e-graphs where
+children e-graphs automatically inherit constraints from ancestor e-graphs.
+4.1 Representing CSV Abstractions using E-Graphs
+We use the e-graph data structure to represent constraints from Φ. We can give a straightforward
+correspondence between constraints and e-graphs as follows:
+Definition 4.1 (Correspondence Between an E-Graph and Equality Constraints). An e-graph and a
+constraint 𝜙 ∈ Φ correspond when there is a function 𝑚 from V to e-class IDs where:
+• 𝜙 ⊢ 𝑣
+1 
+= 𝑣
+2 
+⇐⇒ find(𝑚(𝑣
+1
+)) = find(𝑚(𝑣
+2
+)).
+• 𝜙 ⊢ 𝑣 = 𝑓 (𝑣
+1
+, . . . , 𝑣
+𝑘 
+) 
+if and only if there is an e-node 𝑛 where [𝑛] = 𝑚(𝑣), the function symbol
+of 𝑛 is 𝑓 , and 𝑛
+𝑖 
+= 𝑚(𝑣
+𝑖 
+) for 𝑖 from 1 to 𝑘.
+• 𝜙 ⊢ 𝑣 ∈ 𝛼 if and only if the e-class analysis for 𝑚(𝑣) is 𝛼.
+The transfer functions from Subsection 3.3 each corresponds to operations on e-graphs. Entry
+#
+adds constraints equating symbolic values with symbolic variables—symbolic variables are 0-ary
+function symbols, so this corresponds to adding e-nodes. Assign
+# 
+adds constraints via subst, which
+adds constraints of the form 𝑣 = 𝑓 (𝑣
+1 
+. . . , 𝑣
+𝑘 
+), which corresponds to adding e-nodes. Guard
+# 
+adds
+constraints via subst and adds a constraint equating the condition to the expected value. Both
+correspond to adding e-nodes and the latter also merges the condition and the expected value. Join
+#
+adds constraints equating symbolic values with symbolic variables, which corresponds to adding
+e-nodes, adds many equality constraints between symbolic values, which correspond to merges,
+and adds analysis constraints, which corresponds to recording e-class analysis facts. Join
+# 
+also
+combines constraints using ⊔
+′
+, which can be implemented by taking the join of the union-finds
+[43] and e-class analyses of two e-graphs.
+We can represent elements of the CSV domain as pairs of a map from program variables to e-class
+IDs and an e-graph. We can implement the flow-sensitive CSV domain by storing an element of
+the CSV domain, or bottom, per location in a program. F 
+#
+E
+# 
+can be implemented by creating fresh
+e-graphs at every (reachable) program point simultaneously, since each of its constituent transfer
+functions and equality saturation can be implemented as operations on e-graphs. Technically, this
+is all that is required to implement a flow-sensitive equality saturation analysis.
+4.2 Using a Single Versioned E-Graph
+The strategy described in Subsection 4.1, while functioning, is certainly not very efficient. For one,
+a chaotic iteration strategy should be used rather than iterating the flow-sensitive abstraction at
+each program point simultaneously [8]. A bigger issue is the requirement that each program point
+stores independent constraints, and thus independent e-graphs, even when the number of edits
+made at each program point is small in comparison to the size of the e-graph.
+We observe that versioned e-graphs, an extension of e-graphs that can store multiple “versions”
+of the congruence relation among e-nodes efficiently [13], can be used to represent a constraint per
+program point. This is apparent when one views a versioned e-graph like a partially persistent data
+structure [27]—each version starts as a shallow clone of its parent, and then further constraints
+can be conjoined. The root version is created by Entry
+#
+. Each Assign
+# 
+and Guard
+# 
+call creates a
+new version, whose parent is the version of the predecessor state, and adds constraints to the new
+version. However, for Join
+#
+, it is not obvious which version should be the parent. It cannot always
+
+Equality Saturation as an Abstract Interpretation 13
+be one predecessor, because the join represents a disjunction of constraints of the two predecessors.
+It could be the root version, but this would require materializing all of the constraints from the
+disjunction of the predecessors, which loses the efficiency benefit of versioning.
+We propose to use the immediate dominator of the join state as the parent version in Join
+#
+.
+Definition 4.2 (Dominance). 𝑑 ∈ L → P (L) is an element of the dominance domain, and F 
+𝐷 
+is
+the dominance transfer function defined as:
+F 
+𝐷 
+(𝑑)(𝑙) ≜
+
+
+
+
+
+
+
+
+{𝑙 } 𝑔(𝑙) = Entry
+{𝑙 } ∪ 𝑑 (𝑙
+′
+) 𝑔(𝑙) = Assign(𝑙
+′
+, 𝑥, 𝑒) ∨ 𝑔(𝑙) = Guard(𝑙
+′
+, 𝑐, 𝑒)
+{𝑙 } ∪ (𝑑 (𝑙
+′
+) ∩ 𝑑 (𝑙
+′′
+)) 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+)
+dom ≜ gfp(F 
+𝐷 
+)
+We say that a location 𝑙
+𝐷 
+dominates (is a dominator of) 𝑙 when 𝑙
+𝐷 
+∈ dom(𝑙).
+Example 4.3 (Why the greatest fixpoint?). Consider L = {𝑙
+0
+, 𝑙
+1
+, 𝑙
+2 
+} and 𝑔 = [𝑙
+0 
+↦
+ 
+→ Entry, 𝑙
+1 
+↦
+ 
+→
+Join(𝑙
+0
+, 𝑙
+2
+), 𝑙
+2 
+↦
+ 
+→ Guard(𝑙
+1
+, 𝑐, 𝑒)] (for some 𝑐 ∈ C and 𝑒 ∈ E). The greatest fixpoint of F 
+𝐷 
+will
+correctly indicate that 𝑙
+0 
+is a dominator of 𝑙
+1 
+and 𝑙
+2
+, while the least fixpoint will not.
+This fixpoint definition of dominance is standard [1] and is better suited for proving the following
+theorem than the usual path-based definition.
+Theorem 4.4 (Dominated Points Entail Dominating Points). Let F 
+#
+E
+# 
+0 
+≜ [𝑙 ∈ L → ⊥] and
+F 
+#
+E
+# 
+𝑛+1 
+≜ F 
+#
+E
+# 
+(F 
+#
+E
+# 
+𝑛 
+). Then, for all 𝑛 ∈ N and 𝑙, 𝑙
+𝐷 
+∈ L, if 𝑙
+𝐷 
+∈ dom(𝑙), then F 
+#
+E
+# 
+𝑛 
+(𝑙) ⊢ F 
+#
+E
+# 
+𝑛 
+(𝑙
+𝐷 
+).
+Due to space constraints, we give a proof in Appendix B. Intuitively, this theorem states that
+the constraints found at dominating points are an over-approximation of the constraints that the
+analysis will find at dominated points. Thus, we can always copy constraints from dominating
+points into the abstractions of dominated points and the analysis result will still be sound. With
+Theorem 4.4, we can pick any dominator of a location 𝑙 to make a shallow clone of a version from.
+We want to pick the location that has the most constraints, which corresponds to the point that is
+“farthest down” in the domination relation. This is captured by immediate dominance.
+Definition 4.5 (Immediate Dominance). For 𝑔 ∈ L → S, 𝑙 ∈ L immediately dominates 𝑙
+′ 
+∈ L if 𝑙
+dominates 𝑙
+′
+, 𝑙 ≠ 𝑙
+′
+, and there is no 𝑙
+′′ 
+that is dominated by 𝑙, dominates 𝑙
+′
+, and is neither 𝑙 nor 𝑙
+′
+.
+Each location (other than 𝑙
+0
+) has a single immediate dominator—this is because domination is
+a hierarchy relation [1]. Thus, when visiting any location other than 𝑙
+0 
+(not just join points), we
+create a new version whose parent is the version of the immediate dominator of the location.
+5 A Practical Implementation of Equality Saturation Analysis
+In this section, we describe an implementation of equality saturation as an abstract interpretation.
+The “global” iteration corresponding to F 
+# 
+is implemented relatively separately from the “local”
+iteration corresponding to E
+#
+. We describe an incremental implementation of equality saturation—
+each call to E
+# 
+should only consider rule applications made possible by new additions to constraints
+by F 
+#
+. Using a versioned e-graph makes this trickier—relational e-matching, a key technique
+that makes equality saturation incremental in egglog [77, 78], has not been previously applied
+to versioned e-graphs, and prior work on versioned (or contextual / colored) e-graphs do not
+consider incrementality. In Subsection 5.2, we describe how we perform relational e-matching on
+versioned e-graphs by separating the relational and in-memory representations of the e-graph, and
+in Subsection 5.3 we describe how we make equality saturation incremental.
+
+14 Russel Arbore, Alvin Cheung, and Max Willsey
+5.1 Components
+Abstract Interpreter. The primary driver of the implementation is the abstract interpreter over
+imperative programs. We integrate other analyses as e-class analyses, which operate over symbolic
+values—thus, the CSV domain is the only domain that interacts directly with the original program.
+We use chaotic iteration, and in particular the recursive strategy [8], to, one-at-a-time, visit each
+location in the program. Constraints are created in a fresh version whose parent is the immediate
+dominator of the visited location. After creating new constraints, each transfer function runs
+equality saturation in the created version. To support incrementality, our abstract interpreter
+explicitly switches a “current version” of the versioned e-graph whenever a location is visited.
+Rule Compiler. We adopt a common strategy in rewriting-based optimization systems [30, 77],
+which is to write rules in a declarative domain specific language and interpret or compile the rules.
+Conceptually, our language is very similar to egglog, except that it is only for specifying rules (the
+egglog language also supports defining terms, specifying scheduling strategies, extraction, etc.).
+The main differences worth mentioning are 1) rules are statically compiled to Rust code, similarly
+to Oatlog [37], and 2) there is an explicit contradiction term that can appear on the right-hand
+side of a rule—when evaluated, the current version is marked as containing a contradiction. This is
+the mechanism by which we can refine an abstract store in Σ
+# 
+to ⊥. Note that this refinement is
+performed with declarative rules just like rewrites or analysis propagation. This is because the rules
+for finding contradictions depend on the function symbols and analysis domains used, just like
+rewrites and analysis propagation. This is not a common operation in e-graph implementations,
+because contradictions usually imply a bug in the rule set, where-as in our use case a contradiction
+in a single version just means that the corresponding location is unreachable.
+Versioned E-Graph. We implement an e-graph data structure that is similar to versioned e-graphs
+[13]. In particular, there is a global hash-cons that interns e-nodes to e-class IDs. Unlike in normal
+e-graphs, the hash-cons does not map all e-nodes to canonical e-class IDs and it stores e-nodes that
+are not necessarily canonical. This is because when there are multiple versions, an e-class ID may
+be canonical in one version but not another. Since the hash-cons is shared among versions, it must
+store all e-nodes ever created and map them to the original e-class ID they were created with.
+The design of our versioned e-graph data structure is heavily influenced by its use in an abstract
+interpreter. We use a layered union find strategy, which is more similar to colored e-graphs [60, 61],
+rather than a versioned union find [13]. Layered union finds are simpler than versioned union finds,
+but sacrifice the ability to propagate equalities learned in parent versions to already existing child
+versions. This is possible because our abstract interpreter visits locations one-at-a-time, due to
+chaotic iteration. We create a new version for a location every time it is visited and immediately run
+equality saturation on it—we never switch back to an existing version to discover more equalities.
+To support relational versioned e-matching and incremental versioned equality saturation, our
+versioned e-graph is stateful—specifically, it has a notion of the “current” version. Switching the
+current version has a cost proportional to the distance between the old and new current versions in
+the version hierarchy (see Subsection 5.3). Whenever the abstract interpreter creates a new version,
+it explicitly switches the current version to the newly created version. We only ever store the
+relational representation of the e-graph at the current version (see Subsection 5.2)—this is possible
+because our abstract interpreter visits locations one-at-a-time.
+5.2 Relational Versioned E-Matching
+Relational e-matching is a technique for making e-matching more efficient [78] and incremental
+[77]. Relational e-matching requires viewing an e-graph as a relational database. Specifically, each
+
+Equality Saturation as an Abstract Interpretation 15
+e-node corresponds to a tuple in some relation, where the relation is identified by the e-node’s
+function symbol: an e-node 𝑓 (𝑎, 𝑏) in e-class 𝑐 is stored as the tuple (𝑐, 𝑎, 𝑏) in the 𝑓 table. The
+original relational e-matching work built indices over this implicit relational representation from
+e-graphs stored in the egg library [78] while egglog stores e-graphs as database tables in memory.
+The latter approach works when there is one union-find that unambiguously defines canonicity of
+e-class IDs. However, in versioned e-graphs, there are multiple versions and e-class IDs may be
+canonical in some versions but not others. This means that e-matching must be version specific [13],
+which means the relational representation of a versioned e-graph must be version specific. Thus,
+we use a dual representation approach (like [78]) where we simultaneously store 1. a versioned
+e-graph and 2. a relational representation of the current version of the e-graph. When building the
+relational representation for the current version, we 1. only add e-nodes if all of their inputs are
+canonical e-class IDs in the current version and 2. canonicalize the root e-class ID in the current
+version. We store relations using trie-based indices that can be used in a worst-case optimal join
+algorithm [49], where the query plan is determined by the rule compiler.
+5.3 Incremental Versioned Equality Saturation
+Prior work has explored how to make multiple iterations of equality saturation incremental—each
+iteration only fires rules that could not have fired during the previous iteration [77]. In egglog, this
+is accomplished by using semi-naive evaluation [5] to produce fewer matches. A usual assumption
+of semi-naive evaluation is that each iteration strictly learns new facts (in egglog, this corresponds
+to creating new e-nodes and discovering new unions). However, when we switch between versions
+in a versioned e-graph, the implicit relational representation may forget facts (for example, a union
+in a child version will be forgotten when switching to a parent version).
+Another question is how can we incrementally maintain the trie-based indices that store the
+relational representation of the e-graph? In egglog, these indices are rebuilt each iteration of
+equality saturation. This is acceptable when the number of iterations of equality saturation is small.
+However, for equality saturation as an abstract interpretation, there may be several iterations of
+equality saturation per transfer function invocation. Worse yet, while tries in relational versioned
+e-matching store a subset of e-nodes in the hash-cons (only those that are canonical in the current
+version), rebuilding the tries from scratch requires iterating over all the e-nodes in the hash-cons.
+We instead want to incrementally maintain the tries when 1) equality saturation edits the implicit
+relations and 2) switching the current version changes the implicit relations.
+We solve both of these issues to make versioned equality saturation incremental. A common
+prerequisite is to restrict how the “current” version of the versioned e-graph can be changed.
+Specifically, we support two operations that switch the current version: switching to the parent of
+the current version (pop) and switching to a child of the current version (push). To switch from
+some source version to some destination version, we first find the least common ancestor (LCA) of
+the versions in the version hierarchy, then pop the current version until we reach the LCA, and
+then push versions until reaching the destination. This operation takes time proportional to the
+distance between the versions in the hierarchy. Thus, while any chaotic iteration can be used to
+implement our analysis, different visit orders induce different amounts of traversals.
+Semi-naive Evaluation. To support semi-naive evaluation, we store a “delta” set of e-class IDs
+1
+.
+Intuitively, e-class IDs are added into the delta set when their corresponding tuples in the relations
+change. Each conjunctive query generated from the rule set is modified (and duplicated) to only
+match when at least one matched tuple corresponds to an e-class ID in the delta set [77].
+1
+We can get away with storing a delta set of e-class IDs rather than tuples because each (potentially non-canonical) e-class
+ID corresponds to at most one tuple in the e-node relations.
+
+16 Russel Arbore, Alvin Cheung, and Max Willsey
+We enforce that the delta set is empty when switching versions. If saturation is not reached,
+we explicitly clear the delta set before switching versions. This focuses rewriting on what can
+be learned in the current version that could not be learned in the parent version. Often, equality
+saturation will not terminate due to “explosive” rules, such as associativity and commutativity rules
+[6, 11, 25, 55]. Intuitively, exploring these rules to their full extent is probably less important for the
+analysis than exploring new consequences found in future versions. Based on this intuition, we limit
+the amount of rules that can fire on a per-version, rather than global, basis in our implementation.
+Naively, we can add e-class IDs to the delta set when 1) adding a new e-node into the hash-cons,
+in which case the new e-class ID is added, and 2) when unioning two e-class IDs, in which case all
+the e-class IDs whose canonical representative just changed are added. The first point accounts
+for new e-nodes corresponding to new tuples in the relations, while the second point accounts for
+the root e-class ID column of some tuples changing after a union. While this strategy works in
+non-versioned equality saturation, it will potentially miss matches after switching versions.
+Example 5.1. Consider an empty versioned e-graph at some current version. After adding 𝑣
+1 
+= 1
+and 𝑣
+2 
+= 𝑣
+1 
++ 𝑣
+1
+, 𝑣
+1 
+and 𝑣
+2 
+are added into the delta set. Constant folding will discover 𝑣
+3 
+= 2 and
+𝑣
+2 
+= 𝑣
+3
+. Then, we create a sibling version of the current version and switch to it—the union between
+𝑣
+2 
+and 𝑣
+3 
+has been forgotten. If we re-add 𝑣
+1 
+= 1 and 𝑣
+2 
+= 𝑣
+1 
++ 𝑣
+1
+, 𝑣
+1 
+and 𝑣
+2 
+are not be added to the
+delta set, since they are already in the global hash-cons, so 𝑣
+2 
+= 𝑣
+3 
+will not be discovered again.
+When switching versions, we need to be able to re-add certain e-class IDs into the delta set. To
+this end, we record the e-class IDs that were added into the delta set per version (which we call the
+“examined” IDs of that version). Then, we keep track of a “previously examined” set—when popping
+a version, we add all of its examined IDs into the set, and when pushing a version, we remove all of
+its examined IDs from the set. Finally, when adding an e-node, it is considered new (and thus added
+to the delta set and the examined IDs of the current version) if it is not in the hash-cons or if its
+e-class ID is in the previously examined set (in which case the e-class ID is removed from the set).
+Incremental Trie Maintenance. We use tries to store our relational representation. Our task is
+to incrementally edit the tries as the versioned e-graph is updated (either due to basic e-graph
+operations or switching the current version). We factor all the necessary edits into three kinds:
+(1) When a new e-node is added into the e-graph, its corresponding tuple (its fresh root e-class ID
+and its inputs) is added to the relation corresponding to the e-node’s function symbol.
+(2) When a union is added between two previously canonical e-class IDs (either due to a union
+from equality saturation or from pushing a version), any tuple whose root ID is the newly
+non-canonical e-class ID is removed and re-added with its new root e-class ID and all user
+e-nodes of the newly non-canonical e-class ID are removed.
+(3) When a union is removed, due to popping a version, any tuple whose root ID should now be
+the newly canonical e-class ID is removed and re-added with its new root e-class ID and all
+user e-nodes of the newly canonical e-class ID that are now canonical are added.
+The set of unions that need to be added or removed when pushing or popping a version,
+respectively, is easy to fetch due to our layered union find structure. Each layer stores unions
+over canonical e-class IDs from the parent layer as a sparse map, where only mappings from
+non-canonical e-class IDs are explicitly stored (any missing entry corresponds to a canonical e-class
+ID which maps to itself), so the set of unions can be found simply by iterating the map.
+6 Examples and Evaluation
+In this section, we describe how our analysis applies to some example programs. We implement
+our analysis in a Rust prototype and evaluate this prototype on randomly generated programs,
+
+Equality Saturation as an Abstract Interpretation 17
+Entry 
+𝑙
+0
+𝑥 := 𝑦 
+𝑙
+1
+Join 
+𝑙
+2
+Guard 𝑥 ≠ 42 
+𝑙
+3
+Guard not 𝑥 − 𝑦 ≠ 0 
+𝑙
+4
+𝑥 := 𝑥 + 1 
+𝑙
+5
+Guard 𝑥 − 𝑦 ≠ 0 
+𝑙
+6
+Join 
+𝑙
+7
+𝑦 := 𝑦 + 1 
+𝑙
+8
+Guard not 𝑥 ≠ 42 
+𝑙
+9
+(a) The goal is to find 𝑦 = 42 at 𝑙
+9
+, which requires equating
+𝑥
+2 
+and 𝑦
+2
+, showing that 𝑙
+6 
+is unreachable, and flow-sensitive
+reasoning to determine that 𝑥 = 𝑦 = 42 at 𝑙
+9
+.
+Entry 
+𝑙
+0
+𝑝 := 𝑥 + 𝑦 
+𝑙
+1
+𝑡 := 2 ∗ 𝑥) 
+𝑙
+2
+Guard not 𝑥 ≠ 𝑦 
+𝑙
+3
+Guard 𝑥 ≠ 𝑦 
+𝑙
+5
+𝑧 := 𝑡 
+𝑙
+4
+𝑧 := 𝑝 
+𝑙
+6
+Join 
+𝑙
+7
+(b) The goal is to find 𝑧 = 𝑥
+0 
++ 𝑦
+0 
+at 𝑙
+7
+, which
+requires flow-sensitive rewriting to equate 2 ∗
+𝑥
+0 
+and 𝑥
+0 
++ 𝑦
+0 
+at 𝑙
+3 
+and observing that 𝑧 is
+equal to 𝑥
+0 
++ 𝑦
+0 
+in both predecessors of 𝑙
+7
+.
+Fig. 3. Example programs to analyze, shown as control flow graphs.
+both to check its soundness and to characterize its performance empirically. All wall clock time
+measurements are averages of 5 runs. All experiments were run on a standard laptop (Intel Core
+Ultra 7 155H @ 1.4 GHz w/ 32GB LPDDR5). We answer the following research questions:
+(1) Can our analysis achieve results that require rewriting, optimism, and flow-sensitivity?
+(2) How does analysis time scale on randomly generated programs relative to program size?
+(3) How does analysis time scale on randomly generated programs with varying version depths?
+We will show that the answers to these questions are yes, roughly linearly, and roughly linearly.
+6.1 Example Programs
+The first example program is shown in Figure 3a. This program increments 𝑥 and 𝑦 until 𝑥 = 42.
+The goal is to determine that 𝑦 = 42 after the loop exits. This example requires optimistic reasoning
+because the increment to 𝑥 is conditioned on 𝑥 − 𝑦 ≠ 0 being false (which is the loop invariant
+we want to prove), rewriting to simplify the branch conditions given 𝑥
+2 
+= 𝑦
+2
+, and flow-sensitive
+reasoning to use the condition at 𝑙
+9 
+to find 𝑦 = 𝑥 = 42. The second example program is shown in
+Figure 3b. This program computes 𝑥 +𝑦 in two ways, the first directly and the second by computing
+2 ∗ 𝑥 when 𝑥 = 𝑦. The goal is to show that these two ways are equal and to determine that 𝑧 = 𝑥 + 𝑦
+at 𝑙
+7
+. This example requires rewriting to show that 2 ∗ 𝑥 = 𝑥 + 𝑥 and flow-sensitive reasoning to
+show 𝑥 + 𝑥 = 𝑥 + 𝑦 at 𝑙
+3
+. We show the detailed analysis results for these programs in Appendix C.
+6.2 Evaluation on Randomly Generated Programs
+We randomly generate 10,000 programs and run our prototype on them to check that our analysis
+is sound and evaluate its performance. The programs use 64-bit integers, booleans, arithmetic
+operators, and bitwise operators. We use a large rule set, including algebraic rewrites, propagation
+rules for a known bits and interval
+2 
+e-class analysis, and contradiction rules that fire when two
+differing constants are shown equal or when e-class analysis derives ⊥ for a symbolic value.
+2
+We use standard widening and narrowing techniques.
+
+18 Russel Arbore, Alvin Cheung, and Max Willsey
+10
+1 
+10
+2 
+10
+3
+Reachable Locations
+10
+1
+10
+2
+10
+3
+10
+4
+10
+5
+Analysis Time (microseconds)
+ 
+10
+0 
+10
+1 
+10
+2 
+10
+3 
+10
+4 
+10
+5
+Applied Rules
+(a) Scatter plot of analysis time (microseconds) vs.
+program size (locations found reachable by analysis).
+0 200 400 600 800 1000
+Preceding If-Elses
+0
+5000
+10000
+15000
+20000
+25000
+Analysis Time (microseconds)
+ 
+0 2500 5000 7500 10000 12500
+Applied Rules
+(b) Plot of analysis time (microseconds) vs. number
+of pre-pended if-else statements.
+Fig. 4. Evaluation on (two different sets of) randomly generated programs. Color indicates the number of
+rules applied by E
+# 
+during equality saturation.
+We check the soundness of an analysis 𝑠
+# 
+as follows. First, we run each program in a reference
+interpreter to get a trace of concrete stores per program location. Then, for each mapping 𝑥 ↦ → 𝑐
+in a concrete store at location 𝑙, we check that 𝑠
+# 
+(𝑙) = (𝜎
+#
+, 𝜙) (it is not ⊥) and add the constraints
+𝑣
+𝑐 
+= 𝑐 and 𝜎
+# 
+(𝑥) = 𝑣
+𝑐 
+to 𝜙 and then see if we can derive a contradiction using E
+#
+. For example, if a
+trace of the program found that 𝑥 ↦ → 2 in some concrete store while 𝜙 contains the constraints
+𝜎
+# 
+(𝑥) = 𝑣
+𝑐 
+and 𝑣
+𝑐 
+= 3, we will derive a contradiction because 2 ≠ 3. We find no contradictions
+across all of the generated programs, in accordance with the soundness proof in Appendix A.
+We report the wall-clock time for performing our analysis on the generated programs, as well as
+the number of rules applied during equality saturation, in Figure 4a. On the log-log plot shown, the
+line of best fit has slope 1.19, meaning the analysis exhibits near-linear scaling with the size of the
+programs, where we measure the size of a program as the number of locations that are reachable
+according to our analysis (generated programs have many locations that are unreachable, but these
+do not take much time to analyze). We limited equality saturation to apply at most 1,000 rules per
+version. The maximum total number of rules applied in any program was 61,822.
+We use the recursive chaotic iteration strategy of Bourdoncle [8], as we want to apply equality
+saturation at each location as few times as possible. We iterate programs in a weak topological
+order, which decomposes programs into “components” and each component roughly corresponds
+to a loop. A measure of how “fast” an analysis converges on a program is the maximum number
+of times any component needs to be iterated before a fixpoint is reached. Among the generated
+programs, the average of this measure is 2.7, the median is 3, and the maximum is 7, meaning our
+analysis converges quickly (similarly to symbolic expressions analysis [40]).
+6.3 Scaling with Version Depth
+We also investigate how analysis time scales with the depth of the version hierarchy. Ideally, if no
+useful information is discovered in a version, the overhead associated with that version should be
+small. We generate 100 programs that consist of straight-line code (just assign statements) and then
+prepend some number of “useless” if-else statements (these if statements contain nothing in their
+branches), where this number varies from 0 to 1,000 with an increment of 10 (producing 10,100
+total programs). The versions corresponding to the assign statements will be descendants, rather
+
+Equality Saturation as an Abstract Interpretation 19
+than siblings, of the versions corresponding to the join points of the branches, so these programs
+will have version hierarchies proportional in depth to the number of branches.
+The analysis times for these programs are shown in Figure 4b. Each line corresponds to a single
+set of assign statements with a varying number of preceding if-else statements. Each line is a single
+color because the branches do not make any new rule applications possible. The analysis time scale
+linearly with the number of pre-pended if-else statements and the scaling factor does not depend
+on the amount of work it takes to analyze the assign statements (the lines have similar slopes).
+7 Related Work
+Equality Saturation and Software Compilation. Equality saturation has been used in several
+applications that do not require control flow reasoning, such as numerics [9, 24, 51, 56], tensor
+and relational algebra [38, 52, 68, 73, 79], hardware [22, 23, 39, 62, 63], quantum [72], and physical
+design [47, 71]. Some prior works apply equality saturation to software programs, but do not
+integrate rewriting with control flow reasoning [2, 4, 28, 29, 45]. Peggy incorporates structured
+control flow into a (cyclic) term language called PEGs and modifies control flow with rewrites
+[65]. Peggy performs neither optimistic nor flow-sensitive reasoning and does not use e-class
+analysis. Additionally, the semantics of PEGs with nested loops is subtle, which makes some
+loop optimizations hard to express and makes code generation difficult [66]. EGGCC incorporates
+structured control flow into a term language based on RVSDGs and uses a custom extraction
+algorithm to enable state reasoning inside e-graphs [31, 53]. EGGCC performs optimistic e-class
+analysis using a technique similar to [4], but does not perform optimistic rewriting. Slotted and
+lifting e-graphs incorporate support for binders [57, 82]. A common trend among these works is to
+incorporate reasoning about control flow, binders, effects, and other facets of software compilation
+into the e-graph data structure (except for Cranelift, see below). In this work, we explore an
+alternate approach where we use e-graphs as a reasoning device for symbolic values and we
+abstractly interpret program expressions into the e-graph.
+Extensions to E-Graphs. Many extensions of equality saturation amount to “baking in” [81]
+reasoning capabilities into the e-graph (sometimes referred to as “e-graphs modulo theories” [11]).
+Some examples include e-class analysis [21, 70], general relations [7, 77], cyclic terms [65, 80],
+optimistic analysis [4], canonization of associative and commutative operators [11, 25, 55], bit-level
+reasoning [39], dis-equality [75], binders [57, 82], and contextual reasoning [13, 26, 60, 61].
+The most important of these for our use case is contextual reasoning because we want to leverage
+guard conditions. Our implementation is most similar to versioned e-graphs [13], except that we
+use a simpler layered union find because we only ever modify leaf versions and thus do not need to
+propagate any new equalities from parent to child versions. We effectively treat versioned e-graphs
+like a partially persistent data structure [27]. ROVER uses “assume” nodes to track uses of values
+where a condition is true, which enables contextual reasoning without modifying the e-graph data
+structure [23]. Each work explores different mechanisms for choosing assumptions—the colored
+e-graphs work relied on a theorem prover to direct the creation of colors [61] and in one case study
+ROVER relied on a manually inserted multiplexer to seed reasoning by cases [23]. No prior work
+has used dominance in a control flow graph to structure assumptions in a contextual e-graph.
+Abstract Interpretation with Symbolic Domains. Many domains represent variables using symbolic
+information. The symbolic expression domain abstracts each variable with a symbolic expression
+[40]—at control flow join points, when two differing symbolic expressions are joined, an opaque
+symbolic variable is created. The “compiling with abstract interpretation” approach takes this idea
+further to perform some program transformations during analysis (as well as incorporate standard
+
+20 Russel Arbore, Alvin Cheung, and Max Willsey
+numerical domains on the generated program) [42]. We effectively show that equality saturation
+can be incorporated into a compiling with abstract interpretation style system.
+The congruence closure domain similarly uses e-graphs to track equalities over symbolic values,
+though a concrete implementation is not described [14]. The “base domains” that are used in
+the congruence closure domain are analogous to e-class analysis. The combination of rewriting
+and e-class analysis during equality saturation achieves an ad-hoc combination of analyses when
+different e-nodes in the same e-class combine analysis results—similar in spirit to Lerner et al. [41].
+Open lattices are a kind of domain where different abstractions are stored for different variables,
+but those abstractions refer to symbolic values in a shared symbolic valuation [58]. The CSV domain
+follows this formula—variables map into symbolic values and those symbolic values are modeled by
+a shared constraint. The equalities stored in the CSV domain can be viewed as constraints among
+non-relational analyses—e-class analysis is then a form of constraint propagation [44].
+Global Value Numbering. Propagating congruence closure in an e-graph is similar to global value
+numbering (GVN), which is an optimization that finds equalities between variables in a program
+[3]. The concept of a “value number” in GVN is similar to symbolic values in this work and “e-class
+IDs” in e-graph parlance [70]. The hash-cons component of an e-graph directly implements the
+hash-based variant of GVN [10]. There is also a partition refinement variant of GVN that is more
+akin to an optimistic analysis [3]. These two variants can be combined [59]—these variants all
+operate on a program after SSA translation. Symbolic expression analysis, and our analysis as
+well, performs global value numbering at the same time as SSA translation, rather than after [40].
+Rewriting can be integrated into GVN to make discovering equalities more likely. This is how
+equality saturation works in Cranelift—the “ægraph” data structure replaces the hash-cons and
+rewrites are applied eagerly [28, 29]. In comparison to Cranelift, this work 1) presents an abstract
+interpretation based formalization, 2) incorporates other analyses via a logical product 3) replaces
+the ægraph with a versioned e-graph, and 4) performs optimistic and flow-sensitive analysis.
+8 Conclusion
+Equality saturation as an abstract interpretation sits at the center of two recent lines of work.
+The first is the proliferation of equality saturation into many program optimization tasks. Despite
+recent attention, equality saturation has not broken into the mainstream of general purpose
+software compilers. The second is the articulation of compilation with abstract interpretation,
+which formalizes compiler transformations (such as SSA translation) in the language of abstract
+interpretation. This paper re-frames equality saturation (including both rewriting and e-class
+analysis) as an abstract interpretation, giving us a way to apply equality saturation, flow-sensitively,
+to programs with control flow. We show that versioned e-graphs can be used to represent our
+domain efficiently—the “right” version hierarchy for our analysis is dominance. We describe a
+relational and incremental versioned equality saturation which makes our analysis practical. We
+hope that this work is a step towards integrating equality saturation into real software compilers.
+Our approach is highly compatible with the general approach of “compiling with abstract inter-
+pretation”. Although not described in this paper, our implementation generates a new SSA program
+from the CSV domain, similarly to [40], and performs simple control flow simplifications [42]. This
+program uses symbolic values, which represent equivalence classes of symbolic expressions—this
+may aid analysis precision, especially in challenging domains like binary analysis. For the com-
+pilation use-case, an important next step is generating code from a SSA program using symbolic
+values. Extraction is a challenging problem in term languages [12, 31, 33, 70, 74], but for imperative
+programs there is the additional complication of scheduling (the best e-node to extract from an
+e-class may depend on where this value is scheduled or even where other values are scheduled).
+
+Equality Saturation as an Abstract Interpretation 21
+Acknowledgments
+We are very grateful for feedback on this paper from Alex Teiche, Sarah Morin, Craig Liu, and
+David Cao. We are also very grateful for insightful discussions with Jay Lee, Justin Lubin, Roland
+Leißa, and Dorian Lesbre.
+AI Use Statement
+No generative AI tools were used in the creation of the paper writing, the proofs, or the artifact.
+References
+[1] Alfred V. Aho, Monica S. Lam, Ravi Sethi, and Jeffrey D. Ullman. 2006. Compilers: Principles, Techniques, and Tools (2nd
+Edition). Addison-Wesley Longman Publishing Co., Inc., USA. ISBN 0321486811.
+[2] Bytecode Alliance. 2026. Cranelift. https://cranelift.dev/
+[3] B. Alpern, M. N. Wegman, and F. K. Zadeck. 1988. Detecting equality of variables in programs. In Proceedings of the
+15th ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (San Diego, California, USA) (POPL
+’88). Association for Computing Machinery, New York, NY, USA, 1–11. ISBN 0897912527. doi:10.1145/73560.73561
+[4] Russel Arbore, Alvin Cheung, and Max Willsey. 2026. Optimism in Equality Saturation. Proc. ACM Program. Lang. 10,
+PLDI, Article 224 (June 2026), 24 pages. doi:10.1145/3808302
+[5] 
+I. Balbin and K. Ramamohanarao. 1987. A generalization of the differential approach to recursive query evaluation.
+The Journal of Logic Programming 4, 3 (1987), 259–262. doi:10.1016/0743-1066(87)90004-5
+[6] Dan Benanav, Deepak Kapur, and Paliath Narendran. 1985. Complexity of matching problems. In Rewriting Techniques
+and Applications, Jean-Pierre Jouannaud (Ed.). Springer Berlin Heidelberg, Berlin, Heidelberg, 417–429. ISBN 978-3-
+540-39679-6.
+[7] 
+Martin E. Bidlingmaier. 2023. An Evaluation Algorithm for Datalog with Equality. arXiv:2302.05792 [cs.PL] https:
+//arxiv.org/abs/2302.05792
+[8] François Bourdoncle. 1993. Efficient chaotic iteration strategies with widenings. In Formal Methods in Programming
+and Their Applications, Dines Bjørner, Manfred Broy, and Igor V. Pottosin (Eds.). Springer Berlin Heidelberg, Berlin,
+Heidelberg, 128–141. ISBN 978-3-540-48056-3.
+[9] Ian Briggs, Yash Lad, and Pavel Panchekha. 2024. Implementation and Synthesis of Math Library Functions. Proceedings
+of the ACM on Programming Languages 8 (2 1 2024). Issue POPL. doi:10.1145/3632874
+[10] Preston Briggs, Keith D. Cooper, and L. Taylor Simpson. 1997. Value numbering. Softw. Pract. Exper. 27, 6 (June 1997),
+701–724.
+[11] Sofia Brookie. 2026. E-graphs modulo theories. Master’s thesis. Chalmers University of Technology and the University
+of Gothenburg.
+[12] 
+Yaohui Cai, Kaixin Yang, Chenhui Deng, Cunxi Yu, and Zhiru Zhang. 2025. SmoothE: Differentiable E-Graph Extraction.
+In Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and
+Operating Systems, Volume 1 (Rotterdam, Netherlands) (ASPLOS ’25). Association for Computing Machinery, New York,
+NY, USA, 1020–1034. ISBN 9798400706981. doi:10.1145/3669940.3707262
+[13] Jahrim Gabriele Cesario, George Zakhour, Pascal Weisenburger, and Guido Salvaneschi. 2026. Versioned E-Graphs.
+Proceedings of the ACM on Programming Languages 10 (8 6 2026). Issue PLDI. doi:10.1145/3808249
+[14] Bor-Yuh Evan Chang and K. Rustan M. Leino. 2005. Abstract Interpretation with Alien Expressions and Heap Structures.
+In Verification, Model Checking, and Abstract Interpretation, Radhia Cousot (Ed.). Springer Berlin Heidelberg, Berlin,
+Heidelberg, 147–163. ISBN 978-3-540-30579-8.
+[15] 
+Cliff Click and Keith D. Cooper. 1995. Combining analyses, combining optimizations. ACM Trans. Program. Lang. Syst.
+17, 2 (March 1995), 181–196. doi:10.1145/201059.201061
+[16] Agostino Cortesi, Giulia Costantini, and Pietro Ferrara. 2013. A Survey on Product Operators in Abstract Interpretation.
+Electronic Proceedings in Theoretical Computer Science 129 (09 2013). doi:10.4204/EPTCS.129.19
+[17] 
+Agostino Cortesi, Baudouin Le Charlier, and Pascal Van Hentenryck. 1994. Combinations of abstract domains for
+logic programming. In Proceedings of the 21st ACM SIGPLAN-SIGACT Symposium on Principles of Programming
+Languages (Portland, Oregon, USA) (POPL ’94). Association for Computing Machinery, New York, NY, USA, 227–239.
+ISBN 0897916360. doi:10.1145/174675.177880
+[18] P. Cousot. 2021. Principles of Abstract Interpretation. MIT Press. ISBN 9780262361521. https://books.google.com/
+books?id=CUoQEAAAQBAJ
+[19] Patrick Cousot and Radhia Cousot. 1977. Abstract interpretation: a unified lattice model for static analysis of programs
+by construction or approximation of fixpoints. In Proceedings of the 4th ACM SIGACT-SIGPLAN Symposium on Principles
+of Programming Languages (Los Angeles, California) (POPL ’77). Association for Computing Machinery, New York, NY,
+
+22 Russel Arbore, Alvin Cheung, and Max Willsey
+USA, 238–252. ISBN 9781450373500. doi:10.1145/512950.512973
+[20] Patrick Cousot and Radhia Cousot. 1979. Systematic design of program analysis frameworks. In Proceedings of the
+6th ACM SIGACT-SIGPLAN Symposium on Principles of Programming Languages (San Antonio, Texas) (POPL ’79).
+Association for Computing Machinery, New York, NY, USA, 269–282. ISBN 9781450373579. doi:10.1145/567752.567778
+[21] Samuel Coward, George A. Constantinides, and Theo Drane. 2023. Combining E-Graphs with Abstract Interpretation.
+In Proceedings of the 12th ACM SIGPLAN International Workshop on the State Of the Art in Program Analysis (Orlando,
+FL, USA) (SOAP 2023). Association for Computing Machinery, New York, NY, USA, 1–7. ISBN 9798400701702.
+doi:10.1145/3589250.3596144
+[22] Samuel Coward, Theo Drane, and George A. Constantinides. 2024. ROVER: RTL Optimization via Verified E-Graph
+Rewriting. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (2024), 1–1. doi:10.1109/
+TCAD.2024.3410154
+[23] 
+Samuel Coward, Theo Drane, and George A. Constantinides. 2025. Constraint-Aware E-Graph Rewriting for Hardware
+Performance Optimization. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 44, 4 (2025),
+1366–1379. doi:10.1109/TCAD.2024.3483096
+[24] Fabricio Olivetti de Franca and Gabriel Kronberger. 2023. Reducing Overparameterization of Symbolic Regression
+Models with Equality Saturation. In GECCO ’23: Genetic and Evolutionary Computation Conference. doi:10.1145/3583131.
+3590346
+[25] Remi Delmas. 2026. https://github.com/yaspar-org/semi-persistent.
+[26] 
+Alexandre Drewery, Thomas Jensen, and David Pichardie. 2025. Contextual Equality Saturation. In SAS 2025 - 32nd
+Static Analysis Symposium. Singapore, Singapore, 1–26. https://inria.hal.science/hal-05226543
+[27] James R. Driscoll, Neil Sarnak, Daniel D. Sleator, and Robert E. Tarjan. 1989. Making data structures persistent. J.
+Comput. System Sci. 38 (2 1989). Issue 1. doi:10.1016/0022-0000(89)90034-2
+[28] Chris Fallin. 2023. ægraphs: Acyclic E-graphs for Efficient Optimization in a Production Compiler.
+https://pldi23.sigplan.org/details/egraphs-2023-papers/2/-graphs-Acyclic-E-graphs-for-Efficient-Optimization-in-
+a-Production-Compiler
+[29] Chris Fallin. 2026. The acyclic e-graph: Cranelift’s mid-end optimizer. https://cfallin.org/blog/2026/04/09/aegraph/
+[30] 
+Chris Fallin. 2026. Cranelift’s Instruction Selector DSL, ISLE: Term-Rewriting Made Practical. https://www.cfallin.
+org/blog/2023/01-20/cranelift-isle/
+[31] 
+Oliver Flatt, Anjali Pal, Yihong Zhang, Ryan Tjoa, Kirsten Graham, Alex Fischman, Chandrakana Nandi, Eli Rosenthal,
+Zachary Tatlock, and Haobin Ni. 2026. Efficient Extraction for Effectful E-graphs. Proceedings of the ACM on
+Programming Languages 10, OOPSLA2, Article 398 (Oct. 2026), 28 pages. doi:10.1145/3839530
+[32] Graeme Gange, Jorge A. Navas, Peter Schachte, Harald Søndergaard, and Peter J. Stuckey. 2016. An Abstract Domain
+of Uninterpreted Functions. In Verification, Model Checking, and Abstract Interpretation, Barbara Jobstmann and
+K. Rustan M. Leino (Eds.). Springer Berlin Heidelberg, Berlin, Heidelberg, 85–103. ISBN 978-3-662-49122-5.
+[33] Amir Kafshdar Goharshady, Chun Kit Lam, and Lionel Parreaux. 2024. Fast and Optimal Extraction for Sparse Equality
+Graphs. Proc. ACM Program. Lang. 8, OOPSLA2, Article 361 (Oct. 2024), 27 pages. doi:10.1145/3689801
+[34] Philippe Granger. 1992. Improving the Results of Static Analyses Programs by Local Decreasing Iteration. In Proceedings
+of the 12th Conference on Foundations of Software Technology and Theoretical Computer Science. Springer-Verlag, Berlin,
+Heidelberg, 68–79. ISBN 3540562877.
+[35] Sumit Gulwani and Ashish Tiwari. 2006. Combining abstract interpreters. In PLDI06: ACM SIGPLAN Conference on
+Programming Language Design and Implementation 2006. doi:10.1145/1133981.1134026
+[36] Sumit Gulwani, Ashish Tiwari, and George C. Necula. 2005. Join Algorithms for the Theory of Uninterpreted Functions.
+In FSTTCS 2004: Foundations of Software Technology and Theoretical Computer Science, Kamal Lodaya and Meena
+Mahajan (Eds.). Springer Berlin Heidelberg, Berlin, Heidelberg, 311–323. ISBN 978-3-540-30538-5.
+[37] 
+Loke Gustafsson and Erik Magnusson. 2025. Oatlog: A high-performance e-graph engine. Master’s thesis. Chalmers
+University of Technology and the University of Gothenburg.
+[38] Jakob Hartmann, Guoliang He, and Eiko Yoneki. 2024. Optimizing Tensor Computation Graphs with Equality Saturation
+and Monte Carlo Tree Search. In PACT ’24: International Conference on Parallel Architectures and Compilation Techniques.
+doi:10.1145/3656019.3689611
+[39] Sijie Kong, Jingtao Xia, Daniel Ruelas-Petrisko, Zachary D. Sisco, Jonathan Balkind, and Gus Henry Smith. 2026.
+Improving Equality Saturation for EDA via Semantic E-Graphs. Proceedings of the ACM on Programming Languages 10
+(8 6 2026). Issue PLDI. doi:10.1145/3808299
+[40] Matthieu Lemerre. 2023. SSA Translation Is an Abstract Interpretation. Proc. ACM Program. Lang. 7, POPL, Article 65
+(Jan. 2023), 30 pages. doi:10.1145/3571258
+[41] Sorin Lerner, David Grove, and Craig Chambers. 2002. Composing dataflow analyses and transformations. In Proceedings
+of the 29th ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (Portland, Oregon) (POPL ’02).
+Association for Computing Machinery, New York, NY, USA, 270–282. ISBN 1581134509. doi:10.1145/503272.503298
+
+Equality Saturation as an Abstract Interpretation 23
+[42] Dorian Lesbre and Matthieu Lemerre. 2024. Compiling with Abstract Interpretation. Proc. ACM Program. Lang. 8,
+PLDI, Article 162 (June 2024), 26 pages. doi:10.1145/3656392
+[43] Dorian Lesbre and Matthieu Lemerre. 2026. A Lattice of Union-Finds. (10 2026).
+[44] 
+Dorian Lesbre, Matthieu Lemerre, Hichem Rami Ait-El-Hara, and François Bobot. 2025. Relational Abstractions Based
+on Labeled Union-Find. Proc. ACM Program. Lang. 9, PLDI, Article 195 (June 2025), 26 pages. doi:10.1145/3729298
+[45] Jules Merckx, Tim Besard, and Bjorn De Sutter. 2026. Equality Saturation for Optimizing High-Level Julia IR. ACM
+Transactions on Architecture and Code Optimization 23 (22 3 2026). Issue 1. doi:10.1145/3795883
+[46] Antoine Miné. 2006. Symbolic Methods to Enhance the Precision of Numerical Abstract Domains. In Verification, Model
+Checking, and Abstract Interpretation, E. Allen Emerson and Kedar S. Namjoshi (Eds.). Springer Berlin Heidelberg,
+Berlin, Heidelberg, 348–363. ISBN 978-3-540-31622-0.
+[47] Chandrakana Nandi, Max Willsey, Adam Anderson, James R. Wilcox, Eva Darulova, Dan Grossman, and Zachary
+Tatlock. 2020. Synthesizing structured CAD models with equality saturation and inverse transformations. In Proceedings
+of the 41st ACM SIGPLAN Conference on Programming Language Design and Implementation (London, UK) (PLDI 2020).
+Association for Computing Machinery, New York, NY, USA, 31–44. ISBN 9781450376136. doi:10.1145/3385412.3386012
+[48] Charles Gregory Nelson. 1980. Techniques for program verification. Ph. D. Dissertation. Stanford, CA, USA. AAI8011683.
+[49] Hung Q. Ngo, Ely Porat, Christopher Ré, and Atri Rudra. 2018. Worst-case Optimal Join Algorithms. J. ACM 65 (13 3
+2018). Issue 3. doi:10.1145/3180143
+[50] 
+Abdul Rafae Noor, Dhruv Baronia, Akash Kothari, Muchen Xu, Charith Mendis, and Vikram S. Adve. 2025. MISAAL:
+Synthesis-Based Automatic Generation of Efficient and Retargetable Semantics-Driven Optimizations. Proceedings of
+the ACM on Programming Languages 9 (10 6 2025). Issue PLDI. doi:10.1145/3729301
+[51] Pavel Panchekha, Alex Sanchez-Stern, James R. Wilcox, and Zachary Tatlock. 2015. Automatically improving accuracy
+for floating point expressions. In Proceedings of the 36th ACM SIGPLAN Conference on Programming Language Design
+and Implementation (Portland, OR, USA) (PLDI ’15). Association for Computing Machinery, New York, NY, USA, 1–11.
+ISBN 9781450334686. doi:10.1145/2737924.2737959
+[52] Rolph Recto and Andrew C. Myers. 2023. A Compiler from Array Programs to Vectorized Homomorphic Encryption.
+arXiv:2311.06142 [cs.PL] https://arxiv.org/abs/2311.06142
+[53] 
+Nico Reissmann, Jan Christian Meyer, Helge Bahmann, and Magnus Själander. 2020. RVSDG: An Intermediate
+Representation for Optimizing Compilers. ACM Trans. Embed. Comput. Syst. 19, 6, Article 49 (Dec. 2020), 28 pages.
+doi:10.1145/3391902
+[54] B. K. Rosen, M. N. Wegman, and F. K. Zadeck. 1988. Global value numbers and redundant computations. In Proceedings of
+the 15th ACM SIGPLAN-SIGACT symposium on Principles of programming languages - POPL ’88. doi:10.1145/73560.73562
+[55] Tarik Rosin, Marcel Ullrich, and Sebastian Hack. 2026. Associativity and Commutativity in Equality Saturation.
+arXiv:2610.01198 [cs.PL] https://arxiv.org/abs/2610.01198
+[56] Brett Saiki, Jackson Brough, Jonas Regehr, Jesus Ponce, Varun Pradeep, Aditya Akhileshwaran, Zachary Tatlock, and
+Pavel Panchekha. 2025. Target-Aware Implementation of Real Expressions. In ASPLOS ’25: 30th ACM International
+Conference on Architectural Support for Programming Languages and Operating Systems. doi:10.1145/3669940.3707277
+[57] Rudi Schneider, Marcus Rossel, Amir Shaikhha, Andrés Goens, Thomas Kœhler, and Michel Steuwer. 2025. Slotted
+E-Graphs: First-Class Support for (Bound) Variables in E-Graphs. Proceedings of the ACM on Programming Languages
+9 (10 6 2025). Issue PLDI. doi:10.1145/3729326
+[58] Julien Simonnet, Matthieu Lemerre, and Mihaela Sighireanu. 2026. AADT: Abstract Abstract Data Types. Proceedings
+of the ACM on Programming Languages 10 (1 10 2026). Issue OOPSLA2. doi:10.1145/3839523
+[59] Taylor Simpson, Keith Cooper, and L. Simpson. 1997. SCC-based value numbering. (02 1997).
+[60] Eytan Singher and Shachar Itzhaky. 2023. Colored E-Graph: Equality Reasoning with Conditions.
+arXiv:2305.19203 [cs.PL] https://arxiv.org/abs/2305.19203
+[61] 
+Eytan Singher and Shachar Itzhaky. 2024. Easter Egg: Equality Reasoning Based on E-Graphs with Multiple Assump-
+tions. In 2024 Formal Methods in Computer-Aided Design (FMCAD). 70–83. doi:10.34727/2024/isbn.978-3-85448-065-5_13
+[62] Zachary D. Sisco, Sijie Kong, Daniel Ruelas-Petrisko, Jingtao Xia, Julian Springer, Varun Rao, Spencer Wang, Gus Henry
+Smith, Ben Hardekopf, and Jonathan Balkind. 2026. Fungible Memories for Automated Technology Mapping and
+Retargeting. Proceedings of the ACM on Programming Languages 10 (8 6 2026). Issue PLDI. doi:10.1145/3808294
+[63] Gus Henry Smith, Colin Knizek, Daniel Petrisko, Zachary Tatlock, Jonathan Balkind, Gilbert Louis Bernstein, Haobin
+Ni, and Chandrakana Nandi. 2024. Scaling Program Synthesis Based Technology Mapping with Equality Saturation.
+arXiv:2411.11036 [cs.PL] https://arxiv.org/abs/2411.11036
+[64] Dan Suciu, Yisu Remy Wang, and Yihong Zhang. 2025. Semantic Foundations of Equality Saturation. In 28th In-
+ternational Conference on Database Theory (ICDT 2025) (Leibniz International Proceedings in Informatics (LIPIcs),
+Vol. 328), Sudeepa Roy and Ahmet Kara (Eds.). Schloss Dagstuhl – Leibniz-Zentrum für Informatik, Dagstuhl, Germany,
+11:1–11:18. ISBN 978-3-95977-364-5. doi:10.4230/LIPIcs.ICDT.2025.11
+
+24 Russel Arbore, Alvin Cheung, and Max Willsey
+[65] Ross Tate, Michael Stepp, Zachary Tatlock, and Sorin Lerner. 2009. Equality saturation: a new approach to optimization.
+SIGPLAN Not. 44, 1 (Jan. 2009), 264–276. doi:10.1145/1594834.1480915
+[66] 
+Ross Tate, Michael Stepp, Zachary Tatlock, and Sorin Lerner. 2010. Translating between PEGs and CFGs. Technical
+Report. University of California, San Diego. http://www.cs.cornell.edu/~ross/publications/eqsat/
+[67] Alexa VanHattum, Rachit Nigam, Vincent T. Lee, James Bornholt, and Adrian Sampson. 2021. Vectorization for digital
+signal processors via equality saturation. In ASPLOS ’21: 26th ACM International Conference on Architectural Support
+for Programming Languages and Operating Systems. doi:10.1145/3445814.3446707
+[68] Yisu Remy Wang, Shana Hutchison, Jonathan Leang, Bill Howe, and Dan Suciu. 2020. SPORES: sum-product optimiza-
+tion via relational equality saturation for large scale linear algebra. Proc. VLDB Endow. 13, 12 (July 2020), 1919–1932.
+doi:10.14778/3407790.3407799
+[69] Mark N. Wegman and F. Kenneth Zadeck. 1991. Constant propagation with conditional branches. ACM Trans. Program.
+Lang. Syst. 13, 2 (April 1991), 181–210. doi:10.1145/103135.103136
+[70] 
+Max Willsey, Chandrakana Nandi, Yisu Remy Wang, Oliver Flatt, Zachary Tatlock, and Pavel Panchekha. 2021.
+egg: Fast and extensible equality saturation. Proc. ACM Program. Lang. 5, POPL, Article 23 (Jan. 2021), 29 pages.
+doi:10.1145/3434304
+[71] 
+Chenming Wu, Haisen Zhao, Chandrakana Nandi, Jeffrey I. Lipton, Zachary Tatlock, and Adriana Schulz. 2019.
+Carpentry compiler. ACM Transactions on Graphics 38 (8 11 2019). Issue 6. doi:10.1145/3355089.3356518
+[72] 
+Ganxiang Yang, Paige Raun, Runzhou Tao, and Ronghui Gu. 2026. Equality Saturation for Quantum Circuit Optimiza-
+tion. Proceedings of the ACM on Programming Languages 10 (8 6 2026). Issue PLDI. doi:10.1145/3808254
+[73] Yichen Yang, Phitchaya Mangpo Phothilimtha, Yisu Remy Wang, Max Willsey, Sudip Roy, and Jacques Pienaar.
+2021. Equality Saturation for Tensor Graph Superoptimization. In Proceedings of Machine Learning and Systems.
+arXiv:2101.01332
+[74] Jiaqi Yin, Zhan Song, Chen Chen, Yaohui Cai, Zhiru Zhang, and Cunxi Yu. 2025. e-boost: Boosted E-Graph Extraction
+with Adaptive Heuristics and Exact Solving. arXiv preprint arXiv:2508.13020 (2025).
+[75] George Zakhour, Pascal Weisenburger, Jahrim Gabriele Cesario, and Guido Salvaneschi. 2025. Dis/Equality Graphs.
+Proceedings of the ACM on Programming Languages 9 (7 1 2025). Issue POPL. doi:10.1145/3704913
+[76] 
+Abd-El-Aziz Zayed and Christophe Dubach. 2025. DialEgg: Dialect-Agnostic MLIR Optimizer using Equality Saturation
+with Egglog. In CGO ’25: 23rd ACM/IEEE International Symposium on Code Generation and Optimization. doi:10.1145/
+3696443.3708957
+[77] Yihong Zhang, Yisu Remy Wang, Oliver Flatt, David Cao, Philip Zucker, Eli Rosenthal, Zachary Tatlock, and Max
+Willsey. 2023. Better Together: Unifying Datalog and Equality Saturation. Proc. ACM Program. Lang. 7, PLDI, Article
+125 (June 2023), 25 pages. doi:10.1145/3591239
+[78] 
+Yihong Zhang, Yisu Remy Wang, Max Willsey, and Zachary Tatlock. 2022. Relational e-matching. Proc. ACM Program.
+Lang. 6, POPL, Article 35 (Jan. 2022), 22 pages. doi:10.1145/3498696
+[79] Yifan Zhao, Hashim Sharif, Vikram Adve, and Sasa Misailovic. 2024. Felix: Optimizing Tensor Programs with Gradient
+Descent. In ASPLOS ’24: 29th ACM International Conference on Architectural Support for Programming Languages and
+Operating Systems, Volume 3. doi:10.1145/3620666.3651348
+[80] 
+Philip Zucker. 2024. Co-Egraphs: Streams, Unification, PEGs, Rational Lambdas. https://www.philipzucker.com/
+coegraph/
+[81] Philip Zucker. 2025. Omelets Need Onions: E-graphs Modulo Theories via Bottom-up E-matching.
+arXiv:2504.14340 [cs.PL] https://arxiv.org/abs/2504.14340
+[82] Philip Zucker. 2026. Lifting E-Graphs: A Function Isn’t a Constant. arXiv:2606.22734 [cs.PL] https://arxiv.org/abs/
+2606.22734
+
+Equality Saturation as an Abstract Interpretation 25
+A Soundness Properties
+We begin by showing that each of Entry
+#
+, Assign
+#
+, Guard
+#
+, are sound and complete. We then
+characterize when Join
+# 
+is sound (though incomplete). Finally, we show that F 
+# 
+and F 
+#
+E
+# 
+are sound.
+We fix a program with locations L and graph 𝑔 ∈ L → S.
+A.1 Soundness and Completeness of Entry
+#
+, Assign
+#
+, and Guard
+#
+We use Σ
+𝑙 
+(𝑆) ≜ {Σ | (𝑙, Σ) ∈ 𝑆 } in our theorems to get the set of concrete stores at a location 𝑙.
+Lemma A.1 (Soundness and Completeness of Entry
+#
+). ∀𝑆 ∈ P (L×Σ), Σ
+𝑙
+0 
+(F (𝑆)) = 𝛾
+Σ
+# 
+(Entry
+#
+)
+.
+Proof. By definition of Entry
+#
+, 𝛾
+Σ
+# 
+, F , and the interpretation of symbolic variables. □
+For Assign
+# 
+and Guard
+#
+, we use a result of subst:
+Lemma A.2 (subst Mirrors Expression Evaluation). Let 𝜎 ∈ Σ and (𝜎
+#
+, 𝜙) ∈ Σ
+# 
+where
+𝛾
+Σ
+# 
+(𝜎
+#
+, 𝜙) = 𝜎, 𝑒 ∈ E, and 𝑣, 𝜙
+′ 
+= subst(𝑒)(𝜎
+#
+). Then:
+(1) 𝛾
+Σ
+# 
+(𝜎
+#
+, 𝜙) = 𝛾
+Σ
+# 
+(𝜎
+#
+, 𝜙 ∧ 𝜙
+′
+).
+(2) ∀Γ ∈ Γ, Γ ⊨ 𝜙 ∧ 𝜙
+′ 
+=⇒ Γ(𝑣) = J𝑒K(Γ ◦ 𝜎
+#
+).
+Proof. 
+The first result follows from subst only introducing constraints that equate determined
+symbolic values with function applications of symbolic values, so the modeling of symbolic values
+in the image of 𝜎
+# 
+is unchanged. The second follows by structural induction on 𝑒:
+• If 𝑒 is a program variable 𝑥 then J𝑒K(Γ ◦ 𝜎
+#
+) = Γ(𝜎
+# 
+(𝑥)), and 𝜎
+# 
+(𝑥) = 𝑣 by the definition of subst.
+• If 𝑒 is an application 𝑓 (𝑒
+𝑘 
+), 𝑣
+𝑖
+, 𝜙
+𝑖 
+= subst(𝑒
+𝑖 
+)(𝜎
+#
+), and Γ(𝑣
+𝑖 
+) = J𝑒
+𝑖 
+K(Γ ◦ 𝜎
+#
+) for all 𝑖 from 1 to
+𝑘, then 𝜙
+′ 
+= (𝑣 = 𝑓 (𝑣
+1
+, . . . , 𝑣
+𝑘 
+)) ∧ 
+Ó
+𝑖 
+𝜙
+𝑖 
+by the definition of subst, so by assumption Γ(𝑣) =
+𝑓 (Γ(𝑣
+1
+), . . . , Γ(𝑣
+𝑘 
+)) = 𝑓 (J𝑒
+1
+K(Γ ◦ 𝜎
+#
+), . . . , J𝑒
+𝑘 
+K(Γ ◦ 𝜎
+#
+)) = J𝑒K(Γ ◦ 𝜎
+#
+).
+□
+Lemma A.3 (Soundness and Completeness of Assign
+#
+). Let 𝑠
+# 
+∈ L → Σ
+#
+⊥ 
+and 𝑙 ∈ L so that
+𝑔(𝑙) = Assign(𝑙
+′
+, 𝑥, 𝑒). Then, 𝛾
+Σ
+# 
+(Assign
+# 
+(𝑠
+# 
+(𝑙
+′
+), 𝑥, 𝑒)) = Σ
+𝑙 
+(F (𝛾
+Σ
+# 
+(𝑠
+#
+))).
+Proof. By definition of Assign
+#
+, 𝛾
+Σ
+# 
+, F , and Theorem A.2. □
+Lemma A.4 (Soundness and Completeness of Guard
+#
+). Let 𝑠
+# 
+∈ L → Σ
+#
+⊥ 
+and 𝑙 ∈ L so that
+𝑔(𝑙) = Guard(𝑙
+′
+, 𝑐, 𝑒). Then, 𝛾
+Σ
+# 
+(Guard
+# 
+(𝑠
+# 
+(𝑙
+′
+), 𝑐, 𝑒)) = Σ
+𝑙 
+(F (𝛾
+Σ
+# 
+(𝑠
+#
+))).
+Proof. By definition of Guard
+#
+, 𝛾
+Σ
+# 
+, F , and Theorem A.2. □
+A.2 Soundness of Join
+#
+Join
+# 
+is not sound when applied to an arbitrary 𝑙 ∈ L and pair of abstract stores.
+Example A.5. Consider the following example adapted from Lemerre [40]:
+• Fix a 𝑙
+𝑛 
+∈ L where 𝑔(𝑙
+𝑛 
+) = Join(𝑙
+′
+, 𝑙
+′′
+).
+• 𝜎
+#
+1 
+≜ [𝑥 ↦ → 𝑣
+5
+, 𝑦 ↦ → 𝑣
+2
+] and 𝜎
+#
+2 
+≜ [𝑥 ↦ → 𝑣
+5
+, 𝑦 ↦ → 𝑣
+3
+].
+• 𝜙
+1 
+≜ 𝑣
+1 
+= 1 ∧ 𝑣
+2 
+= 2 ∧ 𝑣
+3 
+= 3 ∧ 𝑣
+4 
+= 𝑦
+𝑛 
+∧ 𝑣
+5 
+= 𝑣
+1 
++ 𝑣
+4 
+and 𝜙
+2 
+≜ 𝜙
+1
+.
+• Note that [𝑥 ↦ → 1, 𝑦 ↦ → 2] ∈ Σ
+𝑙 
+(𝛾
+Σ
+# 
+(𝜎
+#
+1 
+, 𝜙
+1
+)) and [𝑥 ↦ → 1, 𝑦 ↦ → 3] ∈ Σ
+𝑙 
+(𝛾
+Σ
+# 
+(𝜎
+#
+2 
+, 𝜙
+2
+)).
+• Join
+# 
+(𝑙
+𝑛
+, (𝜎
+#
+1 
+, 𝜙
+1
+), (𝜎
+#
+2 
+, 𝜙
+2
+)) = ([𝑥 ↦ → 𝑣
+6
+, 𝑦 ↦ → 𝑣
+7
+], 𝜙
+1 
+∧ 𝑣
+6 
+= 𝑥
+𝑛 
+∧ 𝑣
+7 
+= 𝑦
+𝑛 
+∧ 𝑣
+5 
+= 𝑣
+6
+).
+• 
+Neither [𝑥 ↦ → 1, 𝑦 ↦ → 2] nor [𝑥 ↦ → 1, 𝑦 ↦ → 3] are in 𝛾
+Σ
+# 
+(Join
+# 
+(𝑙
+𝑛
+, (𝜎
+#
+1 
+, 𝜙
+1
+), (𝜎
+#
+2 
+, 𝜙
+2
+))), since in
+neither concrete store is 𝑥 = 1 + 𝑦.
+
+26 Russel Arbore, Alvin Cheung, and Max Willsey
+The problem is that symbolic variables at 𝑙
+𝑛 
+appear in both 𝜙
+1 
+and 𝜙
+2 
+while we are evaluating
+Join
+# 
+at 𝑙
+𝑛 
+, which creates spurious relations. Intuitively, this cannot happen in practice (when used
+in F ), because a symbolic variable can only appear in the constraints at locations dominated by
+the location of the symbolic variable. It cannot be the case that both predecessors of a Join state
+dominate the state’s location, so ⊔
+′ 
+will filter out non-dominating symbolic variables from the
+created constraint set. Thus, we prove a soundness theorem with a stronger pre-condition.
+Definition A.6 (Occurs). A location 𝑙 ∈ L occurs in a constraint if one of its equalities is 𝑣 = 𝑥
+𝑙 
+,
+for some 𝑥
+𝑙 
+∈ X
+#
+. A location occurs in (𝜎
+#
+, 𝜙) ∈ Σ
+# 
+if it occurs in 𝜙 and no location occurs in ⊥.
+Lemma A.7 (Join
+# 
+Over-approximates ∪). Let 𝑙 ∈ L and 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ Σ
+#
+⊥ 
+where 𝑙 occurs in one of 𝑠
+#
+1 
+or
+𝑠
+#
+2 
+only if the other is not ⊥ and 𝑙 does not occur in it. Then, 𝛾
+Σ
+# 
+(Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+)) ⊇ 𝛾
+Σ
+# 
+(𝑠
+#
+1 
+) ∪ 𝛾
+Σ
+# 
+(𝑠
+#
+2 
+).
+Proof. 
+We just argue that 𝛾
+Σ
+# 
+(Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+)) ⊇ 𝛾
+Σ
+# 
+(𝑠
+#
+1 
+)
+, and 𝛾
+Σ
+# 
+(Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+)) ⊇ 𝛾
+Σ
+# 
+(𝑠
+#
+2 
+) 
+fol-
+lows by the same logic. If 𝑠
+#
+1 
+is ⊥, then 𝛾
+Σ
+# 
+(𝑠
+#
+1 
+) = ∅, so the goal holds trivially. Thus, we will focus
+on the case where 𝑠
+#
+1 
+= (𝜎
+#
+1 
+, 𝜙
+1
+).
+Let 𝜎
+#
+, 𝜙 = Join
+# 
+(𝑙, (𝜎
+#
+1 
+, 𝜙
+1
+), 𝑠
+#
+2 
+)
+. We first argue that 𝛾
+Σ
+# 
+(𝜎
+#
+, 𝜙) ⊇ 𝛾
+Σ
+# 
+(𝜎
+#
+1 
+, 𝜙
+1
+)
+. Consider Γ
+1 
+∈ Γ
+where Γ
+1 
+⊨ 𝜙
+1
+. Then, Γ
+1 
+◦ 𝜎
+#
+1 
+∈ 𝛾
+Σ
+# 
+(𝜎
+#
+1 
+, 𝜙
+1
+)
+, and this accounts for all elements of 𝛾
+Σ
+# 
+(𝜎
+#
+1 
+, 𝜙
+1
+)
+. We
+define Γ ∈ Γ where Γ ⊨ 𝜙 and Γ ◦ 𝜎
+# 
+= Γ
+1 
+◦ 𝜎
+#
+1 
+, which will show that Γ
+1 
+◦ 𝜎
+#
+1 
+∈ 𝛾
+Σ
+# 
+(𝜎
+#
+, 𝜙)
+. Consider:
+Γ ≜ [𝑣 ∈ V ↦ →
+(
+Γ
+1 
+(𝜎
+#
+1 
+(𝑥)) if ∃𝑥 ∈ X, 𝜎
+# 
+(𝑥) = 𝑣
+Γ
+1 
+(𝑣) otherwise 
+]
+It is straightforward that Γ ◦ 𝜎
+# 
+= Γ
+1 
+◦ 𝜎
+#
+1 
+by the definition of Γ (for any symbolic value in the
+image of 𝜎
+#
+1 
+, Γ is defined to give the same concrete value as Γ
+1 
+◦ 𝜎
+#
+1 
+).
+First, consider the case where 𝑠
+#
+2 
+= (𝜎
+#
+2 
+, 𝜙
+2
+). Since 𝑙 does not occur in at least one of 𝜙
+1 
+or 𝜙
+2
+,
+it does not occur in 𝜙
+1 
+⊔
+′ 
+𝜙
+2
+. Γ only differs from Γ
+1 
+for 𝑣 ∈ V when there is a 𝑥 ∈ X such that
+𝜎
+# 
+(𝑥) = 𝑣, which constitute fresh symbolic values not appearing in 𝜙
+1 
+⊔
+′ 
+𝜙
+2
+. Thus, Γ ⊨ 𝜙
+1 
+⊔
+′ 
+𝜙
+2
+.
+Second, consider the case where 𝑠
+#
+2 
+= ⊥
+. Then, by assumption 𝑙 does not occur in 𝜙
+1
+. Γ only
+differs from Γ
+1 
+for 𝑣 ∈ V when there is a 𝑥 ∈ X such that 𝜎
+# 
+(𝑥) = 𝑣, which constitute fresh symbolic
+values not appearing in 𝜙
+1
+. Thus, Γ ⊨ 𝜙
+1
+.
+For the constraints of the form 𝑣
+𝑥 
+= 𝑥
+𝑙 
+(for 𝑥 ∈ X), Γ satisfies them trivially since symbolic
+variables may evaluate to any concrete value.
+The constraints in 𝜓 fall into three categories. The first category equates the created symbolic
+values (those in the image of 𝜎
+#
+) with symbolic values that they are equal to in both predecessors.
+The second category equates created symbolic values corresponding to variables that are equal
+to each other in both predecessors. The third category constraints the created symbolic values
+with analysis results from A, specifically taking the join of the results from the preceding abstract
+stores. Γ assigns values to the created symbolic values by getting the possible values of the program
+variables from 𝑠
+#
+1 
+and assigns the rest of the symbolic values the same value that they were assigned
+to from the predecessor. Thus, all three categories of constraints are satisfied, since they are all
+derived from constraints that hold in the predecessor.
+Γ satisfies all of the constraints in 𝜙, so Γ ⊨ 𝜙. □
+Lemma A.8 (Soundness of Join
+#
+). Let 𝑠
+# 
+∈ L → Σ
+#
+⊥ 
+and 𝑙 ∈ L such that 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+).
+If 𝑙 occurs in one of 𝑠
+# 
+(𝑙
+′
+) or 𝑠
+# 
+(𝑙
+′′
+) only if the other is not ⊥ and 𝑙 does not occur in it, then
+𝛾
+Σ
+# 
+(Join
+# 
+(𝑙, 𝑠
+# 
+(𝑙
+′
+), 𝑠
+# 
+(𝑙
+′′
+))) ⊇ Σ
+𝑙 
+(F (𝛾
+Σ
+# 
+(𝑠
+#
+))).
+Proof. By definition of F and Theorem A.7. □
+
+Equality Saturation as an Abstract Interpretation 27
+A.3 Soundness of F 
+#
+Not every element of L → Σ
+#
+⊥ 
+will result in sound calls to Join
+# 
+(see Theorem A.5). We consider a
+restricted subset and show that F 
+# 
+maps elements of this subset to elements of this subset.
+Definition A.9 (Restricted L → Σ
+#
+⊥
+). 𝑠
+# 
+∈ L → Σ
+#
+⊥ 
+is restricted for 𝑙 ∈ L when for any 𝑙
+𝑇 
+∈ L \ {𝑙 },
+if there is an acyclic path from 𝑙
+0 
+to 𝑙
+𝑇 
+that contains 𝑙 in 𝑔, then 𝑙
+𝑇 
+does not occur in 𝑠
+# 
+(𝑙). 𝑠
+# 
+is
+restricted if it is restricted for all locations.
+Theorem A.10 (⊥ is Restricted). [𝑙 ∈ L ↦ → ⊥] is restricted.
+Proof. No location occurs in ⊥, so the restricted condition is satisfied at every location. □
+Theorem A.11 (F 
+# 
+Preserves Restriction). For all restricted 𝑠
+# 
+∈ L → Σ
+#
+⊥
+, F 
+# 
+(𝑠
+#
+) is restricted.
+Proof. Consider 𝑙 ∈ L. We match on the definition of F 
+# 
+(𝑠
+#
+)(𝑙):
+• 
+If 𝑔(𝑙) = Entry, then the only location that may occur in F 
+# 
+(𝑠
+#
+)(𝑙) is 𝑙
+0 
+(by definition of Entry
+#
+),
+so F 
+# 
+(𝑠
+#
+) is restricted at 𝑙.
+• If 𝑔(𝑙) = Assign(𝑙
+′
+, 𝑥, 𝑒), then the set of locations occurring in 𝑠
+# 
+(𝑙
+′
+) is the same as in F 
+# 
+(𝑠
+#
+)(𝑙)
+(by definition of Assign
+#
+). The set of acyclic paths containing 𝑙 is a strict subset of those containing
+𝑙
+′
+, so F 
+# 
+(𝑠
+#
+) is restricted at 𝑙.
+• If 𝑔(𝑙) = Guard(𝑙
+′
+, 𝑐, 𝑒), then the goal follows by similar logic as with the Assign case.
+• If 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+) ∧ 𝑠
+# 
+(𝑙
+′
+) ≠ ⊥ ∧ 𝑠
+# 
+(𝑙
+′′
+) ≠ ⊥, then a location occurs in F 
+# 
+(𝑠
+#
+)(𝑙) if and only if
+it occurs in 𝑠
+# 
+(𝑙
+′
+) and 𝑠
+# 
+(𝑙
+′′
+) or the location is 𝑙 (by definition of Join
+#
+). Pick an arbitrary acyclic
+path containing (but not terminated at) 𝑙 and call its endpoint 𝑙
+𝑇 
+. This path must contain exactly
+one of 𝑙
+′ 
+or 𝑙
+′′
+. If it contains 𝑙
+′
+, then 𝑙
+𝑇 
+must not occur in 𝑠
+# 
+(𝑙
+′
+) (by assumption). Thus, 𝑙
+𝑇 
+must
+not occur in F 
+# 
+(𝑠
+#
+)(𝑙). The same logic holds if the path contains 𝑙
+′′
+, so F 
+# 
+(𝑠
+#
+) is restricted at 𝑙.
+• If 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+) ∧ 𝑠
+# 
+(𝑙
+′
+) ≠ ⊥ ∧ 𝑠
+# 
+(𝑙
+′′
+) = ⊥, then the set of locations occurring in F 
+# 
+(𝑠
+#
+)(𝑙) is
+the set of locations occurring in 𝑠
+# 
+(𝑙
+′
+) with the addition of 𝑙. The set of acyclic paths containing 𝑙
+is not a strict subset of those containing 𝑙
+′
+, but the set of terminators of acyclic paths containing
+𝑙 is a strict subset of those containing 𝑙
+′ 
+(in particular, 𝑙 is not a terminator of any acyclic path
+containing but not ending at 𝑙 while it is for 𝑙
+′
+), so F 
+# 
+(𝑠
+#
+) is restricted at 𝑙.
+• 
+If 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+) ∧ 𝑠
+# 
+(𝑙
+′
+) = ⊥ ∧ 𝑠
+# 
+(𝑙
+′′
+) ≠ ⊥, then by similar reasoning F 
+# 
+(𝑠
+#
+) is restricted at 𝑙.
+In all cases, F 
+# 
+(𝑠
+#
+) is restricted at 𝑙, for all 𝑙 ∈ L, so F 
+# 
+(𝑠
+#
+) is restricted. □
+Theorem A.10 and Theorem A.11 in combination allow us to compute our analysis by repeated
+application of F 
+# 
+beginning at [𝑙 ∈ L ↦ → ⊥], since restriction is preserved at each step.
+Theorem A.12 (Soundness of F 
+#
+). For all restricted 𝑠
+# 
+∈ L → Σ
+#
+⊥
+, F (𝛾 (𝑠
+#
+)) ⊆ 𝛾 (F 
+# 
+(𝑠
+#
+)).
+Proof. Consider a restricted 𝑠
+# 
+∈ L → Σ
+#
+⊥
+—for any 𝑙 ∈ L where 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+), 𝑙 will not
+occur in at least one of 𝑠
+# 
+(𝑙
+′
+) or 𝑠
+# 
+(𝑙
+′′
+) (an acyclic path from 𝑙
+0 
+to 𝑙 will contain either 𝑙
+′ 
+or 𝑙
+′′
+, so
+Theorem A.9 applies). This means that if 𝑠
+# 
+(𝑙
+′
+) and 𝑠
+# 
+(𝑙
+′′
+) are both not ⊥, then Join
+# 
+will be sound
+at 𝑙, by Theorem A.8. If both 𝑠
+# 
+(𝑙
+′
+) and 𝑠
+# 
+(𝑙
+′′
+) are ⊥, then Join
+# 
+(𝑙, 𝑠
+# 
+(𝑙
+′
+), 𝑠
+# 
+(𝑙
+′′
+)) = ⊥ which is sound,
+again by Theorem A.8. Consider the case where exactly one of 𝑠
+# 
+(𝑙
+′
+) and 𝑠
+# 
+(𝑙
+′′
+) is ⊥—without loss
+of generality, 𝑠
+# 
+(𝑙
+′′
+) = ⊥. Then, 𝑙
+′ 
+must occur on an acyclic path from 𝑙
+0 
+to 𝑙, so Theorem A.9 applies
+and Join
+# 
+will be sound by Theorem A.8. Thus, in each application of an abstract transformer in F 
+#
+,
+we can use Theorem A.1, Theorem A.3, Theorem A.4, and Theorem A.8 to show soundness. □
+Theorem A.13 (Soundness of Constrained Symbolic Values Analysis). For all restricted
+𝑠
+# 
+∈ L → Σ
+#
+⊥ 
+that are fixpoints of F 
+# 
+(𝑠
+# 
+= F 
+# 
+(𝑠
+#
+)), 𝛾 (𝑠
+#
+) ⊇ lfp(F ).
+Proof. Let F
+0 
+≜ ∅ and F
+𝑛+1 
+≜ F (F
+𝑛 
+). We use induction to show that ∀𝑛 ∈ N, 𝛾 (𝑠
+#
+) ⊇ F
+𝑛 
+.
+
+28 Russel Arbore, Alvin Cheung, and Max Willsey
+• In the base case, 𝛾 (𝑠
+#
+) ⊇ ∅ = F
+0
+.
+• In the inductive case, given 𝛾 (𝑠
+#
+) ⊇ F
+𝑛
+, we know by monotonicity of F that F (𝛾 (𝑠
+#
+)) ⊇ F
+𝑛+1
+.
+Then, we know by Theorem A.12 that 𝛾 (F 
+# 
+(𝑠
+#
+)) ⊇ F (𝛾 (𝑠
+#
+)) ⊇ F
+𝑛+1
+, and by assumption
+𝛾 (𝑠
+#
+) = 𝛾 (F 
+# 
+(𝑠
+#
+)) ⊇ F (𝛾 (𝑠
+#
+)) ⊇ F
+𝑛+1
+.
+For every (𝑙, Σ) ∈ lfp(F ), there is some 𝑛 ∈ N such that (𝑙, Σ) ∈ F
+𝑛 
+, so (𝑙, Σ) ∈ 𝛾 (𝑠
+#
+). □
+A.4 Soundness of F 
+#
+E
+#
+Based on the properties of E
+# 
+given in Theorem 3.14, we can fairly easily show F 
+#
+E
+# 
+is sound:
+Theorem A.14 (F 
+#
+E
+# 
+Preserves Restriction). For all restricted 𝑠
+# 
+∈ L → Σ
+#
+⊥
+, F 
+#
+E
+# 
+(𝑠
+#
+) is restricted.
+Proof. F 
+# 
+preserves restriction and E
+# 
+does not introduce new symbolic variables in constraints,
+so it does not add new occurring locations in constraints, so it preserves restriction. □
+With Theorem A.14, we can compute our analysis by repeated application of F 
+#
+E
+# 
+, just like F 
+#
+.
+Theorem A.15 (Soundness of F 
+#
+E
+# 
+). For all restricted 𝑠
+# 
+∈ L → Σ
+#
+⊥
+, F (𝛾 (𝑠
+#
+)) ⊆ 𝛾 (F 
+#
+E
+# 
+(𝑠
+#
+)).
+Proof. 
+From Theorem A.12 we know that F (𝛾 (𝑠
+#
+)) ⊆ 𝛾 (F 
+# 
+(𝑠
+#
+)). E
+# 
+preserves models so
+F (𝛾 (𝑠
+#
+)) ⊆ 𝛾 (F 
+# 
+(𝑠
+#
+)) = 𝛾 (F 
+#
+E
+# 
+(𝑠
+#
+)). □
+Theorem A.16 (Soundness of Constrained Symbolic Values Analysis with E
+#
+). For all
+restricted 𝑠
+# 
+∈ L → Σ
+#
+⊥ 
+that are fixpoints of F 
+#
+E
+# 
+(𝑠
+# 
+= F 
+#
+E
+# 
+(𝑠
+#
+)), 𝛾 (𝑠
+#
+) ⊇ lfp(F ).
+Proof. By the same logic as in the proof of Theorem A.13, but using Theorem A.15. □
+B Dominance Properties
+We give a fixpoint-based description of dominance and show that our abstract domain over-
+approximates dominance—that is, there is a concretization function from our abstract domain to
+sets of dominating locations and our main transfer functions, F 
+# 
+and F 
+#
+E
+# 
+, over-approximate the
+dominance transfer function. We fix a program with locations L and graph 𝑔 ∈ L → S.
+B.1 Monotonicity and Store-Compatibility
+First, we show that our abstract transfer functions hold a weak form of monotonicity with respect
+to ⊢. Specifically, we give a notion of store-compatibility that pre-conditions monotonicity.
+Definition B.1 (Extended ⊢). We extend ⊢ to Σ
+#
+⊥ 
+as follows (for all (𝜎
+#
+1 
+, 𝜙
+1
+), (𝜎
+#
+2 
+, 𝜙
+2
+) ∈ Σ
+#
+):
+(𝜎
+#
+1 
+, 𝜙
+1
+) ⊢ (𝜎
+#
+2 
+, 𝜙
+2
+) ≜ 𝜙
+1 
+⊢ 𝜙
+2 
+⊥ ⊢ (𝜎
+#
+2 
+, 𝜙
+2
+) (𝜎
+#
+1 
+, 𝜙
+1
+)̸ ⊢ ⊥ ⊥ ⊢ ⊥
+We extend ⊢ to L → Σ
+#
+⊥ 
+point-wise. That is, for 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ L → Σ
+#
+⊥
+, 𝑠
+#
+1 
+⊢ 𝑠
+#
+2 
+≜ ∀𝑙 ∈ L, 𝑠
+#
+1 
+(𝑙) ⊢ 𝑠
+#
+2 
+(𝑙).
+Definition B.2 (Store-Compatibility). We say that 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ Σ
+#
+⊥ 
+are store-compatible when either:
+(1) 𝑠
+#
+1 
+= ⊥ or 𝑠
+#
+2 
+= ⊥.
+(2) 𝑠
+#
+1 
+= (𝜎
+#
+1 
+, 𝜙
+1
+), 𝑠
+#
+2 
+= (𝜎
+#
+2 
+, 𝜙
+2
+), and 𝜎
+#
+1 
+= 𝜎
+#
+2 
+.
+We extend store compatibility to L → Σ
+#
+⊥ 
+point-wise. That is, for 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ L → Σ
+#
+⊥
+, 𝑠
+#
+1 
+and 𝑠
+#
+2 
+are
+store-compatible when for all 𝑙 ∈ L, 𝑠
+#
+1 
+(𝑙) and 𝑠
+#
+2 
+(𝑙) are store-compatible.
+Lemma B.3 (Monotonicity of Assign
+#
+). Let 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ Σ
+#
+⊥
+. If 𝑠
+#
+1 
+⊢ 𝑠
+#
+2 
+and 𝑠
+#
+1 
+and 𝑠
+#
+2 
+are store
+compatible, then for all 𝑥 ∈ X and 𝑒 ∈ E, Assign
+# 
+(𝑠
+#
+1
+, 𝑥, 𝑒) ⊢ Assign
+# 
+(𝑠
+#
+2
+, 𝑥, 𝑒).
+
+Equality Saturation as an Abstract Interpretation 29
+Proof. Let 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ Σ
+#
+⊥ 
+such that 𝑠
+#
+1 
+⊢ 𝑠
+#
+2 
+and 𝑥 ∈ X and 𝑒 ∈ E. If 𝑠
+#
+1 
+= ⊥, then Assign
+# 
+(𝑠
+#
+1
+, 𝑥, 𝑒) = ⊥,
+so the goal holds. We thus focus on the case where 𝑠
+#
+1 
+= (𝜎
+#
+1 
+, 𝜙
+1
+), which implies 𝑠
+#
+2 
+= (𝜎
+#
+2 
+, 𝜙
+2
+). Since
+𝑠
+#
+1 
+and 𝑠
+#
+2 
+are store-compatible, 𝜎
+#
+1 
+= 𝜎
+#
+2 
+, and thus the created constraints in Assign
+# 
+(𝑠
+#
+1
+, 𝑥, 𝑒) and
+Assign
+# 
+(𝑠
+#
+2
+, 𝑥, 𝑒) (call these 𝜙
+′
+) are the same, and thus so are the new variable mappings. Since
+𝜙
+1 
+⊢ 𝜙
+2
+, 𝜙
+1 
+∧ 𝜙
+′ 
+⊢ 𝜙
+2 
+∧ 𝜙
+′
+, so Assign
+# 
+(𝑠
+#
+1
+, 𝑥, 𝑒) ⊢ Assign
+# 
+(𝑠
+#
+2
+, 𝑥, 𝑒). □
+Lemma B.4 (Monotonicity of Guard
+#
+). Let 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ Σ
+#
+⊥
+. If 𝑠
+#
+1 
+⊢ 𝑠
+#
+2 
+and 𝑠
+#
+1 
+and 𝑠
+#
+2 
+are store
+compatible, then for all 𝑐 ∈ C and 𝑒 ∈ E, Guard
+# 
+(𝑠
+#
+1
+, 𝑐, 𝑒) ⊢ Guard
+# 
+(𝑠
+#
+2
+, 𝑐, 𝑒).
+Proof. Let 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ Σ
+#
+⊥ 
+such that 𝑠
+#
+1 
+⊢ 𝑠
+#
+2 
+and 𝑐 ∈ C and 𝑒 ∈ E. If 𝑠
+#
+1 
+= ⊥, then Guard
+# 
+(𝑠
+#
+1
+, 𝑐, 𝑒) = ⊥,
+so the goal holds. We thus focus on the case where 𝑠
+#
+1 
+= (𝜎
+#
+1 
+, 𝜙
+1
+), which implies 𝑠
+#
+2 
+= (𝜎
+#
+2 
+, 𝜙
+2
+). Since
+𝑠
+#
+1 
+and 𝑠
+#
+2 
+are store-compatible, 𝜎
+#
+1 
+= 𝜎
+#
+2 
+, and thus the created constraints in Guard
+# 
+(𝑠
+#
+1
+, 𝑥, 𝑒) and
+Guard
+# 
+(𝑠
+#
+2
+, 𝑐, 𝑒) (call these 𝜙
+′
+) are the same. The new variable mappings are trivially the same since
+Guard
+# 
+does not modify it. Since 𝜙
+1 
+⊢ 𝜙
+2
+, 𝜙
+1 
+∧𝜙
+′ 
+⊢ 𝜙
+2 
+∧𝜙
+′
+, so Guard
+# 
+(𝑠
+#
+1
+, 𝑐, 𝑒) ⊢ Guard
+# 
+(𝑠
+#
+2
+, 𝑐, 𝑒). □
+Lemma B.5 (Monotonicity of Join
+#
+). Let 𝑠
+#
+1
+, 𝑠
+#
+2
+, 𝑠
+#
+3
+, 𝑠
+#
+4 
+∈ Σ
+#
+⊥
+. If 𝑠
+#
+1 
+⊢ 𝑠
+#
+3 
+, 𝑠
+#
+2 
+⊢ 𝑠
+#
+4 
+, 𝑠
+#
+1 
+and 𝑠
+#
+3 
+are
+store-compatible, and 𝑠
+#
+2 
+and 𝑠
+#
+4 
+are store-compatible, then for all 𝑙 ∈ L, Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) ⊢ Join
+# 
+(𝑙, 𝑠
+#
+3
+, 𝑠
+#
+4 
+)
+.
+Proof. Let 𝑠
+#
+1
+, 𝑠
+#
+2
+, 𝑠
+#
+3
+, 𝑠
+#
+4 
+∈ Σ
+#
+⊥ 
+such that 𝑠
+#
+1 
+⊢ 𝑠
+#
+3 
+and 𝑠
+#
+2 
+⊢ 𝑠
+#
+4 
+and 𝑙 ∈ L. If 𝑠
+#
+1 
+= ⊥ and 𝑠
+#
+2 
+= ⊥, then
+Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) = ⊥, so the goal holds. We thus focus on the case where at least one of 𝑠
+#
+1 
+or 𝑠
+#
+2 
+is not
+bottom. Without loss of generality, let us say that 𝑠
+#
+1 
+= (𝜎
+#
+1 
+, 𝜙
+1
+)
+, which implies 𝑠
+#
+3 
+= (𝜎
+#
+3 
+, 𝜙
+3
+)
+. The
+new variable mappings in Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) 
+and Join
+# 
+(𝑙, 𝑠
+#
+3
+, 𝑠
+#
+4 
+) 
+are the same by definition, so we just
+need to show ⊢ holds between the new constraints. Consider the following three cases:
+(1) 𝑠
+#
+2 
+= 𝑠
+#
+4 
+= ⊥
+. 𝜎
+#
+1 
+= 𝜎
+#
+3 
+, 𝜙
+1 
+⊢ 𝜙
+3
+, and the constraints defined in 𝜓 are monotonic with respect to 𝜙
+1
+and 𝜙
+3
+, so Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) ⊢ Join
+# 
+(𝑙, 𝑠
+#
+3
+, 𝑠
+#
+4 
+).
+(2) 𝑠
+#
+2 
+= ⊥ 
+and 𝑠
+#
+4 
+= (𝜎
+#
+4 
+, 𝜙
+4
+). 𝜎
+#
+1 
+= 𝜎
+#
+3 
+, 𝜙
+1 
+⊢ 𝜙
+3
+, 𝜙
+1 
+⊢ 𝜙
+3 
+⊔
+′ 
+𝜙
+4
+, and the constraints defined in 𝜓 for
+Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) will be a subset of those for Join
+# 
+(𝑙, 𝑠
+#
+3
+, 𝑠
+#
+4 
+), so Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) ⊢ Join
+# 
+(𝑙, 𝑠
+#
+3
+, 𝑠
+#
+4 
+).
+(3) 𝑠
+#
+2 
+= (𝜎
+#
+2 
+, 𝜙
+2
+) and 𝑠
+#
+4 
+= (𝜎
+#
+4 
+, 𝜙
+4
+). 𝜎
+#
+1 
+= 𝜎
+#
+3 
+, 𝜎
+#
+2 
+= 𝜎
+#
+4 
+, 𝜙
+1 
+⊢ 𝜙
+3
+, 𝜙
+2 
+⊢ 𝜙
+4
+, 𝜙
+1 
+⊔
+′ 
+𝜙
+2 
+⊢ 𝜙
+3 
+⊔
+′ 
+𝜙
+4
+, and
+the constraints defined in 𝜓 for Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) 
+will be a subset of those for Join
+# 
+(𝑙, 𝑠
+#
+3
+, 𝑠
+#
+4 
+)
+, so
+Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) ⊢ Join
+# 
+(𝑙, 𝑠
+#
+3
+, 𝑠
+#
+4 
+).
+By assumption, it cannot be that 𝑠
+#
+2 
+≠ ⊥ and 𝑠
+#
+4 
+= ⊥, so in all cases Join
+# 
+(𝑙, 𝑠
+#
+1
+, 𝑠
+#
+2 
+) ⊢ Join
+# 
+(𝑙, 𝑠
+#
+3
+, 𝑠
+#
+4 
+). □
+Lemma B.6 (Monotonicity of F 
+#
+). Let 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ L → Σ
+#
+⊥
+. If 𝑠
+#
+1 
+⊢ 𝑠
+#
+2 
+and 𝑠
+#
+1 
+and 𝑠
+#
+2 
+are store-
+compatible, then F 
+# 
+(𝑠
+#
+1 
+) ⊢ F 
+# 
+(𝑠
+#
+2 
+).
+Proof. By definition of F 
+#
+, Theorem B.3, Theorem B.4, and Theorem B.5. □
+Lemma B.7 (Monotonicity of F 
+#
+E
+# 
+). Let 𝑠
+#
+1
+, 𝑠
+#
+2 
+∈ L → Σ
+#
+⊥
+. If 𝑠
+#
+1 
+⊢ 𝑠
+#
+2 
+and 𝑠
+#
+1 
+and 𝑠
+#
+2 
+are store-
+compatible, then F 
+#
+E
+# 
+(𝑠
+#
+1 
+) ⊢ F 
+#
+E
+# 
+(𝑠
+#
+2 
+).
+Proof. By definition of F 
+#
+E
+# 
+, Theorem B.6, and monotonicity of E
+#
+. □
+We also need to show that F 
+# 
+and F 
+#
+E
+# 
+“preserve” store-compatibility.
+Lemma B.8 (F 
+# 
+Preserves Store-Compatibility). Let 𝑠
+# 
+∈ L → Σ
+#
+⊥
+. If 𝑠
+# 
+and F 
+# 
+(𝑠
+#
+) are
+store-compatible, then F 
+# 
+(𝑠
+#
+) and F 
+# 
+(F 
+# 
+(𝑠
+#
+)) are store-compatible.
+Proof. Fix an arbitrary 𝑙 ∈ L. We will show that F 
+# 
+(𝑠
+#
+)(𝑙) and F 
+# 
+(F 
+# 
+(𝑠
+#
+))(𝑙) are store-
+compatible. We match on the cases of F 
+#
+.
+• If 𝑔(𝑙) = Entry, then the output store is given by Entry
+#
+, which is fixed, so the goal holds.
+
+30 Russel Arbore, Alvin Cheung, and Max Willsey
+• If 𝑔(𝑙) = Assign(𝑙
+′
+, 𝑥, 𝑒), then notice that 𝑠
+# 
+(𝑙
+′
+) and F 
+# 
+(𝑠
+#
+)(𝑙
+′
+) are store-compatible by assump-
+tion. The output store of Assign
+# 
+depends only on the store at the predecessor location, so
+F 
+# 
+(𝑠
+#
+)(𝑙) and F 
+# 
+(F 
+# 
+(𝑠
+#
+))(𝑙) are store-compatible.
+• If 𝑔(𝑙) = Guard(𝑙
+′
+, 𝑐, 𝑒), then F 
+# 
+(𝑠
+#
+)(𝑙) and F 
+# 
+(F 
+# 
+(𝑠
+#
+))(𝑙) are trivially store-compatible (F 
+#
+preserves the store at 𝑙).
+• If 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+), then the output of Join
+# 
+is either ⊥ or the output store is unique to 𝑙, so the
+goal holds.
+In all cases, we show that F 
+# 
+(𝑠
+#
+)(𝑙) and F 
+# 
+(F 
+# 
+(𝑠
+#
+))(𝑙) are store-compatible. □
+Lemma B.9 (F 
+#
+E
+# 
+Preserves Store-Compatibility). Let 𝑠
+# 
+∈ L → Σ
+#
+⊥
+. If 𝑠
+# 
+and F 
+#
+E
+# 
+(𝑠
+#
+) are
+store-compatible, then F 
+#
+E
+# 
+(𝑠
+#
+) and F 
+#
+E
+# 
+(F 
+#
+E
+# 
+(𝑠
+#
+)) are store-compatible.
+Proof. By Theorem B.8 and F 
+#
+E
+# 
+producing the same variable mapping as F 
+#
+. □
+B.2 Over-Approximating Dominance
+Next, we use monotonicity to show a surprising result—we can over-approximate the domination
+domain with the CSV domain.
+Definition B.10. 𝛾
+𝐷 
+∈ (L → Σ
+#
+⊥
+) → (L → P (L)) relates our abstract domain to dominance:
+𝛾
+𝐷 
+(𝑠
+#
+)(𝑙) ≜ {𝑙
+𝐷 
+| 𝑙
+𝐷 
+∈ L, 𝑠
+# 
+(𝑙) ⊢ 𝑠
+# 
+(𝑙
+𝐷 
+)}
+Intuitively, 𝛾
+𝐷 
+computes the dominators of 𝑙 by checking which locations have constraints that
+are derivable from the constraints at 𝑙.
+Lemma B.11. 𝛾
+𝐷 
+([𝑙 ∈ L ↦ → ⊥]) = [𝑙 ∈ L ↦ → L].
+Proof. By definition of 𝛾
+𝐷 
+. □
+Lemma B.12. For all 𝑠
+# 
+∈ L → Σ
+#
+⊥
+, if 𝑠
+# 
+⊢ F 
+# 
+(𝑠
+#
+), then F 
+𝐷 
+(𝛾
+𝐷 
+(𝑠
+#
+)) ⊆ 𝛾
+𝐷 
+(F 
+# 
+(𝑠
+#
+)).
+Proof. Fix an arbitrary 𝑙 ∈ L. We will show that F 
+𝐷 
+(𝛾
+𝐷 
+(𝑠
+#
+))(𝑙) ⊆ 𝛾
+𝐷 
+(F 
+# 
+(𝑠
+#
+))(𝑙). We match on
+the cases of F 
+#
+:
+• If 𝑔(𝑙) = Entry, then F 
+𝐷 
+(𝛾
+𝐷 
+(𝑠
+#
+))(𝑙) = {𝑙 }, and ∀𝑠
+# 
+∈ L → Σ
+#
+⊥
+, 𝛾
+𝐷 
+(𝑠
+#
+)(𝑙) ⊇ {𝑙 }.
+• 
+If 𝑔(𝑙) = Assign(𝑙
+′
+, 𝑥, 𝑒), then F 
+𝐷 
+(𝛾
+𝐷 
+(𝑠
+#
+))(𝑙) = 𝛾
+𝐷 
+(𝑠
+#
+)(𝑙
+′
+) ∪ {𝑙 } = {𝑙
+𝐷 
+| 𝑙
+𝐷 
+∈ L, 𝑠
+# 
+(𝑙
+′
+) ⊢ 𝑠
+# 
+(𝑙
+𝐷 
+)} ∪
+{𝑙 }
+. By definition, 𝛾
+𝐷 
+(F 
+# 
+(𝑠
+#
+))(𝑙) = {𝑙
+𝐷 
+| 𝑙
+𝐷 
+∈ L, F 
+# 
+(𝑠
+#
+)(𝑙) ⊢ F 
+# 
+(𝑠
+#
+)(𝑙
+𝐷 
+)}. By the definition of
+Assign
+#
+, we have that F 
+# 
+(𝑠
+#
+)(𝑙) ⊢ 𝑠
+# 
+(𝑙
+′
+), and by assumption, we have that 𝑠
+# 
+(𝑙
+𝐷 
+) ⊢ F 
+# 
+(𝑠
+#
+)(𝑙
+𝐷 
+),
+and 𝑙 ∈ 𝛾
+𝐷 
+(F 
+# 
+(𝑠
+#
+))(𝑙), so F 
+𝐷 
+(𝛾
+𝐷 
+(𝑠
+#
+))(𝑙) ⊆ 𝛾
+𝐷 
+(F 
+# 
+(𝑠
+#
+))(𝑙).
+• If 𝑔(𝑙) = Guard(𝑙
+′
+, 𝑐, 𝑒), then the goal follows by similar logic as with the Assign case.
+• If 𝑔(𝑙) = Join(𝑙
+′
+, 𝑙
+′′
+), then F 
+𝐷 
+(𝛾
+𝐷 
+(𝑠
+#
+))(𝑙) = (𝛾
+𝐷 
+(𝑠
+#
+)(𝑙
+′
+) ∩𝛾
+𝐷 
+(𝑠
+#
+)(𝑙
+′′
+)) ∪ {𝑙 } = {𝑙
+𝐷 
+| 𝑙
+𝐷 
+∈ L, 𝑠
+# 
+(𝑙
+′
+) ⊢
+𝑠
+# 
+(𝑙
+𝐷 
+) ∧ 𝑠
+# 
+(𝑙
+′′
+) ⊢ 𝑠
+# 
+(𝑙
+𝐷 
+)} ∪ {𝑙 }. By definition, 𝛾
+𝐷 
+(F 
+# 
+(𝑠
+#
+))(𝑙) = {𝑙
+𝐷 
+| 𝑙
+𝐷 
+∈ L, F 
+# 
+(𝑠
+#
+)(𝑙) ⊢
+F 
+# 
+(𝑠
+#
+)(𝑙
+𝐷 
+)}
+. By the definition of Join
+#
+, we have for all 𝑙
+′′′ 
+∈ L, if 𝑠
+# 
+(𝑙
+′
+) ⊢ 𝑠
+# 
+(𝑙
+′′′
+) and 𝑠
+# 
+(𝑙
+′′
+) ⊢
+𝑠
+# 
+(𝑙
+′′′
+), then F 
+# 
+(𝑠
+#
+)(𝑙) ⊢ 𝑠
+# 
+(𝑙
+′′′
+). By assumption, we have that 𝑠
+# 
+(𝑙
+𝐷 
+) ⊢ F 
+# 
+(𝑠
+#
+)(𝑙
+𝐷 
+). Finally,
+𝑙 ∈ 𝛾
+𝐷 
+(F 
+# 
+(𝑠
+#
+))(𝑙), so F 
+𝐷 
+(𝛾
+𝐷 
+(𝑠
+#
+))(𝑙) ⊆ 𝛾
+𝐷 
+(F 
+# 
+(𝑠
+#
+))(𝑙).
+In all cases, we show that F 
+𝐷 
+(𝛾
+𝐷 
+(𝑠
+#
+))(𝑙) ⊆ 𝛾
+𝐷 
+(F 
+# 
+(𝑠
+#
+))(𝑙). □
+Lemma B.13. Let F 
+#
+0 
+≜ [𝑙 ∈ L ↦ → ⊥], F 
+#
+𝑛+1 
+≜ F 
+# 
+(F 
+#
+𝑛 
+), F 
+𝐷
+0 
+≜ [𝑙 ∈ L ↦ → L], and F 
+𝐷
+𝑛+1 
+≜
+F 
+𝐷 
+(F 
+𝐷
+𝑛 
+). Then, ∀𝑛 ∈ N, F 
+𝐷
+𝑛 
+⊆ 𝛾
+𝐷 
+(F 
+#
+𝑛 
+).
+
+Equality Saturation as an Abstract Interpretation 31
+Proof. First, note that for all 𝑛 ∈ N, F 
+#
+𝑛 
+and F 
+#
+𝑛+1 
+are store-compatible. This can be seen by
+induction, where in the base case F 
+#
+0 
+and F 
+#
+1 
+are store-compatible trivially (by definition of F 
+#
+0 
+),
+and the inductive case uses Theorem B.8. Second, note that for all 𝑛 ∈ N, F 
+#
+𝑛 
+⊢ F 
+#
+𝑛+1
+. This can
+be seen by induction, where in the base case F 
+#
+0 
+⊢ F 
+#
+1 
+trivially (by definition of F 
+#
+0 
+), and the
+inductive case uses Theorem B.6. Then, the goal can be shown by induction, where the base case
+uses Theorem B.11 and the inductive case uses Theorem B.12. □
+Lemma B.14. ∀𝑛 ∈ N, gfp(F 
+𝐷 
+) ⊆ 𝛾
+𝐷 
+(F 
+#
+𝑛 
+).
+Proof. By Theorem B.13 and that gfp(F 
+𝐷 
+) ⊆ F 
+𝐷
+𝑛 
+(since the dominance domain is a complete
+finite-height lattice where F 
+𝐷
+0 
+is the top element). □
+Theorem B.15. ∀𝑛 ∈ N, 𝑙, 𝑙
+𝐷 
+∈ L, 𝑙
+𝐷 
+∈ dom(𝑙) =⇒ F 
+#
+𝑛 
+(𝑙) ⊢ F 
+#
+𝑛 
+(𝑙
+𝐷 
+).
+Proof. 
+If 𝑙
+𝐷 
+∈ dom(𝑙), then 𝑙
+𝐷 
+∈ 𝛾
+𝐷 
+(F 
+#
+𝑛 
+)(𝑙) by Theorem B.14 and F 
+#
+𝑛 
+(𝑙) ⊢ F 
+#
+𝑛 
+(𝑙
+𝐷 
+) by the
+definition of 𝛾
+𝐷 
+. □
+Theorem B.15 is our main dominance-related result. It says that at each step of our analysis, the
+constraints at dominated points are refinements of the constraints at dominating points. Thus, when
+visiting a location, we can clone the constraints from any dominating location (though cloning the
+constraints from the immediate dominator will be the most precise). The same applies for F 
+#
+E
+# 
+:
+Lemma B.16. For all 𝑠
+# 
+∈ L → Σ
+#
+⊥
+, if 𝑠
+# 
+⊢ F 
+#
+E
+# 
+(𝑠
+#
+), then F 
+𝐷 
+(𝛾
+𝐷 
+(𝑠
+#
+)) ⊆ 𝛾
+𝐷 
+(F 
+#
+E
+# 
+(𝑠
+#
+)).
+Proof. By definition of F 
+#
+E
+# 
+, Theorem B.12, and monotonicity of E
+#
+. □
+Lemma B.17. Let F 
+#
+E
+# 
+0 
+≜ [𝑙 ∈ L ↦ → ⊥], F 
+#
+E
+# 
+𝑛+1 
+≜ F 
+#
+E
+# 
+(F 
+#
+E
+# 
+𝑛 
+)
+, F 
+𝐷
+0 
+≜ [𝑙 ∈ L ↦ → L], and
+F 
+𝐷
+𝑛+1 
+≜ F 
+𝐷 
+(F 
+𝐷
+𝑛 
+). Then, ∀𝑛 ∈ N, F 
+𝐷
+𝑛 
+⊆ 𝛾
+𝐷 
+(F 
+#
+E
+# 
+𝑛 
+).
+Proof. 
+By the same logic as for Theorem B.13, but using Theorem B.9, Theorem B.7, and
+Theorem B.16. □
+Lemma B.18. ∀𝑛 ∈ N, gfp(F 
+𝐷 
+) ⊆ 𝛾
+𝐷 
+(F 
+#
+E
+# 
+𝑛 
+).
+Proof. By the same logic as for Theorem B.14, but using Theorem B.17. □
+Theorem B.19. ∀𝑛 ∈ N, 𝑙, 𝑙
+𝐷 
+∈ L, 𝑙
+𝐷 
+∈ dom(𝑙) =⇒ F 
+#
+E
+# 
+𝑛 
+(𝑙) ⊢ F 
+#
+E
+# 
+𝑛 
+(𝑙
+𝐷 
+).
+Proof. By using the same logic as for Theorem B.15, but using Theorem B.18. □
+C Analysis Results on Example Programs
+Figure 5 and Figure 6 show the analysis results for the example programs in Figure 3a and Figure 3b,
+respectively, in the same style as Figure 1.
+
+32 Russel Arbore, Alvin Cheung, and Max Willsey
+1 let x = y;
+2 while x != 42 {
+3 // Always false
+4 if x - y != 0 {
+5 } else {
+6 x = x + 1;
+7 }
+8 y = y + 1;
+9 }
+10 // Deduced : y == 42
+(a) The program of Figure 3a.
+Entry 
+𝑙
+0
+𝑥 := 𝑦 
+𝑙
+1
+Join 
+𝑙
+2
+Guard 𝑥 ≠ 42 
+𝑙
+3
+Guard not 𝑥 − 𝑦 ≠ 0 
+𝑙
+4
+𝑥 := 𝑥 + 1 
+𝑙
+5
+Guard 𝑥 − 𝑦 ≠ 0 
+𝑙
+6
+Join 
+𝑙
+7
+𝑦 := 𝑦 + 1 
+𝑙
+8
+Guard not 𝑥 ≠ 42 
+𝑙
+9
+(b) The control flow graph from Figure 3a.
+𝑙 𝜎
+# 
+(𝑙) 𝜙 (𝑙), as a conjunction separated by space for clarity
+𝑙
+0 
+[𝑥 ↦ → 𝑣
+0
+, 𝑦 ↦ → 𝑣
+1
+] 𝑣
+0 
+= 𝑥
+0 
+𝑣
+1 
+= 𝑦
+0
+𝑙
+1 
+𝜎
+# 
+(𝑙
+0
+) [𝑥 ↦ → 𝑣
+1
+] 𝜙 (𝑙
+0
+)
+𝑙
+2 
+[𝑥 ↦ → 𝑣
+2
+, 𝑦 ↦ → 𝑣
+3
+] 𝜙 (𝑙
+1
+) 𝑣
+2 
+= 𝑥
+2 
+𝑣
+3 
+= 𝑦
+2 
+𝑣
+2 
+= 𝑣
+3
+𝑙
+3 
+𝜎
+# 
+(𝑙
+2
+) 𝜙 (𝑙
+2
+) 𝑣
+4 
+= 42 𝑣
+5 
+= (𝑣
+2 
+≠ 𝑣
+4
+) 𝑣
+6 
+= True 𝑣
+5 
+= 𝑣
+6
+𝑙
+4 
+𝜎
+# 
+(𝑙
+3
+) 𝜙 (𝑙
+3
+) 𝑣
+7 
+= 𝑣
+2 
+− 𝑣
+3 
+𝑣
+8 
+= 0 𝑣
+9 
+= (𝑣
+7 
+≠ 𝑣
+8
+) 𝑣
+10 
+= False
+𝑣
+9 
+= 𝑣
+10 
+𝑣
+7 
+= 𝑣
+8
+𝑙
+5 
+𝜎
+# 
+(𝑙
+4
+) [𝑥 ↦ → 𝑣
+12
+] 𝜙 (𝑙
+4
+) 𝑣
+11 
+= 1 𝑣
+12 
+= 𝑣
+2 
++ 𝑣
+11
+𝑙
+6 
+𝑠
+# 
+(𝑙
+6
+) = ⊥
+𝑙
+7 
+[𝑥 ↦ → 𝑣
+13
+, 𝑦 ↦ → 𝑣
+14
+] 𝜙 (𝑙
+5
+) 𝑣
+13 
+= 𝑥
+7 
+𝑣
+14 
+= 𝑦
+7 
+𝑣
+12 
+= 𝑣
+13 
+𝑣
+3 
+= 𝑣
+14
+𝑙
+8 
+𝜎
+# 
+(𝑙
+7
+) [𝑦 ↦ → 𝑣
+15
+] 𝜙 (𝑙
+7
+) 𝑣
+15 
+= 𝑣
+14 
++ 𝑣
+11 
+𝑣
+13 
+= 𝑣
+15
+𝑙
+9 
+𝜎
+# 
+(𝑙
+2
+) 𝜙 (𝑙
+2
+) 𝑣
+4 
+= 42 𝑣
+5 
+= (𝑣
+2 
+≠ 𝑣
+4
+) 𝑣
+10 
+= False 𝑣
+5 
+= 𝑣
+10
+𝑣
+2 
+= 𝑣
+4 
+𝑣
+3 
+= 𝑣
+4
+(c) 𝑠
+# 
+is the flow-sensitive analysis and (𝜎
+# 
+(𝑙), 𝜙 (𝑙)) ≜ 𝑠
+# 
+(𝑙) (when 𝑠
+# 
+(𝑙) ≠ ⊥), using rewrites 𝑣 − 𝑣 → 0 and
+𝑣 ≠ 𝑣 → False. The shaded constraints, and 𝑠
+# 
+(𝑙
+6
+), are direct results from the local decreasing iteration of
+equality saturation.
+Fig. 5. Analysis of the first example program (Figure 3a). This program increments 𝑥 and 𝑦 until 𝑥 = 42. The
+goal is to determine that 𝑦 = 42 after the loop exits. This example requires optimistic reasoning because the
+increment to 𝑥 is conditioned on 𝑥 −𝑦 ≠ 0 being false (which is the loop invariant we want to prove), rewriting
+to simplify the branch conditions given 𝑥
+2 
+= 𝑦
+2
+, and flow-sensitive reasoning to use the condition at 𝑙
+9 
+to find
+𝑦 = 𝑥 = 42. In our analysis, we represent the fact that 𝑥 = 𝑦 by equating the symbolic variables 𝑥
+2 
+and 𝑦
+2
+at 𝑙
+2 
+(𝑠
+# 
+(𝑙
+2
+) contains the constraints 𝑣
+2 
+= 𝑥
+2
+, 𝑣
+3 
+= 𝑦
+2
+, and 𝑣
+2 
+= 𝑣
+3
+). On the first visit of 𝑙
+2 
+(when 𝑠
+# 
+(𝑙
+8
+) = ⊥),
+we generate the constraint 𝑣
+2 
+= 𝑣
+3 
+because 𝑠
+# 
+(𝑙
+1
+) maps 𝑥 and 𝑦 both to 𝑣
+1 
+(where 𝑣
+1 
+= 𝑦
+0
+). When visiting 𝑙
+6
+,
+we will have the constraints 𝑣
+6 
+= True, 𝑣
+7 
+= 𝑣
+2 
+− 𝑣
+3
+, 𝑣
+8 
+= 0, 𝑣
+9 
+= (𝑣
+7 
+≠ 𝑣
+8
+), and 𝑣
+6 
+= 𝑣
+9
+. Through the rewrite
+𝑣 − 𝑣 → 0, we discover 𝑣
+7 
+= 𝑣
+8
+, and through the rewrite 𝑣 ≠ 𝑣 → False, we have 𝑣
+10 
+= False and 𝑣
+9 
+= 𝑣
+10
+. Via
+transitivity, we have 𝑣
+6 
+= 𝑣
+10
+, which is a contradiction. Thus, 𝑠
+# 
+(𝑙
+6
+) = ⊥, and so 𝑠
+# 
+(𝑙
+7
+) will contain 𝑣
+11 
+= 1,
+𝑣
+12 
+= 𝑣
+2 
++ 𝑣
+11
+, 𝑣
+13 
+= 𝑥
+7
+, 𝑣
+14 
+= 𝑦
+7
+, 𝑣
+12 
+= 𝑣
+13
+, and 𝑣
+3 
+= 𝑣
+14 
+(the last two constraints due to 𝑠
+# 
+(𝑙
+5
+) mapping 𝑥 to 𝑣
+12
+and 𝑦 to 𝑣
+3 
+and 𝑠
+# 
+(𝑙
+6
+) = ⊥). When visiting 𝑙
+8
+, we add the constraints 𝑣
+15 
+= 𝑣
+14 
++ 𝑣
+11 
+due to the assignment and
+𝑣
+13 
+= 𝑣
+15 
+due to congruence. At this point, 𝑠
+# 
+(𝑙
+8
+) maps 𝑥 to 𝑣
+13 
+and 𝑦 to 𝑣
+15 
+and contains 𝑣
+13 
+= 𝑣
+15
+, so when
+we visit 𝑙
+2 
+again, we will still add the constraint 𝑣
+2 
+= 𝑣
+3
+. At 𝑙
+9
+, we add the constraints 𝑣
+4 
+= 42, 𝑣
+5 
+= (𝑣
+2 
+≠ 𝑣
+4
+),
+𝑣
+10 
+= False, and
+ 𝑣
+5 
+= 𝑣
+10 
+from the guard condition. Through backwards reasoning, we can refine 𝑠
+# 
+(𝑙
+9
+) to
+contain 𝑣
+2 
+= 𝑣
+4 
+and 𝑣
+3 
+= 𝑣
+4 
+(the latter via 𝑣
+2 
+= 𝑣
+3 
+which is inherited from 𝑠
+# 
+(𝑙
+2
+)
+)—since 𝑠
+# 
+(𝑙
+9
+) 
+maps 𝑦 to 𝑣
+3
+,
+we’ve shown that 𝑦 = 42 at 𝑙
+9
+.
+
+Equality Saturation as an Abstract Interpretation 33
+1 let p = x + y;
+2 let t = 2 * x;
+3 let z;
+4 if x != y {
+5 z = p;
+6 } else {
+7 z = t;
+8 }
+9 // Deduced : z == p
+(a) The program of Figure 3b.
+Entry 
+𝑙
+0
+𝑝 := 𝑥 + 𝑦 
+𝑙
+1
+𝑡 := 2 ∗ 𝑥 
+𝑙
+2
+Guard not 𝑥 ≠ 𝑦 
+𝑙
+3
+Guard 𝑥 ≠ 𝑦 
+𝑙
+5
+𝑧 := 𝑡 
+𝑙
+4
+𝑧 := 𝑝 
+𝑙
+6
+Join 
+𝑙
+7
+(b) The control flow graph from Figure 3b.
+𝑙 𝜎
+# 
+(𝑙) 𝜙 (𝑙), as a conjunction separated by space for clarity
+𝑙
+0 
+[𝑥 ↦ → 𝑣
+0
+, 𝑦 ↦ → 𝑣
+1
+, 𝑣
+0 
+= 𝑥
+0 
+𝑣
+1 
+= 𝑦
+0 
+𝑣
+2 
+= 𝑝
+0 
+𝑣
+3 
+= 𝑡
+0 
+𝑣
+4 
+= 𝑧
+0
+𝑝 ↦ → 𝑣
+2
+, 𝑡 ↦ → 𝑣
+3
+, 𝑧 ↦ → 𝑣
+4
+]
+𝑙
+1 
+𝜎
+# 
+(𝑙
+0
+) [𝑝 ↦ → 𝑣
+5
+] 𝜙 (𝑙
+0
+) 𝑣
+5 
+= 𝑣
+0 
++ 𝑣
+1
+𝑙
+2 
+𝜎
+# 
+(𝑙
+1
+) [𝑡 ↦ → 𝑣
+7
+] 𝜙 (𝑙
+1
+) 𝑣
+6 
+= 2 𝑣
+7 
+= 𝑣
+6 
+∗ 𝑣
+0 
+𝑣
+8 
+= 𝑣
+0 
++ 𝑣
+0 
+𝑣
+7 
+= 𝑣
+8
+𝑙
+3 
+𝜎
+# 
+(𝑙
+2
+) 𝜙 (𝑙
+2
+) 𝑣
+9 
+= (𝑣
+0 
+≠ 𝑣
+1
+) 𝑣
+10 
+= False 𝑣
+9 
+= 𝑣
+10
+𝑣
+0 
+= 𝑣
+1 
+𝑣
+5 
+= 𝑣
+8 
+𝑣
+5 
+= 𝑣
+7
+𝑙
+4 
+𝜎
+# 
+(𝑙
+3
+) [𝑧 ↦ → 𝑣
+7
+] 𝜙 (𝑙
+3
+)
+𝑙
+5 
+𝜎
+# 
+(𝑙
+2
+) 𝜙 (𝑙
+2
+) 𝑣
+9 
+= (𝑣
+0 
+≠ 𝑣
+1
+) 𝑣
+11 
+= True 𝑣
+9 
+= 𝑣
+11
+𝑙
+6 
+𝜎
+# 
+(𝑙
+5
+) [𝑧 ↦ → 𝑣
+5
+] 𝜙 (𝑙
+5
+)
+𝑙
+7 
+[𝑥 ↦ → 𝑣
+12
+, 𝑦 ↦ → 𝑣
+13
+, 𝜙 (𝑙
+2
+) 𝑣
+12 
+= 𝑥
+7 
+𝑣
+13 
+= 𝑦
+7 
+𝑣
+14 
+= 𝑝
+7 
+𝑣
+15 
+= 𝑡
+7 
+𝑣
+16 
+= 𝑧
+7
+𝑝 ↦ → 𝑣
+14
+, 𝑡 ↦ → 𝑣
+15
+, 𝑧 ↦ → 𝑣
+16
+] 𝑣
+0 
+= 𝑣
+12 
+𝑣
+1 
+= 𝑣
+13 
+𝑣
+5 
+= 𝑣
+14 
+𝑣
+7 
+= 𝑣
+15 
+𝑣
+5 
+= 𝑣
+16
+(c) 𝑠
+# 
+is the flow-sensitive analysis and (𝜎
+# 
+(𝑙), 𝜙 (𝑙)) ≜ 𝑠
+# 
+(𝑙) (when 𝑠
+# 
+(𝑙) ≠ ⊥), using the rewrite 2 ∗ 𝑣 → 𝑣 + 𝑣.
+The shaded constraints are direct results from the local decreasing iteration of equality saturation.
+Fig. 6. Analysis of the second example program (Figure 3b). This program computes 𝑥 + 𝑦 in two ways, the
+first directly and the second by computing 2 ∗ 𝑥 when 𝑥 = 𝑦. The goal is to show that these two ways are
+equal and to determine that 𝑧 = 𝑥 + 𝑦 at 𝑙
+7
+. This example requires rewriting to show that 2 ∗ 𝑥 = 𝑥 + 𝑥 and
+flow-sensitive reasoning to show 𝑥 + 𝑥 = 𝑥 + 𝑦 at 𝑙
+3
+. After visiting 𝑙
+2
+, we have that 𝑠
+# 
+(𝑙
+2
+) maps 𝑝 to 𝑣
+5 
+and
+𝑡 to 𝑣
+7 
+and contains 𝑣
+0 
+= 𝑥
+0
+, 𝑣
+1 
+= 𝑦
+0
+, 𝑣
+2 
+= 𝑝
+0
+, 𝑣
+3 
+= 𝑡
+0
+, 𝑣
+4 
+= 𝑧
+0
+, 𝑣
+5 
+= 𝑣
+0 
++ 𝑣
+1
+, 𝑣
+6 
+= 2, 𝑣
+7 
+= 𝑣
+6 
+∗ 𝑣
+0
+, 𝑣
+8 
+= 𝑣
+0 
++ 𝑣
+0
+,
+and 𝑣
+7 
+= 𝑣
+8 
+(the latter two come from the rewrite 2 ∗ 𝑣 → 𝑣 + 𝑣). When visiting 𝑙
+3
+, we add the constraints
+𝑣
+9 
+= (𝑣
+0 
+≠ 𝑣
+1
+), 𝑣
+10 
+= False, and 𝑣
+9 
+= 𝑣
+10
+. Through backwards reasoning, we can refine 𝑠
+# 
+(𝑙
+3
+) to contain the
+constraint 𝑣
+0 
+= 𝑣
+1 
+and through congruence the constraints 𝑣
+5 
+= 𝑣
+8 
+and 𝑣
+5 
+= 𝑣
+7
+. Note that this congruence
+reasoning depends on the assumption from the guard condition, so this example requires storing equalities
+between symbolic values in a flow-sensitive manner. After visiting 𝑙
+4
+, we see that 𝑠
+# 
+(𝑙
+4
+) maps 𝑧 to 𝑣
+7 
+and
+contains 𝑣
+5 
+= 𝑣
+7
+. After visiting 𝑙
+6
+, we see that 𝑠
+# 
+(𝑙
+6
+) maps 𝑧 to 𝑣
+5 
+directly. Thus, when visiting 𝑙
+7
+, we see that 𝑧
+is mapped to values equivalent to 𝑣
+5 
+in 𝑙
+4 
+and 𝑙
+6
+, so we add the constraints 𝑣
+16 
+= 𝑧
+7 
+and 𝑣
+16 
+= 𝑣
+5 
+and map 𝑧
+into 𝑣
+16 
+(similarly, 𝑥, 𝑦, 𝑝, and 𝑡 are mapped into 𝑣
+12
+, 𝑣
+13
+, 𝑣
+14
+, and 𝑣
+15
+, which are equated with 𝑣
+0
+, 𝑣
+1
+, 𝑣
+5
+, and
+𝑣
+7
+), which shows 𝑧 = 𝑥
+0 
++ 𝑦
+0 
+at 𝑙
+7
+.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

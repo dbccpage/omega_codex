@@ -1,0 +1,98 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2610.31011",
+    "title": "Formal-Informal Mathematical Alignment through and beyond Human Annotations",
+    "abstract": "Formalized mathematics libraries such as Lean's \\texttt{mathlib} provide machine-verifiable representations of mathematical knowledge, including definitions, theorems, and their relationships. If effectively connected to informal mathematical resources, formal mathematics could help uncover previously implicit links between mathematical concepts and improve access to existing formalizations. However, connections between informal and formal mathematics libraries are currently sparse and unsystematic. In this paper, we make first strides towards better formal integration. We construct a dataset linking informal statements from the Stacks Project to their formalizations in \\texttt{mathlib} by exploiting expert annotations. We evaluate retrieval, LLM-based reranking, and LLM-assisted verification to discover new unannotated informal-to-formal links. To facilitate exploration and reuse of formalized knowledge, we integrated the newly discovered alignments into the MaRDI knowledge graph, enabling mathematicians to find formal counterparts to informal mathematical content. We discuss the difficulties and challenges in using LLMs for linking formal and informal mathematical content. All code and data necessary for reproducing this paper can be found at: this https URL",
+    "publicationDate": "2026-10-22T09:46:52.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.17090",
+    "title": "What the Machine Invented: Mining New Mathematical Instruments from OpenAI's October 2026 Release of AI-Generated Mathematics",
+    "abstract": "On 6 October 2026 OpenAI published an initial 722 AI-written mathematical manuscripts, organized into 372 problem families, in the public repository this http URL. The release includes claimed solutions to many prominent open problems. We approach this collection as a treasure mine of mathematical ideas. Our aim is to extract new lemmas, constructions, inequalities and proof mechanisms introduced in the source arguments, and to distinguish them from established tools and new combinations of those tools. We call these mathematical instruments. Extraction comes first; their validity, novelty and possible reuse then become subjects for further study. The resulting descriptions also help readers understand the selected papers without having to reconstruct every argument at the outset.\nWe examine 38 families in two groups of 17 and 21, spanning number theory, geometry, analysis, combinatorics, complexity, algebra, operator algebras, topology and mathematical physics. Each entry records the claim, extracted instruments, antecedents and caveats. Eleven cross-cutting patterns connect the entries, and a scoreboard records formalization status and dependencies. Novelty assessments are provisional and sometimes mixed. Selected source comparisons correct mathematical statements, hypotheses and counts; they do not independently establish priority or certify the underlying proofs. No Lean development was compiled or kernel-checked for this survey.\nWe also briefly describe a subsequent application of the signed restriction lemma from family 112 to circuit lower bounds at every fixed depth.",
+    "publicationDate": "2026-10-12T16:49:52.000Z",
+    "votes": 10
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.23959",
+    "title": "Does My Embedding Reflect That $A = B$? Evaluating Mathematical Equivalence in Embedding Models",
+    "abstract": "Because mathematics is highly abstract, a single statement can take very different forms depending on what subfield it is framed in. There are many examples where breakthroughs occurred after researchers discovered that a question had already been answered in a different field. At the same time, the growth of new resources related to formalization has increased the need for tools that enable efficient and reliable navigation between mathematical 'languages' (e.g., from Lean to natural language). In this paper, we investigate whether current embedding models capture mathematical equivalence. To do this, we introduce the Mathematically Equivalent but Lexically Different Pairs (MELD) Dataset, a collection of mathematically equivalent statements that are expressed in very different language. We show that current state-of-the-art embedding models tend to group statements by the terminology used to make them instead of the underlying math. Motivated by this, we propose a contrastive approach to learning embeddings of mathematical text that focuses on aligning informal statements with different formalizations. Our experiments demonstrate that this leads to improvements not only on informal-formal retrieval tasks but also on MELD, which only contains natural language statements.",
+    "publicationDate": "2026-06-22T21:37:58.000Z",
+    "votes": 6
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.07388",
+    "title": "The Banach lattice Lean library",
+    "abstract": "We present a Lean 4 library for the theory of Banach lattices. Its purpose is to support the systematic formalization of contemporary research in Banach lattices and related areas. As evidence of this, we describe three research-level formalizations built using the library. Writing the library at scale was made possible by the use of LLMs with careful human supervision and planning. Unlike autoformalization, this approach allows for an actual understanding of the code. This, in turn, led to new mathematical insights that are also discussed. Judging by the interest expressed by other researchers, we expect the library to become a communal effort in the near future. For this reason, we also describe several parts of the theory that could be added next.",
+    "publicationDate": "2026-08-07T16:35:35.000Z",
+    "votes": 1
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2604.06107",
+    "title": "Artificial Intelligence and the Structure of Mathematics",
+    "abstract": "Recent progress in artificial intelligence (AI) is unlocking transformative capabilities for mathematics. There is great hope that AI will help solve major open problems and autonomously discover new mathematical concepts. In this essay, we further consider how AI may open a grand perspective on mathematics by forging a new route, complementary to mathematical\\textbf{ logic,} to understanding the global structure of formal \\textbf{proof}\\textbf{s}. We begin by providing a sketch of the formal structure of mathematics in terms of universal proof and structural hypergraphs and discuss questions this raises about the foundational structure of mathematics. We then outline the main ingredients and provide a set of criteria to be satisfied for AI models capable of automated mathematical discovery. As we send AI agents to traverse Platonic mathematical worlds, we expect they will teach us about the nature of mathematics: both as a whole, and the small ribbons conducive to human understanding. Perhaps they will shed light on the old question: \"Is mathematics discovered or invented?\" Can we grok the terrain of these \\textbf{Platonic worlds}?",
+    "publicationDate": "2026-04-07T17:19:33.000Z",
+    "votes": 32
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.16144",
+    "title": "EconCSLib: A Lean Library for Computational Economics and AI-Assisted Research",
+    "abstract": "Mathematical formalization uses interactive theorem provers to turn informal mathematical statements into machine-checkable artifacts. The success of mathlib, a large collaborative library for Lean, illustrates the potential of this approach. Recent progress in AI-assisted programming and theorem proving is also making large-scale formalization more practical. This paper presents EconCSLib, an early Lean 4 library for computational economics, as both infrastructure and a case study for AI-assisted formalization. The library aims to provide reusable definitions and theorems for game theory, mechanism design, social choice, and related areas. Beyond verified proofs of existing results, the library also aims to host machine-checked open problems and formalization of modern research papers. We discuss the design principles behind the library, the lessons learned from its development, and future directions for AI-assisted formalization in computational economics.",
+    "publicationDate": "2026-06-15T03:02:30.000Z",
+    "votes": 2
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2604.24797",
+    "title": "The Network Structure of Mathlib",
+    "abstract": "The ongoing development of Lean 4's Mathlib has produced a macroscopic structural complexity that interweaves logical, mathematical, and infrastructural dependencies. We present a network analysis of this library, extracting its dependency structure into a multilayer graph of 308,129 declarations, 8.4 million edges, and 7,563 modules. By introducing graph decompositions that isolate explicit edges from those synthesized by the compiler or driven by proofs, we quantify the structural properties of formalized mathematics. Our analysis reveals three findings. First, taxonomies designed by humans diverge from logical structures, exhibiting a 50.9% coupling across namespaces. Second, developers utilize a median of 1.6% of the imported scope. Third, formalization compresses semantic hierarchies, with network centrality capturing language infrastructure rather than mathematical relevance.",
+    "publicationDate": "2026-04-26T19:46:06.000Z",
+    "votes": 6
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.03835",
+    "title": "Formalizing all indexed mathematics as a benchmark for general reasoning, with the example of implementing dilatations of categories",
+    "abstract": "Formal rigor distinguishes mathematics from other disciplines, in the sense that mathematical statements are derived from explicit axioms by logically verifiable steps. Interactive theorem provers support this by expressing definitions, theorems, and proofs in a fully formal language and verifying them mechanically. We consider the benchmark problem of formalizing all published mathematics as a machine verifiable and continuously updated corpus of mathematical knowledge. This viewpoint treats mathematics as a structured database of interdependent results and raises questions about scalability and organization of large formal libraries. As a case study, we present an ongoing formalization in categorical algebra, namely dilatations of categories, extending classical localizations and illustrating what such an implementation looks like in practice.",
+    "publicationDate": "2026-06-02T16:17:30.000Z",
+    "votes": 4
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.11430",
+    "title": "Towards a Bridge Layer Between Bibliographic and Formalized Mathematical Knowledge",
+    "abstract": "Mathematical knowledge is split between bibliographic databases (e.g., MathSciNet, zbMATH Open) and formal proof libraries (e.g., Lean's mathlib), preventing unified access to published results and their formalizations. We propose a relational bridge-database that aligns publication metadata with formal artifacts, providing an interoperability layer between mathematical literature and machine-verifiable proofs. We introduce a paper-level formalization score that measures how much of a publication is covered in formal systems, together with a correctness profile recording what machine verification has established about each printed statement: certified, corrected, uncorrected, open, or untested. As a feasibility study, we show how such scores can be estimated via cross-document alignment between informal texts and Lean formalizations, enabling large-scale analysis of formalization coverage. We further outline a concrete construction pathway: multi-source scoring over heterogeneous formalization artifacts, an agentic collection workflow with direct author submission, a dual validation policy, algorithmic then human, and a global formalization score of indexed mathematics. This framework is a step toward integrating bibliographic and formal mathematical ecosystems.",
+    "publicationDate": "2026-06-09T20:29:18.000Z",
+    "votes": 2
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2604.17484",
+    "title": "Matlas: A Semantic Search Engine for Mathematics",
+    "abstract": "Retrieving mathematical knowledge is a central task in both human-driven research, such as determining whether a result already exists, finding related results, and identifying historical origins, and in emerging AI systems for mathematics, where reliable grounding is essential. However, the scale and structure of the mathematical literature pose significant challenges: results are distributed across millions of documents, and individual statements are often difficult to interpret in isolation due to their dependence on prior definitions and theorems. In this paper, we introduce Matlas, a semantic search engine for mathematical statements. Matlas is built on a large-scale corpus of 8.07 million statements extracted from 435K peer-reviewed papers spanning 1826 to 2025, drawn from a curated set of 180 journals selected using an ICM citation-based criterion, together with 1.9K textbooks. From these sources, we extract mathematical statements together with their dependencies, construct document-level dependency graphs, and recursively unfold statements in topological order to produce more self-contained representations. On top of this corpus, we develop a semantic retrieval system that enables efficient search for mathematical results using natural language queries. We hope that Matlas can improve the efficiency of theorem retrieval for mathematicians and provide a structured source of grounding for AI systems tackling research-level mathematical problems, and serve as part of the infrastructure for mathematical knowledge retrieval.",
+    "publicationDate": "2026-04-19T15:17:28.000Z",
+    "votes": 8
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2602.05216",
+    "title": "Semantic Search over 9 Million Mathematical Theorems",
+    "abstract": "Searching for mathematical results remains difficult: most existing tools retrieve entire papers, while mathematicians and theorem-proving agents often seek a specific theorem, lemma, or proposition that answers a query. While semantic search has seen rapid progress, its behavior on large, highly technical corpora such as research-level mathematical theorems remains poorly understood. In this work, we introduce and study semantic theorem retrieval at scale over a unified corpus of $9.2$ million theorem statements extracted from arXiv and seven other sources, representing the largest publicly available corpus of human-authored, research-level theorems. We represent each theorem with a short natural-language description as a retrieval representation and systematically analyze how representation context, language model choice, embedding model, and prompting strategy affect retrieval quality. On a curated evaluation set of theorem-search queries written by professional mathematicians, our approach substantially improves both theorem-level and paper-level retrieval compared to existing baselines, demonstrating that semantic theorem search is feasible and effective at web scale. The project page, search tool, dataset, REST API, and MCP server are available at this http URL.",
+    "publicationDate": "2026-02-05T02:16:20.000Z",
+    "votes": 22
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2504.00063",
+    "title": "The Axiom-Based Atlas: A Structural Mapping of Theorems via Foundational  Proof Vectors",
+    "abstract": "The Axiom-Based Atlas is a novel framework that structurally represents\nmathematical theorems as proof vectors over foundational axiom systems. By\nmapping the logical dependencies of theorems onto vectors indexed by axioms -\nsuch as those from Hilbert geometry, Peano arithmetic, or ZFC - we offer a new\nway to visualize, compare, and analyze mathematical knowledge. This\nvector-based formalism not only captures the logical foundation of theorems but\nalso enables quantitative similarity metrics - such as cosine distance -\nbetween mathematical results, offering a new analytic layer for structural\ncomparison. Using heatmaps, vector clustering, and AI-assisted modeling, this\natlas enables the grouping of theorems by logical structure, not just by\nmathematical domain. We also introduce a prototype assistant (Atlas-GPT) that\ninterprets natural language theorems and suggests likely proof vectors,\nsupporting future applications in automated reasoning, mathematical education,\nand formal verification.\nThis direction is partially inspired by Terence Tao's recent reflections on\nthe convergence of symbolic and structural mathematics. The Axiom-Based Atlas\naims to provide a scalable, interpretable model of mathematical reasoning that\nis both human-readable and AI-compatible, contributing to the future landscape\nof formal mathematical systems.",
+    "publicationDate": "2025-03-31T15:12:57.000Z",
+    "votes": 56
+  }
+]

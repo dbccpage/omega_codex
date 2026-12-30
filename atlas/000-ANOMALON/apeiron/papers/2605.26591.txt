@@ -1,0 +1,303 @@
+alphaXiv: https://www.alphaxiv.org/abs/2605.26591
+
+A proof-theoretic approach to abstract interpretation
+Vijay D’Silva
+1
+, Alessandra Palmigiano
+2,3
+, Apostolos Tzimoulis
+4
+, and Caterina Urban
+5
+1
+Google Inc., San Francisco
+2
+Vrije Universiteit Amsterdam, The Netherlands
+3
+University of Johannesburg, South Africa
+4
+University of Luxembourg, Luxembourg
+5
+INRIA, France
+1 Introduction
+Abstract interpretation is a theory of formal program verification which generates sound
+approximations of the semantics of programs, and has been used as the basis of methods and
+effective algorithms to approximate undecidable or computationally intractable problems such
+as the verification of safety-critical software (e.g. medical, nuclear, aviation software).
+Typically, a complex concrete model (such as the powerset P(Σ) of a possibly infinite
+set modelling program executions) is related to a model that can be efficiently represented
+and manipulated, which is usually a finite lattice A that encodes the relevant – logically
+interconnected – properties about these executions, by means of an adjoint pair of maps.
+Specifically, the right adjoint (the concretization map γ : A → P(Σ)) provides the intended
+interpretation of the symbolic properties (that is, S |= a iff S ⊆ γ(a) for any S ∈ P(Σ) and
+a ∈ A); the left adjoint (the abstraction map α : P(Σ) → A) classifies the executions of the
+given program according to their satisfying the relevant properties. Even though the concrete
+model is usually a Boolean algebra, the algebraic structure that the abstract lattice A retains
+depends on the properties preserved by the concretization map γ.
+Although this theory was connected to logic since its inception [2, 1, 4], it is only in the last
+decade that the connection was made systematic. In particular, the notion of an (internal)
+logic of an abstraction was introduced in [5] and systematically related to the order-theoretic
+properties of the concretization map. In [3], this line of research is further developed. Namely,
+the logics underlying specific abstractions are identified, together with explicit specification
+of proof-theoretic presentations for each of them.
+The present note collects the preliminary results and observations of an ongoing work
+in which we generalise the results of [3] and introduce a general procedure for generating
+the (internal) logic of an abstraction together with the specification of a proof system for it.
+The main idea is to generate a logic whose Lindenbaum-Tarski algebra is isomorphic to the
+abstract algebra A.
+2 Generating a logic corresponding to a finite abstraction
+We describe a general procedure for generating a logic L
+A 
+with one variable corresponding to
+a finite abstraction A = (A, ⊑, Op
+A
+) with concretization γ : A → (P (Struct), ⊆, Op
+c
+).
+1
+arXiv:2605.26591v1 [cs.LO] 26 May 2026
+
+1. The logical connectives of the language of L
+A 
+are the connectives preserved by γ. Notice
+that, whenever the finite abstraction A is a distributive lattice, being finite, A will be
+a bi-Heyting algebra. So in this case, the implication and the co-implication of the
+abstract lattice become available candidates as connectives of the language.
+2. for every point a ∈ A, add a unary predicate symbol a(x) to the language;
+3. for every connective that is preserved by γ, add the introduction rules appropriate to
+that connective in the proof system;
+4. for every binary connective ⋆ in L
+A 
+and predicates a(x), b(x), c(x) such that a ⋆ b = c,
+add a rule corresponding to the axiom a(x) ⋆ b(x) ⊣⊢ c(x) in the proof system;
+5. for every unary connective ⋆ and predicates a(x) and b(x) such that ⋆a = b, add a rule
+corresponding to the axiom ⋆a(x) ⊣⊢ b(x).
+6. for all predicates a(x) and b(x) such that a ≤ b, add a rule corresponding to the axiom
+a(x) ⊢ b(x).
+Lemma 1. The logic L
+A 
+is sound w.r.t. the concretization.
+Proof. The proof is by induction on the depth of the proof. The axioms are sound and the
+preservation of the connectives of γ guarantee that the introduction of the connectives are
+sound. Finally by the preservation of the connectives by γ and the definition of satisfaction
+of sequents in the concrete algebra (simply by verifying if the interpretation of the left hand
+side is included in the interpretation of the right hand side), the rules corresponding to the
+relationship between predicates described in items 4 and 5 are also sound.
+Let L be the Lindenbaum-Tarski algebra of L
+A
+.
+Lemma 2. The algebra L is isomorphic to A.
+Proof. Let e : A → L be defined as e(a) = [a(x)], where [a(x)] denotes the equivalence class
+of the predicate a(x). First notice that e is surjective since each element in the Lindenbaum-
+Tarski algebra of the logic L
+A 
+is the equivalence class of some predicate. This follows imme-
+diately by induction on the complexity of the formulas and items 4 and 5 in the construction.
+To show that e is injective let [a(x)] = [b(x)]. Then we have that a(x) ⊣⊢ b(x). Notice
+that L
+A 
+is sound w.r.t. A when each predicate c(x) is interpreted as c. Hence, we immediately
+get that a = b.
+Finally, e being an order embedding and a homomorphism w.r.t. the connectives of the
+language follows immediately from items 4, 5 and 6, and the soundness of the logic w.r.t.
+A.
+Lemma 3. If γ is an order-embedding, then L
+A 
+is complete w.r.t. the concretization.
+Proof. Let us assume that γ(a) ≤ γ(b) and show that a(x) ⊢ b(x) is derivable. Since γ is an
+order embedding, γ(a) ≤ γ(b) implies that a ≤ b. Then by item 6, a(x) ⊢ b(x) is a rule of the
+proof system, and thus it is derivable.
+Notice that the lemma above strengthens [5, Proposition 5]. Indeed, the statement of that
+proposition assumes γ to be an injective right adjoint, which implies but is not implied by
+the condition that γ is an order embedding.
+The above procedure is very naive: it is inefficient, since many axioms will be redundant,
+and it ignores computational limitations. However, it is applicable to any finite lattice A and
+any concretization γ.
+2
+
+3 Cartesian products
+The proof theoretic analysis discussed in the previous section naturally generalizes to n vari-
+ables. Indeed, formulas φ(x) for x = (x
+1
+, . . . , x
+n
+) can be interpreted on ℘(Z
+n
+) as {a ∈ Z
+n 
+|
+φ(a)}, and m such predicates φ
+1
+(x), . . . , φ
+m
+(x) can be arranged into a finite lattice A, such
+that the assignment φ(
+x) 7 → {a ∈ Z
+n 
+| φ(a)} is an order embedding and provides the con-
+cretization map γ : A → ℘(Z
+n
+).
+When φ
+i
+(x) = ψ
+i
+1
+(x
+1
+) ∧ · · · ∧ ψ
+i
+n
+(x
+n
+) and φ
+i
+(x) ⊢ φ
+j 
+(x) if and only if ψ
+i
+k
+(x
+k
+) ⊢ ψ
+j
+k
+(x
+k
+) for
+every 1 ≤ k ≤ n, then A = 
+Q
+1≤k≤n 
+A
+k
+, γ = γ
+′ 
+◦ ι where ι : ℘(Z)
+n 
+→ ℘(Z
+n
+) is defined by
+the assignment (X
+1
+, . . . , X
+n
+) 7 → 
+Q
+1≤k≤n 
+X
+k 
+and γ
+′ 
+= 
+Q
+1≤k≤n 
+γ
+k 
+with γ
+k 
+: A
+k 
+→ ℘(Z) and
+ψ
+k
+j 
+(x
+k
+) 7 → {a ∈ Z | ψ
+k
+j 
+(a)}.
+Intuitively, this means that γ(φ(
+x)) is an n-dimensional rectangle in ℘(Z
+n
+). Notice that ι
+has a left adjoint which assigns R ∈ ℘(Z
+n
+) to the smallest n-dimensional rectangle containing
+R. Hence, ι always preserves all existing meets. Moreover, if (X
+1
+, . . . , X
+n
+) is such that X
+i 
+= ∅
+for some 1 ≤ i ≤ n, then ι(X
+1
+, . . . , X
+n
+) = ∅.
+4 On the logic of octagons
+We provide some observations on the logic of predicates of the form ±x ± y ≥ c where
+c ∈ Z is a constant. Let A be the abstract algebra corresponding to these predicates and let
+γ : A → ℘(Z × Z) be the concretization map.
+First of all we notice that γ preserves negation since
+Z × Z \ γ(±x ± y ≥ c) = γ(∓x ∓ y ≥ −c + 1).
+On the other hand, it cannot preserve conjunction since there does not exist any of the above
+predicates that is satisfied by the same x, y such that x + y ≥ 0 and x − y ≥ 0. From this, it
+follows that γ cannot preserve implication or disjuntcion (since any of these connectives along
+with negation are able to define the rest).
+However, the logic of (classical) negation, in the absence of conjunction or disjunction, is
+very weak. Indeed, the only things we can say about negation is that it is an involution and
+is order reversing.
+Therefore, if we define the logic in the way described above, the following lattice:
+⊤
+A B
+⊥
+with negation ¬(⊤) = ⊥, ¬(⊥) = ⊤, ¬(A) = A and ¬(B) = B satisfies the aforementioned
+properties and hence would be a model of the logic.
+3
+
+To avoid this, we propose to still use conjunction and disjunction as meta-connectives in
+the logic. In this way we can still consider sequents of the type
+x + y ≥ 1, −x − y ≥ 0 ⊢ ff.
+Another observation concerning the lattice A is that every element that is (not top and)
+not bottom is meet-irreducible. Indeed, if p(x, y) and q(x, y) are two incomparable such
+predicates, either they have empty intersection or their intersection is a portion of the plane
+described by an angle and therefore cannot be described by a single line. Reasoning in a
+similar way one can show that every element in A that is not top (and not bottom) is also
+join-irreducible. Hence A must have the following shape:
+Notice that, in such an algebra, an involutive negation similar to the one described above
+always exists: Just send each point in the north hemisphere to its corresponding point in the
+south hemisphere and the points at the equator to themselves.
+The elements discussed so far enable us to generate the Lindenbaum-Tarski algebra of this
+logic in such a way that it is order-isomorphic to A.
+5 Cartesian and non-Cartesian abstractions
+In the previous section, we saw that non-Cartesian abstractions are better behaved when it
+comes to putting together the logic of the two variables and their relationships. This suggests
+a possible strategy, namely:
+• develop the general theory for the non-Cartesian abstractions;
+• characterise what percolates to the Cartesian case.
+We observe that the natural map
+℘(Z) × ℘(Z) → ℘(Z × Z)
+mapping (X, Y ) to X × Y preserves all meets hence it is a right-adjoint and its left adjoint
+is the map assigning R ⊆ Z × Z to π
+1
+(R) × π
+2
+(R). The question is: Can we use somehow
+this adjunction situation to extract the logic of two variables as a refinement of the relational
+logic?
+Another observation is that this map is injective when restricted to
+(℘(Z) \ {∅}) × (℘(Z) \ {∅})
+4
+
+References
+[1] P. Cousot. Semantic foundations of program analysis. In S. S. Muchnick and N. D. Jones,
+editors, Program Flow Analysis: Theory and Applications, pages 303–342. Prentice Hall,
+1981.
+[2] P. Cousot. M´ethodes it´eratives de construction et d’ approximation de points fixes d’
+op´erateurs monotones sur un treillis, analyse s´emantique de programmes. PhD thesis,
+University of Grenoble, 1978.
+[3] V. D’Silva and C. Urban. Abstract interpretation as automated deduction. Journal of
+Automated Reasoning, 58(3):363–390, 2017.
+[4] T. P. Jensen. Abstract interpretation in logical form. PhD thesis, Imperial College,
+University of London, 1992.
+[5] D. A. Schmidt. Internal and external logics of abstract interpretations. In International
+Workshop on Verification, Model Checking, and Abstract Interpretation, pages 263–278.
+Springer, 2008.
+5
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

@@ -1,0 +1,6 @@
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+
+No OpenAlex work found for "10.1016/s0019-9958". Check the id/DOI, or search with `orx discover openalex <query>`.

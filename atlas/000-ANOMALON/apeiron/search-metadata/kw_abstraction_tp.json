@@ -1,0 +1,182 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2610.22339",
+    "title": "Lean Graph Search for Formal Theorem Proving",
+    "abstract": "Retrieving relevant lemmas is crucial for formal theorem proving, enabling provers to build machine-checkable proofs from established mathematical results. Recent retrieval systems match library declarations to a target theorem or its intermediate proof steps, but make limited use of multi-hop dependencies among declarations. These dependencies can reveal supporting lemmas that are not necessarily lexically similar to the target theorem but recur in proofs of related problems. To this end, we propose LeanGraphSearch, a graph-based retrieval method for Lean 4 that constructs a graph from Mathlib's forward dependencies and traverses it to uncover supporting lemmas through multi-hop dependency chains. Specifically, LeanGraphSearch links each declaration to the premises it depends on, uses a graph-based ranking algorithm to propagate relevance from semantically matched declarations to their dependencies, and reranks the expanded candidates against the original query. Across two mathematical retrieval benchmarks, LeanGraphSearch improves recall by up to 12% over the strongest baseline, LeanSearch v2, on MathlibQR and increases coverage of complete annotated proof routes on MathlibMPR, covering up to 3.7% of extra groups. More importantly, we evaluate whether these retrieval gains translate into improved end-to-end theorem proving by integrating LeanGraphSearch into an iterative proving loop guided by Lean feedback. Across three theorem proving benchmarks, LeanGraphSearch improves pass rate at {8, 16, 32} reflection turns by as much as 40% compared to vanilla prover and at most 10% compared to LeanSearch v2, showing higher accuracy-cost efficiency. These findings highlight the value of dependency graph search for theorem proving and motivate further research on structure-aware search for proof discovery.",
+    "publicationDate": "2026-10-15T17:55:21.000Z",
+    "votes": 8,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... graph search for theorem proving and motivate\nfurther research on structure-aware search for proof discovery.\n1 INTRODUCTION\nFormal theorem proving expresses mathematical statements and proofs in a f..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "LEANGRAPHSEARCH\nLEAN GRAPH SEARCH FOR FORMAL THEOREM\nPROVING\nYihan Xu\n∗\n, Jia-Chen Gu\n∗\n, Junyi Zhang, Di Wu, Haikang Deng, Po-Nien Kung\nKai-Wei Chang, Amit Sahai, Wei Wang, Nanyun Peng\nUniversity of ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.36857",
+    "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+    "abstract": "As LLMs speed up automated Register-Transfer Level (RTL) code generation, verifying that generated designs meet their specifications has become a key bottleneck. We present TheoremV, an agentic framework that uses Lean 4 theorem proving to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models. TheoremV bridges two gaps: the abstraction gap between cycle-accurate RTL and high-level reference models, and the representation gap between RTL and proof languages. For the abstraction gap, TheoremV introduces Speculated IRs: an LLM agent proposes candidate intermediate models, quickly filters out bad ones via differential simulation, and revises them using proof feedback, breaking an end-to-end proof across abstraction levels into a chain of equivalence lemmas. For the representation gap, a Yosys-based RTL-to-Lean compiler keeps industrial frontend coverage while preserving word-level signals and module hierarchy, and port-level dependency analysis removes false combinational loops at module interfaces. Furthermore, when verification uncovers real RTL bugs, TheoremV leverages proof feedback and agentic diagnosis to guide automated bug repair and then formally proves equivalence of the patched design.\nOn tasks where commercial high-level equivalence checkers time out and existing automated provers fail, TheoremV proves end-to-end functional equivalence for silicon-proven floating-point and matrix units (XiangShan Fudian and NVDLA CMAC) against high-level reference models, and verifies both the multi-cycle PicoRV32 core and the repaired dual-issue out-of-order RIDECORE processor against the official RISC-V Sail specification. In doing so, TheoremV uncovers a specification-violating FENCE bug in PicoRV32 as well as ten hardware bugs in RIDECORE.",
+    "publicationDate": "2026-11-27T03:52:26.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...nce between large-scale RTL designs\nand high-level reference models. TheoremV bridges two gaps:\nthe abstraction gap between cycle-accurate RTL and high-\nlevel reference models, and the representation ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "QiMeng-TheoremV: Agentic Theorem Proving with\nSpeculated IRs for Large-Scale RTL Formal\nVerification\nChenrui Cao\n1,2\n, Chongxiao Li\n2\n, Yutong Wu\n2,3\n, Hongqin Lyu\n2,3\n, Di Huang\n2,3\n,\nChuanhao Wang\n3..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.16433",
+    "title": "daVinci-Prover: Agent-Native Mid-Training for Formal Theorem Proving",
+    "abstract": "Advances in large language models (LLMs) are rapidly transforming formal theorem proving. Yet further progress remains constrained by the lack of a transparent and effective data recipe for systematically improving theorem-proving models. In this work, we argue that effective agentic provers require strong mathematical skill priors to ground theorem proving and agentic trajectories to enable long-horizon, interactive proof construction. To this end, we synthesize an agent-native 33.7B-token mid-training corpus covering decomposition, search, self-verification, and revision, together with verifier-grounded agentic trajectories. We further introduce the daVinci-Prover harness, which enables models to construct proofs and interact with a Lean verifier in an isolated workspace, and use it to collect approximately 36K high-quality agent trajectories for supervised fine-tuning. Our mid-training recipe yields an average improvement of 13.7 points over the matched Qwen3-8B SFT-only baseline across MiniF2F, FATE-M, and ProofNet. When applied to the Qwen3.5 series, our approach also yields strong performance across theorem-proving benchmarks and achieves near-saturating MiniF2F performance with memory compaction. The results highlight agent-native mid-training as an effective foundation for developing stronger interactive theorem-proving agents.",
+    "publicationDate": "2026-11-12T07:44:09.000Z",
+    "votes": 8,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "SII-GAIR\nDAVINCI-PROVER: AGENT-NATIVE MID-TRAINING\nFOR FORMAL THEOREM PROVING\nWenhong Zhu\n1,2,4 \nXuefeng Li\n1,2,4 \nJiashuo Zhang\n1,2,4 \nYu Chen\n1,2,4\nTiantian Mi\n1,3,4 \nQipeng Guo\n1,4 \nPengfei Liu\n1,2..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "SII-GAIR\nDAVINCI-PROVER: AGENT-NATIVE MID-TRAINING\nFOR FORMAL THEOREM PROVING\nWenhong Zhu\n1,2,4 \nXuefeng Li\n1,2,4 \nJiashuo Zhang\n1,2,4 \nYu Chen\n1,2,4\nTiantian Mi\n1,3,4 \nQipeng Guo\n1,4 \nPengfei Liu\n1,2..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.37395",
+    "title": "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving",
+    "abstract": "Formal verification offers guarantees beyond software testing, but brings significant technical challenges as trade off. We present AutoSpec, a Rust-to-Lean toolchain and benchmark that enables coding agents to prove mathematical specifications of existing program implementations. Our toolchain extends translation-based verification to numerical algorithms, by connecting program computation with Lean's mathematical abstraction. Our benchmark comprises 159 testcases across nine algorithmic domains and, to our knowledge, is the first to decouple implementation from specification proving and evaluate strong interactive coding agents. We further provide the first systematic analysis of proof structure and agent behaviour in this setting, identifying structural reasoning and verification-specific knowledge acquisition as key challenges. Based on these findings, we provide valuable insights suggesting concrete directions for future vericoding systems.",
+    "publicationDate": "2026-11-27T13:00:28.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... verification to numerical algorithms, by connecting program com-\nputation with Lean’s mathematical abstraction. Our benchmark comprises 159 testcases across nine\nalgorithmic domains and, to our knowl..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "AutoSpec: Towards Verifiable Software Development via\nAutomated Theorem Proving\nGuchan Li\n∗ \nHongning Wang\n∗\nAbstract\nFormal verification offers guarantees beyond software testing, but brings signific..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.09048",
+    "title": "LeanDojo-v2: A Comprehensive Library for AI-Assisted Theorem Proving in Lean",
+    "abstract": "Building on recent progress in machine learning for formal theorem proving in Lean, we introduce LeanDojo-v2: an end-to-end framework that unifies repository data extraction, LLM fine-tuning, proof search, AI autocompletion, and LLM-assisted theorem proving in a single software library. In addition, we provide Lean4Code, a lightweight IDE that integrates the various features of LeanDojo-v2 through a simple, mathematician-friendly UI. These tools will enable mathematicians and researchers to easily fine-tune language models on domain-specific Lean codebases and experiment with LLM-assisted theorem proving without a complex setup.",
+    "publicationDate": "2026-11-06T06:21:06.000Z",
+    "votes": 11,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "LeanDojo-v2: A Comprehensive Library for\nAI-Assisted Theorem Proving in Lean\nRyan Hsiang\nNational Taiwan University\nb11901040@ntu.edu.tw\nWilliam Adkisson\nWashington University in St. Louis\nadkisson@wu..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "LeanDojo-v2: A Comprehensive Library for\nAI-Assisted Theorem Proving in Lean\nRyan Hsiang\nNational Taiwan University\nb11901040@ntu.edu.tw\nWilliam Adkisson\nWashington University in St. Louis\nadkisson@wu..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.25575",
+    "title": "Direct Optimization of Generators for Search in Automated Theorem Proving",
+    "abstract": "Fine-tuned Large Language Models (LLMs) significantly advance Automated Theorem Proving (ATP), but are often deployed as guiding policies within tree search rather than for single-attempt generation. Recent work shows cross entropy is suboptimal for an LLM used in flat search strategies such as aggregation or filtering and that work has developed new loss functions to correct this misalignment. Extending this alignment to tree search is more challenging: proof discovery depends on exploration and recovery through off-trace states that supervised demonstrations do not reveal. We extend Compute-Aligned Training (CAT) to this setting through an abstraction of policy-guided search, deriving tractable, trace-supported losses. Alongside these search-aware losses, we introduce a search-agnostic uniform-allocation (UA) loss that accounts for the budget without specifying the specific search. Both induce scalar weights on per-tactic cross-entropy gradients. We characterize how off-trace behavior affects the search-aware weights, including conditions for vanishing approximation error at large budgets. On a Lean benchmark, both approaches achieve higher observed proof-success rates than cross-entropy across six search strategies, with strong results from a single shared UA adapter. Budget sweeps show larger gains over cross-entropy at 16 than at 256 expansions, implying CAT scales with test time compute.",
+    "publicationDate": "2026-09-22T02:07:35.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...d demonstrations do not reveal.\nWe extend Compute-Aligned Training (CAT) to this setting through an abstraction\nof policy-guided search, deriving tractable, trace-supported losses. Alongside these\nsea..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ns to correct this misalignment. Extending this\nalignment to tree search is more challenging: proof discovery depends on exploration\nand recovery through off-trace states that supervised demonstration..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.17331",
+    "title": "Do Theorem Provers Need Theorem-Proving Agents? mini-Lean-agent: A Coding-Agent Baseline for Lean",
+    "abstract": "General-purpose coding agents use standard shell and file interactions, yet formal theorem-proving agents often rely on specialized, ad-hoc tooling. This makes it difficult to determine which components of theorem-proving agents provide benchmark gains: an improved base model, a specialized harness, a specific tool, or a combination of any of them. We introduce mini-Lean-agent, a deliberately minimal agent for Lean tasks whose only model-visible tool is bash. The model must use bash to inspect and edit the repository, search local libraries, invoke Lean, and manage its own intermediate work, while a separate trusted evaluator verifies the final artifact. We compare mini-Lean-agent against AxProverBase and Numina-Lean-Agent on the Putnam 2025 benchmark. Experiments with Gemini 3.8 Flash as the base model show that mini-Lean-agent solves 7/12 problems at \\$2 per problem limit, compared with AxProverBase's 4/12. With Astra as the base model, mini-Lean-agent solves 12/12 problems at an average cost of \\$1.28 per problem. This suggests that a generic coding agent with a minimal harness can already achieve strong performance on Lean benchmarks. Our results motivate using mini-Lean-agent as a standard baseline when evaluating theorem-proving infrastructure.",
+    "publicationDate": "2026-10-12T19:40:30.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Do Theorem Provers Need Theorem-Proving Agents?\nmini-Lean-agent: A Coding-Agent Baseline for Lean\nTomas Ortega\nPrinceton Language and Intelligence\nPrinceton University\nPrinceton, NJ 08540\ntomas.ortega..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Do Theorem Provers Need Theorem-Proving Agents?\nmini-Lean-agent: A Coding-Agent Baseline for Lean\nTomas Ortega\nPrinceton Language and Intelligence\nPrinceton University\nPrinceton, NJ 08540\ntomas.ortega..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.09681",
+    "title": "Cost-Efficient Theorem Proving via Agent Orchestration in Program Verification",
+    "abstract": "Program verification establishes software correctness through machine-checkable proofs constructed in theorem provers. It's a guarantee especially valuable for code generated by large language models (LLMs), which is fluent but carries no assurance of correctness. Almost all existing provers, however, pursue pass rates alone at whatever sampling or search budget it takes, and overlook the success-vs-cost frontier; yet real software often carries hundreds of interdependent proof obligations, so what matters at scale is not whether one theorem can be proved, but how many can be proved economically. We introduce CoCo-Prover, which formalizes cost-efficient program proving as metalevel decision-making under cost, grounded on two-level proof graphs: an AND/OR proof hypergraph within each declaration is joined to a lemma-dependency graph across declarations; and at each step, it answers two questions: which open goals to select, and which actions to purchase on these goals. Selection stays symbolic as a topological pass over the proof graphs. Action choice is agent orchestration via metalevel decision-making: an agentic router treats every bounded specialist invocation as a separately priced, best-effort computation, matching heterogeneous specialist agents together with configurations, under evolved routing rules as evidence accumulates. On five program verification benchmarks in Lean 4 including function-level CLEVER, VERINA, and AlgoVeri, and repository-level NTP4VC and Vero, we show that CoCo-Prover achieves a better success-vs-cost frontier than baselines including frontier coding agents and state-of-the-art LLM-based provers: it achieves the best solve rate on every benchmark and up to 100% on two benchmarks. It also reduces cost by up to 30.9% compared to the strongest baseline with the strongest LLM in our evaluation.",
+    "publicationDate": "2026-10-07T08:42:24.000Z",
+    "votes": 10,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint.\nCost-Efficient Theorem Proving via Agent\nOrchestration in Program Verification\nShuangjie Yao\n1,3 \nNikolaus Holzer\n1 \nMark Paul Santolucito\n2\nBaishakhi Ray\n1 \nSuman Jana\n1 \nDongdong She\n3\n1\nC..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint.\nCost-Efficient Theorem Proving via Agent\nOrchestration in Program Verification\nShuangjie Yao\n1,3 \nNikolaus Holzer\n1 \nMark Paul Santolucito\n2\nBaishakhi Ray\n1 \nSuman Jana\n1 \nDongdong She\n3\n1\nC..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.26334",
+    "title": "ProofEvolve: Neuro-Symbolic Evolution for Formal Automated Theorem Proving",
+    "abstract": "Automated theorem proving offers a natural foundation for recursive self-improvement in scientific discovery. However, existing neural provers do not fully preserve this recursive structure, where the learning process should be self-improving over time. Existing methods either embed proof experience into model parameters through expensive weight updates, or keep verified intermediate deductions only within the current problem. In addition, these methods also heavily rely on sparse whole-proof feedback, even when unsuccessful partial attempts contain useful discoveries. To close the gap, we propose ProofEvolve, a neuro-symbolic framework that evolves explicit, formally verified symbolic proof structures with neural models to decisively expand the knowledge boundary. In this framework, the neural model proposes variation operators, including decompositions, repairs, and schema recombinations. The symbolic Lean kernel verifies every proof transition. Over the evolution loops, ProofEvolve computes verified closure over the resulting proof directed acyclic graphs (DAGs). Within each problem, ProofEvolve evolves partial AND-OR proof DAGs in a behaviorally indexed archive. Across problems, kernel-checked schema extraction adds newly proved sub-DAGs to a persistent schema library. Proof DAGs inherit the solved results through typed schema recombination, with every residual premise exposed as a new subgoal. This evolutionary process preserves verified results from incomplete attempts and makes them available for later proofs without weakening formal soundness. Across three competition-level Lean benchmarks, ProofEvolve achieves the highest average solve rate among the evaluated proof systems.",
+    "publicationDate": "2026-08-26T19:15:27.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...\nAutomated theorem proving offers a natural foundation for recursive self-improvement in scientific\ndiscovery. However, existing neural provers do not fully preserve this recursive structure, where th..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "ProofEvolve: Neuro-Symbolic Evolution for Formal\nAutomated Theorem Proving\nWenqian Ye\n1,2,∗\n, Ziwei Guan\n2,∗\n, Eric Xie\n1\n, Bohan Liu\n1\n, Shivani Modi\n2\n, Buyun Zhang\n2\n, Ellie Dingqiao Wen\n2\n,\nHenry ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.27259",
+    "title": "CircuitProver: Agentic Lean 4 Theorem Proving with Reusable Circuit Proof Library for Hardware Verification",
+    "abstract": "Modern integrated circuits (ICs) are becoming increasingly complex, making functional verification a major bottleneck. The dominant hardware formal verification methodology, model checking, verifies each design instance separately and exposes only pass/fail results, so the reasoning behind a proof stays locked inside solver heuristics and is repeatedly reconstructed across related designs. Interactive theorem proving instead yields explicit, reusable proof artifacts, but applying it to hardware remains largely manual, demanding expert effort for formalization, invariant discovery, and proof development. In this paper, we present CircuitProver, an agentic Lean 4-based verification framework supporting proof-accumulation and parameterized verification. CircuitProver automatically translates parameterized hardware designs and their natural language specifications into executable Lean 4 models. It then iteratively constructs machine-checked proofs through Lean feedback to establish that the hardware code complies with the specification. The proving traces and verified theorems are distilled into reusable libraries, where proving strategies guide future agent reasoning and verified lemmas support formal proof reuse across related hardware verification tasks. We further introduce the first benchmark suite for evaluating agentic hardware theorem proving, covering diverse parameterized hardware designs, specifications, proof tasks, and evaluation metrics. Across 63 tasks, CircuitProver successfully proves all benchmarks, while a vanilla agent solves 92.1% of them and requires twice as many proof rounds on average. Ablation studies show that accumulated proof knowledge reduces redundant proof construction across related verification tasks, reducing proof length by 16.3% and verification time by 23.2%.",
+    "publicationDate": "2026-07-29T03:25:07.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...pplying it\nto hardware remains largely manual, demanding expert effort\nfor formalization, invariant discovery, and proof development.\nIn this paper, we present CircuitProver, an agentic Lean 4-\nbased ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "CircuitProver: Agentic Lean 4 Theorem Proving with Reusable\nCircuit Proof Library for Hardware Verification\nZiyi Yang\n1∗\n, Wenji Fang\n2∗\n, Chen Chen\n1\n, Zhiyao Xie\n2\n, Hongce Zhang\n1,2†\n1\nHong Kong Un..."
+      }
+    ]
+  }
+]

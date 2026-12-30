@@ -1,0 +1,130 @@
+alphaXiv: https://www.alphaxiv.org/abs/2503.24036
+GitHub: https://github.com/mx-xn/TacMiner
+
+## Research Report: Automated Discovery of Tactic Libraries for Interactive Theorem Proving
+
+This report provides a detailed analysis of the paper "Automated Discovery of Tactic Libraries for Interactive Theorem Proving" by Yutong Xin, Jimmy Xin, Gabriel Poesia, Noah Goodman, Qiaochu Chen, and Isil Dillig. The paper proposes a novel, graph-based approach for automatically discovering reusable proof strategies, termed "tactics," within interactive theorem proving (ITP) environments.
+
+### 1. Authors, Institution(s), and Notable Context about the Research Group
+
+The paper features a collaborative effort from researchers at several prominent U.S. universities:
+*   **Yutong Xin** and **Jimmy Xin** are affiliated with the University of Texas at Austin, USA.
+*   **Gabriel Poesia** and **Noah Goodman** are from Stanford University, USA.
+*   **Qiaochu Chen** is affiliated with New York University, USA.
+*   **Isil Dillig** is from the University of Texas at Austin, USA.
+
+Professor Isil Dillig, as the last author and a contact person from the University of Texas at Austin, is typically the Principal Investigator (PI) of the research group and likely leads the overall project. Her work often centers on program analysis, program synthesis, and formal methods, with a focus on leveraging symbolic and automated reasoning techniques. The presence of multiple students (Yutong Xin and Jimmy Xin, likely PhD candidates or research assistants) from her institution suggests this work is a core output of her lab's ongoing research in automated reasoning and program synthesis applied to formal verification.
+
+Professor Noah Goodman from Stanford University is a distinguished researcher known for his work in probabilistic programming, cognitive science, and computational cognitive modeling. His involvement, alongside Gabriel Poesia (also from Stanford), points to a strong influence of ideas from program synthesis, machine learning, and inductive inference on the paper's methodology, particularly in the learning and abstraction discovery components. This cross-institutional collaboration brings together expertise in formal verification (Dillig's group) with advanced machine learning and program synthesis techniques (Goodman's group), creating a powerful interdisciplinary approach to a challenging problem in ITP. Qiaochu Chen from NYU further contributes to this interdisciplinary blend. The acknowledgments for National Science Foundation (NSF) grants indicate that this is well-funded academic research, suggesting continuity and significant investment in this area.
+
+### 2. How This Work Fits into the Broader Research Landscape
+
+Interactive theorem proving (ITP) is a crucial field for formal verification, enabling the construction of mathematically rigorous proofs for software, hardware, and mathematical theorems using proof assistants like Coq (referred to as Rocq in the paper), Lean, and Isabelle/HOL. A core challenge in ITP is the complexity and verbosity of proofs, which often involve numerous low-level steps. To manage this complexity, ITPs widely adopt "tactic-style proofs," where users compose existing proof automation commands (tactics) into higher-level, reusable strategies. However, manually creating effective custom tactics requires significant expertise and adds to the already steep learning curve of ITPs.
+
+This paper addresses a critical gap in the landscape of formal methods and artificial intelligence for theorem proving: the **automated discovery of custom tactic libraries**. It distinguishes itself from several related areas:
+
+*   **Tactic Learning (Syntactic Approaches):** Previous work, notably Peano by Poesia and Goodman (two authors of this paper), focused on learning tactics via anti-unification. These methods operate primarily on the *syntactic* structure of proof scripts (sequences of operations). While effective in identifying repetitive sequences, they often fail to capture deeper *semantic* dependencies and guarantee that learned patterns are validly reusable for proof refactoring. This paper explicitly aims to overcome these limitations by introducing a semantic abstraction.
+
+*   **Proof Automation Through Tactic Prediction:** A significant and growing body of research utilizes machine learning, including Large Language Models (LLMs), to predict the next tactic or proof step given a proof state (e.g., Copra, HOList, Tactician, LeanAgent). This paper's work *complements* these efforts. By providing higher-level, domain-specific tactics, it effectively reduces the search space for automated provers. Instead of predicting a long sequence of basic tactics, an AI can predict a single custom tactic, leading to more efficient and successful automation. The authors demonstrate this synergy directly in their evaluation with Copra.
+
+*   **Library Learning in Code-Related Domains:** Research in program synthesis has explored automatically discovering reusable code components, often using anti-unification (e.g., babble) or corpus-guided enumerative synthesis (e.g., Stitch, DreamCoder). These techniques typically assume functional programs and focus on generalizing concrete expressions into lambda abstractions. Tactic discovery, however, deals with *imperative*, *stateful* proof commands that mutate implicit proof goals, a challenge not directly addressed by traditional code library learning. This paper adapts and extends principles from guided enumerative synthesis to this unique domain.
+
+*   **Lemma Learning:** Other efforts in library learning for theorem proving have focused on extracting reusable *lemmas* (mathematical statements) from large proof corpora (e.g., Mizar, Metamath, Lego-prover for Lean). While important, lemmas represent *declarative mathematical facts*, whereas tactics represent *imperative proof construction steps*. This paper's focus on tactics is distinct and complementary to lemma discovery, providing a different axis for proof reuse and abstraction.
+
+*   **Semantic Code Refactoring:** While there's work on semantic refactoring for traditional programming languages (e.g., for ADTs, class hierarchies, database programs), these target code structures and semantics. This paper applies similar *semantic* principles to the unique context of formal proofs and their underlying logical dependencies.
+
+By introducing the Tactic Dependence Graph (TDG) as a semantic abstraction, this work pushes the boundaries of automated reasoning. It bridges the gap between low-level tactic applications and high-level proof strategies, offering a powerful mechanism to enhance both the human experience of interactive theorem proving and the effectiveness of AI-driven proof automation.
+
+### 3. Key Objectives and Motivation
+
+The central objective of this research is the **automated discovery of custom tactics**—compositions of existing tactics—from a given corpus of interactive theorem proofs. This primary goal is driven by several key motivations:
+
+1.  **Enhance Proof Modularity and Conciseness:** Interactive theorem proving often results in lengthy and intricate proofs composed of many low-level tactic applications. Encapsulating common proof patterns into higher-level custom tactics allows for more abstract, shorter, and easier-to-understand proofs. This improves readability, maintainability, and the overall clarity of formal developments. The paper highlights this by showing how custom tactics can reduce proof size, making them more modular.
+
+2.  **Facilitate Proof Automation:** Shorter and more modular proofs are inherently easier for automated proof search techniques to discover. By learning custom tactics, the system effectively creates a higher-level "language" for proof construction. This enables a form of curriculum learning, where complex proofs can be synthesized using building blocks (custom tactics) discovered in simpler proofs. This is particularly relevant for modern AI-driven provers, including those based on Large Language Models, which can operate more effectively with a reduced search space.
+
+3.  **Address the Steep Learning Curve of ITPs:** Learning to use an ITP is notoriously difficult. A significant part of this challenge involves mastering the existing tactic language and, for expert users, devising custom tactics. Automating the discovery of these custom tactics can lower the barrier to entry, making ITPs more accessible and productive for a wider range of users. It effectively "mines" best practices from existing human-written proofs.
+
+4.  **Overcome Limitations of Prior Approaches:** Existing library learning methods (primarily from program synthesis) are not directly applicable to tactic-based proofs. These proofs are imperative, stateful, and heavily rely on implicit, mutating objects like the current proof goal. Traditional techniques, which often assume functional programs and focus on generalizing concrete expressions, fail to capture the crucial *logical relationships* and dependencies inherent in tactic applications. The paper explicitly motivates the need for a new abstraction that can model these semantic dependencies while abstracting away irrelevant syntactic details.
+
+In summary, the motivation is to make interactive theorem proving more efficient, accessible, and powerful by automating the creation of high-quality, reusable proof strategies, thereby benefiting both human proof engineers and AI-based proof automation tools.
+
+### 4. Methodology and Approach
+
+The core of the proposed methodology revolves around a novel proof abstraction called the **Tactic Dependence Graph (TDG)** and a **corpus-guided enumerative synthesis algorithm** for tactic discovery.
+
+#### 4.1 Tactic Dependence Graph (TDG)
+
+The TDG is the foundational abstraction that enables semantic understanding of proofs:
+*   **Nodes:** Each node in a TDG represents a single tactic application (e.g., `intro`, `destruct`, `rewrite`).
+*   **Edges:** Edges between nodes capture the *logical dependencies* between tactic applications. An edge from node `n` to `n'` indicates that the output of the tactic `n` (e.g., a new hypothesis or subgoal) is used as an input to tactic `n'`. Edge labels formally specify which output (e.g., `h` for hypothesis, `g` for goal) of the source tactic feeds into which formal parameter of the target tactic.
+*   **Abstraction:** Crucially, TDGs abstract away irrelevant syntactic variations in proof scripts, such as the exact order of independent tactic applications or the specific names given to sub-goals or hypotheses. This allows the system to identify truly *semantically equivalent* proof patterns despite superficial differences.
+*   **Tactic TDGs:** Custom tactics themselves are also represented as TDGs, augmented with special `in` and `out` nodes to denote formal inputs and outputs, linking the tactic's external interface to its internal sequence of applications.
+
+#### 4.2 Semantic Proof Refactoring
+
+Before tactic discovery, the paper formalizes how a custom tactic can be used to refactor an existing proof:
+*   **Isomorphic Embedding:** A tactic's TDG must be an isomorphic subgraph of a proof's TDG, meaning there's a one-to-one mapping of nodes and edges preserving their types and labels.
+*   **Collapsible Embedding:** This is a critical addition. An isomorphic embedding is "collapsible" if the subgraph can be replaced by a single node representing the custom tactic without invalidating the proof. This requires two conditions:
+    1.  **Path Preservation:** Any intermediate node on a path between two nodes within the embedded subgraph must also be part of the subgraph. This ensures that the logical flow within the tactic is self-contained.
+    2.  **Dependency Inclusion:** All logical dependencies (edges) between nodes *within* the embedded subgraph must be explicitly captured by the tactic's TDG. This prevents the tactic from omitting critical internal steps.
+*   **`Refactor` Procedure:** The `Refactor` algorithm takes a tactic `𝜏` and a proof `𝜋`. It repeatedly finds a collapsible isomorphic embedding of `𝜏` into `𝜋`'s TDG, rewires the incoming/outgoing edges to connect to `𝜏`'s formal inputs/outputs, and then contracts the entire subgraph into a single node representing `𝜏`. This process continues until no more embeddings are found, and the resulting refactored TDG is converted back into a valid proof script.
+
+#### 4.3 Tactic Library Synthesis Algorithm (`LearnTactic`)
+
+The core tactic discovery algorithm is an iterative, corpus-guided enumerative synthesis approach, optimizing for "compression power":
+*   **Objective Function (Compression Power):** The primary optimization objective is to maximize the "compression power" (CP) of a tactic, defined as the ratio of the original corpus size to the refactored corpus size. This is approximated by an "effectiveness" metric `E(Ψ, Π) = (Size(G) - 1) * Frequency(Ψ, Π)`, where `Size(G)` is the number of nodes in the tactic's TDG and `Frequency` counts its collapsible occurrences across the corpus.
+*   **Graph Grammar Learning (`LearnGraphGrammar`):** Since there's no predefined grammar for TDGs, the algorithm first learns a context-free graph grammar from the input corpus. This grammar consists of production rules (e.g., `η → (η', θ)`) specifying how tactics `η` and `η'` can be connected via specific labeled edges `θ`. This ensures that learned tactics reflect actual observed dependencies in the proofs.
+*   **Worklist-based Search:**
+    *   **Initialization (`InitWorklist`):** The search starts with a worklist containing "tactic candidates" (a TDG and its "embedding vector" – a mapping from proofs to all isomorphic embeddings). Initially, these are single-node TDGs (representing individual base tactics).
+    *   **Expansion (`Expand`):** In each iteration, a candidate Ψ is dequeued. `Expand` generates new, larger tactic candidates by applying grammar rules: either adding a new node/edges or adding new edges between existing nodes of Ψ. These expansions are only added to the worklist if their `Frequency` (number of collapsible embeddings) is at least 2, ensuring they are generally applicable.
+    *   **Pruning (`UpperBound`):** A crucial optimization is the `UpperBound` procedure. Before fully evaluating an expanded candidate, it calculates an *upper bound* on its potential effectiveness. If this upper bound is lower than the effectiveness of the best tactic found so far, the candidate and all its potential future expansions are pruned from the search space, drastically reducing computation. This uses the concept of "maximum extension" of the current tactic TDG within each proof TDG.
+*   **Iterative Library Generation:** The `LearnTactic` procedure finds a single best tactic. To build an entire library, this process is repeated: the best tactic is learned, the entire corpus is refactored using it, and then `LearnTactic` is run again on the *refactored* corpus to find the *next* best tactic, until no more useful tactics can be discovered.
+
+### 5. Main Findings and Results
+
+The evaluation of TacMiner, the implementation of their proposed algorithm, was conducted on 918 proofs across 14 domains from CoqArt, CompCert, BigNums, and program logics, and compared against a re-implemented anti-unification baseline (Peano).
+
+*   **RQ1: Effectiveness of Tactic Learning (vs. Peano):** TacMiner significantly outperforms the anti-unification baseline (Peano) in terms of the quantity and quality of learned tactics.
+    *   TacMiner learned **3 times as many tactics** (918 vs 310 across all benchmarks).
+    *   TacMiner's learned tactics were, on average, **1.5 times larger** (3.6 vs 2.4 basic tactic applications).
+    *   TacMiner's tactics were far more **frequently applicable** (2430 total usages vs 842 for Peano).
+    *   This indicates that TDGs and the synthesis algorithm are better at identifying complex, reusable proof patterns.
+
+*   **RQ2: Usefulness for Proof Refactoring (Compression Rate):** When applied to a held-out test set (35% of proofs), TacMiner's learned tactics achieved substantial corpus compression.
+    *   TacMiner achieved an overall **compression power of 1.35**, reducing the corpus size by **26%**.
+    *   Peano achieved a compression power of 1.1, reducing the corpus size by only 9%.
+    *   For the Hoare logic proofs, TacMiner achieved a maximum compression of 1.6, meaning proofs were reduced to 63% of their original size.
+
+*   **RQ3: Impact on Proof Automation:** TacMiner's learned tactics significantly boost the performance of LLM-based proof automation.
+    *   When integrated with Copra (a state-of-the-art LLM-based prover using `gpt-4o`), the success rate on a challenging set of 50 theorems **increased from 22% (baseline) to 60%**.
+    *   This represents a **172% relative increase** in theorems proved over the baseline. Copra augmented with Peano's tactics only reached a 36% success rate.
+    *   This highlights the practical utility of higher-level custom tactics in making proofs more amenable to automated discovery by AI.
+
+*   **RQ4: Data Efficiency:** TacMiner demonstrates good data efficiency.
+    *   Even when trained on only 25% of the benchmarks, TacMiner still achieved a compression power of ~1.13, which is higher than Peano's overall performance with larger training sets. While performance scales with more data, it's robust even with limited examples.
+
+*   **RQ5: Ablation Studies (Impact of Algorithmic Components):** Both key algorithmic optimizations are critical for performance.
+    *   Disabling **graph grammar learning** (`GrammarABL`) or the **pruning procedure** (`PruningABL`) caused the algorithm to fail to terminate within a 30-minute time limit for all benchmarks.
+    *   TacMiner, with both components enabled, typically terminated within 13 minutes on the entire corpus. This demonstrates the significant impact of intelligently guiding the search and pruning non-optimal candidates.
+
+### 6. Significance and Potential Impact
+
+This paper makes significant contributions to the fields of interactive theorem proving, program synthesis, and AI for formal methods, with far-reaching potential impacts:
+
+1.  **Novel Semantic Abstraction for Proofs:** The introduction of Tactic Dependence Graphs (TDGs) is a fundamental innovation. By moving beyond syntactic analysis to capture the *logical dependencies* between proof steps, TDGs provide a robust, canonical representation for tactic-style proofs that is resilient to superficial changes. This abstraction is key to enabling both meaningful refactoring and effective tactic discovery.
+
+2.  **Advancement in Automated Proof Engineering:** The work directly addresses the long-standing challenge of proof modularity and the steep learning curve in ITPs. By automating the discovery of custom tactics, it empowers proof engineers to write more concise, readable, and maintainable proofs. This can significantly improve developer productivity and the scalability of large-scale formal verification projects (e.g., CompCert).
+
+3.  **Enhanced AI for Theorem Proving:** The demonstrated success in boosting the performance of an LLM-based proof automation tool (Copra) is a critical validation of this approach. Custom tactics provide AI provers with higher-level building blocks, simplifying the search space and enabling them to tackle more complex theorems. This paves the way for a symbiotic relationship where AI discovers useful abstractions that, in turn, make AI more effective at proving. This is a form of "curriculum learning" for automated theorem provers.
+
+4.  **Practical Tool for ITP Users:** The implemented tool, TacMiner, offers a tangible utility for Coq/Rocq users. Beyond automated refactoring, the discovered tactics can serve as valuable "suggestions" for human experts, helping them identify recurring patterns and refine their proof engineering practices. This interactive feedback loop can foster continuous improvement in formal development.
+
+5.  **Generalization of Library Learning:** This research successfully extends the principles of corpus-guided library learning from traditional programming domains to the unique, stateful, and imperative context of interactive theorem proving. It highlights the adaptability of these techniques when coupled with a domain-appropriate semantic abstraction (TDGs) and tailored search/pruning strategies.
+
+In conclusion, "Automated Discovery of Tactic Libraries for Interactive Theorem Proving" represents a substantial step forward in formal methods. By providing a principled, automated mechanism for abstracting proof logic into reusable tactics, this work not only makes interactive theorem proving more efficient and user-friendly but also significantly enhances the capabilities of AI-driven proof automation, bringing us closer to a future of more accessible and powerful formal verification.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+
