@@ -1,0 +1,5 @@
+'AlephIR.DemandCheck.checkPairForDemand_none_iff' depends on axioms: [propext]
+'AlephIR.DemandCheck.checkPairForDemand_some_sound' depends on axioms: [propext]
+'AlephIR.DemandCheck.jointReport_preserves_report' does not depend on any axioms
+'AlephIR.DemandCheck.jointReport_preserves_demand' does not depend on any axioms
+{"authority_effect":"None","outcome":"obstructed","payload":{"carrier_size":4,"demand_name":"target: op 0 (op 0 n) = n","initial_classes":1,"kind":"demand-obstruction","left_carrier":"Nat.add","left_index":0,"left_value":"proved","right_carrier":"Nat.mul","right_index":2,"right_value":"refuted@1","shared_report":"law"},"schema":"aleph_ir.demand_check/v1"}

@@ -1,4 +1,4 @@
-import PFP016FutureFaithfulness
+import FutureFaithfulness
 import SymbolGame
 import OmegaEngine
 
