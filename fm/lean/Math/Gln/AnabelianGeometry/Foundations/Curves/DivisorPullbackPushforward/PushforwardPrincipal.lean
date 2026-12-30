@@ -1,0 +1,10 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullbackPushforward.PurelyInseparablePrincipal
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullbackPushforward.PrincipalReduction
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullbackPushforward.SeparablePrincipal
+
+namespace PadicSections.G.Mv
+
+theorem divisorPushforwardPrincipal_holds : DivisorPushforwardPrincipal := divisorPushforwardPrincipal_of_separable_inseparable separablePushforwardPrincipal_holds inseparablePushforwardPrincipal_holds
+
+end PadicSections.G.Mv

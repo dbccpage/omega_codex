@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LocalTheoremMarkedExtensions
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.TreeAndVertexCurves
+
+namespace AbsoluteGrothendieck.LocalTheoremMarkedExtensions
+variable (p : ℕ) [Fact p.Prime]
+
+theorem le_conv_atEveryPrime : AbsoluteGrothendieck.SmoothCurveNoNode.CurveGroupIsMarkedExtensionAtEveryPrime p := AbsoluteGrothendieck.SmoothCurveNoNode.curveGroupIsMarkedExtension_holds_atEveryPrime p (AbsoluteGrothendieck.MarkedGraphOfGroups.nodeGivesBranchPoint_holds₂_atEveryPrime p)
+
+end AbsoluteGrothendieck.LocalTheoremMarkedExtensions

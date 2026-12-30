@@ -1,0 +1,21 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CuspSections.Assembly.VertexStep
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CuspSections.Derivation.Existence
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CuspSections.Logarithm.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CuspSections.Logarithm.Part01
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CuspSections.Assembly.Implications
+
+
+namespace AbsoluteGrothendieck.TruncatedMagnusSeries.Top
+open AbsoluteGrothendieck.GenusZeroAndOpenSubgroups AbsoluteGrothendieck.ProPTreeDecomposition AbsoluteGrothendieck.TruncatedMagnusSeries
+variable (p : ℕ) [Fact p.Prime]
+
+theorem hypothesisOnFreeGroup_holds_atEveryPrime : FirstReductionStatementAtEveryPrime p := TruncatedLogarithm₂.log_one_atEveryPrime p
+
+theorem cuspSectionDerivativeProperty_holds_atEveryPrime : CuspSectionDerivativePropertyAtEveryPrime p :=
+  cuspSectionDerivativeProperty_of_weightOne_atEveryPrime p (TruncatedAlgebraDerivation.truncated_derivation_weight_one p) (TruncatedLogarithm₂.log_log_atEveryPrime p) (hypothesisOnFreeGroup_holds_atEveryPrime p) (TruncatedDerivation.der_ex_atEveryPrime p)
+
+theorem eigenvectorLinearPartsSpan_of_vertexTheorem_atEveryPrime (hZ : GraphOfGroupsVertexTheoremAtEveryPrime p) : EigenvectorLinearPartsSpanAtEveryPrime p := eigenvectorLinearPartsSpan_of_derivativeProperty_atEveryPrime p hZ (cuspSectionDerivativeProperty_holds_atEveryPrime p) (TruncatedDerivation.der_ex_atEveryPrime p)
+
+theorem conditionDOfWAtCusps_of_vertexTheorem_atEveryPrime (hZ : GraphOfGroupsVertexTheoremAtEveryPrime p) : ConditionDOfWAtCuspsAtEveryPrime p := conditionDOfWAtCusps_of_linearPartsSpan_atEveryPrime p (eigenvectorLinearPartsSpan_of_vertexTheorem_atEveryPrime p hZ) (TruncatedDerivation.der_ex_atEveryPrime p)
+
+end AbsoluteGrothendieck.TruncatedMagnusSeries.Top

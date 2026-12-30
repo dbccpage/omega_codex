@@ -104,6 +104,15 @@ require mathlib from git
 -- Imported problem statements have their own non-default target.
 lean_lib ComparatorChallenges where globs := #[`ComparatorChallenges.+]
 
+-- constantterm/gln, copied by fm/code/refresh_math_repos.py -math-constantterm (non-default).
+-- Its options are the union of the per-library options in gln's lakefile.toml.
+lean_lib gln where
+  globs := #[`Gln.+]
+  leanOptions := #[⟨`autoImplicit, false⟩, ⟨`relaxedAutoImplicit, false⟩, ⟨`linter.all, false⟩,
+    ⟨`linter.unusedSectionVars, false⟩, ⟨`maxHeartbeats, .ofNat 4000000⟩,
+    ⟨`maxSynthPendingDepth, .ofNat 3⟩, ⟨`synthInstance.maxHeartbeats, .ofNat 400000⟩]
+  weakLeanArgs := #["--tstack=400000"]
+
 lean_lib algebra where globs := #[`Algebra.+]
 lean_lib algebraic_geometry where globs := #[`AlgebraicGeometry.+]
 lean_lib algebraic_topology where globs := #[`AlgebraicTopology.+]

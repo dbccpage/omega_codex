@@ -1,0 +1,25 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart05.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart07.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart07.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart04.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart01.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart01.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart01.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart01.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart03.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.AssemblyPart02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart08.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart08.Assembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part11.Lemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part11.Lemmas.Part24
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LemmasTwo.Part26.Part11.Lemmas.Part09
+
+namespace ProPGrothendieck.MonodromyTensorLemmas
+theorem z_t3 : E.B.T3 := T.t3b_of (A.characterNorm_of_normToRationals (A.normToRationals_of ProPGrothendieck.MeasureValuedCocycles.places_lemma_one_holds) E.B.layerRootLemma1_holds E.B.z_ep) A.hs_holds weightsGiveSimpleParts_holds (H.e8_of T.th_holds)
+theorem monodromy_lemma1 : E.B.MonodromyFinalStatementVariant := E.B.en_pre z_t3
+theorem monodromy_lemma2 : (IdempotentDenseTraces ∧ ClosedSurfaceDenseTraces) ∧ IdempotentFrobeniusTraces ∧ ClosedSurfaceFrobeniusTraces := B.dense_and_frobenius_traces_of E.monodromy_tensor_lemma_holds A.finiteOrderPointsDense_holds A.monodromyLemma1_holds A.monodromyLemma2_holds E.auxiliary_result_holds E.monodromyConditionNecessary_holds monodromy_lemma1
+theorem monodromy_lemma3 : ProPGrothendieck.MonodromyTensorLemmas.IdempotentDenseTraces ∧ ProPGrothendieck.MonodromyTensorLemmas.IdempotentFrobeniusTraces ∧ ProPGrothendieck.MonodromyTensorLemmas.HyperbolicDenseFrobeniusTraces ∧ ProPGrothendieck.MonodromyTensorLemmas.E.B.MonodromyFinalStatementVariant ∧ ProPGrothendieck.MonodromyTensorLemmas.E.B.LayerRootLemma3 ∧ ProPGrothendieck.MonodromyTensorLemmas.ClosedSurfaceDenseTraces ∧ ProPGrothendieck.MonodromyTensorLemmas.ClosedSurfaceFrobeniusTraces ∧ ProPGrothendieck.MonodromyTensorLemmas.ExistsClosedSurfaceExtension ∧ ProPGrothendieck.MotivicMarkedExtensions.T1.K.CuspedCurveExamples :=
+  ⟨monodromy_lemma2.1.1, monodromy_lemma2.2.1, U.hyperbolicDenseFrobeniusTraces_of (fun _ h c => U.levelsAreCurvesNearOne_of h c ProPGrothendieck.MotivicMarkedExtensions.T1.K.filledLayersClosedSurfaces_holds) ProPGrothendieck.MotivicMarkedExtensions.T1.K.surface_group_is_curve_group monodromy_lemma2.1.1 monodromy_lemma2.2.1, monodromy_lemma1, E.B.layer_root_lemma_three_of_aux z_t3, monodromy_lemma2.1.2, monodromy_lemma2.2.2, existsClosedSurfaceExtension_of ProPGrothendieck.MotivicMarkedExtensions.T1.K.closedSurfaceExamples_holds E.monodromyConditionNecessary_holds, ProPGrothendieck.MotivicMarkedExtensions.T1.K.cuspedCurveExamples_holds⟩
+end ProPGrothendieck.MonodromyTensorLemmas

@@ -1,0 +1,42 @@
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.Implications
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.Equivalence
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.ComplexNumbers
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.LocallyCompactRings
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.ComplexUniqueness
+import Gln.AutomorphicForms.GeneralLinear.Proofs.AdelicAnalysis.Adeles.LocallyCompact
+import Gln.AutomorphicForms.GeneralLinear.Proofs.AlgebraicNumberTheory.PlaceNorms.Part01
+import Gln.AutomorphicForms.GeneralLinear.Proofs.AdelicAnalysis.Adeles.Basic
+import Gln.AutomorphicForms.GeneralLinear.Proofs.AdelicAnalysis.Adeles.CompactBoxes
+import Gln.AutomorphicForms.GeneralLinear.Proofs.AdelicAnalysis.Approximation.Strong
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.Adeles
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.AdelesUniqueness
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.Transport
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.FinitePlaces
+import Gln.AutomorphicForms.GeneralLinear.Proofs.SymmetricFunctions.HeckeCosets
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.Uniformisers
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.SatakeParameters
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.CuspFormsForward
+import Gln.AutomorphicForms.GeneralLinear.BridgeRamanujan.CuspFormsConverse
+
+namespace GeneralLinearForms.RamanujanBridge.Top
+
+theorem cx_holds₃ : GeneralLinearForms.RamanujanBridge.ComplexNumbersModel := GeneralLinearForms.RamanujanBridge.ComplexFieldCharacterization.main 
+theorem uniqueness_holds : GeneralLinearForms.RamanujanBridge.St_uniq := GeneralLinearForms.RamanujanBridge.DenseSubringUniqueness.main 
+theorem cxU_holds : GeneralLinearForms.RamanujanBridge.ComplexNumbersUnique := GeneralLinearForms.RamanujanBridge.ComplexFieldUniqueness.main uniqueness_holds cx_holds₃
+theorem s_Ra_adelesLocallyCompact : GeneralLinearForms.AdelicAnalysis.AdelesLocallyCompact := GeneralLinearForms.Proofs₂.AdeleRingTopology.main 
+theorem numberFieldPlaces_residueCard_holds : GeneralLinearForms.NumberFieldPlaces.St_q1 := GeneralLinearForms.Proofs₂.PlaceNormsFirst.main 
+theorem adele_basic_properties : GeneralLinearForms.AdelicAnalysis.St_bas := GeneralLinearForms.Proofs₂.AdeleNormBasics.main numberFieldPlaces_residueCard_holds
+theorem adelic_box : GeneralLinearForms.AdelicAnalysis.St_box := GeneralLinearForms.Proofs₂.AdeleCompactBoxes.main adele_basic_properties
+theorem adelic_strong_approximation₂ : GeneralLinearForms.AdelicAnalysis.St_sa := GeneralLinearForms.Proofs₂.AdelicStrongApproximation.main adele_basic_properties adelic_box
+theorem ad_holds : GeneralLinearForms.RamanujanBridge.St_ad := GeneralLinearForms.RamanujanBridge.MathlibAdelesIsAdeles.main s_Ra_adelesLocallyCompact adele_basic_properties adelic_strong_approximation₂
+theorem adU_holds₂ : GeneralLinearForms.RamanujanBridge.AdelesUnique := GeneralLinearForms.RamanujanBridge.AdelesUniqueness.main uniqueness_holds ad_holds
+theorem tr_holds₃ : GeneralLinearForms.RamanujanBridge.St_tr := GeneralLinearForms.RamanujanBridge.AdelicTransport.main 
+theorem pl_holds₃ : GeneralLinearForms.RamanujanBridge.PlaceIdempotentCharacterisation := GeneralLinearForms.RamanujanBridge.IdempotentsAndPlaces.main adele_basic_properties
+theorem hecke_cosets : GeneralLinearForms.SymmetricFunctions.St_cos := GeneralLinearForms.Proofs₂.SymmetricHeckeCosets.main 
+theorem loc_holds₃ : GeneralLinearForms.RamanujanBridge.St_loc := GeneralLinearForms.RamanujanBridge.FinitePlaceLocalData.main adele_basic_properties
+theorem sat_holds : GeneralLinearForms.RamanujanBridge.St_sat := GeneralLinearForms.RamanujanBridge.SatakeParameters.main hecke_cosets loc_holds₃
+theorem cu_first_holds : GeneralLinearForms.RamanujanBridge.CuspidalityIntegralOfAverages := GeneralLinearForms.RamanujanBridge.CuspFormComparisonForward.main s_Ra_adelesLocallyCompact adelic_box adelic_strong_approximation₂
+theorem cu_second_holds : GeneralLinearForms.RamanujanBridge.CuspidalityAveragesOfIntegral := GeneralLinearForms.RamanujanBridge.CuspFormComparisonBackward.main s_Ra_adelesLocallyCompact adelic_box adelic_strong_approximation₂
+theorem equiv : GeneralLinearForms.RamanujanBridge.Equiv := ⟨ofClaim cx_holds₃ ad_holds pl_holds₃ sat_holds cu_second_holds, toClaim cx_holds₃ cxU_holds adU_holds₂ tr_holds₃ pl_holds₃ sat_holds cu_first_holds⟩
+
+end GeneralLinearForms.RamanujanBridge.Top

@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.CharacteristicPolynomial.RadiusChange.Splitting
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.CharacteristicPolynomial.RadiusChange.Comparison
+
+namespace AbsoluteGrothendieck.PadicPeriodAnalysis.CharacteristicPolynomial
+
+theorem stableBasisPairRadiusChange_of_mid (hmid : intermediatePolyradiusData) (hmix : radiusChangeSameOperator) : stableBasisPairRadiusChange :=
+  stableBasisPairRadiusChange_of hmid hmix charpolyCongrSmallerRadius_thm
+
+theorem charpolyApproxCompatibleRadii_final (hmid : intermediatePolyradiusData) (hmix : radiusChangeSameOperator) : charpolyApproxCompatibleRadii :=
+  charpolyApproxCompatibleRadii_of_stableBasisPair (stableBasisPairRadiusChange_of_mid hmid hmix)
+
+end AbsoluteGrothendieck.PadicPeriodAnalysis.CharacteristicPolynomial

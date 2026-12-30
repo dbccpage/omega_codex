@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalStatements.LocalTheory
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.AbelianTwists.FromStepCharacters
+set_option autoImplicit false
+
+theorem ArtinGalois.ConditionalReductions.abelianTwistsReduction_holds : ArtinGalois.ConditionalReductions.ParameterMatchOfCharacters := by
+  unfold ArtinGalois.ConditionalReductions.ParameterMatchOfCharacters
+  exact ArtinGaloisProofs.AbelianParameterMultiplicities.of_stepChars

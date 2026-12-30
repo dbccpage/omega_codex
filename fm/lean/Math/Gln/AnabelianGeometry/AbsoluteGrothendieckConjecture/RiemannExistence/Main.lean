@@ -1,0 +1,35 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.FunctionRing.RegularRepresentation
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.FunctionRing.RingExistence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.FunctionRing.Division
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.FunctionRing.Freeness
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.LocalSolution.FiniteOrderLogarithm
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.LocalSolution.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.StripSolution.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.SolutionAtInfinity.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.GlobalSolution.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.IntegralDomain.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.RiemannExistence.FunctionField.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HolomorphicSplitting.Theorems
+
+namespace AbsoluteGrothendieck.RiemannExistenceFunctionRing
+
+theorem logarithm_statement_holds : Log_Cut := Lo.lo_log
+theorem local_solution_holds : Loc_Cut := Lo.lo_loc
+theorem strip_solution_of_cartanLemma : BanachHolomorphicSplitting.CartanOrCartierStatement → BanachHolomorphicSplitting.GroupProperty → Strip_Cut := fun h1 h2 => StripSolution.strip_solution_of_local_solution h1 h2 local_solution_holds
+theorem solution_at_infinity_holds : Far_Cut := SolutionAtInfinity.solution_at_infinity_of_logarithm logarithm_statement_holds
+theorem solution_of_cartanLemma_birkhoff : BanachHolomorphicSplitting.CartanOrCartierStatement → BanachHolomorphicSplitting.BirkhoffFactorisationAnnulus → BanachHolomorphicSplitting.GroupProperty → Sol_Cut := fun h1 h2 h3 =>
+  GlobalSolution.so_sol h2 logarithm_statement_holds (strip_solution_of_cartanLemma h1 h3) solution_at_infinity_holds
+theorem functionRing_domain_holds : Dom_Cut := FunctionRingIntegralDomain.riemannExistence_integralDomain_holds
+theorem riemannExistenceFunctionRing_Inv : Inv_Cut := FunctionRingProperties.as_inv
+theorem riemannExistenceFunctionRing_Div : Div_Cut := FunctionRingProperties.as_div
+theorem riemannExistenceFunctionRing_Sep : Sol_Cut → Sep_Cut := FunctionRingProperties.as_sep
+theorem functionRing_of_solution : Sol_Cut → Ring_Cut := fun h => FunctionRingProperties.as_ring functionRing_domain_holds riemannExistenceFunctionRing_Inv riemannExistenceFunctionRing_Div (riemannExistenceFunctionRing_Sep h)
+theorem riemannExistenceFunctionRing_Rot : Sol_Cut → Rot_Cut := fun h => FunctionRingProperties.as_rot (functionRing_of_solution h)
+theorem riemannExistenceFunctionRing_Free : Free_Cut := FunctionRingProperties.as_free
+theorem riemannExistenceFunctionRing_Fld : Fld_Cut := Fd.fd_fld riemannExistenceFunctionRing_Free
+theorem riemannExistenceForLine_of_solution : Sol_Cut → RiemannExistenceForLine := fun h => FunctionRingProperties.as_ex (riemannExistenceFunctionRing_Rot h) riemannExistenceFunctionRing_Fld
+theorem riemannExistenceForLine_of_cartanLemma_birkhoff : BanachHolomorphicSplitting.CartanOrCartierStatement → BanachHolomorphicSplitting.BirkhoffFactorisationAnnulus → BanachHolomorphicSplitting.GroupProperty → RiemannExistenceForLine := fun h1 h2 h3 =>
+  riemannExistenceForLine_of_solution (solution_of_cartanLemma_birkhoff h1 h2 h3)
+theorem riemannExistenceForLine_holds : RiemannExistenceForLine := riemannExistenceForLine_of_cartanLemma_birkhoff BanachHolomorphicSplitting.cartanLemma_holds BanachHolomorphicSplitting.birkhoffFactorisationAnnulus_holds BanachHolomorphicSplitting.groupProperty_holds
+
+end AbsoluteGrothendieck.RiemannExistenceFunctionRing

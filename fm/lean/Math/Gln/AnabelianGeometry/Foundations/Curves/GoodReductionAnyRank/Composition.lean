@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.CompositionReduction
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.ResidueCurve
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionAnyRank.CompositeStable
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem goodReductionCompositionWithCounts_holds : GoodReductionCompositionWithCounts :=
+  goodReductionCompositionWithCounts_of_inertia_of_stable inertiaCondition_residue_curve_holds compositeValuation_stable_holds
+
+end G
+end PadicSections

@@ -1,0 +1,42 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Statements.FrobeniusCorrespondence.Clauses
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusExistence.AutomorphismGroupTorsionFree
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FixedRootCount.Main02
+import Gln.AnabelianGeometry.Foundations.FieldTheory.RootCharacterSum.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelZeroDatum.ConstantsEmbedding
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelZeroDatum.FromParts
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelZeroDatum.AutomorphismGroupCompact
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.Uniqueness
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.ProfiniteInteger
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.Surjective
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.SubgroupMain
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelZeroDatum.Surjective
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelZeroDatum.ConjugationLeft
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelZeroDatum.ConjugationRight
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelZeroDatum.Powers
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldDegree.LevelZeroEqualDegree
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FixedRootCount.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InducedCharacter.FromParts
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InducedCharacter.Level
+import Gln.AnabelianGeometry.Foundations.Curves.FrobeniusCorrespondence.Reduction
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FiniteConstants.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceConjugation.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceLevels.Main
+import Gln.AnabelianGeometry.Foundations.Curves.CorrespondenceProL.OfKummerSums
+import Gln.AnabelianGeometry.Foundations.FieldTheory.DetectingPolynomial.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceOneClass.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceEvaluation.Main
+
+namespace PadicSections
+namespace G
+
+theorem blockC_of_three (hO : PartnerExistsAtLevel) (hK : KummerInducedCharacterAtLevel) (hR : InducedCharactersAsKummerSums) : BlockC :=
+  blockC_of_leaves ratFuncGaloisGroupTorsionFree_holds fixedRootCount_holds rootCharacterSum_holds constants_embedding_holds
+    (levelZeroDatumExists_of_parts absoluteGaloisCompact_holds openNormalSeparate_holds constantDegreeExists_holds constantDegreeUnique_holds
+      constantDegreeSurjective_holds degreesMultiplesDense_holds (cldOntoBr_of hO) levelZeroConjLeftStable_holds levelZeroConjRightStable_holds
+      levelZeroProfinitePowStable_holds partnersSameDegree_holds levelZeroCyclicClassLocallyConstant_holds (levelZeroClauseViaMackey_of_parts levelZeroCyclicClassLocallyConstant_holds levelOfIndexPrimeTo_holds hK))
+    (partnerBasic_of_constFinite_of_onto ConjugationAuxiliaryProofs.algebraicConstantsFinite_holds hO) levelZeroConjugation_holds levelConjugacyCompatibility_holds
+    (of_detReal detectingPolynomialExists_holds hR) partnerOneClass_holds kummerCharacterIdentity_holds
+
+end G
+end PadicSections

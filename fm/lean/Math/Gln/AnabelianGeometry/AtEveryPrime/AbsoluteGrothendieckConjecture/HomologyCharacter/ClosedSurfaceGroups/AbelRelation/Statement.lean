@@ -1,0 +1,141 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.AbelRelation.Statement
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.AbelRelationStatements
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.AbelConverse.Statement
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0 (ClassesOfPointAtEveryPrime CuspStatementAtEveryPrime OldEtaComponentsGrowthBoundAtEveryPrime KernelClassesInvariantAtEveryPrime FamilyContainsLevelAtEveryPrime StepPropertiesAtEveryPrime TransportPreservesMultiplicityAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime (a)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0 (ClassesOfPointAtEveryPrime MarkedGroupDataExistAtEveryPrime OldEtaComponentsGrowthBoundAtEveryPrime KernelClassesInvariantAtEveryPrime StepPropertiesAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime (ex)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime (a)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceGroupGalois.Up.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0 (ClassesOfPointAtEveryPrime CuspStatementAtEveryPrime EigensectionDictionaryAtEveryPrime OldEtaComponentsGrowthBoundAtEveryPrime KernelClassesInvariantAtEveryPrime FamilyContainsLevelAtEveryPrime StepPropertiesAtEveryPrime TransportPreservesMultiplicityAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.TrAtEveryPrime (a)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0 (ClassesOfPointAtEveryPrime MarkedGroupDataExist₂AtEveryPrime GradedOrGrowthStatementAtEveryPrime KernelClassesInvariantAtEveryPrime TranslatesHaveSameClassesAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.ModAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.Mod
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.ModAtEveryPrime (ex)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.ModAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.Up.L0.TrAtEveryPrime (a)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.Up.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂ (SenOperatorHypothesesAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q (AbelRelationAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0
+export _root_.AbsoluteGrothendieck.L0 (ClassesEqOnTorsionTranslatesAtEveryPrime)
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0 (ClassesOfPointAtEveryPrime OldEtaComponentsGrowthBoundAtEveryPrime KernelClassesInvariantAtEveryPrime FamilyContainsLevelAtEveryPrime StepPropertiesAtEveryPrime TransportPreservesMultiplicityAtEveryPrime)
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0 (CofinalityStatementAtEveryPrime SectionGivesBlock₂AtEveryPrime LevelEtaRankOneAtEveryPrime NoUniversalUnramifiedNormAtEveryPrime)
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceClasses.L0 (BasicObjectsExist₂AtEveryPrime TransportsAndPairsExistAtEveryPrime StepsExistAtEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.TrAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.Tr
+export _root_.AbsoluteGrothendieck.ClosedSurfaceClasses.L0.TrAtEveryPrime (a)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0.TrAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.InGAtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.InG
+export _root_.AbsoluteGrothendieck.PointsSpecialisationsForms.GaussFieldCocycleHypothesesAtEveryPrime (gr)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.InGAtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers.Pre0AtEveryPrime
+open AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers.Pre0
+export _root_.AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.CrossedProductTowers.Pre0AtEveryPrime (a)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.CrossedProductTowers.Pre0AtEveryPrime
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.W80
+export _root_.AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.W80 (I_Cut_atEveryPrime)
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.W80
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q
+open AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q.L0 Filter Topology
+
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+structure AbelRelationHypotheses₂AtEveryPrime : Prop where
+  ex : ClosedSurfaceClasses.L0.BasicObjectsExist₂AtEveryPrime p
+  cl : ClosedSurfaceClasses.L0.ClassesOfPointAtEveryPrime p
+  cu : ClosedSurfaceClasses.L0.CuspStatementAtEveryPrime p
+  iso : ClosedSurfaceClasses.L0.KernelClassesInvariantAtEveryPrime p
+  stepEx : ClosedSurfaceClasses.L0.StepsExistAtEveryPrime p
+  step : ClosedSurfaceClasses.L0.StepPropertiesAtEveryPrime p
+  nc : ClosedSurfaceClasses.L0.FamilyContainsLevelAtEveryPrime p
+  tr : ClosedSurfaceClasses.L0.TransportPreservesMultiplicityAtEveryPrime p
+  pair : ClosedSurfaceClasses.L0.TransportsAndPairsExistAtEveryPrime p
+  hi : ClosedSurfaceClasses.L0.OldEtaComponentsGrowthBoundAtEveryPrime p
+  uex : ClosedSurfaceClasses.Up.L0.MarkedGroupDataExist₂AtEveryPrime p
+  upper_classesOfPoint : ClosedSurfaceClasses.Up.L0.ClassesOfPointAtEveryPrime p
+  gr : ClosedSurfaceClasses.Up.L0.GradedOrGrowthStatementAtEveryPrime p
+  uu : ClosedSurfaceClasses.Up.L0.TranslatesHaveSameClassesAtEveryPrime p
+  dict : ClosedSurfaceClasses.L0.EigensectionDictionaryAtEveryPrime p
+  kernelClassesInvariant₃ : ClosedSurfaceClasses.Up.L0.KernelClassesInvariantAtEveryPrime p
+  b0 : SenOperatorHypothesesAtEveryPrime p
+
+def I_Of_atEveryPrime : Prop := AbelRelationHypotheses₂AtEveryPrime p → NoUniversalUnramifiedNormAtEveryPrime p → W80.I_Cut_atEveryPrime p
+
+def AbelRelationOfHypothesesAtEveryPrime : Prop := AbelRelationHypotheses₂AtEveryPrime p → AbelRelationAtEveryPrime p
+
+def S0_Of_atEveryPrime : Prop := AbelRelationHypotheses₂AtEveryPrime p → NoUniversalUnramifiedNormAtEveryPrime p
+
+def Cof_Of_atEveryPrime : Prop := AbelRelationHypotheses₂AtEveryPrime p → NoUniversalUnramifiedNormAtEveryPrime p → CofinalityStatementAtEveryPrime p
+
+def R1_Of_atEveryPrime : Prop := AbelRelationHypotheses₂AtEveryPrime p → NoUniversalUnramifiedNormAtEveryPrime p → LevelEtaRankOneAtEveryPrime p
+
+def Pt_Of_atEveryPrime : Prop := AbelRelationHypotheses₂AtEveryPrime p → SectionGivesBlock₂AtEveryPrime p
+
+end
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.CompleteCurveLocalTheorem₂.Q

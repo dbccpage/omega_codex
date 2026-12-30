@@ -1,0 +1,7 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.LimitGraph
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.LimitSections
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.NodalCurves.Ultraproducts.LimitPoints
+
+namespace ProPGrothendieck.NodalCurveReduction
+theorem ult_of_nrm_gen_ul1 : FunctionAndNormValues₂ → DualisingSheafSections → UltraproductFirstStatement → UltraproductCurveStatement := fun n g u => ultraproductCurveStatement_of_ultralimits (ultralimitCurveExists_of_ul1 u) (ultraproductOfNodalCurves_of_nrm_gen n g) (ultralimitGroupActionExists_of_nrm n)
+end ProPGrothendieck.NodalCurveReduction

@@ -1,0 +1,34 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.Assembly.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.Assembly.GluedExtensionDatum
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.Assembly.FundamentalGroupExistence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.Assembly.GraphFlows
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.Assembly.Remarking
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.FundamentalGroupType.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.FundamentalGroupType.CupProductNondegenerate
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.VertexGroupInjectivity.VertexGroupsInject
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.VertexGroupInjectivity.EdgeGroupClasses
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.GluedExtension.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.GluedExtensionWeights.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.LocalGroups.CurveGroup
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.LocalGroups.EdgeGroupExistence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPCurveGroup.SurfaceGroupMarking.ProPMarking
+
+namespace AbsoluteGrothendieck.NodalDataConverse
+variable (p : ℕ) [Fact p.Prime]
+
+theorem graph_flow_property_holds : Flow_Cut := graph_flows_on_connected_graph
+theorem graphFundamentalGroupExists_holds : GraphFundamentalGroupExists p := graph_fundamentalGroup_exists
+theorem graph_group_limit_property_holds : Lim_Cut p := lm_main p
+theorem cupProductNondegenerateOnGraph_holds : CupProductNondegenerateOnGraph p := cupProduct_nondegenerate_graph
+theorem fundamentalGroup_type_holds : Type_Cut p := graph_fundamentalGroup_type
+theorem vertex_groups_inject_holds : Inj_Cut p := VertexGroupInjectivity.vertex_groups_inject p
+theorem edge_group_classes_holds : Cls_Cut p := VertexGroupInjectivity.edge_groups_maximal_nonconjugate p
+theorem gluedExtensionStatement_holds : ImageGraphProperty p := image_graph_property
+theorem amalgamation_holds : AmalgamationOfVertexExtensions p := am_main p
+theorem gluedExtensionWeightCondition_holds : GluedExtensionWeightCondition p := gluedExtensionWeightCondition_holds₂ p
+theorem gluedExtension_fixes_graph : Fix_Cut p := fix_main
+theorem reMarking_holds : ReMarking p := reMarking_of_markingTheorem graph_flow_property_holds (cupProductNondegenerateOnGraph_holds p) (CurveSurfaceGroup.mk_mark p)
+theorem groupProperty_holds₂ : GroupProperty p := as_grp graph_flow_property_holds (graphFundamentalGroupExists_holds p) (cupProductNondegenerateOnGraph_holds p) (fundamentalGroup_type_holds p) (vertex_groups_inject_holds p) (edge_group_classes_holds p)
+  (gluedExtensionStatement_holds p)
+
+end AbsoluteGrothendieck.NodalDataConverse

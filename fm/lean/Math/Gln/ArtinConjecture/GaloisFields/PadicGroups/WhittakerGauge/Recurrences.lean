@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.WhittakerGauge.ParameterExponents
+set_option autoImplicit false
+
+theorem ArtinGalois.EllipticWhittakerLocal.whittakerJacquetRecurrenceClaim_holds : ArtinGalois.EllipticWhittakerLocal.WhittakerJacquetRecurrenceClaim := ArtinGaloisProofs.WhittakerGaugeRecursion.whittakerJacquetRecurrenceClaim_of ArtinGaloisProofs.WhittakerGaugeRecursion.genericJacquetExponentBound_holds

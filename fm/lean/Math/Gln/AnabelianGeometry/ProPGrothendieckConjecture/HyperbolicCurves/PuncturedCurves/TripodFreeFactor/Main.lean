@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.PuncturedCurves.TripodFreeFactor.LimitArgument
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.PuncturedCurves.TripodFreeFactor.AdmissibleQuotients
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.PuncturedCurves.TripodFreeFactor.PlaceBelow
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.PuncturedCurves.TripodFreeFactor.TripodPlaces
+
+namespace ProPGrothendieck.HyperbolicCurves
+theorem genericPunctureDegeneration_of_hypotheses (gs : ProPGrothendieck.HyperbolicCurves.SubPadicGaloisFieldClass) (_sm : ProPGrothendieck.HyperbolicCurves.TrivialCentraliserInfiniteImageUp) (cf : ProPGrothendieck.HyperbolicCurves.TrivialActionPreservesCusps) (u4 : ProPGrothendieck.HyperbolicCurves.U4) (u2 : ProPGrothendieck.HyperbolicCurves.U2) (_hbp : ProPGrothendieck.HyperbolicCurves.HB') : ProPGrothendieck.HyperbolicCurves.GenericPunctureDegeneration :=
+  tripod_free_factor_of_lemmas gs cf u4 u2 tripodPlaces_a tripodPlaces_n tripodPlaces_b tripodPlaces_t tripodPlaces_g
+end ProPGrothendieck.HyperbolicCurves

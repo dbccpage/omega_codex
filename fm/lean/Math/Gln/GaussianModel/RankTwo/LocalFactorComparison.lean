@@ -1,0 +1,16 @@
+import Gln.GaussianModel.RankTwo.LocalLanglandsDuality
+import Gln.Reciprocity.LocalLanglands.LocalFactors.Main
+import Gln.Reciprocity.LocalLanglands.LocalFactors.SelfDualMeasure
+import Gln.Reciprocity.LocalLanglands.LocalFactors.ZetaIntegrals
+import Gln.Reciprocity.LocalLanglands.LocalFactors.Parameters
+import Gln.Reciprocity.LocalLanglands.LocalFactors.Conductors
+import Gln.Reciprocity.LocalLanglands.LocalFactors.DeligneConstants
+
+set_option autoImplicit false
+
+namespace Collection.Top
+
+theorem localFactors : LocalLanglandsTheory.LocalFactorsConductors.Result :=
+  LocalLanglandsTheory.LocalFactorsConductors.result_of LocalLanglandsTheory.LocalFactorsConductors.s_measure LocalLanglandsTheory.LocalFactorsConductors.s_zeta LocalLanglandsTheory.LocalFactorsConductors.s_parameters LocalLanglandsTheory.LocalFactorsConductors.s_conductors LocalLanglandsTheory.LocalFactorsConductors.s_constants localLanglands_duality_hypotheses
+
+end Collection.Top

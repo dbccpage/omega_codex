@@ -1,0 +1,86 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.CyclotomicWeights.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.UniversalNorms.Nondegeneracy
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.TowerAssembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Unipotent.BoundedCoefficients.Words
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedGroups.Part01.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedGroups.DoubleEquations.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.MarkedGroups.AffineCurveTowers.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Frame.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.JordanBlocks.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.LongestWords.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RootLifting.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Growth.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.DivisibleForms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.ExactWeight
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.Existence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.Degree
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.WeightLemma
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.CombinedWeights
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.StepAtPoint
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.AffineInnerErrors
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.LogarithmUnbounded
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.IntegralRelations
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.RationalPlane.PlaneShift
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.UniversalNorms.Restriction.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.UniversalNorms.FreeGroupCover
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Tower.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Tower.TwoForms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Tower.SmallTower
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Cocycles.CosetMass
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Tower.Lemmas
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Cocycles.TopCocycleBound
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Cocycles.Extension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Measures.Basic
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Measures.Comparison
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Measures.PointMasses
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Measures.Relation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Measures.Gram
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.Cocycles.DeterminantSpan
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.UniversalNorms.FreeGroupWeights
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.RootCount.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Towers.RootOrbits.Powers
+
+namespace ProPGrothendieck.SO.A
+theorem affine_unipotent_roots : SO.U.UnipotentRoots := SO.U.rootsOfFiniteOrder_of VirtuallySolubleAction.sectionsFoxVectorsFibres_holds fixedPoints_soluble_action_statement
+theorem y_t1 : SO.U.T1 := SO.U.t1_of affine_unipotent_roots SO.U.auxiliary_proposition_of SO.U.t0_of
+theorem affine_first_preliminary : S.CompactAutomorphismMultiplier := S.au_of_dt_of_exists_openSubgroup_sm IR.SingleIrreducibleLayer.largeEigenvaluesLargeMultiplier_holds fun _ _ _ Z => VirtuallySolubleAction.exists_open_trivial_on_frattini_mod_inner Z
+theorem affine_second_preliminary : F.NearIdentityNodeStatement := F.nearIdentityNodeStatement_of_inertiaLogWeight VirtuallySolubleAction.truncatedGroupRingExists_holds VirtuallySolubleAction.cl_holds VirtuallySolubleAction.tangentOfKeepsLine_holds VirtuallySolubleAction.tangentIntegration_holds
+theorem affine_third_preliminary : D.NoFixedClassOnDeepTowers₂ := D.DM_of_T0_T1_R1 SO.U.t0_of y_t1 (SO.U.r1_of SO.U.dualsAreNorms_holds)
+theorem unipotentSubgroupWeights_holds : UnipotentSubgroupWeights := (P.s1_and_bw_of_cg_fm_pl_nu_wl P.logarithmWeights_statements_hold).2 P.r3_holds (H.mainStatement_of_hypotheses fixedPoints_statements_hold.1 H.h1_holds H.h2_holds H.h3_holds H.h4_holds H.h5_holds)
+theorem y_am : A.ExistsAffineActionExample := am_of MarkedSurfaceGroups.doubleExists_holds MarkedSurfaceGroups.proTwoSectionsEllipticCurve_holds₄ MarkedSurfaceGroups.existsMemberAllMovingTypes_holds
+theorem z_FR : ProPGrothendieck.SO.A.AffineActionFrame := ProPGrothendieck.SO.A.fr_of
+theorem jordanBlockBottomWeights_holds : ProPGrothendieck.SO.A.JordanBlockBottomWeights := ProPGrothendieck.SO.A.jordanBlockBottomWeights_of_frame P.logarithmWeight_holds z_FR
+theorem logNilpotencyIndexExists_holds : ProPGrothendieck.SO.A.LogNilpotencyIndexExists := ProPGrothendieck.SO.A.logNilpotencyIndexExists_of_frame fixedPoints_statements_hold.2 z_FR jordanBlockBottomWeights_holds
+theorem rootsMapOntoRoots_holds : ProPGrothendieck.SO.A.RootsMapOntoRoots := ProPGrothendieck.SO.A.roots_map_onto_roots
+theorem fixingNormalSubgroupKillsImage_holds : ProPGrothendieck.SO.A.FixingNormalSubgroupKillsImage := ProPGrothendieck.SO.A.gr_of
+theorem weightCounting_holds : ProPGrothendieck.SO.A.WeightCountingStatement := ProPGrothendieck.SO.A.weightCountingStatement_holds
+theorem exactWeightModInner_holds : ProPGrothendieck.SO.A.ExactWeightModInner := ProPGrothendieck.SO.A.exactWeightModInner_holds₂
+theorem proSigmaSurfaceGroups_holds : ProPGrothendieck.SO.A.RationalWeightPlane := ProPGrothendieck.SO.A.proSigmaSurfaceGroups_of_affineActionFrame z_FR exactWeightModInner_holds
+theorem boundedDegreeOfFiniteRank_holds : ProPGrothendieck.SO.A.BoundedDegreeOfFiniteRank := ProPGrothendieck.SO.A.boundedDegreeOfFiniteRank_holds₂
+theorem locally_finite_line_connections : ProPGrothendieck.SO.A.LocallyFiniteLineConnections := ProPGrothendieck.SO.A.weightLemma_holds
+theorem rationalLineWeightsAgree_holds : ProPGrothendieck.SO.A.RationalLineWeightsAgree := ProPGrothendieck.SO.A.rationalLineWeightsAgree_of_weightLemma locally_finite_line_connections
+theorem z_FP : ProPGrothendieck.SO.A.RationalLineTwoLeafPoints := ProPGrothendieck.SO.A.fp_of boundedDegreeOfFiniteRank_holds rationalLineWeightsAgree_holds
+theorem innerErrorsAffine_holds : ProPGrothendieck.SO.A.InnerErrorsAffine := ProPGrothendieck.SO.A.innerErrorsAffine_of_nodalCurveReduction VirtuallySolubleAction.nodalCurveReduction_holds₇ (P.ev_of VirtuallySolubleAction.nodalCurveReduction_holds₇)
+theorem restrictedRamification_holds : ProPGrothendieck.SO.A.LogTranscendentalOverBounded := ProPGrothendieck.SO.A.tr_of
+theorem bounded_coefficients_plane_shift : ProPGrothendieck.SO.A.BoundedCoefficientsPlaneShift := ProPGrothendieck.SO.A.integralRelations_of_nodalCurveReduction VirtuallySolubleAction.nodalCurveReduction_holds₇ restrictedRamification_holds
+theorem noOneRootShiftedPlane_holds : ProPGrothendieck.SO.A.NoOneRootShiftedPlane := ProPGrothendieck.SO.A.noOneRootShiftedPlane_of_innerErrorsAffine z_FP innerErrorsAffine_holds bounded_coefficients_plane_shift (P.l2_of VirtuallySolubleAction.nodalCurveReduction_holds₇)
+theorem longest_words_restrict_to_layer : ProPGrothendieck.SO.A.LongestWordsRestrictToLayer := ProPGrothendieck.SO.A.restriction_layer_of_rootsMapOntoRoots rootsMapOntoRoots_holds
+theorem affine_fourth_preliminary : ProPGrothendieck.SO.A.LL := ProPGrothendieck.SO.A.auxiliary_lemma_of
+theorem bounded_coefficients_any_words : ProPGrothendieck.SO.A.U.BoundedCoefficientsAnyWords := ProPGrothendieck.SO.A.hasFiniteRankStableSet_of_integral_relations VirtuallySolubleAction.nodalCurveReduction_holds₇ restrictedRamification_holds
+theorem affine_fifth_preliminary : ProPGrothendieck.SO.A.B.RootTowerProperties := ProPGrothendieck.SO.A.B.rootTowerProperties_of_weightCounting z_FR rootsMapOntoRoots_holds fixingNormalSubgroupKillsImage_holds weightCounting_holds
+theorem affine_sixth_preliminary : ProPGrothendieck.SO.A.B.SmallLayersTwoFormsKillFloors := ProPGrothendieck.SO.A.B.exists_open_twoFormsKillEachFloor
+theorem affine_seventh_preliminary : ProPGrothendieck.SO.A.B.ExistsSmallTowerNoFixedClass := ProPGrothendieck.SO.A.B.existsSmallTowerNoFixedClass_of z_FR affine_fifth_preliminary affine_third_preliminary
+theorem affine_eighth_preliminary : ProPGrothendieck.SO.A.B.RelativeTowerConditionsStatement := ProPGrothendieck.SO.A.B.mainStatement_of_hypotheses
+theorem z_B_HS : ProPGrothendieck.SO.A.B.HS := ProPGrothendieck.SO.A.B.hs_of z_FR rootsMapOntoRoots_holds affine_fifth_preliminary
+theorem surfaceGroupOuterActions_holds : ProPGrothendieck.SO.A.B.ExistsPowerCoboundary := ProPGrothendieck.SO.A.B.existsPowerCoboundary_of_rootTowerProperties z_FR affine_fifth_preliminary affine_eighth_preliminary
+theorem affine_ninth_preliminary : ProPGrothendieck.SO.A.B.SmallTowerExtensionStatement := ProPGrothendieck.SO.A.B.smallTowerExtension_of_rootTower affine_fifth_preliminary
+theorem affine_tenth_preliminary : ProPGrothendieck.SO.A.B.FixedMeasuresVanish := ProPGrothendieck.SO.A.B.fixedMeasuresVanish_holds
+theorem z_B_G1 : ProPGrothendieck.SO.A.B.G1 := ProPGrothendieck.SO.A.B.g1_of affine_tenth_preliminary
+theorem z_B_PT : ProPGrothendieck.SO.A.B.TwistedFixedMeasuresPointMass := ProPGrothendieck.SO.A.B.pt_of
+theorem z_B_G2 : ProPGrothendieck.SO.A.B.G2 := ProPGrothendieck.SO.A.B.g2_of z_B_PT
+theorem z_B_G3 : ProPGrothendieck.SO.A.B.G3 := ProPGrothendieck.SO.A.B.g3_of affine_tenth_preliminary
+theorem affine_eleventh_preliminary : ProPGrothendieck.SO.A.B.FloorPairingModuleConclusion := ProPGrothendieck.SO.A.B.determinantSpan_saturatedLogarithmImplications
+theorem z_B_W2 : ProPGrothendieck.SO.A.B.W2 := ProPGrothendieck.SO.A.B.w2_of
+theorem z_B_R2 : ProPGrothendieck.SO.A.B.R2 := ProPGrothendieck.SO.A.B.r2_of
+theorem affine_twelfth_preliminary : ProPGrothendieck.SO.A.B.RootsMovedToRoots := ProPGrothendieck.SO.A.B.rootsMovedToRoots_of_rootTower affine_fifth_preliminary
+end ProPGrothendieck.SO.A

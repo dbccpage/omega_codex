@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.ProPSurfaceExtensions.InfiniteIndexSubgroups
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.ProPSurfaceExtensions.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.ProPSurfaceExtensions.Lifting
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.ProPSurfaceExtensions.CentralRetraction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.ProPSurfaceExtensions.Degree
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.ProPSurfaceExtensions.FiniteSubgroups.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.ProPSurfaceExtensions.UnitDegreeClass
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.ProPSurfaceExtensions.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.ProPSurfaceExtensions.Main
+
+noncomputable section
+namespace ProPGrothendieck.SO.D
+open ProPGrothendieck.SO.V ProPGrothendieck.SO.U ProPGrothendieck.SO.C MulAction Multiplicative Subgroup
+open ProPGrothendieck.SurfaceGroupOuterActions.C (IsZeroExtendedHom)
+open scoped Classical
+theorem foxVectorStatement_holds : FX := central_retraction_statement_of ci_holds (tr_of sd_holds) dualOfFormAlongLevels_holds
+theorem final_statement_holds : FormsDependentOnKernel := formsDependentOnKernel_of (degreeIsUnit_of_dualOfFormAlongLevels ci_holds (tr_of sd_holds) dualOfFormAlongLevels_holds (maximalFiniteSubgroups_of ci_holds sd_holds foxVectorStatement_holds))
+theorem DM_of_T0_T1_R1 (t0 : U.T0) (t1 : U.T1) (r1 : U.R1) : NoFixedClassOnDeepTowers₂ := noFixedClassOnDeepTowers_of t0 t1 r1 ci_holds fixedFamilyGivesSurface_holds final_statement_holds
+end ProPGrothendieck.SO.D

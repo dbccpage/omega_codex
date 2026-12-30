@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeightMultiplicities.WeightZero
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.WeightMultiplicities.Assembly.WeightZero
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.WeightMultiplicities.LargeGenusSubgroups.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.WeightMultiplicities.LargeGenusSubgroups.WeightBound
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.WeightMultiplicities.GenusBound.GenusBound
+
+
+namespace AbsoluteGrothendieck.SenWeightsSurfaceGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem analyticVanishingPositiveMeasure_holds_atEveryPrime : ZerosStatementAtEveryPrime p :=
+  Top.analyticVanishingPositiveMeasure_of_genusBound_atEveryPrime p (LargeGenusSubgroups.uniformMultiplicitiesBoundWeights_holds_atEveryPrime p) (LargeGenusSubgroups.hypothesesPassToLargeGenus_holds_atEveryPrime p) (GenusBoundByWeights.genusBoundedByWeights_of_rankBound_atEveryPrime p (OrderOneMatrices.orderOneMatrixRankBound_holds p))
+
+theorem weightTheoremNoStableClass_holds_atEveryPrime : WeightTheoremNoStableClassAtEveryPrime p := Top.u0w_of_atEveryPrime p (analyticVanishingPositiveMeasure_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.SenWeightsSurfaceGroups

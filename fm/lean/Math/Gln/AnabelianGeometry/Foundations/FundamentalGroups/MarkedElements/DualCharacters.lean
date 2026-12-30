@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MarkedElements.DualCharactersStatement
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MarkedElements.DualCharactersUnit
+
+namespace PadicSections
+namespace G
+namespace MarkedDualCharacters
+
+theorem inertiaDualCharacters_holds : TypeZeroMarkedElements.InertiaDualCharacters := exists_dual_characters_unit_on_last
+
+end MarkedDualCharacters
+end G
+end PadicSections

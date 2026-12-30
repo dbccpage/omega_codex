@@ -1,0 +1,28 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GeometricReconstruction.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaMatching.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerRelation.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerUnit.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LayerFieldMaps.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerIsomorphism.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OddCharacteristic.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OddCharacteristic.CoverInvariants
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OddCharacteristic.TorsionCriterionConstants
+import Gln.AnabelianGeometry.Foundations.Curves.ChangeOfConstants.PicZero
+import Gln.AnabelianGeometry.Foundations.Curves.ChangeOfConstants.PlaceDegree
+
+namespace PadicSections
+namespace G
+
+theorem layerPrincipalMatchOddChar_holds : LayerPrincipalMatchOddChar :=
+  layerPrincipalMatchOddChar_of_leaves picHypConstantsChange_holds genusConstantsChange_holds
+    (goodTripleIffTorsionCount_of_tr (layer_cover_facts_of_pic_and_genus_change picHypConstantsChange_holds genusConstantsChange_holds).1 genusConstantsChange_holds
+      placeDegreeConstantsChange_holds picZeroEquivOfPlaceDegree_holds)
+
+theorem geometricTowerReconstruction_holds : GeometricTowerReconstruction :=
+  geometricTowerReconstruction_of_layerMaps placesMatchedByInertia_holds towerKummerRelationExists_holds towerOrderUnitExists_holds layerPrincipalMatchCharTwo_holds layerPrincipalMatchOddChar_holds
+    layerFieldMapsExist_holds towerIsomorphismExists_holds
+
+end G
+end PadicSections

@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.PatchedFamilies.Spherical.EulerPolynomials
+namespace ArtinSoluble.L.PatchedFamilies
+open Filter Topology Polynomial Main.LayerFamilies
+end ArtinSoluble.L.PatchedFamilies

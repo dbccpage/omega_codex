@@ -1,0 +1,29 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.NodalTheorem
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.NodalData
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Existence.FixedGraph
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Existence.GluedDatum
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Existence.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Existence.NodalExtensions
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.MarkedExtension.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Classification.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Assembly.Alternative
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProPNodal.ConverseFixedGraph
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LocalTheoremFromWeights
+
+namespace AbsoluteGrothendieck.ClosedProfiniteNodalTheorem
+open AbsoluteGrothendieck.NodalCurveGraphOfGroups (cusp_groups_holds graphOfGroups_covering_holds nodalCurveGraphOfGroups_LimU amalgamation_holds₃ nodalCurveGraphOfGroups_Loc edge_group_holds extension_isom_holds profinite_parameterKummerCocycle)
+variable (p : ℕ) [Fact p.Prime]
+theorem closedProfiniteNodalTheorem_Fix : Fix_Cut p := ex_fix (cusp_groups_holds p) closedProfiniteNodalTheorem_Con graphOfGroups_covering_holds (closedProfiniteNodalTheorem_Cpl p)
+theorem closedProfiniteNodalTheorem_Re : Re_Cut p := ex_re (extension_isom_holds p) (nodal_vertex_curves_holds p)
+theorem nodalExtensionExistsOfDatum_holds₂ : NodalExtensionExistsOfDatum p := ex_main graph_fundamentalGroup_exists_holds nodalCurveGraphOfGroups_LimU graph_fundamentalGroup_signature_holds vertexGroup_injective_fundamentalGroup_holds nodalTheorem_gd_holds (amalgamation_holds₃ p) (nodalCurveGraphOfGroups_Loc p)
+  (edge_group_holds p) (graphOfProfiniteGroups_rigid_holds p) (closedProfiniteNodalTheorem_Fix p) (nodal_stabiliser_properties_holds p) (closedProfiniteNodalTheorem_Re p)
+theorem closedNodalConverse_holds : ClosedNodalConverse p := closedNodalConverse_of_levelTrees p closedProfiniteNodalTheorem_Con graphOfGroups_covering_holds (closedProfiniteNodalTheorem_Cpl p) (nodal_stabiliser_properties_holds p) (ClosedProPSurfaceNodal.hodgeTateWeights_holds p)
+  (NodalSurfaceGroup.nodal_link_theorem p) (ClosedProPSurfaceNodal.noOtherNodes_holds p) (ClosedProPSurfaceNodal.nodeGivesCircleWithSection_holds p) (ClosedGroupLevels.proP_quotient_invariants_holds p) (ClosedGroupLevels.levelTrees_holds₂ p)
+theorem closedProfiniteNodalExists_holds : ClosedProfiniteNodalExists p := closedProfiniteNodalExists_of_converse p (nodalExtensionExistsOfDatum_holds₂ p) (closedNodalConverse_holds p)
+theorem closedProfiniteNodalExistsGenus_holds : ClosedProfiniteNodalExistsGenus p := closedProfiniteNodalExistsGenus_of_converse p (nodalExtensionExistsOfDatum_holds₂ p) (closedNodalConverse_holds p)
+theorem graphFixingExtensionHasDatum_holds : GraphFixingExtensionHasDatum p := graphFixingExtensionHasDatum_of_parameterKummerCocycle (nodal_stabiliser_properties_holds p) (nodal_vertex_curves_holds p) closedProfiniteNodalTheorem_Con (profinite_parameterKummerCocycle p) (edgeThicknessClassStatement_holds p)
+theorem extensionIsoIffDataIso_holds : ExtensionIsoIffDataIso p := extensionIsoIffDataIso_of_closedNodalConverse (nodal_stabiliser_properties_holds p) (profinite_parameterKummerCocycle p) (edgeThicknessClassStatement_holds p) (closedNodalIsomorphismsFixedGraph_holds p) (closedNodalConverse_holds p)
+theorem localTheoremEquivalence_of_closedGroupLevels (hF : ClosedGroupLevels.AuxiliaryLevelStatement p) : ClosedTheoremAsEquivalence p := NodalAlternative.as_iff (closedNodalTheorem_of_closedGroupLevels p hF) (closedNodalConverse_holds p)
+theorem smoothCurveOrGraphOfGroups_of_closedGroupLevels (hF : ClosedGroupLevels.AuxiliaryLevelStatement p) : SmoothCurveOrGraphOfGroups p :=
+  NodalAlternative.as_either (LocalTheoremFromWeights₂.localTheoremClosedSurfaceGroup_holds₃ p) (closedNodalTheoremCofinalNodes_of_closedGroupLevels p hF) (closedNodalConverse_holds p) (ClosedGroupLevels.level_proP_extension_holds p) (ClosedGroupLevels.levelNodeIffTree_holds p)
+end AbsoluteGrothendieck.ClosedProfiniteNodalTheorem

@@ -1,0 +1,15 @@
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.DeRhamFamilies.AllPrimes
+import Gln.ArtinConjecture.GaloisFields.PadicHodgeTheory.TateSen.Part01
+
+set_option autoImplicit false
+
+open PadicHodge
+
+namespace ArtinGalois.PadicHodgeTateDualityStatements
+
+theorem fundamentalExactSeqAlgebraicAllPrimes_holds : ArtinGalois.PadicHodgeTateDualityStatements.FundamentalExactSeqAlgebraicAllPrimes := by
+  unfold ArtinGalois.PadicHodgeTateDualityStatements.FundamentalExactSeqAlgebraicAllPrimes
+  intro q _
+  exact ArtinGaloisProofs.it3.fundamentalExactSequenceAlgebraic_holds
+
+end ArtinGalois.PadicHodgeTateDualityStatements

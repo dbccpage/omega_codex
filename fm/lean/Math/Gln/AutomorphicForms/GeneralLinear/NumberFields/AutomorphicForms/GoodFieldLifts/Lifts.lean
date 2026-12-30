@@ -1,0 +1,4 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLifts.Multiplicativity
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.GoodFieldLifts.ExactAtEveryPlace
+
+theorem GeneralLinearForms.GoodFieldModel.s_lifts : GeneralLinearForms.GoodFieldModel.St_lifts := GeneralLinearForms.GoodFieldModel.s_lifts_of GeneralLinearForms.GoodFieldModel.s_fun

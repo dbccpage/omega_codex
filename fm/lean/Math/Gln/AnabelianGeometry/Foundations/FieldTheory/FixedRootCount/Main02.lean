@@ -1,0 +1,24 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Statements.FrobeniusCorrespondence.Clauses
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FixedRootCount.LocallyConstant
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FixedRootCount.Characteristic
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FixedRootCount.LocalCount
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FixedRootCount.ConstantsRing
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FixedRootCount.SeparableEvaluation
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FixedRootCount.DegreeInduction
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FixedRootCount.SeparableReadings
+import Gln.AnabelianGeometry.Foundations.Valuations.RootTransport.Main
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem fixedRootCount_holds : PadicSections.G.RootC1 :=
+  fixedRootCount_of_transfer_and_local_count rc1Char_holds rc1Sep_holds rc1Level_holds rootCountSummedOverFactors_holds
+    (rc1Local_of rc1SepEv_holds rootCountTransferAtPlace_holds rc1KRing_holds)
+
+end G
+end PadicSections
+
+end

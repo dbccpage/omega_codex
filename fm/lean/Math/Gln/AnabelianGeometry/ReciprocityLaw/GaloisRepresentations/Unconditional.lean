@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.ReciprocityLaw.GaloisRepresentations.ModularityHypotheses
+import Gln.AnabelianGeometry.ReciprocityLaw.GaloisRepresentations.Main
+
+set_option autoImplicit false
+
+namespace MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw
+
+theorem galoisSteps : GaloisSteps := Galois.galoisSteps_of_weightsZeroOneIffAbelianVarieties purity_and_riemann_hypothesis weights_zero_one_iff_abelian_varieties
+
+theorem Step.chebotarev : Step.Chebotarev := Galois.chebotarev purity_and_riemann_hypothesis
+
+theorem Step.abelianPure : Step.AbelianPure := Galois.abelianPure_of_weightsZeroOneIffAbelianVarieties weights_zero_one_iff_abelian_varieties
+
+theorem Step.abelianCompanion : Step.AbelianCompanion :=
+  Galois.abelianCompanion_of_weightsZeroOneIffAbelianVarieties purity_and_riemann_hypothesis weights_zero_one_iff_abelian_varieties
+
+end MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw

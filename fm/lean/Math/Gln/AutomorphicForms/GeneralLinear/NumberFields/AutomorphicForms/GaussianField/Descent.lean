@@ -1,0 +1,138 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Assembly.GaussianField.UnconditionalSteps
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.PotentialAutomorphy.FromGeometry
+
+open NumberField IsDedekindDomain Filter Topology Complex RamanujanSelberg
+open scoped Classical ComplexConjugate Pointwise
+
+noncomputable section
+namespace GeneralLinearForms.Descent
+open GeneralLinearForms.SatakeSystemBackground GeneralLinearForms.LanglandsGroupStatements GeneralLinearForms.Local GeneralLinearForms.Main.Top
+variable {K : Type} [Field K] [NumberField K]
+
+theorem inverseRootRules_of_weakInduction (wi : WeakInduction ℚ K) (c6 : BaseChangeExists ℚ K) : InductionRestrictionRules K := by
+  have D := degs K
+  have A := s_lr K (unr K)
+  have ind := ((inverseRootsTwistInduction_holds K).2 A).2 (s_lr ℚ (unr ℚ)) wi
+  have up := fun (γ : Sys ℚ) (h : IsWeaklyAutomorphic γ) => isWeaklyAutomorphic_baseChange D (was K) (fl K) (wbc c6) h
+  have nt := numberFieldPlaces_aux_holds ℚ K
+  choose T _ hT using D.fib
+  refine ⟨fun v j => ⟨∑ w ∈ T v, if w.asIdeal.inertiaDeg (𝓞 ℚ) ∣ j then w.asIdeal.inertiaDeg (𝓞 ℚ) else 0, ?_, ?_, fun γ => ?_⟩,
+    fun v hv γ => ?_, up, fun α h => (ind α h).1, fun S r c γ hc e v hv => ?_⟩
+  · rw [← RootPowerSums.sum_ramificationIdx_mul_inertiaDeg₂ (hT v)]
+    refine Finset.sum_le_sum fun w _ => ?_
+    have := w.isPrime
+    split_ifs
+    · exact Nat.le_mul_of_pos_left _ (Ideal.ramificationIdx_pos _ _)
+    · exact Nat.zero_le _
+  · rintro rfl
+    obtain ⟨w, hw⟩ := nt.2.1 v
+    exact Finset.sum_pos (fun u _ => by simpa using (nt.2.2 u).1) ⟨w, (hT v w).2 hw⟩
+  · rw [IR, inductionToRat_eq_sum_nthRoots hT, RootPowerSums.ps_sum, Nat.cast_sum, Finset.sum_mul]
+    refine Finset.sum_congr rfl fun w hw => ?_
+    rw [res, (hT v w).1 hw, Multiset.bind_map, FunctorialLifts₂.ps_bind]
+    simp only [RootPowerSums.ps_roots (nt.2.2 w).1]
+    rw [Multiset.sum_map_mul_left, FunctorialLifts₂.ps]
+  · rw [IR, inductionToRat_eq_sum_nthRoots hT, ← RootPowerSums.sum_ramificationIdx_mul_inertiaDeg₂ (hT v), Finset.sum_smul]
+    refine Finset.sum_congr rfl fun w hw => ?_
+    obtain ⟨a, b⟩ := hv w ((hT v w).1 hw)
+    have : Polynomial.nthRoots 1 = fun z : ℂ => ({z} : Multiset ℂ) := funext fun z => by simp [Polynomial.nthRoots]
+    simpa [res, a, b, (hT v w).1 hw, this] using Multiset.bind_singleton (s := γ v) id
+  · have off := D.up _ (ev_notMem S)
+    have rs : ∀ w : Pl K, w.under (𝓞 ℚ) ∉ S → res K γ w = (∑ i, res K (c i)) w := fun w hw => by
+      simp only [Finset.sum_apply, res, e _ hw]
+      exact map_sum (Multiset.mapAddMonoidHom _) _ _
+    have wγ : IsWeaklyAutomorphic γ := (IsWeaklyAutomorphic.sum Finset.univ c fun i _ => (hc i).wa).congr ((ev_notMem S).mono fun u hu => by simp [e u hu])
+    rw [IR, (ind _ (up γ wγ)).2, inductionToRat_eq_sum_nthRoots hT, inductionToRat_eq_sum_nthRoots hT]
+    refine Finset.sum_congr rfl fun w hw => ?_
+    have hw : w.under (𝓞 ℚ) ∉ S := (hT v w).1 hw ▸ hv
+    rw [A.congr _ _ (off.mono rs), RootPowerSums.lr_sum A _ _ fun i => up _ (hc i).wa, rs w hw, Finset.sum_apply, Finset.sum_apply]
+    refine congrArg (Multiset.bind · _) (Finset.sum_congr rfl fun i _ => ?_)
+    obtain ⟨f, hf⟩ := (hc i).1
+    obtain ⟨Y, -, u, s, -⟩ := c6 f
+    exact (A.sat Y (res K (c i)) ⟨u, off.mono fun x hx => s x _ (hf _ hx)⟩).2 w _ (s w _ (hf _ hw))
+
+open GeneralLinearForms.LanglandsGroupStatements.Uniq in
+theorem rise_at (cone : Cone) (ir : InductionRestrictionRules K) {R} (P : Pre R) (hQ : ∀ γ, R ℚ γ → IsWeaklyAutomorphic γ) [IsGalois ℚ K] (α) (hα : R K α) : IsWeaklyAutomorphic α := by
+  have W := was K
+  have X := allFieldsUnramifiedCharacterRules_holds K
+  obtain ⟨⟨χ, hχ⟩, hres, -⟩ := chi K
+  obtain ⟨Λ⟩ := P.level K
+  have iα : In α := ⟨(spl K _ Λ α hα).1, fun e he => hQ _ (P.induce K _ (P.twist K α e hα he))⟩
+  have bα := (auxiliary_assembly_step_holds K).tm α iα.1
+  have g1 : ∀ v : Pl K, Hk.gal (1 : Gal(K/ℚ)) v = v := fun v => HeightOneSpectrum.ext (one_smul _ _)
+  have c1 : Chr χ := by simpa only [g1] using (hχ 1).1
+  have n0 : ∀ v, χ v ≠ 0 := fun v h => by simpa [h] using X.norm χ c1 v
+  obtain ⟨c, wc, hc⟩ := cone K _ (Finset.univ.erase (1 : Gal(K/ℚ))) (tr α) (fun σ v => tr α (Hk.gal σ v))
+    (fun σ j => (fun v => χ (Hk.gal σ v) / χ v) ^ j) (fun j => sX α (χ ^ j)) bα
+    (fun σ hσ => ⟨bα.imp fun _ h _ => h _, Rise.orth (X.mul _ _ (hχ σ).1 (X.inv χ c1)) ((hχ σ).2 (Finset.ne_of_mem_erase hσ))⟩)
+    fun j => ⟨(W.tw ∅ _ _ (X.inv _ (X.pow _ j c1))).1 (ir.up _ (iα.2 _ (X.pow _ j c1))), by
+      filter_upwards [hres] with v hv
+      have h1 : tr (res K (inductionToRat (tw α (χ ^ j)))) v = ∑ σ : Gal(K/ℚ), tr (tw α (χ ^ j)) (Hk.gal σ v) := by
+        unfold tr
+        rw [hv]
+        exact map_sum Multiset.sumAddMonoidHom _ _
+      simp only [sX, Pi.add_apply, Finset.sum_apply, tr_tw, h1, Finset.sum_mul, Pi.inv_apply, Pi.pow_apply, Pi.mul_apply]
+      rw [← Finset.add_sum_erase _ _ (Finset.mem_univ 1), g1, mul_inv_cancel_right₀ (pow_ne_zero j (n0 v))]
+      refine congrArg _ (Finset.sum_congr rfl fun σ _ => ?_)
+      rw [mul_assoc, ← div_eq_mul_inv, ← div_pow, mul_comm]⟩
+  exact W.congr _ _ wc (uqA K α c iα ⟨W.tm c wc, fun e he => ir.down _ ((W.tw ∅ c e he).1 wc)⟩ hc).symm
+
+open GeneralLinearForms.LanglandsGroupStatements.Pair Part in
+theorem part_at (I : InductionRestrictionRules K) {R} (P : Pre R) (ds : ∀ γ, R ℚ γ → IsWeaklyAutomorphic γ) (hK : ∀ S c, IsUnimodularCuspidalOff S c → R K c) (S c) (hc : IsUnimodularCuspidalOff S c) : R ℚ c := by
+  have M := auxiliary_assembly_step_holds ℚ
+  have wr := I.up c hc.wa
+  have wα : IsWeaklyAutomorphic (IR K c) := I.down _ wr
+  have rα : R ℚ (IR K c) := by
+    obtain ⟨T, r, b, hb, e⟩ := wr.fam
+    exact P.induce K _ (P.congr K _ _ (P.sum K r b fun i => hK T _ (hb i)) ((ev_notMem T).mono fun v hv => by rw [e v hv, Finset.sum_apply]))
+  have nz : ¬ HasMeanInnerProduct (tr c) (tr (IR K c)) 0 := fun h => by
+    have z : HasMeanInnerProduct (tr (IR K c)) (tr (IR K c)) 0 := by
+      refine M.zero _ fun ε hε => ⟨_, _, bd_smul (Module.finrank ℚ K : ℂ) (bounded_mul_conj (bt hc.wa) (bt wα)), .of_forall fun v => ?_, M.mul _ _ _ h, by simpa using hε.le⟩
+      obtain ⟨m, hm, -, e⟩ := I.pow v 1
+      have e1 : tr (IR K c) v = m * tr c v := by simpa [FunctorialLifts₂.ps, tr] using e c
+      have e2 : ((Module.finrank ℚ K : ℂ) • fun v => tr c v * conj (tr (IR K c) v)) v = ((Module.finrank ℚ K * (m * ‖tr c v‖ ^ 2) : ℝ) : ℂ) := by
+        simp only [Pi.smul_apply, smul_eq_mul, e1, map_mul, map_natCast]
+        push_cast
+        rw [← mul_conj']
+        ring
+      rw [e2, ofReal_re, norm_mul, RCLike.norm_conj, e1, norm_mul, Complex.norm_natCast]
+      have : (m : ℝ) ≤ Module.finrank ℚ K := by exact_mod_cast hm
+      have := mul_le_mul_of_nonneg_right this (by positivity : (0 : ℝ) ≤ m * ‖tr c v‖ ^ 2)
+      linarith
+    refine ne hc ((zero wα z).mono fun v hv => ?_)
+    obtain ⟨m, -, m0, e⟩ := I.pow v 0
+    simpa [FunctorialLifts₂.ps, hv, (m0 rfl).ne'] using e c
+  obtain ⟨δ, w, e⟩ := mem ℚ S c _ hc wα nz
+  exact ((s_part R P).1 ℚ ds S c hc).2 _ δ rα w e
+
+end GeneralLinearForms.Descent
+
+namespace GeneralLinearForms.NoTransfers
+open GeneralLinearForms.SatakeSystemBackground GeneralLinearForms.LanglandsGroupStatements GeneralLinearForms.Link GeneralLinearForms.Local GeneralLinearForms.Descent GeneralLinearForms.Main.Top
+
+theorem addI : InfinitesimalCharactersAdd ℚ := s_ExactTransfers_St_addS ℚ (s_AdditiveExponents_weakProductExponentsAdd ℚ)
+theorem St_moves.c6 (mv : St_moves) : BaseChangeExists ℚ GaussianRationalField := (s_ExactTransfers_St_c16 ℚ GaussianRationalField mv.2.1).2 mv.2.2 addI mv.1
+theorem St_moves.ir (mv : St_moves) : InductionRestrictionRules GaussianRationalField := inverseRootRules_of_weakInduction mv.2.1 mv.c6
+
+theorem s_core : St_core := by
+  intro aut mv ti hG
+  have cy := FormsAsCovers.Close.cyclotomic
+  have I2 : AutomorphicGLn.Statement.IsImaginaryQuadratic GaussianRationalField := FormsAsCovers.Close.isImaginaryQuadratic
+  have : IsTotallyComplex GaussianRationalField := IsCyclotomicExtension.Rat.isTotallyComplex (n := 4) GaussianRationalField (by norm_num)
+  have geo : Geo := fun n hn f => hG GaussianRationalField n f hn (allowedExponents_of_halfIntegral_exponents GaussianRationalField I2.degree ti n (by omega) f)
+  refine ⟨Best.baseChange_of_C6 mv.c6, fun L _ _ Θ hE => ?_⟩
+  have P := s_pre L Θ hE
+  have wQ := aut L Θ hE
+  have : IsGalois ℚ GaussianRationalField := @IsCyclotomicExtension.isGalois {4} ℚ GaussianRationalField _ _ _ FormsAsCovers.Close.cyclotomic
+  have wK : ∀ α : Sys GaussianRationalField, LanglandsGroupTheory.Represents Θ α → IsWeaklyAutomorphic α := rise_at (s_cone s_lim s_null) mv.ir P wQ
+  have g : ∀ n (f : FormsOfAllRanks.Statement.Eigenform n GaussianRationalField), LanglandsGroupTheory.Represents Θ (FormsAsCovers.Statement.params f) := fun n f => by
+    refine s_geo s_rankin L Θ hE GaussianRationalField (fun α h => ?_) n f fun hn => geo n hn f
+    obtain ⟨S, r, c, hc, e⟩ := (wK α h).fam
+    refine ⟨S, r, c, fun i => ⟨hc i, ((s_part _ P).1 GaussianRationalField wK S _ (hc i)).2 α (∑ j ∈ Finset.univ.erase i, c j) h
+      ((was GaussianRationalField).sum _ _ _ fun j _ => (hc j).wa) (S.eventually_cofinite_notMem.mono fun v hv => ?_)⟩, e⟩
+    rw [Finset.add_sum_erase _ _ (Finset.mem_univ i), e v hv, Finset.sum_apply]
+  refine ⟨wQ, g, fun S c hc => ⟨part_at mv.ir P wQ (fun T d ⟨⟨f, hf⟩, _⟩ => ?_) S c hc, ((s_part _ P).1 ℚ wQ S c hc).1⟩⟩
+  obtain ⟨E, h⟩ := (s_eig GaussianRationalField).1 f T d hf
+  exact (g _ (toReleaseK E)).congr (T.eventually_cofinite_notMem.mono h)
+
+end GeneralLinearForms.NoTransfers

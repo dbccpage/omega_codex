@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WhittakerUnipotentIntegral.Convergence
+set_option autoImplicit false
+
+theorem ArtinGalois.ShellSumWhittakerSupport.iEqP_holds : ArtinGalois.ShellSumWhittakerSupport.CompanionIntegralEquivariant := ArtinGaloisProofs.UnipotentIntegralEq.iEqP_main
+
+theorem ArtinGalois.ShellSumWhittakerSupport.convergenceOfShellSum_holds : ArtinGalois.ShellSumWhittakerSupport.ConvergenceOfShellSum := ArtinGaloisProofs.UnipotentIntegralEq.convergenceOfShellSum_main

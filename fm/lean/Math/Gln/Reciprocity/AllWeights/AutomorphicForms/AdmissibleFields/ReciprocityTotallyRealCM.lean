@@ -1,0 +1,4 @@
+import Gln.Reciprocity.AllWeights.AutomorphicForms.AdmissibleFields.ConditionalTheorems
+import Gln.Reciprocity.AllWeights.AutomorphicForms.AdmissibleFields.InductionBaseChangeTensor
+
+theorem ReciprocityAllWeights.AdmissibleFields₃.theoremOne (claim : ReciprocityAllWeights.AdmissibleFields₃.Claim) : ReciprocityAllWeights.AdmissibleFields₃.LanglandsReciprocityTotallyRealCM := ReciprocityAllWeights.AdmissibleFields₃.theoremOne_of ReciprocityAllWeights.AdmissibleFields₃.fields ReciprocityAllWeights.AdmissibleFields₃.transfers claim

@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.HarmonicForms.ComparisonProperties
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.HarmonicFormComparison
+def ClassGenEigenOfInjective : Prop := CentralInvariantRepresentative → ClassTransportWellDefined → ClassTransportInjective → ClassTransportAdditive → ClassTransportGenEigenspace
+end ArtinGalois.HarmonicFormComparison

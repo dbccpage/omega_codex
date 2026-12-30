@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticDivisors.PrincipalDegreeZero
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticPlaces.PointOfPlace
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticUniformizers.Main
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.HyperellipticPlaces.PlaceAtPointExists
+
+namespace PadicSections
+namespace K
+
+universe u
+
+theorem hyperellipticDivisorExistsUnique_holds : HyperellipticDivisorExistsUnique.{u} := hyperellipticDivisorExistsUnique_of placeAtSomeChartPoint_holds hyperellipticUniformizers_holds curvePointPlaceUnique_holds
+
+theorem hyperellipticPrincipalDegreeZero_holds : HyperellipticPrincipalDegreeZero.{u} :=
+  hyperellipticPrincipalDegreeZero_of placeAtSomeChartPoint_holds curvePointHasPlace_holds hyperellipticUniformizers_holds curvePointPlaceUnique_holds hyperellipticPlaceDegreeOne_holds
+
+end K
+end PadicSections

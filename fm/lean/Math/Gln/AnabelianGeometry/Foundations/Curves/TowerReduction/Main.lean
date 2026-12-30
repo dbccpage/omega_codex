@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.TowerReduction.Assembly
+import Gln.AnabelianGeometry.Foundations.Curves.TowerReduction.MarkedPlaces
+import Gln.AnabelianGeometry.Foundations.Curves.TowerReduction.ResidueMap
+import Gln.AnabelianGeometry.Foundations.Curves.TowerReduction.GaloisGroupIsomorphism
+import Gln.AnabelianGeometry.Foundations.Curves.TowerReduction.Places
+
+noncomputable section
+namespace PadicSections
+namespace G
+namespace GoodReductionTower
+
+theorem towerOverGoodReduction_holds : GoodReductionAlmostAll.TowerOverGoodReduction :=
+  TowerReductionAssembly.towerOverGoodReduction_of_parts MarkedPlacesReduction.c_holds TowerResidueMap.main TowerGaloisIsomorphism.towerGaloisIso_holds TowerPlacesReduction.towerPlacesReduce_holds
+
+end GoodReductionTower
+end G
+end PadicSections

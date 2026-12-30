@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.KTypes.WithMultiplicityOne
+import Gln.ArtinConjecture.GaloisFields.Statements.KTypes.WithoutMultiplicityOne
+import Gln.ArtinConjecture.GaloisFields.RealGroups.KTypes.SurjectivityReduction
+import Gln.ArtinConjecture.GaloisFields.RealGroups.KTypeHighestWeight.Main
+import Gln.ArtinConjecture.GaloisFields.LieTheory.ExteriorWeightSpace.Main
+set_option autoImplicit false
+
+theorem ArtinGalois.HarmonicFormComparison.kTypeSurjectiveStatement_holds : ArtinGalois.HarmonicFormComparison.KTypeSurjectiveStatement := by
+  unfold ArtinGalois.HarmonicFormComparison.KTypeSurjectiveStatement
+  exact ArtinGalois.HarmonicFormComparison.kTypeSurjectiveOfWedge_holds (ArtinGalois.HarmonicFormComparison.wedgeRaisingOfWeight_holds ArtinGalois.HarmonicFormComparison.exteriorWeightSpace_holds)

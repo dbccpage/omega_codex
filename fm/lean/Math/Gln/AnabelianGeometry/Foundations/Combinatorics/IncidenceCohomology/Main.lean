@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.Foundations.Combinatorics.IncidenceCohomology.FirstCohomology
+import Gln.AnabelianGeometry.Foundations.Combinatorics.IncidenceCohomology.FreeActionReduction
+
+namespace PadicSections
+namespace G
+
+theorem freeQuotientCharacterBound_holds : FreeQuotientCharacterBound := freeQuotientCharacterBound_of_incidenceKerCoker incidenceKerCoker_holds
+
+end G
+end PadicSections

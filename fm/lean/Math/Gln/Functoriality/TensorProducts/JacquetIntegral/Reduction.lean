@@ -1,0 +1,12 @@
+import Gln.Functoriality.TensorProducts.JacquetIntegral.Assembly
+import Gln.Functoriality.TensorProducts.JacquetIntegral.LeadingTerm
+import Gln.Functoriality.TensorProducts.JacquetIntegral.FiniteDimensionalExpansions
+import Gln.Functoriality.TensorProducts.JacquetIntegral.InvariantApproximateIdentities
+import Gln.Functoriality.TensorProducts.JacquetIntegral.KernelFamilies
+import Gln.Functoriality.TensorProducts.JacquetIntegral.StandardModuleBlocks
+import Gln.Functoriality.TensorProducts.JacquetIntegral.NonvanishingSection
+namespace FontaineMazurTheory.J
+theorem repEx : RepEx := (expansionsOfApproximateIdentities_holds invariantApproximateIdentitiesExist_holds sectionTuplesFiniteDim_holds).1
+theorem jCore : JacquetLeadingTermExists := jacquetLeadingTermOfKernelFamilies_holds normalisedKernelFamiliesExist_holds wfG repEx (expansionsOfApproximateIdentities_holds invariantApproximateIdentitiesExist_holds sectionTuplesFiniteDim_holds).2 kfNz
+theorem jStd_of (h : SplittingOfFiniteDimExpansion) : FontaineMazurTheory.JacquetMapOnStandardModule := jacquetStandardMapOfLeadingTerm_holds archimedeanTheoremForLeadingTerms_holds jCore stdLoc (h repEx)
+end FontaineMazurTheory.J

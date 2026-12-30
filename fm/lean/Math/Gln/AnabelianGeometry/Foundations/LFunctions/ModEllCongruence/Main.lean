@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.Foundations.LFunctions.ModEllCongruence.FromModEll
+import Gln.AnabelianGeometry.Foundations.LFunctions.DivisibilityModPrime.Main
+
+namespace PadicSections
+namespace G
+namespace LPolynomialComparison
+
+theorem reductionHypothesisOfKummer_holds : KummerReductionSourceData.ReductionHypothesisOfKummer := reductionHypothesisOfKummer_of_modL SUnitExceptionalSet.lPolynomialComparisonModPrime_holds
+
+end LPolynomialComparison
+end G
+end PadicSections

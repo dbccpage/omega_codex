@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.SeparatingFunction.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.SeparatingFunction.SeparatingRoot
+import Gln.AnabelianGeometry.Foundations.Curves.SeparatingFunction.ProductValuation
+import Gln.AnabelianGeometry.Foundations.Curves.SeparatingFunction.PlacesAndIntegrality
+import Gln.AnabelianGeometry.Foundations.Curves.SeparatingFunction.Specialization
+import Gln.AnabelianGeometry.Foundations.Curves.SeparatingFunction.GaussCriterion
+import Gln.AnabelianGeometry.Foundations.Curves.SeparatingFunction.ConstantOnClasses
+
+namespace PadicSections
+namespace G
+
+theorem grdNineDRed_of_choose (hC : MobiusConstantsExist) : ExistsSeparatingFunctionNonempty :=
+  grdNineDGlue_main grdNineDSep_holds hC grdNineDTri_holds grdNineDPlace_holds
+    grdNineDComp_holds grdNineDGauss_holds grdNineDInt_holds grdNineDOne_holds
+
+end G
+end PadicSections

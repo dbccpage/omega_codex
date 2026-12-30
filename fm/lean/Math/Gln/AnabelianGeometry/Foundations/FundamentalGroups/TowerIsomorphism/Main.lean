@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerIsomorphism.Gluing
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerIsomorphism.NormalLayerCover
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerIsomorphism.NonConstant
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerIsomorphism.ConstantsIntegrallyClosed
+
+namespace PadicSections
+namespace G
+
+theorem towerIsomorphismExists_holds : TowerIsomorphismExists :=
+  towerIsomorphismExists_of3 towerCoveredByLayers_holds layerHasNonConstant_holds memAllPlacesConstant_holds
+
+end G
+end PadicSections

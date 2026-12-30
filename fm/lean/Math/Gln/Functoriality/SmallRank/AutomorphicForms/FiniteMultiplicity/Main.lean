@@ -1,0 +1,10 @@
+import Gln.Functoriality.SmallRank.AutomorphicForms.FiniteMultiplicity.MultiplicitySpaceAction
+import Gln.Functoriality.SmallRank.AutomorphicForms.FiniteMultiplicity.BoundedConductor
+import Gln.Functoriality.SmallRank.AutomorphicForms.FiniteMultiplicity.Smoothing
+import Gln.Functoriality.SmallRank.PadicGroups.DivisionAlgebraUnits.Norm
+namespace SimpleTraceFormula
+
+theorem finb (_ : AdelicGroupProperties) (hs : DivisionIdeleGroupProperties) (hd : DivisionAlgebraUnitsProperties) (ho : BoundedConductorFiniteness.FourierOperatorIdentity) : FiniteMultiplicityAwayFromS :=
+  BoundedConductorFiniteness.finb_of_boundedConductor hs (BoundedConductorFiniteness.boundedConductor_of_ramifiedPlaceOperatorsExist (BoundedConductorFiniteness.ramifiedCompletionProperties_holds hs hd) (smo_of_divisionIdeleGroupProperties_of_div hs hd) (BoundedConductorFiniteness.ramifiedPlaceOperatorsExist_of_fourierOperatorIdentity hs hd (BoundedConductorFiniteness.ramifiedCompletionProperties_holds hs hd) ho))
+
+end SimpleTraceFormula

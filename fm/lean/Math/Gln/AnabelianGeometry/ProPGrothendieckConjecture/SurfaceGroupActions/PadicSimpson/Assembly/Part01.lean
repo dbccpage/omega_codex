@@ -1,0 +1,27 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Assembly.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.Charts.Covering
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.Charts.Restriction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.ChartSolutions.Existence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.FixedRing.RationalDensity
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.Charts.EndEstimate
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.Sheets.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.FixedRing.Division
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.Sheets.RankOnePlaces
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.Charts.WeightedGluing
+
+noncomputable section
+namespace ProPGrothendieck.PadicSimpsonCocycles
+open NormedSpace IntermediateField Filter ProPGrothendieck.SenTheoryCharts ProPGrothendieck.SeriesGrowthTranscendence
+open scoped Pointwise
+theorem padicSimpson_w0 : W0 := ⟨ex_holds₂, dc_holds₂, cp_holds₂, tx_holds₂, uq_holds₃, m1_holds₃, ev_holds₂, ku_holds₂, chart_maximumPrinciple_holds, padicSimpsonCocycles_holds, cy_holds₂, senTheory_ab, mo_holds₂, ti_holds₃, chartCoverGluing_holds, senTheory_s1⟩
+theorem cn_holds₂ : ChartReductionStatement := proTwoSectionsEllipticCurve_of_base padicSimpson_w0
+theorem padicSimpson_areEdgeRepresentatives : RestrictionSmallCharts := lp_re padicSimpson_w0
+theorem padicSimpson_h1 : H1 := lp_h1 padicSimpson_w0
+theorem he_holds₂ : FieldOnChart₂ := chart_solution_existence_of_base padicSimpson_w0
+theorem fx_holds₃ : FX := fixed_ring_rational_density_of_base padicSimpson_w0 padicSimpson_h1
+theorem dl_holds₂ : DL := end_estimate_of_base padicSimpson_w0 padicSimpson_h1
+theorem sg_holds₂ : LevelZeroOnSheet := sheet_statement_of_base padicSimpson_w0 padicSimpson_h1
+theorem dv_holds : DivisionStatement := divisionStatement_of_hypotheses padicSimpson_w0 padicSimpson_h1
+theorem ze_holds₂ : ZeroOrderStatement := zeroOrder_of_hypotheses padicSimpson_w0 fx_holds₃ sg_holds₂
+theorem rz_holds₂ : SumOfResidues₃ := weighted_gluing_of_base padicSimpson_w0
+end ProPGrothendieck.PadicSimpsonCocycles

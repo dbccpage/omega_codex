@@ -1,0 +1,22 @@
+import Gln.AnabelianGeometry.Foundations.Curves.Chebotarev.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.Chebotarev.ClassCountStatements
+import Gln.AnabelianGeometry.Foundations.Curves.Chebotarev.Asymptotics
+import Gln.AnabelianGeometry.Foundations.Curves.Chebotarev.Rationality
+import Gln.AnabelianGeometry.Foundations.Curves.Chebotarev.PowerSumEstimate
+import Gln.AnabelianGeometry.Foundations.Curves.ChebotarevClassCount.Main
+import Gln.AnabelianGeometry.Foundations.Curves.InvariantDivisorDegree.SchmidtMain
+import Gln.AnabelianGeometry.Foundations.Curves.Chebotarev.PeriodicPlace
+import Gln.AnabelianGeometry.Foundations.Curves.ChebotarevDegree.Main
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldChebotarev
+
+theorem weak_chebotarev_of_constantTwistExists (h1 : ConstantTwistExists) : WeakChebotarevFunctionField :=
+  weak_chebotarev_of_counts (classCountsForceFixedPoints_of_parts chebotarev_rationality_holds chebotarev_power_sum_estimate_holds) (twistedFrobeniusCounts_of_parts h1 (constantTwistClassCounts_of_periodicPlace twisted_frobenius_class_count_holds degreeOneDivisorOfCounts_holds periodicPlaceExists_holds chebotarev_degree_holds) chebotarev_degree_holds) chebotarev_asymptotics_holds
+
+end FunctionFieldChebotarev
+end G
+end PadicSections

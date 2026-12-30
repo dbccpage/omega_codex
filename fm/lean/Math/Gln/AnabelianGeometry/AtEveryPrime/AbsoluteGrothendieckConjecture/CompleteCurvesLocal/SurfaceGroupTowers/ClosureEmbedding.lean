@@ -1,0 +1,124 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.SurfaceGroupTowers.ClosureEmbedding
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.SurfaceGroupTowers.GaloisAction
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers.LN
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.L0 AbsoluteGrothendieck.FunctionFieldAdelesRiemannRoch
+
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+variable {p}
+variable {X : BaseAtEveryPrime p} {A : ArithAtEveryPrime X} (T : Pre0AtEveryPrime A)
+
+def lnAAtEveryPrime (hE : T.E = ⊤) : X.F →* RingAut T.KK :=
+  T.act.comp (SemidirectProduct.inl.codRestrict T.E fun _ => hE ▸ Subgroup.mem_top _)
+
+theorem mem_deck_of_eq_top_atEveryPrime (hE : T.E = ⊤) (d : X.F) : d ∈ T.D := show _ ∈ T.E from hE ▸ Subgroup.mem_top _
+
+theorem deckAction_eq_fullAction_atEveryPrime (hE : T.E = ⊤) (d : X.F) (z : T.KK) : T.a d z = lnAAtEveryPrime T hE d z := dif_pos (mem_deck_of_eq_top_atEveryPrime T hE d)
+
+theorem eq_of_fullAction_eq_atEveryPrime (hE : T.E = ⊤) {d d' : X.F} (h : ∀ z, lnAAtEveryPrime T hE d z = lnAAtEveryPrime T hE d' z) : d = d' :=
+  SemidirectProduct.inl_injective (congrArg Subtype.val (T.faith (RingEquiv.ext h)))
+
+end
+
+end AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers.LN
+
+end
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers.LN
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.L0 AbsoluteGrothendieck.FunctionFieldAdelesRiemannRoch
+
+noncomputable section
+variable {p : ℕ} [Fact p.Prime] {X : BaseAtEveryPrime p} {A : ArithAtEveryPrime X} (T : Pre0AtEveryPrime A)
+
+theorem fullAction_mul_apply_atEveryPrime (hE : T.E = ⊤) (d d' : X.F) (z : T.KK) : lnAAtEveryPrime T hE (d * d') z = lnAAtEveryPrime T hE d (lnAAtEveryPrime T hE d' z) := by
+  rw [map_mul]; rfl
+
+theorem mem_fixedField_iff_fullAction_atEveryPrime (hE : T.E = ⊤) (V : Subgroup X.F) (z : T.KK) : z ∈ T.M V ↔ ∀ d ∈ V, lnAAtEveryPrime T hE d z = z :=
+  ⟨fun h d hd => deckAction_eq_fullAction_atEveryPrime T hE d z ▸ h d ⟨mem_deck_of_eq_top_atEveryPrime T hE d, hd⟩, fun h d hd => (deckAction_eq_fullAction_atEveryPrime T hE d z).trans (h d hd.2)⟩
+
+theorem exists_finset_fullAction_fixing_mem_open_atEveryPrime (hG : GaloisTheoryStatementAtEveryPrime p) (hE : T.E = ⊤) {N : Subgroup X.F} (hN : IsOpen (N : Set X.F)) :
+    ∃ B : Finset T.KK, ∀ d : X.F, (∀ z ∈ B, lnAAtEveryPrime T hE d z = z) → d ∈ N := by
+  classical
+  obtain ⟨hfin, -, h3, -⟩ := hG X A T N hN
+  obtain ⟨B, hB⟩ := (Module.finite_def.1 hfin)
+  refine ⟨B.image Subtype.val, fun d hd => ?_⟩
+  have hall : ∀ z : T.M N, lnAAtEveryPrime T hE d z = z := by
+    intro z
+    have hz : z ∈ Submodule.span (RatFunc (Qb p)) (B : Set (T.M N)) := hB ▸ Submodule.mem_top
+    induction hz using Submodule.span_induction with
+    | mem x hx => exact hd _ (Finset.mem_image_of_mem _ hx)
+    | zero => exact map_zero _
+    | add x y _ _ hx hy => rw [IntermediateField.coe_add, map_add, hx, hy]
+    | smul r x _ hx =>
+      rw [IntermediateField.coe_smul, Algebra.smul_def, map_mul, hx]
+      congr 1
+      exact T.fixX _ rfl r
+  obtain ⟨d', ⟨h1, h2⟩, -⟩ := h3 { lnAAtEveryPrime T hE d with commutes' := hall }
+  rw [eq_of_fullAction_eq_atEveryPrime T hE (d := d) (d' := d') fun z => (h2 z).trans (deckAction_eq_fullAction_atEveryPrime T hE d' z)]
+  exact h1.2
+
+end
+
+end AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers.LN
+
+end
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceTowers.W83.En
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.L0 AbsoluteGrothendieck.L1 AbsoluteGrothendieck.FunctionFieldAdelesRiemannRoch AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers.LN AbsoluteGrothendieck.ClassGroupPTorsion
+
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+variable {X : BaseAtEveryPrime p} {A : ArithAtEveryPrime X} (T : Pre0AtEveryPrime A)
+
+theorem exists_embedding_algebraicClosure_fixedField_top_atEveryPrime (hG : CrossedProductTowers.GaloisTheoryStatementAtEveryPrime p) (hE : T.E = ⊤) :
+    ∃ (ι : T.KK →+* AlgebraicClosure (T.M ⊤)) (π : GaM (T.M ⊤) →* X.F),
+      (∀ r : T.M ⊤, ι r = algebraMap (T.M ⊤) (AlgebraicClosure (T.M ⊤)) r) ∧
+      Continuous π ∧ Function.Surjective π ∧ (∀ γ z, γ (ι z) = ι (lnAAtEveryPrime T hE (π γ) z)) ∧
+      (∀ T0 : T.KK ≃+* T.KK, ∃ T1 : AlgebraicClosure (T.M ⊤) ≃+* AlgebraicClosure (T.M ⊤),
+        ∀ z, T1 (ι z) = ι (T0 z)) ∧
+      ∀ O O' : ValuationSubring (AlgebraicClosure (T.M ⊤)), (∀ z, ι z ∈ O ↔ ι z ∈ O') →
+        ∃ γ : GaM (T.M ⊤), π γ = 1 ∧ ∀ ω, ω ∈ O ↔ γ ω ∈ O' := by
+  obtain ⟨-, hgal, h3, -⟩ := hG X A T ⊤ isOpen_univ
+  have : CharZero (T.M ⊤) := algebraRat.charZero _
+  obtain ⟨ι, e1, e2, e3, e5⟩ := exists_embedding_valuationSubring_conj₂ (T.M ⊤) T.KK
+  have hex : ∀ γ : GaM (T.M ⊤), ∃ d : X.F, ∀ z, γ (ι z) = ι (lnAAtEveryPrime T hE d z) := fun γ => by
+    obtain ⟨g, hg⟩ := e2 γ
+    obtain ⟨d, ⟨-, hd⟩, -⟩ := h3 g
+    exact ⟨d, fun z => by rw [hg, hd, deckAction_eq_fullAction_atEveryPrime]⟩
+  choose π0 hπ0 using hex
+  have huq : ∀ (γ : GaM (T.M ⊤)) (d : X.F), (∀ z, γ (ι z) = ι (lnAAtEveryPrime T hE d z)) → π0 γ = d := fun γ d h =>
+    eq_of_fullAction_eq_atEveryPrime T hE fun z => ι.injective ((hπ0 γ z).symm.trans (h z))
+  let π : GaM (T.M ⊤) →* X.F := MonoidHom.mk' π0 fun γ γ' => huq _ _ fun z => by
+    rw [AlgEquiv.mul_apply, hπ0, hπ0, fullAction_mul_apply_atEveryPrime]
+  have h1' : ∀ γ : GaM (T.M ⊤), (∀ z, γ (ι z) = ι z) → π γ = 1 := fun γ h => huq γ 1 fun z => by rw [h, map_one]; rfl
+  refine ⟨ι, π, e1, ?_, fun d => ?_, hπ0, e3, fun O O' h => ?_⟩
+  · refine continuous_of_continuousAt_one π fun W hW => ?_
+    rw [map_one] at hW
+    obtain ⟨W', hW1, hW2, hW3⟩ := mem_nhds_iff.1 hW
+    obtain ⟨N, hN⟩ := ProfiniteGrp.exist_openNormalSubgroup_sub_open_nhds_of_one hW2 hW3
+    obtain ⟨B, hB⟩ := exists_finset_fullAction_fixing_mem_open_atEveryPrime T hG hE N.isOpen
+    have ho : IsOpen (⋂ z ∈ B, {γ : GaM (T.M ⊤) | γ (ι z) = ι z}) :=
+      isOpen_biInter_finset fun z _ => open_eval (F := T.M ⊤) (ι z) fun w => w = ι z
+    refine Filter.mem_map.2 <| Filter.mem_of_superset 
+      (ho.mem_nhds (x := 1) (Set.mem_iInter₂.2 fun _ _ => rfl)) fun γ hγ => hW1 (hN (hB _ fun z hz => ?_))
+    exact ι.injective ((hπ0 γ z).symm.trans (Set.mem_iInter₂.1 hγ z hz))
+  · obtain ⟨T1, hT⟩ := e3 (lnAAtEveryPrime T hE d)
+    refine ⟨{ T1 with commutes' := fun r => ?_ }, huq _ _ hT⟩
+    rw [← e1]
+    refine (hT _).trans (congrArg ι ?_)
+    exact (mem_fixedField_iff_fullAction_atEveryPrime T hE ⊤ _).1 r.2 d (Subgroup.mem_top d)
+  · obtain ⟨γ, h6, h7⟩ := e5 O O' h
+    exact ⟨γ, h1' γ h6, h7⟩
+
+end
+
+end AbsoluteGrothendieck.ClosedSurfaceTowers.W83.En
+
+end

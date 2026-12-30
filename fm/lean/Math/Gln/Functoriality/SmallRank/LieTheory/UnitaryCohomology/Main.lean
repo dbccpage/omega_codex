@@ -1,0 +1,5 @@
+import Gln.Functoriality.SmallRank.LieTheory.UnitaryCohomology.Nonvanishing
+import Gln.Functoriality.SmallRank.LieTheory.UnitaryCohomology.HighestWeights
+namespace UnitaryBaseChange
+theorem existsInvariantCochain_holds : ExistsInvariantCochain := UnitaryModuleCohomology.existsInvariantCochain_of_cochainModule CoefficientHighestWeights.cochainCoefficientsUnitaryModule_holds CoefficientHighestWeights.cochainCoefficientsTopVector_holds
+end UnitaryBaseChange

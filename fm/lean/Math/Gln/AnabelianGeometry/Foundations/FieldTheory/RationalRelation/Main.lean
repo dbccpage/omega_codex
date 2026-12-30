@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.FunctionFieldHomomorphisms.GlobalStatements
+import Gln.AnabelianGeometry.Foundations.FieldTheory.RationalRelation.Statements
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantAutomorphismLimits.Part01
+import Gln.AnabelianGeometry.Foundations.FieldTheory.RationalRelation.Domain
+import Gln.AnabelianGeometry.Foundations.FieldTheory.RationalRelation.Subgroup
+import Gln.AnabelianGeometry.Foundations.FieldTheory.RationalRelation.Closed
+
+namespace PadicSections
+namespace G
+
+theorem closed_cover_has_open_subgroup : PadicSections.G.ClosedCoverHasOpenSubgroup := closedCoverHasOpenSubgroup_of finitely_many_constants_at_level geometric_element_in_all_levels geometric_identity_subgroup geometric_identity_set_isClosed
+
+end G
+end PadicSections

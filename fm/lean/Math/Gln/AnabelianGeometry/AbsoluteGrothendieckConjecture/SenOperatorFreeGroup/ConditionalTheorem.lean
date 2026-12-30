@@ -1,0 +1,49 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.WeightSpaceTraces
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.AssemblyWithoutRank
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.OperatorExistence.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.Moments.Distribution
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.Moments.ConjugationInvariance
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.GaloisTransport.Integrality
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.ProPAutomorphisms.Continuity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.ProPAutomorphisms.Family
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.Interpolation.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.SenMatrix.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorFreeGroup.WeightIdentity.Main
+
+namespace AbsoluteGrothendieck.SenOperatorFreeProP.Final
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SecondMomentModules AbsoluteGrothendieck.ScaledProcyclicMoments AbsoluteGrothendieck.SenOperatorFreeProP
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem character_interpolation_holds : AbsoluteGrothendieck.SenOperatorFreeProP.BB.Interp_Cut p := AbsoluteGrothendieck.SenOperatorFreeProP.SenMatrix.interp_main p (AbsoluteGrothendieck.SenOperatorFreeProP.WeightIdentity.id_main p)
+
+theorem moment_coset_growth_order : B_Cut p := AbsoluteGrothendieck.SenOperatorFreeProP.BB.b_main p (character_interpolation_holds p)
+
+theorem galoisTheoryStatement_of_equivariance (hTop : AutomorphismFamilyMoments p) (hPolynomialPresentation : AbsoluteGrothendieck.ScaledProcyclicMoments.PresentationImpHypotheses p)
+    (hE : E_Cut p) (hMatchingFunctoriality : AbsoluteGrothendieck.ScaledProcyclicMoments.ChartLinearAlgebra.NonEigenvectorNeighborhoodBound p) :
+    GaloisTheoryStatement p :=
+  AbsoluteGrothendieck.SenOperatorFreeProP.GaloisTheorem.gal_of p hTop hPolynomialPresentation (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p) (AbsoluteGrothendieck.SenOperatorFreeProP.SenMoments.momentDistributionExists_of_senOperator p (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p))
+    (AbsoluteGrothendieck.SenOperatorFreeProP.SenMoments.inv_main p (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p)) (AbsoluteGrothendieck.SenOperatorFreeProP.GaloisTransport.link_main p (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p))
+    (moment_coset_growth_order p) hE (AbsoluteGrothendieck.SenOperatorFreeProP.ProPAutomorphisms.pro_main p) (AbsoluteGrothendieck.SenOperatorFreeProP.ProPAutomorphisms.fam_main p hMatchingFunctoriality)
+
+theorem galoisTheoryStatement_of_equivariance_without_rank (hTop : AbsoluteGrothendieck.ScaledProcyclicMoments.FamilyVanishingWithoutRank p) (hPolynomialPresentation : AbsoluteGrothendieck.ScaledProcyclicMoments.ProPresentationAbelianisationHeisenberg p)
+    (hE : E_Cut p) (hMatchingFunctoriality : AbsoluteGrothendieck.ScaledProcyclicMoments.ChartLinearAlgebra.NonEigenvectorNeighborhoodBound p) :
+    GaloisTheoryStatement p :=
+  AbsoluteGrothendieck.SenOperatorFreeProP.Asm2.galoisTheoryStatement_of_familyHypotheses p hTop hPolynomialPresentation (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p) (AbsoluteGrothendieck.SenOperatorFreeProP.SenMoments.momentDistributionExists_of_senOperator p (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p))
+    (AbsoluteGrothendieck.SenOperatorFreeProP.SenMoments.inv_main p (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p)) (AbsoluteGrothendieck.SenOperatorFreeProP.GaloisTransport.link_main p (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p))
+    (moment_coset_growth_order p) hE (AbsoluteGrothendieck.SenOperatorFreeProP.ProPAutomorphisms.pro_main p) (AbsoluteGrothendieck.SenOperatorFreeProP.ProPAutomorphisms.fam_main p hMatchingFunctoriality)
+
+theorem galois_senConjOperatorsExist_holds : GaloisSenConjOperatorsExist p := AbsoluteGrothendieck.SenOperatorFreeProP.WeightSpaceTraces.galExists_of p (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p)
+
+theorem galois_weightSpaceTraceVanishing_of_equivariance (hTop : AutomorphismFamilyMoments p) (hPolynomialPresentation : AbsoluteGrothendieck.ScaledProcyclicMoments.PresentationImpHypotheses p)
+    (hE : E_Cut p) (hMatchingFunctoriality : AbsoluteGrothendieck.ScaledProcyclicMoments.ChartLinearAlgebra.NonEigenvectorNeighborhoodBound p) :
+    GaloisWeightSpaceTraceVanishing p :=
+  AbsoluteGrothendieck.SenOperatorFreeProP.WeightSpaceTraces.weightSpaceTraceVanishing_of_galoisTheoryStatement p (galoisTheoryStatement_of_equivariance p hTop hPolynomialPresentation hE hMatchingFunctoriality) (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p)
+
+theorem galois_weightSpaceTraceVanishing_of_equivariance_without_rank (hTop : AbsoluteGrothendieck.ScaledProcyclicMoments.FamilyVanishingWithoutRank p) (hPolynomialPresentation : AbsoluteGrothendieck.ScaledProcyclicMoments.ProPresentationAbelianisationHeisenberg p)
+    (hE : E_Cut p) (hMatchingFunctoriality : AbsoluteGrothendieck.ScaledProcyclicMoments.ChartLinearAlgebra.NonEigenvectorNeighborhoodBound p) :
+    GaloisWeightSpaceTraceVanishing p :=
+  AbsoluteGrothendieck.SenOperatorFreeProP.WeightSpaceTraces.weightSpaceTraceVanishing_of_galoisTheoryStatement p (galoisTheoryStatement_of_equivariance_without_rank p hTop hPolynomialPresentation hE hMatchingFunctoriality) (AbsoluteGrothendieck.SenOperatorFreeProP.FreeSenOperatorExistence.th_main p)
+
+end
+end AbsoluteGrothendieck.SenOperatorFreeProP.Final

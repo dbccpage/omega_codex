@@ -1,0 +1,14 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.ClassicalNewforms.CuspCoefficients
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.ClassicalNewforms.PeterssonProduct
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.ClassicalNewforms.Level
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.ClassicalNewforms.MainLemma
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.ClassicalNewforms.NewformCriteria
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.ClassicalNewforms.CompleteLFunction
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.AutomorphicForms.ClassicalNewforms.FunctionalEquationUniqueness
+
+namespace GeneralLinearForms.ClassicalNewforms
+theorem level : All St_level := s_level formSpaceCharacterization peterssonInnerProductCore_holds
+theorem hecke_ops : All St_hecke := s_hecke s_space s_four formSpaceCharacterization peterssonInnerProductCore_holds level
+theorem equation : All St_eqn := s_eqn s_bessel s_four hecke_ops (s_axis s_space s_bessel s_four formSpaceCharacterization)
+theorem atkinLehner : AtkinLehner := s_all s_space s_four formSpaceCharacterization peterssonInnerProductCore_holds level (s_main s_four formSpaceCharacterization level) equation s_uniq
+end GeneralLinearForms.ClassicalNewforms

@@ -1,0 +1,25 @@
+import Gln.Reciprocity.RegularWeight.PadicHodgeTheory.CrystallineRings.MaximalIdealGenerators
+import Gln.Reciprocity.RegularWeight.PadicHodgeTheory.CrystallineRings.WeightRangeLaw
+import Gln.Reciprocity.RegularWeight.PadicHodgeTheory.CrystallineRings.HodgeTypeIntersection
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.AutomorphyLifting.DualBlock
+import Gln.Reciprocity.RegularWeight.PadicHodgeTheory.CrystallineBox.DefiniteGroupConstituents
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.AutomorphyLifting.SecondBlock
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.AutomorphyLifting.CrystallineLifting
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LiftingEveryRank.LiftingTheorems
+import Gln.Functoriality.SmallRank.Assembly.TensorProduct.FromCohomology
+section
+
+namespace FramedDeformation
+theorem famCr : T.CrystallineFamilies := CrystallineFamilyGluing.famCr_of_glue boxLaw_holds (GluingFromLocalFamily.glue_of_loc (locHolds boxLaw_holds))
+theorem crystallineLinks_holds : T.CrystallineLinks := crystallineLinks_of_crystallineFamilies atPGen_holds boxLaw_holds famCr
+end FramedDeformation
+end
+section
+
+namespace FramedDeformation
+theorem crBox : DeRhamReciprocity.CrystallineOverP₂ := crBox_of CrystallineBox.crystallineAnyWeight₂
+theorem polarisedLiftingPotCrystalline_of_abstract (h : T.PZeroC) : T.PolarisedLiftingPotCrystalline := pZero_of h crystallineLinks_holds boxLaw_holds CrystallineBox.crystallineAnyWeight₂
+theorem liftX_crystalline_of_abstract_lifting (h : T.PZeroC) (hF : DeRhamReciprocity.FrattiniAvoidFieldKeepsJointImage) : DeRhamReciprocity.AutomorphyLiftingStatement₂ DeRhamReciprocity.potCrystallineLocalTheory True False :=
+  crystalline_lifting_of (polarisedLiftingPotCrystalline_of_abstract h) hF AutomorphyLifting.E.at' AutomorphicTensorProduct.TensorProductFromCohomology.lifting_auxiliary_third_holds AutomorphicTensorProduct.TensorProductFromCohomology.fieldConstructions_unconditional
+end FramedDeformation
+end

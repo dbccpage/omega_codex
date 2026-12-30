@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.Automorphy.FormsCorrespondence
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphyLiftingGlobalData
+def StepHodgeTateOfReciprocity : Prop := AutomorphicFormsCorrespondence → StepInf → UnramifiedSatakeCompatibility → RegularReciprocity.St.ReciprocityCompatibleEverywhere → StepHodgeTateWeights
+end ArtinGalois.AutomorphyLiftingGlobalData

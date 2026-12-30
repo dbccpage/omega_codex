@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceOneClass.FromFixedRootCount
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceOneClass.FixedRootCount
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem levelClause_of_galoisRealisation (hBr : C3Bridge) : FrobeniusCorrespondenceLevelClause := levelClause_of_cyclicClassLocallyConstant (cyclicClassLocallyConstant_of_realization hBr)
+
+end G
+end PadicSections
+
+end

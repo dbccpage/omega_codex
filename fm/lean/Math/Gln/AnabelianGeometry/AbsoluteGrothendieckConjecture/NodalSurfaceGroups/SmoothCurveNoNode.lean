@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.NodeTower
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LocalTheoremCompleteCurves
+
+namespace AbsoluteGrothendieck.NodalSurfaceGroup
+variable (p : ℕ) [Fact p.Prime]
+
+theorem smoothCurveGroupNoNode_holds₂ : ClosedSurfaceTowers.N.SmoothCurveGroupNoNode p := LocalTheoremCompleteCurves₂.smoothCurveGroupNoNode_of_nodeGivesBranchPoint p (nodeGivesBranchPoint_holds p)
+theorem completeCurveCharacterisation_holds : ClosedSurfaceTowers.N.CompleteCurveCharacterisation p := LocalTheoremCompleteCurves₂.completeCurveCharacterisation_of_nodeGivesBranchPoint₂ p (nodeGivesBranchPoint_holds p)
+theorem existsCompleteCurveInstance_holds₃ : ClosedSurfaceTowers.N.ExistsCompleteCurveInstance p := LocalTheoremCompleteCurves₂.existsCompleteCurveInstance_of_nodeGivesBranchPoint₂ p (nodeGivesBranchPoint_holds p)
+
+end AbsoluteGrothendieck.NodalSurfaceGroup

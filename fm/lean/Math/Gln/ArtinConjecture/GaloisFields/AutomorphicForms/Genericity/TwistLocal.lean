@@ -1,0 +1,2 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.Genericity.TwistedCharacter
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.Genericity.LocalComponent

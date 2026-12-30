@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.BoundedConductorFiniteness
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.BoundedConductorCharacters
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalReductions
+def NFinCond : Prop := ArtinGalois.LocalGlobalCompatibilityInputs.TensorConductorBound → ArtinGalois.BoundedConductorCharacters.ChrFin → ArtinGalois.WeilRepBoundedConductorFiniteness.NFinCond
+end ArtinGalois.ConditionalReductions

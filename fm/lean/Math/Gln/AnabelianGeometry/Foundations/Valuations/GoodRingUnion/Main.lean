@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.GoodRingUnion.ExtensionStep
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionGenusBound.Main
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReductionLayer.ReductionIsGood
+import Gln.AnabelianGeometry.Foundations.Curves.GenusMonotone.ReductionGenus
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem existsRingGoodOnPositiveGenusLayers_of_uniqueReduction (hR5 : GaloisLayerUniqueGoodReduction) : ExistsRingGoodOnPositiveGenusLayers :=
+  grdOne2Union_of_leaves hR5 GrdOne2D2_holds layerReductionIsGood_holds reduction_genus_monotone
+
+end G
+end PadicSections

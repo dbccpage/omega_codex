@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueDiscs.Reduction
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueDiscs.DecompositionFixesCover
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueDiscs.TameValue
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueDiscs.ValuationMain
+
+namespace PadicSections
+namespace G
+namespace FrobeniusTraceConstantExtension
+
+theorem t5_holds : ConstantPlacesFixed → KummerElementValuation :=
+  valuation_formula_of_value_fix_tame valueAtValuationRing_holds decompositionFixesUnramifiedCover_holds PadicSections.G.tameInertiaValueGroup_holds
+
+end FrobeniusTraceConstantExtension
+end G
+end PadicSections

@@ -1,0 +1,19 @@
+import Gln.Reciprocity.RegularWeight.ClassFieldTheory.RayClassCharacters.RayRelation
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.UnitaryCuspForms.SphericalGeneration
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.IwahoriBruhat.Decomposition
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.IwahoriBruhat.SphericalSatakeAction
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.CosetSums.FiniteGeneration
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.CosetSums.IwahoriBernsteinCommutation
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.IwahoriHecke.RelationsFromInvertibility
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.IwahoriHecke.RelationsAndIntertwiners
+
+namespace Classicality
+namespace UnitTorsionInputs
+theorem iwahoriHeckeIdentity_of_relations_of_refinements (hR : EichlerShimuraIwahori.IwahoriHeckeStatements.IwahoriHeckeKernelRelations) (hL : NonPolarizableAndCovers.IwahoriRefinements) : T.IwahoriHeckeIdentity :=
+  have hT := EichlerShimuraIwahori.IwahoriHeckeIntertwiners.ihTau_of hR
+  have hH := IdealizerHeckeModule.hdRep hR hT
+  have hC := symmetricFunctionsCentralModIdeal_holds (HeckeFiniteGenerationBernstein.iwahoriHeckeGenerationModIdeal_holds hR) (symmetricCommuteFinitePart_holds (HeckeFiniteGenerationBernstein.finiteIwahoriMatsumoto_holds hR) (HeckeFiniteGenerationBernstein.bernsteinCommutation_holds hH hR hT))
+  iwahoriHeckeIdentity_of_spherical_properties hR hT hC (SphericalHeckeProperties.hkSph_holds hL hC CentralSphericalIdealizer.centralMemSphericalIdealizer_holds) (twistedDiscriminantPowMemSphericalIdeal_holds hH (EichlerShimuraIwahori.ihSph_of hR))
+theorem iwahoriHeckeIdentity_of_refinements (hL : NonPolarizableAndCovers.IwahoriRefinements) : T.IwahoriHeckeIdentity := iwahoriHeckeIdentity_of_relations_of_refinements EichlerShimuraIwahori.ihRelF hL
+end UnitTorsionInputs
+end Classicality

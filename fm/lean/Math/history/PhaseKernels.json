@@ -1,0 +1,24 @@
+{
+  "files": {
+    "PhaseKernels/CayleyStep.lean": {"blob": "7384af643b6ebb9be6ffd7eebdcf259ced171013", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/ClassicalBranchResidual.lean": {"blob": "7042934a46fe6681d03be574af7bba032c80a343", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/CyclotomicQuadraticSqrt.lean": {"blob": "b2abe75e6e10ef86ce3bb7ca5cb19873c0d26521", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/DestinationCost.lean": {"blob": "018337ddbbb9185418f208a17f62de596c91eeea", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/FiniteFieldGaussNorm.lean": {"blob": "a379cdbc6c9fca1f893ea81b9a8808964d428584", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/GaussNorm.lean": {"blob": "b91e1454ea186be429c66bd571c8c10341fffb33", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/HbarTurnQuantum.lean": {"blob": "023d7ffbf4c0814ef7f018f9f09041b73c218e09", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/PlaceCensus.lean": {"blob": "b4b23629bc0bc28d354815ac533cb6ccfee9a0e5", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/PlaceCostP5.lean": {"blob": "3821eff9540ca515a22b16b21751b445cc760e9f", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/PlaceQuadraticCalculus.lean": {"blob": "4f110e2e8ab7e218e1ec6a0e82c477abd00520cb", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/PointSourceCurvature.lean": {"blob": "b6da91a1d33a39c8dd8a29c65364d7416195ddc8", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/PrimeGaussSignLaw.lean": {"blob": "31271c9a313d4d2ebe389aad89cfe17996273d2f", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/QiMatrixCayley.lean": {"blob": "0ee2804674a19894ad1db3064a54e544b3ec659f", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/QuadraticCycle.lean": {"blob": "dc4fa9a63d2d98ea1f3eb000762ded0ffc68dc04", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/QuadraticMassKeeping.lean": {"blob": "562ebec42cef9afe7357431ef076507de5fa76ac", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/RootOrderAllModuli.lean": {"blob": "d2b7011d0006d95500dc1d78de9064ea03e9a6a8", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/RootOrderForced.lean": {"blob": "034da34d28a30437caee007b50b6a74abe17d722", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/SiteCost.lean": {"blob": "836fbd92db212eab8a8c167299dacdad06cba5bb", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/TraceCharacterGauss.lean": {"blob": "34761f0ebc23f025741ebebf37d163965bd92b8c", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "PhaseKernels/TransferSums.lean": {"blob": "6bb143673a890e3750e157a7ad87ef8ed2dae6c8", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
+  }
+}

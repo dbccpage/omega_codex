@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FunctionFields.ZeroBound.Reduction
+import Gln.AnabelianGeometry.Foundations.FunctionFields.ZeroBound.Separation
+import Gln.AnabelianGeometry.Foundations.FunctionFields.ZeroBound.Approximation
+import Gln.AnabelianGeometry.Foundations.FunctionFields.ZeroBound.ResidueBasisLifts
+import Gln.AnabelianGeometry.Foundations.FunctionFields.ZeroBound.Independence
+
+namespace PadicSections
+namespace H
+
+theorem zeroCountLeDegreeOnZeros_holds : ZeroCountLeDegreeOnZeros :=
+  zero_bound_of_approx_residue_count (placeWeakApproximation_of_placeSeparation₂ placeSeparation_holds) residueBasisLifts_holds independentModIrreducibleCount_holds
+
+end H
+end PadicSections

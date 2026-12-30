@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.OneCuspCover.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.JetStatements
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.OneCuspCover
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.PadicPeriodAnalysis.Stmt AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Stmt AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt
+  AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.MagnusFoxCusps AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound Matrix Filter Topology
+  AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.SenSplittingMarkedGroup.Top
+
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem goodOfJetsHodgeTate_holds_atEveryPrime : AbsoluteGrothendieck.ClosedSurfaceGroupGalois.L0.GoodOfJetsHodgeTateAtEveryPrime p := fun _ c hT =>
+  good_of_jetsHodgeTate p c.ρ c.hyp.1.2.2.1 c.hyp.1.2.2.2.2.1 _ (Subgroup.is_normal_topologicalClosure _) hT
+
+end
+
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.OneCuspCover

@@ -1,0 +1,5 @@
+import Gln.AnabelianGeometry.Foundations.FieldTheory.Derivations.ArtinSchreierExistence
+import Gln.AnabelianGeometry.Foundations.FieldTheory.Derivations.OneDimensional
+namespace PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory
+theorem artinSchreierExistence_holds : ArtinSchreierExistence := ArtinSchreierExistence₃.has derivations_oneDimensional_holds
+end PadicSections.G.FunctionFieldLanglands.ProductFormulaTraceTheory

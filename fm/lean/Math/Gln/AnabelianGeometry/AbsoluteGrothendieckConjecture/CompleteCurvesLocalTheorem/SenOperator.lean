@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.SenOperatorStatements
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedGroupsModuloCusps.SenOperator.SectionChange
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂
+open AbsoluteGrothendieck.ClosedSurfaceClasses.UnconditionalSenOperator
+
+theorem senOperatorHypotheses_holds (p : ℕ) [Fact p.Prime] : SenOperatorHypotheses p :=
+  ⟨senEigenvalueOnJetsAtOne_holds p, senEigenvalueOfCoboundaryTwist_holds p, senSectionChange_holds p, senSectionChangeOnKoszulVectors_holds p, equivariantMapCommutesSenOperator_holds p, senOperatorOnJetEigenvectors_holds p, senMatrixOnSmallerGroup_holds p, senMatrixExists_holds p, senMatrixDependsOnGerm_holds p⟩
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂

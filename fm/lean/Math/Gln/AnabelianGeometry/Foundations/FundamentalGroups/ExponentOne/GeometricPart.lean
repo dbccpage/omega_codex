@@ -1,0 +1,28 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.DegreeUniqueness
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.DistinctConstants
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.KummerCharacters
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.UnramifiedPlace
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.KummerExtensionDegree
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.KummerExtensionSeparable
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.InertiaProPrimePart
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.FrobeniusDegree
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.DegreeExistence
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.UnramifiedCharacterCount
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TameRelation.Main
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem exponentCongruence_of_hit_finiteness (h3 : UnpairedPointSubsingleton) (h4 : InertialPairFiberFinite) (h1b : InertialPairUniqueUpToInertia)
+    (hR2 : FrobeniusFiniteDegreesAtConstants) :
+    ExponentCongruenceModOrder :=
+  exponentCongruenceModOrder_of_finiteDegrees automorphismDegreeUnique_holds
+    (finiteDegreesAtLargePrimes_of_kummer_characters existsDistinctConstants_holds variableNotConstant_holds card_geometric_unramified_characters kummerCharacterIsCharacter_holds
+      (geometricImageMovesRoot_of_kummer_extension h3 h4 h1b kummerRootUnramifiedPlace_holds kummerExtensionDegreeBound_holds kummerExtensionSeparable_holds)
+      (ramifiedKummerFiniteDegrees_of_tameRelation proPrimePartMovesRoot_holds hR2 frobeniusHasDegree_holds kummerTameRelation_holds automorphismDegreeExists_holds))
+
+end G
+end PadicSections

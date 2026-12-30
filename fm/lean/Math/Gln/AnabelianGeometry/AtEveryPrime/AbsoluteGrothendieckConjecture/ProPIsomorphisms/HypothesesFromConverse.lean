@@ -1,0 +1,15 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPIsomorphisms.HypothesesFromConverse
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.BranchPointExistence
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPIsomorphisms.Statement
+
+namespace AbsoluteGrothendieck.ProPCurveIsomorphisms
+variable (p : ℕ) [Fact p.Prime]
+
+theorem hypotheses_of_localTheoremConverse_atEveryPrime (hc : CurveSurfaceGroup.CurveGroupLocalTheoremConverseAtEveryPrime p) : InAtEveryPrime p :=
+  ⟨W83.genusBound_hypotheses_atEveryPrime p, DeterminantFactorization.surfaceSubgroupFirstProperty_holds p, W71.etaEmbeddingNaturality_holds p, TowerFormsPoints.towersAtCuspProperties_holds_atEveryPrime p (W83.genusBound_hypotheses_atEveryPrime p).w, hc, CurveSurfaceGroup.curveGroupExists_of_kummer p, CurveSurfaceGroup.inertia_image_finite_pGroup p,
+    CurveSurfaceGroup.semilinear_action_closure_holds p, CurveSurfaceGroup.curve_group_action_holds, CurveSurfaceGroup.fr_mk p (CurveSurfaceGroup.inertia_image_finite_pGroup p), CurveSurfaceGroup.innerAutomorphisms_holds, PuncturedLineInertia.proPPadicPowers_holds₂ p⟩
+
+theorem anyGenus_localTheorem_atEveryPrime : L1.L1cAtEveryPrime p := W83.local_theorem_of_towerHasBranchPoint_atEveryPrime p (W82.towerHasBranchPoint_holds₂_atEveryPrime p)
+
+end AbsoluteGrothendieck.ProPCurveIsomorphisms

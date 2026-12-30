@@ -1,0 +1,139 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MeanValueStatements.MainProposition
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ContourWeights.Main
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.LocalKernel.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ExponentialSeries.Monomials
+import Gln.ArtinConjecture.GaloisFields.Combinatorics.ConfigurationCounts.SignReversingBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.FactorApproximation.SourceFactor
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.KernelVectors.TraceAndTruncation
+import Gln.ArtinConjecture.GaloisFields.LFunctions.FactorApproximation.Denominator
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.KernelVectors.Main
+import Gln.ArtinConjecture.GaloisFields.Analysis.IntegralEstimates.DeterminantContourShift
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Matchings.Expansion
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PolarDecomposition.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MeanSquareBound.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.FactorApproximation.Numerator
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MeanValues.MeanHolomorphy
+import Gln.ArtinConjecture.GaloisFields.LFunctions.DiagramShift.ShiftedTermBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.DiagramShift.ComponentShift
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LoneGroupShift.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MomentBounds.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ForestBound.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.CutoffEquations.FirstEquation
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ConfigurationMean.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Continuation.Symmetries
+import Gln.ArtinConjecture.GaloisFields.LFunctions.CutoffOperators.Main
+import Gln.ArtinConjecture.GaloisFields.Analysis.IntegralEstimates.SchurTestTree
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ExponentialSeries.ExponentialEvaluation
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.BoundedLengthProjection.Main
+import Gln.ArtinConjecture.GaloisFields.Analysis.ContourShifts.CutoffContourIntegral
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ExponentialSeries.Polynomials
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ExponentialSeries.TrivialBound
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.ClassFunctionDegree.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ConfigurationMeasure.BoxDensity
+import Gln.ArtinConjecture.GaloisFields.Analysis.IntegralEstimates.RectangleResidue
+import Gln.ArtinConjecture.GaloisFields.LieTheory.CompactSymplecticTorus.Main
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.ClassFunctionDegree.CompactnessAndTorus
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.ClassFunctions.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.BracketIntegral.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MeanValues.UniformDecay
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Matchings.FactorialCount
+import Gln.ArtinConjecture.GaloisFields.Analysis.HankelVandermonde.Hadamard
+import Gln.ArtinConjecture.GaloisFields.Analysis.Gallagher.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PoleClearing.IndependenceSymmetry
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WickExpansion.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.RegularSingularParts.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.BiasBounds.Main
+import Gln.ArtinConjecture.GaloisFields.Analysis.HankelVandermonde.FourierSpacedPointsVandermonde
+import Gln.ArtinConjecture.GaloisFields.LFunctions.IntegrandExpansion.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MeanValues.ShiftedNormBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ConfigurationMeasure.ContourMove
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WickPairings.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LoneGroupShift.ShiftedTermBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.DiagramShift.LineMove
+import Gln.ArtinConjecture.GaloisFields.LFunctions.SpacedPointMeans.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Continuation.TailBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WickExpansion.BoundFromLegs
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Insertion.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ShortSums.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.KernelProducts.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.CutoffEquations.SecondEquation
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ChoiceOfForm.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ClearingPolynomial.Existence
+import Gln.ArtinConjecture.GaloisFields.LFunctions.DiagramSum.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ClearingPolynomial.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ExponentialSeries.PointEvaluation
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Continuation.OrderZero
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MeanValueAssembly.CombiningBounds
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LineShift.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Matchings.StripContinuity
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WeightFactorization.Selection
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.RegularityAndShear
+import Gln.ArtinConjecture.GaloisFields.LFunctions.CoefficientwiseIntegrals.Mean
+import Gln.ArtinConjecture.GaloisFields.LFunctions.SquareIntegralRepresentation.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.AbsoluteBounds
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.SameGroupMeasurability
+import Gln.ArtinConjecture.GaloisFields.Analysis.ContourShifts.MultivariableShift
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WeightFamilies.TotalWeight
+import Gln.ArtinConjecture.GaloisFields.LFunctions.WeightFactorization.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.CoefficientwiseIntegrals.Truncation
+import Gln.ArtinConjecture.GaloisFields.LFunctions.HorizontalSegments.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Matchings.Step
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Residues.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.JointContinuation.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PoleClearing.BadPairing
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ExponentialFamilies.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PoleClearing.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.HolomorphicFactors.Mean
+import Gln.ArtinConjecture.GaloisFields.LFunctions.HolomorphicFactors.EntireFactors
+import Gln.ArtinConjecture.GaloisFields.Combinatorics.ConfigurationCounts.BlockGrouping
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MeanValues.BasicEstimates
+import Gln.ArtinConjecture.GaloisFields.LFunctions.AuxiliaryIntegrals.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Insertion.TruncatedSeries
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MeanValues.ParameterMean
+import Gln.ArtinConjecture.GaloisFields.LFunctions.IntegralInterchange.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.FlatExpansion.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ConfigurationMeasure.PermutationInvariance
+import Gln.ArtinConjecture.GaloisFields.LFunctions.FlatExpansion.PointwiseIdentity
+import Gln.ArtinConjecture.GaloisFields.LFunctions.NestedIntegrals.Main
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGaloisProofs.A6Final
+open ArtinGalois
+
+theorem qr : N6b.KernelFactorization := SelectionFamilyTruncation.qAsm_holds MeanValueTheory.basicEstimates_holds SelectionFamilyTruncation.selectN_holds (SelectionFamilyTruncation.weightFamilyBoundClaim_holds MeanValueTheory.basicEstimates_holds)
+  (SelectionFamilyTruncation.truncN_holds MeanValueTheory.basicEstimates_holds) MeanValueTheory.basicEstimates_holds
+
+theorem e71 : LabelledConfigurationBounds.BiasLengthSymmetrySize₂ := MeanValueTheory.biasPropertiesReduction_holds MeanValueTheory.basicEstimates_holds (MeanValueTheory.mass_holds MeanValueTheory.basicEstimates_holds)
+
+theorem flatRep : CoefficientwiseIntegralClaims.FlatRep :=
+  MonomialIntegralShift.flatAsm3_holds MonomialIntegralShift.famMix_holds (SelectionFamilyTruncation.weightIntegralOfSelection_holds MeanValueTheory.basicEstimates_holds SelectionFamilyTruncation.selectN_holds) MonomialIntegralShift.mixedCondition_holds MonomialIntegralShift.low_holds
+    MonomialIntegralShift.kzero_holds MeanValueTheory.basicEstimates_holds e71 (CoefficientwiseIntegralClaims.meanIntN_holds MeanValueTheory.basicEstimates_holds) (CoefficientwiseIntegralClaims.prodIntN_holds MeanValueTheory.basicEstimates_holds)
+
+theorem keepA : MeanValueTheory.ResidueBoundFirstReduction := ContourShiftClaims.kComb_holds
+  (ContourResidueClaims.kAsm_holds ContourResidueClaims.kInt_holds ContourResidueClaims.horizontalEndsBound_holds ContourResidueClaims.kLine_holds ContourResidueClaims.kRes_holds) ContourShiftClaims.kCont_holds
+
+theorem joint : BadPairingLineShift.Joint := BlockClearingSplit.jAsm_holds BlockClearingSplit.gPhiN_holds BlockClearingSplit.gFlatN_holds BlockClearingSplit.gMeanN_holds BlockClearingSplit.clearingInBothBlocks_holds
+  BlockClearingSplit.splitN_holds MeanValueTheory.basicEstimates_holds e71 BadPairingLineShift.badPair_holds
+
+theorem expandB : MeanValueTheory.ExpandB := ExpansionCollapseAssembly.xAsm_holds ExpansionCollapseAssembly.collapse_holds
+  (GroupPermutationAssembly.gAsm_holds (NestingAssembly.unnestingOfPointRNest_holds NestingAssembly.pointR_holds NestingAssembly.nest_holds) GroupPermutationAssembly.perm_holds)
+
+theorem insert' : MeanValueTheory.Insert := AuxiliaryFactorMean.iAsm_holds AuxiliaryFactorMean.legCutAsLineIntegral_holds AuxiliaryFactorMean.parameterMean_holds
+  (AuxiliaryFactorMean.auxAllN_holds MeanValueTheory.basicEstimates_holds (AuxiliaryFactorMean.auxStepN_holds MeanValueTheory.basicEstimates_holds (MeanValueTheory.meanCutExchange_holds MeanValueTheory.basicEstimates_holds)))
+  AuxiliaryFactorMean.crossEq_holds AuxiliaryFactorMean.swap_holds
+
+open ArtinGalois.MeanValueTheory in
+theorem final_of_high (high : ArtinGalois.MeanValueTheory.High) : ArtinGalois.HankelTransformContinuation.PairContinuationOfOftenGood :=
+  join_holds ⟨mono_holds, exponentialEvaluation_holds, poly_holds, triv_holds, mean_holds, nu_holds, point_holds, cutExponentialReduction_holds, exponentialIdentityReduction_holds,
+    cutKernelClaim_holds, cutInt_holds, rectRes_holds, vShift_holds, schur_holds, symm_holds, tameDataBoundReduction_holds, tree_holds, comb_holds,
+    balance_holds, cpt_holds, torusSU_holds, torusSp_holds, classDeg_holds, kernLoc_holds, kernLin_holds, kern_holds,
+    core8_holds, grid_holds, gallagher_holds, spaced_holds, shortSum_holds, vandermonde_det_holds, zMove_holds, hadamard_holds,
+    uniform_holds, clearsIndep_holds, mass_holds, move_holds, shortFunctionEstimateReduction_holds, choiceEx_holds, keepA, keepB_holds, keep_holds,
+    contourWeights_holds, polarDecomposition_holds, longDataEstimateReduction_holds, numeratorApproximation_holds, denominatorApproximation_holds, sourceFactorApproximation_holds, factorApproximationReduction_holds, biasPropertiesReduction_holds, wick_holds, meanCutExchange_holds,
+    high, expandA_holds, expandB, expand_holds, lineMove_holds, componentShift_holds, shiftedTermBound_holds, diagramShift_holds, loneGroupFirstReduction_holds,
+    loneGroupSecondReduction_holds, loneGroupShift_holds, rest_holds, core7_holds, insert', legs_holds, biasedMeanEstimateReduction_holds, integratedMeanBoundReduction_holds, balanceEstimateReduction_holds, short_holds,
+    crudeBound_holds, tail_holds, N6b.firstEquationOfFactorization_holds qr, goodMemberCutoffReduction_holds, cutoffMomentBoundReduction_holds, spacedPointMean_holds, kernelProductFirstBound_holds,
+    BadPairingLineShift.dAsm_holds BadPairingLineShift.dMove_holds joint flatRep, CoefficientwiseIntegralClaims.bracket_integral_identity_holds flatRep, kernelProductSecondBound_holds, gridMeanEstimateReduction_holds, pick_holds,
+    cutoffPropositionReduction_holds, clearsLin_holds, last_holds, hankelEstimateOfClears_holds, clearsOfHankelEstimate_holds, clearingPolynomialBound_holds, orderZeroContinuation_holds⟩
+
+end ArtinGaloisProofs.A6Final

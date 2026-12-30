@@ -1,0 +1,42 @@
+import Gln.Functoriality.SmallRank.Assembly.SimpleTraceFormula.Main
+import Gln.Functoriality.SmallRank.TraceFormula.EulerPoincarePairs.EllipticOrbitalIntegrals
+import Gln.Functoriality.SmallRank.TraceFormula.EulerPoincarePairs.PolarCoordinates
+import Gln.Functoriality.SmallRank.TraceFormula.EulerPoincarePairs.Statement
+import Gln.Functoriality.SmallRank.TraceFormula.EulerPoincarePairs.AbelTransform
+import Gln.Functoriality.SmallRank.TraceFormula.EulerPoincarePairs.LoweringOperator
+import Gln.Functoriality.SmallRank.TraceFormula.EulerPoincarePairs.OneParameterSubgroups
+import Gln.Functoriality.SmallRank.TraceFormula.JacquetLanglandsSpectral.Statement
+import Gln.Functoriality.SmallRank.TraceFormula.JacquetLanglandsSpectral.ConvolutionOperators
+import Gln.Functoriality.SmallRank.TraceFormula.JacquetLanglandsGeometric.Statement
+import Gln.Functoriality.SmallRank.TraceFormula.JacquetLanglandsGeometric.SplitClassWeight
+import Gln.Functoriality.SmallRank.TraceFormula.JacquetLanglandsGeometric.OrbitalIntegralVanishing
+import Gln.Functoriality.SmallRank.TraceFormula.JacquetLanglandsSpectral.SL2InvariantCuspForms
+import Gln.Functoriality.SmallRank.TraceFormula.JacquetLanglandsSpectral.LevelCondition
+import Gln.Functoriality.SmallRank.AutomorphicForms.JacquetLanglands.HolomorphicFormsSubspace
+import Gln.Functoriality.SmallRank.AutomorphicForms.JacquetLanglands.TensorProductTraces
+import Gln.Functoriality.SmallRank.AutomorphicForms.QuaternionToUnitary.ProductGroupRepresentations
+namespace QuaternionJacquetLanglands.Z
+theorem abelInjectivity_holds : AbelInjectivity := AbelTransformInjectivity.abelInjectivity_of_abelTransformEquality softR abelTransformEquality_holds
+theorem abelMultiplicativity_holds : AbelMultiplicativity := QuaternionJacquetLanglands.abelMultiplicativity_of_abelInjectivity softR IwasawaHaarMeasure₂.iwasawaIntegration_holds abelTransformEquality_holds abelInjectivity_holds
+theorem pairConvolutionClosed_holds : PairConvolutionClosed := QuaternionJacquetLanglands.pairConvolutionClosed_of_abelInjectivity softR A2.polar IwasawaHaarMeasure₂.iwasawaIntegration_holds abelTransformEquality_holds abelInjectivity_holds
+theorem ell : EllipticOrbitalIntegrals₂ := ellipticOrbitalIntegrals_of_abelTransformEquality softR SimpleTraceFormula.qm' abelTransformEquality_holds
+theorem hyp : HyperbolicOrbitalIntegrals := hyp_proof softR abelTransformEquality_holds SimpleTraceFormula.qm'
+theorem hol : WeightTwoKilledByLowering := QuaternionJacquetLanglands.hol softR abelTransformEquality_holds
+theorem chain : ChainRelation := QuaternionJacquetLanglands.chain softR
+theorem unipotentInvariance_holds₂ : UnipotentInvariance := QuaternionJacquetLanglands.unipotentInvariance_holds softR
+theorem chain2 : ChainRelationConvolution := RealMatrixTestFunctions.chain2 softR chain abelMultiplicativity_holds A2.polar abelInjectivity_holds
+theorem massConvolution_holds : MassConvolution := S1.massConvolution_of_abelTransform softR abelTransformEquality_holds abelInjectivity_holds abelSurjectivity_holds abelMultiplicativity_holds
+theorem productGroupSeparation_holds : ProductGroupSeparation := S1.productGroupSeparation_of_separation SimpleTraceFormula.sep
+theorem prod : TensorFunctionCalculus := HomomorphismConvolutionOperators.prod SimpleTraceFormula.soft
+theorem tensorSmoothing_holds : TensorSmoothing := S1.tensorSmoothing_of_tensorFunctionCalculus SimpleTraceFormula.soft SimpleTraceFormula.adm SimpleTraceFormula.smoothedCuspFormsBounded₂_holds SimpleTraceFormula.operatorDatum prod softR
+theorem compatibleMeasuresExist_holds : CompatibleMeasuresExist := NaturalCharacterExpressions.compatibleMeasuresExist_of_polarIntegration softR A2.polar SimpleTraceFormula.soft
+theorem sup : SupertraceChainMaps := QuaternionJacquetLanglands.sup SimpleTraceFormula.traceCalculus_holds
+theorem cut : SplitClassWeight := DiagonalTorusHeights.cut SimpleTraceFormula.soft SimpleTraceFormula.AP_holds cutoffBasicProperties_holds
+theorem van : RealSplitClassVanishing := QuaternionJacquetLanglands.van softR hyp SimpleTraceFormula.soft SimpleTraceFormula.AP_holds SimpleTraceFormula.qm' SimpleTraceFormula.qt
+theorem cls : ConjugacyClassMatching := QuadraticPolynomialClasses.cls U.alg U.emb SimpleTraceFormula.AP_holds
+theorem inj : SL2InvariantCuspFormVanishing := QuaternionJacquetLanglands.inj U.additiveStrongApproximation_holds₃ SimpleTraceFormula.soft
+theorem alpha : ExistsPositiveLevelElement := QuaternionJacquetLanglands.alpha SimpleTraceFormula.soft
+theorem lv1 : KernelCuspidality := QuaternionJacquetLanglands.lv1 SimpleTraceFormula.soft
+theorem quaternionSpectralSide_holds : QuaternionSpectralSide := QuaternionSpectralTraces.quaternionSpectralSide_of_traceCalculus productGroupSeparation_holds U.ss U.quaternion_lattice_cocompact SimpleTraceFormula.traceCalculus_holds SimpleTraceFormula.adm SimpleTraceFormula.soft
+theorem tensorFunctionTrace_holds₂ : TensorFunctionTrace := QuaternionJacquetLanglands.tensorFunctionTrace_holds SimpleTraceFormula.soft U.flG
+end QuaternionJacquetLanglands.Z

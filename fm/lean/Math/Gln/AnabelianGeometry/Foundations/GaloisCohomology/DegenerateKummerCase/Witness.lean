@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.DegenerateKummerCase.FrobeniusRootsOfUnity
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.DegenerateKummerCase.LiftingTheExponent
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.DegenerateKummerCase.CommutatorValue
+
+namespace PadicSections
+namespace G
+
+theorem commutatorOffKummerKernel_holds : CommutatorOffKummerKernel := commutatorOffKummerKernel_of_frobenius_of_lte existsFrobeniusOnRootsOfUnity_holds liftingTheExponentStep_holds kummerCharacterOnCommutator_holds
+
+end G
+end PadicSections

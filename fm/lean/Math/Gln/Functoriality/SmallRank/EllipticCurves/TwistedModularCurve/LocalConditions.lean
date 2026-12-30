@@ -1,0 +1,17 @@
+import Gln.Functoriality.SmallRank.Curves.MoretBailly.ZerosOfCombinations
+import Gln.Functoriality.SmallRank.EllipticCurves.TwistedModularCurve.GeometricMonodromy
+import Gln.Functoriality.SmallRank.EllipticCurves.TwistedModularCurve.NodalReduction
+import Gln.Functoriality.SmallRank.EllipticCurves.TwistedModularCurve.TorsionBases
+import Gln.Functoriality.SmallRank.EllipticCurves.TwistedModularCurve.PolynomialSpecialisation
+import Gln.Functoriality.SmallRank.EllipticCurves.TateModule.PointMapAdditivity
+import Gln.Functoriality.SmallRank.EllipticCurves.TateModule.FormalGroup
+import Gln.Functoriality.SmallRank.EllipticCurves.TateModule.KernelBound
+import Gln.Functoriality.SmallRank.EllipticCurves.TateModule.Degree
+import Gln.Functoriality.SmallRank.EllipticCurves.TateModule.ParallelogramLaw
+namespace MoretBaillyTheory
+theorem elRed : EllipticTateModule.T.ReductionIsHom := EllipticTateModule.t_red EllipticTateModule.fg
+theorem localConditions_first_holds : EllipticTateModule.T.N1 := EllipticTateModule.n1 EllipticTateModule.pointMap_additivity_holds EllipticTateModule.fg elRed EllipticTateModule.kernelBound_places_statement_holds (EllipticTateModule.deg EllipticTateModule.pointMap_additivity_holds EllipticTateModule.loc elRed)
+theorem torsionBasisReduction_holds : T.TorsionBasisReduction := torsionBasisReduction_of localConditions_first_holds elRed ti
+theorem mon' : T.GeometricMonodromyStatement := mon EllipticTateModule.pointMap_additivity_holds localConditions_first_holds (nod EllipticTateModule.pointMap_additivity_holds ti) placeExtension_holds (dec placeExtension_holds) (inf placeExtension_holds (dec placeExtension_holds)) grp torsionBasisReduction_holds
+theorem yn2 : AuxiliaryCurveExistsWithLocalCurves := auxiliaryCurveExistsWithLocalCurves_of_moretBailly mb gi gi2 (twistedPlaneModelStrong_of EllipticTateModule.pointMap_additivity_holds ti placeExtension_holds (dec placeExtension_holds) torsionBasisReduction_holds mon' sep)
+end MoretBaillyTheory

@@ -1,0 +1,8 @@
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.GluingTransport
+import Gln.Functoriality.SmallRank.NumberFields.CMFields.ThirdPlaceRootOfUnity
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalCM.FiniteLocalRingPoints
+
+namespace LocalGlobalTorsion.T
+theorem gluing_holds₂ : Glue :=
+  RepresentationGluing.glue_of RepresentationGluing.covWDescR_holds RepresentationGluing.largeSplit_holds RepresentationGluing.thirdPlaceExists_holds
+end LocalGlobalTorsion.T

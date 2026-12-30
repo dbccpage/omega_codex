@@ -1,0 +1,21 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.HenselNormLifting.ReductionToClasses
+import Gln.AnabelianGeometry.Foundations.Curves.HenselNormLifting.ClassesFromPoints
+import Gln.AnabelianGeometry.Foundations.Curves.HenselNormLifting.LiftingSeparatingCase
+import Gln.AnabelianGeometry.Foundations.Curves.NormPolynomial.Main
+import Gln.AnabelianGeometry.Foundations.Curves.NormJacobian.Main
+import Gln.AnabelianGeometry.Foundations.Curves.HenselNormLifting.DivisorCount
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.EqualCharacteristic
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingChoices.Main
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingChoices.ResidueFieldChoices
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingChoices.LiftedChoices
+
+namespace PadicSections
+namespace G
+
+theorem class_lifting_equal_characteristic : PrincipalReductionClassLifting :=
+  classLifting_of_pointLifting (point_lifting_of_separating_count (liftingChoices_of_residue_of_base residueField_lifting_choices lifts_of_residueField_choices)
+    exists_integral_norm_polynomial norm_equations_jacobian_nondegenerate (divisor_eq_nsmul_sum_places_over F0_holds.2.1))
+
+end G
+end PadicSections

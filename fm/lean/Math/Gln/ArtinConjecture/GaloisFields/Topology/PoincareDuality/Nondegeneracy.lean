@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.DeRhamDuality.DualCycles
+import Gln.ArtinConjecture.GaloisFields.Topology.PoincareDuality.NondegeneracyReduction
+import Gln.ArtinConjecture.GaloisFields.Topology.PeriodExactness.Main
+import Gln.ArtinConjecture.GaloisFields.Topology.ConeHomotopy.DualPointwise
+import Gln.ArtinConjecture.GaloisFields.Topology.CapProduct.Surjectivity
+import Gln.ArtinConjecture.GaloisFields.Analysis.RelativeWhitneyForms.Main
+import Gln.ArtinConjecture.GaloisFields.Topology.PoincareDuality.Main
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.PolyhedralFanOnRays
+set_option autoImplicit false
+
+theorem ArtinGalois.CyclePoincareDualitySplit.nondeg_holds : ArtinGalois.CyclePoincareDualitySplit.Nondeg :=
+  ArtinGalois.PoincarePairingNondegeneracy.nondegJ_holds ArtinGalois.PoincarePairingNondegeneracy.perExact_holds ArtinGalois.PoincarePairingNondegeneracy.pointwiseHomotopyOperatorDual_holds
+    (ArtinGalois.Z4CPO.capOntoJ_holds (ArtinGalois.CombinatorialPoincareFromFan.combinatorialPoincareDualityOfFanRays_holds ArtinGalois.TFan.pFanRays_holds) ArtinGalois.Z4CPO.whitneyFormRelativeCocycle_holds)

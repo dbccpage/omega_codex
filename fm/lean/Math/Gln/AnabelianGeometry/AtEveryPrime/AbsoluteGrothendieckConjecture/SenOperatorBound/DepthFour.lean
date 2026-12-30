@@ -1,0 +1,30 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorBound.DepthFour
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.Cusps.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.Cusps.SurfaceRelation
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.LongDifferences
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.PrimitiveElements.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.DepthFourReduction
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.Symmetry.LeftEigenvectors
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenOperatorBound.Symmetry.Main
+
+
+namespace AbsoluteGrothendieck.SenOperatorTraceBound
+variable (p : ℕ) [Fact p.Prime]
+
+theorem vertexRelation_holds₂_atEveryPrime : RelationStatementAtEveryPrime p := SenBoundCusps.vertexRelation_holds₃_atEveryPrime p
+
+theorem cuspLogarithm_holds_atEveryPrime : CuspPropertyAtEveryPrime p := SenBoundCusps.cuspLogarithm_holds₃_atEveryPrime p
+
+theorem existsPrimitiveLevel_holds_atEveryPrime : PrimitivityStatementAtEveryPrime p := Pr.existsPrimitiveLevel_holds₂_atEveryPrime p
+
+theorem covectorEigenform₂AtEveryPrime : CovectorEigenformAtEveryPrime p := SymmetryWeightVectors.covectorEigenform_holds_atEveryPrime p
+
+theorem kummerSymbolOnInertiaFixedField_holds_atEveryPrime : InertiaSubgroupPropertyAtEveryPrime p := SymmetryWeightVectors.symmetry_statement_holds_atEveryPrime p
+
+theorem descentToClosedGroup_holds_atEveryPrime : FinalStepAtEveryPrime p := LongDifferences.descentToClosedGroup_holds₃_atEveryPrime p
+
+theorem depthFourStatement_of_senOperatorBoundFirst_atEveryPrime (hS : SenOperatorBoundFirstAtEveryPrime p) : DepthFourStatementAtEveryPrime p :=
+  St.st_d4_of_atEveryPrime p (polynomialFunctionsSpan_holds p) (covectorEigenform₂AtEveryPrime p) (derivationOnGradedPieces_holds p) (fallingFactorialRaisesLength₂ p) (lengthFourPart_holds p) (innerNilpotentAlgebraStep_holds₂ p) (vertexRelation_holds₂_atEveryPrime p)
+    (cuspLogarithm_holds_atEveryPrime p) (existsPrimitiveLevel_holds_atEveryPrime p) (kummerSymbolOnInertiaFixedField_holds_atEveryPrime p) (descentToClosedGroup_holds_atEveryPrime p) hS
+
+end AbsoluteGrothendieck.SenOperatorTraceBound

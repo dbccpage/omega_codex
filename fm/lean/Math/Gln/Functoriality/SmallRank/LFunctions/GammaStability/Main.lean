@@ -1,0 +1,7 @@
+import Gln.Functoriality.SmallRank.LFunctions.GammaStability.LargeConductor
+import Gln.Functoriality.SmallRank.LFunctions.GammaStability.UnramifiedPrincipalSeries
+import Gln.Functoriality.SmallRank.LFunctions.GammaFactors.Main
+import Gln.Functoriality.SmallRank.PadicGroups.TameDivisionAlgebra.Main
+namespace BaseChangeAndInduction
+theorem stab : UniformPairGammaStability := uniformPairGammaStability_of_levelBounded st1 divLoc
+end BaseChangeAndInduction

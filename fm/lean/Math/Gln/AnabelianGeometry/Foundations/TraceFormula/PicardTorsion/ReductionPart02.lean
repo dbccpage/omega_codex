@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.TraceFormula.PicardTorsion.ReductionPart01
+import Gln.AnabelianGeometry.Foundations.Curves.CommutatorPairing.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantExtension.CocycleDescent
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantExtension.OpenStabilizer
+
+namespace PadicSections
+namespace G
+namespace TraceFormulaOfKummerIdentity
+
+open FrobeniusTraceConstantExtension
+
+theorem traceFormulaModPrimePower_of_kummerElementIdentity (h5 : ConstantPlacesFixed → KummerElementValuation) : FrobeniusTraceFormula.TraceFormulaModPrimePower :=
+  TraceFormulaReduction.traceFormulaModPrimePower_of_hilbertNinety_kummer t3_holds (fun h => hilbertNinetyTrivialization_of_constantPlacesFixed h placeStabilizerIsOpen_holds) h5
+
+end TraceFormulaOfKummerIdentity
+end G
+end PadicSections

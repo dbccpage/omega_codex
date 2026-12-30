@@ -1,0 +1,20 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Statements.FrobeniusCorrespondence.Clauses
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceEvaluation.AlmostAllPlaces
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceEvaluation.OnePair
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceEvaluation.RootsOfUnitySurjective
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceEvaluation.FixedEvaluation
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceEvaluation.Part01
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceEvaluation.Part02
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceEvaluation.Divisibility
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FrobeniusCorrespondenceEvaluation.Part03
+
+namespace PadicSections
+namespace G
+
+theorem kummerCharacterIdentity_holds : PadicSections.G.KummerCharacterIdentity :=
+  kummerCharacterIdentity_of_steps cLStarA1_holds cLStarA2_holds cLStarB1_holds cLStarB2_holds
+    (cLStarC_of (cLStarC1_of cLStarA2_holds rootsFieldUnitsOrderDvdAtFrobenius_holds kummerValueAtFrobenius_holds))
+
+end G
+end PadicSections

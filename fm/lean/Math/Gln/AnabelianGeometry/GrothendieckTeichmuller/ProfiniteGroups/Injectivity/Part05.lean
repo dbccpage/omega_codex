@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.ProfiniteGroups.Injectivity.Part09
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.ProfiniteGroups.Injectivity.Part10
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.ProfiniteGroups.Injectivity.Part11
+
+namespace PadicSections.GrothendieckTeichmullerTheory
+
+theorem TowerInjectivity.hs_holds : TowerInjectivity.HS := CuspLoopStars.hs_of CuspLoopStars.cuspLoopStars_STg_holds CuspLoopStars.cuspLoopStar_holds CuspLoopStars.sq_holds
+
+end PadicSections.GrothendieckTeichmullerTheory

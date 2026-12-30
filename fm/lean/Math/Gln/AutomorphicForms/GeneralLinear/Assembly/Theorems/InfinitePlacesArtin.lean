@@ -1,0 +1,21 @@
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Exponents
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Shifts
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Chebotarev
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.UnitarySatakeParameter
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.EulerFactorTraces
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.DeterminantTwist
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Weight
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Lift
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Parameter
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Unitarisation
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.LyingOver
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Irreducibility
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Frobenius
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Factorisation
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.DirichletCharacters
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.Rigidity
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.UnitaryPowers
+import Gln.AutomorphicForms.GeneralLinear.Assembly.Artin.AllFields
+
+theorem GeneralLinearForms.LanglandsGroupStatements.endInf : GeneralLinearForms.LanglandsGroupStatements.EndInf :=
+  open GeneralLinearForms.LanglandsGroupStatements in infinite_places_conclusion_of_steps s_ex s_sh s_cheb rationalCharacterImplication_holds numberFieldCharacterImplication_holds s_name s_wt liftsAtInfinityImplication_holds artinAlmostEverywhereImplication_holds unitarization_by_averaging s_abs s_irr s_fr s_fac dirichletCharacterStep_holds s_rig s_cross artinEverywhereOfWeakTransfers_holds

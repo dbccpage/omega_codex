@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.DicksonQuotientCurve.GoodReductionOfGenus
+import Gln.AnabelianGeometry.Foundations.Curves.DicksonQuotientCurve.DegreeTwo
+import Gln.AnabelianGeometry.Foundations.Curves.DicksonQuotientCurve.Genus
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem dicksonGoodReduction_holds : QuotientCurveGoodReduction :=
+  dicksonGoodReduction_of_degree_of_genus dicksonCurveDegreeTwo_holds dicksonCurveGenusTen_holds
+
+end G
+end PadicSections

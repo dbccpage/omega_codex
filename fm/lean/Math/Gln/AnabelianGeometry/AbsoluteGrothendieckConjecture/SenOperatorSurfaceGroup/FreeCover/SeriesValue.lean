@@ -1,0 +1,64 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorSurfaceGroup.FreeCover.SenMatrixRows
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorSurfaceGroup.FreeCover.PulledBackRowsBasis
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorSurfaceGroup.FreeCover.AnnihilatorTraceMatrix
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorSurfaceGroup.Weights.WeightsExistence
+
+namespace AbsoluteGrothendieck.SenOperatorClosedSurface.FreeCoverTraces
+
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.PadicPeriodAnalysis.BoundedMatrices AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Arch AbsoluteGrothendieck.SenOperatorRankOne.Stmt AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights
+  AbsoluteGrothendieck.FreeProPHodgeTateWeights.B AbsoluteGrothendieck.FreeProPHodgeTateWeights.D AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.ScaledProcyclicMoments AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.SenOperatorFreeProP.SenMatrix AbsoluteGrothendieck.SenOperatorClosedSurface Polynomial Matrix
+
+noncomputable section
+
+variable (p : ℕ) [Fact p.Prime]
+
+theorem seriesValueWeightSum_of_descent_of_columnIdentity (hZR : CrossedHomRelationDescent p) (hCol : Col_Cut p) : SeriesValueWeightSum p := by
+  classical
+  intro H0 F _ _ _ _ _ _ ρ hG Ph _ _ _ _ _ _ g gen pr ρt e V d gt H a U n Th hUp ψ hlc hψn
+  have hL := hUp.1
+  have hVo : IsOpen (V : Set F) := hUp.2.1
+  have hF := hUp.2.2.1
+  have hpr : Continuous pr := hL.2.2.1
+  have hsurj : Function.Surjective pr := hL.2.2.2.1
+  have hker : ∀ v : Ph, pr v = 1 ↔ v ∈ AbsoluteGrothendieck.DepthThreeHigherOrderDivision.surfaceRelatorClosure gen := hL.2.2.2.2.2.1
+  have hcomm : ∀ (σ : H0) (v : Ph), pr (ρt σ v) = ρ σ (pr v) := hL.2.2.2.2.2.2.2.1
+  have hψ : IsPPowerOrderChar p V ψ := ⟨hlc, n, hψn⟩
+  have hVto : IsOpen ((V.comap pr : Subgroup Ph) : Set Ph) := hVo.preimage hpr
+  obtain ⟨Hz, hHzo, hyp181, hKt, hu, hrow⟩ :=
+    senMatrix_rows_freeCover p ρ hG.1 Ph g gen pr ρt e V d gt H a U n Th hUp ψ hlc hψn
+  have hKV : PreservesSubgroupChar p ρ Hz V ψ := preservesSubgroupChar_of_comap ρ ρt pr hsurj hcomm V ψ Hz hKt
+  obtain ⟨m, ks, hW⟩ := AbsoluteGrothendieck.SenOperatorClosedSurface.CohomologyWeightsExistence.exists_hasCohomologyWeights_of_preservesSubgroupChar p H0 F ρ hG V hVo ψ hψ ⟨Hz, hHzo, hyp181, hKV⟩
+  refine ⟨m, ks, hW, fun f hf0 hf1 => ?_⟩
+  obtain ⟨HW, hHWo, hyp178, hKW, φ, hφZ, hind, hspan, htw⟩ := hW
+  obtain ⟨my, y, hTy, hann⟩ := hCol H0 F ρ hG Ph g gen pr ρt e V d gt H a U n Th hUp ψ hlc hψn
+  have hZRc := hZR F Ph pr (AbsoluteGrothendieck.DepthThreeHigherOrderDivision.surfaceRelatorClosure gen) hpr hsurj hker V hVo ψ hψ
+  have hA1 := ((free_basis_exists_homs p) Ph (V.comap pr) d gt hVto hF).2.2 (ψ.comp (comapProjection pr V))
+    ⟨hlc.comp_continuous (comapProjection_continuous pr hpr V), n, fun v => hψn _⟩
+  have hpsi := locallyConstant_char_sub_one_mem_crossedHomSubmodule V ψ hlc
+  have hR : ∀ φ' ∈ crossedHomSubmodule p V ψ, ∀ r : V.comap pr, (r : Ph) ∈ AbsoluteGrothendieck.DepthThreeHigherOrderDivision.surfaceRelatorClosure gen →
+      (φ' ∘ comapProjection pr V) r = 0 := by
+    intro φ' hφ' r hr
+    have h1 : comapProjection pr V r = 1 := Subtype.ext ((hker r).2 hr)
+    simp only [Function.comp_apply, h1]
+    exact crossedHom_apply_one hφ'
+  have hann0 : ∀ φ' ∈ crossedHomSubmodule p V ψ, ∀ t, (fun j => φ' (comapProjection pr V (gt j))) ⬝ᵥ y t = 0 :=
+    fun φ' hφ' t => ((hann _ (hZRc.1 φ' hφ')).1 (hR φ' hφ')) t
+  have hw' : ∀ i, ∃ b : ℂ_[p], (fun j => φ i (comapProjection pr V (gt j))) ᵥ*
+        Matrix.of (senMatrixAt p (sharpRootEpsilonSubOne p hG.1 n) (fun k => (ψ (comapProjection pr V (gt k)) : ℂ_[p]) - 1) Th) =
+      ((ks i : ℤ) : ℂ_[p]) • (fun j => φ i (comapProjection pr V (gt j))) +
+        b • (fun j => (ψ (comapProjection pr V (gt j)) : ℂ_[p]) - 1) := by
+    intro i
+    exact hrow (φ i ∘ comapProjection pr V) (hZRc.1 _ (hφZ i)) (ks i) HW hHWo (fun σ hσ => by
+      rw [twistedEquivarianceDefect_comp_comapProjection ρ ρt pr hcomm V σ (ks i) (φ i)]
+      exact coboundary_comp_comapProjection_mem pr V ψ (htw σ hσ i))
+  choose b hb using hw'
+  exact cusp_mat _ y hTy (fun i j => φ i (comapProjection pr V (gt j)))
+    (fun j => (ψ (comapProjection pr V (gt j)) : ℂ_[p]) - 1) (fun i => ((ks i : ℤ) : ℂ_[p])) b
+    (fun i t => hann0 (φ i) (hφZ i) t) (fun t => hann0 _ hpsi t) hb hu
+    (pulledBackRows_independent pr hsurj V ψ gt φ hφZ hind hpsi hZRc.1 hA1)
+    (pulledBackRows_span_annihilator pr V ψ gt φ y hspan hA1 (fun φ' hφ' h => hZRc.2 φ' hφ' ((hann φ' hφ').2 h)))
+    f hf0 hf1
+
+end
+
+end AbsoluteGrothendieck.SenOperatorClosedSurface.FreeCoverTraces

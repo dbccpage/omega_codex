@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.GaussianMoments.LocalBoundFromMoments
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.GaussianMoments.DiaconisShahshahani
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.LocalMoments.Main
+import Gln.ArtinConjecture.GaloisFields.NumberFields.Places.NormCount
+namespace ArtinSoluble.X.A1
+
+theorem gaussianMoments_local_estimate : ArtinGalois.GaussianLocalMoments.LocalMomentBound := Herm.hLoc_of ArtinGalois.PW.placeNormCount_holds (ArtinGalois.GaussianLocalMoments.gaussianMomentsOfDerivatives_holds Mom.localMeanDerivativesVanish_holds)
+
+end ArtinSoluble.X.A1

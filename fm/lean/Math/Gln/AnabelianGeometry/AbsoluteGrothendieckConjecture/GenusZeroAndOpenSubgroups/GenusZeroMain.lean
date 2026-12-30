@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.GenusZeroAssembly
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusZeroAndOpenSubgroups.GenusZeroStructure.GenusZeroStructure
+namespace AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.TopG
+variable (p : ℕ) [Fact p.Prime]
+
+theorem genusZeroSupportStructure_holds : AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.GenusZeroSupportStructure p := AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.GenusZeroStructure.z0_main p
+
+theorem genusZeroWeightsZeroOne_holds : AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.GenusZeroStatement p := AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.TopA.genusZeroWeightsZeroOne_of_supportStructure p (genusZeroSupportStructure_holds p)
+
+end AbsoluteGrothendieck.GenusZeroAndOpenSubgroups.TopG

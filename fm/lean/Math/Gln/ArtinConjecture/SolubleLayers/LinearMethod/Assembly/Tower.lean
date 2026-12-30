@@ -1,0 +1,33 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.InducedAxis.FamilyStatements
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.ChainsOfForms.HidaFamiliesNormal
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Assembly.HidaTower
+import Gln.ArtinConjecture.SolubleLayers.Main.Hypotheses
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Hypotheses.CuspForms
+import Gln.ArtinConjecture.SolubleLayers.Core.Chain
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.PatchedFamilies.SliceStatements
+import Gln.ArtinConjecture.GaloisFields.Families.Approximants.Existence
+import Gln.ArtinConjecture.GaloisFields.Families.Approximants.Main
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CyclicBaseChange.SatakeConverse
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CyclicBaseChange.BaseChangeForm
+import Gln.ArtinConjecture.GaloisFields.Assembly.ZetaTower.TowerLemma
+import Gln.ArtinConjecture.GaloisFields.Families.HidaSlices.FiniteOrderDense
+import Gln.ArtinConjecture.GaloisFields.Families.HidaSlices.SlicePoints
+import Gln.ArtinConjecture.GaloisFields.Families.HidaSlices.SliceStep
+import Gln.ArtinConjecture.GaloisFields.Families.BaseChangeFamily.Existence
+import Gln.ArtinConjecture.GaloisFields.Families.CentralCharacters.Avatars
+import Gln.ArtinConjecture.GaloisFields.Families.HidaPoints.BaseField
+import Gln.ArtinConjecture.GaloisFields.Families.HidaPoints.BaseChange
+import Gln.ArtinConjecture.GaloisFields.Families.Slices.Joint
+import Gln.ArtinConjecture.GaloisFields.Families.HidaTowers.Joint
+import Gln.ArtinConjecture.GaloisFields.Families.HidaTowers.Zeta
+import Gln.ArtinConjecture.GaloisFields.Families.IwasawaAlgebras.FiniteOrderPointsCountable
+import Gln.ArtinConjecture.GaloisFields.FieldTheory.LimitFields.ConstantSequence
+import Gln.ArtinConjecture.GaloisFields.Families.BaseFamily.Existence
+import Gln.ArtinConjecture.GaloisFields.Families.BaseChangeFamily.CuspidalOpen
+import Gln.ArtinConjecture.GaloisFields.Families.Polarization.Families
+import Gln.ArtinConjecture.GaloisFields.Families.ToralPlaces.Torality
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 20000
+namespace ArtinSoluble
+end ArtinSoluble
+

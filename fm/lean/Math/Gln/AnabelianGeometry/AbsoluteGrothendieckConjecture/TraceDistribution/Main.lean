@@ -1,0 +1,27 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TraceDistribution.FromModuleStatements
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TraceDistribution.CrossedHomomorphisms.TraceBound
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TraceDistribution.CrossedHomomorphisms.LevelSubgroup
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TraceDistribution.CrossedHomomorphisms.IdentityCoefficient
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TraceDistribution.CrossedHomomorphisms.SurfaceSubgroupLift
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TraceDistribution.CrossedHomomorphisms.LinearPowerOfLift
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TraceDistribution.CrossedHomomorphisms.SurfaceSystem
+
+namespace AbsoluteGrothendieck.SecondMomentModules
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem traceBoundOfPresentation_holds : AbsoluteGrothendieck.SecondMomentModules.Mod.traceBoundOfPresentation p :=
+  AbsoluteGrothendieck.SecondMomentModules.Mod.ap_thm p (weightEndomorphism_existsUnique p) (conjugationEndomorphism_exists p) (AbsoluteGrothendieck.SecondMomentModules.Mod.levelSubgroupIsKernel_holds p)
+    (AbsoluteGrothendieck.SecondMomentModules.Mod.Sh_thm p (AbsoluteGrothendieck.SecondMomentModules.Mod.levelSubgroupIsKernel_holds p))
+
+theorem freeOpenSubgroupsTraceVanishing_holds : FreeOpenSubgroupsTraceVanishing p := freeOpenSubgroupsTraceVanishing_of_traceBound p (traceBoundOfPresentation_holds p)
+
+theorem proPTraceVanishing_of_modulePresentationSurfaceCase (hPSS : AbsoluteGrothendieck.SecondMomentModules.Mod.modulePresentationSurfaceCase p) : ProPTraceVanishing p := proPTraceVanishing_of_level_bound_of_surface p (traceBoundOfPresentation_holds p) hPSS
+
+theorem modulePresentationSurfaceCase_holds : AbsoluteGrothendieck.SecondMomentModules.Mod.modulePresentationSurfaceCase p :=
+  AbsoluteGrothendieck.SecondMomentModules.Mod.modulePresentationSurfaceCase_of_liftPrimePowLinear p (AbsoluteGrothendieck.SecondMomentModules.Mod.linearPowerOfLift_holds p) (AbsoluteGrothendieck.SecondMomentModules.Mod.surfaceCoordsBijOnKer_holds p)
+
+theorem proPTraceVanishing_holds : ProPTraceVanishing p := proPTraceVanishing_of_modulePresentationSurfaceCase p (modulePresentationSurfaceCase_holds p)
+
+end
+end AbsoluteGrothendieck.SecondMomentModules

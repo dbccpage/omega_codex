@@ -1,0 +1,21 @@
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalUnramified.RankTwoFactor
+import Gln.Functoriality.SmallRank.ClassFieldTheory.AdmissibleCharacters.UnramifiedExistence
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalUnramified.Gluing
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalUnramified.FontaineLaffailleClause
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalUnramified.Hypotheses
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.FontaineLaffailleQuotients.GradedDataUnramified
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalUnramified.ThirdPlace
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalUnramified.Statements
+import Gln.Functoriality.SmallRank.GaloisRepresentations.UnramifiedLiftingCM.LocalGlobalCompatibility
+import Gln.Functoriality.SmallRank.GaloisRepresentations.ResidualHypotheses.UnramifiedCase
+import Gln.Functoriality.SmallRank.GaloisRepresentations.ResidualHypotheses.ImageIrreducibility
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.Main
+
+namespace LocalGlobalTorsion.FinalU
+theorem rankTwoFactorUnramified_holds : T.RankTwoFactorUnramified := T.rankTwoFactorUnramified_of_galoisFamilyExists T.coefficient_extension_holds T.sep_holds₂ T.splitting_statement_holds T.surjectiveOfResidualTraceNe_holds₂
+  (T.galoisFamilyExistsUnramified_of_ext_of_cft_of_galW T.coefficient_extension_holds T.cft_holds UnitaryTraceFormula.Top.galW) (T.admExU_of_chr T.chebotarev_degree_one_places_holds) T.cft_holds
+theorem pieceU : T.PieceU := T.pieceU_of rankTwoFactorUnramified_holds (T.galoisFamilyExistsUnramified_of_ext_of_cft_of_galW T.coefficient_extension_holds T.cft_holds UnitaryTraceFormula.Top.galW) (T.admExU_of_chr T.chebotarev_degree_one_places_holds)
+  T.quoOf_holds (T.tWof_of_quoOf T.quoOf_holds) T.ihOf2_holds T.fLtU_holds T.fontaineLaffailleUntwistCover_holds T.localTwistCharacterCrystalline_holds T.galois_eigenvector_statement_holds T.galoisInertiaSeparatedBlocks_main Crystallinity.crW T.cft_holds
+theorem main2U : Main2U := T.main2U_of T.glueU_holds pieceU
+theorem th2U (hds : DegreeShiftingUniformUnramified) : DerivedPatching.U.WeightZeroLiftingTheorem := U.localGlobalCompatibility_of_degreeShifting main2U hds (ModularityOverCMFields.resOfU ModularityOverCMFields.imIrr)
+end LocalGlobalTorsion.FinalU

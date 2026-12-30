@@ -1,0 +1,8 @@
+import Gln.Functoriality.SmallRank.RealGroups.UnitaryDiscreteSeries.OscillatorDecay
+import Gln.Functoriality.SmallRank.RealGroups.UnitaryDiscreteSeries.EnvelopingAlgebraCoproduct
+import Gln.Functoriality.SmallRank.RealGroups.UnitaryDiscreteSeries.MatrixCoefficientDerivatives
+import Gln.Functoriality.SmallRank.RealGroups.UnitaryDiscreteSeries.HarishChandraModule
+import Gln.Functoriality.SmallRank.RealGroups.UnitaryDiscreteSeries.InductionStep
+namespace UnitaryWhittaker
+theorem existsGenericUnitaryRepLargeStep' : ExistsGenericUnitaryRepLargeStepTwoConst := existsGenericUnitaryRepLargeStep_of stVol stOsc stDual (stStep stVol coefficientDecayImprovement_holds stAdm) stTwist stMom
+end UnitaryWhittaker

@@ -1,0 +1,39 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RelativeHomology.EigenclassHypothesis
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeChains.Bump
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeChains.Covering
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeChains.LocalDegree
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeChains.Independence
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeChains.RelativeVanishing
+import Gln.ArtinConjecture.GaloisFields.Topology.SimplicialFans.OrderedSubdivision
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.SortingHomotopy.Main
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeChains.Scale
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeChains.Subdivision
+import Gln.ArtinConjecture.GaloisFields.Topology.SimplicialFans.TypedFanExistence
+import Gln.ArtinConjecture.GaloisFields.Topology.SimplicialFans.VertexMap
+import Gln.ArtinConjecture.GaloisFields.Lattices.ShortVectors.HadamardGeneralField
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeHomology.TriangulationMonotone
+import Gln.ArtinConjecture.GaloisFields.Assembly.FundamentalChain.SmallChain
+import Gln.ArtinConjecture.GaloisFields.Topology.FundamentalChain.OrbitCombinatoricsSupport
+import Gln.ArtinConjecture.GaloisFields.Topology.TruncationTriangulation.OrientationInvariance
+import Gln.ArtinConjecture.GaloisFields.Lattices.MahlerCriterion.CompactTruncation
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeHomology.RelativeCycle
+import Gln.ArtinConjecture.GaloisFields.MeasureTheory.FundamentalDomains.SlabUnfolding
+set_option autoImplicit false
+
+namespace ArtinGaloisProofs.v6_top
+open ArtinGalois.SmallRelativeCycleSubdivision
+
+theorem independence_and_labelledCapsHomologous (hK : ArtinGalois.TFan.PFanRays) : ArtinGalois.OneLevelIndependence.Indep ∧ ArtinGalois.TwistedCoverLabel.TwistedLabellingIndependence ∧ ArtinGalois.LabelledCapChange.LabelledCapsHomologous := by
+  have hT : FineFanForAllSetups := fineFanOfOrderedSubdivision_holds hK ordSub2_holds
+  have hR : RelZero6 := relZero6J_holds hT sorting_homotopy_holds vMap_holds subdivision_holds scale_holds bump_holds deg_holds
+  have hH : HomChgZ6 := homotopyChangeOfSubdivRelZero_holds hR
+  have hI : ArtinGalois.OneLevelIndependence.Indep := indep6J_holds hH ArtinGalois.HomologousChainsHadamardShortVectors.hadamardShortLatticeVectorsAtPoint_holds
+  have hS : ArtinGalois.FundamentalChainRealization.SmallFund := ArtinGalois.FundamentalChainRealization.smallFundJ_holds (ArtinGaloisProofs.RelativeDegree.geo_of_polyhedralFan hK)
+    ArtinGalois.FineFundamentalChainCap.orbitCombinatorics_support_holds ArtinGalois.SmallTriangulationOrientation.orientInv_holds ArtinGalois.FundamentalChainSplit.truncCpt_holds ArtinGalois.FundamentalChainSplit.relCycle_holds ArtinGalois.FundamentalChainSplit.unfold_holds
+  exact ⟨hI, cover6J_holds hI hH hS (smallCoverOfSubdivRelZero_holds hR), labelChangeOfSubdivHomotopy_holds hH ArtinGalois.HomologousChainsHadamardShortVectors.hadamardShortLatticeVectorsAtPoint_holds⟩
+
+end ArtinGaloisProofs.v6_top
+
+theorem ArtinGalois.SmallRelativeCycleSubdivision.relativeChainAssembly_holds : ArtinGalois.SmallRelativeCycleSubdivision.IndependenceOfFanRays := by
+  unfold ArtinGalois.SmallRelativeCycleSubdivision.IndependenceOfFanRays
+  exact ArtinGaloisProofs.v6_top.independence_and_labelledCapsHomologous

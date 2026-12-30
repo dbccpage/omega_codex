@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.InducedDeterminant.Conclusion
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.InducedDeterminant.CMField
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.InducedDeterminant.Weights
+set_option autoImplicit false
+noncomputable section
+
+theorem ArtinGalois.Fam.InducedDetHeckeCharacter.n_join_holds : ArtinGalois.Fam.InducedDetHeckeCharacter.N_join := by
+  unfold ArtinGalois.Fam.InducedDetHeckeCharacter.N_join
+  intro hT hL
+  exact ArtinGaloisProofs.InducedDetHeckeCharacter.join ArtinGaloisProofs.InducedDetHeckeCharacter.compositumIsCM_holds ArtinGaloisProofs.InducedDetHeckeCharacter.induced_det_continuous_unramified_holds ArtinGaloisProofs.InducedDetHeckeCharacter.det_induced_deRham_weights hT hL

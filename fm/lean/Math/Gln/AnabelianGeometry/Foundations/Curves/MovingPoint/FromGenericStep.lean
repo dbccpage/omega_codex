@@ -1,0 +1,39 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.FibreDifference.DivisiblePicard
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.FromGenericPoint
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Main
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Statement
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.AvoidingFiniteSetsStatement
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.PointwiseAndGeneric
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.PullbackRelation
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Degrees
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.FiniteTranslates
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.MovingLemma
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.PlaceBelow
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.AdditiveUnique
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.Existence
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.NormPrincipal
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.Norm
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.FiniteClasses
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.AvoidingFiniteSets
+import Gln.AnabelianGeometry.Foundations.Curves.ReducedDivisors.Statement02
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.ConstantPoints
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Evaluation
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Determinant
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.DeterminantReduction
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.DegreeZeroStatement
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorPullback.Degree
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.Main02
+import Gln.AnabelianGeometry.Foundations.Curves.MovingPoint.ConstantPoints02
+import Gln.AnabelianGeometry.Foundations.Curves.TaylorEvaluation.Main
+import Gln.AnabelianGeometry.Foundations.Curves.JetDeterminant.Main
+
+namespace PadicSections
+namespace G
+
+theorem sa_vBlock_of_gen (hG : MovingPointGenericAvoiding) : SaVBlockOut :=
+  sa_vTop_of hG sa_vSplAbs pullbackSumPrincipal_holds sa_vDet
+
+end G
+end PadicSections

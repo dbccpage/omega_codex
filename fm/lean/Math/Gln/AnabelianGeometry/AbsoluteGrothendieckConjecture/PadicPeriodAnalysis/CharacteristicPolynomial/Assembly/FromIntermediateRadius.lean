@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.CharacteristicPolynomial.Assembly.FromCoefficients
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicPeriodAnalysis.CharacteristicPolynomial.Coefficients.FromIntermediateRadius
+
+namespace AbsoluteGrothendieck.PadicPeriodAnalysis.CharacteristicPolynomial
+
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Stmt.Split
+
+theorem charPolyBoundTheorem_of_intermediatePolyradiusData (hmid : intermediatePolyradiusData) (hmix : radiusChangeSameOperator) : charPolyBoundTheorem :=
+  charPolyBoundTheorem_of_charpolyApprox (charpolyApproxCompatibleRadii_final hmid hmix)
+
+end AbsoluteGrothendieck.PadicPeriodAnalysis.CharacteristicPolynomial

@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.DivisorOfFunction
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.ZeroDivisorConstant
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.KummerRoots
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.FixedField
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.Automorphism
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.Main
+
+namespace PadicSections
+namespace G
+
+theorem kummerPicardMapExists_holds : KummerPicardMapExists :=
+  kummerPicardMapExists_of_parts functionHasUniqueDivisorDegZero_holds kummer_root_of_unramified_character geomFixedRootMemField_holds root_fixed_by_inertia_iff_dvd_divisor autInducesDivisorMap_holds constOfNoZerosNoPoles_holds
+
+end G
+end PadicSections

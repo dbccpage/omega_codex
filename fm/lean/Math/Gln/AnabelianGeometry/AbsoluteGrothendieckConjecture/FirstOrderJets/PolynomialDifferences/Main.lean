@@ -1,0 +1,26 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenOperatorOnFunctions.Assembly.Part01
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FirstOrderJets.PolynomialDifferences.MagnusCoordinates
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FirstOrderJets.PolynomialDifferences.Norm.Finiteness
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FirstOrderJets.PolynomialDifferences.Frame.Existence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FirstOrderJets.PolynomialDifferences.Frame.GaloisStability
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FirstOrderJets.PolynomialDifferences.Polynomial.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FirstOrderJets.PolynomialDifferences.Integration.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FirstOrderJets.PolynomialDifferences.Leibniz.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.FirstOrderJets.PolynomialDifferences.Invariance
+namespace AbsoluteGrothendieck.FirstOrderJetsCompleteCurves.U
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenOperatorRankOne.Arch AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SenOperatorDepthTwo AbsoluteGrothendieck.SenOperatorDepthTwo.Top AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.MagnusFoxCusps
+  AbsoluteGrothendieck.MagnusFoxCusps.Top AbsoluteGrothendieck.TruncatedMagnusSeries AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenOperatorOnFunctions Filter Topology
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem completedGroupAlgebraCoordinates_holds : CompletedGroupAlgebraCoordinates p := cosetMagnusCoordinate_of p (MagnusCoordinates.magnusExpansion_holds₂ p) (SenOperatorExistence.representingMatricesExist_holds p)
+theorem poly_difference_finite_dim : PolyDifferenceFiniteDim p := polyDifferenceFiniteDim_of_senOperator p (completedGroupAlgebraCoordinates_holds p) (FiniteFunctionAlgebra.senOperatorEquivariance_holds p) (SenOperatorExistence.ext_main p)
+theorem frameExists_holds : FrameExists p := frame_of p (SenOperatorExistence.ext_main p) (Top.weightVectorIsEigenvector_holds p) (poly_difference_finite_dim p) (MagnusCoordinates.magnusExpansion_holds₂ p)
+theorem bidegreeSpanBasicFacts_holds : BidegreeSpanBasicFacts p := bidegreeSpanBasicFacts_of_frameExists p (frameExists_holds p)
+theorem galois_stableUnderOpenSubgroup_holds : GaloisActionStep p := frame_gal_of p (frameExists_holds p)
+theorem freeOnDifferentials_holds : FreeOnDifferentials p := int_of p (MagnusCoordinates.magnusExpansion_holds₂ p) (bidegreeSpanBasicFacts_holds p)
+theorem directionalLeibnizRule_holds : DirectionalLeibnizRule p := directional_leibniz_rule_of p (SenOperatorExistence.ext_main p) (Top.senFunctions_innerNilpotentAlgebraStep_holds p) (Top.weightVectorIsEigenvector_holds p) (FiniteFunctionAlgebra.senOperatorEquivariance_holds p)
+  (poly_difference_finite_dim p) (frameExists_holds p) (bidegreeSpanBasicFacts_holds p)
+theorem killsQuotientFunctions_holds : InvarianceStep p := tgt_inv_of p (poly_difference_finite_dim p) (Top.weightVectorIsEigenvector_holds p)
+end
+end AbsoluteGrothendieck.FirstOrderJetsCompleteCurves.U

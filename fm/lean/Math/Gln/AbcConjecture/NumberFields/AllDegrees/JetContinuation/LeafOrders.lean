@@ -1,0 +1,19 @@
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Orders.LeafOffSecondIndex
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Orders.IntegerRowsAgree
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Orders.StandardLevelsOffSecond
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Orders.LeafLevelsCommute
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Orders.LeafSumInvariance
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Orders.LeafFine
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Orders.StandardLeavesOffSecond
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Orders.LeafOrdersOfStandard
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Rule.TorusLevelRenaming
+import Gln.AbcConjecture.NumberFields.AllDegrees.JetContinuation.Rule.HyperplaneModule
+
+namespace AbcNumberFields.DegreeFree.Continued
+open AbcNumberFields.DegreeFree
+
+theorem leafOrders : LeafOrders :=
+  leafOrders_of_off integerRowsAgree standardLevelsOffOf leafLevelsCommute leafSumKeeps leafFine standardLeavesOffOf
+    leafOrdersOfStandardOff torusLevelMove hypZeta
+
+end AbcNumberFields.DegreeFree.Continued

@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.GoodReduction.KummerFromHurwitz
+import Gln.AnabelianGeometry.Foundations.Curves.KummerHurwitz.Main
+
+namespace PadicSections
+namespace G
+
+theorem kummerReductionStep_holds : KummerStepGoodReduction := kummerReductionStep_of_hurwitz kummerCoverHurwitzFormula_holds
+
+theorem unramifiedTowerHasGoodReduction_holds : UnramifiedLTowerHasGoodReduction := towerGoodReduction_of_kummerHurwitz kummerCoverHurwitzFormula_holds
+
+end G
+end PadicSections

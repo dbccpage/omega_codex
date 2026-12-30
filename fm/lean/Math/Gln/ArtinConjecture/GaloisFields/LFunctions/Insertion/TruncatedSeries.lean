@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Insertion.TruncatedSeriesBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.MeanValues.BasicEstimates
+set_option autoImplicit false
+
+theorem ArtinGalois.AuxiliaryFactorMean.legCutAsLineIntegral_holds : ArtinGalois.AuxiliaryFactorMean.LegCutAsLineIntegral := ArtinGaloisProofs.LegCutIntegral.main ArtinGalois.MeanValueTheory.basicEstimates_holds

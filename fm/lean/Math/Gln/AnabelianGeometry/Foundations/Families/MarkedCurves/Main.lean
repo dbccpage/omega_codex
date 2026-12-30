@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Families.MarkedCurves.FromLifts
+import Gln.AnabelianGeometry.Foundations.Families.MarkedCurves.LiftExists
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Markings.Main
+
+namespace PadicSections
+namespace G
+namespace FamCut
+
+theorem curveFamilyWithTransportsExists_of_decompositionActs (hL : FrobeniusDatumAction.DecompositionActsOnCurve) : CurveFamilyWithTransportsExists :=
+  CurveFamilyAssembly.curve_family_of_action_lift_marking hL DecompositionLiftClosed.towerAutomorphismLift_holds FrobeniusDatumAction.cuspClassesInvariant_holds
+
+end FamCut
+end G
+end PadicSections

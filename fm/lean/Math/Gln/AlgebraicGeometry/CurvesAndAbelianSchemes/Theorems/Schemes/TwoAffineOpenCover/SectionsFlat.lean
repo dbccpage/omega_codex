@@ -1,0 +1,40 @@
+import Mathlib
+import Gln.AlgebraicGeometry.CurvesAndAbelianSchemes.Definitions.CechCohomology.TwoAffineOpenCover
+import Gln.AlgebraicGeometry.CurvesAndAbelianSchemes.Proofs.OpenCommand
+section
+namespace FermatProofs.S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_flat_sections_of_flat
+
+set_option autoImplicit false
+
+universe u
+
+open CategoryTheory AlgebraicGeometry
+
+theorem solution
+    {R : Type u} [CommRing R] {X : Scheme.{u}} (c : X ⟶ Spec (CommRingCat.of R)) [Flat c]
+    (U : X.Opens) (hU : IsAffineOpen U) :
+    letI := Scheme.TwoAffineOpenCover.algebraOfHom c U
+    Module.Flat R Γ(X, U) := by
+  letI := Scheme.TwoAffineOpenCover.algebraOfHom c U
+  have h1 : (c.appLE ⊤ U le_top).hom.Flat :=
+    HasRingHomProperty.appLE @Flat c inferInstance ⟨⊤, isAffineOpen_top _⟩ ⟨U, hU⟩ le_top
+  have hb : ((Scheme.ΓSpecIso (CommRingCat.of R)).inv.hom).Flat :=
+    RingHom.Flat.of_bijective (Scheme.ΓSpecIso (CommRingCat.of R)).symm.commRingCatIsoToRingEquiv.bijective
+  have h2 : ((Scheme.ΓSpecIso (CommRingCat.of R)).inv ≫ c.appLE ⊤ U le_top).hom.Flat := by
+    rw [CommRingCat.hom_comp]
+    exact RingHom.Flat.comp hb h1
+  exact RingHom.flat_algebraMap_iff.mp h2
+end S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_flat_sections_of_flat
+end FermatProofs
+end
+section
+
+universe u
+
+open CategoryTheory AlgebraicGeometry
+theorem AlgebraicGeometry.Scheme.TwoAffineOpenCover.flat_sections_of_flat
+    {R : Type u} [CommRing R] {X : Scheme.{u}} (c : X ⟶ Spec (CommRingCat.of R)) [Flat c]
+    (U : X.Opens) (hU : IsAffineOpen U) :
+    letI := Scheme.TwoAffineOpenCover.algebraOfHom c U
+    Module.Flat R Γ(X, U) := by p2m_exact_reverting @_root_.FermatProofs.S_AlgebraicGeometry_Scheme_TwoAffineOpenCover_flat_sections_of_flat.solution
+end

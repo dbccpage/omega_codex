@@ -1,0 +1,73 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ConstantClasses.PlaneSpectralNorm.GaussVariablesTower
+import Gln.ForMathlib.Compatibility.MemLp
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ConstantClasses.StepStatements
+
+namespace AbsoluteGrothendieck.ConstantClassPlane.Norm
+open AbsoluteGrothendieck.L0 AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.GaussFields.HyodoTheorem MvPolynomial
+noncomputable section
+
+variable {p : ℕ} [Fact p.Prime] {X : Ctx p} {M : Mod X} {z : Pt M} (s : Src z)
+
+def baseGaussField : Subfield s.G.CC := initialGaussSubfield s.G
+
+theorem mem_baseGaussField_of_mem_constants {c : s.G.CC} (hc : c ∈ s.G.C') : c ∈ baseGaussField s :=
+  Subfield.subset_closure (Or.inl hc)
+
+theorem gaussVariable_mem_baseGaussField (j : Fin (M.d + 1)) : s.G.θ (Fin.castAdd M.e j) ∈ baseGaussField s :=
+  Subfield.subset_closure (Or.inr ⟨j, rfl⟩)
+
+theorem mem_baseGaussField_of_mem_leafConstants {c : s.G.CC} (hc : c ∈ s.S.C) : c ∈ baseGaussField s := by
+  apply mem_baseGaussField_of_mem_constants
+  obtain ⟨x, rfl⟩ := (s.O.memIffMemRangeEmbedding c).1 hc
+  rw [s.io_eq]
+  exact (s.G.memIffMemRangeEmbedding _).2 ⟨x, rfl⟩
+
+theorem vr_mem_baseField : s.S.vr ∈ baseGaussField s := mem_baseGaussField_of_mem_leafConstants s (s.S.K'_le_C s.S.varrho_mem)
+
+theorem vr_mem_baseGaussField (l : Fin s.S.e) : s.S.vr' l ∈ baseGaussField s := mem_baseGaussField_of_mem_leafConstants s (s.S.K'_le_C (s.S.vr'_mem l))
+
+theorem ta_mem_baseGaussField (j : Fin (s.S.d + 1)) : s.S.ta j ∈ baseGaussField s := by
+  have e : j = Fin.cast (congrArg (· + 1) s.O.hd).symm (Fin.cast (congrArg (· + 1) s.O.hd) j) := by
+    ext; simp
+  rw [e, s.ta_eq]
+  exact div_mem (gaussVariable_mem_baseGaussField s _) (gaussVariable_mem_baseGaussField s _)
+
+theorem natCast_mem_baseGaussField (k : ℕ) : (k : s.G.CC) ∈ baseGaussField s := natCast_mem _ k
+
+theorem baseGaussField_le_gaussField : baseGaussField s ≤ s.G.FF := by
+  intro x hx
+  have h : x ∈ Subfield.closure ((s.G.C' : Set s.G.CC) ∪ Set.range s.G.θ) := by
+    refine (Subfield.closure_mono ?_) hx
+    rintro y (hy | ⟨j, rfl⟩)
+    · exact Or.inl hy
+    · exact Or.inr ⟨_, rfl⟩
+  have : x ∈ (s.G.FF : Set s.G.CC) := by rw [s.G.FF_eq]; exact subset_closure h
+  exact this
+
+theorem baseGaussField_le_leafField : baseGaussField s ≤ s.S.F' := s.hF ▸ baseGaussField_le_gaussField s
+
+theorem norm_eval_transverse_eq_mvGaussNorm (P : MvPolynomial (Fin s.S.e) s.G.CC) (hP : ∀ I, P.coeff I ∈ baseGaussField s) :
+    ‖MvPolynomial.eval (fun l : Fin s.S.e => s.G.θ (Fin.natAdd (M.d + 1) (Fin.cast s.O.he l))) P‖ =
+      mvGaussNorm P := by
+  classical
+  set e : Fin s.S.e ≃ Fin M.e := finCongr s.O.he
+  have he : ∀ l, Fin.cast s.O.he l = e l := fun l => rfl
+  have hinj : Function.Injective e := e.injective
+  have hev : MvPolynomial.eval (fun l : Fin s.S.e => s.G.θ (Fin.natAdd (M.d + 1) (Fin.cast s.O.he l))) P =
+      MvPolynomial.eval (fun l : Fin M.e => s.G.θ (Fin.natAdd (M.d + 1) l)) (rename e P) := by
+    rw [eval_rename]; rfl
+  have hco : ∀ m, (rename e P).coeff m = P.coeff (Finsupp.mapDomain e.symm m) := by
+    intro m
+    have : m = Finsupp.mapDomain e (Finsupp.mapDomain e.symm m) := by
+      rw [← Finsupp.mapDomain_comp, Equiv.self_comp_symm, Finsupp.mapDomain_id]
+    conv_lhs => rw [this]
+    exact coeff_rename_mapDomain _ hinj _ _
+  rw [hev, norm_eval_lastGaussVariables_eq_mvGaussNorm s.G (rename e P) (fun I => by rw [hco]; exact hP _)]
+  apply le_antisymm
+  · exact mvGaussNorm_le (mvGaussNorm_nonneg _) fun m => by (first | (unfold MvPolynomial.coeff at *; (rw [hco])) | ((repeat rewrite [← MvPolynomial.coeff]); (rw [hco])) | ((first | rewrite [hco] | (unfold MvPolynomial.coeff; rewrite [hco]) | ((repeat rewrite [← MvPolynomial.coeff]); rewrite [hco]) | (have hh_ := hco; unfold MvPolynomial.coeff at hh_; (try unfold MvPolynomial.coeff); rewrite [hh_]; clear hh_) | (have hh_ := @hco; unfold MvPolynomial.coeff at hh_; (try unfold MvPolynomial.coeff); rewrite [hh_]; clear hh_) | erw [hco] | simp only [hco] | skip); (try with_reducible rfl))); exact norm_coeff_le_mvGaussNorm _ _
+  · refine mvGaussNorm_le (mvGaussNorm_nonneg _) fun m => ?_
+    rw [← coeff_rename_mapDomain _ hinj]
+    exact norm_coeff_le_mvGaussNorm _ _
+
+end
+end AbsoluteGrothendieck.ConstantClassPlane.Norm

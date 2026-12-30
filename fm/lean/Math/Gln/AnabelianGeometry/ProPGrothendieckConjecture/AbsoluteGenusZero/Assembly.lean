@@ -1,0 +1,64 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.FreeSubgroupKernel
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.FreeBasis
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.ContinuityOfReductions
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.StandardCusps.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.LayerVanishing.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CharacterTransfer.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Layers.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.LayerTower.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.TowerLemmas
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Uniqueness
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Homomorphisms
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CuspConjugation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.InfinitelyDivisibleElements.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.TranscendentalPowers.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.SemilinearExtension
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.RationalFunctionGenerator.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.DivisibleElements.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.PadicRootEstimates.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.GenusZeroRational
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.ChangeOfConstants
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.PowerLemma
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.PowerCorollary
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.RootExponent
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CuspCoordinates.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CrossRatioAction.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.KummerCharacters.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.TopLayerCoordinates.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.SmallAdditiveMap
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.LayerExistence.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.TrivialCentre
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.ConjugationByMap
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Rigidity.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.NormalisedCoordinate.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CrossRatioAwayFromOne
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.OpenImage.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.ThreeCusps.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.ClassPreservingMaps
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.InnerCorrection.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Descent.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.MarkedGroupProP
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.ConstantExtensionStabilizers.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.LargerConstantsAction.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.OpenSubgroupFixedField.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.MarkedLine.Main
+
+noncomputable section
+namespace ProPGrothendieck.AbsoluteGenusZero
+theorem layersGenusZero_holds : LayersGenusZero := layersGenusZero_of_layer_lemmas l0_holds (l1_of fp_holds freeBasisChange_holds) (l2_of fs_holds (l1_of fp_holds freeBasisChange_holds))
+theorem zl_of_bm (bm : MotiveConstantFieldExtension) : GenusZeroOfWildRigidity :=
+  have ly := layersGenusZero_holds
+  have tl := layerTowerIntersection_of_layersGenusZero ly tj_holds₂
+  have em := em_of ly tl
+  have xa := xa_of ly metabelianQuotients_holds₄
+  have xe := coordinateAutomorphismExtension_of_layersGenusZero ly a0_holds
+  have da := cuspCoordinatesDescent_of ly tr_holds
+  have tp := crossRatioTransport_of_layersGenusZero ly ex_holds sa_holds
+  genusZeroOfWildRigidity_of (cuspidalActionExists_of_layersGenusZero ly) f0_holds (at_of ly metabelianQuotients_holds₄ g0_holds (a1_of ly a0_holds) (a2_of ly a0_holds))
+    (normalisedCoordinate_of_rigidity ly (scalarTrivialFirstOrder_of_layersGenusZero ly) wd_holds ex_holds xa (surfaceZariskiDensity_of_layersGenusZero ly xa xe) (rigidity_of_motiveConstantFieldExtension ly rootsMovedByInertia_holds xa (cappedLevelCompleteCurve_of a0_holds) bm (localGroupMapsToExtension_of_embedding em))) da (g4_of ly da tp (equalityFromRootsOfUnity_of_crossRatios ly cx_holds₂ da tp))
+    (lf_of ly (up_of ly tl) ex_holds xa xe) (coordinateSystemDescent_of_embeddingInActions ly tl ex_holds em xa)
+theorem curveAtPlaceOfCurve_holds : CurveAtPlaceOfCurve := curveAtPlaceOfCurve_of_constant_extension markedGroupConstantExtension_holds
+theorem inertiaUnion_holds : GeometricExtensionMotivicLayers := motivicLayers_of_markedGroupProP markedGroupProP_holds
+theorem genusZeroExamplesExist_holds : GenusZeroExamplesExist := genusZeroExamplesExist_of puncturedLineExample_holds curveAtPlaceOfCurve_holds inertiaUnion_holds
+theorem curveGroupsExist_holds (p : ℕ) [Fact p.Prime] : CurveGroupsExist p := curveGroupsExist_of puncturedLineExample_holds p
+end ProPGrothendieck.AbsoluteGenusZero

@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.OrdinaryPart.Main
+set_option autoImplicit false
+namespace ArtinGalois.ParahoricJacquetModule
+theorem ordinaryLineOfNonvanishing_holds : OrdinaryLineOfNonvanishing := f42_holds
+end ArtinGalois.ParahoricJacquetModule

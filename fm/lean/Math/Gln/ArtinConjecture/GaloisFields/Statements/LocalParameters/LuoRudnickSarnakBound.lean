@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalMeans.LocalValues
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphicHeckeAnalysis.LuoRudnickSarnakRootBound
+def RootBdN : Prop := ArtinGalois.PW.MSd → ArtinGalois.AutomorphicHeckeAnalysis.FamilyMeanLocalValue.RootBd
+end ArtinGalois.AutomorphicHeckeAnalysis.LuoRudnickSarnakRootBound

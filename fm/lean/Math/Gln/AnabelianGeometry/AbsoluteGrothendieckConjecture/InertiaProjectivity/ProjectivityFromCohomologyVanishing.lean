@@ -1,0 +1,26 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.FixedFieldValuation.Discreteness
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.FixedFieldValuation.ResidueRootsOfUnity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.FixedFieldValuation.PthRootNearOne
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.KummerNorms.UnitsAreNorms
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.KummerNorms.NormSymmetry
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.Hilbert90.Dedekind
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.Hilbert90.NormSurjective
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.EmbeddingProblems.Projectivity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.SurfaceGroupLift.RelationCommutatorFilling
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.SurfaceGroupLift.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.SectionConsequences.Section
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.SectionConsequences.Independence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.SectionConsequences.ClosedCase
+
+namespace AbsoluteGrothendieck.InertiaProjectiveLifting
+variable (p : ℕ) [Fact p.Prime]
+
+theorem normSurjectiveIndexP_holds : NormOrNormalizerProperty p := Hilbert90₂.normSurjectiveIndexP_of_residue_and_root p (Disc.residueRepresentativesPDivisible_holds p) (Disc.pth_root_near_one p)
+
+theorem inertiaProjectiveProP_of_h2Vanishing (hB : H2VanishingOfH1AndNorms p) : InertiaProjectiveProP p :=
+  CentralGaschutzEmbedding.inertiaProjectiveProP_of_local_inputs p (Disc.existsUniformizerFixedField_holds p) (KummerNormSymmetry.units_are_norms p) (KummerNormSymmetry.kummerSymbolOnInertiaFixedField_holds₂ p)
+    (Hilbert90₂.inertiaHilbert90_holds p) (normSurjectiveIndexP_holds p) hB
+
+theorem special_lift_of_inertiaProjectiveProP (hP : InertiaProjectiveProP p) : LiftingStatement p := Lift.special_lift_of_projective_of_fills p hP (Lift.liftChangeFillsCommutator_holds p)
+
+end AbsoluteGrothendieck.InertiaProjectiveLifting

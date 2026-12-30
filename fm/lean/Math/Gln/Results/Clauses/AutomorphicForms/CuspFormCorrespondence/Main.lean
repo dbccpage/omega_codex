@@ -1,0 +1,19 @@
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.LocalFactors
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.FiniteVectors
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.AdditiveCharacter
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.GodementJacquetFactors
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.DualsAndProducts
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.BaseChange
+import Gln.Results.Clauses.AutomorphicForms.CuspFormCorrespondence.AutomorphicInduction
+import Gln.Results.Clauses.LFunctions.GrandRiemannHypothesis.Main
+import Gln.Results.Clauses.Statements.Definitions.ChosenObjects
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.Statements.Representations.Theorem
+import Gln.Reciprocity.LocalLanglands.GodementJacquet.RankinSelbergFactors
+import Gln.GaussianModel.RankTwo.CombinedTheorems
+
+set_option autoImplicit false
+
+open MainClauses.ArithmeticGeometry.Dict in
+theorem MainClauses.ArithmeticGeometry.cusp_form_definitions_comparison_holds : MainClauses.ArithmeticGeometry.AutomorphicFormDictionary :=
+  glue LocalLanglandsTheory.compatibilityPrerequisites_holds.inn (GeneralLinearForms.MainStatements₂.representations_theorem_of_transfers Collection.Top.transfers).fields TotallyRealModularity.CasselmanNewVector₂.epsilonExponentArtinConductor_holds MainClauses.ArithmeticGeometry.grand_riemann_hypothesis_holds MainClauses.ArithmeticGeometry.poles_main.2.1
+    Collection.Top.langlandsGroup.2.2.rootNumber LocalLanglandsTheory.godementJacquet.2 MainClauses.ArithmeticGeometry.words.2.2.2.2.2.2.2 s_vector s_characters s_zeta s_products s_lifts s_baseChange s_induction

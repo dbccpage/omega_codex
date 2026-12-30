@@ -1,0 +1,22 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.TwistsAndAdditivity
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.EigensectionClasses.RankAdditivity
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.EigensectionClasses.TwistedPureWeightVectors
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.EigensectionClasses.ChangeOfSection
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.SenOperatorJets.TwistedJets
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SenDataSplitting.ClassesAndPoints
+
+namespace AbsoluteGrothendieck.W71
+open AbsoluteGrothendieck.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem twistedJets_holds₂_atEveryPrime : ThetaOnTwistedJetsAtEveryPrime p := Sn.twistedJets_holds_atEveryPrime
+
+theorem thetaEigenvalueOnSigma_holds_atEveryPrime : EigenvectorStatementAtEveryPrime p := Ch.thetaEigenvalueOnSigma_of_twistedJets_atEveryPrime (restrictionToSigmaRingHom_holds p) (twistedJets_holds₂_atEveryPrime p)
+
+theorem twistedActionsDiscIdentity_holds_atEveryPrime : TwistedActionsDiscIdentityAtEveryPrime p := Ch.twistedActionsDiscIdentity_of_jets_atEveryPrime (thetaEigenvalueOnJets_holds_atEveryPrime p) (twistedJets_holds₂_atEveryPrime p)
+
+theorem twistedActionsComparison_holds_atEveryPrime : SenOperatorChangeOfSectionAtEveryPrime p := Ch.twistedActionsComparison_of_discIdentity_atEveryPrime (restrictionToSigmaRingHom_holds p) (twistedActionsDiscIdentity_holds_atEveryPrime p)
+
+theorem rankAdditivity_holds_atEveryPrime : RankAdditivityAtEveryPrime p := Ch.rankAdditivity_of_splitting_atEveryPrime (discFunctionProperties_holds₃ p) (restrictionToSigmaRingHom_holds p) (freeModuleSplittingOnSigma_holds_atEveryPrime p) (thetaEigenvalueOnSigma_holds_atEveryPrime p) (SenSplittingMarkedGroup.senCommutesEquivariantMap_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.W71

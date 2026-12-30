@@ -1,0 +1,7 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.HomologyQuotientStatements
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.AffineAction.Unipotent.Weights.Part02
+
+noncomputable section
+namespace ProPGrothendieck.SO.A.U
+theorem measureValuedCocycles_of_hypotheses : IR.SingleIrreducibleLayer.FiniteOverTranscendentalClosure → IR.SingleIrreducibleLayer.RamifiedPlaceExists → S.HodgeTateWeightsZeroOne₂ → G.SPf → RamifiedDeterminantPlace := exists_ramified_place_weight_zero_or_one
+end ProPGrothendieck.SO.A.U

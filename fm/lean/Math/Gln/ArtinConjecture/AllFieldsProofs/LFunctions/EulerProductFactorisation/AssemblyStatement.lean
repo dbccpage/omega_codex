@@ -1,0 +1,22 @@
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.CharacterProductStatement
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FrobeniusValueStatement
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FrobeniusOrderStatement
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FrobeniusNormStatement
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FrobeniusBoundStatement
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.PlaceSumStatement
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FibreRegroupingStatement
+import Gln.ArtinConjecture.AllFieldsProofs.ClassFieldTheory.IdeleNorms.NormIndexStatement
+import Gln.ArtinConjecture.AllFieldsProofs.ClassFieldTheory.IdeleNorms.TotallyComplexExtensionStatement
+import Gln.ArtinConjecture.AllFieldsProofs.ClassFieldTheory.IdeleNorms.LevelAboveStatement
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+noncomputable section
+open NumberField IsDedekindDomain Filter Topology
+open scoped Classical
+namespace ArtinAllFieldsProofs.Z.B
+
+def HeadEulerProdJoin : Prop :=
+  U.HeadProfinite → HeadCharPoly → HeadFrobSpec → HeadFrobOrder → HeadFrobNorm → HeadFrobBound → HeadPlaceSum →
+    HeadTprodFiber → HeadNormIndex → TotallyComplexExtension → HeadAboveLevel → HeadCrit → HeadEulerProd
+
+end ArtinAllFieldsProofs.Z.B

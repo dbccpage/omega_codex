@@ -1,0 +1,11 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerReduction.PlaceUnique
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerReduction.Range
+
+namespace PadicSections
+namespace G
+
+theorem specialisationRespectsReduction_holds : SpecialisationRespectsReduction := specialisationRespectsReduction_of_residueRange residueRangeLeReducedTower_holds
+
+end G
+end PadicSections

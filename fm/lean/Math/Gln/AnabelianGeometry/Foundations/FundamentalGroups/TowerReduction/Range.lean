@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerReduction.Averaging
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerReduction.IndependenceLifts
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerReduction.FixedFieldDegree
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerReduction.OrbitSum
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem residueRangeLeReducedTower_holds : ResidueRangeLeReducedTower :=
+  residueRangeLeReducedTower_of towerElementFixedByOpenSubgroup_holds openSubgroupFixedFieldFinite_holds orbitSumFixedPrimePowerCard_holds reducedFixedElementLifts_holds
+
+end G
+end PadicSections

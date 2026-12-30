@@ -1,0 +1,19 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.ConstantBaseChange.FromChoice
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerClasses.Main
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.UnramifiedKummerTheory.Main
+import Gln.AnabelianGeometry.Foundations.Curves.SUnits.Basis
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FourPuncturedLine.RootMain
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace KummerReductionSourceData
+
+theorem of_pic (hP : PicardSClassGroupExponent) : KummerSourceDichotomy :=
+  zsTop_of TameCoverOfLine.rootsMemTameExtension_holds (kummerClassesOfSUnits_of TameCoverOfLine.rootsMemTameExtension_holds kummerCocycleUnramifiedOff_proof hP sUnitBasisModConstants_proof)
+
+end KummerReductionSourceData
+end G
+end PadicSections

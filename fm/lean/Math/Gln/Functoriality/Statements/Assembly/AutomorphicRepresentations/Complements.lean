@@ -1,0 +1,22 @@
+import Gln.Functoriality.Statements.Assembly.AutomorphicRepresentations.Main
+import Gln.Functoriality.Statements.AutomorphicForms.ConstantTerm.Admissibility
+import Gln.Functoriality.Statements.CentreFiniteness.PolynomialCurves
+import Gln.Functoriality.Statements.AutomorphicForms.Parameters.FinitePlaces
+import Gln.Functoriality.Statements.AutomorphicForms.AdjointLift.TraceZeroEndomorphisms
+import Gln.Functoriality.Statements.RealGroups.Casselman.Main
+import Gln.Functoriality.Statements.RealGroups.Casselman.Pairing
+import Gln.Functoriality.Statements.AutomorphicRepresentations.RankOneQuotientMaps
+import Gln.Functoriality.Statements.AutomorphicRepresentations.StableSumOfImages
+import Gln.Functoriality.Statements.RealGroups.LanglandsQuotients.Uniqueness
+namespace AutomorphicRepMainTheorems
+theorem proposition2 : AutomorphicRepresentation.Langlands ∧ AutomorphicRepresentation.LanglandsConv ∧ AutomorphicRepresentation.Admissibility :=
+  ⟨IsobaricSumTheory.langlands, AutomorphicRepComparison.langlandsConv, AutomorphicRepComparison.admissible⟩
+theorem centre2 : AutomorphicRepresentation.CentreCheck ∧ AutomorphicRepresentation.CentralIff := ⟨AutomorphicRepComparison.centreCheck, AutomorphicRepComparison.centralIff⟩
+theorem allRecOf : UnitarySimilitudeShimura.GaloisRepWeightZeroUnitary → AutomorphicRepresentation.AllRec := fun hG => AutomorphicRepComparison.tAa (AutomorphicRepComparison.automorphicHypotheses_of_assumption hG) AutomorphicRepComparison.casselmanJacquetNonvanishing_holds AutomorphicRepComparison.casselmanSubquotientIsQuotient_holds AutomorphicRepComparison.aExC AutomorphicRepComparison.constituent_has_principalSeries_subquotient
+theorem allRec : AutomorphicRepresentation.AllRec := allRecOf ModusPonensForm.ga1
+theorem lFunctions2Of : UnitarySimilitudeShimura.GaloisRepWeightZeroUnitary → CompletedLFunctionResults.Main ∧ CompletedLFunctionResults.AdjointSymSquareLifts ∧ CompletedLFunctionResults.Complements ∧ CompletedLFunctionResults.ArtinPoleAndDedekindConjecture := CompletedLFunctionResults.completedLFunctions_lifts_complements_dedekind
+theorem lFunctions2 : CompletedLFunctionResults.Main ∧ CompletedLFunctionResults.AdjointSymSquareLifts ∧ CompletedLFunctionResults.Complements ∧ CompletedLFunctionResults.ArtinPoleAndDedekindConjecture := lFunctions2Of ModusPonensForm.ga1
+theorem irreducibleOf : UnitarySimilitudeShimura.GaloisRepWeightZeroUnitary → LanglandsQuotient.IrrAll := InducedModule.irrAllOf
+theorem irreducible : LanglandsQuotient.IrrAll := irreducibleOf ModusPonensForm.ga1
+theorem standard : LanglandsQuotient.StdAll := InducedModule.stdAll
+end AutomorphicRepMainTheorems

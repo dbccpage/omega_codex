@@ -1,0 +1,21 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.PointsOverPoint.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.InertialGraph
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.Lemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.PullbackOfGraph
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.DistinctZeros
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.ZerosOverLevels
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.Lemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.FiniteVanishingOrder
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.ZeroLocus.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.NonvanishingClass.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.ClassesWithoutForms.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.GraphsAndZeros.Vertex.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.CurvesOverTowers.ArtinSchreierCurves.KernelFiniteness
+
+namespace ProPGrothendieck.CurvesOverTowers
+theorem completeSourceHomTheorem_of_formFiniteVanishingOrder (id : FormFiniteVanishingOrder) : CompleteSourceHomTheorem :=
+  have zc := zeroCountOfForm_of_lower_upper zeroCountLowerBound_holds (zeroCountUpperBound_holds_of lm_of zeroSplits_aux)
+  have lh := matchedZerosOnLevels_holds_of sh_of lm_of
+  wh_of (ontoGraphConjugateSmallRank_of_matchedZerosOnLevels sh_of lm_of valuesAndVerticesAtZero_holds lh (st_of sh_of lm_of (nz_of sh_of inertiaFixesClassesWithoutForm_holds) zc (vanishingOrderOnFibre_of_zeroCountOfForm id zc) zeroSplits_aux) (t5_of sh_of lm_of lh (auxiliary_statement_of_inputs sh_of lm_of valuesAndVerticesAtZero_holds (graphInertiaZeroProperty_of sh_of lm_of valuesAndVerticesAtZero_holds N.upperHalfVerticesAnyOrder_holds))))
+theorem completeSourceHomTheorem_holds : CompleteSourceHomTheorem := completeSourceHomTheorem_of_formFiniteVanishingOrder fun _ _ _ p2 _ _ _ _ c h n l z => exists_dv_ne_zero_of_not_Ze p2 c h z n l
+end ProPGrothendieck.CurvesOverTowers

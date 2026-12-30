@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.SpecializationInjective.Assembly
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.SpecializationInjective.Fixing
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.SpecializationInjective.BaseReduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.SpecializationInjective.CharacterBound
+
+namespace PadicSections
+namespace G
+
+theorem reducedSurjectionHasInverse_holds : ReducedSurjectionHasInverse :=
+  reducedSurjectionHasInverse_of_count_of_fixer card_characters_openSubgroup_le (residues_fixed_only_by_one_of_reduction bottomLayer_isReduction)
+
+end G
+end PadicSections

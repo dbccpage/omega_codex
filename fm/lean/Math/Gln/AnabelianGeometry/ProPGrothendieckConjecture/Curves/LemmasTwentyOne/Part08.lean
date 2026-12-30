@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwentyOne.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwentyOne.Section13.Part30
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwentyOne.Section13.Part24
+
+namespace ProPGrothendieck.CurveTowers.U
+open ProPGrothendieck.CurveTowers.T.K ProPGrothendieck.CurveTowers.U.M in
+theorem ml_holds₂ : M.EllipticLeadLemma := limit_statement_of_series_growth T.B.genusOneAuxiliaryLemma_holds lu_holds₂ rm_holds₂ limitConsequence_ab ellipticAuxiliaryLemma_holds killingClassNormLemma_holds inertiaConsequence_m2 inertiaConsequence_gm inertiaConsequence_xa xt_holds₂ M.lt_holds
+end ProPGrothendieck.CurveTowers.U

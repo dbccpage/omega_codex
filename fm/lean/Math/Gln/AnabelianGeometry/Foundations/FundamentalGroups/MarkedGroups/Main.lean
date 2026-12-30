@@ -1,0 +1,27 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MarkedGroups.NormPropertyRestriction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MarkedGroups.RankPropertyRestriction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MarkedGroups.CanonicalGeneratorRestriction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MarkedGroups.InertiaSeparation
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenericTower.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerLayers.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.InertiaGenerator.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.RestrictionKernel.QuotientIsomorphism
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ResidueSequence.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.TowerLayers.CanonicalGeneratorConjugation
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ProperCurveRank.Main
+
+namespace PadicSections
+namespace G
+
+theorem datum_normProperty_of_towerGroup (hN : TowerGroupNormProperty) : DatumNormProperty :=
+  datum_normProperty_of_restriction (tower_quotient_by_inertia_of_canonicalGenerator canonical_inertia_generators) towernoResCan hN
+
+theorem datum_rankProperty_of_empty (hE : UnramifiedTowerLiftingAndRank) : TowerDatumRankCondition :=
+  datum_rankProperty_of_restriction (towerKummerTheory_of_layerTowerEqTower twLayer) (tower_quotient_by_inertia_of_canonicalGenerator canonical_inertia_generators)
+    (datum_residueProperty_of_kummer_of_canonicalGenerator (towerKummerTheory_of_layerTowerEqTower twLayer) canonical_inertia_generators twCanConj) hE rankSeparationOfLifting_holds
+
+theorem datum_rankProperty : TowerDatumRankCondition := datum_rankProperty_of_empty (unramified_tower_lifting_and_rank_of_kummer (towerKummerTheory_of_layerTowerEqTower twLayer))
+
+end G
+end PadicSections

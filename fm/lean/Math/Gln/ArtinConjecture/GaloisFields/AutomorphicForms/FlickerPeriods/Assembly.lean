@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FlickerPeriods.Statement
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FlickerPeriods.TransportConclusion
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FlickerPeriods.SmoothPeriod
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FlickerPeriods.PeriodTransport
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FlickerPeriods.FixedPoints
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.FlickerPeriodPieces.xBr_holds : ArtinGalois.AutomorphicHeckeAnalysis.FlickerPeriodPieces.XBr :=
+  ArtinGalois.AutomorphicHeckeAnalysis.SmoothPeriodTransfer.periodTransferOfSmoothing_holds ArtinGalois.AutomorphicHeckeAnalysis.SmoothPeriodTransfer.smoothVectorNonzeroPeriod_holds
+    (ArtinGalois.AutomorphicHeckeAnalysis.PeriodTransferPoints.perMoveOf_holds ArtinGalois.AutomorphicHeckeAnalysis.PeriodTransferPoints.pts_holds)

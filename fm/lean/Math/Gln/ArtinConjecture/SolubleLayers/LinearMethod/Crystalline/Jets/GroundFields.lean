@@ -1,0 +1,11 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.Jets.FamilyZeta
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.Jets.Tower
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.Jets.HeckeBaseChange
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.Kurihara.Artin
+import Gln.ArtinConjecture.SolubleLayers.Main.LayerFamilies.BaseChangeTransitive
+set_option maxHeartbeats 800000
+set_option synthInstance.maxHeartbeats 200000
+noncomputable section
+namespace ArtinSoluble.L.Crys.CrystallineJets
+open Lines
+end ArtinSoluble.L.Crys.CrystallineJets

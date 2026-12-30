@@ -1,0 +1,17 @@
+import Gln.Reciprocity.LocalLanglands.Compatibility.Propositions
+import Gln.Functoriality.SmallRank.PadicGroups.LocalLanglands.Main
+import Gln.Functoriality.SmallRank.RealGroups.ArchimedeanWhittaker.Main
+import Gln.Functoriality.SmallRank.RealGroups.ArchimedeanTemperedness.HeckeInfinityType
+import Gln.Functoriality.SmallRank.LFunctions.TateThesis.HeckeCharacters
+import Gln.Functoriality.SmallRank.LFunctions.RankinSelberg.SeparatingWeights
+import Gln.Functoriality.SmallRank.Assembly.SimpleTraceFormula.BaseChangeIdentity
+import Gln.Functoriality.SmallRank.PadicGroups.JacquetExponents.PolynomialRoots
+import Gln.Functoriality.SmallRank.Assembly.CuspForms.FunctionsAndRepresentations
+import Gln.Functoriality.SmallRank.RealGroups.Capelli.KFiniteVectors
+import Gln.Functoriality.SmallRank.PadicGroups.JacquetExponents.ContractingOperator
+import Gln.Functoriality.SmallRank.AutomorphicForms.CuspFormVectors.LocalHeckeOperators
+import Gln.Functoriality.SmallRank.AutomorphicForms.CuspFormVectors.FiniteVectors
+
+theorem LocalLanglandsTheory.compatibilityPrerequisites_of (S : AutomorphicRepresentationsGL.SupercuspidalCorrespondenceExists) (I : AutomorphicTensorProduct.In) (U : RamanujanSelberg.UnramifiedParameterSatakeMatch) : LocalLanglandsTheory.CompatibilityPrerequisites :=
+  ⟨S, I, LocalLanglandsCorrespondence.galA, LocalLanglandsCorrespondence.M.gb, LocalLanglandsCorrespondence.M.is, LocalLanglandsCorrespondence.M.ce, LocalLanglandsCorrespondence.spanL LocalLanglandsCorrespondence.galA LocalLanglandsCorrespondence.M.is, LocalLanglandsCorrespondence.M.ml, LocalLanglandsCorrespondence.M.me, LocalLanglandsCorrespondence.M.pg I, LocalLanglandsCorrespondence.M.ri, LocalLanglandsCorrespondence.M.rs, LocalLanglandsCorrespondence.M.rt, LocalLanglandsCorrespondence.exP, LocalLanglandsCorrespondence.uniP_of_in I, LocalLanglandsCorrespondence.finitePlaceGammaComparison_of_inputs I,
+    SimpleTraceFormula.supercuspidalGlobalises_holds, RankinSelbergTheory.Main.ms, ArchimedeanWhittakerTheory.cm_exact_gamma_product, ArchimedeanWhittakerTheory.CuspWhittakerInjectivity.hInd, BaseChangeAndInduction.tate_thesis_unitary_hecke, RamanujanSelberg.stdS, RamanujanSelberg.up, RamanujanSelberg.upS, RamanujanSelberg.asDn RamanujanSelberg.down RamanujanSelberg.hkL RamanujanSelberg.satakeLocalComponentProperties_holds RamanujanSelberg.linkedFormLocalComparison_holds RamanujanSelberg.jacquetContractingOperatorEigenvalueBound_holds, U⟩

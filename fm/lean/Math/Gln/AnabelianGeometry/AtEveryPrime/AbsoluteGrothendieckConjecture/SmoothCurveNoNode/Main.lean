@@ -1,0 +1,34 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.Assembly.TowerEmbedding
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.Assembly.FullTowerNoNode
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.Assembly.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.GroupTheory.OpenNormalSubgroupReduction
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.IndependentForms.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.SmoothCurveNoNode.VertexCurve.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPIsomorphisms.Main
+
+namespace AbsoluteGrothendieck.SmoothCurveNoNode
+open AbsoluteGrothendieck.ProPCurveIsomorphisms
+variable (p : ℕ) [Fact p.Prime]
+
+theorem two_independent_forms_holds_atEveryPrime : Two_Cut_atEveryPrime p := IndependentForms.two_independent_forms_of_centreless_atEveryPrime (centralisers_torsion_holds_atEveryPrime p) (TowerFormsPoints.genusZeroGroupCentreless_holds_atEveryPrime p (isomorphism_hypotheses_hold_atEveryPrime p).w.w)
+
+theorem smoothCurveNoNode_Emb_atEveryPrime : Emb_Cut_atEveryPrime p := TowerAssembly₂.full_tower_embeds_tower_with_node_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p).w.w (two_independent_forms_holds_atEveryPrime p)
+
+theorem smoothCurveNoNode_Fin_atEveryPrime : Fin_Cut_atEveryPrime p := TowerAssembly₂.no_node_of_contains_full_tower_atEveryPrime
+
+theorem vertex_curve_holds_atEveryPrime : Vtx_Cut_atEveryPrime p := VertexCurve.vertex_curve_of_places_atEveryPrime (place_stabilisers_holds p) (centralisers_torsion_holds_atEveryPrime p)
+
+theorem smoothCurveNoNode_Red_atEveryPrime : Red_Cut_atEveryPrime p := ProcyclicGroupTheory.noStableClass_of_open_normal_subgroup_atEveryPrime p (TowerFormsPoints.genusZeroGroupCentreless_holds_atEveryPrime p (isomorphism_hypotheses_hold_atEveryPrime p).w.w)
+variable (hN : MarkedGraphOfGroups.NodalStatementAtEveryPrime p)
+include hN
+
+theorem coreStatement_holds₂_atEveryPrime : CoreStatement₂AtEveryPrime p := TowerAssembly₂.coreStatement_of_intermediate_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p) hN (smoothCurveNoNode_Emb_atEveryPrime p) (smoothCurveNoNode_Fin_atEveryPrime p) (vertex_curve_holds_atEveryPrime p) (smoothCurve_NS_holds p)
+  (smoothCurveNoNode_Hyp p) (smoothCurveNoNode_Red_atEveryPrime p) (centralisers_torsion_holds_atEveryPrime p) (stableOpenNormalSubgroups_holds_atEveryPrime p) (tower_restriction_holds_atEveryPrime p)
+
+theorem smoothCurveGroupNoNode_holds_atEveryPrime : SmoothCurveGroupNoNodeAtEveryPrime p := TowerAssembly₂.smoothCurveGroupNoNode_of_curveGivesTower_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p) (coreStatement_holds₂_atEveryPrime p hN) (cuspSectionOpenSubgroup_holds_atEveryPrime p) (place_stabilisers_holds p) (curveGivesTower_holds₄_atEveryPrime p)
+
+theorem curveGroupIsMarkedExtension_holds_atEveryPrime : CurveGroupIsMarkedExtensionAtEveryPrime p :=
+  TowerAssembly₂.curveGroupIsMarkedExtension_of_noNode_atEveryPrime (isomorphism_hypotheses_hold_atEveryPrime p) (smoothCurveGroupNoNode_holds_atEveryPrime p hN) (smoothCurve_NS_holds p) (smoothCurve_WE_holds p) (curve_group_section_holds p)
+
+end AbsoluteGrothendieck.SmoothCurveNoNode

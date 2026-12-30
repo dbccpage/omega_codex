@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasEighteen.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasEighteen.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasEighteen.Part10
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasEighteen.Part11
+
+namespace ProPGrothendieck.CurveTowers.R
+theorem cl_holds : RamificationAuxiliaryStatement := cl_of r1_holds (r2_of r1_holds) loneTermRamifies_holds
+end ProPGrothendieck.CurveTowers.R

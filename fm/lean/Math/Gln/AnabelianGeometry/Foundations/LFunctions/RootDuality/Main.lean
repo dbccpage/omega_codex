@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.LFunctions.RootDuality.InverseCharacterRoots
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.TraceApproximation.Main
+import Gln.AnabelianGeometry.Foundations.LFunctions.RootDuality.UnitPower
+import Gln.AnabelianGeometry.Foundations.Curves.DivisorFiniteness.PlacesOfGivenDegree
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldLFunctionRoots
+
+theorem rootDuality_of_artinInducedLFunctionRoots (hArt : ArtinInducedLFunctionRoots) : InverseCharacterReciprocalRoots :=
+  inverseCharacterReciprocalRoots_of_traceApproximation functionFieldDivisorFiniteness_holds hArt traceClassFunctionApproximation_holds unitHasPowerNearOne_holds
+
+end FunctionFieldLFunctionRoots
+end G
+end PadicSections

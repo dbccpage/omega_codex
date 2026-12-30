@@ -1,0 +1,5 @@
+import Gln.Functoriality.TensorProducts.SphericalComponent.AlgebraicReplacement
+import Gln.Functoriality.TensorProducts.SphericalComponent.Replacement
+namespace FontaineMazurTheory
+theorem sphericalComponentReplacement_holds : SphericalComponentReplacement := sphericalComponentReplacement_of_productAveraging fd productAveraging_holds abstractComponentReplacement_holds
+end FontaineMazurTheory

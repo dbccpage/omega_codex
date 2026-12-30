@@ -1,0 +1,20 @@
+import Gln.Reciprocity.AllWeights.PadicHodgeTheory.DeRhamComparison.Statement
+import Gln.Reciprocity.AllWeights.PadicHodgeTheory.PeriodRingComparison.DeRham
+import Gln.Reciprocity.AllWeights.EtaleCohomology.WeightMonodromy.FinitenessContinuity
+import Gln.Reciprocity.AllWeights.EtaleCohomology.KisinLocalConstancy.SmoothProperBaseChange
+import Gln.Reciprocity.AllWeights.Schemes.Bertini.ProjectiveSpace
+import Gln.Reciprocity.AllWeights.PadicHodgeTheory.DeRhamComparison.NumberFieldsOfAgreement
+
+set_option maxHeartbeats 200000
+
+noncomputable section
+
+open AlgebraicGeometry CategoryTheory UnitarySimilitudeShimura
+
+namespace ReciprocityAllWeights.EtaleCohomologyOfVarieties.DeRhamComparison
+
+
+
+theorem overNumberFields_of (h : DeRhamOverPAdicFields) : DeRhamOverNumberFields := Number.of_agrees ReciprocityAllWeights.LocalGlobalCompatibility.deRhamAgrees h
+
+end ReciprocityAllWeights.EtaleCohomologyOfVarieties.DeRhamComparison

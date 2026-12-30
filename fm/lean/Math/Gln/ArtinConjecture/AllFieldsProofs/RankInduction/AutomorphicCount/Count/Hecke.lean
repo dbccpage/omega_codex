@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.AllFieldsProofs.RankInduction.AutomorphicCount.Count.UnitaryStatements
+import Gln.ArtinConjecture.AllFieldsProofs.AdelicLevels.HeckeEigenvalues.Main
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+noncomputable section
+namespace ArtinAllFieldsProofs.EligibleFormCount.Count
+
+theorem heckeD_holds : HeckeD := ArtinAllFieldsProofs.SphericalHeckeFrame.heckeD
+
+end ArtinAllFieldsProofs.EligibleFormCount.Count

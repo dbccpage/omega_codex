@@ -1,0 +1,15 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalForms.Part23
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SystemCentralCharacter.Assembly
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SystemCentralCharacter.ArchimedeanCharacter
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SystemCentralCharacter.SplitPlace
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SystemCentralCharacter.InertConjugation
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SystemCentralCharacter.SmoothVector
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SystemCentralCharacter.DeterminantOne
+set_option autoImplicit false
+theorem ArtinGalois.ConditionalImplications.centralCharacterOfLocalLaws_holds : ArtinGalois.ConditionalImplications.CentralCharacterOfLocalLaws := by
+  unfold ArtinGalois.ConditionalImplications.CentralCharacterOfLocalLaws ArtinGalois.ConditionalImplications.CentralCharacterOfArchRegularity
+  intro hLN hLI hGL _ _ _
+  exact ArtinGaloisProofs.SystemCentralCharacter.systemCentralCharacter_of_finite_of_archimedean
+    (ArtinGaloisProofs.SystemCentralCharacter.finCen_of ArtinGaloisProofs.SystemCentralCharacter.satCen ArtinGaloisProofs.SystemCentralCharacter.centralCharacter_local_law_split hLN hLI ArtinGaloisProofs.SystemCentralCharacter.inertConjugationIsLocal_holds hGL
+      ArtinGaloisProofs.SystemCentralCharacter.grpDet ArtinGaloisProofs.SystemCentralCharacter.smoothS)
+    ArtinGaloisProofs.SystemCentralCharacter.archCen

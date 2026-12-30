@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.Foundations.Statements.FunctionFieldLanglands.Hypotheses
+import Gln.AnabelianGeometry.Foundations.PadicGroups.GeneralLinear.Iwasawa
+import Gln.AnabelianGeometry.Foundations.HeckeAlgebras.Spherical.ZetaMoebius
+import Gln.AnabelianGeometry.Foundations.HeckeAlgebras.Spherical.Pieri
+import Gln.AnabelianGeometry.Foundations.PadicGroups.GeneralLinear.HoweVectors
+import Gln.AnabelianGeometry.Foundations.PadicGroups.GeneralLinear.IwahoriFactorization
+import Gln.AnabelianGeometry.Foundations.PadicGroups.GeneralLinear.WhittakerChain
+import Gln.AnabelianGeometry.Foundations.PadicGroups.GeneralLinear.SphericalVanishing
+import Gln.AnabelianGeometry.Foundations.LFunctions.LocalZeta.Rationality
+import Gln.AnabelianGeometry.Foundations.LFunctions.LocalZeta.NoPole
+import Gln.AnabelianGeometry.Foundations.Algebra.SymmetricFunctions.SchurExistence
+import Gln.AnabelianGeometry.Foundations.Algebra.SymmetricFunctions.CauchyIdentity
+namespace PadicSections.G.FunctionFieldLanglands
+open Lo SymmetricFunctionAlgebra in
+theorem localAlgebraFacts_holds : LocalAlgebraFacts :=
+  ⟨iwasawa_holds, zMu_holds, pieri_holds, howe_vectors_holds, iwahori_factorization_holds, chain_holds, spherical_vanishing_holds, local_zeta_rationality_holds, noPole_holds, schurFunctionExistsUnique_holds, cauchy_holds⟩
+end PadicSections.G.FunctionFieldLanglands

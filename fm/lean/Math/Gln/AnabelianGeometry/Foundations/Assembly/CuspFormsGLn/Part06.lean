@@ -1,0 +1,18 @@
+import Gln.AnabelianGeometry.Foundations.Adeles.ReductionTheory.UnipotentCovering
+import Gln.AnabelianGeometry.Foundations.Adeles.ReductionTheory.Part04
+import Gln.AnabelianGeometry.Foundations.AutomorphicForms.CuspFormsGLn.FiniteSupport
+import Gln.AnabelianGeometry.Foundations.Adeles.ReductionTheory.Part02
+import Gln.AnabelianGeometry.Foundations.Adeles.ReductionTheory.Part03
+import Gln.AnabelianGeometry.Foundations.Adeles.ReductionTheory.TriangularSystem
+import Gln.AnabelianGeometry.Foundations.HarmonicAnalysis.AdelicFourier.Part01
+import Gln.AnabelianGeometry.Foundations.AutomorphicForms.CuspFormsGLn.Part04
+import Gln.AnabelianGeometry.Foundations.AutomorphicForms.CuspFormsGLn.Part07
+import Gln.AnabelianGeometry.Foundations.Assembly.CuspFormsGLn.Part11
+
+namespace PadicSections.G.FunctionFieldLanglands.B2
+
+theorem U2H_T3 : T3 := reduction_finiteness_holds adelic_group_properties_holds iwasawa_type_holds
+theorem U2H_T2 : T2 := reductionTheory_two_of_riemannRoch iwasawa_type_holds reductionTheory_one_holds riemannRochForAdelicFamily_holds
+theorem finiteSupport_holds : PadicSections.G.FunctionFieldLanglands.CuspFormsFiniteSupport := finite_support_implication_holds adelic_group_properties_holds iwasawa_type_holds U2H_T2 U2H_T3 unipotent_approximation_holds adelicFourier_mean_holds cuspForm_properties_holds
+
+end PadicSections.G.FunctionFieldLanglands.B2

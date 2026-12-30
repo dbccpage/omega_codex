@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.RepresentationExistence
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.GaloisRepresentations.Assembly.Main
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.CrystallineGerm
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Crystalline.HeckeFamily
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.GaloisRepresentations.Assembly.Main
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.FixedPrimes.MainTheorem
+namespace ArtinSoluble.L
+open Main
+end ArtinSoluble.L

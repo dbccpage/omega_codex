@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.TraceFormula.OrbitDeterminant.Kernel
+import Gln.AnabelianGeometry.Foundations.TraceFormula.OrbitDeterminant.CyclicWeightedShift
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TrivialDeterminant.LevelReduction
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TrivialDeterminant.LevelsAntitone
+import Gln.AnabelianGeometry.Foundations.TraceFormula.TrivialDeterminant.LevelRaising
+
+namespace PadicSections
+namespace G
+
+theorem detAddOrbit_holds : DeterminantAddOrbit :=
+  detAddOrbit_of_kernel (frobeniusOperatorPreservesLevel_of levelsAntitone_holds frobenius_twist_maps_level)
+    (detOrbitKernel_of_cyclicShift charpoly_cyclicShift_holds)
+
+end G
+end PadicSections

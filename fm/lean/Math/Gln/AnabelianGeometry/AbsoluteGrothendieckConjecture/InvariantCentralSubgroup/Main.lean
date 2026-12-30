@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InvariantCentralSubgroup.ProLSurfaceGroups
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InvariantCentralSubgroup.FiniteLevel.ProLQuotient
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroupLocalTheorem.Main
+
+namespace AbsoluteGrothendieck.ProLSurfaceCentralSubgroup
+noncomputable section
+
+theorem centralisingLiftFormulation_holds (p l : ℕ) [Fact p.Prime] [Fact l.Prime] : CentralFormStatement p l :=
+  FormC_of l p (surfaceGroupHnnPresentation_holds l) (invariantCentralNonProcyclic_holds l) ProfiniteSurfaceGroupLocal.largest_proL_quotient_holds (ProfiniteSurfaceLocalTheorem.maximal_proP_quotient_surface_group_holds l)
+
+end
+end AbsoluteGrothendieck.ProLSurfaceCentralSubgroup

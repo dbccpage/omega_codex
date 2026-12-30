@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureRankOne.ConjugationBothCMTypes
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureExistence.Sigma
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzMeasureRankOne.UniquenessSigma
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+theorem ArtinAllFieldsProofs.C.KatzMeasureRankOne.conj_holds : ArtinAllFieldsProofs.C.KatzMeasureRankOne.Conj :=
+  ArtinAllFieldsLemmas.KatzMeasureConjugation.conj_of ArtinAllFieldsProofs.C.KatzMeasureRankOne.katzInterpolationSigma_holds ArtinAllFieldsProofs.C.KatzMeasureRankOne.uniqueF_holds

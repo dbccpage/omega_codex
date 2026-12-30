@@ -1,0 +1,11 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.GoodReduction.FrattiniAndLift
+import Gln.AnabelianGeometry.Foundations.Curves.NormJacobian.Main
+
+namespace PadicSections
+namespace G
+
+theorem divisibleDivisorFunctionLifting_holds : DivisibleDivisorFunctionLifting := functionLifting_of_hasseJacobianNonvanishing norm_equations_jacobian_nondegenerate
+
+end G
+end PadicSections

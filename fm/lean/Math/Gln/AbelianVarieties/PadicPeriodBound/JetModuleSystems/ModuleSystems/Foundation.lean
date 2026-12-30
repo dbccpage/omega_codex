@@ -1,0 +1,14 @@
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.ModuleSystems.AllLaws
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.Truncation.Evaluation
+import Gln.AbelianVarieties.PadicPeriodBound.JetModuleSystems.Reduction.Main
+
+open Filter Topology Matrix Fintype NumberField
+open scoped NNReal Kronecker
+noncomputable section
+namespace JetModuleSystems
+open AbcFoundations HCone HeightLimitLattices HeightLimitLattices.Gr HeightLimitLattices.WF FiniteLengthSystem PeriodBoundConeSystems
+open PeriodBoundJetGap (Fld)
+open MumfordTateTateForms.N (Rel Up Lo Sol mx Tri)
+theorem foundationStatement_holds : FoundationStatement := foundationStatement_of_evaluation (ReductionNearSupport.moduleReduction_of_limitLaws mapsIntoStatement_holds piecesStatement_holds @gradingProjectionStatement_holds @limitLawsStatement_holds) TruncationEvaluationBound.evaluationStatement_holds
+
+end JetModuleSystems

@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.SupercuspidalTestFunctions.Existence
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.LocalIdentity.ClosedStatements
+set_option autoImplicit false
+namespace ArtinGalois.EllipticWhittakerLocal
+theorem splitFixedPlaceWhittakerAllFields_holds : SplitFixedPlaceWhittakerAllFields := by
+  intro F k _ _ _ _ _
+  exact ArtinGalois.EllipticWhittakerLocal.splitFixedPlaceWhittakerOfProduct_holds
+end ArtinGalois.EllipticWhittakerLocal

@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.VertexCurvesEdgeGroups
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.HodgeTateWeights.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.NodeExhaustion.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.NodalInstances.MarkedExtensionsWithNode
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.NodalInstances.LineCoefficientAction
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.Uniqueness.DatumExistence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataConverse.Uniqueness.Main
+
+namespace AbsoluteGrothendieck.NodalDataConverse
+variable (p : ℕ) [Fact p.Prime]
+
+theorem hodgeTate_weight_property_holds : HT_Cut p := HodgeTateWeights₂.ht_main p
+theorem no_other_nodes_holds : Nod_Cut p := NodeExhaustion.no_other_nodes_of_markedTreeAction p (MarkedGraphOfGroups.markedTreeAction_holds p) (MarkedGraphOfGroups.proPTree_holds p) (MarkedGraphOfGroups.w89_RN p)
+theorem proPNodalDatumRealised_holds : ProPNodalDatumRealised p := proPNodalDatumRealised_of_hodgeTate_of_nodes p (hodgeTate_weight_property_holds p) (no_other_nodes_holds p)
+theorem markedExtensionHasNodalDatum_holds : MarkedExtensionHasNodalDatum p := markedExtensionHasNodalDatum_of_graphRigidity (MarkedGraphOfGroups.vertexStabiliserProperties_holds p) (MarkedGraphOfGroups.graphRigidityAndAction_holds₂ p) (MarkedGraphOfGroups.parameterKummerCocycle_holds₂ p) (MarkedGraphOfGroups.edgeThicknessClass_holds₃ p)
+theorem unramifiedOfTrivialVertexKernels_holds₂ : LevelExtensionStatement p := extensions_iso_iff_data_iso (MarkedGraphOfGroups.vertexStabiliserProperties_holds p) (MarkedGraphOfGroups.parameterKummerCocycle_holds₂ p) (MarkedGraphOfGroups.edgeThicknessClass_holds₃ p) (MarkedGraphOfGroups.nodalIsomTheoremFixedGraph_holds₂ p)
+theorem existsCompleteCurveInstance_holds₅ : ExistsCompleteCurveInstance p := In.in_dat p
+theorem nodalInstance_holds : NodalInstance p := In.in_node p (proPNodalDatumRealised_holds p) (MarkedGraphOfGroups.graphRigidityAndAction_holds₂ p) (MarkedGraphOfGroups.induced_isomorphism_inputs_hold p).grp
+
+end AbsoluteGrothendieck.NodalDataConverse

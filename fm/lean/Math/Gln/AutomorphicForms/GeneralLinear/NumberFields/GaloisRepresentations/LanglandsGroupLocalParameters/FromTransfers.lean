@@ -1,0 +1,4 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.GaloisRepresentations.LanglandsGroupLocalParameters.Main
+import Gln.AutomorphicForms.GeneralLinear.BridgeLanglandsGroup.Implications
+
+theorem GeneralLinearForms.Langlands.completedLFunctionComparison_of_transfers : GeneralLinearForms.AdelicTransferComparison.Transfers → GeneralLinearForms.CompletedLFunctionComparison.Claim := fun t => GeneralLinearForms.CompletedLFunctionComparison.claim_of_langlands_group (GeneralLinearForms.Langlands.langlandsGroup t)

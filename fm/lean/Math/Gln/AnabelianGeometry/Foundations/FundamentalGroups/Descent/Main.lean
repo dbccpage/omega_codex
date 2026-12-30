@@ -1,0 +1,23 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Descent.Points
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Descent.Levels
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Restriction.Existence
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Restriction.Kernel
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Restriction.Stabilisers
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Restriction.CanonicalGenerators
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Restriction.Rank
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Restriction.Uniqueness
+
+namespace PadicSections
+namespace G
+namespace ProjectionTheorems
+
+theorem dnPt_holds : LevelPointProjections.PointRestrictionIsProjection :=
+  PointMapSquares.dnPt_of RestrictionExistence₂.resEx_holds RestrictionKernelProof.resKer_holds RestrictionStabilizerProof.stab_holds
+    CanonicalGeneratorLifting.canLift_holds RestrictionRankProof.rk_holds RestrictionUniqueProof.resUniq_holds RestrictionUniqueProof.resTrans_holds
+
+theorem dnLev_holds : LevelPointProjections.LevelMapIsProjection := LevelMapProjection.dnLev_holds
+
+end ProjectionTheorems
+end G
+end PadicSections

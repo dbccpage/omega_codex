@@ -1,0 +1,7 @@
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.NakayamaGoursat
+import Gln.Functoriality.SmallRank.GaloisRepresentations.LocalGlobalTorsion.TraceBlockRelations
+
+namespace LocalGlobalTorsion.T
+theorem surjectiveOfResidualTraceNe_holds₂ : SurjectiveOfResidualTraceNe := QuotientInclusionSum.surjectiveOfResidualTraceNe_holds
+theorem quoOf_holds : QuoOf := QuotientInclusionSum.quo_main
+end LocalGlobalTorsion.T

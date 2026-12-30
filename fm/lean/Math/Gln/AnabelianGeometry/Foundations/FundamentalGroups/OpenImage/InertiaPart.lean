@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OpenImage.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OpenImage.InertiaReduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OpenImage.InertiaProPrimePart
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OpenImage.FinitelyManyZeros
+
+namespace PadicSections
+namespace G
+
+theorem openImageInertiaPart_holds : OpenImageInertiaPart := openImageInertiaPart_of_finite_zeros finitelyManyZeros_holds proPrimeInertiaMovesTameExtension_holds
+
+end G
+end PadicSections

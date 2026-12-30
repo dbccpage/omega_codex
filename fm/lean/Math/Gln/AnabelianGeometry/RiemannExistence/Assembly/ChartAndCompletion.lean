@@ -1,0 +1,23 @@
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.CharacteristicPolynomialDivision
+import Gln.AnabelianGeometry.RiemannExistence.IntermediateStatements
+import Gln.AnabelianGeometry.RiemannExistence.IntegralFunctions.EtaleChart.Main
+import Gln.AnabelianGeometry.RiemannExistence.IntegralFunctions.LocalPresentation.Main
+import Gln.AnabelianGeometry.RiemannExistence.IntegralFunctions.Completion.TaylorExpansion
+import Gln.AnabelianGeometry.RiemannExistence.IntegralFunctions.Completion.Part02
+import Gln.AnabelianGeometry.RiemannExistence.IntegralFunctions.Completion.Main
+
+noncomputable section
+
+namespace NonPolarizableAndCovers
+
+theorem chart_holds : CHART := by
+  intro A _ _ _ x
+  exact chart A x
+
+theorem a7P_holds : A7P := localPresentationReduction_proof characteristic_polynomial_lemma_holds
+
+theorem coprimePairSeparatesFibres_holds : CoprimePairSeparatesFibres := coprimePairSeparatesFibres_of taylorApproxAlongSection_proof completion_lemma22 characteristic_polynomial_division_holds (artinReesReduction_proof characteristic_polynomial_lemma_holds)
+
+end NonPolarizableAndCovers
+
+end

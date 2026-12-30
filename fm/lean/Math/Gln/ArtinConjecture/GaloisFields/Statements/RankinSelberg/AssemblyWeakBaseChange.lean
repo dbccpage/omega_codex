@@ -1,0 +1,15 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.AssemblyConductors
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.DistinctConstituents
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.GammaFactorLayers
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.EntireDualForm
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.DualConductor
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.InducedOftenGood
+def OftenGoodWithoutExactCyclicBaseChange : Prop := ArtinGalois.AutomorphicAnalyticInputs.Tree → ArtinGalois.LocalGlobalCompatibilityInputs.Main → ArtinGalois.AutomorphicAnalyticInputs.GrunwaldWangSoluble → ArtinGalois.AutomorphicAnalyticInputs.MuellerSpehFixedFormBound → ArtinGalois.AutomorphicAnalyticInputs.TensorConductorInequality →
+  ArtinGalois.EllipticWhittakerLocal.EllipticParameterPrimeRank → ArtinGalois.TwistedNonvanishingTowers₂.SumWeakBaseChangeLemma → ArtinGalois.InducedDatumApproximation.TemperedAtUnramifiedPlaces → ArtinGalois.AutomorphicAnalyticInputs.RankinSelbergFinitePart → ArtinGalois.AutomorphicAnalyticInputs.RankinSelbergFunctionalEq → ArtinGalois.DualConjugateEpsilonShape.DualConj →
+  ArtinGalois.DualConjugateEpsilonShape.EpsShape → ArtinGalois.BaseChangeIntermediate.NearPar → ArtinGalois.AutomorphicAnalyticInputs.StrongMultiplicityOne₆ → ArtinGalois.AutomorphicAnalyticInputs.ConductorInfCharCompat → ArtinGalois.AutomorphicAnalyticInputs.CondEps → ArtinGalois.FamilyConductorBounds.DualCond →
+  ArtinGalois.RamifiedPlaceBounds.LocBdW → ArtinGalois.RamifiedPlaceBounds.RamifiedConductorPartBound → ArtinGalois.RamifiedPlaceBounds.MemCondW → ArtinGalois.E.ParameterEqOfGammaFactorEq → ArtinGalois.TwistedNonvanishingTowers₂.TowerMembersOftenGood
+def OftenGoodAssemblyGammaFactors : Prop := EntireOfFixedDualMatch → ArtinGalois.EntirenessBoundedConductor.EntireRankOfTwistConductor → ArtinGalois.EntirenessBoundedConductor.TwCondN → ArtinGalois.FamilyConductorBounds.FamilyConductorBoundOfTempered → ArtinGalois.FamilyConductorBounds.InfGamS →
+  ArtinGalois.FamilyConductorBounds.CompletedFEOfFixedDualMatch → OftenGoodWithoutExactCyclicBaseChange
+end ArtinGalois.InducedOftenGood

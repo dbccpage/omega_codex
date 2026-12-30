@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalForms.Part25
+import Gln.ArtinConjecture.GaloisFields.Statements.Orbits.ConjugationMeasure
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def OrbitalRankTermOfConjInvariance : Prop := ArtinGalois.AutomorphicHeckeAnalysis.ConjMeasurableEmbedding.ConjPreservesMeasureEmbedding → ArtinGalois.ConditionalImplications.OrbitalRankTermOfUnfolding
+end ArtinGalois.ConditionalImplications

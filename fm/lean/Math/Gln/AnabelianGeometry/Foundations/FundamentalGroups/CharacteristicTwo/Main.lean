@@ -1,0 +1,27 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.FromOrdinarity
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.Ordinarity
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.LayerFunctionField
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.KummerRoot
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.KummerStep
+import Gln.AnabelianGeometry.Foundations.Curves.ChangeOfConstants.Invariants
+import Gln.AnabelianGeometry.Foundations.Curves.ChangeOfConstants.Genus
+import Gln.AnabelianGeometry.Foundations.Curves.ChangeOfConstants.Places
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.OrdinaryConstants
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.OrdinaryGenus
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.NonPower
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CharacteristicTwo.CorrespondenceStabilizer
+
+namespace PadicSections
+namespace G
+
+theorem genusConstantsChange_holds : GenusConstantsChange := genusConstantsChange_of_constantsEquivPlaces constantsEquivPlaces_holds
+
+theorem layerPrincipalMatchCharTwo_holds : LayerPrincipalMatchCharTwo :=
+  layerPrincipalMatchCharTwo_of_ordinarity layersAreFunFields_holds
+    (charTwoOrdinarity_of layersAreFunFields_holds layerPrimeRootExists_holds layerKummerStep_holds
+      (sameImageConstantsTransport_of_genus genusConstantsChange_holds) nestedLayerConstantsAgree_holds funFieldHasGenus_holds
+      kummerPartnerNotPow_holds partnerStabilizerFixesRoot_holds)
+
+end G
+end PadicSections

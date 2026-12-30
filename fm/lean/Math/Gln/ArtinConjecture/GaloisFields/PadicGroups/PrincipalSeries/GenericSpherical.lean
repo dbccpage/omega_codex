@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.PrincipalSeries.SphericalEmbedding
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.PrincipalSeries.GenericSphericalReduction
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.PrincipalSeries.UnlinkedModelPoint
+set_option autoImplicit false
+noncomputable section
+theorem ArtinGalois.PrincipalSeriesJacquet.genericFullOfSphericalEmbedding_holds : ArtinGalois.PrincipalSeriesJacquet.GenericFullOfSphericalEmbedding := by
+  intro h
+  exact ArtinGaloisProofs.GenericPrincipalSeriesReduction.genSphFull_of h ArtinGaloisProofs.GenericPrincipalSeriesReduction.genericEmbeddingUnlinked_holds ArtinGaloisProofs.GenericPrincipalSeriesReduction.unlinkedPrincipalSeriesIrreducible_holds

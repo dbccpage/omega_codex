@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SpectralKernel.Reduction
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureDensities.j_holds : ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureDensities.J := by
+  exact ArtinGaloisProofs.SpectralMeasureAveraging.assemble

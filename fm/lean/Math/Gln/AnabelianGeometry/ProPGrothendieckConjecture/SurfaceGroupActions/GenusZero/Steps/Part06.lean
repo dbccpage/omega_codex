@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.UnramifiedLoopPotential
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.Steps.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.Steps.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.GenusZero.CharacterLifting
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.UnipotentFunctions.Analyticity
+
+namespace ProPGrothendieck.SurfaceGroupOuterActions.K
+theorem genusZero_GW_holds : MarkedInducedFamilyExists := markedInducedFamilyExists_of_lemmas (IK_of_AN an_holds₄) genusZero_FS_holds genusZero_UL_holds
+end ProPGrothendieck.SurfaceGroupOuterActions.K

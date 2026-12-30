@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.EpsilonFactors.SumOfTwists
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.EpsilonContinuityPieces.epsSum_holds : ArtinGalois.AutomorphicHeckeAnalysis.EpsilonContinuityPieces.EpsSum := ArtinGaloisProofs.EpsilonFactorOfSum.main

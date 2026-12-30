@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part13
+
+namespace ProPGrothendieck.CurveTowers.T
+open L
+theorem layerCorollary_c3 : L.C3 := c3_of allLocalLayersSmooth_holds localKummerFormExists_holds pt_holds discConsequence_sh mx_holds₂ localKummerRootsExist_holds localDiscEquivariance_holds
+theorem CD_holds : L.GenusOneCoreLemma := CD_of_C3_D5 layerCorollary_c3 (d5_of allLocalLayersSmooth_holds localKummerFormExists_holds pt_holds discConsequence_sh mx_holds₂ localKummerRootsExist_holds localDiscEquivariance_holds layerConsequence_c2 layerCorollary_c3 layerConsequence_d2)
+end ProPGrothendieck.CurveTowers.T

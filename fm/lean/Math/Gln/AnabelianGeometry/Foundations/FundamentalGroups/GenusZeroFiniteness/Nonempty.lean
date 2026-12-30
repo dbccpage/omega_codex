@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZeroFrobeniusCriterion.LocalCriterion
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.GenusZeroFrobeniusCriterion.TripodExample
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.Specialisation.FromReducedPlace
+import Gln.AnabelianGeometry.Foundations.Valuations.ReducedPlace.Main
+
+namespace PadicSections
+namespace G
+
+theorem genusZero_loc0_holds : Fr0Loc0 := localCriterion_of_specialisation_of_frobenius (existsSpecialisationIsomorphism_of_mxA existsPlaceWithInertiaStableValue_holds) numberFieldFrobeniusExists_holds
+
+theorem genusZero_nonempty_holds : Nf0NonEmpty := nf0NonEmpty_of (existsSpecialisationIsomorphism_of_mxA existsPlaceWithInertiaStableValue_holds)
+
+end G
+end PadicSections
