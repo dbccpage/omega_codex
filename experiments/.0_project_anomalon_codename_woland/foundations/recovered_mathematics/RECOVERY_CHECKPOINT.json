@@ -3,7 +3,32 @@
   "round": 1,
   "branch": "claude/foundations-mathematical-recovery-001",
   "sources_pinned_at": "e3109821f4",
-  "done": ["inventory", "line coverage 25/25", "claim extraction 2170", "Lean: 001-007, 009, 010"],
-  "not_done": ["cross-document adjudication", "semantic deduplication", "most retained claims in Lean", "replay of historical experiments"],
-  "next_action": "Adjudicate the rows marked has-later-correction, then formalize the items under 'Worth building next' in RECOVERY_REPORT.md"
+  "done": [
+    "inventory",
+    "line coverage 25/25",
+    "claim extraction 2170",
+    "Lean: 001-007, 009, 010"
+  ],
+  "not_done": [
+    "cross-document adjudication",
+    "semantic deduplication",
+    "most retained claims in Lean",
+    "replay of historical experiments"
+  ],
+  "next_action": "Wait for Jeremy to start Phase 2 (on bigger models). Then adjudicate, deduplicate and formalize; do not re-read the discussions wholesale",
+  "round1_merged": {
+    "pr": 1834,
+    "commit": "c98b6c54f0"
+  },
+  "phase2_points": [
+    "1,530 retained or repairable claims remain unchecked",
+    "Only 39 ledger claims have directly checked Lean entries",
+    "Adjudicate the rows marked has-later-correction",
+    "Formalize the items under Worth building next in RECOVERY_REPORT.md",
+    "009 has the upper bound for Boolean OR quadratization (or_quadratic); formalize the matching lower bound",
+    "check_coverage.sh checks section intervals, not mathematical completeness",
+    "Compare the recovered Lean with the existing Anomalon, CODA, LGGR and Aleph implementations",
+    "Look closely at the dual observable stabilisation result from the Gemini convergence discussion (ledger rows C15-086, C15-099, C15-105)",
+    "Keep the pinned historical sources (git show e3109821f4:<path>) so every recovered claim stays auditable"
+  ]
 }
