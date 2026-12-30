@@ -1,6 +1,7 @@
 """Lean 4 anti-pattern auditor.
 
-Checks the admitted catalog at omega_engine_operads/patterns/anti/lean4/:
+Patterns 001 to 004 are described in omega_engine_operads/patterns/anti/lean4/, and 005 and
+later in omega_engine/moscow/operads/patterns/anti/lean4/:
   AP_LN_001 sorry outside comments
   AP_LN_002 lake build or lake update in a shell script with no lake exe cache get
   AP_LN_003 thermodynamic_limit theorem line with no finite envelope word
