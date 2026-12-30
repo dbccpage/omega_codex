@@ -14,13 +14,21 @@
 //! reported only beside them. Ratios are exact integer pairs
 //! `[candidate_bytes, baseline_bytes]`; no float is computed.
 //!
-//! A verified-consolidation claim is accepted only with a replay receipt
-//! (`aleph_ir.replay-receipt/v1`) whose SHA-256 recomputes, whose payload
-//! digest is the archive's, whose toolchain equals the accounting toolchain,
-//! whose axioms lie inside the standard allowlist by exact full name, that
-//! was kernel- and policy-checked, names two different declarations, and
-//! whose verify class is one that promotes the claimed relation. A receipt
-//! is integrity-bound, not authenticated: it carries no signature.
+//! Authority (final repair F01-F03): a replay receipt
+//! (`aleph_ir.replay-receipt/v1`) is checked for integrity and consistency
+//! only (SHA-256 recomputes, payload digest is the archive's, toolchain,
+//! axiom allowlist by exact full name, flags, distinct pair, class/relation).
+//! An unsigned, self-sealed receipt cannot show that Lean ran, and a checked
+//! declaration pair is not a checked archive, so no receipt here ever sets
+//! `verified_mathematical_consolidation`: a verified-consolidation claim is
+//! always refused `archive-verification-unavailable` (Phase 10 obligation:
+//! decode the archive, map each substitution to the declarations it
+//! rebuilds, run the hardened verifier on exactly those, cover every
+//! transformation). Costs are reported in three classes: declared (what the
+//! caller's manifest lists, measured), reconstruction-complete and
+//! verification-complete (both unestablished here and reported as such).
+//! Declaring M1 or M4 does not check exact-source reconstruction or demand
+//! preservation; the ledger says so.
 
 use crate::outcome::{MathematicalOutcome, RefusalReason};
 use serde::Serialize;
@@ -34,6 +42,7 @@ pub const REPLAY_RECEIPT_SCHEMA: &str = "aleph_ir.replay-receipt/v1";
 /// Exact full names; `Fake.propext` is not `propext`.
 pub const STANDARD_AXIOMS: [&str; 3] = ["Classical.choice", "Quot.sound", "propext"];
 pub const ZSTD_LEVEL: i32 = 19;
+pub const ARCHIVE_VERIFICATION_UNAVAILABLE: &str = "archive-verification-unavailable";
 pub const ZLIB_LEVEL: u32 = 9;
 
 /// verify_replay class -> the consolidation relation it promotes.
@@ -132,6 +141,8 @@ pub struct AccountInput {
     pub incremental_zlib9_bytes: u64,
     pub incremental_zstd19_bytes: u64,
     pub replay_receipt: Option<Value>,
+    /// The receipt file as charged bytes (a required certificate).
+    pub receipt_file: Option<MeasuredFile>,
     pub demand: Option<String>,
     pub loss_ledger: Vec<String>,
 }
@@ -149,6 +160,9 @@ pub struct ReceiptSummary {
     /// `measured` (the `lean` binary was run) or `manifest-declared`.
     pub toolchain_source: &'static str,
     pub authenticated: bool,
+    /// Always `integrity-only`: consistency of the record, not evidence
+    /// that Lean ran or that the archive is the checked transformation.
+    pub authority: &'static str,
 }
 
 #[derive(Clone, Debug, Serialize)]
@@ -172,6 +186,8 @@ pub struct Ledger {
     pub beats: Map<String, Value>,
     pub verified_mathematical_consolidation: bool,
     pub replay_receipt: Option<ReceiptSummary>,
+    pub cost_classes: Value,
+    pub mode_semantics: Value,
     pub demand: Option<String>,
     pub loss_ledger: Vec<String>,
     pub kolmogorov_claimed: bool,
@@ -314,6 +330,7 @@ pub fn validate_receipt(
         toolchain: receipt_toolchain.to_string(),
         toolchain_source,
         authenticated: false,
+        authority: "integrity-only",
     })
 }
 
@@ -386,20 +403,21 @@ pub fn account(input: AccountInput) -> MathematicalOutcome<Ledger> {
             )
         }
     };
+    if input.claims_verified && !matches!(mode, Mode::M2 | Mode::M3) {
+        return refuse(
+            "verified-claim-mode",
+            format!("{mode:?} cannot carry verified mathematical consolidation"),
+        );
+    }
+    if input.claims_verified && input.replay_receipt.is_none() {
+        return refuse(
+            "replay-receipt-missing",
+            "a verified claim needs a replay receipt",
+        );
+    }
+    // Integrity of any offered receipt (refuse a broken one by name).
     let mut receipt_summary = None;
-    if input.claims_verified {
-        if !matches!(mode, Mode::M2 | Mode::M3) {
-            return refuse(
-                "verified-claim-mode",
-                format!("{mode:?} cannot carry verified mathematical consolidation"),
-            );
-        }
-        let Some(receipt) = &input.replay_receipt else {
-            return refuse(
-                "replay-receipt-missing",
-                "a verified claim needs a replay receipt",
-            );
-        };
+    if let Some(receipt) = &input.replay_receipt {
         let (toolchain, source) = match (&input.observed_toolchain, &input.declared_toolchain) {
             (Some(t), _) => (t.clone(), "measured"),
             (None, Some(t)) => (t.clone(), "manifest-declared"),
@@ -425,6 +443,16 @@ pub fn account(input: AccountInput) -> MathematicalOutcome<Ledger> {
             Err((code, detail)) => return refuse(&code, detail),
         }
     }
+    if input.claims_verified {
+        // F01/F02: integrity is not authority, and a checked pair is not a
+        // checked archive. Fail closed until Phase 10 binds them.
+        return refuse(
+            ARCHIVE_VERIFICATION_UNAVAILABLE,
+            "receipt integrity is consistent, but no path here decodes the archive, \
+             maps every substitution to the declarations it rebuilds and runs the \
+             hardened verifier on exactly those (Phase 10 obligation)",
+        );
+    }
     if mode == Mode::M4
         && (input.demand.as_deref().unwrap_or("").trim().is_empty() || input.loss_ledger.is_empty())
     {
@@ -438,8 +466,18 @@ pub fn account(input: AccountInput) -> MathematicalOutcome<Ledger> {
         .shared
         .iter()
         .fold(0u64, |acc, f| acc.saturating_add(f.bytes));
-    let incremental_bytes = input
-        .incremental
+    // A supplied receipt is a required certificate: charged as incremental.
+    let mut incremental_files = input.incremental.clone();
+    if let Some(file) = &input.receipt_file {
+        if !seen.insert(file.path.clone()) {
+            return refuse(
+                "duplicate-cost-entry",
+                format!("{} is charged more than once", file.path),
+            );
+        }
+        incremental_files.push(file.clone());
+    }
+    let incremental_bytes = incremental_files
         .iter()
         .fold(archive.bytes, |acc, f| acc.saturating_add(f.bytes));
     let total = shared_bytes.saturating_add(incremental_bytes);
@@ -501,20 +539,47 @@ pub fn account(input: AccountInput) -> MathematicalOutcome<Ledger> {
         incremental_corpus_zlib9_bytes: input.incremental_zlib9_bytes,
         incremental_corpus_zstd19_bytes: input.incremental_zstd19_bytes,
         shared_infrastructure: input.shared,
-        incremental_corpus: input.incremental,
+        incremental_corpus: incremental_files,
         archive,
         source_baseline,
         literal_jsonl: input.literal_jsonl,
         ratios,
         beats,
-        verified_mathematical_consolidation: receipt_summary.is_some(),
+        verified_mathematical_consolidation: false,
         replay_receipt: receipt_summary,
+        cost_classes: serde_json::json!({
+            "declared_artifact_bytes": total,
+            "declared_by": "caller-manifest",
+            "declared_package_complete": false,
+            "reconstruction_complete": {
+                "status": "unchecked",
+                "bytes": null,
+                "reason": "no decoder run here shows the listed files rebuild the corpus; \
+                           unlisted interpreters, schemas or residuals may be required",
+            },
+            "verification_complete": {
+                "status": "unavailable",
+                "bytes": null,
+                "reason": "archive-to-proof correspondence is a Phase 10 obligation",
+            },
+        }),
+        mode_semantics: serde_json::json!({
+            "mode_declared_only": true,
+            "reconstruction_checked": false,
+            "demand_preservation_checked": false,
+            "detail": match mode {
+                Mode::M1 => "exact .lean source reconstruction was not checked",
+                Mode::M4 => "preservation of the declared demand was not checked",
+                Mode::M5 => "lossy: no reconstruction credit",
+                _ => "record reconstruction was not checked by the ledger; run aleph-ir-subst-verify",
+            },
+        }),
         demand: input.demand,
         loss_ledger: input.loss_ledger,
         kolmogorov_claimed: false,
         non_claims: vec![
             "byte counts are of the files listed; unlisted runtime (Lean toolchain, OS) is outside the ledger unless listed",
-            "a replay receipt is integrity-bound by SHA-256, not authenticated",
+            "a replay receipt is integrity-bound by SHA-256, not authenticated, and never establishes verified consolidation",
             "the ledger does not check that the archive decodes to the corpus; run the decoder/verifier for that",
             "no Lean reconstruction or corpus-wide compression is claimed",
         ],

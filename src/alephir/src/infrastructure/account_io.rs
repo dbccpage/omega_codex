@@ -251,18 +251,27 @@ pub fn load_account_input(
         None | Some(Value::Null) => None,
         Some(entry) => Some(measure(&base, entry, "literal-jsonl")?.0),
     };
-    let concat: Vec<u8> = blobs.concat();
-    let replay_receipt = match opt_str(m, "replay_receipt")? {
-        None => None,
+    let (replay_receipt, receipt_file) = match opt_str(m, "replay_receipt")? {
+        None => (None, None),
         Some(path) => {
-            let text = fs::read_to_string(resolve(&base, &path))
+            let bytes = fs::read(resolve(&base, &path))
                 .map_err(|e| refused("replay-receipt-missing", format!("{path}: {e}")))?;
-            Some(
-                parse_json_bounded(&text, MAX_JSON_DEPTH)
-                    .map_err(|e| refused("replay-receipt-schema", e.to_string()))?,
-            )
+            let text = String::from_utf8(bytes.clone())
+                .map_err(|e| refused("replay-receipt-schema", e.to_string()))?;
+            let value = parse_json_bounded(&text, MAX_JSON_DEPTH)
+                .map_err(|e| refused("replay-receipt-schema", e.to_string()))?;
+            let file = MeasuredFile {
+                path: path.replace('\\', "/"),
+                role: "replay-receipt".to_string(),
+                bytes: bytes.len() as u64,
+                sha256: sha256_hex(&bytes),
+                declared_sha256: None,
+            };
+            blobs.push(bytes);
+            (Some(value), Some(file))
         }
     };
+    let concat: Vec<u8> = blobs.concat();
     let mut loss_ledger = Vec::new();
     for item in list("loss_ledger")? {
         match item {
@@ -292,6 +301,7 @@ pub fn load_account_input(
         incremental_zlib9_bytes: zlib9_len(&concat).map_err(ManifestProblem::Error)?,
         incremental_zstd19_bytes: zstd19_len(&concat).map_err(ManifestProblem::Error)?,
         replay_receipt,
+        receipt_file,
         demand: opt_str(m, "demand")?,
         loss_ledger,
     })

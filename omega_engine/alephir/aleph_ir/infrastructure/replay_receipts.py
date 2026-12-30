@@ -12,13 +12,21 @@ SHA-256 to the payload it is offered for. It refuses (``ReceiptRefused``)
 otherwise; no receipt is ever written for an unresolved, conditional,
 specialized or vacuous result.
 
+This in-process run is the trusted execution path for *pair* evidence: it
+calls the existing hardened verifier, not a new one. The sealed receipt it
+returns is integrity-bound only; once it leaves this process it is as good
+as any self-sealed receipt and grants no authority (final repair F01).
+
 ``validate_live`` measures the toolchain itself (``lean --version`` of the
-configured binary) before calling the domain validator, so the toolchain a
-receipt is compared against is observed, not caller-asserted.
+configured binary) before calling the domain validator. Measuring the
+toolchain does not show that replay occurred; the result is
+``ReceiptIntegrity``, which never verifies.
 
 Binding the payload to the pair is the minter's statement: this module does
 not check that the payload (an archive) decodes to declarations that use the
-pair. That check is OPEN in ALEPHIR_REFACTOR_004_RECEIPT.md.
+pair, so every compression account refuses mathematical verification
+(``archive-verification-unavailable``) until Phase 10 implements that
+correspondence.
 """
 from __future__ import annotations
 

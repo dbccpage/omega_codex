@@ -381,17 +381,10 @@ fn verified_claim_needs_bound_receipt() {
         fx.set("replay_receipt", json!("receipt.json"));
         let (code, out) = fx.run(&[]);
         if expected == "ok" {
-            assert_eq!(code, 0, "{out}");
-            let ledger = payload(&out);
-            assert_eq!(ledger["verified_mathematical_consolidation"], true);
-            assert_eq!(
-                ledger["replay_receipt"]["toolchain_source"],
-                "manifest-declared"
-            );
-            assert_eq!(
-                ledger["replay_receipt"]["receipt_sha256"],
-                receipt["receipt_sha256"]
-            );
+            // F01 (final repair): an integrity-consistent, self-sealed
+            // receipt with every flag true still cannot verify.
+            assert_eq!(code, 11, "{out}");
+            assert_eq!(refusal_code(&out), "archive-verification-unavailable");
         } else {
             assert_eq!(code, 11, "{expected}: {out}");
             assert_eq!(refusal_code(&out), expected);
@@ -570,4 +563,120 @@ fn subst_verify_default_budget_refuses_wide_blowup() {
     assert_eq!(report["reasons"], json!(["expansion-budget"]), "{report}");
     assert_eq!(report["expanded_nodes_before_refusal"], 0);
     assert!(start.elapsed() < Duration::from_secs(20));
+}
+
+/// F01/F02 negative controls (final repair). Each receipt is sealed with a
+/// recomputed digest and passes integrity; none may verify.
+#[test]
+fn f02_negative_controls_never_verify() {
+    // (a) receipt for an unrelated declaration pair, bound to this archive.
+    // (b) receipt bound to an unrelated archive.
+    // (c) one-node mutation of the archive, then archive digest and receipt
+    //     payload digest recomputed.
+    // (d) receipt naming one transformation of an archive holding two.
+    let mut fx = Fixture::new("f02");
+    fx.set("mode", json!("M3"));
+    fx.set("toolchain", json!(TOOLCHAIN));
+    let archive_sha = sha256_hex(&fx.archive);
+    let mut cases: Vec<(&str, Map<String, Value>, Option<Vec<u8>>, &str)> = Vec::new();
+    let mut a = receipt_body(&archive_sha);
+    a.insert("left".into(), json!("Unrelated.x"));
+    a.insert("right".into(), json!("Unrelated.y"));
+    cases.push((
+        "unrelated-pair",
+        a,
+        None,
+        "archive-verification-unavailable",
+    ));
+    let b = receipt_body(&sha256_hex(b"some other archive"));
+    cases.push((
+        "unrelated-archive",
+        b,
+        None,
+        "replay-receipt-payload-mismatch",
+    ));
+    let mut mutated = fx.archive.clone();
+    mutated[0] ^= 1;
+    let c = receipt_body(&sha256_hex(&mutated));
+    cases.push((
+        "mutated-resealed",
+        c,
+        Some(mutated),
+        "archive-verification-unavailable",
+    ));
+    let mut d = receipt_body(&archive_sha);
+    d.insert("note".into(), json!("covers transformation 1 of 2"));
+    cases.push(("one-of-two", d, None, "archive-verification-unavailable"));
+    for (name, body, archive, expected) in cases {
+        let bytes = archive.unwrap_or_else(|| fx.archive.clone());
+        write(&fx.dir.join("archive.bin"), &bytes);
+        fx.set(
+            "archive",
+            json!({"path": "archive.bin", "sha256": sha256_hex(&bytes)}),
+        );
+        write(
+            &fx.dir.join("receipt.json"),
+            canonical(&sealed_receipt(body)).as_bytes(),
+        );
+        fx.set("replay_receipt", json!("receipt.json"));
+        fx.set(
+            "claims",
+            json!({"verified_mathematical_consolidation": true}),
+        );
+        let (code, out) = fx.run(&[]);
+        assert_eq!(code, 11, "{name}: {out}");
+        assert_eq!(refusal_code(&out), expected, "{name}");
+        // Without the claim the account is accepted and still unverified.
+        fx.set(
+            "claims",
+            json!({"verified_mathematical_consolidation": false}),
+        );
+        let (code, out) = fx.run(&[]);
+        if expected == "archive-verification-unavailable" {
+            assert_eq!(code, 0, "{name}: {out}");
+            let ledger = payload(&out);
+            assert_eq!(ledger["verified_mathematical_consolidation"], false);
+            assert_eq!(ledger["replay_receipt"]["authority"], "integrity-only");
+        } else {
+            assert_eq!(code, 11, "{name}: {out}");
+        }
+    }
+}
+
+/// F03: receipts are charged; costs are declared, not complete; mode
+/// semantics are reported unchecked.
+#[test]
+fn f03_cost_classes_and_mode_semantics() {
+    let mut fx = Fixture::new("f03");
+    let archive_sha = sha256_hex(&fx.archive);
+    fx.set("toolchain", json!(TOOLCHAIN));
+    let receipt = canonical(&sealed_receipt(receipt_body(&archive_sha)));
+    write(&fx.dir.join("receipt.json"), receipt.as_bytes());
+    fx.set("replay_receipt", json!("receipt.json"));
+    let (code, out) = fx.run(&[]);
+    assert_eq!(code, 0, "{out}");
+    let ledger = payload(&out);
+    let rules = fs::metadata(fx.dir.join("rules.json")).unwrap().len();
+    assert_eq!(
+        ledger["incremental_corpus_bytes"],
+        fx.archive.len() as u64 + rules + receipt.len() as u64
+    );
+    let classes = &ledger["cost_classes"];
+    assert_eq!(classes["declared_by"], "caller-manifest");
+    assert_eq!(classes["declared_package_complete"], false);
+    assert_eq!(classes["declared_artifact_bytes"], ledger["total_bytes"]);
+    assert_eq!(classes["reconstruction_complete"]["status"], "unchecked");
+    assert_eq!(classes["reconstruction_complete"]["bytes"], Value::Null);
+    assert_eq!(classes["verification_complete"]["status"], "unavailable");
+    for mode in ["M1", "M4"] {
+        fx.set("mode", json!(mode));
+        fx.set("demand", json!("dependency graph"));
+        fx.set("loss_ledger", json!(["proof bodies"]));
+        let (code, out) = fx.run(&[]);
+        assert_eq!(code, 0, "{mode}: {out}");
+        let sem = &payload(&out)["mode_semantics"];
+        assert_eq!(sem["mode_declared_only"], true);
+        assert_eq!(sem["reconstruction_checked"], false);
+        assert_eq!(sem["demand_preservation_checked"], false);
+    }
 }

@@ -17,7 +17,8 @@ so anyone who can run SHA-256 can seal a receipt. Validation therefore
 checks binding and consistency (payload digest, observed toolchain, axiom
 allowlist by exact full name, kernel and policy flags, non-circular pair,
 class-to-relation mapping); it does not prove the receipt came from a Lean
-process. That trust boundary is recorded in ALEPHIR_REFACTOR_004_RECEIPT.md.
+process, and it never establishes verified consolidation (final repair
+F01/F02). That trust boundary is recorded in ALEPHIR_REFACTOR_004_RECEIPT.md.
 """
 from __future__ import annotations
 

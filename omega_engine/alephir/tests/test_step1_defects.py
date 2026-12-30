@@ -250,13 +250,11 @@ class TestCompressionReplayBindingGate(unittest.TestCase):
                            "replay-evidence-unbound")
 
     def test_no_dormant_minting_machinery(self):
-        # Prefer deletion: no seal or mint function remains executable
-        # behind a private name.  ALEPHIR_REFACTOR_004 reintroduced
-        # ``CheckerValidatedReplay`` as the output of the receipt-bound
-        # ``checker_validate_replay`` (no longer dormant); the account
-        # re-validates its receipt, so a hand-built one confers nothing
-        # (tests/test_phase04_replay_receipt.py).
-        for name in ("_mint_checker_validated",
+        # Prefer deletion: no validated-evidence type, no seal, no
+        # mint function remains executable behind a private name.
+        # (ReceiptIntegrity, ALEPHIR_REFACTOR_004, carries integrity
+        # only and never verifies: tests/test_phase04_replay_receipt.py.)
+        for name in ("CheckerValidatedReplay", "_mint_checker_validated",
                      "_seal_for", "_seal_valid", "_SEAL_KEY",
                      "_BOUND_FIELDS"):
             self.assertFalse(hasattr(compression_module, name), name)

@@ -1,12 +1,13 @@
-"""ALEPHIR_REFACTOR_004: receipt-bound ``checker_validate_replay``.
+"""ALEPHIR_REFACTOR_004: receipt integrity, and no receipt authority.
 
 AuthorityEffect: None.
 
 Unit cases use the shared receipt cases file
 (tests/fixtures/replay_receipt_v1/cases.json), which the Rust accounting
 unit test reads too, so both validators are held to the same codes.  The
-live case mints a receipt from a real hardened ``verify_pairs`` run on a
-compiled module and feeds it through the account.
+live case mints genuine receipts from real hardened ``verify_pairs`` runs
+on a compiled module; after the final repair (F01/F02) none of them, nor
+any self-sealed receipt, establishes verified consolidation.
 
 Run:  python3 -m unittest tests.test_phase04_replay_receipt -v
 """
@@ -24,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from aleph_ir.domain import replay_receipt as rr  # noqa: E402
 from aleph_ir.domain.compression import (  # noqa: E402
-    CheckerValidatedReplay, CheckerValidationRefused,
+    CheckerValidationRefused, ReceiptIntegrity,
     CheckerValidationUnavailable, checker_validate_replay,
     compression_account,
 )
@@ -88,23 +89,26 @@ class CheckerValidateReplay(unittest.TestCase):
         with self.assertRaises(CheckerValidationUnavailable):
             checker_validate_replay(PAYLOAD, RELATION)
 
-    def test_valid_receipt_verifies_account(self):
-        receipt = rr.seal(good_body())
-        validated = checker_validate_replay(
+    def test_f01_self_sealed_receipt_cannot_verify(self):
+        # F01 negative control: a syntactically valid receipt, every flag
+        # true, digest recomputed, toolchain "observed" -- integrity holds,
+        # authority does not.
+        body = good_body()
+        for flag in ("kernel_checked", "policy_checked", "edge_promoted"):
+            body[flag] = True
+        receipt = rr.seal(body)
+        self.assertEqual(rr.receipt_digest(receipt), receipt["receipt_sha256"])
+        integrity = checker_validate_replay(
             PAYLOAD, RELATION, receipt, observed_toolchain=TOOLCHAIN)
-        out = account(evidence=[validated])
-        self.assertIs(out["verified_mathematical_consolidation"], True)
-        self.assertEqual(out["consolidation_status"], "verified-relation")
-        self.assertEqual(out["replay_evidence_class"], "checker-validated")
-        cert_bytes = len(PAYLOAD.encode("utf-8"))
-        self.assertEqual(out["certificate_cost"], cert_bytes)
-        self.assertEqual(out["consolidation_ratio_exact"],
-                         [100, 10 + 5 + 3 + cert_bytes + 2])
-        # A missing cost leaves the ratio unmeasured, never guessed.
-        partial = account(evidence=[validated], residual_cost=None)
-        self.assertIs(partial["verified_mathematical_consolidation"], True)
-        self.assertIsNone(partial["consolidation_ratio_exact"])
-        self.assertEqual(partial["consolidation_ratio"], "unmeasured")
+        self.assertIsInstance(integrity, ReceiptIntegrity)
+        self.assertEqual(integrity.authority, "integrity-only")
+        out = account(evidence=[integrity])
+        self.assertIsNone(out["verified_mathematical_consolidation"])
+        self.assertEqual(out["consolidation_status"],
+                         "archive-verification-unavailable")
+        self.assertEqual(out["replay_evidence_class"], "receipt-integrity-only")
+        self.assertIsNone(out["consolidation_ratio_exact"])
+        self.assertIsNone(out["certificate_cost"])
 
     def test_refusals(self):
         cases = {
@@ -133,16 +137,14 @@ class CheckerValidateReplay(unittest.TestCase):
             checker_validate_replay(PAYLOAD, RELATION, tampered,
                                     observed_toolchain=TOOLCHAIN)
         self.assertEqual(ctx.exception.code, "replay-receipt-digest-mismatch")
-        # Receipt for another relation than the one requested.
         with self.assertRaises(CheckerValidationRefused):
             checker_validate_replay(PAYLOAD, "logical equivalence",
                                     rr.seal(good_body()),
                                     observed_toolchain=TOOLCHAIN)
 
     def test_hand_built_wrapper_confers_nothing(self):
-        # Forged wrapper whose receipt is for a different payload / toolchain.
         receipt = rr.seal(good_body())
-        forged = CheckerValidatedReplay(
+        forged = ReceiptIntegrity(
             payload_sha256=PAYLOAD_SHA, relation=RELATION,
             observed_toolchain="Lean (version 9.9.9)",
             receipt_json=rr.canonical_bytes(receipt).decode("utf-8"),
@@ -151,32 +153,22 @@ class CheckerValidateReplay(unittest.TestCase):
         self.assertIsNone(out["verified_mathematical_consolidation"])
         self.assertEqual(out["consolidation_status"],
                          "malformed-replay-evidence")
-        # Validated evidence for another payload does not apply.
-        validated = checker_validate_replay(
+        integrity = checker_validate_replay(
             PAYLOAD, RELATION, receipt, observed_toolchain=TOOLCHAIN)
-        other = account(cert_payload="another archive", evidence=[validated])
+        other = account(cert_payload="another archive", evidence=[integrity])
         self.assertIsNone(other["verified_mathematical_consolidation"])
         self.assertEqual(other["consolidation_status"],
                          "replay-evidence-unbound")
 
     def test_hard_refusals_beat_receipt(self):
-        validated = checker_validate_replay(
+        integrity = checker_validate_replay(
             PAYLOAD, RELATION, rr.seal(good_body()),
             observed_toolchain=TOOLCHAIN)
         cert = {"payload": PAYLOAD, "digest": PAYLOAD_SHA,
                 "relation": RELATION, "axioms": ["sorryAx"]}
-        out = account(evidence=[validated], certificates=[cert])
+        out = account(evidence=[integrity], certificates=[cert])
         self.assertEqual(out["consolidation_status"], "sorryAx")
         self.assertIsNone(out["verified_mathematical_consolidation"])
-        # One unverified certificate makes the whole account unverified.
-        second = {"payload": "x", "relation": RELATION,
-                  "digest": hashlib.sha256(b"x").hexdigest()}
-        good = {"payload": PAYLOAD, "digest": PAYLOAD_SHA,
-                "relation": RELATION}
-        mixed = account(evidence=[validated], certificates=[good, second])
-        self.assertEqual(mixed["consolidation_status"],
-                         "replay-evidence-unbound")
-        self.assertIsNone(mixed["verified_mathematical_consolidation"])
 
 
 GOOD = """
@@ -227,13 +219,55 @@ class LiveMint(unittest.TestCase):
             self.assertEqual(receipt["verify_class"], "proved-logical-iff")
             self.assertEqual(rr.receipt_digest(receipt),
                              receipt["receipt_sha256"])
-            validated = replay_receipts.validate_live(
-                PAYLOAD, "logical equivalence", receipt, lenv)
-            out = account(evidence=[validated], relation="logical equivalence",
-                          certificates=[{"payload": PAYLOAD,
-                                         "digest": PAYLOAD_SHA,
-                                         "relation": "logical equivalence"}])
-            self.assertIs(out["verified_mathematical_consolidation"], True)
+            iff = "logical equivalence"
+
+            def cert(payload):
+                return {"payload": payload, "relation": iff,
+                        "digest": hashlib.sha256(
+                            payload.encode("utf-8")).hexdigest()}
+
+            # Genuine receipt, bound to this payload: integrity only.
+            integrity = replay_receipts.validate_live(
+                PAYLOAD, iff, receipt, lenv)
+            out = account(evidence=[integrity], relation=iff,
+                          certificates=[cert(PAYLOAD)])
+            self.assertIsNone(out["verified_mathematical_consolidation"])
+            self.assertEqual(out["consolidation_status"],
+                             "archive-verification-unavailable")
+            # F02 negative controls, all with genuine receipts.
+            # (1) genuine receipt for an unrelated declaration pair:
+            # A.S/B.T says nothing about an archive consolidating X/Y.
+            unrelated_pair_archive = '{"consolidates":["X.p","Y.q"]}'
+            r1 = replay_receipts.mint_replay_receipt(
+                unrelated_pair_archive, pair, LeanEnv(
+                    imports=("Good",), lean_path=(str(root),),
+                    workdir=root / "c1"))
+            i1 = replay_receipts.validate_live(
+                unrelated_pair_archive, iff, r1, lenv)
+            # (2) genuine receipt associated with an unrelated archive.
+            with self.assertRaises(CheckerValidationRefused):
+                replay_receipts.validate_live("unrelated archive", iff,
+                                              receipt, lenv)
+            # (3) one-node mutation, archive and receipt digests recomputed.
+            mutated = PAYLOAD.replace("bytes", "bytez")
+            r3 = rr.seal(dict(receipt, payload_sha256=hashlib.sha256(
+                mutated.encode("utf-8")).hexdigest()))
+            i3 = replay_receipts.validate_live(mutated, iff, r3, lenv)
+            # (4) archive with one verified and one unverified transformation.
+            two = '{"transformations":["A.S~B.T","C.u~D.v"]}'
+            r4 = replay_receipts.mint_replay_receipt(two, pair, LeanEnv(
+                imports=("Good",), lean_path=(str(root),),
+                workdir=root / "c4"))
+            i4 = replay_receipts.validate_live(two, iff, r4, lenv)
+            for payload, item in ((unrelated_pair_archive, i1),
+                                  (mutated, i3), (two, i4)):
+                with self.subTest(payload=payload):
+                    res = account(evidence=[item], relation=iff,
+                                  certificates=[cert(payload)])
+                    self.assertIsNone(
+                        res["verified_mathematical_consolidation"])
+                    self.assertEqual(res["consolidation_status"],
+                                     "archive-verification-unavailable")
             # Specialized agreement never mints.
             lenv2 = LeanEnv(imports=("Good",), lean_path=(str(root),),
                             workdir=root / "checks2")
