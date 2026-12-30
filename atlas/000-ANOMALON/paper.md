@@ -120,7 +120,7 @@ Its section numbers are kept, and its build counts are those recorded at the tim
 
 Results in this document hold only on explicit **terms**: the carrier types, predicate assumptions, transition signatures, and exact rational arithmetic declared in `anomalon_v000/lean/AnomalonV000/`. No claim extends beyond its Lean 4.35.0 statement or implies empirical properties of physical systems or trained language models.
 
-The initial formalization performed four operations on the Anomalon Foundations corpus ([foundation question](foundations/foundations_v0.1.md), [foundations v2](foundations/foundations_v2.md), [foundations v3](foundations/foundations_v3.md)) and the committed pass-1 artifact (`anomalon_v000/lean/001_monotone_acquisition.lean`, commit `cadf195c02`):
+The initial formalization performed four operations on the Anomalon Foundations corpus ([foundation question](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v0.1.md), [foundations v2](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v2.md), [foundations v3](https://github.com/dbccpage/omega_codex/blob/e3109821f4/experiments/.0_project_anomalon_codename_woland/foundations/foundations_v3.md)) and the committed pass-1 artifact (`anomalon_v000/lean/001_monotone_acquisition.lean`, commit `cadf195c02`):
 
 1. **Audits pass-1 independently**, recording 5 elaboration errors, 4 `sorryAx`-polluted theorems, and 7 Mathlib duplications without mutating the historical pass-1 files.
 2. **Deduplicates against canonical Aleph owners** in `fm/lean/Aleph/` instead of re-formalizing existing obstruction, refinement, and custody lemmas.
