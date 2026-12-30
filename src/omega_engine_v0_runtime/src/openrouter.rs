@@ -22,6 +22,9 @@ use crate::secrets::{redact_secrets, SecretString};
 
 pub const DEFAULT_MAX_MICROUSD: u64 = 250_000; // $0.25 hard cap (D5)
 
+/// Charge per token when a paid provider reports no cost ($10 per million).
+pub const UNREPORTED_MICROUSD_PER_TOKEN: u64 = 10;
+
 pub struct LiveHttpModelPort {
     pub meta_by_key: BTreeMap<String, ModelMeta>,
     pub keys_by_provider: BTreeMap<String, SecretString>,
@@ -29,6 +32,10 @@ pub struct LiveHttpModelPort {
     pub max_microusd: u64,
     pub spent_microusd: u64,
     pub timeout_secs: u64,
+    /// Sampling temperature in thousandths. 0 repeats itself.
+    pub temperature_milli: u64,
+    /// Keep each reply under `runs/_partial_replies`, one file per seat.
+    pub save_partial: bool,
 }
 
 impl LiveHttpModelPort {
@@ -36,13 +43,27 @@ impl LiveHttpModelPort {
         self.keys_by_provider.values().collect()
     }
 
-    fn build_request_body(slug: &str, prompt: &str, max_tokens: u64) -> String {
+    fn build_request_body(slug: &str, prompt: &str, max_tokens: u64, temperature_milli: u64) -> String {
         format!(
-            "{{\"model\":{},\"messages\":[{{\"role\":\"user\",\"content\":{}}}],\"temperature\":0,\"max_tokens\":{}}}",
+            "{{\"model\":{},\"messages\":[{{\"role\":\"user\",\"content\":{}}}],\"temperature\":{}.{:03},\"max_tokens\":{}}}",
             json_escape(slug),
             json_escape(prompt),
+            temperature_milli / 1000,
+            temperature_milli % 1000,
             max_tokens
         )
+    }
+
+    /// Provider-reported `cost` in USD, rounded up to whole micro-USD.
+    fn parse_cost_microusd(src: &str) -> Option<u64> {
+        let start = src.find("\"cost\":")? + "\"cost\":".len();
+        let number: String = src[start..]
+            .trim_start()
+            .chars()
+            .take_while(|c| c.is_ascii_digit() || matches!(c, '.' | 'e' | 'E' | '-' | '+'))
+            .collect();
+        let usd: f64 = number.parse().ok()?;
+        (usd.is_finite() && usd >= 0.0).then(|| (usd * 1e6).ceil() as u64)
     }
 
     fn parse_json_str_after(src: &str, key: &str) -> Option<String> {
@@ -133,7 +154,7 @@ impl ModelPort for LiveHttpModelPort {
                 )
             })?)
         };
-        let body = Self::build_request_body(&meta.slug, prompt, meta.max_output_tokens);
+        let body = Self::build_request_body(&meta.slug, prompt, meta.max_output_tokens, self.temperature_milli);
         // Write request JSON to a temp file so large prompts never hit Windows argv limits.
         // The API key stays exclusively on stdin via `curl --config -`.
         let body_path = std::env::temp_dir().join(format!(
@@ -236,6 +257,15 @@ impl ModelPort for LiveHttpModelPort {
                 ),
             ));
         }
+        let tokens = Self::parse_json_u64_after(resp_body, "total_tokens").unwrap_or(0);
+        if meta.cost_class != CostClass::Free {
+            // An unreported cost is charged at a deliberately high rate, so the
+            // cap still bites. Charged before the empty-reply check: those bill too.
+            self.spent_microusd = self.spent_microusd.saturating_add(
+                Self::parse_cost_microusd(resp_body)
+                    .unwrap_or_else(|| tokens.max(1).saturating_mul(UNREPORTED_MICROUSD_PER_TOKEN)),
+            );
+        }
         let text = Self::parse_json_str_after(resp_body, "content").unwrap_or_default();
         if text.trim().is_empty() {
             return Err(ProviderFailure::new(
@@ -243,7 +273,6 @@ impl ModelPort for LiveHttpModelPort {
                 format!("empty content from {}", seat.model_id),
             ));
         }
-        let tokens = Self::parse_json_u64_after(resp_body, "total_tokens").unwrap_or(0);
         let finish = Self::parse_json_str_after(resp_body, "finish_reason")
             .unwrap_or_else(|| "unknown".to_string());
         eprintln!(
@@ -257,7 +286,7 @@ impl ModelPort for LiveHttpModelPort {
         // Save raw reply immediately so a later seat timeout never loses completed work.
         let save_dir =
             std::path::PathBuf::from("src/omega_engine_v0_runtime/runs/_partial_replies");
-        if std::fs::create_dir_all(&save_dir).is_ok() {
+        if self.save_partial && std::fs::create_dir_all(&save_dir).is_ok() {
             let safe = redact_secrets(&text, &self.secrets_slice());
             let _ = std::fs::write(save_dir.join(format!("{}.md", seat.name)), safe.as_bytes());
         }
@@ -272,9 +301,79 @@ impl ModelPort for LiveHttpModelPort {
     }
 }
 
+impl crate::quip_pilot::Tempered for LiveHttpModelPort {
+    fn set_temperature_milli(&mut self, t: u64) {
+        self.temperature_milli = t;
+    }
+    fn spent_microusd(&self) -> u64 {
+        self.spent_microusd
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn reported_cost_is_read_and_rounded_up() {
+        let f = LiveHttpModelPort::parse_cost_microusd;
+        assert_eq!(f("{\"usage\":{\"cost\":0.0001234,\"x\":1}}"), Some(124));
+        assert_eq!(f("{\"usage\":{\"cost\":1.5e-05}}"), Some(15));
+        assert_eq!(f("{\"usage\":{\"cost\":null}}"), None);
+        assert_eq!(f("{\"usage\":{\"cost_details\":{}}}"), None);
+    }
+
+    #[test]
+    fn temperature_reaches_the_request() {
+        let body = LiveHttpModelPort::build_request_body("m", "p", 9, 1000);
+        assert!(body.contains("\"temperature\":1.000"));
+        assert!(LiveHttpModelPort::build_request_body("m", "p", 9, 0).contains("\"temperature\":0.000"));
+    }
+
+    /// A one-shot local server stands in for a paid provider.
+    #[test]
+    fn spend_is_counted_and_the_next_call_is_refused_at_the_cap() {
+        use std::io::Read;
+        let server = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+        let addr = server.local_addr().unwrap();
+        let handle = std::thread::spawn(move || {
+            let (mut c, _) = server.accept().unwrap();
+            let mut seen = Vec::new();
+            let mut buf = [0u8; 4096];
+            while !String::from_utf8_lossy(&seen).contains("max_tokens") {
+                let n = c.read(&mut buf).unwrap();
+                seen.extend_from_slice(&buf[..n]);
+            }
+            let body = "{\"choices\":[{\"message\":{\"content\":\"hi\"},\"finish_reason\":\"stop\"}],\"usage\":{\"total_tokens\":7,\"cost\":0.0002}}";
+            write!(c, "HTTP/1.1 200 OK\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}", body.len()).unwrap();
+        });
+        let mut meta = BTreeMap::new();
+        meta.insert(
+            "local:paid".to_string(),
+            ModelMeta {
+                slug: "m".into(),
+                endpoint: format!("http://{addr}/v1/chat/completions"),
+                provider: "local".into(),
+                cost_class: CostClass::Metered,
+                max_output_tokens: 16,
+            },
+        );
+        let mut port = LiveHttpModelPort {
+            meta_by_key: meta,
+            keys_by_provider: BTreeMap::new(),
+            allow_paid: true,
+            max_microusd: 200,
+            spent_microusd: 0,
+            timeout_secs: 5,
+            temperature_milli: 0,
+            save_partial: false,
+        };
+        let seat = Seat::new("spend_test", "local:paid");
+        assert_eq!(port.call(&seat, "hello").unwrap().text, "hi");
+        handle.join().unwrap();
+        assert_eq!(port.spent_microusd, 200);
+        assert_eq!(port.call(&seat, "hello").unwrap_err().kind, ProviderErrorKind::PaidRefused);
+    }
 
     #[test]
     fn paid_model_refused_without_allow_paid_and_at_cap() {
@@ -296,6 +395,8 @@ mod tests {
             max_microusd: DEFAULT_MAX_MICROUSD,
             spent_microusd: 0,
             timeout_secs: 5,
+            temperature_milli: 0,
+            save_partial: false,
         };
         let seat = Seat::new("koroviev", "openrouter:paid-1");
         let err = port.call(&seat, "hello").unwrap_err();

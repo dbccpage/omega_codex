@@ -7,10 +7,13 @@
 //!                [--preset retinue_v1] [--prompt-family NAME] [--prompt TEXT] [--claim-id c1]
 //!                [--claim-stmt "(x+1)**2 == x**2 + 2*x + 1"]
 //!                [--out-dir DIR]
+//!   omega-v0 quip-pilot --items FILE.tsv --out FILE.jsonl --model KEY [--allow-paid]
+//!                [--max-microusd 250000] [--readings 5] [--shard I/N] [--max-output-tokens 3000]
 //! AuthorityEffect: None.
 
 mod config;
 mod openrouter;
+mod quip_pilot;
 mod secrets;
 mod store;
 
@@ -266,6 +269,50 @@ fn execute_with_port<M: ModelPort>(
     Ok(())
 }
 
+fn quip_pilot_command(args: &[String], loaded: &config::LoadedRoster) -> Result<(), String> {
+    let need = |flag: &str| arg_val(args, flag).ok_or_else(|| format!("{flag} is required"));
+    let number = |flag: &str, default: u64| match arg_val(args, flag) {
+        Some(v) => v.parse::<u64>().map_err(|_| format!("{flag} must be a whole number")),
+        None => Ok(default),
+    };
+    let model = need("--model")?;
+    let mut meta = loaded.meta_by_key.get(&model).cloned().ok_or_else(|| format!("unknown model key {model}"))?;
+    meta.max_output_tokens = number("--max-output-tokens", 3000)?;
+    let text = std::fs::read_to_string(need("--items")?).map_err(|e| e.to_string())?;
+    let shard = arg_val(args, "--shard").unwrap_or_else(|| "0/1".into());
+    let (i, n) = shard
+        .split_once('/')
+        .and_then(|(i, n)| Some((i.parse::<usize>().ok()?, n.parse::<usize>().ok()?)))
+        .filter(|(i, n)| i < n)
+        .ok_or("--shard must be I/N with I < N")?;
+    let items: Vec<_> = quip_pilot::parse_items(&text)?
+        .into_iter()
+        .enumerate()
+        .filter(|(j, _)| j % n == i)
+        .map(|(_, item)| item)
+        .collect();
+    let mut keys = BTreeMap::new();
+    if let Some(name) = key_name_for_provider(&meta.provider) {
+        if let Some(secret) = load_secret(Some(&repo_root().join(".env")), name) {
+            keys.insert(meta.provider.clone(), secret);
+        }
+    }
+    let mut port = LiveHttpModelPort {
+        meta_by_key: BTreeMap::from([(model.clone(), meta)]),
+        keys_by_provider: keys,
+        allow_paid: args.iter().any(|a| a == "--allow-paid"),
+        max_microusd: number("--max-microusd", DEFAULT_MAX_MICROUSD)?,
+        spent_microusd: 0,
+        timeout_secs: 90,
+        temperature_milli: 0,
+        save_partial: false,
+    };
+    let readings = number("--readings", 5)? as usize;
+    let (ok, failed) = quip_pilot::run(&mut port, &model, &items, readings, &PathBuf::from(need("--out")?))?;
+    println!("measured {ok}, failed {failed}, spent {} micro-USD", port.spent_microusd);
+    Ok(())
+}
+
 fn main() {
     let args: Vec<String> = std::env::args().collect();
     let cmd = args.get(1).map(String::as_str).unwrap_or("help");
@@ -365,6 +412,8 @@ fn main() {
                     max_microusd,
                     spent_microusd: 0,
                     timeout_secs: 90,
+                    temperature_milli: 0,
+                    save_partial: true,
                 };
                 let redact_refs: Vec<&SecretString> = redact_keys.iter().collect();
                 execute_with_port(
@@ -425,9 +474,15 @@ fn main() {
                 std::process::exit(1);
             }
         }
+        "quip-pilot" => {
+            if let Err(e) = quip_pilot_command(&args, &loaded) {
+                eprintln!("error: {e}");
+                std::process::exit(1);
+            }
+        }
         _ => {
             println!(
-                "omega-v0 roster | run [--dry-run | --live] [--allow-paid] [--max-microusd 250000]"
+                "omega-v0 roster | quip-pilot | run [--dry-run | --live] [--allow-paid] [--max-microusd 250000]"
             );
         }
     }
