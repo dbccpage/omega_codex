@@ -15,7 +15,7 @@
 use crate::domain::egraph::{cluster_statements, rules_from_record, EGraphReport, RuleRefusal};
 use crate::domain::schema_codec::{self, Archive, Entry, EntryBody, DECODER_SOURCE};
 use crate::domain::schema_mine::{
-    canonical_schema, check_tree, generalize, instantiate, match_schema, template_weight, tree_size, Schema,
+    canonical_schema, check_tree, generalize, HoleKind, instantiate, match_schema, template_weight, tree_size, Schema,
 };
 use crate::infrastructure::account_io::{zlib9_len, zstd19_len};
 use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
@@ -94,6 +94,9 @@ pub struct SplitLedger {
     pub invalid_statements: usize,
     pub matched: usize,
     pub encoded_by_schema: usize,
+    /// Statements encoded by a schema with at least `2 * min_weight` non-hole
+    /// nodes: excludes the binder-prefix-only templates that dominate counts.
+    pub encoded_by_heavy_schema: usize,
     /// `[encoded_by_schema, statements]`, exact integers.
     pub match_rate: [usize; 2],
     pub baseline_dag: Bytes,
@@ -125,6 +128,8 @@ pub struct MiningStats {
     pub candidates: usize,
     pub candidates_evaluated: usize,
     pub accepted: usize,
+    /// Hole kinds over all accepted schemas: closed, pattern, level.
+    pub accepted_hole_kinds: [usize; 3],
 }
 
 #[derive(Clone, Debug, Serialize)]
@@ -344,6 +349,7 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
         candidates: 0,
         candidates_evaluated: 0,
         accepted: 0,
+        accepted_hole_kinds: [0; 3],
     };
     let mut cands: BTreeMap<String, (Schema, usize)> = BTreeMap::new();
     for members in groups.values_mut() {
@@ -419,6 +425,14 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
         }
     }
     stats.accepted = accepted.len();
+    for h in accepted.iter().flat_map(|s| &s.holes) {
+        stats.accepted_hole_kinds[match h.kind {
+            HoleKind::Closed => 0,
+            HoleKind::Pattern => 1,
+            HoleKind::Level => 2,
+        }] += 1;
+    }
+    let heavy: Vec<bool> = accepted.iter().map(|s| template_weight(&s.template) >= 2 * opts.min_weight).collect();
 
     // ---- held-out: match only
     let held_choice: Vec<_> = held.iter().map(|st| best(&accepted, st)).collect();
@@ -451,11 +465,13 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
     };
     let ledger = |sts: &[Stmt], ch: &[Option<(usize, Vec<Value>)>], matched: usize, base: &[u8], arch: &[u8], src: &[PathBuf], exact_n: usize| -> Result<SplitLedger, EngineError> {
         let used = ch.iter().filter(|c| c.is_some()).count();
+        let heavy_used = ch.iter().filter(|c| c.as_ref().is_some_and(|c| heavy[c.0])).count();
         Ok(SplitLedger {
             statements: sts.len(),
             invalid_statements: sts.iter().filter(|s| !s.valid).count(),
             matched,
             encoded_by_schema: used,
+            encoded_by_heavy_schema: heavy_used,
             match_rate: [used, sts.len()],
             baseline_dag: measure(base)?,
             schema_archive: measure(arch)?,
@@ -484,8 +500,8 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
             index: i,
             weight: template_weight(&s.template),
             holes: s.holes.len(),
-            pattern_holes: s.holes.iter().filter(|h| h.kind == crate::domain::schema_mine::HoleKind::Pattern).count(),
-            level_holes: s.holes.iter().filter(|h| h.kind == crate::domain::schema_mine::HoleKind::Level).count(),
+            pattern_holes: s.holes.iter().filter(|h| h.kind == HoleKind::Pattern).count(),
+            level_holes: s.holes.iter().filter(|h| h.kind == HoleKind::Level).count(),
             train_uses: choice.iter().filter(|c| c.as_ref().is_some_and(|c| c.0 == i)).count(),
             heldout_uses: held_choice.iter().filter(|c| c.as_ref().is_some_and(|c| c.0 == i)).count(),
             template: s.template.clone(),
