@@ -5,14 +5,32 @@ and string literals with ``\\\\`` and ``\\"`` escapes so ``sorry`` tokens inside
 comments or strings never produce false positives and ``/-`` inside strings or
 line comments never corrupt comment nesting depth.  Raw strings (``r"..."`` and
 ``r#"..."#``) have no escapes, so a backslash before the closing quote does not
-keep the string open.
+keep the string open.  The holes of an interpolated string (``s!"{x}"``) are code
+and are kept.
+
+Whether ``"...{"`` is interpolated depends on the syntax before it.  The openers of
+core Lean and an adjacent ``name!"`` are recognized; a macro that interpolates a
+plain string after some other word is not.
 
 Repairs CM33(d). AuthorityEffect: None.
 """
 
 from __future__ import annotations
 
+import re
 from collections.abc import Sequence
+
+_STRING_MARK = "\0"
+_INTERPOLATION_OPENER = re.compile(
+    r"""(?:
+        (?<![\w.]) (?:[smf]|println|report\w*) ! \s*
+      | (?<![\w.]) (?!panic!) \w+ !
+      | \b (?:dbg_trace|throwError) \s*
+      | \b (?:throwErrorAt|throwNamedError(?:At)?|log\w*Named\w*) \s [^\n\0]* \n? \s*
+      | \b (?:trace|trace_goal|Macro\.trace|aesop_trace!) \[ [^\]\n]* \] \s*
+    )\Z""",
+    re.VERBOSE,
+)
 
 
 def _is_ident_char(ch: str) -> bool:
@@ -33,7 +51,10 @@ def strip_lean_comments_by_line(lines: Sequence[str]) -> list[str]:
     """Return one code-only string per input line with comments and strings blanked."""
     block_depth = 0
     in_string = False
+    interpolated = False
     raw_hashes: int | None = None
+    holes: list[int] = []  # open interpolation holes, each with its count of inner braces
+    recent = ""  # code read so far, with strings marked, to recognize an opener
     out_lines: list[str] = []
 
     for line in lines:
@@ -74,6 +95,13 @@ def strip_lean_comments_by_line(lines: Sequence[str]) -> list[str]:
                     in_string = False
                     i += 1
                     out.append(" ")
+                    recent += _STRING_MARK
+                elif ch == "{" and interpolated:
+                    in_string = False
+                    holes.append(0)
+                    i += 1
+                    out.append(" ")
+                    recent += _STRING_MARK
                 else:
                     i += 1
                 continue
@@ -91,6 +119,7 @@ def strip_lean_comments_by_line(lines: Sequence[str]) -> list[str]:
                 raw_hashes = hashes
                 i += hashes + 2
                 out.append(" ")
+                recent += _STRING_MARK
                 continue
             if ch == "'" and (i == 0 or not _is_ident_char(line[i - 1])):
                 if i + 3 < n and line[i + 1] == "\\" and line[i + 3] == "'":
@@ -103,14 +132,26 @@ def strip_lean_comments_by_line(lines: Sequence[str]) -> list[str]:
                     continue
             if ch == '"':
                 in_string = True
+                interpolated = _INTERPOLATION_OPENER.search(recent[-200:]) is not None
                 i += 1
                 out.append(" ")
                 continue
+            if holes and ch == "{":
+                holes[-1] += 1
+            elif holes and ch == "}":
+                if holes[-1] == 0:
+                    holes.pop()
+                    in_string = interpolated = True
+                    i += 1
+                    out.append(" ")
+                    continue
+                holes[-1] -= 1
 
             out.append(ch)
+            recent += ch
             i += 1
 
         out_lines.append("".join(out))
+        recent = recent[-200:] + "\n"
         # Lean 4 string literals may span lines; keep in_string state as-is.
     return out_lines
-

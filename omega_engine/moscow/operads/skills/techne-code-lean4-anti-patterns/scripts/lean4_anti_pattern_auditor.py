@@ -63,7 +63,8 @@ def _walk(root: Path) -> Iterable[Path]:
 
 
 def _lean_code(text: str) -> List[tuple[int, str]]:
-    """Return (line_number, code) with comments and string contents removed."""
+    """Return (line_number, code) with comments and string text removed. Holes of
+    interpolated strings are code and stay."""
     return [
         (number, code.strip())
         for number, code in enumerate(strip_lean_comments_by_line(text.splitlines()), 1)
@@ -73,9 +74,41 @@ def _lean_code(text: str) -> List[tuple[int, str]]:
 IMPORT = re.compile(r"^\s*(?:public\s+|private\s+|meta\s+)*import\s+(?:all\s+)?([^\s]+)")
 
 
+def _module_path(source: Path, module: str) -> Path:
+    """Path of a module without its suffix."""
+    return source.joinpath(*(quoted or plain for quoted, plain in re.findall(r"«([^»]*)»|([^.«»]+)", module)))
+
+
 def _module_file(source: Path, module: str) -> Path:
-    parts = [quoted or plain for quoted, plain in re.findall(r"«([^»]*)»|([^.«»]+)", module)]
-    return source.joinpath(*parts[:-1], parts[-1] + ".lean")
+    path = _module_path(source, module)
+    return path.with_name(path.name + ".lean")
+
+
+def _glob_files(source: Path, glob: str) -> List[Path]:
+    """Lake's three globs: `A` is A, `A.+` is its submodules, `A.*` is both."""
+    if not glob.endswith((".*", ".+")):
+        return [_module_file(source, glob)]
+    inside = sorted(_module_path(source, glob[:-2]).rglob("*.lean"))
+    return inside if glob.endswith(".+") else [_module_file(source, glob[:-2]), *inside]
+
+
+def _names(value: Any) -> List[str]:
+    return [value] if isinstance(value, str) else list(value)
+
+
+def _target_files(config: Path, package: Path) -> List[Path]:
+    """Files that the targets of `config` with source folder `package` build directly."""
+    data = tomllib.loads(config.read_text(encoding="utf-8"))
+    base = config.parent / data.get("srcDir", ".")
+    files: List[Path] = []
+    for lib in data.get("lean_lib", []):
+        if (base / lib.get("srcDir", ".")).resolve() == package:
+            for glob in _names(lib.get("globs", lib.get("roots", lib["name"]))):
+                files += _glob_files(package, glob)
+    for exe in data.get("lean_exe", []):
+        if (base / exe.get("srcDir", ".")).resolve() == package:
+            files.append(_module_file(package, exe.get("root", exe["name"])))
+    return files
 
 
 def unbuilt_files(package: Path) -> List[Path]:
@@ -87,14 +120,7 @@ def unbuilt_files(package: Path) -> List[Path]:
     for config in [package / "lakefile.toml", *sorted(package.glob("*/lakefile.toml"))]:
         if not config.is_file():
             continue
-        data = tomllib.loads(config.read_text(encoding="utf-8"))
-        for kind, key in (("lean_lib", "roots"), ("lean_lib", "globs"), ("lean_exe", "root")):
-            for target in data.get(kind, []):
-                if (config.parent / target.get("srcDir", ".")).resolve() != package:
-                    continue
-                named = target.get(key, target.get("name", []) if key != "globs" else [])
-                for module in [named] if isinstance(named, str) else named:
-                    queue.append(_module_file(package, module))
+        queue += _target_files(config, package)
     while queue:
         path = queue.pop()
         if path in reached or not path.is_file():

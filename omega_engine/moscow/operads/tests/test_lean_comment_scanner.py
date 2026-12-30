@@ -175,3 +175,42 @@ def test_registered_hunter_healthy_certifications_truthful(tmp_path: Path) -> No
     dirty_receipt = hunter.run_hunter([dirty_lean], tmp_path)
     assert dirty_receipt.status == "FINDINGS"
     assert dirty_receipt.healthy_certifications == []
+
+
+def test_code_in_interpolation_holes_is_kept() -> None:
+    kept = [
+        's!"{(show Nat from sorry)}"',
+        's!"a } {f {x := 1} sorry} b"',
+        's!"{s!"{sorry}"}"',
+        's!"{"}"} {sorry}"',
+        "s!\"{'}'} {sorry}\"",
+        's!"{1 /- } -/ + sorry}"',
+        'throwError "x {sorry}"',
+        'throwErrorAt stx "x {sorry}"',
+        'trace[Meta.debug] "x {sorry}"',
+        'dbg_trace "x {sorry}"',
+        'println! "x {sorry}"',
+        's!"{1}" ++ sorry',
+        's!"x {\n  sorry\n}"',
+    ]
+    for text in kept:
+        assert "sorry" in "\n".join(strip_lean_comments_by_line(text.split("\n"))), text
+
+
+def test_interpolated_string_text_is_blanked() -> None:
+    for text in (
+        '"{sorry}"',
+        's!"sorry {1} sorry"',
+        's!"\\{sorry}"',
+        's!"{1 /- sorry -/}"',
+        's!"{"sorry"}"',
+        's!"{1}" ++ "{sorry}"',
+        'r"{sorry}"',
+        'f "{sorry}"',
+    ):
+        assert "sorry" not in "".join(strip_lean_comments_by_line([text])), text
+
+
+def test_hunter_reports_sorry_in_interpolation_hole(tmp_path: Path) -> None:
+    findings = _scan_text(tmp_path, "hole.lean", 'def hidden : String := s!"{(show Nat from sorry)}"\n')
+    assert [f.pattern_id for f in findings] == ["AP_LN_001"]

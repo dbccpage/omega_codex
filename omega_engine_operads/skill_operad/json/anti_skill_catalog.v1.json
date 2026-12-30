@@ -115,7 +115,7 @@
       "name": "lean_file_outside_build_targets",
       "language": "lean4",
       "source_path": "omega_engine_operads/patterns/anti/lean4/AP_LN_005_lean_file_outside_build_targets.md",
-      "source_sha256": "c2e32cb70b91952469da79fcebdfa597fa8095333afd9e7c40a29431ee396ea9",
+      "source_sha256": "d5b46b7de9be92df923074c3d0940bfc978a443cb2a979a7d7126123f22bb581",
       "source_colours": [
         "Proof"
       ],
@@ -175,7 +175,7 @@
       "name": "undecidability_over_all_functions",
       "language": "lean4",
       "source_path": "omega_engine_operads/patterns/anti/lean4/AP_LN_008_undecidability_over_all_functions.md",
-      "source_sha256": "44ecab97a260382895bfb22247fb0b4e29354959867e27c614ad0126af971d97",
+      "source_sha256": "d533fa9150330d4dad2a13e160207f2b7372bb34dafaab62884bd45b95208752",
       "source_colours": [
         "Proof"
       ],

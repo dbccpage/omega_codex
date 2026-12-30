@@ -20,7 +20,7 @@ A `.lean` file sits in a Lake package folder, and no target builds or imports it
 
 ## Detection Signature
 
-`python omega_engine/moscow/operads/skills/techne-code-lean4-anti-patterns/scripts/lean4_anti_pattern_auditor.py --package <folder> --path <folder> --check` follows the roots, globs and imports of the folder's lakefile, and of child lakefiles whose `srcDir` is the folder. A file that is not reached is a finding unless the folder's README lists it under "Not built".
+`python omega_engine/moscow/operads/skills/techne-code-lean4-anti-patterns/scripts/lean4_anti_pattern_auditor.py --package <folder> --path <folder> --check` follows the roots, globs and imports of the folder's lakefile, and of child lakefiles whose `srcDir` is the folder. Globs are read as Lake reads them: when `globs` is given the roots are not built for that reason, `A.*` is `A` with all its submodules, and `A.+` is the submodules alone. A file that is not reached is a finding unless the folder's README lists it under "Not built".
 
 ## Hazard & Failure Mode
 
@@ -32,7 +32,7 @@ Only files directly in the package folder are checked. A listed file is an open 
 
 ## Regression Case
 
-`test_lean_statement_shapes.py::test_unbuilt_file_is_reported` and its clean twin.
+`test_lean_statement_shapes.py::test_unbuilt_file_is_reported` and its clean twin; `test_roots_and_globs_follow_lake`, whose expected lists are compared with a real `lake build`.
 
 ## Dual Healthy Pattern
 
