@@ -15,7 +15,7 @@ The pullbacks to `Aleph.Dynamics.Future` and
 -/
 
 /-! Joint protected observations for ONE's partial-action interface.
-The finite rational-cost decision procedure remains in PFP016FutureFaithfulness. -/
+The finite rational-cost decision procedure remains in FutureFaithfulness. -/
 namespace AlephIR.SymbolGame
 
 variable {X Act P Q : Type}
