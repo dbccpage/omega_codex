@@ -11504,4 +11504,367 @@ echo '{"id":"1","input_ir_raw":"(add (app (const f) (bvar 0)) (lit 1))","candida
 
 ```
 
+Keeping **zero floating-point arithmetic** inside `src/partition.rs` and the MDL arbiter preserves exact determinism across CPUs and compilers while matching your `RouterFeatures::set_mdl_scaled_bits(delta_scaled, scale_denom)` boundary in `src/telemetry.rs`. Every bit cost uses **Q54.10 fixed-point `ScaledBits`** (`1 bit = 1024` units, `SCALED_BITS_SHIFT = 10`) computed via an exact `u128` binary-squaring logarithm—leaving `i64 -> f64` projection strictly at the LightGBM export boundary.
 
+### Exact Two-Part Integer MDL Model (`ScaledBits`)
+
+For a reachable canonical DAG with $N$ states, $E$ edges, $B$ Valmari blocks, and $E_q$ deduplicated `(parent_block, slot, child_block)` quotient edges:
+
+* **Raw DAG Cost:** $L_{\text{raw}} = N \cdot H_{\text{node}} + E \cdot \bigl(H_{\text{slot}} + \text{log2}_{10}(N)\bigr)$
+* **Quotient DAG Cost:**
+* If $B = N$ (no states collapsed), the quotient table is inactive, so $L_{\text{quot}} = L_{\text{raw}}$ and $\Delta_{\text{MDL}} = 0$ identically.
+* If $B < N$, $L_{\text{quot}} = B \cdot H_{\text{node}} + E_q \cdot \bigl(H_{\text{slot}} + \text{log2}_{10}(B)\bigr) + (N - B) \cdot \text{log2}_{10}(B) + H_{\text{table}}$ (model DAG + alias redirects for merged nodes + one-time table header).
+
+
+* **Exact Arbiter Delta:** $\Delta_{\text{MDL}} = L_{\text{raw}} - L_{\text{quot}} \in \mathbb{Z}$ (`ScaledBits`). Positive values mean the Myhill-Nerode quotient beats raw storage (`mdl_accepts_quotient = true`); zero or negative values reject trivial merges whose redirect/table overhead outweighs their savings.
+
+---
+
+### 1. Exact Integer `ScaledBits` Arbiter & `PartitionAuditResult` (`src/partition.rs`)
+
+Append these types, `PartitionTable::score_mdl`, and the $Z_4$ / $K_3$ arbiter tests to `src/partition.rs` (zero external crates, zero `f32`/`f64`):
+
+```rust
+/// Fixed-point binary scale: 1 bit = 1024 ScaledBits (Q54.10).
+pub const SCALED_BITS_SHIFT: u32 = 10;
+pub const SCALED_BITS_DENOM: u64 = 1u64 << SCALED_BITS_SHIFT;
+
+/// Signed exact integer description-length value in 1/1024-bit units.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Default)]
+pub struct ScaledBits(pub i64);
+
+impl ScaledBits {
+    #[inline]
+    pub const fn from_whole_bits(bits: i64) -> Self {
+        Self(bits << SCALED_BITS_SHIFT)
+    }
+
+    #[inline]
+    pub const fn raw(self) -> i64 {
+        self.0
+    }
+}
+
+/// Exact integer cost weights (in whole bits, shifted by SCALED_BITS_SHIFT internally).
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct MdlCostParams {
+    /// Header cost per distinct DAG node or quotient block (default: 8 bits).
+    pub node_header_bits: u64,
+    /// Argument-slot tag cost per directed edge (default: 2 bits).
+    pub edge_slot_bits: u64,
+    /// One-time codebook activation overhead paid whenever B < N (default: 8 bits).
+    pub quotient_overhead_bits: u64,
+}
+
+impl Default for MdlCostParams {
+    fn default() -> Self {
+        Self {
+            node_header_bits: 8,
+            edge_slot_bits: 2,
+            quotient_overhead_bits: 8,
+        }
+    }
+}
+
+/// Pure exact-integer Tier 1.5 partition + MDL audit result (zero floats).
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct PartitionAuditResult {
+    pub obs_equiv_ok: bool,
+    pub partition_block_count: u64,
+    pub reachable_dag_nodes: u64,
+    pub raw_edge_count: u64,
+    pub quotient_edge_count: u64,
+    pub candidate_block: u32,
+    pub reference_block: u32,
+    pub mdl_scale_denom: u64,
+    pub raw_mdl_scaled: ScaledBits,
+    pub quotient_mdl_scaled: ScaledBits,
+    pub mdl_delta_scaled: ScaledBits,
+    /// Exact integer residual partition entropy: N*log2(N) - sum(c_b * log2(c_b)).
+    pub partition_entropy_scaled: ScaledBits,
+    pub mdl_accepts_quotient: bool,
+}
+
+/// Exact, monotonic integer floor(1024 * log2(n)) using pure u128 bit-by-bit squaring.
+/// Zero floating-point operations; safe against overflow for all u64 inputs.
+pub fn scaled_log2_u64(n: u64) -> u64 {
+    if n <= 1 {
+        return 0;
+    }
+    const PREC: u32 = 60;
+    const TWO: u128 = 1u128 << (PREC + 1);
+
+    let k = 63 - n.leading_zeros();
+    let mut x: u128 = if k <= PREC {
+        (n as u128) << (PREC - k)
+    } else {
+        (n as u128) >> (k - PREC)
+    };
+
+    let mut frac: u64 = 0;
+    for i in 0..SCALED_BITS_SHIFT {
+        // x < 2^61 => x * x < 2^122 < u128::MAX
+        x = (x * x) >> PREC;
+        if x >= TWO {
+            frac |= 1u64 << (SCALED_BITS_SHIFT - 1 - i);
+            x >>= 1;
+        }
+    }
+    ((k as u64) << SCALED_BITS_SHIFT) | frac
+}
+
+#[inline]
+fn clamp_i128_to_i64(v: i128) -> i64 {
+    v.clamp(i64::MIN as i128, i64::MAX as i128) as i64
+}
+
+impl PartitionTable {
+    #[inline]
+    pub fn num_states(&self) -> usize {
+        self.sidx.len()
+    }
+
+    #[inline]
+    pub fn block_size(&self, block: usize) -> u64 {
+        (self.past[block] - self.first[block]) as u64
+    }
+
+    /// Count deduplicated quotient edges `(parent_block, slot, child_block)` deterministically.
+    pub fn count_quotient_edges(&self, rev: &ReverseOpIndex) -> u64 {
+        if rev.edge_count == 0 {
+            return 0;
+        }
+        let mut q_edges: Vec<(u32, u32, u32)> = Vec::with_capacity(rev.edge_count);
+        for child in 0..self.num_states() {
+            let cb = self.block_of(child as u32);
+            for &(slot, parent) in rev.parents_of(child as u32) {
+                let pb = self.block_of(parent);
+                q_edges.push((pb, slot, cb));
+            }
+        }
+        q_edges.sort_unstable();
+        q_edges.dedup();
+        q_edges.len() as u64
+    }
+
+    /// Exact integer partition entropy: N * log2(N) - sum_b (c_b * log2(c_b)) in ScaledBits.
+    pub fn partition_entropy_scaled(&self) -> ScaledBits {
+        let n = self.num_states() as u64;
+        if n <= 1 {
+            return ScaledBits(0);
+        }
+        let total = (n as u128) * (scaled_log2_u64(n) as u128);
+        let mut block_sum: u128 = 0;
+        for b in 0..self.num_blocks() {
+            let c = self.block_size(b);
+            block_sum += (c as u128) * (scaled_log2_u64(c) as u128);
+        }
+        ScaledBits(clamp_i128_to_i64(total.saturating_sub(block_sum) as i128))
+    }
+
+    /// Evaluate the exact integer two-part MDL arbiter over this refined partition.
+    pub fn score_mdl(
+        &self,
+        rev: &ReverseOpIndex,
+        cand_state: u32,
+        ref_state: u32,
+        params: MdlCostParams,
+    ) -> PartitionAuditResult {
+        let n = self.num_states() as u64;
+        let b = self.num_blocks() as u64;
+        let raw_e = rev.edge_count as u64;
+        let quot_e = self.count_quotient_edges(rev);
+
+        let node_hdr = (params.node_header_bits as u128) << SCALED_BITS_SHIFT;
+        let slot_hdr = (params.edge_slot_bits as u128) << SCALED_BITS_SHIFT;
+        let log_n = scaled_log2_u64(n) as u128;
+        let log_b = scaled_log2_u64(b) as u128;
+
+        let raw_cost: u128 = (n as u128) * node_hdr + (raw_e as u128) * (slot_hdr + log_n);
+
+        let quot_cost: u128 = if b >= n {
+            // Identity partition: quotient table is not emitted.
+            raw_cost
+        } else {
+            let model_cost = (b as u128) * node_hdr + (quot_e as u128) * (slot_hdr + log_b);
+            let redirect_cost = ((n - b) as u128) * log_b;
+            let overhead_cost = (params.quotient_overhead_bits as u128) << SCALED_BITS_SHIFT;
+            model_cost + redirect_cost + overhead_cost
+        };
+
+        let delta = clamp_i128_to_i64((raw_cost as i128) - (quot_cost as i128));
+        let cand_block = self.block_of(cand_state);
+        let ref_block = self.block_of(ref_state);
+
+        PartitionAuditResult {
+            obs_equiv_ok: cand_block == ref_block,
+            partition_block_count: b,
+            reachable_dag_nodes: n,
+            raw_edge_count: raw_e,
+            quotient_edge_count: quot_e,
+            candidate_block: cand_block,
+            reference_block: ref_block,
+            mdl_scale_denom: SCALED_BITS_DENOM,
+            raw_mdl_scaled: ScaledBits(clamp_i128_to_i64(raw_cost as i128)),
+            quotient_mdl_scaled: ScaledBits(clamp_i128_to_i64(quot_cost as i128)),
+            mdl_delta_scaled: ScaledBits(delta),
+            partition_entropy_scaled: self.partition_entropy_scaled(),
+            mdl_accepts_quotient: delta > 0,
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn scaled_log2_exact_powers_and_monotonicity() {
+        assert_eq!(scaled_log2_u64(0), 0);
+        assert_eq!(scaled_log2_u64(1), 0);
+        assert_eq!(scaled_log2_u64(2), 1024);
+        assert_eq!(scaled_log2_u64(3), 1623); // floor(1024 * log2(3))
+        assert_eq!(scaled_log2_u64(4), 2048);
+        assert_eq!(scaled_log2_u64(8), 3072);
+        assert_eq!(scaled_log2_u64(1024), 10 * 1024);
+
+        for n in 0..4096u64 {
+            assert!(scaled_log2_u64(n) <= scaled_log2_u64(n + 1));
+        }
+    }
+
+    #[test]
+    fn mdl_arbiter_accepts_z4_quotient_and_rejects_k3_identity() {
+        // Z4 cycle with alternating probes [0, 1, 0, 1]: collapses 4 -> 2 blocks, 4 -> 2 edges.
+        let mut z4_rev = ReverseOpIndex::with_states(4);
+        for i in 0..4u32 {
+            z4_rev.add_edge(i, 0, (i + 1) % 4);
+        }
+        let mut z4_pt = PartitionTable::from_initial_classes(&[0, 1, 0, 1]);
+        z4_pt.refine_myhill_nerode(&z4_rev);
+        let z4_audit = z4_pt.score_mdl(&z4_rev, 0, 2, MdlCostParams::default());
+
+        assert!(z4_audit.obs_equiv_ok);
+        assert_eq!(z4_audit.partition_block_count, 2);
+        assert_eq!(z4_audit.quotient_edge_count, 2);
+        // Raw=48 bits, Quot=(22 model + 2 redirects + 8 overhead)=32 bits -> Delta=+16.0 bits (16384)
+        assert_eq!(z4_audit.mdl_delta_scaled, ScaledBits::from_whole_bits(16));
+        assert_eq!(z4_audit.partition_entropy_scaled, ScaledBits::from_whole_bits(4));
+        assert!(z4_audit.mdl_accepts_quotient);
+
+        // K3 clique with distinct classes [0, 1, 2]: zero collapse (B == N) -> Delta == 0.
+        let mut k3_rev = ReverseOpIndex::with_states(3);
+        for i in 0..3u32 {
+            for j in 0..3u32 {
+                if i != j {
+                    k3_rev.add_edge(i, j, j);
+                }
+            }
+        }
+        let mut k3_pt = PartitionTable::from_initial_classes(&[0, 1, 2]);
+        k3_pt.refine_myhill_nerode(&k3_rev);
+        let k3_audit = k3_pt.score_mdl(&k3_rev, 0, 1, MdlCostParams::default());
+
+        assert!(!k3_audit.obs_equiv_ok);
+        assert_eq!(k3_audit.partition_block_count, 3);
+        assert_eq!(k3_audit.mdl_delta_scaled, ScaledBits(0));
+        assert!(!k3_audit.mdl_accepts_quotient);
+    }
+}
+
+```
+
+---
+
+### 2. Wire Into `src/verify_ir.rs`
+
+1. **Import and re-export `PartitionAuditResult`** at the top of `src/verify_ir.rs` (removing the duplicate local `struct PartitionAuditResult` definition):
+```rust
+pub use crate::partition::PartitionAuditResult;
+use crate::partition::{MdlCostParams, PartitionTable, ReverseOpIndex};
+
+```
+
+
+2. **Replace step 3 at the bottom of `HashConsArena::audit_observational_partition`** so it delegates directly to `pt.score_mdl(...)`:
+```rust
+// 3. Refine coarsest congruence and score exact integer ScaledBits MDL.
+let mut pt = PartitionTable::from_initial_classes(&init_classes);
+let _pops = pt.refine_myhill_nerode(&rev);
+
+pt.score_mdl(
+    &rev,
+    node_to_state[&cand_root],
+    node_to_state[&ref_root],
+    MdlCostParams::default(),
+)
+
+```
+
+
+3. **Emit exact integer MDL fields on `VerifyIrResponse`** (float projection stays strictly limited to the existing `partition_compression_ratio` JSON field for backward compatibility):
+```rust
+// Add to VerifyIrResponse:
+#[serde(skip_serializing_if = "Option::is_none")]
+pub mdl_scale_denom: Option<u64>,
+#[serde(skip_serializing_if = "Option::is_none")]
+pub mdl_raw_scaled: Option<i64>,
+#[serde(skip_serializing_if = "Option::is_none")]
+pub mdl_quotient_scaled: Option<i64>,
+#[serde(skip_serializing_if = "Option::is_none")]
+pub mdl_delta_scaled: Option<i64>,
+#[serde(skip_serializing_if = "Option::is_none")]
+pub partition_entropy_scaled: Option<i64>,
+#[serde(skip_serializing_if = "Option::is_none")]
+pub mdl_accepts_quotient: Option<bool>,
+
+```
+
+
+Populate them in `verify_ir()` right from `audit: Option<PartitionAuditResult>`:
+```rust
+partition_block_count: audit.map(|a| a.partition_block_count),
+partition_compression_ratio: audit.map(|a| ratio_4dp(a.partition_block_count, a.reachable_dag_nodes)),
+mdl_scale_denom: audit.map(|a| a.mdl_scale_denom),
+mdl_raw_scaled: audit.map(|a| a.raw_mdl_scaled.raw()),
+mdl_quotient_scaled: audit.map(|a| a.quotient_mdl_scaled.raw()),
+mdl_delta_scaled: audit.map(|a| a.mdl_delta_scaled.raw()),
+partition_entropy_scaled: audit.map(|a| a.partition_entropy_scaled.raw()),
+mdl_accepts_quotient: audit.map(|a| a.mdl_accepts_quotient),
+
+```
+
+
+
+---
+
+### 3. Populate `RouterFeatures.mdl_scaled_bits_delta` (`src/telemetry.rs`)
+
+Add this helper method on `impl RouterFeatures` in `src/telemetry.rs` so the single integer-to-float projection into LightGBM's feature vector happens in one place:
+
+```rust
+use crate::partition::PartitionAuditResult;
+
+impl RouterFeatures {
+    /// Populate partition block count, compression ratio, and `mdl_scaled_bits_delta`
+    /// from an exact-integer Tier 1.5 `PartitionAuditResult`.
+    pub fn apply_partition_audit(&mut self, audit: &PartitionAuditResult) -> &mut Self {
+        self.partition_block_count = Some(audit.partition_block_count);
+        if audit.reachable_dag_nodes > 0 {
+            self.partition_compression_ratio =
+                Some(audit.partition_block_count as f64 / audit.reachable_dag_nodes as f64);
+        }
+        self.set_mdl_scaled_bits(audit.mdl_delta_scaled.raw(), audit.mdl_scale_denom);
+        self
+    }
+}
+
+```
+
+### Verification Check
+
+Run `cargo test partition::tests && cargo test verify_ir::tests && cargo test telemetry::tests` to verify:
+
+* `Z4` collapses with `mdl_delta_scaled = 16384` (`+16.0` bits in `RouterFeatures.mdl_scaled_bits_delta`) and `mdl_accepts_quotient = true`.
+* `K3` stays unmerged with `mdl_delta_scaled = 0` and `mdl_accepts_quotient = false`.
+* `tier15_propagates_probe_equivalence_and_flags_tier1_vs_obs_gap` emits a positive exact integer `mdl_delta_scaled` (`32506` scaled bits = `+31.744` bits) alongside `tier1_vs_obs_gap = true`.
