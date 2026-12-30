@@ -33,19 +33,32 @@ def bootstrap(rows, a, b, draws=2000, seed=1):
     return out[int(0.025 * draws)], out[int(0.975 * draws)]
 
 
+def check(rows):
+    """One row per item, all made on the same terms. Otherwise refuse to score."""
+    seen = set()
+    for r in rows:
+        if r["index"] in seen:
+            raise SystemExit(f"item {r['index']} has more than one row; keep one run per item")
+        seen.add(r["index"])
+    if len({(r["model"], r["k"]) for r in rows}) > 1:
+        raise SystemExit("rows differ in model or number of readings")
+
+
 def report(rows):
+    check(rows)
     good = [r for r in rows if "error" not in r]
     lines = [f"items {len(rows)}, measured {len(good)}, failed {len(rows) - len(good)}"]
     for r in rows:
         if "error" in r:
             lines.append(f"  failed {r['index']}: {r['error'][:100]}")
+    for y, name in ((1, "ambiguous"), (0, "clear")):
+        lines.append(f"  failed among {name}: {sum(r['label'] == y and 'error' in r for r in rows)}")
     if not good:
         return lines
     labels = [r["label"] for r in good]
     lines.append(f"ambiguous {sum(labels)}, clear {len(labels) - sum(labels)}")
     one = sum(r["groups"] == 1 for r in good)
     lines.append(f"all readings in one group: {one} of {len(good)}; identical wording: {sum(r['distinct_texts'] == 1 for r in good)}")
-    lines.append(f"items with a broken agreement chain: {sum(r['broken_chains'] > 0 for r in good)}")
     for m in MEASURES:
         lines.append(f"AUROC {m}: {auroc([r[m] for r in good], labels):.3f}")
     for b in MEASURES[1:]:

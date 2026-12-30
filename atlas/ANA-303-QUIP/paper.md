@@ -1,6 +1,6 @@
 # QUIP: a density-state measure of prompt ambiguity, and what it cannot do
 
-**AuthorityEffect:** None. **Version:** 0.1.0 (draft). **Date:** 2026-12-30.
+**AuthorityEffect:** None. **Version:** 0.1.1 (draft). **Date:** 2026-12-30.
 
 Claims are labelled in [paper_claim_ledger.md](paper_claim_ledger.md). Edits are recorded in [paper_change_log.md](paper_change_log.md).
 
@@ -133,7 +133,7 @@ $$
 
 If $\Phi$ drops a negation, no reader can recover it (`dropped_negation_unreadable`). This is the useful content of the renormalization analogy: coarse-graining can merge distinctions and cannot restore them. For quantum states, data processing gives $D_{JS}(\Phi(\rho),\Phi(\sigma))\le D_{JS}(\rho,\sigma)$, which we cite.
 
-The Rust procedure checks each level against the protected facts and refuses a level that lost one. The built-in fact reader is a word check. It counts numbers, negations and limiting words, misses facts stated in other ways, and refuses harmless paraphrases such as "fourteen" for 14.
+The Rust procedure checks each level against the protected facts and refuses a level that lost one. The built-in fact reader protects whole statements. Any statement that holds a number, a negation or a limiting word must survive in order and word for word, apart from articles and "please". Counting such words is not enough: "Do not publish report 14. Publish report 27." and "Publish 14. Do not publish 27." have the same numbers and one negation each, and opposite meanings. The reader refuses harmless paraphrases such as "fourteen" for 14. It does not protect a statement without any of these words, or what a pronoun in a protected statement refers to.
 
 ## 8. Implementation
 
@@ -155,6 +155,10 @@ Leave-one-out ablation has a known blind spot: two parts that say the same thing
 ## 9. Experiment: planned, not yet run
 
 **Pilot.** The pilot takes 48 items from CLAMBER [14], 24 marked ambiguous and 24 clear. The published file has 3,202 rows. For each item it draws five readings at temperature 1, makes one pairwise judgement and one direct rating of ambiguity at temperature 0. Same, partly overlapping and different pairs get similarity 1, 1/2 and 0. A reading's features are its mean similarities to each group. Four measures are scored by AUROC: density entropy, diagonal entropy, cluster entropy and the direct rating.
+
+If the pairwise verdicts contradict each other (Section 6), the item is recorded as failed and is not scored, because grouping would count the contradiction as agreement. Failures are reported separately for ambiguous and clear items. Each item may have only one row.
+
+Before each paid call the runner reserves the most that call can cost, and it refuses the call if that does not fit under the cap. The reported cost then replaces the reservation.
 
 The pilot answers two questions: do outputs vary enough to measure, and how many items would a real test need? With 48 items it cannot settle the main question.
 

@@ -13,36 +13,77 @@ pub struct LevelRecord {
     pub kept: usize,
 }
 
-const NEGATIONS: [&str; 7] = ["not", "no", "never", "without", "cannot", "neither", "nor"];
+const NEGATIONS: [&str; 7] = ["not", "no", "never", "without", "neither", "nor", "none"];
 const LIMITS: [&str; 7] = ["must", "only", "except", "unless", "always", "forbidden", "required"];
+/// The only words a protected statement may lose.
+const FILLER: [&str; 5] = ["a", "an", "the", "please", "kindly"];
 
-fn tokens(text: &str) -> Vec<String> {
-    text.split_whitespace()
-        .map(|w| w.trim_matches(|c: char| !c.is_alphanumeric() && c != '-' && c != '%').to_lowercase())
-        .map(|w| w.trim_end_matches('-').replace('\u{2019}', "'"))
-        .filter(|w| !w.is_empty())
-        .collect()
+/// Lower-case words, with `n't` and `cannot` written out as `not`.
+fn words(statement: &str) -> Vec<String> {
+    let mut out = Vec::new();
+    for raw in statement.split_whitespace() {
+        let w = raw.to_lowercase().replace('\u{2019}', "'");
+        let w = w.trim_matches(|c: char| matches!(c, ',' | ':' | '"' | '\'' | '(' | ')' | '[' | ']'));
+        let split = match w {
+            "cannot" | "can't" => Some("can"),
+            "won't" => Some("will"),
+            "shan't" => Some("shall"),
+            _ => w.strip_suffix("n't"),
+        };
+        if let Some(verb) = split {
+            out.push(verb.to_string());
+            out.push("not".to_string());
+        } else if !w.is_empty() && !FILLER.contains(&w) {
+            out.push(w.to_string());
+        }
+    }
+    out
 }
 
-/// Literal facts of a text: each number, and how often negations and limits
-/// occur. This is a word check, so it misses facts stated in other ways and it
-/// refuses a paraphrase such as "fourteen" for 14. Callers may add to it.
+/// Statements end at a line break, or at `.`, `;`, `!` or `?` before a space.
+fn statements(text: &str) -> Vec<Vec<String>> {
+    let mut out = Vec::new();
+    for line in text.lines() {
+        let mut current = String::new();
+        for token in line.split_whitespace() {
+            let bare = token.trim_end_matches(|c: char| matches!(c, '.' | ';' | '!' | '?' | '"' | ')'));
+            let ends = token[bare.len()..].contains(['.', ';', '!', '?']);
+            current.push_str(if ends { bare } else { token });
+            current.push(' ');
+            if ends {
+                out.push(words(&current));
+                current.clear();
+            }
+        }
+        out.push(words(&current));
+    }
+    out.retain(|s| !s.is_empty());
+    out
+}
+
+/// Every statement that holds a number, a negation or a limit, in order, word
+/// for word apart from [`FILLER`]. Keeping whole statements ties each negation
+/// to what it negates: counts alone would let "do not publish 14, publish 27"
+/// become its opposite.
+///
+/// This is a word check. It refuses harmless paraphrases, such as "fourteen"
+/// for 14, and it does not protect a statement that has none of these words,
+/// nor what a pronoun or a heading in a protected statement refers to.
 pub fn literal_demand(text: &str) -> Demand {
+    let kept: Vec<String> = statements(text)
+        .into_iter()
+        .filter(|s| {
+            s.iter().any(|w| {
+                w.chars().any(|c| c.is_ascii_digit()) || NEGATIONS.contains(&w.as_str()) || LIMITS.contains(&w.as_str())
+            })
+        })
+        .map(|s| s.join(" "))
+        .collect();
     let mut demand = Demand::new();
-    for t in tokens(text) {
-        let class = if t.chars().any(|c| c.is_ascii_digit()) {
-            "number"
-        } else if NEGATIONS.contains(&t.as_str()) || t.ends_with("n't") {
-            "negation"
-        } else if LIMITS.contains(&t.as_str()) {
-            "limit"
-        } else {
-            continue;
-        };
-        // Negations are pooled so that "don't" may become "do not".
-        let key = if class == "negation" { class.to_string() } else { format!("{class}:{t}") };
-        let n = demand.get(&key).and_then(|v| v.parse::<u32>().ok()).unwrap_or(0) + 1;
-        demand.insert(key, n.to_string());
+    // The count refuses an added statement, such as a later "never mind".
+    demand.insert("statements".into(), kept.len().to_string());
+    for (i, s) in kept.into_iter().enumerate() {
+        demand.insert(format!("statement:{:03}", i + 1), s);
     }
     demand
 }

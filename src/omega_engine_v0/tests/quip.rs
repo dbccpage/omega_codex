@@ -200,23 +200,39 @@ fn two_camps_matches_brute_force() {
 
 #[test]
 fn compression_keeps_or_refuses_protected_facts() {
-    let full = "You must not ship order 4417 before 12 May, because the customer has not paid the invoice.";
-    let demand = literal_demand("must not ship order 4417 before 12 May, not paid");
-    let ok = "Must not ship order 4417 before 12 May; not paid.";
+    let full = "Thanks for all the help so far. Please do not ship the order 4417 before 12 May; we like blue boxes. Refund 3.5 percent.";
+    let demand = literal_demand(full);
+    let ok = "Don't ship order 4417 before 12 May. Refund 3.5 percent.";
     let kept = renormalize_levels(&[full, ok], &demand, literal_demand).unwrap();
     assert!(kept[1].words < kept[0].words && kept[1].kept == demand.len());
-    let lost = "Ship order 4417 on 12 May; must be paid.";
-    assert_eq!(
-        renormalize_levels(&[full, ok, lost], &demand, literal_demand),
-        Err(QuipRefusal::LostFacts { level: 2, facts: vec!["negation".into()] })
-    );
-    let wrong_number = "Must not ship order 4471 before 12 May; not paid.";
-    assert!(matches!(
-        renormalize_levels(&[full, wrong_number], &demand, literal_demand),
-        Err(QuipRefusal::LostFacts { level: 1, facts }) if facts == ["number:4417"]
-    ));
-    assert_eq!(literal_demand("don't"), literal_demand("do not"));
+    let refused = |short: &str, facts: &[&str]| {
+        assert_eq!(
+            renormalize_levels(&[full, ok, short], &demand, literal_demand),
+            Err(QuipRefusal::LostFacts { level: 2, facts: facts.iter().map(|f| f.to_string()).collect() }),
+            "{short}"
+        );
+    };
+    refused("Ship order 4417 before 12 May. Refund 3.5 percent.", &["statement:001"]);
+    refused("Don't ship order 4471 before 12 May. Refund 3.5 percent.", &["statement:001"]);
+    refused("Don't ship order 4417 before 12 May.", &["statement:002", "statements"]);
     assert!(renormalize_levels(&["a", "a b"], &Demand::new(), literal_demand).is_err());
+}
+
+#[test]
+fn a_negation_cannot_move_to_another_statement() {
+    let swaps = [
+        ("Do not publish report 14. Publish report 27.", "Publish 14. Do not publish 27."),
+        ("Do not publish report 14. Publish report 27.", "Publish report 14. Do not publish report 27."),
+        ("Do not delete files. Publish notes.", "Delete files. Do not publish notes."),
+        ("Publish 14 but not 27.", "Publish 27 but not 14."),
+        ("You can't email Ann, only Bob.", "You can't email Bob, only Ann."),
+        ("Publish 14.", "Publish 14. Never publish 14."),
+    ];
+    for (full, wrong) in swaps {
+        let demand = literal_demand(full);
+        assert!(renormalize_levels(&[full], &demand, literal_demand).is_ok());
+        assert!(renormalize_levels(&[wrong], &demand, literal_demand).is_err(), "{full} -> {wrong}");
+    }
 }
 
 #[test]

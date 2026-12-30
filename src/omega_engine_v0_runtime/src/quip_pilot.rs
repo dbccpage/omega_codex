@@ -34,6 +34,7 @@ pub struct Item {
 /// Tab-separated `index, label, subclass, question, context`, one per line,
 /// with newlines and tabs already replaced by spaces.
 pub fn parse_items(text: &str) -> Result<Vec<Item>, String> {
+    let mut seen = std::collections::BTreeSet::new();
     text.lines()
         .filter(|l| !l.trim().is_empty())
         .enumerate()
@@ -43,8 +44,12 @@ pub fn parse_items(text: &str) -> Result<Vec<Item>, String> {
             if f.len() != 5 || f[3].trim().is_empty() {
                 return Err(bad());
             }
+            let index = f[0].parse().map_err(|_| bad())?;
+            if !seen.insert(index) {
+                return Err(format!("line {}: item {index} appears twice", n + 1));
+            }
             Ok(Item {
-                index: f[0].parse().map_err(|_| bad())?,
+                index,
                 label: match f[1] {
                     "0" => 0,
                     "1" => 1,
@@ -137,13 +142,17 @@ pub struct Measured {
     pub diagonal_bits: f64,
     pub cluster_bits: f64,
     pub groups: usize,
-    pub broken_chains: usize,
 }
 
 /// State over readings whose coordinates are mean similarities to each group.
 pub fn measure(readings: &[String], pairs: &[(usize, usize, PairVerdict)], sampler: &str) -> Result<Measured, String> {
     let k = readings.len();
     let g = group_claims(k, pairs).map_err(|e| format!("{e:?}"))?;
+    if !g.broken_chains.is_empty() {
+        // Grouping would merge readings the judge also called different, and
+        // the item would count as clear.
+        return Err(format!("judge contradicts itself: broken chains {:?}", g.broken_chains));
+    }
     let groups = g.group.iter().max().map_or(0, |m| m + 1);
     let mut sim = vec![vec![0.0; k]; k];
     for (i, row) in sim.iter_mut().enumerate() {
@@ -178,7 +187,6 @@ pub fn measure(readings: &[String], pairs: &[(usize, usize, PairVerdict)], sampl
         diagonal_bits: soft.diagonal_entropy_bits(),
         cluster_bits: hard.entropy_bits(),
         groups,
-        broken_chains: g.broken_chains.len(),
     })
 }
 
@@ -207,13 +215,18 @@ fn run_item<P: Tempered>(port: &mut P, model: &str, item: &Item, k: usize) -> Re
     Ok((readings, m, rating))
 }
 
-/// Runs every item in order and appends one JSON line each. A refused or failed
-/// item gets an `error` line. Stops at the first spending refusal.
+/// Runs every item in order and writes one JSON line each. A refused or failed
+/// item gets an `error` line. Stops at the first spending refusal. The output
+/// must be a new file, so that a rerun cannot add a second row for an item.
 pub fn run<P: Tempered>(port: &mut P, model: &str, items: &[Item], k: usize, out: &Path) -> Result<(usize, usize), String> {
     if k < 2 {
         return Err("need at least 2 readings".into());
     }
-    let mut file = std::fs::OpenOptions::new().create(true).append(true).open(out).map_err(|e| e.to_string())?;
+    let mut file = std::fs::OpenOptions::new()
+        .write(true)
+        .create_new(true)
+        .open(out)
+        .map_err(|e| format!("{}: {e}", out.display()))?;
     let (mut ok, mut failed) = (0, 0);
     for item in items {
         let head = format!(
@@ -233,8 +246,8 @@ pub fn run<P: Tempered>(port: &mut P, model: &str, items: &[Item], k: usize, out
                 let texts: Vec<String> = readings.iter().map(|r| json_escape(r)).collect();
                 (
                     format!(
-                        "\"state_bits\":{:.6},\"diagonal_bits\":{:.6},\"cluster_bits\":{:.6},\"groups\":{},\"broken_chains\":{},\"distinct_texts\":{},\"direct_rating\":{rating},\"readings\":[{}]",
-                        m.state_bits, m.diagonal_bits, m.cluster_bits, m.groups, m.broken_chains, distinct.len(), texts.join(",")
+                        "\"state_bits\":{:.6},\"diagonal_bits\":{:.6},\"cluster_bits\":{:.6},\"groups\":{},\"distinct_texts\":{},\"direct_rating\":{rating},\"readings\":[{}]",
+                        m.state_bits, m.diagonal_bits, m.cluster_bits, m.groups, distinct.len(), texts.join(",")
                     ),
                     false,
                 )
@@ -306,6 +319,8 @@ mod tests {
         let _ = std::fs::remove_file(&out);
         let counts = run(&mut Fake { temperature: 0, n: 0 }, "fake", &items, 4, &out).unwrap();
         let text = std::fs::read_to_string(&out).unwrap();
+        assert!(run(&mut Fake { temperature: 0, n: 0 }, "fake", &items, 4, &out).is_err());
+        assert_eq!(std::fs::read_to_string(&out).unwrap(), text);
         let _ = std::fs::remove_file(&out);
         assert_eq!(counts, (2, 0));
         let lines: Vec<&str> = text.lines().collect();
@@ -323,6 +338,13 @@ mod tests {
     }
 
     #[test]
+    fn a_self_contradicting_judge_fails_the_item() {
+        let r: Vec<String> = ["a", "b", "c"].iter().map(|s| s.to_string()).collect();
+        let pairs = parse_pairs("1 2 SAME\n2 3 SAME\n1 3 DIFFERENT", 3).unwrap();
+        assert!(measure(&r, &pairs, "t").is_err_and(|e| e.contains("contradicts itself")));
+    }
+
+    #[test]
     fn malformed_replies_are_errors_not_zeros() {
         assert_eq!(parse_pairs("1 2 SAME\n1 3 DIFFERENT.\n2 3 PARTIAL", 3).unwrap().len(), 3);
         assert!(parse_pairs("1 2 SAME", 3).is_err());
@@ -332,5 +354,6 @@ mod tests {
         assert!(parse_rating("500").is_err());
         assert_eq!(parse_rating(" 70\n").unwrap(), 70);
         assert!(parse_items("1\t2\tx\tq\t").is_err());
+        assert!(parse_items("1\t1\tx\tq\t\n1\t1\tx\tq\t").is_err());
     }
 }

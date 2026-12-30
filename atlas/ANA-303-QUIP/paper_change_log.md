@@ -7,3 +7,4 @@
 | 2026-12-30 | First draft (0.1.0), with 12 Lean theorems, the Rust modules and the pilot runner. No live model results. |
 | 2026-12-30 | Correction to the plan: the even-cycle test covers yes/no claims only. Open answers use the agreement-chain test, because three mutually exclusive answers form an odd triangle without any fault. |
 | 2026-12-30 | Correction to the plan: the published CLAMBER file has 3,202 rows, not about 12,000. |
+| 2026-12-30 | 0.1.1, after review of PR 1889. Protected facts are whole statements, not word counts. Items with contradictory verdicts fail. Duplicate items are refused. Each paid call reserves its worst-case cost first. |

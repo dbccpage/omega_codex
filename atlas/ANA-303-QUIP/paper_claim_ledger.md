@@ -1,6 +1,6 @@
 # QUIP Claim Ledger
 
-**AuthorityEffect:** None. **Manuscript:** [paper.md](paper.md) 0.1.0. **Date:** 2026-12-30.
+**AuthorityEffect:** None. **Manuscript:** [paper.md](paper.md) 0.1.1. **Date:** 2026-12-30.
 
 Labels: **PROVED** (Lean 4.35.0 with Mathlib v4.35.0, no `sorry`), **TESTED** (Rust or Python check on stated cases), **CITED**, **OPEN**.
 "Standard axioms" means `propext`, `Classical.choice` and `Quot.sound`, as printed by `#print axioms` in [lean4/Quip.lean](lean4/Quip.lean).
@@ -20,7 +20,7 @@ Labels: **PROVED** (Lean 4.35.0 with Mathlib v4.35.0, no `sorry`), **TESTED** (R
 | QUIP-11 | 6 | PROVED | Three mutually exclusive answers can be grouped but not split into two camps | `exclusive_triangle`, standard axioms | None |
 | QUIP-12 | 7 | PROVED | A fact survives compression iff equal compressions have equal facts | `fact_survives_iff`, standard axioms | The reader exists; it need not be easy to compute |
 | QUIP-13 | 7 | PROVED | A dropped negation cannot be recovered | `dropped_negation_unreadable`, `propext` and `Quot.sound` | Two-field model of a text |
-| QUIP-14 | 8 | TESTED | The Rust procedures behave as described | `cargo test` in `omega_engine_v0` | The literal fact reader is a word check |
+| QUIP-14 | 8 | TESTED | The Rust procedures behave as described | `cargo test` in `omega_engine_v0` | The literal fact reader protects statements word for word and does not understand paraphrase |
 | QUIP-15 | 4 | TESTED | The archived 28-dimensional state does not see a change of digits; 54 saved runs show no variation | Check script run on 2026-12-30, kept outside the repository | Archived code, not current code |
 | QUIP-16 | 9 | OPEN | Density entropy beats cluster and diagonal entropy at spotting ambiguous prompts | Not run | The rule in Section 9 decides |
 | QUIP-17 | 9 | OPEN | The full loop finds verified solutions with fewer tokens | Not run | None |
