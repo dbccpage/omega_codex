@@ -271,10 +271,9 @@ The [coverage ledger](docs/coverage_ledger.md#5-coverage-and-open-gaps) records 
 
 | Folder | Holds |
 |---|---|
-| [code](code/README.md), [docs](docs/README.md) | Code with its tests, and supporting documents |
+| [code](code/README.md), [docs](docs/README.md) | Code with its tests; supporting documents, essays and merged dumps (not audited) |
 | [lean4](lean4/README.md) | All Lean, including the first formalization; see its [coverage ledger](docs/coverage_ledger.md) and [receipts](docs/verification_receipts.md) |
 | [recovery records](https://github.com/dbccpage/omega_codex/blob/a8b16d1340/atlas/000-ANOMALON/foundations/recovered_mathematics/RECOVERY_REPORT.md), in Git history | Claims recovered from the discussions; their Lean is in [lean4](lean4/README.md) |
-| [docs](docs/README.md) | Essays and merged source dumps, not audited here |
 | [foundations/to_review](foundations/to_review) | Drafts on carrying a correction |
 | [docs/change_register.md](docs/change_register.md) | Earlier edits to the foundation question |
 
