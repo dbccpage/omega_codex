@@ -22,16 +22,16 @@ The mathematical core consists of:
 
 | Level | Document | CODA Layer | Claim IDs |
 |:---:|:---|:---|:---|
-| **00** | [`level_00_witnessed_difference.md`](../../levels/coda/level_00_witnessed_difference.md) | Witnessed Difference & Primitive Distinction | CODA-01 |
-| **01** | [`level_01_observation_descent.md`](../../levels/coda/level_01_observation_descent.md) | Observation, Image Factorization & Descent | CODA-02, CODA-03 |
-| **02** | [`level_02_repair_exhaustion_extension.md`](../../levels/coda/level_02_repair_exhaustion_extension.md) | Repair Families, Exhaustion & Extension | CODA-04 |
-| **03** | [`level_03_foc_cochain_trichotomy.md`](../../levels/coda/level_03_foc_cochain_trichotomy.md) | Finite Obstruction Calculus (FOC) | CODA-05 |
-| **04** | [`level_04_certificate_primal_dual.md`](../../levels/coda/level_04_certificate_primal_dual.md) | Certificate Verification & Primal-Dual Bounds | CODA-06 |
-| **05** | [`level_05_mur_transport_loss.md`](../../levels/coda/level_05_mur_transport_loss.md) | Representation Transport (MUR) & Loss Ledgers | CODA-07 |
-| **06** | [`level_06_or_gluing_obstruction.md`](../../levels/coda/level_06_or_gluing_obstruction.md) | Local-to-Global Obstruction (OR) | CODA-08 |
-| **07** | [`level_07_cs_q_finite_shadows.md`](../../levels/coda/level_07_cs_q_finite_shadows.md) | Finite Shadows (CS), Continuum (Q) & Bridge | CODA-09, CODA-10 |
-| **08** | [`level_08_fda_gtla_authority.md`](../../levels/coda/level_08_fda_gtla_authority.md) | Finite Descent Authority (FDA) & GTLA | CODA-11, CODA-14, CODA-21–26 |
-| **09** | [`level_09_typed_residuals_architecture.md`](../../levels/coda/level_09_typed_residuals_architecture.md) | Typed Residuals (A) & Eight-Component Architecture | CODA-13, CODA-17, CODA-18 |
+| **00** | [`level_00_witnessed_difference.md`](../../000-ANOMALON/levels/level_00_witnessed_difference.md) | Witnessed Difference & Primitive Distinction | CODA-01 |
+| **01** | [`level_01_observation_descent.md`](../../000-ANOMALON/levels/level_01_observation_descent.md) | Observation, Image Factorization & Descent | CODA-02, CODA-03 |
+| **02** | [`level_02_repair_exhaustion_extension.md`](../../000-ANOMALON/levels/level_02_repair_exhaustion_extension.md) | Repair Families, Exhaustion & Extension | CODA-04 |
+| **03** | [`level_03_foc_cochain_trichotomy.md`](../../000-ANOMALON/levels/level_03_foc_cochain_trichotomy.md) | Finite Obstruction Calculus (FOC) | CODA-05 |
+| **04** | [`level_04_certificate_primal_dual.md`](../../000-ANOMALON/levels/level_04_certificate_primal_dual.md) | Certificate Verification & Primal-Dual Bounds | CODA-06 |
+| **05** | [`level_05_mur_transport_loss.md`](../../000-ANOMALON/levels/level_05_mur_transport_loss.md) | Representation Transport (MUR) & Loss Ledgers | CODA-07 |
+| **06** | [`level_06_or_gluing_obstruction.md`](../../000-ANOMALON/levels/level_06_or_gluing_obstruction.md) | Local-to-Global Obstruction (OR) | CODA-08 |
+| **07** | [`level_07_cs_q_finite_shadows.md`](../../000-ANOMALON/levels/level_07_cs_q_finite_shadows.md) | Finite Shadows (CS), Continuum (Q) & Bridge | CODA-09, CODA-10 |
+| **08** | [`level_08_fda_gtla_authority.md`](../../000-ANOMALON/levels/level_08_fda_gtla_authority.md) | Finite Descent Authority (FDA) & GTLA | CODA-11, CODA-14, CODA-21–26 |
+| **09** | [`level_09_typed_residuals_architecture.md`](../../000-ANOMALON/levels/level_09_typed_residuals_architecture.md) | Typed Residuals (A) & Eight-Component Architecture | CODA-13, CODA-17, CODA-18 |
 
 ---
 

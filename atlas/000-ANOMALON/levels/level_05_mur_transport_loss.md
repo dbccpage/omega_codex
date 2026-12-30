@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 05: Representation Transport (MUR) & Loss Ledgers](../../_images/coda_05_mur_transport_loss.svg)
+![Level 05: Representation Transport (MUR) & Loss Ledgers](../../ANA-100-CODA/images/coda_05_mur_transport_loss.svg)
 
 MUR (Meta-Unifying Re-Presentation) studies how representations can be transported between state spaces via commuting-square obligations, and what information is lost in the process.
 

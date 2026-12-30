@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 07: Finite Shadows, Continuum Models & Bridge](../../_images/coda_07_cs_q_finite_shadows.svg)
+![Level 07: Finite Shadows, Continuum Models & Bridge](../../ANA-100-CODA/images/coda_07_cs_q_finite_shadows.svg)
 
 Three related components address the boundary between finite observations and continuum models:
 
