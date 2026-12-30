@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 03: Finite Obstruction Calculus (FOC)](../../_images/coda_03_foc_cochain_trichotomy.svg)
+![Level 03: Finite Obstruction Calculus (FOC)](../../ANA-100-CODA/images/coda_03_foc_cochain_trichotomy.svg)
 
 FOC is the first algebraic extension in CODA: it adds finite-dimensional vector spaces and linear maps forming a cochain complex, enabling quantitative measurement of repair residuals.
 

@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 08: FDA & GTLA Authority Architecture](../../_images/coda_08_fda_gtla_authority.svg)
+![Level 08: FDA & GTLA Authority Architecture](../../ANA-100-CODA/images/coda_08_fda_gtla_authority.svg)
 
 FDA organizes the movement from a proposal to a finite packet, verifier result, and scoped decision grade. GTLA is the architecture that keeps evidence and grants separate.
 

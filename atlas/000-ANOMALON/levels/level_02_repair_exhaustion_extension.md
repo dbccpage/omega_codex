@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 02: Repair Families, Exhaustion & Extension](../../_images/coda_02_repair_exhaustion_extension.svg)
+![Level 02: Repair Families, Exhaustion & Extension](../../ANA-100-CODA/images/coda_02_repair_exhaustion_extension.svg)
 
 When observation descent fails (a collision exists), CODA introduces a **repair problem**: a set $A$ of admitted moves and a predicate $R(a)$ saying move $a$ meets the protected requirement.
 

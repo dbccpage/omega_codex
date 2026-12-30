@@ -22,7 +22,7 @@ source_paths:
 
 ## 1. Schematic & Conceptual Architecture
 
-![Level 06: Local-to-Global Obstruction (OR)](../../_images/coda_06_or_gluing_obstruction.svg)
+![Level 06: Local-to-Global Obstruction (OR)](../../ANA-100-CODA/images/coda_06_or_gluing_obstruction.svg)
 
 OR (Omniversal Re-Presentation) demonstrates that **local solvability does not guarantee a global section**. This is the fundamental obstruction-theoretic insight: each edge constraint can be satisfied independently, but the system as a whole may be contradictory.
 
