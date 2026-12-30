@@ -566,7 +566,6 @@ roots = [
   "Aleph.«0.2.4.0.15.RelativeCompressionCompat»",
   "Aleph.«0.4.4.0.112.RenamingStructure»",
   "Aleph.«0.2.4.0.17.ReportCollisionCompat»",
-  "SeparationCapacity",
   "StageRefinement",
   "Aleph.«0.2.4.0.19.StageRefinementCompat»",
   "StagingBridge",
@@ -963,7 +962,9 @@ roots = ["InformationTheory.RelativeCompression"]
 [[lean_lib]]
 name = "ReportFiberDescent"
 srcDir = "Math/InformationTheory"
-roots = ["ReportFiberDescent"]
+# SeparationCapacity (and its import ObserverHierarchy) live here since the
+# fm/lean placement; SourceWalk (srcDir ".") still claimed the old flat path.
+roots = ["ReportFiberDescent", "SeparationCapacity", "ObserverHierarchy"]
 
 # Verified finite integer models sharing the three-edge Aleph interpretation.
 [[lean_lib]]
@@ -1133,7 +1134,10 @@ roots = [
   "SnfRetirement.PassageAndFaceContracts",
   "SnfRetirement.SixNf",
   "SnfRetirement.SixNfDomains",
-  "AlephIR",
+  # Module was `AlephIR` (file NormalForms/AlephIR.lean): `import AlephIR` resolved
+  # here, not to the AlephIR tooling library. Renamed in ALEPHIR_REFACTOR_006; the
+  # namespace `AlephIR` inside is unchanged (namespace split is TARGET 010).
+  "NormalFormsAlephIR",
   "FinitePipelineLaws",
   "CoverageRegister",
   "AlephObligationBridges",
