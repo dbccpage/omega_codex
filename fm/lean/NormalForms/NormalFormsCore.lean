@@ -225,12 +225,12 @@ theorem scalar_max_fails_quotient_descent :
 /-- `[10, 9]` and `[10, 2]`, the lists used for `scalar_max_fails_quotient_descent`, form an `O` witness. -/
 theorem scalar_max_fails_quotient_descent_witness_is_O :
     Aleph.Obstruction.O maxL (fun xs : List Nat => maxL (eraseMax xs)) [10, 9] [10, 2] := by
-  decide
+  exact ⟨by decide, by decide⟩
 
 /-- `[10, 9, 8]` and `[10, 9, 2]` agree under `extremum2Cochain` and differ under `twoDeletionDemand`. -/
 theorem two_deletion_obstruction :
     Aleph.Obstruction.O extremum2Cochain twoDeletionDemand [10, 9, 8] [10, 9, 2] := by
-  decide
+  exact ⟨by decide, by decide⟩
 
 /-- On `[10, 9]` and `[10, 2]`, two deletions agree and one deletion does not. -/
 theorem two_deletion_misses_one_deletion_pair :

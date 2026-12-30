@@ -8,9 +8,9 @@
         "the obligation text is the declaration in the contract file"
       ],
       "scope": "nf.motion.horizon_emission as declared. Exterior authority soundness remains open.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "deferred",
       "archive_refs": [
         "atlas/archive/06-simplicial-physical-and-motion-contracts.md"
@@ -25,7 +25,7 @@
           "sha256": "4b1d83698ea47087e290572e29a2cdde63a325b6c523f470e65107d46c1b03d1"
         }
       ],
-      "notes": "The matching wiki page repeats this proof_obligations entry. Deferred is the contract declaration, not a discharge. No Hodge or Bianchi sentence is a premise.",
+      "notes": "The matching wiki page repeats this proof_obligations entry. Deferred is the contract declaration, not a discharge. No Hodge or Bianchi sentence is a premise. 2026-12-30: matched to the listed theorems.",
       "contract": {
         "id": "nf.motion.horizon_emission",
         "path": "omega_engine_normal_forms/nf.motion.horizon_emission.yaml",
@@ -35,7 +35,13 @@
         "theory_status": "proposed",
         "contract_status": "draft",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.RuntimeSecurityAndMotionLaws.henf_packet_acceptance_iff_emitted",
+        "NormalForms.RuntimeSecurityAndMotionLaws.henf_lift_acceptance_iff_declared",
+        "NormalForms.RuntimeSecurityAndMotionLaws.henf_no_exterior_authority_minted"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
     },
     {
       "id": "obl.lrbnf.finite_locality_bound",
@@ -45,7 +51,7 @@
       ],
       "scope": "nf.motion.locality_lrb as declared. The finite locality bound remains open.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "deferred",
       "archive_refs": [
@@ -61,7 +67,7 @@
           "sha256": "1215fdb0347f013c01ccd7069e69f255ac989a4d3b8b2016203d0ad889e6c7ea"
         }
       ],
-      "notes": "The matching wiki page repeats this proof_obligations entry. Deferred is the contract declaration, not a discharge. No Hodge or Bianchi sentence is a premise.",
+      "notes": "The matching wiki page repeats this proof_obligations entry. Deferred is the contract declaration, not a discharge. No Hodge or Bianchi sentence is a premise. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: finite graph metric only.",
       "contract": {
         "id": "nf.motion.locality_lrb",
         "path": "omega_engine_normal_forms/nf.motion.locality_lrb.yaml",
@@ -71,7 +77,11 @@
         "theory_status": "proposed",
         "contract_status": "draft",
         "verification_status": "absent"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.RuntimeSecurityAndMotionLaws.lrbnf_finite_locality_bound"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
     },
     {
       "id": "obl.zfnf.zero_float_optimality",
@@ -81,7 +91,7 @@
       ],
       "scope": "nf.runtime.zfnf as declared. Zero-float optimality remains open. verification_status executable is not this row's status.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
@@ -97,7 +107,7 @@
           "sha256": "d229d013162f752699f446bbdcefe72a94d4e4d5192d97219043d7b96c2c7ed0"
         }
       ],
-      "notes": "The YAML entry has id, status, ref, and section, and no statement field. The declared ref is ../math/18_math_zero_float_law_and_exact_rational_lp_solvers.md. That ref was not taken as a proof. proved_in_this_tree false. verification_status executable does not close this row.",
+      "notes": "The YAML entry has id, status, ref, and section, and no statement field. The declared ref is ../math/18_math_zero_float_law_and_exact_rational_lp_solvers.md. That ref was not taken as a proof. proved_in_this_tree false. verification_status executable does not close this row. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: weak duality and certificates only.",
       "contract": {
         "id": "nf.runtime.zfnf",
         "path": "omega_engine_normal_forms/nf.runtime.zfnf.yaml",
@@ -107,7 +117,16 @@
         "theory_status": "established",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_weak_duality",
+        "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_optimality_certificate",
+        "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_weak_duality",
+        "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_well_shaped_zero_gap_certificate",
+        "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_zero_gap_optimal",
+        "NormalForms.RuntimeSecurityAndMotionLaws.zfnf_worked_example_positive_gap"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
     },
     {
       "id": "obl.nf.experimental.7nf",

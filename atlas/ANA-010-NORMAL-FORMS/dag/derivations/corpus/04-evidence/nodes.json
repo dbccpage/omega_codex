@@ -45,9 +45,9 @@
         "the obligation text is the declaration in omega_engine_normal_forms/nf.security.efnf.yaml"
       ],
       "scope": "nf.security.efnf obligation efnf.typed_commutation_square as declared. This row does not prove the commutation square. verification_status executable does not close this row.",
-      "status": "OPEN",
-      "lean_proof_status": "not_applicable",
-      "claim_correspondence": "NOT_APPLICABLE",
+      "status": "PROVED_LEAN",
+      "lean_proof_status": "elaborated",
+      "claim_correspondence": "AUTHOR_MATCHED",
       "contract_declared_status": "theorem_shaped",
       "archive_refs": [
         "atlas/archive/04-observation-authority-and-refusal.md"
@@ -62,7 +62,7 @@
           "sha256": "bd2e381985867ecd46706b2b275c4566943f9673374e1a309cf8584917dd3bf0"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency.",
+      "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. 2026-12-30: matched to the listed theorems.",
       "contract": {
         "id": "nf.security.efnf",
         "path": "omega_engine_normal_forms/nf.security.efnf.yaml",
@@ -72,7 +72,14 @@
         "theory_status": "proposed",
         "contract_status": "draft",
         "verification_status": "executable"
-      }
+      },
+      "lean_theorems": [
+        "NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_derives_sound_projection",
+        "NormalForms.RuntimeSecurityAndMotionLaws.efnf_noninterference_multistep_commutation",
+        "NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_single",
+        "NormalForms.RuntimeSecurityAndMotionLaws.efnf_typed_commutation_square_multi"
+      ],
+      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
     },
     {
       "id": "obl.sql_totality.semantic_nf4_nf5_nf6",
@@ -84,7 +91,7 @@
       ],
       "scope": "nf.operational.schema-totality obligation sql_totality.semantic_nf4_nf5_nf6 as declared. Declared key projections are not semantic 4NF, 5NF, or 6NF. A missing verification_status is not executable.",
       "status": "OPEN",
-      "lean_proof_status": "not_applicable",
+      "lean_proof_status": "elaborated",
       "claim_correspondence": "NOT_APPLICABLE",
       "contract_declared_status": "open",
       "archive_refs": [
@@ -100,7 +107,7 @@
           "sha256": "8caf072425236915d783fb22979b09c0bbe300041cbc6d6b76d634085f019819"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The wiki status table is not this obligation.",
+      "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The wiki status table is not this obligation. 2026-12-30: stays OPEN. The listed theorems cover part of the obligation: optional finite declaration only.",
       "contract": {
         "id": "nf.operational.schema-totality",
         "path": "omega_engine_normal_forms/nf.operational.schema-totality.yaml",
@@ -110,7 +117,9 @@
         "theory_status": null,
         "contract_status": null,
         "verification_status": null
-      }
+      },
+      "lean_theorems": [],
+      "replay_receipt": "dag/derivations/bqnf/receipts/lean_build_2026_12_30.json"
     },
     {
       "id": "src.evidence.hodge_failure_wording",

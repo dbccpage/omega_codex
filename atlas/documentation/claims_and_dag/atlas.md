@@ -8911,3 +8911,11 @@ All `1026` DAG nodes in [`dag/derivation_dag.json`](../dag/derivations/tfqm/deri
 ## Omega Codex Eschaton
 
 Follow the [paper](papers/000_genesis/paper.md) from a two-history collision to the finite separation task and the homological obstruction. The [little DAG](papers/000_genesis/paper.md) identifies the supplied terms and the remaining question about the primitive parties.
+
+<a id="ana-010-normal-forms"></a>
+
+## ANA-010 Normal Forms
+
+The [normal forms paper](../../ANA-010-NORMAL-FORMS/paper.md) keeps its own [DAG](../../ANA-010-NORMAL-FORMS/dag/derivation_dag.json) of 121 nodes: 47 `PROVED_LEAN`, 43 `PROSE_ONLY`, 28 `OPEN`, 2 `ARCHIVED_UNREPLAYED`, 1 `TESTED_RUST`. Each node is listed in the [claim ledger](atlas_claim_ledger.md#ana-010-normal-forms-claims). The contracts are 74 YAML files under [normal_forms](../../ANA-010-NORMAL-FORMS/normal_forms/); 11 of them qualify as relational true normal forms.
+
+`PROVED_LEAN` here means a named theorem states the obligation in the recorded scope and its module built on Lean 4.35.0 ([receipt](../../ANA-010-NORMAL-FORMS/dag/derivations/bqnf/receipts/lean_build_2026_12_30.json)). An obligation covered only in part stays `OPEN` and says which part is covered. The main DAG still records the matching `OWE-7xxx` rows on its own terms; closing them there is not done.

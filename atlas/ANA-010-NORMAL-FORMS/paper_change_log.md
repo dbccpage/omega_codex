@@ -95,3 +95,9 @@ Adversarial review and repair of `v0.8.0`–`v0.8.2` (findings F01–F10) on bra
 ## v0.8.4 — 2026-12-30
 
 - Renamed `fm/lean/NormalForms/AlephIR.lean` to `NormalFormsAlephIR.lean` and its Lake root `AlephIR` to `NormalFormsAlephIR` (ALEPHIR_REFACTOR_006): `import AlephIR` had resolved to this module instead of the `AlephIR` tooling library. Content and `namespace AlephIR` unchanged; `NF-16` paths updated in `paper.md`, `paper_claim_ledger.md`, `paper_lean_reference_map.yaml` and `fm/lean/NormalForms/README.md`.
+
+## v0.8.5 — 2026-12-30
+
+- Added 24 YAML contracts from `dag/derivations/10_snf_retirement/contracts_json/`, so `normal_forms/` holds 74 unique contracts in 76 files (`NF-42`). 11 of them are the classical true normal forms.
+- `NormalFormsCore.lean`: two `decide` calls replaced so `lake build NormalForms` completes (38 jobs, exit 0, Lean 4.35.0).
+- ANA-010 DAG: 34 obligations moved from `OPEN` to `PROVED_LEAN`; 28 stay `OPEN`, 22 of them with a note on what the cited theorems do not cover.
