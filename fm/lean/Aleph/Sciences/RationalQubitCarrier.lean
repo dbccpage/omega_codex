@@ -1,13 +1,5 @@
-import FiniteStateEffectReadout
+import WitnessedDifference.FiniteStateEffectReadout
 import Std
-
-/-!
-# AlephExternal.Sciences.Physics.Quantum.RationalQubitCarrier
-
-Moved verbatim from `fm/lean/Sciences/Physics/Quantum/RationalQubitCarrier.lean` (pin `abc966fa`) when the
-`fm/lean/Sciences` folder was eliminated (no shims). Route: aleph-external-unresolved-bare-imports.
-AuthorityEffect: None. Original sha256: b4ef8823543384d00fbb95723304e51dc482227c7600289cdc20d2ef5ace65b3
--/
 
 /-! Two-by-two Hermitian forms over ordinary rationals, using the existing
 Gaussian-rational matrix product and trace for the actual effect readout. -/
