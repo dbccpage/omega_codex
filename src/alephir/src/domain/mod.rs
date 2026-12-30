@@ -3,6 +3,7 @@
 //! AuthorityEffect: None.
 
 pub mod accounting;
+pub mod axiom_census;
 pub mod component_boundary;
 pub mod compress;
 pub mod conditions;
@@ -14,3 +15,4 @@ pub mod generalize;
 pub mod import_header;
 pub mod inventory;
 pub mod ir_keys;
+pub mod normalize;

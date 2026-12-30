@@ -28,6 +28,16 @@ use std::path::Path;
 /// SQLite `user_version` of the corpus store (moved from `domain::ir_keys`).
 pub const SCHEMA_VERSION: i32 = 4;
 
+/// One active declaration row with its parsed export record.
+pub(crate) struct ActiveRecord {
+    pub decl_id: i64,
+    pub module: String,
+    pub name: String,
+    pub kind: String,
+    pub universe_count: i64,
+    pub record: Value,
+}
+
 pub const SCHEMA_SQL: &str = r#"
 CREATE TABLE IF NOT EXISTS inventory(
   id INTEGER PRIMARY KEY, path TEXT, sha256 TEXT, git_blob TEXT,
@@ -596,6 +606,37 @@ impl CorpusStore {
         snap.bind_i64(7, seen as i64)?;
         snap.bind_i64(8, inserted as i64)?;
         let _ = snap.step()?;
+        Ok(())
+    }
+
+    /// Visit every active declaration (`stale=0`, not superseded) in id order
+    /// with its parsed `record_json`. Call inside `begin_read` for one
+    /// snapshot. A record that does not parse is an error, never skipped.
+    pub(crate) fn for_each_active_record<F>(&self, mut f: F) -> Result<(), EngineError>
+    where
+        F: FnMut(ActiveRecord) -> Result<(), EngineError>,
+    {
+        let mut st = self.db.prepare(
+            "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),COALESCE(d.universe_count,0),COALESCE(d.record_json,'') FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC",
+        )?;
+        while st.step()? {
+            let id = st.col_i64(0);
+            let text = st.col_text(5);
+            let record = parse_json_bounded(&text, MAX_JSON_DEPTH).map_err(|e| {
+                EngineError::new(
+                    "malformed-record",
+                    format!("declaration {id}: record_json does not parse: {}", e.detail),
+                )
+            })?;
+            f(ActiveRecord {
+                decl_id: id,
+                module: st.col_text(1),
+                name: st.col_text(2),
+                kind: st.col_text(3),
+                universe_count: st.col_i64(4),
+                record,
+            })?;
+        }
         Ok(())
     }
 

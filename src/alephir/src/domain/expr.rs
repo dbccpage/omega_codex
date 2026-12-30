@@ -276,7 +276,14 @@ fn coercion_stripped_inner(tree: &Value, kept_flags: &mut Vec<bool>) -> Value {
             kept_flags.pop();
             json!(["let", dom, val, body])
         }
-        Some("proj") if arr.len() >= 4 => json!(["tc_slot"]),
+        // Value projections keep structure name and field index (TARGET 007):
+        // `Prod.fst` / `Prod.snd` / `And.left` / `Subtype.val` never collapse.
+        Some("proj") if arr.len() >= 4 => json!([
+            "proj",
+            ir_name_str(&arr[1]),
+            arr[2],
+            coercion_stripped_inner(&arr[3], kept_flags)
+        ]),
         Some("@") if arr.len() >= 3 => {
             let (head, args) = collect_app_spine(tree);
             if let Some(ha) = head.as_array() {
@@ -293,9 +300,6 @@ fn coercion_stripped_inner(tree: &Value, kept_flags: &mut Vec<bool>) -> Value {
                             return Value::Array(out);
                         }
                     }
-                    if is_coercion_leaf(&hname) {
-                        return json!(["tc_slot"]);
-                    }
                 }
             }
             let mut acc = coercion_stripped_inner(head, kept_flags);
@@ -309,8 +313,6 @@ fn coercion_stripped_inner(tree: &Value, kept_flags: &mut Vec<bool>) -> Value {
             let n = ir_name_str(&arr[1]);
             if let Some((slot, _)) = abstract_op_slot(&n) {
                 json!([slot])
-            } else if is_coercion_leaf(&n) {
-                json!(["tc_slot"])
             } else {
                 json!(["c", n])
             }
@@ -327,51 +329,19 @@ fn coercion_stripped_inner(tree: &Value, kept_flags: &mut Vec<bool>) -> Value {
 }
 
 /// Vertical B -> Vertical A feedback view: strips `BinderInfo = 3` typeclass binders
-/// with de Bruijn remapping, collapses `proj`/`inst*`/`to[A-Z]*` chains to `["tc_slot"]`,
-/// and normalizes curried `HMul`/`HAdd`/`Inv`/`Neg` spines to shared abstract op slots.
-/// Structural lead only; never mathematical equivalence.
+/// with de Bruijn remapping (references become `["tc_slot"]`), and normalizes curried
+/// `HMul`/`HAdd`/`Inv`/`Neg` spines to shared abstract op slots keeping only their
+/// operands. Since TARGET 007 (`coercion-stripped-v2`) no constant is collapsed by its
+/// name and `proj` keeps structure and index: `Int.toNat`, `List.toArray`, `Prod.fst`
+/// stay distinct. Structural lead only; never mathematical equivalence.
 pub fn coercion_stripped_type(tree: &Value) -> Value {
     let mut kept_flags = Vec::new();
     coercion_stripped_inner(tree, &mut kept_flags)
 }
 
-/// 4-tier basis hint derived from `conclusion_head`.
-pub fn basis_hint(conclusion_head: Option<&str>) -> String {
-    let Some(h) = conclusion_head else {
-        return "tier3_corpus".to_owned();
-    };
-    if h.starts_with("Aleph.MinusOne") || h.starts_with("AlephCore.MinusOne") {
-        "tier0_minus_one".to_owned()
-    } else if h.starts_with("Aleph.Mark")
-        || h.starts_with("Aleph.PreMark")
-        || h.starts_with("Aleph.Relation")
-        || h.starts_with("Aleph.Obstruction")
-        || h.starts_with("Aleph.Refinement")
-        || matches!(
-            h,
-            "Eq" | "Ne" | "Not" | "And" | "Or" | "Iff" | "Exists" | "True" | "False"
-        )
-    {
-        "tier1_mark_relation".to_owned()
-    } else if h.contains("Group")
-        || h.contains("Monoid")
-        || h.contains("Mul")
-        || h.contains("Add")
-        || h.contains("Inv")
-        || h.contains("Neg")
-        || h.contains("Sub")
-        || h.contains("Div")
-        || h.contains("Semigroup")
-        || h.contains("Ring")
-        || h.contains("Field")
-        || h.contains("Module")
-        || matches!(h, "LE" | "LT" | "GE" | "GT")
-    {
-        "tier2_algebraic".to_owned()
-    } else {
-        "tier3_corpus".to_owned()
-    }
-}
+/// Version tag hashed into `coercion_stripped_key` so v1 keys (name-collapsing) and
+/// v2 keys never coincide in one database.
+pub const COERCION_STRIPPED_VERSION: &str = "coercion-stripped-v2";
 
 /// Compute the full `StructuralSig` for a declaration's `type_tree`.
 pub fn compute_structural_sig(type_tree: &Value) -> Result<StructuralSig, EngineError> {
@@ -380,9 +350,9 @@ pub fn compute_structural_sig(type_tree: &Value) -> Result<StructuralSig, Engine
     let c_d = coercion_depth(type_tree);
     let st = stripped_type(type_tree);
     let stripped_type_key = sha256_hex(canonical_json(&st)?.as_bytes());
-    let cst = coercion_stripped_type(type_tree);
+    let cst = json!([COERCION_STRIPPED_VERSION, coercion_stripped_type(type_tree)]);
     let coercion_stripped_key = sha256_hex(canonical_json(&cst)?.as_bytes());
-    let hint = basis_hint(ch.as_deref());
+    let hint = crate::domain::normalize::structural_bucket(type_tree);
     Ok(StructuralSig {
         conclusion_head: ch,
         pi_depth: pi_d,
@@ -1025,7 +995,7 @@ mod tests {
         assert_eq!(conclusion_head(&tree).as_deref(), Some("Eq"));
         let sig = compute_structural_sig(&tree).unwrap();
         assert_eq!(sig.pi_depth, 2);
-        assert_eq!(sig.basis_hint, "tier1_mark_relation");
+        assert_eq!(sig.basis_hint, "structural:binders=2:head=const");
     }
 
     #[test]
@@ -1043,7 +1013,27 @@ mod tests {
         )
         .unwrap();
         assert_eq!(coercion_depth(&proj_chain), 3);
-        assert_eq!(coercion_stripped_type(&proj_chain), json!(["tc_slot"]));
+        assert_eq!(
+            coercion_stripped_type(&proj_chain),
+            json!(["proj", "Group", 0, ["proj", "DivInvMonoid", 0, ["proj", "Monoid", 0, ["v", 0]]]])
+        );
+        // TARGET 007: value projections and coercion functions never collide.
+        let x = json!(["c", [null, "x"], []]);
+        let fst = json!(["proj", [null, "Prod"], 0, x]);
+        let snd = json!(["proj", [null, "Prod"], 1, x]);
+        assert_ne!(
+            compute_structural_sig(&fst).unwrap().coercion_stripped_key,
+            compute_structural_sig(&snd).unwrap().coercion_stripped_key
+        );
+        for (l, r) in [("Int.toNat", "List.toArray"), ("Fin.toNat", "Int.toNat"), ("And.left", "Subtype.val")] {
+            let a = json!(["@", ["c", l, []], x]);
+            let b = json!(["@", ["c", r, []], x]);
+            assert_ne!(
+                compute_structural_sig(&a).unwrap().coercion_stripped_key,
+                compute_structural_sig(&b).unwrap().coercion_stripped_key,
+                "{l} vs {r}"
+            );
+        }
 
         let mul_same: Value = serde_json::from_str(
             r#"["pi",0,["c",[null,"M"],[]],["pi",0,["c",[null,"M"],[]],["@",["@",["c",[null,"HMul.hMul"],[]],["v",1]],["v",0]]]]"#,
