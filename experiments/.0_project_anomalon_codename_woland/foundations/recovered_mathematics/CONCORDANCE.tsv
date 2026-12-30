@@ -1,0 +1,51 @@
+representative	also	shared_result
+C02-001	C01-044	Apartness implies equivalence of indistinguishability.
+C02-002	C01-045	Three points show why symmetry alone fails.
+C02-003	C01-047	A one-state device misses the two-symbol demand.
+C01-049	C02-004	The two unbridged bijections are symmetric.
+C02-005	C01-050	Three adequate two-block partitions have no adequate coarsest one.
+C02-006	C01-051	The binary triangle has no global assignment.
+C01-052	C02-011	Ambiguity of the bridge can leave the demanded answer unique.
+C02-012	C01-056	The constructive converse fails.
+C02-013	C01-057	Double-negation elimination on the disjunction suffices.
+C02-014	C01-059	The static residual gives the exact evaluator bound.
+C02-015	C01-060	Existence, uniqueness, adequacy and availability are distinct.
+C02-019	C01-063	Omitting one answer per set gives arbitrary obstruction arity.
+C02-020	C01-064	Private answers give the arity bound.
+C02-021	C01-065	Pairwise tests suffice for singleton answers under the stated nonemptiness terms.
+C02-022	C01-078	The same exponential auxiliary-state claim is refuted in both versions.
+C02-023	C01-066	The three demands require different multiplicity and identity information.
+C02-024	C01-067	An anonymous report can lose source assignment.
+C02-029	C01-077	The empty continuation alone misses the 01 update.
+C02-030	C01-079	Strengthening a family shrinks its intersection.
+C02-031	C01-081	Pointwise witnesses need not give a uniform answer.
+C02-032	C01-082	Prefix closure restores the operational quotient.
+C02-034	C01-084	An XOR bridge may be inaccessible.
+C02-035	C01-085,C01-080	The upper and lower families bound the common-answer set.
+C01-086	C02-036,C01-121,C02-060,C06-017	One acceptable answer per occupied fibre characterizes selection, including repair. Refinement and diagnostic examples are separate clauses.
+C02-037	C01-088	Sharp size bound for an intersection certificate.
+C02-038	C01-090	Nondefinability uses the specified independent signature.
+C02-039	C01-091	Binary encoding refutes the exponential auxiliary-state lower bound.
+C02-040	C01-092	With domain access this is already a unary constraint problem.
+C02-044	C01-099	The temperature records require aligned units.
+C02-047	C01-102	The open diagnostic question has three explanations for the same obstruction.
+C02-048	C01-103	The answer space splits into guaranteed, undecided and excluded.
+C02-049	C01-105	No refinement repairs an empty acceptable set.
+C02-050	C01-104	The same certificate has multiple diagnoses.
+C02-051	C01-106	The same false converse about uniqueness is repaired by C01-108 and C02-069.
+C02-052	C01-107	Infinite cardinal ties occur for the update by two.
+C02-054	C01-111	The middle region requires a sufficiently rich target family.
+C02-056	C01-114	Empty answers and collisions give different repair tasks.
+C02-057	C01-115	Every inclusion-minimal certificate satisfies the bound.
+C02-058	C01-117	One finite model separates minimality criteria.
+C02-059	C01-119	The status register determines suspension.
+C02-061	C01-122	Termination and well-foundedness require the stated choice terms.
+C02-062	C01-124	The same rational four-context table lacks a joint law.
+C02-066	C01-130	Learning depends on the protected profile.
+C02-068	C01-132	The open demand-preservation question recurs.
+C02-071	C01-125	The four-context total variation lower bound is one tenth.
+C02-072	C01-133	Pointwise preservation misses a new target answer.
+C03-142	C04-014	The same false converse confuses a spurious label with complete collapse.
+C11-031	C12-046	For a consistent linear fibre the extra scalar minimum is the rank of Q on the kernel.
+C14-064	C15-082	The same auxiliary-bit minimum for OR closes the earlier one-bit gap.
+C14-087	C10-001	Provenance is a special case of single-valued residual width.

@@ -1,21 +1,26 @@
 {
   "assignment": "FOUNDATIONS_RECOVERY_001",
-  "round": 1,
-  "branch": "claude/foundations-mathematical-recovery-001",
+  "round": 2,
+  "branch": "codex/foundations-recovery-phase-2",
   "sources_pinned_at": "e3109821f4",
   "done": [
     "inventory",
     "line coverage 25/25",
     "claim extraction 2170",
-    "Lean: 001-007, 009, 010"
+    "Lean: 001-007, 009, 010",
+    "41 of 41 flagged reviews in ADJUDICATION.tsv",
+    "50 shared results across 104 claims in CONCORDANCE.tsv",
+    "Seven priority topics, Boolean OR lower bound, H.1 repair, H.2 review, finite generation criterion",
+    "Comparison with Anomalon, CODA, LGGR and Aleph in PHASE2.md",
+    "Lean 4.35.0 Recovery target with 113 original and 93 new theorems"
   ],
   "not_done": [
-    "cross-document adjudication",
-    "semantic deduplication",
-    "most retained claims in Lean",
-    "replay of historical experiments"
+    "Exhaustive semantic deduplication outside the concordance",
+    "1506 retained, repairable or generalizable claims still lack direct evidence",
+    "Historical experiment replays",
+    "Discovery of generation rules from samples and the H.2 minimality conjecture"
   ],
-  "next_action": "Wait for Jeremy to start Phase 2 (on bigger models). Then adjudicate, deduplicate and formalize; do not re-read the discussions wholesale",
+  "next_action": "Read PHASE2.md and PHASE2_EVIDENCE.tsv. Use check_phase2.py --ledger for joined claims. Keep partial results separate from full proofs.",
   "round1_merged": {
     "pr": 1834,
     "commit": "c98b6c54f0"
@@ -30,5 +35,13 @@
     "Compare the recovered Lean with the existing Anomalon, CODA, LGGR and Aleph implementations",
     "Look closely at the dual observable stabilisation result from the Gemini convergence discussion (ledger rows C15-086, C15-099, C15-105)",
     "Keep the pinned historical sources (git show e3109821f4:<path>) so every recovered claim stays auditable"
-  ]
+  ],
+  "phase2_receipt": {
+    "report": "PHASE2.md",
+    "evidence": "PHASE2_EVIDENCE.tsv",
+    "check": "python3 check_phase2.py",
+    "physical_lines": 120298,
+    "ledger_claims": 2170,
+    "claims_with_evidence": 67
+  }
 }
