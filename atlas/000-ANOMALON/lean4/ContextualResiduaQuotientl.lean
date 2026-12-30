@@ -107,8 +107,7 @@ def contextualQuotientTransition (step : X → A → X) (p : X → Y) (a : A) :
     (step : X → A → X) (p : X → Y) (a : A) (x : X) :
     contextualQuotientTransition step p a
       (Quotient.mk (contextualSetoid step p) x) =
-        Quotient.mk (contextualSetoid step p) (step x a) := by
-  simp [contextualQuotientTransition]
+        Quotient.mk (contextualSetoid step p) (step x a) := rfl
 
 def factorToContextual
     (step : X → A → X) (p : X → Y) (s : Setoid X)
@@ -119,7 +118,7 @@ def factorToContextual
     (fun x : X => Quotient.mk (contextualSetoid step p) x)
     (by
       intro x y hxy
-      exact Quotient.sound (contextEq_greatest step p s.r hobs hstep hxy))
+      exact Quotient.sound (contextEq_greatest step p s.r hobs (fun x y a => hstep a x y) hxy))
 
 theorem factorToContextual_surjective
     (step : X → A → X) (p : X → Y) (s : Setoid X)
@@ -197,7 +196,7 @@ theorem refineAt_iff_bounded (step : X → A → X) (p : X → Y)
       · intro h word hw
         cases word with
         | nil =>
-            simpa [run] using h
+            exact h
         | cons a rest =>
             have hlen : rest.length + 1 ≤ 0 := by
               simpa using hw
@@ -251,7 +250,7 @@ theorem contextEq_iff_all_refinements (step : X → A → X) (p : X → Y)
 
 noncomputable def quotientFintype (s : Setoid X) [Fintype X] :
     Fintype (Quotient s) :=
-  Fintype.ofSurjective (fun x : X => Quotient.mk s x) (by
+  @Fintype.ofSurjective _ _ (Classical.decEq _) _ (fun x : X => Quotient.mk s x) (by
     intro q
     refine Quotient.inductionOn q ?_
     intro x
@@ -366,7 +365,7 @@ theorem partitionCount_strict
   have hsplit := strict_refinement_witness step p n hneq
   change Fintype.card (Quotient (refinementSetoid step p n)) <
     Fintype.card (Quotient (refinementSetoid step p (Nat.succ n)))
-  exact Fintype.card_lt_of_surjective_of_not_injective
+  exact Fintype.card_lt_of_surjective_not_injective
     (refinementMap step p n)
     (refinementMap_surjective step p n)
     (refinementMap_not_injective step p n hsplit)
@@ -387,6 +386,8 @@ theorem strictSequenceBound (c : Nat → Nat) :
           exact hstrict i (Nat.lt_succ_of_lt hi))
       have hlast : c k < c (Nat.succ k) :=
         hstrict k (Nat.lt_succ_self k)
+      change c 0 + (k + 1) ≤ c (k + 1)
+      change c k < c (k + 1) at hlast
       omega
 
 theorem exists_stable_refinement_round
@@ -550,4 +551,3 @@ theorem counterStates_not_partial_contextually_equivalent :
 #print axioms ContextualResidual.factorToContextual_observation
 #print axioms ContextualResidual.factorToContextual_transition
 #print axioms ContextualResidual.partitionCount_strict
-#print axioms Contextual

@@ -49,7 +49,7 @@ lemma exists_maximal_compatible (H : Finset (Finset V)) {S : Finset V}
   have hST : S ⊆ T := hM.2.trans hMT
   have hTC : T ∈ C := by
     simp [C, hT, hST]
-  exact Finset.eq_of_subset_of_card_le hMT (hMmax T hTC)
+  exact (Finset.eq_of_subset_of_card_le hMT (hMmax T hTC)).symm
 
 def canonicalAcceptable (H : Finset (Finset V)) (v : V) :
     Set {M : Finset V // MaximalCompatible H M} :=
@@ -225,7 +225,7 @@ lemma not_compatible_of_empty_mem {H : Finset (Finset V)} {S : Finset V}
 lemma compatible_of_isEmpty [IsEmpty V] (H : Finset (Finset V)) (S : Finset V) :
     Compatible H S ↔ ∅ ∉ H := by
   have hS : S = ∅ := by
-    apply Finset.eq_empty_iff_forall_not_mem.mpr
+    apply Finset.eq_empty_iff_forall_notMem.mpr
     intro v hv
     exact isEmptyElim v
   rw [hS]

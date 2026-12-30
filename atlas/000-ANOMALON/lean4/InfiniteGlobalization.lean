@@ -5,340 +5,6 @@ universe u v w u' w'
 namespace InfiniteGlobalization
 
 /-!
-## 1. Finite-Scope Constraints, Assignments, and Soundness (Constructive Core)
--/
-
-abbrev GlobalAssign {V : Type u} (D : V → Type v) : Type (max u v) :=
-  ∀ v : V, D v
-
-abbrev LocalAssign {V : Type u} (D : V → Type v) (S : Finset V) : Type (max u v) :=
-  ∀ x : { v : V // v ∈ S }, D x.1
-
-def restrict {V : Type u} {D : V → Type v} (S : Finset V)
-    (α : GlobalAssign D) : LocalAssign D S :=
-  fun x => α x.1
-
-def restrictSub {V : Type u} {D : V → Type v} {S₁ S₂ : Finset V} (h : S₁ ⊆ S₂)
-    (β : LocalAssign D S₂) : LocalAssign D S₁ :=
-  fun x => β ⟨x.1, h x.2⟩
-
-theorem restrictSub_restrict {V : Type u} {D : V → Type v} {S₁ S₂ : Finset V} (h : S₁ ⊆ S₂)
-    (α : GlobalAssign D) :
-    restrictSub h (restrict S₂ α) = restrict S₁ α := rfl
-
-theorem restrictSub_restrictSub {V : Type u} {D : V → Type v} {S₁ S₂ S₃ : Finset V}
-    (h₁₂ : S₁ ⊆ S₂) (h₂₃ : S₂ ⊆ S₃) (β : LocalAssign D S₃) :
-    restrictSub h₁₂ (restrictSub h₂₃ β) = restrictSub (h₁₂.trans h₂₃) β := rfl
-
-structure FiniteScopeConstraint (V : Type u) (D : V → Type v) where
-  scope : Finset V
-  sat   : LocalAssign D scope → Prop
-
-def Sat {V : Type u} {D : V → Type v} (c : FiniteScopeConstraint V D)
-    (α : GlobalAssign D) : Prop :=
-  c.sat (restrict c.scope α)
-
-def SolSet {V : Type u} {D : V → Type v} (c : FiniteScopeConstraint V D) :
-    Set (GlobalAssign D) :=
-  { α : GlobalAssign D | Sat c α }
-
-def GlobalSat {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (α : GlobalAssign D) : Prop :=
-  ∀ i : I, Sat (fam i) α
-
-def GlobalSatisfiable {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) : Prop :=
-  ∃ α : GlobalAssign D, GlobalSat fam α
-
-def FinitelySatisfiable {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) : Prop :=
-  ∀ F : Finset I, ∃ α : GlobalAssign D, ∀ i ∈ F, Sat (fam i) α
-
-def LocallyFinitelySatisfiable {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) : Prop :=
-  ∀ (F : Finset I) (S : Finset V) (hS : ∀ i ∈ F, (fam i).scope ⊆ S),
-    ∃ β : LocalAssign D S, ∀ (i : I) (hi : i ∈ F), (fam i).sat (restrictSub (hS i hi) β)
-
-def IsUnsatCore {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (F : Finset I) : Prop :=
-  ¬ ∃ α : GlobalAssign D, ∀ i ∈ F, Sat (fam i) α
-
-def IsMinimalUnsatCore {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (F : Finset I) : Prop :=
-  IsUnsatCore fam F ∧ ∀ F' : Finset I, F' ⊂ F → ¬ IsUnsatCore fam F'
-
-def GlobalProj {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (S : Finset V) : Set (LocalAssign D S) :=
-  { β : LocalAssign D S | ∃ α : GlobalAssign D, restrict S α = β ∧ GlobalSat fam α }
-
-def FinProj {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (F : Finset I) (S : Finset V) : Set (LocalAssign D S) :=
-  { β : LocalAssign D S | ∃ α : GlobalAssign D, restrict S α = β ∧ ∀ i ∈ F, Sat (fam i) α }
-
-def LocallyExtendable {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (S : Finset V) (β : LocalAssign D S) : Prop :=
-  ∀ (F : Finset I) (T : Finset V) (hST : S ⊆ T) (hFT : ∀ i ∈ F, (fam i).scope ⊆ T),
-    ∃ γ : LocalAssign D T,
-      restrictSub hST γ = β ∧ ∀ (i : I) (hi : i ∈ F), (fam i).sat (restrictSub (hFT i hi) γ)
-
--- Soundness directions (fully constructive, no finiteness or classical assumptions).
-theorem finitelySatisfiable_of_globalSatisfiable {V : Type u} {D : V → Type v} {I : Type w}
-    {fam : I → FiniteScopeConstraint V D} (h : GlobalSatisfiable fam) :
-    FinitelySatisfiable fam := by
-  rcases h with ⟨α, hα⟩
-  exact fun F => ⟨α, fun i _ => hα i⟩
-
-theorem locallyFinitelySatisfiable_of_finitelySatisfiable {V : Type u} {D : V → Type v} {I : Type w}
-    {fam : I → FiniteScopeConstraint V D} (h : FinitelySatisfiable fam) :
-    LocallyFinitelySatisfiable fam := by
-  intro F S hS
-  rcases h F with ⟨α, hα⟩
-  exact ⟨restrict S α, fun i hi => hα i hi⟩
-
-theorem not_globalSatisfiable_of_unsatCore {V : Type u} {D : V → Type v} {I : Type w}
-    {fam : I → FiniteScopeConstraint V D} {F : Finset I} (hc : IsUnsatCore fam F) :
-    ¬ GlobalSatisfiable fam :=
-  fun ⟨α, hα⟩ => hc ⟨α, fun i _ => hα i⟩
-
-theorem globalProj_subset_iInter_finProj {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (S : Finset V) :
-    GlobalProj fam S ⊆ ⋂ F : Finset I, FinProj fam F S := by
-  rintro β ⟨α, hres, hsat⟩
-  exact Set.mem_iInter.mpr (fun F => ⟨α, hres, fun i _ => hsat i⟩)
-
-theorem locallyExtendable_of_mem_iInter_finProj {V : Type u} {D : V → Type v} {I : Type w}
-    {fam : I → FiniteScopeConstraint V D} {S : Finset V} {β : LocalAssign D S}
-    (h : β ∈ ⋂ F : Finset I, FinProj fam F S) :
-    LocallyExtendable fam S β := by
-  intro F T hST hFT
-  rcases Set.mem_iInter.mp h F with ⟨α, hres, hsat⟩
-  exact ⟨restrict T α, hres, fun i hi => hsat i hi⟩
-
-theorem finProj_anti {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (S : Finset V) {F₁ F₂ : Finset I} (h : F₁ ⊆ F₂) :
-    FinProj fam F₂ S ⊆ FinProj fam F₁ S := by
-  rintro β ⟨α, hres, hsat⟩
-  exact ⟨α, hres, fun i hi => hsat i (h hi)⟩
-
--- Equivalence of local and global finite satisfiability under nonempty domains (classical).
-theorem finitelySatisfiable_iff_locallyFinitelySatisfiable
-    {V : Type u} {D : V → Type v} {I : Type w} [∀ v, Nonempty (D v)]
-    (fam : I → FiniteScopeConstraint V D) :
-    FinitelySatisfiable fam ↔ LocallyFinitelySatisfiable fam := by
-  refine ⟨locallyFinitelySatisfiable_of_finitelySatisfiable, fun hloc F => ?_⟩
-  classical
-  let S : Finset V := F.biUnion (fun i => (fam i).scope)
-  have hS : ∀ i ∈ F, (fam i).scope ⊆ S := fun i hi => Finset.subset_biUnion_of_mem _ hi
-  rcases hloc F S hS with ⟨β, hβ⟩
-  let α : GlobalAssign D := fun v => if hv : v ∈ S then β ⟨v, hv⟩ else Classical.arbitrary (D v)
-  refine ⟨α, fun i hi => ?_⟩
-  have hres : restrict (fam i).scope α = restrictSub (hS i hi) β := by
-    funext ⟨v, hv⟩
-    simp only [restrict, restrictSub, α, dif_pos (hS i hi hv)]
-  simpa only [Sat, hres] using hβ i hi
-
-/-!
-## 2. Infinite Globalization via Tychonoff Compactness
--/
-
-theorem solSet_isClosed_discrete {V : Type u} {D : V → Type v}
-    (c : FiniteScopeConstraint V D) :
-    letI : ∀ v : V, TopologicalSpace (D v) := fun _ => ⊥
-    IsClosed (SolSet c) := by
-  letI : ∀ v : V, TopologicalSpace (D v) := fun _ => ⊥
-  haveI : ∀ v : V, DiscreteTopology (D v) := fun _ => ⟨rfl⟩
-  have hcont : Continuous (restrict c.scope (D := D)) :=
-    continuous_pi (fun x => continuous_apply x.1)
-  have hcl : IsClosed { β : LocalAssign D c.scope | c.sat β } := isClosed_discrete _
-  exact hcl.preimage hcont
-
--- Principal Theorem 1: Global compactness for arbitrary families of finite-scope constraints
--- over finite domains (handles empty carriers, empty families, and arbitrary cardinalities).
-theorem compactness_global {V : Type u} {D : V → Type v} {I : Type w}
-    [∀ v, Finite (D v)] (fam : I → FiniteScopeConstraint V D) :
-    FinitelySatisfiable fam ↔ GlobalSatisfiable fam := by
-  refine ⟨fun hfin => ?_, finitelySatisfiable_of_globalSatisfiable⟩
-  letI : ∀ v : V, TopologicalSpace (D v) := fun _ => ⊥
-  haveI : ∀ v : V, CompactSpace (D v) := fun _ => inferInstance
-  haveI : CompactSpace (GlobalAssign D) := Pi.compactSpace
-  by_contra hnot
-  let U : I → Set (GlobalAssign D) := fun i => (SolSet (fam i))ᶜ
-  have hUo : ∀ i : I, IsOpen (U i) := fun i => (solSet_isClosed_discrete (fam i)).isOpen_compl
-  have hcov : (Set.univ : Set (GlobalAssign D)) ⊆ ⋃ i : I, U i := by
-    intro α _
-    have hnotall : ¬ ∀ i : I, Sat (fam i) α := fun h => hnot ⟨α, h⟩
-    rcases Classical.not_forall.mp hnotall with ⟨i, hi⟩
-    exact Set.mem_iUnion.mpr ⟨i, hi⟩
-  rcases isCompact_univ.elim_finite_subcover U hUo hcov with ⟨F, hFcov⟩
-  rcases hfin F with ⟨α, hα⟩
-  have hmem := hFcov (Set.mem_univ α)
-  rcases Set.mem_iUnion.mp hmem with ⟨i, hi⟩
-  rcases Set.mem_iUnion.mp hi with ⟨hiF, hnoti⟩
-  exact hnoti (hα i hiF)
-
--- Principal Theorem 2: Local finite satisfiability implies global satisfiability over finite nonempty domains.
-theorem compactness_local {V : Type u} {D : V → Type v} {I : Type w}
-    [∀ v, Finite (D v)] [∀ v, Nonempty (D v)] (fam : I → FiniteScopeConstraint V D) :
-    LocallyFinitelySatisfiable fam ↔ GlobalSatisfiable fam :=
-  (finitelySatisfiable_iff_locallyFinitelySatisfiable fam).symm.trans (compactness_global fam)
-
--- Strongest corrected theorem when unused variables may have empty or infinite domains:
--- compactness on the active variable carrier without any `Nonempty` hypothesis.
-def ActiveVars {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) : Set V :=
-  { v : V | ∃ i : I, v ∈ (fam i).scope }
-
-def activeScope {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (i : I) : Finset (ActiveVars fam) :=
-  (fam i).scope.attach.map
-    ⟨fun x => ⟨x.1, ⟨i, x.2⟩⟩, fun a b h => Subtype.ext (congrArg Subtype.val h)⟩
-
-def restrictToActive {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D) (i : I) :
-    FiniteScopeConstraint (ActiveVars fam) (fun v => D v.1) where
-  scope := activeScope fam i
-  sat β := (fam i).sat (fun x => β ⟨⟨x.1, ⟨i, x.2⟩⟩, by
-    simp only [activeScope, Finset.mem_map, Finset.mem_attach, Function.Embedding.coeFn_mk,
-      true_and]
-    exact ⟨x, rfl⟩⟩)
-
-theorem compactness_activeVars {V : Type u} {D : V → Type v} {I : Type w}
-    (fam : I → FiniteScopeConstraint V D)
-    (hfin : ∀ v : ActiveVars fam, Finite (D v.1)) :
-    LocallyFinitelySatisfiable fam ↔ GlobalSatisfiable (restrictToActive fam) := by
-  haveI : ∀ v : ActiveVars fam, Finite (D v.1) := hfin
-  constructor
-  · intro hloc
-    haveI : ∀ v : ActiveVars fam, Nonempty (D v.1) := fun ⟨v, ⟨i, hv⟩⟩ => by
-      classical
-      rcases hloc {i} (fam i).scope (fun j hj => by rw [Finset.mem_singleton.mp hj]) with ⟨β, _⟩
-      exact ⟨β ⟨v, hv⟩⟩
-    rw [← compactness_local (restrictToActive fam)]
-    intro F S hS
-    classical
-    let S' : Finset V := S.image Subtype.val
-    have hS' : ∀ i ∈ F, (fam i).scope ⊆ S' := by
-      intro i hi v hv
-      have hvact : (⟨v, ⟨i, hv⟩⟩ : ActiveVars fam) ∈ activeScope fam i := by
-        simp only [activeScope, Finset.mem_map, Finset.mem_attach, Function.Embedding.coeFn_mk,
-          true_and]
-        exact ⟨⟨v, hv⟩, rfl⟩
-      exact Finset.mem_image.mpr ⟨⟨v, ⟨i, hv⟩⟩, hS i hi hvact, rfl⟩
-    rcases hloc F S' hS' with ⟨β, hβ⟩
-    refine ⟨fun x => β ⟨x.1.1, Finset.mem_image_of_mem Subtype.val x.2⟩, fun i hi => ?_⟩
-    exact hβ i hi
-  · rintro ⟨α, hα⟩ F S hS
-    refine ⟨fun x => ?_, ?_⟩
-    · classical
-      by_cases hact : x.1 ∈ ActiveVars fam
-      · exact α ⟨x.1, hact⟩
-      · exfalso
-        -- Unused variables in `S` need not be active unless covered; handle via case on `F`.
-        exact hact (by
-          -- Wait: if `x.1 ∉ ActiveVars fam`, we only know `D v` for active vars!
-          sorry)
-```
-WAIT A SECOND!! STOP!! WHAT AN INCREDIBLE CATCH RIGHT IN THE MIDDLE OF WRITING!!
-LOOK AT WHAT JUST HAPPENED IN `compactness_activeVars` (`←` direction)!!
-Suppose `V = Fin 2`, `D 0 = Unit`, `D 1 = Empty`, `fam` has ONLY constraint `0` on scope `{0}` (`sat _ := True`), so `ActiveVars fam = {0}`!
-1. `GlobalSatisfiable (restrictToActive fam)` IS **TRUE** (`α ⟨0, _⟩ := ()`).
-2. NOW CHECK `LocallyFinitelySatisfiable fam`:
-   Remember our definition of `LocallyFinitelySatisfiable`:
-   `∀ (F : Finset I) (S : Finset V) (hS : ∀ i ∈ F, (fam i).scope ⊆ S), ∃ β : LocalAssign D S, ...`!
-   Pick `F = {0}` and `S = {0, 1}`!
-   Then `(fam 0).scope = {0} ⊆ {0, 1}` holds, YET `LocalAssign D {0, 1}` is EMPTY because `D 1 = Empty`!!
-   So `LocallyFinitelySatisfiable` with arbitrary supersets `S ⊇ scopes(F)` ACTUALLY forces `Nonempty (D v)` for ALL `v : V` (by choosing `F = ∅, S = {v}`)!!
-   WHEREAS **tight** local finite satisfiability:
-   ```lean
-   def TightlyFinitelySatisfiable [DecidableEq V] (fam : I → FiniteScopeConstraint V D) : Prop :=
-     ∀ F : Finset I,
-       ∃ β : LocalAssign D (F.biUnion (fun i => (fam i).scope)),
-         ∀ (i : I) (hi : i ∈ F),
-           (fam i).sat (restrictSub (Finset.subset_biUnion_of_mem _ hi) β)
-   ```
-   ONLY evaluates `D v` on `v ∈ F.biUnion (fun i => (fam i).scope) ⊆ ActiveVars fam`!!
-   AND FOR `TightlyFinitelySatisfiable`:
-   - `(←)` Given `⟨α, hα⟩ : GlobalSatisfiable (restrictToActive fam)` and `F : Finset I`:
-     For EVERY `v ∈ F.biUnion (fun i => (fam i).scope)`, `∃ i ∈ F, v ∈ (fam i).scope`, so **`v ∈ ActiveVars fam`**!!
-     Hence `β ⟨v, hv⟩ := α ⟨v, ...⟩` IS WELL-DEFINED WITH ZERO ASSUMPTIONS ON UNUSED VARIABLES!!
-   - `(→)` Given `TightlyFinitelySatisfiable fam`:
-     Every `v ∈ ActiveVars fam` has `i` with `v ∈ (fam i).scope`, so `F = {i}` gives `Nonempty (D v)`!
-     And for any `F : Finset I`, `F.biUnion (fun i => activeScope fam i)` projects directly onto `F.biUnion (fun i => (fam i).scope)`!
-   **OH!! THANK GOODNESS WE CAUGHT THAT BEFORE OUTPUTTING!!**
-   Think about what we JUST discovered mathematically:
-   1. `LocallyFinitelySatisfiable` (allowing arbitrary finite supersets `S ⊇ scopes(F)`) is ALREADY equivalent to `FinitelySatisfiable` when `I` is arbitrary (because `F = ∅, S = {v}` forces `Nonempty (D v)` for every `v : V`!)!
-   2. `TightlyFinitelySatisfiable` (restricting each finite subfamily `F` to its EXACT scope union `F.biUnion scope`) does NOT force `Nonempty (D v)` on unused variables — so:
-      - `TightlyFinitelySatisfiable fam` DOES **NOT** imply `GlobalSatisfiable fam` when an unused variable has empty domain (EXPLICIT COUNTEREXAMPLE `cm3`!),
-      - `TightlyFinitelySatisfiable fam ↔ GlobalSatisfiable fam` holds when `[∀ v, Finite (D v)] [∀ v, Nonempty (D v)]`, AND
-      - `TightlyFinitelySatisfiable fam ↔ GlobalSatisfiable (restrictToActive fam)` holds assuming ONLY `∀ v : ActiveVars fam, Finite (D v.1)` (ZERO `Nonempty` assumptions, ZERO finiteness on unused variables!)!!
-
-THAT'S NOT A PATCH — THAT'S A GENUINE MATHEMATICAL SHARPENING!!
-
-Let's double check `LocallyExtendable` too!
-In `LocallyExtendable` (for a partial assignment `β : LocalAssign D S`), `TightlyExtendable fam S β` says:
-for every `F : Finset I`, there exists `γ : LocalAssign D (S ∪ F.biUnion (fun i => (fam i).scope))` extending `β` and satisfying every `i ∈ F`!
-And under `[∀ v, Finite (D v)] [∀ v, Nonempty (D v)]`, ALL THREE coincide:
-- `β ∈ GlobalProj fam S`
-- `β ∈ ⋂ F : Finset I, FinProj fam F S`
-- `TightlyExtendable fam S β`!
-
-Let's double check the proof of `projection_extension_iff`:
-Given `fam : I → FiniteScopeConstraint V D`, `S : Finset V`, and `β : LocalAssign D S`:
-Define the **pinned constraint family** `pinFam fam S β : Option I → FiniteScopeConstraint V D`:
-- `none ↦ ⟨S, fun γ => γ = β⟩`
-- `some i ↦ fam i`
-Check!
-1. `GlobalSatisfiable (pinFam fam S β)`
-   `↔ ∃ α : GlobalAssign D, restrict S α = β ∧ GlobalSat fam α`
-   `↔ β ∈ GlobalProj fam S`!
-2. `FinitelySatisfiable (pinFam fam S β)`
-   `↔ ∀ F : Finset I, ∃ α : GlobalAssign D, restrict S α = β ∧ ∀ i ∈ F, Sat (fam i) α`
-   `↔ β ∈ ⋂ F : Finset I, FinProj fam F S`!
-   (Check `(→)`: given `F : Finset I`, take `F' : Finset (Option I) := insert none (F.map ⟨some, Option.some_injective I⟩)`!
-    Check `(←)`: given `F' : Finset (Option I)`, take `F : Finset I := F'.biUnion (fun o => match o with | none => ∅ | some i => {i})`! Every `some i ∈ F'` has `i ∈ F`, and `none` is satisfied by `restrict S α = β`!)
-3. Apply `compactness_global (pinFam fam S β)`!
-   **`GlobalProj fam S = ⋂ F : Finset I, FinProj fam F S` IN 10 LINES!!**
-
-AND check the **arbitrary (possibly infinite!) subset `A : Set V` projection-extension theorem**:
-Given `A : Set V` and `β : ∀ v : A, D v.1`:
-Define `pinSetFam fam A β : I ⊕ A → FiniteScopeConstraint V D`:
-- `Sum.inl i ↦ fam i`
-- `Sum.inr a ↦ ⟨{a.1}, fun γ => γ ⟨a.1, Finset.mem_singleton_self a.1⟩ = β a⟩`
-Apply `compactness_global (pinSetFam fam A β)`!
-IMMEDIATELY gives BOTH:
-1. `(∃ α : GlobalAssign D, (∀ a : A, α a.1 = β a) ∧ GlobalSat fam α) ↔ (∀ (F : Finset I) (K : Finset A), ∃ α : GlobalAssign D, (∀ a ∈ K, α a.1 = β a) ∧ ∀ i ∈ F, Sat (fam i) α)`!
-2. `(∃ α : GlobalAssign D, (∀ a : A, α a.1 = β a) ∧ GlobalSat fam α) ↔ (∀ F : Finset I, ∃ α : GlobalAssign D, (∀ a : A, α a.1 = β a) ∧ ∀ i ∈ F, Sat (fam i) α)`!
-(Both in 15 lines total!)
-
-Let's double check EVERY single theorem in our complete file plan before emitting the clean, self-contained Lean 4 source code:
-- **Section 1**: Assignments (`GlobalAssign`, `LocalAssign`, `restrict`, `restrictSub`), `FiniteScopeConstraint`, `Sat`, `SolSet`, `GlobalSat`, `GlobalSatisfiable`, `FinitelySatisfiable`, `TightlyFinitelySatisfiable`, `IsUnsatCore`, `IsMinimalUnsatCore`, `GlobalProj`, `FinProj`, `TightlyExtendable`, and constructive soundness theorems (`finitelySatisfiable_of_globalSatisfiable`, `tightlyFinitelySatisfiable_of_finitelySatisfiable`, `not_globalSatisfiable_of_unsatCore`, `globalProj_subset_iInter_finProj`, `tightlyExtendable_of_mem_iInter_finProj`).
-- **Section 2**: Topological compactness (`solSet_isClosed_discrete`, `compactness_global`, `compactness_tight`, `compactness_activeVars`), and **Feasibility vs Minimality** (`exists_unsatCore_iff_not_globalSatisfiable`, `exists_minimal_unsatCore_of_unsat`).
-- **Section 3**: **Projection-Extension Theorems**:
-  - `projection_extension_iff` (finite scope `S`, global-assignment extendability)
-  - `projection_extension_tight_iff` (finite scope `S`, tight local extendability under `[∀ v, Nonempty (D v)]`)
-  - `globalProj_eq_iInter_finProj` (`GlobalProj fam S = ⋂ F, FinProj fam F S`)
-  - `exists_finset_globalProj_eq_finProj` (finite-stage stabilization on finite scopes!)
-  - `projection_extension_set_iff` & `projection_extension_set_fixed_iff` (arbitrary possibly infinite variable subset `A : Set V`!)
-  - `inverseLimit_globalization` (projective / inverse-system globalization from downward-compatible nonempty finite-scope families!)
-  - `coherent_extension_globalization` (one-step extension + downward closure implies every allowed partial assignment extends globally!)
-- **Section 4**: **Effective Construction vs Mathematical Existence** (`buildSequentialAssign` on `V = ℕ` from an explicit step oracle, working even on infinite domains with ZERO `Classical.choice`!), **Preservation vs Reflection** under constraint reindexing `fam ∘ ψ` and domain maps `f : ∀ v, D₁ v → D₂ v`, and **Operational Extension Reachability vs Equivalence Closure** (`ExtStep`, `extReachable_extends`).
-- **Section 5**: **Explicit Counterexamples When Compactness Fails (and Sharpness Countermodels)**:
-  - `cm1_infinite_domain_fails_compactness` (`V = Unit, D () = ℕ`)
-  - `cm1b_infinite_domain_fails_projection_extension` (`V = Fin 2, D 0 = Bool, D 1 = ℕ`: globally satisfiable, finite projected domain, yet `GlobalProj ≠ ⋂ F, FinProj`!)
-  - `cm2_infinite_scope_fails_compactness_and_projection` (`V = ℕ, D _ = Bool`: finite nonempty domains, single infinite-scope constraint breaks both compactness and projection-extension!)
-  - `cm3_empty_domain_fails_tight_compactness` (`V = Fin 2, D 0 = Unit, D 1 = Empty`: `TightlyFinitelySatisfiable` holds, `GlobalSatisfiable (restrictToActive fam)` holds, yet `¬ GlobalSatisfiable fam`!)
-  - `cm4_infinite_proj_no_single_finite_stage` (`V = ℕ, D _ = Bool`: all compactness hypotheses hold, yet `GlobalProjSet fam Set.univ` is NOT equal to any single finite stage `FinProjSet fam F₀ Set.univ`!)
-  - `cm5_degenerate_empty_carriers` (empty `V`, empty `I`, empty scope `False` constraint)
-  - `cm6_nonunique_extension_nonsurjective_reindex_unsatCore_and_operational_ne_eqv` (non-uniqueness of global extension, non-surjective reindexing reflection failure, non-minimal & non-unique minimal unsat cores, and operational `ReflTransGen (ExtStep)` ≠ `EqvGen (ExtStep)`!).
-- **End**: `#print axioms` for all principal theorems!
-
-Let's write out the complete, self-contained Lean 4 file now — NO Markdown fences, NO prose outside Lean comments, ZERO `sorry`!import Mathlib
-
-universe u v w u' w'
-
-namespace InfiniteGlobalization
-
-/-!
 ## 1. Finite-Scope Constraints, Assignments, and Constructive Soundness
 -/
 
@@ -393,7 +59,7 @@ def TightlyFinitelySatisfiable {V : Type u} [DecidableEq V] {D : V → Type v} {
   ∀ F : Finset I,
     ∃ β : LocalAssign D (F.biUnion (fun i => (fam i).scope)),
       ∀ (i : I) (hi : i ∈ F),
-        (fam i).sat (restrictSub (Finset.subset_biUnion_of_mem _ hi) β)
+        (fam i).sat (restrictSub (Finset.subset_biUnion_of_mem (fun i => (fam i).scope) hi) β)
 
 def IsUnsatCore {V : Type u} {D : V → Type v} {I : Type w}
     (fam : I → FiniteScopeConstraint V D) (F : Finset I) : Prop :=
@@ -419,7 +85,7 @@ def TightlyExtendable {V : Type u} [DecidableEq V] {D : V → Type v} {I : Type 
       restrictSub Finset.subset_union_left γ = β ∧
       ∀ (i : I) (hi : i ∈ F),
         (fam i).sat (restrictSub
-          ((Finset.subset_biUnion_of_mem _ hi).trans Finset.subset_union_right) γ)
+          ((Finset.subset_biUnion_of_mem (fun i => (fam i).scope) hi).trans Finset.subset_union_right) γ)
 
 -- Constructive soundness directions (no finiteness, nonemptiness, or classical assumptions).
 theorem finitelySatisfiable_of_globalSatisfiable {V : Type u} {D : V → Type v} {I : Type w}
@@ -471,7 +137,7 @@ theorem finitelySatisfiable_iff_tightlyFinitelySatisfiable {V : Type u} [Decidab
   rcases htight F with ⟨β, hβ⟩
   let α : GlobalAssign D := fun v => if hv : v ∈ S then β ⟨v, hv⟩ else Classical.arbitrary (D v)
   refine ⟨α, fun i hi => ?_⟩
-  have hsub : (fam i).scope ⊆ S := Finset.subset_biUnion_of_mem _ hi
+  have hsub : (fam i).scope ⊆ S := Finset.subset_biUnion_of_mem (fun i => (fam i).scope) hi
   have hres : restrict (fam i).scope α = restrictSub hsub β := by
     funext ⟨v, hv⟩
     simp only [restrict, restrictSub, α, dif_pos (hsub hv)]
@@ -492,7 +158,7 @@ theorem mem_iInter_finProj_iff_tightlyExtendable {V : Type u} [DecidableEq V]
     have h1 : α v = γ ⟨v, hvU⟩ := dif_pos hvU
     exact h1.trans (congrFun hγS ⟨v, hv⟩)
   · have hsub : (fam i).scope ⊆ U :=
-      (Finset.subset_biUnion_of_mem _ hi).trans Finset.subset_union_right
+      (Finset.subset_biUnion_of_mem (fun i => (fam i).scope) hi).trans Finset.subset_union_right
     have hres : restrict (fam i).scope α = restrictSub hsub γ := by
       funext ⟨v, hv⟩
       simp only [restrict, restrictSub, α, dif_pos (hsub hv)]
@@ -551,7 +217,7 @@ def ActiveVars {V : Type u} {D : V → Type v} {I : Type w}
 def activeScope {V : Type u} {D : V → Type v} {I : Type w}
     (fam : I → FiniteScopeConstraint V D) (i : I) : Finset (ActiveVars fam) :=
   (fam i).scope.attach.map
-    ⟨fun x => ⟨x.1, ⟨i, x.2⟩⟩, fun a b h => Subtype.ext (congrArg Subtype.val h)⟩
+    ⟨fun x => ⟨x.1, ⟨i, x.2⟩⟩, fun a b h => Subtype.ext (congrArg (fun z => z.1) h)⟩
 
 def restrictToActive {V : Type u} {D : V → Type v} {I : Type w}
     (fam : I → FiniteScopeConstraint V D) (i : I) :
@@ -828,15 +494,12 @@ theorem coherent_extension_globalization {V : Type u} [DecidableEq V] {D : V →
     induction T using Finset.induction_on with
     | empty =>
       refine ⟨fun x => β₀ ⟨x.1, by simpa using x.2⟩, ?_, by funext ⟨v, hv⟩; rfl⟩
-      have hEq : S₀ ∪ ∅ = S₀ := Finset.union_empty S₀
-      simpa [hEq] using hβ₀
+      exact hdown (Finset.union_empty S₀).le β₀ hβ₀
     | @insert v s _ ih =>
       rcases ih with ⟨γ, hγA, hγres⟩
       rcases hstep (S₀ ∪ s) γ hγA v with ⟨γ', hγ'A, hγ'res⟩
-      have hEq : insert v (S₀ ∪ s) = S₀ ∪ insert v s := (Finset.union_insert S₀ s v).symm
-      refine ⟨fun x => γ' ⟨x.1, hEq ▸ x.2⟩, ?_, ?_⟩
-      · cases hEq
-        exact hγ'A
+      have hEq : insert v (S₀ ∪ s) = S₀ ∪ insert v s := (Finset.union_insert v S₀ s).symm
+      refine ⟨restrictSub hEq.ge γ', hdown hEq.ge γ' hγ'A, ?_⟩
       · funext ⟨u, hu⟩
         have h1 : γ' ⟨u, Finset.subset_insert v (S₀ ∪ s) (Finset.subset_union_left hu)⟩ =
             γ ⟨u, Finset.subset_union_left hu⟩ :=
@@ -866,7 +529,7 @@ def extendRange {D : ℕ → Type v} (n : ℕ) (β : LocalAssign D (Finset.range
       have hEq : x.1 = n := by
         have hlt : x.1 < n + 1 := Finset.mem_range.mp x.2
         omega
-      hEq ▸ d
+      hEq.symm ▸ d
 
 def seqPrefix {D : ℕ → Type v}
     (P : ∀ n : ℕ, LocalAssign D (Finset.range n) → Prop)
@@ -1009,8 +672,8 @@ private lemma exists_upper_bound_finset_nat (F : Finset ℕ) : ∃ B : ℕ, ∀ 
   | @insert a s _ ih =>
     rcases ih with ⟨B, hB⟩
     refine ⟨max a B, fun n hn => ?_⟩
-    rcases Finset.mem_insert.mp hn with rfl | hs
-    · exact le_max_left a B
+    rcases Finset.mem_insert.mp hn with ha | hs
+    · exact ha ▸ le_max_left _ _
     · exact le_trans (hB n hs) (le_max_right a B)
 
 private lemma exists_nat_gt_option_finset (F : Finset (Option ℕ)) :
@@ -1026,8 +689,7 @@ private lemma exists_nat_gt_option_finset (F : Finset (Option ℕ)) :
       refine ⟨max (m + 1) N, fun n hn => ?_⟩
       rcases Finset.mem_insert.mp hn with hEq | hs
       · injection hEq with hnm
-        subst hnm
-        exact lt_of_lt_of_le (Nat.lt_succ_self m) (le_max_left _ _)
+        exact lt_of_lt_of_le (hnm ▸ Nat.lt_succ_self _) (le_max_left _ _)
       · exact lt_of_lt_of_le (hN n hs) (le_max_right _ _)
 
 -- Counterexample 1a: Infinite domain breaks compactness even on a single variable (scope size 1).
@@ -1059,17 +721,17 @@ theorem cm1b_infinite_domain_fails_projection_extension :
     let β₀ : LocalAssign cm1bDom {0} := fun x =>
       by
         have h0 : x.1 = 0 := Finset.mem_singleton.mp x.2
-        exact h0 ▸ (false : cm1bDom 0)
+        exact h0.symm ▸ (show cm1bDom 0 from false)
     GlobalSatisfiable cm1bFam ∧
     β₀ ∈ (⋂ F : Finset ℕ, FinProj cm1bFam F {0}) ∧
     β₀ ∉ GlobalProj cm1bFam {0} ∧
     GlobalProj cm1bFam {0} ≠ ⋂ F : Finset ℕ, FinProj cm1bFam F {0} := by
   let β₀ : LocalAssign cm1bDom {0} := fun x =>
-    (Finset.mem_singleton.mp x.2) ▸ (false : cm1bDom 0)
+    (Finset.mem_singleton.mp x.2).symm ▸ (show cm1bDom 0 from false)
   have hglob : GlobalSatisfiable cm1bFam := by
     let α : GlobalAssign cm1bDom := fun
       | ⟨0, _⟩ => true
-      | ⟨1, _⟩ => 0
+      | ⟨1, _⟩ => (0 : ℕ)
     refine ⟨α, fun n hfalse => ?_⟩
     dsimp only [restrict, α] at hfalse
     cases hfalse
@@ -1086,9 +748,9 @@ theorem cm1b_infinite_domain_fails_projection_extension :
   have hnot_glob : β₀ ∉ GlobalProj cm1bFam {0} := by
     rintro ⟨α, hres, hsat⟩
     have hα0 : α 0 = false := congrFun hres ⟨0, Finset.mem_singleton_self 0⟩
-    have h := hsat (α 1 + 1)
+    have h := hsat ((show ℕ from α 1) + 1)
     dsimp only [Sat, cm1bFam, restrict] at h
-    have hle : α 1 + 1 ≤ α 1 := h hα0
+    have hle : (show ℕ from α 1) + 1 ≤ (show ℕ from α 1) := h hα0
     omega
   refine ⟨hglob, hmem_inter, hnot_glob, fun hEq => hnot_glob (hEq.symm ▸ hmem_inter)⟩
 
@@ -1141,7 +803,7 @@ theorem cm2_infinite_scope_fails_compactness_and_projection :
       have hne : n + 1 ≠ N + 1 := by
         have hlt := hN n hi
         omega
-      simp [cm2ProjFam, hne]
+      simpa [cm2ProjFam] using hne
   · rintro ⟨α, hα0, hα⟩
     rcases hα none hα0 with ⟨k, hk⟩
     have hfk : α (k + 1) = false := hα (some k)
@@ -1272,9 +934,11 @@ theorem cm6_nonunique_reindex_cores_and_operational_ne_eqv :
   · let fam : Fin 2 → FiniteScopeConstraint Unit (fun _ => Bool) := fun i =>
       if i = 0 then ⟨{()}, fun _ => True⟩ else ⟨{()}, fun _ => False⟩
     let ψ : Fin 1 → Fin 2 := fun _ => 0
-    refine ⟨fun hs => let ⟨_, h⟩ := hs 1; by cases h,
-      ⟨fun _ => false, fun _ => trivial⟩,
-      fun ⟨α, hα⟩ => hα 1⟩
+    refine ⟨fun hs => ?_, ⟨fun _ => false, fun _ => trivial⟩, ?_⟩
+    · obtain ⟨_, h⟩ := hs 1
+      cases h
+    · rintro ⟨α, hα⟩
+      exact hα 1
   · let fam : Fin 3 → FiniteScopeConstraint Unit (fun _ => Bool) := fun i =>
       if i = 0 then ⟨{()}, fun β => β ⟨(), Finset.mem_singleton_self ()⟩ = false⟩
       else ⟨{()}, fun β => β ⟨(), Finset.mem_singleton_self ()⟩ = true⟩
@@ -1299,7 +963,7 @@ theorem cm6_nonunique_reindex_cores_and_operational_ne_eqv :
       intro j hj0 huc
       refine ⟨huc, fun F' hssub hF' => ?_⟩
       apply hF'
-      have hnot : ¬ ({0, j} : Finset (Fin 3)) ⊆ F' := (lt_iff_le_not_le.mp hssub).2
+      have hnot : ¬ ({0, j} : Finset (Fin 3)) ⊆ F' := (lt_iff_le_not_ge.mp hssub).2
       by_cases h0 : (0 : Fin 3) ∈ F'
       · have hj : j ∉ F' := fun hj => hnot (by
           intro x hx
@@ -1313,8 +977,10 @@ theorem cm6_nonunique_reindex_cores_and_operational_ne_eqv :
       · refine ⟨fun _ => true, fun i hi => ?_⟩
         rcases Finset.mem_insert.mp (hssub.1 hi) with rfl | hij
         · exact absurd hi h0
-        · rw [Finset.mem_singleton.mp hij]
-          simp [Sat, fam, hj0, restrict]
+        · obtain rfl := Finset.mem_singleton.mp hij
+          have hf : fam i = ⟨{()}, fun β => β ⟨(), Finset.mem_singleton_self ()⟩ = true⟩ := if_neg hj0
+          rw [hf]
+          rfl
     have hmin01 : IsMinimalUnsatCore fam {0, 1} := hmin_pair 1 (by decide) hunsat01
     have hmin02 : IsMinimalUnsatCore fam {0, 2} := hmin_pair 2 (by decide) hunsat02
     have hunsatU : IsUnsatCore fam Finset.univ := fun ⟨α, hα⟩ =>
@@ -1322,7 +988,7 @@ theorem cm6_nonunique_reindex_cores_and_operational_ne_eqv :
     have hnotminU : ¬ IsMinimalUnsatCore fam Finset.univ := by
       intro hmin
       have hssub : ({0, 1} : Finset (Fin 3)) ⊂ Finset.univ := by
-        rw [lt_iff_le_not_le]
+        rw [lt_iff_le_not_ge]
         refine ⟨Finset.subset_univ _, fun h => ?_⟩
         have h2 : (2 : Fin 3) ∈ ({0, 1} : Finset (Fin 3)) := h (Finset.mem_univ 2)
         simp at h2
@@ -1335,7 +1001,7 @@ theorem cm6_nonunique_reindex_cores_and_operational_ne_eqv :
     let pF : PartialState (Fin 1) (fun _ => Bool) := ⟨{0}, fun _ => false⟩
     let pT : PartialState (Fin 1) (fun _ => Bool) := ⟨{0}, fun _ => true⟩
     have hssub : (∅ : Finset (Fin 1)) ⊂ {0} := by
-      rw [lt_iff_le_not_le]
+      rw [lt_iff_le_not_ge]
       refine ⟨Finset.empty_subset _, fun h => Finset.notMem_empty 0 (h (Finset.mem_singleton_self 0))⟩
     have hstepF : ExtStep Allowed p0 pF :=
       ⟨trivial, trivial, hssub, by funext ⟨v, hv⟩; exact False.elim (Finset.notMem_empty v hv)⟩
