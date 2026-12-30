@@ -11,7 +11,6 @@ use normal_forms::ir::{
     join_canonical_terminals, lower_scalar, parse_int_scalar, KernelSpec, ScalarTerm,
     SubsumptionLattice, WiringNode,
 };
-use normal_forms::tower::{golden_corpus_ok, parse_tower, render_tower};
 use std::collections::{BTreeMap, BTreeSet};
 
 fn base_asrf() -> AsrfStep {
@@ -71,19 +70,6 @@ fn quantum_reconciliation_topology_and_tower_forms() {
     assert!(!tower_levels_ok(&[(1, 1)]));
     // Regression: u32::MAX must return false cleanly without overflowing.
     assert!(!tower_levels_ok(&[(u32::MAX, 1), (u32::MAX, 2)]));
-}
-
-#[test]
-fn tower_parser_golden_corpus_and_render_roundtrip() {
-    assert!(golden_corpus_ok());
-    let parsed =
-        parse_tower("nf.tower.base@1 < nf.tower.mid@2").unwrap_or_else(|e| panic!("{e}"));
-    assert_eq!(render_tower(&parsed), "nf.tower.base@1 < nf.tower.mid@2");
-    assert!(parse_tower("").is_err());
-    assert!(parse_tower("   ").is_err());
-    assert!(parse_tower("bad_no_at").is_err());
-    assert!(parse_tower("BAD@1").is_err());
-    assert!(parse_tower("base@notanumber").is_err());
 }
 
 #[test]

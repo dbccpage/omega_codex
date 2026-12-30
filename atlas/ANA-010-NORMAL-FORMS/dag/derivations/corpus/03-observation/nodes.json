@@ -64,7 +64,7 @@
           "sha256": "791b83b265df928cea444c1b9d5583065e1cd63a30855ae0be8cee8d50bc2d80"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. certified_implies_authorized remains false. verification_status executable does not change the atlas status. The ref and section chain fields are not depends_on edges.",
+      "notes": "The declaration does not discharge the obligation. certified_implies_authorized remains false. verification_status executable does not change the atlas status. The ref and section chain fields are not depends_on edges. On 2026-12-30 the contract status changed from upstream_theorem to declared_upstream: TFQ-0510 declares a design rule, not a theorem.",
       "contract": {
         "id": "nf.epistemic.nar_nf",
         "path": "omega_engine_normal_forms/nf.epistemic.nar_nf.yaml",

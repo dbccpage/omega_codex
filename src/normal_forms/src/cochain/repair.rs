@@ -205,13 +205,23 @@ pub fn sales_region_total(sales: &[(String, i64)], region: &str) -> Result<i64, 
     Ok(total)
 }
 
-/// S(n) form dispatch slice (`sn_forms.py` / `sn_dispatch.py`): routes a named
-/// simplicial form to its handler tag; unknown names route to `Unsupported`.
-pub fn sn_dispatch(form_name: &str) -> CanonicalTerminal {
-    match form_name {
-        "sn.bqnf" | "sn.dhnf" | "sn.tsnf" | "sn.zfnf" => CanonicalTerminal::Preserve,
-        _ => CanonicalTerminal::Unsupported,
-    }
+/// Whether `sn_dispatch.py` has a check for this contract id. It names the
+/// form only: no S(n) form is evaluated in this crate.
+pub fn sn_form_is_known(contract_id: &str) -> bool {
+    matches!(
+        contract_id,
+        "nf.derivation.pdnf"
+            | "pdnf"
+            | "nf.derivation.rpnf"
+            | "rpnf"
+            | "nf.derivation.scnf"
+            | "scnf"
+            | "nf.epistemic.state"
+            | "state"
+            | "nf.epistemic.pvnf"
+            | "pvnf"
+            | "nf.physics.rpcnf"
+    )
 }
 
 /// Fixture port check (`fixture_ports.py`): a fixture case is portable when its

@@ -26,7 +26,7 @@
           "sha256": "bd2e381985867ecd46706b2b275c4566943f9673374e1a309cf8584917dd3bf0"
         }
       ],
-      "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The note is not promoted to a theorem.",
+      "notes": "The declaration does not discharge the obligation. Loss-ledger or refusal text is not a proof dependency. The note is not promoted to a theorem. On 2026-12-30 the contract gained a statement, stated in fm/lean/NormalForms/PermissionSoundnessStatement.lean. It is a precondition on each adapter, so the row stays OPEN.",
       "contract": {
         "id": "nf.security.efnf",
         "path": "omega_engine_normal_forms/nf.security.efnf.yaml",

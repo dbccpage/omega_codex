@@ -79,7 +79,7 @@ This addendum is written to be appended to the observation paper. It records the
 | `nf.epistemic.enf` | omniscience fiction | draft | proposed | absent | empty list |
 | `nf.epistemic.freshness` | timeless truth | draft | proposed | absent | empty list |
 | `nf.epistemic.location` | ghost locality | draft | proposed | absent | empty list |
-| `nf.epistemic.nar_nf` | shadow-authority leakage where downstream mathematical realizations R(S(n)) inject unforced structure into Genesis | draft | established | executable | `narnf.boxed_law_two` (`upstream_theorem`, ref `002_s_n`, section `sn.md`) |
+| `nf.epistemic.nar_nf` | shadow-authority leakage where downstream mathematical realizations R(S(n)) inject unforced structure into Genesis | draft | established | executable | `narnf.boxed_law_two` (`declared_upstream`, ref TFQ-0510) |
 | `nf.epistemic.observer` | observer overreach | draft | proposed | absent | key absent |
 | `nf.epistemic.odnf` | frame-free global sameness claims | draft | proposed | absent | empty list |
 | `nf.epistemic.onf` | agent laundering | draft | proposed | absent | empty list |
@@ -130,7 +130,7 @@ Public pin for the wiki pages: https://github.com/dbccpage/simplex-normal-forms/
 
 Three declared `proof_obligations` entries are nodes. None is proved here.
 
-- `obl.efnf.permission_soundness_precondition`. Contract `nf.security.efnf`. Declared status `open_proof_obligation`. No YAML `statement` field. The note asks for independent verification that `pi_U` implements the declared authorization policy. `theory_status` proposed, `contract_status` draft, `identity.status` draft, `verification_status` executable. Section is absent.
+- `obl.efnf.permission_soundness_precondition`. Contract `nf.security.efnf`. Declared status `open_proof_obligation`. The YAML `statement` was added at v0.8.6 (`NF-49`). The note asks for independent verification that `pi_U` implements the declared authorization policy. `theory_status` proposed, `contract_status` draft, `identity.status` draft, `verification_status` executable. Section is absent.
 - `obl.efnf.typed_commutation_square`. Contract `nf.security.efnf`. Declared status `theorem_shaped`. Statement: `pi_{U, t+1} o Delta_t = Delta_{U, t} o pi_{U, t}` holds on all valid transitions under verified sound projections. Same identity statuses. Section is absent. Executable verification does not close the row.
 - `obl.sql_totality.semantic_nf4_nf5_nf6`. Contract `nf.operational.schema-totality`. Declared status `open`. Statement: declare complete semantic domains, MVDs, and JDs before stronger normalization certification. `identity.status` is active. The keys `theory_status`, `contract_status`, and `verification_status` are absent. They are not filled from the wiki table.
 

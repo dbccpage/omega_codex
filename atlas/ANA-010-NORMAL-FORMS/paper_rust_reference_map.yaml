@@ -346,6 +346,11 @@ claims:
     implemented_tests:
       - src/normal_forms/tests/contracts_tests.rs::crate_constants_enforce_no_authority
     lean_only_note: "v0.8.2 Lean statement in fm/lean/NormalForms/BoxedLawsStatement.lean (the two boxed laws of TFQ-0510 stated as propositions over declared parameters, with a model, one violation of each law, and independence; the laws are stated, not proved, and obl.narnf.boxed_law_two stays open); the Rust crate is unchanged by this claim and the listed test is the nearest existing finite checker coverage (the Rust gate evaluate_two_boxed_laws_gate is a supplied-flag metadata checker and is not claimed as an enforcement)."
+  - claim_id: NF-49
+    existing_rust_files: []
+    target_src_module: null
+    implemented_tests: []
+    lean_only_note: "v0.8.6 Lean statement in fm/lean/NormalForms/PermissionSoundnessStatement.lean; no Rust code checks it."
   - claim_id: NF-28
     target_src_module: src/normal_forms/src/rop/mod.rs
     implemented_tests:
@@ -362,14 +367,19 @@ claims:
   - claim_id: NF-30
     target_src_module: src/normal_forms/src/cochain/repair.rs
     implemented_tests:
-      - src/normal_forms/tests/cochain_relational_ext_tests.rs::bqnf_validator_fsign_sales_and_sn_dispatch
+      - src/normal_forms/tests/cochain_relational_ext_tests.rs::bqnf_validator_fsign_sales_and_sn_form_names
 
   - claim_id: NF-31
     target_src_module: src/normal_forms/src/relational/extensions.rs
     implemented_tests:
       - src/normal_forms/tests/cochain_relational_ext_tests.rs::relational_extension_checkers_and_counterexamples
       - src/normal_forms/tests/cochain_relational_ext_tests.rs::nf2_nest_unnest_roundtrip_and_non_pnf_counterexample
-      - src/normal_forms/tests/cochain_relational_ext_tests.rs::gyo_temporal_and_tsou_fischer
+      - src/normal_forms/tests/cochain_relational_ext_tests.rs::gyo_and_temporal_intervals
+      - src/normal_forms/tests/relational_membership_tests.rs::every_form_requires_bcnf
+      - src/normal_forms/tests/relational_membership_tests.rs::etnf_needs_one_superkey_component_and_rfnf_a_superkey_cover
+      - src/normal_forms/tests/relational_membership_tests.rs::undeclared_theories_are_not_decisions
+      - src/normal_forms/tests/relational_membership_tests.rs::bcnf_leaves_see_dependencies_implied_through_removed_attributes
+      - src/normal_forms/tests/relational_membership_tests.rs::bcnf_decomposition_is_bcnf_and_lossless_on_every_small_schema
 
   - claim_id: NF-32
     target_src_module: src/normal_forms/src/domain/forms.rs
@@ -380,7 +390,8 @@ claims:
   - claim_id: NF-33
     target_src_module: src/normal_forms/src/tower/mod.rs
     implemented_tests:
-      - src/normal_forms/tests/domain_tower_ir_tests.rs::tower_parser_golden_corpus_and_render_roundtrip
+      - src/normal_forms/tests/tower_grammar_tests.rs::golden_corpus_replays_python_outcomes
+      - src/normal_forms/tests/tower_grammar_tests.rs::corpus_sets_have_the_documented_relationships
 
   - claim_id: NF-34
     existing_rust_files:
@@ -593,14 +604,14 @@ source_port_coverage:
     target: "src/normal_forms/src/lib.rs (module tree)"
     port_grade: "NON_RUNTIME_DOC_OR_SCRIPT"
   - source_file: "atlas/ANA-010-NORMAL-FORMS/code/python/normal_forms/tower/golden_corpus.py"
-    target: "src/normal_forms/src/tower/mod.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/src/tower/golden_corpus.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-010-NORMAL-FORMS/code/python/normal_forms/tower/grammar.py"
-    target: "src/normal_forms/src/tower/mod.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/src/tower/grammar.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-010-NORMAL-FORMS/code/python/normal_forms/tower/parser.py"
-    target: "src/normal_forms/src/tower/mod.rs"
-    port_grade: "BOUNDED_FINITE_SLICE"
+    target: "src/normal_forms/src/tower/parser.rs"
+    port_grade: "FULL_PORT"
   - source_file: "atlas/ANA-010-NORMAL-FORMS/code/python/normal_forms/unverified_certificate_example.py"
     target: "src/normal_forms/src/composition/multi_hop.rs"
     port_grade: "BOUNDED_FINITE_SLICE"

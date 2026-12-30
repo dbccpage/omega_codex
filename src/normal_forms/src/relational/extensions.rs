@@ -2,16 +2,19 @@
 //! `python/normal_forms/domain/{relational,relational_advanced,
 //! relational_extensions}.py`.
 //!
-//! Covers triviality/superkey MVD checks, caller-supplied ETNF/SKNF join
-//! dependency screens, RFNF minimality, syntactic DKNF constraint-kind
-//! screening, NF2 partitioned nest/unnest round-trip, GYO hypergraph
-//! acyclicity, temporal 6NF intervals, and a local-superkey Tsou-Fischer
-//! BCNF decomposition tree. Full MVD chase remains outside this slice.
+//! Covers MVD triviality and superkey checks, ETNF, RFNF, SKNF and the DKNF
+//! screen as the `nf.classical.*` contracts state them, NF2 nest/unnest, GYO
+//! acyclicity, temporal 6NF intervals, and BCNF decomposition. Not ported:
+//! the FD-plus-MVD chase, the closure-axiom and key-antichain audits, ZFNF
+//! scaling, the 2D complex, 6NF decomposition and the interval join.
 //!
 //! AuthorityEffect: None.
 
 pub use crate::relational::schema::{attr_set, AttrSet};
-use crate::relational::schema::{compute_attribute_closure, FunctionalDependency};
+use crate::relational::decomposition::project_functional_dependencies;
+use crate::relational::schema::{
+    check_bcnf, union_all, JoinDependency, RelationalError, RelationalSchema,
+};
 use std::collections::{BTreeMap, BTreeSet};
 
 /// Multivalued dependency `X ->> Y` over a heading.
@@ -19,14 +22,6 @@ use std::collections::{BTreeMap, BTreeSet};
 pub struct Mvd {
     pub determinant: AttrSet,
     pub dependent: AttrSet,
-}
-
-/// Constraint kind used by the syntactic DKNF screen.
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub enum ConstraintKind {
-    Domain,
-    Key,
-    Other(String),
 }
 
 /// An MVD is trivial when its dependent part is covered by the determinant or
@@ -47,21 +42,6 @@ pub fn mvd_superkey_check(mvds: &[Mvd], heading: &AttrSet, superkeys: &[AttrSet]
     })
 }
 
-fn jd_is_trivial(components: &[AttrSet], heading: &AttrSet) -> bool {
-    components.iter().any(|c| heading.is_subset(c))
-}
-
-/// SKNF check over caller-supplied join dependencies: every non-trivial JD
-/// must contain at least one component that is a superset of a superkey.
-pub fn is_sknf(jds: &[Vec<AttrSet>], heading: &AttrSet, superkeys: &[AttrSet]) -> bool {
-    jds.iter().all(|jd| {
-        jd_is_trivial(jd, heading)
-            || jd
-                .iter()
-                .any(|comp| superkeys.iter().any(|k| comp.is_superset(k)))
-    })
-}
-
 /// Checks that every supplied key in `keys` is minimal (no proper subset is
 /// also present).
 pub fn keys_are_minimal(keys: &[AttrSet]) -> bool {
@@ -75,42 +55,132 @@ pub fn keys_are_minimal(keys: &[AttrSet]) -> bool {
     true
 }
 
-/// ETNF finite check over caller-supplied JDs and FDs: requires both the
-/// superkey-component JD condition ([`is_sknf`]) and the 3NF FD condition
-/// (every FD determinant is a superkey or its dependent attribute is prime).
-pub fn is_etnf(
-    jds: &[Vec<AttrSet>],
-    fds: &[(AttrSet, String)],
-    heading: &AttrSet,
-    prime_attrs: &AttrSet,
-    superkeys: &[AttrSet],
-) -> bool {
-    is_sknf(jds, heading, superkeys)
-        && fds
-            .iter()
-            .all(|(det, dep)| superkeys.iter().any(|k| det.is_superset(k)) || prime_attrs.contains(dep))
+/// Outcome of a check over a declared dependency theory.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum NfDecision {
+    /// The declared theory satisfies the membership test.
+    Holds,
+    /// A witness against membership.
+    Violated(String),
+    /// The declarations do not settle membership.
+    Undecided(String),
 }
 
-/// RFNF check on caller-supplied FDs: no determinant is a proper subset of
-/// another determinant sharing the same dependent.
-pub fn is_rfnf(fds: &[(AttrSet, String)]) -> bool {
-    for (i, (d1, dep1)) in fds.iter().enumerate() {
-        for (j, (d2, dep2)) in fds.iter().enumerate() {
-            if i != j && dep1 == dep2 && d1.is_subset(d2) && d1 != d2 {
-                return false;
-            }
-        }
+fn require_heading(schema: &RelationalSchema, jds: &[JoinDependency]) -> Result<(), RelationalError> {
+    match jds.iter().find(|jd| jd.heading != schema.attributes) {
+        Some(jd) => Err(RelationalError::HeadingMismatch {
+            declared: jd.heading.clone(),
+            expected: schema.attributes.clone(),
+        }),
+        None => Ok(()),
     }
-    true
 }
 
-/// Syntactic DKNF constraint-kind screen: returns `true` only when every
-/// declared constraint is labelled `Domain` or `Key`. General DKNF membership
-/// for arbitrary constraint languages is not decided by this function.
-pub fn is_dknf(constraints: &[ConstraintKind]) -> bool {
-    constraints
+fn bcnf_violation(schema: &RelationalSchema, form: &str) -> Option<NfDecision> {
+    let verdict = check_bcnf(schema);
+    (!verdict.holds).then(|| {
+        NfDecision::Violated(format!(
+            "{form} requires BCNF: {}",
+            verdict.reason.unwrap_or_default()
+        ))
+    })
+}
+
+/// ETNF (Darwen, Date, Fagin 2012): BCNF, and every declared non-trivial JD
+/// has at least one superkey component (`nf.classical.etnf`).
+pub fn check_etnf(
+    schema: &RelationalSchema,
+    jds: &[JoinDependency],
+) -> Result<NfDecision, RelationalError> {
+    require_heading(schema, jds)?;
+    if let Some(violation) = bcnf_violation(schema, "ETNF") {
+        return Ok(violation);
+    }
+    Ok(jds
         .iter()
-        .all(|k| matches!(k, ConstraintKind::Domain | ConstraintKind::Key))
+        .find(|jd| !jd.is_trivial() && !jd.components.iter().any(|c| schema.is_superkey(c)))
+        .map_or(NfDecision::Holds, |jd| {
+            NfDecision::Violated(format!(
+                "join dependency {:?} has no superkey component",
+                jd.components
+            ))
+        }))
+}
+
+/// RFNF: BCNF, and the superkey components of every declared JD cover the
+/// heading (`nf.classical.rfnf`). `None` declares no JD theory, so it is not
+/// a decision; `Some(&[])` declares that there are no JDs.
+pub fn check_rfnf(
+    schema: &RelationalSchema,
+    jds: Option<&[JoinDependency]>,
+) -> Result<NfDecision, RelationalError> {
+    let declared = jds.unwrap_or_default();
+    require_heading(schema, declared)?;
+    if let Some(violation) = bcnf_violation(schema, "RFNF") {
+        return Ok(violation);
+    }
+    if jds.is_none() {
+        return Ok(NfDecision::Undecided(
+            "no join dependency theory was declared".to_string(),
+        ));
+    }
+    let covers = |jd: &JoinDependency| {
+        union_all(jd.components.iter().filter(|c| schema.is_superkey(*c))) == schema.attributes
+    };
+    Ok(declared
+        .iter()
+        .find(|jd| !covers(jd))
+        .map_or(NfDecision::Holds, |jd| {
+            NfDecision::Violated(format!(
+                "superkey components of {:?} do not cover the heading",
+                jd.components
+            ))
+        }))
+}
+
+/// SKNF: every component of every irreducible implied JD is a superkey
+/// (`nf.classical.sknf`).
+///
+/// `None` declares the FDs to be the whole theory. Then BCNF decides: a chase
+/// row whose component is not a superkey never takes part in a substitution,
+/// so its component can be dropped and the JD was reducible. With declared
+/// JDs, a component that is not a superkey refutes SKNF only when the JD is
+/// irreducible, which is not checked here, so the result is `Undecided`.
+pub fn check_sknf(
+    schema: &RelationalSchema,
+    jds: Option<&[JoinDependency]>,
+) -> Result<NfDecision, RelationalError> {
+    require_heading(schema, jds.unwrap_or_default())?;
+    if let Some(violation) = bcnf_violation(schema, "SKNF") {
+        return Ok(violation);
+    }
+    Ok(match jds {
+        None => NfDecision::Holds,
+        Some(_) => NfDecision::Undecided(
+            "declared join dependencies need implication closure and irreducibility checks"
+                .to_string(),
+        ),
+    })
+}
+
+/// Keywords that mark a declared constraint as outside domains and keys.
+const DKNF_SCREENED_TERMS: [&str; 5] =
+    ["cross_table", "inter_row", "aggregate", "cyclic", "non_key"];
+
+/// DKNF screen (`nf.classical.dknf`). It can refute membership and never
+/// returns `Holds`: DKNF membership has no general decision procedure.
+pub fn screen_dknf(schema: &RelationalSchema, general_constraints: &[&str]) -> NfDecision {
+    if let Some(c) = general_constraints.iter().find(|c| {
+        let lowered = c.to_lowercase();
+        DKNF_SCREENED_TERMS.iter().any(|t| lowered.contains(t))
+    }) {
+        return NfDecision::Violated(format!(
+            "general constraint {c:?} exceeds domain and key constraints"
+        ));
+    }
+    bcnf_violation(schema, "DKNF").unwrap_or_else(|| {
+        NfDecision::Undecided("the screen found no violation and is not a decision".to_string())
+    })
 }
 
 /// NF2 partitioned normal form: groups non-key attributes by `key_column`.
@@ -242,72 +312,34 @@ pub fn temporal_6nf_ok(intervals: &[Interval]) -> bool {
     true
 }
 
-/// Tsou-Fischer BCNF decomposition tree node: a heading plus the FD that
-/// split it, with children covering the split.
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct BcnfTreeNode {
-    pub heading: AttrSet,
-    pub split_determinant: Option<AttrSet>,
-    pub children: Vec<BcnfTreeNode>,
-}
-
-fn is_local_superkey(det: &AttrSet, heading: &AttrSet, fds: &[FunctionalDependency]) -> bool {
-    let closure = compute_attribute_closure(det.iter(), fds);
-    heading.is_subset(&closure)
-}
-
-/// Builds a Tsou-Fischer BCNF decomposition tree, computing superkey status
-/// locally on each recursive heading from the FDs projected onto that heading.
-pub fn tsou_fischer_tree(
-    heading: &AttrSet,
-    fds: &[(AttrSet, String)],
-    depth_budget: usize,
-) -> BcnfTreeNode {
-    if depth_budget == 0 {
-        return BcnfTreeNode {
-            heading: heading.clone(),
-            split_determinant: None,
-            children: Vec::new(),
-        };
-    }
-    let projected: Vec<FunctionalDependency> = fds
+/// BCNF decomposition (Tsou and Fischer 1982): split on the first violating
+/// FD `X -> Y` into `X+` and `heading - (X+ - X)`, project the FDs onto each
+/// part through attribute closure, and recurse. Returns the leaves.
+pub fn decompose_bcnf_tree(schema: &RelationalSchema) -> Vec<RelationalSchema> {
+    let Some(fd) = schema
+        .dependencies
         .iter()
-        .filter(|(det, dep)| det.is_subset(heading) && heading.contains(dep))
-        .map(|(det, dep)| {
-            let mut rhs = AttrSet::new();
-            rhs.insert(dep.clone());
-            FunctionalDependency {
-                determinant: det.clone(),
-                dependent: rhs,
-            }
-        })
+        .find(|fd| !fd.is_trivial() && !schema.is_superkey(&fd.determinant))
+    else {
+        return vec![schema.clone()];
+    };
+    let closure = schema.attribute_closure(&fd.determinant);
+    let left: AttrSet = closure.intersection(&schema.attributes).cloned().collect();
+    let right: AttrSet = schema
+        .attributes
+        .iter()
+        .filter(|a| !closure.contains(*a) || fd.determinant.contains(*a))
+        .cloned()
         .collect();
-    for (det, dep) in fds {
-        if det.is_subset(heading)
-            && heading.contains(dep)
-            && !det.contains(dep)
-            && !is_local_superkey(det, heading, &projected)
-        {
-            let mut left: AttrSet = det.clone();
-            left.insert(dep.clone());
-            let left: AttrSet = left.intersection(heading).cloned().collect();
-            let mut right: AttrSet = heading.clone();
-            right.remove(dep);
-            if left != *heading && right != *heading && !left.is_empty() && !right.is_empty() {
-                return BcnfTreeNode {
-                    heading: heading.clone(),
-                    split_determinant: Some(det.clone()),
-                    children: vec![
-                        tsou_fischer_tree(&left, fds, depth_budget - 1),
-                        tsou_fischer_tree(&right, fds, depth_budget - 1),
-                    ],
-                };
-            }
-        }
+    if left == schema.attributes || right == schema.attributes {
+        return vec![schema.clone()];
     }
-    BcnfTreeNode {
-        heading: heading.clone(),
-        split_determinant: None,
-        children: Vec::new(),
-    }
+    let deps = schema.dependency_list();
+    [left, right]
+        .into_iter()
+        .flat_map(|part| {
+            let fds = project_functional_dependencies(&deps, &part);
+            decompose_bcnf_tree(&RelationalSchema::new(part, fds.into_iter().collect()))
+        })
+        .collect()
 }

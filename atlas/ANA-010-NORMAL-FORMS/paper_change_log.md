@@ -2,6 +2,15 @@
 
 **AuthorityEffect:** None. `certified_implies_authorized: false`.
 
+## v0.8.6 — 2026-12-30
+
+- `nf.epistemic.nar_nf`: `narnf.boxed_law_two` changed from `upstream_theorem` to `declared_upstream`, with a statement and a resolvable reference.
+- `nf.security.efnf`: supplied the statement of `efnf.permission_soundness_precondition`; added `PermissionSoundnessStatement.lean` (`NF-49`). The obligation stays `OPEN`.
+- Corrected ETNF, SKNF, RFNF, DKNF and BCNF decomposition in `relational/extensions.rs`, and the S(n) stub in `cochain/repair.rs`.
+- Replaced the tower parser with the Grammar-000 port from `src/_archive_rust_files`; `NF-33` is `FULL_PORT`.
+- Followed the move of `Remainder.lean` in the correspondence receipt. Only its `include_str` path changed; it elaborates on Lean `v4.35.0` with the recorded axioms. Five tests in `dag_correspondence_tests.rs` had failed since the move.
+- Added ledger items `F21` and `F22`. Register: 225 entries.
+
 ## v0.8.4 — 2026-12-30
 
 - Compared the 34 DAG promotions with their obligations: 22 stand, 12 returned to `OPEN`. DAG totals: 35 `PROVED_LEAN`, 40 `OPEN`, 43 `PROSE_ONLY`, 2 `ARCHIVED_UNREPLAYED`, 1 `TESTED_RUST`.
