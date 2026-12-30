@@ -1,5 +1,5 @@
-import Recovery.Width
-import «009_RepresentationDiscovery»
+import Width
+import RepresentationDiscovery
 
 /-! C14-064. A maximum of m quadratic branches needs n ≤ 2m to represent OR.
 No shared quadratic part or symmetry is required for the lower bound. -/

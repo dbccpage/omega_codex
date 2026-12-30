@@ -2,6 +2,15 @@
 
 **AuthorityEffect:** None.
 
+## 1.3 (2026-12-30)
+
+**Moved.** The 31 Lean files of `foundations/recovered_mathematics` are flat in
+[lean4](lean4/README.md), in PascalCase with number prefixes dropped
+(`001_RepresentationAndDemand` is now `RepresentationAndDemand`, `check_claims`
+is `CheckClaims`). The `Recovery/` subfolder and its Lake files merged into
+lean4's. Declaration names are unchanged. `lake build`, `check_phase2.py` and
+`check_coverage.sh` pass. Receipts and ledgers keep the old names they recorded.
+
 ## 1.2 (2026-12-30)
 
 **Moved.** All v000 Lean is now flat in [lean4](lean4/README.md), and the two

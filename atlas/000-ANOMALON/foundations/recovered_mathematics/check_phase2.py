@@ -14,6 +14,9 @@ HERE = Path(__file__).resolve().parent
 PIN = "e3109821f4c8677d70ab97c4e1fd2b0216e53591"
 # The pinned commits predate the move to atlas/000-ANOMALON.
 OLD = "experiments/.0_project_anomalon_codename_woland/foundations"
+LEAN = HERE.parent.parent / "lean4"
+# The modules that were Recovery/*.lean, counted by the phase 2 and 3 receipts.
+PHASE_MODULES = """Bell Budgets Controls Descent Diagonal Distances Distinction Energy Implementation Interfaces Invention LinearContext Minimal Quadratization Repair Sparse Stabilization Support Width""".split()
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -30,7 +33,7 @@ def table(name):
 
 
 def run(*args, stdin=None):
-    p = subprocess.run(args, cwd=HERE, input=stdin, stdout=subprocess.PIPE)
+    p = subprocess.run(args, cwd=LEAN, input=stdin, stdout=subprocess.PIPE)
     if p.returncode:
         sys.stderr.buffer.write(p.stdout)
         p.check_returncode()
@@ -152,18 +155,18 @@ def triage(claims, backlog, names):
 
 
 def audit_lean(names, statements):
-    version = (HERE / "lean-toolchain").read_text().strip().split(":v")[-1]
+    version = (LEAN / "lean-toolchain").read_text().strip().split(":v")[-1]
     require(f"version {version}," in run("lean", "--version").decode(), "wrong Lean version")
     build = run("lake", "build", "Recovery").decode()
     require("warning:" not in build, "inspect warnings from lake build Recovery")
     new = set()
-    for path in sorted((HERE / "Recovery").glob("*.lean")):
+    for path in (LEAN / f"{module}.lean" for module in PHASE_MODULES):
         source = path.read_text(encoding="utf8")
         ns = re.search(r"^namespace (\S+)", source, re.M)[1]
         for name in re.findall(r"^theorem ([\w.]+)", source, re.M):
             new.add(ns + "." + name)
     require(len(new) == 133, "reconcile theorem count with the phase receipts")
-    for name in ("check_duplicates.lean", "check_claims.lean"):
+    for name in ("CheckDuplicates.lean", "CheckClaims.lean"):
         out = run("lake", "env", "lean", name).decode()
         require("sorryAx" not in out and "warning:" not in out, f"inspect {name}")
     # Include the nine original files' own audits, including their private helpers.

@@ -1,6 +1,6 @@
-import Recovery.Energy
-import Recovery.LinearContext
-import Recovery.Minimal
+import Energy
+import LinearContext
+import Minimal
 
 /-! FL318. Bound the number of unwanted points by one plus the rank of
 evaluation on energies vanishing on the demand. Use a minimal infeasible

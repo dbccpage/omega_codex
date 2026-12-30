@@ -1,4 +1,4 @@
-import Recovery.Minimal
+import Minimal
 
 /-! FL142. A sequence formulation of the well-quasi-order criterion.
 Minimality uses antisymmetry. No countability condition on the carrier. -/

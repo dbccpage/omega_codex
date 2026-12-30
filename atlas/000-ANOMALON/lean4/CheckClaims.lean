@@ -1,7 +1,7 @@
 import Recovery
 
 /-! Ledger claims whose wording differs from the declaration cited in
-PHASE3_EVIDENCE.tsv, each derived from it. Run with `lake env lean check_claims.lean`. -/
+PHASE3_EVIDENCE.tsv, each derived from it. Run with `lake env lean CheckClaims.lean`. -/
 open Recovered ObstructionAndRepair
 
 variable {I Y : Type}

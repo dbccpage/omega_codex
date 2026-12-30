@@ -1,4 +1,4 @@
-import Recovery.Minimal
+import Minimal
 
 /-! FL129, FL157 and FL130/142. Index restrictions separately even when they coincide. -/
 namespace Recovered.Support

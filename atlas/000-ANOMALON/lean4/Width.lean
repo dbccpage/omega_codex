@@ -1,5 +1,5 @@
-import «005_RetentionAndReconstruction»
-import «009_RepresentationDiscovery»
+import RetentionAndReconstruction
+import RepresentationDiscovery
 
 /-! FL168, R009. Bits price the side record, excluding the interpreter and decoder. -/
 namespace Recovered.Width

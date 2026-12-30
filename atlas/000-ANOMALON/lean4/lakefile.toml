@@ -1,12 +1,44 @@
 name = "AnomalonV000"
 version = "0.1.0"
-defaultTargets = ["AnomalonV000"]
-
-[leanOptions]
-autoImplicit = false
+defaultTargets = ["AnomalonV000", "Recovery"]
 
 [[lean_lib]]
 name = "AnomalonV000"
+leanOptions = {autoImplicit = false}
 srcDir = "."
 roots = ["AnomalonV000", "Core", "Acquisition", "DirectedAdversarialRepair", "GenerativeAndConservative", "ContextualRewritingAndTapes", "CertifiedLearning", "OperadsAndAntibodies", "StructuralRecognition", "CompositionalGeneration", "TreewidthGluing", "SeparatorPruning", "InfiniteFixedPoints", "BeliefSynthesis", "SequentialTreg", "CorpusTailAndChannel", "SemiThueCM28", "GeneralRepairAndGames", "GeneralGlobalization", "ObstructionRealization", "CrossDerivationSynthesis"]
 globs = ["AnomalonV000", "Core", "Acquisition", "DirectedAdversarialRepair", "GenerativeAndConservative", "ContextualRewritingAndTapes", "CertifiedLearning", "OperadsAndAntibodies", "StructuralRecognition", "CompositionalGeneration", "TreewidthGluing", "SeparatorPruning", "InfiniteFixedPoints", "BeliefSynthesis", "SequentialTreg", "CorpusTailAndChannel", "SemiThueCM28", "GeneralRepairAndGames", "GeneralGlobalization", "ObstructionRealization", "CrossDerivationSynthesis"]
+
+[[lean_lib]]
+name = "Recovery"
+roots = [
+  "Recovery",
+  "AcquisitionAndCapability",
+  "Bell",
+  "Budgets",
+  "ComputationAndImplementation",
+  "Controls",
+  "Descent",
+  "Diagonal",
+  "Distances",
+  "Distinction",
+  "Energy",
+  "Implementation",
+  "Interfaces",
+  "Invention",
+  "LinearContext",
+  "LocalGlobal",
+  "Minimal",
+  "ObstructionAndRepair",
+  "Quadratization",
+  "QuantumRepresentation",
+  "Repair",
+  "RepresentationAndDemand",
+  "RepresentationDiscovery",
+  "RetentionAndReconstruction",
+  "Sparse",
+  "Stabilization",
+  "Support",
+  "VerificationAndAuthority",
+  "Width",
+]

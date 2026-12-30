@@ -1,4 +1,4 @@
-import Recovery.Distances
+import Distances
 
 /-! FL317–318, FL324–325. The alternative below is proved by eliminating
 one table column at a time. A weight vector acts on a column by evaluation,

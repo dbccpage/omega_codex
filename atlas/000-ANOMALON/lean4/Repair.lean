@@ -1,6 +1,6 @@
-import Recovery.Minimal
-import «001_RepresentationAndDemand»
-import «005_RetentionAndReconstruction»
+import Minimal
+import RepresentationAndDemand
+import RetentionAndReconstruction
 
 /-! F345, F352, F363. Colours may be reused across reports only if the report is retained. -/
 namespace Recovered.Repair

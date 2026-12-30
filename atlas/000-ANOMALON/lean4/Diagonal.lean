@@ -1,4 +1,4 @@
-import «002_ObstructionAndRepair»
+import ObstructionAndRepair
 
 /-! F308, FL043 and FL047 from the GLM recovery. `W` is the polar. -/
 namespace Recovered.Diagonal

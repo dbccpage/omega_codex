@@ -1,4 +1,4 @@
-import Recovery.Stabilization
+import Stabilization
 
 /-! CM_op, F388, FL192, FL199, FL209, FL212 and FL223 from the GLM recovery. -/
 namespace Recovered.Implementation

@@ -1,5 +1,5 @@
-import «003_LocalGlobal»
-import «006_ComputationAndImplementation»
+import LocalGlobal
+import ComputationAndImplementation
 
 /-! Round-one reader findings. -/
 namespace Recovered.Controls

@@ -11,15 +11,15 @@ disposition: 2,170 claims in [RECOVERY_LEDGER.jsonl](RECOVERY_LEDGER.jsonl).
 
 | File | What it proves |
 |---|---|
-| [001](001_RepresentationAndDemand.lean) | A rule from report to acceptable answer exists iff every fibre has a common answer. The operation-closed core of a relation, and the source definition that was wrong. |
-| [002](002_ObstructionAndRepair.lean) | A minimal certificate J for common answers W satisfies \|J\| ≤ \|Y\| − \|W\|, sharp; lower and upper bounds on an unknown demand set; abstraction that commutes with constructors certifies inexpressibility. |
-| [003](003_LocalGlobal.lean) | When compressing answers hides a conflict; all proper subfamilies compatible without joint compatibility. |
-| [004](004_AcquisitionAndCapability.lean) | Value of queries is not submodular (over F₂); queries of size < k never see an order-k interaction; information is not construction. |
-| [005](005_RetentionAndReconstruction.lean) | Fewest side labels = the fibre width; a retention map serves every future demand iff it is injective. |
-| [006](006_ComputationAndImplementation.lean) | Two words have equal matcher transition maps iff equal occurrence counts in every two-sided context; no fixed-width border summary handles disjoint `00`, two states do. |
-| [007](007_QuantumRepresentation.lean) | Same read-out, different after H, in exact integers. No quantum postulate claimed. |
-| [009](009_RepresentationDiscovery.lean) | Full relabeling freedom forces constant verdicts; eliminating a star centre leaves the pairwise language; a diamond with one sign flipped loses its coupling. |
-| [010](010_VerificationAndAuthority.lean) | Local certificates compose iff the local conclusions jointly entail the goal. |
+| [001](../../lean4/RepresentationAndDemand.lean) | A rule from report to acceptable answer exists iff every fibre has a common answer. The operation-closed core of a relation, and the source definition that was wrong. |
+| [002](../../lean4/ObstructionAndRepair.lean) | A minimal certificate J for common answers W satisfies \|J\| ≤ \|Y\| − \|W\|, sharp; lower and upper bounds on an unknown demand set; abstraction that commutes with constructors certifies inexpressibility. |
+| [003](../../lean4/LocalGlobal.lean) | When compressing answers hides a conflict; all proper subfamilies compatible without joint compatibility. |
+| [004](../../lean4/AcquisitionAndCapability.lean) | Value of queries is not submodular (over F₂); queries of size < k never see an order-k interaction; information is not construction. |
+| [005](../../lean4/RetentionAndReconstruction.lean) | Fewest side labels = the fibre width; a retention map serves every future demand iff it is injective. |
+| [006](../../lean4/ComputationAndImplementation.lean) | Two words have equal matcher transition maps iff equal occurrence counts in every two-sided context; no fixed-width border summary handles disjoint `00`, two states do. |
+| [007](../../lean4/QuantumRepresentation.lean) | Same read-out, different after H, in exact integers. No quantum postulate claimed. |
+| [009](../../lean4/RepresentationDiscovery.lean) | Full relabeling freedom forces constant verdicts; eliminating a star centre leaves the pairwise language; a diamond with one sign flipped loses its coupling. |
+| [010](../../lean4/VerificationAndAuthority.lean) | Local certificates compose iff the local conclusions jointly entail the goal. |
 
 Already in `fm/lean` and not restated: single-valued factorization
 (`recoverable_iff_fiberConstant`), greatest closed refinement

@@ -1,4 +1,4 @@
-import «002_ObstructionAndRepair»
+import ObstructionAndRepair
 
 /-! FL005, FL020, F240 and F366 from the GLM recovery. The closure is `Gen` and
 every exclusion is an instance of `gen_sub_invariant`. -/

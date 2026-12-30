@@ -1,4 +1,4 @@
-import «003_LocalGlobal»
+import LocalGlobal
 
 /-! D5, CM_joint_nc, T13R, T14, F138, F141 and F332 from the GLM recovery. -/
 namespace Recovered.Descent

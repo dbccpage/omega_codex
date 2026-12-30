@@ -1,7 +1,7 @@
 import Recovery
 
 /-! Statements removed when the GLM files were merged, each derived from the
-declaration that replaces it. Run with `lake env lean check_duplicates.lean`.
+declaration that replaces it. Run with `lake env lean CheckDuplicates.lean`.
 The names in comments are the removed ones. -/
 open Recovered RepresentationAndDemand ObstructionAndRepair LocalGlobal
   RetentionAndReconstruction
