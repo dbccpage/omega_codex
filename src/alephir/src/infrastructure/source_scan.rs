@@ -156,6 +156,9 @@ pub fn read_facts(
 ) -> Result<FileFacts, EngineError> {
     let path = scan_root.join(rel);
     let mut file = fs::File::open(&path).map_err(|e| io_err(&path, e))?;
+    if let Ok(m) = file.metadata() {
+        crate::infrastructure::memory_cap::admit_bytes(&format!("sync: reading {rel}"), m.len(), 2)?;
+    }
     let mut data = Vec::new();
     file.read_to_end(&mut data).map_err(|e| io_err(&path, e))?;
     // Stat the handle after the read; a write racing the read leaves an
