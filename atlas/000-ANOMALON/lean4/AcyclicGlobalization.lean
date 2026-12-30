@@ -111,11 +111,12 @@ def leftInclusion (A B : Set V) : A ⊆ A ∪ B :=
 def rightInclusion (A B : Set V) : B ⊆ A ∪ B :=
   fun _ hb => Or.inr hb
 
-def gluedAssignment {A B : Set V} (a : Assignment A D) (b : Assignment B D)
+open Classical in
+noncomputable def gluedAssignment {A B : Set V} (a : Assignment A D) (b : Assignment B D)
     (h : Agree a b) : Assignment (A ∪ B) D :=
   fun x =>
     if hx : (x : V) ∈ A then a ⟨x.1, hx⟩
-    else b ⟨x.1, (Set.mem_union.mp x.2).resolve_left hx⟩
+    else b ⟨x.1, (show x.1 ∈ A ∨ x.1 ∈ B from x.2).resolve_left hx⟩
 
 theorem restrict_glued_left {A B : Set V} (a : Assignment A D) (b : Assignment B D)
     (h : Agree a b) :
@@ -246,7 +247,7 @@ private theorem agree_along_occurrences {S : I → Set V}
     {i j : I} (p : Reachable (OccurrenceEdge E S v) i j)
     (hi : v ∈ S i) (hj : v ∈ S j) :
     rows i ⟨v, hi⟩ = rows j ⟨v, hj⟩ := by
-  induction p generalizing hi hj with
+  induction p with
   | refl a =>
       have hsub : (⟨v, hi⟩ : S a) = ⟨v, hj⟩ := by
         apply Subtype.ext
@@ -346,7 +347,7 @@ theorem projection_exact_iff_extendable {S : I → Set V} {R : Relations S D}
     · intro j k e
       exact restrictions_agree S x j k
   · intro h
-    apply Set.Subset.antisymm (projection_sound S R i)
+    apply Set.Subset.antisymm (projection_sound R i)
     intro a ha
     obtain ⟨rows, hrows, hroot, hedge⟩ := h a ha
     obtain ⟨x, hx, hrestrict⟩ :=
@@ -372,11 +373,11 @@ theorem global_nonempty_iff_compatible_family {S : I → Set V} {R : Relations S
     exact ⟨x, hx⟩
 
 -- A finite, executable first-match search over an explicitly enumerable list.
-def allAssignments {α : Type u} {β : Type v} [Fintype α] [Fintype β] :
+noncomputable def allAssignments {α : Type u} {β : Type v} [Fintype α] [DecidableEq α] [Fintype β] :
     List (α → β) :=
   (Finset.univ : Finset (α → β)).toList
 
-theorem mem_allAssignments {α : Type u} {β : Type v} [Fintype α] [Fintype β]
+theorem mem_allAssignments {α : Type u} {β : Type v} [Fintype α] [DecidableEq α] [Fintype β]
     (f : α → β) : f ∈ allAssignments (α := α) (β := β) := by
   simp [allAssignments]
 
@@ -403,7 +404,7 @@ theorem firstSatisfying_complete {α : Type u} (P : α → Prop) [DecidablePred 
         · obtain ⟨c, hc⟩ := ih ⟨a, ha, hPa⟩
           exact ⟨c, by simpa [firstSatisfying, hb] using hc⟩
 
-def finiteLeafExtension {A B : Set V} (a : Assignment A D)
+noncomputable def finiteLeafExtension {A B : Set V} (a : Assignment A D)
     (M : Set (Assignment B D)) (candidates : List (Assignment B D))
     [DecidablePred (fun b => b ∈ M ∧ Agree a b)] :
     Option (Assignment (A ∪ B) D) :=
@@ -434,11 +435,17 @@ theorem finiteLeafExtension_complete {A B : Set V}
 -- Three binary inequality constraints around a cycle.
 inductive CycleVariable
   | x | y | z
-  deriving DecidableEq, Fintype
+  deriving DecidableEq
+
+instance : Fintype CycleVariable :=
+  ⟨{.x, .y, .z}, by intro a; cases a <;> decide⟩
 
 inductive CycleNode
   | xy | yz | zx
-  deriving DecidableEq, Fintype
+  deriving DecidableEq
+
+instance : Fintype CycleNode :=
+  ⟨{.xy, .yz, .zx}, by intro a; cases a <;> decide⟩
 
 def cycleFirstVariable : CycleNode → CycleVariable
   | .xy => .x
@@ -479,7 +486,7 @@ theorem secondProjection_unequalPairs : secondProjection unequalPairs = Set.univ
     simp
   · intro _
     refine ⟨(!b, b), ?_, rfl⟩
-    change !b ≠ b
+    change (!b) ≠ b
     cases b <;> decide
 
 theorem unequalPairs_nonempty : unequalPairs.Nonempty := by
@@ -510,7 +517,10 @@ theorem cycle_has_no_global_assignment :
 -- The path graph left—middle—right, with the shared variable omitted in the middle.
 inductive PathNode
   | left | middle | right
-  deriving DecidableEq, Fintype
+  deriving DecidableEq
+
+instance : Fintype PathNode :=
+  ⟨{.left, .middle, .right}, by intro a; cases a <;> decide⟩
 
 def pathScope : PathNode → Set Unit
   | .left => Set.univ
@@ -564,21 +574,19 @@ theorem path_graph_connected : ∀ i j : PathNode, Reachable PathEdge i j := by
   cases i with
   | left =>
     cases j with
-    | left => exact Reachable.refl .left
-    | middle => exact Reachable.step left_middle_edge (Reachable.refl .middle)
-    | right => exact Reachable.step left_middle_edge
-      (Reachable.step middle_right_edge (Reachable.refl .right))
+    | left => exact Reachable.refl PathNode.left
+    | middle => exact Reachable.step left_middle_edge (Reachable.refl PathNode.middle)
+    | right => exact Reachable.step left_middle_edge (Reachable.step middle_right_edge (Reachable.refl PathNode.right))
   | middle =>
     cases j with
-    | left => exact Reachable.step middle_left_edge (Reachable.refl .left)
-    | middle => exact Reachable.refl .middle
-    | right => exact Reachable.step middle_right_edge (Reachable.refl .right)
+    | left => exact Reachable.step middle_left_edge (Reachable.refl PathNode.left)
+    | middle => exact Reachable.refl PathNode.middle
+    | right => exact Reachable.step middle_right_edge (Reachable.refl PathNode.right)
   | right =>
     cases j with
-    | left => exact Reachable.step right_middle_edge
-      (Reachable.step middle_left_edge (Reachable.refl .left))
-    | middle => exact Reachable.step right_middle_edge (Reachable.refl .middle)
-    | right => exact Reachable.refl .right
+    | left => exact Reachable.step right_middle_edge (Reachable.step middle_left_edge (Reachable.refl PathNode.left))
+    | middle => exact Reachable.step right_middle_edge (Reachable.refl PathNode.middle)
+    | right => exact Reachable.refl PathNode.right
 
 theorem path_edge_irreflexive (i : PathNode) : ¬ PathEdge i i := by
   cases i <;> simp [PathEdge]
@@ -590,7 +598,7 @@ def PathAmbientSolutions : Set (Unit → Bool) :=
   {f | ∀ i, pathLocal i f ∈ pathRelation i}
 
 theorem path_has_no_global_solution : PathAmbientSolutions = ∅ := by
-  apply Set.eq_empty_iff_forall_not_mem.mpr
+  apply Set.eq_empty_iff_forall_notMem.mpr
   intro f hf
   have hleft : pathLocal .left f = (fun _ => false) := by
     simpa [pathRelation] using hf .left

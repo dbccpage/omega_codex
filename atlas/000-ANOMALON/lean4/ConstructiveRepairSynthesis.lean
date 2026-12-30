@@ -63,13 +63,17 @@ def syntaxCost {Prim : Type v} : RepairExpr Prim → ℕ
   | .seq e₁ e₂ => 1 + syntaxCost e₁ + syntaxCost e₂
   | .iter _ e => 2 + syntaxCost e
 
+/-- `k`-fold repetition of a trace. -/
+def repeatTrace {Prim : Type v} (u : List Prim) : ℕ → List Prim
+  | 0 => []
+  | k + 1 => u ++ repeatTrace u k
+
 /-- Flatten a repair expression to its executed primitive trace. -/
 def RepairExpr.flatten {Prim : Type v} : RepairExpr Prim → List Prim
   | .id => []
   | .prim p => [p]
   | .seq e₁ e₂ => e₁.flatten ++ e₂.flatten
-  | .iter 0 _ => []
-  | .iter (k + 1) e => e.flatten ++ (RepairExpr.iter k e).flatten
+  | .iter k e => repeatTrace e.flatten k
 
 /-- Reify a primitive trace back into a repair expression. -/
 def RepairExpr.ofList {Prim : Type v} : List Prim → RepairExpr Prim
@@ -86,6 +90,12 @@ theorem listCost_append {Prim : Type v} (primCost : Prim → ℕ) (u v : List Pr
   induction u with
   | nil => simp [listCost]
   | cons p rest ih => simp [listCost, ih, Nat.add_assoc]
+
+theorem listCost_repeatTrace {Prim : Type v} (primCost : Prim → ℕ) (u : List Prim) :
+    ∀ k : ℕ, listCost primCost (repeatTrace u k) = k * listCost primCost u
+  | 0 => by simp [repeatTrace, listCost]
+  | k + 1 => by
+      rw [repeatTrace, listCost_append, listCost_repeatTrace primCost u k, Nat.succ_mul, Nat.add_comm]
 
 theorem listCost_take_le {Prim : Type v} (primCost : Prim → ℕ) :
     ∀ (L : List Prim) {i j : ℕ}, i ≤ j → listCost primCost (L.take i) ≤ listCost primCost (L.take j)
@@ -104,16 +114,13 @@ theorem execCost_eq_listCost_flatten {Prim : Type v} (primCost : Prim → ℕ) :
   | .seq e₁ e₂ => by
       simp only [execCost, RepairExpr.flatten, listCost_append,
         execCost_eq_listCost_flatten primCost e₁, execCost_eq_listCost_flatten primCost e₂]
-  | .iter 0 _ => by simp [execCost, RepairExpr.flatten, listCost]
-  | .iter (k + 1) e => by
-      simp only [execCost, RepairExpr.flatten, listCost_append,
-        execCost_eq_listCost_flatten primCost e, execCost_eq_listCost_flatten primCost (.iter k e)]
-      simp only [execCost, Nat.succ_mul]
-      omega
+  | .iter k e => by
+      simp only [execCost, RepairExpr.flatten, listCost_repeatTrace,
+        execCost_eq_listCost_flatten primCost e]
 
 theorem inMenu_flatten {Prim : Type v} {menu : List Prim} :
     ∀ {e : RepairExpr Prim}, InMenu menu e → ∀ p ∈ e.flatten, p ∈ menu
-  | .id, _, _, hp => by cases hp
+  | .id, _, _, hp => (List.not_mem_nil hp).elim
   | .prim q, hq, p, hp => by
       simp only [RepairExpr.flatten, List.mem_singleton] at hp
       exact hp ▸ hq
@@ -121,11 +128,22 @@ theorem inMenu_flatten {Prim : Type v} {menu : List Prim} :
       rcases List.mem_append.mp hp with hp1 | hp2
       · exact inMenu_flatten h1 p hp1
       · exact inMenu_flatten h2 p hp2
-  | .iter 0 _, _, _, hp => by cases hp
-  | .iter (k + 1) e, he, p, hp => by
-      rcases List.mem_append.mp hp with hp1 | hp2
-      · exact inMenu_flatten he p hp1
-      · exact inMenu_flatten (e := .iter k e) he p hp2
+  | .iter k e, he, p, hp => by
+      have hmem : ∀ k : ℕ, p ∈ repeatTrace e.flatten k → p ∈ e.flatten := by
+        intro k
+        induction k with
+        | zero => intro h; cases h
+        | succ k ih => intro h; exact (List.mem_append.mp h).elim id ih
+      exact inMenu_flatten (e := e) he p (hmem k hp)
+
+/-- `k`-fold repetition of a guarded partial step. -/
+def iterGuarded {X : Type u} (Prot : X → Prop) [DecidablePred Prot]
+    (f : X → Option X) : ℕ → X → Option X
+  | 0, x => if Prot x then some x else none
+  | k + 1, x =>
+      match f x with
+      | none => none
+      | some x' => iterGuarded Prot f k x'
 
 /-- Intermediate-protected execution of a repair expression:
     succeeds (`some y`) iff `Prot` holds initially, at every intermediate state,
@@ -144,11 +162,7 @@ def execProtected {X : Type u} {Prim : Type v}
       match execProtected Prot step e₁ x with
       | none => none
       | some x' => execProtected Prot step e₂ x'
-  | .iter 0 _, x => if Prot x then some x else none
-  | .iter (k + 1) e, x =>
-      match execProtected Prot step e x with
-      | none => none
-      | some x' => execProtected Prot step (.iter k e) x'
+  | .iter k e, x => iterGuarded Prot (execProtected Prot step e) k x
 
 /-- Intermediate-protected execution of a primitive trace. -/
 def execProtectedList {X : Type u} {Prim : Type v}
@@ -177,17 +191,17 @@ theorem execProtectedList_sound_prot {X : Type u} {Prim : Type v}
       by_cases hx : Prot x
       · simp only [hx, ↓reduceIte, Option.some.injEq] at h
         subst h; exact ⟨hx, hx⟩
-      · simp only [hx, ↓reduceIte] at h; exact Option.noConfusion h
+      · simp only [hx, ↓reduceIte] at h; exact (by first | cases h | exact absurd h (by simp))
   | p :: rest, x, y, h => by
       dsimp only [execProtectedList] at h
       by_cases hx : Prot x
       · simp only [hx, ↓reduceIte] at h
         cases hstep : step p x with
-        | none => rw [hstep] at h; exact Option.noConfusion h
+        | none => rw [hstep] at h; exact (by first | cases h | exact absurd h (by simp))
         | some x' =>
           rw [hstep] at h
           exact ⟨hx, (execProtectedList_sound_prot Prot step rest x' y h).2⟩
-      · simp only [hx, ↓reduceIte] at h; exact Option.noConfusion h
+      · simp only [hx, ↓reduceIte] at h; exact (by first | cases h | exact absurd h (by simp))
 
 theorem execProtectedList_append {X : Type u} {Prim : Type v}
     (Prot : X → Prop) [DecidablePred Prot] (step : Prim → X → Option X) :
@@ -224,13 +238,20 @@ theorem execProtected_eq_flatten {X : Type u} {Prim : Type v}
       cases execProtectedList Prot step e₁.flatten x with
       | none => rfl
       | some x' => exact execProtected_eq_flatten Prot step e₂ x'
-  | .iter 0 _, _ => rfl
-  | .iter (k + 1) e, x => by
-      dsimp only [execProtected, RepairExpr.flatten]
-      rw [execProtectedList_append, execProtected_eq_flatten Prot step e x]
-      cases execProtectedList Prot step e.flatten x with
-      | none => rfl
-      | some x' => exact execProtected_eq_flatten Prot step (.iter k e) x'
+  | .iter k e, x => by
+      have hrep : ∀ (k : ℕ) (x : X), iterGuarded Prot (execProtected Prot step e) k x =
+          execProtectedList Prot step (repeatTrace e.flatten k) x := by
+        intro k
+        induction k with
+        | zero => intro x; rfl
+        | succ k ih =>
+          intro x
+          dsimp only [iterGuarded, repeatTrace]
+          rw [execProtectedList_append, execProtected_eq_flatten Prot step e x]
+          cases execProtectedList Prot step e.flatten x with
+          | none => rfl
+          | some x' => exact ih x'
+      exact hrep k x
 
 theorem execProtected_sound_prot {X : Type u} {Prim : Type v}
     (Prot : X → Prop) [DecidablePred Prot] (step : Prim → X → Option X)
@@ -250,24 +271,25 @@ theorem execProtected_iter_iff {X : Type u} {Prim : Type v}
           (∀ j ≤ k, Prot (s j)) ∧
           (∀ j < k, execProtected Prot step e (s j) = some (s (j + 1)))
   | 0, x, y => by
-      dsimp only [execProtected]
+      dsimp only [execProtected, iterGuarded]
       constructor
       · intro h
         by_cases hx : Prot x
         · simp only [hx, ↓reduceIte, Option.some.injEq] at h
           subst h
           exact ⟨fun _ => x, rfl, rfl, fun _ _ => hx, fun _ hlt => False.elim (Nat.not_lt_zero _ hlt)⟩
-        · simp only [hx, ↓reduceIte] at h; exact Option.noConfusion h
+        · simp only [hx, ↓reduceIte] at h; exact (by first | cases h | exact absurd h (by simp))
       · rintro ⟨s, hs0, hsk, hprot, _⟩
         have hpx : Prot x := hs0 ▸ hprot 0 le_rfl
         have hxy : x = y := hs0.symm.trans hsk
-        simp [hpx, hxy]
+        subst hxy
+        simp [hpx]
   | k + 1, x, y => by
-      dsimp only [execProtected]
+      dsimp only [execProtected, iterGuarded]
       constructor
       · intro h
         cases he : execProtected Prot step e x with
-        | none => rw [he] at h; exact Option.noConfusion h
+        | none => rw [he] at h; exact (by first | cases h | exact absurd h (by simp))
         | some x' =>
           rw [he] at h
           have hpx : Prot x := (execProtected_sound_prot Prot step he).1
@@ -279,7 +301,9 @@ theorem execProtected_iter_iff {X : Type u} {Prim : Type v}
             | succ m => exact hprot m (by omega)
           · intro j hj
             cases j with
-            | zero => exact hs0 ▸ he
+            | zero =>
+              change execProtected Prot step e x = some (s 0)
+              rw [hs0]; exact he
             | succ m => exact hstep m (by omega)
       · rintro ⟨s, hs0, hsk, _, hstep⟩
         have h0 : execProtected Prot step e x = some (s 1) := hs0 ▸ hstep 0 (Nat.zero_lt_succ k)
@@ -333,13 +357,13 @@ private theorem invariant_preserved_list {X : Type u} {Prim : Type v}
       by_cases hpx : Prot x
       · simp only [hpx, ↓reduceIte, Option.some.injEq] at h
         subst h; exact ⟨hx, hpx⟩
-      · simp only [hpx, ↓reduceIte] at h; exact Option.noConfusion h
+      · simp only [hpx, ↓reduceIte] at h; exact (by first | cases h | exact absurd h (by simp))
   | p :: rest, x, y, hL, h, hx => by
       dsimp only [execProtectedList] at h
       by_cases hpx : Prot x
       · simp only [hpx, ↓reduceIte] at h
         cases hstep : step p x with
-        | none => rw [hstep] at h; exact Option.noConfusion h
+        | none => rw [hstep] at h; exact (by first | cases h | exact absurd h (by simp))
         | some x' =>
           rw [hstep] at h
           have hpx' : Prot x' := (execProtectedList_sound_prot Prot step rest x' y h).1
@@ -347,7 +371,7 @@ private theorem invariant_preserved_list {X : Type u} {Prim : Type v}
             cert.closed p (hL p List.mem_cons_self) x x' hpx hpx' hstep hx
           exact invariant_preserved_list cert rest x' y
             (fun q hq => hL q (List.mem_cons_of_mem p hq)) h hx'
-      · simp only [hpx, ↓reduceIte] at h; exact Option.noConfusion h
+      · simp only [hpx, ↓reduceIte] at h; exact (by first | cases h | exact absurd h (by simp))
 
 /-- Soundness of `InexpressibilityInvariant` (100% constructive):
     any closed protected invariant refutes EVERY admissible protected repair expression
@@ -429,12 +453,12 @@ theorem traceStates_length_of_exec {X : Type u} {Prim : Type v}
       by_cases hx : Prot x
       · simp only [hx, ↓reduceIte] at h
         cases hstep : step p x with
-        | none => rw [hstep] at h; exact Option.noConfusion h
+        | none => rw [hstep] at h; exact (by first | cases h | exact absurd h (by simp))
         | some x' =>
           rw [hstep] at h
           simp only [traceStates, hstep, List.length_cons,
             traceStates_length_of_exec Prot step rest x' y h]
-      · simp only [hx, ↓reduceIte] at h; exact Option.noConfusion h
+      · simp only [hx, ↓reduceIte] at h; exact (by first | cases h | exact absurd h (by simp))
 
 theorem execProtectedList_take_drop {X : Type u} {Prim : Type v}
     (Prot : X → Prop) [DecidablePred Prot] (step : Prim → X → Option X) :
@@ -453,7 +477,7 @@ theorem execProtectedList_take_drop {X : Type u} {Prim : Type v}
       dsimp only [execProtectedList] at hexec
       simp only [hpx, ↓reduceIte] at hexec
       cases hstep : step p x with
-      | none => rw [hstep] at hexec; exact Option.noConfusion hexec
+      | none => rw [hstep] at hexec; exact (by first | cases hexec | exact absurd hexec (by simp))
       | some x' =>
         rw [hstep] at hexec
         refine ⟨by simp [execProtectedList, hpx, traceStates, hstep], ?_⟩
@@ -464,7 +488,7 @@ theorem execProtectedList_take_drop {X : Type u} {Prim : Type v}
       dsimp only [execProtectedList] at hexec
       simp only [hpx, ↓reduceIte] at hexec
       cases hstep : step p x with
-      | none => rw [hstep] at hexec; exact Option.noConfusion hexec
+      | none => rw [hstep] at hexec; exact (by first | cases hexec | exact absurd hexec (by simp))
       | some x' =>
         rw [hstep] at hexec
         have hk' : k ≤ rest.length := by simp at hk; omega
@@ -576,7 +600,7 @@ theorem optCost_pickCheaper {α : Type w} (a b : Option (ℕ × α)) :
       · simp only [h, ↓reduceIte]
         exact (min_eq_left (WithTop.coe_le_coe.mpr h)).symm
       · simp only [h, ↓reduceIte]
-        exact (min_eq_right (WithTop.coe_le_coe.mpr (by omega))).symm
+        exact (min_eq_right (WithTop.coe_le_coe.mpr (Nat.le_of_lt (Nat.lt_of_not_le h)))).symm
 
 theorem pickCheaper_mem {α : Type w} (a b : Option (ℕ × α)) {r : ℕ × α}
     (h : pickCheaper a b = some r) : a = some r ∨ b = some r := by
@@ -587,7 +611,7 @@ theorem pickCheaper_mem {α : Type w} (a b : Option (ℕ × α)) {r : ℕ × α}
     | none => exact Or.inl h
     | some p2 =>
       dsimp only [pickCheaper] at h
-      split_ifs at h
+      (try dsimp only at h); split_ifs at h
       · exact Or.inl h
       · exact Or.inr h
 
@@ -642,16 +666,16 @@ private theorem relaxTarget_valid (menu : List Prim) (Prot : X → Prop) [Decida
       | some ce =>
         rcases pickCheaper_mem acc _ hpick with h1 | h2
         · rw [← h1]; exact hacc
-        · dsimp only at h2
+        · (try dsimp only at h2)
           by_cases hpy : Prot y
           · simp only [hpy, ↓reduceIte] at h2
             cases hpx : prev x with
-            | none => rw [hpx] at h2; exact Option.noConfusion h2
+            | none => rw [hpx] at h2; exact (by first | cases h2 | exact absurd h2 (by simp))
             | some ce0 =>
               rcases ce0 with ⟨c0, e0⟩
               rw [hpx] at h2
               cases hst : step p x with
-              | none => rw [hst] at h2; exact Option.noConfusion h2
+              | none => rw [hst] at h2; exact (by first | cases h2 | exact absurd h2 (by simp))
               | some y' =>
                 rw [hst] at h2
                 by_cases hy' : y' = y
@@ -665,8 +689,8 @@ private theorem relaxTarget_valid (menu : List Prim) (Prot : X → Prop) [Decida
                   refine ⟨⟨hmenu0, hpairs (x, p) List.mem_cons_self⟩, ?_, ?_⟩
                   · simp only [execProtected, hexec0, hprot_x, ↓reduceIte, hst, hpy]
                   · simp only [execCost, hcost0]
-                · simp only [hy', ↓reduceIte] at h2; exact Option.noConfusion h2
-          · simp only [hpy, ↓reduceIte] at h2; exact Option.noConfusion h2
+                · simp only [hy', ↓reduceIte] at h2; exact (by first | cases h2 | exact absurd h2 (by simp))
+          · simp only [hpy, ↓reduceIte] at h2; exact (by first | cases h2 | exact absurd h2 (by simp))
 
 theorem synthDP_valid (states : List X) (menu : List Prim)
     (Prot : X → Prop) [DecidablePred Prot]
@@ -676,8 +700,8 @@ theorem synthDP_valid (states : List X) (menu : List Prim)
   | 0, y => by
       dsimp only [synthDP]
       by_cases h : y = x₀ ∧ Prot x₀
-      · simp only [h, ↓reduceIte, ValidEntry, InMenu, execProtected, execCost]
-        exact ⟨trivial, by rw [h.1, if_pos h.2], rfl⟩
+      · obtain ⟨rfl, hp⟩ := h
+        simp [hp, ValidEntry, InMenu, execProtected, execCost]
       · simp only [h, ↓reduceIte, ValidEntry]
   | k + 1, y => by
       apply relaxTarget_valid menu Prot step primCost x₀ y _ (synthDP_valid states menu Prot step primCost x₀ k)
@@ -713,13 +737,13 @@ private theorem relaxTarget_le_edge (Prot : X → Prop) [DecidablePred Prot]
         calc optCost (relaxTarget Prot step primCost prev y rest (pickCheaper acc _))
             ≤ optCost (pickCheaper acc _) := relaxTarget_le_acc Prot step primCost prev y rest _
           _ = min (optCost acc) (optCost (if Prot y then
-                match prev x, step p x with
-                | some (c', e'), some y' => if y' = y then some (c' + primCost p, .seq e' (.prim p)) else none
+                match prev x', step p' x' with
+                | some (c', e'), some y' => if y' = y then some (c' + primCost p', .seq e' (.prim p')) else none
                 | _, _ => none else none)) := optCost_pickCheaper _ _
-          _ ≤ optCost (some (c + primCost p, .seq e (.prim p))) := by
+          _ ≤ optCost (some (c + primCost p', RepairExpr.seq e (.prim p'))) := by
                 simp only [hpy, ↓reduceIte, hpx, hst]
                 exact min_le_right _ _
-          _ = ((c + primCost p : ℕ) : WithTop ℕ) := rfl
+          _ = ((c + primCost p' : ℕ) : WithTop ℕ) := rfl
       · exact relaxTarget_le_edge Prot step primCost prev y rest _ x p c e htail hpy hpx hst
 
 /-- Optimality of `synthDP` over all protected traces of length `≤ k` (constructive). -/
@@ -739,7 +763,7 @@ theorem synthDP_le_protected_list (states : List X) (hstates : ∀ x, x ∈ stat
       · simp only [hx₀, ↓reduceIte, Option.some.injEq] at hexec
         subst hexec
         simp [synthDP, hx₀, optCost, listCost]
-      · simp only [hx₀, ↓reduceIte] at hexec; exact Option.noConfusion hexec
+      · simp only [hx₀, ↓reduceIte] at hexec; exact (by first | cases hexec | exact absurd hexec (by simp))
   | k + 1, L, y, hlen, hmenu, hexec => by
       by_cases hle_k : L.length ≤ k
       · calc optCost (synthDP states menu Prot step primCost x₀ (k + 1) y)
@@ -755,7 +779,7 @@ theorem synthDP_le_protected_list (states : List X) (hstates : ∀ x, x ∈ stat
         | cons p tail =>
           have htail : tail = [] := by
             rw [hdrop] at hdrop_len
-            exact List.eq_nil_of_length_eq_zero (by simp at hdrop_len; omega)
+            exact List.eq_nil_of_length_eq_zero (by simpa using hdrop_len)
           subst htail
           have hsplit := execProtectedList_take_drop Prot step L x₀ y k hkL hexec
           set x := (traceStates step L x₀)[k]'(by
@@ -769,24 +793,24 @@ theorem synthDP_le_protected_list (states : List X) (hstates : ∀ x, x ∈ stat
             dsimp only [execProtectedList] at hdrop_exec
             simp only [hpx, ↓reduceIte] at hdrop_exec
             cases hst : step p x with
-            | none => rw [hst] at hdrop_exec; exact Option.noConfusion hdrop_exec
+            | none => rw [hst] at hdrop_exec; exact (by first | cases hdrop_exec | exact absurd hdrop_exec (by simp))
             | some y' =>
               rw [hst] at hdrop_exec
               by_cases hpy' : Prot y'
               · simp only [hpy', ↓reduceIte, Option.some.injEq] at hdrop_exec
                 exact hdrop_exec ▸ rfl
-              · simp only [hpy', ↓reduceIte] at hdrop_exec; exact Option.noConfusion hdrop_exec
+              · simp only [hpy', ↓reduceIte] at hdrop_exec; exact (by first | cases hdrop_exec | exact absurd hdrop_exec (by simp))
           have hmenu_take : ∀ q ∈ L.take k, q ∈ menu :=
             fun q hq => hmenu q (List.mem_of_mem_take hq)
           have hp_menu : p ∈ menu := by
             have : p ∈ L.drop k := by rw [hdrop]; exact List.mem_cons_self
             exact hmenu p (List.mem_of_mem_drop this)
           have hih := synthDP_le_protected_list states hstates menu Prot step primCost x₀ k
-            (L.take k) x (by simp; omega) hmenu_take htake_exec
+            (L.take k) x (by simp) hmenu_take htake_exec
           cases hprevx : synthDP states menu Prot step primCost x₀ k x with
           | none =>
             rw [hprevx] at hih
-            exact False.elim (WithTop.coe_ne_top (top_le_iff.mp hih).symm)
+            exact False.elim (WithTop.coe_ne_top (top_le_iff.mp hih))
           | some ce =>
             rcases ce with ⟨cx, ex⟩
             rw [hprevx] at hih
@@ -794,13 +818,15 @@ theorem synthDP_le_protected_list (states : List X) (hstates : ∀ x, x ∈ stat
             have hpair_mem : (x, p) ∈ (states.flatMap fun a => menu.map fun q => (a, q)) :=
               List.mem_flatMap.mpr ⟨x, hstates x, List.mem_map.mpr ⟨p, hp_menu, rfl⟩⟩
             have hrel := relaxTarget_le_edge Prot step primCost
-              (synthDP states menu Prot step primCost x₀ k) y _ _ x p cx ex
+              (synthDP states menu Prot step primCost x₀ k) y _
+              (synthDP states menu Prot step primCost x₀ k y) x p cx ex
               hpair_mem hpy hprevx hstep_px
             have hcost_full : listCost primCost (L.take k) + primCost p = listCost primCost L := by
               have h1 : L.take k ++ [p] = L := by rw [← hdrop, List.take_append_drop]
-              rw [← h1, listCost_append]
-              simp [listCost]
-            exact le_trans hrel (WithTop.coe_le_coe.mpr (by omega))
+              calc listCost primCost (L.take k) + primCost p
+                  = listCost primCost (L.take k ++ [p]) := by rw [listCost_append]; simp [listCost]
+                _ = listCost primCost L := congrArg _ h1
+            exact le_trans hrel (Nat.cast_le.mpr (by omega))
 
 /-- Global optimality of the stabilized DP table (at `k = states.length`) over ALL
     admissible repair expressions `e : RepairExpr Prim` (including arbitrary `seq` and `iter`). -/
@@ -833,14 +859,14 @@ private theorem pickBestGoal_some_exists (Goal : X → Prop) [DecidablePred Goal
     (table : X → Option (ℕ × RepairExpr Prim)) :
     ∀ (L : List X) (r : ℕ × RepairExpr Prim),
       pickBestGoal Goal table L = some r → ∃ y ∈ L, Goal y ∧ table y = some r
-  | [], _, h => Option.noConfusion h
+  | [], _, h => (by first | cases h | exact absurd h (by simp))
   | y :: rest, r, h => by
       dsimp only [pickBestGoal] at h
       rcases pickCheaper_mem _ _ h with h1 | h2
       · by_cases hgy : Goal y
         · simp only [hgy, ↓reduceIte] at h1
           exact ⟨y, List.mem_cons_self, hgy, h1⟩
-        · simp only [hgy, ↓reduceIte] at h1; exact Option.noConfusion h1
+        · simp only [hgy, ↓reduceIte] at h1; exact (by first | cases h1 | exact absurd h1 (by simp))
       · obtain ⟨z, hz, hgz, htz⟩ := pickBestGoal_some_exists Goal table rest r h2
         exact ⟨z, List.mem_cons_of_mem y hz, hgz, htz⟩
 
@@ -860,7 +886,7 @@ private theorem pickBestGoal_le_mem (Goal : X → Prop) [DecidablePred Goal]
 private theorem pickBestGoal_none_iff (Goal : X → Prop) [DecidablePred Goal]
     (table : X → Option (ℕ × RepairExpr Prim)) :
     ∀ (L : List X), pickBestGoal Goal table L = none ↔ ∀ y ∈ L, Goal y → table y = none
-  | [] => ⟨fun _ _ h => by cases h, fun _ => rfl⟩
+  | [] => ⟨fun _ _ h => (List.not_mem_nil h).elim, fun _ => rfl⟩
   | a :: rest => by
       dsimp only [pickBestGoal]
       constructor
@@ -909,6 +935,7 @@ def synthesizeOrCertify (states : List X) (hstates : ∀ x, x ∈ states)
         obtain ⟨y_star, _, hgy_star, hty_star⟩ :=
           pickBestGoal_some_exists Goal table states (c_star, e_star) hpick
         have hv := synthDP_valid states menu Prot step primCost x₀ states.length y_star
+        change ValidEntry menu Prot step primCost x₀ y_star (table y_star) at hv
         rw [hty_star] at hv
         rcases hv with ⟨hmenu_s, hexec_s, hcost_s⟩
         refine ⟨⟨hmenu_s, y_star, hexec_s, hgy_star⟩, fun e' ⟨hmenu', y', hexec', hgy'⟩ => ?_⟩
@@ -929,7 +956,7 @@ def synthesizeOrCertify (states : List X) (hstates : ∀ x, x ∈ states)
             | none =>
               change optCost (table x₀) ≤ _ at h0
               rw [hx] at h0
-              exact False.elim (WithTop.coe_ne_top (top_le_iff.mp h0).symm)
+              exact False.elim (WithTop.coe_ne_top (top_le_iff.mp h0))
             | some _ => rfl
           closed := fun p hp x x' hpx hpx' hstep hix => by
             cases hx : table x with
@@ -937,6 +964,7 @@ def synthesizeOrCertify (states : List X) (hstates : ∀ x, x ∈ states)
             | some ce =>
               rcases ce with ⟨cx, ex⟩
               have hv := synthDP_valid states menu Prot step primCost x₀ states.length x
+              change ValidEntry menu Prot step primCost x₀ x (table x) at hv
               rw [hx] at hv
               rcases hv with ⟨hmenu_x, hexec_x, _⟩
               have hmenu_next : InMenu menu (.seq ex (.prim p)) := ⟨hmenu_x, hp⟩
@@ -948,7 +976,7 @@ def synthesizeOrCertify (states : List X) (hstates : ∀ x, x ∈ states)
               | none =>
                 change optCost (table x') ≤ _ at hle
                 rw [hx'] at hle
-                exact False.elim (WithTop.coe_ne_top (top_le_iff.mp hle).symm)
+                exact False.elim (WithTop.coe_ne_top (top_le_iff.mp hle))
               | some _ => rfl
           disjoint_goal := fun y _ hiy hgy => by
             have hnone := (pickBestGoal_none_iff Goal table states).mp hpick y (hstates y) hgy
@@ -997,7 +1025,7 @@ private theorem fin3_cases (x : Fin 3) :
   | 2, _ => exact Or.inr (Or.inr rfl)
   | n + 3, hn => exact False.elim (Nat.not_lt.mpr (Nat.le_add_left 3 n) hn)
 
-/-- Countermodel 1: An unprotected repeated repair `.iter 2 (.prim ())` succeeds,
+/- Countermodel 1: An unprotected repeated repair `.iter 2 (.prim ())` succeeds,
     while intermediate protection (`Prot x := x ≠ 1`) renders the repair inexpressible,
     certified by the explicit closed invariant `inv x := x = 0`. -/
 namespace CountermodelIntermediateProtectionBlocks
@@ -1019,7 +1047,7 @@ instance : DecidablePred AllProt := fun _ => isTrue trivial
 
 theorem unprotected_iter_succeeds :
     IsProtectedRepair [()] AllProt Goal step s0 (.iter 2 (.prim ())) :=
-  ⟨by trivial, s2, rfl, rfl⟩
+  ⟨by simp [InMenu], s2, rfl, rfl⟩
 
 def blockedCert : InexpressibilityInvariant [()] Prot Goal step s0 where
   inv x := x = s0
@@ -1027,8 +1055,7 @@ def blockedCert : InexpressibilityInvariant [()] Prot Goal step s0 where
   closed := by
     intro _ _ x x' _ hpx' hst hx
     subst hx
-    simp [step] at hst
-    exact False.elim (hpx' hst.symm)
+    exact False.elim (hpx' (Option.some.inj hst).symm)
   disjoint_goal := by
     intro x _ hx
     subst hx
@@ -1040,7 +1067,7 @@ theorem no_protected_repair (e : RepairExpr Unit) :
 
 end CountermodelIntermediateProtectionBlocks
 
-/-- Countermodel 2: Intermediate protection preserves expressibility but strictly
+/- Countermodel 2: Intermediate protection preserves expressibility but strictly
     increases minimum execution cost from `2` (unprotected `.iter 2 (.prim false)`)
     to `10` (protected `.prim true`). -/
 namespace CountermodelProtectionIncreasesCost
@@ -1068,29 +1095,26 @@ instance : DecidablePred AllProt := fun _ => isTrue trivial
 theorem unprotected_cost_two :
     IsProtectedRepair [false, true] AllProt Goal step s0 (.iter 2 (.prim false)) ∧
     execCost pCost (.iter 2 (.prim false)) = 2 :=
-  ⟨⟨by decide, s2, rfl, rfl⟩, rfl⟩
+  ⟨⟨by simp [InMenu], s2, rfl, rfl⟩, rfl⟩
 
 private theorem no_false_only_protected_list :
     ∀ (L : List Bool) (y : Fin 3),
       (∀ p ∈ L, p = false) →
       execProtectedList Prot step L s0 = some y → y = s0
   | [], y, _, h => by
-      simp [execProtectedList, Prot] at h
-      exact h.symm
+      exact (Option.some.inj (h : some s0 = some y)).symm
   | p :: rest, y, hall, h => by
       have hp : p = false := hall p List.mem_cons_self
       subst hp
-      dsimp only [execProtectedList] at h
-      have h0 : Prot s0 := by decide
-      simp only [h0, ↓reduceIte, step] at h
+      change execProtectedList Prot step rest s1 = some y at h
       have h1 : ¬ Prot s1 := by decide
       rw [execProtectedList_of_not_prot Prot step rest h1] at h
-      exact Option.noConfusion h
+      exact (by first | cases h | exact absurd h (by simp))
 
 theorem protected_min_cost_ten :
     IsMinCostProtectedRepair [false, true] Prot Goal step pCost s0 (.prim true) ∧
     execCost pCost (.prim true) = 10 := by
-  refine ⟨⟨⟨by decide, s2, by decide, rfl⟩, fun e' ⟨_, y', hexec', hgy'⟩ => ?_⟩, rfl⟩
+  refine ⟨⟨⟨by simp [InMenu], s2, by decide, rfl⟩, fun e' ⟨_, y', hexec', hgy'⟩ => ?_⟩, rfl⟩
   rw [execProtected_eq_flatten] at hexec'
   rw [execCost_eq_listCost_flatten]
   by_cases htrue : true ∈ e'.flatten
@@ -1102,6 +1126,7 @@ theorem protected_min_cost_ten :
         rcases List.mem_cons.mp hL with rfl | htail
         · simp [listCost, pCost]
         · have := ih htail; simp [listCost]; omega
+    rw [execCost_eq_listCost_flatten]
     exact hge e'.flatten htrue
   · have hall : ∀ p ∈ e'.flatten, p = false := fun p hp => by
       cases p
@@ -1113,7 +1138,7 @@ theorem protected_min_cost_ten :
 
 end CountermodelProtectionIncreasesCost
 
-/-- Countermodel 3: Repeated application `.iter 3 (.prim ())` succeeds where every
+/- Countermodel 3: Repeated application `.iter 3 (.prim ())` succeeds where every
     depth-1 expression (`.id`, `.prim ()`) fails, attains minimum execution cost `3`,
     and strictly improves syntax cost over unrolled 3-step `seq` (`3 < 5`). -/
 namespace CountermodelRepeatedApplication
@@ -1137,22 +1162,20 @@ theorem single_step_fails :
     ¬ IsProtectedRepair [()] Prot Goal step s0 (.prim ()) := by
   constructor
   · rintro ⟨_, y, h, hgy⟩
-    simp [execProtected, Prot] at h
-    exact absurd (h.trans hgy) (by decide)
+    exact absurd ((Option.some.inj (h : some s0 = some y)).trans hgy) (by decide)
   · rintro ⟨_, y, h, hgy⟩
-    simp [execProtected, Prot, step] at h
-    exact absurd (h.trans hgy) (by decide)
+    exact absurd ((Option.some.inj (h : some s1 = some y)).trans hgy) (by decide)
 
 theorem iter3_succeeds_and_compact_syntax :
     IsProtectedRepair [()] Prot Goal step s0 (.iter 3 (.prim ())) ∧
     execCost (fun _ => 1) (.iter 3 (.prim ())) = 3 ∧
     syntaxCost (.iter 3 (.prim ())) <
       syntaxCost (.seq (.prim ()) (.seq (.prim ()) (.prim ()))) :=
-  ⟨⟨trivial, s3, rfl, rfl⟩, rfl, by decide⟩
+  ⟨⟨by simp [InMenu], s3, rfl, rfl⟩, rfl, by decide⟩
 
 end CountermodelRepeatedApplication
 
-/-- Degenerate boundary cases: empty menu with unsatisfied goal, empty menu with
+/- Degenerate boundary cases: empty menu with unsatisfied goal, empty menu with
     already-satisfied goal (cost 0), and unprotected initial state even when goal holds. -/
 namespace DegenerateCases
 
@@ -1173,7 +1196,7 @@ theorem empty_menu_already_satisfied_zero_cost :
     IsMinCostProtectedRepair ([] : List Empty) (fun _ : Unit => True)
       (fun _ : Unit => True) (fun p => Empty.elim p) (fun p => Empty.elim p) () .id ∧
     execCost (fun p : Empty => Empty.elim p) .id = 0 :=
-  ⟨⟨⟨trivial, (), rfl, trivial⟩, fun _ _ => Nat.zero_le _⟩, rfl⟩
+  ⟨⟨⟨trivial, (), by simp [execProtected], trivial⟩, fun _ _ => Nat.zero_le _⟩, rfl⟩
 
 theorem unprotected_init_certified_even_if_goal_holds :
     ∃ cert : InexpressibilityInvariant ([()] : List Unit) (fun _ : Unit => False)
