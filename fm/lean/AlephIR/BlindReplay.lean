@@ -996,7 +996,7 @@ def replayMain (o : Opts) (cache : IO.Ref Cache) : IO UInt32 := do
           | .error e, _ => oracleMismatch := oracleMismatch.push e
           | _, none => oracleMismatch := oracleMismatch.push s!"{targetName}: oracle without type"
           -- archive proof: the proof term itself, with universes renamed back
-          if o.proof == "archive" then
+          if o.proof == "archive" && !isBlock then
             match env.find? targetName |>.bind (·.value? (allowOpaque := true)) with
             | none => oracleMismatch := oracleMismatch.push s!"{targetName}: no value"
             | some v =>

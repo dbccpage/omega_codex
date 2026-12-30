@@ -286,6 +286,17 @@ class BlindReplayPhase10(unittest.TestCase):
         rc, j = self.replay(extra=["--statement-from", str(bad)], proof="archive")
         self.assertEqual((rc, j["refusal"]), (2, "oracle-mismatch"), j)
 
+    def test_archive_statement_of_a_recursor_with_archive_proof(self) -> None:
+        # a constant the kernel generates from its block has no proof term:
+        # the archive statement is compared with the generated type
+        name = "Aleph.PreMark.YonedaReaderEquivSlot.rec"
+        rec = next(r for r in self.full if r["name"] == name)
+        f = self.tmp / "stmts_rec.jsonl"
+        f.write_text(json.dumps({"name": name, "level_count": 1, "type_tree": rec["type_tree"]}) + "\n")
+        rc, j = self.replay(target=name, proof="archive", extra=["--statement-from", str(f)])
+        self.assertEqual((rc, j["verdict"], j["target_proof"]),
+                         (0, "blind-replay-verified", "kernel-generated-from-block"), j)
+
 
 if __name__ == "__main__":
     unittest.main()
