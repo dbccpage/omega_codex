@@ -5,6 +5,7 @@
 pub mod account_io;
 pub mod export_runner;
 pub mod jsonl;
+pub mod owner_lock;
 pub mod source_scan;
 pub mod sqlite_ffi;
 pub mod store;

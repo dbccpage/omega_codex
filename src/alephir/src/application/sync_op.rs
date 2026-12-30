@@ -20,14 +20,28 @@
 //! complete closure state plus some newer fact rows; the next run reuses
 //! those rows and reaches the same state (`state_digest`) as an
 //! uninterrupted run.
+//!
+//! Publication (ALEPHIR_REFACTOR_005 F01): the database is *published*
+//! only while its newest `sync_run` row is `complete`. A run marks itself
+//! `running` before its first fact batch, so an interrupted or budget-
+//! stopped run leaves the database unpublished (facts newer than
+//! closures), and consumers (`export-pool`) refuse it until a later run
+//! completes.
+//!
+//! Ownership (F05): the whole run holds `<db>.owner.lock`; a second
+//! `sync` or an `export-pool` on the same database refuses with
+//! `store-busy` instead of interleaving fact batches or publication.
 
 use crate::domain::import_header::IMPORT_PARSER_VERSION;
 use crate::domain::inventory::{
     canon_module, fingerprint_dependencies, module_components, FingerprintNode,
     DEPENDENCY_FINGERPRINT_VERSION,
 };
+use crate::infrastructure::owner_lock::{db_lock_path, OwnerLock};
 use crate::infrastructure::source_scan::{is_lean_path, read_facts, walk_tree, FileFacts};
-use crate::infrastructure::sync_store::{StoredClosure, SyncStore, SYNC_STORE_SCHEMA};
+use crate::infrastructure::sync_store::{
+    StoredClosure, SyncStore, STATE_DIGEST_ENCODING, SYNC_STORE_SCHEMA,
+};
 use crate::outcome::{
     EngineError, EngineResult, MathematicalOutcome, PartialReceipt, RefusalReason,
 };
@@ -87,6 +101,8 @@ pub struct SyncReport {
     pub dependency_node_computations: usize,
     pub parallel_jobs: usize,
     pub state_digest: String,
+    pub state_digest_encoding: String,
+    pub incremental_scope: String,
     pub import_parser_version: String,
     pub dependency_fingerprint_version: String,
     pub import_extraction: String,
@@ -215,10 +231,23 @@ pub fn run_sync(cfg: &SyncConfig) -> EngineResult<SyncReport> {
                 .map_err(|e| EngineError::new("io-error", format!("{}: {e}", parent.display())))?;
         }
     }
+    let lock_path = db_lock_path(&cfg.db);
+    let _owner = match OwnerLock::try_acquire(&lock_path, "sync")? {
+        Ok(lock) => lock,
+        Err(holder) => {
+            return Ok(MathematicalOutcome::Refused(RefusalReason::new(
+                "store-busy",
+                format!(
+                    "{} is owned by another live process ({holder}); retry when it finishes",
+                    lock_path.display()
+                ),
+            )))
+        }
+    };
     let store = SyncStore::open(&cfg.db)?;
     let db_real = realpath(&cfg.db)?;
     let mut exclude = vec![db_real.clone()];
-    for suffix in ["-wal", "-shm", "-journal"] {
+    for suffix in ["-wal", "-shm", "-journal", ".owner.lock"] {
         let mut s = db_real.clone().into_os_string();
         s.push(suffix);
         exclude.push(PathBuf::from(s));
@@ -227,12 +256,14 @@ pub fn run_sync(cfg: &SyncConfig) -> EngineResult<SyncReport> {
     let rid = root_id(&root_real);
     let mod_str = path_str(&mod_real);
     match (store.meta("root_id")?, store.meta("module_root")?) {
-        (Some(r), _) if r != rid => return Ok(MathematicalOutcome::Refused(RefusalReason::new(
-            "sync-root-mismatch",
-            format!(
+        (Some(r), _) if r != rid => {
+            return Ok(MathematicalOutcome::Refused(RefusalReason::new(
+                "sync-root-mismatch",
+                format!(
                 "database belongs to root_id {r}; this root is {rid}. Use one database per root"
             ),
-        ))),
+            )))
+        }
         (_, Some(m)) if m != mod_str => {
             return Ok(MathematicalOutcome::Refused(RefusalReason::new(
                 "sync-module-root-mismatch",
@@ -439,6 +470,10 @@ pub fn run_sync(cfg: &SyncConfig) -> EngineResult<SyncReport> {
         dependency_node_computations: graph.node_computations,
         parallel_jobs: jobs,
         state_digest: String::new(),
+        state_digest_encoding: STATE_DIGEST_ENCODING.to_owned(),
+        incremental_scope: "source reads and fact/closure row writes are incremental; \
+                            the closure computation traverses the whole stored dependency graph"
+            .to_owned(),
         import_parser_version: IMPORT_PARSER_VERSION.to_owned(),
         dependency_fingerprint_version: DEPENDENCY_FINGERPRINT_VERSION.to_owned(),
         import_extraction: "syntactic-header-parse; not elaborator-verified".to_owned(),

@@ -7,7 +7,12 @@
 //! rows. One writer: the calling thread. Readers of facts never see a
 //! half-written row (each fact row is one statement inside a
 //! transaction), and the closure pass commits in one transaction
-//! together with the run's `complete` mark.
+//! together with the run's `complete` mark. The database counts as
+//! published only while its newest run is `complete` (`publication`).
+//!
+//! `export_artifact` caches the identity (size, mtime, SHA-256, time
+//! checked) of every compiled artifact, shard and receipt file the export
+//! pool binds to a job, so a rerun stats instead of rehashing.
 
 use crate::infrastructure::source_scan::FileFacts;
 use crate::infrastructure::sqlite_ffi::SqliteDb;
@@ -16,10 +21,16 @@ use sha2::{Digest, Sha256};
 use std::collections::HashMap;
 use std::path::Path;
 
-pub const SYNC_STORE_SCHEMA: &str = "aleph_ir.sync-store/v1";
+pub const SYNC_STORE_SCHEMA: &str = "aleph_ir.sync-store/v2";
+/// State digest framing: SHA-256 over rows, each field written as its
+/// byte length (u64 big-endian) then its bytes, each row preceded by its
+/// field count (F09: no delimiter ambiguity).
+pub const STATE_DIGEST_ENCODING: &str = "sha256/len64be-fields/v2";
+
+const META_SQL: &str =
+    "CREATE TABLE IF NOT EXISTS sync_meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);";
 
 const SCHEMA_SQL: &str = "
-CREATE TABLE IF NOT EXISTS sync_meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS sync_file(
   path TEXT PRIMARY KEY,
   size INTEGER NOT NULL,
@@ -49,9 +60,12 @@ CREATE TABLE IF NOT EXISTS export_job(
   fingerprint TEXT NOT NULL,
   exporter_sha256 TEXT NOT NULL,
   settings TEXT NOT NULL,
-  olean_size INTEGER,
-  olean_mtime_ns INTEGER,
+  timeout_s INTEGER NOT NULL,
+  artifact_root TEXT NOT NULL,
   olean_sha256 TEXT,
+  artifact_set_digest TEXT,
+  env_digest TEXT,
+  env_modules_json TEXT NOT NULL,
   state TEXT NOT NULL,
   reason TEXT NOT NULL,
   exit_code INTEGER,
@@ -60,10 +74,20 @@ CREATE TABLE IF NOT EXISTS export_job(
   shard TEXT,
   shard_sha256 TEXT,
   shard_bytes INTEGER NOT NULL,
+  receipt_file TEXT,
+  receipt_sha256 TEXT,
+  receipt_bytes INTEGER,
+  receipt_json TEXT,
   stderr_tail TEXT NOT NULL,
   elapsed_ms INTEGER NOT NULL,
   attempts INTEGER NOT NULL,
   finished_ns INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS export_artifact(
+  path TEXT PRIMARY KEY,
+  size INTEGER NOT NULL,
+  mtime_ns INTEGER NOT NULL,
+  sha256 TEXT NOT NULL,
+  checked_ns INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS sync_run(
   run_id INTEGER PRIMARY KEY AUTOINCREMENT,
   started_ns INTEGER NOT NULL,
@@ -111,10 +135,25 @@ fn json_str<T: serde::Serialize>(v: &T) -> Result<String, EngineError> {
 }
 
 impl SyncStore {
+    /// Open (creating if needed). A database written by another store
+    /// schema is refused, not migrated in place.
     pub fn open(path: &Path) -> Result<Self, EngineError> {
         let db = SqliteDb::open(path)?;
-        db.exec(SCHEMA_SQL)?;
-        Ok(Self { db })
+        db.exec(META_SQL)?;
+        let store = Self { db };
+        if let Some(found) = store.meta("schema")? {
+            if found != SYNC_STORE_SCHEMA {
+                return Err(EngineError::new(
+                    "sync-store-schema-mismatch",
+                    format!(
+                        "{} was written as {found}; this build reads {SYNC_STORE_SCHEMA}. Use a new database",
+                        path.display()
+                    ),
+                ));
+            }
+        }
+        store.db.exec(SCHEMA_SQL)?;
+        Ok(store)
     }
 
     pub fn meta(&self, key: &str) -> Result<Option<String>, EngineError> {
@@ -341,17 +380,20 @@ impl SyncStore {
         Ok(report)
     }
 
-    /// SHA-256 over the joined fact+closure state in path order. Excludes
-    /// stat facts and timestamps, so an interrupted-then-resumed run and an
-    /// uninterrupted run over the same bytes give the same digest. A fact
-    /// row without a closure (or the reverse) is an error.
+    /// SHA-256 over the joined fact+closure state in path order, framed
+    /// per `STATE_DIGEST_ENCODING`. Excludes stat facts and timestamps, so
+    /// an interrupted-then-resumed run and an uninterrupted run over the
+    /// same bytes give the same digest. A fact row without a closure (or
+    /// the reverse) is an error.
     pub fn state_digest(&self) -> Result<String, EngineError> {
+        const COLS: usize = 12;
         let mut st = self.db.prepare(
             "SELECT f.path,f.sha256,f.module,f.is_lean,f.imports_json,f.side_imports_json,f.modifiers_json,\
              f.anomalies,c.fingerprint,c.certificate,c.status,c.reasons_json \
              FROM sync_file f LEFT JOIN sync_closure c USING(path) ORDER BY f.path",
         )?;
         let mut h = Sha256::new();
+        h.update(STATE_DIGEST_ENCODING.as_bytes());
         let mut rows = 0usize;
         while st.step()? {
             if st.col_opt_text(8).is_none() {
@@ -360,13 +402,12 @@ impl SyncStore {
                     format!("fact row {} has no closure", st.col_text(0)),
                 ));
             }
-            for col in 0..12 {
-                if col > 0 {
-                    h.update(b"\t");
-                }
-                h.update(st.col_text(col).as_bytes());
+            h.update((COLS as u64).to_be_bytes());
+            for col in 0..COLS {
+                let v = st.col_text(col as i32);
+                h.update((v.len() as u64).to_be_bytes());
+                h.update(v.as_bytes());
             }
-            h.update(b"\n");
             rows += 1;
         }
         drop(st);
@@ -396,95 +437,224 @@ impl SyncStore {
         Ok(out)
     }
 
-    pub fn has_complete_run(&self) -> Result<bool, EngineError> {
+    /// Publication state (F01): published only while the newest run is
+    /// `complete`. Any older complete run does not count: a newer run that
+    /// started has already committed fact batches the closures do not
+    /// cover.
+    pub fn publication(&self) -> Result<Publication, EngineError> {
         let mut st = self
             .db
-            .prepare("SELECT COUNT(*) FROM sync_run WHERE state='complete'")?;
-        st.step()?;
-        Ok(st.col_i64(0) > 0)
+            .prepare("SELECT run_id, state FROM sync_run ORDER BY run_id DESC LIMIT 1")?;
+        Ok(if st.step()? {
+            let (run_id, state) = (st.col_i64(0), st.col_text(1));
+            if state == "complete" {
+                Publication::Published { run_id }
+            } else {
+                Publication::Unpublished { run_id, state }
+            }
+        } else {
+            Publication::NeverSynced
+        })
     }
 
+    const JOB_COLS: &'static str = "path,module,fingerprint,exporter_sha256,settings,timeout_s,artifact_root,\
+        olean_sha256,artifact_set_digest,env_digest,env_modules_json,state,reason,exit_code,records,receipts,\
+        shard,shard_sha256,shard_bytes,receipt_file,receipt_sha256,receipt_bytes,\
+        receipt_json,stderr_tail,elapsed_ms,attempts,finished_ns";
+
+    /// Every job row (the receipt JSON is not loaded; see `receipt_json`).
     pub fn export_jobs(&self) -> Result<HashMap<String, ExportJobRow>, EngineError> {
         let mut st = self.db.prepare(
-            "SELECT path,fingerprint,exporter_sha256,settings,olean_size,olean_mtime_ns,olean_sha256,state,\
-             shard,shard_sha256,attempts,records,shard_bytes FROM export_job",
+            "SELECT path,module,fingerprint,exporter_sha256,settings,timeout_s,artifact_root,olean_sha256,\
+             artifact_set_digest,env_digest,env_modules_json,state,shard,shard_sha256,shard_bytes,\
+             receipt_file,receipt_sha256,receipt_bytes,attempts,records FROM export_job",
         )?;
         let mut out = HashMap::new();
         while st.step()? {
+            let env_modules: Vec<String> = serde_json::from_str(&st.col_text(10))
+                .map_err(|e| EngineError::new("sync-store-corrupt", e.to_string()))?;
             out.insert(
                 st.col_text(0),
                 ExportJobRow {
-                    fingerprint: st.col_text(1),
-                    exporter_sha256: st.col_text(2),
-                    settings: st.col_text(3),
-                    olean_size: st.col_opt_i64(4),
-                    olean_mtime_ns: st.col_opt_i64(5),
-                    olean_sha256: st.col_opt_text(6),
-                    state: st.col_text(7),
-                    shard: st.col_opt_text(8),
-                    shard_sha256: st.col_opt_text(9),
-                    attempts: st.col_i64(10),
-                    records: usize::try_from(st.col_i64(11)).unwrap_or(0),
-                    shard_bytes: u64::try_from(st.col_i64(12)).unwrap_or(0),
+                    module: st.col_text(1),
+                    fingerprint: st.col_text(2),
+                    exporter_sha256: st.col_text(3),
+                    settings: st.col_text(4),
+                    timeout_s: st.col_i64(5),
+                    artifact_root: st.col_text(6),
+                    olean_sha256: st.col_opt_text(7),
+                    artifact_set_digest: st.col_opt_text(8),
+                    env_digest: st.col_opt_text(9),
+                    env_modules,
+                    state: st.col_text(11),
+                    shard: st.col_opt_text(12),
+                    shard_sha256: st.col_opt_text(13),
+                    shard_bytes: st.col_i64(14),
+                    receipt_file: st.col_opt_text(15),
+                    receipt_sha256: st.col_opt_text(16),
+                    receipt_bytes: st.col_opt_i64(17),
+                    attempts: st.col_i64(18),
+                    records: usize::try_from(st.col_i64(19)).unwrap_or(0),
                 },
             );
         }
         Ok(out)
     }
 
+    pub fn receipt_json(&self, path: &str) -> Result<Option<String>, EngineError> {
+        let mut st = self
+            .db
+            .prepare("SELECT receipt_json FROM export_job WHERE path=?1")?;
+        st.bind_text(1, path)?;
+        Ok(if st.step()? { st.col_opt_text(0) } else { None })
+    }
+
+    pub fn delete_export_job(&self, path: &str) -> Result<(), EngineError> {
+        let mut st = self.db.prepare("DELETE FROM export_job WHERE path=?1")?;
+        st.bind_text(1, path)?;
+        st.step()?;
+        Ok(())
+    }
+
+    pub fn artifact_cache(&self) -> Result<HashMap<String, CachedArtifact>, EngineError> {
+        let mut st = self
+            .db
+            .prepare("SELECT path,size,mtime_ns,sha256,checked_ns FROM export_artifact")?;
+        let mut out = HashMap::new();
+        while st.step()? {
+            out.insert(
+                st.col_text(0),
+                CachedArtifact {
+                    size: st.col_i64(1),
+                    mtime_ns: st.col_i64(2),
+                    sha256: st.col_text(3),
+                    checked_ns: st.col_i64(4),
+                },
+            );
+        }
+        Ok(out)
+    }
+
+    /// Upsert artifact identities in one transaction.
+    pub fn put_artifacts(&self, rows: &[(String, CachedArtifact)]) -> Result<(), EngineError> {
+        if rows.is_empty() {
+            return Ok(());
+        }
+        let tx = self.db.begin_immediate()?;
+        let mut st = self.db.prepare(
+            "INSERT INTO export_artifact(path,size,mtime_ns,sha256,checked_ns) VALUES(?1,?2,?3,?4,?5) \
+             ON CONFLICT(path) DO UPDATE SET size=excluded.size, mtime_ns=excluded.mtime_ns, \
+             sha256=excluded.sha256, checked_ns=excluded.checked_ns",
+        )?;
+        for (p, a) in rows {
+            st.reset()?;
+            st.bind_text(1, p)?;
+            st.bind_i64(2, a.size)?;
+            st.bind_i64(3, a.mtime_ns)?;
+            st.bind_text(4, &a.sha256)?;
+            st.bind_i64(5, a.checked_ns)?;
+            st.step()?;
+        }
+        drop(st);
+        tx.commit()?;
+        Ok(())
+    }
+
     /// One job outcome, one autocommit statement: O(1) writes per module.
     pub fn record_export_job(&self, row: &ExportJobWrite<'_>) -> Result<(), EngineError> {
-        let mut st = self.db.prepare(
-            "INSERT INTO export_job(path,module,fingerprint,exporter_sha256,settings,olean_size,olean_mtime_ns,\
-             olean_sha256,state,reason,exit_code,records,receipts,shard,shard_sha256,shard_bytes,stderr_tail,\
-             elapsed_ms,attempts,finished_ns) VALUES(?1,?2,?3,?4,?5,?6,?7,?8,?9,?10,?11,?12,?13,?14,?15,?16,?17,?18,?19,?20) \
-             ON CONFLICT(path) DO UPDATE SET module=excluded.module, fingerprint=excluded.fingerprint, \
-             exporter_sha256=excluded.exporter_sha256, settings=excluded.settings, olean_size=excluded.olean_size, \
-             olean_mtime_ns=excluded.olean_mtime_ns, olean_sha256=excluded.olean_sha256, state=excluded.state, \
-             reason=excluded.reason, exit_code=excluded.exit_code, records=excluded.records, \
-             receipts=excluded.receipts, shard=excluded.shard, shard_sha256=excluded.shard_sha256, \
-             shard_bytes=excluded.shard_bytes, stderr_tail=excluded.stderr_tail, elapsed_ms=excluded.elapsed_ms, \
-             attempts=excluded.attempts, finished_ns=excluded.finished_ns",
-        )?;
+        let cols = Self::JOB_COLS.split(',').map(str::trim).collect::<Vec<_>>();
+        let placeholders = (1..=cols.len())
+            .map(|i| format!("?{i}"))
+            .collect::<Vec<_>>()
+            .join(",");
+        let updates = cols[1..]
+            .iter()
+            .map(|c| format!("{c}=excluded.{c}"))
+            .collect::<Vec<_>>()
+            .join(",");
+        let sql = format!(
+            "INSERT INTO export_job({}) VALUES({placeholders}) ON CONFLICT(path) DO UPDATE SET {updates}",
+            cols.join(",")
+        );
+        let mut st = self.db.prepare(&sql)?;
         st.bind_text(1, row.path)?;
         st.bind_text(2, row.module)?;
         st.bind_text(3, row.fingerprint)?;
         st.bind_text(4, row.exporter_sha256)?;
         st.bind_text(5, row.settings)?;
-        st.bind_opt_i64(6, row.olean_size)?;
-        st.bind_opt_i64(7, row.olean_mtime_ns)?;
+        st.bind_i64(6, row.timeout_s)?;
+        st.bind_text(7, row.artifact_root)?;
         st.bind_opt_text(8, row.olean_sha256)?;
-        st.bind_text(9, row.state)?;
-        st.bind_text(10, row.reason)?;
-        st.bind_opt_i64(11, row.exit_code.map(i64::from))?;
-        st.bind_i64(12, row.records as i64)?;
-        st.bind_i64(13, row.receipts as i64)?;
-        st.bind_opt_text(14, row.shard)?;
-        st.bind_opt_text(15, row.shard_sha256)?;
-        st.bind_i64(16, row.shard_bytes as i64)?;
-        st.bind_text(17, row.stderr_tail)?;
-        st.bind_i64(18, row.elapsed_ms as i64)?;
-        st.bind_i64(19, row.attempts)?;
-        st.bind_i64(20, row.finished_ns)?;
+        st.bind_opt_text(9, row.artifact_set_digest)?;
+        st.bind_opt_text(10, row.env_digest)?;
+        st.bind_text(11, &json_str(&row.env_modules)?)?;
+        st.bind_text(12, row.state)?;
+        st.bind_text(13, row.reason)?;
+        st.bind_opt_i64(14, row.exit_code.map(i64::from))?;
+        st.bind_i64(15, row.records as i64)?;
+        st.bind_i64(16, row.receipts as i64)?;
+        st.bind_opt_text(17, row.shard.map(|s| s.rel))?;
+        st.bind_opt_text(18, row.shard.map(|s| s.sha256))?;
+        st.bind_i64(19, row.shard.map_or(0, |s| s.bytes))?;
+        st.bind_opt_text(20, row.receipt.map(|s| s.rel))?;
+        st.bind_opt_text(21, row.receipt.map(|s| s.sha256))?;
+        st.bind_opt_i64(22, row.receipt.map(|s| s.bytes))?;
+        st.bind_opt_text(23, row.receipt_json)?;
+        st.bind_text(24, row.stderr_tail)?;
+        st.bind_i64(25, row.elapsed_ms as i64)?;
+        st.bind_i64(26, row.attempts)?;
+        st.bind_i64(27, row.finished_ns)?;
         st.step()?;
         Ok(())
     }
 }
 
+/// Publication state of a sync database (F01).
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Publication {
+    NeverSynced,
+    Published { run_id: i64 },
+    Unpublished { run_id: i64, state: String },
+}
+
+/// Cached identity of one compiled artifact file.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct CachedArtifact {
+    pub size: i64,
+    pub mtime_ns: i64,
+    pub sha256: String,
+    pub checked_ns: i64,
+}
+
+/// A published file (shard or receipt) bound to a job row.
+#[derive(Clone, Copy, Debug)]
+pub struct PublishedFile<'a> {
+    pub rel: &'a str,
+    pub sha256: &'a str,
+    pub bytes: i64,
+}
+
 #[derive(Clone, Debug)]
 pub struct ExportJobRow {
+    pub module: String,
     pub fingerprint: String,
     pub exporter_sha256: String,
     pub settings: String,
-    pub olean_size: Option<i64>,
-    pub olean_mtime_ns: Option<i64>,
+    pub timeout_s: i64,
+    pub artifact_root: String,
     pub olean_sha256: Option<String>,
+    pub artifact_set_digest: Option<String>,
+    pub env_digest: Option<String>,
+    pub env_modules: Vec<String>,
     pub state: String,
     pub shard: Option<String>,
     pub shard_sha256: Option<String>,
+    pub shard_bytes: i64,
+    pub receipt_file: Option<String>,
+    pub receipt_sha256: Option<String>,
+    pub receipt_bytes: Option<i64>,
     pub attempts: i64,
     pub records: usize,
-    pub shard_bytes: u64,
 }
 
 pub struct ExportJobWrite<'a> {
@@ -493,17 +663,20 @@ pub struct ExportJobWrite<'a> {
     pub fingerprint: &'a str,
     pub exporter_sha256: &'a str,
     pub settings: &'a str,
-    pub olean_size: Option<i64>,
-    pub olean_mtime_ns: Option<i64>,
+    pub timeout_s: i64,
+    pub artifact_root: &'a str,
     pub olean_sha256: Option<&'a str>,
+    pub artifact_set_digest: Option<&'a str>,
+    pub env_digest: Option<&'a str>,
+    pub env_modules: &'a [String],
     pub state: &'a str,
     pub reason: &'a str,
     pub exit_code: Option<i32>,
     pub records: usize,
     pub receipts: usize,
-    pub shard: Option<&'a str>,
-    pub shard_sha256: Option<&'a str>,
-    pub shard_bytes: u64,
+    pub shard: Option<PublishedFile<'a>>,
+    pub receipt: Option<PublishedFile<'a>>,
+    pub receipt_json: Option<&'a str>,
     pub stderr_tail: &'a str,
     pub elapsed_ms: u64,
     pub attempts: i64,

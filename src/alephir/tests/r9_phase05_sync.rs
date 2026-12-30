@@ -307,15 +307,16 @@ fn racy_timestamp_rule_and_its_documented_limit() {
 }
 
 #[test]
-fn jobs_do_not_change_the_result_and_concurrent_syncs_do_not_fail() {
+fn jobs_do_not_change_the_result_and_concurrent_syncs_never_interleave() {
     let root = forest(2000);
     let a = sync(&root, &root.with_extension("j1.db"), &["--jobs", "1"]).1;
     let b = sync(&root, &root.with_extension("j4.db"), &["--jobs", "4"]).1;
     assert_eq!(payload(&a)["state_digest"], payload(&b)["state_digest"]);
 
-    // Two writers on one database: SQLite serializes them (BEGIN
-    // IMMEDIATE + busy timeout); neither fails with SQLITE_BUSY and both
-    // reach the same state.
+    // Two syncs on one database (F05): the database has one owner per
+    // operation. Each run either completes with the reference state or
+    // refuses `store-busy`; none fails, and none interleaves another's
+    // fact batches or publication.
     let db = root.with_extension("shared.db");
     let spawn = || {
         Command::new(env!("CARGO_BIN_EXE_aleph-ir"))
@@ -327,16 +328,26 @@ fn jobs_do_not_change_the_result_and_concurrent_syncs_do_not_fail() {
             .output()
             .unwrap()
     };
-    let (o1, o2) = std::thread::scope(|s| {
-        let h1 = s.spawn(spawn);
-        let h2 = s.spawn(spawn);
-        (h1.join().unwrap(), h2.join().unwrap())
+    let outs: Vec<_> = std::thread::scope(|s| {
+        let hs: Vec<_> = (0..4).map(|_| s.spawn(spawn)).collect();
+        hs.into_iter().map(|h| h.join().unwrap()).collect()
     });
-    for o in [&o1, &o2] {
+    let mut accepted = 0;
+    for o in &outs {
         let v: Value = serde_json::from_slice(&o.stdout).unwrap();
-        assert_eq!(o.status.code(), Some(0), "{v}");
-        assert_eq!(payload(&v)["state_digest"], payload(&a)["state_digest"]);
+        match o.status.code() {
+            Some(0) => {
+                accepted += 1;
+                assert_eq!(payload(&v)["state_digest"], payload(&a)["state_digest"]);
+            }
+            Some(11) => assert_eq!(payload(&v)["code"], "store-busy", "{v}"),
+            other => panic!("{other:?}: {v}"),
+        }
     }
+    assert!(accepted >= 1);
+    let (code, v) = sync(&root, &db, &[]);
+    assert_eq!(code, 0, "{v}");
+    assert_eq!(payload(&v)["state_digest"], payload(&a)["state_digest"]);
 }
 
 #[test]

@@ -12,7 +12,8 @@ AuthorityEffect: None.
   the real `fm/lean/Aleph` tree.
 * The Python defect TARGET 005 names is reproduced: an unchanged rescan
   re-reads every file in Python; the Rust sync reads none.
-* Export-pool shard digests recorded in SQLite are recomputed here.
+* Export-pool shard and receipt digests recorded in SQLite are recomputed
+  here, and receipts kept by a live pool pass `validate_receipt` (F04).
 """
 from __future__ import annotations
 
@@ -192,18 +193,39 @@ class SyncParity(unittest.TestCase):
 FAKE_EXPORTER = """#!/bin/sh
 shift
 while [ $# -gt 2 ]; do shift; done
+SHA=$(sha256sum "$2" | cut -d' ' -f1)
 echo "{\\"module\\":\\"$1\\",\\"name\\":\\"$1.a\\",\\"source_file\\":\\"$2\\"}"
-echo '{"schema":"aleph_ir.export_receipt/v2"}' >&2
+echo "{\\"schema\\":\\"aleph_ir.export_receipt/v2\\",\\"module_identity\\":\\"$1\\",\\"requested_artifact\\":\\"$2\\",\\"artifact_digest\\":\\"$SHA\\",\\"provenance\\":{\\"hash_alg\\":\\"sha256\\",\\"loaded_modules\\":[\\"Init\\",\\"$1\\"]}}" >&2
 """
+
+LEAN_BIN = Path("/opt/lean-unpack/lean-4.35.0-linux/bin")
+EXPORTER = FM_LEAN / ".lake" / "build" / "bin" / "aleph-export-ir"
+OLEAN_ROOT = FM_LEAN / ".lake" / "build" / "lib" / "lean"
+
+
+def _lean_env():
+    env = dict(os.environ)
+    if (LEAN_BIN / "lean").is_file():
+        env["PATH"] = f"{LEAN_BIN}{os.pathsep}{env.get('PATH', '')}"
+    return env
+
+
+def _lean_available(env) -> bool:
+    try:
+        return subprocess.run(["lean", "--print-libdir"], env=env, capture_output=True,
+                              check=False).returncode == 0
+    except OSError:
+        return False
 
 
 @unittest.skipIf(os.name == "nt", "stand-in exporter is a POSIX shell script")
 class ExportPoolDigests(unittest.TestCase):
-    def test_recorded_shard_digests_recompute(self):
+    def test_recorded_shard_and_receipt_digests_recompute(self):
         binary = _binary()
         with tempfile.TemporaryDirectory() as tmp:
             base = Path(tmp)
-            src, lib = base / "src", base / "lib"
+            src, lib, tc = base / "src", base / "lib", base / "toolchain"
+            _write(tc, "Init.olean", "core")
             for name in ("A", "B", "C"):
                 _write(src, f"Pkg/{name}.lean", "theorem t : True := trivial\n")
                 _write(lib, f"Pkg/{name}.olean", f"olean {name}")
@@ -214,19 +236,65 @@ class ExportPoolDigests(unittest.TestCase):
             _sync(binary, src, db)
             proc = subprocess.run(
                 [str(binary), "export-pool", "--sync-db", str(db), "--olean-root", str(lib),
-                 "--out", str(base / "out"), "--exporter", str(exe), "--jobs", "3"],
+                 "--out", str(base / "out"), "--exporter", str(exe), "--jobs", "3",
+                 "--toolchain-libdir", str(tc)],
                 capture_output=True, text=True, check=False)
             env = json.loads(proc.stdout)
             self.assertEqual(env["payload"]["exported"], 3, proc.stdout)
             conn = sqlite3.connect(db)
             rows = conn.execute(
-                "SELECT shard, shard_sha256, shard_bytes FROM export_job WHERE state='done'").fetchall()
+                "SELECT shard, shard_sha256, shard_bytes, receipt_file, receipt_sha256, "
+                "receipt_bytes, receipt_json FROM export_job WHERE state='done'").fetchall()
             conn.close()
             self.assertEqual(len(rows), 3)
-            for shard, digest, size in rows:
+            for shard, digest, size, rfile, rdigest, rsize, rjson in rows:
                 data = (base / "out" / shard).read_bytes()
                 self.assertEqual(hashlib.sha256(data).hexdigest(), digest)
                 self.assertEqual(len(data), size)
+                rdata = (base / "out" / rfile).read_bytes()
+                self.assertEqual(hashlib.sha256(rdata).hexdigest(), rdigest)
+                self.assertEqual(len(rdata), rsize)
+                self.assertEqual(rdata.decode().strip(), rjson)
+
+
+@unittest.skipIf(os.name == "nt", "POSIX paths")
+class PreservedReceiptValidates(unittest.TestCase):
+    """F04: the receipt the pool keeps is the exporter's own, complete
+    enough for `validate_receipt` to run on it without reconstruction."""
+
+    def test_live_export_receipts_pass_the_downstream_validator(self):
+        from aleph_ir.infrastructure.export_provenance import validate_receipt
+        binary = _binary()
+        env = _lean_env()
+        if not EXPORTER.is_file() or not OLEAN_ROOT.is_dir() or not _lean_available(env):
+            self.skipTest("native exporter, its .olean tree or lean not available")
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            db = base / "sync.db"
+            _sync(binary, ALEPH, db, FM_LEAN)
+            proc = subprocess.run(
+                [str(binary), "export-pool", "--sync-db", str(db), "--olean-root",
+                 str(OLEAN_ROOT), "--out", str(base / "out"), "--exporter", str(EXPORTER),
+                 "--jobs", "4", "--prefix", "0.0.0.0."],
+                capture_output=True, text=True, check=False, env=env)
+            payload = json.loads(proc.stdout)["payload"]
+            self.assertGreaterEqual(payload["exported"], 3, proc.stdout)
+            conn = sqlite3.connect(db)
+            rows = conn.execute(
+                "SELECT path, module, receipt_json, receipt_file FROM export_job "
+                "WHERE state='done'").fetchall()
+            conn.close()
+            self.assertEqual(len(rows), payload["exported"])
+            for path, module, rjson, rfile in rows:
+                receipt = json.loads(rjson)
+                olean = OLEAN_ROOT / "Aleph" / (path[: -len(".lean")] + ".olean")
+                check = validate_receipt(receipt, module=module, artifact=str(olean))
+                self.assertTrue(check.ok, f"{path}: {check.problems}")
+                kept = json.loads((base / "out" / rfile).read_text(encoding="utf-8"))
+                self.assertEqual(kept, receipt)
+                # The validator really reads it: another module is refused.
+                self.assertFalse(validate_receipt(receipt, module="Aleph.Other",
+                                                  artifact=str(olean)).ok)
 
 
 if __name__ == "__main__":

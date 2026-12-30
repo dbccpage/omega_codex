@@ -1608,10 +1608,17 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
     let mut path_prefix: Option<String> = None;
     let mut limit: Option<usize> = None;
     let mut retry_failed = false;
+    let mut verify_artifacts = false;
+    let mut toolchain_libdir: Option<PathBuf> = None;
     let mut i = 0;
     while i < args.len() {
         let flag = args[i].as_str();
         match flag {
+            "--verify-artifacts" => {
+                verify_artifacts = true;
+                i += 1;
+                continue;
+            }
             "--include-proofs" => {
                 include_proofs = true;
                 i += 1;
@@ -1622,7 +1629,8 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
                 i += 1;
                 continue;
             }
-            "--sync-db" | "--olean-root" | "--out" | "--exporter" | "--prefix" => {
+            "--sync-db" | "--olean-root" | "--out" | "--exporter" | "--prefix"
+            | "--toolchain-libdir" => {
                 let v = match parse_str_flag(flag, args.get(i + 1)) {
                     Ok(v) => v,
                     Err(c) => return c,
@@ -1632,6 +1640,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
                     "--olean-root" => olean_root = Some(PathBuf::from(v)),
                     "--out" => out_dir = Some(PathBuf::from(v)),
                     "--exporter" => exporter = Some(PathBuf::from(v)),
+                    "--toolchain-libdir" => toolchain_libdir = Some(PathBuf::from(v)),
                     _ => path_prefix = Some(v),
                 }
             }
@@ -1656,7 +1665,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
     else {
         return emit_error(
             "usage",
-            "usage: aleph-ir export-pool --sync-db <sync.sqlite> --olean-root <dir> --out <dir> --exporter <aleph-export-ir> [--jobs N] [--include-proofs] [--max N] [--timeout-s S] [--prefix PATH] [--limit N] [--retry-failed]",
+            "usage: aleph-ir export-pool --sync-db <sync.sqlite> --olean-root <dir> --out <dir> --exporter <aleph-export-ir> [--jobs N] [--include-proofs] [--max N] [--timeout-s S] [--prefix PATH] [--limit N] [--retry-failed] [--toolchain-libdir DIR] [--verify-artifacts]",
         );
     };
     emit_result(run_export_pool(&ExportPoolConfig {
@@ -1664,6 +1673,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
         olean_root,
         out_dir,
         exporter,
+        toolchain_libdir,
         jobs,
         include_proofs,
         max_decls,
@@ -1671,6 +1681,7 @@ fn run_export_pool_cmd(args: &[String]) -> ExitCode {
         path_prefix,
         limit,
         retry_failed,
+        verify_artifacts,
     }))
 }
 
