@@ -192,8 +192,8 @@ The [joint ONE / Aleph / two-rule experiment](https://github.com/dbccpage/omega_
 
 | Claim ID | Statement | Status | Evidence | Unresolved |
 | --- | --- | --- | --- | --- |
-| SG-AIR-01 | A partial step that refuses on one state and succeeds on another separates their IR-3 futures. Equal current reports then give an IR-1 decoder obstruction. | ELABORATED (Lean 4.33.0, integrated build 2026-12-17; formerly 4.35.0 only) | `AlephIR.SymbolGame.refusal_blocks_merge`, `refusal_blocks_decoder`; axiom-free in `AlephCore.lean` census | — |
-| SG-AIR-02 | Typed partial section descent refuses exactly outside the section image. | ELABORATED (Lean 4.33.0, integrated build 2026-12-17; formerly 4.35.0 only) | `AlephIR.SymbolGame.PartialSection.refuses_iff`; axiom-free in `AlephCore.lean` census | Bind concrete cross-package carriers |
+| SG-AIR-01 | A partial step that refuses on one state and succeeds on another separates their IR-3 futures. Equal current reports then give an IR-1 decoder obstruction. | ELABORATED (Lean 4.33.0, integrated build 2026-12-17; formerly 4.35.0 only) | `AlephCore.IR.SymbolGame.refusal_blocks_merge`, `refusal_blocks_decoder`; axiom-free in `AlephCore.lean` census | — |
+| SG-AIR-02 | Typed partial section descent refuses exactly outside the section image. | ELABORATED (Lean 4.33.0, integrated build 2026-12-17; formerly 4.35.0 only) | `AlephCore.IR.SymbolGame.PartialSection.refuses_iff`; axiom-free in `AlephCore.lean` census | Bind concrete cross-package carriers |
 | SG-AIR-03 | The Symbol Game's 182 original grammar examples retain their expected answers under an explicit bounded recognizer. | CHECKED (Lean 4.33.0 replay 2026-12-18, source sha256 8aed499b…061; also 4.35.0) | `SymbolGame.Grammar.cases`, `mismatches`, guards in `GrammarRewriting.lean` | Completeness and a sufficient fuel bound for all inputs |
 
 

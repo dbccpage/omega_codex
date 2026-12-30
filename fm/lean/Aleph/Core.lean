@@ -51,13 +51,13 @@ set_option autoImplicit false
 #print axioms Aleph.Erasure.Run.trace
 #print axioms Aleph.Erasure.Run.requiredGrowth
 #print axioms Aleph.Finite.cosmosChecks_pass
-#print axioms AlephIR.ir1_strictly_weaker_than_ir2
-#print axioms AlephIR.probe_obstruction_blocks_merge
-#print axioms AlephIR.future_congruence_preserves_demands
+#print axioms AlephCore.IR.ir1_strictly_weaker_than_ir2
+#print axioms AlephCore.IR.probe_obstruction_blocks_merge
+#print axioms AlephCore.IR.future_congruence_preserves_demands
 
-#print axioms AlephIR.SymbolGame.refusal_blocks_merge
-#print axioms AlephIR.SymbolGame.refusal_blocks_decoder
-#print axioms AlephIR.SymbolGame.PartialSection.refuses_iff
+#print axioms AlephCore.IR.SymbolGame.refusal_blocks_merge
+#print axioms AlephCore.IR.SymbolGame.refusal_blocks_decoder
+#print axioms AlephCore.IR.SymbolGame.PartialSection.refuses_iff
 
 -- Remaining source theorems and additional consolidation results.
 #print axioms AlephCore.Kernel.sharing
@@ -134,10 +134,10 @@ set_option autoImplicit false
 #print axioms Aleph.Chains.badEK
 #print axioms Aleph.Chains.badLaw
 #print axioms Aleph.Finite.flipFixture
-#print axioms AlephIR.ComponentBoundary.parentAgrees
-#print axioms AlephIR.ComponentBoundary.displayAgrees
-#print axioms AlephIR.ComponentBoundary.distinctions
-#print axioms AlephIR.ComponentBoundary.parentStable
+#print axioms AlephCore.IR.ComponentBoundary.parentAgrees
+#print axioms AlephCore.IR.ComponentBoundary.displayAgrees
+#print axioms AlephCore.IR.ComponentBoundary.distinctions
+#print axioms AlephCore.IR.ComponentBoundary.parentStable
 #print axioms Aleph.Models.threeAnswers
 #print axioms Aleph.Models.binaryLoss
 #print axioms Aleph.Models.rayCover

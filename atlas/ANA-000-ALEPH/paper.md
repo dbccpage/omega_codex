@@ -1466,7 +1466,7 @@ subsets of {propext, Classical.choice, Quot.sound}, no `sorryAx`. This
 supersedes the earlier 132-principal receipt; the stale
 `kernel_agreement` principal (theorem re-owned as
 `kernel_retains_no_obstruction`) is repaired in the same pass. This also discharges
-the pinned 4.33.0 replay for SG-AIR-01/02 (`AlephIR.SymbolGame.*`, axiom-free);
+the pinned 4.33.0 replay for SG-AIR-01/02 (`AlephCore.IR.SymbolGame.*`, axiom-free);
 SG-AIR-03 (ANA-051 `GrammarRewriting.lean`, outside this package) remains
 4.35.0-only. Python: finite-model tests pass 8/8 (run directly; pytest not
 installed in the checking environment); `docs/observation_construction.py`

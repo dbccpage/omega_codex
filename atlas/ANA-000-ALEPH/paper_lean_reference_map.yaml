@@ -420,16 +420,16 @@ claims:
     canonical_file: fm/lean/Aleph/Core/1.3.ComponentBoundary.lean
     staging_file: null
     declarations:
-      - AlephIR.ComponentBoundary.parentAgrees
-      - AlephIR.ComponentBoundary.displayAgrees
-      - AlephIR.ComponentBoundary.distinctions
-      - AlephIR.ComponentBoundary.parentStable
+      - AlephCore.IR.ComponentBoundary.parentAgrees
+      - AlephCore.IR.ComponentBoundary.displayAgrees
+      - AlephCore.IR.ComponentBoundary.distinctions
+      - AlephCore.IR.ComponentBoundary.parentStable
     owe_ids: []
     axioms_observed:
-      AlephIR.ComponentBoundary.parentAgrees: []
-      AlephIR.ComponentBoundary.displayAgrees: [propext]
-      AlephIR.ComponentBoundary.distinctions: []
-      AlephIR.ComponentBoundary.parentStable: []
+      AlephCore.IR.ComponentBoundary.parentAgrees: []
+      AlephCore.IR.ComponentBoundary.displayAgrees: [propext]
+      AlephCore.IR.ComponentBoundary.distinctions: []
+      AlephCore.IR.ComponentBoundary.parentStable: []
     scope_note: "Five-state module-path boundary witness; does not model full Lean module resolution."
 
   - claim_id: AIR-C02
@@ -548,12 +548,12 @@ claims:
     canonical_file: fm/lean/Aleph/Core/1.2.AlephIR.lean
     staging_file: null
     declarations:
-      - AlephIR.SymbolGame.refusal_blocks_merge
-      - AlephIR.SymbolGame.refusal_blocks_decoder
+      - AlephCore.IR.SymbolGame.refusal_blocks_merge
+      - AlephCore.IR.SymbolGame.refusal_blocks_decoder
     owe_ids: []
     axioms_observed:
-      AlephIR.SymbolGame.refusal_blocks_merge: []
-      AlephIR.SymbolGame.refusal_blocks_decoder: []
+      AlephCore.IR.SymbolGame.refusal_blocks_merge: []
+      AlephCore.IR.SymbolGame.refusal_blocks_decoder: []
     scope_note: "Partial-step refusal separates IR-3 futures and induces IR-1 decoder obstruction."
 
   - claim_id: SG-AIR-02
@@ -562,10 +562,10 @@ claims:
     canonical_file: fm/lean/Aleph/Core/1.2.AlephIR.lean
     staging_file: null
     declarations:
-      - AlephIR.SymbolGame.PartialSection.refuses_iff
+      - AlephCore.IR.SymbolGame.PartialSection.refuses_iff
     owe_ids: []
     axioms_observed:
-      AlephIR.SymbolGame.PartialSection.refuses_iff: []
+      AlephCore.IR.SymbolGame.PartialSection.refuses_iff: []
     scope_note: "Typed partial section refuses outside its image."
 
   - claim_id: SG-AIR-03
@@ -618,12 +618,12 @@ claims:
     canonical_file: fm/lean/Aleph/Core/1.3.ComponentBoundary.lean
     staging_file: null
     declarations:
-      - AlephIR.ComponentBoundary.parentAgrees
-      - AlephIR.ComponentBoundary.displayAgrees
+      - AlephCore.IR.ComponentBoundary.parentAgrees
+      - AlephCore.IR.ComponentBoundary.displayAgrees
     owe_ids: []
     axioms_observed:
-      AlephIR.ComponentBoundary.parentAgrees: []
-      AlephIR.ComponentBoundary.displayAgrees: [propext]
+      AlephCore.IR.ComponentBoundary.parentAgrees: []
+      AlephCore.IR.ComponentBoundary.displayAgrees: [propext]
     scope_note: "Five-path component fixture."
 
   - claim_id: Q13

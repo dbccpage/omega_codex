@@ -87,7 +87,7 @@ Historical Python finite checks (prior to 2026-12-27 Rust consolidation): `code/
 
 ## Symbol Game interface
 
-The partial-rewrite bridge in [1.2.AlephIR.lean](../../fm/lean/Aleph/Core/1.2.AlephIR.lean) (migrated from historical `lean4/AlephCore/1.2.AlephIR.lean`, retired 2026-12-27) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with `ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean` (external package reference). SG-AIR-01/02 (`AlephIR.SymbolGame.*`) were replayed at pinned Lean 4.33.0 and 4.35.0 (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) replayed CHECKED at Lean 4.33.0 on 2026-12-18 (182 cases, 0 mismatches; completeness/fuel bound open).
+The partial-rewrite bridge in [1.2.AlephIR.lean](../../fm/lean/Aleph/Core/1.2.AlephIR.lean) (migrated from historical `lean4/AlephCore/1.2.AlephIR.lean`, retired 2026-12-27) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with `ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean` (external package reference). SG-AIR-01/02 (`AlephCore.IR.SymbolGame.*`) were replayed at pinned Lean 4.33.0 and 4.35.0 (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) replayed CHECKED at Lean 4.33.0 on 2026-12-18 (182 cases, 0 mismatches; completeness/fuel bound open).
 
 ## Closure census (2026-12-18, historical HEAD `c51b680f`; migrated 2026-12-27)
 
