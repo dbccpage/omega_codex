@@ -156,7 +156,7 @@ fn axiom_census(output: &str) -> Result<BTreeMap<&str, Vec<&str>>, Box<dyn Error
 
 fn run() -> Result<(), Box<dyn Error>> {
     let root = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../..")
+        .join("../../../..")
         .canonicalize()?;
     check_source(&fs::read_to_string(root.join(PROOF))?)?;
     let scratch = Scratch::create()?;

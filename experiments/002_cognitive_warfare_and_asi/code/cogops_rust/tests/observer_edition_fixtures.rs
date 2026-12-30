@@ -63,7 +63,7 @@ struct Archive(BTreeMap<&'static str, Vec<u8>>);
 impl Archive {
     fn load() -> Self {
         let root = Path::new(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../dag/derivations/cw_migration/source");
+            .join("../../../../dag/derivations/cw_migration/source");
         let mut files = BTreeMap::new();
         for (rel, n, digest) in PINS {
             let b = fs::read(root.join(rel)).unwrap_or_else(|e| panic!("{rel}: {e}"));

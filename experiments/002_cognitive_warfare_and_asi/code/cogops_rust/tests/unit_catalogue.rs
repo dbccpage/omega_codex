@@ -48,7 +48,7 @@ struct Group {
 
 fn pinned_catalogue() -> Catalogue {
     let path = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../dag/derivations/cw_migration/source/derivation_unit_catalogue.json");
+        .join("../../../../dag/derivations/cw_migration/source/derivation_unit_catalogue.json");
     let bytes = fs::read(&path).expect("read M17 catalogue");
     assert_eq!(bytes.len(), 3_951_242, "catalogue byte length");
     assert_eq!(
