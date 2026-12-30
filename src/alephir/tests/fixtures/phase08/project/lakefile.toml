@@ -1,0 +1,5 @@
+name = "AuditFix"
+defaultTargets = ["AuditFix"]
+
+[[lean_lib]]
+name = "AuditFix"

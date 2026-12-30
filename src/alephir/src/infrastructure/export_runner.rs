@@ -114,16 +114,16 @@ fn same_file(a: &Path, b: &Path) -> bool {
 }
 
 #[cfg(unix)]
-fn own_process_group(cmd: &mut Command) {
+pub(crate) fn own_process_group(cmd: &mut Command) {
     use std::os::unix::process::CommandExt;
     cmd.process_group(0);
 }
 
 #[cfg(not(unix))]
-fn own_process_group(_cmd: &mut Command) {}
+pub(crate) fn own_process_group(_cmd: &mut Command) {}
 
 /// Kill the child and, on Unix, every process in its group.
-fn kill_tree(child: &mut std::process::Child) {
+pub(crate) fn kill_tree(child: &mut std::process::Child) {
     #[cfg(unix)]
     {
         let _ = Command::new("kill")

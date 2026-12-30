@@ -249,6 +249,57 @@ pub fn normal_forms(source: &CorpusSource, opts: &NormalFormsOptions) -> EngineR
     finish(normal_forms_inner(source, opts))
 }
 
+#[derive(Default)]
+struct NfState {
+    rows: Vec<Row>,
+    declarations: usize,
+    refusal_counts: BTreeMap<String, usize>,
+    refusal_sample: Vec<NfRefusal>,
+}
+
+/// Key one declaration. Returns its L2a key and exact `type_key` when it is
+/// normalized, `None` when it is refused (counted in `st`).
+fn nf_observe(ev: &ClassEvidence, r: &SourceRecord, st: &mut NfState) -> Result<Option<(String, String)>, EngineError> {
+    st.declarations += 1;
+    let mut refuse = |code: &str, detail: String| {
+        *st.refusal_counts.entry(code.to_owned()).or_default() += 1;
+        if st.refusal_sample.len() < 20 {
+            st.refusal_sample.push(NfRefusal {
+                name: r.name.clone(),
+                code: code.to_owned(),
+                detail,
+            });
+        }
+    };
+    let Some(tt) = type_tree_of(&r.record) else {
+        refuse("no-type-tree", "record has no type_tree".to_owned());
+        return Ok(None);
+    };
+    let l2a = match l2a_normalize(tt, r.universe_count) {
+        Ok(v) => v,
+        Err(e) => {
+            refuse(e.code, e.detail);
+            return Ok(None);
+        }
+    };
+    let tkey = type_key(r.universe_count as i64, tt)?;
+    let akey = l2a.key()?;
+    st.rows.push(Row {
+        member: NfMember {
+            name: r.name.clone(),
+            module: r.module.clone(),
+            kind: r.kind.clone(),
+            decl_id: r.decl_id,
+            binder_count: peel_pi(tt).1,
+            conclusion_head: conclusion_head(tt),
+        },
+        l2a: akey.clone(),
+        l2b: l2b_key(&l2a, ev)?,
+        tkey: tkey.clone(),
+    });
+    Ok(Some((akey, tkey)))
+}
+
 fn normal_forms_inner(source: &CorpusSource, opts: &NormalFormsOptions) -> Result<NormalFormsReport, Stop> {
     // pass 1: class evidence from queried @[instance] records
     let ev = std::cell::RefCell::new(ClassEvidence::default());
@@ -257,52 +308,14 @@ fn normal_forms_inner(source: &CorpusSource, opts: &NormalFormsOptions) -> Resul
         Ok(())
     };
     // pass 2: keys
-    let mut rows: Vec<Row> = Vec::new();
-    let mut declarations = 0usize;
-    let mut refusal_counts: BTreeMap<String, usize> = BTreeMap::new();
-    let mut refusal_sample = Vec::new();
-    let mut pass2 = |r: SourceRecord| {
-        let ev = ev.borrow();
-        declarations += 1;
-        let mut refuse = |code: &str, detail: String| {
-            *refusal_counts.entry(code.to_owned()).or_default() += 1;
-            if refusal_sample.len() < 20 {
-                refusal_sample.push(NfRefusal {
-                    name: r.name.clone(),
-                    code: code.to_owned(),
-                    detail,
-                });
-            }
-        };
-        let Some(tt) = type_tree_of(&r.record) else {
-            refuse("no-type-tree", "record has no type_tree".to_owned());
-            return Ok(());
-        };
-        let l2a = match l2a_normalize(tt, r.universe_count) {
-            Ok(v) => v,
-            Err(e) => {
-                refuse(e.code, e.detail);
-                return Ok(());
-            }
-        };
-        let tkey = type_key(r.universe_count as i64, tt)?;
-        rows.push(Row {
-            member: NfMember {
-                name: r.name.clone(),
-                module: r.module.clone(),
-                kind: r.kind.clone(),
-                decl_id: r.decl_id,
-                binder_count: peel_pi(tt).1,
-                conclusion_head: conclusion_head(tt),
-            },
-            l2a: l2a.key()?,
-            l2b: l2b_key(&l2a, &ev)?,
-            tkey,
-        });
-        Ok(())
-    };
+    let mut st = NfState::default();
+    let mut pass2 = |r: SourceRecord| nf_observe(&ev.borrow(), &r, &mut st).map(|_| ());
     visit(source, &mut [&mut pass1, &mut pass2])?;
-    let ev = ev.into_inner();
+    Ok(nf_finish(st, ev.into_inner(), opts))
+}
+
+fn nf_finish(st: NfState, ev: ClassEvidence, opts: &NormalFormsOptions) -> NormalFormsReport {
+    let NfState { rows, declarations, refusal_counts, refusal_sample } = st;
     let refused = refusal_counts.values().sum();
 
     let mut by_a: BTreeMap<&str, Vec<usize>> = BTreeMap::new();
@@ -354,7 +367,7 @@ fn normal_forms_inner(source: &CorpusSource, opts: &NormalFormsOptions) -> Resul
     let b_total = b_leads.len();
     a_clusters.truncate(opts.limit);
     b_leads.truncate(opts.limit);
-    Ok(NormalFormsReport {
+    NormalFormsReport {
         schema: NORMAL_FORMS_SCHEMA.to_owned(),
         authority: "syntactic normal forms of export type trees; L2a key equality is a sufficient condition for statement equality up to universe renaming and level algebra (property-tested, not kernel-checked); L2b groups are leads that need Lean replay".to_owned(),
         l2a_version: L2A_VERSION.to_owned(),
@@ -375,7 +388,7 @@ fn normal_forms_inner(source: &CorpusSource, opts: &NormalFormsOptions) -> Resul
         l2a_clusters_beyond_type_key: beyond,
         l2b_leads: b_leads,
         l2b_leads_total: b_total,
-    })
+    }
 }
 
 // ------------------------------------------------------------ census
@@ -395,6 +408,52 @@ fn axiom_census_inner(source: &CorpusSource, opts: &CensusOptions) -> Result<Cen
     };
     visit(source, &mut [&mut pass])?;
     Ok(run_census(&inputs, opts))
+}
+
+// ------------------------------------------------------------ audit scan
+
+/// Everything `aleph-ir audit` needs, from one read of the corpus (one DB
+/// snapshot, or JSONL files whose SHA-256 must not change between passes).
+pub struct AuditScan {
+    pub normal_forms: NormalFormsReport,
+    pub census_inputs: Vec<CensusInput>,
+    pub decls: Vec<crate::domain::audit::AuditDecl>,
+}
+
+pub fn audit_scan(source: &CorpusSource, opts: &NormalFormsOptions) -> EngineResult<AuditScan> {
+    finish(audit_scan_inner(source, opts))
+}
+
+fn audit_scan_inner(source: &CorpusSource, opts: &NormalFormsOptions) -> Result<AuditScan, Stop> {
+    let ev = std::cell::RefCell::new(ClassEvidence::default());
+    let mut pass1 = |r: SourceRecord| {
+        ev.borrow_mut().observe(&r.record);
+        Ok(())
+    };
+    let mut st = NfState::default();
+    let mut census_inputs = Vec::new();
+    let mut decls = Vec::new();
+    let mut pass2 = |r: SourceRecord| {
+        let keys = nf_observe(&ev.borrow(), &r, &mut st)?;
+        let input = CensusInput::from_record(&r.record, &r.module).ok_or_else(|| {
+            EngineError::new("malformed-record", format!("{}: record has no name", r.name))
+        })?;
+        census_inputs.push(input);
+        let (l2a, tkey) = match keys {
+            Some((a, t)) => (Some(a), Some(t)),
+            None => (None, None),
+        };
+        decls.push(crate::domain::audit::AuditDecl::from_record(
+            &r.record, &r.module, &r.name, &r.kind, r.universe_count, l2a, tkey,
+        ));
+        Ok(())
+    };
+    visit(source, &mut [&mut pass1, &mut pass2])?;
+    Ok(AuditScan {
+        normal_forms: nf_finish(st, ev.into_inner(), opts),
+        census_inputs,
+        decls,
+    })
 }
 
 /// Convenience for tests and callers holding paths.

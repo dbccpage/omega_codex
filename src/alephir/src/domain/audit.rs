@@ -1,0 +1,757 @@
+//! `aleph-ir audit` domain logic (TARGET 008): duplicate clusters, replay
+//! candidate selection, replay verdict acceptance, dependency hubs and the
+//! IR4-style trim certificate.
+//!
+//! AuthorityEffect: None. Pure: no file system, process or clock. The
+//! application layer reads the corpus, runs Lean and writes the dossier.
+//!
+//! Trim rule (IR4Closure view, `Aleph/Core/1.2.AlephIR.lean`): keep every
+//! declaration some other corpus declaration depends on, every declaration
+//! that carries an elaboration attribute, and one representative of each
+//! replay-verified duplicate cluster. A declaration is a removal candidate
+//! only when all of the following are recorded facts:
+//!
+//! * the dependency lists of the whole corpus are complete, and it has zero
+//!   reverse dependents in the corpus;
+//! * its attributes were queried (`attributes.status = queried`) and it has
+//!   none of `simp`, `instance`, `coe`, `ext` or a non-default reducibility;
+//! * it is not a compiler-generated companion (constructor, recursor,
+//!   structure projection or equation lemma of a corpus inductive);
+//! * for a redundant duplicate: Lean replayed `@d = @rep` by `rfl` with the
+//!   standard axiom policy and the verifier promoted the edge.
+//!
+//! Because a candidate has no reverse dependent, removing any set of
+//! candidates leaves every remaining declaration's dependency list inside the
+//! remaining corpus (checked again by [`trim_closure_check`]).
+
+use std::collections::{BTreeMap, BTreeSet};
+
+use serde::{Deserialize, Serialize};
+use serde_json::Value;
+
+pub const AUDIT_SCHEMA: &str = "aleph_ir.audit-dossier/v1";
+pub const STANDARD_AXIOMS: [&str; 3] = ["Classical.choice", "Quot.sound", "propext"];
+/// Verifier classes that are declaration-wide definitional equality.
+pub const PROMOTING_CLASSES: [&str; 2] = ["exact-structural", "kernel-definitional"];
+const GENERATED_SUFFIXES: [&str; 12] = [
+    "rec", "recOn", "casesOn", "noConfusion", "noConfusionType", "ctorIdx", "inj", "injEq",
+    "sizeOf_spec", "below", "brecOn", "mk",
+];
+
+/// Attribute facts of one declaration, from export-ir-v2 `attributes`.
+#[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub struct AttrFacts {
+    /// `queried`, `not-queried`, or `absent` (no `attributes` object).
+    pub status: String,
+    /// Elaboration attributes present (`simp`, `instance`, `coe`, `ext`,
+    /// `reducibility:<value>`).
+    pub elaboration: Vec<String>,
+    /// What the exporter says it could not query (user attributes, ...).
+    pub not_queried: Vec<String>,
+}
+
+fn nonempty(v: Option<&Value>) -> bool {
+    match v {
+        Some(Value::Array(a)) => !a.is_empty(),
+        Some(Value::Bool(b)) => *b,
+        Some(Value::Null) | None => false,
+        Some(_) => true,
+    }
+}
+
+impl AttrFacts {
+    pub fn from_record(record: &Value) -> Self {
+        let Some(a) = record.get("attributes").filter(|a| a.is_object()) else {
+            return Self { status: "absent".into(), ..Self::default() };
+        };
+        let status = a.get("status").and_then(Value::as_str).unwrap_or("absent").to_owned();
+        let mut elaboration = Vec::new();
+        for key in ["simp", "instance", "coe", "ext"] {
+            if nonempty(a.get(key)) {
+                elaboration.push(key.to_owned());
+            }
+        }
+        if nonempty(a.get("coe_decl")) && !elaboration.iter().any(|e| e == "coe") {
+            elaboration.push("coe".to_owned());
+        }
+        let red = a.get("reducibility").and_then(Value::as_str);
+        match red {
+            Some("semireducible") | None => {
+                if nonempty(a.get("reducible")) || nonempty(a.get("irreducible")) {
+                    elaboration.push("reducibility:flag".to_owned());
+                }
+            }
+            Some(other) => elaboration.push(format!("reducibility:{other}")),
+        }
+        if nonempty(a.get("reducibility_entries"))
+            && !elaboration.iter().any(|e| e.starts_with("reducibility:"))
+        {
+            elaboration.push("reducibility:entries".to_owned());
+        }
+        let not_queried = a
+            .get("not_queried")
+            .and_then(Value::as_array)
+            .map(|v| v.iter().filter_map(Value::as_str).map(str::to_owned).collect())
+            .unwrap_or_default();
+        Self { status, elaboration, not_queried }
+    }
+}
+
+/// What the audit needs from one declaration.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct AuditDecl {
+    pub name: String,
+    pub module: String,
+    pub kind: String,
+    pub universe_count: u64,
+    pub l2a: Option<String>,
+    pub type_key: Option<String>,
+    /// Complete direct dependency list, or `None` (incomplete or absent).
+    pub deps: Option<Vec<String>>,
+    pub attrs: AttrFacts,
+}
+
+impl AuditDecl {
+    pub fn from_record(
+        record: &Value,
+        module: &str,
+        name: &str,
+        kind: &str,
+        universe_count: u64,
+        l2a: Option<String>,
+        type_key: Option<String>,
+    ) -> Self {
+        let complete = matches!(
+            record.get("deps_value_status").and_then(Value::as_str),
+            Some("complete" | "not-applicable")
+        ) && record.get("schema").and_then(Value::as_str) == Some("export-ir-v2");
+        let deps = if complete {
+            record.get("deps_direct").and_then(Value::as_array).and_then(|a| {
+                a.iter().map(|x| x.as_str().map(str::to_owned)).collect::<Option<Vec<_>>>()
+            })
+        } else {
+            None
+        };
+        Self {
+            name: name.to_owned(),
+            module: module.to_owned(),
+            kind: kind.to_owned(),
+            universe_count,
+            l2a,
+            type_key,
+            deps,
+            attrs: AttrFacts::from_record(record),
+        }
+    }
+}
+
+/// Reverse-dependency index over the corpus.
+#[derive(Clone, Debug)]
+pub struct RevIndex {
+    /// In-corpus reverse dependents per name (self-references excluded).
+    pub reverse: BTreeMap<String, BTreeSet<String>>,
+    /// Every declaration has a complete dependency list.
+    pub complete: bool,
+    pub incomplete_names: Vec<String>,
+    /// Names held by two or more declarations.
+    pub ambiguous: Vec<String>,
+}
+
+pub fn rev_index(decls: &[AuditDecl]) -> RevIndex {
+    let mut names: BTreeMap<&str, usize> = BTreeMap::new();
+    for d in decls {
+        *names.entry(d.name.as_str()).or_default() += 1;
+    }
+    let mut reverse: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
+    let mut incomplete_names = Vec::new();
+    for d in decls {
+        match &d.deps {
+            None => incomplete_names.push(d.name.clone()),
+            Some(deps) => {
+                for dep in deps {
+                    if dep != &d.name && names.contains_key(dep.as_str()) {
+                        reverse.entry(dep.clone()).or_default().insert(d.name.clone());
+                    }
+                }
+            }
+        }
+    }
+    incomplete_names.sort();
+    let ambiguous: Vec<String> =
+        names.iter().filter(|(_, &c)| c > 1).map(|(n, _)| (*n).to_owned()).collect();
+    RevIndex {
+        reverse,
+        complete: incomplete_names.is_empty() && ambiguous.is_empty(),
+        incomplete_names,
+        ambiguous,
+    }
+}
+
+impl RevIndex {
+    pub fn count(&self, name: &str) -> usize {
+        self.reverse.get(name).map_or(0, BTreeSet::len)
+    }
+}
+
+/// Compiler-generated companion of a corpus inductive or constructor
+/// (`T.rec`, `T.casesOn`, `T.mk.injEq`, `T.field` projections, ...), or a
+/// constructor/recursor/inductive itself. Never a removal candidate.
+pub fn is_generated(d: &AuditDecl, type_names: &BTreeSet<String>) -> bool {
+    if matches!(d.kind.as_str(), "ctor" | "recursor" | "inductive" | "axiom" | "quot" | "opaque") {
+        return true;
+    }
+    let Some((parent, last)) = d.name.rsplit_once('.') else {
+        return false;
+    };
+    // `T.mk.injEq`: the parent `T.mk` is a constructor name.
+    if !type_names.contains(parent) {
+        return false;
+    }
+    // A child of a corpus inductive/ctor with a known generated last
+    // component or an equation/match/proof auxiliary. Structure projections
+    // carry `reducibility:reducible` and are stopped by the attribute gate.
+    GENERATED_SUFFIXES.contains(&last)
+        || last.starts_with("eq_")
+        || last.starts_with("match_")
+        || last.starts_with("proof_")
+        || last.starts_with('_')
+}
+
+/// One statement cluster (equal L2a keys) with every member.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct DupCluster {
+    pub key: String,
+    pub members: Vec<String>,
+    pub distinct_type_keys: usize,
+    pub distinct_modules: usize,
+    /// Kept member: standard-only axioms first, then elaboration
+    /// attributes, then most reverse dependents, then name.
+    pub representative: String,
+}
+
+/// Facts used to choose a representative.
+pub struct RepFacts<'a> {
+    pub clean: &'a dyn Fn(&str) -> bool,
+}
+
+pub fn dup_clusters(decls: &[AuditDecl], rev: &RevIndex, facts: &RepFacts<'_>) -> Vec<DupCluster> {
+    let mut by: BTreeMap<&str, Vec<&AuditDecl>> = BTreeMap::new();
+    for d in decls {
+        if let Some(k) = &d.l2a {
+            by.entry(k.as_str()).or_default().push(d);
+        }
+    }
+    let mut out: Vec<DupCluster> = by
+        .into_iter()
+        .filter(|(_, m)| m.len() >= 2)
+        .map(|(k, mut m)| {
+            m.sort_by(|a, b| {
+                let ka = (!(facts.clean)(&a.name), a.attrs.elaboration.is_empty(), usize::MAX - rev.count(&a.name));
+                let kb = (!(facts.clean)(&b.name), b.attrs.elaboration.is_empty(), usize::MAX - rev.count(&b.name));
+                ka.cmp(&kb).then_with(|| a.name.cmp(&b.name))
+            });
+            let tkeys: BTreeSet<&str> = m.iter().filter_map(|d| d.type_key.as_deref()).collect();
+            let mods: BTreeSet<&str> = m.iter().map(|d| d.module.as_str()).collect();
+            DupCluster {
+                key: k.to_owned(),
+                representative: m[0].name.clone(),
+                distinct_type_keys: tkeys.len(),
+                distinct_modules: mods.len(),
+                members: m.iter().map(|d| d.name.clone()).collect(),
+            }
+        })
+        .collect();
+    out.sort_by(|a, b| b.members.len().cmp(&a.members.len()).then_with(|| a.key.cmp(&b.key)));
+    out
+}
+
+/// One replay candidate pair `(representative, member)`.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ReplayCandidate {
+    pub cluster_key: String,
+    pub left: String,
+    pub right: String,
+    pub left_universe_count: u64,
+    pub right_universe_count: u64,
+}
+
+/// Pairs for the top `top` clusters, at most `max_members` members each
+/// (beyond the representative). Names with more than 8 universe parameters
+/// are skipped (the verifier's range).
+pub fn replay_candidates(
+    clusters: &[DupCluster],
+    decls: &BTreeMap<&str, &AuditDecl>,
+    top: usize,
+    max_members: usize,
+) -> Vec<ReplayCandidate> {
+    let mut out = Vec::new();
+    for c in clusters.iter().take(top) {
+        let Some(rep) = decls.get(c.representative.as_str()) else { continue };
+        for m in c.members.iter().filter(|m| **m != c.representative).take(max_members) {
+            let Some(d) = decls.get(m.as_str()) else { continue };
+            if rep.universe_count > 8 || d.universe_count > 8 {
+                continue;
+            }
+            out.push(ReplayCandidate {
+                cluster_key: c.key.clone(),
+                left: rep.name.clone(),
+                right: d.name.clone(),
+                left_universe_count: rep.universe_count,
+                right_universe_count: d.universe_count,
+            });
+        }
+    }
+    out
+}
+
+/// Verdict for one candidate after replay.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ReplayVerdict {
+    pub left: String,
+    pub right: String,
+    pub promoted: bool,
+    pub class: String,
+    pub axioms: Vec<String>,
+    pub reason: String,
+    /// Index of the verifier row in `replay/rows.json`, when present.
+    pub row_index: Option<usize>,
+}
+
+/// Accept a verifier row only if it is for exactly this candidate, the
+/// verifier promoted it, the class is declaration-wide definitional, the
+/// universe counts are the requested ones and every axiom is standard.
+pub fn judge_rows(cands: &[ReplayCandidate], rows: Option<&[Value]>) -> Vec<ReplayVerdict> {
+    let mut by_pair: BTreeMap<(&str, &str), Vec<usize>> = BTreeMap::new();
+    if let Some(rows) = rows {
+        for (i, r) in rows.iter().enumerate() {
+            if let (Some(l), Some(rt)) = (r.get("left").and_then(Value::as_str), r.get("right").and_then(Value::as_str)) {
+                by_pair.entry((l, rt)).or_default().push(i);
+            }
+        }
+    }
+    cands
+        .iter()
+        .map(|c| {
+            let mut v = ReplayVerdict {
+                left: c.left.clone(),
+                right: c.right.clone(),
+                promoted: false,
+                class: "not-replayed".into(),
+                axioms: Vec::new(),
+                reason: String::new(),
+                row_index: None,
+            };
+            let Some(rows) = rows else {
+                v.reason = "replay not run".into();
+                return v;
+            };
+            let ix = by_pair.get(&(c.left.as_str(), c.right.as_str()));
+            let Some(ix) = ix else {
+                v.reason = "verifier returned no row for this pair".into();
+                return v;
+            };
+            if ix.len() != 1 {
+                v.reason = format!("verifier returned {} rows for this pair", ix.len());
+                return v;
+            }
+            let r = &rows[ix[0]];
+            v.row_index = Some(ix[0]);
+            v.class = r.get("class").and_then(Value::as_str).unwrap_or("absent").to_owned();
+            let axioms: Option<Vec<String>> = r.get("axioms").and_then(Value::as_array).and_then(|a| {
+                a.iter().map(|x| x.as_str().map(str::to_owned)).collect()
+            });
+            v.axioms = axioms.clone().unwrap_or_default();
+            let lu = r.get("left_universes").and_then(Value::as_array).map(Vec::len);
+            let ru = r.get("right_universes").and_then(Value::as_array).map(Vec::len);
+            let promoted = r.get("edge_promoted").and_then(Value::as_bool) == Some(true);
+            v.reason = if !promoted {
+                "verifier did not promote the edge".into()
+            } else if !PROMOTING_CLASSES.contains(&v.class.as_str()) {
+                format!("class {} is not declaration-wide definitional equality", v.class)
+            } else if axioms.is_none() {
+                "row has no axiom list".into()
+            } else if let Some(bad) = v.axioms.iter().find(|a| !STANDARD_AXIOMS.contains(&a.as_str())) {
+                format!("non-standard axiom {bad}")
+            } else if lu.is_some_and(|n| n as u64 != c.left_universe_count)
+                || ru.is_some_and(|n| n as u64 != c.right_universe_count)
+            {
+                "universe counts in the row differ from the candidate".into()
+            } else {
+                v.promoted = true;
+                "rfl replayed under the standard axiom policy; edge promoted".into()
+            };
+            v
+        })
+        .collect()
+}
+
+/// Removal certificate for one declaration.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct TrimCertificate {
+    pub name: String,
+    pub module: String,
+    pub kind: String,
+    pub reverse_dependents_in_corpus: usize,
+    pub attribute_status: String,
+    pub elaboration_attributes: Vec<String>,
+    /// Attribute kinds the exporter could not query: not covered by this
+    /// certificate.
+    pub attribute_scope_not_covered: Vec<String>,
+    /// For a redundant duplicate: the kept declaration and its replay row.
+    pub kept_duplicate: Option<String>,
+    pub replay_row_index: Option<usize>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct TrimRefusal {
+    pub name: String,
+    pub reasons: Vec<String>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct TrimReport {
+    /// `certified`, or `refused:<code>` for the whole corpus.
+    pub status: String,
+    pub status_detail: String,
+    pub removable_duplicates: Vec<TrimCertificate>,
+    pub refused_duplicates: Vec<TrimRefusal>,
+    /// Unreferenced, attribute-free theorems that are not duplicates: dead
+    /// lemma candidates, or the project's final results.
+    pub unreferenced_theorems: Vec<TrimCertificate>,
+    pub unreferenced_theorems_total: usize,
+    /// After removing every candidate, remaining declarations that depend
+    /// on a removed one (must be empty).
+    pub closure_violations: Vec<String>,
+}
+
+pub struct TrimInputs<'a> {
+    pub decls: &'a [AuditDecl],
+    pub rev: &'a RevIndex,
+    pub clusters: &'a [DupCluster],
+    pub verdicts: &'a [ReplayVerdict],
+    /// The audited corpus is the whole project (else refused).
+    pub corpus_whole: bool,
+    pub corpus_whole_detail: String,
+    pub unreferenced_limit: usize,
+}
+
+fn gate(d: &AuditDecl, rev: &RevIndex, type_names: &BTreeSet<String>) -> Vec<String> {
+    let mut reasons = Vec::new();
+    let n = rev.count(&d.name);
+    if n > 0 {
+        reasons.push(format!("{n} reverse dependents in corpus"));
+    }
+    if d.attrs.status != "queried" {
+        reasons.push(format!("attributes {}", d.attrs.status));
+    }
+    if !d.attrs.elaboration.is_empty() {
+        reasons.push(format!("elaboration attributes {}", d.attrs.elaboration.join(",")));
+    }
+    if is_generated(d, type_names) {
+        reasons.push(format!("generated or kernel kind ({})", d.kind));
+    }
+    if d.deps.is_none() {
+        reasons.push("own dependency list incomplete".into());
+    }
+    reasons
+}
+
+fn cert(d: &AuditDecl, rev: &RevIndex, kept: Option<(&str, Option<usize>)>) -> TrimCertificate {
+    TrimCertificate {
+        name: d.name.clone(),
+        module: d.module.clone(),
+        kind: d.kind.clone(),
+        reverse_dependents_in_corpus: rev.count(&d.name),
+        attribute_status: d.attrs.status.clone(),
+        elaboration_attributes: d.attrs.elaboration.clone(),
+        attribute_scope_not_covered: d.attrs.not_queried.clone(),
+        kept_duplicate: kept.map(|k| k.0.to_owned()),
+        replay_row_index: kept.and_then(|k| k.1),
+    }
+}
+
+pub fn trim_report(inp: &TrimInputs<'_>) -> TrimReport {
+    let type_names: BTreeSet<String> = inp
+        .decls
+        .iter()
+        .filter(|d| matches!(d.kind.as_str(), "inductive" | "ctor"))
+        .map(|d| d.name.clone())
+        .collect();
+    let by_name: BTreeMap<&str, &AuditDecl> =
+        inp.decls.iter().map(|d| (d.name.as_str(), d)).collect();
+    let mut report = TrimReport {
+        status: "certified".into(),
+        status_detail: String::new(),
+        removable_duplicates: Vec::new(),
+        refused_duplicates: Vec::new(),
+        unreferenced_theorems: Vec::new(),
+        unreferenced_theorems_total: 0,
+        closure_violations: Vec::new(),
+    };
+    if !inp.corpus_whole {
+        report.status = "refused:corpus-coverage".into();
+        report.status_detail = inp.corpus_whole_detail.clone();
+    } else if !inp.rev.ambiguous.is_empty() {
+        report.status = "refused:ambiguous-names".into();
+        report.status_detail = format!("{} names held by more than one declaration", inp.rev.ambiguous.len());
+    } else if !inp.rev.complete {
+        report.status = "refused:dependency-lists-incomplete".into();
+        report.status_detail = format!(
+            "{} declarations without a complete dependency list (export with --include-proofs in environment mode)",
+            inp.rev.incomplete_names.len()
+        );
+    }
+    let certified = report.status == "certified";
+    let mut in_dup: BTreeSet<&str> = BTreeSet::new();
+    for c in inp.clusters {
+        in_dup.extend(c.members.iter().map(String::as_str));
+    }
+    for v in inp.verdicts.iter().filter(|v| v.promoted) {
+        let Some(d) = by_name.get(v.right.as_str()) else { continue };
+        let mut reasons = gate(d, inp.rev, &type_names);
+        if !certified {
+            reasons.insert(0, report.status.clone());
+        }
+        if reasons.is_empty() {
+            report.removable_duplicates.push(cert(d, inp.rev, Some((&v.left, v.row_index))));
+        } else {
+            report.refused_duplicates.push(TrimRefusal { name: d.name.clone(), reasons });
+        }
+    }
+    if certified {
+        let mut unref: Vec<&AuditDecl> = inp
+            .decls
+            .iter()
+            .filter(|d| d.kind == "theorem" && !in_dup.contains(d.name.as_str()))
+            .filter(|d| gate(d, inp.rev, &type_names).is_empty())
+            .collect();
+        unref.sort_by(|a, b| a.name.cmp(&b.name));
+        report.unreferenced_theorems_total = unref.len();
+        report.unreferenced_theorems =
+            unref.into_iter().take(inp.unreferenced_limit).map(|d| cert(d, inp.rev, None)).collect();
+    }
+    let removed: BTreeSet<&str> =
+        report.removable_duplicates.iter().map(|c| c.name.as_str()).collect();
+    report.closure_violations = trim_closure_check(inp.decls, &removed);
+    if !report.closure_violations.is_empty() {
+        report.status = "refused:closure-violation".into();
+        report.status_detail = "a remaining declaration depends on a removal candidate".into();
+        report.refused_duplicates.extend(report.removable_duplicates.drain(..).map(|c| TrimRefusal {
+            name: c.name,
+            reasons: vec!["closure-violation".into()],
+        }));
+    }
+    report
+}
+
+/// Remaining declarations whose dependency list names a removed one, or
+/// whose dependency list is unknown while something is removed.
+pub fn trim_closure_check(decls: &[AuditDecl], removed: &BTreeSet<&str>) -> Vec<String> {
+    if removed.is_empty() {
+        return Vec::new();
+    }
+    let mut out = Vec::new();
+    for d in decls.iter().filter(|d| !removed.contains(d.name.as_str())) {
+        match &d.deps {
+            None => out.push(format!("{}: dependency list unknown", d.name)),
+            Some(deps) => {
+                if let Some(x) = deps.iter().find(|x| removed.contains(x.as_str())) {
+                    out.push(format!("{} -> {x}", d.name));
+                }
+            }
+        }
+    }
+    out
+}
+
+/// Dependency hubs: declarations with the most in-corpus reverse dependents.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Hub {
+    pub name: String,
+    pub module: String,
+    pub reverse_dependents: usize,
+}
+
+pub fn hubs(decls: &[AuditDecl], rev: &RevIndex, limit: usize) -> Vec<Hub> {
+    let mut v: Vec<Hub> = decls
+        .iter()
+        .map(|d| Hub { name: d.name.clone(), module: d.module.clone(), reverse_dependents: rev.count(&d.name) })
+        .filter(|h| h.reverse_dependents > 0)
+        .collect();
+    v.sort_by(|a, b| b.reverse_dependents.cmp(&a.reverse_dependents).then_with(|| a.name.cmp(&b.name)));
+    v.truncate(limit);
+    v
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    fn decl(name: &str, kind: &str, l2a: Option<&str>, deps: &[&str], attrs: &[&str]) -> AuditDecl {
+        AuditDecl {
+            name: name.into(),
+            module: "M".into(),
+            kind: kind.into(),
+            universe_count: 0,
+            l2a: l2a.map(str::to_owned),
+            type_key: l2a.map(str::to_owned),
+            deps: Some(deps.iter().map(|s| (*s).to_owned()).collect()),
+            attrs: AttrFacts {
+                status: "queried".into(),
+                elaboration: attrs.iter().map(|s| (*s).to_owned()).collect(),
+                not_queried: vec!["user attributes".into()],
+            },
+        }
+    }
+
+    fn row(l: &str, r: &str, promoted: bool, class: &str, axioms: &[&str]) -> Value {
+        json!({"left": l, "right": r, "edge_promoted": promoted, "class": class, "axioms": axioms,
+               "left_universes": [], "right_universes": []})
+    }
+
+    #[test]
+    fn attributes_are_read_from_export_records() {
+        let r = json!({"attributes": {"status": "queried", "simp": [{"x": 1}], "instance": [],
+            "coe": [], "coe_decl": false, "ext": [], "reducibility": "semireducible",
+            "reducibility_entries": [], "not_queried": ["user"]}});
+        let a = AttrFacts::from_record(&r);
+        assert_eq!(a.elaboration, vec!["simp"]);
+        let r = json!({"attributes": {"status": "queried", "instance": [{}], "reducibility": "instance_reducible",
+            "reducibility_entries": [{}]}});
+        assert_eq!(AttrFacts::from_record(&r).elaboration, vec!["instance", "reducibility:instance_reducible"]);
+        let r = json!({"attributes": {"status": "queried", "coe_decl": true}});
+        assert_eq!(AttrFacts::from_record(&r).elaboration, vec!["coe"]);
+        assert_eq!(AttrFacts::from_record(&json!({})).status, "absent");
+    }
+
+    #[test]
+    fn simp_duplicate_is_kept_and_plain_duplicate_is_removable() {
+        let decls = vec![
+            decl("t", "theorem", Some("K"), &[], &["simp"]),
+            decl("t'", "theorem", Some("K"), &[], &[]),
+            decl("user", "theorem", None, &["t"], &[]),
+        ];
+        let rev = rev_index(&decls);
+        let clean = |_: &str| true;
+        let clusters = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
+        assert_eq!(clusters[0].representative, "t");
+        let by: BTreeMap<&str, &AuditDecl> = decls.iter().map(|d| (d.name.as_str(), d)).collect();
+        let cands = replay_candidates(&clusters, &by, 10, 10);
+        assert_eq!(cands.len(), 1);
+        let rows = vec![row("t", "t'", true, "kernel-definitional", &["propext"])];
+        let verdicts = judge_rows(&cands, Some(&rows));
+        assert!(verdicts[0].promoted);
+        let rep = trim_report(&TrimInputs {
+            decls: &decls,
+            rev: &rev,
+            clusters: &clusters,
+            verdicts: &verdicts,
+            corpus_whole: true,
+            corpus_whole_detail: String::new(),
+            unreferenced_limit: 10,
+        });
+        assert_eq!(rep.status, "certified");
+        assert_eq!(rep.removable_duplicates.len(), 1);
+        assert_eq!(rep.removable_duplicates[0].name, "t'");
+        assert_eq!(rep.removable_duplicates[0].kept_duplicate.as_deref(), Some("t"));
+        assert!(rep.closure_violations.is_empty());
+        // `user` is unreferenced and attribute-free: listed, not removable.
+        assert_eq!(rep.unreferenced_theorems_total, 1);
+    }
+
+    #[test]
+    fn simp_member_is_refused_when_it_is_the_replayed_side() {
+        let decls = vec![
+            decl("a", "theorem", Some("K"), &[], &[]),
+            decl("b", "theorem", Some("K"), &[], &["simp"]),
+        ];
+        let rev = rev_index(&decls);
+        // force `a` as representative by making `b` unclean
+        let clean = |n: &str| n == "a";
+        let clusters = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
+        assert_eq!(clusters[0].representative, "a");
+        let by: BTreeMap<&str, &AuditDecl> = decls.iter().map(|d| (d.name.as_str(), d)).collect();
+        let cands = replay_candidates(&clusters, &by, 10, 10);
+        let rows = vec![row("a", "b", true, "kernel-definitional", &[])];
+        let verdicts = judge_rows(&cands, Some(&rows));
+        let rep = trim_report(&TrimInputs {
+            decls: &decls, rev: &rev, clusters: &clusters, verdicts: &verdicts,
+            corpus_whole: true, corpus_whole_detail: String::new(), unreferenced_limit: 10,
+        });
+        assert!(rep.removable_duplicates.is_empty());
+        assert!(rep.refused_duplicates[0].reasons.iter().any(|r| r.contains("simp")));
+    }
+
+    #[test]
+    fn rows_are_judged_fail_closed() {
+        let c = vec![ReplayCandidate { cluster_key: "K".into(), left: "a".into(), right: "b".into(),
+            left_universe_count: 0, right_universe_count: 0 }];
+        assert!(!judge_rows(&c, None)[0].promoted);
+        assert!(!judge_rows(&c, Some(&[]))[0].promoted);
+        let bad_ax = [row("a", "b", true, "kernel-definitional", &["sorryAx"])];
+        assert!(judge_rows(&c, Some(&bad_ax))[0].reason.contains("sorryAx"));
+        let not_prom = [row("a", "b", false, "kernel-definitional", &[])];
+        assert!(!judge_rows(&c, Some(&not_prom))[0].promoted);
+        let wrong_class = [row("a", "b", true, "proved-logical-iff", &[])];
+        assert!(!judge_rows(&c, Some(&wrong_class))[0].promoted);
+        let swapped = [row("b", "a", true, "kernel-definitional", &[])];
+        assert!(!judge_rows(&c, Some(&swapped))[0].promoted);
+        let twice = [row("a", "b", true, "kernel-definitional", &[]), row("a", "b", true, "kernel-definitional", &[])];
+        assert!(!judge_rows(&c, Some(&twice))[0].promoted);
+        let mut no_ax = row("a", "b", true, "kernel-definitional", &[]);
+        no_ax.as_object_mut().unwrap().remove("axioms");
+        assert!(!judge_rows(&c, Some(&[no_ax]))[0].promoted);
+        let mut univ = row("a", "b", true, "kernel-definitional", &[]);
+        univ["left_universes"] = json!(["u"]);
+        assert!(!judge_rows(&c, Some(&[univ]))[0].promoted);
+        let ok = [row("a", "b", true, "exact-structural", &["Classical.choice", "Quot.sound", "propext"])];
+        assert!(judge_rows(&c, Some(&ok))[0].promoted);
+    }
+
+    #[test]
+    fn trim_refused_without_whole_corpus_or_complete_deps() {
+        let mut decls = vec![decl("a", "theorem", Some("K"), &[], &[]), decl("b", "theorem", Some("K"), &[], &[])];
+        let verdicts = vec![ReplayVerdict { left: "a".into(), right: "b".into(), promoted: true,
+            class: "kernel-definitional".into(), axioms: vec![], reason: String::new(), row_index: Some(0) }];
+        let rev = rev_index(&decls);
+        let clean = |_: &str| true;
+        let clusters = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
+        let mk = |decls: &[AuditDecl], rev: &RevIndex, whole: bool| trim_report(&TrimInputs {
+            decls, rev, clusters: &clusters, verdicts: &verdicts,
+            corpus_whole: whole, corpus_whole_detail: "caller export".into(), unreferenced_limit: 10,
+        });
+        let r = mk(&decls, &rev, false);
+        assert_eq!(r.status, "refused:corpus-coverage");
+        assert!(r.removable_duplicates.is_empty());
+        decls.push(AuditDecl { deps: None, ..decl("c", "theorem", None, &[], &[]) });
+        let rev2 = rev_index(&decls);
+        let r = mk(&decls, &rev2, true);
+        assert_eq!(r.status, "refused:dependency-lists-incomplete");
+        assert!(r.removable_duplicates.is_empty());
+        assert!(r.unreferenced_theorems.is_empty());
+    }
+
+    #[test]
+    fn generated_companions_are_never_candidates() {
+        let mut ind = decl("W", "inductive", None, &[], &[]);
+        ind.deps = Some(vec![]);
+        let inj = decl("W.mk.injEq", "theorem", None, &[], &[]);
+        let ctor = decl("W.mk", "ctor", None, &[], &[]);
+        let user = decl("W.lemma", "theorem", None, &[], &[]);
+        let names: BTreeSet<String> = ["W".to_owned(), "W.mk".to_owned()].into();
+        assert!(is_generated(&ind, &names));
+        assert!(is_generated(&ctor, &names));
+        assert!(is_generated(&inj, &names));
+        assert!(!is_generated(&user, &names));
+    }
+
+    #[test]
+    fn closure_check_finds_dependents_of_removed() {
+        let decls = vec![decl("a", "theorem", None, &[], &[]), decl("b", "theorem", None, &["a"], &[])];
+        let removed: BTreeSet<&str> = ["a"].into();
+        assert_eq!(trim_closure_check(&decls, &removed), vec!["b -> a"]);
+        let removed: BTreeSet<&str> = ["b"].into();
+        assert!(trim_closure_check(&decls, &removed).is_empty());
+    }
+}
