@@ -372,7 +372,8 @@ theorem global_nonempty_iff_compatible_family {S : I → Set V} {R : Relations S
     obtain ⟨x, hx, _⟩ := globalize_rows_in_relations E hRI rows hrows hedge
     exact ⟨x, hx⟩
 
--- A finite, executable first-match search over an explicitly enumerable list.
+-- First-match search over the finite list of assignments. `Finset.toList` picks an order by choice,
+-- so this is a specification, not executable code; `GeneralGlobalization` has the executable version.
 noncomputable def allAssignments {α : Type u} {β : Type v} [Fintype α] [DecidableEq α] [Fintype β] :
     List (α → β) :=
   (Finset.univ : Finset (α → β)).toList
