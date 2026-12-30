@@ -147,10 +147,14 @@ pub struct WitnessPath {
     pub category: String,
     /// Declaration names from the tainted declaration to the axiom's origin.
     /// When the origin is not the axiom declaration itself (the axiom lies
-    /// outside the corpus and is known from Lean's collected census, or a
-    /// cycle bound was hit), `via_collected` names the last declaration.
+    /// outside the corpus and is known from Lean's collected census),
+    /// `via_collected` names the last declaration; `truncated` marks a search
+    /// stopped by the node bound.
     pub path: Vec<String>,
     pub via_collected: Option<String>,
+    /// The bounded search stopped (`witness_max_nodes`) before an origin.
+    #[serde(default)]
+    pub truncated: bool,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -535,6 +539,7 @@ fn witness(
     q.push_back(start);
     seen.insert(start);
     let mut hit = start;
+    let mut truncated = false;
     while let Some(v) = q.pop_front() {
         let next: Vec<usize> = nodes[v].deps.iter().copied().filter(|&w| has(w)).collect();
         if next.is_empty() {
@@ -543,6 +548,7 @@ fn witness(
         }
         if seen.len() >= max_nodes {
             hit = v;
+            truncated = true;
             break;
         }
         for w in next {
@@ -565,7 +571,8 @@ fn witness(
         axiom: axiom.to_owned(),
         category: axiom_category(axiom).to_owned(),
         path: path.iter().map(|&k| inputs[k].name.clone()).collect(),
-        via_collected: (!is_axiom_node).then(|| end.name.clone()),
+        via_collected: (!is_axiom_node && !truncated).then(|| end.name.clone()),
+        truncated,
     }
 }
 
@@ -785,6 +792,9 @@ mod tests {
             rec("q", "def", &["p", "sorryAx"]),
         ];
         let r = run_census(&inputs(&rs), &opts());
+        let small = run_census(&inputs(&rs), &CensusOptions { limit: 10, witness_max_nodes: 1 });
+        assert!(find(&small, "p").unwrap().witnesses[0].truncated);
+        assert!(find(&small, "p").unwrap().witnesses[0].via_collected.is_none());
         assert_eq!(find(&r, "p").unwrap().dep_scc_size, 2);
         assert_eq!(find(&r, "p").unwrap().witnesses[0].path, vec!["p", "q", "sorryAx"]);
         assert_eq!(r.max_scc_size, 2);

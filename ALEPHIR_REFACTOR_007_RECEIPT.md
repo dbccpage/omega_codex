@@ -34,19 +34,23 @@ Labels: PROVED (formal proof), CHECKED (command run here, result shown), ARGUED 
 
 ### 2.1 Level normal form (ARGUED, CHECKED by property test)
 
-A level denotes a function from parameter assignments to naturals; `imax a b` is `0` if `b = 0`, else `max a b`. `LevelNf` is `max(c, max_i (a_i + k_i))` where each atom `a_i` is a parameter, a free named parameter, or an irreducible `imax`, all naturals. Canonical: `c` is kept only when `c > max k_i` (else `a_i + k_i >= k_i >= c` absorbs it). Rules used, each an identity on the naturals: `succ` distributes over `max`; `max` is associative, commutative, idempotent with per-atom maximum offset; `imax a 0 = 0`; `imax a b = max a b` when `b >= 1` everywhere; `imax 0 b = b`; `imax t t = t`; `imax a (max x y) = max (imax a x) (imax a y)`; `imax a (imax x y) = max (imax a y) (imax x y)`. So the normal form denotes the same function as the input.
+A level denotes a function from parameter assignments to naturals; `imax a b` is `0` if `b = 0`, else `max a b`. `LevelNf` is `max(c, max_i (a_i + k_i))` where each atom `a_i` is a parameter, a free named parameter, or an irreducible `imax`, all naturals. Canonical: `c` is kept only when `c > max k_i` (else `a_i + k_i >= k_i >= c` absorbs it). Rules used, each an identity on the naturals: `succ` distributes over `max`; `max` is associative, commutative, idempotent with per-atom maximum offset; `imax a 0 = 0`; `imax a b = max a b` when `b >= 1` everywhere; `imax 0 b = b`; `imax b b = b`; any other `imax` stays one atom (its arguments normalized). So the normal form denotes the same function as the input.
+
+Kernel agreement (CHECKED): semantic equality is not enough, because L2a claims equality *as Lean sees it*. The first version also distributed `imax` over `max` and over a nested `imax` in its second argument (valid on the naturals). Lean 4.35 rejects both (`(Sort (imax u (max v w)) → Prop) = (Sort (max (imax u v) (imax u w)) → Prop) := rfl` is a type mismatch), so those two rules were removed. `tests/test_phase07_level_kernel_agreement.py` now checks every L2a level merge against Lean: 1,508 levels (random, depth 4, `imax` included, plus hand cases) are clustered by `aleph-ir normal-forms`, and Lean must accept `rfl` for each non-trivial pair of every cluster in one file. Mutation check: run against the first version it fails (Lean rejects 1 of 1,046 pairs); against this version it passes.
 
 Completeness: for `imax`-free levels, two canonical forms that differ give different values at some assignment with values `<= max offset + 1` (if the parameter sets differ, raise the missing parameter; if offsets differ, raise that parameter; if only constants differ, set all to 0). With `imax` atoms the form is sound but not complete (atoms are treated as independent naturals).
 
 ### 2.2 L2a keys (ARGUED)
 
-If two declaration types have equal L2a keys, then after the universe renamings σa, σb applied by relabelling, their trees are identical: same de Bruijn structure, binder info, literals, structurally equal constant and projection names, and level-equivalent universe instantiations (2.1, applied pointwise). Relabelling is a bijection on parameter positions and normalization preserves level semantics, so `A[σa]` and `B[σb]` differ only by level-equivalent universe terms, which Lean's kernel identifies (`Level` equivalence by normalization in definitional equality). Hence: equal L2a keys imply the two statements are equal up to a universe-parameter bijection and level algebra. Each relabelling iterate is itself such a renaming, so the claim holds whether or not the bounded fixed-point iteration settles.
+If two declaration types have equal L2a keys, then after the universe renamings σa, σb applied by relabelling, their trees are identical: same de Bruijn structure, binder info, literals, structurally equal constant and projection names, and level-equivalent universe instantiations (2.1, applied pointwise). Relabelling is a bijection on parameter positions and normalization preserves level semantics, so `A[σa]` and `B[σb]` differ only by level-equivalent universe terms, which Lean's level-equivalence check identifies (checked for the level rules by the kernel-agreement test above; arguments elsewhere in the tree are identical). Hence: equal L2a keys imply the two statements are equal up to a universe-parameter bijection and level algebra. Each relabelling iterate is itself such a renaming, so the claim holds whether or not the bounded fixed-point iteration settles.
 
 Not claimed: distinct keys mean distinct statements (no beta, eta, zeta, delta, binder-permutation, or complete `imax` reasoning); equal statements mean interchangeable declarations (bodies, kinds and attributes are not compared); any Lean replay. Refused (no key, counted by code): free variables, metavariables, level metavariables (`["invalid"]`), universe indices outside `level_params`, unknown node shapes, trees deeper than 2048.
 
 ### 2.3 Axiom census (ARGUED, CHECKED against a naive closure)
 
 Per declaration: direct dependencies are export-ir-v2 `deps_direct` (type, value and recursor-rule constants) plus, for an inductive, `extra.ctors`, because Lean's `collectAxioms` follows constructors (`Lean/Util/CollectAxioms.lean`, 4.35). Recursor rules are followed although `collectAxioms` does not: a superset, which can only add a reported axiom. The dependency list is treated as incomplete for v1 records, `deps_value_status` other than `complete`/`not-applicable`, public stubs (`kind_status = public-stub-unresolved`, never read as axioms), and inductives without `extra.ctors`. The graph is condensed by an iterative Tarjan SCC pass, sinks first; each SCC gets the union of its members' own axioms, Lean-collected sets (`transitive_status = collected` only) and its external dependencies' sets.
+
+Term: the corpus is one Lean environment, so a name identifies one declaration (two active records with one name are `ambiguous` and their dependents `incomplete`). Mixing exports of unrelated projects that reuse names breaks this term.
 
 Rules that keep false negatives at zero: a declaration is `standard-only` only if its closure is complete (every dependency known, unique in the corpus, and itself complete) or Lean's collected set covers it; otherwise `incomplete`. Any non-standard axiom found is reported whether or not the closure is complete. A collected set that disagrees with a complete closure is listed in `disagreements` (both sets kept). Safety: `unsafe` reachable through dependencies, `partial` reported separately; `safe` only with a complete closure. Axiom identity is the full name; standard = `propext`, `Quot.sound`, `Classical.choice`. Categories are labels only: `sorryAx` → sorry, `Lean.ofReduceBool`/`Lean.ofReduceNat` and Lean 4.35's per-use `<decl>._native.native_decide.ax_*` axioms → native-decide, `Lean.trustCompiler` → trust-compiler, other → custom. Each flagged declaration carries a witness: the shortest dependency path, through tainted declarations only, to an origin of the axiom (the axiom itself, or the deepest corpus declaration whose collected set or out-of-corpus dependency carries it, named in `via_collected`).
 
@@ -66,6 +70,8 @@ Rules that keep false negatives at zero: a declaration is `standard-only` only i
 | `axiom_census::matches_naive_closure_on_random_graphs` | 200 random graphs (3-27 declarations, cycles allowed, 5 axioms): non-standard set equals a naive DFS closure for every declaration; every witness starts at the declaration and ends at the axiom |
 | `axiom_census::incomplete_never_reported_clean`, `stub_is_not_an_axiom_and_not_clean`, `collected_census_covers_missing_deps_and_disagreement_is_reported`, `unsafe_and_ambiguous`, `inductive_reaches_axioms_through_constructors`, `mutual_cycle_shares_taint` | as named |
 | `normal_forms_op::swapped_universe_theorems_cluster_at_l2a_not_at_type_key`, `census_from_jsonl_and_malformed_line_fails_closed` | end-to-end over JSONL; a malformed line is an error, not a skip |
+| `r12_phase07_normalization` (4 tests, CLI) | over the frozen live exports in `src/alephir/tests/fixtures/phase07/` (`P07Taint.lean`, environment and scan mode): 12 non-standard / 10 standard-only, 5-hop witnesses, scan mode never `standard-only`, `{a,b,c}` cluster with 3 type keys, `d` and `fstT`/`sndT` apart, and the DB source (after `aleph-ir ingest`) agrees with the JSONL source |
+| `test_phase07_level_kernel_agreement.py` (Python, Lean) | every L2a level merge is accepted by Lean 4.35 `rfl` (above) |
 | `expr::coercion_depth_and_coercion_stripped_collapse_group_addgroup_leads` (amended) | proj chain kept; value projections and coercions distinct |
 
 ## 4. Live runs (CHECKED)
@@ -79,14 +85,33 @@ Native exporter, environment mode, `--include-proofs`, Lean 4.35:
    * `normal-forms`: L2a cluster `{a, b, c}` with 3 distinct exact `type_key`s (universe swap and `max` order); `d` separate; `fstT : p.1 = p.1` and `sndT : p.2 = p.2` separate; `fstOf`/`sndOf` cluster because both have type `Nat × Nat → Nat` (statement clustering is by type only).
    * Finding: in Lean 4.35 `native_decide` no longer cites `Lean.ofReduceBool`; it adds an auxiliary axiom `n1._native.native_decide.ax_1_1`. It is flagged as non-standard either way; the category label now recognises it.
 
-## 5. Test results (CHECKED)
+## 5. Adversarial self-review (CHECKED where stated)
+
+Assumed every claim wrong and looked for a counterexample.
+
+| Id | Counterclaim tried | Result | Action |
+|---|---|---|---|
+| R1 | "L2a merges only what Lean identifies" | REFUTED for the first version: Lean does not identify `imax` distribution over `max`/`imax` | rules removed; kernel-agreement test added and mutation-checked (§2.1) |
+| R2 | "Name equality is safe": `ir_name_str` maps `a."1"` and `a.1`, `a.«b.c»` and `a.b.c` to one string | REFUTED for display strings | L2a uses the injective `name_key`; test `names_are_compared_structurally` |
+| R3 | "A sorry behind an inductive is found": Lean's `collectAxioms` follows constructors, `deps_direct` of an inductive does not list them | REFUTED for the first version | constructors from `extra.ctors` added; an inductive without them is `incomplete`; test `inductive_reaches_axioms_through_constructors` |
+| R4 | "native_decide shows up as `Lean.ofReduceBool`" | REFUTED on Lean 4.35 (live run): it adds `<decl>._native.native_decide.ax_1_1` | flagged as non-standard either way; category label recognises it |
+| R5 | "Both passes of `normal-forms` see the same corpus" | REFUTED for the first version: each pass opened its own DB snapshot; JSONL files could change between passes | one store and one read snapshot for all passes; JSONL files are SHA-256'd per pass and a change is `input-changed-during-read` |
+| R6 | "The witness ends at the axiom" | first version stopped at the first declaration whose collected census named the axiom (`top → h4`) | the witness now walks tainted declarations to the origin (`top → h4 → h3 → h2 → h1`); a search cut by the node bound says `truncated` instead of naming a `via_collected` declaration |
+| R7 | "Scan-mode exports can be reported clean" | not found: on the live scan export 0 declarations are `standard-only` | fixture test |
+| R8 | "DB and JSONL sources differ" | not found: same counts and clusters | fixture test |
+| R9 | "`imax` atoms blow up" | not found after R1: no distribution, so normalization is linear in the level size; recursion bounded by depth 2048 | none |
+| R10 | "A negative `universe_count` in a DB row is silently zero" | the first version mapped it to 0 | now a `malformed-record` error |
+| R11 | L2b instance matching uses display strings | instance names printed with `«»` escapes do not match the unescaped tree name, so such instances are not collapsed: the lead is narrower, never wider; L2a is not affected | documented |
+| R12 | Recursor rules are followed although `collectAxioms` does not | superset: can only add a reported axiom or a disagreement, never hide one | documented (§2.3) |
+
+## 6. Test results (CHECKED)
 
 | Command | Result |
 |---|---|
-| `cargo test -j 2` (src/alephir, debug) | 173 passed, 0 failed (lib 96, was 74: +22 normalize/census/op tests; distinctions_parity 2, m1 3, r10 25, r11 4, r2 5, r4 4, r6 11, r7 11, r8 2, r9 10) |
-| `python3 -m unittest discover -s tests -t .` (Lean 4.35 on `PATH`, Lake executables and `Aleph.«0.0.0.0.{0..3}.*»` built) | 776 run (249 s), OK: 0 failures, 0 errors, skipped 5, expected failures 1 (same skips and expected failure as Phase 06) |
+| `cargo test -j 2` (src/alephir, debug), after the adversarial review | 177 passed, 0 failed (lib 96, was 74: +22 normalize/census/op tests; new r12 4; distinctions_parity 2, m1 3, r10 25, r11 4, r2 5, r4 4, r6 11, r7 11, r8 2, r9 10) |
+| `python3 -m unittest discover -s tests -t .` (Lean 4.35 on `PATH`, Lake executables and `Aleph.«0.0.0.0.{0..3}.*»` built), after the review | 777 run (261 s; +1 kernel-agreement test), OK: 0 failures, 0 errors, skipped 5, expected failures 1 (same skips and expected failure as Phase 06) |
 
-## 6. Not done (OPEN)
+## 7. Not done (OPEN)
 
 - `head_constant` (`declaration.head_constant`) still returns `None` for `pi`-quantified types: it is the Python-parity legacy key and its column semantics are kept; `conclusion_head` (pi-peeled) is the structural feature, as before.
 - L2a/L2b keys and census results are computed on demand by the two commands, not stored (no schema change). Existing databases keep v1 `coercion_stripped_key` values until re-ingested (`coercion-stripped-v2` keys never coincide with them) and name-tier `basis_hint` values until re-ingested.
