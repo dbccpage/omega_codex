@@ -1,6 +1,6 @@
 # AlephIR release audit · Phases 07–10
 
-> **2026-12-30 follow-up:** the final acceptance review of repair PR 1876 against this audit is in [acceptance-1876.md](acceptance-1876.md) (evidence: `acceptance-1876-evidence.zip`). F1–F9 close on the original witnesses; one P0 (F10, verifier response not bound to its request) remains open with a small named correction.
+> **2026-12-30 follow-up:** the final acceptance review of repair PR 1876 against this audit is in [acceptance-1876.md](acceptance-1876.md) (evidence: `acceptance-1876-evidence.zip`). F1–F9 close on the original witnesses; the one P0 it left (F10, verifier response not bound to its request) was then repaired in the same PR. The table and findings below describe the code before that repair.
 
 | Intended use | Decision | Release terms |
 |---|---|---|
