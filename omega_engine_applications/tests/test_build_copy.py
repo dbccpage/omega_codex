@@ -15,7 +15,7 @@ from unittest.mock import patch
 from omega_engine_applications.omega_codex_apps.codex_papers.controllers.codex_cli import main
 from omega_engine_applications.omega_codex_apps.codex_papers.domain.rules.ports import PaperRulesUnavailableError
 
-RELEASE_TOOL = Path(__file__).resolve().parents[1] / "kits/paper_template/tools/rebuild_release.py"
+RELEASE_TOOL = Path(__file__).resolve().parents[1] / "omega_codex_apps/codex_papers/kits/paper_template/tools/rebuild_release.py"
 RUN = "omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_edition.rebuild._run"
 REBUILD = "omega_engine_applications.omega_codex_apps.codex_papers.use_cases.paper_edition.build_copy.rebuild_package"
 
