@@ -166,41 +166,25 @@ impl LevelNf {
     }
 
     /// `imax a b` = 0 when `b` = 0, else `max a b`.
+    ///
+    /// Only the reductions Lean's own level normalizer makes are applied
+    /// (`imax a 0 = 0`, `imax a b = max a b` for `b >= 1`, `imax 0 b = b`,
+    /// `imax b b = b`); anything else stays one `imax` atom. Distributing over
+    /// `max` in the second argument is valid on the naturals but Lean 4.35
+    /// does not identify the results (checked: `imax u (max v w)` vs
+    /// `max (imax u v) (imax u w)` is a type mismatch), so L2a must not merge
+    /// them.
     fn imax(a: Self, b: Self) -> Self {
         if b.is_zero() {
             return Self::zero();
         }
         if b.never_zero() || a.is_zero() {
-            // imax a b = max a b when b >= 1; imax 0 b = b.
             return a.max(b);
         }
-        // Here b = max of atoms with offset 0 (constant 0). Distribute:
-        // imax a (max x y) = max (imax a x) (imax a y).
-        let mut out = Self::zero();
-        for (atom, _) in b.terms {
-            out = out.max(Self::imax_atom(a.clone(), atom));
+        if a == b {
+            return b;
         }
-        out
-    }
-
-    fn imax_atom(a: Self, t: Atom) -> Self {
-        match t {
-            // imax a (imax x y) = max (imax a y) (imax x y).
-            Atom::IMax(x, y) => {
-                let left = Self::imax(a, (*y).clone());
-                let right = Self::imax(*x, *y);
-                left.max(right)
-            }
-            other => {
-                let t_nf = Self::atom(other.clone());
-                if a == t_nf {
-                    // imax t t = t.
-                    t_nf
-                } else {
-                    Self::atom(Atom::IMax(Box::new(a), Box::new(t_nf)))
-                }
-            }
-        }
+        Self::atom(Atom::IMax(Box::new(a), Box::new(b)))
     }
 
     fn to_json(&self) -> Value {
@@ -690,6 +674,12 @@ mod tests {
         assert_ne!(nl(u(0)), nl(u(1)));
         assert_ne!(nl(imx(u(0), u(1))), nl(mx(u(0), u(1))));
         assert_ne!(nl(s(u(0))), nl(u(0)));
+        // Lean 4.35 does not identify these, so neither does L2a.
+        assert_ne!(nl(imx(u(0), mx(u(1), u(2)))), nl(mx(imx(u(0), u(1)), imx(u(0), u(2)))));
+        assert_ne!(nl(imx(u(0), imx(u(1), u(2)))), nl(mx(imx(u(0), u(2)), imx(u(1), u(2)))));
+        // ... but AC inside an imax atom is identified (Lean agrees).
+        assert_eq!(nl(imx(mx(u(0), u(1)), u(2))), nl(imx(mx(u(1), u(0)), u(2))));
+        assert_eq!(nl(imx(u(0), imx(u(1), s(u(2))))), nl(mx(mx(u(0), u(1)), s(u(2)))));
     }
 
     #[test]

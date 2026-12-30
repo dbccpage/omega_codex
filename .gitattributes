@@ -2619,4 +2619,5 @@ fm/lean/SmallMatrixFixtures.lean text eol=lf
 omega_engine/alephir/a4/*.json text eol=lf
 omega_engine/alephir/a4/*.md text eol=lf
 omega_engine/alephir/tests/fixtures/** text eol=lf
+src/alephir/tests/fixtures/phase07/** text eol=lf
 omega_engine/alephir/tests/*.lean text eol=lf

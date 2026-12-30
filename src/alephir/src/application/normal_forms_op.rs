@@ -8,6 +8,7 @@ use std::path::{Path, PathBuf};
 
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
+use sha2::{Digest, Sha256};
 
 use crate::domain::axiom_census::{run_census, CensusInput, CensusOptions, CensusReport};
 use crate::domain::expr::{conclusion_head, peel_pi};
@@ -50,10 +51,12 @@ impl From<EngineError> for Stop {
     }
 }
 
-fn visit<F>(source: &CorpusSource, mut f: F) -> Result<(), Stop>
-where
-    F: FnMut(SourceRecord) -> Result<(), EngineError>,
-{
+type Pass<'a> = &'a mut dyn FnMut(SourceRecord) -> Result<(), EngineError>;
+
+/// Run every pass over the same corpus: for a database inside one read
+/// snapshot; for JSONL files, each pass re-reads the files and the SHA-256 of
+/// each file must be the same in every pass (else `input-changed-during-read`).
+fn visit(source: &CorpusSource, passes: &mut [Pass<'_>]) -> Result<(), Stop> {
     match source {
         CorpusSource::Db(path) => {
             let store = CorpusStore::open_readonly(path)?;
@@ -63,20 +66,31 @@ where
                 Err(RefusalOrError::Err(e)) => return Err(Stop::Err(e)),
             }
             let _snapshot = store.begin_read()?;
-            store.for_each_active_record(|r| {
-                f(SourceRecord {
-                    decl_id: Some(r.decl_id),
-                    module: r.module,
-                    name: r.name,
-                    kind: r.kind,
-                    universe_count: u64::try_from(r.universe_count).unwrap_or(0),
-                    record: r.record,
-                })
-            })?;
+            for f in passes.iter_mut() {
+                store.for_each_active_record(|r| {
+                    let universe_count = u64::try_from(r.universe_count).map_err(|_| {
+                        EngineError::new(
+                            "malformed-record",
+                            format!("declaration {}: negative universe_count", r.decl_id),
+                        )
+                    })?;
+                    f(SourceRecord {
+                        decl_id: Some(r.decl_id),
+                        module: r.module,
+                        name: r.name,
+                        kind: r.kind,
+                        universe_count,
+                        record: r.record,
+                    })
+                })?;
+            }
             Ok(())
         }
         CorpusSource::Jsonl(files) => {
-            for file in files {
+            let mut digests: Vec<String> = Vec::new();
+            for (pass_ix, f) in passes.iter_mut().enumerate() {
+            for (file_ix, file) in files.iter().enumerate() {
+                let mut hasher = Sha256::new();
                 let fh = std::fs::File::open(file).map_err(|e| {
                     EngineError::new("io", format!("{}: {e}", file.display()))
                 })?;
@@ -97,6 +111,8 @@ where
                         }
                         LineRead::Line(()) => {}
                     }
+                    hasher.update(&buf);
+                    hasher.update(b"\n");
                     let text = std::str::from_utf8(&buf).map_err(|_| {
                         EngineError::new("malformed-record", format!("{}:{line_no}: not UTF-8", file.display()))
                     })?;
@@ -125,6 +141,16 @@ where
                         record: record.clone(),
                     })?;
                 }
+                let digest = format!("{:x}", hasher.finalize());
+                if pass_ix == 0 {
+                    digests.push(digest);
+                } else if digests[file_ix] != digest {
+                    return Err(Stop::Err(EngineError::new(
+                        "input-changed-during-read",
+                        format!("{} changed between passes", file.display()),
+                    )));
+                }
+            }
             }
             Ok(())
         }
@@ -225,17 +251,18 @@ pub fn normal_forms(source: &CorpusSource, opts: &NormalFormsOptions) -> EngineR
 
 fn normal_forms_inner(source: &CorpusSource, opts: &NormalFormsOptions) -> Result<NormalFormsReport, Stop> {
     // pass 1: class evidence from queried @[instance] records
-    let mut ev = ClassEvidence::default();
-    visit(source, |r| {
-        ev.observe(&r.record);
+    let ev = std::cell::RefCell::new(ClassEvidence::default());
+    let mut pass1 = |r: SourceRecord| {
+        ev.borrow_mut().observe(&r.record);
         Ok(())
-    })?;
+    };
     // pass 2: keys
     let mut rows: Vec<Row> = Vec::new();
     let mut declarations = 0usize;
     let mut refusal_counts: BTreeMap<String, usize> = BTreeMap::new();
     let mut refusal_sample = Vec::new();
-    visit(source, |r| {
+    let mut pass2 = |r: SourceRecord| {
+        let ev = ev.borrow();
         declarations += 1;
         let mut refuse = |code: &str, detail: String| {
             *refusal_counts.entry(code.to_owned()).or_default() += 1;
@@ -273,7 +300,9 @@ fn normal_forms_inner(source: &CorpusSource, opts: &NormalFormsOptions) -> Resul
             tkey,
         });
         Ok(())
-    })?;
+    };
+    visit(source, &mut [&mut pass1, &mut pass2])?;
+    let ev = ev.into_inner();
     let refused = refusal_counts.values().sum();
 
     let mut by_a: BTreeMap<&str, Vec<usize>> = BTreeMap::new();
@@ -357,13 +386,14 @@ pub fn axiom_census(source: &CorpusSource, opts: &CensusOptions) -> EngineResult
 
 fn axiom_census_inner(source: &CorpusSource, opts: &CensusOptions) -> Result<CensusReport, Stop> {
     let mut inputs = Vec::new();
-    visit(source, |r| {
+    let mut pass = |r: SourceRecord| {
         let input = CensusInput::from_record(&r.record, &r.module).ok_or_else(|| {
             EngineError::new("malformed-record", format!("{}: record has no name", r.name))
         })?;
         inputs.push(input);
         Ok(())
-    })?;
+    };
+    visit(source, &mut [&mut pass])?;
     Ok(run_census(&inputs, opts))
 }
 
