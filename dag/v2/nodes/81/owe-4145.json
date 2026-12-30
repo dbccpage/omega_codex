@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16746. Recovered claim (low value): kinduction_codebase_bounded_unrolling_and_invariant_strengthening_audit: Bounded-depth k-induction unrolling vs. inductive invariant strengthening in a 3-module codebase (`pricing_ind`, `tax_ind`, `settlement_ind`): 1. Symbolic carrier-completion & bounded-depth k <= 3 escape law: - For any integer Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4233. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.kinduction_codebase_bounded_unrolling_and_invariant_strengthening_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "1796d424865fdfd614efb7638eb71a376359cd013deff723da0503fdf465e497",
+  "statement": "Discharged by DER-16746. Recovered claim (low value): kinduction_codebase_bounded_unrolling_and_invariant_strengthening_audit: Bounded-depth k-induction unrolling vs. inductive invariant strengthening in a 3-module codebase (`pricing_ind`, `tax_ind`, `settlement_ind`): 1. Symbolic carrier-completion & bounded-depth k <= 3 escape law: - For any integer Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4233. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.kinduction_codebase_bounded_unrolling_and_invariant_strengthening_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f9e53b835dc544b8f73ead76f13144043f7ed9d7bff52e869438eda372722115",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

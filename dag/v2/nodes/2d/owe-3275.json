@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16387. Recovered claim (medium value): centered_gram_kernel_nullspace_obstruction: Formalizes the LGGR VI Gram Kernel Identity, Hidden Nullspace Blindspot, and Sign-Cube Adjoint Probe Recovery: 1. (Gram Kernel Identity & Nullspace Blindspot): For `Q0(x1, x2) = x1` and `H0(x1, x2) = Q0^T Q0 (x1, x2) = (x1, 0)`, `H0(x1, x2) = (0, 0) ↔ Q0(x Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L690. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.centered_gram_kernel_nullspace_obstruction) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "f0ec50e8651ca93737ff5db1431ed586878e6a58c9b577c07b52ad3956bef553",
+  "statement": "Discharged by DER-16387. Recovered claim (medium value): centered_gram_kernel_nullspace_obstruction: Formalizes the LGGR VI Gram Kernel Identity, Hidden Nullspace Blindspot, and Sign-Cube Adjoint Probe Recovery: 1. (Gram Kernel Identity & Nullspace Blindspot): For `Q0(x1, x2) = x1` and `H0(x1, x2) = Q0^T Q0 (x1, x2) = (x1, 0)`, `H0(x1, x2) = (0, 0) ↔ Q0(x Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L690. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.centered_gram_kernel_nullspace_obstruction) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "185255e73dd1fbe0cfec230d9592ad8ee72633a67bc555d2a1ce261519c941c8",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

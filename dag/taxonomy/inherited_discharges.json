@@ -233,7 +233,7 @@
   {
     "dag_id": "OWE-4357",
     "source_id": "DER-24357",
-    "statement_sha256": "cf4b29faccf971c5c9e8d7e5b154fd1e99b535b47a897df293cedf4473e7c9e8",
+    "statement_sha256": "42c78a4d20c4da61e1bd6a22eff7e17e5d9401a3ee7dca03f3b08843f8005a61",
     "source_statement_sha256": "515a5a347e82d9196f400a637ffb116704dc3639eba69fa0f308dafb9f5d0945",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
@@ -254,7 +254,7 @@
   {
     "dag_id": "OWE-4360",
     "source_id": "DER-24360",
-    "statement_sha256": "ff71f629027677fe5f4e502256ac36c091945f791512c4099a314d65cb9a041f",
+    "statement_sha256": "a89b1a1bb34e2079c68cb291a0415842e678aced0f708a7ad8efd7938eb48a65",
     "source_statement_sha256": "daee3af4bd6bf7003240f4a12385e629daea7597708fe492886a06bb4ab4562e",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
@@ -338,14 +338,14 @@
   {
     "dag_id": "OWE-4383",
     "source_id": "DER-24383",
-    "statement_sha256": "959edaecc36bccd2db1d5fd26b7658f73e2d3df61a45805fbc0b27b519d467d4",
+    "statement_sha256": "b530e2e538b5ad3a6df746ef0d84f18c90582e21c6aa2be258e72984d2b79d48",
     "source_statement_sha256": "447b95f8644173fd78bf6feea48a1afff1bf3adc471b0fb3b94d14a7211b3120",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
   {
     "dag_id": "OWE-4384",
     "source_id": "DER-24384",
-    "statement_sha256": "92ed67b7e54ef5459b1b14c63b0502e831218d353b817039748e5215209befb6",
+    "statement_sha256": "6da90454b33565a4bbf5a364b61d51cda4806b0d2e7e08d6bde325b99ebfb87b",
     "source_statement_sha256": "2319c4b4fbb4f8dc8551cb19c9a61ee5c282ac010c643c99ef8320f60ce9c0d2",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
@@ -1220,42 +1220,42 @@
   {
     "dag_id": "OWE-4551",
     "source_id": "DER-24551",
-    "statement_sha256": "b9bfedad91387e47b5f2fc189c8eb76c6e7babe36335e11fea0c8d505cd3a8bf",
+    "statement_sha256": "e07ea22c0b539f31f7eed0ca90bee37b582f42f9b8fb78e5611818f0bcafb417",
     "source_statement_sha256": "98d956e16783996142e1f34cd3e31d76d085a22b4a9642d4a0839801610d135f",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
   {
     "dag_id": "OWE-4552",
     "source_id": "DER-24552",
-    "statement_sha256": "890395a6d0ab85e04018c39db92a2c5686267120eaf306cc57983a0b79f7b681",
+    "statement_sha256": "d1bde844257bcf75f1b4989196a8fc2a555704b76a2e1bc47dc2774b40459eda",
     "source_statement_sha256": "f595afc9e4ff81c8400ea27bc91089e6ef95d2d2ab2f4c5c3813ab419b77da1c",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
   {
     "dag_id": "OWE-4553",
     "source_id": "DER-24553",
-    "statement_sha256": "3785840a80451eb0ba71e58f38a7c6bd6eb1febd40ac4d34e60ba86701c9320b",
+    "statement_sha256": "e8a5412ae5bc6badcfcaafc48f66d39c374fffd0e1f9c4b50ed3d2ce085111b7",
     "source_statement_sha256": "e8b13e07ec57eaac1e41448d090aa74d06ba18b406df77fb2f7e568ed6a3904a",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
   {
     "dag_id": "OWE-4554",
     "source_id": "DER-24554",
-    "statement_sha256": "5a25fb632a4157e45830d55ce182a51f6da4d7556ec59d36b286b800b1aab265",
+    "statement_sha256": "b31d1e7c39e64d5ab62aa25c16cc373f814728a3ba7c99665d08b26d190d2869",
     "source_statement_sha256": "bd9590f752560c38685b3b132553968c72a0a81546ba8c9e7a33241f48d8ce83",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
   {
     "dag_id": "OWE-4555",
     "source_id": "DER-24555",
-    "statement_sha256": "777c92107faee2e62305f4bcd964b1ea7a1ea8f2c20ac9a96831e3dd3fe9994f",
+    "statement_sha256": "2e0aaebbda2f85879e406e191360e1b3f6b685708f09089c82e1620e1ce8d1a0",
     "source_statement_sha256": "58a613028e4eb19a5f798a62e765b1cf2df7933aa6cf89a2f1e418ebc826b5ab",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
   {
     "dag_id": "OWE-4556",
     "source_id": "DER-24556",
-    "statement_sha256": "e39275fd2686d4d1bc6d03322d1065dd4e6ea4433e8e5d821cfdec4d5d833592",
+    "statement_sha256": "a4b18d39e7b43a93ebe9e02dc6605ee0ab25f89cfddee2301c6b3b98ab964eaa",
     "source_statement_sha256": "9d2380b7caf1586c611913a1ebe69ff42f303552bd113788d1d6a3cec309e5ad",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
@@ -1276,7 +1276,7 @@
   {
     "dag_id": "OWE-4559",
     "source_id": "DER-24559",
-    "statement_sha256": "8f1b6e6448100c31795769a7c9a2ac8bcf18d499f7f598f997c5848bc559d905",
+    "statement_sha256": "fa0ee918b3e28d49afad504a5e31d60f3567c11adfeb8cebb0587ea7b9909660",
     "source_statement_sha256": "5d00a97113a86d6da99f44ee0788326d92118bc8814eb3032920c4b064f8e4cb",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
@@ -1325,14 +1325,14 @@
   {
     "dag_id": "OWE-4566",
     "source_id": "DER-24566",
-    "statement_sha256": "6694e4f591b2e54bbac35b2e0b5de1ccae51d09cc5815e0011ae882ce1db4beb",
+    "statement_sha256": "b573540bcf1a6e5811ee71c60eb52f99205a340b84de882b4767cac6337fe573",
     "source_statement_sha256": "a72bae3bfe2f182e6c547166d8c3d0731a577de0790ac763eb1a78e5dee43a94",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },
   {
     "dag_id": "OWE-4567",
     "source_id": "DER-24567",
-    "statement_sha256": "565f8f6d20b994bd113c7563ad1c114cd74b254a130e2982f05f72304afaa105",
+    "statement_sha256": "d9b1e09e4785610723b82d1ed81d39871f68eefbb45a7f61322338978d8540c0",
     "source_statement_sha256": "e54d5517c5e46689400b610e8b3ab2d0881e27d43c02c86ad26e4852e8e9db43",
     "edge_note_sha256": "2ed6fd421ac3000f159897fad99f37a995d8f301181a54e145ddc85f58193269"
   },

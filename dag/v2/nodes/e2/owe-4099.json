@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16700. Recovered claim (low value): governed_policy_relaxation_handoff_restores_pareto_vs_self_relaxation: Formalizes Governed Policy-Relaxation Handoffs vs. Unauthorized Worker Self-Relaxation: 1. (Empty Intersection Under Initial Policy P_0 vs. Unique Pareto Restoration Under Relaxed Policy P_1): Under initial policy P_0 with ℓ¹ rep Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1714. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.governed_policy_relaxation_handoff_restores_pareto_vs_self_relaxation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "e497ecad3c7ed408939058ed39f1b1c0fa20c8a38f73b247d78fc9ba10050454",
+  "statement": "Discharged by DER-16700. Recovered claim (low value): governed_policy_relaxation_handoff_restores_pareto_vs_self_relaxation: Formalizes Governed Policy-Relaxation Handoffs vs. Unauthorized Worker Self-Relaxation: 1. (Empty Intersection Under Initial Policy P_0 vs. Unique Pareto Restoration Under Relaxed Policy P_1): Under initial policy P_0 with ℓ¹ rep Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1714. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.governed_policy_relaxation_handoff_restores_pareto_vs_self_relaxation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "12b8c786c924ad9ab45b1d81cc6646e670be41a5b4cfebb536cf05c354ed3581",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

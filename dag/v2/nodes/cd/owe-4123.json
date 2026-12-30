@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16724. Recovered claim (low value): cptp_state_blindspot_vs_operator_residual_and_completion: State-dependent CPTP trace preservation vs. operator-level residual and Kraus completion audit: 1. general diagonal state-blindspot vs. Kraus completion laws on d = 2: - For incomplete Kraus family E_inc = {K_0} with K_0 = diag(1, 0) and re Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3017. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.cptp_state_blindspot_vs_operator_residual_and_completion) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "fb21c9448d218d5682c8f9a3b726079318a454cd515d1748eaf3b5fd6264810a",
+  "statement": "Discharged by DER-16724. Recovered claim (low value): cptp_state_blindspot_vs_operator_residual_and_completion: State-dependent CPTP trace preservation vs. operator-level residual and Kraus completion audit: 1. general diagonal state-blindspot vs. Kraus completion laws on d = 2: - For incomplete Kraus family E_inc = {K_0} with K_0 = diag(1, 0) and re Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3017. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.cptp_state_blindspot_vs_operator_residual_and_completion) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e8aa43df8304977ccc0a518d5ebec54466cb03eb3bf8f8ea33c073c722933d8d",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

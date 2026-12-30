@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16740. Recovered claim (low value): coalitional_codebase_synergistic_fault_masking_and_shapley_audit: Synergistic fault masking and coalitional Shapley attribution in a 3-module codebase (`pricing_coalition`, `tax_coalition`, `settlement_coalition`): 1. Symbolic leave-one-out masking vs. 2-times-scaled Shapley efficiency and dummy-pla Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3867. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.coalitional_codebase_synergistic_fault_masking_and_shapley_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "a27b3f53f2ab0013df1c7a9a81da8d684f7eb7b82b1c621f6d3cf628d3fd887a",
+  "statement": "Discharged by DER-16740. Recovered claim (low value): coalitional_codebase_synergistic_fault_masking_and_shapley_audit: Synergistic fault masking and coalitional Shapley attribution in a 3-module codebase (`pricing_coalition`, `tax_coalition`, `settlement_coalition`): 1. Symbolic leave-one-out masking vs. 2-times-scaled Shapley efficiency and dummy-pla Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3867. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.coalitional_codebase_synergistic_fault_masking_and_shapley_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6d6f81465a52f46f0f9ec253b2a686c463d68571590287da221c277d314c0878",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

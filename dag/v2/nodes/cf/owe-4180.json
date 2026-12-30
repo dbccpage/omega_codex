@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16781. Recovered claim (low value): product_retraction_codebase_non_injective_projection_and_section_lift_audit: Whenever `prod_res + 2 * collapsed_deficit ≥ 4`, the net settlement payout `873 - (prod_res + 2 * collap Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6421. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.product_retraction_codebase_non_injective_projection_and_section_lift_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "b70c03b63e2f1d5f89615b4f3486a4ba744010e77f777a83d44e5cb14038bc6c",
+  "statement": "Discharged by DER-16781. Recovered claim (low value): product_retraction_codebase_non_injective_projection_and_section_lift_audit: Whenever `prod_res + 2 * collapsed_deficit ≥ 4`, the net settlement payout `873 - (prod_res + 2 * collap Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6421. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.product_retraction_codebase_non_injective_projection_and_section_lift_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "dc5c118064a8b863ba69996ab664bb3d8f3dedc6093a7f8cc892e1c19bf540dc",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

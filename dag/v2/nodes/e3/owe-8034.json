@@ -37,9 +37,9 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "CognitiveWarfare.Source.Institution builds in the CognitiveWarfareSource library, but it imports Std.Tactic, whose source the receipt checker cannot hash, and its bytes are pinned by code/rust/cognitive_warfare/proof_obligations.rs, so the import is not dropped here. It has no receipt, and its 8 theorems are not in the Lean inventory. They stay owed. The proof-knowledge theorems are DER-10602.",
+  "statement": "CognitiveWarfare.Source.Institution builds in the CognitiveWarfareSource library, but it imports Std.Tactic, whose source the receipt checker cannot hash, and its bytes are pinned by code/rust/src/cognitive_warfare/src/proof_obligations.rs, so the import is not dropped here. It has no receipt, and its 8 theorems are not in the Lean inventory. They stay owed. The proof-knowledge theorems are DER-10602.",
   "statement_sha256": "a84b35b258cb847e2b58a179ee578adf8c8a5f46993a9909c057a60e61a60dac",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16712. Recovered claim (low value): multi_turn_pairwise_transcript_contextuality_and_reconciliation: Multi-turn pairwise constraint contextuality audit before code generation: 1. general pre-generation sheaf interval law (scaled by denominator M = 2): for any 3-turn pairwise specification transcript over binary flags A, B, C ∈ {0, 1 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2387. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.multi_turn_pairwise_transcript_contextuality_and_reconciliation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "94640679601e3ba7b81e9d49e533ebf4e99a5935c959866490882bcf99b30d24",
+  "statement": "Discharged by DER-16712. Recovered claim (low value): multi_turn_pairwise_transcript_contextuality_and_reconciliation: Multi-turn pairwise constraint contextuality audit before code generation: 1. general pre-generation sheaf interval law (scaled by denominator M = 2): for any 3-turn pairwise specification transcript over binary flags A, B, C ∈ {0, 1 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2387. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.multi_turn_pairwise_transcript_contextuality_and_reconciliation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "05400c6debd835fe9037d1bc5c4d41136b288d27f7393ba621615dc5eb4f42e1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

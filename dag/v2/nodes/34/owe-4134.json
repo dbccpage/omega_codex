@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16735. Recovered claim (low value): concurrent_code_swarm_symmetry_broken_directive_vs_bilateral_oscillation: Concurrent code-engineering swarm bilateral wave oscillation vs. symmetry-broken role directive: 1. Bilateral simultaneous schema swap oscillation vs. priority-anchored role projection: - If upstream module U has schema state Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3563. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.concurrent_code_swarm_symmetry_broken_directive_vs_bilateral_oscillation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "285ef30d3ed4e83cb97e0853697f8f0892f44dec1858bb99cd0768b1773e52f3",
+  "statement": "Discharged by DER-16735. Recovered claim (low value): concurrent_code_swarm_symmetry_broken_directive_vs_bilateral_oscillation: Concurrent code-engineering swarm bilateral wave oscillation vs. symmetry-broken role directive: 1. Bilateral simultaneous schema swap oscillation vs. priority-anchored role projection: - If upstream module U has schema state Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3563. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.concurrent_code_swarm_symmetry_broken_directive_vs_bilateral_oscillation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "25175289cebdecded16959e43490f70f5e27983203abe24a227ee2e67f37700d",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {

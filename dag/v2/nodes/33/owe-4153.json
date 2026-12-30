@@ -32,10 +32,10 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16754. Recovered claim (low value): fiber_splitting_codebase_unassisted_reflection_and_tool_probe_audit: Tool-assisted fiber splitting vs. unassisted self-reflection in concurrent code-engineering swarms: 1. General 3-module 4-state diagnostic fiber-splitting and ambiguity surcharge law: - When `pricing_split` emits 4-state carrier `X Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4679. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.fiber_splitting_codebase_unassisted_reflection_and_tool_probe_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
-  "statement_sha256": "3fb7f8fa4e954ca8d4c26dc20825aab98d34b76e8cd30843e7760ef240d14526",
+  "statement": "Discharged by DER-16754. Recovered claim (low value): fiber_splitting_codebase_unassisted_reflection_and_tool_probe_audit: Tool-assisted fiber splitting vs. unassisted self-reflection in concurrent code-engineering swarms: 1. General 3-module 4-state diagnostic fiber-splitting and ambiguity surcharge law: - When `pricing_split` emits 4-state carrier `X Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4679. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.fiber_splitting_codebase_unassisted_reflection_and_tool_probe_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5da256ea27d049ed6978dd31cd17eeab0d10df9b09013971e5ecf81f13737ad5",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
     {
