@@ -285,6 +285,35 @@ The reference and approximation must exist on the entire declared interval and r
 
 This hybrid continuous comparison is a mathematical argument imported from the supplied packet, not a new Lean ODE theorem. `ErrorBudget` retains its explicitly conditional continuous enclosure and discrete results. The current RSI companion proves exact commuting memory updates and finite-state gate invariants. The separate historical recovery edition's changing-representation and nonlinear examples are not imported into the current proof estate. A zero leading composition defect does not prove exact closure at higher order, and a nonzero discarded component need not return to a retained readout. These scalar budgets concern declared state and observation errors.
 
+### 3.4 What a causal report determines
+
+The fiber lemma applies to causal questions once the report and the question are named. The two pairs below are Benander's [14, Section 7, Propositions 4 and 5]. A model here is a list of mechanisms over independent fair background bits. An intervention replaces the mechanism of its own variable and nothing else. A counterfactual conditions the background bits on the facts, intervenes, and evaluates.
+
+| | Direction pair | Background pair |
+|---|---|---|
+| Models | $B$ copies a fair bit $A$; $A$ copies a fair bit $B$ | $Y=U$; $Y=X\oplus U$, with $X,U$ independent fair bits |
+| Report $\pi$ | observed table of $(A,B)$ | observed table of $(X,Y)$ and every single-variable intervention table on $(X,Y)$ |
+| Task $q$ | law of $B$ after setting $A=0$ | value $Y$ would have had under $X=1$, given $X=0$ and $Y=0$ |
+| Answers | $B=0$ surely; $B$ fair | $0$; $1$ |
+| Additions that separate the pair | which variable reads the other; the table of $(A,B)$ after setting $A$ | the joint table of $(X,U,Y)$; $Y$ as a function of $(X,U)$; the table of $(U,Y)$ |
+| Additions that do not | the law of the background bit | the table of $(X,U)$ |
+
+**Statement.** In each column the two models have equal reports and different answers, so no function of that report answers the task on both models.
+
+**Holds on (terms).** The listed models, reports and tasks, with independent fair background bits and the stated intervention rule.
+
+**Discharges / extends.** Two instances of `ResultII.fiber_lemma` in Section 3.
+
+**Counterexamples / excluded scope.**
+
+- countermodel: the direction pair, and separately the background pair.
+- obstructs: reading an intervention answer from the observed table, and reading a counterfactual answer from the observed and intervention tables together.
+- The pairs do not show that causal questions are unanswerable in general. Each is answered by any listed addition that separates it.
+
+**Lean / Rust / receipt pointers.** The fiber lemma is in Lean. The two pairs are not; [`code/causal_report_pairs.py`](code/causal_report_pairs.py) replays them in exact fractions.
+
+The useful additions tie the outcome to a mechanism or to the background bit. More data of the kinds already reported does not separate either pair, since the reported tables are equal exactly and not just approximately.
+
 ## 4. Internal checks and self-certification
 
 ### 4.1 Ledger validity and completeness
@@ -343,6 +372,8 @@ $$
 This last reduction needs a valid state enclosure, value-model Lipschitz bound and score-evaluation error cap. It does not supply an action permission or prove that the value model represents human interests. `upper_bound_does_not_force_failure` separately exhibits zero actual error under an upper bound above any nonnegative tolerance. Failure of an available certificate and actual task failure are different propositions.
 
 An action-interface expansion may distinguish states previously merged by memory; the RSI companion's changing-action contracts already address that mathematical boundary. For LLM applications, declare whether the object is a base model, an interactive agent with tools, or a larger sociotechnical system. Then test retained distinctions, future task readouts and interventions at that boundary. Context-dependent answers alone do not establish Bell-style contextuality without identified measurements, contexts and compatible marginals.
+
+A scored example of an observation that changes the available decisions is the retained error syndrome in [ANA-011/003 Section 6.4](../003_bell_positive_extensions_and_projection_residuals/paper.md#64-a-retained-error-syndrome-in-a-chsh-test). The source and the noise are the same in both comparisons. Discarding the syndrome leaves one fixed readout, and retaining it lets the readout depend on the syndrome. The attained CHSH score then rises for every noise probability strictly between 0 and 1/2. The [receipt](../003_bell_positive_extensions_and_projection_residuals/docs/syndrome_record_chsh_receipt.json) lists each report with its readout actions. The gain is relative to that score. It is not a general claim that keeping more records helps every task.
 
 Finite-horizon observability and response conditioning become operational tests after the input/output channels, units, noise floor and horizon have been declared. An uncoupled bank of memory registers can be fully observable, so observability alone does not establish causal coupling. Controlled studies can compare retained information with available reports, extend action interfaces, measure adapter costs and test intervention predictions. The supplied packet's further interpretations remain historical source proposals; these operational contracts need no additional experience premise.
 
@@ -511,3 +542,4 @@ The precursor's full bibliography and verification markers are preserved in `doc
 11. Buscemi (2012). [Comparison of quantum statistical models](https://arxiv.org/abs/1004.3794v4).
 12. Angluin (1987). [Learning regular sets from queries and counterexamples](https://doi.org/10.1016/0890-5401(87)90052-6).
 13. Wu et al. (2026 revision). [Statistical Gödel machines](https://arxiv.org/abs/2510.10232v2). Inspected version 2, September 17, 2026.
+14. Benander (December 2026 draft). [Causality from indexed information states](https://aethus.org/aethic-code/development/papers/quant_causal.pdf). Sections 7 and 8.1 were read; the rest was not reviewed.

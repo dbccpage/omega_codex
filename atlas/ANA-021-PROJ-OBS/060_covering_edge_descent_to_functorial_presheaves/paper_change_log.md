@@ -11,6 +11,11 @@
 
 ---
 
+## Working addition: tied-multiplier comparison (2026-12-30, non-release)
+
+- Added §4.9a, an exact replay of Benander's tied-multiplier square with an independent-multiplier control, and the comparison with the Path A restriction-map check, which cannot see the tie.
+- The 27 stable claim IDs, both ledgers, archives, manifests and reader formats are unchanged. Reference 9 added.
+
 ## Working research supplement (2026-10-14)
 
 - Requested PR #959 review: corrected stale planning-status prose and added exact unequal-length saturated-path controls in Rust/Python, plus exhaustive reference checks over all 219 labeled four-vertex posets. A separate current review receipt preserves the initial derivation baseline and formal-profile limits.

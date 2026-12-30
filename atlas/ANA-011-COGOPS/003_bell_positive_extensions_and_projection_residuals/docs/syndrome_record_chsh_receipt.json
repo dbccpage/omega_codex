@@ -1,0 +1,171 @@
+{
+  "schema": "ana011.003.syndrome_record_chsh.v1",
+  "authority_effect": "None",
+  "evidence_kind": "floating-point replay of a written derivation; no Lean result",
+  "terms": {
+    "source": "encoded maximally entangled pair; two-qubit phase-flip code on Alice's side",
+    "noise": "independent Z error with probability p on each of Alice's qubits; Bob noiseless",
+    "score": "E00 + E01 + E10 - E11",
+    "trials": "every trial is scored; none is conditioned away",
+    "bob_observables": [
+      "X",
+      "Z"
+    ]
+  },
+  "reports": {
+    "discard": {
+      "retained": "recovered logical qubit only",
+      "alice_actions": "one fixed pair of logical observables, the same in every trial"
+    },
+    "retain": {
+      "retained": "recovered logical qubit and the sign s of X1 X2",
+      "alice_actions": "a pair of logical observables chosen separately for s=+1 and s=-1",
+      "choice_used": "s=+1: noise-adjusted pair; s=-1: both settings read the undamaged logical Z1 Z2"
+    }
+  },
+  "leading_deficit_coefficient": {
+    "one_qubit": 2.828427124746,
+    "discard": 2.828427124746,
+    "retain": 1.656854249492
+  },
+  "limiting_relative_reduction": 0.414213562373,
+  "review_checkpoint": {
+    "p": 0.0001,
+    "discard": 2.828144296177,
+    "retain": 2.828261427606
+  },
+  "rows": [
+    {
+      "p": 0.0,
+      "one_qubit": {
+        "score": 2.828427124746,
+        "deficit": 0.0
+      },
+      "discard": {
+        "score": 2.828427124746,
+        "deficit": 0.0
+      },
+      "retain": {
+        "score": 2.828427124746,
+        "deficit": 0.0
+      },
+      "relative_deficit_reduction": null
+    },
+    {
+      "p": 0.0001,
+      "one_qubit": {
+        "score": 2.828144296177,
+        "deficit": 0.000282828569
+      },
+      "discard": {
+        "score": 2.828144296177,
+        "deficit": 0.000282828569
+      },
+      "retain": {
+        "score": 2.828261427606,
+        "deficit": 0.000165697141
+      },
+      "relative_deficit_reduction": 0.414143
+    },
+    {
+      "p": 0.001,
+      "one_qubit": {
+        "score": 2.82560011325,
+        "deficit": 0.002827011496
+      },
+      "discard": {
+        "score": 2.82560011325,
+        "deficit": 0.002827011496
+      },
+      "retain": {
+        "score": 2.826769098925,
+        "deficit": 0.001658025821
+      },
+      "relative_deficit_reduction": 0.413506
+    },
+    {
+      "p": 0.01,
+      "one_qubit": {
+        "score": 2.80028569971,
+        "deficit": 0.028141425036
+      },
+      "discard": {
+        "score": 2.80028569971,
+        "deficit": 0.028141425036
+      },
+      "retain": {
+        "score": 2.811741439393,
+        "deficit": 0.016685685353
+      },
+      "relative_deficit_reduction": 0.407077
+    },
+    {
+      "p": 0.05,
+      "one_qubit": {
+        "score": 2.690724809415,
+        "deficit": 0.137702315331
+      },
+      "discard": {
+        "score": 2.690724809415,
+        "deficit": 0.137702315331
+      },
+      "retain": {
+        "score": 2.742665273787,
+        "deficit": 0.085761850959
+      },
+      "relative_deficit_reduction": 0.377194
+    },
+    {
+      "p": 0.1,
+      "one_qubit": {
+        "score": 2.561249694973,
+        "deficit": 0.267177429773
+      },
+      "discard": {
+        "score": 2.561249694973,
+        "deficit": 0.267177429773
+      },
+      "retain": {
+        "score": 2.651200558659,
+        "deficit": 0.177226566087
+      },
+      "relative_deficit_reduction": 0.336671
+    },
+    {
+      "p": 0.25,
+      "one_qubit": {
+        "score": 2.2360679775,
+        "deficit": 0.592359147246
+      },
+      "discard": {
+        "score": 2.2360679775,
+        "deficit": 0.592359147246
+      },
+      "retain": {
+        "score": 2.350781059358,
+        "deficit": 0.477646065388
+      },
+      "relative_deficit_reduction": 0.193655
+    },
+    {
+      "p": 0.5,
+      "one_qubit": {
+        "score": 2.0,
+        "deficit": 0.828427124746
+      },
+      "discard": {
+        "score": 2.0,
+        "deficit": 0.828427124746
+      },
+      "retain": {
+        "score": 2.0,
+        "deficit": 0.828427124746
+      },
+      "relative_deficit_reduction": 0.0
+    }
+  ],
+  "linked_from": [
+    "ANA-011/001 Section 5.2",
+    "ANA-011/003 Section 6.4"
+  ]
+}

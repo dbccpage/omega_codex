@@ -102,5 +102,17 @@ claims:
     presentation-completion sources
   scope: Chosen usual real metric and scalar summaries across growing scenarios. No physical continuity
     or common limiting state claim.
+- id: BELL-SYNDROME-RECORD
+  claim: Attained CHSH scores with the two-qubit phase-flip syndrome discarded and retained
+  evidence: Written proof in Section 6.4; closed forms checked by enumerating every error branch in floating
+    point; docs/syndrome_record_chsh_receipt.json. No Lean declaration.
+  scope: Stated source, code, independent one-sided phase noise, noiseless Bob, every trial scored. No threshold,
+    larger code or experimental claim. The preprint that suggested the comparison was not read.
+- id: BELL-REFINEMENT-INSTANCE
+  claim: Two refinements of one CHSH-compatible table, each feasible alone and jointly infeasible, with a
+    matching control
+  evidence: Written proof in Section 7.4; exact rational measures and a replayed infeasibility certificate from
+    the ANA-011/001 checker. No Lean declaration.
+  scope: One finite instance under the stated transport rule. An ordinary marginal problem; no novelty claim.
 census: axiom_census.json
 formalized_subset: docs/formalization.md
