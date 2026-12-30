@@ -235,3 +235,19 @@
 - The focused Moscow operads Python run passed 230 tests. It included the nested Lean comment scanner, host skill entry points, and the six test files named by the OEOP trace workflow. All 189 Git-tracked host symlinks in the Linux checkout resolved.
 - Collecting the migrated operads suite reported 62 errors, all in test files that also failed collection on the comparison base `b7e7b1e629f094e58b9c0f7d4aa029a44096e47a`. The base reported 66 collection errors. Existing missing packages and repository-root assumptions remain.
 - The seven historical CM27 records matched the digests at the [pinned source revision](https://github.com/dbccpage/anomalon/tree/c1960e8cd5256aed9303aa5979f33b69a45f313f/omega_engine_atlas/coda_atlas/prompts/pilots). The [coverage ledger](coverage_ledger.md#cm27-historical-pilot-receipt) records the recomputed data and the scope of the lexical flags.
+
+## Receipt 7. Audit 001
+
+Lean 4.35.0, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`, and Mathlib v4.35.0 on x86-64 Linux, 2026-12-30.
+
+| Command | Exit | Result |
+|---|---:|---|
+| `lake build` in `lean4` | 0 | 60 jobs |
+| `lake build` in `lean4/mathlib` | 0 | 9072 jobs, Mathlib from its cache |
+| `lake env lean AxiomAudit.lean` | 0 | 370 declarations, no `sorryAx` |
+| `lake env lean CheckClaims.lean`, `CheckDuplicates.lean` | 0 | no errors |
+| `StatementCensus.lean` on the core modules | 1 | the six known declarations of AUD-001, AUD-006 and AUD-007 |
+| `lean4_anti_pattern_auditor.py --package lean4 --check` | 0 | no findings |
+| `pytest` on the scanner, statement shape, roster and catalogue tests | 0 | 32 passed |
+
+The build results of Receipts 1 to 6 are kept as recorded. The [audit](audit_001.md) has the census and the AlephIR runs.
