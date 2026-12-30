@@ -33,6 +33,10 @@ pub const MAGIC: &[u8; 4] = b"ASD1";
 pub const VERSION: u64 = 1;
 /// Refuse absurd counts in untrusted archives before allocating.
 const MAX_COUNT: u64 = 1 << 28;
+/// Expansion budget: a shared DAG can describe a tree exponentially larger
+/// than the archive (node k = [k-1, k-1]). Decoding refuses once the trees it
+/// would materialize for schemas and entries exceed this many JSON values.
+pub const MAX_EXPANDED_VALUES: u64 = 1 << 27;
 
 #[derive(Clone, Debug, PartialEq)]
 pub enum EntryBody {
@@ -264,6 +268,36 @@ impl Reader<'_> {
     }
 }
 
+enum Raw {
+    Leaf(Value),
+    Arr(Vec<usize>),
+}
+
+struct Mat {
+    raw: Vec<Raw>,
+    sizes: Vec<u64>,
+    expanded: u64,
+}
+
+impl Mat {
+    /// Charge the node's expanded size to the archive budget, then build it.
+    fn take(&mut self, ix: usize) -> Result<Value, String> {
+        self.expanded = self.expanded.saturating_add(self.sizes[ix]);
+        if self.expanded > MAX_EXPANDED_VALUES {
+            return Err(format!("archive expands past {MAX_EXPANDED_VALUES} values"));
+        }
+        Ok(self.build(ix))
+    }
+
+    /// No memo: building costs exactly the charged expanded size.
+    fn build(&self, ix: usize) -> Value {
+        match &self.raw[ix] {
+            Raw::Leaf(v) => v.clone(),
+            Raw::Arr(cs) => Value::Array(cs.iter().map(|c| self.build(*c)).collect()),
+        }
+    }
+}
+
 /// Decode an archive. Fails closed on any malformed or trailing byte.
 pub fn decode(bytes: &[u8]) -> Result<Archive, String> {
     if bytes.len() < 4 || &bytes[..4] != MAGIC {
@@ -283,18 +317,20 @@ pub fn decode(bytes: &[u8]) -> Result<Archive, String> {
         r.p = end;
     }
     let nn = r.count()?;
-    let mut nodes: Vec<Value> = Vec::with_capacity(nn);
+    let mut raw: Vec<Raw> = Vec::with_capacity(nn);
+    let mut sizes: Vec<u64> = Vec::with_capacity(nn);
     for i in 0..nn {
+        let mut size: u64 = 1;
         let v = match r.byte()? {
-            0 => Value::Null,
-            1 => Value::Bool(false),
-            2 => Value::Bool(true),
-            3 => Value::Number(Number::from(r.var()?)),
-            4 => Value::String(strings[r.index(strings.len(), "string")?].clone()),
+            0 => Raw::Leaf(Value::Null),
+            1 => Raw::Leaf(Value::Bool(false)),
+            2 => Raw::Leaf(Value::Bool(true)),
+            3 => Raw::Leaf(Value::Number(Number::from(r.var()?))),
+            4 => Raw::Leaf(Value::String(strings[r.index(strings.len(), "string")?].clone())),
             5 => {
                 let text = &strings[r.index(strings.len(), "string")?];
                 let n: Number = serde_json::from_str(text).map_err(|_| "bad number text")?;
-                Value::Number(n)
+                Raw::Leaf(Value::Number(n))
             }
             6 => {
                 let len = r.count()?;
@@ -304,18 +340,22 @@ pub fn decode(bytes: &[u8]) -> Result<Archive, String> {
                     if d == 0 || d > i {
                         return Err(format!("node {i}: child delta {d} is not backward"));
                     }
-                    cs.push(nodes[i - d].clone());
+                    size = size.saturating_add(sizes[i - d]);
+                    cs.push(i - d);
                 }
-                Value::Array(cs)
+                Raw::Arr(cs)
             }
             k => return Err(format!("unknown node kind {k}")),
         };
-        nodes.push(v);
+        raw.push(v);
+        sizes.push(size);
     }
+    // Nothing is materialized until its expanded size has been charged.
+    let mut m = Mat { raw, sizes, expanded: 0 };
     let nsch = r.count()?;
     let mut schemas = Vec::with_capacity(nsch);
     for _ in 0..nsch {
-        let template = nodes[r.index(nodes.len(), "node")?].clone();
+        let template = m.take(r.index(nn, "node")?)?;
         let nh = r.count()?;
         let mut holes = Vec::with_capacity(nh);
         for _ in 0..nh {
@@ -331,16 +371,16 @@ pub fn decode(bytes: &[u8]) -> Result<Archive, String> {
     let ne = r.count()?;
     let mut entries = Vec::with_capacity(ne);
     for _ in 0..ne {
-        let name = nodes[r.index(nodes.len(), "node")?].clone();
+        let name = m.take(r.index(nn, "node")?)?;
         let level_count = r.var()?;
         let body = match r.byte()? {
-            0 => EntryBody::Literal(nodes[r.index(nodes.len(), "node")?].clone()),
+            0 => EntryBody::Literal(m.take(r.index(nn, "node")?)?),
             1 => {
                 let schema = r.index(schemas.len(), "schema")?;
                 let n = schemas[schema].holes.len();
                 let mut subst = Vec::with_capacity(n);
                 for _ in 0..n {
-                    subst.push(nodes[r.index(nodes.len(), "node")?].clone());
+                    subst.push(m.take(r.index(nn, "node")?)?);
                 }
                 EntryBody::Instance { schema, subst }
             }
@@ -406,6 +446,31 @@ mod tests {
             c[i] ^= 0x55;
             let _ = decode(&c);
         }
+    }
+
+    #[test]
+    fn exponential_dag_bomb_is_refused() {
+        // node 0 = null, node k = [k-1, k-1]: 2^k values from k nodes
+        let mut b = MAGIC.to_vec();
+        put(&mut b, VERSION);
+        put(&mut b, 0);
+        let n = 60u64;
+        put(&mut b, n);
+        b.push(0);
+        for _ in 1..n {
+            b.push(6);
+            put(&mut b, 2);
+            put(&mut b, 1);
+            put(&mut b, 1);
+        }
+        put(&mut b, 0);
+        put(&mut b, 1);
+        put(&mut b, 0);
+        put(&mut b, 0);
+        b.push(0);
+        put(&mut b, n - 1);
+        let e = decode(&b).unwrap_err();
+        assert!(e.contains("expands past"), "{e}");
     }
 
     #[test]
