@@ -14,8 +14,12 @@ Pilot (paid). The key `OPENROUTER_API_KEY` is read from the environment or from 
 
     python code/select_items.py clamber_benchmark.jsonl items.tsv
     omega-v0 quip-pilot --items items.tsv --out results.jsonl --model openrouter:or-deepseek-v4.1 --allow-paid
-    python code/analyse_pilot.py results.jsonl
+    python code/analyse_pilot.py results.jsonl --items items.tsv
 
 `results.jsonl` must be a new file. The scorer refuses two rows for one item.
 
 The spending cap is $0.25 per process. A call is refused when its worst-case cost does not fit under what is left. Divide `--max-microusd` when using `--shard`. Results hold the sampled readings, so keep them out of the repository while CLAMBER's licence is unknown.
+
+The archived 28 and 364 dimensional state, rebuilt and tested (needs numpy, no paid calls):
+
+    python code/letter_pair_state.py ../.. clamber_benchmark.jsonl

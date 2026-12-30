@@ -1,7 +1,9 @@
-"""Score a pilot file. Usage: python analyse_pilot.py results.jsonl [...]
+"""Score a pilot file. Usage: python analyse_pilot.py results.jsonl [...] [--items items.tsv]
 
 Reports AUROC for each measure and paired bootstrap intervals for the state
 against the ordinary-probability measures. Failed items are counted, not hidden.
+With --items, question length is scored too: short questions are more often
+marked ambiguous in CLAMBER, so a measure must beat length to be of use.
 """
 
 import json
@@ -9,6 +11,19 @@ import random
 import sys
 
 MEASURES = ["state_bits", "diagonal_bits", "cluster_bits", "direct_rating"]
+LENGTH = "fewer_words"
+
+
+def add_length(rows, items):
+    """Attach minus the word count of each question, read from the items file."""
+    words = {}
+    for line in items:
+        index, _, _, question, *_ = line.rstrip("\n").split("\t")
+        words[int(index)] = len(question.split())
+    missing = [r["index"] for r in rows if int(r["index"]) not in words]
+    if missing:
+        raise SystemExit(f"items file lacks {missing}")
+    return [{**r, LENGTH: -words[int(r["index"])]} for r in rows]
 
 
 def auroc(scores, labels):
@@ -59,14 +74,22 @@ def report(rows):
     lines.append(f"ambiguous {sum(labels)}, clear {len(labels) - sum(labels)}")
     one = sum(r["groups"] == 1 for r in good)
     lines.append(f"all readings in one group: {one} of {len(good)}; identical wording: {sum(r['distinct_texts'] == 1 for r in good)}")
-    for m in MEASURES:
+    measures = MEASURES + ([LENGTH] if LENGTH in good[0] else [])
+    for m in measures:
         lines.append(f"AUROC {m}: {auroc([r[m] for r in good], labels):.3f}")
-    for b in MEASURES[1:]:
+    for b in measures[1:]:
         lo, hi = bootstrap(good, "state_bits", b)
         lines.append(f"state minus {b}: 95% interval {lo:+.3f} to {hi:+.3f}")
     return lines
 
 
 if __name__ == "__main__":
-    data = [json.loads(line) for path in sys.argv[1:] for line in open(path, encoding="utf-8")]
+    paths, items = sys.argv[1:], None
+    if "--items" in paths:
+        at = paths.index("--items")
+        items = paths[at + 1]
+        del paths[at:at + 2]
+    data = [json.loads(line) for path in paths for line in open(path, encoding="utf-8")]
+    if items:
+        data = add_length(data, open(items, encoding="utf-8"))
     print("\n".join(report(data)))

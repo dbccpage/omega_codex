@@ -1,6 +1,6 @@
 # QUIP: a density-state measure of prompt ambiguity, and what it cannot do
 
-**AuthorityEffect:** None. **Version:** 0.1.1 (draft). **Date:** 2026-12-30.
+**AuthorityEffect:** None. **Version:** 0.1.2 (draft). **Date:** 2026-12-30.
 
 Claims are labelled in [paper_claim_ledger.md](paper_claim_ledger.md). Edits are recorded in [paper_change_log.md](paper_change_log.md).
 
@@ -63,6 +63,23 @@ Three ordinary-probability measures use the same samples:
 With no off-diagonal terms, purity is the collision probability, $\operatorname{Tr}\rho^2=\sum_ip_i^2$ (`purity_diagonal`). If all vectors are orthogonal or equal, $S(\rho)$ equals cluster entropy. The density state can differ from cluster entropy only through **partial overlap**. This makes the comparison testable: if partial overlap carries no useful signal, the density matrix adds nothing.
 
 **Example.** Two equally weighted readings with overlap $\langle v_1|v_2\rangle=c$ have eigenvalues $(1\pm c)/2$. The entropy is 1 bit at $c=0$, 0.811 bits at $c=1/2$ and 0 at $c=1$. Hard clusters give only 1 or 0.
+
+### 3.1 The archived 28 and 364 dimensional state
+
+The project's earlier Symmetry Breaking Engine (SBE) also built a density matrix from a prompt. Its 28-dimensional recipe is in `experiments/omega_engine/textbook_sbe_density_matrix_demo_worked_example.py`. We did not find the 364-dimensional source, so we recovered the recipe from saved runs. Each letter gets one of 26 bins, a space gets bin 26, and any other character with code $c$ gets bin $28+(2654435761\,c \bmod 336)$. The 28-dimensional version puts all those other characters in one bin. With $F_{ij}$ the number of times bin $j$ follows bin $i$,
+
+$$
+M=\tfrac12(F+F^{T})+\tfrac i2(F-F^{T}),\qquad \rho=\frac{M^\dagger M}{\operatorname{Tr}M^\dagger M}.
+$$
+
+On the eight distinct saved prompts that were stored in full, this gives the saved purity and coherence to four decimals or better. [code/letter_pair_state.py](code/letter_pair_state.py) repeats every number below.
+
+- **The saved entropy is that of a different matrix.** It matches the entropy of the real part of $\rho$ alone, and is up to 0.34 bits above the entropy of $\rho$. The saved purity uses the full matrix. The imaginary part, which carries letter order, was lost before the eigenvalues were computed.
+- **It cannot see who does what.** The state depends only on letter-pair counts. "Please keep alpha and delete beta now" and "Please keep beta and delete alpha now" give the same matrix. "Delete the file" and "Erase the document" are 0.658 apart, on a scale where 1 is fully distinguishable.
+- **Its purity follows layout.** Over the 49 Rust files of `omega_engine_v0` longer than 1,000 characters, median purity is 0.832. Removing indentation alone lowers it to 0.210. The old acceptance gate required 0.85, which 20 files pass as written and none pass without indentation.
+- **It does not find ambiguous prompts.** On the 3,202 CLAMBER questions its AUROC is between 0.466 and 0.510, where 0.5 is chance. Counting words, with fewer words as more ambiguous, gives 0.594.
+
+A larger dimension does not help, because the input is still letter pairs. What changes the measure is what the vectors stand for: here they are sampled readings.
 
 ## 4. What cannot heal a mixed state
 
@@ -154,7 +171,7 @@ Leave-one-out ablation has a known blind spot: two parts that say the same thing
 
 ## 9. Experiment: planned, not yet run
 
-**Pilot.** The pilot takes 48 items from CLAMBER [14], 24 marked ambiguous and 24 clear. The published file has 3,202 rows. For each item it draws five readings at temperature 1, makes one pairwise judgement and one direct rating of ambiguity at temperature 0. Same, partly overlapping and different pairs get similarity 1, 1/2 and 0. A reading's features are its mean similarities to each group. Four measures are scored by AUROC: density entropy, diagonal entropy, cluster entropy and the direct rating.
+**Pilot.** The pilot takes 48 items from CLAMBER [14], 24 marked ambiguous and 24 clear. The published file has 3,202 rows. For each item it draws five readings at temperature 1, makes one pairwise judgement and one direct rating of ambiguity at temperature 0. Same, partly overlapping and different pairs get similarity 1, 1/2 and 0. A reading's features are its mean similarities to each group. Four measures are scored by AUROC: density entropy, diagonal entropy, cluster entropy and the direct rating. Question length is scored beside them, because short questions are more often marked ambiguous in this set (Section 3.1).
 
 If the pairwise verdicts contradict each other (Section 6), the item is recorded as failed and is not scored, because grouping would count the contradiction as agreement. Failures are reported separately for ambiguous and clear items. Each item may have only one row.
 
