@@ -7,7 +7,10 @@ Condensed from ANA-050-PFP/001_pfp_discrete_cochain_retraction_and_toy_involutio
 at omega_codex revision f6bf43bd44436e197fc65d27140421c6140bf361.
 Manuscript v0.1.0 (2026-10-02); historical code baseline
 c819bec432446dd3c9b1edf1583384cfe76c6c71 is earlier than the reviewed repairs.
-This is a reconstruction draft, intentionally not compiled. `:= by` proofs are
+This is a reconstruction draft. Checked 2026-12-30 (Lean 4.35.0, Mathlib v4.35.0):
+namespace `Graph` compiles, including `balance_bridge` and `host_check_optimal`, which
+state the check the Rust host in `code/` performs. The sections after `end Graph`
+do not compile yet. `:= by` proofs are
 proposed proof scripts; `Obligation` definitions preserve harder manuscript claims
 as explicit work, not axioms. Finite replay receipts are historical evidence only.
 AuthorityEffect: None. No proposal, certificate, hash, or adjudication grants live
@@ -167,6 +170,35 @@ theorem weak_duality (g : Terms V E) (c y : C1 E) (s : C0 V)
     _ ≤ |residual g c s e| * g.weight e := mul_le_mul_of_nonneg_left (hy.2 e) (abs_nonneg _)
     _ = g.weight e * |residual g c s e| := mul_comm _ _
 
+theorem dot_B_eq_sum_balance [DecidableEq V] (g : Terms V E) (y : C1 E) (s : C0 V) :
+    dot (B g s) y = ∑ v, s v * balance g y v := by
+  unfold dot B balance
+  simp only [mul_sub, Finset.mul_sum, mul_ite, mul_zero, Finset.sum_sub_distrib]
+  rw [Finset.sum_comm, Finset.sum_comm (f := fun v e => if g.src e = v then s v * y e else 0)]
+  simp [Finset.sum_ite_eq, sub_mul, Finset.sum_sub_distrib]
+
+/-- The vertex-by-vertex check the Rust host performs (`check_dual`) is the
+annihilator condition `weak_duality` assumes. -/
+theorem balance_bridge [DecidableEq V] (g : Terms V E) : BalanceBridgeObligation g := by
+  intro y
+  constructor
+  · intro hy v
+    have h := hy (Pi.single v 1)
+    rw [dot_B_eq_sum_balance] at h
+    simpa [Pi.single_apply, Finset.sum_ite_eq'] using h
+  · intro hy s
+    rw [dot_B_eq_sum_balance]
+    exact Finset.sum_eq_zero (fun v _ => by rw [hy v, mul_zero])
+
+/-- The host's three checks and a zero gap establish the minimum. -/
+theorem host_check_optimal [DecidableEq V] (g : Terms V E) (c y : C1 E) (x : C0 V)
+    (hbal : ∀ v, balance g y v = 0) (hcap : ∀ e, |y e| ≤ g.weight e)
+    (hgap : dot (residual g c x) y = D g c x) : Phi g c (D g c x) := by
+  have hy : DualFeasible g y := ⟨(balance_bridge g y).2 hbal, hcap⟩
+  refine ⟨⟨x, rfl⟩, fun s => ?_⟩
+  rw [← hgap, dual_residual_identity g c x y hy.1]
+  exact weak_duality g c y s hy
+
 structure Certificate (g : Terms V E) (c : C1 E) where
   primal : C0 V
   dual : C1 E
@@ -212,7 +244,7 @@ def NSPUniquenessObligation [DecidableEq E] (g : Terms V E) (c : C1 E) (s : C0 V
 
 /-! ## 2. Cycle formula and precise regression examples (PFP001-04, 05, 06) -/
 def cycleSrc (n : ℕ) (e : Fin n) := e
-def cycleDst (n : ℕ) (e : Fin n) : Fin n := ⟨(e.val+1) % n, Nat.mod_lt _ (by omega)⟩
+def cycleDst (n : ℕ) (e : Fin n) : Fin n := ⟨(e.val+1) % n, Nat.mod_lt _ (Nat.lt_of_le_of_lt (Nat.zero_le _) e.isLt)⟩
 def cyclePeriod {n : ℕ} (c : Fin n → ℚ) : ℚ := ∑ e, c e
 
 /-- On a consistently oriented n-cycle, telesection gives Σ r = Σ c. Put the entire
@@ -258,7 +290,7 @@ def triangleCertificate : Certificate triGraph triReports where
   dual := triDual
   feasible := by
     constructor
-    · intro s; simp [dot, B, triGraph, triDual, cycleSrc, cycleDst, Fin.sum_univ_three]; ring
+    · intro s; simp [dot, B, triGraph, triDual, cycleSrc, cycleDst, Fin.sum_univ_three]
     · intro e; fin_cases e <;> decide
   gap_zero := by native_decide
 
