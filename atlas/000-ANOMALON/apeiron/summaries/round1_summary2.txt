@@ -1,0 +1,184 @@
+### kw_library_learning [keyword] library learning abstraction -> 10
+  - 2612.29649 | 2026-12-17 | Characterizing Constructive Causal Abstraction via Intervention Composition
+  - 2612.37879 | 2026-11-24 | Rethinking Abstraction in AI
+  - 2610.28311 | 2026-10-20 | From Abstraction to Action: DSLs for Natural Language Abstraction Interpretation and Execution
+  - 2605.09985 | 2026-05-11 | Prospective Compression in Human Abstraction Learning
+  - 2611.02979 | 2026-11-02 | eigenkit: A Provider-Neutral Quantum Computing Library
+  - 2611.06078 | 2026-11-04 | SysPilot: Cross-Library Performance Autotuning via Library Performance Contracts
+  - 2610.42145 | 2026-10-30 | SemEllipsoid: Semantic-aware Shape Abstraction with Ellipsoid
+### kw_abstraction_tp [keyword] abstraction discovery theorem proving -> 10
+  - 2610.22339 | 2026-10-15 | Lean Graph Search for Formal Theorem Proving
+  - 2611.36857 | 2026-11-27 | QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification
+  - 2611.16433 | 2026-11-12 | daVinci-Prover: Agent-Native Mid-Training for Formal Theorem Proving
+  - 2611.37395 | 2026-11-27 | AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving
+  - 2611.09048 | 2026-11-06 | LeanDojo-v2: A Comprehensive Library for AI-Assisted Theorem Proving in Lean
+  - 2609.25575 | 2026-09-22 | Direct Optimization of Generators for Search in Automated Theorem Proving
+  - 2610.17331 | 2026-10-12 | Do Theorem Provers Need Theorem-Proving Agents? mini-Lean-agent: A Coding-Agent Baseline for Lean
+### kw_cegar [keyword] counterexample-guided abstraction refinement -> 10
+  - 2608.14322 | 2026-08-14 | Solving QBF with Counterexample Guided Refinement
+  - 2611.22404 | 2026-11-17 | Symbolic Abstraction Refinement
+  - 2608.17304 | 2026-08-18 | NeuroAbs: A Neuro-Symbolic RTL Abstraction Framework for Property Checking Acceleration
+  - 2611.22523 | 2026-11-17 | Path Abstraction for Markov Reward Models: An Isabelle Formalisation in a Free Monoid View
+  - 2612.37990 | 2026-12-22 | CoopRefine: Point-Guided Box Refinement for Communication-Efficient Cooperative Perception
+  - 2612.24253 | 2026-12-15 | Boundary and Fixture Guided Floorplan Refinement for 3D Indoor Reconstruction
+  - 2609.29645 | 2026-09-24 | Automated Abstraction Refinement for Information Flow Security in Embedded Systems
+### kw_equality_saturation [keyword] equality saturation e-graph -> 10
+  - 2612.00698 | 2026-12-01 | Equality Saturation as an Abstract Interpretation
+  - 2610.01198 | 2026-10-01 | Associativity and Commutativity in Equality Saturation
+  - 2610.26432 | 2026-10-19 | E-Layout: Layout-Stage Logic Restructuring via RL-Optimized Equality-Saturated Graph Retrieval-Augmented Generation
+  - 2612.04180 | 2026-12-02 | Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction
+  - 2609.14527 | 2026-09-13 | Equality saturation theory exploration à la carte
+  - 2605.28694 | 2026-05-27 | E-Path: Equality Saturation for Control-Flow Graphs
+  - 2609.12330 | 2026-09-11 | Unleashing the Power of Equality Saturation for Tensor Program Superoptimization
+### kw_antiunification [keyword] anti-unification generalization -> 10
+  - 2607.12655 | 2026-07-14 | Anti-Unification Completeness Analysis in PVS
+  - 2612.39429 | 2026-12-23 | A generalization of Kadison's anti-lattice theorem
+  - 2612.10939 | 2026-12-07 | Higher-Order Pattern Unification Using Scope Graphs
+  - 2302.00277 | 2023-02-01 | Anti-unification and Generalization: A Survey
+  - 2504.21097 | 2025-04-29 | Nominal anti-unification
+  - 2607.18455 | 2026-07-20 | Extended Abstract: From Pattern Unification Towards Pattern Matching Unification
+  - 2407.15510 | 2024-07-22 | Algebraic anti-unification
+### kw_term_indexing [keyword] term indexing discrimination trees -> 10
+  - 2609.27279 | 2026-09-23 | EnSIMem: Entity-Structured Indexing for Long-Term Agent Memory
+  - 2611.37442 | 2026-11-27 | MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization
+  - 2611.lisa-head-fused-sparse-attention | 2026-11-04 | LISA: Head-Fused Linear Indexing for Efficient Sparse Attention
+  - 2611.13950 | 2026-11-10 | Real-Time String Indexing in Optimal Time
+  - 2612.25238 | 2026-10-21 | MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG
+  - 10.64898/2026.09.18.752529 | 2026-09-18 | Long-term liana infestation leaves architectural legacies in host trees
+  - 2606.26157 | 2026-06-23 | Reducing Redundancy in Whole-Slide Image Patching for Scalable Indexing and Retrieval
+### kw_alg_struct [keyword] algebraic structure discovery -> 10
+  - 2612.43955 | 2026-12-27 | Recursive Structure Discovery as an Inductive Bias for Symbolic Regression
+  - 2612.42566 | 2026-12-26 | Algebraic Positive Certificates of Schubert Structure Constants for Schubert times Two-Row Schur Polynomials
+  - 2611.26232 | 2026-11-19 | Time Series Structure Learning with Local Causal Parent Discovery
+  - 2612.33361 | 2026-12-20 | Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery
+  - 2609.32500 | 2026-09-26 | Rondo: Unsupervised Discovery of Recurring Temporal Structure
+  - 2610.36727 | 2026-10-27 | Finite Fields: Root Sets, Frobenius, and Algebraic Structure
+  - 2610.11455 | 2026-10-08 | Nonlinear differential-algebraic systems with dissipative port-Hamiltonian structure
+### kw_mdl_grammar [keyword] minimum description length grammar induction -> 10
+  - 2610.21376 | 2026-10-15 | Does Compression Imply Generalization? A Minimum Description Length Perspective
+  - 2610.06741 | 2026-10-05 | Free entropy and quantum minimum description length
+  - 2611.36674 | 2026-11-26 | How many dimensions do networks need? A minimum description length approach
+  - 2612.45173 | 2026-12-28 | Minimum description length estimation for stochastic processes: resolvability on path space
+  - 2611.mdl-crystal-resource-weighted-two-part-mdl | 2026-11-29 | Files, Compilers, and Neural Networks Are Three Shadows of One Minimum-Description-Length Crystal
+  - 2610.26695 | 2026-10-19 | Hierarchical Token Merging with Recursive Autoencoders for Unsupervised Grammar Induction
+  - 2611.28349 | 2026-11-20 | Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs
+### kw_concept_discovery [keyword] automated mathematical discovery concept -> 10
+  - 2612.20190 | 2026-12-12 | Unsupervised Concept Discovery with Dirichlet Concept Diffusion Models
+  - 2611.37608 | 2026-11-27 | Thinking Like a Mathematician: Counterexample-Guided Bidirectional Reasoning for Mathematical Discovery
+  - 2611.33966 | 2026-11-25 | PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models
+  - 2610.28562 | 2026-10-20 | OptScientist: Automated Discovery of Optimization Laws
+  - 2612.gaseo-mathematical-formula-search | 2026-12-18 | GASEO Mathematical Formula Search: An Intent-Driven Mathematical Expression Retrieval and Dual-Channel Knowledge Discovery Architecture
+  - 2612.02224 | 2026-12-01 | Evaluating and Improving Concept Prediction Models for Histopathological Discovery
+  - 2609.40324 | 2026-09-30 | Cogentic: Multi-Agent Orchestration for Automated Proof Discovery
+### emb_overview [embedding] Can a computational system discover the representational structures necessary to express, reconstruct, and extend an existing body of formal mathematics? -> 12
+  - 2612.41947 | 2026-12-25 | Were We Ever Meant to Do Mathematics? An evolutionary perspective
+  - 2612.14016 | 2026-12-08 | Short Propositions with Long Proofs, or Short Types with Long Programs in Martin-Löf Type Theory
+  - 2611.20422 | 2026-11-16 | A Structural Framework for Succession: Continuation, Recognition, and Realization
+  - 2607.17388 | 2026-07-19 | Mathematical Discovery in the Wild: AI-Guided Proofs in Banach Space Theory
+  - 2607.07779 | 2026-07-08 | From Solvers to Research: Large Language Model-Driven Formal Mathematics at the Research Frontier
+  - 2606.28747 | 2026-06-27 | Self-Supervised Discovery of Useful Theorems in Formal Axiomatic Systems
+  - 2604.06107 | 2026-04-07 | Artificial Intelligence and the Structure of Mathematics
+### emb_abstraction [embedding] automatic discovery of mathematical abstractions, reusable primitives and generative structures from proofs -> 12
+  - 2611.00269 | 2026-10-30 | Automated Theorem Generation in First-Order Logic by Construction from Triangular Standard Contradictions
+  - 2606.28747 | 2026-06-27 | Self-Supervised Discovery of Useful Theorems in Formal Axiomatic Systems
+  - 2604.26311 | 2026-04-29 | DreamProver: Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent
+  - 2603.06849 | 2026-03-06 | Twitch: Learning Abstractions for Equational Theorem Proving
+  - 2511.14778 | 2025-11-05 | Learning Interestingness in Automated Mathematical Theory Formation
+  - 2511.10356 | 2025-11-13 | SITA: A Framework for Structure-to-Instance Theorem Autoformalization
+  - 2602.15511 | 2026-02-17 | Generating Theorems by Generating Proof Structures (Extended Version)
+### emb_weaker [embedding] deriving types categories objects and composition from distinguishability relations observations and rewrite systems -> 12
+  - 2607.27170 | 2026-07-29 | Free constructions for comprehension categories
+  - 2510.12305 | 2025-10-14 | Dependently Sorted Nominal Signatures
+  - 2512.07595 | 2025-12-08 | Specializing anti-unification for interaction models composition via gate connections
+  - 2507.13774 | 2025-07-18 | AdapTT: Functoriality for Dependent Type Casts
+  - 2208.13687 | 2022-08-29 | Categorical semantics of compositional reinforcement learning
+  - 2407.02423 | 2024-07-02 | On the Anatomy of Attention
+  - 2502.01138 | 2025-02-03 | Categorification of characteristic structures
+### emb_obstruction [embedding] failed factorization obstruction forces refinement and acquisition of additional structure -> 12
+  - 2612.center-equivariant-label-hierarchies | 2026-12-27 | Center-Equivariant Label Hierarchies and Exact Collective Observables
+  - 2611.02555 | 2026-11-02 | Sequential Recovery Updates for Learned Controllers under Successful-Trajectory Preservation
+  - 2610.09471 | 2026-10-07 | When Should an In-Context Learner Expand Its Hypothesis Space?
+  - 2610.40129 | 2026-10-29 | The Generalised Kessler Syndrome and the Persian Gulf
+  - 2610.19993 | 2026-10-14 | Why 3D Reconstruction Breaks Down on Under-Ice AUV Video, and How to Predict It
+  - 2609.23592 | 2026-09-20 | Collapse, Not Complexity: Failure-Conditioned Decomposition Repair for End-to-End Document Parsing
+  - 2609.20462 | 2026-09-17 | Unpriced Internal Externalities and Structural Inefficiency in Organizations
+### emb_projection [embedding] information lost under projection, minimal sufficient representation and reconstruction -> 12
+  - 2612.24259 | 2026-12-15 | Information Loss in Bayesian Decision Problems: A Partial-Matching Perspective
+  - 2610.27811 | 2026-10-20 | A Transport-Information Framework for Continuous-Fiber-Aligned Coarse-Graining Representation Sets
+  - 2610.41722 | 2026-10-30 | Covariance Identification from Regression Residuals
+  - 2609.34824 | 2026-09-28 | Generative Residual Factorization
+  - 2607.24009 | 2026-07-27 | How Vector, Matrix, and Tensor Representations Shape Reconstruction Error
+  - 2606.00635 | 2026-05-30 | How Neural Losses Shape VAE Latents
+  - 2605.18210 | 2026-05-18 | Motion-Enabled Tomography of Gaussian-Mixture Particles under Unknown Rigid-Body Motion with Parabolic Trajectories
+### emb_compression [embedding] learning mathematics as generative compression and acquiring reusable structures that generate unseen constructions -> 12
+  - 2611.shared-representations-scientific-discovery | 2026-11-28 | By Their Own Making: Shared Representations, Emergent Capabilities, and the Discovery Regime in Science
+  - 2612.31380 | 2026-12-18 | Is Human Mathematics Learnable Because It Is Compressible?
+  - 2612.04596 | 2026-12-02 | Generalized Residual Closure: A Unified Theory of Continual Learning and Recursive Self-Improvement
+  - 2610.20922 | 2026-10-14 | Defining and Generating Compositional Structure
+  - 2610.16535 | 2026-10-12 | Learning, Compression, and Meta-Complexity
+  - 2610.06304 | 2026-10-05 | Teaching a Minimalist Machine to Discover Recursive Programs for Arithmetic
+  - 2609.33708 | 2026-09-27 | A Spectral Theory of Compositional Learning
+### emb_indexing [embedding] structural indexing of large formal mathematics libraries for discovering new mathematical structure -> 12
+  - 2610.31011 | 2026-10-22 | Formal-Informal Mathematical Alignment through and beyond Human Annotations
+  - 2610.17090 | 2026-10-12 | What the Machine Invented: Mining New Mathematical Instruments from OpenAI's October 2026 Release of AI-Generated Mathematics
+  - 2606.23959 | 2026-06-22 | Does My Embedding Reflect That $A = B$? Evaluating Mathematical Equivalence in Embedding Models
+  - 2608.07388 | 2026-08-07 | The Banach lattice Lean library
+  - 2604.06107 | 2026-04-07 | Artificial Intelligence and the Structure of Mathematics
+  - 2606.16144 | 2026-06-15 | EconCSLib: A Lean Library for Computational Economics and AI-Assisted Research
+  - 2604.24797 | 2026-04-26 | The Network Structure of Mathlib
+### oa_cegar [openalex] counterexample-guided abstraction refinement -> 12
+  - 10.1007/10722167_15 | 2000-01-01 | Counterexample-Guided Abstraction Refinement
+  - 10.1109/time.2003.1214874 | 2003-01-01 | Counterexample-guided abstraction refinement
+  - 10.1109/tcad.2004.829807 | 2004-06-30 | SAT-Based Counterexample-Guided Abstraction Refinement
+  - 10.1145/876638.876643 | 2003-09-01 | Counterexample-guided abstraction refinement for symbolic model checking
+  - 10.1007/978-3-642-32759-9_4 | 2012-01-01 | Automata Learning through Counterexample Guided Abstraction Refinement
+  - 10.1007/978-3-540-30482-1_23 | 2004-01-01 | Counterexample Guided Abstraction Refinement Via Program Execution
+  - 10.1145/1838552.1838553 | 2010-10-01 | A counterexample-guided abstraction-refinement framework for markov decision processes
+### oa_alg_theories [openalex] algebraic theories Lawvere theories monads universal algebra -> 12
+  - 10.1016/j.entcs.2007.02.019 | 2007-04-01 | The Category Theoretic Understanding of Universal Algebra: Lawvere Theories and Monads
+  - 10.14236/ewic/msfp2006.2 | 2006-07-01 | The Universal Algebra of Computational Effects: Lawvere Theories and Monads
+  - 10.1016/j.entcs.2012.08.002 | 2012-09-01 | Category Theoretic Understandings of Universal Algebra and its Dual: Monads and Lawvere Theories, Comonads and What?
+  - 10.70930/tac/uidgtsv3 | 2016-01-01 | Enriched algebraic theories and monads for a system of arities
+  - 10.1007/s10485-009-9215-2 | 2009-11-10 | Notions of Lawvere Theory
+  - 10.1016/j.entcs.2006.04.025 | 2006-08-01 | Countable Lawvere Theories and Computational Effects
+  - 10.1017/cbo9781107340985.008 | 2003-11-03 | Aspects of Monads
+### oa_grammar_mdl [openalex] minimum description length grammar induction program synthesis -> 12
+  - 10.1561/2500000010 | 2017-07-11 | Program Synthesis
+  - 10.3390/app10238747 | 2020-12-07 | Parsing Expression Grammars and Their Induction Algorithm
+  - 10.48550/arxiv.2602.04892 | 2026-01-30 | Doc2Spec: Synthesizing Formal Programming Specifications from Natural Language via Grammar Induction
+  - 10.1109/tevc.2022.3162324 | 2022-03-25 | A Comprehensive Survey on Program Synthesis With Evolutionary Algorithms
+  - W792171165 | 2011-01-01 | A sequence-length sensitive approach to learning biological grammars using inductive logic programming.
+  - 10.48550/arxiv.1608.04428 | 2016-08-15 | TerpreT: A Probabilistic Programming Language for Program Induction
+  - 10.1145/3290385 | 2019-01-02 | Structuring the synthesis of heap-manipulating programs
+### oa_term_indexing [openalex] term indexing automated theorem proving -> 12
+  - 10.1016/0898-1221(76)90002-x | 1976-01-01 | Complexity and related enhancements for automated theorem-proving programs
+  - 10.1007/3-540-61040-5 | 1995-01-01 | Term Indexing
+  - W1786880746 | 2006-01-01 | Term Indexing for the LEO-II Prover
+  - 10.1007/978-3-540-71070-7_14 | 2008-01-01 | LEO-II - A Cooperative Automatic Theorem Prover for Classical Higher-Order Logic (System Description)
+  - 10.1145/321850.321859 | 1974-10-01 | Automated Theorem-Proving for Theories with Simplifiers Commutativity, and Associativity
+  - W2258906460 | 2007-01-01 | Progress Report on LEO-II -- An Automatic Theorem Prover for Higher-Order Logic
+  - 10.1007/978-3-319-21401-6_26 | 2015-07-25 | The Lean Theorem Prover (System Description)
+### oa_category_ml [openalex] category theory machine learning representation learning -> 12
+  - 10.13052/jwe1540-9589.2213 | 2023-04-20 | Comparison of Machine Learning Based on Category Theory
+  - 10.1109/tkde.2018.2872063 | 2018-09-24 | A Survey of Multi-View Representation Learning
+  - 10.48550/arxiv.2106.07032 | 2021-06-13 | Category Theory in Machine Learning
+  - 10.48550/arxiv.2011.04406 | 2020-11-09 | A Survey of Label-noise Representation Learning: Past, Present and Future
+  - 10.1016/s0079-7421(08)60140-1 | 1993-01-01 | Integrating Theory and Data in Category Learning
+  - 10.1121/1.5133944 | 2019-11-01 | Machine learning in acoustics: Theory and applications
+  - 10.48550/arxiv.2210.07980 | 2022-10-14 | Representation Theory for Geometric Quantum Machine Learning
+### oa_automated_discovery [openalex] automated mathematical discovery concept formation -> 12
+  - 10.1007/978-1-4471-0147-5 | 2002-01-01 | Automated Theory Formation in Pure Mathematics
+  - W184064569 | 2000-01-01 | An Application-based Comparison of Automated Theory Formation and Inductive Logic Programming.
+  - 10.1006/ijhc.2000.0394 | 2000-09-01 | On the notion of interestingness in automated mathematical discovery
+  - W2181085774 | 1985-01-01 | Poof Analysis: A technique for Concept Formation
+  - W2601905967 | 1997-01-01 | The Use of Classification in Automated Mathematical Concept Formation
+  - 10.1038/nrd.2017.232 | 2017-12-15 | Automating drug discovery
+  - W2266500556 | 1987-03-01 | Discovery Systems: From AM to CYRANO
+### oa_abstraction_refinement [openalex] abstraction refinement representation learning algebraic structures -> 12
+  - 10.1145/3158151 | 2017-12-27 | Program synthesis using abstraction refinement
+  - 10.1007/978-3-642-31424-7_25 | 2012-01-01 | Assume-Guarantee Abstraction Refinement for Probabilistic Systems
+  - 10.1007/978-3-031-13185-1_6 | 2022-08-07 | Abstraction-Refinement for Hierarchical Probabilistic Models
+  - 10.1016/s1571-0661(05)82546-0 | 2003-01-01 | A Satisfiability-Based Approach to Abstraction Refinement in Model Checking
+  - 10.1184/r1/6709748 | 2018-01-01 | Assume-Guarantee Abstraction Refinement for Probalistic Systems
+  - W7145865399 | 2021-03-24 | Algebraic Abstraction in Formal Methods
+  - 10.1007/s10626-020-00315-z | 2020-04-22 | Refinements of behavioural abstractions for the supervisory control of hybrid systems

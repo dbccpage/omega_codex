@@ -1,0 +1,182 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.00698",
+    "title": "Equality Saturation as an Abstract Interpretation",
+    "abstract": "Equality saturation is typically described as a technique for exploring program transformations without destructive edits, allowing the simultaneous exploration of many rewriting paths. This perspective is adequate for describing optimizers over term languages, but struggles to encompass important extensions, such as representing contextual rewrites or reasoning about programs with control flow. We instead propose to view equality saturation as an abstract interpretation, where the abstract domain represents variables as symbolic values conforming to a conjunction of equality constraints, and rewriting constitutes a local decreasing iteration that adds new equalities into the conjunction. This perspective affords a natural description of a flow-sensitive equality saturation and applies to programs with unstructured control flow. Standard abstract domains can be combined with equality saturation - we show that e-class analysis, a previously proposed analysis framework for e-graphs, constitutes adding analysis constraints over symbolic values into our domain. We describe how our abstract domain can be efficiently represented using versioned e-graphs. We implement equality saturation as an abstract interpretation in a prototype tool - we demonstrate its analysis capabilities on example programs and its efficiency due to a formulation of relational versioned equality saturation.",
+    "publicationDate": "2026-12-01T01:41:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Equality Saturation as an Abstract Interpretation\nRUSSEL ARBORE, University of California, Berkeley, USA\nALVIN CHEUNG, University of California, Berkeley, USA\nMAX WILLSEY, University of California, Be..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Equality Saturation as an Abstract Interpretation\nRUSSEL ARBORE, University of California, Berkeley, USA\nALVIN CHEUNG, University of California, Berkeley, USA\nMAX WILLSEY, University of California, Be..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.01198",
+    "title": "Associativity and Commutativity in Equality Saturation",
+    "abstract": "Equality saturation is a promising technique for program optimization which sidesteps the phase ordering problem. However, current e-graph implementations grow exponentially large, even for simple examples. Many practical applications involve associative and commutative (AC) operators. We present an extension of relational e-matching that handles AC operators natively by storing terms as multisets. Preliminary results show that equality saturation modulo AC uses asymptotically less memory in certain cases.",
+    "publicationDate": "2026-10-01T07:10:43.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Associativity and Commutativity in Equality Saturation\nTARIK ROSIN, Saarland University, Germany\nMARCEL ULLRICH, Saarland University, Germany\nSEBASTIAN HACK, Saarland University, Germany\nEquality satu..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Associativity and Commutativity in Equality Saturation\nTARIK ROSIN, Saarland University, Germany\nMARCEL ULLRICH, Saarland University, Germany\nSEBASTIAN HACK, Saarland University, Germany\nEquality satu..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.26432",
+    "title": "E-Layout: Layout-Stage Logic Restructuring via RL-Optimized Equality-Saturated Graph Retrieval-Augmented Generation",
+    "abstract": "Achieving high sign-off performance in advanced ICs increasingly depends on layout-stage optimization under realistic physical conditions. While recent efforts have moved toward synthesis-layout fusion, most existing works still focus on bringing estimated physical information earlier into synthesis, whose optimization does not fully correlate with real layout-stage behavior. Meanwhile, layout-stage optimization remains largely restricted to a fixed logic structure, relying mainly on buffering and sizing. This fundamentally constrains the optimization space under realistic physical conditions. To address this, we present E-Layout, an ML-driven framework for post-placement layout restructuring. E-Layout jointly optimizes logic transformation and physical implementation across multiple subcircuits under design-level timing feedback. This enables the selection of the most timing-beneficial set of disjoint restructured subcircuits to form the optimized circuit. Specifically, it first constructs equivalence-preserving logic alternatives via e-graph equality saturation, then couples logic selection with physical realization through a graph-based retrieval-augmented generation (RAG) model, and finally refines these local logic-physical decisions with reinforcement learning under design-level timing feedback. Evaluated on 9 diverse designs, it achieves on average 6% TNS improvement and 2% WNS improvement, while even reducing area by 1%, over an industry-leading commercial physical design flow.",
+    "publicationDate": "2026-10-19T13:56:48.000Z",
+    "votes": 12,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "E-Layout: Layout-Stage Logic Restructuring via RL-Optimized\nEquality-Saturated Graph Retrieval-Augmented Generation\nWenji Fang\n1†\n, Rongjian Liang\n2\n, Yi-Chen Lu\n3†\n, Cunxi Yu\n2,4\n,\nChen Chen\n4\n, Shan..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": ".... Specifically,\nit first constructs equivalence-preserving logic alternatives via e-\ngraph equality saturation, then couples logic selection with physical\nrealization through a graph-based retrieval-a..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.04180",
+    "title": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
+    "abstract": "E-graph extraction requires an acyclic program, yet equality saturation naturally introduces cycles. Existing extractors either enforce acyclicity at additional solving cost or break cycles heuristically, potentially discarding optimal solutions. We show that not all e-graph cycles are equal. Some cycles can be eliminated losslessly by removing e-nodes that are intrinsically unrealizable (local-dead) or cannot participate in any legal extraction of the designated root (root-context-dead). The remaining cycles encode incompatible dependency orders among individually legal extractions, a property we call topological choice freedom. Breaking any such residual cycle through e-node deletion necessarily sacrifices a legal extraction. We formalize this distinction by establishing a bijection between legal DAG extractions and inclusion-minimal B-hyperpaths in a directed B-hypergraph, reducing dead-node identification to established hypernetwork problems. Local-dead e-nodes can be identified in polynomial time, while exact root-context analysis takes linear time on acyclic e-graphs but is NP-hard in general. Exhaustive validation on 1062 small e-graphs confirms that semantic pruning preserves every legal extraction. Across the 87 real e-graphs from the XEG evaluation, local-dead removal eliminates 8.2% of all e-nodes, and lossless pruning makes 12 of the 70 cyclic e-graphs entirely acyclic. Our implementation is publicly available at https://github.com/ZenuSunB/Eclear.git.",
+    "publicationDate": "2026-12-02T17:06:26.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...EST Co., Ltd.\nChina\nlihuawei@ict.ac.cn\nAbstract\nE-graph extraction requires an acyclic program, yet equality satura-\ntion naturally introduces cycles. Existing extractors either enforce\nacyclicity at ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ering → Compilers; • Theory of\ncomputation → Graph algorithms analysis.\nKeywords\ne-graphs, equality saturation, extraction, directed hypergraphs, B-\nhyperpaths\n1 Introduction\nEquality saturation [14, ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.14527",
+    "title": "Equality saturation theory exploration à la carte",
+    "abstract": "Rewrite rules are critical in equality saturation, an increasingly popular technique in optimizing compilers, synthesizers, and verifiers. Unfortunately, developing high-quality rulesets is difficult and error-prone. Recent work to automatically infer rewrite rules does not scale to large terms or grammars. Users struggle to guide inference and incrementally construct rulesets because existing rule inference tools are monolithic and opaque. As a result, most equality saturation users still manually develop and maintain rulesets.\nThis paper proposes Enumo, a new domain-specific language for programmable theory exploration. Enumo provides a small set of core operators that enable users to strategically guide rule inference and incrementally build rulesets. Short Enumo programs easily replicate results from state-of-the-art tools like Ruler, but Enumo programs can also scale to infer deeper rules from larger grammars than prior approaches. Enumo's composable operators even facilitate developing new strategies for ruleset inference. We introduce a new fast-forwarding strategy which does not require evaluating terms in the target language, and thus supports domains that were out of scope for prior work. Enumo is also easy to extend: two new operators suffice to incorporate large language models into rule inference, where they complement guided search.\nWe evaluate Enumo and fast-forwarding across a variety of domains. Compared to state-of-the-art techniques, Enumo can synthesize better rulesets over a diverse set of domains, in some cases matching the effects of manually developed rulesets in systems driven by equality saturation.",
+    "publicationDate": "2026-09-13T14:06:39.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Equality saturation theory exploration `a la carte\nA N JA L I PA L\nUniversity of Washington, USA\n(email: anjalip@cs.washington.edu)\nB R E T T S A I K I\nUniversity of Washington, USA\n(email: bsaiki@cs...."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Equality saturation theory exploration `a la carte\nA N JA L I PA L\nUniversity of Washington, USA\n(email: anjalip@cs.washington.edu)\nB R E T T S A I K I\nUniversity of Washington, USA\n(email: bsaiki@cs...."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2605.28694",
+    "title": "E-Path: Equality Saturation for Control-Flow Graphs",
+    "abstract": "Modern equality saturation systems excel at expression-level rewrites by exploring large spaces of equivalent programs without suffering from the phase-ordering problem. How- ever, these systems struggle to represent equivalence directly over arbitrary control-flow graphs, often requiring normal- ization into structured or tree-like forms before optimization can occur. We present the E-Path data structure, a prototype frame- work for equality-saturation-style optimization over control- flow graphs. Instead of representing congruence between individual expressions, the E-Path records equivalence be- tween instruction sequences embedded within a compiler intermediate representation. In this prototype, E-Path is in- stantiated over a restricted ANF-based control-flow graph used in a compiler backend, but the model itself is intended to be IR-agnostic. By treating instruction sequences as the fundamental unit of congruence, the E-Path enables non-destructive optimiza- tion of loops and other control-flow structures while preserv- ing multiple equivalent program variants simultaneously. This allows classical CFG optimizations to be expressed as rewrite-driven transformations without destructive mutation of the underlying graph.",
+    "publicationDate": "2026-05-27T16:20:44.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "E-Path: Equality Saturation for Control-Flow Graphs\nGuillermo Garcia\nAbstract\nModern equality saturation systems excel at expression-level\nrewrites by exploring large spaces of equivalent programs\nwit..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "E-Path: Equality Saturation for Control-Flow Graphs\nGuillermo Garcia\nAbstract\nModern equality saturation systems excel at expression-level\nrewrites by exploring large spaces of equivalent programs\nwit..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.12330",
+    "title": "Unleashing the Power of Equality Saturation for Tensor Program Superoptimization",
+    "abstract": "Efficient GPU implementations of tensor programs often require joint optimization of high-level algebraic formulations and low-level execution strategies. However, the resulting search space grows rapidly as transformations combine across operators, making joint optimization difficult to scale. We present EqiForge, a tensor program superoptimizer based on equality saturation. Its unified IR represents high-level tensor expressions and tiled computations in a single expression language. By composing equality rules, EqiForge derives fused implementations such as FlashAttention-style kernels directly from tensor expressions. Early compaction prunes redundant partial programs before completion, while subgraph composition extends the search to larger graphs. Across tensor-program benchmarks, EqiForge achieves a geometric mean speedup of 1.32x and a maximum of 2.74x over the fastest available baseline per configuration. Its attention kernels outperform FlashAttention by up to 1.87x in decode and approach its performance in prefill. EqiForge also discovers new implementations that outperform this http URL on various Transformer layers, including QK-normalized MLA (3.16x) and mHC (5.84x).",
+    "publicationDate": "2026-09-11T01:26:07.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Unleashing the Power of Equality Saturation for\nTensor Program Superoptimization\nQi Zhan\nZhejiang University\nHangzhou, China\nqizhan@zju.edu.cn\nXing Hu\n∗\nZhejiang University\nHangzhou, China\nxinghu@zju...."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Unleashing the Power of Equality Saturation for\nTensor Program Superoptimization\nQi Zhan\nZhejiang University\nHangzhou, China\nqizhan@zju.edu.cn\nXing Hu\n∗\nZhejiang University\nHangzhou, China\nxinghu@zju...."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.32353",
+    "title": "Saturation in three-uniform Berge hypergraphs: the five-star spectrum and the $K_4$ saturation number",
+    "abstract": "For a graph \\(G\\), a hypergraph is Berge-\\(G\\)-saturated if it contains no Berge copy of \\(G\\), but adding any missing hyperedge creates one. We determine the complete saturation spectrum of three-uniform Berge five-stars for every order. For \\(n\\ge7\\), every integer from \\(\\lceil4n/3\\rceil-3\\) to \\(2n-5\\) occurs; the additional values depend only on \\(n\\) modulo five. The structural ingredient is a sharp bound on the remainder after deleting all complete five-vertex components: for an \\(n\\)-vertex, \\(m\\)-edge Berge-five-star-saturated hypergraph, this remainder has at most \\(15(2n-m)/7\\) vertices. We characterize all equality cases. We also prove that every three-uniform Berge-\\(K_4\\)-saturated hypergraph on \\(n\\ge7\\) vertices has at least \\(n\\) edges. Together with known constructions, this determines its saturation number for every order and settles the conjecture of Chen, He, and Xie; the new lower bound covers the previously unresolved orders \\(9\\le n\\le95\\). Both arguments use the distinct representatives forced by saturation to obtain local incidence constraints. For five-stars these constraints bound the size of the remainder and characterize equality. For \\(K_4\\), they reduce a putative counterexample to a configuration on at most eight vertices; incidence estimates and a sharp bound on the vertices covered by short cycles in a bipartite graph exclude all remaining cases.",
+    "publicationDate": "2026-10-23T08:46:50.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ve-star-saturated hypergraph, this\nremainder has at most 15(2n − m)/7 vertices. We characterize all equality cases. We also\nprove that every three-uniform Berge-K\n4\n-saturated hypergraph on n ≥ 7 vert..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Saturation in three-uniform Berge hypergraphs:\nthe five-star spectrum and the K\n4 \nsaturation number\nXuanYu Cao\n∗ \nYuan Lai\n† \nChunxiang Wang\n‡\nAbstract\nFor a graph G, a hypergraph is Berge-G-saturate..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.36620",
+    "title": "ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting",
+    "abstract": "E-graph-based equality saturation has become a standard approach for RTL optimization by expanding the RTL design space via equivalence-preserving rewrites. However, performance estimation remains challenging, as static cost models are inaccurate while synthesis-based evaluation is expensive. In contrast, recent LLM-based RTL optimization methods directly generate optimized designs but still struggle to ensure correctness and performance. To address this limitation, we propose ROOT, a synthesis-guided rewrite trajectory learning framework for RTL optimization. ROOT reframes RTL optimization as a trajectory prediction problem, where high-quality rewrite sequences are extracted from the e-graph saturation process under synthesis feedback supervision and treated as expert demonstrations. These trajectories are used to learn reusable optimization policies that generalize to unseen RTL designs. We encode the recovered trajectories into position-aware RTL graph representations and train a heterogeneous graph neural network (HGNN) to predict node-level rewrite actions via a progressive multi-stage imitation learning scheme. At inference time, ROOT directly generates optimization trajectories without e-graph search or synthesis evaluation, and produces optimized RTL by executing predicted trajectories while preserving equivalence. Experiments on RTL benchmarks show that ROOT reduces end-to-end optimization runtime by over 90% compared with conventional e-graph-based workflows, while achieving quality of results (QoR) comparable to the best designs found under a bounded e-graph search budget.",
+    "publicationDate": "2026-12-22T09:24:11.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "....hk\n‡ \nShanghai Jiao Tong University, Shanghai, China\nwangxuhang@sjtu.edu.cn\nAbstract—E-graph-based equality saturation has become a\nstandard approach for RTL optimization by expanding the\nRTL design ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...anghai Jiao Tong University, Shanghai, China\nwangxuhang@sjtu.edu.cn\nAbstract—E-graph-based equality saturation has become a\nstandard approach for RTL optimization by expanding the\nRTL design space via..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.16069",
+    "title": "On the saturation number of the kite graph",
+    "abstract": "For a fixed graph $H$, a graph $G$ is $H$-saturated if $G$ does not contain a copy of $H$, but adding any edge $e \\in E(\\overline{G})$ to $G$ creates a copy of $H$. The saturation number $\\mathrm{sat}(n,H)$ is the minimum number of edges in an $H$-saturated graph on $n$ vertices. Let $K$ be the kite graph, formed by removing one edge from $ K_4$ and then attaching a pendant edge to a vertex of degree two in the resulting this http URL this paper, we first establish a relationship between connectivity and $K$-saturated graphs, and subsequently determine the saturation number of the kite graph $K$. Moreover, we completely characterize all extremal this http URL result provides a partial answer to a problem raised by Hua and Peng [Discrete Math. 349 (2026) 114674].",
+    "publicationDate": "2026-08-17T04:01:22.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "On the saturation number of the kite graph\nHuanying Bian\n∗\n, Qing Cui\n†\n, Shengjin Ji\n‡§\n, Fuhong Ma\n¶\nAbstract\nFor a fixed graph H, a graph G is H-saturated if G does not contain a copy of H, but add..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...does not contain a copy of H, but for any edge\ne /∈ E(G), the graph G + e contains a copy of H. The saturation number of H, denoted by sat(n, H), is\nthe minimum size of an H-saturated graph on n verti..."
+      }
+    ]
+  }
+]

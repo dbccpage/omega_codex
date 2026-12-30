@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2611.35475",
+    "title": "EmbroMaster: Controllable Multi-Stitch Embroidery Synthesis with Craft-Aware Planning",
+    "abstract": "Generating embroidery takes more than imitating thread texture: a model must decide which stitch suits each region and render several distinct stitches together in one image. However, current generative models lack the embroidery knowledge to plan which stitch a region should use. Even when specific rules are given, they still struggle to render multiple stitches in one image. In this paper, we present EmbroMaster to address these problems. We first construct StitchAtlas, a multi-stitch embroidery dataset. We collect real embroidery samples and train models on them to expand the dataset with high-quality synthetic images, along with stitch craft knowledge collected from embroidery experts. We then introduce a craft-aware planning agent. It takes a flat design and user constraints as input and produces a structured stitch plan, called an embroidery blueprint, that assigns a stitch to each region. Finally, we develop a multi-stitch synthesis pipeline that follows the blueprint to generate embroidery images and supports interactive, region-level stitch editing. Experiments on six stitch types demonstrate that our method achieves better generation quality than existing methods. Embroidery experts also rate our results higher on stitch assignment appropriateness and visual realism, suggesting the potential of our method for various application scenarios. Our project page is available at https://njuczl.github.io/EmbroMaster/.",
+    "publicationDate": "2026-11-26T03:33:38.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "EmbroMaster: Controllable Multi-Stitch Embroidery Synthesis with\nCraft-Aware Planning\nZhanlin Chen\n1,∗\n, Zheng Gu\n2,∗\n, Hao Liang\n1\n, Wenhua Shi\n3,†\n, Xin Jin\n4,5\n, Jing Huo\n1,†\n, Yang Gao\n1\n1\nState K..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "Style: Decorative Stitch Budget: two Style: Realistic Stitch Budget: three\nEmbroMasterFLUX.1 Kontext FLUX.1 Kontext EmbroMaster\nknot\nplain\nlongshort\ncrisscross\n\"Convert the flat design into Su embroid..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "10.64898/2026.06.03.729557",
+    "title": "STITCH: Spatial Transcriptomics Imputation via Flow Matching with Internal Learning",
+    "abstract": "Spatial transcriptomics datasets frequently suffer from spatial gaps and missing regions due to sectioning artifacts, tissue damage, and the high cost of sequencing that limits tissue coverage. We present STITCH, a scalable and robust generative framework for multidimensional virtual spatial transcriptomics reconstruction. STITCH models intrinsic spatial-transcriptomic patterns directly from individual tissue samples, enabling reconstruction without requiring external reference atlases or matched histological image priors. The framework adopts a decoupled architecture that separates spatial morphology restoration from transcriptomic generation. STITCH first compresses high-dimensional transcriptomic profiles into a low-dimensional latent representation through a spatial-aware graph autoencoder. For 3D cross-slice gaps, STITCH employs optimal transport-conditioned flow matching for spatial reconstruction, whereas 2D in-slice damage is repaired through an internal learning strategy. To generate the corresponding transcriptomic profiles, STITCH establishes a point-wise conditional flow matching model in the latent space. This module achieves linear computational complexity, enabling continuous 3D atlas reconstruction of over 11 million cells within 5 hours on a single commodity GPU. Extensive evaluations across diverse spatial transcriptomics platforms, spanning both single-cell and spot-level technologies, demonstrate that STITCH consistently preserves transcriptomic identities, spatial topologies, and anatomical continuity. STITCH provides a scalable and platform-compatible computational framework for reconstructing high-resolution continuous spatial transcriptomic atlases. \\textbf{Author Summary:} Spatial transcriptomics reveals where genes are expressed within tissues, but experiments often capture only sparse tissue sections and may also suffer from tissue damage or missing regions. We developed STITCH, a computational framework for reconstructing these missing regions without requiring external reference atlases or matched histological images. A key innovation of STITCH is its internal-learning strategy, which learns spatial and transcriptomic patterns directly from the observed tissue itself. This allows STITCH to reconstruct 3D cross-slice gaps and repair 2D in-slice damage within a unified framework. Compared with existing methods, STITCH achieved more accurate reconstruction of gene-expression patterns and cell identities, better preserved anatomical continuity, reduced topological artifacts, and substantially improved computational efficiency across multiple spatial transcriptomics datasets. Its scalable design enabled the construction of a continuous three-dimensional mouse-brain atlas of more than eleven million cells from a sparse dataset of approximately one million measured cells in about five hours on a single commodity GPU. STITCH therefore provides a practical approach for recovering more complete tissue information and constructing large-scale continuous spatial transcriptomic atlases.",
+    "publicationDate": "2026-06-06T00:00:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "STITCH: Spatial Transcriptomics Imputation via Flow Matching with\nInternal Learning\nSui Wang\n1,‡\n, Xinyu Wang\n1,‡\n, Qiangwei Peng\n1\n, Tiejun Li\n1,2,3,∗\n1 \nLMAM and School of Mathematical Sciences, Pek..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "STITCH: Spatial Transcriptomics Imputation via Flow Matching with\nInternal Learning\nSui Wang\n1,‡\n, Xinyu Wang\n1,‡\n, Qiangwei Peng\n1\n, Tiejun Li\n1,2,3,∗\n1 \nLMAM and School of Mathematical Sciences, Pek..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.13176",
+    "title": "Fix the Match, Not the Solver: STITCH -- a Self-Supervised Compatibility Measure for Eroded Visual Puzzles",
+    "abstract": "Unlike the clean and pixel-aligned complete pieces of standard jigsaw benchmarks, real-world puzzle fragments lose their boundary regions to erosion, destroying the signal that classical compatibility measures (CMs) rely on. We first re-establish, via oracle experiments, that the CM, not the solver, is the performance bottleneck: with a perfect CM, even a simple greedy solver achieves perfect reconstruction. This motivates STITCH, a self-supervised CM that sidesteps missing boundaries by comparing frozen ViT patch tokens from piece interiors via a lightweight cross-attention head (~249K trainable parameters), trained without manual annotation. Plugged into unchanged compatibility-based solvers, STITCH reaches .992/.954 Abs/Perf on JPwLEG-5 (+.629 Perf over the best prior method), nearly saturating the benchmark. On a new ImageNet 7x7 benchmark, it outperforms all alternatives, including inpaint-then-match pipelines built on modern generative models. Importantly, performance remains robust across erosion levels and generalizes to puzzles with over 40% missing pieces without retraining. Trained on the recent GAP datasets of irregular, heavily eroded fragments, the same CM recipe enables compatibility-based solvers to surpass recent learning-based solvers on GAP-3 and GAP-5. Since this leap in performance is achieved by a pluggable CM module, the takeaway is clear: fix the match, not the solver.",
+    "publicationDate": "2026-10-09T08:03:16.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Fix the Match, Not the Solver:\nSTITCH – A Self-Supervised Compatibility Measure for Eroded Visual Puzzles\nNadav Alali, Ohad Ben-Shahar\nBen-Gurion University of the Negev, Israel\nAbstract\nUnlike the cl..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "... heavily eroded fragments, the same CM\nrecipe enables compatibility-based solvers to surpass recent\nlearning-based solvers on GAP-3 and GAP-5. Since this leap\nin performance is achieved by a pluggable..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.06078",
+    "title": "SysPilot: Cross-Library Performance Autotuning via Library Performance Contracts",
+    "abstract": "Modern scientific and machine-learning applications compose many independently developed libraries. When these libraries run together, their independently managed runtimes can oversubscribe shared resources: using the same CPU cores, fighting over GPUs, or contending for memory bandwidth. Avoiding such contention requires careful configuration across library boundaries. Existing autotuners do not directly investigate what resources are shared between libraries, which runtime signals correlate with interference. As a result, they are inefficient for finding optimal configurations to mitigate contention.\nThis paper presents SysPilot, a cross-library performance autotuning system based on Library Performance Contract (LPC). A Library Performance Contract captures a library's resource demands, assumptions, controls, and observability signals in LPCL, a specification language for describing library resource requirements. SysPilot synthesizes contracts from documentation and code artifacts, composes contracts from the libraries used by an application, derives resource-conflict hypotheses, profiles the application to validate those hypotheses, and selects candidate configurations. This design makes the Library Performance Contract a reusable unit of performance knowledge: a contract for a library can be reused across many applications that depend on that library. We evaluate SysPilot on a benchmark suite of cross-library contention scenarios. The results show that SysPilot matches the performance of autotuners that rely on application-specific manual information while retaining cross-application reuse. Compared with general-purpose autotuners such as OpenTuner and SMAC3, SysPilot improves benchmark performance metrics by up to an additional 38% over the best configuration found by these autotuners, while using 3x fewer runs.",
+    "publicationDate": "2026-11-04T07:20:45.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "SysPilot: Cross-Library Performance Autotuning via\nLibrary Performance Contracts\nYineng Yan\nyinengy@utexas.edu\nUniversity of Texas at Austin\nAustin, TX, USA\nHaowei Chen\nhwchen@cs.utexas.edu\nUniversity..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...\nUniversity of Texas at Austin\nAustin, TX, USA\nMicrosoft\nUSA\nAbstract\nModern scientific and machine-learning applications com-\npose many independently developed libraries. When these\nlibraries run tog..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.34127",
+    "title": "STITCH-RAG: Spatio-Temporal Influence Tracing over Topic Hypergraphs for Multi-Hop Retrieval-Augmented Generation",
+    "abstract": "Multi-hop retrieval-augmented generation requires a retriever to connect evidence distributed across documents while preserving a concise, faithful generation context. Existing indexes leave two complementary gaps: chunk-based RAG can break cross-passage evidence chains, whereas an unlabeled pairwise projection without generating-topic provenance cannot jointly preserve topic-level co-participation and per-occurrence entity descriptions. We propose STITCH-RAG, a hypergraph-based framework with three coupled components. First, a semi-merged topic hypergraph encodes multi-entity co-participation as topic-summary hyperedges while retaining per-chunk entity states linked by canonical-name equivalence. Second, spatio-temporal influence bridging propagation (STIBP) combines topic-space propagation with deterministic chunk-index linkage across name-equivalent states under frequency-adaptive decay. Third, continuous STIBP scores replace binary entity-match seeds in localized Personalized PageRank (PPR). We characterize the condition under which this prior assigns more PPR mass to ground-truth evidence than a binary prior. Under the reported protocol, STITCH-RAG attains the highest reported Contain-Acc and LLM-Acc point estimates among the compared methods on HotpotQA and 2WikiMultiHopQA, and higher Recall@8 than the methods included in the standardized retrieval comparison. Results on the mixed-domain benchmark remain auxiliary preference-based evidence because only LLM-judged accuracy is available.",
+    "publicationDate": "2026-09-28T02:05:31.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "STITCH-RAG: Spatio-Temporal Influence Tracing over Topic Hypergraphs for\nMulti-Hop Retrieval-Augmented Generation\nHaodong Yang, Mengzhu Chen, Jia Cai\n∗\nSchool of Statistics And Data Science, Guangdong..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...match initialization\nwith graded, context-aware diffusion. On HotpotQA, 2Wiki-\nMultiHopQA, and Mix, STITCH-RAG attains the highest\nreported Contain-Acc and LLM-Acc point estimates under\nthe stated pro..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.25126",
+    "title": "Trackable Skill Library Lifecycle Management for Agentic Reinforcement Learning",
+    "abstract": "Skill-augmented agentic RL has emerged as an effective approach to improving LLM agents on long-horizon tasks. Despite this progress, individual skills may follow distinct trajectories as the policy evolves, with some becoming redundant after the model internalizes their capabilities, others remaining valuable as external scaffolding, and still others turning harmful. However, existing skill library systems fail to identify each skill's true contribution due to free-riding among co-retrieved skills, difficulty confounding across tasks, and the absence of skill-specific counterfactual evidence, which prevents reliable skill lifecycle management. We propose TrackRL, an agentic RL framework where skill tracking drives skill library full lifecycle management. Specifically, within each GRPO group, we turn grouped sampling into online randomized controlled experiments. Independent random injection and within-group contrasts on the same task isolate each skill's true contribution, and reliability-weighted aggregation accumulates evidence across groups. As evidence accumulates, we continuously track skill utility, which measures the skill's causal contribution as external scaffolding, and model mastery, which reflects how far the corresponding capability has been internalized. Along this line, we formulate skill lifecycle management as an evidence-gated state-transition process that governs each skill from generation and admission through protected incubation to retention, retirement, or removal, while a soft capacity bound controls library growth. Experiments show that TrackRL outperforms recent skill-augmented RL baselines in both library-assisted and skill-free evaluation, with further analyses revealing how skill value shifts during policy learning and how evidence-driven state transitions shape skill library evolution. Our code is available at this https URL.",
+    "publicationDate": "2026-10-18T09:15:03.000Z",
+    "votes": 7,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Trackable Skill Library Lifecycle Management\nfor Agentic Reinforcement Learning\nXi Zhu\n1,* \nYuanlin Duan\n1,* \nChangyi Yang\n2 \nKai Mei\n1\nRiyang Bao\n1 \nShichao Zhu\n3 \nDimitris N. Metaxas\n1\n1\nRutgers Uni..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Trackable Skill Library Lifecycle Management\nfor Agentic Reinforcement Learning\nXi Zhu\n1,* \nYuanlin Duan\n1,* \nChangyi Yang\n2 \nKai Mei\n1\nRiyang Bao\n1 \nShichao Zhu\n3 \nDimitris N. Metaxas\n1\n1\nRutgers Uni..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.19074",
+    "title": "RLLBC-Lib: An Educational Code Library for Reinforcement Learning and Learning-Based Control",
+    "abstract": "Reinforcement learning (RL) is an exciting concept as well as a remarkable success story worth sharing. However, RL builds on rather complex interactions between different objects that play out over several cycles. Such dynamics are often best explained with an easily accessible implementation. We present RLLBC-Lib, a carefully crafted code library with the goal of lowering the entry barrier for students and other learners of RL in the context of learning-based control. At its heart, RLLBC-Lib comprises a comprehensive library of tabular RL approaches to enforce a clear understanding of the theoretical foundations. A deep RL library follows the same design principles, underscoring the parallels between simple tabular and state-of-the-art deep RL approaches. Additionally, RLLBC-Lib provides a collection of implementations illustrating core RL principles and contrasting RL to other learning-based control approaches. Finally, RLLBC-Lib provides an ideal basis for creating programming assignments with automated grading.",
+    "publicationDate": "2026-09-16T17:15:59.000Z",
+    "votes": 3,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "RLLBC-Lib: An Educational Code Library for\nReinforcement Learning and Learning-Based Control\nBernd Frauenknecht, Emma Cramer, Artur Eisele, Paul Kruse,\nLukas Kesper, Jonas Hertrampf, Ramil Sabirov, Jy..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "RLLBC-Lib: An Educational Code Library for\nReinforcement Learning and Learning-Based Control\nBernd Frauenknecht, Emma Cramer, Artur Eisele, Paul Kruse,\nLukas Kesper, Jonas Hertrampf, Ramil Sabirov, Jy..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.01215",
+    "title": "REFACTOR-VLA: Unsupervised Library Learning of Typed Motor Programs",
+    "abstract": "Most vision-language-action (VLA) models -- OpenVLA, $\\pi_0$, RT-2, RDT-1B -- are monolithic: they emit raw motor commands or short action chunks without organizing behavior into reusable abstractions, so they degrade on long-horizon tasks and resist interpretation. Existing skill-discovery methods sidestep the core question of when two action sequences are behaviorally equivalent, either clustering contrastive embeddings or delegating the judgment to a language model uncalibrated to the robot's dynamics. We introduce REFACTOR-VLA, a wake/sleep system for learning reusable skills. Its sleep phase clusters motor-program fragments under a Behavioral-Equivalence Kernel (BEK) computed from rollouts of a learned latent world model $M_\\phi$; its wake phase emits typed lambda terms over a Hindley--Milner-inspired vocabulary, consumed by a library-conditioned rectified-flow action decoder. Abstractions are admitted only if they pass Minimum Description Length and return-preservation gates. On LIBERO we report two findings. First, enlarging the world model from 188M to 430M parameters worsened performance on 4 of 4 suites, so capacity alone does not help. Second, the training objective matters far more: adding an auxiliary supervised contrastive (InfoNCE) loss during world-model warmup substantially improves sleep-phase clustering, giving Normalized Mutual Information at $n=3$ seeds of $0.462 \\pm 0.021$ (object), $0.867 \\pm 0.025$ (spatial), $0.915 \\pm 0.013$ (goal) and $0.754 \\pm 0.010$ (LIBERO-10), and beating the strongest published baseline on all 4 suites by a mean $\\Delta = +0.184$. Across providers ($n=12$) the 95% bootstrap confidence interval for mean pairwise NMI is $[0.683, 0.729]$ (mean $0.705$). The sleep phase also yields the first real-LIBERO task-language library: the decoder uses 2 of 3 admitted abstractions and rewrites all 256 sampled demonstrations.",
+    "publicationDate": "2026-09-01T13:19:05.000Z",
+    "votes": 8,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "REFACTOR-VLA: Unsupervised Library Learning of\nTyped Motor Programs\nRiyaaz Shaik Chandru Venkataraman\nApple\nriyaazs@apple.com\nAbstract\nMost current vision-language-action (VLA) models—such as OpenVLA,..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "REFACTOR-VLA: Unsupervised Library Learning of\nTyped Motor Programs\nRiyaaz Shaik Chandru Venkataraman\nApple\nriyaazs@apple.com\nAbstract\nMost current vision-language-action (VLA) models—such as OpenVLA,..."
+      }
+    ]
+  }
+]

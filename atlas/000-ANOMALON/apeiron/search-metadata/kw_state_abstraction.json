@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.20254",
+    "title": "Asymptotically Optimal Control Synthesis for Unknown Stochastic Systems via Interval Set-Valued MDP Abstraction",
+    "abstract": "Formal control synthesis for stochastic systems with unknown dynamics is often performed through finite abstractions into Uncertain Markov Decision Processes (UMDPs). Recently a new UMDP class, namely, set-valued MDPs (SMDPs), has been proposed for abstraction of stochastic systems with known dynamics. In this model-based setting and considering specifications given as temporal logics, such abstractions lead to better bounds in the probability that the system at hand satisfies its specifications. Furthermore, SMDPs exhibit asymptotic optimality: the bounds on the satisfaction probability are guaranteed to converge to the optimal satisfaction probability of the original system as the state-space discretization is refined. In this work we generalize the SMDP class by introducing \\emph{Interval Set-valued} MDPs (ISMDPs). This UMDP is constructed from trajectory data, which enables abstraction-based control synthesis for unknown stochastic systems. Our framework synthesizes a controller for the unknown system via robust value iteration on the ISMDP, which provides satisfaction guarantees that hold with high confidence. Additionally, we ensure efficient control synthesis by developing a dedicated synthesis algorithm for ISMDPs. We also design an abstraction-refinement framework that, by iteratively refining the partition and gathering more data, guarantees asymptotic optimality. We prove that, for any given (non-zero) near-optimality bound, the refinement scheme terminates in finite time, producing a certified near-optimal controller with high confidence. We numerically validate our method through benchmarks from the literature, showcasing the soundness of our method and its ability to attain tight near-optimality thresholds, as opposed to IMDP-based methods.",
+    "publicationDate": "2026-12-12T21:31:44.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ty are guaranteed to converge to the optimal\nsatisfaction probability of the original system as the state-space\ndiscretization is refined. In this work we generalize the SMDP class\nby introducing Inte..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Asymptotically Optimal Control Synthesis for Unknown\nStochastic Systems via Interval Set-Valued MDP Abstraction\nIbon Gracia\n✉\nibon.gracia@colorado.edu\nUniversity of Colorado Boulder\nUSA\nMorteza Lahija..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.20165",
+    "title": "Inverse Reinforcement Learning under State Abstractions",
+    "abstract": "We study inverse reinforcement learning (IRL) when the expert's demonstrations are available only at the level of an abstract Markov decision process (MDP) obtained by state aggregation of a high-fidelity concrete MDP. This setting arises naturally when an expert operates in a low-fidelity simulator, while the goal is to recover a reward on the full concrete state space. Within the maximum-entropy IRL framework, we define the lifted abstract feasible reward set: the set of all concrete rewards obtained by lifting rewards consistent with the abstract expert policy. We then analyze the distance from the true concrete reward to this lifted set. Under exact model-irrelevance abstractions, the distance is zero; under approximate model-irrelevance, we derive explicit bounds in terms of the abstraction quality parameters. We further show how these distance bounds yield suboptimality bounds for planning with lifted abstract rewards rather than the true concrete reward. For comparison, we also establish a maximum-entropy analogue of classical abstraction suboptimality bounds. Finally, experiments on randomly generated MDPs confirm the theory and show that a minimum-span reward heuristic performs well in practice.",
+    "publicationDate": "2026-12-12T18:18:22.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Inverse Reinforcement Learning under State Abstractions\nAlperen Tercan Mohamad Louai Shehab Necmiye Ozay\nAbstract— We study inverse reinforcement learning (IRL)\nwhen the expert’s demonstrations are av..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Inverse Reinforcement Learning under State Abstractions\nAlperen Tercan Mohamad Louai Shehab Necmiye Ozay\nAbstract— We study inverse reinforcement learning (IRL)\nwhen the expert’s demonstrations are av..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.13676",
+    "title": "Windowed A-K-MDP",
+    "abstract": "Markov decision processes (MDPs) are used to support decision-making in conservation of biodiversity, but policies, even over small state spaces, can be difficult to interpret for conservation managers. K-MDP methods address this problem by building simpler MDPs with at most K abstract states. We show that the previously proposed A-K-MDP algorithm that relies on selecting a discretisation divisor using binary search can skip better abstract states. To fix this issue, we propose Windowed A-K-MDP, an algorithm that generates every distinct feasible partition induced within a declared divisor window and evaluates candidates until reaching the ideal value loss (J = 0) or exhausting the family of candidates. Across 33 K-MDP instances, Windowed improved 25 and tied 8.",
+    "publicationDate": "2026-09-12T03:01:17.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...re used to support decision-making in conser-\nvation of biodiversity, but policies, even over small state spaces, can be difficult\nto interpret for conservation managers. K-MDP methods address this pr..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...loss of performance (value loss = 2.8%) [Ferrer-Mestres et al.,\n2020].\nIn A-K-MDP, the action/value abstraction ϕ\na\n∗\nd \ngroups states sharing an optimal action and a discre-\ntised optimal value. Its ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.25357",
+    "title": "Compositional Behavioral Semantics for State Abstraction in Reinforcement Learning",
+    "abstract": "State abstraction plays a key role in scaling reinforcement learning to complex but structured systems. In studying such systems, a wide range of behavioral structures have been studied in reinforcement learning, including value functions, invariants, bisimulation relations, and behavioral metrics. However, a general principle for determining what structures are provably preserved under state abstraction is still lacking. In this paper, we present a unified framework for defining and analyzing behavioral structures in reinforcement learning. Our framework provides a compositional way to specify behavioral semantics based on local, one-step descriptions of system dynamics. Using this framework, we establish results showing how behavioral structures can be safely transferred between abstract and concrete systems. We further show how to construct quantitative metrics from logical behavioral semantics with soundness guarantees. Together, these results provide a principled foundation for reasoning about behaviors under state abstraction in reinforcement learning and offer reusable definition and proof principles for a broad class of behavioral structures in reinforcement learning.",
+    "publicationDate": "2026-06-24T03:43:47.000Z",
+    "votes": 15,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Compositional Behavioral Semantics\nfor State Abstraction in Reinforcement Learning\nYivan Zhang \n1 2 \nZiyan \"Ray\" Luo \n3 4 \nManuel Baltieri \n5 6\nAbstract\nState abstraction plays a key role in scaling r..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Compositional Behavioral Semantics\nfor State Abstraction in Reinforcement Learning\nYivan Zhang \n1 2 \nZiyan \"Ray\" Luo \n3 4 \nManuel Baltieri \n5 6\nAbstract\nState abstraction plays a key role in scaling r..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.04974",
+    "title": "LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation",
+    "abstract": "We investigate the automated generation of executable robot reinforcement learning (RL) policies from natural-language task descriptions. Rather than using large language models (LLMs) as execution-time decision makers, we use them as designers that construct RL pipelines before deployment, including Markov decision process (MDP) formulation and simulator implementation. We identify a phase-wise structure in this problem: MDP formulation is dependency-structured and sequential, whereas simulator implementation becomes modular once the formulation is fixed. Based on this structure, we propose ARPG, a dependency-aware agentic framework that performs sequential MDP modeling, localized verification and correction, and simulator-structured implementation while externalizing intermediate artifacts. ARPG targets a key failure mode of automated policy generation: executable code may still yield non-learnable policies when state, action, reward, and termination artifacts are not semantically aligned. Experiments in Isaac Sim show that ARPG improves modeling correctness, environment executability, and policy-generation success compared with monolithic LLM baselines and off-the-shelf agentic systems. Additional demonstrations on custom robotics, standard RL, and engineering-domain MDPs further suggest that the same modeling pipeline can be reused beyond the main benchmark suite.",
+    "publicationDate": "2026-11-03T14:29:36.000Z",
+    "votes": 11,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...re mode of automated policy generation:\nexecutable code may still yield non-learnable policies when state, action, reward,\nand termination artifacts are not semantically aligned. Experiments in Isaac ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "LLMs as MDP Designers: A Dependency-Aware\nAgentic Framework for Automated Robot Policy\nGeneration\nHong Je-Gal\nDepartment of AI & Robotics\nSejong University\nSeoul 05006\njagrhong@sju.ac.kr\nJinwoo Kim\nDe..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.37879",
+    "title": "Rethinking Abstraction in AI",
+    "abstract": "As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of modeling and evaluation: the levels at which abstraction operates, the purpose that selects among them, the ambiguity that keeps alternative interpretations open, and the interaction through which abstractions are revised. We view abstraction as a process of representational reorganization in which levels are constructed and invoked in context. Its purposes range from generalization and problem solving to explanation, communication, and creative exploration, and each goal shapes what an abstraction must preserve. Ambiguity plays a productive role, signaling where an abstraction can be further reified or contextualized. Finally, abstraction is abductive: it proposes, tests, and revises hypotheses about what matters, and interaction with others supplies the surprises and challenges that drive this revision. These observations point to a vision for AI that abstracts, requiring taxonomies of abstraction levels, new evaluation approaches, and methods that abstract productively in human-AI collaboration.",
+    "publicationDate": "2026-11-24T15:58:06.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ia.\n3\nUniversity of Bamberg, Bamberg, Germany.\n4\nIndiana University, Bloomington, IN, USA.\n5\nKansas State University, Manhattan, KS, USA.\n*Corresponding author(s), equal contribution. Emails:\nf.ilievs..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Rethinking Abstraction in AI\nFilip Ilievski\n1*\n, Zeynep G. Saribatur\n2*\n, Claus-Christian Carbon\n3\n,\nRobert L. Goldstone\n4\n, Pascal Hitzler\n5\n1\nVrije Universiteit Amsterdam, Amsterdam, The Netherlands..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.00427",
+    "title": "Topology-Aware State Abstraction with Tangle Cores for Markov Decision Processes",
+    "abstract": "State abstraction in reinforcement learning is usually formulated as a partition of states based on reward and transition similarity. This excludes a common structural pattern in navigation, graph, and hierarchical decision problems: interface states such as doors, hubs, and bottlenecks naturally participate in more than one region. We introduce \\emph{tangle-core abstraction}, an overlapping state-abstraction framework based on graph tangles of empirical transition graphs. The method constructs abstract states from consistently oriented low-order separations and represents shared interfaces through a membership kernel rather than a hard partition. We give value-preservation guarantees for the induced overlapping abstract MDP under an explicit action-consistency condition, identify an interior-homogeneity/boundary-leakage error decomposition, and prove a quantitative interface-overlap result showing when hard partitions incur an avoidable boundary error. Empirically, tangle-core abstractions achieve favorable compression--return tradeoffs against reward-aware, learned, topological-map, and graph-partitioning baselines across bottlenecked tabular domains, procedurally generated mazes, and MiniGrid representations. We also identify a clear failure regime in which transition topology is uninformative, where tangles predictably offer little benefit. These results position graph tangles as an effective topology-aware abstraction prior for decision problems with shared interface structure.",
+    "publicationDate": "2026-05-29T23:29:49.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Topology-Aware State Abstraction with Tangle Cores\nfor Markov Decision Processes\nIbne Farabi Shihab\n∗†1 \nSanjeda Akter\n∗1\nAnuj Sharma\n2\n1\nDepartment of Computer Science, Iowa State University\n2\nDepart..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Topology-Aware State Abstraction with Tangle Cores\nfor Markov Decision Processes\nIbne Farabi Shihab\n∗†1 \nSanjeda Akter\n∗1\nAnuj Sharma\n2\n1\nDepartment of Computer Science, Iowa State University\n2\nDepart..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.28360",
+    "title": "Confessions of a Masked MDP",
+    "abstract": "In reinforcement learning, one presumes the action set to be known ahead of time, and, thus, one must know if any state-action pairs are not permissible\nahead of computations. In some applications, determining this action mask is the main computational bottleneck. Isolating this problem to highlight its core\nproperties, we study how to combine the search for an optimal policy with the learning of the mask itself, under a linear MDP model in which each attempted\naction reveals the exact value of a linear score determining its validity. In this framework, we first construct an algorithm based on deterministic\noptimistic optimization and show that it is minimax optimal, which we show is also computationally efficient. However, it is sub-optimal on non-degenerate\ninstances, as we show. We propose an alternative, which is also computationally efficient, which plans its exploration strategy. This algorithm admits a\nformal interpretation as an analogue of information-directed-sampling for deterministic feedback, which may be of independent interest. Finally, we study an\napplication of this framework to transfer learning, where the invalid action set changes over time.",
+    "publicationDate": "2026-10-20T15:22:31.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...nt learning, one presumes the\naction set to be known ahead of time, and,\nthus, one must know if any state-action pairs\nare not permissible ahead of computations.\nIn some applications, determining this..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Confessions of a Masked MDP\nSebastian Reboul Lorenzo Croissant H´el`ene Halconruy\nSAMOVAR, T´el´ecom SudParis,\nInstitut Polytechnique de Paris\nWiremind Cargo\nAI & ML Group\nDepartment of Engineering\nUn..."
+      }
+    ]
+  }
+]

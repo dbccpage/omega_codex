@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1016/s0747-7171(88)80019-1",
+    "title": "Only prime superpositions need be considered in the Knuth-Bendix completion procedure",
+    "abstract": "",
+    "publicationDate": "1988-08-01",
+    "citations": 70
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/3-540-53904-2_112",
+    "title": "Simulating Buchberger's algorithm by Knuth-Bendix completion",
+    "abstract": "",
+    "publicationDate": "1991-01-01",
+    "citations": 18
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/3-540-54317-1_90",
+    "title": "Knuth-bendix completion of horn clause programs for restricted linear resolution and paramodulation",
+    "abstract": "",
+    "publicationDate": "1991-01-01",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "10.2168/lmcs-8(1:31)2012",
+    "title": "A Reduction-Preserving Completion for Proving Confluence of Non-Terminating Term Rewriting Systems",
+    "abstract": "We give a method to prove confluence of term rewriting systems that contain non-terminating rewrite rules such as commutativity and associativity. Usually, confluence of term rewriting systems containing such rules is proved by treating them as equational term rewriting systems and considering E-critical pairs and/or termination modulo E. In contrast, our method is based solely on usual critical pairs and it also (partially) works even if the system is not terminating modulo E. We first present confluence criteria for term rewriting systems whose rewrite rules can be partitioned into a terminating part and a possibly non-terminating part. We then give a reduction-preserving completion procedure so that the applicability of the criteria is enhanced. In contrast to the well-known Knuth-Bendix completion procedure which preserves the equivalence relation of the system, our completion procedure preserves the reduction relation of the system, by which confluence of the original system is inferred from that of the completed system.",
+    "publicationDate": "2012-03-28",
+    "citations": 19
+  },
+  {
+    "source": "openalex",
+    "id": "10.4230/lipics.rta.2013.287",
+    "title": "Formalizing Knuth-Bendix Orders and Knuth-Bendix Completion",
+    "abstract": "We present extensions of our Isabelle Formalization of Rewriting that cover two historically related concepts: the Knuth-Bendix order and the Knuth-Bendix completion procedure. The former, besides being the first development of its kind in a proof assistant, is based on a generalized version of the Knuth-Bendix order. We compare our version to variants from the literature and show all properties required to certify termination proofs of TRSs. The latter comprises the formalization of important facts that are related to completion, like Birkhoff's theorem, the critical pair theorem, and a soundness proof of completion, showing that the strict encompassment condition is superfluous for finite runs. As a result, we are able to certify completion proofs.",
+    "publicationDate": "2013-01-01",
+    "citations": 32
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/32439.32481",
+    "title": "Critical-pair criteria for the Knuth-Bendix completion procedure",
+    "abstract": "",
+    "publicationDate": "1986-01-01",
+    "citations": 7
+  },
+  {
+    "source": "openalex",
+    "id": "10.4230/lipics.rta.2011.91",
+    "title": "A Reduction-Preserving Completion for Proving Confluence of Non-Terminating Term Rewriting Systems",
+    "abstract": "We give a method to prove confluence of term rewriting systems that contain non-terminating rewrite rules such as commutativity and associativity. Usually, confluence of term rewriting systems containing such rules is proved by treating them as equational term rewriting systems and considering E-critical pairs and/or termination modulo E. In contrast, our method is based solely on usual critical pairs and usual termination. We first present confluence criteria for term rewriting systems whose rewrite rules can be partitioned into terminating part and possibly non-terminating part. We then give a reduction-preserving completion procedure so that the applicability of the criteria is enhanced. In contrast to the well-known Knuth-Bendix completion procedure which preserves the equivalence relation of the system, our completion procedure preserves the reduction relation of the system, by which confluence of the original system is inferred from that of the completed system.",
+    "publicationDate": "2011-01-01",
+    "citations": 7
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/3-540-56393-8_37",
+    "title": "A strategy to deal with divergent rewrite systems",
+    "abstract": "",
+    "publicationDate": "1993-01-01",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/0022-0000(81)90002-7",
+    "title": "A complete proof of correctness of the Knuth-Bendix completion algorithm",
+    "abstract": "",
+    "publicationDate": "1981-08-01",
+    "citations": 218
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/3-540-51081-8_136",
+    "title": "Fast Knuth-Bendix completion: Summary",
+    "abstract": "",
+    "publicationDate": "1989-01-01",
+    "citations": 28
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2610.21376",
+    "title": "Does Compression Imply Generalization? A Minimum Description Length Perspective",
+    "abstract": "A central question in modern learning theory is what notion of compression, if any, explains why over-parameterized neural networks generalize. Existing answers measure complexity at different levels, ranging from weights to representations; however, estimating the associated quantities either requires held-out data in principle or relies on the challenging (ultra) high-dimensional mutual information estimation. To overcome these challenges, we approach the question through the minimum description length (MDL) principle, and specifically, we propose the prequential regret as a complementary signal that is computable from the training trajectory alone. We establish that, in the (nearly) interpolating regime, the expected prequential regret upper-bounds the description length of the trained parameter under the algorithm-induced distribution, and that this description length translates into a high-probability generalization bound in the PAC-MDL setting. Along the way, we show that the encoder-complexity correction recently added to the algorithm-level information bottleneck (IB) is upper-bounded by an MDL parameter description length, \\new{bringing together} the two views of compression from MDL and IB. Empirically, the prequential regret tracks the generalization error on CIFAR-10 and CIFAR-100, with Pearson correlations exceeding 0.9.",
+    "publicationDate": "2026-10-15T06:56:22.000Z",
+    "votes": 7,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Does Compression Imply Generalization?\nA Minimum Description Length Perspective\nLincen Yang\n1 \nJiayang Shi\n2,1 \nNan Pu\n1,3 \nDaniël M. Pelt\n1\nMatthijs van Leeuwen\n1 \nZhong Li\n4,1,∗ \nShujian Yu\n5,6,∗\n1\n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Does Compression Imply Generalization?\nA Minimum Description Length Perspective\nLincen Yang\n1 \nJiayang Shi\n2,1 \nNan Pu\n1,3 \nDaniël M. Pelt\n1\nMatthijs van Leeuwen\n1 \nZhong Li\n4,1,∗ \nShujian Yu\n5,6,∗\n1\n..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.06741",
+    "title": "Free entropy and quantum minimum description length",
+    "abstract": "In free probability, Voiculescu's free entropy counts matrix microstates that approximate an operator. It is a non-commutative analog of the Shannon entropy, distinct from any quantum entropy of a density operator, but it has had no physical meaning in quantum theory. We define a finite-dimensional physical free entropy at finite resolution and show that it directly characterizes, up to an explicit constant, the minimal quantum memory needed to program many copies of a state with known eigenvalues and unknown eigenbasis. This task is a variant of Schumacher compression, and we call its optimal cost the quantum minimum description length. We briefly discuss how free entropy differs from quantum entropies and its potential applications in quantum physics.",
+    "publicationDate": "2026-10-05T17:22:05.000Z",
+    "votes": 16,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Free entropy and quantum minimum description length\nPatrick Hayden,\n1 \nAlexander Maloney,\n2, 3 \nJinzhao Wang,\n1, 4, ∗ \nand Yuxiang Yang\n5\n1\nLeinweber Institute for Theoretical Physics, Stanford Univer..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Free entropy and quantum minimum description length\nPatrick Hayden,\n1 \nAlexander Maloney,\n2, 3 \nJinzhao Wang,\n1, 4, ∗ \nand Yuxiang Yang\n5\n1\nLeinweber Institute for Theoretical Physics, Stanford Univer..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.36674",
+    "title": "How many dimensions do networks need? A minimum description length approach",
+    "abstract": "Geometric random graphs in hyperbolic space naturally reproduce many properties observed in empirical complex networks, such as power-law degree distributions, community structures, and high clustering, among others. Yet, finding the number of dimensions of hyperbolic space (D) that best captures the structure of a given graph remains an open problem. Using Riemannian gradient descent, we propose to infer graph embeddings in hyperbolic space by maximizing the likelihood as well as the posterior of Bayesian models. We then use the latter to select the optimal dimension using the minimum description length (MDL) principle. For D&gt;2, our approach faithfully recovers the original dimension of synthetic graphs given a sufficient number of vertices, and systematically outperforms current state-of-the-art algorithms for finding the maximum likelihood embedding with less computing time. We show that scaling issues of likelihood computation can be greatly mitigated with stochastic estimations, while preserving accuracy. Our results reveal that small empirical networks are expected to be effectively low dimensional, regardless of their original underlying geometry.",
+    "publicationDate": "2026-11-26T21:54:54.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "How many dimensions do networks need? A minimum description length approach\nAriane Lizotte \n,\n1, 2 \nJean-Gabriel Young ,\n1, 3, 4 \nand Antoine Allard \n1, 2, 4, ∗\n1\nDépartement de physique, de génie phy..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "How many dimensions do networks need? A minimum description length approach\nAriane Lizotte \n,\n1, 2 \nJean-Gabriel Young ,\n1, 3, 4 \nand Antoine Allard \n1, 2, 4, ∗\n1\nDépartement de physique, de génie phy..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.45173",
+    "title": "Minimum description length estimation for stochastic processes: resolvability on path space",
+    "abstract": "We develop a unified minimum description length (MDL) framework for\nstatistical estimation from a \\emph{single trajectory} of a stochastic\nprocess.\nOur starting point is a general oracle inequality whose risk is measured\nby the Rényi divergence of order one half, defined directly through the\nHellinger affinity.\nUnlike classical information-domination approaches, the result requires\nonly one assumption: the model penalty satisfies the Kraft inequality at\nlevel one half.\nThe proof relies on a Kraft-weighted uniform Chernoff argument on path\nspace and avoids the resubstitution fallacy that arises naturally for\ndata-dependent likelihood estimators.\nThe resulting theorem provides a common resolvability principle for a\nbroad range of stochastic-process models.\nWe derive explicit oracle inequalities for inhomogeneous Poisson\nprocesses, Cox processes, finite-state Markov chains and diffusion\nmodels.\nFor each class, the associated Rényi geometry admits an explicit\nrepresentation: an exact affinity identity for Poisson processes, its\nconditional counterpart for Cox processes, a Perron--Frobenius\ncharacterization for Markov chains, and a midpoint change-of-measure\nrepresentation for diffusions.\nThe framework further extends beyond countable model classes through\nhierarchical metric-entropy constructions, yielding adaptive estimators\nthat attain minimax rates over Hölder classes without requiring prior\nknowledge of the underlying smoothness.\nEach closed-form identity is verified numerically. The algorithmic\ncounterpart of the framework --- exact computation over the quantised\nclasses, compression redundancy, consistent family selection and a\nfull benchmark campaign --- is developed in a companion paper.",
+    "publicationDate": "2026-12-28T17:16:10.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Minimum description length estimation\nfor stochastic processes: resolvability on\npath space\nJocelyn Nembé\n1\n1\nModeling and Calculus Laboratory, Libreville, Gabon. e-mail: jnembe@roots-insights.org\nAbs..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Minimum description length estimation\nfor stochastic processes: resolvability on\npath space\nJocelyn Nembé\n1\n1\nModeling and Calculus Laboratory, Libreville, Gabon. e-mail: jnembe@roots-insights.org\nAbs..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.mdl-crystal-resource-weighted-two-part-mdl",
+    "title": "Files, Compilers, and Neural Networks Are Three Shadows of One Minimum-Description-Length Crystal",
+    "abstract": "I propose a resource-weighted two-part description-length criterion for choosing shared rewrite rules, predictor weights, and per-program encodings under a specified behavioral contract. Building on two-part Minimum Description Length (Rissanen, 1978), description-length pricing of neural weights (Hinton & van camp, 1993), predictive arithmetic coding (Howard & Vitter, 1994), and time-weighted complexity (Levin, 1984), I unify files, compilers, and neural predictors as partial minimizations of a four-term functional J(Basis, Swarm, Seeds) over a fixed corpus of N programs. Every baseline figure carries an explicit status label—Measured (receipt), Prototype, Derived (conditional), or Illustrative plan target—removing an earlier draft’s misattribution of a language-model text loss (0.501 bits/byte) to the OMK01 format and documenting the real committed Seed Helix packing (787, 751 B → 367, 564 B, 2.14×). I resolve the central gap of the framing with an executable pure-OM-2 and Lean 4.36.0 proof of a four-configuration synergy corpus where single-view greedy optimization stalls at J = 240 bits while joint (Basis, Swarm) optimization reaches J = 170 bits, alongside an explicit catalogue-index (15-bit, 52, 500 B) versus out-of-catalogue generalization boundary. Translated from verified 672-byte OMSC01 capsule (x0=0x20b2afb999a8f1b6, root=0x276e43d4fb2f69d9).",
+    "publicationDate": "2026-11-29T00:00:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Files, Compilers, and Neural Networks Are Three Shadows\nof One Minimum-Description-Length Crystal\nM. Drake Stapleton\nAIEN <drake@aienos.com> ORCID: 0009-0002-6890-7111\n29 November 2026\nAbstract\nI prop..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Files, Compilers, and Neural Networks Are Three Shadows\nof One Minimum-Description-Length Crystal\nM. Drake Stapleton\nAIEN <drake@aienos.com> ORCID: 0009-0002-6890-7111\n29 November 2026\nAbstract\nI prop..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.26695",
+    "title": "Hierarchical Token Merging with Recursive Autoencoders for Unsupervised Grammar Induction",
+    "abstract": "Hierarchical abstraction is a fundamental principle across many data modalities, enabling complex sequences to be represented compositionally at multiple levels. Learning such hierarchies directly from data, without explicit structural supervision, remains a central challenge in representation learning. We investigate whether meaningful hierarchical structure can emerge from compression alone. While autoencoders learn compressed representations through reconstruction, this objective does not necessarily favour meaningful compositional structure. We study this challenge through unsupervised grammar induction, where the underlying hierarchy can be evaluated explicitly. We introduce a hierarchical token-merging autoencoder that recursively combines adjacent tokens into increasingly abstract representations, compressing entire sequences through a variational information bottleneck. The model jointly learns representations and hierarchical structure by marginalising over possible binary trees using dynamic programming. To address training instability, we combine independently trained models through unsupervised consensus and distillation. Experiments on a synthetic, ambiguous grammar demonstrate the emergence of meaningful hierarchical structure without structural supervision. The resulting model achieves 93% grammatical parse-validity and 93% exact reconstruction on held-out sequences, compared with 42% parse-validity for the strongest trivial baseline. These findings establish a proof of concept for hierarchical token merging as a mechanism for unsupervised structure discovery and abstraction learning.",
+    "publicationDate": "2026-10-19T16:35:46.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "HIERARCHICAL TOKEN MERGING WITH\nRECURSIVE AUTOENCODERS FOR\nUNSUPERVISED GRAMMAR INDUCTION\nMurat Guney Kemal\nDepartment of Computer Science\nDurham University\nmurat.guney.kemal@outlook.com\nRobert Lieck\n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "HIERARCHICAL TOKEN MERGING WITH\nRECURSIVE AUTOENCODERS FOR\nUNSUPERVISED GRAMMAR INDUCTION\nMurat Guney Kemal\nDepartment of Computer Science\nDurham University\nmurat.guney.kemal@outlook.com\nRobert Lieck\n..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.28349",
+    "title": "Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs",
+    "abstract": "Speculative decoding accelerates LLM generation by verifying multiple drafted tokens in one target forward pass, yet under grammar-constrained structured outputs (JSON schemas, regular expressions, tool-call formats) the drafter does not see the grammar and wastes proposals on deterministic keys, delimiters, and indentation that the grammar engine already knows. We present Grammar-as-a-Drafter (GaaD), which merges grammar-forced tokens (out-degree 1 in the grammar automaton) with any model or lookup drafter's proposal into a single draft row of width K (which can exceed the drafter's proposal length K_M): agreeing drafts are promoted to GRAMMAR, disagreeing proposals are truncated, and grammar tokens fill the remaining slots. The verify step accepts GRAMMAR drafts without computing their logits, composing with any drafter without adding kernels or compilation on the critical path. Evaluated across three engines on TPU v7x (vllm-torchtpu and an independent Rust serving runtime) and NVIDIA A100-80GB GPU (upstream vLLM) with MTP, DFlash, and n-gram drafters, GaaD raises average acceptance length on the JSON character-profile benchmark from 1.30-2.06 to 3.64-5.43 and decodes 2.66-2.81x faster at batch size 1 and 1.14-1.70x faster at batch size 64 (2.59-2.70x in Rust up to 397B parameters, retaining 2.29-2.38x at high concurrency; 2.24x over MTP at B=1 and 1.23x at B=64 on A100). Across real-world JSON Schema suites (JSONSchemaBench, BFCL v4, and GSM8K JSON) under both greedy and sampled (T=0.6) decoding, GaaD preserves downstream task accuracy while delivering 1.05-1.58x speedups in Rust on TPU and 1.06-1.15x on A100, and we quantify tokenization drift when grammar-masked greedy decoding chooses non-canonical tokenizations of forced text.",
+    "publicationDate": "2026-11-20T22:00:38.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... 1 in the\ngrammar automaton) into one draft row of width K\n(which can exceed the drafter’s proposal length K\nM \n):\nproposed tokens that match the forced token are pro-\nmoted to GRAMMAR, the proposal i..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Grammar-as-a-Drafter: More Tokens per Speculative\nDecoding Step\non Grammar-Constrained Structured Outputs\nJohn Zhang\n∗ \nSilky Arora\nGoogle\n∗\nCorresponding author: johnqiangzhang@google.com\nImplementat..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.06742",
+    "title": "Quantum minimum description of density matrices",
+    "abstract": "We study a variant of Schumacher compression. The task asks for the minimal memory cost for compressing many copies of a density matrix with known spectrum and unknown eigenbasis, without preserving its purification. For fixed dimension and distinct positive eigenvalues, we obtain the cost through its additive constant. Achievability uses a generalization of Werner's cloning map to $\\mathrm{GL}(d,\\mathbb C)$ irreducible representations, with finite trace-distance bounds controlled by highest-weight differences and row gaps. The matching converse follows from a quantitative form of Koashi--Imoto incompressibility for irreducible group orbits under a spectral-gap assumption. We also identify the relation between this quantum minimum description length and universal lossless coding overhead, and its connection to free entropy is explained in a companion letter. We provide a Lean certificate for our proofs.",
+    "publicationDate": "2026-10-05T17:22:07.000Z",
+    "votes": 23,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Quantum minimum description of density matrices\nPatrick Hayden\n1\n, Alexander Maloney\n2,3\n, Jinzhao Wang\n1,4\n, and Yuxiang Yang\n5\n1\nLeinweber Institute for Theoretical Physics, Stanford University, Sta..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Quantum minimum description of density matrices\nPatrick Hayden\n1\n, Alexander Maloney\n2,3\n, Jinzhao Wang\n1,4\n, and Yuxiang Yang\n5\n1\nLeinweber Institute for Theoretical Physics, Stanford University, Sta..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.34743",
+    "title": "Entanglement Harvesting with a Minimum Observable Length",
+    "abstract": "Many approaches to quantum gravity suggest that nature has a smallest resolvable length. We study how such a length affects entanglement harvesting, the extraction of vacuum entanglement by two local probes. The minimal length enters through a quartic correction to the dispersion relation of a massless scalar field, built on a curved momentum space so that Lorentz invariance survives in deformed form, and the field is probed by two Unruh--DeWitt detectors in uniform antiparallel acceleration. To first order in the deformation, the minimal length multiplies each frequency component of the local noise and of the nonlocal correlations by the same factor, while leaving the thermal character of the Unruh effect intact. As a result, the boundary of the harvesting region is unaffected, whereas the amount of harvested entanglement increases for superluminal deformations and decreases for subluminal ones. The disjoint harvesting regions that appear for strongly subluminal deformations arise only where the perturbative description breaks down.",
+    "publicationDate": "2026-12-21T13:15:17.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Entanglement Harvesting with a Minimum Observable Length\nOliver Ferguson and Fabio Biancalana\nInstitute of Photonics and Quantum Sciences (IPaQS),\nSchool of Engineering and Physical Sciences, Heriot-W..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...rvesting regions that appear for\nstrongly subluminal deformations arise only where the perturbative description breaks down.\nI. INTRODUCTION\nThe vacuum of a relativistic quantum field is far from\nempt..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.29411",
+    "title": "Where Induction Runs Out: Description-Length Difficulty and the Memorisation Gap in Integer-Sequence Benchmarks",
+    "abstract": "Integer sequences from the On-Line Encyclopedia of Integer Sequences (OEIS) are increasingly used to benchmark mathematical reasoning in language models. We ask what such benchmarks actually measure, using an exactly computable reference learner: two-part minimum description length (MDL) over the class of P-recursive (holonomic) recurrences, evaluated on every prefix of a sequence as terms arrive. Three findings follow. First, MDL difficulty is a parameter count. The discovery point nd, the first prefix length at which a symbolic hypothesis beats verbatim storage, is predicted almost exactly by a combinatorial identifiability bound on the selected operator's order and degree. It is invariant to term magnitude: scaling Fibonacci over twelve orders of magnitude leaves nd unchanged, because a hypothesis must encode its own initial conditions and the magnitude cancels. Second, at scale the learner exhibits a regime our curated corpus could not produce even once: across 20,000 OEIS sequences, 89.98% of those that fit a recurrence on some prefix fit none at full length. We call this the wilderness -- induction acquires a theory, loses it, and never recovers. Third, evaluating three language models on sequences stratified by these MDL regimes refuted our pre-registered hypothesis: models do not confabulate where MDL reports no theory, but hedge appropriately. Confident errors are inverted, concentrating on the easy stratum, where apparent competence tracks recognition of the sequence rather than induction of its rule. OEIS-derived benchmarks therefore substantially measure memorisation, and MDL supplies a cheap, contamination-free difficulty signal they currently lack. Code and data are released.",
+    "publicationDate": "2026-08-29T19:25:31.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... ask what such benchmarks actually measure, using an exactly\ncomputable reference learner: two-part minimum description length (MDL) over the class of P-recursive (holonomic)\nrecurrences, evaluated on..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Where Induction Runs Out: Description-Length Difficulty\nand the Memorisation Gap in Integer-Sequence Benchmarks\nSabilashan Ganeshan\nIndependent Researcher\nsabilashanganeshan@gmail.com\nAbstract\nInteger..."
+      }
+    ]
+  }
+]

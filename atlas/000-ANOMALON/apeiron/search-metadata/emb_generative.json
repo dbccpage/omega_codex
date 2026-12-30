@@ -1,0 +1,82 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.43157",
+    "title": "Data Compression via Coding Agents",
+    "abstract": "We present a new data compression paradigm, where an autonomous coding agent synthesizes a self-contained decompressor program directly from the input file. Across 50 files including the complete Canterbury and Silesia corpora, real-world science, systems, and media, and new late-2026 files, our method beats a strong oracle that selects the best of 18 general-purpose and domain-specific state-of-the-art compressors per file (including paq8px, cmix, lzma, zstd, nncp, cjxl, and JARVIS3) under fixed resource limits on 42 / 49 real files (42 / 45 on files &gt;= 25 KB), reducing aggregate compressed size by 23.7% (corpus: 253.9 MB, oracle: 39.0 MB, ours: 29.7 MB), mean per-file compression rate by 22.0% (1.99 bpb to 1.55 bpb), and decoding 5.1x faster overall than the oracle. On the complete 212 MB official Silesia Corpus, our system wins 11 / 12 files and compresses the corpus under 1 bit per byte (0.826 bpb) to 21.89 MB, compared to 27.94 MB (1.055 bpb) for the oracle (-21.6%, 4.7x faster overall decode) and 27.33 MB (1.032 bpb) for the best published unbounded open-source per-file results (19.9% smaller). Gains hold on 14 unseen late-2026 files (12 / 14 wins, -35.0% aggregate, 5.0x faster overall decode). These results show that autonomous coding agents open a new path toward Kolmogorov-inspired compression on real-world data.",
+    "publicationDate": "2026-12-27T03:20:27.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.07233",
+    "title": "Neural Compression over Equivalence Classes: Exact Gauges and Functional Rate-Distortion",
+    "abstract": "Neural networks admit many parameterizations of the same or nearly the same function, but deployment typically stores whichever parameter vector training happens to produce. We show that this representational freedom can itself be used for compression. Rather than redesigning the codec, we search over exact function-preserving transformations and controlled functional perturbations, using the unchanged physical compressor itself to select cheaper representations. Exact gauge families provide a zero-distortion reference under the strict audit; allowing small functional changes exposes much larger rate-distortion gains. Across SmolLM2 and Qwen3, our method reduces Zstandard-compressed checkpoint size by up to 23.4\\%, with similar relative reductions under gzip, Brotli, and ZipNN, establishing trained-network representational freedom as a practical storage resource.",
+    "publicationDate": "2026-11-04T23:38:27.000Z",
+    "votes": 3
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.32597",
+    "title": "Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression",
+    "abstract": "Symbolic regression (SR) aims to discover compact and meaningful mathematical equations from data, but searching the vast combinatorial space of symbolic structures remains challenging. Existing methods typically guide this process using expression-level objectives, such as fitting error, which assess a candidate equation as a whole but provide little information about whether an individual term contributes genuinely new structure or is largely redundant with the rest of the expression. We introduce \\textbf{Sobolev Novelty}, a term-level measure of structural independence for symbolic equations. For each term, we construct an empirical Sobolev signature from its function values and exact derivatives over the observed inputs, and quantify how much of this behavior cannot be reconstructed by the remaining terms. We further derive a theory-calibrated threshold, yielding a principled and tuning-free criterion for identifying structurally novel terms. Using this threshold, 92.6\\% of terms in benchmark ground-truth equations exhibit sufficient structural novelty, compared with only 38.3\\% on average for expressions produced by 15 SR methods, revealing a substantial gap between scientific equations and current SR solutions. As a lightweight plug-in, Sobolev Novelty can be incorporated into diverse SR paradigms to support term pruning, search guidance, LLM feedback, and data selection, yielding consistent performance gains and demonstrating broad applicability.",
+    "publicationDate": "2026-09-26T13:15:17.000Z",
+    "votes": 0
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.19770",
+    "title": "An Information Theoretic Framework for Graph Novelty Generation via Latent Mixture Modeling",
+    "abstract": "We propose an information-theoretic framework for graph novelty generation, which aims to generate data that are distinct from existing patterns while preserving global structural consistency. Our approach embeds data into a latent space, models the latent distribution using finite mixture models, and generates novel samples by imposing explicit novelty and reliability conditions formulated in terms of description length. Specifically, novelty is enforced by requiring generated samples to be poorly explained by all existing mixture components, while reliability constrains their impact on the overall mixture structure under the Minimum Description Length (MDL) principle. We provide a theoretical analysis showing that, with appropriate threshold choices, the probabilities of misclassifying non-novel or unreliable samples converge to zero with explicit rates. Experiments on synthetic and benchmark graph datasets demonstrate that the proposed method enables principled novelty generation with quantifiable risk.",
+    "publicationDate": "2026-06-18T04:11:27.000Z",
+    "votes": 4
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2603.20396",
+    "title": "Compression is all you need: Modeling Mathematics",
+    "abstract": "Human mathematics (HM), the mathematics humans discover and value, is a vanishingly small subset of formal mathematics (FM), the totality of all valid deductions. We argue that HM is distinguished by its compressibility through hierarchically nested definitions and theorems. We model this compression with monoids. A deduction is a string of primitive symbols. A definition or theorem is a named substring, a macro, whose use shortens the string. In the free abelian monoid $A_n$, a sparse set of macros compresses every element exponentially, while in the free monoid $F_n$, macros compress little unless there are exponentially many of them. We test these models on Mathlib, a large Lean 4 library of formalized mathematics that we take as a proxy for HM. Each element has a depth (layers of definitional nesting), a wrapped length (tokens in its definition), and an unwrapped length (primitive symbols after fully expanding all references). We find that unwrapped length grows exponentially with depth and with wrapped length, and that wrapped length grows at most mildly with depth. These relations also hold in Anthropic's Lean formalization of Fermat's Last Theorem, in OpenAI's recent Lean proofs of various open research problems in mathematics and computer science, and in Alpöge's Lean proof of the Riemann Hypothesis (and in two shorter rewrites of it). These results are consistent with $A_n$ and inconsistent with $F_n$, supporting the thesis that HM occupies a polynomially growing subset of the exponentially growing space FM. Finally, we discuss how compression itself, refined by a PageRank-style analysis of the dependency graph, can serve as a measure of mathematical interest, giving automated agents a sense of direction toward where HM lives. Code: https://github.com/michael-mulligan/compression-is-all-you-need",
+    "publicationDate": "2026-03-20T18:16:27.000Z",
+    "votes": 36
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.13977",
+    "title": "Creative Integration: A Decidable Criterion of Creativity",
+    "abstract": "\"Integrative\" solutions are widely praised but rarely defined: we lack an operational way to tell a genuine integration -- one that makes the world cheaper to describe -- from a tidy re-description. Building on the lineage that treats creativity and intelligence as compression, we give such a criterion for creative integration (CI): the resolution of a real conflict between A and B is CI if and only if, under a fixed description language, the description length strictly shrinks (C = L_pre/L_post &gt; 1), with the reduction located in the conflict itself. We make the judgment decidable through four binary, conjunctive gates, and we fix its extension through a taxonomy of pseudo-integration that names and rejects the look-alikes. We back the criterion with a curated, multi-domain corpus and -- crucially -- validate it not by human inter-rater agreement but by four falsifiable tests it could fail: an independent computational check, discrimination against hard negatives, out-of-sample prediction, and description-language robustness; all pass with margin. The contribution is not \"creativity is compression\" but its decidability, discrimination, and corpus: on this account, what makes a move genuinely creative -- rather than merely novel -- is that it compresses a conflict, with novelty and value as downstream symptoms; whether all creativity is so constituted we state as an explicit conjecture. We claim only the sign of C-1; we judge, not generate. The result is a citable primitive for a broader program.",
+    "publicationDate": "2026-06-11T23:49:25.000Z",
+    "votes": 3
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2603.29768",
+    "title": "Big2Small: A Unifying Neural Network Framework for Model Compression",
+    "abstract": "With the development of foundational models, model compression has become a critical requirement. Various model compression approaches have been proposed such as low-rank decomposition, pruning, quantization, ergodic dynamic systems, and knowledge distillation, which are based on different heuristics. To elevate the field from fragmentation to a principled discipline, we construct a unifying mathematical framework for model compression grounded in measure theory. We further demonstrate that each model compression technique is mathematically equivalent to a neural network subject to a regularization. Building upon this mathematical and structural equivalence, we propose an experimentally-verified data-free model compression framework, termed \\textit{Big2Small}, which translates Implicit Neural Representations (INRs) from data domain to the domain of network parameters. \\textit{Big2Small} trains compact INRs to encode the weights of larger models and reconstruct the weights during inference. To enhance reconstruction fidelity, we introduce Outlier-Aware Preprocessing to handle extreme weight values and a Frequency-Aware Loss function to preserve high-frequency details. Experiments on image classification and segmentation demonstrate that \\textit{Big2Small} achieves competitive accuracy and compression ratios compared to state-of-the-art baselines.",
+    "publicationDate": "2026-03-31T14:09:19.000Z",
+    "votes": 4
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2601.21150",
+    "title": "Can Neural Networks Learn Small Algebraic Worlds? An Investigation Into the Group-theoretic Structures Learned By Narrow Models Trained To Predict Group Operations",
+    "abstract": "While a real-world research program in mathematics may be guided by a motivating question, the process of mathematical discovery is typically open-ended. Ideally, exploration needed to answer the original question will reveal new structures, patterns, and insights that are valuable in their own right. This contrasts with the exam-style paradigm in which the machine learning community typically applies AI to math. To maximize progress in mathematics using AI, we will need to go beyond simple question answering. With this in mind, we explore the extent to which narrow models trained to solve a fixed mathematical task learn broader mathematical structure that can be extracted by a researcher or other AI system. As a basic test case for this, we use the task of training a neural network to predict a group operation (for example, performing modular arithmetic or composition of permutations). We describe a suite of tests designed to assess whether the model captures significant group-theoretic notions such as the identity element, commutativity, or subgroups. Through extensive experimentation we find evidence that models learn representations capable of capturing abstract algebraic properties. For example, we find hints that models capture the commutativity of modular arithmetic. We are also able to train linear classifiers that reliably distinguish between elements of certain subgroups (even though no labels for these subgroups are included in the data). On the other hand, we are unable to extract notions such as the concept of the identity element. Together, our results suggest that in some cases the representations of even small neural networks can be used to distill interesting abstract structure from new mathematical objects.",
+    "publicationDate": "2026-01-29T01:18:22.000Z",
+    "votes": 3
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2512.06104",
+    "title": "ARC-AGI Without Pretraining",
+    "abstract": "Conventional wisdom in the age of LLMs dictates that solving IQ-test-like visual puzzles from the ARC-AGI-1 benchmark requires capabilities derived from massive pretraining. To counter this, we introduce CompressARC, a 76K parameter model without any pretraining that solves 20% of evaluation puzzles by minimizing the description length (MDL) of the target puzzle purely during inference time. The MDL endows CompressARC with extreme generalization abilities typically unheard of in deep learning. To our knowledge, CompressARC is the only deep learning method for ARC-AGI where training happens only on a single sample: the target inference puzzle itself, with the final solution information removed. Moreover, CompressARC does not train on the pre-provided ARC-AGI \"training set\". Under these extremely data-limited conditions, we do not ordinarily expect any puzzles to be solvable at all. Yet CompressARC still solves a diverse distribution of creative ARC-AGI puzzles, suggesting MDL to be an alternative feasible way to produce intelligence, besides conventional pretraining.",
+    "publicationDate": "2025-12-05T19:17:43.000Z",
+    "votes": 20
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2407.07723",
+    "title": "Lossless data compression by large models",
+    "abstract": "Modern data compression methods are slowly reaching their limits after 80\nyears of research, millions of papers, and wide range of applications. Yet, the\nextravagant 6G communication speed requirement raises a major open question for\nrevolutionary new ideas of data compression. We have previously shown all\nunderstanding or learning are compression, under reasonable assumptions. Large\nlanguage models (LLMs) understand data better than ever before. Can they help\nus to compress data? The LLMs may be seen to approximate the uncomputable\nSolomonoff induction. Therefore, under this new uncomputable paradigm, we\npresent LMCompress. LMCompress shatters all previous lossless compression\nalgorithms, doubling the lossless compression ratios of JPEG-XL for images,\nFLAC for audios, and H.264 for videos, and quadrupling the compression ratio of\nbz2 for texts. The better a large model understands the data, the better\nLMCompress compresses.",
+    "publicationDate": "2024-06-24T03:58:11.000Z",
+    "votes": 34
+  }
+]

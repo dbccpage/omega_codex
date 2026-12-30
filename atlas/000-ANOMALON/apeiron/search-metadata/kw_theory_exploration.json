@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2611.25214",
+    "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+    "abstract": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence. These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration. To this end, we propose Epistemic Compass (EpiCompass), a plug-and-play scaffold that maintains this state through an epistemic tree linking hypotheses, evidence, beliefs, and revisions. As an investigation progresses, EpiCompass reassesses the hypotheses explored against accumulated evidence and uses unresolved conflicts and unexplored directions to guide hypothesis generation. It selects candidates by anticipated epistemic gain, accounting for both refinement of existing hypotheses and expansion of the hypothesis space, and verifies the final conclusion against the accumulated evidence. Experimental results across three scientific discovery benchmarks and three LLM backbones demonstrate that EpiCompass consistently outperforms baselines, with further analyses showing reductions in errors of unsupported claims and failures to revise beliefs. Our code is available at https://github.com/tianyi-lab/EpiCompass.",
+    "publicationDate": "2026-11-18T21:39:05.000Z",
+    "votes": 14,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Steering Automated Scientific Discovery via Audited Epistemic Exploration\nFangxu Yu \n1 \nTao Feng \n2 \nXuying Ning \n2 \nHaolin Yang \n3 \nJiaxuan You \n2 \nTianyi Zhou \n3\nAbstract\nScientific discovery requir..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Steering Automated Scientific Discovery via Audited Epistemic Exploration\nFangxu Yu \n1 \nTao Feng \n2 \nXuying Ning \n2 \nHaolin Yang \n3 \nJiaxuan You \n2 \nTianyi Zhou \n3\nAbstract\nScientific discovery requir..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.38524",
+    "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair",
+    "abstract": "Effective code retrieval -- identifying the code locations relevant to a given issue -- is a prerequisite for automated program repair. Current LLM agents explore a repository through free, multi-turn tool calls whose observations accumulate in the context as one linear trace; the retrieval state (what has been explored, what remains, which hypotheses are open) is held only implicitly by the LLM. We observe two recurring failures of such linear exploration: direction drift, where the LLM repeatedly explores already-covered regions, and premature termination, where retrieval stops before verifying critical hypotheses. We propose TreeRA, a tree-guided retrieval agent that keeps the retrieval state explicit and persistent: a search tree whose frontier and edge lifecycle are controlled by an external scheduler, while the LLM decides what to explore next. Retrieved code is annotated as evidence with modification priorities and synthesized into a summary whose file and line anchors are resolved against repository content. On SWE-bench Verified, TreeRA reaches 76.8% resolved, 2.8 percentage points over the same repair agent without it, and achieves higher localization precision than Agentless and LocAgent re-run with the same LLM (0.732 vs. 0.645 on the same instances). We further evaluate on SWE-bench Pro, with component ablations, tree-free agentic baselines and alternative scheduling policies, and analyze cost and the two failure modes on the trajectories.",
+    "publicationDate": "2026-12-23T08:01:32.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Beyond Linear Exploration: Tree-Guided Code\nRetrieval for Automated Program Repair\nJiawen Song, Bingfei Zhang, Sai Gao, Hao Wu, Yinxia Hong, Xueyao Zhang\nZhengxin Luo, Junwei Xing, Hui Li, Yunpeng Pen..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Beyond Linear Exploration: Tree-Guided Code\nRetrieval for Automated Program Repair\nJiawen Song, Bingfei Zhang, Sai Gao, Hao Wu, Yinxia Hong, Xueyao Zhang\nZhengxin Luo, Junwei Xing, Hui Li, Yunpeng Pen..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.19017",
+    "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+    "abstract": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress--a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories--sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of successful explorations: future utility and idea diversity. As a proxy for future utility, we measure the improvement in problem-solving performance when models are provided with an exploration document. We observe clear but uneven benefits from exploration across models and theories, some of which reveal differences in model behavior during the open-ended exploration task. To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas across different explorations. We observe a shared core and long tail of useful ideas across models. As language models advance in solving research math problems, studying their behavior during open-ended exploration will become increasingly important for comprehensive understanding of their research capabilities.",
+    "publicationDate": "2026-12-11T18:56:07.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...elf-contained theories that are rarely described in literature,\nas well as the possibility of using automated reasoning tools to generate problems\nwithin these theories which remain difficult for fron..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...elopment of mathematical AIs. However, open-ended exploration, as well as\nthe related activities of theory building and asking new research questions, remain\nunder-studied capabilities of language mod..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.38711",
+    "title": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
+    "abstract": "As agents take on increasingly complex and demanding tasks, reliable long-horizon performance is becoming essential but remains difficult to achieve. This difficulty is evident in long-horizon interactive exploration, where ARC-AGI-3 remains very hard for frontier models in official direct-play evaluations. Parallel exploration at test time can improve performance by generating complementary experience, but shared notes alone do not establish which claims are supported, when they apply, or how conflicting accounts should be reconciled. We introduce CoMATE, an evidence-grounded memory consolidation framework. A fresh-context model examines agents' written memories and observer-view trajectories, producing collective entries with supporting evidence, epistemic status, and applicability conditions. Agents query this knowledge during subsequent exploration. Because results on ARC-AGI-3 depend heavily on the agent harness, we compare memory treatments under a shared parallel search protocol. Level-wise branching, checkpoint handoff, and retries are common to all conditions, so the no-consolidation baseline also retains a full parallel group at each new level. Under this protocol, CoMATE raises RHAE from 55.1 to 80.1 with six GPT-5.5 agents on the 25 public games, completing 22 games and 171 of 183 levels; nine agents reach 80.9 RHAE and 173 levels. With GPT-5.6 Sol, it raises RHAE from 87.6 to 97.0 and completes all 25 games and 183 levels. Action- and token-budget curves account for both gameplay and memory-related inference, while automated and human audits separately assess memory correctness and citation support. These results support cross-trajectory consolidation on ARC-AGI-3 and its potential for broader long-horizon interactive exploration.",
+    "publicationDate": "2026-12-23T09:36:57.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...vels. Action- and token-budget curves account\nfor both gameplay and memory-related inference, while automated and human\naudits separately assess memory correctness and citation support. These results\n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...ce paper at ICLR 2027\nCOMATE: CONSOLIDATING MEMORY\nACROSS TRAJECTORIES FOR LONG-HORIZON\nINTERACTIVE EXPLORATION\nJinsong Li\n1,2∗ \nXiaoyi Dong\n2† \nDongdong Chen\n2 \nDahua Lin\n1†\n1\nThe Chinese University ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.37649",
+    "title": "Can LLMs Uncover Hidden Physical Laws through Free Exploration?",
+    "abstract": "Scientific discovery often begins with an unexpected observation that prompts a new research question. In a world with altered physical laws, can large language models (LLMs) notice unexpected behavior, such as heavier objects falling more slowly, and discover the law through experiments without being told what to investigate? To evaluate this ability, we introduce LongChang, an automated framework that creates simulated worlds with altered physics, where one or more laws differ from ordinary physics. The evaluated LLMs act as explorers, manipulating objects and building tools to investigate their own questions without research tasks or hints about these laws. Separate LLM agents generate and review scenes, review tool designs, and evaluate reports for correctness and experimental support using the altered physical laws and exploration records. These records guide scene evolution for further exploration, allowing the full cycle to run without human intervention. Among 12 LLMs, GPT-6-Astra achieves a discovery rate of 16.7%, while the other 11 score 0%. The exploration records reveal uninvestigated anomalies and only partial identification of the altered physical laws.",
+    "publicationDate": "2026-10-27T17:57:00.000Z",
+    "votes": 43,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ents without being told what\nto investigate? To evaluate this ability, we intro-\nduce LongChang, an automated framework that\ncreates simulated worlds with altered physics,\nwhere one or more laws diffe..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Can LLMs Uncover Hidden Physical Laws through Free Exploration?\nZhen Yang\n1\n, Wen Wang\n3\n, Xander Xu\n2\n*\n, Ying-Cong Chen\n1,4\n*\n1\nHKUST(GZ), \n2\nAlibaba Group, \n3\nZJU, \n4\nHKUST\nzheny.cs@gmail.com, ying..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.32278",
+    "title": "Automated Post-Exploitation Attack Chain Exploration Based on a Phase-guided Hybrid Planning-Monte Carlo Tree Search Algorithm",
+    "abstract": "Advanced attackers in post-exploitation scenarios increasingly craft attack chains that combine benign operations, configuration errors, and vulnerability exploitation to achieve objectives like privilege escalation. While such chains pose significant threats, manually discovering them in complex modern host environments is prohibitively labor-intensive. Automating this discovery is therefore essential for proactive defense, yet existing methods still suffer from inefficiency and lack diversity when exploring these attack chains. To address these limitations, we present APEX, an Automated Post-EXploitation attack chain exploration system. This system transforms attack chain discovery into a planning problem and solves it with a novel phase-guided hybrid Planning-Monte Carlo Tree Search (MCTS) algorithm. By organizing attack actions into semantic phases and integrating symbolic planning with MCTS, APEX enables efficient exploration of the state space while generating multiple diverse chains. Evaluations on a benchmark comprising 5 virtual machines, 30 synthetic problems and 291 cloud instances demonstrate that APEX successfully discovers both known and previously unreported attack chains--including 9 novel privilege escalation vectors--providing actionable intelligence for hardening complex production environments.",
+    "publicationDate": "2026-10-23T07:36:22.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "APEX: AUTOMATED POST-EXPLOITATION ATTACK CHAIN EXPLORATION 1\nAutomated Post-Exploitation Attack Chain Exploration Based on a\nPhase-guided Hybrid Planning-Monte Carlo Tree Search Algorithm\nJie Ying, Me..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "APEX: AUTOMATED POST-EXPLOITATION ATTACK CHAIN EXPLORATION 1\nAutomated Post-Exploitation Attack Chain Exploration Based on a\nPhase-guided Hybrid Planning-Monte Carlo Tree Search Algorithm\nJie Ying, Me..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.20311",
+    "title": "Reveal: A Provenance-Aware System for Multimodal Urban Data Exploration",
+    "abstract": "Urban sensing initiatives increasingly produce multimodal datasets that combine visual and textual information to capture city characteristics and subjective factors such as safety, comfort, and accessibility. Yet, analyzing such data at scale remains difficult, as manual inspection is unfeasible and automated methods struggle to interpret subjective cues and uncover relationships across diverse data modalities. Moreover, existing workflows rarely make exploration steps explicit, hindering reproducibility. To address these challenges, we introduce Reveal, a provenance-aware visual analytics system for exploring heterogeneous urban data. Reveal enables users to build dataflows by combining text and image searches across coordinated views, chaining queries into pipelines, and applying set operations within an exploration diagram while capturing analytical provenance. We evaluate Reveal through two case studies focused on accessibility and walkability.",
+    "publicationDate": "2026-11-15T23:18:07.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...bility. Yet, analyzing such data at\nscale remains difficult, as manual inspection is unfeasible and\nautomated methods struggle to interpret subjective cues and\nuncover relationships across diverse dat..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Reveal: A Provenance-Aware System for\nMultimodal Urban Data Exploration\nLeonardo Ferreira\n∗\n, Jo˜ao Rulff\n†\n, Maryam Hosseini\n‡\n, Aline Paes\n§\n, Daniel de Oliveira\n§\n, Fabio Miranda\n∗\n, Marcos Lage\n§\n..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.14527",
+    "title": "Equality saturation theory exploration à la carte",
+    "abstract": "Rewrite rules are critical in equality saturation, an increasingly popular technique in optimizing compilers, synthesizers, and verifiers. Unfortunately, developing high-quality rulesets is difficult and error-prone. Recent work to automatically infer rewrite rules does not scale to large terms or grammars. Users struggle to guide inference and incrementally construct rulesets because existing rule inference tools are monolithic and opaque. As a result, most equality saturation users still manually develop and maintain rulesets.\nThis paper proposes Enumo, a new domain-specific language for programmable theory exploration. Enumo provides a small set of core operators that enable users to strategically guide rule inference and incrementally build rulesets. Short Enumo programs easily replicate results from state-of-the-art tools like Ruler, but Enumo programs can also scale to infer deeper rules from larger grammars than prior approaches. Enumo's composable operators even facilitate developing new strategies for ruleset inference. We introduce a new fast-forwarding strategy which does not require evaluating terms in the target language, and thus supports domains that were out of scope for prior work. Enumo is also easy to extend: two new operators suffice to incorporate large language models into rule inference, where they complement guided search.\nWe evaluate Enumo and fast-forwarding across a variety of domains. Compared to state-of-the-art techniques, Enumo can synthesize better rulesets over a diverse set of domains, in some cases matching the effects of manually developed rulesets in systems driven by equality saturation.",
+    "publicationDate": "2026-09-13T14:06:39.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Equality saturation theory exploration `a la carte\nA N JA L I PA L\nUniversity of Washington, USA\n(email: anjalip@cs.washington.edu)\nB R E T T S A I K I\nUniversity of Washington, USA\n(email: bsaiki@cs...."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Equality saturation theory exploration `a la carte\nA N JA L I PA L\nUniversity of Washington, USA\n(email: anjalip@cs.washington.edu)\nB R E T T S A I K I\nUniversity of Washington, USA\n(email: bsaiki@cs...."
+      }
+    ]
+  }
+]

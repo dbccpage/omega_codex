@@ -1,0 +1,98 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1007/978-1-4471-0147-5",
+    "title": "Automated Theory Formation in Pure Mathematics",
+    "abstract": "",
+    "publicationDate": "2002-01-01",
+    "citations": 178
+  },
+  {
+    "source": "openalex",
+    "id": "W184064569",
+    "title": "An Application-based Comparison of Automated Theory Formation and Inductive Logic Programming.",
+    "abstract": "Automated theory formation involves the production of examples, concepts and hypotheses about the concepts. The HR program performs automated theory formation and has used to form theories in mathematical domains. In addition to providing a plausible model for automated theory formation, HR has been applied to some applications in machine learning. We discuss HR's application to inducing de nitions from examples, scienti c discovery, problem solving and puzzle generation. For each problem, we look at how theory formation was applied, and mention some initial results from using HR.",
+    "publicationDate": "2000-01-01",
+    "citations": 5
+  },
+  {
+    "source": "openalex",
+    "id": "10.1006/ijhc.2000.0394",
+    "title": "On the notion of interestingness in automated mathematical discovery",
+    "abstract": "",
+    "publicationDate": "2000-09-01",
+    "citations": 114
+  },
+  {
+    "source": "openalex",
+    "id": "W2181085774",
+    "title": "Poof Analysis: A technique for Concept Formation",
+    "abstract": "We report the discovery of an unexpected connection between the invention of the concept of uniform convergence and the occurs check in the unification algorithm. This discovery suggests the invention of further interesting concepts in analysis and a technique for automated concept formation. Part of this technique has been implemented. The discovery arose as part of an attempt to understand the role of proof analysis in mathematical reasoning, so as to incorporate it into a computer program. Silver (1986)and Mitchell (1983) have investigated the automatic analysis of model proofs in order to extract and learn knowledge about controlling search,including the knowledge of new concepts. We focus on the analysis and correction of faulty proofs or 'poofs'. Especially where that correction involves the invention of new mathematical concepts. A classic example of where the analysis of a poof leads to a new concept is the invention, by Weierstrass, Seidel, Cauchy and others, of uniform convergence as a result of an analysis of Cauchy's poof that the limit of a convergentseriesof continuous functions is itself continuous. The correction consists of substituting in the theorem the new concept of 'uniformly convergent' for 'convergent'. We will investigate this example. The bug in Cauchy's poof is a violation of the occurs check. This observation suggests a technique for automatically correcting the proof and this leads to the concept of uniform convergence. The correction technique involves search. Other branches in the searchspacelead to alternative corrections and alternative concepts,one of which seemedinteresting to me and turns out to have been discovered by the mathematician, Ascoli.",
+    "publicationDate": "1985-01-01",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "W2601905967",
+    "title": "The Use of Classification in Automated Mathematical Concept Formation",
+    "abstract": "Concept formation programs aim to produce a high yield of concepts which are considered interesting. One intelligent way to do this is to base a new concept on one or more concepts which are already known to be interesting. This requires a concrete notion of the ‘interestingness’ of a particular concept. Restricting the concepts formed to mathematical definitions in finite group theory, we derive three measures of the interestingness of a concept. These measures are based on how much the concept improves a classification of finite groups.",
+    "publicationDate": "1997-01-01",
+    "citations": 2
+  },
+  {
+    "source": "openalex",
+    "id": "10.1038/nrd.2017.232",
+    "title": "Automating drug discovery",
+    "abstract": "",
+    "publicationDate": "2017-12-15",
+    "citations": 1250
+  },
+  {
+    "source": "openalex",
+    "id": "W2266500556",
+    "title": "Discovery Systems: From AM to CYRANO",
+    "abstract": "The emergence in 1976 of Doug Lenat's mathematical discovery program AM [Len76] [Len82a] was met with suprise and controversy; AM's performance seemed to bring the dream of super-intelligent machines to our doorstep, with amazingly simple methods to boot. However, the seeming promise of AM was not borne out: no generation of automated super-mathematicians appeared. Lenat's subsequent attempts (with his work on the Eurisko program) to explain and alleviate AM's problems were something of a novelty in Artificial Intelligence research; AI projects usually 'let lie' after a brief moment in the limelight with a handful of examples. Lenat's work on Eurisko revealed certain constraints on the design of discovery programs; in particular, Lenat discovered that a close coupling of representation syntax and semantics is neccessary for a discovery program to prosper in a given domain. After Eurisko, my own work on the discovery program Cyrano has revealed more constraints on discovery processes in general in particular, work on Cyrano has revealed a requirement of 'closure' in concept formation. The concepts generated by a discovery program's concept formation component must be usable as inputs to that same concept formation component. Beginning with a theoretical analysis of AM's actual performance, this program presents a theory of discovery and goes on to present the implementation of an experiment — the CYRANO program — based on this theory. (This article is a preliminary version of an invited paper fro the First International Symposium on Artificial Intelligence and Expert Systems, to be held in Berlin on May 18-22 1987.)",
+    "publicationDate": "1987-03-01",
+    "citations": 2
+  },
+  {
+    "source": "openalex",
+    "id": "W1744725864",
+    "title": "Discovery and reasoning in mathematics",
+    "abstract": "We discuss the automation of mathematical reasoning, surveying the abilities displayed by human mathematicians and the computational techniques available for automating these abilities. We argue the importance of the simultaneous study of these techniques, because problems inherent in one technique can often be solved if it is able to interact with others.",
+    "publicationDate": "1985-08-18",
+    "citations": 13
+  },
+  {
+    "source": "openalex",
+    "id": "10.1090/conm/029/15",
+    "title": "Automated Theory Formation in Mathematics",
+    "abstract": "A program called \"AM \" is described which cairies on simple mathematics research: defining, and studying new concepts under the guidance of a large body of heuiistic rules. The 250 heurKtus communicate via an agenda mechanism, a global priority queue of small bisk', for the program to pei foim and teasons why each task is plausible (e.g., \"Find PENCRAHZTION. of 'prnes', because turued out to be so useful a Conccpi\"). Fach concept is an active, structured knowledge module. One bundled vei y incomplete modules are initially supplied, each one corresponding to an elementary set theoretic concept (e.g., union). This provides a definite but immense space which AM begins to explore. In one boor, AM rediscovers hundreds of common concepts (including singleton sets, natural numbers, arithmetic) and theorems (e.g., unique factorization).",
+    "publicationDate": "1984-01-01",
+    "citations": 46
+  },
+  {
+    "source": "openalex",
+    "id": "10.52202/085713-1298",
+    "title": "Learning Interestingness in Automated Mathematical Theory Formation",
+    "abstract": "We take two key steps in automating the open-ended discovery of new mathematical theories, a grand challenge in artificial intelligence. First, we introduce $\\emph{FERMAT}$, a reinforcement learning (RL) environment that models concept discovery and theorem-proving using a set of symbolic actions, opening up a range of RL problems relevant to theory discovery. Second, we explore a specific problem through $\\emph{FERMAT}$: automatically scoring the $\\emph{interestingness}$ of mathematical objects. We investigate evolutionary algorithms for synthesizing nontrivial interestingness measures. In particular, we introduce an LLM-based evolutionary algorithm that features function abstraction, leading to notable improvements in discovering elementary number theory and finite fields over hard-coded baselines. We open-source the $\\emph{FERMAT}$ environment at this URL(https://github.com/trishullab/Fermat).",
+    "publicationDate": "2025-01-01",
+    "citations": 6
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s00165-012-0264-1",
+    "title": "Discovery of invariants through automated theory formation",
+    "abstract": "Refinement is a powerful mechanism for mastering the complexities that arise when formally modelling systems. Refinement also brings with it additional proof obligations—requiring a developer to discover properties relating to their design decisions. With the goal of reducing this burden, we have investigated how a general purpose automated theory formation tool, HR, can be used to automate the discovery of such properties within the context of the Event-B formal modelling framework. This gave rise to an integrated approach to automated invariant discovery. In addition to formal modelling and automated theory formation, our approach relies upon the simulation of system models as a key input to the invariant discovery process. Moreover we have developed a set of heuristics which, when coupled with automated proof-failure analysis, have enabled us to effectively tailor HR to the needs of Event-B developments. Drawing in part upon case study material from the literature, we have achieved some promising experimental results. While our focus has been on Event-B, we believe that our approach could be applied more widely to formal modelling frameworks which support simulation.",
+    "publicationDate": "2012-10-17",
+    "citations": 12
+  },
+  {
+    "source": "openalex",
+    "id": "10.4204/eptcs.55.1",
+    "title": "Discovery of Invariants through Automated Theory Formation",
+    "abstract": "Refinement is a powerful mechanism for mastering the complexities that arise when formally modelling systems. Refinement also brings with it additional proof obligations -- requiring a developer to discover properties relating to their design decisions. With the goal of reducing this burden, we have investigated how a general purpose theory formation tool, HR, can be used to automate the discovery of such properties within the context of Event-B. Here we develop a heuristic approach to the automatic discovery of invariants and report upon a series of experiments that we undertook in order to evaluate our approach. The set of heuristics developed provides systematic guidance in tailoring HR for a given Event-B development. These heuristics are based upon proof-failure analysis, and have given rise to some promising results.",
+    "publicationDate": "2011-06-17",
+    "citations": 4
+  }
+]

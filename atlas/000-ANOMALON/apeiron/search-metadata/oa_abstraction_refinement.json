@@ -1,0 +1,98 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1145/3158151",
+    "title": "Program synthesis using abstraction refinement",
+    "abstract": "We present a new approach to example-guided program synthesis based on counterexample-guided abstraction refinement. Our method uses the abstract semantics of the underlying DSL to find a program P whose abstract behavior satisfies the examples. However, since program P may be spurious with respect to the concrete semantics, our approach iteratively refines the abstraction until we either find a program that satisfies the examples or prove that no such DSL program exists. Because many programs have the same input-output behavior in terms of their abstract semantics, this synthesis methodology significantly reduces the search space compared to existing techniques that use purely concrete semantics. While synthesis using abstraction refinement (SYNGAR) could be implemented in different settings, we propose a refinement-based synthesis algorithm that uses abstract finite tree automata (AFTA). Our technique uses a coarse initial program abstraction to construct an initial AFTA, which is iteratively refined by constructing a proof of incorrectness of any spurious program. In addition to ruling out the spurious program accepted by the previous AFTA, proofs of incorrectness are also useful for ruling out many other spurious programs. We implement these ideas in a framework called Blaze, which can be instantiated in different domains by providing a suitable DSL and its corresponding concrete and abstract semantics. We have used the Blaze framework to build synthesizers for string and matrix transformations, and we compare Blaze with existing techniques. Our results for the string domain show that Blaze compares favorably with FlashFill, a domain-specific synthesizer that is now deployed in Microsoft PowerShell. In the context of matrix manipulations, we compare Blaze against Prose, a state-of-the-art general-purpose VSA-based synthesizer, and show that Blaze results in a 90x speed-up over Prose. In both application domains, Blaze also consistently improves upon the performance of two other existing techniques by at least an order of magnitude.",
+    "publicationDate": "2017-12-27",
+    "citations": 132
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-642-31424-7_25",
+    "title": "Assume-Guarantee Abstraction Refinement for Probabilistic Systems",
+    "abstract": "",
+    "publicationDate": "2012-01-01",
+    "citations": 72
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-031-13185-1_6",
+    "title": "Abstraction-Refinement for Hierarchical Probabilistic Models",
+    "abstract": "Markov decision processes are a ubiquitous formalism for modelling systems with non-deterministic and probabilistic behavior. Verification of these models is subject to the famous state space explosion problem. We alleviate this problem by exploiting a hierarchical structure with repetitive parts. This structure not only occurs naturally in robotics, but also in probabilistic programs describing, e.g., network protocols. Such programs often repeatedly call a subroutine with similar behavior. In this paper, we focus on a local case, in which the subroutines have a limited effect on the overall system state. The key ideas to accelerate analysis of such programs are (1) to treat the behavior of the subroutine as uncertain and only remove this uncertainty by a detailed analysis if needed, and (2) to abstract similar subroutines into a parametric template, and then analyse this template. These two ideas are embedded into an abstraction-refinement loop that analyses hierarchical MDPs. A prototypical implementation shows the efficacy of the approach.",
+    "publicationDate": "2022-08-07",
+    "citations": 26
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/s1571-0661(05)82546-0",
+    "title": "A Satisfiability-Based Approach to Abstraction Refinement in Model Checking",
+    "abstract": "We present an abstraction refinement algorithm for model checking of safety properties that relies exclusively on a SAT solver for checking the abstract model, testing abstract counterexamples on the concrete model, and refinement. Model checking of the abstractions is based on bounded model checking extended with checks for the existence of simple paths that help in deciding passing properties. All minimum-length spurious counterexamples are eliminated in one refinement step by a procedure that combines the analysis of the conflict dependency graph produced by the SAT solver while looking for concrete counterexamples with an effective abstraction minimization procedure.",
+    "publicationDate": "2003-01-01",
+    "citations": 16
+  },
+  {
+    "source": "openalex",
+    "id": "10.1184/r1/6709748",
+    "title": "Assume-Guarantee Abstraction Refinement for Probalistic Systems",
+    "abstract": "We describe an automated technique for assume-guarantee style checking of strong simulation between a system and a specification, both expressed as non-deterministic Labeled Probabilistic Transition Systems (LPTSes). We first characterize counterexamples to strong simulation as stochastic trees and show that simpler structures are insufficient. Then, we use these trees in an abstraction refinement algorithm that computes the assumptions for assume-guarantee reasoning as conservative LPTS abstractions of some of the system components. The abstractions are automatically refined based on tree counterexamples obtained from failed simulation checks with the remaining components. We have implemented the algorithms for counterexample generation and assume-guarantee abstraction refinement and report encouraging results.",
+    "publicationDate": "2018-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "W7145865399",
+    "title": "Algebraic Abstraction in Formal Methods",
+    "abstract": "",
+    "publicationDate": "2021-03-24",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s10626-020-00315-z",
+    "title": "Refinements of behavioural abstractions for the supervisory control of hybrid systems",
+    "abstract": "A common approach to controller synthesis for hybrid systems is to first establish a discrete-event abstraction and then to use methods from supervisory control theory to synthesise a controller. In this paper, we consider behavioural abstractions of hybrid systems with a prescribed discrete-event input/output interface. We discuss a family of abstractions based on so called experiments which consist of samples from the external behaviour of the hybrid system. The special feature of our setting is that the accuracy of the abstraction can be carefully adapted to suit the particular control problem at hand. Technically, this is implemented as an iteration in which we alternate trial control synthesis with abstraction refinement. While localising refinement to where it is intuitively needed, we can still formally establish that the overall iteration will solve the control problem, provided that an abstraction-based solution exists at all.",
+    "publicationDate": "2020-04-22",
+    "citations": 11
+  },
+  {
+    "source": "openalex",
+    "id": "W2801891591",
+    "title": "Learning and understanding in abstract algebra",
+    "abstract": "Students' learning and understanding in an undergraduate abstract algebra class were described using Tall and Vinner's notion of a concept image, which is the entire cognitive structure associated with a concept, including examples, nonexamples, definitions, representations, and results. Prominent features and components of students' concept images were identified for concepts of elementary group theory, including group, subgroup, isomorphism, coset, and quotient group. Analysis of interviews and written work from five students provided insight into their concept images, revealing ways they understood the concepts. Because many issues were related to students' uses of language and notation, the analysis was essentially semiotic, using the linguistic, notational, and representational distinctions that the students made to infer their conceptual understandings and the distinctions they were and were not making among concepts. Attempting to explain and synthesize the results of the analysis became a process of theory generation, from which two themes emerged: making distinctions and managing abstraction. The students often made nonstandard linguistic and notational distinctions. For example, some students used the term coset to describe not only individual cosets but also the set of all cosets. This kind of understanding was characterized as being immersed in the process of generating all of the cosets of a subgroup, a characterization that described and explained several instances of the phenomenon of failing to distinguish between a set and its elements. The students managed their relationships with abstract ideas through metaphor, process and object conceptions, and proficiency with concepts, examples, and representations. For example, some students understood a particular group by relying upon its operation table, which they sometimes took to be the group itself rather than a representation. The operation table supported an object conception even when a student had a fragile understanding of the processes used in forming the group. Making distinctions and managing abstraction are elaborated as fundamental characteristics of mathematical activity. Mathematics thereby becomes a dialectic between precision and abstraction, between logic and intuition, which has important implications for teaching, teacher education, and research.",
+    "publicationDate": "2001-01-01",
+    "citations": 41
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-032-09087-4_9",
+    "title": "An Algebraic Framework for Hierarchical Probabilistic Abstraction",
+    "abstract": "",
+    "publicationDate": "2025-11-21",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2006.08945",
+    "title": "The algebra and machine representation of statistical models",
+    "abstract": "As the twin movements of open science and open source bring an ever greater share of the scientific process into the digital realm, new opportunities arise for the meta-scientific study of science itself, including of data science and statistics. Future science will likely see machines play an active role in processing, organizing, and perhaps even creating scientific knowledge. To make this possible, large engineering efforts must be undertaken to transform scientific artifacts into useful computational resources, and conceptual advances must be made in the organization of scientific theories, models, experiments, and data. This dissertation takes steps toward digitizing and systematizing two major artifacts of data science, statistical models and data analyses. Using tools from algebra, particularly categorical logic, a precise analogy is drawn between models in statistics and logic, enabling statistical models to be seen as models of theories, in the logical sense. Statistical theories, being algebraic structures, are amenable to machine representation and are equipped with morphisms that formalize the relations between different statistical methods. Turning from mathematics to engineering, a software system for creating machine representations of data analyses, in the form of Python or R programs, is designed and implemented. The representations aim to capture the semantics of data analyses, independent of the programming language and libraries in which they are implemented.",
+    "publicationDate": "2020-06-16",
+    "citations": 16
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/3373718.3394775",
+    "title": "Automata Learning: An Algebraic Approach",
+    "abstract": "We propose a generic categorical framework for learning unknown formal languages of various types (e.g. finite or infinite words, weighted and nominal languages). Our approach is parametric in a monad T that represents the given type of languages and their recognizing algebraic structures. Using the concept of an automata presentation of T-algebras, we demonstrate that the task of learning a T-recognizable language can be reduced to learning an abstract form of algebraic automaton whose transitions are modeled by a functor. For the important case of adjoint automata, we devise a learning algorithm generalizing Angluin's L*. The algorithm is phrased in terms of categorically described extension steps; we provide for a termination and complexity analysis based on a dedicated notion of finiteness. Our framework applies to structures like ω-regular languages that were not within the scope of existing categorical accounts of automata learning. In addition, it yields new learning algorithms for several types of languages for which no such algorithms were previously known at all, including sorted languages, nominal languages with name binding, and cost functions.",
+    "publicationDate": "2020-07-08",
+    "citations": 57
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.1802.04730",
+    "title": "Tensor Comprehensions: Framework-Agnostic High-Performance Machine Learning Abstractions",
+    "abstract": "Deep learning models with convolutional and recurrent networks are now ubiquitous and analyze massive amounts of audio, image, video, text and graph data, with applications in automatic translation, speech-to-text, scene understanding, ranking user preferences, ad placement, etc. Competing frameworks for building these networks such as TensorFlow, Chainer, CNTK, Torch/PyTorch, Caffe1/2, MXNet and Theano, explore different tradeoffs between usability and expressiveness, research or production orientation and supported hardware. They operate on a DAG of computational operators, wrapping high-performance libraries such as CUDNN (for NVIDIA GPUs) or NNPACK (for various CPUs), and automate memory allocation, synchronization, distribution. Custom operators are needed where the computation does not fit existing high-performance library calls, usually at a high engineering cost. This is frequently required when new operators are invented by researchers: such operators suffer a severe performance penalty, which limits the pace of innovation. Furthermore, even if there is an existing runtime call these frameworks can use, it often doesn't offer optimal performance for a user's particular network architecture and dataset, missing optimizations between operators as well as optimizations that can be done knowing the size and shape of data. Our contributions include (1) a language close to the mathematics of deep learning called Tensor Comprehensions, (2) a polyhedral Just-In-Time compiler to convert a mathematical description of a deep learning DAG into a CUDA kernel with delegated memory management and synchronization, also providing optimizations such as operator fusion and specialization for specific sizes, (3) a compilation cache populated by an autotuner. [Abstract cutoff]",
+    "publicationDate": "2018-02-13",
+    "citations": 569
+  }
+]

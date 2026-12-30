@@ -1,0 +1,12 @@
+# A complete proof of correctness of the Knuth-Bendix completion algorithm
+Gérard Huet
+1981-08-01 · 218 citations
+DOI: https://doi.org/10.1016/0022-0000(81)90002-7
+PDF: https://www.sciencedirect.com/science/article/pii/0022000081900027/pdf
+
+(No abstract available from OpenAlex.)
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

@@ -1,0 +1,182 @@
+alphaXiv: https://www.alphaxiv.org/abs/2006.08381
+
+## Introduction
+
+In the quest to develop artificial intelligence systems that learn like humans, researchers face a fundamental challenge: how can machines build knowledge that is both generalizable and interpretable? Humans excel at learning from limited examples, acquiring knowledge that can be reused in novel situations, and building expertise over time. DreamCoder, developed by Ellis et al. at MIT, represents a significant step toward AI systems that learn in similar ways.
+
+DreamCoder is a program synthesis system that learns to solve problems across multiple domains by iteratively building a library of reusable concepts. The system operates on the principle that learning new tasks becomes easier when built upon previously acquired knowledge. As shown in Figure 1, DreamCoder can tackle problems ranging from list processing and text editing to graphic design, symbolic regression, and even discovering fundamental concepts in physics and programming.
+
+![DreamCoder can solve problems across multiple domains by building libraries of reusable concepts](https://paper-assets.alphaxiv.org/figures/2006.08381/img-0.jpeg)
+*Figure 1: DreamCoder solves problems across diverse domains by discovering reusable abstractions. Examples range from basic list manipulation and text editing to graphics, block towers, recursive programming, and even rediscovering physical laws.*
+
+Unlike traditional machine learning approaches that require massive datasets, DreamCoder learns efficiently from a handful of examples by formulating program induction as Bayesian inference. The system combines symbolic program synthesis with neural guidance in a wake-sleep learning cycle inspired by theories of human memory consolidation during sleep.
+
+## The Wake-Sleep Algorithm
+
+DreamCoder's core innovation is its wake-sleep algorithm, which alternates between solving problems (wake phase) and consolidating knowledge (sleep phase). This process mirrors theories about how humans consolidate memories during sleep.
+
+The wake-sleep cycle consists of three distinct phases, as illustrated in Figure 2:
+
+1. **Wake Phase**: DreamCoder searches for programs that solve specific tasks using its current library and neural guidance system. It employs a recognition model (neural network) to guide the search toward likely solutions within the hypothesis space defined by its Domain-Specific Language (DSL).
+
+2. **Sleep Phase (Abstraction)**: The system analyzes programs discovered during the wake phase to identify reusable patterns. It employs a refactoring algorithm to extract common subroutines and add them to its library, making future searches more efficient.
+
+3. **Sleep Phase (Dreaming)**: DreamCoder trains its neural recognition model by generating "dreams" – programs sampled from its current DSL paired with tasks they solve. This improves the model's ability to guide future program searches effectively.
+
+![The wake-sleep algorithm alternates between problem-solving and knowledge consolidation](https://paper-assets.alphaxiv.org/figures/2006.08381/img-1.jpeg)
+*Figure 2: DreamCoder's wake-sleep algorithm. During wake, the system searches for programs solving tasks using neural guidance. During sleep, it extracts reusable abstractions from solutions and trains its neural recognition model on "dreams" from the learned library.*
+
+This cyclical process enables DreamCoder to bootstrap its own learning: solutions found during wake phases provide material for abstraction during sleep, while the improved library and neural model make subsequent wake phases more efficient.
+
+## Domain-Specific Languages and Abstraction
+
+A critical aspect of DreamCoder is its ability to grow domain-specific languages (DSLs) through abstraction. The system starts with a minimal set of primitives and progressively builds more complex concepts as it solves problems.
+
+For example, when learning list manipulation tasks, DreamCoder might begin with basic operations like `cons` (construct list), `car` (get first element), and `cdr` (get rest of list). Through abstraction, it discovers higher-level concepts like `map` (apply function to each element) or `filter` (select elements matching a predicate).
+
+Figure 3 illustrates how abstraction works in practice:
+
+![DreamCoder discovers the map function from recursive list processing tasks](https://paper-assets.alphaxiv.org/figures/2006.08381/img-2.jpeg)
+*Figure 3: DreamCoder discovers the map function by refactoring solutions to list manipulation tasks. The system identifies common patterns in recursive programs and abstracts them into reusable library components.*
+
+The abstraction process involves:
+
+1. Finding common patterns in existing program solutions
+2. Refactoring these patterns into new library routines
+3. Selecting abstractions that maximize the posterior probability according to Bayesian principles
+
+This process is guided by the Minimum Description Length principle: good abstractions are those that allow the system to express solutions more concisely. For each candidate abstraction, DreamCoder evaluates how much it compresses the encoding of existing solutions versus the cost of adding it to the library.
+
+The mathematical formulation for this objective is:
+
+$$P[L] \prod_{x \in X} \max_{\text{refactorings of } p_x} P[x|p] P[p|L]$$
+
+Where $L$ is the library, $X$ is the set of tasks, $p_x$ is the program solving task $x$, and $P[x|p]P[p|L]$ represents the posterior probability of program $p$ given task $x$ and library $L$.
+
+## Neurally Guided Search
+
+Finding programs that solve specific tasks is computationally challenging due to the vast search space. To make this search tractable, DreamCoder employs a neural "recognition model" that prioritizes promising program components given the task specification.
+
+During the wake phase, the recognition model guides the search by proposing programs in decreasing order of likelihood. This significantly improves efficiency compared to exhaustive enumeration or purely symbolic approaches.
+
+The recognition model is trained during the dreaming phase on two types of examples:
+
+1. **Replays**: Tasks and their solutions discovered during previous wake phases
+2. **Fantasies**: Programs sampled from the current DSL paired with tasks they solve
+
+This training regime helps the neural network learn the mapping between tasks and their likely solutions. The objective function maximizes:
+
+$$\log Q(p|x)$$
+
+Where $Q(p|x)$ is the probability assigned by the recognition model to program $p$ given task $x$.
+
+Different neural architectures are used depending on the domain. For list processing tasks, a recurrent network processes input-output examples. For graphics tasks, convolutional networks process images. For physical systems, specialized encoders capture relevant physical properties.
+
+## Results Across Multiple Domains
+
+DreamCoder demonstrates remarkable versatility by solving problems across various domains:
+
+### Graphics and Drawing
+
+In the graphics domain, DreamCoder learns to generate complex visual patterns from examples. Starting with basic primitives for drawing lines and shapes, it discovers higher-level concepts like circles, spirals, and symmetry operations.
+
+![DreamCoder learns graphic primitives and patterns from examples](https://paper-assets.alphaxiv.org/figures/2006.08381/img-3.jpeg)
+*Figure 4: DreamCoder learns hierarchical concepts for creating graphics. (A) Examples of LOGO drawings the system can create. (B-C) The system discovers primitives like circles, spirals, and polygons, along with transformations like radial symmetry. (D-E) "Dreams" generated during sleep showing simpler and more complex graphic concepts.*
+
+### Block Towers
+
+In the block tower domain, DreamCoder learns to construct complex structures from examples. It discovers concepts like arches, pyramids, walls, and bridges that can be parameterized and reused.
+
+![DreamCoder learns to build block towers with reusable components](https://paper-assets.alphaxiv.org/figures/2006.08381/img-4.jpeg)
+*Figure 5: Block tower construction. (A) Example towers DreamCoder learns to build. (B) The system discovers parameterized building blocks like arches, pyramids, walls, and bridges. (C-D) Training and test examples showing diverse structures the system can reproduce.*
+
+### List Processing and Text Editing
+
+For classic programming tasks like list manipulation and text editing, DreamCoder rediscovers fundamental functional programming concepts. Starting with basic LISP primitives, it learns higher-order functions like map, filter, and fold, as well as domain-specific text operations.
+
+## Discovering Fundamental Concepts
+
+One of DreamCoder's most impressive capabilities is its ability to rediscover fundamental concepts in different domains:
+
+### Physics Laws
+
+When applied to physics problems, DreamCoder rediscovers vector operations and basic physical laws. Starting with vector primitives, it learns increasingly sophisticated concepts like vector addition, dot products, and eventually full equations for Newton's Second Law, Coulomb's Law, and formulas for parallel resistors.
+
+![DreamCoder rediscovers fundamental physics equations](https://paper-assets.alphaxiv.org/figures/2006.08381/img-6.jpeg)
+*Figure 6: DreamCoder discovers a hierarchical library of vector operations and physics equations. Starting from basic primitives, it builds concepts like vector addition, scaling, dot products, and eventually rediscovers fundamental physics laws.*
+
+### Recursive Programming
+
+In the programming domain, DreamCoder rediscovers core algorithms and data manipulation concepts. Starting with basic LISP primitives, it learns functions like map, filter, unfold, and zip, building a comprehensive library of list processing operations.
+
+![DreamCoder learns recursive programming concepts](https://paper-assets.alphaxiv.org/figures/2006.08381/img-7.jpeg)
+*Figure 7: DreamCoder discovers fundamental recursive programming concepts. Starting with minimal LISP primitives, it builds a library including map, fold, filter, and other higher-order functions.*
+
+The system's ability to rediscover these fundamental concepts without explicit guidance suggests that it captures something essential about how knowledge is structured hierarchically in these domains.
+
+## Comparison with Baseline Methods
+
+To evaluate DreamCoder's effectiveness, the authors compared it against several baseline methods and ablations:
+
+1. **Full model**: The complete DreamCoder system with both abstraction and dreaming
+2. **No abstraction**: The system without the ability to grow its DSL
+3. **No dreaming**: The system without neural guidance
+4. **EC baseline**: A version using only exploration-compression without neural guidance
+5. **Neural synthesis baseline**: A purely neural approach to program synthesis
+6. **Enumeration baseline**: Simple exhaustive program enumeration
+
+![DreamCoder outperforms baseline methods across domains](https://paper-assets.alphaxiv.org/figures/2006.08381/img-5.jpeg)
+*Figure 8: Performance comparison across multiple domains. DreamCoder (full model) consistently outperforms baselines and ablations, demonstrating the importance of both abstraction and neural guidance.*
+
+The results show that DreamCoder significantly outperforms all baselines across multiple domains. The full model solves substantially more test problems than any ablation, demonstrating that both abstraction and neural guidance are essential for the system's performance.
+
+The performance gap increases with the complexity of the domain, with the full model showing particularly strong advantages in graphics, tower building, and recursive programming tasks.
+
+## Implications and Future Directions
+
+DreamCoder represents a significant advancement in program synthesis and AI learning systems. Its key contributions include:
+
+1. **Integration of symbolic and neural approaches**: DreamCoder successfully combines the interpretability and compositionality of symbolic programming with the pattern recognition capabilities of neural networks.
+
+2. **Cumulative learning**: The system builds knowledge cumulatively, with each new concept making subsequent learning more efficient—mirroring how humans develop expertise.
+
+3. **Cross-domain applicability**: Unlike specialized systems, DreamCoder's wake-sleep approach works across diverse domains without domain-specific engineering.
+
+4. **Sample efficiency**: DreamCoder learns effectively from a small number of examples, in contrast to data-hungry deep learning approaches.
+
+The wake-sleep Bayesian program learning approach offers several promising directions for future research:
+
+- Extending to more complex domains, including natural language understanding and scientific discovery
+- Incorporating more sophisticated neural architectures for guiding program search
+- Exploring how learned abstractions could transfer between domains
+- Investigating bidirectional interactions between neural and symbolic components
+
+DreamCoder's ability to build interpretable, hierarchical knowledge that supports generalization suggests a pathway toward more human-like AI systems. By combining the strengths of symbolic programming, Bayesian inference, and deep learning, it demonstrates how AI systems might learn to learn—building expertise and adapting to new challenges based on previously acquired knowledge.
+## Relevant Citations
+
+
+
+Alan M Turing. Computing machinery and intelligence.Mind, 1950.
+
+  * This citation is relevant as it introduces the concept of machine learning and the possibility of building machines that can learn and think like humans, which is the main goal of the DreamCoder project.
+
+Ray J Solomonoff. A formal theory of inductive inference.Information and control, 7(1):1–22, 1964.
+
+  * This citation lays the groundwork for program induction as an approach to AI, framing learning as a search for a program that solves a given task. DreamCoder builds upon this foundation by using wake-sleep Bayesian program learning.
+
+Brenden M Lake, Ruslan Salakhutdinov, and Joshua B Tenenbaum. Human-level concept learning through probabilistic program induction.Science, 350(6266):1332–1338, 2015.
+
+  * This work is highly relevant as it demonstrates human-level concept learning through probabilistic program induction, a key idea behind DreamCoder.  It highlights the advantages of program induction for concept learning and generalization, aligning with DreamCoder's objectives.
+
+Geoffrey E Hinton, Peter Dayan, Brendan J Frey, and Radford M Neal. The ”wake-sleep” algorithm for unsupervised neural networks.Science, 268(5214):1158–1161, 1995.
+
+  * This citation introduces the wake-sleep algorithm for unsupervised neural networks, which is a core component of DreamCoder's learning process. The paper describes how wake-sleep learning allows the model to learn both a generative model and a recognition model, enabling efficient program induction.
+
+Eyal Dechter, Jon Malmaud, Ryan P. Adams, and Joshua B. Tenenbaum. Bootstrap learning via modular concept discovery. InIJCAI, 2013.
+
+  * This citation is important because it proposes bootstrap learning via modular concept discovery, a precursor to DreamCoder's approach. It introduces the idea of iteratively building a library of concepts for program induction, which is central to DreamCoder's ability to improve its performance over time.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

@@ -1,0 +1,11 @@
+# Comparison of Statistical Experiments
+Erik Nikolai Torgersen
+1991-03-14 · 400 citations
+DOI: https://doi.org/10.1017/cbo9780511666353
+
+There are a number of important questions associated with statistical experiments: when does one given experiment yield more information than another; how can we measure the difference in information; how fast does information accumulate by repeating the experiment? The means of answering such questions has emerged from the work of Wald, Blackwell, LeCam and others and is based on the ideas of risk and deficiency. The present work which is devoted to the various methods of comparing statistical experiments, is essentially self-contained, requiring only some background in measure theory and functional analysis. Chapters introducing statistical experiments and the necessary convex analysis begin the book and are followed by others on game theory, decision theory and vector lattices. The notion of deficiency, which measures the difference in information between two experiments, is then introduced. The relation between it and other concepts, such as sufficiency, randomisation, distance, ordering, equivalence, completeness and convergence are explored. This is a comprehensive treatment of the subject and will be an essential reference for mathematical statisticians.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

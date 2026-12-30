@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2612.23785",
+    "title": "Non-Uniform Language Identification in the Limit",
+    "abstract": "We study language identification in the limit and ask when the number of examples needed for identification can be bounded independently of their order of presentation. The learner must identify every target in the limit and be correct whenever it has observed a target-dependent number of distinct positive examples. In learning theory, allowing the bound to depend on the target is known as a non-uniform guarantee. We characterize which countable collections admit non-uniform identification through a variant of Angluin's condition for identification in the limit, and similarly characterize the stronger requirement of uniform identification, where the number of examples is the same for each target. We extend these characterizations to variants studied in classical and recent work, asking whether they can overcome the obstacles to non-uniform identification. Two variants relax what counts as a valid output: (1) accepting a language that differs from the target on finitely many strings, and (2) allowing the learner to output a list of up to $k$ guesses, one of which must be correct. Two more variants give the learner additional information: (1) negative examples (i.e., strings outside the target), or (2) auxiliary labels, called colors, that depend on the target and are attached either to each example or to each of its prefixes, as in Charikar, Kleinberg, and Pabbaraju (2026). For some collections that are identifiable in the limit, non-uniform identification fails even with finitely many disagreements, lists of $k$ guesses, negative examples, or one of $m$ colors on each example, for any finite $k$ and $m$. In contrast, coloring each prefix of each example with one of just two colors, by a rule that does not depend on the collection, makes every countable collection of infinite languages non-uniformly identifiable.",
+    "publicationDate": "2026-12-15T05:43:15.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Non-Uniform Language Identification in the Limit\nAnay Mehrotra Amin Saberi\nStanford University Stanford University\nanaymehrotra1@gmail.com saberi@stanford.edu\nGrigoris Velegkas Carey Yi\nGoogle Researc..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Non-Uniform Language Identification in the Limit\nAnay Mehrotra Amin Saberi\nStanford University Stanford University\nanaymehrotra1@gmail.com saberi@stanford.edu\nGrigoris Velegkas Carey Yi\nGoogle Researc..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.20321",
+    "title": "Generation in the Limit as a Criterion of Scientific Success",
+    "abstract": "Generative models are judged to be learning, rather than reproducing their training data, when their outputs are valid and novel; Kleinberg and Mullainathan's generation in the limit idealizes this standard for the task of learning a formal language. We ask what it amounts to as a criterion of success for generative AI in science. In the topological framework of formal learning theory, generation is dual to the well-studied criterion of identification in the limit: identification seeks conjectures at least as strong as the true answer, generation seeks verifiable predictions at least as weak. Novelty in generation admits two readings: a prediction may be merely unobserved, or not entailed by the evidence. Only the second, logical novelty, commits a generator to predictions the evidence does not guarantee, and unlike the first it is insensitive to how evidence is labeled. Logical generation and identification are independent in general; however, on binary (yes/no) questions the former implies the latter.",
+    "publicationDate": "2026-12-13T00:13:22.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... Mullainathan’s gener-\nation in the limit idealizes this standard for the task of learning a formal language.\nWe ask what it amounts to as a criterion of success for generative AI in science.\nIn the t..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...opological framework of formal learning theory, generation is dual to the\nwell-studied criterion of identification in the limit: identification seeks conjec-\ntures at least as strong as the true answe..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.16601",
+    "title": "MixLID: Token-Level Language Identification in Mixed-Language Text",
+    "abstract": "Processing multilingual text requires both identifying a broad range of languages and distinguishing the language of each token in inputs containing multiple languages. We introduce MixLID, a token-level language identification model supporting 111 language-script combinations. MixLID follows a two-stage training process: it first learns to distinguish individual languages using the language labels of monolingual examples, then continues training on mixed-language data. The second stage uses concatenated examples from existing code-switching data alongside augmented examples created through word substitution based on correspondences between English source words and loanwords. For monolingual identification, MixLID outperforms all baselines in both accuracy and macro F1 on four benchmarks within the language coverage shared with each baseline. For mixed-language identification, it outperforms the baselines in identifying the language of individual tokens on every evaluated language pair. MixLID achieves high performance across a broad range of languages in both monolingual and mixed-language settings. The model is publicly available at this https URL.",
+    "publicationDate": "2026-10-12T11:21:09.000Z",
+    "votes": 7,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "MixLID: Token-Level Language Identification in Mixed-Language Text\nSeongtae Hong, Youngjoon Jang, Seungyoon Lee, Jungseob Lee, Heuiseok Lim\n*\nDepartment of Computer Science and Engineering, Korea Univ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "MixLID: Token-Level Language Identification in Mixed-Language Text\nSeongtae Hong, Youngjoon Jang, Seungyoon Lee, Jungseob Lee, Heuiseok Lim\n*\nDepartment of Computer Science and Engineering, Korea Univ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.39753",
+    "title": "On the Sample Complexity of Language Generation in the Limit with Noise, Prompts, and Feedback",
+    "abstract": "Language generation in the limit is a learning paradigm in which a learner observes an infinite stream of strings from an unknown target language, chosen from a countable collection, and must eventually produce strings not yet seen. This task is always tractable, i.e., for any countable collection, there exists a learner that eventually succeeds. A natural follow-up question is: how many examples does the learner need before it can do so? Previous work established upper and lower bounds for regular, locally threshold testable (LTT), and context-free languages. However, the sample complexity has not been studied under the extensions of the framework that model noisy input, conditioning on a prefix, and feedback. In this paper, we analyze the sample complexity of language generation in each of these settings. First, we study the sample complexity for partially-ordered (PO) languages, a class not previously analyzed in this framework, and we establish exponential upper and lower bounds. Next, we show that for context-free languages, the sample bounds remain uncomputable in every setting. Finally, we show that for regular, LTT, and PO languages, finite noise increases the sample complexity by only a linear additive term, prompting leaves the bounds unchanged up to a constant factor in the exponent, and finite feedback can sometimes reduce them exponentially.",
+    "publicationDate": "2026-11-29T15:14:23.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Preprint.\nON THE SAMPLE COMPLEXITY OF LANGUAGE GEN-\nERATION IN THE LIMIT WITH NOISE, PROMPTS, AND\nFEEDBACK\nAlexandra Butoi\nETH Z¨urich\nalexandra.butoi@inf.ethz.ch\nRyan Cotterell\nETH Z¨urich\nryan.cotte..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...\nthe exponent, and finite feedback can sometimes reduce them exponentially.\n1 INTRODUCTION\nLanguage identification in the limit is an influential learning paradigm (Gold, 1967; Angluin, 1980).\nIn the ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.09486",
+    "title": "Mitigating Accent-Language Confusion in Self-Supervised Speech Representations for Language Identification",
+    "abstract": "Spoken language identification (LID) aims to recognize the target language regardless of accent. In practice, however, LID models fine-tuned from self-supervised speech representations frequently confuse accents with languages, misclassifying non-native (L2) speech as the speaker's first language (L1). We show that non-native speech representations lie between native target-language and native L1 poles, causing systematic misclassification. To address this, we introduce a geometric projection that estimates an L1-bias direction solely from native speech and removes it before the frozen LID head. Across five MMS-LID models and non-native corpora, this projection substantially improves target language identification for L2-accented speech while preserving predictions for native speech. These results show that accent-induced L1 bias can be corrected directly within the representation space without L2 training data or model adaptation.",
+    "publicationDate": "2026-10-07T05:42:40.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "MITIGATING ACCENT–LANGUAGE CONFUSION IN SELF-SUPERVISED SPEECH\nREPRESENTATIONS FOR LANGUAGE IDENTIFICATION\nMinu Kim \n1\n, Jihwan Lee \n1\n, David R. Mortensen \n2\n, Shrikanth Narayanan \n1\n1\nSignal Analysi..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "MITIGATING ACCENT–LANGUAGE CONFUSION IN SELF-SUPERVISED SPEECH\nREPRESENTATIONS FOR LANGUAGE IDENTIFICATION\nMinu Kim \n1\n, Jihwan Lee \n1\n, David R. Mortensen \n2\n, Shrikanth Narayanan \n1\n1\nSignal Analysi..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.32382",
+    "title": "Acoustic and Lexical Signals for Native Language Identification of Language Learners",
+    "abstract": "Spoken native language (L1) identification for second language learners has traditionally relied on acoustic attributes of speech. Comparatively little attention has been paid to analysing speech transcripts for L1 traces. In this paper, we present a study of L1 identification using both speech and corresponding transcripts from a spoken learner English corpus. We compare a WavLM-based audio L1 classifier with a zero-shot GPT-4o classifier operating on transcripts and analyse their predictions across proficiency levels using a CEFR-balanced evaluation set. Our experiments show that the audio classifier outperforms the transcript-based approach overall when full transcripts are available, although their relative strengths vary with learner proficiency. Audio performs better at A1, whereas text performs better from A2 to C1 with full transcripts. Transcript-based accuracy generally increases with proficiency, while acoustic performance remains comparatively stable. Restricting transcript length substantially reduces text-based accuracy, whereas audio is less sensitive to input length and performs relatively well with limited input. These findings provide insights into L1 identification from acoustic and textual representations of learner speech and how performance varies with proficiency and the amount of available language material.",
+    "publicationDate": "2026-10-23T09:11:49.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Acoustic and Lexical Signals for Native Language Identification of\nLanguage Learners\nAhmet Yavuz Uluslu\n1,2 \nMengjie Qian\n1 \nKate Knill\n1 \nMark Gales\n1\n1\nALTA Institute, Department of Engineering, Uni..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Acoustic and Lexical Signals for Native Language Identification of\nLanguage Learners\nAhmet Yavuz Uluslu\n1,2 \nMengjie Qian\n1 \nKate Knill\n1 \nMark Gales\n1\n1\nALTA Institute, Department of Engineering, Uni..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2604.08504",
+    "title": "Differentially Private Language Generation and Identification in the Limit",
+    "abstract": "We initiate the study of language generation in the limit, a model recently introduced by Kleinberg and Mullainathan [KM24], under the constraint of differential privacy. We consider the continual release model, where a generator must eventually output a stream of valid strings while protecting the privacy of the entire input sequence. Our first main result is that for countable collections of languages, privacy comes at no qualitative cost: we provide an $\\varepsilon$-differentially-private algorithm that generates in the limit from any countable collection. This stands in contrast to many learning settings where privacy renders learnability impossible. However, privacy does impose a quantitative cost: there are finite collections of size $k$ for which uniform private generation requires $\\Omega(k/\\varepsilon)$ samples, whereas just one sample suffices non-privately.\nWe then turn to the harder problem of language identification in the limit. Here, we show that privacy creates fundamental barriers. We prove that no $\\varepsilon$-DP algorithm can identify a collection containing two languages with an infinite intersection and a finite set difference, a condition far stronger than the classical non-private characterization of identification. Next, we turn to the stochastic setting where the sample strings are sampled i.i.d. from a distribution (instead of being generated by an adversary). Here, we show that private identification is possible if and only if the collection is identifiable in the adversarial model. Together, our results establish new dimensions along which generation and identification differ and, for identification, a separation between adversarial and stochastic settings induced by privacy constraints.",
+    "publicationDate": "2026-04-09T17:48:46.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Differentially Private Language Generation\nand Identification in the Limit\nAnay Mehrotra Grigoris Velegkas\nStanford University Google Research\nanaymehrotra1@gmail.com gvelegkas@google.com\nXifan Yu Fel..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Differentially Private Language Generation\nand Identification in the Limit\nAnay Mehrotra Grigoris Velegkas\nStanford University Google Research\nanaymehrotra1@gmail.com gvelegkas@google.com\nXifan Yu Fel..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.11851",
+    "title": "IndicTriMix: Developing Language Identification Datasets and Models for Tri-Language Code-Mixing",
+    "abstract": "Language identification in code-mixed text, largely observed in social media, is highly essential when users frequently switch between multiple languages within a single utterance. Accurately identifying the languages of code-mixed tokens becomes an urgent necessity. Traditional language identification models, designed for monolingual text, are not well suited for token-level language identification in code-mixed settings. We formulate the task as a sequence labeling problem and fine-tune contextual transformer-based models MuRIL and XLM-RoBERTa best suited for Indian languages. We evaluate these systems on three different data configurations (Hindi, Gujarati, and Bengali) to predict language labels for individual tokens. We release a benchmark for language identification in code-mixed tokens with manually annotated test sets. We propose two approaches of code-mixed generation using parallel sentences of three languages. The trained models demonstrate the effectiveness of contextual embeddings for token-level language identification in multilingual social media text. For reproducibility and to facilitate future research, we publicly release our fine-tuned models.",
+    "publicationDate": "2026-09-10T17:36:12.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "IndicTriMix: Developing Language Identification Datasets and Models\nfor Tri-Language Code-Mixing\nPruthwik Mishra\n1\n, Rudra Trivedi\n1\n, Avi Patel\n1\n, Ashok Urlana\n2\n, Shrikant Malviya\n1\nSardar Vallabhb..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "IndicTriMix: Developing Language Identification Datasets and Models\nfor Tri-Language Code-Mixing\nPruthwik Mishra\n1\n, Rudra Trivedi\n1\n, Avi Patel\n1\n, Ashok Urlana\n2\n, Shrikant Malviya\n1\nSardar Vallabhb..."
+      }
+    ]
+  }
+]

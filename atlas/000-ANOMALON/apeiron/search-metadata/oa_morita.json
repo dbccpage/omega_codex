@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1017/jsl.2017.59",
+    "title": "A SYNTACTIC CHARACTERIZATION OF MORITA EQUIVALENCE",
+    "abstract": "We characterize Morita equivalence of theories in the sense of Johnstone in terms of a new syntactic notion of a common definitional extension developed by Barrett and Halvorson for cartesian, regular, coherent, geometric and first-order theories. This provides a purely syntactic characterization of the relation between two theories that have equivalent categories of models naturally in any Grothendieck topos.",
+    "publicationDate": "2017-12-01",
+    "citations": 35
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-030-64187-0_18",
+    "title": "Why Not Categorical Equivalence?",
+    "abstract": "",
+    "publicationDate": "2021-06-01",
+    "citations": 32
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s11229-022-03733-8",
+    "title": "Mutual translatability, equivalence, and the structure of theories",
+    "abstract": "",
+    "publicationDate": "2022-05-29",
+    "citations": 10
+  },
+  {
+    "source": "openalex",
+    "id": "10.1017/s1755020316000186",
+    "title": "MORITA EQUIVALENCE",
+    "abstract": "Logicians and philosophers of science have proposed various formal criteria for theoretical equivalence. In this paper, we examine two such proposals: definitional equivalence and categorical equivalence. In order to show precisely how these two well-known criteria are related to one another, we investigate an intermediate criterion called Morita equivalence.",
+    "publicationDate": "2016-07-29",
+    "citations": 137
+  },
+  {
+    "source": "openalex",
+    "id": "10.4310/jdg/1102536203",
+    "title": "Momentum Maps and Morita Equivalence",
+    "abstract": "We introduce quasi-symplectic groupoids and explain their relation with momentum map theories. This approach enables us to unify into a single framework various momentum map theories, including ordinary Hamiltonian $G$-spaces, Lu's momentum maps of Poisson group actions, and the group-valued momentum maps of Alekseev–Malkin–Meinrenken. More precisely, we carry out the following program: (1) We define and study properties of quasi-symplectic groupoids. (2) We study the momentum map theory defined by a quasi-symplectic groupoid $\\Gamma \\rightrightarrows P$. In particular, we study the reduction theory and prove that $J^{-1} \\mathcal {O})/ \\Gamma$ is a symplectic manifold for any Hamiltonian $\\Gamma$-space $(X \\stackrel {J} \\rightarrow P, \\omega_X$ (even though $\\omega_X \\in \\Omega^2 (X)$ may be degenerate), where $\\mathcal{O} \\in P$ is a groupoid orbit. More generally, we prove that the intertwiner space $(X_1 \\times_{P} \\overline{X_2}$ between two Hamiltonian $\\Gamma$-spaces $X_1$ and $X_2$ is a symplectic manifold (whenever it is a smooth manifold). (3) We study Morita equivalence of quasi-symplectic groupoids. In particular, we prove that Morita equivalent quasi-symplectic groupoids give rise to equivalent momentum map theories. Moreover the intertwiner space $(X_1 \\times_P \\overline{X_2}$depends only on the Morita equivalence class. As a result, we recover various well-known results concerning equivalence of momentum maps including the Alekseev–Ginzburg–Weinstein linearization theorem and the Alekseev–Malkin–Meinrenken equivalence theorem between quasi-Hamiltonian spaces and Hamiltonian loop group spaces.",
+    "publicationDate": "2004-06-01",
+    "citations": 108
+  },
+  {
+    "source": "openalex",
+    "id": "10.21099/tkbjm/1496160500",
+    "title": "Morita equivalence for rings withot identity",
+    "abstract": "In the paper [1] Abrams made a first step in extending the theory of Morita equivalence to rings without identity. He considered rings in which a set of commuting idempotents is given such that every element of the ring admits one of these idempotents as a two-sided unit, and the categories of all left modules over these rings which are unitary in a natural sense. He proved that two such module categories over the rings $R$ and $S$ , say, are equivalent if and only if there exists a unitary left R-module $P$ which is a generator, the direct limit of a given kind of system of finitely generated projective modules, and such that $S$ is isomorphic to the ring of certain endomorphisms of $P$ .The aim of the present paper is to extend this theory in two ways: to cover a wider range of rings, and to transfer more of the classical Morita theory. Firstly, one can weaken the condition of commutativity of the idempotents in question: it suffices to require that any two of them have a common upper bound under the natural partial order ( $i$ .$e.$ , any two elements of the ring admit a common two-sided identity), a condition which is fulfilled by all regular rings (regular in the sense of Neumann). Whenever one has such a system of idempotents, then any larger system, in particular, the set of all idempotents, is also such, which is not the case for the systems of Abrams. Secondly, by a suitable modification of some homological lemmas we obtain also the two-sided characterizations of Morita equivalence, arriving thus at a complete analogy to the classical case of rings with identity. Our presentation is a combination of those in Anderson-Fuller [2], \\S \\S 21-22, and Bass [5] (see also [6], Chapter II). This machinery allows us to avoid the elaborate construction of Abrams. As examples we describe, among others, those rings with local units which are Morita equivalent to division rings and primary rings, respectively. The Rees matrix rings studied in [4] turn out to have a natural place in this theory. The theory we present here is a counterpart of the theory of Morita duality developed by Yamagata [10]. On the one hand, we shall use the same modified Hom-functors but for projective and not injective modules, and on the",
+    "publicationDate": "1987-06-01",
+    "citations": 152
+  },
+  {
+    "source": "openalex",
+    "id": "10.1017/s1446788700038489",
+    "title": "Morita equivalence for semigroups",
+    "abstract": "In this paper we shall extend the classical theory of Morita equivalence to semigroups with local units. We shall use the concept of a Morita context to rediscover the Rees theorem and to characterise completely 0-simple and regular bisimple semigroups.",
+    "publicationDate": "1995-08-01",
+    "citations": 58
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/0022-4049(74)90003-6",
+    "title": "Morita equivalence for c∗-algebras and w∗-algebras",
+    "abstract": "",
+    "publicationDate": "1974-08-01",
+    "citations": 398
+  },
+  {
+    "source": "openalex",
+    "id": "10.5281/zenodo.18801445",
+    "title": "Observer Geometry I; Morita Equivalence and Classification Theory of Observer Algebras",
+    "abstract": "This paper establishes and systematically develops the Morita equivalence theory of observer algebras, providing a rigorous mathematical framework for the classification of multiverses. By analyzing the equivalence of representation categoriesof noncommutative algebras, we introduce the concept of physical Morita equivalence, requiring the equivalence functor to preserve involution, spectral triples, andmodule automorphism groups, thereby ensuring that the physical content under different observer frameworks is indistinguishable. On this basis, we characterize thecomplete system of Morita invariants of observer algebras, proving that the spectraldata of the Dirac operator, periodic cyclic cohomology, and index pairing togetherconstitute a complete set of invariants. Furthermore, we define the self-referentialconsistency condition: there exists a structure-preserving automorphism of the observer algebra that maps the observer subalgebra to an isomorphic subalgebra. Theclassification theorem shows that observer algebras satisfying the self-referentialcondition form a countable discrete set, whose parameters are constrained by theintegrality of the index theorem and the boundedness of the dimension spectrum. This theorem reveals the discretization mechanism of continuous parameter spacesunder the self-referential requirement, providing new mathematical explanations forphysical facts such as the smallness of the cosmological constant and the uniqueness of the Standard Model. As applications, we verify that the noncommutativegeometric algebra of the Standard Model satisfies the self-referential condition, andexplore the connection between this classification and the discretization of vacuumstates in the string theory landscape. Low-dimensional examples and numericalalgorithms demonstrate the operability and computational feasibility of the theory.",
+    "publicationDate": "2026-02-27",
+    "citations": 207
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s002090100371",
+    "title": "Morita equivalences of Ariki-Koike algebras",
+    "abstract": "",
+    "publicationDate": "2002-07-01",
+    "citations": 115
+  }
+]

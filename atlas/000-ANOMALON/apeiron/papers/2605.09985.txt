@@ -1,0 +1,135 @@
+alphaXiv: https://www.alphaxiv.org/abs/2605.09985
+
+This report provides a detailed analysis of the research paper "Prospective Compression in Human Abstraction Learning," examining its contributions to the field of program synthesis and cognitive modeling.
+
+### 1. Authors and Institution(s)
+
+The research was conducted by a collaborative team from multiple institutions:
+*   Leonardo Hernandez Cano and Emanuele Sansone are affiliated with the Massachusetts Institute of Technology.
+*   Ivan Zareski, Luisa El Amouri, Max Mascini, and Marta Kryven are affiliated with Dalhousie University.
+*   Pinzhe Zhao and Bonan Zhao are affiliated with the University of Edinburgh.
+*   Yewen Pu is affiliated with Nanyang Technological University.
+
+Ivan Zareski and Luisa El Amouri are noted as equal contributors, while Bonan Zhao and Marta Kryven are designated as joint senior authors.
+
+### 2. How This Work Fits into the Broader Research Landscape
+
+The work addresses a core challenge in program synthesis known as online library learning, which involves the incremental acquisition of reusable abstractions. Traditional approaches to library learning, exemplified by systems such as DreamCoder and Stitch, primarily treat this problem as one of retrospective compression. These methods focus on identifying and extracting sub-programs that maximally compress a static corpus of *past* tasks, assuming a fixed task distribution. Such approaches have been successful in modeling abstraction learning in human cognition across various domains, including list functions, cognitive maps, and hierarchical planning policies.
+
+However, the authors identify a gap in this existing landscape: many real-world learning environments are dynamic and non-stationary, meaning the generative process producing tasks evolves over time. Under these conditions, the utility of an abstraction chosen based solely on past data may diminish if future tasks follow a different structure. Current library learning algorithms based on retrospective compression do not explicitly account for such evolving distributions.
+
+This research positions itself by investigating an alternative hypothesis: that human library learning, particularly in non-stationary domains, operates on a principle of *prospective compression*. This implies that learners select abstractions not just to compress past tasks but to anticipate and compress *future* tasks. By using human behavior as a diagnostic oracle, the study aims to uncover computational principles that underpin online library learning, especially under conditions where task distributions are non-stationary. This approach bridges program synthesis with cognitive science, seeking to inform artificial intelligence development with insights from human learning mechanisms.
+
+### 3. Key Objectives and Motivation
+
+The central objective of this research is to test the hypothesis that human library learning selects abstractions prospectively, aiming to compress future tasks, especially within non-stationary learning environments. This objective is motivated by the recognized limitation of current library learning algorithms, which predominantly rely on retrospective compression over static task distributions. The authors argue that real-world learning domains are rarely static; instead, tasks often emerge from generative processes that evolve over time. This dynamic nature presents a challenge for traditional approaches, prompting the question of how a learner should decide which abstractions to form and reuse when faced with uncertainty about future task demands.
+
+To address this, the study aims to:
+
+1.  **Develop a controlled experimental paradigm:** The researchers designed the Pattern Builder Task (PBT) to serve as a visual program synthesis environment. This paradigm allows for the precise control of latent curricula, which are structured sequences of tasks designed to dissociate behaviors consistent with prospective compression from those explained by alternative learning accounts.
+2.  **Evaluate computational principles:** The work investigates three computational principles that might govern online library learning:
+    *   **Compression:** Minimizing the description length of solutions, aligning with traditional MDL-based library learning.
+    *   **Inductive bias:** Relying on structural priors over representations, as might be inherent in pre-trained models.
+    *   **Generative inference:** Actively modeling the non-stationary task distribution to anticipate the structure of future tasks.
+3.  **Compare human behavior against computational models:** The study's motivation is to use human abstraction decisions as an empirical benchmark. By comparing human performance and abstraction choices against a family of computational models (representing retrospective compression and inductive bias), the authors aim to identify if human behavior reflects sensitivity to latent, non-stationary structure in the task-generating process, consistent with prospective compression.
+4.  **Demonstrate the insufficiency of existing models:** A key motivation is to show that retrospective compression-based algorithms and inductive biases (as modeled by LLMs) are insufficient to fully capture human online abstraction learning in dynamic environments. The researchers seek to demonstrate that human behavior goes beyond merely compressing past observations or applying fixed structural priors.
+
+In essence, the research is motivated by the need to understand how intelligent agents—particularly humans—learn useful abstractions in evolving environments, thereby seeking to advance both cognitive science theories of learning and the development of more adaptive program synthesis algorithms.
+
+### 4. Methodology and Approach
+
+The researchers employed a combination of behavioral experiments and computational modeling to investigate their hypothesis.
+
+**Task Paradigm: Pattern Builder Task (PBT)**
+Participants and models engage in the Pattern Builder Task, a visual program synthesis paradigm. The objective is to construct 10x10 binary geometric patterns using a domain-specific language (DSL). The DSL comprises six geometric primitives (e.g., `line_horizontal`, `square`) and seven transformation operators (e.g., `add`, `subtract`, `reflect_horizontal`). A critical feature is the ability for learners to save any intermediate construction as a "helper," which then functions as a new primitive in subsequent trials, persisting across the experiment. Solutions are expressed as abstract syntax trees (ASTs) composed of these elements.
+
+**Formalization of Online Library Learning**
+The process is formalized as incrementally constructing a set of helpers (reusable abstractions) while solving a sequence of tasks. The core distinction lies in the utility function for helper selection:
+*   **Retrospective Compression (CU):** Maximizes compression utility over programs *seen so far* ($CU(H, P')$). This is based on the size of a helper and its occurrences in past solutions.
+*   **Prospective Compression:** Aims to maximize the *expected* compression utility over the *entire* (present and future) solution corpus ($E_{P(P^*|C_{1:t})}[CU(H, P^*)]$). This requires anticipating future tasks.
+
+**Computational Models**
+Six computational models were evaluated, categorized by their underlying learning strategies:
+
+1.  **Baseline: Bottom-up Program Synthesis (No Library)**
+    *   This model performs exhaustive search over the base DSL without creating or using any helpers ($L = \emptyset$).
+    *   It uses a bottom-up enumeration of programs by size, pruning observationally equivalent programs to reduce redundancy.
+    *   It embodies a Minimal Description Length (MDL) bias, favoring shorter programs.
+
+2.  **Library Learning with Retrospective Compression**
+    These models augment bottom-up synthesis with incremental abstraction reuse, focusing on past tasks. An abstraction operator `A(D^(i))` selects candidate subprograms from the derivation trace of the current solution `D^(i)` to promote to the library `L`.
+    *   **Model 2a: Retrospective Compression (RC)**: This model iteratively scores each candidate subprogram from `D^(i)` by its compression utility (Eq. 1) against the *entire corpus of solutions observed up to the current task* (`{p_1, ..., p_i}`). It greedily selects the top-k helpers with the highest utility, recomputing utility after each addition. The parameter `k` is set to the mean human library size. This resembles the core mechanism of DreamCoder.
+    *   **Model 2b: Greedy Library Learning (GL)**: A computationally less expensive variant, this model only selects the terminal program (`p^(i)`) of the current solution to be added as a helper. This represents a local greedy MDL update.
+    *   **Model 2c: Probabilistic Library Learning (PL)**: This model stochastically selects elements from the derivation trace, inducing a noisy compression process where each candidate `p` is added with a Bernoulli probability `q`.
+
+3.  **Library Learning with Inductive Bias Only (LLM-based)**
+    These models utilize a large language model (LLM) for program synthesis, representing abstraction learning driven by structural priors without an explicit compression objective. GPT5.2 was used as the backend.
+    *   **Model 3a: Memoryless (LLM-PS)**: The LLM is prompted to construct each pattern with access only to the current DSL and available helpers. It relies purely on its pre-trained inductive biases regarding program structure.
+    *   **Model 3b: LLM-PS with history (LLM-PS-H)**: This model's prompt additionally includes the full sequence of previous tasks and their solutions, allowing it to condition helper construction on task history.
+
+**Experimental Design: Latent Curricula**
+Two human experiments (N=30 each) were conducted, each employing a distinct latent curriculum:
+
+1.  **Experiment 1: Sequential Curriculum:**
+    *   Targets (14 patterns) followed an autoregressive structure, where each solution `p_t` was obtained by applying a transformation `τ` to a preceding solution `p_{t-n}` and a primitive `x` (`p_t = τ(p_{t-n}, x)`).
+    *   This design makes retrospective compression an effective strategy, as current tasks often build directly upon recent or earlier solutions.
+
+2.  **Experiment 2: Operator-Group Curriculum:**
+    *   Targets (16 patterns) were organized into groups of four. Within each group, solutions were generated by applying a fixed set of four transformation operators to a *shared latent sub-program (helper `h`)* and a primitive `x`.
+    *   The crucial constraint was that `h` was a "parsimonious shared structure," meaning no target in the group could be derived from another in the group by a shorter program than prescribed by the generative process.
+    *   This curriculum was specifically designed to favor prospective compression, where inferring the shared helper `h` would be beneficial for future tasks within the group, making it challenging for purely retrospective models.
+
+**Computational and Behavioral Metrics**
+*   **Number of steps:** Measures program efficiency (for humans, an upper bound due to exploratory actions).
+*   **Library size:** The count of saved helpers.
+*   **Top-k helpers (h_k):** For models, the top-k AST sub-trees ranked by compression utility. For humans and LLMs, the top-k most frequently created helpers across participants at each trial. `k` was set to the mean human library size.
+*   **Corpus compression:** The primary metric, calculated as the compression utility of `h_k` evaluated against the *full* (held-out) program corpus `C*`. This directly measures how well selected helpers compress future tasks.
+*   **Oracle helpers:** Ground-truth sub-ASTs derived from the full corpus up to trial `t`, ranked by their full-corpus compression utility, serving as an upper-bound reference.
+
+### 5. Main Findings and Results
+
+The study yielded several key findings regarding human and model performance in online abstraction learning:
+
+**PBT Tractability and Model Failures:**
+*   **Human Performance:** Participants successfully completed the Pattern Builder Task with high accuracy rates (Experiment 1: M = 92.4%; Experiment 2: M = 81.9%), confirming the task's tractability for human learners.
+*   **Model Limitations:**
+    *   The "No Library" baseline failed to complete tasks beyond trial 7 in Experiment 1 and trial 9 in Experiment 2, indicating that the search space quickly becomes intractable without library learning.
+    *   The Greedy Library Learning (GL) model completed Experiment 1 but failed from trial 9 onward in Experiment 2, suggesting its purely local updates were insufficient for the operator-group structure.
+    *   The Probabilistic Library Learning (PL) model failed on the final four trials of Experiment 1.
+*   **Successful Models:** The Retrospective Compression (RC), LLM-PS, and LLM-PS-H models successfully completed both task sequences and were thus compared against human behavior.
+
+**Human Helper Use and Efficiency:**
+*   **Helper Creation:** A substantial majority of participants engaged in library learning (28/30 in E1, 30/30 in E2), creating an average of 1.16 to 1.30 new helpers per trial. The size of participants' helper libraries consistently increased over the course of both experiments.
+*   **Inter-individual Overlap:** Despite individual variations, there was a significant overlap in the content of individual helper libraries, aligning with the experiment's design and implied helper strategies.
+*   **Reduced Search Complexity:** Human solutions required significantly fewer steps than programs expressed solely in raw primitives. Human-built program lengths remained relatively flat (around 3-5 steps) across trials, whereas the raw-primitive program length grew, demonstrating that library learning served to maintain bounded solution depth and improve efficiency.
+
+**Human Abstraction Learning Tracks Prospective Compression:**
+The central finding concerns the corpus compression utility of human-selected helpers:
+*   **Experiment 1 (Sequential Curriculum):** In this curriculum, designed to favor retrospective compression, the RC model closely approximated the oracle compression (the theoretical upper bound for library quality given hindsight). Human corpus compression similarly approximated the oracle, suggesting consistency with both retrospective and prospective accounts under these conditions.
+*   **Experiment 2 (Operator-Group Curriculum):** This curriculum was explicitly designed to make prospective compression more advantageous. Here, the corpus compression of human helpers *consistently exceeded* that of both the RC model and the LLM-based models. Human performance closely tracked the oracle compression, a benchmark that implies knowledge of future tasks. This result indicates that retrospective compression alone is insufficient to explain human abstraction selection in environments with latent, non-stationary generative structure.
+*   **LLM-based Models:** The LLM-PS and LLM-PS-H models were able to recover a subset of geometrically canonical helpers, demonstrating that pre-trained inductive biases contribute to abstraction selection. However, human corpus compression consistently outperformed both LLM-based models across both experiments, indicating that inductive bias alone, as captured by LLM-based synthesis, cannot fully account for human abstraction behavior irrespective of the curriculum structure.
+
+In summary, the results demonstrate that human online abstraction learning is sensitive to the latent generative structure of the task distribution. This sensitivity manifests as a selection of abstractions that optimize compression for *future* tasks, a behavior consistent with prospective compression and not fully explicable by retrospective compression or inductive bias models alone.
+
+### 6. Significance and Potential Impact
+
+This research contributes to both program synthesis and cognitive science by demonstrating that human abstraction learning is better characterized by prospective compression of an observed task corpus rather than solely by retrospective compression or inductive biases. The findings suggest that humans are capable of inferring and adapting to the latent generative structure of task distributions, enabling them to make abstraction choices that are beneficial for future tasks.
+
+**Implications for Program Synthesis and AI:**
+*   The study highlights a crucial limitation of current library learning algorithms, which predominantly focus on retrospective compression. It suggests that for AI systems to achieve more human-like abstraction capabilities in dynamic, real-world scenarios, they need to move beyond static compression objectives.
+*   The findings advocate for the development of library learning algorithms that explicitly model non-stationary task distributions. This could involve integrating mechanisms for explicit structure tracking over task sequences or performing program induction over generative processes that produce tasks. Such advancements could lead to more adaptive and efficient program synthesis systems capable of learning and transferring knowledge in evolving environments.
+
+**Implications for Cognitive Modeling:**
+*   For cognitive science, the research reinforces the view that abstraction learning is deeply intertwined with anticipatory structure modeling. It suggests that human learners do not merely compress past experiences but actively infer how task structure evolves over time.
+*   This connection of library learning to anticipatory processes aligns with broader theories in cognitive science concerning hierarchical prediction and sequence learning in domains such as planning and cognitive mapping. It provides empirical evidence that humans are not just reactive learners but proactive predictors of environmental structure.
+
+**Limitations and Future Work:**
+The authors acknowledge that the study was conducted within a constrained visual program synthesis domain. While this allowed for precise experimental control and in-depth analysis, future research should explore whether prospective abstraction learning generalizes to other domains, such as number sequences or communication tasks. Furthermore, the current work empirically demonstrates prospective abstraction learning in humans without implementing a fully generative-process learner that explicitly infers the latent curriculum. A natural next step is to develop computational models that formally infer the probability distribution of future tasks and solutions, performing joint inference over both the library and the latent task-generating process.
+
+**PBT as a Candidate Benchmark:**
+Beyond its role in behavioral experiments, the Pattern Builder Task is proposed as a potential benchmark for evaluating abstraction learning algorithms. Unlike existing benchmarks that primarily assess within-task compositional reasoning or episodic generalization, PBT specifically probes the ability to infer and exploit structure across a temporally evolving task distribution. It operationalizes sensitivity to latent task-generating structure, rather than just task-level performance, offering a framework for developing and evaluating future algorithms designed for prospective abstraction in non-stationary domains.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

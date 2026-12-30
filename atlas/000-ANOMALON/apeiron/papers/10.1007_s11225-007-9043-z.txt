@@ -1,0 +1,12 @@
+# An Institution-independent Proof of the Beth Definability Theorem
+Marc Aiguier, Fabrice Barbier
+2007-05-02 · 18 citations
+DOI: https://doi.org/10.1007/s11225-007-9043-z
+PDF: https://hal.science/hal-00341973v1/file/sl07.pdf
+
+(No abstract available from OpenAlex.)
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

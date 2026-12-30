@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1109/tit.2004.838346",
+    "title": "Kolmogorov's Structure Functions and Model Selection",
+    "abstract": "In 1974, Kolmogorov proposed a nonprobabilistic approach to statistics and model selection. Let data be finite binary strings and models be finite sets of binary strings. Consider model classes consisting of models of given maximal (Kolmogorov) complexity. The \"structure function\" of the given data expresses the relation between the complexity level constraint on a model class and the least log-cardinality of a model in the class containing the data. We show that the structure function determines all stochastic properties of the data: for every constrained model class it determines the individual best fitting model in the class irrespective of whether the \"true\" model is in the model class considered or not. In this setting, this happens with certainty, rather than with high probability as is in the classical case. We precisely quantify the goodness-of-fit of an individual model with respect to individual data. We show that-within the obvious constraints-every graph is realized by the structure function of some data. We determine the (un)computability properties of the various functions contemplated and of the \"algorithmic minimal sufficient statistic.\".",
+    "publicationDate": "2004-11-30",
+    "citations": 213
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/sfcs.2002.1182000",
+    "title": "Kolmogorov's structure functions with an application to the foundations of model selection",
+    "abstract": "Kolmogorov (1974) proposed a non-probabilistic approach to statistics, an individual combinatorial relation between the data and its model. We vindicate, for the first time, the rightness of the original \"structure function\", proposed by Kolmogorov: minimizing the data-to-model code length (finding the ML estimator or MDL estimator), in a class of contemplated models of prescribed maximal (Kolmogorov) complexity, always results in a model of best fit (expressed as minimal randomness deficiency). We show that both the structure function and the minimum randomness deficiency function can assume all shapes over their full domain (improving an old result of L.A. Levin and both an old and a recent one of VV Vyugin). We determine the (un)computability properties of the various functions and \"algorithmic sufficient statistic.\".",
+    "publicationDate": "2002-01-01",
+    "citations": 36
+  },
+  {
+    "source": "openalex",
+    "id": "10.1002/2016wr020006",
+    "title": "A Kolmogorov‐Brutsaert structure function model for evaporation into a turbulent atmosphere",
+    "abstract": "In 1965, Brutsaert proposed a model that predicted mean evaporation rate from rough surfaces to scale with the 3/4 power law of the friction velocity () and the square‐root of molecular diffusivity (Dm) for water vapor. In arriving at these results, a number of assumptions were made regarding the surface renewal rate describing the contact durations between eddies and the evaporating surface, the diffusional mass process from the surface into eddies, and the cascade of turbulent kinetic energy sustaining the eddy renewal process itself. The working hypothesis explored here is that is a direct outcome of the Kolmogorov scaling for inertial subrange eddies modified to include viscous cutoff thereby bypassing the need for a surface renewal assumption. It is demonstrated that Brutsaert's model for may be more general than its original derivation implied.",
+    "publicationDate": "2017-05-02",
+    "citations": 15
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.2609.40290",
+    "title": "Orbits as Strong Models: Kolmogorov Structure Function under Symmetry",
+    "abstract": "Strong models in algorithmic statistics are essentially the cells of simple partitions of $\\{0,1\\}^n$. We study the partitions that come from symmetry, the orbit partitions of groups acting on strings, and the structure function $h^G_x$ they induce. A set is a cell of such a partition exactly when its setwise stabiliser acts transitively on it, so $h^G_x$ is Kolmogorov's structure function restricted to $G$-homogeneous sets. For the full symmetric group this recovers all models and exactly the strong ones. For $GL(n,2)$ the cells are the linearly homogeneous sets, $h^{GL}_x$ lies in a band between $C(x)-α$ and $n-α$ with both edges attained, and some stochastic normal strings have simple structure that is invisible to linear symmetry. Writing each permutation group as a Burnside-ring type with a placement, we show that any space of symmetry hypotheses small enough to search is small enough to miss simple structure. Finally we cast the search for orbit models as value estimation on subgroup lattices, with computable bounds, certified training targets and a lattice version of Monte Carlo tree search.",
+    "publicationDate": "2026-09-30",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.1005.2364",
+    "title": "A Short Introduction to Model Selection, Kolmogorov Complexity and Minimum Description Length (MDL)",
+    "abstract": "The concept of overfitting in model selection is explained and demonstrated with an example. After providing some background information on information theory and Kolmogorov complexity, we provide a short explanation of Minimum Description Length and error minimization. We conclude with a discussion of the typical features of overfitting in model selection.",
+    "publicationDate": "2010-05-13",
+    "citations": 59
+  },
+  {
+    "source": "openalex",
+    "id": "10.1257/aer.20140500",
+    "title": "The Real Effects of Monetary Shocks in Sticky Price Models: A Sufficient Statistic Approach",
+    "abstract": "We prove that the ratio of kurtosis to the frequency of price changes is a sufficient statistic for the real effects of monetary shocks, measured by the cumulated output response following the shock. The sufficient statistic result holds in a large class of models which includes Taylor (1980); Calvo (1983); Reis (2006 ); Golosov and Lucas (2007 ); Nakamura and Steinsson (2010); Midrigan (2011); and Alvarez and Lippi (2014). Several models in this class are able to account for the positive excess kurtosis of the size distribution of price changes that appears in the data. We review empirical measures of kurtosis and frequency and conclude that a model that successfully matches the microevidence on kurtosis and frequency produces real effects that are about four times larger than in the Golosov-Lucas model, and about 30 percent below those of the Calvo model. We discuss the robustness of our results to changes in the setup, including small inflation and leptokurtic cost shocks. (JEL, E23, E31)",
+    "publicationDate": "2016-09-30",
+    "citations": 230
+  },
+  {
+    "source": "openalex",
+    "id": "10.48550/arxiv.cs/0410002",
+    "title": "Shannon Information and Kolmogorov Complexity",
+    "abstract": "We compare the elementary theories of Shannon information and Kolmogorov complexity, the extent to which they have a common purpose, and where they are fundamentally different. We discuss and relate the basic notions of both theories: Shannon entropy versus Kolmogorov complexity, the relation of both to universal coding, Shannon mutual information versus Kolmogorov (`algorithmic') mutual information, probabilistic sufficient statistic versus algorithmic sufficient statistic (related to lossy compression in the Shannon theory versus meaningful information in the Kolmogorov theory), and rate distortion theory versus Kolmogorov's structure function. Part of the material has appeared in print before, scattered through various publications, but this is the first comprehensive systematic comparison. The last mentioned relations are new.",
+    "publicationDate": "2004-10-01",
+    "citations": 216
+  },
+  {
+    "source": "openalex",
+    "id": "10.1109/aiccsa.2007.370900",
+    "title": "Knowledge Versus Information Contents",
+    "abstract": "While the information contents of a binary string x can be measured by its prefix Kolmogorov complexity K(x), it is not clear how to measure the knowledge stored in x. In this paper, we argue that the knowledge contained by x is relative to the hypothesis assumed to explain x. So, if H is a hypothesis for x, we suggest to measure the knowledge in x by K(H). The absolute knowledge in x is K(H0), where H0 is a simplest model capable of explaining x. Using Bayes' rule and Solomonoff 's universal distribution, we obtain K(x) = K(H) + K(x | H). We interpret K(H) as the knowledge part in x and K(x / H) as the random aspect (accidental information) in x relative to H. Furthermore, we provide a simple explanation for Kolmogorov's innovative proposal for a non-probabilistic approach to statistics and model selection. We observe that the expression used by Kolmogorov to describe positively probabilistically random objects is a rewrite of Bayes' rule combined with approximations based on Solomonoff 's universal distribution. We revisit the role of algorithmic sufficient statistic in the theory of hypothesis selection and prediction, especially as related to Kolmogorov's structure function and non-stochastic objects. Also, We derive a fundamental result relating Kolmogorov's structure function and two of its variants.",
+    "publicationDate": "2007-05-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-030-66717-7_1",
+    "title": "Synthesis Method of Robust Neural Network Models of Systems and Processes",
+    "abstract": "",
+    "publicationDate": "2021-01-19",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "10.1080/10586458.2017.1368048",
+    "title": "Few Paths, Fewer Words: Model Selection With Automatic Structure Functions",
+    "abstract": "We consider the problem of finding an optimal statistical model for a given binary string. Following Kolmogorov, we use structure functions. In order to get concrete results, we replace Turing machines by finite automata and Kolmogorov complexity by Shallit and Wang’s automatic complexity. The p-value of a model for given data x is the probability that there exists a model with as few states, accepting as few words, fitting uniformly randomly selected data y. Deterministic and nondeterministic automata can give different optimal models. For x = 011 110 110 11, the best deterministic model has p-value 0.3, whereas the best nondeterministic model has p-value 0.04. In the nondeterministic case, counting paths and counting words can give different optimal models. For x = 01100 01000, the best path-counting model has p-value 0.79, whereas the best word-counting model has p-value 0.60.",
+    "publicationDate": "2017-10-04",
+    "citations": 5
+  }
+]

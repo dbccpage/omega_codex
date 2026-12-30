@@ -1,0 +1,3054 @@
+alphaXiv: https://www.alphaxiv.org/abs/2607.09128
+
+Elusive but Coverable: The Recursion-Theoretic
+Structure of Complete Abstract Interpretations
+Nicklas Carpenter and Roberto Giacobazzi
+University of Arizona
+{npcarpenter | giacobazzi}@arizona.edu
+Abstract. We study local completeness and incompleteness of abstract
+interpretations from a recursion-theoretic perspective. Local complete-
+ness weakens global completeness and captures the absence of precision
+loss for a specific precondition: abstract computation yields exactly what
+is obtained by abstracting the corresponding concrete computation. This
+enables compositional reasoning and rules out false positives in verifica-
+tion. We characterize the distinction between static and dynamic pro-
+gram analysis in terms of uniformly decidable operations and observe
+that the latter is uniformly decidable only for trivial abstractions. We
+then prove that the class of programs inducing a predicate transformer
+that is locally complete for a given non-trivial abstract domain is elu-
+sive in a precise recursion-theoretic sense: it is a productive set, hence
+not computably enumerable, and, under mild hypotheses, the same holds
+for its complement. In particular, the first class lies in Π
+0
+2 
+and the sec-
+ond in Σ
+0
+2 
+. Unlike the usual examples of Π
+0
+2 
+properties, we show that
+the classes of locally complete programs admit decidable coverings. This
+makes it possible to construct, via program transformation, an effective
+enumeration of a representative subset of programs that entirely covers
+this class — capturing from the outside a class that eludes enumeration
+from within.
+Keywords: Abstract interpretation · completeness · program analysis
+· program verification · computability theory
+1 Introduction
+In any theory, the study of limit cases is a powerful means of exposing its concep-
+tual structure. They mark the boundary between possibility and impossibility,
+distinguish essential assumptions from accidental ones, and provide idealized
+reference points for understanding more practical instances. Complete abstract
+interpretations play this role within abstract interpretation.
+Abstract interpretation is a general theory for specifying approximate seman-
+tics of programming languages [8], including program analysis, program logics,
+and program transformations as special cases. This is achieved by designing an
+approximate (abstract) interpreter from the semantics of a given computational
+system (e.g., a programming language) and an abstraction of its state space. The
+arXiv:2607.09128v1 [cs.LO] 10 Jul 2026
+
+2 Nicklas Carpenter and Roberto Giacobazzi
+abstraction, specified by the so called abstract domain, later denoted A, plays a
+key role in the abstract interpretation construction. It specifies precisely what
+information has to be retained and what can be abstracted away, with the spe-
+cific goal that interpreting in the simplified abstract domain yet keeps as much
+information as possible to achieve our goals, e.g., proving program correctness.
+By construction, abstract interpretation is sound [8], meaning that if the
+approximate abstract interpretation of a program is correct with respect to a
+specification then also its concrete semantics satisfies the specification. The con-
+verse is rare and corresponds to the limit, and ideal, situation where no loss
+of precision is cumulated in the abstract interpretation with respect to what
+can be obtained by abstracting the concrete computation. When this happens
+we have completeness [9,18]. Completeness clarifies which aspects of a compu-
+tation can be abstracted away while preserving the ability to reason precisely
+about its properties. In program verification, program analysis and program log-
+ics completeness guarantees the absence of false positives, therefore making it
+possible to have a perfect matching between concrete and approximate correct-
+ness proofs. It is about three decades that completeness has been studied as
+a field by its own [17]. It has been extensively studied in the context of ab-
+straction refinement for program analysis [18,16,5], information flow security by
+(abstract) non-interference [15], code protection [14], semantic properties of ab-
+stract interpreters, such as extensionality and referential transparency [3], in the
+combination of correctness and incorrectness logics of programs [4,6], in the co-
+ordination of inductive and co-inductive-up-to techniques for proving properties
+of greatest fixed point computations [2] and, recently, in the context of the design
+of best correct approximations (bca) of predicate transformers [21].
+1.1 The problem
+On one side standard computability is a theory of sets and functions indexed on
+programs enjoying all beautiful properties such as extensionality and referential
+transparency [26]. On the other side it has been proved that abstract interpreta-
+tion is inherently intensional in nature [3], i.e., its quality strictly depends upon
+the way the code is written. This is indeed a direct consequence of the lack of
+compositionality [21] which is guaranteed only when we can suppress intermedi-
+ate abstractions in the composition of abstract functions, as it happens when the
+outer function is complete locally to the output of the inner one. It is precisely
+completeness in this localized version that plays a central role in reconciling
+computability theory with abstract interpretation.
+Local completeness is a weaker form of completeness introduced in [4] and
+further developed in [6,5] in the contexts of LCL (Local Completeness Logic),
+combining correctness and incorrectness logic, and AIR (Abstract Interpreta-
+tion Refinement), generalizing CEGAR-style refinement to arbitrary abstract
+domains. Unlike global completeness, traditionally studied in the literature (e.g.,
+see [18]), which requires completeness with respect to all possible inputs, local
+completeness requires completeness only for a fixed input property. When it
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 3
+holds along a computation trace in the intermediate junctions of post/pre con-
+ditions, it guarantees that no loss of precision is propagated along that trace.
+This localized perspective has proved particularly useful for analyzing the pre-
+cision of abstract interpreters defined inductively over the syntax of programs.
+Contrary to global completeness studied in [19], local completeness does not
+have a recursion-theoretic characterization. Our contribution, which is primarily
+theoretical in nature, wants to fill this gap.
+1.2 Main contribution
+We first analyze decidable abstract domains as uniform transformations. For
+decidable abstract domains, whose elements represent decidable program prop-
+erties as commonly used in program analysis and verification, we show that
+uniformity precisely separates dynamic from static program analysis. Here, uni-
+formity is the ability to compute effectively the abstract property associated
+with a concrete set from any program enumerating that set, independently of
+how the set is generated or used. This establishes the boundary between merely
+abstracting the result of an interpreter and performing abstract interpretation.
+In this context we study the complexity in the arithmetical hierarchy of the
+classes of all programs admitting an abstract semantics which is locally complete
+for a given input property I in a fixed abstract domain A. We prove that when
+A is not trivial, i.e., it is not the identical abstraction or the abstraction which
+collapses all properties into a single don’t know value, this class, later denoted
+C(A, I), is bi-productive, i.e., it is productive as well as its complement, the latter
+under mild hypothesis. Only when I = ∅ the complement class 
+C(A, I), called
+the incompleteness class, is computably enumerable. In particular we prove that
+for continuous abstract domains and input property I̸ = ∅ the classes C(A, I)
+and C(A, I) are respectively in Π
+0
+2 
+and Σ
+0
+2 
+in the arithmetic hierarchy.
+The above results show the intrinsic difficulties associated with complete-
+ness and incompleteness persist even in their weaker—local, formulation. Since
+productive sets are by definition not computably enumerable, neither local com-
+pleteness nor local incompleteness admits an effective enumeration that fulfills
+respectively C(A, I) and 
+C(A, I). Actually these results show that these two
+classes are recursively inseparable, namely no decidable set C that contains all
+elements of C(A, I) while excluding all elements of 
+C(A, I); that is, no com-
+putable yes/no procedure can perfectly separate the positive cases in C(A, I)
+from the negative cases in C(A, I). While productivity rules out any effective
+enumeration of these classes as sets of programs, we prove that C(A, I) admits
+a computably enumerable (and hence also a decidable) covering. The idea here
+is that we do not try to enumerate exactly all and only the programs in C(A, I).
+Instead, we provide a fix-point characterization in terms of effective program
+transformations
+1 
+of a representative family of programs whose semantic behav-
+ior covers the entire class. The covering is allowed to miss many programs, as
+1 
+We use the term program transformation in a non-standard sense: we allow a trans-
+formation to modify not only the syntactic form of a program, but also its semantics.
+
+4 Nicklas Carpenter and Roberto Giacobazzi
+long as it still contains enough representatives to capture all relevant behaviors
+in C(A, I). The proof follows the structure of similar proofs in abstract compu-
+tational complexity (e.g., see [1]): here to be cancelled by an effective program
+transformation are the cases of incompleteness.
+1.3 Related works
+The most related paper is [19] where the authors firstly analyzed the problem of
+completeness from the perspective of the programs for which an abstract domain
+is complete instead of the abstract domains that induce completeness for a given
+program, as previously extensively done in the literature. This naturally leads to
+the notion of completeness class. We extend their approach to the weaker case
+of local completeness and we prove that local and global completeness share the
+same complexity in the arithmetic hierarchy. Moreover we characterize a c.e.
+(computably enumerable) covering of the class of local complete programs for a
+non trivial abstract domain and prove the complexity of transformations map-
+ping arbitrary programs to the complement class of locally incomplete programs.
+The covering provides the very first characterization of completeness in fix-point
+form, while the transformation making programs locally incomplete provides an
+effective lower bound to code obfuscating transformations.
+In [24] the author presents an important practice-oriented (and personal) ac-
+count of completeness in static analysis by abstract interpretation, distinguishing
+the completeness of an abstract domain from the completeness of the method
+used to compute invariants. The author affirms that completeness matters be-
+cause incompleteness methods may be hard to control and unpredictable: for
+example, widening can fail to find invariants that exist in the chosen abstract
+domain, and small or seemingly irrelevant program changes may alter the anal-
+ysis outcome. The author concludes that complete methods, when available,
+provide robustness, unique well-defined results, better testability, and clearer
+complexity questions. With respect to [24] we consider only imprecise transfer
+functions and the lack of compositionality due to combinations of abstractions
+as possible sources of incompleteness. Interestingly the productivity of C(A, I)
+is consistent with the undecidability of the existence of suitable invariants. This
+connection opens interesting future developments on the expressivity of abstract
+domains to represent program invariants.
+In [20] the authors studied semantic transformations that minimally modify
+a semantic function to make it globally complete for a fixed abstract domain.
+These results can be seen as a model-based attempt to cover the class of all pred-
+icate transformers that are globally complete. The limit of that approach is in its
+pure model-based nature: it transforms the semantics to achieve completeness,
+not the code that computes that semantics. We instead attack the problem from
+a recursion-theoretic perspective, namely by means of program transformations.
+By characterizing effective program transformations that remove local incom-
+pleteness we are able to precisely identify a computably enumerable covering of
+C(A, I), hence achieving local completeness by code repair.
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 5
+2 Preliminaries
+In this section we introduce some mathematical notation and background in
+recursion theory and abstract interpretation. For the first the reader can refer
+to [26,30,29]. For the latter see [8,9,11].
+2.1 Sets and functions
+Throughout this work, ω will denote the set of all natural numbers and ℵ
+0 
+its
+cardinality. Given two sets S and T , ℘(S) denotes the powerset of S, S ∖ T
+denotes the set-difference between S and T , 
+S denotes the complement of S
+with respect to the relevant universe of discourse, and S ⊊ T denotes strict
+inclusion. We use exponents to represent the repeated Cartesian product of a
+set with itself, so S × S = S
+2 
+and S
+n+1 
+= S
+n 
+× S for all n ≥ 2.
+A function f is introduced f : S → T if f is a total function from S to T or
+f : S 7 → T if it is a partial function. For any x ∈ S, we write f (x)↓ to signify that
+f is defined for the particular x and f (x)↑ to signify that f (x) is not defined.
+The domain and range of f are, respectively, the sets
+dom(f ) ≜ {x ∈ S | f (x)↓} and rng(f ) ≜ {f (x) | x ∈ S ∩ dom(f )}.
+Given a set X ⊆ S, the image of f on X is
+f (X) ≜ {f (x) | x ∈ X ∩ dom(f )}.
+Two partial functions f, g : S 7 → T are extensionally equivalent, denoted f 
+∼
+= 
+g,
+if dom(f ) = dom(g) and f (x) = g(x) for all x ∈ dom(f ) = dom(g).
+Occasionally, we define functions using λ-notation λx. f (x); often, this nota-
+tion is used when we want to emphasize the arguments of the function. For any
+two functions f : S 7 → T and g : T 7 → U , g ◦ f : S 7 → U , we write (f ◦ g)(x)
+to denote the composition of f and g where (f ◦ g)(x)↓ when both g(x)↓ and
+f (g(x))↓; otherwise, (f ◦ g)(x)↑.
+2.2 Basic Order Theory
+A set L endowed with a partial order relation ≤ is called a poset and is denoted
+⟨L, ≤⟩. A chain of the poset ⟨L, ≤⟩ is a sequence of elements in L totally-ordered
+under the relation ≤. A poset ⟨L, ≤⟩ is a lattice whenever binary least upper
+bounds (lubs) x ∨ y and greatest lower bounds (glbs) x ∧ y exist for all x, y ∈ L.
+A lattice ⟨L, ≤⟩ is complete if every subset X ⊆ L (including the empty set)
+has a unique lub 
+∨ 
+X and glb 
+∧ 
+X. We write ⟨L, ≤, ∨, ∧, ⊤, ⊥⟩ to denote the
+complete lattice L with partial order ≤, lub ∨, glb ∧, greatest element (top) ⊤,
+and least element (bottom) ⊥. A poset ⟨L, ≤⟩ is an ω-cpo if L contains the lubs
+of all ω-chains—chains that can be indexed by the natural numbers.
+If ⟨L, ≤⟩ is a poset and f, g : S → L, then f and g can be ordered with
+respect to the poset; we write f ⊑ g if f (x) ≤ g(x) for all x ∈ S. If L is
+
+6 Nicklas Carpenter and Roberto Giacobazzi
+a (complete) lattice then ⟨S → L, ⊑⟩ is a (complete) lattice; the operators ⊔
+and ⊓ are used to denote, respectively, the lub or glb of L or any of its chains
+or subsets. A function f : L
+1 
+→ L
+2 
+between complete lattices is additive (co-
+additive) if for all Y ⊆ L
+1
+, f (∨
+L
+1 
+Y ) = ∨
+L
+2 
+f (Y ) (f (∧
+L
+1 
+Y ) = ∧
+L
+2 
+f (Y )). Also, f
+is continuous (co-continuous) when f preserves lubs (glbs) of chains in L
+1
+. Recall
+that any monotone function f : L → L on a complete lattice L always has least
+and greatest fix-points, denoted lfp(f ) and gfp(f ) respectively. If f : L → L is
+continuous then lfp(f ) = 
+∨
+n∈ω 
+f 
+n
+(⊥) where f 
+n 
+is defined inductively so that
+f 
+0
+(x) ≜ x and f 
+n+1
+(x) ≜ f (f 
+n
+(x)) for all n ∈ ω.
+2.3 Basic recursion theory
+Computable functions. Partial computable functions are (possibly partially-
+defined) functions that can be computed by a Turing Machine. We assume a
+surjective enumeration L , also called a programming system, of partial com-
+putable functions of n arguments and m outputs for any n, m ∈ ω. For any
+e ∈ ω, the function φ
+n m
+e 
+denotes a partial computable function of index e taking
+n arguments and producing m outputs. Here, e represents the code of a unique
+Turing machine that computes φ
+n m
+e 
+. Following standard convention, we assume
+the partial functions φ
+n m
+e 
+are defined over the infinite denumerable domains D
+n
+and D
+m 
+(i.e., for all n ∈ ω : |D
+n
+| = ℵ
+0
+) where D includes a representation of
+all natural numbers and the programming system L (i.e., ω ⊆ D and L ⊆ D).
+Under the convention, the partial computable functions are φ
+n m
+e 
+: D
+n 
+7
+ 
+→ D
+m
+, for
+all e ∈ L and all n, m ∈ ω. In practice, we omit n and/or m when the number
+of arguments and outputs of function is irrelevant or clear from context.
+A programming system L is considered acceptable if it is universal; that is,
+if it includes a partial computable function U : L × D 7 → D such that if {ψ
+i
+}
+i∈ω
+is an enumeration of all partial computable functions then U(i, x) = ψ
+i
+(x), and
+there exists a total computable function t : ω → L such that φ
+t(i) 
+= ψ
+i
+.
+Because acceptable enumerations are isomorphic by Rogers’ isomorphism, we can
+identify the index e ∈ L as the corresponding program in the given programming
+system L , which is usually a programming language. Hence φ
+e 
+is the function
+(semantics) computed by the program e ∈ L . A set of programs S ⊆ L is an
+extensional property of L if e ∈ S ∧ φ
+e 
+∼
+= 
+φ
+i 
+⇒ i ∈ S. Two sets A, B ⊆ L are
+extensionally equivalent if {φ
+e 
+| e ∈ A} = {φ
+e 
+| e ∈ B}. A is a covering (a.k.a,
+representation) of B when A and B are extensionally equivalent and A ⊊ B.
+Computability. A set S ⊆ D is computably enumerable (c.e.) if there exists
+a partial computable function φ
+e 
+such that S = dom(φ
+e
+). It is known that S is
+c.e. iff S = φ
+e
+(D) ≜ rng(φ
+e
+) for some total computable function φ
+e
+. For a partial
+computable function φ
+e 
+we denote W
+e 
+= dom(φ
+e
+). S ⊆ D is decidable if and only
+if S and 
+S are c.e.. The set of all c.e. sets in D is ℘
+ce
+(D) ≜ {W
+e 
+∈ ℘(D) | e ∈ L }.
+It is known [30, Union Theorem 1.9, Chapter II] that ⟨℘
+ce
+(D), ⊆⟩ is a distributive
+lattice with ∅ and D as, respectively, bottom and top elements and that the set
+of decidable sets ℘
+dec
+(D) ≜ {S ∈ ℘(D) | S, S
+ ∈ ℘
+ce
+(D)} is a Boolean algebra
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 7
+⟨℘
+dec
+(D), ⊆⟩. A sequence {V
+e
+}
+e∈ω 
+⊆ ℘
+ce
+(D) is uniformly c.e. if there exists a
+total computable function f : ω → ω such that V
+e 
+= W
+f (e)
+. Such sequence
+{W
+f (e)
+}
+e∈ω 
+is uniformly decidable if the set {(x, e) | x ∈ W
+f (e)
+} is decidable.
+It is known that for any n ∈ ω there exists a primitive computable predicate T
+of n + 2 arguments such that for each e ∈ L and x ∈ D: φ
+n
+e 
+(x)↓ ⇔ ∃t.T (e, x, t)
+[23]. Here T (e, x, t) may represent the primitive computable predicate which
+holds true if the program e ∈ L has terminated its computation in t-steps in
+some model of computation for the programming system L , yet returning the
+value φ
+n
+e 
+(x). Given e ∈ L ant t ∈ ω we denote by dovetail(e, t) ⊊ D the set
+of all inputs x ∈ D determined in t-steps of the dovetail procedure such that
+φ
+e
+(x)↓. It is known that if e ∈ L then W
+e 
+= ∪
+t∈ω 
+dovetail(e, t).
+Not all elements in ℘(D) are c.e.: both ℘
+ce
+(D) and ℘
+dec
+(D) are denumerable
+and ℘
+dec
+(D) ⊊ ℘
+ce
+(D) ⊊ ℘(D). A set S ∈ ℘(D) is creative if it is c.e. and its
+complement 
+S = D ∖ S is productive [27,25], i.e., there exists a total computable
+function φ
+e 
+: L → D such that ∀x ∈ L . W
+x 
+⊆ 
+S ⇒ φ
+e
+(x) ∈ S ∖ W
+x
+. It is clear
+that all productive sets are not c.e.. It is also known that, while the complement
+of a creative set is always productive, the complement of a productive set may
+be productive, e.g., {e ∈ L | W
+e 
+∈ ℘
+dec
+(D)} [12]. It is also known that creative
+sets are complete in ℘
+ce
+(D), i.e., S ∈ ℘(D) is creative iff S ∈ ℘
+ce
+(D) and for any
+A ∈ ℘
+ce
+(D), A ⪯
+f 
+S. Here for A ∈ ℘(D) and S ∈ ℘(D), A ⪯
+f 
+S denotes many-to-
+one reducibility, i.e., the existence of a total computable function f : D → D such
+that for all x ∈ D: x ∈ A ⇔ f (x) ∈ S. It is known that if S is productive and
+S ⪯
+f 
+X then also X is productive. It is known that K ≜ {e | φ
+e
+(e)↓} ∈ ℘
+ce
+(D)
+is creative and therefore 
+K is productive.
+The Kleene arithmetical hierarchy is particularly important to compare prop-
+erties of programs. We denote by Σ
+0
+0 
+= Π
+0
+0 
+= ∆
+0 
+the set of all decidable sets,
+i.e., Σ
+0
+0 
+= Π
+0
+0 
+= ∆
+0 
+= ℘
+dec
+(D). For n ≥ 1 we define when a set A ∈ ℘(D) is
+arithmetical as follows:
+– A ∈ Σ
+0
+n 
+if there exists a decidable predicate R(x, y
+1
+, . . . , y
+n
+) ⊆ D
+n+1
+:
+x ∈ A ⇔ ∃y
+1
+, ∀y
+2 
+. . . Qy
+n
+. R(x, y
+1
+, . . . , y
+n
+)
+where Q = ∃ if n ∈ 2ω + 1, and Q = ∀ if n ∈ 2ω.
+– A ∈ Π
+0
+n 
+if there exists a decidable predicate R(x, y
+1
+, . . . , y
+n
+) ⊆ D
+n+1
+:
+x ∈ A ⇔ ∀y
+1
+, ∃y
+2 
+. . . Qy
+n
+. R(x, y
+1
+, . . . , y
+n
+)
+where Q = ∀ if n ∈ 2ω + 1, and Q = ∃ if n ∈ 2ω.
+– A ∈ ∆
+n 
+if A ∈ Σ
+0
+n 
+∩ Π
+0
+n
+.
+We know A ∈ Σ
+0
+n 
+⇔ 
+A ∈ Π
+0
+n
+, A ∈ Σ
+0
+n 
+∪ Π
+0
+n 
+⇒ ∀m > n. A ∈ ∆
+m 
+= Σ
+0
+m 
+∩ Π
+0
+m
+,
+B ⪯
+f 
+A ∧ A ∈ Σ
+0
+n 
+⇒ B ∈ Σ
+0
+n
+, and R ∈ Σ
+0
+n>0 
+⇒ {x | ∃y. R(x, y)} ∈ Σ
+0
+n 
+[29].
+
+8 Nicklas Carpenter and Roberto Giacobazzi
+Program semantics. Although in the following L can be any acceptable
+programming system, we sometimes consider L = Imp, where Imp is a simple
+while-programming language with arithmetic Exp and Boolean BExp expressions
+(see [32]), whose syntax is as follows:
+Exp ∋ a ::= v ∈ D | x ∈ Var | f (a) | W
+BExp ∋ b ::= true | false | a = a | a > a | b ∧ b | ¬b | R
+Imp ∋ p ::= skip | x := a | p; p | if b then p else p | while b { p }
+where f ranges over partial computable functions, R ranges over decidable pred-
+icates and W ranges over arbitrary decidable sets of elements in D. In this case D
+contains basic values (e.g., integers in Z, booleans in {true, false}, finite sets,
+etc.). Let S denotes the set of all stores σ : Var → D, i.e., total computable func-
+tions that assign values in D to finite vectors of variables in Var. When S ⊆ S
+is a set of stores then a predicate transformer semantics of a program p ∈ Imp
+can be inductively defined as usual as follows JpK : ℘(S) → ℘(S) where:
+JskipKS ≜ S
+Jx := aKS ≜ { σ[x 7 → JaKσ] | σ ∈ S }
+Jp
+1
+; p
+2
+KS ≜ Jp
+2
+K(Jp
+1
+KS)
+Jif b then p
+1 
+else p
+2
+KS ≜ Jp
+1
+K(JbKS) ∪ Jp
+2
+K(J¬bKS)
+Jwhile b { p }KS ≜ J¬bK
+(
+lfp(λT. S ∪ JpK(JbKT ))
+)
+.
+In this case JbKS = {σ ∈ S | σ |= b}, where σ |= b holds when the store σ
+viewed as a substitution satisfies b, and JaKS = {LaMσ | σ ∈ S}, where LaMσ ∈ D
+is the value that the expression a can take with store σ. We assume the total
+computable functions input : Var × D → S and out : Var × S → D such that
+input(x, v) builds the input store mapping x to v and out(x, σ) = σ(x), where x
+is some output vector of variables. We assume that the output vector of variables
+belongs to the set of free variables of the program e, devoted F V (e), and it will
+be omitted when this is obvious by the context or not relevant. For any e ∈ Imp,
+we have then φ
+e 
+≜ λx. out(F V (e), JeK({input(F V (e), x)})).
+2.4 Abstract interpretation
+Abstract domains. In standard Galois connection based abstract interpre-
+tation [8,9], abstract domains (also called abstractions) are specified by Ga-
+lois connections/insertions (GCs/GIs for short). Concrete and abstract domains
+are usually complete lattices, resp. ⟨C, ≤
+C 
+⟩ and ⟨A, ≤
+A
+⟩, which are related by
+abstraction and concretization maps α : C → A and γ : A → C that give
+rise to a GC (α, C, A, γ) (⟨α, γ⟩ for short), that is, for all a ∈ A and c ∈ C,
+α(c) ≤
+A 
+a ⇔ c ≤
+C 
+γ(a). A GC is a GI when α ◦ γ = λx.x. In the following we
+assume GIs only. Let us recall some basic properties of a GI (α, C, A, γ): (1) α
+is additive and γ is co-additive; (2) γ ◦ α : C → C is an upper closure operator,
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 9
+namely, it is a monotone, idempotent and increasing (i.e., x ≤ γ(α(x))) func-
+tion; (3) if μ : C → C is an upper closure operator then (μ, C, μ(C), λx.x) is
+a GI. If α : C → A is an additive function then it induces a GC (α, C, A, α
++
+)
+where the concretization α
++ 
+: A → C is defined as right-adjoint of α, i.e.,
+α
++
+(a) ≜ ∨
+C 
+{c ∈ C | α(c) ≤
+A 
+a}. Dually, if γ : C → A is a co-additive func-
+tion then (γ
+−
+, C, A, γ) is a GC where γ
+− 
+≜ λc. ∧
+A 
+{a ∈ A | c ≤
+C 
+γ(a)} is the
+left-adjoint of γ.
+We use Abs(C) to denote all the possible abstractions of a concrete domain
+C, where A ∈ Abs(C) means that A is an abstract domain of C defined by some
+GI which is left unspecified, and ρ
+A 
+is its corresponding upper closure operator.
+If A
+1
+, A
+2 
+∈ Abs(C) then A
+1 
+is equivalent to A
+2
+, denoted by A
+1 
+∼ A
+2
+, when
+γ
+A
+1 
+(A
+1
+) = γ
+A
+2 
+(A
+2
+). The quotient Abs(C)
+/∼ 
+is called the lattice of abstractions
+because it turns out to be a complete lattice when C is a cpo [28] w.r.t. the rela-
+tive precision ordering: A
+1 
+⊑ A
+2 
+iff for any c ∈ C, γ
+A
+1 
+(α
+A
+1 
+(c)) ≤
+C 
+γ
+A
+2 
+(α
+A
+2 
+(c)).
+Abs(C)
+/∼ 
+is indeed isomorphic to the lattice of upper closure operators uco(C)
+on the concrete lattice ⟨C, ≤
+C 
+⟩. Thus, A
+1 
+⊑ A
+2 
+means that A
+1 
+is a more precise
+abstraction than A
+2
+, or, equivalently, that A
+2 
+abstracts A
+1
+. An abstract domain
+A ∈ Abs(C) is called trivial when A is either the least or the greatest abstract
+domain in ⟨Abs(C)
+/∼
+, ⊑⟩, respectively ρ
+A 
+= λx.x (called the identical abstrac-
+tion) or ρ
+A 
+= λx.⊤
+C 
+, called the top abstraction and denoted A = ⊤. We say
+that A is continuous when ρ
+A 
+is continuous.
+Soundness and Completeness. Let f : C → C be a concrete monotone
+function—for simplicity we consider unary functions—and let f 
+♯ 
+: A → A be
+a corresponding monotone abstract function defined on A ∈ Abs(C) with GI
+⟨α, γ⟩. f 
+♯ 
+is a correct (or sound) approximation of f on A when α ◦ f ⊑ f 
+♯ 
+◦ α
+holds. If f 
+♯ 
+is correct for f then it is fix-point correct, that is, α(lfp(f )) ≤
+A 
+lfp(f 
+♯
+)
+holds. The abstract function f 
+A 
+≜ α ◦ f ◦ γ : A → A is called the best correct
+approximation (bca for short) of f on A, because it turns out that any abstract
+function f 
+♯ 
+is a correct approximation of f iff f 
+A 
+⊑ f 
+♯
+. Hence, f 
+A 
+plays the
+role of the best possible correct approximation of f on the abstract domain A
+[9]. The tuple ⟨f, A, f 
+♯
+⟩ fully defines an abstract interpretation. It is (globally)
+complete when α ◦ f = f 
+♯ 
+◦ α [9,18]. When f 
+♯ 
+is an abstract transfer function
+on A used by some static program analysis, completeness intuitively encodes an
+optimal precision for f 
+♯
+, meaning that the abstract behavior of f 
+♯ 
+on A exactly
+matches the abstraction in A of the concrete behavior of f . If f 
+♯ 
+is complete
+for f then least fix-point completeness holds (also called fix-point transfer), i.e.,
+α(lfp(f )) = lfp(f 
+♯
+) holds. It turns out that completeness α ◦ f = f 
+♯ 
+◦ α holds
+iff α ◦ f = (α ◦ f ◦ γ) ◦ α = f 
+A 
+◦ α holds. This corresponds precisely to ask that
+the following equation holds for all x ∈ C:
+ρ
+A
+(f (ρ
+A
+(x))) = ρ
+A
+(f (x)). (1)
+When (1) holds only for a subset S of the input domain, i.e., for all x ∈ S ⊆ C,
+then ⟨f, A, f 
+♯
+⟩ is locally complete w.r.t. S [4]. Of course local completeness is
+in general a weaker property than completeness. Let us recall that function
+
+10 Nicklas Carpenter and Roberto Giacobazzi
+composition preserves completeness, that is, if f and g are complete on A then
+f ◦ g is complete on A. It has been recently proved that local completeness
+plays a key role in guaranteeing that the composition of bca’s is still a bca [21],
+i.e., f 
+A
+1 
+◦f 
+A
+2 
+= (f
+1 
+◦f
+2
+)
+A
+. In both cases, the possibility of defining a complete
+approximation f 
+♯ 
+of f on some A ∈ Abs(C) only depends upon the concrete
+function f and on the abstraction A, that is, f 
+A 
+is the only possible option
+as complete approximation of f . Therefore if f 
+♯ 
+is complete this implies that
+f 
+♯ 
+= f 
+A 
+while if f 
+A 
+is not complete then no abstract interpretation f 
+♯ 
+exists
+which can be complete.
+3 Abstract interpretation in standard recursion theory
+Standard recursion theory is a theory of sets (properties) and functions indexed
+on elements of a programming system, i.e., programs. In the following we consider
+abstract interpretation in the context of partial computable functions. In this
+case A ∈ Abs(℘
+ce
+(D)), meaning that we are only interested in abstractions of
+properties of programs, i.e., of properties W
+e 
+∈ ℘
+ce
+(D) for some e ∈ L . When
+abstract interpretation is applied to program analysis or automated program
+verification, the abstraction is intended to associate with each program under
+inspection a decidable approximation of its often undecidable semantics. This
+is because the analysis of programs requires decidable answers to undecidable
+questions such as those expressed as extensional properties of programs and
+concerning their dynamic behavior.
+The notion of decidable abstract interpretation has been studied in [10] for
+the comparison of the difficulty in analyzing and verifying programs. The notion
+of decidable abstraction in [10] specifies an abstract domain as a collection of
+recursive sets (properties) such that the relation of sub-set inclusion is decidable.
+We follow [10] and define A decidable when for all e ∈ L , ρ
+A
+(W
+e
+) is decidable.
+Note that among the trivial abstractions only A = {D}, i.e., ρ
+A 
+= λx.D, is
+decidable. ρ
+A 
+= λx.x is indeed clearly not decidable. It is also worth noting
+that decidability does not imply that {ρ
+A
+(W
+e
+)}
+e∈L 
+is uniformly decidable. This
+would require that we can decide whether x ∈ ρ
+A
+(W
+e
+) uniformly on both x ∈ D
+and e ∈ L . Next result proves that the set {(x, i) | x ∈ ρ
+A
+(W
+i
+)} is decidable if
+and only if ρ
+A 
+= λx.D, i.e., A is the only trivial decidable abstraction.
+Theorem 1. {ρ
+A
+(W
+e
+)}
+e∈L 
+is uniformly decidable if and only if ρ
+A 
+= λx.D.
+Proof. Assume {ρ
+A
+(W
+e
+)}
+e∈L 
+is uniformly decidable and ρ
+A
+̸
+ 
+= λx.D. This means
+that {(x, i) | x ∈ ρ
+A
+(W
+i
+)} is decidable and there exists i ∈ L and ˙x ∈ D such
+that ˙x̸ ∈ ρ
+A
+(W
+i
+). Consider the set S 
+˙x 
+≜ {i | ˙x̸ ∈ ρ
+A
+(W
+i
+)} ⊆ L . It is clear that
+S 
+˙x 
+is an extensional property because if e ∈ S 
+˙x 
+then ˙x̸ ∈ ρ
+A
+(W
+e
+) and if φ
+e 
+∼
+= 
+φ
+j
+then W
+e 
+= W
+j 
+, therefore ˙x̸ ∈ ρ
+A
+(W
+j 
+), i.e., j ∈ S 
+˙x
+. By Rice’s theorem S 
+˙x 
+is
+decidable if and only if S 
+˙x 
+= ∅ or S 
+˙x 
+= L , but none of these hold because: (1)
+the program ∗ in Fig. 1 is such that W
+∗ 
+= ∅ therefore because ∅ ⊆ W
+i 
+then by
+monotonicity ρ
+A
+(W
+∗
+) ⊆ ρ
+A
+(W
+i
+) which implies that ˙x̸ ∈ ρ
+A
+(W
+∗
+) and therefore
+∗ ∈ S 
+˙x
+, and (2) the program p in Fig. 1 is such that W
+p 
+= { ˙x} which implies
+that ˙x ∈ ρ
+A
+(W
+p
+), hence p̸ ∈ S 
+˙x
+. Q.E.D.
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 11
+1 : input(x);
+2 : while true {skip}.
+1 : input(x);
+2 : if x = ˙x then skip
+3 : else while true {skip}.
+Fig. 1. The computable functions φ
+∗ 
+and φ
+p 
+such that W
+∗ 
+= ∅ and W
+p 
+= { ˙x}.
+We introduce the notion of a uniform closure operator as the effective coun-
+terpart of an upper closure operator: a transformation on program indices that
+realizes, at the level of programs, the closure induced by an abstract domain on
+the underlying semantic objects.
+Definition 2. Let r be a total computable function. r is a uniform closure op-
+erator if for every index i ∈ L :
+1. W
+i 
+⊆ W
+j 
+⇒ W
+r(i) 
+⊆ W
+r(j)
+,
+2. W
+i 
+⊆ W
+r(i)
+,
+3. W
+r(i) 
+= W
+r(r(i))
+r is decidable if for every index i ∈ L we have that W
+r(i) 
+is decidable.
+The following proposition proves that continuous and decidable abstract do-
+mains induce decidable uniform closure operators on L .
+Proposition 3. Let A be decidable and continuous. Then {ρ
+A
+(W
+i
+)}
+i∈L 
+is a
+uniformly c.e. sequence and there exists a decidable uniform closure operator r
+such that ρ
+A
+(W
+i
+) = W
+r(i) 
+for all i ∈ L .
+Proof. By continuity of ρ
+A 
+we have that
+∃t. x ∈ ρ
+A
+(dovetail(i, t)) ⇔ x ∈ ∪
+t∈ω 
+ρ
+A
+(dovetail(i, t))
+⇔ x ∈ ρ
+A
+(∪
+t∈ω 
+dovetail(i, t))
+⇔ x ∈ ρ
+A
+(W
+i
+).
+Therefore we can define the following partial computable function:
+φ
+p
+(i, x) =
+{ 
+x if ∃t. x ∈ ρ
+A
+(dovetail(i, t))
+↑ otherwise
+By the s-m-n theorem there exists a total computable function g such that
+φ
+g(p,i)
+(x) = φ
+p
+(i, x). We set r ≜ λi. g(p, i). It is clear by continuity of ρ
+A 
+that
+for all i ∈ L : W
+r(i) 
+= {x | φ
+p
+(i, x)↓} = {x | ∃t. x ∈ ρ
+A
+(dovetail(i, t))} =
+ρ
+A
+(W
+i
+). Therefore by ρ
+A 
+monotonicity, idempotency and extensivity we have
+W
+i 
+⊆ W
+j 
+⇒ ρ
+A
+(W
+i
+) ⊆ ρ
+A
+(W
+j 
+) ⇔ W
+r(i) 
+⊆ W
+r(j)
+, W
+i 
+⊆ ρ
+A
+(W
+i
+) = W
+r(i)
+and W
+r(r(i)) 
+= ρ
+A
+(W
+r(i)
+) = ρ
+A
+(ρ
+A
+(W
+i
+)) = ρ
+A
+(W
+i
+) = W
+r(i)
+. Decidability follows
+because all W
+r(i) 
+are decidable. Q.E.D.
+
+12 Nicklas Carpenter and Roberto Giacobazzi
+Uniformity plays a key role in viewing abstract interpretation within com-
+putability theory because it expresses the fact that the abstraction function, in
+our case expressed by the closure operator ρ
+A
+, is itself defined by an algorithm
+(or a finite set of algorithms) that act uniformly and continuously over any in-
+put c.e. property. This is the case when ρ
+A 
+does not only encode the closure
+operation induced by a Galois insertion ⟨α, γ⟩, i.e., when ρ
+A 
+= γα, but also the
+algorithm that computes the abstraction, i.e., that transforms a c.e. property
+W
+i 
+into its abstraction ρ
+A
+(W
+i
+). In this sense, the hypothesis of continuity pre-
+cisely corresponds to the effective computability of the abstraction operation.
+As observed above in Theorem 1, if r
+A 
+is a decidable uniform closure opera-
+tor associated with a decidable abstract domain A, the uniform c.e. sequence
+{W
+r
+A
+(i)
+}
+i∈L 
+cannot be uniformly decidable unless r
+A 
+maps any program i ∈ L
+into an always terminating program, i.e., W
+r
+A
+(i) 
+= D, e.g., r
+A
+(i) = skip.
+Example 4. Consider the non trivial interval abstract domain Int [8], whose el-
+ements represent any property S ∈ ℘
+ce
+(Z) of the integer values that a program
+variable x may assume during the computation by the least interval Int(S) =
+[a, b] such that S ⊆ [a, b], where a ≤ b, a ∈ Z ∪ {−∞} and b ∈ Z ∪ {+∞}, mean-
+ing that x ∈ [a, b]. This forms a well known decidable abstract domain enjoying
+a GI. We can associate with the corresponding decidable closure operator ρ
+Int 
+a
+uniform program transformation int : L → L as follows:
+φ
+p
+(i, x) =
+{ 
+x if ∃z, y ∈ W
+i
+. z ≤ x ≤ y
+↑ otherwise
+where by s-m-n theorem φ
+int(p,i)
+(x) = φ
+p
+(i, x). It is immediate to prove that for
+all W
+i 
+∈ ℘
+ce
+(Z), ρ
+Int
+(W
+i
+) = W
+int(p,i)
+, hence int is a uniform closure operator.
+It is important to observe that the construction of the set W
+int(p,i) 
+corre-
+sponds precisely to dynamically checking the computed bounds of the program
+i. This is indeed achieved by sand-boxing, by the program transformation int,
+the code of i within p, as common practice in dynamic program analysis. This
+is the case of Daikon, a well-known tool for dynamic detection of approximate
+program invariants. Daikon infers likely invariants from executions, and these
+invariants can then be used for documentation, testing, or static checking [13].
+It is obvious by Rice’s theorem that the above uniform closure int is decid-
+able but not uniformly decidable, i.e., the set {(x, i) | x ∈ W
+int(p,i)
+} is in general
+not decidable (because for x ∈ D the set {i | x ∈ W
+int(p,i)
+} is extensional). It
+is worth noting that if we replace ρ
+A
+(W
+i
+) with any upper approximations of
+W
+i 
+as induced by a decidable abstract interpretation defined on A (e.g., by em-
+ploying widening operations on intervals [8]) we cannot have as result a uniform
+closure operator. Denote the decidable abstract semantics defined by a termi-
+nating abstract interpretation on an abstract domain A as J·K
+A 
+: L × A → A.
+It is clear that the set {(x, i) | x ∈ γ(JiK
+A
+(⊤
+A
+))} is now decidable, but any total
+computable function s obtainable by s-m-n theorem and mapping i ∈ L into the
+index s(i) such that W
+s(i) 
+= γ(JiK
+A
+(⊤
+A
+)) cannot be in general a uniform closure.
+This is because by monotonicity this would imply that the abstract semantics
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 13
+JiK
+A 
+induces an extensional equivalence relation on L and we know that this
+holds for trivial abstractions only [3]. Consequently, a uniform closure operator
+can only arise from an upper closure operator ρ
+A
+, namely uniformity is an in-
+trinsic property of the abstract domain, not of any decidable abstract semantics
+that can be constructed over it.
+Because of these observations, throughout the following discussion, the de-
+cidable set ρ
+A
+(W
+i
+), that corresponds to an element of the abstract domain A,
+is always considered relative to a fixed and known property W
+i
+. W
+i 
+can be a
+decidable specification for some pre/post condition property or an intermediate
+property of the computation. The index i will therefore only denote any known
+program representing that property.
+4 Classes of completeness and incompleteness
+In this section, we characterize the computational properties of the sets of pro-
+grams for which, given fixed abstract domain A, the corresponding bca is locally
+complete. This naturally recalls the stronger notion of (global) completeness
+class firstly introduced in [19] and corresponding to the class of all programs for
+which a given abstract domain A is globally complete:
+C(A) ≜ {e ∈ L | ∀i ∈ L . ρ
+A
+(φ
+e
+(W
+i
+)) = ρ
+A
+(φ
+e
+(ρ
+A
+(W
+i
+)))}.
+It is worth noting that C(A), and hence also 
+C(A), are extensional properties of
+programs in L , namely: e ∈ C(A) ∧ φ
+e 
+∼
+= 
+φ
+i 
+⇒ i ∈ C(A). In [19] Giacobazzi
+et al., proved that for a programming system L defined in terms of a simple
+imperative programming language à la Imp ::
+– |C(A)| = ℵ
+0
+;
+– C(A) is decidable if and only if A is trivial
+2
+;
+– A not trivial ⇒ C(A) and C(A) are productive sets, hence non c.e..
+By the fundamental isomorphism theorem [22], between any two acceptable pro-
+gramming systems there is an effective, one-to-one, and onto translation, hence
+because Imp is an acceptable programming system, any acceptable programming
+system satisfies the above three properties. In particular if ∗ ∈ L and id ∈ L
+denote respectively a program such that for all x ∈ D : φ
+∗
+(x)↑ and φ
+∗
+(x) = x
+(e.g., see Fig. 1), then ∗, id ∈ C(A).
+Things are more complicated when we move from global completeness to the
+weaker notion of local completeness. We introduce the notion of local complete-
+ness class as the set of all programs for which its bca is locally complete with
+respect a fixed input c.e. property W
+i
+.
+Definition 5. Let A be an abstract domain and i ∈ L . The local completeness
+class of A with respect to i is
+C(A, i) ≜ {e ∈ L | ρ
+A
+(φ
+e
+(W
+i
+)) = ρ
+A
+(φ
+e
+(ρ
+A
+(W
+i
+)))}.
+2 
+Clearly when A is trivial C(A) = L and C(A) = ∅.
+
+14 Nicklas Carpenter and Roberto Giacobazzi
+The local completeness class above naturally extends to sets of inputs as follows:
+let S ⊆ L then the local completeness class of A with respect to S is
+C(A, S) = 
+⋂
+i∈S
+C(A, i).
+It is immediate to observe that if S ⊆ R ⇒ C(A, R) ⊆ C(A, S), and for any
+S ⊆ L : C(A) ⊆ C(A, S), and C(A) = C(A, L ).
+Proposition 6. Let A ∈ Abs(℘
+ce
+(D)) be an abstract domain and S ⊆ L .
+(i) C(A, S) is an extensional property;
+(ii) for all S ⊆ L : |C(A, S)| = ℵ
+0
+.
+Proof. Extensionality in (i) is obvious. (ii) |C(A, i)| = ℵ
+0 
+follows by extensional-
+ity in (i) and a straightforward padding argument because C(A)̸ = ∅ and hence,
+for any S ⊆ L also C(A, S)̸ = ∅. Indeed for any W
+i 
+∈ ℘
+ce
+(D): id ∈ C(A) and
+id ∈ C(A, i), where φ
+id 
+= λx. x. Q.E.D.
+The proof of the following theorem follows the structure of the proof of a
+similar result for the global completeness case in [19] and immediately extends
+that result to the case of local completeness.
+Theorem 7. Let A be an abstract domain and i ∈ L such that W
+i
+̸
+ 
+= ρ
+A
+(W
+i
+).
+Then C(A, i) is decidable if and only if A = ⊤.
+Proof. Being C(A, i) extensional, by Rice’s theorem C(A, i) is decidable if and
+only C(A, i) = ∅ or C(A, i) = L . Of course C(A, i)̸ = ∅, therefore it can only
+be C(A, i) = L . Moreover W
+i
+̸
+ 
+= ρ
+A
+(W
+i
+) implies that A is trivial if and only
+if A = ⊤. It is obvious that when A = ⊤ then C(A, i) = L . Assume A̸ = ⊤
+and C(A, i) = L . Then there exists W
+o 
+∈ ℘
+ce
+(D) such that ρ
+A
+(W
+o
+) ⊊ D. Let
+b ∈ D\ρ
+A
+(W
+o
+) and a ∈ ρ
+A
+(W
+i
+)\W
+i
+. We can define a partial computable function
+φ
+e 
+computable by a program e ∈ L as follows:
+φ
+e
+(x) ≜
+{ 
+b if x = a
+↑ otherwise
+In this case φ
+e
+(W
+i
+) = ∅ and φ
+e
+(ρ
+A
+(W
+i
+)) = {b}. Note that ρ
+A
+(∅)̸ = ρ
+A
+({b}).
+This because otherwise by ρ
+A 
+monotonicity: {b} ⊆ ρ
+A
+({b}) = ρ
+A
+(∅) ⊆ ρ
+A
+(W
+o
+)
+would imply that b ∈ ρ
+A
+(W
+o
+), which is a contradiction. Therefore e̸ ∈ L .
+Q.E.D.
+An immediate consequence of this result is that, similar to the case of global
+completeness, for any input W
+i 
+that is not precisely represented in the abstract
+domain, i.e., such that W
+i
+̸
+ 
+= ρ
+A
+(W
+i
+), C(A, i) and its complement 
+C(A, i) are
+decidable if and only if A = ⊤. Moreover, because C(A, i) is extensional, there
+always exist infinitely many programs for which the given abstraction is locally
+incomplete. In view of this observation, because an abstract interpretation is (lo-
+cally) complete if and only if the corresponding bca is complete (see [18][Lemma
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 15
+3.1]), any abstract interpretation built on an abstraction A is locally complete
+for all programs if and only if A = ⊤.
+Theorem 7 implies that when W
+i
+̸
+ 
+= ρ
+A
+(W
+i
+) and A̸ = ⊤ (which implies that
+A is not trivial) both C(A, i) and 
+C(A, i) cannot be acceptable programming
+systems. On one side its is obvious that ∗, id ∈ C(A, i). On the other side
+Theorem 7 proved that any program e ∈ L such that
+φ
+e
+(x) ≜
+{ 
+b if x = a
+↑ otherwise 
+(2)
+with a ∈ ρ
+A
+(W
+i
+) \ W
+i 
+and b ∈ D \ ρ
+A
+(W
+o
+), we have e ∈ 
+C(A, i). Consider the
+following total computable function:
+φ
+s
+(a, b, c, x) ≜
+{ 
+b if x = a
+c otherwise 
+(3)
+When a, b, c are fixed as above, by the s-m-n theorem we have that there exists
+a total computable function g such that φ
+g(s,a,b,c)
+(x) 
+∼
+= 
+φ
+s
+(a, b, c, x). It is imme-
+diate to prove by the same argument above that if c ∈ W
+o 
+(i.e., W
+o
+̸
+ 
+= ∅) then
+g(s, a, b, c) ∈ 
+C(A, i). This implies that both C(A, i) and C(A, i) do not satisfy
+the axioms of Wagner’s Uniform Reflexive Structures (URS) [31] that model the
+essential properties of acceptable gödelizations, hence of acceptable program-
+ming systems. In particular for 
+C(A, i) we have that ∗̸ ∈ C(A, i) hence C(A, i)
+violates Axiom 1 of URS requiring that the always undefined function has to be
+represented in any URS. Moreover for C(A, i) we have that if a ∈ ρ
+A
+(W
+i
+) \ W
+i
+,
+b ∈ D \ ρ
+A
+(W
+o
+) and c ∈ W
+o 
+then g(s, a, b, c)̸ ∈ C(A, i) hence C(A, i) violates
+Axiom 2 of URS requiring that the function λa, b, c. g(s, a, b, c) performing se-
+lection for all a, b, c̸ = ∗ has to be represented in any URS. For exactly the same
+reasons also 
+C(A) and C(A) cannot be acceptable programming systems. This
+observation implies that no matter if global or local completeness is concerned,
+neither completeness nor incompleteness classes can be considered as acceptable
+programming systems (hence languages) for partial computable functions, this
+independently from the equational theory used to specify the function in 3, unless
+for the cases of C(A, i) and C(A) only, A is trivial, i.e., C(A, i) = C(A) = L .
+4.1 The hardness of local completeness
+As in the case of global completeness, we can go beyond and prove that C(A, i)
+is indeed a bi-productive set under some hypothesis on i ∈ L and A.
+Theorem 8. Let A be an abstract domain and i ∈ L such that A̸ = ⊤, W
+i
+̸
+ 
+=
+ρ
+A
+(W
+i
+) (i.e., A is not trivial), and W
+i
+̸
+ 
+= ∅. Then C(A, i) is a bi-productive set.
+Proof. To prove that C(A, i) is a bi-productive set we prove that 
+K ⪯ C(A, i)
+and K ⪯ C(A, i). As above, because W
+i
+̸
+ 
+= ρ
+A
+(W
+i
+) and A̸ = ⊤ there exist
+a ∈ ρ
+A
+(W
+i
+) \ W
+i 
+and W
+o 
+∈ ℘
+ce
+(D) such that b ∈ D \ ρ
+A
+(W
+o
+).
+
+16 Nicklas Carpenter and Roberto Giacobazzi
+For the case K ⪯ C(A, i) we can define a partial computable function φ
+e
+computable by a simple dovetail argument by a program e ∈ L as follows:
+φ
+e
+(x, y) ≜
+{ 
+b if x ∈ K ∧ y = a
+↑ otherwise
+By the b-m-n theorem, there exists a total computable function s : L → L
+such that for any x ∈ L and y ∈ D, φ
+e
+(x, y) = φ
+s(e,x)
+(y). We prove that
+K ⪯
+s 
+C(A, i).
+– If x ∈ K then φ
+s(e,x)
+(y) = b ⇔ y = a. Because φ
+s(e,x)
+(W
+i
+) = ∅ then by
+monotonicity ρ
+A
+(∅) ⊆ ρ
+A
+({b}). Assume ρ
+A
+(∅) = ρ
+A
+({b}), then
+{b} ⊆ ρ
+A
+({b}) = ρ
+A
+(∅) ⊆ ρ
+A
+(W
+o
+)
+which implies b ∈ ρ
+A
+(W
+o
+) which is absurd. Therefore s(e, x) ∈ 
+C(A, i).
+– If x̸ ∈ K then for all y ∈ D: φ
+s(e,x)
+(y)↑, hence s(e, x) ∈ C(A, i).
+For the case 
+K ⪯ C(A, i) we define, by a similar dovetail argument, a partial
+computable function φ
+e 
+as follows:
+φ
+e
+(x, y) ≜
+{ 
+b if x ∈ K ∨ y = a
+↑ otherwise
+Again by the s-m-n theorem, there exists s : L → L a total computable function
+such that for any x ∈ L and y ∈ D, φ
+e
+(x, y) = φ
+s(e,x)
+(y). We prove that
+K ⪯
+s 
+C(A, i).
+– If x ∈ K then for all y ∈ D: φ
+s(e,x)
+(y) = b. Therefore, because W
+i
+̸
+ 
+= ∅:
+φ
+s(e,x)
+(W
+i
+) = {b} = φ
+s(e,x)
+(ρ
+A
+(W
+i
+)) again implies that s(e, x) ∈ C(A, i).
+– If x̸ ∈ K then φ
+s(e,x)
+(y)↓ ⇔ y = a. Because a̸ ∈ W
+i 
+then φ
+s(e,x)
+(W
+i
+) = ∅
+and φ
+s(e,x)
+(ρ
+A
+(W
+i
+)) = {b} which implies that s(e, x) ∈ C(A, i) by the same
+argument above.
+Q.E.D.
+It is worth noting that the productivity of C(A, i) does not require W
+i
+̸
+ 
+= ∅, which
+is instead required in the proof of case 
+C(A, i). This is because if ρ
+A
+(∅) ∈ ℘
+dec
+(D)
+(e.g., when A is decidable) and W
+i 
+= ∅ the set C(A, i) is indeed c.e..
+Proposition 9. Let W
+i 
+= ∅ and ρ
+A
+(∅)̸ = ∅. If ρ
+A
+(∅) ∈ ℘
+dec
+(D) then C(A, i)
+is a creative set.
+Proof. By Theorem 8 K ⪯ 
+C(A, i), it is therefore sufficient to prove that C(A, i)
+is c.e.. Given any W
+j 
+∈ ℘
+ce
+(D) we first prove that:
+ρ
+A
+(W
+j 
+)̸ = ρ
+A
+(∅) ⇔ W
+j
+̸
+ 
+⊆ ρ
+A
+(∅) (4)
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 17
+(⇐) Assume W
+j
+̸
+ 
+⊆ ρ
+A
+(∅) then let c ∈ W
+j 
+\ρ
+A
+(∅). By ρ
+A 
+extensivity c ∈ ρ
+A
+(W
+j 
+)
+and c̸ ∈ ρ
+A
+(∅) hence ρ
+A
+(∅) ⊂ ρ
+A
+(W
+j 
+) which implies ρ
+A
+(W
+j 
+)̸ = ρ
+A
+(∅).
+(⇒) Assume W
+j 
+⊆ ρ
+A
+(∅) then by monotonicity and idempotency we have
+ρ
+A
+(W
+j 
+) ⊆ ρ
+A
+(∅). Because ∅ ⊆ W
+j 
+then by monotonicity ρ
+A
+(∅) ⊆ ρ
+A
+(W
+j 
+),
+which implies that ρ
+A
+(∅) = ρ
+A
+(W
+j 
+).
+We consider the following partial computable function
+φ
+q 
+(a, b, y) ≜
+{ 
+1 of ∃z ∈ W
+b
+. φ
+a
+(z)↓ ∧ y = φ
+a
+(z)
+↑ otherwise
+If e ∈ L and ρ
+A
+(∅) = W
+w 
+∈ ℘
+dec
+(D) for some index w ∈ L , by the s-m-
+n theorem there exists a total computable function s : L → L such that
+φ
+q 
+(e, w, y) = φ
+s(q,e,w)
+(y) and by definition:
+W
+s(q,e,w) 
+= {y | φ
+s(q,e,w)
+(y)↓}
+= {y | ∃z ∈ W
+w
+. φ
+e
+(z)↓ ∧ y = φ
+e
+(z)}
+= φ
+e
+(W
+w
+).
+Therefore whenever W
+i 
+= ∅ by (4) we have 
+C(A, i) = {e | W
+s(q,e,w)
+̸
+ 
+⊆ W
+w
+},
+which is a clearly c.e. set because ρ
+A
+(∅) = W
+w 
+∈ ℘
+dec
+(D). Q.E.D.
+4.2 C(A, i) and C(A, i) in the arithmetical hierarchy
+Although abstract interpretation theory ([9]) is defined independently from the
+assumption of dealing with c.e. properties, this assumption is implicit in most
+of these works for the obvious reason that when applied to program analysis
+and verification, properties concern the semantics of programs, which are by
+definition c.e. sets. With this assumption we were able to prove that when the
+input property does not represent non-terminating computations, i.e., W
+i
+̸
+ 
+= ∅
+and A is not trivial then C(A, i) is bi-productive. This gives a lower bound in
+the arithmetic hierarchy for C(A, i) and its complement 
+C(A, i). In particular if
+we consider the predicate:
+C (e, i) ⇐⇒ ρ
+A
+(φ
+e
+(ρ
+A
+(W
+i
+))) = ρ
+A
+(φ
+e
+(W
+i
+))
+then clearly C (e, i) sits at level ≥ 2 in the arithmetical hierarchy, i.e., C (e, i) ∈
+Σ
+0
+n 
+∪ Π
+0
+n 
+with n ≥ 2. Instead, when W
+i 
+= ∅ we proved that C(A, i) is a creative
+set, i.e., C(A, i) is c.e. and C(A, i) is productive (co-re). This means that when
+W
+i 
+= ∅ then C(A, i) ∈ Σ
+0
+1 
+and C(A, i) ∈ Π
+0
+1 
+.
+In order to prove more properties about local completeness classes, such as
+a tightest inclusion in the arithmetic hierarchy or the possibility of having a
+c.e. representation of the productive set C(A, i), we need more structure on the
+construction of the abstraction function, such that the fact that {ρ
+A
+(W
+i
+) | i ∈
+L } is a uniformly c.e. sequence of recursive sets, as proved in Section 3.
+Assume A be decidable and continuous with decidable corresponding uniform
+closure r
+A 
+and h : L → L a total computable function such that
+W
+h(e,i) 
+= φ
+e
+(W
+i
+) = {φ
+e
+(x) | x ∈ W
+i 
+∧ φ
+e
+(x)↓}.
+
+18 Nicklas Carpenter and Roberto Giacobazzi
+In this case:
+C
+A
+(e, i) ⇐⇒ W
+r
+A
+(h(e, r
+A
+(i))) 
+⊆ W
+r
+A
+(h(e, i)))
+.
+It is clear that given a fixed index i ∈ L :
+C(A, i) = {e | C (e, i)},
+C(A, i) = {e | ¬C (e, i)},
+C(A) = {e | ∀i. C (e, i)},
+C(A) = {e | ∃i. ¬C (e, i)}.
+Lemma 10. If A is decidable and continuous then C
+A
+(e, i) ∈ Π
+0
+2 
+.
+Proof. The inclusion W
+r
+A
+(h(e, r
+A
+(i))) 
+⊆ W
+r
+A
+(h(e, i))) 
+corresponds to:
+C
+A
+(e, i) ⇐⇒ ∀x. 
+(
+φ
+r
+A
+(h(e,r
+A
+(i)))
+(x)↓ ⇒ φ
+r
+A
+(h(e,i))
+(x)↓
+)
+.
+By replacing convergence with Kleene’s T -predicate we have:
+C (e, i) ⇐⇒ ∀x.
+(
+(
+∀s. ¬T 
+(
+r
+A
+(h(e, r
+A
+(i))), x, s
+)) 
+∨ 
+(
+∃t. T 
+(
+r
+A
+(h(e, i)), x, t
+))
+)
+.
+Then we obtain a prenex form as follows:
+C (e, i) ⇐⇒ ∀x. ∀s. ∃t.
+(
+¬T 
+(
+r
+A
+(h(e, r
+A
+(i))), x, s
+) 
+∨ T 
+(
+r
+A
+(h(e, i)), x, t
+)
+)
+.
+By collapsing the two adjacent universal quantifiers via the pairing function we
+have:
+C (e, i) ⇐⇒ ∀⟨x, s⟩. ∃t. R(e, i, x, s, t)
+where R is a decidable predicate. This proves that C (e, i) ∈ Π
+0
+2 
+. Q.E.D.
+It is worth noting that the properties of decidability, continuity and non
+triviality are shared by the abstract domains of most of the Galois-connection
+based abstract interpretations [10]. The proof of the following theorem is there-
+fore immediate by Lemma 10 and it places all the non-trivial completeness and
+incompleteness classes into the arithmetic hierarchy.
+Theorem 11. If A is decidable, continuous and not trivial such that W
+i
+̸
+ 
+= ∅
+then C(A, i) ∈ Π
+0
+2 
+, C(A) ∈ Π
+0
+2 
+, 
+C(A, i) ∈ Σ
+0
+2 
+, and C(A) ∈ Σ
+0
+2 
+.
+5 Computable coverings and program transformations
+The interesting consequence of decidable abstract domains—as those employed
+in static program analysis, is that it is possible to algorithmically extract a
+c.e. (and therefore also a decidable) covering of the productive set C(A, i). In
+general, this cannot be achieved for C(A, i). The reason is that, for every program
+e ∈ L , there may be a potentially infinite family of effective transformations
+mapping e to programs f (e) such that f (e) ∈ C(A, i). Moreover, different choices
+of f (e) may compute different functions φ
+f (e)
+, so there is no canonical effective
+transformation that uniformly represents all such cases. We show that there
+exists a transformation that employs a constant growth in program size and
+minimal computational complexity.
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 19
+5.1 Computable coverings of C(A, i)
+For C(A, i) it is possible to algorithmically “cancel” the outputs causing in-
+completeness from any partial computable function, yet obtaining an effective
+enumeration of a set of programs that represents all partial computable func-
+tions computable by programs in C(A, i). This is obtained by removing from the
+range of φ
+e 
+all those outputs of e that, coming from the approximation of W
+i
+according to ρ
+A
+, namely from ρ
+A
+(W
+i
+), end up outside the approximation of the
+range of e on input W
+i
+, i.e., outside ρ
+A
+(φ
+e
+(W
+i
+)). We prove that this program
+transformation is effective, therefore producing a c.e. cover for C(A, i).
+Theorem 12. If A is decidable and continuous then C(A, i) admits a c.e. cov-
+ering, i.e., there exists C
+i 
+⊆ C(A, i) such that C
+i 
+is c.e. and C
+i 
+and C(A, i) are
+extensionally equivalent.
+Proof. For any i, e ∈ L by the s-m-n theorem we have that there exists a total
+computable function h : L → L such that
+W
+h(e,i) 
+= φ
+e
+(W
+i
+) = {φ
+e
+(x) | x ∈ W
+i 
+∧ φ
+e
+(x)↓}.
+Fix i ∈ L and assume that ρ
+A 
+is a decidable closure operator, i.e., ρ
+A
+(W
+i
+) is a
+fixed decidable set. Define the partial computable function
+φ
+q 
+(e, x) =
+
+
+
+
+
+φ
+e
+(x) if x̸ ∈ ρ
+A
+(W
+i
+)
+φ
+e
+(x) if x ∈ ρ
+A
+(W
+i
+) ∧ φ
+e
+(x)↓ ∧ φ
+e
+(x) ∈ ρ
+A
+(W
+h(e,i)
+)
+↑ otherwise
+(5)
+Because when i ∈ L is fixed ρ
+A
+(W
+i
+) is decidable and ρ
+A 
+is monotone and
+extensive, then the function φ
+q 
+is computable by the program q in Fig. 2. In Fig. 2
+we abuse notation and denote with e(x) the code of e ∈ L specialized for the
+input x. Because ρ
+A 
+is monotone and for all t ∈ ω: dovetail(h(e, i), t) ⊆ W
+h(e,i)
+and dovetail(h(e, i), t) ⊆ dovetail(h(e, i), t + 1) then for all t ∈ ω
+ρ
+A
+(dovetail(h(e, i), t)) ⊆ ρ
+A
+(dovetail(h(e, i), t + 1)) ⊆ ρ
+A
+(W
+h(e,i)
+).
+When φ
+e
+(x)↓ and n = φ
+e
+(x) (i.e., we can proceed with program line 4 in Fig. 2),
+by ρ
+A 
+continuity and dovetail definition, we have that the while-loop at line
+5 in Fig. 2 terminates if and only if:
+∃t. n ∈ ρ
+A
+(dovetail(h(e, i), t)) ⇔ φ
+e
+(x) ∈ ∪
+t∈ω 
+ρ
+A
+(dovetail(h(e, i), t))
+⇔ φ
+e
+(x) ∈ ρ
+A
+(∪
+t∈ω 
+dovetail(h(e, i), t))
+⇔ φ
+e
+(x) ∈ ρ
+A
+(φ
+e
+(W
+i
+)).
+Therefore if φ
+e
+(x) ∈ ρ
+A
+(φ
+e
+(W
+i
+)) then we have φ
+q 
+(e, x) = φ
+e
+(x).
+If instead for all t ∈ ω : n̸ ∈ ρ
+A
+(dovetail(h(e, i), t)) then φ
+q 
+(e, x)↑. Note that
+when φ
+q 
+(e, x)↓ ⇒ φ
+e
+(x)↓. The reversal does not hold because φ
+q 
+(e, x) cancels
+(being undefined) all the outputs that may generate incompleteness.
+
+20 Nicklas Carpenter and Roberto Giacobazzi
+1 : input(e, x);
+2 : if x /∈ ρ
+A
+(W
+i
+) then e(x)
+3 : else n := e(x);
+4 : W := ∅; t := 0;
+5 : while n /∈ W {
+6 : t := t + 1;
+7 : W := dovetail(h(e, i), t);
+8 : W := ρ
+A
+(W )
+9 : }; e(x).
+Fig. 2. An implementation of φ
+q 
+.
+By the s-m-n theorem there exists a total computable function g : L → L
+such that for any e ∈ L : φ
+q 
+(e, x) = φ
+g(q,e)
+(x). We set C
+i 
+≜ {g(q, e) | e ∈ L }.
+C
+i 
+is clearly c.e. being the range of a total computable function. We prove the
+following two facts: (1) C
+i 
+⊆ C(A, i) and (2) {φ
+e 
+| e ∈ C
+i
+} = {φ
+e 
+| e ∈ C(A, i)}.
+1. We prove that for all e ∈ L : g(q, e) ∈ C(A, i), namely:
+ρ
+A
+(φ
+g(q,e)
+(W
+i
+)) = ρ
+A
+(φ
+g(q,e)
+(ρ
+A
+(W
+i
+))).
+If x ∈ ρ
+A
+(W
+i
+), then either φ
+g(q,e)
+(x) = φ
+e
+(x) and φ
+e
+(x) ∈ ρ
+A
+(W
+h(e,i)
+) or
+φ
+g(q,e)
+(x) ↑. Consequently,
+φ
+g(q,e)
+(ρ
+A
+(W
+i
+)) = {φ
+e
+(x) | x ∈ ρ
+A
+(W
+i
+) ∧ φ
+e
+(x) ∈ ρ
+A
+(W
+h(e,i)
+)}
+= φ
+e
+(ρ
+A
+(W
+i
+)) ∩ ρ
+A
+(W
+h(e,i)
+)
+= φ
+e
+(ρ
+A
+(W
+i
+)) ∩ ρ
+A
+(φ
+e
+(W
+i
+)).
+By monotonicity of ρ
+A
+: φ
+e
+(W
+i
+) ⊆ ρ
+A
+(φ
+e
+(W
+i
+)). Additionally, W
+i 
+⊆ ρ
+A
+(W
+i
+)
+implies φ
+e
+(W
+i
+) ⊆ φ
+e
+(ρ
+A
+(W
+i
+)). It then holds that
+φ
+e
+(W
+i
+) ⊆ φ
+e
+(ρ
+A
+(W
+i
+)) ∩ ρ
+A
+(φ
+e
+(W
+i
+)) ⊆ ρ
+A
+(φ
+e
+(W
+i
+)).
+Again, since ρ
+A 
+is monotonic, order is preserved if ρ
+A 
+is applied term-wise:
+ρ
+A
+(φ
+e
+(W
+i
+)) ⊆ ρ
+A
+(
+φ
+e
+(ρ
+A
+(W
+i
+)) ∩ ρ
+A
+(φ
+e
+(W
+i
+))
+) 
+⊆ ρ
+A
+(ρ
+A
+(φ
+e
+(W
+i
+))).
+Substituting equivalent terms and eliminating, by idempotence of ρ
+A
+, the
+extra ρ
+A 
+on the right, we obtain
+ρ
+A
+(φ
+g(q,e)
+(W
+i
+)) ⊆ ρ
+A
+(φ
+g(q,e)
+(ρ
+A
+(W
+i
+))) ⊆ ρ
+A
+(φ
+g(q,e)
+(W
+i
+))
+which implies
+ρ
+A
+(φ
+g(q,e)
+(W
+i
+)) = ρ
+A
+(φ
+g(q,e)
+(ρ
+A
+(W
+i
+))).
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 21
+2. By definition C
+i 
+covers C(A, i) if e ∈ C(A, i) ⇒ φ
+g(q,e) 
+∼
+= 
+φ
+e
+. If x̸ ∈ ρ
+A
+(W
+i
+)
+then by definition φ
+g(q,e) 
+∼
+= 
+φ
+e 
+(line 2 in Fig. 2). If instead x ∈ ρ
+A
+(W
+i
+) then
+if φ
+e
+(x)↓ then because e ∈ C(A, i) by ρ
+A 
+extensivity we have:
+φ
+e
+(x) ∈ φ
+e
+(ρ
+A
+(W
+i
+)) ⊆ ρ
+A
+(φ
+e
+(ρ
+A
+(W
+i
+))) = ρ
+A
+(φ
+e
+(W
+i
+))
+and therefore by definition of φ
+g(q,e) 
+(the loop at line 5–8 in Fig. 2 terminates)
+we have φ
+g(q,e)
+(x) = φ
+e
+(x) (line 9 in Fig. 2). If instead φ
+e
+(x)↑ then clearly
+φ
+g(q,e)
+(x)↑ and again φ
+g(q,e) 
+∼
+= 
+φ
+e
+.
+Q.E.D.
+The theorem above says that the local completeness class C(A, i), when it is
+not straightforward, admits a c.e. cover when A is a decidable and continuous
+abstract domain. C
+i 
+is a family of programs that fully represent the functions
+computed by the programs in C(A, i) and these programs can be effectively build
+by the total computable function λe. g(q, e) : L → L that transforms any,
+possibly incomplete, program e into a complete one g(q, e) by canceling those
+outputs that produce incompleteness. Here decidability plays a key role because
+it allows us to decide whether any concrete state x belongs to the abstract input
+property ρ
+A
+(W
+i
+). Without this assumption the function φ
+g(q,e) 
+is not computable
+and hence the map e 7 → g(q, e) does not exist.
+Example 13. It is easy to see how the program transformation g in Theorem 12
+removes the sources of incompleteness. For example for the interval abstract
+domain with W
+i 
+= {0, 10} and W
+o 
+= {100}, for any program e implementing
+the archetypal incomplete function (2) used in Theorem 7, e.g., the program
+1 : input(x);
+2 : if x = 7 then 100
+3 : else while true {skip}.
+we have that φ
+g(q,e) 
+= φ
+∗ 
+and ∗ ∈ C(A, i). In this case this is due to the non
+termination of the while-loop between lines 5–8 in Fig. 2, because W
+h(e,i) 
+=
+φ
+e
+({0, 10}) = ∅ and ρ
+Int
+(∅) = ∅.
+Interestingly, Theorem 12 gives also the very first fix-point characterization
+of local completeness: C(A, i) = {e | φ
+e 
+∼
+= 
+φ
+g(q,e)
+}. This immediately implies
+that C(A, i)̸ = ∅, |C(A, i)| = ℵ
+0
+, and C(A, i) ∈ Π
+0
+2 
+.
+Because it is known that every c.e. set of indexes of partial computable
+functions S admits a decidable subset B ⊆ S which covers S [26], and this set B
+can be effectively enumerated, then the following corollary follows immediately.
+Corollary 14. In the hypothesis of Theorem 12, C(A, i) has a recursive cover.
+
+22 Nicklas Carpenter and Roberto Giacobazzi
+5.2 Making programs incomplete by regular translations
+We cannot in general build a c.e. cover for C(A, i). However Theorem 7 shows
+that incompleteness can occur in even the simplest of programs. We show that
+every non-trivial abstraction is incomplete for some program as simple as a
+decider of a regular language—the simplest in Chomsky’s hierarchy.
+To ensure a program is computationally as simple as a regular language
+decider, it sufficient to construct the program in those very terms. In particu-
+lar, we will construct a program from the standard model for deciding regular
+languages, the deterministic finite automata (DFA). We use a standard formu-
+lation of DFAs. A DFA is a 5-tuple ⟨S, Q, F, q
+0
+, δ⟩ where S is a finite alphabet
+of symbols, Q a finite set of states, F ⊆ Q a subset of states designated as ‘ac-
+cepting’, q
+0 
+∈ Q the start state, and δ : (Q × S) → Q the function that defines
+the state transition rules A DFA can be defined by its characteristic function
+M : S
+∗ 
+→ {0, 1} where S
+∗ 
+is the set of finite-length strings comprised of symbols
+in S with typical elements σ. The characteristic function and the 5-tuple can
+be connected operationally via the helper function 
+ˆ
+δ : (S
+∗ 
+× Q) → Q defined
+recursively as usual: 
+{
+ˆ
+δ(ε, q) = q,
+ˆ
+δ(x · σ, q) = 
+ˆ
+δ(σ, δ(x, q))
+so that M can be defined
+M (σ) 
+def
+=
+{
+1 
+ˆ
+δ(σ, q
+0
+) ∈ F,
+0 
+ˆ
+δ(σ, q
+0
+) /∈ F.
+It is known that the set of regular languages is exactly the set of all languages
+L ⊆ S
+∗ 
+for which there exists a DFA M such that for any string σ, we have
+σ ∈ L if and only if M (σ) = 1.
+Let S be an alphabet of symbols used for encoding and τ : D → S
+∗ 
+a linear
+time string encoding for D, then a function f
+M 
+: D
+3 
+→ D is a regular function
+if, for some DFA M , it can be defined
+f
+M 
+(a, e, x) =
+{
+a M (τ (x)) = 1,
+e M (τ (x)) = 0
+A regular program is any program that implements a regular function.
+In our context and from the construction of Theorem 7 we can define the
+following partial computable function as implemented in Fig. 3:
+φ
+p
+(a, b, e, x) =
+{ 
+b if x = a
+φ
+e
+(x) otherwise
+By the s-m-n theorem there exists a total computable function g such that
+for fixed a, b ∈ D and e ∈ L , φ
+p
+(a, b, e, x) = φ
+g(p,a,b,e)
+(x). By what proved
+in Theorem 7 it is immediate to see that when A is not straightforward and
+W
+o 
+∈ ℘
+ce
+(D) such that b ∈ D \ ρ
+A
+(W
+o
+) and a ∈ ρ
+A
+(W
+i
+) \ W
+i
+, then for all
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 23
+1 : input(a, b, e, x);
+2 : if x = a then b
+3 : else e(x).
+Fig. 3. An implementation of φ
+p
+.
+e ∈ L we have that g(p, a, b, e) ∈ C(A, i). It is immediate to note that there
+exists a DFA M
+L 
+that recognizes the regular language L = {τ (a)} or more
+in general L = τ (R) for any regular language R ⊆ ρ
+A
+(W
+i
+) \ W
+i
+, such that
+φ
+g(p,a,b,e)
+(x) = f
+M
+L 
+(b, φ
+e
+(x), x). The function g mapping e into g(p, a, b, e) can
+therefore be implemented as a regular program, returning a transformed program
+whose running time has a minimal linear overhead over the complexity of e.
+6 Conclusion
+We studied local completeness of abstract interpretations in the standard com-
+putability context. In particular we analyzed the complexity of the classes of
+programs having a locally complete and incomplete abstract interpretation. We
+first reconciled abstract interpretation with standard computability theory by
+defining the notion of uniform closure operators as computable program trans-
+formations acting as semantic approximations of c.e. sets, and proved that any
+Galois connection-based abstract domain naturally induces a uniform closure.
+We then observed, via a simple application of Rice’s theorem, that no such clo-
+sures can correspond to a uniformly decidable abstraction unless the abstraction
+is trivial. This provides a precise computability-theoretic account of the familiar
+distinction between the static and dynamic use of abstractions.
+Upon these bases we proved that the classes of locally complete and incom-
+plete abstract interpretations are in general recursively inseparable being both
+productive sets. Moreover, although a c.e. covering cannot in general be obtained
+for the incompleteness case, it can be effectively constructed for the complete-
+ness case. This result opens a promising direction for future work on the effective
+identification of representative code blocks for which a given abstraction is com-
+plete/precise. In particular, our covering function provides an elegant fix-point
+characterization of the classes of locally complete programs, paving the road to
+systematic code repair strategies to improve the precision of abstract interpre-
+tations by program transformation. In particular, because local completeness is
+essential to make abstract interpreters compositional, this result can be used
+to solve the problem of decomposing a program p into suitable subprograms
+p
+1
+, . . . , p
+n 
+such that the composition of their abstract interpretations minimizes
+incompleteness, as suggested in [21]. Such blocks could guide targeted refine-
+ments toward the portions of code responsible for imprecision, enabling more
+precise analyses without requiring a global refinement of the abstract domain.
+We believe that a similar construction can be used to obtain a covering for the
+
+24 Nicklas Carpenter and Roberto Giacobazzi
+class of partially complete abstract interpretations as introduced in [7]. In this
+case the program transformation can be used to compress the imprecision of the
+analysis below some given error bound.
+Interestingly, the program transformation that provides a fix-point charac-
+terization of the covering for the class of locally complete programs in Theorem
+12 has a clear correspondence with the Relax rule of LCL [4], a logic guar-
+anteeing local completeness. The Relax rule is a key rule in LCL to ensure
+that pre/post conditions remain inside specific bounds in order to prove lo-
+cal completeness. This rule constrains the under-approximating post-condition
+to have the same abstraction as the strongest post-condition, which is needed
+for preserving local completeness, in a similar way as played by the condition
+x ∈ ρ
+A
+(W
+i
+) ∧ φ
+e
+(x)↓ ∧ φ
+e
+(x) ∈ ρ
+A
+(W
+h(e,i)
+) in (5). An interesting open question
+is then whether LCL is sound and complete for the c.e. covering C
+i 
+of C(A, i).
+Other open questions remain such as the role of C(A, i) and 
+C(A, i) respectively
+in Π
+0
+2 
+and Σ
+0
+2 
+. In this case we believe that C(A, i) is not Π
+0
+2 
+-hard.
+References
+1. Blum, M.: A machine-independent theory of the complexity of recursive functions.
+J. ACM 14(2), 322–336 (1967). https://doi.org/10.1145/321386.321395
+2. Bonchi, F., Ganty, P., Giacobazzi, R., Pavlovic, D.: Sound up-to techniques and
+complete abstract domains. In: Proc. of the 33rd Annual ACM/IEEE Symposium
+on Logic in Computer Science, LICS ’18. p. 175–184. Association for Computing
+Machinery (2018)
+3. Bruni, R., Giacobazzi, R., Gori, R., Garcia-Contreras, I., Pavlovic, D.: Abstract
+extensionality: on the properties of incomplete abstract interpretations. Proc. ACM
+Program. Lang. 4(POPL), 28:1–28:28 (2020). https://doi.org/10.1145/3371096
+4. Bruni, R., Giacobazzi, R., Gori, R., Ranzato, F.: A logic for locally complete ab-
+stract interpretations. In: 36th Annual ACM/IEEE Symposium on Logic in Com-
+puter Science, LICS 2021, Rome, Italy, June 29 - July 2, 2021. pp. 1–13. IEEE
+(2021). https://doi.org/10.1109/LICS52264.2021.9470608
+5. Bruni, R., Giacobazzi, R., Gori, R., Ranzato, F.: Abstract interpretation repair. In:
+Jhala, R., Dillig, I. (eds.) PLDI ’22: 43rd ACM SIGPLAN International Conference
+on Programming Language Design and Implementation, San Diego, CA, USA, June
+13 - 17, 2022. pp. 426–441. ACM (2022). https://doi.org/10.1145/3519939.
+3523453
+6. Bruni, R., Giacobazzi, R., Gori, R., Ranzato, F.: A correctness and incorrect-
+ness program logic. J. ACM 70(2), 15:1–15:45 (2023). https://doi.org/10.1145/
+3582267
+7. Campion, M., Dalla Preda, M., Giacobazzi, R.: Partial (in)completeness in ab-
+stract interpretation: limiting the imprecision in program analysis 6(POPL) (2022).
+https://doi.org/10.1145/3498721
+8. Cousot, P., Cousot, R.: Abstract interpretation: A unified lattice model for static
+analysis of programs by construction or approximation of fixpoints. In: Conference
+Record of the 4th ACM Symposium on Principles of Programming Languages
+(POPL ’77 ). pp. 238–252. ACM Press (1977)
+9. Cousot, P., Cousot, R.: Systematic design of program analysis frameworks. In:
+Conference Record of the 6th ACM Symposium on Principles of Programming
+Languages (POPL ’79 ). pp. 269–282. ACM Press (1979)
+
+The Recursion-Theoretic Structure of Complete Abstract Interpretations 25
+10. Cousot, P., Giacobazzi, R., Ranzato, F.: Program analysis is harder than verifica-
+tion: A computability perspective. In: Computer Aided Verification - 30th Inter-
+national Conference, CAV 2018, Held as Part of the Federated Logic Conference,
+FloC 2018, Oxford, UK, July 14-17, 2018, Proceedings, Part II. pp. 75–95 (2018).
+https://doi.org/10.1007/978-3-319-96142-2_8
+11. Cousot, P.: Principles of Abstract Interpretation. MIT Press (2021)
+12. Dekker, J.C.E.: Productive sets. Trans. of the American Mathematical Society 78,
+129–149 (1955)
+13. Ernst, M.D., Perkins, J.H., Guo, P.J., McCamant, S., Pacheco, C., Tschantz, M.S.,
+Xiao, C.: The Daikon system for dynamic detection of likely invariants. Science of
+Computer Programming 69(1–3), 35–45 (2007)
+14. Giacobazzi, R.: Hiding information in completeness holes – New perspectives in
+code obfuscation and watermarking. In: Proc. of the 6th IEEE International Con-
+ferences on Software Engineering and Formal Methods (SEFM ’08). pp. 7–20. IEEE
+Press. (2008)
+15. Giacobazzi, R., Mastroeni, I.: Adjoining classified and unclassified information by
+abstract interpretation. Journal of Computer Security 18(5), 751 – 797 (2010)
+16. Giacobazzi, R., Quintarelli, E.: Incompleteness, counterexamples and refinements
+in abstract model-checking. In: Cousot, P. (ed.) Proc. of The 8th Internat. Static
+Analysis Symp. (SAS’01). Lecture Notes in Computer Science, vol. 2126, pp. 356–
+373. Springer-Verlag (2001)
+17. Giacobazzi, R., Ranzato, F.: Completeness in abstract interpretation: A domain
+perspective. In: Johnson, M. (ed.) Proc. of the 6th Internat. Conf. on Algebraic
+Methodology and Software Technology (AMAST ’97 ). Lecture Notes in Computer
+Science, vol. 1349, pp. 231–245. Springer-Verlag (1997)
+18. Giacobazzi, R., Ranzato, F., Scozzari, F.: Making abstract interpretation complete.
+Journal of the ACM 47(2), 361–416 (2000)
+19. Giacobazzi, R., Logozzo, F., Ranzato, F.: Analyzing program analyses. In: Pro-
+ceedings of the 42nd Annual ACM SIGPLAN-SIGACT Symposium on Principles
+of Programming Languages, POPL 2015, Mumbai, India, January 15-17, 2015. pp.
+261–273 (2015). https://doi.org/10.1145/2676726.2676987
+20. Giacobazzi, R., Mastroeni, I.: Making abstract models complete. Mathematical
+Structures in Computer Science 26(4), 658–701 (2016). https://doi.org/10.
+1017/S0960129514000358
+21. Giacobazzi, R., Ranzato, F.: The best of abstract interpretations. Proc. ACM Pro-
+gram. Lang. 9(POPL), 1355–1385 (2025). https://doi.org/10.1145/3704882
+22. Hartley Rogers, J.: Gödel numberings of partial recursive functions. The Journal
+of Symbolic Logic 23(3), 331–341 (1958)
+23. Kleene, S.: On notations for ordinal numbers. Journal of Symbolic Logic 3, 150–155
+(1938)
+24. Monniaux, D.: Completeness in static analysis by abstract interpretation: A per-
+sonal point of view. In: Arceri, V., Cortesi, A., Ferrara, P., Olliaro, M. (eds.) Chal-
+lenges of Software Verification, pp. 93–108. Intelligent Systems Reference Library,
+Springer (2023). https://doi.org/10.1007/978-981-19-9601-6_6
+25. Myhill, J.: Creative sets. Zeitschrift für Mathematische Logik und Grundilagen der
+Mathematik 1, 97–108 (1955)
+26. Odifreddi, P.: Classical Recursion Theory. Studies in logic and the foundations of
+mathematics, Elsevier (1999)
+27. Post, E.: Recursively enumerable sets of positive integers and their decision prob-
+lems. Bulletin of the American Mathematical Society 50, 284–316 (1944)
+
+26 Nicklas Carpenter and Roberto Giacobazzi
+28. Ranzato, F.: Closures on CPOs form complete lattices. Inform. and Comput.
+152(2), 236–249 (1999)
+29. Rogers, H.: Theory of Recursive Functions and Effective Computability. The MIT
+press (1992)
+30. Soare, R.I.: Recursively Enumerable Sets and Degrees. Springer-Verlag (1980)
+31. Wagner, E.G.: Uniformly reflexive structures: On the nature of gödelizations and
+relative computability. Transactions of the American Mathematical Society 144,
+1–41 (1969)
+32. Winskel, G.: The Formal Semantics of Programming Languages: an Introduction.
+MIT press (1993)
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

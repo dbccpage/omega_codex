@@ -1,0 +1,5488 @@
+alphaXiv: https://www.alphaxiv.org/abs/2603.21399
+
+The Myhill–Nerode Theorem for Bounded
+Interaction:
+Canonical Abstractions via Agent-Bounded
+Indistinguishability
+Anthony T Nixon
+∗
+Abstract
+Any capacity-limited observer induces a canonical quotient on its environment:
+two situations that no bounded agent can distinguish are, for that agent, the same.
+We formalise this principle for finite POMDPs. A fixed probe family of finite-
+state controllers induces a closed-loop Wasserstein pseudometric on observation
+histories and a probe-exact quotient that merges histories no controller in the fam-
+ily can distinguish. The resulting quotient is canonical, minimal, and unique—a
+bounded-interaction analogue of the Myhill–Nerode theorem. For clock-aware
+probes, the quotient is exactly decision-sufficient for agent-accessible objectives
+measurable with respect to the joint observation-action trajectory; for latent-state
+rewards, we instead rely on the observation-Lipschitz approximation bound. The
+framework also suggests a reusable discrete template for a few neighboring fi-
+nite or discretised settings; we record those illustrative analogies in the appendix
+rather than treating them as central contributions of the paper. The exact theorem
+object is the clock-aware quotient; the scalable deterministic-stationary experi-
+ments study a tractable coarsening whose gap is quantified on small exact cases
+and treated empirically at larger scale. We validate the theorem-level claims on
+Tiger and GridWorld and report operational case studies of the tractable coars-
+ening on Tiger, GridWorld, and RockSample; these uncertified case studies are
+included as exploratory diagnostics of approximation behaviour and runtime, not
+as part of the paper’s theorem-facing claim set once the exact cross-family certifi-
+cate is unavailable. Heavier operational stress tests are archived separately in the
+appendix and artifact package.
+1 Introduction
+When are two environments “the same”? The answer depends on who is asking. Two situations
+that no bounded observer can distinguish are, for that observer, the same; the right abstraction is
+therefore matched to the observer’s capacity. This paper makes this principle precise for the finite
+discrete case and shows that the resulting quotient is canonical, minimal, and unique—a bounded-
+interaction analogue of the Myhill–Nerode theorem from formal language theory. We use the word
+analogue deliberately: the classical suffix-test theorem is the motivating template, but our object
+lives on histories under closed-loop bounded control rather than as a literal restatement of the DFA
+setting. The analogy is structural—canonical minimal quotient under a finite equivalence relation—
+rather than algorithmic: unlike the classical DFA result, we do not claim a polynomial-time exact
+construction algorithm, and exact computation and scalable approximation are handled separately
+through the operational toolkit developed later in the paper.
+∗
+DefSig. Correspondence: anthony@defsig.com.
+Preprint.
+arXiv:2603.21399v1 [cs.AI] 22 Mar 2026
+
+Planning under partial observability is hard because both the history tree and the belief process
+explode with horizon. A natural response is to ask a bounded question: which distinctions in the
+environment matter to a bounded agent? If two histories induce the same closed-loop future be-
+havior for every controller in a bounded probe class, then no controller in that class can exploit the
+distinction. The right abstraction target is therefore not the full belief space, but the quotient induced
+by bounded-agent indistinguishability. In classical Myhill–Nerode terms, two prefixes are merged
+when no admissible future continuation can separate them; here the continuation is closed-loop and
+restricted to what a bounded controller can actually do.
+This point of view yields a canonical-form result. For a fixed probe family, the probe-exact quotient
+(exact for the stated probe family) is the unique minimal abstraction preserving all future observation
+laws visible to that family. We emphasize the use case that makes this object compelling: for
+objectives measurable with respect to what the bounded agent actually sees and does, the clock-
+aware exact quotient is decision-sufficient, not merely compressive. For latent-state rewards, the
+theory falls back to the approximate value-loss bound rather than exact sufficiency, and we make
+that limitation explicit in the abstract, experiments, and discussion.
+This paper also makes a clean separation between theory and computation. The theorem-level results
+are stated for the clock-aware controller class Π
+clk
+m,T 
+, where stage indexing prevents parameter reuse
+across time and therefore restores deterministic witness sufficiency. The experiments, by contrast,
+use the tractable operational family Π
+op
+m,T 
+= Π
+det,stat
+m,T 
+unless stated otherwise. The operational
+quotient Q
+op
+m,T 
+is a coarsening of the theorem object Q
+clk
+m,T 
+; Section 7 first quantifies that gap on
+small clock-aware exact cases and then reports operational case studies of Q
+op
+m,T 
+at larger scales.
+When that cross-family gap is measured on a tractable exact case, Theorem 4.12 turns it into an
+additive value-transfer certificate. When no such certificate is available, the larger tables are included
+only as empirical evidence about the tractable surrogate Q
+op
+m,T 
+, not as direct empirical validation of
+the full clock-aware theorem object.
+This paper makes the following contributions:
+(i) A probe-family-parametrized closed-loop pseudometric on finite POMDPs, together with an
+observation-Lipschitz value-loss bound for partition-based approximate quotients (§3; Theo-
+rem 3.6).
+(ii) A bounded-interaction Myhill–Nerode theorem: for a fixed probe family, the probe-exact quo-
+tient is canonical, minimal, and unique up to isomorphism (§4; Theorem 4.4).
+(iii) A clock-aware exact sufficiency theorem: for every objective in G
+obs 
+measurable with respect
+to the joint observation-action trajectory, the clock-aware quotient Q
+clk
+m,T 
+preserves expected
+return exactly and therefore preserves optimal value over Π
+clk
+m,T 
+.
+(iv) A witness boundary: deterministic sufficiency holds for clock-aware bounded controllers, while
+deterministic stationary controllers are shown explicitly to be insufficient in general.
+(v) A formal bridge from theorem to computation on measured exact cases: if one probe family
+is contained in another, its quotient is a coarsening, and a measured cross-family probe gap
+yields an additive value-transfer bound on that same bounded regime. In particular, Q
+op
+m,T 
+is
+a tractable coarsening of Q
+clk
+m,T 
+, with value loss controlled by ε + δ
+clk 
+only when the clock-
+aware/operational gap δ
+clk 
+is explicitly measured for the benchmark and horizon under discus-
+sion.
+(vi) A companion operational toolkit built from controller-subset certificates, sampling-based probe
+estimation, layered horizon decomposition, and observation coarsening, together with exact
+small-case alignment for Q
+clk
+m,T 
+(Section 7.2; Table 3) and exact-for-family deterministic-
+stationary certificates on small benchmarks (Table 5). These certified strata participate in the
+paper’s claim-evidence chain. Additional medium-scale case studies on GridWorld, random
+POMDPs, and RockSample are reported later as exploratory diagnostics of the tractable sur-
+rogate Q
+op
+m,T 
+, not as further theorem-facing contribution claims. Heavier scale-up and long-
+horizon stress tests are reported separately as appendix-only archival evidence.
+Accordingly, whenever we use the phrase exact decision sufficiency below, it refers only to objectives
+in G
+obs 
+measurable on the joint observation-action trajectory; latent-state rewards are covered only
+by the approximate observation-Lipschitz bound. Likewise, whenever we invoke the cross-family
+2
+
+transfer guarantee below, it refers only to the tractable exact cases where the corresponding δ
+clk 
+is
+explicitly reported; no larger operational scaling row is claimed to inherit that certificate unless the
+matching gap measurement is shown for that same bounded regime. The paper’s theorem-facing
+evidence set is therefore exhausted by the theorem statements themselves, the clock-aware exact
+tables, and the deterministic-stationary rows carrying an explicit subset or cross-family certificate;
+larger uncertified operational tables are included only as exploratory diagnostics of Q
+op
+m,T 
+.
+At the witness boundary, deterministic sufficiency holds for the clock-aware FSC class of Theo-
+rem 4.9, but Proposition 4.10 shows that this cannot be extended to stationary looping FSCs in gen-
+eral. The framework’s parametrisation by (m, T, δ
+O 
+) makes the observer-capacity mismatch explicit
+without requiring a commitment to any broader operational reduction outside the finite POMDP set-
+ting.
+Proof roadmap. The main proof structure is short. The pseudometric theorem is the Wasserstein
+triangle inequality plus maximisation over bounded closed-loop controllers. The value bound is a
+per-stage observation-Lipschitz transfer summed over horizon. The quotient theorem then combines
+right-invariance of history equivalence, induction on preserved observation laws, and a universal-
+object argument for minimality and uniqueness. The same ingredients are reused in the approximate
+and layered variants later in the paper.
+Related work. State abstraction and bisimulation. State abstraction in MDPs has a rich theory: Li
+et al. [29] provide a taxonomy, Abel et al. [1] introduce agent-aware abstraction, and Abel [2] offers
+a comprehensive account grounded in category theory. Bisimulation metrics [17, 18] provide a con-
+tinuous alternative to exact equivalence; Calo et al. [8] recently showed these are optimal-transport
+distances, and Kemertas and Aumentado-Armstrong [27] extended metric learning to robust settings.
+Deep bisimulation methods [20, 50, 12] scale these ideas to high dimensions via learned encoders;
+our model-based framework provides a complementary theoretical target (Appendix C).
+POMDP equivalences and predictive representations. For POMDPs, Castro [10] formalized exact
+bisimulation, and Dean and Givan [14] introduced homogeneous partitions. Two nearby traditions
+are worth separating. Restricting probes to open-loop action strings or constant-action FSCs recov-
+ers a notion approaching Castro-style conditional observation-sequence equivalence; probabilistic
+testing equivalence in the Larsen–Skou lineage [28] is close in spirit, but the tests there are ex-
+ternal experiments on labelled stochastic processes, whereas ours are embodied as finite-memory
+controllers interacting with a controlled partially observable environment. The new ingredient is
+a closed-loop bounded-observer equivalence that is explicitly parameterized by controller capacity
+and materialized as a quotient POMDP.
+Predictive state representations, observable operator models, and their controlled or spectral variants
+[30, 25, 7, 4] define state through predictions of future observations, but through open-loop tests
+or Hankel-style predictive structure rather than closed-loop, bounded-capacity FSC probes. Our
+quotient is a closed-loop bounded-observer analogue of that predictive-state philosophy, with con-
+troller capacity (m, T, δ
+O 
+) replacing predictive rank as the organizing parameter. The comparison
+with controlled PSRs—which already incorporate actions—is structural rather than order-theoretic:
+PSR-style low-rank structure captures linear predictive redundancy, while our anchor-rank condition
+captures the stronger max-preserving redundancy needed for quotient construction (Appendix B).
+Positioning. FSCs as policy representations are due to Poupart and Boutilier, Hansen, and Amato
+et al. [41, 22, 3]; we repurpose them as probes determining abstraction granularity. Our indistin-
+guishability criterion is related in spirit to comparison-of-experiments ideas [6, 49], but the signal
+structure is closed-loop and policy-dependent. Relative to exact POMDP bisimulation, the object
+here is history-based and explicitly parametrised by controller capacity (m, T, δ
+O 
+); relative to agent-
+aware abstraction, it yields a canonical minimal quotient preserving the full closed-loop observation
+law rather than a single value function. Conceptually, the pseudometric is a history-space bounded-
+agent analogue of Wasserstein bisimulation metrics: the lineage is direct, but D
+Π
+T 
+compares finite-
+horizon observation-sequence laws and restricts the supremum to a prescribed bounded controller
+family. The novelty claim is the bounded-family quotient and its exact/approximate sufficiency con-
+sequences, not the mere use of Wasserstein distance. Extended discussion and additional references
+are in Appendix C.
+3
+
+(a) Universal schema
+Hidden
+State
+Observation
+Channel
+Bounded Observer
+(m, T, δ
+O 
+)
+Canonical
+Quotient
+(b) POMDP instantiation
+Histories
+O
+≤T
+FSC Probes
+Π
+m,T
+W
+1 
+Distance
+Matrix 
+ε-Clustering 
+Quotient
+POMDP
+max over π 
+complete linkage 
+Thm 3.6: |V 
+π 
+− 
+˜
+V 
+π 
+| ≤ L
+R
+T ε
+Figure 1: (a) Any system with hidden state, an observation channel, and a bounded observer
+(m, T, δ
+O 
+) admits a canonical quotient—a minimal equivalence over situations the observer cannot
+distinguish. (b) The POMDP instantiation: observation histories are probed by all bounded FSCs;
+pairwise W
+1 
+distances (maximised over policies) are clustered; the quotient POMDP preserves all
+observation laws with certified value loss.
+2 Preliminaries
+Definition 2.1 (Finite POMDP). A finite POMDP is a tuple M = ⟨S, A, O, P, Z, R, b
+0
+⟩ where S
+is a finite state set, A a finite action set, O a finite observation set, P : S × A → ∆(S) a transition
+kernel, Z : S ×A → ∆(O) an observation kernel, R : S ×A → R a reward function, and b
+0 
+∈ ∆(S)
+an initial belief.
+Definition 2.2 (Stochastic Finite-State Controller). A stochastic FSC is a tuple π = ⟨N, α, β, n
+0
+⟩
+where N is a finite set of internal nodes with |N | ≤ m, α : N → ∆(A) is an action-selection
+function, β : N × O → ∆(N ) is an internal-transition function, and n
+0 
+∈ N is the initial node.
+Fix a memory bound m and horizon T . We distinguish two probe families.
+• Clock-aware probes Π
+clk
+m,T 
+: FSCs with stage-indexed maps (α
+τ 
+, β
+τ 
+)
+T −1
+τ =0 
+. Equivalently, these
+are FSCs on node space N × {0, . . . , T − 1}, where the external horizon clock does not count
+against the internal memory budget.
+• Operational probes Π
+op
+m,T 
+: deterministic stationary FSCs with at most m internal nodes. The
+fully enumerated large-scale experiments use this deterministic-stationary family as a tractable
+operational restriction.
+Practically, a clock-aware FSC may change its action and node-update rule with the time index even
+if it revisits the same internal node, whereas a stationary FSC must reuse the same rule whenever
+that node is revisited. For example, a one-node clock-aware controller may “listen” at stage 1 and
+“open” at stage 2 while remaining in the same internal node; a one-node stationary controller cannot
+express that time-indexed switch without enlarging its state. This is why clock-awareness restores
+deterministic witness sufficiency in the theorem, while the stationary family is a stricter operational
+restriction. We therefore use Π
+clk
+m,T 
+as a gold-standard bounded-observer family: it is partly proof-
+motivated, but it also models bounded agents whose internal logic can legitimately depend on a
+known stage or deadline (for example countdown-style or phase-based controllers). The stationary
+family Π
+op
+m,T 
+is the stricter operational deployment model when such external clocking is unavailable
+or intentionally disallowed.
+For any fixed probe family Π, a policy π ∈ Π interacting with POMDP M induces a distribution
+P 
+π
+M 
+over observation sequences (o
+1
+, . . . , o
+T 
+) ∈ O
+T 
+and conditional suffix laws P 
+π
+M 
+(O
+t+1:T 
+| h).
+3 Bounded Indistinguishability and the Wasserstein Pseudometric
+Total variation is topologically brittle for model comparison [17]: it treats all non-identical observa-
+tions as equally distant. When observations carry ordinal or spatial structure, TV forces overly fine
+partitions. The 1-Wasserstein distance W
+1 
+exploits a ground metric d
+O 
+on O and degrades grace-
+4
+
+fully under perturbations. Let d
+O 
+: O × O → R
+≥0 
+be a ground metric on observations, extended to
+sequences via d
+O
+T 
+((o
+1
+, . . . , o
+T 
+), (o
+′
+1
+, . . . , o
+′
+T 
+)) = 
+P
+T
+t=1 
+d
+O 
+(o
+t
+, o
+′
+t
+).
+Definition 3.1 (Closed-loop Wasserstein pseudometric). For two POMDPs M and N sharing (A, O)
+and a fixed probe family Π:
+D
+Π
+T 
+(M, N ) := sup
+π∈Π
+W
+1
+
+P 
+π
+M 
+, P 
+π
+N
+
+. (1)
+When Π = Π
+clk
+m,T 
+or Π = Π
+op
+m,T 
+, we write D
+clk
+m,T 
+or D
+op
+m,T 
+respectively.
+Proposition 3.2. D
+Π
+T 
+is a pseudometric on POMDPs sharing (A, O), with D
+Π
+T 
+(M, N ) = 0 iff
+P 
+π
+M 
+= P 
+π
+N 
+for all π ∈ Π.
+Proof. For each fixed π ∈ Π, the quantity W
+1
+(P 
+π
+M 
+, P 
+π
+N 
+) is a metric on laws over O
+T 
+. Non-
+negativity and symmetry therefore hold pointwise. For the triangle inequality, for any third model
+K and every π ∈ Π,
+W
+1
+(P 
+π
+M 
+, P 
+π
+K 
+) ≤ W
+1
+(P 
+π
+M 
+, P 
+π
+N 
+) + W
+1
+(P 
+π
+N 
+, P 
+π
+K 
+),
+and taking the supremum over π gives D
+Π
+T 
+(M, K) ≤ D
+Π
+T 
+(M, N ) + D
+Π
+T 
+(N, K). Finally,
+D
+Π
+T 
+(M, N ) = 0 iff every term in the supremum is zero, equivalently P 
+π
+M 
+= P 
+π
+N 
+for all π ∈ Π.
+Remark 3.3 (Relation to bisimulation metrics). The conceptual lineage to Wasserstein bisimulation
+metrics is intentional. Both constructions use optimal-transport distances to quantify behavioral
+distinguishability. The difference is where the supremum lives and what object is being compared.
+State-based bisimulation metrics compare one-step transition kernels and reward terms through a
+fixed-point recursion over all actions. Our D
+Π
+T 
+instead compares finite-horizon observation-sequence
+laws after concrete histories and takes the supremum only over a prescribed bounded controller
+family. In that sense D
+Π
+T 
+is best viewed as a history-space, bounded-agent analogue of bisimulation
+metrics; the new contribution is that this bounded-family pseudometric induces canonical quotients
+and exact sufficiency statements for the chosen observer class.
+Definition 3.4 (L
+R
+-observation-Lipschitz reward). A reward function R is L
+R
+-observation-
+Lipschitz if, for all equal-length histories h, h
+′ 
+and all π in the relevant fixed probe family,
+| 
+¯
+R(h, π) − 
+¯
+R(h
+′
+, π)| ≤ L
+R 
+· W
+1
+
+P 
+π
+M 
+(O
+|h|+1:T 
+| h), P 
+π
+M 
+(O
+|h|+1:T 
+| h
+′
+)
+
+, where 
+¯
+R(h, π) :=
+P
+s 
+b
+h
+(s) 
+P
+a 
+π(a | h) R(s, a). Constant rewards satisfy L
+R 
+= 0; the standard Tiger reward (lis-
+ten = −1, correct open = +10, incorrect open = −100) satisfies L
+R 
+≤ 110 (the reward range
+R
+max 
+− R
+min
+); the synthetic 1-Lipschitz observation score used in the value-bound experiments
+(§7) has L
+R 
+= 1.
+Remark 3.5 (When is L
+R 
+small?). Observation-based rewards R(s, a) = r(o
+s
+) for some function
+r : O → R satisfy L
+R 
+≤ Lip(r), the Lipschitz constant of r under d
+O 
+. When r is bounded and
+d
+O 
+is normalized to [0, 1], this gives L
+R 
+≤ R
+max 
+− R
+min
+—the reward range. More generally, any
+reward depending on the state only through the observation posterior has bounded L
+R
+; rewards that
+depend on fine-grained latent state distinctions invisible to observations can have arbitrarily large
+L
+R
+. The value bound L
+R
+T ε is thus most informative for observation-aligned reward structures—
+precisely the setting where bounded agents are effective. Note that L
+R 
+depends on the choice of
+probe family through the conditional observation laws P 
+π
+M 
+(O
+t+1:T 
+| h); a richer probe family may
+expose reward differences that a poorer one cannot, changing the effective Lipschitz constant. In
+general, the reward range R
+max 
+− R
+min 
+is a valid (but often vacuous) upper bound on L
+R 
+under
+the discrete observation metric d
+O 
+(o, o
+′
+) = 1
+o̸=o
+′ 
+, since W
+1 
+under the summed discrete metric
+upper-bounds total variation.
+Theorem 3.6 (Value-function error bound). Let 
+f
+M be the quotient POMDP (Definition 4.3) con-
+structed from a partition of histories into classes with pairwise probe-distance at most ε under a
+fixed probe family Π, with beliefs aggregated within each class. If R is L
+R
+-observation-Lipschitz,
+then for any π ∈ Π:
+V 
+π
+M 
+− V 
+π
+f
+M 
+≤ L
+R 
+· T · ε. (2)
+Proof. Fix π ∈ Π and let H
+t 
+denote the random history up to time t. For each stage define
+∆
+t
+(H
+t
+) := W
+1
+
+P 
+π
+M 
+(O
+t+1:T 
+| H
+t
+), P 
+π
+f
+M 
+(O
+t+1:T 
+| H
+t
+)
+
+.
+5
+
+The observation-Lipschitz assumption gives an almost-sure stagewise bound
+¯
+R
+M 
+(H
+t
+, π) − 
+¯
+R
+f
+M 
+(H
+t
+, π) ≤ L
+R 
+∆
+t
+(H
+t
+).
+By hypothesis, the quotient 
+f
+M partitions histories into classes of pairwise probe-distance at most ε.
+Hence the quotient’s conditional law P 
+π
+f
+M 
+(O
+t+1:T 
+| H
+t
+) is a convex combination (via the belief-
+aggregation weights) of conditional laws {P 
+π
+M 
+(O
+t+1:T 
+| h
+′
+) : h
+′ 
+∈ [H
+t
+]}, each of which satisfies
+W
+1
+(P 
+π
+M 
+(· | H
+t
+), P 
+π
+M 
+(· | h
+′
+)) ≤ ε. Because W
+1 
+is convex (as a supremum of linear functionals), the
+mixture satisfies
+∆
+t
+(H
+t
+) ≤ ε a.s. for each t.
+Taking expectations and summing the T stagewise differences yields
+V 
+π
+M 
+− V 
+π
+f
+M 
+≤ L
+R
+T
+X
+t=1
+E[∆
+t
+(H
+t
+)] ≤ L
+R 
+T ε,
+which is exactly (2).
+The bound is most informative when rewards align with the observation structure. For Tiger’s stan-
+dard latent-state reward (L
+R
+=110), the ±100 penalty depends on which door hides the tiger—a
+latent distinction invisible to observation sequences—making the bound explicitly vacuous. For
+observation-aligned rewards (L
+R 
+≤ R
+max 
+− R
+min
+), the bound is tight, and the exact quotient pre-
+serves value perfectly (Theorem 4.6).
+Corollary 3.7 (Sim-to-real regret). Under the same hypotheses as Theorem 3.6, let π
+∗
+f
+M 
+∈
+arg max
+π∈Π 
+V 
+π
+f
+M 
+. Then the regret of the quotient-optimal policy on the original model satisfies
+V 
+π
+∗
+M
+M 
+− V 
+π
+∗
+f
+M
+M 
+≤ 2 L
+R 
+· T · ε.
+Proof. By the triangle inequality: V 
+π
+∗
+M
+M 
+− V 
+π
+∗
+f
+M
+M 
+≤ (V 
+π
+∗
+M
+M 
+− V 
+π
+∗
+M
+f
+M 
+) + (V 
+π
+∗
+f
+M
+f
+M 
+− V 
+π
+∗
+f
+M
+M 
+) ≤ 2 L
+R
+T ε.
+4 Equivalence on Histories and the Quotient POMDP
+4.1 Quotient Construction
+Definition 4.1 (Bounded indistinguishability). Fix a probe family Π. For equal-length histories
+h, h
+′ 
+∈ O
+t
+, define the history-level probe distance
+d
+Π
+(h, h
+′
+) := sup
+π∈Π
+W
+1
+(P 
+π
+M 
+(O
+t+1:T 
+| h), P 
+π
+M 
+(O
+t+1:T 
+| h
+′
+)).
+Two histories are Π-equivalent, written h ≡
+Π 
+h
+′
+, if
+d
+Π
+(h, h
+′
+) = 0.
+For the two main families we write ≡
+clk
+m,T 
+and ≡
+op
+m,T 
+, and d
+clk
+m,T 
+(h, h
+′
+), d
+op
+m,T 
+(h, h
+′
+) for the corre-
+sponding history-level distances.
+Proposition 4.2 (Properties of ≡
+m,T 
+). For every fixed probe family Π, the relation ≡
+Π 
+is (a) an
+equivalence relation, (b) right-invariant: h ≡
+Π 
+h
+′ 
+implies h · z ≡
+Π 
+h
+′ 
+· z, and (c) of finite index.
+Proof. Reflexivity and symmetry are immediate from the definition. For transitivity, if h ≡
+Π 
+h
+′
+and h
+′ 
+≡
+Π 
+h
+′′
+, then for every π ∈ Π the triangle inequality for W
+1 
+gives zero distance between the
+conditional suffix laws from h and h
+′′
+. For right-invariance, fix z ∈ O. Zero Wasserstein distance
+between the suffix laws from h and h
+′ 
+implies equality of those conditional laws on every cylinder
+event, hence the same probability of seeing z next and the same law of the remaining suffix after
+conditioning on that common event. Therefore h·z and h
+′ 
+·z induce identical continuation laws for
+every controller in Π, so h · z ≡
+Π 
+h
+′ 
+· z. Finite index holds because at each depth t there are only
+finitely many histories in O
+t
+.
+6
+
+Definition 4.3 (Quotient POMDP). For a fixed probe family Π, the quotient Q
+Π
+(M ) has state
+space {[h]
+Π 
+: h ∈ O
+t
+} at time t, initial state [ϵ]
+Π
+, and transition 
+¯
+P ([h], a, [h · z]) =
+P
+s
+′ 
+Z(s
+′
+, a, z) 
+P
+s 
+P (s, a, s
+′
+) 
+¯
+b
+[h]
+(s), where 
+¯
+b
+[h] 
+is the aggregated belief state of the class (any con-
+vex combination of member beliefs; by Theorem 4.4(i), the quotient transition is independent of
+this choice in the exact case). The quotient is a finite-horizon controlled process with time-varying
+state space; equivalently, one can augment the state with the time index t to obtain a stationary
+representation.
+Theorem 4.4 (Bounded-Interaction Myhill–Nerode). Let Q
+Π
+(M ) be the quotient under probe-exact
+equivalence for a fixed probe family Π. Then:
+(i) Well-definedness. The quotient transition kernel is independent of the choice of representative
+and aggregation weights.
+(ii) Soundness. P 
+π
+M 
+(O
+T 
+) = P 
+π
+Q
+Π
+(M )
+(O
+T 
+) for every π ∈ Π.
+(iii) Universality. Any POMDP N with P 
+π
+N 
+= P 
+π
+M 
+for all π ∈ Π admits a POMDP morphism
+ϕ : N ↠ Q
+Π
+(M ).
+(iv) Minimality. Q
+Π
+(M ) has the fewest history classes (equivalence classes of the observation-
+history tree) among all history-based POMDPs satisfying (ii).
+(v) Uniqueness. Q
+Π
+(M ) is unique up to isomorphism.
+Proof sketch. The invariant is: two representatives of the same class induce the same family of
+probe suffix laws after every continuation. Well-definedness follows because probe-exact equiva-
+lence forces identical one-step observation laws for all histories in a class; in particular, constant-
+action FSCs already imply equality of the one-step kernels needed to define 
+¯
+P ([h], a, ·), so the
+quotient transition is representative-independent. Soundness is then an induction on the realized
+history length: if the current quotient class matches the original history’s probe law at time t, the
+common one-step kernel preserves that match after observing z and moving to h·z. For universality,
+any POMDP N reproducing the same probe laws determines a canonical map sending each history
+of N to the unique quotient class with the same family of suffix laws; the same representative-
+independence argument verifies the morphism identities. Minimality and uniqueness are the usual
+universal-object consequence: every competing exact model surjects onto Q
+Π
+(M ), and two minimal
+such objects therefore surject onto one another and are isomorphic. □
+4.2 Structural Properties
+Definition 4.5 (Agent-accessible objectives). Let G
+obs 
+be the class of bounded measurable func-
+tionals
+G : (O × A)
+T 
+→ R
+defined on the joint observation-action trajectory.
+This is the natural class for bounded agents whose costs depend on what they sense and do: sensori-
+motor penalties, action budgets, tracking objectives defined on filtered observations, or other control
+costs measurable from the observation–action trace itself. When the reward depends on latent state
+variables that are not measurable from that trace, exact preservation is no longer available and the
+paper deliberately falls back to the observation-Lipschitz approximation story.
+Theorem 4.6 (Exact sufficiency for agent-accessible objectives). For every π ∈ Π
+clk
+m,T 
+and every
+G ∈ G
+obs
+,
+E
+π
+M 
+[G(O
+1:T 
+, A
+1:T 
+)] = E
+π
+Q
+clk
+m,T 
+(M )
+[G(O
+1:T 
+, A
+1:T 
+)].
+Proof sketch. The argument proceeds in three stages: observation-law preservation, action-law trans-
+fer, and functional integration.
+Stage 1 (Observation law). By the soundness part of Theorem 4.4, Q
+clk
+m,T 
+(M ) reproduces the full
+observation law P 
+π
+M 
+(O
+1:T 
+) for every π ∈ Π
+clk
+m,T 
+. In particular, for every history h = (o
+1
+, . . . , o
+t
+)
+and every π, the conditional future-observation law P 
+π
+M 
+(O
+t+1:T 
+| h) = P 
+π
+Q
+clk
+m,T 
+(M )
+(O
+t+1:T 
+| h).
+7
+
+Stage 2 (Action law). Each clock-aware policy π ∈ Π
+clk
+m,T 
+selects its stage-t action as a deterministic
+(or stochastic) function of the observation history o
+1:t 
+and the current internal state, which itself
+evolves deterministically from o
+1:t
+. The action at stage t is therefore measurable with respect to the
+observation history up to time t. Since Stage 1 guarantees identical conditional observation laws at
+every stage under π, an induction on t = 1, . . . , T shows that the joint marginals P 
+π
+M 
+(O
+1:t
+, A
+1:t
+)
+and P 
+π
+Q
+clk
+m,T 
+(M )
+(O
+1:t
+, A
+1:t
+) agree at every stage: at the inductive step, the common observation law
+at stage t+1 and the common policy mapping together fix A
+t+1
+.
+Stage 3 (Functional integration). Because G ∈ G
+obs 
+is a bounded measurable functional on (O ×
+A)
+T 
+, the expectation E
+π 
+[G(O
+1:T 
+, A
+1:T 
+)] depends only on the joint law established in Stage 2. Since
+that law is identical in M and Q
+clk
+m,T 
+(M ), exact preservation follows. □
+Corollary 4.7 (Optimal value preservation on G
+obs
+). For every G ∈ G
+obs
+,
+sup
+π∈Π
+clk
+m,T
+E
+π
+M 
+[G] = sup
+π∈Π
+clk
+m,T
+E
+π
+Q
+clk
+m,T 
+(M )
+[G].
+Remark 4.8 (Refinement and bisimulation recovery). The quotient family still forms a refinement
+lattice indexed by probe capacity, horizon, and approximation level, and the classical bisimulation
+quotient is recovered in the unbounded limit. The key point is different: the theorem object is
+the clock-aware quotient Q
+clk
+m,T 
+, while the deterministic-stationary family used operationally in the
+experiments is a deliberate coarsening rather than a theorem-certified substitute.
+Theorem 4.9 (Witness for clock-aware bounded agents). If two histories h, h
+′ 
+are distinguishable
+by some stochastic clock-aware FSC π ∈ Π
+clk
+m,T 
+, then there exists a deterministic clock-aware FSC
+π
+∗ 
+∈ Π
+clk
+m,T 
+with P 
+π
+∗
+M 
+(· | h)̸ = P 
+π
+∗
+M 
+(· | h
+′
+).
+Proof sketch. For the clock-aware class, the probability of any fixed future observation sequence is
+multilinear in the stage-indexed FSC parameters; stage indexing prevents any parameter from being
+reused at two different times. By a vertex lemma on the corresponding product of simplices, non-
+vanishing at any interior point implies non-vanishing at a vertex, i.e. a deterministic clock-aware
+FSC. Proposition 4.10 shows that this argument does not extend to stationary looping FSCs; the
+experiments use deterministic stationary FSCs as an operational probe family only. □
+Proposition 4.10 (Deterministic stationary FSCs do not suffice in general). There exists a finite
+POMDP and histories h, h
+′ 
+such that some stochastic stationary 1-node FSC distinguishes h and
+h
+′
+, while every deterministic stationary 1-node FSC induces the same future observation law from
+h and h
+′
+.
+Proof sketch. Appendix A gives an explicit m=1, T =3 construction with actions {A, B} and
+observations {L, R, U, X, Y }. After histories L and R, the two deterministic stationary con-
+trollers (always-A and always-B) both induce the same suffix law, but the stochastic controller
+with α(A) = α(B) = 1/2 yields suffix laws {U U : 3/4, U X : 1/4} and {U U : 3/4, U Y : 1/4}
+respectively, whose W
+1 
+distance under the discrete metric is 1/4. □
+The construction uses m=1; analogous counterexamples exist for general m ≥ 1 by embedding the
+same branching structure within a larger node space, since the additional nodes cannot compensate
+for the loss of stochasticity when the branching occurs at the single active node.
+Proposition 4.11 (Smaller probe classes induce coarser quotients). Let Π
+1 
+⊆ Π
+2 
+be two probe
+families. Then for every pair of histories,
+d
+Π
+1 
+(h, h
+′
+) ≤ d
+Π
+2 
+(h, h
+′
+).
+Consequently,
+h ≡
+Π
+2 
+h
+′ 
+=⇒ h ≡
+Π
+1 
+h
+′
+,
+so the quotient Q
+Π
+1 
+(M ) is a coarsening of Q
+Π
+2 
+(M ). In particular, because Π
+op
+m,T 
+⊂ Π
+clk
+m,T 
+, the
+operational quotient Q
+op
+m,T 
+used in the experiments is a tractable coarsening of the theorem-level
+quotient Q
+clk
+m,T 
+.
+Theorem 4.12 (Cross-family value transfer). Let Π
+1 
+⊆ Π
+2 
+be probe families, and define the cross-
+family gap
+δ
+1,2 
+:= sup
+h,h
+′
+
+d
+Π
+2 
+(h, h
+′
+) − d
+Π
+1 
+(h, h
+′
+)
+ 
+= ∥d
+Π
+2 
+− d
+Π
+1 
+∥
+∞
+.
+8
+
+Let 
+f
+M
+1 
+be the ε-quotient built under Π
+1
+. Then for every L
+R
+-observation-Lipschitz reward and every
+π ∈ Π
+2
+,
+V 
+π
+M 
+− V 
+π
+f
+M
+1
+≤ L
+R 
+T (ε + δ
+1,2
+).
+Proof. If d
+Π
+1 
+(h, h
+′
+) ≤ ε, then by definition of δ
+1,2
+,
+d
+Π
+2 
+(h, h
+′
+) ≤ d
+Π
+1 
+(h, h
+′
+) + δ
+1,2 
+≤ ε + δ
+1,2
+.
+Hence the partition built under Π
+1 
+has pairwise Π
+2
+-diameter at most ε+δ
+1,2
+. Applying Theorem 3.6
+with probe family Π
+2 
+and merge threshold ε + δ
+1,2 
+gives the result.
+Corollary 4.13 (Operational-to-clock-aware transfer). Let
+δ
+clk 
+:= ∥d
+clk
+m,T 
+− d
+op
+m,T 
+∥
+∞
+.
+Then for every L
+R
+-observation-Lipschitz reward and every π ∈ Π
+clk
+m,T 
+,
+V 
+π
+M 
+− V 
+π
+Q
+op
+m,T 
+(M ) 
+≤ L
+R 
+T (ε + δ
+clk
+)
+whenever Q
+op
+m,T 
+(M ) is constructed as an ε-quotient under Π
+op
+m,T 
+and the gap δ
+clk 
+is measured for
+that same bounded regime.
+Corollary 4.14 (Subset plus cross-family transfer). Let d
+S 
+(h, h
+′
+) := sup
+π∈S 
+W
+1
+(P 
+π
+M 
+(O
+t+1:T 
+|
+h), P 
+π
+M 
+(O
+t+1:T 
+| h
+′
+)) be the subset probe envelope for S ⊆ Π
+1
+, and let δ
+S 
+:= ∥d
+Π
+1 
+− d
+S 
+∥
+∞
+. Then
+for every L
+R
+-observation-Lipschitz reward and every π ∈ Π
+2
+,
+V 
+π
+M 
+− V 
+π
+f
+M
+S
+≤ L
+R 
+T (ε + δ
+S 
++ δ
+1,2
+).
+Proof. If d
+S 
+(h, h
+′
+) ≤ ε, then d
+Π
+1 
+(h, h
+′
+) ≤ ε + δ
+S 
+and therefore
+d
+Π
+2 
+(h, h
+′
+) ≤ d
+Π
+1 
+(h, h
+′
+) + δ
+1,2 
+≤ ε + δ
+S 
++ δ
+1,2
+.
+Applying Theorem 3.6 with probe family Π
+2 
+and merge threshold ε+δ
+S 
++δ
+1,2 
+yields the bound.
+6 cls 8 cls
+10 cls 14 cls
+16 cls 31 cls
+ε=0
+ε=0.3
+ε=0.5
+m=1 m=2
+Figure 2: Refinement lattice for Tiger (T =4). Solid arrows: increasing ε coarsens the quotient
+(Definition 5.1). Dashed arrows: increasing m refines the quotient (Proposition 4.11—larger probe
+class ⇒ finer partition). Data from operational capacity sweep.
+5 ε-Quotients and Data-Processing Monotonicity
+Exact indistinguishability is often overly restrictive; we relax the framework to ε-approximate quo-
+tients. We write D
+W
+m,T 
+:= D
+Π
+T 
+when the probe family Π and the ground metric are clear from
+context, to emphasize the Wasserstein dependence.
+Definition 5.1 (ε-equivalence). M ∼
+ε
+m,T 
+N if D
+W
+m,T 
+(M, N ) ≤ ε. An ε-quotient of M is a reduced
+POMDP 
+f
+M with D
+W
+m,T 
+(M, 
+f
+M ) ≤ ε.
+9
+
+In the approximate setting, the canonical object is the partition of histories. Materializing a quotient
+POMDP additionally requires a belief-aggregation rule inside each class; Proposition A.1 fixes the
+uniform canonical choice used throughout the experiments and bounds.
+Definition 5.2 (Wrapper). A wrapper W maps a POMDP M to W (M ) via an action remap-
+ping g : A
+′ 
+→ ∆(A) and an observation channel C : O → ∆(O
+′
+) with Lipschitz constant
+L
+C 
+:= max
+o̸=o
+′ 
+W
+1
+(C(o), C(o
+′
+); d
+O
+′ 
+)/d
+O 
+(o, o
+′
+).
+Theorem 5.3 (Data-Processing Monotonicity). Let M, N be POMDPs sharing (A, O), W a wrap-
+per with Lipschitz constant L
+C 
+, and assume the probe family Π is closed under pullback through W
+(i.e., for every π
+′ 
+∈ Π on the wrapped observation–action space, the induced controller π on the
+original space belongs to Π; this holds for any family containing all m-bounded stochastic FSCs,
+in particular for Π
+clk
+m,T 
+). Then:
+D
+W
+m,T
+
+W (M ), W (N )
+ 
+≤ L
+C 
+· D
+W
+m,T 
+(M, N ). (3)
+In particular, equivalent models remain equivalent after wrapping.
+Proof sketch. The wrapper post-processes observation sequences through C
+⊗T 
+. By Kantorovich–
+Rubinstein duality and the Lipschitz property, W
+1 
+contracts by factor L
+C 
+. Taking the same supre-
+mum over the bounded controller family on both sides preserves that contraction, so equivalence is
+stable under wrapping. □
+Definition 5.4 (δ
+O 
+-coarsened agent class). Given a ground metric d
+O 
+on observations and resolution
+δ
+O 
+≥ 0, let O
+δ 
+⊆ O be a minimal δ
+O 
+-covering: every o ∈ O satisfies min
+o
+′
+∈O
+δ 
+d
+O 
+(o, o
+′
+) ≤ δ
+O 
+. The
+δ
+O 
+-coarsened agent class Π
+m,T,δ 
+consists of FSCs whose node-transition function factors through
+the quantization map q
+δ 
+: O → O
+δ 
+defined by q
+δ 
+(o) = arg min
+o
+′
+∈O
+δ 
+d
+O 
+(o, o
+′
+).
+Proposition 5.5 (Observation-resolution bounds). Let Q
+m,T,δ 
+denote the ε-quotient under Π
+m,T,δ 
+.
+(a) Distance bound: D
+W
+m,T,δ 
+(M, 
+f
+M ) ≤ D
+W
+m,T 
+(M, 
+f
+M ) + T · δ
+O 
+.
+(b) Partition size: Q
+m,T,δ 
+has at most 
+P
+T
+t=0 
+|O
+δ 
+|
+t 
+equivalence classes.
+(c) Value error: |V 
+π
+M 
+− V 
+π
+Q
+m,T ,δ 
+| ≤ L
+R 
+· T · (ε + T δ
+O 
+) for all π ∈ Π
+m,T,δ 
+.
+Proof sketch. Part (a): replacing each observation by its δ
+O 
+-nearest representative shifts the per-step
+W
+1 
+by at most δ
+O 
+; summing over T steps gives the additive T δ
+O 
+term. Part (b): the coarsened
+history space has |O
+δ 
+|
+t 
+histories at depth t. Part (c): the partition under Π
+m,T,δ 
+has Π
+m,T,δ 
+-diameter
+at most ε; the same per-step δ
+O 
+shift from part (a) applies at the history level to conditional suffix
+distances, so the partition has Π
+m,T 
+-diameter at most ε+T δ
+O 
+. Theorem 3.6 then applies with merge
+threshold ε + T δ
+O 
+. □
+Theorem 5.6 (Compositional horizon-scaling bound). Let T be the end-to-end horizon. Let refer-
+ence models (M
+i
+)
+L+1
+i=1 
+, approximate models ( 
+f
+M
+i
+)
+L+1
+i=1 
+, and wrappers W
+i 
+with Lipschitz constants L
+i
+satisfy
+Γ
+1 
+:= D
+W
+m,T 
+(M
+1
+, 
+f
+M
+1
+), M
+i+1 
+= W
+i
+(M
+i
+), D
+W
+m,T
+
+W
+i
+( 
+f
+M
+i
+), 
+f
+M
+i+1
+ 
+≤ ε
+i 
+(i = 1, . . . , L).
+(4)
+Define Γ
+i 
+:= D
+W
+m,T 
+(M
+i
+, 
+f
+M
+i
+). Then the cumulative distortion obeys
+Γ
+i+1 
+≤ L
+i
+Γ
+i 
++ ε
+i
+, i = 1, . . . , L, (5)
+and hence the final-layer distortion satisfies
+Γ
+L+1 
+≤
+
+
+L
+Y
+j=1
+L
+j
+
+ 
+Γ
+1 
++
+L
+X
+i=1
+
+
+L
+Y
+j=i+1
+L
+j
+
+ 
+ε
+i
+. (6)
+In the common zero-initialization case 
+f
+M
+1 
+= M
+1
+, one has Γ
+1 
+= 0 and only the weighted sum of the
+per-layer residuals remains.
+Proof sketch. The first term comes from propagating the previous layer’s discrepancy through the
+wrapper, and the second from the fresh approximation introduced at the new layer. Apply Theo-
+rem 5.3 and the triangle inequality to obtain (5), then unroll the recursion by induction. □
+10
+
+Corollary 5.7 (Layered value bound). If additionally 
+f
+M
+L+1 
+is a partition-based quotient of M
+L+1
+with class diameter at most Γ
+L+1 
+(i.e., the partition is chosen so that its pairwise probe-distance
+does not exceed the propagated bound from Theorem 5.6), and the reward on the final observation
+space is L
+R
+-observation-Lipschitz, then for any π ∈ Π
+m,T 
+:
+V 
+π
+M
+L+1 
+− V 
+π
+f
+M
+L+1
+≤ L
+R 
+· T ·
+
+
+
+
+L
+Y
+j=1
+L
+j
+
+ 
+Γ
+1 
++
+L
+X
+i=1
+
+
+L
+Y
+j=i+1
+L
+j
+
+ 
+ε
+i
+.
+
+ 
+(7)
+Proof sketch. Theorem 5.6 bounds Γ
+L+1
+; Theorem 3.6 applied with merge threshold Γ
+L+1 
+gives the
+result. □
+Proposition 5.8 (Layered construction complexity). For fixed m and uniform segment horizon τ
+with T = Lτ , monolithic computation has complexity
+O
+ 
+|O|
+T +1 
+− 1
+|O| − 1 
+· |A|
+m
+m
+m|O| 
+· T |S|
+2
+|O|
+
+, (8)
+while layered construction costs
+O
+
+L · 
+|O|
+τ +1 
+− 1
+|O| − 1 
+· |A|
+m
+m
+m|O| 
+· τ |S|
+2
+|O|
+
+. (9)
+Hence layering replaces the exponential history term in T by a linear factor in L times an exponen-
+tial in τ .
+In the Options framework [47], wrappers correspond to hierarchy layers: macro-actions are action
+remappings, abstract observations are channels. Theorem 5.6 gives the corresponding multi-layer
+error accumulation rule and Proposition 5.8 gives the associated horizon-scaling tradeoff.
+6 Operational Approximation Machinery
+This section is operational rather than theorem-level. Greedy subset selection gives a practical way
+to compress the deterministic-stationary probe class, but by itself it only optimizes a coverage ob-
+jective. The role of δ
+S 
+is to turn a chosen subset into an a posteriori operational certificate: once
+computed from the full deterministic-stationary FSC tensor on operational exact-for-family bench-
+marks, it measures how much probe-envelope information the subset misses and therefore whether
+the value guarantee survives the compression.
+Algorithm 1 Approximate Partition Refinement for ε-Quotient
+Require: POMDP M , bounds m, T , tolerance ε > 0
+Ensure: ε-quotient 
+e
+Q
+1: Enumerate deterministic FSCs Π
+det
+m
+2: Initialize partition P ← {O
+t 
+: 0 ≤ t ≤ T } ▷ group by length
+3: repeat
+4: for each block B ∈ P do
+5: Split B by max
+π 
+W
+1
+
+P 
+π
+M 
+(· | h), P 
+π
+M 
+(· | h
+′
+)
+ 
+≤ ε
+6: end for
+7: until P is stable
+8: return quotient POMDP with canonical beliefs 
+¯
+b
+[h]
+Worst-case complexity is O
+ 
+|O|
+T +1
+−1
+|O|−1 
+· |A|
+m 
+· m
+m|O| 
+· T |S|
+2
+|O|
+
+—polynomial in |S| for fixed
+m, T . This probe-exact procedure has cost exponential in the horizon parameter T , because it ex-
+pands a depth-T history tree and evaluates depth-T bounded-controller behavior explicitly; whether
+the problem itself requires exponential time remains open (Appendix F).
+Structural vs. operational role. The classical Myhill–Nerode theorem for DFAs yields an
+O(n log n) minimization algorithm [23]; our bounded-interaction analogue does not currently come
+11
+
+with a comparable polynomial-time algorithm for the probe-exact quotient, and the explicit pro-
+cedure above remains exponential in the horizon parameter. The paper’s main scientific claim is
+therefore structural: it identifies the canonical bounded-observer target and proves its uniqueness,
+minimality, and value-preservation properties. The operational machinery is the companion com-
+putational layer. It explains how tractable coarsenings such as Q
+op
+m,T 
+can be studied in practice
+through subset certificates, sampling, layering, and observation coarsening, but those operational
+studies only support theorem-level statements when an explicit subset or cross-family certificate is
+reported for the same bounded regime. Otherwise they should be read as empirical case studies of
+a tractable surrogate rather than as additional theorem validation, and the uncertified medium-scale
+tables should not be read as part of the paper’s core contribution claims. Appendix B records a
+stricter structural sufficient condition via anchor families.
+Practical tractability. The four complexity factors—histories (|O|
+T 
+), FSCs (|A|
+m
+m
+m|O|
+), belief
+propagation (|S|
+2
+), and observation-alphabet size (|O|)—are addressed by complementary tech-
+niques. (1) The history bottleneck is mitigated by layered horizon decomposition (Theorem 5.6,
+Proposition 5.8): replacing one T -step computation by L short segments of length τ changes
+the dominant history factor from |O|
+T 
+to L|O|
+τ 
+. (2) The FSC bottleneck is mitigated by greedy
+controller-subset selection (Algorithm 2): on the operational exact-for-family Tiger and GridWorld
+benchmarks, small subsets recover the full probe envelope after explicit a posteriori checking
+(δ
+S 
+=0; Table 5), while the same heuristic also underlies the appendix-only archival stress tracks
+for larger-m regimes (Appendix G.3). (3) Sampling-based W
+1 
+estimation decouples the per-history
+cost from |S|: each trajectory simulation costs O(T ) per step after an O(|S|) belief sample, enabling
+operational case studies up to |S|=100 in 0.30 s (Table 6). (4) The observation-alphabet bottleneck
+is reduced by δ
+O 
+-coarsening (Proposition 5.5): replacing |O| by |O
+δ 
+| ≤ |O| reduces the history
+factor from |O|
+T 
+to |O
+δ 
+|
+T 
+at the cost of an additive L
+R
+T 
+2
+δ
+O 
+term in the value bound. Together,
+these techniques make the operational core experiments practical on a single CPU core, while the
+heavier long-horizon and larger-m stress tracks are reported separately in Appendix G.3.
+Greedy controller-subset selection. The FSC distance tensor D
+(i,j),p 
+= W
+1
+(P 
+π
+p
+M 
+(· | h
+i
+), P 
+π
+p
+M 
+(· |
+h
+j 
+)) is operationally compressible: distinguishing power often concentrates on a small number
+of high-coverage controllers. We therefore select FSCs by maximizing the monotone submodular
+coverage objective f (S) = 
+P
+(i,j) 
+max
+p∈S 
+D
+(i,j),p 
+via greedy selection.
+Algorithm 2 Greedy Controller-Subset Selection
+Require: Distinguishing matrix D ∈ R
+(
+n
+2
+)
+×P 
+, budget k
+Ensure: Index set S ⊆ {1, . . . , P } with |S| = k
+1: S ← ∅; d
+∗
+(i,j) 
+← 0 for all (i, j)
+2: for t = 1, . . . , k do
+3: p
+∗ 
+← arg max
+p /∈S
+P
+(i,j) 
+max(0, D
+(i,j),p 
+− d
+∗
+(i,j)
+)
+4: S ← S ∪ {p
+∗
+}
+5: d
+∗
+(i,j) 
+← max(d
+∗
+(i,j)
+, D
+(i,j),p
+∗ 
+) for all (i, j)
+6: end for
+7: return S
+Proposition 6.1 (Submodular guarantee). The greedy selection achieves f (S
+k
+) ≥ (1 − 1/e) · f (S
+∗
+k 
+)
+[35].
+This (1 − 1/e) guarantee is a coverage guarantee only: by itself it does not imply operational
+exact-partition recovery or value preservation. Those stronger claims require measured small probe-
+envelope gap δ
+S 
+, and Table 5 is empirical-plus-certified only because δ
+S 
+=0 is explicitly checked
+from the full deterministic-stationary FSC tensor.
+Operational certificate for controller subsets. Let U := {(i, j) : history pairs} index the rows
+of the distance tensor, and write d(u) := max
+p 
+D
+u,p 
+for the full probe envelope and d
+S 
+(u) :=
+max
+p∈S 
+D
+u,p 
+for the subset probe envelope under a selected controller subset S. Define the probe-
+envelope gap of S by
+δ
+S 
+:= ∥d − d
+S 
+∥
+∞
+.
+Theorem 6.2 (Uniform probe approximation). The ε-quotient built from S satisfies
+|V 
+π
+M 
+− V 
+π
+f
+M
+S
+| ≤ L
+R 
+T (ε + δ
+S 
+) ∀ π ∈ Π
+m,T 
+.
+12
+
+Proof. Since d
+S 
+(u) ≤ d(u) for every u, any pair merged by the full-family ε-quotient is also merged
+by the subset-based ε-quotient. Conversely, if d
+S 
+(u) ≤ ε, then d(u) ≤ d
+S 
+(u) + δ
+S 
+≤ ε + δ
+S 
+, so the
+subset-built partition has full-family diameter at most ε + δ
+S 
+. Applying Theorem 3.6 with merge
+threshold ε + δ
+S 
+gives the result.
+Appendix B gives a stricter structural sufficient condition for why a small controller subset may
+achieve small δ
+S 
+: a δ-anchor controller family guarantees small probe-envelope error. We keep
+that result separate from the main flow because the experiments certify the operational quantity δ
+S
+directly, not anchor-family membership.
+7 Experiments
+This section separates theorem-aligned clock-aware exact experiments from operational results and
+then marks the heaviest scale-up rows as archival stress tests. The clock-aware exact experiments
+use deterministic clock-aware open-loop probes for tractable m=1 cases, which coincide with the
+theorem object for that bounded regime. The larger-scale deterministic-stationary experiments re-
+main operational results for Q
+op
+m,T 
+and are included to characterise the behaviour of that tractable
+surrogate, not to extend the theorem’s claim surface. Only the clock-aware exact tables and the
+deterministic-stationary tables with an explicit δ
+S 
+=0 certificate should be read as exact-for-family
+evidence; the larger scaling tables are intentionally presented as empirical operational demonstra-
+tions. Unless stated otherwise, theorem-aligned tables are exhaustive over the stated bounded de-
+terministic clock-aware probe family, while operational scaling tables use deterministic-stationary
+probes. The new point is quantitative but local: when the cross-family gap δ
+clk 
+is measured on a
+tractable exact case, Theorem 4.12 upgrades that measured case to an additive value-transfer certifi-
+cate for the theorem-level family. Where no such δ
+clk 
+measurement is available, the scaling tables
+remain operational evidence about Q
+op
+m,T 
+, not direct empirical verification of Q
+clk
+m,T 
+, not part of
+the evidence for contribution (v), and not part of the paper’s theorem-facing claim set. Sampling-
+based runs use 500 trajectories per history-policy pair, report 1,000-resample bootstrap confidence
+intervals for max
+h,h
+′ 
+W
+1
+, and include dedicated convergence and seed-stability checks (five repli-
+cations for convergence, ten seeds for stability); benchmark definitions, expanded tables, parameter
+grids, and the command-to-table mapping are collected in Appendix G. All runtimes are single-core
+wall-clock measurements on a MacBook Pro with an Apple M3 Pro chip (12 cores, 36 GB RAM),
+macOS 26.3.1, and Python 3.11.14; no GPU was used.
+Table 1 is the evidence contract for the remainder of the section. It separates theorem-level valida-
+tion, operational exact-for-family certification, and operational empirical stress tests. The paper’s
+theorem claims are supported only by Tier I and, where applicable, Tier II rows; Tier III rows are
+reported as scalability evidence about the tractable operational quotient and should not be read as
+theorem validation unless an explicit cross-family or subset certificate is reported for that bench-
+mark.
+7.1 Clock-Aware vs. Operational Probe Families
+Table 2 compares the theorem-level clock-aware quotient Q
+clk
+m,T 
+with the operational deterministic-
+stationary quotient Q
+op
+m,T 
+on tractable clock-aware exact cases. The key point is formal rather than
+numerical: Proposition 4.11 predicts that Q
+op
+m,T 
+is a coarsening of Q
+clk
+m,T 
+, and the small clock-
+aware exact benchmarks quantify that gap directly. In these tractable rows, the reported column
+max |d
+clk 
+− d
+op
+| is exactly the measured cross-family gap δ
+clk 
+entering Theorem 4.12.
+Three points matter. First, the operational family is not uniformly too weak: on GridWorld 3×3
+(including T =3) and GridWorld 5×5 (|S|=25, T =2), it agrees with the theorem object exactly
+(ARI=1.0, identical class counts). Second, the gap is not merely philosophical: the stationary
+witness benchmark shows that Q
+op
+m,T 
+can merge histories that Q
+clk
+m,T 
+must keep separate, and the
+reported pseudometric gap makes that mismatch quantitative. Third, the measured gap δ
+clk 
+grows
+with horizon on Tiger (from 0.49 at T =2 to 3.50 at T =10) yet never changes the observation-
+value decision, confirming that the operational coarsening is conservative in practice even when the
+pseudometric gap is large. By Theorem 4.12, that same measured gap is a value-transfer certificate
+13
+
+Table 1: Evidence tiers used in the experiments section. This is the claim-to-evidence contract for
+the empirical narrative.
+Tier Representative results What the tier supports Certificate type
+Tier I: theorem-
+aligned exact
+Tables 2, 3, 4 Theorem-level statements
+about Q
+clk
+m,T 
+on the stated
+bounded exact cases, including
+measured cross-family transfer
+on tractable exact instances
+Exhaustive clock-aware
+enumeration on the stated
+finite benchmark and
+horizon
+Tier II: opera-
+tional exact-for-
+family
+Table 5 Exact statements about the op-
+erational family Q
+op
+m,T 
+and
+controller-subset certification
+within that family
+Full deterministic-
+stationary FSC tensor
+together with reported δ
+S
+certificate
+Tier III: opera-
+tional empirical
+scaling
+Tables 6, 13, 10, 11 Compression, stability, and
+runtime evidence for the
+tractable operational quotient
+Q
+op
+m,T 
+; not theorem validation
+for Q
+clk
+m,T 
+unless an explicit
+bridge is reported
+Sampling confidence in-
+tervals, ARI checks, run-
+time reporting, and ex-
+plicit disclosure when no
+theorem-level certificate is
+available
+Table 2: Exact comparison between the theorem-level clock-aware quotient and the operational
+deterministic-stationary quotient. The stationary witness row is the didactic separation guaranteed
+by Proposition 4.10. The column max |d
+clk
+−d
+op
+| reports the largest absolute pairwise W
+1 
+difference
+(unnormalized); values exceeding 1 arise because the sequence-level metric sums contributions over
+T time steps.
+Benchmark T |Q
+op
+| |Q
+clk
+| ARI max
+h,h
+′ 
+|d
+clk 
+− d
+op
+| Obs. value changed?
+Tiger 2 4 4 1.000 0.490 No
+Tiger 4 11 16 0.961 1.315 No
+Tiger 6 22 64 0.953 2.077 No
+Tiger 8 37 256 0.956 2.795 No
+Tiger 10 56 1024 0.959 3.499 No
+GridWorld 3x3 2 6 6 1.000 0.347 No
+GridWorld 3x3 3 22 22 1.000 0.549 No
+GridWorld 5x5 2 6 6 1.000 0.355 No
+Stationary witness 3 9 10 0.957 1.000 No
+on these tractable exact cases: an operational ε-quotient is also a valid (ε + δ
+clk
+)-quotient for the
+clock-aware family.
+Multi-node probes (m=2). Moving beyond open-loop (m=1) controllers, we enumerate all 1,296
+deterministic clock-aware FSCs with m=2 nodes for Tiger at T =2 (Definition 2.2, Section 2), com-
+pared to 147 deterministic stationary m≤2 FSCs. Despite the ≈9× richer clock-aware family, both
+produce identical probe-exact partitions (4 classes, ARI=1.0, max |d
+clk 
+− d
+op
+|=0). This indicates
+that for Tiger at short horizons, the stationary family already saturates the discriminative power of
+the full clock-aware family—consistent with the intuition that Tiger’s symmetric belief dynamics
+limit the additional resolution that stage-dependent parameters can provide.
+7.2 Decision Sufficiency for Bounded Planning
+The central theorem-level claim is not exact preservation for arbitrary rewards, but exact preserva-
+tion for objectives in G
+obs 
+measurable on the joint observation-action trajectory. Table 3 verifies that
+claim on the clock-aware exact cases—Tiger (horizons up to T =10), GridWorld 3×3 (T ≤3), and
+GridWorld 5×5 (T =2, |S|=25)—using observation-only and action-observation objectives. In ev-
+ery row, the quotient-selected policy matches the original-model optimum in value, as Theorem 4.6
+predicts.
+14
+
+Table 3: Exact preservation of bounded observation-action objectives under the clock-aware quotient
+Q
+clk
+m,T 
+.
+Benchmark Obj. T Hist. Cls. t
+orig 
+t
+Q
+clk 
+Policy V
+orig 
+V
+Q
+clk 
+Regret
+Tiger Obs score 2 7 4 0.000 0.000 L L 1.000 1.000 0.000
+Tiger Action+obs score 2 7 4 0.000 0.000 OL OL 1.000 1.000 0.000
+Tiger Obs score 4 31 16 0.001 0.003 L L L L 2.000 2.000 0.000
+Tiger Action+obs score 4 31 16 0.001 0.003 OL OL OL OL 2.000 2.000 0.000
+Tiger Obs score 6 127 64 0.008 0.132 L L L L L L 3.000 3.000 0.000
+Tiger Action+obs score 6 127 64 0.009 0.139 OL OL OL OL OL OL 3.000 3.000 0.000
+Tiger Obs score 8 511 256 0.104 9.993 L L L L L OL L L 4.000 4.000 0.000
+Tiger Action+obs score 8 511 256 0.100 10.023 OL OL OL OL OL OL OL OL 4.000 4.000 0.000
+Tiger Obs score 10 2047 1024 1.132 1200.886 L L L L L L L L L L 5.000 5.000 0.000
+Tiger Action+obs score 10 2047 1024 1.099 1194.791 OL OL OL OL OL OL OL OL
+OL OL
+5.000 5.000 0.000
+GridWorld 3x3 Obs score 2 21 6 0.001 0.000 D D 1.120 1.120 0.000
+GridWorld 3x3 Action+obs score 2 21 6 0.000 0.000 U U 0.968 0.968 0.000
+GridWorld 3x3 Obs score 3 85 22 0.006 0.008 D D R 1.787 1.787 0.000
+GridWorld 3x3 Action+obs score 3 85 22 0.006 0.008 L U U 1.562 1.562 0.000
+GridWorld 5x5 Obs score 2 21 6 0.000 0.000 D D 1.072 1.072 0.000
+GridWorld 5x5 Action+obs score 2 21 6 0.000 0.000 U U 0.805 0.805 0.000
+7.3 Latent-State Planning on Exact Clock-Aware Quotients
+The approximate-value story remains relevant for latent-state rewards that are not measurable with
+respect to the observation-action trajectory. Table 4 therefore reports the clock-aware exact m=1
+planning study for Tiger’s standard reward and a goal-reward GridWorld. These rows use the theo-
+rem object Q
+clk
+m,T 
+, but only the approximate latent-state narrative applies.
+Table 4: Latent-state planning impact on clock-aware exact cases. Values are reported on the original
+model; regret is relative to the original-model optimum.
+Benchmark Reward T Hist. Cls. t
+orig 
+t
+Q
+clk 
+Policy V
+orig 
+V
+Q
+clk
+→M 
+Regret
+Tiger Tiger reward 2 7 4 0.000 0.000 L L -2.000 -2.000 0.000
+Tiger Tiger reward 4 31 16 0.000 0.009 L L L L -4.000 -4.000 0.000
+Tiger Tiger reward 6 127 64 0.005 0.386 L L L L L L -6.000 -6.000 0.000
+Tiger Tiger reward 8 511 256 0.061 19.515 L L L L L L L L -8.000 -8.000 0.000
+Tiger Tiger reward 10 2047 1024 0.663 1549.370 L L L L L L L L L L -10.000 -10.000 0.000
+GridWorld 3x3 Goal reward 2 21 6 0.000 0.001 D U 0.311 0.311 0.000
+GridWorld 3x3 Goal reward 3 85 22 0.000 0.023 D R U 0.671 0.671 0.000
+7.4 Operational Controller Subsets and A Posteriori Certification
+Table 5 reports partition agreement and the a posteriori probe-envelope certificate δ
+S 
+= ∥d − d
+S 
+∥
+∞
+for greedy controller-subset selection (Algorithm 2) on the operational deterministic-stationary
+m=2 benchmarks. Because δ
+S 
+is computed from the full deterministic-stationary FSC tensor, this
+certification is available only on the operational exact-for-family benchmarks in this subsection. On
+Tiger (147 FSCs), k=5 yields δ
+S 
+=0 and operational exact-partition recovery for all tested ε. On
+GridWorld 3×3 (6,405 FSCs), k=5 likewise yields δ
+S 
+=0; in fact k=3 already closes the probe gap
+to numerical precision. As a descriptive spectral summary, the GridWorld 99% effective rank (num-
+ber of singular values capturing 99% of total variance) is 5, so less than 0.1% of FSCs capture 99%
+of distinguishing variance. Reporting δ
+S 
+sharpens the empirical story: for example, on GridWorld
+at ε=0.3, k=1 already gives a high ARI, but its nonzero probe gap explains why the subset is not
+yet operationally certified by Theorem 6.2.
+7.5 Larger-Scale and Sensitivity Results
+Operational exact-for-family computation (|S| ≤ 36). On the 5×5 GridWorld (|S|=25, T =3),
+22 operational exact classes reduce to 5 at ε=0.6 (94% compression). Random POMDPs (|S|=20,
+T =3) show 22 operational exact classes reducing to 4 at ε ≥ 0.1. Scaling from |S|=9 to |S|=36 in-
+creases runtime from 0.03 s to 0.07 s (mildly growing over the tested range 9 ≤ |S| ≤ 36, where FSC
+enumeration dominates; the per-entry O(|S|
+2
+) belief propagation cost will dominate at larger |S|).
+Operational sampling-based case studies up to |S|=100. Using sampling-based W
+1 
+estimation
+(500 trajectories per history-policy pair), we study the operational quotient Q
+op
+m,T 
+on POMDPs with
+15
+
+Table 5: Operational partition recovery and probe-envelope certification on the deterministic-
+stationary m=2 benchmarks. Here δ
+S 
+:= ∥d − d
+S 
+∥
+∞ 
+is an a posteriori certificate computed from
+the full deterministic-stationary FSC tensor.
+Benchmark ε k δ
+S 
+Op. exact classes Approx. classes ARI
+Tiger (T =4) 0.0 1 0.980 16 11 0.961
+Tiger (T =4) 0.0 3 0.245 16 15 0.994
+Tiger (T =4) 0.0 5 0.000 16 16 1.000
+GridWorld 3×3 (T =2) 0.3 1 0.233 6 4 0.981
+GridWorld 3×3 (T =2) 0.3 3 0.000 6 6 1.000
+GridWorld 3×3 (T =2) 0.3 5 0.000 6 6 1.000
+|S| up to 100 (Table 6). On the 10×10 GridWorld (|S|=100), the quotient produces 6 operational
+exact classes at ε=0, compressing to 4 at ε=0.25 and 3 at ε ≥ 0.45—the same qualitative pattern
+as smaller grids, with cache construction in 0.30 s. Random structured POMDPs with |S|=100 col-
+lapse rapidly to 3 classes at ε ≥ 0.1. Convergence analysis on GridWorld 3×3 (where operational
+exact-for-family computation is feasible) confirms that 500 trajectories achieve mean ARI=0.998
+(min 0.97, 5 replications) versus the operational exact partition; even 50 trajectories yield mean
+ARI=0.99. Furthermore, partition class counts are perfectly stable across 10 independent random
+seeds at 500 trajectories (std=0 at all ε), indicating that the sampling noise is well below the clus-
+tering threshold. Bootstrap confidence intervals (1,000 resamples) on the maximum pairwise W
+1
+distance confirm tight estimation: CI widths are ≤0.10 for all benchmarks at 500 trajectories (Ta-
+ble 6), well below the coarsest ε=0.45 threshold that drives the clustering. These medium-scale
+results belong to the paper’s operational case-study tier rather than the appendix-only archival stress
+tier: all rows use deterministic-stationary m=1 probes, horizon T =2, and the stated 500-trajectory /
+1,000-bootstrap protocol. They should be read as evidence about the tractable coarsening Q
+op
+m,T 
+and
+its approximation behaviour, not as direct validation of the clock-aware theorem object Q
+clk
+m,T 
+.
+Table 6: Operational quotient class counts (m=1, T =2, sampling-based, 500 trajectories). The
+95% CI column reports the bootstrap confidence interval on max
+h,h
+′ 
+W
+1 
+(1,000 resamples). Total
+histories are 
+P
+T
+d=0 
+|O|
+d
+: 21 for |O|=4 benchmarks, 13 for |O|=3 (RockSample).
+Benchmark |S| ε=0 ε=0.1 ε=0.25 ε=0.45 Cache (s) 95% CI on max W
+1
+GridWorld 8×8 64 6 6 4 3 0.28 [0.32, 0.41]
+GridWorld 10×10 100 6 6 4 3 0.30 [0.33, 0.42]
+RockSample(4, 4) 257 5 5 4 3 0.48 [0.35, 0.47]
+Random |S|=50 50 6 3 3 3 0.22 [0.02, 0.11]
+Random |S|=100 100 6 3 3 3 0.35 [0.02, 0.11]
+RockSample(4, 4): a semi-realistic benchmark. To move beyond grid navigation, we evaluate
+on the RockSample(4, 4) POMDP (|S|=257, 9 actions, 3 observations), a standard planning bench-
+mark where an agent must navigate a 4×4 grid, check rock quality via noisy distance-dependent
+sensors, and sample good rocks for reward. At m=1 and T =2, the quotient produces 5 probe-exact
+classes at ε=0, compressing to 4 at ε=0.25 and 3 at ε ≥ 0.45 (Table 6). The same monotonic
+compression pattern holds as on smaller benchmarks, confirming that the framework applies to
+structured domains beyond toy grids. Cache construction completes in 0.48 s, consistent with the
+O(|S|
+2
+) scaling.
+Appendix-only archival stress tracks. Appendix G.3 records the optional long-horizon, large-
+state, and higher-memory operational stress tests. We keep those rows out of the core validation
+narrative because they are computationally heavier, rely on heuristic calibrated subsets or sampling
+at the largest scales, and are not required to verify the theorem-aligned claims in the main paper.
+For inspection without rerunning the heaviest jobs, the repository includes a precomputed Tier III
+package under artifacts/tier3/ together with verify tier3 artifacts.py
+; the intent is that
+reviewers can audit the reported rows without treating multi-hour reruns as part of the paper’s default
+verification target.
+16
+
+Data-processing monotonicity validation. We experimentally validate Theorem 5.3 by coarsen-
+ing GridWorld observations from 4 (NW/NE/SW/SE) to 2 (North/South), merging NW+NE and
+SW+SE. On 3×3: the original max D
+W
+1,2 
+= 0.343 reduces to 0.167 after coarsening; on 5×5:
+0.354 reduces to 0.175. The deterministic merging has Lipschitz constant L
+C 
+=1, and monotonicity
+D
+W 
+(coarsened) ≤ L
+C 
+· D
+W 
+(original) holds at all 13 tested ε values for both grids, confirming
+Theorem 5.3. This 4 → 2 merging is a special case of δ
+O 
+-coarsening (Definition 5.4) with δ
+O 
+= 0.5
+under the geometric observation metric, confirming Proposition 5.5(a).
+Sensitivity and additional benchmarks. Effective dimension (d
+eff 
+= exp(H(b)), where H(b) is
+the Shannon entropy of the belief) is substantially smaller than |S| in structured benchmarks, yield-
+ing 1.8×–3.0× tighter worst-case bounds (though the canonical Prop A.1 bound remains vacuous at
+moderate ε, reaching 17× the empirical error at ε=0.5; see Table 16); observation noise sensitivity
+is detailed in Appendix G. Two additional benchmarks—Hallway (1D corridor, |S| ≤ 20) and Net-
+work Monitoring (factored binary-failure nodes, |S|=2
+n
+)—confirm the same monotonicity patterns
+with compression ratios comparable to Tiger and GridWorld.
+Downstream planning with real rewards. We test whether quotient compression preserves plan-
+ning quality by exhaustive policy search using the actual POMDP reward function (via V 
+π
+M 
+and V 
+π
+¯
+M
+from Theorem 3.6). On Tiger (m ∈ {1, 2}, up to 147 FSCs) and a goal-reward GridWorld (3×3,
+|S|=9, m=1, 5 FSCs), we select the best policy on the quotient and evaluate it on the original.
+GridWorld at T =3 compresses 85 histories to 4 classes (95% reduction at ε=1.0) with zero value
+gap: the quotient-selected policy is optimal on the original in all 30 configurations tested. In the
+single case where a different policy is selected (ε=0.25, T =3), it achieves the same value, illustrat-
+ing that bounded-agent indistinguishability merges histories without discarding decision-relevant
+information.
+W
+1 
+vs. TV: metric structure matters. To demonstrate that the Wasserstein pseudometric lever-
+ages observation-space structure, we compare W
+1 
+(with the geometric ground metric) against total
+variation (the discrete 0/1 metric) on GridWorld 5×5 at m=1, T =2. At ε=0 both metrics yield
+6 equivalence classes, as expected. At ε=0.3, W
+1 
+produces 4 classes while TV still yields 6: the
+Wasserstein metric recognizes that adjacent quadrant observations are spatially close, merging his-
+tories that TV treats as maximally separated. This confirms the practical benefit of structured ob-
+servation metrics motivated in Section 3: when observations carry geometric meaning, W
+1 
+achieves
+strictly more compression at the same tolerance. Appendix Table 18 reports the broader small-
+benchmark baseline sweep against truncation, random partitions, belief-distance clustering, and a
+bisimulation baseline. We keep that fuller comparison in the appendix because it is useful for posi-
+tioning, but not part of the theorem-facing evidence chain in the main paper.
+Quotient-accelerated planning. We test whether the materialized quotient POMDP can accel-
+erate downstream planning by comparing point-based value iteration [PBVI; 40] on the original
+and quotient models (Table 7). On all benchmarks, the quotient preserves the optimal value with
+zero or near-zero value gap. RockSample(4, 4) (|S|=257) achieves the most dramatic compression,
+reducing from 257 states to 3–5 quotient states.
+Table 7: PBVI planning on original vs. quotient POMDPs (m=1, T =3, ε=0.5). Speedup is mea-
+sured as original PBVI time divided by total quotient pipeline time (partition + build + quotient
+PBVI).
+Benchmark |S| Quotient |S| PBVI orig (s) PBVI quot (s) Speedup Value gap
+Tiger 2 3 0.001 0.001 ∼ 1× 0.00
+GridWorld 3×3 9 6 0.003 0.002 1.9× 0.00
+GridWorld 5×5 25 5 0.008 0.003 2.4× 0.00
+Net. Monitor (n=4) 16 4 0.005 0.002 2.1× 0.00
+RockSample(4, 4) 257 3 0.092 0.004 15× 0.00
+17
+
+8 Discussion and Conclusion
+Limitations. Four limitations are explicit. First, the observation-Lipschitz value bound (Theo-
+rem 3.6) is the right fallback for latent-state objectives, but it can be loose—the bound achieves a
+50% tightness ratio on an exact construction (inspection-choice POMDP) and is within 4× on Tiger
+(Table 16), confirming the L
+R 
+·T ·ε form is structurally correct. For observation-measurable rewards,
+the exact quotient preserves value perfectly (Theorem 4.6). For latent-state rewards with large L
+R
+(e.g. Tiger’s standard L
+R
+=110), the bound is explicitly vacuous but structurally correct in T and
+ε; GridWorld’s moderate L
+R 
+≈ 2 yields an informative bound (Table 16, Panels B–C). Tighter
+bounds likely require exploiting belief concentration or reward structure. Second, the distinguisha-
+bility lower bound remains open; Appendix F records this as an unresolved complexity question
+rather than a theorem claim. Third, worst-case scaling at larger m remains challenging; the |O|
+T
+bottleneck from larger observation alphabets is only partially addressable through δ
+O 
+-coarsening
+(Proposition 5.5). Fourth, the framework assumes a known generative model (T, Z, R); the grace-
+ful degradation result (|D
+W 
+( 
+ˆ
+M ) − D
+W 
+(M )| ≤ 4T δ for per-entry error δ) provides robustness but
+formal sample-complexity guarantees for the full pipeline remain open. Computationally, the W
+1
+linear programs dominate runtime: on the m=1 benchmarks, the distance cache accounts for >99%
+of wall-clock time (Appendix, Table 24), confirming that LP solves are the bottleneck for scaling to
+larger state spaces.
+The operational story is deliberately weaker than the theorem and the paper’s formal claims stop at
+the certified part of it. Deterministic stationary probes are enumerable, admit subset certificates, and
+scale through layering and sampling. Proposition 4.11 and Theorem 4.12 make their relation to the
+theorem object quantitative on tractable exact cases: Q
+op
+m,T 
+is a tractable coarsening of Q
+clk
+m,T 
+, and
+the measured gap δ
+clk 
+certifies the extra additive value-transfer penalty. That is the only theorem-
+facing use we make of the operational pipeline. Where δ
+clk 
+or δ
+S 
+is reported, the corresponding rows
+inherit a formal guarantee for the theorem-level family or for the stated operational family. Where
+no such measurement is available, the larger tables are outside the paper’s central claim set and are
+included only as exploratory diagnostics of Q
+op
+m,T 
+itself: compression patterns, runtime, stability
+under sampling, and the practical cost of richer probe families. The role of Q
+clk
+m,T 
+is therefore not to
+be the scalable algorithmic object on every benchmark, but to serve as the canonical gold standard for
+the bounded-observer question itself. It pins down exactly what is preserved, proves uniqueness and
+minimality for that target, and supplies the reference object against which tractable coarsenings such
+as Q
+op
+m,T 
+can be calibrated. Without that theorem object, the operational pipeline would be a heuristic
+compression procedure with no principled answer to what it is approximating. A practical reading
+of the clock-aware/stationary gap is now possible. We expect the gap to stay small on structured
+short-horizon problems when the same bounded controller state need not implement qualitatively
+different stage-dependent behaviours; that is exactly what the small exact benchmarks suggest. We
+expect it to matter when stage indexing itself carries strategic content, as in Proposition 4.10, or
+when revisiting the same controller state should trigger different actions at different times. Typical
+examples are finite-horizon countdown tasks, staged sensing-then-commit problems, or phase-based
+controllers whose intended behaviour changes near a deadline even when the internal memory node
+is revisited. For new domains, an engineering workflow is to start from the smallest (m, T ) that
+can express the policy class of interest, enlarge m or T only until partition statistics or downstream
+value stabilise, and, whenever a tractable exact instance is available, use the measured δ
+clk 
+or δ
+S
+certificate as the stopping criterion rather than raw size alone. This workflow guidance is heuristic
+rather than theorem-level: without those explicit certificates, the larger operational tables remain
+exploratory evidence about Q
+op
+m,T 
+only. A central next step is now narrower: not to define the
+theory-to-operation gap, but to predict or upper-bound δ
+clk 
+a priori without explicitly computing
+the clock-aware family, and to combine that with controller-subset or layering certificates at larger
+scales.
+Initial-belief dependence. The quotient partition depends on the initial belief b
+0 
+through the belief
+posteriors b
+h 
+that determine conditional observation laws. Under a different initial belief b
+′
+0
+, the
+equivalence classes may change: histories indistinguishable under b
+0 
+could become distinguishable
+under b
+′
+0 
+if the posteriors shift enough to alter observation-law ordering. We validate experimentally
+that the partition is stable under moderate perturbations of b
+0 
+(see supplementary experiments),
+consistent with the continuity of b
+h 
+in b
+0
+.
+18
+
+Future directions. These limitations point to a clear research program: closing the gap between
+worst-case bounds and empirical behavior. The operational exact-for-family benchmark results par-
+tially close this gap operationally: on Tiger and GridWorld 3×3, greedy-selected subsets achieve
+δ
+S 
+=0, so Theorem 6.2 applies directly. What remains open is predicting or bounding small δ
+S
+without constructing the full deterministic-stationary FSC tensor, using cheaper surrogates such as
+submodular coverage, anchor rank, or Hankel rank, with effective-rank summaries treated only as
+possible descriptive surrogates rather than the target quantity itself.
+Conjecture 8.1 (Operational subset rank and predictive complexity). Let
+r
+env
+(M, m, T, δ) := min
+n
+|S| : S ⊆ Π
+det
+m,T 
+, ∥d − d
+S 
+∥
+∞ 
+≤ δ
+o
+be the minimum controller-subset size achieving probe-envelope error at most δ. For POMDPs
+with low intrinsic predictive complexity, r
+env
+(M, m, T, δ) is polynomially controlled by open-loop
+predictive structure, such as the Hankel rank r
+H 
+(M, T ), together with (m, |A|, δ
+−1
+).
+Evidence. On Tiger and GridWorld 3×3, greedy selection attains r
+env
+(M, m, T, 0) ≤ 5 on the
+operational exact-for-family m=2 benchmarks (Table 5). On GridWorld 3×3, the open-loop Hankel
+rank computed from the observation kernels is 3, consistent with a small gap between predictive
+complexity and operational subset size. Anchor rank remains a stricter structural sufficient notion:
+any δ-anchor family of size r implies r
+env
+(M, m, T, δ) ≤ r, but the present experiments do not
+certify anchor-family membership.
+Toward tighter latent-state bounds. The observation-Lipschitz value bound (Theorem 3.6) with
+the reward-range upper bound on L
+R 
+is intentionally conservative for latent-state objectives, and the
+exact sufficiency guarantee (Theorem 4.6) applies only to agent-accessible objectives in G
+obs
+. Four
+avenues could tighten the latent-state story without abandoning the bounded-agent perspective. First,
+reward-aware probe families—enriching the probe class with controllers whose action-selection ex-
+plicitly depends on the reward-relevant partition of observations—could reduce the effective L
+R
+by aligning the pseudometric with reward-relevant distinctions rather than observation-level ones.
+Second, a hybrid exact/approximate decomposition could split the reward into an observation-
+measurable component (handled exactly by Theorem 4.6) and a latent residual (bounded by the Lip-
+schitz term), yielding a strictly tighter composite bound whenever the observation-measurable com-
+ponent is nonzero. Third, belief concentration results that exploit specific POMDP structure (e.g.,
+posterior convergence under informative observations) could sharpen the per-stage observation-
+Lipschitz constant beyond the worst-case L
+R
+. Fourth, dual-side bounding via retention capacity:
+the current bound takes L
+R 
+as the worst-case reward sensitivity over all policies in the probe fam-
+ily, but an agent with finite retention ρ cannot sustain the full policy space and therefore cannot
+exploit the fine distinctions that drive L
+R 
+to its worst case. Restricting the sup in the Lipschitz con-
+stant to the sustainable policy subset could yield an effective L
+eff
+R 
+(ρ) < L
+R
+, potentially making the
+bound non-vacuous in regimes where the full-family bound is not. This direction is developed in
+companion work on sustainable quotients.
+Three paths extend this model-based framework toward settings with unknown dynamics. First,
+when a model 
+ˆ
+M is learned from data with per-entry errors δ
+T 
+, δ
+Z 
+≤ δ, a telescoping argument
+yields |D
+W
+m,T 
+( 
+ˆ
+M ) − D
+W
+m,T 
+(M )| ≤ 4T δ, so the quotient degrades gracefully under model estima-
+tion error. Second, the sampling-based distance cache (Algorithm 1) already operates on trajectories
+rather than explicit transition matrices; in principle, these trajectories could come from a real envi-
+ronment or simulator rather than a known model, yielding a model-free variant at the cost of sample
+complexity. Third, the canonical quotient suggests a representation-learning objective: an encoder
+that maps observation histories into a space preserving the bounded-interaction pseudometric would
+recover the quotient’s equivalence classes, connecting this framework to deep bisimulation methods.
+Further natural extensions include infinite-horizon discounted POMDPs and PAC-Bayes bounds for
+bounded agents.
+More broadly, this work offers a principled vocabulary for reasoning about when two environments
+are the same from a bounded agent’s perspective. The canonical quotient gives the theory object;
+the operational coarsening shows how much of that object survives contact with tractability.
+Dual-side bounding and retention capacity. The quotient developed here bounds from the world
+side: it reduces the state space to what a (m, T )-bounded agent can distinguish. A symmetric reduc-
+tion applies from the policy side. An agent with finite retention—modelled by a learning-forgetting
+19
+
+ratio ρ = λ
++
+/λ
+−
+, where λ
++ 
+is the rate of acquiring new distinctions and λ
+− 
+the rate of losing
+them—cannot sustain all policies available to an (m, T )-agent with perfect memory; the effective
+policy space is a ρ-dependent subset. The resulting sustainable quotient Q
+m,T,ρ 
+is the canonical ab-
+straction for an agent bounded on both sides, with the static quotient Q
+m,T 
+recovered as the ρ → ∞
+limit. This extension, including a dynamic Myhill–Nerode theorem, the birth-death dynamics of
+quotient evolution under learning and forgetting, and applications to multi-agent coordination under
+communication constraints, is developed in companion work.
+Broader impact. This work is a foundational theoretical contribution to POMDP abstraction and
+does not introduce new algorithms deployed in safety-critical systems. The framework could im-
+prove the efficiency of planning under partial observability in robotics, autonomous systems, and
+resource-constrained agents, where principled abstraction reduces computational cost while provid-
+ing formal guarantees on information loss. As with any model-compression technique, there is a
+dual-use potential: abstraction that simplifies planning for beneficial agents could equally simplify
+planning for adversarial ones, though the bounded-agent assumption limits the scope of such con-
+cerns. We foresee no direct negative societal impacts from this work.
+Reproducibility. Code and experiments are available at https://github.com/alch3mistde
+v/finite-pomdp-abstraction. Appendix G records benchmark definitions, parameter grids,
+convergence checks, timing tables, an explicit command-to-table mapping, and a three-tier reproduc-
+tion contract (Table 9). The pinned software stack is the repository’s requirements.txt (numpy,
+scipy, pandas, matplotlib); all timed tables use the serial configuration (--no-parallel) so
+that runtimes are directly comparable across machines, even though the experiment driver can op-
+tionally launch process-level parallel workers for non-timing runs. Tier 1 reruns the theorem tables
+and the operational core tables through Table 6; on the reported hardware, that verification target
+completes in under 3 minutes. Tier 2 adds the long-horizon package (Tables 10 and 11) and takes
+roughly 10 minutes serial from the reported row totals. Tier 3 contains the heaviest operational
+stress rows, including the largest configurations in Table 14, which can require up to 2 hours and are
+reported as optional archival stress tests rather than prerequisites for the theorem claims. For those
+Tier 3 rows, artifact-level inspection through the precomputed package under artifacts/tier3/
+is the intended default verification path; the repository includes CSV transcriptions of the re-
+ported stress-track rows, a runtime/certificate crosswalk, and a lightweight verifier script (python
+artifacts/tier3/verify tier3 artifacts.py
+) that confirms the archived rows match the pa-
+per’s reported values in under one second. All reported runtimes were measured on a MacBook Pro
+with an Apple M3 Pro chip (12 cores, 36 GB RAM) running macOS 26.3.1. On machines with dif-
+ferent CPUs, Tier 1 runtimes should scale roughly with single-core throughput; we expect 1.5×–3×
+variation relative to the M3 Pro baseline on contemporary x86 and ARM hardware. Tier 3 runtimes
+depend more on LP solver performance in SciPy’s HiGHS backend and may show wider variation.
+References
+[1] Abel, D., Hershkowitz, D. E., and Littman, M. L. (2016). Near optimal behavior via approxi-
+mate state abstraction. In ICML, pp. 2915–2923.
+[2] Abel, D. (2022). A Theory of Abstraction in Reinforcement Learning. PhD thesis, Brown Uni-
+versity.
+[3] Amato, C., Bernstein, D. S., and Zilberstein, S. (2010). Optimizing fixed-size stochastic con-
+trollers for POMDPs and decentralized POMDPs. Autonomous Agents and Multi-Agent Sys-
+tems, 21(3):293–320.
+[4] Balle, B., Hamilton, W. L., and Pineau, J. (2014). Methods of moments for learning stochastic
+languages. In ICML, pp. 1386–1394.
+[5] Berger, T. (1971). Rate Distortion Theory. Prentice-Hall.
+[6] Blackwell, D. (1953). Equivalent comparisons of experiments. Ann. Math. Stat., 24(2):265–
+272.
+[7] Boots, B., Siddiqi, S. M., and Gordon, G. J. (2011). Closing the learning-planning loop with
+predictive state representations. IJRR, 30(7):954–966.
+20
+
+[8] Calo, A., Anders, C. J., Schulz, S., and M¨uller, K.-R. (2024). Bisimulation metrics are optimal
+transport distances, and can be computed efficiently. In NeurIPS.
+[9] Carr, S., Jansen, N., and Topcu, U. (2023). Simplifying POMDP verification with bisimulation-
+based abstractions. In AAAI, pp. 6162–6170.
+[10] Castro, P. S. (2009). Equivalence Notions and Model Minimization in MDPs. PhD thesis,
+McGill University.
+[11] Castro, P. S. and Precup, D. (2010). Using bisimulation for policy transfer in MDPs. In AAAI,
+pp. 1065–1070.
+[12] Castro, P. S. (2020). Scalable methods for computing state similarity in deterministic MDPs.
+In AAAI, pp. 10069–10076.
+[13] Crutchfield, J. P. and Young, K. (1989). Inferring statistical complexity. Phys. Rev. Lett.,
+63(2):105–108.
+[14] Dean, T. and Givan, R. (1997). Model minimization in Markov decision processes. In AAAI,
+pp. 106–111.
+[15] Desharnais, J., Gupta, V., Jagadeesan, R., and Panangaden, P. (2004). Metrics for labelled
+Markov processes. TCS, 318(3):323–354.
+[16] Even-Dar, E., Kakade, S. M., and Mansour, Y. (2007). The value of observation for monitoring
+dynamic systems. In IJCAI, pp. 2474–2479.
+[17] Ferns, N., Panangaden, P., and Precup, D. (2004). Metrics for finite Markov decision processes.
+In UAI, pp. 162–169.
+[18] Ferns, N., Panangaden, P., and Precup, D. (2011). Bisimulation metrics for continuous Markov
+decision processes. SIAM J. Comput., 40(6):1662–1714.
+[19] Ferns, N., Castro, P. S., Precup, D., and Panangaden, P. (2012). Methods for computing state
+similarity in MDPs. In UAI, pp. 174–183.
+[20] Gelada, C., Kumar, S., Buckman, J., Nachum, O., and Bellemare, M. G. (2019). DeepMDP:
+Learning continuous latent space models. In ICML, pp. 2170–2179.
+[21] Genewein, T., Leibfried, F., Grau-Moya, J., and Braun, D. A. (2015). Bounded rationality,
+abstraction, and hierarchical decision-making. Frontiers in Robotics and AI, 2:27.
+[22] Hansen, E. A. (1998). Solving POMDPs by searching in policy space. In UAI, pp. 211–219.
+[23] Hopcroft, J. E. and Ullman, J. D. (1979). Introduction to Automata Theory, Languages, and
+Computation. Addison-Wesley.
+[24] Hsu, D., Kakade, S. M., and Zhang, T. (2012). A spectral algorithm for learning hidden Markov
+models. J. Comput. Syst. Sci., 78(5):1460–1480.
+[25] Jaeger, H. (2000). Observable operator models for discrete stochastic time series. Neural Com-
+putation, 12(6):1371–1398.
+[26] Kaelbling, L. P., Littman, M. L., and Cassandra, A. R. (1998). Planning and acting in partially
+observable stochastic domains. Artif. Intell., 101(1–2):99–134.
+[27] Kemertas, M. and Aumentado-Armstrong, T. (2022). Towards robust bisimulation metric
+learning. In NeurIPS.
+[28] Larsen, K. G. and Skou, A. (1991). Bisimulation through probabilistic testing. Inf. Comput.,
+94(1):1–28.
+[29] Li, L., Walsh, T. J., and Littman, M. L. (2006). Towards a unified theory of state abstraction
+for MDPs. In AI&M, pp. 531–539.
+21
+
+[30] Littman, M. L., Sutton, R. S., and Singh, S. (2001). Predictive representations of state. In
+NeurIPS, pp. 1555–1561.
+[31] Liu, M., Zhu, Z., and Jha, S. (2023). Partially observable RL with B-stability: unified structural
+conditions and efficient algorithms. In NeurIPS.
+[32] Madani, O., Hanks, S., and Condon, A. (2003). On the undecidability of probabilistic planning.
+Artif. Intell., 147(1–2):5–34.
+[33] Massey, J. L. (1990). Causality, feedback and directed information. In ISITA, pp. 303–305.
+[34] Myhill, J. (1957). Finite automata and the representation of events. WADD Tech. Rep., 57–624.
+[35] Nemhauser, G. L., Wolsey, L. A., and Fisher, M. L. (1978). An analysis of approximations for
+maximizing submodular set functions—I. Math. Program., 14(1):265–294.
+[36] Nerode, A. (1958). Linear automaton transformations. Proc. AMS, 9(4):541–544.
+[37] Panangaden, P. (2009). Labelled Markov Processes. Imperial College Press.
+[38] Papadimitriou, C. H. and Tsitsiklis, J. N. (1987). The complexity of Markov decision pro-
+cesses. Math. Oper. Res., 12(3):441–450.
+[39] Paz, A. (1971). Introduction to Probabilistic Automata. Academic Press.
+[40] Pineau, J., Gordon, G., and Thrun, S. (2003). Point-based value iteration: An anytime algo-
+rithm for POMDPs. In IJCAI, pp. 1025–1032.
+[41] Poupart, P. and Boutilier, C. (2003). Bounded finite state controllers. In NeurIPS, pp. 823–830.
+[42] Rutten, J. J. M. M. (2000). Universal coalgebra: A theory of systems. TCS, 249(1):3–80.
+[43] Shalizi, C. R. and Crutchfield, J. P. (2001). Computational mechanics: Pattern and prediction,
+structure and simplicity. J. Stat. Phys., 104(3/4):817–879.
+[44] Shannon, C. E. (1959). Coding theorems for a discrete source with a fidelity criterion. IRE
+Natl. Conv. Rec., 7(4):142–163.
+[45] Sims, C. A. (2003). Implications of rational inattention. J. Monet. Econ., 50(3):665–690.
+[46] Smallwood, R. D. and Sondik, E. J. (1973). The optimal control of partially observable Markov
+processes over a finite horizon. Oper. Res., 21(5):1071–1088.
+[47] Sutton, R. S., Precup, D., and Singh, S. (1999). Between MDPs and semi-MDPs: Temporal
+abstraction in RL. Artif. Intell., 112(1–2):181–211.
+[48] Tatikonda, S. and Mitter, S. K. (2000). Control under communication constraints. In IEEE
+CDC, pp. 269–274.
+[49] Torgersen, E. (1991). Comparison of Statistical Experiments. Cambridge Univ. Press.
+[50] Zhang, A., McAllister, R., Calandra, R., Gal, Y., and Levine, S. (2021). Learning invariant
+representations for RL without reconstruction. In ICLR.
+[51] Tishby, N., Pereira, F. C., and Bialek, W. (1999). The information bottleneck method. In Pro-
+ceedings of the 37th Annual Allerton Conference on Communication, Control, and Computing,
+pp. 368–377.
+[52] Yao, A. C.-C. (1979). Some complexity questions related to distributive computing (prelim-
+inary report). In Proceedings of the 11th Annual ACM Symposium on Theory of Computing
+(STOC), pp. 209–213.
+[53] Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our
+capacity for processing information. Psychological Review, 63(2):81–97.
+22
+
+[54] Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental
+storage capacity. Behavioral and Brain Sciences, 24(1):87–114.
+[55] Fournier, N. and Guillin, A. (2015). On the rate of convergence in Wasserstein distance of the
+empirical measure. Probability Theory and Related Fields, 162(3–4):707–738.
+23
+
+Supplementary Material
+A Full Proofs
+A.1 Proof of Proposition 3.2
+Proof. Non-negativity and symmetry are inherited from W
+1
+. The triangle inequality follows from
+D
+W
+m,T 
+(M, L) = sup
+π
+W
+1
+(P 
+π
+M 
+, P 
+π
+L 
+)
+≤ sup
+π
+
+W
+1
+(P 
+π
+M 
+, P 
+π
+N 
+) + W
+1
+(P 
+π
+N 
+, P 
+π
+L 
+)
+ 
+≤ D
+W
+m,T 
+(M, N ) + D
+W
+m,T 
+(N, L).
+The equivalence D
+W
+m,T 
+(M, N ) = 0 ⇔ P 
+π
+M 
+= P 
+π
+N 
+for all π follows because W
+1
+(P, Q) = 0 ⇔ P =
+Q on finite spaces.
+A.2 Proof of Theorem 3.6 (Value-function error bound)
+Proof. Fix π ∈ Π. The value function decomposes per-step as V 
+π
+M 
+= 
+P
+T −1
+t=0 
+E
+π
+M 
+[ 
+¯
+R(h
+t
+, π)], where
+h
+t 
+∈ O
+t 
+is the random observation history at depth t and 
+¯
+R(h, π) := 
+P
+s 
+b
+h
+(s) 
+P
+a 
+π(a | h) R(s, a).
+By hypothesis, the quotient 
+f
+M is constructed from a partition with pairwise probe-distance at most
+ε. By the observation-Lipschitz condition (Definition 3.4), the per-step expected reward difference
+at any history h satisfies | 
+¯
+R
+M 
+(h, π) − 
+¯
+R
+f
+M 
+(h, π)| ≤ L
+R 
+· W
+1
+(P 
+π
+M 
+(O
+t+1:T 
+| h), P 
+π
+f
+M 
+(O
+t+1:T 
+| h)).
+The quotient model’s conditional suffix law at h is a convex combination of the conditional laws of
+h’s class members, all of which have pairwise distance at most ε under every π. By convexity of
+W
+1
+, the cross-model conditional discrepancy satisfies W
+1
+(P 
+π
+M 
+(O
+t+1:T 
+| h), P 
+π
+f
+M 
+(O
+t+1:T 
+| h)) ≤ ε.
+Summing over T steps yields |V 
+π
+M 
+− V 
+π
+f
+M 
+| ≤ L
+R 
+· T · ε.
+For the canonical quotient Q
+can 
+of Proposition A.1, the partition has pairwise probe-distance at most
+ε, so the bound is |V 
+π
+M 
+− V 
+π
+Q
+can 
+| ≤ L
+R 
+· T · ε.
+A.3 Proof of Proposition 4.2
+Proof. (a) Reflexivity: W
+1
+(P, P ) = 0. Symmetry: W
+1
+(P, Q) = W
+1
+(Q, P ). Transitivity: if
+W
+1
+(P 
+π
+M 
+(· | h), P 
+π
+M 
+(· | h
+′
+)) = 0 and W
+1
+(P 
+π
+M 
+(· | h
+′
+), P 
+π
+M 
+(· | h
+′′
+)) = 0 for all π, then by the
+triangle inequality for W
+1
+, W
+1
+(P 
+π
+M 
+(· | h), P 
+π
+M 
+(· | h
+′′
+)) = 0 for all π.
+(b) Appending observation z to equivalent histories h, h
+′
+: fix π ∈ Π
+m,T 
+and write
+μ
+π
+h 
+(z
+′
+, x) := P 
+π
+M 
+(O
+t+1 
+= z
+′
+, O
+t+2:T 
+= x | h),
+μ
+π
+h
+′ 
+(z
+′
+, x) := P 
+π
+M 
+(O
+t+1 
+= z
+′
+, O
+t+2:T 
+= x | h
+′
+).
+Since h ≡
+m,T 
+h
+′
+, these joint laws on O × O
+T −t−1 
+are identical: μ
+π
+h 
+= μ
+π
+h
+′ 
+. On a finite space,
+this common joint law admits a regular conditional kernel K
+π 
+(x | z
+′
+) for the suffix given the next
+observation, with any zero-mass z
+′ 
+handled by an arbitrary common choice (the choice is immaterial:
+zero-mass observations contribute zero weight to expectations and Wasserstein computations, so the
+conclusion is convention-independent). Therefore
+P 
+π
+M 
+(O
+t+2:T 
+= x | h · z) = K
+π 
+(x | z) = P 
+π
+M 
+(O
+t+2:T 
+= x | h
+′ 
+· z)
+for all suffixes x. Since π was arbitrary, h · z ≡
+m,T 
+h
+′ 
+· z.
+(c) Finiteness: O and T are finite, so the number of histories 
+P
+T
+t=0 
+|O|
+t 
+is finite.
+A.4 Proof of Theorem 4.4 (Myhill–Nerode)
+Proof. (i) Well-definedness. Under ε = 0, the observation law P 
+π
+M 
+(O
+t+1:T 
+| h) is identical for
+all h ∈ [h] and all π. Constant-action FSCs (always play action a) are in Π
+m,T 
+for any m ≥ 1,
+so equivalence under all policies implies per-action agreement of one-step observation probabil-
+ities. For any h, h
+′ 
+∈ [h], action a, and observation z: 
+P
+s
+′ 
+Z(s
+′
+, a, z) 
+P
+s 
+P (s, a, s
+′
+)b
+h
+(s) =
+24
+
+P
+s
+′ 
+Z(s
+′
+, a, z) 
+P
+s 
+P (s, a, s
+′
+)b
+h
+′ 
+(s), since both equal P 
+π
+M 
+(O
+t+1 
+= z | h, a) under the constant-a
+policy. Any convex combination 
+¯
+b
+[h] 
+therefore yields the same 
+¯
+P ([h], a, [h · z]), as the linear map
+b 7 → 
+¯
+P takes a common value. Proposition 4.2(b) then ensures successor classes are well-defined.
+(ii) Soundness. By induction on t. Base: P 
+π
+M 
+(ϵ) = P 
+π
+Q
+(ϵ) = 1. Step: P 
+π
+M 
+(o
+1
+, . . . , o
+t+1
+) =
+P 
+π
+M 
+(o
+1
+, . . . , o
+t
+) · P 
+π
+M 
+(o
+t+1 
+| h
+t
+, a
+t
+). By well-definedness, P 
+π
+M 
+(o
+t+1 
+| h
+t
+, a
+t
+) = 
+¯
+P ([h
+t
+], a
+t
+, [h
+t 
+·
+o
+t+1
+]). The FSC state depends on the observation sequence identically in both systems, so the
+induction extends.
+(iii) Universality. Let ≡
+N
+m,T 
+be the probe-exact bounded-agent equivalence on histories of N and
+write [h]
+N 
+for its classes. Let Q = Q
+m,T 
+(M ) and write [h]
+M 
+for the quotient classes of M . Since
+P 
+π
+N 
+(O
+T 
+) = P 
+π
+M 
+(O
+T 
+) for every π, all cylinder probabilities P 
+π
+N 
+(hx) and P 
+π
+M 
+(hx) agree, hence on
+the finite history space their conditional future laws P 
+π
+N 
+(O
+t+1:T 
+| h) and P 
+π
+M 
+(O
+t+1:T 
+| h) agree as
+well (with the same arbitrary convention on zero-probability histories). Define
+ϕ([h]
+N 
+) := [h]
+M 
+.
+This is well-defined: if [h]
+N 
+= [h
+′
+]
+N 
+, then by definition of ≡
+N
+m,T 
+the conditional future laws from
+h and h
+′ 
+coincide in N , hence also in M , so h ≡
+m,T 
+h
+′ 
+and therefore [h]
+M 
+= [h
+′
+]
+M 
+. Surjectivity is
+immediate because every class [h]
+M 
+has the preimage [h]
+N 
+. We now verify the morphism axioms
+explicitly.
+• (M1). ϕ([ϵ]
+N 
+) = [ϵ]
+M 
+by definition.
+• (M2). For any class C = [h]
+N 
+and policy π,
+P 
+π
+N 
+(O
+t+1:T 
+| C) = P 
+π
+N 
+(O
+t+1:T 
+| h) = P 
+π
+M 
+(O
+t+1:T 
+| h)
+= P 
+π
+Q
+(O
+t+1:T 
+| [h]
+M 
+) = P 
+π
+Q
+(O
+t+1:T 
+| ϕ(C)),
+where the first equality uses that C is an ≡
+N
+m,T 
+-class, the middle equality is the conditional-law
+transfer above, and the fourth equality is soundness of Q.
+• (M3). By Proposition 4.2(b), right-appending observations respects both equivalence relations,
+so for any class C = [h]
+N 
+,
+ϕ(δ
+N 
+(C, a, z)) = ϕ([h · z]
+N 
+) = [h · z]
+M 
+= δ
+Q
+([h]
+M 
+, a, z) = δ
+Q
+(ϕ(C), a, z).
+(iv) Minimality. Universality gives a surjection ϕ : H
+N 
+↠ H
+Q
+, so |H
+N 
+| ≥ |H
+Q
+|.
+(v) Uniqueness. If Q
+′ 
+also satisfies (i)–(iv), universality yields morphisms ϕ : Q
+′ 
+↠ Q and ψ : Q ↠
+Q
+′
+. Both compositions are surjective endomorphisms on finite sets, hence bijections.
+A.5 Proof of Theorem 4.6 (Exact sufficiency)
+Proof. We show by induction on t that for every π ∈ Π
+clk
+m,T 
+,
+P 
+π
+M 
+(O
+1:t
+, A
+1:t
+) = P 
+π
+Q
+clk
+m,T 
+(M )
+(O
+1:t
+, A
+1:t
+), t = 0, 1, . . . , T.
+Base case (t = 0). Both sides equal 1 (the empty trajectory has probability 1).
+Inductive step. Assume P 
+π
+M 
+(O
+1:t
+, A
+1:t
+) = P 
+π
+Q
+clk
+m,T 
+(M )
+(O
+1:t
+, A
+1:t
+) for all realizations. By the sound-
+ness property of Theorem 4.4, the conditional observation law satisfies P 
+π
+M 
+(O
+t+1 
+| h
+t
+, a
+t
+) =
+P 
+π
+Q
+clk
+m,T 
+(M )
+(O
+t+1 
+| [h
+t
+], a
+t
+) for every history h
+t 
+and action a
+t
+.
+The policy π ∈ Π
+clk
+m,T 
+is a clock-aware bounded controller: its internal state q
+t+1 
+evolves determinis-
+tically via q
+t+1 
+= β
+t
+(q
+t
+, o
+t+1
+) and its action is selected via a
+t+1 
+= α
+t+1
+(q
+t+1
+) (deterministic case)
+or a
+t+1 
+∼ α
+t+1
+(· | q
+t+1
+) (stochastic case). In either case, the action at stage t+1 is a measurable
+function of (o
+1:t+1
+, q
+1
+), hence of the observation history alone (since q
+1 
+is fixed).
+The joint law at stage t+1 decomposes as
+P 
+π 
+(O
+1:t+1
+, A
+1:t+1
+) = P 
+π 
+(O
+1:t
+, A
+1:t
+) · P 
+π 
+(O
+t+1 
+| h
+t
+, a
+t
+) · P 
+π 
+(A
+t+1 
+| o
+1:t+1
+).
+25
+
+All three factors on the right are equal in M and Q
+clk
+m,T 
+(M ): the first by the inductive hypothesis, the
+second by soundness, and the third because π applies the same deterministic mapping to the same
+observation history.
+At t = T , we obtain P 
+π
+M 
+(O
+1:T 
+, A
+1:T 
+) = P 
+π
+Q
+clk
+m,T 
+(M )
+(O
+1:T 
+, A
+1:T 
+). For any bounded measurable
+G ∈ G
+obs
+,
+E
+π
+M 
+[G(O
+1:T 
+, A
+1:T 
+)] = 
+P
+(o,a)∈(O×A)
+T 
+G(o, a) P 
+π
+M 
+(o, a)
+= 
+P
+(o,a)∈(O×A)
+T 
+G(o, a) P 
+π
+Q
+clk
+m,T 
+(M )
+(o, a) = E
+π
+Q
+clk
+m,T 
+(M )
+[G(O
+1:T 
+, A
+1:T 
+)].
+A.6 Proof of Theorem 4.9 (Clock-aware witness theorem)
+Proof. By assumption, there exists stochastic clock-aware π
+θ 
+∈ Π
+clk
+m,T 
+with P 
+π
+θ
+M 
+(· | h)̸ = P 
+π
+θ
+M 
+(· |
+h
+′
+). Hence for some suffix x ∈ O
+T −t
+,
+f (θ) := P 
+π
+θ
+M 
+(x | h) − P 
+π
+θ
+M 
+(x | h
+′
+)̸ = 0.
+Multilinear vertex lemma: Let f : 
+Q
+k
+i=1 
+∆(X
+i
+) → R be multilinear with f (θ)̸ = 0
+for some θ. Writing θ
+i 
+= 
+P
+x 
+θ
+i
+(x)δ
+x 
+and expanding by multilinearity: f (θ) =
+P
+x
+1
+,...,x
+k 
+θ
+1
+(x
+1
+) · · · θ
+k
+(x
+k
+)f (δ
+x
+1 
+, . . . , δ
+x
+k 
+). If all vertex values vanished, f would be identically
+zero. Hence some vertex θ
+∗ 
+has f (θ
+∗
+)̸ = 0.
+Let θ collect the stage-indexed controller parameters
+θ = (α
+0
+, β
+0
+, . . . , α
+T −t−1
+, β
+T −t−1
+) ∈ Θ
+clk
+m,T 
+.
+For a fixed suffix x, each trajectory contributing to P 
+π
+θ
+M 
+(x | h) uses exactly one action simplex and
+one node-transition simplex at each stage, so no parameter from stage τ is reused at a different time.
+Therefore f (θ) is multilinear in the stage-indexed clock-aware FSC parameters. By the lemma,
+there exists a vertex θ
+∗ 
+with f (θ
+∗
+)̸ = 0, i.e. a deterministic clock-aware FSC π
+∗ 
+satisfying
+P 
+π
+∗
+M 
+(x | h)̸ = P 
+π
+∗
+M 
+(x | h
+′
+).
+A.7 Proof of Proposition 4.10
+Proof. Consider the POMDP with states
+{p
+L
+, p
+R
+, x
+0
+, y
+0
+, x
+1
+, y
+1
+, d
+U 
+, d
+X 
+, d
+Y 
+},
+actions {A, B}, observations {L, R, U, X, Y }, and initial belief b
+0 
+= 
+1
+2 
+δ
+p
+L 
++ 
+1
+2 
+δ
+p
+R 
+. The transi-
+tion/observation structure is:
+• from p
+L 
+(resp. p
+R
+), either action moves to x
+0 
+(resp. y
+0
+) and emits L (resp. R);
+• from x
+0
+, y
+0
+, action A moves to x
+1
+, y
+1 
+and emits U , while action B moves to d
+U 
+from either
+branch and emits U ;
+• from x
+1
+, y
+1
+, action A moves to d
+U 
+from either branch and emits U , while action B moves to
+d
+X 
+from x
+1 
+and to d
+Y 
+from y
+1
+, emitting X and Y respectively;
+• d
+U 
+, d
+X 
+, d
+Y 
+are absorbing, with d
+U 
+always emitting U .
+For deterministic stationary 1-node FSCs there are only two controllers: always-A and always-B.
+Under always-A, after either history L or R the remaining suffix is deterministically U U . Under
+always-B, after either history L or R the remaining suffix is again deterministically U U . Hence
+every deterministic stationary 1-node FSC yields identical suffix laws from L and R, so the maximal
+distinguishing distance is 0.
+Now consider the stochastic stationary 1-node FSC with α(A) = α(B) = 1/2 and the unique node
+looping to itself after every observation. Conditioned on history L, with probability 1/2 the first
+26
+
+post-history action is B, giving suffix U U , and with probability 1/2 it is A, which reaches x
+1 
+and
+then yields U U with probability 1/2 and U X with probability 1/2. Therefore
+P (O
+2:3 
+= U U | L) = 
+3
+4 
+, P (O
+2:3 
+= U X | L) = 
+1
+4 
+.
+Symmetrically,
+P (O
+2:3 
+= U U | R) = 
+3
+4 
+, P (O
+2:3 
+= U Y | R) = 
+1
+4 
+.
+Under the discrete observation metric, the induced sequence metric assigns distance 1 between U X
+and U Y , so the 1-Wasserstein distance between these two suffix laws is 
+1
+4 
+. Thus a stochastic sta-
+tionary 1-node FSC distinguishes L and R, while no deterministic stationary 1-node FSC does.
+A.8 Proof of Theorem 5.3 (Data-processing monotonicity)
+Proof. Let π
+′ 
+be any FSC on (A
+′
+, O
+′
+). The wrapper induces an FSC π on (A, O) by composing
+through g and C. The observation sequence under π
+′ 
+in W (M ) is the pushforward of π’s observation
+sequence in M through C
+⊗T 
+.
+By Kantorovich–Rubinstein duality and the Lipschitz property of C: W
+1
+(C
+⊗T
+# 
+P, C
+⊗T
+# 
+Q) ≤ L
+C 
+·
+W
+1
+(P, Q). Taking the supremum over π
+′ 
+yields the result.
+A.9 Proof of Proposition 5.5 (Observation-resolution bounds)
+Proof. (a) Under δ
+O 
+-coarsening, each observation o is replaced by q
+δ 
+(o) with d
+O 
+(o, q
+δ 
+(o)) ≤ δ
+O 
+.
+At each time step t, the per-step contribution to W
+1 
+shifts by at most δ
+O 
+due to the triangle inequality
+for d
+O 
+. Summing over T steps: D
+W
+m,T,δ 
+≤ D
+W
+m,T 
++ T · δ
+O 
+.
+(b) The coarsened history space has |O
+δ 
+|
+t 
+histories at depth t, so at most 
+P
+T
+t=0 
+|O
+δ 
+|
+t 
+classes.
+(c) The partition under Π
+m,T,δ 
+has Π
+m,T,δ 
+-diameter at most ε. At the history level, the same per-
+step δ
+O 
+shift from part (a) applies to conditional suffix laws: for any two histories h, h
+′ 
+in the same
+class, d
+Π
+m,T 
+(h, h
+′
+) ≤ d
+Π
+m,T ,δ 
+(h, h
+′
+) + T δ
+O 
+≤ ε + T δ
+O 
+. Hence the partition has Π
+m,T 
+-diameter
+at most ε + T δ
+O 
+. Applying Theorem 3.6 with merge threshold ε + T δ
+O 
+: |V 
+π
+M 
+− V 
+π
+Q
+m,T ,δ 
+| ≤
+L
+R 
+· T · (ε + T δ
+O 
+).
+A.10 Proof of Theorem 5.6 and Corollary 5.7
+Proof. Define Γ
+i 
+:= D
+W
+m,T 
+(M
+i
+, 
+f
+M
+i
+). For each layer i, the triangle inequality gives
+D
+W
+m,T 
+(M
+i+1
+, 
+f
+M
+i+1
+) ≤ D
+W
+m,T
+
+W
+i
+(M
+i
+), W
+i
+( 
+f
+M
+i
+)
+ 
++ D
+W
+m,T
+
+W
+i
+( 
+f
+M
+i
+), 
+f
+M
+i+1
+
+. (10)
+Apply Theorem 5.3 to the first term and the assumed residual bound to the second:
+Γ
+i+1 
+≤ L
+i
+Γ
+i 
++ ε
+i
+. (11)
+Unrolling this recursion by induction yields
+Γ
+L+1 
+≤
+
+
+L
+Y
+j=1
+L
+j
+
+ 
+Γ
+1 
++
+L
+X
+i=1
+
+
+L
+Y
+j=i+1
+L
+j
+
+ 
+ε
+i
+, (12)
+which is exactly (6).
+For Corollary 5.7, apply Theorem 3.6 to the terminal partition-based quotient 
+f
+M
+L+1 
+with merge
+threshold Γ
+L+1
+:
+V 
+π
+M
+L+1 
+− V 
+π
+f
+M
+L+1
+≤ L
+R 
+· T · Γ
+L+1
+, (13)
+then substitute the layered bound on Γ
+L+1 
+from above.
+A.11 Proof of Proposition 5.8
+Proof. The monolithic term is the complexity of Algorithm 1 at horizon T :
+O
+ 
+|O|
+T +1 
+− 1
+|O| − 1 
+· |A|
+m
+m
+m|O| 
+· T |S|
+2
+|O|
+
+. (14)
+27
+
+For layered construction with L segments of horizon τ , each segment costs
+O
+ 
+|O|
+τ +1 
+− 1
+|O| − 1 
+· |A|
+m
+m
+m|O| 
+· τ |S|
+2
+|O|
+
+, (15)
+and summing over L layers gives (9). Thus the exponential-in-horizon factor is paid at segment
+scale τ , multiplied linearly by L.
+A.12 Canonical quotient in the approximate setting
+Proposition A.1 (Canonical quotient). Define canonical aggregated belief 
+¯
+b
+can
+[h] 
+(s) =
+1
+|[h]
+ε
+|
+P
+˜
+h∈[h]
+ε 
+b
+˜
+h
+(s). Then:
+(i) Per-step: | 
+¯
+P 
+can
+([h], a, [h · z]) − 
+¯
+P 
+π 
+([h], a, [h · z])| ≤ 2ε|S|.
+(ii) Trajectory: W
+1
+(P 
+π
+Q
+can 
+, P 
+π
+Q
+π 
+) ≤ 2T ε|S||O|.
+(iii) Combined: W
+1
+(P 
+π
+Q
+can 
+, P 
+π
+M 
+) ≤ ε(1 + 2T |S||O|).
+Proof. Within an ε-class, all observation laws agree to within ε in W
+1
+. The mapping b 7 →
+¯
+P 
+b
+([h], a, ·) is linear in b, so any convex combination lies in the convex hull of values { 
+¯
+P 
+b
+˜
+h 
+}, which
+has diameter at most ε per observation z. Propagating through |S| states and accounting for the
+convex hull diameter gives (i). Part (ii) follows by telescoping across T steps and |O| observations.
+Part (iii) by the triangle inequality: W
+1
+(P 
+π
+Q
+can 
+, P 
+π
+M 
+) ≤ 2T ε|S||O| + ε.
+A.13 Lipschitz continuity of observation laws
+Lemma A.2. For any finite POMDP M , θ 7 → P 
+π
+θ
+M 
+is Lipschitz continuous from (Θ
+m
+, ℓ
+1
+) to
+(∆(O
+T 
+), TV).
+Proof. Each entry P 
+π
+θ
+M 
+(o
+1
+, . . . , o
+T 
+) is a multilinear polynomial in θ, hence Lipschitz on the compact
+domain Θ
+m
+.
+B Structural Controller-Subset Conditions
+This appendix records a stricter structural sufficient condition for small probe-envelope error. The
+main text certifies selected subsets operationally through the measured quantity δ
+S 
+; the results here
+explain one route by which δ
+S 
+can be small, but they are not the quantity verified in Table 5.
+The correct structural condition for why a small controller subset preserves the partition is not or-
+dinary spectral rank—a matrix can have small effective rank yet contain a single controller column
+that changes the rowwise maximum on a critical history pair—but rather a max-preserving convex-
+anchor rank.
+Definition B.1 (δ-anchor controller family). A controller subset A ⊆ {1, . . . , P } is a δ-anchor
+family if for every controller p there exist coefficients λ
+a,p 
+≥ 0 with 
+P
+a∈A 
+λ
+a,p 
+= 1 such that
+D
+:,p 
+− 
+P
+a∈A 
+λ
+a,p 
+D
+:,a 
+∞ 
+≤ δ.
+Theorem B.2 (Anchor-controller compression). If A is a δ-anchor family of size r, then ∥d −
+d
+A
+∥
+∞ 
+≤ δ. Hence the ε-quotient built from A satisfies
+|V 
+π
+M 
+− V 
+π
+f
+M
+A
+| ≤ L
+R 
+T (ε + δ) ∀ π ∈ Π
+m,T 
+.
+If δ = 0, the anchor family recovers the probe-exact partition.
+Proof. Fix a history-pair row u. For any controller p, D
+u,p 
+≤ 
+P
+a∈A 
+λ
+a,p 
+D
+u,a 
++ δ ≤
+max
+a∈A 
+D
+u,a 
++ δ = d
+A
+(u) + δ. Taking the maximum over p: d(u) ≤ d
+A
+(u) + δ. Since
+A ⊆ {1, . . . , P }, also d
+A
+(u) ≤ d(u). Therefore 0 ≤ d(u)−d
+A
+(u) ≤ δ for all u, i.e. ∥d−d
+A
+∥
+∞ 
+≤ δ.
+The value bound follows from Theorem 6.2.
+28
+
+Remark B.3 (Anchor rank vs. spectral rank). The minimum δ-anchor family size is a convex-hull
+approximation notion, related to approximate nonnegative factorization rather than SVD. Since ev-
+ery column of D is nonnegative, spectral effective rank upper-bounds anchor rank, but the two can
+differ. Anchor rank is the structurally correct quantity because it controls the rowwise-max approx-
+imation that determines partition quality; effective rank is at most a possible surrogate for it.
+C Extended Related Work
+State abstraction in RL. Li, Walsh, and Littman [29] provide a taxonomy of MDP state abstrac-
+tions. Abel et al. [1] developed agent-aware state abstraction, and Abel’s thesis [2] provides a com-
+prehensive category-theoretic account. Our framework adds a new axis: abstraction parametrized
+by agent memory m and horizon T .
+POMDP model minimization. Dean and Givan [14] introduced homogeneous partitions for
+MDPs. Castro [10] formalized exact bisimulation for POMDPs. Even-Dar et al. [16] studied the
+value of information in partial observability. Carr et al. [9] recently applied bisimulation-based ab-
+stractions to POMDP verification, and Liu et al. [31] introduced structural conditions for tractable
+partially observable RL. Blackwell and Torgersen’s comparison-of-experiments viewpoint [6, 49] is
+also relevant in spirit, but our comparisons are closed-loop and indexed by bounded policy classes
+rather than static observation channels.
+POMDP planning algorithms. Point-based value iteration [40] made approximate POMDP solv-
+ing practical by sampling belief points rather than exhaustively partitioning the belief simplex, as
+in earlier exact methods [46]. Our quotient construction is complementary: it reduces the state
+space upstream of any solver, so PBVI (or any planner) operates on a smaller model with formal
+approximation guarantees.
+Bisimulation metrics. Ferns et al. [17, 18] showed TV-based bisimulation is topologically frag-
+ile and introduced Wasserstein-based metrics. Extensions to scalable algorithms [19] and continu-
+ous spaces [11] followed. Calo et al. [8] recently showed that bisimulation metrics are optimal-
+transport distances, providing efficient Sinkhorn-based computation; Kemertas and Aumentado-
+Armstrong [27] extended metric learning to robust settings. Our framework shifts from state-level
+bisimulation to history-level indistinguishability conditioned on bounded agents. The Calo et al. re-
+sult is complementary: their efficient OT computation applies to the state-level Wasserstein distance
+in the bisimulation fixed-point iteration, whereas our W
+1 
+is computed over observation-sequence
+distributions conditional on histories. In principle, their Sinkhorn acceleration could speed up the
+per-pair W
+1 
+computation in Algorithm 1 when |O|
+T 
+is large, since each pairwise distance is itself
+an OT problem; however, our current bottleneck is the number of history pairs times the number of
+FSCs, not the per-entry OT solve (which uses |O|
+T 
+-dimensional distributions that are small for the
+bounded-agent regimes we target). The connection becomes more promising in the sampling-based
+regime at larger scales.
+Finite-state controllers. Poupart and Boutilier [41] popularized FSCs for POMDPs. Hansen [22]
+and Amato et al. [3] developed complementary optimization methods for fixed-size FSCs. We use
+FSCs as the probe class determining abstraction granularity.
+Rate–distortion and information constraints. Classical rate–distortion [44, 5], rational inatten-
+tion [45], and information-theoretic bounded rationality [21] all inform our framework. The key
+distinction: POMDPs are closed-loop, requiring directed information [33, 48] rather than static
+Shannon theory.
+Predictive state representations. PSRs [30], OOMs [25], controlled PSRs [7], and spectral learn-
+ing of stochastic languages [4] define state via predictions of future observations. Our framework
+differs: (1) closed-loop vs. open-loop tests, (2) environment equivalence classes vs. state represen-
+tations, (3) explicit parametrization by agent capacity (m, T ).
+Controlled PSRs already incorporate actions, so the distinction is not simply “action-aware” ver-
+sus “action-free.” The sharper difference is what is being minimised: PSR/OOM methods seek a
+29
+
+predictive statistic of small linear dimension (rank of a Hankel-style operator or its controlled ana-
+logue), whereas our construction fixes a bounded controller family and asks which histories are
+indistinguishable to that family in closed loop. The FSC memory budget (m, T ) therefore measures
+observer capacity rather than predictive state dimension. We do not claim a general ordering be-
+tween these parameters: low predictive rank need not imply that the rowwise-max probe envelope
+is captured by a small FSC subset, and a small bounded-controller quotient does not by itself imply
+low spectral rank.
+The low-rank structure of the FSC distance tensor parallels Hankel matrix rank in PSR/OOM the-
+ory. Concretely, the PSR Hankel matrix H
+ij 
+= P (o
+t+1:T 
+= x
+j 
+| o
+1:t 
+= x
+i
+) captures open-loop
+predictive rank, while our tensor D
+(i,j),p 
+= W
+1
+(P 
+π
+p 
+(· | h
+i
+), P 
+π
+p 
+(· | h
+j 
+)) captures closed-loop
+distinguishing rank. Since any open-loop test sequence is realizable by a constant-action FSC, open-
+loop predictive complexity is a plausible surrogate for small operational subset rank r
+env 
+(Conjec-
+ture 8.1). Making that link precise—whether directly or via stricter structural notions such as anchor
+rank—would convert PSR/OOM-style predictive structure into controller-subset certificates for our
+quotient construction. Appendix B makes the anchor-rank notion formal: it is the minimum number
+of predictive rows needed to preserve every rowwise supremum appearing in the probe envelope,
+which is exactly the max-preserving quantity required by the quotient argument and not something
+low Hankel rank alone guarantees.
+Probabilistic bisimulation. Larsen and Skou [28] introduced probabilistic bisimulation for la-
+belled Markov chains, extended to metrics by Desharnais et al. [15].
+Neural bisimulation. Gelada et al. [20] (DeepMDP), Zhang et al. [50] (deep bisimulation met-
+rics), and Castro [12] scale bisimulation to high-dimensional observations by learning encoder
+networks that minimize a bisimulation-inspired loss. These methods operate in the model-free,
+continuous-state regime—complementary to our model-based, finite-state framework.
+A natural bridge is to view the canonical quotient as a well-defined theoretical target: a deep encoder
+that maps observations into representations preserving the bounded-interaction Wasserstein pseudo-
+metric would, by construction, respect the quotient’s equivalence classes. Conversely, our value
+bound (Theorem 3.6) applies to any approximate quotient, including one produced by a learned en-
+coder, provided the merging error ε can be certified. The gap between the two paradigms is primarily
+one of scale and model access: deep methods handle rich observations without an explicit model,
+while our construction provides exact guarantees on small-to-medium problems where a model is
+available. Integrating the two—for example, using probe-based losses as an auxiliary objective in
+representation learning—is a promising direction for future work.
+Computational mechanics. ε-machines [13, 43] define minimal predictive models—our exact
+equivalence in the passive (m=0) limit. We generalize to approximate merging (ε > 0) and interac-
+tive capacity (m ≥ 1).
+Information bottleneck. The information bottleneck [51] compresses a variable X while preserv-
+ing mutual information I(X; Y ). Our ε-quotient is the closed-loop interactive generalisation: the
+agent’s history plays the role of X, and the future observation law (conditional on the agent’s policy)
+plays the role of Y . The key difference is that our compression is policy-dependent and uses directed
+information rather than mutual information, reflecting the interactive structure of POMDPs.
+Communication complexity. Yao’s communication complexity framework [52] studies how
+much communication is needed for two parties to compute a joint function. In the m=0 one-way
+variant, the sender’s optimal encoding is precisely the quotient that merges source symbols indis-
+tinguishable to the bounded receiver—recovering the optimal communication protocol as a special
+case of our quotient construction.
+Cognitive science. Miller’s “magical number seven” [53] and Cowan’s refined capacity of 4 ± 1
+items [54] characterise working-memory limits in humans. A human with working memory m and
+attention span T is formally a finite-state controller; the quotient induced by (m, T ) represents the
+environmental distinctions that matter to that human. This connection suggests empirical predic-
+tions: humans should be behaviourally indifferent between situations in the same quotient class,
+testable via reaction-time or choice experiments.
+30
+
+Summary comparison. Table 8 highlights the key axes along which our framework differs from
+state bisimulation metrics and predictive state representations.
+Table 8: Comparison of abstraction frameworks along key structural dimensions.
+Dimension State bisimulation PSRs / OOMs This work
+Abstraction target States Predictive statistics Observation histories
+Distinguishing power All policies / actions Open-loop test sequences Bounded (m, T ) controller
+family
+Comparison object One-step transitions Linear predictors Finite-horizon observation
+laws
+Loop type Open-loop (per-action) Open-loop Closed-loop
+Quotient output State partition Low-rank representation History partition → quo-
+tient POMDP
+D POMDP Morphisms and Canonical Quotient Construction
+Definition D.1 (POMDP morphism). A POMDP morphism ϕ : M
+1 
+→ M
+2 
+is a surjection ϕ : H
+1 
+↠
+H
+2 
+satisfying:
+(M1) ϕ([ϵ]
+1
+) = [ϵ]
+2 
+(initial-state preservation).
+(M2) P 
+π
+M
+1 
+(O
+t+1:T 
+| C) = P 
+π
+M
+2 
+(O
+t+1:T 
+| ϕ(C)) for all π, C (observation-law compatibility).
+(M3) ϕ(δ
+1
+(C, a, z)) = δ
+2
+(ϕ(C), a, z) for all C, a, z (transition compatibility).
+An isomorphism is a bijective morphism.
+Condition (M2) constrains maps between different POMDPs, not merely within a single quotient.
+Together with (M3), these correspond to a coalgebra homomorphism for the functor modelling com-
+bined transition-and-output structure [42, 37].
+Remarks on the approximate setting. In the ε-approximate case, different aggregation weights
+produce genuinely different transition kernels. The canonical quotient (Proposition A.1) resolves
+this by using uniform weights with explicit error control. The effective dimension d
+eff 
+= exp(H(b))
+can replace |S| in the bounds when beliefs are concentrated.
+E Worked Examples
+E.1 Tiger POMDP with m = 1, T = 2
+Consider the Tiger problem: S = {left, right}, A = {listen}, O = {L, R}, Z(left, listen, L) =
+0.85, uniform prior b
+0 
+= (0.5, 0.5).
+With m=1, T =2, the single FSC node selects listen deterministically. After observing L: b
+L 
+=
+(0.85, 0.15); after R: b
+R 
+= (0.15, 0.85). P 
+π
+M 
+(O
+2 
+| L)̸ = P 
+π
+M 
+(O
+2 
+| R): specifically, P (L | L) =
+0.745 vs. P (L | R) = 0.255. So L̸ ≡
+1,2 
+R and the operational exact-for-family quotient has 7
+classes (no merging).
+At ε = 0.5: W
+1 
+= TV = |0.745 − 0.255| = 0.49 < 0.5, so L and R merge. The 0.5-quotient has 3
+classes: {[ϵ], [{L, R}], [O
+2
+]}.
+E.2 Tiger pseudometric computation
+With m=1, T =2, full actions, a 1-node FSC chooses a fixed action distribution θ = (θ
+L
+, θ
+listen
+, θ
+R
+).
+The conditional future distributions differ by 0.70·θ
+listen 
+under the discrete metric. Maximizing sets
+θ
+listen 
+= 1, yielding D
+W
+1,2
+(M |
+h
+L 
+, M |
+h
+R 
+) = 0.49.
+31
+
+E.3 Sensor grid (W
+1 
+vs. TV)
+A localization POMDP with S = O = {1, . . . , 5}, d
+O 
+(o, o
+′
+) = |o − o
+′
+|/4. Histories h
+1 
+= (o=2)
+and h
+2 
+= (o=3) produce beliefs at grid positions 2 and 3. Under the discrete metric: TV ≈ 0.57
+(large—all mismatches weighted equally). Under the grid metric: W
+1 
+≈ 0.14 (small—mass shifts
+by one step). At ε = 0.2: W
+1 
+merges, TV cannot—demonstrating the strict advantage of W
+1 
+on
+structured observation spaces.
+Exact (ε = 0): 7 classes
+[ϵ]
+[L] [R]
+[LL] [LR] [RL] [RR]
+L 
+R
+L 
+R 
+L 
+R
+ε = 0.5: 3 classes
+[ϵ]
+[{L, R}]
+[O
+2
+]
+L, R
+L, R
+merge
+Figure 3: Tiger POMDP quotient structures for m = 1, T = 2. Left: operational exact-for-family
+quotient (7 classes). Right: ε = 0.5 quotient merges L and R (3 classes).
+F Complexity Note and Open Problem
+The probe-exact algorithm in Section 6 is exponential in the horizon parameter T for two direct
+reasons. First, even before controller enumeration, the history tree contains 
+P
+T
+t=0 
+|O|
+t 
+= Θ(|O|
+T 
+)
+nodes in the worst case. Second, the bounded-controller probe class contributes an additional factor
+of |A|
+m
+m
+m|O|
+, so probe-exact distinguishability testing ranges over exponentially many history–
+controller interactions as T grows.
+This is sufficient to justify the paper’s calibration claims about practical tractability: the probe-
+exact quotient algorithms target bounded horizons, while longer-horizon results rely on layering,
+controller subsets, and sampling. It does not by itself establish a formal complexity lower bound for
+the decision problem
+“does there exist an FSC π ∈ Π
+m,T 
+distinguishing histories h, h
+′
+?”
+and we do not claim such a lower bound.
+The natural route would be a reduction from finite-horizon POMDP planning [38], but a complete
+proof would need to compile accumulated reward thresholds into a purely observational distin-
+guishability instance and prove the required biconditional. We therefore record this as an open
+problem rather than a theorem claim.
+G Additional Experiments
+G.1 Execution Protocol and Resource Notes
+All timed tables in the main paper use the serial configuration of the experiment driver
+(--no-parallel); optional process-level parallelism is available for convenience but was
+disabled for all reported wall-clock numbers. The theorem-first exact tables are produced
+from python paper/generate theory first tables.py
+. The operational quick suite is
+produced from python -m experiments.run basic results --profile quick --seed 7
+--no-parallel, while the long-horizon package adds --include-hierarchical-scaling
+--max-horizon 10. Dependencies are the pinned requirements.txt stack (numpy, scipy,
+pandas, matplotlib); no GPU, cluster scheduler, or accelerator-specific settings are required.
+32
+
+The “under 3 minutes” statement in the main reproducibility paragraph refers only to the theorem-
+first tables and the operational core main-paper subset (Tables 2 through 6) on the reported hardware.
+It does not include the heavier operational tracks in Tables 13, 14, 10, and 11, which are reported
+separately because they dominate runtime despite using the same pinned software stack and serial
+configuration. Table 9 makes that distinction explicit by separating core verification, long-horizon
+extension, and archival stress tracks.
+The large-|S| experiments are CPU-bound rather than state-tensor-memory-bound: the sampling-
+based meaningful-scale rows cache trajectories over the 13-history (|O|=3) or 111-history (|O|=10)
+trees listed in Table 13, and do not materialize a dense |S|×|S| object. For the largest reported m=2
+scaling row (Network Monitoring n=9, |S|=512, |O|=3, T =2), the dominant pair-by-FSC tensor
+has 
+
+13
+2
+ 
+× 6,410 = 499,980 scalar distances, so the operational memory footprint is controlled by
+history and controller counts rather than raw state count. On the reported Apple M3 Pro / 36 GB
+RAM machine, these runs fit comfortably in memory; runtime, not memory pressure, is the practical
+bottleneck.
+G.2 Command-to-Table Mapping
+Theory-first exact tables. Running python paper/generate theory first tables.py
+writes machine-readable artifacts under paper/generated/data/
+and LaTeX tables under paper/generated/. Specifically,
+probe family comparison.csv and table probe family comparison.tex feed Table 2;
+clock aware observation planning.csv and table observation planning.tex feed
+Table 3; and clock aware latent planning.csv together with table latent planning.tex
+feed Table 4.
+Operational quick suite. Running python -m experiments.run basic results
+--profile quick --seed 7 --no-parallel --output-dir <DIR> writes the opera-
+tional CSV artifacts used for the main empirical tables. The files computational profile.csv,
+sampling variance.csv, and bootstrap coverage.csv populate Appendix Tables 24, 26,
+and 27. The same quick-suite run emits the operational benchmark artifacts from which Tables 5,
+6, 12, 7, 13, and 14 are assembled. For the paper’s reproduction contract, however, only the subset
+through Table 6 belongs to the fast core-verification tier; the heavier rows are treated as archival
+stress tracks even though they are produced by the same driver.
+Solver settings. All W
+1 
+distances in the main pipeline are solved by
+scipy.optimize.linprog(method="highs") on normalized probability vectors with ex-
+act equality constraints for the transport marginals and nonnegative transport variables; no entropic
+regularization, Sinkhorn approximation, or early stopping is used. The bisimulation baseline in
+Appendix Table 18 uses the same HiGHS linear-program backend for state-level Wasserstein
+subproblems, together with 10 fixed-point iterations and discount 0.9 before complete-linkage
+clustering. PBVI uses the finite-horizon implementation in experiments.analysis.pbvi solve
+with horizon equal to the benchmark horizon, 50 belief points sampled by random forward
+simulation from b
+0
+, discount γ=1, and seed 42; the quotient-planning comparison applies these
+identical settings to the original and quotient POMDPs so that the reported speedups isolate
+compression rather than planner retuning.
+Heavy operational tracks. The same quick-suite command writes meaningful scale.csv
+and m2 medium scale.csv
+, which populate Tables 13 and 14. These rows are reported
+separately in the runtime discussion because they dominate the wall-clock budget of the op-
+erational pipeline. For inspection without rerunning the heavy jobs, the repository includes
+artifacts/tier3/meaningful scale.csv, artifacts/tier3/m2 medium scale.csv,
+artifacts/tier3/verify tier3 artifacts.py
+, and a short README.md explaining their
+provenance and table mapping.
+Long-horizon package. Running python -m experiments.run basic results
+--profile quick --include-hierarchical-scaling --max-horizon 10 --seed
+7 --no-parallel --output-dir <DIR> adds hierarchical t scaling.csv
+,
+principal fsc horizon scaling.csv, and the figures fig runtime vs horizon log.png
+33
+
+and fig layered bound vs empirical.png. These populate Tables 10 and 11, and Figures 4
+and 5.
+Table 9: Three-tier reproduction contract. Tier I is the intended fast verification target for the paper’s
+core claims; Tiers II–III are optional extensions for stress-testing the operational pipeline.
+Tier Verification target Command / artifact path Serial budget and role
+I Theorem tables plus
+operational core through
+Table 6
+pythonpaper/generate_the
+ory_first_tables.py and
+python-mexperiments.run_
+basic_results--profilequ
+ick--seed7--no-parallel
+<3 min; intended reviewer
+verification target.
+II Long-horizon extension
+(Tables 10, 11, Figures 4, 5)
+Add --include-hierarchi
+cal-scaling--max-horiz
+on10 to the operational driver
+∼10 min serial; horizon-scaling
+narrative only.
+III Heaviest stress rows
+(Tables 13, 14)
+Same driver for rerunning;
+artifact-only:
+pythonartifacts/tier3/ve
+rify_tier3_artifacts.py
+5–30 s per row, up to 2 h for
+largest m=2; archival. Verifier:
+<1 s.
+Reproduction tiers.
+G.3 Archival Operational Stress Tracks
+This subsection collects the heavier operational rows that are useful for understanding the compu-
+tational behaviour of Q
+op
+m,T 
+but are intentionally not part of the paper’s core validation target. They
+remain relevant as appendix-only archival evidence because they stress the same pipeline under
+longer horizons, larger state spaces, or richer probe families.
+Long-horizon scaling via layering and calibrated subsets. To address horizon scalability di-
+rectly, we evaluate the compositional construction of Theorem 5.6 on Tiger with long horizons. For
+m=1, we compare monolithic computation against layered segments (τ =4 for T ≤ 8, τ =5 for
+T =10). For m=2, we calibrate a controller subset at T =6 and reuse it at larger horizons as an
+empirical calibrated-subset heuristic without a full δ
+S 
+certificate.
+Table 10: Operational direct vs. layered runtime on Tiger full-actions (m=1, ε=0.5, deterministic-
+stationary probe family).
+T Method Segment τ Layers L Runtime (s) Histories processed
+4 Direct – 1 0.05 31
+4 Layered 4 1 0.05 31
+6 Direct – 1 0.96 127
+6 Layered 4 2 0.05 38
+8 Direct – 1 16.42 511
+8 Layered 4 2 0.10 62
+10 Direct – 1 287.36 2,047
+10 Layered 5 2 0.44 126
+34
+
+Table 11: Operational exact-for-family and empirical calibrated-subset horizon scaling on Tiger full-
+actions (m=2, ε=0.5). The calibrated-subset rows reuse a k=10 subset chosen at T =6 and do not
+carry a full δ
+S 
+certificate.
+T Method FSCs used Runtime (s) Classes ARI vs. full
+4 Full op.-exact 147 2.53 10 1.000
+5 Full op.-exact 147 10.95 16 1.000
+6 Full op.-exact 147 46.11 30 1.000
+7 Full op.-exact 147 194.27 50 1.000
+7 Calibrated subset (empirical) 10 12.96 50 0.9997
+8 Calibrated subset (empirical) 10 53.69 77 –
+The layered curve in Table 10 demonstrates the intended complexity shift: monolithic runtime grows
+with the full history tree, while layered runtime tracks short segments. At T =10, layering reduces
+runtime by roughly three orders of magnitude while preserving the operational error-accumulation
+narrative from Theorem 5.6. For m=2, Table 11 shows that a calibrated subset (k=10, chosen from
+a T =6 calibration run) preserves near-operational-exact partition structure at T =7 (ARI = 0.9997)
+and enables extension to T =8 without full FSC enumeration. These long-horizon calibrated-subset
+runs are empirical scalability results: unlike Table 5, we do not report a full probe-gap certificate δ
+S
+for them, and we do not present them as theorem-level guarantees.
+Figure 4: Operational runtime scaling with horizon (log scale): monolithic, layered, and empirical
+calibrated-subset tracks.
+Tractability summary. Table 12 summarizes how the three scalability dimensions are addressed.
+The history dimension |O|
+T 
+is addressed by segmenting horizon into short layers (Theorem 5.6,
+Proposition 5.8), demonstrated up to T =10. The FSC dimension is reduced by greedy selection:
+on the operational exact-for-family benchmarks, k=5 recovers the full probe envelope after a pos-
+teriori certification (δ
+S 
+=0), while on long-horizon Tiger a calibrated k=10 subset provides a near-
+operational-exact empirical surrogate without a full probe-gap certificate. The state dimension is
+decoupled by sampling (0.30 s at |S|=100, Table 6). Core benchmark suites remain lightweight and
+are the intended serial reproduction target; the stress tracks in this appendix are optional single-core
+extensions.
+35
+
+Figure 5: Layered bound validation (Theorem 5.6). Each bar compares the empirical LHS distor-
+tion (blue) against the theoretical RHS bound (orange) for eight test cases spanning single-layer
+reduction, wrapper contraction (deterministic and stochastic), and long-horizon theorem bounds
+(T ∈ {4, 8, 10}). All checks satisfy LHS ≤ RHS.
+Table 12: Scalability: each complexity dimension and how it is addressed, separating operational
+exact-for-family benchmark certification from empirical long-horizon calibrated subsets.
+Dimension Growth Technique Demonstrated
+States |S| O(|S|
+2
+) per belief Sampling-based W
+1 
+|S|=4,096 (sampling), |S|=100 (sampling)
+FSCs |F| |A|
+m
+m
+m|O| 
+Greedy FSC subsets
+Certified: 6,405 → 5, 147 → 5
+m=2 scaling: 5,193 FSCs on RockSample
+Empirical: 147 → 10 calibrated subset
+Histories |O|
+T 
+Exp. in T Layered horizon decomposition Direct to T =10; layered to T =20
+Observations |O| |O|
+T 
+histories δ
+O 
+-coarsening (Prop. 5.5) GridWorld 4 → 2 obs
+Large-state and high-memory stress rows. Table 13 records appendix-level archival rows at
+scales exceeding |S|=1000 or effective horizon T =20. Sampling-based W
+1 
+estimation decouples
+runtime from |S|, enabling direct computation on Network Monitoring with |S|=4,096 states. The
+layered construction (Theorem 5.6) extends the effective horizon to T =20 by composing five τ =4
+segments, each computed independently via sampling. The observation alphabet |O| remains the
+true computational bottleneck: at |O|=10, the history tree has 111 nodes at depth 2 versus 13
+at |O|=3. Bootstrap CI widths at this scale are ≤0.17 (Table 13), comparable to medium-scale
+benchmarks (Table 6), confirming that 500 trajectories provide reliable distance estimates even at
+|S|=4,096.
+Table 13: Meaningful-scale experiments: sampling-based and layered quotient construction (m=1,
+500 trajectories). The 95% CI column reports the bootstrap confidence interval on max
+h,h
+′ 
+W
+1
+(1,000 resamples); for the layered track, the CI is on the segment-level (τ =4) cache.
+Track Benchmark |S| |O| T Method ε=0 ε=0.3 Runtime (s) 95% CI on max W
+1
+Scale-up Net. Mon. (n=12) 4,096 3 2 Sampling 13 5 ∼ 5 [0.31, 0.43]
+Large |O| Random 2,000 10 2 Sampling 111 10 ∼ 30 [0.10, 0.20]
+Long T Net. Mon. (n=10) 1,024 3 20 Layered 13 5 ∼ 25 [0.67, 0.84]
+Higher-memory probe-family scaling. Proposition 4.11 predicts that a richer probe family pro-
+duces a finer partition. Table 14 illustrates this beyond the operational exact-for-family benchmarks
+of Table 5, using sampling-based W
+1 
+estimation. On RockSample(4, 4) (|S|=257, 9 actions, 3
+observations), the m=2 probe family (5,193 FSCs) maintains 5 classes at ε=0.5, while the m=1
+family (9 FSCs) collapses to 3. On Network Monitoring (n=4, |S|=16) at T =3, m=2 (1,605 FSCs)
+sustains 14 classes through ε=0.3, while m=1 (5 FSCs) drops to 6. On Network Monitoring (n=9,
+|S|=512), m=2 (6,410 FSCs) preserves 5 classes at ε=0.3 while m=1 (10 FSCs) drops to 4. In all
+three benchmarks, the max pairwise W
+1 
+increases under m=2, confirming that additional controller
+memory exposes finer-grained behavioural differences (Proposition 4.11). These rows are reported
+as archival stress tests rather than as part of the core theorem-validation suite.
+36
+
+Table 14: Probe-family scaling: m=1 vs. m=2 quotient class counts at medium scale (sampling-
+based, 500 trajectories). The 95% CI column reports the bootstrap confidence interval on
+max
+h,h
+′ 
+W
+1 
+(1,000 resamples).
+Benchmark |S| m T FSCs ε=0 ε=0.1 ε=0.3 ε=0.5 Runtime (s) 95% CI on max W
+1
+RockSample(4, 4) 257 1 2 9 5 5 4 3 0.5 [0.35, 0.47]
+RockSample(4, 4) 257 2 2 5,193 5 5 5 5 321 [1.00, 1.00]
+Net. Mon. (n=4) 16 1 3 5 14 9 6 5 1.1 [0.48, 0.66]
+Net. Mon. (n=4) 16 2 3 1,605 14 14 14 6 353 [0.67, 0.84]
+Net. Mon. (n=9) 512 1 2 10 5 5 4 3 11 [0.28, 0.40]
+Net. Mon. (n=9) 512 2 2 6,410 5 5 5 3 6,802 [0.39, 0.49]
+G.4 Tiger Reproduction and GridWorld Capacity Sweep
+With m=1, T =2 on the listen-only Tiger POMDP, the experiment reproduces W
+1
+(P (· | h
+L
+), P (· |
+h
+R
+)) = 0.49, 7 operational exact classes at ε = 0, and 3 classes at ε = 0.5.
+The GridWorld capacity sweep below shows quotient class counts across memory bounds and
+thresholds.
+Table 15: Quotient class counts for GridWorld 3 × 3 (|S| = 9, T = 2). Total histories: 21.
+m ε Classes Compression Policies
+1 0.0 6 0.29 5
+1 0.2 5 0.24 5
+1 0.35 3 0.14 5
+1 0.5 3 0.14 5
+2 0.0 6 0.29 6,405
+2 0.2 6 0.29 6,405
+2 0.35 6 0.29 6,405
+2 0.5 3 0.14 6,405
+37
+
+G.5 Value-Function Error Bounds (Full)
+Table 16: Value-function error bounds across reward scales. Panel A: Tiger full actions with syn-
+thetic L
+R
+=1 reward (tight bounds). Panel B: Tiger with standard reward L
+R
+=110 (vacuous—bound
+exceeds reward range). Panel C: GridWorld 3×3 goal reward L
+R 
+≈ 2 (moderate—informative
+bound at small ε). All use m=1, T =2. The column L
+R
+T ε is the provable bound from Theorem 3.6;
+the column L
+R
+T D reports the tighter empirical proxy L
+R 
+· T · D
+W
+m,T 
+, which is always valid but
+follows from the partition construction only when D
+W
+m,T 
+≤ ε (observed in all tested configurations
+at ε > 0).
+ε Empirical error D
+W
+m,T 
+L
+R
+T ε L
+R
+T D Prop A.1
+Panel A: Tiger, synthetic L
+R
+=1
+0.0 ≈ 0 0.00 0.00 0.00 0.0
+0.1 ≈ 0 0.00 0.20 0.00 3.4
+0.3 ≈ 0 0.00 0.60 0.00 10.2
+0.5 0.12 0.24 1.00 0.49 17.0
+Panel B: Tiger, standard reward L
+R
+=110 (vacuous)
+0.0 0.00 0.00 0.00 0.00 0.0
+0.1 0.00 0.00 22.0 0.00 374.0
+0.3 0.00 0.00 66.0 0.00 1122.0
+0.5 2.89 0.24 110.0 53.33 1870.0
+Panel C: GridWorld 3×3, goal reward L
+R 
+≈ 2
+0.0 0.00 0.00 0.00 0.00 0.0
+0.1 ≈ 0 ≈ 0 ≈ 0.4 ≈ 0 5.8
+0.3 ≈ 0 ≈ 0 ≈ 1.2 ≈ 0 17.3
+0.5 ≈ 0 ≈ 0 ≈ 2.0 ≈ 0 28.8
+G.6 Horizon Gap Analysis
+As T increases from 2 to 10 on Tiger (ε = 0.5), empirical value error remains small while the
+pseudometric bound stays informative. The canonical worst-case aggregation bound grows from
+17 (at T =2) to 405 (at T =10), confirming its conservative worst-case nature. The non-monotone
+(sawtooth) pattern arises because the set of merged history classes changes discretely at each ε
+threshold, so per-class distortions can drop when a coarser partition happens to align better with the
+reward structure.
+G.7 Operational Probe Family Sanity Check
+Across all 147 deterministic FSCs (m=2, Tiger), the maximum W
+1 
+between h
+L
+, h
+R 
+is 0.49. Among
+200 sampled stochastic FSCs (40 per seed, seeds {7, 42, 123, 256, 999}), the per-seed maximum W
+1
+is 0.38 ± 0.07 (mean ± std, range 0.31–0.47)—no sampled stochastic stationary controller exceeds
+the deterministic maximum of 0.49 on this benchmark. This is a benchmark-specific sanity check
+for the operational stationary probe family only: Proposition 4.10 gives a separate clock-aware exact
+POMDP where stochastic stationary FSCs strictly outperform deterministic stationary ones.
+G.8 Observation Noise Sensitivity
+Table 17: Noise sensitivity (Tiger, m = 1, T = 2). Range over accuracy ∈
+{0.70, 0.75, 0.80, 0.85, 0.90, 0.95}.
+ε Min cl. Max cl. Min val. err. Max val. err.
+0.0 7 7 0.000 0.000
+0.2 5 7 0.000 0.000
+0.4 3 7 0.000 0.108
+0.6 3 3 0.058 0.145
+38
+
+G.9 Full Baseline Comparison
+Table 18: Full baseline comparison (m = 1, T = 2), both benchmarks.
+Benchmark Method ε Classes Val. err. D
+W
+m,T 
+Time (s)
+Tiger full actions
+ε-quotient 0.3 4 0.000 0.000 ∗
+Truncation (d=1) 0.3 5 0.000 0.000 < 0.01
+Random partition 0.3 3.7 0.041 0.082 < 0.01
+Belief-distance 0.3 6 0.000 0.000 < 0.01
+Bisimulation 0.3 6 0.000 0.000 0.05
+ε-quotient 0.5 3 0.122 0.245 ∗
+Truncation (d=1) 0.5 5 0.000 0.000 < 0.01
+Random partition 0.5 3.0 0.122 0.245 < 0.01
+Belief-distance 0.5 5 0.000 0.000 < 0.01
+Bisimulation 0.5 5 0.000 0.000 0.05
+GridWorld 3 × 3
+ε-quotient 0.3 4 0.099 0.092 ∗
+Truncation (d=1) 0.3 9 0.000 0.000 < 0.01
+Random partition 0.3 3.7 0.077 0.163 < 0.01
+Belief-distance 0.3 9 0.000 0.052 0.02
+Bisimulation 0.3 3 0.104 0.166 0.10
+ε-quotient 0.5 3 0.104 0.166 ∗
+Truncation (d=1) 0.5 9 0.000 0.000 < 0.01
+Random partition 0.5 3.0 0.104 0.166 < 0.01
+Belief-distance 0.5 6 0.099 0.111 0.02
+Bisimulation 0.5 3 0.104 0.166 0.10
+∗ Cache construction dominated; per-ε partition is < 0.01 s.
+G.10 Ablation Studies
+Table 19: Ablation studies (Tiger full actions, T = 2).
+Ablation Variant Classes (ε=0.3) Note
+Metric W
+1 
+(discrete d
+O 
+) 7 Default
+TV-equivalent 7 Same on Tiger (binary O)
+Memory m = 1 (3 FSCs) 7 Coarser
+m = 2 (147 FSCs) 14 Finer, 0 value error
+Approx. Full enum. (147 FSCs) 14 Exact
+Greedy k=5 14 ARI = 1.0, 2.1× faster
+G.11 Low-Rank Analysis
+Table 20: Effective rank of the FSC distinguishing matrix.
+Benchmark m Depth FSCs Rank (90%) Rank (95%) Rank (99%)
+Tiger (T =4) 1 3 3 1 1 1
+Tiger (T =4) 2 3 147 3 4 7
+Grid 3×3 (T =2) 1 1 5 1 2 4
+Grid 3×3 (T =2) 2 1 6,405 2 3 5
+39
+
+G.12 Larger-Scale Results
+Table 21: Quotient class counts for larger POMDPs (m = 1). Total histories: 21 (T =2), 85 (T =3).
+Benchmark T ε=0 0.1 0.2 0.3 0.5 0.6
+Grid 5×5 2 6 6 5 4 3 3
+Grid 5×5 3 22 16 12 9 6 5
+Random |S|=20 2 6 3 3 3 3 3
+Random |S|=20 3 22 4 4 4 4 4
+G.13 Scaling and Timing
+Table 22: Scaling: wall-clock time vs. state-space size (GridWorld, T =2, m=1, ε=0.3).
+Grid |S| Classes Compression Time (s)
+3 × 3 9 4 0.19 0.03
+4 × 4 16 4 0.19 0.04
+5 × 5 25 4 0.19 0.05
+6 × 6 36 4 0.19 0.07
+Table 23: Wall-clock time per experiment (quick profile, single CPU core).
+Experiment Time (s)
+Tiger reproduction < 0.1
+Capacity sweep 0.5–1.0
+Value loss bounds 0.3–0.5
+Metric sensitivity 1.0–2.0
+Baseline comparison 0.5–1.0
+Low-rank analysis 0.5–2.0
+Total < 20
+G.14 Computational Bottleneck Breakdown
+Table 24: Pipeline stage breakdown (single CPU core, m=1, T =2). Distance cache (W
+1 
+LP solves)
+dominates in all non-trivial cases.
+Benchmark |S| m FSCs Enum (s) Cache (s) Cache %
+Tiger 2 1 3 <0.01 0.004 99.0
+GridWorld 3×3 9 1 5 <0.01 0.034 99.8
+RockSample(4,4) 257 1 9 <0.01 0.472 100.0
+G.15 Sampling Convergence and Variance
+Table 25: Operational sampling convergence on GridWorld 3×3 (m=1, T =2, 5 replications per
+sample count, averaged over ε ∈ {0, 0.3, 0.5}). Minimum ARI stabilizes by 100 trajectories.
+Trajectories Mean ARI Min ARI Replications
+50 0.991 0.961 5
+100 0.994 0.971 5
+250 0.994 0.971 5
+500 0.998 0.971 5
+1,000 0.994 0.971 5
+40
+
+Table 26: Partition stability: class counts across 10 independent random seeds (GridWorld 10×10,
+|S|=100, m=1, T =2, 500 trajectories).
+ε Mean classes Std Min Max
+0.0 6.0 0.0 6 6
+0.1 6.0 0.0 6 6
+0.25 4.0 0.0 4 4
+0.45 3.0 0.0 3 3
+The zero variance at 500 trajectories indicates that the sampling noise in the estimated W
+1 
+distances
+is well below the complete-linkage clustering threshold at all tested ε values. Even at 50 trajectories,
+mean ARI exceeds 0.99, and the minimum ARI stabilizes at 0.971 by 100 trajectories, confirming
+that the partition is robust to sampling noise.
+Remark G.1 (Sample complexity of empirical W
+1
+). On a finite support of size K, the empirical
+W
+1 
+distance converges at rate O(n
+−1/2
+) in expectation [55], where n is the number of samples per
+distribution and K = |O|
+T −t 
+is the number of possible future observation sequences at depth t. For
+the bounded-agent regimes targeted here (|O| ≤ 7, T ≤ 4), K remains modest (at most |O|
+T 
+=
+2,401), and 500 trajectories per (history, policy) pair suffice empirically (Table 25). The max-over-
+policies aggregation introduces a union-bound factor of |Π|; in practice, the greedy-selected subsets
+(|Π
+S 
+| ≤ 10) keep this overhead negligible.
+G.16 Bootstrap CI Coverage Validation
+Table 27: Empirical coverage of 95% bootstrap CIs on max
+h,h
+′ 
+W
+1 
+(GridWorld 3×3, m=1, T =2,
+200 replications).
+Trajectories Coverage Mean CI width
+100 97.0% 0.199
+250 96.5% 0.127
+500 96.0% 0.090
+Coverage is within 2% of the nominal 95% level at all sample sizes, confirming reliable uncertainty
+quantification for the max-distance statistic.
+G.17 Additional Benchmark Results
+Table 28: Quotient class counts on additional benchmarks (m=1, T =2). Total histories: 13.
+Benchmark |S| |A| |O| ε=0 ε=0.3 ε=0.5
+Hallway (L=10) 10 3 3 5 5 3
+Hallway (L=20) 20 3 3 5 5 3
+Network (n=4) 16 5 3 5 4 3
+Network (n=5) 32 6 3 5 4 3
+Both benchmarks exhibit the expected monotonicity: class count is non-increasing in ε. Hallway’s
+chain topology produces identical compression at L=10 and L=20 (the cyclically assigned land-
+marks create equivalent observation structure at both scales). Network Monitoring shows slightly
+finer resolution (4 classes at ε=0.3) due to the probing actions creating action-dependent observation
+structure.
+41
+
+G.18 Downstream Planning Impact
+Table 29: Planning on original vs. quotient: value gap under exhaustive policy search (T =2).
+Benchmark m ε Policies Classes V 
+∗
+orig 
+Value gap
+Tiger 1 0.0 3 4 0.373 0.000
+Tiger 1 0.3 3 4 0.373 0.000
+Tiger 1 0.5 3 3 0.373 0.000
+Tiger 2 0.3 147 4 0.373 0.000
+Tiger 2 0.5 147 3 0.373 0.000
+Hallway 1 0.0 3 5 0.262 0.000
+Hallway 1 0.3 3 5 0.262 0.000
+Hallway 1 0.5 3 3 0.262 0.082
+The value gap (difference between the original-optimal and quotient-optimal policy values, both
+evaluated on the original POMDP) is zero at ε ≤ 0.3 for all settings. At ε=0.5 on Hallway, the
+quotient selects a different policy with value gap 0.082, consistent with the bound L
+R
+T ε = 1.0.
+The compression from 5 classes to 3 at ε=0.5 would reduce the effective planning state space by
+40% for planners that operate on history equivalence classes.
+G.19 Initial-Belief Sensitivity
+Table 30: Partition stability under initial-belief perturbation (Tiger full actions, m=1, T =2). ARI
+measured against the uniform-belief (b
+0 
+= [0.5, 0.5]) partition.
+b
+0
+(s
+L
+) ε=0 (classes / ARI) ε=0.3 (classes / ARI) ε=0.5 (classes / ARI)
+0.5 4 / 1.00 4 / 1.00 3 / 1.00
+0.3 4 / 1.00 4 / 1.00 3 / 1.00
+0.1 4 / 1.00 3 / 0.89 3 / 1.00
+0.7 4 / 1.00 4 / 1.00 3 / 1.00
+0.9 4 / 1.00 3 / 0.89 3 / 1.00
+The partition is stable under moderate perturbations of b
+0
+: ARI = 1.0 for b
+0 
+∈ [0.3, 0.7] at all ε.
+Only extreme beliefs (b
+0
+(s
+L
+) ∈ {0.1, 0.9}) at intermediate ε=0.3 produce a different partition (3
+vs. 4 classes, ARI = 0.89), consistent with the continuity of belief posteriors in b
+0
+.
+42
+
+H Notation Reference
+Table 31: Principal notation.
+Symbol Meaning
+M = ⟨S, A, O, P, Z, R, b
+0
+⟩ Finite POMDP
+S, A, O State, action, observation sets
+P (s, a, s
+′
+) Transition kernel P(s
+′ 
+| s, a)
+Z(s
+′
+, a, o) Observation kernel P(o | s
+′
+, a)
+R(s, a) Reward function
+b
+t 
+∈ ∆(S) Belief state at time t
+π = ⟨N, α, β, n
+0
+⟩ Stochastic FSC
+m Memory bound (max FSC nodes)
+T Finite horizon
+Π
+m,T 
+Set of stochastic FSCs with ≤ m nodes
+d
+O 
+Ground metric on observations
+δ
+O 
+Observation resolution threshold
+|O
+δ 
+| δ
+O 
+-covering number of observation space
+Q
+m,T,δ 
+Quotient POMDP under (m, T, δ
+O 
+)-bounded agents
+W
+1 
+1-Wasserstein distance
+D
+W
+m,T 
+(M, N ) Closed-loop Wasserstein pseudometric
+h = (o
+1
+, . . . , o
+t
+) Observation history
+≡
+m,T 
+Exact bounded-interaction equivalence
+[h], [h]
+ε 
+Equivalence class (exact-for-family / ε-approximate)
+Q
+m,T 
+(M ) Quotient POMDP
+¯
+b
+[h] 
+Aggregated belief for class [h]
+V 
+π
+M 
+Value of policy π in POMDP M
+43
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

@@ -1,0 +1,82 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1007/978-1-4471-0147-5",
+    "title": "Automated Theory Formation in Pure Mathematics",
+    "abstract": "",
+    "publicationDate": "2002-01-01",
+    "citations": 178
+  },
+  {
+    "source": "openalex",
+    "id": "W1563537877",
+    "title": "Agent Based Cooperative Theory Formation in Pure Mathematics",
+    "abstract": "The HR program, Colton et al. (1999), performs theory formation in domains of pure mathematics. Given only minimal information about a domain, it invents concepts, make conjectures, proves theorems and ﬁnds counterexamples to false conjectures. We present here a multi-agentversion of HR which may provide a model for how individual mathematicians perform separate investigations but communicate their results to the mathematical community, learning from others as they do. We detail the exhaustive categorisation problem to which we have applied a multi-agent approach.",
+    "publicationDate": "2000-01-01",
+    "citations": 14
+  },
+  {
+    "source": "openalex",
+    "id": "W89400308",
+    "title": "Using model generation in automated concept formation",
+    "abstract": "HR (Colton, 2002) is an Automated Theory Formation (ATF) system which makes extensive use of automated reasoning tools, in particular, the Otter theorem prover (McCune, 1990) and MACE model generator (McCune, 1994). Given a set of initial concepts, each provided with a definition and a set of examples, HR forms a theory about them. HR uses a set of production rules to form new concepts and forms conjectures according to the examples it finds for new concepts. For instance, if the set of examples for the new concept is contained in the set of examples of some old concept, an implication conjecture is generated. Similarly, equivalence and non-existence conjectures can be made. We present here a general first order setting for concept production in ATF, explain a recently implemented user-customisable generic production rule, and report on results in pure mathematics obtained using the new rule. The new concept production method make novel use of MACE, thus extending the combination of reasoning techniques employed in theory formation.",
+    "publicationDate": null,
+    "citations": 3
+  },
+  {
+    "source": "openalex",
+    "id": "10.52202/085713-1298",
+    "title": "Learning Interestingness in Automated Mathematical Theory Formation",
+    "abstract": "We take two key steps in automating the open-ended discovery of new mathematical theories, a grand challenge in artificial intelligence. First, we introduce $\\emph{FERMAT}$, a reinforcement learning (RL) environment that models concept discovery and theorem-proving using a set of symbolic actions, opening up a range of RL problems relevant to theory discovery. Second, we explore a specific problem through $\\emph{FERMAT}$: automatically scoring the $\\emph{interestingness}$ of mathematical objects. We investigate evolutionary algorithms for synthesizing nontrivial interestingness measures. In particular, we introduce an LLM-based evolutionary algorithm that features function abstraction, leading to notable improvements in discovering elementary number theory and finite fields over hard-coded baselines. We open-source the $\\emph{FERMAT}$ environment at this URL(https://github.com/trishullab/Fermat).",
+    "publicationDate": "2025-01-01",
+    "citations": 6
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s10994-006-8259-x",
+    "title": "Mathematical applications of inductive logic programming",
+    "abstract": "",
+    "publicationDate": "2006-05-17",
+    "citations": 33
+  },
+  {
+    "source": "openalex",
+    "id": "10.1006/ijhc.2000.0394",
+    "title": "On the notion of interestingness in automated mathematical discovery",
+    "abstract": "",
+    "publicationDate": "2000-09-01",
+    "citations": 114
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/s00165-012-0264-1",
+    "title": "Discovery of invariants through automated theory formation",
+    "abstract": "Refinement is a powerful mechanism for mastering the complexities that arise when formally modelling systems. Refinement also brings with it additional proof obligations—requiring a developer to discover properties relating to their design decisions. With the goal of reducing this burden, we have investigated how a general purpose automated theory formation tool, HR, can be used to automate the discovery of such properties within the context of the Event-B formal modelling framework. This gave rise to an integrated approach to automated invariant discovery. In addition to formal modelling and automated theory formation, our approach relies upon the simulation of system models as a key input to the invariant discovery process. Moreover we have developed a set of heuristics which, when coupled with automated proof-failure analysis, have enabled us to effectively tailor HR to the needs of Event-B developments. Drawing in part upon case study material from the literature, we have achieved some promising experimental results. While our focus has been on Event-B, we believe that our approach could be applied more widely to formal modelling frameworks which support simulation.",
+    "publicationDate": "2012-10-17",
+    "citations": 12
+  },
+  {
+    "source": "openalex",
+    "id": "10.5281/zenodo.21435134",
+    "title": "ParadigmForge: A Governed Architecture for Machine-Generated Mathematical Theory Formation",
+    "abstract": "ParadigmForge is a governed theory-formation architecture that extends the Bourbaki Engine research program from claim promotion to the generation, testing, refinement, governance, and adversarial validation of candidate mathematical techniques, cross-domain bridges, conceptual languages, and candidate domains. It organises discovery into four escalating levels of novelty (novel technique; cross-domain bridge; new conceptual language; domain genesis) and enforces a single governing principle: high epistemic temperature for exploration, near-zero temperature for promotion. A high-temperature speculative zone (Frontier Atlas, TechniqueForge, BridgeForge, ConceptForge, Experimentarium, DomainFoundry) proposes radical candidates but holds no authority to promote them; a near-zero-temperature trust zone (the Mirador representation, formalization, and CongressBench adversarial review) alone may admit a result into trusted knowledge, and every rejected proposal is retained as structured negative knowledge. Contributions: (i) an operational taxonomy of mathematical novelty; (ii) a typed epistemic representation for techniques, bridges, concepts, failures, and candidate domains, specified as an extension of Mirador; (iii) a discovery-to-promotion workflow separating speculative exploration from trusted knowledge; (iv) a multidimensional novelty model with explicit anti-gaming controls; and (v) ParadigmForgeBench, a four-track evaluation framework for technique-, bridge-, concept-, and domain-level novelty. Status. This is a design-and-protocol paper. ParadigmForge is proposed; it builds on the separately published Mirador and ProofContext prototypes. No ParadigmForge experiment has been run and no empirical result is claimed. Result tables are explicit placeholders; the execution plan is preregistered separately. Source and figures: github.com/maximilianolucius/paradigm-forge",
+    "publicationDate": "2026-07-18",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.4204/eptcs.55.1",
+    "title": "Discovery of Invariants through Automated Theory Formation",
+    "abstract": "Refinement is a powerful mechanism for mastering the complexities that arise when formally modelling systems. Refinement also brings with it additional proof obligations -- requiring a developer to discover properties relating to their design decisions. With the goal of reducing this burden, we have investigated how a general purpose theory formation tool, HR, can be used to automate the discovery of such properties within the context of Event-B. Here we develop a heuristic approach to the automatic discovery of invariants and report upon a series of experiments that we undertook in order to evaluate our approach. The set of heuristics developed provides systematic guidance in tailoring HR for a given Event-B development. These heuristics are based upon proof-failure analysis, and have given rise to some promising results.",
+    "publicationDate": "2011-06-17",
+    "citations": 4
+  },
+  {
+    "source": "openalex",
+    "id": "10.1016/j.jsc.2004.12.003",
+    "title": "Automated conjecture making in number theory using HR, Otter and Maple",
+    "abstract": "",
+    "publicationDate": "2005-03-05",
+    "citations": 13
+  }
+]

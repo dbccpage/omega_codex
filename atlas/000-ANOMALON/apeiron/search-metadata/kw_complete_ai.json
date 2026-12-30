@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2607.09128",
+    "title": "Elusive but Coverable: The Recursion-Theoretic Structure of Complete Abstract Interpretations",
+    "abstract": "We study local completeness and incompleteness of abstract interpretations from a recursion-theoretic perspective. Local completeness weakens global completeness and captures the absence of precision loss for a specific precondition: abstract computation yields exactly what is obtained by abstracting the corresponding concrete computation. This enables compositional reasoning and rules out false positives in verification. We characterize the distinction between static and dynamic program analysis in terms of uniformly decidable operations and observe that the latter is uniformly decidable only for trivial abstractions. We then prove that the class of programs inducing a predicate transformer that is locally complete for a given non-trivial abstract domain is elusive in a precise recursion-theoretic sense: it is a productive set, hence not computably enumerable, and, under mild hypotheses, the same holds for its complement. In particular, the first class lies in $\\Pi^0_2$ and the second in $\\Sigma^0_2$. Unlike the usual examples of $\\Pi^0_2$ properties, we show that the classes of locally complete programs admit decidable coverings. This makes it possible to construct, via program transformation, an effective enumeration of a representative subset of programs that entirely covers this class -- capturing from the outside a class that eludes enumeration from within.",
+    "publicationDate": "2026-07-10T06:33:38.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Elusive but Coverable: The Recursion-Theoretic\nStructure of Complete Abstract Interpretations\nNicklas Carpenter and Roberto Giacobazzi\nUniversity of Arizona\n{npcarpenter | giacobazzi}@arizona.edu\nAbst..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Elusive but Coverable: The Recursion-Theoretic\nStructure of Complete Abstract Interpretations\nNicklas Carpenter and Roberto Giacobazzi\nUniversity of Arizona\n{npcarpenter | giacobazzi}@arizona.edu\nAbst..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2606.19686",
+    "title": "Effect Systems as Abstract Interpretations",
+    "abstract": "Many forms of static reasoning about program behaviours are known in the literature, yet formal relationships are studied surprisingly infrequently. While most type systems are well-known to be captured by abstract interpretations, the situation for type-and-effect systems is, in the general case, unsettled despite strong hypotheses and occasional framing of effect systems as abstract interpretations.\nWe develop a formal relationship between abstract interpretations and a general class of effect systems. First, we describe an embedding of effect quantales into abstract domains. Second, we recover the general form of an effect quantale as an abstract interpretation -- not on states or values, but on event occurrences.",
+    "publicationDate": "2026-06-18T01:23:46.000Z",
+    "votes": 4,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Effect Systems as Abstract Interpretations\nColin S. Gordon\n✉\nDrexel University\nPhiladelphia, USA\ncsgordon@drexel.edu\nAbstract\nMany forms of static reasoning about program behaviours\nare known in the l..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Effect Systems as Abstract Interpretations\nColin S. Gordon\n✉\nDrexel University\nPhiladelphia, USA\ncsgordon@drexel.edu\nAbstract\nMany forms of static reasoning about program behaviours\nare known in the l..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.19126",
+    "title": "A Nonlinear Abstract Domain for Bayesian Neural Networks",
+    "abstract": "Bayesian neural networks (BNNs) explicitly model epistemic uncertainty by leveraging probability distributions over network parameters, making them better suited for risk-aware decision-making. Yet soundly propagating uncertainty through the network and capturing the entire output distribution to support predictive uncertainty quantification remains a fundamental challenge. Existing approaches are either sampling-based, providing no formal guarantees, or propagate only selected statistical properties, such as expectations and entropy, limiting their applicability to general probabilistic queries. To address these challenges, we present the first nonlinear abstract domain for soundly approximating complete probability distributions of BNNs. The abstract domain builds upon a novel marginal collecting concrete semantics that soundly abstracts the classical joint-measure semantics. It combines support partitioning with exponential-affine bounds to represent probability measures, capturing both discrete and continuous components of mixed distributions as well as nonlinear density shapes over bounded and unbounded supports. We develop sound abstract transformers that can efficiently handle high-dimensional affine transformations and nonlinear ReLU activations, while remaining highly parallelizable. We further extend the framework beyond BNNs to support bounded-loop probabilistic programs with Bayesian inference to demonstrate its generality. We implement the resulting abstract interpreter as a GPU-accelerated analyzer. Experimental results show that the framework significantly improves precision over existing probabilistic reasoning approaches while soundly capturing the complete output distribution, demonstrating strong efficiency and scalability.",
+    "publicationDate": "2026-11-14T03:26:59.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...icitly model epistemic uncertainty by leveraging probability distributions\nover network parameters, making them better suited for risk-aware decision-making. Yet soundly propagating\nuncertainty throug..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "A Nonlinear Abstract Domain for Bayesian Neural Networks\nQIUHAN GU, University of Illinois Urbana-Champaign, USA\nGAGANDEEP SINGH, University of Illinois Urbana-Champaign, USA\nBayesian neural networks ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.08349",
+    "title": "Rook interpretations of the Lah numbers",
+    "abstract": "The Stirling numbers of the first and second kinds have well-known interpretations in terms of placements of weak and ordinary rooks on staircase boards, respectively. We give five proofs that the Lah numbers count placements of non-attacking rooks on a double staircase board. One of the proofs recovers another rook interpretation on a rectangular board. We also consider $m$-fold staircases, relating their rook numbers to matrix products of Stirling numbers, and show that both rook interpretations of the Lah numbers extend to their $q$-analogues.",
+    "publicationDate": "2026-12-04T21:53:13.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...ska 8, 6000 Koper,\nSlovenia\n3\nUniversity of Primorska, UP IAM, Muzejski trg 2, 6000 Koper, Slovenia\nAbstract. The Stirling numbers of the first and second kinds have\nwell-known interpretations in term..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "ROOK INTERPRETATIONS OF THE LAH NUMBERS\nMISLAV BRNETI \n´\nC\n1\n, VEDRAN KR \nˇ\nCADINAC\n1\n, TOMA\nˇ\nZ PISANSKI\n2,3\n,\nMATEJ VOJVODI \n´\nC\n1\n, AND MARKO ZWICKER\n1\n1\nUniversity of Zagreb Faculty of Science, De..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.18383",
+    "title": "Self-Interpretations and Kraj\\'ı{č}ek-Theories",
+    "abstract": "We study self-interpretations of theories and their connection to Kraj\\'ıček-theories. Our two main results are the following. Firstly, if the self-interpretations of a theory form a group in the category ${\\sf INT}_3$ of theories and interpretations, then the theory is a Kraj\\'ıček-theory. Secondly, a sequential theory is a Kraj\\'ıček-theory iff all its self-interpretations are initial. Here initiality of the interpretation $K$ means roughly that its internal interpretations of the weak theory ${\\sf S}^1_2$ are initial in all interpretations of ${\\sf S}^1_2$.",
+    "publicationDate": "2026-11-13T16:27:08.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "SELF-INTERPRETATIONS AND KRAJ´I ˇCEK-THEORIES\nALBERT VISSER\nAbstract. We study self-interpretations of theories and their connection to\nKraj´ıˇcek-theories. Our two main results are the following. Fir..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "SELF-INTERPRETATIONS AND KRAJ´I ˇCEK-THEORIES\nALBERT VISSER\nAbstract. We study self-interpretations of theories and their connection to\nKraj´ıˇcek-theories. Our two main results are the following. Fir..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.collatz-real-matrix-barrier",
+    "title": "Real Matrix Interpretations Remove No Rule of collatz-T",
+    "abstract": "Every finite-dimensional nonnegative real matrix family weakly orienting all eleven rules of collatz-T in written order satisfies $\\sup_{n \\ge 0} e_i^T M_L U^n (M_1 + M_2) M_R e_j < \\infty$ for all $0 < \\theta < 1$ and $(i, j)$ with no diagonal assumption, where $U = (1-\\theta)P + \\theta Q$ blends the binary and ternary means (Theorem A). Paired with a canonical mean-firings bound, this rules out strict orientation among interpretations weakly orienting all eleven rules of collatz-T or its reversal by FSCD 2026 core interpretations for strings over product-closed domains $D \\ni I_N$ ($E_I, M_I$) and unary terms over $E_I, M_I$, WST 2007 corner, Endrullis–Waldmann–Zantema linear/affine (both orders), and vector forms (Corollary 1). Under the corresponding weak-orientation hypotheses with no diagonal bound, strict first-component orientation fails for the top rules and essential dependency pairs, answering the nonnegative rational and real affine cases of Nashida’s Q5(c) in all three forms of Theorem 9.2. Outside inputs are Bell (2006) and Thiemann et al.\\ (2026, Lemma 24). Corollary 1 is derived in Lean 4 from Theorem A and the strictness reduction of Lemmas 2.1 and 2.2, which enter as hypotheses; their proofs are not formalized. Other semirings, nonlinear interpretations, other systems, and the Collatz conjecture remain open.",
+    "publicationDate": "2026-12-09T00:00:00.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...RCID https://orcid.org/0009-0006-7538-4661\n11 December 2026 · v1.16.1 · Preprint, not peer reviewed\nAbstract\nEvery finite-dimensional nonnegative real matrix family weakly orienting all eleven rules o..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Real Matrix Interpretations Remove No Rule of\ncollatz-T\nBlended-Mean Boundedness with No Diagonal Assumption and a Barrier for the FSCD 2026\nCore Matrix Classes\nErno Pirinen\nORCID https://orcid.org/00..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.14552",
+    "title": "Piecewise Interpretations in Many-Sorted Logic",
+    "abstract": "Piecewise interpretations, introduced by Visser, generalize ordinary interpretations between first-order theories by allowing formulae to be interpreted using disjoint unions of definable sets. This makes it possible to capture natural constructions, such as the projective completion of an affine plane, but also leads to a notion of equivalence of theories, namely piecewise bi-interpretability. We develop the theory of piecewise interpretations systematically in the many-sorted setting. Each piecewise interpretation induces a semantic dual, a functor between categories of models. In addition, we introduce a syntactic notion of morphism between piecewise interpretations, which likewise has a semantic dual. Using these semantic duals, we collect theories, piecewise interpretations, and morphisms between them into a bicategory, in particular defining a well-behaved notion of composition of interpretations, associative up to coherent isomorphism. As an application, we consider a familiar idea, championed by Quine, namely that one can replace any many-sorted theory with a corresponding single-sorted one by replacing sorts with sortal predicates. We show that this leads to a biequivalence between the developed bicategories of theories with finitely many sorts and single-sorted theories, thereby providing an argument for the dispensability of sorts.",
+    "publicationDate": "2026-11-02T10:01:29.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Piecewise Interpretations in Many-Sorted Logic\nBenjamin Zayton\n∗\nAbstract\nPiecewise interpretations, introduced by Visser, generalize ordinary interpretations\nbetween first-order theories by allowing ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Piecewise Interpretations in Many-Sorted Logic\nBenjamin Zayton\n∗\nAbstract\nPiecewise interpretations, introduced by Visser, generalize ordinary interpretations\nbetween first-order theories by allowing ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.08474",
+    "title": "Limitations of Interpretations in Semiring Semantics",
+    "abstract": "Interpretations have been widely used in the study of provenance of queries on semiring-annotated databases. Here, we consider two different interpretation-based semantics for first-order formulas in negation normal form, namely, the canonical-interpretation semantics and the compatible-interpretation semantics. We show that the resulting query languages cannot express the monus operation on semiring-annotated relations, when the annotations come from a positive semiring with monus and with at least three elements in its universe. Consequently, the semantics of SQL cannot be captured using the interpretation-based semantics considered here.",
+    "publicationDate": "2026-11-05T18:56:32.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "....edu.au\nPhokion G. Kolaitis\nUniversity of California Santa Cruz\nkolaitis@ucsc.edu\nNovember 20, 2026\nAbstract\nInterpretations have been widely used in the study of provenance of queries on semiring-\nan..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Limitations of Interpretations in Semiring Semantics\nGuillermo Badia\nUniversity of Queensland\ng.badia@uq.edu.au\nPhokion G. Kolaitis\nUniversity of California Santa Cruz\nkolaitis@ucsc.edu\nNovember 20, 2..."
+      }
+    ]
+  }
+]

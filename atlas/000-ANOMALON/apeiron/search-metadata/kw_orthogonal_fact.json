@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2611.29924",
+    "title": "Orthogonal lifting and amenability in ultrapowers",
+    "abstract": "Let $\\mathcal{M}$ be a type $\\mathrm{II}_1$ factor and let $\\omega$ be a free ultrafilter on $\\mathbb{N}$. We prove that any two orthogonal separable amenable von Neumann subalgebras in the ultrapower $\\mathcal{M}^{\\omega}$ admit orthogonal finite-dimensional lifts. In particular, two independent unitary operators in $\\mathcal{M}^\\omega$ admit independent finite-spectrum representatives. We also show that the orthogonal lifting can fail whenever one of the subalgebras is nonamenable and Connes-embeddable.",
+    "publicationDate": "2026-11-23T02:26:49.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "ORTHOGONAL LIFTING AND AMENABILITY IN\nULTRAPOWERS\nMINGHUI MA, WENMING WU, AND YIFENG YE\nAbstract. Let M be a type II\n1 \nfactor and let ω be a free ultrafilter on N. We\nprove that any two orthogonal se..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "ORTHOGONAL LIFTING AND AMENABILITY IN\nULTRAPOWERS\nMINGHUI MA, WENMING WU, AND YIFENG YE\nAbstract. Let M be a type II\n1 \nfactor and let ω be a free ultrafilter on N. We\nprove that any two orthogonal se..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2611.27838",
+    "title": "Elementary Factorization For Continuous Orthogonal Matrices",
+    "abstract": "We prove that every nullhomotopic continuous map, from a finite-dimensional normal topological space X to the complex special orthogonal group, is a product of elementary orthogonal matrices with entries in the ring of continuous functions. The number of factors is bounded by a constant depending only on the size of the matrices and the covering dimension of X. The same factorization result holds for nullhomotopic special orthogonal matrices with entries in a unital commutative Banach algebra.",
+    "publicationDate": "2026-11-20T16:56:05.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "ELEMENTARY FACTORIZATION FOR CONTINUOUS ORTHOGONAL\nMATRICES\nGAOFENG HUANG AND PHAN QUOC BAO TRAN\nAbstract. We prove that every nullhomotopic continuous map, from a finite-dimensional\nnormal topologica..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "ELEMENTARY FACTORIZATION FOR CONTINUOUS ORTHOGONAL\nMATRICES\nGAOFENG HUANG AND PHAN QUOC BAO TRAN\nAbstract. We prove that every nullhomotopic continuous map, from a finite-dimensional\nnormal topologica..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.04379",
+    "title": "MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression",
+    "abstract": "Sparse dictionary learning has shown advantages over SVD-based compression by providing a more flexible weight representation, yet loss-aware formulations have remained largely confined to low-rank methods. We introduce $\\mathbf{MORS}$, a loss-aware sparse dictionary learning framework that incorporates second-order information from a Kronecker-factored empirical Fisher approximation into both the factorization objective and compression allocation. MORS optimizes the factorization directly in the original weight domain while constraining the dictionary to be orthogonal under the activation-side curvature metric. The general formulation supports full output-side curvature, while a diagonal surrogate decouples sparse support selection and admits efficient closed-form updates. Across diverse model families and compression ratios, MORS consistently outperforms strong SVD-based baselines, establishing loss-aware sparse dictionary compression as a competitive alternative to low-rank factorization.",
+    "publicationDate": "2026-11-27T07:51:21.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "MORS: METRIC-ORTHOGONAL SPARSE FACTORIZA-\nTION FOR LOSS-AWARE LLM COMPRESSION\nDenis Makhov\n1,2∗\n, Magauiya Zhussip\n1,2\n, Stamatis Lefkimmiatis\n1,2\n1\nMWS AI, \n2\nITMO University\n∗\nCorresponding author: ..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...tes second-order\ninformation from a Kronecker-factored empirical Fisher approximation into both\nthe factorization objective and compression allocation. MORS optimizes the fac-\ntorization directly in t..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.29261",
+    "title": "Factorization Systems on $\\infty$-Categories: Un/Straightening and Monadicity",
+    "abstract": "We prove two structural results about factorization systems on $\\infty$-categories. Firstly, we classify factorization systems on the total spaces of a class of fibrations of $\\infty$-categories in terms of factorization systems on the base and the fibers. This will be interpreted as an un/straightening equivalence for $\\infty$-categories equipped with a factorization system, using Juran's double $\\infty$-categorical framework. Along the way, we develop the general theory of lifting through faithful functors of $n$-uple $\\infty$-categories. Secondly, we prove that the forgetful functor from $\\infty$-categories equipped with a factorization system to $\\infty$-categories is a monadic right adjoint.",
+    "publicationDate": "2026-08-29T13:33:48.000Z",
+    "votes": 1,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...sm in C factors as an egressive morphism followed by an\ningressive morphism and the two classes are orthogonal, i.e. every lifting problem\na x\nb y\nadmits a unique solution. In the presence of the form..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "FACTORIZATION SYSTEMS ON ∞-CATEGORIES: UN/STRAIGHTENING AND MONADICITY\nTHORGER GEIẞ\nAbstract. We prove two structural results about factorization systems on ∞-categories. Firstly, we classify\nfactoriz..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.25790",
+    "title": "Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting?",
+    "abstract": "Recovering 3D structure from 2D landmarks without 3D supervision is fundamentally ill-posed. Classical non-rigid reconstruction methods address this ambiguity through explicit structural priors, yet modern neural 2D-to-3D lifting approaches succeed largely without them. This raises a fundamental question: what inductive biases enable neural networks to learn meaningful 3D structure from 2D observations alone? We investigate this question through deep linear networks, showing that depth alone can provide a powerful inductive bias for unsupervised 3D lifting. We relate this behaviour to the spectral properties of both the input 2D landmarks and predicted 3D shapes, connecting the effectiveness of deep linear networks to their implicit low-rank bias. Leveraging these insights, we train a linear model with only 1,785 parameters on Human3.6M and no explicit 3D supervision that outperforms several RGB-based foundation models with billions of parameters, demonstrating exceptional parameter efficiency. We introduce endpoint activated networks, with a retained deep linear core to incorporate limited nonlinearity in improving lifting across more diverse object categories. On PASCAL3D+, these models significantly outperform established nonlinear lifting approaches such as PAUL and even get close to 2DLFM-level performance using a fraction of the parameters. Our findings establish deep linear networks as an effective foundation for parameter-efficient unsupervised 3D lifting, with limited nonlinearity extending their performance when greater expressivity is required.",
+    "publicationDate": "2026-12-16T02:56:47.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting?\nIrhas Gill Ravi Garg Mahalakshmi Sabanayagam Hemanth Saratchandran Simon Lucey\nAustralian Institute of Machine Learning\nAde..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...il-\nities, RGB-based foundation models still struggle with lift-\ning semantic keypoints compared to lifting networks (Fig-\nure 1). This motivates exploring 2D-to-3D lifting as an\nalternative approach ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.39317",
+    "title": "Orthogonal Model Structures",
+    "abstract": "This paper studies orthogonal model structures, i.e., model structures such that a lifting in the Lifting axiom is unique. Cofibrant (fibrant) objects are defined without initial (terminal) objects. For an orthogonal model structure on a category with enough cofibrant objects and fibrant objects, it is proved that the homotopy category is equivalent to the full subcategory of cofibrant-fibrant objects. TTF model structures, bi-reflective model structures, and torsion model structures, are introduced. They are all orthogonal. One to one correspondences between TTF model structures and TTF triples in an abelian category, bi-reflective model structures and bi-reflective pairs in any category, and torsion model structures and twin torsion pairs in an abelian category, are established in a constructive way. Torsion model structures on a poset, on the category of $G$-sets, and on the category of topological groups, are also constructed. The homotopy categories of all these model structures are computed. In particular, the homotopy category of a TTF model structure is an abelian category.",
+    "publicationDate": "2026-09-30T08:56:11.000Z",
+    "votes": 5,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "ORTHOGONAL MODEL STRUCTURES\nYANG GAO, YU-XIAO YANG, PU ZHANG\n∗\nSCHOOL OF MATHEMATICAL SCIENCES\nSHANGHAI JIAO TONG UNIVERSITY, SHANGHAI 200240, CHINA\nAbstract. This paper studies orthogonal model struc..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...y.\nKeywords: (orthogonal, TTF, bi-reflective, torsion) model structure; (weak, orthogonal,\ntorsion) factorization system; homotopy category; TTF triple; bi-reflective pair; twin torsion\npair\n2020 Math..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.11326",
+    "title": "Minimal factorization of symmetric matrices over finite chain rings",
+    "abstract": "In this paper, we aim to extend the minimal matrix factorization problem introduced by Lempel to finite chain rings and establish its connection to the shortest self-orthogonal embedding problem for linear codes over finite chain rings. For finite chain rings of odd characteristic, we show that a factorization A=BB^T always exists and completely determine the minimum number of columns of B. For finite chain rings of even characteristic, we provide conditions for the existence of such a factorization and establish tight bounds on the minimum number of columns of B whenever a factorization exists. In particular, when the characteristic is two, we determine the exact minimum number of columns of B. We also apply these results to the shortest self-orthogonal embedding problem in coding theory. We determine the exact minimum number of columns that must be appended to a generator matrix to obtain a self-orthogonal code when the characteristic is odd or two, and obtain bounds when the characteristic is even and greater than two. Moreover, for a given self-orthogonal code over a finite chain ring, we provide a range of lengths such that, for every length in this range, there exists a code whose shortest self-orthogonal embedding is the given self-orthogonal code.",
+    "publicationDate": "2026-12-07T15:43:49.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "...roblem introduced\nby Lempel to finite chain rings and establish its connection to the shortest self-orthogonal\nembedding problem for linear codes over finite chain rings. For finite chain rings of odd..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Minimal factorization of symmetric matrices over finite\nchain rings\nJunmin An\n∗\n, Jon-Lark Kim\n†\n, Hongwei Liu\n‡\n, Jinquan Luo\n§\nAbstract\nIn this paper, we aim to extend the minimal matrix factorizati..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2609.07678",
+    "title": "Piñeiro mixed orthogonal polynomials and bidiagonal factorization",
+    "abstract": "We study mixed multiple orthogonal polynomials associated with rank-one matrices of measures and their recurrence relations. On the step line we identify the corresponding banded recurrence matrix through the Gauss--Borel factorization of the moment matrix. Elementary Christoffel transformations lead to a factorization of this recurrence matrix into lower and upper bidiagonal factors. For the mixed Piñeiro system we derive contour-integral and generalized hypergeometric representations and formulas for the recurrence and factorization coefficients.",
+    "publicationDate": "2026-09-07T16:03:40.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "PIÑEIRO MIXED ORTHOGONAL POLYNOMIALS AND BIDIAGONAL\nFACTORIZATION\nAMÍLCAR BRANQUINHO\n1\n, JUAN E. F. DÍAZ\n2\n, ANA FOULQUIÉ-MORENO\n3\n, AND MANUEL MAÑAS\n4\nAbstract. We study mixed multiple orthogonal pol..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "PIÑEIRO MIXED ORTHOGONAL POLYNOMIALS AND BIDIAGONAL\nFACTORIZATION\nAMÍLCAR BRANQUINHO\n1\n, JUAN E. F. DÍAZ\n2\n, ANA FOULQUIÉ-MORENO\n3\n, AND MANUEL MAÑAS\n4\nAbstract. We study mixed multiple orthogonal pol..."
+      }
+    ]
+  }
+]

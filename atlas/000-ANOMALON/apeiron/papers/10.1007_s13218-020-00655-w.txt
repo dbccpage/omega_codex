@@ -1,0 +1,12 @@
+# LETHE: Forgetting and Uniform Interpolation for Expressive Description Logics
+Patrick Koopmann
+2020-04-13 · 42 citations
+DOI: https://doi.org/10.1007/s13218-020-00655-w
+PDF: https://link.springer.com/content/pdf/10.1007/s13218-020-00655-w.pdf
+
+Uniform interpolation and forgetting describe the task of projecting a given ontology into a user-specified vocabulary, that is, of computing a new ontology that only uses names from a specified set of names, while preserving all logical entailments that can be expressed with those names. This is useful for ontology analysis, ontology reuse and privacy. Lethe is a tool for performing uniform interpolation on ontologies in expressive description logics, and it can be used from the command line, using a graphical interface, and as a Java library. It furthermore implements methods for computing logical difference and performing abduction using uniform interpolation. We present the tool together with an evaluation on a varied corpus of realistic ontologies.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

@@ -1,0 +1,146 @@
+[
+  {
+    "source": "alphaxiv",
+    "id": "2610.07927",
+    "title": "Topological and Geometric Perspectives on Homomorphism Indistinguishability",
+    "abstract": "Two graphs $G$ and $H$ are homomorphism indistinguishable over a graph class $\\mathcal{F}$ if, for every graph $F \\in \\mathcal{F}$, the number of homomorphisms from $F$ to $G$ is equal to the number of homomorphisms from $F$ to $H$. Lovász (Acta Mathematica Academiae Scientiarum Hungarica, 1967) showed that two graphs are isomorphic if, and only if, they are homomorphism indistinguishable over all graphs. Subsequently, homomorphism indistinguishability relations of a long list of natural graph classes have been equated with natural graph isomorphism relaxations.\nGiven the wealth of such results, Atserias, Kolaitis, &amp; Wu (LICS 2021) asked for an axiomatic characterisation of homomorphism indistinguishability relations. By exhibiting topological and geometric structure associated with homomorphism indistinguishability, we derive such an axiomatic characterisation. Here, a central ingredient is a novel characterisation of graph parameters of the form $\\hom(F, \\star)$ for some graph $F$ alternative to a previous result of Lovász &amp; Schrijver (JCTA 2010). Moreover, we investigate the topology of homomorphism indistinguishability and discuss repercussions for the Ulam--Kelly Reconstruction Conjecture.",
+    "publicationDate": "2026-10-06T08:05:23.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Topological and Geometric Perspectives on\nHomomorphism Indistinguishability\nJosse van Dobben de Bruyn\n1\n, Jérémie Marquès\n2\n, David E. Roberson\n3\n,\nTim Seppelt\n4\n, Gian Luca Spitzer\n5\n, and Peter Zema..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Topological and Geometric Perspectives on\nHomomorphism Indistinguishability\nJosse van Dobben de Bruyn\n1\n, Jérémie Marquès\n2\n, David E. Roberson\n3\n,\nTim Seppelt\n4\n, Gian Luca Spitzer\n5\n, and Peter Zema..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.39923",
+    "title": "Weighted Homomorphism Counts and Semiring Semantics: What Makes a Count Count?",
+    "abstract": "We develop the theory of graph homomorphism counting and homomorphism indistinguishability over arbitrary commutative semirings. Up to now, most of the work connecting logic and homomorphism counting has focused on unweighted graphs and evaluation of homomorphism counts in either the Boolean semiring or in the natural numbers. Generalisations of this framework to other semirings and to weighted graphs have been called for several times, for instance by (Grohe, LICS 2020), (Atserias, Kolaitis &amp; Wu, LICS 2021), and (ten Cate, Dalmau, Kolaitis &amp; Wu, ICDT 2024). We investigate in which semirings, apart from the natural numbers, homomorphism indistinguishability over graphs of bounded treedepth, or treewidth, captures equivalence in first-order logic with semiring semantics of bounded quantifier rank, or bounded variable number, respectively. This yields generalisations of results by Grohe (2020) and Dvořák (2010). Secondly, we study in which semirings it is possible to distinguish all graphs up to isomorphism by homomorphism counts, generalising a classic result of Lovász (1967). In all these cases, we determine the exact algebraic properties of semirings that are necessary and sufficient for the results to hold - and hence measure a semiring's capacity to count.\nFinally, we establish a general preservation theorem for homomorphism query algorithms, showing that query algorithms over \"strong\" semirings, which can count, can be reduced to query algorithms over weaker non-counting semirings, whenever the recognised graph class satisfies suitable closure properties. This generalises the main result of (ten Cate, Dalmau, Kolaitis &amp; Wu, ICDT 2024) beyond the semirings $\\mathbb{N}$ and $\\mathbb{B}$.",
+    "publicationDate": "2026-12-23T20:13:47.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Weighted Homomorphism Counts and Semiring\nSemantics: What Makes a Count Count?\nSophie Brinke\nRWTH Aachen University\nAnuj Dawar\nUniversity of Cambridge\nBenedikt Pago\nUniversity of Cambridge\n18.12.2026\n..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...sult by Lovász from 1967, which identifies isomorphism of undirected graphs with their\nhomomorphism indistinguishability. More precisely, Lovász’ theorem establishes that two graphs\nG and H are isomor..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2608.13382",
+    "title": "A Dense Weisfeiler-Leman Algorithm for Deciding Bounded-Cliquewidth Homomorphism Indistinguishability",
+    "abstract": "Two graphs $G$ and $H$ are homomorphism indistinguishable over a graph class $\\mathcal{F}$ if they admit the same number of homomorphisms from every graph in $\\mathcal{F}$. A wide range of relaxations of graph isomorphism arise this way: isomorphism itself over the class of all graphs [Lovász, Acta Math. Hung. 1967], equivalence under the $k$-dimensional Weisfeiler-Leman algorithm over the graphs of treewidth $\\leq k$ [Dvořák, J. Graph Theory 2010], and quantum isomorphism over planar graphs [Mančinska-Roberson, FOCS 2020]. Since the class $\\mathcal{F}$ is typically infinite, it is not clear a priori whether homomorphism indistinguishability over $\\mathcal{F}$ is decidable; for planar graphs it is undecidable. Every class for which decidability was previously known is sparse.\nWe give the first decidability results for dense graph classes: We introduce the dense Weisfeiler-Leman algorithm that decides homomorphism indistinguishability over the class of graphs of cliquewidth $\\leq k$, the dense counterpart of treewidth. This relation was not previously known to be decidable. The algorithm colors $k$-tuples of vertex subsets rather than $k$-tuples of vertices.\nBeyond the class of all graphs of cliquewidth $\\leq k$, we prove a general meta-theorem: homomorphism indistinguishability over every $\\mathsf{CMSO}_1$-definable graph class of bounded cliquewidth is decidable, in randomized exponential time. For classes of bounded linear cliquewidth the bound improves to $\\mathsf{PSPACE}$, and we show this is tight by exhibiting such a class for which the problem is $\\mathsf{PSPACE}$-complete. These are the first general algorithms for homomorphism indistinguishability over dense graph classes.",
+    "publicationDate": "2026-08-13T15:41:58.000Z",
+    "votes": 2,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "A Dense Weisfeiler–Leman Algorithm for\nDeciding Bounded-Cliquewidth\nHomomorphism Indistinguishability\nRadu Curticapean\n1,2\n, Daniel Neuen\n3\n, Amir Nikabadi\n1\n, Tim Seppelt\n1\n, and\nBen Young\n1\n1\nIT Uni..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "A Dense Weisfeiler–Leman Algorithm for\nDeciding Bounded-Cliquewidth\nHomomorphism Indistinguishability\nRadu Curticapean\n1,2\n, Daniel Neuen\n3\n, Amir Nikabadi\n1\n, Tim Seppelt\n1\n, and\nBen Young\n1\n1\nIT Uni..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.25378",
+    "title": "Oracularized Quantum Isomorphism and Homomorphism Counts from String Graphs",
+    "abstract": "Mančinska and Roberson showed that two finite graphs are quantum isomorphic in the commuting-operator framework if and only if they have equal homomorphism counts from every planar graph. We establish an analogous characterization for string graphs, the intersection graphs of curves in the plane. We study an oracularized variant of the graph isomorphism game, in which players may be queried about edges as well as vertices, and prove that two graphs admit a perfect commuting-operator strategy for this game if and only if they have equal homomorphism counts from every string graph.\nOur proof extends the quantum group-theoretic approach of Mančinska and Roberson, replacing Banica's quantum automorphism groups with Bichon's. We show that Bichon's additional commutation relations correspond to adjoining a single edge-swap generator to the category of planar bilabelled graphs, and that the unlabelled, loopless graphs in the resulting category are precisely the string graphs. We also show that oracularized quantum isomorphism is strictly weaker than classical isomorphism and strictly stronger than quantum isomorphism, both in the tensor-product and commuting operator frameworks.\nFinally, we prove that oracularized quantum isomorphism is undecidable in both the finite-dimensional tensor-product and commuting-operator frameworks. Consequently, homomorphism indistinguishability over string graphs is undecidable.",
+    "publicationDate": "2026-12-15T19:23:34.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Oracularized Quantum Isomorphism and Homomorphism Counts\nfrom String Graphs\nPrem Nigam Kar Amin Karamlou\nkarpremnigam@gmail.com a.karamlou@ucl.ac.uk\nNihil Shah Peter Zeman\nnihil.shah@cl.cam.ac.uk pete..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...he finite-\ndimensional tensor-product and commuting-operator frameworks. Consequently, homomorphism\nindistinguishability over string graphs is undecidable.\n1\narXiv:2612.25378v1 [quant-ph] 15 Dec 2026"
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2607.07934",
+    "title": "Homomorphism Indistinguishability Beyond Graphs: Relational Weisfeiler--Leman and Hypertree Width",
+    "abstract": "The Weisfeiler--Leman (WL) algorithm is one of the most influential heuristics for the graph isomorphism problem. The expressive power of WL has been extensively studied in the contexts of descriptive complexity, logics, graph neural networks, and the theory of homomorphism indistinguishabily. Notably, two graphs are indistinguishable by the $k$-dimensional WL algorithm if and only if they are indistinguishable by homomorphism-counts from graphs of treewidth at most $k$. An intrinsic question is to find a natural version of the WL algorithm for relational structures of higher arity admitting an equivalent characterisation via homomorphism indistinguishability along bounded generalised hypertree width (GHW). Scheidt and Schweikardt solved this for $k=1$ by defining the RCR algorithm and showing indistinguishability from $\\alpha$-acyclic structures.\nIn this work, we resolve this for all $k\\ge1$: we develop a $k$-dimensional version of RCR ($k$-RCR for short) and show that two structures $\\mathcal A$ and $\\mathcal B$ are indistinguishable by $k$-RCR if and only if they have the same number of homomorphisms from all structures $\\mathcal C$ of generalised hypertreewidth at most $k$. Furthermore, we show that on a structure $\\mathcal A$ over a fixed signature, with $\\mathsf{ghw}(\\mathcal{A})\\leq k$, $k$-RCR runs in $O(\\|\\mathcal A\\|^k\\cdot\\log(\\|\\mathcal A\\|))$, where $\\|\\mathcal A\\|$ is the number of all tuples that appear in the relations of $\\mathcal A$.",
+    "publicationDate": "2026-07-08T21:30:51.000Z",
+    "votes": 9,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Homomorphism Indistinguishability Beyond Graphs:\nRelational Weisfeiler–Leman and Hypertree Width\nPanagiotis Aivasiliotis #\nHasso Plattner Institute, University of Potsdam\nHubie Chen #\nDepartment of In..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "Homomorphism Indistinguishability Beyond Graphs:\nRelational Weisfeiler–Leman and Hypertree Width\nPanagiotis Aivasiliotis #\nHasso Plattner Institute, University of Potsdam\nHubie Chen #\nDepartment of In..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.30944",
+    "title": "Oddomorphing a Vortex: A Proof of the Weak Roberson Conjecture",
+    "abstract": "Two graphs $G$ and $H$ are homomorphism indistinguishable over a graph class $\\mathcal{F}$ if $G$ and $H$ admit the same number of homomorphisms from every graph $F \\in \\mathcal{F}$. A classical result by Lovász (1967) shows that two graphs $G$ and $H$ are isomorphic if and only if they are homomorphism indistinguishable over all graphs. More recently, characterisations of quantum isomorphism and logical equivalences as homomorphism indistinguishability relations over natural graph classes have motivated building a theory of homomorphism indistinguishability.\nA cornerstone of this theory is a conjecture of Roberson asserting that homomorphism indistinguishability over every proper minor-closed graph class is a relation strictly coarser than graph isomorphism. We prove this conjecture using Roberson's oddomorphisms and the graph minor structure theory of Robertson--Seymour.",
+    "publicationDate": "2026-12-18T15:09:42.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "... Denmark\n5\nIT-Universitetet i København, Denmark\n21st December 2026\nAbstract\nTwo graphs G and H are homomorphism indistinguishable over a graph class F if G and\nH \nadmit the same number of homomorphis..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...s. More recently, characterisations of\nquantum isomorphism and logical equivalences as homomorphism indistinguishability\nrelations over natural graph classes have motivated building a theory of homomo..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2610.09042",
+    "title": "Distinguishing graphs with simple spectrum by homomorphism counts",
+    "abstract": "We study which graph classes determine every graph with simple spectrum up to isomorphism by homomorphism counts from their members. We show that such a class has unbounded treewidth and Euler genus and contains a graph with the complete graph on seven vertices as a minor. To prove these conditions, we construct pairs of non-isomorphic cospectral graphs with simple spectrum, each bipartite, nonsingular and of maximum degree at most six. The construction attaches rooted trees to Cai-Furer-Immerman graphs and preserves homomorphism indistinguishability over every minor-closed class. We then prove that subcubic homomorphism counts determine every graph whose adjacency matrix has kernel dimension at most one. This extends the known result for nonsingular graphs and applies to all graphs with simple spectrum. We also prove that two graphs have the same subcubic homomorphism counts if and only if they have the same number of vertices and there is a bijective linear isometry between the images of their adjacency matrices that intertwines the adjacency operators and preserves the coordinatewise trilinear forms. Finally, we prove that homomorphism counts from the single-vertex graph and from subdivisions of any sequence of connected cubic graphs have the same distinguishing power as subcubic homomorphism counts if every complete graph is a minor of some member of the sequence.",
+    "publicationDate": "2026-10-06T19:43:12.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Distinguishing graphs with simple spectrum by\nhomomorphism counts\nTakanori Maehara\n∗\n21st October 2026\nAbstract\nWe study which graph classes distinguish any two non-isomorphic graphs with\nsimple spect..."
+      },
+      {
+        "pageNumber": 1,
+        "snippet": "...six by attaching rooted trees to Cai–F¨urer–\nImmerman graphs. The attachments preserve homomorphism indistinguishability over\nany minor-closed class over which the original pair is indistinguishable. ..."
+      }
+    ]
+  },
+  {
+    "source": "alphaxiv",
+    "id": "2612.26784",
+    "title": "Geometric phases controlled by spatial indistinguishability",
+    "abstract": "The best-known geometric signature of quantum statistics, the exchange phase, is fixed at $0$ or $\\pi$ and requires the particles to be swapped. We show that the degree of spatial indistinguishability of two identical particles enters their geometric phase continuously, with no exchange or braiding. An exact decomposition shows that the spatial overlap $x$ and the statistics $\\eta=\\pm1$ fix the weights with which the exchange-symmetric and antisymmetric internal sectors carry the Berry connection. For qubits under collective cyclic evolutions this gives a universal law: the geometric phase of distinguishable particles is rescaled by $(1+\\eta x)/(1+\\eta x\\mu)$, $\\mu$ being the internal overlap, so bosons enhance it and fermions quench it. Noncyclic phases, acquired when the internal states of both particles are rotated by an angle $\\Omega$, probe two-body exchange correlations invisible to any one-body measurement and develop topological singularities whose position is set by $x$: a unit-winding vortex at $x=\\mu$ for fermions and a nodal line $x=\\cot^2(\\Omega/2)$ for orthogonally polarized bosons. These yield calibration-free indistinguishability meters, a witness of exchange symmetry, and rotation sensing that is enhanced by bosonic and suppressed by fermionic overlap. We propose a linear-optics implementation.",
+    "publicationDate": "2026-12-16T15:28:07.000Z",
+    "votes": 0,
+    "snippets": [
+      {
+        "pageNumber": 1,
+        "snippet": "Geometric phases controlled by spatial indistinguishability\nGiorgia Comparato,\n1 \nAlberto Ferrara,\n1 \nEnrico Russo,\n1, 2 \nFarzam Nosrati,\n1, 3, 4 \nand Rosario Lo Franco\n1\n1\nDipartimento di Ingegneria,..."
+      },
+      {
+        "pageNumber": 2,
+        "snippet": "...stinguishable particles end in an or-\nthogonal state (Sec. S2 [35]). This is in line with spa-\ntial indistinguishability defined relative to localized op-\nerations [26, 28].\nUniversal law for qubits—L..."
+      }
+    ]
+  }
+]

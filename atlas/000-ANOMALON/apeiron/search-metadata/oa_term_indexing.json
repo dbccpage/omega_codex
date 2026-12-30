@@ -1,0 +1,98 @@
+[
+  {
+    "source": "openalex",
+    "id": "10.1016/0898-1221(76)90002-x",
+    "title": "Complexity and related enhancements for automated theorem-proving programs",
+    "abstract": "",
+    "publicationDate": "1976-01-01",
+    "citations": 118
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/3-540-61040-5",
+    "title": "Term Indexing",
+    "abstract": "",
+    "publicationDate": "1995-01-01",
+    "citations": 35
+  },
+  {
+    "source": "openalex",
+    "id": "W1786880746",
+    "title": "Term Indexing for the LEO-II Prover",
+    "abstract": "We present a new term indexing approach which shall support efficient automated theorem proving in classical higher order logic. Key features of our indexing method are a shared representation of terms, the use of partial syntax trees to speedup logical computations and indexing of subterm occurrences. For the implementation of explicit substitutions, additional support is offered by indexing of bound variable occurrences. A preliminary evaluation of our approach shows some encouraging first results. 1",
+    "publicationDate": "2006-01-01",
+    "citations": 10
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-540-71070-7_14",
+    "title": "LEO-II - A Cooperative Automatic Theorem Prover for Classical Higher-Order Logic (System Description)",
+    "abstract": "",
+    "publicationDate": "2008-01-01",
+    "citations": 104
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/321850.321859",
+    "title": "Automated Theorem-Proving for Theories with Simplifiers Commutativity, and Associativity",
+    "abstract": "To prove really difficult theorems, resolution principle programs need to make better inferences and to make them faster. An approach is presented for taking advantage of the structure of some special theories. These are theories with simplifiers, commutativity, and associativity, which are valuable concepts to build in, since they so frequently occur in important theories, for example, number theory (plus and times) and set theory (union and intersection). The object of the approach is to build in such concepts in a (refutation) complete, valid, efficient (in time) manner by means of a “natural” notation and/or new inference rules. Some of the many simplifiers that can be built in are axioms for (left and right) identities, inverses, and multiplication by zero. As for results, commutativity is built in by a straightforward modification to the unification (matching) algorithm. The results for simplifiers and associativity are more complicated. These theoretical results can be combined with one another and/or extended to either C -linear refutation completeness or theories with partial ordering, total ordering, or sets. How these results can serve as the basis of practical computer programs is discussed.",
+    "publicationDate": "1974-10-01",
+    "citations": 295
+  },
+  {
+    "source": "openalex",
+    "id": "W2258906460",
+    "title": "Progress Report on LEO-II -- An Automatic Theorem Prover for Higher-Order Logic",
+    "abstract": "Abstract. Leo-II, a resolution based theorem prover for classical higherorder logic, is currently being developed in a one year research project at the University of Cambridge, UK, with support from Saarland University, Germany. We report on the current stage of development of Leo-II. In particular, we sketch some main aspects of Leo-II’s automated proof search procedure, discuss its cooperation with first-order specialist provers, show that Leo-II is also an interactive proof assistant, and explain its shared term data structure and its term indexing mechanism. 1",
+    "publicationDate": "2007-01-01",
+    "citations": 7
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-319-21401-6_26",
+    "title": "The Lean Theorem Prover (System Description)",
+    "abstract": "",
+    "publicationDate": "2015-07-25",
+    "citations": 1099
+  },
+  {
+    "source": "openalex",
+    "id": "10.1007/978-3-031-99984-0_14",
+    "title": "Verified Path Indexing",
+    "abstract": "The indexing of syntactic terms is a key component for the efficient implementation of automated theorem provers. This paper presents the first verified implementation of a term indexing data structure, namely a formalization of path indexing in the proof assistant Isabelle/HOL. We define the data structure, maintenance operations, and retrieval operations, including retrieval of unifiable terms, instances, generalizations and variants. We prove that maintenance operations preserve the invariants of the structure, and that retrieval operations are sound and complete.",
+    "publicationDate": "2025-07-30",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.4230/lipics.itp.2025.14",
+    "title": "Canonical for Automated Theorem Proving in Lean",
+    "abstract": "Canonical is a solver for type inhabitation in dependent type theory, that is, the problem of producing a term of a given type. We present a Lean tactic which invokes Canonical to generate proof terms and synthesize programs. The tactic supports higher-order and dependently-typed goals, structural recursion over indexed inductive types, and definitional equality. Canonical finds proofs for 84% of Natural Number Game problems in 51 seconds total.",
+    "publicationDate": "2025-01-01",
+    "citations": 9
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/321812.321814",
+    "title": "A New Class of Automated Theorem-Proving Algorithms",
+    "abstract": "A procedure is defined for deriving from any statementSan infinite sequence of statementsS0,S1,S2,S3, ··· such that: (a) if there exists anisuch thatSiis unsatisfiable, thenSis unsatisfiable; (b) ifSis unsatisfiable, then there exists anisuch thatSiis unsatisfiable; (c) for allithe Herbrand universe ofSiis finite; hence, for eachithe satisfiability ofSiis decidable. The new algorithms are then based on the idea of generating successiveSiin the sequence and testing eachSifor satisfiability. Each element in the class of new algorithms is complete.",
+    "publicationDate": "1974-04-01",
+    "citations": 25
+  },
+  {
+    "source": "openalex",
+    "id": "W2331402463",
+    "title": "Towards pre-indexed terms",
+    "abstract": "Abstract. Indexing of terms and clauses is a well-known technique used in Prolog implementations (as well as automated theorem provers) to speed up search. In this paper we show how the same mechanism can be used to implement efficient reversible mappings between different term representations, which we call pre-indexings. Based on user-provided term descriptions, these mappings allow us to use more efficient data encodings internally, such as prefix trees. We show that for some classes of programs, we can drastically improve the efficiency by applying such mappings at selected program points. 1",
+    "publicationDate": "2012-01-01",
+    "citations": 0
+  },
+  {
+    "source": "openalex",
+    "id": "10.1145/29309.29319",
+    "title": "Automated theorem proving: the resolution method",
+    "abstract": "The goal of this project is to learn the basic notions of predicate logic and of automated theorem proving. A small theorem prover written in LISP has been taken from [1] and can be used for this project. Knowledge of the programming language LISP is required only for the optional part of the project.",
+    "publicationDate": "1987-08-01",
+    "citations": 2
+  }
+]

@@ -1,0 +1,6494 @@
+alphaXiv: https://www.alphaxiv.org/abs/2506.01664
+
+arXiv:2506.01664v1 [cs.LO] 2 Jun 2025
+On Symbol Elimination and Uniform
+Interpolation in Theory Extensions
+Viorica Sofronie-Stokkermans
+(B)[0000−0002−8486−9955]
+University of Koblenz, Koblenz, Germany
+Abstract. We define a notion of general uniform interpolant, generaliz-
+ing the notions of cover and of uniform interpolant and identify situations
+in which symbol elimination can be used for computing general uniform
+interpolants. We investigate the limitations of the method we propose,
+and identify theory extensions for which the computation of general uni-
+form interpolants can be reduced to symbol elimination followed by the
+computation of uniform quantifier-free interpolants in extensions with
+uninterpreted function symbols of theories allowing uniform quantifier-
+free interpolation.
+1 Introduction
+In this paper we study the links between symbol elimination in local theory
+extensions and possibilities of computing uniform interpolants in such theories.
+We studied possibilities of symbol elimination in local theory extensions in
+[28,29,23], in relationship with the verification of safety properties in parametric
+systems: symbol elimination was used to infer (possibly universally quantified)
+constraints on parameters under which it was guaranteed that certain properties
+are met, or for invariant strengthening. In [30,32] we continued this study and
+analyzed possible applications to interpolation in local theory extensions.
+Interpolation is widely used in program verification (cf. [20,21,22,14,15] to
+mention some of the early papers). Intuitively, interpolants can be used for de-
+scribing separations between the sets of “good” and “bad” states; they can help
+to discover relevant predicates in predicate abstraction with refinement and for
+over-approximation in model checking. It often is desirable to obtain ground in-
+terpolants of ground formulae. When defining ground interpolation, sometimes
+a difference is made between interpreted and uninterpreted function symbols or
+constants. In [1], a notion of general ground interpolation was defined. A theory
+T with signature Σ is said to have the general ground interpolation property if
+for every signature Σ
+′ 
+disjoint from Σ and every pair of ground Σ ∪ Σ
+′
+-formulae
+A and B, if A ∧ B |=
+T ∪UIF
+Σ
+′ 
+⊥ then there exists a ground formula I such that:
+(i) all constants and all predicate and function symbols from Σ
+′ 
+occurring in I
+are symbols shared by A and B (no restriction is imposed on the symbols in Σ),
+and (ii) A |=
+T ∪UIF
+Σ
+′ 
+I and B ∧ I |=
+T ∪UIF
+Σ
+′ 
+⊥ . The symbols in Σ are regarded as
+interpreted, those in Σ
+′ 
+as uninterpreted. In [26,27,30,32,24] we studied theory
+extensions T
+0 
+⊆ T
+0 
+∪ K for which the notion of sharing had to be extended, be-
+cause of uninterpreted function symbols occurring together in clauses in K. We
+
+2 Viorica Sofronie-Stokkermans
+(B)
+solved this by introducing closure operators Θ on signatures and imposing that
+the interpolant contains terms in Θ(Σ
+s 
+∪ C
+s
+), where Σ
+s 
+∪ C
+s 
+are the function,
+predicate symbols and constants shared by A and B.
+Sometimes one needs to find the strongest interpolant of two formulae w.r.t.
+a theory T , or a (general) uniform interpolant for a ground formula A w.r.t. a
+given subset Σ
+s 
+of function symbols and a subset C
+s 
+of the constants occurring
+in A for a theory T . This is a formula I containing arbitrary interpreted sym-
+bols and only uninterpreted symbols in Σ
+s 
+∪ C
+s 
+(or a suitably defined closure
+Θ(Σ
+s 
+∪C
+s
+) depending on the theory T ), such that A |=
+T 
+I and for all ground for-
+mulae B sharing with A only interpreted symbols and symbols in Σ
+s 
+∪ C
+s 
+(resp.
+Θ(Σ
+s 
+∪ C
+s
+)) with A |=
+T 
+B, we have I |=
+T 
+B. Uniform interpolants were studied
+in the context of non-classical logics and description logics and in verification.
+In description logics they are studied in relationship with “forgetting” (project-
+ing to a subsignature) (cf. e.g. [17,16,18]). In verification, uniform interpolants
+offer an optimal approximation of states in a subsignature; in fact, a strongly
+related notion – that of cover – was proposed by Gulwani and Musuvathi in [6].
+The computation of uniform interpolants allows a more precise approximation or
+even a precise computation of the reachable states. The problem of uniform in-
+terpolation for the theory of uninterpreted function symbols was studied in [2,5],
+where several methods were proposed: a method using a version of constraint
+superposition [2], DAG-methods and tableau methods [5]. In [3] possibilities of
+uniform interpolation in combinations of theories are investigated.
+However, the results in [6,2,5,3] are devised for the case in which all func-
+tion symbols are seen as interpreted and only constants need to be eliminated:
+The computed interpolant can contain arbitrary function symbols, but only con-
+stants in a specified set C
+s
+. In this paper we extend these results and investigate
+the possibility of generating general uniform interpolants which contain uninter-
+preted symbols in specified subsets Σ
+s 
+∪ C
+s 
+(resp. in Θ(Σ
+s 
+∪ C
+s
+) for a suitable
+closure operator), identify classes of theory extensions where general uniform
+interpolation is possible and also investigate the limitations of the method we
+propose. The main contributions of the paper can be summarized as follows:
+– We define a notion of general uniform interpolant generalizing the notions
+of cover [6] and of uniform interpolant [2] and prove a semantical character-
+ization of general uniform interpolants, extending the one in [2].
+– We propose a method for eliminating function symbols with arity ≥ 1 based
+on an adaptation of a method for symbol elimination we proposed in [32].
+– We prove that certain extensions of theories with uninterpreted function
+symbols have general uniform interpolation, and identify theory extensions
+for which the computation of general uniform interpolants can be reduced
+to the computation of uniform interpolants with methods from [2,5,3].
+– We propose a method for computing explicit definitions for functions implic-
+itly definable w.r.t. the signature of the base theory + uninterpreted function
+symbols in local theory extensions, and analyze possibilities of computing
+general uniform interpolants in such extensions.
+
+3
+The paper is structured as follows: In Section 2 the main definitions and results
+on logical theories and local theory extensions which are used in the paper are
+introduced. In Section 3 we recall existing results on T -uniform quantifier-free
+interpolation. In Section 4 we define a notion of general uniform interpolant
+w.r.t. a theory T . In Section 5 we present a method for symbol elimination
+and investigate conditions under which it can be used for computing general
+uniform interpolants. In Section 6 we analyze extensions with implicitly definable
+functions. Section 7 contains the conclusions and some plans of future work.
+This paper is the extended version of [34]: it provides details of proofs and
+additional examples.
+Table of Contents
+1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+2 Preliminaries . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.1 Logical Theories. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.2 Local Theory Extensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+3 Uniform interpolation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+4 General uniform interpolation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+5 General uniform interpolation in theory extensions . . . . . . . . . . . . . . . . . 10
+5.1 (I) Eliminating function symbols in local theory extensions . . . . . 11
+5.2 (II) Eliminating constants occurring below function symbols . . . . 15
+5.2.1 Extensions with uninterpreted function symbols. . . . . . . . . . 16
+5.2.2 Uniform interpolation with Θ-sharing. . . . . . . . . . . . . . . . . . . 17
+6 Definable functions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+7 Conclusions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+A Local theory extensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+2 Preliminaries
+We assume known standard definitions from first-order logic such as Π-structures,
+models, homomorphisms, logical entailment, satisfiability, unsatisfiability. We
+here introduce the main notions needed in the paper: logical theories and prop-
+erties of logical theories and local theory extensions.
+Notation: In what follows we will denote with (indexed version of) 
+x (resp. c)
+sequences of variables x
+1
+, . . . , x
+n 
+(resp. sequences of constants c
+1
+, . . . , c
+n
+).
+2.1 Logical Theories
+We consider many-sorted signatures of the form Π = (S, Σ, Pred), where S is
+a set of sorts, Σ is a family of function symbols and Pred a family of predicate
+symbols such that for every f ∈ Σ and P ∈ Pred their arities a(f ) = s
+1 
+. . . s
+n 
+→ s
+resp. a(P ) = s
+1
+, ..., s
+n 
+(where s
+1
+, . . . , s
+n
+, s ∈ S) are specified. In this paper, a
+theory T is described by a set of closed formulae (the axioms of the theory). If
+
+4 Viorica Sofronie-Stokkermans
+(B)
+we do not want to emphasize the set of sorts, we write Π = (Σ, Pred). We denote
+“falsum” with ⊥. If F and G are formulae we write F |= G (resp. F |=
+T 
+G) to
+express the fact that every model of F (resp. every model of F which is also a
+model of T ) is a model of G. The definitions can be extended in a natural way
+to the case when F is a set of formulae; in this case, F |=
+T 
+G if and only if
+T ∪ F |= G. F |=⊥ means that F is unsatisfiable; F |=
+T 
+⊥ means that there is
+no model of T which is also a model of F . If there is a model of T which is also
+a model of F we say that F is T -consistent. If C is a fixed countable set of fresh
+constants, we denote by Π
+C 
+the extension of Π with constants in C.
+For Π-structures A and B, ϕ : A → B is an embedding if and only if it is
+an injective homomorphism and has the property that for every P ∈ Pred with
+arity n and all (a
+1
+, . . . , a
+n
+) ∈ A
+n
+, (a
+1
+, . . . , a
+n
+) ∈ P
+A 
+iff (ϕ(a
+1
+), . . . , ϕ(a
+n
+)) ∈ P
+B 
+.
+In particular, an embedding preserves the truth of all literals. An elementary
+embedding between two Π-structures is an embedding that preserves the truth
+of all first-order formulae over Π. Two Π-structures are elementarily equivalent
+if they satisfy the same first-order formulae over Π.
+Let A = (A, {f
+A
+}
+f ∈Σ 
+, {P
+A
+}
+P ∈Pred
+) be a Π-structure. In what follows, we
+will denote the universe A of the structure A by |A|. If Π
+1 
+⊆ Π, we will denote
+by A
+|Π
+1 
+the reduct of A to Π
+1
+, and if C is an additional set of constants we will
+denote by A
+C 
+the extension of A with new constants in C (i.e. a Π
+C 
+-structure
+with A
+|Π 
+= A and with interpretations for the additional constants in C). Let
+A
+A 
+be the extension of A where we have an additional constant for each element
+of A (which we here denote with the same symbol) with the natural expanded
+interpretation mapping the constant a to the element a of |A|. The diagram
+∆(A) of A is the set of all literals true in A
+A 
+(it is a set of sentences over
+the signature Π
+A 
+obtained by expanding Π with a fresh constant a for every
+element a from |A|). Note that if A is a Π-structure and T a theory and ∆(A)
+is T -consistent then there exists a Π-structure B which is a model of T and into
+which A embeds.
+Quantifier elimination, model completeness, model completion. A the-
+ory T over signature Π allows quantifier elimination if for every formula φ over
+Π there exists a quantifier-free formula φ
+∗ 
+over Π which is equivalent to φ mod-
+ulo T . A model complete theory has the property that all embeddings between
+its models are elementary. Every theory which allows quantifier elimination (QE)
+is model complete (cf. [8], Theorem 7.3.1). Thus, since linear rational arithmetic
+and linear real arithmetic LI(Q), LI(R), and the theory R of real closed fields,
+as well as the theory of algebraically closed fields allow quantifier elimination,
+they are model complete. A theory T 
+∗ 
+is called a model companion of T if (i)
+T and T 
+∗ 
+are co-theories (i.e. every model of T can be extended to a model of
+T 
+∗ 
+and vice versa), (ii) T 
+∗ 
+is model complete. T 
+∗ 
+is a model completion of T if
+it is a model companion of T with the additional property (iii) for every model
+A of T , T 
+∗ 
+∪ ∆(A) is a complete theory (where ∆(A) is the diagram of A).
+Stable infinity. A theory T is stably infinite iff for every ground formula φ, if
+φ is T -consistent then there exists also an infinite model B of T with B |= φ.
+
+5
+Convexity. A theory T with signature Π = (Σ, Pred) is convex if for all con-
+junctions Γ of ground Π
+C 
+-atoms (with additional constants in a set C), and
+Π
+C 
+-terms s
+i
+, t
+i
+, i ∈ {1, . . . , n}, if Γ |=
+T
+∨
+m
+i=1 
+s
+i 
+≈ t
+i 
+there exists i
+0 
+∈ {1, . . . , m}
+such that Γ |=
+T 
+s
+i
+0 
+≈ t
+i
+0 
+.
+Equality interpolation. We say that a convex theory T has the equality inter-
+polation property if for every conjunction of ground Π
+C 
+-literals A(
+c, a
+1
+, a) and
+B(
+c, b
+1
+, b), if A ∧ B |=
+T 
+a ≈ b then there exists a term t(c) containing only the
+shared constants c such that A ∧ B |=
+T 
+a ≈ t(c) ∧ t(c) ≈ b. A theory allowing
+quantifier elimination is equality interpolating [1].
+2.2 Local Theory Extensions
+Let Π
+0
+=(Σ
+0
+, Pred) be a signature, and T
+0 
+be a “base” theory with signature Π
+0
+.
+We consider extensions T := T
+0 
+∪ K of T
+0 
+with new function symbols Σ
+1 
+(exten-
+sion functions) whose properties are axiomatized using a set K of (universally
+closed) clauses in the extended signature Π = (Σ
+0 
+∪ Σ
+1
+, Pred), which contain
+function symbols in Σ
+1
+. If G is a finite set of ground Π
+C 
+-clauses, where C is an
+additional set of constants, and K a set of Π-clauses, we will denote by st(K, G)
+(resp. est(K, G)) the set of all ground terms (resp. extension ground terms, i.e.
+terms starting with a function in Σ
+1
+) which occur in G or K. In this paper we
+regard every finite set G of ground clauses as the ground formula 
+∧
+C∈G 
+C. If T
+is a set of ground terms in the signature Π
+C 
+, we denote by K[T ] the set of all
+instances of K in which the terms starting with a function symbol in Σ
+1 
+are in
+T . Let Ψ be a map associating with every finite set T of ground terms a finite
+set Ψ (T ) of ground terms containing T . For any set G of ground Π
+C 
+-clauses we
+write K[Ψ
+K
+(G)] for K[Ψ (est(K, G))]. We define:
+(Loc
+Ψ
+f 
+) For every finite set G of ground clauses in Π
+C 
+it holds that
+T
+0 
+∪ K ∪ G |= ⊥ if and only if T
+0 
+∪ K[Ψ
+K
+(G)] ∪ G is unsatisfiable.
+Extensions satisfying condition (Loc
+Ψ
+f 
+) are called Ψ -local. If Ψ is the identity we
+obtain the notion of local theory extensions [25]; if in addition T
+0 
+is the theory
+of pure equality we obtain the notion of local theories [19,4].
+Hierarchical reasoning. Consider a Ψ -local theory extension T
+0 
+⊆ T
+0 
+∪ K.
+Condition (Loc
+Ψ
+f 
+) requires that for every finite set G of ground Π
+C 
+-clauses,
+T
+0
+∪K∪G |=⊥ iff T
+0
+∪K[Ψ
+K
+(G)]∪G |=⊥. In all clauses in K[Ψ
+K
+(G)]∪G the function
+symbols in Σ
+1 
+only have ground terms as arguments, so K[Ψ
+K
+(G)]∪G can be
+flattened and purified by introducing, in a bottom-up manner, new constants
+c
+t 
+∈ C for subterms t=f (c
+1
+, . . . , c
+n
+) where f ∈Σ
+1 
+and c
+i 
+are constants, together
+with definitions c
+t
+=f (c
+1
+, . . . , c
+n
+). We thus obtain a set of clauses K
+0
+∪G
+0
+∪Def,
+where K
+0 
+and G
+0 
+do not contain Σ
+1
+-function symbols and Def contains clauses
+of the form c=f (c
+1
+, . . . , c
+n
+), where f ∈Σ
+1
+, c, c
+1
+, . . . , c
+n 
+are constants.
+Theorem 1 ([25,12,13]) Let K be a set of clauses. Assume that T
+0 
+⊆ T
+0 
+∪ K
+is a Ψ -local theory extension. For any finite set G of flat ground clauses (with no
+nestings of extension functions), let K
+0 
+∪G
+0 
+∪Def be obtained from K[Ψ
+K
+(G)]∪G
+
+6 Viorica Sofronie-Stokkermans
+(B)
+by flattening and purification, as explained above. Then the following are equiv-
+alent to T
+0 
+∪ K ∪ G |=⊥:
+(i) T
+0
+∪K[Ψ
+K
+(G)]∪G |=⊥ .
+(ii) T
+0 
+∪ K
+0 
+∪ G
+0 
+∪ Con
+0 
+|=⊥, where
+Con
+0 
+= {
+∧
+n
+i=1
+c
+i
+≈d
+i
+→c≈d |f (c
+1
+, . . . , c
+n
+)≈c, f (d
+1
+, . . . , d
+n
+)≈d∈Def}.
+Locality and embeddability. When establishing links between locality and
+embeddability we require that the clauses in K are flat and linear w.r.t. Σ
+1
+-
+functions. When defining these notions we distinguish between ground and non-
+ground clauses: An extension clause D is flat when all symbols below a Σ
+1
+-
+function symbol in D are variables. D is linear if whenever a variable occurs in
+two terms of D starting with Σ
+1
+-functions, the terms are equal, and no term
+contains two occurrences of a variable. A ground clause D is flat if all symbols
+below a Σ
+1
+-function in D are constants. A ground clause D is linear if whenever a
+constant occurs in two terms in D whose root symbol is in Σ
+1
+, the two terms are
+identical, and if no term which starts with a Σ
+1
+-function contains two occurrences
+of the same constant.
+In [13] we showed that for extensions with sets of flat and linear clauses Ψ -
+locality can be checked by checking whether a weak embeddability condition of
+partial into total models holds (for details see Appendix A). The proof in [13]
+can be extended to situations in which the clauses in K are not linear if a suitable
+closure operator is used, cf. also [31,24].
+Examples of local theory extensions. Using the characterization of lo-
+cality in terms of weak embeddability of partial models into total models, in
+[25,35,36,27] we gave several examples of local theory extensions:
+(1) Any extension T
+0 
+∪ UIF
+Σ 
+of a theory T
+0 
+with uninterpreted functions in a
+set Σ;
+(2) Extensions of partially ordered theories with a function f satisfying:
+(Mon
+f 
+) x
+1 
+≤ y
+1 
+∧ · · · ∧ x
+n 
+≤ y
+n 
+→ f (x
+1
+, . . . , x
+n
+) ≤ f (y
+1
+, . . . , y
+n
+).
+(3) Extensions of any theory T
+0 
+containing a predicate symbol ≤ which is reflex-
+ive with functions satisfying boundedness (Bound
+t
+(f )) or guarded bounded-
+ness (GBound
+t
+(f )) conditions
+(Bound
+t
+(f )) ∀x
+1
+, . . . , x
+n
+(f (x
+1
+, . . . , x
+n
+) ≤ t(x
+1
+, . . . , x
+n
+))
+(GBound
+t
+(f )) ∀x
+1
+, . . . , x
+n
+(φ(x
+1 
+, . . . , x
+n
+) → f (x
+1
+, . . . , x
+n
+) ≤ t(x
+1
+, . . . , x
+n
+)),
+where t(x
+1
+, . . . , x
+n
+) is a term in the base signature Π
+0 
+and φ(x
+1
+, . . . , x
+n
+) a
+conjunction of literals in the signature Π
+0
+, whose variables are in {x
+1
+, . . . , x
+n
+}.
+(4) Extensions of the theory TOrd of totally ordered sets, LI(R) or the theory of
+real numbers with functions satisfying SGc(f, g
+1
+, . . . , g
+n
+)∧Mon(f, g
+1
+, . . . , g
+n
+).
+(SGc(f, g
+1
+, . . . , g
+n
+)) ∀x
+1
+, . . . , x
+n
+, x(
+∧
+n
+i=1 
+x
+i 
+≤ g
+i
+(x) → f (x
+1
+, . . . , x
+n
+) ≤ x)
+Chains of theory extensions. In many cases K = K
+1 
+∪ · · · ∪ K
+n 
+and we have
+a chain of local theory extensions T
+0 
+⊆ T
+0 
+∪ K
+1 
+⊆ · · · ⊆ T
+0 
+∪ K
+1 
+∪ · · · ∪ K
+n
+, with
+
+7
+the property that for every extension all variables occur also below extension
+functions. In this case checking the satisfiability of a set of ground clauses G
+can be reduced in n steps to a satisfiability test w.r.t. T
+0
+. Also in this case the
+number of instances can be expressed using a closure operator Ψ .
+Locality transfer results. In [13] we analyzed the way locality results can be
+transferred to combinations of theories.
+Theorem 2 ([13]) Let T
+0 
+be a ∀∃ theory in the signature Π
+0
+, and let Σ
+1 
+and
+Σ
+2 
+be two disjoint sets of fresh function symbols. Let K
+i 
+be a set of universally
+closed flat and linear clauses Π
+0 
+∪ Σ
+i
+-clauses for i = 1, 2, in which all variables
+occur below extension functions. If the extensions T
+0 
+⊆ T
+0 
+∪ K
+i 
+are local for
+i = 1, 2 then the extension T
+0 
+⊆ T
+0 
+∪ K
+1 
+∪ K
+2 
+is local.
+3 Uniform interpolation
+In [2] a notion of quantifier-free uniform interpolation w.r.t. a theory related also
+to a notion of covers introduced in [6] was defined. We summarize the results
+on uniform quantifier-free interpolation from [2,5] and [3] which are relevant for
+this paper.
+Definition 1 (Uniform interpolation [2]) Let T be a theory and ∃
+eφ(e, y)
+an existential formula with free variables y. A quantifier-free formula ψ(y) is a
+T -cover (or a T -uniform interpolant) of ∃
+eφ(e, y) iff
+(1) T |= φ(
+e, y) → ψ(y), and
+(2) for every quantifier-free formula θ(
+y, z) with T |= φ(e, y) → θ(y, z) we have:
+T |= ψ(
+y) → θ(y, z).
+A theory T is said to have uniform quantifier-free interpolation iff every exis-
+tential formula ∃
+eφ(e, y) has a T -cover.
+Theorem 3 ([2]) A quantifier-free formula ψ(
+y) is a T -cover of ∃eφ(e, y) iff
+condition (1) in Definition 1 and condition (2’) below hold:
+(2’) for every model A of T and every tuple of elements in the universe of A, 
+a,
+such that A |= ψ(
+a) there exists another model B of T such that A embeds
+into B and B |= ∃eφ(e, a).
+Remark 1 We can equivalently formulate the definition of a T -uniform inter-
+polant by considering Π
+C 
+-formulae φ(
+e, c
+1
+, . . . , c
+n
+). A T -uniform interpolant of
+φ w.r.t. C
+s 
+= {c
+1
+, . . . , c
+n
+} is a Π
+C 
+-formula ψ(c
+1
+, . . . , c
+n
+) which contains only
+constants in {c
+1
+, . . . , c
+n
+}, and such that
+(1) φ |=
+T 
+ψ, and
+(2) for every formula θ having only constants in {c
+1
+, . . . , c
+n
+} in common with φ,
+if φ |=
+T 
+θ then ψ |=
+T 
+θ.
+
+8 Viorica Sofronie-Stokkermans
+(B)
+With this change in notation, condition (2’) in Theorem 3 can be formulated as
+follows:
+(2’) for every Π
+C 
+-structure A which is a model of T such that A |= ψ(c
+1
+, . . . , c
+n
+)
+there exists another model B of T such that A
+|Π 
+embeds into B
+|Π 
+and the
+constants c
+1
+, . . . , c
+n 
+have the same interpretation in A and in B such that
+B |= φ(
+e, c
+1
+, . . . , c
+n
+).
+In [2] it was proved that the theory UIF
+Σ 
+of uninterpreted function symbols in
+a set Σ allows uniform quantifier-free interpolation; a hierarchical superposition
+calculus is used for computing uniform interpolants (covers). DAG-methods and
+tableau methods which allow the computation of uniform interpolants are pro-
+posed in [5]. The methods in [2,5] always compute an UIF
+Σ 
+-uniform interpolant
+for a formula φ containing only function symbols in Σ which occur in φ.
+Lemma 4 Let Π = (Σ, ∅), φ be a Π
+C 
+-formula and C
+s 
+⊆ C be a set of constants
+occurring in φ. Then there is a UIF
+Σ 
+-uniform interpolant ψ of φ w.r.t. C
+s 
+which
+contains only function symbols occurring in φ.
+In [3] it was shown that a universal theory T has a model completion T 
+∗ 
+iff T has
+uniform quantifier-free interpolation and, moreover, situations were identified in
+which the combination of two theories with uniform quantifier-free interpolation
+has again uniform quantifier-free interpolation.
+Theorem 5 ([3]) Let T
+1
+, T
+2 
+be two convex, stably infinite, equality interpolat-
+ing, universal theories over disjoint signatures admitting uniform quantifier-free
+interpolation. Then T
+1 
+∪ T
+2 
+admits uniform quantifier-free interpolation.
+Example 1 The theory of uninterpreted function symbols UIF
+Σ 
+is universal,
+convex, stably infinite and equality interpolating [1] and admits uniform quantifier-
+free interpolation [2]. Therefore for every theory T with signature disjoint from Σ
+which is convex, stably infinite, equality interpolating, and universal, if T admits
+uniform quantifier-free interpolation then T ∪ UIF
+Σ 
+admits uniform quantifier-
+free interpolation.
+Moreover, for every formula φ we can compute a T ∪ UIF
+Σ 
+-uniform inter-
+polant containing only symbols in the signature of T and extension symbols oc-
+curring in φ.
+This holds in particular when T = LI(R) (linear real arithmetic). LI(R) has
+a universal axiomatization, is convex, stably infinite, allows quantifier elimina-
+tion, hence (i) has also the equality interpolation property [1] and (ii) allows
+uniform quantifier-free interpolation. Therefore LI(R) ∪ UIF
+Σ 
+admits uniform
+quantifier-free interpolation. For computing the uniform interpolant of a for-
+mula φ, the convex combined cover algorithm proposed in [3] can be used for
+computing a LI(R) ∪ UIF
+Σ 
+-interpolant of φ. This uniform interpolant contains
+only extension symbols in Σ occurring in φ.
+
+9
+4 General uniform interpolation
+We define the notion of general uniform quantifier-free interpolation, and show
+that the semantic characterization in Theorem 3 (proved in [2]) can be extended
+to the case of general uniform quantifier-free interpolation.
+Let Π = (Σ, Pred) be a signature where Σ = Σ
+0 
+∪Σ
+1
+, where Π
+0 
+= (Σ
+0
+, Pred) is a
+set of interpreted function and predicate symbols and Σ
+1 
+a set of uninterpreted
+function symbols. Let φ be a Π
+C 
+-formula and let Σ
+s 
+⊆ Σ
+1
+, C
+s 
+⊆ C be sets
+of uninterpreted symbols and constants occurring in φ. We denote by Π
+s 
+the
+signature (Σ
+0 
+∪ Σ
+s
+, Pred). We denote by Σ
+e 
+the set of uninterpreted function
+symbols in φ which are not in Σ
+s 
+and by C
+e 
+the set of additional constants in
+C occurring in φ which are not in C
+s 
+(the symbols which are eliminated). Let
+Π
+r 
+= (Σ
+0 
+∪ (Σ
+1
+\Σ
+e
+), Pred) and C
+r 
+= C\C
+e 
+(the set of function and predicate
+symbols and constants in Π
+C 
+which are not eliminated).
+Definition 2 (General uniform interpolation) Let T be a theory over a
+signature Π = (Σ, Pred), where Σ = Σ
+0 
+∪ Σ
+1
+, where Π
+0 
+= (Σ
+0
+, Pred) is a
+set of interpreted function symbols and Σ
+1 
+a set of uninterpreted function sym-
+bols. We say that T has the general uniform interpolation property if for every
+quantifier-free Π
+C 
+-formula φ (where C is a set of new constants) and all subsets
+Σ
+s 
+⊆ Σ
+1
+, C
+s 
+⊆ C of uninterpreted symbols and constants occurring in φ there
+exists a quantifier-free Π
+C
+s
+s 
+-formula ψ such that:
+(1) φ |=
+T 
+ψ, and
+(2) For every ground formula θ having in common with φ only interpreted sym-
+bols in Π
+0
+, uninterpreted symbols in Π
+s
+, and constants in C
+s 
+if φ |=
+T 
+θ then
+ψ |=
+T 
+θ.
+A formula ψ with the properties (1) and (2) is called a T -general uniform inter-
+polant of φ w.r.t. Σ
+s 
+∪ C
+s
+.
+Remark 2 Definition 1 can be seen as a special case of Definition 2, in which
+all function and predicate symbols in the signature of T are interpreted, i.e. can
+be contained in the uniform interpolant of a formula.
+We will later also consider the possibility of regarding symbols in Σ
+1 
+as “semi-
+interpreted” in the following sense: If two function symbols f, g ∈ Σ
+1 
+occur
+together in an axiom of T , and f ∈ Σ
+s 
+then the general uniform interpolant is
+allowed to also contain the function symbol g. We will model this using a closure
+operator Θ, depending on the theory T and require that the general uniform
+interpolant of a formula φ can contain any Π
+0
+-symbols and only uninterpreted
+symbols in Θ(Σ
+s 
+∪ C
+s
+), where Σ
+s 
+∪ C
+s 
+are uninterpreted function symbols and
+constants occurring in the formula φ.
+Theorem 6 Let T be a theory with signature Π = (Σ
+0 
+∪ Σ, Pred), and let φ
+be a ground Π
+C 
+-formula. Let Σ
+s 
+⊆ Σ be a subset of the uninterpreted function
+symbols occurring in φ, and C
+s 
+⊆ C a subset of the constants occurring in φ.
+We use the notation introduced in the paragraph preceding Definition 2.
+
+10 Viorica Sofronie-Stokkermans
+(B)
+A ground Π
+C
+s
+s 
+-formula ψ is a T -general uniform interpolant of φ w.r.t. Σ
+s 
+∪ C
+s
+if and only if the following conditions hold:
+(1) T |= φ → ψ, and
+(2’) for every Π
+C 
+-structure A such that A is a model of T and A |= ψ there
+exists another model B of T such that A
+|Π
+Cr
+r 
+embeds into B
+|Π
+Cr
+r 
+and B |= φ.
+Proof: Assume that ψ satisfies conditions (1) and (2’) above. We show that for
+every quantifier-free formula θ having in common with φ only uninterpreted
+symbols and constants in Σ
+s 
+∪ C
+s
+, if φ |=
+T 
+θ then ψ |=
+T 
+θ. Let A be a model
+of T and of ψ. Then, by condition (2’), there exists another model B of T such
+that A
+|Π
+Cr
+r 
+embeds into B
+|Π
+Cr
+r 
+and B |= φ. As φ |=
+T 
+θ, B |= θ. Since θ does not
+contain any symbol in Σ
+e 
+∪ C
+e
+, it is a Π
+C
+r
+r 
+-formula, so B
+|Π
+Cr
+r 
+|= θ. Since A
+|Π
+Cr
+r
+is a substructure of B
+|Π
+Cr
+r 
+and θ is a ground formula, A
+|Π
+Cr
+r 
+|= θ, so A |= θ.
+Assume now that ψ is a uniform interpolant of φ w.r.t. Σ
+s 
+∪ C
+s
+. Then (1)
+holds. We show that (2’) holds as well. Let A be a model of T in which ψ holds.
+Since ψ does not contain symbols in Σ
+e 
+∪ C
+e
+, it follows that A
+|Π
+Cr
+r 
+|= ψ. To
+construct a model B of T with the desired properties we proceed as follows: We
+prove that ∆(A
+|Π
+Cr
+r 
+) ∪ φ is a T -consistent set of sentences. Assume that this is
+not the case. By compactness, there is a finite subset A = {l
+1
+, . . . , l
+n
+} of literals
+in ∆(A
+|Π
+Cr
+r 
+) such that A ∪ φ |=
+T 
+⊥, i.e. φ |=
+T 
+¬l
+1 
+∨ · · · ∨ ¬l
+n
+. The uninterpreted
+function symbols and constants shared by θ := ¬l
+1 
+∨· · ·∨¬l
+n 
+and φ are contained
+in Σ
+s 
+∪ C
+s
+. Therefore, by the definition of a uniform interpolant, ψ |=
+T 
+θ. We
+know that A |= ψ. It would therefore follow that A |= ¬l
+1 
+∨ · · · ∨ ¬l
+n
+, which is a
+contradiction. It follows that ∆(A
+|Π
+Cr
+r 
+) ∪ φ is a T -consistent set of sentences, so
+there exists a model of T , B, such that A
+|Π
+Cr
+r 
+embeds into B
+|Π
+Cr
+r 
+and B |= φ. 
+5 General uniform interpolation in theory extensions
+We present a method for eliminating function symbols based on an adaptation
+of a method for symbol elimination in theory extensions we proposed in [32].
+In [32] we considered theory extensions T
+0
+∪K with extension symbols Σ, and
+assumed that the function symbols in a subset Σ
+s 
+⊆ Σ were underspecified, i.e.
+considered to be parameters. Given a set G of ground clauses such that T
+0
+∪K∪G
+is satisfiable, we used a form of symbol elimination for deriving a (weakest) uni-
+versally quantified condition Γ on the parameters in Σ
+s 
+such that G becomes
+unsatisfiable w.r.t. T ∪(K∪Γ ). This was used in verification, for deriving addi-
+tional conditions under which certain properties are guaranteed to be inductive
+invariants [33] and for invariant strengthening [23].
+We show that the method can be used for reducing the problem of comput-
+ing a general uniform interpolant in local theory extensions to the problem of
+computing uniform interpolants.
+Let Π
+0 
+= (Σ
+0
+, Pred). Let T
+0 
+be a base theory with signature Π
+0
+. We consider
+theory extensions T
+0 
+⊆ T = T
+0 
+∪ K with signature Π = Π
+0 
+∪ Σ and sets of
+
+11
+Algorithm 1 Algorithm for Function Elimination
+Input: Theory extension T
+0 
+⊆ T
+0 
+∪ K with signature Π = Π
+0 
+∪ (Σ
+s 
+∪ Σ
+1
+)
+where K is a finite set of flat and linear Π-clauses;
+G, a finite set of flat and linear ground clauses in the signature Π
+C 
+;
+T , a finite set of flat ground Π
+C 
+-terms s.t. est(K, G) ⊆ T and K[T ] is ground.
+Output: Ground Π
+C
+s 
+-formula Γ .
+Step 1 Compute the set of Π
+C
+0 
+-clauses K
+0
+∪G
+0
+∪Con
+0 
+from K[T ] ∪ G using purification
+(cf. Thm. 1, extension symbols Σ = Σ
+s 
+∪ Σ
+1
+).
+Step 2 G
+1 
+:= K
+0 
+∪ G
+0 
+∪ Con
+0
+. Among the constants in G
+1
+, identify
+(i) the constants c
+f 
+, f ∈Σ
+s
+, where c
+f 
+=f ∈Σ
+s 
+is a constant parameter or c
+f 
+is intro-
+duced by a definition c
+f 
+:=f (c
+1
+, . . . , c
+k 
+) in the hierarchical reasoning method,
+(ii) all constants 
+c
+p 
+occurring as arguments of functions in Σ
+s 
+in such definitions.
+Let 
+c be the remaining constants.
+Replace the constants in 
+c with existentially quantified variables x in G
+1
+, i.e. replace
+G
+1
+(
+c
+p
+, c
+f 
+, c) with G
+1
+(c
+p
+, c
+f 
+, x), and consider the formula ∃xG
+1
+(c
+p
+, c
+f 
+, x).
+Step 3 Compute a quantifier-free formula Γ
+1
+(
+c
+p
+, c
+f 
+) equivalent to ∃xG
+1
+(c
+p
+, c
+f 
+, x)
+w.r.t. T
+0 
+using a method for quantifier elimination in T
+0
+.
+Step 4 Let Γ (
+c
+p
+) be the formula obtained by replacing back in Γ
+1
+(c
+p
+, c
+f 
+) the constants
+c
+f 
+introduced by definitions c
+f 
+:= f (c
+1
+, . . . , c
+k 
+) with the terms f (c
+1 
+, . . . , c
+k 
+).
+ground clauses G over Π
+C 
+. Among the extension functions Σ (resp. constants
+C) we identify sets Σ
+s 
+(resp. C
+s
+) of function (resp. constant) symbols which are
+considered to be shared and must be kept, and the set Σ
+1 
+= Σ\Σ
+s
+.
+We will proceed as follows:
+(I) We first eliminate the function symbols in Σ
+1 
+with arity ≥ 1 and the con-
+stants which do not occur below functions in Σ
+s
+.
+(II) We then use (if possible) methods similar to those developed in [3] to
+eliminate the remaining constants which are not in Σ
+s 
+∪ C
+s
+.
+5.1 (I) Eliminating function symbols in local theory extensions
+We identify situations in which we can generate, for every set of flat ground
+clauses G, a ground formula Γ containing only uninterpreted symbols in Σ
+s
+,
+such that Γ is a general uniform interpolant of G w.r.t. Σ
+s 
+∪ 
+C
+s
+, for a subset C
+s
+of C containing the constants C
+s 
+in G. We will use a method which eliminates
+symbols in a hierarchical way, by reducing the problem to quantifier elimination
+in the theory T
+0 
+which is described in Algorithm 1.
+We first consider a special type of extensions, in which K is the disjoint union
+between a set of clauses K
+s 
+in which only symbols in Π
+0 
+∪ Σ
+s 
+occur, a set of
+clauses K
+1 
+in which only the symbols in Π
+0 
+∪ Σ
+1 
+(to be eliminated) occur, and
+a set of clauses K
+i 
+containing only symbols in Π
+0 
+and extension symbols not
+occurring in G (and therefore irrelevant for G) are disjoint.
+
+12 Viorica Sofronie-Stokkermans
+(B)
+Theorem 7 Assume that T
+0 
+allows quantifier elimination. Let T
+0 
+⊆ T
+0 
+∪ K be
+an extension of the theory T
+0 
+with additional function symbols in a set Σ which
+is the disjoint union of Σ
+s
+, Σ
+1 
+and Σ
+i
+, satisfying a finite set K of flat and linear
+clauses such that for every clause in K, every variable occurs below an extension
+symbol. Let G be a finite set of flat and linear ground (Π
+0 
+∪Σ
+s 
+∪Σ
+1
+)
+C 
+-clauses and
+T a set of flat (Π
+0 
+∪ Σ
+s 
+∪ Σ
+1
+)
+C 
+-terms satisfying the conditions in Algorithm 1,
+and let Γ
+T 
+be the ground formula obtained by applying Algorithm 1.
+(1) G |=
+T
+0
+∪K 
+Γ
+T 
+.
+(2) Assume that T
+0 
+⊆ T
+0 
+∪ K is a local theory extension, and that K = K
+s 
+∪ K
+1 
+∪
+K
+i
+, where K
+s 
+is a set of Π
+0 
+∪ Σ
+s
+-clauses, K
+1 
+is a set of Π
+0 
+∪ Σ
+1
+-clauses, and
+K
+i 
+is a set of Π
+0 
+∪Σ
+i
+-clauses. Let 
+C
+s 
+consist of C
+s 
+together with all constants
+in C which occur as arguments of functions in Σ
+s 
+in G. Then the formula
+Γ obtained by applying Algorithm 1
+1 
+to T
+0 
+∪ K
+s 
+∪ K
+1
+, G and T := est(K, G)
+is a T
+0 
+∪ K-general uniform interpolant of G w.r.t. Σ
+s 
+∪ 
+C
+s
+.
+Proof: Assume that Σ
+1 
+and C
+e 
+are the function symbols and constants in C
+occurring in G which are not in Σ
+s 
+or 
+C
+s
+. We use the notation: Π
+s 
+= (Σ
+0 
+∪
+Σ
+s
+, Pred), Π
+s 
+= (Σ
+0 
+∪ Σ
+s
+, Pred), and C
+r 
+= C\C
+e
+, Π
+r 
+= Π
+s 
+∪ Σ
+i
+.
+Note first that because G is a set of flat ground clauses and K is a set of flat
+clauses, the only arguments of function symbols in Σ in K[G] ∪ G are constants
+in Σ ∪ C. Moreover, G and K[G], hence also Def, only contain extension terms
+occurring in G (thus they do not contain function symbols in Σ
+i
+). Since G does
+not contain function symbols in Σ
+i
+, K
+r 
+[G] = ∅, so K[G] = K
+s
+[G] ∪ K
+1
+[G].
+By the way in which the set of constants 
+c to be eliminated in Step 3 of
+Algorithm 1 is chosen, it does not contain any constant in C
+s
+. Therefore, the
+formula Γ obtained in Step 4 of Algorithm 1 is a Π
+C
+s
+s 
+-formula. We show that it
+has the properties of a T
+0 
+∪ K-general uniform interpolant of G w.r.t. Σ
+s 
+∪ 
+C
+s
+.
+(1) We show that G |=
+T
+0
+∪K 
+Γ . Let A be a Π
+C 
+-structure which is a model of
+T
+0 
+∪ K in which G holds. Let A
+C
+′
+be the expansion of A with the constants
+C
+′ 
+introduced in Step 1 of Algorithm 1, interpreted according to the definitions
+Def. Then A
+C
+′
+is a model for K
+0 
+∪ G
+0 
+∪ Con
+0 
+∪ Def, so A
+C
+′
+|Π
+C∪C
+′
+0
+is a model for
+K
+0 
+∪ G
+0 
+∪ Con
+0
+, thus (with the notations used in Algorithm 1) A
+C
+′
+|Π
+C∪C
+′
+0
+is a
+model for ∃
+c(K
+0 
+∪ G
+0 
+∪ Con
+0
+). We know that ∃c(K
+0 
+∪ G
+0 
+∪ Con
+0
+) is equivalent
+w.r.t. T
+0 
+to the formula Γ
+1 
+obtained in Step 3. Therefore, A
+C
+′
+|Π
+C∪C
+′
+0
+|= Γ
+1
+. As A
+C
+′
+is a model for Def, it follows that A is a model of Γ .
+(2) Let θ be a ground formula having in common with G only symbols in Π
+C
+s
+s
+such that G |=
+T
+0
+∪K 
+θ. We show that Γ |=
+T
+0
+∪K 
+θ (more precisely, that condition
+(2’) in Theorem 6 holds). Let A be a Π
+C 
+-structure which is a model of T
+0 
+∪K and
+such that A |= Γ . If we purify Γ by introducing new constants
+2 
+denoting terms
+starting with function symbols in Σ
+s 
+we obtain a ground formula Γ
+1
+∧Def
+s
+. Let C
+′
+1 
+Since G does not contain the symbols in Σ
+i
+, the instances computed in Step 1 of
+Algorithm 1 do not contain instances of K
+i
+, so K
+i 
+can be ignored.
+2 
+W.l.o.g. we can assume that we use the same names used in Algorithm 1.
+
+13
+be the constants introduced in this process, and A
+C
+′
+be the extension of A with
+these new constants, defined as described by the definitions Def
+s
+. Then A
+C
+′
+|=
+Γ
+1 
+∧ Def
+s
+, so A
+C
+′
+|Π
+C
+′
+0
+|= Γ
+1 
+(which is equivalent w.r.t. T
+0 
+to ∃
+c(K
+0 
+∪ G
+0 
+∪ Con
+0
+)).
+Therefore, A
+C
+′
+|Π
+C
+′
+0
+|= ∃
+c(K
+0 
+∪ G
+0 
+∪ Con
+0
+). This shows that there are values a for
+the constants in 
+c (perhaps different from the interpretations of these constants
+in A
+C
+′
+) for which (K
+0 
+∪ G
+0 
+∪ Con
+0
+) holds. Let C
+′′ 
+be C
+′ 
+to which we add the
+constants 
+c determined in Step 2. Let A be a Π
+C∪C
+′′
+-structure with the same
+support as A, which agrees with A
+C
+′
+on Π
+0
+, Σ
+s
+, Σ
+i
+, C
+s 
+and C
+′
+, and such that
+the interpretation of the constants in 
+c is a. Then A |= K
+0 
+∪G
+0 
+∪Con
+0
+. Note that
+the constants in c do not occur among the constants in C
+′ 
+∪ C
+s 
+or as arguments
+of function symbols in Σ
+s 
+or Σ
+i
+, so A is still a model of Def
+s
+, of K
+s 
+and of K
+i
+.
+We construct a partial Π
+C 
+-algebra P, with the same support as 
+A where:
+– all symbols in Π
+0
+, Σ
+s 
+and Σ
+i 
+and all constants in 
+c are defined as in A;
+– partial functions in Σ
+1 
+are defined according to the definitions in Def.
+The definition of partial functions in Σ
+s
+, as reconstructed from the definitions,
+coincides with the interpretation of those function symbols in A, because the
+constants in 
+c do not occur below function symbols in Σ
+s
+. The partial structure
+P satisfies K[G] ∪ G, where K[G] = K
+s
+[G] ∪ K
+1
+[G]:
+– The functions in Σ
+0 
+∪ Σ
+s 
+∪ Σ
+i 
+are totally defined in P, and they are defined
+as in A, which is a model of T
+0 
+∪ K
+s 
+∪ K
+i
+, so P is a model of T
+0 
+∪ K
+s 
+∪ K
+i
+.
+– Only the Σ
+1
+-terms in K
+1
+[G] are defined in P, and all clauses in K
+1
+[G] are
+true in P because the clauses in K
+1 
+contain only function symbols in Π
+0 
+∪Σ
+1
+and 
+A |= K
+0 
+∪ Def.
+Thus, P is a total model of T
+0 
+∪ K
+s 
+∪ K
+i 
+and it weakly satisfies K
+1
+, hence it is
+a weak partial model of T
+0 
+∪ K with totally defined Π
+0
+-functions, in which all
+terms in G are defined and G holds. By the locality of the extension T
+0 
+⊆ T
+0 
+∪ K,
+P weakly embeds into a total model B of T
+0 
+∪ K which is a model of G, hence
+also of θ. Since in P the functions in Π
+r 
+= Π
+0 
+∪ Σ
+s 
+∪ Σ
+1 
+and the constants in
+C
+r 
+= C
+s 
+are totally defined (and are defined as in A) and the only functions
+which are partial are those in Σ
+1
+, P
+|Π
+Cr
+r 
+= A
+|Π
+Cr
+r 
+, i.e. A
+|Π
+Cr
+r 
+embeds into B
+|Π
+Cr
+r 
+.
+Since θ is ground, only contains symbols in the signature Π
+C
+r
+r 
+, and holds in B
+it also holds in A. 
+Remark 3 The proof of Theorem 7(2) uses the fact that the clauses in K
+s
+contain only symbols in Π
+C
+0 
+∪ Σ
+s 
+and those in K
+1 
+contain only symbols in
+Π
+C
+0 
+∪ Σ
+1
+. The arguments used in the proof can be slighty changed such that
+they work also in cases in which the clauses in K
+1 
+are allowed to contain symbols
+in Σ
+s 
+under the assumption that the extension is Ψ -local, for a suitable closure
+operator Ψ which guarantees that in the definiton of the partial structure P,
+only the terms in K
+1
+[Ψ (G)] are defined, so P is a weak partial model of K
+1
+. In
+Algorithm 1 K[Ψ (G)] needs to be used instead of K[G], and T = Ψ (est(K, G))
+(cf. also the proof of Theorem 16 (Claim 2, Step 2)).
+
+14 Viorica Sofronie-Stokkermans
+(B)
+Corollary 8 Let T = T
+0 
+∪UIF
+Σ 
+with signature Π, and let G be a finite set of flat
+and linear ground Π
+C 
+-clauses. Then the Π
+C
+s
+s 
+-formula Γ obtained by applying
+Algorithm 1 to T , G and T := est(K, G) is a T
+0 
+∪ K-general uniform interpolant
+of G w.r.t. Σ
+s 
+∪ 
+C
+s
+.
+Proof: Immediate consequence of Theorem 7, due to the fact that for extensions
+with uninterpreted function symbols all conditions in Theorem 7(2) are fulfilled.
+
+In what follows we will not explicitly refer to Σ
+i 
+– or equivalently assume that
+it is contained in Σ
+1
+.
+Proposition 9 Let G be a finite set of flat and linear ground Π
+C 
+-clauses, and
+let Σ
+s
+, Σ
+1 
+be the extension function symbols occurring in G and C
+s 
+⊆ C a set
+of constants occurring in G. Let T := T
+0 
+∪ K
+s 
+∪ K
+1 
+∪ K
+i 
+be a Π-theory, such
+that all the conditions in Theorem 7(2) hold. Let Γ be the T -general uniform
+interpolant for G w.r.t. 
+C
+s 
+(with C
+s 
+⊆ C
+s
+) obtained by applying Algorithm 1. If
+ψ is a Π
+C
+s
+s 
+-ground formula which is a T
+0 
+∪ K
+s 
+∪ UIF
+Σ
+1
+∪Σ
+i 
+-uniform interpolant
+of Γ w.r.t. C
+s 
+then ψ is a T -general uniform interpolant of G w.r.t. C
+s
+.
+Proof: We assumed that ψ is a Π
+C
+s
+s 
+-ground formula.
+(1) By Theorem 7, G |=
+T 
+Γ . Since ψ is a T
+0 
+∪ K
+s 
+∪ UIF
+Σ
+1
+∪Σ
+i 
+-uniform interpolant
+for Γ w.r.t. C
+s
+, we know that Γ |=
+T
+0
+∪K
+s
+∪UIF
+Σ
+1 
+∪Σ
+i 
+ψ, so Γ |=
+T 
+ψ. Therefore,
+G |=
+T 
+ψ.
+(2) We prove that for every Π
+C 
+-structure A such that A is a model of T and
+A |= ψ there exists another model D of T such that A
+|Π
+Cr
+r 
+embeds into D
+|Π
+Cr
+r
+and D |= G, where Π
+r 
+= Π
+0 
+∪ Σ
+s 
+∪ Σ
+i 
+and C
+r 
+= C\C
+e
+, where C
+e 
+is the set of
+all constants in G which are not in C
+s
+.
+Let A be a Π
+C 
+-structure which is a model of T and of ψ. Then A is clearly
+also a model of T
+0 
+∪ K
+s 
+∪ K
+i 
+∪ UIF
+Σ
+1 
+.
+We first show that there exists a Π
+C 
+-structure C which is a model of T
+0 
+∪K
+s 
+∪
+K
+i 
+∪ K
+1 
+with C |= Γ and such that A
+|Π 
+embeds into C
+|Π 
+and the interpretation
+of the constants in C
+s 
+is the same in A as in C.
+Since ψ is a T
+0 
+∪ K
+s 
+∪ UIF
+Σ
+1
+∪Σ
+i 
+-uniform interpolant of Γ w.r.t. C
+s
+, by The-
+orem 3, there exists a Π
+C 
+-structure B which is a model of T
+0 
+∪ K
+s 
+∪ UIF
+Σ
+1
+∪Σ
+i 
+,
+with B |= Γ and such that A
+|Π 
+embeds into B
+|Π 
+and the interpretation of the
+constants in C
+s 
+is the same in A as in B. In what follows we regard A as a
+Π-substructure of B.
+To obtain a model of T
+0 
+∪ K
+s 
+∪ K
+i 
+∪ K
+1 
+with the same properties we proceed
+as follows: Let P be a partial Π
+C 
+-structure with the same support as B, in which
+the Π
+0
+-function and predicate symbols and all constants in C are defined as in
+B, and such that (i) all function symbols in Σ
+s 
+are defined as in B, and (ii) for
+every function symbol f ∈ Σ
+1 
+∪ Σ
+i
+:
+f
+P 
+(b
+1
+, . . . , b
+n
+) =
+{ 
+f
+A
+(b
+1
+, . . . , b
+n
+) if b
+1
+, . . . , b
+n 
+∈ |A|
+undefined otherwise
+
+15
+Clearly, P is a total model of T
+0 
+∪ K
+s
+. Since A is a model of K
+1 
+∪ K
+i
+, and K
+1
+contains only symbols in Π
+0 
+∪ Σ
+1 
+and K
+i 
+contains only clauses in Π
+0 
+∪ Σ
+i
+, P
+is a weak partial model of K
+1 
+∪ K
+i
+. Therefore, by the locality of the extension
+T
+0 
+⊆ T
+0 
+∪K
+s 
+∪K
+i 
+∪K
+1
+, P weakly embeds into a total model C of T
+0 
+∪K
+s 
+∪K
+i 
+∪K
+1
+.
+If f ∈ Σ
+s 
+∪ Σ
+i 
+∪ Σ
+1
+, then by the way P is defined and from the fact
+that P weakly embeds into C it follows that for all elements a
+1
+, . . . , a
+n 
+∈ |A|,
+f
+A
+(a
+1
+, . . . , a
+n
+) = f
+B
+(a
+1
+, . . . , a
+n
+) = f
+P 
+(a
+1
+, . . . , a
+n
+) = f
+C 
+(a
+1
+, . . . , a
+n
+). In addition,
+the interpretation of the constants in C
+s 
+is the same in A, B, P and C. Since
+B |= Γ and the definitions of the constants in 
+C
+s 
+is the same in B, in P and in
+C, C |= Γ .
+This shows that there exists a Π
+C 
+-structure C which is a model of T
+0 
+∪ K
+s 
+∪
+K
+i 
+∪ K
+1
+, with C |= Γ and such that A
+|Π 
+embeds into C
+|Π 
+and the interpretation
+of the constants in C
+s 
+is the same in A as in C.
+Since C is a model of T := T
+0 
+∪ K
+s 
+∪ K
+i 
+∪ K
+1 
+such that C |= Γ , and Γ
+is a T -general uniform interpolant of G w.r.t. Σ
+s 
+∪ 
+C
+s
+, where C
+s 
+⊆ C
+s
+, it
+follows by Theorem 6 that there exists a Π
+C 
+structure D which is a model
+of T
+0 
+∪ K
+s 
+∪ K
+i 
+∪ K
+1
+, with D |= G and such that C
+|Π
+Cs
+r
+embeds into D
+|Π
+Cs
+r
+. Since
+A
+|Π
+Cs
+ 
+embeds into C
+|Π
+Cs
+ 
+and C
+|Π
+Cs
+r
+embeds into D
+|Π
+Cs
+r
+and C
+s 
+⊆ 
+C
+s 
+it follows
+that A
+|Π
+Cs
+r 
+embeds into D
+|Π
+Cs
+r 
+.
+We proved that ψ is a T -general uniform interpolant of G w.r.t. Σ
+s 
+∪ C
+s
+. 
+Example 2 Consider the extension of LI(R) with uninterpreted function sym-
+bols in Σ = {f, g}. Let G = (a ≤ f (e)) ∧ (e ≤ g(b)) ∧ (g(b) ≤ a) ∧ (f (e) ≤ g(b)).
+We want to compute the uniform interpolant of G w.r.t. {g, a, e} (Σ
+s 
+= {g}, C
+s 
+=
+{a, e}). For this, we need to eliminate {f, b}. To eliminate f we use Alg. 1.
+Step 1: With the definitions Def := {e
+f 
+≈ f (e), b
+g 
+≈ g(b)} we obtain, after
+instantiation, purification and simplification:
+(a ≤ e
+f 
+) ∧ (e ≤ b
+g 
+) ∧ (b
+g 
+≤ a) ∧ (e
+f 
+≤ b
+g 
+)
+Step 2: The constants corresponding to elements in Σ
+s 
+are {g
+e
+, e, a}; b is an
+argument of g. The remaining constants are: {e
+f 
+}.
+Step 3: We use quantifier elimination in T
+0 
+to eliminate e
+f 
+:
+∃e
+f 
+((a ≤ e
+f 
+) ∧ (e ≤ b
+g
+) ∧ (b
+g 
+≤ a) ∧ (e
+f 
+≤ b
+g
+)) ≡ (a ≤ b
+g 
+) ∧ (e ≤ b
+g
+) ∧ (b
+g 
+≤ a)
+Step 4: We obtain Γ = (a ≈ g(b) ∧ e ≤ g(b)).
+We need to compute ∃b(a ≈ g(b) ∧ e ≤ g(b)) in LI(R) ∪ UIF
+{g}
+, i.e. the LI(R) ∪
+UIF
+{g}
+-uniform interpolant ψ w.r.t. C
+s 
+= {e, a}; for this methods proposed in
+[2,5,3] can be used. Since by Lemma 4 ψ contains only extension symbols and
+constants in {g, e, a}, by Proposition 9, ψ is a LI(R) ∪ UIF
+{f,g}
+-general uniform
+interpolant w.r.t. {g, e, a}.
+5.2 (II) Eliminating constants occurring below function symbols
+Until now we showed that Algorithm 1 can be used to eliminate extension func-
+tions with arity ≥ 1 and constants which do not occur below functions in Σ
+s
+. In
+
+16 Viorica Sofronie-Stokkermans
+(B)
+a second step, the remaining constants in C
+e 
+need to be eliminated. However,
+this is not always possible, as shown in the next example.
+Example 3 Consider the extension of the theory LI([0, 1]) with a function sym-
+bol f satisfying axioms K = {Mon
+f 
+, ∀x(f (x) ≤ 1)}. Let G = (a ≤ b)∧(b ≤ f (b)).
+If we try to compute the T -uniform interpolant of G w.r.t. Σ
+s 
+∪ C
+s
+, where
+Σ
+s 
+= {f }, C
+s 
+= {a}, and T = LI([0, 1]) ∪ K, we notice that no finite formula
+containing only symbols in Π
+0 
+and a and f has the properties of a T -uniform
+interpolant w.r.t. Σ
+s
+.
+Indeed, the family of all consequences θ of G containing arbitrary Π
+0
+-symbols,
+but sharing with G the uninterpreted symbols {a, f } contains the infinite set
+{a ≤ f 
+n
+(1) | n ∈ N}. A T -uniform interpolant ψ for G w.r.t. Σ
+s 
+∪ C
+s 
+would
+only contain a finite set of terms, so there would exist a natural number k such
+that f 
+1
+(1), . . . , f 
+k
+(1) occur in ψ, but f 
+k+1
+(1) does not occur in ψ.
+Note that G 6 |=
+T 
+a = 0 and there exist models of T and G (hence also of ψ)
+in which 0 < f 
+n
+A
+(1) < f 
+n−1
+A 
+(1) < 1 for all n ≥ 1. Let A be a model for T and G
+(hence also of ψ) in which a
+A 
+> 0 and 0 < f 
+k
+A
+(1) < · · · < f
+A
+(1) < 1. We can
+change A to a model B in which the values of the terms occurring in ψ have the
+same value, but the interpretation of f is changed such that for every element
+x < f 
+k−1
+B 
+(1) we have f
+B
+(x) = 0. Since f 
+k
+B
+(1) < f 
+k−1
+B 
+(1), f 
+k+1
+B 
+(1) = 0. B is still
+a model of ψ and of T , but a > f 
+k+1
+B 
+(1), so ψ 6 |=
+T 
+a ≤ f 
+k+1
+(1).
+In what follows, we identify situations in which constants can be eliminated.
+5.2.1 Extensions with uninterpreted function symbols. We first prove
+that the union of a theory allowing quantifier elimination with uninterpreted
+function symbols in a set Σ allows general uniform interpolation.
+Theorem 10 If T
+0 
+is a convex, stably infinite, equality interpolating, universal
+theory allowing quantifier elimination and T = T
+0 
+∪ UIF
+Σ 
+is the extension of T
+0
+with uninterpreted function symbols Σ, then T has general uniform interpolation.
+Proof: Let Π be the signature of T , C a set of additional constants, and let G be
+a set of flat and linear ground Π
+C 
+-clauses. Let Σ
+s 
+⊆ Σ and C
+s 
+⊆ C occurring
+in G, and let Σ
+e 
+∪ C
+e 
+be the symbols in G which are not in Σ
+s 
+or C
+s
+, i.e. which
+we want to eliminate. We can compute a T -general uniform interpolant for G
+w.r.t. Σ
+s 
+∪ C
+s 
+as follows:
+– We use Algorithm 1 (with K = ∅) for eliminating the function symbols in
+Σ
+e 
+with arity ≥ 1 and all constants in C
+e 
+which do not occur as arguments
+of function symbols in Σ
+s 
+and obtain a formula Γ , containing symbols in
+Σ
+s 
+∪ C
+s 
+∪ C
+′
+, where C
+′ 
+are the constants in C
+e 
+occurring below function
+symbols in Σ
+s
+.
+– As shown in Example 1, by Theorem 5, T admits uniform quantifier-free
+interpolation. We use the method proposed in [3] for computing the uniform
+interpolant ψ of Γ w.r.t. C
+s 
+for T
+0 
+∪ UIF
+Σ
+s 
+.
+
+17
+We prove that the resulting formula is indeed a T -general uniform interpolant
+w.r.t. Σ
+s 
+∪C
+s
+. Since Γ contains only symbols in Π
+C
+s
+∪C
+′
+s 
+, the uniform interpolant
+ψ computed using the method proposed in [3] contains only extension symbols
+in Σ
+s 
+and constants in C
+s
+.
+(1) By Theorem 7(1), G |=
+T 
+Γ . The results in [3] show that Γ |=
+T 
+ψ.
+(2) Note that since K = ∅, the conditions in Theorem 7(2) hold. Let θ be a
+ground Π
+C 
+-formula having only uninterpreted symbols in Σ
+s 
+∪ C
+s 
+in common
+with G, such that G |=
+T 
+θ. Since Σ
+s 
+∪ C
+s 
+⊆ Σ
+s 
+∪ C
+s 
+∪ C
+′
+, by Theorem 7(2) it
+follows that Γ |=
+T 
+θ. θ has in common with Γ only constants in C
+s 
+(and the
+symbols in Σ
+s
+). Therefore, since ψ is a uniform interpolant of Γ w.r.t. C
+s 
+in the
+theory T
+0 
+∪ UIF
+Σ
+s 
+, we have ψ |=
+T 
+θ. 
+We now present a situation in which constants can be eliminated using a reduc-
+tion to uniform interpolation in extensions with free function symbols of theories
+T
+0 
+satisfying the conditions in Theorem 10.
+5.2.2 Uniform interpolation with Θ-sharing. For local theory extensions
+T
+0 
+⊆ T
+0 
+∪ K in which some of the clauses in K contain both symbols in K
+s 
+and
+in K
+1
+, or for Ψ -local theory extensions, where Ψ is a closure operator with the
+property that the set of instances K[Ψ (G)] might contain function symbols not
+occurring in G, in the proof of Theorem 7(2) we will not be able to guarantee that
+A
+|Π
+Cr
+r 
+embeds into B
+|Π
+Cr
+r 
+. A solution to this problem is to define an equivalence
+relation ≃ on the uninterpreted function symbols in Σ
+1
+, in such a way that if
+f ≃ g and f is shared then g must be considered to be shared as well. We
+mention two ways of defining such equivalence relations:
+(1) Define f ∼ g iff there exist c, d such that if g(d) ∈ T then f (c) ∈ Ψ (T ) or
+vice versa, and consider the induced equivalence relation ≃.
+(2) Define f ∼ g iff there exists a clause in K in which both f and g occur, and
+consider the induced equivalence relation ≃.
+We can then define Θ(Σ
+s
+) = {f | ∃g ∈ Σ
+s 
+with f ≃ g}, and apply Algorithm 1
+with Θ(Σ
+s
+) instead of Σ
+s 
+and T = est[Ψ (G)].
+Example 4 Consider the extension T := LI(R) ∪ K of LI(R) with monotone
+functions f, g satisfying the axioms K = {x≤g(y) → f (x)≤g(y)} ∪ Mon
+f 
+∪ Mon
+g
+.
+In [27], cf. also [24] we proved that this is a local theory extension.
+Let G = (a ≤ f (e)) ∧ (e ≤ g(b)) ∧ (g(b) ≤ a). We want to compute a T -general
+uniform interpolant of G w.r.t. {g, a, e}. Since f and g occur together in an axiom
+in K we have f ∼ g and we can define, using possibility (2) above, a closure
+operator Θ with Θ({g, e}) = {f, g, a, e}. In this case Σ
+e 
+= {b}, so Algorithm 1
+does not need to be used for eliminating the function symbols with arity ≥ 1. We
+have to compute ∃b((a ≤ f (e)) ∧ (e ≤ g(b)) ∧ (g(b) ≤ a)) w.r.t. T . However,
+Example 3 shows that monotonicity axioms can in general be problematic.
+
+18 Viorica Sofronie-Stokkermans
+(B)
+We identify situations in which such problems can be avoided. We focus on
+definitions of closure operators based on equivalence relations on symbols defined
+according to possibility (2) above.
+3
+Definition 3 Let Π
+0 
+= (Σ
+0
+, Pred), let Π = (Σ
+0 
+∪ Σ, Pred), where Σ is a set
+of additional function symbols. Let K be a set of flat and linear Π-clauses. For
+f, g ∈ Σ we define f ∼ g if and only if there exists a clause in K in which both f
+and g occur. Let ≃ be the equivalence relation induced by ∼. We define a closure
+operator Θ
+K 
+by: Θ
+K
+(Σ
+s
+) := {f | ∃g ∈ Σ
+s 
+with f ≃ g}, for every set Σ
+s 
+⊆ Σ.
+Lemma 11 Let T
+0 
+⊆ T
+0 
+∪ K be an extension of T
+0 
+with symbols in a set Σ
+satisfying axioms K. Let G be a set of ground Π
+C 
+-clauses, Σ
+s 
+and C
+s 
+sets of
+function symbols and constants occurring in G, Σ
+e 
+and C
+e 
+the remaining exten-
+sion symbols resp. constants in G, Σ
+′
+s 
+= Θ
+K
+(Σ
+s
+) and Σ
+1 
+= Θ
+K
+(Σ
+e
+), (where Θ
+K
+is defined as explained in Definition 3). Then the set K can be written as the
+disjoint union of three sets of clauses: K
+s
+, containing only function symbols in
+Π
+0 
+∪ Σ
+′
+s
+, K
+1
+, containing only function symbols in Π
+0 
+∪ Σ
+1
+, and K
+i
+, containing
+only function symbols in Π
+0 
+∪ Σ
+i
+, where Σ
+i 
+= Σ\(Σ
+′
+s 
+∪ Σ
+1
+).
+Considerations similar to those in Theorem 7 and Proposition 9 allow us to
+ignore (w.l.o.g.) the symbols in Σ
+i 
+and the clauses in K
+i
+, because those symbols
+are not affected by Algorithm 1.
+We identify a situation in which only constants can be used as arguments of
+functions in Σ
+′
+s
+, and computing a T -general uniform interpolant for G w.r.t.
+Σ
+′
+s 
+∪ C
+s 
+can be reduced to computing a T
+0 
+∪ UIF
+Σ
+′
+s
+∪Σ
+1 
+-uniform quantifier-free
+interpolant.
+Lemma 12 Let T
+0 
+⊆ T
+0 
+∪ K
+s 
+∪ K
+1 
+be a local extension with flat clauses, with
+signature Π = Π
+0 
+∪ Σ
+′
+s 
+∪ Σ
+1
+, in which the extension symbols Σ
+′
+s 
+occurring in
+K
+s 
+and Σ
+1 
+occurring in K
+1 
+are disjoint, and for every clause in K
+s 
+∪ K
+1
+, every
+variable occurs below an extension symbol. Let T
+0 
+be a set of Π
+C 
+-terms, and
+T = {f (t
+1
+, . . . , t
+n
+) | f ∈ Σ
+′
+s
+, t
+i 
+∈ T
+0
+}. Then for every ground Π
+C 
+-formula θ
+whose terms starting with function symbols in Σ
+′
+s 
+are in T , the following are
+equivalent:
+(1) T
+0 
+∪ K
+s 
+∪ K
+1 
+∪ θ |=⊥.
+(2) T
+0 
+∪ K
+s
+[T ] ∪ K
+1 
+∪ θ |=⊥.
+Proof: (2) ⇒ (1) is obvious. Assume now that (2) does not hold, i.e. T
+0 
+∪ K
+s
+[T ] ∪
+K
+1 
+∪ θ has a model A. From A we can form a partial Π
+C 
+-algebra P with the
+same support as A and in which the operations in Σ
+1 
+are total and defined as
+in A, and for all p
+1
+, . . . , p
+n 
+∈ |P| and every f ∈ Σ
+′
+s 
+we define
+3 
+In many cases the closure operators on terms used for possibility (1) reflect the
+condition in possibility (2).
+
+19
+f
+P 
+(p
+1
+, . . . , p
+n
+) =
+{ 
+f
+A
+(p
+1
+, . . . , p
+n
+) ∃t
+1
+, . . . , t
+n 
+s.t. f (t
+1
+, . . . , t
+n
+) ∈ T and t
+i
+A 
+= p
+i
+undefined otherwise.
+Then P is a weak partial model of T
+0 
+∪ K
+s 
+∪ K
+1 
+with totally defined Σ
+0 
+∪ Σ
+1
+-
+functions. By the locality assumption, P weakly embeds into a total model B of
+T
+0 
+∪ K
+s 
+∪ K
+1
+. Since θ is a ground formula and all its terms are defined in P and
+are evaluated as in A, and A |= θ we have that B |= θ as well, so B is a model
+of T
+0 
+∪ K
+s 
+∪ K
+1 
+∪ θ, i.e. (1) does not hold. 
+For the equivalence in Lemma 12 to hold for all ground Π
+C 
+-formulae θ, T
+0 
+has
+to be the set of all Π
+C 
+-terms, so T and therefore also K
+s
+[T ] will in general be
+infinite. In what follows we identify a simple case in which the set T of all terms
+starting with a function symbol in Σ
+′
+s 
+is finite, hence if K
+s 
+is finite then K
+s
+[T ]
+is finite as well.
+We consider T -general uniform interpolation problems for sets G of ground
+clauses w.r.t. extension functions Σ
+s 
+and constants C
+s 
+occurring in G, and con-
+sider Σ
+′
+s 
+= Θ
+K
+(Σ
+s
+), (cf. Definition 3), where T = T
+0 
+∪ K is a theory extension
+over a many-sorted signature with the following properties:
+(A1) T = T
+0
+∪K is a theory over a signature Π = (S, Σ
+0
+∪Σ
+′
+s
+∪Σ
+1
+, Pred) with
+set of sorts S = S
+1 
+∪ S
+2
+, where S
+1 
+∩ S
+2 
+= ∅ (an extension of a theory T
+0 
+with
+signature Π
+0 
+with a finite set of function symbols Σ = Σ
+′
+s
+∪Σ
+1
+).
+(A2) K is a finite set of flat and linear Π-clauses, K = K
+s
+∪K
+1
+, where K
+s 
+is a
+set of Π
+0
+∪Σ
+′
+s
+-clauses, K
+1 
+a set of Π
+0
+∪Σ
+1
+-clauses, for every clause in K
+s
+∪K
+1
+,
+every variable occurs below an extension symbol, and the following hold:
+(a) For every f in Σ
+0
+∪Σ
+′
+s
+∪Σ
+1 
+with arity ≥ 1, the output sort of f is in S
+2
+.
+(b) For every f ∈ Σ
+′
+s 
+with arity a(f ) = s
+1
+, . . ., s
+n
+→s we have s
+1
+, . . ., s
+n
+∈S
+1
+.
+(c) The constants of sort in S
+1 
+are in Σ
+′
+s 
+∪ C.
+Proposition 13 Let Π be a many-sorted signature, G be a finite set of flat and
+linear ground Π
+C 
+-clauses, C
+s 
+⊆ C a set of constants occurring in G, and T
+0 
+⊆
+T := T
+0 
+∪ K
+s 
+∪ K
+1 
+be a local theory extension with signature Π = Π
+0 
+∪ Σ
+′
+s 
+∪ Σ
+1
+,
+which satisfies conditions (A1) and (A2). Let
+T := {f (c
+1
+, . . . , c
+n
+) | f ∈ Σ
+′
+s
+, a(f ) = s
+1 
+. . . s
+n 
+→ s, s.t. for 1 ≤ i ≤ n
+c
+i 
+is a constant of sort s
+i 
+in Σ
+′
+s 
+∪ C}.
+Let ψ be a ground (Π
+0 
+∪Σ
+′
+s
+)
+C
+s 
+-formula. If ψ is a T
+0 
+∪UIF
+Σ
+s 
+∪K
+1
+-general uniform
+interpolant of G ∧ K
+s
+[T ] w.r.t. Σ
+′
+s 
+∪ C
+s
+, then ψ is a T
+0 
+∪ K
+s 
+∪ K
+1
+-general uniform
+interpolant of G w.r.t. Σ
+′
+s 
+∪ C
+s
+.
+Proof: First, note that due to the restrictions on the signature of T , all ground
+terms starting with a function symbol f ∈ Σ
+′
+s 
+are in T . Therefore, for every
+ground Π
+C 
+-formula θ, the terms starting with a function symbol f ∈ Σ
+′
+s 
+occur-
+ring in θ are in T . Moreover, T and K
+s
+[T ] are finite.
+Assume that ψ is a T
+0 
+∪ UIF
+Σ
+s 
+∪ K
+1
+-general uniform interpolant of G ∧ K
+s
+[T ]
+w.r.t. Σ
+′
+s
+∪C
+s
+. Then it is a (Π
+0
+∪Σ
+′
+s
+)
+C
+s 
+-formula and (1) G∧K
+s
+[T ] |=
+T
+0
+∪UIF
+Σs
+ 
+∪K
+1 
+ψ,
+and (2) for every Π
+C 
+-formula θ having only uninterpreted symbols in Σ
+′
+s 
+∪ C
+s
+in common with G ∧ K
+s
+[T ], if G ∧ K
+s
+[T ] |=
+T
+0
+∪UIF
+Σs
+ 
+∪K
+1 
+θ then ψ |=
+T
+0
+∪UIF
+Σs
+ 
+∪K
+1 
+θ.
+
+20 Viorica Sofronie-Stokkermans
+(B)
+(1) We show that G |=
+T 
+ψ. Indeed, as G ∧ K
+s
+[T ] |=
+T
+0
+∪UIF
+Σs
+ 
+∪K
+1 
+ψ we know that
+T
+0 
+∪ K
+s
+[T ] ∪ K
+1 
+∪ G ∪ ¬ψ is unsatisfiable, hence (since all subterms of ψ and G
+starting with a function symbol in Σ
+′
+s 
+are in T ), by Lemma 12 we know that
+T
+0 
+∪ K
+s 
+∪ K
+1 
+∪ G ∪ ¬ψ |=⊥, i.e. G |=
+T 
+ψ.
+(2) Let θ be a ground formula which has in common with G only the symbols
+in Σ
+′
+s 
+∪ C
+s
+. Assume that G |=
+T 
+θ. Then T
+0 
+∪ K
+s 
+∪ K
+1 
+∪ G ∪ ¬θ |=⊥, so (since
+all subterms of G and θ starting with function symbols in Σ
+′
+s 
+are in T ), by
+Lemma 12, T
+0 
+∪ K
+s
+[T ] ∪ K
+1 
+∪ G ∪ ¬θ |=⊥, so G ∧ K
+s
+[T ] |=
+T
+0
+∪UIF
+Σs
+ 
+∪K
+1 
+θ. Since
+G ∧ K
+s
+[T ] and θ share only symbols in Σ
+′
+s 
+∪ C
+s
+, and ψ is a T
+0 
+∪ UIF
+Σ
+s 
+∪ K
+1
+-
+general uniform interpolant for G ∧ K
+s
+[T ], it follows that ψ |=
+T
+0
+∪UIF
+Σs
+ 
+∪K
+1 
+θ, so
+T
+0 
+∪ K
+1 
+∪ ψ ∪ ¬θ |=⊥, hence also T
+0 
+∪ K
+s
+[T ] ∪ K
+1 
+∪ ψ ∪ ¬θ |=⊥, i.e. (again by
+Lemma 12) T
+0 
+∪ K
+s 
+∪ K
+1 
+∪ ψ ∪ ¬θ |=⊥. Therefore, ψ |=
+T 
+θ. 
+Theorem 14 Let T
+0 
+be a convex, stably infinite, equality interpolating, universal
+many-sorted theory with signature Π
+0 
+= (S, Σ
+0
+, Pred) allowing quantifier elimi-
+nation. Let Π = (S, Σ
+0 
+∪Σ, Pred), G be a set of flat and linear ground Π-clauses
+with additional constants C, Σ
+s 
+⊆ Σ, C
+s 
+⊆ C be extension functions resp. con-
+stants occurring in G and Σ
+′
+s 
+= Θ
+K
+(Σ
+s
+) Assume that T
+0 
+⊆ T := T
+0 
+∪ K is a
+local theory extension with signature Π satisfying conditions (A1) and (A2).
+Then a T -general uniform interpolant of G w.r.t. Σ
+′
+s 
+∪ C
+s 
+can be computed
+by computing a T
+0 
+∪ UIF
+Σ
+′
+s 
+∪ K
+1
+-general uniform interpolant of G ∧ K
+s
+[T ] w.r.t.
+Σ
+′
+s 
+∪ C
+s
+, where T = {f (c
+1
+, . . . , c
+n
+) | f ∈ Σ
+′
+s
+, a(f ) = s
+1 
+. . . s
+n 
+→ s, s.t. for 1 ≤
+i ≤ n, c
+i 
+is a constant of sort s
+i 
+in Σ
+′
+s 
+∪ C}. This can be achieved by
+(i) computing a Π
+C
+s
+s 
+-formula Γ , by applying Algorithm 1 to the ground formula
+G ∧ K
+s
+[T ], theory T
+0 
+∪ UIF
+Σ
+′
+s 
+∪ K
+1
+, and set C
+s 
+of constants, with set of terms
+for the instantiation est(G ∧ K
+s
+[T ]) (where C
+s 
+⊆ 
+C
+s
+), and then
+(ii) computing a T
+0 
+∪ UIF
+Σ
+′
+s
+∪Σ
+1 
+-uniform interpolant of Γ w.r.t. C
+s 
+(e.g. with the
+method in [3]).
+Proof: Let Π
+s 
+= (S, Π
+0 
+∪ Σ
+′
+s
+, Pred) and let Γ be the Π
+C
+s
+s 
+-formula (where C
+s 
+⊆
+C
+s
+) obtained using Algorithm 1 from G ∧ K
+s
+[T ], and the theory T
+0 
+∪ UIF
+Σ
+′
+s 
+∪
+K
+1 
+and C
+s
+, with set of terms for the instantiation est(G ∧ K
+s
+[T ]). Then, by
+Theorem 7(2), Γ is a T
+0 
+∪ UIF
+Σ
+′
+s 
+∪ K
+1
+-general uniform interpolant of G ∧ K
+s
+[T ]
+w.r.t. Σ
+′
+s 
+∪ 
+C
+s
+. Let ψ be a T
+0 
+∪ UIF
+Σ
+′
+s
+∪Σ
+1 
+-uniform interpolant for Γ w.r.t. C
+s
+.
+Then, by Proposition 9, ψ is a T
+0 
+∪ UIF
+Σ
+′
+s 
+∪ K
+1
+-general uniform interpolant of
+G ∧ K
+s
+[T ] w.r.t. Σ
+′
+s 
+∪ C
+s
+. From Proposition 13 it therefore follows that ψ is a
+T -general uniform interpolant of G w.r.t. Σ
+′
+s 
+∪ C
+s
+. 
+Example 5 Let T
+0 
+be the 2-sorted disjoint combination of LI(R) (sort n) and
+the (model completion of the) pure theory of equality (sort p). Let Σ = {f, g, h},
+where a(f ) = n → n and a(g) = a(h) = p → n.
+Let T
+0 
+⊆ T
+0 
+∪ K
+s 
+∪ K
+1
+, where K
+s 
+= ∀x(g(x) ≤ h(x)) and K
+1 
+= Mon
+f 
+,
+G = (c ≤ g(p))∧(h(p) ≤ b)∧(p ≈ q)∧(b ≤ g(r))∧(r ≈ q)∧(f (b) ≤ c)∧(f (b) ≈ b),
+and Σ
+s 
+= {g, h}, C
+s 
+= {q, b}, where a(q) = p and a(b) = n.
+
+21
+T = {g(p), g(q), g(r), h(p), h(q), h(r)}. We apply Algorithm 1 to T
+0 
+∪ UIF
+g,h 
+∪ K
+1
+,
+G ∧ K
+s
+[T ] and est(G ∧ K
+s
+[T ]). We need to eliminate f and {p, r, c}.
+Step 1: After instantiation and introducing definitions Def = {p
+g 
+≈ g(p), q
+g 
+≈
+g(q), r
+g 
+≈ g(r), p
+h 
+≈ h(p), q
+h 
+≈ h(q), r
+h 
+≈ h(r), b
+f 
+≈ f (b)} we obtain:
+(c ≤ p
+g 
+) ∧ (p
+h 
+≤ b) ∧ (p ≈ q) ∧ (b ≤ r
+g 
+) ∧ (r ≈ q) ∧ (b
+f 
+≤ c) ∧ (b
+f 
+≈ b)∧
+(p
+g 
+≤ p
+h
+)∧(q
+g 
+≤ q
+h
+)∧(r
+g 
+≤ r
+h
+)∧(p
+g 
+≈ q
+g
+)∧(p
+h 
+≈ q
+h
+)∧(r
+g 
+≈ q
+g 
+)∧(r
+h 
+≈ q
+h
+).
+Step 2: We classify the constants. The constants introduced for the parameters
+and their arguments are {p
+g
+, q
+g 
+, r
+g 
+, p
+h
+, q
+h
+, r
+h
+, p, q, r}.
+Step 3: We eliminate {b
+f 
+, c} and obtain:
+(b ≤ p
+g 
+) ∧ (p
+h 
+≤ b) ∧ (p ≈ q) ∧ (b ≤ r
+g 
+) ∧ (r ≈ q)∧
+(p
+g 
+≤ p
+h
+)∧(q
+g 
+≤ q
+h
+)∧(r
+g 
+≤ r
+h
+)∧(p
+g 
+≈ q
+g
+)∧(p
+h 
+≈ q
+h
+)∧(r
+g 
+≈ q
+g 
+)∧(r
+h 
+≈ q
+h
+).
+Step 4: We replace the new constants with the terms they denote and ignore
+formulae already implied by T
+0 
+∪ K
+s 
+and obtain:
+(b ≤ g(p)) ∧ (h(p) ≤ b) ∧ (p ≈ q) ∧ (b ≤ g(r)) ∧ (r ≈ q).
+We can compute ∃p, r(b ≤ g(p) ∧ h(p) ≤ b ∧ p ≈ q ∧ b ≤ g(r) ∧ r ≈ q).
+It can be seen that it is equivalent to (b ≤ g(q)) ∧ (h(q) ≤ b) ∧ (b ≤ g(q)).
+6 Definable functions
+If we want to use Proposition 9 for computing a general uniform interpolant, if
+K
+s 
+6
+ 
+= ∅ it might be problematic to compute a T
+0 
+∪ K
+s
+-uniform interpolant after
+applying Alg. 1. We show that if Σ
+s 
+= Σ
+f 
+∪Σ
+d
+s 
+, K
+s 
+= UIF
+Σ
+f 
+∪K
+d
+s 
+, and all symbols
+in Σ
+d
+s 
+are definable w.r.t. T
+0 
+∪ K
+s 
+over the signature Π
+0 
+∪ Σ
+f 
+, computing T
+0 
+∪ K
+s
+-
+uniform interpolants can be reduced to computing T
+0 
+∪ UIF
+Σ
+f 
+-interpolants.
+Definition 4 Let T be a theory with signature Π = (Σ, Pred), and f ∈ Σ with
+arity n. We say that f is explicitly definable w.r.t. T over the signature Π
+1 
+⊆ Π
+iff there exists a Π
+1
+-formula F
+f 
+with free variables x
+1
+, . . . , x
+n
+, y such that
+T |= ∀x
+1
+, . . . , x
+n
+, y((f (x
+1
+, . . . , x
+n
+) ≈ y) ↔ F
+f 
+(x
+1
+, . . . , x
+n
+, y)).
+We say that f is implicitly definable w.r.t. T over the signature Π
+1 
+if whenever
+T 
+′ 
+is the set of formulae obtained from T by renaming the function and predicate
+symbols which are not in Π
+1 
+(including f ) to primed versions,
+T ∪ T 
+′ 
+|= ∀x
+1
+, . . . , x
+n
+(f (x
+1
+, . . . , x
+n
+) ≈ f 
+′
+(x
+1
+, . . . , x
+n
+)).
+Proposition 15 Let T
+0 
+be a ∀∃ theory with signature Π
+0
+, in which ground sat-
+isfiability is decidable. Let Σ be a set of extension functions and let Σ
+1 
+⊆ Σ. Let
+T
+0 
+⊆ T
+0 
+∪ UIF
+Σ
+1 
+⊆ T = T
+0 
+∪ UIF
+Σ
+1 
+∪ K be a chain of local theory extensions,
+where K is a set of flat and linear clauses, such that in every clause every variable
+occurs below an extension function in Σ\Σ
+1
+. Then testing whether a function
+f ∈ Σ\Σ
+1 
+is implicitly definable w.r.t. T over Π
+1 
+= Π
+0 
+∪ Σ
+1 
+is decidable.
+Proof: Let K
+′ 
+be obtained by replacing every function f ∈ (Σ\Σ
+1
+) by a primed
+version. If T
+0 
+∪UIF
+Σ
+1 
+⊆ T
+0 
+∪UIF
+Σ
+1 
+∪K is local then also T
+0 
+∪UIF
+Σ
+1 
+⊆ T
+0 
+∪UIF
+Σ
+1 
+∪
+K
+′ 
+is local. By Theorem 2 (cf. [13]) we know that T
+0 
+∪UIF
+Σ
+1 
+⊆ T
+0 
+∪UIF
+Σ
+1 
+∪K∪K
+′
+is local. Then the following are equivalent
+
+22 Viorica Sofronie-Stokkermans
+(B)
+– The function f is implicitly definable in Π
+1
+.
+– T
+0 
+∪ UIF
+Σ
+1 
+∪ K ∪ K
+′ 
+|= ∀x(f (x
+1
+, . . . , x
+n
+) ≈ f 
+′
+(x
+1
+, . . . , x
+n
+)).
+– T
+0 
+∪ K ∪ K
+′ 
+∪ f 
+′
+(a
+1
+, . . . , a
+n
+) 6 ≈ f (a
+1
+, . . . , a
+n
+) |=⊥, where a
+1
+, . . . , a
+n 
+are new
+Skolem constants.
+We can use the method for hierarchical reasoning in local theory extensions to
+effectively check whether this is the case. 
+Theorem 16 Let T
+0 
+⊆ T
+0 
+∪ UIF
+Σ
+f 
+⊆ T := T
+0 
+∪ UIF
+Σ
+f 
+∪ K be a chain of lo-
+cal theory extensions, such that the signature of T
+0 
+is Π
+0
+, the signature of T
+is Π = Π
+0 
+∪ Σ, where Σ = Σ
+f 
+∪ Σ
+d
+, and K is a set of Π-clauses such that
+for every clause in K, every variable occurs below an extension symbol in Σ
+d
+.
+If f ∈ Σ
+d 
+is implicitly definable w.r.t. T over Π
+0 
+∪ Σ
+f 
+then we can use Al-
+gorithm 1 to eliminate the function symbols in Σ
+d
+, followed by uniform inter-
+polant computation w.r.t. T
+0 
+∪ UIF
+Σ
+f 
+to find a Π
+0 
+∪ Σ
+f 
+-formula F
+f 
+such that
+T |= ∀
+x, y((f (x) ≈ y) ↔ F
+f 
+(x, y)).
+Proof: The proof uses the fact that if T
+0 
+⊆ T
+0 
+∪ UIF
+Σ
+f 
+⊆ T := T
+0 
+∪ UIF
+Σ
+f 
+∪ K is
+a chain of local theory extensions, then T
+0 
+⊆ T
+0 
+∪ UIF
+Σ
+f 
+∪ K is a Ψ -local theory
+extension, for the closure operator Ψ with the property that for every set T of
+ground terms and every if f (t
+1
+, . . . , t
+n
+) ∈ T with f ∈ Σ
+d
+, then for every other
+function symbol g ∈ Σ
+f 
+∪ Σ
+d 
+with arity k, and all t
+′
+1
+, . . . , t
+′
+k 
+∈ {t
+1
+, . . . , t
+n
+} we
+have g(t
+′
+1
+, . . . , t
+′
+k
+) ∈ Ψ (T ). Since Σ
+1 
+∪ Σ
+d 
+are finite, it is clear that if T is a finite
+set of flat terms then Ψ (T ) is finite as well.
+For G = {f (a
+1
+, . . . , a
+n
+) ≈ b}, Ψ (est(G)) = {g(a
+i
+1 
+, . . . , a
+i
+k 
+) | g ∈ Σ
+f 
+∪
+Σ
+d 
+has arity k, a
+i
+j 
+∈ {a
+1
+, . . . , a
+n
+}}.
+We can proceed as follows:
+(1) We start with T
+0 
+∪ UIF
+Σ
+f 
+∪ K ∪ f (a
+1
+, . . . , a
+n
+) ≈ b, and Σ
+s 
+:= Σ
+f 
+, C
+s 
+:=
+{a
+1
+, . . . , a
+n
+, b}.
+(2) We use Algorithm 1 to eliminate all function symbols in Σ
+d 
+:= Σ\Σ
+f 
+, for
+T
+0 
+∪ UIF
+Σ
+f 
+∪ K, G = f (a
+1
+, . . . , a
+n
+) ≈ b and for T = est(Ψ (G)). Algorithm 1
+yields a (Π
+0 
+∪ Σ
+f 
+)
+C 
+-formula Γ (
+a, b, c).
+(3) We use T
+0 
+∪ UIF
+Σ
+f 
+-uniform interpolation w.r.t. {a
+1
+, . . . , a
+n
+, b} to eliminate
+the constants 
+c which are not in {a
+1
+, . . . , a
+n
+, b}.
+We prove that if f is implicitly definable, the formula F
+f 
+(
+a, b) obtained this way
+is the required explicit definition of f . For this, we analyze the way Algorithm 1
+can be applied. We compute K[Ψ [G]], then purify K[Ψ [G]] ∧ f (a
+1
+, . . . , a
+n
+) ≈ b by
+introducing new constants with their definitions Def, e.g. c
+g 
+= g(a
+i
+1 
+, . . . , a
+i
+k 
+) ∈
+Def. Among these constants only a
+1
+, . . . , a
+n
+, b are in C
+s 
+= {a
+1
+, . . . , a
+n
+, b}. Let 
+c
+be the other constants which occur below function symbols in Σ
+f 
+. Let Γ (a, b, c)
+be the formula obtained by applying Algorithm 1. The constants 
+c have to be
+eliminated.
+Claim 1: T
+0 
+∪ K |= ∀x, y(f (x) ≈ y → F
+f 
+(x, y)).
+Proof: By Theorem 7(1), (f (a
+1
+, . . . , a
+n
+) ≈ b) |=
+T
+0
+∪K 
+Γ (a
+1
+, . . . , a
+n
+, b, c). Since
+F
+f 
+(a, b) is the T
+0 
+∪ UIF
+Σ
+f 
+-uniform interpolant of Γ (a
+1
+, . . . , a
+n
+, b, 
+c) w.r.t. C
+s 
+=
+
+23
+{a
+1
+, . . . , a
+n
+, b}, we know that Γ (a
+1
+, . . . , a
+n
+, b, 
+c) |=
+T
+0
+∪UIF
+Σ
+f 
+F
+f 
+(
+a, b), therefore
+we also have Γ (a
+1
+, . . . , a
+n
+, b, 
+c) |=
+T
+0
+∪UIF
+Σ
+f 
+∪K 
+F
+f 
+(
+a, b). From this it follows that
+(f (a
+1
+, . . . , a
+n
+) ≈ b) |=
+T
+0
+∪UIF
+Σ
+f 
+∪K 
+F
+f 
+(
+a, b), so T
+0 
+∪ K |= ∀x, y(f (x) ≈ y →
+F
+f 
+(
+x, y)).
+In particular, since f is a total function, it follows that for every Π
+C 
+-structure
+A and all elements m
+1
+, . . . , m
+n 
+∈ |A| there exists at least one element n ∈ |A|
+such that F
+f 
+(
+m, n) holds, namely n = f
+A
+(m
+1
+, . . . , m
+n
+) – but there can exist
+more such elements.
+Claim 2: If f is implicitly definable, T
+0
+∪K |= ∀
+x, y(F
+f 
+(x, y)→f (x)≈y).
+Proof: We show that F
+f 
+(a
+1
+, . . . , a
+n
+, b) |=
+T
+0
+∪K 
+f (a
+1
+, . . . , a
+n
+) ≈ b. Let A be a Π
+C 
+-
+structure which is a model of T = T
+0 
+∪ UIF
+Σ
+f 
+∪ K with A |= F
+f 
+(a
+1
+, . . . , a
+n
+, b),
+and let a
+1
+A 
+= m
+1
+, . . . , a
+n
+A 
+= m
+n
+, b
+A 
+= k.
+Step 1: By Theorem 3, there exists another Π
+C 
+-structure B which is a model of T
+such that A
+|Π 
+embeds into B
+|Π 
+and B |= Γ (
+a, b, c), such that the interpretations
+of a
+1
+, . . . , a
+n
+, b are the same in A and B
+c
+, but the constants in c might have
+different interpretations.
+Step 2: We can use the arguments in Theorem 7(2), this time for T = est(Ψ (G))
+instead of est(G) to show that Γ (
+a, b, c) is a T -general uniform interpolant of
+f (a) ≈ b w.r.t. Σ
+s 
+∪{a
+1
+, . . . , a
+n
+, b}∪c. We show how the proof changes in this case
+(the Ψ -locality condition allows us to lift the restriction that K cannot contain
+symbols Σ
+f 
+necessary in the proof of Theorem 7(2)). We can, as in the proof of
+Theorem 7(2), purify Γ by introducing new constants C
+′ 
+for the Σ
+f 
+-terms, and
+obtain a ground formula Γ
+1 
+∪ Def
+f 
+, where Def
+f 
+are definitions for the constants
+C
+′ 
+renaming Σ
+f 
+-terms in Γ . We know that Γ
+1 
+≡
+T
+0 
+∃
+d(K
+0 
+∪ G
+0 
+∪ Con
+0
+). Let
+B
+C
+′
+be the extension of B with the new constants C
+′ 
+defined as described in the
+definitions Def
+f 
+. Then B
+C
+′
+|Π
+C
+′
+0
+|= ∃
+d(K
+0 
+∪ G
+0 
+∪ Con
+0
+). This shows that there are
+values 
+a for the constants in d in |B
+C
+′
+| (perhaps different from the interpretations
+of these constants in B
+C
+′
+) for which (K
+0 
+∪ G
+0 
+∪ Con
+0
+) holds. Let C
+′′ 
+be C
+′ 
+to
+which we add the constants 
+d determined in Step 2 of Algorithm 1. Let B be a
+Π
+C∪C
+′′
+-structure with the same support as B, which agrees with B
+C
+′
+on Π
+0
+, Σ
+f 
+,
+a
+1
+, . . . , a
+n
+, b and C
+′
+, and such that the interpretation of the constants in 
+d is a.
+Then B |= K
+0 
+∪ G
+0 
+∪ Con
+0
+. Note that the constants in d do not occur among the
+constants in C
+′ 
+∪ C
+s 
+or as arguments of function symbols in Σ
+f 
+, so 
+B is still a
+model of Def
+f 
+.
+We construct a partial Π
+C 
+-algebra P, with the same support as B where:
+– all symbols in Π
+0 
+and Σ
+f 
+and all constants in 
+d are defined as in B;
+– partial functions in Σ
+d 
+are defined according to the definitions in Def.
+The definition of partial functions in Σ
+f 
+, as reconstructed from the definitions,
+coincides with the interpretation of those function symbols in B, because the
+constants in 
+d do not occur below function symbols in Σ
+f 
+. The partial structure
+P satisfies K[Ψ (G)] ∪ G:
+– The functions in Σ
+0 
+∪ Σ
+f 
+are totally defined in P, and they are defined as
+in B, which is a model of T
+0 
+∪ UIF
+Σ
+1 
+, so P is a model of T
+0 
+∪ UIF
+Σ
+1 
+.
+
+24 Viorica Sofronie-Stokkermans
+(B)
+– From the definition of Ψ (G), Only the Σ
+d
+-terms in Ψ (G) are defined in P.
+We show that P weakly satisfies K: Let C ∈ K, and let β : X → |P|.
+Case 1: If some term in C is undefined under β, (P, β) |=
+w 
+C.
+Case 2: Assume that all terms in C are defined under β. We know that every
+variable x of C occurs below a term f (x
+1
+, . . . , x
+k
+) with f ∈ Σ
+d
+. By the way the
+function symbols in Σ
+d 
+are defined in |P|, f
+P 
+(β(x
+1 
+), . . . , β(x
+n 
+)) is defined in P
+and equal to p iff there exist terms t
+1
+, . . . , t
+k
+{a
+1
+, . . . , a
+n
+} such that f (t
+1
+, . . . , t
+n
+) ∈
+Ψ (G), and there exists a definition c
+f 
+= f (t
+1
+, . . . , t
+k
+) ∈ Def such that t
+i
+B 
+= β(x
+i
+)
+and c
+f 
+P 
+= p. By the definition of Ψ , if f
+i
+(t
+i
+1
+, . . . , t
+i
+k
+i 
+) are all the terms in Ψ (G)
+corresponding to the terms f
+i
+(x
+i
+1
+, . . . , x
+i
+k
+) with f
+i 
+∈ Σ
+d 
+occurring in C, then
+g(t
+′
+1
+, . . . , t
+′
+k
+) ∈ Ψ (G) for all g ∈ Σ
+f 
+∪ Σ
+d 
+and t
+′
+1
+, . . . t
+′
+k 
+∈ 
+⋃
+i
+{t
+i
+1
+, . . . t
+i
+k
+i 
+).
+Since K is flat and linear w.r.t. the Σ
+d
+s 
+-symbols, we can find a substitution
+σ : X → {a
+1
+, . . . , a
+n
+} such that β(C) = β(Cσ). Since Cσ ∈ K[Ψ (G)], it follows
+that also C holds in P.
+By the Ψ -locality of the extension T
+0 
+⊆ T
+0 
+∪ UIF
+Σ
+1 
+∪ K, P weakly embeds into
+a total model C of T
+0 
+∪ UIF
+Σ
+1 
+∪ K which is a model of G = f (a
+1
+, . . . , a
+n
+) ≈ b.
+In addition, the reduct of B to the signature Π ∪ Σ
+1 
+∪ {a
+1
+, . . . , a
+n
+, b} ∪ 
+c of
+symbols which are not eliminated embeds into the reduct of C to this signature.
+Step 3: The interpretations of the functions in Σ
+1
+, as well as the interpreta-
+tions of a
+1
+, . . . , a
+n
+, b and 
+c are therefore the same in C and B, so we have
+f
+C 
+(m
+1
+, . . . , m
+n
+) = k. Since f is eliminated, it could be that in C we in fact
+defined a new interpretation f
+C 
+of the function symbol f , possibly different from
+the interpretation of f in A. We know that the reduct of A to Π
+C
+s
+1 
+embeds into
+the reduct of C to Π
+C
+s
+1 
+. Let Σ
+e 
+= {g | g ∈ Σ\Σ
+1
+} and Σ
+′
+e 
+= {g
+′ 
+| g ∈ Σ\Σ
+1
+},
+and let K
+′ 
+be obtained from K by renaming all symbols in Σ
+e 
+to their primed
+versions.
+Let P be a partial structure with the same universe as C, in which all symbols
+in Π
+0 
+∪ Σ
+1 
+and the constants {a
+1
+, . . . , a
+n
+, b} are defined as in C, and in which,
+for every g ∈ Σ
+e
+:
+– for every v
+1
+, . . . , v
+p 
+∈ |A| we have g
+P 
+(v
+1
+, . . . , v
+p
+) = g
+A
+(v
+1
+, . . . , v
+p
+), and g
+P 
+is
+undefined otherwise, and
+– for every w
+1
+, . . . , w
+p 
+∈ |C|, g
+′
+D 
+(w
+1
+, . . . , w
+p
+) = g
+C 
+(w
+1
+, . . . , w
+p
+).
+P is a weak partial model of T
+0 
+∪ UIF
+Σ
+s 
+∪ K ∪ K
+′ 
+in which all functions in Π
+0 
+∪ Σ
+1
+are defined. Since the extension T
+0 
+∪ UIF
+Σ
+1 
+⊆ T
+0 
+∪ UIF
+Σ
+1 
+∪ K ∪ K
+′ 
+is local, P
+weakly embeds into a total model D of T
+0 
+∪UIF
+Σ
+1 
+∪K∪K
+′
+, in which the constants
+a
+1
+, . . . , a
+n
+, b are interpreted as in C and in A.
+Since f is implicitly definable, f
+D
+(m
+1
+, . . . , m
+n
+) = f 
+′
+D
+(m
+1
+, . . . , m
+n
+), hence we have
+f
+C 
+(m
+1
+, . . . , m
+n
+) = f
+A
+(m
+1
+, . . . , m
+n
+). Since we know that C |= f (a
+1
+, . . . , a
+n
+) ≈ b,
+we have f
+A
+(m
+1
+, . . . , m
+n
+) = f
+C 
+(m
+1
+, . . . , m
+n
+) = k. Thus, A |= f (a
+1
+, . . . , a
+n
+) ≈ b.
+
+Theorem 17 Let T
+0 
+⊆ T
+0 
+∪UIF
+Σ
+1 
+⊆ T := T
+0 
+∪UIF
+Σ
+f 
+∪K
+s 
+⊆ T
+0 
+∪UIF
+Σ
+f 
+∪K
+s 
+∪K
+1
+be a chain of local theory extensions with extension functions in a set Σ =
+
+25
+Σ
+s 
+∪ Σ
+1
+, with Σ
+s 
+= Σ
+f 
+∪ Σ
+d
+s 
+, where K
+s
+, K
+1 
+are flat and linear, K
+s 
+is a set of
+Π
+0 
+∪Σ
+s
+-clauses in which every variable occurs below a function symbol in Σ
+d
+s 
+, K
+1
+a set of Π ∪ Σ
+1
+-clauses in which every variable occurs below an extension symbol
+in Σ
+1
+. Let G be a set of flat and linear ground Π
+C 
+-clauses, containing the symbols
+in Σ
+s
+; C
+s 
+a set of constants in G, and Γ be the Π
+C
+s
+s 
+-formula obtained after
+applying Algorithm 1 to T and G, where C
+s 
+⊆ 
+C
+s
+. If all function symbols in Σ
+d
+s
+are explicitly definable w.r.t. T over Π
+0 
+∪Σ
+f 
+, then we can compute the T -general
+uniform interpolant for G w.r.t. Σ
+s 
+∪ C
+s 
+using a reduction to computations of
+uniform interpolants in T
+0 
+∪ UIF
+Σ
+f 
+.
+Proof: If Γ is the Π
+C
+s 
+-formula obtained after applying Algorithm 1 then, by
+Theorem 7, G |=
+T 
+Γ and for every formula θ having only the symbols in Σ
+s 
+∪
+C
+s 
+∪ C in common with G, if G |=
+T 
+θ then Γ |=
+T 
+θ. Let Γ
+0 
+be obtained from Γ
+by replacing every term of the form f (c), where f ∈ Σ
+s 
+and c ∈ C with a new
+constant c
+f (c) 
+and Γ 
+′ 
+= Γ
+0 
+∧ 
+∧ 
+c
+f (c) 
+= f (c), and Γ 
+′′ 
+= Γ
+0 
+∧ 
+∧ 
+F
+f 
+(c, c
+f (c)
+), where
+F
+f 
+is the explicit definition of f . Then T
+0 
+∪ UIF
+Σ
+f 
+∪ K |= (Γ 
+′ 
+↔ Γ 
+′′
+).
+Let 
+d be all constants in Γ 
+′ 
+and Γ 
+′′ 
+which are not in Σ
+s 
+∪ C
+s
+, and let ψ be
+obtained by computing the T
+0 
+∪ UIF
+Σ
+f 
+-uniform interpolant for Γ 
+′′ 
+w.r.t. C
+s
+. We
+prove that ψ is a T -general uniform interpolant for G w.r.t. Σ
+s 
+∪ C
+s
+.
+Clearly, ψ is a Π
+C
+s
+s 
+-formula. We prove that it satisfies the conditions of a T -
+general uniform interpolant of G.
+(1) By Theorem 7 we know that Γ is a T -general uniform interpolant for G w.r.t.
+Σ
+s 
+and 
+C
+s
+, so G |=
+T 
+Γ . Let A be a model of T and of G, and A
+C
+′
+its expansion
+with the newly introduced symbols in d defined according to the definitions
+c
+f (c) 
+= f (c). Then A
+C
+′
+is a model of T and of Γ 
+′
+, hence it is a model of Γ 
+′′
+.
+Since ψ is a T
+0 
+∪ UIF
+Σ
+f 
+-uniform interpolant of Γ 
+′′ 
+w.r.t. C
+s
+, Γ 
+′′ 
+|=
+T
+0
+∪UIF
+Σ
+f 
+ψ,
+hence Γ 
+′′ 
+|=
+T 
+ψ. Thus, A is a model of ψ.
+(2) We prove that for every T -model A of ψ there exists a T -model D of G such
+that A
+|Π
+Cr
+r 
+embeds into D
+|Π
+Cr
+r 
+, where Π
+r 
+= Π
+0 
+∪ Σ
+f 
+∪ Σ
+s 
+and C
+r 
+= C
+s
+.
+Let A be a model of T and of ψ. Since ψ is the T
+0 
+∪UIF
+Σ
+f 
+-uniform interpolant
+of Γ 
+′′ 
+w.r.t. C
+s
+, it is also a T
+0 
+∪ UIF
+Σ 
+-uniform interpolant of Γ 
+′′ 
+w.r.t. C
+s
+.
+Therefore, by Theorem 3, there exists another model B of T
+0 
+∪ UIF
+Σ 
+such that
+A
+|Π 
+embeds into B
+|Π 
+, the constants in C
+s 
+have the same interpretation in A
+and B, and B |= Γ 
+′′
+.
+We construct a partial structure P starting from B as follows: The universe of
+P is |B|. The symbols in Π
+0 
+∪Σ
+f 
+and the constants are defined as in B. For every
+f ∈ Σ\Σ
+f 
+, and all v
+1
+, . . . , v
+n 
+∈ |P|, f
+P 
+(v
+1
+, . . . , v
+n
+) is defined iff v
+1
+, . . . , v
+n 
+∈ |A|,
+and in this case f
+P 
+(v
+1
+, . . . , v
+n
+) = f
+A
+(v
+1
+, . . . , v
+n
+).
+Since A is a model of T
+0 
+∪ UIF
+Σ
+f 
+∪ K ∪ K
+1
+, B is a model of T
+0 
+∪ UIF
+Σ 
+, A
+Π
+embeds into B
+Π 
+, and K
+s 
+and K
+1 
+do not contain common extension functions, we
+can prove that P is a weak partial model of T
+0 
+∪ UIF
+Σ
+f 
+∪ K ∪ K
+1 
+which is a total
+model of T
+0
+. By locality, P weakly embeds into a model C of T
+0 
+∪ UIF
+Σ
+f 
+∪ K ∪ K
+1 
+.
+Since Γ 
+′′ 
+only contains symbols in Π
+0 
+∪ Σ
+f 
+∪ 
+C
+s
+, and their definitions in C are
+the same as those in B, C is a model of T
+0 
+∪ UIF
+Σ
+f 
+∪ K ∪ K
+1 
+which is also a model
+
+26 Viorica Sofronie-Stokkermans
+(B)
+of Γ 
+′′
+. We know that T
+0 
+∪ UIF
+Σ
+f 
+∪ K
+s 
+∪ K
+1 
+|= (Γ 
+′ 
+↔ Γ 
+′′
+), so C is also a model
+of Γ 
+′
+. Since all the symbols in Γ 
+′ 
+are in Π
+0 
+∪ Σ
+f 
+∪ Σ
+s 
+∪ C
+′
+, their interpretation
+is the same in C as in A
+C
+′
+, and C |= Γ 
+′ 
+it follows that C |= Γ .
+By Theorem 6, there exists another model, D of T
+0 
+∪ UIF
+Σ
+1 
+∪ K ∪ K
+1 
+which is a
+model of G, such that C
+|Π
+Cs
+r
+embeds into D
+|Π
+Cs
+r
+. By the way C is constructed,
+A
+|Π
+Cr
+r 
+embeds into C
+|Π
+Cr
+r 
+hence into D
+|Π
+Cr
+r 
+. 
+Example 6 Consider the following chain of theory extensions of T
+0 
+= LI(R):
+T
+0 
+⊆ T
+0 
+∪ UIF
+h 
+⊆ T
+0 
+∪ UIF
+h 
+∪ K, where:
+K = {∀x(x≤3 → g(x)≤f (x)≤3x), ∀x(x>3 → f (x) ≈ h(x)), ∀x(3x ≈ g(x))}.
+Let Σ
+s 
+= {f, g, h}, C
+s 
+= {u}. We compute ∃c(c ≤ g(u) ∧ c ≈ f (c)) as follows:
+We show that f and g are definable w.r.t. Π
+0 
+∪ {h}.
+We have the following chain of theory extensions:
+T
+0 
+⊆ T
+0 
+∪ UIF
+h 
+⊆ T
+0 
+∪ UIF
+h 
+∪ K
+g 
+⊆ T
+0 
+∪ UIF
+h 
+∪ K
+g 
+∪ K
+f
+where K
+f 
+= {∀x(x≤3 → g(x)≤f (x)≤3x), ∀x(x>3 → f (x)≈h(x))} and
+K
+g 
+= {∀x(3x≈g(x))}.
+All the extensions are local, K = K
+g 
+∪ K
+f 
+, and the extension T
+0 
+⊆ T
+0 
+∪ K is
+Ψ -local if we choose a closure operator for computing instances as explained in
+the proof of Theorem 16.
+1. We show that f is definable w.r.t. Π
+0 
+∪ {h}.
+Let K
+′ 
+= { ∀x(x ≤ 3 → g
+′
+(x) ≤ f 
+′
+(x)), ∀x(x ≤ 3 → f 
+′
+(x) ≤ 3x),
+∀x(x > 3 → f 
+′
+(x) ≈ h(x)), ∀x(3x ≈ g
+′
+(x))}
+We have the following chain of theory extensions:
+T
+0 
+⊆ T
+0 
+∪ UIF
+h 
+⊆ T
+0 
+∪ UIF
+f 
+∪ K ∪ K
+′
+This can be used for checking that T
+0 
+∪ K ∪ K
+′ 
+|= ∀x(f (x) ≈ f 
+′
+(x)) using the
+hierarchical reduction to satisfiability checking w.r.t. T
+0 
+for (chains of ) local
+theory extensions.
+2. We can prove that g is definable w.r.t. Π
+0 
+∪ {h}; we can compute the
+explicit definition: F
+g 
+(a, b) := 3a ≈ b.
+We construct a explicit definition for f by applying Algorithm 1:
+Step 1: We instantiate and purify K ∪ (f (a) ≈ b):
+Ψ (est(f (a) = b)) = Ψ ({f (a)}) = {f (a), g(a), h(a)}
+K[Ψ (est(f (a) ≈ b))] = { (a ≤ 3 → g(a) ≤ f (a) ≤ 3a),
+(a > 3 → f (a) ≈ h(a)), (3a ≈ g(a)) ∧ f (a) ≈ b}.
+With the definition Def := {a
+f 
+≈ f (a), a
+g 
+≈ g(a), a
+h 
+≈ h(a)} we obtain after
+purification:
+(a ≤ 3 → a
+g 
+≤ a
+f 
+≤ 3a) ∧ (a > 3 → a
+f 
+≈ a
+h
+) ∧ (3a ≈ a
+g 
+) ∧ a
+f 
+≈ b.
+Step 2: We eliminate a
+f 
+, a
+g
+, then replace a
+h 
+back with h(a) and obtain:
+F
+f 
+(a, b) := (a ≤ 3 → b ≈ 3a) ∧ (a > 3 → b ≈ h(a)).
+
+27
+To compute ∃c(c ≤ g(u) ∧ c ≈ f (c)) we replace f (c) with d
+1
+, g(u) with d
+2 
+and
+obtain: ∃d
+1
+∃d
+2
+∃c(c ≤ d
+2 
+∧ g(u) ≈ d
+2 
+∧ c ≈ d
+1 
+∧ f (c) ≈ d
+1
+). We then replace the
+atoms f (c) ≈ d
+1 
+and g(u) ≈ d
+2 
+with the definitions and obtain:
+∃d
+1
+∃d
+2
+∃c(c ≤ d
+2 
+∧3u ≈ d
+2 
+∧c ≈ d
+1 
+∧(c ≤ 3 → d
+1 
+≈ 3c)∧(c > 3 → d
+1 
+≈ h(c)))
+≡ 0 ≤ 3u ∨ ∃d
+1
+(d
+1 
+≤ 3u ∧ d
+1 
+> 3 ∧ d
+1 
+≈ h(d
+1
+)) 
+.
+To eliminate d
+1 
+we can use a method for uniform interpolation in T
+0 
+∪ UIF
+{h}
+.
+7 Conclusions
+We generalized the notion of cover [6] and uniform interpolant introduced in [2]
+to a notion of general uniform interpolant, and proved a semantical characteriza-
+tion of uniform interpolants which generalizes a result in [2]. We then proposed a
+method for symbol elimination in local theory extensions and analyzed possibil-
+ities of using it for computing general uniform interpolants for ground formulae
+w.r.t. such theories.
+Let T
+0 
+∪ K be a local theory extension with signature Π, a set G of ground
+Π
+C 
+-clauses, a subset Σ
+s 
+of extension functions occurring in G and a subset C
+s
+of constants occurring in G. Our goal was to give a method for computing a
+T
+0 
+∪ K-general uniform interpolant of G w.r.t. Σ
+s 
+∪ C
+s 
+consisting of two steps: In
+a first step the function symbols not in Σ
+s 
+were eliminated, in a second step the
+constants not in C
+s 
+were eliminated (using methods for uniform interpolation).
+We identified situations in which the method for symbol elimination we pro-
+posed could be used for eliminating the symbols not in Σ
+s
+. After presenting a
+situation in which eliminating constants is problematic, we showed that general
+uniform interpolants can be computed in extensions with uninterpreted function
+symbols. We then studied two situations in which computing general uniform
+interpolants can be ultimately reduced to computing uniform interpolants in
+extensions of a theory with uninterpreted function symbols.
+We first analyzed general uniform unification for “semi-interpreted” extension
+symbols. We defined a closure operator on shared symbols (in which symbols
+occurring in the same clause in K with a shared symbols are also considered
+to be shared). We identified conditions (somewhat similar to the conditions on
+combinations of tame theories in [3], or with the acyclicity conditions considered
+in [2]) under which the computation of uniform interpolants can be reduced
+to the computation of uniform interpolants for extensions with uninterpreted
+function symbols.
+We then analyzed the situation in which some functions are definable w.r.t.
+the signature of the base theory together with uninterpreted function symbols,
+proposed a method for extracting explicit definitions for such functions which are
+implicitly definable, and analyzed possibilities of computing uniform interpolants
+by eliminating definable functions (by replacing them with their definitions),
+which makes it possible to use existing methods for uniform interpolation in
+extensions of theories with uninterpreted function symbols.
+Example 3 shows that in some cases we cannot construct general uniform
+interpolants, but that some infinite sets of formulae might have the properties
+
+28 Viorica Sofronie-Stokkermans
+(B)
+of general uniform interpolants. Such phenomena were studied in description
+logics, where it was shown that uniform interpolants do not always exist, but
+can often be expressed with the help of fixpoint operators. In [2] a constraint su-
+perposition calculus was used for computing uniform interpolants in the theory
+of uninterpreted function symbols, and was proved to terminate. However, con-
+straint superposition calculi might not terminate in the presence of additional
+axioms. Forms of symbol elimination based on using resolution and/or superpo-
+sition were used for interpolant generation in [7], but it is not clear whether the
+method can be used for obtaining uniform interpolants. We hope that calculi
+such as the melting calculus [11], which we studied in relationship with local
+theory extensions in [9,10], could be used for obtaining finite representations of
+infinite sets of clauses.
+Acknowledgment: We thank the reviewers for their helpful comments. The re-
+search reported here was funded by the Deutsche Forschungsgemeinschaft (DFG,
+German Research Foundation) – grant 465447331.
+References
+1. R. Bruttomesso, S. Ghilardi, and S. Ranise. Quantifier-free interpolation in com-
+binations of equality interpolating theories. ACM Trans. Comput. Log., 15(1):5:1–
+5:34, 2014.
+2. D. Calvanese, S. Ghilardi, A. Gianola, M. Montali, and A. Rivkin. Model com-
+pleteness, uniform interpolants and superposition calculus. J. Autom. Reason.,
+65(7):941–969, 2021.
+3. D. Calvanese, S. Ghilardi, A. Gianola, M. Montali, and A. Rivkin. Combination
+of uniform interpolants via Beth definability. J. Autom. Reason., 66(3):409–435,
+2022.
+4. H. Ganzinger. Relating semantic and proof-theoretic concepts for polynominal
+time decidability of uniform word problems. In 16th Annual IEEE Symposium
+on Logic in Computer Science, Boston, Massachusetts, USA, June 16-19, 2001,
+Proceedings, pages 81–90. IEEE Computer Society, 2001.
+5. S. Ghilardi, A. Gianola, and D. Kapur. Uniform interpolants in EUF: algorithms
+using dag-representations. Log. Methods Comput. Sci., 18(2), 2022.
+6. S. Gulwani and M. Musuvathi. Cover algorithms and their combination. In
+S. Drossopoulou, editor, Programming Languages and Systems, 17th European
+Symposium on Programming, ESOP 2008, Held as Part of the Joint European
+Conferences on Theory and Practice of Software, ETAPS 2008, Proceedings, LNCS
+4960, pages 193–207. Springer, 2008.
+7. K. Hoder, L. Kovács, and A. Voronkov. Interpolation and symbol elimination in
+Vampire. In J. Giesl and R. Hähnle, editors, Automated Reasoning, 5th Interna-
+tional Joint Conference, IJCAR 2010, Proceedings, LNCS 6173, pages 188–195.
+Springer, 2010.
+8. W. Hodges. Model theory, volume 42 of Encyclopedia of mathematics and its ap-
+plications. Cambridge University Press, 1993.
+9. M. Horbach and V. Sofronie-Stokkermans. Obtaining finite local theory axiomati-
+zations via saturation. In P. Fontaine, C. Ringeissen, and R. A. Schmidt, editors,
+Frontiers of Combining Systems - 9th International Symposium, FroCoS 2013,
+Proceedings, LNCS 8152, pages 198–213. Springer, 2013.
+
+29
+10. M. Horbach and V. Sofronie-Stokkermans. Locality transfer: From constrained
+axiomatizations to reachability predicates. In S. Demri, D. Kapur, and C. Weiden-
+bach, editors, Automated Reasoning - 7th International Joint Conference, IJCAR
+2014, Proceedings, LNCS 8562, pages 192–207. Springer, 2014.
+11. M. Horbach and C. Weidenbach. Deciding the inductive validity of FOR ALL
+THERE EXISTS 
+* 
+queries. In E. Grädel and R. Kahle, editors, Computer Science
+Logic, 23rd international Workshop, CSL 2009, 18th Annual Conference of the
+EACSL, Proceedings, LNCS 5771, pages 332–347. Springer, 2009.
+12. C. Ihlemann, S. Jacobs, and V. Sofronie-Stokkermans. On local reasoning in ver-
+ification. In C. R. Ramakrishnan and J. Rehof, editors, Tools and Algorithms for
+the Construction and Analysis of Systems, 14th International Conference, TACAS
+2008, Held as Part of the Joint European Conferences on Theory and Practice of
+Software, ETAPS 2008, Proceedings, LNCS 4963, pages 265–281. Springer, 2008.
+13. C. Ihlemann and V. Sofronie-Stokkermans. On hierarchical reasoning in combi-
+nations of theories. In J. Giesl and R. Hähnle, editors, Automated Reasoning,
+5th International Joint Conference, IJCAR 2010, Proceedings, LNCS 6173, pages
+30–45. Springer, 2010.
+14. R. Jhala and K. L. McMillan. Interpolant-based transition relation approxima-
+tion. In K. Etessami and S. K. Rajamani, editors, Computer Aided Verification,
+17th International Conference, CAV 2005, Proceedings, LNCS 3576, pages 39–51.
+Springer, 2005.
+15. D. Kapur, R. Majumdar, and C. G. Zarba. Interpolation for data structures. In
+M. Young and P. T. Devanbu, editors, Proceedings of the 14th ACM SIGSOFT In-
+ternational Symposium on Foundations of Software Engineering, FSE 2006, pages
+105–116. ACM, 2006.
+16. B. Konev, D. Walther, and F. Wolter. Forgetting and uniform interpolation in
+extensions of the description logic EL. In B. C. Grau, I. Horrocks, B. Motik, and
+U. Sattler, editors, Proceedings of the 22nd International Workshop on Description
+Logics (DL 2009), volume 477 of CEUR Workshop Proceedings. CEUR-WS.org,
+2009.
+17. B. Konev, D. Walther, and F. Wolter. Forgetting and uniform interpolation in
+large-scale description logic terminologies. In C. Boutilier, editor, IJCAI 2009,
+Proceedings of the 21st International Joint Conference on Artificial Intelligence,
+pages 830–835, 2009.
+18. C. Lutz and F. Wolter. Foundations for uniform interpolation and forgetting in
+expressive description logics. In T. Walsh, editor, IJCAI 2011, Proceedings of
+the 22nd International Joint Conference on Artificial Intelligence, pages 989–995.
+IJCAI/AAAI, 2011.
+19. D. A. McAllester. Automatic recognition of tractability in inference relations. J.
+ACM, 40(2):284–303, 1993.
+20. K. L. McMillan. Interpolation and SAT-based model checking. In W. Hunt Jr. and
+F. Somenzi, editors, Computer Aided Verification, 15th International Conference,
+CAV 2003, Proceedings, LNCS 2725, pages 1–13. Springer, 2003.
+21. K. L. McMillan. An interpolating theorem prover. In K. Jensen and A. Podel-
+ski, editors, Tools and Algorithms for the Construction and Analysis of Systems,
+10th International Conference, TACAS 2004, Held as Part of the Joint European
+Conferences on Theory and Practice of Software, ETAPS 2004, Proceedings, LNCS
+2988, pages 16–30. Springer, 2004.
+22. K. L. McMillan. Applications of Craig interpolants in model checking. In N. Halb-
+wachs and L. D. Zuck, editors, Tools and Algorithms for the Construction and
+
+30 Viorica Sofronie-Stokkermans
+(B)
+Analysis of Systems, 11th International Conference, TACAS 2005, Held as Part
+of the Joint European Conferences on Theory and Practice of Software, ETAPS
+2005, Proceedings, LNCS 3440, pages 1–12. Springer, 2005.
+23. D. Peuter and V. Sofronie-Stokkermans. On invariant synthesis for parametric
+systems. In P. Fontaine, editor, Automated Deduction - CADE 27 - 27th Inter-
+national Conference on Automated Deduction, Proceedings, LNCS 11716, pages
+385–405. Springer, 2019.
+24. D. Peuter, V. Sofronie-Stokkermans, and S. Thunert. On P -interpolation in local
+theory extensions and applications to the study of interpolation in the description
+logics EL, EL
++
+. In B. Pientka and C. Tinelli, editors, Automated Deduction -
+CADE 29 - 29th International Conference on Automated Deduction, Proceedings,
+LNCS 14132, pages 419–437. Springer, 2023.
+25. V. Sofronie-Stokkermans. Hierarchic reasoning in local theory extensions. In
+R. Nieuwenhuis, editor, Automated Deduction - CADE-20, 20th International
+Conference on Automated Deduction, Proceedings, LNCS 3632, pages 219–234.
+Springer, 2005.
+26. V. Sofronie-Stokkermans. Interpolation in local theory extensions. In U. Furbach
+and N. Shankar, editors, Automated Reasoning, Third International Joint Confer-
+ence, IJCAR 2006, Proceedings, LNCS 4130, pages 235–250. Springer, 2006.
+27. V. Sofronie-Stokkermans. Interpolation in local theory extensions. Logical Methods
+in Computer Science, 4(4), 2008.
+28. V. Sofronie-Stokkermans. Hierarchical reasoning for the verification of parametric
+systems. In J. Giesl and R. Hähnle, editors, Automated Reasoning, 5th Interna-
+tional Joint Conference, IJCAR 2010, Proceedings, LNCS 6173, pages 171–187.
+Springer, 2010.
+29. V. Sofronie-Stokkermans. Hierarchical reasoning and model generation for the
+verification of parametric hybrid systems. In M. P. Bonacina, editor, Automated
+Deduction - CADE-24 - 24th International Conference on Automated Deduction,
+Proceedings, LNCS 7898, pages 360–376. Springer, 2013.
+30. V. Sofronie-Stokkermans. On interpolation and symbol elimination in theory ex-
+tensions. In N. Olivetti and A. Tiwari, editors, Automated Reasoning - 8th Inter-
+national Joint Conference, IJCAR 2016, Proceedings, LNCS 9706, pages 273–289.
+Springer, 2016.
+31. V. Sofronie-Stokkermans. Representation theorems and locality for subsumption
+testing and interpolation in the description logics EL, EL
++ 
+and their extensions
+with n-ary roles and numerical domains. Fundamenta Informaticae, 156(3-4):361–
+411, 2017.
+32. V. Sofronie-Stokkermans. On interpolation and symbol elimination in theory ex-
+tensions. Log. Methods Comput. Sci., 14(3), 2018.
+33. V. Sofronie-Stokkermans. Parametric systems: Verification and synthesis. Funda-
+menta Informaticae, 173(2-3):91–138, 2020.
+34. V. Sofronie-Stokkermans. On symbol elimination and uniform interpolation in
+theory extensions. In Automated Deduction - CADE 30 - 30th International Con-
+ference on Automated Deduction, Proceedings. Springer, 2025. To appear.
+35. V. Sofronie-Stokkermans and C. Ihlemann. Automated reasoning in some local
+extensions of ordered structures. In 37th International Symposium on Multiple-
+Valued Logic, ISMVL 2007, 13-16 May 2007, Oslo, Norway. IEEE Computer So-
+ciety, 2007.
+36. V. Sofronie-Stokkermans and C. Ihlemann. Automated reasoning in some local
+extensions of ordered structures. Multiple-Valued Logic and Soft Computing, 13(4-
+6):397–414, 2007.
+
+31
+A Local theory extensions
+In [25] we proved that if every weak partial model of an extension T
+0 
+∪ K of a
+base theory T
+0 
+with total base functions can be embedded into a total model
+of the extension, then the extension is local. In [12] we lifted these results to
+Ψ -locality. In this appendix we give a short summary of the main definitions and
+results which can be useful for understanding some of the proofs in this paper.
+Partial structures. In [25] we showed that local theory extensions can be rec-
+ognized by showing that certain partial models embed into total ones, and in [13]
+we established similar results for Ψ -local theory extensions and generalizations
+thereof. We introduce the main definitions here.
+Let Π = (Σ, Pred) be a first-order signature with set of function symbols
+Σ and set of predicate symbols Pred. A partial Π-structure is a structure A =
+(A, {f
+A
+}
+f ∈Σ 
+, {P
+A
+}
+P ∈Pred
+), where A is a non-empty set, for every n-ary f ∈ Σ,
+f
+A 
+is a partial function from A
+n 
+to A, and for every n-ary P ∈ Pred, P
+A 
+⊆ A
+n
+.
+We consider constants (0-ary functions) to be always defined. A is called a total
+structure if the functions f
+A 
+are all total. Given a (total or partial) Π-structure
+A and Π
+0 
+⊆ Π we denote the reduct of A to Π
+0 
+by A|
+Π
+0 
+.
+The notion of evaluating a term t with variables X w.r.t. an assignment
+β : X → A for its variables in a partial structure A is the same as for total
+algebras, except that the evaluation is undefined if t = f (t
+1
+, . . . , t
+n
+) and at least
+one of β(t
+i
+) is undefined, or else (β(t
+1 
+), . . . , β(t
+n
+)) is not in the domain of f
+A
+.
+Definition 5 A weak Π-embedding between two partial Π-structures A and B,
+where A = (A, {f
+A
+}
+f ∈Σ 
+, {P
+A
+}
+P ∈Pred
+) and B = (B, {f
+B
+}
+f ∈Σ 
+, {P
+B
+}
+P ∈Pred
+) is a
+total map ϕ : A → B such that
+(i) ϕ is an embedding w.r.t. Pred ∪ {=}, i.e. for every P ∈ Pred with arity n
+and every a
+1
+, . . . , a
+n 
+∈ A, (a
+1
+, . . . , a
+n
+) ∈ P
+A 
+iff (ϕ(a
+1
+), . . . , ϕ(a
+n
+)) ∈ P
+B 
+.
+(ii) whenever f
+A
+(a
+1
+, . . . , a
+n
+) is defined (in A), then f
+B
+(ϕ(a
+1
+), . . . , ϕ(a
+n
+)) is de-
+fined (in B) and ϕ(f
+A
+(a
+1
+, . . . , a
+n
+)) = f
+B
+(ϕ(a
+1
+), . . . , ϕ(a
+n
+)), for all f ∈ Σ.
+Definition 6 (Weak validity) Let A be a partial Π-algebra and β : X→A a
+valuation for its variables. (A, β) weakly satisfies a clause C (notation: (A, β) |=
+w
+C) if either some of the literals in β(C) are not defined or otherwise all literals
+are defined and for at least one literal L in C, L is true in A w.r.t. β. A is a
+weak partial model of a set of clauses K if (A, β) |=
+w 
+C for every valuation β
+and every clause C in K.
+Recognizing Ψ -theory extensions. Let A = (A, {f
+A
+}
+f ∈Σ
+0
+∪Σ 
+∪C, {P
+A
+}
+P ∈Pred
+)
+be a partial Π
+C 
+-structure with total Σ
+0
+-functions. Let Π
+A 
+be the extension of
+the signature Π with constants from A. We denote by T (A) the following set of
+ground Π
+A
+-terms:
+T (A) := {f (a
+1
+, ..., a
+n
+) | f ∈ Σ, a
+i 
+∈ A, i = 1, . . . , n, f
+A
+(a
+1
+, ..., a
+n
+) is defined }.
+Let PMod
+Ψ
+w,f 
+(Σ, T ) be the class of all weak partial models A of T
+0 
+∪ K, such
+that A|
+Π
+0 
+is a total model of T
+0
+, the Σ-functions are possibly partial, T (A) is
+
+32 Viorica Sofronie-Stokkermans
+(B)
+finite and all terms in Ψ (est(K, T (A))) are defined (in the extension A
+A 
+with
+constants from A). We consider the following embeddability property:
+(Emb
+Ψ
+w,f 
+) Every A ∈ PMod
+Ψ
+w,f 
+(Σ, T ) weakly embeds into a total model of T .
+When establishing links between locality and embeddability we require that the
+clauses in K are flat and linear w.r.t. Σ-functions. When defining these notions
+we distinguish between ground and non-ground clauses.
+Definition 7 An extension clause D is flat (resp. quasi-flat) when all symbols
+below a Σ-function symbol in D are variables (resp. variables or ground Π
+0
+-
+terms). D is linear if whenever a variable occurs in two terms of D starting
+with Σ-functions, the terms are equal, and no term contains two occurrences of
+a variable.
+A ground clause D is flat if all symbols below a Σ-function in D are constants.
+A ground clause D is linear if whenever a constant occurs in two terms in D
+whose root symbol is in Σ, the two terms are identical, and if no term which
+starts with a Σ-function contains two occurrences of the same constant.
+Definition 8 ([13]) With the above notations, let Ψ be a map associating with
+K and a set of Π
+C 
+-ground terms T a set Ψ
+K
+(T ) of Π
+C 
+-ground terms. We call
+Ψ
+K 
+a term closure operator if for all sets of ground terms T, T 
+′ 
+we have:
+(1) est(K, T ) ⊆ Ψ
+K
+(T ),
+(2) T ⊆ T 
+′ 
+⇒ Ψ
+K
+(T ) ⊆ Ψ
+K
+(T 
+′
+),
+(3) Ψ
+K
+(Ψ
+K
+(T )) ⊆ Ψ
+K
+(T ),
+(4) for any map h : C → C, 
+¯
+h(Ψ
+K
+(T )) = Ψ
+¯
+hK
+(
+¯
+h(T )), where 
+¯
+h is the canonical
+extension of h to extension ground terms.
+Theorem 18 ([12,13]) Let T
+0 
+be a first-order theory and K a set of universally
+closed flat clauses in the signature Π. The following hold:
+(1) If all clauses in K are linear and Ψ is a term closure operator with the
+property that for every flat set of ground terms T , Ψ (T ) is flat then condition
+(Emb
+Ψ
+w,f 
+) implies (Loc
+Ψ
+f 
+).
+(2) If the extension T
+0 
+⊆ T =T
+0
+∪K satisfies (Loc
+Ψ
+f 
+) then (Emb
+Ψ
+w,f 
+) holds.
+We now prove a result which was at times used in this paper:
+Lemma 1. Let T
+0 
+⊆ T
+0 
+∪K
+1 
+⊆ T
+0 
+∪K
+1 
+∪K
+2 
+be a chain of local theory extensions,
+such that K
+1
+, K
+2 
+are flat and linear. Then T
+0 
+∪K
+1 
+⊆ T
+0 
+∪K
+1 
+∪K
+2 
+is a local theory
+extension.
+Proof: Let P be a weak partial model of T
+0 
+∪ K
+1 
+∪ K
+2 
+which is a total model
+of T
+0 
+∪ K
+1
+. Then T is a weak partial model of T
+0 
+∪ K
+1 
+∪ K
+2 
+which is a total
+model of T
+0
+, hence it embeds into a total model of T
+0 
+∪ K
+1 
+∪ K
+2
+. This proves
+that T
+0 
+∪ K
+1 
+⊆ T
+0 
+∪ K
+1 
+∪ K
+2 
+is a local theory extension. 
+
+33
+Chains of theory extensions, hierarchical reasoning, closure operators.
+Let T
+0 
+be a theory with signature Π
+0 
+= (Σ
+0
+, Pred), and let Σ
+1
+, Σ
+2 
+be disjoint
+sets of additional function symbols. Let T
+0 
+⊆ T
+0 
+∪ K
+1 
+⊆ T
+0 
+∪ K
+1 
+∪ K
+2 
+be a chain
+of local theory extensions, such that K
+1
+, K
+2 
+are sets of flat and linear clauses, K
+1
+is a set of Π
+0 
+∪ Σ
+1
+-clauses with the property that every variable occurs below a
+function symbol in Σ
+1
+, and K
+2 
+is a set of Π
+0 
+∪ Σ
+1 
+∪ Σ
+2
+-clauses with the property
+that every variable occurs below a function symbol in Σ
+2
+.
+Let G be a set of flat and linear (Π
+0 
+∪ Σ
+1 
+∪ Σ
+2
+)
+C 
+-clauses. We can check whether
+T
+0 
+∪ K
+1 
+∪ K
+2 
+∪ G |=⊥ as follows:
+By the locality of the extension T
+0 
+∪ K
+1 
+⊆ T
+0 
+∪ K
+1 
+∪ K
+2
+, the following are
+equivalent:
+(a) T
+0 
+∪ K
+1 
+∪ K
+2 
+∪ G |=⊥.
+(b) T
+0 
+∪ K
+1 
+∪ K
+2
+[G] ∪ G |=⊥.
+(c) T
+0 
+∪ K
+1 
+∪ K
+20
+ 
+∪ G
+0 
+∪ Con
+Σ
+2
+0 
+|=⊥, where K
+20
+ 
+∪ G
+0 
+∪ Con
+Σ
+2
+0 
+is obtained from
+K
+2
+[G] ∪ G as indicated by Theorem 1. (Since every variable of a clause in
+K
+2 
+occurs below a function symbol in Σ
+2
+, K
+2
+[G] is a set of ground clauses,
+the Σ
+2
+-terms are replaced by fresh constants in C and Con
+Σ
+2
+0 
+are the corre-
+sponding congruence axioms for these Σ
+2
+-terms.)
+Let G
+1 
+:= K
+20
+ 
+∪ G
+0 
+∪ Con
+Σ
+2
+0 
+. Then G
+1 
+is a set of ground (Π ∪ Σ
+1
+)
+C 
+-clauses, and
+by the locality of the extension T
+0 
+⊆ T
+0 
+∪ K
+1 
+the following are equivalent:
+(c) T
+0 
+∪ K
+1 
+∪ G
+1 
+|=⊥.
+(d) T
+0 
+∪ K
+1
+[G
+1
+] ∪ G
+1 
+|=⊥.
+(e) T
+0 
+∪K
+10
+ 
+∪G
+1
+0 
+∪Con
+Σ
+1
+0 
+|=⊥ where K
+10
+ 
+∪G
+1
+0 
+∪Con
+Σ
+1
+0 
+is obtained from K
+1
+[G
+1
+]∪G
+1
+as indicated by Theorem 1. (Since every variable of a clause in K
+1 
+occurs
+below a function symbol in Σ
+1
+, K
+1
+[G
+1
+] is a set of ground clauses, the Σ
+1
+-
+terms are replaced by fresh constants in C and Con
+Σ
+1
+0 
+are the corresponding
+congruence axioms for these Σ
+1
+-terms.)
+The terms needed in the instantiation can be described as follows:
+Let T
+2
+(G)=est
+Σ
+2 
+(K
+2
+, G) be the set of ground Σ
+2
+-terms occurring in K
+2 
+and G,
+and T
+1
+(G) the set of all ground Σ
+1
+-terms occuring in K
+2
+[G]=K
+2
+[T
+2
+(G)] and G.
+The set of all instances needed for checking the satisfiability of G with respect
+to T
+0 
+∪ K
+1 
+∪ K
+2 
+is Ψ (G) = T
+2
+(G) ∪ T
+1
+(G).
+Example 7 Consider the following chain of theory extensions:
+T
+0 
+⊆ T
+0 
+∪ K
+1 
+⊆ T
+0 
+∪ K
+1 
+∪ K
+2
+where K
+2 
+= {∀x(x ≤ 3 → g(x) ≈ f (x)), ∀x(x > 3 → f (x) ≈ x)},
+K
+1 
+= {∀x(3x ≈ g(x))},
+and T
+0 
+= LI(R), and let G = f (c) 6 ≈ 3c ∧ f (c) 6 ≈ c.
+Then T
+2
+(G) = est
+{f }
+(K
+2
+, G) = {f (c)}, and K
+2
+[G] = {c ≤ 3 → g(c) ≈ f (c),
+c > 3 → f (c) ≈ c}. Since est
+{g}
+(K
+2
+[G]) = {g(c)}, we have T
+1
+(G) := {g(c)}.
+The set of ground terms needed for checking the satisfiability of G w.r.t.
+T
+0 
+∪ K
+1 
+∪ K
+2 
+is Ψ (G) = T
+2
+(G) ∪ T
+1
+(G) = {f (c), g(c)}.
+
+---STDERR---
+
+Warning: orx 0.2.32 is outdated (latest 0.3.0). A newer release is available; upgrade to stay compatible with the API. Run `orx update` to upgrade. Release notes: https://github.com/alphaXiv/OpenResearch/releases/tag/v0.3.0
+

@@ -1,0 +1,843 @@
+alphaXiv: https://www.alphaxiv.org/abs/2509.20534
+
+Efficient Symbolic Computation via Hash Consing
+BOWEN ZHU, MIT, USA
+AAYUSH SABHARWAL, JuliaHub, India
+SONGCHEN TAN, MIT, USA
+YINGBO MA, Independent Researcher, USA
+ALAN EDELMAN, MIT, USA
+CHRISTOPHER RACKAUCKAS, MIT, USA
+Symbolic computation systems suffer from memory inefficiencies due to redundant storage of structurally
+identical subexpressions, commonly known as expression swell, which degrades performance in both classical
+computer algebra and emerging AI-driven mathematical reasoning tools. In this paper, we present the first
+integration of hash consing into JuliaSymbolics, a high-performance symbolic toolkit in Julia, by employing a
+global weak-reference hash table that canonicalizes expressions and eliminates duplication. This approach
+reduces memory consumption and accelerates key operations such as differentiation, simplification, and code
+generation, while seamlessly integrating with JuliaΓÇÖs metaprogramming and just-in-time compilation infras-
+tructure. Benchmark evaluations across different computational domains reveal substantial improvements:
+symbolic computations are accelerated by up to 3.2├ù, memory usage is reduced by up to 2├ù, code generation
+is up to 5├ù faster, function compilation up to 10├ù faster, and numerical evaluation up to 100├ù faster for larger
+models. While certain workloads with fewer duplicate unknown-variable expressions show more modest
+gains or even slight overhead in initial computation stages, downstream processing consistently benefits
+significantly. These findings underscore the importance of hash consing in scaling symbolic computation
+and pave the way for future work integrating hash consing with e-graphs for enhanced equivalence-aware
+expression sharing in AI-driven pipelines.
+1 Introduction
+Symbolic computation systems serve as fundamental tools across various domains including com-
+puter algebra, program analysis, automated theorem proving, scientific computing, and AI-driven
+mathematical reasoning [7, 15, 20]. These systems manipulate complex mathematical expressions
+represented as abstract syntax trees (ASTs) to perform algebraic transformations, simplifications,
+and evaluations [14].
+However, as symbolic workloads grow in scaleΓÇöfrom classical tasks like symbolic differentiation
+or polynomial manipulation to modern challenges in tool-integrated AI systemsΓÇöthe redundancy
+of structurally identical subexpressions becomes a critical bottleneck. This phenomenon, known as
+expression swell [18], leads to increased memory consumption, frequent garbage collection (GC)
+cycles, and degraded cache performance, ultimately affecting computational efficiency.
+Hash consing, a technique first introduced by Ershov [11] and adopted in Lisp systems [19],
+addresses this problem by ensuring structurally equivalent expressions share a single memory
+allocation. By canonicalizing terms through hash-based interning, hash consing eliminates redun-
+dancy while enabling constant-time structural equality checksΓÇöa method later adopted in theorem
+provers (e.g. ACL2 [27]) and compiler intermediate representations [35]. Recent advances in AI for
+mathematics, such as ToRA [20] and MuMath-Code [42], have further highlighted the need for
+efficient symbolic primitives: these systems combine large language models (LLMs) with symbolic
+backends, requiring rapid interleaving of neural-guided code generation and term manipulation.
+Under review.
+AuthorsΓÇÖ Contact Information: Bowen Zhu, bowenzhu@mit.edu, MIT, EECS, CSAIL, Cambridge, MA, USA; Aayush
+Sabharwal, aayush.sabharwal@juliahub.com, JuliaHub, India; Songchen Tan, songchen@mit.edu, MIT, Math, CSAIL,
+Cambridge, MA, USA; Yingbo Ma, mayingbo5@gmail.com, Independent Researcher, USA; Alan Edelman, edelman@mit.edu,
+MIT, Math, CSAIL, Cambridge, MA, USA; Christopher Rackauckas, crackauc@mit.edu, MIT, CSAIL, Cambridge, MA, USA.
+arXiv:2509.20534v2 [cs.PL] 26 Sep 2025
+
+2 Bowen Zhu, Aayush Sabharwal, Songchen Tan, Yingbo Ma, Alan Edelman, Chris Rackauckas
+While effective in statically-typed ecosystems, integrating hash consing into dynamically-typed
+symbolic systems (e.g. Julia, Python) poses unique challenges, including balancing immutability
+with dynamic dispatch, minimizing GC overhead [1], and meeting the latency requirements of
+modern neuro-symbolic pipelines. The success of systems like NuminaMath [16], which won the
+2024 AIMO Progress Prize [41] by solving competition-level problems through iterative LLM-
+symbolic collaboration, demonstrates how optimizing symbolic infrastructure directly impacts
+hybrid AI systemsΓÇÖ ability to tackle advanced mathematics.
+In this paper, we present the first integration of hash consing into JuliaSymbolics [22], a high-
+performance symbolic toolkit in the Julia language [5]. Experimental results show that for the B
+Cell Receptor (BCR) signaling modelΓÇöcomprising 1,122 ODEs and 24,388 reactionsΓÇöour approach
+improves symbolic Jacobian computation time by approximately 3.2├ù, reduces memory require-
+ments by around 2├ù, and accelerates both function compilation and evaluation by about 2├ù. In
+contrast, for a thermal fluid dynamics model based on the X Steam thermodynamic system, the
+Jacobian computation is slightly slower (due to fewer duplicated expressions in unknown variables),
+and memory usage increases by about 2.5├ù. However, code generation is consistently improved by
+approximately 5├ù, function compilation is nearly 10├ù faster, and function evaluation is accelerated
+by 20├ù to 100├ù depending on model size.
+Contributions:
+(1) 
+A hash consing framework for JuliaSymbolics that integrates transparently into existing
+symbolic workflows.
+(2) Comprehensive benchmarks on ODE modeling and simulation (section 4), quantifying sig-
+nificant reductions in memory usage (e.g., 2├ù for BCR Jacobian computation) and substantial
+runtime speedups across various stages, including symbolic computation (3├ù for BCR),
+compilation (up to 10├ù for XSteam), and numerical evaluation (up to 100├ù for XSteam),
+particularly for large-scale problems.
+(3) Design principles and lessons learned for adopting hash consing in symbolic computation
+systems, offering insights applicable to other languages and toolchains.
+This work bridges a critical gap between classical optimization techniques and next-generation
+symbolic toolchains. Our results underscore the relevance of hash consing in scaling symbolic
+methods to large-scale problems in scientific computing, formal methods, and neuro-symbolic AI,
+while providing actionable insights for improving symbolic infrastructure in dynamically-typed
+environments.
+2 Background and Motivation
+Symbolic computation systems manipulate mathematical expressions in their symbolic form rather
+than operating on numerical values [9]. These systems represent mathematical objects, including
+variables, functions, operators, and constants, as structured data, typically organized in expression
+trees. In most systems, these expression trees are implemented as object graphs, where each node
+is a distinct object with pointers to its children. This approach offers flexibility in manipulating
+expressions but introduces significant memory overhead, particularly for large expressions.
+As symbolic manipulations are performedΓÇöwhether in classical computer algebra or modern AI-
+driven workflowsΓÇöidentical subexpressions are frequently regenerated. Expression transformation
+algorithms often create multiple variants of an expression before selecting the optimal form. During
+this process, identical subexpressions are constructed repeatedly. Fateman [12] demonstrated that
+computer algebra systems may regenerate the same subexpressions dozens of times during complex
+simplification procedures. The same occurs in symbolic differentiation. For example, computing
+
+Efficient Symbolic Computation via Hash Consing 3
+the derivative of
+≡¥æô (≡¥æÑ) = 64≡¥æÑ (1 ΓêÆ ≡¥æÑ)(1 ΓêÆ 2≡¥æÑ)
+2 
+
+1 ΓêÆ 8≡¥æÑ + 8≡¥æÑ
+2
+
+2 
+(1)
+yields
+≡¥æô 
+ΓÇ▓ 
+(≡¥æÑ) =128≡¥æÑ (1 ΓêÆ ≡¥æÑ)(ΓêÆ8 + 16≡¥æÑ)(1 ΓêÆ 2≡¥æÑ)
+2 
+
+1 ΓêÆ 8≡¥æÑ + 8≡¥æÑ
+2
+ 
++ 64(1 ΓêÆ ≡¥æÑ)(1 ΓêÆ 2≡¥æÑ)
+2 
+
+1 ΓêÆ 8≡¥æÑ + 8≡¥æÑ
+2
+
+2
+ΓêÆ 64≡¥æÑ (1 ΓêÆ 2≡¥æÑ)
+2 
+
+1 ΓêÆ 8≡¥æÑ + 8≡¥æÑ
+2
+
+2 
+ΓêÆ 256≡¥æÑ (1 ΓêÆ ≡¥æÑ)(1 ΓêÆ 2≡¥æÑ) 
+
+1 ΓêÆ 8≡¥æÑ + 8≡¥æÑ
+2
+
+2 
+(2)
+which contains many duplicate subterms.
+In emerging AI-driven workflows, such as tool-integrated reasoning agents [20, 42], these redun-
+dancies are exacerbated. Systems like ToRA and MuMath-Code iteratively generate symbolic code
+snippets via large language models (LLMs), verify their correctness with symbolic backends, and
+refine expressions through repeated manipulation. The state-of-the-art NuminaMath system [16],
+which won the 2024 AIMO Progress Prize by solving 29/50 competition-level problems, exemplifies
+how LLM-symbolic collaboration requires frequent construction, comparison, and elimination of
+intermediate termsΓÇöprocesses fundamentally impacted by expression swell.
+Memory redundancy impacts performance in several critical ways across both classical and
+AI-driven workflows:
+ΓÇó Increased memory consumption: The most direct effect is excessive memory usage, which
+can limit the scale of problems that can be addressed.
+ΓÇó 
+Cache inefficiency: Redundant expressions spread across memory reduce cache locality,
+degrading performance on modern CPU architectures.
+ΓÇó Garbage collection overhead: As redundant expressions are created and discarded, garbage
+collection cycles become more frequent and time-consuming.
+ΓÇó Repeated computation: Without expression sharing, identical subexpressions must be reeval-
+uated repeatedly.
+ΓÇó 
+Expensive equality testing: Structural comparison of expressions becomes unnecessarily
+expensive when physical equality could suffice.
+ΓÇó Inefficient code generation: Explicit common subexpression elimination (CSE) has to be
+applied to avoid redundant computation in code generation.
+Hash consing is a technique that directly targets the problem of redundancy by ensuring that
+every distinct immutable structure is stored exactly once in memory. The core idea is to maintain a
+global table of previously allocated structures. When a new structure is constructed, the system
+checks the table for an equivalent structure. If one is found, the existing instance is reused; otherwise,
+the new structure is added to the table. This method, known as maximal sharing, allows equality
+checks to be performed by simple pointer comparison rather than a full structural traversal, greatly
+enhancing efficiency. Goubault [21] demonstrated that hash consing could be systematically applied
+in functional programming to accelerate equality checks and optimize data structures such as sets
+and maps, tools that are central to many symbolic systems.
+Modern AI-driven symbolic workflows inherit these benefits while introducing new requirements.
+For example, systems like MuMath-Code [42] generate hundreds of candidate expressions via LLMs,
+requiring rapid equivalence checks against ground-truth solutions. Hash consing enables constant-
+time equality verification during this filtering process. Similarly, in theorem provers like ACL2 [27]
+or Rocq [6], hash consing has long been used to manage proof term complexityΓÇöa capability now
+critical for verifying LLM-generated derivations in frameworks like ToRA [20]. The adoption of hash
+consing in compilers (e.g., LLVMΓÇÖs global value numbering [28]) further demonstrates its versatility.
+These motivate our work to adapt hash consing for modern symbolic toolchains, ensuring its
+benefits extend to both classical computer algebra and emerging AI-driven mathematical reasoning.
+
+4 Bowen Zhu, Aayush Sabharwal, Songchen Tan, Yingbo Ma, Alan Edelman, Chris Rackauckas
+3 Hash Consing in JuliaSymbolics
+Most traditional symbolic computation systems, such as Mathematica and Maple, are designed
+primarily for general-purpose algebraic manipulation, theorem proving, and exact symbolic simpli-
+fication [40, 30]. Although these systems offer extensive symbolic capabilities, they are not suitable
+for the specific demands of modern scientific computing, where symbolic expressions must be
+efficiently transformed into high-performance numerical code.
+JuliaSymbolics [22] distinguishes itself by focusing on symbolic-numeric integration, particularly
+in the context of differential-algebraic equations (DAEs). Unlike conventional symbolic tools that
+treat expressions as static mathematical objects, JuliaSymbolics emphasizes efficient symbolic
+transformations that enhance numerical performance. This is particularly useful in applications
+such as scientific modeling, where large-scale symbolic systems need to be compiled into highly
+optimized numerical routines.
+Another advantage of JuliaSymbolics is its role in facilitating model transformations and code
+generation [29]. By leveraging JuliaΓÇÖs just-in-time (JIT) compilation and multiple dispatch [5], Ju-
+liaSymbolics enables seamless conversion of symbolic expressions into efficient runtime-executable
+code. This makes it particularly suitable for applications where symbolic expressions must be
+dynamically modified and evaluated within a high-performance computing environment.
+However, the original implementation of JuliaSymbolics suffered from two main issues:
+ΓÇó 
+Memory overhead: The representation of symbolic expressions in JuliaSymbolics was not
+fully optimized. Redundant storage of subexpressions leads to significant memory con-
+sumption. This is particularly problematic when dealing with complex differential-algebraic
+systems, where even minor redundancies can accumulate and hinder scalability.
+ΓÇó 
+Inefficient code generation: While one of the primary goals of JuliaSymbolics is to facilitate
+model transformations and generate optimized numerical code, the code generation pipeline
+had room for improvement, particularly on common subexpression elimination (CSE). The
+inefficiencies in this process translated to slower runtime performance and can negate the
+benefits of symbolic preprocessing in high-performance applications.
+To address memory redundancy in symbolic workflows, we integrated hash consing into Ju-
+liaSymbolics by modifying the core term-construction logic in SymbolicUtils.jl, the foundational
+library for symbolic manipulation. Our implementation ensures structural sharing of symbolic
+objects while maintaining compatibility with existing simplification, differentiation, and code
+generation pipelines.
+3.1 Utilizing Weak-Reference Dictionary for Memory Management
+A global hash table is central to the hash consing mechanism. To balance memory efficiency with
+lookup performance, we employed weak references for storing symbolic objects. This design allows
+the garbage collector (GC) to reclaim memory for terms that are no longer strongly referenced
+elsewhere in the program, preventing unbounded growth of the hash table.
+For this purpose, we used the WeakValueDict, a Julia-native weak-reference dictionary [10].
+This data structure ensures that once an object is no longer in use elsewhere in the program, it
+can be garbage collected, even if it remains in the dictionary. This strategy maintains the balance
+between efficient object retrieval and optimal memory management.
+Each term construction requires a hash computation and table lookup. While hash-based retrieval
+is amortized constant time, recursive hashing of deep expression trees adds non-trivial latency. So
+we cache hash for symbolic terms to reduce redundant calculation in deep traversals.
+Hash collisions pose a correctness risk: two distinct expressions may hash to the same value,
+leading to incorrect sharing. To mitigate this, we fallback to structural checks on hash collisions.
+
+Efficient Symbolic Computation via Hash Consing 5
+3.2 Modifying Constructors in SymbolicUtils.jl
+The core functionality of JuliaSymbolics is built upon the SymbolicUtils.jl package. To implement
+hash consing seamlessly, we modified the constructors of BasicSymbolic objects within this
+package. Upon creation of a new symbolic object, the constructor computes its hash and checks
+the global hash table for an existing equivalent object. If a match is found, the existing object is
+returned; otherwise, the new object is added to the table and returned. This modification ensures that
+hash consing is applied transparently across all operations in SymbolicUtils.jl and its downstream
+packages. The process is transparent to users, requiring no changes to existing code that constructs
+or manipulates symbolic expressions.
+3.3 Simplifying Directed Acyclic Graphs that Represent Expressions
+By implementing hash consing, the directed acyclic graphs (DAGs) that represents symbolic
+expressions in JuliaSymbolics could be simplified. For instance, the expression constructed with
+the following Julia code
+using Symbolics
+@variables a b c d
+x = (a + b) * (c + d)
+y = (a - b) * (c - d)
+z = (a + b) * (c - d)
+w = (a - b) * (c + d)
+term = (x + y) / (z - w)
+has duplicate terms in its graph as shown in Figure 1a, since the same expression is constructed
+multiple times throughout the computation. With hash consing, during the construction of an
+expression, it is checked against the global weak-reference dictionary; if the same expression already
+exists, the system will use a pointer to the existing expression instead of creating a duplicated one,
+leading to more efficient memory usage and faster computations, as shown in Figure 1b.
+├╖
++ ΓêÆ
+├ù ├ù ├ù ├ù
++ + ΓêÆ ΓêÆ + ΓêÆ ΓêÆ +
+a b c d
+├╖
++ ΓêÆ
+├ù ├ù ├ù ├ù
++ +ΓêÆ ΓêÆ
+a b c d
+(a) Representation without hash consing
+├╖
++ ΓêÆ
+├ù ├ù ├ù ├ù
++ + ΓêÆ ΓêÆ + ΓêÆ ΓêÆ +
+a b c d
+├╖
++ ΓêÆ
+├ù ├ù ├ù ├ù
++ +ΓêÆ ΓêÆ
+a b c d
+ (b) Representation with hash consing
+Fig. 1. Two types of representations for 
+(≡¥æÄ + ≡¥æÅ)(≡¥æÉ + ≡¥ææ) + (≡¥æÄ ΓêÆ ≡¥æÅ)(≡¥æÉ ΓêÆ ≡¥ææ)
+(≡¥æÄ + ≡¥æÅ)(≡¥æÉ ΓêÆ ≡¥ææ) ΓêÆ (≡¥æÄ ΓêÆ ≡¥æÅ)(≡¥æÉ + ≡¥ææ)
+
+6 Bowen Zhu, Aayush Sabharwal, Songchen Tan, Yingbo Ma, Alan Edelman, Chris Rackauckas
+3.4 Optimizing Code Generation
+Hash consing enables a more efficient code generation pipeline by transforming the internal sym-
+bolic representation from a tree to a directed acyclic graph (DAG), where structurally identical
+subexpressions are unified into a single node. In traditional symbolic systems, code generation
+must explicitly perform common subexpression elimination (CSE) to identify and factor out redun-
+dancy. However, in our implementation, this redundancy is inherently removed by hash consing at
+construction time. To take full advantage of this new DAG structure, we modified the existing code
+generation algorithm in JuliaSymbolics, which was originally designed for tree-based represen-
+tations and lacked awareness of shared substructures. Our revised algorithm performs a simple
+topological sort over the DAG to determine evaluation order, automatically avoiding redundant
+computations and generating more compact and efficient numerical code. This not only reduces
+code generation time for large expressions but also simplifies the overall pipeline by eliminating
+the need for separate CSE passes.
+3.5 Implementing Memoization
+To further optimize performance, we implemented memoization for specific functions within
+JuliaSymbolics. Memoization stores the results of expensive function calls within each individ-
+ual thread so that when the same inputs occur again, the cached result is returned instead of
+recomputing the function, thus reducing redundant computations and improving execution speed.
+Importantly, our hash consing framework guarantees that structurally equivalent expressions
+are represented by the same object in memory. This property enables memoization to be applied
+reliably, as it ensures that identical inputs are always recognized as such.
+4 Evaluation
+This section presents a benchmark comparison of computational performance for two distinct
+problems: a B cell receptor (BCR) signaling model and a thermal fluid dynamics problem using
+the X Steam library. The evaluation focuses on the time and memory requirements for Jacobian
+symbolic computation, the time for code generation, numerical function compilation and execution
+across varying model sizes.
+4.1 Problem Descriptions
+4.1.1 B Cell Receptor (BCR) Signaling Model. The BCR signaling model [2] comprises a system of
+ordinary differential equations (ODEs) derived from a rule-based description of BCR signaling. It
+captures the membrane-proximal interactions of six proteins (BCR, Lyn, Fyn, Csk, PAG1, and Syk),
+resulting in 1,122 ODEs and 24,388 reactions. Each ODE follows the form:
+d[Species]
+d≡¥æí 
+=
+Γêæ∩╕ü
+ 
+(
+Production terms
+) ΓêÆ
+Γêæ∩╕ü
+ 
+(
+Decay terms
+) 
+(3)
+where production terms are binding, phosphorylation, or complex formation and decay terms are
+dissociation, dephosphorylation, or degradation. The BCR model uses Michaelis-Menten and Hill
+function style representations of switches in order to represent nonlinear feedback mechanisms
+and regulations. This model is computationally intensive and relevant to JuliaSymbolicsΓÇÖ focus on
+differential equations and code generation for systems biology.
+4.1.2 X Steam Thermodynamic System. The XSteam.jl library [24], a Julia implementation of the
+IAPWS IF97 standard formulation for the thermodynamic properties of water and steam [25],
+provides a suite of functions for calculating various thermodynamic properties, such as density,
+enthalpy, entropy, and heat capacity, given pressure and temperature. While the original XSteam
+
+Efficient Symbolic Computation via Hash Consing 7
+functions are written for numerical evaluation, we constructed a symbolic representation of a
+simplified thermodynamic system using a selection of XSteam functions. We systematically varied
+the complexity of this thermodynamic system by increasing the number of state variables and
+thermodynamic properties included in the model. This allowed us to analyze how hash consing
+scales with increasing model size. The symbolic expressions generated in this process are large and
+complex, providing a challenging test case for expression manipulation and simplification.
+4.2 Experimental Setup
+The benchmarks were performed on a system with the following specifications: Ubuntu Linux
+(GNU/Linux), x86_64 architecture, Kernel version 5.15.0-58-generic operating system and AMD
+EPYC 7502 32-Core Processor. The system had sufficient RAM to ensure that memory constraints
+did not impact benchmark performance. The software environment consisted of Julia version 1.10.9,
+SymbolicUtils.jl version 3.25.1 and Symbolics.jl version 6.36.0.
+4.3 Benchmarks
+We varied the size of the mathematical models by increasing the number of variables and equations
+in each problem. For each model size, we measured the following stages of the symbolic-numeric
+workflow.
+ΓÇó 
+Jacobian Symbolic Computation: Measures time and memory to symbolically compute the
+Jacobian matrix.
+ΓÇó Code Generation: Measures time to generate a compilable representation of the Jacobian
+function.
+ΓÇó Function Compilation: Measures time to compile the generated function using JuliaΓÇÖs
+compiler.
+ΓÇó Function Evaluation: Measures the time to evaluate the compiled numerical function.
+The metrics include time (seconds) and allocated memory (bytes).
+4.4 Results
+The benchmark results for the BCR model and the X Steam thermodynamic system are presented
+in Figure 2 and Figure 3, respectively.
+For the BCR model, hash consing demonstrates consistent benefits across most stages. Jacobian
+symbolic computation time improved by approximately 3├ù, while memory allocation for this stage
+was reduced by roughly 2├ù. Compilation and numerical evaluation times also saw improvements
+of around 2├ù. Notably, the code generation step showed nuanced behavior: without hash consing,
+it was faster for smaller models, but with hash consing enabled, it became faster for larger models.
+This crossover is attributed to the slight overhead introduced by traversing the Directed Acyclic
+Graph (DAG) structure created by hash consing, an overhead outweighed by benefits as expression
+complexity and redundancy grow.
+For the XSteam thermodynamic system, the results highlight the importance of considering
+the entire workflow. During the initial Jacobian symbolic computation, hash consing resulted in
+slightly slower execution times and increased memory allocation by approximately 2.5├ù. This is
+likely because the XSteam equations, while complex overall, generate fewer structurally identical
+sub-expressions involving variables during the differentiation process compared to the BCR model,
+making the overhead of hash consing (memoization) dominant in this initial phase. However,
+significant benefits emerged downstream: code generation time improved consistently by around
+5├ù, function compilation time improved by nearly 10 times, and numerical function evaluation
+speedups ranged dramatically from 20├ù to 100├ù across different model sizes. This indicates that
+
+8 Bowen Zhu, Aayush Sabharwal, Songchen Tan, Yingbo Ma, Alan Edelman, Chris Rackauckas
+model size
+10 20 40 80 160 320
+Time (seconds)
+10 
+0.5
+10 
+1.0
+10 
+1.5
+Jacobian symbolic computation
+model size
+10 20 40 80 160 320
+Allocated memory (bytes)
+10 
+9.0
+10 
+9.3
+10 
+9.6
+Jacobian symbolic computation
+model size
+10 20 40 80 160 320
+Time (seconds)
+10 
+ΓêÆ1.5
+10 
+ΓêÆ1.0
+10 
+ΓêÆ0.5
+Code generation
+model size
+10 20 40 80 160 320
+Time (seconds)
+10 
+0.5
+10 
+1.0
+10 
+1.5
+Numerical function compilation
+model size
+10 20 40 80 160 320
+Time (seconds)
+10 
+ΓêÆ5.5
+10 
+ΓêÆ5.0
+10 
+ΓêÆ4.5
+Numerical function evaluation
+Methods
+without hashconsing
+with hashconsing
+Fig. 2. Benchmark results on the B Cell Receptor (BCR) problem (subsubsection 4.1.1), comparing performance
+with and without hash consing across symbolic computation, code generation, compilation, and evaluation
+stages.
+model size
+5 10 20 40 80 160 320
+Time (seconds)
+10 
+ΓêÆ1.5
+10 
+ΓêÆ1.0
+10 
+ΓêÆ0.5
+10 
+0.0
+10 
+0.5
+Jacobian symbolic computation
+model size
+5 10 20 40 80 160 320
+Allocated memory (bytes)
+10 
+6.5
+10 
+7.0
+10 
+7.5
+10 
+8.0
+10 
+8.5
+Jacobian symbolic computation
+model size
+5 10 20 40 80 160 320
+Time (seconds)
+10 
+ΓêÆ2
+10 
+ΓêÆ1
+10 
+0
+Code generation
+model size
+5 10 20 40 
+80 160 320
+Time (seconds)
+10 
+ΓêÆ1
+10 
+0
+10 
+1
+Numerical function compilation
+model size
+5 10 20 40 80 160 320
+Time (seconds)
+10 
+ΓêÆ6.0
+10 
+ΓêÆ5.5
+10 
+ΓêÆ5.0
+10 
+ΓêÆ4.5
+10 
+ΓêÆ4.0
+10 
+ΓêÆ3.5
+10 
+ΓêÆ3.0
+Numerical function evaluation
+Methods
+without hashconsing
+with hashconsing
+Fig. 3. Benchmark results on the X Steam thermodynamic system (subsubsection 4.1.2), comparing perfor-
+mance with and without hash consing across stages and varying model sizes. Note the significant improve-
+ments in compilation and evaluation times.
+
+Efficient Symbolic Computation via Hash Consing 9
+while initial expression construction might see less benefit or even overhead, the identification
+of common subexpressions overall (including constants and intermediate calculations) drastically
+improves the efficiency of subsequent compilation and execution.
+5 Discussion and Generalizability
+The benchmark results presented in subsection 4.4 confirm that hash consing can be a highly effec-
+tive technique for improving the memory efficiency and computational performance of symbolic
+systems like JuliaSymbolics, though its impact varies depending on the problem structure and the
+stage of the symbolic-numeric workflow.
+5.1 Analysis of Performance Patterns
+The substantial memory savings observed, particularly in the BCR modelΓÇÖs Jacobian computa-
+tion (reduction by 2├ù, stem directly from the core principle of hash consing: sharing structurally
+equivalent subexpressions. This mitigates the memory explosion often seen in symbolic manipula-
+tion, especially with large, redundant expressions common in ODE systems derived from reaction
+networks.
+Performance improvements show a more complex pattern. The BCR model benefits broadly, with
+speedups around 2 ΓêÆ 3├ù in Jacobian computation, compilation, and evaluation. This is consistent
+with pointer equality accelerating structural comparisons during term traversal and manipulation
+inherent in these steps. The code generation crossover highlights that optimizations targeting
+DAGs have an initial overhead but pay off as scale increases.
+Conversely, the XSteam results demonstrate that hash consingΓÇÖs benefits are not always uniform
+across all stages. The initial overhead during Jacobian computation (slight slowdown, around 2.5├ù
+memory increase) underscores that if the initial symbolic manipulation generates few immediately
+identical variable-based terms, the costs of hashing and lookups can dominate. However, the
+dramatic downstream speedups in code generation (5├ù), compilation (10├ù), and especially evaluation
+(up to 100├ù) are compelling. This strongly suggests that hash consing effectively identifies and
+eliminates redundancy in the overall expression structure (including numerical constants and
+intermediate results), which is then heavily exploited by JuliaΓÇÖs compiler during code generation
+and optimization, leading to much faster numerical execution. This is a significant finding for
+automated code generation workflows.
+These results imply that hash consing is particularly potent in workflows involving large-scale
+symbolic differentiation, simplification, and subsequent code generation (e.g., Jacobian generation,
+PDE discretization), common in tools like ModelingToolkit.jl. By significantly reducing memory
+pressure and accelerating key compilation and runtime phases, hash consing enhances the scalability
+of symbolic-numeric coupling. The overhead, while measurable in specific scenarios like the initial
+XSteam Jacobian step, is generally outweighed by substantial gains in GC time reduction and faster
+term processing, especially for large, complex mathematical models.
+Our implementation choices, using WeakValueDict and modifying constructors, proved effective.
+Weak references successfully managed memory without leaks, though the potential for garbage
+collection requiring expression recreation represents a minor theoretical overhead not observed to
+be problematic in practice. Transparent integration via constructors ensured broad applicability
+within the existing ecosystem.
+5.2 Generalization to Other Systems
+The success of hash consing in JuliaSymbolics suggests potential benefits for other symbolic
+computation systems, but practical adoption depends on language and ecosystem features.
+
+10 Bowen Zhu, Aayush Sabharwal, Songchen Tan, Yingbo Ma, Alan Edelman, Chris Rackauckas
+5.2.1 Language and Runtime Characteristics. The effectiveness of hash consing depends signifi-
+cantly on the host language and runtime environment.
+Weak References. Languages with support for efficient hash table implementations and weak
+references are generally better suited for hash consing. Systems in Python or JavaScript can
+replicate our weak-reference-based table using weakref.WeakKeyDictionary or WeakMap, but
+global interpreter locks (e.g., PythonΓÇÖs GIL) may limit concurrency.
+Garbage Collection Strategy. The reliance on weak references means that performance is partly
+dependent on the garbage collection behavior of the runtime environment. Systems with effi-
+cient garbage collectors that minimize fragmentation may be more suitable for hash consing.
+Languages with tracing garbage collectors (like Julia, Java, Python) benefit more readily from our
+weak reference approach than those with reference counting (like CPython) or manual memory
+management.
+5.2.2 Symbolic System Architecture. The architectural characteristics of the symbolic system sig-
+nificantly impact the applicability of hash consing.
+Expression Immutability. The success of hash consing in JuliaSymbolics hinges on JuliaΓÇÖs support
+for immutable value types and deterministic garbage collection. Mutable symbolic systems (e.g.,
+MathematicaΓÇÖs stateful expressions [40]) would require additional mechanisms to maintain hash
+table integrity.
+Constructor Access. Hash consing requires intercepting object creation, which is easier in systems
+with centralized expression constructors than those with distributed creation patterns.
+Expression Normalization. Systems that normalize expressions to canonical forms (such as sorting
+commutative operands) achieve higher hash consing hit rates than those without such normaliza-
+tion.
+API Design. Systems with clear separation between internal representation and external interface
+can implement hash consing transparently, while those with tightly coupled representations may
+require API changes.
+Algorithm Adaptation for DAGs. Perhaps most critically, systems must revise their internal
+algorithms to take full advantage of the DAG structure produced by hash consing. Many symbolic
+algorithms, such as simplification, substitution, rewriting, and code generation, are traditionally
+designed to operate on tree-structured expressions. When expressions become maximally shared
+DAGs, these algorithms must be adapted to recognize shared substructures, avoid redundant
+traversal, and correctly manage evaluation order. As demonstrated in our modified code generation
+pass, failing to account for the DAG structure can negate the performance gains of hash consing.
+Thus, effective adoption of hash consing involves not just memory deduplication but also rethinking
+the symbolic algorithms themselves.
+5.3 Comparison to existing symbolic libraries
+There are several other symbolic algebra packages, both open- and closed-source, implemented in a
+variety of languages. SymEngine [8] is a commonly used symbolic algebra package written in C++,
+with a Python wrapper. SymPy [31] is a similar package written purely in Python. While SymEngine
+does not perform any caching, SymPy does cache several expression constructors. Neither of them
+implement true hash-consing. Constructing identical expressions with different memory locations
+amounts to comparing a manually expanded polynomial expression with one generated via the
+expand function in each of the packages. In fact, the common subexpression elimination code in
+
+Efficient Symbolic Computation via Hash Consing 11
+SymPy [38] and SymEngine [37] are implemented by storing identical subexpressions in a set data
+structure, instead of by leveraging the DAG structure inherent in a hash-consed implementation.
+Other solutions such as FriCAS [17] and REDUCE [23]are implemented in Lisp, and while
+they benefit from LispΓÇÖs interning of symbols and strings, we did not find a proper hash-consing
+implementation. Notably, the Maxima CAS [39] has a thread [4] discussing noticeable slowdowns
+with hash-consing being proposed as a potential improvement. A thread as recent as 2025 [13]
+discusses the potential for hash-consing in Maxima.
+The GiNaC [3] symbolic algebra package does use a form of reference counting for symbolic
+expressions. Symbolica [34] is a new symbolic algebra package implemented in Rust. It is trivial to
+construct programs using either package that demonstrate identical subexpressions with different
+memory locations.
+Closed-source implementations also leverage hash-consing, though verifying this proves to be
+difficult. A blog post discussing the internals of the Wolfram language [33] contains descriptions
+that suggest hash-consing is used internally. However, there is no description of the performance
+effects this process has and what algorithms leverage it.
+6 Conclusion and Future Work
+6.1 Conclusion
+This paper has presented the design, implementation, and evaluation of hash consing for efficient
+symbolic computation in the JuliaSymbolics system. Our work addresses the critical challenge of
+memory redundancy in symbolic expression representation, which has been a persistent limitation
+in the scalability and performance of symbolic computation systems.
+We have shown that by transforming symbolic expression trees into simplified directed acyclic
+graphs (DAGs) without duplicate through hash consing, we can achieve significant improvements
+in both memory efficiency and computational performance. Our implementation in JuliaSymbolics
+demonstrates:
+ΓÇó Memory consumption reductions: Achieved approximately 2├ù reduction during Jacobian
+computation for the complex BCR ODE model, while effectively controlling memory growth
+in scalable thermodynamic models.
+ΓÇó Computation time improvements: Demonstrated speedups across various stages, including
+3├ù for Jacobian computation (BCR), up to 5├ù for code generation (XSteam), nearly 10├ù for
+compilation (XSteam), and dramatic speedups up to 100├ù in numerical function evaluation
+(XSteam).
+ΓÇó Reduced garbage collection pressure: Implied by the significant memory allocation reduc-
+tions observed, particularly in memory-intensive symbolic construction phases.
+ΓÇó 
+Enhanced scalability: Showcased through controlled memory usage and performance gains
+that become more pronounced with increasing model complexity, especially in the compila-
+tion and evaluation of generated code.
+The integration of hash consing into JuliaSymbolics was accomplished through a transparent
+approach that maintains API compatibility while fundamentally transforming the underlying expres-
+sion representation. The use of weak references proved crucial for effective memory management
+in JuliaΓÇÖs garbage-collected environment.
+Our findings confirm that hash consing, despite its history, remains a highly relevant and
+powerful technique for modern, dynamically-typed symbolic systems. The performance profiles
+observed across different benchmarks highlight that while benefits might vary per stage (with
+potential minor overhead in initial construction for some problems), the downstream impact on
+code generation, compilation, and especially numerical execution can be substantial.
+
+12 Bowen Zhu, Aayush Sabharwal, Songchen Tan, Yingbo Ma, Alan Edelman, Chris Rackauckas
+This work directly enhances JuliaSymbolicsΓÇÖ capabilities in its core domains, differential equations,
+model transformation, and runtime code generation, by providing a more efficient computational
+foundation. The memory and performance gains are particularly valuable for the complex, large-
+scale models prevalent in modern scientific computing and automated analysis workflows.
+6.2 Future Work
+While our implementation of hash consing provides substantial benefits, several promising direc-
+tions for future research and development remain.
+6.2.1 Integration with E-Graphs. A particularly promising direction is the integration of hash
+consing with equality saturation using e-graphs [32]. E-graphs are data structures that represent sets
+of equivalent expressions, known as e-classes, allowing for simultaneous exploration and rewriting
+of multiple equivalent forms. By combining hash consing with e-graphs, we can simultaneously
+leverage the memory efficiency of hash consing and the algebraic simplification power of e-graph
+rewriting.
+In this combined approach, structurally identical expressions would be hash-consed as before,
+ensuring a unique representation in memory. Furthermore, equivalent expressions within the same
+e-class, such as (a * 2) / 2, (a ┬½ 1) / 2, and a where a is a symbolic symbol that behaves
+like an integer, would be associated within the e-graph structure. The goal would be to maintain a
+single, unique copy of the optimal expression within each e-class, based on a cost function that
+reflects factors such as expression size, computational complexity, or code generation efficiency.
+In effect, hash consing ensures each subexpression is at a unique location in memory, while an
+e-graph ensures that each expression is at a unique location in logic (up to equivalence).
+E-graphs have been successfully applied in diverse areas, such as compiler optimization [26,
+36]. Within symbolic computation, the integration of e-graphs with hash consing is expected to
+further reduce memory consumption by identifying and sharing logically equivalent expressions
+in addition to structurally identical ones. Moreover, it can enable more performant code generation
+by allowing the selection of the most efficient representation for each expression within its e-class.
+This has the potential to significantly enhance the capabilities of JuliaSymbolics in domains such
+as scientific computing and model-based engineering, where efficient symbolic manipulation and
+code generation are paramount. We believe this path is likely to be very fruitful.
+6.2.2 Cross-Thread Caching. The current implementation employs task-local hash consing caches
+and memoization tables to ensure lock-free operation in multithreaded contexts. While this design
+avoids synchronization overhead, when multiple threads compute the same value, redundant work
+remains to be performed.
+To address this, exploring cross-thread caching presents a promising optimization opportunity.
+By enabling threads to share cached computation results, redundant calculations can be significantly
+reduced. For instance, in a parallelized symbolic computation scenario where multiple threads are
+handling different parts of a large expression, if a sub-expression is common across threads, the
+result of its computation could be shared.
+Implementing cross-thread caching requires careful consideration of several factors. First, the
+cache management system needs to be thread-safe to prevent data races and ensure the integrity
+of cached values. This may involve using synchronization mechanisms such as mutexes or more
+advanced lock-free data structures. Second, the cache invalidation strategy becomes crucial. When
+an expression is updated or modified in one thread, the corresponding cached values in other
+threads must be updated or invalidated to maintain consistency.
+Moreover, the performance gain from cross-thread caching will depend on the nature of the
+symbolic computations. In workloads with a high degree of shared sub-expressions across threads,
+
+Efficient Symbolic Computation via Hash Consing 13
+the benefits will be substantial, leading to faster overall computation times and improved resource
+utilization. However, in cases where thread-specific computations dominate, the overhead associated
+with cross-thread cache management may outweigh the benefits.
+This area of research can be further extended to distributed systems, where multiple processes or
+nodes could potentially share cached symbolic computation results. This would not only enhance
+the performance of multi-threaded symbolic computations but also have implications for large-scale
+scientific computing and AI-driven mathematical reasoning applications that rely on distributed
+processing.
+6.2.3 Adaptive Hash Consing Strategies. Not all expressions benefit equally from hash consing. Fu-
+ture work could explore adaptive strategies that apply hash consing selectively based on expression
+characteristics and dynamically adjust hash consing policies based on runtime metrics.
+6.2.4 Cross-Session Persistence. For long-running scientific workflows that span multiple sessions,
+persisting the hash-consed representation between runs could provide additional benefits. In itera-
+tive AI-mathematics pipelines, this would allow LLM agents to reuse canonicalized expressions
+from prior reasoning steps, avoiding redundant term construction across sessions. A shared hash-
+consed database could also serve as a persistent symbolic knowledge base for LLMs, similar to
+retrieval-augmented generation (RAG) architectures in NLP.
+These directions build upon the foundation established in this work, offering paths toward more
+efficient symbolic computation and enhanced synergy with AI-driven reasoning. By addressing the
+representational challenges of modern workflows, from traditional scientific computing to LLM-
+based problem-solving, we can expand the applicability of symbolic methods across increasingly
+complex domains.
+7 Data Availability
+The hash consing functionality discussed in this work is available as part of SymbolicUtils.jl starting
+from version 3.28.0. The code and results of the two benchmark problems discussed in section 4 are
+publicly accessible through the SciML Benchmarks repository at
+(1) https://docs.sciml.ai/SciMLBenchmarksOutput/dev/Symbolics/BCR/
+(2) https://docs.sciml.ai/SciMLBenchmarksOutput/dev/Symbolics/ThermalFluid/
+References
+[1] Andrew W. Appel and Marcelo J. R. Gon├ºalves. 1993. Hash-consing Garbage Collection. Tech. rep. CS-TR-412-93.
+Princeton University, (Feb. 1993).
+[2] Dipak Barua, William S. Hlavacek, and Tomasz Lipniacki. 2012. A computational model for early events in b cell
+antigen receptor signaling: analysis of the roles of lyn and fyn. The Journal of Immunology, 189, 2, (July 2012), 646ΓÇô658.
+doi:10.4049/jimmunol.1102003.
+[3] Christian W. Bauer, Alexander Frink, and Richard B. Kreckel. 2002. Introduction to the GiNaC Framework for
+Symbolic Computation within the C++ Programming Language. J. Symb. Comput., 33, 1, 1ΓÇô12. arXiv: cs/0004015
+[cs.SC]. doi:10.1006/jsco.2001.0494.
+[4] 
+Oscar Benjamin. 2023. What is slow about large expressions? (Dec. 2023). https://sourceforge.net/p/maxima/mailma
+n/maxima-discuss/thread/CAHVvXxT5kU1yJPMznJFWOWeFOsp-M0a7miDv8n%2BdQxstLj%2Btqw%40mail.gmai
+l.com/#msg58713748.
+[5] Jeff Bezanson, Alan Edelman, Stefan Karpinski, and Viral B. Shah. 2017. Julia: a fresh approach to numerical computing.
+SIAM Review, 59, 1, 65ΓÇô98. doi:10.1137/141000671.
+[6] 
+Thomas Braibant, Jacques-Henri Jourdan, and David Monniaux. 2014. Implementing and reasoning about hash-consed
+data structures in coq. J. Autom. Reason., 53, 3, (Oct. 2014), 271ΓÇô304. doi:10.1007/s10817-014-9306-0.
+[7] Bruno Buchberger and Franz Winkler. 1998. Gr├╢bner Bases and Applications. London Mathematical Society Lecture
+Note Series. Cambridge University Press.
+
+14 Bowen Zhu, Aayush Sabharwal, Songchen Tan, Yingbo Ma, Alan Edelman, Chris Rackauckas
+[8] Ond┼Öej ─îert├¡k and SymEngine contributors. 2015ΓÇô2025. Symengine: a fast symbolic manipulation library. https://git
+hub.com/symengine/symengine. (2015ΓÇô2025).
+[9] 
+Joel S. Cohen. 2003. Computer Algebra and Symbolic Computation: Mathematical Methods. (1st ed.). A K Peters/CRC
+Press, New York. doi:10.1201/9781439863701.
+[10] Travis DePrato. 2020. Weakvaluedicts.jl. https://github.com/twavv/WeakValueDicts.jl. GitHub repository, commit:
+5eee2b6efea1e82ddbbce7bea35ca92c32ba265f. (2020).
+[11] 
+A. P. Ershov. 1958. On programming of arithmetic operations. Commun. ACM, 1, 8, (Aug. 1958), 3ΓÇô6. doi:10.1145/368
+892.368907.
+[12] Richard Fateman. 2003. Comparing the speed of programs for sparse polynomial multiplication. SIGSAM Bull., 37, 1,
+(Mar. 2003), 4ΓÇô15. doi:10.1145/844076.844080.
+[13] Richard Fateman. 2025. Hcons and friends. (May 2025). https://sourceforge.net/p/maxima/mailman/maxima-discuss
+/thread/CACLVabW6ohAKfH3V4zsr8FOyZCCkhzHYFryH42GO2apC9OrFmw%40mail.gmail.com/#msg59180657.
+[14] 
+Richard J. Fateman. 1992. A review of mathematica. Journal of Symbolic Computation, 13, 5, 545ΓÇô579. doi:10.1016/S07
+47-7171(10)80011-2.
+[15] Jean Charles Faug├¿re. 2002. A new efficient algorithm for computing gr├╢bner bases without reduction to zero (f5). In
+Proceedings of the 2002 International Symposium on Symbolic and Algebraic Computation (ISSAC ΓÇÖ02). Association for
+Computing Machinery, Lille, France, 75ΓÇô83. isbn: 1581134843. doi:10.1145/780506.780516.
+[16] 
+Yann Fleureau, Jia Li, Edward Beeching, Lewis Tunstall, Ben Lipkin, Roman Soletskyi, Shengyi Costa Huang, and
+Kashif Rasul. 2024. How numinamath won the 1st aimo progress prize. (2024). https://huggingface.co/blog/winning-
+aimo-progress-prize.
+[17] FriCAS team. 2025. FriCAS 1.3.12ΓÇöan advanced computer algebra system. Available at http://fricas.github.io. (2025).
+[18] K. O. Geddes, S. R. Czapor, and G. Labahn. 1992. Algorithms for Computer Algebra. Springer New York, NY. isbn:
+0792392590. doi:10.1007/b102438.
+[19] Eiichi Goto. 1974. Monocopy and associative algorithms in an extended lisp. Tech. rep. Technical Report TR 74-03,
+University of Tokyo.
+[20] Zhibin Gou, Zhihong Shao, Yeyun Gong, Yelong Shen, Yujiu Yang, Minlie Huang, Nan Duan, and Weizhu Chen. 2024.
+Tora: A tool-integrated reasoning agent for mathematical problem solving. In International Conference on Learning
+Representations (ICLR) 2024. doi:10.48550/arXiv.2309.17452.
+[21] Jean Goubault. 1994. Implementing functional languages with fast equality, sets and maps: an exercise in hash
+consing. Journ├⌐es Francophones des Langages Applicatifs (JFLAΓÇÖ93), 222ΓÇô238.
+[22] Shashi Gowda, Yingbo Ma, Alessandro Cheli, Maja Gw├│┼║zd┼║, Viral B. Shah, Alan Edelman, and Christopher Rack-
+auckas. 2022. High-performance symbolic-numerics via multiple dispatch. ACM Commun. Comput. Algebra, 55, 3,
+(Jan. 2022), 92ΓÇô96. doi:10.1145/3511528.3511535.
+[23] Anthony C. Hearn. 1974. The reduce program for computer algebra. Presented at the Third Colloquium on Advanced
+Computing Methods in Theoretical Physics, CNRS, Marseilles, France. (1974). https://dl.acm.org/doi/10.1145/800181
+.810335.
+[24] hzgzh. 2024. Xsteam.jl. https://github.com/hzgzh/XSteam.jl. GitHub repository, commit: f2a1c589054cfd6bba307985a3a534b6f5a1863b
+(2024).
+[25] 
+IAPWS. 2007. Revised release on the iapws industrial formulation 1997 for the thermodynamic properties of water
+and steam. https://www.iapws.org/relguide/IF97-Rev.html. (Aug. 2007).
+[26] 
+Rajeev Joshi, Greg Nelson, and Keith Randall. 2002. Denali: a goal-directed superoptimizer. In Proceedings of the
+ACM SIGPLAN 2002 Conference on Programming Language Design and Implementation (PLDI ΓÇÖ02). Association for
+Computing Machinery, Berlin, Germany, 304ΓÇô314. isbn: 1581134630. doi:10.1145/512529.512566.
+[27] Matt Kaufmann and J Strother Moore. 2024. Acl2, Version 8.6. University of Texas at Austin. (2024). https://www.cs
+.utexas.edu/~moore/acl2/.
+[28] Chris Lattner and Vikram Adve. 2004. LLVM: A Compilation Framework for Lifelong Program Analysis & Transfor-
+mation. In Proceedings of the 2004 International Symposium on Code Generation and Optimization (CGOΓÇÖ04). Palo Alto,
+California, (Mar. 2004).
+[29] Yingbo Ma, Shashi Gowda, Ranjan Anantharaman, Chris Laughman, Viral B. Shah, and Christopher Rackauckas. 2021.
+Modelingtoolkit: A composable graph transformation system for equation-based modeling. CoRR, abs/2103.05244.
+arXiv: 2103.05244.
+[30] Maplesoft, a division of Waterloo Maple Inc. 1996-2023. Maple user manual. Waterloo, Ontario. (1996-2023). https:
+//www.maplesoft.com.
+[31] 
+Aaron Meurer et al. 2017. Sympy: symbolic computing in python. PeerJ Computer Science, 3, (Jan. 2017), e103.
+doi:10.7717/peerj-cs.103.
+[32] Greg Nelson and Derek C. Oppen. 1980. Fast decision procedures based on congruence closure. J. ACM, 27, 2, (Apr.
+1980), 356ΓÇô364. doi:10.1145/322186.322198.
+
+Efficient Symbolic Computation via Hash Consing 15
+[33] Wolfram Research. [n. d.] The internals of the wolfram system. (). https://reference.wolfram.com/language/tutorial
+/TheInternalsOfTheWolframSystem.html.
+[34] Ben Ruijl. 2025. Symbolica: a modern computer algebra system. (2025). https://symbolica.io/.
+[35] 
+Zhong Shao, Christopher League, and Stefan Monnier. 1998. Implementing typed intermediate languages. SIGPLAN
+Not., 34, 1, (Sept. 1998), 313ΓÇô323. doi:10.1145/291251.289460.
+[36] Ross Tate, Michael Stepp, Zachary Tatlock, and Sorin Lerner. 2009. Equality saturation: a new approach to optimization.
+SIGPLAN Not., 44, 1, (Jan. 2009), 264ΓÇô276. doi:10.1145/1594834.1480915.
+[37] SymEngine Development Team. 2025. Common subexpression elimination (cse) in symengine. (2025). https://github
+.com/symengine/symengine/blob/c574fa8d7018a850481afa7a59809d30e774d78d/symengine/cse.cpp#L495.
+[38] SymPy Development Team. 2025. Common subexpression elimination (cse) in sympy. (2025). https://github.com/sy
+mpy/sympy/blob/0147754bcf0d3b5c0d07c283803e9ff69a9d9454/sympy/simplify/cse_main.py#L583.
+[39] The Maxima Group. 2023. Maxima, a Computer Algebra System. Version 5.45.0, http://maxima.sourceforge.net/.
+[40] 
+Wolfram Research, Inc. 2024. Mathematica, Version 14.2. Champaign, IL. (2024). https://www.wolfram.com/mathem
+atica.
+[41] XTX Markets. 2024. Aimo prize. (2024). https://aimoprize.com/.
+[42] 
+Shuo Yin, Weihao You, Zhilong Ji, Guoqiang Zhong, and Jinfeng Bai. 2024. Mumath-code: combining tool-use large
+language models with multi-perspective data augmentation for mathematical reasoning. (2024). arXiv: 2405.07551.
