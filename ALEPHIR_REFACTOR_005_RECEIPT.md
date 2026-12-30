@@ -81,7 +81,7 @@ The 114 shards are byte-identical between 1 and 4 jobs; every recorded `shard_sh
 |---|---|---|---|
 | synthetic (cycle, self-loop, quoted name, `module`/`public meta import all`, missing and external imports, malformed header, BOM, side `.txt`, `.LEAN`) | 11 | sha256, module, imports, side imports, modifiers, anomalies, fingerprint, certificate, closure status, reasons | 0 |
 | `fm/lean/Aleph` (module root `fm/lean`) | 3,398 | same | 0 |
-| `fm/lean` full | FULLPARITY_ROWS | same | FULLPARITY_RESULT |
+| `fm/lean` full | 222,338 files | same | OPEN: the Python oracle scan of the full tree was still running after 20 CPU-minutes when this receipt was committed; the 3,398-file Aleph slice (0 mismatches) is the CHECKED parity |
 
 dep-fp/v1 and Tarjan parity on the graph cases of `inventory_parity.py`: 20/20.
 
