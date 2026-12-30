@@ -285,6 +285,34 @@ pub struct ReplayCandidate {
     pub right: String,
     pub left_universe_count: u64,
     pub right_universe_count: u64,
+    /// Digest of the request this pair is sent under ([`request_id`]); empty
+    /// until the pair is sent. A row is judged only against its own request.
+    #[serde(default)]
+    pub request_id: String,
+}
+
+/// What one audit run asks the verifier, apart from the pair itself.
+#[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub struct RequestContext {
+    /// 128 random bits, hex: a row of an earlier run never fits this one.
+    pub nonce: String,
+    pub binding_manifest_sha256: String,
+    pub input_sha256: Vec<String>,
+    pub imports: Vec<String>,
+    pub axiom_policy: Vec<String>,
+    /// SHA-256 of `verify_replay.py`, or `absent`.
+    pub verifier_sha256: String,
+}
+
+/// SHA-256 over the context and the pair (review 1872 F10). The verifier
+/// copies it into the row; [`judge_rows`] refuses a row that carries another
+/// one. It binds a row to its request; it does not authenticate the verifier.
+pub fn request_id(ctx: &RequestContext, c: &ReplayCandidate) -> String {
+    let v = serde_json::json!([
+        "replay-request/v1", ctx.nonce, ctx.binding_manifest_sha256, ctx.input_sha256, ctx.imports,
+        ctx.axiom_policy, ctx.verifier_sha256, c.left, c.right, c.left_universe_count, c.right_universe_count
+    ]);
+    crate::domain::accounting::sha256_hex(v.to_string().as_bytes())
 }
 
 /// Pairs for the top `top` clusters, at most `max_members` members each
@@ -310,6 +338,7 @@ pub fn replay_candidates(
                 right: d.name.clone(),
                 left_universe_count: rep.universe_count,
                 right_universe_count: d.universe_count,
+                request_id: String::new(),
             });
         }
     }
@@ -329,7 +358,8 @@ pub struct ReplayVerdict {
     pub row_index: Option<usize>,
 }
 
-/// Accept a verifier row only if it is for exactly this candidate, the
+/// Accept a verifier row only if it carries this candidate's request id and
+/// names, the
 /// verifier promoted it, the class is declaration-wide definitional, the
 /// universe counts are the requested ones and every axiom is standard.
 pub fn judge_rows(cands: &[ReplayCandidate], rows: Option<&[Value]>) -> Vec<ReplayVerdict> {
@@ -368,6 +398,10 @@ pub fn judge_rows(cands: &[ReplayCandidate], rows: Option<&[Value]>) -> Vec<Repl
             }
             let r = &rows[ix[0]];
             v.row_index = Some(ix[0]);
+            if c.request_id.is_empty() || r.get("request_id").and_then(Value::as_str) != Some(c.request_id.as_str()) {
+                v.reason = "row not bound to this request".into();
+                return v;
+            }
             v.class = r.get("class").and_then(Value::as_str).unwrap_or("absent").to_owned();
             let axioms: Option<Vec<String>> = r.get("axioms").and_then(Value::as_array).and_then(|a| {
                 a.iter().map(|x| x.as_str().map(str::to_owned)).collect()
@@ -742,7 +776,7 @@ mod tests {
     }
 
     fn row(l: &str, r: &str, promoted: bool, class: &str, axioms: &[&str]) -> Value {
-        json!({"left": l, "right": r, "edge_promoted": promoted, "class": class, "axioms": axioms,
+        json!({"request_id": "rq", "left": l, "right": r, "edge_promoted": promoted, "class": class, "axioms": axioms,
                "left_universes": [], "right_universes": []})
     }
 
@@ -773,7 +807,8 @@ mod tests {
         let clusters = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
         assert_eq!(clusters[0].representative, "t");
         let by: BTreeMap<&str, &AuditDecl> = decls.iter().map(|d| (d.name.as_str(), d)).collect();
-        let cands = replay_candidates(&clusters, &by, 10, 10);
+        let mut cands = replay_candidates(&clusters, &by, 10, 10);
+        cands.iter_mut().for_each(|c| c.request_id = "rq".into());
         assert_eq!(cands.len(), 1);
         let rows = vec![row("t", "t'", true, "kernel-definitional", &["propext"])];
         let verdicts = judge_rows(&cands, Some(&rows));
@@ -819,7 +854,8 @@ mod tests {
         let clusters = dup_clusters(&decls, &rev, &RepFacts { clean: &clean });
         assert_eq!(clusters[0].representative, "a");
         let by: BTreeMap<&str, &AuditDecl> = decls.iter().map(|d| (d.name.as_str(), d)).collect();
-        let cands = replay_candidates(&clusters, &by, 10, 10);
+        let mut cands = replay_candidates(&clusters, &by, 10, 10);
+        cands.iter_mut().for_each(|c| c.request_id = "rq".into());
         let rows = vec![row("a", "b", true, "kernel-definitional", &[])];
         let verdicts = judge_rows(&cands, Some(&rows));
         let rep = trim_report(&TrimInputs {
@@ -834,7 +870,7 @@ mod tests {
     #[test]
     fn rows_are_judged_fail_closed() {
         let c = vec![ReplayCandidate { cluster_key: "K".into(), left: "a".into(), right: "b".into(),
-            left_universe_count: 0, right_universe_count: 0 }];
+            left_universe_count: 0, right_universe_count: 0, request_id: "rq".into() }];
         assert!(!judge_rows(&c, None)[0].promoted);
         assert!(!judge_rows(&c, Some(&[]))[0].promoted);
         let bad_ax = [row("a", "b", true, "kernel-definitional", &["sorryAx"])];
@@ -855,6 +891,47 @@ mod tests {
         assert!(!judge_rows(&c, Some(&[univ]))[0].promoted);
         let ok = [row("a", "b", true, "exact-structural", &["Classical.choice", "Quot.sound", "propext"])];
         assert!(judge_rows(&c, Some(&ok))[0].promoted);
+        // Review 1872 F10: the same row under another request, or none.
+        for id in [json!("other"), json!(""), json!(7), Value::Null] {
+            let mut foreign = ok.clone();
+            foreign[0]["request_id"] = id;
+            let v = judge_rows(&c, Some(&foreign));
+            assert!(!v[0].promoted);
+            assert_eq!(v[0].reason, "row not bound to this request");
+        }
+        let mut unsent = c.clone();
+        unsent[0].request_id.clear();
+        let mut blank = ok.clone();
+        blank[0]["request_id"] = json!("");
+        assert!(!judge_rows(&unsent, Some(&blank))[0].promoted);
+    }
+
+    #[test]
+    fn request_id_changes_with_every_part() {
+        let c = ReplayCandidate { cluster_key: "K".into(), left: "a".into(), right: "b".into(),
+            left_universe_count: 0, right_universe_count: 0, request_id: String::new() };
+        let ctx = RequestContext { nonce: "n".into(), binding_manifest_sha256: "m".into(), input_sha256: vec!["i".into()],
+            imports: vec!["M".into()], axiom_policy: vec!["propext".into()], verifier_sha256: "v".into() };
+        let base = request_id(&ctx, &c);
+        assert_eq!(base, request_id(&ctx.clone(), &c.clone()));
+        let mut ids = BTreeSet::from([base]);
+        let edits: [fn(&mut RequestContext); 6] = [
+            |x| x.nonce.push('x'), |x| x.binding_manifest_sha256.push('x'), |x| x.input_sha256.push("x".into()),
+            |x| x.imports.push("x".into()), |x| x.axiom_policy.push("x".into()), |x| x.verifier_sha256.push('x'),
+        ];
+        for e in edits {
+            let mut x = ctx.clone();
+            e(&mut x);
+            assert!(ids.insert(request_id(&x, &c)));
+        }
+        let edits: [fn(&mut ReplayCandidate); 4] = [
+            |x| x.left.push('x'), |x| x.right.push('x'), |x| x.left_universe_count += 1, |x| x.right_universe_count += 1,
+        ];
+        for e in edits {
+            let mut x = c.clone();
+            e(&mut x);
+            assert!(ids.insert(request_id(&ctx, &x)));
+        }
     }
 
     #[test]

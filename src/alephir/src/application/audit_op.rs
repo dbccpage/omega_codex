@@ -34,13 +34,13 @@ use crate::application::sync_op::{run_sync, SyncConfig};
 use crate::domain::audit::{
     bind_closure, ClosureBinding,
     dup_clusters, hubs, AttrFacts, judge_rows, replay_candidates, rev_index, trim_report, AuditDecl,
-    DupCluster, Hub, RepFacts, ReplayCandidate, ReplayVerdict, TrimInputs, TrimReport,
+    request_id, DupCluster, Hub, RepFacts, ReplayCandidate, RequestContext, ReplayVerdict, TrimInputs, TrimReport,
     apply_rebuild, strip_ranges, RebuildOutcome, SourceRange, TRIM_REBUILT, TRIM_SCOPED,
     AUDIT_SCHEMA, STANDARD_AXIOMS,
 };
 use crate::domain::axiom_census::{run_census, CensusOptions, CensusReport};
 use crate::infrastructure::export_runner::{export_records, kill_tree, own_process_group, query_final_env};
-use crate::infrastructure::replay_runner::{run_replay, sha256_hex, ReplayConfig, ReplayRun};
+use crate::infrastructure::replay_runner::{run_nonce, run_replay, sha256_hex, verifier_sha256, ReplayConfig, ReplayRun};
 use crate::infrastructure::sync_store::SyncStore;
 use crate::outcome::{EngineError, EngineResult, MathematicalOutcome, RefusalReason};
 
@@ -137,6 +137,9 @@ pub struct ReplaySection {
     pub verifier_summary: Value,
     /// The replay environment's build, bound to the exported records.
     pub binding: ReplayBinding,
+    /// Review 1872 F10: what every request id of this run is computed from;
+    /// the ids are in `replay/candidates.json`. `None` when nothing was sent.
+    pub request: Option<RequestContext>,
 }
 
 /// One loaded non-toolchain `.olean*` shard of the replay environment.
@@ -355,6 +358,13 @@ fn rebuild_without(
     if !["lakefile.toml", "lakefile.lean"].iter().any(|f| root.join(f).is_file()) {
         return unavailable(format!("{}: no lakefile", root.display()));
     }
+    // Resolved, so an --out inside the project is recognised and skipped by the
+    // copy however it is spelled, and the packages link does not dangle.
+    let (root, out_dir) = match (fs::canonicalize(root), fs::canonicalize(out_dir)) {
+        (Ok(r), Ok(o)) => (r, o),
+        (Err(e), _) => return unavailable(format!("{}: {e}", root.display())),
+        (_, Err(e)) => return unavailable(format!("{}: {e}", out_dir.display())),
+    };
     let mut by_file: BTreeMap<PathBuf, Vec<SourceRange>> = BTreeMap::new();
     for (name, module, range) in removals {
         let Some(r) = SourceRange::from_json(range) else {
@@ -374,7 +384,7 @@ fn rebuild_without(
     }
     let copy = work.join("project");
     let lake_dir = root.join(".lake");
-    if let Err(e) = copy_tree(root, &copy, &[lake_dir.clone(), out_dir.to_path_buf()]) {
+    if let Err(e) = copy_tree(&root, &copy, &[lake_dir.clone(), out_dir.clone()]) {
         return unavailable(format!("copy failed: {e}"));
     }
     #[cfg(unix)]
@@ -929,6 +939,7 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
         axiom_policy: STANDARD_AXIOMS.iter().map(|s| (*s).to_owned()).collect(),
         verifier_summary: Value::Null,
         binding: ReplayBinding::default(),
+        request: None,
     };
     let mut cands: Vec<ReplayCandidate> = Vec::new();
     let mut rows: Option<Vec<Value>> = None;
@@ -948,10 +959,9 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
             let (binding, ok) = bind_replay(v, &lean_path, &cands, decls, &replay_dir.join("binding"));
             replay.binding = binding;
             bound = ok;
-            let send: Vec<&ReplayCandidate> =
-                cands.iter().filter(|c| bound.contains(&(c.left.clone(), c.right.clone()))).collect();
+            let is_bound = |c: &ReplayCandidate| bound.contains(&(c.left.clone(), c.right.clone()));
             let mut imports: BTreeSet<String> = v.extra_imports.iter().cloned().collect();
-            for c in &send {
+            for c in cands.iter().filter(|c| is_bound(c)) {
                 for n in [&c.left, &c.right] {
                     if let Some(d) = by_name.get(n.as_str()) {
                         if !d.module.is_empty() {
@@ -961,14 +971,30 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
                 }
             }
             replay.imports = imports.iter().cloned().collect();
-            if send.is_empty() {
+            let nonce = run_nonce();
+            if !cands.iter().any(is_bound) {
                 replay.status = format!("refused:replay-binding-{}", replay.binding.status);
                 rows = Some(Vec::new());
+            } else if let Err(e) = nonce {
+                replay.status = format!("unavailable: {e}");
             } else {
-                let payload: Vec<Value> = send
+                let ctx = RequestContext {
+                    nonce: nonce.unwrap_or_default(),
+                    binding_manifest_sha256: replay.binding.manifest_sha256.clone(),
+                    input_sha256: inputs.iter().map(|i| i.sha256.clone()).collect(),
+                    imports: replay.imports.clone(),
+                    axiom_policy: replay.axiom_policy.clone(),
+                    verifier_sha256: verifier_sha256(&v.module_root),
+                };
+                for c in cands.iter_mut().filter(|c| bound.contains(&(c.left.clone(), c.right.clone()))) {
+                    c.request_id = request_id(&ctx, c);
+                }
+                replay.request = Some(ctx);
+                let payload: Vec<Value> = cands
                     .iter()
+                    .filter(|c| !c.request_id.is_empty())
                     .map(|c| {
-                        json!({"left": c.left, "right": c.right,
+                        json!({"request_id": c.request_id, "left": c.left, "right": c.right,
                                "left_universe_count": c.left_universe_count,
                                "right_universe_count": c.right_universe_count})
                     })

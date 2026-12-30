@@ -670,6 +670,7 @@ def _verify_pairs_once(pairs, env=None, out_path=None):
                          if _schemas else "UNRESOLVED"),
             "toolchain_version": (_schemas.normalize_toolchain(toolchain)
                                   if _schemas else None),
+            "request_id": pair.request_id,
             "left": pair.left,
             "right": pair.right,
             "class": cls,
@@ -807,6 +808,7 @@ def _unresolved_failure_rows(pairs, *, note, toolchain, env_digest):
             "schema_version": schema_version,
             "evidence": "UNRESOLVED",
             "toolchain_version": toolchain_version,
+            "request_id": pair.request_id,
             "left": pair.left,
             "right": pair.right,
             "class": "unresolved",

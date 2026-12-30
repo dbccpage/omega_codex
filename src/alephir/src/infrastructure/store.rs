@@ -617,10 +617,16 @@ impl CorpusStore {
     /// Publish a completed generation together with its snapshot row, in
     /// one transaction: its declarations become active, and declarations of
     /// generations that never completed stay unpublished.
+    ///
+    /// `claimed` lists every row this run wrote or adopted. Another run that
+    /// met the same row while it was pending may have moved it to its own
+    /// generation and then died; this run read that row in full, so it
+    /// publishes it whoever holds it now.
     #[allow(clippy::too_many_arguments)]
     pub(crate) fn publish_generation(
         &self,
         generation: i64,
+        claimed: &[i64],
         snapshot_digest: &str,
         compiler_identity: &str,
         exporter_identity: &str,
@@ -634,6 +640,14 @@ impl CorpusStore {
         up.bind_i64(1, generation)?;
         let _ = up.step()?;
         drop(up);
+        if (self.db.changes() as usize) < claimed.len() {
+            let mut one = self.db.prepare("UPDATE declaration SET pending_generation=NULL WHERE id=? AND pending_generation IS NOT NULL")?;
+            for id in claimed {
+                one.reset()?;
+                one.bind_i64(1, *id)?;
+                let _ = one.step()?;
+            }
+        }
         let mut g = self.db.prepare("UPDATE ingest_generation SET status='published', snapshot_digest=? WHERE id=? AND status='open'")?;
         g.bind_text(1, snapshot_digest)?;
         g.bind_i64(2, generation)?;
@@ -1500,7 +1514,7 @@ impl<'a> IngestStmts<'a> {
             del_dep: db.prepare("DELETE FROM decl_dep WHERE decl_id=?")?,
             repair_record: db.prepare("UPDATE declaration SET record_json=? WHERE id=?")?,
             adopt_pending: db.prepare(
-                "UPDATE declaration SET pending_generation=? WHERE id=? AND pending_generation IS NOT NULL",
+                "UPDATE declaration SET pending_generation=?1 WHERE id=?2 AND pending_generation IS NOT NULL AND pending_generation<>?1",
             )?,
             ins_export: db.prepare(
                 "INSERT OR IGNORE INTO corpus_declaration_export(decl_id,policy_sha256) VALUES(?,?)",

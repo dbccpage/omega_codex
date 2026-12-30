@@ -155,6 +155,99 @@ class F1DedupBoundToExportedBuild(_Base):
         self.assertEqual(audit["replay"]["promoted"], 0)
 
 
+class F10VerifierRowBoundToRequest(F1DedupBoundToExportedBuild):
+    """A verifier row counts only for the request it answers, and a failing
+    verifier promotes nothing even when the build binding holds."""
+
+    STUB = """import json, shutil, sys, time
+args = sys.argv[1:]
+cands, out = json.load(open(args[0])), args[args.index("--out") + 1]
+mode, captured = {mode!r}, {captured!r}
+def rows():
+    r = json.load(open(captured))
+    for row, c in zip(r, cands):
+        row["request_id"] = c["request_id"]
+    return r
+def put(v):
+    json.dump(v, open(out, "w"))
+if mode == "captured": shutil.copyfile(captured, out)
+elif mode == "relabelled": put(rows())
+elif mode == "crash": put(rows()); sys.exit(7)
+elif mode == "malformed": open(out, "w").write("{{not json")
+elif mode == "not-list": put({{"rows": rows()}})
+elif mode == "empty": put([])
+elif mode == "duplicate": put(rows() + rows())
+elif mode == "swapped": put([dict(r, left=r["right"], right=r["left"]) for r in rows()])
+elif mode == "wrong-universes": put([dict(r, left_universes=["u"]) for r in rows()])
+elif mode == "no-id": put([{{k: v for k, v in r.items() if k != "request_id"}} for r in rows()])
+elif mode == "hang": put(rows()); time.sleep(120)
+"""
+
+    # the inherited F1 tests run once, in their own class
+    test_previous_build_is_not_promoted = None
+    test_matching_build_still_promotes = None
+    test_no_exporter_promotes_nothing = None
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.place = self.root / "A"
+        lean_file(self.place, "AuditPairs", "def pairLeft : Nat := 0\ndef pairRight : Nat := 0\n")
+        self.rec = self.root / "A.jsonl"
+        export(self.place, "AuditPairs", self.rec)
+        genuine = self.audit(self.rec, self.place, "genuine", "--exporter", EXPORTER)
+        self.assertEqual(self.pair(genuine)["status"], "replay-verified")
+        self.nonce = (genuine["replay"].get("request") or {}).get("nonce")
+        self.captured = self.root / "captured.json"
+        shutil.copy2(self.root / "audit-genuine/replay/rows.json", self.captured)
+
+    def stub(self, mode: str, rec: Path, place: Path, *extra: str) -> dict:
+        root = self.root / f"stub-{mode}"
+        entry = root / "aleph_ir/entrypoints"
+        entry.mkdir(parents=True, exist_ok=True)
+        (root / "aleph_ir/__init__.py").write_text("")
+        (entry / "__init__.py").write_text("")
+        (entry / "verify_replay_cli.py").write_text(self.STUB.format(mode=mode, captured=str(self.captured)))
+        # a later --verifier-root wins
+        audit = self.audit(rec, place, f"stub-{mode}-{place.name}", "--exporter", EXPORTER,
+                           "--verifier-root", root, *extra)
+        self.assertEqual(audit["replay"]["binding"]["status"], "bound", audit["replay"]["binding"])
+        return audit
+
+    def assert_unpromoted(self, audit: dict, reason: str | None = None) -> None:
+        self.assertEqual(audit["replay"]["promoted"], 0, audit["replay"])
+        cluster = self.pair(audit)
+        self.assertEqual(cluster["status"], "syntactic-lead")
+        if reason:
+            self.assertEqual([v["reason"] for v in cluster["verdicts"]], [reason])
+
+    def test_genuine_row_of_another_build_is_refused(self) -> None:
+        other = self.root / "B"
+        lean_file(other, "AuditPairs", "def pairLeft : Nat := 0\ndef pairRight : Nat := 1\n")
+        rec = self.root / "B.jsonl"
+        export(other, "AuditPairs", rec)
+        direct = lean_file(other, "Direct", "import AuditPairs\nexample : pairLeft = pairRight := rfl\n",
+                           build=False, check=False)
+        self.assertNotEqual(direct.returncode, 0)
+        self.assert_unpromoted(self.stub("captured", rec, other), "row not bound to this request")
+
+    def test_genuine_row_of_an_earlier_run_is_refused(self) -> None:
+        audit = self.stub("captured", self.rec, self.place)
+        self.assert_unpromoted(audit, "row not bound to this request")
+        self.assertNotEqual(audit["replay"]["request"]["nonce"], self.nonce)
+
+    def test_failing_verifiers_promote_nothing(self) -> None:
+        # the stub itself works: the row under this request's id promotes
+        self.assertEqual(self.stub("relabelled", self.rec, self.place)["replay"]["promoted"], 1)
+        for mode in ("crash", "malformed", "not-list", "empty", "duplicate", "swapped", "wrong-universes",
+                     "no-id", "no-output"):
+            with self.subTest(mode=mode):
+                self.assert_unpromoted(self.stub(mode, self.rec, self.place))
+        with self.subTest(mode="hang"):
+            audit = self.stub("hang", self.rec, self.place, "--verify-timeout-s", "30")
+            self.assert_unpromoted(audit)
+            self.assertIn("timed out", audit["replay"]["status"])
+
+
 class F2BlindReplayBoundToUpstream(_Base):
     """The oracle's import-closure manifest must match the replay environment."""
 
@@ -253,6 +346,52 @@ class F3InterruptedIngestNotPublished(_Base):
         self.assertEqual(counts["restart"], counts["clean"], counts)
         self.assertEqual(counts["clean"], 1)
 
+    def test_completed_run_publishes_rows_another_run_claimed(self) -> None:
+        """A row shared with a second, killed ingest is still published by the run that completed."""
+        place = self.root / "shared"
+        lean_file(place, "Intake", "theorem intakeOld : True := trivial\ntheorem intakeNew : True := trivial\n")
+        items = {r["name"]: json.dumps(r) + "\n" for r in export(place, "Intake", self.root / "shared.jsonl")}
+        db = self.root / "shared.sqlite"
+
+        def start():
+            return subprocess.Popen([str(ENGINE), "ingest", "--db", str(db), "--input", "-", "--batch-size", "1"],
+                                    stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+
+        def owner_is(generation: int, child) -> None:
+            deadline = time.monotonic() + 30
+            while True:
+                try:
+                    with sqlite3.connect(db) as reader:
+                        if reader.execute("SELECT pending_generation FROM declaration WHERE name='intakeOld'"
+                                          ).fetchone() == (generation,):
+                            return
+                except sqlite3.OperationalError:
+                    pass
+                if time.monotonic() > deadline or child.poll() is not None:
+                    self.fail(f"generation {generation} did not claim the row")
+                time.sleep(0.025)
+
+        first, second = start(), None
+        try:
+            first.stdin.write(items["intakeOld"])
+            first.stdin.flush()
+            owner_is(1, first)
+            second = start()
+            second.stdin.write(items["intakeOld"])
+            second.stdin.flush()
+            owner_is(2, second)
+            second.kill()
+            second.communicate(timeout=10)
+            out, _ = first.communicate(items["intakeNew"], timeout=30)
+        finally:
+            for child in (first, second):
+                if child is not None and child.poll() is None:
+                    child.kill()
+                    child.communicate(timeout=10)
+        self.assertEqual(json.loads(out)["outcome"], "accepted", out)
+        rc, audit = jrun(ENGINE, "audit", "--db", db, "--out", self.root / "a-shared")
+        self.assertEqual(audit["payload"]["declarations"], 2, audit)
+
 
 class F4DbReceiptBindsLogicalSnapshot(_Base):
     """Two audits of different logical contents never share an input digest."""
@@ -333,6 +472,20 @@ class F5TrimNeedsCleanRebuild(_Base):
         self.assertEqual(trim["rebuild"]["exit"], 0)
         self.assertEqual(sorted(trim["public_interface"]["removed_names"]), removed)
         self.assertEqual(trim["public_interface"]["status"], "breaking")
+
+    def test_relative_output_inside_the_project(self) -> None:
+        """`--project . --out dossier`: the copy must not descend into itself."""
+        project = self.root / "trim-inside"
+        olean = lake_project(project, "TrimIn", {
+            "TrimIn/Base.lean": "\n".join(self.STATEMENTS.values()) + "\n",
+            "TrimIn.lean": "import TrimIn.Base\n"})
+        rc, res = jrun(ENGINE, "audit", "--project", ".", "--olean-root", olean, "--exporter", EXPORTER,
+                       "--verify-top", 10, "--verifier-root", VERIFIER_ROOT, "--python", sys.executable,
+                       "--lean", LEAN, "--out", "dossier", "--jobs", 2, cwd=project)
+        self.assertEqual(res["outcome"], "accepted", res)
+        trim = json.loads((project / "dossier/audit.json").read_text())["trim"]
+        self.assertEqual(trim["status"], "rebuild-verified-scoped", trim["status_detail"][:300])
+        self.assertFalse((project / "dossier/trim_rebuild/project/dossier").exists())
 
 
 class F6StaleArtifactsRefused(_Base):

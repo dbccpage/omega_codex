@@ -75,6 +75,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     }
 
     let generation = store.open_generation()?;
+    let mut claimed: Vec<i64> = Vec::new();
     let db = store.db();
     let mut stmts = IngestStmts::prepare(db)?;
     let mut key_row_cache: BoundedLru<String, i64> = BoundedLru::new(KEY_CACHE_LIMIT);
@@ -406,7 +407,9 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         let mut deps = record_dep_pairs(&row);
         let decl_id_opt = if db.changes() > 0 {
             inserted += 1;
-            Some(db.last_insert_rowid())
+            let id = db.last_insert_rowid();
+            claimed.push(id);
+            Some(id)
         } else {
             duplicates += 1;
             stmts.sel_existing_decl.reset()?;
@@ -419,12 +422,15 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                 let id = stmts.sel_existing_decl.col_i64(0);
                 let previous_deps = recorded_dep_pairs(&stmts.sel_existing_decl.col_text(1));
                 stmts.sel_existing_decl.reset()?;
-                // a row left unpublished by an interrupted generation joins
+                // a row left unpublished by another generation joins
                 // this one, so it is published only if this run completes
                 stmts.adopt_pending.reset()?;
                 stmts.adopt_pending.bind_i64(1, generation)?;
                 stmts.adopt_pending.bind_i64(2, id)?;
                 let _ = stmts.adopt_pending.step()?;
+                if db.changes() > 0 {
+                    claimed.push(id);
+                }
                 if let Some(previous_deps) = previous_deps {
                     if deps
                         .as_ref()
@@ -513,6 +519,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     drop(stmts);
     store.publish_generation(
         generation,
+        &claimed,
         &snapshot_digest,
         &cfg.compiler_identity,
         &cfg.exporter_identity,

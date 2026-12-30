@@ -36,3 +36,5 @@ sha2 = "0.10"
 flate2 = "1"
 zstd = { version = "0.13", default-features = false }
 rayon = "1"
+# Replay request nonce (review 1872 F10).
+getrandom = "0.4"

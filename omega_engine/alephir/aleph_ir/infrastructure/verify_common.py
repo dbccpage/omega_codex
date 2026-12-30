@@ -239,17 +239,22 @@ class CandidatePair:
     right_universe_count: int | None = None
     same_body: bool | None = None  # extractor's body-tree verdict, if known
     checks: tuple = ()             # empty means a single rfl check
+    request_id: str | None = None  # caller's request digest, copied to the row
 
     @classmethod
     def from_dict(cls, d):
         checks = tuple(CheckSpec.from_dict(c) for c in d.get("checks") or ())
         if not checks and d.get("check"):
             checks = (CheckSpec.from_dict(d["check"]),)
+        request_id = d.get("request_id")
+        if request_id is not None and not isinstance(request_id, str):
+            raise ValueError(f"request_id must be a string, got {request_id!r}")
         return cls(left=d["left"], right=d["right"],
                    universe_count=d.get("universe_count", 0),
                    left_universe_count=d.get("left_universe_count"),
                    right_universe_count=d.get("right_universe_count"),
-                   same_body=d.get("same_body"), checks=checks)
+                   same_body=d.get("same_body"), checks=checks,
+                   request_id=request_id)
 
     def check_specs(self):
         return self.checks or (CheckSpec(kind="rfl"),)

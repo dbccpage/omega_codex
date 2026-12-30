@@ -42,6 +42,20 @@ pub fn sha256_hex(bytes: &[u8]) -> String {
     format!("{:x}", Sha256::digest(bytes))
 }
 
+/// 128 bits from the operating system, hex (review 1872 F10).
+pub fn run_nonce() -> Result<String, String> {
+    let mut b = [0u8; 16];
+    getrandom::fill(&mut b).map_err(|e| format!("no operating-system randomness for the request nonce: {e}"))?;
+    Ok(b.iter().map(|x| format!("{x:02x}")).collect())
+}
+
+/// SHA-256 of `verify_replay.py` under the verifier root, or `absent`.
+pub fn verifier_sha256(module_root: &Path) -> String {
+    fs::read(module_root.join("aleph_ir/infrastructure/verify_replay.py"))
+        .map(|b| sha256_hex(&b))
+        .unwrap_or_else(|_| "absent".into())
+}
+
 /// `candidates` is the JSON list given to the verifier.
 pub fn run_replay(cfg: &ReplayConfig, candidates: &Value) -> ReplayRun {
     match run_inner(cfg, candidates) {
