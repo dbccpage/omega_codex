@@ -25,8 +25,9 @@ def play(name: str, moves: list[dict]) -> None:
         word = "accepted" if v["accepted"] else f"refused {v['refusal']['code']}"
         print(f"{move['op']:<12} {word:<34} defect={s['defect']:<3} status={s['status']}")
     record = c.export(sid)
-    same = c.load(record)["state"]["state_digest"] == c.view(sid)["state"]["state_digest"]
-    print(f"replay of the exported record reaches the same state: {same}")
+    again, live = c.load(record), c.view(sid)
+    same = all(again[key] == live[key] for key in ("state", "events", "log_digest"))
+    print(f"replay of the exported record gives the same state, events and log digest: {same}")
 
 
 if __name__ == "__main__":

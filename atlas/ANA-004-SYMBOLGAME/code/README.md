@@ -18,9 +18,8 @@ cargo install cargo-mutants && cargo mutants     # mutation testing
 lean --run ../lean/HostFixtures.lean > tests/fixtures/host_cases.jsonl   # regenerate oracle cases
 ```
 
-The Lean proof needs Mathlib v4.35.0; from a Lake project that requires it, run
-`lake env lean` on `../lean/DiscreteCochainRetractionAndInvolutions.lean`. Only the
-`Graph` namespace of that file compiles today.
+The Lean proofs need Mathlib v4.35.0; from a Lake project that requires it, run
+`lake env lean` on `../lean/DiscreteCochainRetractionAndInvolutions.lean`.
 
 ## Layout
 
@@ -37,3 +36,7 @@ The Lean proof needs Mathlib v4.35.0; from a Lake project that requires it, run
 `sg` reads one JSON request on stdin and writes one JSON response. `{"command":"schema"}`
 prints the contracts. Sessions live in server memory; export one to keep it. The API
 has no authentication, so keep it on localhost.
+
+Every request replays the whole log. Worst-case input costs about 0.06 s a proposal, so
+a session filled with it can pass the 30 s engine timeout; the API then answers 503
+and leaves the session as it was.

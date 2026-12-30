@@ -29,7 +29,7 @@ def mutate(base, path, value):
 
 @pytest.mark.parametrize("path,value", [
     (["schema"], ...), (["vertices"], ...), (["extra"], 1), (["claims", 0], 1), (["claims", 0], 1.5),
-    (["claims", 0], "01"), (["claims", 0], "1.5"), (["claims", 0], "1" * 97), (["edges", 0, "extra"], 1),
+    (["claims", 0], "01"), (["claims", 0], "1.5"), (["claims", 0], "1" * 8301), (["edges", 0, "extra"], 1),
     (["edges", 0, "weight"], True), (["vertices", 0], 3),
 ])
 def test_bad_problem_is_refused(path, value):

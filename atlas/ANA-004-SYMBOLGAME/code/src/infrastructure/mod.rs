@@ -73,7 +73,7 @@ fn execute(request: Request) -> Result<Value, String> {
 
 /// `{"ok": true, "result": …}` or `{"ok": false, "error": …}`. A refused move is
 /// a successful response whose verdict says so; an error means the request
-/// itself was not admissible.
+/// itself was malformed or over a limit.
 pub fn handle(raw: &[u8]) -> Value {
     let outcome = strict_json::parse_with_limit(raw, MAX_REQUEST_BYTES)
         .and_then(|v| serde_json::from_value::<Request>(v).map_err(|e| e.to_string()))

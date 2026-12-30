@@ -90,11 +90,11 @@ $("export").onclick = guard(async () => {
   $("record").value = JSON.stringify(await api(`/api/sessions/${session}/export`));
 });
 $("replay").onclick = guard(async () => {
-  const before = session ? (await api(`/api/sessions/${session}`)).state.state_digest : null;
+  const before = session ? (await api(`/api/sessions/${session}`)).log_digest : null;
   const r = await api("/api/sessions/load", JSON.parse($("record").value));
   const refused = r.verdicts.filter((v) => !v.accepted).length;
   $("replayed").textContent = `replayed state ${r.state.state_digest}\n` +
-    `matches current game: ${before === r.state.state_digest}\n` +
+    `same record as the current game: ${before === r.log_digest}\n` +
     `accepted ${r.verdicts.length - refused}, refused ${refused}`;
 });
 (async () => {

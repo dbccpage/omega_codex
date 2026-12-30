@@ -34,7 +34,7 @@ const assert = require("node:assert");
   await page.click("#export");
   await page.waitForFunction(() => document.getElementById("record").value.includes("sg.session/v1"));
   await page.click("#replay");
-  await page.waitForFunction(() => document.getElementById("replayed").textContent.includes("matches current game: true"));
+  await page.waitForFunction(() => document.getElementById("replayed").textContent.includes("same record as the current game: true"));
   assert.match(await text("replayed"), /accepted 2, refused 1/);
   await submit("verify_zero", "");
   assert.match(await text("message"), /NONZERO_OBSTRUCTION/);

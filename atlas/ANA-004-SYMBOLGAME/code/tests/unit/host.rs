@@ -173,6 +173,7 @@ fn every_refusal_is_typed_and_changes_nothing() {
     assert_eq!(code(&mut g, &with(&|p| p.parent_state_digest = "x".into())), RefusalCode::ParentStateMismatch);
     assert_eq!(code(&mut g, &with(&|p| p.proposer_id = "".into())), RefusalCode::FormatViolation);
     assert_eq!(code(&mut g, &with(&|p| p.proposer_id = "a".repeat(65))), RefusalCode::FormatViolation);
+    assert_eq!(code(&mut g, &with(&|p| p.proposer_id = "a\u{202e}".into())), RefusalCode::FormatViolation);
     assert_eq!(code(&mut g, &with(&|p| p.rationale = "\n".into())), RefusalCode::CarrierViolation);
     assert_eq!(code(&mut g, &with(&|p| p.rationale = "a".repeat(MAX_RATIONALE_BYTES + 1))), RefusalCode::CarrierViolation);
     assert_eq!(code(&mut g, &with(&|p| p.claimed_post_state_digest = "x".into())), RefusalCode::PostStateDigestMismatch);
@@ -267,10 +268,11 @@ fn a_long_exact_defect_stays_submittable() {
     )
     .try_into()
     .unwrap();
+    // Four coprime denominators, one per value or claim, push the sum past the literal length of its parts.
     let section = vec![r("0"), Rat::parse(&claims[0]).unwrap(), r("0")];
     let out = application::preview(p.clone(), &[], Move::Cut { section }, "x", "").unwrap();
     let proposal = out.proposal.unwrap();
-    assert!(proposal.claimed_defect.as_ref().unwrap().len() > MAX_RATIONAL_CHARS);
+    assert!(proposal.claimed_defect.as_ref().unwrap().len() > MAX_INPUT_CHARS);
     let wire = serde_json::to_string(&proposal).unwrap();
     let back: Proposal = serde_json::from_str(&wire).unwrap();
     assert!(application::replay(p, &[back]).unwrap().verdicts[0].accepted);
@@ -357,4 +359,153 @@ fn digests_match_an_independent_computation() {
     let p = honest(&g, cut(&["0", "1", "3"]));
     g.submit(&p).unwrap();
     assert_eq!(g.state_digest(), "0f550b9b0869e33352ecebab186fd256c9a7d96c20bd534d7a2ae3ce9a3c31d2");
+}
+
+/// Consecutive primes are pairwise coprime, so sums of 1/p never shrink.
+fn primes(from: u64, count: usize) -> Vec<u64> {
+    (from..).filter(|n| (2..).take_while(|d| d * d <= *n).all(|d| n % d != 0)).take(count).collect()
+}
+/// `den` padded by a common power keeps the literals long and the reduced sums longer.
+fn long_path(edges: usize) -> (Problem, Vec<Rat>) {
+    let claims: Vec<Rat> = primes(1009, edges).iter().map(|p| {
+        let den = num_bigint::BigInt::from(*p).pow(18);
+        Rat(num_rational::BigRational::new(1.into(), den))
+    }).collect();
+    let mut section = vec![r("0")];
+    for c in &claims {
+        section.push(Rat(&section.last().unwrap().0 + &c.0));
+    }
+    let names: Vec<String> = (0..=edges).map(|i| format!("v{i}")).collect();
+    let spec = ProblemSpec {
+        edges: (0..edges).map(|i| edge(&names[i], &names[i + 1], "1")).collect(),
+        vertices: names, claims, ..spec(vec![], &[])
+    };
+    (spec.try_into().unwrap(), section)
+}
+
+/// Regression: this problem has an exact solution, but with one 96 character
+/// limit for claims and moves alike its solution could not be written down.
+#[test]
+fn a_solution_longer_than_its_claims_can_be_submitted() {
+    let (p, section) = long_path(63);
+    assert!(section.last().unwrap().to_string().len() > 20 * MAX_INPUT_CHARS);
+    let action = Move::Cut { section };
+    let proposal = application::preview(p.clone(), &[], action, "x", "").unwrap().proposal.unwrap();
+    let wire = serde_json::to_string(&proposal).unwrap();
+    let out = application::replay(p, &[serde_json::from_str(&wire).unwrap()]).unwrap();
+    assert_eq!(out.state.status, Status::Solved);
+}
+
+#[test]
+fn weights_and_claims_are_bounded_apart_and_together() {
+    let one = |n: usize| spec(vec![edge("a", "b", "1")], &[&"1".repeat(n)]);
+    assert!(Problem::try_from(one(MAX_INPUT_CHARS)).is_ok());
+    assert!(Problem::try_from(one(MAX_INPUT_CHARS + 1)).is_err());
+    let many = |last: usize| {
+        let names: Vec<String> = (0..=43).map(|i| format!("v{i}")).collect();
+        let mut claims = vec![r(&"1".repeat(95)); 42];
+        claims.push(r(&"1".repeat(last)));
+        ProblemSpec {
+            edges: (0..43).map(|i| edge(&names[i], &names[i + 1], "1")).collect(),
+            vertices: names, claims, ..spec(vec![], &[])
+        }
+    };
+    let rest = MAX_INPUT_CHARS_TOTAL - 42 * 96 - 1;
+    assert!(Problem::try_from(many(rest)).is_ok());
+    assert!(Problem::try_from(many(rest + 1)).is_err());
+}
+
+/// Regression: short coprime denominators made one replay take many seconds.
+#[test]
+fn a_move_with_too_large_a_common_denominator_is_refused() {
+    let power = |b: u32, e: u32| Rat(num_rational::BigRational::new(1.into(), num_bigint::BigInt::from(b).pow(e)));
+    let mut g = Game::new(triangle());
+    let fits = power(2, MAX_COMMON_DENOMINATOR_BITS as u32 - 1);
+    let over = power(2, MAX_COMMON_DENOMINATOR_BITS as u32);
+    // Each value alone would fit; their common denominator does not.
+    let half = [power(2, 7000), power(3, 5000)];
+    let m = |a: &Rat, b: &Rat| Move::Cut { section: vec![r("0"), a.clone(), b.clone()] };
+    assert!(g.preview(&m(&fits, &r("0"))).is_ok());
+    for bad in [m(&over, &r("0")), m(&half[0], &half[1]), Move::VerifyDual { dual: vec![over.clone(); 3] }] {
+        let p = blind(&g, bad);
+        assert_eq!(code(&mut g, &p), RefusalCode::FormatViolation);
+    }
+}
+
+/// Regression: preview used to offer proposals that submission then refused.
+#[test]
+fn a_previewed_proposal_is_always_accepted() {
+    for (who, why, expected) in [
+        ("", "", RefusalCode::FormatViolation),
+        ("a b", "", RefusalCode::FormatViolation),
+        ("a", "\u{e9}", RefusalCode::CarrierViolation),
+    ] {
+        let out = application::preview(path(), &[], cut(&["0", "1", "3"]), who, why).unwrap();
+        assert!(out.proposal.is_none());
+        assert_eq!(out.refusal.unwrap().code, expected);
+    }
+}
+
+#[test]
+fn defect_zero_at_the_start_is_already_the_minimum() {
+    let g = Game::new(spec(vec![edge("a", "b", "1")], &["0"]).try_into().unwrap());
+    assert_eq!((g.status(), g.certified_minimum()), (Status::Solved, Some(&r("0"))));
+}
+
+/// Regression: a changed rationale, or a dropped refusal, left every digest in
+/// the replay unchanged.
+#[test]
+fn the_log_digest_covers_the_whole_record() {
+    let g = Game::new(path());
+    let p = honest(&g, cut(&["0", "1", "3"]));
+    let refused = blind(&g, Move::VerifyZero {});
+    let d = |log: &[Proposal]| application::replay(path(), log).unwrap();
+    let base = d(&[refused.clone(), p.clone()]);
+    let reworded = d(&[refused, Proposal { rationale: "other".into(), ..p.clone() }]);
+    let dropped = d(&[p]);
+    assert_eq!(base.events, reworded.events);
+    assert_eq!(base.events, dropped.events);
+    let all = [&base.log_digest, &reworded.log_digest, &dropped.log_digest];
+    assert!(all[0] != all[1] && all[1] != all[2] && all[0] != all[2]);
+}
+
+/// Equal-defect cuts are allowed, so a game can go round forever: nothing here
+/// promises that play ends.
+#[test]
+fn equal_cuts_can_cycle() {
+    let mut g = Game::new(triangle());
+    for i in 0..6 {
+        let p = honest(&g, if i % 2 == 0 { cut(&["0", "1", "2"]) } else { cut(&["0", "0", "0"]) });
+        g.submit(&p).unwrap();
+        assert_eq!(g.defect(), r("3"));
+    }
+}
+
+/// A proposer must be able to choose every move from the prompt alone.
+#[test]
+fn the_prompt_names_events_residuals_and_the_minimum() {
+    let g = Game::new(path());
+    let text = application::prompt(path(), &[honest(&g, cut(&["0", "1", "1"]))]).unwrap().text;
+    for line in ["ev_0001_cut  defect 2", "  [1] 2", "Certified minimum: none", "inflow = outflow"] {
+        assert!(text.contains(line), "{line} missing from\n{text}");
+    }
+    assert!(application::prompt(path(), &[]).unwrap().text.contains("restores the values before it):\n  none\n"));
+}
+
+/// Values worked by hand; every quantity has its own denominator.
+#[test]
+fn fractional_weights_claims_and_duals_are_exact() {
+    let p: Problem = spec(
+        vec![edge("a", "b", "1/2"), edge("b", "c", "1/3"), edge("c", "a", "1/5")],
+        &["1/7", "1/7", "1/7"],
+    )
+    .try_into()
+    .unwrap();
+    assert_eq!(defect(&p, &rs(&["0", "1/2", "1/4"])).unwrap(), r("163/420"));
+    let best = rs(&["0", "1/7", "2/7"]);
+    assert_eq!(check_dual(&p, &best, &rs(&["1/5", "1/5", "1/5"])).unwrap(), r("3/35"));
+    let short = check_dual(&p, &best, &rs(&["1/6", "1/6", "1/6"])).unwrap_err();
+    assert_eq!((short.code, short.detail.as_str()), (RefusalCode::DualityGap, "<z, r> = 1/14 but defect = 3/35"));
+    let leak = check_dual(&p, &best, &rs(&["1/5", "1/6", "1/5"])).unwrap_err();
+    assert_eq!((leak.code, leak.detail.as_str()), (RefusalCode::DualNotCirculation, "divergence 1/30 at vertex b"));
 }

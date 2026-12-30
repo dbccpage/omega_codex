@@ -6,7 +6,8 @@
 //! lived in a constructor that deserialization could skip. Here a `Problem`
 //! cannot exist unless [`Problem::try_from`] accepted it.
 
-use super::exact::Rat;
+use super::exact::{scaled, Rat};
+use num_bigint::BigInt;
 use schemars::JsonSchema;
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeSet;
@@ -15,6 +16,16 @@ pub const PROBLEM_SCHEMA: &str = "sg.problem/v1";
 pub const MAX_VERTICES: usize = 64;
 pub const MAX_EDGES: usize = 256;
 pub const MAX_NAME_CHARS: usize = 64;
+/// Longest weight or claim.
+pub const MAX_INPUT_CHARS: usize = 96;
+/// All weights and claims together. An optimal section, and an optimal dual,
+/// exist whose values are signed sums of distinct claims, or of distinct weights
+/// (incidence matrices are totally unimodular). Their literals are then at most
+/// 2 * 4096 + 101 characters, inside `MAX_RATIONAL_CHARS`, and share a
+/// denominator below 10^4096. So every accepted problem can be finished.
+pub const MAX_INPUT_CHARS_TOTAL: usize = 4096;
+/// Bits in 10^4096, the largest common denominator a finishing move can need.
+pub const MAX_COMMON_DENOMINATOR_BITS: u64 = 13_607;
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize, JsonSchema)]
 #[serde(deny_unknown_fields)]
@@ -44,9 +55,12 @@ pub struct Problem {
     claims: Vec<Rat>,
     /// Vertex indices of each edge, resolved once during validation.
     ends: Vec<(usize, usize)>,
+    /// Weights and claims over one denominator each.
+    pub(super) weights_scaled: (Vec<BigInt>, BigInt),
+    pub(super) claims_scaled: (Vec<BigInt>, BigInt),
 }
 
-fn name_ok(name: &str) -> bool {
+pub(super) fn name_ok(name: &str) -> bool {
     !name.is_empty()
         && name.len() <= MAX_NAME_CHARS
         && name.bytes().all(|b| b.is_ascii_alphanumeric() || b"_-.".contains(&b))
@@ -77,6 +91,12 @@ impl TryFrom<ProblemSpec> for Problem {
         if spec.claims.len() != spec.edges.len() {
             return Err("claims must list one value per edge".into());
         }
+        let lengths = || spec.claims.iter().chain(spec.edges.iter().map(|e| &e.weight)).map(|r| r.to_string().len());
+        if lengths().any(|n| n > MAX_INPUT_CHARS) || lengths().sum::<usize>() > MAX_INPUT_CHARS_TOTAL {
+            return Err(format!(
+                "weights and claims must be at most {MAX_INPUT_CHARS} characters each and {MAX_INPUT_CHARS_TOTAL} together"
+            ));
+        }
         let index = |name: &str| {
             spec.vertices
                 .iter()
@@ -98,7 +118,15 @@ impl TryFrom<ProblemSpec> for Problem {
             }
             ends.push(pair);
         }
-        Ok(Problem { id: spec.problem_id, vertices: spec.vertices, edges: spec.edges, claims: spec.claims, ends })
+        Ok(Problem {
+            weights_scaled: scaled(spec.edges.iter().map(|e| &e.weight.0)),
+            claims_scaled: scaled(spec.claims.iter().map(|c| &c.0)),
+            id: spec.problem_id,
+            vertices: spec.vertices,
+            edges: spec.edges,
+            claims: spec.claims,
+            ends,
+        })
     }
 }
 

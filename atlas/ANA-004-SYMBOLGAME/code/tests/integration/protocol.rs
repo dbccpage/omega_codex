@@ -35,7 +35,7 @@ fn every_command_answers() {
 }
 
 #[test]
-fn inadmissible_requests_are_errors_not_verdicts() {
+fn malformed_requests_are_errors_not_verdicts() {
     let bad: &[&[u8]] = &[
         b"", b"[]", b"{\"command\":\"nope\"}", b"{\"command\":\"capabilities\",\"x\":1}",
         b"{\"command\":\"capabilities\",\"command\":\"schema\"}",
@@ -74,7 +74,7 @@ fn strict_parser_boundaries_and_literals() {
 fn rat_schema_is_a_named_string() {
     let schema = call(json!({"command":"schema"}))["result"].clone();
     assert_eq!(schema["problem"]["definitions"]["Rat"]["type"], "string");
-    assert_eq!(schema["problem"]["definitions"]["Rat"]["maxLength"], 96);
+    assert_eq!(schema["problem"]["definitions"]["Rat"]["maxLength"], 8300);
 }
 
 #[test]

@@ -2,13 +2,15 @@
 //! (`"0"`, `"-3"`, `"3/4"`). JSON numbers are never accepted.
 
 use num_bigint::BigInt;
+use num_integer::Integer;
 use num_rational::BigRational;
 use schemars::JsonSchema;
 use serde::{de::Error as _, Deserialize, Deserializer, Serialize, Serializer};
 use std::str::FromStr;
 
-/// Longest accepted rational literal.
-pub const MAX_RATIONAL_CHARS: usize = 96;
+/// Longest accepted rational literal in a move. Problem literals are bounded
+/// more tightly in `problem.rs`, so that an optimal move always fits here.
+pub const MAX_RATIONAL_CHARS: usize = 8300;
 
 #[derive(Clone, PartialEq, Eq, PartialOrd, Ord, Debug)]
 pub struct Rat(pub BigRational);
@@ -36,6 +38,33 @@ impl Rat {
         }
         Ok(value)
     }
+}
+
+/// Whether the values have a common denominator of at most `max_bits` bits. This
+/// bounds the cost of adding them; without it, values that are each short enough
+/// can still sum to one that is far too long.
+pub fn common_denominator_fits(values: &[Rat], max_bits: u64) -> bool {
+    let mut common = BigInt::from(1);
+    values.iter().all(|v| {
+        extend(&mut common, v.0.denom());
+        common.bits() <= max_bits
+    })
+}
+
+fn extend(common: &mut BigInt, den: &BigInt) {
+    // The remainder is much cheaper than a gcd, and usually zero.
+    if !common.is_multiple_of(den) {
+        *common = common.lcm(den);
+    }
+}
+
+/// Integers `n` and one `d > 0` with `values[i] = n[i] / d`. Sums over integers
+/// need a single reduction at the end instead of one per term.
+pub fn scaled<'a>(values: impl Iterator<Item = &'a BigRational> + Clone) -> (Vec<BigInt>, BigInt) {
+    let mut common = BigInt::from(1);
+    values.clone().for_each(|v| extend(&mut common, v.denom()));
+    let ints = values.map(|v| v.numer() * (&common / v.denom())).collect();
+    (ints, common)
 }
 
 impl std::fmt::Display for Rat {

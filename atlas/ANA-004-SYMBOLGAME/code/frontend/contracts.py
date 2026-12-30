@@ -11,7 +11,7 @@ from typing import Annotated, Any, Literal, Union
 from pydantic import BaseModel, ConfigDict, Field
 
 RATIONAL = r"^(0|-?[1-9][0-9]*(/[1-9][0-9]*)?)$"
-Rat = Annotated[str, Field(pattern=RATIONAL, max_length=96)]
+Rat = Annotated[str, Field(pattern=RATIONAL, max_length=8300)]
 
 
 class Wire(BaseModel):

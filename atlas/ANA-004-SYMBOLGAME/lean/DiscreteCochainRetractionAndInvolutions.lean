@@ -7,11 +7,11 @@ Condensed from ANA-050-PFP/001_pfp_discrete_cochain_retraction_and_toy_involutio
 at omega_codex revision f6bf43bd44436e197fc65d27140421c6140bf361.
 Manuscript v0.1.0 (2026-10-02); historical code baseline
 c819bec432446dd3c9b1edf1583384cfe76c6c71 is earlier than the reviewed repairs.
-This is a reconstruction draft. Checked 2026-12-30 (Lean 4.35.0, Mathlib v4.35.0):
-namespace `Graph` compiles, including `balance_bridge` and `host_check_optimal`, which
-state the check the Rust host in `code/` performs. The sections after `end Graph`
-do not compile yet. `:= by` proofs are
-proposed proof scripts; `Obligation` definitions preserve harder manuscript claims
+Checked 2026-12-30 (Lean 4.35.0, Mathlib v4.35.0): the whole file compiles with no
+`sorry`. `Graph.host_check_optimal` states the check the Rust host in `code/` performs,
+`Graph.certificate_exists` proves every minimum has a certificate, and `Host` models the
+five moves. The numerical regressions use `native_decide`, which trusts the compiler.
+`Obligation` definitions preserve harder manuscript claims
 as explicit work, not axioms. Finite replay receipts are historical evidence only.
 AuthorityEffect: None. No proposal, certificate, hash, or adjudication grants live
 execution authority. No general sign-problem, LP-runtime, or physics claim follows.
@@ -26,6 +26,111 @@ Compression map:
 -/
 
 namespace SymbolGame001
+
+/-! ## 0. Finite rational inequalities -/
+namespace LP
+
+/-- Farkas' lemma over ℚ (Bartl's induction on the number of inequalities). -/
+theorem farkas {W : Type*} [AddCommGroup W] [Module ℚ W] : ∀ (n : ℕ) (A : Fin n → W →ₗ[ℚ] ℚ)
+    (b : W →ₗ[ℚ] ℚ), (∀ x, (∀ i, A i x ≤ 0) → b x ≤ 0) →
+    ∃ u : Fin n → ℚ, (∀ i, 0 ≤ u i) ∧ ∀ x, b x = ∑ i, u i * A i x := by
+  intro n
+  induction n with
+  | zero =>
+    intro A b h
+    refine ⟨fun _ => 0, fun _ => le_rfl, fun x => ?_⟩
+    have h1 := h x (fun i => i.elim0)
+    have h2 := h (-x) (fun i => i.elim0)
+    rw [map_neg] at h2
+    simp; linarith
+  | succ n ih =>
+    intro A b h
+    by_cases hc : ∀ x, (∀ i : Fin n, A i.castSucc x ≤ 0) → b x ≤ 0
+    · obtain ⟨u, hu, hb⟩ := ih (fun i => A i.castSucc) b hc
+      refine ⟨Fin.snoc u 0, fun i => ?_, fun x => ?_⟩
+      · refine Fin.lastCases ?_ (fun j => ?_) i
+        · simp
+        · simpa using hu j
+      · rw [Fin.sum_univ_castSucc]; simpa using hb x
+    · push Not at hc
+      obtain ⟨x0, hx0, hb0⟩ := hc
+      have ha : 0 < A (Fin.last n) x0 := by
+        by_contra hn
+        exact absurd (h x0 (fun i => Fin.lastCases (not_lt.mp hn) (fun j => hx0 j) i)) (not_le.mpr hb0)
+      set k := (A (Fin.last n) x0)⁻¹ with hk
+      have hkpos : 0 < k := inv_pos.mpr ha
+      have hone : k * A (Fin.last n) x0 = 1 := inv_mul_cancel₀ ha.ne'
+      obtain ⟨u, hu, hb⟩ := ih
+        (fun i => A i.castSucc - (k * A i.castSucc x0) • A (Fin.last n))
+        (b - (k * b x0) • A (Fin.last n)) (by
+          intro x hx
+          have hz := h (x - (A (Fin.last n) x * k) • x0) (fun i => by
+            refine Fin.lastCases ?_ (fun j => ?_) i
+            · rw [map_sub, map_smul, smul_eq_mul, mul_assoc, hone, mul_one, sub_self]
+            · have := hx j
+              simp only [LinearMap.sub_apply, LinearMap.smul_apply, smul_eq_mul] at this
+              rw [map_sub, map_smul, smul_eq_mul]; nlinarith)
+          rw [map_sub, map_smul, smul_eq_mul] at hz
+          simp only [LinearMap.sub_apply, LinearMap.smul_apply, smul_eq_mul]; nlinarith)
+      refine ⟨Fin.snoc u (k * b x0 - ∑ i, u i * (k * A i.castSucc x0)), fun i => ?_, fun x => ?_⟩
+      · refine Fin.lastCases ?_ (fun j => ?_) i
+        · simp only [Fin.snoc_last]
+          have h1 : ∑ i, u i * (k * A i.castSucc x0) ≤ 0 :=
+            Finset.sum_nonpos (fun i _ => mul_nonpos_of_nonneg_of_nonpos (hu i)
+              (mul_nonpos_of_nonneg_of_nonpos hkpos.le (hx0 i)))
+          have h2 := mul_pos hkpos hb0
+          linarith
+        · simpa using hu j
+      · have hx := hb x
+        simp only [LinearMap.sub_apply, LinearMap.smul_apply, smul_eq_mul, mul_sub,
+          Finset.sum_sub_distrib] at hx
+        rw [Fin.sum_univ_castSucc]
+        simp only [Fin.snoc_castSucc, Fin.snoc_last, sub_mul, Finset.sum_mul]
+        have e : ∑ i, u i * (k * A i.castSucc x0 * A (Fin.last n) x)
+            = ∑ i, u i * (k * A i.castSucc x0) * A (Fin.last n) x :=
+          Finset.sum_congr rfl (fun i _ => by ring)
+        rw [e] at hx
+        linarith
+
+/-- A finite system of rational inequalities either has a solution or has
+nonnegative multipliers that contradict it. -/
+theorem solvable_or_refuted {W ι : Type*} [AddCommGroup W] [Module ℚ W] [Fintype ι]
+    (A : ι → W →ₗ[ℚ] ℚ) (β : ι → ℚ) :
+    (∃ x, ∀ i, A i x ≤ β i) ∨
+    ∃ u : ι → ℚ, (∀ i, 0 ≤ u i) ∧ (∀ x, ∑ i, u i * A i x = 0) ∧ ∑ i, u i * β i < 0 := by
+  classical
+  by_cases hs : ∃ x, ∀ i, A i x ≤ β i
+  · exact Or.inl hs
+  right
+  push Not at hs
+  let e := Fintype.equivFin ι
+  let F : Fin (Fintype.card ι + 1) → (W × ℚ) →ₗ[ℚ] ℚ :=
+    Fin.snoc (fun i => (A (e.symm i)).comp (LinearMap.fst ℚ W ℚ) - β (e.symm i) • LinearMap.snd ℚ W ℚ)
+      (-(LinearMap.snd ℚ W ℚ))
+  obtain ⟨u, hu, hb⟩ := farkas _ F (LinearMap.snd ℚ W ℚ) (by
+    rintro ⟨x, t⟩ hx
+    by_contra ht
+    have ht : 0 < t := not_le.mp ht
+    obtain ⟨i, hi⟩ := hs (t⁻¹ • x)
+    have := hx (Fin.castSucc (e i))
+    simp [F] at this
+    rw [map_smul, smul_eq_mul] at hi
+    have h3 : t * (t⁻¹ * A i x) ≤ t * β i := by rw [← mul_assoc, mul_inv_cancel₀ ht.ne', one_mul]; linarith
+    exact absurd (le_of_mul_le_mul_left h3 ht) (not_le.mpr hi))
+  have key : ∀ x t, t = (∑ i, u (Fin.castSucc (e i)) * (A i x - β i * t)) - u (Fin.last _) * t := by
+    intro x t
+    have h := hb (x, t)
+    rw [Fin.sum_univ_castSucc, ← e.sum_comp] at h
+    simp [F] at h
+    linarith
+  refine ⟨fun i => u (Fin.castSucc (e i)), fun i => hu _, fun x => ?_, ?_⟩
+  · have := key x 0; simp at this; exact this.symm
+  · have := key 0 1
+    simp at this
+    have h0 := hu (Fin.last _)
+    linarith
+
+end LP
 
 /-! ## 1. Exact graph repair: the mathematical kernel (PFP001-01 through 06)
 All carriers and weights are supplied terms. `C² = 0` in this graph-only model;
@@ -209,12 +314,176 @@ theorem Certificate.optimal {g : Terms V E} {c : C1 E} (cert : Certificate g c) 
     Phi g c (dot c cert.dual) :=
   ⟨⟨cert.primal, cert.gap_zero⟩, fun s => weak_duality g c cert.dual s cert.feasible⟩
 
-/-- PFP001-03, general LP existence and strong duality, not yet mechanized here.
+/-- PFP001-03, general LP existence and strong duality; proved below as `certificate_exists`.
+The historical proof outline was:
 Fix one vertex per connected component; split free potential and residual variables,
 Bs+r⁺-r⁻=c, r⁺,r⁻≥0, minimize w·(r⁺+r⁻). Rational feasible bounded LP
 has a rational optimum. Dual optimum satisfies balance/capacity; on every nonzero
 residual the maximizing y_e equals w_e sign(r_e). Strict capacity slack forces zero residual. -/
 def RationalLPObligation (g : Terms V E) : Prop := ∀ c : C1 E, Nonempty (Certificate g c)
+
+/-- Strong duality for this problem: every claim vector has optimal vertex values
+together with a dual certificate the host accepts. Primal and dual are found at
+once, as a solution of one finite system of rational inequalities; Farkas
+multipliers against that system would contradict weak duality. -/
+theorem certificate_exists (g : Terms V E) : RationalLPObligation g := by
+  classical
+  intro c
+  let up : E → (C0 V × C1 E × C1 E) →ₗ[ℚ] ℚ := fun e =>
+    { toFun := fun ξ => -(B g ξ.1 e) - ξ.2.1 e
+      map_add' := by intro a b; simp [B]; ring
+      map_smul' := by intro a b; simp [B]; ring }
+  let dn : E → (C0 V × C1 E × C1 E) →ₗ[ℚ] ℚ := fun e =>
+    { toFun := fun ξ => B g ξ.1 e - ξ.2.1 e
+      map_add' := by intro a b; simp [B]; ring
+      map_smul' := by intro a b; simp [B]; ring }
+  let yv : E → (C0 V × C1 E × C1 E) →ₗ[ℚ] ℚ := fun e =>
+    { toFun := fun ξ => ξ.2.2 e
+      map_add' := by intro a b; simp
+      map_smul' := by intro a b; simp }
+  let bal : V → (C0 V × C1 E × C1 E) →ₗ[ℚ] ℚ := fun v =>
+    { toFun := fun ξ => balance g ξ.2.2 v
+      map_add' := by
+        intro a b
+        simp only [balance, Prod.snd_add, Pi.add_apply]
+        rw [← Finset.sum_sub_distrib, ← Finset.sum_sub_distrib, ← Finset.sum_sub_distrib,
+          ← Finset.sum_add_distrib]
+        exact Finset.sum_congr rfl (fun e _ => by split_ifs <;> ring)
+      map_smul' := by
+        intro a b
+        simp only [balance, Prod.smul_snd, Pi.smul_apply, smul_eq_mul, RingHom.id_apply]
+        rw [← Finset.sum_sub_distrib, ← Finset.sum_sub_distrib, Finset.mul_sum]
+        exact Finset.sum_congr rfl (fun e _ => by split_ifs <;> ring) }
+  let gap : (C0 V × C1 E × C1 E) →ₗ[ℚ] ℚ :=
+    { toFun := fun ξ => ∑ e, (g.weight e * ξ.2.1 e - c e * ξ.2.2 e)
+      map_add' := by
+        intro a b
+        rw [← Finset.sum_add_distrib]
+        exact Finset.sum_congr rfl (fun e _ => by simp; ring)
+      map_smul' := by
+        intro a b
+        simp only [RingHom.id_apply, smul_eq_mul, Finset.mul_sum]
+        exact Finset.sum_congr rfl (fun e _ => by simp; ring) }
+  let A : (E ⊕ E) ⊕ (E ⊕ E) ⊕ (V ⊕ V) ⊕ Unit → (C0 V × C1 E × C1 E) →ₗ[ℚ] ℚ :=
+    Sum.elim (Sum.elim up dn) (Sum.elim (Sum.elim yv (fun e => -yv e))
+      (Sum.elim (Sum.elim bal (fun v => -bal v)) (fun _ => gap)))
+  let β : (E ⊕ E) ⊕ (E ⊕ E) ⊕ (V ⊕ V) ⊕ Unit → ℚ :=
+    Sum.elim (Sum.elim (fun e => -c e) c) (Sum.elim (Sum.elim g.weight g.weight)
+      (Sum.elim (Sum.elim (fun _ => 0) (fun _ => 0)) (fun _ => 0)))
+  rcases LP.solvable_or_refuted A β with ⟨⟨x, s, y⟩, h⟩ | ⟨u, hu, hzero, hneg⟩
+  · have h1 : ∀ e, -(B g x e) - s e ≤ -c e := fun e => h (.inl (.inl e))
+    have h2 : ∀ e, B g x e - s e ≤ c e := fun e => h (.inl (.inr e))
+    have h3 : ∀ e, y e ≤ g.weight e := fun e => h (.inr (.inl (.inl e)))
+    have h4 : ∀ e, -y e ≤ g.weight e := fun e => h (.inr (.inl (.inr e)))
+    have h5 : ∀ v, balance g y v ≤ 0 := fun v => h (.inr (.inr (.inl (.inl v))))
+    have h6 : ∀ v, -balance g y v ≤ 0 := fun v => h (.inr (.inr (.inl (.inr v))))
+    have h7 : ∑ e, (g.weight e * s e - c e * y e) ≤ 0 := h (.inr (.inr (.inr ())))
+    have hy : DualFeasible g y :=
+      ⟨(balance_bridge g y).2 (fun v => le_antisymm (h5 v) (by linarith [h6 v])),
+        fun e => abs_le.mpr ⟨by linarith [h4 e], h3 e⟩⟩
+    refine ⟨⟨x, y, hy, le_antisymm ?_ (weak_duality g c y x hy)⟩⟩
+    have hs : D g c x ≤ ∑ e, g.weight e * s e := by
+      unfold D weightedL1
+      refine Finset.sum_le_sum (fun e _ => mul_le_mul_of_nonneg_left ?_ (g.weight_pos e).le)
+      unfold residual
+      exact abs_le.mpr ⟨by linarith [h2 e], by linarith [h1 e]⟩
+    rw [Finset.sum_sub_distrib] at h7
+    unfold dot; linarith
+  · exfalso
+    let l1 : E → ℚ := fun e => u (.inl (.inl e))
+    let l2 : E → ℚ := fun e => u (.inl (.inr e))
+    let m1 : E → ℚ := fun e => u (.inr (.inl (.inl e)))
+    let m2 : E → ℚ := fun e => u (.inr (.inl (.inr e)))
+    let p1 : V → ℚ := fun v => u (.inr (.inr (.inl (.inl v))))
+    let p2 : V → ℚ := fun v => u (.inr (.inr (.inl (.inr v))))
+    let τ : ℚ := u (.inr (.inr (.inr ())))
+    have hτ : 0 ≤ τ := hu _
+    have hz : ∀ (x : C0 V) (s y : C1 E), (∑ e, l1 e * (-(B g x e) - s e) + ∑ e, l2 e * (B g x e - s e))
+        + ((∑ e, m1 e * y e + ∑ e, m2 e * -y e)
+        + ((∑ v, p1 v * balance g y v + ∑ v, p2 v * -balance g y v)
+        + τ * ∑ e, (g.weight e * s e - c e * y e))) = 0 := by
+      intro x s y
+      have h := hzero (x, s, y)
+      simpa [Fintype.sum_sum_type, A, up, dn, yv, bal, gap, l1, l2, m1, m2, p1, p2, τ] using h
+    have hb : (∑ e, l1 e * -c e + ∑ e, l2 e * c e)
+        + (∑ e, m1 e * g.weight e + ∑ e, m2 e * g.weight e) < 0 := by
+      simpa [Fintype.sum_sum_type, β, l1, l2, m1, m2] using hneg
+    let z : C1 E := fun e => l1 e - l2 e
+    let p : C0 V := fun v => p1 v - p2 v
+    have hzbal : Balanced g z := by
+      intro x
+      have h := hz x 0 0
+      simp [balance] at h
+      unfold dot
+      have e1 : ∑ e, B g x e * z e = -(-∑ e, l1 e * B g x e + ∑ e, l2 e * B g x e) := by
+        rw [← Finset.sum_neg_distrib, ← Finset.sum_add_distrib, ← Finset.sum_neg_distrib]
+        exact Finset.sum_congr rfl (fun e _ => by simp only [z]; ring)
+      rw [e1, h, neg_zero]
+    have hcap : ∀ e, l1 e + l2 e = τ * g.weight e := by
+      intro e
+      have h := hz 0 (Pi.single e 1) 0
+      simp [balance, B, Pi.single_apply] at h
+      linarith
+    have hm : ∀ e, m1 e - m2 e = τ * c e - B g p e := by
+      intro e
+      have h := hz 0 0 (Pi.single e 1)
+      have hp : ∑ v, p1 v * balance g (Pi.single e 1) v + ∑ v, p2 v * -balance g (Pi.single e 1) v
+          = B g p e := by
+        have := dot_B_eq_sum_balance g (Pi.single e 1) p
+        simp only [dot, Pi.single_apply, mul_ite, mul_one, mul_zero, Finset.sum_ite_eq',
+          Finset.mem_univ, if_true] at this
+        rw [this, ← Finset.sum_add_distrib]
+        exact Finset.sum_congr rfl (fun v _ => by simp only [p]; ring)
+      rw [hp] at h
+      simp [B, Pi.single_apply] at h
+      simp only [B]
+      linarith
+    have hl1 : ∀ e, 0 ≤ l1 e := fun e => hu _
+    have hl2 : ∀ e, 0 ≤ l2 e := fun e => hu _
+    have hm1 : ∀ e, 0 ≤ m1 e := fun e => hu _
+    have hm2 : ∀ e, 0 ≤ m2 e := fun e => hu _
+    have hzcap : ∀ e, |z e| ≤ τ * g.weight e := fun e =>
+      abs_le.mpr ⟨by simp only [z]; linarith [hcap e, hl1 e], by simp only [z]; linarith [hcap e, hl2 e]⟩
+    let M : ℚ := ∑ e, (m1 e + m2 e) * g.weight e
+    have hM : 0 ≤ M := Finset.sum_nonneg (fun e _ =>
+      mul_nonneg (add_nonneg (hm1 e) (hm2 e)) (g.weight_pos e).le)
+    have hlt : M < dot c z := by
+      have e1 : dot c z = -(∑ e, l1 e * -c e + ∑ e, l2 e * c e) := by
+        unfold dot
+        rw [← Finset.sum_add_distrib, ← Finset.sum_neg_distrib]
+        exact Finset.sum_congr rfl (fun e _ => by simp only [z]; ring)
+      have e2 : M = ∑ e, m1 e * g.weight e + ∑ e, m2 e * g.weight e := by
+        rw [← Finset.sum_add_distrib]
+        exact Finset.sum_congr rfl (fun e _ => by ring)
+      rw [e1, e2]; linarith
+    have hle : τ * dot c z ≤ τ * M := by
+      have e1 : τ * dot c z = ∑ e, (m1 e - m2 e) * z e := by
+        have hb0 := hzbal p
+        unfold dot at hb0 ⊢
+        rw [Finset.mul_sum, ← sub_zero (∑ e, τ * (c e * z e)), ← hb0, ← Finset.sum_sub_distrib]
+        exact Finset.sum_congr rfl (fun e _ => by rw [hm e]; ring)
+      rw [e1, Finset.mul_sum]
+      refine Finset.sum_le_sum (fun e _ => ?_)
+      calc (m1 e - m2 e) * z e ≤ |(m1 e - m2 e) * z e| := le_abs_self _
+        _ = |m1 e - m2 e| * |z e| := abs_mul _ _
+        _ ≤ (m1 e + m2 e) * (τ * g.weight e) :=
+            mul_le_mul (abs_le.mpr ⟨by linarith [hm1 e], by linarith [hm2 e]⟩) (hzcap e)
+              (abs_nonneg _) (add_nonneg (hm1 e) (hm2 e))
+        _ = τ * ((m1 e + m2 e) * g.weight e) := by ring
+    rcases hτ.eq_or_lt with h0 | hpos
+    · have : dot c z = 0 := by
+        unfold dot
+        refine Finset.sum_eq_zero (fun e _ => ?_)
+        have := hzcap e
+        rw [← h0, zero_mul] at this
+        rw [abs_nonpos_iff.mp this, mul_zero]
+      linarith
+    · exact absurd (le_of_mul_le_mul_left hle hpos) (not_le.mpr hlt)
+
+/-- The minimum exists in ℚ and is unique. -/
+theorem phi_exists_unique (g : Terms V E) (c : C1 E) : ∃! q, Phi g c q := by
+  obtain ⟨cert⟩ := certificate_exists g c
+  exact ⟨_, cert.optimal, fun _ h => phi_unique g c h cert.optimal⟩
 
 noncomputable def Support (r : C1 E) : Finset E := by
   classical exact Finset.univ.filter (fun e => r e ≠ 0)
@@ -241,6 +510,37 @@ Failure of the sufficient condition is not a nonuniqueness certificate. -/
 def NSPUniquenessObligation [DecidableEq E] (g : Terms V E) (c : C1 E) (s : C0 V) : Prop :=
   WeightedNSP g (Support (residual g c s)) →
   ∀ t, residual g c t ≠ residual g c s → D g c s < D g c t
+
+theorem nsp_unique [DecidableEq E] (g : Terms V E) (c : C1 E) (s : C0 V) :
+    NSPUniquenessObligation g c s := by
+  classical
+  intro hnsp t hne
+  have hdiff : ∀ e, residual g c t e = residual g c s e + B g (s - t) e := by
+    intro e; simp [residual, B, Pi.sub_apply]; ring
+  have hB : B g (s - t) ≠ 0 := fun h0 => hne (by funext e; rw [hdiff e, h0]; simp)
+  have hlt := hnsp (s - t) hB
+  set S := Support (residual g c s) with hS
+  unfold OnSupportCost at hlt
+  unfold D weightedL1
+  rw [← Finset.sum_sdiff (Finset.subset_univ S), ← Finset.sum_sdiff (Finset.subset_univ S)]
+  have hout : ∀ e ∈ Finset.univ \ S, residual g c s e = 0 := by
+    intro e he
+    by_contra h
+    exact (Finset.mem_sdiff.mp he).2 (by simp [hS, Support, h])
+  have h1 : ∑ e ∈ Finset.univ \ S, g.weight e * |residual g c s e| = 0 :=
+    Finset.sum_eq_zero (fun e he => by rw [hout e he]; simp)
+  have h2 : ∑ e ∈ Finset.univ \ S, g.weight e * |residual g c t e|
+      = ∑ e ∈ Finset.univ \ S, g.weight e * |B g (s - t) e| :=
+    Finset.sum_congr rfl (fun e he => by rw [hdiff e, hout e he, zero_add])
+  have h3 : ∑ e ∈ S, g.weight e * |residual g c s e| - ∑ e ∈ S, g.weight e * |B g (s - t) e|
+      ≤ ∑ e ∈ S, g.weight e * |residual g c t e| := by
+    rw [← Finset.sum_sub_distrib]
+    refine Finset.sum_le_sum (fun e _ => ?_)
+    rw [← mul_sub, hdiff e]
+    refine mul_le_mul_of_nonneg_left ?_ (g.weight_pos e).le
+    have := abs_sub_abs_le_abs_sub (residual g c s e) (-(B g (s - t) e))
+    rwa [abs_neg, sub_neg_eq_add] at this
+  rw [h1, h2]; linarith
 
 /-! ## 2. Cycle formula and precise regression examples (PFP001-04, 05, 06) -/
 def cycleSrc (n : ℕ) (e : Fin n) := e
@@ -336,6 +636,153 @@ end Regressions
 
 end Graph
 
+/-! ## 2b. The five moves as a transition system
+A model of the Rust host in `code/src/domain/game.rs`, over ℚ. `none` is a
+refusal. It omits digests, proposer names and size limits. The Rust code is
+tested against the same definitions, not proved to refine this model. -/
+namespace Host
+open Graph
+universe u v
+
+variable {V : Type u} {E : Type v} [Fintype V] [Fintype E]
+
+inductive Move (V : Type u) (E : Type v) where
+  | cut (x : V → ℚ) | verifyZero | verifyDual (y : E → ℚ) | retract (event : ℕ) | assert (e : E) (claim : ℚ)
+
+structure State (V : Type u) where
+  values : V → ℚ
+  /-- The vertex values before each event, oldest first. -/
+  past : List (V → ℚ)
+  minimum : Option ℚ
+
+open Classical in
+/-- Record an event that leads to `x`. Defect zero is always the minimum. -/
+noncomputable def record (g : Terms V E) (c : C1 E) (s : State V) (x : V → ℚ) (m : Option ℚ) : State V :=
+  ⟨x, s.past ++ [s.values], if D g c x = 0 then some 0 else m⟩
+
+open Classical in
+noncomputable def step (g : Terms V E) (c : C1 E) (s : State V) : Move V E → Option (State V)
+  | .cut x => if x ≠ s.values ∧ D g c x ≤ D g c s.values then some (record g c s x s.minimum) else none
+  | .verifyZero => if D g c s.values = 0 then some (record g c s s.values s.minimum) else none
+  | .verifyDual y =>
+      if (∀ v, balance g y v = 0) ∧ (∀ e, |y e| ≤ g.weight e) ∧
+          dot (residual g c s.values) y = D g c s.values
+      then some (record g c s s.values (some (D g c s.values))) else none
+  | .retract i => (s.past[i]?).map fun x => record g c s x s.minimum
+  | .assert _ _ => none
+
+/-- A refused move leaves the state as it was. -/
+noncomputable def next (g : Terms V E) (c : C1 E) (s : State V) (m : Move V E) : State V :=
+  (step g c s m).getD s
+
+open Classical in
+noncomputable def genesis (g : Terms V E) (c : C1 E) : State V :=
+  ⟨0, [], if D g c 0 = 0 then some 0 else none⟩
+
+noncomputable def run (g : Terms V E) (c : C1 E) (ms : List (Move V E)) : State V :=
+  ms.foldl (next g c) (genesis g c)
+
+def Sound (g : Terms V E) (c : C1 E) (s : State V) : Prop := ∀ q, s.minimum = some q → Phi g c q
+
+theorem assert_refused (g : Terms V E) (c : C1 E) (s : State V) (e : E) (q : ℚ) :
+    step g c s (.assert e q) = none := rfl
+
+theorem cut_not_worse (g : Terms V E) (c : C1 E) (s t : State V) (x : V → ℚ)
+    (h : step g c s (.cut x) = some t) : D g c t.values ≤ D g c s.values := by
+  simp only [step] at h
+  split_ifs at h with hx
+  cases h; exact hx.2
+
+/-- Every accepted move, retraction included, only appends to the history. -/
+theorem history_kept (g : Terms V E) (c : C1 E) (s t : State V) (m : Move V E)
+    (h : step g c s m = some t) : t.past = s.past ++ [s.values] := by
+  cases m <;> simp only [step] at h
+  case cut => split_ifs at h; cases h; rfl
+  case verifyZero => split_ifs at h; cases h; rfl
+  case verifyDual => split_ifs at h; cases h; rfl
+  case retract => obtain ⟨x, -, hx⟩ := Option.map_eq_some_iff.mp h; rw [← hx]; rfl
+  case assert => cases h
+
+theorem record_sound (g : Terms V E) (c : C1 E) (s : State V) (x : V → ℚ) (m : Option ℚ)
+    (h : ∀ q, m = some q → Phi g c q) : Sound g c (record g c s x m) := by
+  intro q hq
+  simp only [record] at hq
+  split_ifs at hq with hx
+  · cases hq; exact ⟨⟨x, hx⟩, cost_nonneg g c⟩
+  · exact h q hq
+
+open Classical in
+theorem next_sound (g : Terms V E) (c : C1 E) (s : State V) (m : Move V E) (hs : Sound g c s) :
+    Sound g c (next g c s m) := by
+  unfold next
+  cases m <;> simp only [step]
+  case cut => split_ifs; exacts [record_sound g c s _ _ hs, hs]
+  case verifyZero => split_ifs; exacts [record_sound g c s _ _ hs, hs]
+  case verifyDual y =>
+    split_ifs with h
+    · exact record_sound g c s _ _ (fun q hq => by
+        cases hq; exact host_check_optimal g c y s.values h.1 h.2.1 h.2.2)
+    · exact hs
+  case retract i =>
+    cases s.past[i]? with
+    | none => exact hs
+    | some x => exact record_sound g c s x _ hs
+  case assert => exact hs
+
+/-- After any moves whatever, accepted or refused, a recorded minimum is the
+true minimum of the problem. -/
+theorem run_sound (g : Terms V E) (c : C1 E) (ms : List (Move V E)) : Sound g c (run g c ms) := by
+  unfold run
+  have base : Sound g c (genesis g c) := by
+    intro q hq
+    simp only [genesis] at hq
+    split_ifs at hq with h
+    cases hq; exact ⟨⟨0, h⟩, cost_nonneg g c⟩
+  generalize genesis g c = s at base
+  induction ms generalizing s with
+  | nil => exact base
+  | cons m ms ih => exact ih _ (next_sound g c s m base)
+
+open Classical in
+/-- Every problem is decided by at most two accepted moves: a cut to an optimum
+and its certificate. This is existence only; it does not say how to find them. -/
+theorem two_moves_decide (g : Terms V E) (c : C1 E) :
+    ∃ x y q, (run g c [.cut x, .verifyDual y]).minimum = some q ∧
+      D g c (run g c [.cut x, .verifyDual y]).values = q ∧ Phi g c q := by
+  obtain ⟨cert⟩ := certificate_exists g c
+  have hopt := cert.optimal
+  have hval : (next g c (genesis g c) (.cut cert.primal)).values = cert.primal := by
+    simp only [next, step]
+    split_ifs with h
+    · rfl
+    · have h2 : D g c cert.primal ≤ D g c (genesis g c).values := by
+        rw [cert.gap_zero]; exact hopt.2 _
+      by_contra hne
+      exact h ⟨fun he => hne (by simpa using he.symm), h2⟩
+  have hs : ∀ s : State V, s.values = cert.primal →
+      (next g c s (.verifyDual cert.dual)).minimum = some (D g c cert.primal) ∧
+      (next g c s (.verifyDual cert.dual)).values = cert.primal := by
+    intro s hv
+    have hcheck : (∀ v, balance g cert.dual v = 0) ∧ (∀ e, |cert.dual e| ≤ g.weight e) ∧
+        dot (residual g c s.values) cert.dual = D g c s.values :=
+      ⟨(balance_bridge g cert.dual).1 cert.feasible.1, cert.feasible.2, by
+        rw [hv, dual_residual_identity g c cert.primal cert.dual cert.feasible.1, cert.gap_zero]⟩
+    have hstep : next g c s (.verifyDual cert.dual) =
+        record g c s s.values (some (D g c s.values)) := by
+      unfold next
+      rw [show step g c s (.verifyDual cert.dual) = some _ from ite_eq_left hcheck, Option.getD_some]
+    rw [hstep]
+    refine ⟨?_, hv⟩
+    simp only [record, hv]
+    split_ifs with h0
+    · rw [h0]
+    · rfl
+  obtain ⟨h1, h2⟩ := hs _ hval
+  refine ⟨cert.primal, cert.dual, D g c cert.primal, h1, ?_, by rw [cert.gap_zero]; exact hopt⟩
+  exact congrArg (D g c) h2
+
+end Host
+
 /-! ## 3. Proposal versus certificate, retraction, and boundary custody (PFP001-07–09) -/
 inductive AuthorityEffect where | none deriving DecidableEq, Repr
 structure PacketEnvelope where
@@ -352,7 +799,7 @@ inductive Move where | invalid | assert | cut | verify | retract | liftRequest d
 inductive Verdict where | asserted | descent | exact | hold | refusal | fail | unfinished deriving DecidableEq, Repr
 structure State (V E : Type) where
   claims : E → ℚ
-  section : V → ℚ
+  «section» : V → ℚ
   -- Presence is explicit: a default zero is not a declared report.
   declared : E → Bool
 structure Receipt (V E : Type) where
@@ -371,29 +818,29 @@ structure Receipt (V E : Type) where
 variable {V E : Type} [Fintype V] [Fintype E]
 def Complete (a : State V E) : Prop := ∀ e, a.declared e = true
 def CutTerms (g : Terms V E) (a b : State V E) : Prop :=
-  b.claims = a.claims ∧ b.declared = a.declared ∧ D g a.claims b.section < D g a.claims a.section
+  b.claims = a.claims ∧ b.declared = a.declared ∧ D g a.claims b.«section» < D g a.claims a.«section»
 def RefusalTerms (a b : State V E) : Prop := b = a
-def VerifyExact (g : Terms V E) (a : State V E) : Prop := Complete a ∧ D g a.claims a.section = 0
+def VerifyExact (g : Terms V E) (a : State V E) : Prop := Complete a ∧ D g a.claims a.«section» = 0
 def VerifyHold (g : Terms V E) (a : State V E) : Prop :=
-  Complete a ∧ 0 < D g a.claims a.section ∧ Phi g a.claims (D g a.claims a.section)
+  Complete a ∧ 0 < D g a.claims a.«section» ∧ Phi g a.claims (D g a.claims a.«section»)
 def AssertTerms (a b : State V E) (e : E) (c : ℚ) : Prop :=
-  b.section = a.section ∧ b.claims e = c ∧ b.declared e = true ∧
+  b.«section» = a.«section» ∧ b.claims e = c ∧ b.declared e = true ∧
   ∀ f, f ≠ e → b.claims f = a.claims f ∧ b.declared f = a.declared f
 def RetractTerms (history : List (State V E)) (target : Nat) (b : State V E) : Prop := history[target]? = some b
 def LiftRequestTerms (a b : State V E) : Prop := b = a
 
 theorem cut_strict_descent (g : Terms V E) (a b : State V E) (h : CutTerms g a b) :
-    D g b.claims b.section < D g a.claims a.section := by rw [h.1]; exact h.2.2
+    D g b.claims b.«section» < D g a.claims a.«section» := by rw [h.1]; exact h.2.2
 theorem cut_preserves_minimum (g : Terms V E) (a b : State V E) (q : ℚ) (h : CutTerms g a b) :
     Phi g a.claims q ↔ Phi g b.claims q := by rw [h.1]
 theorem refusal_preserves_state (a b : State V E) (h : RefusalTerms a b) : a = b := h.symm
 theorem exact_not_positive_hold (g : Terms V E) (a : State V E) (hx : VerifyExact g a) : ¬ VerifyHold g a := by
-  intro h; rw [hx.2] at h; exact (lt_irrefl 0) h.2.1
+  intro h; have hpos := h.2.1; rw [hx.2] at hpos; exact lt_irrefl 0 hpos
 
 /-- Populated transcript semantics; an append-only receipt log does not establish
 that the external runtime actually enforces these transition terms. -/
 def ReceiptTerms (g : Terms V E) (r : Receipt V E) : Prop :=
-  Phi g r.after.claims r.phi1 ∧ r.defect = D g r.after.claims r.after.section ∧
+  Phi g r.after.claims r.phi1 ∧ r.defect = D g r.after.claims r.after.«section» ∧
   (r.admitted = false → RefusalTerms r.before r.after) ∧
   (r.admitted = true → r.requested = .cut → CutTerms g r.before r.after) ∧
   (r.requested = .verify → r.admitted = true → (VerifyExact g r.after ∨ VerifyHold g r.after))
@@ -421,7 +868,13 @@ structure FuelState where
 def tick (s : FuelState) : Option FuelState :=
   if s.remaining = 0 then none else some ⟨s.remaining-1, s.attempts+1⟩
 theorem tick_decreases (s t : FuelState) (h : tick s = some t) : t.remaining < s.remaining := by
-  unfold tick at h; split at h <;> simp_all <;> omega
+  unfold tick at h
+  split at h
+  · simp at h
+  · have ht := Option.some.inj h
+    subst ht
+    show s.remaining - 1 < s.remaining
+    omega
 
 end Governor
 
@@ -504,13 +957,13 @@ number of edges gives -1. Explicit graph bonds, distinct cycle vertices, odd len
 ≥3, closure edges required. This does not obstruct all determinant representations. -/
 def OddCycleTerms {V : Type} [DecidableEq V] (bond : V → V → Prop) (cycle : List V) : Prop :=
   3 ≤ cycle.length ∧ cycle.length % 2 = 1 ∧ cycle.Nodup ∧
-  ∀ i : Fin cycle.length, bond (cycle.get i) (cycle.get ⟨(i.val+1)%cycle.length, Nat.mod_lt _ (Nat.pos_of_ne_zero (by omega))⟩)
+  ∀ i : Fin cycle.length, bond (cycle.get i) (cycle.get ⟨(i.val+1)%cycle.length, Nat.mod_lt _ (Nat.zero_lt_of_lt i.isLt)⟩)
 
 def OddCycleGaugeObligation {V : Type} [DecidableEq V] (bond : V → V → Prop) : Prop :=
   ∀ (cycle : List V), OddCycleTerms bond cycle → ∀ (η : V → GaugeSign),
     ¬ (∀ i : Fin cycle.length,
         edgeGaugeProduct (η (cycle.get i))
-          (η (cycle.get ⟨(i.val+1)%cycle.length, Nat.mod_lt _ (Nat.pos_of_ne_zero (by omega))⟩)) = -1)
+          (η (cycle.get ⟨(i.val+1)%cycle.length, Nat.mod_lt _ (Nat.zero_lt_of_lt i.isLt)⟩)) = -1)
 
 namespace SignGate
 inductive Representation where | worldlineHopping | determinant | continuousHS | determinantalContinuousHS | finiteSigned deriving DecidableEq, Repr
@@ -548,6 +1001,12 @@ theorem paired_values_cancel {α : Type} [Fintype α] [DecidableEq α] {w : α �
   · linarith
 def PairSumObligation {α : Type} [Fintype α] [DecidableEq α] {w : α → ℚ} (p : FinitePairing w) : Prop :=
   (∑ a ∈ p.paired, w a) = 0 ∧ (∑ a, w a) = ∑ a ∈ Finset.univ \ p.paired, w a
+theorem pair_sum {α : Type} [Fintype α] [DecidableEq α] {w : α → ℚ} (p : FinitePairing w) :
+    PairSumObligation p := by
+  have h : ∑ a ∈ p.paired, w a = 0 :=
+    Finset.sum_involution (fun a _ => p.xi a) (fun a ha => paired_values_cancel p a ha)
+      (fun a ha _ => p.fixedPointFree a ha) (fun a ha => p.closed a ha) (fun a ha => p.involutive a ha)
+  exact ⟨h, by rw [← Finset.sum_sdiff (Finset.subset_univ p.paired), h, add_zero]⟩
 theorem pairing_nonnegative_total {α : Type} [Fintype α] [DecidableEq α] {w : α → ℚ}
     (p : FinitePairing w) (h : PairSumObligation p) : 0 ≤ ∑ a, w a := by
   rw [h.2]
@@ -612,12 +1071,24 @@ inductive TheoryStatus where | established | proposed | experimental deriving De
 inductive ContractStatus where | draft | active | deprecated deriving DecidableEq
 inductive VerificationStatus where | absent | executable | machineChecked deriving DecidableEq
 structure NormalFormContract where
-  id : String; version : String
-  theory : TheoryStatus; contract : ContractStatus; verification : VerificationStatus
-  anomaly : String; invariant : String; protectedSkeleton : List String; erased : List String
-  requiredInputs : List String; proofObligations : List String; failures : List String; nonclaims : List String
-  certificateRequired : Bool; obstructionClassRequired : Bool; verifierRequired : Bool
-  lossLedgerTrigger : Option String; authority : AuthorityEffect
+  id : String
+  version : String
+  theory : TheoryStatus
+  contract : ContractStatus
+  verification : VerificationStatus
+  anomaly : String
+  invariant : String
+  protectedSkeleton : List String
+  erased : List String
+  requiredInputs : List String
+  proofObligations : List String
+  failures : List String
+  nonclaims : List String
+  certificateRequired : Bool
+  obstructionClassRequired : Bool
+  verifierRequired : Bool
+  lossLedgerTrigger : Option String
+  authority : AuthorityEffect
 def bqnfContract : NormalFormContract := {
   id := "nf.physics.bqnf_fsign", version := "v1.3", theory := .experimental,
   contract := .active, verification := .executable, anomaly := "AM-FSP-2",
@@ -753,9 +1224,9 @@ theorem historical_confusion_matrix : count r7 true .challenge = 6 ∧ count r7 
     count r7 false .concur = 2 ∧ count r7 true .concur = 0 := by decide
 def ratio (n d : Nat) : Option ℚ := if d = 0 then none else some ((n : ℚ) / d)
 def precision (rows : List HistoricalTrial) : Option ℚ := ratio (count rows true .challenge) (count rows true .challenge + count rows false .challenge)
-def recall (rows : List HistoricalTrial) : Option ℚ := ratio (count rows true .challenge) (count rows true .challenge + count rows true .concur)
+def «recall» (rows : List HistoricalTrial) : Option ℚ := ratio (count rows true .challenge) (count rows true .challenge + count rows true .concur)
 def accuracy (rows : List HistoricalTrial) : Option ℚ := ratio (count rows true .challenge + count rows false .concur) rows.length
-theorem historical_ratios : precision r7 = some (3/4) ∧ recall r7 = some 1 ∧ accuracy r7 = some (4/5) := by native_decide
+theorem historical_ratios : precision r7 = some (3/4) ∧ «recall» r7 = some 1 ∧ accuracy r7 = some (4/5) := by native_decide
 
 /-! R7 labels: 10/10 marked historical OpenSignObstruction; 6 previously refused,
 4 previously admitted. Fresh replay current gate refuses all ten (no supplied
@@ -833,6 +1304,14 @@ draft; imported Mathlib and rewritten proofs may have different dependencies. -/
 #print axioms non_authority_invariant
 #print axioms Graph.weak_duality
 #print axioms Graph.Certificate.optimal
+#print axioms Graph.host_check_optimal
+#print axioms Graph.certificate_exists
+#print axioms Graph.nsp_unique
+#print axioms Host.cut_not_worse
+#print axioms Host.history_kept
+#print axioms Host.run_sound
+#print axioms Host.two_moves_decide
+#print axioms SignGate.pair_sum
 #print axioms C3.no_equal_positive_partner
 
 

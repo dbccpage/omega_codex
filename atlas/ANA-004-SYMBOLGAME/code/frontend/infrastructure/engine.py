@@ -11,7 +11,7 @@ CODE_DIR = Path(__file__).resolve().parents[2]
 
 
 class EngineError(Exception):
-    """The request was not admissible. A refused move is not this."""
+    """The request was malformed or over a limit. A refused move is not this."""
 
 
 class EngineUnavailable(Exception):
@@ -22,10 +22,10 @@ def binary() -> Path:
     override = os.environ.get("SG_ENGINE")
     if override:
         return Path(override)
-    for profile in ("release", "debug"):
-        candidate = CODE_DIR / "target" / profile / "sg"
-        if candidate.is_file():
-            return candidate
+    # The newest build, so a stale release binary never shadows a fresh debug one.
+    built = [p for profile in ("release", "debug") if (p := CODE_DIR / "target" / profile / "sg").is_file()]
+    if built:
+        return max(built, key=lambda p: p.stat().st_mtime)
     raise EngineUnavailable(f"engine not built: run `cargo build --release` in {CODE_DIR}")
 
 

@@ -35,6 +35,9 @@ pub struct Replay {
     pub state: StateView,
     pub events: Vec<Event>,
     pub verdicts: Vec<Verdict>,
+    /// Digest of the whole submitted log, refused proposals and rationales
+    /// included. It identifies a record; it does not say who wrote it.
+    pub log_digest: String,
     pub authority_effect: &'static str,
 }
 
@@ -69,7 +72,9 @@ fn view(game: &Game) -> StateView {
 
 pub fn replay(problem: Problem, log: &[Proposal]) -> Result<Replay, String> {
     let (game, verdicts) = run(problem, log)?;
-    Ok(Replay { state: view(&game), events: game.events().to_vec(), verdicts, authority_effect: "None" })
+    let body = serde_json::to_vec(&(game.problem_digest(), log)).map_err(|e| e.to_string())?;
+    let log_digest = framed_sha256("sg.log/v1", &body);
+    Ok(Replay { state: view(&game), events: game.events().to_vec(), verdicts, log_digest, authority_effect: "None" })
 }
 
 #[derive(Clone, Debug, Serialize, JsonSchema)]
@@ -87,7 +92,7 @@ pub fn preview(
     rationale: &str,
 ) -> Result<Preview, String> {
     let (game, _) = run(problem, log)?;
-    Ok(match game.preview(&action) {
+    Ok(match Game::check_carrier(proposer_id, rationale).and_then(|()| game.preview(&action)) {
         Ok((post, cost)) => Preview {
             proposal: Some(Proposal {
                 schema: PROPOSAL_SCHEMA.into(),
@@ -120,6 +125,7 @@ pub fn prompt(problem: Problem, log: &[Proposal]) -> Result<Prompt, String> {
     let mut text = String::from(
         "You are proposing one move in the Symbol Game. You cannot change the claims.\n\
          Find vertex values x so that x[v] - x[u] matches the claim on each edge u -> v.\n\
+         List vertex values in the order shown below, and edge values in edge order.\n\
          The defect is the weighted sum of |claim - (x[v] - x[u])|.\n\nEdges:\n",
     );
     for (i, (e, c)) in p.edges().iter().zip(p.claims()).enumerate() {
@@ -129,14 +135,27 @@ pub fn prompt(problem: Problem, log: &[Proposal]) -> Result<Prompt, String> {
     for (name, x) in p.vertices().iter().zip(game.section()) {
         text.push_str(&format!("  {name} = {x}\n"));
     }
+    text.push_str("\nResidual on each edge now (claim - (x[v] - x[u])):\n");
+    for (i, r) in game.residuals().iter().enumerate() {
+        text.push_str(&format!("  [{i}] {r}\n"));
+    }
+    text.push_str("\nEvents so far (a retract names one and restores the values before it):\n");
+    for e in game.events() {
+        text.push_str(&format!("  {}  defect {}\n", e.event_id, e.defect));
+    }
+    if game.events().is_empty() {
+        text.push_str("  none\n");
+    }
     text.push_str(&format!(
-        "\nDefect: {}\nAllowed moves (JSON, exact rationals as strings):\n\
-         {{\"op\":\"cut\",\"section\":[...]}}        defect must not increase\n\
+        "\nDefect: {}\nCertified minimum: {}\nAllowed moves (JSON, exact rationals as strings):\n\
+         {{\"op\":\"cut\",\"section\":[...]}}        defect must not increase, values must change\n\
          {{\"op\":\"verify_zero\"}}                 only at defect 0\n\
-         {{\"op\":\"verify_dual\",\"dual\":[...]}}     circulation, |z| <= weight, <z,residual> = defect\n\
+         {{\"op\":\"verify_dual\",\"dual\":[...]}}     z balances at every vertex (inflow = outflow),\n\
+         \u{20}                                       |z| <= weight, sum of z*residual = defect\n\
          {{\"op\":\"retract\",\"target_event_id\":\"...\"}}\n\
          Reply with one move object and nothing else.\n",
-        game.defect()
+        game.defect(),
+        game.certified_minimum().map_or("none".to_owned(), Rat::to_string)
     ));
     Ok(Prompt {
         template_id: PROMPT_TEMPLATE_ID,

@@ -36,7 +36,7 @@
    "lean_rust_correspondence": "FIXTURE_TESTED (160 cases from lean/HostFixtures.lean); no proof that the Rust code realises the Lean definitions",
    "rust_python_correspondence": "TESTED_IMPLEMENTATION",
    "verification_evidence": [
-    "lake env lean on the Graph namespace, 0 errors, 0 sorry"
+    "lake env lean on the whole file, 0 errors, 0 sorry"
    ],
    "remaining_obligations": [
     "Formal Lean-to-Rust realization"
@@ -80,9 +80,15 @@
    "claim_id": "SG-03",
    "paper_location": "paper.md \u00a75",
    "mathematical_statement": "An accepted cut does not increase the defect.",
-   "lean_declarations": [],
-   "lean_status": "UNFORMALIZED (Governor.cut_strict_descent states the strict form and does not compile)",
-   "axiom_dependencies": [],
+   "lean_declarations": [
+    "SymbolGame001.Host.cut_not_worse"
+   ],
+   "lean_status": "PROVED_LEAN (model). Governor.CutTerms states a strict form the engine does not require",
+   "axiom_dependencies": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "rust_symbols": [
     "Game::check"
    ],
@@ -94,22 +100,24 @@
    "counterexample_ids": [
     "retraction can raise the defect"
    ],
-   "paper_lean_correspondence": "UNFORMALIZED",
+   "paper_lean_correspondence": "EXACT",
    "lean_rust_correspondence": "UNVERIFIED",
    "rust_python_correspondence": "TESTED_IMPLEMENTATION",
    "verification_evidence": [
     "proptest"
    ],
    "remaining_obligations": [
-    "Lean transition relation for all five moves"
+    "Rust refinement of the Host model"
    ]
   },
   {
    "claim_id": "SG-04",
    "paper_location": "paper.md \u00a75",
    "mathematical_statement": "A refused proposal leaves section, state digest, events and certified minimum unchanged.",
-   "lean_declarations": [],
-   "lean_status": "UNFORMALIZED",
+   "lean_declarations": [
+    "SymbolGame001.Host.next"
+   ],
+   "lean_status": "DEFINITIONAL in the model",
    "axiom_dependencies": [],
    "rust_symbols": [
     "Game::submit"
@@ -133,7 +141,7 @@
   {
    "claim_id": "SG-05",
    "paper_location": "paper.md \u00a76",
-   "mathematical_statement": "Replaying the same problem and proposal log yields the same state and events.",
+   "mathematical_statement": "Replaying the same problem and proposal log yields the same state, events and log digest.",
    "lean_declarations": [],
    "lean_status": "UNFORMALIZED",
    "axiom_dependencies": [],
@@ -145,10 +153,13 @@
    ],
    "test_ids": [
     "descent_and_replay",
-    "test_f_replay_recomputes_the_same_state"
+    "test_f_replay_recomputes_the_same_state",
+    "the_log_digest_covers_the_whole_record"
    ],
    "counterexample_ids": [
-    "a tampered log is refused at the first altered proposal"
+    "a changed move with old digests is refused",
+    "a reworded or dropped proposal leaves the events equal; only log_digest differs",
+    "digests are unkeyed, so a fully rebuilt record replays cleanly"
    ],
    "paper_lean_correspondence": "UNFORMALIZED",
    "lean_rust_correspondence": "UNVERIFIED",
@@ -160,30 +171,39 @@
   },
   {
    "claim_id": "SG-06",
-   "paper_location": "paper.md \u00a77",
-   "mathematical_statement": "Every problem has an optimal section with a dual certificate (LP strong duality), so every minimum is certifiable.",
+   "paper_location": "paper.md \u00a74",
+   "mathematical_statement": "Every problem has an optimal section with a dual certificate, reached by at most two accepted moves.",
    "lean_declarations": [
-    "SymbolGame001.Graph.RationalLPObligation"
+    "SymbolGame001.LP.farkas",
+    "SymbolGame001.Graph.certificate_exists",
+    "SymbolGame001.Graph.phi_exists_unique",
+    "SymbolGame001.Host.two_moves_decide"
    ],
-   "lean_status": "OPEN (stated as a Prop, not proved)",
-   "axiom_dependencies": [],
+   "lean_status": "PROVED_LEAN (existence; not constructive search)",
+   "axiom_dependencies": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
    "rust_symbols": [],
    "python_interfaces": [],
    "test_ids": [
-    "optimal fixture cases find a certificate for all 40 small problems"
+    "optimal fixture cases find a certificate for all 40 small problems",
+    "a_solution_longer_than_its_claims_can_be_submitted"
    ],
    "counterexample_ids": [
-    "input literals are limited to 96 characters, so a certificate could be inexpressible"
+    "fixed: with one 96-character limit for claims and moves, a solvable path had no expressible solution"
    ],
-   "paper_lean_correspondence": "UNFORMALIZED",
-   "lean_rust_correspondence": "UNVERIFIED",
+   "paper_lean_correspondence": "EXACT",
+   "lean_rust_correspondence": "PARTIAL: the literal bound that lets the engine express such moves is argued in problem.rs, not mechanized",
    "rust_python_correspondence": "UNVERIFIED",
    "verification_evidence": [
-    "finite search only"
+    "Lean check",
+    "finite search on 40 cases"
    ],
    "remaining_obligations": [
-    "Mechanize strong duality or cite it",
-    "A certificate finder; the host only checks"
+    "A certificate finder in the engine",
+    "Mechanize the literal bound"
    ]
   },
   {
@@ -212,6 +232,40 @@
    ],
    "remaining_obligations": [
     "Completeness proof; link to lean/Rewriting.lean"
+   ]
+  },
+  {
+   "claim_id": "SG-08",
+   "paper_location": "paper.md \u00a75",
+   "mathematical_statement": "After any sequence of moves, a recorded minimum is the true minimum.",
+   "lean_declarations": [
+    "SymbolGame001.Host.run_sound",
+    "SymbolGame001.Host.history_kept"
+   ],
+   "lean_status": "PROVED_LEAN (model)",
+   "axiom_dependencies": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "rust_symbols": [
+    "Game::submit",
+    "Game::certified_minimum"
+   ],
+   "python_interfaces": [],
+   "test_ids": [
+    "a_dual_certificate_establishes_the_minimum_and_survives_retraction",
+    "a_zero_minimum_is_not_an_obstruction"
+   ],
+   "counterexample_ids": [],
+   "paper_lean_correspondence": "EXACT",
+   "lean_rust_correspondence": "UNVERIFIED",
+   "rust_python_correspondence": "TESTED_IMPLEMENTATION",
+   "verification_evidence": [
+    "proptest"
+   ],
+   "remaining_obligations": [
+    "Rust refinement of the Host model"
    ]
   }
  ]

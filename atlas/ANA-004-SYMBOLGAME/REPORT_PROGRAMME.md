@@ -45,22 +45,44 @@ Defects found and repaired, each with a regression test:
 3. Event and state digests concatenated unframed strings (legacy).
 4. The host's own preview became unsubmittable when the exact defect exceeded 96
    characters (introduced in this port).
-Mutation (`cargo mutants` 27.1.0): 224 mutants, 187 caught, 35 unviable, 1 timeout
-(a loop that never ends), 1 missed (the text of a parser type-error message).
+A second, adversarial pass treated every claim as wrong and found these, now repaired
+with a regression test each:
+5. A problem inside the limits took 17 s to open (coprime denominators). Input is now
+   bounded in total, moves by common denominator, and sums use one denominator: 0.03 s.
+6. A solvable path could not be solved: its answer needed more than the 96 characters
+   allowed. Moves now have a limit that an optimal answer always meets.
+7. Preview offered proposals that submission refused (bad proposer id or rationale).
+8. Proposer ids accepted control and direction-changing characters.
+9. A reworded rationale or a dropped refusal left every digest unchanged; the page then
+   reported a match. The replay now has a digest of the whole log.
+10. The move prompt omitted event ids, so no reader of it could choose a retract.
+11. A game that starts at defect zero was SOLVED with no recorded minimum.
+12. The API could run a stale release binary in place of a newer debug one.
+Mutation (`cargo mutants` 27.1.0, after the repairs): 249 mutants, 210 caught, 35
+unviable, 1 timeout (a loop that never ends), 3 missed. Two of the missed ones showed
+that no Rust test used fractional weights; one was added and catches both. The third
+changes only the text of a parser type-error message.
 Python was not mutation tested. No new repository skill or rule was added; the
 regression tests are the captured knowledge.
 
 ### 5. Correspondence (PARTIAL)
-| Lean file (v4.35.0) | Result | Theorem constants resting on `sorryAx` |
+Every Lean file here now builds on Lean v4.35.0.
+
+| Lean file | Result | Theorem constants resting on `sorryAx` |
 | --- | --- | --- |
-| Rewriting | compiles | 0 of 180 |
+| DiscreteCochain… | compiles; some regressions use `native_decide` | 0 |
+| Rewriting | compiles, 33 theorems | 0 |
 | SymbolGame | compiles | 0 of 2722 (two depend on `native_decide` axioms) |
 | OmegaEngine | compiles | 0 of 2929 |
-| Protocol | compiles with `sorry` | 167 |
+| FutureFaithfulness, Replay | compile against 8 `fm/lean/Aleph` modules | none in the audited theorems |
+| Protocol | compiles with `sorry`, and declares one axiom (`ModeEntered`) | 167 |
 | Supplement | compiles with `sorry` | 73 |
-| DiscreteCochain… | `Graph` namespace compiles; later sections do not | 0 in `Graph` |
-| FutureFaithfulness, Replay | not built (need the `Aleph` library) | not run |
 | HostFixtures (new) | runs | none (no theorems) |
+
+New proofs: every problem has an optimal section with a certificate
+(`Graph.certificate_exists`), the vertex-balance bridge, and a model of the five moves in
+which a recorded minimum is always the true one (`Host.run_sound`). No claim in the paper
+rests on Protocol or Supplement.
 
 Counts include generated theorem constants. Claims: `paper_claim_ledger.md`,
 `code/correspondence.json`. The paper had no mathematical claims before this pass.
@@ -101,10 +123,10 @@ Duplicate finding: `symbol_host_runtime` is a renamed fork of
 | G6 API | PASS | e2e scenarios on the real engine |
 | G7 UI | PASS | browser test |
 | G8 tests | PASS | unit, integration, e2e run |
-| G9 adversarial | PARTIAL | Rust mutation only |
+| G9 adversarial | PARTIAL | twelve defects repaired; Rust mutation only, Python not mutated |
 | G10 Lean | PARTIAL | table above |
 | G11 fidelity | PARTIAL | new claims adjudicated; legacy Lean claims not mapped to the paper |
-| G12 correspondence | PARTIAL | fixture-tested, no formal proof |
+| G12 correspondence | PARTIAL | fixture-tested; the Lean `Host` model is not proved to match the Rust |
 | G13 knowledge | PARTIAL | regression tests only |
 | G14 Woland | PASS | plan |
 | G15 repository | see the pull request | |

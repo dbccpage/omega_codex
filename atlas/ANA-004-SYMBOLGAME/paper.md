@@ -23,7 +23,7 @@ authority_effect: "None"
 1. **What it supports:** one small exact game, its executable host, and the Lean statement of the host's optimality check.
 2. **What it does not support:** learning, acquisition, discovery, operads, or any claim about what a language model can do.
 3. **Narrowest defensible claim:** on a finite weighted graph with rational claims, an accepted dual certificate shows the current vertex values minimise the weighted L1 mismatch.
-4. **Next test needed:** a proof or replayed finder for certificate existence (§7).
+4. **Next test needed:** a certificate finder inside the engine; existence is proved (§4), search is not provided (§7).
 
 ## 3. Rewriting techniques — consolidated state
 
@@ -31,14 +31,14 @@ The ANA-053 Lean rewriting techniques are consolidated in a single owner,
 [`lean/Rewriting.lean`](lean/Rewriting.lean) (namespaces `PFP.Rewriting` and
 `SymbolGame.Grammar`), transferred byte-identically (body) from the former
 `lean/GrammarRewriting.lean`, which is retired through the consolidation
-deletion ledger. The specification sources remain in `lean/rewriting/`
+deletion ledger; two theorems on its limits were added after that. The specification sources remain in `rewriting/`
 (`README.md`, `rewriting_strategies_pfp_wire.md`, `rewriting_types.yaml`):
 they are prose/YAML specifications, not Lean, and are retained.
 
 The consolidated file compiles standalone under Lean v4.35.0
 (`import Std` only; no Mathlib, no `sorry`/`axiom`/`admit` declarations).
-Axiom audit of all 31 theorems (kernel `#print axioms`, consolidation pass):
-13 depend on no axioms, 15 on `[propext]` only, 1 on `[propext, Quot.sound]`,
+Axiom audit of all 33 theorems (kernel `#print axioms`, rerun 2026-12-30):
+13 depend on no axioms, 17 on `[propext]` only, 1 on `[propext, Quot.sound]`,
 and 2 on `[propext, Classical.choice, Quot.sound]` —
 `PFP.Rewriting.diagonal_refused_under_irreflexive` and
 `SymbolGame.Grammar.suffixes_sound`. Those two footprints are inherited from
@@ -65,18 +65,28 @@ rather than laundered: the consolidated module is **not** choice-free.
 ### 3.2 What the catalogue does **not** claim
 
 - The specification's Woland Retinue **13-gate verification matrix**
-  (`rewriting_strategies_pfp_wire.md` §4) has no Lean counterpart in the
-  consolidated file: the Lean `Gate` type is an 8-stage gate (`Fin 8`
-  indexed), not the 13 character gates. The 13-gate matrix remains
-  specification prose only.
+  (`rewriting_strategies_pfp_wire.md` §4) is only partly in the Lean file. `Gate`
+  names the same 13 characters and a log is indexed by 8 positions (`Fin 8`), but
+  each gate is four uninterpreted booleans. The matrix's per-gate rules are prose.
+- **The wire is not lossless (T4).** `lossless` recovers the text from the codebook.
+  The rendered wire holds only roles and positions: inputs `a` and `b` render
+  alike (`wire_drops_text`).
+- **Fail-closed has one exception (T9).** `missingRefuses` covers every gate except
+  `stravinsky`; a log with no entry for it can still clear (`missing_stravinsky_is_clear`).
+- **Newman's lemma is proved in a restricted form (T6):** each step must lower a
+  natural-number measure, which is stronger than termination alone.
+- **Boundary repair (T5) assumes its two laws.** `boundaryRepair` takes the cancellation
+  and square laws as hypotheses; no instance is given.
+- **The recognizer (T10) is sound, not complete.** A `false` at finite fuel does not
+  show that a string is outside the grammar.
 - The specification's companion documents for S(n) and MSS-N rewriting
   strategies (`002_s_n/…`, `003_minimal_symbol_system_n_mssn/…`) do not
   exist as files in this repository at the consolidation base; the links
-  in `lean/rewriting/README.md` and in the PFP wire specification are
+  in `rewriting/README.md` and in the PFP wire specification are
   dangling references. The GEN wire strategies do exist
   (`rewriting/rewriting_strategies_gen_wire.md`) and their Lean
   transcription is T12.
-- The typed contracts in `lean/rewriting/rewriting_types.yaml` are a
+- The typed contracts in `rewriting/rewriting_types.yaml` are a
   Python-side (Pydantic) contract catalogue; the Lean file embodies the
   same span/partition/wire concepts (T4) but is not a translation of the
   YAML, and `rewriting_types.py` named in the README is not in-tree.
@@ -88,11 +98,9 @@ rather than laundered: the consolidated module is **not** choice-free.
   `Math/Computability/ConfluenceFlip.lean` cover generic word/term
   rewriting and confluence. No `fm/lean` file owns the PFP/SymbolGame
   prompt-rewriting techniques above.
-- Nothing in this section promotes any claim in
-  `paper_claim_ledger.md`; that ledger still contains only its initial
-  scaffolding row and is not updated by this pass.
+- These theorems are about the Lean definitions. None is about the Rust engine (§8).
 
-## 4. The game: objects and the two facts it can establish
+## 4. The game: objects and what it can establish
 
 **Objects.** A finite directed graph without loops or repeated edges; a positive
 rational weight w(e) and a rational claim c(e) on each edge. A *section* x gives
@@ -108,6 +116,13 @@ never exceeds D. If it equals D(x), no section does better than x
 (`Graph.host_check_optimal`, Lean, axioms propext, Classical.choice, Quot.sound).
 A positive value shows the claims cannot all be met.
 
+**Every problem can be finished.** For any graph, weights and claims there are a
+section and a y that pass the check above (`Graph.certificate_exists`, Lean, same
+axioms). So the minimum exists as a rational number, is unique
+(`Graph.phi_exists_unique`), and is reached and certified by at most two accepted
+moves (`Host.two_moves_decide`). The proof is a Farkas argument over the rationals
+(Bartl's induction); it shows that the two moves exist, not how to find them.
+
 **Open.** Neither has been established. A failed or missing check is not an
 obstruction, and the engine reports the three cases separately.
 
@@ -115,14 +130,23 @@ obstruction, and the engine reports the three cases separately.
 total rise of 3 around a loop. The section (0,1,2) has defect 3, and y = (1,1,1)
 certifies it.
 
-## 5. Moves and admissibility
+## 5. Moves and their terms
 
 A proposer may `cut` (replace the section, defect not larger, not identical),
 `verify_zero`, `verify_dual`, or `retract` (restore the section before an earlier
 event; history is kept, and the defect may rise). `assert`, which would change a
 claim, is always refused. A proposal names the problem, the parent state and the
-state it expects. A refusal is typed and changes nothing. Refusing an identical
-cut is a fixed guard against one known stall; nothing is learned from it.
+state it expects. A refusal is typed and changes no part of the state.
+
+The Lean namespace `Host` models these five moves. In it an accepted cut never
+raises the defect (`cut_not_worse`), history only grows (`history_kept`), and after
+any sequence of moves a recorded minimum is the true one (`run_sound`). The model has
+no digests, names or size limits. The older `Governor.CutTerms` in the same file
+asks for a strict decrease; the engine does not.
+
+**Play need not end.** Equal-defect cuts are allowed, and adding a constant to every
+vertex value is one. Two such cuts can alternate until the 500-proposal limit. Refusing
+an identical cut stops only the shortest such loop; nothing is learned from it.
 
 ## 6. Traces, replay and prompts
 
@@ -130,16 +154,19 @@ A session is the problem and the ordered list of proposals. State is recomputed
 from that list, so a stored state is never trusted. Each event binds its parent
 event, state digests, section, defect and evidence. A digest identifies bytes: two
 isomorphic problems with edges listed in another order have different digests.
-The registered prompt `sg.prompt.move/v1` describes the state to an external
-proposer. Its reply is a proposal and passes the same host.
+Events do not cover rationales or refused proposals, so the replay also reports one
+digest of the whole log. Digests are not signatures: anyone can rebuild a consistent
+record, so a digest detects a change only against a copy held elsewhere.
+The registered prompt `sg.prompt.move/v1` gives an external proposer the problem,
+values, residuals, event names and certified minimum. Its reply is a proposal and passes the same host.
 
 ## 7. Open questions
 
-- **Certificate existence.** Linear-programming strong duality says an optimal
-  section always has a certificate. It is not mechanized here
-  (`Graph.RationalLPObligation`), and the engine checks certificates without finding them.
-- **Transition relation.** The five moves have no compiled Lean transition
-  relation. The draft one in `DiscreteCochainRetractionAndInvolutions.lean` does not elaborate.
+- **Finding certificates.** Existence is proved (§4). The engine only checks them.
+- **Refinement.** No proof connects the Rust host to the Lean `Host` model.
+- **Literal lengths.** The engine bounds its input so that some optimal section and
+  dual always fit its literal limit. That rests on total unimodularity of incidence
+  matrices, a classical fact that is not mechanized here; a 63-edge case is tested.
 - **Normal forms, operads, antibodies, acquisition.** No result is claimed. The only
   normalisation in the engine is that each rational has one accepted spelling.
 
@@ -154,5 +181,6 @@ Lean catalogue of §3.
 
 Rust (`code/src`) owns execution. Python (`code/frontend`) validates shape, serves
 the API and the page, and computes no game result. The Lean-to-Rust link is tested
-on 160 shared cases generated by Lean; it is not a formal verification.
+on 160 shared cases generated by Lean; it is not a formal verification. Weights and
+claims are at most 96 characters each and 4096 together.
 
