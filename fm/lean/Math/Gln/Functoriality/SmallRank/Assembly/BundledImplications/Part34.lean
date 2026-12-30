@@ -1,0 +1,124 @@
+import Gln.Functoriality.SmallRank.Assembly.BundledImplications.Part02
+import Gln.Functoriality.SmallRank.Assembly.BundledImplications.Part33
+set_option linter.unusedSectionVars false
+section
+variable (hGA1 : _root_.BundledImplications.E.H) (hCoh : _root_.UnitarySimilitudeShimura.HasCoh) (hSBg : _root_.HilbertGaloisRepresentation.A.GaloisRepSupercuspidalPlace ∧ _root_.HilbertGaloisRepresentation.A.GaloisRepSteinbergPlace) (hCRe : _root_.Crystallinity.GaloisRepAtSplitPlaces) (htwistedSpectral : _root_.TwistedTraceFormula.TwistedTraceIdentityCMField)
+namespace TotallyRealModularity.G
+include hGA1 hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.G.galW : GaloisRepRegularParitiousWeight := galWOf ((BundledImplications.E.P1.galoisImplication hGA1.p1) ((BundledImplications.E.P1.liftingInputsEveryRank hGA1.p1 hCRe) (FurtherClosedImplications.ModularityImplications.G.spec htwistedSpectral))) centralCharacterAtInfinity_holds existsUnitaryTwistingCharacter_holds (BundledImplications.E.P2.fromLifting_thirdAuxImplication hGA1.p2) ((BundledImplications.E.P1.fromLifting_baseChange hGA1.p1) (BundledImplications.K.main_theorem_of_hypothesis hGA1.toA2)) twoCharactersRegularWeight_holds BaseChangeAndInduction.Main.isobaricStrongMultiplicityOne_holds₂
+  HilbertGaloisRepresentation.patchG (HilbertGaloisRepresentation.splitCMFieldFamilyExists_holds QuaternionJacquetLanglands.U.exQ)
+include hGA1 hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.G.egW : DisjointCMDescentRegular := disjointCMDescentRegularImplication_holds ⟨(BundledImplications.E.P2.auxiliaryImplication₂ hGA1.p2).core.gl, (BundledImplications.E.P2.auxiliaryImplication₂ hGA1.p2).op4.op3.supercuspidalCorrespondenceExists_holds⟩ (BundledImplications.E.FontaineMazurFromLifting.G.galW hGA1 hCRe htwistedSpectral) (BundledImplications.E.P1.fromLifting_auxImplication hGA1.p1) cuspidalityRegularWeight_holds (BundledImplications.E.P2.fromLifting_thirdAuxImplication hGA1.p2) (BundledImplications.E.P2.auxiliaryImplication₂ hGA1.p2).bcW
+  (BundledImplications.E.P2.auxiliaryImplication₂ hGA1.p2).op4.op3.op2.tensorSymmetricClause_cmField (CyclicBaseChange.bcF (BundledImplications.E.P2.auxiliaryImplication₂ hGA1.p2).core.gl) (BundledImplications.E.P2.fontaineMazur_auxImplication hGA1.p2)
+include hGA1 hCoh hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.G.solW : SolubleDescentRegularWeight := (BundledImplications.E.P1.fromLifting_secondSolvableOf hGA1.p1 hCoh) (BundledImplications.E.FontaineMazurFromLifting.G.galW hGA1 hCRe htwistedSpectral) (BundledImplications.E.P2.fromLifting_thirdAuxImplication hGA1.p2) (BundledImplications.E.P1.f_SO_M_ac hGA1.p1) (BundledImplications.K.main_theorem_of_hypothesis hGA1.toA2) (CyclicBaseChange.bcF (BundledImplications.E.P2.auxiliaryImplication₂ hGA1.p2).core.gl) trEq' (BundledImplications.E.P2.fontaineMazur_auxImplication hGA1.p2)
+include hGA1 hCoh hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazurFiniteInertia_of_residualPotentialAutomorphy (C : ℕ) (Q : ResidualMatrixCondition) (h : 6 ≤ C) (r : ResidualPotentialAutomorphy C Q) : FontaineMazurFiniteInertia C Q :=
+  fontaineMazurFiniteInertiaImplication_holds ((BundledImplications.E.LF.X.lifting_any_weight_cm_field hGA1 hCRe) (FurtherClosedImplications.ModularityImplications.G.spec htwistedSpectral)) AutomorphyLifting.E.at' lgK (thXOfUnitaryTwistingCharacter_holds existsUnitaryTwistingCharacter_holds) (BundledImplications.E.FontaineMazurFromLifting.G.egW hGA1 hCRe htwistedSpectral) (BundledImplications.E.FontaineMazurFromLifting.G.solW hGA1 hCoh hCRe htwistedSpectral) C Q h r
+include hGA1 hCoh hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazurAnyRamification_of_potential_automorphy (C : ℕ) (Q : ResidualMatrixCondition) (h : 6 ≤ C) (r : ResidualPotAutomorphyCyclotomicDegree C Q) : FontaineMazurAnyRamification Q :=
+  fontaineMazurAnyRamificationImplication_holds ((BundledImplications.E.LF.X.lifting_monodromy_cm_field hGA1 hCRe) (FurtherClosedImplications.ModularityImplications.G.spec htwistedSpectral)) AutomorphyLifting.E.at' lgK (thXOfUnitaryTwistingCharacter_holds existsUnitaryTwistingCharacter_holds) (BundledImplications.E.FontaineMazurFromLifting.G.egW hGA1 hCRe htwistedSpectral) (BundledImplications.E.FontaineMazurFromLifting.G.solW hGA1 hCoh hCRe htwistedSpectral) C Q h r
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.G.bundled_fontaineMazur_third_form : FontaineMazurStatements.FontaineMazurGL2FiniteInertia₂ := fontaineMazur_regularWeight_of_finiteInertia ((BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazurFiniteInertia_of_residualPotentialAutomorphy hGA1 hCoh hCRe htwistedSpectral) 6 entriesInPrimeField le_rfl (BundledImplications.E.P2.residualPotentialAutomorphy₃ hGA1.p2 hCoh hSBg)) RamanujanSelberg.up
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.G.bundled_fontaineMazur_fourth_form : FontaineMazurStatements.FontaineMazurGL2LargePrime := fontaineMazur_any_ramification_of_primeField ((BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazurAnyRamification_of_potential_automorphy hGA1 hCoh hCRe htwistedSpectral) 6 entriesInPrimeField le_rfl (BundledImplications.E.P2.residualPotAutomorphyCyclotomicOf hGA1.p2 hCoh hSBg)) RamanujanSelberg.up
+end TotallyRealModularity.G
+end
+section
+variable (hGA1 : _root_.BundledImplications.E.H) (hCoh : _root_.UnitarySimilitudeShimura.HasCoh) (hSBg : _root_.HilbertGaloisRepresentation.A.GaloisRepSupercuspidalPlace ∧ _root_.HilbertGaloisRepresentation.A.GaloisRepSteinbergPlace) (hCRe : _root_.Crystallinity.GaloisRepAtSplitPlaces) (htwistedSpectral : _root_.TwistedTraceFormula.TwistedTraceIdentityCMField)
+namespace TotallyRealModularity.G
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazur_finite_inertia_any_residue_field : FontaineMazurStatements.FontaineMazurGL2FiniteInertia := fontaineMazur_finite_inertia_any_residue_field_of ((BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazurFiniteInertia_of_residualPotentialAutomorphy hGA1 hCoh hCRe htwistedSpectral) 24 cT (by norm_num) (BundledImplications.E.P2.residualPotAutomorphyFiniteField hGA1.p2 hSBg)) RamanujanSelberg.up
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazur_any_ramification_any_residue_field : FontaineMazurStatements.FontaineMazurGL2AnyRamification := fontaineMazur_any_ramification_any_residue_field_of ((BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazurAnyRamification_of_potential_automorphy hGA1 hCoh hCRe htwistedSpectral) 24 cT (by norm_num) (BundledImplications.E.P2.residualPotAutomorphyCycloFiniteField hGA1.p2 hSBg)) RamanujanSelberg.up
+end TotallyRealModularity.G
+end
+section
+variable (hGA1 : _root_.BundledImplications.E.H) (hCoh : _root_.UnitarySimilitudeShimura.HasCoh) (hSBg : _root_.HilbertGaloisRepresentation.A.GaloisRepSupercuspidalPlace ∧ _root_.HilbertGaloisRepresentation.A.GaloisRepSteinbergPlace) (hCRe : _root_.Crystallinity.GaloisRepAtSplitPlaces) (htwistedSpectral : _root_.TwistedTraceFormula.TwistedTraceIdentityCMField)
+namespace TotallyRealModularity.Q
+include hGA1 hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.Q.finCMain : H.FinitenessOverCMField := (BundledImplications.E.FontaineMazurFromLifting.H.finC hGA1 hCRe) (UnitaryTraceFormula.spec_of htwistedSpectral) H.hsb
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.Q.fontaineMazurAnyRamification_holds : G.FontaineMazurAnyRamification G.cT := (BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazurAnyRamification_of_potential_automorphy hGA1 hCoh hCRe htwistedSpectral) 24 G.cT (by norm_num) (BundledImplications.E.P2.residualPotAutomorphyCycloFiniteField hGA1.p2 hSBg)
+include hGA1 hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.Q.liftMain : Lift := liftOf khareWintenbergerFixedDet_holds famSMain famWMain ptLMain locVMain (BundledImplications.E.FontaineMazurFromLifting.Q.finCMain hGA1 hCRe htwistedSpectral) G.lgK (BundledImplications.E.P2.residualPotAutomorphyFiniteField hGA1.p2 hSBg)
+end TotallyRealModularity.Q
+namespace TotallyRealModularity
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.serreBar : SerreBar := Q.serreOf (BundledImplications.E.FontaineMazurFromLifting.Q.liftMain hGA1 hSBg hCRe htwistedSpectral) (BundledImplications.E.FontaineMazurFromLifting.Q.fontaineMazurAnyRamification_holds hGA1 hCoh hSBg hCRe htwistedSpectral) D.largeImageCriterion_holds G.lgK H.twU (BundledImplications.E.P2.fromLifting_secondForm hGA1.p2) weightTwoIffInfinitesimalCharacter_holds mdlEx
+end TotallyRealModularity
+end
+section
+variable (hGA1 : _root_.BundledImplications.E.H) (hCoh : _root_.UnitarySimilitudeShimura.HasCoh) (hSBg : _root_.HilbertGaloisRepresentation.A.GaloisRepSupercuspidalPlace ∧ _root_.HilbertGaloisRepresentation.A.GaloisRepSteinbergPlace) (hCRe : _root_.Crystallinity.GaloisRepAtSplitPlaces) (htwistedSpectral : _root_.TwistedTraceFormula.TwistedTraceIdentityCMField)
+namespace TotallyRealModularity
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.serreBarAll : SerreBarAll :=
+  Q.serreAllOf (Q.lift2Of Q.khareWintenbergerFixedDet_holds Q.famSMain Q.famWMain Q.ptLMain (Q.ptTOf2 Q.blochKatoExponential_holds Q.kummerLocalCohomologyValuation_holds) Q.locVMain (BundledImplications.E.FontaineMazurFromLifting.Q.finCMain hGA1 hCRe htwistedSpectral)
+    G.lgK (BundledImplications.E.P2.residualPotAutomorphyFiniteField hGA1.p2 hSBg)) (BundledImplications.E.FontaineMazurFromLifting.Q.fontaineMazurAnyRamification_holds hGA1 hCoh hSBg hCRe htwistedSpectral) D.largeImageCriterion_holds H.twU (BundledImplications.E.P2.fromLifting_secondForm hGA1.p2) weightTwoIffInfinitesimalCharacter_holds mdlEx
+end TotallyRealModularity
+end
+section
+variable (hGA1 : _root_.BundledImplications.E.H) (hCoh : _root_.UnitarySimilitudeShimura.HasCoh) (hSBg : _root_.HilbertGaloisRepresentation.A.GaloisRepSupercuspidalPlace ∧ _root_.HilbertGaloisRepresentation.A.GaloisRepSteinbergPlace) (hCRe : _root_.Crystallinity.GaloisRepAtSplitPlaces) (htwistedSpectral : _root_.TwistedTraceFormula.TwistedTraceIdentityCMField)
+namespace TotallyRealModularity
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.serreBarAny : SerreBarAny :=
+  Q.serreAnyOf (Q.liftTOf Q.khareWintenbergerFixedDet_holds Q.famSMain Q.famWMain Q.ptLMain (Q.ptTOf2 Q.blochKatoExponential_holds Q.kummerLocalCohomologyValuation_holds) (Q.localPointsFiniteInertiaImplication_holds TotallyRealModularity.minEx)
+    (BundledImplications.E.FontaineMazurFromLifting.Q.finCMain hGA1 hCRe htwistedSpectral) G.lgK (BundledImplications.E.P2.residualPotAutomorphyFiniteField hGA1.p2 hSBg)) (BundledImplications.E.FontaineMazurFromLifting.D.fontaineMazur_oddWeight_finiteField hGA1 hCoh hSBg hCRe htwistedSpectral) D.largeImageCriterion_holds G.lgK H.twU (BundledImplications.E.P2.fromLifting_secondForm hGA1.p2) weightTwoIffInfinitesimalCharacter_holds mdlEx
+end TotallyRealModularity
+end
+section
+variable (hGA1 : _root_.BundledImplications.E.H) (hCoh : _root_.UnitarySimilitudeShimura.HasCoh) (hSBg : _root_.HilbertGaloisRepresentation.A.GaloisRepSupercuspidalPlace ∧ _root_.HilbertGaloisRepresentation.A.GaloisRepSteinbergPlace) (hCRe : _root_.Crystallinity.GaloisRepAtSplitPlaces) (htwistedSpectral : _root_.TwistedTraceFormula.TwistedTraceIdentityCMField)
+namespace TotallyRealModularity.ResiduallyIrreducible.IrreducibleAssembly
+open TotallyRealModularity.G
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.fontaineMazur_residually_irreducible_aux_of_curve (c : CurveFrobeniusGenerating) : FontaineMazurIrreducibleFiniteInertia ∧ FontaineMazurIrreducibleAnyRamification := fontaineMazurIrreducibleImplication_holds ((BundledImplications.E.LF.X.lifting_any_weight_cm_field hGA1 hCRe) (UnitaryTraceFormula.spec_of htwistedSpectral)) ((BundledImplications.E.LF.X.lifting_monodromy_cm_field hGA1 hCRe) (UnitaryTraceFormula.spec_of htwistedSpectral))
+  AutomorphyLifting.E.at' (thXOfUnitaryTwistingCharacter_holds existsUnitaryTwistingCharacter_holds) (BundledImplications.E.FontaineMazurFromLifting.G.egW hGA1 hCRe htwistedSpectral) (BundledImplications.E.FontaineMazurFromLifting.G.solW hGA1 hCoh hCRe htwistedSpectral) adqIr baseEx ((BundledImplications.E.P2.residualPotAutomorphyDisjointOfCurve hGA1.p2 hSBg) c) TotallyRealModularity.twBack
+include hGA1 hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.lift_of_blochKato_kummer (c : CurveFrobeniusGenerating) (bk : Q.BlochKatoExponential) (kh : Q.KummerLocalCohomologyValuation) : GlobalLiftOddIrreducible := TotallyRealModularity.liftIOf Q.khareWintenbergerFixedDet_holds Q.famSMain Q.famWMain Q.ptLMain (Q.ptTOf2 bk kh)
+  Q.locVMain (BundledImplications.E.FontaineMazurFromLifting.Q.finCMain hGA1 hCRe htwistedSpectral) adqIr baseEx ((BundledImplications.E.P2.residualPotAutomorphyDisjointOfCurve hGA1.p2 hSBg) c)
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.fontaineMazur_residually_irreducible_of_curve (c : CurveFrobeniusGenerating) : ResiduallyIrreducibleStatements.FontaineMazurIrredFiniteInertia ∧ ResiduallyIrreducibleStatements.FontaineMazurIrredLargePrime := TotallyRealModularity.fontaineMazurIrreducibleTransfer_holds ((BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.fontaineMazur_residually_irreducible_aux_of_curve hGA1 hCoh hSBg hCRe htwistedSpectral) c).1 ((BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.fontaineMazur_residually_irreducible_aux_of_curve hGA1 hCoh hSBg hCRe htwistedSpectral) c).2 RamanujanSelberg.up
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.serreIrr (c : CurveFrobeniusGenerating) (bk : Q.BlochKatoExponential) (kh : Q.KummerLocalCohomologyValuation) : ResiduallyIrreducibleStatements.SerreIrr := TotallyRealModularity.serreIOf ((BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.lift_of_blochKato_kummer hGA1 hSBg hCRe htwistedSpectral) c bk kh) ((BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.fontaineMazur_residually_irreducible_aux_of_curve hGA1 hCoh hSBg hCRe htwistedSpectral) c).2 (BundledImplications.E.P2.fromLifting_secondForm hGA1.p2) weightTwoIffInfinitesimalCharacter_holds mdlEx
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.sysW (c : CurveFrobeniusGenerating) : ResiduallyIrreducibleStatements.CompatibleSystemModularityRegular := TotallyRealModularity.sysWOf ((BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.fontaineMazur_residually_irreducible_of_curve hGA1 hCoh hSBg hCRe htwistedSpectral) c).2 (TotallyRealModularity.irrWOf inU)
+end TotallyRealModularity.ResiduallyIrreducible.IrreducibleAssembly
+end
+section
+variable (hGA1 : _root_.BundledImplications.E.H) (hCoh : _root_.UnitarySimilitudeShimura.HasCoh) (hSBg : _root_.HilbertGaloisRepresentation.A.GaloisRepSupercuspidalPlace ∧ _root_.HilbertGaloisRepresentation.A.GaloisRepSteinbergPlace) (hCRe : _root_.Crystallinity.GaloisRepAtSplitPlaces) (htwistedSpectral : _root_.TwistedTraceFormula.TwistedTraceIdentityCMField)
+namespace TotallyRealModularity.ResiduallyIrreducible
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.fontaineMazur_residually_irreducible : ResiduallyIrreducibleStatements.FontaineMazurIrredFiniteInertia ∧ ResiduallyIrreducibleStatements.FontaineMazurIrredLargePrime := (BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.fontaineMazur_residually_irreducible_of_curve hGA1 hCoh hSBg hCRe htwistedSpectral) IrreducibleAssembly.curveFrobeniusGenerating_holds
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.sysW : ResiduallyIrreducibleStatements.CompatibleSystemModularityRegular := (BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.sysW hGA1 hCoh hSBg hCRe htwistedSpectral) IrreducibleAssembly.curveFrobeniusGenerating_holds
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.serreIrr_of (kh : Q.KummerLocalCohomologyValuation) : ResiduallyIrreducibleStatements.SerreIrr := (BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.serreIrr hGA1 hCoh hSBg hCRe htwistedSpectral) IrreducibleAssembly.curveFrobeniusGenerating_holds Q.blochKatoExponential_holds kh
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.serreIrrAny_of (kh : Q.KummerLocalCohomologyValuation) : ResiduallyIrreducibleStatements.SerreIrrAny :=
+  TotallyRealModularity.serreAnyIOf (TotallyRealModularity.totallyRealIrreducibleLiftingOf_holds Q.khareWintenbergerFixedDet_holds Q.famSMain Q.famWMain Q.ptLMain (Q.ptTOf2 Q.blochKatoExponential_holds kh) (Q.localPointsFiniteInertiaImplication_holds TotallyRealModularity.minEx)
+    (BundledImplications.E.FontaineMazurFromLifting.Q.finCMain hGA1 hCRe htwistedSpectral) IrreducibleAssembly.adqIr IrreducibleAssembly.baseEx ((BundledImplications.E.P2.residualPotAutomorphyDisjointOfCurve hGA1.p2 hSBg) IrreducibleAssembly.curveFrobeniusGenerating_holds)) ((BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.IrreducibleFontaineMazurAssembly.fontaineMazur_residually_irreducible_aux_of_curve hGA1 hCoh hSBg hCRe htwistedSpectral) IrreducibleAssembly.curveFrobeniusGenerating_holds).1 TotallyRealModularity.twBack (BundledImplications.E.P2.fromLifting_secondForm hGA1.p2) weightTwoIffInfinitesimalCharacter_holds mdlEx
+end TotallyRealModularity.ResiduallyIrreducible
+end
+section
+variable (hGA1 : _root_.BundledImplications.E.H) (hCoh : _root_.UnitarySimilitudeShimura.HasCoh) (hSBg : _root_.HilbertGaloisRepresentation.A.GaloisRepSupercuspidalPlace ∧ _root_.HilbertGaloisRepresentation.A.GaloisRepSteinbergPlace) (hCRe : _root_.Crystallinity.GaloisRepAtSplitPlaces) (htwistedSpectral : _root_.TwistedTraceFormula.TwistedTraceIdentityCMField)
+namespace TotallyRealModularity.ResiduallyIrreducible
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.serreIrr : ResiduallyIrreducibleStatements.SerreIrr := (BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.serreIrr_of hGA1 hCoh hSBg hCRe htwistedSpectral) Q.kummerLocalCohomologyValuation_holds
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.serreIrrAny : ResiduallyIrreducibleStatements.SerreIrrAny := (BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.serreIrrAny_of hGA1 hCoh hSBg hCRe htwistedSpectral) Q.kummerLocalCohomologyValuation_holds
+end TotallyRealModularity.ResiduallyIrreducible
+end
+section
+variable (hGA1 : _root_.BundledImplications.E.H) (hCoh : _root_.UnitarySimilitudeShimura.HasCoh) (hSBg : _root_.HilbertGaloisRepresentation.A.GaloisRepSupercuspidalPlace ∧ _root_.HilbertGaloisRepresentation.A.GaloisRepSteinbergPlace) (hCRe : _root_.Crystallinity.GaloisRepAtSplitPlaces) (htwistedSpectral : _root_.TwistedTraceFormula.TwistedTraceIdentityCMField)
+namespace TotallyRealModularity
+include hGA1 hCoh hSBg hCRe htwistedSpectral in
+theorem _root_.BundledImplications.E.FontaineMazurFromLifting.irreducible_fontaineMazur_compatibleSystem :
+    (Main ∧ HasseWeilTotallyReal ∧ HasseWeilConductorAwaySix ∧ FunctionalEquationWithConductor ∧ ModularityLevelEqConductor ∧ SemistableModularityLevel ∧ SatoTateNonCMTotallyReal ∧ SerreCMCriterion ∧ RealJModularityCMField ∧ ReciprocalGenusTwoModularity) ∧
+    (SerreBarAll ∧ SerreBarAny ∧ SerreBar ∧ SerreAny ∧ SerreAll ∧ ResiduallyIrreducible.ResiduallyIrreducibleStatements.SerreIrr ∧ ResiduallyIrreducible.ResiduallyIrreducibleStatements.SerreIrrAny ∧ SerreFiniteFlatAnyCharacter ∧ SerreFlat) ∧
+    (G.FontaineMazurStatements.FontaineMazurGL2FiniteInertia₂ ∧ G.FontaineMazurStatements.FontaineMazurGL2FiniteInertia ∧ G.FontaineMazurStatements.FontaineMazurGL2LargePrime ∧ G.FontaineMazurStatements.FontaineMazurGL2AnyRamification ∧ (ResiduallyIrreducible.ResiduallyIrreducibleStatements.FontaineMazurIrredFiniteInertia ∧ ResiduallyIrreducible.ResiduallyIrreducibleStatements.FontaineMazurIrredLargePrime) ∧ G.FontaineMazurStatements.FontaineMazurParallelWeight ∧ G.FontaineMazurStatements.FontaineMazurAnyResidueField ∧ FontaineMazurOrdinaryAnyCharacter) ∧
+    (ResiduallyIrreducible.ResiduallyIrreducibleStatements.CompatibleSystemModularityRegular ∧ G.FontaineMazurStatements.CompatibleSystemModularityParallel ∧ OrdinaryCompatibleSystemModular) :=
+  ⟨⟨(BundledImplications.E.P2.fromLifting_main hGA1.p2 hCoh hSBg), (BundledImplications.E.P2.fromLifting_secondMain hGA1.p2 hCoh hSBg), (BundledImplications.E.P2.fromLifting_thirdMain hGA1.p2 hCoh hSBg), (BundledImplications.E.P2.fromLifting_fourthMain hGA1.p2 hCoh hSBg), (BundledImplications.E.P2.fromLifting_mainLevel hGA1.p2 hCoh hSBg), (BundledImplications.E.P2.levelSemistable hGA1.p2 hCoh hSBg), (BundledImplications.E.P2.fromLifting_satoTateCM hGA1.p2 hCoh hSBg), cmCrit, (BundledImplications.E.P2.fromLifting_realJ hGA1.p2 hCoh hSBg), (BundledImplications.E.P2.fromLifting_genusTwo hGA1.p2 hCoh hSBg)⟩,
+    ⟨(BundledImplications.E.FontaineMazurFromLifting.serreBarAll hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.serreBarAny hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.serreBar hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.serreAny hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.serreAll hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.serreIrr hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.serreIrrAny hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.serreFlatN hGA1 hCoh hSBg), (BundledImplications.E.FontaineMazurFromLifting.serreFlat hGA1 hCoh hSBg)⟩,
+    ⟨(BundledImplications.E.FontaineMazurFromLifting.G.bundled_fontaineMazur_third_form hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazur_finite_inertia_any_residue_field hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.G.bundled_fontaineMazur_fourth_form hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.G.fontaineMazur_any_ramification_any_residue_field hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.fontaineMazur_residually_irreducible hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.G.fm hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.D.bundled_fontaineMazur_second_form hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.fontaineMazurOrdN hGA1 hCoh hSBg)⟩, ⟨(BundledImplications.E.FontaineMazurFromLifting.IrreducibleFontaineMazur.sysW hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.G.sys hGA1 hCoh hSBg hCRe htwistedSpectral), (BundledImplications.E.FontaineMazurFromLifting.ordinaryCompatibleSystemModular_holds₃ hGA1 hCoh hSBg)⟩⟩
+end TotallyRealModularity
+end

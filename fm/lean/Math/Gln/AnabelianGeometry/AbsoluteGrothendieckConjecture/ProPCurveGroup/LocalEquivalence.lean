@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPCurveGroup.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HodgeTateWeights.CurveEigensectionCount
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusBound.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowerBranchPoint.BranchPointExistence
+
+namespace AbsoluteGrothendieck.CurveSurfaceGroup
+variable (p : ℕ) [Fact p.Prime]
+
+theorem rankFormula_holds₃ : RankFormula p := rankFormula_of_coreStatement p (CurveHodgeTateWeights.curve_eigensection_count_holds p)
+theorem curveGroupMarkedType_holds : CurveGroupMarkedType p := curveGroupMarkedType_of_coreStatement₂ p (CurveHodgeTateWeights.curve_eigensection_count_holds p)
+theorem homologyHodgeTateWeightsLeOne_holds : HomologyHodgeTateWeightsLeOne p := homologyHodgeTateWeightsLeOne_of_coreStatement p (CurveHodgeTateWeights.curve_eigensection_count_holds p)
+theorem localTheoremConverse_holds₄ : CurveGroupLocalTheoremConverse p := localTheoremConverse_of_coreStatement p (CurveHodgeTateWeights.curve_eigensection_count_holds p)
+theorem existsGraphMovingExtension_holds₂ : ExistsMarkedExtensionInstance p := existsGraphMovingExtension_of_coreStatement p (CurveHodgeTateWeights.curve_eigensection_count_holds p)
+theorem localTheoremIff_holds : LocalTheoremIff p := localTheoremIff_of_coreStatement p (CurveHodgeTateWeights.curve_eigensection_count_holds p) (W83.localTheoremOpenSubgroup_of_towerHasBranchPoint p (W82.towerHasBranchPoint_holds₂ p))
+
+end AbsoluteGrothendieck.CurveSurfaceGroup

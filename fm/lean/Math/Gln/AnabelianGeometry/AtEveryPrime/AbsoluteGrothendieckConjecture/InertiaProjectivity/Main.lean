@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.InertiaProjectivity.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.InertiaProjectivity.SectionConsequences.SpecialLiftConsequence
+
+namespace AbsoluteGrothendieck.InertiaProjectiveLifting
+variable (p : ℕ) [Fact p.Prime]
+
+theorem noStableClassCyclotomicH2_holds_atEveryPrime : UnderNoStableClassCyclotomicH2AtEveryPrime p := SectionConsequences.u0h_of_atEveryPrime p (special_lift_exists p)
+
+end AbsoluteGrothendieck.InertiaProjectiveLifting

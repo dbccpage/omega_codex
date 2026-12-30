@@ -1,0 +1,19 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerUnits.Reduction
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerUnits.Hilbert90
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerUnits.RadicandOrders
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerUnits.DivisorClassFiniteness
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerUnits.UnitsFinitelyGenerated
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace SUnitKummerRepresentation
+
+theorem kummerUnits_statement_holds : CrossedMapsToPoints.AuxiliaryStatementTwentyFive :=
+  kummerUnits_of_hilbertNinety_of_orders hilbertNinetyRootsOfUnity_holds kummer_radicand_order_dvd_holds classStatement₂_holds sUnitsFinitelyGenerated₂_holds
+
+end SUnitKummerRepresentation
+end G
+end PadicSections

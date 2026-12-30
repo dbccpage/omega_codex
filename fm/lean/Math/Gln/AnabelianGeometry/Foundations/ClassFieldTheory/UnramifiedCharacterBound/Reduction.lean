@@ -1,0 +1,30 @@
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.UnramifiedCharacterBound.FromCyclotomicDynamics
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.UnramifiedCharacterBound.TwistedFixedBound
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.UnramifiedCharacterBound.InvariantField
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.UnramifiedCharacterLifting.FromFunctionField
+import Gln.AnabelianGeometry.Foundations.FieldTheory.TransportOfStructure.Lifting
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.TwistedConjugation.CyclotomicCharacterPower
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.TwistedConjugation.Dynamics
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.TwistedConjugation.UnramifiedFiniteness
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.FromFunctionField
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.Reduction
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.DivisorOfFunction
+import Gln.AnabelianGeometry.Foundations.Curves.KummerPicardTorsion.KummerRoots
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.FixedField
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.Automorphism
+import Gln.AnabelianGeometry.Foundations.Curves.InertiaFixedRoots.ZeroDivisorConstant
+
+namespace PadicSections
+namespace G
+
+theorem powerRelationKilledByUnramified_of_picardBound (hFun : FunctionFieldOverClosureConstants) (hUnr : RootInertiaFixedIffDivisorDvd) (hFixB : TwistedFixedPicardTorsionBound) :
+    PowerRelationKilledByUnramified := by
+  have hCore : KummerPicardMapExists :=
+    kummerPicardMapExists_of_parts functionHasUniqueDivisorDegZero_holds kummer_root_of_unramified_character geomFixedRootMemField_holds hUnr autInducesDivisorMap_holds constOfNoZerosNoPoles_holds
+  have hB : KummerPicardCorrespondence := kummerPicardCorrespondence_of_functionField hFun hCore
+  have hDyn : NormalizerDynamicsCharBound :=
+    normalizerDynamicsCharBound_of_finite_of_bounded (unramifiedCharsFinite_of_kummerPicard hB geo_holds) (twistedFixedCharsOfStableField_holds hB hFixB normalizerStableFieldExists_holds)
+  exact powerRelationKilledByUnramified_of_dynamics (of_unr_fun hUnr hFun) charBoundClosureTransport_holds powerActsByCyclotomicChar_holds hDyn
+
+end G
+end PadicSections

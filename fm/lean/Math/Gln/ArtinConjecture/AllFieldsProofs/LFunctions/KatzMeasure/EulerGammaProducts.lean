@@ -1,0 +1,36 @@
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.CharacterProduct
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FrobeniusValue
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FrobeniusOrder
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FrobeniusNorm
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FrobeniusBound
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.PlaceSum
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.FibreRegrouping
+import Gln.ArtinConjecture.AllFieldsProofs.ClassFieldTheory.IdeleNorms.NormIndex
+import Gln.ArtinConjecture.AllFieldsProofs.ClassFieldTheory.IdeleNorms.TotallyComplexExtension
+import Gln.ArtinConjecture.AllFieldsProofs.ClassFieldTheory.IdeleNorms.LevelAbove
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.GammaFactorProduct.GammaOffZero
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.GammaFactorProduct.SmoothPartNorm
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.GammaFactorProduct.SmoothPartProduct
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.GammaFactorProduct.SmoothQuasiCharacter
+import Gln.ArtinConjecture.AllFieldsProofs.ClassFieldTheory.IdeleNorms.FiniteIndexOpen
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.GammaFactorProduct.LocalCharacterCount
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.GammaFactorProduct.RestrictionCount
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.GammaFactorProduct.PlacesAbove
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzUniqueness.Profiniteness
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.KatzArtinFormalism.Criticality
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.EulerProductFactorisation.AssemblyStatement
+import Gln.ArtinConjecture.AllFieldsProofs.LFunctions.GammaFactorProduct.AssemblyStatement
+import Gln.ArtinConjecture.AllFieldsProofs.ClassFieldTheory.IdeleNorms.LocalNormIndexStatement
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+namespace ArtinAllFieldsProofs.Z.Final
+open ArtinAllFieldsProofs.Z
+theorem eulerProd (hj : B.HeadEulerProdJoin) : B.HeadEulerProd :=
+  hj ArtinAllFieldsProofs.Z.U.headProfinite_holds ArtinAllFieldsProofs.Z.B.headCharPoly_holds ArtinAllFieldsProofs.Z.B.headFrobSpec_holds ArtinAllFieldsProofs.Z.B.headFrobOrder_holds ArtinAllFieldsProofs.Z.B.headFrobNorm_holds
+    ArtinAllFieldsProofs.Z.B.headFrobBound_holds ArtinAllFieldsProofs.Z.B.headPlaceSum_holds ArtinAllFieldsProofs.Z.B.headTprodFiber_holds ArtinAllFieldsProofs.Z.B.headNormIndex_holds ArtinAllFieldsProofs.Z.B.totallyComplexExtension_holds
+    ArtinAllFieldsProofs.Z.B.headAboveLevel_holds ArtinAllFieldsProofs.Z.B.headCrit_holds
+theorem gammaProd (hj : B.HeadGammaProdJoin) (hl : B.InputLocIndex) : B.HeadGammaProd :=
+  hj hl ArtinAllFieldsProofs.Z.U.headProfinite_holds ArtinAllFieldsProofs.Z.B.totallyComplexExtension_holds ArtinAllFieldsProofs.Z.B.headAboveLevel_holds ArtinAllFieldsProofs.Z.B.headGammaOff0_holds ArtinAllFieldsProofs.Z.B.smoothPartNormComp_holds
+    ArtinAllFieldsProofs.Z.B.smoothPartMul_holds ArtinAllFieldsProofs.Z.B.smoothPartQuasiCharacter_holds ArtinAllFieldsProofs.Z.B.headFinIndexOpen_holds ArtinAllFieldsProofs.Z.B.headBetaCount_holds ArtinAllFieldsProofs.Z.B.headResCount_holds
+    ArtinAllFieldsProofs.Z.B.headPAbove_holds ArtinAllFieldsProofs.Z.B.headNormIndex_holds ArtinAllFieldsProofs.Z.B.headCrit_holds
+end ArtinAllFieldsProofs.Z.Final

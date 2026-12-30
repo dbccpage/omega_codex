@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.FunctionFieldRamification.RamificationAndConjugacy
+import Gln.AnabelianGeometry.Foundations.Valuations.FundamentalIdentity.Main
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaLifting.Main
+
+namespace PadicSections
+namespace G
+
+theorem ramificationFromInertia_and_conjugacy : RamificationFromInertia ∧ ValuationRingConjugacy :=
+  ramification_and_conjugacy_of_fund_of_lift fundamentalIdentityRamification_holds wildInertiaLifting_holds
+
+end G
+end PadicSections

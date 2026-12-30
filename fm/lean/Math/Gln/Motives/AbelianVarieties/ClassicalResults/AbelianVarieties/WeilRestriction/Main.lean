@@ -1,0 +1,15 @@
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.WeilRestriction.ProductOfConjugates
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.WeilRestriction.GaloisAction
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.WeilRestriction.AffineNeighbourhood
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.WeilRestriction.SemilinearQuotient
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.WeilRestriction.GaloisDescent
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.WeilRestriction.QuotientPoints
+import Gln.Motives.AbelianVarieties.ClassicalResults.AbelianVarieties.WeilRestriction.TateModuleCoinduced
+
+namespace AbelianMotives.ClassicalResults₂
+
+theorem weilRestriction : StWeilRestriction :=
+  WeilRes.join WeilRes.product WeilRes.stAction WeilRes.affine WeilRes.quotient WeilRes.descend WeilRes.stPoints
+    WeilRes.tate
+
+end AbelianMotives.ClassicalResults₂

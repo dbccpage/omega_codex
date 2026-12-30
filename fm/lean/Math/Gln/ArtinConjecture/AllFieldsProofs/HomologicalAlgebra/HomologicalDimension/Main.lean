@@ -1,0 +1,66 @@
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.TensorInduction.Statement
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.HomologicalDimension.IntegralEmbedding
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.HomologicalDimension.AwayFromOne
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.TensorInduction.FlatToFree
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.AcyclicModules.MackeyInduction
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.AcyclicModules.NakayamaRim
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.HomologicalDimension.InjectiveHomomorphismMackey
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.HomologicalDimension.RationalInduction
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.AcyclicModules.DimensionShifting
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.TensorInduction.SignedResolutionBound
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.TensorInduction.FreeResolution
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.FiniteDomination.Assembly
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.FiniteDomination.ListEndomorphism
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.FiniteDomination.StandardResolutionEndomorphism
+import Gln.ArtinConjecture.AllFieldsProofs.Adeles.LevelThreeSubgroup.MinkowskiLemma
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.FiniteDomination.HomologyBound
+import Gln.ArtinConjecture.AllFieldsProofs.Adeles.LevelThreeSubgroup.Stabiliser
+import Gln.ArtinConjecture.AllFieldsProofs.Adeles.LevelThreeSubgroup.Compact
+import Gln.ArtinConjecture.AllFieldsProofs.Adeles.LevelThreeSubgroup.FreeOfMinkowski
+import Gln.ArtinConjecture.AllFieldsProofs.Adeles.LevelThreeSubgroup.Open
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.PermutationResolutions.OrbitShapiro
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.PermutationResolutions.Restriction
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.PermutationResolutions.DimensionShift
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.PermutationResolutions.DirectSum
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.PermutationResolutions.TensorExactness
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.PermutationResolutions.ActionBound
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticeChainComplex.BoundarySquareZero
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticeChainComplex.PrismHomotopyBelow
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticeChainComplex.PrismHomotopyAbove
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.PermutationResolutions.Finiteness
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.PermutationResolutions.HomologicalDimension
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticeChainComplex.Acyclicity
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticeChainComplex.LatticeClosure
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticeChainComplex.ChainLength
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticeChainComplex.LatticeInvariance
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticeChainComplex.Assembly
+import Gln.ArtinConjecture.AllFieldsProofs.Lattices.LatticeChainComplex.LatticeStabiliser
+import Gln.ArtinConjecture.AllFieldsProofs.HomologicalAlgebra.PermutationResolutions.OrbitDecomposition
+
+set_option autoImplicit false
+
+namespace ArtinAllFieldsProofs.Dim
+
+theorem bridge_closed : Bridge :=
+  BridgeJoin_holds (Dom3Join_holds u3Open_holds u3Compact_holds (freeActionOfMinkowskiThree_holds minkowskiLevelThreeTorsionFree_holds))
+    levelThreeFixesBasePoint_holds (DomHDJoin_holds domList_holds listStd_holds resBound_holds)
+
+theorem lattice_closed : Lattice :=
+  latJoin_holds chainFacesCompZero_holds latInv_holds latStab_holds latFin_holds latClose_holds
+    (latAcycJoin_holds chainFacesCompZero_holds csHomDown_holds csHomUp_holds latClose_holds)
+
+theorem actionFin_closed : ActionFin :=
+  finJoin_holds (coreJoin_holds actShift_holds (permJoin_holds actSum_holds actOrbit_holds)
+    actTensor_holds) actRestrict_holds
+
+theorem homologicalDimension_bounds : OfInjective ∧ OfFiniteIndex ∧ Rat ∧ Arith :=
+  of_nodes' mackeyInd_holds ofInjOfMackey_holds flatToFree_holds signedInd_holds
+    signedAction_holds nakayamaRim_holds shiftUp_holds bridge_closed lattice_closed
+    actionFin_closed awayOne_holds ratStep_holds arithEmbed_holds
+
+theorem ofInjective_closed : OfInjective := homologicalDimension_bounds.1
+theorem ofFiniteIndex_closed : OfFiniteIndex := homologicalDimension_bounds.2.1
+theorem rat_closed : Rat := homologicalDimension_bounds.2.2.1
+theorem arith_closed : Arith := homologicalDimension_bounds.2.2.2
+
+end ArtinAllFieldsProofs.Dim

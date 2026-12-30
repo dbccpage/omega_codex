@@ -1,0 +1,14 @@
+import Gln.ZilberPink.SiegelEffective.ThetaEquations.CuttingOut
+import Gln.ZilberPink.SiegelEffective.EffectiveHeightBound.Part01
+import Gln.ZilberPink.SiegelEffective.EffectiveHeightBound.Part03
+import Gln.ZilberPink.Siegel.AuxiliaryFunction.Main
+import Gln.ZilberPink.Siegel.HeightBound.GenericPoint.ScalePreliminaries
+
+set_option autoImplicit false
+namespace SiegelEffective.Q
+open SiegelZilberPink
+
+theorem cut_closed : SmallRelationsSuffice :=
+  cut_n (ScaleAuxiliaryFunction.ScaleShear.effectiveAlgebraicBoundFirst_of ScaleAuxiliaryFunction.AuxiliaryCoeffBounds.p1 ScaleAuxiliaryFunction.AuxiliaryFunctionMain.shear ScaleAuxiliaryFunction.ScalePreliminaries.h0 ScaleAuxiliaryFunction.AuxiliaryFunctionMain.h4) (SiegelHeightBound.I.rel_n ScaleAuxiliaryFunction.AuxiliaryCoeffBounds.p1 ScaleAuxiliaryFunction.AuxiliaryFunctionMain.star) ScaleAuxiliaryFunction.ScalePreliminaries.h0 ScaleAuxiliaryFunction.AuxiliaryFunctionMain.h3
+
+end SiegelEffective.Q

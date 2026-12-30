@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.FromBrauerClifford
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.ElementarySubgroups.Main
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.BrauerInduction.Descent
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.CliffordTheory.CliffordTheorem
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.Imprimitivity.Main
+
+namespace PadicSections
+namespace G
+namespace GreenBrauerCharacters
+
+theorem Green_holds : Green :=
+  green_of_brauer_clifford BrauerInductionSpan.inducedSpanHasCoprimeValuedMember_holds BrauerInductionSpan.inducedSpanIntegerDescent_holds cliffordImprimitivitySystem_holds imprimitiveEigenvalueSumInducedCoprime_holds
+
+end GreenBrauerCharacters
+end G
+end PadicSections

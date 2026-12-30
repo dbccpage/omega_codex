@@ -1,0 +1,9 @@
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianMoments.VanishingDerivatives
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianMoments.LocalBound
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianMoments.CauchySchwarzConclusion
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianMoments.Statement
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.GaussianLocalMoments
+def CompactGroupLemmaOfMoments : Prop := LocalMeanDerivativesVanish → LocalMomentBound → ArtinGalois.PW.CompactGroupMomentBounds
+end ArtinGalois.GaussianLocalMoments

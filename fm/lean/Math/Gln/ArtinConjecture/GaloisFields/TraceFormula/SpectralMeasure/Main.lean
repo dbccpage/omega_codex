@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.TraceFormula.SpectralMeasure.Assembly
+import Gln.ArtinConjecture.GaloisFields.TraceFormula.SpectralMeasure.ConfigurationCover
+set_option autoImplicit false
+theorem ArtinGalois.ConditionalImplications.xLam2_holds : ArtinGalois.ConditionalImplications.SliceMeasureOfTowerNorm := ArtinGaloisProofs.SliceSpectralMeasureAssembly.lam_of_cov ArtinGaloisProofs.SliceSpectralMeasureAssembly.datum_eq_configuration

@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.LangTheorem.Reduction
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.LangTheorem.DivisibilityContinuity
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.LangTheorem.Constants
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.LangTheorem.FrobeniusLift
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem langKummerRelationScalingFixed_holds : LangKummerRelationScalingFixed :=
+  kummerRelationScalingFixed_of_parts exists_lift_of_frobenius_power_on_constants adjoinConstantsFiniteField_holds stabilizerContainsFiniteFixer_holds dvdOfFiniteSubfieldLe_holds
+
+end G
+end PadicSections

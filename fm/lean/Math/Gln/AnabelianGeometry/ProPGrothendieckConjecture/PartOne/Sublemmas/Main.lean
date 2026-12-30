@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Sublemmas.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Sublemmas.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Sublemmas.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Sublemmas.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Sublemmas.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Sublemmas.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Sublemmas.Part14
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.PartOne.Sublemmas.Part18
+
+namespace ProPGrothendieck.PlaceModelReduction.L.K
+theorem relativeDegree_all : ProPGrothendieck.MotivicMarkedExtensions.T1.K.FixedClassesGiveGoodModel := placeModelReduction_aux_of_sublemmas (a2_of (secondReductionStatement_of_discs rc_holds (discStatement_of_sizesExist rc_holds) (gr_of rim_holds) to_holds)) b1_holds (c2_of c1_holds) d1_holds (d3_of d2_holds)
+end ProPGrothendieck.PlaceModelReduction.L.K

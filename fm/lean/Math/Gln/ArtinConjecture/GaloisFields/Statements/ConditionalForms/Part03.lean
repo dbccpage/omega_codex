@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ThetaSystems.UniformThetaBounds
+import Gln.ArtinConjecture.GaloisFields.Statements.MassFormula.SpectralMass
+import Gln.ArtinConjecture.GaloisFields.Statements.ThetaSystems.EllipticParameterShape
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def SpectralAssemblyOfSupercuspSupport : Prop := ArtinGalois.EllipticWhittakerLocal.SupercuspidalWhittakerMirabolicSupport → ArtinGalois.AutomorphicHeckeAnalysis.SpectralMassPieces.SchurS → ArtinGalois.BaseChangeLemmaOfInputs.EllPar → ArtinGalois.BaseChangeLemmaOfInputs.SpanLoc → ArtinGalois.BaseChangeLemmaOfInputs.SphericalCuspFormTranslate → ArtinGalois.AutomorphicHeckeAnalysis.Sq.J
+def CuspidalityOfSupercuspSupport : Prop := ArtinGalois.EllipticWhittakerLocal.SupercuspidalWhittakerMirabolicSupport → ArtinGalois.AutomorphicHeckeAnalysis.SpectralMassPieces.SchurS → ArtinGalois.BaseChangeLemmaOfInputs.EllPar → ArtinGalois.BaseChangeLemmaOfInputs.SpanLoc → ArtinGalois.BaseChangeLemmaOfInputs.SphericalCuspFormTranslate → ArtinGalois.AutomorphicHeckeAnalysis.Sq.ThetaCuspidalOfInputs
+end ArtinGalois.ConditionalImplications

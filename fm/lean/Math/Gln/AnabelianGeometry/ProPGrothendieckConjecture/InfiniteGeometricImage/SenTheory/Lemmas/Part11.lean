@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.SenTheory.Assembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.InfiniteGeometricImage.SenTheory.SenOperator.Finiteness
+
+noncomputable section
+namespace ProPGrothendieck.SO.G
+open ProPGrothendieck.SenTheoryCharts ProPGrothendieck.SeriesGrowthTranscendence ProPGrothendieck.PadicSimpsonCocycles AbsoluteGrothendieck AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal Filter Topology Matrix
+open ProPGrothendieck.SurfaceActionWeightCriterion (ClosedProPSurfaceGroup Ac UnramifiedBaseExtension)
+open scoped Pointwise
+theorem senTheoryLemma_holds : SPf := @sen_fin
+theorem senTheory_goal_of_one_input (d0 : D0) : F.ExistsInertiaFamily := senTheory_goal_of_two_inputs d0 senTheoryLemma_holds
+end ProPGrothendieck.SO.G

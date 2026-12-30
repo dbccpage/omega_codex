@@ -1,0 +1,12 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.FamilySlices.SliceTowers
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Slice.Ampleness.Main
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Slice.Sign
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Slice.GaloisSlices
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Purity.Statement
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.FamilySlices.Main
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Slice.TowerLaws
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.Families.Theta.Statement
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.RepresentationExistence
+namespace ArtinSoluble.L.LagrangianBundles.TrueSliceHypotheses
+
+end ArtinSoluble.L.LagrangianBundles.TrueSliceHypotheses

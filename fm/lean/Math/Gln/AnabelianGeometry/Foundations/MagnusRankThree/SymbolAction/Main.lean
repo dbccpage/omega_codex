@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.SymbolAction.DerivationOnSymbols
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.AutomorphismPowers.Main
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.NormalForm.Main
+import Gln.AnabelianGeometry.Foundations.MagnusRankThree.AdaptedNormalWords.Main
+import Gln.AnabelianGeometry.Foundations.MagnusExpansion.SurfaceFiltration
+
+namespace PadicSections
+namespace MagnusRankThree
+open PadicSections.MagnusFiltration
+
+theorem s3actC (hT : InducedEndLetterStep) : ActionThroughLifts :=
+  liftsConjugationAction_of_commutator_raising_bracket_powers (rankThreeSymbolCommutator_of_normalForms PadicSections.MagnusRankThree.rankThreeNormalForms_holds PadicSections.MagnusRankThree.adaptedNormalWords_holds) (rankThreeGeneratorRaising_of_steps PadicSections.MagnusFiltration.s2Step)
+    (derivationBracketAction_of_letterStep hT PadicSections.MagnusRankThree.rankThreeNormalForms_holds PadicSections.MagnusRankThree.adaptedNormalWords_holds PadicSections.MagnusFiltration.s2Step) PadicSections.MagnusRankThree.s3actS4
+
+end MagnusRankThree
+end PadicSections

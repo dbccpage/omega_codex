@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProcyclicMoments.RankTwoExample.ConditionalMain
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProcyclicMoments.RankTwoExample.AbelianCoordinates
+
+namespace AbsoluteGrothendieck.ScaledProcyclicMoments.RankTwoAbelianExample
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem haarRankTwoExample_holds : AbsoluteGrothendieck.ScaledProcyclicMoments.HaarRankTwoExample p := haarRankTwoExample_of_abelian abelian_coordinates_of_isOpen
+
+end
+end AbsoluteGrothendieck.ScaledProcyclicMoments.RankTwoAbelianExample

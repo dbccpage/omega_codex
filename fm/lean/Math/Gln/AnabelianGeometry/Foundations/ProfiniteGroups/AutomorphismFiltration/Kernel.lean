@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.AutomorphismFiltration.KernelDensity
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.AutomorphismFiltration.LevelOneCharacters
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.AutomorphismFiltration.HigherLevelClasses
+
+namespace PadicSections
+namespace G
+namespace AutFiltrationInduction
+
+theorem discrepancyMemNextLevel_holds : AuxiliaryKernelStatement := discrepancyMemNextLevel_of_level_identities level_one_character_identity higher_level_class_identity
+
+end AutFiltrationInduction
+end G
+end PadicSections

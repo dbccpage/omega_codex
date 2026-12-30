@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.Foundations.HarmonicAnalysis.AdelicFourier.Part04
+import Gln.AnabelianGeometry.Foundations.HarmonicAnalysis.AdelicFourier.Part03
+import Gln.AnabelianGeometry.Foundations.HarmonicAnalysis.AdelicFourier.PoissonSummation
+
+namespace PadicSections.G.FunctionFieldLanglands.B2
+
+theorem riemannRochForAdelicFamily_holds : RiemannRochForAdelicFamily := riemann_roch_vector_holds adelic_fourier_orthogonality_holds poisson_summation_holds
+
+end PadicSections.G.FunctionFieldLanglands.B2

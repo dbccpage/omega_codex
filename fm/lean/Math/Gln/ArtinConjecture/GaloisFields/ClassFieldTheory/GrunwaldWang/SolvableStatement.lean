@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianMoments.CauchySchwarzConclusion
+import Gln.ArtinConjecture.GaloisFields.Statements.Hypotheses.GlobalAnalytic
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.GrunwaldWangSolvable
+def GrunwaldWangSolubleOfInputs : Prop := ArtinGalois.AutomorphicAnalyticInputs.Tree → ArtinGalois.LocalGlobalCompatibilityInputs.Main → ArtinGalois.AutomorphicAnalyticInputs.GrunwaldWangSoluble
+end ArtinGalois.GrunwaldWangSolvable

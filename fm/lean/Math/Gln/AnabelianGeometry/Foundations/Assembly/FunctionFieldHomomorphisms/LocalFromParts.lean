@@ -1,0 +1,97 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.FunctionFieldHomomorphisms.LocalStructure
+import Gln.AnabelianGeometry.Foundations.Assembly.FunctionFieldHomomorphisms.InertiaCentraliser
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaElements.InertiaClosure
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ValueComparison.Main
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.TwoPointDivisor
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.ResidueConstant
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.NotInfinitelyDivisible
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FiniteFibres.PowerIntegrality
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FiniteFibres.AlgebraicNumberPlace
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FiniteFibres.TrivialValuationRing
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.FiniteFibres.ProEllImage
+import Gln.AnabelianGeometry.Foundations.Curves.MobiusCoordinate.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.RationalFunctionField.MobiusCoordinate
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelTransport.Continuity
+import Gln.AnabelianGeometry.Foundations.Valuations.PlacesAboveCount.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.ArithmeticPart
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.GeometricPart
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.FinitelyManyPoints
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OpenImage.InertiaPart
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OpenImage.PlaceExistence
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.OpenImage.ConditionalStatement
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MobiusKummerClass.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MobiusKummerClass.ConstantMap
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MobiusKummerClass.ConstantExtension
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MobiusKummerClass.PlacesAboveFinite
+import Gln.AnabelianGeometry.Foundations.FieldTheory.UnramifiedCompositum.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MobiusKummerClass.FiniteConstantField
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerPullback.RootExtraction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MobiusKummerClass.NonconstantCase
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ConstantMapUniqueness.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.MobiusKummerClass.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ConstantMapUniqueness.PowerRelationReduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ConstantMapUniqueness.MissedPlaces
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ConstantMapUniqueness.FiniteAndInfinitePlaces
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ConstantMapUniqueness.FrobeniusPower
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.AdditiveRelation.PairwiseReduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.AdditiveRelation.CommonResidueRestricted
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.AdditiveRelation.Degree
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.AdditiveRelation.Integrality
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.AdditiveRelation.InfinitelyManyPlaces
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.AdditiveRelation.Residue
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.AdditiveRelation.VanishingAtManyPlaces
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.KummerPullback.Assembly
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.Statements
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.CountFromModel
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.FiniteFieldModel
+import Gln.AnabelianGeometry.Foundations.Valuations.FiniteFibres.Statements
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ExponentOne.Reduction
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ProjectiveLineHomomorphism.InertiaCorrespondence
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ProjectiveLineHomomorphism.Main
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusExistence.Main
+
+namespace PadicSections
+namespace G
+
+theorem unpairedPointSubsingleton_of_ratFunc (h2 : RatFuncUnpairedPointSubsingleton) (hKC : ConstantExtensionIsFunctionField₂) (hKG : KummerGaloisElementExists) :
+    UnpairedPointSubsingleton :=
+  unpairedPointSubsingleton_of_kummerChebotarev unitValuesAtInertialPairs_holds h2 picard_divisor_step_holds
+    (kummerChebotarevInfinitePoints_of_mod (kummer_extension_model_of hKC nonconstant_not_prime_power_power hKG)) unit_residue_eq_constant_holds
+
+theorem inertialPairFiberFinite_of_representationPullback (hSourceGaloisDataForLargePrimes : RepresentationPullback) : InertialPairFiberFinite :=
+  inertialPairFiberFinite_of_parts traceSqDivDetIntegralIffOfPowEq_holds existsValuationSubringOverPrime_holds noHitOverTrivialValuation_holds existsHitOverOtherPoint_holds twoPointSeparatingRepresentation_holds hSourceGaloisDataForLargePrimes
+    inertialPairOfNontrivialImage_holds inertiaImageInertialAtConjugate_holds moebius_coordinate_closure galois_group_transport
+
+theorem openImageInTameExtension_of_unpaired_of_fiberFinite (h3 : UnpairedPointSubsingleton) (h4 : InertialPairFiberFinite) : OpenImageInTameExtension :=
+  openImageInTameExtension_of_conditionalOpenImage inertialPairOfNontrivialImage_holds inertialPairUniqueUpToInertia_holds inertialPairEquivariant_holds inertiaImageInertialAtConjugate_holds h3 h4 unramified_degree_bound_holds
+    (of_In openImageInertiaPart_holds)
+
+theorem kummerPowerMatchMoebius_holds : KummerPowerMatchMoebius :=
+  kummerPowerMatchMoebius_of_parts exists_compatible_constant_map constantExtensionIsFunctionField_holds finite_places_above tame_extension_coordinate_change_holds
+
+theorem kummerPullBackOfExponentOne_of_parts (h2 : RatFuncUnpairedPointSubsingleton) (h3 : UnpairedPointSubsingleton) (h4 : InertialPairFiberFinite) (hNC : KummerMatchFunctionNonconstant)
+    (hLang : LangKummerRelationScalingFixed) : KummerPullBackOfExponentOne :=
+  linear_kummer_match_of_scaling
+    (kummerMatchAtEachConstant_of_nonconstant₂ (nonconstantKummerPowerMatch_of_openImage (openImageInTameExtension_of_unpaired_of_fiberFinite h3 h4) kummerPowerMatchMoebius_holds constantsInFiniteField_holds hNC))
+    (constantMapsAgree_of_frobeniusRelated (kummerPowerMatchRatio_of_moebius (openImageInTameExtension_of_unpaired_of_fiberFinite h3 h4) kummerPowerMatchMoebius_holds constantsInFiniteField_holds)
+      (constantMapsFrobeniusRelated_of_powerRelation h2 inertiaImageInertialAtConjugate_holds hitAtInfinityOrBothPoints_holds powerRelationAtFiniteHit_holds powerRelationAtInfiniteHit_holds
+        frobeniusRelatedOfPowerRelation_holds))
+    (kummerMatchScaling_of_pairwiseResidue
+      (kummerValueOfScalingFixed_holds inertialPairOfNontrivialImage_holds inertialPairUniqueUpToInertia_holds inertialPairEquivariant_holds unitValuesOfCompatibleCharacters_holds hLang frobeniusImageAtInertialPair_holds
+        unitAtInertialPair_holds (infinitelyManyPlacesOfFrobenius_holds h2 frobeniusExistsAtValuationRing_holds) integralCongruentToConstant_holds)
+      zeroOfInfinitelyManyZeros_holds)
+
+theorem blockL_of_pullback_of_mobius_of_kummer_of_transport (h2 : RatFuncUnpairedPointSubsingleton) (hKC : ConstantExtensionIsFunctionField₂) (hKG : KummerGaloisElementExists)
+    (hSourceGaloisDataForLargePrimes : RepresentationPullback) (hNC : KummerMatchFunctionNonconstant) (hLang : LangKummerRelationScalingFixed)
+    (hTr : RatFuncRigidityLevelTransport) : BlockL :=
+  have h3 := unpairedPointSubsingleton_of_ratFunc h2 hKC hKG
+  have h4 := inertialPairFiberFinite_of_representationPullback hSourceGaloisDataForLargePrimes
+  ratFunc_rigidity_of_abstract_of_transport
+    (galoisHomToRatFuncRigidity_of_exponent_of_pullBack
+      (galoisHomExponentEqOne_of_congruence (exponentCongruence_of_hit_finiteness h3 h4 inertialPairUniqueUpToInertia_holds (frobeniusFiniteDegreesAtConstants_of_fiberFinite h4)) exponentEqOneOfCongruence_holds)
+      (kummerPullBackOfExponentOne_of_parts h2 h3 h4 hNC hLang))
+    hTr
+
+end G
+end PadicSections

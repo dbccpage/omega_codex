@@ -1,0 +1,4 @@
+import Gln.Results.AllFields.AbelianVarieties.NeronOggShafarevich
+import Gln.Results.AllFields.AbelianVarieties.TateModuleConstituents
+
+set_option autoImplicit false

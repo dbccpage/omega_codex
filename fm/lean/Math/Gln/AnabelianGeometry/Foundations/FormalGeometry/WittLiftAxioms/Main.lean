@@ -1,0 +1,22 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FormalGeometry.WittLiftAxioms.ReductionFromResidueMap
+import Gln.AnabelianGeometry.Foundations.Algebra.TruncatedWittLifts.FiltrationReduction
+import Gln.AnabelianGeometry.Foundations.Algebra.WittLift.FiltrationProperties
+import Gln.AnabelianGeometry.Foundations.Algebra.MultiplicativeFiltration.Main
+import Gln.AnabelianGeometry.Foundations.Algebra.PsiOperator.Main
+import Gln.AnabelianGeometry.Foundations.LocalFields.TeichmullerRing.Residue
+import Gln.AnabelianGeometry.Foundations.Algebra.DerivativeUnit.Main
+import Gln.AnabelianGeometry.Foundations.Algebra.TruncatedWittLifts.SimpleRootUniqueness
+
+namespace PadicSections
+namespace G
+namespace GeoOfAxPf
+
+theorem geoofax_holds : PadicSections.G.WittFunctionFieldModel.GeoOfAx :=
+  PadicSections.G.GeoOfAxGl2.geoOfAx_of_residueMap PadicSections.G.ReductionFiltrationProof.reductionFiltration_holds PadicSections.G.FreeSummandFiltrationProof.freeSummandFiltration_holds
+    PadicSections.G.FiltrationMulShift.filtration_mul_shift_holds PadicSections.G.PsiOperatorMain.psiOperator_statement_holds PadicSections.G.TeichmullerRingResidueProof.teichmullerRingResidue_holds
+    PadicSections.G.DerivativeUnit.derivativeUnit_holds PadicSections.G.ReductionUniqueRoot.redsi_holds
+
+end GeoOfAxPf
+end G
+end PadicSections

@@ -1,0 +1,13 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalKernels.SpectralKernelUniformIndex
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalKernels.SpectralKernelAssembly
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.AutomorphicHeckeAnalysis.L13
+open ArtinGalois.AutomorphicAnalyticInputs ArtinGalois.AdelicMeasuresSpectralDensities ArtinGalois.AsaiFamilyMasses ArtinGalois.SliceCentralCharacter ArtinGalois.EllipticWhittakerLocal DworkFamily.St ArtinGalois.FieldTowers ArtinGalois.AW ArtinGalois.PW ArtinGalois.AW.Places ArtinGalois.BaseChangeLemmaOfInputs ArtinGalois.Aut ArtinGalois.Pair ArtinGalois.Par
+open ArtinGalois.AutomorphicHeckeAnalysis.L8 ArtinGalois.AutomorphicHeckeAnalysis.CompactMirabolicSubgroup ArtinGalois.AutomorphicHeckeAnalysis.LocalSliceBound
+
+def SplitKernelSpectralOfPieces : Prop := ArtinGalois.AutomorphicHeckeAnalysis.DensityLocalMultiplicityOne.IsXPar → ArtinGalois.AutomorphicHeckeAnalysis.SpecialVectorForMirabolic.SpecialVectorExistsMirabolic → Tree → SMa' → SMb' → TrMeas → ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureDensities.SpectralDensityRelations → ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureDensities.LocalWhittakerOnCosets → ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureDensities.InvariantSumOfCosetIndicators →
+  PsiLoc → RightAvg → LocAdjP → MirabolicKernelSpecialSplit → ArtinGalois.AutomorphicHeckeAnalysis.LocalAveragingPieces.WhittakerConjTransport → ArtinGalois.AutomorphicHeckeAnalysis.LocalAveragingPieces.AddCharLocalComponents → ArtinGalois.AutomorphicHeckeAnalysis.L13.KSpecS6
+def InertKernelSpectralOfPieces : Prop := ArtinGalois.AutomorphicHeckeAnalysis.DensityLocalMultiplicityOne.IsXPar → ArtinGalois.AutomorphicHeckeAnalysis.SpecialVectorForMirabolic.SpecialVectorExistsMirabolic → Tree → SMa' → SMb' → TrMeas → ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureDensities.SpectralDensityRelations → ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureDensities.LocalWhittakerOnCosets → ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureDensities.InvariantSumOfCosetIndicators →
+  PsiLoc → RightAvg → LocAdjP → MirabolicAverageSpecial → ArtinGalois.AutomorphicHeckeAnalysis.LocalAveragingPieces.AddCharLocalComponents → ArtinGalois.AutomorphicHeckeAnalysis.L13.KSpecI6
+end ArtinGalois.AutomorphicHeckeAnalysis.L13

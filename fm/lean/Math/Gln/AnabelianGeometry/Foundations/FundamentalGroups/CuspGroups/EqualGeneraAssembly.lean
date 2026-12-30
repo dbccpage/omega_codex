@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.CuspGroups.EqualGenera
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueIsomorphism.Assembly
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueIsomorphism.GaloisLayers
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueIsomorphism.Averaging
+import Gln.AnabelianGeometry.Foundations.Valuations.ResidueIsomorphism.Surjective
+
+namespace PadicSections
+namespace G
+
+theorem layerResidueFieldIso_holds : LayerResidueFieldIso :=
+  layerResidueFieldIso_of_galois_of_averaging galoisLayerResidueSurjective_holds residueAveraging_holds openNormalCore_holds
+
+theorem of_stabF (hStabF : StableRingGoodOnFiniteLayers) : LayerGeneraEqual :=
+  layerGeneraEqual_of_residueFieldIso hStabF layerResidueFieldIso_holds
+
+end G
+end PadicSections

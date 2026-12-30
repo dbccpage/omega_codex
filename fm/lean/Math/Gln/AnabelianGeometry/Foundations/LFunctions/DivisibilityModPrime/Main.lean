@@ -1,0 +1,22 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.LFunctions.ModEllCongruence.FromTraceKummerResidue
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerTheory.Main
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerTheory.Transport
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.RestrictionToInertia.Main
+import Gln.AnabelianGeometry.Foundations.TraceFormula.PicardTorsion.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ConstantExtension.Main
+import Gln.AnabelianGeometry.Foundations.TraceFormula.KummerCoverTrace.Main
+import Gln.AnabelianGeometry.Foundations.LinearAlgebra.TraceIdentities.IsotypicProjection
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace SUnitExceptionalSet
+
+theorem lPolynomialComparisonModPrime_holds : LPolynomialComparisonModPrime :=
+  LFunctionModPrime.lPolynomialComparisonModPrime_of_trace_kummer_residue (LFunctionModPrime.tr_of FrobeniusTraceFormula.traceFormulaModPrimePower_holds ConstantBaseChange.constantFieldExtension_properties_holds LFunctionModPrime.proj_holds) (LFunctionModPrime.kummerDescription_of_transport KummerCharacterTransport.tr_holds) LFunctionModPrime.res_holds
+
+end SUnitExceptionalSet
+end G
+end PadicSections

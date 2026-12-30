@@ -1,0 +1,17 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FieldTheory.CharacterSums.CountOfNewton
+import Gln.AnabelianGeometry.Foundations.FieldTheory.CharacterSums.PowerSums
+import Gln.AnabelianGeometry.Foundations.FieldTheory.CharacterSums.EulerProduct
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FrobeniusFixedPointCount.Main
+import Gln.AnabelianGeometry.Foundations.FieldTheory.FrobeniusFixedPointCount.OneElement
+import Gln.AnabelianGeometry.Foundations.LFunctions.EffectiveDivisorSums.NewtonIdentity
+
+namespace PadicSections
+namespace G
+
+theorem quadraticFamilyCount_holds : QuadraticFamilyCount :=
+  quadraticFamilyCount_of_parts (frobeniusPowFixedRoots_of_per quadraticFixedCountPerElement_holds) quadraticPrimeSumFormula_holds monicPolyEulerProduct_holds
+    EffectiveDivisorNewtonIdentity.newton_holds
+
+end G
+end PadicSections

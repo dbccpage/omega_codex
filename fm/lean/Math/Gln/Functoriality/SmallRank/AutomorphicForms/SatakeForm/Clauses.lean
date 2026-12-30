@@ -1,0 +1,7 @@
+import Gln.Functoriality.SmallRank.AutomorphicForms.SatakeForm.TemperedParameters
+import Gln.Functoriality.SmallRank.PadicGroups.LocalLanglands.MainTheorems
+noncomputable section
+namespace RamanujanSelberg
+theorem b2 : B2 := TemperedSatakeParameter.b2' ⟨AutomorphicTensorProduct.TensorProductFromCohomology.tensorProduct_hypotheses_of LocalLanglandsCorrespondence.Top.coh, LocalLanglandsCorrespondence.Top.localLanglands_supercuspidal⟩
+theorem b3 : B3 := TemperedSatakeParameter.b3' ⟨AutomorphicTensorProduct.TensorProductFromCohomology.tensorProduct_hypotheses_of LocalLanglandsCorrespondence.Top.coh, LocalLanglandsCorrespondence.Top.localLanglands_supercuspidal⟩
+end RamanujanSelberg

@@ -1,0 +1,26 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CoveringCorrespondences.Assembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.PicardAssembly
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.LatticeBasics
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.UniqueMultiplication
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.SaturatedLattice
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.FullSpaceImage
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.ReductionOverDisc
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.FrobeniusRelation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.Nonvanishing
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.AutomorphismShift
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.KummerClasses
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.KummerRoots
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.KummerTransport
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.CoverBase
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.AbsoluteGenusZero.CyclotomicCharacter.GaloisAction
+
+namespace ProPGrothendieck.AbsoluteGenusZero
+open N
+theorem N.assembly_statement_holds : N.CurveActionAssembly := N.curveActionAssembly_of_parts q0_holds q1_holds q2_holds q3_holds q4_holds (q5_of nz_holds as_holds) (q6_of q1_holds q2_holds q4_holds)
+theorem N.lq_holds : CurveActionMainStatement := lq_of s1_holds (s2_of s1_holds) (s3_of s1_holds) (s4_of s1_holds) s5_holds s6_holds N.assembly_statement_holds
+theorem N.nodalCurveReduction_holds₂ : N.ArtinSchreierDiscRankConsequence := N.nodalCurveReduction_of_kummerMapNaturality ge_holds liftingStatement_holds v0_holds (N.curveKummerClass_of_freeValues completeCurveMapsFreeValues_holds) kummerMapNaturality_holds (automorphismSumsCorrespondences_of_germsNatural ge_holds (N.curveKummerClass_of_freeValues completeCurveMapsFreeValues_holds)) constantsAndNormalCovering_holds N.lq_holds
+theorem wildCyclicCoverRigidity_holds (p : ℕ) [Fact p.Prime] : WildCyclicCoverRigidity p := auxiliary_lemma_holds₂ N.nodalCurveReduction_holds₂ p
+theorem z0_holds (p : ℕ) [Fact p.Prime] : Z0 p := genusZeroOfWildRigidity_holds p (wildCyclicCoverRigidity_holds p)
+theorem z0_iff (p : ℕ) [Fact p.Prime] : AA p fun _ v c m => c ↔ m ∧ v := curveGroupCharacterization_holds p (wildCyclicCoverRigidity_holds p)
+end ProPGrothendieck.AbsoluteGenusZero

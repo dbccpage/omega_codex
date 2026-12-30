@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowerBranchPoint.BranchPointExistence
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.BranchPointFromStatements
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.Hypotheses
+
+namespace AbsoluteGrothendieck.W82
+variable (p : ℕ) [Fact p.Prime]
+
+theorem towerHasBranchPoint_holds₂_atEveryPrime : L1.TowerHasBranchPointAtEveryPrime p := towerBranchPoint_implication_atEveryPrime p (towerBranchPoint_hypotheses_atEveryPrime p) (visibleClassFromTower_holds₃_atEveryPrime p)
+
+end AbsoluteGrothendieck.W82

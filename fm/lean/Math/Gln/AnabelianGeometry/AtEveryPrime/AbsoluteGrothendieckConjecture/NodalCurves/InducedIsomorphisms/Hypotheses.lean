@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalCurves.InducedIsomorphisms.Hypotheses
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalCurves.NodalDataFieldStatements
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NonsplitLocalTheorem.Main
+
+namespace AbsoluteGrothendieck.MarkedGraphOfGroups
+variable (p : ℕ) [Fact p.Prime]
+
+theorem induced_isomorphism_inputs_hold_atEveryPrime : InAtEveryPrime p := ⟨CrossedProductExtension.localTheoremOneCusp_holds₂_atEveryPrime p, ProPCurveIsomorphisms.groupIsoFromFieldIsoPosCusps_holds_atEveryPrime p, ProPCurveIsomorphisms.place_stabilisers_holds p, ProPCurveIsomorphisms.field_isomorphisms_holds p, CurveSurfaceGroup.inertia_image_finite_pGroup_holds p,
+  CurveSurfaceGroup.curveGroupExists_holds p, CurveSurfaceGroup.surfaceGroup_marking_holds p, CurveSurfaceGroup.w86_Sec p, CurveSurfaceGroup.w86_Rho p⟩
+
+end AbsoluteGrothendieck.MarkedGraphOfGroups

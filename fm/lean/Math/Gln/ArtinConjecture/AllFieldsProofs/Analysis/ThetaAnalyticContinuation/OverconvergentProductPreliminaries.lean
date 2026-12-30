@@ -1,0 +1,3 @@
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.BoundaryRing.OverconvergentSolutions
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3

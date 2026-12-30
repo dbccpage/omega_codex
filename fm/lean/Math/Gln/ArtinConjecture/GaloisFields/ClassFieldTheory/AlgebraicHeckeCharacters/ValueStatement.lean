@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.AlgebraicHeckeCharacters.Statement
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.SmallPlaceValues.Statement
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.ArtinReciprocityRankOne.HeckeCharacterStatements
+set_option autoImplicit false
+namespace ArtinGalois.Fam
+def HeckeCoefficientField.HeckeCharSatakeAlgebraicReduction : Prop := F8B_hk2.HeckeCharTrivialOfAlmostAll → F8B_hk2.CenParC → HeckeCoefficientField.HeckeCharSatakeParametersAlgebraic
+def HeckeValueAtP.HeckeValueAtPReduction : Prop := F8B_hk2.HeckeCharTrivialOfAlmostAll → F8B_hk2.CenParC → HeckeValueAtP.HeckeCharacterValueAtP
+end ArtinGalois.Fam

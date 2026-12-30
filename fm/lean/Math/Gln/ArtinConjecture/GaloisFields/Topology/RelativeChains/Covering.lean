@@ -1,0 +1,16 @@
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeChains.TwistedComparisonShortVertices
+import Gln.ArtinConjecture.GaloisFields.Topology.TwistedChains.ConjugateLevel
+import Gln.ArtinConjecture.GaloisFields.Lattices.ShortVectors.ShortestVectorLabelling
+set_option autoImplicit false
+noncomputable section
+open ArtinGaloisProofs.TwistedCoverSplit
+
+theorem ArtinGalois.SmallRelativeCycleSubdivision.smallCoverOfSubdivRelZero_holds : ArtinGalois.SmallRelativeCycleSubdivision.SmallCoverOfSubdivRelZero := by
+  unfold ArtinGalois.SmallRelativeCycleSubdivision.SmallCoverOfSubdivRelZero
+  intro hRZ
+  exact ArtinGaloisProofs.TwistedSlabComparison.smallTwistedCoverOfRelZero_holds (ArtinGaloisProofs.v6_cov.twistedComparison_of_slabIntegral hRZ ArtinGaloisProofs.TwistedSlabComparison.twistedChainSlabIntegral_holds) ArtinGaloisProofs.TwistedSlabComparison.latCmp_holds
+
+theorem ArtinGalois.SmallRelativeCycleSubdivision.cover6J_holds : ArtinGalois.SmallRelativeCycleSubdivision.Cover6J := by
+  unfold ArtinGalois.SmallRelativeCycleSubdivision.Cover6J
+  intro hI _ hSF hSm
+  exact twistedCoverLabelOfIndependence_holds hI hSF ArtinGalois.FundamentalChainRealization.shortestVectorLabellingExists_holds (indepT_of hI) (fundExT_of hSF ArtinGalois.FundamentalChainRealization.shortestVectorLabellingExists_holds) hSm

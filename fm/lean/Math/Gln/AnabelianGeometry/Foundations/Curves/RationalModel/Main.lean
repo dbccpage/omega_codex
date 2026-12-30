@@ -1,0 +1,10 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.RationalModel.SeparatingPlaces
+import Gln.AnabelianGeometry.Foundations.Curves.RationalModel.ThirdClause
+import Gln.AnabelianGeometry.Foundations.Curves.RationalModel.FourthCondition
+
+namespace PadicSections.G.ThetaVarieties
+
+theorem gn_holds₃ : PlaceDivisorTowerClause := gn_of_formHasUniformizers_of_formSeparatesPlaces formHasUniformizers_holds formSeparatesPlaces_holds noFunctionOfDegreeOne_holds localRingIsLocalizationOfSpan_holds
+
+end PadicSections.G.ThetaVarieties

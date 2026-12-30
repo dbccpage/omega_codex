@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.UniformWeights.FoxCalculus.SurfaceGroupCriterion
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.UniformWeights.FoxCalculus.LocallyConstantSurjectivity
+
+namespace AbsoluteGrothendieck.UniformWeights.HasFoxDerivativePresentation
+variable (p : ℕ) [Fact p.Prime]
+
+theorem freeQuotientIsSurfaceGroup_holds : FreeQuotientIsSurfaceGroup p := freeQuotientIsSurfaceGroup_criterion p
+
+theorem foxDerivativesOfRelator_holds : Fox_Cut p := foxDerivativesOfRelator_locallyConstant p
+
+end AbsoluteGrothendieck.UniformWeights.HasFoxDerivativePresentation

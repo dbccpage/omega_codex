@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalConstants.BrauerOrthogonality
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.BoundedConductorFiniteness
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalReductions
+def NSt : Prop := ArtinGalois.WeilRepBoundedConductorFiniteness.FinSub → ArtinGalois.ComparisonReductions.NSt
+end ArtinGalois.ConditionalReductions

@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.CapelliSpectralMeasure.DoubleConvolutionIdentity
+set_option autoImplicit false
+
+theorem ArtinGalois.ConditionalImplications.spectralComparisonOfApproxIdentity_holds : ArtinGalois.ConditionalImplications.SpectralComparisonOfApproxIdentity := by
+  unfold ArtinGalois.ConditionalImplications.SpectralComparisonOfApproxIdentity ArtinGalois.BaseChangeLemmaOfInputs.ThirdSpectralMeasureComparison
+  intro hBr hAG hSubgroupTreeOfCharts hKey hAF3 hXM hSp2 hA0 hAppr hSpaceStableUnderDerivatives hS3 uniformSliceProperty
+  exact ArtinGaloisProofs.CapelliSmoothing.spectralMeasureComparison_of_inputs (ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.capReg_of ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.inHLin_holds) hSpaceStableUnderDerivatives
+    (ArtinGalois.AutomorphicHeckeAnalysis.CapelliSmoothingStatements.approximateIdentity_of_central (hAG hBr hAppr uniformSliceProperty hSp2 hS3)) hKey hAF3 hXM hSp2 uniformSliceProperty

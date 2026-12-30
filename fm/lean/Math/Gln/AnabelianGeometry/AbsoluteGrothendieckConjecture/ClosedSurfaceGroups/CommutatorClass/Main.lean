@@ -1,0 +1,58 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.CommutatorClass.IndependentCommutator
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem.I
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SenDataFromTilt.Stmt AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.GaussPointSenTheory.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorFreeProP AbsoluteGrothendieck.ProcyclicUniformWeights
+  AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.IwasawaAlgebraModules AbsoluteGrothendieck.SenOperatorTraceBound AbsoluteGrothendieck.SenSplittingMarkedGroup AbsoluteGrothendieck.CompleteCurveLocalTheorem.L0 Filter Topology AbsoluteGrothendieck.SenSplittingMarkedGroup.OpenGroupFoxCalculus AbsoluteGrothendieck.W72 AbsoluteGrothendieck.FreeProPHodgeTateWeights.ActionMatrices
+noncomputable section
+
+theorem commutator_class_moved (p : ℕ) [Fact p.Prime] : I_Of p := by
+  intro hI hS X M z h3 hF hL l1 l2 a hl ha
+  by_contra hn
+  push Not at hn
+  choose k hk M' hF' hV g1 h1 g2 h2 v hv c1 c2 cv he using hn
+  let U : Ultrafilter ℕ := Ultrafilter.of atTop
+  have hU : (U : Filter ℕ) ≤ atTop := Ultrafilter.of_le _
+  obtain ⟨⟨G1, G2, W⟩, -, hlim⟩ := (isCompact_univ (X := X.F × X.F × X.F)).ultrafilter_le_nhds
+    (U.map fun n => (g1 n, g2 n, v n)) (by simp)
+  have hlim' : Tendsto (fun n => (g1 n, g2 n, v n)) U (𝓝 (G1, G2, W)) := hlim
+  have t1 : Tendsto g1 U (𝓝 G1) := (continuous_fst.tendsto _).comp hlim'
+  have t2 : Tendsto g2 U (𝓝 G2) := (continuous_snd.fst.tendsto _).comp hlim'
+  have t3 : Tendsto v U (𝓝 W) := (continuous_snd.snd.tendsto _).comp hlim'
+  have hc : ∀ {u : ℕ → M.B} {l : M.B}, (∀ n, Cong (k n) (u n) l) → ∀ j, ∀ᶠ n in (U : Filter ℕ), Cong j (u n) l :=
+    fun h j => hU ((eventually_ge_atTop j).mono fun n hn i => (pow_dvd_pow _ (hn.trans (hk n))).trans (h n i))
+  obtain ⟨a1, b1⟩ := mem_and_ab_eq_of_tendsto_of_cong₂ M t1 h1 (hc c1)
+  obtain ⟨a2, b2⟩ := mem_and_ab_eq_of_tendsto_of_cong₂ M t2 h2 (hc c2)
+  obtain ⟨a3, b3⟩ := mem_and_ab_eq_of_tendsto_of_cong₂ M t3 hv (hc cv)
+  obtain ⟨a4, b4⟩ := commutator_mem_and_ab_eq_zero₂ M a1 a2
+  set C := G1 * G2 * G1⁻¹ * G2⁻¹ with hC
+  obtain ⟨a5, b5⟩ := commutator_mem_and_ab_eq_zero₂ M a3 a4
+  have tc : Tendsto (fun n => g1 n * g2 n * (g1 n)⁻¹ * (g2 n)⁻¹) U (𝓝 C) := ((t1.mul t2).mul t1.inv).mul t2.inv
+  have ty := ((t3.mul tc).mul t3.inv).mul tc.inv
+  have key : ∀ (j : ℕ) (V' : Subgroup X.F), M.IsModPowerKernel j V' →
+      ∃ hy : W * C * W⁻¹ * C⁻¹ ∈ V', ∀ φ ∈ HomsOfWeight₂ p X.ρ V' 1, φ ⟨_, hy⟩ = 0 := by
+    intro j V' hV'
+    refine ⟨(hV' _).mpr ⟨a5, fun i => by simp [b5]⟩, fun φ hφ => ?_⟩
+    obtain ⟨H, -, -, hφc, -⟩ := id hφ
+    have hcl : IsClosed (Subtype.val '' {x : V' | φ x = 0}) :=
+      (Subgroup.isClosed_of_isOpen _ (isOpen_of_isModPowerKernel₂ M hV')).isClosedMap_subtype_val _
+        (isClosed_eq hφc.1 continuous_const)
+    obtain ⟨u, hu, e⟩ := hcl.mem_of_tendsto ty (hU ((eventually_ge_atTop j).mono fun n hn => by
+      have hle : (M' n).V ≤ V' := fun x hx => (hV' x).mpr
+        ⟨((hV n x).mp hx).1, fun i => (pow_dvd_pow _ (hn.trans (hk n))).trans (((hV n x).mp hx).2 i)⟩
+      obtain ⟨d1, d2⟩ := commutator_mem_and_ab_eq_zero₂ M (h1 n) (h2 n)
+      obtain ⟨d3, d4⟩ := commutator_mem_and_ab_eq_zero₂ M (hv n) d1
+      have m1 := (hV n _).mpr ⟨d1, fun i => by simp [d2]⟩
+      have m3 := (hV n _).mpr ⟨d3, fun i => by rw [d4]; simp⟩
+      have m2 := (M' n).V.mul_mem m3 m1
+      rw [inv_mul_cancel_right] at m2
+      refine ⟨⟨_, hle m3⟩, ?_, rfl⟩
+      refine (hF' n ⟨_, m3⟩).mp ?_ _ (restrict_mem_Hw₂ hle hφ)
+      show (M' n).ab _ = 0
+      rw [ab_mul_eq_add₂ _ m2 ((M' n).V.inv_mem m1), ab_inv_eq_neg _ m1, he n, add_neg_cancel]))
+    rw [← hu]
+    exact congrArg φ (Subtype.ext e.symm)
+  exact false_of_linearIndependent_of_forall_isModPowerKernel M hI h3 ⟨G1, a1⟩ ⟨G2, a2⟩ ⟨W, a3⟩ ⟨C, a4⟩ ⟨_, a5⟩ rfl rfl (b1.symm ▸ b2.symm ▸ hl) (b3.symm ▸ ha)
+    fun j V' hV' => ⟨(key j V' hV').1, hS X M z hF hL _ key j V' hV'⟩
+
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem.I

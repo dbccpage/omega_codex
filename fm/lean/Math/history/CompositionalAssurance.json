@@ -1,0 +1,8 @@
+{
+  "files": {
+    "CompositionalAssurance/Basic.lean": {"blob": "98cb84c37cb3975456fbe7268c4ee8c3843bcddb", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "CompositionalAssurance/CarrierCollision.lean": {"blob": "1ce2bec831656e7e596925b1e2df652196ae9380", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "CompositionalAssurance/EvaluatedPathKernel.lean": {"blob": "36c2616011f8757b1adaf37fc054b2feedb62fd4", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""},
+    "CompositionalAssurance/MasterSoundness.lean": {"blob": "f3cbc8e3c7e5c198db91f836cf758d7dc78d91b5", "first_seen_date": "2026-12-30", "last_updated_date": "2026-12-30", "source": "omega_codex", "upstream_commit": ""}
+  }
+}

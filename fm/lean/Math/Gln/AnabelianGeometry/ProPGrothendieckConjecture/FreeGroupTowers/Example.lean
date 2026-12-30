@@ -1,0 +1,7 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FreeGroupTowers.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.FreeGroupTowers.CharacterTrivialOnInertia
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.LineCharacters.Main
+
+namespace ProPGrothendieck.FreeGroupTowers
+theorem freeProPExtensionExample_holds : FreeProPExtensionExample := memQ_of_towerRestriction allTowerRestriction_holds aGK_holds extensionTowerCorrespondence_holds topExteriorPowerCharacter_holds core_holds₂ fl_holds₂ z1_holds₂
+end ProPGrothendieck.FreeGroupTowers

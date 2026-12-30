@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.ChartSolutions.SolutionOnFixer
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.Charts.Derivation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.ChartSolutions.Recentring
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.PadicSimpson.ChartSolutions.OpenAction
+
+namespace ProPGrothendieck.PadicSimpsonCocycles
+theorem firstAuxiliaryReduction_of_hypotheses : W0 → RestrictionSmallCharts → DL → FieldOnChart₂ → FirstAuxiliaryReduction := fun w re dl he => firstAuxiliaryReduction_of_operatorCanonicalOnCircle w re he (circle_charts_with_derivation_of_base w) (restriction_to_small_circles_of_base w re dl) (operatorCanonicalOnCircle_of_hypothesis w)
+end ProPGrothendieck.PadicSimpsonCocycles

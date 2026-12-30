@@ -1,0 +1,2 @@
+import Gln.Functoriality.Statements.AutomorphicForms.BaseChangeCuspidality.GaloisConjugate
+import Gln.Functoriality.AdmissibleClasses.CuspidalityCriteria.Main

@@ -1,0 +1,15 @@
+import Gln.Functoriality.Statements.ArchimedeanExactness.TwistedGammaFactor
+import Gln.Functoriality.Statements.ArchimedeanExactness.GammaFactorSeparation
+import Gln.Functoriality.Statements.ArchimedeanExactness.WeakAutomorphicInduction
+import Gln.Functoriality.Statements.ArchimedeanExactness.TwistedRestriction
+import Gln.Functoriality.Statements.ArchimedeanExactness.WeakBaseChange
+import Gln.Functoriality.Statements.ArchimedeanExactness.PairParameters
+import Gln.Functoriality.Statements.ArchimedeanExactness.BrauerInduction
+import Gln.Functoriality.Statements.ArchimedeanExactness.ArtinEulerFactors
+import Gln.Functoriality.Statements.ArchimedeanExactness.MackeyInducedCharacter
+import Gln.Functoriality.Statements.ArchimedeanWeilGroups.ParametersAndTraces
+namespace ArchimedeanWeilGroup
+theorem weak_lifts_exact_at_infinite_places : WeakLiftArchimedeanExactness := gx (gLoc w5)
+theorem infAll : AdmissibleField.In.InfAll :=
+  ⟨infInd weak_lifts_exact_at_infinite_places w5, infRes (resId weak_lifts_exact_at_infinite_places w5 (infInd weak_lifts_exact_at_infinite_places w5)) w5, infTen weak_lifts_exact_at_infinite_places w5, infArt weak_lifts_exact_at_infinite_places w5 brG mackeyInducedCharacter_holds artEul⟩
+end ArchimedeanWeilGroup

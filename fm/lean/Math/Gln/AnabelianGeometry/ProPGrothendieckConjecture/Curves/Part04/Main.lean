@@ -1,0 +1,22 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part12
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part14
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part07
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part06
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part05
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part11
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part16
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part17
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Mean
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.Part04.Part04
+
+namespace ProPGrothendieck.CurveTowers.F
+theorem kummerNormalForm_holds : KummerNormalForm := kummerNormalForm_of s0_holds
+theorem y_ST : ST := st_of s0_holds
+theorem y_ET : UnramifiedStepLemma := et_of s0_holds
+theorem allLayersSmoothWithCoordinate_holds : AllLayersSmoothWithCoordinate := allLayersSmoothWithCoordinate_of s0_holds kummerNormalForm_holds y_ST y_ET
+theorem kummerFormExists_holds : KummerFormExists := kummerFormExists_of allLayersSmoothWithCoordinate_holds
+theorem gm_head : GeometricMeansOfLeads ∧ LeadingTermsFormGroup₂ ∧ LeadingTermTraces := ⟨gm_of (xa_of allLayersSmoothWithCoordinate_holds kummerFormExists_holds) (g2_of s0_holds kummerNormalForm_holds y_ST y_ET allLayersSmoothWithCoordinate_holds kummerFormExists_holds (meanOfTwoLeadingTerms_of s0_holds kummerNormalForm_holds y_ST) leadNormsLemma_holds (leadDivisionLemma_of_kummerNormalForm s0_holds kummerNormalForm_holds y_ST y_ET allLayersSmoothWithCoordinate_holds kummerFormExists_holds) (xa_of allLayersSmoothWithCoordinate_holds kummerFormExists_holds)), xa_of allLayersSmoothWithCoordinate_holds kummerFormExists_holds, leadingTermTraces_of allLayersSmoothWithCoordinate_holds kummerFormExists_holds⟩
+end ProPGrothendieck.CurveTowers.F

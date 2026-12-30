@@ -1,0 +1,5 @@
+import Gln.Reciprocity.FontaineMazur.Automorphy.LocalGlobalCompatibility.Main
+import Gln.Reciprocity.FontaineMazur.Conclusions.Automorphy
+import Gln.Reciprocity.FontaineMazur.Conclusions.EllipticCurves
+
+theorem FontaineMazurTheory.matchEverywhere : FontaineMazurTheory.GeometricRepresentationsMatchEverywhere := FontaineMazurTheory.geometricRepresentationsMatchEverywhere

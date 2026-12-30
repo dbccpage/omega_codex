@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LocalGlobalCompatibility.HeckeStatement
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.LocalGlobalCompatibility.InductionReduction
+set_option autoImplicit false
+open NumberField IsDedekindDomain Filter Polynomial Topology Matrix
+open scoped Classical Pointwise
+noncomputable section
+
+theorem ArtinGalois.Fam.HeckeWeakInduction.heckeWeakInductionReduction_holds : ArtinGalois.Fam.HeckeWeakInduction.HeckeWeakInductionReduction := by
+  unfold ArtinGalois.Fam.HeckeWeakInduction.HeckeWeakInductionReduction
+  exact ArtinGaloisProofs.InductionPolynomialRoots.main

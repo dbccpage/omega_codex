@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.SmoothCurveNoNode
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NodalSurfaceGroups.NodeTower
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.LocalTheoremCompleteCurves
+
+namespace AbsoluteGrothendieck.NodalSurfaceGroup
+variable (p : ℕ) [Fact p.Prime]
+
+theorem smoothCurveGroupNoNode_holds₂_atEveryPrime : ClosedSurfaceTowers.N.SmoothCurveGroupNoNodeAtEveryPrime p := LocalTheoremCompleteCurves₂.smoothCurveGroupNoNode_of_nodeGivesBranchPoint_atEveryPrime p (nodeGivesBranchPoint_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.NodalSurfaceGroup

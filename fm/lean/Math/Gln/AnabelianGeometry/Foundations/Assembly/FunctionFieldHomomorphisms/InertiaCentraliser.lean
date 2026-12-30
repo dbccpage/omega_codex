@@ -1,0 +1,19 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaElements.ConjugateIntoCentraliser
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaElements.CentraliserReduction
+import Gln.AnabelianGeometry.Foundations.Valuations.InertiaElements.TameFromCentraliser
+import Gln.AnabelianGeometry.Foundations.FieldTheory.RationalFunctionField.IsFunctionField
+import Gln.AnabelianGeometry.Foundations.Valuations.TameInertia.FunctionFieldClosure
+import Gln.AnabelianGeometry.Foundations.Valuations.TameInertia.Commutation
+
+namespace PadicSections
+namespace G
+
+theorem inertia_centralizing_conjugate : InertiaCentralizingConjugate := inertia_centralizing_conjugate_of_tame tame_inertia_conj_commute inertialPair_inertia_commute
+
+theorem inertiaImageInertialAtConjugate_holds : InertiaImageInertialAtConjugate := inertiaImageInertialAtConjugate_of_centralizing functionFieldGaloisInertia_holds ratFunc_isFunctionField inertia_centralizing_conjugate
+
+theorem inertialPairUniqueUpToInertia_holds : InertialPairUniqueUpToInertia := inertialPairUniqueUpToInertia_of_l1d inertia_centralizing_conjugate ratFunc_isFunctionField functionFieldGaloisInertia_holds
+
+end G
+end PadicSections

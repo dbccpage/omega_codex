@@ -1,0 +1,34 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.AlmostPurity.Main
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.AlmostPurity.Inertia
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.AlmostPurity.InertiaSum
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Towers.Cyclotomic
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.AlmostPurity.ApproximatePowers
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.AlmostPurity.Unramified
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.AlmostPurity.AlgebraicClosureDescent
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Charts.DiscretePoints
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Charts.ChartRing
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Charts.ChartRingFinite
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.SurfaceGroupActions.SenTheory.Charts.UniformContinuity
+
+
+noncomputable section
+
+namespace ProPGrothendieck.SenTheoryCharts
+open NormedSpace IntermediateField Polynomial AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal Filter
+open scoped Pointwise Topology
+
+theorem cy_holds₂_atEveryPrime : CyclotomicTowerNormsAtEveryPrime := cyclic_auxiliary_statement_holds_atEveryPrime
+
+theorem mo_of_ev_ku_lp_gm_atEveryPrime : PlaceValuesAndConjugacyAtEveryPrime → KummerTowerGroupAtEveryPrime → LaurentPolynomialChartBoundAtEveryPrime → MaximumPrinciple₂AtEveryPrime → CompletedChartRingExistsAtEveryPrime := completedChartRingExists_of_maximumPrinciple_atEveryPrime
+
+theorem uc_of_ev_ku_lp_gm_atEveryPrime : PlaceValuesAndConjugacyAtEveryPrime → KummerTowerGroupAtEveryPrime → LaurentPolynomialChartBoundAtEveryPrime → MaximumPrinciple₂AtEveryPrime → UnramifiedContinuityAtEveryPrime := uniformContinuity_of_maximumPrinciple_atEveryPrime
+
+theorem rr_of_ev_cy_ku_lp_gm_atEveryPrime : PlaceValuesAndConjugacyAtEveryPrime → CyclotomicTowerNormsAtEveryPrime → KummerTowerGroupAtEveryPrime → LaurentPolynomialChartBoundAtEveryPrime → MaximumPrinciple₂AtEveryPrime → ChartRingPropertiesAtEveryPrime := fun a b c d e => rr_of_ev_cy_ku_lp_gm_rra_atEveryPrime a b c d e (rra_of_ev_cy_ku_lp_gm_atEveryPrime a b c d e)
+
+theorem ga_of_ev_ku_lp_gm_atEveryPrime : PlaceValuesAndConjugacyAtEveryPrime → KummerTowerGroupAtEveryPrime → LaurentPolynomialChartBoundAtEveryPrime → MaximumPrinciple₂AtEveryPrime → GeometricTowerGroupStatementAtEveryPrime := fun a b c d => geometricTowerGroupStatement_of_kummerTowerGroup_atEveryPrime a b c d tameCover_conjugateAbs
+
+theorem gb_of_ev_ku_ga_atEveryPrime : PlaceValuesAndConjugacyAtEveryPrime → KummerTowerGroupAtEveryPrime → GeometricTowerGroupStatementAtEveryPrime → TowerGroupStatementAtEveryPrime := fun a b c => towerGroupStatement_of_geometricTowerGroupStatement_atEveryPrime a b c gba_holds_atEveryPrime
+
+theorem almostPurity_of_towerGroupStatement_atEveryPrime : PlaceValuesAndConjugacyAtEveryPrime → CyclotomicTowerNormsAtEveryPrime → KummerTowerGroupAtEveryPrime → MaximumPrinciple₂AtEveryPrime → ChartRingPropertiesAtEveryPrime → IntegralClosureProjective → TraceDualSize → InertiaLifting → TowerGroupStatementAtEveryPrime → ChartAlmostPurityAtEveryPrime := fun a b c d e f g h i => tameCover_ap0_atEveryPrime a b c d i (tameCover_almostPurity_atEveryPrime a b c d e f g h)
+
+end ProPGrothendieck.SenTheoryCharts

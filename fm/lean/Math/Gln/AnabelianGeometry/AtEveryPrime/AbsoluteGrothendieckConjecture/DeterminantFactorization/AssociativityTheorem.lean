@@ -1,0 +1,25 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DeterminantFactorization.AssociativityTheorem
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.DeterminantFactorization.SurfaceGroups.WeightOneClosed
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.DeterminantFactorization.WeightDecompositionBounds.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.DeterminantFactorization.IntegralLogarithm.EvaluationRules
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.DeterminantFactorization.CocycleSupports.LevelWeights
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.DeterminantFactorization.SenWeights.WeightRules
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.DeterminantFactorization.SenWeights.HomomorphismWeight
+
+
+namespace AbsoluteGrothendieck.DeterminantFactorization
+variable (p : ℕ) [Fact p.Prime]
+
+theorem w64_EV_atEveryPrime : GroupRingEvaluationRulesAtEveryPrime p := IntegralLogarithm₃.groupRingEvaluationRules_holds_atEveryPrime
+
+theorem senWeightRules_holds_atEveryPrime : SenWeightRulesAtEveryPrime p := SenWeights.senWeight_rules_holds_atEveryPrime p
+
+theorem homWeightExistsUnique_holds₂_atEveryPrime : HomWeightExistsUniqueAtEveryPrime p := SenWeights.homWeightExistsUnique_holds_atEveryPrime p
+
+theorem levelWeightCoefficients_holds_atEveryPrime : LevelWeightCoefficientsAtEveryPrime p := CocycleSupports.levelWeightCoefficients_of_weight_rules_atEveryPrime (w64_EV_atEveryPrime p) (senWeightRules_holds_atEveryPrime p)
+
+theorem weightOneHomClosed_holds₂_atEveryPrime : WeightOneHomClosedAtEveryPrime p := ProPSurfaceGroups.weightOneHomClosed_holds_atEveryPrime p
+
+theorem weightOneFixedVector_holds_atEveryPrime : WeightOneFixedVectorAtEveryPrime p := Hi.hi_main_atEveryPrime
+
+end AbsoluteGrothendieck.DeterminantFactorization

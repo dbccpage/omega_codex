@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.HighRankBound.HighRankTheorem
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.AbsoluteBounds
+set_option autoImplicit false
+
+theorem ArtinGalois.MeanValueTheory.high_holds : ArtinGalois.MeanValueTheory.High := ArtinGaloisProofs.A6High.high_main ArtinGalois.FactorConvergenceClaims.fAbs_holds ArtinGalois.FactorConvergenceClaims.fLeg_holds

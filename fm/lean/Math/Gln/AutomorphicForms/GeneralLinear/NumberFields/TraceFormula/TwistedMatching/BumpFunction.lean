@@ -1,0 +1,14 @@
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.TraceFormula.TwistedTraceFormula.Steps
+import Gln.AutomorphicForms.GeneralLinear.NumberFields.TraceFormula.TwistedMatching.BumpAutocorrelation
+
+open NumberField MeasureTheory
+open scoped Classical Matrix.Norms.Operator
+
+namespace GeneralLinearForms.TwistedTrace
+open GeneralLinearForms.SymmetricFunctions GeneralLinearForms.RankinSelbergDefinitions
+
+theorem s_bump (k : Type) [Field k] [NumberField k] : St_bump k := fun m i b ν h =>
+  have := FiniteDimensional.complete ℝ (Matrix (Fin m) (Fin m) (EE k))
+  @BumpAutocorrelation.bump (Matrix (Fin m) (Fin m) (EE k)) _ _ _ this i b ν h
+
+end GeneralLinearForms.TwistedTrace

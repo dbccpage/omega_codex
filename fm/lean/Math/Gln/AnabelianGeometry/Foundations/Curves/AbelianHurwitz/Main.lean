@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.AbelianHurwitz.Assembly
+import Gln.AnabelianGeometry.Foundations.Curves.AbelianHurwitz.KummerChain
+import Gln.AnabelianGeometry.Foundations.Curves.AbelianHurwitz.Step
+import Gln.AnabelianGeometry.Foundations.Curves.AbelianHurwitz.Unramified
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem unramifiedAbelianHurwitz_holds : UnramifiedAbelianHurwitz :=
+  unramifiedAbelianHurwitz_of_kummer_chain kummerIntermediateFieldChain_holds unramifiedIntermediateStep_holds unramifiedKummerDivisorDivisible_holds
+
+end G
+end PadicSections

@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalStatements.BaseChangePart01
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.CompanionIsometry.Reduction
+set_option autoImplicit false
+theorem ArtinGalois.ConditionalReductions.monomialFactorReduction_holds : ArtinGalois.ConditionalReductions.MonomialFactorReduction := by
+  unfold ArtinGalois.ConditionalReductions.MonomialFactorReduction
+  exact ArtinGaloisProofs.TensorDualHomDimension.head

@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.PairFactors.SourceFactorSize
+set_option autoImplicit false
+
+theorem ArtinGalois.FactorConvergenceClaims.fAbs_holds : ArtinGalois.FactorConvergenceClaims.InteractionAbsolutelyConvergent := ArtinGaloisProofs.FactorAbsoluteConvergence.fAbs_proof
+
+theorem ArtinGalois.FactorConvergenceClaims.fLeg_holds : ArtinGalois.FactorConvergenceClaims.LegSizeBounds := ArtinGaloisProofs.FactorAbsoluteConvergence.fLeg_proof

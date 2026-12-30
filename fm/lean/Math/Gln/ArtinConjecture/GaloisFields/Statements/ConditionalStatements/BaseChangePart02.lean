@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalConstants.InducedCharacterStatements
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.UnramifiedComparison
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.RanksAndTraces
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalReductions
+def InductionLemmaOfWeilDeligne : Prop := ArtinGalois.EL.WDa → ArtinGalois.AbelianUnramifiedComparison.WDe → ArtinGalois.AbelianUnramifiedComparison.Deg → ArtinGalois.EL.PrescribedLocalFields → ArtinGalois.AbelianUnramifiedComparison.ComparisonOverAbelianTotallyReal → ArtinGalois.FamilyRanksAndTraces.Ranks → ArtinGalois.LocalConstantInductionReductions.InductionLemmaOfLocalConstants
+end ArtinGalois.ConditionalReductions

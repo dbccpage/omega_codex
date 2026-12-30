@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusDegree.OfParts
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusDegree.TrivialLPart
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusDegree.ActionOnConstants
+
+namespace PadicSections
+namespace G
+
+theorem frobeniusValueComparison_of_frobeniiEqualDegree (hE : FrobeniiEqualDegree) : FrobeniusValueComparison := frobeniusValueComparison_of_parts kummerVanishingTrivialPart_holds hE partnerRaisesConstants_holds
+
+end G
+end PadicSections

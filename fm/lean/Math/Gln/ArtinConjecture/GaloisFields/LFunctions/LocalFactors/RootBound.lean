@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalParameters.LuoRudnickSarnakBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LocalFactors.RootBoundFromExponents
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.LuoRudnickSarnakRootBound.rootBdN_holds : ArtinGalois.AutomorphicHeckeAnalysis.LuoRudnickSarnakRootBound.RootBdN := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.LuoRudnickSarnakRootBound.RootBdN
+  exact ArtinGaloisProofs.InverseRootBound.rootBound_of_exponentBound

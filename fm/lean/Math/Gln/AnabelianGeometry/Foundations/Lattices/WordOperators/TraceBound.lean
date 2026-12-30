@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.WordOperators.FixedFromValuationBound
+import Gln.AnabelianGeometry.Foundations.Lattices.WordOperators.ScalarBound
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace WittIntegralReciprocalRoots
+
+theorem fixedWordsExistence_holds : FixedWordsExistence := WordOperatorStatements.fixedWordsExistence_of_mu (WordOperatorStatements.patternValuationBound_of_model Hzk.R1c_holds)
+
+end WittIntegralReciprocalRoots
+end G
+end PadicSections

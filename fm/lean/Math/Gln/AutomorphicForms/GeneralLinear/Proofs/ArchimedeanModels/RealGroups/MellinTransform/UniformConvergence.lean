@@ -1,0 +1,9 @@
+import Gln.AutomorphicForms.GeneralLinear.Proofs.ArchimedeanModels.RealGroups.MellinTransform.Convergence
+
+noncomputable section
+namespace GeneralLinearForms.Proofs₂.MellinConvergenceAuxiliary
+open GeneralLinearForms.ArchimedeanModels
+
+theorem main : ArchimedeanWhittakerIntegrals.ModulusCharacterKernelRules → ArchimedeanWhittakerIntegrals.UnitsIntegralIsHaar → FunctionalCoefficientsSmooth → WhittakerMellinAbsoluteBound := MellinTransformConvergence.whittakerMellinAbsoluteBound_of
+
+end GeneralLinearForms.Proofs₂.MellinConvergenceAuxiliary

@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalConstants.BrauerOrthogonality
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.Globalization
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalReductions
+def GlobalizationOfKrasner : Prop := ArtinGalois.E.OpsEx → ArtinGalois.LocalGlobalisation.KrasnerGlobalisation → ArtinGalois.LocalGlobalisation.HkExt → ArtinGalois.LocalGlobalisation.LocalBrauerInduction → ArtinGalois.ComparisonReductions.GlobalizationOfLocalGlobal
+end ArtinGalois.ConditionalReductions

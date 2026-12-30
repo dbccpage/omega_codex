@@ -1,0 +1,20 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ConstantClasses.EigensectionFreeness.GramEntries
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.OneCuspVector.IntermediateStatements
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.OneCuspVector.Freeness.Eigensections
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Pd
+open AbsoluteGrothendieck.ConstantClassPlane AbsoluteGrothendieck.ConstantClassPlane.Free
+open AbsoluteGrothendieck.L0 AbsoluteGrothendieck.PadicPeriodAnalysis.Defs Filter Topology Matrix
+noncomputable section
+
+variable {p : ℕ} [Fact p.Prime] {h R : ℕ}
+
+theorem gram_exists_bP_eq_X_mul_C (D : PDc p h R) {n : ℕ} {v w : Fin R → IteratedPowerSeries D.K} (hv : v ∈ eigensectionSubmodule D n D.x True) (hw : w ∈ eigensectionSubmodule D n D.x True) :
+    ∃ c : TT D.K (D.ρ n), bP D.Bm v w = PowerSeries.X * PowerSeries.C (c : PowerSeries D.K) := by
+  have h1 := Ep_bP_of_mem_eigensections D hv hw
+  rw [sub_self, map_zero, zero_mul, add_zero, one_mul] at h1
+  obtain ⟨c, hc, e⟩ := eq_X_mul_C_of_planeEulerOperator_eq_self D.toPB ((fr_mem _ _ _).1 (bP_mem_frA D hv.1 hw.1)) h1
+  exact ⟨⟨c, (fr_TT_iff (D.ρ_pos n) _).2 hc⟩, e⟩
+
+end
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Pd

@@ -1,0 +1,11 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.Assembly
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.DualConductor
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.EntireDualForm
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.InducedOftenGood
+def OftenGoodOfConductorBounds : Prop := ArtinGalois.AutomorphicAnalyticInputs.Tree → ArtinGalois.LocalGlobalCompatibilityInputs.Main → ArtinGalois.AutomorphicAnalyticInputs.GrunwaldWangSoluble → ArtinGalois.AutomorphicAnalyticInputs.MuellerSpehFixedFormBound → ArtinGalois.AutomorphicAnalyticInputs.TensorConductorInequality →
+  ArtinGalois.EllipticWhittakerLocal.EllipticParameterPrimeRank → ArtinGalois.TwistedNonvanishingTowers₂.SumWeakBaseChangeLemma → ArtinGalois.InducedDatumApproximation.TemperedAtUnramifiedPlaces → ArtinGalois.AutomorphicAnalyticInputs.RankinSelbergFinitePart → ArtinGalois.AutomorphicAnalyticInputs.RankinSelbergFunctionalEq → ArtinGalois.DualConjugateEpsilonShape.DualConj →
+  ArtinGalois.DualConjugateEpsilonShape.EpsShape → ArtinGalois.BaseChangeIntermediate.NearPar → ArtinGalois.AutomorphicAnalyticInputs.StrongMultiplicityOne₆ → ArtinGalois.AutomorphicAnalyticInputs.ConductorInfCharCompat → ArtinGalois.AutomorphicAnalyticInputs.CondEps → ArtinGalois.FamilyConductorBounds.DualCond →
+  ArtinGalois.ExactCyclicBaseChange.CycEx → ArtinGalois.RamifiedPlaceBounds.LocBdW → ArtinGalois.RamifiedPlaceBounds.RamifiedConductorPartBound → ArtinGalois.RamifiedPlaceBounds.MemCondW → ArtinGalois.TwistedNonvanishingTowers₂.TowerMembersOftenGood
+end ArtinGalois.InducedOftenGood

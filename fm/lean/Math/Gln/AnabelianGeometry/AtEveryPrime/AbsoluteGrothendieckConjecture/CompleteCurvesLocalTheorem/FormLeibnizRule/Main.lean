@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.FormLeibnizRule.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.SenOperator
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.FreeCover.DualityAndTransport.CycleFormTheta
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.FormLeibnizRule₂
+
+theorem dualityThetaCompatibility_holds₂_atEveryPrime (p : ℕ) [Fact p.Prime] : ClosedSurfaceClasses.Up.L0.DualityThetaCompatibilityAtEveryPrime p :=
+  Up.W71.Du.dualityThetaCompatibility_of_sen_atEveryPrime ProPSurfaceGroupDuality.openSubgroupFormulation_holds₃ ProPSurfaceGroupDuality.leafBaseOverGaussField_holds (ProPSurfaceGroupDuality.cuspGroupConditionsImply_holds p) (ProPSurfaceGroupDuality.surfaceDuality_naturality p) (ProPSurfaceGroupDuality.coefficientProperties_holds p)
+    (senOperatorHypotheses_holds_atEveryPrime p).sen (senOperatorHypotheses_holds_atEveryPrime p).dh
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.FormLeibnizRule₂

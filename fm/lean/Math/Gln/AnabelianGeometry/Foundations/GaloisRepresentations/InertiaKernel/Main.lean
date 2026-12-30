@@ -1,0 +1,16 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.InertiaKernel.Reduction
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.InertiaKernel.CongruenceContinuity
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.InertiaKernel.InertiaLifting
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.InertiaKernel.TrivialOnInertia
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem normalizedRepTrivialOverTower_holds : NormalizedRepTrivialOverTower :=
+  normalizedRepTrivialOverTower_of congruenceSubgroupPowIndex_holds inertiaLiftsToClosure_holds normalizedRepTrivialOnInertia_holds
+
+end G
+end PadicSections

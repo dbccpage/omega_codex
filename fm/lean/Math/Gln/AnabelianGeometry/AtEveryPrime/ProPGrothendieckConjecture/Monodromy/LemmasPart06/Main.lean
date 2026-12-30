@@ -1,0 +1,22 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Main
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart02.Part03
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart05.Part01
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part02
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part03
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part04
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part05
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part10
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part11
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part12
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.LemmasPart06.Part13
+import Gln.AnabelianGeometry.AtEveryPrime.ProPGrothendieckConjecture.Monodromy.FiniteOrderPoints.TangentFormSimilitude
+
+
+namespace ProPGrothendieck.MonodromyTensorLemmas.P
+open ProPGrothendieck.MonodromyTensorLemmas.D
+
+theorem sp_of_ls_atEveryPrime (ls : M.SimpleAtGeneralPointsAtEveryPrime) : WeightsGiveSimplePartsAtEveryPrime := have ta := auxiliary_claim_of_inputs_atEveryPrime saturatedLatticeQuotients_holds; have fu := M.layerFrames_of_atEveryPrime D.framesExist_holds_atEveryPrime; have fl := nonsimplePoints_of_atEveryPrime D.flatsOfSet_holds D.fs_holds D.coneFrameCocycles_holds_atEveryPrime fu
+  weightsGiveSimpleParts_of_lemmas_atEveryPrime ge_holds ta fu ls fl (planeOfSimplePoints_of_atEveryPrime fu saturatedLatticeQuotients_holds monodromyLine_holds ta ls (S.w6_of_atEveryPrime D.coneFrameCocycles_holds_atEveryPrime D.cl_holds_atEveryPrime S.decomposableVectorStatement_holds) fl) (lattice_statement_of_formsOnDisc_atEveryPrime formsOnDisc_holds ta) (rk_of_atEveryPrime formsOnDisc_holds ta sh_holds D.proTwoSectionsEllipticCurve_holds₅) (discFormAuxiliaryStatement_of_atEveryPrime ta deckMapsPreserveForm_holds_atEveryPrime sh_holds) (sd_of_atEveryPrime formsOnDisc_holds ta)
+    (point_statement_of_formsOnDisc_atEveryPrime formsOnDisc_holds D.coneFrameCocycles_holds_atEveryPrime D.cl_holds_atEveryPrime S.decomposableVectorStatement_holds)
+
+end ProPGrothendieck.MonodromyTensorLemmas.P

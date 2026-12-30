@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalParameters.ConjugateDualLocal
+import Gln.ArtinConjecture.GaloisFields.Statements.ThetaSystems.ArchimedeanRestriction
+import Gln.ArtinConjecture.GaloisFields.Statements.MainTheorems.SmoothInfinitesimalParameter
+import Gln.ArtinConjecture.GaloisFields.Statements.MainTheorems.ExactToClassical
+import Gln.ArtinConjecture.GaloisFields.Statements.Hypotheses.Compatibility
+set_option autoImplicit false
+namespace ArtinGalois.AutomorphicHeckeAnalysis.ConjDualFormConditional
+def ConjDualExistsOfParameters : Prop := ArtinGalois.AutomorphicAnalyticInputs.Tree → ArtinGalois.LocalGlobalCompatibilityInputs.One → ArtinGalois.BaseChangeIntermediate.NearPar → ArtinGalois.TopN.ParExists → ArtinGalois.TopN2.InfPar' →
+  ArtinGalois.BaseChangeLemmaOfInputs.ConductorRestrictionDegreeOne → ArtinGalois.AutomorphicHeckeAnalysis.ConjDualFormExistence.ConjDualFormExists
+end ArtinGalois.AutomorphicHeckeAnalysis.ConjDualFormConditional

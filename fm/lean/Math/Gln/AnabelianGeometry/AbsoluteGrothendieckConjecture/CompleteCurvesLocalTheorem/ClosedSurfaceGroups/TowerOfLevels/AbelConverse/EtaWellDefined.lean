@@ -1,0 +1,337 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.TowerOfLevels.Statements.Notation
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.TowerOfLevels.Statements.Tower
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+open AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+
+variable {X : Ctx p} {M : Mod X}
+
+theorem sectionBlock_beta_add (z : Pt M) (a b : M.B) : z.β (a + b) = z.β a + z.β b := by
+  simp only [Pt.β, form_add_padicInt, map_add, mul_add, Finset.sum_add_distrib]
+
+theorem sectionBlock_eqv_trans (z : Pt M) {x x' x'' : z.G.CC} (h : Eqv z.β x x') (h' : Eqv z.β x' x'') :
+    Eqv z.β x x'' := by
+  obtain ⟨a, rfl⟩ := h
+  obtain ⟨b, rfl⟩ := h'
+  exact ⟨a + b, by rw [sectionBlock_beta_add]; ring⟩
+
+theorem at_congr_of_eta_eq₂ (z : Pt M) {x x' : z.G.CC} (h : z.eta x' = z.eta x) (y : Fin (M.d + 1) → z.G.CC) :
+    z.BlockHasPointAt x' y ↔ z.BlockHasPointAt x y := by
+  simp only [Pt.BlockHasPointAt, Pt.E, h]
+
+theorem etaAt_eq_of_reps₂ (hcl : ClassesOfPoint p) (z : Pt M) {XX XX' : Finset z.G.CC} (h1 : z.Reps XX)
+    (h2 : z.Reps XX') (y : Fin (M.d + 1) → z.G.CC) : z.etaAt XX y = z.etaAt XX' y := by
+  classical
+  have hE : ∀ x x', Eqv z.β x x' → z.m x' = z.m x ∧ z.eta x' = z.eta x := fun x =>
+    ((hcl X M z).2.2.2.2.2.2.1 x).2.2.2.1
+  have f1 : ∀ x ∈ XX, ∃ x0 ∈ XX', Eqv z.β x0 x := fun x hx => h2.2.2 x (h1.1 x hx)
+  have f2 : ∀ x ∈ XX', ∃ x0 ∈ XX, Eqv z.β x0 x := fun x hx => h1.2.2 x (h2.1 x hx)
+  choose f hf using f1
+  choose g hg using f2
+  funext i k
+  simp only [Pt.etaAt, Finset.sum_filter]
+  refine Finset.sum_bij' (fun x hx => f x hx) (fun x hx => g x hx) (fun x hx => (hf x hx).1)
+    (fun x hx => (hg x hx).1) ?_ ?_ ?_
+  · intro x hx
+    have e1 := (hg (f x hx) (hf x hx).1).2
+    have e2 := (hf x hx).2
+    exact h1.2.1 _ (hg _ (hf x hx).1).1 _ hx (sectionBlock_eqv_trans z e1 e2)
+  · intro x hx
+    have e1 := (hf (g x hx) (hg x hx).1).2
+    have e2 := (hg x hx).2
+    exact h2.2.1 _ (hf _ (hg x hx).1).1 _ hx (sectionBlock_eqv_trans z e1 e2)
+  · intro x hx
+    obtain ⟨hm, he⟩ := hE _ _ (hf x hx).2
+    rw [at_congr_of_eta_eq₂ z he.symm y, hm, he]
+    
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+end
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+open AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+variable {X : Ctx p} {M : Mod X}
+
+theorem exists_restriction_isometricAutFixing (hG : GaussFieldCocycleHypotheses p) (hp : 3 ≤ p) (z : Pt M) (U : Subgroup (padicInertiaSubgroup p)) (hU : IsOpen (U : Set (padicInertiaSubgroup p)))
+    (K : Type) [NontriviallyNormedField K] [IsUltrametricDist K] (iK : K →+* ℂ_[p]) (hK : GaussFieldAbelConverse.IsFixedFieldOf U iK)
+    (ι : GaussCompletion K M.d →+* z.G.CC) (hιn : ∀ f, ‖ι f‖ = ‖f‖) (hικ : ∀ c, ι (gaussCompletionConst K M.d c) = z.G.io (iK c))
+    (hιθ : ∀ l, ι (gaussCompletionVar K M.d l) = z.G.θ l) :
+    ∃ (A : GaussFieldAbelConverse.GaussFieldArithmeticForm (z.G.ext (genOver_self_zero_X z.G))) (res : isometricAutFixing A.H →* A.U), GaussFieldAbelConverse.IsRes A res ∧ A.io = z.G.io ∧
+      A.U = U ∧ (A.H : Set z.G.CC) = Set.range ι ∧ (∀ c, (∀ σ : isometricAutFixing A.H, σ.1 c = c) → c ∈ A.H) ∧
+      ∀ σ : isometricAutFixing A.H, z.G.IsIsometricAutomorphismOver σ.1 ((res σ : padicInertiaSubgroup p) : padicAbsGaloisGroup p) := by
+  have hR := fieldRange_eq_closure_fixSet_theta z.G U K iK hK ι hιn hικ hιθ
+  have hH : ι.fieldRange = Subfield.closure ((ι.fieldRange : Set z.G.CC) ∪ {0}) := by
+    apply le_antisymm
+    · intro a ha
+      exact Subfield.subset_closure (Or.inl ha)
+    refine Subfield.closure_le.2 ?_
+    rintro a (ha | ha)
+    · exact ha
+    · rw [Set.mem_singleton_iff.1 ha]; exact ι.fieldRange.zero_mem
+  have hle : ι.fieldRange ≤ z.G.FF := by
+    intro a ha
+    have h1 : a ∈ (ι.fieldRange : Set z.G.CC) := ha
+    show a ∈ (z.G.FF : Set z.G.CC)
+    rw [hR] at h1
+    rw [z.G.FF_eq]
+    refine closure_mono (Subfield.closure_mono (Set.union_subset_union_left _ ?_)) h1
+    rintro _ ⟨b, -, rfl⟩
+    exact (z.G.memIffMemRangeEmbedding _).2 ⟨b, rfl⟩
+  let A : GaussFieldAbelConverse.GaussFieldArithmeticForm (z.G.ext (genOver_self_zero_X z.G)) :=
+    { io := z.G.io, io_norm := z.G.io_norm, memIffMemRangeEmbedding := z.G.memIffMemRangeEmbedding, U := U, U_open := hU,
+      H0 := ι.fieldRange, H0_eq := hR,
+      x_alg := ⟨Polynomial.X, Polynomial.X_ne_zero, fun n => by
+        rw [Polynomial.coeff_X]
+        split_ifs
+        · exact ι.fieldRange.one_mem
+        · exact ι.fieldRange.zero_mem, Polynomial.eval_X⟩,
+      H := ι.fieldRange, H_eq := hH, H_le := hle }
+  obtain ⟨res, hres⟩ := (hG.res p z.G.CC _ A).1
+  exact ⟨A, res, hres, rfl, rfl, ι.coe_fieldRange, (hG.ax1 p z.G.CC _ A res hp hres).2.1,
+    fun σ => ⟨σ.2.1, fun a => hres σ a, fun k => σ.2.2 _ ⟨_, hιθ k⟩⟩⟩
+
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+end
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+open AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.GaussFields.LogDerivativeLimits AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+
+section D
+variable {CC : Type} [NontriviallyNormedField CC] [IsUltrametricDist CC] [CompleteSpace CC] [CharZero CC]
+  [IsAlgClosed CC]
+
+end D
+
+variable {X : Ctx p} {M : Mod X}
+
+theorem theta_mul_derivation_E_symm (hC : InC p) (hG : GaussFieldCocycleHypotheses p) (hR1 : LevelEtaRankOne p) (z : Pt M) (hF : M.IsFull) (hLv : z.Level)
+    (x : z.G.CC) (hx : z.Cl x) :
+    (∀ k, ∑ j, z.G.θ j * z.E x j k = 0) ∧ (∀ i j k l, z.E x i k * z.E x j l = z.E x i l * z.E x j k) ∧
+    ∀ (L : Subfield z.G.CC) (x0 : z.G.CC) (F : Polynomial z.G.CC) (hL : GaussFieldAbelConverse.GenOver z.G.FF L x0 F)
+      (D : Fin (M.d + 1) → z.G.CC → z.G.CC), isLogDerivations (z.G.ext hL) D → (∀ j k, z.E x j k ∈ L) →
+      ∀ j k l, z.G.θ k * D l (z.E x j k) = z.G.θ l * D k (z.E x j l) := by
+  have hI := (hC.cl1 X M z).2.2.2.2.2.2.2.2 x hx
+  refine ⟨hI.2.1, ?_, ?_⟩
+  · obtain ⟨r, y, -, hy⟩ := (hR1 X M z hF hLv x hx).1
+    have hE : ∀ j k, z.E x j k = r * z.G.frm (z.c j) y * z.G.frm (z.c k) y := by
+      intro j k
+      simp only [Pt.E, hy]
+      generalize z.G.frm (z.c k) y = w
+      simp only [GF.frm, Finset.mul_sum, Finset.sum_mul]
+      exact Finset.sum_congr rfl fun i _ => by ring
+    intro i j k l
+    rw [hE, hE, hE, hE]
+    ring
+  · intro L x0 F hL D hD hEL j k l
+    obtain ⟨-, -, -, -, ⟨L', x', F', hL', jj, hjj, hHom⟩⟩ := ((hC.hy (M.d + 1) M.h z.G).2.1 (z.P x) hI.1)
+    obtain ⟨⟨D', hD'⟩, h3⟩ := (hC.hy (M.d + 1) M.h z.G).2.2 L' x' F' hL'
+    have hη := (h3 jj (z.P x) hjj hHom).2 D' hD'
+    obtain ⟨rr, κ, hK⟩ := GaussFieldAbelConverse.Ch.exists_isKummerData_of_compatibleRoots (z.G.ext hL') (isCompatibleRootsOfUnity_io_eps₂ z.G hC.ex.1)
+    have hEt := fun i => (hG.eta p z.G.CC (z.G.ext hL') (fun n => z.G.io (eps p n)) rr κ D' hK hD').1 _ (hHom i)
+    have hθ0 : ∀ k, z.G.θ k ≠ 0 := fun k => gaussField_variable_ne_zero (z.G.ext hL') k
+    set ζ : Fin (M.d + 1) → z.G.CC := fun k => ∑ i, z.G.io (z.c j i) *
+      GaussFieldAbelConverse.eta (z.G.ext hL') (fun n => z.G.io (eps p n)) D' (fun σ => z.P x (jj σ) i) k with hζ
+    have hEζ : ∀ k, z.E x j k = ζ k / z.G.θ k := by
+      intro k
+      rw [eq_div_iff (hθ0 k)]
+      simp only [Pt.E, GF.frm, Finset.sum_mul, hζ]
+      refine Finset.sum_congr rfl fun i _ => ?_
+      rw [mul_assoc]
+      congr 1
+      exact hη i k
+    have hcC : ∀ i, z.G.io (z.c j i) ∈ (z.G.ext hL').C' := fun i => (z.G.memIffMemRangeEmbedding _).2 ⟨_, rfl⟩
+    have hηF : ∀ i k, GaussFieldAbelConverse.eta (z.G.ext hL') (fun n => z.G.io (eps p n)) D' (fun σ => z.P x (jj σ) i) k ∈ (z.G.ext hL').FF := fun i k => (hEt i).2.2.1 k
+    have hζF : ∀ k, ζ k ∈ (z.G.ext hL').FF := fun k =>
+      (z.G.ext hL').FF.sum_mem fun i _ => (z.G.ext hL').FF.mul_mem (constants_mem_FF (z.G.ext hL') _ (hcC i)) (hηF i k)
+    have hDζ : ∀ k l, D' l (ζ k) = D' k (ζ l) := by
+      intro k l
+      rw [hζ]
+      simp only
+      rw [logDerivation_sum_const_mul (z.G.ext hL') D' hD' l _ _ _ hcC (fun i => hηF i k), logDerivation_sum_const_mul (z.G.ext hL') D' hD' k _ _ _ hcC (fun i => hηF i l)]
+      exact Finset.sum_congr rfl fun i _ => congrArg _ ((hEt i).2.2.2.2.1 k l)
+    have hθF : ∀ k, z.G.θ k ∈ (z.G.ext hL').FF := fun k => gaussVariable_mem_FF (z.G.ext hL') k
+    have hEL' : ∀ k, z.E x j k ∈ L' := fun k => by rw [hEζ]; exact (z.G.ext hL').FF.div_mem (hζF k) (hθF k)
+    have hDU := (AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Dt.derivationUniqueness_holds (p := p)) (M.d + 1) z.G L L' x0 x' F F' hL hL' D D' hD hD'
+    rw [hDU.1 l _ (hEL j k) (hEL' k), hDU.1 k _ (hEL j l) (hEL' l), hEζ, hEζ,
+      D_div (z.G.ext hL') D' hD' l (hζF k) (hθF k) (hθ0 k), D_div (z.G.ext hL') D' hD' k (hζF l) (hθF l) (hθ0 l)]
+    have e1 : D' l (z.G.θ k) = if l = k then z.G.θ k else 0 := (hD' l).2.2.2.2.1 k
+    have e2 : D' k (z.G.θ l) = if k = l then z.G.θ l else 0 := (hD' k).2.2.2.2.1 l
+    rw [e1, e2, hDζ k l]
+    by_cases hkl : l = k
+    · subst hkl; rfl
+    · rw [if_neg hkl, if_neg (Ne.symm hkl)]
+      simp only [mul_zero, sub_zero]
+      rw [mul_comm (z.G.θ k), div_mul_cancel₀ _ (hθ0 k), mul_comm (z.G.θ l), div_mul_cancel₀ _ (hθ0 l)]
+
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+end
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+open AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+variable {X : Ctx p} {M : Mod X}
+
+theorem exists_derivations_on_extension (hC : InC p) (hDU : DerivationAgreementNormBound p) (z : Pt M) (K : Type) [NontriviallyNormedField K]
+    [IsUltrametricDist K]
+    [CompleteSpace K] [CharZero K] (hK : isDiscretelyValuedNorm K) (iK : K →+* ℂ_[p])
+    (HH : Type) [Field HH] [Algebra (GaussCompletion K M.d) HH] [FiniteDimensional (GaussCompletion K M.d) HH]
+    [IsGalois (GaussCompletion K M.d) HH] (j : HH →+* z.G.CC)
+    (hιn : ∀ f : GaussCompletion K M.d, ‖j (algebraMap _ HH f)‖ = ‖f‖)
+    (hικ : ∀ c, j (extensionConstHom K M.d HH c) = z.G.io (iK c))
+    (hιθ : ∀ l, j (extensionVar K M.d HH l) = z.G.θ l)
+    (hιF : ∀ f : GaussCompletion K M.d, j (algebraMap _ HH f) ∈ z.G.FF)
+    (hL : ∃ (L : Subfield z.G.CC) (x0 : z.G.CC) (F : Polynomial z.G.CC), GaussFieldAbelConverse.GenOver z.G.FF L x0 F ∧ ∀ a, j a ∈ L) :
+    ∃ D' : Fin (M.d + 1) → Derivation ℤ HH HH,
+      (∀ k f, D' k (algebraMap _ HH f) = algebraMap _ HH (gaussCompletionPderiv K M.d k f)) ∧ isGaussFieldEmbedding z K iK HH D' j := by
+  choose D' hD' using fun k => partialsExtendToGalois_thm K hK M.d HH k
+  refine ⟨D', hD', hικ, hιθ, hL, ?_⟩
+  obtain ⟨L1, x1, F1, hL1, hj⟩ := hL
+  obtain ⟨D1, hD1⟩ := ((hC.hy (M.d + 1) 0 z.G).2.2 L1 x1 F1 hL1).1
+  intro L x0 F hL D hD k a ha
+  obtain ⟨hU1, hU2⟩ := hDU (M.d + 1) z.G L1 L x1 x0 F1 F hL1 hL D1 D hD1 hD
+  rw [← hU1 k _ (hj a) ha, ← sub_eq_zero]
+  obtain ⟨-, hadd, hmul, hC', hy, -⟩ := hD1 k
+  let δ : HH → z.G.CC := fun a => j (D' k a) * z.G.θ k - D1 k (j a)
+  have dadd : ∀ a b, δ (a + b) = δ a + δ b := fun a b => by
+    have h := hadd _ (hj a) _ (hj b)
+    simp only [δ, map_add, h]
+    ring
+  have dmul : ∀ a b, δ (a * b) = j a * δ b + j b * δ a := fun a b => by
+    have h := hmul _ (hj a) _ (hj b)
+    simp only [δ, Derivation.leibniz, smul_eq_mul, map_add, map_mul, h]
+    ring
+  let ι : GaussCompletion K M.d →+* z.G.CC := j.comp (algebraMap _ HH)
+  have hιc : Continuous ι := (AddMonoidHomClass.isometry_of_norm ι hιn).continuous
+  let e : GaussCompletion K M.d →+ z.G.CC := AddMonoidHom.mk' (fun f => D1 k (ι f)) fun f g => by
+    rw [RingHom.map_add]; exact hadd _ (hj _) _ (hj _)
+  have hec : Continuous e := AddMonoidHomClass.continuous_of_bound e 1 fun f => by
+    rw [one_mul, ← hιn f]; exact (hU2 k _ (hιF f)).2
+  have d1 : δ 1 = 0 := by
+    have h := dmul 1 1
+    rw [mul_one, map_one] at h
+    linear_combination -h
+  refine derivation_eq_zero_of_separable (F := GaussCompletion K M.d) j δ dadd dmul (fun f => ?_) a
+  refine gaussCompletion_induction K M.d {f | δ (algebraMap _ HH f) = 0} ?_ (fun c => ?_) (fun l => ?_)
+    (fun a ha b hb => ?_) (fun a ha b hb => ?_) (fun a ha => ?_) f
+  · have : {f : GaussCompletion K M.d | δ (algebraMap _ HH f) = 0} =
+        {f | ι (gaussCompletionPderiv K M.d k f) * z.G.θ k - e f = 0} := by
+      ext f
+      simp only [Set.mem_setOf_eq, δ, hD']
+      rfl
+    rw [this]
+    exact isClosed_eq (((hιc.comp (gaussCompletionPderiv_continuous k)).mul continuous_const).sub hec) continuous_const
+  · show j (D' k (algebraMap _ HH _)) * z.G.θ k - D1 k (j (extensionConstHom K M.d HH c)) = 0
+    rw [hD', gaussCompletionPderiv_κ, hικ, hC' _ ((z.G.memIffMemRangeEmbedding _).2 ⟨_, rfl⟩)]
+    simp
+  · show j (D' k (algebraMap _ HH _)) * z.G.θ k - D1 k (j (extensionVar K M.d HH l)) = 0
+    have h : D1 k (z.G.θ l) = if k = l then z.G.θ l else 0 := hy l
+    rw [hD', gaussCompletionPderiv_th, hιθ, h]
+    by_cases hkl : k = l
+    · subst hkl; simp
+    · simp [hkl, Ne.symm hkl]
+  · show δ (algebraMap _ HH (a + b)) = 0
+    rw [RingHom.map_add, dadd, ha, hb, add_zero]
+  · show δ (algebraMap _ HH (a * b)) = 0
+    rw [map_mul, dmul, ha, hb]; ring
+  · show δ (algebraMap _ HH a⁻¹) = 0
+    by_cases h0 : a = 0
+    · rw [h0, inv_zero, ← h0]; exact ha
+    have h := dmul (algebraMap _ HH a) (algebraMap _ HH a⁻¹)
+    rw [← map_mul, mul_inv_cancel₀ h0, map_one, d1, ha, mul_zero, add_zero] at h
+    exact (mul_eq_zero.1 h.symm).resolve_left ((map_ne_zero j).2 ((map_ne_zero _).2 h0))
+
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+end
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+open AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+variable {X : Ctx p} {M : Mod X}
+
+theorem exists_open_multiplicity_form_invariant (hC : InC p) (z : Pt M) {N : ℕ} (μ : Fin N → M.B) (U0 : Subgroup (padicInertiaSubgroup p))
+    (hU0 : IsOpen (U0 : Set (padicInertiaSubgroup p))) (hμ : ∀ u ∈ U0, ∀ j c, u • form (z.c j) (μ c) = form (z.c j) (μ c)) :
+    ∃ U : Subgroup (padicInertiaSubgroup p), IsOpen (U : Set (padicInertiaSubgroup p)) ∧ z.Grp U ∧
+      (∀ (σ : RingAut z.G.CC) (u : padicInertiaSubgroup p), u ∈ U → z.G.IsIsometricAutomorphismOver σ u → ∀ x, z.m (z.G.io (chi p u) * σ x) = z.m x) ∧
+      ∀ u ∈ U, ∀ j c, u • form (z.c j) (μ c) = form (z.c j) (μ c) := by
+  obtain ⟨U1, ⟨h1, h2, h3, h4⟩, hm⟩ := (hC.cl1 X M z).2.2.2.2.2.2.2.1
+  have ho : IsOpen ((U1 ⊓ U0 : Subgroup (padicInertiaSubgroup p)) : Set (padicInertiaSubgroup p)) := by
+    rw [Subgroup.coe_inf]; exact h1.inter hU0
+  refine ⟨U1 ⊓ U0, ho, ⟨ho, inf_le_left.trans h2, fun σ hσ u => h3 σ (Subgroup.mem_inf.1 hσ).1 u,
+    fun u hu v hv j => h4 u (Subgroup.mem_inf.1 hu).1 v hv j⟩,
+    fun σ u hu hσ x => hm σ u (Subgroup.mem_inf.1 hu).1 hσ x,
+    fun u hu j c => hμ u (Subgroup.mem_inf.1 hu).2 j c⟩
+
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+end
+
+section
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+open AbsoluteGrothendieck.GaussFields.HyodoTheorem AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0
+noncomputable section
+variable {p : ℕ} [Fact p.Prime]
+variable {X : Ctx p} {M : Mod X}
+
+theorem sum_multiplicity_mul_E_eq_sum_div (hC : InC p) (z : Pt M) (XX : Finset z.G.CC) (hXX : z.Reps XX) {N : ℕ} (hh : ℤ_[p])
+    (μ : Fin N → M.B) (U : Subgroup (padicInertiaSubgroup p)) (hh0 : hh ≠ 0) (hμ0 : ∀ c, μ c ≠ 0)
+    (hμ : ∀ u ∈ U, ∀ j c, u • form (z.c j) (μ c) = form (z.c j) (μ c))
+    (hab : ∀ j k, ∑ x ∈ XX, (z.m x : z.G.CC) * z.E x j k =
+        ∑ c, z.G.io (GaussFieldAbelConverse.zc p hh * form (z.c j) (μ c) * form (z.c k) (μ c)) / z.β (μ c))
+    (K : Type) [NontriviallyNormedField K] (iK : K →+* ℂ_[p]) (hK : GaussFieldAbelConverse.IsFixedFieldOf U iK) :
+    ∃ x : Fin N → Fin (M.d + 1) → K, (∀ c, x c ≠ 0) ∧ (∀ c, ∑ l, z.G.io (iK (x c l)) * z.G.θ l ≠ 0) ∧
+      ∀ j k, ∑ x ∈ XX, (z.m x : z.G.CC) * z.E x j k =
+        ∑ c, z.G.io (iK (x c j * x c k)) / ∑ l, z.G.io (iK (x c l)) * z.G.θ l := by
+  have hf : ∀ c l, ∃ k : K, iK k = form (z.c l) (μ c) := fun c l => (hK.2 _).1 fun u hu => hμ u hu l c
+  choose kf hkf using hf
+  obtain ⟨kh, hkh⟩ := (hK.2 (GaussFieldAbelConverse.zc p hh)).1 fun u _ => inertia_smul_zc₃ u hh
+  have hzh : z.G.io (GaussFieldAbelConverse.zc p hh) ≠ 0 := by
+    rw [map_ne_zero]; exact zc_ne_zero_of_ne_zero hh hh0
+  obtain ⟨cb, hcb, hβ⟩ := (hC.cl1 X M z).2.1
+  have hβ0 : ∀ c, z.β (μ c) ≠ 0 := by
+    intro c h
+    have h1 := hβ (μ c)
+    rw [h, norm_zero] at h1
+    have h2 : ‖μ c‖ ≤ 0 := by nlinarith [norm_nonneg (μ c)]
+    exact hμ0 c (norm_le_zero_iff.1 h2)
+  have hden : ∀ c, ∑ l, z.G.io (iK (kh * kf c l)) * z.G.θ l = z.G.io (GaussFieldAbelConverse.zc p hh) * z.β (μ c) := by
+    intro c
+    simp only [Pt.β, map_mul, hkh, hkf, Finset.mul_sum]
+    exact Finset.sum_congr rfl fun l _ => by ring
+  refine ⟨fun c l => kh * kf c l, fun c h0 => ?_, fun c => ?_, fun j k => ?_⟩
+  · apply hβ0 c
+    have h1 := hden c
+    have h2 : ∀ l, kh * kf c l = 0 := fun l => congrFun h0 l
+    simp only [h2, map_zero, zero_mul, Finset.sum_const_zero] at h1
+    exact (mul_eq_zero.1 h1.symm).resolve_left hzh
+  · rw [hden c]; exact mul_ne_zero hzh (hβ0 c)
+  · rw [hab j k]
+    refine Finset.sum_congr rfl fun c _ => ?_
+    rw [hden c]
+    simp only [map_mul, hkh, hkf]
+    field_simp [hzh, hβ0 c]
+
+end
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.PointsSpecialisationsForms.Lv
+end

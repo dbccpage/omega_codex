@@ -1,0 +1,7 @@
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.LoopLemmas.Part02
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.LoopLemmas.Part04
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.LoopLemmas.Part06
+noncomputable section
+namespace PadicSections.GrothendieckTeichmullerTheory.ProfiniteLoopLemmas
+theorem A4_holds : A4 := loopLemmaImplication_holds A1_holds A3_holds
+end PadicSections.GrothendieckTeichmullerTheory.ProfiniteLoopLemmas

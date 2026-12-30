@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerDatum.Main
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerEquivariance.Reduction
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerEquivariance.Transport
+
+namespace PadicSections
+namespace G
+
+theorem placeOfValuesAndRing_holds : PadicSections.G.PlaceOfValuesAndRing := placeOfValuesAndRing_of_kummerValueEquivariant kummerCompatible_equivariant
+
+end G
+end PadicSections

@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ModerateGrowth.GelfandEigenvalues
+set_option autoImplicit false
+theorem ArtinGalois.ArchimedeanStandardDatum.psiN_holds : ArtinGalois.ArchimedeanStandardDatum.NoncuspidalHarmonicEigenformStatement := by
+  show ArtinGalois.ArchimedeanStandardDatum.NoncuspidalHarmonicEigenformStatement
+  exact ArtinGaloisProofs.ReproducedFormModerateGrowth.psiN_main

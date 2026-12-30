@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.SplitZetaContinuation.ConstantsIdentity
+set_option autoImplicit false
+
+theorem ArtinGalois.EllipticWhittakerLocal.splitCoprimeFoldingOfParts_holds : ArtinGalois.EllipticWhittakerLocal.SplitCoprimeFoldingOfParts := by
+  exact ArtinGaloisProofs.SplitFoldComputation.main

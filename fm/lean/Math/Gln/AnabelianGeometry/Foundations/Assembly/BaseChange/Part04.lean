@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.Foundations.Statements.BaseChange.IndependenceOfExtension
+import Gln.AnabelianGeometry.Foundations.TraceFormula.LocalWeights.LocalCharacters
+import Gln.AnabelianGeometry.Foundations.TraceFormula.SpectralComparison.TwoLegs
+import Gln.AnabelianGeometry.Foundations.TraceFormula.GeometricSide.Counting
+import Gln.AnabelianGeometry.Foundations.TraceFormula.HeckeRelations.Rotation
+import Gln.AnabelianGeometry.Foundations.TraceFormula.LiftedWeights.Irreducibility
+import Gln.AnabelianGeometry.Foundations.TraceFormula.LiftedWeights.Part01
+import Gln.AnabelianGeometry.Foundations.TraceFormula.SpectralComparison.TwistedFrobenius
+import Gln.AnabelianGeometry.Foundations.TraceFormula.LiftedWeights.Part02
+import Gln.AnabelianGeometry.Foundations.TraceFormula.LiftedWeights.Part03
+import Gln.AnabelianGeometry.Foundations.TraceFormula.LiftedWeights.Part04
+import Gln.AnabelianGeometry.Foundations.TraceFormula.SpectralComparison.SupportPart03
+namespace PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange
+open OrbitSumCombinatorics
+
+theorem baseChangeImplications_four_holds : LegCountImplications :=
+  ⟨localWeightCharacters_of_premises, spectralTwoLegs_of_premises, distinctLegsCount_of_twistedTraceComparison, rotation_of_premises,
+    fun _ e b n w => charpoly_irreducible_of_liftedWeights e n b (liftedWeights_one_of_traceFormula e b w (spectralTwistedFrobenius_of_premises e)) liftedWeights_two_holds (liftedWeights_three_of_traceFormula e (spectralTwistedFrobenius_of_premises e)) (liftedWeights_four_of_traceFormula e b w (spectralTwistedFrobenius_of_premises e)), spectralSupport_third_of_premises⟩
+end PadicSections.G.FunctionFieldLanglands.ConstantExtensionBaseChange

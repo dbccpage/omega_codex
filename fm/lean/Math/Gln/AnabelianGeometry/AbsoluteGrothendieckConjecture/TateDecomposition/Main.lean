@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TateDecompositionStatement
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TateDecomposition.ChangeOfBasis
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TateDecomposition.TateOperator
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TateDecomposition.Example
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TateDecomposition.CocycleDescent
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TateDecomposition.UnitDescent
+
+namespace AbsoluteGrothendieck
+
+theorem tate_decomposition_and_descent : tateDecompositionAndDescent :=
+  ⟨basis_change_one_add_pi_pow, tate_gamma_sub_one_invertible, tateDecompositionSatisfiable_holds, cocycleNearOneCoboundary_holds, unitNearOneDescent_holds⟩
+
+end AbsoluteGrothendieck

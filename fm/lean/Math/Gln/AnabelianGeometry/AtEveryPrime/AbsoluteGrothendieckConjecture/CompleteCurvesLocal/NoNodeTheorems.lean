@@ -1,0 +1,36 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.NoNodeTheorems
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.CurveTower.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.CurveTower.GroupConditionEquivalence
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.Hyperelliptic.RatioFieldUnion.Part02
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.NoNode.HyperplanePointClass
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.NoNode.NoBranchPoint
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.NoNode.RamifiedTowerPoints
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.Theorems
+
+namespace AbsoluteGrothendieck.ClosedSurfaceTowers.N
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.SenOperatorClosedSurface AbsoluteGrothendieck.CuspedSurfaceGroupWeights
+open AbsoluteGrothendieck.ClosedSurfaceTowers.CrossedProductTowers (closedSurfaceTowers_Gal_atEveryPrime closedSurfaceTowers_Om_atEveryPrime)
+variable (p : ℕ) [Fact p.Prime]
+
+structure InAtEveryPrime : Prop where
+  ex : ClosedSurfaceGroupGalois.L0.ClosedGroupDataExistAtEveryPrime p
+  cl : ClosedSurfaceGroupGalois.L0.ClassesOfPointAtEveryPrime p
+  pt : HyperplaneCocycleGivesClassAtEveryPrime p
+
+theorem towerProperty_holds₂_atEveryPrime : TowerPropertyAtEveryPrime p := HyperellipticCase.towerProperty_of_riemannHurwitz_atEveryPrime (closedSurfaceTowers_Gal_atEveryPrime p) (closedSurfaceTowers_Om_atEveryPrime p) (closedSurfaceTowers_Inj_atEveryPrime p) (closedSurfaceTowers_Dim_atEveryPrime p) (closedSurfaceTowers_RH_atEveryPrime p)
+
+theorem curveGivesTower_holds₂_atEveryPrime : CompleteCurveGivesTowerAtEveryPrime p := CurveTowerFromActions.curveGivesTower_holds_atEveryPrime
+
+theorem coreStatement_holds_atEveryPrime : CoreStatement₂AtEveryPrime p := n_core_atEveryPrime (closedSurfaceTowers_Fix_atEveryPrime p) (closedSurfaceTowers_Lev_atEveryPrime p)
+
+theorem classPointsOfHypotheses_holds_atEveryPrime : ClassPointsOfHypothesesAtEveryPrime p := n_pts_atEveryPrime
+
+theorem algebraicFormsSpan_of_genusZero_atEveryPrime (h : ClosedSurfaceGroupGalois.L0.ClosedGroupDataExistAtEveryPrime p) : Pt.AlgebraicFormsSpanAtEveryPrime p := K.algebraicFormsSpan_of_existence_atEveryPrime p h
+
+theorem hyperplanePointGivesClass_of_cocycle₂_atEveryPrime (h : HyperplaneCocycleGivesClassAtEveryPrime p) : HyperplanePointGivesBlockAtEveryPrime p := K.hyperplanePointGivesClass_of_cocycle_atEveryPrime h
+
+theorem complete_curve_noNode_atEveryPrime (h : InAtEveryPrime p) (hN : NodalStatementAtEveryPrime p) : SmoothCurveGroupNoNodeAtEveryPrime p :=
+  CurveTowerFromActions.smoothCurveGroupNoNode_of_points_atEveryPrime (curveGivesTower_holds₂_atEveryPrime p) (towerProperty_holds₂_atEveryPrime p) hN (coreStatement_holds_atEveryPrime p)
+    (classPointsOfHypotheses_holds_atEveryPrime p h.ex h.cl (algebraicFormsSpan_of_genusZero_atEveryPrime p h.ex) (hyperplanePointGivesClass_of_cocycle₂_atEveryPrime p h.pt))
+
+end AbsoluteGrothendieck.ClosedSurfaceTowers.N

@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.ProjectiveLineHomomorphism.PointCounts
+import Gln.AnabelianGeometry.Foundations.Valuations.ProjectiveLinePoints.Statements
+import Gln.AnabelianGeometry.Foundations.Valuations.ProjectiveLinePoints.FiniteFieldCount
+import Gln.AnabelianGeometry.Foundations.Valuations.ProjectiveLinePoints.TwoDistinctPoints
+import Gln.AnabelianGeometry.Foundations.Assembly.FunctionFieldHomomorphisms.LocalStructure
+import Gln.AnabelianGeometry.Foundations.Valuations.ProjectiveLinePoints.Coordinate
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem at_most_one_unhit_point : PadicSections.G.RatFuncUnpairedPointSubsingleton :=
+  at_most_one_unhit_point_of two_point_coordinate_function two_hits_over_distinct_points finite_field_prime_part_count unitValuesAtInertialPairs_holds inertialPairOfNontrivialImage_holds
+
+end G
+end PadicSections

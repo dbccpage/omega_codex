@@ -1,0 +1,10 @@
+import Gln.Functoriality.SmallRank.GaloisRepresentations.ModularityWeightTwo.SerreFlat
+import Gln.Functoriality.SmallRank.EllipticCurves.TwistedModularCurve.Main
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.FontaineLaffailleRankTwo.LiftingTheorems
+import Gln.Functoriality.SmallRank.GaloisRepresentations.Patching.Main02
+namespace TotallyRealModularity
+theorem unramifiedLiftingStep_holds : UnramifiedLiftingStep := FontaineLaffaille.unramifiedLiftingStep_of_inputs (RankTwoModularityLifting.inOf HilbertGaloisRepresentation.g1.1 HilbertGaloisRepresentation.g1.2)
+theorem finitenessInCharacteristicL_holds : KhareWintenbergerLifts.T.FinitenessInCharacteristicL := FontaineLaffaille.finitenessInCharacteristicL_of_inputs (RankTwoModularityLifting.inOf HilbertGaloisRepresentation.g1.1 HilbertGaloisRepresentation.g1.2)
+theorem fontaineMazur_ordinary_unramified : FontaineMazurRankTwo₂ := fontaineMazurRankTwo_of_lift unramifiedLiftingStep_holds
+theorem fontaineMazur_flat_unramified : FontaineMazurFlatLevelPrimeToL := fm3 curveA2 unramifiedLiftingStep_holds
+end TotallyRealModularity

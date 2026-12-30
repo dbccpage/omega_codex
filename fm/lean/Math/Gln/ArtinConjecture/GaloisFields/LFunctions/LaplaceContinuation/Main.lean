@@ -1,0 +1,16 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LaplaceContinuation.Assembly
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LaplaceContinuation.StripContinuation
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LaplaceContinuation.Gluing
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LaplaceContinuation.ConductorBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LaplaceContinuation.ResidueBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LaplaceContinuation.AsaiBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LaplaceContinuation.MassBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.LaplaceContinuation.PolynomialGrowth
+set_option autoImplicit false
+namespace ArtinGaloisProofs.a12_s3
+theorem lap_piece : ArtinGalois.AutomorphicHeckeAnalysis.Lap := lap_holds
+theorem glue_piece : ArtinGalois.AutomorphicHeckeAnalysis.Glue := glue_holds
+end ArtinGaloisProofs.a12_s3
+theorem ArtinGalois.BaseChangeLemmaOfInputs.familyCountThirdClaim_holds : ArtinGalois.BaseChangeLemmaOfInputs.FamilyCountThirdClaim :=
+  ArtinGalois.AutomorphicHeckeAnalysis.assemble ArtinGaloisProofs.a12_s3.lap_piece ArtinGaloisProofs.a12_s3.glue_piece ArtinGaloisProofs.a12_s3.condGe_holds ArtinGaloisProofs.a12_s3.asaiUniformBound_holds
+    ArtinGaloisProofs.a12_s3.residuePolynomialBound_holds ArtinGaloisProofs.a12_s3.massPolynomialBound_holds ArtinGaloisProofs.a12_s3.asaiContinuationGrowth_holds

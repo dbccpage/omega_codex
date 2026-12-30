@@ -1,0 +1,27 @@
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.Assembly
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.ShapeSize
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.DatumHypotheses
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.PointSizes
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.DatumRelations
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.HomogenizationLaws
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.SubstitutionLaws
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.InverseSeriesComponents
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.WittProductBihomogeneous
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.RelationSubstitution
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.RelationHomogeneity
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.RelationTransfer
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.DegreeOneRelationTerms
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.PlaceTerms
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.DecompositionOfOne
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.NumericalBounds
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.StageTransfer
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.KillTransferEnd
+import Gln.AbcConjecture.NumberFields.Effective.Homogenization.KillTransfer
+
+namespace AbcNumberFields.E.Homog
+
+theorem homog : AbcNumberFields.E.Homog :=
+  homog_of_all hShape hPre hVa relations_slow_and_vanish homLaws phiLaws bLaws wMulBihom relPhi relHomog
+    relTransferOf barCoeff placeTransfer_of_laws oneDecomp claimNum claimOf hKe kill_transfer
+
+end AbcNumberFields.E.Homog

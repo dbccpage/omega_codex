@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SingleWeightOne.TateBound.BoundFromIdentity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SingleWeightOne.TateBound.RepresentationIdentity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SingleWeightOne.TateBound.IntegralMatrixIdentity
+
+namespace AbsoluteGrothendieck.MultivariableSenOperator.TA
+
+theorem tate_bound_every_lattice : AbsoluteGrothendieck.MultivariableSenOperator.Stmt.TateBoundEveryLattice :=
+  tate_bound_of_indicator_identity fun _ _ hp3 => indicatorSumIdentity_of_integralMatrix (integralMatrixIndicatorIdentity_of_three_le hp3)
+
+end AbsoluteGrothendieck.MultivariableSenOperator.TA

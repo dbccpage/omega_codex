@@ -1,0 +1,38 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.AbelRelation.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.UniversalNorms.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.UniversalNorms.CofinalityAndRank
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.CommutatorClass.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.SectionBlock.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.PeriodMapRank.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.CompleteCurvesLocalTheorem.ClosedSurfaceGroups.TowerAssembly
+
+namespace AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q
+open AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem surface_smallSubgroupCleanQuotientRankThree_atEveryPrime : LevelTower.SmallSubgroupCleanQuotientRankGeThreeAtEveryPrime p := UniversalNorms.smallSubgroupCleanQuotientRankThree_holds₂_atEveryPrime p
+
+theorem surface_rankFormula_atEveryPrime : TowerFormsPoints.RankFormulaAtEveryPrime p := UniversalNorms.rankFormula_holds₄_atEveryPrime p
+variable {p} (h : ClassHypotheses₂AtEveryPrime p)
+include h
+
+theorem completeCurveLocalTheorem₂_S0_atEveryPrime : NoUniversalUnramifiedNormAtEveryPrime p := UniversalNorms.no_universal_unramified_norm_atEveryPrime p h
+
+theorem completeCurveLocalTheorem₂_Cof_atEveryPrime : CofinalityStatementAtEveryPrime p := UniversalNorms.cofinality_of_levels_atEveryPrime p h (completeCurveLocalTheorem₂_S0_atEveryPrime h)
+
+theorem completeCurveLocalTheorem₂_R1_atEveryPrime : LevelEtaRankOneAtEveryPrime p := R1.r1_R1_atEveryPrime p h (completeCurveLocalTheorem₂_S0_atEveryPrime h)
+
+theorem completeCurveLocalTheorem₂_I_atEveryPrime : W80.I_Cut_atEveryPrime p := I.commutator_class_moved₂_atEveryPrime p h (completeCurveLocalTheorem₂_S0_atEveryPrime h)
+
+theorem completeCurveLocalTheorem₂_Vis_atEveryPrime : W80.EveryPointVisibleAtEveryPrime p := top_Vis_atEveryPrime h (completeCurveLocalTheorem₂_R1_atEveryPrime h) (completeCurveLocalTheorem₂_I_atEveryPrime h)
+
+theorem completeCurveLocalTheorem₂_AB0_atEveryPrime : AbelRelationAtEveryPrime p := AbelRelation₃.abelRelationClosed_holds_atEveryPrime p h
+
+theorem completeCurveLocalTheorem₂_ABg_atEveryPrime : AnyGenusAbelChow.AbelRelationAnyGenusAtEveryPrime p := abelRelationAnyGenus_of_abelRelation₄_atEveryPrime h (completeCurveLocalTheorem₂_R1_atEveryPrime h) (completeCurveLocalTheorem₂_AB0_atEveryPrime h)
+
+theorem completeCurveLocalTheorem₂_ChowG_atEveryPrime : AnyGenusAbelChow.ChowFormAnyGenusAtEveryPrime p := chowFormAnyGenus_of_abelRelation₄_atEveryPrime h (completeCurveLocalTheorem₂_R1_atEveryPrime h) (completeCurveLocalTheorem₂_AB0_atEveryPrime h)
+
+theorem completeCurveLocalTheorem₂_Pt_atEveryPrime : SectionGivesBlock₂AtEveryPrime p := SectionBlock.exists_block_of_section_atEveryPrime p h
+
+end AbsoluteGrothendieck.CompleteCurveLocalTheorem₂.Q

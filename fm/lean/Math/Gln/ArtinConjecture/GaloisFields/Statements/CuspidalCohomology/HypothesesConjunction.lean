@@ -1,0 +1,11 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.FlathHypothesis
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.DeRhamHypotheses
+import Gln.ArtinConjecture.GaloisFields.Statements.CuspidalCohomology.SphericalExistence
+import Gln.ArtinConjecture.GaloisFields.Statements.TotallyComplexFields.Implication
+import Gln.ArtinConjecture.GaloisFields.Statements.TotallyComplexFields.TopAssembly
+import Gln.ArtinConjecture.GaloisFields.Statements.TotallyComplexFields.HighestWeightData
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.CuspidalCohomologyInputs
+def CuspidalCohomologyInputsAll : Prop := CuspidalCohomologyHypothesesFlath
+end ArtinGalois.CuspidalCohomologyInputs

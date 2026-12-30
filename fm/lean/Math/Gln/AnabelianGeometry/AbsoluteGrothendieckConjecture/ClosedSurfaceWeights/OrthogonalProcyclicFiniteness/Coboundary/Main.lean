@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceWeights.OrthogonalProcyclicFiniteness.Coboundary.Assembly
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceWeights.OrthogonalProcyclicFiniteness.Coboundary.InvariantFunctions
+
+namespace AbsoluteGrothendieck.ProcyclicUniformWeights.OrthogonalProcyclicFiniteness₂
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem pairwiseCoboundary_holds : pairwiseRestrictionH1Zero p := pairwiseCoboundary_of_lin_orbit_ind p (crossedMapsOnProcyclic_holds p) (invariantFunctionsKilled_holds p) (openSubgroupIndicators_holds p)
+
+end
+end AbsoluteGrothendieck.ProcyclicUniformWeights.OrthogonalProcyclicFiniteness₂

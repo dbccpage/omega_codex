@@ -1,0 +1,15 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.ConstantClasses.NoPersistentConstantClass
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.ConstantClasses.BaseProperties
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.ConstantClasses.NoTwistedInvariants
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane
+open AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem no_persistent_constant_class_atEveryPrime : LeafBasePropertiesAtEveryPrime p := Bp.leafBaseProperties_of_tateBound_atEveryPrime p Axg.ax_lemma_isometry_group (Tf.tate_bound_and_no_twisted_invariants_atEveryPrime p)
+
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane
+
+end

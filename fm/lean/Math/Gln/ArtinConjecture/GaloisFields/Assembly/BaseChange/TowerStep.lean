@@ -1,0 +1,16 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.CyclicMultiplicity
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.CharacterMultiplicities.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.BrauerInduction.Multiplicities
+import Gln.ArtinConjecture.GaloisFields.ClassFieldTheory.UnramifiedCharacters.Extension
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.WeilDeligne.FinitePlaceComparison
+import Gln.ArtinConjecture.GaloisFields.LocalFields.WeilDeligneConductors.WeilGroupImage
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.LocalParameters.SumParameterComparison
+import Gln.ArtinConjecture.GaloisFields.LocalFields.WeilParameters.RestrictionMultiplicity
+import Gln.ArtinConjecture.GaloisFields.LocalFields.WeilParameters.CharacterSumRestriction
+set_option autoImplicit false
+
+theorem ArtinGalois.CyclicLayerMultiplicity.reductionToCyclicMultiplicity_holds : ArtinGalois.CyclicLayerMultiplicity.ReductionToCyclicMultiplicity := fun hT hM hO hG h22 hFS hBD hIT hLoc hU hL =>
+  ArtinGalois.CharacterMultiplicity.parameterLemmaOfMultiplicities_holds₂ hT hM hO
+    (ArtinGalois.CharacterMultiplicity.brauerCoreMultiplicityOfInputs_holds hT hM hO hG h22 hFS hBD hIT hLoc (ArtinGalois.CharacterMultiplicity.xiExtN_holds hU))
+    hL
+    ArtinGalois.AutomorphicHeckeAnalysis.locFinF_holds ArtinGalois.BrauerLocalParameter.imSurj_holds (ArtinGalois.BrauerParameterFamilies.sumParameterComponentOfInputs_holds hT) ArtinGalois.CharacterMultiplicity.resMult_holds ArtinGalois.CharacterMultiplicity.resChars_holds

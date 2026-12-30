@@ -1,0 +1,23 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProPTrees.Assembly.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPTrees.VertexRelation.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ProPTrees.Assembly.Reduction
+
+namespace AbsoluteGrothendieck.ProPTreeDecomposition.Top
+
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem vertexRelation_holds_atEveryPrime : VertexEdgeRelationWithUnitsAtEveryPrime p :=
+  VertexRelation.vertexRelation_of_existsRepresentatives_atEveryPrime p (connectingMapJumps_holds p) (crossingHomNeZero_holds p) (FreeFundamentalGroup.fr_prim_main p) (treeForOpenNormalSubgroup_holds p) (EffectiveTreeProperty.tr_reps_main p)
+
+theorem vertexGroupsMarkedByEdges_holds_atEveryPrime : VertexGroupsMarkedByEdgesAtEveryPrime p := vertexGroupsMarkedByEdges_of_jumps_of_freeness_atEveryPrime p (connectingMapJumps_holds p) (vertexRelation_holds_atEveryPrime p) (freenessStep_holds p)
+
+theorem actsOnReducedProPTree_holds_atEveryPrime : ActsOnReducedProPTreeAtEveryPrime p := actsOnReducedProPTree_of_vertexGroupsMarkedByEdges_atEveryPrime p (vertexGroupsMarkedByEdges_holds_atEveryPrime p)
+
+theorem graphOfGroupsPairedFlags_holds_atEveryPrime : GraphOfGroupsPairedFlagsAtEveryPrime p := graphOfGroupsPairedFlags_of_vertexGroupsMarkedByEdges_atEveryPrime p (vertexGroupsMarkedByEdges_holds_atEveryPrime p)
+
+theorem graphOfGroupsVertexTheorem_holds_atEveryPrime : GraphOfGroupsVertexTheoremAtEveryPrime p := z1v_of_atEveryPrime p (graphOfGroupsPairedFlags_holds_atEveryPrime p)
+
+end
+
+end AbsoluteGrothendieck.ProPTreeDecomposition.Top

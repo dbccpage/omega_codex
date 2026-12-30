@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralTheory.SpectralComparison
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralDecomposition.SpectralMeasureComparison
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralDecomposition.ApproximateIdentities
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def SpectralComparisonOfApproxIdentity : Prop := ArtinGalois.AutomorphicHeckeAnalysis.SpectralMeasureComparison.XBr → ArtinGalois.AutomorphicHeckeAnalysis.GoodApproximateIdentity.XApprG2 → ArtinGalois.BaseChangeLemmaOfInputs.ThirdSpectralMeasureComparison
+end ArtinGalois.ConditionalImplications

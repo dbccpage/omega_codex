@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocallySymmetricSpaces.CapSurjectivity
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.PolyhedralFanStatements
+set_option autoImplicit false
+namespace ArtinGalois.CombinatorialPoincareFromFan
+def CombinatorialPoincareDualityOfFundChain : Prop := ArtinGalois.Z.FundChain → ArtinGalois.Z4CPO.CombinatorialPoincareDuality
+def CombinatorialPoincareDualityOfFanRays : Prop := ArtinGalois.TFan.PFanRays → ArtinGalois.Z4CPO.CombinatorialPoincareDuality
+end ArtinGalois.CombinatorialPoincareFromFan

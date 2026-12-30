@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.Foundations.LocalFields.SlopeDecomposition.Main
+import Gln.AnabelianGeometry.Foundations.LocalFields.SlopeDecomposition.Part04
+import Gln.AnabelianGeometry.Foundations.LocalFields.SlopeDecomposition.Part05
+import Gln.AnabelianGeometry.Foundations.LocalFields.SlopeDecomposition.Part06
+
+namespace PadicSections.G.FunctionFieldLanglands.SymmetricFunctionAlgebra
+
+theorem slope_holds : Slope :=
+  PadicSections.G.FunctionFieldLanglands.SlopeDecomposition.sOf_holds PadicSections.G.FunctionFieldLanglands.SlopeDecomposition.s4_holds PadicSections.G.FunctionFieldLanglands.SlopeDecomposition.s5_holds PadicSections.G.FunctionFieldLanglands.SlopeDecomposition.s6_holds
+
+end PadicSections.G.FunctionFieldLanglands.SymmetricFunctionAlgebra

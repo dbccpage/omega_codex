@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.Foundations.Curves.GaloisSymmetry.ReductionDiscreteValuation
+import Gln.AnabelianGeometry.Foundations.Assembly.WordOperators.GaloisModelTheorem
+
+namespace PadicSections
+namespace G
+namespace Hzk
+
+theorem digitWordLemmaFieldPart_holds : DigitWordLemmaFieldPart := digitWordLemmaFieldPart_of_galoisModelSubmodule galoisModelSubmoduleStatement_holds
+
+end Hzk
+end G
+end PadicSections

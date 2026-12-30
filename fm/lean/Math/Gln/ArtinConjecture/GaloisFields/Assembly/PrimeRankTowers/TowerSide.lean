@@ -1,0 +1,26 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.Basic
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.Main
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianMoments.VanishingDerivatives
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianMoments.LocalBound
+import Gln.ArtinConjecture.GaloisFields.Assembly.PrimeRankTowers.GammaData
+import Gln.ArtinConjecture.GaloisFields.LFunctions.RankinSelbergBounds.PowerSumData
+import Gln.ArtinConjecture.GaloisFields.LFunctions.RankinSelbergBounds.ConclusionPart04
+import Gln.ArtinConjecture.GaloisFields.TraceFormula.RelativeTraceFormula.GlobalStatements
+import Gln.ArtinConjecture.GaloisFields.LFunctions.RankinSelbergPairing.TwistNormalisation
+import Gln.ArtinConjecture.GaloisFields.Statements.InducedDatum.Approximation
+import Gln.ArtinConjecture.GaloisFields.Statements.InducedDatum.HankelTransform
+import Gln.ArtinConjecture.GaloisFields.LFunctions.TwistedNonvanishing.OftenGood
+import Gln.ArtinConjecture.GaloisFields.LFunctions.TwistedNonvanishing.OftenStatement
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.OftenGoodEnlargement
+def A1Side : Prop :=
+  ArtinGalois.AutomorphicAnalyticInputs.Tree → ArtinGalois.LocalGlobalCompatibilityInputs.Main → ArtinGalois.AutomorphicAnalyticInputs.MuellerSpehFixedFormBound → ArtinGalois.AutomorphicAnalyticInputs.TensorConductorInequality → ArtinGalois.EllipticWhittakerLocal.EllipticParameterPrimeRank → ArtinGalois.TwistedNonvanishingTowers₂.SumWeakBaseChangeLemma → ArtinGalois.InducedDatumApproximation.TemperedAtUnramifiedPlaces →
+  ArtinGalois.AutomorphicAnalyticInputs.RankinSelbergFinitePart → ArtinGalois.AutomorphicAnalyticInputs.RankinSelbergFunctionalEq → ArtinGalois.DualConjugateEpsilonShape.DualConj → ArtinGalois.DualConjugateEpsilonShape.EpsShape → ArtinGalois.BaseChangeIntermediate.NearPar → ArtinGalois.AutomorphicAnalyticInputs.StrongMultiplicityOne₆ →
+  ArtinGalois.AutomorphicAnalyticInputs.ConductorInfCharCompat → ArtinGalois.AutomorphicAnalyticInputs.CondEps → ArtinGalois.FamilyConductorBounds.DualCond → ArtinGalois.RamifiedPlaceBounds.LocBdW → ArtinGalois.RamifiedPlaceBounds.RamifiedConductorPartBound →
+  ArtinGalois.RamifiedPlaceBounds.MemCondW → ArtinGalois.E.ParameterEqOfGammaFactorEq →
+  ArtinGalois.GaussianLocalMoments.LocalMeanDerivativesVanish → ArtinGalois.GaussianLocalMoments.LocalMomentBound → ArtinGalois.PW.PrimeRankSupercuspidalTowerBound → ArtinGalois.EllipticPrimeRank.E1 → ArtinGalois.BaseChangeLemmaOfInputs.FamCount → ArtinGalois.HankelTransformContinuation.PairContinuationOfOftenGood →
+  ArtinGalois.AsaiFamilyMasses.SatakeBoundAndDual → ArtinGalois.AutomorphicAnalyticInputs.MuellerSpehBound → ArtinGalois.AutomorphicAnalyticInputs.BrumleyThornerZaman → ArtinGalois.AutomorphicAnalyticInputs.HarcosThornerConvexityBound → ArtinGalois.AutomorphicAnalyticInputs.Br → ArtinGalois.AsaiFamilyMasses.L1D →
+  ArtinGalois.LocalGlobalCompatibilityInputs.One → ArtinGalois.LocalGlobalCompatibilityInputs.CompTw → ArtinGalois.PW.TwNorm → ArtinGalois.Pair.LuoRudnickSarnakExponentBound → ArtinGalois.Pair.Orth →
+  ArtinGalois.TwistedNonvanishingTowers₂.TowerMembersOftenGood ∧ ArtinGalois.TwistedNonvanishingTowers₂.InducedOftenGoodPrimeRank ∧ ArtinGalois.TwistedNonvanishingTowers₂.GoodEnlarge' ∧ ArtinGalois.InducedDatumApproximation.InducedContinuationUnderHyp
+end ArtinGalois.OftenGoodEnlargement

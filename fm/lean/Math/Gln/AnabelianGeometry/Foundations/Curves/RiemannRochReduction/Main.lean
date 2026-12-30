@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.RiemannRochReduction.SpanningReductions
+import Gln.AnabelianGeometry.Foundations.Curves.RiemannRochReduction.Part01
+import Gln.AnabelianGeometry.Foundations.Curves.RiemannRochReduction.Part02
+
+noncomputable section
+
+namespace PadicSections.G.RiemannRochReduction
+
+open PadicSections.G.ThetaVarieties PadicSections.G.Mv
+
+theorem riemannRochReduction_holds : LocalEquationAuxiliaryC := PadicSections.G.RiemannRochReductionParts.riemannRochReduction_of_spans_of_lifts reductionSpansRiemannRochSpace_holds leastOrderLiftsFromReduction_holds
+
+end PadicSections.G.RiemannRochReduction

@@ -1,0 +1,26 @@
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.TraceLimits.LeviLimit
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightedPoints.Statement
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.Congruences.ChainRingValuation
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.SiegelParabolic.PolynomialFactorisation
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.TorsionPoints.GramDeterminant
+import Gln.Reciprocity.RegularWeight.Algebra.CompleteLocalRings.ResultantBezout
+import Gln.Reciprocity.RegularWeight.NumberFields.Places.SplitEmbeddings
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.DegreeShifting.TaylorWilesData
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightedPoints.ComparisonPlaces
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightedPoints.CharacterTwists
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightedPoints.LocalisationDivisibility
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightedPoints.PolynomialFactor
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightedPoints.CharacterStatements
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.SiegelParabolic.TaylorWilesValues
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightedPoints.TraceIdentity
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightedPoints.InertiaAction
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.AllWeights.DiagonalTwists
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.AllWeights.HeckePolynomialReduction
+namespace WeightedShifting
+theorem weightedPointsKillIdeal_of_hypotheses (hp : LGp) (hq : LGq) (hb : LGb) (hR : PairRes) (hT : TrEq) (hB : BdEx)  : WeightedPointsKillIdeal :=
+  ptWOf2_holds bigEx_holds comparisonPlacesOverGoodPrime_holds (pAExOf_holds goodOf_holds) reductionOfPoint_holds (pNear_of' SignedVariableStatements.minusY_holds SignedVariableStatements.minusZ_holds) (pVal_holds liftFactorsDivide_holds)
+    (pKillOf_holds (deepLevelAnnihilation_of_killDiv killDiv_holds) (killsProductIdeal_of killDiv_holds killPr_holds) (twistedAnnihilation_of_killDiv_of_twistMap killDiv_holds twEMap_holds) (faceAnnihilatorSplitPolynomial_of hB) unit_mul_prod_factorisation_holds ((twistedPointCriterionReduction_of_hypotheses TwistedPointStatements.peAlg_holds peP_holds peB_holds) xi_resultant_bound_holds rootNear_holds) (pNear_of' SignedVariableStatements.minusY_holds SignedVariableStatements.minusZ_holds) reductionOfPoint_holds)
+    (galPOf_holds hp liftingTheExponentResidueCard_main hR resultantBezoutPrimePower_holds) taylorWilesFamilyAnnihilation_holds
+    ((fun hq hT hX hXi hRb hBz hRn hN hR => taylorWilesCompatibilityReduction_of_separated residuallySeparatedRoots_holds (phRho_of traceIdentityAtComparisonPlaces_holds₂ twistCharacterAtTaylorWilesPlaces_holds hT hX) hq hT hX hXi hRb hBz hRn hN hR) hq hT twistTransferBoundedLoss_holds ((twistedPointCriterionReduction_of_hypotheses TwistedPointStatements.peAlg_holds peP_holds peB_holds) xi_resultant_bound_holds rootNear_holds) resultantBezoutPrimePower_holds disjointRootsBezoutOne_holds rootNear_holds (pNear_of' SignedVariableStatements.minusY_holds SignedVariableStatements.minusZ_holds) reductionOfPoint_holds)
+    (pBoxOf_holds hb boxT_holds) pFin_holds taylorWilesData_transfer_holds
+end WeightedShifting

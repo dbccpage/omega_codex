@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.Foundations.TraceFormula.UniversalCocycle.Main
+import Gln.AnabelianGeometry.Foundations.TraceFormula.UniversalCocycle.Existence
+import Gln.AnabelianGeometry.Foundations.TraceFormula.UniversalCocycle.SemilinearAutomorphism
+import Gln.AnabelianGeometry.Foundations.TraceFormula.UniversalCocycle.BoundaryRange
+import Gln.AnabelianGeometry.Foundations.TraceFormula.UniversalCocycle.PermutationTrace
+import Gln.AnabelianGeometry.Foundations.TraceFormula.UniversalCocycle.TraceDecomposition
+import Gln.AnabelianGeometry.Foundations.TraceFormula.UniversalCocycle.KernelTrace
+import Gln.AnabelianGeometry.Foundations.TraceFormula.UniversalCocycle.CocycleTrace
+
+namespace PadicSections
+namespace G
+
+theorem finiteLevelCocycleTrace_holds : PadicSections.G.TraceFormulaFiniteLevelParts.FiniteLevelCocycleTrace :=
+  PadicSections.G.SemidirectIntRepresentation.finiteLevelCocycleTrace_of_parts PadicSections.G.SemidirectIntRepresentation.universalCocycleExists_holds PadicSections.G.SemilinearMapComposition.semilinearAutomorphism_holds
+    PadicSections.G.augmentationOnUniversalCocycle_holds PadicSections.G.StDp_holds PadicSections.G.augmentationSequenceTrace_holds PadicSections.G.StE_holds
+    PadicSections.G.universalCocycleTrace_holds
+
+end G
+end PadicSections

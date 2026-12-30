@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AlmostOrthogonalBases.AlmostOrthogonalFamily.FromIteration
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AlmostOrthogonalBases.FamilyIteration
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.AlmostOrthogonalBases.ClassLowerBound
+
+namespace AbsoluteGrothendieck.UniformSenBounds.Core.AlmostOrthogonalFamily₂
+
+theorem almost_orthogonal_eigenfamily_of_step (hs : orthogonalizationStep) : almostOrthogonalEigenfamily :=
+  almost_orthogonal_eigenfamily_of_iteration (OrthogonalizationIteration.orthogonalizationTerminates_of_step hs) ConnectionLowerBound.connectionLowerBoundOtherClasses_holds
+
+end AbsoluteGrothendieck.UniformSenBounds.Core.AlmostOrthogonalFamily₂

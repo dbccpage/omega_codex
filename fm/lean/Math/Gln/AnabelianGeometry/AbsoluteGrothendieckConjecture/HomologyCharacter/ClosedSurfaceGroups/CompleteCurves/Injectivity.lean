@@ -1,0 +1,19 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.CompleteCurvesLocal.WeightOneInjectivity.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.CompleteCurves.InjectivityLemmas
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.HomologyCharacter.ClosedSurfaceGroups.SplitTowers.Conjugation
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.WeightOneInjectivity₂
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.WeightOneInjectivity₂
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.CrossedProductTowers
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.CrossedProductTowers
+
+
+namespace AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.WeightOneInjectivity₂
+variable {p : ℕ} [Fact p.Prime]
+
+theorem differentialInjective_of_puncturedCurveFullTower (hP : PuncturedCurveFullTower p) : DifferentialInjective p :=
+  differentialInjective_of_splitEmbedding (CrossedProductTowers.closedSurfaceTowers_Gal p) (SmoothCurveNoNode.smoothCurveGroupNoNode_holds p (MarkedGraphOfGroups.nodeGivesBranchPoint_holds₂ p)) (W83.differentialInjective_holds p) hP
+
+end AbsoluteGrothendieck.CharacterOnH2FromWeights.T.ClosedSurfaceTowers.WeightOneInjectivity₂

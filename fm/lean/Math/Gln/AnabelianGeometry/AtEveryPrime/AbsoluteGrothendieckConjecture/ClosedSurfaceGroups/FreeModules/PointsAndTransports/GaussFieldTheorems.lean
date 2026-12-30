@@ -1,0 +1,43 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.PointsAndTransports.GaussFieldTheorems
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.PointsAndTransports.ClassesOfPoint
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.PointsAndTransports.PairingSenOperatorDuality
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.PointsAndTransports.WeightOneFormsSpan
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.W71
+open AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem freeModule_existence_atEveryPrime : MarkedGroupDataExistAtEveryPrime p := Ex.ex_main_atEveryPrime p (Gf.isCompatibleRootsOfUnity_eps p) (Gf.nonempty_gaussField p)
+
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.W71
+
+end
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.W71
+open AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem freeModule_classesOfPoint_atEveryPrime : ClassesOfPointAtEveryPrime p :=
+  Ch.classesOfPoint_of_descent_atEveryPrime (freeModule_existence_atEveryPrime p) (discFunctionProperties_holds₃ p) (restrictionToSigmaRingHom_holds p) (freeModuleSplittingOnSigma_holds_atEveryPrime p) (splittingProperty_holds p) (equivariantMapCommutesWithTheta_holds_atEveryPrime p) (restrictionEquivariance_holds p) (denseArithmeticFormsExist_holds p) (etaExistsUnique_holds₂ p)
+    (etaBoundByIndex_holds p) GaussFieldAbelConverse.restrictionToOpenSubgroup_holds₂ GaussFieldAbelConverse.axFixedFieldsTwistedInvariants_holds₂_atEveryPrime GaussFieldAbelConverse.etaFormProperties_holds₂ GaussFieldAbelConverse.descentTheorem_holds₄_atEveryPrime GaussFieldAbelConverse.eigenvectorSumsEqKernel_holds₂_atEveryPrime
+
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.W71
+
+end
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.W71
+open AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem freeModule_dualityThetaCompatibility_atEveryPrime : DualityThetaCompatibilityAtEveryPrime p := Du.dualityThetaCompatibility_of_jets_atEveryPrime ProPSurfaceGroupDuality.openSubgroupFormulation_holds₃ ProPSurfaceGroupDuality.leafBaseOverGaussField_holds (ProPSurfaceGroupDuality.cuspGroupConditionsImply_holds p) (ProPSurfaceGroupDuality.surfaceDuality_naturality p)
+  (ProPSurfaceGroupDuality.coefficientProperties_holds p) (thetaEigenvalueOnJets_holds_atEveryPrime p) (functionJetsEigenvalue_holds_atEveryPrime p) (equivariantMapCommutesWithTheta_holds_atEveryPrime p)
+
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.W71
+
+end

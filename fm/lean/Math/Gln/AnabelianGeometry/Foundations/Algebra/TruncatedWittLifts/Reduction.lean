@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Algebra.TruncatedWittLifts.ReductionFromResidue
+import Gln.AnabelianGeometry.Foundations.LocalFields.TeichmullerRing.Residue
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace TruncatedWittReduction
+
+theorem truncatedWitt_reduction_holds : PadicSections.G.WittFunctionFieldModel.RdK := ReductionFromResidue.wittLiftReduction_of_teichmullerResidue TeichmullerRingResidueProof.teichmullerRingResidue_holds
+
+end TruncatedWittReduction
+end G
+end PadicSections

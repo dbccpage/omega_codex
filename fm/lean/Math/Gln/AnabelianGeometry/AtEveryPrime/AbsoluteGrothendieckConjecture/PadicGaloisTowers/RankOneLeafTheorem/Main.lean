@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.PadicGaloisTowers.RankOneLeafTheorem.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.PadicGaloisTowers.RankOneLatticeBound.Main
+
+namespace AbsoluteGrothendieck.PadicGaloisTowers.Top
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.PadicPeriodAnalysis.Stmt AbsoluteGrothendieck.LeafBundles.LeafBundleExample AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal
+
+theorem latticeTateCondition_rankOneTateTwistBase_atEveryPrime (p : ℕ) [Fact p.Prime] (hp3 : 2 ≤ p) : AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.SingleRepresentationInvariance.latticeTateCondition (rankOneTateTwistBase p) :=
+  AbsoluteGrothendieck.PadicGaloisTowers.TateBoundOpenSubgroup.latticeTateCondition_rankOneBase_atEveryPrime (unramifiedDiscreteProps_holds p) hp3
+
+end AbsoluteGrothendieck.PadicGaloisTowers.Top

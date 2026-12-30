@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceLevels.ProPExtension.Basic
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceLevels.ProPQuotientInvariants.Genus
+
+namespace AbsoluteGrothendieck.ClosedGroupLevels.ProPExtension
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.ClassGroupPTorsion AbsoluteGrothendieck.MarkedGraphOfGroups
+open AbsoluteGrothendieck.L0 (Qb)
+open AbsoluteGrothendieck.LevelTreeComparison.Ba
+open AbsoluteGrothendieck.ProfiniteSurfaceGroupLocal (Up largest_proL_quotient_holds)
+open AbsoluteGrothendieck.ProfiniteSurfaceGroupLocal.TowerChain (as_cpt)
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+
+theorem level_proP_extension : Quo_Cut p := level_proP_extension_of_invariants p (ProPQuotientInvariants.nu_num p)
+
+end
+end AbsoluteGrothendieck.ClosedGroupLevels.ProPExtension

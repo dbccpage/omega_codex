@@ -1,0 +1,11 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.KummerHurwitz.GenusFromHurwitz
+import Gln.AnabelianGeometry.Foundations.Curves.KummerHurwitz.HurwitzFormula
+
+namespace PadicSections
+namespace G
+
+theorem kummerCoverHurwitzFormula_holds : KummerCoverHurwitzFormula := kummerCoverHurwitzFormula_of_kummerCoverHurwitz hurwitz_kummer_prime_cover
+
+end G
+end PadicSections

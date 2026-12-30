@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.SpectralDensity.MeasureFormula
+import Gln.ArtinConjecture.GaloisFields.LFunctions.SpectralDensity.WeightSize
+import Gln.ArtinConjecture.GaloisFields.LFunctions.SpectralDensity.ShiftedIdentity
+set_option autoImplicit false
+
+theorem ArtinGalois.BaseChangeLemmaOfInputs.familyCountFourthClaim_holds : ArtinGalois.BaseChangeLemmaOfInputs.FamilyCountFourthClaim :=
+  ArtinGaloisProofs.a12_s4.assemble ArtinGaloisProofs.a12_s4.pbP ArtinGaloisProofs.a12_s4.weightSizeSuccRank_holds ArtinGaloisProofs.a12_s4.pcP

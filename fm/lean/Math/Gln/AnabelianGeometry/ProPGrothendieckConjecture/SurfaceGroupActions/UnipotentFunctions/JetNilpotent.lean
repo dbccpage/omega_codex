@@ -1,0 +1,7 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.UnipotentFunctions.ClassTwoFunction
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.UnipotentFunctions.Steps.Part09
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.UnipotentFunctions.Steps.Part05
+
+namespace ProPGrothendieck.SurfaceGroupOuterActions.K
+theorem jetNilpotent_of_AN_OP_DC_HA_CM : LogarithmConvergenceBounds₂ → FamilyOperatorExists → StableNormalLevels → LayerCohomologyBasis → OperatorGroupLawCompatibility → LeftMultiplicationVanishes := fun an op _ _ cm => leftMultiplicationVanishes_of_familyOperator (unipotent_step_of_familiesFromGenerators familiesFromGenerators_holds) an op cm
+end ProPGrothendieck.SurfaceGroupOuterActions.K

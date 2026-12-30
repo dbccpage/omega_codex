@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ThetaSystems.LocalPolynomialMean
+import Gln.ArtinConjecture.GaloisFields.Statements.ThetaSystems.SidesOfPlace
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def CoreBoundOfLocalFactorMean : Prop := ArtinGalois.AutomorphicHeckeAnalysis.Lc.LocalFactorMeanBound → ArtinGalois.AutomorphicHeckeAnalysis.Lf.LocalPolynomialMeanClaim
+end ArtinGalois.ConditionalImplications

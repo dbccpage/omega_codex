@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.WeilDifferentials.RiemannRoch
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.WeilDifferentials.RiemannRochFormFromStatements
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.WeilDifferentials.ResidueLemma
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.WeilDifferentials.ChangeOfUniformizer
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.WeilDifferentials.FunctionWithResidueOne
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.WeilDifferentials.SumOfResidues
+
+namespace PadicSections
+namespace K
+
+theorem residueSumWeilDifferential_holds : ResidueSumWeilDifferential.{0} :=
+  residueSum_weilDifferential residue_zero_of_regular (exists_residue_one uniformizer_differential_unit) repartition_mem_some_bound
+
+theorem riemannRoch_with_form_divisor : PadicSections.V.CanonicalRiemannRochOfResidues := riemannRoch_form_of_weilDifferential weilDifferentialDimension_holds weilDifferentialSerreDuality_holds residueSumWeilDifferential_holds
+
+end K
+end PadicSections

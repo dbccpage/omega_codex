@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocalConstants.NodesWithLocalConstants
+import Gln.ArtinConjecture.GaloisFields.Statements.BaseChange.WeilRepresentations
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalReductions
+def MonomialFactorReduction : Prop := ArtinGalois.EL.WDb → ArtinGalois.LocalConstantReductions.MonomialFactorReduction
+end ArtinGalois.ConditionalReductions

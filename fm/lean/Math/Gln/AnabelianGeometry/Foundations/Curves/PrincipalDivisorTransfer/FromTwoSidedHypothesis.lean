@@ -1,0 +1,26 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.PrincipalDivisorTransfer.ReductionToOneField
+import Gln.AnabelianGeometry.Foundations.Curves.PrimeDegreeFunction.Main
+import Gln.AnabelianGeometry.Foundations.Curves.CyclicCovers.GenusBoundBelow
+import Gln.AnabelianGeometry.Foundations.Curves.CyclicCovers.GenusBoundAbove
+import Gln.AnabelianGeometry.Foundations.Curves.PrimeDegreeFunction.GeneratesPrincipalDivisors
+import Gln.AnabelianGeometry.Foundations.Curves.CyclicCovers.DegreeOfPoleDivisor
+import Gln.AnabelianGeometry.Foundations.Curves.CyclicCovers.KummerDegree
+import Gln.AnabelianGeometry.Foundations.Curves.CyclicCovers.KummerRamification
+import Gln.AnabelianGeometry.Foundations.Curves.CyclicCovers.KummerAveraging
+
+namespace PadicSections
+namespace G
+
+theorem primeDegreeFunctionLemma_holds : PrimeDegreeFunctionLemma :=
+  primeDegreeFunctionLemma_of (genusUpperBoundTwoFunctions_of degreeEqPoleDegree_holds) kummerCoverDegree_holds (kummerTotallyRamifiedExists_of kummerCoverDegree_holds)
+    degreeEqPoleDegree_holds
+
+theorem kummerGenusLowerBound_holds : KummerGenusLowerBound :=
+  kummerGenusLowerBound_of kummerCoverDegree_holds (kummerTotallyRamifiedExists_of kummerCoverDegree_holds) kummerAveraging_holds
+
+theorem preservesPrincipalDivisors_of_partnerKummerCovers (hbin : PartnerKummerCoversBothWays) : PreservesPrincipalDivisorsOddChar :=
+  preservesPrincipalDivisorsOddChar_of_kummerCovers kummerGenusLowerBound_holds primeDegreeFunctionLemma_holds primeDegreesGenerate_holds hbin
+
+end G
+end PadicSections

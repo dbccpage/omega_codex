@@ -1,0 +1,23 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.GoodReductionRankOne.Part09
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueUnramified.StabilizerAssembly
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueUnramified.StabilizerForward
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueUnramified.StabilizerBackward
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+
+theorem reductionFixedPlacesCountEqAtCusp_holds : ReductionFixedPlacesCountEqAtCusp :=
+  reductionFixedPlacesCountEqAtCusp_of_forward_backward cuspStabilizer_forward cuspStabilizerReductionBackward_holds
+
+theorem layerResidueUnramifiedOffPlaces_holds : LayerResidueUnramifiedOffPlaces :=
+  layerResidueUnramifiedOffPlaces_of_countEq residuePlaceStabilizer_comm reductionFixedPlacesCountEq_holds reductionFixedPlacesCountEqAtCusp_holds
+
+theorem rankOneGoodReductionOfPicTorsion_holds : RankOneGoodReductionOfPicTorsion := rankOneGoodReduction_of_layerResidueUnramified layerResidueUnramifiedOffPlaces_holds
+
+theorem towerGoodReductionWithCounts_holds : TowerGoodReductionWithCounts := of_unrI reductionFixedPlacesCountEqAtCusp_holds
+
+end G
+end PadicSections

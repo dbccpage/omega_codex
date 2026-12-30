@@ -1,0 +1,121 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.ConstantClasses.Notation
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.ConstantClasses.BaseField
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.ConstantClasses.PolynomialCoefficients
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.ConstantClasses.PlaneRestrictionNorms
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Norm
+open AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0 AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Rho AbsoluteGrothendieck.PadicPeriodAnalysis.PeriodInvariants AbsoluteGrothendieck.PadicPeriodAnalysis.PeriodInvariants.Snorm AbsoluteGrothendieck.PadicPeriodAnalysis.ComponentDecomposition.PartA
+noncomputable section
+
+section Gen
+variable {p : ℕ} [Fact p.Prime] {K : Type} [NontriviallyNormedField K]
+    [IsUltrametricDist K] [CompleteSpace K] [IsAlgClosed K] [CharZero K]
+    {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
+    [MulSemiringAction G K] (S : W4Base p K G)
+
+end Gen
+
+variable {p : ℕ} [Fact p.Prime] {X : Ctx p} {M : Mod X} {z : Pt M} (s : Src z) (n : ℕ)
+
+theorem linearForm_mem_thetaBaseField (t : padicRationalSpace p s.S.h) (i : Fin s.S.g) : s.S.lin t i ∈ thetaBaseField s := by
+  refine Fin.cases ?_ (fun l => baseConstants_mem_thetaBaseField s (s.S.up_mem l t)) i
+  show s.S.be t ∈ thetaBaseField s
+  exact sum_mem fun j _ => mul_mem (baseConstants_mem_thetaBaseField s (s.S.c_mem j t)) (thetaRatio_mem_thetaBaseField s j)
+
+theorem scaledLatticeVector_sub (a b : M.B) : scaledLatticeVector₂ s n (a - b) = scaledLatticeVector₂ s n a - scaledLatticeVector₂ s n b := by
+  ext i
+  simp [scaledLatticeVector₂, toV, mul_sub]
+
+theorem scaledLatticeVector_mem_lattice (b : M.B) : scaledLatticeVector₂ s n b ∈ s.S.lat n := by
+  intro i
+  show ‖((p ^ n : ℕ) : ℚ_[p])⁻¹ * ((b (Fin.cast s.O.hh i) : ℤ_[p]) : ℚ_[p])‖ ≤ _
+  rw [norm_mul, norm_inv, Nat.cast_pow, norm_pow, Padic.norm_p, inv_pow, inv_inv]
+  exact mul_le_of_le_one_right (by positivity) (PadicInt.norm_le_one _)
+
+theorem scaledLatticeVector_mem_small_iff (H : Subgroup s.Γ) (bp : s.BaseProperties H) (b : M.B) :
+    scaledLatticeVector₂ s n b ∈ s.S.T ↔ (s.pb H bp).InLevelSublattice n b := by
+  have hp : (0 : ℝ) < p := Nat.cast_pos.2 (Fact.out : p.Prime).pos
+  have ht : ‖thetaZero₂ s‖ = 1 := norm_theta_eq_one₄ s _
+  show s.S.gnorm _ < _ ↔ (p : ℝ) ^ n * ‖s.S.vr‖ * ‖s.β b‖ < _
+  rw [gnorm_eq_norm_mul_norm s.S s.hD, beta_eq_prime_pow_mul_be s n, norm_mul, norm_mul, norm_pow, s.G.norm_p, ht]
+  have : (p : ℝ) ^ n * ‖s.S.vr‖ * ((p : ℝ)⁻¹ ^ n * 1 * ‖s.S.be (scaledLatticeVector₂ s n b)‖) =
+      ‖s.S.vr‖ * ‖s.S.be (scaledLatticeVector₂ s n b)‖ := by
+    rw [inv_pow]; field_simp
+  rw [this]
+
+end
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Norm
+end
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Norm
+open AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0 AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Rho
+noncomputable section
+
+section PBs
+variable {p : ℕ} [Fact p.Prime] {h : ℕ} (D : AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.PB p h)
+
+end PBs
+
+variable {p : ℕ} [Fact p.Prime] {X : Ctx p} {M : Mod X} {z : Pt M} (s : Src z) (n : ℕ)
+  (H : Subgroup s.Γ) (bp : s.BaseProperties H)
+
+theorem planePowerSum_mem_tateAlgebra (N : ℕ) (f : ℕ → s.S.PS) (hf : ∀ i, f i ∈ s.S.PolydiscTateAlgebra ⊤) :
+    T2 ((s.pb H bp).r n) ((s.pb H bp).ρ n) (planePowerSum s n N f) :=
+  T2_sum (s.pb H bp) _ _ fun i _ =>
+    levelConvergent_mul (s.pb H bp) (convergent_planeY_pow_and_levelGaussNorm (s.pb H bp) n i).1 (rho0_contractive_and_mem_OP s H bp n (hf i)).1
+
+theorem gaussNorm_planePowerSum_le (N : ℕ) (f : ℕ → s.S.PS) (hf : ∀ i, f i ∈ s.S.PolydiscTateAlgebra ⊤) {c : ℝ} (hc : 0 ≤ c)
+    (h : ∀ i < N, s.S.gauss (f i) * (s.pb H bp).ρ n ^ i ≤ c) : (s.pb H bp).ga n (planePowerSum s n N f) ≤ c := by
+  refine ga_sum_le (s.pb H bp) _ _ (fun i _ =>
+    levelConvergent_mul (s.pb H bp) (convergent_planeY_pow_and_levelGaussNorm (s.pb H bp) n i).1 (rho0_contractive_and_mem_OP s H bp n (hf i)).1) hc fun i hi => ?_
+  refine (ga_mul_eq (s.pb H bp) (convergent_planeY_pow_and_levelGaussNorm (s.pb H bp) n i).1 (rho0_contractive_and_mem_OP s H bp n (hf i)).1).le.trans ?_
+  rw [(convergent_planeY_pow_and_levelGaussNorm (s.pb H bp) n i).2, mul_comm]
+  exact (mul_le_mul_of_nonneg_right (rho0_contractive_and_mem_OP s H bp n (hf i)).2.1
+    (pow_nonneg ((s.pb H bp).ρ_pos n).le _)).trans (h i (Finset.mem_range.1 hi))
+
+end
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Norm
+end
+
+section
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Norm
+open AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.L0 AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Rho Filter Topology
+noncomputable section
+
+variable {p : ℕ} [Fact p.Prime] {X : Ctx p} {M : Mod X} {z : Pt M} (s : Src z) (n : ℕ)
+
+theorem generators_mem_fractions (R : Subring (IteratedPowerSeries s.G.CC)) (hy : planeY _ ∈ R)
+    (hR : ∀ f ∈ s.S.PolydiscTateAlgebra (thetaBaseField s), planeRestrictionSeries s n f ∈ R) : (PowerSeries.X : IteratedPowerSeries s.G.CC) ∈ planeFractionSubring R ∧
+    ∀ c ∈ Subfield.closure ((s.G.C' : Set s.G.CC) ∪ Set.range s.G.θ), kC c ∈ planeFractionSubring R := by
+  have hC : ∀ c ∈ thetaBaseField s, kC c ∈ R := fun c hc => by
+    rw [← leafSeriesToPlane_C_eq_const s.S (substitutionScalars s n)]
+    exact hR _ (mon_OP s.S _ 0 hc)
+  have hX : ∀ i, kC (substitutionScalars s n i) * (if i = 0 then PowerSeries.X else planeY s.G.CC) ∈ R := fun i => by
+    rw [← leafSeriesToPlane_X s.S (substitutionScalars s n)]
+    exact hR _ (mon_OP s.S _ _ (one_mem _))
+  have hp : (p : s.G.CC) ^ n ≠ 0 := pow_ne_zero _ (Nat.cast_ne_zero.2 (Fact.out : p.Prime).ne_zero)
+  have hpF : (p : s.G.CC) ^ n ∈ thetaBaseField s := pow_mem (natCast_mem_thetaBaseField s p) n
+  have ht : thetaZero₂ s ≠ 0 := norm_ne_zero_iff.1 (by rw [thetaZero₂, norm_theta_eq_one₄]; exact one_ne_zero)
+  refine ⟨⟨kC ((p : s.G.CC) ^ n * thetaZero₂ s), hC _ (mul_mem hpF (theta_mem_thetaBaseField s 0)), kC_ne_zero (mul_ne_zero hp ht), ?_⟩,
+    fun c hc => mem_FrK.1 ((Subfield.closure_le (t := constantFractionSubfield R)).2 ?_ hc)⟩
+  · simpa [substitutionScalars] using hX 0
+  · rintro a (ha | ⟨i, rfl⟩)
+    · exact le_Fr (hC a (constants_mem_thetaBaseField s ha))
+    · refine Fin.addCases (fun j => le_Fr (hC _ (theta_mem_thetaBaseField s j))) (fun l => ?_) i
+      have hy0 : planeY s.G.CC ≠ 0 := fun h => PowerSeries.X_ne_zero
+        (PowerSeries.C_injective (h.trans (map_zero _).symm))
+      refine ⟨kC ((p : s.G.CC) ^ n * s.S.vr' (Fin.cast s.O.he.symm l)) * planeY _,
+        mul_mem (hC _ (mul_mem hpF (radiusScalar_mem_thetaBaseField s _))) hy,
+        mul_ne_zero (kC_ne_zero (mul_ne_zero hp (s.S.vr'_ne _))) hy0, ?_⟩
+      have := hX (Fin.cast s.O.he.symm l).succ
+      rw [if_neg (Fin.succ_ne_zero _), substitutionScalars, Fin.cons_succ, map_mul, mul_right_comm] at this
+      exact this
+
+end
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.Up.ConstantClassPlane.Norm
+end

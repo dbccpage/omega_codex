@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Families.LargeCoefficients.SatakeBoundOfFiniteness
+import Gln.ArtinConjecture.GaloisFields.LocalFields.BoundedDegreeExtensions.Main
+set_option autoImplicit false
+
+theorem ArtinGaloisProofs.LargeCoefficientRing.forallSatakeCoefficientBound_holds : ArtinGaloisProofs.LargeCoefficientRing.ForallSatakeCoefficientBound :=
+  ArtinGaloisProofs.SatakeValueField.satakeCoefficientBound_of_finite_extensions ArtinGalois.ReciprocityTheoremAssembly.locFin_holds

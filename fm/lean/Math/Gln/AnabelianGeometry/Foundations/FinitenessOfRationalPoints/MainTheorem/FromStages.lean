@@ -1,0 +1,17 @@
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.ArithmeticStage.ReductionPart02
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.LimitSections.FromHermiteFrobenius
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.RankThreeCocycle.Main
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.SurfaceProPGroup.MagnusSurfaceWords
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.PadicAnalysis.DependenceExchange
+import Gln.AnabelianGeometry.Foundations.FinitenessOfRationalPoints.GaloisModule.ThreeIndependentVectors
+
+namespace PadicSections
+namespace B
+
+theorem rationalPointsFinite_of_surfaceWords_of_arithShape (hCPG : PureGroupTheoremOfRankThree) (hLim : ConjugateOfConjugateModFiltration.{0, 0}) (hMag : PadicSections.MagnusFiltration.RankThreeSurfaceWords)
+    (h93b : InnerNonscalarWeakOdd) (hA : ArithShape InnerModuleDataWeakOdd) : FunctionFieldFinitelyManyPoints.{0} :=
+  rationalPointsFinite_of_rigidLimit_of_pureGroupTheorem (arithStage_of_innerModuleDataWeakOdd innerModuleRankThreePencil_holds innerThreeIndependentWeakOdd_holds h93b hA) sections_unramified_limit_rigid
+    (hCPG rankThreeCocycleTheorem_holds hLim (magnus_surfaceGroupWordData_of_rankThreeSurfaceWords hMag))
+
+end B
+end PadicSections

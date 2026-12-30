@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.TwistedNonvanishing.MainProposition
+import Gln.ArtinConjecture.GaloisFields.PadicGroups.LocalIdentity.Hypotheses
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.SolubleReductionOddPrimeRank
+def SolubleReductionOfOddPrimeRank : Prop := ArtinGalois.AutomorphicAnalyticInputs.Tree → ArtinGalois.LocalGlobalCompatibilityInputs.Main → ArtinGalois.AutomorphicAnalyticInputs.GrunwaldWangSoluble → ArtinGalois.AutomorphicAnalyticInputs.MuellerSpehFixedFormBound → ArtinGalois.AutomorphicAnalyticInputs.TensorConductorInequality →
+  ArtinGalois.EllipticWhittakerLocal.EllipticParameterPrimeRank → ArtinGalois.TwistedNonvanishingTowers₂.SumWeakBaseChangeLemma → ArtinGalois.TwistedNonvanishingTowers₂.TowerMembersOftenGood
+end ArtinGalois.SolubleReductionOddPrimeRank

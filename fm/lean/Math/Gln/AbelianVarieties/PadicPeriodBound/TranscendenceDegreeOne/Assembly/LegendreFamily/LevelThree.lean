@@ -1,0 +1,53 @@
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Assembly.PeriodBound.Inputs
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Assembly.PeriodBound.SharpFromTies
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.FormalGeometry.NodeJets.Main
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.IndexMap.Main
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.IndexMap.Carriers
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.LongMap.Main
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.BranchTransfer.Main
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.BranchTransfer.SigmaPoint
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.BranchTransfer.BranchValues
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.BranchTransfer.BranchJets
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.IntegralForm.MostPlaces
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.IntegralForm.UniformChart
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.StablePoints.Main
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Families.StablePoints.HigherJets
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.RigidGeometry.NodeToDisc.Main
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.RigidGeometry.NodeToDisc.Rays
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.RigidGeometry.NodeToDisc.PointsOver
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.Main
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.CarrierChartLaws
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.TestPointPositivity
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.StabiliserLift
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.HullPositivity
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.LongToShortColumns
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.ThinCarrier
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.TwoSidesTestPoints
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.RowAtoms
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.EqualityCaseOverField.LocalSymmetry
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.Square.ModularPointsDigits
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.Square.FixedFamilyFar
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.Square.CommonCentre
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Heights.Square.FixedValues
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.RigidGeometry.JetsToValues.Main
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.RigidGeometry.JetsToValues.GridJets
+import Gln.AbelianVarieties.PadicPeriodBound.TranscendenceDegreeOne.Assembly.PeriodBound.Ties
+
+namespace TranscendenceDegreeOne.Three
+open TranscendenceDegreeOne.E Two
+theorem brn : NodeBranchesStatement := node_branches_of_vanishing_hurwitz_node series_vanishing_holds hurwitz_series_holds node_values_holds
+theorem sds : IndexMapProposition := sdsStmt_of hurwitz_series_holds node_values_holds decomposition_group_keeps_class (invariant_sheet_maps_of_hurwitz_node hurwitz_series_holds node_values_holds) jets regs
+theorem maps : TiesMapStatement := mapStmt_of sds (Ca.map3Stmt sideOperationFacts_statement und regs more ort jets car sds) jets sideOperationFacts_statement und regs more ort
+theorem thn : ThinMapOnBranches := thinMapOnBranches_of_moveTrivialOffSmallPart move_trivial_off_small_part
+theorem trf : TieTransferStatement := branch_transfer_of_components (branch_jets_of_nodeBranches brn) (integral_form_at_most_places_of integral_jets_holds brn) (uniform_branch_chart_of nodeJetsMainStatement_holds) (sigma_point_of_thinMapOnBranches thn) stable_points lift_of_move
+  (move_keeps_node_point registerStatement_holds stable_points) (move_keeps_higher_jets registerStatement_holds stable_points) (auxiliary_proposition_of (fnStmt sideOperationFacts_statement regs) deep thn stable_points)
+theorem pas : NodeToDiscPassage := nodeToDiscPassage_of_wholeJetsIsometricOnLow whole_jets_laws whittakerProperty
+theorem ov : ExistsPointOverDiscCentre := points_over_of_components some.2.2.1 some.2.2.2 node_moves_holds decomposition_group_keeps_class
+theorem cor : SpanningClassesCorollaryStatement := tie_over_field_of_components lift (rays_of_nodeToDiscPassage pas ov whittakerProperty) (thin_carrier_of_lift lift) (eDxStmt_of regs deep) (eGnStmt_of jets regs lift nod parts_lemma85) (eXsStmt_of regs)
+  deep nod parts_lemma85 hull_input_one (test_points_at_two_sides_of parts_lemma85 registerStatement_holds names_shifts_exchanges hullPoint_exists) (local_symmetry_of_regular_deep_lift registerStatement_holds deep lift) (hull_positivity_of_fixedFamiliesOfMove fixed_families_of_move) stabiliser_lift long_to_short_columns
+theorem sq : SpanningClassesAuxStatement := Si.square_statement_of_fixedFamilies fixed_families_of_move (Si.fixed_family_far_of (common_centre_of_moves node_moves_holds periodBound_input_holds.sec.2.2.1 periodBound_input_holds.sec.2.1 periodBound_input_holds.sec.2.2.2) pas ov some.2.2.2 whittakerProperty smallJetsStatement_holds ats.1 parts_lemma85 hull_input_three) parts_lemma85 hull_input_two
+theorem ties : TiesOfSpanningClasses := tiesOfSpanningClasses_of node_moves_holds spanning_node_holds (grid_jets_of_truncated_series jets (MumfordTateTateForms.LU.S.truncatedSeriesHeightBound_of_recursion MumfordTateTateForms.LU.S.truncatedSeriesRecursion_holds) periodBound_input_holds.sec.2.1) maps trf cor sq (jets_at_node_to_interval_values_of pas whittakerProperty whole_jets_laws)
+theorem sharp : MumfordTateTateForms.LG.Sharp 1 := sharp_of periodBound_input_holds 1 ties
+theorem member : MumfordTateTateForms.LG.Holds fun Φ l => Φ.Seeded l := MumfordTateTateForms.LG.Sd.legendre_membership_holds
+theorem head : MumfordTateTateForms.LG.Head := head_of sharp member
+end TranscendenceDegreeOne.Three

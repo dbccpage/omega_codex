@@ -1,0 +1,6 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.Assembly.Part01
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.PuncturedCurves.TripodFreeFactor.Main
+
+namespace ProPGrothendieck.HyperbolicCurves
+theorem and_surfaceFunctionFieldExample : HyperbolicInfiniteImageOfTripod ∧ N2 ∧ N4 ∧ SurfaceFunctionFieldExample := surfaceFunctionFieldExample_of_genericPunctureDegeneration (genericPunctureDegeneration_of_hypotheses auxiliaryStatement_holds₃ trivialCentraliserInfiniteImageUp_holds tracesFixedStatement_holds u4_holds j_u2 punctured_curve_extension_holds)
+end ProPGrothendieck.HyperbolicCurves

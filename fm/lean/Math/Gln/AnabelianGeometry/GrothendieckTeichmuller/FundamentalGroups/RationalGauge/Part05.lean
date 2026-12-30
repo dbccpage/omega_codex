@@ -1,0 +1,9 @@
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.RationalGauge.Part04
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part11
+import Gln.AnabelianGeometry.GrothendieckTeichmuller.FundamentalGroups.GaloisActionLemmas.Part08
+
+namespace PadicSections.GrothendieckTeichmullerTheory.RationalGauge
+
+theorem rg_of_lib (l : BaseFacts) : R.UniformizationStatementF := rationalGauge_of_baseFacts l EquivariantTuples.fundamentalGroupAction_ninth_holds EquivariantTuples.fundamentalGroupAction_sixth_holds
+
+end PadicSections.GrothendieckTeichmullerTheory.RationalGauge

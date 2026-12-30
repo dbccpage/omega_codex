@@ -1,0 +1,4 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.SliceApproximation.FromMajorant
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.Sv.xInH2_holds : ArtinGalois.AutomorphicHeckeAnalysis.Sv.SliceInClosureOfContinuity := ArtinGaloisProofs.SlicePoincareMembership.main

@@ -1,0 +1,40 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Stabilisers.Functoriality
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Stabilisers.VertexCurves
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.ProPCompletion.ConnectedGraph
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.ProPCompletion.ProPQuotient
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Rigidity.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Gluing.VertexCurve
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Gluing.VertexIsomorphisms
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.ThicknessClass.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.InducedIsomorphisms.Surjectivity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.InducedIsomorphisms.InnerAutomorphisms
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.InducedIsomorphisms.StabiliserGluing
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.GaloisAction.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.EquivariantIsomorphisms.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedProfiniteNodal.Assembly.WithoutLegs
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NodalDataProfiniteIntegers.Main
+
+namespace AbsoluteGrothendieck.ClosedProfiniteNodalTheorem
+open AbsoluteGrothendieck.NodalCurveGraphOfGroups (cusp_groups_holds graphOfGroups_covering_holds profinite_universal_property_holds nodalCurveGraphOfGroups_H0 extension_isom_holds extension_lift_holds profinite_parameterKummerCocycle)
+theorem closedProfiniteNodalTheorem_Con : Con_Cut := presentation_graph_connected₂
+variable (p : ℕ) [Fact p.Prime]
+theorem closedProfiniteNodalTheorem_Cpl : Cpl_Cut p := graphOfGroups_proP_quotient p
+theorem graphOfProfiniteGroups_rigid_holds : Rig_Cut p := graphOfProfiniteGroups_rigid p
+theorem nodal_stabiliser_properties_holds : Stab_Cut p := st_stab p (st_rig p (cusp_groups_holds p) closedProfiniteNodalTheorem_Con graphOfGroups_covering_holds (closedProfiniteNodalTheorem_Cpl p) (graphOfProfiniteGroups_rigid_holds p))
+theorem nodal_vertex_curves_holds : Crv_Cut p := vertex_curve_holds₃
+theorem closedProfiniteNodalTheorem_Inj : Inj_Cut p := inner_of_inner_on_stabilisers
+theorem closedProfiniteNodalTheorem_Ext : Ext_Cut p := stabiliser_isomorphisms_extend
+theorem closedProfiniteNodalTheorem_Ext1 : StabiliserIsomorphismsGlue₃ p := stabiliserIsomorphismsGlue_holds
+theorem discFunctionProperties_holds₂ : FunAuxiliaryStatement p := st_fun p (st_rig p (cusp_groups_holds p) closedProfiniteNodalTheorem_Con graphOfGroups_covering_holds (closedProfiniteNodalTheorem_Cpl p) (graphOfProfiniteGroups_rigid_holds p))
+  closedProfiniteNodalTheorem_Con graphOfGroups_covering_holds (closedProfiniteNodalTheorem_Cpl p)
+theorem edgeThicknessClassStatement_holds : EdgeThicknessClassStatement p := edgeThicknessClassStatement_of_stabilisers p (nodal_stabiliser_properties_holds p)
+theorem closedVertexRigidity_holds : ClosedVertexRigidity p := closedVertexRigidity_of_stabilisers_of_curves (nodal_stabiliser_properties_holds p) (nodal_vertex_curves_holds p)
+theorem closedTreeFunctoriality_holds : ClosedTreeFunctoriality p := NodalAlternative.as_fun (discFunctionProperties_holds₂ p)
+theorem closed_actionOnUnionOfTowers_holds : ClosedActionOnUnionOfTowers p := NodalAlternative.as_glue (actionOnUnionOfTowers_of_stabilisers (extension_isom_holds p) (nodal_stabiliser_properties_holds p))
+theorem closed_edgeThicknessClass_holds : ThirdAuxiliaryStatement p := NodalAlternative.as_T (edgeThicknessClassStatement_holds p)
+theorem closedNodalIsomorphismsFixedGraph_holds : ClosedNodalIsomorphismsFixedGraph p := NodalAlternative.closedNodalIsomorphismsFixedGraph_of_nodalIsomTheorem (nodalIsomTheoremFixedGraph_of_intermediate (extension_isom_holds p) (extension_lift_holds p) (discFunctionProperties_holds₂ p) (profinite_parameterKummerCocycle p) (edgeThicknessClassStatement_holds p)
+  (closedProfiniteNodalTheorem_Ext p) (closedProfiniteNodalTheorem_Inj p) profinite_universal_property_holds (nodalCurveGraphOfGroups_H0 p) (nodal_stabiliser_properties_holds p))
+theorem closedActionOnDatum_holds : ClosedActionOnDatum p := NodalAlternative.as_act (ad_main (extension_isom_holds p) (nodal_stabiliser_properties_holds p) (edgeThicknessClassStatement_holds p))
+theorem closedNodalIsomorphisms_holds : ClosedNodalIsomorphisms p := NodalAlternative.closedNodalIsomorphisms_of_nodalIsomTheorem (nodalIsomTheorem_of_intermediate (extension_isom_holds p) (extension_lift_holds p) (discFunctionProperties_holds₂ p) (profinite_parameterKummerCocycle p) (edgeThicknessClassStatement_holds p)
+  (closedProfiniteNodalTheorem_Ext1 p) profinite_universal_property_holds (nodalCurveGraphOfGroups_H0 p) (nodal_stabiliser_properties_holds p))
+end AbsoluteGrothendieck.ClosedProfiniteNodalTheorem

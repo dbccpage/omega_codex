@@ -1,0 +1,10 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.PadicHodgeTheory.FontaineTheta.Frobenius
+import Gln.AnabelianGeometry.Foundations.PadicHodgeTheory.TeichmullerLift.ReductionNormPart03
+import Gln.AnabelianGeometry.Foundations.PadicHodgeTheory.TeichmullerLift.FrobeniusNorm
+noncomputable section
+namespace PadicSections.G.LocalCurveModels
+
+theorem p3_holds : P3 :=
+  p3_of (uniformiserPowersFree_isAwayFromConstantTerms wittLiftExists_holds wittLiftTranslatesOrthogonal_holds) (absoluteFrobeniusOnBaseRing_isAwayFromConstantTerms wittLiftExists_holds wittLiftInjectiveFrobeniusBound_holds)
+end PadicSections.G.LocalCurveModels

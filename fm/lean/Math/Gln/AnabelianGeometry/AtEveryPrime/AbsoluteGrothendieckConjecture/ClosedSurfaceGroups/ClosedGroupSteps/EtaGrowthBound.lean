@@ -1,0 +1,11 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.ClosedGroupSteps.EtaGrowthBound
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.ClosedGroupSteps.EtaGrowth
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.ClosedSurfaceGroups.FreeModules.Main
+
+
+namespace AbsoluteGrothendieck.ClosedSurfaceGroupGalois.ClosedGroupSteps
+variable (p : ℕ) [Fact p.Prime]
+
+theorem sc_HI_top_atEveryPrime : L0.OldEtaComponentsGrowthBoundAtEveryPrime p := sc_HI_atEveryPrime p (Up.up_HI_atEveryPrime p)
+
+end AbsoluteGrothendieck.ClosedSurfaceGroupGalois.ClosedGroupSteps

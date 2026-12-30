@@ -1,0 +1,33 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.FunctionalEquation.Part05
+import Gln.AnabelianGeometry.Foundations.LFunctions.LefschetzRationality.FixedPlaceSum
+import Gln.AnabelianGeometry.Foundations.LFunctions.LefschetzRationality.WeightedTrace
+import Gln.AnabelianGeometry.Foundations.Curves.FixedPlaceCount.Main
+import Gln.AnabelianGeometry.Foundations.GaloisRepresentations.GeometricTower.Main
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.Reciprocity.Main
+import Gln.AnabelianGeometry.Foundations.LFunctions.PlacesAbove.DoubleCosets
+import Gln.AnabelianGeometry.Foundations.LFunctions.MackeyFormula.FrobeniusPowers
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.KummerCharacters.SelmerEmbedding
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.HeckeCharacterBound.UpperBound
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.KummerSelmerCount.LowerBound
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.FrobeniusElements.WellDefinedValue
+import Gln.AnabelianGeometry.Foundations.ClassFieldTheory.ExistenceTheorem.FromReciprocity
+
+namespace PadicSections
+namespace G
+namespace FunctionFieldLFunctionRoots
+
+theorem lFunction_rationality : LratX :=
+  twistedLRational_of_setup_count existsTowerSetup_holds (fixedPlaceTraceCount_of weightedTraceAtFixedPlace_holds fixedPlacePairCount_holds)
+
+theorem tameCharacterCount_holds : TameCharacterCount :=
+  tameCharacterCount_of2 (artinReciprocityCharacters_of_reciprocity (bId_of base_holds) reciprocity_holds₂) cFInjL_holds base_holds functionFieldDivisorFiniteness_holds
+    (heckeCharacterCountUpperBound_of base_holds functionFieldDivisorFiniteness_holds) selmerGroupCardLowerBound_holds
+
+theorem functionalEquationOfRepresentation_of_heckePullback (hSourceGaloisDataForLargePrimes : HeckeCharacterPullback) (h1 : ArtinSchreierClassesFiniteTorsion) (h2 : OrderPHeckeCountBoundSep) (hR : UnramifiedClassesInSepConstExt) : FunctionalEquationOfRepresentation :=
+  functionalEquationOfRepresentation_of_counts_of_mackey (fixedPlaceTraceCount_of weightedTraceAtFixedPlace_holds fixedPlacePairCount_holds) reciprocity_holds₂ hSourceGaloisDataForLargePrimes
+    (mackeyFormulaAtFrobeniusPowers_of places_over_eq_doubleCosets) tameCharacterCount_holds h1 h2 hR
+
+end FunctionFieldLFunctionRoots
+end G
+end PadicSections

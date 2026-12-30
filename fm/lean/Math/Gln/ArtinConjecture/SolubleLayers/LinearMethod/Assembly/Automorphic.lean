@@ -1,0 +1,34 @@
+import Gln.ArtinConjecture.SolubleLayers.Core.Chain
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.RelativeCycles.Independence
+import Gln.ArtinConjecture.SolubleLayers.LinearMethod.ZetaOperator.CuspidalClasses
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.AutomorphicFamilies.LocalCorrespondenceExists
+import Gln.ArtinConjecture.SolubleLayers.AutomorphicForms.CompactSupportClasses.DeRhamClass
+import Gln.ArtinConjecture.GaloisFields.Topology.RelativeChains.Assembly
+import Gln.ArtinConjecture.GaloisFields.Assembly.LocallySymmetricSpaces.CapPoincareDuality
+import Gln.ArtinConjecture.GaloisFields.Assembly.LocallySymmetricSpaces.Comparison
+import Gln.ArtinConjecture.GaloisFields.Assembly.LocallySymmetricSpaces.Eigenvalue
+import Gln.ArtinConjecture.GaloisFields.Assembly.LocallySymmetricSpaces.PairingStokes
+import Gln.ArtinConjecture.GaloisFields.Topology.CapProduct.Labels
+import Gln.ArtinConjecture.GaloisFields.Topology.CapProduct.HadamardLabels
+import Gln.ArtinConjecture.GaloisFields.Adeles.LevelSubgroups.ConjugateNeat
+import Gln.ArtinConjecture.GaloisFields.Topology.FubiniForChains.Main
+import Gln.ArtinConjecture.GaloisFields.Topology.FiniteDimensionality.LowDegreeCohomology
+import Gln.ArtinConjecture.GaloisFields.Topology.FiniteDimensionality.DeRhamCohomology
+import Gln.ArtinConjecture.GaloisFields.Assembly.FundamentalChain.Eigenclass
+import Gln.ArtinConjecture.GaloisFields.Assembly.FundamentalChain.Realisation
+import Gln.ArtinConjecture.GaloisFields.Topology.PoincareDuality.Nondegeneracy
+import Gln.ArtinConjecture.GaloisFields.Topology.PoincareDuality.DualCycles
+import Gln.ArtinConjecture.GaloisFields.Topology.CyclesOfLists.UniversalCoefficients
+import Gln.ArtinConjecture.GaloisFields.Topology.ChainPullback.FiniteCovering
+import Gln.ArtinConjecture.GaloisFields.Topology.ChainPullback.TypeChange
+import Gln.ArtinConjecture.GaloisFields.Topology.PoincareDuality.PairingIntegrability
+import Gln.ArtinConjecture.GaloisFields.Topology.ChainPullback.Main
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.CoefficientSystems.Existence
+import Gln.ArtinConjecture.GaloisFields.Topology.LabelledChains.Stokes
+import Gln.ArtinConjecture.GaloisFields.Topology.RightTranslation.Main
+import Gln.ArtinConjecture.GaloisFields.Assembly.ZetaCocycle.FirstCyclePairing
+import Gln.ArtinConjecture.GaloisFields.Assembly.ZetaCocycle.SecondCyclePairing
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 20000
+namespace ArtinSoluble
+end ArtinSoluble

@@ -1,0 +1,13 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierFamily.OfGoodReduction
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierReduction.GoodReductionOffInfinity
+import Gln.AnabelianGeometry.Foundations.Curves.ArtinSchreierGenus.GenusFormula
+
+namespace PadicSections
+namespace G
+
+theorem artinSchreierFamilyOddPrime_of_traceFormula_ramification (hTF : FrobeniusTraceFormula.TraceFormulaModPrimePower) (hRam : RamificationFromInertia) : ArtinSchreierFamilyOddPrime :=
+  artinSchreierFamilyOddPrime_of_goodReduction hTF hRam (artinSchreier_goodReduction_of_genus artinSchreier_degree_genus)
+
+end G
+end PadicSections

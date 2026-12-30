@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DeterminantFactorization.DeterminantTheorem
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.DeterminantFactorization.Determinant.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.DeterminantFactorization.AssociativityTheorem
+
+
+namespace AbsoluteGrothendieck.DeterminantFactorization
+open AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.MultivariableSenOperator.Stmt AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights MvPowerSeries
+variable (p : ℕ) [Fact p.Prime]
+
+theorem polynomialFamilyDeterminant_holds_atEveryPrime : DeterminantStatementAtEveryPrime p := De.polynomialFamilyDeterminant_of_rules_atEveryPrime (w64_GR p) (groupRingSubstitutionRules_holds p) (substitutionJointContinuity_holds p) (w64_EV_atEveryPrime p) (senWeightRules_holds_atEveryPrime p) (homWeightExistsUnique_holds₂_atEveryPrime p)
+
+end AbsoluteGrothendieck.DeterminantFactorization

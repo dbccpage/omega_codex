@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DepthsAndLogarithms.DepthTheorems
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DepthsAndLogarithms.IntegralLogarithm.Integrality
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DepthsAndLogarithms.IntegralLogarithm.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DepthsAndLogarithms.LogarithmOperator.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.DepthsAndLogarithms.CharactersModPrime.Main
+
+namespace AbsoluteGrothendieck.ConfigurationProductFibres
+variable (p : ℕ) [Fact p.Prime]
+
+theorem orthogonalClosedSubgroupProcyclic_holds₂ : OrthogonalClosedSubgroupProcyclic p := K.orthogonalClosedSubgroupProcyclic_holds p
+theorem frobeniusLogBijective_holds : FrobeniusLogBijective p := LogarithmOperator.frobeniusLogBijective_of_integrality p (IntegralLogarithm₂.lm_main p) (IntegralLogarithm₂.formalLogarithmIntegrality_holds p)
+
+end AbsoluteGrothendieck.ConfigurationProductFibres

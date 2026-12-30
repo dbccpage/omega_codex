@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusDegree.OfDegreeAlignment
+import Gln.AnabelianGeometry.Foundations.Valuations.FrobeniusDegree.DegreeAlignment
+
+namespace PadicSections
+namespace G
+
+theorem frobeniusValueComparison_holds : PadicSections.G.FrobeniusValueComparison :=
+  frobeniusValueComparison_of_frobeniiEqualDegree frobeniiEqualDegree_holds
+
+end G
+end PadicSections

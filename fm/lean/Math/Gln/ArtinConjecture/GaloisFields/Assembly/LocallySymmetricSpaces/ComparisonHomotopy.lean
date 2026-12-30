@@ -1,0 +1,14 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.LocallySymmetricSpaces.Comparison
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.ComparisonHomotopy.Main
+import Gln.ArtinConjecture.GaloisFields.Assembly.ZetaCocycle.Pullback
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianCocycle.CocycleIdentity
+import Gln.ArtinConjecture.GaloisFields.Analysis.ThetaSeries.DecayAtInfinity
+import Gln.ArtinConjecture.GaloisFields.HarmonicAnalysis.ThetaPoisson.DecayAtZero
+import Gln.ArtinConjecture.GaloisFields.Analysis.GaussianCocycle.Equivariance
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.EilenbergZilber.Main
+import Gln.ArtinConjecture.GaloisFields.HomologicalAlgebra.ListCochains.PrismIdentity
+set_option autoImplicit false
+
+theorem ArtinGalois.GaussianShuffleComparison.compHom_holds : ArtinGalois.GaussianShuffleComparison.CompHom :=
+  ArtinGalois.GaussianPrismHomotopy.compHomJ_holds ArtinGalois.Z.pull_holds (ArtinGalois.GaussianPrismHomotopy.gaussCobN_holds ArtinGalois.Z.theta_decay_at_infinity_holds ArtinGalois.Z.thetaDecayAtZero_holds)
+    ArtinGalois.GaussianPrismHomotopy.gaussEqv_holds ArtinGalois.GaussianPrismHomotopy.eilenbergZilber_holds ArtinGalois.GaussianPrismHomotopy.prism_holds

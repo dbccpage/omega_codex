@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.ProfiniteGroups.SylowHomomorphism.Construction
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.SumsOfLinearCharacters.Main
+import Gln.AnabelianGeometry.Foundations.GroupTheory.MultisetsOfHomomorphisms.Main
+
+namespace PadicSections
+namespace G
+
+theorem sylowEquivariantHomOfInputs_holds : SylowEquivariantHomOfInputs := SylowEquivariantHomAssembly.sylowEquivariantHomOfInputs_of_free freeT1_holds freeT2_holds
+
+end G
+end PadicSections

@@ -1,0 +1,67 @@
+import Gln.AlgebraicGeometry.CurvesAndAbelianSchemes.Definitions.ProjectiveSpace.LinearMap
+import Gln.AlgebraicGeometry.CurvesAndAbelianSchemes.Proofs.OpenCommand
+section
+namespace FermatProofs.S_AlgebraicGeometry_ProjSpace_linMap_comp_pi
+
+set_option autoImplicit false
+
+universe u
+
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry HomogeneousLocalization
+open scoped BigOperators
+
+attribute [local instance] MvPolynomial.gradedAlgebra
+
+namespace LinMapStructureMorphism
+
+open AlgebraicGeometry.ProjSpace
+
+theorem awayMap_comp_fromZero_comp_gradeZeroEquiv {R : Type u} [CommRing R] (n : ℕ)
+    (M : Matrix (Fin (n + 1)) (Fin (n + 1)) R) {s : MvPolynomial (Fin (n + 1)) R} :
+    ((Away.map (linSubst R n M) s).comp
+        (fromZeroRingHom (MvPolynomial.homogeneousSubmodule (Fin (n + 1)) R) _)).comp (grad0Equiv R n).toRingHom =
+      (fromZeroRingHom (MvPolynomial.homogeneousSubmodule (Fin (n + 1)) R) _).comp (grad0Equiv R n).toRingHom := by
+  refine RingHom.ext fun r => ?_
+  change Away.map (linSubst R n M) s (HomogeneousLocalization.mk _) = HomogeneousLocalization.mk _
+  rw [Away.map, HomogeneousLocalization.map_mk]
+  apply HomogeneousLocalization.val_injective
+  simp only [HomogeneousLocalization.val_mk]
+  congr 1
+  · exact linSubst_C R n M r
+  · exact Subtype.ext (map_one _)
+
+end LinMapStructureMorphism
+
+set_option backward.isDefEq.respectTransparency false in
+theorem solution {R : Type u} [CommRing R] (n : ℕ)
+    (M : Matrix (Fin (n + 1)) (Fin (n + 1)) R) (hM : IsUnit M) :
+    ProjSpace.linMap R n M hM ≫ ProjSpace.π R n = ProjSpace.π R n := by
+  rw [ProjSpace.linMap_eq]
+  refine (Proj.mapAffineOpenCover _ (ProjSpace.irrelevant_le_map_linSubst R n M hM)).openCover.hom_ext _ _ fun s => ?_
+  simp only [Scheme.AffineOpenCover.openCover_X, Scheme.AffineOpenCover.openCover_f, Proj.mapAffineOpenCover_f]
+  rw [Proj.awayι_comp_map_assoc (ProjSpace.linSubst R n M) (ProjSpace.irrelevant_le_map_linSubst R n M hM) s.1.2 _ s.2.2]
+  unfold ProjSpace.π
+  simp only [Proj.awayι_toSpecZero_assoc]
+  simp only [← Spec.map_comp]
+  congr 1
+  ext r
+  exact congrArg HomogeneousLocalization.val
+    (congrArg (fun φ : R →+* _ => φ r) (LinMapStructureMorphism.awayMap_comp_fromZero_comp_gradeZeroEquiv n M (s := s.2.1)))
+end S_AlgebraicGeometry_ProjSpace_linMap_comp_pi
+end FermatProofs
+end
+section
+
+set_option autoImplicit false
+
+universe u
+
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
+open scoped BigOperators
+
+attribute [local instance] MvPolynomial.gradedAlgebra
+
+theorem AlgebraicGeometry.ProjSpace.linMap_comp_pi {R : Type u} [CommRing R] (n : ℕ)
+    (M : Matrix (Fin (n + 1)) (Fin (n + 1)) R) (hM : IsUnit M) :
+    ProjSpace.linMap R n M hM ≫ ProjSpace.π R n = ProjSpace.π R n := by p2m_exact_reverting @_root_.FermatProofs.S_AlgebraicGeometry_ProjSpace_linMap_comp_pi.solution
+end

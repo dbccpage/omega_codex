@@ -1,0 +1,13 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.LevelComparison.MaximalProPQuotient.Existence
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.ProfiniteSurfaceGroup.Main
+
+namespace AbsoluteGrothendieck.LevelTreeComparison.MaximalProPQuotient
+open AbsoluteGrothendieck.ResiduesAndForms.C.Res AbsoluteGrothendieck.MultiplicativeFormalGroupLeaf₂.Gal AbsoluteGrothendieck.FreeProPHodgeTateWeights AbsoluteGrothendieck.SecondMomentDistributions AbsoluteGrothendieck.ProcyclicUniformWeights AbsoluteGrothendieck.CuspedSurfaceGroupWeights AbsoluteGrothendieck.ClassGroupPTorsion AbsoluteGrothendieck.MarkedGraphOfGroups
+open AbsoluteGrothendieck.L0 (Qb)
+open AbsoluteGrothendieck.LevelTreeComparison.Ba
+noncomputable section
+variable (p : ℕ) [Fact p.Prime]
+theorem maximalProPQuotient_exists : Quo_Cut p := maximalProPQuotient_exists_of_type p ProfiniteSurfaceGroupLocal.largest_proL_quotient_holds (ProfiniteSurfaceGroupLocal.openSubgroupProPQuotientType_holds p) (PuncturedLineInertia.proPPadicPowers_holds₂ p)
+
+end
+end AbsoluteGrothendieck.LevelTreeComparison.MaximalProPQuotient

@@ -1,0 +1,17 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.Main
+import Gln.ArtinConjecture.GaloisFields.LFunctions.VerticalStripBounds.FinitePlacesConclusion
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Entireness.ConductorBound
+import Gln.ArtinConjecture.GaloisFields.LFunctions.Entireness.RankAndConductor
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.Twists.Conductor
+import Gln.ArtinConjecture.GaloisFields.GaloisRepresentations.ConductorBounds.FamilyConductor
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ArchimedeanParameters.AbsoluteWeights
+import Gln.ArtinConjecture.GaloisFields.LFunctions.FunctionalEquation.Main
+import Gln.ArtinConjecture.GaloisFields.NumberFields.SolvableGlobalization.Main
+set_option autoImplicit false
+namespace ArtinGalois.InducedOftenGood
+theorem oftenGoodOfStandardInputs_holds : ArtinGalois.InducedOftenGood.OftenGoodOfStandardInputs := by
+  intro hSubgroupTreeOfCharts hMain hMS hCT hE2p hA12 htemperedMember hRankinSelbergFinitePart hyp269 hDC hEps hNP hSMO hCD hCE hDCond hLoc hCW hMCW hE22
+  exact oftenGoodAssemblyGammaFactors_holds ArtinGalois.InducedOftenGood.conductorBound₃_holds ArtinGalois.EntirenessBoundedConductor.entireRankOfTwistConductor_holds ArtinGalois.EntirenessBoundedConductor.twCondN_holds ArtinGalois.FamilyConductorBounds.familyConductorBoundOfTempered_holds
+    ArtinGalois.FamilyConductorBounds.infGamS_holds ArtinGalois.FamilyConductorBounds.completedFEOfFixedDualMatch_holds hSubgroupTreeOfCharts hMain (ArtinGalois.GrunwaldWangSolvable.grunwaldWangSolubleOfInputs_holds hSubgroupTreeOfCharts hMain) hMS hCT hE2p hA12 htemperedMember hRankinSelbergFinitePart hyp269 hDC
+    hEps hNP hSMO hCD hCE hDCond hLoc hCW hMCW hE22
+end ArtinGalois.InducedOftenGood

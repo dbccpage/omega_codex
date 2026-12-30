@@ -1,0 +1,49 @@
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.PolyhedralFanStatements
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.DeterminantNormalisation
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.RayReduction
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.UnimodularReduction
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.Existence
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.BoundaryApproach
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantNets.LevelSetNet
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.ConvexPosition
+import Gln.ArtinConjecture.GaloisFields.Topology.KoecherCells.PolyhedralFan
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.CellInvariance
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.ProperFromRays
+import Gln.ArtinConjecture.GaloisFields.Topology.FanSubdivision.BarycentricSubdivision
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.RayGenerators
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantFans.SimplicialToPolyhedral
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.OpenDualCone
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.Integrability
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.Continuity
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.Homogeneity
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.DeterminantEquivariance
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.StrictConvexity
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.Antitone
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.Decay
+import Gln.ArtinConjecture.GaloisFields.Analysis.KoszulVinberg.ClosedLevelSet
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantNets.Metric
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantNets.MetricInvariance
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantNets.CompactBalls
+import Gln.ArtinConjecture.GaloisFields.Topology.InvariantNets.AbstractNet
+import Gln.ArtinConjecture.GaloisFields.Topology.KoecherCells.ArgminExistence
+import Gln.ArtinConjecture.GaloisFields.Topology.KoecherCells.Vertices
+import Gln.ArtinConjecture.GaloisFields.Topology.KoecherCells.Faces
+import Gln.ArtinConjecture.GaloisFields.Topology.KoecherCells.Support
+import Gln.ArtinConjecture.GaloisFields.Topology.KoecherCells.RelativeInterior
+import Gln.ArtinConjecture.GaloisFields.Topology.KoecherCells.Uniqueness
+import Gln.ArtinConjecture.GaloisFields.Topology.KoecherCells.LocallyFinite
+
+set_option autoImplicit false
+
+noncomputable section
+open ArtinGalois.TFanR
+
+theorem ArtinGalois.TFan.pFanRays_holds : ArtinGalois.TFan.PFanRays :=
+  pFanRaysJ_holds detNorm_holds
+    (unimodularFanRaysOfKoecher_holds
+      (existsKoszulVinbergOfProperties_holds dualOpen_holds koszulVinbergIntegrable_holds kVCont_holds koszulVinbergHomogeneous_holds koszulVinbergDetEquivariance_holds koszulVinbergStrictConvex_holds kVAnti_holds kVDecay_holds kVClosed_holds)
+      bdApproach_holds (netExJ_holds coneDistPseudometric_holds coneDistInvariant_holds coneDistBallCompact_holds netAbs_holds raysToOn_holds)
+      convPos_holds
+      (koecherJ_holds koecherMinimumAttained_holds koecherCellSubsetVertices_holds koecherFacesAreCells_holds koecherCellsMeetRays_holds koecherRelativeInteriorFace_holds koecherCellUnique_holds koecherLocallyFinite_holds)
+      cellsInv_holds)
+    raysToOn_holds ArtinGalois.TFan.barySub_holds spanDegreePiece_holds sFanToPFan_holds

@@ -1,0 +1,21 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.WeakMarkings.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.WeakMarkings.CrossedProductReduction.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.WeakMarkings.CrossedProducts.BranchedTower.Existence
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.WeakMarkings.CrossedProducts.CuspReduction.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.WeakMarkings.CrossedProducts.BranchPointCharacter.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.WeakMarkings.VertexStabilisers.Main
+
+namespace AbsoluteGrothendieck.WeakMarkings
+variable (p : ℕ) [Fact p.Prime]
+
+theorem towerHasBranchPoint_holds_atEveryPrime : U.L1.TowerHasBranchPointAtEveryPrime p := U.BranchedTower.towerHasBranchPoint_holds₄_atEveryPrime p
+
+theorem weakMarkings_SplT_atEveryPrime : U.BranchPointGivesCyclotomicAtEveryPrime p := U.BranchPointCharacter.branchPointGivesCyclotomic_holds_atEveryPrime p
+
+theorem weakMarkings_LocS_atEveryPrime : U.CyclotomicNearOneOfManyCuspsAtEveryPrime p 1 := U.CuspReduction.two_cusps_to_one_reduction_atEveryPrime p (U.cyclotomicNearOneOfManyCusps_two_atEveryPrime p (U.CrossedProductTowers.galoisTheoryStatement_holds₃_atEveryPrime p) (towerHasBranchPoint_holds_atEveryPrime p) (weakMarkings_SplT_atEveryPrime p))
+
+theorem weakHypothesesSuffice_holds₂_atEveryPrime : WeakMarkingCharacterEqChiOnOpenAtEveryPrime p := CrossedProductReduction.weakHypothesesSuffice_of_local_section_atEveryPrime p (weakMarkings_LocS_atEveryPrime p)
+
+theorem nodeGivesChiOnH2_holds_atEveryPrime : NodeGivesChiOnH2AtEveryPrime p := VertexStabilisers.nodeGivesChiOnH2_of_weakHypothesesSuffice_atEveryPrime p (weakHypothesesSuffice_holds₂_atEveryPrime p)
+
+end AbsoluteGrothendieck.WeakMarkings

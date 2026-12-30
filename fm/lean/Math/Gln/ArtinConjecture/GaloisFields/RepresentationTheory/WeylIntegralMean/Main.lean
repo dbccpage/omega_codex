@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.WeylIntegralMean.ReductionToLocal
+set_option autoImplicit false
+
+theorem ArtinGalois.BaseChangeLemmaOfInputs.eMeanOne_holds : ArtinGalois.BaseChangeLemmaOfInputs.EMeanOne :=
+  ArtinGaloisProofs.MatchedMeanOne.meanOne_of ArtinGaloisProofs.MatchedMeanOne.locOne_holds

@@ -1,0 +1,17 @@
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.SatakeMaps.LocalCosetSum
+import Gln.Reciprocity.RegularWeight.PadicGroups.Parahorics.BlockIwasawa
+import Gln.Reciprocity.RegularWeight.HeckeAlgebras.SatakeMaps.LocalHeckeOperators
+import Gln.Reciprocity.RegularWeight.Algebra.CommutativeRings.UniversalResultant
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.SiegelParabolic.LeviProjection
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.SiegelParabolic.LeviImageOfLevel
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.BoundaryFaces.GlobalIwasawa
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.SiegelParabolic.NilpotentEntryBounds
+import Gln.Reciprocity.RegularWeight.AutomorphicForms.SiegelParabolic.UnipotentElements
+namespace WeightedShifting
+namespace SatakeSiegelData
+theorem satLg : GlobalSatakeParabolic := satLg_holds locSatN_holds locIw_holds
+theorem satUg : GlobalSatakeSiegel := satUg_holds satakeSiegelGenerator_holds
+theorem siegDat : SiegDat :=
+  siegDat_holds (sgY_holds (unipotentCoordinateHom_holds unipotentLatticeAdditiveMap_holds) unipotentFunctionalHitsOne_holds) sgM_holds sgStab_holds sgDense_holds
+end SatakeSiegelData
+end WeightedShifting

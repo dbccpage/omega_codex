@@ -1,0 +1,21 @@
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightChains.GlobalData
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightChains.ChainFromStartPoint
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.PolarisedLifting.GaloisSide
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.DeformationPaths.TangentBound
+import Gln.Functoriality.SmallRank.Assembly.TensorProduct.FromCohomology
+import Gln.Reciprocity.RegularWeight.GaloisRepresentations.WeightChains.LocalChain
+section
+
+namespace FramedDeformation.LiftChainLocalSteps
+theorem galoisSetting_of_localDataOverEll (hLW : T.LocalDataOverEll) : ChangeOfWeight.GaloisSetting.ChangeOfWeightGaloisSetting :=
+  galoisSetting_of_parts hLW (fieldsAndDepthConstants_of pathEx_holds (offFam_holds elemPath_holds) LinearPaths.tower_holds AutomorphicTensorProduct.TensorProductFromCohomology.fieldConstructions_unconditional) unrFd_holds
+    (taylorWilesDataForChain_of_injective taylorWilesPrimesInjective_holds) SeparableRootField.eX_holds globalDataPointsExist_holds LiftMonotoneNilpotent.placeChoice_holds GlobalDataFieldLemmas.integersChoice_holds CoeffFieldArithmetic.localChoice_holds CoeffFieldArithmetic.aX_holds
+    CoeffFieldArithmetic.degreeChoice_holds (chainY_of tanBd_holds linPath_holds) (linkOverEll_of_tangentBound tanBd_holds) tanBd_holds pointNearStepPoints_holds locEx_holds
+    goodDgp
+end FramedDeformation.LiftChainLocalSteps
+end
+section
+
+theorem FramedDeformation.galoisSetting_of_stepCongruent (hRdy : ∀ (l : ℕ) [Fact l.Prime], @PeriodModule.StepCongruentOnDeepGroups l _) : ChangeOfWeight.GaloisSetting.ChangeOfWeightGaloisSetting :=
+  FramedDeformation.LiftChainLocalSteps.galoisSetting_of_localDataOverEll (FramedDeformation.LiftChainLocalSteps.localDataOverEll_holds hRdy)
+end

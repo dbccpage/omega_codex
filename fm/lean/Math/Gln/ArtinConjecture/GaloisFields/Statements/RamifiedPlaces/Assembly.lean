@@ -1,0 +1,23 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.NormPrincipalUnits
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.FieldConstruction
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.InertialFiniteness
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.LocalBounded
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.CyclicMultiplicities
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.LocalRestriction
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.ConductorRestrictionUpper
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.ConductorLocalLanglands
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.ConductorAdditivity
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.NearEquivalence
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.EpsilonExponent
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.BoundedParameters
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.CyclicBaseChange
+import Gln.ArtinConjecture.GaloisFields.Statements.RamifiedPlaces.TopField
+set_option autoImplicit false
+noncomputable section
+namespace ArtinGalois.RamifiedPlacesTop
+def RamifiedPlacesAssembly : Prop := ArtinGalois.InducedDatumApproximation.TemperedAtUnramifiedPlaces → LocalCorrespondence.LLC → WeilDeligneDictionary.Conductors → LocalCorrespondence.All → ArtinGalois.AutomorphicAnalyticInputs.LocalComponentsExistUnique₂ → ArtinGalois.BaseChangeLemmaOfInputs.SpanLoc →
+  ArtinGalois.AutomorphicAnalyticInputs.LevCond → ArtinGalois.EllipticWhittakerLocal.EllipticGaloisEpsilonConductor → ArtinGalois.DualConjugateEpsilonShape.EpsShape → ArtinGalois.E.Ops → ArtinGalois.E.FunGam → ArtinGalois.BaseChangeIntermediate.FunSum → ArtinGalois.E.ParameterEqOfGammaFactorEq →
+  ArtinGalois.CyclicLayerMultiplicity.CycMultR → ArtinGalois.AutomorphicParameterComparison.Lent → ArtinGalois.LocalGlobalInputs.Lent2 → ArtinGalois.WeilRepBoundedConductorFiniteness.FinSub → ArtinGalois.WeilRepBoundedConductorFiniteness.FinCond → ArtinGalois.LocalClassFieldConductor.ArtinReciprocityCommutesWithNorm →
+  ArtinGalois.LocalClassFieldConductor.CharCond → ArtinGalois.EntirenessBoundedConductor.EllLoc →
+  ArtinGalois.RamifiedPlaceBounds.LocBdW ∧ ArtinGalois.RamifiedPlaceBounds.RamifiedConductorPartBound ∧ ArtinGalois.RamifiedPlaceBounds.MemCondW
+end ArtinGalois.RamifiedPlacesTop

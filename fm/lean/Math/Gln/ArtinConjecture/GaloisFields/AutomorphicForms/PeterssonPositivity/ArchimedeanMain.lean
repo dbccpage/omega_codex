@@ -1,0 +1,8 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.PeterssonPositivity.Assembly
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.PeterssonPositivity.ArchimedeanCentre
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.PeterssonPositivity.TensorAssembly
+set_option autoImplicit false
+
+theorem ArtinGalois.ConditionalImplications.tensorFormOfWhittakerInjective_holds : ArtinGalois.ConditionalImplications.TensorFormOfWhittakerInjective :=
+  ArtinGaloisProofs.MeanTestArchimedean.head_of ArtinGaloisProofs.MeanTestArchimedean.absDetRationalProductFormula_holds ArtinGaloisProofs.MeanTestArchimedean.abOpen_holds
+    ArtinGaloisProofs.MeanTestArchimedean.cenMove_holds

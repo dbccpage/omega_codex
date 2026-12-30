@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.RankinSelberg.LocalIntegrand
+import Gln.ArtinConjecture.GaloisFields.RepresentationTheory.SmoothDual.TransposeInverse
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.LocalZetaIntegralPieces.dualExY_holds : ArtinGalois.AutomorphicHeckeAnalysis.LocalZetaIntegralPieces.DualExY := by
+  unfold ArtinGalois.AutomorphicHeckeAnalysis.LocalZetaIntegralPieces.DualExY ArtinGalois.SliceCentralCharacter.ForallGlobalChoices ArtinGalois.AsaiFamilyMasses.ForallTwistData
+  intros
+  beta_reduce
+  intros
+  exact ArtinGaloisProofs.InverseTransposeDual.exists_dual _

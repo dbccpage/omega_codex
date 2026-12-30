@@ -1,0 +1,123 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.EqualCharacteristicStatements
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.FromRiemannRoch
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.DivisibilityByConstants
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.CoefficientReduction
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.ValueAsSum
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.PointWithValue
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.Constants
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.TaylorExpansion
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.DifferenceQuotient
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.UniformizerZero
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.LiftRiemannRochSpace
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.Additivity
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.Regularity
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.FromMinimalDivisor
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.ReduceRiemannRochSpace
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.MinimalDivisorDefs
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.MinimalDivisorExists
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.MinimalDivisorPoles
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.DimensionUpperBound
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.MinimalDivisorDegree
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionInjectivity.DiscValues
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.FromSinglePole
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.SinglePoleStatements
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.ExactPoleOrder
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.SinglePole
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.Splitting
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.PoleBound
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.Main
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.Ultrametric
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.LinearEstimateMain
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.DiscStatements
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.LinearEstimate
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.RegularReduction
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.RegularReductionFromUnits
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.ClassRepresentation
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.DiscProductStatement
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.NormalisationStatement
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.DiscProductValuations
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.DiscLemmas
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.Semicontinuity
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.Normalisation
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.LinearEstimateStatement
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.RankOneStatements
+import Gln.AnabelianGeometry.Foundations.Curves.KernelOfReduction.UltrametricStatements
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.FixedDivisibleClassesFinite
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.FixedClassesStatements
+import Gln.AnabelianGeometry.Foundations.CurvesGoodReduction.ResidueAction.ReductionOfPlaces
+import Gln.AnabelianGeometry.Foundations.CurvesGoodReduction.ResidueAction.EmbeddingValuationRing
+import Gln.AnabelianGeometry.Foundations.CurvesGoodReduction.Parts.Part01
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfForms.BoundedDerivation
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfForms.WellDefined
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfForms.DerivativeCommutes
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfForms.InducedDerivation
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.DiscUniformizers
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.Fibre
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.FormSpan
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.FiniteDimension
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.ReductionInto
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.LiftToDiscRing
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.LiftingDivisor
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.FromDerivative
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.Surjectivity
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.RegularOffSupport
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.PlacesSurjective
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionInjectivity.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionInjectivity.ParameterFromValues
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionInjectivity.ParameterFromExpansion
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionInjectivity.InfinitelyManyReductions
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionInjectivity.NonspecialFromRiemannRoch
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.Unconditional
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannRoch.AlgebraicallyClosed
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionInjectivity.Main
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionInjectivity.NonspecialPoints
+import Gln.AnabelianGeometry.Foundations.Curves.TorsionInjectivity.DiscParameter
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.LiftRegularFunction
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfForms.Main
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.Main
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.Main
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.GaussRing
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.Irreducibility
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.Places
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.Genus
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.Part01
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.RiemannHurwitz.CyclicCoverGenus
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.Part02
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.FieldMapAsAlgebra
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.FiniteExtensionFunctionField
+import Gln.AnabelianGeometry.Foundations.Curves.KummerCoverReduction.DegreeOverSubfield
+import Gln.AnabelianGeometry.Foundations.CurvesGoodReduction.Curves.PrincipalDegreeZero
+import Gln.AnabelianGeometry.Foundations.CurvesGoodReduction.Curves.BasicProperties
+
+namespace PadicSections
+namespace G
+namespace Z
+
+open PadicSections.Z
+
+open PadicSections.V PadicSections.G.V
+
+theorem reductionTorsionInjective_holds : Api_TorsInj5G.{0} :=
+  reduction_injective_on_torsion_of_discParameter K.riemannRoch_algClosed nonspecialReducedPointsExist_holds (RTorsInjCutPar_ofLiftG regularFunctionLiftsToDisc_holds)
+
+theorem kummerCoverReduction_holds : Api_Kummer5G.{0} :=
+  have hIrr : KummerReductionIrreducible.{0} := kummerReductionIrreducible_of_torsion_injective reductionTorsionInjective_holds K.reductionOfUnits_holds K.reductionOfPlaces_holds
+    (principal_degree_zero_of_riemannRoch CBaseT_base K.riemannRoch_algClosed)
+  kummerCover_goodReduction_of_genus_irreducible_places kummerGaussRing_holds valuationEqTransfer_holds fieldMapAsAlgebra_holds finiteExtIsFunctionField_holds simpleSubfieldDegreeTower_holds K.transcendentalMapPreserved_holds
+    (unramifiedKummerCoverGenus_of_hurwitzCyclicCover (hurwitz_cyclic_cover_of_riemannRoch CBaseT_base K.riemannRoch_algClosed)) hIrr (kummerCoverPlaceReduction_of_gaussRing_of_irreducible kummerGaussRing_holds hIrr)
+
+theorem formReductionWellDefined_holds : FormReductionWellDefined.{0} := formReductionWellDefined_holds₂
+
+theorem differentialFormsReduction_of_riemannRoch (hK : RiemannRochCanonical₂.{0}) : DifferentialFormsReduction.{0} := differentialFormsReduction_of_riemannRoch₂ hK
+
+end Z
+end G
+end PadicSections

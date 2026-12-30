@@ -1,0 +1,5 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.SpectralDecomposition.JointSpectralRepresentation
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def WeakEigenfunctionOfSphericalClosure : Prop := ArtinGalois.AutomorphicHeckeAnalysis.Kx.CalculusPreservesSphericalClosure → ArtinGalois.AutomorphicHeckeAnalysis.Kx.J
+end ArtinGalois.ConditionalImplications

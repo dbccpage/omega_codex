@@ -1,0 +1,22 @@
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.Main
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.DegreeExists
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.Partitions.FiniteSet
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.LimitCones.Existence
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.Partitions.ShiftedSumNorm
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.End
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.LevelData.FiniteModelExists
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.LimitInequality.Operators
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.LimitInequality.Main
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.LevelData.FromTorsionData
+import Gln.AbelianVarieties.PadicPeriodBound.HeightLimitLattices.TorsionCongruence.ChoiceOfScales
+
+namespace HeightLimitLattices
+
+theorem coreHead : CoreHead :=
+  coreHead_of (oneLevelDataStatement_of_partitionSystem partitionSystemStatement_holds heightLimitLattices_lemma1 shiftedSumNormUpperBound_holds endStmt) levelDataOfTorsionData_holds (limit_inequality (limitConeSystem_exists head) tower_operator_laws)
+
+theorem core : MumfordTateTateForms.CoreStatement :=
+  let ⟨A, ⟨d⟩⟩ := base
+  coreHead A d
+
+end HeightLimitLattices

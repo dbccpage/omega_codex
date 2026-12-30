@@ -1,0 +1,6 @@
+import Gln.Functoriality.TensorProducts.Assembly.JointReduction
+import Gln.Functoriality.TensorProducts.ExactParameter.Main
+namespace TensorProductMainTheorems
+theorem jointCOf : UnitarySimilitudeShimura.GaloisRepWeightZeroUnitary → AutomorphicRepresentation.FunctorialityTensorTotallyComplex := FontaineMazurTheory.jointC_of FontaineMazurTheory.exactU
+theorem jointC : AutomorphicRepresentation.FunctorialityTensorTotallyComplex := jointCOf ModusPonensForm.ga1
+end TensorProductMainTheorems

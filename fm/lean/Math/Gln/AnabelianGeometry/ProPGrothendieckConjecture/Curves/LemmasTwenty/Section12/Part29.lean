@@ -1,0 +1,21 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Lemmas
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part37
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part39
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part33
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part31
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part30
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part32
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part26
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part28
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part36
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.Curves.LemmasTwenty.Section12.Part23
+
+namespace ProPGrothendieck.CurveTowers.T.L
+theorem discConsequence_sh : LocalSheetsOfOneRadius := sh_of pt_holds
+theorem mx_holds₂ : LocalPoleRemovalLemma := localPoleRemovalLemma_of pt_holds discConsequence_sh
+theorem localDiscEquivariance_holds : LocalDiscEquivariance := eq_of pt_holds localKummerRootsExist_holds
+theorem hz_holds₂ : LocalZerosMoveWithClass := localZerosMoveWithClass_of pt_holds discConsequence_sh mx_holds₂ localKummerRootsExist_holds
+theorem discConsequence_n7 : N7 := n7_of pt_holds discConsequence_sh mx_holds₂ localKummerRootsExist_holds localDiscEquivariance_holds
+theorem di_holds₂ : LocalDiscAuxiliaryLemma := localDiscAuxiliaryLemma_of pt_holds discConsequence_sh mx_holds₂ localKummerRootsExist_holds localDiscEquivariance_holds hz_holds₂ discConsequence_n7
+theorem local_disc_lemmas_hold : AllLocalLayersSmooth ∧ LocalKummerFormExists ∧ LocalDiscPointsLemma ∧ LocalSheetsOfOneRadius ∧ LocalPoleRemovalLemma ∧ LocalKummerRootsExist ∧ LocalDiscEquivariance ∧ LocalZerosMoveWithClass ∧ N7 ∧ LocalDiscAuxiliaryLemma := ⟨allLocalLayersSmooth_holds, localKummerFormExists_holds, pt_holds, discConsequence_sh, mx_holds₂, localKummerRootsExist_holds, localDiscEquivariance_holds, hz_holds₂, discConsequence_n7, di_holds₂⟩
+end ProPGrothendieck.CurveTowers.T.L

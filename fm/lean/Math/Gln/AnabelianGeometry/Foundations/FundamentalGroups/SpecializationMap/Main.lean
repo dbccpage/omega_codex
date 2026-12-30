@@ -1,0 +1,15 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.SpecializationMap.Assembly
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.SpecializationMap.FaithfulOnResidues
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.AutomorphismLift.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.SpecializationMap.ResidueFiniteness
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.SpecializationMap.ReductionOfAutomorphism
+
+namespace PadicSections
+namespace G
+
+theorem exists_specialization_hom : ReducedGroupSurjection :=
+  reducedGroupSurjection_of_parts grdOneRho1_holds GrdOne2Rho2_holds GrdOne2Rho6_holds GrdOne2Rho7_holds
+
+end G
+end PadicSections

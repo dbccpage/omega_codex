@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.ConditionalForms.Part15
+import Gln.ArtinConjecture.GaloisFields.Statements.PairingFiniteness.HeckeOperators
+set_option autoImplicit false
+namespace ArtinGalois.ConditionalImplications
+def SpectralFinitenessOfHeckePairing : Prop := ArtinGalois.AutomorphicHeckeAnalysis.HeckePairingTransfer.HeckeAcrossPairing → ArtinGalois.ConditionalImplications.SpectralFinitenessOfPairingFinite
+end ArtinGalois.ConditionalImplications

@@ -1,0 +1,16 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.NonsplitCompleteCurves.LocalTheorem
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NonsplitCompleteCurves.CrossedProductTowers.CompleteCurveTowers.ConjugateTowers
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NonsplitCompleteCurves.Converse.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NonsplitCompleteCurves.PlaceStabiliser.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.NonsplitCompleteCurves.SemidirectProductTransfer.Main
+
+namespace AbsoluteGrothendieck.SurfaceGroupCrossedProduct
+variable (p : ℕ) [Fact p.Prime]
+
+theorem surfaceGroupCrossedProduct_Sec_atEveryPrime : Sec_Cut_atEveryPrime p := PlaceStabiliser.sk_main_atEveryPrime p (ClosedSurfaceTowers.CrossedProductTowers.closedSurfaceTowers_Gal_atEveryPrime p)
+
+theorem surfaceGroupCrossedProduct_Trf_atEveryPrime : Trf_Cut_atEveryPrime p := Tf.towers_points_pass_to_semidirect_atEveryPrime
+
+theorem nonsplit_converse_implication_holds_atEveryPrime : Conv_Of_atEveryPrime p := Cv.closedSurfaceExtension_converse_atEveryPrime p
+
+end AbsoluteGrothendieck.SurfaceGroupCrossedProduct

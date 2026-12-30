@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.Families.SystemOverGroundFields.Transport
+import Gln.ArtinConjecture.GaloisFields.Families.DatumExtension.Main
+import Gln.ArtinConjecture.GaloisFields.Families.DatumTransport.ReindexedDatum
+import Gln.ArtinConjecture.GaloisFields.Families.DatumTransport.CyclicCompositum
+import Gln.ArtinConjecture.GaloisFields.Families.DatumTransport.RelatedData
+import Gln.ArtinConjecture.GaloisFields.Families.DatumTransport.NormExistence
+set_option autoImplicit false
+
+theorem ArtinGalois.ReciprocityTheoremAssembly.n_K_sk_holds : ArtinGalois.ReciprocityTheoremAssembly.N_K_sk :=
+  ArtinGaloisProofs.rk_sk.main ArtinGaloisProofs.rk_sk.oneDatumEv_holds ArtinGaloisProofs.rk_sk.primeReplacementOffUltrafilter_holds ArtinGaloisProofs.rk_sk.reachK_holds ArtinGaloisProofs.rk_sk.pEx_holds ArtinGaloisProofs.rk_sk.rhoEx_holds ArtinGaloisProofs.rk_sk.nuEx_holds

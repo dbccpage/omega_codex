@@ -1,0 +1,53 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.GenusBound.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.CuspCount.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.MultiplicityOne.GenusUpperBound
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.MultiplicityOne.SingleClass
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.TransferAndWeights.Transfer
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.TransferAndWeights.Weight
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.WeightOneConstantTerms.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.FirstPointClasses.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.CuspsOfOpenSubgroups.DistinctClasses
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.CuspsOfOpenSubgroups.RatioStabiliser
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.WeightOneInjectivity.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.Pairing.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.RiemannHurwitz
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.GenusBound.Hypotheses
+
+namespace AbsoluteGrothendieck.W83
+open AbsoluteGrothendieck.L0 AbsoluteGrothendieck.L1
+variable (p : ℕ) [Fact p.Prime]
+
+theorem ratio_stabilizer_holds_atEveryPrime : Fix_Cut_atEveryPrime p := CuspsOfOpenSubgroups₂.ratio_stabilizer_of_hypotheses_atEveryPrime (genusBound_hypotheses_atEveryPrime p)
+
+theorem towerRiemannHurwitz_holds_atEveryPrime : TowerRiemannHurwitzAtEveryPrime p := TowerRiemannHurwitz₂.riemannHurwitz_tower_atEveryPrime p (genusBound_hypotheses_atEveryPrime p)
+
+theorem cuspClassesSpan_holds_atEveryPrime : CuspClassesSpanDimAndRelationsAtEveryPrime p := C2.c2_main_atEveryPrime (genusBound_hypotheses_atEveryPrime p)
+
+theorem existsSingleClassLevel_holds_atEveryPrime : ExistsSingleClassLevelAtEveryPrime p := CuspMultiplicityOne.existsSingleClassLevel_of_hypotheses_atEveryPrime (genusBound_hypotheses_atEveryPrime p) (three_cusps_holds_atEveryPrime p) (ratio_stabilizer_holds_atEveryPrime p)
+
+theorem distinct_classes_holds_atEveryPrime : Dis_Cut_atEveryPrime p := CuspsOfOpenSubgroups₂.distinct_classes_of_hypotheses_atEveryPrime (genusBound_hypotheses_atEveryPrime p)
+
+theorem first_point_classes_holds_atEveryPrime : First_Cut_atEveryPrime p := FirstPointClasses.fs_main_atEveryPrime (genusBound_hypotheses_atEveryPrime p) (three_cusps_holds_atEveryPrime p) (ratio_stabilizer_holds_atEveryPrime p) (distinct_classes_holds_atEveryPrime p) fun M => nearbyHyperplanePoints_holds _ M
+
+theorem transfer_holds_atEveryPrime : Trf_Cut_atEveryPrime p := TransferAndWeights.genusBound_transfer_holds_atEveryPrime (genusBound_hypotheses_atEveryPrime p)
+
+theorem weights_holds₂_atEveryPrime : Wt_Cut_atEveryPrime p := TransferAndWeights.genusBound_weight_holds_atEveryPrime (genusBound_hypotheses_atEveryPrime p)
+
+theorem multiplicity_one_holds_atEveryPrime : One_Cut_atEveryPrime p := CuspMultiplicityOne.cusp_class_multiplicity_one_of_hypotheses_atEveryPrime (genusBound_hypotheses_atEveryPrime p) (three_cusps_holds_atEveryPrime p) (ratio_stabilizer_holds_atEveryPrime p) (existsSingleClassLevel_holds_atEveryPrime p) (distinct_classes_holds_atEveryPrime p) (first_point_classes_holds_atEveryPrime p)
+  (transfer_holds_atEveryPrime p) (weights_holds₂_atEveryPrime p)
+
+theorem weight_one_constant_terms_holds_atEveryPrime : W1_Cut_atEveryPrime p := Du.w1_main_atEveryPrime (genusBound_hypotheses_atEveryPrime p)
+
+theorem kernelOrthogonalToCuspSpan_holds_atEveryPrime : KernelOrthogonalToCuspSpanAtEveryPrime p := Pr.genusBound_pairing_holds_atEveryPrime (genusBound_hypotheses_atEveryPrime p) (weight_one_constant_terms_holds_atEveryPrime p)
+
+theorem towerGenusLe_holds_atEveryPrime : TowerGenusLeAtEveryPrime p := CuspMultiplicityOne.towerGenusLe_of_hyperplaneSpan_of_clifford_atEveryPrime (genusBound_hypotheses_atEveryPrime p) (multiplicity_one_holds_atEveryPrime p) (three_cusps_holds_atEveryPrime p) (cuspClassesSpan_holds_atEveryPrime p) (kernelOrthogonalToCuspSpan_holds_atEveryPrime p) (towerRiemannHurwitz_holds_atEveryPrime p)
+  diagonalFormKernelOrthogonal_holds fun M => ⟨hyperplanePointsSpan_holds _ M, cliffordRegularForms_holds₃ _ M⟩
+
+theorem differentialInjective_holds_atEveryPrime : DifferentialInjectiveAtEveryPrime p := WeightOneInjectivity₃.differentialInjective_of_span_of_clifford_atEveryPrime (genusBound_hypotheses_atEveryPrime p) (multiplicity_one_holds_atEveryPrime p) (three_cusps_holds_atEveryPrime p) (cuspClassesSpan_holds_atEveryPrime p) (kernelOrthogonalToCuspSpan_holds_atEveryPrime p) (towerRiemannHurwitz_holds_atEveryPrime p)
+  diagonalFormKernelOrthogonal_holds fun M => ⟨hyperplanePointsSpan_holds _ M, cliffordRegularForms_holds₃ _ M⟩
+
+theorem genusBound_implication_atEveryPrime : GenusBoundMainStatementAtEveryPrime p := CuspMultiplicityOne.genusBound_implication_of_towerGenusLe_of_curve_atEveryPrime (fun _ => towerGenusLe_holds_atEveryPrime p) fun _ => curveOfGenusBound_holds_atEveryPrime p
+
+theorem local_theorem_of_towerHasBranchPoint_atEveryPrime (h : TowerHasBranchPointAtEveryPrime p) : L1cAtEveryPrime p := genusBound_implication_atEveryPrime p (genusBound_hypotheses_atEveryPrime p) h (CrossedProductTowers.existsFullTower₂AtEveryPrime p)
+
+end AbsoluteGrothendieck.W83

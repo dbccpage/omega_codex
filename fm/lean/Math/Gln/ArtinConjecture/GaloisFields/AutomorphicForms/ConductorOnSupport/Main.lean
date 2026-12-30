@@ -1,0 +1,10 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ConductorOnSupport.Support
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ConductorOnSupport.CompactAveraging
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ConductorOnSupport.NormOfLevel
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ConductorOnSupport.LocalBound
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.ConductorOnSupport.EpsilonOfSum
+set_option autoImplicit false
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.L4.conductorBoundOfArtinConductor_holds : ArtinGalois.AutomorphicHeckeAnalysis.L4.ConductorBoundOfArtinConductor :=
+  ArtinGaloisProofs.ConductorCarrier.conductorBoundOfArtinConductor_of_pieces ArtinGaloisProofs.ConductorCarrier.dual ArtinGaloisProofs.ConductorCarrier.sum ArtinGaloisProofs.ConductorCarrier.place
+    ArtinGaloisProofs.ConductorCarrier.carrier ArtinGaloisProofs.ConductorCarrier.norm

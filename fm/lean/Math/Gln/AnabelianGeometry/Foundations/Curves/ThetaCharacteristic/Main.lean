@@ -1,0 +1,8 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.ThetaCharacteristic.CharacteristicTwo
+
+namespace PadicSections.G.ThetaVarieties
+
+theorem exists_thetaCharacteristic_of_divisible (hPDv : FunctionFieldLFunctionRoots₂.PDv) : PlaceDivisorFunctionFieldClause := thetaCharacteristic_of_divisible_of_charTwo hPDv G.thetaCharacteristicCharTwo_holds
+
+end PadicSections.G.ThetaVarieties

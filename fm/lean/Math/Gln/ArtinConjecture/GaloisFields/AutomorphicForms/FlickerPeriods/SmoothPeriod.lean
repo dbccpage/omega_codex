@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FlickerPeriods.SmoothOfFiniteVolume
+import Gln.ArtinConjecture.GaloisFields.AutomorphicForms.FlickerPeriods.FiniteVolume
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+
+theorem ArtinGalois.AutomorphicHeckeAnalysis.SmoothPeriodTransfer.smoothVectorNonzeroPeriod_holds : ArtinGalois.AutomorphicHeckeAnalysis.SmoothPeriodTransfer.SmoothVectorNonzeroPeriod :=
+  ArtinGaloisProofs.SmoothPeriodConvolution.smoothVectorNonzeroPeriod_of ArtinGaloisProofs.SmoothPeriodConvolution.finPer

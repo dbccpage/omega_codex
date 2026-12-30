@@ -1,0 +1,15 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.CochainOperators.SamePlaceCommutation
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.PositiveMonoid.Commutativity
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.OperatorExistence.FiniteCosets
+import Gln.ArtinConjecture.GaloisFields.Families.LevelSubgroups.OpenCompact
+import Gln.ArtinConjecture.GaloisFields.LocalFields.CompletionEmbeddings.Uniformizer
+import Gln.ArtinConjecture.GaloisFields.Families.LevelSubgroups.LocalElements
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.PositiveMonoid.Multiplicativity
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.PositiveSymmetry.Main
+import Gln.ArtinConjecture.GaloisFields.HeckeAlgebras.SphericalCommutativity.LeviSpherical
+set_option autoImplicit false
+
+theorem ArtinGalois.Fam.positiveOperatorsCommute_holds : ArtinGalois.Fam.PositiveOperatorsCommute :=
+  ArtinGalois.Fam.positiveCommuteOfMultiplicative_holds ArtinGalois.Fam.repsEx_holds ArtinGalois.Fam.levelSubgroupOpenCompactAllBases_holds ArtinGalois.Fam.eUnif_holds ArtinGalois.Fam.locEx_holds
+    (ArtinGalois.Fam.monoidActionMulOfUniformiser_holds ArtinGalois.Fam.eUnif_holds)
+    (ArtinGalois.Fam.posSymJ_holds ArtinGalois.Fam.lSph_holds ArtinGalois.Fam.levelSubgroupOpenCompactAllBases_holds)

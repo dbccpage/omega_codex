@@ -1,0 +1,15 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.TwistsAndAdditivity
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SurfaceGroupDuality.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.DualityForm.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenDataSplitting.EigensectionDuality.Duality
+
+namespace AbsoluteGrothendieck.W71
+open AbsoluteGrothendieck.L0
+variable (p : ℕ) [Fact p.Prime]
+
+theorem dualityThetaCompatibility_holds₄ : DualityThetaCompatibility p := Du.dualityThetaCompatibility_of_jets₂ ProPSurfaceGroupDuality.openSubgroupFormulation_holds₃ ProPSurfaceGroupDuality.leafBaseOverGaussField_holds (ProPSurfaceGroupDuality.cuspGroupConditionsImply_holds p) (ProPSurfaceGroupDuality.surfaceDuality_naturality p)
+  (ProPSurfaceGroupDuality.coefficientProperties_holds p) (thetaEigenvalueOnJets_holds p) (functionJetsEigenvalue_holds p) (equivariantMapCommutesWithTheta_holds p)
+theorem classDuality_holds₂ : ClassDuality p := EigensectionDuality₂.classDuality_of_classesOfPoint (dualityThetaCompatibility_holds₄ p) (ProPSurfaceGroupDuality.cuspGroupConditionsImply_holds p) ProPSurfaceGroupDuality.openSubgroupFormulation_holds₃ ProPSurfaceGroupDuality.leafBaseOverGaussField_holds ProPSurfaceGroupDuality.compactSupportCohomologyCone_holds
+  (ProPSurfaceGroupDuality.coefficientProperties_holds p) (w71_Ex p) (discFunctionProperties_holds₃ p) (restrictionToSigmaRingHom_holds p) (classesOfPoint_holds₂ p)
+
+end AbsoluteGrothendieck.W71

@@ -1,0 +1,7 @@
+import Gln.ArtinConjecture.GaloisFields.LFunctions.ArchimedeanFibreIntegral.Integrability
+set_option autoImplicit false
+
+theorem ArtinGalois.ConeSegmentHomotopy.kernelIntegralPropertyOfEquivariance_holds : ArtinGalois.ConeSegmentHomotopy.KernelIntegralPropertyOfEquivariance := by
+  unfold ArtinGalois.ConeSegmentHomotopy.KernelIntegralPropertyOfEquivariance
+  intro hKB hFA hKin hE2
+  exact ArtinGaloisProofs.KernelIntegralOmega.kernelIntegralPropertyOfGrowth_of (ArtinGaloisProofs.KernelIntegralOmega.operatorIntegrandIntegrable_of hKB hE2) (ArtinGaloisProofs.KernelIntegralOmega.fibreIntegralIsSmoothForm_of_bounds hKB hFA hKin hE2)

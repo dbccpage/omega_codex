@@ -1,0 +1,31 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.Reduction
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.BrauerInduction.Lattice
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.CliffordTheory.ImprimitivityStatement
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.CliffordTheory.ReducibleCase
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.CliffordTheory.NilpotentAbelianNormal
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.CliffordTheory.AbelianCase
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.InducedCharacters.Main
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.Frobenius
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.PPartReduction
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.VirtualCharacterRing
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.ClassFunction
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.DimensionOne
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.NewtonPowerSums
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.CharacterPower
+import Gln.AnabelianGeometry.Foundations.LinearAlgebra.CompoundMatrices.Representation
+import Gln.AnabelianGeometry.Foundations.RepresentationTheory.GreenLifting.EigenvaluePowers
+
+namespace PadicSections
+namespace G
+namespace GreenBrauerCharacters
+
+theorem green_of_brauer_clifford (hPsi : BrauerInductionSpan.InducedSpanHasCoprimeValuedMember) (hDesc : BrauerInductionSpan.InducedSpanIntegerDescent) (hCl : CliffordImprimitivitySystem) (hIm : ImprimitiveEigenvalueSumInducedCoprime) :
+    Green :=
+  glue_green virtualCharactersFormRing_holds inductionPreservesVirtualCharacters_holds frobeniusInductionFormula_holds (BrauerInductionSpan.inductionRestrictionComparison_of inductionPreservesVirtualCharacters_holds hPsi hDesc) LClass_holds
+    L1_holds LpRed_holds (nilpotentCoprimeRepCases_of_imprimitivity_coprime invariantSubspaceSplitsEigenvalueSum_holds commGroupInvariantLine_holds nilpotentNoncentralAbelianNormal_holds hCl hIm)
+    LGood1_holds newtonIdentitiesPosPowerSum_holds exteriorPowerEigenvalues_holds LRootPow_holds
+
+end GreenBrauerCharacters
+end G
+end PadicSections

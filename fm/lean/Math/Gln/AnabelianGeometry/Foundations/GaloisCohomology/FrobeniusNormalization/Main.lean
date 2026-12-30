@@ -1,0 +1,20 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.KummerDatum.Reduction
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.FrobeniusNormalization.Reduction
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.FrobeniusNormalization.PowerRelationReduction
+import Gln.AnabelianGeometry.Foundations.Valuations.RegularPlace.Main
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.FrobeniusNormalization.Part01
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.FrobeniusNormalization.LinearFactorValue
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.FrobeniusNormalization.Part02
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.FrobeniusNormalization.PowerRelation
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.FrobeniusNormalization.FrobeniusPower
+
+namespace PadicSections
+namespace G
+
+theorem twistsDifferByFrobenius_holds : PadicSections.G.TwistsDifferByFrobenius :=
+  twistsDifferByFrobenius_of_relations existsTameInertiaElement_holds kummerZeroKillsPrimePart_holds
+    (quotientTwistRelations_of_value_of_count kummerValueAtLinearFactor_holds existsPairAvoidingFinsets_holds quotientTwistRelationsOfCount_holds) frobeniusPowerOfRelations_holds
+
+end G
+end PadicSections

@@ -1,0 +1,71 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.TowerBranchPoint.BranchPointFromStatements
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.CuspClasses.FullLatticeStep
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.CuspClasses.PointsOverBase
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.CuspClasses.UltrafilterDatum
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.TowerEnlargement.Level
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.TowerEnlargement.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.LimitsOfEmbeddings.PlaceCaseReduction
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.ZerosNearCusps.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.CommonTower.FormsNonvanishing
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.LimitClassesOfZeros.DistinctClasses
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.ModulesAndCusps.LatticeKillingCusp
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.ModulesAndCusps.CuspSeparation
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.ModulesAndCusps.AlgebraicCuspValues
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.Multiplicities.Main
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.NearCuspidalPlace
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.CuspGroupNormaliser
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.BranchPointDeduction.BranchPoint
+import Gln.AnabelianGeometry.AtEveryPrime.AbsoluteGrothendieckConjecture.TowerBranchPoint.BranchPointDeduction.PlaceCase
+
+namespace AbsoluteGrothendieck.W82
+variable (p : ℕ) [Fact p.Prime]
+
+theorem pointClassEigensectionValues_holds_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : PointClassEigensectionValuesAtEveryPrime p := BranchPointDeduction.pointClassEigensectionValues_of_hypotheses_atEveryPrime h
+
+theorem pointFormValueAtZero_holds_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : PointFormValueAtZeroAtEveryPrime p := Ff.pointFormValueAtZero_of_hypotheses_atEveryPrime h
+
+theorem zeros_limit_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : ThirdPartStatementAtEveryPrime p := Ff.zeros_limit_of_placeCase_atEveryPrime h fun _ _ T _ _ _ _ s _ _ _ _ => BranchPointDeduction.tendsto_coordinates_zero_and_valuation_lt_atEveryPrime h T s
+
+theorem ultrafilterTowerDatumConstant_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : UltrafilterTowerDatumConstantAtEveryPrime p := Eg.ultrafilterTowerDatumConstant_of_in₂_atEveryPrime h
+
+theorem limitClassHasPlaceCocycle_holds_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : LimitClassHasPlaceCocycleAtEveryPrime p := Ls.limitClassHasPlaceCocycle_of_hypotheses_atEveryPrime h
+
+theorem weightOneFormsAlgebraicAtCusps_holds_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : WeightOneFormsAlgebraicAtCuspsAtEveryPrime p := Md.weightOneFormsAlgebraicAtCusps_of_hypotheses_atEveryPrime h
+
+theorem chainOpenNormalCofinal_holds_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : ChainOpenNormalCofinalAtEveryPrime p := Md.chainOpenNormalCofinal_of_hypotheses_atEveryPrime h
+
+theorem totalMultiplicityOverClass_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : TotalMultiplicityOverClassAtEveryPrime p := Mu.mu_main_atEveryPrime p h
+
+theorem vanishingCuspClass_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : VanishingCuspClassAtEveryPrime p := Eg.vanishingCuspClass_of_in₂_atEveryPrime h
+
+theorem w82_flatSystemExists_atEveryPrime (h : InAtEveryPrime p) : CuspKillingLatticeExistsAtEveryPrime p := Md.cuspKillingLatticeExists_of_hypotheses_atEveryPrime h
+
+theorem depthZeroStepCuspValues_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : DepthZeroStepCuspValuesAtEveryPrime p := Eg.depthZeroStepCuspValues_of_in₂_atEveryPrime h
+
+theorem levelGenusAndPoints_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : LevelStatementAtEveryPrime p := Eg.levelGenusAndPoints_of_in₂_atEveryPrime h
+
+theorem towerEnlargementToStabilizer_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : TowerEnlargementToStabilizerAtEveryPrime p := En.towerEnlargementToStabilizer_of_in₂_atEveryPrime p h
+
+theorem conjugate_zero_classes_ne_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : AuxiliaryStatementAtEveryPrime p := Ls.conjugate_zero_classes_ne_of_chain_atEveryPrime h (chainOpenNormalCofinal_holds_of_hypotheses_atEveryPrime p h)
+
+theorem cuspidalStabilizerNormalizes_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : NormStatementAtEveryPrime p := CuspGroupNormaliser.no_main_atEveryPrime h (Md.exists_forms_separating_cusps₂_atEveryPrime h)
+
+theorem cuspidalPlaceLimitOfZeros_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : CuspidalPlaceLimitOfZerosAtEveryPrime p := NearCuspidalPlace.cuspidalPlaceLimitOfZeros_of_statements_atEveryPrime h (weightOneFormsAlgebraicAtCusps_holds_of_hypotheses_atEveryPrime p h) (limitClassHasPlaceCocycle_holds_of_hypotheses_atEveryPrime p h) (cuspidalStabilizerNormalizes_of_hypotheses_atEveryPrime p h)
+
+theorem cuspidalPlaceFixedByCuspGroup_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : CuspidalPlaceFixedByCuspGroupAtEveryPrime p := En.cuspidalPlaceFixedByCuspGroup_of_limitOfZeros₂_atEveryPrime h (cuspidalPlaceLimitOfZeros_of_hypotheses_atEveryPrime p h)
+
+theorem classHasFormOfTowerZero_of_visibleClassFromTower₂_atEveryPrime (h : InAtEveryPrime p) (hc : VisibleClassFromTowerAtEveryPrime p) : ClassHasFormOfTowerZeroAtEveryPrime p :=
+  CommonTower₂.classHasFormOfTowerZero_of_statements_atEveryPrime h hc (pointFormValueAtZero_holds_of_hypotheses_atEveryPrime p h) (ultrafilterTowerDatumConstant_of_hypotheses_atEveryPrime p h) (zeros_limit_of_hypotheses_atEveryPrime p h) (towerEnlargementToStabilizer_of_hypotheses_atEveryPrime p h)
+
+theorem placeOverCuspClass_of_visibleClassFromTower₂_atEveryPrime (h : InAtEveryPrime p) (hc : VisibleClassFromTowerAtEveryPrime p) : PlaceOverCuspClassAtEveryPrime p :=
+  CommonTower₂.gt_g2_atEveryPrime h (classHasFormOfTowerZero_of_visibleClassFromTower₂_atEveryPrime p h hc) (pointFormValueAtZero_holds_of_hypotheses_atEveryPrime p h) (ultrafilterTowerDatumConstant_of_hypotheses_atEveryPrime p h) (zeros_limit_of_hypotheses_atEveryPrime p h) (pointClassEigensectionValues_holds_of_hypotheses_atEveryPrime p h) (limitClassHasPlaceCocycle_holds_of_hypotheses_atEveryPrime p h) (depthZeroStepCuspValues_of_hypotheses_atEveryPrime p h)
+    (levelGenusAndPoints_of_hypotheses_atEveryPrime p h) (vanishingCuspClass_of_hypotheses_atEveryPrime p h)
+
+theorem exhaustionAtOneLevel_of_hypotheses_atEveryPrime (h : InAtEveryPrime p) : ExhaustionAtOneLevelAtEveryPrime p :=
+  G3.exhaustionAtOneLevel_of_statements_atEveryPrime h (pointFormValueAtZero_holds_of_hypotheses_atEveryPrime p h) (zeros_limit_of_hypotheses_atEveryPrime p h) (pointClassEigensectionValues_holds_of_hypotheses_atEveryPrime p h) (limitClassHasPlaceCocycle_holds_of_hypotheses_atEveryPrime p h) (conjugate_zero_classes_ne_of_hypotheses_atEveryPrime p h) (weightOneFormsAlgebraicAtCusps_holds_of_hypotheses_atEveryPrime p h) (chainOpenNormalCofinal_holds_of_hypotheses_atEveryPrime p h)
+    (totalMultiplicityOverClass_of_hypotheses_atEveryPrime p h) (vanishingCuspClass_of_hypotheses_atEveryPrime p h) (w82_flatSystemExists_atEveryPrime p h)
+
+theorem towerBranchPoint_implication_atEveryPrime : TowerHasBranchPointOfVisibleClassAtEveryPrime p := fun h hc =>
+  BranchPointDeduction.towerHasBranchPoint_of_statements_atEveryPrime h (chainOpenNormalCofinal_holds_of_hypotheses_atEveryPrime p h) (placeOverCuspClass_of_visibleClassFromTower₂_atEveryPrime p h hc) (exhaustionAtOneLevel_of_hypotheses_atEveryPrime p h) (cuspidalPlaceFixedByCuspGroup_of_hypotheses_atEveryPrime p h)
+
+end AbsoluteGrothendieck.W82

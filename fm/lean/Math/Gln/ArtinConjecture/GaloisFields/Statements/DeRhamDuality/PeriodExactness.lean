@@ -1,0 +1,6 @@
+import Gln.ArtinConjecture.GaloisFields.Statements.DeRhamDuality.Nondegeneracy
+import Gln.ArtinConjecture.GaloisFields.Statements.DeRhamDuality.FiniteDimensionality
+set_option autoImplicit false
+namespace ArtinGalois.PeriodExactnessFromDeRham
+def PerExactJ : Prop := ArtinGalois.DeRhamListComparison.DeRhamInjectiveAllDegrees → ArtinGalois.PoincarePairingNondegeneracy.PerExact
+end ArtinGalois.PeriodExactnessFromDeRham

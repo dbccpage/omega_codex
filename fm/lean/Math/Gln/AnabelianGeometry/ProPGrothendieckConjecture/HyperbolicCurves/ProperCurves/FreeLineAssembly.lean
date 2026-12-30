@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.ProperCurves.FreeLine
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.ProperCurves.PowersExistence
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.ProperCurves.Assembly.Part04
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.HyperbolicCurves.ProperCurves.CharacterValues
+
+namespace ProPGrothendieck.HyperbolicCurves
+theorem qc_holds : AnalyticAlgebraDomainProperties := qc_of characterDiscOfFreeGroup_holds properRingLawsAndGerms_holds properSmallGrowthVanishing_holds
+end ProPGrothendieck.HyperbolicCurves

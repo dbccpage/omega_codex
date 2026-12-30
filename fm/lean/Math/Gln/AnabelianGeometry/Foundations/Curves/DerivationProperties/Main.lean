@@ -1,0 +1,12 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.DerivationProperties.CanonicalDivisorReduction
+import Gln.AnabelianGeometry.Foundations.Curves.DerivationProperties.PreservesRationality
+import Gln.AnabelianGeometry.Foundations.Curves.DerivationProperties.Part10
+
+noncomputable section
+
+namespace PadicSections.G.Mv
+
+theorem derivationStatementTwo_holds : DerivationStatementTwo := derivationRationality_glue DerivationValuation.gl derivationPreservesFunctionsOver_holds
+
+end PadicSections.G.Mv

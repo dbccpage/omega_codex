@@ -1,0 +1,8 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.Assembly.OpenImagePart02
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.SurfaceRelation.Linearisation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.RepresentationDeformations.PowerSeries.Evaluation
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.SurfaceGroupActions.OpenImageFamilies.Main
+
+namespace ProPGrothendieck.SurfaceGroupOuterActions
+theorem open_image_criteria_and_frattiniTrivialActionExists : (SurfaceActionLimitTower.OpenImageImpliesWeights ∧ SurfaceActionLimitTower.OpenImageCriterion) ∧ SurfaceActionWeightCriterion.OpenImageExamples ∧ FrattiniTrivialActionExists := ⟨⟨limit_tower_property_of_tower_levels B.lk B.ek, fl_of_fh (limit_tower_property_of_tower_levels B.lk B.ek)⟩, SurfaceActionWeightCriterion.openImage_ml_holds, openImage_me_holds⟩
+end ProPGrothendieck.SurfaceGroupOuterActions

@@ -1,0 +1,10 @@
+import Gln.Functoriality.SmallRank.EllipticCurves.Conductor.StatementComparison
+import Gln.Functoriality.SmallRank.EllipticCurves.Conductor.NewVectorStatements
+import Gln.Functoriality.SmallRank.EllipticCurves.Conductor.CasselmanNewVector
+namespace TotallyRealModularity.CasselmanNewVector₂
+theorem epsilonExponentArtinConductor_holds : EllipticConductor.EpsilonExponentArtinConductor := EllipticConductor.artEpsOf EllipticConductor.epsF (EllipticConductor.quotOf EllipticConductor.ramF) (EllipticConductor.aIndOf EllipticConductor.ramF EllipticConductor.hilb)
+  (EllipticConductor.chrOf EllipticConductor.epsF EllipticConductor.ramF (EllipticConductor.quotOf EllipticConductor.ramF) (EllipticConductor.aIndOf EllipticConductor.ramF EllipticConductor.hilb))
+theorem newV : EllipticConductor.CasselmanNewVectorExists := newVectorOfLocalNewVector_holds LocalLanglandsCorrespondence.Top.localLanglands_supercuspidal EllipticConductor.epsF epsilonExponentArtinConductor_holds EllipticConductor.ramF localNewVector_holds
+theorem mainLevel : ModularityLevelEqConductor := EllipticConductor.mainLevelNew newV
+theorem mainLevelB : EllipticConductorLevel.Main := EllipticConductor.main_of_newVector newV
+end TotallyRealModularity.CasselmanNewVector₂

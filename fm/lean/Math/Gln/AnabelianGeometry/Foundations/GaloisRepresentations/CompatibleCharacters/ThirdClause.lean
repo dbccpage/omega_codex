@@ -1,0 +1,10 @@
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldExtension.GeometricFixedElements
+import Gln.AnabelianGeometry.Foundations.FieldTheory.ConstantFieldExtension.FiniteOverRationalField
+
+namespace PadicSections
+namespace G
+
+theorem fixedRootsImpliesConstant_holds : FixedRootsImpliesConstant := fixedRootsImpliesConstant_of_radicial geometricFixedRadicial_holds (nonConstantRootNotRadicial_of_nonzero_degree (nonconstantHasNonzeroDegree_of_finite finiteOverTranscendental_holds))
+
+end G
+end PadicSections

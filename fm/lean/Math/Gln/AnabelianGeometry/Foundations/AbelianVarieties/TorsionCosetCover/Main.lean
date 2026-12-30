@@ -1,0 +1,14 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.AbelianVarieties.TorsionCosetCover.Induction
+import Gln.AnabelianGeometry.Foundations.AbelianVarieties.TorsionCosetCover.Lemmas
+import Gln.AnabelianGeometry.Foundations.AbelianVarieties.TorsionCosetCover.Part02
+import Gln.AnabelianGeometry.Foundations.AbelianVarieties.TorsionCosetCover.Part01
+
+noncomputable section
+
+namespace PadicSections.G.Mv
+
+theorem torsionCosetCoverProperty_of (hNo : JacobianGaloisConjunction) (hFx : JacobianGaloisAuxiliaryC) (_hId : EndomorphismIdempotentProperty) : TorsionCosetCoverProperty :=
+  torsionCosetCoverProperty_of_parts torsionCosetCover_first_lemma torsionCosetCover_second_lemma torsionCosetCover_third_lemma torsionCosetCover_fourth_lemma torsionCosetCover_fifth_lemma torsionCosetCover_sixth_lemma torsionCosetCover_seventh_lemma hNo hFx
+
+end PadicSections.G.Mv

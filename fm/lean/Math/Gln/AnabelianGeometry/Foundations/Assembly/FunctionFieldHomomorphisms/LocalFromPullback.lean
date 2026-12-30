@@ -1,0 +1,18 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Assembly.FunctionFieldHomomorphisms.LocalFromParts
+import Gln.AnabelianGeometry.Foundations.Valuations.ProjectiveLinePoints.Main
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.ConstantExtensions
+import Gln.AnabelianGeometry.Foundations.Valuations.KummerChebotarev.GaloisExtension
+import Gln.AnabelianGeometry.Foundations.FieldTheory.LinearFactorRoots.Main
+import Gln.AnabelianGeometry.Foundations.GaloisCohomology.LangTheorem.Main
+import Gln.AnabelianGeometry.Foundations.FundamentalGroups.LevelTransport.Main
+
+namespace PadicSections
+namespace G
+
+theorem blockL_of_representationPullback (hSourceGaloisDataForLargePrimes : RepresentationPullback) : BlockL :=
+  blockL_of_pullback_of_mobius_of_kummer_of_transport at_most_one_unhit_point constant_extension_isFunctionField kummer_galois_element_exists hSourceGaloisDataForLargePrimes kummer_match_nonconstant_holds
+    langKummerRelationScalingFixed_holds ratFuncRigidityLevelTransport_holds
+
+end G
+end PadicSections

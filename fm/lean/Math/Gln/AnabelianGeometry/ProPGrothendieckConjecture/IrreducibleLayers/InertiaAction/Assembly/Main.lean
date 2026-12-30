@@ -1,0 +1,7 @@
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.InertiaAction.Assembly.Part03
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.InertiaAction.CharactersOfOrderP.Main
+import Gln.AnabelianGeometry.ProPGrothendieckConjecture.IrreducibleLayers.InertiaAction.Irreducibility.Main
+
+namespace ProPGrothendieck.IR.J2
+theorem infiniteInertiaCriterion_and_example : InfiniteInertiaCriterion ∧ InfiniteInertiaExample := infiniteInertiaCriterion_and_example_of (LogKillsPowerClasses.d_head LogKillsPowerClasses.c_head)
+end ProPGrothendieck.IR.J2

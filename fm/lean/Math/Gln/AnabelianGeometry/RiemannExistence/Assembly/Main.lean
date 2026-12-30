@@ -1,0 +1,12 @@
+import Gln.AnabelianGeometry.RiemannExistence.Assembly.ReductionToGenericLine
+import Gln.AnabelianGeometry.RiemannExistence.IntegralFunctions.GenericLine.Main
+
+noncomputable section
+
+namespace NonPolarizableAndCovers
+
+theorem riemannExistence_holds : RiemannExistenceTheorem := riemannExistence_of_trivialisationReduction genericLineReduction_proof
+
+end NonPolarizableAndCovers
+
+end

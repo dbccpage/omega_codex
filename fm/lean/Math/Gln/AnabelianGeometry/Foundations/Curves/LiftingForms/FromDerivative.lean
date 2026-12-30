@@ -1,0 +1,69 @@
+import Mathlib
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.EqualCharacteristicStatements
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.FromRiemannRoch
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.DivisibilityByConstants
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.CoefficientReduction
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.ValueAsSum
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.PointWithValue
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.Constants
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.TaylorExpansion
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.DifferenceQuotient
+import Gln.AnabelianGeometry.Foundations.Curves.ResidueDiscExpansion.UniformizerZero
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.LiftRiemannRochSpace
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.Main
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.Additivity
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.Regularity
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.FromMinimalDivisor
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.ReduceRiemannRochSpace
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.MinimalDivisorDefs
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.MinimalDivisorExists
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.MinimalDivisorPoles
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.DimensionUpperBound
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfPlaces.MinimalDivisorDegree
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.FromSinglePole
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.SinglePoleStatements
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.ExactPoleOrder
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.SinglePole
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.Splitting
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.PoleBound
+import Gln.AnabelianGeometry.Foundations.Curves.ReductionOfUnits.Main
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.Statements
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.LiftToDiscRing
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.LiftingDivisor
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.RegularOffSupport
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.PlacesSurjective
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.ReductionInto
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.Fibre
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.FormSpan
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.FiniteDimension
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.DiscUniformizers
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.LiftRegularFunction
+import Gln.AnabelianGeometry.Foundations.Curves.LiftingForms.Surjectivity
+import Gln.AnabelianGeometry.Foundations.Curves.GoodReduction.Unconditional
+import Gln.AnabelianGeometry.Foundations.Curves.Curves.ReductionDimension.Main
+
+noncomputable section
+
+namespace PadicSections
+namespace G
+namespace Z
+
+
+
+open PadicSections.B PadicSections.V
+
+theorem integralFormsReduceInto_of_separatingDerivation (hT : SeparatingDerivationReduction) (hK : RiemannRochCanonical₂.{0}) : IntegralFormsReduceInto :=
+  integralFormsReduceInto_of_discUniformizer hT formSpanEqFormsWithPoles_holds (uniformizerDifferentialNeZero_of_riemannRoch hK) divisorReductionFibreSum_holds regularFunctionLiftsToDisc_holds
+    (discUniformizerOfReduction_of_unit_divisor_reduction PadicSections.G.K.reductionOfUnits_holds) PadicSections.G.K.reductionOfUnits_holds
+
+theorem differentialFormsReduction_of_separatingDerivation (hT : SeparatingDerivationReduction) (hK : RiemannRochCanonical₂.{0}) : DifferentialFormsReduction.{0} :=
+  differentialFormsReduction_of_reduceInto_of_surjective (integralFormsReduceInto_of_separatingDerivation hT hK)
+    (formReductionSurjective_of_finiteDimensional (integralFormsReduceInto_of_separatingDerivation hT hK) hT (formSpaceFiniteDimensional_of_riemannRoch hK) (uniformizerDifferentialNeZero_of_riemannRoch hK)
+      PadicSections.K.finrank_reductionSpan_eq)
+
+end Z
+end G
+end PadicSections

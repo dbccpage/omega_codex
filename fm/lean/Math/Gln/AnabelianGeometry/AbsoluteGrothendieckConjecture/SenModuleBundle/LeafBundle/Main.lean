@@ -1,0 +1,24 @@
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenModuleBundle.LeafBundle.BundleTheorem
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenModuleBundle.Division.SenIdentities
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenModuleBundle.LocalNormalForm.Idempotent
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenModuleBundle.ConnectionBound.Bound
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenModuleBundle.ConnectionBound.ConnectionSections
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenModuleBundle.ConnectionBound.DerivationBound
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenModuleBundle.PowerSeriesAction.Main
+import Gln.AnabelianGeometry.AbsoluteGrothendieckConjecture.SenModuleBundle.IdempotentImage.TwistedCocycle
+
+namespace AbsoluteGrothendieck.SenModuleBundle.SenLeafBundle₂
+
+open AbsoluteGrothendieck.PadicPeriodAnalysis.Defs AbsoluteGrothendieck.SenModuleBundle.Stmt
+
+theorem senModuleBundleExists_holds : senModuleBundleExists := by
+  intro p _ Cp _ _ _ _ _ G _ _ _ _ S hW L Y D
+  exact exists_leafBundle_realizesSenData D hW (AbsoluteGrothendieck.SenModuleBundle.Div.exists_first_quotient_sen D) (AbsoluteGrothendieck.SenModuleBundle.Div.secondQuotientExists_holds D) AbsoluteGrothendieck.SenModuleBundle.Loc.idempotentTraceIdentities_holds
+    (AbsoluteGrothendieck.SenModuleBundle.Bd.connectionPreservesSections_holds Y) (AbsoluteGrothendieck.SenModuleBundle.IdempotentImage.twistedCocycleProperties_holds D) (AbsoluteGrothendieck.SenModuleBundle.Bd.connectionIterateBound_holds D) (AbsoluteGrothendieck.SenModuleBundle.PowerSeriesAction.isGaussBoundedSeriesAction_holds Y)
+    (AbsoluteGrothendieck.SenModuleBundle.Bd.leafDerivation_bounded Y)
+
+theorem senModule_leafTheorem : senModuleLeafTheorem := senModule_leafTheorem_of_bundle senModuleBundleExists_holds
+
+theorem senModuleLeafTheoremCp_holds : senModuleLeafTheoremCp := LCp_of senModuleBundleExists_holds
+
+end AbsoluteGrothendieck.SenModuleBundle.SenLeafBundle₂

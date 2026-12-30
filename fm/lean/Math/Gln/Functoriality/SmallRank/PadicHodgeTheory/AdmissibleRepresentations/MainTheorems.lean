@@ -1,0 +1,8 @@
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.AdmissibleRepresentations.HodgeTateWeights
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.AdmissibleRepresentations.UnramifiedCrystalline
+import Gln.Functoriality.SmallRank.PadicHodgeTheory.AdmissibleRepresentations.WittIdempotents
+
+namespace PadicHodge
+theorem weilDeligneProperties_holds (p : ℕ) [Fact p.Prime] : T.WeilDeligneProperties p := weilDeligne_laws
+theorem padicHodgeFacts_holds : AutomorphicRepresentationsGL.PadicHodgeFacts := padicHodgeFacts_of_weilDeligneProperties local_admissibility_laws weilDeligneProperties_holds
+end PadicHodge
