@@ -125,6 +125,15 @@ class TestPhase08AuditLive(unittest.TestCase):
         rows = json.loads((self.out / "replay" / "rows.json").read_text(encoding="utf-8"))
         self.assertEqual(rows[rem["replay_row_index"]]["right"], "add_zero_eq'")
 
+    def test_reference_from_private_declaration_is_seen(self) -> None:
+        # add_zero_eq'' is used only by a private theorem, which the default
+        # export leaves out; the final-environment pass finds the reference.
+        self.assertTrue(self.verdict("add_zero_eq", "add_zero_eq''")["promoted"])
+        self.assertNotIn("add_zero_eq''", self.removable())
+        hidden = {h["name"]: h["referenced_by"] for h in
+                  self.d["attribute_environment"]["references_outside_default_export"]}
+        self.assertEqual(hidden["add_zero_eq''"], ["_private.AuditFix.Use.0.privUse"])
+
     def test_same_type_definitions_are_not_duplicates(self) -> None:
         self.assertFalse(self.verdict("double", "f1")["promoted"])
         self.assertNotIn("f1", self.removable())

@@ -7,7 +7,9 @@ TARGET 008 adversarial cases: (a) a `native_decide` axiom reached through five h
 across modules, plus a `sorry` and a custom axiom; (b) `@[simp]` duplicates, one used by
 `simp` in the other module; (c) a universe-specialized false duplicate
 (`idEq.{u}` over `Sort u` versus `idEqType` over `Type`); (d) genuine duplicate theorems.
-It also has instance/coercion duplicates, universe-swapped duplicates and same-type
+It also has a duplicate made `@[simp]` only by `attribute [simp]` in `Use.lean`, a
+duplicate used only by a private declaration (both invisible in the per-module export),
+instance/coercion duplicates, universe-swapped duplicates and same-type
 definitions with different bodies.
 
 `base.jsonl` and `use.jsonl` are the shards `aleph-ir audit --project project ...`

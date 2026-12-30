@@ -37,7 +37,7 @@ use crate::domain::audit::{
     AUDIT_SCHEMA, STANDARD_AXIOMS,
 };
 use crate::domain::axiom_census::{run_census, CensusOptions, CensusReport};
-use crate::infrastructure::export_runner::query_final_env_attributes;
+use crate::infrastructure::export_runner::query_final_env;
 use crate::infrastructure::replay_runner::{run_replay, sha256_hex, ReplayConfig, ReplayRun};
 use crate::infrastructure::sync_store::SyncStore;
 use crate::outcome::{EngineError, EngineResult, MathematicalOutcome, RefusalReason};
@@ -480,13 +480,15 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
     // that loads every exported module (project mode).
     let mut attr_changes: Vec<Value> = Vec::new();
     let mut decls_final: Vec<AuditDecl> = decls.clone();
+    let mut rev_final = rev.clone();
+    let mut hidden_refs: Vec<Value> = Vec::new();
     if let Some((pairs, exporter, timeout_s)) = &final_env {
         let mut wanted: BTreeSet<String> = verdicts.iter().filter(|v| v.promoted).map(|v| v.right.clone()).collect();
         for d in decls.iter().filter(|d| d.kind == "theorem" && rev.count(&d.name) == 0) {
             wanted.insert(d.name.clone());
         }
         let lean_path: Vec<String> = lean_path_default.iter().map(|p| p.display().to_string()).collect();
-        match query_final_env_attributes(
+        match query_final_env(
             exporter,
             &lean_path.join(":"),
             pairs,
@@ -494,16 +496,18 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
             &cfg.out_dir,
             Duration::from_secs(*timeout_s),
         ) {
-            Ok(found) => {
+            Ok((found, records)) => {
                 attributes_final = true;
                 attributes_detail = format!(
-                    "attributes of {} possible removals re-queried in one environment loading all {} exported modules",
+                    "attributes and references of {} possible removals re-read from one export of all {} modules in one environment ({} records, private and auxiliary declarations included)",
                     wanted.len(),
-                    pairs.len()
+                    pairs.len(),
+                    records
                 );
                 for d in decls_final.iter_mut().filter(|d| wanted.contains(&d.name)) {
-                    let fresh = match found.get(&d.name) {
-                        Some(a) => AttrFacts::from_record(&json!({"attributes": a})),
+                    let facts = found.get(&d.name);
+                    let fresh = match facts.filter(|f| !f.attributes.is_null()) {
+                        Some(f) => AttrFacts::from_record(&json!({"attributes": f.attributes})),
                         None => AttrFacts { status: "final-environment-missing".into(), ..AttrFacts::default() },
                     };
                     if fresh.status != d.attrs.status || fresh.elaboration != d.attrs.elaboration {
@@ -511,11 +515,20 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
                             "final_environment": fresh.elaboration, "final_status": fresh.status}));
                     }
                     d.attrs = fresh;
+                    if let Some(f) = facts {
+                        let known = rev.reverse.get(&d.name).cloned().unwrap_or_default();
+                        let hidden: Vec<String> =
+                            f.referenced_by.iter().filter(|r| !known.contains(*r)).cloned().collect();
+                        if !hidden.is_empty() {
+                            hidden_refs.push(json!({"name": d.name, "referenced_by": hidden}));
+                            rev_final.reverse.entry(d.name.clone()).or_default().extend(hidden);
+                        }
+                    }
                 }
             }
             Err(e) => {
                 attributes_final = false;
-                attributes_detail = format!("final-environment attribute query failed: {e}");
+                attributes_detail = format!("final-environment pass failed: {e}");
             }
         }
     }
@@ -523,11 +536,12 @@ pub fn run_audit(cfg: &AuditConfig) -> EngineResult<AuditSummary> {
         "final": attributes_final,
         "detail": attributes_detail,
         "changed_from_per_module_export": attr_changes,
+        "references_outside_default_export": hidden_refs,
     });
     let decls = &decls_final;
     let trim = trim_report(&TrimInputs {
         decls,
-        rev: &rev,
+        rev: &rev_final,
         clusters: &clusters,
         verdicts: &verdicts,
         corpus_whole,

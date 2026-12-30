@@ -388,29 +388,39 @@ fn check_receipt_transport(line: &str, job: &ExportJob) -> Result<Vec<String>, E
         .collect()
 }
 
-/// Query declaration attributes in ONE environment that loads every given
-/// module (`aleph-export-ir --pairs M1 F1 M2 F2 ...`, no proofs). An
-/// attribute added in a later module (`attribute [simp] foo` in a file that
-/// imports `foo`'s module) is only visible in such an environment, not in
-/// the per-module export of `foo`'s module. Returns `attributes` per
-/// requested name (`Value::Null` when the record has none); a name absent
-/// from the map was not exported. Any failure is an `Err`: the caller then
-/// certifies no removal.
-pub fn query_final_env_attributes(
+/// What the final-environment pass found for one requested name.
+#[derive(Clone, Debug, Default)]
+pub struct FinalEnvFacts {
+    /// `attributes` of the name's record (`Value::Null` when absent).
+    pub attributes: serde_json::Value,
+    /// Records (private and auxiliary ones included) whose complete direct
+    /// dependency list names it, other than itself.
+    pub referenced_by: Vec<String>,
+}
+
+/// One export of every module in ONE environment (`aleph-export-ir --pairs
+/// M1 F1 M2 F2 ... --include-internal --include-proofs`). Two things are
+/// only visible here: an attribute added in a later module (`attribute
+/// [simp] foo` in a file importing `foo`'s module), and a reference from a
+/// private or auxiliary declaration (left out of the default export). Every
+/// record must carry a complete dependency list, else the pass fails. A
+/// requested name missing from the map was not exported. Any failure is an
+/// `Err`: the caller then certifies no removal.
+pub fn query_final_env(
     exporter: &Path,
     lean_path: &str,
     pairs: &[(String, PathBuf)],
     names: &std::collections::BTreeSet<String>,
     scratch: &Path,
     timeout: Duration,
-) -> Result<std::collections::BTreeMap<String, serde_json::Value>, String> {
+) -> Result<(std::collections::BTreeMap<String, FinalEnvFacts>, usize), String> {
     use std::io::BufRead;
-    let out_path = scratch.join("final_env_attributes.jsonl");
-    let err_path = scratch.join("final_env_attributes.stderr");
+    let out_path = scratch.join("final_env.jsonl");
+    let err_path = scratch.join("final_env.stderr");
     let out = fs::File::create(&out_path).map_err(|e| format!("{}: {e}", out_path.display()))?;
     let err = fs::File::create(&err_path).map_err(|e| format!("{}: {e}", err_path.display()))?;
     let mut cmd = Command::new(exporter);
-    cmd.arg("--pairs");
+    cmd.arg("--pairs").arg("--include-internal").arg("--include-proofs");
     for (m, f) in pairs {
         cmd.arg(m).arg(f);
     }
@@ -434,25 +444,50 @@ pub fn query_final_env_attributes(
         let tail: String = tail.chars().rev().take(600).collect::<Vec<_>>().into_iter().rev().collect();
         return Err(format!("final-environment export exited with {status}: {tail}"));
     }
-    let mut found = std::collections::BTreeMap::new();
+    let mut found: std::collections::BTreeMap<String, FinalEnvFacts> = std::collections::BTreeMap::new();
+    let mut records = 0usize;
     let f = fs::File::open(&out_path).map_err(|e| e.to_string())?;
     for (i, line) in std::io::BufReader::new(f).lines().enumerate() {
         let line = line.map_err(|e| e.to_string())?;
         if line.trim().is_empty() {
             continue;
         }
+        records += 1;
         let rec = parse_json_bounded(&line, MAX_JSON_DEPTH)
             .map_err(|e| format!("final-environment export line {}: {}", i + 1, e.detail))?;
         let Some(name) = rec.get("name").and_then(serde_json::Value::as_str) else {
             return Err(format!("final-environment export line {}: no name", i + 1));
         };
+        let status = rec.get("deps_value_status").and_then(serde_json::Value::as_str);
+        if !matches!(status, Some("complete" | "not-applicable")) {
+            return Err(format!(
+                "final-environment export: {name} has deps_value_status {}",
+                status.unwrap_or("absent")
+            ));
+        }
+        let deps = rec
+            .get("deps_direct")
+            .and_then(serde_json::Value::as_array)
+            .ok_or_else(|| format!("final-environment export: {name} has no deps_direct"))?;
+        for d in deps {
+            let Some(d) = d.as_str() else {
+                return Err(format!("final-environment export: {name} has a malformed dependency"));
+            };
+            if d != name && names.contains(d) {
+                found.entry(d.to_owned()).or_default().referenced_by.push(name.to_owned());
+            }
+        }
         if names.contains(name) {
-            if found.contains_key(name) {
+            let e = found.entry(name.to_owned()).or_default();
+            if !e.attributes.is_null() {
                 return Err(format!("final-environment export: {name} exported twice"));
             }
-            found.insert(name.to_owned(), rec.get("attributes").cloned().unwrap_or(serde_json::Value::Null));
+            e.attributes = rec.get("attributes").cloned().unwrap_or(serde_json::Value::Null);
+            if e.attributes.is_null() {
+                return Err(format!("final-environment export: {name} has no attributes object"));
+            }
         }
     }
     let _ = fs::remove_file(&out_path);
-    Ok(found)
+    Ok((found, records))
 }

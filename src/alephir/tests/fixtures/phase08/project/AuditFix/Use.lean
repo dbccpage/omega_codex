@@ -18,3 +18,8 @@ theorem s1 : 2 + 2 = 4 := s0
 
 axiom myAx : 1 = 2
 theorem usesMyAx : 1 = 2 := myAx
+
+-- add_zero_eq'' is used only by a private declaration, which the default
+-- export leaves out.
+theorem add_zero_eq'' (n : Nat) : n + 0 = n := Nat.add_zero n
+private theorem privUse (n : Nat) : n + 0 = n := add_zero_eq'' n
