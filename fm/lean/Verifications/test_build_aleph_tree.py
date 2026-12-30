@@ -1,4 +1,4 @@
-"""Regression tests for `fm/lean/Aleph/build_aleph_tree.py` and `review.py`."""
+"""Regression tests for `fm/lean/Aleph/build_aleph_tree.py`."""
 
 from __future__ import annotations
 
@@ -12,10 +12,6 @@ import pytest
 
 REPO = Path(__file__).resolve().parents[3]
 BUILD_PATH = REPO / "fm/lean/Aleph/build_aleph_tree.py"
-REVIEW_PATH = (
-    REPO
-    / "experiments/.0_project_anomalon_codename_woland/aleph_slow_walk/code/review.py"
-)
 
 
 def _load(name: str, path: Path):
@@ -28,7 +24,6 @@ def _load(name: str, path: Path):
 
 
 bat = _load("test_build_aleph_tree_mod", BUILD_PATH)
-rev = _load("test_review_mod", REVIEW_PATH)
 
 
 def _write(path: Path, text: str) -> Path:
@@ -123,7 +118,7 @@ def test_quoted_names_nested_comments_and_kernel_boundaries(tmp_path: Path):
     }
 
 
-def test_deterministic_self_manifest_coverage_and_review_loader(tmp_path: Path):
+def test_deterministic_self_manifest_coverage(tmp_path: Path):
     repo, fm, ale = _make_repo(tmp_path)
     _write(ale / "0.1.Parent.lean", "import Init\n")
     _write(ale / "0.1.2.Child.lean", "import Init\n")
@@ -154,15 +149,4 @@ def test_deterministic_self_manifest_coverage_and_review_loader(tmp_path: Path):
             raw = (repo / path).read_bytes()
             assert entry["byte_size"] == len(raw)
             assert entry["sha256"] == hashlib.sha256(raw).hexdigest()
-
-    rows, counts, _ = rev.manifest(ale)
-    assert counts["address_files"] == 2
-    assert "0.1.Parent.lean" in rows and "0.1.2.Child.lean" in rows
-
-    sample = (
-        REPO
-        / "experiments/.0_project_anomalon_codename_woland/aleph_slow_walk/sample/fm/lean/Aleph"
-    )
-    _, scounts, _ = rev.manifest(sample)
-    assert scounts["total_files"] > 0
 

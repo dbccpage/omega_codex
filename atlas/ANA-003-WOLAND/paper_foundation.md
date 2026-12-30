@@ -1,7 +1,7 @@
 # Project Anomalon — Foundation Status
 
 **AuthorityEffect:** None.
-**What this document is:** the single current-status paper for Project Anomalon. It consolidates the papers in `experiments/.0_project_anomalon_codename_woland/` and states, per component, what exists in the repository, what it establishes, and what it does not establish. It makes no new claims. Every status statement carries its evidence class:
+**What this document is:** the single current-status paper for Project Anomalon. It consolidates the papers in `atlas/000-ANOMALON/` (then `experiments/.0_project_anomalon_codename_woland/`) and states, per component, what exists in the repository, what it establishes, and what it does not establish. It makes no new claims. Every status statement carries its evidence class:
 
 - **[verified in-repo]** — read directly from the repository at the census pin below.
 - **[ledger-stated]** — stated in the component's own paper, ledger, README, or in a prior verified pass recorded by the project; not re-derived in this census.

@@ -12,6 +12,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PIN = "e3109821f4c8677d70ab97c4e1fd2b0216e53591"
+# The pinned commits predate the move to atlas/000-ANOMALON.
+OLD = "experiments/.0_project_anomalon_codename_woland/foundations"
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -41,7 +43,7 @@ def sources(rows, claims):
     for item in table("SOURCE_INVENTORY.tsv"):
         path = item["path"]
         require(path not in lengths, f"repeated inventory path {path}")
-        raw = run("git", "show", f"{PIN}:./../{path}")
+        raw = run("git", "show", f"{PIN}:{OLD}/{path}")
         require(hashlib.sha256(raw).hexdigest() == item["sha256"], f"changed source {path}")
         lf = raw.count(b"\n")
         require((len(raw), lf) == (int(item["bytes"]), int(item["lines"])), path)
@@ -193,7 +195,7 @@ def main():
     claims = {r["key"]: r for r in items}
     require(len(claims) == len(items) == 2170, "missing or repeated claim ID")
     for filename in ("RECOVERY_LEDGER.jsonl", "SOURCE_INVENTORY.tsv"):
-        require((HERE / filename).read_bytes() == run("git", "show", f"c98b6c54f0:./{filename}"),
+        require((HERE / filename).read_bytes() == run("git", "show", f"c98b6c54f0:{OLD}/recovered_mathematics/{filename}"),
                 f"round-one evidence changed: {filename}")
     sources(rows, claims)
     names = join_reviews(claims)
