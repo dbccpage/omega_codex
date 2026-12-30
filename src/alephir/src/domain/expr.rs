@@ -725,7 +725,12 @@ impl ExprInterner {
     }
 
     /// Intern one exported expression tree enforcing cooperative node, visit,
-    /// depth, scalar-byte, and elapsed-time bounds inside single-record recursion.
+    /// depth, scalar-byte, and elapsed-time bounds.
+    ///
+    /// Iterative (explicit frame stack, ALEPHIR_REFACTOR_003): native stack use
+    /// is constant in the expression depth. Check order per node is the same
+    /// as the former recursive version: entry checks in pre-order, children
+    /// left to right, then hash-consing in post-order.
     pub fn intern_with_budget(
         &mut self,
         tree: &Value,
@@ -733,6 +738,44 @@ impl ExprInterner {
         started: Option<Instant>,
         depth: usize,
     ) -> Result<usize, InternStop> {
+        let mut stack: Vec<InternFrame<'_>> = vec![self.intern_enter(tree, budget, started, depth)?];
+        loop {
+            let top = stack
+                .last_mut()
+                .ok_or_else(|| InternStop::Error(EngineError::new("corrupt-dag", "empty intern stack")))?;
+            if top.next < top.child_pos.len() {
+                let pos = top.child_pos[top.next];
+                if pos >= top.arr.len() {
+                    return Err(InternStop::Refused(RefusalReason {
+                        code: "malformed-arity".to_owned(),
+                        detail: format!("tag {:?} missing child at position {pos}", top.tag),
+                    }));
+                }
+                top.next += 1;
+                let child = &top.arr[pos];
+                let child_depth = top.depth + 1;
+                let frame = self.intern_enter(child, budget, started, child_depth)?;
+                stack.push(frame);
+                continue;
+            }
+            let frame = stack
+                .pop()
+                .ok_or_else(|| InternStop::Error(EngineError::new("corrupt-dag", "empty intern stack")))?;
+            let nid = self.intern_finish(frame, budget)?;
+            match stack.last_mut() {
+                Some(parent) => parent.children.push(nid),
+                None => return Ok(nid),
+            }
+        }
+    }
+
+    fn intern_enter<'t>(
+        &mut self,
+        tree: &'t Value,
+        budget: &Budget,
+        started: Option<Instant>,
+        depth: usize,
+    ) -> Result<InternFrame<'t>, InternStop> {
         if let (Some(limit_ms), Some(t0)) = (budget.max_time_ms, started) {
             if t0.elapsed().as_millis() as u64 >= limit_ms {
                 return Err(InternStop::BudgetHit("max_time_ms", limit_ms));
@@ -794,22 +837,23 @@ impl ExprInterner {
                 scalars.push(s);
             }
         }
-        let mut children = Vec::with_capacity(child_pos.len());
-        for &pos in child_pos {
-            if pos >= arr.len() {
-                return Err(InternStop::Refused(RefusalReason {
-                    code: "malformed-arity".to_owned(),
-                    detail: format!("tag {tag:?} missing child at position {pos}"),
-                }));
-            }
-            children.push(self.intern_with_budget(&arr[pos], budget, started, depth + 1)?);
-        }
-
-        let shape = NodeShape {
-            tag: tag.to_owned(),
+        Ok(InternFrame {
+            arr,
+            tag,
+            child_pos,
+            depth,
             scalars,
-            children,
-            child_pos: child_pos.to_vec(),
+            children: Vec::with_capacity(child_pos.len()),
+            next: 0,
+        })
+    }
+
+    fn intern_finish(&mut self, frame: InternFrame<'_>, budget: &Budget) -> Result<usize, InternStop> {
+        let shape = NodeShape {
+            tag: frame.tag.to_owned(),
+            scalars: frame.scalars,
+            children: frame.children,
+            child_pos: frame.child_pos.to_vec(),
         };
         if let Some(&existing) = self.by_shape.get(&shape) {
             return Ok(existing);
@@ -870,58 +914,75 @@ impl ExprInterner {
         Ok(nid)
     }
 
-    /// Reconstruct the exact exported tree for `nid`, guarding against cycles and bad IDs.
+    /// Reconstruct the exact exported tree for `nid`, guarding against cycles
+    /// and bad IDs. Iterative (ALEPHIR_REFACTOR_003); every child must be an
+    /// earlier node, so the walk terminates and cannot cycle.
     pub fn reconstruct(&self, nid: usize) -> Result<Value, EngineError> {
-        let mut stack = BTreeSet::new();
-        self.reconstruct_inner(nid, &mut stack)
-    }
-
-    fn reconstruct_inner(
-        &self,
-        nid: usize,
-        stack: &mut BTreeSet<usize>,
-    ) -> Result<Value, EngineError> {
-        let node = self
-            .nodes
-            .get(nid)
-            .ok_or_else(|| EngineError::new("missing-node", format!("node id {nid} missing")))?;
-        if !stack.insert(nid) {
-            return Err(EngineError::new(
-                "dag-cycle",
-                format!("cycle detected at node id {nid}"),
-            ));
-        }
-        let shape = &node.shape;
-        let len = 1 + shape.scalars.len() + shape.children.len();
-        let mut out = Vec::with_capacity(len);
-        out.push(Value::String(shape.tag.clone()));
-        let mut si = shape.scalars.iter();
-        let mut ci = shape.children.iter();
-        for i in 1..len {
-            if shape.child_pos.contains(&i) {
-                let &cid = ci.next().ok_or_else(|| {
-                    EngineError::new("corrupt-dag", format!("missing child slot at node {nid}"))
-                })?;
-                if cid >= nid {
-                    return Err(EngineError::new(
-                        "invalid-forward-edge",
-                        format!("node {nid} references non-earlier child {cid}"),
-                    ));
-                }
-                out.push(self.reconstruct_inner(cid, stack)?);
-            } else {
-                let raw = si.next().ok_or_else(|| {
-                    EngineError::new("corrupt-dag", format!("missing scalar slot at node {nid}"))
-                })?;
-                let val: Value = serde_json::from_str(raw).map_err(|e| {
-                    EngineError::new("corrupt-dag", format!("invalid scalar JSON at {nid}: {e}"))
-                })?;
-                out.push(val);
+        let mut memo: HashMap<usize, Value> = HashMap::new();
+        let mut stack: Vec<(usize, bool)> = vec![(nid, false)];
+        while let Some((id, ready)) = stack.pop() {
+            if memo.contains_key(&id) {
+                continue;
             }
+            let node = self
+                .nodes
+                .get(id)
+                .ok_or_else(|| EngineError::new("missing-node", format!("node id {id} missing")))?;
+            let shape = &node.shape;
+            if !ready {
+                stack.push((id, true));
+                for &cid in shape.children.iter().rev() {
+                    if cid >= id {
+                        return Err(EngineError::new(
+                            "invalid-forward-edge",
+                            format!("node {id} references non-earlier child {cid}"),
+                        ));
+                    }
+                    if !memo.contains_key(&cid) {
+                        stack.push((cid, false));
+                    }
+                }
+                continue;
+            }
+            let len = 1 + shape.scalars.len() + shape.children.len();
+            let mut out = Vec::with_capacity(len);
+            out.push(Value::String(shape.tag.clone()));
+            let mut si = shape.scalars.iter();
+            let mut ci = shape.children.iter();
+            for i in 1..len {
+                if shape.child_pos.contains(&i) {
+                    let &cid = ci.next().ok_or_else(|| {
+                        EngineError::new("corrupt-dag", format!("missing child slot at node {id}"))
+                    })?;
+                    let child = memo.get(&cid).cloned().ok_or_else(|| {
+                        EngineError::new("corrupt-dag", format!("child {cid} not rebuilt before {id}"))
+                    })?;
+                    out.push(child);
+                } else {
+                    let raw = si.next().ok_or_else(|| {
+                        EngineError::new("corrupt-dag", format!("missing scalar slot at node {id}"))
+                    })?;
+                    let val: Value = serde_json::from_str(raw).map_err(|e| {
+                        EngineError::new("corrupt-dag", format!("invalid scalar JSON at {id}: {e}"))
+                    })?;
+                    out.push(val);
+                }
+            }
+            memo.insert(id, Value::Array(out));
         }
-        stack.remove(&nid);
-        Ok(Value::Array(out))
+        memo.remove(&nid)
+            .ok_or_else(|| EngineError::new("missing-node", format!("node id {nid} missing")))
     }
+}
+
+struct InternFrame<'t> {
+    arr: &'t [Value],
+    tag: &'t str,
+    child_pos: &'static [usize],
+    depth: usize,
+    scalars: Vec<String>,
+    children: Vec<usize>,
+    next: usize,
 }
 
 #[derive(Debug)]

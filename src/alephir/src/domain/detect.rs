@@ -150,16 +150,41 @@ impl std::fmt::Display for ExactRational {
     }
 }
 
+/// Full 256-bit product of two `u128` values as `(high, low)` limbs.
+fn mul_u128_wide(a: u128, b: u128) -> (u128, u128) {
+    const MASK: u128 = (1u128 << 64) - 1;
+    let (a_hi, a_lo) = (a >> 64, a & MASK);
+    let (b_hi, b_lo) = (b >> 64, b & MASK);
+    let ll = a_lo * b_lo;
+    let lh = a_lo * b_hi;
+    let hl = a_hi * b_lo;
+    let hh = a_hi * b_hi;
+    let mid = (ll >> 64) + (lh & MASK) + (hl & MASK);
+    let low = (ll & MASK) | (mid << 64);
+    let high = hh + (lh >> 64) + (hl >> 64) + (mid >> 64);
+    (high, low)
+}
+
 impl Ord for ExactRational {
+    /// Exact order for every reduced `i128` rational (`den > 0`): sign first,
+    /// then a 256-bit cross product of the magnitudes. No float fallback.
     fn cmp(&self, other: &Self) -> std::cmp::Ordering {
-        // Compare self.num / self.den vs other.num / other.den without float approximation.
-        match (self.num.checked_mul(other.den), other.num.checked_mul(self.den)) {
-            (Some(a), Some(b)) => a.cmp(&b),
-            _ => {
-                let fa = (self.num as f64) / (self.den as f64);
-                let fb = (other.num as f64) / (other.den as f64);
-                fa.total_cmp(&fb)
-            }
+        use std::cmp::Ordering;
+        let sign_a = self.num.signum();
+        let sign_b = other.num.signum();
+        if sign_a != sign_b {
+            return sign_a.cmp(&sign_b);
+        }
+        if sign_a == 0 {
+            return Ordering::Equal;
+        }
+        let lhs = mul_u128_wide(self.num.unsigned_abs(), other.den.unsigned_abs());
+        let rhs = mul_u128_wide(other.num.unsigned_abs(), self.den.unsigned_abs());
+        let magnitude = lhs.cmp(&rhs);
+        if sign_a > 0 {
+            magnitude
+        } else {
+            magnitude.reverse()
         }
     }
 }
@@ -506,14 +531,39 @@ fn has_invalid(tree: &Value) -> bool {
     false
 }
 
+/// True only when `tree` has a loose bound variable (de Bruijn index at or
+/// above the binder depth inside `tree`). Variables bound by binders inside
+/// `tree` itself do not count as dependence on an earlier binder.
 fn contains_var(tree: &Value) -> bool {
-    if is_tag(tree, "v") {
-        return true;
+    contains_loose_var(tree, 0)
+}
+
+fn contains_loose_var(tree: &Value, depth: i64) -> bool {
+    let Some(arr) = tree.as_array() else {
+        return false;
+    };
+    let tag = arr.first().and_then(Value::as_str).unwrap_or("");
+    if tag == "v" {
+        return match arr.get(1).and_then(Value::as_i64) {
+            Some(idx) => idx >= depth,
+            // Malformed index: fail closed as dependence.
+            None => true,
+        };
     }
-    if let Some(arr) = tree.as_array() {
-        return arr.iter().skip(1).any(contains_var);
+    let binder_slot = binder_body_position(tag);
+    crate::domain::expr::child_positions(tag).iter().any(|&pos| {
+        let inner = if Some(pos) == binder_slot { depth + 1 } else { depth };
+        arr.get(pos).is_some_and(|child| contains_loose_var(child, inner))
+    })
+}
+
+/// Child position that sits under one extra binder, if any.
+fn binder_body_position(tag: &str) -> Option<usize> {
+    match tag {
+        "lam" | "pi" => Some(3),
+        "let" => Some(4),
+        _ => None,
     }
-    false
 }
 
 #[derive(Clone, Debug)]
@@ -676,24 +726,35 @@ fn split_alias_line(line: &str) -> Option<(&str, &str)> {
     None
 }
 
+#[derive(Debug)]
 struct AliasExpansion {
     expanded: Option<Value>,
     count: usize,
     truncated: bool,
 }
 
+/// Unfold one alias level over expression child positions only
+/// (`expr::child_positions`): binder names, `sort` levels, literal payloads,
+/// projection struct names and constant level lists are never rewritten.
+///
+/// Universe levels of the alias occurrence are carried to the target: a name
+/// target receives them directly; a tree target receives them on its head
+/// constant (the `c` at the end of its application spine) when that constant
+/// carries none. Fail closed with `alias-level-conflict` when both carry
+/// different non-empty level lists, and with `alias-level-loss` when the
+/// occurrence has levels but the tree target has no head constant to hold them.
 fn expand_aliases(
     tree: Option<&Value>,
     whitelist: &AliasWhitelist,
     max_expansions: Option<usize>,
-) -> AliasExpansion {
+) -> Result<AliasExpansion, EngineError> {
     let bound = max_expansions.unwrap_or(whitelist.max_expansions);
     let Some(t) = tree else {
-        return AliasExpansion {
+        return Ok(AliasExpansion {
             expanded: None,
             count: 0,
             truncated: false,
-        };
+        });
     };
     let mut count = 0usize;
     let mut truncated = false;
@@ -703,107 +764,193 @@ fn expand_aliases(
         bound: usize,
         count: &mut usize,
         truncated: &mut bool,
-    ) -> Value {
-        if is_tag(node, "c") {
-            if let Some(arr) = node.as_array() {
-                if arr.len() >= 3 {
-                    let name = tree_name(&arr[1]);
-                    if let Some(target) = wl.mapping.get(&name) {
-                        if *count >= bound {
-                            *truncated = true;
-                            return node.clone();
-                        }
-                        *count += 1;
-                        if let Some(target_str) = target.as_str() {
-                            return json!(["c", name_tree(target_str), arr[2]]);
-                        }
-                        return target.clone();
+    ) -> Result<Value, EngineError> {
+        let Some(arr) = node.as_array() else {
+            return Ok(node.clone());
+        };
+        let tag = arr.first().and_then(Value::as_str).unwrap_or("");
+        if tag == "c" {
+            if arr.len() >= 3 {
+                let name = tree_name(&arr[1]);
+                if let Some(target) = wl.mapping.get(&name) {
+                    if *count >= bound {
+                        *truncated = true;
+                        return Ok(node.clone());
                     }
+                    *count += 1;
+                    if let Some(target_str) = target.as_str() {
+                        return Ok(json!(["c", name_tree(target_str), arr[2]]));
+                    }
+                    return alias_tree_with_levels(&name, target, &arr[2]);
                 }
             }
-            return node.clone();
+            return Ok(node.clone());
         }
-        if let Some(arr) = node.as_array() {
-            if arr.is_empty() {
-                return json!([]);
-            }
-            let mut out = Vec::with_capacity(arr.len());
-            out.push(arr[0].clone());
-            for child in &arr[1..] {
-                out.push(walk(child, wl, bound, count, truncated));
-            }
-            return Value::Array(out);
+        let positions = crate::domain::expr::child_positions(tag);
+        if positions.is_empty() {
+            return Ok(node.clone());
         }
-        node.clone()
+        let mut out = arr.clone();
+        for &pos in positions {
+            if let Some(child) = arr.get(pos) {
+                out[pos] = walk(child, wl, bound, count, truncated)?;
+            }
+        }
+        Ok(Value::Array(out))
     }
-    let expanded = walk(t, whitelist, bound, &mut count, &mut truncated);
-    AliasExpansion {
+    let expanded = walk(t, whitelist, bound, &mut count, &mut truncated)?;
+    Ok(AliasExpansion {
         expanded: Some(expanded),
         count,
         truncated,
+    })
+}
+
+fn levels_are_empty(levels: Option<&Value>) -> bool {
+    match levels {
+        None | Some(Value::Null) => true,
+        Some(Value::Array(items)) => items.is_empty(),
+        Some(_) => false,
     }
 }
 
-fn normalized_subterms_fast(
-    tree: &Value,
-    depth: i64,
-    out: &mut Vec<(Value, usize)>,
-) -> (Value, usize) {
+fn alias_tree_with_levels(alias: &str, target: &Value, occ_levels: &Value) -> Result<Value, EngineError> {
+    if levels_are_empty(Some(occ_levels)) {
+        return Ok(target.clone());
+    }
+    let mut out = target.clone();
+    let mut cursor = &mut out;
+    loop {
+        let tag = cursor
+            .as_array()
+            .and_then(|a| a.first())
+            .and_then(Value::as_str)
+            .unwrap_or("")
+            .to_owned();
+        match tag.as_str() {
+            "@" if cursor.as_array().is_some_and(|a| a.len() >= 3) => {
+                cursor = &mut cursor.as_array_mut().expect("checked array")[1];
+            }
+            "c" if cursor.as_array().is_some_and(|a| a.len() >= 2) => {
+                let items = cursor.as_array_mut().expect("checked array");
+                if levels_are_empty(items.get(2)) {
+                    if items.len() >= 3 {
+                        items[2] = occ_levels.clone();
+                    } else {
+                        items.push(occ_levels.clone());
+                    }
+                    return Ok(out);
+                }
+                if items.get(2) == Some(occ_levels) {
+                    return Ok(out);
+                }
+                return Err(EngineError::new(
+                    "alias-level-conflict",
+                    format!("alias {alias:?} occurrence levels {occ_levels} differ from target head levels {}", items[2]),
+                ));
+            }
+            _ => {
+                return Err(EngineError::new(
+                    "alias-level-loss",
+                    format!("alias {alias:?} occurrence carries levels {occ_levels} but its tree target has no head constant"),
+                ));
+            }
+        }
+    }
+}
+
+/// Bottom-up collector: returns `(norm, size)` of `tree` normalized at its own
+/// root and appends every list-node subterm's own-root `(norm, size)` to `out`.
+///
+/// Own-root normalization (exact de Bruijn scoping): a `["v", i]` occurrence at
+/// local binder depth `l` stays `["v", i]` when `i < l`, otherwise it becomes
+/// `["v_free", i - l]`. Each child is normalized once at its own root; when it
+/// sits under a binder its `v_free` occurrences are rebound one level
+/// (`rebind_one_binder`), and closed children are reused unchanged.
+fn normalized_subterms_fast(tree: &Value, out: &mut Vec<(Value, usize)>) -> (Value, usize) {
+    let (norm, size, _) = own_root_subterms(tree, out);
+    (norm, size)
+}
+
+fn own_root_subterms(tree: &Value, out: &mut Vec<(Value, usize)>) -> (Value, usize, bool) {
     let Some(arr) = tree.as_array() else {
-        return (tree.clone(), 1);
+        return (tree.clone(), 1, false);
     };
     if arr.is_empty() {
-        return (tree.clone(), 1);
+        return (tree.clone(), 1, false);
     }
     let tag = arr[0].as_str().unwrap_or("");
-    match tag {
+    let (norm, size, loose) = match tag {
         "v" if arr.len() >= 2 => {
             let idx = arr[1].as_i64().unwrap_or(0);
-            let norm = if idx < depth {
-                json!(["v", idx])
-            } else {
-                json!(["v_free", idx - depth])
-            };
-            out.push((norm.clone(), 1));
-            (norm, 1)
+            (json!(["v_free", idx]), 1, true)
         }
         "lam" | "pi" if arr.len() >= 4 => {
-            let (n2, s2) = normalized_subterms_fast(&arr[2], depth, out);
-            let (n3, s3) = normalized_subterms_fast(&arr[3], depth + 1, out);
-            let norm = json!([tag, arr[1], n2, n3]);
-            let size = 1 + s2 + s3;
-            out.push((norm.clone(), size));
-            (norm, size)
+            let (n2, s2, l2) = own_root_subterms(&arr[2], out);
+            let (n3, s3, l3) = under_binder(&arr[3], out);
+            (json!([tag, arr[1], n2, n3]), 1 + s2 + s3, l2 || l3)
         }
         "let" if arr.len() >= 5 => {
-            let (n2, s2) = normalized_subterms_fast(&arr[2], depth, out);
-            let (n3, s3) = normalized_subterms_fast(&arr[3], depth, out);
-            let (n4, s4) = normalized_subterms_fast(&arr[4], depth + 1, out);
-            let norm = json!(["let", arr[1], n2, n3, n4]);
-            let size = 1 + s2 + s3 + s4;
-            out.push((norm.clone(), size));
-            (norm, size)
+            let (n2, s2, l2) = own_root_subterms(&arr[2], out);
+            let (n3, s3, l3) = own_root_subterms(&arr[3], out);
+            let (n4, s4, l4) = under_binder(&arr[4], out);
+            (json!(["let", arr[1], n2, n3, n4]), 1 + s2 + s3 + s4, l2 || l3 || l4)
         }
         "@" if arr.len() >= 3 => {
-            let (n1, s1) = normalized_subterms_fast(&arr[1], depth, out);
-            let (n2, s2) = normalized_subterms_fast(&arr[2], depth, out);
-            let norm = json!(["@", n1, n2]);
-            let size = 1 + s1 + s2;
-            out.push((norm.clone(), size));
-            (norm, size)
+            let (n1, s1, l1) = own_root_subterms(&arr[1], out);
+            let (n2, s2, l2) = own_root_subterms(&arr[2], out);
+            (json!(["@", n1, n2]), 1 + s1 + s2, l1 || l2)
         }
         "proj" if arr.len() >= 4 => {
-            let (n3, s3) = normalized_subterms_fast(&arr[3], depth, out);
-            let norm = json!(["proj", arr[1], arr[2], n3]);
-            let size = 1 + s3;
-            out.push((norm.clone(), size));
-            (norm, size)
+            let (n3, s3, l3) = own_root_subterms(&arr[3], out);
+            (json!(["proj", arr[1], arr[2], n3]), 1 + s3, l3)
         }
-        _ => {
-            out.push((tree.clone(), 1));
-            (tree.clone(), 1)
+        _ => (tree.clone(), 1, false),
+    };
+    out.push((norm.clone(), size));
+    (norm, size, loose)
+}
+
+fn under_binder(child: &Value, out: &mut Vec<(Value, usize)>) -> (Value, usize, bool) {
+    let (norm, size, loose) = own_root_subterms(child, out);
+    if !loose {
+        return (norm, size, false);
+    }
+    let (rebound, still_loose) = rebind_one_binder(&norm, 0);
+    (rebound, size, still_loose)
+}
+
+/// Place an own-root norm under one more binder: `v_free 0` at local depth `l`
+/// becomes `v l`; `v_free k` (k > 0) becomes `v_free (k - 1)`.
+fn rebind_one_binder(norm: &Value, local: i64) -> (Value, bool) {
+    let Some(arr) = norm.as_array() else {
+        return (norm.clone(), false);
+    };
+    let tag = arr.first().and_then(Value::as_str).unwrap_or("");
+    if tag == "v_free" && arr.len() >= 2 {
+        let k = arr[1].as_i64().unwrap_or(0);
+        return if k == 0 {
+            (json!(["v", local]), false)
+        } else {
+            (json!(["v_free", k - 1]), true)
+        };
+    }
+    let positions = crate::domain::expr::child_positions(tag);
+    if positions.is_empty() {
+        return (norm.clone(), false);
+    }
+    let binder_slot = binder_body_position(tag);
+    let mut items = arr.clone();
+    let mut loose = false;
+    for &pos in positions {
+        if let Some(child) = arr.get(pos) {
+            let depth = if Some(pos) == binder_slot { local + 1 } else { local };
+            let (rebound, l) = rebind_one_binder(child, depth);
+            items[pos] = rebound;
+            loose |= l;
         }
     }
+    (Value::Array(items), loose)
 }
 
 #[derive(Clone, Debug)]
@@ -845,7 +992,7 @@ fn subterm_index(
         let mut seen_here: HashSet<String> = HashSet::new();
         for tree in trees {
             let mut subterms = Vec::new();
-            let (whole_norm, _) = normalized_subterms_fast(tree, 0, &mut subterms);
+            let (whole_norm, _) = normalized_subterms_fast(tree, &mut subterms);
             let whole = tree_key(&whole_norm)?;
             for (norm, size) in subterms {
                 if !(min_nodes <= size && size <= max_nodes) {
@@ -1507,8 +1654,9 @@ fn indexed_bucket_pairs<'a>(
 
     // 1. Same-body postings of size >= 2
     let mut by_body: HashMap<String, Vec<(usize, &'a DetectRecord)>> = HashMap::new();
+    // Postings use the alias-expanded body; with no whitelist it is the body.
     for &(idx, rec) in group {
-        if let Some(ref b) = rec.body {
+        if let Some(Some(b)) = expanded_body.get(idx) {
             by_body.entry(tree_key(b)?).or_default().push((idx, rec));
         }
     }
@@ -1698,8 +1846,8 @@ fn bucket_pairs<'a>(
     let mut alias_meta: Vec<(usize, bool)> = Vec::with_capacity(eligible.len());
     for r in &eligible {
         if let Some(wl) = aliases {
-            let et = expand_aliases(Some(&r.type_tree), wl, None);
-            let eb = expand_aliases(r.body.as_ref(), wl, None);
+            let et = expand_aliases(Some(&r.type_tree), wl, None)?;
+            let eb = expand_aliases(r.body.as_ref(), wl, None)?;
             expanded_type.push(et.expanded.unwrap_or(Value::Null));
             expanded_body.push(eb.expanded);
             alias_meta.push((et.count + eb.count, et.truncated || eb.truncated));
@@ -1710,7 +1858,18 @@ fn bucket_pairs<'a>(
         }
     }
 
-    let (_, rare_per_record) = shared_rare_by_record(&eligible_owned, max_rare_df, "body")?;
+    // Rare subterms are indexed over the alias-expanded trees, so an alias
+    // whitelist affects retrieval and rarity exactly as it affects bucketing.
+    let expanded_owned: Vec<DetectRecord> = eligible_owned
+        .iter()
+        .enumerate()
+        .map(|(idx, r)| DetectRecord {
+            type_tree: expanded_type[idx].clone(),
+            body: expanded_body[idx].clone(),
+            ..r.clone()
+        })
+        .collect();
+    let (_, rare_per_record) = shared_rare_by_record(&expanded_owned, max_rare_df, "body")?;
 
     let mut by_hash: BTreeMap<String, Vec<(usize, &'a DetectRecord)>> = BTreeMap::new();
     let mut tkeys: Vec<String> = Vec::with_capacity(eligible.len());
@@ -2908,5 +3067,195 @@ mod tests {
         assert_eq!(payload.law_counts.get("classification"), Some(&1));
         assert_eq!(payload.law_counts.get("representative"), Some(&1));
         assert_eq!(payload.pilot_role_counts.get("classifier"), Some(&1));
+    }
+}
+
+#[cfg(test)]
+mod phase03_domain_tests {
+    use super::*;
+
+    fn c(name: &str) -> Value {
+        json!(["c", name_tree(name), []])
+    }
+
+    fn rat(n: i128, d: i128) -> ExactRational {
+        ExactRational::new(n, d).unwrap()
+    }
+
+    // E1: denominators > 2^64 whose f64 images coincide must still order exactly.
+    #[test]
+    fn e1_exact_rational_cmp_is_exact_beyond_i128_cross_products() {
+        let n: i128 = 1i128 << 70;
+        let a = rat(n, n + 1);
+        let b = rat(n + 1, n + 2);
+        let d = rat(n + 2, n + 3);
+        assert_eq!((a.num as f64) / (a.den as f64), (b.num as f64) / (b.den as f64));
+        assert_ne!(a, b);
+        assert_eq!(a.cmp(&b), std::cmp::Ordering::Less);
+        assert_eq!(b.cmp(&a), std::cmp::Ordering::Greater);
+        assert_eq!(b.cmp(&d), std::cmp::Ordering::Less);
+        assert_eq!(a.cmp(&d), std::cmp::Ordering::Less);
+        let a2 = rat(n * 3, (n + 1) * 3);
+        assert_eq!(a, a2);
+        assert_eq!(a.cmp(&a2), std::cmp::Ordering::Equal);
+        let na = rat(-n, n + 1);
+        let nb = rat(-(n + 1), n + 2);
+        assert_eq!(na.cmp(&nb), std::cmp::Ordering::Greater);
+        assert_eq!(nb.cmp(&na), std::cmp::Ordering::Less);
+        assert_eq!(na.cmp(&a), std::cmp::Ordering::Less);
+        let big = rat(i128::MAX, 1);
+        let tiny = rat(1, i128::MAX);
+        let min = rat(-i128::MAX, 1);
+        assert_eq!(big.cmp(&tiny), std::cmp::Ordering::Greater);
+        assert_eq!(min.cmp(&tiny), std::cmp::Ordering::Less);
+        assert_eq!(rat(i128::MAX, i128::MAX - 1).cmp(&rat(i128::MAX - 1, i128::MAX - 2)), std::cmp::Ordering::Less);
+        let all = [a, b, d, a2, na, nb, big, tiny, min, ExactRational::zero()];
+        for x in &all {
+            for y in &all {
+                assert_eq!(x.cmp(y) == std::cmp::Ordering::Equal, x == y, "{x} vs {y}");
+                assert_eq!(x.cmp(y), y.cmp(x).reverse(), "{x} vs {y}");
+                for z in &all {
+                    if x <= y && y <= z {
+                        assert!(x <= z, "{x} <= {y} <= {z}");
+                    }
+                }
+            }
+        }
+    }
+
+    // E2: every emitted subterm norm is the subterm normalized at its own root.
+    #[test]
+    fn e2_normalized_subterms_use_local_de_bruijn_depth() {
+        let x = c("X");
+        let f = c("F");
+        let tree = json!(["lam", 0, x, ["@", f, ["v", 0]]]);
+        let mut out = Vec::new();
+        let (whole, size) = normalized_subterms_fast(&tree, &mut out);
+        assert_eq!(whole, tree);
+        assert_eq!(size, 5);
+        let norms: Vec<Value> = out.iter().map(|(n, _)| n.clone()).collect();
+        assert!(norms.contains(&json!(["@", f, ["v_free", 0]])), "{norms:?}");
+        assert!(norms.contains(&json!(["v_free", 0])), "{norms:?}");
+        assert!(!norms.contains(&json!(["@", f, ["v", 0]])), "{norms:?}");
+        assert!(norms.contains(&tree));
+
+        // Nested binders: inner lam keeps its own v0 bound, outer var becomes free.
+        let nested = json!(["lam", 0, x, ["lam", 0, x, ["@", ["v", 0], ["v", 1]]]]);
+        let mut out2 = Vec::new();
+        let (whole2, _) = normalized_subterms_fast(&nested, &mut out2);
+        assert_eq!(whole2, nested);
+        let norms2: Vec<Value> = out2.iter().map(|(n, _)| n.clone()).collect();
+        assert!(norms2.contains(&json!(["lam", 0, x, ["@", ["v", 0], ["v_free", 0]]])), "{norms2:?}");
+        assert!(norms2.contains(&json!(["@", ["v_free", 0], ["v_free", 1]])), "{norms2:?}");
+
+        // let body binds one variable.
+        let lt = json!(["let", 0, x, f, ["@", ["v", 0], ["v", 1]]]);
+        let mut out3 = Vec::new();
+        let (whole3, _) = normalized_subterms_fast(&lt, &mut out3);
+        assert_eq!(whole3, json!(["let", 0, x, f, ["@", ["v", 0], ["v_free", 0]]]));
+
+        // The same loose subterm at different depths gets one norm; a closed
+        // subterm with the same body text gets a different one.
+        let loose_top = json!(["@", f, ["v", 0]]);
+        let mut o4 = Vec::new();
+        let (n_top, _) = normalized_subterms_fast(&loose_top, &mut o4);
+        let inner = out.iter().find(|(_, s)| *s == 3).unwrap().0.clone();
+        assert_eq!(n_top, inner);
+        assert_ne!(n_top, whole);
+    }
+
+    // E4: metadata positions are not walked; levels survive tree targets.
+    #[test]
+    fn e4_expand_aliases_walks_only_expression_children_and_keeps_levels() {
+        let mut wl = AliasWhitelist { mapping: BTreeMap::new(), max_expansions: 32 };
+        wl.mapping.insert("A.alias".to_owned(), json!(["c", name_tree("A.real"), []]));
+        let lv = json!([["param", "u"]]);
+        let occ = json!(["c", name_tree("A.alias"), lv]);
+        let out = expand_aliases(Some(&occ), &wl, None).unwrap();
+        assert_eq!(out.expanded, Some(json!(["c", name_tree("A.real"), lv])));
+
+        let meta = json!(["sort", ["c", name_tree("A.alias"), []]]);
+        let out = expand_aliases(Some(&meta), &wl, None).unwrap();
+        assert_eq!(out.expanded, Some(meta.clone()));
+        assert_eq!(out.count, 0);
+        let binder_meta = json!(["lam", ["c", name_tree("A.alias"), []], c("X"), ["v", 0]]);
+        let out = expand_aliases(Some(&binder_meta), &wl, None).unwrap();
+        assert_eq!(out.expanded, Some(binder_meta.clone()));
+        assert_eq!(out.count, 0);
+    }
+
+    #[test]
+    fn e4_expand_aliases_level_conflicts_fail_closed() {
+        let lv = json!([["param", "u"]]);
+        let other = json!([["zero"]]);
+        let occ = json!(["c", name_tree("A.alias"), lv]);
+        let mut wl = AliasWhitelist { mapping: BTreeMap::new(), max_expansions: 32 };
+        wl.mapping.insert("A.alias".to_owned(), json!(["@", ["c", name_tree("A.real"), []], c("K")]));
+        let out = expand_aliases(Some(&occ), &wl, None).unwrap();
+        assert_eq!(out.expanded, Some(json!(["@", ["c", name_tree("A.real"), lv], c("K")])));
+        wl.mapping.insert("A.alias".to_owned(), json!(["c", name_tree("A.real"), lv]));
+        let same = expand_aliases(Some(&occ), &wl, None).unwrap();
+        assert_eq!(same.expanded, Some(json!(["c", name_tree("A.real"), lv])));
+        wl.mapping.insert("A.alias".to_owned(), json!(["c", name_tree("A.real"), other]));
+        let err = expand_aliases(Some(&occ), &wl, None).unwrap_err();
+        assert_eq!(err.code, "alias-level-conflict");
+        wl.mapping.insert("A.alias".to_owned(), json!(["lam", 0, c("X"), ["v", 0]]));
+        let err = expand_aliases(Some(&occ), &wl, None).unwrap_err();
+        assert_eq!(err.code, "alias-level-loss");
+        let bare = json!(["c", name_tree("A.alias"), []]);
+        assert!(expand_aliases(Some(&bare), &wl, None).is_ok());
+    }
+
+    // E5: variables bound inside a domain are not dependence on earlier binders.
+    #[test]
+    fn e5_contains_var_counts_only_loose_variables() {
+        let nat = c("Nat");
+        let eq = |a: Value, b: Value| json!(["@", ["@", ["@", c("Eq"), nat.clone()], a], b]);
+        let closed = json!(["pi", 0, nat, eq(json!(["v", 0]), json!(["v", 0]))]);
+        assert!(!contains_var(&closed));
+        let open = json!(["pi", 0, nat, eq(json!(["v", 0]), json!(["v", 1]))]);
+        assert!(contains_var(&open));
+        assert!(contains_var(&json!(["v", 0])));
+        let let_closed = json!(["let", 0, nat, c("Nat.zero"), ["v", 0]]);
+        assert!(!contains_var(&let_closed));
+        let let_open = json!(["let", 0, nat, ["v", 0], ["v", 0]]);
+        assert!(contains_var(&let_open));
+        let binders = vec![Binder { position: 0, binder_kind: json!(0), domain: closed }];
+        let (hyps, restrictions) = binder_summary(&binders).unwrap();
+        assert_eq!(hyps[0].classification, "value_or_hypothesis");
+        assert!(restrictions.is_empty());
+    }
+
+    fn def(file: &str, name: &str, body: Value) -> DetectRecord {
+        let x = c("X");
+        DetectRecord {
+            file: file.to_owned(),
+            name: name.to_owned(),
+            kind: "def".to_owned(),
+            universe_count: 0,
+            type_tree: json!(["pi", 0, x, x]),
+            body: Some(body),
+            group: None,
+            module: String::new(),
+        }
+    }
+
+    // E3: alias-expanded bodies drive same-body postings and rare subterms.
+    #[test]
+    fn e3_alias_expansion_participates_in_indexed_bucketing() {
+        let x = c("X");
+        let recs = vec![
+            def("out/Aleph/F.lean", "Aleph.f", json!(["lam", 0, x, ["@", ["@", c("A.alias"), c("K")], ["v", 0]]])),
+            def("out/Math/G.lean", "Math.g", json!(["lam", 0, x, ["@", ["@", c("A.real"), c("K")], ["v", 0]]])),
+            def("out/Math/A.lean", "Math.a", json!(["lam", 0, x, ["@", ["@", c("B.other"), c("J")], ["v", 0]]])),
+        ];
+        let mut wl = AliasWhitelist { mapping: BTreeMap::new(), max_expansions: 32 };
+        wl.mapping.insert("A.alias".to_owned(), json!("A.real"));
+        let res = bucket_pairs(&recs, "cross", Some(1), Some(&wl), 4, None, None).unwrap();
+        assert_eq!(res.pairs.len(), 1);
+        let p = &res.pairs[0];
+        assert_eq!((p.left.name.as_str(), p.right.name.as_str()), ("Aleph.f", "Math.g"));
+        assert!(p.same_body_after_alias);
+        assert!(!p.shared_rare_subterms.is_empty());
     }
 }

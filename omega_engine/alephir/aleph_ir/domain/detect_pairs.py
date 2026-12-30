@@ -5,6 +5,7 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import copy
+import dataclasses
 import difflib
 import hashlib
 import itertools
@@ -249,7 +250,13 @@ def bucket_pairs(records, mode: str = "cross",
             expanded_body[idx] = r.body
             alias_meta[idx] = (0, False)
     index_of = {id(r): i for i, r in enumerate(eligible)}
-    _, rare_per_record = _shared_rare_by_record(eligible, max_df=max_rare_df,
+    # Rare subterms are indexed over the alias-expanded trees, so an alias
+    # whitelist affects retrieval and rarity exactly as it affects bucketing.
+    expanded_records = [
+        dataclasses.replace(r, type_tree=expanded_type[idx], body=expanded_body[idx])
+        for idx, r in enumerate(eligible)]
+    _, rare_per_record = _shared_rare_by_record(expanded_records,
+                                                max_df=max_rare_df,
                                                 source="body")
     key_fn = lambda r: type_key_of(r.universe_count,
                                    expanded_type[index_of[id(r)]])
@@ -467,9 +474,11 @@ def _indexed_bucket_pairs(group, grouped, mode, tkey, index_of, expanded_body,
                 return
 
     by_body = defaultdict(list)
+    # Postings use the alias-expanded body; with no whitelist it is the body.
     for record in group:
-        if record.body is not None:
-            by_body[canonical(record.body)].append(record)
+        body = expanded_body[index_of[id(record)]]
+        if body is not None:
+            by_body[canonical(body)].append(record)
     for key in sorted(by_body, key=lambda item: (len(by_body[item]), str(item))):
         if len(by_body[key]) >= 2:
             combinations_until(by_body[key])

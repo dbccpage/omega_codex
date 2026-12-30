@@ -4,7 +4,7 @@
 //! AuthorityEffect: None.
 
 use crate::domain::expr::{
-    canonical_json, compute_structural_sig, sha256_hex, ExprInterner, InternStop,
+    canonical_json, compute_structural_sig, sha256_hex, Budget, ExprInterner, InternStop,
     REPRESENTATION_VERSION,
 };
 use crate::domain::ir_keys::{
@@ -13,11 +13,11 @@ use crate::domain::ir_keys::{
     FamilyAnalysisReport, IngestConfig, IngestReport, QueryFilter, BUILD_SCOPE_PREFIX,
     CORPUS_CONTRACT_VERSION, SCHEMA_VERSION,
 };
-use crate::infrastructure::jsonl::{parse_json_bounded, read_bounded_line, LineRead};
+use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH, read_bounded_line, LineRead};
 use crate::infrastructure::sqlite_ffi::TxGuard;
 use crate::infrastructure::store::{
-    indexed_dep_pairs, persist_interned_subtree, reconcile_deps, recorded_dep_pairs, CorpusStore,
-    IngestStmts, PersistCaches, RefusalOrError,
+    indexed_dep_pairs, persist_interned_subtree, reconcile_deps, recorded_dep_pairs, BoundedLru,
+    CorpusStore, IngestStmts, PersistCaches, RefusalOrError, KEY_CACHE_LIMIT,
 };
 use crate::outcome::{
     EngineError, EngineResult, MathematicalOutcome, PartialReceipt, RefusalReason,
@@ -29,7 +29,7 @@ use std::io::BufRead;
 use std::path::Path;
 use std::time::Instant;
 
-const KEY_CACHE_LIMIT: usize = 32_768;
+const MODULE_CACHE_LIMIT: usize = 32_768;
 
 /// Stream ExportIR JSONL into SQLite with batched transactions, duplicate handling,
 /// bounded per-declaration interning + bounded key cache, prepared-statement reuse,
@@ -44,10 +44,23 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         };
     }
 
+    if !cfg.resume {
+        let existing = store.scalar_count("SELECT COUNT(*) FROM declaration")?;
+        if existing > 0 {
+            return Ok(MathematicalOutcome::Refused(RefusalReason {
+                code: "resume-disabled-existing-corpus".to_owned(),
+                detail: format!(
+                    "--no-resume given but the database already holds {existing} declarations; use a fresh database or allow resume"
+                ),
+            }));
+        }
+    }
+
     let db = store.db();
     let mut stmts = IngestStmts::prepare(db)?;
-    let mut key_row_cache: HashMap<String, i64> = HashMap::new();
-    let mut module_cache: HashMap<(String, String, String), i64> = HashMap::new();
+    let mut key_row_cache: BoundedLru<String, i64> = BoundedLru::new(KEY_CACHE_LIMIT);
+    let mut module_cache: BoundedLru<(String, String, String), i64> =
+        BoundedLru::new(MODULE_CACHE_LIMIT);
     let mut line_buf: Vec<u8> = Vec::new();
     let mut hasher = Sha256::new();
     let mut input_bytes_read: usize = 0;
@@ -64,20 +77,33 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let batch_size = cfg.batch_size.max(1);
     let mut line_idx: usize = 0;
 
+    // Every budget stop first commits the open batch, which holds only
+    // declarations whose rows were completely written, so
+    // `declarations_processed` is exactly the number of records durably
+    // committed by this run ("committed"); the record being read when the
+    // budget hit is never partially written (ALEPHIR_REFACTOR_003).
+    macro_rules! budget_stop {
+        ($kind:expr, $limit:expr, $visits:expr, $bytes:expr) => {{
+            if let Some(guard) = tx.take() {
+                guard.commit()?;
+            }
+            return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
+                budget_kind: ($kind).to_owned(),
+                limit: $limit,
+                counted_as: "committed".to_owned(),
+                declarations_processed: seen,
+                total_expr_nodes: $visits,
+                unique_dag_nodes: unique_nodes_inserted,
+                input_bytes_read: $bytes,
+                elapsed_ms: started.elapsed().as_millis() as u64,
+            }));
+        }};
+    }
+
     loop {
         if let Some(limit_ms) = cfg.budget.max_time_ms {
-            let elapsed_ms = started.elapsed().as_millis() as u64;
-            if elapsed_ms >= limit_ms {
-                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
-                    budget_kind: "max_time_ms".to_owned(),
-                    limit: limit_ms,
-                    counted_as: "completed".to_owned(),
-                    declarations_processed: inserted + duplicates,
-                    total_expr_nodes: total_expr_visits,
-                    unique_dag_nodes: unique_nodes_inserted,
-                    input_bytes_read,
-                    elapsed_ms,
-                }));
+            if started.elapsed().as_millis() as u64 >= limit_ms {
+                budget_stop!("max_time_ms", limit_ms, total_expr_visits, input_bytes_read);
             }
         }
         let read_res =
@@ -87,16 +113,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         match read_res {
             LineRead::Eof => break,
             LineRead::TooLong(n) => {
-                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
-                    budget_kind: "max_record_bytes".to_owned(),
-                    limit: cfg.budget.max_record_bytes.unwrap_or(0) as u64,
-                    counted_as: "attempted".to_owned(),
-                    declarations_processed: inserted + duplicates,
-                    total_expr_nodes: total_expr_visits,
-                    unique_dag_nodes: unique_nodes_inserted,
-                    input_bytes_read: input_bytes_read.saturating_add(n),
-                    elapsed_ms: started.elapsed().as_millis() as u64,
-                }));
+                budget_stop!("max_record_bytes", cfg.budget.max_record_bytes.unwrap_or(0) as u64, total_expr_visits, input_bytes_read.saturating_add(n));
             }
             LineRead::Line(()) => {}
         }
@@ -104,16 +121,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         hasher.update(&line_buf);
         if let Some(limit) = cfg.budget.max_input_bytes {
             if input_bytes_read > limit {
-                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
-                    budget_kind: "max_input_bytes".to_owned(),
-                    limit: limit as u64,
-                    counted_as: "attempted".to_owned(),
-                    declarations_processed: inserted + duplicates,
-                    total_expr_nodes: total_expr_visits,
-                    unique_dag_nodes: unique_nodes_inserted,
-                    input_bytes_read,
-                    elapsed_ms: started.elapsed().as_millis() as u64,
-                }));
+                budget_stop!("max_input_bytes", limit as u64, total_expr_visits, input_bytes_read);
             }
         }
         let line = std::str::from_utf8(&line_buf)
@@ -124,26 +132,14 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         }
         if let Some(limit) = cfg.budget.max_decls {
             if seen >= limit {
-                if let Some(guard) = tx.take() {
-                    guard.commit()?;
-                }
-                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
-                    budget_kind: "max_decls".to_owned(),
-                    limit: limit as u64,
-                    counted_as: "completed".to_owned(),
-                    declarations_processed: seen,
-                    total_expr_nodes: total_expr_visits,
-                    unique_dag_nodes: unique_nodes_inserted,
-                    input_bytes_read,
-                    elapsed_ms: started.elapsed().as_millis() as u64,
-                }));
+                budget_stop!("max_decls", limit as u64, total_expr_visits, input_bytes_read);
             }
         }
         let json_limit = cfg
             .budget
             .max_expr_depth
             .map(|d| d.saturating_add(16))
-            .unwrap_or(2048);
+            .unwrap_or(MAX_JSON_DEPTH);
         let row: Value = parse_json_bounded(trimmed, json_limit)
             .map_err(|e| EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail)))?;
         let obj = row.as_object().ok_or_else(|| {
@@ -195,40 +191,33 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
 
         let mut decl_interner = ExprInterner::new();
         let mut local_row_cache: HashMap<usize, i64> = HashMap::new();
+        // `--max-nodes` bounds the run, not each declaration: the
+        // per-declaration interner gets the remaining allowance. It counts
+        // every node of the declaration (also ones already stored), so it is
+        // conservative: new rows in this run never exceed the limit.
+        let decl_budget = Budget {
+            max_nodes: cfg
+                .budget
+                .max_nodes
+                .map(|limit| limit.saturating_sub(unique_nodes_inserted)),
+            ..cfg.budget
+        };
 
-        let tid = match decl_interner.intern_with_budget(type_tree, &cfg.budget, Some(started), 0)
+        let tid = match decl_interner.intern_with_budget(type_tree, &decl_budget, Some(started), 0)
         {
             Ok(id) => id,
             Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
             Err(InternStop::BudgetHit(bk, lim)) => {
-                return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
-                    budget_kind: bk.to_owned(),
-                    limit: lim,
-                    counted_as: "attempted".to_owned(),
-                    declarations_processed: seen,
-                    total_expr_nodes: total_expr_visits + decl_interner.total_visits(),
-                    unique_dag_nodes: unique_nodes_inserted,
-                    input_bytes_read,
-                    elapsed_ms: started.elapsed().as_millis() as u64,
-                }));
+                budget_stop!(bk, lim, total_expr_visits + decl_interner.total_visits(), input_bytes_read);
             }
             Err(InternStop::Error(e)) => return Err(e),
         };
         let bid = if let Some(bt) = body_tree {
-            match decl_interner.intern_with_budget(bt, &cfg.budget, Some(started), 0) {
+            match decl_interner.intern_with_budget(bt, &decl_budget, Some(started), 0) {
                 Ok(id) => Some(id),
                 Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
                 Err(InternStop::BudgetHit(bk, lim)) => {
-                    return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
-                        budget_kind: bk.to_owned(),
-                        limit: lim,
-                        counted_as: "attempted".to_owned(),
-                        declarations_processed: seen,
-                        total_expr_nodes: total_expr_visits + decl_interner.total_visits(),
-                        unique_dag_nodes: unique_nodes_inserted,
-                        input_bytes_read,
-                        elapsed_ms: started.elapsed().as_millis() as u64,
-                    }));
+                    budget_stop!(bk, lim, total_expr_visits + decl_interner.total_visits(), input_bytes_read);
                 }
                 Err(InternStop::Error(e)) => return Err(e),
             }
@@ -321,7 +310,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             }
         };
         let module_key = (module.to_owned(), source_sha.to_owned(), build_scope);
-        let mod_build_id = if let Some(&mid) = module_cache.get(&module_key) {
+        let mod_build_id = if let Some(mid) = module_cache.get(&module_key) {
             mid
         } else {
             let mid = store.ensure_module_build(
@@ -331,9 +320,6 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                 &cfg.compiler_identity,
                 &module_key.2,
             )?;
-            if module_cache.len() >= KEY_CACHE_LIMIT {
-                module_cache.clear();
-            }
             module_cache.insert(module_key, mid);
             mid
         };
@@ -367,7 +353,6 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             Some(db.last_insert_rowid())
         } else {
             duplicates += 1;
-            let _ = cfg.resume;
             stmts.sel_existing_decl.reset()?;
             stmts.sel_existing_decl.bind_text(1, module)?;
             stmts.sel_existing_decl.bind_text(2, name)?;
@@ -427,6 +412,9 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                     &actual,
                     &deps,
                 )?;
+                stmts.mark_covered.reset()?;
+                stmts.mark_covered.bind_i64(1, decl_id)?;
+                let _ = stmts.mark_covered.step()?;
             }
         }
         seen += 1;
@@ -487,7 +475,7 @@ pub fn query_declarations(
     db_path: &Path,
     filter: &QueryFilter,
 ) -> EngineResult<Vec<DeclarationSummary>> {
-    let store = CorpusStore::open(db_path)?;
+    let store = CorpusStore::open_readonly(db_path)?;
     Ok(MathematicalOutcome::Accepted(
         store.query_declarations(filter)?,
     ))
@@ -501,7 +489,7 @@ pub fn inspect_declaration(
     name: Option<&str>,
     module: Option<&str>,
 ) -> EngineResult<DeclarationDetail> {
-    let store = CorpusStore::open(db_path)?;
+    let store = CorpusStore::open_readonly(db_path)?;
     let row = match store.find_declaration_row(id, name, module)? {
         Ok(Some(row)) => row,
         Ok(None) => {
@@ -544,7 +532,7 @@ pub fn analyze_families(
     min_cluster: usize,
     limit: usize,
 ) -> EngineResult<FamilyAnalysisReport> {
-    let store = CorpusStore::open(db_path)?;
+    let store = CorpusStore::open_readonly(db_path)?;
     if let Err(stop) = store.check_existing_schema() {
         return match stop {
             RefusalOrError::Refused(r) => Ok(MathematicalOutcome::Refused(r)),
@@ -653,7 +641,7 @@ pub fn query_deps_scoped(
             detail: format!("direction must be 'forward' or 'reverse', got '{direction}'"),
         }));
     }
-    let store = CorpusStore::open(db_path)?;
+    let store = CorpusStore::open_readonly(db_path)?;
     if let Err(stop) = store.check_existing_schema() {
         return match stop {
             RefusalOrError::Refused(r) => Ok(MathematicalOutcome::Refused(r)),

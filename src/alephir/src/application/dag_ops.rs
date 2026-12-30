@@ -6,7 +6,7 @@ use crate::domain::expr::{
     canonical_json, sha256_hex, Budget, ExprInterner, InternStop, DEFAULT_DEMAND,
     OBSERVATION_CONTRACT, REPRESENTATION_VERSION,
 };
-use crate::infrastructure::jsonl::{parse_json_bounded, read_bounded_line, LineRead};
+use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH, read_bounded_line, LineRead};
 use crate::outcome::{
     EngineError, EngineResult, MathematicalOutcome, ObstructionWitness, PartialReceipt,
     RefusalReason,
@@ -133,7 +133,7 @@ pub fn analyze_jsonl<R: BufRead>(
                 }));
             }
         }
-        let json_limit = budget.max_expr_depth.map(|d| d.saturating_add(16)).unwrap_or(2048);
+        let json_limit = budget.max_expr_depth.map(|d| d.saturating_add(16)).unwrap_or(MAX_JSON_DEPTH);
         let row: Value = parse_json_bounded(trimmed, json_limit)
             .map_err(|e| EngineError::new("malformed-json", format!("line {line_idx}: {}", e.detail)))?;
         let obj = row.as_object().ok_or_else(|| {
@@ -402,8 +402,9 @@ pub fn verify_witness<R: BufRead>(
         if trimmed.is_empty() {
             continue;
         }
-        let row: Value = serde_json::from_str(trimmed)
-            .map_err(|e| EngineError::new("malformed-json", e.to_string()))?;
+        let json_limit = budget.max_expr_depth.map(|d| d.saturating_add(16)).unwrap_or(MAX_JSON_DEPTH);
+        let row: Value = parse_json_bounded(trimmed, json_limit)
+            .map_err(|e| EngineError::new("malformed-json", e.detail))?;
         let obj = row
             .as_object()
             .ok_or_else(|| EngineError::new("malformed-record", "expected JSON object"))?;

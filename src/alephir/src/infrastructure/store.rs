@@ -13,14 +13,14 @@
 
 use crate::domain::expr::{canonical_json, node_content_key, sha256_hex, ExprInterner, StructuralSig};
 use crate::domain::generalize::{
-    anti_unify, canonical_condition, peel_pi_binders, transport_certificate, AntiUnifyOutcome,
+    anti_unify, canonical_condition, peel_pi_binders, transport_certificate_with_universes, AntiUnifyOutcome,
 };
 use crate::domain::ir_keys::{
     build_scope_parts, record_dep_pairs, BackfillReport, DepHub, DepNodeInfo, DependencyPairs,
     FamilyAnalysisReport, FamilyCluster, QueryFilter, DeclarationSummary,
     CORPUS_CONTRACT_VERSION, SCHEMA_VERSION,
 };
-use crate::infrastructure::jsonl::parse_json_bounded;
+use crate::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
 use crate::infrastructure::sqlite_ffi::{SqliteDb, Stmt, TxGuard};
 use crate::outcome::{EngineError, RefusalReason};
 use serde_json::{json, Value};
@@ -137,7 +137,32 @@ CREATE TABLE IF NOT EXISTS decl_structural_sig(
 CREATE INDEX IF NOT EXISTS decl_sig_coercion ON decl_structural_sig(coercion_stripped_key, decl_id);
 CREATE INDEX IF NOT EXISTS decl_sig_stripped ON decl_structural_sig(stripped_type_key, decl_id);
 CREATE INDEX IF NOT EXISTS decl_sig_head ON decl_structural_sig(conclusion_head, decl_id);
+CREATE TABLE IF NOT EXISTS decl_index_coverage(
+  decl_id INTEGER PRIMARY KEY REFERENCES declaration(id),
+  coverage_version INTEGER NOT NULL DEFAULT 1);
+CREATE TRIGGER IF NOT EXISTS decl_cov_dep_ins AFTER INSERT ON decl_dep BEGIN
+  DELETE FROM decl_index_coverage WHERE decl_id=NEW.decl_id; END;
+CREATE TRIGGER IF NOT EXISTS decl_cov_dep_del AFTER DELETE ON decl_dep BEGIN
+  DELETE FROM decl_index_coverage WHERE decl_id=OLD.decl_id; END;
+CREATE TRIGGER IF NOT EXISTS decl_cov_dep_upd AFTER UPDATE ON decl_dep BEGIN
+  DELETE FROM decl_index_coverage WHERE decl_id IN (OLD.decl_id, NEW.decl_id); END;
+CREATE TRIGGER IF NOT EXISTS decl_cov_sig_del AFTER DELETE ON decl_structural_sig BEGIN
+  DELETE FROM decl_index_coverage WHERE decl_id=OLD.decl_id; END;
+CREATE TRIGGER IF NOT EXISTS decl_cov_sig_upd AFTER UPDATE ON decl_structural_sig BEGIN
+  DELETE FROM decl_index_coverage WHERE decl_id IN (OLD.decl_id, NEW.decl_id); END;
+CREATE TRIGGER IF NOT EXISTS decl_cov_decl_upd AFTER UPDATE OF record_json, type_root, id ON declaration BEGIN
+  DELETE FROM decl_index_coverage WHERE decl_id IN (OLD.id, NEW.id); END;
+CREATE TRIGGER IF NOT EXISTS decl_cov_decl_del BEFORE DELETE ON declaration BEGIN
+  DELETE FROM decl_index_coverage WHERE decl_id=OLD.id; END;
 "#;
+
+/// Marks one declaration as index-covered: only when its structural
+/// signature row exists. Callers invoke it only after reconciling `decl_dep`
+/// against the dependency set recorded in `record_json` (ingest, backfill).
+/// Any later change to the sig, the dep rows, or the record clears the mark
+/// through the `decl_cov_*` triggers, in the same transaction.
+pub(crate) const MARK_COVERED_SQL: &str =
+    "INSERT OR IGNORE INTO decl_index_coverage(decl_id) SELECT ?1 WHERE EXISTS(SELECT 1 FROM decl_structural_sig WHERE decl_id=?1)";
 
 pub const CONDITIONS_SCHEMA_SQL: &str = r#"
 CREATE TABLE IF NOT EXISTS worker_condition(
@@ -168,12 +193,86 @@ pub struct ConditionQueryHit {
     pub name: String,
 }
 
+/// Bounds of the `affected` reverse-dependency closure.
+/// Transport certificates generated per `index-conditions` run; pairs past
+/// the cap are recorded with `status: budget`, never as unsupported.
+pub(crate) const TRANSPORT_CERT_CAP: usize = 12;
+
+pub(crate) const AFFECTED_MAX_DEPTH: usize = 256;
+pub(crate) const AFFECTED_MAX_NODES: usize = 100_000;
+
 pub(crate) enum RefusalOrError {
     Refused(RefusalReason),
     Err(EngineError),
 }
 
-const KEY_CACHE_LIMIT: usize = 32_768;
+/// Capacity of the cross-declaration `node_key -> expr_node.id` cache.
+pub(crate) const KEY_CACHE_LIMIT: usize = 131_072;
+
+/// Bounded least-recently-used map (ALEPHIR_REFACTOR_003). Replaces the
+/// former `HashMap` that was cleared wholesale at 32,768 entries, which
+/// discarded every hot key at once. Eviction removes exactly the least
+/// recently used entry; lookups and inserts are O(log n). A cache miss only
+/// costs a SQL lookup, never correctness: every stored row was checked
+/// against its full structure when first inserted.
+pub(crate) struct BoundedLru<K: Ord + Clone + std::hash::Hash, V: Copy> {
+    capacity: usize,
+    tick: u64,
+    map: HashMap<K, (V, u64)>,
+    order: BTreeMap<u64, K>,
+}
+
+impl<K: Ord + Clone + std::hash::Hash, V: Copy> BoundedLru<K, V> {
+    pub(crate) fn new(capacity: usize) -> Self {
+        Self {
+            capacity: capacity.max(1),
+            tick: 0,
+            map: HashMap::new(),
+            order: BTreeMap::new(),
+        }
+    }
+
+    #[allow(dead_code)]
+    pub(crate) fn len(&self) -> usize {
+        self.map.len()
+    }
+
+    pub(crate) fn get<Q>(&mut self, key: &Q) -> Option<V>
+    where
+        K: std::borrow::Borrow<Q>,
+        Q: std::hash::Hash + Eq + ?Sized,
+    {
+        self.tick += 1;
+        let tick = self.tick;
+        let entry = self.map.get_mut(key)?;
+        let old = entry.1;
+        entry.1 = tick;
+        let value = entry.0;
+        if let Some(k) = self.order.remove(&old) {
+            self.order.insert(tick, k);
+        }
+        Some(value)
+    }
+
+    pub(crate) fn insert(&mut self, key: K, value: V) {
+        self.tick += 1;
+        let tick = self.tick;
+        if let Some(entry) = self.map.get_mut(&key) {
+            let old = entry.1;
+            *entry = (value, tick);
+            self.order.remove(&old);
+            self.order.insert(tick, key);
+            return;
+        }
+        if self.map.len() >= self.capacity {
+            if let Some((_, oldest)) = self.order.pop_first() {
+                self.map.remove(&oldest);
+            }
+        }
+        self.order.insert(tick, key.clone());
+        self.map.insert(key, (value, tick));
+    }
+}
 
 pub(crate) const DEP_NODE_COLUMNS: &str =
     "d.id,d.module,d.name,COALESCE(m.package,''),COALESCE(m.checked_toolchain,''),COALESCE(m.import_closure_digest,'')";
@@ -192,6 +291,14 @@ impl CorpusStore {
     pub(crate) fn open(path: &Path) -> Result<Self, EngineError> {
         Ok(Self {
             db: SqliteDb::open(path)?,
+        })
+    }
+
+    /// Read-only connection for query commands (`query`, `inspect`,
+    /// `analyze-families`, `deps`, condition queries): never creates the file.
+    pub(crate) fn open_readonly(path: &Path) -> Result<Self, EngineError> {
+        Ok(Self {
+            db: SqliteDb::open_readonly(path)?,
         })
     }
 
@@ -291,7 +398,76 @@ impl CorpusStore {
         Ok(())
     }
 
+    /// Index coverage from the transactional `decl_index_coverage` flags
+    /// (ALEPHIR_REFACTOR_003): two indexed counts and one anti-join, no
+    /// `record_json` parse and no per-declaration dependency query.
+    /// Equivalent to [`Self::audit_index_coverage_full`] on every database
+    /// written by this engine (flags are set only after the full comparison
+    /// and cleared by triggers on any later change); the full audit is kept
+    /// as corroboration and is run by the tests on every fixture.
     pub(crate) fn check_index_coverage(&self) -> Result<(usize, usize, usize), RefusalOrError> {
+        let table_count = {
+            let mut st = self
+                .db
+                .prepare(
+                    "SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name IN ('decl_structural_sig','decl_dep')",
+                )
+                .map_err(RefusalOrError::Err)?;
+            if st.step().map_err(RefusalOrError::Err)? {
+                st.col_i64(0).max(0) as usize
+            } else {
+                0
+            }
+        };
+        if table_count < 2 {
+            return Err(RefusalOrError::Refused(RefusalReason {
+                code: "incomplete-index-coverage".to_owned(),
+                detail: "historical schema-v4 database is missing decl_structural_sig and/or decl_dep tables; run `aleph-ir backfill` first".to_owned(),
+            }));
+        }
+        let has_flags = self
+            .scalar_count(
+                "SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name='decl_index_coverage'",
+            )
+            .map_err(RefusalOrError::Err)?
+            > 0;
+        if !has_flags {
+            return Err(RefusalOrError::Refused(RefusalReason {
+                code: "incomplete-index-coverage".to_owned(),
+                detail: "database has no decl_index_coverage flags (written before ALEPHIR_REFACTOR_003); run `aleph-ir backfill` first".to_owned(),
+            }));
+        }
+        let total_active = self
+            .scalar_count("SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL")
+            .map_err(RefusalOrError::Err)?;
+        let indexed_sig = self
+            .scalar_count(
+                "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL",
+            )
+            .map_err(RefusalOrError::Err)?;
+        let missing_sig = total_active.saturating_sub(indexed_sig);
+        let unflagged = self
+            .scalar_count(
+                "SELECT COUNT(*) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND NOT EXISTS (SELECT 1 FROM decl_index_coverage c WHERE c.decl_id=d.id)",
+            )
+            .map_err(RefusalOrError::Err)?;
+        if missing_sig > 0 || unflagged > 0 {
+            return Err(RefusalOrError::Refused(RefusalReason {
+                code: "incomplete-index-coverage".to_owned(),
+                detail: format!(
+                    "{missing_sig} missing signatures and {unflagged} missing or mismatched dependency sets across {total_active} active declarations; run `aleph-ir backfill` first"
+                ),
+            }));
+        }
+        Ok((total_active, indexed_sig, missing_sig))
+    }
+
+    /// Full audit (the pre-ALEPHIR_REFACTOR_003 check): parses every active
+    /// `record_json` and compares its dependency set with `decl_dep`. O(N)
+    /// JSON parses plus N dependency queries; kept as the corroborating
+    /// check for the flag-based [`Self::check_index_coverage`].
+    #[allow(dead_code)]
+    pub(crate) fn audit_index_coverage_full(&self) -> Result<(usize, usize, usize), RefusalOrError> {
         let table_count = {
             let mut st = self
                 .db
@@ -421,8 +597,7 @@ impl CorpusStore {
     }
 
     pub(crate) fn resolve_expr(&self, root_id: i64) -> Result<Value, EngineError> {
-        let mut stack = BTreeSet::new();
-        resolve_expr_inner(&self.db, root_id, &mut stack)
+        resolve_expr_iterative(&self.db, root_id)
     }
 
     pub(crate) fn query_declarations(
@@ -811,8 +986,9 @@ impl CorpusStore {
         F: FnMut(&Value) -> Result<StructuralSig, EngineError>,
     {
         let mut scan = self.db.prepare(
-            "SELECT d.id,s.decl_id IS NULL FROM declaration d LEFT JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.id>? ORDER BY d.id LIMIT 128",
+            "SELECT d.id,s.decl_id IS NULL FROM declaration d LEFT JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.id>? AND NOT EXISTS (SELECT 1 FROM decl_index_coverage c WHERE c.decl_id=d.id) ORDER BY d.id LIMIT 512",
         )?;
+        let mut mark_covered = self.db.prepare(MARK_COVERED_SQL)?;
         let mut indexed_deps = prepare_indexed_deps(&self.db)?;
         let mut ins_sig = self.db.prepare(
             "INSERT OR IGNORE INTO decl_structural_sig(decl_id,conclusion_head,pi_depth,coercion_depth,stripped_type_key,coercion_stripped_key,basis_hint) VALUES(?,?,?,?,?,?,?)",
@@ -846,7 +1022,7 @@ impl CorpusStore {
                 if !record.step()? {
                     continue;
                 }
-                let Ok(row) = parse_json_bounded(&record.col_text(0), 2048) else {
+                let Ok(row) = parse_json_bounded(&record.col_text(0), MAX_JSON_DEPTH) else {
                     continue;
                 };
                 let expected = record_dep_pairs(&row);
@@ -876,6 +1052,9 @@ impl CorpusStore {
                         &actual,
                         &deps,
                     )?;
+                    mark_covered.reset()?;
+                    mark_covered.bind_i64(1, decl_id)?;
+                    let _ = mark_covered.step()?;
                 }
             }
             tx.commit()?;
@@ -937,21 +1116,21 @@ impl CorpusStore {
             "INSERT OR REPLACE INTO worker_normal(decl_id, bucket, normal, mapping, residual) VALUES(?,?,?,?,?)",
         )?;
         let mut sel_match = self.db.prepare(
-            "SELECT d.id, d.record_json FROM worker_normal n JOIN declaration d ON d.id=n.decl_id WHERE n.bucket=? AND n.normal=? AND d.id!=? AND d.id<? AND d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC LIMIT 1",
+            "SELECT d.id, d.record_json, COALESCE(d.universe_count,0) FROM worker_normal n JOIN declaration d ON d.id=n.decl_id WHERE n.bucket=? AND n.normal=? AND d.id!=? AND d.id<? AND d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC LIMIT 1",
         )?;
         let mut ins_pair = self.db.prepare(
             "INSERT OR REPLACE INTO worker_pair(lhs, rhs, kind, evidence) VALUES(?,?,?,?)",
         )?;
 
         let mut skeletons: HashMap<(i64, String), (i64, Value)> = HashMap::new();
-        let mut transport_pairs: Vec<(i64, i64, Value, Value)> = Vec::new();
+        let mut transport_pairs: Vec<(i64, i64, Value, Value, i64, i64)> = Vec::new();
         let mut declarations_indexed = 0usize;
         let mut conditions_inserted = 0usize;
         let mut normals_inserted = 0usize;
         let mut lgg_pairs_inserted = 0usize;
 
         for (decl_id, kind, uc, skel_key, rec_json) in rows {
-            let Ok(rec) = parse_json_bounded(&rec_json, 2048) else {
+            let Ok(rec) = parse_json_bounded(&rec_json, MAX_JSON_DEPTH) else {
                 continue;
             };
             let Some(type_tree) = rec.get("type_tree").cloned() else {
@@ -1005,9 +1184,10 @@ impl CorpusStore {
                     if sel_match.step()? {
                         let other_id = sel_match.col_i64(0);
                         let other_rec_json = sel_match.col_text(1);
-                        if let Ok(other_rec) = parse_json_bounded(&other_rec_json, 2048) {
+                        let other_uc = sel_match.col_i64(2);
+                        if let Ok(other_rec) = parse_json_bounded(&other_rec_json, MAX_JSON_DEPTH) {
                             if let Some(other_tree) = other_rec.get("type_tree").cloned() {
-                                transport_pairs.push((other_id, decl_id, other_tree, type_tree.clone()));
+                                transport_pairs.push((other_id, decl_id, other_tree, type_tree.clone(), other_uc, uc));
                             }
                         }
                     }
@@ -1056,9 +1236,18 @@ impl CorpusStore {
         }
 
         let mut transport_pairs_inserted = 0usize;
-        for (n, (lhs, rhs, left, right)) in transport_pairs.into_iter().enumerate() {
-            let evidence = if n < 12 {
-                match transport_certificate(&left, &right) {
+        for (n, (lhs, rhs, left, right, lhs_uc, rhs_uc)) in transport_pairs.into_iter().enumerate() {
+            let evidence = if lhs_uc != rhs_uc {
+                json!({
+                    "status": "unsupported",
+                    "reason": format!("universe parameter counts differ: {lhs_uc} vs {rhs_uc}"),
+                })
+            } else if n < TRANSPORT_CERT_CAP {
+                match transport_certificate_with_universes(
+                    &left,
+                    &right,
+                    usize::try_from(lhs_uc.max(0)).unwrap_or(0),
+                ) {
                     Ok(cert) => json!({
                         "status": "SUPPORTED",
                         "canonical_key": cert.canonical_key,
@@ -1164,18 +1353,58 @@ impl CorpusStore {
                         "decl_dep table missing; run `aleph-ir backfill` first",
                     )));
                 }
-                let mut st = self.db.prepare(&format!(
-                    "WITH RECURSIVE callers(name) AS (SELECT ? UNION \
-                     SELECT d.name FROM declaration d JOIN decl_dep e ON e.decl_id=d.id \
-                     JOIN callers c ON c.name=e.target_name WHERE {active_d}) \
-                     SELECT d.module, d.name FROM declaration d WHERE {active_d} AND d.name IN callers ORDER BY 1,2"
+                // Bounded breadth-first reverse-dependency closure
+                // (ALEPHIR_REFACTOR_003): replaces an unbounded recursive
+                // CTE. Exceeding a bound refuses; a partial closure is never
+                // returned as if it were complete.
+                let mut callers_of = self.db.prepare(&format!(
+                    "SELECT DISTINCT d.name FROM decl_dep e JOIN declaration d ON d.id=e.decl_id \
+                     WHERE e.target_name=? AND {active_d}"
                 ))?;
-                st.bind_text(1, name)?;
-                while st.step()? {
-                    out.push(ConditionQueryHit {
-                        module: st.col_text(0),
-                        name: st.col_text(1),
-                    });
+                let mut visited: BTreeSet<String> = BTreeSet::new();
+                visited.insert(name.to_owned());
+                let mut frontier: Vec<String> = vec![name.to_owned()];
+                let mut depth = 0usize;
+                while !frontier.is_empty() {
+                    if depth >= AFFECTED_MAX_DEPTH {
+                        return Ok(Err(RefusalReason::generalization_refused(
+                            "affected-query-budget",
+                            format!("reverse-dependency closure of {name:?} is deeper than {AFFECTED_MAX_DEPTH} levels"),
+                        )));
+                    }
+                    let mut next = Vec::new();
+                    for target in &frontier {
+                        callers_of.reset()?;
+                        callers_of.bind_text(1, target)?;
+                        while callers_of.step()? {
+                            let caller = callers_of.col_text(0);
+                            if visited.insert(caller.clone()) {
+                                if visited.len() > AFFECTED_MAX_NODES {
+                                    return Ok(Err(RefusalReason::generalization_refused(
+                                        "affected-query-budget",
+                                        format!("reverse-dependency closure of {name:?} exceeds {AFFECTED_MAX_NODES} names"),
+                                    )));
+                                }
+                                next.push(caller);
+                            }
+                        }
+                    }
+                    frontier = next;
+                    depth += 1;
+                }
+                let mut by_name = self.db.prepare(&format!(
+                    "SELECT d.module, d.name FROM declaration d WHERE d.name=? AND {active_d}"
+                ))?;
+                let mut rows: BTreeSet<(String, String)> = BTreeSet::new();
+                for n in &visited {
+                    by_name.reset()?;
+                    by_name.bind_text(1, n)?;
+                    while by_name.step()? {
+                        rows.insert((by_name.col_text(0), by_name.col_text(1)));
+                    }
+                }
+                for (module, name) in rows {
+                    out.push(ConditionQueryHit { module, name });
                 }
             }
             "skeleton" => {
@@ -1364,7 +1593,7 @@ impl<'a> DepCursor<'a> {
 
 pub(crate) struct PersistCaches<'a> {
     pub local_row_cache: &'a mut HashMap<usize, i64>,
-    pub key_row_cache: &'a mut HashMap<String, i64>,
+    pub key_row_cache: &'a mut BoundedLru<String, i64>,
     pub nodes_inserted: &'a mut usize,
 }
 
@@ -1379,6 +1608,7 @@ pub(crate) struct IngestStmts<'a> {
     pub del_dep: Stmt<'a>,
     pub repair_record: Stmt<'a>,
     pub ins_export: Stmt<'a>,
+    pub mark_covered: Stmt<'a>,
 }
 
 impl<'a> IngestStmts<'a> {
@@ -1408,6 +1638,7 @@ impl<'a> IngestStmts<'a> {
             ins_export: db.prepare(
                 "INSERT OR IGNORE INTO corpus_declaration_export(decl_id,policy_sha256) VALUES(?,?)",
             )?,
+            mark_covered: db.prepare(MARK_COVERED_SQL)?,
         })
     }
 }
@@ -1446,7 +1677,7 @@ pub(crate) fn persist_interned_subtree(
         let key = interner.node_key(nid).ok_or_else(|| {
             RefusalOrError::Err(EngineError::new("missing-node", format!("key missing for {nid}")))
         })?;
-        if let Some(&cached_id) = caches.key_row_cache.get(key) {
+        if let Some(cached_id) = caches.key_row_cache.get(key) {
             caches.local_row_cache.insert(nid, cached_id);
             continue;
         }
@@ -1514,9 +1745,6 @@ pub(crate) fn persist_interned_subtree(
             let _ = sel_stmt.reset();
             existing_id
         };
-        if caches.key_row_cache.len() >= KEY_CACHE_LIMIT {
-            caches.key_row_cache.clear();
-        }
         caches.key_row_cache.insert(key.to_owned(), row_id);
         caches.local_row_cache.insert(nid, row_id);
     }
@@ -1528,46 +1756,35 @@ pub(crate) fn persist_interned_subtree(
     })
 }
 
-fn resolve_expr_inner(
-    db: &SqliteDb,
-    nid: i64,
-    stack: &mut BTreeSet<i64>,
-) -> Result<Value, EngineError> {
-    if !stack.insert(nid) {
+struct StoredExprRow {
+    node_key: String,
+    tag: String,
+    scalars: Vec<String>,
+    child_ids: Vec<i64>,
+    child_keys: Vec<String>,
+    child_pos: Vec<usize>,
+}
+
+fn load_expr_row(sel: &mut Stmt<'_>, nid: i64) -> Result<StoredExprRow, EngineError> {
+    sel.reset()?;
+    sel.bind_i64(1, nid)?;
+    if !sel.step()? {
         return Err(EngineError::new(
-            "dag-cycle",
-            format!("cycle at expr_node id {nid}"),
+            "missing-node",
+            format!("expr_node id {nid} missing"),
         ));
     }
-    let (node_key, tag, scalars_json, child_ids_json, child_keys_json, child_pos_json) = {
-        let mut sel = db.prepare(
-            "SELECT node_key,tag,scalars_json,child_ids_json,child_keys_json,child_pos_json FROM expr_node WHERE id=?",
-        )?;
-        sel.bind_i64(1, nid)?;
-        if !sel.step()? {
-            return Err(EngineError::new(
-                "missing-node",
-                format!("expr_node id {nid} missing"),
-            ));
-        }
-        (
-            sel.col_text(0),
-            sel.col_text(1),
-            sel.col_text(2),
-            sel.col_text(3),
-            sel.col_text(4),
-            sel.col_text(5),
-        )
-    };
-    let scalars: Vec<String> = serde_json::from_str(&scalars_json)
+    let node_key = sel.col_text(0);
+    let tag = sel.col_text(1);
+    let scalars: Vec<String> = serde_json::from_str(&sel.col_text(2))
         .map_err(|e| EngineError::new("corrupt-dag", format!("scalars_json at {nid}: {e}")))?;
-    let child_ids: Vec<i64> = serde_json::from_str(&child_ids_json)
+    let child_ids: Vec<i64> = serde_json::from_str(&sel.col_text(3))
         .map_err(|e| EngineError::new("corrupt-dag", format!("child_ids_json at {nid}: {e}")))?;
-    let child_keys: Vec<String> = serde_json::from_str(&child_keys_json)
+    let child_keys: Vec<String> = serde_json::from_str(&sel.col_text(4))
         .map_err(|e| EngineError::new("corrupt-dag", format!("child_keys_json at {nid}: {e}")))?;
-    let child_pos: Vec<usize> = serde_json::from_str(&child_pos_json)
+    let child_pos: Vec<usize> = serde_json::from_str(&sel.col_text(5))
         .map_err(|e| EngineError::new("corrupt-dag", format!("child_pos_json at {nid}: {e}")))?;
-
+    sel.reset()?;
     if child_ids.len() != child_keys.len() || child_ids.len() != child_pos.len() {
         return Err(EngineError::new(
             "corrupt-dag",
@@ -1581,47 +1798,105 @@ fn resolve_expr_inner(
             format!("expr_node {nid} stored key {node_key} != recomputed {recomputed}"),
         ));
     }
-    let total_len = 1 + scalars.len() + child_ids.len();
-    let mut out = Vec::with_capacity(total_len);
-    out.push(Value::String(tag));
-    let mut si = scalars.iter();
-    let mut ci = child_ids.iter().zip(child_keys.iter());
-    for i in 1..total_len {
-        if child_pos.contains(&i) {
-            let (&cid, expected_ck) = ci.next().ok_or_else(|| {
-                EngineError::new("corrupt-dag", format!("missing child slot at {nid}"))
-            })?;
-            let mut ck_sel = db.prepare("SELECT node_key FROM expr_node WHERE id=?")?;
-            ck_sel.bind_i64(1, cid)?;
-            if !ck_sel.step()? {
-                return Err(EngineError::new(
-                    "missing-node",
-                    format!("child expr_node {cid} missing"),
-                ));
-            }
-            let actual_ck = ck_sel.col_text(0);
-            if &actual_ck != expected_ck {
-                return Err(EngineError::new(
-                    "node-key-collision",
-                    format!("child {cid} key {actual_ck} != parent expected {expected_ck}"),
-                ));
-            }
-            out.push(resolve_expr_inner(db, cid, stack)?);
-        } else {
-            let raw = si.next().ok_or_else(|| {
-                EngineError::new("corrupt-dag", format!("missing scalar slot at {nid}"))
-            })?;
-            let val: Value = serde_json::from_str(raw)
-                .map_err(|e| EngineError::new("corrupt-dag", format!("scalar JSON at {nid}: {e}")))?;
-            out.push(val);
+    Ok(StoredExprRow {
+        node_key,
+        tag,
+        scalars,
+        child_ids,
+        child_keys,
+        child_pos,
+    })
+}
+
+/// Rebuild the exact exported tree rooted at `expr_node.id = root`
+/// (ALEPHIR_REFACTOR_003): explicit post-order stack (constant native stack
+/// in the depth), one prepared statement reused for every node, each node
+/// loaded and key-checked once (memoized by id), cycles refused. Every
+/// parent-to-child edge is still checked: the child's stored key must equal
+/// the key the parent recorded, and each node's key is recomputed from its
+/// content.
+fn resolve_expr_iterative(db: &SqliteDb, root: i64) -> Result<Value, EngineError> {
+    let mut sel = db.prepare(
+        "SELECT node_key,tag,scalars_json,child_ids_json,child_keys_json,child_pos_json FROM expr_node WHERE id=?",
+    )?;
+    let mut rows: HashMap<i64, StoredExprRow> = HashMap::new();
+    let mut built: HashMap<i64, (String, Value)> = HashMap::new();
+    let mut on_path: BTreeSet<i64> = BTreeSet::new();
+    let mut stack: Vec<(i64, bool)> = vec![(root, false)];
+    while let Some((nid, ready)) = stack.pop() {
+        if built.contains_key(&nid) {
+            continue;
         }
+        if !ready {
+            if !on_path.insert(nid) {
+                return Err(EngineError::new(
+                    "dag-cycle",
+                    format!("cycle at expr_node id {nid}"),
+                ));
+            }
+            if !rows.contains_key(&nid) {
+                let row = load_expr_row(&mut sel, nid)?;
+                rows.insert(nid, row);
+            }
+            stack.push((nid, true));
+            let row = &rows[&nid];
+            for &cid in row.child_ids.iter().rev() {
+                if on_path.contains(&cid) {
+                    return Err(EngineError::new(
+                        "dag-cycle",
+                        format!("cycle at expr_node id {cid}"),
+                    ));
+                }
+                if !built.contains_key(&cid) {
+                    stack.push((cid, false));
+                }
+            }
+            continue;
+        }
+        let row = rows
+            .remove(&nid)
+            .ok_or_else(|| EngineError::new("corrupt-dag", format!("row {nid} not loaded")))?;
+        let total_len = 1 + row.scalars.len() + row.child_ids.len();
+        let mut out = Vec::with_capacity(total_len);
+        out.push(Value::String(row.tag.clone()));
+        let mut si = row.scalars.iter();
+        let mut ci = row.child_ids.iter().zip(row.child_keys.iter());
+        for i in 1..total_len {
+            if row.child_pos.contains(&i) {
+                let (&cid, expected_ck) = ci.next().ok_or_else(|| {
+                    EngineError::new("corrupt-dag", format!("missing child slot at {nid}"))
+                })?;
+                let (actual_ck, child) = built.get(&cid).ok_or_else(|| {
+                    EngineError::new("corrupt-dag", format!("child {cid} not rebuilt before {nid}"))
+                })?;
+                if actual_ck != expected_ck {
+                    return Err(EngineError::new(
+                        "node-key-collision",
+                        format!("child {cid} key {actual_ck} != parent expected {expected_ck}"),
+                    ));
+                }
+                out.push(child.clone());
+            } else {
+                let raw = si.next().ok_or_else(|| {
+                    EngineError::new("corrupt-dag", format!("missing scalar slot at {nid}"))
+                })?;
+                let val: Value = serde_json::from_str(raw).map_err(|e| {
+                    EngineError::new("corrupt-dag", format!("scalar JSON at {nid}: {e}"))
+                })?;
+                out.push(val);
+            }
+        }
+        on_path.remove(&nid);
+        built.insert(nid, (row.node_key, Value::Array(out)));
     }
-    stack.remove(&nid);
-    Ok(Value::Array(out))
+    built
+        .remove(&root)
+        .map(|(_, v)| v)
+        .ok_or_else(|| EngineError::new("missing-node", format!("expr_node id {root} missing")))
 }
 
 pub(crate) fn recorded_dep_pairs(rec_json: &str) -> Option<DependencyPairs> {
-    record_dep_pairs(&parse_json_bounded(rec_json, 2048).ok()?)
+    record_dep_pairs(&parse_json_bounded(rec_json, MAX_JSON_DEPTH).ok()?)
 }
 
 pub(crate) fn prepare_indexed_deps(db: &SqliteDb) -> Result<Stmt<'_>, EngineError> {
@@ -1773,4 +2048,216 @@ fn collect_clusters(
         });
     }
     Ok(out)
+}
+
+#[cfg(test)]
+mod phase03_tests {
+    //! ALEPHIR_REFACTOR_003 store regressions that need crate-internal access.
+    use super::*;
+    use crate::application::corpus_ops::{backfill_deps_and_sigs, ingest_jsonl};
+    use crate::domain::expr::Budget;
+    use crate::domain::ir_keys::IngestConfig;
+    use crate::outcome::MathematicalOutcome;
+    use std::io::Cursor;
+
+    fn tmp(tag: &str) -> std::path::PathBuf {
+        let dir = std::env::temp_dir().join(format!("aleph_ir_p3_{tag}_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        dir
+    }
+
+    fn ingest(db: &Path, text: &str) {
+        let out = ingest_jsonl(
+            Cursor::new(text.to_owned()),
+            &IngestConfig {
+                db_path: db.to_path_buf(),
+                compiler_identity: "4.35.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "pkg".to_owned(),
+                source_sha256: "s1".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("ingest ok");
+        assert!(matches!(out, MathematicalOutcome::Accepted(_)), "{out:?}");
+    }
+
+    fn verdicts(store: &CorpusStore) -> (bool, bool) {
+        let flag = match store.check_index_coverage() {
+            Ok(_) => true,
+            Err(RefusalOrError::Refused(_)) => false,
+            Err(RefusalOrError::Err(e)) => panic!("{e:?}"),
+        };
+        let full = match store.audit_index_coverage_full() {
+            Ok(_) => true,
+            Err(RefusalOrError::Refused(_)) => false,
+            Err(RefusalOrError::Err(e)) => panic!("{e:?}"),
+        };
+        (flag, full)
+    }
+
+    const CORPUS: &str = concat!(
+        r#"{"module":"M","name":"M.a","kind":"theorem","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["Dep.A","Dep.B"],"deps_body":[]}"#,
+        "\n",
+        r#"{"module":"M","name":"M.b","kind":"theorem","type_tree":["c",[null,"Bool"],[]],"body_tree":null,"deps_type":["M.a"],"deps_body":["Dep.C"]}"#,
+        "\n",
+        r#"{"module":"M","name":"M.c","kind":"def","type_tree":["c",[null,"Int"],[]],"body_tree":null,"deps_type":[],"deps_body":[]}"#,
+        "\n"
+    );
+
+    /// (a) The flag check and the full `record_json` audit agree through
+    /// ingest, every kind of tampering the triggers watch, and backfill.
+    #[test]
+    fn coverage_flags_agree_with_full_audit() {
+        let dir = tmp("cov");
+        let db = dir.join("c.sqlite");
+        ingest(&db, CORPUS);
+        let store = CorpusStore::open(&db).unwrap();
+        assert_eq!(verdicts(&store), (true, true));
+        let tampers = [
+            "DELETE FROM decl_dep WHERE target_name='Dep.B';",
+            "INSERT INTO decl_dep(decl_id,target_name,slot) SELECT id,'Extra','type' FROM declaration WHERE name='M.c';",
+            "UPDATE decl_dep SET target_name='Other' WHERE target_name='Dep.C';",
+            "DELETE FROM decl_structural_sig WHERE decl_id=(SELECT id FROM declaration WHERE name='M.b');",
+            "UPDATE declaration SET record_json='{\"module\":\"M\",\"name\":\"M.a\",\"type_tree\":[\"c\",[null,\"Nat\"],[]],\"deps_type\":[\"Dep.A\"],\"deps_body\":[]}' WHERE name='M.a';",
+        ];
+        for sql in tampers {
+            store.exec(sql).unwrap();
+            assert_eq!(verdicts(&store), (false, false), "after {sql}");
+            drop(store.db().prepare("SELECT 1").unwrap());
+            match backfill_deps_and_sigs(&db).unwrap() {
+                MathematicalOutcome::Accepted(r) => assert!(r.index_coverage_complete, "{sql}: {r:?}"),
+                other => panic!("{other:?}"),
+            }
+            assert_eq!(verdicts(&store), (true, true), "after backfill of {sql}");
+        }
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// (a) A database written before the flags existed is refused by the
+    /// flag check (fail closed) until `backfill`, which sets the flags.
+    #[test]
+    fn database_without_flags_is_refused_until_backfill() {
+        let dir = tmp("noflags");
+        let db = dir.join("n.sqlite");
+        ingest(&db, CORPUS);
+        let store = CorpusStore::open(&db).unwrap();
+        store
+            .exec("DROP TRIGGER decl_cov_dep_ins; DROP TRIGGER decl_cov_dep_del; DROP TRIGGER decl_cov_dep_upd; DROP TRIGGER decl_cov_sig_del; DROP TRIGGER decl_cov_sig_upd; DROP TRIGGER decl_cov_decl_upd; DROP TRIGGER decl_cov_decl_del; DROP TABLE decl_index_coverage;")
+            .unwrap();
+        assert_eq!(verdicts(&store), (false, true));
+        match backfill_deps_and_sigs(&db).unwrap() {
+            MathematicalOutcome::Accepted(r) => {
+                assert!(r.index_coverage_complete);
+                assert_eq!(r.declarations_scanned, 0, "nothing needed repair, only flags");
+            }
+            other => panic!("{other:?}"),
+        }
+        assert_eq!(verdicts(&store), (true, true));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// (a) The coverage check reads no `record_json`: 50k rows whose
+    /// records are not JSON pass the flag check, while the full audit
+    /// (which parses every record) refuses them.
+    #[test]
+    fn coverage_check_does_not_parse_record_json() {
+        let dir = tmp("noparse");
+        let db = dir.join("p.sqlite");
+        let store = CorpusStore::open(&db).unwrap();
+        assert!(store.init_schema().is_ok());
+        store
+            .exec(
+                "WITH RECURSIVE n(i) AS (SELECT 1 UNION ALL SELECT i+1 FROM n WHERE i<50000) \
+                 INSERT INTO declaration(id,module,name,kind,record_json,stale) SELECT i,'M','M.x'||i,'theorem','not json',0 FROM n; \
+                 INSERT INTO decl_structural_sig(decl_id,stripped_type_key,coercion_stripped_key) SELECT id,'k','k' FROM declaration; \
+                 INSERT INTO decl_index_coverage(decl_id) SELECT id FROM declaration;",
+            )
+            .unwrap();
+        let t0 = std::time::Instant::now();
+        let flag = store.check_index_coverage();
+        let ms = t0.elapsed().as_millis();
+        assert!(matches!(flag, Ok((50_000, 50_000, 0))));
+        assert!(matches!(
+            store.audit_index_coverage_full(),
+            Err(RefusalOrError::Refused(_))
+        ));
+        eprintln!("p3 coverage_check_does_not_parse_record_json: check_ms={ms}");
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// (h) A read-only connection refuses writes; the writable one runs
+    /// WAL with `synchronous=NORMAL` (1).
+    #[test]
+    fn readonly_refuses_writes_and_writer_uses_synchronous_normal() {
+        let dir = tmp("ro");
+        let db = dir.join("r.sqlite");
+        ingest(&db, CORPUS);
+        let rw = CorpusStore::open(&db).unwrap();
+        assert_eq!(rw.scalar_count("PRAGMA synchronous").unwrap(), 1);
+        let ro = CorpusStore::open_readonly(&db).unwrap();
+        assert_eq!(ro.scalar_count("SELECT COUNT(*) FROM declaration").unwrap(), 3);
+        let err = ro.db().exec("DELETE FROM declaration;").unwrap_err();
+        assert!(err.detail.contains("readonly"), "{err:?}");
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    /// (c) The key cache evicts the least recently used entry, not all.
+    #[test]
+    fn bounded_lru_evicts_least_recent_only() {
+        let mut lru: BoundedLru<String, i64> = BoundedLru::new(3);
+        for (k, v) in [("a", 1), ("b", 2), ("c", 3)] {
+            lru.insert(k.to_owned(), v);
+        }
+        assert_eq!(lru.get("a"), Some(1));
+        lru.insert("d".to_owned(), 4);
+        assert_eq!(lru.len(), 3);
+        assert_eq!(lru.get("b"), None, "b was least recently used");
+        assert_eq!(lru.get("a"), Some(1));
+        assert_eq!(lru.get("c"), Some(3));
+        assert_eq!(lru.get("d"), Some(4));
+    }
+
+    /// (g) The transport certificate's canonical key must be the key the
+    /// condition index stored (computed with the real universe count); the
+    /// former code recomputed it with universes = 0.
+    #[test]
+    fn transport_certificate_key_matches_indexed_key_for_polymorphic_theorems() {
+        let dir = tmp("univ");
+        let db = dir.join("u.sqlite");
+        let c = |n: &str| json!(["c", [null, n], []]);
+        let eq0 = json!(["c", [null, "Eq"], [["0"]]]);
+        let left = json!(["pi", 0, c("Nat"), ["pi", 0, c("Bool"),
+            ["@", ["@", ["@", eq0, c("Bool")], ["v", 0]], ["v", 0]]]]);
+        let right = json!(["pi", 0, c("Bool"), ["pi", 0, c("Nat"),
+            ["@", ["@", ["@", eq0, c("Bool")], ["v", 1]], ["v", 1]]]]);
+        let text = format!(
+            "{}\n{}\n",
+            json!({"module":"M","name":"M.l","kind":"theorem","level_params":["u"],"type_tree":left,"body_tree":null,"deps_type":[],"deps_body":[]}),
+            json!({"module":"M","name":"M.r","kind":"theorem","level_params":["u"],"type_tree":right,"body_tree":null,"deps_type":[],"deps_body":[]})
+        );
+        ingest(&db, &text);
+        let store = CorpusStore::open(&db).unwrap();
+        let report = store.index_conditions(&db).unwrap();
+        assert_eq!(report.transport_pairs_inserted, 1);
+        let mut st = store
+            .db()
+            .prepare(
+                "SELECT p.evidence, n.normal FROM worker_pair p JOIN worker_normal n ON n.decl_id=p.rhs WHERE p.kind='transport'",
+            )
+            .unwrap();
+        assert!(st.step().unwrap());
+        let evidence: Value = serde_json::from_str(&st.col_text(0)).unwrap();
+        let indexed_key = st.col_text(1);
+        assert_eq!(evidence["status"], "SUPPORTED", "{evidence}");
+        assert_eq!(evidence["canonical_key"].as_str(), Some(indexed_key.as_str()));
+        assert!(indexed_key.contains("\"pi-unit/v1\",1,"), "{indexed_key}");
+        drop(st);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
 }

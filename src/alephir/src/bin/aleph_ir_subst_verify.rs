@@ -13,6 +13,7 @@
 //! Usage: aleph-ir-subst-verify --archive A.json --reference R.jsonl
 //! Prints one JSON report object on stdout; exit 0 iff `ok`.
 
+use aleph_ir::infrastructure::jsonl::{parse_json_bounded, MAX_JSON_DEPTH};
 use aleph_ir::outcome::EngineError;
 use serde_json::{Map, Value};
 use std::collections::BTreeMap;
@@ -266,7 +267,7 @@ fn run() -> (Value, bool) {
         Ok(text) => text,
         Err(_) => return fail("archive-unreadable"),
     };
-    let archive: Value = match serde_json::from_str(&archive_text) {
+    let archive: Value = match parse_json_bounded(&archive_text, MAX_JSON_DEPTH) {
         Ok(value) => value,
         Err(_) => return fail("corrupt-archive"),
     };
@@ -279,7 +280,7 @@ fn run() -> (Value, bool) {
         if line.trim().is_empty() {
             continue;
         }
-        match serde_json::from_str::<Value>(line) {
+        match parse_json_bounded(line, MAX_JSON_DEPTH) {
             Ok(value) => reference.push(value),
             Err(_) => return fail("reference-corrupt"),
         }

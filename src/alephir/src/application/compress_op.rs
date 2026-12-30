@@ -33,7 +33,7 @@ pub fn run_compress(
         _ => {
             if strict_budget {
                 if let (Some(rc), Some(cb)) = (receipt.repair_cost, receipt.cost_budget) {
-                    if rc > cb {
+                    if crate::domain::compress::cost_exceeds_budget(rc, cb) {
                         return Ok(MathematicalOutcome::BudgetExhausted(PartialReceipt {
                             budget_kind: "cost_budget".to_owned(),
                             limit: if cb.is_finite() && cb >= 0.0 {

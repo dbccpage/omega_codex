@@ -4,6 +4,8 @@ AuthorityEffect: None.
 """
 from __future__ import annotations
 
+import json
+import math
 from dataclasses import dataclass, field
 from typing import Any, Callable, Mapping, Sequence
 
@@ -26,7 +28,7 @@ class CompressionReceipt:
     unrecoverable_demands: tuple[str, ...]
     witness: dict[str, Any] | None
     residual_tags: dict[Any, Any] | None
-    repair_cost: float | None
+    repair_cost: int | None  # exact class growth; never a float
     cost_budget: float | None
     uniqueness_claimed: bool
     native_lean_cross_check: dict[str, Any] | None = None
@@ -78,6 +80,46 @@ def _forgotten_pair_count(carrier: Sequence[Any], report_table: Mapping[Any, Any
     return count
 
 
+def _table_str_key(x: Any) -> str:
+    """String key used for JSON-object tables (mirrors Rust `elem_str_key`)."""
+    if isinstance(x, str):
+        return x
+    return json.dumps(x, sort_keys=True, separators=(",", ":"),
+                      ensure_ascii=False, default=repr)
+
+
+def _early_refusal(X, demands, transitions, cost_budget) -> "CompressionReceipt | None":
+    """Fail closed on carrier string-key collisions (e.g. ``0`` and ``"0"``,
+    which collide as JSON object keys and in ``residual_tags``) and on
+    non-finite cost budgets (NaN would silently pass ``cost > budget``)."""
+    witness = note = None
+    if (len({_table_str_key(x) for x in X}) != len(X)
+            or len({str(x) for x in X}) != len(X)):
+        witness = {"code": "carrier-key-collision"}
+        note = "carrier elements collide under the table string key"
+    elif cost_budget is not None and not math.isfinite(cost_budget):
+        witness = {"code": "invalid-cost-budget"}
+        note = "cost_budget must be a finite number"
+    if witness is None:
+        return None
+    return CompressionReceipt(
+        outcome="REFUSED",
+        demand_names=tuple(demands.keys()),
+        transition_names=tuple((transitions or {}).keys()),
+        retained_classes=0,
+        forgotten_pairs=0,
+        carrier_size=len(X),
+        recoverable_demands=(),
+        unrecoverable_demands=(),
+        witness=witness,
+        residual_tags=None,
+        repair_cost=None,
+        cost_budget=cost_budget if cost_budget is None or math.isfinite(cost_budget) else None,
+        uniqueness_claimed=False,
+        notes=(note,),
+    )
+
+
 def compress_under_demand(
     carrier: Sequence[Any],
     report: Mapping[Any, Any] | Callable[[Any], Any],
@@ -112,6 +154,10 @@ def compress_under_demand(
             uniqueness_claimed=False,
             notes=("carrier contains duplicate elements",),
         )
+
+    early = _early_refusal(X, demands, transitions, cost_budget)
+    if early is not None:
+        return early
 
     try:
         rep_tbl = _as_table(X, report)
@@ -206,7 +252,7 @@ def compress_under_demand(
             unrecoverable_demands=(),
             witness=None,
             residual_tags=None,
-            repair_cost=0.0,
+            repair_cost=0,
             cost_budget=cost_budget,
             uniqueness_claimed=False,
             native_lean_cross_check=native_check,
@@ -264,7 +310,9 @@ def compress_under_demand(
     # Map each element to its refined class id and extract minimal residual tag per original report fiber
     repaired_report = refine.block_index(ref.partition)
     new_classes = len({repaired_report[x] for x in X})
-    repair_cost = float(new_classes - init_classes)
+    repair_cost = new_classes - init_classes
+    if repair_cost < 0:
+        raise ValueError("repair-cost-invariant: refinement lost report classes")
     if cost_budget is not None and repair_cost > cost_budget:
         return CompressionReceipt(
             outcome="REFUSED",
@@ -282,7 +330,7 @@ def compress_under_demand(
             uniqueness_claimed=False,
             native_lean_cross_check=native_check,
             notes=(
-                f"repair adds {int(repair_cost)} classes, exceeding cost_budget={cost_budget}",
+                f"repair adds {repair_cost} classes, exceeding cost_budget={cost_budget}",
             ),
         )
 
