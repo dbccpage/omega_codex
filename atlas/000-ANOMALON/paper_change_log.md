@@ -2,6 +2,32 @@
 
 **AuthorityEffect:** None.
 
+## 1.6 (2026-12-30)
+
+**Built in.** The two reports in `foundations/to_review` are worked into section 8
+of the paper and claims ANM-106 to ANM-116.
+
+**Proved.** [lean4/SeparatorBoundary.lean](lean4/SeparatorBoundary.lean) replaces a
+file the correction report cited and never deposited. Its results hold for every
+horizon, where the report had 16 and 17. ANM-111 moves from draft to proved.
+ANM-113 and ANM-114 are new. The report only asserted ANM-114.
+
+**Moved.** `AnomalonHypothesis.lean` and `AnomalonTrees.lean` are in
+[lean4](lean4/README.md) and part of `lake build`. The second gained a namespace.
+
+**Not taken.** The replacement passages the reports wrote for the old foundation
+question, since that text is no longer here. Their content is in section 8.
+
+**Removed.** The `foundations` folder. The reports, the driver script and its run
+records remain [in Git history](https://github.com/dbccpage/omega_codex/tree/7a6762198d/atlas/000-ANOMALON/foundations/to_review).
+
+## 1.5 (2026-12-30)
+
+**Moved.** `CHANGE_REGISTER.md` is now [docs/change_register.md](docs/change_register.md).
+
+**Links.** The recovery records and essay folder were moved or removed outside
+this log. Links now point at `docs/` or at Git history.
+
 ## 1.4 (2026-12-30)
 
 **Moved.** `foundations/AnomalonTransfer.lean` is now
