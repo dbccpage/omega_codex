@@ -11,7 +11,7 @@ Labels: CHECKED (command run here, result shown), ARGUED (written argument, not 
 | Item | Value |
 |---|---|
 | Starting commit | `ad4a5fcd` (main, after Phase 08 merge `d9a252cc` and #1864) |
-| Branch / PR | `claude/alephir-refactor-09-schemas`, draft PR (see PR body) |
+| Branch / PR | `claude/alephir-refactor-09-schemas`, draft PR #1867 |
 | Rust | `cargo test -j 1` per test target in `src/alephir`, memory capped (`ulimit -v 6 GB`), see §6 |
 | Lean | 4.35.0 at `/opt/lean`; `lake build AlephIR aleph-demand-check aleph-export-ir` and the 11 frozen-split `Aleph.«…»` modules in `fm/lean`: success |
 | Python | no Python file changed in this phase; the Phase 08 result (785 run, OK) is not re-run |
