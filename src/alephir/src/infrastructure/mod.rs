@@ -3,8 +3,11 @@
 //! AuthorityEffect: None.
 
 pub mod account_io;
+pub mod export_runner;
 pub mod jsonl;
+pub mod source_scan;
 pub mod sqlite_ffi;
 pub mod store;
+pub mod sync_store;
 pub mod tree_scanner;
 

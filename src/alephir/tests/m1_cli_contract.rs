@@ -98,12 +98,14 @@ fn cli_preserves_engine_envelope_and_exit_codes() {
 }
 
 #[test]
-fn cli_inventory_emits_raw_un_enveloped_json() {
+fn cli_inventory_uses_engine_envelope() {
     let (code, v, _) = run_cli(&["inventory", "canon", "A.«B.C»", "Init.Data.List"], None);
+    // ALEPHIR_REFACTOR_005: inventory joined the EngineEnvelope contract.
     assert_eq!(code, 0);
-    assert!(v.get("schema").is_none(), "inventory must emit raw JSON: {v}");
-    assert!(v.get("outcome").is_none(), "inventory must emit raw JSON: {v}");
-    assert_eq!(v["canon"], json!(["A.«B.C»", "Init.Data.List"]));
+    assert_eq!(v["schema"], "aleph_ir.engine_result/v1", "{v}");
+    assert_eq!(v["authority_effect"], "None");
+    assert_eq!(v["outcome"], "accepted");
+    assert_eq!(v["payload"]["canon"], json!(["A.«B.C»", "Init.Data.List"]));
 
     let fp_in = json!({
         "a": {
@@ -122,9 +124,9 @@ fn cli_inventory_emits_raw_un_enveloped_json() {
     .to_string();
     let (code, v, _) = run_cli(&["inventory", "fingerprint", "--input", "-"], Some(&fp_in));
     assert_eq!(code, 0);
-    assert!(v.get("schema").is_none());
-    assert_eq!(v["values"]["a"]["status"], "complete");
-    assert_eq!(v["values"]["b"]["status"], "complete");
+    assert_eq!(v["outcome"], "accepted");
+    assert_eq!(v["payload"]["values"]["a"]["status"], "complete");
+    assert_eq!(v["payload"]["values"]["b"]["status"], "complete");
 
     let reuse_in = json!({
         "compiler_version": "lean4.35.0",
@@ -137,10 +139,11 @@ fn cli_inventory_emits_raw_un_enveloped_json() {
     })
     .to_string();
     let (code, v, _) = run_cli(&["inventory", "reuse", "--input", "-"], Some(&reuse_in));
+    // A refused reuse decision is a valid decision (accepted payload).
     assert_eq!(code, 0);
-    assert!(v.get("schema").is_none());
-    assert_eq!(v["reuse"], false);
-    assert_eq!(v["provenance"], "refused");
+    assert_eq!(v["outcome"], "accepted");
+    assert_eq!(v["payload"]["reuse"], false);
+    assert_eq!(v["payload"]["provenance"], "refused");
 
     // Usage error still exits 2 with EngineError JSON
     let (code, v, _) = run_cli(&["inventory", "unknown-sub"], None);

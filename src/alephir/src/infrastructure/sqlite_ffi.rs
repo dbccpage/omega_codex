@@ -53,10 +53,26 @@ impl SqliteDb {
             path,
             ffi::SQLITE_OPEN_READWRITE | ffi::SQLITE_OPEN_CREATE,
         )?;
-        db.exec("PRAGMA journal_mode=WAL;")?;
+        // busy_timeout first: switching to WAL needs a lock, and a second
+        // process opening the same file must wait for it, not fail with
+        // SQLITE_BUSY (ALEPHIR_REFACTOR_005).
+        db.exec("PRAGMA busy_timeout=5000;")?;
+        // The journal-mode switch can return SQLITE_BUSY without calling
+        // the busy handler when two processes open a fresh file at once;
+        // retry it for the same 5 s budget.
+        let mut attempts = 0u32;
+        loop {
+            match db.exec("PRAGMA journal_mode=WAL;") {
+                Ok(()) => break,
+                Err(e) if attempts < 500 && e.detail.contains("database is locked") => {
+                    attempts += 1;
+                    std::thread::sleep(std::time::Duration::from_millis(10));
+                }
+                Err(e) => return Err(e),
+            }
+        }
         db.exec("PRAGMA synchronous=NORMAL;")?;
         db.exec("PRAGMA foreign_keys=ON;")?;
-        db.exec("PRAGMA busy_timeout=5000;")?;
         Ok(db)
     }
 
@@ -140,7 +156,8 @@ impl SqliteDb {
             } else {
                 self.errmsg()
             };
-            return Err(EngineError::new("sqlite-exec-error", msg));
+            let head: String = sql.trim().chars().take(48).collect();
+            return Err(EngineError::new("sqlite-exec-error", format!("{msg} (in: {head})")));
         }
         Ok(())
     }

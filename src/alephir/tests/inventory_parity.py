@@ -67,7 +67,13 @@ def run_rust(binary, args, stdin=None):
     if proc.returncode != 0:
         raise RuntimeError(f"rust {' '.join(args)} exit {proc.returncode}: "
                            f"{proc.stdout} {proc.stderr}")
-    return json.loads(proc.stdout)
+    envelope = json.loads(proc.stdout)
+    # `aleph-ir inventory` emits the EngineEnvelope (ALEPHIR_REFACTOR_005).
+    if envelope.get("schema") != "aleph_ir.engine_result/v1" \
+            or envelope.get("outcome") != "accepted":
+        raise RuntimeError(f"rust {' '.join(args)}: not an accepted envelope: "
+                           f"{proc.stdout}")
+    return envelope["payload"]
 
 
 CANON_CASES = [

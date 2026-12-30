@@ -5,6 +5,8 @@
 pub mod compress_op;
 pub mod corpus_ops;
 pub mod dag_ops;
+pub mod export_pool_op;
 pub mod detect_op;
 pub mod generalize_op;
+pub mod sync_op;
 pub mod inventory_ops;
