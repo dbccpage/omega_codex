@@ -87,7 +87,7 @@ fn measure(
             ))
         }
     };
-    let bytes = fs::read(resolve(base, &path))
+    let bytes = crate::infrastructure::memory_cap::read_capped("account: cost entry", resolve(base, &path))
         .map_err(|e| refused("cost-entry-unreadable", format!("{path}: {e}")))?;
     Ok((
         MeasuredFile {
@@ -131,6 +131,24 @@ fn collect_lean(
     Ok(())
 }
 
+/// Counts bytes written and keeps none: compressed lengths of a stream far
+/// larger than memory.
+struct CountingSink(u64);
+
+impl Write for CountingSink {
+    fn write(&mut self, buf: &[u8]) -> std::io::Result<usize> {
+        self.0 += buf.len() as u64;
+        Ok(buf.len())
+    }
+    fn flush(&mut self) -> std::io::Result<()> {
+        Ok(())
+    }
+}
+
+/// Streamed (memory cap): the concatenation is fed to the zlib and zstd
+/// encoders file by file and only compressed lengths are kept, so the
+/// source tree can be larger than memory. Same bytes in, same lengths out
+/// as compressing the concatenation in one buffer.
 pub fn source_baseline(root: &Path) -> Result<SourceInput, EngineError> {
     let mut files = Vec::new();
     collect_lean(root, root, &mut files)?;
@@ -138,23 +156,34 @@ pub fn source_baseline(root: &Path) -> Result<SourceInput, EngineError> {
         return Ok(SourceInput::Empty);
     }
     files.sort();
-    let mut concat = Vec::new();
+    let cf = |e: std::io::Error| EngineError::new("compress-failed", e.to_string());
+    let mut zlib_cat =
+        flate2::write::ZlibEncoder::new(CountingSink(0), flate2::Compression::new(ZLIB_LEVEL));
+    let mut zstd_cat = zstd::stream::write::Encoder::new(CountingSink(0), ZSTD_LEVEL).map_err(cf)?;
+    let mut raw_bytes = 0u64;
     let mut listing = String::new();
     let (mut zlib_each, mut zstd_each) = (0u64, 0u64);
     for (rel, path) in &files {
+        if let Ok(m) = fs::metadata(path) {
+            crate::infrastructure::memory_cap::admit_bytes(&format!("account: {rel}"), m.len(), 3)?;
+        }
         let bytes = fs::read(path)
             .map_err(|e| EngineError::new("source-unreadable", format!("{rel}: {e}")))?;
         zlib_each = zlib_each.saturating_add(zlib9_len(&bytes)?);
         zstd_each = zstd_each.saturating_add(zstd19_len(&bytes)?);
         listing.push_str(&format!("{rel}\t{}\n", sha256_hex(&bytes)));
-        concat.extend_from_slice(&bytes);
+        zlib_cat.write_all(&bytes).map_err(cf)?;
+        zstd_cat.write_all(&bytes).map_err(cf)?;
+        raw_bytes += bytes.len() as u64;
     }
+    let zlib9_concat_bytes = zlib_cat.finish().map_err(cf)?.0;
+    let zstd19_concat_bytes = zstd_cat.finish().map_err(cf)?.0;
     Ok(SourceInput::Measured(SourceBaseline {
         status: "measured",
         file_count: files.len() as u64,
-        raw_bytes: concat.len() as u64,
-        zlib9_concat_bytes: zlib9_len(&concat)?,
-        zstd19_concat_bytes: zstd19_len(&concat)?,
+        raw_bytes,
+        zlib9_concat_bytes,
+        zstd19_concat_bytes,
         zlib9_per_file_bytes: zlib_each,
         zstd19_per_file_bytes: zstd_each,
         files_sha256: sha256_hex(listing.as_bytes()),
@@ -254,7 +283,7 @@ pub fn load_account_input(
     let (replay_receipt, receipt_file) = match opt_str(m, "replay_receipt")? {
         None => (None, None),
         Some(path) => {
-            let bytes = fs::read(resolve(&base, &path))
+            let bytes = crate::infrastructure::memory_cap::read_capped("account: replay receipt", resolve(&base, &path))
                 .map_err(|e| refused("replay-receipt-missing", format!("{path}: {e}")))?;
             let text = String::from_utf8(bytes.clone())
                 .map_err(|e| refused("replay-receipt-schema", e.to_string()))?;
@@ -305,4 +334,35 @@ pub fn load_account_input(
         demand: opt_str(m, "demand")?,
         loss_ledger,
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// The streamed baseline must give the same lengths as compressing the
+    /// concatenation in one buffer (the pre-cap code path).
+    #[test]
+    fn streamed_concat_lengths_equal_one_buffer() {
+        let dir = std::env::temp_dir().join(format!("aleph_acct_stream_{}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        fs::create_dir_all(dir.join("A")).unwrap();
+        let mut concat = Vec::new();
+        // Mixed sizes, over several zstd/deflate blocks, with cross-file repeats.
+        for (i, n) in [1usize, 700, 131_073, 5, 300_000, 2_000_001].iter().enumerate() {
+            let body: Vec<u8> = (0..*n).map(|k| b"theorem foo : a = a := rfl\n"[(k * 7 + i) % 27]).collect();
+            let rel = format!("A/f{i}.lean");
+            fs::write(dir.join(&rel), &body).unwrap();
+        }
+        let mut names: Vec<String> = (0..6).map(|i| format!("A/f{i}.lean")).collect();
+        names.sort();
+        for rel in &names {
+            concat.extend(fs::read(dir.join(rel)).unwrap());
+        }
+        let SourceInput::Measured(b) = source_baseline(&dir).unwrap() else { panic!("empty") };
+        assert_eq!(b.raw_bytes, concat.len() as u64);
+        assert_eq!(b.zlib9_concat_bytes, zlib9_len(&concat).unwrap());
+        assert_eq!(b.zstd19_concat_bytes, zstd19_len(&concat).unwrap());
+        let _ = fs::remove_dir_all(&dir);
+    }
 }

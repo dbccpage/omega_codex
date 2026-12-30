@@ -178,6 +178,11 @@ fn io(e: impl std::fmt::Display, p: &std::path::Path) -> EngineError {
 fn read_records(paths: &[PathBuf]) -> Result<(Vec<Value>, Vec<InputFile>), EngineError> {
     let mut out = vec![];
     let mut files = vec![];
+    use crate::infrastructure::memory_cap;
+    // Mining holds every statement in memory: refuse up front when the
+    // files cannot fit (parsed JSON is held about 12x its text size).
+    let total: u64 = paths.iter().filter_map(|p| std::fs::metadata(p).ok()).map(|m| m.len()).sum();
+    memory_cap::admit_bytes("mine-schemas: reading records", total, 12)?;
     for p in paths {
         let bytes = std::fs::read(p).map_err(|e| io(e, p))?;
         let text = std::str::from_utf8(&bytes).map_err(|e| io(e, p))?;
@@ -185,6 +190,9 @@ fn read_records(paths: &[PathBuf]) -> Result<(Vec<Value>, Vec<InputFile>), Engin
         for (i, line) in text.lines().enumerate() {
             if line.trim().is_empty() {
                 continue;
+            }
+            if i % 1024 == 0 {
+                memory_cap::guard("mine-schemas: reading records")?;
             }
             let v = parse_json_bounded(line, MAX_JSON_DEPTH)
                 .map_err(|e| EngineError::new("malformed-record", format!("{}:{}: {e}", p.display(), i + 1)))?;
@@ -339,6 +347,8 @@ fn lean_bytes(paths: &[PathBuf]) -> Result<Option<Bytes>, EngineError> {
     if paths.is_empty() {
         return Ok(None);
     }
+    let total: u64 = paths.iter().filter_map(|p| std::fs::metadata(p).ok()).map(|m| m.len()).sum();
+    crate::infrastructure::memory_cap::admit_bytes("mine-schemas: .lean baseline", total, 3)?;
     let mut concat = vec![];
     for p in paths {
         concat.extend(std::fs::read(p).map_err(|e| io(e, p))?);
@@ -378,6 +388,7 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
     };
     let mut cands: BTreeMap<String, (Schema, usize)> = BTreeMap::new();
     for members in groups.values_mut() {
+        crate::infrastructure::memory_cap::guard("mine-schemas: candidate generation")?;
         members.sort_by_key(|i| (tree_size(&train[*i].tree), train[*i].tree.to_string()));
         for (k, &i) in members.iter().enumerate() {
             for &j in members.iter().skip(k + 1).take(opts.pair_window) {
@@ -401,6 +412,7 @@ pub fn mine_schemas(opts: &MineOptions) -> EngineResult<MineReport> {
     // ---- score on train, greedy MDL selection by actual archive bytes
     let mut scored: Vec<(i64, Schema)> = vec![];
     for (s, _) in cands.into_values() {
+        crate::infrastructure::memory_cap::guard("mine-schemas: scoring")?;
         let w = tree_size(&s.template) as i64;
         let mut gain = -w;
         for st in train.iter().filter(|s| s.valid) {

@@ -59,6 +59,11 @@ pub enum LineRead {
     Eof,
     Line(()),
     TooLong(usize),
+    /// The memory cap's soft line (`infrastructure::memory_cap`) was
+    /// passed: before reading (payload 0) or while buffering a line that
+    /// would not fit (payload = bytes consumed of that line). The caller
+    /// spills or stops; it never sees a partial line as a record.
+    MemoryCap(usize),
 }
 
 /// Read up to one LF-terminated line without allocating beyond `max_record_bytes`.
@@ -68,6 +73,10 @@ pub fn read_bounded_line<R: BufRead>(
     max_record_bytes: Option<usize>,
 ) -> std::io::Result<LineRead> {
     buf.clear();
+    if crate::infrastructure::memory_cap::over_soft() {
+        buf.shrink_to(0);
+        return Ok(LineRead::MemoryCap(0));
+    }
     loop {
         let avail = reader.fill_buf()?;
         if avail.is_empty() {
@@ -102,6 +111,21 @@ pub fn read_bounded_line<R: BufRead>(
                     reader.consume(n);
                     return Ok(LineRead::TooLong(new_len));
                 }
+            }
+            // A Vec grows by doubling: what the next extend may allocate is
+            // the growth of capacity, not just this chunk.
+            let growth = if buf.len() + n > buf.capacity() {
+                (buf.capacity().max(8) * 2).max(buf.len() + n) as u64
+            } else {
+                0
+            };
+            if max_record_bytes.is_none()
+                && crate::infrastructure::memory_cap::would_exceed_soft(growth)
+            {
+                reader.consume(n);
+                buf.clear();
+                buf.shrink_to(0);
+                return Ok(LineRead::MemoryCap(new_len));
             }
             buf.extend_from_slice(avail);
             reader.consume(n);

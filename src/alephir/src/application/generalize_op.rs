@@ -72,6 +72,12 @@ pub fn run_anti_unify_batch<R: BufRead>(
         line_idx += 1;
         match res {
             LineRead::Eof => break,
+            LineRead::MemoryCap(_) => {
+                return Ok(MathematicalOutcome::Refused(RefusalReason::new(
+                    crate::infrastructure::memory_cap::REFUSAL_CODE,
+                    crate::infrastructure::memory_cap::refusal_detail(&format!("anti-unify batch: line {line_idx}")),
+                )));
+            }
             LineRead::TooLong(_) => {
                 return Err(EngineError::new("io-error", "unexpected line length bound"));
             }

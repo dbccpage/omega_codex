@@ -118,4 +118,6 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    from aleph_ir.infrastructure.memory_cap import run_capped
+
+    raise SystemExit(run_capped(main, keep_rc=False))

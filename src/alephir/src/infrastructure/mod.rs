@@ -6,6 +6,7 @@ pub mod account_io;
 pub mod clock;
 pub mod export_runner;
 pub mod jsonl;
+pub mod memory_cap;
 pub mod owner_lock;
 pub mod replay_runner;
 pub mod source_scan;

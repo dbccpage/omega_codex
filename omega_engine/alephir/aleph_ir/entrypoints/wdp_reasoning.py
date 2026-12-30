@@ -454,4 +454,6 @@ class _fixed_dir:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    from aleph_ir.infrastructure.memory_cap import run_capped
+
+    sys.exit(run_capped(main))
