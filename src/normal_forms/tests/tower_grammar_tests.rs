@@ -291,11 +291,13 @@ fn nested_graph_containers_validate_in_linear_time() {
     let cert = "op<<10001>op<<10010><0><1><1>>op<<10010><0><1><1>>op<<11>op<<10011><0><1>op<<10010><0><1><1>>>op<<10011><1><0>op<<10010><0><1><1>>>>>";
     let mut graph = "op<<1><0>>".to_string();
     let mut harmonic = graph.clone();
+    let mut deficit = graph.clone();
     for _ in 0..60 {
         graph = format!("op<<11>{graph}>");
         harmonic = format!("op<<10000><1>op<<11>{harmonic}>{cert}>");
+        deficit = format!("op<<1010><10>op<<11>{deficit}><110><101><1>>");
     }
-    for text in [graph, harmonic] {
+    for text in [graph, harmonic, deficit] {
         let packet = parser::parse_packet(&text).unwrap();
         parser::validate_packet_semantics(&packet).unwrap();
         // The innermost vertex is still reached.
@@ -306,3 +308,26 @@ fn nested_graph_containers_validate_in_linear_time() {
 }
 
 const PINNED: &str = include_str!("data/tower_python_reference.json");
+
+#[test]
+fn nesting_beyond_the_limit_is_refused_and_does_not_abort() {
+    let nested = |n: usize| format!("{}{}", "op<".repeat(n), ">".repeat(n));
+    let deepest = nested(grammar::MAX_NESTING);
+    assert_eq!(grammar::parse(&deepest).unwrap().serialize(), deepest);
+    let packet = parser::parse_packet(&deepest).unwrap();
+    parser::validate_packet_semantics(&packet).unwrap();
+    for n in [grammar::MAX_NESTING + 1, 100_000] {
+        let text = nested(n);
+        assert_eq!(
+            grammar::parse(&text).unwrap_err().reason,
+            "nesting limit exceeded"
+        );
+        let error = parser::parse_packet(&text).unwrap_err();
+        assert_eq!(error.class_name(), "SyntaxError");
+        assert_eq!(error.positioned().unwrap().position, 3 * grammar::MAX_NESTING);
+    }
+    // Containers use the deepest validator recursion.
+    let n = grammar::MAX_NESTING;
+    let graph = format!("{}{}", "op<<11>".repeat(n), ">".repeat(n));
+    parser::validate_packet_semantics(&parser::parse_packet(&graph).unwrap()).unwrap();
+}

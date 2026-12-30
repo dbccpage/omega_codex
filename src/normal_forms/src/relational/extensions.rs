@@ -315,8 +315,9 @@ pub fn check_rfnf(
 /// `None` declares the FDs to be the whole theory. Then BCNF decides: a chase
 /// row whose component is not a superkey never takes part in a substitution,
 /// so its component can be dropped and the JD was reducible. With declared
-/// JDs, BCNF is read from the FDs and JDs together. A component that is not a superkey refutes SKNF only when the JD is
-/// irreducible, which is not checked here, so the result is `Undecided`.
+/// JDs, BCNF is read from the FDs and JDs together. A component that is not a
+/// superkey refutes SKNF only when the JD is irreducible, which is not checked
+/// here, so the result is `Undecided`.
 pub fn check_sknf(
     schema: &RelationalSchema,
     jds: Option<&[JoinDependency]>,
@@ -484,7 +485,8 @@ pub fn temporal_6nf_ok(intervals: &[Interval]) -> bool {
 
 /// BCNF decomposition (Tsou and Fischer 1982): split on the first violating
 /// FD `X -> Y` into `X+` and `heading - (X+ - X)`, project the FDs onto each
-/// part through attribute closure, keep the declared domains, and recurse. Returns the leaves.
+/// part through attribute closure, keep the declared domains, and recurse.
+/// Returns the leaves.
 pub fn decompose_bcnf_tree(schema: &RelationalSchema) -> Vec<RelationalSchema> {
     let Some(fd) = schema
         .dependencies

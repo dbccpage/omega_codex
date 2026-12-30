@@ -23,6 +23,12 @@ use num_bigint::BigUint;
 use super::golden_corpus::in_sigma_36;
 use super::support::{self, DomainError, DomainResult};
 
+/// The deepest nesting of applications that the parsers accept.
+///
+/// Python stops near its recursion limit with a `RecursionError`. A Rust stack
+/// overflow aborts the process, so both parsers refuse earlier with an error.
+pub const MAX_NESTING: usize = 512;
+
 /// A named atom `<word>`; `word` is a nonempty string over Sigma36.
 #[derive(Debug, Clone, PartialEq, Eq, Hash, PartialOrd, Ord)]
 pub struct Atom {
@@ -250,8 +256,15 @@ fn bad_char_repr(cur: &Cursor) -> String {
     }
 }
 
-fn parse_one(cur: &mut Cursor) -> Result<Packet, GrammarError> {
+fn parse_one(cur: &mut Cursor, depth: usize) -> Result<Packet, GrammarError> {
     if cur.peek_is("op<") {
+        if depth == MAX_NESTING {
+            return Err(fail(
+                cur,
+                format!("applications nested deeper than {MAX_NESTING}"),
+                "nesting limit exceeded".to_string(),
+            ));
+        }
         cur.pos += 3;
         let mut children = Vec::new();
         loop {
@@ -266,7 +279,7 @@ fn parse_one(cur: &mut Cursor) -> Result<Packet, GrammarError> {
                 cur.pos += 1;
                 return Ok(Packet::App(App::new(children)));
             }
-            children.push(parse_one(cur)?);
+            children.push(parse_one(cur, depth + 1)?);
         }
     }
     if cur.peek_char() == Some('<') {
@@ -300,7 +313,7 @@ fn parse_one(cur: &mut Cursor) -> Result<Packet, GrammarError> {
 /// Parse a complete input as exactly one outer packet (parsing law 1).
 pub fn parse(text: &str) -> Result<Packet, GrammarError> {
     let mut cur = Cursor::new(text);
-    let packet = parse_one(&mut cur)?;
+    let packet = parse_one(&mut cur, 0)?;
     if !cur.eof() {
         return Err(fail(
             &cur,

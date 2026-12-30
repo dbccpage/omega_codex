@@ -14,7 +14,7 @@ use num_traits::{One, Zero};
 
 use super::golden_corpus::in_gamma_38;
 pub use super::golden_corpus::SIGMA_36;
-use super::grammar::{App, Atom, Cursor, Packet};
+use super::grammar::{App, Atom, Cursor, Packet, MAX_NESTING};
 use super::support::{self, DomainError};
 
 /// The 38-glyph wire alphabet Gamma38 (Sigma36 plus `<` and `>`).
@@ -128,8 +128,15 @@ fn bad_repr(cur: &Cursor) -> String {
     }
 }
 
-fn parse_single_packet(cur: &mut Cursor) -> TowerResult<Packet> {
+fn parse_single_packet(cur: &mut Cursor, depth: usize) -> TowerResult<Packet> {
     if cur.peek_is("op<") {
+        if depth == MAX_NESTING {
+            return Err(syntax(
+                format!("Applications nested deeper than {MAX_NESTING}"),
+                cur.pos,
+                "nesting limit exceeded".to_string(),
+            ));
+        }
         cur.pos += 3;
         let mut children = Vec::new();
         loop {
@@ -144,7 +151,7 @@ fn parse_single_packet(cur: &mut Cursor) -> TowerResult<Packet> {
                 cur.pos += 1;
                 return Ok(Packet::App(App::new(children)));
             }
-            children.push(parse_single_packet(cur)?);
+            children.push(parse_single_packet(cur, depth + 1)?);
         }
     }
     if cur.peek_char() == Some('<') {
@@ -176,7 +183,8 @@ fn parse_single_packet(cur: &mut Cursor) -> TowerResult<Packet> {
 /// Parse a complete input string as exactly one outer MSS packet.
 ///
 /// Errors: `LexicalError` for any character outside Gamma38; `SyntaxError`
-/// for empty input, syntax defects or trailing content.
+/// for empty input, syntax defects, trailing content or nesting beyond
+/// [`MAX_NESTING`](super::grammar::MAX_NESTING).
 pub fn parse_packet(text: &str) -> TowerResult<Packet> {
     if text.is_empty() {
         return Err(syntax(
@@ -196,7 +204,7 @@ pub fn parse_packet(text: &str) -> TowerResult<Packet> {
         }
     }
     let mut cur = Cursor::new(text);
-    let packet = parse_single_packet(&mut cur)?;
+    let packet = parse_single_packet(&mut cur, 0)?;
     if !cur.eof() {
         return Err(syntax(
             format!(
@@ -764,21 +772,25 @@ pub fn validate_packet_semantics(packet: &Packet) -> TowerResult<()> {
         Some("0") => validate_level1_uplift(app)?,
         Some("1" | "10" | "11" | "100") => validate_level2_node(app)?,
         Some("101") => validate_level3_simplex(app)?,
-        Some("110" | "111" | "1010") => validate_level5_regge(app)?,
+        Some("110" | "111") => validate_level5_regge(app)?,
         Some("1101" | "11010" | "1110") => validate_level7_orbit(app)?,
         Some("10010") => {
             validate_rational(app)?;
         }
         Some("10001") => validate_dual_cert(app)?,
         Some("1111") => validate_level8_harmonic(app)?,
-        Some("10000") => {
-            validate_level8_harmonic(app)?;
-            // The edge vector, child 2, was validated with its descendants
-            // when it is a container.
-            let edges_done =
-                matches!(&app.children[2], Packet::App(edges) if edges.opcode() == Some("11"));
+        Some(opcode @ ("1010" | "10000")) => {
+            if opcode == "1010" {
+                validate_level5_regge(app)?;
+            } else {
+                validate_level8_harmonic(app)?;
+            }
+            // Child 2, the hinge or the edge vector, was validated with its
+            // descendants when it is a container.
+            let child_done =
+                matches!(&app.children[2], Packet::App(child) if child.opcode() == Some("11"));
             validate_children(&app.children[..2])?;
-            return validate_children(&app.children[if edges_done { 3 } else { 2 }..]);
+            return validate_children(&app.children[if child_done { 3 } else { 2 }..]);
         }
         Some("1100") => {
             if app.children.len() != 2 {

@@ -77,7 +77,7 @@ The 112 distinct contract IDs come from 113 contract documents under `dag/deriva
 - **`NF-30` (Cochain repair — `BOUNDED_FINITE_SLICE`):** Explicit-op CDC replay with checked sums (`CDC_MISSING_BEFORE_IMAGE` and overflow refusal), validator, strict `fsign`, sales total, and S(n) form names in `src/normal_forms/src/cochain/repair.rs`.
 - **`NF-31` (Relational extensions — `BOUNDED_FINITE_SLICE`):** MVD triviality/superkey, ETNF, RFNF and SKNF membership over a declared join dependency theory, a DKNF screen that never decides membership, PNF nest/unnest round-trip, GYO, temporal 6NF, and BCNF decomposition in `src/normal_forms/src/relational/extensions.rs`.
 - **`NF-32` (Domain checks — `BOUNDED_FINITE_SLICE`):** ASRF guard, integer weight normalization, ledger key diff, finite topology closure, and checked level-index monotonicity in `src/normal_forms/src/domain/forms.rs`.
-- **`NF-33` (Tower — `FULL_PORT`):** Grammar-000 parser, golden corpus and levels 0-8 validator in `src/normal_forms/src/tower/`, replayed on 125 packets pinned from the Python modules.
+- **`NF-33` (Tower — `FULL_PORT`):** Grammar-000 parser, golden corpus and levels 0-8 validator in `src/normal_forms/src/tower/`, replayed on 125 packets pinned from the Python modules. Applications nested deeper than 512 are refused; Python stops near 1,000 with a `RecursionError`.
 - **`NF-34` (NF-IR — `FULL_PORT`):** Full 7-file modular NF-IR subsystem in `src/normal_forms/src/ir/` (`value.rs`, `prng.rs`, `kernel.rs`, `subsumption.rs`, `wiring.rs`, `lowering.rs`, `mod.rs`): WDP/OBNF witness micro-kernel, FD/`CODA_MUR` lowering with sealed `LossLedger`, `decode_from_finite`, 13-arrow subsumption poset and dead-check elimination, commutative 7-level terminal severity semilattice, pure-`std` SHA-256 Merkle loss-chain custody, independent verifier guard, SQLite trigger DDL, seeded counterexample fixture synthesis, and strict scalar lowering (`tests/ir_{kernel,subsumption,wiring,lowering}_tests.rs`; canonical decoder owned by `NF-16`).
 - **`NF-35` (Multi-hop — `BOUNDED_FINITE_SLICE`):** Lossless key-based project-and-rejoin, transport hop, monotone watermarks, sealed ledger verification, paid revenue, and typed evidence-only certificate binding status in `src/normal_forms/src/composition/multi_hop.rs`.
 - **`NF-36` (AI/RAG/MCP — `BOUNDED_FINITE_SLICE`):** Structured WDNF Level 00 cut, structured OBNF collision, CODA_MUR token conservation and protected-determinant drop/collision/eviction checks, ASRF guard, and observer freshness gate in `src/normal_forms/src/ai/`.
@@ -241,6 +241,6 @@ FDs and join dependencies can imply more than the FDs do alone. For AB→CD and 
 | Command | Result |
 |---|---|
 | `cd fm/lean && lake build NormalForms` | exit 0, 42 jobs |
-| `cargo test --manifest-path src/normal_forms/Cargo.toml --locked` | exit 0, 84 passed, 1 ignored (it needs an AlephIR export) |
+| `cargo test --manifest-path src/normal_forms/Cargo.toml --locked` | exit 0, 85 passed, 1 ignored (it needs an AlephIR export) |
 | `cargo clippy --manifest-path src/normal_forms/Cargo.toml --locked --all-targets -- -D warnings` | exit 0 |
 | `python3 src/normal_forms/tests/data/tower_python_reference.py --check` | match, 125 packets |
