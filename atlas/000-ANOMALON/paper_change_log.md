@@ -2,6 +2,13 @@
 
 **AuthorityEffect:** None.
 
+## 1.5 (2026-12-30)
+
+**Moved.** `CHANGE_REGISTER.md` is now [docs/change_register.md](docs/change_register.md).
+
+**Links.** The recovery records and essay folder were moved or removed outside
+this log. Links now point at `docs/` or at Git history.
+
 ## 1.4 (2026-12-30)
 
 **Moved.** `foundations/AnomalonTransfer.lean` is now
