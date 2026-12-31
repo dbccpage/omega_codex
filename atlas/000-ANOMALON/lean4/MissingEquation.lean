@@ -126,7 +126,7 @@ abbrev Q (E : List (Eqn ar)) := Quotient (theory E)
 def cls (E : List (Eqn ar)) (t : Term ar) : Q E := Quotient.mk _ t
 
 theorem cls_eq {E : List (Eqn ar)} {a b} : cls E a = cls E b ↔ Der E a b :=
-  ⟨Quotient.exact,Quotient.sound⟩
+  ⟨fun h => Quotient.exact h,fun h => Quotient.sound h⟩
 
 noncomputable def qop (E : List (Eqn ar)) : Alg ar (Q E) :=
   fun f v => cls E (.app f (fun i => (v i).out))
@@ -168,7 +168,7 @@ theorem zero_origin (t : Term ar) (h : (label E C t).1 = 0) :
     next yes =>
       obtain ⟨u,hu,he⟩ := yes.2
       exact ⟨u,hu,cls_eq.mp (he.trans eq)⟩
-    next => omega
+    next => simp at h
 
 theorem protected_zero (closed : Closed C) (t : Term ar) (ht : t ∈ C) :
     (label E C t).1 = 0 := by
@@ -200,7 +200,7 @@ theorem bounded_patch (bad good : ℕ × Q E) (pos : 0 < bad.1) (t : Term ar)
       next =>
         have h := Finset.single_le_sum (f := fun j => (label E C (xs j)).1)
           (fun _ _ => Nat.zero_le _) (Finset.mem_univ i)
-        omega
+        exact lt_of_le_of_lt h (Nat.lt_of_lt_of_le (Nat.lt_add_of_pos_left Nat.one_pos) bound)
     have same (i) : eval (patched E C bad good) (xs i) = label E C (xs i) := by
       rw [ih i (ltchild i).le]
       apply if_neg
@@ -392,7 +392,7 @@ theorem antichain_bound [Fintype S] [DecidableEq S] {E : List (Eqn ar)} {g}
     obtain ⟨hl,hr,_⟩ := (candidates_spec ..).1 he
     obtain ⟨a,ha⟩ := List.mem_iff_get.mp hl
     obtain ⟨b,hb⟩ := List.mem_iff_get.mp hr
-    exact ⟨(a,b),by simpa [L,ha,hb] using h⟩
+    exact ⟨(a,b),by rw [ha,hb]; exact h⟩
   choose p hp using ex
   have inj : Function.Injective p := by
     intro i j eq
@@ -445,8 +445,8 @@ theorem repairs {n} (i j : Fin n) : Implies (base n) (law i j) (goal n) := by
     List.mem_append_left _ (List.mem_ofFn.mpr ⟨i,rfl⟩)
   have r : (act (rgt j),dst n) ∈ base n :=
     List.mem_append_right _ (List.mem_ofFn.mpr ⟨j,rfl⟩)
-  exact .seq (.sym (weaken _ (.given l))) (.seq
-    (.app .map (fun _ => implies_self (base n) (law i j))) (weaken _ (.given r)))
+  have m : Der (law i j :: base n) (act (lft i)) (act (rgt j)) := .app Sym.map (fun _ => implies_self (base n) (law i j))
+  exact .seq (.sym (weaken _ (.given l))) (.seq m (weaken _ (.given r)))
 
 def model {n} (L R : Fin n → ℕ) : Alg (@arity n) ℕ
   | .left i, _ => L i
@@ -468,7 +468,7 @@ theorem strict {n} (i j : Fin n) : ¬ Implies (base n) (goal n) (law i j) := by
     intro e he
     rcases List.mem_cons.mp he with rfl | he
     · rfl
-    · exact model_base .. he) h
+    · exact model_base _ _ _ he) h
   exact Nat.zero_ne_one eq
 
 theorem incomparable {n} (i j k m : Fin n)
@@ -480,7 +480,7 @@ theorem incomparable {n} (i j k m : Fin n)
     rcases List.mem_cons.mp he with rfl | he
     · change L i = R j
       simp [L,R]
-    · exact model_base .. he) h
+    · exact model_base _ _ _ he) h
   by_cases a : k = i <;> by_cases b : m = j <;> simp_all [L,R]
 
 def separating (n : ℕ) : Alg (@arity n) Bool
@@ -488,7 +488,7 @@ def separating (n : ℕ) : Alg (@arity n) Bool
   | .right _, _ => true
   | .src, _ => false
   | .dst, _ => true
-  | .map, xs => xs 0
+  | .map, xs => xs ⟨0,by simp [arity]⟩
 
 theorem missing (n : ℕ) : ¬ Der (base n) (src n) (dst n) := by
   intro h

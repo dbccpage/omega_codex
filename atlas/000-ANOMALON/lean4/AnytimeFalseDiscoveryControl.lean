@@ -139,7 +139,7 @@ theorem stopped_mean_budget {t u q} (d : Prunes t u) (h : Valid t)
   have K := mean_order (f := State.spent) (g := fun s => q * denom s)
     (prune_valid d h) (prune_every d b)
   rw [mean_scale] at K
-  change mean State.v u initial - mean State.spent u initial ≤ 0 at H
+  rw [show balance initial = 0 by norm_num [balance, initial]] at H
   linarith
 
 theorem share_le_count {s : State} (h : 0 ≤ s.v) : share s ≤ s.v := by
@@ -177,7 +177,7 @@ theorem stopped_fixed_cap {t u q} (d : Prunes t u) (h : Valid t)
     (prune_every d cap)
   rw [mean_const] at K
   have H := drift hu initial
-  change mean State.v u initial - mean State.spent u initial ≤ 0 at H
+  rw [show balance initial = 0 by norm_num [balance, initial]] at H
   linarith [mean_share_le_count hu]
 
 -- Linear order in q for bounded horizon: D can be max(depth,1).
