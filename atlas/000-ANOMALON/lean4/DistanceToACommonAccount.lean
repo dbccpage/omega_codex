@@ -3703,6 +3703,719 @@ theorem clash_distance :
 
 end Triangle
 
+open Finset
+
+
+/-! ## 14. Variables with any finite set of values, on the cycle -/
+
+section Values
+
+variable {X : Type} [Fintype X] [DecidableEq X] {n : ℕ} [NeZero n]
+
+theorem tv_le_one {p q : X → X → ℚ} (hp : ∀ a b, 0 ≤ p a b) (hq : ∀ a b, 0 ≤ q a b)
+    (h1 : ∑ a, ∑ b, p a b = 1) (h2 : ∑ a, ∑ b, q a b = 1) : tv p q ≤ 1 := by
+  have h : ∑ a, ∑ b, |p a b - q a b| ≤ ∑ a, ∑ b, (p a b + q a b) :=
+    Finset.sum_le_sum fun a _ => Finset.sum_le_sum fun b _ => by
+      rw [abs_le]; constructor <;> linarith [hp a b, hq a b]
+  simp only [Finset.sum_add_distrib, h1, h2] at h
+  unfold tv; linarith
+
+theorem tv_swap (p q : X → X → ℚ) : tv (fun a b => p b a) (fun a b => q b a) = tv p q := by
+  unfold tv; rw [Finset.sum_comm]
+
+/-- On a cycle it is enough to look at the edges from `i` to `i + 1`. -/
+theorem cycle_tableDist_le (hn : 3 ≤ n) {P : Table (Fin n) X}
+    (hP : IsTable (SimpleGraph.cycleGraph n) P) {μ : (Fin n → X) → ℚ} {d : ℚ} (hd : 0 ≤ d)
+    (h : ∀ i, tv (P i (i + 1)) (tableOf μ i (i + 1)) ≤ d) :
+    tableDist (SimpleGraph.cycleGraph n) P (tableOf μ) ≤ d := by
+  refine tableDist_le_iff.2 ⟨hd, fun i j hij => ?_⟩
+  rcases eq_next_of_adj hn hij with rfl | rfl
+  · exact h i
+  · have h1 : P (j + 1) j = fun a b => P j (j + 1) b a := by
+      funext a b; exact hP.symm _ _ hij.symm b a |>.symm ▸ rfl
+    have h2 : tableOf μ (j + 1) j = fun a b => tableOf μ j (j + 1) b a := by
+      funext a b; exact tableOf_symm μ j (j + 1) b a
+    rw [h1, h2, tv_swap]; exact h j
+
+/-- Cut the cycle at each edge in turn and take the average: the error is spread evenly. -/
+theorem cut_average (hn : 3 ≤ n) {P : Table (Fin n) X}
+    (hP : IsTable (SimpleGraph.cycleGraph n) P) {μ : Fin n → (Fin n → X) → ℚ} {e : ℚ}
+    (hμ : ∀ k, IsAccount (μ k))
+    (h1 : ∀ k i, i ≠ k → tableOf (μ k) i (i + 1) = P i (i + 1))
+    (h2 : ∀ k, tv (P k (k + 1)) (tableOf (μ k) k (k + 1)) ≤ e) :
+    IsAccount (fun x => (∑ k, μ k x) / n) ∧
+      tableDist (SimpleGraph.cycleGraph n) P (tableOf fun x => (∑ k, μ k x) / n) ≤ e / n := by
+  have hn0 : (0 : ℚ) < n := Nat.cast_pos.2 (by omega)
+  have he : 0 ≤ e := (tv_nonneg _ _).trans (h2 0)
+  refine ⟨⟨fun x => div_nonneg (Finset.sum_nonneg fun k _ => (hμ k).nonneg x) hn0.le, ?_⟩,
+    cycle_tableDist_le hn hP (div_nonneg he hn0.le) fun i => ?_⟩
+  · rw [← Finset.sum_div, Finset.sum_comm, Finset.sum_congr rfl fun k _ => (hμ k).total]
+    simp [hn0.ne']
+  · have h3 : ∀ a b, tableOf (fun x => (∑ k, μ k x) / n) i (i + 1) a b
+        = (∑ k, tableOf (μ k) i (i + 1) a b) / n := by
+      intro a b
+      unfold tableOf
+      rw [Finset.sum_comm, Finset.sum_div]
+      refine Finset.sum_congr rfl fun x _ => ?_
+      split_ifs <;> simp
+    have h4 : ∀ a b, P i (i + 1) a b - tableOf (fun x => (∑ k, μ k x) / n) i (i + 1) a b
+        = (P i (i + 1) a b - tableOf (μ i) i (i + 1) a b) / n := by
+      intro a b
+      have h5 : ∑ k, (P i (i + 1) a b - tableOf (μ k) i (i + 1) a b)
+          = P i (i + 1) a b - tableOf (μ i) i (i + 1) a b :=
+        Finset.sum_eq_single i (fun k _ hk => by rw [h1 k i hk.symm, sub_self]) (by simp)
+      rw [h3, ← h5, Finset.sum_sub_distrib]
+      simp only [Finset.sum_const, card_univ, Fintype.card_fin, nsmul_eq_mul]
+      field_simp
+    have h6 : tv (P i (i + 1)) (tableOf (fun x => (∑ k, μ k x) / n) i (i + 1))
+        = tv (P i (i + 1)) (tableOf (μ i) i (i + 1)) / n := by
+      unfold tv
+      simp only [h4, abs_div, abs_of_pos hn0, ← Finset.sum_div]
+      ring
+    rw [h6]
+    exact div_le_div_of_nonneg_right (h2 i) hn0.le
+
+theorem ofNat_inj_of_lt {i j : ℕ} (hi : i < n) (hj : j < n) (h : Fin.ofNat n i = Fin.ofNat n j) :
+    i = j := by
+  have := congrArg Fin.val h
+  simpa [Nat.mod_eq_of_lt hi, Nat.mod_eq_of_lt hj] using this
+
+/-- Draw the variable `w` again so that its pair with `i` is `p`. Pairs without `w` are kept. -/
+theorem extend_account {V : Type} [Fintype V] [DecidableEq V] {μ : (V → X) → ℚ} (hμ : IsAccount μ)
+    {i w : V} (hw : i ≠ w) {p : X → X → ℚ} (hp : ∀ a b, 0 ≤ p a b)
+    (hm : ∀ a, ∑ x, (if x i = a then μ x else 0) = ∑ b, p a b) :
+    ∃ μ', IsAccount μ' ∧ (∀ k l, k ≠ w → l ≠ w → tableOf μ' k l = tableOf μ k l) ∧
+      tableOf μ' i w = p := by
+  let K : (V → X) → X → ℚ := fun x c => p (x i) c / ∑ b, p (x i) b
+  have hK : ∀ x c d, K (Function.update x w c) d = K x d := fun x c d => by
+    simp only [K, Function.update_of_ne hw]
+  have h0 : ∀ x c, 0 ≤ K x c := fun x c =>
+    div_nonneg (hp _ _) (Finset.sum_nonneg fun b _ => hp _ _)
+  have hK1 : ∀ x, μ x ≠ 0 → ∑ c, K x c = 1 := fun x hx => by
+    simp only [K, ← Finset.sum_div]
+    refine div_self fun h => hx (le_antisymm ?_ (hμ.nonneg x))
+    rw [← h, ← hm]
+    have h4 := Finset.single_le_sum (s := univ) (f := fun y => if y i = x i then μ y else 0)
+      (fun y _ => by split_ifs <;> [exact hμ.nonneg y; exact le_rfl]) (mem_univ x)
+    simpa only [ite_true] using h4
+  refine ⟨resample μ w K, isAccount_resample hμ w K hK h0 hK1,
+    fun k l hk hl => tableOf_resample_keep w K hK hK1 hk hl, ?_⟩
+  funext a c
+  rw [tableOf_resample_new _ K hK hw]
+  have h3 : ∀ x : V → X, (if x i = a then μ x * K x c else 0)
+      = (if x i = a then μ x else 0) * (p a c / ∑ b, p a b) := by
+    intro x; split_ifs with h
+    · simp only [K, h]
+    · simp
+  rw [Finset.sum_congr rfl fun x _ => h3 x, ← Finset.sum_mul, hm]
+  by_cases hz : ∑ b, p a b = 0
+  · rw [hz, zero_mul]
+    exact ((Finset.sum_eq_zero_iff_of_nonneg fun b _ => hp _ _).1 hz c (mem_univ c)).symm
+  · field_simp
+
+/-- **An open chain always has an account.** With the pair after `k` left out, the rest of a
+consistent table on the cycle comes from one account, for any finite set of values. -/
+theorem open_chain_account (hn : 3 ≤ n) {P : Table (Fin n) X}
+    (hP : IsTable (SimpleGraph.cycleGraph n) P) (hC : Consistent (SimpleGraph.cycleGraph n) P)
+    (k : Fin n) : ∃ μ, IsAccount μ ∧ ∀ i, i ≠ k → tableOf μ i (i + 1) = P i (i + 1) := by
+  let v : ℕ → Fin n := fun t => k + 1 + Fin.ofNat n t
+  have hv : ∀ t, v (t + 1) = v t + 1 := fun t => by
+    simp only [v]; rw [ofNat_succ, ← add_assoc]
+  have hne : ∀ s t, s < n → t < n → s ≠ t → v s ≠ v t := fun s t hs ht hst h =>
+    hst (ofNat_inj_of_lt hs ht (add_left_cancel h))
+  have main : ∀ t, t < n → ∃ μ, IsAccount μ ∧
+      (∀ j, j < t → tableOf μ (v j) (v j + 1) = P (v j) (v j + 1)) ∧
+      ∀ a, ∑ x, (if x (v t) = a then μ x else 0) = ∑ b, P (v t) (v t + 1) a b := by
+    intro t
+    induction t with
+    | zero =>
+      intro _
+      refine ⟨fun x => ∑ a, if x = fun _ => a then ∑ b, P (v 0) (v 0 + 1) a b else 0,
+        ⟨fun x => Finset.sum_nonneg fun a _ => ?_, ?_⟩, fun j hj => absurd hj (Nat.not_lt_zero j),
+        fun a => ?_⟩
+      · split_ifs
+        · exact Finset.sum_nonneg fun b _ => hP.nonneg _ _ (adj_next hn _) _ _
+        · exact le_rfl
+      · rw [Finset.sum_comm]
+        simp only [Finset.sum_ite_eq', Finset.mem_univ, ite_true]
+        exact hP.total _ _ (adj_next hn _)
+      · have h1 : ∀ x : Fin n → X, (if x (v 0) = a then
+            ∑ a, (if x = fun _ => a then ∑ b, P (v 0) (v 0 + 1) a b else 0) else 0)
+            = if x = fun _ => a then ∑ b, P (v 0) (v 0 + 1) a b else 0 := by
+          intro x
+          split_ifs with h1 h2 h2
+          · rw [Finset.sum_eq_single a (fun c _ hc => ite_eq_right fun h => hc ?_) (by simp)]
+            · rw [ite_eq_left h2]
+            · rw [h] at h1; exact h1
+          · refine Finset.sum_eq_zero fun c _ => ite_eq_right fun h => h2 ?_
+            rw [h] at h1 ⊢; rw [← h1]
+          · exact absurd (by rw [h2]) h1
+          · rfl
+        rw [Finset.sum_congr rfl fun x _ => h1 x]
+        simp
+    | succ t ih =>
+      intro ht
+      obtain ⟨μ, hμ, h1, h2⟩ := ih (by omega)
+      have hadj := adj_next hn (v t)
+      have hw : v t ≠ v t + 1 := hadj.ne
+      obtain ⟨ν, hν, h3, hnew⟩ := extend_account hμ hw (hP.nonneg _ _ hadj) h2
+      refine ⟨ν, hν, fun j hj => ?_, fun a => ?_⟩
+      · rcases Nat.lt_succ_iff_lt_or_eq.1 hj with hj | rfl
+        · rw [h3, h1 j hj]
+          · rw [← hv]; exact hne _ _ (by omega) (by omega) (by omega)
+          · rw [← hv, ← hv]; exact hne _ _ (by omega) (by omega) (by omega)
+        · exact hnew
+      · rw [hv]
+        have h4 := tableOf_margin ν (v t + 1) (v t) a
+        rw [← h4, ← hC _ _ _ hadj.symm (adj_next hn _) a]
+        refine Finset.sum_congr rfl fun b _ => ?_
+        rw [tableOf_symm, hnew, hP.symm _ _ hadj]
+  obtain ⟨μ, hμ, h1, _⟩ := main (n - 1) (by omega)
+  refine ⟨μ, hμ, fun i hi => ?_⟩
+  have h3 : v (i - (k + 1)).val = i := by
+    simp only [v]; rw [ofNat_val']; abel
+  have h4 : (i - (k + 1)).val < n - 1 := by
+    have h5 := (i - (k + 1)).isLt
+    by_contra h6
+    have h7 : (i - (k + 1)).val = n - 1 := by omega
+    have h8 := hv (n - 1)
+    rw [show n - 1 + 1 = n by omega, ← h7, h3] at h8
+    refine hi (add_right_cancel (b := 1) ?_)
+    rw [← h8]
+    simp only [v]
+    rw [show Fin.ofNat n n = 0 by apply Fin.ext; simp, add_zero]
+  have h9 := h1 _ h4
+  rwa [h3] at h9
+
+/-- **A bound that does not depend on the number of values.** Every consistent table on a cycle of
+length `n` lies within `1 / n` of an account. -/
+theorem cycle_distance_le (hn : 3 ≤ n) {P : Table (Fin n) X}
+    (hP : IsTable (SimpleGraph.cycleGraph n) P) (hC : Consistent (SimpleGraph.cycleGraph n) P) :
+    ∃ μ, IsAccount μ ∧ tableDist (SimpleGraph.cycleGraph n) P (tableOf μ) ≤ 1 / n := by
+  choose μ h1 h2 using open_chain_account hn hP hC
+  refine ⟨_, cut_average hn hP h1 h2 fun k => ?_⟩
+  exact tv_le_one (hP.nonneg _ _ (adj_next hn k)) (tableOf_nonneg (h1 k).nonneg _ _)
+    (hP.total _ _ (adj_next hn k)) ((tableOf_total _ _ _).trans (h1 k).total)
+
+/-! ### Tables that follow bijections -/
+
+/-- An account made of the assignments `f c` with weights `w c`. -/
+def spread {C : Type} [Fintype C] (w : C → ℚ) (f : C → Fin n → X) : (Fin n → X) → ℚ :=
+  fun x => ∑ c, if f c = x then w c else 0
+
+theorem isAccount_spread {C : Type} [Fintype C] {w : C → ℚ} (h0 : ∀ c, 0 ≤ w c)
+    (h1 : ∑ c, w c = 1) (f : C → Fin n → X) : IsAccount (spread w f) := by
+  refine ⟨fun x => Finset.sum_nonneg fun c _ => by split_ifs <;> [exact h0 c; exact le_rfl], ?_⟩
+  unfold spread
+  rw [Finset.sum_comm, ← h1]
+  exact Finset.sum_congr rfl fun c _ => by simp
+
+theorem tableOf_spread {C : Type} [Fintype C] (w : C → ℚ) (f : C → Fin n → X) (i j : Fin n)
+    (a b : X) : tableOf (spread w f) i j a b = ∑ c, if f c i = a ∧ f c j = b then w c else 0 := by
+  unfold tableOf spread
+  have h : ∀ x : Fin n → X, (if x i = a ∧ x j = b then ∑ c, (if f c = x then w c else 0) else 0)
+      = ∑ c, if f c = x then (if f c i = a ∧ f c j = b then w c else 0) else 0 := by
+    intro x
+    split_ifs with h
+    · refine Finset.sum_congr rfl fun c _ => ?_
+      split_ifs with h1 h2 h2
+      · rfl
+      · exact absurd (h1 ▸ h) h2
+      · rfl
+    · refine (Finset.sum_eq_zero fun c _ => ?_).symm
+      split_ifs with h1 h2
+      · exact absurd (h1 ▸ h2) h
+      · rfl
+      · rfl
+  rw [Finset.sum_congr rfl fun x _ => h x, Finset.sum_comm]
+  exact Finset.sum_congr rfl fun c _ => by simp
+
+/-- Two pairs drawn from one source differ in total variation by at most the weight on which they
+differ. -/
+theorem tv_coupled {C : Type} [Fintype C] {w : C → ℚ} (h0 : ∀ c, 0 ≤ w c) (u v u' v' : C → X) :
+    tv (fun a b => ∑ c, if u c = a ∧ v c = b then w c else 0)
+      (fun a b => ∑ c, if u' c = a ∧ v' c = b then w c else 0)
+      ≤ ∑ c, if u c = u' c ∧ v c = v' c then 0 else w c := by
+  have h1 : ∀ a b, |(∑ c, if u c = a ∧ v c = b then w c else 0)
+      - ∑ c, if u' c = a ∧ v' c = b then w c else 0|
+      ≤ ∑ c, if u c = u' c ∧ v c = v' c then 0 else
+        (if u c = a ∧ v c = b then w c else 0) + if u' c = a ∧ v' c = b then w c else 0 := by
+    intro a b
+    rw [← Finset.sum_sub_distrib]
+    refine (Finset.abs_sum_le_sum_abs _ _).trans (Finset.sum_le_sum fun c _ => ?_)
+    by_cases h : u c = u' c ∧ v c = v' c
+    · rw [ite_eq_left h, h.1, h.2, sub_self, abs_zero]
+    · rw [ite_eq_right h, abs_le]
+      have := h0 c
+      constructor <;> split_ifs <;> linarith
+  have h2 := Finset.sum_le_sum fun a (_ : a ∈ univ) => Finset.sum_le_sum fun b (_ : b ∈ univ) => h1 a b
+  have h3 : ∑ a, ∑ b, ∑ c, (if u c = u' c ∧ v c = v' c then 0 else
+        (if u c = a ∧ v c = b then w c else 0) + if u' c = a ∧ v' c = b then w c else 0)
+      = ∑ c, if u c = u' c ∧ v c = v' c then 0 else 2 * w c := by
+    have one : ∀ (p q : X) (z : ℚ), ∑ a, ∑ b, (if p = a ∧ q = b then z else 0) = z := by
+      intro p q z
+      rw [Finset.sum_eq_single p (fun a _ ha => by simp [ha.symm]) (by simp),
+        Finset.sum_eq_single q (fun b _ hb => by simp [hb.symm]) (by simp)]
+      simp
+    rw [Finset.sum_congr rfl fun a _ => Finset.sum_comm, Finset.sum_comm]
+    refine Finset.sum_congr rfl fun c _ => ?_
+    by_cases h : u c = u' c ∧ v c = v' c
+    · simp [h]
+    · simp only [ite_eq_right h, Finset.sum_add_distrib, one]; ring
+  rw [h3] at h2
+  have h4 : ∑ c, (if u c = u' c ∧ v c = v' c then 0 else 2 * w c)
+      = 2 * ∑ c, if u c = u' c ∧ v c = v' c then 0 else w c := by
+    rw [Finset.mul_sum]; exact Finset.sum_congr rfl fun c _ => by split_ifs <;> ring
+  unfold tv
+  linarith
+
+theorem tableOf_event (ν : (Fin n → X) → ℚ) (i j : Fin n) (R : X → X → Prop)
+    [∀ a b, Decidable (R a b)] : ∑ a, ∑ b, (if R a b then tableOf ν i j a b else 0)
+      = ∑ x, if R (x i) (x j) then ν x else 0 := by
+  have h : ∀ a b, (if R a b then tableOf ν i j a b else 0)
+      = ∑ x, if x i = a ∧ x j = b then (if R (x i) (x j) then ν x else 0) else 0 := by
+    intro a b
+    unfold tableOf
+    split_ifs with h
+    · refine Finset.sum_congr rfl fun x _ => ?_
+      split_ifs with h1 h2 h2
+      · rfl
+      · exact absurd (h1.1 ▸ h1.2 ▸ h) h2
+      · rfl
+    · refine (Finset.sum_eq_zero fun x _ => ?_).symm
+      split_ifs with h1 h2
+      · exact absurd (h1.1 ▸ h1.2 ▸ h2) h
+      · rfl
+      · rfl
+  simp only [h]
+  rw [Finset.sum_congr rfl fun a _ => Finset.sum_comm, Finset.sum_comm]
+  refine Finset.sum_congr rfl fun x _ => ?_
+  rw [Finset.sum_eq_single (x i) (fun a _ ha => by simp [ha.symm]) (by simp),
+    Finset.sum_eq_single (x j) (fun b _ hb => by simp [hb.symm]) (by simp)]
+  simp
+
+/-- Follow the bijections `π` for `k` steps from the vertex `0`. -/
+def carry (π : Fin n → X ≃ X) : ℕ → X ≃ X
+  | 0 => Equiv.refl X
+  | k + 1 => (carry π k).trans (π (Fin.ofNat n k))
+
+theorem carry_last {π : Fin n → X ≃ X} {i : Fin n} (h : i.val + 1 = n) :
+    carry π n = (carry π i.val).trans (π i) := by
+  have h1 : ∀ m, m = i.val + 1 → carry π m = (carry π i.val).trans (π i) := by
+    rintro _ rfl; rw [carry, ofNat_val']
+  exact h1 n h.symm
+
+/-- The probability that one trip round the cycle does not return to its start. -/
+def movedMass (P : Table (Fin n) X) (π : Fin n → X ≃ X) : ℚ :=
+  ∑ a, if carry π n a = a then 0 else ∑ b, P 0 (0 + 1) a b
+
+section Follow
+
+variable {P : Table (Fin n) X} {π : Fin n → X ≃ X}
+
+theorem follow_pair (hn : 3 ≤ n) (hπ : ∀ i a b, P i (i + 1) a b ≠ 0 → b = π i a) (i : Fin n)
+    (a b : X) : P i (i + 1) a b = if b = π i a then ∑ b, P i (i + 1) a b else 0 := by
+  split_ifs with h
+  · subst h
+    exact (Finset.sum_eq_single (π i a) (fun b _ hb => by
+      by_contra h; exact hb (hπ i a b h)) (by simp)).symm
+  · by_contra h'; exact h (hπ i a b h')
+
+/-- Each step carries the single distribution to the next one. -/
+theorem follow_step (hn : 3 ≤ n) (hP : IsTable (SimpleGraph.cycleGraph n) P)
+    (hC : Consistent (SimpleGraph.cycleGraph n) P)
+    (hπ : ∀ i a b, P i (i + 1) a b ≠ 0 → b = π i a) (i : Fin n) (a : X) :
+    ∑ b, P (i + 1) (i + 1 + 1) (π i a) b = ∑ b, P i (i + 1) a b := by
+  rw [← hC _ _ _ (adj_next hn i).symm (adj_next hn (i + 1)) (π i a)]
+  rw [Finset.sum_congr rfl fun b _ => hP.symm _ _ (adj_next hn i) b (π i a)]
+  rw [Finset.sum_eq_single a (fun c _ hc => ?_) (by simp)]
+  · rw [follow_pair hn hπ i a, ite_eq_left rfl]
+  · by_contra h; exact hc ((π i).injective (hπ i c _ h)).symm
+
+theorem follow_around (hn : 3 ≤ n) (hP : IsTable (SimpleGraph.cycleGraph n) P)
+    (hC : Consistent (SimpleGraph.cycleGraph n) P)
+    (hπ : ∀ i a b, P i (i + 1) a b ≠ 0 → b = π i a) (k : ℕ) (a : X) :
+    ∑ b, P (Fin.ofNat n k) (Fin.ofNat n k + 1) (carry π k a) b = ∑ b, P 0 (0 + 1) a b := by
+  induction k with
+  | zero => rw [show Fin.ofNat n 0 = 0 by apply Fin.ext; simp]; rfl
+  | succ k ih => rw [ofNat_succ, ← ih]; exact follow_step hn hP hC hπ _ _
+
+/-- The values at `i` when the trip that starts at `0` breaks the pair after `k`. -/
+def cutTurn (π : Fin n → X ≃ X) (k i : Fin n) : X ≃ X :=
+  if i.val ≤ k.val then carry π i.val else (carry π n).symm.trans (carry π i.val)
+
+theorem cutTurn_next (hn : 3 ≤ n) {k i : Fin n} (h : i ≠ k) (c : X) :
+    cutTurn π k (i + 1) c = π i (cutTurn π k i c) := by
+  have h1 : i.val ≠ k.val := fun h' => h (Fin.ext h')
+  rcases next_val hn i with ⟨h2, h3⟩ | ⟨h2, h3⟩
+  · have h4 : carry π (i.val + 1) = (carry π i.val).trans (π i) := by
+      rw [carry, ofNat_val']
+    unfold cutTurn
+    rw [h3, h4]
+    by_cases h5 : i.val ≤ k.val
+    · rw [ite_eq_left h5, ite_eq_left (by omega)]; rfl
+    · rw [ite_eq_right h5, ite_eq_right (by omega)]; rfl
+  · have h4 : carry π n = (carry π i.val).trans (π i) := carry_last h2
+    have h5 := k.isLt
+    unfold cutTurn
+    rw [h3, ite_eq_left (Nat.zero_le _), ite_eq_right (by omega)]
+    change c = ((carry π i.val).trans (π i)) ((carry π n).symm c)
+    rw [← h4, Equiv.apply_symm_apply]
+
+theorem follow_cutTurn (hn : 3 ≤ n) (hP : IsTable (SimpleGraph.cycleGraph n) P)
+    (hC : Consistent (SimpleGraph.cycleGraph n) P)
+    (hπ : ∀ i a b, P i (i + 1) a b ≠ 0 → b = π i a) (k i : Fin n) (c : X) :
+    ∑ b, P i (i + 1) (cutTurn π k i c) b = ∑ b, P 0 (0 + 1) c b := by
+  have h1 := fun c => follow_around hn hP hC hπ i.val c
+  rw [ofNat_val'] at h1
+  unfold cutTurn
+  split_ifs
+  · exact h1 c
+  · refine (h1 _).trans ?_
+    have h2 := follow_around hn hP hC hπ n ((carry π n).symm c)
+    rw [show Fin.ofNat n n = 0 by apply Fin.ext; simp, Equiv.apply_symm_apply] at h2
+    exact h2.symm
+
+theorem cutTurn_table (hn : 3 ≤ n) (hP : IsTable (SimpleGraph.cycleGraph n) P)
+    (hC : Consistent (SimpleGraph.cycleGraph n) P)
+    (hπ : ∀ i a b, P i (i + 1) a b ≠ 0 → b = π i a) (k i : Fin n) (a b : X) :
+    P i (i + 1) a b = ∑ c, if cutTurn π k i c = a ∧ π i (cutTurn π k i c) = b
+      then ∑ b, P 0 (0 + 1) c b else 0 := by
+  rw [follow_pair hn hπ]
+  refine Eq.symm ?_
+  rw [Finset.sum_eq_single ((cutTurn π k i).symm a) (fun c _ hc => ?_) (by simp)]
+  · rw [Equiv.apply_symm_apply, ← follow_cutTurn hn hP hC hπ k i, Equiv.apply_symm_apply]
+    simp only [true_and, eq_comm]
+  · refine ite_eq_right fun h => hc ?_
+    rw [← h.1, Equiv.symm_apply_apply]
+
+/-- **Tables that follow bijections, upper half.** Break the trip once, at a random pair. -/
+theorem follow_upper (hn : 3 ≤ n) (hP : IsTable (SimpleGraph.cycleGraph n) P)
+    (hC : Consistent (SimpleGraph.cycleGraph n) P)
+    (hπ : ∀ i a b, P i (i + 1) a b ≠ 0 → b = π i a) :
+    ∃ μ, IsAccount μ ∧
+      tableDist (SimpleGraph.cycleGraph n) P (tableOf μ) ≤ movedMass P π / n := by
+  have h0 : ∀ c, 0 ≤ ∑ b, P 0 (0 + 1) c b := fun c =>
+    Finset.sum_nonneg fun b _ => hP.nonneg _ _ (adj_next hn 0) _ _
+  let μ : Fin n → (Fin n → X) → ℚ := fun k =>
+    spread (fun c => ∑ b, P 0 (0 + 1) c b) fun c i => cutTurn π k i c
+  have h1 : ∀ k, IsAccount (μ k) := fun k => isAccount_spread h0 (hP.total _ _ (adj_next hn 0)) _
+  refine ⟨_, cut_average hn hP h1 (fun k i hik => ?_) fun k => ?_⟩
+  · funext a b
+    rw [tableOf_spread, cutTurn_table hn hP hC hπ k i a b]
+    simp only [cutTurn_next hn hik]
+  · have h2 : P k (k + 1) = fun a b => ∑ c, if cutTurn π k k c = a ∧ π k (cutTurn π k k c) = b
+        then ∑ b, P 0 (0 + 1) c b else 0 := by
+      funext a b; exact cutTurn_table hn hP hC hπ k k a b
+    have h3 : tableOf (μ k) k (k + 1) = fun a b => ∑ c, if cutTurn π k k c = a ∧
+        cutTurn π k (k + 1) c = b then ∑ b, P 0 (0 + 1) c b else 0 := by
+      funext a b; exact tableOf_spread _ _ _ _ _ _
+    rw [h2, h3]
+    refine (tv_coupled h0 _ _ _ _).trans (Finset.sum_le_sum fun c _ => ?_)
+    by_cases h4 : carry π n c = c
+    · rw [ite_eq_left h4]
+      refine (ite_eq_left ⟨rfl, ?_⟩).le
+      have h5 : (carry π n).symm c = c := by rw [Equiv.symm_apply_eq]; exact h4.symm
+      have h6 : cutTurn π k k c = carry π k.val c := by unfold cutTurn; simp
+      rw [h6]
+      rcases next_val hn k with ⟨h7, h8⟩ | ⟨h7, h8⟩
+      · unfold cutTurn
+        rw [h8, ite_eq_right (by omega), carry, ofNat_val']
+        change _ = π k (carry π k.val ((carry π n).symm c))
+        rw [h5]
+      · unfold cutTurn
+        rw [h8, ite_eq_left (Nat.zero_le _)]
+        have h9 : carry π n = (carry π k.val).trans (π k) := carry_last h7
+        rw [h9] at h4
+        exact h4
+    · rw [ite_eq_right h4]
+      split_ifs
+      · exact h0 c
+      · exact le_rfl
+
+/-- `a` lies at `i` on a trip that does not return to its start. -/
+def Moved (π : Fin n → X ≃ X) (i : Fin n) (a : X) : Prop :=
+  carry π n ((carry π i.val).symm a) ≠ (carry π i.val).symm a
+
+instance (π : Fin n → X ≃ X) (i : Fin n) (a : X) : Decidable (Moved π i a) := by
+  unfold Moved; infer_instance
+
+theorem moved_next (hn : 3 ≤ n) {i : Fin n} {a : X} (h : Moved π i a) : Moved π (i + 1) (π i a) := by
+  unfold Moved at h ⊢
+  rcases next_val hn i with ⟨h2, h3⟩ | ⟨h2, h3⟩
+  · rw [h3, carry, ofNat_val']
+    simpa using h
+  · have h4 : carry π n = (carry π i.val).trans (π i) := carry_last h2
+    have h5 : π i a = carry π n ((carry π i.val).symm a) := by rw [h4]; simp
+    rw [h3, h5]
+    change carry π n (carry π n _) ≠ carry π n _
+    exact fun h' => h ((carry π n).injective h')
+
+/-- No assignment keeps every pair of a trip that does not return. -/
+theorem moved_breaks (hn : 3 ≤ n) (x : Fin n → X)
+    (h : ∀ i, Moved π i (x i) → x (i + 1) = π i (x i)) (i : Fin n) : ¬ Moved π i (x i) := by
+  intro hi
+  have h1 : ∀ k : ℕ, Moved π (i + Fin.ofNat n k) (x (i + Fin.ofNat n k)) := by
+    intro k
+    induction k with
+    | zero => rwa [show Fin.ofNat n 0 = 0 by apply Fin.ext; simp, add_zero]
+    | succ k ih => rw [ofNat_succ, ← add_assoc, h _ ih]; exact moved_next hn ih
+  have h2 : ∀ j, Moved π j (x j) := fun j => by
+    have := h1 (j - i).val
+    rwa [ofNat_val', add_sub_cancel] at this
+  have h3 : ∀ k, x (Fin.ofNat n k) = carry π k (x 0) := by
+    intro k
+    induction k with
+    | zero => rw [show Fin.ofNat n 0 = 0 by apply Fin.ext; simp]; rfl
+    | succ k ih => rw [ofNat_succ, h _ (h2 _), ih]; rfl
+  have h4 := h3 n
+  rw [show Fin.ofNat n n = 0 by apply Fin.ext; simp] at h4
+  exact h2 0 h4.symm
+
+/-- **Tables that follow bijections: the exact distance.** It is the probability that a trip round
+the cycle does not return, divided by the number of edges. -/
+theorem follow_distance (hn : 3 ≤ n) (hP : IsTable (SimpleGraph.cycleGraph n) P)
+    (hC : Consistent (SimpleGraph.cycleGraph n) P)
+    (hπ : ∀ i a b, P i (i + 1) a b ≠ 0 → b = π i a) :
+    IsDistance (SimpleGraph.cycleGraph n) P (movedMass P π / n) := by
+  obtain ⟨μ, hμ, hle⟩ := follow_upper hn hP hC hπ
+  refine isDistance_of hμ hle fun ν hν => ?_
+  have hn0 : (0 : ℚ) < n := Nat.cast_pos.2 (by omega)
+  have hn1 : (1 : ℚ) ≤ n := by exact_mod_cast (by omega : 1 ≤ n)
+  have htot : ∀ i, ∑ a, ∑ b, P i (i + 1) a b = ∑ a, ∑ b, tableOf ν i (i + 1) a b := fun i => by
+    rw [hP.total _ _ (adj_next hn i), tableOf_total, hν.total]
+  -- the kept and the broken pairs on trips that do not return
+  have hkept : ∀ i, ∑ a, ∑ b, (if Moved π i a ∧ b = π i a then P i (i + 1) a b else 0)
+      = movedMass P π := by
+    intro i
+    have h1 : ∀ a, ∑ b, (if Moved π i a ∧ b = π i a then P i (i + 1) a b else 0)
+        = if Moved π i a then ∑ b, P i (i + 1) a b else 0 := by
+      intro a
+      split_ifs with h
+      · refine Finset.sum_congr rfl fun b _ => ?_
+        simp only [h, true_and]
+        split_ifs with h2
+        · rfl
+        · by_contra h3; exact h2 (hπ i a b (Ne.symm h3))
+      · simp [h]
+    rw [Finset.sum_congr rfl fun a _ => h1 a, ← (carry π i.val).sum_comp]
+    unfold movedMass
+    refine Finset.sum_congr rfl fun c _ => ?_
+    have h2 := follow_around hn hP hC hπ i.val c
+    rw [ofNat_val'] at h2
+    rw [h2]
+    have h4 : Moved π i (carry π i.val c) ↔ ¬ carry π n c = c := by
+      unfold Moved; rw [Equiv.symm_apply_apply]
+    by_cases h3 : carry π n c = c
+    · rw [ite_eq_left h3, ite_eq_right fun h => h4.1 h h3]
+    · rw [ite_eq_right h3, ite_eq_left (h4.2 h3)]
+  have hbroken : ∀ i, ∑ a, ∑ b, (if Moved π i a ∧ b ≠ π i a then P i (i + 1) a b else 0) = 0 := by
+    intro i
+    refine Finset.sum_eq_zero fun a _ => Finset.sum_eq_zero fun b _ => ?_
+    split_ifs with h
+    · by_contra h2; exact h.2 (hπ i a b h2)
+    · rfl
+  have hedge : ∀ i, movedMass P π
+      - ∑ x, (if Moved π i (x i) ∧ x (i + 1) = π i (x i) then ν x else 0)
+      + (n - 1) * ∑ x, (if Moved π i (x i) ∧ x (i + 1) ≠ π i (x i) then ν x else 0)
+      ≤ n * tableDist (SimpleGraph.cycleGraph n) P (tableOf ν) := by
+    intro i
+    have h1 := event_le_tv (htot i) fun a b => Moved π i a ∧ b = π i a
+    have h2 := event_le_tv (htot i).symm fun a b => Moved π i a ∧ b ≠ π i a
+    rw [hkept, tableOf_event ν i (i + 1) fun a b => Moved π i a ∧ b = π i a] at h1
+    rw [hbroken, tableOf_event ν i (i + 1) fun a b => Moved π i a ∧ b ≠ π i a, tv_comm] at h2
+    have h3 := tv_le_tableDist P (tableOf ν) (adj_next hn i)
+    have h4 := mul_le_mul_of_nonneg_left (h2.trans h3) (sub_nonneg.2 hn1)
+    linarith
+  have hcount : ∑ i : Fin n, ∑ x, (if Moved π i (x i) ∧ x (i + 1) = π i (x i) then ν x else 0)
+      ≤ (n - 1) * ∑ i : Fin n, ∑ x, (if Moved π i (x i) ∧ x (i + 1) ≠ π i (x i) then ν x else 0) := by
+    rw [Finset.sum_comm, Finset.sum_comm (f := fun (i : Fin n) (x : Fin n → X) =>
+      if Moved π i (x i) ∧ x (i + 1) ≠ π i (x i) then ν x else 0), Finset.mul_sum]
+    refine Finset.sum_le_sum fun x _ => ?_
+    have hx := hν.nonneg x
+    by_cases h : ∃ i, Moved π i (x i) ∧ x (i + 1) ≠ π i (x i)
+    · obtain ⟨j, hj⟩ := h
+      have h1 : ν x ≤ ∑ i : Fin n, if Moved π i (x i) ∧ x (i + 1) ≠ π i (x i) then ν x else 0 := by
+        have h2 := Finset.single_le_sum (s := univ)
+          (f := fun i : Fin n => if Moved π i (x i) ∧ x (i + 1) ≠ π i (x i) then ν x else 0)
+          (fun i _ => by split_ifs <;> [exact hx; exact le_rfl]) (mem_univ j)
+        simp only [ite_eq_left hj] at h2
+        exact h2
+      have h3 : ∑ i : Fin n, (if Moved π i (x i) ∧ x (i + 1) = π i (x i) then ν x else 0)
+          ≤ (n - 1) * ν x := by
+        rw [← Finset.add_sum_erase _ _ (mem_univ j), ite_eq_right fun h' => hj.2 h'.2, zero_add]
+        refine (Finset.sum_le_card_nsmul _ _ (ν x) fun i _ => by
+          split_ifs <;> [exact le_rfl; exact hx]).trans ?_
+        rw [Finset.card_erase_of_mem (mem_univ j), card_univ, Fintype.card_fin, nsmul_eq_mul,
+          Nat.cast_sub (by omega), Nat.cast_one]
+      exact h3.trans (mul_le_mul_of_nonneg_left h1 (sub_nonneg.2 hn1))
+    · have h1 : ∀ i, Moved π i (x i) → x (i + 1) = π i (x i) := fun i hi => by
+        by_contra h2; exact h ⟨i, hi, h2⟩
+      have h2 := moved_breaks hn x h1
+      simp [h2]
+  have hsum := Finset.sum_le_sum fun i (_ : i ∈ (univ : Finset (Fin n))) => hedge i
+  simp only [Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum, Finset.sum_const,
+    card_univ, Fintype.card_fin, nsmul_eq_mul] at hsum
+  rw [div_le_iff₀ hn0]
+  have h5 : (n : ℚ) * movedMass P π
+      ≤ n * (n * tableDist (SimpleGraph.cycleGraph n) P (tableOf ν)) := by linarith
+  have h6 := le_of_mul_le_mul_left h5 hn0
+  linarith
+
+end Follow
+
+/-! ### The bound `1 / n` is reached for every number of values -/
+
+/-- All `m + 2` values equally likely; the pair after `0` moves every value up by one, all other
+pairs agree. -/
+def shiftTable (m n : ℕ) [NeZero n] : Table (Fin n) (Fin (m + 2)) := fun i j a b =>
+  if (if i = 0 ∧ j = 1 then b = a + 1 else if i = 1 ∧ j = 0 then a = b + 1 else a = b)
+    then 1 / (m + 2) else 0
+
+theorem shift_distance (m : ℕ) (hn : 3 ≤ n) :
+    IsTable (SimpleGraph.cycleGraph n) (shiftTable m n) ∧
+      Consistent (SimpleGraph.cycleGraph n) (shiftTable m n) ∧
+      IsDistance (SimpleGraph.cycleGraph n) (shiftTable m n) (1 / n) := by
+  have hm : (0 : ℚ) < m + 2 := by positivity
+  have h10 : (1 : Fin n) ≠ 0 := fun h => by
+    have := congrArg Fin.val h
+    rw [Fin.val_one', Nat.mod_eq_of_lt (by omega)] at this
+    simp at this
+  have h01 : (0 : Fin n) ≠ 1 := h10.symm
+  have hmargin : ∀ i j a, ∑ b, shiftTable m n i j a b = 1 / (m + 2) := by
+    intro i j a
+    unfold shiftTable
+    by_cases h1 : i = 0 ∧ j = 1
+    · simp [h1]
+    · by_cases h2 : i = 1 ∧ j = 0
+      · have h3 : ∀ b, a = b + 1 ↔ b = a - 1 := fun b => by rw [eq_sub_iff_add_eq, eq_comm]
+        simp only [ite_eq_right h1, ite_eq_left h2, h3]
+        simp
+      · simp only [ite_eq_right h1, ite_eq_right h2]; simp
+  have hT : IsTable (SimpleGraph.cycleGraph n) (shiftTable m n) := by
+    refine ⟨fun i j _ a b => ?_, fun i j _ => ?_, fun i j _ a b => ?_⟩
+    · unfold shiftTable; split_ifs <;> positivity
+    · simp only [hmargin, Finset.sum_const, card_univ, Fintype.card_fin, nsmul_eq_mul]
+      push_cast; field_simp
+    · unfold shiftTable
+      by_cases h1 : i = 0 ∧ j = 1
+      · simp [h1, h01, h10]
+      · by_cases h2 : i = 1 ∧ j = 0
+        · simp [h2, h01, h10]
+        · have h3 : ¬ (j = 0 ∧ i = 1) := fun h => h2 ⟨h.2, h.1⟩
+          have h4 : ¬ (j = 1 ∧ i = 0) := fun h => h1 ⟨h.2, h.1⟩
+          simp only [ite_eq_right h1, ite_eq_right h2, ite_eq_right h3, ite_eq_right h4, eq_comm]
+  have hC : Consistent (SimpleGraph.cycleGraph n) (shiftTable m n) := fun i j k _ _ a => by
+    rw [hmargin, hmargin]
+  let π : Fin n → Fin (m + 2) ≃ Fin (m + 2) := fun i =>
+    if i = 0 then Equiv.addRight 1 else Equiv.refl _
+  have hπ : ∀ i a b, shiftTable m n i (i + 1) a b ≠ 0 → b = π i a := by
+    intro i a b h
+    unfold shiftTable at h
+    by_cases h1 : i = 0
+    · subst h1
+      simp only [zero_add, and_self, ite_true] at h
+      by_contra h2
+      exact h (ite_eq_right fun h3 => h2 (by simp [π, h3]))
+    · have h2 : ¬ (i = 1 ∧ i + 1 = 0) := by
+        rintro ⟨rfl, h2⟩
+        have := congrArg Fin.val h2
+        rcases next_val hn (1 : Fin n) with ⟨h3, h4⟩ | ⟨h3, h4⟩
+        · rw [h4] at this; simp at this
+        · rw [Fin.val_one', Nat.mod_eq_of_lt (by omega)] at h3; omega
+      have h5 : ¬ (i = 0 ∧ i + 1 = 1) := fun h3 => h1 h3.1
+      simp only [ite_eq_right h5, ite_eq_right h2] at h
+      by_contra h3
+      exact h (ite_eq_right fun h4 => h3 (by simp [π, h1, h4]))
+  have hcarry : ∀ k, k < n → ∀ a, carry π (k + 1) a = a + 1 := by
+    intro k
+    induction k with
+    | zero =>
+      intro _ a
+      simp [carry, π]
+    | succ k ih =>
+      intro hk a
+      have h1 : Fin.ofNat n (k + 1) ≠ 0 := fun h => by
+        have := ofNat_inj_of_lt (n := n) hk (by omega : 0 < n)
+          (h.trans (by apply Fin.ext; simp))
+        omega
+      change π (Fin.ofNat n (k + 1)) (carry π (k + 1) a) = _
+      rw [ih (by omega)]
+      simp only [π, ite_eq_right h1, Equiv.refl_apply]
+  have h := follow_distance hn hT hC hπ
+  have hw : movedMass (shiftTable m n) π = 1 := by
+    unfold movedMass
+    have h1 : ∀ a, carry π n a ≠ a := fun a => by
+      have h2 := hcarry (n - 1) (by omega) a
+      rw [show n - 1 + 1 = n by omega] at h2
+      rw [h2]
+      simp
+    simp only [h1, ite_false, hmargin, Finset.sum_const, card_univ, Fintype.card_fin, nsmul_eq_mul]
+    push_cast; field_simp
+  rw [hw] at h
+  exact ⟨hT, hC, h⟩
+
+/-- **The largest distance on a cycle of length `n` is `1 / n`, for every number of values from two
+up.** -/
+theorem greatest_cycle_distance (m : ℕ) (hn : 3 ≤ n) :
+    IsGreatest {d | ∃ P : Table (Fin n) (Fin (m + 2)), IsTable (SimpleGraph.cycleGraph n) P ∧
+      Consistent (SimpleGraph.cycleGraph n) P ∧ IsDistance (SimpleGraph.cycleGraph n) P d}
+      (1 / n : ℚ) := by
+  refine ⟨⟨shiftTable m n, shift_distance m hn⟩, ?_⟩
+  rintro d ⟨P, hP, hC, hd⟩
+  obtain ⟨μ, hμ, h⟩ := cycle_distance_le hn hP hC
+  exact (hd.le hμ).trans h
+
+end Values
+
+open Finset
+
+
+/-! ## 15. Instances, and what stays open -/
+
+/-- With as many vertices as parts, a clique minor means that all pairs are joined. -/
+theorem eq_top_of_minor {V : Type} [Fintype V] {G : SimpleGraph V} {k : ℕ}
+    (h : HasCliqueMinor G k) (hV : Fintype.card V = k) : G = ⊤ := by
+  obtain ⟨B, h1, h2, h3⟩ := h
+  have hr : ∀ i, ∃ r, r ∈ B i := fun i => (h1 i).nonempty.elim fun v => ⟨v.1, v.2⟩
+  choose r hr using hr
+  have part : ∀ i j, r j ∈ B i → j = i := fun i j hj => by
+    by_contra hne; exact Set.disjoint_left.1 (h2 j i hne) (hr j) hj
+  have hinj : Function.Injective r := fun i j hij => part j i (hij ▸ hr j)
+  have hbij := (Fintype.bijective_iff_injective_and_card r).2 ⟨hinj, by simp [hV]⟩
+  ext v w
+  refine ⟨fun h => h.ne, fun hne => ?_⟩
+  obtain ⟨i, rfl⟩ := hbij.2 v
+  obtain ⟨j, rfl⟩ := hbij.2 w
+  obtain ⟨x, hx, y, hy, hxy⟩ := h3 i j fun h => hne (by rw [h])
+  obtain ⟨i', rfl⟩ := hbij.2 x
+  obtain ⟨j', rfl⟩ := hbij.2 y
+  rwa [part i i' hx, part j j' hy] at hxy
+
+/-- Two triangles on a common edge: neither a cycle nor a tree, and in the class of
+`cycles_give_distance_iff`. -/
+theorem two_triangles_no_minor : ¬ HasCliqueMinor ((⊤ : SimpleGraph (Fin 4)).deleteEdges {s(0, 3)}) 4 := by
+  intro h
+  have h1 := eq_top_of_minor h (by simp)
+  have h2 : ((⊤ : SimpleGraph (Fin 4)).deleteEdges {s(0, 3)}).Adj 0 3 := by rw [h1]; simp
+  rw [SimpleGraph.deleteEdges_adj] at h2
+  exact h2.2 rfl
+
+/-- The cycle of length four with three agreeing pairs and one pair that always differs. -/
+def oneTwist : Table (Fin 4) Bool := fun i j =>
+  pairTable (1 / 2) (1 / 2) (if (i = 3 ∧ j = 0) ∨ (i = 0 ∧ j = 3) then 1 else 0)
+
+/-- `solveCycle` runs: the distance of `oneTwist` is `1/4`. -/
+theorem solve_oneTwist : (solveCycle oneTwist).distance = 1 / 4 ∧
+    pairing (solveCycle oneTwist).functional oneTwist = 1 / 4 := by decide +kernel
+
+/-
+Not proved here.
+* Balanced tables on graphs without a `K₅` minor: `balanced_distance` covers the graphs in which
+  removing one vertex leaves no `K₄` minor.
+* A closed formula for every consistent table with more than two values on a cycle.
+-/
+
 end CommonAccount
 
 #print axioms CommonAccount.unmeetable_lower_bound
@@ -3730,3 +4443,10 @@ end CommonAccount
 #print axioms CommonAccount.distances_do_not_determine_table
 #print axioms CommonAccount.relabel_distance
 #print axioms CommonAccount.clash_distance
+#print axioms CommonAccount.open_chain_account
+#print axioms CommonAccount.cycle_distance_le
+#print axioms CommonAccount.follow_distance
+#print axioms CommonAccount.shift_distance
+#print axioms CommonAccount.greatest_cycle_distance
+#print axioms CommonAccount.two_triangles_no_minor
+#print axioms CommonAccount.solve_oneTwist
