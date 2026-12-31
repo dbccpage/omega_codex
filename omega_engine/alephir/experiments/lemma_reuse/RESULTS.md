@@ -1,58 +1,84 @@
-# Lemma reuse: stopped at gate G3
+# Lemma reuse: test result is **Unclear**
 
 AuthorityEffect: None.
 
-**Verdict: no result.** The experiment stopped before the test run. On 100 development targets
-the ceiling condition O proved 5 and random lemmas R100 proved 1. G3 asks for a gap of at
-least 5 points; the gap is 4. No test target was run and nothing was frozen.
+**Verdict: Unclear** (the frozen rule in `frozen.json`). Retrieved lemmas beat random lemmas
+and cost less, but by 2.4 points, under the 5 the plan requires. Growth with more memory is
+not shown.
 
-This says nothing yet about whether retrieved lemmas help. It says these fixed tactics can
-barely use lemmas, even the ones taken from the real proof.
-
-## Development run (100 targets, 800 attempts)
+## Test run (500 targets, 101 modules, 4000 attempts)
 
 | Condition | N | M25 | M50 | M100 | R25 | R50 | R100 | O |
 |---|---|---|---|---|---|---|---|---|
-| Proved | 0 | 2 | 1 | 1 | 0 | 0 | 1 | 5 |
+| Proved % | 13.4 | 15.0 | 15.8 | 16.2 | 13.6 | 13.6 | 13.8 | 15.0 |
+| Mean cost, CPU s | 17.32 | 17.02 | 16.86 | 16.78 | 17.28 | 17.28 | 17.24 | 17.01 |
+
+| Difference | Value | 95% interval (module bootstrap, 10,000) |
+|---|---|---|
+| M100 - R100 proved, points | +2.4 | +1.0 to +4.0 |
+| M100 - N proved, points | +2.8 | +1.1 to +4.9 |
+| M100 - M25 proved, points | +1.2 | -0.2 to +3.0 |
+| M100 - N cost, s | -0.54 | -0.95 to -0.22 |
+| M100 - R100 cost, s | -0.46 | -0.78 to -0.20 |
+| O - R100 proved, points | +1.2 | +0.2 to +2.4 |
+
+## What limits how far to read it
+
+- **O is not a ceiling.** M100 proved more than O. O takes the real proof's lemmas in name
+  order and keeps 8, with no ranking, so it can drop the ones that matter.
+- **The gain is mostly one-lemma reuse.** 17 targets were solved by a single lemma in some
+  condition. Without them M100 - R100 is +0.6 points (0.0 to +1.4).
+- **The gain is in a few families:** `Nat` (48% against 36%), `String`, `BitVec`, `Int`,
+  `SInt`. The `Std` map and set families show almost none.
+- M100 lost no target that N or R100 proved.
+- Index build: 19 CPU s for 303 memories, 0.04 s per target. Per-query retrieval is in each cost.
+
+## Checks
 
 | Gate | Result |
 |---|---|
-| G1 controls | pass: 21 false statements never proved, `sorry` and `native_decide` refused, on 3 modules; own name absent |
-| G2 repeat | pass: all 800 attempts run twice, same outcome, lemma list and winning step |
-| G3 ceiling | **fail**: O 5%, R100 1% |
-| G4 setup | 0% `setup-failure`; 11 targets had `grind` off and 1 had `omega` and `grind` off, in every condition |
-| G5 freeze | not reached |
+| G1 controls | pass: 21 false statements never proved, `sorry` and `native_decide` refused, on 3 modules |
+| G2 repeat | pass: 800 development attempts twice, same outcome, lemma list and winning step |
+| G3 ceiling | first recipe **failed** (O 5, R100 1 of 100). Tuned recipe: O 21, R100 13. On 100 other development targets: O 20, R100 15 |
+| G4 setup | pass: 0% on development, 4 of 4000 test attempts |
+| G5 freeze | `frozen.json` committed and pushed before the test run; the runner refuses a test run without a matching committed copy |
+| Second check | 95 of 95 distinct (target, winning script) pairs confirmed, each in a fresh process |
 
-## Why the ceiling is low (observations, not tested fixes)
+Test tactic support: `grind` off for 124 targets, `omega` and `grind` for 19, in every condition.
 
-- 17 of 100 targets gave O no lemma at all.
-- The real proofs of 38 targets use a lemma from the target's own module, which the design excludes.
-- Most `apply` steps fail to unify. Real proofs mostly rewrite with lemmas; the step list has no `rw`.
-- The dev families drawn by hash are mostly `UInt`, `DTreeMap` and `DHashMap`.
-  N proving 0 of 100 matches section 3 of the plan for the `Std` maps.
+## Tuning, on development targets only
+
+The first step list (section 7 of the plan) failed G3. The frozen list (`v2` in
+`lemma_reuse.py`) adds `simp_all`, case or extensionality splitting, `rw` in both directions,
+and adding the lemma as a hypothesis. Each new closer used with lemmas also has a lemma-free
+step in condition N. 16 lemmas did no better than 8, so 8 stayed. The tuning aimed at the gate,
+so the development gap overstates the ceiling, as the test O row shows.
 
 ## Harness check
 
 On every sixth usable theorem of `Init.Data.Nat.Lemmas` the runner's condition N proves 30
-of 68; Appendix A with `intros; omega` alone proves 28. So the zero above is the targets,
+of 68; Appendix A with `intros; omega` alone proves 28. So N proving 0 under the first recipe came from the targets,
 not the runner.
 
 ## Departures from the plan and limits
 
-- Heartbeats per step: 20000 (Lean's option unit). A first run used 200 by mistake, which is
+- Heartbeats per step: 20000 (Lean's option unit). A first development run used 200 by mistake, which is
   1000 times below Lean's default; those numbers were discarded and are not in the results file.
 - Support imports: `Init.Grind`, `Init.Omega` and everything they import, each added only if
   it does not import the target's module. This is wider than "the tactic's support module".
 - Targets include some generated theorems (for example `*.congr_simp`).
-- Outcome `kernel-rejected` (3 targets in most conditions) is `grind` output that needs a
+- Outcome `kernel-rejected` (6 to 10 test targets per condition) is `grind` output that needs a
   constant the imports lack.
-- The second check in a fresh process was not run; it belongs to the test run.
-- `analyze` does not yet report results by family or without one-lemma solves.
+- The second check re-runs the winning script in a fresh process. `aleph-blind-replay` does not
+  apply: every target is in the toolchain.
+- "Beat" in the verdict means the whole interval is above zero (below for cost); this was fixed
+  in `frozen.json` before the test.
+- A CPU limit is checked between steps, so one attempt reached 13.3 s; it counts as a timeout.
 
 ## Machine
 
 4 cores (Intel Xeon 2.10 GHz), 15 GB RAM, Linux 6.18, Lean 4.35.0, 3 workers.
-Peak worker memory 1.9 GB. Largest attempt 4.1 CPU seconds. Dev run about 2 minutes.
+Peak worker memory 1.9 GB. Nothing else was built during the test run.
 
 ## Commands
 
@@ -72,9 +98,15 @@ $M census --modules $X/data_modules.txt --out $X/census      # the 681 Init.Data
 $M select --corpus $X/corpus.json --census $X/census --out $X/selection.json
 $M controls --corpus $X/corpus.json --out $X/controls
 $M jobs --corpus $X/corpus.json --selection $X/selection.json --normal-forms $X/nf.json --splits dev --out $X/jobs
-$M run --jobs $X/jobs --out $X/dev1 --split dev
-$M analyze $X/dev1/*.jsonl
+$M run --jobs $X/jobs --out $X/dev1 --split dev     # add --recipe v2 to controls and jobs
+$M jobs ... --splits test --recipe v2 --out $X/jobs_test
+$M freeze --corpus $X/corpus.json --selection $X/selection.json --jobs $X/jobs_test \
+          --commit <code commit> --out experiments/lemma_reuse/frozen.json   # then commit it
+$M run --jobs $X/jobs_test --out $X/test --split test
+$M verify $X/test/*.jsonl --jobs $X/jobs_test --split test --out $X/verify
+$M analyze $X/test/*.jsonl
 python3 -m pytest -q experiments/lemma_reuse/tests
 ```
 
-Attempts: `results/dev_attempts.jsonl.gz`. Targets: `results/dev_selection.json`.
+Results: `results/attempts.jsonl.gz` (test), `results/analysis.json`, `results/second_check.json`,
+`results/dev_attempts.jsonl.gz` (first-recipe development run), `results/dev_selection.json`.
