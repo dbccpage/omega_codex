@@ -145,6 +145,18 @@ fn films_alone_decode_the_switch_under_the_sampling_condition() {
     assert_eq!(home_video(&sub).unwrap().len(), 1);
     assert_eq!(trav_video(&sub).unwrap().len(), 1);
     assert_eq!(switch_fractions_from_films(&sub).unwrap(), None);
+    // reviewer's second trip: both switches visible, but reunion falls after the last
+    // sampled frames; the trajectory gives (9/14, 27/32) and the films must refuse
+    let late = Trip::new(vec![leg(q(3, 2), i(3)), leg(q(1, 2), q(5, 3))]).unwrap();
+    assert_eq!(switch_fractions(&late).unwrap().unwrap(), (q(9, 14), q(27, 32)));
+    assert!(!sampling_condition(&late));
+    assert_eq!(switch_fractions_from_films(&late).unwrap(), None);
+    // stationary trip: no switch to decode, so the condition fails
+    for j in 1..=3 {
+        let still = Trip::symmetric(1, j).unwrap();
+        assert!(!sampling_condition(&still));
+        assert_eq!(switch_fractions_from_films(&still).unwrap(), None);
+    }
     // asymmetric census: wherever the condition holds, films agree with the
     // trajectory and the turner's switch comes first in its own record
     let mut sampled = 0;
@@ -191,6 +203,13 @@ fn checked_rationals_refuse_instead_of_panicking() {
     assert!(h < Q::int(i128::MAX));
     // 1 - 1/MAX > 1 - 1/(MAX-1), decided without overflow
     assert!(Q::new(i128::MAX - 1, i128::MAX).unwrap() > Q::new(i128::MAX - 2, i128::MAX - 1).unwrap());
+    // negative limits: same floor, remainder taken without floor*d overflow
+    let lo = Q::new(i128::MIN, 3).unwrap();
+    let lo1 = Q::new(i128::MIN + 1, 3).unwrap();
+    assert!(lo < lo1);
+    assert!(lo1 > lo);
+    assert_eq!(lo.cmp(&lo), std::cmp::Ordering::Equal);
+    assert!(Q::new(i128::MIN + 1, i128::MAX).unwrap() < Q::new(i128::MIN + 2, i128::MAX).unwrap());
     // normalization is enforced: equal values compare and hash equal
     assert_eq!(Q::new(6, -4).unwrap(), q(-3, 2));
     assert_eq!((q(-3, 2).numer(), q(-3, 2).denom()), (-3, 2));

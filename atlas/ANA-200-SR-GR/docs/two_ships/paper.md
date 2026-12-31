@@ -4579,6 +4579,16 @@ and `1/4` tick per leg has trajectory fractions `1/2` and `4/5`, while both film
 hold only the tick-zero frame, and the decoder returns no switch. Where the
 condition fails, an explicit switch marker in the film would be a further term.
 
+The film-only fractions divide by an explicit reunion timestamp on each ship's own
+clock, not by the last received frame, and `switch_fractions_from_films` refuses
+any trip that fails the condition. The second revision of this section did
+neither. On the trip `(3/2, 3), (1/2, 5/3)` both switches are visible in the
+films, but reunion falls after the last sampled frames, and that version returned
+`(2/3, 9/10)` against the trajectory's `(9/14, 27/32)`. The condition also fails
+when the two legs share one Doppler factor, the stationary `k = 1` trip among
+them, since there is no switch to decode. Both cases are regression tests in the
+same Rust test.
+
 **TS-V-04 (PROVED).** Reverse triangle: a corner path `(a,b)`, `(b,a)` with
 `t² = ab` per leg is shorter than the straight path by `(a−b)²` in squared ticks
 (`reverse_triangle_sq`). The straight ship ages more.
@@ -4609,9 +4619,15 @@ of this section used it wrongly. The trip `(k, τ) = (2, 16), (1/3, 9)` moves
 `(32, 8)` then `(3, 27)`, reunites at `(35, 35)`, has leg product `2/3`, and has
 frame loop `1` (`frame_loop_not_leg_product`; Rust
 `frame_closure_is_not_the_leg_doppler_product`, which also runs a three-leg trip
-with leg product `2/3`). Frame closure for every loop is what places the whole
-record in one flat inertial frame. The holonomy of TS-V-05 is present there with
-no frame defect. It is the kinematic path dependence of II.5, not a curvature
+with leg product `2/3`). The implication runs one way. The supplied Minkowski
+construction of II.2/II.4 places the whole record in one flat inertial frame, and
+the product of frame ratios then telescopes to `1` because every leg frame is
+expressed against that same reference. Frame closure is a consequence of the
+flat terms, not evidence that selects them. ANA-200's metric-induced loop test
+(`metric_induced_loop_sep`) differs: there the transports are supplied by the
+metric and the gluing data, not by one common reference, and their composition
+around a loop can fail to close. The holonomy of TS-V-05 is present in the flat
+construction with no frame defect. It is the kinematic path dependence of II.5, not a curvature
 witness. III.2 likewise separates clock-rate differences and acceleration from
 curvature.
 
@@ -4635,6 +4651,14 @@ trial ID. Each ship keeps a local log of rows `(id, own tick, setting, outcome)`
 The table is computed after reunion by joining the logs on the ID (Rust
 `schedule`, `join`; duplicate or unmatched IDs are refused).
 
+**Scope of the schedule.** Home's measurement of pair `i` and the traveller's
+measurement of its partner lie on one light ray, so the two events are
+null-separated by construction. What §7.4 establishes is therefore a flat quantum
+realization of the joined table under a supplied channel (the light-ray carrier).
+It is not a Bell-locality test. A locality reading needs an independently
+established spacelike-separation record, which EXP-12 lists among the shared
+records and which this schedule does not supply.
+
 **TS-V-08 (PROVED; restated).** With the trial-ID join fixed, the table survives
 any reordering of either local log and any change of timestamps
 (`chsh_table_perm_invariant`, `chsh_table_retimestamp`; Rust reorders both logs
@@ -4652,7 +4676,10 @@ reordering of the joined rows.
 trip `k = 2`, `j = 40` home counts `200` ticks and the traveller `160`. Home runs
 trial `i` at tick `5i` and the traveller at tick `4i`, all inside the trip. The
 joined trials and `10S = 24` agree, and the clock records differ
-(`chsh_blind_to_aging`). Rust schedules the same table on an aging trip
+(`chsh_blind_to_aging`). Two verification scopes are distinct here. The Lean
+`5i`/`4i` tags are an in-bounds retagging witness: they show the joined table is
+blind to which in-trip ticks are written, and they are not the light-ray
+schedule. Rust schedules the same table on an aging trip
 (`k = 2`, mismatch `8`) and a non-aging one (`k = 1`), using the light-ray
 schedule above, and gets equal tables with unequal tick logs
 (`bell_table_cannot_see_who_aged`). Time dilation changes when each half is
@@ -4676,8 +4703,9 @@ forgetting clock tags.
 ## 7.5 TS-V-10, TS-V-12: verdict and what would be needed
 
 **TS-V-10 (decisive negative within these terms).** Every record of this
-experiment is realized by one flat model: a single inertial frame with frame
-closure on every loop (TS-V-06), the two films, the reunion counts, the switch
+experiment is realized by one flat model: the supplied Minkowski construction,
+in which every leg frame is expressed against one inertial reference and frame
+closure follows (TS-V-06), the two films, the reunion counts, the switch
 fractions, the tick holonomy, and the joined Bell table produced by a rational
 quantum state (TS-V-11). So the comparison of comparisons cannot force curvature,
 a gravitational constant, or any coupling between the Bell table and the clock

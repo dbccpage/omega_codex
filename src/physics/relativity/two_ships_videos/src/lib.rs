@@ -120,8 +120,9 @@ impl Ord for Q {
                 if fa != fb {
                     return fa.cmp(&fb);
                 }
-                let ra = Q { n: self.n - fa * self.d, d: self.d };
-                let rb = Q { n: o.n - fb * o.d, d: o.d };
+                // fractional parts via rem_euclid: floor*d can overflow at the limits
+                let ra = Q { n: self.n.rem_euclid(self.d), d: self.d };
+                let rb = Q { n: o.n.rem_euclid(o.d), d: o.d };
                 match (ra.n == 0, rb.n == 0) {
                     (true, true) => Ordering::Equal,
                     (true, false) => Ordering::Less,
@@ -356,9 +357,11 @@ pub fn decode_switch(film: &[Frame]) -> Result<Option<Q>, ModelError> {
 /// Sampling condition for a two-leg trip: the turn falls on an integer tick of the
 /// traveller and on an integer tick of home's emission (`v` at the turn), and each
 /// film has at least one full frame interval on each side of the switch. Under it
-/// each film contains a frame emitted exactly at the switch.
+/// each film contains a frame emitted exactly at the switch. A trip whose two legs
+/// share one Doppler factor (the stationary `k = 1` case among them) has no switch
+/// to decode and fails the condition.
 pub fn sampling_condition(trip: &Trip) -> bool {
-    if trip.legs.len() != 2 {
+    if trip.legs.len() != 2 || trip.legs[0].k == trip.legs[1].k {
         return false;
     }
     let (_, v1, s1) = trip.corners[1];
@@ -385,14 +388,20 @@ pub fn switch_fractions(trip: &Trip) -> Result<Option<(Q, Q)>, ModelError> {
     Ok(Some((trav, home)))
 }
 
-/// The same fractions read from the two films only, with `decode_switch`.
+/// The same fractions read from the two films with `decode_switch`, divided by the
+/// explicit reunion timestamp of each ship's own clock. Refuses (returns `None`)
+/// unless `sampling_condition` holds: outside it the decoded frame need not be the
+/// switch and the last received frame need not be the reunion.
 pub fn switch_fractions_from_films(trip: &Trip) -> Result<Option<(Q, Q)>, ModelError> {
+    if !sampling_condition(trip) {
+        return Ok(None);
+    }
     let tv = trav_video(trip)?;
     let hv = home_video(trip)?;
     match (decode_switch(&tv)?, decode_switch(&hv)?) {
         (Some(st), Some(sh)) => {
-            let ft = st.div(tv.last().expect("nonempty").received_at)?;
-            let fh = sh.div(hv.last().expect("nonempty").received_at)?;
+            let ft = st.div(trip.trav_ticks())?;
+            let fh = sh.div(trip.home_ticks())?;
             Ok(Some((ft, fh)))
         }
         _ => Ok(None),
