@@ -1,0 +1,1178 @@
+{
+  "schema": "lean_tree_index_v1",
+  "root": "fm/lean",
+  "generator": "fm/code/lean_estate (python -m lean_estate inventory)",
+  "authority_effect": "None",
+  "import_parser": "AlephIR module_identity.parse_import_facts vimport-parser/v3",
+  "conventions": {
+    "unknown": "The string \"unknown\": the fact may exist but was not established by this run or by any recorded source.",
+    "null": "JSON null: known to be absent or not applicable (for example no Aleph address for a non-Aleph file).",
+    "empty_list": "[] is known-empty (a file whose header imports nothing).",
+    "imports": "Source-level header imports parsed by AlephIR module_identity.parse_import_facts. This is not Lean elaboration or kernel checking.",
+    "module": "Derived from the path relative to module_root, the nearest Lake package root (or External/<repo>). Lake srcDir settings are not applied.",
+    "history": "Per-file row of fm/lean/Math/history (refresh tool). source omega_codex means seeded on 2026-12-30 with origin not recorded.",
+    "aleph": "Existing enumeration from fm/lean/Aleph/_aleph_tree.json; sha256_matches compares its recorded hash with these bytes."
+  },
+  "record_fields": [
+    "path",
+    "module",
+    "module_root",
+    "bytes",
+    "sha256",
+    "collection",
+    "imports",
+    "import_parse_anomalies",
+    "import_refusal",
+    "history",
+    "license_credits",
+    "aleph"
+  ],
+  "split_dirs": [
+    "Math",
+    "Math/Gln",
+    "External"
+  ],
+  "package_roots": [
+    ".",
+    "Aleph/SciencesTFQMPaper",
+    "AlephIR/DeclarationTools",
+    "External/AlgoLib-main",
+    "External/BosonicLean-main",
+    "External/FermionicLean-main",
+    "External/LeanQuantum-main",
+    "External/LinearAQFT-main",
+    "External/LocalAlgebrasLean-main",
+    "External/LocalityLean-main",
+    "External/QCALean-main",
+    "External/QIGame-main",
+    "External/bignum-main",
+    "External/complexitylib-v1-dev",
+    "External/cslib-frontier-main",
+    "External/physlib-master",
+    "Math",
+    "Math/AlephMathlibBridge",
+    "Math/MUB"
+  ],
+  "counts": {
+    "lean_files": 351602,
+    "bytes": 3788635444,
+    "shards": 99,
+    "collections": 23
+  },
+  "collections": [
+    {
+      "prefix": "",
+      "name": "<unassigned>",
+      "kind": "undetermined",
+      "programme": "unknown",
+      "provenance": "unknown",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": null,
+      "evidence": [
+        "no rule matched"
+      ],
+      "collection": "<unassigned>",
+      "files": 1,
+      "bytes": 27744
+    },
+    {
+      "prefix": "Aleph",
+      "name": "Aleph",
+      "kind": "internal",
+      "programme": "Aleph",
+      "provenance": "omega_codex",
+      "upstream_url": null,
+      "upstream_revision": null,
+      "license": null,
+      "module_root": null,
+      "evidence": [
+        "fm/lean/Aleph/_aleph_tree.json; atlas/ANA-000-ALEPH/paper.md"
+      ],
+      "collection": "Aleph",
+      "files": 3383,
+      "bytes": 40536442
+    },
+    {
+      "prefix": "AlephIR",
+      "name": "AlephIR",
+      "kind": "internal",
+      "programme": "AlephIR",
+      "provenance": "omega_codex",
+      "upstream_url": null,
+      "upstream_revision": null,
+      "license": null,
+      "module_root": null,
+      "evidence": [
+        "omega_engine/alephir (Lean side of AlephIR)"
+      ],
+      "collection": "AlephIR",
+      "files": 24,
+      "bytes": 252183
+    },
+    {
+      "prefix": "Derivations",
+      "name": "Derivations",
+      "kind": "internal",
+      "programme": "DAG derivations",
+      "provenance": "omega_codex",
+      "upstream_url": null,
+      "upstream_revision": null,
+      "license": null,
+      "module_root": null,
+      "evidence": [
+        "dag/derivations links into fm/lean/Derivations"
+      ],
+      "collection": "Derivations",
+      "files": 101,
+      "bytes": 1161047
+    },
+    {
+      "prefix": "External",
+      "name": "External/AlgoLib-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/AlgoLib-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/AlgoLib-main",
+      "license_file": "fm/lean/External/AlgoLib-main/LICENSE",
+      "files": 83,
+      "bytes": 644958
+    },
+    {
+      "prefix": "External",
+      "name": "External/BosonicLean-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/BosonicLean-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/BosonicLean-main",
+      "license_file": "fm/lean/External/BosonicLean-main/LICENSE",
+      "files": 78,
+      "bytes": 1809596
+    },
+    {
+      "prefix": "External",
+      "name": "External/FermionicLean-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/FermionicLean-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/FermionicLean-main",
+      "license_file": "fm/lean/External/FermionicLean-main/LICENSE",
+      "files": 57,
+      "bytes": 834921
+    },
+    {
+      "prefix": "External",
+      "name": "External/LeanQuantum-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/LeanQuantum-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/LeanQuantum-main",
+      "license_file": "fm/lean/External/LeanQuantum-main/LICENSE",
+      "files": 31,
+      "bytes": 70389
+    },
+    {
+      "prefix": "External",
+      "name": "External/LinearAQFT-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/LinearAQFT-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/LinearAQFT-main",
+      "license_file": "fm/lean/External/LinearAQFT-main/LICENSE",
+      "files": 52,
+      "bytes": 649560
+    },
+    {
+      "prefix": "External",
+      "name": "External/LocalAlgebrasLean-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/LocalAlgebrasLean-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/LocalAlgebrasLean-main",
+      "license_file": "fm/lean/External/LocalAlgebrasLean-main/LICENSE",
+      "files": 26,
+      "bytes": 405222
+    },
+    {
+      "prefix": "External",
+      "name": "External/LocalityLean-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/LocalityLean-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/LocalityLean-main",
+      "license_file": "fm/lean/External/LocalityLean-main/LICENSE",
+      "files": 27,
+      "bytes": 481025
+    },
+    {
+      "prefix": "External",
+      "name": "External/QCALean-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/QCALean-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/QCALean-main",
+      "license_file": "fm/lean/External/QCALean-main/LICENSE",
+      "files": 34,
+      "bytes": 887307
+    },
+    {
+      "prefix": "External",
+      "name": "External/QIGame-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/QIGame-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/QIGame-main",
+      "license_file": "fm/lean/External/QIGame-main/LICENSE",
+      "files": 138,
+      "bytes": 398199
+    },
+    {
+      "prefix": "External",
+      "name": "External/bignum-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/bignum-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/bignum-main",
+      "license_file": "fm/lean/External/bignum-main/LICENSE",
+      "files": 41,
+      "bytes": 164871
+    },
+    {
+      "prefix": "External",
+      "name": "External/complexitylib-v1-dev",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/complexitylib-v1-dev",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/complexitylib-v1-dev",
+      "license_file": "fm/lean/External/complexitylib-v1-dev/LICENSE",
+      "files": 4235,
+      "bytes": 40539317
+    },
+    {
+      "prefix": "External",
+      "name": "External/cslib-frontier-main",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/cslib-frontier-main",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/cslib-frontier-main",
+      "license_file": "fm/lean/External/cslib-frontier-main/LICENSE",
+      "files": 21456,
+      "bytes": 443913108
+    },
+    {
+      "prefix": "External",
+      "name": "External/physlib-master",
+      "kind": "external",
+      "programme": null,
+      "provenance": "copied upstream repository; directory suffix names a branch, not a revision",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "External/physlib-master",
+      "evidence": [
+        "fm/lean/External/<repo>/LICENSE when present"
+      ],
+      "collection": "External/physlib-master",
+      "license_file": "fm/lean/External/physlib-master/LICENSE",
+      "files": 1801,
+      "bytes": 20636581
+    },
+    {
+      "prefix": "Math",
+      "name": "Math (Genesis math source collection)",
+      "kind": "undetermined",
+      "programme": "unknown",
+      "provenance": "Genesis math collection plus 135 Omega Codex files; upstream revisions not recorded at intake",
+      "upstream_url": "unknown",
+      "upstream_revision": "unknown",
+      "license": "unknown",
+      "module_root": "Math",
+      "evidence": [
+        "fm/lean/Math/README.md",
+        "fm/lean/_licenses/source_notices.tsv (per-file credits)",
+        "fm/lean/Math/history/*.json (source omega_codex = seeded 2026-12-30, origin not recorded)"
+      ],
+      "collection": "Math",
+      "files": 190482,
+      "bytes": 1995239800
+    },
+    {
+      "prefix": "Math/Gln",
+      "name": "Math/Gln",
+      "kind": "external",
+      "programme": null,
+      "provenance": "constantterm/gln (author listed upstream as anonymous)",
+      "upstream_url": "https://github.com/constantterm/gln",
+      "upstream_revision": "unknown",
+      "license": "Apache-2.0",
+      "module_root": "Math",
+      "evidence": [
+        "fm/lean/_licenses/constantterm/README.md",
+        "per-file upstream_commit in fm/lean/Math/history/Gln/*.json"
+      ],
+      "collection": "Math/Gln",
+      "files": 129497,
+      "bytes": 1239135043
+    },
+    {
+      "prefix": "NormalForms",
+      "name": "NormalForms",
+      "kind": "internal",
+      "programme": "Normal Forms",
+      "provenance": "omega_codex",
+      "upstream_url": null,
+      "upstream_revision": null,
+      "license": null,
+      "module_root": null,
+      "evidence": [
+        "atlas ANA-010 normal forms"
+      ],
+      "collection": "NormalForms",
+      "files": 26,
+      "bytes": 581240
+    },
+    {
+      "prefix": "OmegaEngine",
+      "name": "OmegaEngine",
+      "kind": "internal",
+      "programme": "Omega Engine",
+      "provenance": "omega_codex",
+      "upstream_url": null,
+      "upstream_revision": null,
+      "license": null,
+      "module_root": null,
+      "evidence": [
+        "omega_engine"
+      ],
+      "collection": "OmegaEngine",
+      "files": 13,
+      "bytes": 196995
+    },
+    {
+      "prefix": "ProofChecks",
+      "name": "ProofChecks",
+      "kind": "internal",
+      "programme": "FM proof checks",
+      "provenance": "omega_codex",
+      "upstream_url": null,
+      "upstream_revision": null,
+      "license": null,
+      "module_root": null,
+      "evidence": [
+        "fm/lean/ProofChecks"
+      ],
+      "collection": "ProofChecks",
+      "files": 8,
+      "bytes": 44722
+    },
+    {
+      "prefix": "Verifications",
+      "name": "Verifications",
+      "kind": "internal",
+      "programme": "FM verifications",
+      "provenance": "omega_codex",
+      "upstream_url": null,
+      "upstream_revision": null,
+      "license": null,
+      "module_root": null,
+      "evidence": [
+        "fm/lean/Verifications"
+      ],
+      "collection": "Verifications",
+      "files": 8,
+      "bytes": 25174
+    }
+  ],
+  "shards": [
+    {
+      "shard": "Aleph",
+      "file": "fm/lean/_lean_tree/Aleph.jsonl.gz",
+      "files": 3383,
+      "bytes": 40536442,
+      "sha256": "f1ee8355756cdc50b1cc406af4f4a63f9e17f4be9b17687ca3e0e5e02a016def"
+    },
+    {
+      "shard": "AlephIR",
+      "file": "fm/lean/_lean_tree/AlephIR.jsonl.gz",
+      "files": 24,
+      "bytes": 252183,
+      "sha256": "1f913ffcf525bbb341d6fbb97621611ffc160043c734c15af19ec7b662fb8d18"
+    },
+    {
+      "shard": "Derivations",
+      "file": "fm/lean/_lean_tree/Derivations.jsonl.gz",
+      "files": 101,
+      "bytes": 1161047,
+      "sha256": "53ef28ad014d2cc3b70afe396e0c0c1a6fca08c70c1bae2146125849c78ae2c0"
+    },
+    {
+      "shard": "External/AlgoLib-main",
+      "file": "fm/lean/_lean_tree/External/AlgoLib-main.jsonl.gz",
+      "files": 83,
+      "bytes": 644958,
+      "sha256": "721928e0e46a8840027b1072eec2fa0f4e53ac35a3dda07817a964d3963a6349"
+    },
+    {
+      "shard": "External/BosonicLean-main",
+      "file": "fm/lean/_lean_tree/External/BosonicLean-main.jsonl.gz",
+      "files": 78,
+      "bytes": 1809596,
+      "sha256": "751327fdfb666cbd13a51dd9b49fd6eab0ef9c57e35ce7d9aec89cfa017e8a17"
+    },
+    {
+      "shard": "External/FermionicLean-main",
+      "file": "fm/lean/_lean_tree/External/FermionicLean-main.jsonl.gz",
+      "files": 57,
+      "bytes": 834921,
+      "sha256": "328fd282242860f39176f59bb7a05e32dfc6850f1578d930ee75f5f1fdac78c2"
+    },
+    {
+      "shard": "External/LeanQuantum-main",
+      "file": "fm/lean/_lean_tree/External/LeanQuantum-main.jsonl.gz",
+      "files": 31,
+      "bytes": 70389,
+      "sha256": "b9edb3e885c3e796571ddffeac36f5d4b16018b69938b3ab488927ec713552ec"
+    },
+    {
+      "shard": "External/LinearAQFT-main",
+      "file": "fm/lean/_lean_tree/External/LinearAQFT-main.jsonl.gz",
+      "files": 52,
+      "bytes": 649560,
+      "sha256": "0b2f374e6eb20ba6082b3ed6da30205932e5d73bf60dfea683022d09b4121a7f"
+    },
+    {
+      "shard": "External/LocalAlgebrasLean-main",
+      "file": "fm/lean/_lean_tree/External/LocalAlgebrasLean-main.jsonl.gz",
+      "files": 26,
+      "bytes": 405222,
+      "sha256": "52baf9e1746860c400da894e0bb4bab6dd2ce7dec0186801c26d85485301a821"
+    },
+    {
+      "shard": "External/LocalityLean-main",
+      "file": "fm/lean/_lean_tree/External/LocalityLean-main.jsonl.gz",
+      "files": 27,
+      "bytes": 481025,
+      "sha256": "11eba30e5fef356e2b3a7a340c57b717b8ee48eabd5db75c40ed225f824bdbc4"
+    },
+    {
+      "shard": "External/QCALean-main",
+      "file": "fm/lean/_lean_tree/External/QCALean-main.jsonl.gz",
+      "files": 34,
+      "bytes": 887307,
+      "sha256": "db4327681e5d5e3260d8e3db01c3c0fa47ac1923fd18468c175e86937a7c085d"
+    },
+    {
+      "shard": "External/QIGame-main",
+      "file": "fm/lean/_lean_tree/External/QIGame-main.jsonl.gz",
+      "files": 138,
+      "bytes": 398199,
+      "sha256": "4dba78377867016765b1072a8153ce8b9318877e14e3477354848c1d2b51fe03"
+    },
+    {
+      "shard": "External/bignum-main",
+      "file": "fm/lean/_lean_tree/External/bignum-main.jsonl.gz",
+      "files": 41,
+      "bytes": 164871,
+      "sha256": "d7ca462e48b285e5be756c58f3a70e14fb6b0ddcc5d80ac53974410823a061c8"
+    },
+    {
+      "shard": "External/complexitylib-v1-dev",
+      "file": "fm/lean/_lean_tree/External/complexitylib-v1-dev.jsonl.gz",
+      "files": 4235,
+      "bytes": 40539317,
+      "sha256": "19d4dfd5ceac5a1d46725d9456b5636bd1d81682999f9a427739037fbe7060e0"
+    },
+    {
+      "shard": "External/cslib-frontier-main",
+      "file": "fm/lean/_lean_tree/External/cslib-frontier-main.jsonl.gz",
+      "files": 21456,
+      "bytes": 443913108,
+      "sha256": "8fcf06ebb3b6e982984f983afdff467dc22a71b9dce58215ba08faa494333bf2"
+    },
+    {
+      "shard": "External/physlib-master",
+      "file": "fm/lean/_lean_tree/External/physlib-master.jsonl.gz",
+      "files": 1801,
+      "bytes": 20636581,
+      "sha256": "e5e80d81efba3bc5fa75910caea5a970815168b48eae0acb5d5b9ce36676a4df"
+    },
+    {
+      "shard": "Math/AlephMathlibBridge",
+      "file": "fm/lean/_lean_tree/Math/AlephMathlibBridge.jsonl.gz",
+      "files": 1,
+      "bytes": 12037,
+      "sha256": "03816cfee764e87987e30d5db37a70a6f5fa9739255d95037f38c9c5543a54d1"
+    },
+    {
+      "shard": "Math/Algebra",
+      "file": "fm/lean/_lean_tree/Math/Algebra.jsonl.gz",
+      "files": 2135,
+      "bytes": 13742703,
+      "sha256": "3a7d52b4381728d878ec56c6f980576d672f455c757e06d330dfc9d1659fcf7a"
+    },
+    {
+      "shard": "Math/AlgebraicGeometry",
+      "file": "fm/lean/_lean_tree/Math/AlgebraicGeometry.jsonl.gz",
+      "files": 24364,
+      "bytes": 121988483,
+      "sha256": "869b591381d96e9d312cf766ab7798ed5a9b646eb37bfeeaea31223f9ae7cbba"
+    },
+    {
+      "shard": "Math/AlgebraicTopology",
+      "file": "fm/lean/_lean_tree/Math/AlgebraicTopology.jsonl.gz",
+      "files": 637,
+      "bytes": 6774424,
+      "sha256": "c0ea3e1d86022491066aa3f5b58b88cbff9267d8aa46a6446e114dfa61f73d5b"
+    },
+    {
+      "shard": "Math/Algorithms",
+      "file": "fm/lean/_lean_tree/Math/Algorithms.jsonl.gz",
+      "files": 3977,
+      "bytes": 36168799,
+      "sha256": "d1b5866bbab873146f0010147d3e379cc0cb93dcae374ba6fca027dcad43aff9"
+    },
+    {
+      "shard": "Math/Analysis",
+      "file": "fm/lean/_lean_tree/Math/Analysis.jsonl.gz",
+      "files": 25988,
+      "bytes": 314456992,
+      "sha256": "3b70a14ecb75d4a053b74c8d981b49af2a82a1f116b57f0100791374d7912ecf"
+    },
+    {
+      "shard": "Math/ArithmeticGeometry",
+      "file": "fm/lean/_lean_tree/Math/ArithmeticGeometry.jsonl.gz",
+      "files": 625,
+      "bytes": 3049419,
+      "sha256": "564b347f7966263194504bfa6234ae00326d9648c715c5d1adab5d2250a1d1a3"
+    },
+    {
+      "shard": "Math/BlackHoles",
+      "file": "fm/lean/_lean_tree/Math/BlackHoles.jsonl.gz",
+      "files": 2,
+      "bytes": 15358,
+      "sha256": "096c30571b75ee01dc3c68d857a93a87c2424154d8bec971168629654dd84017"
+    },
+    {
+      "shard": "Math/BookedPhase",
+      "file": "fm/lean/_lean_tree/Math/BookedPhase.jsonl.gz",
+      "files": 19,
+      "bytes": 217619,
+      "sha256": "cb9a6ed8538222f80e068b8024f731b807afc8585c283e2fc9c92265e08fe77f"
+    },
+    {
+      "shard": "Math/BornObserver",
+      "file": "fm/lean/_lean_tree/Math/BornObserver.jsonl.gz",
+      "files": 1,
+      "bytes": 15231,
+      "sha256": "1b5d9a48756b667a63862495cad565f97b636d49d8afa734c43f3c1a2d26a83c"
+    },
+    {
+      "shard": "Math/CategoryTheory",
+      "file": "fm/lean/_lean_tree/Math/CategoryTheory.jsonl.gz",
+      "files": 334,
+      "bytes": 8156043,
+      "sha256": "fa724638f2c16b72e7d4af2ccbd7b372ccc8841b87cac40c9bb82a656b4d16c4"
+    },
+    {
+      "shard": "Math/Characters",
+      "file": "fm/lean/_lean_tree/Math/Characters.jsonl.gz",
+      "files": 1,
+      "bytes": 1723,
+      "sha256": "9a02e2392bfd1c7ad02efeb26cfc7183e1474fb7a9317add4773579691f0af95"
+    },
+    {
+      "shard": "Math/CheapPhases",
+      "file": "fm/lean/_lean_tree/Math/CheapPhases.jsonl.gz",
+      "files": 5,
+      "bytes": 47510,
+      "sha256": "07db61229360e93cb134eeb70417c36592a8b12dd62b96318ebbaca785603649"
+    },
+    {
+      "shard": "Math/Combinatorics",
+      "file": "fm/lean/_lean_tree/Math/Combinatorics.jsonl.gz",
+      "files": 16652,
+      "bytes": 379985982,
+      "sha256": "d6d17113f10aed0b3f3b3cd49db848ca060076758e1663d9d490a778ad004bf2"
+    },
+    {
+      "shard": "Math/ComparatorChallenges",
+      "file": "fm/lean/_lean_tree/Math/ComparatorChallenges.jsonl.gz",
+      "files": 4,
+      "bytes": 7626,
+      "sha256": "f12acda5239d71bba5ac79d00a14327462809fe80b54d117bc546732610882e3"
+    },
+    {
+      "shard": "Math/CompositionalAssurance",
+      "file": "fm/lean/_lean_tree/Math/CompositionalAssurance.jsonl.gz",
+      "files": 4,
+      "bytes": 11744,
+      "sha256": "fd773718f7ac408603e67ad7b495321cd18fecb34bbec5dfce00310b71df9c72"
+    },
+    {
+      "shard": "Math/Computability",
+      "file": "fm/lean/_lean_tree/Math/Computability.jsonl.gz",
+      "files": 16257,
+      "bytes": 141416013,
+      "sha256": "00031cfaceb1c5520bc8d746163da99163fa43a07d821c1c9a21e3a2515c46f2"
+    },
+    {
+      "shard": "Math/Computation",
+      "file": "fm/lean/_lean_tree/Math/Computation.jsonl.gz",
+      "files": 73,
+      "bytes": 2400663,
+      "sha256": "e6783ba0383c922a2ab73f2cba284eea9909a265d1aafdb5ee0255d35177026b"
+    },
+    {
+      "shard": "Math/Contextuality",
+      "file": "fm/lean/_lean_tree/Math/Contextuality.jsonl.gz",
+      "files": 1,
+      "bytes": 3387,
+      "sha256": "c545af71502b51bd7946ef56a9e068bb62e97390df281df786e42de4b04c6d3d"
+    },
+    {
+      "shard": "Math/Dynamics",
+      "file": "fm/lean/_lean_tree/Math/Dynamics.jsonl.gz",
+      "files": 667,
+      "bytes": 9543342,
+      "sha256": "22d18e00f8fac3cb1ad8e9dbe495e9c9a804d39650e4bb37e033531d6731fb66"
+    },
+    {
+      "shard": "Math/External",
+      "file": "fm/lean/_lean_tree/Math/External.jsonl.gz",
+      "files": 14,
+      "bytes": 181269,
+      "sha256": "2f41b619c77d6015b112a8171907ff08dd5916f03a5228893a5a9cc9064ae0de"
+    },
+    {
+      "shard": "Math/ExternalHosts",
+      "file": "fm/lean/_lean_tree/Math/ExternalHosts.jsonl.gz",
+      "files": 1,
+      "bytes": 6721,
+      "sha256": "f0ce4f44ff5809520805df187ceed74bd95e6e9c47843eac37176784d3d6775f"
+    },
+    {
+      "shard": "Math/FQCD",
+      "file": "fm/lean/_lean_tree/Math/FQCD.jsonl.gz",
+      "files": 1,
+      "bytes": 160379,
+      "sha256": "4701320e4d678d29b7d7726e4811f2b7c73e53ece3f931e8a63520d06da06103"
+    },
+    {
+      "shard": "Math/FiniteToContinuum",
+      "file": "fm/lean/_lean_tree/Math/FiniteToContinuum.jsonl.gz",
+      "files": 15,
+      "bytes": 146781,
+      "sha256": "a1a983a3af7e5d0f43dfe684da835ff0e8e1e3f7a8a840c6f92673336c5d9b36"
+    },
+    {
+      "shard": "Math/GameTheory",
+      "file": "fm/lean/_lean_tree/Math/GameTheory.jsonl.gz",
+      "files": 303,
+      "bytes": 12621814,
+      "sha256": "43c9c8406d39d402b0396e14b3d28294bc282cab41cbf783b28a164b98f6bbc9"
+    },
+    {
+      "shard": "Math/Geometry",
+      "file": "fm/lean/_lean_tree/Math/Geometry.jsonl.gz",
+      "files": 14587,
+      "bytes": 111383611,
+      "sha256": "1965abd073b4e8881dd1d9f2ac7869d846f3443bc4c211bc144b31b4316752a5"
+    },
+    {
+      "shard": "Math/Gln/AbcConjecture",
+      "file": "fm/lean/_lean_tree/Math/Gln/AbcConjecture.jsonl.gz",
+      "files": 5183,
+      "bytes": 39131626,
+      "sha256": "abbf8289871473fe03d16c07e09dfcfe57e4c52f0044735919de5247f4bb18f8"
+    },
+    {
+      "shard": "Math/Gln/AbelianVarieties",
+      "file": "fm/lean/_lean_tree/Math/Gln/AbelianVarieties.jsonl.gz",
+      "files": 2470,
+      "bytes": 25451225,
+      "sha256": "a6ee649aaca310e1cc5e119ad5dafcdb85f94a0384fab8eb2bdb075988f9058c"
+    },
+    {
+      "shard": "Math/Gln/AlgebraicGeometry",
+      "file": "fm/lean/_lean_tree/Math/Gln/AlgebraicGeometry.jsonl.gz",
+      "files": 2747,
+      "bytes": 76580165,
+      "sha256": "a27edc424823b94e2b53ae7ca496cc292b87f7fdb1d0ee9a6b969bb41e2bd678"
+    },
+    {
+      "shard": "Math/Gln/AnabelianGeometry",
+      "file": "fm/lean/_lean_tree/Math/Gln/AnabelianGeometry.jsonl.gz",
+      "files": 42847,
+      "bytes": 283130649,
+      "sha256": "6a9acc453cc1b211fd323ca27d9812d30b2d9efc04aeb6ed8b7d44ae2d196e5f"
+    },
+    {
+      "shard": "Math/Gln/ArtinConjecture",
+      "file": "fm/lean/_lean_tree/Math/Gln/ArtinConjecture.jsonl.gz",
+      "files": 24666,
+      "bytes": 190311401,
+      "sha256": "fff40aa0aac9e29181f640f78138c2e7a8dc2af36cba8ffe02267fb35d1c39ba"
+    },
+    {
+      "shard": "Math/Gln/AutomorphicForms",
+      "file": "fm/lean/_lean_tree/Math/Gln/AutomorphicForms.jsonl.gz",
+      "files": 7839,
+      "bytes": 47403349,
+      "sha256": "14d952d863babd3e7b2d8c87364ec7a5e5680aa697af7f77792889803dcfaefd"
+    },
+    {
+      "shard": "Math/Gln/ForMathlib",
+      "file": "fm/lean/_lean_tree/Math/Gln/ForMathlib.jsonl.gz",
+      "files": 767,
+      "bytes": 5891363,
+      "sha256": "54bb0fda6d0ed45f3e2e7fe92f3c7271667d84c4edca7bb0be38fbecfb090e0e"
+    },
+    {
+      "shard": "Math/Gln/Functoriality",
+      "file": "fm/lean/_lean_tree/Math/Gln/Functoriality.jsonl.gz",
+      "files": 6318,
+      "bytes": 170028154,
+      "sha256": "d3075d6f7dfb3260ac713c8f01d15d49d46907563f7938def128f080d4328a2d"
+    },
+    {
+      "shard": "Math/Gln/GaussianModel",
+      "file": "fm/lean/_lean_tree/Math/Gln/GaussianModel.jsonl.gz",
+      "files": 26908,
+      "bytes": 253537577,
+      "sha256": "590f3568d16844df3f22437a766b668aa3958633ddbf136a914f903dfe34c608"
+    },
+    {
+      "shard": "Math/Gln/Motives",
+      "file": "fm/lean/_lean_tree/Math/Gln/Motives.jsonl.gz",
+      "files": 1235,
+      "bytes": 11129498,
+      "sha256": "b9595102e6e4827b3caf80bcbd69752cf5a916236ae5b8fa4a394ce2b88873ce"
+    },
+    {
+      "shard": "Math/Gln/PCurvature",
+      "file": "fm/lean/_lean_tree/Math/Gln/PCurvature.jsonl.gz",
+      "files": 659,
+      "bytes": 4436004,
+      "sha256": "8e3da5c55baf9f548eefbba65ca5d60597e7fb113ba5d2be475f241010dfe344"
+    },
+    {
+      "shard": "Math/Gln/PadicHodgeTheory",
+      "file": "fm/lean/_lean_tree/Math/Gln/PadicHodgeTheory.jsonl.gz",
+      "files": 160,
+      "bytes": 2070440,
+      "sha256": "06e2318ba55e1ebcdd49dfddb10e8fff7e57d5bd0f28c604b000d385e7548455"
+    },
+    {
+      "shard": "Math/Gln/Reciprocity",
+      "file": "fm/lean/_lean_tree/Math/Gln/Reciprocity.jsonl.gz",
+      "files": 5016,
+      "bytes": 104522823,
+      "sha256": "9de861841ca6a512e83fe2f4e334681a35f53d2130919f1286820870198f0f2f"
+    },
+    {
+      "shard": "Math/Gln/Results",
+      "file": "fm/lean/_lean_tree/Math/Gln/Results.jsonl.gz",
+      "files": 1742,
+      "bytes": 13282483,
+      "sha256": "f342755a10719990fece41280b2a98bfbcd82faf75239e56fbab7cf41c73e5b0"
+    },
+    {
+      "shard": "Math/Gln/ZilberPink",
+      "file": "fm/lean/_lean_tree/Math/Gln/ZilberPink.jsonl.gz",
+      "files": 939,
+      "bytes": 10300818,
+      "sha256": "57288d1ffd47a9163159e06cc5d6f020cf93b340d14c43dd51a2cbfbffa4807c"
+    },
+    {
+      "shard": "Math/Gln/_root",
+      "file": "fm/lean/_lean_tree/Math/Gln/_root.jsonl.gz",
+      "files": 1,
+      "bytes": 1927468,
+      "sha256": "8c2e03a8d24bc9d4292d8a8df2ac40628c7db7f0da6eaed79bc3562ffc85c943"
+    },
+    {
+      "shard": "Math/GroupTheory",
+      "file": "fm/lean/_lean_tree/Math/GroupTheory.jsonl.gz",
+      "files": 4200,
+      "bytes": 25103539,
+      "sha256": "4fbfa5f84cbeadc28054e2f3a4368f7a647c5ef3dd0216b61ad411e73be69c03"
+    },
+    {
+      "shard": "Math/Hierarchy",
+      "file": "fm/lean/_lean_tree/Math/Hierarchy.jsonl.gz",
+      "files": 9819,
+      "bytes": 58446652,
+      "sha256": "1ba8600c044a149d0b6ee968f6ccc7cdc4d5ffed450e8c56ee04ebcb1144f533"
+    },
+    {
+      "shard": "Math/HodgeConjectureCMAbelianVarieties",
+      "file": "fm/lean/_lean_tree/Math/HodgeConjectureCMAbelianVarieties.jsonl.gz",
+      "files": 260,
+      "bytes": 2974199,
+      "sha256": "dfddb10a2fe9c7954325d9790bb2c976d5315a258dbe07c3d22fb2eeb4cf5632"
+    },
+    {
+      "shard": "Math/HyperbolicObstruction",
+      "file": "fm/lean/_lean_tree/Math/HyperbolicObstruction.jsonl.gz",
+      "files": 3,
+      "bytes": 14989,
+      "sha256": "be39e5f45e90916da88707ce9292255fc6d9aa1557875eda746821b5d413a86d"
+    },
+    {
+      "shard": "Math/Imported",
+      "file": "fm/lean/_lean_tree/Math/Imported.jsonl.gz",
+      "files": 6,
+      "bytes": 123790,
+      "sha256": "5cf620bba8087d909974d4b16c7fad5c2cad0a3c7223f3c17beffc68f80d831b"
+    },
+    {
+      "shard": "Math/InformationTheory",
+      "file": "fm/lean/_lean_tree/Math/InformationTheory.jsonl.gz",
+      "files": 348,
+      "bytes": 3556586,
+      "sha256": "d494e955e8c6ca38b26ddf26e0da90951017b3158b5be5b89304dd2bb892715b"
+    },
+    {
+      "shard": "Math/Internal",
+      "file": "fm/lean/_lean_tree/Math/Internal.jsonl.gz",
+      "files": 1,
+      "bytes": 1500,
+      "sha256": "2871f0509af562b7c81274b3cf55792273512ea7bd18a5aab754610a9bc26dda"
+    },
+    {
+      "shard": "Math/LGGR",
+      "file": "fm/lean/_lean_tree/Math/LGGR.jsonl.gz",
+      "files": 1,
+      "bytes": 13620,
+      "sha256": "e5213b280eaed60b973e485c253e5bec038e392de16e05e80d8e1c4c66c6bf8e"
+    },
+    {
+      "shard": "Math/LieTheory",
+      "file": "fm/lean/_lean_tree/Math/LieTheory.jsonl.gz",
+      "files": 7,
+      "bytes": 39581,
+      "sha256": "14fd098ffb9a8b6a60176be290925a5d847163a7abc2cfc8a616aa5a07a67019"
+    },
+    {
+      "shard": "Math/LinearAlgebra",
+      "file": "fm/lean/_lean_tree/Math/LinearAlgebra.jsonl.gz",
+      "files": 2983,
+      "bytes": 36250294,
+      "sha256": "71930e80d99e2f926a1e70ca750d73732269d50b74a8037756b416334ca5608c"
+    },
+    {
+      "shard": "Math/Logic",
+      "file": "fm/lean/_lean_tree/Math/Logic.jsonl.gz",
+      "files": 1,
+      "bytes": 22131,
+      "sha256": "a068444c1f959681e8585b4f151a1d61d042bd4220c27b78e60afb53c519314e"
+    },
+    {
+      "shard": "Math/MUB",
+      "file": "fm/lean/_lean_tree/Math/MUB.jsonl.gz",
+      "files": 3728,
+      "bytes": 212462813,
+      "sha256": "fbd3b444edfa7ef255c5463c34b008761ad02b027e391d6569f73d66b8262f26"
+    },
+    {
+      "shard": "Math/MathematicalPhysics",
+      "file": "fm/lean/_lean_tree/Math/MathematicalPhysics.jsonl.gz",
+      "files": 6745,
+      "bytes": 121318760,
+      "sha256": "57ee017f4ced58aca9abaf910c2910b885f3a24504d24494935be98549289202"
+    },
+    {
+      "shard": "Math/MeasureTheory",
+      "file": "fm/lean/_lean_tree/Math/MeasureTheory.jsonl.gz",
+      "files": 2999,
+      "bytes": 13945431,
+      "sha256": "1d8636c8253907337c65a6f265e4941588211c4d1682a302c60c9d3bbf4f2fd0"
+    },
+    {
+      "shard": "Math/ModelTheory",
+      "file": "fm/lean/_lean_tree/Math/ModelTheory.jsonl.gz",
+      "files": 42,
+      "bytes": 1037178,
+      "sha256": "c966ed9893a7d9044764fbdb9078697bd3452b99b1d3edf477e6af97c67321ff"
+    },
+    {
+      "shard": "Math/NumberTheory",
+      "file": "fm/lean/_lean_tree/Math/NumberTheory.jsonl.gz",
+      "files": 29306,
+      "bytes": 158774347,
+      "sha256": "b3f87a77b474eeb83c2dea2b483124b45edff883a9490a7f5bd5c140cb91e271"
+    },
+    {
+      "shard": "Math/Optimization",
+      "file": "fm/lean/_lean_tree/Math/Optimization.jsonl.gz",
+      "files": 1529,
+      "bytes": 8110512,
+      "sha256": "d7658111d593ea90889833b35d07353208c00cc9837f2d510d65f2cf3b6a2635"
+    },
+    {
+      "shard": "Math/Order",
+      "file": "fm/lean/_lean_tree/Math/Order.jsonl.gz",
+      "files": 4,
+      "bytes": 71653,
+      "sha256": "e4cf93c4fbab05c6c948dca2ff0f64179ce59929b2d75fa63c5a8ff0bafd0f64"
+    },
+    {
+      "shard": "Math/Owe200",
+      "file": "fm/lean/_lean_tree/Math/Owe200.jsonl.gz",
+      "files": 109,
+      "bytes": 473627,
+      "sha256": "10d3ed5466c9619c5f439180b65b65d15b11fedfaeb224bbc6f610ad11f2577b"
+    },
+    {
+      "shard": "Math/Owe3095",
+      "file": "fm/lean/_lean_tree/Math/Owe3095.jsonl.gz",
+      "files": 3,
+      "bytes": 17771,
+      "sha256": "391cb714f0bce1628a70ea6799db56bf776ef80afaeef1754386b3b54b9d6597"
+    },
+    {
+      "shard": "Math/PhaseKernels",
+      "file": "fm/lean/_lean_tree/Math/PhaseKernels.jsonl.gz",
+      "files": 20,
+      "bytes": 552666,
+      "sha256": "8fe6aca5b1d82433af4cd1901faa0f482ec60a3835d03f7954e78d7a6cead371"
+    },
+    {
+      "shard": "Math/Physlib",
+      "file": "fm/lean/_lean_tree/Math/Physlib.jsonl.gz",
+      "files": 1,
+      "bytes": 20864,
+      "sha256": "3a3cb160831bda93faa81f56ebbc5557235c3d765f82608ec4df3244e6bdb5a4"
+    },
+    {
+      "shard": "Math/PhyslibAlpha",
+      "file": "fm/lean/_lean_tree/Math/PhyslibAlpha.jsonl.gz",
+      "files": 3,
+      "bytes": 20972,
+      "sha256": "dc7f00d87baeebe3432eab96e39c2d26ad752f3ac45c17069ea35f09ef9bbb79"
+    },
+    {
+      "shard": "Math/Probability",
+      "file": "fm/lean/_lean_tree/Math/Probability.jsonl.gz",
+      "files": 12977,
+      "bytes": 109280676,
+      "sha256": "bc523e7ffc15d450eeecc244b2bf6d24406ec76493fdd68c38430a39a16bf657"
+    },
+    {
+      "shard": "Math/ProjectionObstruction",
+      "file": "fm/lean/_lean_tree/Math/ProjectionObstruction.jsonl.gz",
+      "files": 52,
+      "bytes": 431532,
+      "sha256": "a6c9940197d5651117aa16e94936ee4669a6273757b381295588c3e87a6ba1ce"
+    },
+    {
+      "shard": "Math/QuantumInfo",
+      "file": "fm/lean/_lean_tree/Math/QuantumInfo.jsonl.gz",
+      "files": 45,
+      "bytes": 919368,
+      "sha256": "bc9a5a7dae9464ac1706d625b04456e9fec0363816518ecf2e003765f131f985"
+    },
+    {
+      "shard": "Math/Reasoning",
+      "file": "fm/lean/_lean_tree/Math/Reasoning.jsonl.gz",
+      "files": 96,
+      "bytes": 512581,
+      "sha256": "74414cefa7766b154c6f2ebba6aea3dcd88d4aa36b49e6235a834b1269ba2e37"
+    },
+    {
+      "shard": "Math/RepresentationTheory",
+      "file": "fm/lean/_lean_tree/Math/RepresentationTheory.jsonl.gz",
+      "files": 3323,
+      "bytes": 32765182,
+      "sha256": "b0b09469a408871fa8553bee2883cc347e4452358856f56ba9dcb61269e5e275"
+    },
+    {
+      "shard": "Math/RiemannHypothesis",
+      "file": "fm/lean/_lean_tree/Math/RiemannHypothesis.jsonl.gz",
+      "files": 3,
+      "bytes": 17470,
+      "sha256": "c65a26b897a4039addde189b1111edf66558220255f6e27b91d9e7cc3ae18fbe"
+    },
+    {
+      "shard": "Math/RingTheory",
+      "file": "fm/lean/_lean_tree/Math/RingTheory.jsonl.gz",
+      "files": 536,
+      "bytes": 5500470,
+      "sha256": "f28809864a55faa95c6adfe7bead7dd2b3db6091cd6c94b97d82cbd80a5c97f9"
+    },
+    {
+      "shard": "Math/SetTheory",
+      "file": "fm/lean/_lean_tree/Math/SetTheory.jsonl.gz",
+      "files": 1019,
+      "bytes": 14606816,
+      "sha256": "1f20f854552fad86c65c515203678c66092e69839d140e82959a652a38da2685"
+    },
+    {
+      "shard": "Math/Tensor",
+      "file": "fm/lean/_lean_tree/Math/Tensor.jsonl.gz",
+      "files": 19,
+      "bytes": 111192,
+      "sha256": "23d47f987f7e4d48205ff4a497ed335519f89970ffb10183a0be5c7f62e45a9d"
+    },
+    {
+      "shard": "Math/Tfqm",
+      "file": "fm/lean/_lean_tree/Math/Tfqm.jsonl.gz",
+      "files": 206,
+      "bytes": 1887636,
+      "sha256": "be1d58e91b6f811b89018f50e0294d174c09374d3f40b80603cbdb5298b8c167"
+    },
+    {
+      "shard": "Math/ThreeFlat",
+      "file": "fm/lean/_lean_tree/Math/ThreeFlat.jsonl.gz",
+      "files": 1683,
+      "bytes": 11123736,
+      "sha256": "fb28f93b8848ea4b3b3e212d866836bed15ef20c49805e6bb3fb207ec5166dc0"
+    },
+    {
+      "shard": "Math/Topology",
+      "file": "fm/lean/_lean_tree/Math/Topology.jsonl.gz",
+      "files": 1288,
+      "bytes": 7153186,
+      "sha256": "ca441455671d0d7b593ff369507d6a5752fcc1caea197f6bce32d55bfcdc31f2"
+    },
+    {
+      "shard": "Math/_root",
+      "file": "fm/lean/_lean_tree/Math/_root.jsonl.gz",
+      "files": 449,
+      "bytes": 5060807,
+      "sha256": "beddaa1013df54a75714eaf090352704390ff493ecdc79d04adf132f3126bb81"
+    },
+    {
+      "shard": "NormalForms",
+      "file": "fm/lean/_lean_tree/NormalForms.jsonl.gz",
+      "files": 26,
+      "bytes": 581240,
+      "sha256": "f33e7b569010090509b95925eaecfd9e3a89a8a39cceead7b356946563bbd1de"
+    },
+    {
+      "shard": "OmegaEngine",
+      "file": "fm/lean/_lean_tree/OmegaEngine.jsonl.gz",
+      "files": 13,
+      "bytes": 196995,
+      "sha256": "c9c9f500ec1056e8a2705a0c3e218d0d7e6b847c6d9336c570f826fad4f60777"
+    },
+    {
+      "shard": "ProofChecks",
+      "file": "fm/lean/_lean_tree/ProofChecks.jsonl.gz",
+      "files": 8,
+      "bytes": 44722,
+      "sha256": "579a5ed8e7dc54b8c7d9965d0c1242ff939d4b32f4f5dfa2208fa453e12c40de"
+    },
+    {
+      "shard": "Verifications",
+      "file": "fm/lean/_lean_tree/Verifications.jsonl.gz",
+      "files": 8,
+      "bytes": 25174,
+      "sha256": "b2ae896a5bac82db8ed29ee65ab2d21b877070638ba4fc0731ed3fcd28bed317"
+    },
+    {
+      "shard": "_root",
+      "file": "fm/lean/_lean_tree/_root.jsonl.gz",
+      "files": 1,
+      "bytes": 27744,
+      "sha256": "ae80ca2dafb6501e9d1bda33b260aa85837c026930285c977a335c01277df905"
+    }
+  ],
+  "duplicates": {
+    "file": "fm/lean/_lean_tree/_duplicates.jsonl.gz",
+    "groups": 544,
+    "sha256": "cabca39d5ee2b2e0d1654f0bc36b9e59a38424ac40027555dd0341941525592e"
+  },
+  "aleph_tree": {
+    "path": "fm/lean/Aleph/_aleph_tree.json",
+    "present": true,
+    "schema": "aleph_address_tree_v2",
+    "sha256": "bd95fc470259511da81e60195642c5bcecb3758ad8ad99a889668470c1f7d9d4",
+    "lean_entries": 3381
+  }
+}

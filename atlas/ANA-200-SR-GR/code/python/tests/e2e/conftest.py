@@ -76,7 +76,7 @@ def pytest_configure(config: pytest.Config) -> None:
 @pytest.fixture(scope="session")
 def exp_root() -> Path:
     """Return ``atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity`` root and verify pyproject.toml."""
-    root = Path(__file__).resolve().parents[3]
+    root = Path(__file__).resolve().parents[4]
     if not (root / "pyproject.toml").is_file():
         raise AssertionError(f"Expected pyproject.toml under {root}")
     return root

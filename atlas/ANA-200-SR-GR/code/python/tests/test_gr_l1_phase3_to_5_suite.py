@@ -305,7 +305,7 @@ def test_rust_regge_4d_receipt_verification_and_parity(tmp_path: Path) -> None:
 
 def test_code_directory_contains_zero_non_test_python_files() -> None:
     """Confirm Phase 2-5 migration left zero legacy .py modules directly in code/."""
-    code_dir = Path(__file__).resolve().parents[1]
+    code_dir = Path(__file__).resolve().parents[2]
     remaining = sorted(p.name for p in code_dir.glob("*.py"))
     assert remaining == []
 
@@ -339,7 +339,7 @@ def test_pr591_finding1_cell_attachment_syncs_ddc_engine_network() -> None:
 
 def test_pr591_finding2_pyproject_declares_mandatory_runtime_dependencies() -> None:
     """Finding 2: Core runtime imports numpy, scipy, sympy are declared in pyproject.toml."""
-    pyproject_path = Path(__file__).resolve().parents[2] / "pyproject.toml"
+    pyproject_path = Path(__file__).resolve().parents[3] / "pyproject.toml"
     data = tomllib.loads(pyproject_path.read_text(encoding="utf-8"))
     deps = set(data["project"]["dependencies"])
     assert {"numpy", "scipy", "sympy"}.issubset(deps)

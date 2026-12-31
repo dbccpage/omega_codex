@@ -1,0 +1,614 @@
+{
+  "schema": "lean_summary_v1",
+  "root": "fm/lean",
+  "authority_effect": "None",
+  "notes": [
+    "Source-level inventory only. Nothing here is Lean elaboration or kernel checking.",
+    "Deterministic sections: everything except changes and run.",
+    "Unknown means not established; null means known absent (see _lean_tree.json conventions)."
+  ],
+  "counts": {
+    "lean_files": 351602,
+    "bytes": 3788635444,
+    "shards": 99,
+    "by_kind": {
+      "external": {
+        "files": 157556,
+        "bytes": 1750570097
+      },
+      "internal": {
+        "files": 3563,
+        "bytes": 42797803
+      },
+      "undetermined": {
+        "files": 190483,
+        "bytes": 1995267544
+      }
+    },
+    "by_collection": [
+      {
+        "collection": "<unassigned>",
+        "kind": "undetermined",
+        "files": 1,
+        "bytes": 27744
+      },
+      {
+        "collection": "Aleph",
+        "kind": "internal",
+        "files": 3383,
+        "bytes": 40536442
+      },
+      {
+        "collection": "AlephIR",
+        "kind": "internal",
+        "files": 24,
+        "bytes": 252183
+      },
+      {
+        "collection": "Derivations",
+        "kind": "internal",
+        "files": 101,
+        "bytes": 1161047
+      },
+      {
+        "collection": "External/AlgoLib-main",
+        "kind": "external",
+        "files": 83,
+        "bytes": 644958
+      },
+      {
+        "collection": "External/BosonicLean-main",
+        "kind": "external",
+        "files": 78,
+        "bytes": 1809596
+      },
+      {
+        "collection": "External/FermionicLean-main",
+        "kind": "external",
+        "files": 57,
+        "bytes": 834921
+      },
+      {
+        "collection": "External/LeanQuantum-main",
+        "kind": "external",
+        "files": 31,
+        "bytes": 70389
+      },
+      {
+        "collection": "External/LinearAQFT-main",
+        "kind": "external",
+        "files": 52,
+        "bytes": 649560
+      },
+      {
+        "collection": "External/LocalAlgebrasLean-main",
+        "kind": "external",
+        "files": 26,
+        "bytes": 405222
+      },
+      {
+        "collection": "External/LocalityLean-main",
+        "kind": "external",
+        "files": 27,
+        "bytes": 481025
+      },
+      {
+        "collection": "External/QCALean-main",
+        "kind": "external",
+        "files": 34,
+        "bytes": 887307
+      },
+      {
+        "collection": "External/QIGame-main",
+        "kind": "external",
+        "files": 138,
+        "bytes": 398199
+      },
+      {
+        "collection": "External/bignum-main",
+        "kind": "external",
+        "files": 41,
+        "bytes": 164871
+      },
+      {
+        "collection": "External/complexitylib-v1-dev",
+        "kind": "external",
+        "files": 4235,
+        "bytes": 40539317
+      },
+      {
+        "collection": "External/cslib-frontier-main",
+        "kind": "external",
+        "files": 21456,
+        "bytes": 443913108
+      },
+      {
+        "collection": "External/physlib-master",
+        "kind": "external",
+        "files": 1801,
+        "bytes": 20636581
+      },
+      {
+        "collection": "Math",
+        "kind": "undetermined",
+        "files": 190482,
+        "bytes": 1995239800
+      },
+      {
+        "collection": "Math/Gln",
+        "kind": "external",
+        "files": 129497,
+        "bytes": 1239135043
+      },
+      {
+        "collection": "NormalForms",
+        "kind": "internal",
+        "files": 26,
+        "bytes": 581240
+      },
+      {
+        "collection": "OmegaEngine",
+        "kind": "internal",
+        "files": 13,
+        "bytes": 196995
+      },
+      {
+        "collection": "ProofChecks",
+        "kind": "internal",
+        "files": 8,
+        "bytes": 44722
+      },
+      {
+        "collection": "Verifications",
+        "kind": "internal",
+        "files": 8,
+        "bytes": 25174
+      }
+    ]
+  },
+  "unknown_counts": {
+    "module_root_is_inventory_root": 1773,
+    "upstream_revision": 218542,
+    "license": 217668,
+    "programme": 190483
+  },
+  "imports": {
+    "parsed_or_reused": 351602,
+    "refused": 0,
+    "files_with_parse_anomalies": 571,
+    "import_edges": 1060805
+  },
+  "reconciliation": {
+    "method": "independent os.walk recount of .lean files, same exclusions, no symlinks",
+    "physical_lean_files": 351602,
+    "physical_bytes": 3788635444,
+    "inventory_lean_files": 351602,
+    "inventory_bytes": 3788635444,
+    "match": true,
+    "skipped": {
+      "excluded_dir_names": [
+        ".git",
+        ".lake",
+        "__pycache__",
+        "_lean_batches",
+        "_lean_tree"
+      ],
+      "excluded_dirs": 2,
+      "symlinked_dirs": [],
+      "symlinked_files": [],
+      "non_lean_files": 318
+    }
+  },
+  "duplicates": {
+    "file": "fm/lean/_lean_tree/_duplicates.jsonl.gz",
+    "groups": 544,
+    "files_in_groups": 1116,
+    "redundant_bytes": 6428003,
+    "cross_collection_groups": 523,
+    "largest": [
+      {
+        "sha256": "da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055",
+        "bytes": 462208,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/BornGaussianFiniteModel.lean",
+          "Math/QuantumInfo/BornGaussianFiniteModel.lean"
+        ]
+      },
+      {
+        "sha256": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
+        "bytes": 428003,
+        "copies": 2,
+        "collections": [
+          "Aleph"
+        ],
+        "paths": [
+          "Aleph/Sciences2/BornGaussianTomographyReduction.lean",
+          "Aleph/SciencesTFQMPaper/BornGaussianTomographyReduction.lean"
+        ]
+      },
+      {
+        "sha256": "955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225",
+        "bytes": 173991,
+        "copies": 2,
+        "collections": [
+          "Aleph"
+        ],
+        "paths": [
+          "Aleph/Sciences2/GleasonContinuumDevelopment.lean",
+          "Aleph/SciencesTFQMPaper/GleasonContinuumDevelopment.lean"
+        ]
+      },
+      {
+        "sha256": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
+        "bytes": 160379,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/StrongCouplingAreaLaw.lean",
+          "Math/FQCD/StrongCouplingAreaLaw.lean"
+        ]
+      },
+      {
+        "sha256": "b3194845f8cf9ea9c3da5aceb60ab76923002fc4c89004d605d238580bd6251b",
+        "bytes": 152095,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/LiteralCuspCertificate.lean",
+          "Math/MUB/LiteralCuspCertificate.lean"
+        ]
+      },
+      {
+        "sha256": "a9b19face97bd0413c997ca484bab4866b89085cee4330d29e55b10c5389b4d8",
+        "bytes": 147492,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/MubQuadraticLiftTable.lean",
+          "Math/MUB/MubQuadraticLiftTable.lean"
+        ]
+      },
+      {
+        "sha256": "498061caf5fb238e3999c4d5c56943d6c9e1bfae931430e4674e8dca1f278029",
+        "bytes": 143057,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/SzollosiNativeReflection.lean",
+          "Math/MUB/SzollosiNativeReflection.lean"
+        ]
+      },
+      {
+        "sha256": "ecd7c942cfa705269182348b834edc16e89165c4c4a05aaba7368ae401f85efb",
+        "bytes": 77777,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/GleasonRealSphere.lean",
+          "Math/QuantumInfo/GleasonRealSphere.lean"
+        ]
+      },
+      {
+        "sha256": "33931a23852e3d1a0743bc4a4c49dc07bac3a389f3a019b1c90cf244aacda0e6",
+        "bytes": 68106,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Derivations"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/MasterClassification.lean",
+          "Derivations/MasterClassification.lean"
+        ]
+      },
+      {
+        "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33",
+        "bytes": 64586,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/BornGaussianRationalExtensionObstruction.lean",
+          "Math/Tfqm/BornGaussianRationalExtensionObstruction.lean"
+        ]
+      },
+      {
+        "sha256": "7103ca1b3e1ea01c31d11a03c5ab533f79eb875826f0b2060b060793fc157d6e",
+        "bytes": 63866,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/Discovery/ProjectionObstruction/ShortTimeJets.lean",
+          "Math/ProjectionObstruction/Factorization/ShortTimeJets.lean"
+        ]
+      },
+      {
+        "sha256": "ab4aceb7e4aac1f76ef2c7ad3d780f422796878ab6ab8d616f73d75d05386b9d",
+        "bytes": 62778,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/BornGaussianMod2ClassRigidity.lean",
+          "Math/Tfqm/BornGaussianMod2ClassRigidity.lean"
+        ]
+      },
+      {
+        "sha256": "e938acceb15a19241473b37081a18e1b63582c60b355f5c53773f1ed1d544eee",
+        "bytes": 60654,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/SzollosiRectangularJacobian5.lean",
+          "Math/MUB/SzollosiRectangularJacobian5.lean"
+        ]
+      },
+      {
+        "sha256": "dfb99bc3553dacf601be81d8f325493a6041393ae55d8e40f86e67194a45ee85",
+        "bytes": 60142,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/SzollosiRectangularJacobian4.lean",
+          "Math/MUB/SzollosiRectangularJacobian4.lean"
+        ]
+      },
+      {
+        "sha256": "6dd8db2c2b954eb96836c378e95b1c21f81e2667e93b3df73cc03cc4eefa8dac",
+        "bytes": 58885,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/ScopeFirebreak.lean",
+          "Math/MUB/ScopeFirebreak.lean"
+        ]
+      },
+      {
+        "sha256": "a4480574228c2f15f3f12783c481e845484de973e7d1e98935705fb5ba5b2156",
+        "bytes": 54652,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/SzollosiRectangularJacobian1.lean",
+          "Math/MUB/SzollosiRectangularJacobian1.lean"
+        ]
+      },
+      {
+        "sha256": "e83ec8c3651888fd3ae7c2abba9e2b5216c5b0c027dd02308280f9bcaec09d05",
+        "bytes": 49528,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "NormalForms"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/SwitchingNormalForm.lean",
+          "NormalForms/SwitchingNormalForm.lean"
+        ]
+      },
+      {
+        "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34",
+        "bytes": 49279,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Derivations"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/GaussianMatrixRecoveryLift.lean",
+          "Derivations/GaussianMatrixRecoveryLift.lean"
+        ]
+      },
+      {
+        "sha256": "d5ae50493333debee4ddc7f0ab53d56187e024d5904f75ae52f9f453866cb28f",
+        "bytes": 47567,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/SzollosiRectangularJacobian2.lean",
+          "Math/MUB/SzollosiRectangularJacobian2.lean"
+        ]
+      },
+      {
+        "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
+        "bytes": 43120,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/FiniteWignerTheorem.lean",
+          "Math/QuantumInfo/FiniteWignerTheorem.lean"
+        ]
+      },
+      {
+        "sha256": "d817dcb21291f1ca63d5f7b3761c9921506a029105073a4202af19026ea794bd",
+        "bytes": 42789,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/WeightedL1Duality.lean",
+          "Math/Tfqm/WeightedL1Duality.lean"
+        ]
+      },
+      {
+        "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55",
+        "bytes": 41526,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/U1QuadraticTowerAndCayleyStone.lean",
+          "Math/Tfqm/U1QuadraticTowerAndCayleyStone.lean"
+        ]
+      },
+      {
+        "sha256": "2ba2a48d025a4287f319c2cf1b4eb7f43b1017338c010d356c3235122bb00503",
+        "bytes": 40886,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/Discovery/ProjectionObstruction/GroupPlaquetteHolonomy.lean",
+          "Math/ProjectionObstruction/Curvature/GroupPlaquetteHolonomy.lean"
+        ]
+      },
+      {
+        "sha256": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f",
+        "bytes": 40588,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/GleasonGaussianBridge.lean",
+          "Math/QuantumInfo/GleasonGaussianBridge.lean"
+        ]
+      },
+      {
+        "sha256": "2e30aeed4fb8b3bf7b2ac1a7d033d7ddca6d3f038918499779b27757420c1632",
+        "bytes": 38120,
+        "copies": 2,
+        "collections": [
+          "Aleph",
+          "Math"
+        ],
+        "paths": [
+          "Aleph/SciencesTFQMPaper/MomentPositivityObligation.lean",
+          "Math/MUB/Tfqm_MomentPositivityObligation.lean"
+        ]
+      }
+    ]
+  },
+  "aleph": {
+    "preserved": "read only; _aleph_tree.json is not rewritten by this generator",
+    "lean_entries_in_aleph_tree": 3381,
+    "sha256_matches": 3354,
+    "sha256_differs": 27,
+    "missing_on_disk": 0,
+    "differs_sample": [
+      "Aleph/Core.lean",
+      "Aleph/Core/1.2.AlephIR.lean",
+      "Aleph/Core/1.3.ComponentBoundary.lean",
+      "Aleph/Core/1.4.Consolidation.lean",
+      "Aleph/Core/1.5.FaithfulNormalization.lean",
+      "Aleph/Core/2.0.LocalCuts.lean",
+      "Aleph/Sciences/RationalQubitCarrier.lean",
+      "Aleph/Sciences2/BornGaussianRationalFrameObstruction.lean",
+      "Aleph/Sciences2/BornHermitianCarrier.lean",
+      "Aleph/Sciences2/BornPairingBoundary.lean",
+      "Aleph/Sciences2/CarrierTests.lean",
+      "Aleph/Sciences2/CausalPriceList.lean",
+      "Aleph/Sciences2/FoliatedFracton2Gauge.lean",
+      "Aleph/Sciences2/GaugeDarkSectorObstructions.lean",
+      "Aleph/Sciences2/GaugeFormalBayesChecks.lean",
+      "Aleph/Sciences2/GaugeNeutrinoModeObstructions.lean",
+      "Aleph/Sciences2/GleasonBornCompletion.lean",
+      "Aleph/Sciences2/GleasonContinuumShadow.lean",
+      "Aleph/Sciences2/HWCarrierThread.lean",
+      "Aleph/Sciences2/HWThread.lean",
+      "Aleph/Sciences2/JordanQubit/CatalogueGeometry.lean",
+      "Aleph/Sciences2/JordanQubit/ConcreteJordanProducts.lean",
+      "Aleph/Sciences2/PromptPhaseScope.lean",
+      "Aleph/Sciences2/PromptResources.lean",
+      "Aleph/Sciences2/U1SelectorBoundary.lean"
+    ],
+    "missing_sample": []
+  },
+  "processing": {
+    "stale_moved_this_run": 0,
+    "counts": {
+      "UNPROCESSED": 0,
+      "SOURCE_INDEXED": 351452,
+      "BUILD_PENDING": 150,
+      "BUILD_FAILED": 0,
+      "KERNEL_CHECKED": 0,
+      "EXTRACTED": 0,
+      "NORMALIZED": 0,
+      "RELATIONSHIP_CANDIDATE": 0,
+      "RELATIONSHIP_VERIFIED": 0,
+      "REPAIR_PENDING": 0,
+      "REPAIRED": 0,
+      "ACQUIRED": 0,
+      "RETIREMENT_CANDIDATE": 0,
+      "RETIREMENT_VERIFIED": 0,
+      "RETIRED": 0,
+      "BLOCKED": 0
+    }
+  },
+  "changes": {
+    "previous_inventory_files": 351602,
+    "added": 0,
+    "modified": 0,
+    "renamed": 0,
+    "deleted": 0,
+    "unchanged": 351602,
+    "added_sample": [],
+    "modified_sample": [],
+    "renamed_sample": [],
+    "deleted_sample": []
+  },
+  "run": {
+    "elapsed_seconds": 43.37,
+    "cpu_seconds": 43.32,
+    "python_heap_peak_mb": "unknown",
+    "process_peak_rss_mb": 213.9,
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+    "cpu_count": 4,
+    "files_hashed": 351602,
+    "files_parsed": 0,
+    "parses_reused": 351602
+  }
+}

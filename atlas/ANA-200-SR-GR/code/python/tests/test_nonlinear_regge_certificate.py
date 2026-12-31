@@ -483,7 +483,7 @@ def test_l1_topological_defects_exactness_and_no_scipy_ast() -> None:
 
     # AST check: l1_topological_defects.py must not import scipy
     mod_path = (
-        Path(__file__).resolve().parents[2]
+        Path(__file__).resolve().parents[3]
         / "src"
         / "gr_l1"
         / "application"

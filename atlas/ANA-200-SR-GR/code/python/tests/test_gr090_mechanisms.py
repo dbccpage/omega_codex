@@ -15,7 +15,7 @@ import sys
 from fractions import Fraction as F
 from itertools import product
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "python"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import gr090_mechanisms as m  # noqa: E402
 
 TRI_EDGES = [(0, 1), (1, 2), (2, 0)]

@@ -3,6 +3,7 @@
 //! AuthorityEffect: None.
 
 pub mod accounting;
+pub mod acquisition;
 pub mod audit;
 pub mod axiom_census;
 pub mod component_boundary;
@@ -19,4 +20,5 @@ pub mod ir_keys;
 pub mod normalize;
 pub mod schema_codec;
 pub mod schema_mine;
+pub mod shared_expr;
 pub mod egraph;

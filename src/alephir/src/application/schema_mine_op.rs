@@ -218,8 +218,11 @@ fn to_stmts(recs: &[Value], seen: &mut BTreeSet<String>, dropped: &mut usize) ->
             .ok_or_else(|| EngineError::new("malformed-record", "record without a string name"))?
             .to_owned();
         let tree = r
-            .get("type_tree")
-            .cloned()
+            .as_object()
+            .map(|o| crate::domain::shared_expr::type_tree_of(o, crate::domain::shared_expr::DEFAULT_TREE_NODES))
+            .transpose()
+            .map_err(|e| EngineError::new("malformed-record", format!("{name}: {}", e.refusal().detail)))?
+            .flatten()
             .ok_or_else(|| EngineError::new("malformed-record", format!("{name}: no type_tree")))?;
         let level_count = r
             .get("level_params")

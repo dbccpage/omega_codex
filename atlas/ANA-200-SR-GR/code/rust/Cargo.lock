@@ -196,6 +196,7 @@ name = "omega_general_relativity"
 version = "0.1.0"
 dependencies = [
  "linear_algebra",
+ "num-bigint",
  "num-rational",
  "num-traits",
  "serde_json",

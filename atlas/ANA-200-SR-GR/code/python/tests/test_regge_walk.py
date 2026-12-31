@@ -32,7 +32,7 @@ def _imported(path: Path) -> set[str]:
 
 def test_walk_module_imports_are_legal() -> None:
     src = (
-        Path(__file__).resolve().parents[2]
+        Path(__file__).resolve().parents[3]
         / "src"
         / "gr_l1"
         / "domain"

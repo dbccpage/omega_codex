@@ -2621,3 +2621,8 @@ omega_engine/alephir/a4/*.md text eol=lf
 omega_engine/alephir/tests/fixtures/** text eol=lf
 src/alephir/tests/fixtures/phase07/** text eol=lf
 omega_engine/alephir/tests/*.lean text eol=lf
+
+# Lean inventory: deterministic bytes on every checkout.
+fm/lean/_lean_*.json text eol=lf
+fm/lean/_lean_batches/*.json text eol=lf
+fm/lean/_lean_tree/**/*.gz binary

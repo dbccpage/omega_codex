@@ -35,6 +35,8 @@ class SchemaContract(unittest.TestCase):
         for case in doc["cases"]:
             with self.subTest(case=case["name"]):
                 record = build(doc, case)
+                # "accept-rust-only": a shared-dag/v1 record, which the Rust
+                # engine accepts and Python refuses as unsupported-representation.
                 if case["expect"] == "accept":
                     check_record_schema(record)
                 else:
