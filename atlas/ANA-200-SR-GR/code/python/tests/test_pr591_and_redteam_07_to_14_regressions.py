@@ -16,10 +16,9 @@ from dataclasses import replace
 from fractions import Fraction
 from pathlib import Path
 
+import gr_l1.entrypoints.run_notebook as run_notebook
 import numpy as np
 import pytest
-
-import gr_l1.entrypoints.run_notebook as run_notebook
 from gr_l1.application.ddc.engine import DDCEngine, DDCStepCert
 from gr_l1.application.ddc.growth_iterator import CellGrowthIterator
 from gr_l1.application.ddc.router import DdcCascadeRouter

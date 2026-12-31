@@ -8,7 +8,6 @@ from fractions import Fraction
 
 import numpy as np
 import pytest
-
 from gr_l1.application.regge.wdw_constraint import (
     build_hamiltonian_scalar_constraint,
     build_joint_constraint_system,

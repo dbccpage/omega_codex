@@ -12,7 +12,6 @@ from pathlib import Path
 
 import numpy as np
 import pytest
-
 from gr_l1.application.ddc.cascade_solver import CascadeSolver
 from gr_l1.application.fences.l1_topological_defects import (
     derive_cosmological_constant_residual,

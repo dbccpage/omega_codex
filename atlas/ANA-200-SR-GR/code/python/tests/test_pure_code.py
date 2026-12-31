@@ -8,7 +8,6 @@ import math
 
 import numpy as np
 import pytest
-
 from gr_l1.application.ddc.growth_iterator import CellGrowthIterator
 from gr_l1.application.fences.l1_topological_defects import (
     compute_4d_chiral_winding_number,
@@ -232,7 +231,6 @@ def test_claim_vs_reality_plots_use_live_data(tmp_path):
 
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-
     from gr_l1.entrypoints.claim_vs_reality import generate_claim_vs_reality_plots
     from gr_l1.entrypoints.claim_vs_reality_plots import (
         plot_ewsb_scale_comparison,

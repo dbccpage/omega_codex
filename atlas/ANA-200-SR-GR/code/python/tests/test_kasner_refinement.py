@@ -5,7 +5,6 @@ from __future__ import annotations
 from fractions import Fraction
 
 import pytest
-
 from gr_l1.domain.cochain.relative_extension import lattice_anisotropy
 from gr_l1.domain.regge.kasner import curved_vacuum_test
 from gr_l1.domain.regge.kasner_refinement import (

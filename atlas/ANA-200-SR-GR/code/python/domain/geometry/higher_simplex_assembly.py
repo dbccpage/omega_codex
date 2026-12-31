@@ -220,9 +220,8 @@ def exact_quotient_l1_distance(
     cochain_raw: Any,
 ) -> Any:
     """Bridge simplicial boundary matrix with LinearRepairProblem to compute Phi_k."""
-    from sympy import Matrix
-
     from gr_l1.domain.cochain.presentation import LinearRepairProblem
+    from sympy import Matrix
 
     cells_k = complex_obj.cells.get(dim, [])
     cells_km1 = complex_obj.cells.get(dim - 1, [])

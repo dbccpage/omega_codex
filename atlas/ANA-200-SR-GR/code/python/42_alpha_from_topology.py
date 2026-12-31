@@ -1,5 +1,6 @@
 import numpy as np
 
+
 def compute_irreducible_transport_deficit():
     """
     Computes the irreducible topological probability deficit of the stable 3-cycle.

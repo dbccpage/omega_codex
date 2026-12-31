@@ -12,13 +12,12 @@ from types import MappingProxyType
 from typing import Any
 
 import numpy as np
-from scipy.optimize import linprog, minimize
-
 from gr_l1.domain.cochain.network import (
     Network,
     build_face_boundary,
     build_incidence,
 )
+from scipy.optimize import linprog, minimize
 
 
 @dataclass(frozen=True, slots=True)

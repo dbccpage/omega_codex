@@ -16,14 +16,13 @@ from pathlib import Path
 
 import pytest
 import yaml
-
 from gr_l1.domain.regge.ponzano_regge import (
     evaluate_ponzano_regge_asymptotic,
     evaluate_schlafli_path_bound,
 )
 
 _EXP_ROOT = Path(__file__).resolve().parents[3]
-_NC_DIR = _EXP_ROOT / "algebraic_quantization_of_gravity_from_the_null_cone"
+_NC_DIR = _EXP_ROOT / "docs"
 
 
 def _load_null_cone_checks():

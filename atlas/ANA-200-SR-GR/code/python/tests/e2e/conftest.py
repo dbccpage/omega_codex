@@ -94,7 +94,7 @@ def repo_root(exp_root: Path) -> Path:
 @pytest.fixture(scope="session")
 def null_cone_dir(exp_root: Path) -> Path:
     """Return null-cone bundle directory."""
-    path = exp_root / "algebraic_quantization_of_gravity_from_the_null_cone"
+    path = exp_root / "docs"
     if not path.is_dir():
         raise AssertionError(f"Missing null-cone bundle directory: {path}")
     return path
@@ -182,7 +182,7 @@ def run_mypy_check(
     targets: Sequence[str] | None, cwd: Path, timeout: float = 120.0
 ) -> subprocess.CompletedProcess[str]:
     """Run ``py -3.12 -m mypy`` on domain and application packages."""
-    chosen = list(targets) if targets is not None else ["src/gr_l1/domain", "src/gr_l1/application"]
+    chosen = list(targets) if targets is not None else ["code/python/domain", "code/python/application"]
     return run_py312(["-m", "mypy", *chosen], cwd=cwd, timeout=timeout)
 
 

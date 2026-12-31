@@ -13,9 +13,6 @@ from __future__ import annotations
 from fractions import Fraction
 
 import pytest
-from hypothesis import given, settings
-from hypothesis import strategies as st
-
 from gr_l1.domain.presheaf.basic_matrix import BasicMatrix, GaussianRational
 from gr_l1.domain.presheaf.causal_set import CausalEvent, CausalSet
 from gr_l1.domain.presheaf.density import DensityMatrix, DensityMatrixCandidate
@@ -39,6 +36,8 @@ from gr_l1.domain.presheaf.quantum_presheaf import (
     try_observer_pairing,
 )
 from gr_l1.domain.result import Err, Ok
+from hypothesis import given, settings
+from hypothesis import strategies as st
 
 
 def _gi(re: int | Fraction, im: int | Fraction = 0) -> GaussianRational:

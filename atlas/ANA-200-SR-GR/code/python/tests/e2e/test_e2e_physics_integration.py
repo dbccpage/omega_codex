@@ -17,7 +17,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from gr_l1.application.pipelines import PresheafOverlapMap, extract_simplicial_d0_and_overlap
 from gr_l1.application.regge.rust_parity import (
     verify_cartan_regge_dfm_parity,
@@ -1778,7 +1777,7 @@ def test_p_t4_05_full_governance_clean_arch_ruff_mypy_quality_gate_and_provenanc
     ruff_proc = e2e.run_ruff_check(["code/python"], cwd=exp_root)
     assert ruff_proc.returncode == 0, f"ruff failed:\n{ruff_proc.stdout}\n{ruff_proc.stderr}"
 
-    mypy_proc = e2e.run_mypy_check(["src/gr_l1/domain", "src/gr_l1/application"], cwd=exp_root)
+    mypy_proc = e2e.run_mypy_check(["code/python/domain", "code/python/application"], cwd=exp_root)
     assert mypy_proc.returncode == 0, f"mypy failed:\n{mypy_proc.stdout}\n{mypy_proc.stderr}"
 
     gate_script = (

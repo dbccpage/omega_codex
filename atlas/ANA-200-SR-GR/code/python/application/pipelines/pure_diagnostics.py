@@ -8,7 +8,6 @@ from __future__ import annotations
 from fractions import Fraction
 
 import numpy as np
-
 from gr_l1.application.ddc.growth_iterator import CellGrowthIterator
 from gr_l1.application.fences.l1_topological_defects import derive_fermion_mass_spectrum_lggr
 from gr_l1.domain.fences.high_energy import (

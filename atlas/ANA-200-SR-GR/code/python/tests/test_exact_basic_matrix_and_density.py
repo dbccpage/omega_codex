@@ -17,7 +17,6 @@ from pathlib import Path
 
 import numpy as np
 import pytest
-
 from gr_l1.domain.presheaf import (
     BasicMatrix,
     CausalEvent,

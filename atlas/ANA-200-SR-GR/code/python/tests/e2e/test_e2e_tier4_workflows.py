@@ -472,7 +472,7 @@ def test_t4_w8_clean_arch_ast_ruff_mypy_docs_ps1_and_custody(
     ruff_proc = e2e.run_ruff_check(["code/python"], cwd=exp_root)
     assert ruff_proc.returncode == 0, f"ruff check failed:\n{ruff_proc.stdout}\n{ruff_proc.stderr}"
 
-    mypy_proc = e2e.run_mypy_check(["src/gr_l1/domain", "src/gr_l1/application"], cwd=exp_root)
+    mypy_proc = e2e.run_mypy_check(["code/python/domain", "code/python/application"], cwd=exp_root)
     assert mypy_proc.returncode == 0, f"mypy check failed:\n{mypy_proc.stdout}\n{mypy_proc.stderr}"
 
     ps1 = (exp_root / "code" / "run_notebook.ps1").read_text(encoding="utf-8")

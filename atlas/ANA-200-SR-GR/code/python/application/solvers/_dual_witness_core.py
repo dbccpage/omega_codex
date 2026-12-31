@@ -9,10 +9,9 @@ import math
 from dataclasses import dataclass
 
 import numpy as np
+from gr_l1.domain.cochain.l1_seminorm import canonical_float_array_hash_key
 from numpy.typing import NDArray
 from scipy.optimize import linprog
-
-from gr_l1.domain.cochain.l1_seminorm import canonical_float_array_hash_key
 
 
 def freeze_f64(arr: NDArray[np.float64]) -> NDArray[np.float64]:

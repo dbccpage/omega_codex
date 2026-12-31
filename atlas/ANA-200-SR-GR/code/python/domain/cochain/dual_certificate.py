@@ -11,10 +11,9 @@ from dataclasses import dataclass
 from fractions import Fraction
 
 import numpy as np
-from numpy.typing import NDArray
-
 from gr_l1.domain.cochain.l1_seminorm import EdgeCochain, canonical_float_array_hash_key
 from gr_l1.domain.result import DomainError, Err, Ok, Result
+from numpy.typing import NDArray
 
 
 def _freeze_array(arr: NDArray[np.float64]) -> NDArray[np.float64]:

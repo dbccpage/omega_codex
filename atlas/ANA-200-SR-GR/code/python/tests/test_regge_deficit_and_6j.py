@@ -7,7 +7,6 @@ import math
 from fractions import Fraction
 
 import pytest
-
 from gr_l1.domain.regge.deficit_hexwall import (
     deficit_angle_2d,
     hexagonal_disk_deficit,

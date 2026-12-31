@@ -4,7 +4,6 @@ AuthorityEffect: None.
 """
 
 import pytest
-
 from gr_l1.infrastructure.legacy_quarantine.gauge_higgs_susy_derivation import (
     compute_susy_saturation_scale,
     derive_higgs_potential,

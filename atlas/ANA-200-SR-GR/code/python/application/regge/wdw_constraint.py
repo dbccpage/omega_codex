@@ -13,8 +13,6 @@ from fractions import Fraction
 from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
-from numpy.typing import NDArray
-
 from gr_l1.application.solvers.dual_witness import DualCertifiedL1Solver
 from gr_l1.domain.geometry.complex import SimplicialComplex
 from gr_l1.domain.geometry.simplex import (
@@ -27,6 +25,7 @@ from gr_l1.domain.solvers.exact_lp import (
     ExactL1Result,
     solve_exact_l1_quotient_checked,
 )
+from numpy.typing import NDArray
 
 
 def _lookup_edge_value(

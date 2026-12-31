@@ -13,7 +13,6 @@ from pathlib import Path
 
 import numpy as np
 import pytest
-
 from gr_l1.application.ddc.cascade_solver import CascadeSolver
 from gr_l1.application.ddc.router import QuotientDescentRouter
 from gr_l1.domain.cochain.dual_certificate import (
