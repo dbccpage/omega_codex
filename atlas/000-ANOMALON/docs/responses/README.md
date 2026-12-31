@@ -7,3 +7,8 @@
   Its name is the one listed in section 5 of the [campaign](../prompts/campaign_029_043.md).
 
 A reply is evidence only after it compiles here and its `#print axioms` output has been read.
+
+## Answered outside this folder
+
+- Target 032: [TerminationUnderRevision.lean](../../lean4/TerminationUnderRevision.lean), written here in one file with the
+  names the parts fix, without Mathlib. Claims ANM-129 to ANM-133.
