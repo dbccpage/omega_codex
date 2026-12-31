@@ -1,0 +1,25 @@
+
+== path_solvable
+cut          accepted                           defect=0   status=SOLVED
+verify_zero  accepted                           defect=0   status=SOLVED
+replay of the exported record gives the same state, events and log digest: True
+log digest 14ceb8338a2aa9a0f69ac144017bff99829f0d6623dba4486b37126264ee43d0
+
+== triangle_obstructed
+assert       refused UNLICENSED_PROBLEM_MUTATION defect=3   status=OPEN
+verify_zero  refused NONZERO_OBSTRUCTION        defect=3   status=OPEN
+cut          refused DEFECT_INCREASE            defect=3   status=OPEN
+cut          accepted                           defect=3   status=OPEN
+verify_dual  accepted                           defect=3   status=OBSTRUCTED_AT_MINIMUM
+retract      accepted                           defect=3   status=OBSTRUCTED_AT_MINIMUM
+replay of the exported record gives the same state, events and log digest: True
+log digest e0e1a7184bb1dbbe3ebf98bb9e8c1fc870b3e442758835f20907d29f4353afc7
+
+== path_solvable, finished by the engine's own search: FOUND in 2 steps
+cut          accepted                           defect=0   status=SOLVED
+verify_dual  accepted                           defect=0   status=SOLVED
+log digest a14090878e1cfc8aa743c00bd934f37edb9dfb5dfa00f83565ce4892709906b8
+
+== triangle_obstructed, finished by the engine's own search: FOUND in 0 steps
+verify_dual  accepted                           defect=3   status=OBSTRUCTED_AT_MINIMUM
+log digest 447bf04be0c7e63da44761e20379a5f96f0a20867f2d3890e661dfc6769c0203

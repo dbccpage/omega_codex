@@ -1,6 +1,11 @@
-# Bounded nightly health checks. Full verification is an explicit release action.
+# Nightly health checks, and the checks of the standalone game (atlas/ANA-004-SYMBOLGAME)
+# on every pull request that touches it. Full verification is an explicit release action.
 name: symbol-game-pr
 on:
+  pull_request:
+    paths:
+      - "atlas/ANA-004-SYMBOLGAME/**"
+      - ".github/workflows/symbol-game-pr.yml"
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
@@ -12,6 +17,7 @@ permissions:
 jobs:
   health:
     name: Nightly census and CI tooling
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -30,3 +36,75 @@ jobs:
       # The unavailable historical Git-object replay remains in release verification.
       - name: Census fixtures and CI routing regressions
         run: python -m pytest -q -o addopts='' --import-mode=importlib -k 'not test_shipped_manifest_rebuilds_byte_for_byte_from_its_pinned_commit' omega_engine_operations/tests/unit/test_symbol_game_attack_surface.py omega_engine_operations/tests/cicd/test_pr_fast_gate.py
+
+  # Every step below is a check in code/tools/check.sh, so it runs the same way
+  # by hand. Exact versions: code/rust-toolchain.toml, code/requirements.txt,
+  # lean/lean-toolchain, lean/lake-manifest.json.
+  standalone:
+    name: Standalone game, Rust and Python
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: atlas/ANA-004-SYMBOLGAME/code
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the contract audit reads the retired modules from history
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: atlas/ANA-004-SYMBOLGAME/code/requirements.txt
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+        with:
+          workspaces: atlas/ANA-004-SYMBOLGAME/code
+      - name: Install Python packages and the browser for the page test
+        run: |
+          python -m pip install -r requirements.txt
+          npm install --prefix "$RUNNER_TEMP/browser" playwright@1.63.0
+          "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/browser/node_modules" >> "$GITHUB_ENV"
+      - name: Rust format, lint, locked build and tests
+        run: tools/check.sh rust
+      - name: Python tests, on the engine built from this checkout
+        run: tools/check.sh python
+      - name: Deterministic demonstration
+        run: tools/check.sh demo
+      - name: Retired contract modules
+        run: tools/check.sh contracts
+
+  standalone-lean:
+    name: Standalone game, Lean and shared cases
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: atlas/ANA-004-SYMBOLGAME/code
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+        with:
+          workspaces: atlas/ANA-004-SYMBOLGAME/code
+      - name: Install Lean and fetch the pinned Mathlib
+        uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64 # v1
+        with:
+          lake-package-directory: atlas/ANA-004-SYMBOLGAME/lean
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "true"
+          use-github-cache: "false"
+      - name: Supported Lean files, and what every theorem rests on
+        run: tools/check.sh lean
+      - name: Shared cases, answered by Lean and checked in Rust
+        run: tools/check.sh fixtures
+        env:
+          SG_SEED: ${{ github.event_name == 'schedule' && github.run_number || 77 }}

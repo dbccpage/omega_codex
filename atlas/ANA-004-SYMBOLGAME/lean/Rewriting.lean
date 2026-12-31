@@ -927,3 +927,23 @@ end PFP.Rewriting
 #print axioms PFP.Rewriting.diagonal_refused_under_irreflexive
 #print axioms PFP.Rewriting.sealGenesis_blocks_unsatisfied
 #print axioms PFP.Rewriting.sealGenesis_ok_of_sat
+
+/-! ## Limits of the two boundary claims above -/
+namespace PFP.Rewriting
+
+/-- The rendered wire keeps roles and positions and drops the text, so it cannot
+be decoded alone. `lossless` is about the codebook, not about the wire. -/
+theorem wire_drops_text (tag : Role → Fin 26) :
+    wire tag (book 0 0 [⟨.task, "a", by decide⟩]) = wire tag (book 0 0 [⟨.task, "b", by decide⟩]) := rfl
+
+/-- A log with no `stravinsky` entries at all can still be `Clear`: the refusal
+of missing entries covers every other gate, not that one. -/
+theorem missing_stravinsky_is_clear :
+    ∃ log : Fin 8 → Gate → Option Signals, (∀ i, log i .stravinsky = none) ∧ Clear log := by
+  refine ⟨fun _ g => match g with
+    | .stravinsky => none
+    | _ => some { armed := false, matchFound := false, danger := false, antiOp := false },
+    fun _ => rfl, fun i g h => ?_⟩
+  cases g <;> first | exact absurd rfl h | exact ⟨_, rfl, rfl⟩
+
+end PFP.Rewriting
