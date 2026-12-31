@@ -58,6 +58,11 @@ impl SignedGraph {
         self.edges.len()
     }
 
+    /// Edges as `(smaller vertex, larger vertex, sign)`, in sorted order.
+    pub fn edges(&self) -> &[(usize, usize, u8)] {
+        &self.edges
+    }
+
     pub fn signs(&self) -> Vec<u8> {
         self.edges.iter().map(|e| e.2).collect()
     }
