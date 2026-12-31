@@ -91,6 +91,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let mut hasher = Sha256::new();
     let mut input_bytes_read: usize = 0;
     let mut seen: usize = 0;
+    let mut contracts: std::collections::BTreeSet<&'static str> = std::collections::BTreeSet::new();
     let mut inserted: usize = 0;
     let mut duplicates: usize = 0;
     let mut deps_inserted: usize = 0;
@@ -278,12 +279,48 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             .get("universe_count")
             .and_then(Value::as_i64)
             .unwrap_or(level_params.len() as i64);
-        let type_tree = obj.get("type_tree").ok_or_else(|| {
-            EngineError::new(
-                "malformed-record",
-                format!("line {line_idx}: missing 'type_tree'"),
-            )
-        })?;
+        // shared-dag/v1 (phase 10.1B): intern the node table directly, never
+        // expanding it to a tree.
+        contracts.insert(match (schema_version, crate::domain::shared_expr::is_shared(obj)) {
+            (1, _) => CORPUS_CONTRACT_VERSION,
+            (_, false) => "export-ir-v2",
+            (_, true) => "export-ir-v2+shared-dag/v1",
+        });
+        let shared = if crate::domain::shared_expr::is_shared(obj) {
+            match crate::domain::shared_expr::SharedView::of(obj) {
+                Ok(v) => Some(v),
+                Err(e) => {
+                    return Err(EngineError::new("malformed-record", format!("line {line_idx}: {}", e.refusal().detail)))
+                }
+            }
+        } else {
+            None
+        };
+        // Statement keys, head and structural signature read the type tree:
+        // a shared record's type is expanded (types are small; past the
+        // allowance the record is refused, never keyed from nothing). Its
+        // exact key streams the body from the table.
+        let expanded_type = match &shared {
+            Some(v) => match v.expand_value(v.type_root, crate::domain::shared_expr::DEFAULT_TREE_NODES) {
+                Ok(t) => Some(t),
+                Err(e) => {
+                    return Ok(MathematicalOutcome::Refused(crate::outcome::RefusalReason::new(
+                        "budget-exceeded",
+                        format!("line {line_idx}: type tree: {}", e.refusal().detail),
+                    )))
+                }
+            },
+            None => None,
+        };
+        let type_tree = match &expanded_type {
+            Some(t) => t,
+            None => obj.get("type_tree").ok_or_else(|| {
+                EngineError::new(
+                    "malformed-record",
+                    format!("line {line_idx}: missing 'type_tree'"),
+                )
+            })?,
+        };
         let body_tree = obj.get("body_tree").filter(|v| !v.is_null());
 
         if tx.is_none() {
@@ -305,8 +342,25 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             ..cfg.budget
         };
 
-        let tid = match decl_interner.intern_with_budget(type_tree, &decl_budget, Some(&started), 0)
-        {
+        let shared_ids = match &shared {
+            None => None,
+            Some(v) => match v.intern_into(&mut decl_interner, &decl_budget) {
+                Ok(ids) => Some(ids),
+                Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
+                Err(InternStop::BudgetHit(bk, lim)) => {
+                    budget_stop!(
+                        bk,
+                        lim,
+                        total_expr_visits + decl_interner.total_visits(),
+                        input_bytes_read
+                    );
+                }
+                Err(InternStop::Error(e)) => return Err(e),
+            },
+        };
+        let tid = match shared_ids.map(|(t, _)| Ok(t)).unwrap_or_else(|| {
+            decl_interner.intern_with_budget(type_tree, &decl_budget, Some(&started), 0)
+        }) {
             Ok(id) => id,
             Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
             Err(InternStop::BudgetHit(bk, lim)) => {
@@ -319,7 +373,9 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             }
             Err(InternStop::Error(e)) => return Err(e),
         };
-        let bid = if let Some(bt) = body_tree {
+        let bid = if let Some((_, b)) = shared_ids {
+            b
+        } else if let Some(bt) = body_tree {
             match decl_interner.intern_with_budget(bt, &decl_budget, Some(&started), 0) {
                 Ok(id) => Some(id),
                 Err(InternStop::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
@@ -436,7 +492,20 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             mid
         };
 
-        let ek = exact_key(universe_count, type_tree, body_tree)?;
+        let ek = match &shared {
+            Some(v) => {
+                let limit = cfg.budget.max_time_ms;
+                let expired = || limit.is_some_and(|l| started.elapsed().as_millis() as u64 >= l);
+                match v.exact_key_until(universe_count, &expired) {
+                    Ok(k) => k,
+                    Err(crate::domain::shared_expr::SharedError::Deadline) => {
+                        budget_stop!("max_time_ms", limit.unwrap_or(0), total_expr_visits, input_bytes_read);
+                    }
+                    Err(e) => return Err(e.engine()),
+                }
+            }
+            None => exact_key(universe_count, type_tree, body_tree)?,
+        };
         let tk = type_key(universe_count, type_tree)?;
         let sk = skeleton_key(universe_count, type_tree)?;
         let hc = head_constant(type_tree);
@@ -572,6 +641,9 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     }
 
     let snapshot_digest = format!("sha256:{}", sha256_hex(&hasher.finalize()));
+    // Phase 10.1F: the contract recorded is the one of the records read, not
+    // a constant (v2 exports were labelled export-ir-v1).
+    let contract = contracts.iter().cloned().collect::<Vec<_>>().join(",");
     drop(stmts);
     store.publish_generation(
         generation,
@@ -580,6 +652,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         &cfg.compiler_identity,
         &cfg.exporter_identity,
         &cfg.proof_body_policy,
+        &contract,
         seen,
         inserted,
     )?;
@@ -588,9 +661,10 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         db_path: cfg.db_path.to_string_lossy().into_owned(),
         schema_version: SCHEMA_VERSION,
         representation_version: REPRESENTATION_VERSION.to_owned(),
-        corpus_contract_version: CORPUS_CONTRACT_VERSION.to_owned(),
+        corpus_contract_version: contract,
         snapshot_digest,
         compiler_identity: cfg.compiler_identity.clone(),
+        compiler_identity_status: if cfg.compiler_identity.trim().is_empty() { "not-given: pass --compiler; nothing in the records names the toolchain" } else { "given by --compiler" }.to_owned(),
         exporter_identity: cfg.exporter_identity.clone(),
         declarations_seen: seen,
         declarations_inserted: inserted,
@@ -1004,6 +1078,77 @@ mod tests {
         let _ = std::fs::remove_dir_all(&dir);
     }
 
+    /// Phase 10.1 regression witness: a shared record gets the same exact,
+    /// type and skeleton keys, head constant and structural signature as the
+    /// tree record of the same declaration (before the fix every shared
+    /// record was keyed from a null type tree).
+    #[test]
+    fn shared_and_tree_records_get_the_same_keys() {
+        use crate::domain::shared_expr::SharedView;
+        let nm = |s: &str| json!([null, s]);
+        let shared: Value = json!({"name": "M.k", "module": "M", "kind": "def", "level_params": ["u"], "safety": "safe",
+            "schema": "export-ir-v2", "schema_version": 2, "expr_encoding": "shared-dag/v1",
+            "expr_nodes": [["c", nm("Nat"), []], ["c", nm("Eq"), [["u", 0]]], ["v", 0], ["@", 1, 2],
+                           ["pi", 0, 0, 3, "x"], ["lam", 0, 0, 2, "x"]],
+            "type_root": 4, "body_root": 5, "type_tree": null, "body_tree": null,
+            "body_status": "extracted", "extra": {}, "kind_status": "extracted", "deps_value_status": "complete",
+            "is_private_name": false, "is_unsafe": false, "type_binders": [["x", 0]], "body_binders": [["x", 0]],
+            "deps_type": ["Eq", "Nat"], "deps_body": [], "deps_value": [], "deps_rules": [], "deps_direct": ["Eq", "Nat"],
+            "mutual_group": ["M.k"], "reducibility_hints": {"kind": "opaque"}, "attributes": {}, "tree_stats": {},
+            "decl_range": {"start_line": 1, "end_line": 1, "start_col": 0, "end_col": 1},
+            "source_file": "/p/.lake/build/lib/lean/M.olean"});
+        let mut shared = shared;
+        shared["axiom_census"] = json!({"direct_axiom_deps": [], "direct_axiom_deps_status": "complete",
+                "direct_syntactic_deps": ["Eq", "Nat"], "direct_syntactic_deps_status": "complete",
+                "missing_direct_deps": [], "missing_transitive_constants": [], "transitive_axioms": [],
+                "transitive_method": "test", "transitive_status": "collected"});
+        let o = shared.as_object().unwrap();
+        let v = SharedView::of(o).unwrap();
+        let mut tree = o.clone();
+        for k in ["expr_encoding", "expr_nodes", "type_root", "body_root"] {
+            tree.remove(k);
+        }
+        tree.insert("type_tree".into(), v.expand_value(4, 100).unwrap());
+        tree.insert("body_tree".into(), v.expand_value(5, 100).unwrap());
+        let mut keys = Vec::new();
+        for (tag, line) in [("tree", Value::Object(tree)), ("shared", shared.clone())] {
+            let dir = std::env::temp_dir().join(format!("aleph_ir_shared_keys_{tag}_{}", std::process::id()));
+            let _ = std::fs::remove_dir_all(&dir);
+            std::fs::create_dir_all(&dir).unwrap();
+            let db_path = dir.join("c.sqlite");
+            let out = ingest_jsonl(
+                Cursor::new(line.to_string() + "\n"),
+                &IngestConfig {
+                    db_path: db_path.clone(),
+                    compiler_identity: String::new(),
+                    exporter_identity: "ExportIR".to_owned(),
+                    proof_body_policy: "omitted".to_owned(),
+                    package: "aleph".to_owned(),
+                    source_sha256: String::new(),
+                    owner: String::new(),
+                    batch_size: 10,
+                    resume: false,
+                    budget: Budget::unbounded(),
+                },
+            )
+            .unwrap();
+            assert!(matches!(out, MathematicalOutcome::Accepted(_)), "{tag}: {out:?}");
+            let row = match inspect_declaration(&db_path, None, Some("M.k"), Some("M")).unwrap() {
+                MathematicalOutcome::Accepted(d) => {
+                    assert!(d.verified_round_trip, "{tag}: round trip");
+                    let m = d.summary;
+                    (m.exact_key, m.type_key, m.skeleton_key, m.head_constant)
+                }
+                other => panic!("{tag}: {other:?}"),
+            };
+            keys.push(row);
+            let _ = std::fs::remove_dir_all(&dir);
+        }
+        assert_eq!(keys[0], keys[1]);
+        assert_eq!(keys[0].3, None, "a pi type has no head constant");
+        assert_eq!(keys[0].0, crate::domain::ir_keys::exact_key(1, &v.expand_value(4, 100).unwrap(), Some(&v.expand_value(5, 100).unwrap())).unwrap());
+    }
+
     #[test]
     fn export_ir_v2_stub_is_unresolved_and_unknown_version_refused() {
         let dir = std::env::temp_dir().join(format!("aleph_ir_v2_test_{}", std::process::id()));
@@ -1036,7 +1181,14 @@ mod tests {
         real_ax["deps_value_status"] = json!("not-applicable");
         let corpus = format!("{stub}\n{real_ax}\n");
         let out = ingest_jsonl(Cursor::new(corpus), &cfg(&db_path)).expect("no engine error");
-        assert!(matches!(out, MathematicalOutcome::Accepted(_)), "{out:?}");
+        // phase 10.1F: v2 records are recorded as export-ir-v2, not export-ir-v1
+        match &out {
+            MathematicalOutcome::Accepted(r) => {
+                assert_eq!(r.corpus_contract_version, "export-ir-v2");
+                assert_eq!(r.compiler_identity_status, "given by --compiler");
+            }
+            other => panic!("{other:?}"),
+        }
         let kind_hits = |kind: &str| match query_declarations(
             &db_path,
             &QueryFilter {
