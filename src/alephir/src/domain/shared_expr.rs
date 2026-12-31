@@ -504,6 +504,19 @@ mod tests {
         assert_eq!(v.binders_preorder(6, 10).unwrap(), vec![json!(["x", 0])]);
     }
 
+    /// The streamed exact key equals `ir_keys::exact_key` of the expanded
+    /// trees, with and without a body.
+    #[test]
+    fn streamed_exact_key_equals_tree_key() {
+        let r = sample();
+        let v = SharedView::of(&r).unwrap();
+        let (t, b) = (v.expand_value(5, 100).unwrap(), v.expand_value(6, 100).unwrap());
+        assert_eq!(v.exact_key(3).unwrap(), crate::domain::ir_keys::exact_key(3, &t, Some(&b)).unwrap());
+        let r2 = rec(r["expr_nodes"].clone(), 5, None);
+        let v2 = SharedView::of(&r2).unwrap();
+        assert_eq!(v2.exact_key(0).unwrap(), crate::domain::ir_keys::exact_key(0, &t, None).unwrap());
+    }
+
     #[test]
     fn interning_shared_equals_interning_the_tree() {
         let r = sample();

@@ -164,6 +164,33 @@ fn dataset_admits_verified_tasks_keeps_families_together_and_is_reproducible() {
     assert!(matches!(dataset(&acq, &d.join("ds4"), None), MathematicalOutcome::Refused(r) if r.code == "acquisition-changed"));
 }
 
+/// Phase 10.1E: an obstruction (task H) is admitted only when its log is
+/// present and still hashes to the recorded digest, and it was observed on the
+/// acquisition's source revision.
+#[test]
+fn obstruction_tasks_need_their_log_and_the_same_revision() {
+    let d = tmp("obs");
+    let ad = fixture(&d);
+    let acq = d.join("acq");
+    acquire(&ad, &acq);
+    std::fs::write(d.join("log.txt"), "error: unknown module\n").unwrap();
+    let good = sha(&d.join("log.txt"));
+    let row = |op: &str, digest: &str, rev: &str| json!({"operation": op, "category": "missing-import", "detail": "d",
+        "evidence": {"log": "log.txt", "sha256": digest, "environment": {"toolchain": "Lean 4.35.0", "source_revision": rev}}}).to_string();
+    let obs = d.join("obs.jsonl");
+    std::fs::write(&obs, [row("ok", &good, "rev"), row("tampered", &"0".repeat(64), "rev"), row("old", &good, "other")].join("\n")).unwrap();
+    let MathematicalOutcome::Accepted(m) = run_dataset(&DatasetArgs {
+        acquisition: acq.clone(), out: d.join("ds"), split_seed: "s".into(), source_root: None, revocations: None, obstructions: Some(obs),
+    })
+    .unwrap() else { panic!("refused") };
+    assert_eq!(m["task_counts"]["H-obstruction-recognition"]["TRAINING_ELIGIBLE"], 1);
+    assert_eq!(m["task_counts"]["H-obstruction-recognition"]["QUARANTINED"], 2);
+    let sft: Vec<Value> = std::fs::read_to_string(d.join("ds/sft.jsonl")).unwrap().lines().map(|l| serde_json::from_str(l).unwrap()).collect();
+    let checks = |op: &str| sft.iter().find(|t| t["prompt"]["operation"] == op).unwrap()["failed_checks"].clone();
+    assert!(checks("tampered").as_array().unwrap().contains(&json!("provenance-incomplete")));
+    assert_eq!(checks("old"), json!(["evidence-stale"]));
+}
+
 /// Phase 10.1F: `normal-forms --jsonl a b` reads both files, exactly as
 /// `--jsonl a --jsonl b`; `--jsonl` followed by a flag is refused.
 #[test]

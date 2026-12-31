@@ -241,17 +241,30 @@ pub fn run_dataset(a: &DatasetArgs) -> EngineResult<Value> {
     }
     // Task H: failed operations with their actual evidence, when given.
     let mut h_count = 0usize;
+    let license_ok = acq_manifest.pointer("/license/spdx").and_then(Value::as_str).is_some_and(|s| ALLOWED_LICENSES.contains(&s));
     if let Some(p) = &a.obstructions {
         for line in std::fs::read_to_string(p).map_err(|e| io(p, e))?.lines().filter(|l| !l.trim().is_empty()) {
             let o = crate::infrastructure::jsonl::parse_json_bounded(line, crate::infrastructure::jsonl::MAX_JSON_DEPTH)?;
             let op = o["operation"].as_str().unwrap_or("").to_owned();
             let checked = o["category"].is_string() && o["evidence"].is_object();
+            // The obstruction counts as observed only when its log is present
+            // and still hashes to the recorded digest (path as written, else
+            // next to the obstructions file); it is fresh only when it was
+            // observed on the acquisition's source revision.
+            let log_ok = o.pointer("/evidence/log").and_then(Value::as_str).is_some_and(|l| {
+                let want = o.pointer("/evidence/sha256").and_then(Value::as_str);
+                [PathBuf::from(l), p.parent().unwrap_or(Path::new(".")).join(l)]
+                    .iter()
+                    .any(|c| c.is_file() && sha_file(c).ok().as_deref() == want)
+            });
+            let fresh = o.pointer("/evidence/environment/source_revision").is_some_and(|r| Some(r) == acq_manifest.get("source_revision"));
             let f = AdmissionFacts {
-                relationship_state: state::VERIFIED_RELATIONSHIP.into(),
+                relationship_state: if log_ok { state::VERIFIED_RELATIONSHIP } else { state::VERIFICATION_PENDING }.into(),
                 task_target_checked: checked,
-                provenance_complete: o.pointer("/evidence/sha256").is_some_and(Value::is_string),
-                license_allowed: true, axioms_standard: true, environment_bound: o.pointer("/evidence/environment").is_some(),
-                split_assigned: true, leakage_free: true, dependencies_available: true, evidence_fresh: true,
+                provenance_complete: log_ok,
+                license_allowed: license_ok, axioms_standard: true,
+                environment_bound: o.pointer("/evidence/environment/toolchain").is_some_and(Value::is_string),
+                split_assigned: true, leakage_free: true, dependencies_available: true, evidence_fresh: fresh,
                 revoked: false,
             };
             let (st, failed) = admit(&f);
